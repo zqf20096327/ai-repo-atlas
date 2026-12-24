@@ -1,6 +1,6 @@
 # arxhr007/lxask
 
-⭐ 397 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
+⭐ 398 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
 **离线 Linux 命令助手：1.5B 本地模型按手册生成并校验命令**
 

@@ -1,6 +1,6 @@
 # hulutech-web/novel-video-workflow
 
-⭐ 354 · Go · 推送 2026-12-21 · [GitHub](https://github.com/hulutech-web/novel-video-workflow) · [官网](https://yadou.net) · 组织维护 · 中文 README
+⭐ 356 · Go · 推送 2026-12-21 · [GitHub](https://github.com/hulutech-web/novel-video-workflow) · [官网](https://yadou.net) · 组织维护 · 中文 README
 
 **本地运行的 AI 小说转短剧流水线：分镜、配音、生图、导出剪映**
 

@@ -1,6 +1,6 @@
 # goq/telegram-list
 
-⭐ 5,012 · 推送 2026-12-21 · [GitHub](https://github.com/goq/telegram-list) · 组织维护
+⭐ 5,011 · 推送 2026-12-21 · [GitHub](https://github.com/goq/telegram-list) · 组织维护
 
 **面向程序员与 IT 从业者的 Telegram 群组/频道/机器人清单**
 

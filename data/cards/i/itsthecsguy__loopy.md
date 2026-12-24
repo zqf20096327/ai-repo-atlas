@@ -1,6 +1,6 @@
 # itsthecsguy/loopy
 
-⭐ 74 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
+⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
 **在 Apple Silicon 和 NVIDIA GPU 上本地运行 GGUF 模型的推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

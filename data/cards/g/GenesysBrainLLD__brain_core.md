@@ -1,6 +1,6 @@
 # GenesysBrainLLD/brain_core
 
-⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
+⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
 
 **为 AI agent 与应用提供私有记忆基础设施与跨 agent 知识共享**
 

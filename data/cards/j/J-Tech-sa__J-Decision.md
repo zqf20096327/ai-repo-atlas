@@ -1,6 +1,6 @@
 # J-Tech-sa/J-Decision
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
 
 **本地开源权重大模型的 EN/AR 双语校准决策网关 SDK**
 

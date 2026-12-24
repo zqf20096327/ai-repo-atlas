@@ -1,6 +1,6 @@
 # d1vai/d1v-app
 
-⭐ 10 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d1vai/d1v-app) · [官网](https://www.d1v.ai) · 个人维护
+⭐ 10 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/d1vai/d1v-app) · [官网](https://www.d1v.ai) · 个人维护
 
 **把多个编码 Agent 集中在一个原生桌面应用里运行管理**
 

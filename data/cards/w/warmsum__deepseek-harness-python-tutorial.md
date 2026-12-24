@@ -1,6 +1,6 @@
 # warmsum/deepseek-harness-python-tutorial
 
-⭐ 156 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/warmsum/deepseek-harness-python-tutorial) · 个人维护 · 中文 README
+⭐ 157 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/warmsum/deepseek-harness-python-tutorial) · 个人维护 · 中文 README
 
 **用 16 章 Python 从零手写 DeepSeek Harness 的 Agent 教程**
 

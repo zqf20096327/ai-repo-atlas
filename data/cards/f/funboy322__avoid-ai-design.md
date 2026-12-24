@@ -1,6 +1,6 @@
 # funboy322/avoid-ai-design
 
-⭐ 197 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/funboy322/avoid-ai-design) · 个人维护
+⭐ 199 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/funboy322/avoid-ai-design) · 个人维护
 
 **给 AI 生成的前端代码做设计审计并改写，去除 AI 模板痕迹**
 

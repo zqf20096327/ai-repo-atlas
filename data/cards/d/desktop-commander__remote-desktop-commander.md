@@ -1,6 +1,6 @@
 # desktop-commander/remote-desktop-commander
 
-⭐ 308 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/desktop-commander/remote-desktop-commander) · [官网](https://mcp.desktopcommander.app) · 组织维护
+⭐ 309 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/desktop-commander/remote-desktop-commander) · [官网](https://mcp.desktopcommander.app) · 组织维护
 
 **把本机文件与终端通过远程 MCP 中继给 claude.ai、ChatGPT 等 AI 应用**
 

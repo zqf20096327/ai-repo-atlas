@@ -1,6 +1,6 @@
 # Omni-Scientist/Awesome-AI-Scientist
 
-⭐ 94 · Python · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 组织维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Omni-Scientist/Awesome-AI-Scientist) · [官网](https://omni-scientist.github.io/Awesome-AI-Scientist/) · 组织维护
 
 **AI Scientist 系统与论文的资源清单：检索科研自动化生态**
 

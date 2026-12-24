@@ -1,10 +1,10 @@
 # openchamber/openchamber
 
-⭐ 13,994 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openchamber/openchamber) · [官网](https://openchamber.dev/) · 组织维护
+⭐ 14,012 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openchamber/openchamber) · [官网](https://openchamber.dev/) · 组织维护 · 中文 README
 
-**给开发者管理和协调多个 AI 编码代理的工作区**
+**AI 编码 agent 的自托管工作区：多设备接续会话**
 
-开源的 AI 编码代理工作区，覆盖桌面（macOS/Windows/Linux）、Web/PWA、VS Code 扩展和移动端。核心机制包括：以 lead 代理指挥其他代理的层级协作、会话目标驱动代理持续工作至完成、Multi-run 将同一任务发给最多五个模型并可用 Fusion 合并结果、代码变更的 AI 引导走读、应用预览中指向元素即可向代理发送截图与报错、GitHub issue/PR 上下文接入、跨设备续接会话、QR 配对与端到端加密的远程访问、定时任务调度与用量成本追踪。代理运行基于 OpenCode，桌面与 CLI 均内置。
+面向使用 AI 编码 agent 的开发者，提供桌面、Web/PWA、VS Code、移动端与 CLI 多种形态的统一工作区。底层通过 OpenCode 运行 agent，也可接入本地 Claude Code CLI。关键机制包括：多个 agent 协同与 lead 调度、Session Goals 自动推进任务、Multi-run 同任务对比五个模型并 Fusion 合并结果、元素指认式 Preview 调试、GitHub issue/PR 上下文会话、QR 配对与端到端加密的远程访问，以及定时任务与会话/成本追踪。需 Node.js 24.14+ 运行 CLI/Web 形态。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Multi-run 将同一任务发给最多 5 个模型，Fusion 可合并各结果
-- Session Goals 在每轮后检查结果并让代理持续工作直到完成目标
-- 支持 lead 代理指挥其他代理并检查其产出
-- QR 配对的 Private Relay 远程访问，端到端加密且可随时撤销
+- 多形态客户端：Desktop/Web/PWA、VS Code 扩展、iOS/Android、CLI/Server
+- Multi-run 同任务最多五模型并行会话，Fusion 合并最优结果
+- Session Goals 每轮检查结果并持续推进直到完成或受限于设定
+- Private Relay QR 配对端到端加密远程访问，无需开放端口
 
 ## 适用场景
 
-- 在同一工作区协调多个编码代理完成不同子任务
-- 将同一任务交给多个模型对比产出后择优合并
-- 通过手机或平板随时查看和续接代理会话
-- 用定时任务按 cron 周期运行提示词并跟踪成本用量
+- 在同一工作区协调一个或多个编码 agent 完成任务
+- 在手机上查看进度、回答问题、接续桌面上的会话
+- 对同一任务对比多个模型产出并择优合并
+- 从 GitHub issue 发起会话并把失败检查回传给 agent
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L12: ## The home for coding agents
-> L176: OpenChamber uses OpenCode to run coding agents. We chose it because it is open source, has a solid API, and is eas
-> L14: **Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left
+> L17: **Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left
+> L21: OpenChamber is open source. The desktop and web apps include OpenCode. If you already use Claude Code, connect your
+> L179: OpenChamber uses OpenCode to run coding agents. We chose it because it is open source, has a solid API, and is eas
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0867c6f08cda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `60bf8ec276bb` · [字段定义](../../DATASET.md)*

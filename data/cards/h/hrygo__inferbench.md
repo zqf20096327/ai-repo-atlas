@@ -1,6 +1,6 @@
 # hrygo/inferbench
 
-⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hrygo/inferbench) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hrygo/inferbench) · 组织维护 · 中文 README
 
 **分布式大模型推理压测编排与离线分析工具链**
 

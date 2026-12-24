@@ -1,6 +1,6 @@
 # jackwener/xiaohongshu-cli
 
-⭐ 2,814 · Python · 推送 2026-12-20 · [GitHub](https://github.com/jackwener/xiaohongshu-cli) · 个人维护 · 中文 README
+⭐ 2,820 · Python · 推送 2026-12-20 · [GitHub](https://github.com/jackwener/xiaohongshu-cli) · 个人维护 · 中文 README
 
 **给用户与 AI Agent 用的小红书终端 CLI：搜索、阅读、互动、发布**
 

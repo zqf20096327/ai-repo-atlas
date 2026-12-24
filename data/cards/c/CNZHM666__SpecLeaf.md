@@ -1,6 +1,6 @@
 # CNZHM666/SpecLeaf
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CNZHM666/SpecLeaf) · [官网](https://cnzhm666.github.io/SpecLeaf/) · 个人维护 · 中文 README
 
 **把多平台 AI 对话整理为可查原话的 Markdown 与离线网页的浏览器扩展**
 

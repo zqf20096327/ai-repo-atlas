@@ -1,6 +1,6 @@
 # liumowan/Free-API
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liumowan/Free-API) · [官网](https://liumowan.github.io/Free-API/) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liumowan/Free-API) · [官网](https://liumowan.github.io/Free-API/) · 个人维护 · 中文 README
 
 **给开发者的免费 AI API 中转站目录：注册送额度与签到续额**
 

@@ -1,6 +1,6 @@
 # cp3hxc/daily-100-fund
 
-⭐ 26 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cp3hxc/daily-100-fund) · [官网](https://cp3hxc.github.io/daily-100-fund/) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cp3hxc/daily-100-fund) · [官网](https://cp3hxc.github.io/daily-100-fund/) · 个人维护 · 中文 README
 
 **每天 100 元基金定投的规则化脚本与 Agent Skill**
 

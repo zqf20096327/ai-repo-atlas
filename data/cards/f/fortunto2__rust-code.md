@@ -1,6 +1,6 @@
 # fortunto2/rust-code
 
-⭐ 47 · Rust · MIT · 推送 2026-08-22 · [GitHub](https://github.com/fortunto2/rust-code) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fortunto2/rust-code) · 个人维护
 
 **Rust 编写的终端 AI 编程 agent，TUI 交互与自主任务循环**
 

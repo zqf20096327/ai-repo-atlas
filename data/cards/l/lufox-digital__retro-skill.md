@@ -1,6 +1,6 @@
 # lufox-digital/retro-skill
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
+⭐ 37 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
 **给 AI 编码 agent 做会话复盘并沉淀规则的 Claude Code 技能**
 

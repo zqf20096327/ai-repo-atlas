@@ -1,6 +1,6 @@
 # superj0107/dsh-pojia
 
-⭐ 400 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
+⭐ 409 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/superj0107/dsh-pojia) · 个人维护 · 中文 README
 
 **DSH 宿主的插件：降低模型拒答并保障任务完整交付**
 

@@ -1,6 +1,6 @@
 # panaversity/ksor
 
-⭐ 236 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
+⭐ 236 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
 
 **给企业与教育机构构建 AI agent 可用的治理型权威知识系统的 SDK**
 

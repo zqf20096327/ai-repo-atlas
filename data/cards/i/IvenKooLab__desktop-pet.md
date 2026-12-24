@@ -1,6 +1,6 @@
 # IvenKooLab/desktop-pet
 
-⭐ 301 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/IvenKooLab/desktop-pet) · [官网](https://ivenkoolab.github.io/desktop-pet/) · 个人维护 · 中文 README
+⭐ 244 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/IvenKooLab/desktop-pet) · [官网](https://ivenkoolab.github.io/desktop-pet/) · 个人维护 · 中文 README
 
 **为 AI 编码助手用户提供的 3D 桌宠，跟踪任务状态并提醒**
 

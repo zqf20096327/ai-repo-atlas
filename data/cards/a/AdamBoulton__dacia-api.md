@@ -1,6 +1,6 @@
 # AdamBoulton/dacia-api
 
-⭐ 16 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBoulton/dacia-api) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBoulton/dacia-api) · 个人维护
 
 **给车主读取 Dacia 电动车实时数据的零依赖 Python CLI**
 

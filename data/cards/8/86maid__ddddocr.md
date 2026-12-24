@@ -1,6 +1,6 @@
 # 86maid/ddddocr
 
-⭐ 351 · Rust · 推送 2026-04-30 · [GitHub](https://github.com/86maid/ddddocr) · 个人维护 · 中文 README
+⭐ 352 · Rust · 推送 2026-04-30 · [GitHub](https://github.com/86maid/ddddocr) · 个人维护 · 中文 README
 
 **Rust 版通用验证码 OCR 库与 API 服务，含滑块匹配**
 

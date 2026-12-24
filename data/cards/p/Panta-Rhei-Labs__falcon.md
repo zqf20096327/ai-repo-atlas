@@ -1,6 +1,6 @@
 # Panta-Rhei-Labs/falcon
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Panta-Rhei-Labs/falcon) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Panta-Rhei-Labs/falcon) · 个人维护
 
 **单 GPU 上运行 Gemma 4 E4B IT 的 Rust/CUDA 推理引擎**
 

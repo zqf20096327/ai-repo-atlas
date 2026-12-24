@@ -1,10 +1,10 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 763 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护 · 中文 README
+⭐ 763 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
 
-**AI Agent 记忆领域资源策展清单：系统/基准/论文导航**
+**面向开发者的 LLM/多模态 agent 记忆系统与论文策展清单**
 
-面向 LLM 与多模态 Agent 记忆方向的 awesome 类清单，覆盖记忆产品、教程、综述、基准、非参数/参数化记忆论文、Agent 演化与记忆安全等分类。收录规则声明为按 GitHub star 数排序（CI 校验），低于 100 star 的项目归入折叠的 Emerging 区，API 兼容的 drop-in 替代品作为子项挂载；失活或存争议的项目移入 Archival 子区并附状态标签。由 Bloo-Mind AI 与 TeleAI Ubiquitous AGI 团队维护，License 标注为 Apache 2.0。
+按主题组织的 agent 记忆资源目录：收录开源记忆产品（按 GitHub star 数排序、CI 校验、低于 100 star 归入 Emerging projects 区）、基准测试、教程、综述以及非参数化/参数化记忆、agent 演化、记忆安全等方向的论文。由 TeleAI Ubiquitous AGI 团队与 Bloo-Mind AI 维护，条目描述要求事实性表述，失效或存争议的项目移入 Archive 区并附状态标签。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按系统/基准/论文/教程/综述等分类组织 Agent 记忆资源
-- 开源项目按 star 数排序并有 CI 校验，<100 star 归入 Emerging 区
-- 维护者关联条目以 † 标记，失活/争议项目移入 Archival 子区
-- 收录记忆安全与防御、持续学习等专题分类
+- 开源产品按 GitHub star 数排序并经 CI 校验，条目区分闭源/开源
+- 覆盖产品、基准、教程、综述、论文、Workshop 等多类资源
+- 维护者关联条目以 † 标记，遵循同一排序与格式规则
+- inactive/archived/存争议项目移入 Archive 并附证据链接
 
 ## 适用场景
 
-- 为正在开发的 Agent 添加记忆层时挑选现成产品
-- 为记忆系统评估挑选合适的 benchmark
-- 追踪 Agent 记忆架构的研究进展
+- 为自建 agent 选择一个记忆层产品
+- 挑选评估记忆系统的 benchmark
+- 了解 agent 记忆领域的研究脉络与代表论文
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3:  A curated map of memory for AI agents — the systems, benchmarks, and research that give LLM and multimodal agents l
 > L23:  📋 How this list is curated
-> L86: ## 💿 Products
+> L28:  - This list is maintained by Bloo-Mind AI and the Ubiquitous AGI team at TeleAI. Entries affiliated with the maint
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `68eada4777e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `38bc7a681434` · [字段定义](../../DATASET.md)*

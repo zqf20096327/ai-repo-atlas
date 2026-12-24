@@ -1,6 +1,6 @@
 # Harish-harrison06/huggingface-tgi
 
-⭐ 39 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Harish-harrison06/huggingface-tgi) · [官网](https://harish-harrison06.github.io/huggingface-tgi/) · 个人维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Harish-harrison06/huggingface-tgi) · [官网](https://harish-harrison06.github.io/huggingface-tgi/) · 个人维护
 
 **面向 Windows 后端工程师的 HuggingFace TGI 使用参考页**
 

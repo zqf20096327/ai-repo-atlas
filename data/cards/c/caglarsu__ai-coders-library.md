@@ -1,6 +1,6 @@
 # caglarsu/ai-coders-library
 
-⭐ 103 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
+⭐ 103 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/caglarsu/ai-coders-library) · [官网](https://caglarsu.github.io/ai-coders-library/) · 个人维护
 
 **AI 辅助开发者的技能/工具/模型策展目录，供 AI agent 读取推荐**
 

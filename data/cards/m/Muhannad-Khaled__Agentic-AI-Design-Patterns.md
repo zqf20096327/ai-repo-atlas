@@ -1,6 +1,6 @@
 # Muhannad-Khaled/Agentic-AI-Design-Patterns
 
-⭐ 37 · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Muhannad-Khaled/Agentic-AI-Design-Patterns) · 个人维护
+⭐ 38 · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Muhannad-Khaled/Agentic-AI-Design-Patterns) · 个人维护
 
 **21 种 Agentic AI 设计模式的埃及阿拉伯语讲解与可运行示例**
 

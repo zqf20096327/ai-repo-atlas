@@ -1,6 +1,6 @@
 # ai-dashboad/flutter-skill
 
-⭐ 417 · Dart · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/flutter-skill) · [官网](https://ai-dashboad.github.io/flutter-skill/) · 组织维护
+⭐ 418 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ai-dashboad/flutter-skill) · [官网](https://ai-dashboad.github.io/flutter-skill/) · 组织维护
 
 **AI Agent 跨 10 平台的 E2E 测试 MCP 服务器（253 工具）**
 

@@ -1,10 +1,10 @@
 # Neywa-Labs/mlx-vlm
 
-⭐ 6,038 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
+⭐ 6,042 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
 
-**在 Mac 上本地运行与微调视觉语言模型的推理包**
+**在 Mac 上运行与微调多模态大模型的推理库**
 
-基于 MLX 框架的 Python 包，用于在 Apple Silicon（及 Linux/WS2 的 CUDA 12 后端）上推理和微调多模态模型，输入支持文本、图像、视频、音频。提供 CLI（mlx_vlm.generate / mlx_vlm.chat）、本地服务器（chat/messages/audio/image/cache/metrics 端点）、Gradio 聊天 UI、Hugging Face 模型转 MLX 格式与量化（RTN/AWQ）、训练运行管理，以及投机解码（dflash/eagle3/mtp 等三类 drafter）。仓库附带 agent-skills 供 Claude Code/Codex/Gemini 等编码 agent 加载。
+基于 Apple 的 MLX 框架构建的视觉语言模型（VLM）推理与微调包，运行在 Apple Silicon Mac 上，支持文本、图像、视频、音频输入。提供 CLI（mlx_vlm.generate/chat）、本地服务器（chat/messages/audio/image/cache/metrics 端点）、Gradio 聊天 UI、Hugging Face 模型转换与量化（RTN/AWQ），以及训练运行管理；另支持思考预算控制与投机解码（DFlash/EAGLE3/MTP 等起草器）。Python 3.10+，MIT 许可，附技能包供编码 agent 使用。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - CLI、本地服务器与 Gradio UI 三种推理入口
-- Hugging Face 模型转 MLX 与量化（RTN/AWQ、混合配比）
-- 投机解码支持 dflash/eagle3/mtp drafter 家族与捆绑 MTP 原生头
-- skills/ 目录附带可装入编码 agent 的工作流技能包
+- Hugging Face 模型转换与量化（bits/group size、RTN/AWQ、混合配方）
+- 投机解码支持 dflash/eagle3/mtp 三类起草器
+- 附带 agent-skills 包（cli-inference/convert-quantize/training 等 9 个技能）
 
 ## 适用场景
 
-- 在 Mac 上本地运行视觉语言模型做图文/音视频推理
-- 将 Hugging Face 模型转换为 MLX 格式并量化
-- 对多模态模型做微调训练并跟踪训练过程
-- 为编码 agent 配置 mlx-vlm 项目工作流技能
+- 在 Apple Silicon Mac 本地运行多模态模型的文本/图像生成
+- 将 Hugging Face 模型转换为量化 MLX 格式
+- 本地微调视觉语言模型并管理训练过程
+- 调试本地推理服务器与生成可复现的性能数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: Any input. Any output. All local. Runs locally on your Mac. Install with pip install -U mlx-vlm or try it in Nativ.
 > L5:  Run and fine-tune multimodal models on Apple Silicon. Text, images, video, and audio in — any out. Built on MLX.
-> L130: |`cli-inference`|Run and debug command-line inference (`mlx_vlm.generate`) — text/image/audio inputs and image-gen
+> L131: |`cli-inference`|Run and debug command-line inference (`mlx_vlm.generate`) — text/image/audio inputs and image-gen
+> L133: |`convert-quantize`|Convert and quantize Hugging Face models to MLX (`mlx_vlm.convert`) — bits/group size, quant m
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a4b4455ed3d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c919fdf954c5` · [字段定义](../../DATASET.md)*

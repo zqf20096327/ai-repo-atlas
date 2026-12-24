@@ -1,6 +1,6 @@
 # isuzu-shiranui/UnityMCP
 
-⭐ 352 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
+⭐ 352 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/isuzu-shiranui/UnityMCP) · [官网](https://unity-mcp.shiranui-isuzu.dev/en/) · 个人维护
 
 **让 AI 代理或终端通过 MCP 直接驱动 Unity Editor 的框架**
 

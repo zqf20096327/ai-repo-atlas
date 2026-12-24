@@ -1,6 +1,6 @@
 # Deepity-HQ/Deepity
 
-⭐ 25 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 组织维护
+⭐ 25 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 组织维护
 
 **预测编码神经网络训练引擎，面向研究者替代反向传播**
 

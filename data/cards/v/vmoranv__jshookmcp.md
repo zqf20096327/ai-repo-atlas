@@ -1,6 +1,6 @@
 # vmoranv/jshookmcp
 
-⭐ 2,181 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
+⭐ 2,184 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/vmoranv/jshookmcp) · [官网](https://vmoranv.github.io/jshookmcp/) · 个人维护 · 中文 README
 
 **面向 AI agent 的 JS 逆向工程 MCP 服务器，聚合 735+ 工具**
 

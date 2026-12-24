@@ -1,6 +1,6 @@
 # robotgamedevelopers/nexus
 
-⭐ 3 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/robotgamedevelopers/nexus) · 组织维护
+⭐ 3 · C++ · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/robotgamedevelopers/nexus) · 组织维护
 
 **把多个 AI 代理召集到一个键盘驱动窗口统一对话**
 

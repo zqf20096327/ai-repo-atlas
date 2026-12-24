@@ -1,6 +1,6 @@
 # darkcite/trading-engine-multivenue
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/darkcite/trading-engine-multivenue) · 个人维护
+⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/darkcite/trading-engine-multivenue) · 个人维护
 
 **面向量化交易者的多交易所 Rust HFT 回测与执行引擎**
 

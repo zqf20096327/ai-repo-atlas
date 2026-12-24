@@ -1,6 +1,6 @@
 # hyparam/hypaware
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hyparam/hypaware) · [官网](https://hypaware.ai) · 组织维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hyparam/hypaware) · [官网](https://hypaware.ai) · 组织维护
 
 **为 AI agent 记录会话历史的本地可查询观测工具**
 

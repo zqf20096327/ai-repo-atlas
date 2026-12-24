@@ -1,6 +1,6 @@
 # citedy/citedy-seo-agent
 
-⭐ 24 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/citedy/citedy-seo-agent) · [官网](https://www.citedy.com) · 组织维护
+⭐ 25 · JavaScript · MIT · 推送 2026-06-09 · [GitHub](https://github.com/citedy/citedy-seo-agent) · [官网](https://www.citedy.com) · 组织维护
 
 **把 AI agent 接入 Citedy 平台的 SEO 内容营销技能包**
 

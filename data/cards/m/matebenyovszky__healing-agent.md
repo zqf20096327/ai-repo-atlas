@@ -1,6 +1,6 @@
 # matebenyovszky/healing-agent
 
-⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/matebenyovszky/healing-agent) · [官网](https://agentplaybooks.ai) · 个人维护
 
 **给 Python 函数加装饰器，异常时由 AI 生成修复并重跑**
 

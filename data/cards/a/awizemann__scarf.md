@@ -1,10 +1,10 @@
 # awizemann/scarf
 
-⭐ 950 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护 · 中文 README
+⭐ 950 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/awizemann/scarf) · [官网](https://awizemann.github.io/scarf/) · 个人维护
 
-**给 Hermes AI agent 用的原生 macOS/iOS 管理客户端**
+**Hermes AI agent 的原生 macOS/iOS 客户端：会话、内存、cron、MCP 可视化管理**
 
-以 Swift 6/SwiftUI 编写的原生客户端，为 Hermes 终端 agent 提供图形界面：会话与对话历史浏览、富流式 Chat（ACP）或真实终端交互、项目看板与仪表盘、memory/skills 编辑、cron 与 MCP 服务器管理、token 用量与成本统计。支持多窗口多服务器：本地 ~/.hermes/ 自动发现，远程主机走系统 SSH（复用 ~/.ssh/config），无中间服务；按所连 Hermes 版本做能力门控（v0.6–v1.0.8）。iOS 伴侣应用 ScarfGo 上架 App Store，SSH 密钥在设备端生成并存于 Keychain。
+为 Hermes 终端/消息代理提供的原生 Swift 6/SwiftUI 客户端，覆盖 macOS 15+ 与 iOS 18.6+。通过读取本地 ~/.hermes/ 或 SSH 连接远程主机，提供会话浏览、成本/token 仪表盘、内存与技能编辑、cron 与 MCP 服务器管理、平台配置等界面；聊天支持 ACP 流式与内嵌终端两种模式。按主机 Hermes 版本做能力门控（v0.6–v0.21+），状态只读、管理操作经 hermes CLI 写入。macOS 提供下载包，iOS 版 ScarfGo 上架 App Store，构建需 Xcode 16+。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 多窗口多服务器管理：本地 + SSH 远程主机，无中间服务
-- Rich Chat（ACP 流式）与 SwiftTerm 真实终端双模式
-- memory/skills/cron/MCP/config.yaml 的 GUI 化编辑，Hermes 状态只读打开、写操作经 hermes CLI
-- 模型选择面板支持本地模型发现（Ollama、LM Studio、vLLM、llama.cpp）
+- 多窗口多服务器：本地 ~/.hermes/ 自动识别，远程主机经 SSH（支持 ssh config/agent/ProxyJump）
+- Rich Chat（ACP 流式）与真实终端（SwiftTerm）双聊天模式，含工具调用可视化与权限审批
+- 仪表盘提供 token 用量、按模型成本分解、活动热力图与 7/30/90 天过滤
+- 本地模型发现支持 Ollama、LM Studio、vLLM、llama.cpp，并含上下文窗口与视觉能力提示
 
 ## 适用场景
 
-- 在 Mac 上以图形界面查看和管理多台机器上的 Hermes agent 会话与配置
-- 用 iPhone 通过 SSH 随时查看 agent 项目状态并进行对话
-- 为 agent 配置消息平台（Telegram/Discord/Slack 等）和 cron 任务
+- 在 Mac GUI 中查看和管理多台机器上的 Hermes agent 会话与配置
+- 通过 iPhone（ScarfGo）经 SSH 远程聊天和操作 Hermes 服务器
+- 追踪 agent 的 token 消耗与成本分解
+- 集中管理 MCP 服务器、cron 任务与消息平台接入
 
 ## 场景标签
 
- · 领域:AI agent 工具/桌面客户端
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1e2b7d41cc61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79ce0e816d03` · [字段定义](../../DATASET.md)*

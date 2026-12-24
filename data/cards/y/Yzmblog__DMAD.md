@@ -1,6 +1,6 @@
 # Yzmblog/DMAD
 
-⭐ 278 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Yzmblog/DMAD) · [官网](https://yzmblog.github.io/projects/DMAD/) · 组织维护
+⭐ 279 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Yzmblog/DMAD) · [官网](https://yzmblog.github.io/projects/DMAD/) · 组织维护
 
 **扩散模型对抗蒸馏方法 DMAD：少步生成音视频的模型与代码**
 

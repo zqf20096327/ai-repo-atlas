@@ -1,6 +1,6 @@
 # aether-aiagent/aether
 
-⭐ 66 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 组织维护
+⭐ 66 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aether-aiagent/aether) · [官网](https://aether-aiagent.github.io/aether/) · 组织维护
 
 **在 Android 手机上运行的 AI 编程代理与聊天助手**
 

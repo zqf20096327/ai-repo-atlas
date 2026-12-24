@@ -1,6 +1,6 @@
 # mistqkw/cl0udly-mobile
 
-⭐ 161 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
+⭐ 169 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
 **在 Android 手机上运行完整 OpenCode 服务器的客户端**
 
@@ -11,7 +11,7 @@ cl0udly 是一款非官方的 Android 客户端，通过 proot（免 root）在�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

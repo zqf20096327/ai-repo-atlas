@@ -1,6 +1,6 @@
 # can4hou6joeng4/boss-agent-cli
 
-⭐ 2,405 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
+⭐ 2,406 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/can4hou6joeng4/boss-agent-cli) · [官网](https://can4hou6joeng4.github.io/boss-agent-cli/) · 个人维护 · 中文 README
 
 **BOSS 直聘求职/招聘的 CLI 与 MCP 工具集，供真人与 Agent 使用**
 

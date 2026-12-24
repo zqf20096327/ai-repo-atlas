@@ -1,6 +1,6 @@
 # INFOKOM-KI/Wazuh-MCP-Server
 
-⭐ 117 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 组织维护 · 中文 README
+⭐ 118 · Python · BSD-3-Clause · 推送 2026-12-13 · [GitHub](https://github.com/INFOKOM-KI/Wazuh-MCP-Server) · 组织维护 · 中文 README
 
 **面向蓝队/安全运营的 Wazuh SIEM MCP 服务器**
 

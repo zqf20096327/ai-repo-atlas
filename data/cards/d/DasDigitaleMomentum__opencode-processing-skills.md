@@ -1,6 +1,6 @@
 # DasDigitaleMomentum/opencode-processing-skills
 
-⭐ 61 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-processing-skills) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-processing-skills) · 个人维护
+⭐ 62 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DasDigitaleMomentum/opencode-processing-skills) · [官网](https://www.das-digitale-momentum.de/en/open-source/#opencode-processing-skills) · 个人维护
 
 **面向 OpenCode/Codex/Claude Code 的结构化 AI 辅助开发技能与模板集**
 

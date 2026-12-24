@@ -1,6 +1,6 @@
 # NikoRaisanen/instant-cover-letter
 
-⭐ 50 · TypeScript · 推送 2026-10-27 · [GitHub](https://github.com/NikoRaisanen/instant-cover-letter) · [官网](https://instantcoverletter.dev/get-started) · 个人维护
+⭐ 50 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/NikoRaisanen/instant-cover-letter) · [官网](https://instantcoverletter.dev/get-started) · 个人维护
 
 **求职者粘贴职位描述与技能摘要生成求职信的 Web 工具**
 

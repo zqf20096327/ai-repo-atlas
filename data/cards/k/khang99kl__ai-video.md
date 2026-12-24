@@ -1,6 +1,6 @@
 # khang99kl/ai-video
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/khang99kl/ai-video) · [官网](https://khang99kl.github.io/ai-video/) · 个人维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/khang99kl/ai-video) · [官网](https://khang99kl.github.io/ai-video/) · 个人维护
 
 **纯 Python CLI：把主题变成 AI 视频分镜清单与故事板 CSV**
 

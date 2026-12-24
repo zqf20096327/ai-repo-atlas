@@ -1,6 +1,6 @@
 # sujay2306/mcp-orbit
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
 
 **自托管 MCP 网关：一个端点聚合所有 MCP 服务器并控制上下文**
 

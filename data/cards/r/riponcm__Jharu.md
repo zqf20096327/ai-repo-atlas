@@ -1,6 +1,6 @@
 # riponcm/Jharu
 
-⭐ 97 · Rust · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/riponcm/Jharu) · [官网](https://jharu.matily.org) · 个人维护
+⭐ 97 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/riponcm/Jharu) · [官网](https://jharu.matily.org) · 个人维护
 
 **面向开发者的开源磁盘清理与存储分析工具，覆盖 macOS/Windows**
 

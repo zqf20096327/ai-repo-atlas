@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-system-design
 
-⭐ 1,238 · Markdown · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,244 · Markdown · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向工程师的 AI 系统设计分步学习指南**
+**面向工程师的 AI 系统设计分步学习指南（LLM/RAG/Agent）**
 
-由 Outcome School 创始人维护的教学型指南，将 LLM 推理、GPU、KV Cache、缓存、RAG、向量数据库、AI Agent、MCP、多智能体、语音 AI、护栏、评测、可观测性与成本优化等主题组织为一条渐进学习路径，每节配架构图与深入博客链接，并附面试解题框架。内容为教程文本，无代码安装与运行要求；指南声明会随新博客持续扩充。面向想转入 AI 工程的软件工程师及准备系统设计面试的读者。
+由 Outcome School 创始人 Amit Shekhar 维护的 AI System Design 教程文档：内容覆盖 LLM 推理（prefill/decode、TTFT、KV Cache）、扩缩容与负载均衡、缓存与路由、RAG 与向量数据库、AI Agent 与多智能体、语音与多模态、安全护栏、可观测性、评测、成本优化及面试解题框架。每个章节配架构图，深入主题外链到作者的详细博客。面向想转入 AI 工程的软件工程师及准备相关面试的读者，指南声明将持续更新扩充。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 覆盖推理硬件、prefill/decode、并行扩展、缓存、路由、RAG、Agent 到推理优化的主题清单
-- 每个概念配详细博客深入讲解
-- 提供 AI 系统设计面试的分步解题框架与案例
-- 含 mermaid 学习路径图与按读者场景的使用说明
+- 覆盖 LLM 推理、KV Cache、缓存、路由、RAG、Agent、多智能体、安全、评测、成本优化等主题
+- 每节为初学者写作，术语先解释后使用，并链接到详细深入博客
+- 提供分步面试解题框架与真实案例研究
+- 含 mermaid 流程图的学习路径
 
 ## 适用场景
 
-- 准备 AI System Design 面试
-- 后端工程师转型构建 AI 产品时补齐系统设计知识
-- 把模型推向生产前学习推理、缓存与成本优化
-- 为团队梳理 AI 系统的护栏、评测与可观测性方案
+- 准备 AI System Design 或 AI Engineer 岗位面试
+- 软件工程师转入 AI 工程方向学习系统设计知识
+- 了解生产级 AI 产品（GPU、推理服务器、向量库、网关）的架构组成
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L48: In this guide, we will learn about AI System Design, the discipline of putting GPUs, inference servers, caches, vec
-> L52: This guide is everything we need in one place. We start with the basics like tokens and the inference server, build
-> L105: - **Interviews:** a step-by-step framework to solve any AI System Design problem, real-world case studies, and com
+> L5: **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, a
+> L87: In this AI System Design guide, we will learn:
+> L109: - If we are new to AI System Design, we read it from top to bottom. Each section builds on top of the previous one
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3176cf1cf75b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `78d50c738266` · [字段定义](../../DATASET.md)*

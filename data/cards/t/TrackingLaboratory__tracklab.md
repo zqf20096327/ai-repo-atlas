@@ -1,6 +1,6 @@
 # TrackingLaboratory/tracklab
 
-⭐ 259 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/TrackingLaboratory/tracklab) · [官网](https://trackinglaboratory.github.io/tracklab/) · 组织维护
+⭐ 260 · Python · MIT · 推送 2026-05-01 · [GitHub](https://github.com/TrackingLaboratory/tracklab) · [官网](https://trackinglaboratory.github.io/tracklab/) · 组织维护
 
 **多目标（bbox/姿态）跟踪研究框架，模块化检测-ReID-跟踪流水线**
 

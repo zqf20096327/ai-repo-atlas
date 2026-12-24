@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **给 Claude Code 装上组织化开发流程的元框架**
 

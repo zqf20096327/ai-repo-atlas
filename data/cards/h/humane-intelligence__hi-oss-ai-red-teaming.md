@@ -1,6 +1,6 @@
 # humane-intelligence/hi-oss-ai-red-teaming
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/humane-intelligence/hi-oss-ai-red-teaming) · [官网](https://humane-intelligence.org) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/humane-intelligence/hi-oss-ai-red-teaming) · [官网](https://humane-intelligence.org) · 组织维护
 
 **面向人类红队测试的 AI 模型评测平台（Web 应用）**
 

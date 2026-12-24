@@ -1,6 +1,6 @@
 # bug-ops/zeph
 
-⭐ 74 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
+⭐ 75 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bug-ops/zeph) · [官网](https://bug-ops.github.io/zeph/) · 组织维护
 
 **面向长时任务的本地/云端记忆优先 AI agent，单 Rust 二进制**
 

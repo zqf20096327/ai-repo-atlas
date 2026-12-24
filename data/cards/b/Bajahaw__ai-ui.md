@@ -1,6 +1,6 @@
 # Bajahaw/ai-ui
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Bajahaw/ai-ui) · [官网](https://bajahaw.com/blogs/better-ai-chat.html) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Bajahaw/ai-ui) · [官网](https://bajahaw.com/blogs/better-ai-chat.html) · 个人维护
 
 **自托管的轻量多用户 AI 聊天界面**
 

@@ -1,6 +1,6 @@
 # simonkurtz-MSFT/drawio-mcp-server
 
-⭐ 84 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/simonkurtz-MSFT/drawio-mcp-server) · 个人维护
+⭐ 83 · TypeScript · MIT · 推送 2026-05-15 · [GitHub](https://github.com/simonkurtz-MSFT/drawio-mcp-server) · 个人维护
 
 **供 AI 客户端生成 Draw.io 图表的 MCP 服务器**
 

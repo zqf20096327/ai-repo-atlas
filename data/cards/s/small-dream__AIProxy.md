@@ -1,6 +1,6 @@
 # small-dream/AIProxy
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/small-dream/AIProxy) · [官网](https://github.com/small-dream/AIProxy) · 个人维护 · 中文 README
+⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/small-dream/AIProxy) · [官网](https://github.com/small-dream/AIProxy) · 个人维护 · 中文 README
 
 **给开发者的开源桌面抓包工具，支持 AI Agent 经 MCP 分析会话**
 

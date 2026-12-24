@@ -1,6 +1,6 @@
 # mmiscool/aiCoder
 
-⭐ 198 · JavaScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/mmiscool/aiCoder) · [官网](https://www.npmjs.com/package/aicodertool) · 个人维护
+⭐ 197 · JavaScript · MIT · 推送 2026-05-08 · [GitHub](https://github.com/mmiscool/aiCoder) · [官网](https://www.npmjs.com/package/aicodertool) · 个人维护
 
 **面向 JavaScript 的 AI 编码助手：本地 Web UI 合并 LLM 代码片段**
 

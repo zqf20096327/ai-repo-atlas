@@ -1,6 +1,6 @@
 # selfimproving-agent/Awesome-Self-Improving-Agents
 
-⭐ 696 · TeX · MIT · 推送 2026-12-23 · [GitHub](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) · [官网](https://selfimproving-agent.github.io/) · 组织维护
+⭐ 698 · TeX · MIT · 推送 2026-12-23 · [GitHub](https://github.com/selfimproving-agent/Awesome-Self-Improving-Agents) · [官网](https://selfimproving-agent.github.io/) · 组织维护
 
 **自改进智能体论文资源清单，服务 Agent 研究者**
 

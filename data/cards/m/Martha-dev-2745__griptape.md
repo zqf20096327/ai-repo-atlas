@@ -1,6 +1,6 @@
 # Martha-dev-2745/griptape
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Martha-dev-2745/griptape) · [官网](https://martha-dev-2745.github.io/griptape/) · 组织维护
+⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Martha-dev-2745/griptape) · [官网](https://martha-dev-2745.github.io/griptape/) · 组织维护
 
 **面向 Windows 10/11 开发者的 Python AI agent 与工作流框架**
 

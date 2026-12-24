@@ -1,6 +1,6 @@
 # data3oil/factory-ontology
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/data3oil/factory-ontology) · 组织维护 · 中文 README
 
 **中小企业把台账/MES/ERP 数据变成可自然语言问答的知识图谱**
 

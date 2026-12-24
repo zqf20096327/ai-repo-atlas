@@ -1,6 +1,6 @@
 # Alexandre-Delplanque/HerdNet
 
-⭐ 58 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Alexandre-Delplanque/HerdNet) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Alexandre-Delplanque/HerdNet) · 个人维护
 
 **面向非洲哺乳动物的航拍图像检测与计数深度学习模型**
 

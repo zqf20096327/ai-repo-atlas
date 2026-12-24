@@ -1,6 +1,6 @@
 # lllq-123/phone-for-ai
 
-⭐ 33 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/lllq-123/phone-for-ai) · 个人维护 · 中文 README
+⭐ 34 · Java · MIT · 推送 2026-11-21 · [GitHub](https://github.com/lllq-123/phone-for-ai) · 个人维护 · 中文 README
 
 **把闲置安卓手机变成 AI agent 可远程操作的工具**
 

@@ -1,16 +1,16 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 1,047 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 1,062 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
-**把 Gemini 网页/AI Studio 订阅变成本地编码 agent 的 Chrome 扩展**
+**Chrome 扩展：把 Gemini Web/AI Studio 订阅接入本地 MCP 编码代理**
 
-基于 MCP SuperAssistant v0.7.3 的社区增强分支，以 Chrome 扩展 + 本地代理形式将 Gemini Web 与 Google AI Studio 聊天接入本地项目与 MCP 服务器，复用现有订阅额度而不产生额外 API 账单。机制上支持批量与并发工具调用（含 >60s 长调用）、阻断历史消息重放、Compact 指令与可选 RTK 输出压缩、工具卡片图片附件、简中/英文界面切换。预构建 .zip 无需 Git/pnpm 即可加载；源码构建需另行参考指南。
+基于 MCP SuperAssistant v0.7.3 的社区增强分支，以 Chrome 扩展 + 本地代理形式运行：将用户已有的 Gemini Web / Google AI Studio 订阅连接到本地项目，通过 MCP 服务器读写文件、运行构建与测试，并自动执行多轮工具调用循环。针对 Gemini/AI Studio 做了批量并发与慢调用合并、历史回放拦截、跨会话结果隔离等处理；提供中英双语 UI、WebCodex 集成与可选 RTK 输出压缩。预构建 .zip 安装，无需源码构建；需自行准备 mcp-config.json 并启动上游本地代理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 复用 Gemini Web / AI Studio 订阅与免费额度，零额外 API 账单
-- 多轮自动工具调用循环：批量并发、阻断历史重放、编辑时中止自动提交
-- 零构建 .zip 安装，兼容任意标准 MCP 服务器，提供 Windows/macOS/Linux 启动脚本接入 WebCodex
-- 工具结果图片自动附件（PNG/JPEG/WebP，≤4 MiB/图）与 RTK 终端输出压缩
+- 通过 WebCodex 或任意标准 MCP 服务器直接读写本地项目并运行 shell 命令
+- 多轮自动工具循环：批量并发与超 60 秒调用、防止历史回放与自动提交卡死
+- 内置 Compact 指令与可选 RTK 压缩以减少上下文占用
+- 中英双语 UI、最多 50 个自定义指令预设跨标签页同步
 
 ## 适用场景
 
-- 用现有 Gemini 订阅让 AI 直接读写本地代码、跑构建和测试
-- 在 AI Studio Build/Apps 工作区中使用自动多轮工具循环
-- 通过 WebCodex 把本地项目文件夹暴露为 MCP 工具供网页聊天调用
-- 需要中英双语界面的 MCP 浏览器接入方案
+- 用已有的 Gemini 订阅做本地编码循环：读码→改文件→跑构建测试→回填结果
+- 让 Gemini / AI Studio 网页聊天直接操作本地代码库
+- 在不额外支付 API 账单的情况下接入任意本地 MCP 服务器
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L7:  Turn your Google AI Studio and Gemini Web subscription into a hands-free local AI coding agent with zero API-billin
 > L23: **MCP SuperAssistant G** is a community-enhanced Chrome extension (based on MCP SuperAssistant v0.7.3) that plugs a
+> L97: Web AI (Gemini / AI Studio) ←→ Browser Extension ←→ Local Proxy (SSE) ←→ WebCodex (Local Projects)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f416660964c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `82b1d1ef81a1` · [字段定义](../../DATASET.md)*

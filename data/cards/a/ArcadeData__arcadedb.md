@@ -1,6 +1,6 @@
 # ArcadeData/arcadedb
 
-⭐ 1,317 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ArcadeData/arcadedb) · [官网](https://arcadedb.com) · 组织维护
+⭐ 1,317 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ArcadeData/arcadedb) · [官网](https://arcadedb.com) · 组织维护
 
 **面向开发者的多模型 DBMS：一库支持图/文档/向量/时序**
 

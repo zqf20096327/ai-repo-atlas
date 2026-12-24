@@ -1,6 +1,6 @@
 # fideus-labs/KonfAI
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fideus-labs/KonfAI) · [官网](https://fideus-labs.github.io/KonfAI/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fideus-labs/KonfAI) · [官网](https://fideus-labs.github.io/KonfAI/) · 组织维护
 
 **医疗影像 AI 的 YAML 声明式训练/推理引擎**
 

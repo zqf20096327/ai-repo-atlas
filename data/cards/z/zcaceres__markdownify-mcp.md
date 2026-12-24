@@ -1,6 +1,6 @@
 # zcaceres/markdownify-mcp
 
-⭐ 3,014 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zcaceres/markdownify-mcp) · 个人维护
+⭐ 3,015 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/zcaceres/markdownify-mcp) · 个人维护
 
 **MCP 服务器：把文件/网页/Git 仓库转换为 Markdown**
 

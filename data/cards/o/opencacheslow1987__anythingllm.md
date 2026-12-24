@@ -1,6 +1,6 @@
 # opencacheslow1987/anythingllm
 
-⭐ 55 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/opencacheslow1987/anythingllm) · [官网](https://opencacheslow1987.github.io/anythingllm/) · 个人维护
+⭐ 176 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/opencacheslow1987/anythingllm) · [官网](https://opencacheslow1987.github.io/anythingllm/) · 个人维护
 
 **给部署私有 AI 助手的团队：文档问答工作台参考页**
 

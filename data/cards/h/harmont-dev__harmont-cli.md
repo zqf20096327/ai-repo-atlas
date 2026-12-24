@@ -1,6 +1,6 @@
 # harmont-dev/harmont-cli
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/harmont-dev/harmont-cli) · [官网](https://harmont.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 Python 定义 CI/CD 流水线的命令行工具，可本地 Docker 或云端运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

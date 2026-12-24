@@ -1,6 +1,6 @@
 # DicSeek/gemlatch
 
-⭐ 521 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
+⭐ 531 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DicSeek/gemlatch) · 个人维护 · 中文 README
 
 **把 Gemini 网页端变成编码 Agent 的 MCP 网关**
 

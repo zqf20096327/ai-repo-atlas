@@ -1,6 +1,6 @@
 # artcc/openclient-llm
 
-⭐ 46 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
+⭐ 47 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
 **苹果平台原生 AI 聊天客户端：本地离线或自建服务器运行 LLM**
 

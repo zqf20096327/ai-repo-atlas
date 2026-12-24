@@ -1,6 +1,6 @@
 # DhanushNehru/Ultimate-AI-Resources
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DhanushNehru/Ultimate-AI-Resources) · [官网](https://dhanushnehru.github.io/Ultimate-AI-Resources) · 个人维护
 
 **面向 AI 学习者与开发者的 500+ 资源聚合清单**
 

@@ -1,6 +1,6 @@
 # sabit-ekin/ml-to-genai
 
-⭐ 3 · HTML · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sabit-ekin/ml-to-genai) · [官网](https://sabit-ekin.github.io/ml-to-genai/) · 组织维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sabit-ekin/ml-to-genai) · [官网](https://sabit-ekin.github.io/ml-to-genai/) · 组织维护
 
 **机器学习到生成式 AI 的开源互动课程笔记与幻灯片**
 

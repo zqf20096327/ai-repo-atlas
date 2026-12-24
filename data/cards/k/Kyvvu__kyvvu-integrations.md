@@ -1,6 +1,6 @@
 # Kyvvu/kyvvu-integrations
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kyvvu/kyvvu-integrations) · [官网](https://www.kyvvu.com) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kyvvu/kyvvu-integrations) · [官网](https://www.kyvvu.com) · 组织维护
 
 **为 AI agent 框架接入 Kyvvu 策略引擎的安全集成库**
 

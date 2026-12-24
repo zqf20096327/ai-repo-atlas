@@ -1,6 +1,6 @@
 # Wilson1030/RigLock
 
-⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Wilson1030/RigLock) · [官网](https://wilson1030.github.io/RigLock/) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wilson1030/RigLock) · [官网](https://wilson1030.github.io/RigLock/) · 个人维护
 
 **为编码 agent 提供 8 层编排与 0-token Git 护栏的本地工具**
 

@@ -1,6 +1,6 @@
 # nuxt/nuxt-evals
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nuxt/nuxt-evals) · [官网](https://nuxt.com/evals) · 组织维护
 
 **测试 AI 模型 Nuxt 编码能力的评测集与自动化跑板工具**
 

@@ -1,6 +1,6 @@
 # snaglet-org/snaglet
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/snaglet-org/snaglet) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/snaglet-org/snaglet) · 组织维护
 
 **本地优先的桌面工作区：与 AI agent 共享文档、表格与线程**
 

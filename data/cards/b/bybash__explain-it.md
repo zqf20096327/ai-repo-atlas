@@ -1,6 +1,6 @@
 # bybash/explain-it
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bybash/explain-it) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bybash/explain-it) · 个人维护
 
 **把流程描述生成为等距风格解说视频的自托管工具，自带配音与字幕**
 

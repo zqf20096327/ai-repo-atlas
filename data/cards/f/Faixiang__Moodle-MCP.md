@@ -1,6 +1,6 @@
 # Faixiang/Moodle-MCP
 
-⭐ 211 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护 · 中文 README
+⭐ 212 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/Faixiang/Moodle-MCP) · 个人维护 · 中文 README
 
 **Moodle 的零依赖 MCP 服务器：让 AI 代理读取作业、测验与文件**
 

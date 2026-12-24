@@ -1,6 +1,6 @@
 # amd/gaia
 
-⭐ 1,686 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
+⭐ 1,686 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/amd/gaia) · [官网](https://github.com/amd/gaia) · 组织维护
 
 **AMD 开源本地 AI agent 框架与 SDK，可在 PC 上构建运行本地智能体**
 

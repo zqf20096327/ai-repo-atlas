@@ -1,6 +1,6 @@
 # compoodment/agent-group-interface
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/compoodment/agent-group-interface) · [官网](https://agi.putment.com/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/compoodment/agent-group-interface) · [官网](https://agi.putment.com/) · 个人维护
 
 **终端里的人与编码 agent 群聊界面**
 

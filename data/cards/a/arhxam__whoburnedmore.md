@@ -1,6 +1,6 @@
 # arhxam/whoburnedmore
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/arhxam/whoburnedmore) · [官网](https://whoburnedmore.com) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arhxam/whoburnedmore) · [官网](https://whoburnedmore.com) · 个人维护
 
 **统计 AI 编码代理 token 消耗并提交公共排行榜的 CLI**
 

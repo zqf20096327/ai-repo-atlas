@@ -1,6 +1,6 @@
 # KernelTuner/kernel_tuner
 
-⭐ 431 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/KernelTuner/kernel_tuner) · [官网](https://kerneltuner.github.io/kernel_tuner/) · 组织维护
+⭐ 431 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/KernelTuner/kernel_tuner) · [官网](https://kerneltuner.github.io/kernel_tuner/) · 组织维护
 
 **面向 GPU 开发者的内核自动调优工具库**
 

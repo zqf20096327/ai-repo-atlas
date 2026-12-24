@@ -1,6 +1,6 @@
 # noahgift/socialpowernba
 
-⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/socialpowernba) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
+⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/socialpowernba) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
 
 **NBA 社交影响力与赛场表现的数据分析 notebook 集**
 

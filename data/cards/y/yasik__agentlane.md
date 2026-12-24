@@ -1,6 +1,6 @@
 # yasik/agentlane
 
-⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yasik/agentlane) · [官网](https://agentlane.build) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yasik/agentlane) · [官网](https://agentlane.build) · 个人维护
 
 **给 AI agent 提供持久身份、收件箱与状态的运行时框架**
 

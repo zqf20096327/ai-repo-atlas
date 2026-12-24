@@ -1,6 +1,6 @@
 # alisolphp/LearnHub
 
-⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-03 · [GitHub](https://github.com/alisolphp/LearnHub) · [官网](https://LearnHubAI.github.io) · 个人维护
+⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alisolphp/LearnHub) · [官网](https://LearnHubAI.github.io) · 个人维护
 
 **250+ 篇技术摘要库，配合 AI 聊天机器人教学、刷卡与测验**
 

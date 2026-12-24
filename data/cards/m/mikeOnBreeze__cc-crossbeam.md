@@ -1,6 +1,6 @@
 # mikeOnBreeze/cc-crossbeam
 
-⭐ 303 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mikeOnBreeze/cc-crossbeam) · [官网](https://www.crossbeam-permits.com) · 个人维护
+⭐ 302 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mikeOnBreeze/cc-crossbeam) · [官网](https://www.crossbeam-permits.com) · 个人维护
 
 **面向城市与建造方的 AI 建筑许可图纸审查系统**
 

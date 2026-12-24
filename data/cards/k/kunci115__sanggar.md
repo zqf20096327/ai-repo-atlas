@@ -1,6 +1,6 @@
 # kunci115/sanggar
 
-⭐ 25 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
 
 **让 Mac 用户从一句话生成本地旁白竖版影片的工作室**
 

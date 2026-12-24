@@ -1,6 +1,6 @@
 # nimcap/nimcap-screenshot
 
-⭐ 42 · C# · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nimcap/nimcap-screenshot) · [官网](https://jietu.nimcap.com/) · 个人维护 · 中文 README
+⭐ 43 · C# · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/nimcap/nimcap-screenshot) · [官网](https://jietu.nimcap.com/) · 个人维护 · 中文 README
 
 **Windows 离线截图工具：截图标注贴图录屏加本地 OCR/翻译/抠图**
 

@@ -1,6 +1,6 @@
 # starcat-app/Starcat
 
-⭐ 238 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/starcat-app/Starcat) · [官网](https://starcat.ink) · 个人维护 · 中文 README
+⭐ 239 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/starcat-app/Starcat) · [官网](https://starcat.ink) · 个人维护 · 中文 README
 
 **macOS 原生 GitHub Stars 管理器与本地 RAG 知识库**
 

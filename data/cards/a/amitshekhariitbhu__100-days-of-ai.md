@@ -1,6 +1,6 @@
 # amitshekhariitbhu/100-days-of-ai
 
-⭐ 86 · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amitshekhariitbhu/100-days-of-ai) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 86 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/100-days-of-ai) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **百天 AI 概念学习路线：每天一篇博客读透一个概念**
 

@@ -1,6 +1,6 @@
 # LinhNet1992/runpod-cli
 
-⭐ 56 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/LinhNet1992/runpod-cli) · [官网](https://linhnet1992.github.io/runpod-cli/) · 个人维护
+⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LinhNet1992/runpod-cli) · [官网](https://linhnet1992.github.io/runpod-cli/) · 个人维护
 
 **面向 ML 工程师的 Runpod GPU 云命令行管理工具**
 

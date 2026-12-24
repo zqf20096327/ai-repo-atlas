@@ -1,10 +1,10 @@
 # ZhiningLiu1998/awesome-machine-learning-resources
 
-⭐ 857 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
+⭐ 857 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/ZhiningLiu1998/awesome-machine-learning-resources) · 个人维护 · 中文 README
 
-**机器学习各主题的 awesome 资源清单汇总（380+ 条）**
+**机器学习/深度学习各主题资源清单的汇总目录**
 
-汇总机器学习/深度学习各主题的 awesome 资源列表的清单仓库，2021 年 12 月收录 380+ 条目，按学习范式（半监督、自监督、对比、表征、度量、强化、迁移学习等）分类组织，条目类型包括资源列表、论文集、教程、代码库与库，并标注停更 12 个月以上的条目。提供英文与中文两个版本，目标读者为入门者、研究者与工程师。
+按主题组织的机器学习资源清单汇总（awesome list of lists），截至 2021 年 12 月收录 380+ 条目，覆盖学习范式（半监督/自监督/对比/表征/度量/强化/迁移学习）等主题，每条按 [List]/[Library]/[Tutorial]/[Code Collection] 分类并附一句话说明；用 ⚠️ 标记超过 12 个月未更新的清单，提供中英双语版本，通过 issue/PR 接受社区更正与补充。面向初学者、研究人员与工程师等不同读者组织内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 380+ 条目覆盖半监督/自监督/对比/度量/强化/迁移学习等主题
-- 中英文双语版本
-- 标注 ⚠️ 停更 12+ 个月的条目
-- 条目区分 List/Library/Tutorial/Code Collection 类型
+- 380+ 条目（2021 年 12 月）按 ML/DL 主题分类组织
+- 条目标注类型（清单/库/教程/代码集）与 inactive 状态
+- 提供中英双语 README
+- 通过 issue/PR 接受社区更正与补充
 
 ## 适用场景
 
-- 入门者了解机器学习各分支与最新进展
-- 研究者追踪新的机器学习研究方向
-- 工程师查找解决实际问题的教程与库
+- 入门机器学习时了解各分支方向及对应学习资料
+- 研究人员查找某一子主题（如自监督学习）的论文清单
+- 工程师寻找解决实际问题的教程和库
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L27: **A curated list of curated lists of awesome resources across various machine learning and deep learning topics.**
-> L29: **With 380+ items (Dec 2021), this repository aims to:**
+> L30: - **help `beginners` understand the branches and latest developments in machine learning;**
+> L37: - **Mark:** ⚠️ indicates **`inactive`**, i.e., the corresponding list has stopped updating (for 12+ months), but ca
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `3304c3350f91` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b96d590765ed` · [字段定义](../../DATASET.md)*

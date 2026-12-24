@@ -1,6 +1,6 @@
 # awslabs/fullstack-solution-template-for-agentcore
 
-⭐ 615 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/awslabs/fullstack-solution-template-for-agentcore) · [官网](https://aws.amazon.com/bedrock/agentcore/) · 组织维护
+⭐ 616 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/awslabs/fullstack-solution-template-for-agentcore) · [官网](https://aws.amazon.com/bedrock/agentcore/) · 组织维护
 
 **在 AWS Bedrock AgentCore 上快速部署全栈 agent 应用的模板**
 

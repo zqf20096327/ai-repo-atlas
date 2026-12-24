@@ -1,6 +1,6 @@
 # oskar26/hain
 
-⭐ 11 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
+⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
 
 **Android 端完全本地运行的隐私 AI 聊天助手**
 

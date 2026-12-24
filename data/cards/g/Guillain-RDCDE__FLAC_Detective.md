@@ -1,6 +1,6 @@
 # Guillain-RDCDE/FLAC_Detective
 
-⭐ 29 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Guillain-RDCDE/FLAC_Detective) · [官网](https://pypi.org/project/flac-detective/) · 个人维护
 
 **检测伪装成无损格式的有损转码音乐文件**
 

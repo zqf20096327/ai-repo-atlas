@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **AI 可感知的跨语言模块治理标准库**
 

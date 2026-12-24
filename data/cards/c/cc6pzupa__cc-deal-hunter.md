@@ -1,6 +1,6 @@
 # cc6pzupa/cc-deal-hunter
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/cc6pzupa/cc-deal-hunter) · [官网](https://wool.eshop.us.ci) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cc6pzupa/cc-deal-hunter) · [官网](https://wool.eshop.us.ci) · 个人维护 · 中文 README
 
 **给 AI agent 装的薅羊毛技能：发现、核对、去重并自动领优惠**
 

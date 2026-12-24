@@ -1,6 +1,6 @@
 # MockingbirdSqueeze/LLM-VRAM-Quant-Calculator
 
-⭐ 19 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MockingbirdSqueeze/LLM-VRAM-Quant-Calculator) · 个人维护
+⭐ 13 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/MockingbirdSqueeze/LLM-VRAM-Quant-Calculator) · 个人维护
 
 **Windows 本地 LLM 显存与上下文长度计算工具**
 

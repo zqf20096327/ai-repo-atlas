@@ -1,6 +1,6 @@
 # supercli-site/xiaobai-kanban
 
-⭐ 710 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/supercli-site/xiaobai-kanban) · [官网](https://xiaobai.supercli.site) · 个人维护 · 中文 README
+⭐ 587 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/supercli-site/xiaobai-kanban) · [官网](https://xiaobai.supercli.site) · 个人维护 · 中文 README
 
 **零基础中文用户的 AI 编程 Agent 入门教程与工具导航**
 

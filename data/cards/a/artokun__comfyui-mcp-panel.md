@@ -1,6 +1,6 @@
 # artokun/comfyui-mcp-panel
 
-⭐ 153 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/artokun/comfyui-mcp-panel) · [官网](https://comfyui-mcp.artokun.io/docs/panel) · 组织维护 · 中文 README
+⭐ 153 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/artokun/comfyui-mcp-panel) · [官网](https://comfyui-mcp.artokun.io/docs/panel) · 组织维护 · 中文 README
 
 **嵌入 ComfyUI 侧边栏的 AI agent 面板，用自然语言操控画布**
 

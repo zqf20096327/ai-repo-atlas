@@ -1,6 +1,6 @@
 # shermanko/FullGram
 
-⭐ 5 · Swift · 推送 2026-12-10 · [GitHub](https://github.com/shermanko/FullGram) · [官网](https://fullgram.vercel.app) · 个人维护
+⭐ 6 · Swift · 推送 2026-12-10 · [GitHub](https://github.com/shermanko/FullGram) · [官网](https://fullgram.vercel.app) · 个人维护
 
 **iOS 第三方 Telegram 客户端：隐身模式、隐私与插件扩展**
 

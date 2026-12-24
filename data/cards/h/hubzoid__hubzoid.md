@@ -1,6 +1,6 @@
 # hubzoid/hubzoid
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hubzoid/hubzoid) · [官网](https://hubzoid.com) · 组织维护
 
 **团队内部 AI agent 平台：知识规则文件化，复用于聊天/工作流/MCP**
 

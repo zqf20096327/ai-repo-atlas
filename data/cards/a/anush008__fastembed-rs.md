@@ -1,10 +1,10 @@
 # anush008/fastembed-rs
 
-⭐ 1,076 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
+⭐ 1,077 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/anush008/fastembed-rs) · [官网](https://docs.rs/fastembed) · 个人维护
 
-**Rust 库：本地生成文本/图像向量嵌入与重排序**
+**Rust 本地向量嵌入与重排序库**
 
-以 Rust crate 形式提供本地嵌入与重排序能力：默认基于 ONNX 运行时（ort）推理，配合 Hugging Face tokenizers 做编码，同步调用无需 Tokio 运行时。支持 30+ 文本嵌入模型、稀疏嵌入、图像嵌入（CLIP 等）与 4 个重排模型，部分模型提供量化版本；另有 qwen3/nomic-v2-moe/bert-text/embeddinggemma-2 等 feature 开启的 candle 后端，可通过 Metal/CUDA/DirectML 指定设备。模型首次使用时下载并缓存，支持从本地模型文件加载。安装为 cargo add fastembed。
+Rust 库，用于在本地生成向量嵌入并执行重排序：支持文本/图像/稀疏嵌入与候选重排序，基于 ort 做 ONNX 推理、Hugging Face tokenizers 做编码，同步调用无需 Tokio 运行时。内置相似度搜索辅助函数，大规模语料可推送到 Qdrant 等向量引擎。面向 Rust 开发者构建检索/检索增强生成场景。通过 cargo 安装，模型首次使用时下载并缓存，支持量化模型、本地模型文件加载，以及 metal/cuda/directml 等执行后端。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 文本/稀疏/图像嵌入与候选重排序四类能力，含 30+ 支持模型列表
-- 基于 ort 的 ONNX 推理，支持 Metal/CUDA/DirectML 与自动设备选择
-- 模型下载后缓存运行，可用 try_new_from_user_defined 加载本地模型文件
-- 内置 similarity 模块做余弦相似度与 top_k 内存检索
+- 本地生成文本/图像/稀疏向量嵌入，无需外部 API
+- 支持 4 组重排序模型与内置 cosine_similarity/top_k 相似度搜索
+- 多种量化模型版本，支持 GGUF 量化权重加载
+- 可选 metal/CUDA/DirectML/CoreML 执行后端与自动设备选择
 
 ## 适用场景
 
-- 在 Rust 项目中为 RAG 流程生成文本向量
-- 为图文检索生成图像与文本嵌入
+- 为 RAG 管道在本地生成文本与图像向量嵌入
 - 对检索候选做本地重排序
-- 受限网络下通过 HF_ENDPOINT 镜像下载模型
+- 受限网络环境下用 HF_ENDPOINT 镜像下载模型
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L2:  Rust library for generating vector embeddings, reranking locally!
 > L8: - Uses @pykeio/ort for performant ONNX inference.
-> L17: ## Supported Models
+> L97: cargo add fastembed
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f1fa0f44c657` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bd2dadddf5d7` · [字段定义](../../DATASET.md)*

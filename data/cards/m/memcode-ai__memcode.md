@@ -1,6 +1,6 @@
 # memcode-ai/memcode
 
-⭐ 23 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/memcode-ai/memcode) · [官网](https://memcode.ai/docs) · 组织维护
+⭐ 23 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/memcode-ai/memcode) · [官网](https://memcode.ai/docs) · 组织维护
 
 **给开发者的带持久仓库记忆的编码 Agent CLI**
 

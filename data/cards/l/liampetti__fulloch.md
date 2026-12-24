@@ -1,6 +1,6 @@
 # liampetti/fulloch
 
-⭐ 178 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liampetti/fulloch) · 个人维护
+⭐ 179 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liampetti/fulloch) · 个人维护
 
 **全本地家庭语音助手：离线对话控制家居、笔记与搜索**
 

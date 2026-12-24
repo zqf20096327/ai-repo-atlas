@@ -1,6 +1,6 @@
 # joey114132/ai-engineering-roadmap-guide
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/joey114132/ai-engineering-roadmap-guide) · [官网](https://ai-engineering-from-scratch.robotics-site.workers.dev) · 个人维护
+⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/joey114132/ai-engineering-roadmap-guide) · [官网](https://ai-engineering-from-scratch.robotics-site.workers.dev) · 个人维护
 
 **英韩双语 AI 工程可视化课程：56 课从数学基础到上线**
 

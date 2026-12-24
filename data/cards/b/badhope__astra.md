@@ -1,6 +1,6 @@
 # badhope/astra
 
-⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/badhope/astra) · [官网](https://xingji.badhope.top) · 个人维护 · 中文 README
+⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/badhope/astra) · [官网](https://astra.badhope.top) · 个人维护 · 中文 README
 
 **自托管 AI 网关与 Agent 工作区：统一密钥、模型市场与多步任务**
 

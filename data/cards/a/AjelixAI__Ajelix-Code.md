@@ -1,6 +1,6 @@
 # AjelixAI/Ajelix-Code
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AjelixAI/Ajelix-Code) · [官网](https://console.ajelix.com) · 组织维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AjelixAI/Ajelix-Code) · [官网](https://console.ajelix.com) · 组织维护
 
 **本地优先的 Rust 桌面 AI 编码 Agent，可接本地模型**
 

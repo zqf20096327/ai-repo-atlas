@@ -1,6 +1,6 @@
 # eclypse-org/flypse
 
-⭐ 26 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/eclypse-org/flypse) · [官网](https://flypse.readthedocs.io) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eclypse-org/flypse) · [官网](https://flypse.readthedocs.io) · 组织维护
 
 **云边连续体联邦学习实验仿真库**
 

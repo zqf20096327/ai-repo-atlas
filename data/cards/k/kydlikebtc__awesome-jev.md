@@ -1,6 +1,6 @@
 # kydlikebtc/awesome-jev
 
-⭐ 127 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
+⭐ 82 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
 
 **Jev 决策模型生态的产品发布榜与调用案例索引**
 

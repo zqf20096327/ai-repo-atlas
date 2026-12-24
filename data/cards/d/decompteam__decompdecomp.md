@@ -1,6 +1,6 @@
 # decompteam/decompdecomp
 
-⭐ 296 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
+⭐ 297 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
 
 **AI agent 把你拥有的游戏反编译为可字节级重建的 C/C++**
 

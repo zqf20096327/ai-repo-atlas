@@ -1,6 +1,6 @@
 # ziuus/goroute
 
-⭐ 10 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ziuus/goroute) · [官网](https://goroute-website.vercel.app/) · 个人维护
 
 **面向编码代理的单二进制 LLM 网关与多账户路由器**
 

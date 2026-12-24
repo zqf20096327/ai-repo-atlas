@@ -1,6 +1,6 @@
 # cawcut/vn-design
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cawcut/vn-design) · [官网](https://www.vlognow.me) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cawcut/vn-design) · [官网](https://www.vlognow.me) · 个人维护
 
 **让 AI agent 在 VN 剪辑软件中生成可编辑视频项目的开源技能**
 

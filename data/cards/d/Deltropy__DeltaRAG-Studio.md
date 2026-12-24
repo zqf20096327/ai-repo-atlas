@@ -1,6 +1,6 @@
 # Deltropy/DeltaRAG-Studio
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Deltropy/DeltaRAG-Studio) · [官网](https://studio.deltropy.com) · 个人维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Deltropy/DeltaRAG-Studio) · [官网](https://studio.deltropy.com) · 个人维护 · 中文 README
 
 **面向频繁修订文档的知识引擎：确定性增量摄取与双时态检索**
 

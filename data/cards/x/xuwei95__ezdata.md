@@ -1,6 +1,6 @@
 # xuwei95/ezdata
 
-⭐ 296 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/xuwei95/ezdata) · [官网](http://www.ezdata.cloud) · 个人维护 · 中文 README
+⭐ 296 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xuwei95/ezdata) · [官网](http://www.ezdata.cloud) · 个人维护 · 中文 README
 
 **AI 原生数据平台：数据集成调度 + 每源 RAG 知识库 + Agent 查询分析**
 

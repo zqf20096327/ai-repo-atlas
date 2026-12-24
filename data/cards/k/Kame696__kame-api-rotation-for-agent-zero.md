@@ -1,6 +1,6 @@
 # Kame696/kame-api-rotation-for-agent-zero
 
-⭐ 31 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
 **为 Agent Zero 提供 API key 轮换的插件，聚合多 key 应对限流**
 

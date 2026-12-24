@@ -1,6 +1,6 @@
 # lobehub/acceptance
 
-⭐ 110 · JavaScript · Apache-2.0 · 推送 2026-11-28 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
+⭐ 110 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lobehub/acceptance) · [官网](https://lobehub.com/acceptance) · 组织维护
 
 **为 AI Agent 产出做验收测试：生成检查项并附证据报告**
 

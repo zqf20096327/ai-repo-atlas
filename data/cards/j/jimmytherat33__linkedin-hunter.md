@@ -1,6 +1,6 @@
 # jimmytherat33/linkedin-hunter
 
-⭐ 9 · JavaScript · 推送 2026-12-14 · [GitHub](https://github.com/jimmytherat33/linkedin-hunter) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者的 LinkedIn 一键批量投递与骗局识别扩展**
 

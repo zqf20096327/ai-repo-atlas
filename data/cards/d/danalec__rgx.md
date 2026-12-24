@@ -1,6 +1,6 @@
 # danalec/rgx
 
-⭐ 35 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/danalec/rgx) · 个人维护
+⭐ 35 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/danalec/rgx) · 个人维护
 
 **读取 167 种文件内部文本的 ripgrep 兼容搜索 CLI**
 

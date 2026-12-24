@@ -1,6 +1,6 @@
 # HKUST-SAIL/tinyexp
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
 
 **单文件 CPU 深度学习实验集：一分钟理解算法原理**
 

@@ -1,6 +1,6 @@
 # DSXiangLi/tongren-acupuncture-mcp
 
-⭐ 3 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/DSXiangLi/tongren-acupuncture-mcp) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给针灸学习者的 3D 穴位 MCP App，装进 AI 对话框**
 

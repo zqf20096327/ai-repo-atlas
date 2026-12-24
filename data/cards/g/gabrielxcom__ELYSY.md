@@ -1,6 +1,6 @@
 # gabrielxcom/ELYSY
 
-⭐ 14 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/gabrielxcom/ELYSY) · [官网](https://gabrielx.com/open-source-mit-ai-tools/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/gabrielxcom/ELYSY) · [官网](https://gabrielx.com/open-source-mit-ai-tools/) · 个人维护
 
 **给音乐爱好者的本地歌词逐字卡拉OK同步工具**
 

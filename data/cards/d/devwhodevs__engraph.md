@@ -1,6 +1,6 @@
 # devwhodevs/engraph
 
-⭐ 175 · Rust · MIT · 推送 2026-05-27 · [GitHub](https://github.com/devwhodevs/engraph) · 个人维护
+⭐ 176 · Rust · MIT · 推送 2026-05-27 · [GitHub](https://github.com/devwhodevs/engraph) · 个人维护
 
 **把 Obsidian 库变成本地知识 API 供 AI agent 查询的 MCP 服务器**
 

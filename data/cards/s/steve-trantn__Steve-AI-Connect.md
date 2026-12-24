@@ -1,6 +1,6 @@
 # steve-trantn/Steve-AI-Connect
 
-⭐ 8 · PowerShell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
+⭐ 8 · PowerShell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/steve-trantn/Steve-AI-Connect) · 个人维护
 
 **把 ZWCAD/AutoCAD/ADSCivil 连到 Claude/ChatGPT/Gemini 的 MCP 连接器**
 

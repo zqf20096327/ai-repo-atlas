@@ -1,6 +1,6 @@
 # momokun7/xgrep
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/momokun7/xgrep) · [官网](https://crates.io/crates/xgrep-search) · 个人维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/momokun7/xgrep) · [官网](https://crates.io/crates/xgrep-search) · 个人维护
 
 **给开发者的三 gram 索引代码搜索引擎，内置 MCP 服务 AI 工具**
 

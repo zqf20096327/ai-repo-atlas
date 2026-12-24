@@ -1,6 +1,6 @@
 # quests-org/quests
 
-⭐ 470 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
+⭐ 470 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/quests-org/quests) · [官网](https://quests.dev) · 组织维护
 
 **本地运行的开源应用构建器：用任意 LLM 生成并运行应用**
 

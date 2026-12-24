@@ -1,6 +1,6 @@
 # kart-io/goagent
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kart-io/goagent) · [官网](https://pkg.go.dev/github.com/kart-io/goagent) · 组织维护 · 中文 README
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kart-io/goagent) · [官网](https://pkg.go.dev/github.com/kart-io/goagent) · 组织维护 · 中文 README
 
 **Go 服务用的可恢复、有预算、可观测的 AI Agent 执行内核**
 

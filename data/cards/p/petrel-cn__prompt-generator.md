@@ -1,6 +1,6 @@
 # petrel-cn/prompt-generator
 
-⭐ 48 · C# · MIT · 推送 2026-10-03 · [GitHub](https://github.com/petrel-cn/prompt-generator) · 个人维护 · 中文 README
+⭐ 49 · C# · MIT · 推送 2026-10-03 · [GitHub](https://github.com/petrel-cn/prompt-generator) · 个人维护 · 中文 README
 
 **中文/图片转英文绘图提示词的 Windows 单文件桌面工具**
 

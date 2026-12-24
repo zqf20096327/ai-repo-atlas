@@ -1,6 +1,6 @@
 # dondai44423/bladebro
 
-⭐ 578 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dondai44423/bladebro) · 个人维护
+⭐ 578 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dondai44423/bladebro) · 个人维护
 
 **供 AI agent 与终端驱动真实浏览器的 Rust MCP 驱动器**
 

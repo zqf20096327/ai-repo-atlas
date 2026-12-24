@@ -1,10 +1,10 @@
 # frgfm/torch-cam
 
-⭐ 2,309 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://frgfm.github.io/torch-cam/) · 个人维护 · 中文 README
+⭐ 2,309 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/frgfm/torch-cam) · [官网](https://frgfm.github.io/torch-cam/) · 个人维护
 
 **为 PyTorch 模型生成类激活图的可解释性库**
 
-基于 PyTorch hook 机制的类激活图提取库：包装用户的图像分类、检测、分割模型与文本决策模型，生成 13 种 CAM 方法（CAM、Grad-CAM 系列、Score-CAM 系列、EigenCAM、LeGrad、RefineCAM 等）的可视化热力图，并支持 ViT 的目标层自动解析与 token 贡献分析（TokenAblation/TokenIG）。仅 4 个运行时依赖（PyTorch、NumPy、Pillow、Matplotlib），内置忠实度指标（Average Drop、Increase in Confidence）。面向需要解释模型决策的 PyTorch 使用者，附带 Streamlit 演示应用与示例脚本。
+基于 PyTorch hook 机制的可解释性工具库：对图像分类、检测、分割模型及视觉语言模型生成 13 种 CAM 类激活图，对文本分类器提供 TokenAblation 与 TokenIG 两种 token 贡献分析方法。CNN 自动解析目标层，ViT 提供 LeGrad 与 reshape 变换；内置平均下降、置信度增量的忠实性指标；explain() 可生成可核验的 evidence bundle。以 Python 包发布，运行时仅依赖 PyTorch、NumPy、Pillow、Matplotlib 四项，另提供 Streamlit 演示应用与可视化脚本。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 13 种 CAM 方法，覆盖 CNN 与 Vision Transformer
-- 扩展到检测、分割、嵌入与文本分类的 token 归因（TokenAblation/TokenIG）
-- 内置忠实度指标：Average Drop 与 Increase in Confidence
-- explain() 输出可校验的 manifest 证据包，支持编码 agent 工作流
+- 13 种 CAM 方法覆盖 CNN、检测/分割与 VLM（EigenCAM、LeGrad、RefineCAM、TAM 等）
+- 文本决策模型分析：TokenAblation 与 TokenIG 输出带符号的 token 贡献图
+- 内置忠实性指标（average drop、increase in confidence、deletion/insertion）
+- explain() 生成 manifest 支撑的 evidence bundle，可供编码 agent 核验
 
 ## 适用场景
 
-- 调试分类器给出意外预测时定位关注的图像区域
-- 为论文或模型审计生成激活图可视化
-- 分析文本分类器中各 token 对决策的贡献
-- 比较多种 CAM 方法在同一图像上的表现
+- 调试分类模型为何给出某个预测结果
+- 为图像分类/检测/分割模型的输出生成可视化热力图
+- 分析文本分类器中各 token 对决策的影响
+- 对比多种 CAM 方法在同一图像上的表现
 
 ## 场景标签
 
- · 领域:深度学习/模型可解释性
+ · 领域:深度学习/可解释性工具
 
 ## 证据(README 行号)
 
 > L39: Explain PyTorch decisions: activation maps for image classifiers, detectors, segmenters and VLMs, and token contrib
+> L50: - **13 CAM methods plus VLM token maps**: from CAM and Grad-CAM to class-independent EigenCAM, LeGrad, RefineCAM an
 > L92: TorchCAM leverages PyTorch hooking mechanisms to seamlessly retrieve all required information to produce the class 
-> L157: Python 3.11 or higher and uv/pip are required to install TorchCAM. TorchCAM requires PyTorch 2.13 or higher within
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `13ff47a399b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f40bacceccfd` · [字段定义](../../DATASET.md)*

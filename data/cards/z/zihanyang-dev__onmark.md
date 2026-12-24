@@ -1,6 +1,6 @@
 # zihanyang-dev/onmark
 
-⭐ 36 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/zihanyang-dev/onmark) · 个人维护 · 中文 README
+⭐ 35 · Rust · MIT · 推送 2026-08-01 · [GitHub](https://github.com/zihanyang-dev/onmark) · 个人维护 · 中文 README
 
 **面向人与 agent 的剧本优先 HTML 视频编译 CLI**
 

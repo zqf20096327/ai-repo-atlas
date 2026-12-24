@@ -1,6 +1,6 @@
 # chaochavez6098/llama-factory
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/chaochavez6098/llama-factory) · [官网](https://chaochavez6098.github.io/llama-factory/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chaochavez6098/llama-factory) · [官网](https://chaochavez6098.github.io/llama-factory/) · 个人维护
 
 **面向 ML 工程师的 Llama Factory Windows 微调参考页**
 

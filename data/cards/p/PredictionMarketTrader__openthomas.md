@@ -1,6 +1,6 @@
 # PredictionMarketTrader/openthomas
 
-⭐ 26 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/PredictionMarketTrader/openthomas) · [官网](https://openthomas.com) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-09-12 · [GitHub](https://github.com/PredictionMarketTrader/openthomas) · [官网](https://openthomas.com) · 组织维护
 
 **自主交易气象预测市场的 AI agent（Kalshi/Polymarket）**
 

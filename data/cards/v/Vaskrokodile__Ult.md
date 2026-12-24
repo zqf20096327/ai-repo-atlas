@@ -1,6 +1,6 @@
 # Vaskrokodile/Ult
 
-⭐ 19 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Vaskrokodile/Ult) · 个人维护
+⭐ 21 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Vaskrokodile/Ult) · 个人维护
 
 **Rust+CUDA 本地 LLM 推理引擎，提供 OpenAI 兼容 API 与本地面板**
 

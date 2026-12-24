@@ -1,6 +1,6 @@
 # google/ax
 
-⭐ 15,405 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
+⭐ 15,411 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/ax) · [官网](https://agentexecutor.io) · 组织维护
 
 **谷歌开源的 agent 工作负载编排运行时：声明式调度集群内自主 agent**
 

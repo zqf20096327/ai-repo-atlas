@@ -1,6 +1,6 @@
 # besidka/besidka
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 组织维护
 
 **BYOK 自托管 AI 聊天应用：自带 API key 多模型聊天**
 

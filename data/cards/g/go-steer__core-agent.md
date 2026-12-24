@@ -1,6 +1,6 @@
 # go-steer/core-agent
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/go-steer/core-agent) · [官网](https://go-steer.github.io/core-agent/) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/go-steer/core-agent) · [官网](https://go-steer.github.io/core-agent/) · 组织维护
 
 **基于 Google ADK 的可复用 Go 多轮 LLM agent 基础库**
 

@@ -1,6 +1,6 @@
 # aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare
 
-⭐ 15 · Shell · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
+⭐ 15 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare) · [官网](https://aktorlab.com) · 组织维护
 
 **在 NVIDIA Blackwell GPU 本地运行 Muse-Glimmer-30B 的部署配方**
 

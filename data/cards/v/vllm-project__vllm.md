@@ -1,6 +1,6 @@
 # vllm-project/vllm
 
-⭐ 99,405 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm) · [官网](https://vllm.ai)
+⭐ 99,534 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/vllm) · [官网](https://vllm.ai)
 
 **面向开发者的 LLM 高吞吐推理与服务平台**
 

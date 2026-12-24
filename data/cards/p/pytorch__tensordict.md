@@ -1,6 +1,6 @@
 # pytorch/tensordict
 
-⭐ 1,049 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
+⭐ 1,049 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pytorch/tensordict) · [官网](https://docs.pytorch.org/tensordict) · 组织维护
 
 **为 PyTorch 开发者提供的批量张量容器与类型化数据类**
 

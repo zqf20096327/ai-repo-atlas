@@ -1,6 +1,6 @@
 # OthersideAI/self-operating-computer
 
-⭐ 10,327 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OthersideAI/self-operating-computer) · [官网](https://www.hyperwriteai.com/self-operating-computer) · 组织维护
+⭐ 10,332 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/OthersideAI/self-operating-computer) · [官网](https://www.hyperwriteai.com/self-operating-computer) · 组织维护
 
 **让多模态模型接管鼠标键盘自动操作电脑的 agent 框架**
 

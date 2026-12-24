@@ -1,6 +1,6 @@
 # erroralex/Latent-Library
 
-⭐ 98 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/erroralex/Latent-Library) · [官网](https://github.com/erroralex/Latent-Library/releases) · 个人维护
+⭐ 99 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/erroralex/Latent-Library) · [官网](https://github.com/erroralex/Latent-Library/releases) · 个人维护
 
 **本地优先的 AI 生图资产管理桌面应用**
 

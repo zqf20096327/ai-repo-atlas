@@ -1,6 +1,6 @@
 # Readplace/readplace.com
 
-⭐ 30 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
+⭐ 30 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
 
 **免费 read-it-later 应用：保存文章稍后阅读，无第三方跟踪**
 

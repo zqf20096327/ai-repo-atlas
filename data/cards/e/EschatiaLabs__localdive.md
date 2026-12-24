@@ -1,6 +1,6 @@
 # EschatiaLabs/localdive
 
-⭐ 620 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/EschatiaLabs/localdive) · [官网](https://localdive.info) · 组织维护
+⭐ 651 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EschatiaLabs/localdive) · [官网](https://localdive.info) · 组织维护
 
 **全本地语音桌面自动化助手：说话即操作电脑**
 

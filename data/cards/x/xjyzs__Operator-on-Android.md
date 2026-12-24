@@ -1,6 +1,6 @@
 # xjyzs/Operator-on-Android
 
-⭐ 36 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
+⭐ 37 · Kotlin · MIT · 推送 2026-12-18 · [GitHub](https://github.com/xjyzs/Operator-on-Android) · [官网](https://self.xjyzs.tech/Operator-on-Android/) · 个人维护 · 中文 README
 
 **用 JS 代码操控 Android 手机的后台 AI Agent**
 

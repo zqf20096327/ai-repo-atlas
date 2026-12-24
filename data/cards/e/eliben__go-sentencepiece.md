@@ -1,6 +1,6 @@
 # eliben/go-sentencepiece
 
-⭐ 51 · Go · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/eliben/go-sentencepiece) · 个人维护
+⭐ 52 · Go · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/eliben/go-sentencepiece) · 个人维护
 
 **SentencePiece 分词器的纯 Go 实现，面向 Gemma 模型**
 

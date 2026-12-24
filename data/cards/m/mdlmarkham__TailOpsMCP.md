@@ -1,6 +1,6 @@
 # mdlmarkham/TailOpsMCP
 
-⭐ 20 · Python · 推送 2025-12-28 · [GitHub](https://github.com/mdlmarkham/TailOpsMCP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **经 Tailscale 安全连接的 MCP 控制平面网关，用 AI 助手管理分布式基础设施**
 

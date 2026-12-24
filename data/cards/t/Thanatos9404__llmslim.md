@@ -1,6 +1,6 @@
 # Thanatos9404/llmslim
 
-⭐ 27 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
 
 **给 AI 代理提供免 LLM 调用长期记忆与上下文压缩的 MCP 服务器/库**
 

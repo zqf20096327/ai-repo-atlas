@@ -1,6 +1,6 @@
 # slax-lab/slax-reader
 
-⭐ 88 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/slax-lab/slax-reader) · [官网](https://slax.com/reader/) · 组织维护 · 中文 README
+⭐ 88 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/slax-lab/slax-reader) · [官网](https://slax.com/reader/) · 组织维护 · 中文 README
 
 **开源 AI 稍后读应用：保存网页、划线并讨论**
 

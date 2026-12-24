@@ -1,6 +1,6 @@
 # sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark
 
-⭐ 22 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 组织维护
 
 **在 2× DGX Spark 上以 vLLM 部署 GLM-5.3-Flash NVFP4 的配置方案**
 

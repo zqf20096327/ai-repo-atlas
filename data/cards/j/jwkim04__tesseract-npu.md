@@ -1,6 +1,6 @@
 # jwkim04/tesseract-npu
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jwkim04/tesseract-npu) · 个人维护
+⭐ 31 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jwkim04/tesseract-npu) · 个人维护
 
 **面向开发者的开源 LLM 推理 NPU（FPGA 全栈实现）**
 

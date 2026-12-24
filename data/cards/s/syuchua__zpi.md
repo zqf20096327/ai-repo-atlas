@@ -1,6 +1,6 @@
 # syuchua/zpi
 
-⭐ 24 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpi.yuchu.me) · 个人维护
+⭐ 26 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpi.yuchu.me) · 个人维护
 
 **Zig 编写的终端编码 agent，供开发者以 CLI 完成编码任务**
 

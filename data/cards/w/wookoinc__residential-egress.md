@@ -1,6 +1,6 @@
 # wookoinc/residential-egress
 
-⭐ 16 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/wookoinc/residential-egress) · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/wookoinc/residential-egress) · 组织维护 · 中文 README
 
 **自建住宅网络出口的脚本工具集：海外住宅 IP 随身可用**
 

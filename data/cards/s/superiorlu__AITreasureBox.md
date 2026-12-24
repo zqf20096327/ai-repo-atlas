@@ -1,10 +1,10 @@
 # superiorlu/AITreasureBox
 
-⭐ 939 · Ruby · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
+⭐ 939 · Ruby · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/superiorlu/AITreasureBox) · 个人维护 · 中文 README
 
-**自动更新的 AI 资源汇总清单：仓库/工具/论文/教程一站式**
+**自动更新收录的实用 AI 仓库/工具/网站/论文清单**
 
-一个由 GitHub Workflow 每 2 小时自动更新星标并重新排序的 AI 资源目录，收录实用仓库、工具、网站、论文与教程，提供中英文双语版本，按 Catalog 分区组织。条目以表格形式展示序号、热度标记、更新日期、星数与简介。内容经 ChatGPT 翻译、Midjourney 生成配图。定位为 awesome-list 类聚合清单，面向查找 AI 资源的用户，本身不提供模型推理或应用功能。
+以 awesome-list 形式维护的 AI 资源聚合目录，收录仓库、工具、网站、论文与教程五类资源。通过 GitHub Workflow 每 2 小时自动更新条目的 star 数与更新日期并自动重新排序（L15、L8）。目录页提供中英双语切换（L3）。收录对象既包含 AI 专用项目（LLM 应用、agent 技能、扩散模型 UI），也包含通用开发资源（awesome-python、VSCode、FastAPI 等）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- GitHub Workflow 每 2 小时自动更新仓库星标并重新排序
+- GitHub Workflow 每 2 小时自动更新 star 数并自动重排
 - 收录仓库、工具、网站、论文与教程五类资源
-- 提供英文与中文双语版本
+- 提供中英双语版本目录
 
 ## 适用场景
 
-- 查找热门 AI 开源仓库和工具
-- 浏览 AI 领域论文与学习教程
-- 跟踪 AI 生态中项目的热度变化
+- 查找热门 AI 开源仓库作为选型参考
+- 跟踪 AI 工具生态的 star 排名变化
+- 检索 AI 学习教程与论文资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5:  Collect practical AI repos, tools, websites, papers and tutorials on AI.
 > L15: > updated repos and stars every 2 hours and re-ranking automatically.
-> L11: ## Catalog
+> L17: |No.|Repos|Description|
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `16abfd1dd202` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `18e76b5b1fb2` · [字段定义](../../DATASET.md)*

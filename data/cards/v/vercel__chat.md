@@ -1,6 +1,6 @@
 # vercel/chat
 
-⭐ 2,538 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vercel/chat) · [官网](https://chat-sdk.dev/) · 组织维护
+⭐ 2,540 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vercel/chat) · [官网](https://chat-sdk.dev/) · 组织维护
 
 **为开发者提供跨 Slack/Teams/Discord 等平台的聊天机器人构建 SDK**
 

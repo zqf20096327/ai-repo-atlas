@@ -1,6 +1,6 @@
 # smol-machines/smolvm
 
-⭐ 7,466 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/smol-machines/smolvm) · [官网](https://smolmachines.com) · 组织维护 · 中文 README
+⭐ 7,483 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/smol-machines/smolvm) · [官网](https://smolmachines.com) · 组织维护 · 中文 README
 
 **为 AI Agent 提供可嵌入、可分支的本地 microVM 沙箱**
 

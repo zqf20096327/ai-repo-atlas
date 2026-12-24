@@ -1,6 +1,6 @@
 # aimacode/aima-glossary
 
-⭐ 102 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 个人维护
+⭐ 103 · Unlicense · 推送 2026-12-02 · [GitHub](https://github.com/aimacode/aima-glossary) · [官网](https://aima.cs.berkeley.edu/) · 个人维护
 
 **AIMA 教材 1,703 个术语的术语表，供查阅与贡献**
 

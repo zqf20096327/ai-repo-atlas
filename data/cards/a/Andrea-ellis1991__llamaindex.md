@@ -1,6 +1,6 @@
 # Andrea-ellis1991/llamaindex
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Andrea-ellis1991/llamaindex) · [官网](https://andrea-ellis1991.github.io/llamaindex/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Andrea-ellis1991/llamaindex) · [官网](https://andrea-ellis1991.github.io/llamaindex/) · 个人维护
 
 **面向 RAG 开发者的 LlamaIndex 日常实践独立参考页面**
 

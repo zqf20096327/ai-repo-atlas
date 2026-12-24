@@ -1,6 +1,6 @@
 # bobmatnyc/claude-mpm
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bobmatnyc/claude-mpm) · 个人维护
+⭐ 162 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bobmatnyc/claude-mpm) · 个人维护
 
 **Claude Code 的多智能体项目管理工作流框架**
 

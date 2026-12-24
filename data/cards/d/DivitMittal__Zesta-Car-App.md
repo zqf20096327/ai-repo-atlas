@@ -1,6 +1,6 @@
 # DivitMittal/Zesta-Car-App
 
-⭐ 23 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
+⭐ 23 · Jupyter Notebook · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/Zesta-Car-App) · [官网](https://deepwiki.com/DivitMittal/Zesta-Car-App) · 个人维护
 
 **跨平台车牌识别应用：拍照即得车辆相关信息**
 
@@ -11,7 +11,7 @@ Zesta 是一个跨平台（iOS/Android/Web）移动应用：用手机摄像头�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

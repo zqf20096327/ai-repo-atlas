@@ -1,6 +1,6 @@
 # NVIDIA/dgx-spark-playbooks
 
-⭐ 1,561 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/dgx-spark-playbooks) · 组织维护
+⭐ 1,562 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/dgx-spark-playbooks) · 组织维护
 
 **为 DGX Spark 设备提供 AI/ML 工作负载搭建的分步手册集**
 

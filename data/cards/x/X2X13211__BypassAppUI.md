@@ -1,6 +1,6 @@
 # X2X13211/BypassAppUI
 
-⭐ 45 · C# · 推送 2026-12-20 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
+⭐ 46 · C# · 推送 2026-12-20 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
 
 **Windows 图形界面，自动更新并统一管理 Zapret 与 Antigravity Bypass**
 

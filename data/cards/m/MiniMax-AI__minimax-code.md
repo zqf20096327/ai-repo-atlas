@@ -1,6 +1,6 @@
 # MiniMax-AI/minimax-code
 
-⭐ 4,014 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://code.minimax.cn/about) · 组织维护 · 中文 README
+⭐ 4,040 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MiniMax-AI/minimax-code) · [官网](https://code.minimax.cn/about) · 组织维护 · 中文 README
 
 **开源 agentic 编码 harness 与本地运行时（TUI/CLI/SDK/ACP）**
 

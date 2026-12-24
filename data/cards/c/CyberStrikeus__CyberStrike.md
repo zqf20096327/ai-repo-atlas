@@ -1,6 +1,6 @@
 # CyberStrikeus/CyberStrike
 
-⭐ 4,525 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/CyberStrikeus/CyberStrike) · [官网](https://cyberstrike.io) · 组织维护 · 中文 README
+⭐ 4,553 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CyberStrikeus/CyberStrike) · [官网](https://cyberstrike.io) · 组织维护 · 中文 README
 
 **开源 agentic AI 渗透测试框架：从终端自动执行完整渗透测试**
 

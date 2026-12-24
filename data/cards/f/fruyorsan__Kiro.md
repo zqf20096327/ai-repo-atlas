@@ -1,6 +1,6 @@
 # fruyorsan/Kiro
 
-⭐ 25 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
+⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
 
 **Windows/Linux 任务栏替代品：灵动岛凹槽、Dock 与凹槽内七个 AI 助手**
 

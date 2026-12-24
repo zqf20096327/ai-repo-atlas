@@ -1,6 +1,6 @@
 # tteon/seocho
 
-⭐ 59 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
 
 **为多 agent 提供带证据校验的图谱记忆中间件 SDK**
 

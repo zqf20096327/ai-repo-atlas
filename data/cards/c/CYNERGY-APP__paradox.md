@@ -1,6 +1,6 @@
 # CYNERGY-APP/paradox
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CYNERGY-APP/paradox) · 个人维护
+⭐ 8 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CYNERGY-APP/paradox) · [官网](https://cyn.ai) · 个人维护
 
 **为 AI Agent 的 Markdown 指令文件做矛盾与冲突检测的分析引擎**
 

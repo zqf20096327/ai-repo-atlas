@@ -1,6 +1,6 @@
 # OA-Creation/lantern
 
-⭐ 14 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 组织维护 · 中文 README
+⭐ 14 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 组织维护 · 中文 README
 
 **给中文读者的英语原著 AI 阅读器：按水平预标注与讲解**
 

@@ -1,6 +1,6 @@
 # airtaxi/LidGuard
 
-⭐ 13 · C# · MIT · 推送 2026-09-28 · [GitHub](https://github.com/airtaxi/LidGuard) · [官网](https://www.nuget.org/packages/lidguard) · 个人维护 · 中文 README
+⭐ 13 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/airtaxi/LidGuard) · [官网](https://www.nuget.org/packages/lidguard) · 个人维护 · 中文 README
 
 **让本地 AI 编程 agent 在合盖后继续运行的电源管理工具**
 

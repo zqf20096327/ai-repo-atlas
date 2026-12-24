@@ -1,6 +1,6 @@
 # scitex-ai/emacs-claude-code
 
-⭐ 19 · Emacs Lisp · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/scitex-ai/emacs-claude-code) · 个人维护
+⭐ 19 · Emacs Lisp · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/scitex-ai/emacs-claude-code) · 个人维护
 
 **Emacs 用户的 Claude Code/Codex CLI 接口：自动应答与会话管理**
 

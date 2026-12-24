@@ -1,6 +1,6 @@
 # DaniyalMughal1/moonlid
 
-⭐ 34 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
+⭐ 33 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
 
 **iPhone 端远程查看、对话与停止 Mac 上 coding agent 的工具**
 

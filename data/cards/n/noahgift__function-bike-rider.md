@@ -1,6 +1,6 @@
 # noahgift/function-bike-rider
 
-⭐ 31 · Python · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/function-bike-rider) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=function-bike-rider) · 个人维护
+⭐ 31 · Python · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/function-bike-rider) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=function-bike-rider) · 个人维护
 
 **Python 函数工程教学仓库：演示 CLI、测试与云部署流程**
 

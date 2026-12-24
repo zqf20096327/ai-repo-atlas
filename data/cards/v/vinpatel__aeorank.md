@@ -1,6 +1,6 @@
 # vinpatel/aeorank
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
 **给开发者的网站 AI 可见度扫描 CLI，评分并生成修复文件**
 

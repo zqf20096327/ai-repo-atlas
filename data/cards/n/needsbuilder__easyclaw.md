@@ -1,6 +1,6 @@
 # needsbuilder/easyclaw
 
-⭐ 131 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/needsbuilder/easyclaw) · [官网](https://easyclaw.kr) · 个人维护
+⭐ 130 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/needsbuilder/easyclaw) · [官网](https://easyclaw.kr) · 个人维护
 
 **非官方桌面安装器：免终端命令安装 OpenClaw AI agent**
 

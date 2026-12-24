@@ -1,16 +1,16 @@
 # AIScientists-Dev/academic-humanizer
 
-⭐ 7,974 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 组织维护 · 中文 README
+⭐ 8,020 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AIScientists-Dev/academic-humanizer) · [官网](https://morphmind.ai) · 个人维护 · 中文 README
 
-**去除学术论文/基金申请书 AI 痕迹的 Claude Code 技能**
+**学术草稿去 AI 痕迹的编辑技能，服务论文与基金申请作者**
 
-以 SKILL.md 形式提供的学术文本编辑技能：面向用 AI 辅助写作的论文与基金申请书（NSF/NIH），按六层规则（AI 痕迹清单、学术惯例保留、声明与证据匹配、个人语气/目标会议校准、基金模式）执行审计与改写循环，改写时保留数字、引用与声明原样。作者声明其不生成结论、不编造数据、不为规避 AI 检测而设计，且使用仍需遵守投稿平台的披露政策。
+以 SKILL.md 形式提供的 Claude Code 技能，用于编辑 AI 辅助撰写的学术论文与基金申请书（NSF/NIH）：清除通用 AI 措辞（如 "In recent years..."、delve、rule-of-three），将动词强度与数据对齐，保留引用、数字与学术惯例；基金模式针对 NSF/NIH 首页优先结构。校准方式为对比作者已接收论文与获资助申请书。也可作为 Codex 与 MorphMind 的技能或系统提示运行。声明不生成发现、不改数据与引用，也不用于规避 AI 检测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六层改写管线：AI 痕迹清单→学术惯例保留→声明↔证据匹配→语气/会议校准→基金模式
-- 保留数字、引用与声明不变，仅调整措辞与语气
-- 针对 NSF/NIH 申请书的独立模式，优先处理评审重点关注的前几页
-- 纯 SKILL.md + 示例，可复用作 Codex/MorphMind 的技能或系统提示
+- 六层处理流程：AI 痕迹目录→学术惯例保留→claim↔evidence 匹配→声音/期刊校准→基金模式
+-  NSF/NIH 专用基金申请模式，优先处理评审重点首页
+- 不更改数字、引用与参考文献
+- git clone 后即可作为 Claude Code 技能，兼容 Codex/MorphMind
 
 ## 适用场景
 
-- 改写 AI 起草的论文段落，去除模板化措辞
-- 打磨 NSF/NIH 申请书的 Specific Aims 等首部页面
-- 参照作者已发表论文校准个人写作语气
+- 修改 AI 辅助撰写的论文段落，去除通用措辞
+- 准备 NSF/NIH 基金申请书的 Specific Aims 等页面
+- 根据作者过往论文校准个人写作风格
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: Academic Humanizer: personalized editing for AI-assisted academic drafts, keeping your voice and every claim, number
-> L62: - **Sharpens clarity and voice:** trims generic AI phrasing ("paves the way", "extensive experiments", "to the best
-> L73: git clone https://github.com/AIScientists-Dev/academic-humanizer ~/.claude/skills/academic-humanizer
+> L64: - **Sharpens clarity and voice:** trims generic AI phrasing ("paves the way", "extensive experiments", "to the best
+> L75: git clone https://github.com/AIScientists-Dev/academic-humanizer ~/.claude/skills/academic-humanizer
+> L78: It is a plain `SKILL.md` plus examples, so it also runs as a skill or system prompt for **Codex** and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `6de3170e4938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `61ac77f3a6b4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ArtificialAnalysis/Tokedex
 
-⭐ 333 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ArtificialAnalysis/Tokedex) · [官网](https://tokedex.artificialanalysis.ai/) · 组织维护
+⭐ 337 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ArtificialAnalysis/Tokedex) · [官网](https://tokedex.artificialanalysis.ai/) · 组织维护
 
 **自托管 LLM 网关与路由器：让任意 agent 使用任意模型**
 

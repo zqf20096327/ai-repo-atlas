@@ -1,10 +1,10 @@
 # garylab/MakeMoneyWithAI
 
-⭐ 1,369 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
+⭐ 1,369 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/garylab/MakeMoneyWithAI) · 个人维护 · 中文 README
 
-**面向想用开源 AI 项目变现的人的项目清单**
+**可变现开源 AI 项目策展清单（53 条附盈利思路）**
 
-一个以「用开源 AI 项目赚钱」为主题的策展清单（awesome list），以表格形式收录 53 个开源仓库，每条给出项目名、GitHub stars 及一段变现路径说明，涵盖 agent 框架、工作流编排、LLM 推理、图像/视频/语音生成、爬虫、RAG 等类别，另展示 stars/forks/issues/最近提交等仓库指标并声明 MIT 许可。README 未提供安装步骤或运行指南，仅为链接式目录。
+一个汇总性质的开源清单仓库：收录 53 个开源 AI 项目，以表格形式列出名称、星标数与对应的变现思路，覆盖 agent 框架、工作流编排、推理运行时、图像/语音/视频生成、爬虫、RAG 等类别。面向希望借助开源 AI 项目获得收入的人群。仓库还提供 star/fork/issue/更新时间徽章，声明 MIT 许可。内容仅一行项目简介加变现描述，无安装或使用文档。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录 53 个开源 AI 仓库并附变现路径说明
-- 覆盖 agent、工作流、推理、图像/视频/语音、爬虫、RAG 等类别
-- 展示 stars/forks/issues/最近提交等仓库指标
+- 53 个开源 AI 项目的星标数排名列表
+- 每条目附一句变现方式描述
+- 提供 GitHub stars/forks/issues/last commit 徽章
+- MIT 许可
 
 ## 适用场景
 
-- 按变现方向浏览可选的开源 AI 项目
-- 了解各 AI 开源仓库的热度与大致用途
-- 为副业或 SaaS 创业寻找项目线索
+- 寻找可商用的开源 AI 项目方向
+- 按星标热度浏览 AI 工具生态
+- 了解各类 AI 项目被描述的变现思路
 
 ## 场景标签
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bcbd1b2274db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `30bc23cc6df2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # motherduckdb/mcp-server-motherduck
 
-⭐ 548 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · 组织维护
+⭐ 549 · Python · MIT · 推送 2026-11-14 · [GitHub](https://github.com/motherduckdb/mcp-server-motherduck) · 组织维护
 
 **面向 AI 助手的 DuckDB/MotherDuck 本地 MCP 服务器**
 

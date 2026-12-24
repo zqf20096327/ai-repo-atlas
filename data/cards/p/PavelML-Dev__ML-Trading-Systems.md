@@ -1,6 +1,6 @@
 # PavelML-Dev/ML-Trading-Systems
 
-⭐ 19 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/PavelML-Dev/ML-Trading-Systems) · 个人维护
+⭐ 18 · MIT · 推送 2026-06-08 · [GitHub](https://github.com/PavelML-Dev/ML-Trading-Systems) · 个人维护
 
 **Pine Script 实现的 DQN+LSTM 强化学习交易指标，浏览器内自学习**
 

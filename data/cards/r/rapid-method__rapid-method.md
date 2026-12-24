@@ -1,6 +1,6 @@
 # rapid-method/rapid-method
 
-⭐ 10 · JavaScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/rapid-method/rapid-method) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/rapid-method/rapid-method) · 个人维护
 
 **面向 AI 辅助开发的规格驱动方法论 CLI，含人工审批关卡**
 

@@ -1,6 +1,6 @@
 # dylanhogg/gptauthor
 
-⭐ 118 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/dylanhogg/gptauthor) · 个人维护
+⭐ 119 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/dylanhogg/gptauthor) · 个人维护
 
 **用 ChatGPT 生成多章节长篇小说的命令行写作工具**
 

@@ -1,6 +1,6 @@
 # micha3l8/agent-os
 
-⭐ 48 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/micha3l8/agent-os) · [官网](https://micha3l8.github.io/agent-os/) · 个人维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/micha3l8/agent-os) · [官网](https://micha3l8.github.io/agent-os/) · 个人维护
 
 **Windows 开发者的类操作系统工作区：本地文件索引加插件任务运行器**
 

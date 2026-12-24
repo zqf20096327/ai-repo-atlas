@@ -1,6 +1,6 @@
 # raitoxlol/teresis
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/raitoxlol/teresis) · [官网](https://www.raitox.tech/teresis) · 个人维护
 
 **给 AI agent 提供共享本地长期记忆的 MCP 服务器**
 

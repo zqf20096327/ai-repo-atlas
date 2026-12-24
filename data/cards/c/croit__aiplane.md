@@ -1,6 +1,6 @@
 # croit/aiplane
 
-⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
+⭐ 42 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/croit/aiplane) · [官网](https://www.croit.io/solutions/aiplane) · 组织维护
 
 **企业自托管 AI 工作台与模型网关，连接应用、用户与模型**
 

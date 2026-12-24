@@ -1,6 +1,6 @@
 # GewoonJaap/gemini-cli-openai
 
-⭐ 893 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/GewoonJaap/gemini-cli-openai) · 个人维护
+⭐ 892 · TypeScript · 推送 2026-11-09 · [GitHub](https://github.com/GewoonJaap/gemini-cli-openai) · 个人维护
 
 **将 Gemini CLI 接口转为 OpenAI 兼容 API 的 Cloudflare Worker**
 

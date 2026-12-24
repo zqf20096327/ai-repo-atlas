@@ -1,6 +1,6 @@
 # devemberx/mcp-server-polarion
 
-⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/devemberx/mcp-server-polarion) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/devemberx/mcp-server-polarion) · 个人维护
 
 **连接 Polarion ALM 的 MCP 服务器：AI 助手读写其文档与工作项**
 

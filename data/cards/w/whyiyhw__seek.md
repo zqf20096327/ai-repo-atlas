@@ -1,6 +1,6 @@
 # whyiyhw/seek
 
-⭐ 24 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
+⭐ 24 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whyiyhw/seek) · [官网](https://seek.whyiyhw.com) · 个人维护 · 中文 README
 
 **本地编码 agent 平台：单 Go 二进制，DeepSeek 优先**
 

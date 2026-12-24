@@ -1,6 +1,6 @@
 # crngo/mcp-cli
 
-⭐ 52 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/crngo/mcp-cli) · [官网](https://crngo.github.io/mcp-cli/) · 个人维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/crngo/mcp-cli) · [官网](https://crngo.github.io/mcp-cli/) · 个人维护
 
 **Windows 下的 MCP 服务器命令行客户端，带检查器与配置编辑器**
 

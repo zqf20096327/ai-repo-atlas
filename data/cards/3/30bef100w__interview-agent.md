@@ -1,6 +1,6 @@
 # 30bef100w/interview-agent
 
-⭐ 37 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/30bef100w/interview-agent) · [官网](https://www.deeplyask.online/) · 个人维护 · 中文 README
 
 **面向技术求职者的简历驱动 AI 模拟面试平台**
 

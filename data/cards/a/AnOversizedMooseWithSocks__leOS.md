@@ -1,6 +1,6 @@
 # AnOversizedMooseWithSocks/leOS
 
-⭐ 25 · Python · MIT · 推送 2026-04-30 · [GitHub](https://github.com/AnOversizedMooseWithSocks/leOS) · [官网](https://discoverleos.com/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-04-30 · [GitHub](https://github.com/AnOversizedMooseWithSocks/leOS) · [官网](https://discoverleos.com/) · 个人维护
 
 **面向 AI agent 的本地'潜空间操作系统'，以向量几何管理工具与知识**
 

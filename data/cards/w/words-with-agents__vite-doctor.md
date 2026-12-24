@@ -1,6 +1,6 @@
 # words-with-agents/vite-doctor
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/words-with-agents/vite-doctor) · [官网](https://vite-doctor.wordswithagents.com) · 个人维护
 
 **检测 Vite/Nuxt/Vue/Nitro/H3 框架 bug 并供编码 agent 修复**
 

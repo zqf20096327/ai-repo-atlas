@@ -1,6 +1,6 @@
 # 3dneweraai/3d-new-era-ai
 
-⭐ 430 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 个人维护
+⭐ 434 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dneweraai/3d-new-era-ai) · [官网](https://3dneweraai.github.io/3d-new-era-ai/) · 个人维护
 
 **通过对话让 AI 帮你画户型、摆家具、渲染照片的开源家装编辑器**
 

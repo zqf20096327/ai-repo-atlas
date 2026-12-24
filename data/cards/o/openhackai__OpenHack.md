@@ -1,6 +1,6 @@
 # openhackai/OpenHack
 
-⭐ 5,669 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
+⭐ 5,877 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
 
 **本地 AI 安全扫描器：源码审计与授权 Web 渗透测试**
 

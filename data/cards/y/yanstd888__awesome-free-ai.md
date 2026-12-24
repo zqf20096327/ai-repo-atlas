@@ -1,6 +1,6 @@
 # yanstd888/awesome-free-ai
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
+⭐ 74 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
 
 **免费 AI 服务聚合清单：收录 LLM API、生成工具与免费算力**
 

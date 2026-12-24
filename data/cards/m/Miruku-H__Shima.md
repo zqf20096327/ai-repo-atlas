@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 48 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 55 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **给 Windows 用户的灵动岛桌面组件：显示额度、AirPods 电量与歌词**
 

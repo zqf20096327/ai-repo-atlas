@@ -1,6 +1,6 @@
 # samnodehi/n8n-nodes-duckduckgo
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
 
 **给 n8n 用户的 DuckDuckGo 搜索社区节点：网页/图片/新闻/视频四类搜索**
 

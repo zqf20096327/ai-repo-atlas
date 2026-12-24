@@ -1,6 +1,6 @@
 # microsoft/FSQ
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
 
 **让 AI 操作真实应用并回放验证结果的自动化测试工具**
 

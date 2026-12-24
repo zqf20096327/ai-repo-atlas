@@ -1,6 +1,6 @@
 # jungang/alumnet
 
-⭐ 147 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/jungang/alumnet) · 个人维护 · 中文 README
+⭐ 146 · TypeScript · MIT · 推送 2026-07-20 · [GitHub](https://github.com/jungang/alumnet) · 个人维护 · 中文 README
 
 **面向校史馆与校友会的开源校史展示与校友管理系统**
 

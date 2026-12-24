@@ -1,6 +1,6 @@
 # igorls/comfyui-h3-editor
 
-⭐ 149 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/igorls/comfyui-h3-editor) · [官网](https://igorls.github.io/comfyui-h3-editor/) · 个人维护
+⭐ 150 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/igorls/comfyui-h3-editor) · [官网](https://igorls.github.io/comfyui-h3-editor/) · 个人维护
 
 **ComfyUI 内的 MiniMax H3 时间线视频编辑器，用分镜文案生成成片**
 

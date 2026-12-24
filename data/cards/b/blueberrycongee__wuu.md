@@ -1,6 +1,6 @@
 # blueberrycongee/wuu
 
-⭐ 63 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/blueberrycongee/wuu) · 个人维护 · 中文 README
+⭐ 64 · Go · MIT · 推送 2026-12-01 · [GitHub](https://github.com/blueberrycongee/wuu) · 个人维护 · 中文 README
 
 **本地运行的 BYOK AI 编码代理桌面应用，含 CLI 与多代理编排**
 

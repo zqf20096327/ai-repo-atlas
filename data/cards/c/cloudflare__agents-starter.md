@@ -1,6 +1,6 @@
 # cloudflare/agents-starter
 
-⭐ 1,368 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cloudflare/agents-starter) · [官网](https://github.com/cloudflare/agents/) · 组织维护
+⭐ 1,369 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/cloudflare/agents-starter) · [官网](https://github.com/cloudflare/agents/) · 组织维护
 
 **在 Cloudflare 上构建 AI 对话 agent 的起步模板**
 

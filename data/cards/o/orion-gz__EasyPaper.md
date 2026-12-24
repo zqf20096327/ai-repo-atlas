@@ -1,6 +1,6 @@
 # orion-gz/EasyPaper
 
-⭐ 42 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/orion-gz/EasyPaper) · 个人维护
 
 **AI 翻译/问答/批注 PDF 的论文阅读工作区（Web+桌面）**
 

@@ -1,6 +1,6 @@
 # pranjalparmar/fastdocparse
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pranjalparmar/fastdocparse) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pranjalparmar/fastdocparse) · 个人维护
 
 **从半结构化文档提取结构化数据的 Python 库，逐字段溯源**
 

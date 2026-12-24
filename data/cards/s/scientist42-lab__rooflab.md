@@ -1,6 +1,6 @@
 # scientist42-lab/rooflab
 
-⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/scientist42-lab/rooflab) · [官网](https://youtu.be/xHBqzhUZVqg) · 个人维护
 
 **GPU/CPU 推理工作负载的 roofline 测量与 A/B 基准 CLI**
 

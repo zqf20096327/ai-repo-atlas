@@ -1,6 +1,6 @@
 # Kanai2003/shelp
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Kanai2003/shelp) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kanai2003/shelp) · 个人维护
 
 **离线自然语言转 shell 命令的本地 CLI 工具**
 

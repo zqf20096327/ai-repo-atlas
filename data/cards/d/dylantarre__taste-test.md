@@ -1,6 +1,6 @@
 # dylantarre/taste-test
 
-⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dylantarre/taste-test) · [官网](https://dylantarre.github.io/taste-test/) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dylantarre/taste-test) · [官网](https://dylantarre.github.io/taste-test/) · 个人维护
 
 **给编码 agent 并排试跑多个设计技能的策展库**
 

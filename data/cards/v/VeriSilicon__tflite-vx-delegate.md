@@ -1,6 +1,6 @@
 # VeriSilicon/tflite-vx-delegate
 
-⭐ 48 · C++ · MIT · 推送 2026-03-12 · [GitHub](https://github.com/VeriSilicon/tflite-vx-delegate) · 组织维护
+⭐ 49 · C++ · MIT · 推送 2026-03-12 · [GitHub](https://github.com/VeriSilicon/tflite-vx-delegate) · 组织维护
 
 **面向 VeriSilicon NPU 的 TensorFlow Lite 外部 delegate**
 

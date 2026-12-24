@@ -1,6 +1,6 @@
 # wharley/DevCommandCenter
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wharley/DevCommandCenter) · [官网](https://www.devcommandcenter.com/) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wharley/DevCommandCenter) · [官网](https://www.devcommandcenter.com/) · 个人维护
 
 **本地优先桌面工作台：统一管理多提供商 AI 编码代理**
 

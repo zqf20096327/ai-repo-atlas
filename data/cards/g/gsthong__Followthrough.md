@@ -1,6 +1,6 @@
 # gsthong/Followthrough
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/gsthong/Followthrough) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gsthong/Followthrough) · 个人维护
 
 **越南语优先的 AI 承诺执行工作台：会话转可核验任务**
 

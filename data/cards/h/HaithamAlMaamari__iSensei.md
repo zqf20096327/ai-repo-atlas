@@ -1,6 +1,6 @@
 # HaithamAlMaamari/iSensei
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/HaithamAlMaamari/iSensei) · [官网](https://haithams.info/isensei) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/HaithamAlMaamari/iSensei) · [官网](https://haithams.info/isensei) · 个人维护
 
 **Windows 屏幕指导应用：指出按钮并用英语/阿拉伯语讲解，不代替点击**
 

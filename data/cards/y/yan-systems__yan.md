@@ -1,6 +1,6 @@
 # yan-systems/yan
 
-⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/yan-systems/yan) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yan-systems/yan) · 个人维护 · 中文 README
 
 **面向个人的本地优先长程协作智能体应用**
 

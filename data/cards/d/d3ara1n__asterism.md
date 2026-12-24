@@ -1,6 +1,6 @@
 # d3ara1n/asterism
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
+⭐ 66 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/d3ara1n/asterism) · [官网](https://asterism.dearain.dev) · 个人维护 · 中文 README
 
 **给 agent 用户的多代理桌面工作台：画布编排资源与任务**
 

@@ -1,6 +1,6 @@
 # sobadgirl/DayDayOS
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/sobadgirl/DayDayOS) · [官网](https://daydayos.ai) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sobadgirl/DayDayOS) · [官网](https://daydayos.ai) · 个人维护 · 中文 README
 
 **为 Hermes Agent 打造的日常工作台客户端（Web/插件）**
 

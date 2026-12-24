@@ -1,6 +1,6 @@
 # huangciallo67-dotcom/freefall-windows
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
 
 **Windows 中文语音控屏桌面 Agent，本地离线识别与 OCR 路由**
 

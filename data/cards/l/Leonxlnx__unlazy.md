@@ -1,6 +1,6 @@
 # Leonxlnx/unlazy
 
-⭐ 4,744 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Leonxlnx/unlazy) · 个人维护
+⭐ 4,757 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Leonxlnx/unlazy) · 个人维护
 
 **给 AI agent 立完成纪律的技能：任务分层与可执行验收门**
 

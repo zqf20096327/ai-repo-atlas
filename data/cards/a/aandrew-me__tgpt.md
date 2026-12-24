@@ -1,6 +1,6 @@
 # aandrew-me/tgpt
 
-⭐ 3,319 · Go · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/aandrew-me/tgpt) · 个人维护
+⭐ 3,320 · Go · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/aandrew-me/tgpt) · 个人维护
 
 **免费在终端使用 AI 的跨平台 CLI 工具**
 

@@ -1,6 +1,6 @@
 # casoukmilert/ponytail
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
+⭐ 220 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
 
 **让 AI 编码代理以“最懒资深开发者”思维写代码的提示词/技能**
 

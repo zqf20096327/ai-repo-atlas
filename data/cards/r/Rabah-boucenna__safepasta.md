@@ -1,6 +1,6 @@
 # Rabah-boucenna/safepasta
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rabah-boucenna/safepasta) · [官网](https://rabah-boucenna.github.io/safepasta/) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rabah-boucenna/safepasta) · [官网](https://rabah-boucenna.github.io/safepasta/) · 个人维护
 
 **粘贴到 AI 前脱敏文本与截图的隐私工具**
 

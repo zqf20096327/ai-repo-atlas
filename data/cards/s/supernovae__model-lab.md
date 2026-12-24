@@ -1,6 +1,6 @@
 # supernovae/model-lab
 
-⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/supernovae/model-lab) · [官网](https://kybern.dev) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/supernovae/model-lab) · [官网](https://kybern.dev) · 个人维护
 
 **给研究者的 YAML 声明式语言模型训练与实验平台**
 

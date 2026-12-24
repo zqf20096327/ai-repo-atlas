@@ -1,6 +1,6 @@
 # Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks
 
-⭐ 63 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Sisyphbaous-DT-Project/qwen4-35b-a3b-8gb-vram-512k-146toks) · 个人维护 · 中文 README
 
 **在低显存设备跑 Qwen4-35B 512K 长上下文的调优配置与指南**
 

@@ -1,6 +1,6 @@
 # kurrent-io/kcap
 
-⭐ 41 · C# · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/kurrent-io/kcap) · [官网](https://kcap.ai) · 组织维护
+⭐ 41 · C# · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kurrent-io/kcap) · [官网](https://kcap.ai) · 组织维护
 
 **为工程团队记录、编排并共享 AI 编码代理会话的工具**
 

@@ -1,6 +1,6 @@
 # kuaifan/dootask
 
-⭐ 5,647 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kuaifan/dootask) · [官网](https://www.dootask.com) · 组织维护
+⭐ 5,652 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kuaifan/dootask) · [官网](https://www.dootask.com) · 组织维护
 
 **开源自托管团队协作与 AI 员工工作台**
 

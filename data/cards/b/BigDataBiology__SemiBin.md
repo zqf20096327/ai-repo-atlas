@@ -1,6 +1,6 @@
 # BigDataBiology/SemiBin
 
-⭐ 177 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
+⭐ 178 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/BigDataBiology/SemiBin) · [官网](https://semibin.rtfd.io/) · 组织维护
 
 **给微生物组科研者做宏基因组 binning 的深度学习命令行工具**
 

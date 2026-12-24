@@ -1,6 +1,6 @@
 # timoncool/prompt-warrior
 
-⭐ 28 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
 **将 AI 编码会话日志转化为游戏化角色卡的 Claude Code 技能**
 

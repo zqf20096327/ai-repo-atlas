@@ -1,10 +1,10 @@
 # kokonut-labs/kokonutui
 
-⭐ 2,523 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
+⭐ 2,524 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kokonut-labs/kokonutui) · [官网](https://kokonutui.com) · 组织维护
 
-**AI 聊天与 Agent 应用的 shadcn 风格 React 组件库**
+**给开发者提供 100+ AI 聊天与 Agent 的 React 组件**
 
-以 shadcn/ui registry 形式发布的 React 组件集合，覆盖 AI 聊天与 Agent 界面（工具调用、工具审批、模型选择器、内联引用等）及配套的按钮、卡片、输入、导航组件；基于 Tailwind CSS、Motion 和 shadcn/ui 构建，通过 shadcn CLI 将组件源码写入用户代码库，代码归使用者所有。提供 MCP server 供 Claude Code、Cursor、VS Code、Codex 等 Agent 搜索并安装组件。另有付费的 Kokonut UI Pro 版本（330+ 组件与 Next.js 模板），MIT 许可。
+基于 Tailwind CSS、Motion 与 shadcn/ui 的开源 React 组件注册表，覆盖 AI 类（工具调用、审批、模型选择器、内联引用、语音）及按钮、卡片、输入、导航等类别。以 shadcn/ui registry 形式分发，通过 shadcn CLI 将组件源码写入用户代码库；另提供 MCP server 供 Claude Code、Cursor 等编辑器内检索和安装组件。存在付费的 Pro 版（330+ 组件、Next.js 模板），MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100+ 组件基于 Tailwind CSS、Motion 与 shadcn/ui 构建
-- shadcn CLI 安装，源码写入用户代码库
-- 提供自有 MCP server 供 AI Agent 搜索与安装组件
-- 覆盖 AI 组件（工具调用、审批、模型选择、语音等）与通用 UI 组件
+- 100+ 组件经 shadcn CLI 安装，源码归用户所有
+- 提供自有 MCP server，供 agent 检索并安装组件
+- AI 类组件含工具调用、审批、Diff Review、内联引用、语音
+- 每个组件有在线演示、源码与依赖说明
 
 ## 适用场景
 
-- 为 AI 聊天或 Agent 应用快速搭建界面组件
-- 让 Claude Code/Cursor 等 Agent 通过 MCP 自动查找并安装组件
-- 搭建 AI 产品或 SaaS 的应用页面
+- 为 AI 聊天或 Agent 应用搭界面
+- 让 Claude Code/Cursor 通过 MCP 直接安装组件
+- 构建 SaaS 或 AI 产品的页面与模板（Pro）
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `88f9dd6e3cdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a49389330de5` · [字段定义](../../DATASET.md)*

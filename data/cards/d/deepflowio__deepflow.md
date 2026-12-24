@@ -1,6 +1,6 @@
 # deepflowio/deepflow
 
-⭐ 4,343 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/deepflowio/deepflow) · [官网](https://deepflow.io) · 组织维护 · 中文 README
+⭐ 4,343 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/deepflowio/deepflow) · [官网](https://deepflow.io) · 组织维护 · 中文 README
 
 **给 DevOps/SRE 的 eBPF 零侵扰全栈可观测性平台（指标/追踪/剖析）**
 

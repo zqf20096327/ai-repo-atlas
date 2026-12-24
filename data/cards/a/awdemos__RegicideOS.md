@@ -1,6 +1,6 @@
 # awdemos/RegicideOS
 
-⭐ 15 · HTML · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
+⭐ 15 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/awdemos/RegicideOS) · [官网](https://vibecodingagency.com/resources/white-papers/regicide-os/) · 个人维护
 
 **基于 Gentoo/Btrfs/COSMIC 的 Rust 优先不可变 Linux 发行版**
 

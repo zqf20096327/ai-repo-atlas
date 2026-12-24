@@ -1,6 +1,6 @@
 # eddiearc/larkin
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/eddiearc/larkin) · [官网](https://idanlin.cc/work/larkin/) · 个人维护 · 中文 README
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/eddiearc/larkin) · [官网](https://idanlin.cc/work/larkin/) · 个人维护 · 中文 README
 
 **把本地 Codex/Claude Code 等 Coding Agent 接入飞书的本地运行时宿主**
 

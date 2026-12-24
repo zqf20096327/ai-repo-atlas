@@ -1,6 +1,6 @@
 # contextuai/hey-spark
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/contextuai/hey-spark) · [官网](https://contextuai.com) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/contextuai/hey-spark) · [官网](https://contextuai.com) · 组织维护
 
 **本地唤醒词语音助手：语音问答与工具调用**
 

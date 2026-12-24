@@ -1,6 +1,6 @@
 # tanaikech/FileSearchStore-extension
 
-⭐ 15 · JavaScript · MIT · 推送 2025-12-28 · [GitHub](https://github.com/tanaikech/FileSearchStore-extension) · [官网](https://medium.com/google-cloud/integrating-file-search-with-the-gemini-cli-extension-0d9e04ecde7d) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Gemini CLI 扩展：在终端管理 File Search 存储并做 RAG 生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

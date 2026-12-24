@@ -1,6 +1,6 @@
 # yeyu-lab/PerfettoKit
 
-⭐ 15 · Kotlin · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/yeyu-lab/PerfettoKit) · [官网](https://github.com/yeyu-lab/PerfettoKit#readme) · 个人维护 · 中文 README
+⭐ 16 · Kotlin · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/yeyu-lab/PerfettoKit) · [官网](https://github.com/yeyu-lab/PerfettoKit#readme) · 个人维护 · 中文 README
 
 **Android 性能检测 SDK：多维采集定位卡顿并生成 AI 修复建议**
 

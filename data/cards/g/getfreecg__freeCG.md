@@ -1,6 +1,6 @@
 # getfreecg/freeCG
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/getfreecg/freeCG) · [官网](https://getfreecg.github.io/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/getfreecg/freeCG) · [官网](https://getfreecg.github.io/) · 个人维护
 
 **为编码 Agent 提供本地代码图的索引工具（MCP server+CLI）**
 

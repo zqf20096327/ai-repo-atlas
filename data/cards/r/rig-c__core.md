@@ -1,6 +1,6 @@
 # rig-c/core
 
-⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
+⭐ 34 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rig-c/core) · [官网](https://rig-c.org) · 组织维护
 
 **面向 AI agent 的 2D 骨骼绑定编译器：生成 Spine 4.3 骨架数据**
 

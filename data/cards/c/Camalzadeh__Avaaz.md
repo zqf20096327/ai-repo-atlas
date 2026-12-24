@@ -1,6 +1,6 @@
 # Camalzadeh/Avaaz
 
-⭐ 3 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/Camalzadeh/Avaaz) · [官网](https://ai-academy.jamalzadeh.me/avaaz/) · 组织维护
+⭐ 3 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/Camalzadeh/Avaaz) · [官网](https://ai-academy.jamalzadeh.me/avaaz/) · 组织维护
 
 **阿塞拜疆手语手指字母识别模型训练与评测项目**
 

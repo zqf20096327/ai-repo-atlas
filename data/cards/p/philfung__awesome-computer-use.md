@@ -1,6 +1,6 @@
 # philfung/awesome-computer-use
 
-⭐ 25 · 推送 2026-12-22 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
+⭐ 25 · 推送 2026-12-24 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
 
 **面向开发者的 GUI 自动化资源清单：论文与框架精选**
 

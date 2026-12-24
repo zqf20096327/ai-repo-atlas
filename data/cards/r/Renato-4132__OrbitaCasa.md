@@ -1,6 +1,6 @@
 # Renato-4132/OrbitaCasa
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Renato-4132/OrbitaCasa) · [官网](https://renato-4132.github.io/OrbitaCasa/) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Renato-4132/OrbitaCasa) · [官网](https://renato-4132.github.io/OrbitaCasa/) · 个人维护
 
 **面向个人与家庭的本地优先财务与文档管理软件**
 

@@ -1,6 +1,6 @@
 # Snseam/awesome-agent-memory
 
-⭐ 24 · Ruby · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Snseam/awesome-agent-memory) · 个人维护 · 中文 README
+⭐ 24 · Ruby · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Snseam/awesome-agent-memory) · 个人维护 · 中文 README
 
 **LLM agent 长期记忆研究指南：论文笔记、产品与基准编目**
 

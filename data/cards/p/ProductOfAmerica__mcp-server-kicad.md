@@ -1,6 +1,6 @@
 # ProductOfAmerica/mcp-server-kicad
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/ProductOfAmerica/mcp-server-kicad) · [官网](https://pypi.org/project/mcp-server-kicad) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ProductOfAmerica/mcp-server-kicad) · [官网](https://pypi.org/project/mcp-server-kicad) · 个人维护
 
 **让 AI 助手通过 MCP 工具编辑 KiCad 项目的服务器（109 工具）**
 

@@ -1,6 +1,6 @@
 # ryanfrigo/kalshi-ai-trading-bot
 
-⭐ 689 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ryanfrigo/kalshi-ai-trading-bot) · 个人维护
+⭐ 690 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ryanfrigo/kalshi-ai-trading-bot) · 个人维护
 
 **面向预测市场交易者的 Kalshi 交易机器人与策略构建工具包**
 

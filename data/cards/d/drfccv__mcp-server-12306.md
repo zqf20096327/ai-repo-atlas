@@ -1,6 +1,6 @@
 # drfccv/mcp-server-12306
 
-⭐ 438 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drfccv/mcp-server-12306) · 个人维护 · 中文 README
+⭐ 439 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drfccv/mcp-server-12306) · 个人维护 · 中文 README
 
 **基于 MCP 的 12306 火车票查询服务，供 AI 客户端调用**
 

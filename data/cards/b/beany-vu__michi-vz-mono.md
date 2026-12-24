@@ -1,6 +1,6 @@
 # beany-vu/michi-vz-mono
 
-⭐ 112 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/beany-vu/michi-vz-mono) · [官网](https://michi-vz.netlify.app/) · 个人维护
+⭐ 111 · TypeScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/beany-vu/michi-vz-mono) · [官网](https://michi-vz.netlify.app/) · 个人维护
 
 **跨框架 D3 图表库：React/Vue/Svelte/Angular/Web Components 通用渲染引擎**
 

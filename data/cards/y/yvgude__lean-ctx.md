@@ -1,10 +1,10 @@
 # yvgude/lean-ctx
 
-⭐ 3,995 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 组织维护
+⭐ 4,023 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 个人维护
 
-**面向 AI 编码工具的上下文网关：选取相关上下文并留证据**
+**面向 AI 编码工具的本地上下文网关：筛选、控制并记录交付给 agent 的上下文**
 
-LeanCTX 定位为 AI 系统的 Context Gateway，介于 AI 工具与其读取的信息之间，核心能力分四块：Select（16 种文件读模式、85+ shell 输出压缩、Tree-sitter AST 27 语言）、Control（PathJail 路径权限、内容过滤器、上下文预算）、Learn（会话记忆、知识图谱、属性图）、Prove（inspect 命令、审计导出、ctx_proof）。通过 CLI、MCP、hooks 与代理路径本地运行，配合 Claude Code、Cursor、Codex 等编码工具使用；宿主保留模型调用权。成本对比的 Shadow Mode 为模拟基线而非实测。
+用 Rust 编写的开源引擎，位于 AI 编码工具与其读取内容之间：当 Claude Code、Cursor 等工具读文件、跑命令或搜索代码时，它按任务交付所需片段（轮廓、行区间、混合搜索），应用访问规则（写限定活动项目、默认拒绝 .env/~/.ssh、shell 白名单），并记录交付凭证供本地仪表盘检查。通过 CLI、MCP 服务器、shell hooks 与本地请求代理接入，支持 30+ 工具。本地处理、无需账号。限制：控制仅覆盖经过它的调用，文件边界非操作系统沙箱；SDK 为单独许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ LeanCTX 定位为 AI 系统的 Context Gateway，介于 AI 工具与其读取的
 
 ## 能力要点
 
-- 16 种文件读模式与 density 预算压缩，缓存重读返回引用
-- PathJail 路径权限与内容过滤、上下文预算控制
-- 会话记忆、时序知识图谱与多边属性图（imports/calls/exports）
-- ctx_proof/ctx_verify 可导出审计轨迹与本地用量账本
+- 文件轮廓/行区间读取与 250+ passthrough 规则的输出压缩
+- 访问控制：默认拒绝 .env、~/.ssh 等敏感路径，shell 白名单与内容预算
+- 会话记忆与项目知识跨聊天保留（不训练模型）
+- lean-ctx inspect 输出交付凭证，本地 Cockpit 显示用量与成本
 
 ## 适用场景
 
-- 为 Claude Code/Cursor 等工具压缩文件读取与命令输出
-- 约束 agent 的文件访问范围并过滤交付内容
-- 跨会话保留任务、决策记录并做影响分析
-- 审计上下文操作并导出证据供复核
+- 避免 agent 在大仓库中反复完整读取同一批文件
+- 限定 agent 可读写范围并保留审计凭证
+- 新会话延续此前任务结论，无需重新解释背景
+- 为 PR 审查打包相关上下文
 
 ## 场景标签
 
-`编码 Agent` `知识图谱` `Agent 记忆` · 领域:Agent 开发
+ · 领域:开发者工具/AI 编码基础设施
 
 ## 证据(README 行号)
 
-> L21: LeanCTX sits between AI tools and the information they read. It selects
-> L26: The open-source **LeanCTX | OSS** runs locally through CLI, MCP, hooks and proxy paths.
-> L62: For coding workflows, start with **Claude Code, Cursor or Codex**.
+> L23: **LeanCTX sits between your AI tools and everything they read.** When Claude Code,
+> L28: It is an open-source engine written in Rust. It runs on your machine and needs no
+> L181: - **MCP server:** gives your agent the `ctx_*` tools for reading, searching,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `86327c4c5967` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9dba712e5e37` · [字段定义](../../DATASET.md)*

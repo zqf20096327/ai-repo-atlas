@@ -1,6 +1,6 @@
 # Han-maker-wp/xuexitong-cli-skill
 
-⭐ 11 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/xuexitong-cli-skill) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/xuexitong-cli-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 操作学习通的 CLI+技能包：查作业暂存答案**
 

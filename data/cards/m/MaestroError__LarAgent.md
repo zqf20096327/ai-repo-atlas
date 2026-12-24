@@ -1,6 +1,6 @@
 # MaestroError/LarAgent
 
-⭐ 646 · PHP · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MaestroError/LarAgent) · [官网](https://laragent.ai/) · 组织维护
+⭐ 647 · PHP · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MaestroError/LarAgent) · [官网](https://laragent.ai/) · 组织维护
 
 **Laravel 项目的 AI Agent 开发框架**
 

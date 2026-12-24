@@ -1,6 +1,6 @@
 # leo123-tto/case-board
 
-⭐ 64 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/leo123-tto/case-board) · [官网](https://lawtools.top/?utm_source=github&utm_medium=repo&utm_campaign=caseboard) · 个人维护 · 中文 README
+⭐ 65 · Rust · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/leo123-tto/case-board) · [官网](https://lawtools.top/?utm_source=github&utm_medium=repo&utm_campaign=caseboard) · 个人维护 · 中文 README
 
 **面向律师的本地案件管理与法律 AI 办案桌面工作台**
 

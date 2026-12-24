@@ -1,6 +1,6 @@
 # hurry060215-tech/learnnote-assistant
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hurry060215-tech/learnnote-assistant) · [官网](https://hurry060215-tech.github.io/learnnote-assistant/) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hurry060215-tech/learnnote-assistant) · [官网](https://hurry060215-tech.github.io/learnnote-assistant/) · 个人维护 · 中文 README
 
 **本地优先的 AI 学习助手：把视频转成可回溯的学习笔记**
 

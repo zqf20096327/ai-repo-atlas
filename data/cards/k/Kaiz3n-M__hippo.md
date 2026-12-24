@@ -1,6 +1,6 @@
 # Kaiz3n-M/hippo
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
 
 **为 AI 编码代理提供本地长期记忆的 MCP 服务**
 

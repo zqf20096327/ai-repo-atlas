@@ -1,6 +1,6 @@
 # agentmessaging/protocol
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
 **供 AI agent 之间安全发现、认证与通信的开放协议**
 

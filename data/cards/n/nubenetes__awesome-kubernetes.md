@@ -1,6 +1,6 @@
 # nubenetes/awesome-kubernetes
 
-⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
+⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
 **2018 年起持续维护的 Kubernetes/云原生/Agentic AI 参考资源策展存档**
 

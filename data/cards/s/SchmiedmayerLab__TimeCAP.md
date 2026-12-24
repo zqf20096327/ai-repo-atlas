@@ -1,6 +1,6 @@
 # SchmiedmayerLab/TimeCAP
 
-⭐ 14 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SchmiedmayerLab/TimeCAP) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SchmiedmayerLab/TimeCAP) · 组织维护
 
 **把多通道传感器记录转为带描述文本的时序数据集管线**
 

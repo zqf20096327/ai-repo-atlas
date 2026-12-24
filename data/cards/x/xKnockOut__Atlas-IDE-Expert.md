@@ -1,6 +1,6 @@
 # xKnockOut/Atlas-IDE-Expert
 
-⭐ 18 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
+⭐ 18 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xKnockOut/Atlas-IDE-Expert) · 个人维护
 
 **RAD Studio 插件：代码分析重构增强，MCP 让 AI 助手接入 IDE**
 

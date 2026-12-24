@@ -1,6 +1,6 @@
 # Xquik-dev/tweetclaw
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Xquik-dev/tweetclaw) · [官网](https://docs.xquik.com/guides/tweetclaw) · 组织维护
 
 **给 OpenClaw agent 提供 X (Twitter) 搜索/抓取/发推能力的插件**
 

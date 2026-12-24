@@ -1,6 +1,6 @@
 # denizgolbas/faustian
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/denizgolbas/faustian) · [官网](https://denizgolbas.github.io/faustian/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/denizgolbas/faustian) · [官网](https://denizgolbas.github.io/faustian/) · 个人维护
 
 **macOS/Linux/Windows 编辑器，并行运行多个 AI 编码 agent**
 

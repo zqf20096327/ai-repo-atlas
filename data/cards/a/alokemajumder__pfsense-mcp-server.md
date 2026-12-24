@@ -1,6 +1,6 @@
 # alokemajumder/pfsense-mcp-server
 
-⭐ 131 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alokemajumder/pfsense-mcp-server) · [官网](https://pfsensemcp.alokemajumder.com) · 个人维护
+⭐ 132 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alokemajumder/pfsense-mcp-server) · [官网](https://pfsensemcp.alokemajumder.com) · 个人维护
 
 **用自然语言经 MCP 管理 pfSense 防火墙的服务器**
 

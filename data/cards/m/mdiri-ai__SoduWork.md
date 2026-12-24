@@ -1,6 +1,6 @@
 # mdiri-ai/SoduWork
 
-⭐ 10,434 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mdiri-ai/SoduWork) · [官网](https://www.soduwork.ai) · 组织维护 · 中文 README
+⭐ 10,360 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mdiri-ai/SoduWork) · [官网](https://www.soduwork.ai) · 组织维护 · 中文 README
 
 **自托管的团队多 agent 协作与验收平台**
 

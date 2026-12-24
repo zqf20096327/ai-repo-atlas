@@ -1,6 +1,6 @@
 # HnDK0/MiruTime
 
-⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/HnDK0/MiruTime) · [官网](https://github.com/HnDK0/MiruTime/releases) · 个人维护
+⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/HnDK0/MiruTime) · [官网](https://github.com/HnDK0/MiruTime/releases) · 个人维护
 
 **安卓开源小说/漫画/视频阅读器，内置 LLM 翻译与离线阅读**
 

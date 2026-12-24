@@ -1,6 +1,6 @@
 # vishalhabib99/mcp-doctor
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vishalhabib99/mcp-doctor) · [官网](https://vishalhabib99.github.io/mcp-doctor/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vishalhabib99/mcp-doctor) · [官网](https://vishalhabib99.github.io/mcp-doctor/) · 个人维护
 
 **MCP 服务器与调用它的 AI agent 的 Lint、模糊测试与守卫工具**
 

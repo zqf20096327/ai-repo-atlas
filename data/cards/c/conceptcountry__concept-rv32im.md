@@ -1,6 +1,6 @@
 # conceptcountry/concept-rv32im
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/conceptcountry/concept-rv32im) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **将 RV32IM 机器编译进 27B 模型权重的研究工件库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # virtualramblas/Domain-Specific-Small-Language-Models
 
-⭐ 113 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/virtualramblas/Domain-Specific-Small-Language-Models) · 个人维护
+⭐ 114 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/virtualramblas/Domain-Specific-Small-Language-Models) · 个人维护
 
 **《Domain-Specific Small Language Models》一书配套 Colab 笔记本仓库**
 

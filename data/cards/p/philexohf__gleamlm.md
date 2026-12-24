@@ -1,6 +1,6 @@
 # philexohf/gleamlm
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
 
 **从零实现的大语言模型全栈训练平台，学习与实战 LLM 工程链路**
 

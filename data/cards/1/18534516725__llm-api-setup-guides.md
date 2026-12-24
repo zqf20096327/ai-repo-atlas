@@ -1,6 +1,6 @@
 # 18534516725/llm-api-setup-guides
 
-⭐ 61 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
+⭐ 62 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/18534516725/llm-api-setup-guides) · [官网](https://18534516725.github.io/llm-api-setup-guides/) · 组织维护 · 中文 README
 
 **面向国内用户的 AI API 接入中文教程集（149 篇，108 款工具）**
 

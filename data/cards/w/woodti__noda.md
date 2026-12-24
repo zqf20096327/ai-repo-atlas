@@ -1,6 +1,6 @@
 # woodti/noda
 
-⭐ 154 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 组织维护 · 中文 README
+⭐ 154 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/woodti/noda) · [官网](https://woodui.com/noda/) · 组织维护 · 中文 README
 
 **给 macOS 工程师的本地优先原生白板，AI Agent 可直接画图改图**
 

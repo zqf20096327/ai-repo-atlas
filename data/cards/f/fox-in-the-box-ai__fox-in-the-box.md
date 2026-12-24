@@ -1,6 +1,6 @@
 # fox-in-the-box-ai/fox-in-the-box
 
-⭐ 92 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
+⭐ 93 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fox-in-the-box-ai/fox-in-the-box) · [官网](https://foxinthebox.io) · 组织维护
 
 **自托管个人 AI 助手平台：一键安装本地运行的助手**
 

@@ -1,6 +1,6 @@
 # chohangul91-hash/jogamdo-local-ai
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chohangul91-hash/jogamdo-local-ai) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chohangul91-hash/jogamdo-local-ai) · 个人维护
 
 **面向调查审计人员的离线韩文本地 AI 工作区**
 

@@ -1,6 +1,6 @@
 # graphiq/thynote
 
-⭐ 3 · Go · 推送 2026-12-21 · [GitHub](https://github.com/graphiq/thynote) · [官网](https://thynote.vercel.app) · 组织维护
+⭐ 3 · Go · 推送 2026-12-24 · [GitHub](https://github.com/graphiq/thynote) · [官网](https://thynote.vercel.app) · 组织维护
 
 **本地优先的桌面笔记应用，内置可提问笔记的 AI 助手**
 

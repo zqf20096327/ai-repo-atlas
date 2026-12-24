@@ -1,6 +1,6 @@
 # sanderland/script_tok
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sanderland/script_tok) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sanderland/script_tok) · 个人维护
 
 **面向研究者的分词算法工具库：实现 BPE/Unigram/MinGram 等训练与评估**
 

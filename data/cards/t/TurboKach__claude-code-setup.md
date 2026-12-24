@@ -1,6 +1,6 @@
 # TurboKach/claude-code-setup
 
-⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TurboKach/claude-code-setup) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/TurboKach/claude-code-setup) · 个人维护
 
 **Claude Code 多智能体编排配置套件：规划→执行→评审→合并流水线**
 

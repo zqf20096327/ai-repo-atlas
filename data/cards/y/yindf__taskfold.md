@@ -1,6 +1,6 @@
 # yindf/taskfold
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/yindf/taskfold) · [官网](https://www.npmjs.com/package/dsh-taskfold) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yindf/taskfold) · [官网](https://www.npmjs.com/package/dsh-taskfold) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：将已完成的任务段折叠为摘要，按需召回原文**
 

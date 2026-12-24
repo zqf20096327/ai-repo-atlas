@@ -1,6 +1,6 @@
 # huggingface/training-agents-course
 
-⭐ 80 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
+⭐ 81 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
 
 **免费的语言模型后训练智能体课程：教 SFT/蒸馏/RL 训练 Agent**
 

@@ -1,6 +1,6 @@
 # shakl320/ai-quiz-helper
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/shakl320/ai-quiz-helper) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/shakl320/ai-quiz-helper) · 个人维护 · 中文 README
 
 **浏览器扩展：读网页题目并调大模型自动作答回填**
 

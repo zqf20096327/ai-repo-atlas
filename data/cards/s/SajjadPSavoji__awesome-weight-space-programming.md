@@ -1,6 +1,6 @@
 # SajjadPSavoji/awesome-weight-space-programming
 
-⭐ 15 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/SajjadPSavoji/awesome-weight-space-programming) · [官网](https://rikiyat.github.io/blog/weight-space-programming/) · 个人维护
+⭐ 15 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/SajjadPSavoji/awesome-weight-space-programming) · [官网](https://rikiyat.github.io/blog/weight-space-programming/) · 个人维护
 
 **权重空间编程论文与代码的每日更新策展清单**
 

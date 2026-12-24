@@ -1,6 +1,6 @@
 # Lap-Platform/LAP
 
-⭐ 347 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Lap-Platform/LAP) · [官网](https://lap.sh/) · 组织维护
+⭐ 346 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Lap-Platform/LAP) · [官网](https://lap.sh/) · 组织维护
 
 **把 API 规范编译为压缩的 Agent 原生格式的 CLI 平台**
 

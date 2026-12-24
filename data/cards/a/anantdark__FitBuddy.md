@@ -1,6 +1,6 @@
 # anantdark/FitBuddy
 
-⭐ 42 · Kotlin · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/anantdark/FitBuddy) · [官网](https://anantdark.github.io/FitBuddy/) · 个人维护
+⭐ 43 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/anantdark/FitBuddy) · [官网](https://anantdark.github.io/FitBuddy/) · 个人维护
 
 **Android 端 AI 健康追踪应用：记录饮食、拍照/条码录入热量**
 

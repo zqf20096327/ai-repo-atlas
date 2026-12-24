@@ -1,6 +1,6 @@
 # begin0808/LiveCaption
 
-⭐ 113 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · 推送 2026-12-13 · [GitHub](https://github.com/begin0808/LiveCaption) · 个人维护 · 中文 README
 
 **网页影音实时双语字幕：本地语音识别加可选离线翻译**
 

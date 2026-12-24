@@ -1,6 +1,6 @@
 # zgs225/pi2.nvim
 
-⭐ 26 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
+⭐ 26 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
 
 **Neovim 编码 agent 插件：聊天、diff 审查、会话与子 agent**
 

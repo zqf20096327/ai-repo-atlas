@@ -1,6 +1,6 @@
 # darren7753/vidio_google_play_store_reviews
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/darren7753/vidio_google_play_store_reviews) · [官网](https://vidioreviews.streamlit.app/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/darren7753/vidio_google_play_store_reviews) · [官网](https://vidioreviews.streamlit.app/) · 个人维护
 
 **Vidio 应用 28.4 万条 Google Play 评论的自动抓取、LLM 标注与可视化数据管道**
 

@@ -1,6 +1,6 @@
 # oaze-aigc/wechat-official-account-ops-skill
 
-⭐ 64 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 个人维护 · 中文 README
+⭐ 74 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 个人维护 · 中文 README
 
 **让自媒体运营者把公众号全链路交给 agent 托管的 skill**
 

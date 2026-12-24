@@ -1,6 +1,6 @@
 # OJamals/fi
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OJamals/fi) · [官网](https://github.com/OJamals/fi) · 组织维护
 
 **将现有 AI 订阅账号接入一个开源编码工作区**
 

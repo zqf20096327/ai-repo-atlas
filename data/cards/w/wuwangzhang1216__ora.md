@@ -1,6 +1,6 @@
 # wuwangzhang1216/ora
 
-⭐ 67 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
+⭐ 68 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
 
 **给 macOS 用户的菜单栏实时语音翻译应用**
 

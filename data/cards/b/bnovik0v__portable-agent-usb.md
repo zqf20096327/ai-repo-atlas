@@ -1,6 +1,6 @@
 # bnovik0v/portable-agent-usb
 
-⭐ 15 · Shell · MIT · 推送 2026-03-05 · [GitHub](https://github.com/bnovik0v/portable-agent-usb) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-03-05 · [GitHub](https://github.com/bnovik0v/portable-agent-usb) · 个人维护
 
 **U 盘便携运行 Claude Code 与 Codex 的零安装启动器**
 

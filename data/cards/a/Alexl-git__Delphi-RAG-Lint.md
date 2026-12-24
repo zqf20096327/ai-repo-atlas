@@ -1,6 +1,6 @@
 # Alexl-git/Delphi-RAG-Lint
 
-⭐ 24 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
+⭐ 24 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
 
 **给 Delphi 开发者与 AI 助手提供代码索引、lint 与重构查询**
 

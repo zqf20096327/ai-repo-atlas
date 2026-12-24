@@ -1,6 +1,6 @@
 # alexeyjenkins/crewai
 
-⭐ 48 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alexeyjenkins/crewai) · [官网](https://alexeyjenkins.github.io/crewai/) · 个人维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alexeyjenkins/crewai) · [官网](https://alexeyjenkins.github.io/crewai/) · 个人维护
 
 **面向 Windows 开发者的多 Agent 编排框架 CrewAI 参考页**
 

@@ -1,6 +1,6 @@
 # microsoft/msrgamut
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/microsoft/msrgamut) · [官网](https://microsoft.github.io/msrgamut/) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/msrgamut) · [官网](https://microsoft.github.io/msrgamut/) · 组织维护
 
 **交互式可视化广义可加模型（GAM）以理解机器学习模型的原型工具**
 

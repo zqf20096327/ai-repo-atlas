@@ -1,6 +1,6 @@
 # deus-h/claudeus-wp-mcp
 
-⭐ 161 · TypeScript · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/deus-h/claudeus-wp-mcp) · [官网](https://deusware.se/en/projects/cwpmcp) · 组织维护
+⭐ 162 · TypeScript · NOASSERTION · 推送 2026-03-16 · [GitHub](https://github.com/deus-h/claudeus-wp-mcp) · [官网](https://deusware.se/en/projects/cwpmcp) · 组织维护
 
 **面向 WordPress 的 MCP 服务器：145 个工具供 AI 客户端管理站点**
 

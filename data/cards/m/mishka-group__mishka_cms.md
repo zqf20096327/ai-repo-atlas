@@ -1,6 +1,6 @@
 # mishka-group/mishka_cms
 
-⭐ 40 · Elixir · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
+⭐ 40 · Elixir · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mishka-group/mishka_cms) · [官网](https://mishka.tools/cms) · 组织维护
 
 **Elixir/Phoenix 多租户实时 CMS，带可视化建页与可接自有模型的 AI 助手**
 

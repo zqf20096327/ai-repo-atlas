@@ -1,6 +1,6 @@
 # Docker-Hunterpedia/Helpdock
 
-⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
+⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
 
 **自托管客服平台：工单/帮助中心/聊天挂件/知识库AI，多品牌单部署**
 

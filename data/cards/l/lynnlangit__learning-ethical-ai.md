@@ -1,6 +1,6 @@
 # lynnlangit/learning-ethical-ai
 
-⭐ 19 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lynnlangit/learning-ethical-ai) · [官网](https://lynnlangit.github.io/learning-ethical-ai/07-visualizations/mcp-threat-sim.html) · 个人维护
+⭐ 19 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lynnlangit/learning-ethical-ai) · [官网](https://lynnlangit.github.io/learning-ethical-ai/05-agentic-safety/mcp-threat-sim.html) · 个人维护
 
 **面向开发者的伦理 AI 学习资源与示例集**
 

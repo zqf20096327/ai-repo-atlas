@@ -1,6 +1,6 @@
 # shawnrushefsky/comfyui-mcp
 
-⭐ 21 · TypeScript · MIT · 推送 2026-01-28 · [GitHub](https://github.com/shawnrushefsky/comfyui-mcp) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-01-28 · [GitHub](https://github.com/shawnrushefsky/comfyui-mcp) · 个人维护
 
 **让 Claude 等 AI 助手通过 MCP 操控 ComfyUI 生成图像/视频/音频**
 

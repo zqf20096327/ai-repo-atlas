@@ -1,6 +1,6 @@
 # microsoft/T-MAC
 
-⭐ 1,014 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/T-MAC) · 组织维护
+⭐ 1,015 · C++ · MIT · 推送 2026-12-04 · [GitHub](https://github.com/microsoft/T-MAC) · 组织维护
 
 **CPU/NPU 上的低比特 LLM 推理加速内核库，用查表替代反量化**
 

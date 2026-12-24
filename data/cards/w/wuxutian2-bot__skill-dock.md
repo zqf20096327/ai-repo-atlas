@@ -1,6 +1,6 @@
 # wuxutian2-bot/skill-dock
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wuxutian2-bot/skill-dock) · 个人维护 · 中文 README
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wuxutian2-bot/skill-dock) · 个人维护 · 中文 README
 
 **Windows 灵动岛式 AI Agent Skill 管理：扫描、翻译与跨 Agent 安装**
 

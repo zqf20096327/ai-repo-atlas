@@ -1,6 +1,6 @@
 # liraelcelebrate-beep/colab-gpu-grabber
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/liraelcelebrate-beep/colab-gpu-grabber) · 个人维护 · 中文 README
+⭐ 40 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/liraelcelebrate-beep/colab-gpu-grabber) · 个人维护 · 中文 README
 
 **自动抢占 Google Colab 高配 GPU 并定时停卡的浏览器扩展**
 

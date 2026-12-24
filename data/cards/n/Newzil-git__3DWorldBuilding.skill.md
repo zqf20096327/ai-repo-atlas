@@ -1,6 +1,6 @@
 # Newzil-git/3DWorldBuilding.skill
 
-⭐ 109 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill) · 个人维护 · 中文 README
+⭐ 144 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Newzil-git/3DWorldBuilding.skill) · 个人维护 · 中文 README
 
 **指导 AI agent 在 Blender 中搭建并渲染 3D 世界的工作流技能包**
 

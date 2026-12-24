@@ -1,6 +1,6 @@
 # nitrictech/sugabots
 
-⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
+⭐ 105 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nitrictech/sugabots) · [官网](https://sugabots.ai) · 组织维护
 
 **自托管工作区：团队与多个 AI 机器人协作办公**
 

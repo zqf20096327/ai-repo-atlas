@@ -1,6 +1,6 @@
 # axisvela/praxo-core-delphi
 
-⭐ 7 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-delphi) · [官网](https://axisvela.github.io/praxo-core/languages/delphi/) · 组织维护
+⭐ 7 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-delphi) · [官网](https://axisvela.github.io/praxo-core/languages/delphi/) · 组织维护
 
 **Delphi/Free Pascal 可嵌入 AI agent 框架：内置工具、策略与检查点**
 

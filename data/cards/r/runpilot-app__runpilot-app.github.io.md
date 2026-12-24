@@ -1,6 +1,6 @@
 # runpilot-app/runpilot-app.github.io
 
-⭐ 3 · 推送 2026-12-15 · [GitHub](https://github.com/runpilot-app/runpilot-app.github.io) · [官网](https://runpilot.cn/) · 个人维护 · 中文 README
+⭐ 3 · 推送 2026-12-24 · [GitHub](https://github.com/runpilot-app/runpilot-app.github.io) · [官网](https://runpilot.cn/) · 个人维护 · 中文 README
 
 **免 root 安卓自动化工具，AI 帮非程序员生成操作脚本**
 

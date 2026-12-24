@@ -1,6 +1,6 @@
 # traccia-ai/traccia-py
 
-⭐ 570 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
+⭐ 570 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
 
 **AI agent 控制面 SDK：追踪、评测与调用前策略拦截**
 

@@ -1,6 +1,6 @@
 # costajohnt/oss-autopilot
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
 
 **帮开源贡献者追踪 PR、发现可合并 issue 的 Claude Code 插件**
 

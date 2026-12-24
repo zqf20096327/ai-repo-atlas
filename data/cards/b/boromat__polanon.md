@@ -1,6 +1,6 @@
 # boromat/polanon
 
-⭐ 44 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/boromat/polanon) · [官网](https://boromat.pl/polanon/) · 个人维护
 
 **波兰语优先的 LLM 调用可逆 PII 掩码库**
 

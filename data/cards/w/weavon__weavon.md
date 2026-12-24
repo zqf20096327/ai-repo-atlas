@@ -1,10 +1,10 @@
 # weavon/weavon
 
-⭐ 1,406 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
+⭐ 1,416 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/weavon/weavon) · [官网](https://weavon.org) · 组织维护
 
-**Pandoc 3.14 的 Rust 单文件替代品：56 输入/83 输出格式文档转换**
+**Rust 编写的 Pandoc 3.14 单二进制替代文档转换器**
 
-用 Rust 编写的单二进制文档转换与发布工具，兼容 Pandoc 3.14（宣称 67,041 个一致性测试全部通过），读取 56 种格式、写出 83 种。原生模式提供无需 TeX 的内置 PDF 引擎、HTML 书籍、RAG 分块、语义 diff、Word 修订、脱敏、邮件合并、MCP/HTTP 服务器，以及 Lua 5.4 与沙箱 WebAssembly 过滤器；`--compat=pandoc` 或以 `pandoc` 名称运行时镜像 Pandoc 行为。提供 macOS/Linux/Windows 预编译包、容器镜像、crates.io 源码安装及 GitHub Actions 集成。
+用 Rust 实现的文档转换与发布工具，以单个 11.36 MB 二进制提供，兼容模式声称通过 Pandoc 3.14 全部 67,143 项基线测试，可通过 pandoc 命令名或 --compat 参数以 Pandoc 模式运行。原生模式读取 56 种格式、写出 83 种，内置无需 TeX 的 PDF 引擎，另提供 RAG 分块、语义 diff、文档 lint、提示注入检查、MCP/HTTP 服务、Lua 5.4 与沙箱 WebAssembly 过滤器。安装覆盖 macOS/Linux/Windows 预构建包、Homebrew/Scoop/cargo/.deb/.rpm 与容器镜像。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单文件 11.36 MB 二进制，宣称通过 Pandoc 3.14 全部 67,041 项一致性测试
-- 内置 PDF 引擎无需 TeX 安装，支持 PDF/A-2u 与 PDF/UA-1 检查
-- 56 种输入格式与 83 种输出格式互转，含 DOCX/XLSX/PPTX 编辑与 PDF 编辑
-- RAG 分块、MCP 与 HTTP 服务器、Lua 5.4 与沙箱 WASM 过滤器
+- 单二进制兼容 Pandoc 3.14，可通过 pandoc 命令直接替换运行
+- 内置 PDF 引擎无需 TeX，支持 PDF/A-2u 与 PDF/UA-1 检查
+- 56 输入/83 输出格式，含 RAG 分块与语义 diff、Word redlines
+- 支持 Lua 5.4、JSON 1.22 与沙箱 WebAssembly 过滤器，提供 MCP 与 HTTP 服务
 
 ## 适用场景
 
-- 在 CI 中把 Markdown 批量转换为 HTML、Word、PDF
-- 需要不依赖 TeX 的 Pandoc 兼容转换方案
-- 为 RAG 流水线把文档切分成语料块
-- 对文档做脱敏与提示注入检查
+- 批量将 Markdown 转换为 HTML、Word、PDF 而无需安装 TeX
+- 替换现有 Pandoc 流水线（Quarto/Make/GitHub Actions）
+- 为 RAG 流水线对文档做分块
+- 对 DOCX/PDF 做编辑、脱敏与提示注入检查
 
 ## 场景标签
 
-`文档解析` `RAG` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L20: Weavon is a fast, single-binary document converter and publishing tool written
 > L29: as `weavon` to unlock native features like a built-in PDF engine with no TeX,
-> L30: HTML books, RAG chunking, semantic diff and Word redlines, redaction, mail
+> L32: filters, and sandboxed WebAssembly filters. Weavon is an independent project
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `49bc28e84e0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `477a8beed8e8` · [字段定义](../../DATASET.md)*

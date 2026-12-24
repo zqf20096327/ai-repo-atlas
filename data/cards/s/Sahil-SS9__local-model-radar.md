@@ -1,6 +1,6 @@
 # Sahil-SS9/local-model-radar
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Sahil-SS9/local-model-radar) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Sahil-SS9/local-model-radar) · 个人维护
 
 **每日评估本地 AI 模型并筛出值得尝试者的只读雷达工具**
 

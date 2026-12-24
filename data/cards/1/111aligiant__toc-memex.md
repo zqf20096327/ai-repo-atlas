@@ -1,6 +1,6 @@
 # 111aligiant/toc-memex
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/111aligiant/toc-memex) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/111aligiant/toc-memex) · 个人维护 · 中文 README
 
 **把本地文档汇编成可供 Agent 经 MCP 检索的图书馆藏**
 

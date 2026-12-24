@@ -1,6 +1,6 @@
 # context-graph-ai/contextdb
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/context-graph-ai/contextdb) · [官网](https://contextdb.tech) · 个人维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/context-graph-ai/contextdb) · [官网](https://contextdb.tech) · 个人维护
 
 **为 agent 记忆系统提供的嵌入式数据库：关系/图/向量统一事务**
 

@@ -1,10 +1,10 @@
 # mainplane-ai/mainplane
 
-⭐ 1,063 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
+⭐ 1,070 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mainplane-ai/mainplane) · [官网](https://mainplane.ai) · 组织维护
 
-**自托管的多机 agent 编排工具：用自己的订阅在自有机器上运行 bots**
+**开源自托管 agent 编排框架：在自有机器上运行和管理多 agent**
 
-开源 agent harness 与多机工作区：用户接入自己的 Claude/ChatGPT/OpenCode Go 订阅或 API key，将多台 Mac/Windows/Linux 机器连成 mesh 网络，一台轻量 server 作控制平面并默认兼作 worker，agents 在 worker 上执行终端命令。提供项目视图与主 bot 仪表盘通知、编排者 bot 拆分任务并调度子 agents、手机端完整功能访问、跨机共享内存与文件（Linux 托管远程文件系统）、终端 UI。内置 WireGuard 私有网络，无需 Tailscale。MIT 许可，自托管，一行脚本安装。
+Mainplane 是一个开源的 agent harness 与多机工作区：用户以自有订阅（Claude Code、Codex、OpenCode Go）或 API key 接入模型，在自有机器上运行 agent。架构由一个 server（控制面，保存状态与密钥）和多个 worker（执行终端命令）组成，内置 WireGuard 私有网络免 Tailscale，支持跨机器共享文件与内存、项目看板、编排 subagent、手机端访问与终端 UI。MIT 许可，自托管，单机即可运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一台 server + 多个 worker 的多机 agent 编排，自带 WireGuard 私有网络
-- 编排者 bot 可接管整个项目并调度子 agents
-- 手机端以完整功能访问项目、agents 与仪表盘
-- 支持 Claude 订阅、ChatGPT 订阅、OpenCode Go、API key 与本地模型
+- server/worker 多机架构，一台常开机作为控制面，多机作为 worker
+- 内置 WireGuard 私有网络，无需 Tailscale
+- 支持终端、浏览器 Web UI、手机端访问，数据全量同步
+- 编排 bot 将项目拆分并调度 subagent 完成
 
 ## 适用场景
 
-- 把整个项目交给一个 bot 拆分并协调多个子 agents 完成
-- 在手机上查看和继续家里/公司机器上运行的 agent 任务
-- 多台机器共享同一份 agent 内存与文件系统
+- 把整个项目交给一个 bot 拆分并交给多个 subagent 执行
+- 在手机上远程查看和控制家中/服务器上的 agent 会话
+- 多台 Mac/Windows/Linux 机器共享文件与 agent 记忆
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  Mainplane is an open source agent harness and multi-machine workspace. Bring your own Claude, Codex, or OpenCode Go
-> L27: 1. Identify the correct roles for the machines you control. One Mainplane server: this runs the mesh network, holds
 > L86: Claude Code and Codex are coding agents in one terminal on one machine. Mainplane is a harness for many agents acro
+> L98: Yes. Mainplane is open source under the MIT license, and you host it yourself. You pay only for your model subscrip
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eeffa4c612ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `48a702b62830` · [字段定义](../../DATASET.md)*

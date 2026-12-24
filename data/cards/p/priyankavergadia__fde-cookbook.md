@@ -1,6 +1,6 @@
 # priyankavergadia/fde-cookbook
 
-⭐ 364 · Python · 推送 2026-12-23 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
+⭐ 374 · Python · 推送 2026-12-24 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
 
 **面向 FDE 求职者的 30 篇 AI 系统设计教程与可运行示例**
 

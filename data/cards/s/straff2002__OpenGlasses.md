@@ -1,6 +1,6 @@
 # straff2002/OpenGlasses
 
-⭐ 156 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护
+⭐ 158 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/straff2002/OpenGlasses) · [官网](https://testflight.apple.com/join/1dcAytte) · 组织维护
 
 **iPhone/眼镜上的私人 AI 助手，可自选云端或本地模型**
 

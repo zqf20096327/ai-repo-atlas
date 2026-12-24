@@ -1,6 +1,6 @@
 # jschm42/taleweaver
 
-⭐ 31 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
 
 **面向玩家的本地优先 AI 互动小说引擎，结合确定性规则与 LLM 叙事**
 

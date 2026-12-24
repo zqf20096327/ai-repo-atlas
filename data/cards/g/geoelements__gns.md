@@ -1,6 +1,6 @@
 # geoelements/gns
 
-⭐ 246 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/geoelements/gns) · [官网](https://www.geoelements.org/gns/) · 组织维护
+⭐ 247 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/geoelements/gns) · [官网](https://www.geoelements.org/gns/) · 组织维护
 
 **GNN 代理模拟器：模拟颗粒与流体系统替代数值方法**
 

@@ -1,6 +1,6 @@
 # lunaroute/lunatic-local
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
 **纯 Rust 单二进制本地推理服务器：跑 LLM、视觉与语音转写**
 

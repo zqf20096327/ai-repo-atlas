@@ -1,6 +1,6 @@
 # marcusquinn/aidevops
 
-⭐ 490 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
+⭐ 490 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
 **AI DevOps 框架：为开发者跨多种 AI 编码工具提供统一运维层**
 

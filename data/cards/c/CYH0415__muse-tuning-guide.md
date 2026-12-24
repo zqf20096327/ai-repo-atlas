@@ -1,6 +1,6 @@
 # CYH0415/muse-tuning-guide
 
-⭐ 12 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CYH0415/muse-tuning-guide) · 个人维护 · 中文 README
+⭐ 13 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CYH0415/muse-tuning-guide) · 个人维护 · 中文 README
 
 **帮助 Meta Muse 用户诊断修复记忆膨胀与规则冲突的指南**
 

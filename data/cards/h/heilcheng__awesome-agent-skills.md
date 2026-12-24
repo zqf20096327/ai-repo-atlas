@@ -1,10 +1,10 @@
 # heilcheng/awesome-agent-skills
 
-⭐ 6,530 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护 · 中文 README
+⭐ 6,532 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/heilcheng/awesome-agent-skills) · [官网](http://agent-skill.co) · 个人维护 · 中文 README
 
-**面向 AI 用户的 agent skills 策展目录与使用教程**
+**面向 AI 助手用户的 Agent Skills 策展目录与教程**
 
-社区维护的 Agent Skills 索引：收集各官方团队（Anthropic、OpenAI、Google、Hugging Face、Cloudflare、Vercel 等）发布的 SKILL.md 技能条目，按平台与领域分类组织。README 解释 skill 的三段加载机制（浏览/加载/使用），给出把技能载入 Claude Code、Claude.ai、Codex、Copilot、Autohand Code 的操作步骤，并推荐 SkillsMP、skills.sh、npx skills CLI 等发现与管理工具。强调收录真实工程团队实际使用的技能，不收录批量生成仓库。
+社区策展的 Agent Skills 清单：收录来自 Anthropic、OpenAI、Google、Hugging Face、Cloudflare、Vercel 等工程团队实际使用的 SKILL.md 技能文件，按平台与基础设施类别组织，并提供技能概念解释与三级加载机制说明。用户从目录选取技能后，通过 Claude Code /skills add、粘贴 SKILL.md URL 或 npx skills CLI 加载到兼容 agent（Claude Code、Codex、Cursor、Gemini CLI 等）中。维护方同时运营 agent-skill.co 在线目录站点。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 分类收录多家官方团队的 SKILL.md 技能条目
-- 提供多平台技能载入步骤（Claude Code /skills add、Autohand 等）
-- 介绍 npx skills CLI 的查找、安装、更新、卸载命令
-- 提供 agent-skill.co 在线目录浏览
+- 收录 Anthropic、OpenAI、Google、Hugging Face 等官方技能目录条目
+- 说明 SKILL.md 技能的三级加载机制（Browse→Load→Use）
+- 提供 npx skills CLI 与 SkillsMP、skills.sh 两种技能发现渠道
+- 列出 10 个兼容 agent 平台及其文档链接
 
 ## 适用场景
 
-- 为 Claude Code/Codex 等 agent 查找可用技能
-- 按平台浏览官方技能目录
-- 用 CLI 工具安装和管理技能文件
+- 为 Claude Code/Codex 等 agent 查找可直接加载的技能文件
+- 了解 agent skills 的概念与加载原理
+- 按平台浏览各公司官方维护的技能仓库
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L11: Never heard of "agent skills" before? You're in the right place. This is a community-curated list of simple text fi
-> L33: Skills are simple text files (called `SKILL.md`) that teach an AI how to do specific tasks. When you ask the AI to 
+> L31: Think of **Agent Skills** as "how-to guides" for AI assistants. Instead of the AI needing to know everything upfron
 > L93: ## Official Skill Directories
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `28dd64e2cef9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `aa8f41aa86d2` · [字段定义](../../DATASET.md)*

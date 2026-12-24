@@ -1,6 +1,6 @@
 # abu942867-png/ai-video-workflow
 
-⭐ 3 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/abu942867-png/ai-video-workflow) · [官网](https://abu942867-png.github.io/ai-video-workflow/) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/abu942867-png/ai-video-workflow) · [官网](https://abu942867-png.github.io/ai-video-workflow/) · 个人维护 · 中文 README
 
 **把口播音频做成横屏科普视频的 AI 助手工作流**
 

@@ -1,6 +1,6 @@
 # unisong/agent-title-sync
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/unisong/agent-title-sync) · 个人维护 · 中文 README
 
 **给多 AI Coding Agent 统一母语会话标题与实时任务状态的工具**
 

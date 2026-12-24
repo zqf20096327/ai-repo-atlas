@@ -1,6 +1,6 @@
 # cachekernel2/openai-agents-sdk
 
-⭐ 51 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cachekernel2/openai-agents-sdk) · [官网](https://cachekernel2.github.io/openai-agents-sdk/) · 个人维护
+⭐ 191 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cachekernel2/openai-agents-sdk) · [官网](https://cachekernel2.github.io/openai-agents-sdk/) · 个人维护
 
 **Windows 下 OpenAI Agents SDK 的参考页与安装入口**
 

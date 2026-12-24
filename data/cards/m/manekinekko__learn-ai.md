@@ -1,6 +1,6 @@
 # manekinekko/learn-ai
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/manekinekko/learn-ai) · [官网](https://learn-ai.wassim.dev) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manekinekko/learn-ai) · [官网](https://learn-ai.wassim.dev) · 个人维护
 
 **浏览器内可视化 LLM 原理的教学交互场**
 

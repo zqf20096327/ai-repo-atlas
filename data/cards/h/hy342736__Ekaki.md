@@ -1,6 +1,6 @@
 # hy342736/Ekaki
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hy342736/Ekaki) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hy342736/Ekaki) · 个人维护 · 中文 README
 
 **给本地 ComfyUI 二次元创作者的桌面 AI 出图工作台**
 

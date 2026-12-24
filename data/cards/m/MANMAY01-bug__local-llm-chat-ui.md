@@ -1,6 +1,6 @@
 # MANMAY01-bug/local-llm-chat-ui
 
-⭐ 20 · CMake · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
+⭐ 10 · CMake · MIT · 推送 2026-12-12 · [GitHub](https://github.com/MANMAY01-bug/local-llm-chat-ui) · 个人维护
 
 **便携 Windows exe：运行本地 GGUF 模型的浏览器聊天/Agent 界面**
 

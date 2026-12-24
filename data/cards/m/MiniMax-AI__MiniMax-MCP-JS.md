@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-MCP-JS
 
-⭐ 134 · TypeScript · MIT · 推送 2026-08-21 · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP-JS) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
+⭐ 135 · TypeScript · MIT · 推送 2026-08-21 · [GitHub](https://github.com/MiniMax-AI/MiniMax-MCP-JS) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
 
 **MiniMax 官方 MCP 服务器：图像/视频生成、TTS、语音克隆工具**
 

@@ -1,6 +1,6 @@
 # Syngnat/GoNavi
 
-⭐ 2,125 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Syngnat/GoNavi) · [官网](https://gonavi.org) · 个人维护 · 中文 README
+⭐ 2,129 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Syngnat/GoNavi) · [官网](https://gonavi.org) · 个人维护 · 中文 README
 
 **面向开发者的多数据源数据库客户端，内置 AI 助手与 MCP**
 

@@ -1,6 +1,6 @@
 # GaryChen21/unbloat
 
-⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GaryChen21/unbloat) · 个人维护
 
 **给 AI 编码 agent 的上下文压缩工具：无损折叠工具输出以减少输入 token**
 

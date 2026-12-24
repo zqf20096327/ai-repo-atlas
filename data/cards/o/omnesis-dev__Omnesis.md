@@ -1,6 +1,6 @@
 # omnesis-dev/Omnesis
 
-⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/omnesis-dev/Omnesis) · [官网](https://omnesis.dev) · 组织维护
+⭐ 81 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/omnesis-dev/Omnesis) · [官网](https://omnesis.dev) · 组织维护
 
 **自托管个人数据索引：40+来源统一搜索并供 Agent 查询**
 

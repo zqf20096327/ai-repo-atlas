@@ -1,6 +1,6 @@
 # adamnursetyawan3/amrender-skill
 
-⭐ 17 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/adamnursetyawan3/amrender-skill) · [官网](https://am.zervida.my.id/) · 个人维护
+⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/adamnursetyawan3/amrender-skill) · [官网](https://am.zervida.my.id/) · 个人维护
 
 **供 AI agent 与终端使用的 Alight Motion 预设检查与渲染 CLI skill**
 

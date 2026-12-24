@@ -1,6 +1,6 @@
 # madebypan/deep-clean-ai-skill
 
-⭐ 22 · JavaScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/madebypan/deep-clean-ai-skill) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-08-09 · [GitHub](https://github.com/madebypan/deep-clean-ai-skill) · 个人维护 · 中文 README
 
 **macOS 存储审计 Codex 技能：只读扫描并生成交互报告**
 

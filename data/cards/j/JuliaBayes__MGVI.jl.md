@@ -1,6 +1,6 @@
 # JuliaBayes/MGVI.jl
 
-⭐ 10 · Julia · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/JuliaBayes/MGVI.jl) · [官网](https://juliabayes.org/MGVI.jl/) · 个人维护
+⭐ 10 · Julia · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/JuliaBayes/MGVI.jl) · [官网](https://juliabayes.org/MGVI.jl/) · 个人维护
 
 **Julia 实现的 MGVI 贝叶斯变分推断算法库**
 

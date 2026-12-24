@@ -1,6 +1,6 @@
 # KPST-LAB/Qml-engine
 
-⭐ 13 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/KPST-LAB/Qml-engine) · [官网](https://kpst-lab.github.io/Qml-engine/) · 组织维护 · 中文 README
+⭐ 13 · C++ · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/KPST-LAB/Qml-engine) · [官网](https://kpst-lab.github.io/Qml-engine/) · 组织维护 · 中文 README
 
 **企业级有状态多模态推理引擎：会话持久化与超窗记忆服务**
 

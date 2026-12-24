@@ -1,10 +1,10 @@
 # NVlabs/nanolize
 
-⭐ 2,060 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护 · 中文 README
+⭐ 2,441 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVlabs/nanolize) · [官网](https://nvlabs.github.io/nanolize/) · 组织维护
 
-**让编码 Agent 写精简代码并压缩现有仓库的技能/插件**
+**让编码 Agent 以更少 token 写代码的技能与仓库简化工具**
 
-NVIDIA Labs 发布的面向编码 Agent 的工具，含两部分：nano-skill 是常驻技能文件夹（nano-coding 面向通用软件，nano-code2video 面向 GLSL/Three.js/Blender/C++ 等程序化视频），安装到各 Agent 的 skills 目录后按需加载；nanolize 是 CLI 与 Claude/Codex 插件，把现有仓库重写为保留所选行为的紧凑版本，并通过冻结行为检查验证。要求 Python 3.11+、Git，Linux 上需要 bubblewrap。README 报告 9 个 Python 全仓库基准平均减少 45.3% token，1,318 项行为检查全部通过。
+NVIDIA Labs 出品的工具集，含三个部分：nano-skill 提供通用编码规则让 Agent 首次输出即写精简代码；nanolize 将已有仓库重写为精简版本，在隔离 worktree 中运行并用冻结行为检查验证保留的行为；nano-code2video harness 在 Linux Slurm 集群上协调多个 Agent 构建 Blender 场景并渲染影片，也支持单 Agent 技能模式。安装为 uv tool CLI 与 Claude/Codex 插件形式，完整渲染示例需 4 张 CUDA GPU 与付费模型会话，可先用 CPU 冒烟测试。
 
 ## 筛选速览
 
@@ -12,35 +12,34 @@ NVIDIA Labs 发布的面向编码 Agent 的工具，含两部分：nano-skill �
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- nano-skill 技能文件夹可装入 Claude/Codex/Gemini/Cursor 等多种 Agent 的 skills 目录
-- nanolize CLI/插件将现有仓库重写为保留行为的紧凑版本
-- product=video 模式追踪渲染读取文件并校验输出视频与音频
-- 支持 Slurm 集群标志（gpu_partition/gpu_qos）与 --cn 选项
+- nanolize CLI 将任意仓库重写为精简版并以冻结行为检查验证（23 个仓库 1,318/1,318 检查通过）
+- nano-code2video harness 在 Slurm 集群协调多 Agent 构建 Blender 场景、渲染影片
+- 技能文件直接复制到 Claude Code/Codex/Gemini/Cursor 的 skills 目录，无需守护进程
+- 以 Claude 插件（/nanolize 命令）与 Codex 插件两种方式接入 Agent
 
 ## 适用场景
 
-- 让编码 Agent 从第一遍就写出精简代码
-- 把已有仓库压缩为 token 更少的 nano 版本
-- 对程序化视频仓库做渲染校验后压缩
-- 在 Slurm GPU 集群上批量执行重写任务
+- 让我的编码 Agent 从一开始就写更省 token 的代码
+- 把现有仓库安全地重写成更小的等价版本
+- 用一段文字简介驱动多个 Agent 生成程序化 3D 影片
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22: - ***nano-skill*** is an always-on skill that keeps agent-written code lean from the first pass—across **general so
-> L23: - ***nanolize*** rewrites any existing repository into a compact nano repo while preserving every behavior you sele
-> L42: Copy the zero-daemon skill folders from `nano-skill/`—**`nano-coding`** (general software) and **`nano-code2video`*
+> L112: - ***nano-skill*** helps agents write lean code from the first pass with the general-purpose nano-coding skill.
+> L119: The Nano Code2Video harness coordinates agents on a Linux Slurm cluster to build, review and render Blender scenes
+> L176: You need **Python 3.11+ and Git**. On Linux, Claude Code and Antigravity runners use bubblewrap (`bwrap`) by defau
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f9cdc8fa6c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6a302465bd68` · [字段定义](../../DATASET.md)*

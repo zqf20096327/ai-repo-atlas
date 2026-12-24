@@ -1,6 +1,6 @@
 # 51bodila/awesome-chatgpt-trading
 
-⭐ 1,226 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/51bodila/awesome-chatgpt-trading) · 个人维护
+⭐ 1,233 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/51bodila/awesome-chatgpt-trading) · 个人维护
 
 **量化交易学习课程与 AI 交易 agent 工具集**
 

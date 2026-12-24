@@ -1,6 +1,6 @@
 # Hash-7777/HashCortX
 
-⭐ 214 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hash-7777/HashCortX) · [官网](https://hashcortx.com/) · 个人维护
+⭐ 220 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hash-7777/HashCortX) · [官网](https://hashcortx.com/) · 个人维护
 
 **本地优先的多模型 AI 桌面工作台：聊天、编码 Agent、ERP 与 3D**
 

@@ -1,6 +1,6 @@
 # adambbhe/TDX-finance-mcp-plugin-v3
 
-⭐ 53 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/adambbhe/TDX-finance-mcp-plugin-v3) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/adambbhe/TDX-finance-mcp-plugin-v3) · 个人维护 · 中文 README
 
 **为 OpenClaw 提供通达信 A 股金融数据的 MCP 插件**
 

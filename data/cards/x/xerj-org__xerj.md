@@ -1,6 +1,6 @@
 # xerj-org/xerj
 
-⭐ 28,041 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
+⭐ 27,994 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xerj-org/xerj) · [官网](https://xerj.org) · 组织维护
 
 **为 bot 与 agent 提供索引检索、代码搜索与记忆的 MCP 搜索引擎**
 

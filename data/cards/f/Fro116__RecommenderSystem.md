@@ -1,6 +1,6 @@
 # Fro116/RecommenderSystem
 
-⭐ 11 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Fro116/RecommenderSystem) · 个人维护
+⭐ 11 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Fro116/RecommenderSystem) · 个人维护
 
 **基于观看历史与评分的动漫/漫画推荐系统**
 

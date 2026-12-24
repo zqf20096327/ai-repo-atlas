@@ -1,6 +1,6 @@
 # nautechsystems/nautilus_trader
 
-⭐ 32,694 · Rust · LGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nautechsystems/nautilus_trader) · [官网](https://nautilustrader.io) · 组织维护
+⭐ 32,757 · Rust · LGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/nautechsystems/nautilus_trader) · [官网](https://nautilustrader.io) · 组织维护
 
 **面向交易者的多资产 Rust 原生算法交易引擎**
 

@@ -1,6 +1,6 @@
 # microsoft/agentrc
 
-⭐ 1,136 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/agentrc) · 组织维护
+⭐ 1,135 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/agentrc) · 组织维护
 
 **为 AI 编码 agent 生成并维护仓库上下文配置的工具**
 

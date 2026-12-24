@@ -1,6 +1,6 @@
 # microsoft/github-agent-mode-webinar
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/github-agent-mode-webinar) · [官网](https://github.com/orgs/community/discussions/159992#discussioncomment-13410543) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/github-agent-mode-webinar) · [官网](https://github.com/orgs/community/discussions/159992#discussioncomment-13410543) · 组织维护
 
 **GitHub Copilot 能力演示应用（Webinar 配套电商网站示例）**
 

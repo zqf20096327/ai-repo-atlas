@@ -1,6 +1,6 @@
 # minhqdao/fortran-mcp
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/minhqdao/fortran-mcp) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/minhqdao/fortran-mcp) · 个人维护
 
 **为 AI 编程助手提供带引用的 Fortran 文档检索 MCP 服务器**
 

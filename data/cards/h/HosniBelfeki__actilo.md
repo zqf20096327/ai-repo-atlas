@@ -1,6 +1,6 @@
 # HosniBelfeki/actilo
 
-⭐ 12 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
+⭐ 14 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HosniBelfeki/actilo) · [官网](https://actilo.github.io) · 个人维护
 
 **面向桌面用户的语音/屏幕 computer-use agent，单 Go 二进制**
 

@@ -1,6 +1,6 @@
 # xiexikang/video-link-pipeline
 
-⭐ 24 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/xiexikang/video-link-pipeline) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/xiexikang/video-link-pipeline) · 个人维护 · 中文 README
 
 **视频链接到转录/摘要产物的本地处理流水线工具**
 

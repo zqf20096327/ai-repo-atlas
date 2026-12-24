@@ -1,6 +1,6 @@
 # argonne-lcf/ChemGraph
 
-⭐ 177 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/argonne-lcf/ChemGraph) · [官网](https://argonne-lcf.github.io/ChemGraph/) · 组织维护
+⭐ 177 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/argonne-lcf/ChemGraph) · [官网](https://argonne-lcf.github.io/ChemGraph/) · 组织维护
 
 **面向计算化学与材料科学工作流的 agent 框架**
 

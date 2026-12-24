@@ -1,6 +1,6 @@
 # hoangquan-ai/ML-Foundations
 
-⭐ 6 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hoangquan-ai/ML-Foundations) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hoangquan-ai/ML-Foundations) · 个人维护
 
 **用 Python/NumPy 从零实现 ML 算法的学习仓库**
 

@@ -1,6 +1,6 @@
 # aliasgharebrahimi/Axiom
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/aliasgharebrahimi/Axiom) · 个人维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/aliasgharebrahimi/Axiom) · 个人维护
 
 **深度学习数学基础教程：概念讲解配 PyTorch 实现**
 

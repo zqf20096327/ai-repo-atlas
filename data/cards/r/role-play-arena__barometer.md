@@ -1,6 +1,6 @@
 # role-play-arena/barometer
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-08-31 · [GitHub](https://github.com/role-play-arena/barometer) · [官网](https://roleplayarena.com) · 组织维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/role-play-arena/barometer) · [官网](https://roleplayarena.com) · 组织维护
 
 **AI 角色扮演聊天机器人社区情感基准，基于真实用户评价**
 

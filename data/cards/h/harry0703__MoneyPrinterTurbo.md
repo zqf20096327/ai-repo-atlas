@@ -1,6 +1,6 @@
 # harry0703/MoneyPrinterTurbo
 
-⭐ 150,517 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 中文 README
+⭐ 150,685 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/harry0703/MoneyPrinterTurbo) · 中文 README
 
 **给创作者用主题关键词一键生成高清短视频的 AI 工具**
 

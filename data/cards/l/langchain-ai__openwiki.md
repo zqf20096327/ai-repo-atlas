@@ -1,6 +1,6 @@
 # langchain-ai/openwiki
 
-⭐ 18,454 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
+⭐ 18,463 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/openwiki) · 组织维护
 
 **为代码库生成并维护 agent 可用 wiki 文档的 CLI**
 

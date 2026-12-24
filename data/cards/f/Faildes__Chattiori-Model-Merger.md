@@ -1,6 +1,6 @@
 # Faildes/Chattiori-Model-Merger
 
-⭐ 54 · Python · 推送 2026-10-15 · [GitHub](https://github.com/Faildes/Chattiori-Model-Merger) · 个人维护
+⭐ 55 · Python · 推送 2026-10-15 · [GitHub](https://github.com/Faildes/Chattiori-Model-Merger) · 个人维护
 
 **Stable Diffusion/Flux 模型合并 CLI 工具：按用户设定比例融合权重**
 

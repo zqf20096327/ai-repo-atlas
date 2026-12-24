@@ -1,6 +1,6 @@
 # cap-js/mcp
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cap-js/mcp) · 组织维护
+⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cap-js/mcp) · 组织维护
 
 **给 SAP CAP 开发者的服务 MCP 协议适配插件**
 

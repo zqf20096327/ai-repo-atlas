@@ -1,6 +1,6 @@
 # ISON-format/ison
 
-⭐ 128 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ISON-format/ison) · [官网](https://www.ison.dev) · 个人维护
+⭐ 128 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ISON-format/ison) · [官网](https://www.ison.dev) · 个人维护
 
 **面向 LLM/Agent 工作流的省 token 数据序列化格式与多语言解析器**
 

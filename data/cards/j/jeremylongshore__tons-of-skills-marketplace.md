@@ -1,16 +1,16 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 3,005 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 3,009 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**面向 Claude Code 等代理的技能插件市场与包管理器**
+**面向 Claude Code 等运行环境的 agent 技能市场与 ccpi 包管理器**
 
-由 intentsolutions.io LLC 运营的模型无关 agent 技能市场：收录 430 个目录插件、2,693 个去重技能，按 19 个类别组织。核心机制是 harness-free 的规范层加已验证的适配器（Claude Code 为当前已验证的运行环境），区分规范技能、生成适配器、一方包与上游镜像四类产物；外部插件默认镜像托管并记录上游作者、许可证与提交。通过 Claude Code 内命令或 ccpi CLI 安装，浏览界面在 tonsofskills.com。
+一个模型无关的 agent-skills 平台，仓库内含 432 个目录插件、2,710 个去重技能，按 19 个类别组织。核心机制：无运行环境绑定的规范层（canonical layer）+ 已验证的适配器投影 + 四类工件区分（canonical skill/generated adapter/first-party package/upstream mirror）；外部插件默认以镜像方式托管，来源作者、许可证与固定 commit 记录在内容锁文件中。分发途径包括 Claude Code 内的 /plugin marketplace 命令、npm 上的 ccpi CLI 与 378 个已发布 npm 包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 430 个目录插件、2,693 个去重技能、19 个类别的可复现计数
-- harness-free 规范层 + 已验证适配器（Claude Code 为已验证环境）
-- ccpi CLI 与 Claude Code marketplace 命令两种安装路径
-- 镜像托管记录上游作者/许可证/提交，认证分层计划尚未上线
+- ccpi CLI（pnpm/npm 分发）可安装 devops-automation-pack 等技能包
+- 四类工件区分表：canonical/generated/first-party/upstream mirror 按来源可辨识
+- 镜像托管模式：上游来源锁定于内容锁文件并记录作者与许可证
+- 认证体系（T0–T4）规划中，当前明确声明'尚未认证'
 
 ## 适用场景
 
-- 为 Claude Code 查找和安装 DevOps、安全、AI 等类别的技能插件
-- 通过 ccpi 一键安装预打包的技能组合（cowork bundles）
-- 以镜像源方式托管外部技能插件并保留上游出处
+- 在 Claude Code 中一键添加并浏览整个插件市场
+- 用 ccpi CLI 安装 DevOps 自动化等预打包技能集
+- 为外部 agent 运行环境查找与分发技能，同时保留上游出处
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
-> L54: |430|catalog plugins (catalog-entry cohort)|`node scripts/generate-readme-toc.mjs` over `marketplace.extended.json`
+> L55: |2,710|marketplace-visible skills (distinct)|`node -e "import('./scripts/corpus-resolver.mjs').then(m=>console.log(
 > L100: The 19 categories below link into the live marketplace. Plugin counts are the catalog-entry cohort — regenerated f
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4c63d02e42ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b2f2f5a82a6e` · [字段定义](../../DATASET.md)*

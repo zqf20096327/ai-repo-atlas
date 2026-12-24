@@ -1,6 +1,6 @@
 # Donglai-Wang/scholar-board
 
-⭐ 793 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
+⭐ 815 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Donglai-Wang/scholar-board) · 个人维护 · 中文 README
 
 **给国际高中生的 AI 学习桌面应用：GPA、课表、笔记、出题与升学规划**
 

@@ -1,6 +1,6 @@
 # aunysillyme/model-orchestrator
 
-⭐ 71 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
+⭐ 71 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
 **为 AI 编码代理安装模型路由规则，把常规任务分给更便宜模型**
 

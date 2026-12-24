@@ -1,6 +1,6 @@
 # Eugene-Stone/AI-Vacancy-Hunter
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Eugene-Stone/AI-Vacancy-Hunter) · [官网](aivacancyhunter.com) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Eugene-Stone/AI-Vacancy-Hunter) · [官网](aivacancyhunter.com) · 个人维护
 
 **乌克兰求职者的本地桌面工具：聚合招聘网站职位并 AI 匹配与生成求职信**
 

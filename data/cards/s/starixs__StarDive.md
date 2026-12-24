@@ -1,6 +1,6 @@
 # starixs/StarDive
 
-⭐ 539 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 个人维护 · 中文 README
+⭐ 708 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/starixs/StarDive) · [官网](https://starixs.github.io/StarDive/) · 个人维护 · 中文 README
 
 **中文语音控制 Mac/Windows 桌面的 GUI Agent**
 

@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference
 
-⭐ 143 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
+⭐ 144 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_dnn_inference) · [官网](https://developer.nvidia.com/isaac-ros-gems) · 组织维护
 
 **机器人应用的 ROS 2 DNN 推理加速包**
 

@@ -1,6 +1,6 @@
 # vunokfertoas/desktop-app
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/vunokfertoas/desktop-app) · [官网](https://vunokfertoas.github.io/desktop-app/) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vunokfertoas/desktop-app) · [官网](https://vunokfertoas.github.io/desktop-app/) · 个人维护
 
 **将网站封装为桌面应用配置的 CLI 工具箱**
 

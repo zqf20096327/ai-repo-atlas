@@ -1,6 +1,6 @@
 # kims6305-bjk/pareto-measurement-gates
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kims6305-bjk/pareto-measurement-gates) · 个人维护
 
 **判断是否采纳 AI 自改进候选的帕累托门控与测量纪律技能**
 

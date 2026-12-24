@@ -1,6 +1,6 @@
 # owllogiclong07/deepeval
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/owllogiclong07/deepeval) · [官网](https://owllogiclong07.github.io/deepeval/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/owllogiclong07/deepeval) · [官网](https://owllogiclong07.github.io/deepeval/) · 个人维护
 
 **面向 LLM 工程师的 Deepeval 输出评估参考页**
 

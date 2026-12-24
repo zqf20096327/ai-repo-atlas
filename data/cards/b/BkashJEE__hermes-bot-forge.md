@@ -1,6 +1,6 @@
 # BkashJEE/hermes-bot-forge
 
-⭐ 175 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/BkashJEE/hermes-bot-forge) · [官网](https://github.com/BkashJEE/hermes-bot-forge) · 个人维护
+⭐ 175 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BkashJEE/hermes-bot-forge) · [官网](https://github.com/BkashJEE/hermes-bot-forge) · 个人维护
 
 **Hermes 插件：一句话让 agent 生成完整可用的 Bot**
 

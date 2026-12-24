@@ -1,6 +1,6 @@
 # EthicalML/awesome-production-machine-learning
 
-⭐ 21,181 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
+⭐ 21,185 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-production-machine-learning) · [官网](https://ethicalml.github.io/awesome-production-machine-learning) · 组织维护
 
 **生产级机器学习开源库策展清单，面向 MLOps 全流程**
 

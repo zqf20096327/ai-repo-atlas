@@ -1,6 +1,6 @@
 # stubbi/paperclip-operator
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/stubbi/paperclip-operator) · [官网](https://paperclip.inc) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stubbi/paperclip-operator) · [官网](https://paperclip.inc) · 个人维护
 
 **在 Kubernetes 上部署与管理 Paperclip AI Agent 平台实例的 Operator**
 

@@ -1,6 +1,6 @@
 # huggingface/tau
 
-⭐ 3,124 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/tau) · [官网](http://twotimespi.dev/) · 组织维护
+⭐ 3,123 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huggingface/tau) · [官网](http://twotimespi.dev/) · 组织维护
 
 **终端里的极简 Python 编码 Agent，兼作教学示例**
 

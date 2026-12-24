@@ -1,6 +1,6 @@
 # ai-dashboad/ai-panel
 
-⭐ 61 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/ai-panel) · [官网](https://ai.dtok.io) · 个人维护 · 中文 README
+⭐ 63 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/ai-panel) · [官网](https://ai.dtok.io) · 个人维护 · 中文 README
 
 **给需要转售/分发 AI API 的团队提供自托管计费网关**
 

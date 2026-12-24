@@ -1,6 +1,6 @@
 # Lingwcy/eta
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lingwcy/eta) · [官网](https://eta-olive-six.vercel.app/) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Lingwcy/eta) · [官网](https://eta-olive-six.vercel.app/) · 个人维护 · 中文 README
 
 **桌面与自托管云端的开源个人 agent，支持持久会话与定时任务**
 

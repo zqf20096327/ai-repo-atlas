@@ -1,6 +1,6 @@
 # chauh332/mlflow-tracing
 
-⭐ 38 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/chauh332/mlflow-tracing) · [官网](https://chauh332.github.io/mlflow-tracing/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chauh332/mlflow-tracing) · [官网](https://chauh332.github.io/mlflow-tracing/) · 个人维护
 
 **Windows 用户的 MLflow Tracing 参考页：记录与调试 LLM/Agent 运行**
 

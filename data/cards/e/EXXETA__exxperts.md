@@ -1,6 +1,6 @@
 # EXXETA/exxperts
 
-⭐ 543 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
+⭐ 543 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EXXETA/exxperts) · [官网](https://exxperts.ai) · 组织维护
 
 **桌面 AI 工作区：按项目分房间，带本地长期记忆**
 

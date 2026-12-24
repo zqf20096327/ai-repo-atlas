@@ -1,6 +1,6 @@
 # gojargo/jargo
 
-⭐ 154 · Go · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/gojargo/jargo) · [官网](https://gojargo.dev/) · 个人维护
+⭐ 155 · Go · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/gojargo/jargo) · [官网](https://gojargo.dev/) · 个人维护
 
 **Go 实时语音 AI agent 框架：WebRTC/电话接入，STT→LLM→TTS**
 

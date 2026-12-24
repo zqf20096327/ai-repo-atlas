@@ -1,6 +1,6 @@
 # brianirish/laravel-mcp-companion
 
-⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brianirish/laravel-mcp-companion) · [官网](https://pypi.org/project/laravel-mcp-companion/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/brianirish/laravel-mcp-companion) · [官网](https://pypi.org/project/laravel-mcp-companion/) · 个人维护
 
 **为 AI 助手本地提供全版本 Laravel 文档的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # ARPAHLS/skillware
 
-⭐ 203 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ARPAHLS/skillware) · [官网](http://skillware.site) · 组织维护
+⭐ 204 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ARPAHLS/skillware) · [官网](http://skillware.site) · 组织维护
 
 **为 LLM agent 提供模块化 Python 技能包的框架与注册表**
 

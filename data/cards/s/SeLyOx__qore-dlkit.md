@@ -1,6 +1,6 @@
 # SeLyOx/qore-dlkit
 
-⭐ 3 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SeLyOx/qore-dlkit) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SeLyOx/qore-dlkit) · [官网](https://selyox.github.io/qore-dlkit/) · 个人维护
 
 **Ubuntu 上一键安装 NVIDIA 驱动、CUDA 与 PyTorch/TensorFlow/JAX**
 

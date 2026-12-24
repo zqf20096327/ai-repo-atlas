@@ -1,6 +1,6 @@
 # rekursiv-ai/priml
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rekursiv-ai/priml) · [官网](https://rekursiv.ai) · 组织维护
 
 **为 ML 研究实验提供强类型可配置训练组件的 Python 库**
 

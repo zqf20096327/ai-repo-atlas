@@ -1,6 +1,6 @@
 # epicsagas/epic-harness
 
-⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/epicsagas/epic-harness) · [官网](https://epicsagas.github.io/epic-harness/) · 组织维护
+⭐ 23 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/epicsagas/epic-harness) · [官网](https://epicsagas.github.io/epic-harness/) · 组织维护
 
 **给编码 agent 加自进化技能与自动管线的 Claude Code 插件**
 

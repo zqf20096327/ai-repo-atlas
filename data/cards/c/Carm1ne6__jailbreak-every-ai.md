@@ -1,6 +1,6 @@
 # Carm1ne6/jailbreak-every-ai
 
-⭐ 237 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
+⭐ 251 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Carm1ne6/jailbreak-every-ai) · [官网](https://nolimitai.app/jailbreaks) · 个人维护
 
 **一条命令向本地 AI agent 写入预设提示词的 CLI 工具**
 

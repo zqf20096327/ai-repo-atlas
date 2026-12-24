@@ -1,6 +1,6 @@
 # existential-birds/beagle
 
-⭐ 94 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/beagle) · [官网](https://existentialbirds.com) · 组织维护
+⭐ 93 · Shell · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/existential-birds/beagle) · [官网](https://existentialbirds.com) · 组织维护
 
 **面向编码 agent 的 86 个框架感知技能仓库**
 

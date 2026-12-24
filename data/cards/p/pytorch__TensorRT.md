@@ -1,6 +1,6 @@
 # pytorch/TensorRT
 
-⭐ 3,026 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
+⭐ 3,026 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/pytorch/TensorRT) · [官网](https://pytorch.org/TensorRT) · 组织维护
 
 **将 PyTorch 模型编译为 TensorRT 以加速 NVIDIA GPU 推理**
 

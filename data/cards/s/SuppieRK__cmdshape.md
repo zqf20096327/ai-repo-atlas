@@ -1,6 +1,6 @@
 # SuppieRK/cmdshape
 
-⭐ 30 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/SuppieRK/cmdshape) · [官网](https://suppierk.github.io/cmdshape/) · 个人维护
+⭐ 30 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SuppieRK/cmdshape) · [官网](https://suppierk.github.io/cmdshape/) · 个人维护
 
 **给编码代理的命令输出过滤代理，去除已知 CLI 噪音**
 

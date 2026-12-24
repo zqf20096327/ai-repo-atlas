@@ -1,6 +1,6 @@
 # amiralewis774/h2ogpt
 
-⭐ 51 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/amiralewis774/h2ogpt) · [官网](https://amiralewis774.github.io/h2ogpt/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/amiralewis774/h2ogpt) · [官网](https://amiralewis774.github.io/h2ogpt/) · 个人维护
 
 **Windows 本地 LLM 服务器：基于自有文档的私有问答**
 

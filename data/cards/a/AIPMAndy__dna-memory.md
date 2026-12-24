@@ -1,6 +1,6 @@
 # AIPMAndy/dna-memory
 
-⭐ 104 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AIPMAndy/dna-memory) · [官网](https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md) · 个人维护 · 中文 README
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AIPMAndy/dna-memory) · [官网](https://github.com/AIPMAndy/dna-memory/blob/main/QUICKSTART.md) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等客户端提供共享本地长期记忆的 MCP 服务**
 

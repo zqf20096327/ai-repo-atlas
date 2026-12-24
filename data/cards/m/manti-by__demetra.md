@@ -1,6 +1,6 @@
 # manti-by/demetra
 
-⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/manti-by/demetra) · 个人维护
+⭐ 28 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/manti-by/demetra) · 个人维护
 
 **面向开发者的多 AI Agent 软件工厂运行时，覆盖从工单到 PR 流程**
 

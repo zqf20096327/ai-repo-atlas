@@ -1,6 +1,6 @@
 # huangwb8/skills
 
-⭐ 52 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
+⭐ 52 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huangwb8/skills) · 个人维护 · 中文 README
 
 **为 Claude Code 与 Codex 用户提供可复用 Skill 集合与开发流水线**
 

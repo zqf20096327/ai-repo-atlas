@@ -1,6 +1,6 @@
 # fru-dev3/glyph-studio
 
-⭐ 38 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev/bot) · 组织维护
+⭐ 38 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev) · 组织维护
 
 **Mac 上的本地优先个人 agent 入口：对话带引用、保存需确认**
 

@@ -1,6 +1,6 @@
 # wingkit123/MMU-Academic-Agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wingkit123/MMU-Academic-Agent) · [官网](https://wingkit123.github.io/MMU-Academic-Agent/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wingkit123/MMU-Academic-Agent) · [官网](https://wingkit123.github.io/MMU-Academic-Agent/) · 个人维护
 
 **为 MMU 学生把课业门户接入本地 MCP 服务器与 Google 日历**
 

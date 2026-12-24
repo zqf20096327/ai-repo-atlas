@@ -1,6 +1,6 @@
 # HUNT-001/ai-chip-design-platform
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 组织维护
 
 **RISC-V RTL 多智能体验证平台，附验证结论可信度研究轨道**
 

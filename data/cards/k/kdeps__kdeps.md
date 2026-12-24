@@ -1,6 +1,6 @@
 # kdeps/kdeps
 
-⭐ 39 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
+⭐ 39 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
 
 **用 YAML 声明式编排 AI agent 工作流的本地框架**
 

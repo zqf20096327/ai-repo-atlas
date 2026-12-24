@@ -1,10 +1,10 @@
 # zoicware/RemoveWindowsAI
 
-⭐ 13,655 · PowerShell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
+⭐ 13,665 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
 
-**强制移除 Windows 11 中 Copilot、Recall 等 AI 功能的 PowerShell 脚本**
+**给 Windows 11 用户移除 Copilot/Recall 等系统 AI 功能的 PowerShell 脚本**
 
-面向 Windows 11 的 PowerShell 脚本（Windows PowerShell 5.1 运行，不支持 PowerShell 7），用于移除系统内置 AI 功能：禁用 Copilot、Recall、Office 与 Edge 中的 Copilot、Paint/Notepad/照片等应用的 AI 功能、AI Appx 包与 CBS 存储中的隐藏 AI 包，并通过自定义更新包防止 AI 包重装。提供 UI、命令行选项（含排除模式）、备份模式创建还原点及还原命令。提醒杀软可能误报，建议先在虚拟机测试；Insider 版新增的 AI 功能需等稳定版发布后才被支持。
+面向 Windows 11 22H2 及之后版本的 PowerShell 脚本，用于移除或禁用系统内置 AI 组件：Copilot、Recall、Voice Access、Defender AI、NPU、Office/Edge/画图等应用中的 AI 功能，并通过自定义 Windows Update 包阻止 AI 包重装，清理 CBS 隐藏包与计划任务。提供 UI 与命令行两种运行方式，支持指定/排除选项的非交互模式、备份模式创建还原点以及整体回滚。需以管理员身份使用 Windows PowerShell 5.1，不再支持 PowerShell 7。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 移除 Copilot、Recall、AI Appx 包与 CBS 隐藏 AI 包，并通过更新包防止重装
-- 提供 UI 与命令行模式，支持指定/排除选项、备份模式与还原
-- 更新后定时检查并移除新装的 AI 功能
-- 可安装经典版 Notepad/Paint/截图工具/照片查看器替换现代版
+- 移除/禁用 Copilot、Recall、Voice Access、Defender AI、NPU 等系统 AI 组件
+- 安装自定义 Windows Update 包阻止 AI 包在 CBS 中重装
+- 备份模式创建还原点，提供 -revertMode 整体回滚
+- 提供 UI 启动与非交互命令行选项（指定/排除功能项）
 
 ## 适用场景
 
-- 移除 Windows 11 系统内置的 Copilot 与 Recall 功能
-- 更新后自动清理新安装的 AI 组件
-- 用经典版应用替换内置的现代 AI 应用
+- 移除 Windows 11 系统内的 Copilot 与 Recall
+- 阻止 Windows 更新后 AI 功能被重新安装
+- 用经典版应用替换 Notepad、Paint、截图工具等含 AI 的现代应用
 
 ## 场景标签
 
- · 领域:系统工具/隐私清理
+ · 领域:系统工具/隐私
 
 ## 证据(README 行号)
 
+> L1: # Remove Windows AI
 > L3: In Windows 11 22H2 Microsoft began adding AI features like Copilot and Recall. Since then, additional AI driven comp
-> L43:  - **Disable NPU Device**
-> L67:  > Running the script with PowerShell 7 is no longer supported and it WILL cause issues, to avoid this ensure you a
+> L66:  > [!WARNING]
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `f117fa0e1b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ce7976ea7c8b` · [字段定义](../../DATASET.md)*

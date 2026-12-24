@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护
 
 **DSH 插件：零公网 IP 手机远程操控与多机加密组网**
 

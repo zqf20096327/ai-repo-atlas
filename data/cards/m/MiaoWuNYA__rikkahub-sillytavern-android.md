@@ -1,6 +1,6 @@
 # MiaoWuNYA/rikkahub-sillytavern-android
 
-⭐ 312 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) · 个人维护 · 中文 README
+⭐ 313 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/MiaoWuNYA/rikkahub-sillytavern-android) · 个人维护 · 中文 README
 
 **安卓端 AI 聊天客户端，无损导入 SillyTavern 卡**
 

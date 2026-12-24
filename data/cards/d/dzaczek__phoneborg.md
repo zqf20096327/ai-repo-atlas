@@ -1,6 +1,6 @@
 # dzaczek/phoneborg
 
-⭐ 104 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dzaczek/phoneborg) · 个人维护
+⭐ 106 · Go · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/dzaczek/phoneborg) · 个人维护
 
 **把闲置安卓手机/电视盒组成 LLM 推理集群的工具**
 

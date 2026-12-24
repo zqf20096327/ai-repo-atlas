@@ -1,6 +1,6 @@
 # nikolaylosev/ai-chat-exporter
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nikolaylosev/ai-chat-exporter) · 个人维护
 
 **把 Claude/Gemini/Grok/ChatGPT/DeepSeek 对话导出为 Markdown 的浏览器扩展**
 

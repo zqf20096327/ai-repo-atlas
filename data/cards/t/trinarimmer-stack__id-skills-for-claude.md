@@ -1,6 +1,6 @@
 # trinarimmer-stack/id-skills-for-claude
 
-⭐ 33 · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/trinarimmer-stack/id-skills-for-claude) · 个人维护
+⭐ 34 · CC-BY-4.0 · 推送 2026-12-01 · [GitHub](https://github.com/trinarimmer-stack/id-skills-for-claude) · 个人维护
 
 **给教学设计师的 Claude 技能文件集，覆盖 ADDIE、评估、无障碍等**
 

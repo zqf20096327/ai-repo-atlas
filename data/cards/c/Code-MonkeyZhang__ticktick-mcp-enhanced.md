@@ -1,6 +1,6 @@
 # Code-MonkeyZhang/ticktick-mcp-enhanced
 
-⭐ 33 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/Code-MonkeyZhang/ticktick-mcp-enhanced) · [官网](https://dida365.com/) · 个人维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-07-05 · [GitHub](https://github.com/Code-MonkeyZhang/ticktick-mcp-enhanced) · [官网](https://dida365.com/) · 个人维护 · 中文 README
 
 **让 LLM/Agent 管理滴答清单待办事项的本地 MCP 服务器**
 

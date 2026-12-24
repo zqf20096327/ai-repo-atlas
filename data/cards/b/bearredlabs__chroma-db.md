@@ -1,6 +1,6 @@
 # bearredlabs/chroma-db
 
-⭐ 47 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/bearredlabs/chroma-db) · [官网](https://bearredlabs.github.io/chroma-db/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bearredlabs/chroma-db) · [官网](https://bearredlabs.github.io/chroma-db/) · 个人维护
 
 **Windows 平台 Chroma 向量数据库的独立参考页面**
 

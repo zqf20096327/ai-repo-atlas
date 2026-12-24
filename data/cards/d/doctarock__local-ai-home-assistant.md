@@ -1,6 +1,6 @@
 # doctarock/local-ai-home-assistant
 
-⭐ 20 · JavaScript · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
+⭐ 21 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/doctarock/local-ai-home-assistant) · [官网](https://derek.net.au) · 个人维护
 
 **本地自托管 AI 助手，接入 Home Assistant 控制设备**
 

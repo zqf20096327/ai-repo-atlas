@@ -1,6 +1,6 @@
 # parkpow/deep-license-plate-recognition
 
-⭐ 671 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/parkpow/deep-license-plate-recognition) · [官网](https://platerecognizer.com/) · 组织维护
+⭐ 671 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/parkpow/deep-license-plate-recognition) · [官网](https://platerecognizer.com/) · 组织维护
 
 **车牌识别服务的示例客户端与运维工具集（不含模型本体）**
 

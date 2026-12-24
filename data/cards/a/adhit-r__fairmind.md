@@ -1,6 +1,6 @@
 # adhit-r/fairmind
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/adhit-r/fairmind) · [官网](https://www.fairmind.xyz) · 个人维护
+⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/adhit-r/fairmind) · [官网](https://www.fairmind.xyz) · 个人维护
 
 **面向模型与 Agent 的开源 AI 治理与审计证据工作台**
 

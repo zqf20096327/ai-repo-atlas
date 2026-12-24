@@ -1,6 +1,6 @@
 # hanishrao/context-kit
 
-⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hanishrao/context-kit) · [官网](https://ck.collectiveai.tools) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hanishrao/context-kit) · [官网](https://ck.collectiveai.tools) · 个人维护
 
 **为开发技术栈生成 AI 助手配置文件与 ADR 的 Web 工具**
 

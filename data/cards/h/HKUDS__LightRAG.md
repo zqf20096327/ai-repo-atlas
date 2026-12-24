@@ -1,6 +1,6 @@
 # HKUDS/LightRAG
 
-⭐ 41,300 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
+⭐ 41,315 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/LightRAG) · [官网](https://arxiv.org/abs/2410.05779) · 组织维护 · 中文 README
 
 **给开发者的图结构 RAG 框架：知识图谱检索增强生成**
 

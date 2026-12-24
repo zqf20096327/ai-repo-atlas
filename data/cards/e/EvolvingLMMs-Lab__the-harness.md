@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/the-harness
 
-⭐ 238 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
+⭐ 245 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EvolvingLMMs-Lab/the-harness) · [官网](https://ghostbot.lmms-lab.com) · 组织维护 · 中文 README
 
 **常驻自主 Agent 运行框架：本地记忆、技能与自动化**
 

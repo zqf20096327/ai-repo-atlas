@@ -1,6 +1,6 @@
 # butterpurse-dot/deepseek-harness-linux
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/butterpurse-dot/deepseek-harness-linux) · [官网](https://butterpurse-dot.github.io/deepseek-harness-linux/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/butterpurse-dot/deepseek-harness-linux) · [官网](https://butterpurse-dot.github.io/deepseek-harness-linux/) · 个人维护
 
 **官方 DeepSeek Harness 桌面应用的社区 Linux 打包仓库**
 

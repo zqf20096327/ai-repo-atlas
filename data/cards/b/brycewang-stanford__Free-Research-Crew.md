@@ -1,6 +1,6 @@
 # brycewang-stanford/Free-Research-Crew
 
-⭐ 282 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
+⭐ 283 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/Free-Research-Crew) · 组织维护 · 中文 README
 
 **多智能体 AI 助研团：你在 PI 指导下完成 CS/社科论文**
 

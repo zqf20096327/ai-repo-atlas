@@ -1,6 +1,6 @@
 # georgeblck/art-datasets
 
-⭐ 38 · 推送 2026-06-23 · [GitHub](https://github.com/georgeblck/art-datasets) · 个人维护
+⭐ 39 · 推送 2026-06-23 · [GitHub](https://github.com/georgeblck/art-datasets) · 个人维护
 
 **机器学习艺术数据集策展清单：90+ 研究数据集与博物馆馆藏**
 

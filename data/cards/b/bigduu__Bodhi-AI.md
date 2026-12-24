@@ -1,6 +1,6 @@
 # bigduu/Bodhi-AI
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **本地优先的开源桌面 AI 代理：读文件、跑命令、改项目**
 

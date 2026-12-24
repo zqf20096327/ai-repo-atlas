@@ -1,6 +1,6 @@
 # openai/jillclimb
 
-⭐ 857 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/jillclimb) · [官网](https://jillclimb.openai.chatgpt.site/) · 组织维护
+⭐ 878 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openai/jillclimb) · [官网](https://jillclimb.openai.chatgpt.site/) · 组织维护
 
 **在进程内安全运行不可信 JavaScript/WASM 的 Rust 运行时**
 

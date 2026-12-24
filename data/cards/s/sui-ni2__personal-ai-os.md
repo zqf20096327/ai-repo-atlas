@@ -1,6 +1,6 @@
 # sui-ni2/personal-ai-os
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sui-ni2/personal-ai-os) · 个人维护 · 中文 README
 
 **隐私优先、可换模型供应商的本地个人 AI 工作台**
 

@@ -1,6 +1,6 @@
 # lxf746/any-auto-register
 
-⭐ 3,500 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lxf746/any-auto-register) · [官网](https://github.com/lxf746/any2api) · 个人维护 · 中文 README
+⭐ 3,501 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lxf746/any-auto-register) · [官网](https://github.com/lxf746/any2api) · 个人维护 · 中文 README
 
 **批量自动注册与管理 11+ AI 平台账号的桌面/服务端工具**
 

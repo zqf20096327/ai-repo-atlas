@@ -1,6 +1,6 @@
 # ManzDev/ComfyUI
 
-⭐ 12 · Dockerfile · 推送 2025-12-28 · [GitHub](https://github.com/ManzDev/ComfyUI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在 Windows/WSL2 上以 Docker 运行 ComfyUI 的镜像封装**
 

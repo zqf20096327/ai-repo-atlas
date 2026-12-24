@@ -1,10 +1,10 @@
 # guangxiangdebizi/FinanceMCP
 
-⭐ 886 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
+⭐ 886 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
 
 **为 AI Agent 提供多市场金融数据的 MCP Server**
 
-基于 Node.js、Express 与 MCP SDK 构建的金融数据 MCP Server，提供 19 个稳定工具，覆盖股票、基金、债券、宏观指标、财经新闻、技术指标与加密资产行情。数据经 Tushare、Qveris、Twingly、恒生聚源、Binance 公开接口等多个上游路由，支持请求级优先级调整、失败自动降级与来源标注；部分免 Key 公开数据源无需凭证即可使用。支持 stdio 与 Streamable HTTP 两种接入方式，可用 npm 直接运行或 Dockerfile 自行部署；公网托管 Endpoint 目前暂停。
+基于 Node.js、Express 与 MCP SDK 构建的金融数据 MCP Server，提供 19 个稳定工具，覆盖 A 股、港股、美股、指数、基金、债券、期货、外汇、宏观经济、财经新闻与加密资产。内置数据源路由机制：按请求携带的凭证选择 Tushare、Qveris、Twingly、恒生聚源、Binance 等来源，首选来源失败时自动降级，返回结果标注实际数据来源。支持 stdio 与 Streamable HTTP 双接入方式，另有 9 个免 Key 公开数据源开箱即用。公网托管 Endpoint 目前暂停，需本地运行或自行部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 19 个 MCP Tools，多市场金融数据（A 股/港股/美股/基金/债券/宏观/加密资产）
-- 多数据源路由与自动降级，返回标注实际数据来源
-- 免 Key 公开数据（Polymarket、SEC EDGAR、美债、世界银行等）开箱即用
-- 支持 stdio 与 Streamable HTTP 双传输模式，按凭证动态裁剪工具目录
+- 19 个稳定 MCP 工具覆盖股票、基金、债券、宏观与加密资产
+- 多数据源智能路由与自动降级，返回标注实际来源
+- 9 个免 Key 公开数据源（Polymarket、SEC EDGAR、世界银行等）
+- stdio 与 Streamable HTTP 双传输模式
 
 ## 适用场景
 
-- 把实时行情、财报、宏观指标接入 Claude/Cursor 等 MCP 客户端做投研分析
-- 查询财经新闻与 7×24 热点用于市场监控
-- 无需 API Key 快速使用加密行情与美股公告等公开数据
+- 让 Claude、Cursor 等 MCP 客户端查询 A 股、港股、美股行情与财报
+- 在投研 Agent 中调用宏观经济指标与财经新闻数据
+- 通过免 Key 公开源查询加密行情、美债与政策利率
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8af930bd937d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cefbfbc15e53` · [字段定义](../../DATASET.md)*

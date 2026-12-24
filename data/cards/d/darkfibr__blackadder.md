@@ -1,6 +1,6 @@
 # darkfibr/blackadder
 
-⭐ 41 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
+⭐ 42 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
 
 **面向 AMD RDNA2/RADV 的 C++17+Vulkan LLM 推理引擎**
 

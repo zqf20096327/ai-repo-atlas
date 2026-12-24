@@ -1,6 +1,6 @@
 # edouard-claude/snip
 
-⭐ 493 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/edouard-claude/snip) · [官网](https://edouard-claude.github.io/snip/) · 个人维护
+⭐ 494 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/edouard-claude/snip) · [官网](https://edouard-claude.github.io/snip/) · 个人维护
 
 **为 AI 编码助手过滤 shell 输出的 CLI 代理，降低 token 消耗**
 

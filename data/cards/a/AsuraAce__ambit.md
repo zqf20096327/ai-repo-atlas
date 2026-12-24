@@ -1,6 +1,6 @@
 # AsuraAce/ambit
 
-⭐ 49 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AsuraAce/ambit) · 个人维护
+⭐ 49 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/AsuraAce/ambit) · 个人维护
 
 **本地优先的 AI 生成图片库桌面管理应用**
 

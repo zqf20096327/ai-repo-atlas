@@ -1,6 +1,6 @@
 # kr4ckhe4d/local-llm-benchmarks
 
-⭐ 22 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
 
 **AMD RDNA4 GPU 上本地 LLM 的 llama.cpp 实测基准数据集**
 

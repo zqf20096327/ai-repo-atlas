@@ -1,6 +1,6 @@
 # madkoding/motita
 
-⭐ 10 · Go · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/madkoding/motita) · [官网](https://madkoding.github.io/motita/) · 组织维护
+⭐ 10 · Go · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/madkoding/motita) · [官网](https://madkoding.github.io/motita/) · 组织维护
 
 **纯 Go 单二进制自主 AI agent，用确定性检查判定任务完成**
 

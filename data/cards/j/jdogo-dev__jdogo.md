@@ -1,6 +1,6 @@
 # jdogo-dev/jdogo
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jdogo-dev/jdogo) · [官网](https://jdogo.dev) · 组织维护
+⭐ 3 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jdogo-dev/jdogo) · [官网](https://jdogo.dev) · 组织维护
 
 **面向 LLM/MCP 管线的无损 JSON 兼容紧凑数据格式**
 

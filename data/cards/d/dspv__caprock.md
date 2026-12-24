@@ -1,6 +1,6 @@
 # dspv/caprock
 
-⭐ 70 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
+⭐ 70 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
 **开发者在单应用中并行运行和追踪多个编码 Agent 及成本**
 

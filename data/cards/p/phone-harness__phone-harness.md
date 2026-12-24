@@ -1,10 +1,10 @@
 # phone-harness/phone-harness
 
-⭐ 7,732 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
+⭐ 7,833 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/phone-harness/phone-harness) · [官网](phone-harness.com) · 组织维护
 
-**让编码 agent 操控真实手机（点击/输入/读屏）的工具**
+**让 AI agent 操作真实手机的 CLI/MCP 工具**
 
-phone-harness 通过统一的 Python helpers 让 Claude Code、Codex 等 coding agent 在真实手机上执行滚动、点按、输入与读屏操作，手机端无需越狱或安装任何组件。支持四类后端：Mac 上经 iPhone Mirroring + Apple Vision OCR 驱动 iPhone，Windows/Linux 用实验性的 BetterMirroring，Android 经 adb（截图+辅助功能树），以及托管的 Phone Harness Cloud 手机。CLI 用 uv 安装，另提供 MCP 端点与 Hermes/OpenClaw 插件。限制包括：OCR 只识别文本不识别图标、无多点触控/摄像头/Face ID 流程。
+phone-harness 提供统一的 helpers 接口，让 Claude Code、Codex 等 agent 通过滚动、点击、输入、读屏来控制真实手机：Mac 上走 iPhone Mirroring 加 Vision OCR，Windows/Linux 经 BetterMirroring（AirPlay+Bluetooth，实验性），Android 走 adb 与无障碍树，另提供托管云手机（含 iMessage 收发）。以 CLI 分发，也可作为 MCP 服务或 Hermes/OpenClaw 插件接入。限制包括不支持多点触控、摄像头、Face ID 流程，OCR 只识别文字不识别图标。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ phone-harness 通过统一的 Python helpers 让 Claude Code、Codex 等 coding 
 
 ## 能力要点
 
-- 统一 helpers 抽象：同一脚本可驱动 iPhone、Android 与云端手机
-- 四种后端：Mac iPhone Mirroring、Windows/Linux BetterMirroring、adb Android、Cloud 手机
-- 提供 MCP 端点及 Hermes Agent、OpenClaw 插件集成
-- 云端 iPhone 支持 iMessage 收发，watch 以 JSON Lines 逐行输出新消息
+- iPhone/Android/云手机共用同一套 helpers，脚本可跨设备运行
+- 支持 MCP 端点接入任意 MCP 客户端，另有 Hermes 与 OpenClaw 插件
+- 云手机支持按会话新建或保留登录态，可收发 iMessage
+- 无需越狱、无需 Xcode、手机端不安装任何东西
 
 ## 适用场景
 
-- 让 agent 在真实手机上代为完成 App 操作任务（如叫车、点外卖）
-- 在云 Android/iPhone 上做 App 自动化测试
-- 用脚本监听并程序化处理 iCloud 手机的 iMessage 收发
+- 让 coding agent 代我完成手机上的真实任务（如叫车、下单）
+- 在无实体手机的机器上用云手机跑 agent 自动化
+- 批量在真实 iPhone 上测试自己的 App
+- 脚本化监听和读取手机短信
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ phone-harness 通过统一的 Python helpers 让 Claude Code、Codex 等 coding 
 ## 证据(README 行号)
 
 > L14: Enable Claude Code, Codex, or any agent to use your real phone. The agent can
-> L76: **MCP:** add `https://mcp.phone-harness.com/mcp` to any MCP client (setup). Cloud Android and iPhone only for now.
-> L154: Every phone sits behind the same helpers, so a script written for one runs on the others.
+> L69: **MCP:** add `https://mcp.phone-harness.com/mcp` to any MCP client (setup). Cloud Android and iPhone only for now.
+> L98: ```bash
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9b3fdb80400d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cf966b5ddb52` · [字段定义](../../DATASET.md)*

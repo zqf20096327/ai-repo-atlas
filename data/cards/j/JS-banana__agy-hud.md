@@ -1,6 +1,6 @@
 # JS-banana/agy-hud
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/JS-banana/agy-hud) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JS-banana/agy-hud) · 个人维护 · 中文 README
 
 **为 Antigravity CLI 提供零依赖可配置的终端状态栏**
 

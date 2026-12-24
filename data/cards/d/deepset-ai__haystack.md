@@ -1,6 +1,6 @@
 # deepset-ai/haystack
 
-⭐ 27,315 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/deepset-ai/haystack) · [官网](https://haystack.deepset.ai) · 组织维护
+⭐ 27,325 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/deepset-ai/haystack) · [官网](https://haystack.deepset.ai) · 组织维护
 
 **面向开发者的 LLM 应用编排框架，构建模块化 pipeline 与 agent**
 

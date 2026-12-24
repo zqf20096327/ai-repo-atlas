@@ -1,6 +1,6 @@
 # ZJU-OmniAI/LLM_in_Work
 
-⭐ 29 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ZJU-OmniAI/LLM_in_Work) · 组织维护 · 中文 README
+⭐ 30 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ZJU-OmniAI/LLM_in_Work) · 组织维护 · 中文 README
 
 **把本地 Claude Code/Codex CLI 接入 Word、Overleaf、PPT、Excel 与 Chrome PDF 的五个助手**
 

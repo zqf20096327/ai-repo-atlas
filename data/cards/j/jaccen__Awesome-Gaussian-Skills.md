@@ -1,6 +1,6 @@
 # jaccen/Awesome-Gaussian-Skills
 
-⭐ 249 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
+⭐ 250 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaccen/Awesome-Gaussian-Skills) · [官网](https://jaccen.github.io/Awesome-Gaussian-Skills/) · 个人维护 · 中文 README
 
 **面向 AI agent 的 3DGS 研究技能包与论文目录**
 

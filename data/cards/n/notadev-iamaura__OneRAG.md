@@ -1,6 +1,6 @@
 # notadev-iamaura/OneRAG
 
-⭐ 127 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://demo-frontend-production-3c93.up.railway.app/playground) · 个人维护
+⭐ 127 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/notadev-iamaura/OneRAG) · [官网](https://demo-frontend-production-3c93.up.railway.app/playground) · 个人维护
 
 **面向开发者的 RAG 管线构建与评测对比平台**
 

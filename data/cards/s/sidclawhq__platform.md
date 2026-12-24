@@ -1,6 +1,6 @@
 # sidclawhq/platform
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sidclawhq/platform) · [官网](https://sidclaw.com) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sidclawhq/platform) · [官网](https://sidclaw.com) · 组织维护
 
 **AI agent 治理层：拦截工具调用，按策略审批并留痕**
 

@@ -1,6 +1,6 @@
 # xlang-ai/OSWorld
 
-⭐ 3,332 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
+⭐ 3,338 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xlang-ai/OSWorld) · [官网](https://os-world.github.io) · 组织维护
 
 **多模态计算机操控 Agent 的基准测试环境**
 

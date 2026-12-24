@@ -1,6 +1,6 @@
 # Eleven617/mall-ai-after-sales-platform
 
-⭐ 16 · Java · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Eleven617/mall-ai-after-sales-platform) · 个人维护 · 中文 README
+⭐ 12 · Java · NOASSERTION · 推送 2026-10-12 · [GitHub](https://github.com/Eleven617/mall-ai-after-sales-platform) · 个人维护 · 中文 README
 
 **电商 AI 售后系统：对话驱动的订单调查、政策 RAG 与受控业务执行**
 

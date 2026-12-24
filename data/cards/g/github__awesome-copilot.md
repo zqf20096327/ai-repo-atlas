@@ -1,6 +1,6 @@
 # github/awesome-copilot
 
-⭐ 42,386 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/github/awesome-copilot) · [官网](https://awesome-copilot.github.com/) · 中文 README
+⭐ 42,400 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/github/awesome-copilot) · [官网](https://awesome-copilot.github.com/) · 中文 README
 
 **GitHub Copilot 社区贡献的 agents/指令/技能配置合集**
 

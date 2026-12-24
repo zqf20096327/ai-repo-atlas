@@ -1,6 +1,6 @@
 # yihong1120/Construction-Hazard-Detection
 
-⭐ 359 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 组织维护 · 中文 README
+⭐ 360 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/yihong1120/Construction-Hazard-Detection) · [官网](https://visionnaire-cda17.web.app/) · 组织维护 · 中文 README
 
 **用 YOLO 分析工地视频，检测未戴安全帽/背心等危险行为**
 

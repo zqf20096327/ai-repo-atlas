@@ -1,6 +1,6 @@
 # caxue1987/cherry-audio-voltage-modular-core
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/caxue1987/cherry-audio-voltage-modular-core) · [官网](https://caxue1987.github.io/cherry-audio-voltage-modular-core/) · 个人维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/caxue1987/cherry-audio-voltage-modular-core) · [官网](https://caxue1987.github.io/cherry-audio-voltage-modular-core/) · 个人维护
 
 **Voltage Modular Core 的 Windows 用户经验参考页，服务声音设计者**
 

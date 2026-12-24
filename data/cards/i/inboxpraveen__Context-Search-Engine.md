@@ -1,6 +1,6 @@
 # inboxpraveen/Context-Search-Engine
 
-⭐ 16 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/Context-Search-Engine) · [官网](https://inboxpraveen.github.io/projects/project-1.html) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Context-Search-Engine) · [官网](https://inboxpraveen.github.io/projects/project-1.html) · 个人维护
 
 **自托管文档混合搜索引擎：BM25+向量检索，结果带出处与排名理由**
 

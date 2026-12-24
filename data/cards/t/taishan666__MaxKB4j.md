@@ -1,6 +1,6 @@
 # taishan666/MaxKB4j
 
-⭐ 149 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
+⭐ 149 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/taishan666/MaxKB4j) · [官网](http://tarzan.blog.csdn.net/) · 个人维护 · 中文 README
 
 **面向 Java 团队的开箱即用 RAG 与 LLM 工作流平台**
 

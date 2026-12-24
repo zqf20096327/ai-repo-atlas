@@ -1,6 +1,6 @@
 # yaoliliu/FreeFuse
 
-⭐ 254 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
+⭐ 255 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yaoliliu/FreeFuse) · [官网](https://future-item.github.io/FreeFuse/) · 组织维护
 
 **训练无关的多主体 LoRA 融合推理库：免遮罩生成多主体图像**
 

@@ -1,6 +1,6 @@
 # NVIDIA/skills
 
-⭐ 4,600 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/skills) · [官网](https://docs.nvidia.com/skills) · 组织维护
+⭐ 4,608 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/skills) · [官网](https://docs.nvidia.com/skills) · 组织维护
 
 **NVIDIA 官方 agent 技能与插件目录，装入 Claude Code 等编程 agent 使用**
 

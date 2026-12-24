@@ -1,6 +1,6 @@
 # ai-yukin/dsh-0-tools
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ai-yukin/dsh-0-tools) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ai-yukin/dsh-0-tools) · 个人维护 · 中文 README
 
 **零基础用户的 DSH 插件：一键接入免费大模型并自动切换**
 

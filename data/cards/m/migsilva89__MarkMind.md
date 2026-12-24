@@ -1,6 +1,6 @@
 # migsilva89/MarkMind
 
-⭐ 107 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
+⭐ 108 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/migsilva89/MarkMind) · [官网](https://www.markmind.xyz/) · 个人维护
 
 **Chrome 扩展：用 AI 自动整理浏览器书签到合适文件夹**
 

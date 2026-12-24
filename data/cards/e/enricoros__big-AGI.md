@@ -1,6 +1,6 @@
 # enricoros/big-AGI
 
-⭐ 7,189 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/enricoros/big-AGI) · [官网](https://big-agi.com) · 个人维护
+⭐ 7,191 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/enricoros/big-AGI) · [官网](https://big-agi.com) · 个人维护
 
 **面向专家的多模型 AI 工作台，聊天中切换 800+ 模型**
 

@@ -1,6 +1,6 @@
 # ratava/wesdev-pp-software-skills
 
-⭐ 20 · HTML · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
+⭐ 21 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
 
 **教 AI 助手为 VideoExpress/Artistly 规划与生成提示词的技能包**
 

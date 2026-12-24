@@ -1,6 +1,6 @@
 # halo-dev/plugin-ai-foundation
 
-⭐ 10 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/halo-dev/plugin-ai-foundation) · [官网](https://www.halo.run/store/apps/app-acslk9nu) · 组织维护 · 中文 README
+⭐ 10 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/halo-dev/plugin-ai-foundation) · [官网](https://www.halo.run/store/apps/app-acslk9nu) · 组织维护 · 中文 README
 
 **为 Halo 插件生态统一接入大模型的官方 AI 能力平台**
 

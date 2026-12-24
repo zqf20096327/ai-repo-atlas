@@ -1,6 +1,6 @@
 # khelverskovp/atom-jepa
 
-⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/khelverskovp/atom-jepa) · [官网](https://arxiv.org/abs/2610.08400) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/khelverskovp/atom-jepa) · [官网](https://arxiv.org/abs/2610.08400) · 组织维护
 
 **3D 原子体系的自监督预训练模型：分子与晶体嵌入及性质预测**
 

@@ -1,6 +1,6 @@
 # willdady/platypus
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
 
 **自托管 AI Agent 平台：团队在自有设施运行全天候 Agent**
 

@@ -1,10 +1,10 @@
 # synchopate/llama-modchip
 
-⭐ 1,499 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 个人维护
+⭐ 1,502 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/synchopate/llama-modchip) · [官网](https://synchopate.github.io/) · 组织维护
 
-**在 16-64GB 内存 CPU/混合设备上本地推理 3B-763B MoE 模型**
+**在无 GPU 的 CPU/混合设备上运行 3B-763B MoE 大模型**
 
-基于 ggml-org/llama.cpp 的一组 C/C++ 运行时优化与预编译可移植二进制，通过 0-GPU CPU-RAM MoE 缓存（--moe-cache-cpu-mib）、MaxQ 量化、多 ISA SIMD 与 Metal 内核、RouteCrack 2.0 投机解码和多节点 RAM 池化，在无 GPU 的标准机器上运行 3B 至 763B 参数的稀疏 MoE 模型，提供 CLI 与 OpenAI 兼容 SSE 网关。面向 16-64GB 内存的工程师、研究者与本地 AI 用户；README 明确说明不适合高并发多用户生产 API，且低比特量化存在可测的困惑度/KLD 损失，各发布附 SHA-256 校验、基准 JSON 日志与技术论文。
+基于 llama.cpp 的 C/C++ 运行时优化与预编译二进制集合：提供 CPU-RAM MoE 缓存、MaxQ 量化、多 ISA SIMD/Metal 内核、RouteCrack 2.0 投机解码与多节点内存池化，统一封装为一个 CLI 与 OpenAI 兼容 SSE 网关。面向使用 16-64 GB 内存的笔记本、台式机、Mac Studio 或小型局域网集群的工程师与研究者，运行单用户交互式推理；明确不面向高并发多用户生产 API 场景，且量化带来可测的困惑度与 KL 散度损失。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在 <64 GiB RAM（0 GPU）运行 763.2B DeepSeek-V4.1 依赖 CPU-RAM/NVMe MoE 缓存（O_DIRECT、classlru）
-- RouteCrack 2.0 投机解码与 SF1Bit 阶段-2 固定，附逐项基准与质量门数据
-- 多 ISA（AVX2/AVX512/Metal）内核与预编译 Linux x86_64 二进制，SHA-256 校验发布
-- ./modchip CLI 提供 setup/chat/bench/cluster 等子命令与 OpenAI 兼容 SSE 网关（:8787/:8789）
+- 无需 GPU，在 16-64 GB 内存的机器上运行 3B-763B MoE 模型
+- 通过 --moe-cache-cpu-mib 在 <64 GiB RAM 中运行 763.2B DeepSeek-V4.1（磁盘 213.45 GiB）
+- 提供 OpenAI 兼容 SSE 网关、终端聊天与浏览器 HUD（端口 8787/8789）
+- 每个版本发布 SHA-256 校验的二进制、原始 JSON 基准日志与技术论文 PDF
 
 ## 适用场景
 
-- 在没有 GPU 的 16-64GB 笔记本、台式机或 Mac Studio 上单用户交互式运行开源 MoE 模型
-- 用小型 LAN 集群做多节点 RAM 池化以承载超内存模型
-- 对量化模型的 PPL/KLD/贪心一致性做可复现基准与质量评估
+- 在没有数据级 GPU 的工作站上以交互速度运行开源 MoE 大模型
+- 用小型局域网节点做多机内存池化推理
+- 查看附带的困惑度/KLD/SHA-256 一致性质量指标做量化评估
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `66413ae7a12f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `46564d710236` · [字段定义](../../DATASET.md)*

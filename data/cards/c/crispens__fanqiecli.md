@@ -1,6 +1,6 @@
 # crispens/fanqiecli
 
-⭐ 792 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
+⭐ 898 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/crispens/fanqiecli) · [官网](https://fanqiecli.com) · 个人维护 · 中文 README
 
 **番茄小说网页阅读器与单文件 CLI，可挂载给 AI Agent**
 

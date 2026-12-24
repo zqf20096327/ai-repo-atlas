@@ -1,6 +1,6 @@
 # syuchua/erebus
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/syuchua/erebus) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/syuchua/erebus) · 个人维护
 
 **运行在 Cloudflare 边缘的零 VPS 个人 Agent**
 

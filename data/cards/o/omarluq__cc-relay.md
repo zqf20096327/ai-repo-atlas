@@ -1,6 +1,6 @@
 # omarluq/cc-relay
 
-⭐ 107 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/omarluq/cc-relay) · [官网](https://cc-relay.ai) · 个人维护
+⭐ 107 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/omarluq/cc-relay) · [官网](https://cc-relay.ai) · 个人维护
 
 **面向 Claude Code 的多供应商 LLM API 网关**
 

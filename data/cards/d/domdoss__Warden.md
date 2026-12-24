@@ -1,6 +1,6 @@
 # domdoss/Warden
 
-⭐ 175 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
+⭐ 176 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/domdoss/Warden) · [官网](https://aionsystems.ca) · 个人维护
 
 **本地优先的桌面个人 AI 助手，可直接操作电脑**
 

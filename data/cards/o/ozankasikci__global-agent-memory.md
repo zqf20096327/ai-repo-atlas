@@ -1,6 +1,6 @@
 # ozankasikci/global-agent-memory
 
-⭐ 15 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ozankasikci/global-agent-memory) · [官网](https://github.com/ozankasikci/global-agent-memory/releases/latest) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-09-01 · [GitHub](https://github.com/ozankasikci/global-agent-memory) · [官网](https://github.com/ozankasikci/global-agent-memory/releases/latest) · 个人维护
 
 **给多个编程 agent 共享的本地记忆 MCP 服务器，含人审面板**
 

@@ -1,10 +1,10 @@
 # codexu/note-gen
 
-⭐ 13,157 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/codexu/note-gen) · [官网](https://notegen.top) · 个人维护 · 中文 README
+⭐ 13,162 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/codexu/note-gen) · [官网](https://notegen.top) · 个人维护 · 中文 README
 
-**本地优先 Markdown 笔记应用：随手捕捉碎片，AI 整理成结构化笔记**
+**本地优先的 Markdown 笔记应用：先碎片记录，后 AI 整理成笔记**
 
-跨桌面与移动端的本地优先笔记应用，核心流程为三步：先保存零散记录（文字、语音、截图、链接、文件、todo），再按标签/时间/类型筛选并选中素材，最后按模板或描述让 AI 整理为摘要、报告、文章等 Markdown 结构。笔记以普通 Markdown 文件存于用户选择的工作区，可用 Git 管理与第三方编辑器打开。AI 功能由用户自行配置服务商与模型，覆盖聊天、写作、嵌入、图像识别、OCR、音频；提供 LLM Wiki、RAG 知识库（向量+关键词+模糊检索、可选重排）、长期记忆、MCP servers、Skills 与 Agent 工具。多平台安装包均为 Beta/Alpha 阶段。
+以「先捕捉、后整理」为流程的本地优先 Markdown 应用：随手保存文字、语音、截图、链接等碎片记录，之后按标签/时间/类型筛选素材，由 AI 按模板或描述整理成结构化笔记，结果保持可编辑。笔记以普通 Markdown 文件存储于用户工作区，兼容 Git 与其他编辑器。AI 能力覆盖整理、续写/改写/翻译、基于笔记与知识库问答、RAG 检索（嵌入+关键词+模糊+可选 reranker）、LLM Wiki 自动汇总，并支持 MCP、Skills、Agent 模式。桌面与移动端提供安装包，同步可选官方服务、自托管或 GitHub/S3/WebDAV 等第三方。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 先捕捉后整理：保存零散记录后按需组织为结构化 Markdown 笔记
-- 用户可配置多家 AI 服务商，按聊天/写作/嵌入/图像识别/OCR/音频分配不同模型
-- RAG 知识库支持向量、关键词与模糊检索及可选重排器，Agent 回答时可引用 Wiki 页面与原始素材
-- 支持 MCP servers、可安装 Skills 与长期记忆
+- 碎片捕捉流程：语音/截图/链接/文件一键保存后批量整理成笔记
+- 本地 Markdown 文件为存储核心，兼容 Git 与其他编辑器
+- LLM Wiki 自动生成并随素材更新主题笔记，含原文引用
+- RAG 知识库（向量+关键词+模糊检索）与 MCP/Skills/Agent 工具扩展
 
 ## 适用场景
 
-- 会议中随手记录语音和截图，事后整理成会议纪要
-- 把一周的链接和阅读片段整理成研究笔记
-- 按标签筛选近期记录并生成周报
-- 基于笔记与文档作为上下文提问，进行知识库问答
+- 会议中随手记录片段与截图，会后整理成会议纪要
+- 每周收藏的链接与阅读碎片汇总成研究笔记
+- 用本地素材作为上下文向 AI 提问并检索原文
+- 自托管同步服务在多设备间管理私有笔记
 
 ## 场景标签
 
-`知识库管理` `文档问答` `RAG` · 领域:知识与检索
+`知识库管理` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: A local-first Markdown app that helps you collect scattered information and organize it into clear notes with AI.
 > L115: NoteGen connects to the AI providers and models you configure. You can use different models for chat, writing, emb
-> L160: - **NoteGen Official Sync (Beta)** lets you sign in with the same account on desktop and mobile to sync workspace 
+> L100: Your written notes remain ordinary Markdown files in the workspace you choose.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f99ee8adb90c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6b23dce84011` · [字段定义](../../DATASET.md)*

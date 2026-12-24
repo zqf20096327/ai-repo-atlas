@@ -1,6 +1,6 @@
 # kirkchinese/CiteCiter
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kirkchinese/CiteCiter) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kirkchinese/CiteCiter) · 个人维护 · 中文 README
 
 **DSH 插件：选中 AI 工作片段，独立追问并理解**
 

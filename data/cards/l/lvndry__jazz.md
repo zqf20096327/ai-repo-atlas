@@ -1,6 +1,6 @@
 # lvndry/jazz
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
 
 **单文件定义 agent 的运行框架：终端/脚本/聊天多端运行**
 

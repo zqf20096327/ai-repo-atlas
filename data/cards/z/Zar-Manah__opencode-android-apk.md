@@ -1,6 +1,6 @@
 # Zar-Manah/opencode-android-apk
 
-⭐ 26 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zar-Manah/opencode-android-apk) · [官网](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) · 个人维护
+⭐ 28 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zar-Manah/opencode-android-apk) · [官网](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) · 个人维护
 
 **Android 原生 AI 编程代理：手机上自主编码并编译安装 APK**
 

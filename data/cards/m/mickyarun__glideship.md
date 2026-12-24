@@ -1,6 +1,6 @@
 # mickyarun/glideship
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/mickyarun/glideship) · [官网](https://glideship.ai/) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mickyarun/glideship) · [官网](https://glideship.ai/) · 个人维护
 
 **自托管 Jira 替代：12 个 AI agent 跑软件开发全流程**
 

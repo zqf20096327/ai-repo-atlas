@@ -1,6 +1,6 @@
 # cdinnison/ray-finance
 
-⭐ 316 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdinnison/ray-finance) · [官网](https://rayfinance.app) · 个人维护
+⭐ 315 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdinnison/ray-finance) · [官网](https://rayfinance.app) · 个人维护
 
 **开源本地优先的 AI 个人财务顾问 CLI**
 

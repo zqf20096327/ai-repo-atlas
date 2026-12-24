@@ -1,6 +1,6 @@
 # jvermaa/Lara
 
-⭐ 4 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jvermaa/Lara) · [官网](https://youtu.be/LNCDzzvKdH8) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jvermaa/Lara) · [官网](https://youtu.be/LNCDzzvKdH8) · 个人维护
 
 **macOS 本地语音助手：听语音、读屏幕并代为操作**
 

@@ -1,6 +1,6 @@
 # LinuxDevil/lousho
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LinuxDevil/lousho) · [官网](https://lousho.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/LinuxDevil/lousho) · [官网](https://lousho.com) · 个人维护
 
 **TypeScript AI agent SDK：离线评测、可恢复运行、人工审批与 MCP**
 

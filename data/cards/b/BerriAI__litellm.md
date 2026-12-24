@@ -1,6 +1,6 @@
 # BerriAI/litellm
 
-⭐ 65,608 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
+⭐ 65,758 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BerriAI/litellm) · [官网](https://docs.litellm.ai/docs/) · 组织维护
 
 **统一调用 100+ LLM API 的 AI 网关与 Python SDK**
 

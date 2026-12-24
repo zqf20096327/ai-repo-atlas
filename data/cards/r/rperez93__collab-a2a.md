@@ -1,6 +1,6 @@
 # rperez93/collab-a2a
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
 
 **自托管 A2A hub：让多台机器上的编码 agent 实时协作**
 

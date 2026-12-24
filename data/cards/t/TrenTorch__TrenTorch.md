@@ -1,10 +1,10 @@
 # TrenTorch/TrenTorch
 
-⭐ 1,035 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
+⭐ 1,038 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TrenTorch/TrenTorch) · [官网](https://trentorch.com) · 组织维护
 
-**浏览器内运行的 ML 编程题库：从零用 NumPy 理解框架原理**
+**浏览器内运行 2220 题、用 NumPy 从零理解机器学习原理的练习平台**
 
-收录 2202 道机器学习编程题，覆盖 12 个主题（数学统计、经典 ML、深度学习、Transformer/LLM、推理、视觉、分布式、RL 对齐、生产 ML 等），全程基于原生 NumPy 实现，不含 import torch。在线版通过 Pyodide（WebAssembly）在浏览器中运行并即时判题，进度存入账号；题目含题面、理论、起始文件、测试与参考解答。本地运行需 Node.js 22，登录依赖 Supabase 自备项目密钥。面向已使用 PyTorch 想了解底层机制的人和准备 ML 面试者，无需 GPU。
+TrenTorch 提供 2220 个机器学习编码题，覆盖数学统计、经典 ML、深度学习、Transformer/LLM、推理（KV cache、量化）、视觉、分布式、RL 与生产 ML 等 12 个领域；所有实现基于原始 NumPy，课程中不出现 import torch。题目运行在浏览器内的 Pyodide（WebAssembly Python），即时判分，进度存到账号。可在线使用 trentorch.com，也可用 Node.js 22 本地运行 SvelteKit 网页应用。面向已使用 PyTorch 想了解底层机制的人和准备 ML 面试的人，无需 GPU。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 2202 道题、12 主题区，全部用原生 NumPy 实现框架机制
-- Pyodide（Python→WebAssembly）浏览器内运行与即时判题，无需服务器执行
-- 每题含题面、理论讲解、起始文件、测试与参考解答，每日一题
-- 在线版源码（SvelteKit）随仓库开放，可本地部署
+- 2220 道编码题、12 个主题领域，全部基于原始 NumPy 实现
+- Python 在浏览器内经 Pyodide（WebAssembly）运行并即时判分，无需服务器
+- 每题含题面、理论讲解、起始文件、测试与参考解答
+- 可本地运行网页应用，题目以纯文件形式存储便于增改
 
 ## 适用场景
 
-- 为 ML 面试准备刷实现题而非只看笔记
-- 理解 PyTorch 的 autograd、注意力、KV cache 等底层实现
-- 教学场景中在浏览器直接布置和判题
+- 从零实现 loss.backward() 等操作来理解 PyTorch 底层机制
+- ML 面试准备时刷真实的实现型题目
+- 在浏览器中直接练习，无需安装 GPU 或 Python 环境
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  2202 machine learning coding problems that run in your browser, built on raw NumPy.
 > L21: Most people learn ML frameworks by importing them. TrenTorch goes the other way: every operation traces back to raw
-> L25: TrenTorch runs at trentorch.com: 2202 coding problems across 12 topic areas, with Python running in your browser th
+> L25: TrenTorch runs at trentorch.com: 2220 coding problems across 12 topic areas, with Python running in your browser th
+> L356:  Do I need a GPU, PyTorch, or TensorFlow?
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `13f3cfed1d43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d8d344f08332` · [字段定义](../../DATASET.md)*

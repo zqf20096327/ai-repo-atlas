@@ -1,6 +1,6 @@
 # thourihan/DeepfakeDetection
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/thourihan/DeepfakeDetection) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thourihan/DeepfakeDetection) · 个人维护
 
 **用 CNN/ViT 轻量模型检测深度伪造图像的项目**
 

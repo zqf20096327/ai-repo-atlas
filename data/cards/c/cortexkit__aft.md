@@ -1,6 +1,6 @@
 # cortexkit/aft
 
-⭐ 357 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cortexkit/aft) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
+⭐ 357 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cortexkit/aft) · [官网](https://discord.gg/DSa65w8wuf) · 组织维护
 
 **为 OpenCode/Pi 编码 agent 提供符号级编辑、语义搜索等 IDE/OS 工具**
 

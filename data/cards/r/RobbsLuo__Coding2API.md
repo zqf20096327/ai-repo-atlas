@@ -1,6 +1,6 @@
 # RobbsLuo/Coding2API
 
-⭐ 72 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
+⭐ 73 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/RobbsLuo/Coding2API) · [官网](https://github.com/RobbsLuo/Coding2API/pkgs/container/coding2api) · 个人维护 · 中文 README
 
 **把14个编码助手渠道封装为OpenAI/Anthropic兼容API的网关**
 

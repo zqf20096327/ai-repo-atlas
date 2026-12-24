@@ -1,6 +1,6 @@
 # codejawk/promptCut
 
-⭐ 3 · Kotlin · 推送 2026-11-16 · [GitHub](https://github.com/codejawk/promptCut) · 个人维护
+⭐ 4 · Kotlin · 推送 2026-11-16 · [GitHub](https://github.com/codejawk/promptCut) · 个人维护
 
 **安卓上的自然语言视频剪辑应用：AI 出剪辑方案，手机本地渲染**
 

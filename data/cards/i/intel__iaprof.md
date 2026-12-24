@@ -1,6 +1,6 @@
 # intel/iaprof
 
-⭐ 263 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/iaprof) · 组织维护
+⭐ 262 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/intel/iaprof) · 组织维护
 
 **为开发者生成 Intel GPU 上 AI 工作负载火焰图的性能分析工具**
 

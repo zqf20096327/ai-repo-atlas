@@ -1,6 +1,6 @@
 # tiborequiem/rhetor
 
-⭐ 74 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/tiborequiem/rhetor) · 个人维护
+⭐ 73 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/tiborequiem/rhetor) · 个人维护
 
 **研究者用 Scikit-learn 做新闻文本句子级偏见检测与解释**
 

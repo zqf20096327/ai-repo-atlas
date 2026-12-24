@@ -1,6 +1,6 @@
 # caudal-labs/caudal
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/caudal-labs/caudal) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/caudal-labs/caudal) · 组织维护
 
 **给 AI agent 的时间衰减记忆库：告诉它现在什么重要**
 

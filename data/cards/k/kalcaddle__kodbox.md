@@ -1,6 +1,6 @@
 # kalcaddle/kodbox
 
-⭐ 3,385 · PHP · 推送 2026-12-22 · [GitHub](https://github.com/kalcaddle/kodbox) · [官网](https://kodcloud.com) · 组织维护 · 中文 README
+⭐ 3,387 · PHP · 推送 2026-12-24 · [GitHub](https://github.com/kalcaddle/kodbox) · [官网](https://kodcloud.com) · 组织维护 · 中文 README
 
 **自托管的 Web 文件管理与协作系统（私有云盘）**
 

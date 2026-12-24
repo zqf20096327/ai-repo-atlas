@@ -1,6 +1,6 @@
 # LvvUP/academic-writing-assistant
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 个人维护 · 中文 README
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/LvvUP/academic-writing-assistant) · 个人维护 · 中文 README
 
 **面向各学科学者的学术写作 Skill：润色去 AI 味且不改动数据结论**
 

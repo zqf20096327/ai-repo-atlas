@@ -1,6 +1,6 @@
 # benthecarman/spellbreaker
 
-⭐ 161 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
+⭐ 167 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/benthecarman/spellbreaker) · [官网](https://spellbreak.ai) · 个人维护
 
 **为开发者提供语言模型去审查微调与评测的 CLI 工作流**
 

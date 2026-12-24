@@ -1,6 +1,6 @@
 # claude-code-plugins/awesome-deepseek-code
 
-⭐ 16 · 推送 2026-09-22 · [GitHub](https://github.com/claude-code-plugins/awesome-deepseek-code) · [官网](https://begin.sh?utm_source=github&utm_medium=ugc&utm_campaign=awesome-deepseek-code&utm_content=readme-top&utm_term=tier-r) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 DeepSeek Code 工具链的社区链接清单（CLI、Ollama、API 文档）**
 

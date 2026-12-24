@@ -1,6 +1,6 @@
 # AgileRL/AgileRL
 
-⭐ 976 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
+⭐ 976 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AgileRL/AgileRL) · [官网](https://agilerl.com) · 组织维护
 
 **在 Arena 平台上训练与部署 LLM agent 的 CLI 与 SDK**
 

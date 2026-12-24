@@ -1,6 +1,6 @@
 # JSNavas/novus-rag
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JSNavas/novus-rag) · [官网](https://pypi.org/project/novus-rag/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JSNavas/novus-rag) · [官网](https://pypi.org/project/novus-rag/) · 个人维护
 
 **给 AI 编码代理提供跨仓库结构地图的 MCP 服务器**
 

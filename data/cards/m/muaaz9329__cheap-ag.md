@@ -1,6 +1,6 @@
 # muaaz9329/cheap-ag
 
-⭐ 363 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/muaaz9329/cheap-ag) · [官网](https://cheapag.com) · 个人维护
+⭐ 368 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/muaaz9329/cheap-ag) · [官网](https://cheapag.com) · 个人维护
 
 **给 Claude Code/Codex 用户的省钱编码代理：让廉价模型写代码**
 

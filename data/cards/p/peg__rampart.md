@@ -1,6 +1,6 @@
 # peg/rampart
 
-⭐ 94 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
+⭐ 94 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/peg/rampart) · [官网](https://rampart.sh) · 个人维护
 
 **本地模型 AI 编码 agent 的操作守门工具，先检查再放行**
 

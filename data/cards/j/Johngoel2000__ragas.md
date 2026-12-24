@@ -1,6 +1,6 @@
 # Johngoel2000/ragas
 
-⭐ 43 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Johngoel2000/ragas) · [官网](https://johngoel2000.github.io/ragas/) · 组织维护
+⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Johngoel2000/ragas) · [官网](https://johngoel2000.github.io/ragas/) · 组织维护
 
 **面向 RAG/LLM 应用的评估框架：量化检索与生成质量**
 

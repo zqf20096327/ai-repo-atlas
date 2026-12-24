@@ -1,6 +1,6 @@
 # carlos-algms/agentic.nvim
 
-⭐ 676 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/carlos-algms/agentic.nvim) · 个人维护
+⭐ 677 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/carlos-algms/agentic.nvim) · 个人维护
 
 **Neovim 内的 AI Agent 聊天界面，对接任意 ACP 协议提供商**
 

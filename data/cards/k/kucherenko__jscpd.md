@@ -1,6 +1,6 @@
 # kucherenko/jscpd
 
-⭐ 6,738 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kucherenko/jscpd) · [官网](https://jscpd.dev) · 个人维护
+⭐ 6,744 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kucherenko/jscpd) · [官网](https://jscpd.dev) · 个人维护
 
 **面向开发者的代码重复检测 CLI：扫描 220+ 种语言并给出健康评分**
 

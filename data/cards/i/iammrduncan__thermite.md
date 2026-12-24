@@ -1,6 +1,6 @@
 # iammrduncan/thermite
 
-⭐ 121 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/iammrduncan/thermite) · [官网](https://usethermite.com) · 个人维护
 
 **自主实验编排框架：AI agent 循环跑实验，独立 judge 裁决结果**
 

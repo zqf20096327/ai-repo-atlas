@@ -1,6 +1,6 @@
 # Clivern/Sloth
 
-⭐ 204 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Clivern/Sloth) · [官网](https://sloth.clivern.com) · 个人维护
+⭐ 204 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clivern/Sloth) · [官网](https://sloth.clivern.com) · 个人维护
 
 **面向 AI 代理、API 与 MCP 服务器的多租户网关**
 

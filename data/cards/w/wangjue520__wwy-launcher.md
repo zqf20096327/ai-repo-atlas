@@ -1,6 +1,6 @@
 # wangjue520/wwy-launcher
 
-⭐ 114 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
+⭐ 116 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
 
 **给不懂 Python 的用户一键部署和启动 ComfyUI/Forge 的启动器**
 

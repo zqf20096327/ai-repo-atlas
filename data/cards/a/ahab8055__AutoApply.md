@@ -1,6 +1,6 @@
 # ahab8055/AutoApply
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ahab8055/AutoApply) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ahab8055/AutoApply) · 个人维护
 
 **自托管 AI 求职平台：找岗、匹配打分、定制简历并自动投递**
 

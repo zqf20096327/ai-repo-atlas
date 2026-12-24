@@ -1,6 +1,6 @@
 # adongwanai/learn-workbuddy
 
-⭐ 600 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adongwanai/learn-workbuddy) · 组织维护 · 中文 README
+⭐ 601 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adongwanai/learn-workbuddy) · 组织维护 · 中文 README
 
 **面向开发者的 24 章桌面 AI Agent Harness 教程**
 

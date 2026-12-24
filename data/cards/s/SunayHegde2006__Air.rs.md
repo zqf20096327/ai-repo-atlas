@@ -1,6 +1,6 @@
 # SunayHegde2006/Air.rs
 
-⭐ 10 · Rust · NOASSERTION · 推送 2026-10-10 · [GitHub](https://github.com/SunayHegde2006/Air.rs) · 个人维护
+⭐ 10 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SunayHegde2006/Air.rs) · 个人维护
 
 **面向本地 LLM 推理的零配置 Rust 推理引擎**
 

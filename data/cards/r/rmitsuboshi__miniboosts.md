@@ -1,6 +1,6 @@
 # rmitsuboshi/miniboosts
 
-⭐ 58 · Rust · MIT · 推送 2026-12-05 · [GitHub](https://github.com/rmitsuboshi/miniboosts) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rmitsuboshi/miniboosts) · 个人维护
 
 **Rust 提升算法库：实现与比较多种 boosting 分类器**
 

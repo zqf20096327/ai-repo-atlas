@@ -1,6 +1,6 @@
 # alesha-pro/llm.asm
 
-⭐ 9,437 · Assembly · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 9,487 · Assembly · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
 **绕过 Linux/CUDA 的裸金属 UEFI Ring-0 AI 操作系统与 GPU 推理引擎**
 

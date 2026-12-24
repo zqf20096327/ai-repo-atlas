@@ -1,6 +1,6 @@
 # h0lang/h0
 
-⭐ 4 · PowerShell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/h0lang/h0) · [官网](https://h0lang.com) · 组织维护
+⭐ 8 · PowerShell · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/h0lang/h0) · [官网](https://h0lang.com) · 组织维护
 
 **为 AI agent 设计的自举原生编程语言与工具链**
 

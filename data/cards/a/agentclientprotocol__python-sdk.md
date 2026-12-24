@@ -1,6 +1,6 @@
 # agentclientprotocol/python-sdk
 
-⭐ 361 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
+⭐ 361 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agentclientprotocol/python-sdk) · [官网](https://agentclientprotocol.github.io/python-sdk/) · 组织维护
 
 **构建 ACP 协议 agent 与客户端的 Python SDK**
 

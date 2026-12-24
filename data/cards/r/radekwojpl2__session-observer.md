@@ -1,6 +1,6 @@
 # radekwojpl2/session-observer
 
-⭐ 24 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护
+⭐ 24 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护
 
 **本地仪表盘：实时观察多个 AI 编码代理的会话与调用**
 

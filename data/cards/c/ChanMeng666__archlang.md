@@ -1,6 +1,6 @@
 # ChanMeng666/archlang
 
-⭐ 463 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护 · 中文 README
+⭐ 466 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ChanMeng666/archlang) · [官网](https://archlang.uk/) · 个人维护 · 中文 README
 
 **给建筑师与开发者用 DSL+AI 生成带尺寸的平面图**
 

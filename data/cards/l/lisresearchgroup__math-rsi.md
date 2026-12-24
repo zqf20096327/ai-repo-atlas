@@ -1,6 +1,6 @@
 # lisresearchgroup/math-rsi
 
-⭐ 80 · Lean · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
+⭐ 82 · Lean · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
 
 **面向数学研究者的 Claude Code/Codex 自改进 agent 工作流框架**
 

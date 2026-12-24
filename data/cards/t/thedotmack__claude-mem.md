@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 123,959 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 124,039 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**给编程 agent 跨会话记忆：捕获-压缩-回注入上下文**
+**为编码 agent 提供跨会话持久记忆的插件与运行时**
 
-Claude-Mem 是一个为编程 agent 提供持久化跨会话记忆的工具：在 agent 工作时由第二个 agent 记录观察，用 AI 压缩，并在后续会话按需回注相关上下文。本地记忆存储于 ~/.claude-mem，通过本地 worker 或托管 MCP 端点对外提供；本地 stdio 接入无需云端账号或 API key。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ agent，部分 agent（Copilot CLI、Goose、Roo Code、Warp、Zed、Amp）仅支持记忆搜索、不记录会话。通过 npx 安装器或 Claude Code 插件市场安装，Cloud Sync 为 30 天试用后 $12/月的可选付费功能。
+在编码 agent（Claude Code、Codex、Cursor、OpenCode 等 13+ 个）旁运行第二个记录 agent：会话期间持续记录观察，用 AI 压缩后存入本地 ~/.claude-mem（SQLite），下一会话注入相关上下文索引、按需拉取细节。通过 npx 安装器自动发现并配置本机 agent，也提供 MCP server（本地 stdio 或托管 https://cmem.ai/api/mcp）供任意客户端接入；部分 agent（Copilot CLI、Goose、Roo Code、Warp、Zed、Amp）仅支持记忆搜索、不记录会话。云同步为 30 天试用后 $12/月的可选服务，遥测与自动更新均可关闭。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Claude-Mem 是一个为编程 agent 提供持久化跨会话记忆的工具：�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,16 @@ Claude-Mem 是一个为编程 agent 提供持久化跨会话记忆的工具：�
 
 ## 能力要点
 
-- 第二个 agent 边观察边记录，按需回注上下文而非全量注入
-- 本地 stdio MCP 接入无需云端账号或 API key
-- 一份记忆同时服务多个 agent 与 MCP 客户端（Dify、n8n、Vercel AI SDK 等集成）
-- 提供 OpenClaw 网关一键安装与零依赖的 Claude-Mem Lite 插件
+- 旁路记录 agent 自动捕获会话观察并用 AI 压缩
+- 本地记忆存储于 ~/.claude-mem，云同步为可选付费服务
+- MCP server 双模式接入：本地 stdio（无云账号/API key）或托管 HTTP
+- 为 OpenClaw 网关提供 Lite 插件（零运行时依赖）与完整安装脚本两种方式
 
 ## 适用场景
 
-- 让编程 agent 在新会话延续上次会话的决策与修复记录
-- 多个 agent 工具共享同一份项目记忆
-- 团队跨设备同步 agent 会话记忆（Cloud Sync）
+- 让 Claude Code 在新会话中延续上个会话的决策与修复记录
+- 通过 MCP 把跨会话记忆接入任意客户端
+- 在 OpenClaw 网关上挂载持久记忆插件
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39c6f62b9112` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `72a3731939ed` · [字段定义](../../DATASET.md)*

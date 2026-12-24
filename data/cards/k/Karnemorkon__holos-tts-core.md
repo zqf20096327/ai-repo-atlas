@@ -1,6 +1,6 @@
 # Karnemorkon/holos-tts-core
 
-⭐ 11 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Karnemorkon/holos-tts-core) · 个人维护
+⭐ 11 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Karnemorkon/holos-tts-core) · 个人维护
 
 **乌克兰语 TTS 服务：C++20+ONNX 本地语音合成**
 

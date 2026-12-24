@@ -1,6 +1,6 @@
 # YSocialTwin/YSocial
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
+⭐ 39 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/YSocialTwin/YSocial) · [官网](https://y-not.social) · 组织维护
 
 **面向计算社会科学的 LLM 驱动社交媒体数字孪生仿真平台**
 

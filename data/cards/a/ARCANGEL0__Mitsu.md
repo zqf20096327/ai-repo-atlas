@@ -1,6 +1,6 @@
 # ARCANGEL0/Mitsu
 
-⭐ 553 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
+⭐ 560 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ARCANGEL0/Mitsu) · 个人维护
 
 **给授权渗透测试者的 agentic 红队框架，覆盖侦察到后渗透**
 

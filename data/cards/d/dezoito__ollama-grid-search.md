@@ -1,6 +1,6 @@
 # dezoito/ollama-grid-search
 
-⭐ 964 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/dezoito/ollama-grid-search) · 个人维护
+⭐ 963 · TypeScript · MIT · 推送 2026-09-07 · [GitHub](https://github.com/dezoito/ollama-grid-search) · 个人维护
 
 **桌面应用：批量评测与 A/B 对比 Ollama 本地模型和提示词**
 

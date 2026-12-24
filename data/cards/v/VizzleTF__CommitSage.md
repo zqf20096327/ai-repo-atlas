@@ -1,6 +1,6 @@
 # VizzleTF/CommitSage
 
-⭐ 53 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VizzleTF/CommitSage) · [官网](https://marketplace.visualstudio.com/items?itemName=VizzleTF.geminicommit) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VizzleTF/CommitSage) · [官网](https://marketplace.visualstudio.com/items?itemName=VizzleTF.geminicommit) · 个人维护
 
 **VSCode 扩展：用所选 AI 服务自动生成 Git 提交消息**
 

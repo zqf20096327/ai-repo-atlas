@@ -1,6 +1,6 @@
 # getzep/graphiti
 
-⭐ 33,857 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/getzep/graphiti) · [官网](https://help.getzep.com/graphiti) · 组织维护
+⭐ 33,881 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/getzep/graphiti) · [官网](https://help.getzep.com/graphiti) · 组织维护
 
 **为 AI Agent 构建时序知识图谱的 Python 框架**
 

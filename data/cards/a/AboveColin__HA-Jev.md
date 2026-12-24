@@ -1,6 +1,6 @@
 # AboveColin/HA-Jev
 
-⭐ 93 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/AboveColin/HA-Jev) · [官网](https://jev.cdevries.dev/) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AboveColin/HA-Jev) · [官网](https://jev.cdevries.dev/) · 个人维护
 
 **Home Assistant 集成：用决策模型回答家庭问题并转为可自动化实体**
 

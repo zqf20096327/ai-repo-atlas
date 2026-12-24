@@ -1,10 +1,10 @@
 # rohitg00/agentmemory
 
-⭐ 31,067 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护 · 中文 README
+⭐ 31,098 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rohitg00/agentmemory) · [官网](https://www.agent-memory.dev) · 个人维护 · 中文 README
 
-**给 AI 编码代理提供本地持久化记忆的服务与工具**
+**为 AI 编码代理提供本地持久化记忆的存储与检索服务**
 
-AgentMemory 为编码代理提供本地优先的持久化记忆：通过 MCP 工具（54 个）、自动 hooks（12 个）与 REST API 捕获编码会话，将决策与修复记录保存为可检索内容，并支持跨代理（如 Claude Code 与 Codex 之间）召回。关键词检索无需 API key（BM25），语义检索需配置嵌入提供方，首个本地嵌入模型下载后在设备上运行。数据默认留在本机，API 与查看器默认绑定 loopback。要求 Node.js 20+，通过 npx 完成安装配置。
+AgentMemory 将编码会话的决策与修复记录捕获为可检索记忆，通过本地服务在多个代理工具间共享。机制上提供 54 个 MCP 工具、12 个自动 hooks、REST API 与本地查看器；默认本地优先存储，无密钥模式下用 BM25 关键词检索，可选本地嵌入模型实现语义搜索，秘密清洗与离线回放内建。支持 Windows 用 WSL2 或原生方式安装，跨语言客户端经 HTTP 接入。README 中的检索基准为自报结果，仅测量检索环节。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ AgentMemory 为编码代理提供本地优先的持久化记忆：通过 MCP 工
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -27,16 +27,17 @@ AgentMemory 为编码代理提供本地优先的持久化记忆：通过 MCP 工
 
 ## 能力要点
 
-- 54 个 MCP 工具与 12 个自动 hooks，会话捕获含密钥清洗与离线回放
-- 无 API key 时用 BM25 关键词检索；可切换本地嵌入（Xenova/all-MiniLM-L6-v2）实现语义召回
-- 一个本地记忆服务可被多个代理/客户端共享，支持 workspace 权限隔离
-- 内置查看器可浏览、编辑、导出与删除记忆，并构建知识图谱
+- 54 个 MCP 工具与 12 个自动 hooks 实现会话捕获与召回
+- 无 API key 的 BM25 关键词检索，本地嵌入（all-MiniLM-L6-v2）实现端上语义搜索
+- 支持 Python/Go/Rust 等任意 HTTP 客户端经 REST API 接入
+- 30+ 个代理/客户端的接入指南与统一连接命令 agentmemory connect
 
 ## 适用场景
 
-- 让不同编码代理共享同一份项目决策与历史记录
-- 代理重启后继续找回此前的经验教训与会话交接
-- 在本机离线环境中保存和检索代理记忆
+- 在 Claude Code 中保存决策，之后在 Codex 中召回
+- 多代理工具间共享同一份项目历史记忆
+- 离线环境下用本地嵌入做语义记忆检索
+- 通过查看器浏览、编辑与导出已保存的记忆
 
 ## 场景标签
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7e36822c5cca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `47ca05b224b3` · [字段定义](../../DATASET.md)*

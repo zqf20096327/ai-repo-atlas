@@ -1,6 +1,6 @@
 # casoukmilert/downloader
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 个人维护
 
 **为视频下载规划 URL→格式→文件名并生成 yt-dlp 风格命令的工具集**
 

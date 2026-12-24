@@ -1,6 +1,6 @@
 # vipulchaturvedi/treesense-imaging-legacy
 
-⭐ 41 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/vipulchaturvedi/treesense-imaging-legacy) · [官网](https://treesense-legacy.vipulchaturvedi.com/) · 个人维护
+⭐ 40 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/vipulchaturvedi/treesense-imaging-legacy) · [官网](https://treesense-legacy.vipulchaturvedi.com/) · 个人维护
 
 **卫星/航拍图像自动树木计数与绿地估算的 Web 应用（SIH 原型）**
 

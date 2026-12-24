@@ -1,6 +1,6 @@
 # cutlerbenjamin1-cmd/qwen38-megakernel
 
-⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cutlerbenjamin1-cmd/qwen38-megakernel) · 个人维护
+⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/cutlerbenjamin1-cmd/qwen38-megakernel) · 个人维护
 
 **在单张24GB GPU上运行Qwen3.8-27B的CUDA推理服务器**
 

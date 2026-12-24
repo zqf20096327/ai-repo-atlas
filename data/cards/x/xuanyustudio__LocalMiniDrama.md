@@ -1,6 +1,6 @@
 # xuanyustudio/LocalMiniDrama
 
-⭐ 2,721 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xuanyustudio/LocalMiniDrama) · [官网](https://83zi.com/) · 个人维护 · 中文 README
+⭐ 2,728 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xuanyustudio/LocalMiniDrama) · [官网](https://83zi.com/) · 个人维护 · 中文 README
 
 **本地运行的 AI 短剧生成工具：从故事到成片一站式完成**
 

@@ -1,6 +1,6 @@
 # veryfront/veryfront-code
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/veryfront/veryfront-code) · [官网](https://veryfront.com/docs/code) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/veryfront/veryfront-code) · [官网](https://veryfront.com/docs/code) · 组织维护
 
 **面向开发者的 TypeScript/React 全栈 AI 应用与 Agent 框架**
 

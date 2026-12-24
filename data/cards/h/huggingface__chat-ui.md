@@ -1,6 +1,6 @@
 # huggingface/chat-ui
 
-⭐ 11,088 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/chat-ui) · [官网](https://huggingface.co/chat) · 组织维护
+⭐ 11,087 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/chat-ui) · [官网](https://huggingface.co/chat) · 组织维护
 
 **面向 LLM 的开源聊天界面，驱动 HuggingChat**
 

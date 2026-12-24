@@ -1,6 +1,6 @@
 # electron-stagewright/electron-stagewright
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/electron-stagewright/electron-stagewright) · [官网](https://electron-stagewright.github.io/electron-stagewright/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/electron-stagewright/electron-stagewright) · [官网](https://electron-stagewright.github.io/electron-stagewright/) · 组织维护
 
 **让 AI agent 通过 MCP 驱动真实 Electron 应用的测试服务器**
 

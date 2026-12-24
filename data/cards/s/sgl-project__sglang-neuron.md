@@ -1,6 +1,6 @@
 # sgl-project/sglang-neuron
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sgl-project/sglang-neuron) · 组织维护
 
 **SGLang 在 AWS Trainium 上运行 LLM 与扩散模型的平台插件**
 

@@ -1,6 +1,6 @@
 # DigitalCrateStudio/DigitalCrate
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DigitalCrateStudio/DigitalCrate) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DigitalCrateStudio/DigitalCrate) · 个人维护
 
 **把个人音乐收藏挖成可演奏采样库的本地桌面应用**
 

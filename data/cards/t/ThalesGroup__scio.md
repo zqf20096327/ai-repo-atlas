@@ -1,6 +1,6 @@
 # ThalesGroup/scio
 
-⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ThalesGroup/scio) · [官网](https://scio-docs.readthedocs.io) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ThalesGroup/scio) · [官网](https://scio-docs.readthedocs.io) · 组织维护
 
 **为神经网络提供置信度评估的 Python 库**
 

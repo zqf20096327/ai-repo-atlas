@@ -1,6 +1,6 @@
 # benrugg/AI-Render
 
-⭐ 1,237 · Python · MIT · 推送 2025-12-28 · [GitHub](https://github.com/benrugg/AI-Render) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Blender 插件：在 Blender 内用 Stable Diffusion 生成 AI 图像**
 
@@ -11,7 +11,7 @@ Blender 附加组件，根据文本提示词与场景内容生成 Stable Diffusi
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

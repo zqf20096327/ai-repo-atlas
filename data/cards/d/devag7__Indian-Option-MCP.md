@@ -1,6 +1,6 @@
 # devag7/Indian-Option-MCP
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
 
 **印度期权分析的 MCP 服务器：让 AI 助手获取 NSE 期权链与策略工具**
 

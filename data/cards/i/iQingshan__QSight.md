@@ -1,6 +1,6 @@
 # iQingshan/QSight
 
-⭐ 3 · Python · 推送 2026-12-23 · [GitHub](https://github.com/iQingshan/QSight) · 个人维护
+⭐ 3 · Python · 推送 2026-12-24 · [GitHub](https://github.com/iQingshan/QSight) · 个人维护
 
 **面向安全测试人员的证据优先自主安全评估平台**
 

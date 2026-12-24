@@ -1,6 +1,6 @@
 # 10/chatgpt-codex-proxy
 
-⭐ 19 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/10/chatgpt-codex-proxy) · 个人维护
+⭐ 20 · Go · MIT · 推送 2026-11-17 · [GitHub](https://github.com/10/chatgpt-codex-proxy) · 个人维护
 
 **将 Codex 账户转为 OpenAI/Anthropic 兼容 API 的多账户代理**
 

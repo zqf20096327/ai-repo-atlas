@@ -1,6 +1,6 @@
 # Bessouat40/RAGLight
 
-⭐ 671 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
+⭐ 672 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Bessouat40/RAGLight) · [官网](https://raglight.mintlify.app/) · 个人维护
 
 **模块化 RAG 框架：可插拔 LLM/嵌入/向量库的检索增强生成管线**
 

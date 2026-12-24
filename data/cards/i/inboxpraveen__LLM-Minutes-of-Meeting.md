@@ -1,6 +1,6 @@
 # inboxpraveen/LLM-Minutes-of-Meeting
 
-⭐ 177 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/inboxpraveen/LLM-Minutes-of-Meeting) · [官网](https://inboxpraveen.github.io/projects/project-8.html) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/LLM-Minutes-of-Meeting) · [官网](https://inboxpraveen.github.io/projects/project-8.html) · 个人维护
 
 **自托管会议纪要生成器：上传录音录像，出讲者标注转录与结构化纪要**
 

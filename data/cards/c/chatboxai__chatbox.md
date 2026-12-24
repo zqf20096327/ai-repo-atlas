@@ -1,6 +1,6 @@
 # chatboxai/chatbox
 
-⭐ 42,847 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chatboxai/chatbox) · [官网](https://chatboxai.app?utm_medium=github) · 组织维护
+⭐ 42,854 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chatboxai/chatbox) · [官网](https://chatboxai.app?utm_medium=github) · 组织维护
 
 **面向个人用户的桌面 LLM 聊天客户端，接入多家模型**
 

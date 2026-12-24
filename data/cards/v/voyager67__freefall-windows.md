@@ -1,6 +1,6 @@
 # voyager67/freefall-windows
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/voyager67/freefall-windows) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
 
 **Windows 桌面语音+屏幕 AI 代理：口述任务自动执行**
 

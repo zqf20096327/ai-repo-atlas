@@ -1,6 +1,6 @@
 # MrXujiang/opne-aureka
 
-⭐ 72 · TypeScript · GPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/MrXujiang/opne-aureka) · [官网](http://aureka.jitword.com) · 个人维护 · 中文 README
+⭐ 70 · TypeScript · GPL-3.0 · 推送 2026-08-03 · [GitHub](https://github.com/MrXujiang/opne-aureka) · [官网](http://aureka.jitword.com) · 个人维护 · 中文 README
 
 **对话式 Chat BI 平台：上传表格自然语言分析生成图表报告**
 

@@ -1,6 +1,6 @@
 # redhat-performance/configiq
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
 
 **为工程师与基础设施团队做 LLM 推理 GPU 规模估算与成本建模**
 

@@ -1,6 +1,6 @@
 # h9-tec/malakah
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/h9-tec/malakah) · [官网](https://huggingface.co/collections/HeshamHaroon/malakah-dhad-90m-6b2a6ada5e9fcb5fd8b2b1ce) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/h9-tec/malakah) · [官网](https://huggingface.co/collections/HeshamHaroon/malakah-dhad-90m-6b2a6ada5e9fcb5fd8b2b1ce) · 个人维护
 
 **从零训练 90M 阿拉伯语模型并在 CPU 上复评其失败**
 

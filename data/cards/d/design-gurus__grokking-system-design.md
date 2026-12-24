@@ -1,6 +1,6 @@
 # design-gurus/grokking-system-design
 
-⭐ 490 · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/design-gurus/grokking-system-design) · [官网](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=repo-homepage) · 组织维护
+⭐ 491 · CC-BY-4.0 · 推送 2026-12-21 · [GitHub](https://github.com/design-gurus/grokking-system-design) · [官网](https://www.designgurus.io/course/grokking-the-system-design-interview?utm_source=github&utm_medium=repo&utm_campaign=grokking-system-design&utm_content=repo-homepage) · 组织维护
 
 **求职者用的免费开源系统设计面试学习资料库**
 

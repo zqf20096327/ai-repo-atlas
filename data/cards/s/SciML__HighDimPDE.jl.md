@@ -1,6 +1,6 @@
 # SciML/HighDimPDE.jl
 
-⭐ 90 · Julia · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
+⭐ 90 · Julia · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SciML/HighDimPDE.jl) · [官网](https://docs.sciml.ai/HighDimPDE/stable/) · 组织维护
 
 **用深度学习方法求解高维非线性 PDE 的 Julia 包**
 

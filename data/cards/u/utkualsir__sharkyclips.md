@@ -1,6 +1,6 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
 **本地运行的视频剪辑工具：把长视频转成可发布的短视频**
 

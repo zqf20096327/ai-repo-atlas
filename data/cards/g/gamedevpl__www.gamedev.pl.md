@@ -1,6 +1,6 @@
 # gamedevpl/www.gamedev.pl
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
+⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
 
 **MCP 接入的浏览器游戏众创平台：描述即由 agent 构建可玩游戏**
 

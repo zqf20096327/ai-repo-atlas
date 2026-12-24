@@ -1,6 +1,6 @@
 # ParthJadhav/DiffDeck
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ParthJadhav/DiffDeck) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ParthJadhav/DiffDeck) · 个人维护
 
 **给开发者：终端里在浏览器打开 git diff 并评论移交 AI**
 

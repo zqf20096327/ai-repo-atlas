@@ -1,6 +1,6 @@
 # rigour-labs/rigour
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rigour-labs/rigour) · [官网](https://www.rigour.run/) · 组织维护
 
 **给编码 Agent 注入团队评审记忆的 CLI：修复变教训防重犯**
 

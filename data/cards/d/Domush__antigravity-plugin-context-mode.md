@@ -1,6 +1,6 @@
 # Domush/antigravity-plugin-context-mode
 
-⭐ 241 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
+⭐ 240 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Domush/antigravity-plugin-context-mode) · [官网](https://domush.github.io/antigravity-plugin-context-mode/) · 个人维护
 
 **为 Google Antigravity 削减 90%+ 上下文占用的本地插件**
 

@@ -1,6 +1,6 @@
 # Bytedesk/bytedesk
 
-⭐ 553 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Bytedesk/bytedesk) · [官网](https://www.bytedesk.com/en/) · 组织维护 · 中文 README
+⭐ 555 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Bytedesk/bytedesk) · [官网](https://www.bytedesk.com/en/) · 组织维护 · 中文 README
 
 **面向企业的开源 IM+知识库+客服+AI Agent 平台**
 

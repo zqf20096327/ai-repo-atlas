@@ -1,6 +1,6 @@
 # CMLab-Korea/Awesome-Video-Frame-Interpolation
 
-⭐ 175 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) · 组织维护
+⭐ 176 · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/CMLab-Korea/Awesome-Video-Frame-Interpolation) · 组织维护
 
 **面向 VFI 研究者的视频帧插值论文与基准资源综述清单**
 

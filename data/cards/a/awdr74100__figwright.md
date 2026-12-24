@@ -1,6 +1,6 @@
 # awdr74100/figwright
 
-⭐ 1,804 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/awdr74100/figwright) · 个人维护
+⭐ 1,812 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/awdr74100/figwright) · 个人维护
 
 **双向 Figma MCP 服务器：读设计生成代码、写画布落地设计**
 

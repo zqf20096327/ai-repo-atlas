@@ -1,6 +1,6 @@
 # brtydse100/vllm-optimizer
 
-⭐ 12 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/brtydse100/vllm-optimizer) · [官网](https://brtydse100.github.io/vllm-optimizer/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/brtydse100/vllm-optimizer) · [官网](https://brtydse100.github.io/vllm-optimizer/) · 个人维护
 
 **面向 vLLM 用户的基准驱动服务配置自动寻优工具**
 

@@ -1,6 +1,6 @@
 # GustavoBaranda/chatflow-agent
 
-⭐ 25 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
 
 **Python 多 agent 编排框架：接入 WhatsApp/Telegram/Webhook/CLI**
 

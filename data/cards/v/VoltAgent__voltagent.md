@@ -1,6 +1,6 @@
 # VoltAgent/voltagent
 
-⭐ 11,216 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VoltAgent/voltagent) · [官网](https://voltagent.dev) · 组织维护
+⭐ 11,222 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/VoltAgent/voltagent) · [官网](https://voltagent.dev) · 组织维护
 
 **TypeScript AI Agent 框架与运维平台，助开发者构建多智能体系统**
 

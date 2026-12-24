@@ -1,6 +1,6 @@
 # bottomless/agent-duel
 
-⭐ 115 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](https://agentduel.com) · 个人维护
+⭐ 117 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bottomless/agent-duel) · [官网](https://agentduel.com) · 个人维护
 
 **让开发者对战评测编码 agent 并投票排名的桌面应用**
 

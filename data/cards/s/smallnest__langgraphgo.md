@@ -1,6 +1,6 @@
 # smallnest/langgraphgo
 
-⭐ 313 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/smallnest/langgraphgo) · [官网](https://lango.rpcx.io) · 个人维护 · 中文 README
+⭐ 314 · Go · MIT · 推送 2026-07-16 · [GitHub](https://github.com/smallnest/langgraphgo) · [官网](https://lango.rpcx.io) · 个人维护 · 中文 README
 
 **Go 语言的 LangGraph 风格 agent 工作流框架**
 

@@ -1,6 +1,6 @@
 # jitllm/jitllm
 
-⭐ 64 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
+⭐ 64 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jitllm/jitllm) · [官网](http://jitllm.org/) · 个人维护
 
 **单二进制 LLM 推理引擎：自动适配硬件，超内存模型可分页运行**
 

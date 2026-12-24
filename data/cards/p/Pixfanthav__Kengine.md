@@ -1,6 +1,6 @@
 # Pixfanthav/Kengine
 
-⭐ 6 · C · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Pixfanthav/Kengine) · 个人维护
+⭐ 7 · C · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Pixfanthav/Kengine) · 个人维护
 
 **在骁龙 Hexagon NPU 上运行扩散与文本模型的推理引擎**
 

@@ -1,6 +1,6 @@
 # mzopedia/simplified-technical-chinese
 
-⭐ 98 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mzopedia/simplified-technical-chinese) · 个人维护 · 中文 README
+⭐ 99 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mzopedia/simplified-technical-chinese) · 个人维护 · 中文 README
 
 **中文技术写作受控语言规范：40条规则+词表+零依赖检查脚本**
 

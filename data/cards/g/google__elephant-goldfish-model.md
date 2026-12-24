@@ -1,6 +1,6 @@
 # google/elephant-goldfish-model
 
-⭐ 28,083 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
+⭐ 28,183 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/elephant-goldfish-model) · [官网](https://egm.dev) · 组织维护
 
 **给编码 agent 的设计与评审插件：上下文起草+失忆评审**
 

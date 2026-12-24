@@ -1,6 +1,6 @@
 # axisvela/praxo-core-typescript
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-typescript) · [官网](https://axisvela.github.io/praxo-core/languages/typescript/) · 组织维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-typescript) · [官网](https://axisvela.github.io/praxo-core/languages/typescript/) · 组织维护
 
 **面向开发者的无依赖 TypeScript AI agent 框架**
 

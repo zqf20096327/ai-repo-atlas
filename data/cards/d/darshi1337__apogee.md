@@ -1,6 +1,6 @@
 # darshi1337/apogee
 
-⭐ 147 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
+⭐ 149 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
 **本地优先的浏览器 AI 摘要扩展：为阅读内容生成离线摘要**
 

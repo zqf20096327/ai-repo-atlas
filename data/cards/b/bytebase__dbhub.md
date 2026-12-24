@@ -1,10 +1,10 @@
 # bytebase/dbhub
 
-⭐ 4,177 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bytebase/dbhub) · [官网](https://dbhub.ai) · 组织维护
+⭐ 4,190 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bytebase/dbhub) · [官网](https://dbhub.ai) · 组织维护
 
-**让 MCP 客户端连接并查询多种数据库的 MCP 服务器**
+**把 MCP 客户端接入多种数据库的 MCP 服务器**
 
-DBHub 是一个轻量级 MCP 服务器，通过单一进程让 MCP 兼容客户端连接并探索多种数据库：默认仅提供 execute_sql 与 search_objects 两个工具，可按需开启 explain_sql、health_check 及自定义 SQL 工具。支持只读模式、行数限制、查询超时等防护，并提供 SSH 隧道与 SSL/TLS 加密。附带内置 Web 工作台可直接执行查询与查看请求轨迹。通过 npx、Claude Code/Codex 插件、Docker 镜像或 MCP Bundle 分发，开发需 Node.js ≥ 22.5.0。
+DBHub 是 Bytebase 开发的 MCP 服务器，通过单一端点把 Claude Code、Codex、Cursor 等 MCP 客户端连接到 PostgreSQL、MySQL、TiDB、DuckDB、MongoDB 等数据库。默认提供 schema 探索与 SQL 执行两个工具，可在 dbhub.toml 中配置多数据源、SSH 隧道、TLS、查询限制与参数化自定义工具，并内置无需 MCP 客户端的 Web Workbench。通过 npx、Docker 镜像、MCP Bundle 或 Claude Code/Codex 插件安装，源码开发需 Node.js >= 22.5.0。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ DBHub 是一个轻量级 MCP 服务器，通过单一进程让 MCP 兼容客户�
 
 ## 能力要点
 
-- 默认仅 2 个工具、定义共 261 token，主打节省上下文窗口
-- 单接口连接 PostgreSQL、MySQL、SQL Server、Oracle、MariaDB、SQLite、ClickHouse、DuckDB
-- 只读模式、行数限制与查询超时防护，支持 SSH 隧道与 SSL/TLS
-- 内置 Workbench Web 界面，无需 MCP 客户端即可执行查询
+- 单一端点连接多种数据库，默认提供 schema 探索与 SQL 执行两个工具
+- 支持在 dbhub.toml 定义参数化自定义 SQL 工具、SSH 隧道、TLS 与查询限制
+- 内置 Web Workbench，可执行查询、运行自定义工具并查看请求追踪
+- 提供 npm、Docker、MCP Bundle 与 Claude Code/Codex 插件多种安装方式
 
 ## 适用场景
 
-- 本地开发时用 Claude Code 等客户端做 schema 探索与查询调试
-- 给非技术同事暴露只读的数据库视图
-- 用一个进程替代每库一个的多个 MCP 服务器
-- 生产环境只读诊断并防止失控查询
+- 在编辑器中探索数据库 schema 并调试查询
+- 以只读查询、行数限制和超时排查生产问题
+- 把参数化报表暴露为自定义工具而不开放任意 SQL 权限
 
 ## 场景标签
 
@@ -38,9 +37,8 @@ DBHub 是一个轻量级 MCP 服务器，通过单一进程让 MCP 兼容客户�
 
 ## 证据(README 行号)
 
-> L16: DBHub is a minimal MCP server: token-efficient, zero-dependency, and just two tools by default with opt-in extras. 
-> L19: - **Multi-Database**: PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, ClickHouse, SQLite, and DuckDB (local files, 
-> L79: npx @bytebase/dbhub@latest --transport http --port 8080 --dsn "postgres://user:password@localhost:5432/dbname?sslmo
+> L9: DBHub is a minimal MCP server that connects agents and applications to multiple databases through one endpoint. By d
+> L5:  DBHub connects MCP clients such as Claude Code, Codex, and Cursor to databases including PostgreSQL, MySQL, TiDB, D
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `8440015d8d24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d33d7f3e7a9e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # notaaaronfr/koel
 
-⭐ 8 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/notaaaronfr/koel) · [官网](https://www.charlesaarondavid.com/koel) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向癌症突变评分的开放校准检查工具：度量预测分数的可信证据量**
 
@@ -11,7 +11,7 @@ Koel 是一个可复现的分析流水线，用 CIViC、ClinVar、MaveDB 等开�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # geckse/markdown-vdb
 
-⭐ 30 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/geckse/markdown-vdb) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-08-14 · [GitHub](https://github.com/geckse/markdown-vdb) · 个人维护
 
 **面向 Markdown 的文件系统原生向量数据库，供 AI 代理检索**
 

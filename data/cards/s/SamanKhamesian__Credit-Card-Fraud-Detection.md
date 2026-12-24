@@ -1,6 +1,6 @@
 # SamanKhamesian/Credit-Card-Fraud-Detection
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/SamanKhamesian/Credit-Card-Fraud-Detection) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/SamanKhamesian/Credit-Card-Fraud-Detection) · 个人维护
 
 **用隐马尔可夫模型检测信用卡欺诈的 Python 实现**
 

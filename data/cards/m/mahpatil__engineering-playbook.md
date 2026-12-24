@@ -1,6 +1,6 @@
 # mahpatil/engineering-playbook
 
-⭐ 45 · HTML · MIT · 推送 2026-12-06 · [GitHub](https://github.com/mahpatil/engineering-playbook) · 个人维护
+⭐ 45 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mahpatil/engineering-playbook) · 个人维护
 
 **面向架构师与平台团队的云原生工程标准参考手册**
 

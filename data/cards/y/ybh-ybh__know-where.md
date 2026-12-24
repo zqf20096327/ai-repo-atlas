@@ -1,6 +1,6 @@
 # ybh-ybh/know-where
 
-⭐ 91 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/ybh-ybh/know-where) · [官网](https://ybh-ybh.github.io/know-where/) · 个人维护 · 中文 README
+⭐ 90 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/ybh-ybh/know-where) · [官网](https://ybh-ybh.github.io/know-where/) · 个人维护 · 中文 README
 
 **把链接发给飞书机器人，AI 自动提取总结并归档知识库**
 

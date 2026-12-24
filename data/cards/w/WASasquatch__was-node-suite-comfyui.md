@@ -1,16 +1,16 @@
 # WASasquatch/was-node-suite-comfyui
 
-⭐ 1,929 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
+⭐ 1,929 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/WASasquatch/was-node-suite-comfyui) · 个人维护
 
-**面向 ComfyUI 用户的 851 节点图像/视频/3D/语言模型工作流套件**
+**ComfyUI 的 861 节点套件：图像/视频/3D/语言模型工作流**
 
-为 ComfyUI 提供的节点扩展包，包含 851 个节点与 182 个示例工作流，覆盖图像生成与采样、图像编辑、调色与 HDR、蒙版、滤镜与图层、视频生成与剪辑、Three.js 3D 场景、提示词文本、语言模型与文档处理等。新模型（MiniMax H3、Kandinsky 6 等）通过 ComfyUI 原生模型加载与内存管理运行，支持 int8/W6A8/W4A8 量化；语言模型节点可经 API key 环境变量接入多家托管服务或本地运行时。默认仅克隆即用，五个可选功能组需另装依赖。
+面向 ComfyUI 用户的节点扩展包，提供 861 个节点与 186 个示例工作流，覆盖图像生成采样、图像编辑、调色与 HDR、蒙版与图层、ControlNet 预处理器、视频生成与剪辑、Three.js 3D 场景、提示词文本、语言模型与 Llama-Index、文件与文档导出、逻辑循环等。通过 git clone 安装到 ComfyUI custom_nodes，需要 ComfyUI 0.14.0+ 与 Python 3.10+；五个可选组（llm、vector_stores 等）需另装依赖并在 config.yaml 开启。托管 API 密钥通过环境变量读取，不写入工作流文件。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 851 个节点、182 个示例工作流，覆盖图像到视频到 3D 的完整流水线
-- 新模型以 ComfyUI 原生加载方式运行，支持 int8/W6A8/W4A8 量化
-- 语言模型节点可接入托管 API 或本地运行时，API key 只经环境变量读取
-- 默认零安装零外联，文件访问经白名单校验
+- 861 个节点、186 个示例工作流，覆盖图像到视频到 3D 的完整流程
+- MiniMax H3、Kandinsky 6 等模型原生运行于 ComfyUI 自身的加载与显存管理，支持 int8/W4A8 量化
+- 语言模型节点接入 13 家托管 API 及本地 Ollama/LM Studio/vLLM/llama.cpp
+- 默认零安装零联网，节点文件读取走 allowlist 检查
 
 ## 适用场景
 
-- 在 ComfyUI 中一站式完成图像生成、编辑、调色与视频剪辑
-- 用本地或托管语言模型在节点图内构建检索问答与 Agent
-- 通过节点图搭建 3D 场景与生成模型联动
-- 制作与歌曲节拍对齐的音乐视频或分段时间轴长视频
+- 在 ComfyUI 里搭建文生图、修图到成片输出的一条龙工作流
+- 用语言模型节点在本地或托管 API 上做文档问答与 agent 流程
+- 批量制作配乐节拍对齐的音乐视频或广告短片
+- 构建 Three.js 3D 场景并接入生成的模型与网格
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **851 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
-> L64: **Language models and Llama-Index**
-> L91: Write it with a language model, generate it, edit it, grade it, film it, upscale it, cut it to
+> L3: **861 nodes for ComfyUI. Image, video, 3D, language models and the plumbing between them.**
+> L76: ## **Runs natively through ComfyUI**. No wrappers. _No Diffusers._
+> L141: ## Install
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e32a5f5b0ad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e78d5351e029` · [字段定义](../../DATASET.md)*

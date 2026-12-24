@@ -1,6 +1,6 @@
 # AIPMAndy/muse-guide
 
-⭐ 24 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/muse-guide) · [官网](https://aipmandy.github.io/muse-guide/) · 个人维护 · 中文 README
+⭐ 25 · HTML · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/muse-guide) · [官网](https://aipmandy.github.io/muse-guide/) · 个人维护 · 中文 README
 
 **给中文用户的 Meta Muse Agent 非官方中文实战手册**
 

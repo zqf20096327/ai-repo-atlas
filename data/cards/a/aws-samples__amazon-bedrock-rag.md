@@ -1,6 +1,6 @@
 # aws-samples/amazon-bedrock-rag
 
-⭐ 213 · JavaScript · MIT-0 · 推送 2026-07-27 · [GitHub](https://github.com/aws-samples/amazon-bedrock-rag) · 组织维护
+⭐ 214 · JavaScript · MIT-0 · 推送 2026-07-27 · [GitHub](https://github.com/aws-samples/amazon-bedrock-rag) · 组织维护
 
 **基于 Knowledge Bases for Amazon Bedrock 的全托管 RAG 部署方案**
 

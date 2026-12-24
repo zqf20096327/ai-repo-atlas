@@ -1,6 +1,6 @@
 # LAMDA-Tabular/TabKit
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/LAMDA-Tabular/TabKit) · [官网](https://lamda-tabular.github.io/TabKit/) · 组织维护 · 中文 README
 
 **表格基础模型的 PyTorch 定义与训练推理框架**
 

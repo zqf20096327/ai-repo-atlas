@@ -1,6 +1,6 @@
 # TraX22/HydraOps
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TraX22/HydraOps) · [官网](https://hydraops.org) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TraX22/HydraOps) · [官网](https://hydraops.org) · 个人维护
 
 **自托管多智能体桌面/服务器应用：多 agent 协同研究与创作**
 

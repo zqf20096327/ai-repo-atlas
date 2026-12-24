@@ -1,6 +1,6 @@
 # Forgta/guidance-ai
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Forgta/guidance-ai) · [官网](https://forgta.github.io/guidance-ai/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Forgta/guidance-ai) · [官网](https://forgta.github.io/guidance-ai/) · 个人维护
 
 **制造业运营团队的 Windows SOP 编写与维护桌面应用**
 

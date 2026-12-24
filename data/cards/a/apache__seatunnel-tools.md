@@ -1,6 +1,6 @@
 # apache/seatunnel-tools
 
-⭐ 45 · Java · 推送 2026-02-27 · [GitHub](https://github.com/apache/seatunnel-tools) · [官网](https://seatunnel.apache.org/) · 组织维护 · 中文 README
+⭐ 46 · Java · 推送 2026-02-27 · [GitHub](https://github.com/apache/seatunnel-tools) · [官网](https://seatunnel.apache.org/) · 组织维护 · 中文 README
 
 **Apache SeaTunnel 辅助工具集：AI 技能、MCP 服务与配置转换**
 

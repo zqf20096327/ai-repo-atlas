@@ -1,6 +1,6 @@
 # openai/openai-realtime-meeting-assistant
 
-⭐ 280 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
+⭐ 280 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-realtime-meeting-assistant) · 组织维护
 
 **OpenAI Realtime API 语音看板助手示例应用**
 

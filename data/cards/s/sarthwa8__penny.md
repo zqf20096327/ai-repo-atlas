@@ -1,6 +1,6 @@
 # sarthwa8/penny
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sarthwa8/penny) · [官网](https://penny-code.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sarthwa8/penny) · [官网](https://penny-code.vercel.app) · 个人维护
 
 **AI 编码 agent 的用量/归属/交接伴侣工具**
 

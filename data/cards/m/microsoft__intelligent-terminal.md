@@ -1,6 +1,6 @@
 # microsoft/intelligent-terminal
 
-⭐ 2,395 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/intelligent-terminal) · [官网](https://devblogs.microsoft.com/commandline/announcing-intelligent-terminal-version-0-1/) · 组织维护
+⭐ 2,396 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/intelligent-terminal) · [官网](https://devblogs.microsoft.com/commandline/announcing-intelligent-terminal-version-0-1/) · 组织维护
 
 **Windows Terminal 分叉版：在命令行中原生集成 AI agent**
 

@@ -1,6 +1,6 @@
 # llm-d/llm-d-router
 
-⭐ 522 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/llm-d/llm-d-router) · [官网](https://llm-d.ai/docs/architecture/core/router) · 组织维护
+⭐ 525 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/llm-d/llm-d-router) · [官网](https://llm-d.ai/docs/architecture/core/router) · 组织维护
 
 **Kubernetes 上 LLM 推理流量的感知路由网关**
 

@@ -1,6 +1,6 @@
 # KingsleyOWO/Semark
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/KingsleyOWO/Semark) · 个人维护 · 中文 README
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/KingsleyOWO/Semark) · 个人维护 · 中文 README
 
 **自托管文档处理服务：把 PDF/Office/图片转成可校验的 RAG Markdown**
 

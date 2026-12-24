@@ -1,6 +1,6 @@
 # hengshu-credit/hscredit
 
-⭐ 29 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hengshu-credit/hscredit) · [官网](https://hscredit.hengshucredit.com/) · 组织维护 · 中文 README
 
 **信贷风控人员的 Python 全流程工具箱：分箱建模到 Excel 报告**
 

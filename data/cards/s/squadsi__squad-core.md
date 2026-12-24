@@ -1,6 +1,6 @@
 # squadsi/squad-core
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/squadsi/squad-core) · [官网](https://squadcode.ai) · 组织维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/squadsi/squad-core) · [官网](https://squadcode.ai) · 组织维护 · 中文 README
 
 **自托管 AI 软件团队：自然语言请求生成已验证 PR**
 

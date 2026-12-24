@@ -1,6 +1,6 @@
 # voicepaw/so-vits-svc-fork
 
-⭐ 9,314 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/voicepaw/so-vits-svc-fork) · 个人维护 · 中文 README
+⭐ 9,314 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/voicepaw/so-vits-svc-fork) · 个人维护 · 中文 README
 
 **so-vits-svc 的 fork：给想要实时歌声转换的用户提供易装易用的语音转换工具**
 

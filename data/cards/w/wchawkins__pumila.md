@@ -1,6 +1,6 @@
 # wchawkins/pumila
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wchawkins/pumila) · [官网](https://pumila.dev) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wchawkins/pumila) · [官网](https://pumila.dev) · 个人维护
 
 **面向 Apple Silicon 本地小模型的本地代码 Agent**
 

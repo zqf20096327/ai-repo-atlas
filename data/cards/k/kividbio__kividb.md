@@ -1,6 +1,6 @@
 # kividbio/kividb
 
-⭐ 1,126 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
+⭐ 1,110 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kividbio/kividb) · [官网](https://kividb.io) · 组织维护 · 中文 README
 
 **为 Redis/Valkey 用户提供兼容替代的内存数据库，内置全文与向量搜索**
 

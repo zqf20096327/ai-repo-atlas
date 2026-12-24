@@ -1,6 +1,6 @@
 # YS-IMTech/EmbodiedStudio
 
-⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YS-IMTech/EmbodiedStudio) · [官网](https://ys-imtech.github.io/projects/EmbodiedStudio/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YS-IMTech/EmbodiedStudio) · [官网](https://ys-imtech.github.io/projects/EmbodiedStudio/) · 组织维护
 
 **机器人任务基准工具：从规格到评测 MLLM 策略**
 

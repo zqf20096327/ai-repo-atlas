@@ -1,6 +1,6 @@
 # madroidmaq/mlx-omni-server
 
-⭐ 744 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/madroidmaq/mlx-omni-server) · [官网](https://deepwiki.com/madroidmaq/mlx-omni-server/1-overview) · 个人维护
+⭐ 746 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/madroidmaq/mlx-omni-server) · [官网](https://deepwiki.com/madroidmaq/mlx-omni-server/1-overview) · 个人维护
 
 **Apple Silicon 上的本地推理服务器，兼容 OpenAI 与 Anthropic API**
 

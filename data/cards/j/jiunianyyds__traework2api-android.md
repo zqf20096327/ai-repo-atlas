@@ -1,6 +1,6 @@
 # jiunianyyds/traework2api-android
 
-⭐ 23 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jiunianyyds/traework2api-android) · 个人维护 · 中文 README
+⭐ 23 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jiunianyyds/traework2api-android) · 个人维护 · 中文 README
 
 **把 Trae 国服账号额度转为手机本地 OpenAI 兼容 API 的安卓网关**
 

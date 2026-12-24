@@ -1,6 +1,6 @@
 # open201miles/skills
 
-⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/open201miles/skills) · [官网](https://github.com/ellmos-ai/skills#readme) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/open201miles/skills) · [官网](https://github.com/ellmos-ai/skills#readme) · 组织维护
 
 **面向 agent 运行时的可移植 SKILL.md 技能库与目录**
 

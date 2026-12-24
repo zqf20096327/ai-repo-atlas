@@ -1,6 +1,6 @@
 # mionio233-collab/dsharness-go
 
-⭐ 28 · Kotlin · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
+⭐ 29 · Kotlin · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mionio233-collab/dsharness-go) · [官网](https://dsharnessgo.top/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 第三方安卓客户端：本地/云端模型加手机自动化代操**
 

@@ -1,6 +1,6 @@
 # luohongk/Embodied-AI-Daily
 
-⭐ 529 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
+⭐ 531 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
 **每日自动汇总 arXiv 具身智能相关论文的追踪清单**
 

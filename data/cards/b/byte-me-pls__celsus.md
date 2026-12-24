@@ -1,6 +1,6 @@
 # byte-me-pls/celsus
 
-⭐ 4 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/byte-me-pls/celsus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **保持排版翻译整本 PDF 书籍的桌面应用/MCP/自托管服务**
 
@@ -11,7 +11,7 @@ Celsus 接收 PDF 书籍并输出目标语言（约 130 种）的同版式译本
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Whq02/MercuryCLI
 
-⭐ 93 · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
+⭐ 94 · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Whq02/MercuryCLI) · [官网](https://mercury-cli.ai) · 个人维护 · 中文 README
 
 **终端内 AI 编码 agent 运行环境，管理多模型与多会话**
 

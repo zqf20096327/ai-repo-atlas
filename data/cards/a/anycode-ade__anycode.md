@@ -1,6 +1,6 @@
 # anycode-ade/anycode
 
-⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anycode-ade/anycode) · [官网](https://anycode-ade.github.io/anycode/) · 组织维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/anycode-ade/anycode) · [官网](https://anycode-ade.github.io/anycode/) · 组织维护
 
 **多设备协作的 Web 编辑器平台，供人与 AI agent 共同开发**
 

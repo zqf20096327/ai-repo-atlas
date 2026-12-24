@@ -1,6 +1,6 @@
 # jube-home/aml-fraud-transaction-monitoring
 
-⭐ 121 · C# · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
+⭐ 121 · C# · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
 
 **面向合规团队的开源实时反洗钱与欺诈交易监控平台**
 

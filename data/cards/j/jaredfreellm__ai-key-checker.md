@@ -1,6 +1,6 @@
 # jaredfreellm/ai-key-checker
 
-⭐ 80 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jaredfreellm/ai-key-checker) · 个人维护
+⭐ 4 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jaredfreellm/ai-key-checker) · 个人维护
 
 **给需要验证 AI 供应商 API key 的人检查 key 是否有效**
 

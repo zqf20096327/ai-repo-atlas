@@ -1,6 +1,6 @@
 # lufox-digital/jira-skill
 
-⭐ 94 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
+⭐ 94 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lufox-digital/jira-skill) · 组织维护
 
 **让 AI agent 操作 Jira 的技能插件：issue/工时/sprint 命令行**
 

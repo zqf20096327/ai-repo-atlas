@@ -1,6 +1,6 @@
 # Anil-matcha/AI-Youtube-Shorts-Generator
 
-⭐ 6,864 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · [官网](https://www.vadoo.tv/ai-youtube-shorts-generator) · 个人维护
+⭐ 6,872 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) · [官网](https://www.vadoo.tv/ai-youtube-shorts-generator) · 个人维护
 
 **开源 AI 短视频切片工具：长 YouTube 视频自动生成竖屏 shorts**
 

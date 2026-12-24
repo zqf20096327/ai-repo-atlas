@@ -1,6 +1,6 @@
 # YuanYeYouTao/Yuki
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 组织维护 · 中文 README
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 组织维护 · 中文 README
 
 **自托管的社会化 AI Agent，接入 QQ/Telegram/飞书长期陪伴对话**
 

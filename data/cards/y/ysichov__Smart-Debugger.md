@@ -1,6 +1,6 @@
 # ysichov/Smart-Debugger
 
-⭐ 69 · ABAP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
+⭐ 69 · ABAP · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
 **SAP GUI 的 ABAP 调试器脚本：记录每步变量变更，支持回退与 AI 驱动**
 

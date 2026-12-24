@@ -1,6 +1,6 @@
 # Portkey-AI/models
 
-⭐ 149 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Portkey-AI/models) · [官网](https://portkey.ai/models) · 组织维护
+⭐ 149 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Portkey-AI/models) · [官网](https://portkey.ai/models) · 组织维护
 
 **社区维护的 LLM 价格与配置数据库：2,000+ 模型免费 API**
 

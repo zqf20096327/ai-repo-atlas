@@ -1,6 +1,6 @@
 # passant2000/birdtrace-win
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/passant2000/birdtrace-win) · 个人维护 · 中文 README
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/passant2000/birdtrace-win) · 个人维护 · 中文 README
 
 **给拍鸟人的 Windows 桌面软件：本地 AI 鸟种识别与选片出片**
 

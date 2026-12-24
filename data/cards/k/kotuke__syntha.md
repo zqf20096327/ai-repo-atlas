@@ -1,6 +1,6 @@
 # kotuke/syntha
 
-⭐ 12 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kotuke/syntha) · 个人维护 · 中文 README
+⭐ 12 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kotuke/syntha) · [官网](https://kotuke.ru/syntha/en/) · 个人维护 · 中文 README
 
 **macOS 菜单栏工具：管理本地 LLM 服务并接入编码 agent**
 

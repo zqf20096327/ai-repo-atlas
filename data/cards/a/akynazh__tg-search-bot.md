@@ -1,6 +1,6 @@
 # akynazh/tg-search-bot
 
-⭐ 203 · Python · GPL-3.0 · 推送 2026-08-30 · [GitHub](https://github.com/akynazh/tg-search-bot) · 个人维护 · 中文 README
+⭐ 202 · Python · GPL-3.0 · 推送 2026-08-30 · [GitHub](https://github.com/akynazh/tg-search-bot) · 个人维护 · 中文 README
 
 **Telegram 影视磁力搜索机器人：AI 理解自然语言并自动存 PikPak**
 

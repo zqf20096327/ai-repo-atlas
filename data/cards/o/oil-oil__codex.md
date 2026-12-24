@@ -1,6 +1,6 @@
 # oil-oil/codex
 
-⭐ 110 · PowerShell · 推送 2026-12-03 · [GitHub](https://github.com/oil-oil/codex) · 个人维护 · 中文 README
+⭐ 109 · PowerShell · 推送 2026-12-03 · [GitHub](https://github.com/oil-oil/codex) · 个人维护 · 中文 README
 
 **让其他 Agent 把 Codex CLI 当作可持续会话的编码子 Agent**
 

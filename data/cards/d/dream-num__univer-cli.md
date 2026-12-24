@@ -1,6 +1,6 @@
 # dream-num/univer-cli
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
 
 **给 AI agent 的本地 Office 命令行工具：创建编辑电子表格/文档/幻灯片**
 

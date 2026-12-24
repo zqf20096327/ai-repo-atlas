@@ -1,6 +1,6 @@
 # nosqlnull/ChatGPT-SparkAi
 
-⭐ 66 · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/ChatGPT-SparkAi) · [官网](https://docs.sparkaigc.com) · 组织维护 · 中文 README
+⭐ 67 · AGPL-3.0 · 推送 2026-09-28 · [GitHub](https://github.com/nosqlnull/ChatGPT-SparkAi) · [官网](https://docs.sparkaigc.com) · 组织维护 · 中文 README
 
 **可私有化部署的一站式 AIGC 商业系统：AI 对话/绘画/视频/智能体**
 

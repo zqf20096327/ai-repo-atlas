@@ -1,6 +1,6 @@
 # cxlinux-ai/cx-core
 
-⭐ 86 · Makefile · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
+⭐ 86 · Makefile · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
 
 **AI-native Linux 终端：自然语言完成 Ubuntu/Debian 系统管理**
 

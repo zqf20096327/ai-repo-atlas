@@ -1,6 +1,6 @@
 # Desko77/claude-code-skills-1c
 
-⭐ 110 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护
+⭐ 110 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护
 
 **面向 Claude Code 的 1C:Enterprise 技能与规则集（122 技能、50 规则）**
 

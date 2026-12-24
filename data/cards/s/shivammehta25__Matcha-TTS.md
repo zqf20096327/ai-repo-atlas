@@ -1,6 +1,6 @@
 # shivammehta25/Matcha-TTS
 
-⭐ 1,378 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
+⭐ 1,378 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shivammehta25/Matcha-TTS) · [官网](https://shivammehta25.github.io/Matcha-TTS/) · 个人维护
 
 **基于条件流匹配的 TTS 模型实现，文本合成语音**
 

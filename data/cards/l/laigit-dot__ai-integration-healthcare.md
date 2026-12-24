@@ -1,6 +1,6 @@
 # laigit-dot/ai-integration-healthcare
 
-⭐ 17 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-23 · [GitHub](https://github.com/laigit-dot/ai-integration-healthcare) · 个人维护
+⭐ 16 · Jupyter Notebook · Apache-2.0 · 推送 2026-03-23 · [GitHub](https://github.com/laigit-dot/ai-integration-healthcare) · 个人维护
 
 **医疗健康领域 AI/ML 项目集合：分类、检测与影像分割**
 

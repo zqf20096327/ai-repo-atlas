@@ -1,6 +1,6 @@
 # ant3labs/ant3
 
-⭐ 14 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ant3labs/ant3) · [官网](https://github.com/ant3labs/ant3#quick-start) · 组织维护 · 中文 README
+⭐ 15 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ant3labs/ant3) · [官网](https://github.com/ant3labs/ant3#quick-start) · 组织维护 · 中文 README
 
 **本地优先的 Rust 多智能体平台：agent 通过信息素协作**
 

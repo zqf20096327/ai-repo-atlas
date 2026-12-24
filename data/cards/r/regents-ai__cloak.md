@@ -1,6 +1,6 @@
 # regents-ai/cloak
 
-⭐ 18 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
 
 **macOS 菜单栏应用：本地离线 AI 推理与密钥脱敏代理网关**
 

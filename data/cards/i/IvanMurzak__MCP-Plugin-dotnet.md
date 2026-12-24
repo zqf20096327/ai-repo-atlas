@@ -1,6 +1,6 @@
 # IvanMurzak/MCP-Plugin-dotnet
 
-⭐ 23 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/MCP-Plugin-dotnet) · 个人维护
+⭐ 23 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/IvanMurzak/MCP-Plugin-dotnet) · 个人维护
 
 **让 .NET 应用把方法/数据暴露为 MCP 工具的插件与桥接服务器**
 

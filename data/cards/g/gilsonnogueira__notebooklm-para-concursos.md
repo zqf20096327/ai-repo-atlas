@@ -1,6 +1,6 @@
 # gilsonnogueira/notebooklm-para-concursos
 
-⭐ 79 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gilsonnogueira/notebooklm-para-concursos) · 个人维护
+⭐ 80 · MIT · 推送 2026-10-11 · [GitHub](https://github.com/gilsonnogueira/notebooklm-para-concursos) · 个人维护
 
 **面向巴西公考考生的 AI 学习方法论：19 个提示词+NotebookLM/Gemini**
 

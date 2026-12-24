@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-blog
 
-⭐ 3,203 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AgriciDaniel/claude-blog) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 3,213 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AgriciDaniel/claude-blog) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
 **给博主和内容团队的 Claude Code 博客写作插件**
 

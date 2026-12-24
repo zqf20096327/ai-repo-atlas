@@ -1,6 +1,6 @@
 # anipottsbuilds/imessage-mcp
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anipottsbuilds/imessage-mcp) · [官网](https://npmjs.com/package/imessage-mcp) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anipottsbuilds/imessage-mcp) · [官网](https://npmjs.com/package/imessage-mcp) · 个人维护
 
 **让 Claude/Cursor 等 MCP 客户端搜索和读取 iMessage 历史的本地服务器**
 

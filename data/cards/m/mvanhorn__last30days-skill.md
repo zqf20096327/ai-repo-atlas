@@ -1,6 +1,6 @@
 # mvanhorn/last30days-skill
 
-⭐ 87,060 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
+⭐ 87,330 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mvanhorn/last30days-skill) · 个人维护
 
 **给 AI agent 用的社媒搜索技能：聚合 20+ 平台近 30 天舆情**
 

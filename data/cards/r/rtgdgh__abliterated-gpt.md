@@ -1,6 +1,6 @@
 # rtgdgh/abliterated-gpt
 
-⭐ 52 · 推送 2026-12-21 · [GitHub](https://github.com/rtgdgh/abliterated-gpt) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向需要无审查模型用户的 LLM API 平台**
 

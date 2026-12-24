@@ -1,6 +1,6 @@
 # noahgift/functions-from-zero
 
-⭐ 22 · Jupyter Notebook · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/functions-from-zero) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=functions-from-zero) · 个人维护
+⭐ 22 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/functions-from-zero) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=functions-from-zero) · 个人维护
 
 **面向学习者的 Python 微服务构建与测试培训教程**
 

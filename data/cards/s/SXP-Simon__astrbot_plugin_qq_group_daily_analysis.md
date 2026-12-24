@@ -1,6 +1,6 @@
 # SXP-Simon/astrbot_plugin_qq_group_daily_analysis
 
-⭐ 572 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
+⭐ 572 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SXP-Simon/astrbot_plugin_qq_group_daily_analysis) · [官网](http://heliannuits.me/astrbot_plugin_qq_group_daily_analysis/) · 个人维护 · 中文 README
 
 **AstrBot 群聊分析插件：每日总结群聊并生成报告与漫画**
 

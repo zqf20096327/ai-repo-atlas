@@ -1,6 +1,6 @@
 # kagent-dev/website
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kagent-dev/website) · [官网](https://kagent.dev) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kagent-dev/website) · [官网](https://kagent.dev) · 组织维护
 
 **给开发者的 Kubernetes 原生 AI agent 框架文档站**
 

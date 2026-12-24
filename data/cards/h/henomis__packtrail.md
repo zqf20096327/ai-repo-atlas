@@ -1,6 +1,6 @@
 # henomis/packtrail
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/henomis/packtrail) · [官网](https://simonevellei.com/packtrail) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/henomis/packtrail) · [官网](https://simonevellei.com/packtrail) · 个人维护
 
 **基于 NATS JetStream 的持久化工作流引擎（Go）**
 

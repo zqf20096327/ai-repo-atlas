@@ -1,6 +1,6 @@
 # microsoft/eval-guide
 
-⭐ 149 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
+⭐ 151 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/eval-guide) · 组织维护
 
 **给 Copilot Studio 代理做评估规划与测试生成的 Claude Code 插件**
 

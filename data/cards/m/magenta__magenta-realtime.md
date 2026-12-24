@@ -1,6 +1,6 @@
 # magenta/magenta-realtime
 
-⭐ 2,282 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/magenta/magenta-realtime) · [官网](https://magenta.withgoogle.com/magenta-realtime-3) · 组织维护
+⭐ 2,284 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/magenta/magenta-realtime) · [官网](https://magenta.withgoogle.com/magenta-realtime-3) · 组织维护
 
 **面向音乐人的开源权重实时音乐生成模型与推理库**
 

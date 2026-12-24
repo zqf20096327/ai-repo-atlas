@@ -1,6 +1,6 @@
 # glincker/claude-code-marketplace
 
-⭐ 40 · Shell · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
+⭐ 40 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/glincker/claude-code-marketplace) · [官网](https://www.glincker.com/) · 组织维护
 
 **Claude Code 社区插件市场：面向开发者的 SDLC agent 集合**
 

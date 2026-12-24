@@ -1,6 +1,6 @@
 # junkunyuan/Awesome-Domain-Generalization
 
-⭐ 546 · 推送 2026-11-07 · [GitHub](https://github.com/junkunyuan/Awesome-Domain-Generalization) · 个人维护
+⭐ 547 · 推送 2026-11-07 · [GitHub](https://github.com/junkunyuan/Awesome-Domain-Generalization) · 个人维护
 
 **领域泛化（Domain Generalization）论文与代码策展清单**
 

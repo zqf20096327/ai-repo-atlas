@@ -1,6 +1,6 @@
 # dimensionalOS/dimos
 
-⭐ 4,891 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
+⭐ 4,893 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dimensionalOS/dimos) · [官网](https://dimensional.org) · 组织维护
 
 **机器人的 agentic 操作系统：用自然语言与多智能体控制实体硬件**
 

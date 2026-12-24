@@ -1,6 +1,6 @@
 # Tiggy-Chan/bako
 
-⭐ 88 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tiggy-Chan/bako) · [官网](https://bako.run) · 组织维护 · 中文 README
+⭐ 89 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tiggy-Chan/bako) · [官网](https://bako.run) · 组织维护 · 中文 README
 
 **Android 离线多模态 AI 工作台：本地 Agent 编排 8 类模态**
 

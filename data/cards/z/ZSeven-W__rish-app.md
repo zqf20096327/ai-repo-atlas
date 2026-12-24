@@ -1,6 +1,6 @@
 # ZSeven-W/rish-app
 
-⭐ 164 · Objective-C++ · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZSeven-W/rish-app) · 个人维护 · 中文 README
+⭐ 163 · Objective-C++ · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ZSeven-W/rish-app) · 个人维护 · 中文 README
 
 **iOS/Android 本地优先移动 AI agent 应用：对话+工作区**
 

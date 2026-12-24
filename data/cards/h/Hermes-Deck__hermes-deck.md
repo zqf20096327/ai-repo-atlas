@@ -1,6 +1,6 @@
 # Hermes-Deck/hermes-deck
 
-⭐ 50 · JavaScript · 推送 2026-12-18 · [GitHub](https://github.com/Hermes-Deck/hermes-deck) · 个人维护
+⭐ 50 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/Hermes-Deck/hermes-deck) · 个人维护
 
 **管理 Hermes Agent 的桌面客户端：聊天、监控与干预**
 

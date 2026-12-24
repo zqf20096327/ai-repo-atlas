@@ -1,6 +1,6 @@
 # AnanyaP-WDW/AdTestPro
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://adtest.pro/) · 个人维护
+⭐ 18 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/AnanyaP-WDW/AdTestPro) · [官网](https://adtest.pro) · 个人维护
 
 **用 AI 合成焦点小组在数分钟内预检广告创意**
 

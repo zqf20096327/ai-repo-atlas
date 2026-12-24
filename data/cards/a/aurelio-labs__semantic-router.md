@@ -1,6 +1,6 @@
 # aurelio-labs/semantic-router
 
-⭐ 4,098 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aurelio-labs/semantic-router) · [官网](https://www.aurelio.ai/semantic-router) · 组织维护
+⭐ 4,101 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aurelio-labs/semantic-router) · [官网](https://www.aurelio.ai/semantic-router) · 组织维护
 
 **为 LLM/agent 提供毫秒级语义路由决策的库**
 

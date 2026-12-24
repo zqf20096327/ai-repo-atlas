@@ -1,6 +1,6 @@
 # archestack/best-of-ai
 
-⭐ 16 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/archestack/best-of-ai) · [官网](https://archestack.com/best-of-ai/) · 组织维护
+⭐ 16 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/archestack/best-of-ai) · [官网](https://archestack.com/best-of-ai/) · 组织维护
 
 **面向选型者的开源 AI 项目排名清单（1,801 个，21 类）**
 

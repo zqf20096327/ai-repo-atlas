@@ -1,6 +1,6 @@
 # multimodal-art-projection/YuE
 
-⭐ 14,145 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/multimodal-art-projection/YuE) · [官网](https://map-yue2.github.io/) · 组织维护
+⭐ 14,155 · Python · Apache-2.0 · 推送 2026-11-01 · [GitHub](https://github.com/multimodal-art-projection/YuE) · [官网](https://map-yue2.github.io/) · 组织维护
 
 **面向创作者的歌词到歌曲生成模型，支持符号规划、翻唱与编辑**
 

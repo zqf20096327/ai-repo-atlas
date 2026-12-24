@@ -1,6 +1,6 @@
 # josete734/cometa
 
-⭐ 18 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/josete734/cometa) · [官网](https://josete734.github.io/cometa/) · 个人维护
+⭐ 19 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/josete734/cometa) · [官网](https://josete734.github.io/cometa/) · 个人维护
 
 **开源无人机地面站：实时视频、遥测、离线地图与端侧视觉**
 

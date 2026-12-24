@@ -1,6 +1,6 @@
 # youcan-huang/brainos
 
-⭐ 53 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/youcan-huang/brainos) · [官网](https://ip.lhbl.com.cn/alliance/) · 组织维护 · 中文 README
+⭐ 55 · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/youcan-huang/brainos) · [官网](https://ip.lhbl.com.cn/alliance/) · 组织维护 · 中文 README
 
 **本地 Markdown 第二大脑基座：给 AI 工具提供统一个人上下文**
 

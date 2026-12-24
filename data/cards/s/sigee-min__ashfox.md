@@ -1,6 +1,6 @@
 # sigee-min/ashfox
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sigee-min/ashfox) · [官网](https://ashfox.io) · 个人维护
 
 **给开发者与编码 agent 的确定性游戏资产编译器**
 

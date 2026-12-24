@@ -1,6 +1,6 @@
 # rockerBOO/lora-inspector
 
-⭐ 102 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rockerBOO/lora-inspector) · 个人维护
+⭐ 103 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/rockerBOO/lora-inspector) · 个人维护
 
 **Stable Diffusion LoRA 文件元数据与权重检查工具**
 

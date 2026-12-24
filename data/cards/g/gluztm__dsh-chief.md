@@ -1,6 +1,6 @@
 # gluztm/dsh-chief
 
-⭐ 220 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
+⭐ 220 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
 
 **DSH 宿主的参谋长插件：用任务线跨对话管理目标与任务**
 

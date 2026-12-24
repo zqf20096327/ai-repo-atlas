@@ -1,6 +1,6 @@
 # eleboucher/memini
 
-⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/eleboucher/memini) · 个人维护
+⭐ 36 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/eleboucher/memini) · 个人维护
 
 **给 MCP agent 提供持久记忆服务的服务器**
 

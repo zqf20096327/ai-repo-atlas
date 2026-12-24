@@ -1,6 +1,6 @@
 # LeanEntropy/make-it-a-game
 
-⭐ 11 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LeanEntropy/make-it-a-game) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LeanEntropy/make-it-a-game) · 个人维护
 
 **给编码 agent 的游戏开发指令文档：让图片+想法生成可玩小游戏**
 

@@ -1,6 +1,6 @@
 # triton-inference-server/server
 
-⭐ 11,224 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/triton-inference-server/server) · [官网](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html) · 组织维护
+⭐ 11,226 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/triton-inference-server/server) · [官网](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html) · 组织维护
 
 **模型推理服务运行时：部署多框架模型并提供推理 API**
 

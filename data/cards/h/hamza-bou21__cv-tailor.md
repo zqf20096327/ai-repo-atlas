@@ -1,6 +1,6 @@
 # hamza-bou21/cv-tailor
 
-⭐ 6 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/hamza-bou21/cv-tailor) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **求职者定制简历与求职信的工具，模型只选不改**
 
@@ -11,7 +11,7 @@ CV Tailor 读取主 CV（PDF 提取为 master_cv.yaml）与职位描述，产出
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # landpai/cwick
 
-⭐ 275 · C · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护 · 中文 README
+⭐ 275 · C · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上运行完整未剪枝大模型检查点的 C 推理引擎**
 

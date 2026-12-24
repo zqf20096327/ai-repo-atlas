@@ -1,6 +1,6 @@
 # darkzOGx/youtube-automation-agent
 
-⭐ 5,801 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkzOGx/youtube-automation-agent) · [官网](https://github.com/darkzOGx/youtube-automation-agent#readme) · 个人维护
+⭐ 5,812 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/darkzOGx/youtube-automation-agent) · [官网](https://github.com/darkzOGx/youtube-automation-agent#readme) · 个人维护
 
 **自托管 AI 视频生成器：从主题/文章生成带配音的 YouTube 视频**
 

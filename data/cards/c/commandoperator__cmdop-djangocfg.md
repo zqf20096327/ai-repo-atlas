@@ -1,6 +1,6 @@
 # commandoperator/cmdop-djangocfg
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/commandoperator/cmdop-djangocfg) · [官网](https://djangocfg.cmdop.ai) · 组织维护
 
 **一条命令启动 Django+Next.js SaaS 开发栈，供 AI agent 协同开发**
 

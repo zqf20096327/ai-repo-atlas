@@ -1,6 +1,6 @@
 # EmbraceAGI/awesome-chatgpt-zh
 
-⭐ 11,981 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EmbraceAGI/awesome-chatgpt-zh) · [官网](https://embraceagi.github.io/awesome-chatgpt-zh/) · 组织维护 · 中文 README
+⭐ 11,982 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EmbraceAGI/awesome-chatgpt-zh) · [官网](https://embraceagi.github.io/awesome-chatgpt-zh/) · 组织维护 · 中文 README
 
 **中文用户的 ChatGPT 与前沿 AI 中文资源清单**
 

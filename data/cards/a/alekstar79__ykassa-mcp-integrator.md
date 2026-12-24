@@ -1,6 +1,6 @@
 # alekstar79/ykassa-mcp-integrator
 
-⭐ 3 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alekstar79/ykassa-mcp-integrator) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/alekstar79/ykassa-mcp-integrator) · 个人维护
 
 **将自然语言请求转为 YooKassa 支付操作的 AI agent 服务**
 

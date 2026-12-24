@@ -1,6 +1,6 @@
 # QuantClimate/GPJax
 
-⭐ 681 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuantClimate/GPJax) · [官网](https://gpjax.quantclimate.com) · 组织维护
+⭐ 681 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/QuantClimate/GPJax) · [官网](https://gpjax.quantclimate.com) · 组织维护
 
 **为研究者提供 JAX 生态中的高斯过程建模库**
 

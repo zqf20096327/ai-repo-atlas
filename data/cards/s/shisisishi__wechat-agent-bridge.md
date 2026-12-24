@@ -1,6 +1,6 @@
 # shisisishi/wechat-agent-bridge
 
-⭐ 62 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
+⭐ 64 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shisisishi/wechat-agent-bridge) · [官网](https://shisisishi.github.io/wechat-agent-bridge/) · 个人维护 · 中文 README
 
 **本地只读聚合微信/QQ/企微群消息，AI 提炼待办的工作台**
 

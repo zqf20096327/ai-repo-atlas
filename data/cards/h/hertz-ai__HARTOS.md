@@ -1,6 +1,6 @@
 # hertz-ai/HARTOS
 
-⭐ 53 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hertz-ai/HARTOS) · [官网](https://docs.hevolve.ai/) · 组织维护
+⭐ 53 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hertz-ai/HARTOS) · [官网](https://docs.hevolve.ai/) · 组织维护
 
 **面向开发者与终端用户的本地优先 AI 原生运行时/OS**
 

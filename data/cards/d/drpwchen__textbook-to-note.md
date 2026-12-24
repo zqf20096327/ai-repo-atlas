@@ -1,6 +1,6 @@
 # drpwchen/textbook-to-note
 
-⭐ 115 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
+⭐ 115 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
 
 **把 PDF 教材转成可 AI 检索知识库并生成带引用笔记的本地流水线**
 

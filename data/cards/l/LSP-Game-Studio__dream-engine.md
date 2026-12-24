@@ -1,6 +1,6 @@
 # LSP-Game-Studio/dream-engine
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LSP-Game-Studio/dream-engine) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LSP-Game-Studio/dream-engine) · [官网](https://wuxia2.lspstudio.app) · 个人维护 · 中文 README
 
 **供 AI 编码代理驱动的 WebGPU 风格化 3D 网页游戏工具箱**
 

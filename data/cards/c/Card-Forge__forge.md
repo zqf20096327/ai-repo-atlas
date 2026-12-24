@@ -1,6 +1,6 @@
 # Card-Forge/forge
 
-⭐ 3,002 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Card-Forge/forge) · [官网](https://card-forge.github.io/forge/) · 组织维护
+⭐ 3,002 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Card-Forge/forge) · [官网](https://card-forge.github.io/forge/) · 组织维护
 
 **非官方 MTG 规则引擎：跨平台桌面与移动端玩万智牌**
 

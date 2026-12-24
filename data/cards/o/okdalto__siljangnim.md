@@ -1,6 +1,6 @@
 # okdalto/siljangnim
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-10-22 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
 
 **由 AI agent 驱动的创意编程工作室：对话生成实时视觉**
 

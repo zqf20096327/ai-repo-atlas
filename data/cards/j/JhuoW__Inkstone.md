@@ -1,6 +1,6 @@
 # JhuoW/Inkstone
 
-⭐ 3 · HTML · AGPL-3.0 · 推送 2026-11-10 · [GitHub](https://github.com/JhuoW/Inkstone) · [官网](https://wei2hu0.github.io/inkstone-website/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向专注写作的本地 Markdown 编辑器，带 AI 分析与修改建议**
 
@@ -11,7 +11,7 @@ Inkstone 是一款本地运行的 Markdown 编辑器，笔记以普通文件形�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # gonni/bridge
 
-⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gonni/bridge) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gonni/bridge) · 个人维护 · 中文 README
 
 **浏览器工作台：远程管理 Claude Code 会话与本地 GPU 模型**
 

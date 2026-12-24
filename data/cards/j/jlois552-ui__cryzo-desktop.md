@@ -1,6 +1,6 @@
 # jlois552-ui/cryzo-desktop
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jlois552-ui/cryzo-desktop) · [官网](https://cryzo.dev) · 个人维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jlois552-ui/cryzo-desktop) · [官网](https://cryzo.dev) · 个人维护
 
 **面向开发者的桌面编码 Agent：规划、构建、测试并发布应用**
 

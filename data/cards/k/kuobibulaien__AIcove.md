@@ -1,6 +1,6 @@
 # kuobibulaien/AIcove
 
-⭐ 79 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
+⭐ 80 · Dart · 推送 2026-12-19 · [GitHub](https://github.com/kuobibulaien/AIcove) · [官网](https://app.aicove.online) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪伴应用：主动联系、语音通话、记忆与漫画表达**
 

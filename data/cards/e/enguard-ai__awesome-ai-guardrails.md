@@ -1,6 +1,6 @@
 # enguard-ai/awesome-ai-guardrails
 
-⭐ 122 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/enguard-ai/awesome-ai-guardrails) · [官网](https://huggingface.co/collections/enguard/) · 组织维护
+⭐ 123 · Python · Apache-2.0 · 推送 2026-07-30 · [GitHub](https://github.com/enguard-ai/awesome-ai-guardrails) · [官网](https://huggingface.co/collections/enguard/) · 组织维护
 
 **AI 防护栏资源策展清单：分类收录模型、工具与数据集**
 

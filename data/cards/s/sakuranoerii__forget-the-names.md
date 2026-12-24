@@ -1,6 +1,6 @@
 # sakuranoerii/forget-the-names
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sakuranoerii/forget-the-names) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sakuranoerii/forget-the-names) · 个人维护 · 中文 README
 
 **给研究者：用匿名科研画像引导多会话 AI 做科学探索**
 

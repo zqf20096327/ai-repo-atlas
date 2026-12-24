@@ -1,6 +1,6 @@
 # fancyboi999/goofish-cli
 
-⭐ 609 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fancyboi999/goofish-cli) · 个人维护 · 中文 README
+⭐ 612 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fancyboi999/goofish-cli) · 个人维护 · 中文 README
 
 **为 AI Agent 提供 MCP 接口的闲鱼运营自动化 CLI**
 

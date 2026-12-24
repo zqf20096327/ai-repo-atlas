@@ -1,6 +1,6 @@
 # microsoft/figure
 
-⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/figure) · [官网](https://neurips.cc/virtual/2023/poster/69941) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/figure) · [官网](https://neurips.cc/virtual/2023/poster/69941) · 组织维护
 
 **NeurIPS'23 论文代码：基于滤波增强的无监督图节点表示学习**
 

@@ -1,6 +1,6 @@
 # NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation
 
-⭐ 128 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation) · 组织维护
+⭐ 129 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_image_segmentation) · 组织维护
 
 **为 ROS 2 开发者提供 GPU 加速的语义图像分割推理包**
 

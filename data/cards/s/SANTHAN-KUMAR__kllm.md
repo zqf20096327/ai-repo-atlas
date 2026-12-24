@@ -1,6 +1,6 @@
 # SANTHAN-KUMAR/kllm
 
-⭐ 61 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/SANTHAN-KUMAR/kllm) · [官网](https://santhan-kumar.github.io/kllm/) · 个人维护
 
 **在 Kaggle 免费 T4 上为编码 agent 提供本地 OpenAI/Anthropic API 网关**
 

@@ -1,6 +1,6 @@
 # engram-agents/engram
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/engram-agents/engram) · [官网](https://engram-agents.org) · 组织维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/engram-agents/engram) · [官网](https://engram-agents.org) · 组织维护 · 中文 README
 
 **为 Claude Code 代理提供可审计、可撤回的认知记忆底座**
 

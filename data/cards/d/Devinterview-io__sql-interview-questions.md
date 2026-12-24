@@ -1,6 +1,6 @@
 # Devinterview-io/sql-interview-questions
 
-⭐ 442 · 推送 2026-03-13 · [GitHub](https://github.com/Devinterview-io/sql-interview-questions) · 组织维护
+⭐ 444 · 推送 2026-03-13 · [GitHub](https://github.com/Devinterview-io/sql-interview-questions) · 组织维护
 
 **面向数据科学与机器学习面试的 SQL 面试题答案知识库**
 

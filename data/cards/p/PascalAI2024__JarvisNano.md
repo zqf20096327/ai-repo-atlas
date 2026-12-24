@@ -1,6 +1,6 @@
 # PascalAI2024/JarvisNano
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PascalAI2024/JarvisNano) · [官网](https://pascalai2024.github.io/JarvisNano/) · 个人维护
+⭐ 12 · C · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PascalAI2024/JarvisNano) · [官网](https://pascalai2024.github.io/JarvisNano/) · 个人维护
 
 **面向 Waveshare ESP32-S3 AMOLED 开发板的语音优先桌面 AI 伴侣固件**
 

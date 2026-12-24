@@ -1,6 +1,6 @@
 # yby1025/dyys-basalt-launcher
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yby1025/dyys-basalt-launcher) · 个人维护 · 中文 README
 
 **Basalt 本地大模型的 Windows 便携启动控制面板**
 

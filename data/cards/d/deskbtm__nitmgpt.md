@@ -1,6 +1,6 @@
 # deskbtm/nitmgpt
 
-⭐ 95 · Dart · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/deskbtm/nitmgpt) · 个人维护
+⭐ 96 · Dart · NOASSERTION · 推送 2026-07-15 · [GitHub](https://github.com/deskbtm/nitmgpt) · 个人维护
 
 **用 GPT 过滤 Android 广告/垃圾通知的监听客户端**
 

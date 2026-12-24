@@ -1,6 +1,6 @@
 # john-rocky/LiteRT-Models
 
-⭐ 42 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 42 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/john-rocky/LiteRT-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **Android 端 LiteRT 转换模型集合（120+，含示例）**
 

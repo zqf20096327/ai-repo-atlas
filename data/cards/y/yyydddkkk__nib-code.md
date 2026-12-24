@@ -1,6 +1,6 @@
 # yyydddkkk/nib-code
 
-⭐ 31 · Zig · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
+⭐ 32 · Zig · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yyydddkkk/nib-code) · 个人维护 · 中文 README
 
 **单二进制终端编码 agent：在 CLI/TUI 中执行代码修改任务**
 

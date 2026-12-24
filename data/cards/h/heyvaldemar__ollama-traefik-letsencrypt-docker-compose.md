@@ -1,6 +1,6 @@
 # heyvaldemar/ollama-traefik-letsencrypt-docker-compose
 
-⭐ 25 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
+⭐ 25 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
 
 **用 Docker Compose 部署带 TLS 的 Ollama 与 Open WebUI 私有部署模板**
 

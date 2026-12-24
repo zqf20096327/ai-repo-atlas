@@ -1,6 +1,6 @@
 # HaojingChen/ViralFactory
 
-⭐ 8 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HaojingChen/ViralFactory) · [官网](https://haojingchen.github.io/ViralFactory/) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HaojingChen/ViralFactory) · [官网](https://haojingchen.github.io/ViralFactory/) · 个人维护 · 中文 README
 
 **让编码 Agent 按流程做视频角色换装的工作流与技能包**
 

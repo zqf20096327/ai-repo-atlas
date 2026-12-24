@@ -1,6 +1,6 @@
 # rudrankriyam/Foundation-Models-Framework-Lab
 
-⭐ 1,194 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护 · 中文 README
+⭐ 1,194 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护 · 中文 README
 
 **iOS/macOS 工作台：学习和测试 Apple Foundation Models 框架**
 

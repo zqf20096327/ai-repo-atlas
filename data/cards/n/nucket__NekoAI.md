@@ -1,6 +1,6 @@
 # nucket/NekoAI
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nucket/NekoAI) · [官网](https://nekoai.dev/) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nucket/NekoAI) · [官网](https://nekoai.dev/) · 个人维护
 
 **面向桌面用户的 AI 桌宠：陪伴、跟随光标并对话**
 

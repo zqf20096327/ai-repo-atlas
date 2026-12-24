@@ -1,6 +1,6 @@
 # pathorsAI/parley
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pathorsAI/parley) · [官网](https://parley.tw) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/pathorsAI/parley) · [官网](https://parley.tw) · 组织维护 · 中文 README
 
 **本地优先的 AI 会议笔记与谈判教练应用，提供实时话术建议**
 

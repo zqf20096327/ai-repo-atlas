@@ -1,6 +1,6 @@
 # diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner
 
-⭐ 18 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 下 ComfyUI/SD 缓存与模型文件的去重清理备份工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

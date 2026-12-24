@@ -1,6 +1,6 @@
 # lhducc/mental-model-first
 
-⭐ 3 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lhducc/mental-model-first) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lhducc/mental-model-first) · 个人维护
 
 **让 AI 用心智模型和可视化方式讲解复杂概念的 Agent Skill**
 

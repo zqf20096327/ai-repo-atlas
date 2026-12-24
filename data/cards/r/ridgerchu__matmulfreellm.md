@@ -1,6 +1,6 @@
 # ridgerchu/matmulfreellm
 
-⭐ 3,197 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/ridgerchu/matmulfreellm) · 个人维护
+⭐ 3,209 · Python · Apache-2.0 · 推送 2026-09-06 · [GitHub](https://github.com/ridgerchu/matmulfreellm) · 个人维护
 
 **给研究者的免矩阵乘语言模型实现库：基于 HuggingFace 兼容接口**
 

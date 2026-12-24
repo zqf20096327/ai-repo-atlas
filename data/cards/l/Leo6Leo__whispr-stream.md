@@ -1,6 +1,6 @@
 # Leo6Leo/whispr-stream
 
-⭐ 23 · Swift · MIT · 推送 2026-12-06 · [GitHub](https://github.com/Leo6Leo/whispr-stream) · [官网](https://leo6leo.github.io/whispr-stream/) · 个人维护
+⭐ 25 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Leo6Leo/whispr-stream) · [官网](https://leo6leo.github.io/whispr-stream/) · 个人维护
 
 **macOS 本地实时语音听写应用，光标处直接出文字**
 

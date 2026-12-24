@@ -1,6 +1,6 @@
 # Samxel/geizhals-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Samxel/geizhals-mcp) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Samxel/geizhals-mcp) · 个人维护
 
 **让 AI 查询 Geizhals 价格数据的 MCP 服务器**
 

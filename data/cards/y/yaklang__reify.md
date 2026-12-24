@@ -1,6 +1,6 @@
 # yaklang/reify
 
-⭐ 3 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yaklang/reify) · [官网](https://reify.yaklang.com/) · 组织维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yaklang/reify) · [官网](https://reify.yaklang.com/) · 组织维护 · 中文 README
 
 **面向 agent 的本地二进制与字节码逆向分析入口**
 

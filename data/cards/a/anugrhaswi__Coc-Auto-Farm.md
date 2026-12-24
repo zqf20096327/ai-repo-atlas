@@ -1,6 +1,6 @@
 # anugrhaswi/Coc-Auto-Farm
 
-⭐ 45 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/anugrhaswi/Coc-Auto-Farm) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/anugrhaswi/Coc-Auto-Farm) · 个人维护
 
 **部落冲突自动刷资源机器人：YOLO+OCR 识别，ADB 后台挂机**
 

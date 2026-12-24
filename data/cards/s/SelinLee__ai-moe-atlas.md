@@ -1,6 +1,6 @@
 # SelinLee/ai-moe-atlas
 
-⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SelinLee/ai-moe-atlas) · [官网](https://selinlee.github.io/ai-moe-atlas/) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SelinLee/ai-moe-atlas) · [官网](https://selinlee.github.io/ai-moe-atlas/) · 个人维护 · 中文 README
 
 **AI 角色形象图鉴与素材库：收录原作、出处与规范化素材**
 

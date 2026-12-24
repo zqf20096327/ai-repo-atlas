@@ -1,6 +1,6 @@
 # Silbercue/SilbercueSwift
 
-⭐ 10 · Swift · MIT · 推送 2026-08-27 · [GitHub](https://github.com/Silbercue/SilbercueSwift) · [官网](https://second-truth.com/) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Silbercue/SilbercueSwift) · [官网](https://second-truth.com/) · 个人维护
 
 **iOS 开发 MCP 服务器：为 AI agent 提供构建、测试与 UI 自动化工具**
 

@@ -1,6 +1,6 @@
 # jackson-cmd/risk-aware-trading-agents
 
-⭐ 572 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · [官网](https://jackson-cmd.github.io/risk-aware-trading-agents/) · 组织维护 · 中文 README
+⭐ 573 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jackson-cmd/risk-aware-trading-agents) · [官网](https://jackson-cmd.github.io/risk-aware-trading-agents/) · 组织维护 · 中文 README
 
 **面向量化研究者的美股 LLM 交易智能体基准与回测工具包**
 

@@ -1,6 +1,6 @@
 # memovai/mimiclaw
 
-⭐ 5,871 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
+⭐ 5,874 · C · MIT · 推送 2026-12-19 · [GitHub](https://github.com/memovai/mimiclaw) · [官网](https://mimiclaw.io) · 个人维护 · 中文 README
 
 **在 $5 ESP32-S3 芯片上运行的个人 AI 助手固件**
 

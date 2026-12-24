@@ -1,6 +1,6 @@
 # Nsttt/lmsafe
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nsttt/lmsafe) · [官网](https://lmsafe.nstlopez.com) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nsttt/lmsafe) · [官网](https://lmsafe.nstlopez.com) · 个人维护
 
 **自托管 Hugging Face 模型与数据集归档仓库：浏览、下载、校验并保持更新**
 

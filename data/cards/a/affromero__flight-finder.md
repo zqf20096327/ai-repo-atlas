@@ -1,6 +1,6 @@
 # affromero/flight-finder
 
-⭐ 201 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/affromero/flight-finder) · [官网](https://flight-finder.org) · 个人维护
+⭐ 201 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/affromero/flight-finder) · [官网](https://flight-finder.org) · 个人维护
 
 **自托管机票/酒店/租车价格追踪应用，带提醒与历史**
 

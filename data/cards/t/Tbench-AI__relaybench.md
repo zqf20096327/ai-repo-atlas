@@ -1,6 +1,6 @@
 # Tbench-AI/relaybench
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tbench-AI/relaybench) · [官网](https://relay.tbench.in) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Tbench-AI/relaybench) · [官网](https://relay.tbench.in) · 组织维护
 
 **面向开发者的多智能体编码交接基准与 HANDOFF.md 质检 CLI**
 

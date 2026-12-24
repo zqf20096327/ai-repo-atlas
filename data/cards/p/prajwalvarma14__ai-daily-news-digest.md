@@ -1,6 +1,6 @@
 # prajwalvarma14/ai-daily-news-digest
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/prajwalvarma14/ai-daily-news-digest) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/prajwalvarma14/ai-daily-news-digest) · 个人维护
 
 **用 Python、Groq 与 GitHub Actions 自动生成每日新闻简报**
 

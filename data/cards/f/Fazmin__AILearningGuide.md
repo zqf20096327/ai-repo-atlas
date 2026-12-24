@@ -1,6 +1,6 @@
 # Fazmin/AILearningGuide
 
-⭐ 330 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Fazmin/AILearningGuide) · [官网](https://fazmin.github.io/AILearningGuide) · 个人维护
+⭐ 333 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Fazmin/AILearningGuide) · [官网](https://fazmin.github.io/AILearningGuide) · 个人维护
 
 **交互式 AI 学习桌面应用：62 个动手实验室自学机器学习**
 

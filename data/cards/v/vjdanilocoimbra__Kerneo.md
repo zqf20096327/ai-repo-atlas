@@ -1,6 +1,6 @@
 # vjdanilocoimbra/Kerneo
 
-⭐ 18 · JavaScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/vjdanilocoimbra/Kerneo) · [官网](https://vjdanilocoimbra.github.io/ia/) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-05-05 · [GitHub](https://github.com/vjdanilocoimbra/Kerneo) · [官网](https://vjdanilocoimbra.github.io/ia/) · 个人维护
 
 **运行在本机的葡语自进化 AI 助手：对话创建技能并操作电脑**
 

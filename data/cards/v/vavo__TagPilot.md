@@ -1,6 +1,6 @@
 # vavo/TagPilot
 
-⭐ 43 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vavo/TagPilot) · 个人维护
+⭐ 43 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vavo/TagPilot) · 个人维护
 
 **为 Stable Diffusion LoRA 训练准备打标/裁剪数据集的浏览器工具**
 

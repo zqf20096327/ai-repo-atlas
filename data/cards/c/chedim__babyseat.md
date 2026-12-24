@@ -1,6 +1,6 @@
 # chedim/babyseat
 
-⭐ 22 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
 **模型可编程图记忆的本地聊天座位：记忆由模型读写实体图谱**
 

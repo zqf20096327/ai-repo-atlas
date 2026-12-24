@@ -1,6 +1,6 @@
 # NeuraLiying/Awesome-Agent-Harnesses
 
-⭐ 102 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
+⭐ 103 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NeuraLiying/Awesome-Agent-Harnesses) · 个人维护
 
 **面向开发者的 agent harness（agent 循环/工具/记忆/运行时）论文与工程清单**
 

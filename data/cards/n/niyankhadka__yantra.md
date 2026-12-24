@@ -1,6 +1,6 @@
 # niyankhadka/yantra
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/niyankhadka/yantra) · [官网](https://yantra.nbk.com.np/) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/niyankhadka/yantra) · [官网](https://yantra.nbk.com.np/) · 个人维护
 
 **把描述或 agent 生成的 JSON 转成可分步讲解的交互式图表**
 

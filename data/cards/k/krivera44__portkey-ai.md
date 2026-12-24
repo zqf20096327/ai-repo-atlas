@@ -1,6 +1,6 @@
 # krivera44/portkey-ai
 
-⭐ 51 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/krivera44/portkey-ai) · [官网](https://krivera44.github.io/portkey-ai/) · 个人维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krivera44/portkey-ai) · [官网](https://krivera44.github.io/portkey-ai/) · 个人维护
 
 **面向后端工程师的 LLM 网关：路由、回退与缓存**
 

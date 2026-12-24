@@ -1,6 +1,6 @@
 # tyroruyk/orbit
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tyroruyk/orbit) · [官网](https://ashenarc.com/labs) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tyroruyk/orbit) · [官网](https://ashenarc.com/labs) · 个人维护
 
 **隐私优先的离线桌面 AI 工作区与 agent 工具箱**
 

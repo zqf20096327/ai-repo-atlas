@@ -1,10 +1,10 @@
 # dagucloud/dagu
 
-⭐ 4,910 · Go · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
+⭐ 4,918 · Go · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
-**自托管工作流编排引擎：用 YAML 为既有脚本加上调度与运维**
+**给非运维团队的单二进制 YAML 工作流编排器**
 
-本地优先的自托管工作流引擎，面向非编排本职的团队：以声明式 YAML 定义 DAG，编排既有 shell 命令、Docker 容器、Kubernetes Job、SSH 远程命令，工作流结构与业务逻辑分离。单二进制文件、内置 Web UI、无外部数据库或消息中间件，状态存于本地文件。提供 cron 调度、重试、依赖图、人工任务、密钥管理、RBAC/SSO、Webhook 触发与运行历史；支持单机、临时 worker、分布式 worker 三种部署拓扑，并内置可操作工作流与 Wiki 的 MCP 服务器。
+本地优先、可自托管的工作流引擎：用声明式 YAML 定义 DAG，原样运行已有 shell 脚本、Docker 容器、Kubernetes Job 和 SSH 远程命令，提供 cron 调度、重试、依赖图、人工任务（Human Tasks）、运行历史与内置 Web UI。状态存本地文件，无需外部数据库或消息中间件，单二进制即可运行，支持从单机扩展到分布式 worker，并通过 MCP 服务器让外部客户端检查与控制工作流。面向业务不是编排的团队，替代手写 cron 与平台化编排系统。
 
 ## 筛选速览
 
@@ -21,16 +21,16 @@
 ## 能力要点
 
 - 单二进制安装，无外部 DBMS 或消息中间件
-- 声明式 YAML 定义 DAG，可运行 shell/Docker/K8s Job/SSH 等步骤
-- 内置 MCP 服务器：检查工作流、维护 Wiki、控制运行
-- 支持单机/临时 worker/分布式 worker 部署与 RBAC、SSO
+- YAML 声明式 DAG，脚本不导入编排器代码
+- 内置 MCP 服务器，支持检查与控制工作流
+- 单机到分布式 worker 三种部署拓扑
 
 ## 适用场景
 
-- 把 ETL 脚本、SQL、dbt 命令编排成带日志与重试的流水线
-- 替代不可观测的 cron 定时任务，获得依赖、历史与通知
-- 在边缘/离网环境运行靠近数据源的定时自动化
-- 让非工程团队自助运行诊断、查询类操作流程
+- 把数据提取脚本、SQL、dbt 命令编排成可观测的 ETL 流水线
+- 替代不透明的 cron 定时任务，获得依赖、重试与日志
+- 通过 SSH 在远程服务器上运行自动化并集中查看结果
+- 触发基于 GitHub 事件的私有基础设施自动化
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L15: Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: 
 > L29: - Built-in MCP server for inspecting workflows and runs, maintaining Wiki pages, applying changes, and controlling 
-> L50: - **Airflow** orchestrates, but you operate a platform for it (scheduler, metadata database, workers, a Python envi
+> L55: Dagu treats workflow structure as configuration, not code. Order, dependencies, retries, schedules, and human tasks
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e08a4ca534b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79fa1a640de9` · [字段定义](../../DATASET.md)*

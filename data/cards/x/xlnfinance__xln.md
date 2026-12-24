@@ -1,6 +1,6 @@
 # xlnfinance/xln
 
-⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
+⭐ 101 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/xlnfinance/xln) · [官网](https://xln.finance) · 组织维护
 
 **面向 EVM 与 CBDC 辖区的链下净额结算账户 L2 支付协议**
 

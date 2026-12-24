@@ -1,6 +1,6 @@
 # JunjoSick/bookforge
 
-⭐ 19 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JunjoSick/bookforge) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JunjoSick/bookforge) · 个人维护
 
 **保留 EPUB 结构的 AI 整本书翻译工具，附浏览器界面**
 

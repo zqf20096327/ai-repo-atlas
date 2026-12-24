@@ -1,6 +1,6 @@
 # video-db/videodb-python
 
-⭐ 119 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/video-db/videodb-python) · [官网](https://pypi.org/project/videodb) · 组织维护
+⭐ 119 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/video-db/videodb-python) · [官网](https://pypi.org/project/videodb) · 组织维护
 
 **给 AI 应用开发者用的视频数据库 Python SDK**
 

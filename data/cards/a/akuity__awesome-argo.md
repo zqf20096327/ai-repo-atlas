@@ -1,6 +1,6 @@
 # akuity/awesome-argo
 
-⭐ 2,515 · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/akuity/awesome-argo) · [官网](https://akuity.github.io/awesome-argo/) · 组织维护
+⭐ 2,517 · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/akuity/awesome-argo) · [官网](https://akuity.github.io/awesome-argo/) · 组织维护
 
 **面向 Argo 用户的生态项目与资源策展清单**
 

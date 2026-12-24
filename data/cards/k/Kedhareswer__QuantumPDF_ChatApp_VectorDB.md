@@ -1,6 +1,6 @@
 # Kedhareswer/QuantumPDF_ChatApp_VectorDB
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Kedhareswer/QuantumPDF_ChatApp_VectorDB) · [官网](https://v0-rag-pdf-chatbot-eight.vercel.app) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kedhareswer/QuantumPDF_ChatApp_VectorDB) · [官网](https://v0-rag-pdf-chatbot-eight.vercel.app) · 个人维护
 
 **面向 PDF 用户的 RAG 问答应用：多提供方接入+护栏+评估**
 

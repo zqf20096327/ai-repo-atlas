@@ -1,6 +1,6 @@
 # raviksharma/blurfaces
 
-⭐ 77 · Python · AGPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/raviksharma/blurfaces) · 个人维护
+⭐ 78 · Python · AGPL-3.0 · 推送 2026-05-11 · [GitHub](https://github.com/raviksharma/blurfaces) · 个人维护
 
 **视频人脸检测与打码工具，支持模糊/黑条/像素化**
 

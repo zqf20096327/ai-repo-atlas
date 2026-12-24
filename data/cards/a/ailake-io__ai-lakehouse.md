@@ -1,6 +1,6 @@
 # ailake-io/ai-lakehouse
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
+⭐ 46 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ailake-io/ai-lakehouse) · 组织维护
 
 **向量原生 Lakehouse 文件格式：单文件统一表格数据、嵌入与向量检索**
 

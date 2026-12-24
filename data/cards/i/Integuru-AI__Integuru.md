@@ -1,6 +1,6 @@
 # Integuru-AI/Integuru
 
-⭐ 4,810 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Integuru-AI/Integuru) · [官网](https://integuru.com) · 组织维护
+⭐ 4,809 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Integuru-AI/Integuru) · [官网](https://integuru.com) · 组织维护
 
 **由浏览器网络请求自动生成平台 API 集成代码的 v0 原型**
 

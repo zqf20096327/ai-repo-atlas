@@ -1,6 +1,6 @@
 # Hello-CTF/NexTerm
 
-⭐ 67 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
+⭐ 67 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Hello-CTF/NexTerm) · [官网](https://nexterm.work) · 组织维护 · 中文 README
 
 **为运维者提供整合 SSH、容器、数据库与 AI 助手的自托管终端工作台**
 

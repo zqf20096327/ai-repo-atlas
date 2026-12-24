@@ -1,6 +1,6 @@
 # Eljot19/runic
 
-⭐ 58 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/Eljot19/runic) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 菜单栏应用：本地追踪多家 AI 服务的用量、成本与配额**
 

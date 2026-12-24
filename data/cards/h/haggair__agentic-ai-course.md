@@ -1,6 +1,6 @@
 # haggair/agentic-ai-course
 
-⭐ 18 · HTML · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/haggair/agentic-ai-course) · [官网](https://haggair.github.io/agentic-ai-course/) · 个人维护
+⭐ 35 · HTML · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/haggair/agentic-ai-course) · [官网](https://haggair.github.io/agentic-ai-course/) · 个人维护
 
 **35 讲的 Agentic AI 课程幻灯片，从 transformer 到生产部署**
 

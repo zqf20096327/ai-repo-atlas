@@ -1,6 +1,6 @@
 # jundot/omlx
 
-⭐ 26,186 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
+⭐ 26,236 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jundot/omlx) · [官网](https://omlx.ai) · 个人维护
 
 **给 Mac 用户的 Apple Silicon 本地 LLM 推理服务器，菜单栏管理**
 

@@ -1,6 +1,6 @@
 # papercopilot/paperlists
 
-⭐ 979 · Python · 推送 2026-12-18 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
+⭐ 980 · Python · 推送 2026-12-18 · [GitHub](https://github.com/papercopilot/paperlists) · [官网](https://papercopilot.com/) · 组织维护
 
 **面向研究者：整合 46 个 AI/ML 会议 320 届论文与评审数据的 JSON 清单**
 

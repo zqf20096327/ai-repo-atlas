@@ -1,6 +1,6 @@
 # Ding-sl/ComfyUI-LinkSpotlight
 
-⭐ 22 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ding-sl/ComfyUI-LinkSpotlight) · [官网](https://www.patreon.com/Dingsl) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Ding-sl/ComfyUI-LinkSpotlight) · [官网](https://www.patreon.com/Dingsl) · 个人维护
 
 **给 ComfyUI 用户的连线聚焦插件：一键只显示选中节点相关连线**
 

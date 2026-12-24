@@ -1,6 +1,6 @@
 # Jaxton07/percho
 
-⭐ 588 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Jaxton07/percho) · [官网](https://www.percho.org/) · 个人维护 · 中文 README
+⭐ 591 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Jaxton07/percho) · [官网](https://www.percho.org/) · 个人维护 · 中文 README
 
 **Pi 编程 agent 的桌面 GUI 客户端：多会话与可视化工具审批**
 

@@ -1,6 +1,6 @@
 # modular/modular
 
-⭐ 30,320 · Mojo · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/modular/modular) · [官网](https://docs.modular.com/) · 组织维护
+⭐ 30,324 · Mojo · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/modular/modular) · [官网](https://docs.modular.com/) · 组织维护
 
 **面向 AI 开发与部署的平台，含 MAX 框架与 Mojo 语言**
 

@@ -1,6 +1,6 @@
 # The-Best-Codes/agent-one
 
-⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/The-Best-Codes/agent-one) · [官网](https://www.agent-one.dev) · 个人维护
+⭐ 73 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/The-Best-Codes/agent-one) · [官网](https://www.agent-one.dev) · 个人维护
 
 **免费开源 AI agent 桌面应用：整合 MCP 扩展与 230+ 模型服务商**
 

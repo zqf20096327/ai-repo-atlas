@@ -1,6 +1,6 @@
 # JackalEthen/terax-ai-cn
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/JackalEthen/terax-ai-cn) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/JackalEthen/terax-ai-cn) · 个人维护 · 中文 README
 
 **Terax 中文汉化版：终端优先、带 AI 代理的轻量开发工作区**
 

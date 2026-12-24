@@ -1,6 +1,6 @@
 # NeuroSkill-com/skill
 
-⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
+⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
 
 **面向 BCI 研究者的本地神经反馈与 EXG 分析桌面应用**
 

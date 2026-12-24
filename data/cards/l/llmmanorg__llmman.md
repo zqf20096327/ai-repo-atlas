@@ -1,6 +1,6 @@
 # llmmanorg/llmman
 
-⭐ 635 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
+⭐ 637 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/llmmanorg/llmman) · [官网](https://llmmanorg.github.io/) · 组织维护
 
 **本地或托管模型上运行各类 coding agent 的命令行工具**
 

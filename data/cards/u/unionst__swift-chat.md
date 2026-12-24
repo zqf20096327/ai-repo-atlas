@@ -1,6 +1,6 @@
 # unionst/swift-chat
 
-⭐ 58 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/unionst/swift-chat) · [官网](https://unionst.com/swiftchat) · 组织维护
+⭐ 60 · Swift · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/unionst/swift-chat) · [官网](https://unionst.com/swiftchat) · 组织维护
 
 **iOS SwiftUI 聊天界面组件：用于消息应用与 AI 助手界面**
 

@@ -1,6 +1,6 @@
 # iannini25/open-security-agent
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensec.bernardoiannini.com/) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/iannini25/open-security-agent) · [官网](https://opensec.bernardoiannini.com/) · 个人维护
 
 **给编码 AI agent 用的开源安全审查插件与 CLI 工具包**
 

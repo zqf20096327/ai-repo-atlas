@@ -1,6 +1,6 @@
 # grregis/MuckScraper
 
-⭐ 177 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
+⭐ 177 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grregis/MuckScraper) · [官网](https://sample.muckscraper.news) · 个人维护
 
 **自托管新闻聚合器：多源聚合成故事并本地 LLM 摘要与偏见打分**
 

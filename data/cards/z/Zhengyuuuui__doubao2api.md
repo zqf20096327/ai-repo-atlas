@@ -1,6 +1,6 @@
 # Zhengyuuuui/doubao2api
 
-⭐ 3 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Zhengyuuuui/doubao2api) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Zhengyuuuui/doubao2api) · 个人维护 · 中文 README
 
 **开发者可本地部署的豆包网页协议 API 网关，兼容 OpenAI/Anthropic 协议**
 

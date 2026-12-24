@@ -1,6 +1,6 @@
 # vstorm-co/agenticos
 
-⭐ 1,090 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vstorm-co/agenticos) · [官网](https://agenticos.co) · 组织维护
+⭐ 1,094 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vstorm-co/agenticos) · [官网](https://agenticos.co) · 组织维护
 
 **企业自托管 AI agent 平台：构建、运行并治理团队共享的智能体**
 

@@ -1,6 +1,6 @@
 # aymenhmaidiwastaken/reddit-auto-promoter
 
-⭐ 15 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/aymenhmaidiwastaken/reddit-auto-promoter) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-03-16 · [GitHub](https://github.com/aymenhmaidiwastaken/reddit-auto-promoter) · 个人维护
 
 **Reddit 营销自动化机器人：本地 Ollama 生成推广评论与帖子**
 

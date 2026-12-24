@@ -1,10 +1,10 @@
 # cporter202/API-mega-list
 
-⭐ 8,581 · JavaScript · 推送 2026-11-27 · [GitHub](https://github.com/cporter202/API-mega-list) · 个人维护
+⭐ 8,583 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/cporter202/API-mega-list) · 个人维护
 
-**收录 11,860 个 API 的分类目录清单，供开发者检索取用**
+**开发者可用的 API 目录：收录 11,860 条接口清单**
 
-以 awesome-list 形式维护的 API 聚合目录，按 Agents、AI、Automation、Developer Tools、MCP Servers 等 24 个类别组织 11,860 条核心 API 条目，另有 200 个赞助合作条目；条目以表格列出名称与描述，多数为付费/按量计费的商业 API（如爬虫、内容生成工具）。README 含赞助位售卖信息与 Trendshift 排名声明，可见部分未提供本地安装方式，条目需自行前往对应服务接入。
+按 24 个类别组织的 API 目录，收录 11,860 条核心目录条目及 200 个赞助商列表，覆盖 Agents、AI、自动化、开发者工具、电商、社交媒体、MCP Servers 等类别。条目提供名称与描述及访问链接，面向需要接入第三方接口构建应用、爬虫或自动化流程的开发者。README 含推广链接披露，部分条目按调用计费。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 24 个类别组织 11,860 条 API 条目
-- 含 Agents（623）、AI（1,555）、MCP Servers（289）等 AI 相关分类
-- 条目附名称、描述与价格信息（如按千次计费）
-- 声明定期更新（Last Updated 2026-07-23）
+- 收录 11,860 条核心目录 API，24 个类别组织
+- 含 MCP Servers（289 条）与 Agents（623 条）类别
+- 提供数据采集、自动化、AI 集成等用途分类导航
 
 ## 适用场景
 
-- 为自动化或数据采集项目查找可用 API
-- 按类别浏览 AI、Agent、MCP 类商业 API 生态
-- 寻找社媒、电商、房产等领域的爬取类 API
+- 为爬虫或数据采集项目查找现成 API
+- 为 AI agent 接入 MCP 服务与工具接口
+- 按类别浏览自动化与营销类第三方服务
 
 ## 场景标签
 
@@ -37,9 +36,9 @@
 
 ## 证据(README 行号)
 
-> L5: **The most comprehensive collection of APIs on GitHub** - 11,860 core directory APIs plus 200 sponsored partner list
-> L55: |**Categories**|**24**|
-> L103: - Agents - 623 APIs
+> L55: |**Core directory APIs**|**11,860**|
+> L105: - Agents - 623 APIs
+> L106: - AI - 1,555 APIs
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `39245ff70395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c4b718c3f391` · [字段定义](../../DATASET.md)*

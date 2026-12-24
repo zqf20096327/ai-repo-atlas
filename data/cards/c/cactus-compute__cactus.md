@@ -1,6 +1,6 @@
 # cactus-compute/cactus
 
-⭐ 15,621 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cactus-compute/cactus) · [官网](https://cactuscompute.com) · 组织维护
+⭐ 15,630 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cactus-compute/cactus) · [官网](https://cactuscompute.com) · 组织维护
 
 **消费设备上本地运行文本/语音/视觉模型的 Python 包**
 

@@ -1,6 +1,6 @@
 # hiesabx/reservoirflow
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hiesabx/reservoirflow) · [官网](http://reservoirflow.hiesab.com) · 组织维护
+⭐ 11 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hiesabx/reservoirflow) · [官网](http://reservoirflow.hiesab.com) · 组织维护
 
 **油藏模拟与工程的 Python 库，支持物理信息神经网络求解**
 

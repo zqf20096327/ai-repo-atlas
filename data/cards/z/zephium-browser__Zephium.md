@@ -1,10 +1,10 @@
 # zephium-browser/Zephium
 
-⭐ 1,417 · Rust · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zephium-browser/Zephium) · [官网](https://zephium.app) · 组织维护
+⭐ 1,422 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zephium-browser/Zephium) · [官网](https://zephium.app) · 组织维护
 
-**面向用户与 agent 的开源浏览器，AI 在画布上协作完成任务**
+**面向用户与 AI agent 的开源浏览器与工作画布**
 
-以 Rust 与 Tauri 构建、运行于系统原生 WebKit（macOS）与 WebView2（Windows）的开源浏览器，非 Chromium/Firefox 分支。浏览器本体提供原生广告拦截（基于 Brave 的 adblock-rust）、Chrome 扩展兼容、任务/笔记/时间统计、垂直标签页与启动器。AI 部分包括 Work 画布（agent 并行执行并展示步骤）、侧边栏 Ask Zephium 页面助手、25 个内置技能与 MCP 集成。提供 macOS/Windows 安装包，需 macOS 14+ 或 Windows 10+。
+基于 Rust 与系统原生 WebView（macOS WebKit / Windows WebView2）的开源浏览器，非 Chromium/Firefox 分叉。核心功能：原生广告与跟踪拦截、Chrome 扩展安装、标签页休眠、任务/笔记/时间统计内置。AI 部分：Work 画布让 agent 并行执行多步任务并把结果留在画布上，Ask Zephium 侧边栏助手可读取并操作当前页面。通过用户自有 API key 或 Zephium AI 接入多家模型。提供 macOS/Windows 安装包，可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Work 画布：多 helper 并行执行任务并逐步展示过程
-- 接入 MCP 服务器（Linear/Notion/Sentry 等）与本地文件/命令行
-- 支持自定义 API key、本地模型（Ollama/LM Studio）或 Zephium AI 托管
-- 原生广告与追踪器拦截，默认开启
+- Work 画布：agent 并行浏览实时网页，步骤与结果（表格/图表/图/代码）留在画布
+- 接入多家模型：自有 key（Anthropic/OpenAI/Gemini 等）或本地 Ollama/LM Studio/OpenAI 兼容服务
+- 基于 Brave adblock-rust 的原生广告与跟踪拦截，支持 Chrome Web Store 扩展
+- 内置任务、Markdown 笔记与本地浏览时间统计
 
 ## 适用场景
 
-- 用自然语言在浏览器里让 agent 规划行程、比价、做调研
-- 浏览网页时用侧边栏助手读取并操作当前页面
-- 需要非 Chromium 内核且原生拦截广告的桌面浏览器
+- 用自然语言让 agent 代为完成调研、比价、排查等网页多步任务
+- 在侧边栏让 AI 读取并操作当前页面内容
+- 以非 Chromium 内核浏览器配合广告拦截与扩展使用
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L39: Zephium is an open-source browser built in Rust on your operating system's own
-> L45: One switch away is **Work**. Your work already happens in the browser, where
-> L76: - **Bring any model.** Use your own keys for Anthropic, OpenAI, Google Gemini,
+> L42: Zephium is an open-source browser built in Rust on your operating system's own
+> L48: One switch away is **Work**. Your work already happens in the browser, where
+> L54: Describe an outcome in your own words: plan a trip, compare vendors, design a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `3d9c49d2c100` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5b1f208a2e06` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dreamference/ragon
 
-⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
+⭐ 42 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
 **本地全离线编码智能体引擎：在自己硬件上运行 Codex 兼容 Agent**
 

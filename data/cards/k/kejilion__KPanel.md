@@ -1,6 +1,6 @@
 # kejilion/KPanel
 
-⭐ 563 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kejilion/KPanel) · [官网](https://kpanel.kejilion.sh/) · 个人维护 · 中文 README
+⭐ 564 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kejilion/KPanel) · [官网](https://kpanel.kejilion.sh/) · 个人维护 · 中文 README
 
 **单管理员 Linux 服务器运维面板，含 AI 助手**
 

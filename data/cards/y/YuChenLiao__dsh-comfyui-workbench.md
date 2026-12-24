@@ -1,6 +1,6 @@
 # YuChenLiao/dsh-comfyui-workbench
 
-⭐ 84 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
+⭐ 84 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/YuChenLiao/dsh-comfyui-workbench) · 个人维护 · 中文 README
 
 **让 AI Agent 通过 MCP 驱动 ComfyUI 的工作台**
 

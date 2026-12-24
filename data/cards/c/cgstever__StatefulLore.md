@@ -1,6 +1,6 @@
 # cgstever/StatefulLore
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cgstever/StatefulLore) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cgstever/StatefulLore) · 个人维护
 
 **SillyTavern 扩展：用有状态代码模块替换内置 lorebook**
 

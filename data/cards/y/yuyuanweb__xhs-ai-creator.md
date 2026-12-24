@@ -1,6 +1,6 @@
 # yuyuanweb/xhs-ai-creator
 
-⭐ 45 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/yuyuanweb/xhs-ai-creator) · 组织维护 · 中文 README
+⭐ 46 · JavaScript · 推送 2026-12-10 · [GitHub](https://github.com/yuyuanweb/xhs-ai-creator) · 组织维护 · 中文 README
 
 **面向开发者的 AI 小红书图文卡片创作工具教学项目**
 

@@ -1,10 +1,10 @@
 # EvotecIT/OfficeIMO
 
-⭐ 775 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
+⭐ 775 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**免费 .NET 库：无需 Office 即可读写转换办公与 PDF 文档**
+**免 COM 的 .NET Office/PDF 文档创建、读取、转换库，供开发者与 AI agent 调用**
 
-MIT 许可、不依赖 Microsoft Office 与 COM 的 .NET 文档处理库集合，覆盖 Word/Excel/PowerPoint/PDF/Visio/OneNote/邮件等 102 种格式与 379 条转换路线。使用方式包括 NuGet 包、PowerShell 模块 PSWriteOffice、officeimo 命令行工具、面向 AI agent 的 MCP 服务器、OfficeIMO Studio 桌面应用与浏览器工具。读取器可将文档转为文本/表格/分块供索引或 AI 管线使用，支持转换损失报告、内容安全检查、文档签名与 NativeAOT/WebAssembly 构建。
+一组 MIT 许可、纯托管代码的 .NET 库，用于创建、读取、编辑、转换和提取 Word、Excel、PowerPoint、PDF、Visio、OneNote、电子邮件、电子书等 102 种格式，含 379 条转换路由并输出转换损失报告。不依赖 Microsoft Office、COM 或原生依赖，可在 Windows/macOS/Linux 的应用、服务、容器中运行。提供 NuGet 包、PowerShell 模块（PSWriteOffice）、CLI 工具、MCP server、桌面应用（Windows/Linux）与浏览器端工具。文档读取器可将文件解析为文本、表格、元数据与分块，供索引或 AI 流水线使用；OCR 为可选 provider。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ MIT 许可、不依赖 Microsoft Office 与 COM 的 .NET 文档处理库集合�
 
 ## 能力要点
 
-- 102 种格式、379 条转换路线，转换返回损失报告并可设 Fail 策略
-- MIT 许可，纯托管代码，无需 Microsoft Office 或 COM，跨 Windows/macOS/Linux
-- 可作为 MCP 服务器供 AI agent 调用文档工具
-- 读取器输出文本、表格、元数据与带位置的分块，供搜索与 AI 管线使用
+- 102 种格式、379 条转换路由，转换报告说明目标格式无法承载的内容
+- 无需 Microsoft Office、COM 或原生依赖，支持 NativeAOT 与 WebAssembly
+- OfficeDocumentReader 输出带来源位置的文本/表格/分块，供检索与 AI 管线使用
+- 以 MCP server 形式向 Claude Code、Codex、VS Code、Cursor 暴露读取、搜索与转换
 
 ## 适用场景
 
-- 在 .NET 应用中生成和转换 Word/Excel/PPT/PDF 文档
-- 在服务器或容器中批量转换文档而无需安装 Office
-- 为 RAG/搜索索引批量提取文档文本与分块
-- 让 AI agent 通过 MCP 调用文档读取、搜索与转换
+- 在 .NET 应用中生成带主题样式的 Word/Excel/PowerPoint 报告并另存为 PDF
+- 批量转换文件夹中的文档并检查转换损失
+- 为检索或 AI 流水线把各类文档解析为分块文本
+- 通过 MCP 让编码代理调用文档读取与转换能力
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d4e576a77f9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d05386f42156` · [字段定义](../../DATASET.md)*

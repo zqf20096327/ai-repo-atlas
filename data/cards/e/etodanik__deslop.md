@@ -1,6 +1,6 @@
 # etodanik/deslop
 
-⭐ 58 · HTML · MIT · 推送 2026-11-17 · [GitHub](https://github.com/etodanik/deslop) · 个人维护
+⭐ 58 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/etodanik/deslop) · 个人维护
 
 **给 Claude 用的润色技能：去除 AI 腔调改写草稿**
 

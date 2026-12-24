@@ -1,6 +1,6 @@
 # zhangjinshuai0711/SIXU
 
-⭐ 3 · JavaScript · 推送 2026-11-10 · [GitHub](https://github.com/zhangjinshuai0711/SIXU) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 MCP 聊天客户端提供多阶段推理工作流编排的自托管服务**
 

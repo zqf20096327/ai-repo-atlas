@@ -1,6 +1,6 @@
 # townsendmerino/goinfer
 
-⭐ 32 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/townsendmerino/goinfer) · [官网](https://goinfer.dev) · 个人维护
+⭐ 32 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/townsendmerino/goinfer) · [官网](https://goinfer.dev) · 个人维护
 
 **纯 Go 实现的本地 LLM 推理库与服务，免 cgo 免 Python**
 

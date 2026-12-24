@@ -1,6 +1,6 @@
 # test-bit-sys/darja-nlp-kit
 
-⭐ 19 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/test-bit-sys/darja-nlp-kit) · [官网](https://test-bit-sys.github.io/darja-nlp-kit/) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/test-bit-sys/darja-nlp-kit) · [官网](https://test-bit-sys.github.io/darja-nlp-kit/) · 个人维护
 
 **面向阿尔及利亚开发者的确定性达里贾语 NLP 引擎与知识库工具包**
 

@@ -1,6 +1,6 @@
 # ArkaneFans/servllama
 
-⭐ 126 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ArkaneFans/servllama) · 组织维护 · 中文 README
+⭐ 127 · Dart · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ArkaneFans/servllama) · 组织维护 · 中文 README
 
 **安卓端统一接入本地与云端 LLM 的聊天应用**
 

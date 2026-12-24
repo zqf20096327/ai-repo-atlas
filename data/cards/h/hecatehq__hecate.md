@@ -1,6 +1,6 @@
 # hecatehq/hecate
 
-⭐ 25 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
 **面向个人操作者的 AI 工作区与运行时：统一管理模型、代理与审批**
 

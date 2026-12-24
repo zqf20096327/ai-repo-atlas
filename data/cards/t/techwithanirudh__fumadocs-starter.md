@@ -1,6 +1,6 @@
 # techwithanirudh/fumadocs-starter
 
-⭐ 67 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/techwithanirudh/fumadocs-starter) · [官网](https://fumadocsstarter.vercel.app) · 个人维护
+⭐ 66 · TypeScript · MIT · 推送 2026-04-10 · [GitHub](https://github.com/techwithanirudh/fumadocs-starter) · [官网](https://fumadocsstarter.vercel.app) · 个人维护
 
 **基于 Next.js 的 Fumadocs 文档站启动模板，含 AI 聊天功能**
 

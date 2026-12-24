@@ -1,6 +1,6 @@
 # P-bit-display/chiguo-tv
 
-⭐ 37 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/P-bit-display/chiguo-tv) · 个人维护 · 中文 README
+⭐ 38 · Shell · MIT · 推送 2026-12-12 · [GitHub](https://github.com/P-bit-display/chiguo-tv) · 个人维护 · 中文 README
 
 **红米/小米电视去广告调优方案：tvOS 风格桌面与家庭影音部署**
 

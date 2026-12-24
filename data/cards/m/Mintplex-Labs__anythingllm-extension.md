@@ -1,6 +1,6 @@
 # Mintplex-Labs/anythingllm-extension
 
-⭐ 250 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
+⭐ 251 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mintplex-Labs/anythingllm-extension) · [官网](https://anythingllm.com) · 组织维护
 
 **连接 AnythingLLM 的浏览器伴侣扩展：与任意页面对话**
 

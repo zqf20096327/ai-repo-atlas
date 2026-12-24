@@ -1,6 +1,6 @@
 # minorcell/mshare
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/minorcell/mshare) · [官网](https://share.minorcell.dev/mshare/) · 个人维护
 
 **把 AI agent 生成的 HTML 静态内容一键变为可分享的私有链接**
 

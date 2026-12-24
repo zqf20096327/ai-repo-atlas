@@ -1,10 +1,10 @@
 # wici-ai/inferssd
 
-⭐ 1,187 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
+⭐ 1,079 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
 
-**从 SSD 流式加载 MoE 专家，在内存不足时运行大模型**
+**从 SSD 流式加载 MoE 专家，本地运行超出内存/显存的大模型**
 
-基于 llama.cpp 构建的推理引擎，通过从 SSD 流式读取 MoE 专家权重，运行超出 RAM 或 VRAM 容量的 GGUF 模型，提供浏览器聊天界面与 OpenAI 兼容 API。列出经过测试的 GGUF 量化文件及基准测试数据。提供 macOS/Windows 桌面应用，命令行安装器在 Linux 上从源码构建，需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 CUDA/ROCm SDK；也提供免构建的 Docker 镜像。Apache-2.0 许可。
+基于 llama.cpp 的推理引擎，通过从 SSD 流式读取 MoE 专家权重，运行总参数量超出本机 RAM/VRAM 的模型；读取标准 GGUF 文件，提供浏览器聊天界面与 OpenAI 兼容 API。提供 macOS/Windows 桌面应用（WiCi Infer）与命令行安装脚本；Linux 从源码构建需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 CUDA/ROCm 工具包；NVIDIA GPU 的 Linux 环境可直接使用发布版 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 从 SSD 流式加载 MoE 专家，运行超过 RAM/VRAM 容量的模型
-- 使用标准 GGUF 文件，支持多种量化版本
-- 提供浏览器聊天界面与 OpenAI 兼容 API
-- macOS (Metal)、Windows (CUDA/Vulkan)、Linux (CUDA/ROCm/Vulkan) 多后端
+- 基于 llama.cpp 从 SSD 流式加载 MoE 专家权重
+- 使用标准 GGUF 文件，提供浏览器聊天与 OpenAI 兼容 API
+- 提供免终端的 macOS/Windows 桌面应用 WiCi Infer
+- Linux 提供 Docker 镜像，免构建运行
 
 ## 适用场景
 
-- 在内存有限的机器上运行超大 MoE 模型
-- 本地部署 OpenAI 兼容 API 供客户端调用
-- macOS/Windows 用户通过桌面应用免终端使用
+- 在内存不足的机器上本地运行大型 MoE 模型
+- 搭建本地 OpenAI 兼容 API 供其他客户端调用
+- 通过浏览器界面进行本地模型聊天
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L17: **Run models larger than your RAM or VRAM.** InferSSD builds on llama.cpp to run large mixture-of-experts (MoE) mod
-> L142: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt 
+> L69: # Or start the web UI and an OpenAI-compatible API at http://127.0.0.1:8080
+> L61: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt m
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d181f01cdc50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `97dced365523` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Tencent/LoopForge
 
-⭐ 7,106 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent/LoopForge) · [官网](https://loopforge.cn) · 组织维护 · 中文 README
+⭐ 7,090 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent/LoopForge) · [官网](https://loopforge.cn) · 组织维护 · 中文 README
 
 **自托管的编码 Agent 交付工作区：编排 CLI 与人工审批**
 

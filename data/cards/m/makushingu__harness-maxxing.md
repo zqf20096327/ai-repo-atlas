@@ -1,6 +1,6 @@
 # makushingu/harness-maxxing
 
-⭐ 478 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 个人维护
+⭐ 481 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 个人维护
 
 **自托管的 Claude Code 等 AI 编码代理控制室**
 

@@ -1,6 +1,6 @@
 # onebrain-ai/onebrain
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
 
 **给 AI 编码助手的持久记忆与技能扩展层**
 

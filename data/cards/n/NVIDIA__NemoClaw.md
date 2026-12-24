@@ -1,6 +1,6 @@
 # NVIDIA/NemoClaw
 
-⭐ 23,292 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
+⭐ 23,299 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
 
 **在 NVIDIA OpenShell 沙箱中安全运行 AI agent 的部署工具**
 

@@ -1,6 +1,6 @@
 # skegdb/skeg
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/skegdb/skeg) · [官网](https://skegdb.com) · 个人维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/skegdb/skeg) · [官网](https://skegdb.com) · 个人维护
 
 **面向多租户 RAG 场景的内存高效向量数据库**
 

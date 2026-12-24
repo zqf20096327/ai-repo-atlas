@@ -1,10 +1,10 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,142 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
+⭐ 5,149 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
-**开源 AI 项目精选清单：帮构建者找到模型、工具与基础设施**
+**开源 AI 项目精选清单：帮 AI 构建者快速找资源**
 
-一份按类别组织的开源 AI 项目目录，面向使用 AI 进行构建的开发者。条目覆盖深度学习框架、高性能计算库、多语言（Rust/Julia）ML 框架、NLP 与 Transformers、数据处理与存储等类别，每条附许可证与功能简述。收录标准涵盖许可证、公开可得性、采用度与可用性，目标是让读者无需翻找目录堆即可定位模型、库、工具、基础设施、数据集与学习资源，列表持续更新。
+面向使用 AI 进行构建的人群的开源项目策展清单，按核心框架与库、高性能计算、多语言 ML 框架（Rust/Julia）、NLP 与 Transformers、数据处理等章节组织条目，每条附一句能力描述与许可证信息。声明收录标准覆盖许可证、公开可得性、采用度与可用性，目标是帮读者找到模型、库、工具、基础设施、数据集与学习资源。每日更新，收录 PyTorch、JAX、Transformers、Pandas 等条目。
 
 ## 筛选速览
 
@@ -12,23 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按框架、计算库、NLP、数据处理等类别组织的策展清单
-- 收录条目有许可证、公开性、采用度与可用性的准入要求
-- 覆盖 PyTorch/JAX/Rust/Julia 等多生态条目并标注许可证
+- 按框架/计算/语言生态/NLP/数据处理等章节组织的策展清单
+- 条目附许可证信息（Apache-2.0/MIT/BSD 等）与收录资格标准
+- 覆盖多语言生态：PyTorch/JAX/TensorFlow、Rust（Burn/Candle/linfa）、Julia（Flux.jl/MLJ.jl）
+- 声明每日更新，附贡献指南与 X 账号
 
 ## 适用场景
 
-- 为 ML 项目选型时查找对应类别的开源库
-- 了解开源 AI 基础设施与工具生态的构成
-- 按许可证（Apache/MIT 等）筛选可用项目
+- 寻找可构建/训练/运行 AI 系统的开源库
+- 为技术选型按许可证与类别筛选开源 AI 项目
+- 了解 ML 生态中 Rust 与 Julia 等替代语言框架的分布
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0469f748bbab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `08882abe939e` · [字段定义](../../DATASET.md)*

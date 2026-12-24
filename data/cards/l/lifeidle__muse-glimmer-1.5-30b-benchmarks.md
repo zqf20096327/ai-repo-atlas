@@ -1,6 +1,6 @@
 # lifeidle/muse-glimmer-1.5-30b-benchmarks
 
-⭐ 37 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
+⭐ 37 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/lifeidle/muse-glimmer-1.5-30b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
 **Muse Glimmer 1.5 30B 本地推理的量化×硬件×引擎基准数据集**
 

@@ -1,6 +1,6 @@
 # deshmukhsheng74/koboldcpp
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/deshmukhsheng74/koboldcpp) · [官网](https://deshmukhsheng74.github.io/koboldcpp/) · 个人维护
+⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/deshmukhsheng74/koboldcpp) · [官网](https://deshmukhsheng74.github.io/koboldcpp/) · 个人维护
 
 **面向 Windows/Linux 本地用户与开发者的单文件 GGUF LLM 推理引擎**
 

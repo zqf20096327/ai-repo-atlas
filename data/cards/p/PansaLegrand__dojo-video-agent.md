@@ -1,6 +1,6 @@
 # PansaLegrand/dojo-video-agent
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PansaLegrand/dojo-video-agent) · [官网](https://github.com/PansaLegrand/dojo-video-engine) · 个人维护
 
 **本地运行的开源视频编辑器，AI 代理与你共享同一时间线**
 

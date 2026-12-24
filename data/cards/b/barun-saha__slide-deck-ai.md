@@ -1,6 +1,6 @@
 # barun-saha/slide-deck-ai
 
-⭐ 380 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
+⭐ 380 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
 
 **面向演示文稿创作者，用 LLM 生成并迭代 PowerPoint 幻灯片**
 

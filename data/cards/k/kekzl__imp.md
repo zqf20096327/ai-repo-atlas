@@ -1,6 +1,6 @@
 # kekzl/imp
 
-⭐ 80 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kekzl/imp) · 个人维护
+⭐ 80 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kekzl/imp) · 个人维护
 
 **在 NVIDIA Blackwell 显卡上私有运行大语言模型的推理引擎**
 

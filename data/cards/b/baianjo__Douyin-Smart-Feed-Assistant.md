@@ -1,6 +1,6 @@
 # baianjo/Douyin-Smart-Feed-Assistant
 
-⭐ 195 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/baianjo/Douyin-Smart-Feed-Assistant) · 个人维护 · 中文 README
+⭐ 196 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/baianjo/Douyin-Smart-Feed-Assistant) · 个人维护 · 中文 README
 
 **用 LLM 自动调教抖音推荐流的油猴脚本，面向普通用户**
 

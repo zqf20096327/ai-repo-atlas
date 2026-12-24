@@ -1,6 +1,6 @@
 # NVIDIA/NOCA
 
-⭐ 10,937 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
+⭐ 12,154 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
 
 **面向研究者的隔离环境 computer-use agent 实验工具包与 CLI**
 

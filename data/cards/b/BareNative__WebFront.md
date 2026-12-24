@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 55 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护
+⭐ 55 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护
 
 **面向 C++23 的 header-only UI 框架，支持 agent 经 MCP 构建 UI**
 

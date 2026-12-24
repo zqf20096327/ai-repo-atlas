@@ -1,6 +1,6 @@
 # noahgift/azure-ml-devops
 
-⭐ 20 · Python · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/azure-ml-devops) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=azure-ml-devops) · 个人维护
+⭐ 20 · Python · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/azure-ml-devops) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=azure-ml-devops) · 个人维护
 
 **ML 项目的 Azure DevOps 工作流脚手架教程**
 

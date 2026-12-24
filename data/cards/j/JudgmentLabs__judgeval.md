@@ -1,6 +1,6 @@
 # JudgmentLabs/judgeval
 
-⭐ 1,072 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
+⭐ 1,073 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/JudgmentLabs/judgeval) · [官网](https://judgmentlabs.ai/) · 组织维护
 
 **Agent 改进的 Python SDK：追踪与评测 LLM 应用**
 

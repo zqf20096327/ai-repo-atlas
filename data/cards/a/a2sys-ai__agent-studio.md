@@ -1,6 +1,6 @@
 # a2sys-ai/agent-studio
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/a2sys-ai/agent-studio) · [官网](https://a2sys.ai) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/a2sys-ai/agent-studio) · [官网](https://a2sys.ai) · 组织维护
 
 **给开发者评测与调试 AI agent 的自托管平台**
 

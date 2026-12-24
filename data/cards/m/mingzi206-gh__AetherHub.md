@@ -1,6 +1,6 @@
 # mingzi206-gh/AetherHub
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
 **跨平台 AI 算力编排与统一推理网关：纳管多引擎与云 GPU**
 

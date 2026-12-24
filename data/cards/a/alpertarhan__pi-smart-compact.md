@@ -1,6 +1,6 @@
 # alpertarhan/pi-smart-compact
 
-⭐ 41 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
+⭐ 41 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alpertarhan/pi-smart-compact) · [官网](https://www.npmjs.com/package/pi-smart-compact) · 个人维护
 
 **Pi Coding Agent 的有状态上下文压缩扩展：跨长会话追踪决策与未完成工作**
 

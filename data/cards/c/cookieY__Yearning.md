@@ -1,6 +1,6 @@
 # cookieY/Yearning
 
-⭐ 8,992 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/cookieY/Yearning) · [官网](https://v4.yearning.io/) · 组织维护 · 中文 README
+⭐ 8,996 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/cookieY/Yearning) · [官网](https://v4.yearning.io/) · 组织维护 · 中文 README
 
 **面向 DBA 与平台团队的 AI SQL 审核与数据库变更治理平台**
 

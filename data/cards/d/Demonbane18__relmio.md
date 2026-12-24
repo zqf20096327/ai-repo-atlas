@@ -1,6 +1,6 @@
 # Demonbane18/relmio
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
+⭐ 68 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
 **把 ChatGPT/Codex/SuperGrok 登录接入本地 n8n 的凭据编排向导**
 

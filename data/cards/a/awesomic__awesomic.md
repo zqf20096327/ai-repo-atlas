@@ -1,6 +1,6 @@
 # awesomic/awesomic
 
-⭐ 123 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awesomic/awesomic) · [官网](https://awesomic.com) · 组织维护
+⭐ 125 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/awesomic/awesomic) · [官网](https://awesomic.com) · 组织维护
 
 **团队自托管的 AI 工作区：把简报变成页面/应用/视频等交付物**
 

@@ -1,6 +1,6 @@
 # DiffoHQ/diffo
 
-⭐ 60 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DiffoHQ/diffo) · [官网](https://diffo.io) · 组织维护
+⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DiffoHQ/diffo) · [官网](https://diffo.io) · 组织维护
 
 **给开发者审查 AI agent 所写代码的本地实时 diff 评审工具**
 

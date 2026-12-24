@@ -1,6 +1,6 @@
 # gal-a/qikly
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
 
 **从验收标准生成测试套件的 Python 测试工具，以 MCP 供编码代理使用**
 

@@ -1,6 +1,6 @@
 # Shaitrish/rupok
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
 
 **面向教师的开源智能白板，内置自有 AI 与 MCP 桥接**
 

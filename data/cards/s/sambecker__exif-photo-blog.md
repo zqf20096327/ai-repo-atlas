@@ -1,6 +1,6 @@
 # sambecker/exif-photo-blog
 
-⭐ 1,734 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/sambecker/exif-photo-blog) · [官网](https://photos.sambecker.com) · 个人维护
+⭐ 1,733 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/sambecker/exif-photo-blog) · [官网](https://photos.sambecker.com) · 个人维护
 
 **摄影师自托管照片博客：展示照片并报告每张的 EXIF 参数**
 

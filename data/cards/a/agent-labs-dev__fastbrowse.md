@@ -1,6 +1,6 @@
 # agent-labs-dev/fastbrowse
 
-⭐ 240 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
+⭐ 240 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/agent-labs-dev/fastbrowse) · [官网](fastbrowse.ai) · 组织维护
 
 **给 Agent 接浏览器的工具：LLM 驱动页面操作并逐句引用出处**
 

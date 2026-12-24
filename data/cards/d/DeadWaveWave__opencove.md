@@ -1,6 +1,6 @@
 # DeadWaveWave/opencove
 
-⭐ 1,683 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DeadWaveWave/opencove) · 组织维护 · 中文 README
+⭐ 1,685 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DeadWaveWave/opencove) · 组织维护 · 中文 README
 
 **把 AI 编码 agent、终端、任务和笔记放在同一无限画布的工作台**
 

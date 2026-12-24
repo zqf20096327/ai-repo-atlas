@@ -1,10 +1,10 @@
 # yurijmikhalevich/rclip
 
-⭐ 1,116 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
+⭐ 1,119 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yurijmikhalevich/rclip) · 个人维护
 
-**本地离线的终端图像搜索工具：自然语言或示例图找图**
+**终端本地离线图像搜索工具：自然语言或示例图找图**
 
-rclip 是一个命令行图像搜索工具，对当前目录及子目录建立本地索引，支持自然语言查询、以图搜图，以及文本与图像查询的加减和权重组合。模型在本地运行，索引保存在本机，不将图片上传；支持通过 SSH 在无头服务器上使用，结果可经 --json 或管道输出给 Unix 工具与脚本。提供交互式终端 UI（需 Kitty 图形协议的终端）。首跑需为目录建索引，后续仅增量索引。
+命令行图像搜索工具，用 CLIP 类模型对本地文件夹建索引，支持自然语言文本查询、以图搜图，以及文本与图像查询的加减组合和权重前缀。模型与索引均在本地运行，无需上传或导入照片库，可在 SSH/headless 服务器上使用。结果以评分列表、JSON（--json）或交互式 UI（依赖 Kitty 图形协议的终端）输出，可管道接入 xargs、feh 等 Unix 工具。首次运行需索引全部图片，耗时随图片量与硬件而异；后续只索引新增或变更图片。提供 apt/dnf/zypper/brew/scoop/snap/cargo/PyPI 等多渠道安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ rclip 是一个命令行图像搜索工具，对当前目录及子目录建立�
 
 ## 能力要点
 
-- 自然语言查询与以图搜图，可组合加减及权重前缀
-- 本地模型与本地索引，不经云端、不需导入图片库
-- --json 输出与 -0/-f 管道模式，可接入 xargs、feh 等工具
-- 提供 Agent Skill 供 Claude Code 等代理调用
+- 自然语言、示例图或两者组合（加减与权重前缀）的查询方式
+- 模型与索引全本地运行，支持 SSH 与 NAS 场景
+- --json 输出供脚本与 AI agent 调用，另提供 Agent Skills 安装
+- 交互式 UI 支持网格浏览、预览、复制与下载
 
 ## 适用场景
 
-- 在本地照片文件夹中用自然语言直接搜图
-- 通过 SSH 在 NAS 或无头服务器上检索图片
-- 在脚本或 AI 代理中以 JSON 方式调用图像搜索
+- 在本地照片文件夹中用自然语言找图
+- 通过 SSH 在 NAS/无头服务器上检索图片
+- 脚本中将搜索结果管道给 xargs/feh 等工具处理
+- 让 AI agent 通过 skill 调用图像搜索
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ rclip 是一个命令行图像搜索工具，对当前目录及子目录建立�
 ## 证据(README 行号)
 
 > L5: Search any folder by what its images contain. Use natural language, an example image, or both – without tagging, upl
-> L26: - **Built for the terminal.** Use it over SSH on a headless server, pipe results into `xargs` or `feh`, or call it 
-> L153: To teach your AI agent to use rclip, install its skill. In Claude Code:
+> L7: **Runs on your machine. Works over SSH. Pipes into Unix tools.**
+> L25: - **Nothing leaves your machine.** Unlike cloud photo search, the model runs locally and the index stays on your co
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cc1f8b5c9e83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c42978eb86d1` · [字段定义](../../DATASET.md)*

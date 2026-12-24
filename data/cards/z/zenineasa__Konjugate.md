@@ -1,6 +1,6 @@
 # zenineasa/Konjugate
 
-⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
 
 **把动力系统画成图并用 C++ 引擎仿真的桌面/浏览器应用**
 

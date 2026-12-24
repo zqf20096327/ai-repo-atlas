@@ -1,6 +1,6 @@
 # DeployNet552/privategpt
 
-⭐ 51 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/DeployNet552/privategpt) · [官网](https://deploynet552.github.io/privategpt/) · 组织维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DeployNet552/privategpt) · [官网](https://deploynet552.github.io/privategpt/) · 组织维护
 
 **Windows 本地文档问答工具，数据不出本机**
 

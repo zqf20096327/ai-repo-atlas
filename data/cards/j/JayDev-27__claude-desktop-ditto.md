@@ -1,6 +1,6 @@
 # JayDev-27/claude-desktop-ditto
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JayDev-27/claude-desktop-ditto) · [官网](https://jaydev-27.github.io/claude-desktop-ditto/) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JayDev-27/claude-desktop-ditto) · [官网](https://jaydev-27.github.io/claude-desktop-ditto/) · 个人维护
 
 **macOS 桌面工作区：本地/自有模型聊天并在项目中运行五种编码 Agent**
 

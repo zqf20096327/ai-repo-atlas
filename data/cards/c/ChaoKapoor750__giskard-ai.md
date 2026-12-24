@@ -1,6 +1,6 @@
 # ChaoKapoor750/giskard-ai
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ChaoKapoor750/giskard-ai) · [官网](https://chaokapoor750.github.io/giskard-ai/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoKapoor750/giskard-ai) · [官网](https://chaokapoor750.github.io/giskard-ai/) · 个人维护
 
 **Giskard AI 的 Windows 参考页：ML 模型偏见与安全测试平台介绍**
 

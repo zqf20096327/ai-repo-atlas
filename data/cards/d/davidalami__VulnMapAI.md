@@ -1,6 +1,6 @@
 # davidalami/VulnMapAI
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/davidalami/VulnMapAI) · 个人维护
 
 **给渗透测试者的 nmap+LLM 漏洞扫描与报告工具**
 

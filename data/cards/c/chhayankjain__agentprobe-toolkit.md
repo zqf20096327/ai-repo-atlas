@@ -1,6 +1,6 @@
 # chhayankjain/agentprobe-toolkit
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chhayankjain/agentprobe-toolkit) · [官网](https://agentprobe-toolkit.pages.dev/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chhayankjain/agentprobe-toolkit) · [官网](https://agentprobe-toolkit.pages.dev/) · 个人维护
 
 **给 LLM agent 做工具故障注入测试的 pytest 工具包**
 

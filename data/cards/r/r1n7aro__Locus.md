@@ -1,6 +1,6 @@
 # r1n7aro/Locus
 
-⭐ 765 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/r1n7aro/Locus) · 组织维护 · 中文 README
+⭐ 763 · Rust · GPL-3.0 · 推送 2026-11-05 · [GitHub](https://github.com/r1n7aro/Locus) · 组织维护 · 中文 README
 
 **开源 Unity 开发 AI Agent：在编辑器内写代码与改资源**
 

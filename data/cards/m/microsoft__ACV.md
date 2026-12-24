@@ -1,6 +1,6 @@
 # microsoft/ACV
 
-⭐ 48 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/microsoft/ACV) · 组织维护
+⭐ 48 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/ACV) · 组织维护
 
 **微软自主计算愿景研究集合：LLM agent 驱动系统自管理**
 

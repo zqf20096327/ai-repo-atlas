@@ -1,6 +1,6 @@
 # JosssphZhou/poki
 
-⭐ 2,911 · Swift · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护 · 中文 README
+⭐ 2,930 · Swift · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/JosssphZhou/poki) · [官网](https://poki.bot) · 个人维护 · 中文 README
 
 **在 iPhone 上直接操作的 GUI agent 应用，代用户点击输入滑动**
 

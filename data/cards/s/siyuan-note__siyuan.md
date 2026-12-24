@@ -1,10 +1,10 @@
 # siyuan-note/siyuan
 
-⭐ 47,806 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/siyuan-note/siyuan) · [官网](https://b3log.org/siyuan) · 组织维护 · 中文 README
+⭐ 47,823 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/siyuan-note/siyuan) · [官网](https://b3log.org/siyuan) · 组织维护 · 中文 README
 
-**自托管隐私优先的知识管理空间，人与 AI 智能体协作**
+**让个人与 AI 智能体协作记录知识的自托管笔记工作空间**
 
-SiYuan 是一个隐私优先的个人知识管理系统，支持块级引用与 Markdown 所见即所得编辑。功能涵盖双向链接、SQL 查询嵌入、数据库表格视图、闪卡间隔重复、PDF 标注、OCR、AI 写作与问答（经 OpenAI API）、多端应用与 Docker 服务器部署。桌面/移动端通过应用市场或安装包分发，Docker 部署支持 PUID/PGID 权限、OIDC 认证与 NGINX 反代，但服务器模式限制为仅浏览器访问且不支持 PDF/HTML/Word 导出。部分功能仅对付费成员开放。
+思源笔记是隐私优先的个人知识管理系统，支持块级引用与双向链接、Markdown 所见即所得编辑、SQL 查询嵌入、数据库视图、闪卡间隔重复、PDF 标注与 Tesseract OCR。AI 能力通过 OpenAI API 提供写作与问答聊天，标签中含 mcp 与 ai-agent，描述称人与智能体在此协作。提供桌面/移动应用与 Docker/Kubernetes 自托管部署；多数功能免费，部分功能仅付费会员可用。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ SiYuan 是一个隐私优先的个人知识管理系统，支持块级引用与 
 
 ## 能力要点
 
-- 块级引用与双向链接的 Markdown 所见即所得编辑
-- 经 OpenAI API 的 AI 写作与问答聊天
-- Docker/Compose/Kubernetes 部署，支持 OIDC 认证
-- Android/iOS/HarmonyOS App 与社区插件市场
+- 块级引用、双向链接与百万字文档所见即所得编辑
+- 通过 OpenAI API 提供 AI 写作与问答聊天
+- 支持 Docker/Kubernetes 自托管与 Android/iOS/HarmonyOS 应用
+- 提供 API 与社区插件市场
 
 ## 适用场景
 
-- 自托管搭建个人知识库并做块级双链管理
-- 在笔记中调用 AI 进行写作与问答
-- 团队在服务器上以 Docker 部署协作文档空间
-- 用闪卡做间隔重复记忆
+- 搭建自托管的个人知识库并做块级双向链接管理
+- 在笔记中用 AI 辅助写作和问答
+- 通过 Docker 在服务器上部署私有知识工作空间
+- 用数据库视图和闪卡组织资料与记忆复习
 
 ## 场景标签
 
@@ -44,9 +44,9 @@ SiYuan 是一个隐私优先的个人知识管理系统，支持块级引用与 
 
 ## 证据(README 行号)
 
-> L20: SiYuan is a privacy-first personal knowledge management system, supporting fine-grained block-level reference and M
-> L55: - AI writing and Q/A chat via OpenAI API
-> L61: - Docker deployment
+> L22: SiYuan is a privacy-first personal knowledge management system, supporting fine-grained block-level reference and M
+> L57: - AI writing and Q/A chat via OpenAI API
+> L63: - Docker deployment
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `1cb34d117ce3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `98ff200d6e85` · [字段定义](../../DATASET.md)*

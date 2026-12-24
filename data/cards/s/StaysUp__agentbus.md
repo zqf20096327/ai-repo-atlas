@@ -1,10 +1,10 @@
 # StaysUp/agentbus
 
-⭐ 794 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
+⭐ 794 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**编码 Agent 的跨厂商中间件：统一网关记录每次模型调用与成本**
+**给编码 agent 的跨厂商网关：记录每次模型调用与成本**
 
-运行用户已有的编码 Agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型），位于它们与模型厂商之间，记录每一步、每次模型调用及其成本。Agent 之间可互相提问、交接任务、互检工作，地图实时展示调用关系。提供 Direct/Copy/Sandbox 三种信任模式，Copy/Sandbox 模式下代码改动须经 Review 与 Apply 才落到原目录；全部会话、调用记录与密钥保留在本机数据目录。以 Go 编写的二进制分发，含浏览器 Cockpit 与 OpenAPI 契约。
+AgentBus 是一个本地运行的中间件/网关，位于用户已有的编码 agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型）与模型厂商之间，记录每一步模型调用的完整请求、回复与成本。支持 agent 之间互发消息与委派任务（如 Claude 调 Codex 检查工作），提供 Direct/Copy/Sandbox 三种信任模式控制 agent 对文件夹的写入权限，改动经 Review 后 Apply。数据与密钥保存在本机。提供 cockpit 界面、OpenAPI 合约与 systemd 多机 runner。限制：不支持 Windows；Ubuntu 24.04 需额外 AppArmor profile。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨厂商 Agent 互调：一个 Agent 可向其他厂商 Agent 提问、派任务或请其复核
 - 记录每次模型调用的完整请求、回复与成本
-- Copy/Sandbox 模式：改动仅写入副本，经 Review/Apply 才进入原代码
-- OpenAPI 3.1 自描述 API，Agent 也可将其作为工具操作 AgentBus
+- 跨厂商 agent 协作：同一会话内 agent 可互相提问、委派任务与检查工作
+- Direct/Copy/Sandbox 三模式控制 agent 写入权限，代码改动经 Review/Apply
+- cockpit 与 API 随安装附带，多机 runner 可用 systemd 常驻
 
 ## 适用场景
 
-- 在一处集中查看多个编码 Agent 的调用与花费
-- 让 Claude 与 Codex 在同一会话中协作互检
-- 以副本+审核机制限制 Agent 对代码目录的直接修改
+- 集中查看多个编码 agent 的模型调用与开销
+- 让不同厂商的 agent 在同一会话中协作与互检
+- 用 Copy/Sandbox 模式让 agent 改动不直接落盘、可控回滚
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L17: AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
 > L18: OpenRouter model. It sits between them and the model vendors, and it records every step.
-> L25: - **You see every model call** and what it cost: exactly what each model was sent, piece by piece,
+> L113: Everything the cockpit does goes through one API, and every agent gets it as a tool. An agent can
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2c795528ec3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `892187a24072` · [字段定义](../../DATASET.md)*

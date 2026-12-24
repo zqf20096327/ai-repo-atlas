@@ -1,6 +1,6 @@
 # Mattral/rlpost
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
 
 **从零做 LLM 后训练的 Python 库：SFT/奖励模型/PPO/DPO**
 

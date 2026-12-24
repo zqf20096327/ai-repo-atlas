@@ -1,6 +1,6 @@
 # spaxe-dev/zen-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/spaxe-dev/zen-mcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/spaxe-dev/zen-mcp) · 个人维护
 
 **让 MCP 客户端里的 AI agent 在 Zen Browser 中做后台研究**
 

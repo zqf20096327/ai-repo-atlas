@@ -1,6 +1,6 @@
 # FusionBrainLab/gigaevo-core
 
-⭐ 131 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FusionBrainLab/gigaevo-core) · [官网](https://airi-institute.github.io/gigaevo-cover/) · 组织维护
+⭐ 132 · Python · MIT · 推送 2026-08-17 · [GitHub](https://github.com/FusionBrainLab/gigaevo-core) · [官网](https://airi-institute.github.io/gigaevo-cover/) · 组织维护
 
 **用 LLM 做变异算子的进化算法框架，自动迭代改进程序**
 

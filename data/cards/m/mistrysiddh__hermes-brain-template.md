@@ -1,6 +1,6 @@
 # mistrysiddh/hermes-brain-template
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mistrysiddh/hermes-brain-template) · [官网](https://discord.gg/eNntssrQVr) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mistrysiddh/hermes-brain-template) · [官网](https://discord.gg/eNntssrQVr) · 个人维护
 
 **给 Hermes/OpenClaw agent 配套的 Obsidian 记忆库模板**
 

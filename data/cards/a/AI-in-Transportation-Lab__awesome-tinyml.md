@@ -1,6 +1,6 @@
 # AI-in-Transportation-Lab/awesome-tinyml
 
-⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
+⭐ 158 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AI-in-Transportation-Lab/awesome-tinyml) · [官网](https://dl.acm.org/doi/10.1145/3776588) · 组织维护
 
 **面向边缘部署研究者的 TinyML 资源清单（86 篇论文+库+教程）**
 

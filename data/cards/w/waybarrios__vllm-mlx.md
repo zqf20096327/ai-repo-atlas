@@ -1,6 +1,6 @@
 # waybarrios/vllm-mlx
 
-⭐ 1,679 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/waybarrios/vllm-mlx) · [官网](https://vllm-mlx.is-a.dev/) · 个人维护
+⭐ 1,681 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/waybarrios/vllm-mlx) · [官网](https://vllm-mlx.is-a.dev/) · 个人维护
 
 **给 Apple Silicon 用户提供兼容 OpenAI/Anthropic API 的本地推理服务器**
 

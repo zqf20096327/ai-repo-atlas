@@ -1,6 +1,6 @@
 # adamrdrew/TakeNote
 
-⭐ 21 · Swift · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/adamrdrew/TakeNote) · 个人维护
+⭐ 20 · Swift · NOASSERTION · 推送 2026-10-27 · [GitHub](https://github.com/adamrdrew/TakeNote) · 个人维护
 
 **macOS/iOS/visionOS 的 Markdown 笔记应用，AI 功能由 Apple Intelligence 端侧提供**
 

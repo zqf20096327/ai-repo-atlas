@@ -1,6 +1,6 @@
 # introfini/ZotSeek
 
-⭐ 252 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
+⭐ 253 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
 
 **Zotero 本地语义检索插件，内置供 AI agent 的 MCP 服务器**
 

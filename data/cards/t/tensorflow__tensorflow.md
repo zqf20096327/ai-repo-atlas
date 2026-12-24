@@ -1,6 +1,6 @@
 # tensorflow/tensorflow
 
-⭐ 200,262 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tensorflow/tensorflow) · [官网](https://tensorflow.org) · 组织维护
+⭐ 200,247 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tensorflow/tensorflow) · [官网](https://tensorflow.org) · 组织维护
 
 **面向研究者与开发者的端到端开源机器学习平台**
 

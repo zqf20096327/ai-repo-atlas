@@ -1,6 +1,6 @@
 # Faez-B/openAI-integration
 
-⭐ 17 · Vue · 推送 2026-09-14 · [GitHub](https://github.com/Faez-B/openAI-integration) · [官网](https://open-ai-integration.vercel.app) · 个人维护
+⭐ 17 · Vue · 推送 2026-12-24 · [GitHub](https://github.com/Faez-B/openAI-integration) · [官网](https://open-ai-integration.vercel.app) · 个人维护
 
 **Nuxt 3 集成 OpenAI API 的演示 Web 应用**
 

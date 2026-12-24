@@ -1,6 +1,6 @@
 # MrVempiree/Aureluis-Ai
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MrVempiree/Aureluis-Ai) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MrVempiree/Aureluis-Ai) · 个人维护
 
 **自托管 Telegram AI 机器人：多提供商回退的编程与防御安全助手**
 

@@ -1,6 +1,6 @@
 # Audrey-cn/agent-dispatch
 
-⭐ 311 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
+⭐ 371 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
 
 **给多模型用户的本机网关：统一接入、修复参数、断点续传**
 

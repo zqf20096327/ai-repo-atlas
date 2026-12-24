@@ -1,6 +1,6 @@
 # cleanunicorn/drove
 
-⭐ 11 · Python · 推送 2026-12-23 · [GitHub](https://github.com/cleanunicorn/drove) · 个人维护
+⭐ 11 · Python · 推送 2026-12-24 · [GitHub](https://github.com/cleanunicorn/drove) · 个人维护
 
 **本地 GGUF/MLX 模型管理器：统一 OpenAI 兼容端点与按需唤醒**
 

@@ -1,6 +1,6 @@
 # lettidude/LiveActionAOV
 
-⭐ 77 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lettidude/LiveActionAOV) · [官网](https://youtu.be/HnosSnK1MKs) · 个人维护
+⭐ 77 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lettidude/LiveActionAOV) · [官网](https://youtu.be/HnosSnK1MKs) · 个人维护
 
 **给 VFX 合成师从实拍镜头生成 Nuke 可用 AOV 通道的本地工具**
 

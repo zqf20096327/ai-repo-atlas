@@ -1,6 +1,6 @@
 # wquguru/fde-handbook-zh
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/wquguru/fde-handbook-zh) · [官网](https://wquguru.github.io/fde-handbook-zh/) · 个人维护 · 中文 README
+⭐ 5 · HTML · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/wquguru/fde-handbook-zh) · [官网](https://wquguru.github.io/fde-handbook-zh/) · 个人维护 · 中文 README
 
 **把 AI agent 落地企业的方法论中文手册，面向 FDE**
 

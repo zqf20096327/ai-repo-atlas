@@ -1,6 +1,6 @@
 # madcodeorg/nota
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/madcodeorg/nota) · [官网](https://thenota.app) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/madcodeorg/nota) · [官网](https://thenota.app) · 组织维护
 
 **本地优先的笔记/白板/会议转写桌面工作区**
 

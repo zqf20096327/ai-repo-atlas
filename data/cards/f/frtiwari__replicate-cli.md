@@ -1,6 +1,6 @@
 # frtiwari/replicate-cli
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/frtiwari/replicate-cli) · [官网](https://frtiwari.github.io/replicate-cli/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/frtiwari/replicate-cli) · [官网](https://frtiwari.github.io/replicate-cli/) · 个人维护
 
 **在终端运行 Replicate 模型预测并流式输出的 CLI 客户端**
 

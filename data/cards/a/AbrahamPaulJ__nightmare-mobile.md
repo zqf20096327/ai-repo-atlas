@@ -1,6 +1,6 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 514 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
+⭐ 522 · Kotlin · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
 **安卓端侧图像/视频/音乐生成的节点图应用，跑在骁龙 NPU**
 

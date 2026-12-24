@@ -1,6 +1,6 @@
 # Player-YN/BrowserKitten
 
-⭐ 1,105 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Player-YN/BrowserKitten) · 个人维护 · 中文 README
+⭐ 970 · JavaScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/Player-YN/BrowserKitten) · 个人维护 · 中文 README
 
 **Chrome 侧边栏浏览器 Agent：读登录页、执行操作、本地跟进**
 

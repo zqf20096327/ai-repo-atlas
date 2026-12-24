@@ -1,6 +1,6 @@
 # aldevvv/aestry
 
-⭐ 6 · TypeScript · 推送 2026-11-21 · [GitHub](https://github.com/aldevvv/aestry) · [官网](https://mhdalif.id/projects/aestry) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给开发者本地生成应用图标、Logo 和 OG 图片的自托管 AI 工作室**
 

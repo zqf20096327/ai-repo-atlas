@@ -1,6 +1,6 @@
 # dreamshiftdev/dreamshift
 
-⭐ 393 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
+⭐ 435 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
 **自托管后台 AI agent 运行环境：让代理完成任务后只回报需人工处理的部分**
 

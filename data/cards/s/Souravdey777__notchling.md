@@ -1,6 +1,6 @@
 # Souravdey777/notchling
 
-⭐ 289 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
+⭐ 305 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Souravdey777/notchling) · [官网](https://notchling.souravdey.space) · 个人维护
 
 **住在 Mac 刘海里的开源桌面小生物：监控 AI 编码会话、代操作电脑并语音输入**
 

@@ -1,6 +1,6 @@
 # condrdev/condr
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护 · 中文 README
+⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护 · 中文 README
 
 **一窗运行管理多个编码 agent 的本地/远程终端工作区**
 

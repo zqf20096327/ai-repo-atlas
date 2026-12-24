@@ -1,6 +1,6 @@
 # emrealtindag/ai-path
 
-⭐ 485 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
+⭐ 563 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
 
 **从数学到自主飞行的无人机工程自学习课程**
 

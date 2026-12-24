@@ -1,6 +1,6 @@
 # pieria-art/Pieria
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
 
 **自托管的数字画框系统：把电视/显示器/墨水屏变成博物馆展墙**
 

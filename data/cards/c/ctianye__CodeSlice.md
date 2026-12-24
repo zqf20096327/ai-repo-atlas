@@ -1,6 +1,6 @@
 # ctianye/CodeSlice
 
-⭐ 26 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ctianye/CodeSlice) · [官网](https://github.com/ctianye/CodeSlice/releases/latest) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/ctianye/CodeSlice) · [官网](https://github.com/ctianye/CodeSlice/releases/latest) · 个人维护 · 中文 README
 
 **本地优先的 AI 代码阅读桌面应用，回答附源码引用**
 

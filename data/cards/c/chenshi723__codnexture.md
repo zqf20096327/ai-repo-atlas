@@ -1,6 +1,6 @@
 # chenshi723/codnexture
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/chenshi723/codnexture) · [官网](https://chenshi723.github.io/codnexture/) · 个人维护 · 中文 README
+⭐ 6 · HTML · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chenshi723/codnexture) · [官网](https://chenshi723.github.io/codnexture/) · 个人维护 · 中文 README
 
 **Android 手机免 Root 本地 AI 编程工作站（Codex 客户端）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

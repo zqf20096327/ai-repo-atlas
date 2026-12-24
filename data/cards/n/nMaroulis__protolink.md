@@ -1,6 +1,6 @@
 # nMaroulis/protolink
 
-⭐ 85 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
 **以 A2A 通信为核心的 Python 多智能体框架**
 

@@ -1,6 +1,6 @@
 # TAJD/projektor
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
+⭐ 70 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/TAJD/projektor) · [官网](https://projektor-demo.tajdickson.workers.dev) · 个人维护
 
 **给 AI agent 与人类共用的问题追踪器与 wiki，MCP 原生、自托管**
 

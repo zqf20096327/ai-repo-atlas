@@ -1,6 +1,6 @@
 # federicolaterra/knemora
 
-⭐ 28 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/federicolaterra/knemora) · [官网](https://knemora.space) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/federicolaterra/knemora) · [官网](https://knemora.space) · 个人维护
 
 **本地优先的 AI 第二大脑：把文档编译成知识图谱并带引用作答**
 

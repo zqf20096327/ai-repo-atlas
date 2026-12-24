@@ -1,6 +1,6 @@
 # simstudioai/sim
 
-⭐ 30,361 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/simstudioai/sim) · [官网](https://www.sim.ai) · 组织维护
+⭐ 30,367 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/simstudioai/sim) · [官网](https://www.sim.ai) · 组织维护
 
 **将企业工作流转化为后台 AI agent 的平台**
 

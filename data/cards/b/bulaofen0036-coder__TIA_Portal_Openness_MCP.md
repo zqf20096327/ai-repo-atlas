@@ -1,6 +1,6 @@
 # bulaofen0036-coder/TIA_Portal_Openness_MCP
 
-⭐ 544 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) · [官网](https://aeenhance.com) · 个人维护 · 中文 README
+⭐ 549 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bulaofen0036-coder/TIA_Portal_Openness_MCP) · [官网](https://aeenhance.com) · 个人维护 · 中文 README
 
 **用 MCP 客户端驱动西门子 TIA Portal 自动生成与诊断 PLC/HMI 工程**
 

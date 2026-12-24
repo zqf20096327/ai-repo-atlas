@@ -1,6 +1,6 @@
 # ChaoTeam861/bentoml
 
-⭐ 61 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ChaoTeam861/bentoml) · [官网](https://chaoteam861.github.io/bentoml/) · 组织维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoTeam861/bentoml) · [官网](https://chaoteam861.github.io/bentoml/) · 组织维护
 
 **面向后端工程师的 Python 模型服务与部署框架参考页**
 

@@ -1,6 +1,6 @@
 # llm4s/llm4s
 
-⭐ 300 · Scala · MIT · 推送 2026-12-23 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
+⭐ 301 · Scala · MIT · 推送 2026-12-24 · [GitHub](https://github.com/llm4s/llm4s) · [官网](https://llm4s.org) · 组织维护
 
 **Scala/JVM 开发者构建 LLM 应用的统一工具包**
 

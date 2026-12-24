@@ -1,10 +1,10 @@
 # jonwiggins/optio
 
-⭐ 1,166 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
+⭐ 1,166 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jonwiggins/optio) · [官网](https://optio.host/) · 个人维护
 
-**AI agent 集群的自托管工作流编排平台**
+**自托管编排平台：把 issue 变 PR，统一运行 AI agent 工作**
 
-自托管的 agent 工作流编排层：将 issue 转为 PR、跟踪 CI 与审查变更，在 Kubernetes 或自有机器上运行编码 agent、自动化任务与交互式会话。提供 15 种触发方式（手动、定时、webhook、GitHub/Linear/PagerDuty 等事件）、多种 agent 运行时选择、持久化 agent 与 agent 间消息 API。以 git clone + 本地 Kubernetes 脚本部署，生产环境用 Helm chart。自带 iOS/Android 原生客户端，会话共享链接可设过期与撤销。自托管不含模型服务本身。
+Optio 是一个自托管的 agent 工作编排平台，运行在 Kubernetes 或用户自有机器上。它把 GitHub/Linear/Jira 等工单与事件转成 agent 任务，产出 PR 并跟踪 CI 与审查；支持 15 种触发方式（手动、定时、webhook、Slack、PagerDuty 等）、持久化 agent 收件箱、agent 间协作 API、会话终端与分享。提供 SwiftUI iOS 与 Jetpack Compose Android 客户端，通过 git clone 加 setup 脚本本地部署，生产环境用 Helm。自托管不含模型服务，agent 仍访问外部 provider。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 15 种触发类型（手动/定时/webhook/GitHub/Slack/PagerDuty 等）
-- 支持 Claude Code、Codex、Copilot、Gemini、Cursor 等多种 agent 运行时
-- Kubernetes worktree 执行与 Optio Local 机器配对两种运行方式
-- Helm 部署支持托管 PostgreSQL/Redis 与副本伸缩
+- 15 种触发类型，覆盖工单、事件、定时与 webhook
+- 支持 Claude Code、Codex、Copilot、Gemini、Cursor、OpenCode 等多种 agent 运行时
+- Kubernetes worktree 执行与 Optio Local 本地机器配对两种运行方式
+- iOS/Android 原生客户端，含小组件、Live Activity 与会话控制
 
 ## 适用场景
 
-- 把 issue 自动流转成 PR 并跟踪 CI 与审查
-- 定时运行依赖更新与日报任务
-- 接收 PagerDuty/Sentry 告警后由 agent 排查故障
-- 通过 Slack 处理工程问题与支持升级
+- 把仓库 issue 自动转成 pull request 并跟踪 CI 修复
+- 对 PagerDuty/Sentry 告警事件自动调查失败部署
+- 定时执行依赖更新、日报与 shell 检查
+- 在手机上查看、回复和调度团队 agent 会话
 
 ## 场景标签
 
-`工作流自动化` `编码 Agent` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  Build a self-hosted AI software factory with Optio. Turn issues into pull requests, track CI checks and review chan
-> L104: Optio is the orchestration layer you host. Agents still communicate with the model providers and external tools yo
+> L16: Choose **Claude Code, OpenAI Codex, GitHub Copilot, Google Gemini, Cursor, OpenCode, Pi, or OpenClaw**—or run a pla
+> L106: Optio is the orchestration layer you host. Agents still communicate with the model providers and external tools yo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `364cfc0a4a96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99003ca32545` · [字段定义](../../DATASET.md)*

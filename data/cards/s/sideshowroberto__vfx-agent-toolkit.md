@@ -1,6 +1,6 @@
 # sideshowroberto/vfx-agent-toolkit
 
-⭐ 26 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sideshowroberto/vfx-agent-toolkit) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/sideshowroberto/vfx-agent-toolkit) · 个人维护
 
 **给 VFX 制作人员的 Claude Code 插件与 MCP 连接器合集**
 

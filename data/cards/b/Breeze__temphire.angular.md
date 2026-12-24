@@ -1,6 +1,6 @@
 # Breeze/temphire.angular
 
-⭐ 31 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/Breeze/temphire.angular) · 组织维护
+⭐ 31 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/Breeze/temphire.angular) · 组织维护
 
 **基于 Angular+Breeze+.NET 的业务应用参考实现，含 MCP AI 助手**
 

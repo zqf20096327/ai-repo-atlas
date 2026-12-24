@@ -1,6 +1,6 @@
 # Hub-app85/baseten
 
-⭐ 43 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Hub-app85/baseten) · [官网](https://hub-app85.github.io/baseten/) · 个人维护
+⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Hub-app85/baseten) · [官网](https://hub-app85.github.io/baseten/) · 个人维护
 
 **Baseten 模型推理平台的 Windows 参考页与使用访谈**
 

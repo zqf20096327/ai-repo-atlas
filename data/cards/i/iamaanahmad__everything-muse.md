@@ -1,6 +1,6 @@
 # iamaanahmad/everything-muse
 
-⭐ 75 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/iamaanahmad/everything-muse) · [官网](https://muse.ai/) · 个人维护
+⭐ 79 · MIT · 推送 2026-12-17 · [GitHub](https://github.com/iamaanahmad/everything-muse) · [官网](https://muse.ai/) · 个人维护
 
 **Meta Muse AI agent 及周边工具的第三方使用指南合集**
 

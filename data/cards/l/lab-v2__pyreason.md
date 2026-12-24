@@ -1,6 +1,6 @@
 # lab-v2/pyreason
 
-⭐ 363 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/lab-v2/pyreason) · [官网](https://pyreason.syracuse.edu/) · 组织维护
+⭐ 365 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/lab-v2/pyreason) · [官网](https://pyreason.syracuse.edu/) · 组织维护
 
 **面向研究者的可解释图逻辑推理库**
 

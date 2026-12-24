@@ -1,6 +1,6 @@
 # xmartlabs/vytalLink
 
-⭐ 10 · Dart · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xmartlabs/vytalLink) · [官网](https://vytallink.xmartlabs.com) · 组织维护
+⭐ 10 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xmartlabs/vytalLink) · [官网](https://vytallink.xmartlabs.com) · 组织维护
 
 **把 Apple Health/Google Fit 健康数据经 MCP 接入 AI 助手**
 

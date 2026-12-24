@@ -1,6 +1,6 @@
 # tirioncode/tirion
 
-⭐ 94 · PowerShell · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tirioncode/tirion) · [官网](https://tirioncode.com) · 组织维护
+⭐ 114 · PowerShell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tirioncode/tirion) · [官网](https://tirioncode.com) · 组织维护
 
 **桌面与终端通用的免费编码 agent，用自有模型省 token**
 

@@ -1,6 +1,6 @@
 # nikzlabs/shipit
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nikzlabs/shipit) · [官网](https://ship-it.ai/) · 组织维护
 
 **自托管聊天式 IDE：在沙箱容器中运行编码 agent**
 

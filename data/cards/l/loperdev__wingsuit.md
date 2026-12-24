@@ -1,6 +1,6 @@
 # loperdev/wingsuit
 
-⭐ 571 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
+⭐ 577 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
 
 **Mac 语音控制 AI agent，开源替代 OpenAI Skydive**
 

@@ -1,6 +1,6 @@
 # nagi-studio/nagi-bench
 
-⭐ 94 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
+⭐ 95 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
 **LLM 测评案例集：同提示词并排对比模型×Harness 的产出**
 

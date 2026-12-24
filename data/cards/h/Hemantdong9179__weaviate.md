@@ -1,6 +1,6 @@
 # Hemantdong9179/weaviate
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Hemantdong9179/weaviate) · [官网](https://hemantdong9179.github.io/weaviate/) · 个人维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Hemantdong9179/weaviate) · [官网](https://hemantdong9179.github.io/weaviate/) · 个人维护
 
 **Weaviate 向量数据库在 Windows 上自托管的参考文档页**
 

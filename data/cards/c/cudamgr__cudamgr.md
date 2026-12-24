@@ -1,6 +1,6 @@
 # cudamgr/cudamgr
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cudamgr/cudamgr) · [官网](https://cudamgr.github.io) · 个人维护
 
 **免 root 安装、固定与切换多个 CUDA toolkit 版本的命令行工具**
 

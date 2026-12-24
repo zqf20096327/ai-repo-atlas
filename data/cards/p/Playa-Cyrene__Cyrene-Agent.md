@@ -1,10 +1,10 @@
 # Playa-Cyrene/Cyrene-Agent
 
-⭐ 843 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Playa-Cyrene/Cyrene-Agent) · [官网](https://playaagentcyrene.online/) · 个人维护 · 中文 README
+⭐ 843 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Playa-Cyrene/Cyrene-Agent) · [官网](https://playaagentcyrene.online/) · 组织维护 · 中文 README
 
-**面向个人用户的 Live2D 角色化桌面 AI 伴侣与助手**
+**以《星穹铁道》昔涟为角色的 Windows Live2D 桌面 AI 伴侣**
 
-以《崩坏：星穹铁道》昔涟为核心角色的 Windows 桌面 AI Agent，基于 Electron + TypeScript 与自研 CyreneHarness 引擎、DMAE 记忆引擎构建。提供 Chat/Work/Code/Learn 四种对话模式，整合 Live2D 桌面陪伴、分层个性化记忆、TTS/ASR 语音交互、工具调用（联网搜索、文件处理、浏览器操作、LSP 代码查询、MCP 扩展）以及飞书/微信/QQ 渠道接入。聊天依赖云端模型 API，可下载 Releases 打包版安装；源码构建需 Rust 与 VS Build Tools。角色 IP 与美术资产不属 MIT 授权，禁止商用。
+基于 Electron + TypeScript 的桌面 Live2D 智能体，围绕昔涟角色设定整合自研 CyreneHarness 引擎与 DMAE 记忆引擎，提供 Chat/Work/Code/Learn 四种对话模式，覆盖联网搜索、浏览器操作、文件处理、代码工具（LSP + 受限命令执行）、语音 TTS/ASR、个性化记忆、RAG 知识库与 MCP/插件扩展，并可接入飞书、微信 iLink 与 QQ 渠道。运行于 Windows 10/11，需 Node.js 24 + pnpm；无需本地大语言模型，可选安装 BGE-M3 Embedding 模型启用增强功能。角色 IP 与美术资产不属 MIT 授权且禁止商业使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Chat/Work/Code/Learn 四种对话模式，覆盖聊天、任务、代码与学习场景
-- L0/L1/L2 分层记忆与自研 DMAE Worldbook 长期记忆管理
-- 多 TTS/ASR 引擎语音交互与 VAD 静默检测
-- 插件系统（npm SDK）、MCP 扩展与飞书/微信/QQ 多渠道接入
+- 四种对话模式：Chat 角色聊天、Work 工具串联、Code 目录绑定 + LSP + 权限审批、Learn Obsidian Vault 学习陪伴
+- 个性化记忆：wiki/summary/embedding 三模式与 L0/L1/L2 分层、DMAE Worldbook 条目生命周期管理
+- 语音交互：多 TTS 引擎（Mossland/MiniMax/MiMo/GPT-SoVITS）、ASR 与完整语音通话状态流
+- 插件系统与 Skill 系统：本地插件包 + npm SDK，MCP（stdio/SSE/HTTP）接入外部工具
 
 ## 适用场景
 
-- 桌面上养一个 Live2D 角色日常陪聊和主动交流
-- 让 AI 助手串联工具完成搜索、文档生成、浏览器操作等任务
-- 在绑定目录内让 AI 协助读写代码、查询 LSP 语义
-- 绑定 Obsidian Vault 让 AI 陪伴整理笔记与练习
+- 在桌面上常驻一个 Live2D 角色进行日常聊天与陪伴
+- 通过对话让助手串联搜索、浏览器操作与文档生成完成任务
+- 在绑定目录内进行带权限审批的代码读写与语义查询
+- 绑定 Obsidian Vault 做陪伴式学习、笔记整理与练习生成
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L10: **Cyrene-Agent 是一个以《崩坏：星穹铁道》昔涟为核心角色的 Windows Live2D AI 桌面伴侣。**
-> L12: > 基于 Electron + TypeScript 开发的桌面端 Live2D 智能对话 Agent。
 > L15: > 支持日常聊天（Chat）、辅助工作（Work）、代码协作（Code）、学习陪伴（Learn）四种对话模式。
+> L303: |Agent 核心|CyreneHarness 主循环 + CTA 会话轨迹 + Structured Output / Native Function Calling|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `477e8a79fcab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc8cb574aed4` · [字段定义](../../DATASET.md)*

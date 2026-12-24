@@ -1,6 +1,6 @@
 # KyuRish/mcp-dashboards
 
-⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
+⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
 
 **MCP 服务器：让 AI 客户端内直接渲染交互式图表仪表盘**
 

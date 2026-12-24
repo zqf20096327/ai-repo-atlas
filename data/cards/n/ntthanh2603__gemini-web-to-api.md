@@ -1,10 +1,10 @@
 # ntthanh2603/gemini-web-to-api
 
-⭐ 750 · Go · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
+⭐ 750 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
 
-**把 Gemini 网页版转为本地 REST API 服务器，免 API key**
+**将 Gemini 网页版转为 OpenAI/Claude/Gemini 兼容 API 的本地服务器**
 
-用浏览器 Cookie 连接 Gemini 网页界面，在本地启动一个 API 服务器，暴露 OpenAI / Claude / Gemini 三种兼容端点，现有 SDK 可直接对接。支持会话与 Cookie 自动轮换、流式输出、图像/视频/音乐生成、Canvas、工具调用与 JSON 响应格式。通过环境变量配置并发上限、请求间隔与速率限制以降低被上游拦截的概率。项目声明仅供研究与教育用途，非 Google 官方，可能违反其服务条款。
+用 Go 和 Fiber 实现的本地 API 服务器：以浏览器 Cookie 连接 Gemini 网页版，暴露 OpenAI/Claude/Gemini 三种协议的兼容端点，无需 API key。支持文本对话、图像生成与输入、视频与音乐生成、Canvas 文件读取、工具调用（prompt 桥接）与 JSON 输出清洗。内置 Cookie 自动轮换、并发限制与随机间隔等反封禁机制；token 用量为启发式估算，非计费级。声明仅限研究教育用途，可能违反 Google 服务条款。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个服务器同时提供 OpenAI、Claude、Gemini 三种协议端点
-- 基于浏览器 Cookie 认证，自动轮换会话
-- 支持图像/视频/音乐生成、Canvas 模型与工具调用桥接
-- 提供 Docker、Docker Compose、Go 源码三种运行方式
+- 单服务器同时提供 OpenAI/Claude/Gemini 三种兼容协议端点
+- Cookie 自动轮换、并发上限与随机间隔降低封禁风险
+- 支持图像/视频/音乐生成与 Canvas 内容读取
+- 工具调用经 prompt 桥接，支持 agent 应用自带工具
 
 ## 适用场景
 
-- 本地测试 Gemini 集成而无需 API key
-- 让现有 OpenAI/Claude SDK 应用接入 Gemini 模型
-- 通过 cookie 认证方式开发调用 Gemini 的应用
+- 无 API key 时在本地调用 Gemini 模型
+- 测试与 Gemini 的应用集成
+- 用现有 OpenAI/Claude SDK 接入 Gemini 模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L16:  Transforms Google Gemini web interface into a standardized REST API.
 > L34: - ✅ Exposes OpenAI / Claude / Gemini-compatible API endpoints
+> L137: - 🌉 **Universal AI Bridge**: One server, three protocols (OpenAI, Claude, Gemini)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 mid · 依据 README sha `48b75b33a7d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9fd93bcade06` · [字段定义](../../DATASET.md)*

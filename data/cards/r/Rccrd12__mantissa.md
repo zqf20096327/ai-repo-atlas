@@ -1,6 +1,6 @@
 # Rccrd12/mantissa
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
 
 **让小显存 GPU 笔记本本地运行大型 MoE 模型的推理服务**
 

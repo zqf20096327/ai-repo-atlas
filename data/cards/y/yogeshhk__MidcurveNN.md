@@ -1,6 +1,6 @@
 # yogeshhk/MidcurveNN
 
-⭐ 44 · TeX · MIT · 推送 2026-11-03 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
+⭐ 44 · TeX · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
 **用神经网络求解2D闭合多边形中曲线的研究项目**
 

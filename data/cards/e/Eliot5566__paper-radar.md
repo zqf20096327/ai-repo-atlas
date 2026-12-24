@@ -1,6 +1,6 @@
 # Eliot5566/paper-radar
 
-⭐ 50 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
 
 **为编码 agent 每日筛读 arXiv 新论文的文献雷达**
 

@@ -1,6 +1,6 @@
 # agent-sh/agent-workspace-linux
 
-⭐ 258 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
+⭐ 259 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
 
 **给 AI agent 提供隔离 Linux 桌面与浏览器，经 MCP 操作**
 

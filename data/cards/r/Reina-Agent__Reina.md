@@ -1,6 +1,6 @@
 # Reina-Agent/Reina
 
-⭐ 33 · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 组织维护 · 中文 README
+⭐ 33 · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 组织维护 · 中文 README
 
 **本地优先的桌面/CLI AI Agent，管理编码任务与多智能体协作**
 

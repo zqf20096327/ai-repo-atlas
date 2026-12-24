@@ -1,6 +1,6 @@
 # google-deepmind/treescope
 
-⭐ 487 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/treescope) · [官网](https://treescope.readthedocs.io/) · 组织维护
+⭐ 488 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/treescope) · [官网](https://treescope.readthedocs.io/) · 组织维护
 
 **面向 ML 研究的交互式 HTML 渲染与张量可视化工具**
 

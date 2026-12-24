@@ -1,6 +1,6 @@
 # tanveer-arch/promptdrift
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tanveer-arch/promptdrift) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tanveer-arch/promptdrift) · 个人维护
 
 **为 LLM 提示词做 CI 回归测试与漂移监测的 CLI**
 

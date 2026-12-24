@@ -1,6 +1,6 @@
 # nanxfu/aigc-studio
 
-⭐ 37 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
 
 **本地桌面 AIGC 工作台：出图/视频/3D 与游戏素材加工**
 

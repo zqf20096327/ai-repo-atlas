@@ -1,6 +1,6 @@
 # halt95/merlin-engine
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
 **在消费级 RTX 3090 上以原生上下文服务开源模型的 vLLM 分支引擎**
 

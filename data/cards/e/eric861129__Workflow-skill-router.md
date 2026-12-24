@@ -1,6 +1,6 @@
 # eric861129/Workflow-skill-router
 
-⭐ 18 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 按 phase 路由 Skill 的工作流插件**
 

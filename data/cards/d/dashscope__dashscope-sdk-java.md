@@ -1,6 +1,6 @@
 # dashscope/dashscope-sdk-java
 
-⭐ 86 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dashscope/dashscope-sdk-java) · [官网](https://dashscope.github.io/dashscope-sdk-java/) · 组织维护 · 中文 README
+⭐ 86 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dashscope/dashscope-sdk-java) · [官网](https://dashscope.github.io/dashscope-sdk-java/) · 组织维护 · 中文 README
 
 **给 Java 开发者调用阿里云百炼（DashScope）模型 API 的官方 SDK**
 

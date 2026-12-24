@@ -1,6 +1,6 @@
 # labagent-dev/labagent
 
-⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labagent-dev/labagent) · [官网](https://labagent.dev) · 组织维护
+⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/labagent-dev/labagent) · [官网](https://labagent.dev) · 组织维护
 
 **一条命令跨云租用 GPU 的 CLI，适合 AI 开发与教学场景**
 

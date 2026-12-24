@@ -1,6 +1,6 @@
 # blader/humanizer
 
-⭐ 83,864 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
+⭐ 84,163 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/blader/humanizer) · [官网](https://skills.sh/blader/humanizer) · 个人维护
 
 **给 AI agent 用的改写技能：把 AI 腔英文改得像人写的**
 

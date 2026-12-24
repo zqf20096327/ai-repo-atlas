@@ -1,6 +1,6 @@
 # rar-file/surf
 
-⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rar-file/surf) · [官网](https://surf.rar.md) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rar-file/surf) · [官网](https://surf.rar.md) · 个人维护
 
 **自托管 AI 聊天客户端：浏览器/终端与本地或云端模型对话**
 

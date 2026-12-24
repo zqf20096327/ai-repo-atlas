@@ -1,6 +1,6 @@
 # shy3130/devreaper
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
+⭐ 14 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
 
 **为开发者和 AI Agent 提供的本地磁盘清理与归档工具**
 

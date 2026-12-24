@@ -1,6 +1,6 @@
 # redis-developer/langgraph-redis
 
-⭐ 247 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
+⭐ 247 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/redis-developer/langgraph-redis) · [官网](http://redis-developer.github.io/langgraph-redis/) · 组织维护
 
 **为 LangGraph 提供 Redis 持久化与缓存的组件库**
 

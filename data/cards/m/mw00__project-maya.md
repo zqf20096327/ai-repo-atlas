@@ -1,6 +1,6 @@
 # mw00/project-maya
 
-⭐ 4,440 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护
+⭐ 4,473 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mw00/project-maya) · [官网](https://mayaengine.dev) · 个人维护
 
 **在自己 GPU 上本地运行多个开源大模型的推理引擎与量化方案**
 

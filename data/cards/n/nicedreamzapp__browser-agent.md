@@ -1,6 +1,6 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
 
 **本地 AI 代理在你已登录的真实浏览器后台标签中执行网页任务**
 

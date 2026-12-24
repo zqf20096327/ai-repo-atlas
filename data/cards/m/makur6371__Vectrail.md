@@ -1,6 +1,6 @@
 # makur6371/Vectrail
 
-⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/makur6371/Vectrail) · [官网](https://makur.top/vectrail/) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/makur6371/Vectrail) · [官网](https://makur.top/vectrail/) · 个人维护 · 中文 README
 
 **给 Windows 创作者的开源本地 AI 视频编辑器，支持 agent 自动剪辑**
 

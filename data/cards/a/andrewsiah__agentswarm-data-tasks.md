@@ -1,6 +1,6 @@
 # andrewsiah/agentswarm-data-tasks
 
-⭐ 3 · Python · MIT · 推送 2026-11-13 · [GitHub](https://github.com/andrewsiah/agentswarm-data-tasks) · [官网](https://agentswarm.space) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI agent 与众包贡献者的小型数据/ML 任务清单**
 
@@ -11,7 +11,7 @@ agentswarm.space 项目的任务仓库：列出摘要生成、重复标题识别
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

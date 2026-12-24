@@ -1,6 +1,6 @@
 # AbdulSamad94/clipsmith
 
-⭐ 55 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AbdulSamad94/clipsmith) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AbdulSamad94/clipsmith) · 个人维护
 
 **本地离线把长 YouTube 视频切成带字幕短视频的工具**
 

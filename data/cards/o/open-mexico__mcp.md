@@ -1,6 +1,6 @@
 # open-mexico/mcp
 
-⭐ 14 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
+⭐ 15 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
 
 **统一 MCP 服务器：让 AI 助手直接查询墨西哥开放数据**
 

@@ -1,6 +1,6 @@
 # adybag14-cyber/Abliteration
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/adybag14-cyber/Abliteration) · [官网](https://adybag14-cyber.github.io/Abliteration/) · 个人维护
 
 **LLM abliteration 去拒斥方向手术的完整手册与脚本集**
 

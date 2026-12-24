@@ -1,6 +1,6 @@
 # openmousse/openmousse
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/openmousse/openmousse) · [官网](https://openmousse.ai) · 组织维护 · 中文 README
+⭐ 12 · Python · AGPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/openmousse/openmousse) · [官网](https://openmousse.ai) · 组织维护 · 中文 README
 
 **自托管的个人 AI 代理工作区，支持与其他人的代理跨服务器协作**
 

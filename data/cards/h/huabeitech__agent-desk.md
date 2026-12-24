@@ -1,6 +1,6 @@
 # huabeitech/agent-desk
 
-⭐ 332 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huabeitech/agent-desk) · [官网](https://agent-desk.huabei.pro) · 组织维护 · 中文 README
+⭐ 335 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huabeitech/agent-desk) · [官网](https://agent-desk.huabei.pro) · 组织维护 · 中文 README
 
 **面向客服团队的开源 AI 智能客服/工单系统**
 

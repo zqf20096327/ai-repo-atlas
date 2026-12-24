@@ -1,6 +1,6 @@
 # Emily-Power/krea2_guide_site
 
-⭐ 57 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/Emily-Power/krea2_guide_site) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-09-19 · [GitHub](https://github.com/Emily-Power/krea2_guide_site) · 个人维护 · 中文 README
 
 **18+ 文生图提示词教学站：三条线提示词的导演台与写法规则**
 

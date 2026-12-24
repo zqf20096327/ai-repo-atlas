@@ -1,6 +1,6 @@
 # liyupi/bootfather
 
-⭐ 4 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liyupi/bootfather) · [官网](https://bootfather.com) · 组织维护 · 中文 README
+⭐ 4 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liyupi/bootfather) · [官网](https://bootfather.com) · 组织维护 · 中文 README
 
 **面向 Java 企业研发团队的企业级后台脚手架与 AI 应用开发底座**
 

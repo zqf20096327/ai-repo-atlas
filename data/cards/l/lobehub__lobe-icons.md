@@ -1,6 +1,6 @@
 # lobehub/lobe-icons
 
-⭐ 2,830 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lobehub/lobe-icons) · [官网](https://icons.lobehub.com) · 组织维护 · 中文 README
+⭐ 2,835 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/lobehub/lobe-icons) · [官网](https://icons.lobehub.com) · 组织维护 · 中文 README
 
 **为 React/React Native 应用提供 340+ AI/LLM 品牌图标的图标库**
 

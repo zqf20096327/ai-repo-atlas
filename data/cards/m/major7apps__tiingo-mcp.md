@@ -1,6 +1,6 @@
 # major7apps/tiingo-mcp
 
-⭐ 13 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/major7apps/tiingo-mcp) · [官网](https://crates.io/crates/tiingo-mcp) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Rust 编写的 Tiingo 金融数据 MCP 服务器（38 个工具）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

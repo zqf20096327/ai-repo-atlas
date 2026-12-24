@@ -1,6 +1,6 @@
 # UnimeType/unimetype
 
-⭐ 24 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护 · 中文 README
+⭐ 23 · Shell · 推送 2026-11-27 · [GitHub](https://github.com/UnimeType/unimetype) · [官网](https://unimetype.com) · 组织维护 · 中文 README
 
 **为双语者提供免切换键盘的音标转文字输入法**
 

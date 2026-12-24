@@ -1,6 +1,6 @@
 # zakiego/recall
 
-⭐ 4 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zakiego/recall) · [官网](https://recall.zakiego.com) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zakiego/recall) · [官网](https://recall.zakiego.com) · 个人维护
 
 **自托管 AI agent 记忆引擎：事实提取、版本管理与检索**
 

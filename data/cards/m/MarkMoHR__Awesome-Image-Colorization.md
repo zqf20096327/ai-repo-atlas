@@ -1,10 +1,10 @@
 # MarkMoHR/Awesome-Image-Colorization
 
-⭐ 1,166 · 推送 2026-12-10 · [GitHub](https://github.com/MarkMoHR/Awesome-Image-Colorization) · 个人维护
+⭐ 1,165 · 推送 2026-12-24 · [GitHub](https://github.com/MarkMoHR/Awesome-Image-Colorization) · 个人维护
 
-**面向研究者的深度学习图像/视频上色论文清单**
+**面向研究者收录深度学习图像/视频上色论文与代码的清单**
 
-收录基于深度学习的图像上色与视频上色论文及其代码/项目链接的清单，按综述、自动上色、用户引导上色（涂鸦、参考图）等类别组织，覆盖自然图像、线稿、漫画等对象；同时单列可用的软件/Demo（如 DeOldify、Petalica Paint）。条目按会议/期刊与年份标注出处，接受 PR 补充。本仓库本身不提供可运行程序，安装与运行需依赖各条目指向的源码仓库。
+按深度学习图像上色与视频上色主题组织的论文集合，条目附论文出处与对应源码/项目链接，并附软件与在线演示列表。结构上分为自动上色、基于涂鸦的用户引导上色、基于参考图的上色、线稿/漫画上色等类别，另含综述章节。面向计算机视觉与图形学研究者查找相关论文与实现，通过 PR/issue 接受社区补充。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录自动上色、涂鸦引导、参考图引导及视频上色多篇论文及代码链接
-- 按自然图像、线稿、漫画等图像类型分节组织
-- 单列软件/Demo 小节（DeOldify、Palette.fm 等）
-- 含 Survey 章节（TVCG 2025、IJCV 2022 等）
+- 收录自动上色、用户引导上色、视频上色等多类论文
+- 条目附论文出处、项目页与源码链接
+- 单独列出 DeOldify、Palette.fm 等软件/在线演示
+- 通过 PR 或 issue 接受社区补充条目
 
 ## 适用场景
 
-- 查找图像上色方向的论文与对应开源实现
-- 调研用户引导式（涂鸦/参考图）上色方法
-- 为老照片或线稿上色挑选现成工具或模型
+- 查找图像/视频上色方向的论文与开源实现
+- 按自动上色、涂鸦引导、参考图等类别定位相关工作
+- 寻找可用的老照片上色工具或在线服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A collection of **Deep Learning** based Image Colorization papers and corresponding source code/demo program, includ
-> L11: **Outline**
 > L15: ## 0. Survey
+> L23: ## 1. Automatic Image Colorization
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `601ac480b8bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9a78fe0b5898` · [字段定义](../../DATASET.md)*

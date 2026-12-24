@@ -1,6 +1,6 @@
 # bitget-wallet-ai-lab/bitget-wallet-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/bitget-wallet-ai-lab/bitget-wallet-mcp) · [官网](https://web3.bitget.com) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-04-16 · [GitHub](https://github.com/bitget-wallet-ai-lab/bitget-wallet-mcp) · [官网](https://web3.bitget.com) · 组织维护
 
 **把 Bitget Wallet 链上 API 暴露为 AI agent 工具的 MCP 服务器**
 

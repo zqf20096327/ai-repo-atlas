@@ -1,6 +1,6 @@
 # vllm-project/afd-plugin
 
-⭐ 248 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
+⭐ 248 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/afd-plugin) · 组织维护
 
 **面向 vLLM 的注意力-FFN 分离（AFD）外置插件**
 

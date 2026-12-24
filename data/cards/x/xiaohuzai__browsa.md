@@ -1,6 +1,6 @@
 # xiaohuzai/browsa
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiaohuzai/browsa) · [官网](https://xiaohuzai.github.io/browsa/) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiaohuzai/browsa) · [官网](https://xiaohuzai.github.io/browsa/) · 个人维护 · 中文 README
 
 **浏览器侧边栏 AI 助手：附加网页/视频/PDF 与自有 LLM 对话**
 

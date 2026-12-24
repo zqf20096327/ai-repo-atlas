@@ -1,6 +1,6 @@
 # mlbio-epfl/HeurekaBench
 
-⭐ 23 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mlbio-epfl/HeurekaBench) · [官网](https://brbiclab.epfl.ch/projects/heurekabench/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/mlbio-epfl/HeurekaBench) · [官网](https://brbiclab.epfl.ch/projects/heurekabench/) · 组织维护
 
 **为 AI co-scientist 构建基准并做评测的框架**
 

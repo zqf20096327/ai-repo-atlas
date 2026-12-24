@@ -1,6 +1,6 @@
 # Seahan1/hardware-agency-agents
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
+⭐ 52 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Seahan1/hardware-agency-agents) · 个人维护 · 中文 README
 
 **为 AI agent 提供硬件工程技能文档库，覆盖 PCB/嵌入式/电源/EMC 等领域**
 

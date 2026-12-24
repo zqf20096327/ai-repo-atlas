@@ -1,6 +1,6 @@
 # drl990114/MarkFlowy
 
-⭐ 2,483 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护 · 中文 README
+⭐ 2,485 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/drl990114/MarkFlowy) · [官网](https://www.markflowy.cc) · 个人维护 · 中文 README
 
 **本地优先的跨平台 Markdown/文本编辑器，内置可选 AI 功能**
 

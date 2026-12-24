@@ -1,6 +1,6 @@
 # universal-everything/saypill
 
-⭐ 16 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.universaleverything.io/) · 组织维护
+⭐ 16 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.universaleverything.io/) · 组织维护
 
 **Mac 本地听写工具：按键说话，语音在设备上转文字**
 

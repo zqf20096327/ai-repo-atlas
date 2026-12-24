@@ -1,6 +1,6 @@
 # jimmytherat33/DoomSeek
 
-⭐ 14 · JavaScript · 推送 2026-12-07 · [GitHub](https://github.com/jimmytherat33/DoomSeek) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在浏览器中运行 Doom 并支持 AI 自动寻路导航的游戏**
 

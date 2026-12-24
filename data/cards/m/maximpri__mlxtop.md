@@ -1,6 +1,6 @@
 # maximpri/mlxtop
 
-⭐ 168 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
+⭐ 169 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/maximpri/mlxtop) · 个人维护
 
 **本地 LLM 推理监控工具：定位运行慢的原因**
 

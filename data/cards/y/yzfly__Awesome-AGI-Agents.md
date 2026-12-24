@@ -1,6 +1,6 @@
 # yzfly/Awesome-AGI-Agents
 
-⭐ 578 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/Awesome-AGI-Agents) · [官网](https://agents.art) · 个人维护 · 中文 README
+⭐ 577 · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/yzfly/Awesome-AGI-Agents) · [官网](https://agents.art) · 个人维护 · 中文 README
 
 **AI Agent 领域的精选资源清单，持续更新**
 

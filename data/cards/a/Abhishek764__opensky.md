@@ -1,6 +1,6 @@
 # Abhishek764/opensky
 
-⭐ 131 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
+⭐ 134 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Abhishek764/opensky) · [官网](https://abhishek764.github.io/opensky/) · 个人维护
 
 **开源桌面 Agent：看屏幕、听指令，替你点击输入**
 

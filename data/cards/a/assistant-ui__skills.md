@@ -1,6 +1,6 @@
 # assistant-ui/skills
 
-⭐ 34 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
+⭐ 34 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
 
 **assistant-ui 框架的 Agent 技能包：指导构建 AI 聊天界面**
 

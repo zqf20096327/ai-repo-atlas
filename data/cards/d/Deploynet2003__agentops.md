@@ -1,6 +1,6 @@
 # Deploynet2003/agentops
 
-⭐ 54 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Deploynet2003/agentops) · [官网](https://deploynet2003.github.io/agentops/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Deploynet2003/agentops) · [官网](https://deploynet2003.github.io/agentops/) · 个人维护
 
 **面向 ML 工程师的 AI agent 观测与评测工具参考页**
 

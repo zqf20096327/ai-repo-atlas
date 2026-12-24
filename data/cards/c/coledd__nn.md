@@ -1,6 +1,6 @@
 # coledd/nn
 
-⭐ 38 · C · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/coledd/nn) · 组织维护
+⭐ 38 · C · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/coledd/nn) · 组织维护
 
 **给嵌入式/单片机用的轻量神经网络 C 库**
 

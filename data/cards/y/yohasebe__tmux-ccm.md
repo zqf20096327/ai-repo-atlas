@@ -1,6 +1,6 @@
 # yohasebe/tmux-ccm
 
-⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yohasebe/tmux-ccm) · 个人维护
 
 **为并行运行 Claude Code 的开发者管理多会话状态的 tmux 插件**
 

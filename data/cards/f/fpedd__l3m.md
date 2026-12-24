@@ -1,6 +1,6 @@
 # fpedd/l3m
 
-⭐ 15 · C · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fpedd/l3m) · 个人维护
+⭐ 16 · C · MIT · 推送 2026-11-28 · [GitHub](https://github.com/fpedd/l3m) · 个人维护
 
 **将小语言模型常驻 CPU 缓存进行推理的极简引擎，供开发者本地高速生成文本**
 

@@ -1,6 +1,6 @@
 # adithya-s-k/FineEnvs
 
-⭐ 668 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/adithya-s-k/FineEnvs) · [官网](https://huggingface.co/FineEnvs) · 个人维护
+⭐ 671 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/adithya-s-k/FineEnvs) · [官网](https://huggingface.co/FineEnvs) · 个人维护
 
 **训练 LLM agent 的开源 RL 环境教程与项目集**
 

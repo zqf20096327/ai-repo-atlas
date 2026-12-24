@@ -1,6 +1,6 @@
 # specailm5/arabic-writing-skill
 
-⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/specailm5/arabic-writing-skill) · [官网](https://specailm5.github.io/arabic-writing-skill/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/specailm5/arabic-writing-skill) · [官网](https://specailm5.github.io/arabic-writing-skill/) · 个人维护
 
 **供 AI 代理使用的阿拉伯语写作技能包：剔除翻译腔**
 

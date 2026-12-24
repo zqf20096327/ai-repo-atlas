@@ -1,6 +1,6 @@
 # CacheTrueRain02/pinecone-cli
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/CacheTrueRain02/pinecone-cli) · [官网](https://cachetruerain02.github.io/pinecone-cli/) · 个人维护
+⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/CacheTrueRain02/pinecone-cli) · [官网](https://cachetruerain02.github.io/pinecone-cli/) · 个人维护
 
 **在终端管理 Pinecone 向量数据库索引与记录的 CLI**
 

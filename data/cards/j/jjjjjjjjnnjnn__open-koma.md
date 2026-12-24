@@ -1,6 +1,6 @@
 # jjjjjjjjnnjnn/open-koma
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
 
 **8 GB 显卡本地运行的动漫视频生成导演流水线**
 

@@ -1,6 +1,6 @@
 # expiol/pwnterm
 
-⭐ 73 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
+⭐ 73 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
 **终端内红队与安全评估 agent：持久化攻击记忆与证据验证**
 

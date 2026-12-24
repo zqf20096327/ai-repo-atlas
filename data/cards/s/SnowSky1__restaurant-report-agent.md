@@ -1,6 +1,6 @@
 # SnowSky1/restaurant-report-agent
 
-⭐ 90 · Python · 推送 2026-12-23 · [GitHub](https://github.com/SnowSky1/restaurant-report-agent) · [官网](https://snowsky1.github.io/open-source/#restaurant) · 个人维护 · 中文 README
+⭐ 91 · Python · 推送 2026-12-23 · [GitHub](https://github.com/SnowSky1/restaurant-report-agent) · [官网](https://snowsky1.github.io/open-source/#restaurant) · 个人维护 · 中文 README
 
 **面向餐饮开店者的候选选址与经营情景分析工作台**
 

@@ -1,6 +1,6 @@
 # Kyin-code/KDock
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
 
 **嵌入式开发的 AI Agent 工作台，内置串口/烧录/OTA 等全套工具**
 

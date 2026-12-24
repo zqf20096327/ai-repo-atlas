@@ -1,10 +1,10 @@
 # amitshekhariitbhu/forward-deployed-engineer-roadmap
 
-⭐ 1,792 · Markdown · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,824 · Markdown · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向工程师成为 AI Forward Deployed Engineer 的分步学习路线图**
+**AI 方向 Forward Deployed Engineer 的分步学习路线图**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 FDE 学习路线图，按客户交付生命周期（发现问题、原型、评估、加固、部署）组织为 Step 0–13 共多个主题步骤，每条主题配免费博客与视频。内容覆盖机器学习基础、LLM 原理、模型选型、Prompt/Context Engineering、RAG、Agent 与工具集成、评测与可观测性、安全与信任等。声明将持续更新新主题与博客，面向零 AI 背景的读者按序学习。
+由 Outcome School 创始人 Amit Shekhar 维护的图文路线清单，面向想成为 Forward Deployed Engineer（FDE）的人：从机器学习基础、LLM 原理、模型选型、提示与上下文工程、RAG、Agent 与 MCP，到评测可观测、安全与部署，共 14 个步骤；每个主题配一篇免费博客，部分配视频。路线按 FDE 客户交付生命周期（发现→原型→验证→加固→部署）排序，声明零 AI 背景可按序学习，并注明会持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 FDE 交付生命周期组织的 Step 0–13 学习顺序
-- 每个主题配免费博客，同主题附视频链接
-- 覆盖 RAG、Agent/MCP、评测、安全等 FDE 常用主题
-- 声明持续更新新主题与博客
+- 14 个步骤按 FDE 交付生命周期（Discover→Prototype→Prove→Harden→Deploy）排序
+- 每个主题配一篇免费入门博客，部分配讲解视频
+- 覆盖 RAG、Agent/MCP、评测、安全、部署等 FDE 工作面
+- 声明零 AI 背景可按序学习，README 持续更新
 
 ## 适用场景
 
-- 我想系统学习成为 Forward Deployed Engineer 需要的知识
-- 我需要在客户现场做 AI 项目落地前补齐 RAG 和 Agent 基础
-- 我准备 FDE 岗位面试，想按主题逐个查漏补缺
+- 我想转做 Forward Deployed Engineer，按步骤系统学习
+- 准备 FDE 岗位面试，逐主题查漏补缺
+- 作为客户现场 AI 交付工作的概念参考手册
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: > Forward Deployed Engineer Roadmap - A step-by-step roadmap to become a Forward Deployed Engineer (FDE) in AI, with
-> L60: This roadmap is designed so that anyone can follow it in the given order, even without any prior background in AI.
+> L46: Almost every FDE engagement follows the same path. This roadmap is ordered to match it.
 > L63: - Inside each step, read the blogs in the given order. Every blog explains one concept in simple words with example
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8c1090d644b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5531dce3e99c` · [字段定义](../../DATASET.md)*

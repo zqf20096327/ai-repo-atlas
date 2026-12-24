@@ -1,10 +1,10 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 1,089 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 1,105 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
-**手机远程操控 DeepSeek Harness 的移动端插件**
+**手机远程操控 DeepSeek Harness 的插件：看会话、发消息、点审批、管文件**
 
-DeepSeek Harness 的插件，提供 iOS/Android/鸿蒙客户端，经移动 API（/api/mobile/v1）连接用户自己电脑上的 DSH 实例：查看与续聊会话、点审批卡、排队插话、Git 操作、文件上传、管理插件与模型渠道。连接支持 relay v2 隧道、局域网直连、IPv6/TCP/点对点等多条线路自动选路，不要求公网 IP；会话按设备主密钥派生密钥逐请求加密，中转只转发密文。移动 API 仅开放手机所需端点，不暴露 shell 与任意文件写入；配对按完整档授权，权限回收只能解绑设备。
+DeepSeek Harness 的移动端插件，由手机 App 与电脑侧插件组成，通过中转隧道或局域网直连把 Harness 会话带到手机：会话分支续聊、流式输出、权限审批卡、排队插话、Git 操作、文件回传、插件市场与模型渠道配置。连接不要求公网 IP，从内网主动外出；移动 API 只开放手机所需端点，不暴露 shell 与任意文件写入；配对按完整档授权，v2 协议逐请求加密。安装方式为在 Harness 设置内搜索插件，App 另经应用商店分发，支持无头服务器部署。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ DeepSeek Harness 的插件，提供 iOS/Android/鸿蒙客户端，经移动 API�
 
 ## 能力要点
 
-- 手机端查看/续聊会话、点审批、排队插话、传文件、管理插件与模型渠道
-- relay v2 隧道 + 局域网直连 + IPv6/P2P 多线路自动选路，无需公网 IP
-- 移动 API 仅开 /api/mobile/v1/*，不暴露 shell 与任意文件写入
-- 设备主密钥派生会话密钥逐请求加密，配对凭据可单独吊销
+- 公网经 relay v2 隧道回连、局域网直连等多线路自动选路，无需公网 IP
+- 手机端可处理权限审批、选择题、多选与排队插话
+- 移动 API 仅开放 /api/mobile/v1/*，不暴露 shell 与任意文件写入
+- 会话密钥逐请求加密，中转只转发密文
 
 ## 适用场景
 
-- 出门在外时查看电脑上 AI 任务进度并点掉审批卡
-- 手机上接着和电脑上的 DeepSeek Harness 会话聊
-- 在无屏幕服务器上部署 DSH 后用手机管理
-- 不想把会话数据放在厂商云端，只连自己电脑上的实例
+- 离开电脑后查看 AI 任务进度并远程点掉审批卡
+- 出门时继续在手机上和电脑上的 Harness 会话
+- 在无屏幕服务器上跑 Harness 并远程管理
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ DeepSeek Harness 的插件，提供 iOS/Android/鸿蒙客户端，经移动 API�
 
 > L17: **这是DeepSeek Harness 的插件。** 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。
 > L56: 移动 API 只开手机需要的口子（`/api/mobile/v1/*`）—— 不暴露 shell、系统设置与任意文件写入。
-> L84: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0733cbce7c8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `55466bcb6e2a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sandbox-quantum/switch
 
-⭐ 5,508 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/sandbox-quantum/switch) · [官网](https://www.switchagents.ai) · 组织维护
+⭐ 5,525 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sandbox-quantum/switch) · [官网](https://www.switchagents.ai) · 组织维护
 
 **团队聊天软件中的自托管多智能体协作编排平台**
 

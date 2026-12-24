@@ -1,6 +1,6 @@
 # jrswab/axe
 
-⭐ 921 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
+⭐ 923 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jrswab/axe) · [官网](https://docs.getaxe.dev) · 个人维护
 
 **面向开发者的单用途 LLM agent 命令行运行器**
 

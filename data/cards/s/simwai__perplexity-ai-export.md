@@ -1,6 +1,6 @@
 # simwai/perplexity-ai-export
 
-⭐ 65 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/simwai/perplexity-ai-export) · 个人维护
+⭐ 67 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/simwai/perplexity-ai-export) · 个人维护
 
 **导出 Perplexity 对话历史为 Markdown 并支持语义检索/RAG 问答**
 

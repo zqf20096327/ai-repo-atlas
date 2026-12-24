@@ -1,6 +1,6 @@
 # scitex-ai/scitex-python
 
-⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
+⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/scitex-ai/scitex-python) · [官网](https://scitex.ai) · 组织维护
 
 **科研工作流的 Python 工具集：文献、统计、绘图、写作统一接口**
 

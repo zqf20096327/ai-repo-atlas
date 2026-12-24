@@ -1,6 +1,6 @@
 # Foxsnowstudio/ag2-agents
 
-⭐ 47 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Foxsnowstudio/ag2-agents) · [官网](https://foxsnowstudio.github.io/ag2-agents/) · 个人维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Foxsnowstudio/ag2-agents) · [官网](https://foxsnowstudio.github.io/ag2-agents/) · 个人维护
 
 **面向开发者的 Windows 多智能体编排框架，把对话与工具调用组成可运行工作流**
 

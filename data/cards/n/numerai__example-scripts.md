@@ -1,6 +1,6 @@
 # numerai/example-scripts
 
-⭐ 1,211 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/numerai/example-scripts) · [官网](https://numer.ai/) · 组织维护
+⭐ 1,211 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/numerai/example-scripts) · [官网](https://numer.ai/) · 组织维护
 
 **Numerai 锦标赛官方入门脚本与教程笔记本集合**
 

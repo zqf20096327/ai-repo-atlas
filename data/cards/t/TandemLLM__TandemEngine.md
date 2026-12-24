@@ -1,6 +1,6 @@
 # TandemLLM/TandemEngine
 
-⭐ 109 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
+⭐ 110 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TandemLLM/TandemEngine) · [官网](https://tandemengine.0xbakeer.com) · 个人维护
 
 **面向开发者的自投机解码本地推理引擎，提供 OpenAI 兼容 API**
 

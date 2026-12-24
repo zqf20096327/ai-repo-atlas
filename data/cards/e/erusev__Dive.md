@@ -1,6 +1,6 @@
 # erusev/Dive
 
-⭐ 5 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erusev/Dive) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erusev/Dive) · 个人维护
 
 **macOS 全本地语音控制 agent，开源模型执行操作**
 

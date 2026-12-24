@@ -1,6 +1,6 @@
 # chethanyadav456/Oppwire
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chethanyadav456/Oppwire) · [官网](https://oppwire.xyz) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chethanyadav456/Oppwire) · [官网](https://oppwire.xyz) · 个人维护
 
 **自托管桌面应用：把社交信息流筛选成机会与截止日期清单**
 

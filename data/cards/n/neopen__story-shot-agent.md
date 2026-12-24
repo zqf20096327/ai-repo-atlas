@@ -1,6 +1,6 @@
 # neopen/story-shot-agent
 
-⭐ 259 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neopen/story-shot-agent) · [官网](https://shot.helpenx.com/) · 组织维护
+⭐ 260 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/neopen/story-shot-agent) · [官网](https://shot.helpenx.com/) · 组织维护
 
 **把剧本解析成 AI 视频分镜提示词的 LangGraph 智能体**
 

@@ -1,6 +1,6 @@
 # Celiknaledi1987/phidata
 
-⭐ 57 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Celiknaledi1987/phidata) · [官网](https://celiknaledi1987.github.io/phidata/) · 个人维护
+⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Celiknaledi1987/phidata) · [官网](https://celiknaledi1987.github.io/phidata/) · 个人维护
 
 **Windows 10/11 上构建带记忆与知识的 AI Agent 的 Python 框架参考页**
 

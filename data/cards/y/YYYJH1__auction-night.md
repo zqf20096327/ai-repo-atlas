@@ -1,6 +1,6 @@
 # YYYJH1/auction-night
 
-⭐ 51 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YYYJH1/auction-night) · [官网](https://yyyjh1.github.io/auction-night/) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/YYYJH1/auction-night) · [官网](https://yyyjh1.github.io/auction-night/) · 个人维护 · 中文 README
 
 **六个 LLM 与两个规则机器人在六种拍卖规则下竞拍的复放实验项目**
 

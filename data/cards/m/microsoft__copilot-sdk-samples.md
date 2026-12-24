@@ -1,6 +1,6 @@
 # microsoft/copilot-sdk-samples
 
-⭐ 27 · TypeScript · 推送 2026-09-12 · [GitHub](https://github.com/microsoft/copilot-sdk-samples) · [官网](https://copilot-sdk-samples.coreai.diy) · 组织维护
+⭐ 28 · TypeScript · 推送 2026-09-12 · [GitHub](https://github.com/microsoft/copilot-sdk-samples) · [官网](https://copilot-sdk-samples.coreai.diy) · 组织维护
 
 **GitHub Copilot SDK 官方示例集：演示 agent 应用开发**
 

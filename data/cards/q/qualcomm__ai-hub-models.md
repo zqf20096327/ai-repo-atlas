@@ -1,6 +1,6 @@
 # qualcomm/ai-hub-models
 
-⭐ 1,297 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/qualcomm/ai-hub-models) · [官网](https://aihub.qualcomm.com/models) · 组织维护
+⭐ 1,298 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/qualcomm/ai-hub-models) · [官网](https://aihub.qualcomm.com/models) · 组织维护
 
 **面向高通设备部署的优化机器学习模型集合**
 

@@ -1,6 +1,6 @@
 # mindee/doctr
 
-⭐ 6,478 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mindee/doctr) · [官网](https://mindee.github.io/doctr/) · 组织维护
+⭐ 6,477 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mindee/doctr) · [官网](https://mindee.github.io/doctr/) · 组织维护
 
 **开发者的深度学习 OCR 库：定位并识别文档文本**
 

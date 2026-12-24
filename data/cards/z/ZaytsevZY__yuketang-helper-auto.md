@@ -1,6 +1,6 @@
 # ZaytsevZY/yuketang-helper-auto
 
-⭐ 139 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ZaytsevZY/yuketang-helper-auto) · 个人维护 · 中文 README
+⭐ 139 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ZaytsevZY/yuketang-helper-auto) · 个人维护 · 中文 README
 
 **面向雨课堂学生的开源 AI 学习助手，提供课件问答与提醒**
 

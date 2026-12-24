@@ -1,6 +1,6 @@
 # OthmaneBlial/FreeComputerUse
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OthmaneBlial/FreeComputerUse) · [官网](https://othmaneblial.github.io/FreeComputerUse/) · 个人维护
 
 **本地浏览器任务录制回放 agent：重复任务零模型调用**
 

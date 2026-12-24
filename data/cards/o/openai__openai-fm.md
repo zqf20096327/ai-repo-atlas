@@ -1,6 +1,6 @@
 # openai/openai-fm
 
-⭐ 2,942 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-fm) · [官网](https://openai.fm) · 组织维护
+⭐ 2,944 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-fm) · [官网](https://openai.fm) · 组织维护
 
 **OpenAI 语音 API 的官方演示站点：试音色与语气并导出代码**
 

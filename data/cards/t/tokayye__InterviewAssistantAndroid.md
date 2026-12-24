@@ -1,6 +1,6 @@
 # tokayye/InterviewAssistantAndroid
 
-⭐ 104 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
+⭐ 106 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
 
 **面试辅助 Android 应用：实时转写问题并生成建议回答**
 

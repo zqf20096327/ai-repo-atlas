@@ -1,6 +1,6 @@
 # spinfinc/spinf-serve
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/spinfinc/spinf-serve) · [官网](https://spinf.com) · 组织维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/spinfinc/spinf-serve) · [官网](https://spinf.com) · 组织维护
 
 **单 GPU 批量分类与决策推理服务：内容读一次，多问题同批打分**
 

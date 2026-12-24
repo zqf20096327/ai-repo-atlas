@@ -1,10 +1,10 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,152 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
+⭐ 1,158 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
 
-**手机远程使用电脑上 DeepSeek Harness 的插件与 Android App**
+**让手机远程安全使用电脑端 DeepSeek Harness 的插件与 App**
 
-DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android App 经局域网或多种远程通道（Tailscale Funnel、cpolar、cloudflared、自建 FRP、反向代理、实验性 iroh）连接电脑，继续使用电脑端的会话、工作区、消息和工具。安全机制包括独立 HTTPS、扫码/密钥设备配对、私有 CA、凭据存 Keystore。提供移动端布局、多设备管理、连接诊断、网页推送，并可在 DSH 对话中用 /mobile 定制手机端。插件不修改 DeepSeek Harness 源码。
+DSH Mobile 是 DeepSeek Harness 的社区插件，提供 Android App、Windows 客户端（alpha）与 iPhone/iPad 主屏幕 PWA 三种入口，使手机通过局域网或 Tailscale、cpolar、cloudflared、自建 FRP、iroh 等远程通道连接电脑，继续使用同一份会话、工作区、消息与工具。安全机制包括独立 HTTPS、扫码/密钥设备配对、局域网私有 CA、凭据存 Keystore、第三方 WS 默认拦截。支持触屏布局、八种语言、多设备管理、一键诊断，并可用 `/mobile` 在 DSH 对话中定制界面。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@ DSH Mobile 是 DeepSeek Harness 的社区插件，让手机浏览器或 Android 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多种远程通道：Tailscale、cpolar、cloudflared、FRP、反向代理与实验性 iroh 加密直连
-- 扫码/链接/密钥配对与多设备集中管理，可远程撤销授权
-- 独立 HTTPS 与私有 CA 的安全设计，第三方 WS 默认拦截
-- 在 DSH 对话中用 /mobile 按需求定制手机端
+- 六种远程通道（Tailscale/cpolar/cloudflared/FRP/反向代理/iroh）与局域网访问
+- 扫码/链接/密钥配对与多设备管理，设备可撤销授权
+- iPhone/iPad 主屏幕 PWA 与网页推送（iOS 18.4+），Android 原生任务通知
+- 诊断工具生成脱敏报告，DSH 对话内 `/mobile` 定制手机端
 
 ## 适用场景
 
-- 在手机上继续电脑端 DSH 的会话和工作区
-- 离开电脑所在网络时经远程隧道访问
-- 为 iPhone/iPad 添加主屏幕 Web App 并接收网页推送
+- 在手机上继续操作电脑端 DeepSeek Harness 的会话与工具
+- 外出时通过远程隧道安全访问家中电脑上的 DSH
+- 为 iPhone 主屏幕添加可推送通知的 Web App 使用 DSH
 
 ## 场景标签
 
- · 领域:开发工具/AI Agent 移动接入
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d7d462b42f1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ec14d28f4cf6` · [字段定义](../../DATASET.md)*

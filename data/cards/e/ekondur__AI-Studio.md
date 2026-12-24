@@ -1,6 +1,6 @@
 # ekondur/AI-Studio
 
-⭐ 52 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
+⭐ 52 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
 
 **Visual Studio 扩展：右键调用 AI 完成重构/测试/审查**
 

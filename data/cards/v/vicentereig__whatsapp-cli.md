@@ -1,6 +1,6 @@
 # vicentereig/whatsapp-cli
 
-⭐ 213 · Go · 推送 2026-12-23 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
+⭐ 214 · Go · 推送 2026-12-23 · [GitHub](https://github.com/vicentereig/whatsapp-cli) · [官网](https://oss.vicente.services/whatsapp-cli/) · 个人维护
 
 **把 WhatsApp 消息收发接入 codex/claude 等 AI 编码工具的 CLI**
 

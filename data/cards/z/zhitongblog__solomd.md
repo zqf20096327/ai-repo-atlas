@@ -1,10 +1,10 @@
 # zhitongblog/solomd
 
-⭐ 1,996 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
+⭐ 2,015 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
 
-**5 平台端到端加密同步的本地优先 Markdown 编辑器，带本地 AI 与 MCP 服务器**
+**本地优先 Markdown 笔记编辑器，带 E2EE 同步与本地 AI/MCP**
 
-基于 Tauri 2 + Rust + Vue 3 + CodeMirror 6 的 Markdown 笔记应用，笔记以纯 .md 文件存于本地磁盘。提供 WYSIWYG/Live Edit/分栏/思维导图等 5 种视图，内嵌 tldraw 与 Excalidraw 白板，支持跨 5 平台的 E2EE 同步（iCloud/WebDAV/网盘/Git 等）与 9 格式导出。AI 部分包括自动发现本地运行时或 BYOK 云端模型的选区改写、多模型 Agent 面板、离线 Rust RAG 搜索，以及附带 16 工具的 solomd-mcp 服务器供外部 AI 客户端连接本地仓库。安装包约 14–30 MB。
+基于 Tauri 2 + Rust + Vue 3 的 Markdown 笔记编辑器，笔记以纯 .md 文件保存在本地。提供 5 种视图模式（含全笔记思维导图）、内嵌 tldraw/Excalidraw 白板、9 格式导出，以及跨 5 平台的端到端加密同步（WebDAV、iCloud、S3、Git 等后端）。AI 部分：自动发现本地 Ollama/LM Studio/Jan/vLLM/llama.cpp 或 20+ BYOK 云服务商，提供选区改写、多模型 Agent 面板、离线 Rust RAG 搜索，并内置 16 工具 MCP 服务器供 Claude Code/Cursor 等客户端连接。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 5 种视图模式，含无损整篇笔记思维导图视图
-- Argon2id + XChaCha20-Poly1305 端到端加密的跨 5 平台同步
-- 自动发现本地 Ollama / LM Studio / Jan / vLLM / llama.cpp 或 20+ BYOK 云端模型
-- 附带 16 工具 MCP 服务器（solomd-mcp）供 Claude Code、Cursor 等客户端接入
+- 5 视图模式含全笔记思维导图与同步分栏
+- 5 平台 E2EE 同步（Argon2id + XChaCha20-Poly1305），支持 WebDAV/S3/Git 等后端
+- 零配置发现本地 Ollama/LM Studio/vLLM/llama.cpp，20+ BYOK 云服务商，密钥存 OS 钥匙串
+- 内置 16 工具 MCP 服务器（solomd-mcp）与 CLI
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux/iOS/Android 间加密同步本地 Markdown 笔记
-- 用本地大模型对笔记选区做改写与离线语义搜索
-- 把个人知识库通过 MCP 暴露给 AI 客户端查询与编辑
-- 将 Markdown 导出为 PDF/Word/HTML 等 9 种格式
+- 用 WYSIWYG 方式写 Markdown 笔记并跨设备加密同步
+- 在笔记内用本地模型做选区改写与语义搜索
+- 让 Claude Code/Cursor 等 AI 客户端通过 MCP 读取本地知识库
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L39:  SoloMD — calm local-first Markdown editor with live WYSIWYG, minimap, file tree, and AI workspace
-> L89:  Local-first AI + bundled 16-tool MCP server. Auto-discover local Ollama / LM Studio / Jan / vLLM / llama.cpp (OPR)
-> L108: |**Bundled 16-Tool MCP Server**|**✅ Multi-vault federation (`solomd-mcp`)**|❌ (community plugins)|❌|❌|
+> L40:  SoloMD — calm local-first Markdown editor with live WYSIWYG, minimap, file tree, and AI workspace
+> L90:  Local-first AI + bundled 16-tool MCP server. Auto-discover local Ollama / LM Studio / Jan / vLLM / llama.cpp (OPR)
+> L44:  Native Tauri 2 + Rust + Vue 3 + CodeMirror 6. Zero Electron, zero accounts, zero subscriptions — your notes stay p
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d09e82bb2ed1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e2af050b0423` · [字段定义](../../DATASET.md)*

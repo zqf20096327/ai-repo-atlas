@@ -1,6 +1,6 @@
 # chu0119/Pojun
 
-⭐ 958 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
+⭐ 969 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chu0119/Pojun) · [官网](https://github.com/chu0119/Pojun/releases) · 个人维护 · 中文 README
 
 **AI 自主渗透测试平台：从目标输入到漏洞报告交付**
 

@@ -1,10 +1,10 @@
 # ROCm/FastFlowLM
 
-⭐ 2,226 · C++ · 推送 2026-12-23 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护 · 中文 README
+⭐ 2,227 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/ROCm/FastFlowLM) · [官网](http://fastflowlm.com/) · 组织维护
 
 **在 AMD Ryzen AI NPU/iGPU 上本地运行 LLM 的运行时**
 
-FastFlowLM（FLM）是专为 AMD Ryzen AI（XDNA2 NPU）设计的本地 LLM 运行时，v1.0.13 起通过 HIP EP 后端同时支持 iGPU，覆盖 Vision、Audio、Embedding、MoE 模型，上下文最长 256k。提供 CLI（flm run/serve/pull）与本地 REST/OpenAI 兼容 API 服务器（默认端口 52625），模型经 HuggingFace 或 ModelScope 下载，全程本地离线运行。Windows 提供 .msi 安装包，Linux 需较新 glibc/libstdc++；NPU 后端引擎、内核与权重转换器已在 flm-dev-kit/ 开源。
+FastFlowLM（FLM）是面向 AMD Ryzen AI 平台（NPU 与 iGPU）的本地 LLM 运行时，支持文本、视觉、音频、嵌入与 MoE 模型，上下文最长 256k tokens。提供单命令 CLI（flm run/pull/serve）、本地服务器（默认端口 52625）以及 REST 和 OpenAI 兼容 API。Windows 提供 .msi 安装包，Linux 需 glibc 2.39+ 并安装 ROCm 7.2.2 相关库；要求 NPU 驱动 32.0.203.311 及以上。NPU 后端源码在 flm-dev-kit/ 中开源，另有 CMake 源码构建流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FastFlowLM（FLM）是专为 AMD Ryzen AI（XDNA2 NPU）设计的本地 LLM 运�
 
 ## 能力要点
 
-- 17 MB 运行时，一条命令运行模型，约 20 秒安装
-- 同时支持 NPU 与 iGPU（HIP EP 后端），无需独立 GPU
-- 提供 CLI 与 REST/OpenAI 兼容本地 API 两种模式
-- NPU 后端设计开源：引擎、内核与权重转换器在 flm-dev-kit/
+- 17 MB 运行时，支持 NPU 与 iGPU 全 SoC 运行
+- CLI、本地 Server 与 REST/OpenAI 兼容 API
+- NPU 后端（引擎、内核、权重转换器）在 flm-dev-kit/ 开源
+- 可通过 --modelscope 从 ModelScope 下载模型
 
 ## 适用场景
 
-- 在 Ryzen AI PC 上离线对话、语音与视觉推理
-- 本地起 REST/OpenAI 兼容服务供应用接入
-- 无独立 GPU 的笔记本上运行 20B 级本地模型
+- 在 Ryzen AI 笔记本上离线运行本地大模型对话
+- 为本地应用提供 OpenAI 兼容的 NPU 推理服务
+- 通过 NPU 跑翻译、转录等本地 AI 任务而不占用独显
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ FastFlowLM（FLM）是专为 AMD Ryzen AI（XDNA2 NPU）设计的本地 LLM 运�
 ## 证据(README 行号)
 
 > L11: FastFlowLM runs LLMs with **Vision**, **Audio**, **Embedding**, and **MoE** support on AMD Ryzen™ AI, on both the *
-> L18: - 💻 **Familiar to use.** One command to run a model, built for NPUs from the first line of code.
 > L112: - 🧰 Simple CLI and API (REST and OpenAI API)
+> L119: - **Dedicated to AMD Ryzen™ AI** — runs on the NPU and the iGPU for full SoC support, no discrete GPU needed
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bd679f3e7420` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d182b4df5c2b` · [字段定义](../../DATASET.md)*

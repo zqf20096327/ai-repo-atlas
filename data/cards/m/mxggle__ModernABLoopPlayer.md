@@ -1,6 +1,6 @@
 # mxggle/ModernABLoopPlayer
 
-⭐ 10 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/mxggle/ModernABLoopPlayer) · [官网](https://loopmate.harrysui.me/) · 个人维护
+⭐ 11 · TypeScript · 推送 2026-04-16 · [GitHub](https://github.com/mxggle/ModernABLoopPlayer) · [官网](https://loopmate.harrysui.me/) · 个人维护
 
 **给语言学习者与音乐人的 A-B 循环播放跟读录音 Web 应用**
 

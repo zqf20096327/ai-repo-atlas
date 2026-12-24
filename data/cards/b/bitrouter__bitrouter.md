@@ -1,6 +1,6 @@
 # bitrouter/bitrouter
 
-⭐ 245 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
+⭐ 245 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
 **面向开发者的 OpenAI/Anthropic 兼容推理网关与路由器**
 

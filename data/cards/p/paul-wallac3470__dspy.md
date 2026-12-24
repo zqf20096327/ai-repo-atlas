@@ -1,6 +1,6 @@
 # paul-wallac3470/dspy
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/paul-wallac3470/dspy) · [官网](https://paul-wallac3470.github.io/dspy/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/paul-wallac3470/dspy) · [官网](https://paul-wallac3470.github.io/dspy/) · 个人维护
 
 **Windows 平台的 DSPy 提示优化框架参考页面**
 

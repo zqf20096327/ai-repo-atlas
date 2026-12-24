@@ -1,6 +1,6 @@
 # sentdm-examples/ai-support-agent
 
-⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
 
 **短信/WhatsApp 客服 AI 代理示例：模型回答+人工转接+护栏**
 

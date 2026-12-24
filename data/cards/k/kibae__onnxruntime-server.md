@@ -1,6 +1,6 @@
 # kibae/onnxruntime-server
 
-⭐ 200 · C++ · MIT · 推送 2026-12-08 · [GitHub](https://github.com/kibae/onnxruntime-server) · 个人维护
+⭐ 200 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kibae/onnxruntime-server) · 个人维护
 
 **为 ONNX 模型提供 TCP/HTTP REST 推理 API 的服务器**
 

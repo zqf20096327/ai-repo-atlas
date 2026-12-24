@@ -1,6 +1,6 @@
 # limbonaut/limboai
 
-⭐ 3,217 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/limbonaut/limboai) · [官网](https://limboai.readthedocs.io/) · 个人维护
+⭐ 3,219 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/limbonaut/limboai) · [官网](https://limboai.readthedocs.io/) · 个人维护
 
 **给 Godot 4 开发者提供行为树与状态机的 C++ 插件**
 

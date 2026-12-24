@@ -1,6 +1,6 @@
 # agentforge-tech/AgentForge
 
-⭐ 11 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agentforge-tech/AgentForge) · [官网](https://agentforge-tech.github.io/AgentForge/) · 组织维护 · 中文 README
+⭐ 11 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/agentforge-tech/AgentForge) · [官网](https://agentforge-tech.github.io/AgentForge/) · 组织维护 · 中文 README
 
 **Java 开发者的 AI Agent 框架与工作台：从模型层向上构建生产级 Agent**
 

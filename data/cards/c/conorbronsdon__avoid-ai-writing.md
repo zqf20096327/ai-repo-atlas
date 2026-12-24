@@ -1,10 +1,10 @@
 # conorbronsdon/avoid-ai-writing
 
-⭐ 6,898 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
+⭐ 7,023 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/conorbronsdon/avoid-ai-writing) · [官网](https://chainofthought.show/go/avoid-ai-writing/) · 个人维护
 
-**为 AI agent 提供的去 AI 腔写作审计与改写技能**
+**面向 AI agent 的英文写作模式审计与改写技能包**
 
-以目录式 skill 形式分发的写作工具：内置检测引擎按 78 个模式类别、116 条三级词替换表标记英文 AI 写作痕迹，并提供四种模式——改写（最多两轮编辑并验证）、仅检测、原位编辑（拒绝源码等结构化内容）、结构审计。通过 voice profile 控制语域，支持 --receipt 输出编辑记录，浏览器端可离线运行且文本不出浏览器。安装方式为 clone 到各 agent 的 skills 目录或插件市场；仅校准英文。
+一个目录式 agent skill，检测并改写内容中的 AI 写作模式（"AI-isms"），附带检测器 CLI 与浏览器 playground。提供 Rewrite/Detect/Edit/Structure 四种模式，内置 13 类模式检测、116 条三档词替换表与 78 个模式类别，支持 voice profile 与 --iterate 编辑轮数上限。规则与检测器针对英文校准。MIT 许可，可通过 git clone、npm/clawhub、插件市场等方式安装到 Claude Code、Codex、OpenClaw 等目录式 agent。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 78 个模式类别与 116 条三级词替换表，检测目录由 CI 强制对齐
-- 四种模式：改写/仅检测/原位编辑/结构审计，--iterate 控制编辑轮次上限
-- 可选 voice profile（casual/professional/technical/warm/blunt）
-- 浏览器 playground 离线运行，文本留在本地
+- 四种模式：Rewrite/Detect/Edit/Structure，支持 --iterate 1|2 编辑轮数控制
+- 116 条三档词替换表与 78 个模式类别，附检测器打分
+- 可选 voice profile（casual/professional/technical/warm/blunt）与 --receipt 编辑回执
+- 浏览器离线 playground，文本留在浏览器内
 
 ## 适用场景
 
-- 发布前清理博客或通讯稿中的 AI 写作痕迹
-- 只标记不改写地快速扫描他人草稿
-- 用自定义语料建立 Write Like Me 风格档案后统一润色
+- 让 Claude Code 等 agent 清理文章中的 AI 腔调
+- 只检测不改写，审计草稿中的 AI 写作痕迹
+- 在浏览器里离线检查一段英文是否带 AI 模式
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Audit & rewrite content to remove AI writing patterns. A practical skill for any AI agent. Supports detect-only and 
 > L14: A portable writing skill for Claude Code, Codex, OpenClaw, Hermes, and any other agentskills.io-compatible agent. A
-> L22: - **Detect** — flags AI patterns without rewriting. Shows which flags are real problems vs. judgment calls. Useful 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `96ebe0146fc5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e30f07e45ce5` · [字段定义](../../DATASET.md)*

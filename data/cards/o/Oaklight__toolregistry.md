@@ -1,6 +1,6 @@
 # Oaklight/toolregistry
 
-⭐ 67 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
 
 **为函数调用型 LLM 提供跨协议统一的工具注册与执行库**
 

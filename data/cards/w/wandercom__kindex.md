@@ -1,6 +1,6 @@
 # wandercom/kindex
 
-⭐ 53 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
+⭐ 53 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/wandercom/kindex) · [官网](https://wandercom.github.io/kindex/) · 组织维护
 
 **给 MCP 编码 agent 提供跨工具共享的本地知识图谱记忆**
 

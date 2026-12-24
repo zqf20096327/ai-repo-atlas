@@ -1,6 +1,6 @@
 # ggml-org/Llama-Windows
 
-⭐ 733 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ggml-org/Llama-Windows) · [官网](https://llama.app) · 组织维护
+⭐ 737 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ggml-org/Llama-Windows) · [官网](https://llama.app) · 组织维护
 
 **Windows 系统托盘一键运行本地 LLM 的桌面客户端**
 

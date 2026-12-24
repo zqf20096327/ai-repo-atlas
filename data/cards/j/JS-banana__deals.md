@@ -1,6 +1,6 @@
 # JS-banana/deals
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
 
 **中英双语软件优惠目录：比价格、优惠码与截止日期**
 

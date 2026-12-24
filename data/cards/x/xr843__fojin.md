@@ -1,6 +1,6 @@
 # xr843/fojin
 
-⭐ 371 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xr843/fojin) · [官网](https://fojin.app) · 个人维护 · 中文 README
+⭐ 371 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xr843/fojin) · [官网](https://fojin.app) · 个人维护 · 中文 README
 
 **面向佛学研究者与信众的佛典数字平台：RAG 问答带引文核验**
 

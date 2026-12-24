@@ -1,6 +1,6 @@
 # boundarybitlabs/rknpu2-rs
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/boundarybitlabs/rknpu2-rs) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-09-10 · [GitHub](https://github.com/boundarybitlabs/rknpu2-rs) · 组织维护
 
 **Rockchip NPU 的 RKNN 运行时 Rust 绑定库**
 

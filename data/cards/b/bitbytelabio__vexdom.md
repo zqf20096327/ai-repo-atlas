@@ -1,6 +1,6 @@
 # bitbytelabio/vexdom
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/bitbytelabio/vexdom) · [官网](https://github.com/bitbytelabio/vexdom/tree/main/docs) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bitbytelabio/vexdom) · [官网](https://github.com/bitbytelabio/vexdom/tree/main/docs) · 组织维护
 
 **让 agent 驱动真实登录态浏览器的本地桥接工具**
 

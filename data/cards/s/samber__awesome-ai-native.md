@@ -1,6 +1,6 @@
 # samber/awesome-ai-native
 
-⭐ 29 · Astro · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/samber/awesome-ai-native) · [官网](https://samber.github.io/awesome-ai-native/) · 个人维护
+⭐ 30 · Astro · CC0-1.0 · 推送 2026-12-19 · [GitHub](https://github.com/samber/awesome-ai-native) · [官网](https://samber.github.io/awesome-ai-native/) · 个人维护
 
 **AI 原生产品策展清单：以 LLM 为产品本体而非附加功能**
 

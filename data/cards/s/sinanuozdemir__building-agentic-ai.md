@@ -1,6 +1,6 @@
 # sinanuozdemir/building-agentic-ai
 
-⭐ 103 · Jupyter Notebook · 推送 2026-02-05 · [GitHub](https://github.com/sinanuozdemir/building-agentic-ai) · [官网](https://a.co/d/eaTeURV) · 个人维护
+⭐ 104 · Jupyter Notebook · 推送 2026-02-05 · [GitHub](https://github.com/sinanuozdemir/building-agentic-ai) · [官网](https://a.co/d/eaTeURV) · 个人维护
 
 **《Applied AI》图书配套代码仓库：LLM/Agent/RAG 实战案例集**
 

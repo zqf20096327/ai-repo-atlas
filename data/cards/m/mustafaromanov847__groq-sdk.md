@@ -1,6 +1,6 @@
 # mustafaromanov847/groq-sdk
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mustafaromanov847/groq-sdk) · [官网](https://mustafaromanov847.github.io/groq-sdk/) · 个人维护
+⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mustafaromanov847/groq-sdk) · [官网](https://mustafaromanov847.github.io/groq-sdk/) · 个人维护
 
 **面向开发者的 Groq 低延迟推理客户端（Python/TypeScript）**
 

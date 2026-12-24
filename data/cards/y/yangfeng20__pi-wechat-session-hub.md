@@ -1,6 +1,6 @@
 # yangfeng20/pi-wechat-session-hub
 
-⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yangfeng20/pi-wechat-session-hub) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yangfeng20/pi-wechat-session-hub) · 个人维护 · 中文 README
 
 **给 Pi 用户用微信远程管理本机多个 Pi 会话**
 

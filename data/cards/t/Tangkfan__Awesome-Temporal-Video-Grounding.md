@@ -1,6 +1,6 @@
 # Tangkfan/Awesome-Temporal-Video-Grounding
 
-⭐ 49 · 推送 2026-11-13 · [GitHub](https://github.com/Tangkfan/Awesome-Temporal-Video-Grounding) · 个人维护 · 中文 README
+⭐ 50 · 推送 2026-11-13 · [GitHub](https://github.com/Tangkfan/Awesome-Temporal-Video-Grounding) · 个人维护 · 中文 README
 
 **时序视频定位（TVG/VMR）领域论文清单**
 

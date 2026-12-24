@@ -1,6 +1,6 @@
 # Stability-AI/Awesome-Stable-Audio
 
-⭐ 42 · 推送 2026-11-17 · [GitHub](https://github.com/Stability-AI/Awesome-Stable-Audio) · 组织维护
+⭐ 43 · 推送 2026-11-17 · [GitHub](https://github.com/Stability-AI/Awesome-Stable-Audio) · 组织维护
 
 **Stable Audio 项目、工具、模型与资源的策展清单**
 

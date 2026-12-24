@@ -1,6 +1,6 @@
 # barryyip0625/mcp-discord
 
-⭐ 119 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/barryyip0625/mcp-discord) · 个人维护
+⭐ 118 · TypeScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/barryyip0625/mcp-discord) · 个人维护
 
 **让 AI 助手通过 MCP 协议操作 Discord 的服务器**
 

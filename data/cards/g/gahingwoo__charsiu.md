@@ -1,6 +1,6 @@
 # gahingwoo/charsiu
 
-⭐ 21 · C · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护
+⭐ 21 · C · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护
 
 **RK356x/RK3576/RK3588 NPU 上的开源 LLM 推理运行时**
 

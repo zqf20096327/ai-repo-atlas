@@ -1,6 +1,6 @@
 # viktoriasemaan/ai-cloud-tutorials
 
-⭐ 3 · Python · 推送 2026-11-27 · [GitHub](https://github.com/viktoriasemaan/ai-cloud-tutorials) · 个人维护
+⭐ 4 · Python · 推送 2026-11-27 · [GitHub](https://github.com/viktoriasemaan/ai-cloud-tutorials) · 个人维护
 
 **在 CoreWeave 上运行、观测、微调与评估 AI agent 的实战教程集**
 

@@ -1,6 +1,6 @@
 # hoplogic/hop3
 
-⭐ 35 · TypeScript · MPL-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/hoplogic/hop3) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MPL-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/hoplogic/hop3) · 个人维护 · 中文 README
 
 **面向 LLM Agent 的任务规约语言与执行引擎**
 

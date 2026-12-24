@@ -1,6 +1,6 @@
 # atakann/dgx-spark-recipes
 
-⭐ 37 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/atakann/dgx-spark-recipes) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/atakann/dgx-spark-recipes) · 个人维护
 
 **NVIDIA DGX Spark 单机/双机的实测运行配方集：LLM 服务、图像、视频、语音**
 

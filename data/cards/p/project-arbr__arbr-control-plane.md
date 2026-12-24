@@ -1,6 +1,6 @@
 # project-arbr/arbr-control-plane
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/project-arbr/arbr-control-plane) · [官网](https://projectarbr.org/) · 组织维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/project-arbr/arbr-control-plane) · [官网](https://projectarbr.org/) · 组织维护
 
 **自托管 LLM 网关与治理控制平面：观测调用、推荐可审批回滚的路由优化**
 

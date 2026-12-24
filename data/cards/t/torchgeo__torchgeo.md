@@ -1,6 +1,6 @@
 # torchgeo/torchgeo
 
-⭐ 4,281 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/torchgeo/torchgeo) · [官网](https://torchgeo.org/) · 组织维护
+⭐ 4,283 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/torchgeo/torchgeo) · [官网](https://torchgeo.org/) · 组织维护
 
 **面向地理空间数据的 PyTorch 领域库：数据集、采样器、变换与预训练模型**
 

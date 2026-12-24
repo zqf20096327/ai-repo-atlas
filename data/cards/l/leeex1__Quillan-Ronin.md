@@ -1,6 +1,6 @@
 # leeex1/Quillan-Ronin
 
-⭐ 31 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
+⭐ 31 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/leeex1/Quillan-Ronin) · 个人维护
 
 **小型 MoE 认知架构语言模型（0.6B/1.574B）研究检查点**
 

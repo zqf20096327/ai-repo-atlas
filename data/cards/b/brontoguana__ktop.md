@@ -1,6 +1,6 @@
 # brontoguana/ktop
 
-⭐ 96 · Rust · 推送 2026-05-06 · [GitHub](https://github.com/brontoguana/ktop) · 个人维护
+⭐ 95 · Rust · 推送 2026-05-06 · [GitHub](https://github.com/brontoguana/ktop) · 个人维护
 
 **面向混合 LLM 工作负载的终端系统资源监控器**
 

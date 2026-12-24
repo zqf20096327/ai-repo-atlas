@@ -1,6 +1,6 @@
 # Bredrumb/TomoriBot
 
-⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://tomoribot.app) · 个人维护
+⭐ 90 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Bredrumb/TomoriBot) · [官网](https://tomoribot.app) · 个人维护
 
 **自托管 Discord 个人 AI 助手：记忆/人设/工具调用**
 

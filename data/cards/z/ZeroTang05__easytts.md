@@ -1,6 +1,6 @@
 # ZeroTang05/easytts
 
-⭐ 150 · Python · 推送 2026-10-20 · [GitHub](https://github.com/ZeroTang05/easytts) · 个人维护 · 中文 README
+⭐ 151 · Python · 推送 2026-10-20 · [GitHub](https://github.com/ZeroTang05/easytts) · 个人维护 · 中文 README
 
 **一键将小说转为多人有声书的 TTS 服务与 GUI 客户端**
 

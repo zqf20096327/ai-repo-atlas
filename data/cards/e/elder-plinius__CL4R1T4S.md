@@ -1,6 +1,6 @@
 # elder-plinius/CL4R1T4S
 
-⭐ 54,473 · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/elder-plinius/CL4R1T4S) · 个人维护
+⭐ 54,513 · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/elder-plinius/CL4R1T4S) · 个人维护
 
 **收录各主流 AI 产品泄露系统提示词的透明度资料库**
 

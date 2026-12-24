@@ -1,6 +1,6 @@
 # kjarni-ai/kjarni
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kjarni-ai/kjarni) · [官网](https://kjarni.ai) · 组织维护
 
 **本地运行 AI 模型的 Rust 推理引擎：多语言绑定六类任务**
 

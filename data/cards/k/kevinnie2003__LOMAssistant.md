@@ -1,6 +1,6 @@
 # kevinnie2003/LOMAssistant
 
-⭐ 178 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kevinnie2003/LOMAssistant) · 个人维护 · 中文 README
+⭐ 180 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kevinnie2003/LOMAssistant) · 个人维护 · 中文 README
 
 **《活侠传》游戏的 BepInEx 全能 Mod，含 AI 陪玩与剧情/存档工具**
 

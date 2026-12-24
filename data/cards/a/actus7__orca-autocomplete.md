@@ -1,6 +1,6 @@
 # actus7/orca-autocomplete
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/actus7/orca-autocomplete) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/actus7/orca-autocomplete) · 个人维护
 
 **为 Orca IDE 提供内联 AI 代码补全（灰字建议）的插件**
 

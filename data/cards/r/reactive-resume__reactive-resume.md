@@ -1,6 +1,6 @@
 # reactive-resume/reactive-resume
 
-⭐ 46,840 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/reactive-resume/reactive-resume) · [官网](https://rxresu.me) · 个人维护
+⭐ 46,895 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reactive-resume/reactive-resume) · [官网](https://rxresu.me) · 个人维护
 
 **注重隐私的开源简历与求职信构建器，支持自托管**
 

@@ -1,6 +1,6 @@
 # Gabson0x/offsec-browser
 
-⭐ 43 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gabson0x/offsec-browser) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Gabson0x/offsec-browser) · 个人维护
 
 **面向 AI agent 的渗透测试 Chrome MCP 服务器**
 

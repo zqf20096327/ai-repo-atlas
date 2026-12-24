@@ -1,6 +1,6 @@
 # ihabkhaled/ClawAI
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ihabkhaled/ClawAI) · [官网](https://claw-ai.co) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ihabkhaled/ClawAI) · [官网](https://claw-ai.co) · 个人维护
 
 **本地优先的多模型 AI 工作区：统一编排聊天、路由与文件生成**
 

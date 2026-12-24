@@ -1,6 +1,6 @@
 # division-sh/swarm
 
-⭐ 25 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
+⭐ 26 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
 
 **多智能体系统的确定性运行时：用 YAML 声明持久化 agent 编排**
 

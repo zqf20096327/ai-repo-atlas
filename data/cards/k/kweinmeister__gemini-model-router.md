@@ -1,6 +1,6 @@
 # kweinmeister/gemini-model-router
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kweinmeister/gemini-model-router) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kweinmeister/gemini-model-router) · 个人维护
 
 **按语义将查询路由到合适 Gemini 模型的 API 服务**
 

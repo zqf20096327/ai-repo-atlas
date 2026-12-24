@@ -1,6 +1,6 @@
 # cristobalmitchell/pokedex
 
-⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cristobalmitchell/pokedex) · [官网](https://www.kaggle.com/cristobalmitchell/pokedex) · 个人维护
+⭐ 20 · Jupyter Notebook · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/cristobalmitchell/pokedex) · [官网](https://www.kaggle.com/cristobalmitchell/pokedex) · 个人维护
 
 **覆盖全部 1,025 只宝可梦的结构化数据集与可复现构建管线**
 

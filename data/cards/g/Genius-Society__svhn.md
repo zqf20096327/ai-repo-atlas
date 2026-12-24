@@ -1,6 +1,6 @@
 # Genius-Society/svhn
 
-⭐ 34 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/Genius-Society/svhn) · [官网](https://genius-society-svhn.hf.space) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Genius-Society/svhn) · [官网](https://genius-society-svhn.hf.space) · 个人维护
 
 **PyTorch 深度 CNN 识别 SVHN 街景门牌多数字（准确率 89%）**
 

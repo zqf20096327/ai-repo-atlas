@@ -1,6 +1,6 @@
 # LukshinVI/game-of-the-day
 
-⭐ 7 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/LukshinVI/game-of-the-day) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 0–3 岁家庭每日推送 LLM 生成并经校验的儿童游戏**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

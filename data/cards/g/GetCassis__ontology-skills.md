@@ -1,6 +1,6 @@
 # GetCassis/ontology-skills
 
-⭐ 38 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/GetCassis/ontology-skills) · [官网](https://blog.getcassis.com/a-blank-beats-a-guess/) · 组织维护
 
 **为分析型 agent 构建与扩展本体定义的技能包**
 

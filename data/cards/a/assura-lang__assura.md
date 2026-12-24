@@ -1,6 +1,6 @@
 # assura-lang/assura
 
-⭐ 10 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/assura-lang/assura) · [官网](https://assura-lang.github.io/assura/) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/assura-lang/assura) · [官网](https://assura-lang.github.io/assura/) · 组织维护
 
 **AI 原生合约式编程语言：写行为合约，AI 实现、SMT 求解器证明**
 

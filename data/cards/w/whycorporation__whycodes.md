@@ -1,6 +1,6 @@
 # whycorporation/whycodes
 
-⭐ 30 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护
+⭐ 30 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whycorporation/whycodes) · [官网](https://why.codes) · 组织维护
 
 **终端里的多供应商编码 Agent，Rust 编写，TUI/CLI 双形态**
 

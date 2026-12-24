@@ -1,6 +1,6 @@
 # PsChina/deepseek-as-subagent
 
-⭐ 66 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PsChina/deepseek-as-subagent) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/PsChina/deepseek-as-subagent) · 个人维护 · 中文 README
 
 **把 DeepSeek 作为 Claude Code/Codex CLI 内子代理运行的 MCP 服务器**
 

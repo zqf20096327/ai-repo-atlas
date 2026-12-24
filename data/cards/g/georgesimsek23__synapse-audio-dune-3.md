@@ -1,6 +1,6 @@
 # georgesimsek23/synapse-audio-dune-3
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/georgesimsek23/synapse-audio-dune-3) · [官网](https://georgesimsek23.github.io/synapse-audio-dune-3/) · 个人维护
+⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/georgesimsek23/synapse-audio-dune-3) · [官网](https://georgesimsek23.github.io/synapse-audio-dune-3/) · 个人维护
 
 **面向声音设计师的 Dune 3 合成器参考页**
 

@@ -1,6 +1,6 @@
 # Canner/WrenAI
 
-⭐ 18,611 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Canner/WrenAI) · [官网](https://www.getwren.ai/en/open-core) · 组织维护 · 中文 README
+⭐ 18,623 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Canner/WrenAI) · [官网](https://www.getwren.ai/en/open-core) · 组织维护 · 中文 README
 
 **给 AI agent 提供受治理 text-to-SQL 与语义层的开源 GenBI 引擎**
 

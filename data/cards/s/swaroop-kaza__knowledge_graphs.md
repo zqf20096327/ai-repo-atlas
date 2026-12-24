@@ -1,6 +1,6 @@
 # swaroop-kaza/knowledge_graphs
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/swaroop-kaza/knowledge_graphs) · 个人维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/swaroop-kaza/knowledge_graphs) · 个人维护
 
 **把多源数据构建为可溯源知识图谱的 Python 库与基准**
 

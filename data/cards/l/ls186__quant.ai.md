@@ -1,6 +1,6 @@
 # ls186/quant.ai
 
-⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ls186/quant.ai) · [官网](https://github.com/ls186/quant.ai) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ls186/quant.ai) · [官网](https://github.com/ls186/quant.ai) · 个人维护 · 中文 README
 
 **给量化交易者的加密永续合约自动化交易系统，AI 决策可选**
 

@@ -1,6 +1,6 @@
 # AlphaChat-dotcom/alphallama
 
-⭐ 42 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AlphaChat-dotcom/alphallama) · [官网](https://alphachat.com) · 组织维护
+⭐ 43 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AlphaChat-dotcom/alphallama) · [官网](https://alphachat.com) · 组织维护
 
 **消费级 GPU 上运行超出显存容量的 MoE 大模型的本地推理服务**
 

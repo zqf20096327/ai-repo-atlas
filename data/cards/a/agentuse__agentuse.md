@@ -1,6 +1,6 @@
 # agentuse/agentuse
 
-⭐ 209 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/agentuse/agentuse) · [官网](https://docs.agentuse.io) · 组织维护
+⭐ 210 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/agentuse/agentuse) · [官网](https://docs.agentuse.io) · 组织维护
 
 **开源 AI agent 运行时：用 Markdown 定义并在后台运行可审批的自动化 agent**
 

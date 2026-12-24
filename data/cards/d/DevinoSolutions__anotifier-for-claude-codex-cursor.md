@@ -1,6 +1,6 @@
 # DevinoSolutions/anotifier-for-claude-codex-cursor
 
-⭐ 38 · JavaScript · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) · [官网](https://anotifier.io) · 组织维护
+⭐ 38 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) · [官网](https://anotifier.io) · 组织维护
 
 **为 AI 编码 agent 提供桌面与手机完成/待输入通知的工具**
 

@@ -1,6 +1,6 @@
 # ceynri/micloud-cli
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ceynri/micloud-cli) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/ceynri/micloud-cli) · 个人维护 · 中文 README
 
 **为 AI/脚本调用设计的小米云笔记与录音命令行工具**
 

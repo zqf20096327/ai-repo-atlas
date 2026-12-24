@@ -1,6 +1,6 @@
 # mthines/agent-skills
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mthines/agent-skills) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mthines/agent-skills) · 个人维护
 
 **为 AI 编码助手提供技能集：从意图到合并的守门工作流**
 

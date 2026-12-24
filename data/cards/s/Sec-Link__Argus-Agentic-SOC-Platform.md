@@ -1,6 +1,6 @@
 # Sec-Link/Argus-Agentic-SOC-Platform
 
-⭐ 1,629 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Sec-Link/Argus-Agentic-SOC-Platform) · [官网](https://siem.seclink.info) · 组织维护 · 中文 README
+⭐ 1,639 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Sec-Link/Argus-Agentic-SOC-Platform) · [官网](https://siem.seclink.info) · 组织维护 · 中文 README
 
 **给安全运营团队的开源 AI 原生 SOC 平台**
 

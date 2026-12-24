@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-scenra
 
-⭐ 40 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nsgo-dev/nsgo-scenra) · [官网](https://nsgo.dev/scenra/) · 组织维护 · 中文 README
+⭐ 40 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nsgo-dev/nsgo-scenra) · [官网](https://nsgo.dev/scenra/) · 组织维护 · 中文 README
 
 **通过对话让 AI 助手绘制应用界面与流程图的桌面设计器**
 

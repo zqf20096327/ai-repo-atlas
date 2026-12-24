@@ -1,6 +1,6 @@
 # reichenbach/iwork_mcp
 
-⭐ 52 · TypeScript · 推送 2026-11-18 · [GitHub](https://github.com/reichenbach/iwork_mcp) · 个人维护
+⭐ 52 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/reichenbach/iwork_mcp) · 个人维护
 
 **macOS 上让 AI 客户端自动化 iWork 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # bigint/rag.computer
 
-⭐ 101 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bigint/rag.computer) · [官网](https://rag.computer) · 个人维护
+⭐ 101 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigint/rag.computer) · [官网](https://rag.computer) · 个人维护
 
 **自托管 RAG 平台：文档摄取、嵌入与向量检索REST API**
 

@@ -1,6 +1,6 @@
 # patrickfreyer/apple-mail-mcp
 
-⭐ 295 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patrickfreyer/apple-mail-mcp) · 个人维护
+⭐ 296 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/patrickfreyer/apple-mail-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 读写与管理 Apple Mail 的 macOS 服务器**
 

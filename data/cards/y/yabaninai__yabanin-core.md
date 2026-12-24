@@ -1,6 +1,6 @@
 # yabaninai/yabanin-core
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yabaninai/yabanin-core) · [官网](https://yabanin.ai) · 组织维护
+⭐ 19 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yabaninai/yabanin-core) · [官网](https://yabanin.ai) · 组织维护
 
 **自托管 AI 网关与控制平面：路由请求、管控访问与预算**
 

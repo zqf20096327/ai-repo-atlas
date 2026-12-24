@@ -1,6 +1,6 @@
 # oujingzhou/ai-coding-for-beginners
 
-⭐ 232 · Python · 推送 2026-12-22 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护
+⭐ 234 · Python · 推送 2026-12-22 · [GitHub](https://github.com/oujingzhou/ai-coding-for-beginners) · 个人维护
 
 **基于斯坦福 CS146S 的 AI 编程课程资料集**
 

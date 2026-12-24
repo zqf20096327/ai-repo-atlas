@@ -1,6 +1,6 @@
 # AjjMC/ajjnn
 
-⭐ 15 · mcfunction · NOASSERTION · 推送 2026-08-20 · [GitHub](https://github.com/AjjMC/ajjnn) · 个人维护
+⭐ 15 · mcfunction · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AjjMC/ajjnn) · 个人维护
 
 **在 Minecraft 数据包中部署神经网络做推理的地图制作库**
 

@@ -1,6 +1,6 @@
 # arch3rPro/1Panel-Appstore
 
-⭐ 242 · CSS · MIT · 推送 2026-12-22 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
+⭐ 242 · CSS · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
 
 **为 1Panel 用户提供第三方应用合集，脚本化一键安装与更新**
 

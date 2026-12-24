@@ -1,6 +1,6 @@
 # ngocsangyem/MeowKit
 
-⭐ 18 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ngocsangyem/MeowKit) · [官网](https://docs.meowkit.dev/) · 个人维护
 
 **为 AI 编码 agent 安装技能/代理/规则/钩子工具包**
 

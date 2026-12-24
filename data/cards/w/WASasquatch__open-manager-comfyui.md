@@ -1,6 +1,6 @@
 # WASasquatch/open-manager-comfyui
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/WASasquatch/open-manager-comfyui) · 个人维护
 
 **ComfyUI 工作区整体管理器：管理包、模型、文件与资源**
 

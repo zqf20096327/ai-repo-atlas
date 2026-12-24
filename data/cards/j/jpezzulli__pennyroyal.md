@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 230 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **单卡 Blackwell GPU 上运行 Qwen3.8 长上下文推理的 SGLang 运行时**
 

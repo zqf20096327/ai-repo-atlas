@@ -1,6 +1,6 @@
 # Popovricardo2005/audio-ease-360-pan-suite
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Popovricardo2005/audio-ease-360-pan-suite) · [官网](https://popovricardo2005.github.io/audio-ease-360-pan-suite/) · 个人维护
+⭐ 176 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Popovricardo2005/audio-ease-360-pan-suite) · [官网](https://popovricardo2005.github.io/audio-ease-360-pan-suite/) · 个人维护
 
 **Audio Ease 360 Pan Suite 环绕声混音的 Windows 参考页**
 

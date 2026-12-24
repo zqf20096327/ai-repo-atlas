@@ -1,6 +1,6 @@
 # zinverno/veynrel
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/zinverno/veynrel) · [官网](https://github.com/zinverno/veynrel/blob/a25427589443d23997243b3b532caa8b20ed5d25/docs/wiki/Home.md) · 个人维护
 
 **Obsidian 插件：本地库检查、语义搜索与间隔重复**
 

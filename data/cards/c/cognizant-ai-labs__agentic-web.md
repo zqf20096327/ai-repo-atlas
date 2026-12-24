@@ -1,6 +1,6 @@
 # cognizant-ai-labs/agentic-web
 
-⭐ 100 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cognizant-ai-labs/agentic-web) · [官网](https://worldwideagenticweb.org/) · 组织维护
+⭐ 108 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cognizant-ai-labs/agentic-web) · [官网](https://worldwideagenticweb.org/) · 组织维护
 
 **开放智能体 Web 规范与工具包：让网站可被任意 agent 访问**
 

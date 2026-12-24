@@ -1,6 +1,6 @@
 # Kimberly-iyer/traceloop
 
-⭐ 50 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Kimberly-iyer/traceloop) · [官网](https://kimberly-iyer.github.io/traceloop/) · 个人维护
+⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Kimberly-iyer/traceloop) · [官网](https://kimberly-iyer.github.io/traceloop/) · 个人维护
 
 **面向 LLM 应用开发者的提示词/令牌/延迟追踪与 agent 调试工具**
 

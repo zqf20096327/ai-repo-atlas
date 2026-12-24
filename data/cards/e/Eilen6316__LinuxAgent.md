@@ -1,6 +1,6 @@
 # Eilen6316/LinuxAgent
 
-⭐ 56 · Python · 推送 2026-09-19 · [GitHub](https://github.com/Eilen6316/LinuxAgent) · 个人维护 · 中文 README
+⭐ 56 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Eilen6316/LinuxAgent) · 个人维护 · 中文 README
 
 **LLM 提议 Linux 运维命令、经策略与人工确认后执行的 CLI**
 

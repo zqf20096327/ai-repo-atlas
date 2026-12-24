@@ -1,6 +1,6 @@
 # Wyatt-Happy/mcp-rag-agent
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
 
 **个人与研发团队的自托管知识工作台：检索、问答与知识图谱**
 

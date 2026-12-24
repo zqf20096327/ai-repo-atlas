@@ -1,10 +1,10 @@
 # RizRiyz/luvus
 
-⭐ 1,039 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护 · 中文 README
+⭐ 1,039 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护 · 中文 README
 
-**AI 编码 agent 的任务控制终端复用器**
+**AI 编码 agent 的终端任务控制台：统一运行与监控**
 
-一个面向 AI 编码 agent 的终端工作区管理工具：在单个终端内并排运行多个 agent 与 shell，自动检测支持的 agent 并在侧栏显示工作/阻塞/完成/空闲状态、token 与费用；后台服务器使会话在断开或关闭终端后继续运行，重启后恢复布局与 agent 会话；另提供 Git 感知文件树、DIFF 审查（可向 agent 发送反馈）、任务编排队列、远程 SSH 工作区、可选 Web 客户端与 9 种语言界面。面向并行使用多个编码 agent 的开发者，通过安装脚本、PowerShell、deb/rpm 包分发。
+一个以 Rust 编写（crates.io 发布）、面向终端的多路复用器，把多个 AI 编码 agent 与 shell 并排运行在同一终端中。核心机制包括：无需插件即可自动检测支持的 agent 并在 AGENTS 侧栏显示状态、token、成本与上下文占用；后台服务器使会话在关闭终端或重启后保留并恢复 agent 对话；提供 Git 感知文件树、DIFF 审阅、可向运行中 agent 发送反馈；支持 worktree 编排、任务队列与 UHP 协议。提供 curl 脚本、PowerShell、.deb/.rpm 安装方式，支持 9 种界面语言。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自动检测支持的 agent 并显示实时状态、token、费用与上下文占用
-- 后台服务器支持 detach/关窗后 agent 继续运行，重启后恢复布局与会话
-- Git-aware 文件树与 DIFF 审查，可向运行中的 agent 发送审查反馈
-- UHP 1.0 方法注册表支持构建编排器，附 worktree 与任务队列
+- 自动检测支持的 agent，侧栏实时显示 working/blocked/done/idle 状态与 token、成本
+- 后台服务器支持 detach/重启后恢复布局与 agent 会话
+- Git 感知文件树与 DIFF 审阅，可将审阅意见发送给运行中的 agent
+- worktree 编排、依赖任务队列、质量门与 UHP 1.0 协议
 
 ## 适用场景
 
-- 在多个项目里并行运行 Claude Code、Codex 等 agent 并统一监控状态
-- 关掉终端后让长任务 agent 继续跑，回来恢复现场
-- 在终端内审查 agent 的代码改动并把反馈直接发给该 agent
+- 在同一终端并行运行多个 AI 编码 agent 并统一监控状态
+- 关闭终端或重启后恢复 agent 会话继续工作
+- 在不离开终端的情况下审阅 agent 的代码改动并反馈
+- 用任务队列与 worktree 协调多个 agent 的依赖任务
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: **Mission control for your AI coding agents.**
-> L94: - **Live status** for every supported agent, plus Mission Control for usage
-> L152: ## Supported agents
+> L146: |Agent|Live status|Session resume|Precise events (hook)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `6df5c55f2d31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bb90d145033e` · [字段定义](../../DATASET.md)*

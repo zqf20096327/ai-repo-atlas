@@ -1,6 +1,6 @@
 # Cloud-CV/EvalAI-Starters
 
-⭐ 86 · Python · 推送 2026-03-26 · [GitHub](https://github.com/Cloud-CV/EvalAI-Starters) · 组织维护
+⭐ 86 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Cloud-CV/EvalAI-Starters) · 组织维护
 
 **EvalAI 竞赛创建模板仓库：快速搭建 AI 评测挑战**
 

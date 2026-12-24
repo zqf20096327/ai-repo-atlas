@@ -1,6 +1,6 @@
 # Klimentios/talemondo-studio
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-11-08 · [GitHub](https://github.com/Klimentios/talemondo-studio) · [官网](https://github.com/Klimentios/Klimentios/blob/main/writing/talemondo-studio.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向创作者的本地 AI 电影制作工作台（MiniMax H3）**
 
@@ -11,7 +11,7 @@ TaleMondo Studio 是运行在 Mac 上的 AI 视频制作工作区，覆盖创意
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

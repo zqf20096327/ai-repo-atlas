@@ -1,6 +1,6 @@
 # ATOMScience-org/AMPL
 
-⭐ 150 · Jupyter Notebook · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ATOMScience-org/AMPL) · 组织维护
+⭐ 150 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ATOMScience-org/AMPL) · 组织维护
 
 **面向药物研发者的分子性质预测建模流水线**
 

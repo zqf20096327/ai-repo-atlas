@@ -1,6 +1,6 @@
 # snake-aabb-wtf/deepseek-web2api-free
 
-⭐ 258 · Python · Unlicense · 推送 2026-12-20 · [GitHub](https://github.com/snake-aabb-wtf/deepseek-web2api-free) · 个人维护 · 中文 README
+⭐ 259 · Python · Unlicense · 推送 2026-12-20 · [GitHub](https://github.com/snake-aabb-wtf/deepseek-web2api-free) · 个人维护 · 中文 README
 
 **为开发者把 DeepSeek 网页版转成 OpenAI 兼容 API 的代理**
 

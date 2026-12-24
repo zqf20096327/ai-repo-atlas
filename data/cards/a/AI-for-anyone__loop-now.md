@@ -1,6 +1,6 @@
 # AI-for-anyone/loop-now
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AI-for-anyone/loop-now) · [官网](https://loop-now.app) · 组织维护 · 中文 README
 
 **本地多 Agent 协作工作台：让编码 Agent 组队干活**
 

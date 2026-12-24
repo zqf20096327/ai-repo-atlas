@@ -1,6 +1,6 @@
 # flagdizero/jenny-android-ai-agent
 
-⭐ 136 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/flagdizero/jenny-android-ai-agent) · [官网](https://jenny.flagdizero.com) · 个人维护
+⭐ 137 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/flagdizero/jenny-android-ai-agent) · [官网](https://jenny.flagdizero.com) · 个人维护
 
 **运行在 Android 手机上的 local-first 个人 AI agent**
 

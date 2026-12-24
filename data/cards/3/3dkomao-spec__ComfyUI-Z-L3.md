@@ -1,6 +1,6 @@
 # 3dkomao-spec/ComfyUI-Z-L3
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dkomao-spec/ComfyUI-Z-L3) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3dkomao-spec/ComfyUI-Z-L3) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供三级显存/内存/磁盘模型权重卸载节点**
 

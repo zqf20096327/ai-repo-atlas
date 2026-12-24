@@ -1,6 +1,6 @@
 # dexadata/dexaflow
 
-⭐ 63 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
+⭐ 63 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dexadata/dexaflow) · [官网](https://dexaflow.dexadata.ai/) · 组织维护
 
 **在 Kubernetes 上运行 Airflow SDK DAG 的容器化工作流编排器**
 

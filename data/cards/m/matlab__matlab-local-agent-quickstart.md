@@ -1,6 +1,6 @@
 # matlab/matlab-local-agent-quickstart
 
-⭐ 12 · MATLAB · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/matlab/matlab-local-agent-quickstart) · [官网](https://mathworks.com/matlabcentral/discussions/ai) · 组织维护
+⭐ 13 · MATLAB · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/matlab/matlab-local-agent-quickstart) · [官网](https://mathworks.com/matlabcentral/discussions/ai) · 组织维护
 
 **让本地 LLM 编码代理在离线状态下操作 MATLAB 的快速上手指南**
 

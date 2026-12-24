@@ -1,6 +1,6 @@
 # ngofatou/swarm-openai
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ngofatou/swarm-openai) · [官网](https://ngofatou.github.io/swarm-openai/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Python 多智能体编排框架：代理交接、共享内存与并行路由**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

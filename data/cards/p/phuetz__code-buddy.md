@@ -1,6 +1,6 @@
 # phuetz/code-buddy
 
-⭐ 54 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/phuetz/code-buddy) · [官网](https://phuetz.github.io/code-buddy/) · 个人维护
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/phuetz/code-buddy) · [官网](https://phuetz.github.io/code-buddy/) · 个人维护
 
 **终端本地优先的 AI 编码 agent，支持 64 个 LLM 提供方**
 

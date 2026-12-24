@@ -1,6 +1,6 @@
 # rfprod/nx-ng-starter
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
 
 **面向全栈开发者的 Angular/NestJS 单仓库启动模板**
 

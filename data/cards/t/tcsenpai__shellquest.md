@@ -1,6 +1,6 @@
 # tcsenpai/shellquest
 
-⭐ 22 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/tcsenpai/shellquest) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-09-08 · [GitHub](https://github.com/tcsenpai/shellquest) · 个人维护
 
 **用 Linux 终端命令解谜的文字版密室逃脱游戏与引擎**
 

@@ -1,6 +1,6 @@
 # dramaclaw/dramaclaw
 
-⭐ 5,576 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
+⭐ 5,188 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dramaclaw/dramaclaw) · [官网](https://dramaclaw.ai) · 组织维护 · 中文 README
 
 **自托管的 AIGC 视频生产线：从剧本到成片一条流水线**
 

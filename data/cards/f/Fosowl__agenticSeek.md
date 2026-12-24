@@ -1,6 +1,6 @@
 # Fosowl/agenticSeek
 
-⭐ 27,763 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Fosowl/agenticSeek) · [官网](http://agenticseek.tech) · 个人维护 · 中文 README
+⭐ 27,766 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Fosowl/agenticSeek) · [官网](http://agenticseek.tech) · 个人维护 · 中文 README
 
 **本地运行的自主 AI 代理：搜索浏览、写码、拆解任务**
 

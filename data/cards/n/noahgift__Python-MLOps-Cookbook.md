@@ -1,6 +1,6 @@
 # noahgift/Python-MLOps-Cookbook
 
-⭐ 440 · Jupyter Notebook · CC0-1.0 · 推送 2026-11-27 · [GitHub](https://github.com/noahgift/Python-MLOps-Cookbook) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=Python-MLOps-Cookbook) · 个人维护
+⭐ 440 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/Python-MLOps-Cookbook) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=Python-MLOps-Cookbook) · 个人维护
 
 **面向 MLOps 学习者的容器化 Flask 机器学习服务示例库**
 

@@ -1,6 +1,6 @@
 # yourhoneypomelo-cell/Continuity
 
-⭐ 26 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yourhoneypomelo-cell/Continuity) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yourhoneypomelo-cell/Continuity) · 个人维护 · 中文 README
 
 **给 AI 编码 agent 提供基于 Markdown 文件的跨会话记忆**
 

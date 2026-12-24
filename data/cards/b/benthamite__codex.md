@@ -1,6 +1,6 @@
 # benthamite/codex
 
-⭐ 18 · Emacs Lisp · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
+⭐ 18 · Emacs Lisp · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/benthamite/codex) · [官网](https://stafforini.com/notes/codex/) · 个人维护
 
 **在 Emacs 内运行 OpenAI Codex CLI 的集成包**
 

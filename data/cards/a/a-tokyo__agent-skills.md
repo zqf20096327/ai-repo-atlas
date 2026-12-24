@@ -1,6 +1,6 @@
 # a-tokyo/agent-skills
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/a-tokyo/agent-skills) · [官网](https://skills.sh/a-tokyo/agent-skills) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/a-tokyo/agent-skills) · [官网](https://skills.sh/a-tokyo/agent-skills) · 个人维护
 
 **面向 AI 编码助手的可复用技能集合（6 个技能）**
 

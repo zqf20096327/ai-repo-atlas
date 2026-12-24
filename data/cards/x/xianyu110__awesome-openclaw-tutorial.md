@@ -1,6 +1,6 @@
 # xianyu110/awesome-openclaw-tutorial
 
-⭐ 4,582 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/xianyu110/awesome-openclaw-tutorial) · [官网](https://awesome.tryopenclaw.asia/) · 个人维护 · 中文 README
+⭐ 4,580 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/xianyu110/awesome-openclaw-tutorial) · [官网](https://awesome.tryopenclaw.asia/) · 个人维护 · 中文 README
 
 **OpenClaw 中文教程：帮个人用户安装配置使用 AI 工作助手**
 

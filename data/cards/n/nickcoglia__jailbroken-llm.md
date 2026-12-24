@@ -1,6 +1,6 @@
 # nickcoglia/jailbroken-llm
 
-⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/nickcoglia/jailbroken-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 OpenAI 兼容 API 提供无审查模型的平台**
 

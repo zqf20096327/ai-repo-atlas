@@ -1,6 +1,6 @@
 # agentjido/llmdb
 
-⭐ 69 · Elixir · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentjido/llmdb) · [官网](https://llmcatalog.dev) · 组织维护
+⭐ 69 · Elixir · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agentjido/llmdb) · [官网](https://llmcatalog.dev) · 组织维护
 
 **面向 Elixir/Node 开发者的 LLM 模型元数据离线目录库**
 

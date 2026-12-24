@@ -1,6 +1,6 @@
 # buuzzy/Qura
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/buuzzy/Qura) · 个人维护 · 中文 README
+⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/buuzzy/Qura) · 个人维护 · 中文 README
 
 **macOS 实时视听桌面助手：看屏幕听语音直接操作电脑**
 

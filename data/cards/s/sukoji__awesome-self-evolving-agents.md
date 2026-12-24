@@ -1,6 +1,6 @@
 # sukoji/awesome-self-evolving-agents
 
-⭐ 11 · Python · CC0-1.0 · 推送 2026-12-14 · [GitHub](https://github.com/sukoji/awesome-self-evolving-agents) · [官网](https://github.com/sukoji/awesome-self-evolving-agents#readme) · 个人维护
+⭐ 11 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/sukoji/awesome-self-evolving-agents) · [官网](https://github.com/sukoji/awesome-self-evolving-agents#readme) · 个人维护
 
 **自演化 LLM agent 研究论文策展地图（315+ 篇，18 主题）**
 

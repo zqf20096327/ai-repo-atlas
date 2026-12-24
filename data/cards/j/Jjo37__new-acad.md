@@ -1,6 +1,6 @@
 # Jjo37/new-acad
 
-⭐ 86 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
+⭐ 86 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Jjo37/new-acad) · 个人维护 · 中文 README
 
 **把 AI 工程助手装进 AutoCAD / Civil 3D，用自然语言操作 CAD**
 

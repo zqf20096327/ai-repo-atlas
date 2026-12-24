@@ -1,6 +1,6 @@
 # Mantux775/NVAI-open
 
-⭐ 93 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Mantux775/NVAI-open) · [官网](https://github.com/Mantux775/NVAI-open/releases) · 个人维护
+⭐ 94 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Mantux775/NVAI-open) · [官网](https://github.com/Mantux775/NVAI-open/releases) · 个人维护
 
 **本地运行的视频/图像/语音/音乐/3D 资产生成工作室**
 

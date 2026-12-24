@@ -1,6 +1,6 @@
 # theagentplane/tokenops
 
-⭐ 86 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 个人维护
+⭐ 86 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/theagentplane/tokenops) · [官网](https://tokenops.theagentplane.org) · 个人维护
 
 **为九个编码 agent 提供运行级 token 预算管控与用量诊断**
 

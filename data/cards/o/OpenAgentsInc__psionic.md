@@ -1,6 +1,6 @@
 # OpenAgentsInc/psionic
 
-⭐ 21 · Jai · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
+⭐ 21 · Jai · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
 
 **纯 Coax 编写的 ML 推理与训练引擎（Metal 4/CUDA/CPU）**
 

@@ -1,6 +1,6 @@
 # nexu-io/motion-anything
 
-⭐ 1,213 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/motion-anything) · [官网](https://open-design.ai/studio/motion) · 组织维护 · 中文 README
+⭐ 1,216 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nexu-io/motion-anything) · [官网](https://open-design.ai/studio/motion) · 组织维护 · 中文 README
 
 **面向前端/动效开发者的对话式网页动效生成与编辑引擎**
 

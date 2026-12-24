@@ -1,6 +1,6 @@
 # Consensus-NLP/consensus-mcp
 
-⭐ 30 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
+⭐ 31 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Consensus-NLP/consensus-mcp) · [官网](https://docs.consensus.app/consensus-mcp) · 组织维护
 
 **给 Claude/ChatGPT 等 MCP 客户端提供学术文献语义搜索**
 

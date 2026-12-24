@@ -1,6 +1,6 @@
 # fastcrw/crw
 
-⭐ 1,412 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 组织维护
+⭐ 1,413 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/fastcrw/crw) · [官网](https://fastcrw.com) · 组织维护
 
 **给 AI Agent 用的 Firecrawl 兼容网页抓取/爬取/搜索 API**
 

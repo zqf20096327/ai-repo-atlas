@@ -1,6 +1,6 @@
 # kolega-ai/kolega-code
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kolega-ai/kolega-code) · [官网](https://kolega-ai.github.io/kolega-code/) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kolega-ai/kolega-code) · [官网](https://kolega-ai.github.io/kolega-code/) · 组织维护
 
 **终端编码 agent：模型自写多 agent 编排程序**
 

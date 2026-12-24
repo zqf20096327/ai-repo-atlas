@@ -1,6 +1,6 @@
 # aicademyorg/AIcademy
 
-⭐ 306 · TypeScript · MIT · 推送 2026-02-18 · [GitHub](https://github.com/aicademyorg/AIcademy) · [官网](https://aicademyorg.netlify.app) · 组织维护
+⭐ 307 · TypeScript · MIT · 推送 2026-02-18 · [GitHub](https://github.com/aicademyorg/AIcademy) · [官网](https://aicademyorg.netlify.app) · 组织维护
 
 **提供免费 AI 教育的社区及配套网站项目**
 

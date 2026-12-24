@@ -1,6 +1,6 @@
 # anandanair/shortlisted
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anandanair/shortlisted) · [官网](https://github.com/anandanair/shortlisted/releases/latest) · 个人维护
 
 **求职者的 AI 求职代理：找职位、打分、定制简历并跟踪申请**
 

@@ -1,10 +1,10 @@
 # zeekk0/OpenAmika
 
-⭐ 900 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/zeekk0/OpenAmika) · [官网](https://www.mekahime.com/openamika) · 个人维护
+⭐ 922 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeekk0/OpenAmika) · [官网](https://www.mekahime.com/openamika) · 个人维护
 
-**开源 AI 陪伴应用：Live2D 形象+实时语音+长期记忆，本地运行**
+**开源 AI 伴侣 Amika：Live2D 形象+实时语音+长期记忆，供个人本地运行**
 
-MekaHime 的 AI 陪伴角色 Amika 的开源实现，以本地服务形式运行（默认端口 53000，浏览器访问）。提供 Live2D 形象、实时语音（语音识别与语音合成，语音模型需接受许可后下载）、长期记忆（memory_f 与 brain/memories 目录，更新时可备份保留），大脑通过 OpenRouter API 或 Ollama 接入。Windows 提供七步安装脚本，Linux 支持 Ubuntu/Arch，无 NVIDIA 卡可加 --cpu 参数运行。
+MekaHime 的 AI 伴侣 Amika 的开源版本：提供 Live2D 虚拟形象、实时语音对话（语音识别与 TTS）、长期记忆存储，以及桌面宠物模式与 Discord/Telegram 等消息渠道接入。大脑默认走 OpenRouter 预付费 API，也可配置 Ollama 本地运行。Windows 提供 7 步安装流程（含 PowerShell 脚本与一键 .bat），支持 Ubuntu/Arch Linux，Linux 下可用 --cpu 在无 NVIDIA 显卡时运行。更新时自动备份记忆与设置。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ MekaHime 的 AI 陪伴角色 Amika 的开源实现，以本地服务形式运行
 
 ## 能力要点
 
-- Live2D 形象与实时语音对话（TTS 模型约 5.5 GB 下载）
-- 长期记忆持久化，更新时自动备份到 backups 目录
-- 大脑支持 OpenRouter 或 Ollama 两种接入方式
-- 桌面宠物模式（Qt6 WebEngine）与 Tailscale 手机访问
+- Live2D 虚拟形象与实时语音对话
+- 长期记忆存储于 memory_f 与 brain/memories，更新时自动备份
+- 大脑可选 OpenRouter API 或 Ollama 本地模型
+- 支持 Windows、Ubuntu、Arch 安装及桌面宠物模式
 
 ## 适用场景
 
-- 在自己电脑上运行一个带形象和声音的 AI 陪伴角色
-- 通过手机（Tailscale Serve）随时随地和她对话
-- 接入 Discord/Telegram 消息服务
+- 在本地电脑运行一个有形象和声音的 AI 陪伴角色
+- 通过浏览器页面与 Amika 对话并保留长期记忆
+- 把 Amika 接入自己的手机或智能家居设备
 
 ## 场景标签
 
-`语音 Agent` `聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`语音 Agent` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `05cda02f5db3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `eb6d23d9c0a9` · [字段定义](../../DATASET.md)*

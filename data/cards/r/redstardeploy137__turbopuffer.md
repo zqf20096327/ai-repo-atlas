@@ -1,6 +1,6 @@
 # redstardeploy137/turbopuffer
 
-⭐ 40 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/redstardeploy137/turbopuffer) · [官网](https://redstardeploy137.github.io/turbopuffer/) · 个人维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/redstardeploy137/turbopuffer) · [官网](https://redstardeploy137.github.io/turbopuffer/) · 个人维护
 
 **面向 Turbopuffer 用户的访谈式参考页面（Windows 版）**
 

@@ -1,6 +1,6 @@
 # crestalnetwork/intentkit
 
-⭐ 6,510 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/crestalnetwork/intentkit) · [官网](https://intentcat.com/docs) · 组织维护
+⭐ 6,509 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/crestalnetwork/intentkit) · [官网](https://intentcat.com/docs) · 组织维护
 
 **自托管 AI agent 集群服务器：管理协作型 agent 团队**
 

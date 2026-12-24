@@ -1,10 +1,10 @@
 # peonist-ai/halogen-flash-server
 
-⭐ 1,676 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 个人维护
+⭐ 1,682 · Shell · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/peonist-ai/halogen-flash-server) · [官网](https://peonist.ai/halogen/) · 组织维护
 
-**在 AMD Strix Halo 上本地运行 Qwen 系列模型的推理服务**
+**在 AMD Strix Halo 上以 OpenAI/Anthropic API 本地运行 Qwen 模型的推理服务器**
 
-面向 AMD Ryzen AI Max+ 395（Strix Halo）平台的开源推理服务器：以容器镜像分发，针对单一 GPU 与指定模型家族（Qwen3.8-Flash-Next，另支持 Qwen3.8-27B、Qwen4-35B-A3B）编写内核，在同一端口暴露 OpenAI 与 Anthropic 兼容 API。支持投机解码（temperature 0 下输出与串行贪心解码逐字节一致）、prompt lookup、长上下文、多会话并发、llama.cpp GGUF 直接加载、NPU 小模型，以及 Flint 与 Inkling-2-Mini 预览镜像。README 提供基准数字、文档树与 AGENTS.md 部署指南。
+针对 AMD Strix Halo（Ryzen AI Max+ 395）单一定制内核的本地推理服务器，运行 Qwen3.8-Flash-Next、Qwen3.8-27B、Qwen4-35B-A3B 等模型，通过一个端口同时提供 OpenAI 与 Anthropic 兼容 API。README 声明无通用运行时层与回退路径，仅在指定 GPU 上运行；支持投机解码的贪心一致性保证、llama.cpp GGUF 直接读取、NPU 小模型、多会话并发（HALOGEN_KV_SLOTS）与 Loom 程序。仅支持这一块硬件，需调整 BIOS 显存划分。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 同一端口提供 OpenAI 与 Anthropic 兼容 API
-- 直接读取 llama.cpp GGUF 文件，无需转换
-- 投机解码在 temperature 0 下输出与串行贪心解码逐字节一致
-- 支持多模型检查点（Qwen3.8-Flash-Next / Qwen3.8-27B / Qwen4-35B-A3B / Flint / Inkling-2-Mini）
+- 一个端口同时提供 OpenAI 兼容与 Anthropic 兼容 API
+- 可直接读取 llama.cpp GGUF 检查点，无需转换
+- 支持 Qwen3.8-Flash-Next、Qwen3.8-27B、Qwen4-35B-A3B 及 NPU 小模型
+- 投机解码在贪心温度 0 下输出与串行解码字节一致
 
 ## 适用场景
 
-- 在 Strix Halo 机器上本地部署 Qwen 系列模型服务
-- 为编码 agent 会话提供长上下文本地推理后端
-- 通过 OpenAI/Anthropic 兼容 API 接入现有客户端（Codex、Claude Code 等）
+- 在 Strix Halo 机器上通过 OpenAI API 给编码 agent 提供长上下文本地后端
+- 让 Claude Code 或 Codex 指向本地模型服务
+- 单机多会话并发提供 Qwen4-35B-A3B 推理
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L5: **halogen™ is the fastest way to run Qwen3.8-Flash-Next on AMD Strix Halo,
-> L39: OpenAI-compatible API you use. Prefill barely decays with depth: 131,072
+> L78: Since 0.7.0 the engine also opens a **llama.cpp GGUF** of this model directly:
 > L103: |Clients|Codex (Responses API) · Claude Code (Messages API) · agent harnesses · sessions: keep, fork, join|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `36c9205e8427` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `60db8b429ff2` · [字段定义](../../DATASET.md)*

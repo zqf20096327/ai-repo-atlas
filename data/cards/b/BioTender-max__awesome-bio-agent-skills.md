@@ -1,6 +1,6 @@
 # BioTender-max/awesome-bio-agent-skills
 
-⭐ 250 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/BioTender-max/awesome-bio-agent-skills) · [官网](https://biotender-max.github.io/awesome-bio-agent-skills/) · 组织维护 · 中文 README
+⭐ 251 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/BioTender-max/awesome-bio-agent-skills) · [官网](https://biotender-max.github.io/awesome-bio-agent-skills/) · 组织维护 · 中文 README
 
 **为生物医学研究的 AI agent 提供技能目录检索与安装**
 

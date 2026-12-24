@@ -1,6 +1,6 @@
 # Pandluto/oh-my-blender
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Pandluto/oh-my-blender) · 个人维护 · 中文 README
+⭐ 40 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Pandluto/oh-my-blender) · 个人维护 · 中文 README
 
 **Agent 驱动的 Blender 2D/3D 动效框架，可编辑输出**
 

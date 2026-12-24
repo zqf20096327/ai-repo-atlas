@@ -1,6 +1,6 @@
 # microsoft/scope
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/scope) · [官网](https://microsoft.github.io/scope/) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/scope) · [官网](https://microsoft.github.io/scope/) · 组织维护
 
 **微软开源的 AI agent 体验评估平台（研究预览）**
 

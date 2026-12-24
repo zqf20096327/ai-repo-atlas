@@ -1,6 +1,6 @@
 # wendashi/awesome-3D-Generative-Models
 
-⭐ 65 · 推送 2026-11-15 · [GitHub](https://github.com/wendashi/awesome-3D-Generative-Models) · 个人维护 · 中文 README
+⭐ 66 · 推送 2026-11-15 · [GitHub](https://github.com/wendashi/awesome-3D-Generative-Models) · 个人维护 · 中文 README
 
 **面向研究者的3D生成模型论文与仓库分类清单**
 

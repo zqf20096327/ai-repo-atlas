@@ -1,6 +1,6 @@
 # MaximaLabs/dev-mcp-suite
 
-⭐ 96 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MaximaLabs/dev-mcp-suite) · [官网](https://maximalabs.tech) · 个人维护
+⭐ 97 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MaximaLabs/dev-mcp-suite) · [官网](https://maximalabs.tech) · 个人维护
 
 **为编码 agent 提供持久项目记忆与会话交接的本地 MCP 服务器套件**
 

@@ -1,6 +1,6 @@
 # XNCORP/XENIDE-HARNESS
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/XNCORP/XENIDE-HARNESS) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/XNCORP/XENIDE-HARNESS) · 个人维护
 
 **Windows 本地优先的 AI 编码桌面客户端：执行命令前先征得确认**
 

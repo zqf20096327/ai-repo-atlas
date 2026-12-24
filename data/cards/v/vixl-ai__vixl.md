@@ -1,6 +1,6 @@
 # vixl-ai/vixl
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixl-ai/vixl) · [官网](https://vixl.app/) · 个人维护
 
 **本地优先桌面编码 Agent：自带编辑器、BYOK 与 MCP**
 

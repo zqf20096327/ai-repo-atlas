@@ -1,6 +1,6 @@
 # snap-stanford/Biomni
 
-⭐ 4,163 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/snap-stanford/Biomni) · [官网](https://biomni.stanford.edu) · 组织维护
+⭐ 4,164 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/snap-stanford/Biomni) · [官网](https://biomni.stanford.edu) · 组织维护
 
 **斯坦福的生物医学 AI agent，自主执行科研任务**
 

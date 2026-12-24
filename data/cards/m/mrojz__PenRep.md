@@ -1,6 +1,6 @@
 # mrojz/PenRep
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mrojz/PenRep) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mrojz/PenRep) · 个人维护
 
 **自托管渗透测试报告与项目管理平台，集成 Burp Suite 与 AI 分析**
 

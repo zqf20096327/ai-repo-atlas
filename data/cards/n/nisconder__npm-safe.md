@@ -1,6 +1,6 @@
 # nisconder/npm-safe
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/nisconder/npm-safe) · [官网](https://www.npmjs.com/package/@npm-safe/core) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nisconder/npm-safe) · [官网](https://www.npmjs.com/package/@npm-safe/core) · 组织维护 · 中文 README
 
 **npm 供应链安全扫描器：装前检查包风险，支持 CLI/CI/桌面**
 

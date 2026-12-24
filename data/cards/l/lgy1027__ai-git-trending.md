@@ -1,6 +1,6 @@
 # lgy1027/ai-git-trending
 
-⭐ 12 · Vue · 推送 2026-10-28 · [GitHub](https://github.com/lgy1027/ai-git-trending) · [官网](https://git-report.iepose.cn/) · 个人维护 · 中文 README
+⭐ 12 · Vue · 推送 2026-12-24 · [GitHub](https://github.com/lgy1027/ai-git-trending) · [官网](https://git-report.iepose.cn/) · 个人维护 · 中文 README
 
 **自动抓取 GitHub Trending 并用 LLM 生成分析报告与 Web 看板**
 

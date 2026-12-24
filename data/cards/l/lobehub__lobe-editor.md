@@ -1,6 +1,6 @@
 # lobehub/lobe-editor
 
-⭐ 190 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lobehub/lobe-editor) · [官网](https://editor.lobehub.com) · 组织维护
+⭐ 190 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lobehub/lobe-editor) · [官网](https://editor.lobehub.com) · 组织维护
 
 **给开发者构建 AI 应用的 React 富文本编辑器**
 

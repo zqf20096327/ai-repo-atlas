@@ -1,6 +1,6 @@
 # SeraphimSerapis/tool-eval-bench
 
-⭐ 458 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
+⭐ 458 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
 
 **LLM 服务栈与工具调用基准 CLI：109 场景确定性评测**
 

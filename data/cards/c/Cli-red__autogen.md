@@ -1,6 +1,6 @@
 # Cli-red/autogen
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Cli-red/autogen) · [官网](https://cli-red.github.io/autogen/) · 个人维护
+⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Cli-red/autogen) · [官网](https://cli-red.github.io/autogen/) · 个人维护
 
 **面向 Windows 用户的多智能体 LLM 工作流构建工具参考页**
 

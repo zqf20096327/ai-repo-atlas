@@ -1,6 +1,6 @@
 # RoyAbra27/cc-jig
 
-⭐ 3 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RoyAbra27/cc-jig) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/RoyAbra27/cc-jig) · 个人维护
 
 **把对 Claude Code 的纠正固化为强制规则的 harness**
 

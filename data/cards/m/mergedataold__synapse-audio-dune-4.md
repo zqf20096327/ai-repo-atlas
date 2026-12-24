@@ -1,6 +1,6 @@
 # mergedataold/synapse-audio-dune-4
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mergedataold/synapse-audio-dune-4) · [官网](https://mergedataold.github.io/synapse-audio-dune-4/) · 个人维护
+⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mergedataold/synapse-audio-dune-4) · [官网](https://mergedataold.github.io/synapse-audio-dune-4/) · 个人维护
 
 **面向声音设计师的 Synapse Audio Dune 4 使用参考页**
 

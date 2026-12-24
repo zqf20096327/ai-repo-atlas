@@ -1,6 +1,6 @@
 # nomily-ai/nomily-app
 
-⭐ 1,024 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
+⭐ 1,025 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nomily-ai/nomily-app) · [官网](https://geekis.com) · 组织维护 · 中文 README
 
 **BYOK 的手机端语音第二大脑：录音转写、总结并接入 AI Agent**
 

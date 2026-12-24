@@ -1,6 +1,6 @@
 # RodCor/kimetsu
 
-⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RodCor/kimetsu) · 个人维护
 
 **给编码 agent 配套的本地记忆边车：捕获并回注经验教训**
 

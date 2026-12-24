@@ -1,6 +1,6 @@
 # mas-bandwidth/nova-tools
 
-⭐ 24 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mas-bandwidth/nova-tools) · [官网](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mas-bandwidth/nova-tools) · [官网](https://github.com/mas-bandwidth/nova-tools/blob/main/docs/README.md) · 个人维护
 
 **让不同模型的多 AI 团队共享工具协作的套件**
 

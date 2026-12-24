@@ -1,6 +1,6 @@
 # openamer/openamer
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openamer/openamer) · [官网](https://openamer.com/) · 组织维护
 
 **自托管 AI agent：持久记忆、可扩展工具与后台桌面控制**
 

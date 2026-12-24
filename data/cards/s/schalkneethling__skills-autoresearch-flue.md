@@ -1,6 +1,6 @@
 # schalkneethling/skills-autoresearch-flue
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/schalkneethling/skills-autoresearch-flue) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/schalkneethling/skills-autoresearch-flue) · 个人维护
 
 **基于 Flue 的 agent 技能自动研究评测框架（alpha）**
 

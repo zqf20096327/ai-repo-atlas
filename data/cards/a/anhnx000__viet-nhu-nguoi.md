@@ -1,6 +1,6 @@
 # anhnx000/viet-nhu-nguoi
 
-⭐ 143 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护
+⭐ 144 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anhnx000/viet-nhu-nguoi) · [官网](https://github.com/anhnx000/viet-nhu-nguoi#readme) · 个人维护
 
 **让 AI 写出越南语自然文风的 Claude Code/Codex/Cursor 技能**
 

@@ -1,6 +1,6 @@
 # SAP/leanix-ai-plugins
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SAP/leanix-ai-plugins) · 组织维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SAP/leanix-ai-plugins) · 组织维护
 
 **为 AI 编码代理提供 LeanIX 技能与 MCP 集成的插件集**
 

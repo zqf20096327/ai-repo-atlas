@@ -1,6 +1,6 @@
 # opendatalab/MinerU-HTML
 
-⭐ 308 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/opendatalab/MinerU-HTML) · [官网](https://opendatalab.com/ai-ready/AICC#playground) · 组织维护 · 中文 README
+⭐ 309 · Python · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/opendatalab/MinerU-HTML) · [官网](https://opendatalab.com/ai-ready/AICC#playground) · 组织维护 · 中文 README
 
 **SLM 驱动的 HTML 正文提取工具，输出干净正文供 RAG 与语料构建**
 

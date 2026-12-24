@@ -1,6 +1,6 @@
 # naimkatiman/tradeclaw
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/naimkatiman/tradeclaw) · [官网](https://tradeclaw.win) · 个人维护
 
 **自托管交易信号研究终端：公开可查的成本调整后信号台账**
 

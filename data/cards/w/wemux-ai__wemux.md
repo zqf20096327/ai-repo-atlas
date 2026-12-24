@@ -1,6 +1,6 @@
 # wemux-ai/wemux
 
-⭐ 194 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wemux-ai/wemux) · [官网](https://wemux.ai) · 组织维护 · 中文 README
+⭐ 194 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wemux-ai/wemux) · [官网](https://wemux.ai) · 组织维护 · 中文 README
 
 **自托管的 AI agent 编排协作平台：人定目标，agent 在本地 worker 执行**
 

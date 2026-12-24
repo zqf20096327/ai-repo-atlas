@@ -1,6 +1,6 @@
 # xvirobotics/metabot
 
-⭐ 1,028 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xvirobotics/metabot) · [官网](https://metabot.xvirobotics.com/) · 组织维护 · 中文 README
+⭐ 1,029 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/xvirobotics/metabot) · [官网](https://metabot.xvirobotics.com/) · 组织维护 · 中文 README
 
 **自托管的个人 AI Agent 工作台，从 IM 聊天驱动多个编码引擎**
 

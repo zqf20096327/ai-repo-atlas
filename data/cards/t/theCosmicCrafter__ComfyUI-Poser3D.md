@@ -1,6 +1,6 @@
 # theCosmicCrafter/ComfyUI-Poser3D
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/theCosmicCrafter/ComfyUI-Poser3D) · 个人维护
 
 **ComfyUI 内嵌多角色 3D 摆姿编辑器，生成对齐姿态控制图**
 

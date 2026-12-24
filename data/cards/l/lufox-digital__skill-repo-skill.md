@@ -1,6 +1,6 @@
 # lufox-digital/skill-repo-skill
 
-⭐ 25 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
+⭐ 25 · Shell · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
 
 **面向 agent 开发者的 skill 仓库结构规范技能**
 

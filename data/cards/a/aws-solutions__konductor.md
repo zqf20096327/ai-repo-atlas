@@ -1,6 +1,6 @@
 # aws-solutions/konductor
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-solutions/konductor) · [官网](https://aws-solutions.github.io/konductor/) · 组织维护
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aws-solutions/konductor) · [官网](https://aws-solutions.github.io/konductor/) · 组织维护
 
 **为开发者提供覆盖 SDLC 的多 AI agent 团队编排**
 

@@ -1,6 +1,6 @@
 # Sparticle62ops/pssa
 
-⭐ 124 · Rust · GPL-3.0 · 推送 2026-12-03 · [GitHub](https://github.com/Sparticle62ops/pssa) · [官网](https://sparticle62ops.github.io/pssa/) · 个人维护
+⭐ 124 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Sparticle62ops/pssa) · [官网](https://sparticle62ops.github.io/pssa/) · 个人维护
 
 **Rust 从零实现的非 Transformer 语言模型，供研究者训练实验**
 

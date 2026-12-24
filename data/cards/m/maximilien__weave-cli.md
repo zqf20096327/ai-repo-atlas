@@ -1,6 +1,6 @@
 # maximilien/weave-cli
 
-⭐ 35 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/maximilien/weave-cli) · [官网](https://github.com/maximilien/weave-cli) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/maximilien/weave-cli) · [官网](https://github.com/maximilien/weave-cli) · 个人维护
 
 **统一管理 11 种向量数据库集合与文档的 Go CLI，含 AI Agent 模式**
 

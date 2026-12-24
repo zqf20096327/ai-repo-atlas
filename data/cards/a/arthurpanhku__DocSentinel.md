@@ -1,6 +1,6 @@
 # arthurpanhku/DocSentinel
 
-⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
+⭐ 94 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
 
 **面向安全团队的 AI SSDLC 文档评估与合规平台**
 

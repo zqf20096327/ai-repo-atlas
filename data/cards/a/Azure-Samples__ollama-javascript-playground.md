@@ -1,6 +1,6 @@
 # Azure-Samples/ollama-javascript-playground
 
-⭐ 28 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Azure-Samples/ollama-javascript-playground) · [官网](https://aka.ms/ai/js/play) · 组织维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Azure-Samples/ollama-javascript-playground) · [官网](https://aka.ms/ai/js/play) · 组织维护
 
 **浏览器中体验生成式 AI 模型的 JavaScript Playground**
 

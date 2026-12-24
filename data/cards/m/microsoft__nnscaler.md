@@ -1,6 +1,6 @@
 # microsoft/nnscaler
 
-⭐ 139 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/nnscaler) · [官网](https://nnscaler.readthedocs.io) · 组织维护
+⭐ 140 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/microsoft/nnscaler) · [官网](https://nnscaler.readthedocs.io) · 组织维护
 
 **把单 GPU 的 DNN/LLM 模型编译为多 GPU 并行训练程序**
 

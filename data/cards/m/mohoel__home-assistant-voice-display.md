@@ -1,6 +1,6 @@
 # mohoel/home-assistant-voice-display
 
-⭐ 34 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
+⭐ 34 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
 
 **带圆形 AMOLED 屏的 Home Assistant 语音卫星固件**
 

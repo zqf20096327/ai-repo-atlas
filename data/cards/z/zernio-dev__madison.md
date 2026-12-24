@@ -1,6 +1,6 @@
 # zernio-dev/madison
 
-⭐ 71 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
+⭐ 168 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
 
 **自托管 AI agent：监控并管理 Google 与 Meta 广告账户**
 

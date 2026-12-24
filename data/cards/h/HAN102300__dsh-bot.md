@@ -1,6 +1,6 @@
 # HAN102300/dsh-bot
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HAN102300/dsh-bot) · [官网](https://www.npmjs.com/package/@zifeng1023/dsh-bot) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HAN102300/dsh-bot) · [官网](https://www.npmjs.com/package/@zifeng1023/dsh-bot) · 个人维护 · 中文 README
 
 **DSH 插件：常驻定时 AI 队友，带演习与回滚**
 

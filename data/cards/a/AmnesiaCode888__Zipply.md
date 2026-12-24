@@ -1,6 +1,6 @@
 # AmnesiaCode888/Zipply
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AmnesiaCode888/Zipply) · [官网](https://t.me/zipplyai) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AmnesiaCode888/Zipply) · [官网](https://t.me/zipplyai) · 个人维护
 
 **给开发者的桌面自主 AI 编码工作区**
 

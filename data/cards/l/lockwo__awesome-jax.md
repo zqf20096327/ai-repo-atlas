@@ -1,6 +1,6 @@
 # lockwo/awesome-jax
 
-⭐ 58 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/lockwo/awesome-jax) · [官网](https://lockwo.github.io/awesome-jax/) · 个人维护
+⭐ 59 · CC0-1.0 · 推送 2026-11-16 · [GitHub](https://github.com/lockwo/awesome-jax) · [官网](https://lockwo.github.io/awesome-jax/) · 个人维护
 
 **面向 ML 研究者的 JAX 库与资源清单**
 

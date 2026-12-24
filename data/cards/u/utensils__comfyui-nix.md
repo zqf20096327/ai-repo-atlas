@@ -1,6 +1,6 @@
 # utensils/comfyui-nix
 
-⭐ 180 · Nix · MIT · 推送 2026-12-16 · [GitHub](https://github.com/utensils/comfyui-nix) · [官网](https://flakehub.com/flake/utensils/comfyui) · 个人维护
+⭐ 179 · Nix · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utensils/comfyui-nix) · [官网](https://flakehub.com/flake/utensils/comfyui) · 个人维护
 
 **以 Nix flake 打包运行 ComfyUI 的可复现环境**
 

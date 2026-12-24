@@ -1,6 +1,6 @@
 # HoneyMeta/ccfingerprint
 
-⭐ 129 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
+⭐ 129 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HoneyMeta/ccfingerprint) · [官网](https://honeymeta.com/ccfingerprint) · 个人维护 · 中文 README
 
 **给 AI 用户检测模型是否被降智/偷换的本地指纹识别 CLI**
 

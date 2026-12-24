@@ -1,6 +1,6 @@
 # that-sky-project/that-sky-companionAI
 
-⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 个人维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/that-sky-project/that-sky-companionAI) · 个人维护 · 中文 README
 
 **光遇桌面陪伴客户端：小光对话、协议通信与地图导航**
 

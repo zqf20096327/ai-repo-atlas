@@ -1,6 +1,6 @@
 # raiyan-mahmud-git/dhaka-pm25-forecaster
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/raiyan-mahmud-git/dhaka-pm25-forecaster) · [官网](https://dhaka-air-forecast.streamlit.app/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/raiyan-mahmud-git/dhaka-pm25-forecaster) · [官网](https://dhaka-air-forecast.streamlit.app/) · 个人维护
 
 **为达卡居民提供未来24/48小时PM2.5逐时预报的机器学习应用**
 

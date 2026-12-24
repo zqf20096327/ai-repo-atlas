@@ -1,6 +1,6 @@
 # chen-luckymax/ClassMate
 
-⭐ 79 · Python · 推送 2026-12-23 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
+⭐ 108 · Python · 推送 2026-12-23 · [GitHub](https://github.com/chen-luckymax/ClassMate) · 个人维护 · 中文 README
 
 **本地优先的 AI 陪学工具：桌宠陪看课、做溯源笔记与错题复盘**
 

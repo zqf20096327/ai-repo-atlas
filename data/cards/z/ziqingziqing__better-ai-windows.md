@@ -1,6 +1,6 @@
 # ziqingziqing/better-ai-windows
 
-⭐ 38 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ziqingziqing/better-ai-windows) · 个人维护 · 中文 README
+⭐ 40 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ziqingziqing/better-ai-windows) · 个人维护 · 中文 README
 
 **把 Windows 10/11 一次对话升级为适配 AI Coding Agent 的工作站**
 

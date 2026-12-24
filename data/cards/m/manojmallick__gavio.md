@@ -1,6 +1,6 @@
 # manojmallick/gavio
 
-⭐ 12 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/manojmallick/gavio) · [官网](https://manojmallick.github.io/gavio) · 个人维护
+⭐ 12 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manojmallick/gavio) · [官网](https://manojmallick.github.io/gavio) · 个人维护
 
 **给生产系统提供 LLM 请求拦截层的 AI 网关库**
 

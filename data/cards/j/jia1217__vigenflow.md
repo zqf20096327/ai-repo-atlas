@@ -1,6 +1,6 @@
 # jia1217/vigenflow
 
-⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jia1217/vigenflow) · 个人维护
+⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jia1217/vigenflow) · 个人维护
 
 **在 AMD Ryzen AI NPU 上本地运行图像/视频扩散模型的工具**
 

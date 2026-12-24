@@ -1,6 +1,6 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
 
 **内置 Agent/MCP/本地模型支持与 JIT 编译 VM 的编程语言**
 

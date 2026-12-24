@@ -1,6 +1,6 @@
 # event4u-app/agent-config
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/event4u-app/agent-config) · [官网](https://event4u.app) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/event4u-app/agent-config) · [官网](https://event4u.app) · 组织维护
 
 **为 20 种 AI 编码工具安装技能/规则/命令，强制先验证再宣称完成**
 

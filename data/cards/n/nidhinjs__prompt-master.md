@@ -1,6 +1,6 @@
 # nidhinjs/prompt-master
 
-⭐ 17,388 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nidhinjs/prompt-master) · 个人维护
+⭐ 17,414 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/nidhinjs/prompt-master) · 个人维护
 
 **为任意 AI 工具生成精准提示词的 Claude 技能**
 

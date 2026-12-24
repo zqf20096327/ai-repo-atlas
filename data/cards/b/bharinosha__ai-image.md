@@ -1,6 +1,6 @@
 # bharinosha/ai-image
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bharinosha/ai-image) · [官网](https://bharinosha.github.io/ai-image/) · 个人维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bharinosha/ai-image) · [官网](https://bharinosha.github.io/ai-image/) · 个人维护
 
 **面向 AI 图像生成用户的提示词构建 CLI 工具**
 

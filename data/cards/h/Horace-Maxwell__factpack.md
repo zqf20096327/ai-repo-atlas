@@ -1,6 +1,6 @@
 # Horace-Maxwell/factpack
 
-⭐ 276 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
+⭐ 277 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Horace-Maxwell/factpack) · [官网](https://horace-maxwell.github.io/factpack/) · 个人维护 · 中文 README
 
 **自托管每日新闻简报 agent：按主题生成带来源核验的短报**
 

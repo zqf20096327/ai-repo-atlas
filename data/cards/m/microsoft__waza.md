@@ -1,10 +1,10 @@
 # microsoft/waza
 
-⭐ 1,562 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
+⭐ 1,564 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**给开发者提供 AI agent 工作流评测的 Go CLI 工具**
+**给开发者评测 AI agent 工作流与技能的分级试验 CLI**
 
-微软发布的 Go 命令行工具，用于对技能、提示词、agent 工作流与自定义 agent 进行可复现场景评测：编写仓库/CLI/MCP 场景、运行打分试验、检查证据，并接入 CI 回归门禁。提供二进制安装脚本（macOS/Linux/Windows PowerShell）、源码构建与 azd 扩展三种获取途径；内置 runner 执行记录、checkpoint 恢复、OpenTelemetry 遥测导出、Harbor 互操作等机制；后台自动检查版本更新。
+Go 编写的命令行工具，用于对技能、提示词、agent 工作流和自定义 agent 做可复现评测：编写仓库/CLI/MCP 场景，运行带评分器的分级试验，检视证据，并接入 CI 回归门禁。支持 mock 模式验证 harness 本身、 authenticated 工作流评测、checkpoint 恢复与 OpenTelemetry 遥测导出。提供预编译二进制安装、源码构建和 azd 扩展三种分发形态；mock 检查不反映 agent 真实质量，原生 sandbox provider 未包含在当前版本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可复现场景评测：graders、evidence 与 CI 回归门禁
-- durable execution：逻辑尝试、lineage、checkpoint 创建与恢复
-- OpenTelemetry 遥测导出（OTLP/JSON 或 OTLP/HTTP collector）
-- 支持二进制安装、源码构建与 azd 扩展三种途径
+- 带评分器与证据的分级试验，可作 CI 回归门禁
+- durable execution：checkpoint 创建/恢复与执行 lineage 记录
+- 导出 OTLP/JSON 或推送 OTLP/HTTP 收集器的执行遥测
+- 生成 llms.txt/llms-full.txt 供 AI agent 直接消费文档
 
 ## 适用场景
 
-- 为 agent 工作流建立可重复的评测流程
-- 在 CI 中设置 agent 回归门禁
-- 检视评测运行的证据与遥测数据
+- 为 agent 工作流建立可复现的评测场景与证据留档
+- 在 CI 中做评测回归门禁防止能力退化
+- 用 mock 场景验证 harness 与流程配置是否正确
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f45b06d1a4b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7fd1b9c9ff1d` · [字段定义](../../DATASET.md)*

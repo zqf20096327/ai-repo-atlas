@@ -1,10 +1,10 @@
 # BaaRai/ARTEX
 
-⭐ 50,659 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
+⭐ 51,528 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
 
-**自托管的 LLM 驱动自主渗透测试平台**
+**自托管的 LLM 多智能体渗透测试平台，产出带证据的发现**
 
-自托管的自主渗透测试平台：planner 将目标拆解为意图，worker 用真实工具执行并回写结果。核心机制是资产图与探索图双图架构加锚点关联，每个 finding 绑定 MITM 录制代理或浏览器扩展捕获的请求/响应证据；所有自主动作经过范围规则、审批门与预算控制，支持人在环审批。提供多 LLM worker 轮换与故障转移，单 Go 二进制内嵌 Next.js UI，依赖 PostgreSQL 与 Docker。面向授权渗透测试与漏洞赏金场景的安全团队。
+自托管的 LLM 驱动渗透测试平台：规划器将目标拆分为意图，worker 用真实工具执行并写回资产图与探索图两张关联图；每条发现可绑定捕获的 HTTP 请求/响应作为证据，所有自主动作经过范围规则、审批门与预算控制。单 Go 二进制内嵌 Next.js UI，依赖 PostgreSQL，支持 Anthropic/OpenAI 兼容端点与本地 Ollama，含 MITM 录制代理与浏览器扩展捕获流量。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双图架构（资产图+探索图）提供完整审计链路
-- MITM 录制代理与浏览器扩展将证据绑定到具体请求/响应
-- 人在环审批、范围/拒绝门、token 与轮次预算等自主性约束
-- 多 LLM 配置链轮换与有序故障转移
+- 双图架构：共享资产图 + 每任务探索图，锚点关联
+- 录制 MITM 代理与浏览器扩展将发现绑定到真实请求/响应
+- 人工审批、argv 前缀规则、范围/拒绝门与 token/轮次预算
+- 多 provider worker 轮换与故障切换
 
 ## 适用场景
 
-- 对授权目标执行自主渗透测试并留存证据
-- 漏洞赏金项目中管理与追踪测试进展
-- 需要人在环审批的多 agent 攻击链执行
+- 对授权目标执行自主化渗透测试并留存证据链
+- 在自有服务器上自托管安全测试平台
+- 通过人工审批门控制智能体测试动作的执行
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L21: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-> L27: - **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and
-> L33: - **Autonomy with brakes.** Human-in-the-loop approvals, argv-prefix rules, scope/deny gates,
+> L35: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0c71a22aad15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `105f36a8b438` · [字段定义](../../DATASET.md)*

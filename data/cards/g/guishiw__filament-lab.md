@@ -1,6 +1,6 @@
 # guishiw/filament-lab
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/guishiw/filament-lab) · [官网](https://guishiw.github.io/filament-lab/) · 个人维护 · 中文 README
 
 **网页端 3D 织物物理实验室，带多模型 AI 造型师**
 

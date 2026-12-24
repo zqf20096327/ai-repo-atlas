@@ -1,6 +1,6 @@
 # andrader/jup
 
-⭐ 17 · Python · 推送 2026-12-01 · [GitHub](https://github.com/andrader/jup) · [官网](https://andrader.github.io/jup/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **跨 AI 助手安装与同步 agent 技能的命令行工具**
 

@@ -1,6 +1,6 @@
 # vintasoftware/django-ai-assistant
 
-⭐ 431 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/vintasoftware/django-ai-assistant) · [官网](https://django-ai.com) · 组织维护
+⭐ 432 · Python · MIT · 推送 2026-03-23 · [GitHub](https://github.com/vintasoftware/django-ai-assistant) · [官网](https://django-ai.com) · 组织维护
 
 **Django 库：用工具调用与 RAG 构建 AI 助手应用**
 

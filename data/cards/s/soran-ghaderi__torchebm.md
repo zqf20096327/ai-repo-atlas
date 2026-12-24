@@ -1,6 +1,6 @@
 # soran-ghaderi/torchebm
 
-⭐ 120 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/soran-ghaderi/torchebm) · [官网](https://soran-ghaderi.github.io/torchebm/) · 个人维护
+⭐ 121 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/soran-ghaderi/torchebm) · [官网](https://soran-ghaderi.github.io/torchebm/) · 个人维护
 
 **科研用 PyTorch 生成建模库：训练 EBM/扩散/流匹配并从噪声采样**
 

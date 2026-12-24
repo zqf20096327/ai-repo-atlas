@@ -1,10 +1,10 @@
 # koharu-rs/koharu
 
-⭐ 7,153 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护
+⭐ 7,165 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/koharu-rs/koharu) · [官网](https://koharu.rs) · 个人维护
 
-**面向漫画读者的本地机器学习漫画翻译桌面应用**
+**给漫画读者/汉化者的本地 AI 漫画翻译桌面应用**
 
-Rust 编写的漫画翻译桌面应用，采用本地优先流程：串联目标检测、OCR、图像修复与 LLM 翻译来自动化漫画翻译。视觉模型与 LLM 均默认在本机运行以保护数据隐私，翻译也可接入云端 LLM（BYOK API key 或订阅登录）。提供 Photoshop 风格的 GPU 画布编辑工具、多语言文字排版（竖排 CJK、ruby、RTL）、多格式导入导出（PNG/PDF/CBZ/分层 PSD），并通过 MCP server 支持 agent 驱动工作流。提供 Windows/macOS/Linux 预编译安装包。
+Rust 编写的漫画翻译工具，采用 local-first 工作流：自动执行检测、OCR、图像修补（inpainting）与 LLM 翻译流水线，视觉模型和语言模型默认在本地运行以保护数据隐私。支持读取 PNG/JPEG/WebP/AVIF/JPEG XL、压缩包与 PDF，提供 Photoshop 风格的 GPU 画布工具用于清理与文字排版，可导出多层 PSD 等格式。翻译模型可选本地 GGUF 或托管/自托管 provider（BYOK）。提供 Windows/macOS/Linux 安装包，亦可从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Rust 编写的漫画翻译桌面应用，采用本地优先流程：串联目标
 
 ## 能力要点
 
-- 检测、分割、OCR 覆盖面板/气泡/文本/拟声词，读取日中韩英漫画文本
-- 本地 GGUF 推理与云端托管 provider 双路径的 LLM 翻译，含 BYOK 与订阅登录
-- 生成式 inpainting 去除原文并重建画作
+- 检测、OCR、修补、翻译四步流水线，可按页或按项目选择性执行
+- 本地 GGUF 推理与托管 provider（BYOK）及订阅登录（ChatGPT/GitHub Copilot/Grok）
+- 支持 CUDA、ROCm/HIP、Metal、Vulkan GPU 加速
 - MCP server 支持 agent 驱动工作流
 
 ## 适用场景
 
-- 把日文漫画自动翻译成可阅读的中韩英文本
-- 对翻译结果进行人工校对、文字清理与排版
-- 通过自建/本地 LLM 离线翻译而不上传数据
+- 本地翻译日文/中文漫画并保留图层导出
+- 用画布工具清理原文并手工排版译文
+- 通过 MCP 让 AI agent 自动处理翻译项目
 
 ## 场景标签
 
-`图像视频处理` `目标检测` `OCR` · 领域:感知与多模态
+`图像视频处理` `OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L13: Koharu introduces a local-first workflow for manga translation, utilizing the power of ML to automate the process. 
 > L16: > Koharu runs its vision models and LLMs **locally** on your machine to keep your data private and secure.
-> L25: - Projects from PNG, JPEG, WebP, AVIF, and JPEG XL images, archives, and PDFs, with long webtoon strips cut into pa
+> L29: - Local GGUF inference and hosted providers for LLM translation, including ChatGPT, GitHub Copilot, and Grok sign-i
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `41937a6ef70e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0ca3211f6708` · [字段定义](../../DATASET.md)*

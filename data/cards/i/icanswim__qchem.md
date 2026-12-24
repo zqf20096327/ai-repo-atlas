@@ -1,6 +1,6 @@
 # icanswim/qchem
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/icanswim/qchem) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/icanswim/qchem) · 个人维护
 
 **量子化学分子建模框架：PyTorch 实现数据集、模型与学习器**
 

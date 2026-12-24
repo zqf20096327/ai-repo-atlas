@@ -1,6 +1,6 @@
 # rksm/org-ai
 
-⭐ 823 · Emacs Lisp · GPL-3.0 · 推送 2026-01-07 · [GitHub](https://github.com/rksm/org-ai) · 个人维护
+⭐ 824 · Emacs Lisp · GPL-3.0 · 推送 2026-01-07 · [GitHub](https://github.com/rksm/org-ai) · 个人维护
 
 **Emacs org-mode 的生成式 AI 副模式：文本/图像生成与语音输入输出**
 

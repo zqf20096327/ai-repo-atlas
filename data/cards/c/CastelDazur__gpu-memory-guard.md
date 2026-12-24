@@ -1,6 +1,6 @@
 # CastelDazur/gpu-memory-guard
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CastelDazur/gpu-memory-guard) · [官网](https://castel.studio) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CastelDazur/gpu-memory-guard) · [官网](https://castel.studio) · 个人维护
 
 **加载模型前检查 NVIDIA 显存是否够用的 CLI 工具**
 

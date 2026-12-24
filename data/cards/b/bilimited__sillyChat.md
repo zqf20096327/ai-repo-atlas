@@ -1,6 +1,6 @@
 # bilimited/sillyChat
 
-⭐ 156 · Dart · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bilimited/sillyChat) · 个人维护 · 中文 README
+⭐ 155 · Dart · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bilimited/sillyChat) · 个人维护 · 中文 README
 
 **Flutter 开发的轻量级 AI 角色扮演聊天应用，支持桌面/移动端**
 

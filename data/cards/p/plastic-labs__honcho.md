@@ -1,6 +1,6 @@
 # plastic-labs/honcho
 
-⭐ 8,593 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/plastic-labs/honcho) · [官网](https://honcho.dev/docs) · 组织维护
+⭐ 8,601 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/plastic-labs/honcho) · [官网](https://honcho.dev/docs) · 组织维护
 
 **为有状态 AI agent 提供记忆基础设施的库与服务**
 

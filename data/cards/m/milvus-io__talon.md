@@ -1,6 +1,6 @@
 # milvus-io/talon
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/milvus-io/talon) · 组织维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/milvus-io/talon) · 组织维护
 
 **为大规模数据读取提供的分布式对象存储缓存**
 

@@ -1,6 +1,6 @@
 # opencx-labs/zevals
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/opencx-labs/zevals) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/opencx-labs/zevals) · 组织维护
 
 **TypeScript AI agent 评测库：以二元断言测试完整对话**
 

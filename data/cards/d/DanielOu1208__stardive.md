@@ -1,6 +1,6 @@
 # DanielOu1208/stardive
 
-⭐ 774 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
+⭐ 821 · Swift · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/DanielOu1208/stardive) · 个人维护
 
 **在 iPhone 上实时运行的语音驱动手机操作 agent**
 

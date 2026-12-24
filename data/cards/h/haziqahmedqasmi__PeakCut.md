@@ -1,6 +1,6 @@
 # haziqahmedqasmi/PeakCut
 
-⭐ 2,382 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
+⭐ 2,388 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haziqahmedqasmi/PeakCut) · [官网](https://peakcut.live) · 个人维护
 
 **自托管 AI 工具：把长视频与直播切成带字幕竖版短片**
 

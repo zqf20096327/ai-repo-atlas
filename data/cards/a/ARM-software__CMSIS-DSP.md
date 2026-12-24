@@ -1,6 +1,6 @@
 # ARM-software/CMSIS-DSP
 
-⭐ 1,147 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ARM-software/CMSIS-DSP) · [官网](https://arm-software.github.io/CMSIS-DSP) · 组织维护
+⭐ 1,148 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ARM-software/CMSIS-DSP) · [官网](https://arm-software.github.io/CMSIS-DSP) · 组织维护
 
 **给嵌入式开发者的 Cortex-M/A 优化计算内核库**
 

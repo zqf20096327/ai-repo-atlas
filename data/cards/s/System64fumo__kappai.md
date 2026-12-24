@@ -1,6 +1,6 @@
 # System64fumo/kappai
 
-⭐ 24 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/System64fumo/kappai) · 个人维护
+⭐ 24 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/System64fumo/kappai) · 个人维护
 
 **本地 LLM 推理引擎：降低本地跑模型的硬件与能耗开销**
 

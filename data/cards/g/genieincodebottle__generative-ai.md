@@ -1,10 +1,10 @@
 # genieincodebottle/generative-ai
 
-⭐ 2,696 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 组织维护
+⭐ 2,697 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/genieincodebottle/generative-ai) · [官网](https://aimlcompanion.ai/) · 组织维护
 
 **GenAI 学习资源库：路线图、项目、面试与编码准备**
 
-面向生成式 AI 学习者的资源聚合仓库：提供 GenAI 与 AI/ML 学习路线图（交互式与 PDF）、核心概念资料（向量嵌入、提示工程、AI 设计模式）、AWS/Azure/VertexAI 云平台指南、20 个模块的面试问答集，以及 RAG、多智能体、Text-to-SQL、聊天机器人等实战项目与用例合集。本身不含可运行的软件产品，以文档、笔记本与外部链接索引为主，并接受社区通过 fork/clone 流程贡献资源。
+以资源聚合形式组织的生成式 AI 学习仓库：提供 GenAI 与 AI/ML 学习路线图（交互式/markdown/PDF）、核心概念文档（向量嵌入、提示工程、AI 设计模式）、云平台实施指南（AWS/Azure/VertexAI）、面试问答模块与 PDF，以及 RAG、多智能体、对话式 AI、Text-to-SQL 等实践用例与项目索引。另推介配套的 AI-ML Companion 交互学习平台。仓库本身为清单型内容，无自身安装运行要求，仅提供 git clone 的贡献流程。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- GenAI/AI-ML 学习路线图（交互式与 PDF 版本）
-- 面试准备问答集：ML、GenAI、Agentic AI、系统设计等 20 个模块
-- RAG 与多智能体（CrewAI/LangGraph）等实战项目合集
-- AWS/Azure/VertexAI 三大云平台的 GenAI 实现指南
+- GenAI/AI-ML 学习路线图（交互式与 PDF）
+- 面试问答：ML/GenAI/Agentic AI 共 20 个模块
+- 高级 RAG 技术与多智能体（CrewAI/LangGraph）项目
+- AWS/Azure/VertexAI 云平台 GenAI 指南
 
 ## 适用场景
 
-- 按路线图系统学习生成式 AI
-- 准备 ML/GenAI/Agent 岗位的面试问答
-- 查找 RAG、多智能体、Text-to-SQL 等练手项目
-- 查阅云平台上部署 GenAI 的指南
+- 按路线图系统学习生成式 AI 与 LLM
+- 准备 GenAI/Agent 相关岗位的面试问答
+- 查找 RAG、多智能体、Text-to-SQL 等实践项目参考
+- 了解 AWS/Azure/VertexAI 上的 GenAI 实施方式
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L22: - Documentation & Learning Resources
 > L29: - **GenAI Roadmap** - Your complete learning path for GenAI (interactive) &nbsp;·&nbsp; markdown
-> L68: - **Advanced RAG** - Comprehensive RAG techniques including agentic, graph, multimodal, and 9 advanced patterns (co
+> L51: **Interview Q&A track** - 20 always-current Q&A modules across ML, GenAI, and Agentic AI (free preview questions, f
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3e15e18c0981` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2317e118ca7c` · [字段定义](../../DATASET.md)*

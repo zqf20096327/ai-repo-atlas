@@ -1,6 +1,6 @@
 # maddiedreese/shard
 
-⭐ 57 · Shell · MIT · 推送 2026-12-02 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
+⭐ 57 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/maddiedreese/shard) · 个人维护
 
 **跨多台 Mac/Windows 组网聚合算力，本地跑更大 GGUF 模型**
 

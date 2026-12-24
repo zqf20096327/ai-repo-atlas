@@ -1,6 +1,6 @@
 # ienapliss/markov
 
-⭐ 12 · Shell · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ienapliss/markov) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ienapliss/markov) · 个人维护
 
 **单文件 Bash 脚本实现的通用 LLM harness 与编码 agent**
 

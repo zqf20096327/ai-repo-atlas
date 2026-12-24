@@ -1,6 +1,6 @@
 # takeshy/obsidian-llm-hub
 
-⭐ 48 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
+⭐ 48 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
 **Obsidian 笔记 AI 插件：对话笔记、RAG 语义检索、可视化工作流自动化**
 

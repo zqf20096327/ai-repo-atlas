@@ -1,6 +1,6 @@
 # KDD-OpenSource/DeepADoTS
 
-⭐ 601 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/KDD-OpenSource/DeepADoTS) · 组织维护
+⭐ 600 · Python · MIT · 推送 2026-04-13 · [GitHub](https://github.com/KDD-OpenSource/DeepADoTS) · 组织维护
 
 **时间序列深度异常检测方法的基准评测流水线**
 

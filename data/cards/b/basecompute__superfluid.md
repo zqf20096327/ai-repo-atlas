@@ -1,6 +1,6 @@
 # basecompute/superfluid
 
-⭐ 59 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/basecompute/superfluid) · [官网](https://superfluid.sh) · 组织维护
+⭐ 62 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/basecompute/superfluid) · [官网](https://superfluid.sh) · 组织维护
 
 **在自有硬件上运行 LLM 的分布式本地推理服务器**
 

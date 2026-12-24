@@ -1,6 +1,6 @@
 # Abraxas-365/langchain-rust
 
-⭐ 1,386 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Abraxas-365/langchain-rust) · 组织维护
+⭐ 1,389 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Abraxas-365/langchain-rust) · 组织维护
 
 **LangChain 的 Rust 实现：为 Rust 开发者提供 LLM 应用构建框架**
 

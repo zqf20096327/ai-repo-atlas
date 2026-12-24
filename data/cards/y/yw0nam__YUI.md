@@ -1,6 +1,6 @@
 # yw0nam/YUI
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
 **把已有 LLM agent 变成桌面 VRM 桌宠伴侣的应用**
 

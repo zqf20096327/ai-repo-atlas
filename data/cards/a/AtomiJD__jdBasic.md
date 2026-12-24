@@ -1,6 +1,6 @@
 # AtomiJD/jdBasic
 
-⭐ 20 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AtomiJD/jdBasic) · [官网](https://www.jdbasic.org) · 个人维护
 
 **支持运行中热改与 AI agent 协作编程的 BASIC 解释器**
 

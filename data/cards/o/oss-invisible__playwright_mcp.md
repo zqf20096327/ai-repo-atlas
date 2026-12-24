@@ -1,6 +1,6 @@
 # oss-invisible/playwright_mcp
 
-⭐ 604 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/oss-invisible/playwright_mcp) · [官网](https://github.com/feder-cr/invisible_playwright_mcp/wiki) · 个人维护
+⭐ 570 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oss-invisible/playwright_mcp) · [官网](https://github.com/feder-cr/invisible_playwright_mcp/wiki) · 个人维护
 
 **抗反爬检测的 Playwright MCP 浏览器代理服务器**
 

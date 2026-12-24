@@ -1,6 +1,6 @@
 # ek33450505/claude-agent-team
 
-⭐ 10 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ek33450505/claude-agent-team) · [官网](https://castframework.dev) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ek33450505/claude-agent-team) · [官网](https://castframework.dev) · 个人维护
 
 **Claude Code 的本地治理层：记录会话、限权守门与成本归因**
 

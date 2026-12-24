@@ -1,6 +1,6 @@
 # sozercan/vekil
 
-⭐ 23 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sozercan/vekil) · 个人维护
 
 **本地 AI 网关：统一 Anthropic/Gemini/OpenAI 接口接入多上游**
 

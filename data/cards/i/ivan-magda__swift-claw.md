@@ -1,6 +1,6 @@
 # ivan-magda/swift-claw
 
-⭐ 18 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ivan-magda/swift-claw) · [官网](https://swift-claw.ivanmagda.dev) · 个人维护
+⭐ 18 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ivan-magda/swift-claw) · [官网](https://swift-claw.ivanmagda.dev) · 个人维护
 
 **自托管单二进制 Swift 个人 AI 助手，经 Telegram 交互**
 

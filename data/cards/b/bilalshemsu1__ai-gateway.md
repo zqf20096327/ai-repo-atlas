@@ -1,6 +1,6 @@
 # bilalshemsu1/ai-gateway
 
-⭐ 17 · JavaScript · ISC · 推送 2026-11-05 · [GitHub](https://github.com/bilalshemsu1/ai-gateway) · 个人维护
+⭐ 17 · JavaScript · ISC · 推送 2026-12-24 · [GitHub](https://github.com/bilalshemsu1/ai-gateway) · 个人维护
 
 **多 AI 供应商的统一网关：一个 API 聚合多家免费服务**
 

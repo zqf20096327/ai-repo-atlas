@@ -1,6 +1,6 @@
 # Luckycat133/gemini-web-app
 
-⭐ 7 · Swift · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Luckycat133/gemini-web-app) · [官网](https://github.com/Luckycat133/gemini-web-app/releases/latest) · 个人维护 · 中文 README
+⭐ 8 · Swift · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Luckycat133/gemini-web-app) · [官网](https://github.com/Luckycat133/gemini-web-app/releases/latest) · 个人维护 · 中文 README
 
 **macOS 控制中心：把本地 Gemini Web 会话接入 Claude Code/Cursor/Codex**
 

@@ -1,6 +1,6 @@
 # AOSSIE-Org/OpenVerifiableLLM
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AOSSIE-Org/OpenVerifiableLLM) · [官网](https://huggingface.co/datasets/AOSSIE/openverifiable-enwiki-20260901-20260918-r1-evidence) · 组织维护
+⭐ 37 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/AOSSIE-Org/OpenVerifiableLLM) · [官网](https://huggingface.co/datasets/AOSSIE/openverifiable-enwiki-20260901-20260918-r1-evidence) · 组织维护
 
 **可逐步逐位复算训练过程的开源小模型项目**
 

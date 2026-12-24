@@ -1,6 +1,6 @@
 # jmagly/aiwg
 
-⭐ 239 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 组织维护
+⭐ 239 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jmagly/aiwg) · [官网](https://aiwg.io) · 组织维护
 
 **为已有 AI 编程工具提供可复用项目上下文与专家工作流的框架**
 

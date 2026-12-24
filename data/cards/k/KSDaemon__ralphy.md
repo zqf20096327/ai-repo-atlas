@@ -1,6 +1,6 @@
 # KSDaemon/ralphy
 
-⭐ 13 · Go · MIT · 推送 2026-09-29 · [GitHub](https://github.com/KSDaemon/ralphy) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KSDaemon/ralphy) · 个人维护
 
 **驱动 OpenCode/Claude Code/Amp 的自主编码 agent 循环与终端监控面板**
 

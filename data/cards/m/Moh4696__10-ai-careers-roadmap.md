@@ -1,6 +1,6 @@
 # Moh4696/10-ai-careers-roadmap
 
-⭐ 33 · CC0-1.0 · 推送 2026-07-14 · [GitHub](https://github.com/Moh4696/10-ai-careers-roadmap) · 个人维护
+⭐ 34 · CC0-1.0 · 推送 2026-07-14 · [GitHub](https://github.com/Moh4696/10-ai-careers-roadmap) · 个人维护
 
 **面向求职者的 10 个 AI 职业 free 学习路线资源库**
 

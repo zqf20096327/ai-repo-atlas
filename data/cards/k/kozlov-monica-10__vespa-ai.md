@@ -1,6 +1,6 @@
 # kozlov-monica-10/vespa-ai
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kozlov-monica-10/vespa-ai) · [官网](https://kozlov-monica-10.github.io/vespa-ai/) · 个人维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kozlov-monica-10/vespa-ai) · [官网](https://kozlov-monica-10.github.io/vespa-ai/) · 个人维护
 
 **给招聘人员的简历筛选与候选人排名工具**
 

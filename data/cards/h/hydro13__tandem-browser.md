@@ -1,6 +1,6 @@
 # hydro13/tandem-browser
 
-⭐ 639 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hydro13/tandem-browser) · [官网](https://tandembrowser.org/) · 个人维护
+⭐ 638 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hydro13/tandem-browser) · [官网](https://tandembrowser.org/) · 个人维护
 
 **供人与 AI 代理共用真实浏览器会话的本地优先浏览器**
 

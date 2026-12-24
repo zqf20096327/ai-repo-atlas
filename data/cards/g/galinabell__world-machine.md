@@ -1,6 +1,6 @@
 # galinabell/world-machine
 
-⭐ 233 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/galinabell/world-machine) · [官网](https://galinabell.github.io/world-machine/) · 个人维护
+⭐ 338 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/galinabell/world-machine) · [官网](https://galinabell.github.io/world-machine/) · 个人维护
 
 **给环境美术与游戏工作室的地形生成工具参考页**
 

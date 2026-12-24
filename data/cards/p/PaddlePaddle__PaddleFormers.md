@@ -1,6 +1,6 @@
 # PaddlePaddle/PaddleFormers
 
-⭐ 12,958 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PaddlePaddle/PaddleFormers) · 组织维护 · 中文 README
+⭐ 12,957 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/PaddlePaddle/PaddleFormers) · 组织维护 · 中文 README
 
 **基于 PaddlePaddle 的大模型训练库：预训练/SFT/DPO 一站式**
 

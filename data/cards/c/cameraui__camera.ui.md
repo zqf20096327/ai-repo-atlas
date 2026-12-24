@@ -1,6 +1,6 @@
 # cameraui/camera.ui
 
-⭐ 1,184 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cameraui/camera.ui) · [官网](https://cameraui.com) · 个人维护
+⭐ 1,186 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cameraui/camera.ui) · [官网](https://cameraui.com) · 个人维护
 
 **自托管 IP 摄像头与 NVR 平台：统一管理摄像头、录像与检测**
 

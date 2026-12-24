@@ -1,6 +1,6 @@
 # denfry/mcpfabric
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/denfry/mcpfabric) · [官网](https://modrinth.com/mod/mcpfabric) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/denfry/mcpfabric) · [官网](https://modrinth.com/mod/mcpfabric) · 个人维护
 
 **让 AI agent 通过 MCP 观察与操作 Minecraft 的 mod+MCP 服务器**
 

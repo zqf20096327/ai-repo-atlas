@@ -1,6 +1,6 @@
 # YunxuanSheng/admitigo-open-data
 
-⭐ 5 · Python · 推送 2026-12-20 · [GitHub](https://github.com/YunxuanSheng/admitigo-open-data) · [官网](https://yunxuansheng.github.io/admitigo-open-data/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向申请者的研究生项目数据集与浏览器查询工具**
 

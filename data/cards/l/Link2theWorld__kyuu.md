@@ -1,6 +1,6 @@
 # Link2theWorld/kyuu
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
 
 **自托管 CTEM 安全审计工具：为小团队发现可达暴露面**
 

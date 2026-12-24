@@ -1,6 +1,6 @@
 # xavidop/tamesu
 
-⭐ 10 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xavidop/tamesu) · [官网](https://xavidop.github.io/tamesu/) · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xavidop/tamesu) · [官网](https://xavidop.github.io/tamesu/) · 个人维护
 
 **AI Agent 与 Web 应用的 YAML 化测试 CLI：CI 中模拟用户验证**
 

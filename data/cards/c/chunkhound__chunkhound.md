@@ -1,6 +1,6 @@
 # chunkhound/chunkhound
 
-⭐ 1,478 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chunkhound/chunkhound) · [官网](https://chunkhound.ai) · 组织维护
+⭐ 1,495 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chunkhound/chunkhound) · [官网](https://chunkhound.ai) · 组织维护
 
 **为编码 agent 提供本地代码语义索引与引用式研究**
 

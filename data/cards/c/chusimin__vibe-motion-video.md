@@ -1,6 +1,6 @@
 # chusimin/vibe-motion-video
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/chusimin/vibe-motion-video) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-06-08 · [GitHub](https://github.com/chusimin/vibe-motion-video) · 个人维护 · 中文 README
 
 **给 Claude Code 的自动出片 skill：AI 写分镜，Remotion 渲染视频**
 

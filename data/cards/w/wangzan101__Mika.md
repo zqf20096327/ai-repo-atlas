@@ -1,6 +1,6 @@
 # wangzan101/Mika
 
-⭐ 12,063 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wangzan101/Mika) · [官网](https://mikaphone.com) · 个人维护 · 中文 README
+⭐ 12,110 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wangzan101/Mika) · [官网](https://mikaphone.com) · 个人维护 · 中文 README
 
 **Android 端上的 AI agent：代你操作应用与网页完成任务**
 

@@ -1,6 +1,6 @@
 # Unclecheng-li/AI_Animation
 
-⭐ 1,987 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Unclecheng-li/AI_Animation) · 个人维护 · 中文 README
+⭐ 1,997 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Unclecheng-li/AI_Animation) · 个人维护 · 中文 README
 
 **给 AI Agent 用户的 HTML 动画生成 Skill 集合**
 

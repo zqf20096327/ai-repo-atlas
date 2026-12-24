@@ -1,6 +1,6 @@
 # ViryaZheng/promptly-prompt
 
-⭐ 37 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ViryaZheng/promptly-prompt) · [官网](https://www.promptly-prompt.com/) · 个人维护 · 中文 README
+⭐ 36 · Python · MIT · 推送 2026-07-04 · [GitHub](https://github.com/ViryaZheng/promptly-prompt) · [官网](https://www.promptly-prompt.com/) · 个人维护 · 中文 README
 
 **Claude Code 钩子：拦截模糊 prompt 并注入对齐纪律**
 

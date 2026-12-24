@@ -1,6 +1,6 @@
 # DaoyuanLi2816/mini-verl
 
-⭐ 316 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://pypi.org/project/miniverl/) · 个人维护 · 中文 README
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://daoyuanli2816.github.io/mini-verl/) · 个人维护 · 中文 README
 
 **单张消费级 GPU 上运行 verl 风格 RL 训练的框架**
 

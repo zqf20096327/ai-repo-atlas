@@ -1,6 +1,6 @@
 # awesome-hyperliquid-agents/awesome-hyperliquid-agents
 
-⭐ 34 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
+⭐ 35 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/awesome-hyperliquid-agents/awesome-hyperliquid-agents) · 组织维护
 
 **面向 AI 代理的 Hyperliquid 研究与交易工具策展清单**
 

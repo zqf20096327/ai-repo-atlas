@@ -1,16 +1,16 @@
 # paperless-ngx/paperless-ngx
 
-⭐ 49,602 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/paperless-ngx/paperless-ngx) · [官网](http://docs.paperless-ngx.com/) · 组织维护
+⭐ 49,643 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/paperless-ngx/paperless-ngx) · [官网](http://docs.paperless-ngx.com/) · 组织维护
 
-**将纸质文档扫描、索引并归档为可搜索在线档案的文档管理系统**
+**文档管理系统：将纸质文档转为可搜索在线档案**
 
-社区维护的文档管理系统，把实体文档转化为可搜索的在线归档，主题标签涉及 OCR、机器学习、PDF 等能力方向。项目是 Paperless 与 Paperless-ng 的官方继任者，由团队分工推进，提供多语言翻译协作、GitHub Discussions 收集功能请求，并有在线 demo。README 提醒文档可能包含敏感信息，数据明文存储，建议在本地可信服务器上运行并做好备份。
+Paperless-ngx 是一个文档管理系统，将实体文档转化为可搜索的在线档案。它是 Paperless 与 Paperless-ng 的官方后继项目，由团队共同维护。部署方式以 docker compose 为主，仓库提供配置好的 compose 文件与安装脚本，也支持其他安装途径（见文档）。README 未在正文展开功能清单，指向文档站点；界面多语言翻译通过 Crowdin 协调。README 提醒：明文存储无加密，不应部署在不受信任的主机上，建议在家庭本地服务器运行并做好备份。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -25,26 +25,26 @@
 
 ## 能力要点
 
-- 将实体文档转化为可搜索在线归档
-- 提供 docker compose 部署路径与安装脚本
-- 支持多语言翻译协作与社区团队分工
-- 提供官方在线 demo（demo.paperless-ngx.com）
+- 扫描、索引并存档实体文档为可搜索在线档案
+- 官方提供 docker compose 配置与一键安装脚本
+- 多语言支持经 Crowdin 协调
+- Paperless/Paperless-ng 的官方后继项目
 
 ## 适用场景
 
-- 把家庭或办公室的纸质文件扫描归档成可检索的在线档案
-- 发票、税单等敏感文档的本地私有化管理
-- 从 Paperless-ng 迁移到维护更活跃的版本
+- 把家中纸质单据、账单等扫描归档为可搜索档案
+- 在本地服务器上自托管个人文档库
+- 从 Paperless-ng 迁移到继续维护的版本
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L10: Paperless-ngx is a document management system that transforms your physical documents into a searchable online arch
-> L29: The easiest way to deploy paperless is `docker compose`. The files in the `/docker/compose` directory are configure
-> L12: Paperless-ngx is the official successor to the original Paperless & Paperless-ng projects and is designed to distri
+> L12: Paperless-ngx is a document management system that transforms your physical documents into a searchable online arch
+> L31: The easiest way to deploy paperless is `docker compose`. The files in the `/docker/compose` directory are configure
+> L71: > Document scanners are typically used to scan sensitive documents like your social insurance number, tax records, 
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `63e91fb10706` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `efbf7e628468` · [字段定义](../../DATASET.md)*

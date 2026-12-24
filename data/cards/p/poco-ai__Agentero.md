@@ -1,16 +1,16 @@
 # poco-ai/Agentero
 
-⭐ 3,344 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/poco-ai/Agentero) · [官网](https://agentero.app) · 组织维护 · 中文 README
+⭐ 3,360 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/poco-ai/Agentero) · [官网](https://agentero.app) · 个人维护 · 中文 README
 
-**为研究者与 AI Agent 打造的一站式科研工作台**
+**为研究者与 AI Agent 打造的本地科研工作台**
 
-面向研究者的本地优先工作台：从 arXiv、RSS、引用图谱或 Zotero 导入文献，提供带引用的 PDF 问答、划词翻译与批注、分屏笔记、实验记录与比较，以及 LaTeX 写作与引用插入。通过 ACP 接入 Claude Code、Codex、OpenCode 等 Agent，支持 Skills、MCP 与 CLI；元数据存于本地 SQLite，支持 BibTeX 导出与 WebDAV/Git/SSH 同步。提供 macOS/Windows/Linux 桌面版安装包，MIT 协议开源。
+面向研究者与 AI Agent 协作的桌面科研工作台，论文、笔记与稿件保存在本地。提供 arXiv 发现与 Zotero 导入、PDF 划词翻译与批注、文献库管理（元数据存于 SQLite，支持 BibTeX 导出）、LaTeX 写作与编译预览。Agent 接入通过 ACP 连接 Claude Code、Codex、OpenCode，用 Skills 复用研究方法，MCP 连接外部客户端，CLI 批量处理文献；支持对象存储、WebDAV、Git 同步与 SSH 远程知识库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 带出处的 PDF 问答与划词翻译、高亮批注
-- 通过 ACP 接入 Claude Code/Codex/OpenCode，支持 Skills、MCP 与 CLI
-- 本地或 SSH 提交实验，比较日志与指标
-- LaTeX 写作、文献引用插入、BibTeX 导出与版本比较
+- 通过 ACP/MCP/CLI/Skills 多种方式接入外部 Agent
+- PDF 划词翻译、高亮与页边批注，批注可回链原文
+- 文献元数据存本地 SQLite，支持 BibTeX/BibLaTeX 导出
+- LaTeX 写作、编译预览与 GitHub 稿件版本比较
 
 ## 适用场景
 
-- 读论文时让 Agent 对照多篇文章的图表提问
-- 把实验记录、笔记和论文稿件放在一个本地知识库里
-- 写论文时从文献库直接插引用并预览编译结果
+- 从 arXiv 或 Zotero 导入文献，请 Agent 对照阅读多篇论文
+- 读论文时划词翻译并做批注笔记
+- 从会议模板写 LaTeX 并直接插入文献库引用
+- 用 CLI 批量处理文献并通过 WebDAV/Git 同步
 
 ## 场景标签
 
-`科研工具` `知识库管理` `AI 写作` `文档问答` · 领域:内容生成
+`知识库管理` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L1: Agentero · 为研究者与 AI Agent 打造的一站式科研工作台
-> L52: - **Agent 与自动化**　通过 ACP 接入 Claude Code、Codex 或 OpenCode。用 Skills 复用研究方法，用 MCP 连接外部客户端，用 CLI 批量处理文献。
-> L59: 下载 macOS、Windows 或 Linux 桌面版 · 安装指南 · 导入第一篇论文 · 参与贡献
+> L3:  为研究者与 AI Agent 打造的一站式科研工作台。论文、笔记和稿件都保存在本地。
+> L44: - **Agent 与自动化**　通过 ACP 接入 Claude Code、Codex 或 OpenCode。用 Skills 复用研究方法，用 MCP 连接外部客户端，用 CLI 批量处理文献。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a43ed69be11c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1acbd103c58a` · [字段定义](../../DATASET.md)*

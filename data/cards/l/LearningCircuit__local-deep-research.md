@@ -1,6 +1,6 @@
 # LearningCircuit/local-deep-research
 
-⭐ 9,873 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
+⭐ 9,885 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
 **本地运行的 AI 深度研究助手：多引擎检索并生成带引用的报告**
 

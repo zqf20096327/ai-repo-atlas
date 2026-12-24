@@ -1,10 +1,10 @@
 # HandsOnLLM/Hands-On-Large-Language-Models
 
-⭐ 30,749 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-24 · [GitHub](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · [官网](https://www.llm-book.com/) · 个人维护
+⭐ 30,750 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models) · [官网](https://www.llm-book.com/) · 个人维护
 
-**O'Reilly《Hands-On Large Language Models》图书代码仓库**
+**O'Reilly《Hands-On Large Language Models》一书的配套代码仓库**
 
-存放 Jay Alammar 与 Maarten Grootendez 所著《Hands-On Large Language Models》全书示例代码，按书中章节组织，配合近 300 幅自绘图示讲解 LLM 的实践工具与概念。仓库还收录补充内容（Mamba、量化、稳定扩散、MoE、推理 LLM、DeepSeek-R1 等可视化指南），并提供书籍的 BibTeX 引用条目。购书渠道覆盖 Amazon、O'Reilly、Kindle、Barnes and Noble 等平台。
+该仓库收录 Jay Alammar 与 Maarten Grootendorst 所著《Hands-On Large Language Models》一书中全部示例的代码，书中含近 300 幅自制插图，覆盖 transformer、分词器、语义搜索、RAG、微调等主题，配套免费可视化指南作为延伸内容，并提供书籍引用信息。面向希望学习 LLM 实践工具与概念的读者，需配合原书使用。README 未给出代码运行环境或安装步骤。
 
 ## 筛选速览
 
@@ -25,16 +25,16 @@
 
 ## 能力要点
 
-- 收录全书各章节示例代码
-- 提供 Mamba/量化/MoE/推理 LLM/DeepSeek-R1 等补充可视化指南
-- 提供 BibTeX 学术引用条目
-- 书籍在 Amazon、O'Reilly、Kindle 等多平台发售
+- 收录书中全部示例的代码
+- 近 300 幅自制可视化插图配合教学
+- 提供量化、Mamba、MoE、Agent 等主题的免费可视化指南
+- 提供书籍的 BibTeX 引用条目
 
 ## 适用场景
 
-- 跟随图书章节运行代码学习 LLM 概念
-- 科研写作中引用该书
-- 阅读补充可视化指南深入了解新技术
+- 配合书本章节运行示例代码学习 LLM 实践
+- 研究论文中引用该书作为参考资料
+- 查阅量化、RAG、Agent 等主题的可视化入门材料
 
 ## 场景标签
 
@@ -44,7 +44,6 @@
 
 > L3: Welcome! In this repository you will find the code for all examples throughout the book Hands-On Large Language Mode
 > L7: Through the visually educational nature of this book and with **almost 300 custom made figures**, learn the practica
-> L51: **A Visual Guide to Mixture of Experts** | **A Visual Guide to Reasoning LLMs** | **The Illustrated DeepSeek-R1**
 
 ## 星数曲线
 
@@ -60,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `05faf3cd4e0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `acd5e9157ab0` · [字段定义](../../DATASET.md)*

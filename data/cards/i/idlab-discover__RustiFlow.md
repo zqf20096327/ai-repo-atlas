@@ -1,6 +1,6 @@
 # idlab-discover/RustiFlow
 
-⭐ 29 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 个人维护
+⭐ 29 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/idlab-discover/RustiFlow) · [官网](https://idlab-discover.github.io/RustiFlow) · 个人维护
 
 **用 Rust 与 eBPF 提取网络流特征、生成入侵检测数据集的工具**
 

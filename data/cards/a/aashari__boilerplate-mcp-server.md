@@ -1,6 +1,6 @@
 # aashari/boilerplate-mcp-server
 
-⭐ 74 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/aashari/boilerplate-mcp-server) · 个人维护
+⭐ 74 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/aashari/boilerplate-mcp-server) · 个人维护
 
 **TypeScript MCP 服务器模板：IP 查询示例 + 分层架构**
 

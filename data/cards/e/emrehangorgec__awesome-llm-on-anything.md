@@ -1,6 +1,6 @@
 # emrehangorgec/awesome-llm-on-anything
 
-⭐ 30 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
+⭐ 39 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
 
 **收录在老旧硬件上本地运行语言模型项目的清单**
 

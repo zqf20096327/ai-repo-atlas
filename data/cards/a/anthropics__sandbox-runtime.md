@@ -1,6 +1,6 @@
 # anthropics/sandbox-runtime
 
-⭐ 7,892 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
+⭐ 8,311 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/anthropics/sandbox-runtime) · 组织维护
 
 **给 AI agent/MCP 进程加文件与网络沙箱的 CLI 与库**
 

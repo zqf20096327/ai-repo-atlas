@@ -1,6 +1,6 @@
 # locez/merry
 
-⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
+⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/locez/merry) · 个人维护 · 中文 README
 
 **终端编程 agent：Rust 单二进制运行时，CLI/TUI 与三语言 SDK**
 

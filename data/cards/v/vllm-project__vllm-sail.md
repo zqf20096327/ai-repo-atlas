@@ -1,6 +1,6 @@
 # vllm-project/vllm-sail
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/vllm-sail) · 组织维护 · 中文 README
 
 **vLLM 的 T-Head 真武加速器硬件插件**
 

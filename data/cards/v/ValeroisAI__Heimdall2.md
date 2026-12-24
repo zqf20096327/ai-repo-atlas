@@ -1,6 +1,6 @@
 # ValeroisAI/Heimdall2
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/ValeroisAI/Heimdall2) · [官网](https://valerois.com) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ValeroisAI/Heimdall2) · [官网](https://valerois.com) · 个人维护
 
 **让长上下文 LLM 跑在单张消费级 GPU 上的研究代码**
 

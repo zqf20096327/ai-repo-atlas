@@ -1,6 +1,6 @@
 # mitchhankins01/oura-ring-mcp
 
-⭐ 41 · TypeScript · 推送 2026-02-08 · [GitHub](https://github.com/mitchhankins01/oura-ring-mcp) · 个人维护
+⭐ 42 · TypeScript · 推送 2026-02-08 · [GitHub](https://github.com/mitchhankins01/oura-ring-mcp) · 个人维护
 
 **把 Oura 戒指健康数据接入 Claude 等 AI 助手的 MCP 服务器**
 

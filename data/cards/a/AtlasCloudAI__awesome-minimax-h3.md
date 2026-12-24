@@ -1,6 +1,6 @@
 # AtlasCloudAI/awesome-minimax-h3
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AtlasCloudAI/awesome-minimax-h3) · 组织维护 · 中文 README
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AtlasCloudAI/awesome-minimax-h3) · 组织维护 · 中文 README
 
 **围绕 MiniMax H3 视频模型的资源清单：权重、量化、LoRA 与工作流**
 

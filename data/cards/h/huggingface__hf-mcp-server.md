@@ -1,6 +1,6 @@
 # huggingface/hf-mcp-server
 
-⭐ 332 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
+⭐ 333 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/hf-mcp-server) · [官网](https://huggingface.co/mcp) · 组织维护
 
 **将 LLM 客户端接入 Hugging Face Hub 的官方 MCP 服务器**
 

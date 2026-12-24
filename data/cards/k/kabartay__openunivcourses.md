@@ -1,6 +1,6 @@
 # kabartay/openunivcourses
 
-⭐ 259 · Astro · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kabartay/openunivcourses) · [官网](https://www.organokov.com/openunivcourses/) · 个人维护
+⭐ 260 · Astro · MIT · 推送 2026-11-28 · [GitHub](https://github.com/kabartay/openunivcourses) · [官网](https://www.organokov.com/openunivcourses/) · 个人维护
 
 **整合多所大学机器学习免费课程的搜索式目录页**
 

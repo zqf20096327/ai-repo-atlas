@@ -1,6 +1,6 @@
 # debpalash/VoiceStudio
 
-⭐ 134,646 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护
+⭐ 135,166 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/debpalash/VoiceStudio) · [官网](https://voicestudio.sh) · 组织维护
 
 **全本地 AI 语音工作室：克隆、配音、转录、有声书**
 

@@ -1,6 +1,6 @@
 # Trustworthy-ML-Lab/ThinkEdit
 
-⭐ 21 · Python · 推送 2026-08-24 · [GitHub](https://github.com/Trustworthy-ML-Lab/ThinkEdit) · [官网](https://lilywenglab.github.io/ThinkEdit/) · 组织维护
+⭐ 22 · Python · 推送 2026-08-24 · [GitHub](https://github.com/Trustworthy-ML-Lab/ThinkEdit) · [官网](https://lilywenglab.github.io/ThinkEdit/) · 组织维护
 
 **面向科研者的 LLM 权重编辑方法：缓解推理模型的过短思考**
 

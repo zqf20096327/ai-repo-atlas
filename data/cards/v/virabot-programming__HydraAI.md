@@ -1,6 +1,6 @@
 # virabot-programming/HydraAI
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/virabot-programming/HydraAI) · [官网](http://127.0.0.1:7860) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/virabot-programming/HydraAI) · [官网](http://127.0.0.1:7860) · 个人维护
 
 **本地从零训练小型语言模型的教学演示工具**
 

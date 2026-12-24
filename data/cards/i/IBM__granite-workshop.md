@@ -1,6 +1,6 @@
 # IBM/granite-workshop
 
-⭐ 48 · Jupyter Notebook · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/IBM/granite-workshop) · [官网](https://ibm.github.io/granite-workshop/) · 组织维护
+⭐ 48 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IBM/granite-workshop) · [官网](https://ibm.github.io/granite-workshop/) · 组织维护
 
 **IBM Granite 基础模型 AI 研讨会教程站（GitHub Pages）**
 

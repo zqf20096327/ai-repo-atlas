@@ -1,6 +1,6 @@
 # tonylee2016/guardians_of_the_token
 
-⭐ 74 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
+⭐ 74 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tonylee2016/guardians_of_the_token) · [官网](https://guardians-of-the-token.pages.dev) · 个人维护
 
 **为 Claude Code/Codex/OpenCode 节省 token、拦截密钥泄露的本地守卫**
 

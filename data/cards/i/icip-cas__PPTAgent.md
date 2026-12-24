@@ -1,6 +1,6 @@
 # icip-cas/PPTAgent
 
-⭐ 5,341 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
+⭐ 5,346 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/icip-cas/PPTAgent) · [官网](https://arxiv.org/abs/2501.03936) · 组织维护 · 中文 README
 
 **让编码 Agent 生成并可视化审阅可编辑 PPT 的技能框架**
 

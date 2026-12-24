@@ -1,6 +1,6 @@
 # k8sgpt-ai/k8sgpt
 
-⭐ 8,408 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/k8sgpt-ai/k8sgpt) · [官网](http://k8sgpt.ai) · 组织维护
+⭐ 8,409 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/k8sgpt-ai/k8sgpt) · [官网](http://k8sgpt.ai) · 组织维护
 
 **扫描 Kubernetes 集群并用 LLM 解释故障的 CLI/SRE 工具**
 

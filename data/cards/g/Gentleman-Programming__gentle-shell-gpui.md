@@ -1,17 +1,17 @@
 # Gentleman-Programming/gentle-shell-gpui
 
-⭐ 802 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护
+⭐ 815 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护 · 中文 README
 
-**运行 AI 编码 agent 的原生 Rust+GPUI 桌面工作区**
+**面向 AI 编程 agent 的原生桌面工作区：终端/Git/预览一体**
 
-以 Rust 与 GPUI 构建的桌面应用，为编码 agent 提供原生窗口宿主：每个 agent 标签页通过 RPC 协议连接 gentle-shell 进程，不重新实现 agent 本体。窗口内集成平铺面板、终端（真实 PTY）、文件树、Git 图形化操作、生成式 UI 面板（图表/表格/表单）与应用内浏览器，agent 运行在 gentle-shell-server 上，关闭应用后仍持续运行，可通过 SSH/Tailscale 从其他设备或手机访问。macOS/Windows/Linux 提供安装包，应用未经公证需手动放行。
+用 Rust 与 GPUI 构建的跨平台桌面应用，为 Gentle Shell 命令行 agent 提供图形宿主：每个 agent 标签页以 `gentle-shell --mode rpc` 启动并通过 Pi 的 RPC 协议通信，模型、权限、记忆、技能等能力由 Shell 侧提供。界面提供平铺窗格、真实 PTY 终端、文件树与 Git 图形操作、流式对话与工具卡片、生成式 UI 面板、内嵌浏览器与移动/远程访问。安装方式为下载安装包；旧版 Shell 存在功能限制，应用未做公证需手动放行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 每个 agent 标签页经 Pi RPC 协议连接 gentle-shell，权限/记忆/review/skills 原样运行
-- 平铺面板布局（类 Hyprland dwindle）、可自定义 keymap.json 的 leader key
-- 生成式 UI：agent 在对话内绘制图表/表格/表单，用户编辑后回传
-- agent 运行于服务端，支持多机器、手机 Web 应用与锁屏审批通知
+- 每个 agent 标签通过 RPC 协议驱动 Gentle Shell，能力与终端一致
+- 平铺窗格、可自定义 leader key 与 keymap.json 的工作区管理
+- 生成式 UI：图表、表格、表单面板可直接编辑并回传给 agent
+- agent 运行于 gentle-shell-server，支持手机 Web 应用与远程机器访问
 
 ## 适用场景
 
-- 在一个原生窗口中同时管理终端、文件、Git 与多个编码 agent
-- 需要 agent 生成的图表、表格以可视化面板呈现并可直接编辑
-- 关闭笔记本后让 agent 在服务器上继续运行并从手机查看进度
-- 在 WSL2、Linux VM 或容器中运行 agent 而桌面端保持原生
+- 在一个原生窗口里同时管理多个 AI 编程 agent 会话
+- 不切窗口地查看 agent 改动的文件、diff 并提交
+- 在手机上查看和批准远程机器上运行的 agent 任务
 
 ## 场景标签
 
@@ -40,6 +39,7 @@
 
 > L5:  The Gentle Shell desktop app: a native workspace for AI coding agents, with your terminals, files, Git and previews
 > L58: The app does not reimplement Gentle Shell. Each agent tab starts `gentle-shell --mode rpc` and talks to it over Pi'
+> L26:  Your agents shouldn't live in a scrollback. gentle-shell-gpui gives Gentle Shell a native desktop home, built in R
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ac61d072e56f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `683c0635e26e` · [字段定义](../../DATASET.md)*

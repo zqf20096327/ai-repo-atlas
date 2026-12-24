@@ -1,6 +1,6 @@
 # LexCraft-IT/mcp-legal-it
 
-⭐ 37 · Python · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
+⭐ 37 · Python · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
 
 **面向意大利法律从业者的 MCP 服务器，提供 233 个法律工具接入 Claude**
 

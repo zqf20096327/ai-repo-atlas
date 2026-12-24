@@ -1,6 +1,6 @@
 # THU-WingTecher/swelsp
 
-⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护 · 中文 README
 
 **为编码 Agent 提供 LSP 语义代码导航工具的安装器**
 

@@ -1,6 +1,6 @@
 # KarpelesLab/oxinfer
 
-⭐ 10 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KarpelesLab/oxinfer) · [官网](https://karpeleslab.github.io/oxinfer/) · 组织维护
 
 **纯 Rust 本地推理引擎：在任意设备上运行语言/视觉/图像/语音/嵌入模型**
 

@@ -1,6 +1,6 @@
 # vllm-project/guidellm
 
-⭐ 1,872 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/guidellm) · [官网](https://vllm-project.github.io/guidellm/) · 组织维护 · 中文 README
+⭐ 1,875 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/guidellm) · [官网](https://vllm-project.github.io/guidellm/) · 组织维护 · 中文 README
 
 **面向工程团队的 LLM 推理服务基准评测平台**
 

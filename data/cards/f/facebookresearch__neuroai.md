@@ -1,6 +1,6 @@
 # facebookresearch/neuroai
 
-⭐ 468 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
+⭐ 471 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/facebookresearch/neuroai) · [官网](https://facebookresearch.github.io/neuroai/) · 组织维护
 
 **神经科学研究者的跨模态 AI 就绪 Python 套件**
 

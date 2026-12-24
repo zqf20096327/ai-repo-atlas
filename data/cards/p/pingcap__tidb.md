@@ -1,6 +1,6 @@
 # pingcap/tidb
 
-⭐ 40,886 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pingcap/tidb) · [官网](https://www.tidb.io/) · 组织维护 · 中文 README
+⭐ 40,889 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/pingcap/tidb) · [官网](https://www.tidb.io/) · 组织维护 · 中文 README
 
 **面向企业级场景的云原生分布式 SQL 数据库**
 

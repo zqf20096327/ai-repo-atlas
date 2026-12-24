@@ -1,6 +1,6 @@
 # noahgift/pytest-tips-tricks
 
-⭐ 50 · Python · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/pytest-tips-tricks) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=pytest-tips-tricks) · 个人维护
+⭐ 50 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/pytest-tips-tricks) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=pytest-tips-tricks) · 个人维护
 
 **面向 Python 开发者的 pytest 测试入门教程**
 

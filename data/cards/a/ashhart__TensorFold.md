@@ -1,6 +1,6 @@
 # ashhart/TensorFold
 
-⭐ 2,848 · Zig · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
+⭐ 2,857 · Zig · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
 **给开发者在本地 GPU 上运行语言模型服务**
 

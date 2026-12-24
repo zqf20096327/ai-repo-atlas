@@ -1,6 +1,6 @@
 # Pantani/tdmcp
 
-⭐ 70 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pantani/tdmcp) · [官网](https://pantani.xyz/tdmcp/) · 个人维护
 
 **TouchDesigner 的 MCP 服务器：用自然语言让 AI 搭建节点网络**
 

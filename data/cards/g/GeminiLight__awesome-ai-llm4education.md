@@ -1,6 +1,6 @@
 # GeminiLight/awesome-ai-llm4education
 
-⭐ 227 · Jupyter Notebook · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/awesome-ai-llm4education) · [官网](https://tianfu.wang/awesome-ai-llm4education/) · 组织维护
+⭐ 228 · Jupyter Notebook · 推送 2026-10-23 · [GitHub](https://github.com/GeminiLight/awesome-ai-llm4education) · [官网](https://tianfu.wang/awesome-ai-llm4education/) · 组织维护
 
 **教育领域 AI 与 LLM 论文策展清单**
 

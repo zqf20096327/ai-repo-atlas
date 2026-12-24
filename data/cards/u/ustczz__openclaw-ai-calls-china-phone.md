@@ -1,6 +1,6 @@
 # ustczz/openclaw-ai-calls-china-phone
 
-⭐ 18 · Python · MIT-0 · 推送 2026-11-04 · [GitHub](https://github.com/ustczz/openclaw-ai-calls-china-phone) · [官网](https://www.steponeai.com/skill) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT-0 · 推送 2026-11-04 · [GitHub](https://github.com/ustczz/openclaw-ai-calls-china-phone) · [官网](https://www.steponeai.com/skill) · 个人维护 · 中文 README
 
 **给 OpenClaw 的 AI 电话外呼/呼入接待 Skill，面向中国大陆手机号**
 

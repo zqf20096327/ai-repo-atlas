@@ -1,10 +1,10 @@
 # openclaw/Peekaboo
 
-⭐ 5,662 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](https://peekaboo.sh) · 个人维护
+⭐ 5,669 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openclaw/Peekaboo) · [官网](https://peekaboo.sh) · 个人维护
 
-**macOS 屏幕捕获与 UI 自动化 CLI，可接入 MCP 客户端**
+**macOS 屏幕捕获与 UI 自动化 CLI，可经 MCP 供 AI agent 调用**
 
-提供 macOS 下的截屏、无障碍 UI 检查与原生 UI 自动化工具集，包含 CLI 与菜单栏应用两种形态。用户可直接执行 see/click/type 等命令，也可让内置 agent 规划多步操作（需配置模型提供者），或通过 MCP server 将同一工具集暴露给 Claude Code、Cursor 等 MCP 客户端。要求 macOS 15+，HTTP 传输默认关闭并需令牌鉴权。
+面向 macOS 的 CLI 与菜单栏应用：捕获屏幕截图、经 Accessibility 检查界面结构并输出带元素 ID 的 UI 映射，再执行点击、输入、窗口/菜单控制等后台自动化操作。内置 agent 可将观察与动作组合为自然语言多步任务，也可作为 MCP server 将同一工具集暴露给 MCP 客户端；agent 运行需配置模型提供方。要求 macOS 15+，提供 Homebrew、npm 与 DMG 安装途径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 截屏+结构化 UI 元素映射（see 命令输出带元素 ID 的 JSON）
-- 内置 agent 支持自然语言多步自动化（需配置模型提供者）
-- MCP server 可被多个客户端共享，stdio 默认、HTTP 可选且仅本机监听
-- Homebrew/npm/DMG 三种安装途径
+- 屏幕捕获与 Accessibility 检查，输出带元素 ID 的结构化 UI 映射
+- 点击、输入、窗口/菜单等 UI 自动化，支持后台投递
+- 可选 MCP server，多个 MCP 客户端可共享一个进程
+- 内置 agent 以自然语言执行多步桌面任务
 
 ## 适用场景
 
-- 让 AI agent 在 Mac 上完成截屏观察并点击/输入的桌面操作
-- 通过 MCP 在 Claude Code 或 Cursor 中调用 Mac 自动化工具
-- 编写脚本批量操作 macOS 应用窗口与菜单
+- 让 AI agent 感知屏幕并自动操作 macOS 应用
+- 编写脚本自动化桌面应用的界面操作
+- 为 MCP 客户端接入屏幕捕获与 UI 控制工具
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: Peekaboo is a macOS CLI and menu-bar app for screen capture, accessibility inspection, and native UI automation. Use
-> L87: Agent runs need a configured model provider. See agent setup for providers and sessions, or MCP setup to expose Pee
+> L95: Agent runs need a configured model provider. See agent setup for providers and sessions, or MCP setup to expose Pee
+> L97: Several MCP clients can share one Peekaboo process on this Mac. Stdio remains the default. To opt into Streamable H
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `90811baa814e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dd1fd8c23222` · [字段定义](../../DATASET.md)*

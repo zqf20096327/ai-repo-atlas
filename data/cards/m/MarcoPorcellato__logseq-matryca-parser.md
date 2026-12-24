@@ -1,6 +1,6 @@
 # MarcoPorcellato/logseq-matryca-parser
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MarcoPorcellato/logseq-matryca-parser) · 个人维护
 
 **为 RAG 场景解析 Logseq 笔记的确定性 Python 解析器**
 

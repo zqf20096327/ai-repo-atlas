@@ -1,6 +1,6 @@
 # jcartu/WARMIND
 
-⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jcartu/WARMIND) · [官网](https://huggingface.co/collections/jcartu/warmind-local-checkpoints-and-flare-sm120-cores-6b0c6439f7764becbfd62ff3) · 个人维护
 
 **为本地推理工程师生成降低拒答的模型检查点与 SM120 运行核心**
 

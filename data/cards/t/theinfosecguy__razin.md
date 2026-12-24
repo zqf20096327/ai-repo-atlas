@@ -1,6 +1,6 @@
 # theinfosecguy/razin
 
-⭐ 17 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/theinfosecguy/razin) · [官网](https://theinfosecguy.github.io/razin/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/theinfosecguy/razin) · [官网](https://theinfosecguy.github.io/razin/) · 个人维护
 
 **SKILL.md 智能体技能的本地静态安全扫描器**
 

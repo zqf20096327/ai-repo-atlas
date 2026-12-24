@@ -1,6 +1,6 @@
 # CVHub520/X-AnyLabeling
 
-⭐ 11,206 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/CVHub520/X-AnyLabeling) · [官网](https://xanylabeling.com) · 个人维护 · 中文 README
+⭐ 11,210 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/CVHub520/X-AnyLabeling) · [官网](https://xanylabeling.com) · 个人维护 · 中文 README
 
 **面向标注工作者的跨平台 AI 辅助多模态数据标注工具**
 

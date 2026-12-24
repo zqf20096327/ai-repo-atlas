@@ -1,6 +1,6 @@
 # nunesrodrigo572/instructor-ai
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nunesrodrigo572/instructor-ai) · [官网](https://nunesrodrigo572.github.io/instructor-ai/) · 个人维护
+⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nunesrodrigo572/instructor-ai) · [官网](https://nunesrodrigo572.github.io/instructor-ai/) · 个人维护
 
 **面向培训师的 Windows 课程制作与题库构建桌面工具**
 

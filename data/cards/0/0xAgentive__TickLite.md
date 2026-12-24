@@ -1,6 +1,6 @@
 # 0xAgentive/TickLite
 
-⭐ 4 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/0xAgentive/TickLite) · [官网](https://github.com/0xAgentive/TickLite/releases/latest) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xAgentive/TickLite) · [官网](https://github.com/0xAgentive/TickLite/releases/latest) · 个人维护
 
 **本地优先的任务/笔记/番茄钟管理器，内置安全 AI agent**
 

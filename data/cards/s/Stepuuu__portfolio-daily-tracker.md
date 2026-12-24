@@ -1,6 +1,6 @@
 # Stepuuu/portfolio-daily-tracker
 
-⭐ 48 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/Stepuuu/portfolio-daily-tracker) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Stepuuu/portfolio-daily-tracker) · 个人维护 · 中文 README
 
 **个人自托管投资组合账本：确认式记账、实时行情与 AI 助手研究**
 

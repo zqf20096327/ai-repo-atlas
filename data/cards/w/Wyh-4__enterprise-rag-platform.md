@@ -1,6 +1,6 @@
 # Wyh-4/enterprise-rag-platform
 
-⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Wyh-4/enterprise-rag-platform) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Wyh-4/enterprise-rag-platform) · 个人维护 · 中文 README
 
 **企业私有化多模态 RAG 知识库平台，文档入库可问答**
 

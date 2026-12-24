@@ -1,6 +1,6 @@
 # Podiom/Podiom
 
-⭐ 28 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Podiom/Podiom) · [官网](https://github.com/Podiom/Podiom/tree/master/docs) · 组织维护
+⭐ 29 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Podiom/Podiom) · [官网](https://github.com/Podiom/Podiom/tree/master/docs) · 组织维护
 
 **本地优先的 Claude Code/Codex 代理工作区管理工具**
 

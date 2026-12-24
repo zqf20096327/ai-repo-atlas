@@ -1,6 +1,6 @@
 # huggingface/AnyLanguageModel
 
-⭐ 1,001 · Swift · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
+⭐ 1,001 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/AnyLanguageModel) · 组织维护
 
 **Apple FoundationModels 的 API 兼容 Swift 替代库，支持自定义模型提供方**
 

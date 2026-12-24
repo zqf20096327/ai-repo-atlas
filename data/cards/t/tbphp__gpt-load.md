@@ -1,6 +1,6 @@
 # tbphp/gpt-load
 
-⭐ 7,274 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tbphp/gpt-load) · [官网](https://gpt-load.com) · 个人维护
+⭐ 7,277 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tbphp/gpt-load) · [官网](https://gpt-load.com) · 个人维护
 
 **自托管 AI 网关：统一管理多渠道多凭据的 LLM 接入**
 

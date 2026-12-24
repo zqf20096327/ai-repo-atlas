@@ -1,6 +1,6 @@
 # xianyu110/grokbot
 
-⭐ 118 · 推送 2026-12-23 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
+⭐ 119 · 推送 2026-12-23 · [GitHub](https://github.com/xianyu110/grokbot) · [官网](https://grokbotai.asia) · 个人维护 · 中文 README
 
 **面向中文用户的 Grok Bot 使用图文教程**
 

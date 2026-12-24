@@ -1,6 +1,6 @@
 # UllrAI/OpenSkydive
 
-⭐ 67 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/UllrAI/OpenSkydive) · [官网](https://openskydive.run/) · 组织维护 · 中文 README
+⭐ 67 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/UllrAI/OpenSkydive) · [官网](https://openskydive.run/) · 组织维护 · 中文 README
 
 **macOS 语音/文本屏幕引导与可中断桌面操作的开源工具**
 

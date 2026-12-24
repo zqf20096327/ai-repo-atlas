@@ -1,6 +1,6 @@
 # enactic/openarm
 
-⭐ 3,799 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/enactic/openarm) · [官网](https://openarm.dev) · 组织维护
+⭐ 3,800 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/enactic/openarm) · [官网](https://openarm.dev) · 组织维护
 
 **面向 physical AI 研究的开源 7DOF 人形机械臂**
 

@@ -1,6 +1,6 @@
 # aimacode/aima-python
 
-⭐ 8,914 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 8,916 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-python) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Python 参考实现，供学习与教学**
 

@@ -1,6 +1,6 @@
 # PKU-YuanGroup/TIDE
 
-⭐ 70 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/PKU-YuanGroup/TIDE) · [官网](https://arxiv.org/abs/2604.26951) · 组织维护 · 中文 README
+⭐ 71 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/PKU-YuanGroup/TIDE) · [官网](https://arxiv.org/abs/2604.26951) · 组织维护 · 中文 README
 
 **面向扩散语言模型的跨架构蒸馏训练框架（论文官方实现）**
 

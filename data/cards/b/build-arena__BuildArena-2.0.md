@@ -1,6 +1,6 @@
 # build-arena/BuildArena-2.0
 
-⭐ 45 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/build-arena/BuildArena-2.0) · [官网](https://build-arena.github.io/ConstructionChallenge/) · 组织维护 · 中文 README
+⭐ 45 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/build-arena/BuildArena-2.0) · [官网](https://build-arena.github.io/ConstructionChallenge/) · 组织维护 · 中文 README
 
 **让 AI agent 在 Besiege 物理沙盒中建造机器的竞技场**
 

@@ -1,6 +1,6 @@
 # tiptreesystems/lacuna-research-mcp
 
-⭐ 105 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
+⭐ 105 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tiptreesystems/lacuna-research-mcp) · [官网](https://lacuna.tiptreesystems.com) · 组织维护
 
 **面向编码 agent 的机器学习研究图谱 MCP 服务器**
 

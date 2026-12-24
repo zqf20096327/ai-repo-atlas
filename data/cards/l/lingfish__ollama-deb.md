@@ -1,6 +1,6 @@
 # lingfish/ollama-deb
 
-⭐ 24 · HTML · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lingfish/ollama-deb) · [官网](https://lingfish.github.io/ollama-deb/) · 个人维护
+⭐ 24 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lingfish/ollama-deb) · [官网](https://lingfish.github.io/ollama-deb/) · 个人维护
 
 **为 Debian 提供 ollama .deb 包与 APT 仓库的打包项目**
 

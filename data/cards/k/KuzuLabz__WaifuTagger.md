@@ -1,6 +1,6 @@
 # KuzuLabz/WaifuTagger
 
-⭐ 20 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/KuzuLabz/WaifuTagger) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/KuzuLabz/WaifuTagger) · 个人维护 · 中文 README
 
 **离线给图片打 danbooru 标签的 Android/桌面应用**
 

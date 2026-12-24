@@ -1,6 +1,6 @@
 # rome-os/rome-apps
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rome-os/rome-apps) · [官网](https://romeos.cc) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rome-os/rome-apps) · [官网](https://romeos.cc) · 组织维护
 
 **面向 Rome 代理 OS 的一方可安装 AI 应用集合（monorepo）**
 

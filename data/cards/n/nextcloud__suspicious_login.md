@@ -1,6 +1,6 @@
 # nextcloud/suspicious_login
 
-⭐ 114 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nextcloud/suspicious_login) · 组织维护
+⭐ 114 · PHP · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/nextcloud/suspicious_login) · 组织维护
 
 **检测并告警 Nextcloud 可疑 IP 登录的应用**
 

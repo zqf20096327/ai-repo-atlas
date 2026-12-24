@@ -1,6 +1,6 @@
 # Kamra-PMS/kamra-pms
 
-⭐ 144 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
+⭐ 145 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kamra-PMS/kamra-pms) · [官网](https://kamrapms.com) · 组织维护
 
 **面向酒店/度假村/别墅的开源免费 PMS，内置 AI 助手与 MCP 接入**
 

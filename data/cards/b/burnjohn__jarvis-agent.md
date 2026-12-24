@@ -1,6 +1,6 @@
 # burnjohn/jarvis-agent
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/burnjohn/jarvis-agent) · [官网](https://burnjohn.github.io/jarvis-agent/en/) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/burnjohn/jarvis-agent) · [官网](https://burnjohn.github.io/jarvis-agent/en/) · 个人维护
 
 **跑在 Claude Code 订阅上的自托管开发 agent：聊天任务到草稿 PR**
 

@@ -1,6 +1,6 @@
 # routecraftjs/routecraft
 
-⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
+⭐ 38 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/routecraftjs/routecraft) · [官网](https://routecraft.dev/) · 组织维护
 
 **团队协作构建 AI 自动化能力的 TypeScript 路由框架**
 

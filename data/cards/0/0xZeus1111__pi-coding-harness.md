@@ -1,6 +1,6 @@
 # 0xZeus1111/pi-coding-harness
 
-⭐ 6 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/0xZeus1111/pi-coding-harness) · [官网](https://www.npmjs.com/package/pi-coding-harness) · 个人维护 · 中文 README
+⭐ 6 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xZeus1111/pi-coding-harness) · [官网](https://www.npmjs.com/package/pi-coding-harness) · 个人维护 · 中文 README
 
 **给 pi 等 coding agent 的质量闸门模板**
 

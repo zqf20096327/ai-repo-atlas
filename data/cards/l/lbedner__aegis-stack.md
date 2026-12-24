@@ -1,6 +1,6 @@
 # lbedner/aegis-stack
 
-⭐ 152 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lbedner/aegis-stack) · [官网](https://aegis-stack.io) · 个人维护
 
 **生成带控制平面的 FastAPI 全栈应用的项目脚手架**
 

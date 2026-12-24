@@ -1,6 +1,6 @@
 # ElliotXie/CASSIA
 
-⭐ 114 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ElliotXie/CASSIA) · [官网](https://elliotxie.github.io/CASSIA/) · 组织维护 · 中文 README
 
 **用多智能体 LLM 对单细胞测序数据做细胞类型注释**
 

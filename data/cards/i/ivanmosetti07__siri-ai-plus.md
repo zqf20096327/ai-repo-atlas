@@ -1,6 +1,6 @@
 # ivanmosetti07/siri-ai-plus
 
-⭐ 10 · Swift · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/ivanmosetti07/siri-ai-plus) · 个人维护
+⭐ 11 · Swift · NOASSERTION · 推送 2026-10-15 · [GitHub](https://github.com/ivanmosetti07/siri-ai-plus) · 个人维护
 
 **macOS 上的本地优先桌面 AI 助手，接入 Apple 应用**
 

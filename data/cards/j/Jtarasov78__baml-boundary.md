@@ -1,6 +1,6 @@
 # Jtarasov78/baml-boundary
 
-⭐ 47 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Jtarasov78/baml-boundary) · [官网](https://jtarasov78.github.io/baml-boundary/) · 个人维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Jtarasov78/baml-boundary) · [官网](https://jtarasov78.github.io/baml-boundary/) · 个人维护
 
 **面向合规团队的 Windows 许可边界映射与权益审计工具**
 

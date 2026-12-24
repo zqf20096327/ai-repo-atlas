@@ -1,6 +1,6 @@
 # OpenRouterTeam/benchmark-harness
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OpenRouterTeam/benchmark-harness) · [官网](https://openrouter.ai) · 组织维护
 
 **给开发者和评测者：可复现运行 LLM 基准测试的 harness**
 

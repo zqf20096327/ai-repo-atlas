@@ -1,6 +1,6 @@
 # Ckuf111/LilyCut
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ckuf111/LilyCut) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Ckuf111/LilyCut) · 个人维护 · 中文 README
 
 **本地音乐视频制作台：按小节规划镜头并调用 ComfyUI 生成**
 

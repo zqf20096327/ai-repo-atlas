@@ -1,6 +1,6 @@
 # any4ai/AnyCrawl
 
-⭐ 3,652 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/any4ai/AnyCrawl) · [官网](https://anycrawl.dev) · 组织维护
+⭐ 3,655 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/any4ai/AnyCrawl) · [官网](https://anycrawl.dev) · 组织维护
 
 **把网页转成 LLM 可用数据并提取结构化 SERP 的爬虫**
 

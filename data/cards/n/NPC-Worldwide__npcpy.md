@@ -1,10 +1,10 @@
 # NPC-Worldwide/npcpy
 
-⭐ 1,539 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
+⭐ 1,539 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NPC-Worldwide/npcpy) · 组织维护
 
-**面向开发者的 Python 库：构建多模态 LLM、Agent 与知识图谱应用**
+**构建多智能体与知识图谱应用的 Python 库**
 
-npcpy 提供 NPC（persona）、Agent、ToolAgent、CodingAgent、Team 等原语，用于构建多智能体应用；支持通过 .npc/.jinx/team.ctx 文件定义团队，集成 MCP 服务器获取外部工具，内置知识图谱生命周期（sleep/dream 处理）与类型化决策模块（choice/noul/score）。支持本地后端（llama.cpp、LM Studio、ollama、omlx）与云厂商，经 pip 安装，可用 Flask 服务化，支持流式、JSON/Pydantic 结构化输出及图像/音频/视频生成。
+npcpy 是面向多模态语言模型、智能体与知识图谱研发的 Python 库，提供 NPC/Agent/ToolAgent/CodingAgent 等原语、NPCArray 多智能体辩论、Team 团队编排，以及带睡眠/梦境生命周期的知识图谱模块。通过 .npc/.jinx/team.ctx 文件定义团队与技能，支持 MCP 服务器集成外部工具，提供 Flask 服务化与流式输出。支持本地（llama.cpp/LM Studio/ollama/omlx）与云端多种 provider，另有返回类型化决策结果的 Decision 模块。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ npcpy 提供 NPC（persona）、Agent、ToolAgent、CodingAgent、Team 等原语
 
 ## 能力要点
 
-- NPC/Agent/Team 多智能体原语，团队可用 .npc/.jinx/.ctx 文件定义并直接执行
-- MCP 服务器集成，NPC 自动获得外部工具
-- 类型化决策模块：choice/noul/score 输出带置信度概率
-- 知识图谱带 sleep/dream 生命周期处理函数
+- NPC/Agent/ToolAgent/CodingAgent 多智能体原语与 Team 编排
+- .npc/.jinx/team.ctx 文件定义团队，可直接可执行
+- MCP 服务器集成与 Skills 指令化技能机制
+- Decision 模块返回带概率与置信度的类型化决策
 
 ## 适用场景
 
-- 用多个 persona 组建团队并行处理研究或分析任务
-- 通过 ollama 本地模型免 API key 快速试验 LLM 调用与决策
-- 为 agent 接入 MCP 外部工具（数据库、搜索、发布）
-- 构建文本到图像/音频/视频的生成流程
+- 构建多智能体团队自动完成分析报告类任务
+- 给智能体挂载自定义工具或 MCP 服务器扩展能力
+- 需要结构化/类型化 LLM 输出而非散文的应用
+- 搭建带知识图谱记忆的智能体系统
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `知识图谱` · 领域:Agent 开发
+`多智能体` `知识图谱` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `npcpy` is a library that provides key primitives for research and development with multimodal language models, age
 > L131: ### Agent with tools
-> L322:  MCP server integration
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3534b7c31b57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7836d567d15b` · [字段定义](../../DATASET.md)*

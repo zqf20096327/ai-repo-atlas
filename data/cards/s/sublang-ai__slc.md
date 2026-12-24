@@ -1,6 +1,6 @@
 # sublang-ai/slc
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sublang-ai/slc) · 组织维护
 
 **把自然语言工作流编译为可验证多智能体程序的编译器**
 

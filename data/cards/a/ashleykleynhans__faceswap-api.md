@@ -1,6 +1,6 @@
 # ashleykleynhans/faceswap-api
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ashleykleynhans/faceswap-api) · 个人维护
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/ashleykleynhans/faceswap-api) · 个人维护
 
 **给开发者用的 GPU 加速换脸 API：14 模型+人脸修复**
 

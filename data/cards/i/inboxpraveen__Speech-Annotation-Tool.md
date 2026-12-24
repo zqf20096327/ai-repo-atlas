@@ -1,6 +1,6 @@
 # inboxpraveen/Speech-Annotation-Tool
 
-⭐ 11 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/Speech-Annotation-Tool) · [官网](https://inboxpraveen.github.io/projects/project-4.html) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Speech-Annotation-Tool) · [官网](https://inboxpraveen.github.io/projects/project-4.html) · 个人维护
 
 **把音频文件夹转为审核后语音数据集的自托管工具**
 

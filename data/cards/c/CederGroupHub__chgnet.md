@@ -1,6 +1,6 @@
 # CederGroupHub/chgnet
 
-⭐ 415 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/CederGroupHub/chgnet) · [官网](https://doi.org/10.1038/s42256-023-00716-3) · 组织维护
+⭐ 416 · Python · NOASSERTION · 推送 2026-11-29 · [GitHub](https://github.com/CederGroupHub/chgnet) · [官网](https://doi.org/10.1038/s42256-023-00716-3) · 组织维护
 
 **带电荷推断的通用神经网络势，用于原子级材料模拟**
 

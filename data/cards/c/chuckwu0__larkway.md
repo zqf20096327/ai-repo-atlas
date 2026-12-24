@@ -1,6 +1,6 @@
 # chuckwu0/larkway
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chuckwu0/larkway) · [官网](https://larkway.dev) · 个人维护 · 中文 README
 
 **把本地 Claude Code/Codex 订阅接入飞书，团队 @ 即可用的代理桥**
 

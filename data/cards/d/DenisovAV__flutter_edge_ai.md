@@ -1,6 +1,6 @@
 # DenisovAV/flutter_edge_ai
 
-⭐ 679 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DenisovAV/flutter_edge_ai) · [官网](https://flutteredge.ai) · 组织维护
+⭐ 681 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DenisovAV/flutter_edge_ai) · [官网](https://flutteredge.ai) · 组织维护
 
 **为 Flutter 应用提供端侧 LLM 推理的分包生态**
 

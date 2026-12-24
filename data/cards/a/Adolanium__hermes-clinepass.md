@@ -1,6 +1,6 @@
 # Adolanium/hermes-clinepass
 
-⭐ 22 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Adolanium/hermes-clinepass) · [官网](https://github.com/Adolanium/hermes-clinepass) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Adolanium/hermes-clinepass) · [官网](https://github.com/Adolanium/hermes-clinepass) · 个人维护
 
 **为 Hermes Agent 接入 ClinePass 模型目录的 provider 插件**
 

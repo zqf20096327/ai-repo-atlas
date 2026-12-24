@@ -1,6 +1,6 @@
 # badhope/spark
 
-⭐ 37 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/badhope/spark) · [官网](https://badhope.github.io/spark/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管的浏览器原生 AI 编码应用：一套 agent 循环跑多端**
 
@@ -11,7 +11,7 @@ Spark 1.5 是一个可自托管的浏览器原生 AI 编码应用，同一 agent
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

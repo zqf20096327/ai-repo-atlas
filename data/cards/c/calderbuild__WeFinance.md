@@ -1,6 +1,6 @@
 # calderbuild/WeFinance
 
-⭐ 132 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/WeFinance) · [官网](https://anna.partners/store/@calderbuild/wefinance) · 个人维护 · 中文 README
+⭐ 133 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/calderbuild/WeFinance) · [官网](https://anna.partners/store/@calderbuild/wefinance) · 个人维护 · 中文 README
 
 **面向个人与小微商户的票据识别与理财助手**
 

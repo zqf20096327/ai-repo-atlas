@@ -1,6 +1,6 @@
 # IvanMurzak/GameDev-MCP-Server
 
-⭐ 27 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/GameDev-MCP-Server) · [官网](https://ai-game.dev) · 个人维护
+⭐ 28 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/GameDev-MCP-Server) · [官网](https://ai-game.dev) · 个人维护
 
 **连接 AI 代理与 Unity/Godot/Unreal 编辑器插件的 MCP 服务器**
 

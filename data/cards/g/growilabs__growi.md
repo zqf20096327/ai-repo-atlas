@@ -1,6 +1,6 @@
 # growilabs/growi
 
-⭐ 1,482 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/growilabs/growi) · [官网](https://growi.org) · 组织维护
+⭐ 1,484 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/growilabs/growi) · [官网](https://growi.org) · 组织维护
 
 **面向团队的 Markdown 协作 wiki 软件**
 

@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,620 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,636 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**个人知识库笔记应用：全平台同步与 AI Agent 集成**
+**自托管 AI 笔记与知识库应用，替代 Notion/Obsidian**
 
-开源笔记与知识库工作区，保留三栏工作流（目录树·笔记列表·编辑器），提供富文本/Markdown 双模式编辑、多维表格（6 种视图、公式与自动化）、Excalidraw 白板、思维导图、Mermaid 图表与海报画布。AI 部分通过对话生成表格、思维导图、图表与信息图，并暴露 MCP 供跨设备 Agent 读写笔记。部署支持 Cloudflare 免费额度（Serverless）或 Docker 自托管，客户端覆盖 macOS/Windows/Linux/Android/iOS，另有 Chrome/Edge/Firefox 剪藏扩展与 20+ 平台的定向解析器。
+开源的三栏式笔记与个人知识库工作区，支持多端即时云同步、富文本/多维表格/白板/思维导图/Mermaid 图表等富笔记块，并内置 AI Agent 能力（MCP/ACP、对话式生成图表与海报、提示词生成数据库）。部署方式为 Cloudflare Workers 免费额度零成本运行，或 Docker 自托管于 VPS/NAS；提供 macOS/Windows/Linux/Android/iOS 客户端、浏览器 Web Clipper 扩展，以及 Evernote/Obsidian/Notion 等的一键迁移导入。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三栏工作流 + 富文本/Markdown 即时切换，支持 1 万+ 笔记规模
-- 对话式 AI 生成多维表格、思维导图、Mermaid 图表与信息图海报
-- Web Clipper 支持微信、小红书、X、Bilibili 等 20+ 平台结构化剪藏
-- Cloudflare 免费额度 Serverless 部署或 Docker 自托管
+- 三栏工作流 + 多端即时云同步，支持 Cloudflare 免费额度或 Docker 自托管
+- AI 对话式生成思维导图、Mermaid 图表、信息图与多维表格
+- MCP/ACP 开放协议，跨设备 AI Agent 可读写笔记
+- Web Clipper 支持 20+ 平台结构化剪藏与 Evernote/Obsidian/Notion 迁移
 
 ## 适用场景
 
-- 搭建可全平台即时同步的个人知识库
-- 用对话方式把想法生成表格、思维导图与图表
-- 从微信、小红书、B 站等平台剪藏内容入库
-- 让 AI Agent 通过 MCP 读写自己的笔记
+- 搭建自有数据所有权的个人知识库并多端同步
+- 把 Evernote/Notion/Obsidian 笔记连同层级和附件一键迁移
+- 用对话生成思维导图、流程图和社交卡片
+- 用浏览器剪藏插件把网页文章存进自托管实例
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3:  AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, wh
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L87: |**Multi-Modal Rich Notes & Visuals**|• **AI Multi-Dimensional Tables, Formulas, Automations & Public Forms**: Prom
+> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5902422dd199` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0ed692ae717e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Wolfe-Jam/faf
 
-⭐ 19 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Wolfe-Jam/faf) · [官网](https://faf.one) · 个人维护
+⭐ 19 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wolfe-Jam/faf) · [官网](https://faf.one) · 个人维护
 
 **给开发者的 IANA 注册 AI 上下文格式规范（.faf）及配套 CLI/MCP 工具链**
 

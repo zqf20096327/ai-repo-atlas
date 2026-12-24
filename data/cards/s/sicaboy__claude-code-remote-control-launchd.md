@@ -1,6 +1,6 @@
 # sicaboy/claude-code-remote-control-launchd
 
-⭐ 5 · Shell · MIT · 推送 2026-11-10 · [GitHub](https://github.com/sicaboy/claude-code-remote-control-launchd) · 个人维护 · 中文 README
+⭐ 5 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sicaboy/claude-code-remote-control-launchd) · 个人维护 · 中文 README
 
 **把 Claude Code 远程控制常驻为 macOS launchd 后台服务**
 

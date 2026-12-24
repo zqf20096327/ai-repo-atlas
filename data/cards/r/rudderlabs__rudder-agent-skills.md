@@ -1,6 +1,6 @@
 # rudderlabs/rudder-agent-skills
 
-⭐ 20 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
+⭐ 20 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
 
 **让 AI 编码代理驱动 RudderStack 全套工具面的技能集与插件市场**
 

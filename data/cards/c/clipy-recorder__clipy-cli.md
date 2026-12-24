@@ -1,6 +1,6 @@
 # clipy-recorder/clipy-cli
 
-⭐ 801 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
+⭐ 847 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
 
 **Clipy 屏幕录制器的终端客户端：读取/搜索录制转录与摘要**
 

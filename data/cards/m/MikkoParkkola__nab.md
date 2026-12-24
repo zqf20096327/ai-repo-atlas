@@ -1,6 +1,6 @@
 # MikkoParkkola/nab
 
-⭐ 20 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
 **给 LLM agent 用的网页抓取/音频转写 CLI 与 MCP server**
 

@@ -1,16 +1,16 @@
 # chrishayuk/larql
 
-⭐ 1,201 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
+⭐ 1,202 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/chrishayuk/larql) · [官网](https://vindex3.org) · 个人维护
 
-**面向机制可解释性与模型工程的可查询推理引擎**
+**可查询与干预模型计算过程的机制可解释性推理引擎**
 
-以 Rust 编写的执行引擎：将 Hugging Face 模型编码为声明计算结构的 VINDEX3 容器后，可通过 LQL 查询语言运行、服务、检查与干预模型计算——包括逐层读取注意力、logit lens、对注意力头/残差/FFN 做因果干预、以可逆补丁编辑权重并导出 GGUF。提供 OpenAI 兼容 API、REPL、JSON 记录输出与回归测试保证结果可复现。支持预编译二进制安装，无需 Rust 工具链；Linux/Windows 路径仅支持 CPU 后端。
+以 Rust 编写的计算数据库与执行引擎：将模型编码为声明计算内容的 VINDEX3 容器，通过 LQL 声明式查询语言运行、探测、记录并干预推理过程。支持残差/注意力头捕获、logit lens、因果干预、以可逆补丁形式编辑权重并导出 GGUF；同时提供 run/chat/serve/benchmark 等推理引擎功能与 OpenAI 兼容 API。提供 macOS/Windows 预编译二进制与源码构建，无需 Rust 工具链即可安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- LQL 声明式查询：lens、残差捕获、头输出/键行移植等干预语句
-- 权重以可逆 .vlp 补丁编辑，移除后数值恢复原状，基础模型不被修改
-- 可编译补丁为新容器并导出 GGUF 供 llama.cpp/Ollama 使用
-- CPU 与 Metal 后端，优化路径经数值精确性校验
+- LQL 声明式语言支持探测、干预与权重补丁（.vlp，可逆且不改原模型）
+- VINDEX3 容器统一运行、serve、检查与编辑
+- OpenAI 兼容 API（larql serve）与 JSON 逐行机器可读输出
+- CPU 与 Metal 后端，无 CUDA 后端
 
 ## 适用场景
 
-- 对 transformer 模型做逐层机制分析与因果干预实验
-- 以脚本形式复现可解释性研究的数值结果
-- 以最小补丁编辑模型行为后导出 GGUF 部署
-- 以 OpenAI 兼容 API 本地运行 Hugging Face 模型
+- 逐层追踪某 token 在模型内部何时被确定为答案
+- 通过补丁编辑修正模型行为并导出 GGUF 给 llama.cpp/Ollama
+- 复现 induction heads 等经典可解释性实验的数值
+- 以 OpenAI 兼容接口本地运行小型 Hugging Face 模型
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `8b54ceaa13d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3800e6aed0d2` · [字段定义](../../DATASET.md)*

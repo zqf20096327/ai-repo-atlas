@@ -1,6 +1,6 @@
 # frequenz-floss/contai
 
-⭐ 62 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/frequenz-floss/contai) · 个人维护
+⭐ 62 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/frequenz-floss/contai) · 个人维护
 
 **用 Docker 沙箱运行 AI CLI 工具，保护宿主系统**
 

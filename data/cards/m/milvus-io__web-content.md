@@ -1,6 +1,6 @@
 # milvus-io/web-content
 
-⭐ 141 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/milvus-io/web-content) · [官网](https://milvus.io/) · 组织维护
+⭐ 141 · MDX · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/milvus-io/web-content) · [官网](https://milvus.io/) · 组织维护
 
 **Milvus 官网的文档、博客与训练营内容仓库**
 

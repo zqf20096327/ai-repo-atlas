@@ -1,6 +1,6 @@
 # Gipppp121/free-code-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Gipppp121/free-code-agent) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Gipppp121/free-code-agent) · 个人维护
 
 **命令行工具：按硬件自动选本地编码模型并接入编码 agent**
 

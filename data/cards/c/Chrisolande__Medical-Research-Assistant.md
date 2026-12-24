@@ -1,6 +1,6 @@
 # Chrisolande/Medical-Research-Assistant
 
-⭐ 13 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/Chrisolande/Medical-Research-Assistant) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Chrisolande/Medical-Research-Assistant) · 个人维护
 
 **面向医学文献问答的 RAG 应用：知识图谱+向量检索+LLM 生成**
 

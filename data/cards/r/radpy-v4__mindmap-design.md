@@ -1,6 +1,6 @@
 # radpy-v4/mindmap-design
 
-⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/radpy-v4/mindmap-design) · [官网](https://radpy-v4.github.io/mindmap-design/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/radpy-v4/mindmap-design) · [官网](https://radpy-v4.github.io/mindmap-design/) · 个人维护
 
 **把代码库或 Markdown 大纲生成离线交互式 HTML 思维导图的 CLI + MCP 工具**
 

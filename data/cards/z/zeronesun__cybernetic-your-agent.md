@@ -1,6 +1,6 @@
 # zeronesun/cybernetic-your-agent
 
-⭐ 31 · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zeronesun/cybernetic-your-agent) · 个人维护 · 中文 README
+⭐ 30 · MIT · 推送 2026-10-03 · [GitHub](https://github.com/zeronesun/cybernetic-your-agent) · 个人维护 · 中文 README
 
 **用钱学森工程控制论重组 AI Agent 记忆与技能架构的教程**
 

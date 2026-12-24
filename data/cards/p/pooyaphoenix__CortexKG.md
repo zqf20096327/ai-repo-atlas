@@ -1,6 +1,6 @@
 # pooyaphoenix/CortexKG
 
-⭐ 24 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pooyaphoenix/CortexKG) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/pooyaphoenix/CortexKG) · 个人维护 · 中文 README
 
 **把对话转为知识图谱的 LLM 长期记忆工具，用户自主掌控**
 

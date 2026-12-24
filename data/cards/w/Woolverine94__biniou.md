@@ -1,6 +1,6 @@
 # Woolverine94/biniou
 
-⭐ 1,158 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
+⭐ 1,158 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Woolverine94/biniou) · 个人维护
 
 **自托管 WebUI：本地生成文本/图像/音频/视频/3D 内容**
 

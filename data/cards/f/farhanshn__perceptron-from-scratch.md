@@ -1,6 +1,6 @@
 # farhanshn/perceptron-from-scratch
 
-⭐ 59 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/farhanshn/perceptron-from-scratch) · 个人维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-11-15 · [GitHub](https://github.com/farhanshn/perceptron-from-scratch) · 个人维护
 
 **纯 Python 从零实现感知算法并与 scikit-learn 对比**
 

@@ -1,6 +1,6 @@
 # Mnilax/uncaged
 
-⭐ 5 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Mnilax/uncaged) · 个人维护
 
 **给本地用户按硬件挑选并安装无审查模型，带私有浏览器聊天**
 

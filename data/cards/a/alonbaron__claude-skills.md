@@ -1,6 +1,6 @@
 # alonbaron/claude-skills
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alonbaron/claude-skills) · [官网](https://github.com/alonbaron/claude-skills/releases/latest) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alonbaron/claude-skills) · [官网](https://github.com/alonbaron/claude-skills/releases/latest) · 个人维护
 
 **六个 Claude Code 技能与无人值守构建循环的插件包**
 

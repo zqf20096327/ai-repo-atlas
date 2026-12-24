@@ -1,6 +1,6 @@
 # eaplatanios/ryft
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/eaplatanios/ryft) · [官网](https://platanios.ai/ryft/) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/eaplatanios/ryft) · [官网](https://platanios.ai/ryft/) · 个人维护
 
 **Rust 数值计算与机器学习框架：自动微分+JIT 编译**
 

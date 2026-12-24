@@ -1,6 +1,6 @@
 # Manthan-Labs-AI/manthan-run
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Manthan-Labs-AI/manthan-run) · [官网](https://manthanlabs.io) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Manthan-Labs-AI/manthan-run) · [官网](https://manthanlabs.io) · 组织维护
 
 **面向 Apple Silicon Mac 的本地 LLM 推理服务器，提供 OpenAI/Anthropic 兼容 API**
 

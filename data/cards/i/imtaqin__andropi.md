@@ -1,6 +1,6 @@
 # imtaqin/andropi
 
-⭐ 11 · Dart · BSD-3-Clause · 推送 2026-10-31 · [GitHub](https://github.com/imtaqin/andropi) · [官网](https://andropi.imtaqin.id) · 个人维护
+⭐ 12 · Dart · BSD-3-Clause · 推送 2026-10-31 · [GitHub](https://github.com/imtaqin/andropi) · [官网](https://andropi.imtaqin.id) · 个人维护
 
 **让 AI 编程 Agent 跑在 Android 手机上写码部署**
 

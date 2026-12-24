@@ -1,6 +1,6 @@
 # StartLuxLabs/StartLux-Decision
 
-⭐ 1,821 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/StartLuxLabs/StartLux-Decision) · [官网](https://decision.startlux.com/) · 组织维护
+⭐ 1,822 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/StartLuxLabs/StartLux-Decision) · [官网](https://decision.startlux.com/) · 组织维护
 
 **开源决策模型家族及其推理引擎：一次前向输出各选项概率**
 

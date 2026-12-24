@@ -1,6 +1,6 @@
 # tvcnet/social-toolkit
 
-⭐ 19 · JavaScript · 推送 2026-03-24 · [GitHub](https://github.com/tvcnet/social-toolkit) · [官网](https://www.reddit.com/r/tvcnet/comments/1rummzc/tvcnet_socialtoolkit_made_for_tvcnet_website/) · 组织维护
+⭐ 19 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/tvcnet/social-toolkit) · [官网](https://www.reddit.com/r/tvcnet/comments/1rummzc/tvcnet_socialtoolkit_made_for_tvcnet_website/) · 组织维护
 
 **浏览器单文件社媒文案生成器：面向非营利组织与小微企业**
 

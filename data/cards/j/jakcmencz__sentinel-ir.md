@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
 
 **把源码压缩为可验证的结构化 IR 供 LLM 推理的 npm 库**
 

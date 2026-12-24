@@ -1,6 +1,6 @@
 # PlawIO/veto
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PlawIO/veto) · [官网](https://veto.so) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PlawIO/veto) · [官网](https://veto.so) · 组织维护
 
 **AI agent 工具调用授权策略运行时：用 YAML 规则拦截/放行/审批**
 

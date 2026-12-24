@@ -1,6 +1,6 @@
 # JavdexLabs/Javdex
 
-⭐ 86 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/JavdexLabs/Javdex) · [官网](https://javdexlabs.github.io/Javdex/) · 组织维护 · 中文 README
+⭐ 87 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/JavdexLabs/Javdex) · [官网](https://javdexlabs.github.io/Javdex/) · 组织维护 · 中文 README
 
 **面向个人收藏者的本地 JAV 影片库管理工具**
 

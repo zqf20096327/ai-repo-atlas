@@ -1,6 +1,6 @@
 # doveide/dove
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
+⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/doveide/dove) · [官网](https://doveide.com/) · 组织维护
 
 **内置多 Agent 团队的原生 GPU 代码编辑器**
 

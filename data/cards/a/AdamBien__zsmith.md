@@ -1,6 +1,6 @@
 # AdamBien/zsmith
 
-⭐ 21 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBien/zsmith) · [官网](https://bce.design) · 个人维护
+⭐ 21 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AdamBien/zsmith) · [官网](https://bce.design) · 个人维护
 
 **Java 25 零依赖 AI agent 框架：单 jar 实现工具执行与代理循环**
 

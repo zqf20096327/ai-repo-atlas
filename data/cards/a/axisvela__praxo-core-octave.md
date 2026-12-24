@@ -1,6 +1,6 @@
 # axisvela/praxo-core-octave
 
-⭐ 3 · MATLAB · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-octave) · [官网](https://axisvela.github.io/praxo-core/languages/octave/) · 组织维护
+⭐ 3 · MATLAB · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-octave) · [官网](https://axisvela.github.io/praxo-core/languages/octave/) · 组织维护
 
 **GNU Octave 的可嵌入 AI agent 框架：策略、工具、事件与检查点**
 

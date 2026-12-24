@@ -1,6 +1,6 @@
 # IvanMurzak/ai-game-dev-plugin
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/IvanMurzak/ai-game-dev-plugin) · [官网](https://ai-game.dev) · 个人维护
 
 **让 AI 编码代理创建并驱动 Unity/Unreal/Godot 项目开发的插件与技能集**
 

@@ -1,6 +1,6 @@
 # beyefendi/awesome-llm-security
 
-⭐ 52 · 推送 2026-12-23 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
+⭐ 52 · 推送 2026-12-24 · [GitHub](https://github.com/beyefendi/awesome-llm-security) · 个人维护
 
 **LLM 与 Agent 安全工具、研究资源的聚合清单**
 

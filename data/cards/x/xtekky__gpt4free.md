@@ -1,6 +1,6 @@
 # xtekky/gpt4free
 
-⭐ 67,248 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
+⭐ 67,245 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
 
 **聚合多 Provider 免费接入 LLM 的客户端与 API 服务**
 

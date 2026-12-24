@@ -1,6 +1,6 @@
 # noir4y/comment-translate.nvim
 
-⭐ 20 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
+⭐ 20 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
 
 **在 Neovim 内用在线/本地 LLM 翻译代码注释与字符串**
 

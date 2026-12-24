@@ -1,6 +1,6 @@
 # Verenu/Verenu
 
-⭐ 20 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 个人维护
 
 **开源 AI 听写应用：按住热键说话，文本润色后粘贴到任意应用**
 

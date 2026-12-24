@@ -1,6 +1,6 @@
 # XueyanZhang/awesome-ai-model-api
 
-⭐ 33 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/XueyanZhang/awesome-ai-model-api) · 个人维护
+⭐ 33 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/XueyanZhang/awesome-ai-model-api) · 个人维护
 
 **面向开发者的 AI 模型 API 提供商与平台清单**
 

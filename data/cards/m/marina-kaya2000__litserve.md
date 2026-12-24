@@ -1,6 +1,6 @@
 # marina-kaya2000/litserve
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/marina-kaya2000/litserve) · [官网](https://marina-kaya2000.github.io/litserve/) · 个人维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/marina-kaya2000/litserve) · [官网](https://marina-kaya2000.github.io/litserve/) · 个人维护
 
 **面向后端工程师的 Python ML 模型服务引擎，封装为 API 端点**
 

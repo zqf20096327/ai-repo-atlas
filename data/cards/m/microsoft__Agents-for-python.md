@@ -1,6 +1,6 @@
 # microsoft/Agents-for-python
 
-⭐ 219 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/Agents-for-python) · 组织维护
+⭐ 219 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/Agents-for-python) · 组织维护
 
 **用 Python 构建 M365/Teams 等多渠道企业 Agent 的 SDK**
 

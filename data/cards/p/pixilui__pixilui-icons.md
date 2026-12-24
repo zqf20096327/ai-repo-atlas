@@ -1,6 +1,6 @@
 # pixilui/pixilui-icons
 
-⭐ 10 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
+⭐ 24 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
 
 **面向 AI 产品的 1,490 个开源动画图标库**
 

@@ -1,6 +1,6 @@
 # ArtKeyAi/halfdesk
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
 
 **把 AI 工作流打包成桌面业务应用，由你自己的 agent 运行**
 

@@ -1,6 +1,6 @@
 # qdrant/landing_page
 
-⭐ 66 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
+⭐ 66 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
 **Qdrant 官网（qdrant.tech）的 Hugo 内容源码与维护指南**
 

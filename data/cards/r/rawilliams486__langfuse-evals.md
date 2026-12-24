@@ -1,6 +1,6 @@
 # rawilliams486/langfuse-evals
 
-⭐ 38 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/rawilliams486/langfuse-evals) · [官网](https://rawilliams486.github.io/langfuse-evals/) · 个人维护
+⭐ 172 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rawilliams486/langfuse-evals) · [官网](https://rawilliams486.github.io/langfuse-evals/) · 个人维护
 
 **面向 ML 平台工程师的 Langfuse Evals 评测工作流参考页**
 

@@ -1,6 +1,6 @@
 # NotXf1le/choosekit
 
-⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/NotXf1le/choosekit) · 个人维护
+⭐ 24 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NotXf1le/choosekit) · 个人维护
 
 **TypeScript 库：从文本/图像打分有限选项并返回类型化概率决策**
 

@@ -1,6 +1,6 @@
 # osovv/vv-opencode
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/osovv/vv-opencode) · [官网](https://www.npmjs.com/package/@osovv/vv-opencode) · 个人维护
 
 **OpenCode 的规范先行 agentic 开发层：八插件+CLI**
 

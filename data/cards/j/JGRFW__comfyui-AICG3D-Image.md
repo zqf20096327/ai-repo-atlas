@@ -1,6 +1,6 @@
 # JGRFW/comfyui-AICG3D-Image
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Image) · [官网](https://github.com/JGRFW/comfyui-AICG3D-Image) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/JGRFW/comfyui-AICG3D-Image) · [官网](https://github.com/JGRFW/comfyui-AICG3D-Image) · 个人维护 · 中文 README
 
 **ComfyUI 三节点文生图工作台插件，新手直接出图**
 

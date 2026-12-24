@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 152 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 152 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **免 ChatGPT 登录的 Android 实时语音与虚拟屏 Agent 客户端**
 

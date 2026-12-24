@@ -1,6 +1,6 @@
 # LukmanDelgado/promptfoo
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/LukmanDelgado/promptfoo) · [官网](https://lukmandelgado.github.io/promptfoo/) · 个人维护
+⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LukmanDelgado/promptfoo) · [官网](https://lukmandelgado.github.io/promptfoo/) · 个人维护
 
 **面向开发者的 LLM 评测与红队测试 CLI 参考页**
 

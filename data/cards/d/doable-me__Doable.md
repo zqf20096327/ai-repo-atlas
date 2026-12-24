@@ -1,6 +1,6 @@
 # doable-me/Doable
 
-⭐ 66 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/doable-me/Doable) · [官网](https://doable.me) · 组织维护
+⭐ 67 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/doable-me/Doable) · [官网](https://doable.me) · 组织维护
 
 **面向团队的自托管多租户 AI 应用构建平台**
 

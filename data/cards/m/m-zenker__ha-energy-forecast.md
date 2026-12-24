@@ -1,6 +1,6 @@
 # m-zenker/ha-energy-forecast
 
-⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
 
 **Home Assistant 电耗预测应用：基于自家用电数据预测 48 小时用电**
 

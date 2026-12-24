@@ -1,6 +1,6 @@
 # Transilent/Better-Vocaloid-Workflow-Assistant
 
-⭐ 41 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
 
 **歌声合成流程桌面工作台，附带本地 MCP 服务器供 AI agent 调用**
 

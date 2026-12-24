@@ -1,6 +1,6 @@
 # froggeric/gemini-watermark-and-synthid-remover
 
-⭐ 165 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/froggeric/gemini-watermark-and-synthid-remover) · 个人维护
+⭐ 166 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/froggeric/gemini-watermark-and-synthid-remover) · 个人维护
 
 **跨平台 CLI：去除 Gemini/Veo/NotebookLM 生成的图像与视频水印**
 

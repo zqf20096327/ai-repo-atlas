@@ -1,6 +1,6 @@
 # langchain-ai/chat-langchain
 
-⭐ 6,484 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
+⭐ 6,485 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/chat-langchain) · [官网](https://chat.langchain.com) · 组织维护
 
 **面向 LangChain 文档的问答助手 agent 示例项目**
 

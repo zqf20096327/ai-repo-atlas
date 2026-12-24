@@ -1,6 +1,6 @@
 # rnett/gradle-mcp
 
-⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
+⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
 
 **让 AI agent 探索与操作 Gradle 构建的 MCP 服务器**
 

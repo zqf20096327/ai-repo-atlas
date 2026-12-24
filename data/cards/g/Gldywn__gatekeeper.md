@@ -1,6 +1,6 @@
 # Gldywn/gatekeeper
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gldywn/gatekeeper) · [官网](https://www.trygatekeeper.dev) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gldywn/gatekeeper) · [官网](https://www.trygatekeeper.dev) · 个人维护
 
 **AI agent 的数据库护栏：审批后才执行查询**
 

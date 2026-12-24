@@ -1,6 +1,6 @@
 # monteslu/loukai
 
-⭐ 50 · JavaScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/monteslu/loukai) · 个人维护
+⭐ 50 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/monteslu/loukai) · 个人维护
 
 **本地运行的开源卡拉OK软件：播放并制作分轨卡拉OK文件**
 

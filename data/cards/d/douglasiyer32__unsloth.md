@@ -1,6 +1,6 @@
 # douglasiyer32/unsloth
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/douglasiyer32/unsloth) · [官网](https://douglasiyer32.github.io/unsloth/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/douglasiyer32/unsloth) · [官网](https://douglasiyer32.github.io/unsloth/) · 个人维护
 
 **Windows 低显存环境微调 LLM 的参考文档页**
 

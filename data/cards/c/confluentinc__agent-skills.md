@@ -1,6 +1,6 @@
 # confluentinc/agent-skills
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/confluentinc/agent-skills) · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/confluentinc/agent-skills) · 组织维护
 
 **为开发者编码助手提供 Kafka/Flink 流处理开发技能集**
 

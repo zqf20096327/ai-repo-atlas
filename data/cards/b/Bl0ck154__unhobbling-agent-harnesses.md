@@ -1,6 +1,6 @@
 # Bl0ck154/unhobbling-agent-harnesses
 
-⭐ 4 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Bl0ck154/unhobbling-agent-harnesses) · 个人维护
+⭐ 5 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Bl0ck154/unhobbling-agent-harnesses) · 个人维护
 
 **面向任意 LLM 的 Agent 提示与编排审计技能包**
 

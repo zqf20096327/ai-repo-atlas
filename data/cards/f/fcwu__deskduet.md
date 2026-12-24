@@ -1,6 +1,6 @@
 # fcwu/deskduet
 
-⭐ 4,222 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
+⭐ 4,221 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fcwu/deskduet) · 个人维护 · 中文 README
 
 **浏览器里的 Ubuntu/Debian 桌面容器，AI agent 与人共用同一屏幕**
 

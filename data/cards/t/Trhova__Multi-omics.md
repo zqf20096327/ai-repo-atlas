@@ -1,6 +1,6 @@
 # Trhova/Multi-omics
 
-⭐ 97 · Python · 推送 2025-12-28 · [GitHub](https://github.com/Trhova/Multi-omics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **多组学整合方法（DIABLO/DIVAS/VAE）的入门教程与示例代码**
 

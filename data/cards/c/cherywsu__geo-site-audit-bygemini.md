@@ -1,6 +1,6 @@
 # cherywsu/geo-site-audit-bygemini
 
-⭐ 5 · 推送 2026-12-23 · [GitHub](https://github.com/cherywsu/geo-site-audit-bygemini) · 个人维护 · 中文 README
+⭐ 9 · 推送 2026-12-23 · [GitHub](https://github.com/cherywsu/geo-site-audit-bygemini) · 个人维护 · 中文 README
 
 **面向 Gemini 的 GEO 网站审计技能：评估站点在 AI 搜索中的表现**
 

@@ -1,6 +1,6 @@
 # hifly81/bikescout
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hifly81/bikescout) · [官网](https://hifly81.github.io/bikescout/) · 个人维护
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/hifly81/bikescout) · [官网](https://hifly81.github.io/bikescout/) · 个人维护
 
 **面向骑行者的 AI 路线规划工具，生成骑行前简报**
 

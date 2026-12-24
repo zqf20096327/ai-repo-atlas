@@ -1,6 +1,6 @@
 # Mintplex-Labs/anything-llm
 
-⭐ 69,547 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Mintplex-Labs/anything-llm) · [官网](https://anythingllm.com) · 组织维护
+⭐ 69,576 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Mintplex-Labs/anything-llm) · [官网](https://anythingllm.com) · 组织维护
 
 **本地优先的一体化 AI 应用：文档问答、AI Agent 与多用户管理**
 

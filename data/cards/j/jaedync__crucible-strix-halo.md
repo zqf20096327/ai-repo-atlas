@@ -1,6 +1,6 @@
 # jaedync/crucible-strix-halo
 
-⭐ 182 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
+⭐ 199 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
 **面向 AMD Strix Halo 的本地 LLM 推理引擎与 API 服务**
 

@@ -1,6 +1,6 @@
 # AuuCoder/gptGrok2api
 
-⭐ 312 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AuuCoder/gptGrok2api) · [官网](https://muyuai.top) · 个人维护 · 中文 README
+⭐ 317 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AuuCoder/gptGrok2api) · [官网](https://muyuai.top) · 个人维护 · 中文 README
 
 **自托管 GPT/Grok 账号池网关，转换为 OpenAI 兼容 API**
 

@@ -1,6 +1,6 @@
 # AkaliKong/MiniOneRec
 
-⭐ 2,021 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AkaliKong/MiniOneRec) · 个人维护
+⭐ 2,023 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AkaliKong/MiniOneRec) · 个人维护
 
 **开源生成式推荐复现框架：SID 构建+ SFT + 推荐向 RL 全流程**
 

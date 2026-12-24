@@ -1,6 +1,6 @@
 # jiabaobei/memory-bridge
 
-⭐ 616 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jiabaobei/memory-bridge) · 个人维护 · 中文 README
+⭐ 628 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jiabaobei/memory-bridge) · 个人维护 · 中文 README
 
 **给 AI 助手提供跨设备共享记忆层的 MCP 服务**
 

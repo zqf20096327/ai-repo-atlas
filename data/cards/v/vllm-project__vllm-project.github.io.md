@@ -1,6 +1,6 @@
 # vllm-project/vllm-project.github.io
 
-⭐ 79 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-project.github.io) · [官网](https://vllm.ai/blog) · 组织维护
+⭐ 80 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/vllm-project.github.io) · [官网](https://vllm.ai/blog) · 组织维护
 
 **vLLM 官方博客站点的 Jekyll 源码与博文写作指南**
 

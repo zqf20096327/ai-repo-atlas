@@ -1,6 +1,6 @@
 # daoif/tokless
 
-⭐ 106 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
+⭐ 107 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/daoif/tokless) · [官网](https://www.npmjs.com/package/tokless) · 个人维护 · 中文 README
 
 **为 AI 编程 Agent 削减 Token 消耗的 CLI 套件**
 

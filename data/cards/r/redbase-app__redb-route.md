@@ -1,6 +1,6 @@
 # redbase-app/redb-route
 
-⭐ 46 · C# · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/redbase-app/redb-route) · [官网](https://redbase.app) · 组织维护
+⭐ 47 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/redbase-app/redb-route) · [官网](https://redbase.app) · 组织维护
 
 **.NET 企业集成框架：用 C# DSL 连接 30+ 传输与 40+ EIP 模式**
 

@@ -1,6 +1,6 @@
 # Metehan2018/bilge-xiaozhi-esp32-stack
 
-⭐ 5 · 推送 2026-12-18 · [GitHub](https://github.com/Metehan2018/bilge-xiaozhi-esp32-stack) · 个人维护 · 中文 README
+⭐ 6 · 推送 2026-12-18 · [GitHub](https://github.com/Metehan2018/bilge-xiaozhi-esp32-stack) · 个人维护 · 中文 README
 
 **为 ESP32 语音机器人搭建本地三服务器栈的配置指南**
 

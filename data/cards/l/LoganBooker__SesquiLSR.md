@@ -1,6 +1,6 @@
 # LoganBooker/SesquiLSR
 
-⭐ 124 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LoganBooker/SesquiLSR) · 个人维护
+⭐ 125 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/LoganBooker/SesquiLSR) · 个人维护
 
 **为扩散模型用户提供 1.0-2.0x 任意倍率的潜空间上采样器**
 

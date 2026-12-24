@@ -1,6 +1,6 @@
 # WeThinkIn/AIGC-Interview-Book
 
-⭐ 5,475 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/WeThinkIn/AIGC-Interview-Book) · [官网](https://wethinkin.github.io/AIGC-Interview-Book/) · 个人维护 · 中文 README
+⭐ 5,476 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/WeThinkIn/AIGC-Interview-Book) · [官网](https://wethinkin.github.io/AIGC-Interview-Book/) · 个人维护 · 中文 README
 
 **面向AI求职者的AIGC/LLM/Agent面试知识平台**
 

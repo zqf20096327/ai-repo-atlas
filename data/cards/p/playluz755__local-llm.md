@@ -1,6 +1,6 @@
 # playluz755/local-llm
 
-⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/playluz755/local-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向研究者的去审查本地 LLM 模型集合与 API 服务**
 

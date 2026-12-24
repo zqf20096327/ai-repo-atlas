@@ -1,10 +1,10 @@
 # openai/openai-quickstart-node
 
-⭐ 2,646 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-quickstart-node) · [官网](https://platform.openai.com/docs/quickstart?context=node) · 组织维护
+⭐ 2,646 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-quickstart-node) · [官网](https://platform.openai.com/docs/quickstart?context=node) · 组织维护
 
-**Node.js 开发者学用 OpenAI API 的官方示例集**
+**OpenAI API Node.js 快速入门示例集：跑通 Responses API 等调用**
 
-OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组织：Chat Completions（含多轮对话、Function Calling、图像输入）、Assistants、Fine-tuning、Embeddings、Moderation、Batch、Images，每个目录含基础示例，部分附进阶示例。运行需 Node.js >= 16、npm 与 OpenAI API key，通过环境变量配置密钥后逐脚本运行。
+OpenAI 官方 Node.js 快速入门教程仓库，每个示例为独立 JavaScript 文件，基于 OpenAI Node SDK。覆盖文本生成、Chat Completions、函数调用、图像对比、图像生成、文本嵌入、内容审核与异步批处理；运行需 Node.js 22/24/26 与自备 API key，运行示例会产生 API 费用。附 Biome 格式检查与基于本地 mock API 的测试流程，无 key 亦可跑检查。含已停用的自助微调 API 的遗留使用步骤。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,15 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 
 ## 能力要点
 
-- 按 7 类 API 分目录组织示例代码
-- Chat Completions 含多轮对话、Function Calling、Vision 图像输入示例
-- 覆盖微调任务创建/使用与批量作业提交/取结果
-- 密钥通过环境变量 OPENAI_API_KEY 配置
+- 每个示例为独立 JS 文件，覆盖 Responses API、函数调用、嵌入、审核、批处理
+- 测试使用本地 mock API，无需 API key
+- 批处理脚本支持轮询等待并保留部分结果
 
 ## 适用场景
 
-- 跟着官方教程上手 OpenAI Node.js SDK
-- 查找某个 API（如 Embeddings、Batch）的最小可运行示例
-- 参考 Function Calling 与图像输入的写法
+- 按教程跑出第一个 Responses API 请求
+- 参考示例接入聊天、嵌入或内容审核功能
+- 学习异步批处理的提交与结果检索流程
 
 ## 场景标签
 
@@ -37,8 +36,8 @@ OpenAI 官方提供的 Node.js 快速入门示例仓库，按 API 分目录组�
 
 ## 证据(README 行号)
 
-> L3: This repository provides a collection of examples demonstrating how to use the OpenAI APIs with the Node.js SDK.
-> L5: The examples are organized by API, with each folder dedicated to a specific API:
+> L1: # OpenAI API quickstart for Node.js
+> L3: Run your first Responses API request, then explore chat, tool calling, images, embeddings, moderation, and asynchron
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `516e3bcc4692` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ecdedc085f94` · [字段定义](../../DATASET.md)*

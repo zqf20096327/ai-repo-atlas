@@ -1,6 +1,6 @@
 # BaronCyrus/dsh-kimi-subscription
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BaronCyrus/dsh-kimi-subscription) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BaronCyrus/dsh-kimi-subscription) · 个人维护 · 中文 README
 
 **DSH 插件：用 Kimi Code 订阅接入 DeepSeek Harness 并查看额度**
 

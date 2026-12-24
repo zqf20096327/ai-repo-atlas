@@ -1,6 +1,6 @@
 # FishCodeTech/ctf-agent-benchmark
 
-⭐ 24 · Python · GPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/FishCodeTech/ctf-agent-benchmark) · 组织维护 · 中文 README
+⭐ 25 · Python · GPL-3.0 · 推送 2026-03-14 · [GitHub](https://github.com/FishCodeTech/ctf-agent-benchmark) · 组织维护 · 中文 README
 
 **评估 LLM Agent 在 CTF 安全挑战中攻防能力的竞赛平台**
 

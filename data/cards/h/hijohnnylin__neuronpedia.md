@@ -1,6 +1,6 @@
 # hijohnnylin/neuronpedia
 
-⭐ 1,257 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hijohnnylin/neuronpedia) · [官网](https://neuronpedia.org) · 组织维护
+⭐ 1,258 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hijohnnylin/neuronpedia) · [官网](https://neuronpedia.org) · 组织维护
 
 **面向可解释性研究者的开源模型内部机制分析平台**
 

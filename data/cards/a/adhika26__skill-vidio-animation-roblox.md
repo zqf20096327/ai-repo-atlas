@@ -1,6 +1,6 @@
 # adhika26/skill-vidio-animation-roblox
 
-⭐ 4 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/adhika26/skill-vidio-animation-roblox) · 个人维护
+⭐ 7 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/adhika26/skill-vidio-animation-roblox) · 个人维护
 
 **给 coding agent 用的 Roblox 风 3D 方块动画视频制作技能**
 

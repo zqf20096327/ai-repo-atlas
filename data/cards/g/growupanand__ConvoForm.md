@@ -1,6 +1,6 @@
 # growupanand/ConvoForm
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
+⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
 
 **将传统表单转换为 AI 对话式数据收集体验的工具**
 

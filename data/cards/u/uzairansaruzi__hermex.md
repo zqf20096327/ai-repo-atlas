@@ -1,6 +1,6 @@
 # uzairansaruzi/hermex
 
-⭐ 2,330 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/uzairansaruzi/hermex) · [官网](https://hermexapp.com/) · 个人维护
+⭐ 2,336 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/uzairansaruzi/hermex) · [官网](https://hermexapp.com/) · 个人维护
 
 **自托管 Hermes agent 的原生 iOS/iPadOS 客户端**
 

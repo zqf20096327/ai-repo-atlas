@@ -1,6 +1,6 @@
 # mshtawythug/second-brain
 
-⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mshtawythug/second-brain) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mshtawythug/second-brain) · 个人维护
 
 **本地优先的个人知识库 CLI：混合检索+实体图，供用户与 AI agent 查询**
 

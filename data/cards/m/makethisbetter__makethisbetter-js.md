@@ -1,6 +1,6 @@
 # makethisbetter/makethisbetter-js
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 个人维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/makethisbetter/makethisbetter-js) · [官网](https://makethisbetter.dev) · 个人维护
 
 **给 Web 应用嵌入截图标注反馈组件并生成 AI 分诊任务**
 

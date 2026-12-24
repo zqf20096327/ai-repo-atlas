@@ -1,6 +1,6 @@
 # outerreaches/moonshine
 
-⭐ 10 · Cuda · MIT · 推送 2026-12-22 · [GitHub](https://github.com/outerreaches/moonshine) · 个人维护
+⭐ 10 · Cuda · MIT · 推送 2026-12-24 · [GitHub](https://github.com/outerreaches/moonshine) · 个人维护
 
 **在 128GB AMD Strix Halo 单机上运行 Kimi K3.1 的推理引擎**
 

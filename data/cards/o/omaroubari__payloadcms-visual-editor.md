@@ -1,6 +1,6 @@
 # omaroubari/payloadcms-visual-editor
 
-⭐ 22 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
+⭐ 23 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
 
 **Payload CMS 内联编辑插件：在页面直接改内容、标注反馈**
 

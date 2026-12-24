@@ -1,6 +1,6 @@
 # seehiong/multi-model-chat
 
-⭐ 166 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/seehiong/multi-model-chat) · [官网](https://seehiong.github.io/multi-model-chat/) · 个人维护
+⭐ 167 · TypeScript · MIT · 推送 2026-06-28 · [GitHub](https://github.com/seehiong/multi-model-chat) · [官网](https://seehiong.github.io/multi-model-chat/) · 个人维护
 
 **网页聊天应用：同时向多个大模型提问并实时对比回答**
 

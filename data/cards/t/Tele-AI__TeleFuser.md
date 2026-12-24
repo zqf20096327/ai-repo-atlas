@@ -1,6 +1,6 @@
 # Tele-AI/TeleFuser
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tele-AI/TeleFuser) · [官网](https://tele-ai.github.io/TeleFuser/) · 组织维护 · 中文 README
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tele-AI/TeleFuser) · [官网](https://tele-ai.github.io/TeleFuser/) · 组织维护 · 中文 README
 
 **面向世界模型与多模态生成的流式推理服务框架**
 

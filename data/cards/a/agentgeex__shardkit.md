@@ -1,6 +1,6 @@
 # agentgeex/shardkit
 
-⭐ 30 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/agentgeex/shardkit) · [官网](https://agentgeex.github.io/shardkit/) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/agentgeex/shardkit) · [官网](https://agentgeex.github.io/shardkit/) · 个人维护 · 中文 README
 
 **可复制进项目的 React 后台管理页面与组件库（27 页面+42 组件）**
 

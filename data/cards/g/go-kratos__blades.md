@@ -1,6 +1,6 @@
 # go-kratos/blades
 
-⭐ 826 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/go-kratos/blades) · [官网](https://go-kratos.dev/blades/) · 组织维护
+⭐ 827 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/go-kratos/blades) · [官网](https://go-kratos.dev/blades/) · 组织维护
 
 **Go 语言事件驱动的多模态 AI Agent 框架**
 

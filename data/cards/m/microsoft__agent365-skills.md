@@ -1,6 +1,6 @@
 # microsoft/agent365-skills
 
-⭐ 60 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
+⭐ 61 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/agent365-skills) · 组织维护
 
 **为 Agent 365 接入 AI Teammate 的 Claude Code/Copilot 技能包**
 

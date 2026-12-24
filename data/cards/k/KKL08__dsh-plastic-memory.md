@@ -1,6 +1,6 @@
 # KKL08/dsh-plastic-memory
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KKL08/dsh-plastic-memory) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KKL08/dsh-plastic-memory) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供记忆沉淀、检索与治理的插件**
 

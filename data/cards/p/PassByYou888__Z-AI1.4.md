@@ -1,6 +1,6 @@
 # PassByYou888/Z-AI1.4
 
-⭐ 15 · Pascal · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/Z-AI1.4) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
+⭐ 15 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PassByYou888/Z-AI1.4) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
 
 **Delphi 平台的 CV 识别建模工具链与算法库**
 

@@ -1,6 +1,6 @@
 # Neywa-Labs/nativ
 
-⭐ 1,646 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Neywa-Labs/nativ) · [官网](https://runnativ.ai) · 组织维护
+⭐ 1,652 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Neywa-Labs/nativ) · [官网](https://runnativ.ai) · 组织维护
 
 **macOS 本地 AI 应用：在 Apple Silicon 上离线运行开源模型**
 

@@ -1,6 +1,6 @@
 # CBICA/Brain2Vec
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/CBICA/Brain2Vec) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/CBICA/Brain2Vec) · 组织维护
 
 **结构脑 MRI 自监督 3D 基础模型：提取嵌入与疾病/脑龄预测**
 

@@ -1,6 +1,6 @@
 # ThinkParQ/beegfs
 
-⭐ 246 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ThinkParQ/beegfs) · [官网](https://www.beegfs.io) · 组织维护
+⭐ 247 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/ThinkParQ/beegfs) · [官网](https://www.beegfs.io) · 组织维护
 
 **面向 HPC 集群的并行文件系统，解决 I/O 密集型负载存储**
 

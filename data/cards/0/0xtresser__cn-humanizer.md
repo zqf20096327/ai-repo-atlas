@@ -1,6 +1,6 @@
 # 0xtresser/cn-humanizer
 
-⭐ 21 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/0xtresser/cn-humanizer) · 个人维护 · 中文 README
+⭐ 22 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/0xtresser/cn-humanizer) · 个人维护 · 中文 README
 
 **去除中文 AI 写作痕迹、翻译去腔的 Agent Skill**
 

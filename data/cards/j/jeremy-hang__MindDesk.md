@@ -1,6 +1,6 @@
 # jeremy-hang/MindDesk
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jeremy-hang/MindDesk) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jeremy-hang/MindDesk) · 个人维护 · 中文 README
 
 **本地运行的 AI 邮件工作台：识别待办、起草回复、拆分分发**
 

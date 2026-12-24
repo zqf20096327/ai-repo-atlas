@@ -1,6 +1,6 @@
 # dalroot/agent-rtl-fix
 
-⭐ 10 · HTML · MIT · 推送 2026-11-06 · [GitHub](https://github.com/dalroot/agent-rtl-fix) · [官网](https://dalroot.github.io/agent-rtl-fix/) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-11-06 · [GitHub](https://github.com/dalroot/agent-rtl-fix) · [官网](https://dalroot.github.io/agent-rtl-fix/) · 个人维护
 
 **为 AI 编程代理提供 RTL/LTR 双向文本格式规范与字体规则**
 

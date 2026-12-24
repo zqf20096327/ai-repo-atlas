@@ -1,6 +1,6 @@
 # kdjfs/HelloJourney
 
-⭐ 41 · Java · GPL-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/kdjfs/HelloJourney) · 个人维护 · 中文 README
+⭐ 41 · Java · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kdjfs/HelloJourney) · 个人维护 · 中文 README
 
 **面向旅行者的 AI 行程规划工作台：生成可验证可编辑的行程**
 

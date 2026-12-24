@@ -1,6 +1,6 @@
 # lucaspinto2k/Ai-Manus
 
-⭐ 43 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/lucaspinto2k/Ai-Manus) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给个人用户的沙箱 AI Agent：自主执行代码与控制浏览器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

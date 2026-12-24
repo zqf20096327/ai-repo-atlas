@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-junior-engineer-learning
 
-⭐ 282 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-junior-engineer-learning) · 组织维护
+⭐ 283 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-junior-engineer-learning) · 组织维护
 
 **面向 0-2 年经验者的 AI/ML 基础设施工程师入门课程**
 

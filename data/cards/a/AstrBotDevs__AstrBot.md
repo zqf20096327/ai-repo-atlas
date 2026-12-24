@@ -1,6 +1,6 @@
 # AstrBotDevs/AstrBot
 
-⭐ 48,740 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AstrBotDevs/AstrBot) · [官网](https://astrbot.app) · 组织维护 · 中文 README
+⭐ 48,793 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/AstrBotDevs/AstrBot) · [官网](https://astrbot.app) · 组织维护 · 中文 README
 
 **面向个人/开发者/团队的多平台 AI 聊天机器人部署框架**
 

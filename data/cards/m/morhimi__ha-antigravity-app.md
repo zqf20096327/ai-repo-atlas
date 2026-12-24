@@ -1,6 +1,6 @@
 # morhimi/ha-antigravity-app
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/morhimi/ha-antigravity-app) · 个人维护
 
 **在 Home Assistant 内 24/7 运行 Antigravity CLI 与 Gemini 的插件**
 
@@ -11,7 +11,7 @@ Home Assistant OS/Supervised 环境的 Add-on，将 Google Antigravity CLI（agy
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

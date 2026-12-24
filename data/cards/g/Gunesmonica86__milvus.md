@@ -1,6 +1,6 @@
 # Gunesmonica86/milvus
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Gunesmonica86/milvus) · [官网](https://gunesmonica86.github.io/milvus/) · 组织维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gunesmonica86/milvus) · [官网](https://gunesmonica86.github.io/milvus/) · 组织维护
 
 **为 ML 工程师提供 Windows 上的开源向量数据库，存储嵌入做相似度检索**
 

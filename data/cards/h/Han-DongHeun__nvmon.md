@@ -1,6 +1,6 @@
 # Han-DongHeun/nvmon
 
-⭐ 35 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Han-DongHeun/nvmon) · [官网](https://pypi.org/project/nvmon/) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/Han-DongHeun/nvmon) · [官网](https://pypi.org/project/nvmon/) · 个人维护
 
 **终端里的 NVIDIA GPU 监视器：单文件查看共享服务器 GPU 占用**
 

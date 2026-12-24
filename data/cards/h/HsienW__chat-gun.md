@@ -1,6 +1,6 @@
 # HsienW/chat-gun
 
-⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
+⭐ 141 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/HsienW/chat-gun) · 个人维护 · 中文 README
 
 **全端 AI Agent 应用：售后客服示例带引用 RAG 与人工核准**
 

@@ -1,6 +1,6 @@
 # ParamThakkar123/simulusion
 
-⭐ 49 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ParamThakkar123/simulusion) · [官网](https://simulusion.co/docs) · 个人维护
 
 **模块化 PyTorch 世界模型库：统一 API 训练与部署多种世界模型**
 

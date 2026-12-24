@@ -1,6 +1,6 @@
 # voidmatcha/e2e-skills
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护 · 中文 README
 
 **为编码 Agent 提供检测假绿灯 E2E 测试的技能与扫描器**
 

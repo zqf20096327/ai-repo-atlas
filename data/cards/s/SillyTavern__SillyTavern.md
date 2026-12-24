@@ -1,6 +1,6 @@
 # SillyTavern/SillyTavern
 
-⭐ 37,073 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SillyTavern/SillyTavern) · [官网](https://sillytavern.app) · 组织维护
+⭐ 37,109 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SillyTavern/SillyTavern) · [官网](https://sillytavern.app) · 组织维护
 
 **面向高级用户的本地 LLM 聊天前端**
 

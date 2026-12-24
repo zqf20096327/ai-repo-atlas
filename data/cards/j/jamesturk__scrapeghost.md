@@ -1,6 +1,6 @@
 # jamesturk/scrapeghost
 
-⭐ 1,435 · Python · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/jamesturk/scrapeghost) · [官网](https://jamesturk.github.io/scrapeghost/) · 个人维护
+⭐ 1,434 · Python · NOASSERTION · 推送 2026-01-14 · [GitHub](https://github.com/jamesturk/scrapeghost) · [官网](https://jamesturk.github.io/scrapeghost/) · 个人维护
 
 **用 GPT API 抓取网页并结构化提取数据的 Python 库（已停止维护）**
 

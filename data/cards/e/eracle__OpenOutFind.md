@@ -1,6 +1,6 @@
 # eracle/OpenOutFind
 
-⭐ 61 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
+⭐ 61 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/eracle/OpenOutFind) · [官网](https://openoutreach.app) · 个人维护
 
 **自托管 CLI：用 AI 从授权数据源找并筛选 B2B 销售线索**
 

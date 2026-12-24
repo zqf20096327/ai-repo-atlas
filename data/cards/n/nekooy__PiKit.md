@@ -1,6 +1,6 @@
 # nekooy/PiKit
 
-⭐ 12 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nekooy/PiKit) · 个人维护 · 中文 README
+⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nekooy/PiKit) · 个人维护 · 中文 README
 
 **安卓手机上的 pi 编码 Agent 客户端：开箱即用的终端 AI**
 

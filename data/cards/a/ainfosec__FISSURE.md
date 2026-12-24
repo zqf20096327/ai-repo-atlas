@@ -1,6 +1,6 @@
 # ainfosec/FISSURE
 
-⭐ 2,099 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ainfosec/FISSURE) · [官网](https://twitter.com/FissureRF) · 组织维护
+⭐ 2,099 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ainfosec/FISSURE) · [官网](https://twitter.com/FissureRF) · 组织维护
 
 **给射频与逆向工程人员的开源 SDR 实验框架**
 

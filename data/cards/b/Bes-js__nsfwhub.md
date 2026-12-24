@@ -1,6 +1,6 @@
 # Bes-js/nsfwhub
 
-⭐ 87 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Bes-js/nsfwhub) · [官网](https://www.npmjs.com/package/nsfwhub) · 个人维护
+⭐ 88 · TypeScript · GPL-3.0 · 推送 2026-11-30 · [GitHub](https://github.com/Bes-js/nsfwhub) · [官网](https://www.npmjs.com/package/nsfwhub) · 个人维护
 
 **Node.js/Deno/Bun 开发者调用 NSFW Hub 图片与 GIF API 的零依赖客户端**
 

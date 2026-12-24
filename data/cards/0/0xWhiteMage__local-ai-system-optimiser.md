@@ -1,6 +1,6 @@
 # 0xWhiteMage/local-ai-system-optimiser
 
-⭐ 79 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xWhiteMage/local-ai-system-optimiser) · [官网](https://kearugalabs.com) · 个人维护
 
 **为本地 AI 机器提供可撤销的操作系统与硬件调优工具**
 

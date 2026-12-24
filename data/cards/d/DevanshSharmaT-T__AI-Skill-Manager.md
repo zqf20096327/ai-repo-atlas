@@ -1,6 +1,6 @@
 # DevanshSharmaT-T/AI-Skill-Manager
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) · 个人维护
+⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DevanshSharmaT-T/AI-Skill-Manager) · 个人维护
 
 **AI 编程 agent 技能的包管理 CLI：安装/共享/发布 SKILL.md**
 

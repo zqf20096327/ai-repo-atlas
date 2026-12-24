@@ -1,6 +1,6 @@
 # auralis-project/auralis
 
-⭐ 111 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/auralis-project/auralis) · [官网](https://auralis.readthedocs.io) · 组织维护
+⭐ 110 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/auralis-project/auralis) · [官网](https://auralis.readthedocs.io) · 组织维护
 
 **把房间与户外 3D 模型转成脉冲响应与双耳音频**
 

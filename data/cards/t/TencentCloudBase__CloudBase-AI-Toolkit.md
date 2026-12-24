@@ -1,10 +1,10 @@
 # TencentCloudBase/CloudBase-AI-Toolkit
 
-⭐ 1,180 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
+⭐ 1,181 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
 
-**为 AI 编码工具接入腾讯云 CloudBase 后端的插件/MCP 工具包**
+**让 AI 编码工具接入 CloudBase 后端的 MCP/插件工具包**
 
-该仓库将腾讯云 CloudBase 后端（数据库、认证、云函数、存储、Cloud Run、静态托管）接到 AI 编码工具中，由三部分组成：Plugin 一次性安装 MCP Server、Agent Skills 与 Hooks；Skills 提供场景化的编码约束（Web/小程序/数据库/认证等）；MCP 让 AI 在对话中登录环境、查询修改数据、管理函数与托管并部署。需自备 CloudBase 环境与支持 MCP 的工具，本地模式要求 Node.js 18.15.0+；远程模式不支持本地文件功能，国际站点未提供 NoSQL 工具。
+面向 AI IDE（Cursor、Claude Code 等）的腾讯 CloudBase 集成层：Plugin 一次性安装 MCP Server、Agent Skills 与 Hooks，MCP 在对话中登录、查询/修改数据库、管理云函数与托管并部署，Skills 以场景技能约束代码写法。覆盖 PostgreSQL 与文档数据库、认证存储、函数与 Cloud Run、静态托管与小程序发布。需自备 CloudBase 环境与 Node.js v18.15.0+，支持远程 HTTP/OAuth/静态凭证/本地 npx 四种连接模式，敏感操作需人工确认。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- Plugin/Skills/MCP 三件套：插件安装、技能约束、对话内操作后端
-- MCP 提供远程 HTTP、OAuth、静态凭证与本地 npx 四种连接模式
-- 支持数据库 CRUD、云函数部署调试、登录方式与存储、静态托管与小程序发布
-- 覆盖 Claude Code、Cursor、CodeBuddy 等约 24 款 AI IDE/CLI 的接入指南
+- MCP Server 支持登录、数据库 CRUD、云函数与托管部署、日志查看
+- Plugin 一步安装 MCP + Skills + Hooks，适配 24+ 款 AI IDE/CLI
+- 远程 OAuth 免密钥配置，支持静态凭证用于 CI/CD，本地/自托管云模式可选
+- 提供 Supabase 迁移至 CloudBase PostgreSQL 的技能
 
 ## 适用场景
 
-- 让 Cursor/Claude Code 等 AI IDE 直接创建和操作 CloudBase 数据库与云函数
-- 用对话方式开发带登录、数据库、权限的 Web 应用或微信小程序并部署
-- 在 CI/自动化中以静态凭证连接 MCP 远程端点
+- 在对话中让 AI 直接建库、写云函数并部署上线
+- 开发 Web 或微信小程序时由 AI 代管数据库与认证
+- 从 Supabase 迁移数据到 CloudBase
 
 ## 场景标签
 
- · 领域:AI 开发工具/云服务集成
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: The CloudBase integration layer for AI coding tools: Plugin installs the stack, Skills steer how code is written, MC
 > L43: CloudBase is Tencent Cloud’s AI-native all-in-one backend (database, storage, auth, cloud functions, Cloud Run, and
-> L49: |**MCP**|Login, query and change data, manage functions and hosting, read logs—from the conversation|
+> L47: |**Plugin**|Installs MCP Server, Agent Skills, and Hooks together—less per-IDE wiring|
+> L51: This repository ships the npm package `@cloudbase/cloudbase-mcp`, Skills, and AI plugins.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `6cd4058f55ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1419a61de3fb` · [字段定义](../../DATASET.md)*

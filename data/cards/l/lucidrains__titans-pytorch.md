@@ -1,6 +1,6 @@
 # lucidrains/titans-pytorch
 
-⭐ 2,019 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/titans-pytorch) · 个人维护
+⭐ 2,020 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/titans-pytorch) · 个人维护
 
 **Titans 神经记忆模块的 PyTorch 非官方实现，供研究者使用**
 

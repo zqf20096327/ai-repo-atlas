@@ -1,6 +1,6 @@
 # tianji-qingtian/AI-Native-Code
 
-⭐ 32 · 推送 2026-05-06 · [GitHub](https://github.com/tianji-qingtian/AI-Native-Code) · 个人维护 · 中文 README
+⭐ 31 · 推送 2026-05-06 · [GitHub](https://github.com/tianji-qingtian/AI-Native-Code) · 个人维护 · 中文 README
 
 **面向 Claude Code 用户的 AI-native 开发工作流方法论文档集**
 

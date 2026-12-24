@@ -1,6 +1,6 @@
 # anthropics/claude-code-base-action
 
-⭐ 1,110 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/anthropics/claude-code-base-action) · 组织维护
+⭐ 1,112 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anthropics/claude-code-base-action) · 组织维护
 
 **在 GitHub Actions 工作流中运行 Claude Code 的基础 Action**
 

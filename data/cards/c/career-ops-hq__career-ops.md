@@ -1,10 +1,10 @@
 # career-ops-hq/career-ops
 
-⭐ 90,273 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
+⭐ 90,480 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
 
-**给求职者的 AI 求职代理：扫描职位、匹配评分并起草申请材料**
+**求职者用的 AI 求职 agent：评分岗位、定制简历、备面试**
 
-运行在本地 AI CLI（如 Claude Code）中的求职代理工具：粘贴职位后，在本地检查职位是否仍开放、按用户 CV 对岗位做 A-H 评分（低于 4/5 会建议跳过）、生成 ATS 友好的定制简历 PDF 与求职信草稿、提供 STAR+R 面试准备与申请跟踪、拒信模式分析。核心机制是 Human-in-the-Loop：脚本从不提交申请或发送邮件，所有发送动作由用户点击完成。CV 仅发送给用户选择的 AI 提供商；可选加入共享职位地图（career-ops Map），只发送搜索过滤器。
+面向求职者的命令行 AI 求职助手：粘贴职位后本地检查岗位是否仍在招、按用户真实 CV 打 1-5 分匹配度、生成 ATS 可读的定制简历与求职信 PDF、准备 STAR+R 面试故事并跟踪申请漏斗。系统只起草、从不自动提交申请或发邮件，用户按 Submit。首次运行时在对话中收集 CV 与偏好，无需手动配置；另提供可共享的公司招聘信息注册表（Map），搜索时只发送筛选条件不发送 CV。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 按用户真实 CV 对岗位 1-5 评分，弱匹配直接建议跳过
-- 生成 ATS 可读的定制简历 PDF 与带关键词镜像的求职信
-- 代码级检查阻止简历中的数字/事实编造，脚本从不 POST 提交
-- 共享职位地图：数万公司职位板的开源注册表，只发送搜索过滤器不发送 CV
+- 按 JD 与 CV 打 1-5 匹配分，低于 4.0 会提示不投
+- 生成 ATS 可读定制简历与求职信 PDF（HTML + Playwright 流水线）
+- human-in-the-loop：只起草，从不自动提交或发邮件
+- 拒绝模式与各 ATS 渠道通过率的模式分析脚本
 
 ## 适用场景
 
-- 投递前评估岗位匹配度，决定是否值得申请
-- 针对每个 JD 定制 ATS 友好的简历和求职信
-- 面试前准备行为面试故事库和薪资谈判话术
-- 跟踪申请漏斗并分析拒信中的能力缺口
+- 投递前评估一个岗位是否值得花时间
+- 为每个 JD 定制 ATS 友好的简历和求职信
+- 复盘被拒记录并定位技能缺口
+- 准备行为面试的 STAR 故事库
 
 ## 场景标签
 
- · 领域:职业/求职工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  The open-source AI job search agent.
+> L119: - **Not you?** It scores the role against your real CV and tells you to skip a weak fit. You can override it.
 > L131: - **Auto-submit an application.** It drafts the answer to every field; you review and click Submit. The script nev
-> L164: |**A-H Evaluation**|Role summary, CV match (with how much each requirement matters for this posting, and whether t
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `3d4bcb386c60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8cb6a524aa8c` · [字段定义](../../DATASET.md)*

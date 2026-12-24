@@ -1,6 +1,6 @@
 # zaserbinomk/image-generation
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/zaserbinomk/image-generation) · [官网](https://zaserbinomk.github.io/image-generation/) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zaserbinomk/image-generation) · [官网](https://zaserbinomk.github.io/image-generation/) · 个人维护
 
 **图像生成工具选型助手：挑扩散模型栈并导出参数卡**
 

@@ -1,10 +1,10 @@
 # zhaoyang97/Paper-Notes
 
-⭐ 2,551 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 组织维护 · 中文 README
+⭐ 2,555 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zhaoyang97/Paper-Notes) · [官网](https://papernotes.org) · 组织维护 · 中文 README
 
-**25000+ 篇 AI 顶会论文中文解读，5 分钟读懂核心思想**
+**面向研究者的顶会 AI 论文中文解读合集（25,000+ 篇）**
 
-以静态文档仓库与在线站点形式提供 AI/LLM/NLP/CV 顶会论文的中文解读，累计 25,000+ 篇，覆盖 ICLR、CVPR、ACL、NeurIPS 等 16 个会议及 50 个研究方向，按会议与研究领域双层目录组织，并提供跨会议方向 Top100 精选、全站搜索与版本发布记录。内容采用 CC BY-NC-SA 4.0 授权，禁止商业使用。面向需要快速了解论文核心思想的读者，提供反馈收录/下架渠道。
+以 Markdown 仓库加在线站点形式组织的 AI/LLM/NLP/CV 顶会论文解读合集，覆盖 ACL、CVPR、ICLR、ICML、NeurIPS 等 16 个会议，按 7 个大领域、50 个子方向分类，每篇解读约 5 分钟读完核心思想。提供主站入口、跨会议方向 Top100 精选页与全站搜索；按版本持续补录新会议论文，内容采用 CC BY-NC-SA 4.0 授权（非商业使用）。未提供本地部署安装命令，主要经网站在线阅读。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 25,000+ 篇顶会论文解读，覆盖 16 个会议（ICLR/CVPR/ACL/NeurIPS 等）
-- 按 50 个研究方向组织目录，如 LLM Agent、可解释性、具身智能
-- 提供跨会议研究方向 Top100 论文精选与全站搜索
-- 内容持续更新，按版本发布新会议解读
+- 25,000+ 篇论文解读，覆盖 16 个顶会（ICLR 2027 至 ECCV 2024）
+- 按 7 大领域、50 个子方向组织，含跨会议方向 Top100 精选
+- 每篇解读约 5 分钟读完，持续按版本补录新会议论文
+- 支持论文收录/下架/修改反馈渠道（Issue/邮件/QQ 群）
 
 ## 适用场景
 
 - 快速了解某篇顶会论文的核心思想
-- 按研究方向浏览近期会议论文进展
-- 追踪 ICLR/CVPR 等会议的录用论文清单
+- 按研究方向（如 LLM Agent、具身智能）系统查找论文
+- 跟踪最新会议（ICLR 2027、CVPR 2027 等）的论文进展
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L10: **5分钟读懂一篇顶会论文，一个仓库读懂最新 AI 进展。**
 > L11: - 📖 **25000+** 篇 AI · LLM · NLP · CV 顶会论文解读
-> L12: - 🏛️ 覆盖 ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV 等会议
-> L86: |文件夹|领域|笔记数|
+> L13: - 🔬 横跨 LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics · Auto Driving 等 50 个研究方向
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `17141719b9da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `18c4bf179199` · [字段定义](../../DATASET.md)*

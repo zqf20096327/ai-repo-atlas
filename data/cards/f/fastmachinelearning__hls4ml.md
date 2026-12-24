@@ -1,6 +1,6 @@
 # fastmachinelearning/hls4ml
 
-⭐ 2,258 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
+⭐ 2,260 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
 
 **将机器学习模型转为 FPGA 固件实现，用于超低延迟推理**
 

@@ -1,6 +1,6 @@
 # peremartra/optipfair
 
-⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/peremartra/optipfair) · [官网](https://peremartra.github.io/optipfair/) · 个人维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/peremartra/optipfair) · [官网](https://peremartra.github.io/optipfair/) · 个人维护
 
 **给开发者做 LLM 结构化剪枝、蒸馏与偏见分析**
 

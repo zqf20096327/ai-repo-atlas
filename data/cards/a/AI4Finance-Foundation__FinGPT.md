@@ -1,6 +1,6 @@
 # AI4Finance-Foundation/FinGPT
 
-⭐ 21,848 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AI4Finance-Foundation/FinGPT) · [官网](https://fingpt.io) · 组织维护
+⭐ 21,852 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/AI4Finance-Foundation/FinGPT) · [官网](https://fingpt.io) · 组织维护
 
 **开源金融大语言模型项目：面向研究者的金融 LLM 微调与应用**
 

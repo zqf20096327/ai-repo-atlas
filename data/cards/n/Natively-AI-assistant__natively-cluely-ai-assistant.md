@@ -1,10 +1,10 @@
 # Natively-AI-assistant/natively-cluely-ai-assistant
 
-⭐ 3,583 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
+⭐ 3,593 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Natively-AI-assistant/natively-cluely-ai-assistant) · [官网](https://heynatively.com) · 组织维护
 
-**面向求职者的实时 AI 面试助手与会议记录应用**
+**面向求职者的实时 AI 面试助手与无机器人会议笔记应用**
 
-macOS 与 Windows 桌面应用，监听面试或会议内容并在屏幕共享中不可见的悬浮层生成实时回答（含编码题截图→代码与复杂度解答流程），通话结束后在本地生成转录、摘要、行动项与跟进邮件草稿，无机器人加入 Zoom/Google Meet/Teams。支持自带 API key 或 Ollama 本地模型免费个人使用，另提供 Pro 许可与托管 API 计费。源码可用但许可仅限非商业用途。
+运行于 macOS 12+ 和 Windows 10/11 的桌面应用，为面试者提供屏幕共享不可见的悬浮层实时答题（行为面、编码、系统设计），并为会议生成笔记、行动项与跟进邮件草稿，无需机器人加入 Zoom/Meet/Teams。支持自带 API key 或 Ollama 本地模型（个人使用免费），也提供托管 API 与 Pro 订阅；会议数据存储在本机。许可为 source-available 个人使用许可，商用需书面授权。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ macOS 与 Windows 桌面应用，监听面试或会议内容并在屏幕共享�
 
 ## 能力要点
 
-- 悬浮层回答且对屏幕共享隐藏，支持 ⌘H 截题、⌘↵ 出代码与复杂度
-- 无机器人入会：从本机采集麦克风与会议声音，结束后生成笔记、行动项与跟进邮件
-- 支持自带 API key 或 Ollama 本地模型与端侧语音识别，数据存于本机
-- 29 种笔记模板、日历命名会议、Zoom/Teams/Google Meet 说话人标签识别
+- 隐藏于屏幕共享之外的悬浮层实时答题（⌘H 截题 / ⌘↵ 出答案）
+- 无机器人入会：从本机录音并生成转写、笔记、行动项与跟进邮件
+- 支持自带 API key、Ollama 本地模型与设备端语音识别
+- 提供 Pro 模板（29 种笔记模板）、GitHub 项目上下文等扩展功能
 
 ## 适用场景
 
-- 行为面、编码面、系统设计面中实时获取问题解答
-- 会后自动生成会议纪要与跟进邮件草稿
-- 隐私优先场景下完全本地运行会议助手
+- 行为面/编码面/系统设计面试中获取实时提示与代码思路
+- 会议结束后自动生成总结、行动项与跟进邮件
+- 隐私敏感场景下用 Ollama 本地模型全程离线运行
 
 ## 场景标签
 
-`AI 助手` `语音识别` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ee199e30987a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `842ae4d28f60` · [字段定义](../../DATASET.md)*

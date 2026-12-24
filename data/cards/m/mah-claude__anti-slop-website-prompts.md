@@ -1,6 +1,6 @@
 # mah-claude/anti-slop-website-prompts
 
-⭐ 16 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/mah-claude/anti-slop-website-prompts) · [官网](https://meez.design) · 组织维护
+⭐ 17 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/mah-claude/anti-slop-website-prompts) · [官网](https://meez.design) · 组织维护
 
 **为 AI 建站工具提供的 15 条网站构建提示词与反模板化设计技能**
 

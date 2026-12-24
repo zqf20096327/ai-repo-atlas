@@ -1,6 +1,6 @@
 # Canon-73/crescent-grove
 
-⭐ 20 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Canon-73/crescent-grove) · [官网](https://www.crescent-grove.net) · 个人维护
 
 **让 AI 以连续时间与记忆长期生活的本地 Agent 平台**
 

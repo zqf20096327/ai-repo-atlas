@@ -1,6 +1,6 @@
 # joe223/AriaType
 
-⭐ 95 · Rust · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/joe223/AriaType) · [官网](https://ariatype.com) · 个人维护 · 中文 README
+⭐ 96 · Rust · AGPL-3.0 · 推送 2026-10-10 · [GitHub](https://github.com/joe223/AriaType) · [官网](https://ariatype.com) · 个人维护 · 中文 README
 
 **桌面端语音输入与写作工具：说话即成文，落在光标处**
 

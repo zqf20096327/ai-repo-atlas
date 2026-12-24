@@ -1,6 +1,6 @@
 # ramosrajiv9/deepspeed
 
-⭐ 38 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ramosrajiv9/deepspeed) · [官网](https://ramosrajiv9.github.io/deepspeed/) · 个人维护
+⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ramosrajiv9/deepspeed) · [官网](https://ramosrajiv9.github.io/deepspeed/) · 个人维护
 
 **DeepSpeed 在 Windows 10/11 上分布式训练的独立参考页**
 

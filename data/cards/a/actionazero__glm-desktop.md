@@ -1,6 +1,6 @@
 # actionazero/glm-desktop
 
-⭐ 4 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/actionazero/glm-desktop) · [官网](https://actionazero.github.io/glm-desktop/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/actionazero/glm-desktop) · [官网](https://actionazero.github.io/glm-desktop/) · 个人维护
 
 **Linux 本地优先的私有 AI 助手桌面应用（Tauri/Rust）**
 

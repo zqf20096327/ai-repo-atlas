@@ -1,6 +1,6 @@
 # uxuiprinciples/agent-skills
 
-⭐ 39 · 推送 2026-12-08 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
+⭐ 40 · 推送 2026-12-08 · [GitHub](https://github.com/uxuiprinciples/agent-skills) · [官网](https://uxuiprinciples.com) · 组织维护
 
 **给 AI 编码代理注入 UX 评估专长的 5 个技能文件**
 

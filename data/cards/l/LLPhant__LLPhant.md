@@ -1,10 +1,10 @@
 # LLPhant/LLPhant
 
-⭐ 1,722 · PHP · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LLPhant/LLPhant) · 组织维护
+⭐ 1,722 · PHP · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LLPhant/LLPhant) · 组织维护
 
-**PHP 生成式 AI 框架：构建 LLM 应用与向量检索**
+**PHP 生成式 AI 框架：为 PHP 开发者提供 LLM 应用与向量库工具**
 
-面向 PHP 开发者的生成式 AI 框架，提供构建 LLM 应用的工具集，兼容 Symfony 与 Laravel。支持 OpenAI、Anthropic、Mistral、Ollama、LM Studio 及 OpenAI API 兼容服务等多种 LLM 接入，其中 Ollama 可本地运行 Llama 2 等模型。提供 JevClassifier 类型化分类能力，返回 token 用量元数据，并可用于检测提示注入。通过 Composer 安装，要求 PHP 8.1+，文档位于 docs 目录及在线站点。
+面向 PHP 开发者的生成式 AI 框架，用于构建 LLM 应用，与 Symfony 和 Laravel 兼容。提供 LLM 接入、嵌入与向量数据库能力，当前支持 OpenAI、Anthropic、Mistral、Ollama、LM Studio 及 OpenAI API 兼容服务（如 LocalAI）。新增 JevClassifier 支持类型化分类，含 inputTokens/outputTokens 用量元数据，并可用于 QuestionAnswering 中的恶意提示注入检测。要求 PHP 8.2+，通过 Composer 安装。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 兼容 Symfony 与 Laravel 的 PHP 生成式 AI 框架
-- 支持 OpenAI/Anthropic/Mistral/Ollama/LM Studio 等多种 LLM 接入
-- JevClassifier 类型化分类并暴露 inputTokens/outputTokens 元数据
-- ClassifierPromptInjectionQueryTransformer 检测恶意提示注入
+- 支持 OpenAI、Anthropic、Mistral、Ollama、LM Studio 等多个 LLM 后端
+- 与 Symfony 和 Laravel 框架兼容
+- JevClassifier 类型化分类并暴露 token 用量元数据
+- 支持通过 Ollama 本地运行 LLM（如 Llama 2）
 
 ## 适用场景
 
-- 在 PHP/Symfony/Laravel 项目中接入 LLM 构建应用
-- 使用 Ollama 在本地运行 Llama 2 等模型
-- 构建基于向量数据库的检索应用
-- 对问答结果做分类并检测提示注入
+- 在 Symfony/Laravel 项目中接入 LLM 能力
+- 用 PHP 构建 RAG 应用与向量检索
+- 通过 Ollama 在本地运行 LLM 开发应用
 
 ## 场景标签
 
-`Agent 框架` `RAG` · 领域:Agent 开发
+`Agent 框架` `RAG` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `0c522ebf34d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2dd0c2e6ebf3` · [字段定义](../../DATASET.md)*

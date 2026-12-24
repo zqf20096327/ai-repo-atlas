@@ -1,6 +1,6 @@
 # MihneaTeodorStoica/nitro-ai-judge-cli
 
-⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MihneaTeodorStoica/nitro-ai-judge-cli) · [官网](https://mihneateodorstoica.github.io/nitro-ai-judge-cli/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MihneaTeodorStoica/nitro-ai-judge-cli) · [官网](https://mihneateodorstoica.github.io/nitro-ai-judge-cli/) · 个人维护
 
 **Nitro AI Judge 竞赛平台的 CLI/TUI 客户端**
 

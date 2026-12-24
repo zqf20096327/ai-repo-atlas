@@ -1,6 +1,6 @@
 # 1337-Artificial-Intelligence/hackai_app
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2025-12-28 · [GitHub](https://github.com/1337-Artificial-Intelligence/hackai_app) · [官网](https://hackai.ma/leaderboard) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向学生与团队的 AI 学习与挑战（黑客松）协作平台**
 
@@ -11,7 +11,7 @@ ThinkAI 是一个 AI 学习与挑战平台，用于帮助学生和团队围绕 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

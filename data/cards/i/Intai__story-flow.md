@@ -1,6 +1,6 @@
 # Intai/story-flow
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Intai/story-flow) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Intai/story-flow) · 个人维护
 
 **基于 Claude Code 的用户故事到 BDD 测试全流程工作流插件**
 

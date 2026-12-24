@@ -1,6 +1,6 @@
 # Akivian/AutoGKD
 
-⭐ 4 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Akivian/AutoGKD) · [官网](https://gkd.li) · 个人维护 · 中文 README
+⭐ 4 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Akivian/AutoGKD) · [官网](https://gkd.li) · 个人维护 · 中文 README
 
 **基于 GKD 的 Android GUI Agent，按自然语言指令自动操作手机**
 

@@ -1,6 +1,6 @@
 # zenstory-ai/video-recap-skills
 
-⭐ 716 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zenstory-ai/video-recap-skills) · [官网](https://zenstory.ai/zh/video-recap) · 组织维护 · 中文 README
+⭐ 717 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zenstory-ai/video-recap-skills) · [官网](https://zenstory.ai/zh/video-recap) · 组织维护 · 中文 README
 
 **给编程 Agent 装的视频剪辑解说技能包，可导出剪映草稿**
 

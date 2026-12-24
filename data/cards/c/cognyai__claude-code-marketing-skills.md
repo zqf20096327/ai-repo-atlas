@@ -1,6 +1,6 @@
 # cognyai/claude-code-marketing-skills
 
-⭐ 121 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cognyai/claude-code-marketing-skills) · [官网](https://cogny.com) · 组织维护
+⭐ 122 · HTML · MIT · 推送 2026-12-03 · [GitHub](https://github.com/cognyai/claude-code-marketing-skills) · [官网](https://cogny.com) · 组织维护
 
 **给 Claude Code 等 AI 编码工具添加 SEO/广告/增长营销技能包**
 

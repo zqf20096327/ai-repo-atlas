@@ -1,6 +1,6 @@
 # woodti/whisk
 
-⭐ 14 · Swift · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/woodti/whisk) · [官网](https://woodui.com/whisk/) · 个人维护 · 中文 README
+⭐ 14 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/woodti/whisk) · [官网](https://woodui.com/whisk/) · 个人维护 · 中文 README
 
 **Mac 清理工具：扫描清理缓存大文件，可选 AI 解释条目**
 

@@ -1,6 +1,6 @@
 # cnkang/nginx-markdown-for-agents
 
-⭐ 25 · Python · BSD-2-Clause · 推送 2026-12-21 · [GitHub](https://github.com/cnkang/nginx-markdown-for-agents) · 个人维护 · 中文 README
+⭐ 25 · Python · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/cnkang/nginx-markdown-for-agents) · 个人维护 · 中文 README
 
 **为站点管理员按需向 AI agent 提供 Markdown 版网页的 NGINX 模块**
 

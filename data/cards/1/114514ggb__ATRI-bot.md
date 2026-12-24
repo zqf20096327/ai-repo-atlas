@@ -1,6 +1,6 @@
 # 114514ggb/ATRI-bot
 
-⭐ 69 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护 · 中文 README
+⭐ 69 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/114514ggb/ATRI-bot) · [官网](https://xn--jlq249bliy.top/) · 个人维护 · 中文 README
 
 **聚焦群聊场景的 QQ 机器人：LLM 对话、记忆与工具执行**
 

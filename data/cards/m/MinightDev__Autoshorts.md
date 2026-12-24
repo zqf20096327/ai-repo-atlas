@@ -1,6 +1,6 @@
 # MinightDev/Autoshorts
 
-⭐ 96 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/MinightDev/Autoshorts) · [官网](https://upclips.pro) · 组织维护
+⭐ 97 · TypeScript · 推送 2026-01-23 · [GitHub](https://github.com/MinightDev/Autoshorts) · [官网](https://upclips.pro) · 组织维护
 
 **Monzed AI 短视频生成 API 的官方交互式 Playground**
 

@@ -1,6 +1,6 @@
 # sairaj027/uncensored-chatbot
 
-⭐ 13 · 推送 2026-12-16 · [GitHub](https://github.com/sairaj027/uncensored-chatbot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **经 abliteration 去审查的 LLM 集合，通过 API 提供文本生成**
 

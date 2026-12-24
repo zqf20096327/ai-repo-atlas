@@ -1,6 +1,6 @@
 # zhouke0929/wechat-visual-director
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhouke0929/wechat-visual-director) · [官网](https://zhouke0929.github.io/wechat-visual-director/) · 个人维护 · 中文 README
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/zhouke0929/wechat-visual-director) · [官网](https://zhouke0929.github.io/wechat-visual-director/) · 个人维护 · 中文 README
 
 **给公众号运营者的 Agent 排版 Skill：把稿件排成微信图文**
 

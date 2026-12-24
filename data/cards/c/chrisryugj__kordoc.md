@@ -1,16 +1,16 @@
 # chrisryugj/kordoc
 
-⭐ 3,381 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,396 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读取与生成韩国公务文档的库/CLI/MCP 服务器**
+**让 AI 读写韩国公文：HWP/HWPX/PDF/Office/扫描件转 Markdown 及反向生成**
 
-以 npm 包形式提供的文档转换工具：将 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 文档及扫描图片解析为 Markdown 与结构化数据（含 RAG 分块输出），并将 Markdown 生成 HWPX/HWP 文档；支持表单填写、新旧文对照比较、保留格式的补丁编辑、公文模板、隐私掩码与 lint 检查。经库、CLI、HTTP API、MCP 服务器及 Java/Python SDK 使用；OCR 本地运行无需 API key，KORDOC_OFFLINE=1 支持断网环境。需 Node.js 20 以上，维护者为韩国地方公务员。
+面向 AI 场景的韩国公文处理工具：将 HWP 3.x/5.x、HWPX、PDF、XLSX、DOCX、PPTX、ODT 及扫描图片解析为 Markdown、结构化 IR 与 RAG 分块；反向将 Markdown 生成 HWPX/HWP 公文，支持表格合并单元格读取、本地 OCR（含手写识别）、格式保留补丁、表单填充、新旧对照、公文 lint 检校与个人信息遮蔽。以 npm 库、CLI（npx）、HTTP API、Python/Java SDK 及 MCP 服务器（23 个工具）形式提供，支持离线内网模式与 gVisor 沙箱。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 读取 HWP·HWPX·PDF·Office·扫描图片并输出 Markdown/IR/RAG 分块，OCR 本地运行
-- Markdown 生成 HWPX·HWP，含公文模板、表单填写、盖章与保留格式的补丁编辑
-- MCP 服务器提供 23 个工具，可一键注册至 Claude Desktop·Claude Code·Cursor·Codex 等客户端
-- 附固定语料验证结果：HWPX 表格结构一致性 10,344/10,344，PDF 文本字符召回率 99.887%
+- HWP/HWPX/PDF/Office/扫描图转 Markdown，扫描件自动启用 OCR
+- Markdown 反向生成 HWPX/HWP，支持格式保留补丁与表单填充
+- 以 MCP 服务器提供 23 个工具，可接入 Claude、Cursor 等 AI 客户端
+- 支持 KORDOC_OFFLINE=1 离线内网运行，本地 CPU OCR 无需 API key
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 AI 客户端通过 MCP 直接读取 HWP·PDF·Excel 公文
-- 将公文扫描件或 HWP 文档批量转为 Markdown 供 RAG 检索
-- 按机构格式模板批量填写表单、生成公文并保留格式编辑
+- 为 RAG 索引批量解析韩国公文为结构化分块
+- 让 AI Agent 通过 MCP 读取和填写 HWP/HWPX 公文
+- 公文模板批量填充与新旧版本对照
+- 内网封闭环境下离线解析政府文档
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+`RAG` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPT·PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·
-> L45: |Claude Desktop·Claude Code·Cursor·Codex 등|`npx -y kordoc@latest setup`: 설치된 클라이언트를 찾아 MCP를 등록합니다|
 > L53: 클라이언트를 다시 시작하면 파싱·비교·생성·검수·렌더 등 **23개 도구**를 씁니다. 등록이 안 되면 수동 MCP 등록과 설치 문제 해결을 보세요.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e54d45f5d31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a06dc00a2a93` · [字段定义](../../DATASET.md)*

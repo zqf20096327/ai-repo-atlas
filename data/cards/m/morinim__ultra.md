@@ -1,6 +1,6 @@
 # morinim/ultra
 
-⭐ 21 · C++ · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/morinim/ultra) · [官网](https://ultraevolution.org/) · 个人维护
+⭐ 21 · C++ · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/morinim/ultra) · [官网](https://ultraevolution.org/) · 个人维护
 
 **给开发者的 C++23 进化算法框架，覆盖分类/符号回归/优化**
 

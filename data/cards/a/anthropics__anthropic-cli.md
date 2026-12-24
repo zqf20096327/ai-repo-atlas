@@ -1,6 +1,6 @@
 # anthropics/anthropic-cli
 
-⭐ 793 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-cli) · [官网](https://platform.claude.com/docs/en/api/sdks/cli) · 组织维护
+⭐ 794 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-cli) · [官网](https://platform.claude.com/docs/en/api/sdks/cli) · 组织维护
 
 **Claude 平台官方 CLI，在终端发送消息并管理 agents/sessions**
 

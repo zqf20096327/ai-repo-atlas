@@ -1,6 +1,6 @@
 # mgorshkov/tinycoder-inference
 
-⭐ 67 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
+⭐ 67 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
 **NVIDIA GPU 上的本地 C++/CUDA 推理引擎，从 GGUF/EXL3 运行 Qwen 等模型**
 

@@ -1,6 +1,6 @@
 # kzw-ai/word-learning-system
 
-⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kzw-ai/word-learning-system) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kzw-ai/word-learning-system) · [官网](https://learnchinese.kzwbelieve.top) · 个人维护 · 中文 README
 
 **面向中级 CFL 学习者的自适应中文词汇学习平台**
 

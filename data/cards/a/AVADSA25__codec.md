@@ -1,6 +1,6 @@
 # AVADSA25/codec
 
-⭐ 107 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
+⭐ 107 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
 
 **macOS 本地语音控制 AI 工作站：说话看屏点按并运行 agent**
 

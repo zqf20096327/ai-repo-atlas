@@ -1,6 +1,6 @@
 # gs-ai/OSINTai
 
-⭐ 60 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 个人维护
+⭐ 61 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 个人维护
 
 **本地优先的 OSINT 爬虫：抓取网页并做情报分析与报告**
 

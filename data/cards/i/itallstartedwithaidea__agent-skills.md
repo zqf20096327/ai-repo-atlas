@@ -1,6 +1,6 @@
 # itallstartedwithaidea/agent-skills
 
-⭐ 46 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护
+⭐ 47 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/itallstartedwithaidea/agent-skills) · [官网](https://itallstartedwithaidea.com/work/advertising-hub/) · 组织维护
 
 **面向 Google Ads 管理 AI Agent 的开源技能库（87 个技能，10 类）**
 

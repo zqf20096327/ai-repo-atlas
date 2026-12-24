@@ -1,6 +1,6 @@
 # Lionheart005/FluidForge
 
-⭐ 21 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护 · 中文 README
+⭐ 21 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lionheart005/FluidForge) · 个人维护 · 中文 README
 
 **面向研究者的代码化几何 CFD 优化框架，输出可打印 STL**
 

@@ -1,6 +1,6 @@
 # rob1-alt/refine-seo-geo
 
-⭐ 10 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/rob1-alt/refine-seo-geo) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/rob1-alt/refine-seo-geo) · 个人维护
 
 **给品牌方做的 Claude Code SEO+GEO 优化技能**
 

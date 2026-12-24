@@ -1,6 +1,6 @@
 # ZengLiangYi/ChatCrystal
 
-⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
+⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ZengLiangYi/ChatCrystal) · [官网](https://zengliangyi.github.io/ChatCrystal/) · 个人维护 · 中文 README
 
 **本地优先的 AI 编程对话知识库：导入沉淀、语义检索、MCP 记忆**
 

@@ -1,6 +1,6 @@
 # luumlabs/aula
 
-⭐ 142 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://luumlabs.github.io/aula/) · 组织维护
+⭐ 144 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/luumlabs/aula) · [官网](https://luumlabs.github.io/aula/) · 组织维护
 
 **把讲座录音转成互动课程的开源本地 AI 学习应用**
 

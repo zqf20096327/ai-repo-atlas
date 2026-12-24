@@ -1,6 +1,6 @@
 # Tralser/chorastra
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tralser/chorastra) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Tralser/chorastra) · 个人维护
 
 **统一调度已有 Claude/Codex/Gemini 订阅与本地模型的桌面应用和 CLI**
 

@@ -1,6 +1,6 @@
 # usual-labs/usual-bot
 
-⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/usual-labs/usual-bot) · [官网](https://github.com/usual-labs/usual-bot/releases/latest) · 组织维护
 
 **Mac/iPhone 原生客户端：与 Hermes Bot 对话并审批命令**
 

@@ -1,6 +1,6 @@
 # genclass-dev/GenClass
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
 
 **浏览器内 10MB 模型：检测 Web 应用竞态与陈旧响应**
 

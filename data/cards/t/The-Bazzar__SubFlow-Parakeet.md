@@ -1,6 +1,6 @@
 # The-Bazzar/SubFlow-Parakeet
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
 
 **视频字幕自动化流水线与桌面工作台：识别、翻译、对轴、审校**
 

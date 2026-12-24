@@ -1,6 +1,6 @@
 # HEEKDragonOne/play-way-blog
 
-⭐ 3 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/HEEKDragonOne/play-way-blog) · [官网](https://tothefor.com/) · 个人维护 · 中文 README
+⭐ 3 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/HEEKDragonOne/play-way-blog) · [官网](https://tothefor.com/) · 个人维护 · 中文 README
 
 **个人博客系统，内置本地模型做评论三态审核**
 

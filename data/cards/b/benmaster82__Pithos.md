@@ -1,6 +1,6 @@
 # benmaster82/Pithos
 
-⭐ 77 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
+⭐ 78 · C · MIT · 推送 2026-12-20 · [GitHub](https://github.com/benmaster82/Pithos) · [官网](https://benmaster82.github.io/Pithos/) · 个人维护
 
 **本地 LLM 推理引擎：C11 无依赖单执行文件，含终端聊天、API 服务器与 Agent**
 

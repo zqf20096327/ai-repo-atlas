@@ -1,6 +1,6 @@
 # TrillyD13/3d-printing-skill
 
-⭐ 10 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/TrillyD13/3d-printing-skill) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-08-19 · [GitHub](https://github.com/TrillyD13/3d-printing-skill) · 个人维护
 
 **面向 Bambu Lab 打印工作流的 Claude 技能：保接口缩放、切片、打印日志**
 

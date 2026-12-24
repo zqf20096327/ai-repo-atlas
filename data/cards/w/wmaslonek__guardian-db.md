@@ -1,6 +1,6 @@
 # wmaslonek/guardian-db
 
-⭐ 221 · Rust · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/wmaslonek/guardian-db) · [官网](https://www.willsearch.com.br) · 个人维护
+⭐ 226 · Rust · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/wmaslonek/guardian-db) · [官网](https://www.willsearch.com.br) · 个人维护
 
 **基于 Rust 与 Iroh 的本地优先 P2P 去中心化数据库**
 

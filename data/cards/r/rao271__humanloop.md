@@ -1,6 +1,6 @@
 # rao271/humanloop
 
-⭐ 56 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/rao271/humanloop) · [官网](https://rao271.github.io/humanloop/) · 个人维护
+⭐ 179 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rao271/humanloop) · [官网](https://rao271.github.io/humanloop/) · 个人维护
 
 **面向 ML 工程师的 Humanloop 提示词版本管理与 LLM 评估参考页面**
 

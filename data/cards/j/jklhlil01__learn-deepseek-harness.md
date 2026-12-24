@@ -1,6 +1,6 @@
 # jklhlil01/learn-deepseek-harness
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
 
 **从零手写 Agent 内核的 DeepSeek Harness 10 章中文实战教程**
 

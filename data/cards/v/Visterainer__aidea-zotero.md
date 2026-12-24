@@ -1,6 +1,6 @@
 # Visterainer/aidea-zotero
 
-⭐ 178 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Visterainer/aidea-zotero) · [官网](https://visterainer.github.io/aidea-zotero/) · 组织维护 · 中文 README
+⭐ 178 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Visterainer/aidea-zotero) · [官网](https://visterainer.github.io/aidea-zotero/) · 组织维护 · 中文 README
 
 **Zotero 论文问答、引文定位与双语 PDF 翻译插件**
 

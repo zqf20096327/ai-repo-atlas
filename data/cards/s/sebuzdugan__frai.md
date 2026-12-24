@@ -1,6 +1,6 @@
 # sebuzdugan/frai
 
-⭐ 54 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
 
 **测试 AI agent 是否遵守规则的 CLI：生成可验证签名证据**
 

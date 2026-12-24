@@ -1,6 +1,6 @@
 # NVIDIA/nvalchemi-toolkit
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/nvalchemi-toolkit) · [官网](https://nvidia.github.io/nvalchemi-toolkit/) · 组织维护
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/nvalchemi-toolkit) · [官网](https://nvidia.github.io/nvalchemi-toolkit/) · 组织维护
 
 **化学/材料科学 AI 原子模拟的 GPU Python 框架**
 

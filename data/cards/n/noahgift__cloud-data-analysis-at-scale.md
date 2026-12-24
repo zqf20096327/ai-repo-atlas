@@ -1,6 +1,6 @@
 # noahgift/cloud-data-analysis-at-scale
 
-⭐ 147 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/cloud-data-analysis-at-scale) · [官网](https://www.coursera.org/specializations/building-cloud-computing-solutions-at-scale) · 个人维护
+⭐ 147 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/cloud-data-analysis-at-scale) · [官网](https://www.coursera.org/specializations/building-cloud-computing-solutions-at-scale) · 个人维护
 
 **面向 Duke MIDS 学生的云计算与 MLOps 课程大纲资料库**
 

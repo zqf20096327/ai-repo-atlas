@@ -1,6 +1,6 @@
 # Marker-Inc-Korea/AutoRAG
 
-⭐ 6,116 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · [官网](https://dazziapp.com) · 组织维护 · 中文 README
+⭐ 6,100 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Marker-Inc-Korea/AutoRAG) · [官网](https://dazziapp.com) · 组织维护 · 中文 README
 
 **本地自适配 RAG：为个人文件、邮件与聊天提供可进化的检索**
 

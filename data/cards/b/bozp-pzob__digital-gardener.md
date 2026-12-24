@@ -1,6 +1,6 @@
 # bozp-pzob/digital-gardener
 
-⭐ 88 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/bozp-pzob/digital-gardener) · [官网](https://digitalgardener.io) · 个人维护
+⭐ 88 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/bozp-pzob/digital-gardener) · [官网](https://digitalgardener.io) · 个人维护
 
 **把网页/RSS/GitHub 素材整理为可检索 Markdown 笔记的 CLI**
 

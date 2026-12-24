@@ -1,6 +1,6 @@
 # jfrog/jfrog-skills
 
-⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
+⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
 
 **供 AI 编码代理操作 JFrog 平台的技能包**
 

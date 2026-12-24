@@ -1,6 +1,6 @@
 # axisvela/praxo-core-go
 
-⭐ 5 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-go) · [官网](https://axisvela.github.io/praxo-core/languages/go/) · 组织维护
+⭐ 5 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-go) · [官网](https://axisvela.github.io/praxo-core/languages/go/) · 组织维护
 
 **给 Go 开发者的可嵌入 AI Agent 执行内核：策略控制+工具调用+检查点**
 

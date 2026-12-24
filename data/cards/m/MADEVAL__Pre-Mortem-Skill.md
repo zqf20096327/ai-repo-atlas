@@ -1,6 +1,6 @@
 # MADEVAL/Pre-Mortem-Skill
 
-⭐ 63 · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/MADEVAL/Pre-Mortem-Skill) · [官网](https://github.com/MADEVAL/Pre-Mortem-Skill) · 个人维护
+⭐ 64 · GPL-3.0 · 推送 2026-06-30 · [GitHub](https://github.com/MADEVAL/Pre-Mortem-Skill) · [官网](https://github.com/MADEVAL/Pre-Mortem-Skill) · 个人维护
 
 **假设计划已失败并倒推失败原因的 agent 技能（premortem）**
 

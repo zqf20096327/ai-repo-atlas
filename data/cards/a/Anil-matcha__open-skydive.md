@@ -1,10 +1,10 @@
 # Anil-matcha/open-skydive
 
-⭐ 4,777 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
+⭐ 4,835 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Anil-matcha/open-skydive) · 个人维护
 
-**语音+屏幕驱动的桌面操作 agent，用语音让电脑执行任务**
+**语音与屏幕驱动的桌面自动化 agent：说话即操作 Mac/Win/Linux**
 
-开源 voice-and-screen agent，覆盖 macOS/Windows/Linux：截取屏幕画面与用户语音或文本指令，由 planner 模型逐行生成鼠标键盘命令，经安全门校验后在本机执行，形成感知-行动循环。支持 API key 接入 OpenAI/Anthropic/Google/OpenRouter/DeepSeek 或本地模型，也可复用已有 ChatGPT/Claude 订阅的 Codex 与 Claude Code CLI。提供 dry-run/background/drive/guide 四种模式、本地语音转写模型（parakeet/whisper 等）、MCP server 接口与多层安全机制（Esc 双击中止、危险操作确认、密码字段不读取、无遥测）。
+开源的语音加屏幕 agent：截取屏幕画面流并监听语音或文本指令，由规划模型逐行生成鼠标键盘命令，经安全门校验后在本机执行，循环至任务完成。支持 OpenAI/Anthropic/Google/OpenRouter/DeepSeek 的 API key、本地模型，或经由 Codex/Claude Code CLI 复用现有订阅。提供 Dry-run/Background/Drive/Guide 四种模式、本地语音转写模型（parakeet/canary/whisper）、MCP 服务器接口。默认 dry-run，Esc 双击停止，无遥测，日志留在本地。macOS 提供 DMG，Windows 提供 MSI，Linux 提供 AppImage，亦可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 屏幕截图流+planner 模型逐行生成命令的安全门执行循环
-- 支持 API key、本地模型及 ChatGPT/Claude 订阅复用（Codex/Claude Code CLI）
-- 本地语音转写模型（parakeet/canary/whisper）下载与 SHA-256 校验
-- 提供 MCP server 与 dry-run/background/drive/guide 四种模式
+- 语音+屏幕截图驱动的鼠标键盘自动化，支持逐条命令安全门校验
+- 多模型接入：API key、本地模型（ollama/lmstudio/vllm/rapid-mlx）、订阅 CLI 通道
+- 本地语音转写模型下载与管理（parakeet:v3 等 4 种，250MB–1.1GB）
+- 安全设计：默认 dry-run、Esc 双击停止、拒绝危险 shell、密码字段不读取
 
 ## 适用场景
 
-- 用语音让 Mac 自动完成打开应用、搜索、滚动等桌面操作
-- 不想把屏幕内容发到云端时用本地模型与本地语音转写
-- 把 openskydive 的动作控件通过 MCP 集成到其他 agent 流程
+- 用语音让电脑执行打开应用、翻页、输入等桌面操作
+- 在不愿把屏幕数据发往云端的场景下用本地模型运行 agent
+- 通过 MCP 服务器把桌面控制能力接入其他 agent 工具链
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7: Open Skydive is an open-source voice-and-screen agent. It watches your screen, listens to you (or reads what you typ
-> L118: 1. A change-gated, downscaled stream of screenshots and your request go to the planner model.
-> L123: Commands: `move`, `click`, `double`, `drag`, `scroll`, `type`, `press`, `wait`, `open`, `say`, `done`, plus elemen
+> L120: 1. A change-gated, downscaled stream of screenshots and your request go to the planner model.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `98c50fd382b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `437629eaf977` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # microsoft/agentic-loops
 
-⭐ 12 · MIT · 推送 2026-11-27 · [GitHub](https://github.com/microsoft/agentic-loops) · 组织维护
+⭐ 12 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/agentic-loops) · 组织维护
 
 **为任意仓库接入 GitHub Copilot 智能体循环的治理框架模板**
 

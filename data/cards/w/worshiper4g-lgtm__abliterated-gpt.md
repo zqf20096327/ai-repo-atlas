@@ -1,6 +1,6 @@
 # worshiper4g-lgtm/abliterated-gpt
 
-⭐ 56 · 推送 2026-12-21 · [GitHub](https://github.com/worshiper4g-lgtm/abliterated-gpt) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向需要无审查模型调用者的 abliterated 模型 API 平台**
 

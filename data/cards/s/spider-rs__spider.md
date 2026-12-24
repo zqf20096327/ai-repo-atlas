@@ -1,6 +1,6 @@
 # spider-rs/spider
 
-⭐ 2,903 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
+⭐ 2,905 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
 
 **Rust 并发网页爬取与抓取库，产出可直接入模型的页面数据**
 

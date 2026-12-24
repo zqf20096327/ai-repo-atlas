@@ -1,6 +1,6 @@
 # Gloriagroup/prometheus-prompts
 
-⭐ 56 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Gloriagroup/prometheus-prompts) · [官网](https://gloriagroup.github.io/prometheus-prompts/) · 组织维护
+⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gloriagroup/prometheus-prompts) · [官网](https://gloriagroup.github.io/prometheus-prompts/) · 组织维护
 
 **面向后端工程师与提示词工程师的结构化提示词模板库**
 

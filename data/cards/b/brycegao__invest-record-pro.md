@@ -1,6 +1,6 @@
 # brycegao/invest-record-pro
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/brycegao/invest-record-pro) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-06-04 · [GitHub](https://github.com/brycegao/invest-record-pro) · 个人维护 · 中文 README
 
 **给个人投资者的本地离线投资记账与 AI 复盘桌面应用**
 

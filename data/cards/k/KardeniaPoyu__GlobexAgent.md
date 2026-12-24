@@ -1,6 +1,6 @@
 # KardeniaPoyu/GlobexAgent
 
-⭐ 24 · Python · 推送 2026-11-19 · [GitHub](https://github.com/KardeniaPoyu/GlobexAgent) · 个人维护 · 中文 README
+⭐ 25 · Python · 推送 2026-11-19 · [GitHub](https://github.com/KardeniaPoyu/GlobexAgent) · 个人维护 · 中文 README
 
 **基于 AgentScope 2.0 的跨境电商多 Agent 对话购物系统**
 

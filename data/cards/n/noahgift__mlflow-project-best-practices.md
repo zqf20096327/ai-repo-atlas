@@ -1,6 +1,6 @@
 # noahgift/mlflow-project-best-practices
 
-⭐ 54 · Jupyter Notebook · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/mlflow-project-best-practices) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlflow-project-best-practices) · 个人维护
+⭐ 54 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/mlflow-project-best-practices) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlflow-project-best-practices) · 个人维护
 
 **MLflow 端到端 MLOps 示例项目与教学材料**
 

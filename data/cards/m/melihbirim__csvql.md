@@ -1,6 +1,6 @@
 # melihbirim/csvql
 
-⭐ 33 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
+⭐ 33 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/melihbirim/csvql) · [官网](https://melihbirim.github.io/csvql/) · 个人维护
 
 **面向 AI agent 的就地 SQL 查询 CSV 的只读引擎与 MCP 服务器**
 

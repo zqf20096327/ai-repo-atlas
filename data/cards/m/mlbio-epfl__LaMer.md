@@ -1,6 +1,6 @@
 # mlbio-epfl/LaMer
 
-⭐ 54 · Python · 推送 2026-02-01 · [GitHub](https://github.com/mlbio-epfl/LaMer) · [官网](https://brbiclab.epfl.ch/projects/LaMer/) · 组织维护
+⭐ 55 · Python · 推送 2026-02-01 · [GitHub](https://github.com/mlbio-epfl/LaMer) · [官网](https://brbiclab.epfl.ch/projects/LaMer/) · 组织维护
 
 **训练 LLM agent 测试时主动探索与适应的 Meta-RL 框架**
 

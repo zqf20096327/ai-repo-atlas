@@ -1,6 +1,6 @@
 # yhdmgf/AiVerse
 
-⭐ 47 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yhdmgf/AiVerse) · [官网](https://aivapp.cn) · 个人维护 · 中文 README
+⭐ 47 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yhdmgf/AiVerse) · [官网](https://aivapp.cn) · 个人维护 · 中文 README
 
 **安卓上的 AI Coding Agent，内置 Linux 环境写代码**
 

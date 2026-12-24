@@ -1,6 +1,6 @@
 # the-open-agent/openagent
 
-⭐ 5,797 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/the-open-agent/openagent) · [官网](https://openagentai.org) · 组织维护
+⭐ 5,799 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/the-open-agent/openagent) · [官网](https://openagentai.org) · 组织维护
 
 **自托管个人 AI 助手平台：集成 LLM、RAG 知识库与 agent 循环**
 

@@ -1,6 +1,6 @@
 # DaoCloud/DaoCloud-docs
 
-⭐ 206 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DaoCloud/DaoCloud-docs) · [官网](https://docs.daocloud.io) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **DaoCloud 云原生与 AI 服务官方文档站仓库**
 
@@ -11,7 +11,7 @@ DaoCloud 的文档仓库，内容覆盖其 Kubernetes 与 AI 服务的使用文�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ericrisco/rsc-harness
 
-⭐ 748 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
+⭐ 749 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
 
 **给 AI 编码助手统一装上项目知识与技能的脚手架工具**
 

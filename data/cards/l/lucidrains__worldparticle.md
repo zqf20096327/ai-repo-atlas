@@ -1,6 +1,6 @@
 # lucidrains/worldparticle
 
-⭐ 63 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/worldparticle) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/lucidrains/worldparticle) · 个人维护
 
 **WorldParticle 论文的 PyTorch 实现：Transformer 模拟拉格朗日粒子动力学**
 

@@ -1,6 +1,6 @@
 # banzhangcaptain/ComfyUI-Banzhang-All
 
-⭐ 275 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
+⭐ 283 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
 **面向视频创作者的 MiniMax H3 ComfyUI 视频生成节点包**
 

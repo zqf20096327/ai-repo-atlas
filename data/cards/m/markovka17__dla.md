@@ -1,6 +1,6 @@
 # markovka17/dla
 
-⭐ 785 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/markovka17/dla) · 组织维护
+⭐ 787 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/markovka17/dla) · 组织维护
 
 **HSE 音频深度学习课程的讲义与实验材料库**
 

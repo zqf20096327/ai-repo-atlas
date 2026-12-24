@@ -1,6 +1,6 @@
 # pepuscz/strix-halo-llm
 
-⭐ 42 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
 **在 BOSGAME M5 迷你主机上运行大上下文本地 LLM 的 Ansible 配方与实测数据**
 

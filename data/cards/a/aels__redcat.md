@@ -1,6 +1,6 @@
 # aels/redcat
 
-⭐ 370 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
+⭐ 377 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
 
 **给 AI Agent 用的假设驱动渗透测试技能库与流程插件**
 

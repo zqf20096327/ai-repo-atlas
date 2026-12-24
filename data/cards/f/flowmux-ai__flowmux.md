@@ -1,6 +1,6 @@
 # flowmux-ai/flowmux
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
 
 **在 Linux/macOS 终端中并行运行与通知管理 AI 编码 agent**
 

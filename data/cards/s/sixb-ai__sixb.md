@@ -1,6 +1,6 @@
 # sixb-ai/sixb
 
-⭐ 143 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
+⭐ 143 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sixb-ai/sixb) · [官网](https://docs.sixb.ai) · 组织维护
 
 **给开发者的本体驱动 TypeScript 框架，构建人和 AI agent 共用的业务软件**
 

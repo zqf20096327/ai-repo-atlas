@@ -1,10 +1,10 @@
 # cuga-project/cuga-agent
 
-⭐ 1,222 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cuga-project/cuga-agent) · [官网](https://cuga.dev) · 组织维护 · 中文 README
+⭐ 1,222 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cuga-project/cuga-agent) · [官网](https://cuga.dev) · 组织维护 · 中文 README
 
-**企业级通用 agent 框架：将业务请求转为应用/API 操作**
+**企业级通用 agent 编排框架：把业务请求转化为应用/API 操作**
 
-CUGA 是一个面向企业的开源通用 agent 框架（harness），把业务请求转换为跨应用、API 和文档的操作。支持连接 MCP 服务器、OpenAPI 服务与 Python 工具，通过 UI 或 Python SDK 配置五种执行策略（Intent Guard、Playbook、Tool Approval、Tool Guide、Output Formatter）实现意图拦截、人工审批与工具级守卫。提供多 agent 协调（CugaSupervisor）、SKILL.md 技能复用、事件服务定时触发、记忆（Evolve）检索与执行轨迹可视化（cuga viz）。部署方式覆盖本地/私有云、Kubernetes（Helm）与气隙环境，可指向 OpenAI 兼容的私有推理端点。
+CUGA 是面向企业的通用 agent harness，将业务请求转化为跨应用、API 和文档的动作。核心机制：通过 MCP/OpenAPI/Python 工具接入能力，UI 中配置执行策略（五种策略类型，含 Intent Guard、Tool Approval、ToolGuard）后再发布 agent 版本；支持 CugaSupervisor 多 agent 协调、SKILL.md 技能复用、事件服务定时/触发运行，以及基于 Evolve 的记忆检索。支持私有云/离线部署、OpenAI 兼容私有推理端点、OIDC 访问控制和 Kubernetes Helm 部署；记忆的持久化保留需要 PostgreSQL 与 Evolve 后端。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ CUGA 是一个面向企业的开源通用 agent 框架（harness），把业务�
 
 ## 能力要点
 
-- 五种策略类型实现意图拦截、人工审批与工具级守卫
-- MCP、OpenAPI 与 Python 工具接入及 CugaSupervisor 多 agent 协调
-- 气隙部署支持：预置模型工件与本地推理端点配置
-- 运行回执记录 token、模型调用、工具调用与耗时
+- 五种策略类型（Intent Guard/Playbook/Tool Approval/Tool Guide/Output Formatter）实现执行控制
+- 支持 MCP 服务器、OpenAPI 服务与 Python 工具接入
+- CugaSupervisor 多 agent 编排与 SKILL.md 可复用技能
+- 事件服务支持定时、webhook 和应用事件触发，带 Events Studio 运行历史
 
 ## 适用场景
 
-- 在私有云内将 CRM、文档等业务请求自动化为工具调用流程
-- 为敏感工具配置审批与守卫策略后再发布 agent 版本
-- 用事件服务把周期性报告类请求配置为定时或触发式工作流
-- 通过 Python SDK 在自有应用中嵌入 agent 调用
+- 在企业内网/私有云中部署策略可控的自动化 agent
+- 为 CRM/文档检索等业务流程配置工具审批与护栏
+- 通过事件服务把周期性请求固化为定时工作流
+- 用 CugaSupervisor 协调多个专项 agent 完成跨应用操作
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `Agent 记忆` `GUI 自动化` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **The enterprise agent harness for sovereign, policy-controlled automation.**
 > L7: CUGA turns business requests into actions across your applications, APIs, and documents. Deploy in your private clou
-> L224: ## Build with the Python SDK
+> L110: |**Multi-agent coordination**|Give specialists focused tools and instructions, then route work through CugaSupervi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `d7d3f99488d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `98d086c0eeb6` · [字段定义](../../DATASET.md)*

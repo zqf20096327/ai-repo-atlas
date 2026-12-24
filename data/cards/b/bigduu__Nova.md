@@ -1,6 +1,6 @@
 # bigduu/Nova
 
-⭐ 29 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 31 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigduu/Nova) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **让 AI agent 操作桌面应用的 Rust MCP 服务器**
 

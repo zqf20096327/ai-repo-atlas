@@ -1,6 +1,6 @@
 # DataJourneyHQ/DataJourney
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
+⭐ 94 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DataJourneyHQ/DataJourney) · [官网](https://datajourneyhq.com/) · 组织维护
 
 **开源 AI 与数据系统设计的教学环境与工作流工具包**
 

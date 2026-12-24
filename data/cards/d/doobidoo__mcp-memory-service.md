@@ -1,6 +1,6 @@
 # doobidoo/mcp-memory-service
 
-⭐ 2,231 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
+⭐ 2,235 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
 
 **AI agent 管线的自托管持久记忆服务（REST/MCP/知识图谱）**
 

@@ -1,6 +1,6 @@
 # tcsenpai/ringzero
 
-⭐ 31 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tcsenpai/ringzero) · [官网](https://tcsenpai.github.io/ringzero-site/) · 个人维护
+⭐ 32 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/tcsenpai/ringzero) · [官网](https://tcsenpai.github.io/ringzero-site/) · 个人维护
 
 **将语言模型与嵌入模型运行在 ring 0 内核的实验性操作系统**
 

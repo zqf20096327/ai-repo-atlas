@@ -1,6 +1,6 @@
 # aijacob/ada
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aijacob/ada) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aijacob/ada) · 个人维护
 
 **面向个人用户的桌面 AI 伴侣：光形态化身+语音助手+电脑操作代理**
 

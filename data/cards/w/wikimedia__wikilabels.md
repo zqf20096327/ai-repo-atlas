@@ -1,6 +1,6 @@
 # wikimedia/wikilabels
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/wikimedia/wikilabels) · [官网](https://meta.wikimedia.org/wiki/Wiki_labels) · 组织维护
+⭐ 30 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wikimedia/wikilabels) · [官网](https://meta.wikimedia.org/wiki/Wiki_labels) · 组织维护
 
 **MediaWiki 通用标注服务：为众包标注任务提供前端脚本与 Flask 服务器**
 

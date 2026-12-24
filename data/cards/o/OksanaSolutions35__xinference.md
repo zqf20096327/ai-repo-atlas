@@ -1,6 +1,6 @@
 # OksanaSolutions35/xinference
 
-⭐ 48 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OksanaSolutions35/xinference) · [官网](https://oksanasolutions35.github.io/xinference/) · 组织维护
+⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OksanaSolutions35/xinference) · [官网](https://oksanasolutions35.github.io/xinference/) · 组织维护
 
 **为工程师提供语言/图像/语音模型的统一推理服务平台**
 

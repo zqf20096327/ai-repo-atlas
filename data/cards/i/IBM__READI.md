@@ -1,6 +1,6 @@
 # IBM/READI
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IBM/READI) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/IBM/READI) · 组织维护
 
 **面向 AI 数据管线的隐私引擎：检测 PII/PHI 并去标识化与风险评估**
 

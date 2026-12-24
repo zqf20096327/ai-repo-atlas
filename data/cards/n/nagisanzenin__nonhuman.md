@@ -1,6 +1,6 @@
 # nagisanzenin/nonhuman
 
-⭐ 308 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 个人维护
+⭐ 309 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/nagisanzenin/nonhuman) · 个人维护
 
 **为编码 Agent 降低 token 成本的技能/规则包**
 

@@ -1,6 +1,6 @@
 # neurotracee/ecommerce-price-hunt
 
-⭐ 8 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/neurotracee/ecommerce-price-hunt) · [官网](https://github.com/ccch1mneyyy/dsh-go/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Agent 用的电商全网比价 Skill 包（含国药准字药品专项）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # caiobarbosa-ads/hipocampo
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/caiobarbosa-ads/hipocampo) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/caiobarbosa-ads/hipocampo) · 个人维护
 
 **给 AI Agent 共享长期记忆的自托管 MCP 服务器**
 

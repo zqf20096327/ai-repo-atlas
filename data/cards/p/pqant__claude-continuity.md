@@ -1,6 +1,6 @@
 # pqant/claude-continuity
 
-⭐ 27 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/pqant/claude-continuity) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pqant/claude-continuity) · 个人维护
 
 **为 Claude Code 提供零干预会话轮换与监督的 CLI 工具**
 

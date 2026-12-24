@@ -1,6 +1,6 @@
 # mit-ll-responsible-ai/equine
 
-⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mit-ll-responsible-ai/equine) · [官网](https://mit-ll-responsible-ai.github.io/equine/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mit-ll-responsible-ai/equine) · [官网](https://mit-ll-responsible-ai.github.io/equine/) · 组织维护
 
 **PyTorch 神经网络不确定性量化库：输出校准概率与 OOD 分数**
 

@@ -1,6 +1,6 @@
 # microsoft/apm
 
-⭐ 4,650 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,653 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
 **为 coding agent 依赖（skills/插件/MCP）提供清单与锁file 的包管理器**
 

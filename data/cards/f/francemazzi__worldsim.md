@@ -1,6 +1,6 @@
 # francemazzi/worldsim
 
-⭐ 12 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/francemazzi/worldsim) · [官网](https://francemazzi.github.io/worldsim/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/francemazzi/worldsim) · [官网](https://francemazzi.github.io/worldsim/) · 个人维护
 
 **给开发者在 Node.js 中运行多智能体社会模拟的引擎**
 

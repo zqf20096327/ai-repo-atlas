@@ -1,6 +1,6 @@
 # currents-dev/currents-mcp
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/currents-dev/currents-mcp) · [官网](https://currents.dev) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/currents-dev/currents-mcp) · [官网](https://currents.dev) · 组织维护
 
 **把 CI 测试结果接入 AI 编码代理的 MCP 服务器**
 

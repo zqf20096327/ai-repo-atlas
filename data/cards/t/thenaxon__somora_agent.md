@@ -1,6 +1,6 @@
 # thenaxon/somora_agent
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/thenaxon/somora_agent) · [官网](https://somora.ai) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thenaxon/somora_agent) · [官网](https://somora.ai) · 组织维护
 
 **本地自托管的多 agent 团队服务器：共享记忆、任选模型**
 

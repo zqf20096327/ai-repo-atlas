@@ -1,6 +1,6 @@
 # kimtth/azure-openai-llm-notes
 
-⭐ 422 · Python · 推送 2026-12-07 · [GitHub](https://github.com/kimtth/azure-openai-llm-notes) · 个人维护
+⭐ 422 · Python · 推送 2026-12-24 · [GitHub](https://github.com/kimtth/azure-openai-llm-notes) · 个人维护
 
 **面向 Azure OpenAI 与 LLM 开发者的策展资源清单，每月更新**
 

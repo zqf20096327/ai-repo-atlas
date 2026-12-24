@@ -1,6 +1,6 @@
 # PhaCod/ZoneTradingApp-OSS
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PhaCod/ZoneTradingApp-OSS) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PhaCod/ZoneTradingApp-OSS) · 个人维护
 
 **本地优先多资产量化交易工作站与 AI 交易助手**
 

@@ -1,6 +1,6 @@
 # FrancoEscob/toolkit-video-ia
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FrancoEscob/toolkit-video-ia) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FrancoEscob/toolkit-video-ia) · 个人维护
 
 **给 Claude Code 用户的 AI 视频编辑技能包：剪、字幕、仿风格**
 

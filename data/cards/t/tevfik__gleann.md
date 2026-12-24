@@ -1,6 +1,6 @@
 # tevfik/gleann
 
-⭐ 51 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tevfik/gleann) · 个人维护
+⭐ 51 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tevfik/gleann) · 个人维护
 
 **给 AI 编码 agent 与终端用户的本地 RAG 工作区与记忆引擎**
 

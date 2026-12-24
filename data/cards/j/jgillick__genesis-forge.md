@@ -1,6 +1,6 @@
 # jgillick/genesis-forge
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/jgillick/genesis-forge) · [官网](https://genesisforge.io) · 个人维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jgillick/genesis-forge) · [官网](https://genesisforge.io) · 个人维护
 
 **基于 Genesis 仿真器的机器人强化学习训练与部署框架**
 

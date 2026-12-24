@@ -1,6 +1,6 @@
 # microsoft/apm-action
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/apm-action) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/apm-action) · 组织维护
 
 **为 CI 工作流安装 APM 并部署 agent 原语的 GitHub Action**
 

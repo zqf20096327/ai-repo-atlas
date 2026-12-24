@@ -1,6 +1,6 @@
 # yuuichieguchi/Phollama
 
-⭐ 43 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
+⭐ 51 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yuuichieguchi/Phollama) · 个人维护
 
 **单二进制 C++20 本地 LLM 服务器，带 Web UI 与 OpenAI/Anthropic API**
 

@@ -1,6 +1,6 @@
 # tanle-mtr/ChinaStudyFree
 
-⭐ 250 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tanle-mtr/ChinaStudyFree) · [官网](https://chinastudy.tanle.cc.cd/) · 组织维护 · 中文 README
+⭐ 252 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/tanle-mtr/ChinaStudyFree) · [官网](https://chinastudy.tanle.cc.cd/) · 组织维护 · 中文 README
 
 **面向小学到大学学习者的免费公益多端 AI 学习平台**
 

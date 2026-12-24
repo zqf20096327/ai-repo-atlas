@@ -1,6 +1,6 @@
 # x-api-dev/deepseek-code-examples
 
-⭐ 10 · 推送 2026-09-22 · [GitHub](https://github.com/x-api-dev/deepseek-code-examples) · [官网](https://begin.sh?utm_source=github&utm_medium=ugc&utm_campaign=deepseek-code-examples&utm_content=readme-top&utm_term=tier-r) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DeepSeek 代码相关可运行示例集：Deep Code 配置与 Ollama 本地调用**
 

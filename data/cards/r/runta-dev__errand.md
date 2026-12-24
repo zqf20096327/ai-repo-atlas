@@ -1,6 +1,6 @@
 # runta-dev/errand
 
-⭐ 149 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/runta-dev/errand) · [官网](https://runerrand.dev/) · 组织维护
+⭐ 148 · TypeScript · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/runta-dev/errand) · [官网](https://runerrand.dev/) · 组织维护
 
 **macOS 桌面客户端：管理常驻云端 AI 队友及其专属云电脑**
 

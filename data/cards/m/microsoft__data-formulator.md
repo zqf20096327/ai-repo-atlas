@@ -1,6 +1,6 @@
 # microsoft/data-formulator
 
-⭐ 17,801 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/data-formulator) · [官网](https://data-formulator.ai/) · 组织维护
+⭐ 17,846 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/data-formulator) · [官网](https://data-formulator.ai/) · 组织维护
 
 **给分析师的 AI 数据探索工作台：连接、分析并可视化数据**
 

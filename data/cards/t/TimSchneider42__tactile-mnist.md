@@ -1,6 +1,6 @@
 # TimSchneider42/tactile-mnist
 
-⭐ 19 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/TimSchneider42/tactile-mnist) · [官网](https://timschneider42.github.io/tactile-mnist/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/TimSchneider42/tactile-mnist) · [官网](https://timschneider42.github.io/tactile-mnist/) · 个人维护
 
 **面向触觉主动感知算法的仿真基准套件与数据集**
 

@@ -1,6 +1,6 @@
 # ssinder/ampml
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ssinder/ampml) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ssinder/ampml) · 个人维护
 
 **抗菌肽活性分类的可复现审计基准：6 模型+30 项核查**
 

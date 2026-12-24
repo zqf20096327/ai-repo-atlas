@@ -1,6 +1,6 @@
 # teo-nex/Sky
 
-⭐ 130 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
+⭐ 131 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
 
 **给 Codex 等 MCP 编码代理降低 API 成本的分层执行工具**
 

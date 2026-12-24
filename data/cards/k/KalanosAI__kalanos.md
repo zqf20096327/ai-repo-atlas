@@ -1,6 +1,6 @@
 # KalanosAI/kalanos
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
 
 **机器人数据集质量 CLI：训练前审计录制数据**
 

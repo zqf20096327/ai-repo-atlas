@@ -1,6 +1,6 @@
 # kaiko-ai/eva
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/kaiko-ai/eva) · [官网](https://kaiko-ai.github.io/eva/) · 组织维护
+⭐ 175 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kaiko-ai/eva) · [官网](https://kaiko-ai.github.io/eva/) · 组织维护
 
 **肿瘤学基础模型评测框架：病理/影像基准评测**
 

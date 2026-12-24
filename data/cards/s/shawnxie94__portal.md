@@ -1,6 +1,6 @@
 # shawnxie94/portal
 
-⭐ 10 · Astro · MIT · 推送 2026-08-11 · [GitHub](https://github.com/shawnxie94/portal) · [官网](http://shawnxie.top) · 个人维护 · 中文 README
+⭐ 10 · Astro · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shawnxie94/portal) · [官网](http://shawnxie.top) · 个人维护 · 中文 README
 
 **「肖恩聊技术」的个人门户站点**
 

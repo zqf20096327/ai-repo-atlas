@@ -1,6 +1,6 @@
 # 26zl/fedora-kde-setup
 
-⭐ 17 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/26zl/fedora-kde-setup) · 个人维护
+⭐ 17 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/26zl/fedora-kde-setup) · 个人维护
 
 **Fedora 45 KDE 装机后自动配置脚本集：按硬件适配游戏与桌面环境**
 

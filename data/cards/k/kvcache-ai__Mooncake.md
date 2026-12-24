@@ -1,10 +1,10 @@
 # kvcache-ai/Mooncake
 
-⭐ 7,353 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
+⭐ 7,360 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kvcache-ai/Mooncake) · [官网](https://kvcache-ai.github.io/Mooncake/) · 组织维护 · 中文 README
 
-**给 LLM 推理/训练集群提供 KVCache 为中心的 PD 分离服务平台**
+**为大规模 LLM 推理与训练提供 KVCache 分离式架构的服务平台**
 
-面向大规模 LLM 推理与训练的基础设施项目：采用 KVCache 为中心的分离架构，将 prefill 与 decode 集群分开，利用 GPU 集群中闲置的 CPU、DRAM 与 SSD 资源构建分布式 KVCache 池。包含 Transfer Engine（跨异构网络与加速器的低延迟数据传输）、Mooncake Store（分布式 KV cache 与模型权重管理）和 Mooncake EP & PG（弹性 MoE serving）。与 SGLang、vLLM 生态深度集成，以 PyPI 包形式分发，提供 CUDA/非 CUDA/NPU/MUSA/ROCm 等多版本轮子。
+Mooncake 是面向大规模 LLM 推理与训练的基础设施项目，采用以 KV cache 为中心的分离式架构，将 prefill 与 decode 集群解耦，并利用 GPU 集群中闲置的 CPU、DRAM 与 SSD 构建分离式 KV cache 池。包含三个组件：支持多 RDMA NIC 带宽聚合、拓扑感知路由与自动故障切换的 Transfer Engine；分布式 KV cache 与模型权重管理组件 Mooncake Store；以及面向弹性 MoE 服务的 Mooncake EP & PG。已与 vLLM、SGLang 等推理引擎集成，通过 PyPI 提供多种硬件变体安装包。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - Transfer Engine 支持多 RDMA NIC 带宽聚合与拓扑感知路径选择
-- Mooncake Store 提供跨 serving 实例的分布式 KVCache 共享与前缀复用
-- PD 分离架构：prefill 与 decode 集群解耦
-- 与 vLLM、SGLang、TensorRT-LLM、LMDeploy 等引擎集成
+- Mooncake Store 提供分布式 KV cache 与模型权重管理
+- 集成于 vLLM、SGLang、LMDeploy、TensorRT-LLM 等引擎作为 KV 传输与缓存后端
+- PyPI 提供 CUDA、NPU、ROCm、MUSA、Non-CUDA 等多种构建变体
 
 ## 适用场景
 
-- 为多节点 LLM 推理集群搭建 PD 分离部署
-- 跨推理实例共享 KV cache 以提升前缀复用
-- 分布式 RL 训练中在 rollout 与训练节点间同步权重与 KV 数据
+- 为 LLM 推理集群搭建分离式 prefill/decode 服务架构
+- 在 vLLM 或 SGLang 中实现跨实例 KV cache 共享与复用
+- 在分离式强化学习训练中同步 rollout 与训练端的权重与数据
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L1: A KVCache-centric Disaggregated Architecture for LLM Serving
 > L87: Mooncake is an infrastructure project for large-scale LLM inference and training. It features a KV cache-centric di
 > L89: Mooncake includes a high-performance Transfer Engine for low-latency data movement across heterogeneous networks an
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2d4d74df6298` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bedf54a790ca` · [字段定义](../../DATASET.md)*

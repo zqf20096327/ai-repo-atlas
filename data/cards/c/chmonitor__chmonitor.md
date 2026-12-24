@@ -1,6 +1,6 @@
 # chmonitor/chmonitor
 
-⭐ 310 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
+⭐ 310 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chmonitor/chmonitor) · [官网](https://chmonitor.dev) · 组织维护
 
 **给 ClickHouse 集群做实时监控并给出 AI 运维建议的面板**
 

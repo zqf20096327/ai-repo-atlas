@@ -1,6 +1,6 @@
 # worklyn-ai/worklyn
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/worklyn-ai/worklyn) · [官网](https://www.worklyn.team) · 组织维护
 
 **自托管的多编码代理编排平台：计划、构建、审查由人审批**
 

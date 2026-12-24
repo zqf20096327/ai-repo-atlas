@@ -1,6 +1,6 @@
 # lucidrains/supermimic-pytorch
 
-⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
 
 **研究者的 Supermimic 可微世界模型非官方 PyTorch 实现**
 

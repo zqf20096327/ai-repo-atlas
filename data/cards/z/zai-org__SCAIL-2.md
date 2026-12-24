@@ -1,6 +1,6 @@
 # zai-org/SCAIL-2
 
-⭐ 1,363 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zai-org/SCAIL-2) · 组织维护
+⭐ 1,365 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zai-org/SCAIL-2) · 组织维护
 
 **角色动画视频生成模型：参考图+驱动视频端到端生成**
 

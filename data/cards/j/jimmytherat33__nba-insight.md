@@ -1,6 +1,6 @@
 # jimmytherat33/nba-insight
 
-⭐ 10 · 推送 2026-11-28 · [GitHub](https://github.com/jimmytherat33/nba-insight) · [官网](https://nbainsight.vercel.app) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 NBA 投注者的 AI 比赛预测与赔率伤病情报站点**
 

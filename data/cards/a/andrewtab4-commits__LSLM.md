@@ -1,6 +1,6 @@
 # andrewtab4-commits/LSLM
 
-⭐ 27 · HTML · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/andrewtab4-commits/LSLM) · [官网](https://huggingface.co/NoMusic/LSLM-1) · 个人维护
+⭐ 28 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/andrewtab4-commits/LSLM) · [官网](https://huggingface.co/NoMusic/LSLM-1) · 个人维护
 
 **本地运行的小型语言模型应用：知识放在可更换的知识包中并逐条引用来源**
 

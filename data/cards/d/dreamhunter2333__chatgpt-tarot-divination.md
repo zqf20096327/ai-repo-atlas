@@ -1,10 +1,10 @@
 # dreamhunter2333/chatgpt-tarot-divination
 
-⭐ 1,057 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dreamhunter2333/chatgpt-tarot-divination) · [官网](https://divination.app.awsl.uk/) · 个人维护 · 中文 README
+⭐ 1,059 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dreamhunter2333/chatgpt-tarot-divination) · [官网](https://divination.awsl.uk) · 个人维护 · 中文 README
 
-**AI 占卜排盘平台：塔罗、八字、紫微等 19 门占卜术**
+**面向占卜兴趣者的 AI 多术数排盘解读平台（19 门占卜术）**
 
-整合 19 门传统与现代占卜术的 Web 与桌面应用：前端完成排盘计算（如 iztro 紫微星盘、四柱八字、真随机抽牌），再将命盘交给 LLM 流式解盘。支持多轮追问对话、签文长图分享、双端交互布局。提供 Vercel 一键部署、桌面安装包、Docker 与本地源码四种部署方式，需自配 OpenAI 兼容 API Key。MIT 许可。
+基于 FastAPI 后端与 React 前端的 AI 占卜与排盘平台，收录塔罗牌、紫微斗数、生辰八字、六爻、邵子神数、西方星盘等 19 门占卜术。前端完成真随机抽牌、星盘/四柱实时排布等排盘计算，命盘与牌面交由上游 LLM 流式解读；支持多轮追问 Chat 模式、块级增量 Markdown 渲染与纯前端 Canvas 生成签文长图分享。提供 Vercel 一键部署、桌面客户端、Docker 与本地源码四种部署方式，需配置 API Key 才能使用 AI 解读。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 19 门占卜术，前端实时排盘后由 AI 流式解盘
-- 多轮追问 Chat 模式，自动保留卦象上下文
-- 纯前端 Canvas 绘制签文长图，全设备可分享
-- 兼容 OpenAI chat/responses 与 Anthropic messages 三种接口协议
+- 19 门占卜术，含 78 张伟特塔罗真随机洗牌与 iztro 紫微斗数 4×4 星盘排布
+- 多轮追问 Chat 模式，自动保留首轮卦象/牌面上下文
+- 纯前端 Canvas 2D 生成带二维码的签文长图，适配各端保存转发
+- 原生兼容 OpenAI chat/responses 与 Anthropic messages 三种上游接口风格
 
 ## 适用场景
 
-- 用塔罗牌或六爻起卦并获得 AI 解读
-- 排紫微斗数或生辰八字命盘后追问细节
-- 生成签文长图分享到微信等社交平台
-- 本地部署一个私人占卜站点
+- 想用 AI 结合紫微斗数或八字命盘获得流式解读
+- 塔罗抽牌后连续追问牌意并生成长图分享
+- 一键部署到 Vercel 自建一个占卜站点
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L51: |**紫微斗数**|基于 `iztro` 实时排布传统 4×4 十二宫星盘（主辅星、庙旺平陷、禄权科忌四化），点击宫位高亮三方四正，并将精准命盘交由 AI 流式解盘|
-> L76:  - `chat`：OpenAI `/v1/chat/completions`
+> L75: - **多协议上游 API 支持**：原生兼容三种接口风格，支持服务端 `.env` 默认配置与前端「API 设置」自定义覆盖：
+> L93:  - `api_key`：必填，你的 OpenAI API Key
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `a67d260ab781` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3f5f9168f64b` · [字段定义](../../DATASET.md)*

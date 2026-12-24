@@ -1,6 +1,6 @@
 # openplan-labs/PythonPDDL
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openplan-labs/PythonPDDL) · [官网](https://openplan-labs.github.io/PythonPDDL/) · 组织维护
 
 **纯 Python 的 PDDL 自动规划框架：解析、启发式与 14 种规划器**
 

@@ -1,6 +1,6 @@
 # NVIDIA/elements
 
-⭐ 126 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
+⭐ 126 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/elements) · [官网](https://nvidia.github.io/elements/) · 组织维护
 
 **面向 AI 工厂/机器人/自动驾驶的 UI SDK 与 agent 工具包**
 

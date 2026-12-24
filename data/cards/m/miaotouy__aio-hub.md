@@ -1,6 +1,6 @@
 # miaotouy/aio-hub
 
-⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/miaotouy/aio-hub) · [官网](http://aiohub-app.com) · 个人维护 · 中文 README
+⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/miaotouy/aio-hub) · [官网](http://aiohub-app.com) · 个人维护 · 中文 README
 
 **本地优先个人 AI 工作站：多模型对话、Agent 运行时与工具集**
 

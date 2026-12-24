@@ -1,6 +1,6 @@
 # lvzaixian/jobflow
 
-⭐ 21 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
 
 **本地优先的 AI 求职工作台：寻岗、定制简历与投递留证**
 

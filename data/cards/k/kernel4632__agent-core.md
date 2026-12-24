@@ -1,6 +1,6 @@
 # kernel4632/agent-core
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kernel4632/agent-core) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kernel4632/agent-core) · 个人维护 · 中文 README
 
 **面向开发者的轻量 AI Agent 循环核心库（Bun）**
 

@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 98 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 104 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音操控电脑代理：说话即可代替点击输入**
 

@@ -1,10 +1,10 @@
 # stefan-jansen/machine-learning-for-trading
 
-⭐ 22,686 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
+⭐ 22,705 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stefan-jansen/machine-learning-for-trading) · [官网](https://ml4trading.io) · 个人维护
 
-**量化交易 ML 书籍配套代码：27 章与 9 个案例研究**
+**《Machine Learning for Trading》第三版配套代码：27章+9个案例研究**
 
-Stefan Jansen《Machine Learning for Trading》第三版的全书代码仓库，覆盖 27 章与 9 个贯穿性案例研究（ETF、加密永续、日内股票、期权、外汇、期货等）。代码围绕六个自维护的 PyPI 库（ml4t-data 到 ml4t-live）组织成端到端工作流：数据获取、特征工程、建模、诊断评估、事件驱动回测与实盘部署。每章目录配有 notebook 实现指南，数据层使用 Polars，所有章节提供可复现 Docker 环境。第二版代码需通过 git 切换到 second-edition 分支获取。
+Stefan Jansen 所著《Machine Learning for Trading》第三版的代码仓库，包含 27 章笔记与九个贯穿全书的案例研究，围绕一条从数据获取、特征工程、建模、回测到实盘部署的端到端工作流组织。代码调用六个独立发布在 PyPI 的 ml4t 系列库，每章一个目录，全部章节提供可复现的 Docker 环境；第二版代码可通过 git checkout second-edition 获取。
 
 ## 筛选速览
 
@@ -25,26 +25,26 @@ Stefan Jansen《Machine Learning for Trading》第三版的全书代码仓库，
 
 ## 能力要点
 
-- 六个自发布 PyPI 库覆盖数据→信号→模型→评估→回测→实盘六阶段
-- 9 个案例研究用同一流程贯穿多资产类别
-- 数据层基于 Polars，章节随可复现 Docker 环境发布
-- 防泄漏设计：时间戳分组切分、Deflated Sharpe Ratio、next_bar 执行模式
+- 27 章 + 9 个案例研究，覆盖 ETF、加密永续、日内股票、期权、外汇、期货等资产类别
+- 六个 ml4t 系列 Python 库对应工作流六个阶段，均在 PyPI 发布
+- 每章提供可复现 Docker 环境，数据层使用 Polars
+- 第二版代码以 second-edition 分支形式提供
 
 ## 适用场景
 
-- 按章节跟随书籍学习 ML 交易策略的完整流程
-- 将案例研究流程套用到自己的市场数据上做回测
-- 了解从策略研究到实盘部署的工作流设计
+- 跟着书籍章节复现机器学习交易策略的实现代码
+- 按九个案例研究学习同一流程在不同市场的应用
+- 获取第二版中逐族讲解的 ML 算法实现笔记
 
 ## 场景标签
 
-`金融量化` `强化学习` `教程课程` · 领域:学习与行业
+`金融量化` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: The code for *Machine Learning for Trading, 3rd Edition* by
-> L28: ## The Six Libraries
 > L30: The notebooks in this repository do not reimplement the pipeline chapter by chapter. They call six
+> L111: The structural centerpiece of the third edition is **nine case studies** that run the length of the
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e8702278f519` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0f5070b8e433` · [字段定义](../../DATASET.md)*

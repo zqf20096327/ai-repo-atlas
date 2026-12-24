@@ -1,6 +1,6 @@
 # traceloop/openllmetry
 
-⭐ 7,592 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/traceloop/openllmetry) · [官网](https://www.traceloop.com/openllmetry) · 组织维护
+⭐ 7,595 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/traceloop/openllmetry) · [官网](https://www.traceloop.com/openllmetry) · 组织维护
 
 **基于 OpenTelemetry 的 LLM 应用可观测性插桩集**
 

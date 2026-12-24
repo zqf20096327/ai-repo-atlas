@@ -1,6 +1,6 @@
 # harumiWeb/exstruct
 
-⭐ 223 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
+⭐ 224 · Python · BSD-3-Clause · 推送 2026-12-09 · [GitHub](https://github.com/harumiWeb/exstruct) · [官网](https://harumiweb.github.io/exstruct/) · 个人维护
 
 **为 LLM/RAG 管线提供 Excel→结构化 JSON 提取的 Python 库**
 

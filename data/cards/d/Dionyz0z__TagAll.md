@@ -1,6 +1,6 @@
 # Dionyz0z/TagAll
 
-⭐ 9 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Dionyz0z/TagAll) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Dionyz0z/TagAll) · 个人维护
 
 **本地 AI 图片打标与混合搜索的 Windows 桌面应用**
 

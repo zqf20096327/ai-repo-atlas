@@ -1,10 +1,10 @@
 # jnMetaCode/agency-agents-zh
 
-⭐ 22,913 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 组织维护 · 中文 README
+⭐ 22,937 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jnMetaCode/agency-agents-zh) · [官网](https://ao.aiolaola.com/experts) · 组织维护 · 中文 README
 
-**面向 AI 编程工具用户的中文 AI 专家角色库**
+**给 AI 编程工具用户提供的 328 个即插即用专家角色库**
 
-agency-agents 的中文社区版：收录 328 个即插即用的 AI 智能体角色定义，覆盖公司经营、工程、设计、营销等 22 个部门，其中 67 个为中国市场原创（小红书/抖音/微信/飞书/钉钉运营、Qt 上位机、机械设计等）。每个角色含身份、工作流程与交付物定义，支持 Claude Code/Cursor/Copilot 等 20 种 AI 编程工具，通过 install.sh 一键安装、convert.sh 转换格式、npm 包或手动复制 Markdown 使用；配套 agency-orchestrator 编排器可按 DAG 让多角色协作。MIT 许可。
+agency-agents 的中文社区版：一套以 Markdown 文件组织的 AI 角色定义库，覆盖公司经营、工程、设计、营销等 22 个部门，每个角色包含身份定义、工作流程与交付物。提供脚本一键安装到 20 种 AI 编程工具（Claude Code、GitHub Copilot 可直接安装，其他工具需先运行转换脚本），也可经 npm 获取、手动复制或作为提示词参考。在英文上游基础上新增 67 个中国市场原创智能体（小红书、抖音、微信、飞书、钉钉运营及工业上位机等垂直领域），并配套 agency-orchestrator 编排器与桌面客户端。MIT 许可。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ agency-agents 的中文社区版：收录 328 个即插即用的 AI 智能体角
 
 ## 能力要点
 
-- 328 个角色定义，含 67 个中国市场原创智能体
-- 支持 20 种 AI 编程工具，提供格式转换与一键安装脚本
-- npm 包与在线专家库浏览（无需安装）
-- 配套 agency-orchestrator 编排器，DAG 并行、断点续跑
+- 328 个角色定义，按 22 个部门组织，含 67 个中国市场原创智能体
+- 提供 install.sh/convert.sh 脚本一键安装到 20 种 AI 编程工具
+- npm 包形式分发角色内容，支持指定目录给编排器读取
+- 配套 Agency Orchestrator：DAG 并行、断点续跑的编排器
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等工具安装领域专家角色
-- 在小红书/抖音/微信等平台运营中获取角色化提示词
-- 用编排器让多个专家角色按流程自动协作
-- 作为提示词参考直接复制改编角色定义
+- 给 Claude Code/Cursor 等工具加装细分领域的专家角色
+- 查找中国市场平台（小红书/抖音/微信等）运营的智能体提示词
+- 用编排器让多个角色按工作流协作产出方案
+- 复制改编角色文件作为自己的提示词模板
 
 ## 场景标签
 
@@ -46,8 +46,8 @@ agency-agents 的中文社区版：收录 328 个即插即用的 AI 智能体角
 ## 证据(README 行号)
 
 > L5: > **328 个即插即用的 AI 专家角色** — 覆盖公司经营（CEO/CTO/CMO/COO/CPO/CFO）、工程、设计、营销、产品、游戏、安全、GIS、金融等 22 个部门。不是通用提示词模板，每个智能体都有独立的人设、专
-> L113: 一套**开箱即用的 AI 角色库**。每个智能体都有明确的身份定义、关键规则、工作流程和交付物，安装到你的 AI 编程工具后用自然语言激活。
-> L121: 支持 **20 种主流 AI 编程工具**，一条命令搞定：
+> L121: 一套**开箱即用的 AI 角色库**。每个智能体都有明确的身份定义、关键规则、工作流程和交付物，安装到你的 AI 编程工具后用自然语言激活。
+> L177: npm 包提供角色内容，不会自动修改你的 AI 工具配置。上面的 `install.sh` / `convert.sh` 安装流程需要克隆 GitHub 仓库后执行。
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `c033c055e027` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5b96a4ee313c` · [字段定义](../../DATASET.md)*

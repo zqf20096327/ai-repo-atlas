@@ -1,6 +1,6 @@
 # Fzkuji/OpenProgram
 
-⭐ 489 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
+⭐ 568 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
 **Agent 即 Python 程序的开源 agent 运行框架与工作台**
 

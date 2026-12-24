@@ -1,6 +1,6 @@
 # mindspore-ai/hyper-multicore
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mindspore-ai/hyper-multicore) · 组织维护 · 中文 README
 
 **昇腾 NPU 上的 MegaKernel 编程框架，加速 MoE 训练**
 

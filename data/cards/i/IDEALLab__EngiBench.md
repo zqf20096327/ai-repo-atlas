@@ -1,6 +1,6 @@
 # IDEALLab/EngiBench
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/IDEALLab/EngiBench) · [官网](https://engibench.ethz.ch/) · 组织维护
+⭐ 40 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/IDEALLab/EngiBench) · [官网](https://engibench.ethz.ch/) · 组织维护
 
 **工程设计优化与机器学习算法的标准评测基准库**
 

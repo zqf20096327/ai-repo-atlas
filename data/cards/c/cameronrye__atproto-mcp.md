@@ -1,6 +1,6 @@
 # cameronrye/atproto-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cameronrye/atproto-mcp) · [官网](https://cameronrye.github.io/atproto-mcp/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cameronrye/atproto-mcp) · [官网](https://cameronrye.github.io/atproto-mcp/) · 个人维护
 
 **让 LLM 客户端访问 AT Protocol/Bluesky 的 MCP 服务器**
 

@@ -1,10 +1,10 @@
 # lucidrains/transfusion-pytorch
 
-⭐ 1,414 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
+⭐ 1,414 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucidrains/transfusion-pytorch) · 个人维护
 
-**MetaAI Transfusion 多模态模型的 PyTorch 复现实现**
+**面向研究者的 Transfusion 多模态模型 PyTorch 实现**
 
-对 MetaAI 论文《Predict the Next Token and Diffuse Images with One Multi-Modal Model》的 PyTorch 实现，将原论文中的扩散替换为 flow matching，并尝试扩展到任意数量模态。支持语言与连续/离散模态混合注册、图像自动编解码、classifier free guidance、批量交错采样的 sample_many（共享 kv cache 前向与联合 odeint 轨迹）、生成起始模态强制与基于 prefill 的 in-context 示例条件采样，附带多个示例训练脚本。
+MetaAI 论文 Transfusion（单一多模态模型同时预测文本 token 与扩散图像）的 PyTorch 实现。本仓库用 flow matching 替代扩散（受 Flux 启发），并尝试扩展到任意数量模态：支持注册因果离散与连续流模态、配置各模态编解码器、批内并行交错采样（sample_many 共享 kv-cache 与 odeint 轨迹）、生成时强制起始模态、预填充演示视频到 KV cache 后采样动作块。安装方式为 pip，另附多个可运行训练示例脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 单模型同时预测文本 token 与生成图像（flow matching 替代扩散）
-- 支持注册任意数量的离散与连续模态，各自可选 encoder/decoder
-- sample_many 批量交错采样，共享 kv cache 前向与联合 odeint 轨迹
-- force_modality_at_start 强制生成起始模态及形状；model.prefill 复用演示视频 KV cache
+- flow matching 替代扩散的多模态（文本+图像等）统一模型实现
+- 支持注册任意数量的离散/连续模态及各模态编解码器
+- sample_many 批内并行采样：文本共享 kv-cache 前向、模态共享 odeint 轨迹
+- 生成起始模态强制与 prefill 演示视频到 KV cache 的动作块采样
 
 ## 适用场景
 
-- 复现或实验 Transfusion 式文本+图像统一多模态训练
-- 搭建自定义多模态（文本/音频/图像/视频/动作序列）生成模型
-- 训练机器人 in-context dexterity 类的动作生成示例
+- 复现或研究 Transfusion 式文本+图像联合训练
+- 训练自定义组合（文本/音频/图像/视频）的多模态模型
+- 基于演示视频条件生成机器人动作块
 
 ## 场景标签
 
-`多模态` `图像生成` · 领域:内容生成
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Pytorch implementation of Transfusion, "Predict the Next Token and Diffuse Images with One Multi-Modal Model", from 
 > L7: In this repo, we will substitute diffusion with flow matching given the success of Flux from Black Forest Labs (but 
-> L139: In addition to language (the default causal discrete stream), you can register any mix of causal discrete (`num_to
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb65b76d09ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `34f5339a1563` · [字段定义](../../DATASET.md)*

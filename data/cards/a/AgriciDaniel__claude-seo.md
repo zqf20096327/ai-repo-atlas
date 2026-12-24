@@ -1,10 +1,10 @@
 # AgriciDaniel/claude-seo
 
-⭐ 36,690 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
+⭐ 36,763 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AgriciDaniel/claude-seo) · [官网](skool.com/ai-marketing-hub-pro) · 个人维护
 
-**SEO 从业者在 Claude Code 内运行全站 SEO 审计的插件**
+**Claude Code 上的 SEO 审计插件：30 技能 20 agent 出站点审计**
 
-Claude Code 插件，输入任一网址后以并行 agent 执行 10-15 分钟的 SEO 审计：覆盖技术 SEO（抓取、索引、站点地图、Core Web Vitals）、E-E-A-T 内容质量、Schema.org 结构化数据、AI 搜索引用（GEO）、本地与电商 SEO。由 30 个子技能与 20 个专项 agent 组成，最多 18 个 agent 并行工作，输出按优先级排序的行动计划，报告存为 Markdown/PDF/HTML/Excel。需 Claude Code 1.0.33+，Codex 有降级支持（子 agent 与守卫 hook 不运行）。
+Claude Code 的免费开源 SEO 插件：输入任意网址后并行运行最多 18 个专项 agent，覆盖技术 SEO（爬取、索引、robots.txt、Core Web Vitals）、E-E-A-T 内容质量、Schema.org 结构化数据、AI 搜索引用（GEO）、agent 就绪度（llms.txt、WebMCP）、外链、本地与电商 SEO 等检查项，输出按优先级排序的行动计划，报告保存为 Markdown/PDF/HTML/Excel。依赖 Claude Code 1.0.33+，数据在本地运行。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Claude Code 插件，输入任一网址后以并行 agent 执行 10-15 分钟的
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -28,15 +28,15 @@ Claude Code 插件，输入任一网址后以并行 agent 执行 10-15 分钟的
 ## 能力要点
 
 - 30 个子技能 + 20 个专项 agent，最多 18 个并行审计
-- 覆盖 AI 搜索引用评估（GEO/AEO）与 agent 就绪检查（llms.txt、WebMCP）
-- 报告输出 Markdown、PDF、HTML 与 Excel
-- 本地运行，/seo setup 自建隔离 Python 环境与无头浏览器
+- 覆盖 GEO/AEO：检测 Google AI Overviews、ChatGPT、Perplexity、Gemini 引用可能性
+- 报告输出 Markdown/PDF/HTML/Excel，本地运行不外传数据
+- 附带 Codex 插件清单，但子 agent 与 guard hooks 在 Codex 下不运行
 
 ## 适用场景
 
-- SEO 机构为客户批量做每周审计
-- 企业内部团队在评审前做二次检查含 AI 搜索
-- 自由顾问在初次通话中现场出审计分数
+- SEO 代理为每个客户做每周定期审计与变更监控
+- SaaS/电商内部 SEO 团队在评审前做二次检查
+- 自由顾问在首次沟通时现场跑审计并给出分数
 
 ## 场景标签
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `2d94a5f9f4bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `aa5d03910a18` · [字段定义](../../DATASET.md)*

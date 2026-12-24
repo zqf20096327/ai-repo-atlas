@@ -1,6 +1,6 @@
 # agentset-ai/agentset
 
-⭐ 2,140 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agentset-ai/agentset) · [官网](https://agentset.ai) · 组织维护
+⭐ 2,141 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agentset-ai/agentset) · [官网](https://agentset.ai) · 组织维护
 
 **开源 RAG 平台：为开发者提供构建、评估与部署 RAG 应用的端到端工具**
 

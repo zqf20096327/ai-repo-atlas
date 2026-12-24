@@ -1,6 +1,6 @@
 # lucidrains/rotary-embedding-torch
 
-⭐ 826 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lucidrains/rotary-embedding-torch) · 个人维护
+⭐ 827 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/lucidrains/rotary-embedding-torch) · 个人维护
 
 **PyTorch 开发者为 transformer 添加旋转位置编码的库**
 

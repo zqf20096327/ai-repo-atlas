@@ -1,6 +1,6 @@
 # m31527/OpenTeddy
 
-⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/m31527/OpenTeddy) · [官网](https://openteddy.net/) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m31527/OpenTeddy) · [官网](https://openteddy.net/) · 个人维护 · 中文 README
 
 **本地优先的开源桌面自动化 AI agent，经 Ollama 运行**
 

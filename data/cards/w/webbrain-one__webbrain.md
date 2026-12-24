@@ -1,10 +1,10 @@
 # webbrain-one/webbrain
 
-⭐ 1,936 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护
+⭐ 1,948 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/webbrain-one/webbrain) · [官网](https://webbrain.one) · 组织维护 · 中文 README
 
-**开源浏览器 AI Agent 扩展：在侧边栏对话、操作页面并执行多步工作流**
+**开源浏览器 AI 代理扩展：侧边栏对话页面与多步操作**
 
-WebBrain 是一款运行于 Chrome/Firefox/Edge 的浏览器扩展，把 AI Agent 放在标签页旁的侧边栏中：可读取当前页面（文本、表单、表格、PDF，经无障碍树）、回答问题，或在 Act 模式下点击、输入、导航、上传下载、填写表单，并支持最多 195 步的多步自主工具循环、Vision 截图坐标操作、计划审批、可复用工作流与定时任务。模型可自选：本地 llama.cpp/Ollama 等任意 OpenAI 兼容服务器、云 API 或免配置的托管默认模型，另提供桌面端 Companion 应用。
+WebBrain 是 Chrome/Firefox/Edge 浏览器扩展，在侧边栏内置 AI 代理：读取页面（经无障碍树，含 PDF）、回答提问，并可执行点击、输入、导航、填表等操作。提供 Ask/Act/Dev 三种权限模式与模型自动选模式（可 /ask /act /dev 手动指定），Act 模式可生成待批准计划并运行最多 195 步的自主工具循环。模型由用户选择：默认托管模型 WebBrain Compass 1.0、本地 OpenAI 兼容服务器（llama.cpp/Ollama/vLLM 等）、或大量云端 API。另有截图视觉模式、可复用工作流、定时任务、每标签页会话记忆。附视频下载（FreeSkillz）与桌面伴侣应用。安装走三家官方商店或源码加载。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@ WebBrain 是一款运行于 Chrome/Firefox/Edge 的浏览器扩展，把 AI Agen
 
 ## 能力要点
 
-- 三种权限模式（Ask 只读/Act 操作/Dev 页面编辑），按消息自动选择或 /ask /act /dev 手动指定
-- 164 张内置 provider 卡片，支持任意 OpenAI 兼容本地服务器（llama.cpp/Ollama/vLLM/LM Studio 等）
-- Vision 模式下仅发送屏幕变化部分，支持 retina 与浏览器缩放
-- token 感知的自动上下文压缩与保存的工作流复用/导出
+- Ask/Act/Dev 三模式控制代理权限，Act 可生成计划并经批准后执行
+- 多步自主工具循环（默认 130 步，上限 195 步）与 token 感知自动压缩
+- 165 个内置 provider 卡片，支持本地 OpenAI 兼容服务器与 WebGPU 选项
+- 视觉模式：以截图坐标点击/输入，仅回传屏幕变化部分
 
 ## 适用场景
 
-- 让 AI 总结当前页面或查找页内特定信息
-- 让 Agent 代为完成网页填表、导航、下载等多步操作
-- 对接本地模型在浏览器中做私有推理
-- 文献阅读辅助：论文操作、引用草稿（APA/MLA/BibTeX）、多来源对比
+- 总结当前页面、查找链接、理解 PDF 与论文
+- 让代理代为完成网页表单填写、下载、多步导航
+- 通过本地模型在离线环境下使用浏览器 AI 助手
+- 保存成功的任务流程并定时轮询页面条件
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `科研工具` · 领域:效率与自动化
+`浏览器自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  Open-source AI browser agent for chatting with pages, automating tasks, and running multi-step workflows with your 
 > L24: WebBrain is a web browser extension that puts an AI agent in a side panel next to
 > L26: type, and navigate its way through. It runs on the model you choose — a local
+> L207: - **Multi-step agent** — autonomous tool-use loop, configurable up to 195 steps
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `156051767368` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4e69f0912128` · [字段定义](../../DATASET.md)*

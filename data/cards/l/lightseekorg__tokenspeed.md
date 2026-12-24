@@ -1,10 +1,10 @@
 # lightseekorg/tokenspeed
 
-⭐ 3,126 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lightseekorg/tokenspeed) · [官网](https://lightseek.org/tokenspeed/) · 组织维护
+⭐ 3,137 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lightseekorg/tokenspeed) · [官网](https://lightseek.org/tokenspeed/) · 组织维护
 
-**面向 agentic 工作负载的 LLM 推理引擎**
+**面向 agentic 工作负载的开源 LLM 推理引擎**
 
-LightSeek 基金会维护的开源 LLM 推理引擎，定位服务生产环境的 agentic 工作负载。架构上由 C++ 控制平面（调度器，以有限状态机与编译期类型系统管理请求生命周期和 KV cache）与 Python 执行平面组成，内核通过可插拔的公共 API 与注册表提供，包括针对 Blackwell 的 MLA 实现；请求路径经 Rust 侧 SMG/Dynamo 驱动，无 Python。采用 MIT 许可，安装方式（nightly wheels/源码）指向入门指南，README 未直接给出命令。
+TokenSpeed 是由非营利 LightSeek Foundation 维护的开源 LLM 推理引擎，面向生产环境的 agentic 工作负载。架构上分离控制平面（C++ 有限状态机，编译期用类型系统保证请求生命周期与 KV 缓存安全）与执行平面（Python）；内核作为模块化子系统提供可移植 API、集中注册表与插件机制，支持异构加速器；请求路径经 Rust 驱动、无 Python。采用 MIT 单一许可，提供 nightly wheel 与源码安装途径，已加入 PyTorch Ecosystem。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ LightSeek 基金会维护的开源 LLM 推理引擎，定位服务生产环境�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- C++ 控制平面与 Python 执行平面分离，调度以有限状态机实现
-- 可插拔内核子系统：公共 API、集中注册表与异构加速器插件机制
-- Rust 入口经 msgpack 驱动引擎，请求路径无 Python
-- 已加入 PyTorch Ecosystem Landscape
+- 控制平面（C++ 状态机）与执行平面（Python）分离架构
+- 可插拔分层内核系统，含 Blackwell 上的 MLA 实现
+- 请求路径无 Python，由 Rust 经 msg wire 驱动
+- MIT 许可，由非营利基金会维护
 
 ## 适用场景
 
-- 为生产环境的 agentic 应用部署 LLM 推理服务
-- 在 NVIDIA/AMD 加速器上运行大型 MoE 模型推理
-- 需要可复用 KV cache 调度的长会话服务
+- 生产环境部署 agentic 工作负载的 LLM 推理服务
+- 在 NVIDIA/AMD 加速器上运行 Kimi、GLM、Qwen 等模型的推理
+- 需要内核级定制与插件扩展的推理引擎二次开发
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ LightSeek 基金会维护的开源 LLM 推理引擎，定位服务生产环境�
 
 > L7: TokenSpeed is a speed-of-light LLM inference engine designed for **agentic workloads**, with TensorRT-LLM-level perf
 > L24: > TokenSpeed is an open source LLM inference engine and the first to separate the control plane from the execution 
-> L28: More importantly, TokenSpeed is the **Switzerland** of open-source LLM inference engines: neutral because it's back
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d7de664bd9cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2d8396eb3faf` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # shootthesound/Fizgig
 
-⭐ 912 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
+⭐ 914 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
 
-**消费级 GPU 上的 LoRA 训练微调工作室：训练、修复与提取**
+**消费级 GPU 上的 LoRA 训练与微调工作室，支持图像/视频/音乐模型**
 
-面向图像、视频与音乐生成模型的训练工作台，支持对多款开源模型进行 LoRA/LoKR 训练与全量微调，官方标注最低可在 8 GB 显存的消费级 GPU 上运行。功能覆盖数据集准备、自动打标、训练预览、按 epoch 挑选 LoRA、损坏 LoRA 的无重训修复、性能剖析与 LoRA 提取，并提供 Studio 生成界面。支持本地 Windows/Linux 安装，也可通过 RunPod 租用硬件一键部署而无需本地安装。
+面向消费级 GPU（最低 8 GB）的训练工作台，对 Klein 9B、Krea 2、MiniMax H3、Qwen Image 2.1、Z-Image Turbo、SDXL、Anima、ACE-Step 等模型提供 LoRA/LoKR 训练与全量微调，并覆盖修 LoRA、按 epoch 挑选、Profiler、masked training、打标、量化 int8 加载与 block swap 等配套功能。本地安装外，可通过 RunPod 一键租用 GPU 部署（建议 300 GB 磁盘），并支持 AMD 显卡与 Stream Deck/手机作为控制端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 对多款图像/视频/音乐模型提供 LoRA、LoKR 训练与全量微调预设
-- 损坏 LoRA 的无重训修复与 LoRA/LoKR 提取工具
-- 自动打标（可保存指令并按图修正既有标注）与训练样本预览
-- 支持 RunPod 一键部署及 AMD 显卡（MIOpen）训练路径
+- 支持十余个图像/视频/音乐模型的 LoRA、LoKR 与全量微调
+- 消费级 GPU 训练，最低 8 GB 显存，含 int8 转换与 block swap
+- LoRA 修复、Profiler、LoRA Royale、masked training 等工作台工具
+- 支持 AMD 显卡与 RunPod 一键云部署
 
 ## 适用场景
 
-- 用自己的照片或素材训练人物/风格 LoRA
-- 在低显存消费级 GPU 上微调开源图像模型
-- 修复训练失败的 LoRA 并对比各 epoch 效果
-- 租用云 GPU 完成大型模型的完整微调
+- 在本地消费级显卡上训练自己的图片/视频/声音 LoRA
+- 修复已损坏或效果不佳的现有 LoRA
+- 无 GPU 时在 RunPod 租用硬件一键部署训练环境
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3:  Fine-tune base models on consumer GPUs — down to 8 GB. Fix broken LoRAs without retraining. Find the best epoch by 
 > L4:  A train · fine-tune · repair · explore workbench built end-to-end for Flux 2 Klein 9B , Flux 3 Image Klein , Fibo 2
-> L8:  Jump to the install instructions
+> L13:  No GPU, or want a bigger one? Fizgig runs on rented hardware — one click, nothing to install.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `aaccb6584a93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3c182529047b` · [字段定义](../../DATASET.md)*

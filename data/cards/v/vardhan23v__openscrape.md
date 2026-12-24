@@ -1,6 +1,6 @@
 # vardhan23v/openscrape
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vardhan23v/openscrape) · [官网](https://openscrape-two.vercel.app) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vardhan23v/openscrape) · [官网](https://openscrape-two.vercel.app) · 个人维护
 
 **给 AI agent 提供本地网页抓取的 MCP 服务器**
 

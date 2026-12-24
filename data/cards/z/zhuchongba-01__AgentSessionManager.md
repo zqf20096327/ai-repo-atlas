@@ -1,6 +1,6 @@
 # zhuchongba-01/AgentSessionManager
 
-⭐ 28 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://www.wallpaper26.top/) · 个人维护 · 中文 README
+⭐ 29 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuchongba-01/AgentSessionManager) · [官网](https://www.wallpaper26.top/) · 个人维护 · 中文 README
 
 **为本地编码 Agent 用户提供会话浏览、检索与安全清理的桌面工具**
 

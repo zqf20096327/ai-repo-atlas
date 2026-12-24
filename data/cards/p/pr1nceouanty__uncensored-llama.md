@@ -1,6 +1,6 @@
 # pr1nceouanty/uncensored-llama
 
-⭐ 52 · 推送 2026-12-21 · [GitHub](https://github.com/pr1nceouanty/uncensored-llama) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 API 提供无审查/abliterated 模型的服务，供直接调用生成**
 

@@ -1,6 +1,6 @@
 # Davidyz/codecompanion-dap.nvim
 
-⭐ 12 · Lua · MIT · 推送 2025-12-28 · [GitHub](https://github.com/Davidyz/codecompanion-dap.nvim) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 codecompanion.nvim 中的 LLM 操作 nvim-dap 调试会话的 Neovim 扩展**
 
@@ -11,7 +11,7 @@ codecompanion.nvim 的扩展插件，在 nvim-dap 调试会话与 LLM 聊天缓�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

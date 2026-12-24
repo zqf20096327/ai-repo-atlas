@@ -1,6 +1,6 @@
 # MuLiuSaMa/MeowCode
 
-⭐ 88 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/MuLiuSaMa/MeowCode) · [官网](https://meowcode.cn) · 个人维护 · 中文 README
+⭐ 90 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/MuLiuSaMa/MeowCode) · [官网](https://meowcode.cn) · 个人维护 · 中文 README
 
 **可自由编辑架构的本地编程 Agent 桌面应用**
 

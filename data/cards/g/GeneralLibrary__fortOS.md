@@ -1,6 +1,6 @@
 # GeneralLibrary/fortOS
 
-⭐ 26 · C# · GPL-3.0 · 推送 2026-08-29 · [GitHub](https://github.com/GeneralLibrary/fortOS) · [官网](https://fortos.justerzhu.cn) · 组织维护
+⭐ 27 · C# · GPL-3.0 · 推送 2026-08-29 · [GitHub](https://github.com/GeneralLibrary/fortOS) · [官网](https://fortos.justerzhu.cn) · 组织维护
 
 **基于 .NET 10 的安全优先 Linux NAS 操作系统**
 

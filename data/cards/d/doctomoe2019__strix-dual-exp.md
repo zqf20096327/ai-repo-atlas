@@ -1,6 +1,6 @@
 # doctomoe2019/strix-dual-exp
 
-⭐ 17 · C · MIT · 推送 2026-11-07 · [GitHub](https://github.com/doctomoe2019/strix-dual-exp) · 个人维护
+⭐ 17 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/doctomoe2019/strix-dual-exp) · 个人维护
 
 **双 AMD Strix Halo 主机经 USB4v2 做张量并行 LLM 推理的实验仓库**
 

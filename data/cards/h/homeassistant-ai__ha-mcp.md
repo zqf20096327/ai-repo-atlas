@@ -1,10 +1,10 @@
 # homeassistant-ai/ha-mcp
 
-⭐ 8,552 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
+⭐ 8,557 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/homeassistant-ai/ha-mcp) · [官网](https://homeassistant-ai.github.io/ha-mcp/) · 组织维护
 
-**让 AI 助手通过 MCP 管理与自动化 Home Assistant 的服务器**
+**MCP 服务器：让 Claude/ChatGPT 等 AI 助手配置和自动化 Home Assistant**
 
-为 Home Assistant 提供 MCP 服务器的集成组件：内置 86 个工具，AI 客户端（Claude、ChatGPT、Cursor 等）通过连接 URL 接入后，可用自然语言创建自动化、编辑仪表盘、调试执行轨迹。推荐以 HA-MCP 集成方式经内置 Marketplace 安装，在 Home Assistant 进程内运行；另提供 app（add-on）、Docker、PyPI/uvx 等独立运行方式，支持本地端口与 webhook 远程接入，远程访问可经 Nabu Casa、Webhook Proxy 或 OpenAI Tunnel。要求 Home Assistant Core 2026.12.1+，同一实例仅支持运行一个服务器。
+为 Home Assistant 提供 MCP 服务器，暴露 84 个工具，使 Claude、ChatGPT 等 MCP 客户端能以自然语言创建自动化、编辑 Lovelace 面板、读取执行轨迹排查自动化问题。推荐安装方式是内置 Marketplace 的 HA-MCP integration，进程内运行，支持 HA OS/Supervised/Container/Core 全部安装类型；另提供 app (add-on)、Docker、PyPI/uvx 等独立部署方式，支持 Nabu Casa、Webhook Proxy、Cloudflare Tunnel 等远程访问，以及 OIDC 认证。需 Home Assistant 2026.12.1 或更新版本；本地 stdio 方式已弃用。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 86 个工具供 AI 客户端调用，覆盖自动化创建、仪表盘编辑与调试
-- 通过 Home Assistant 内置 Marketplace 安装，支持 OS/Supervised/Container/Core 全部安装类型
-- 多种安装形态：in-process 集成、app（add-on）、Docker、PyPI/uvx
-- Setup Wizard 为 15+ 客户端生成配置，支持 OIDC 认证与远程访问（Nabu Casa/Webhook Proxy/OpenAI Tunnel）
+- 84 个 MCP 工具供 AI 客户端调用
+- Marketplace integration 进程内运行，覆盖全部 HA 安装类型
+- Setup Wizard 支持 15+ 客户端的配置生成
+- 支持 webhook、本地端口、OIDC 多种接入与认证方式
 
 ## 适用场景
 
-- 用自然语言让 Claude 创建或修改 Home Assistant 自动化
-- 让 AI 帮忙排查自动化不触发的执行轨迹问题
-- 在无公网 IP 的环境下通过隧道把本地 HA 接入 ChatGPT 连接器
+- 用对话让 AI 创建和修改 Home Assistant 自动化
+- 让 AI 分析自动化执行轨迹并排查故障
+- 在 Lovelace 面板中让 AI 添加卡片
+- 通过远程访问让外部 AI 客户端连接家中的 HA 实例
 
 ## 场景标签
 
- · 领域:智能家居/AI 接入基础设施
+ · 领域:智能家居/AI 客户端接入
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4fbcfd801e2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6238f057a8a2` · [字段定义](../../DATASET.md)*

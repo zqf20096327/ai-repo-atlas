@@ -1,6 +1,6 @@
 # tongchen126/LiteNPU
 
-⭐ 112 · Python · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
+⭐ 113 · Python · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/tongchen126/LiteNPU) · 个人维护
 
 **开源端到端 NPU 设计：量化模型编译部署到 FPGA 加速器**
 

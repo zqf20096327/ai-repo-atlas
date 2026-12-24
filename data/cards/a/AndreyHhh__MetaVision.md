@@ -1,6 +1,6 @@
 # AndreyHhh/MetaVision
 
-⭐ 77 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndreyHhh/MetaVision) · [官网](https://lycurg.com/page_soft_MetaVisionAI_start.htm) · 组织维护
+⭐ 78 · Java · MIT · 推送 2026-12-04 · [GitHub](https://github.com/AndreyHhh/MetaVision) · [官网](https://lycurg.com/page_soft_MetaVisionAI_start.htm) · 组织维护
 
 **内嵌桌面的 1C AI 代理：读取配置后写代码、审计与改 СКД**
 

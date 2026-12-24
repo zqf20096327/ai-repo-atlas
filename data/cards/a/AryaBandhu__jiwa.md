@@ -1,6 +1,6 @@
 # AryaBandhu/jiwa
 
-⭐ 459 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
+⭐ 480 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
 
 **用印地/英文语音控制 Windows 和 Mac 桌面的开源助手**
 

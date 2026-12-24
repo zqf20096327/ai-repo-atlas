@@ -1,6 +1,6 @@
 # noumena-labs/Sipp
 
-⭐ 132 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/noumena-labs/Sipp) · [官网](https://www.sipp.sh) · 组织维护 · 中文 README
+⭐ 133 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/noumena-labs/Sipp) · [官网](https://www.sipp.sh) · 组织维护 · 中文 README
 
 **面向 Web/桌面/边缘的 GGUF 推理运行时与统一 SDK**
 

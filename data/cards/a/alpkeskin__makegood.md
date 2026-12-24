@@ -1,6 +1,6 @@
 # alpkeskin/makegood
 
-⭐ 4 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/alpkeskin/makegood) · [官网](https://www.alpkeskin.com/writing/ai-agent-api-call-dies-halfway) · 个人维护
+⭐ 7 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/alpkeskin/makegood) · [官网](https://www.alpkeskin.com/writing/ai-agent-api-call-dies-halfway) · 个人维护
 
 **为 AI agent 的外部操作提供事务、补偿与审批的自托管服务器**
 

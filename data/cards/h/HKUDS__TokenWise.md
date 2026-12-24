@@ -1,10 +1,10 @@
 # HKUDS/TokenWise
 
-⭐ 2,310 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
+⭐ 2,309 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**给 AI 编码代理做上下文精简，节省 token 的插件工具**
+**为 AI 编码 agent 裁剪上下文的 token 节省工具**
 
-面向已在使用编码代理的开发者的上下文优化工具：在工具输出进入模型前做裁剪过滤、去重重复读文件，并提供可回溯被裁剪内容的压缩与记忆机制；通过学习真实工作流生成自定义精简规则，并统计每次响应与累计的 token 节省量。以 drop-in 方式接入 9 个代理（Claude Code、Codex、GitHub Copilot CLI 等）及任意 shell，MIT 许可，macOS/Linux 可用，数据保存在本机。
+TokenWise 是一个接入现有编码 agent 的上下文优化工具：在工具输出进入模型前裁剪冗余内容，保留任务关键信息，并支持从被裁剪的原文中召回；可从真实工作流中学习过滤规则，跨 agent 复用策略。以插件形式适配 Claude Code、Codex、OpenCode、pi 等 9 个 agent 及任意 shell，实时显示每次响应的 token 节省量。基于 Node.js 22 与 pnpm 构建，仅在 macOS 与 Linux 可用；不同 agent 的集成深度存在差异。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 接入 9 个代理与任意 shell，drop-in 使用无需配置
-- 可回溯的压缩机制（tokenwise recall 取回原始内容）
-- 从工作流学习精简规则（tokenwise teach/learn/rules）
-- 实时展示每次响应的节省 token 与百分比
+- 以插件形式接入 9 个 agent 与任意 shell
+- 被裁剪的原文可按 ID 召回并支持日志内搜索
+- 从真实工作流学习过滤规则，跨 agent 共享
+- 实时统计每次响应与累计的 token 节省量
 
 ## 适用场景
 
-- 为使用 Claude Code/Codex 等代理的日常编码任务降低 token 消耗
-- 大型多模块代码库的长周期软件工程中控制上下文成本
-- 长文档深度问答场景中精简历史上下文
+- 在大型多模块代码库上运行长周期 agent 任务时降低 token 消耗
+- 对长文档问答场景压缩上下文
+- 统计并查看团队使用 agent 的 token 节省报表
 
 ## 场景标签
 
- · 领域:AI 代理工具链/开发效率
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L61: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L159: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L62: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L160: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L50: - ✂️ **Read less. Keep what matters.**
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c574f3a779eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `96374fb54d69` · [字段定义](../../DATASET.md)*

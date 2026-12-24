@@ -1,6 +1,6 @@
 # songth1ef/awesome-100x-prompts
 
-⭐ 8 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/songth1ef/awesome-100x-prompts) · 个人维护 · 中文 README
+⭐ 9 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/songth1ef/awesome-100x-prompts) · 个人维护 · 中文 README
 
 **面向编码 agent 的 100x 提示词策展清单**
 

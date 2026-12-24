@@ -1,6 +1,6 @@
 # microsoft/FreeHand
 
-⭐ 14,379 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
+⭐ 14,527 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
 
 **面向 frontier 模型的极简 agent harness：一个 bash 工具加自管上下文**
 

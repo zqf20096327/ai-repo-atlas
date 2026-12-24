@@ -1,6 +1,6 @@
 # AbhishekLabs6585/supabase-vector
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/AbhishekLabs6585/supabase-vector) · [官网](https://abhisheklabs6585.github.io/supabase-vector/) · 个人维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AbhishekLabs6585/supabase-vector) · [官网](https://abhisheklabs6585.github.io/supabase-vector/) · 个人维护
 
 **面向 AI 应用开发者的 Supabase/pgvector 向量检索参考工具包**
 

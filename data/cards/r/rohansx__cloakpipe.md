@@ -1,6 +1,6 @@
 # rohansx/cloakpipe
 
-⭐ 53 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rohansx/cloakpipe) · [官网](https://cloakpipe.co) · 个人维护
+⭐ 53 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rohansx/cloakpipe) · [官网](https://cloakpipe.co) · 个人维护
 
 **给 agent 开发者的自托管工具调用门禁与审计层**
 

@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 77 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 组织维护
+⭐ 78 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 组织维护
 
 **在 NVIDIA Blackwell 上本地运行 Qwen4-35B-A3B NVFP4 的推理配方与配置**
 

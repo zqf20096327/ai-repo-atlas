@@ -1,6 +1,6 @@
 # Unstructured-IO/unstructured-inference
 
-⭐ 212 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Unstructured-IO/unstructured-inference) · 组织维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Unstructured-IO/unstructured-inference) · 组织维护
 
 **为开发者提供文档版面解析模型的推理代码库**
 

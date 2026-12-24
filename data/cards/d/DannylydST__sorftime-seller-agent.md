@@ -1,6 +1,6 @@
 # DannylydST/sorftime-seller-agent
 
-⭐ 58 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
+⭐ 59 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/DannylydST/sorftime-seller-agent) · [官网](https://open-intl.sorftime.com/?tag=REFOTllWSVA~) · 个人维护 · 中文 README
 
 **跨境电商卖家的 MCP 数据服务器：147 个工具做多平台选品与竞品分析**
 

@@ -1,6 +1,6 @@
 # ko-itbuddy/anchorwiki
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ko-itbuddy/anchorwiki) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ko-itbuddy/anchorwiki) · 个人维护 · 中文 README
 
 **为 Claude Code 等 AI 代理提供答案锚定源码的本地知识库**
 

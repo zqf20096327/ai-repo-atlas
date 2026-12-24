@@ -1,10 +1,10 @@
 # cloudflare/agents
 
-⭐ 6,311 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cloudflare/agents) · [官网](https://developers.cloudflare.com/agents/) · 组织维护
+⭐ 6,318 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cloudflare/agents) · [官网](https://developers.cloudflare.com/agents/) · 组织维护
 
-**在 Cloudflare Durable Objects 上构建与部署 AI Agent 的 SDK**
+**开发者在 Cloudflare 上构建和部署 AI Agents 的 SDK**
 
-面向在 Cloudflare 平台开发 Agent 应用的 TypeScript 开发者，提供持久化、有状态的 Agent 执行环境：每个 Agent 基于 Durable Objects，拥有独立状态与存储，空闲休眠、按需唤醒。内置状态同步到客户端、类型安全 RPC、子 Agent 组合、定时任务、WebSocket、AI 聊天（消息持久化与可恢复流式）、MCP 服务端/客户端、语音（STT/TTS/VAD）、多步工作流含人工审批、浏览器端 Agent、沙箱执行等能力。以 npm 包分发，附 30+ 示例工程。
+基于 Cloudflare Durable Objects 的 SDK，提供持久化、有状态、可休眠的 Agent 运行环境，每个 Agent 拥有独立状态、存储与生命周期。内置持久化状态同步、类型安全 RPC、子 Agent 组合、定时任务、WebSocket、AI 聊天、MCP 服务端/客户端、多步工作流、语音管线、浏览器内 Agent、沙箱执行与可观测性等能力。以 npm 包分发，附 30+ 自包含示例，需 Node 24+ 参与开发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 基于 Durable Objects 的持久有状态 Agent，空闲休眠、按需唤醒
-- 内置 MCP 服务端/客户端与 WebMCP 浏览器桥接
-- 语音管线：连续 STT、流式 TTS、VAD 与打断处理
-- Code Mode：LLM 生成可执行 TypeScript 调用工具，附沙箱执行
+- 基于 Durable Objects 的持久化有状态 Agent 运行环境，空闲休眠按需唤醒
+- MCP 服务端/客户端与 WebMCP 浏览器桥接
+- 语音管线（STT/TTS/VAD）与浏览器内 Agent（agents/browser）
+- Code Mode：LLM 生成可执行 TypeScript 调用工具
 
 ## 适用场景
 
-- 为每个用户或会话部署独立的有状态聊天 Agent
-- 构建带 MCP 服务端/客户端的 Agent 工具生态
-- 开发含人工审批环节的多步工作流
-- 在浏览器标签页内运行 Agent 并暴露本地工具
+- 为每个用户/会话部署独立的有状态 AI 助手
+- 构建支持 MCP 的 Agent 服务端或客户端
+- 搭建带人工审批的多步 Agent 工作流
+- 开发实时语音 Agent 应用
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L8: Agents are persistent, stateful execution environments for agentic workloads, powered by Cloudflare Durable Objects.
-> L64: |**MCP**|Act as MCP servers or connect as MCP clients (HTTP, SSE, RPC, elicitation)|
 > L82: |`agents`|Core SDK — Agents, routing, Voice, Channels, scheduling, MCP, workflows, x402, browser agents|
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a91e24482a8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7ccf0932e7ce` · [字段定义](../../DATASET.md)*

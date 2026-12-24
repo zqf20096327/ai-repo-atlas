@@ -1,6 +1,6 @@
 # godisego/Way-of-Heaven-Agent
 
-⭐ 37 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/godisego/Way-of-Heaven-Agent) · [官网](https://tiandaoagent.bbroot.com) · 个人维护 · 中文 README
+⭐ 38 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/godisego/Way-of-Heaven-Agent) · [官网](https://tiandaoagent.bbroot.com) · 个人维护 · 中文 README
 
 **学习 AI Agent 的零框架实践场：手写 RAG 与工具循环，兼学八字命理**
 

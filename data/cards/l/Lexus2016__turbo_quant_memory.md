@@ -1,6 +1,6 @@
 # Lexus2016/turbo_quant_memory
 
-⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lexus2016/turbo_quant_memory) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lexus2016/turbo_quant_memory) · [官网](https://murable.page/p/neocognition-stroyt-swm-yz-karty-po-znanyy-byznesa-y-navykov-c3488d1e44/) · 个人维护
 
 **给 AI 编码 agent 的本地优先 MCP 记忆服务器**
 

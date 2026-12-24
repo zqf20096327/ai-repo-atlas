@@ -1,6 +1,6 @@
 # joshuaswarren/omarchy-cluster
 
-⭐ 31 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
 **把一个本地模型拆到多台 Mac/Linux 机器上，合成一个 OpenAI 兼容端点**
 

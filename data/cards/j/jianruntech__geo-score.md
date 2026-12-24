@@ -1,6 +1,6 @@
 # jianruntech/geo-score
 
-⭐ 38 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jianruntech/geo-score) · [官网](https://geo-score.dev) · 组织维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/jianruntech/geo-score) · [官网](https://geo-score.dev) · 组织维护 · 中文 README
 
 **检测网站能否被 AI 答案引擎引用的评分与追踪 CLI**
 

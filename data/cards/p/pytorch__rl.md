@@ -1,6 +1,6 @@
 # pytorch/rl
 
-⭐ 3,666 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pytorch/rl) · [官网](https://pytorch.org/rl) · 组织维护
+⭐ 3,669 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pytorch/rl) · [官网](https://pytorch.org/rl) · 组织维护
 
 **面向 RL 研究者的模块化 PyTorch 强化学习库**
 

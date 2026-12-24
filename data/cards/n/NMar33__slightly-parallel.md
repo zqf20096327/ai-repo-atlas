@@ -1,6 +1,6 @@
 # NMar33/slightly-parallel
 
-⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
 
 **自托管的 coding agent 项目管理面板：多项目任务与上下文管理**
 

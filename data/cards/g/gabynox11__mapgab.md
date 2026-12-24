@@ -1,6 +1,6 @@
 # gabynox11/mapgab
 
-⭐ 5 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
+⭐ 6 · Python · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/gabynox11/mapgab) · 个人维护
 
 **面向 ECU 调校人员的本地 AI 发动机地图分析工作台**
 

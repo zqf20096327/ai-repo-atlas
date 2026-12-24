@@ -1,6 +1,6 @@
 # lucianoon/llm-course
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/lucianoon/llm-course) · 个人维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lucianoon/llm-course) · 个人维护
 
 **葡萄牙语 LLM 工程课程：从零到生产的可复现实验**
 

@@ -1,6 +1,6 @@
 # ayse1847/cherry-audio-six-voice-poly
 
-⭐ 48 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ayse1847/cherry-audio-six-voice-poly) · [官网](https://ayse1847.github.io/cherry-audio-six-voice-poly/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ayse1847/cherry-audio-six-voice-poly) · [官网](https://ayse1847.github.io/cherry-audio-six-voice-poly/) · 个人维护
 
 **面向 Windows 音乐人的模拟复音合成器插件参考页**
 

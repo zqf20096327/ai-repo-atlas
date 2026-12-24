@@ -1,6 +1,6 @@
 # zyvo9/ZYVO-AI
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/zyvo9/ZYVO-AI) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zyvo9/ZYVO-AI) · 个人维护
 
 **手机 Termux 上零配置运行的 AI 编码 CLI 助手**
 

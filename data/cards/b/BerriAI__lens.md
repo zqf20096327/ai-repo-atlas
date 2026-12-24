@@ -1,6 +1,6 @@
 # BerriAI/lens
 
-⭐ 115 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/BerriAI/lens) · 组织维护
+⭐ 116 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BerriAI/lens) · 组织维护
 
 **AI agent 运行追踪与调查平台，可独立运行或嵌入 LiteLLM**
 

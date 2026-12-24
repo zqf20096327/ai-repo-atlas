@@ -1,6 +1,6 @@
 # genesisinteractive/Spark-TTS-Unity
 
-⭐ 43 · C# · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/genesisinteractive/Spark-TTS-Unity) · 组织维护
+⭐ 44 · C# · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/genesisinteractive/Spark-TTS-Unity) · 组织维护
 
 **在 Unity 中离线运行 Spark-TTS 语音合成的 C# 包**
 

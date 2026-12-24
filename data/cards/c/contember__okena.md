@@ -1,6 +1,6 @@
 # contember/okena
 
-⭐ 110 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
+⭐ 110 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/contember/okena) · [官网](https://www.okena.dev) · 组织维护
 
 **面向开发者的 Rust 原生终端复用器，含工作区与 AI 工具集成**
 

@@ -1,6 +1,6 @@
 # Fincept-Corporation/FinceptTerminal
 
-⭐ 35,047 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) · [官网](https://fincept.in) · 组织维护
+⭐ 35,067 · C++ · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Fincept-Corporation/FinceptTerminal) · [官网](https://fincept.in) · 组织维护
 
 **开源 C++ 金融终端：行情分析、投研、交易与 AI agent**
 

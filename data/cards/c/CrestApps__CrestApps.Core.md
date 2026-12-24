@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.Core
 
-⭐ 15 · C# · 推送 2026-12-23 · [GitHub](https://github.com/CrestApps/CrestApps.Core) · [官网](https://core.crestapps.com) · 个人维护
+⭐ 15 · C# · 推送 2026-12-24 · [GitHub](https://github.com/CrestApps/CrestApps.Core) · [官网](https://core.crestapps.com) · 个人维护
 
 **.NET 的组合式 AI 应用与管理框架：聊天、Agent、RAG、MCP、A2A 构建块**
 

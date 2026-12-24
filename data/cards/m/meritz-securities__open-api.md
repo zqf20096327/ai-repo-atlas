@@ -1,6 +1,6 @@
 # meritz-securities/open-api
 
-⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/meritz-securities/open-api) · [官网](https://openapi.imeritz.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/meritz-securities/open-api) · [官网](https://openapi.imeritz.com) · 组织维护
 
 **韩国 Meritz 证券 Open API 的 Python 调用示例集与本地策略回测工具**
 

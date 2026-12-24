@@ -1,6 +1,6 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护
 
 **开源文档解析与 IDP 库：为 LLM 提供带引用框的 PDF/扫描件提取**
 

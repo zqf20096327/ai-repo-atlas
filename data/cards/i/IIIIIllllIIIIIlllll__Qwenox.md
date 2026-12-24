@@ -1,6 +1,6 @@
 # IIIIIllllIIIIIlllll/Qwenox
 
-⭐ 173 · C++ · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/IIIIIllllIIIIIlllll/Qwenox) · 个人维护 · 中文 README
+⭐ 174 · C++ · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/IIIIIllllIIIIIlllll/Qwenox) · 个人维护 · 中文 README
 
 **为 AMD Strix Halo APU 定制的本地 LLM 推理引擎**
 

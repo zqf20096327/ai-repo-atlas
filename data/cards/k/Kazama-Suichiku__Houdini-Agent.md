@@ -1,6 +1,6 @@
 # Kazama-Suichiku/Houdini-Agent
 
-⭐ 386 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
+⭐ 387 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
 
 **在 Houdini/UE 内按自然语言搭建节点网络的 AI agent**
 

@@ -1,6 +1,6 @@
 # Nevern1y/Basalt-Ampere-Next
 
-⭐ 8 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
+⭐ 15 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
 
 **RTX 30 系显卡本地运行超显存 MoE 模型的推理引擎**
 

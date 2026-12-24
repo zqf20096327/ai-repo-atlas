@@ -1,6 +1,6 @@
 # gitmoot/gitmoot
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gitmoot/gitmoot) · [官网](https://gitmoot.io/) · 个人维护
+⭐ 24 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gitmoot/gitmoot) · [官网](https://gitmoot.io/) · 个人维护
 
 **本地运行多个 AI 编码代理的团队式编排工具**
 

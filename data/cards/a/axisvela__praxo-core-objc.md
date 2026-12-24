@@ -1,6 +1,6 @@
 # axisvela/praxo-core-objc
 
-⭐ 4 · Objective-C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-objc) · [官网](https://axisvela.github.io/praxo-core/languages/objc/) · 组织维护
+⭐ 4 · Objective-C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-objc) · [官网](https://axisvela.github.io/praxo-core/languages/objc/) · 组织维护
 
 **Objective-C 可嵌入 AI agent 框架，提供策略/工具/事件/检查点**
 

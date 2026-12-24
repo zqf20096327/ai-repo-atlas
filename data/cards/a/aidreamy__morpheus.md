@@ -1,6 +1,6 @@
 # aidreamy/morpheus
 
-⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/aidreamy/morpheus) · [官网](https://morpheus.aidreamy.com) · 个人维护
+⭐ 20 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/aidreamy/morpheus) · [官网](https://morpheus.aidreamy.com) · 个人维护
 
 **终端内多 agent 编排工作区，统一运行多个编码 agent**
 

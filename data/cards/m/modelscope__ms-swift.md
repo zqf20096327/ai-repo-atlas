@@ -1,10 +1,10 @@
 # modelscope/ms-swift
 
-⭐ 16,360 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://modelscope.github.io/ms-swift-space/en/) · 组织维护 · 中文 README
+⭐ 16,366 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/modelscope/ms-swift) · [官网](https://modelscope.github.io/ms-swift-space/en/) · 组织维护 · 中文 README
 
-**ModelScope 的 LLM/多模态模型微调训练框架**
+**ModelScope 的 LLM 训练框架：微调与后训练千余种模型**
 
-ms-swift 是 ModelScope 社区的文本与多模态模型训练框架，覆盖 600+ 纯文本模型与 400+ 多模态模型的 CPT/SFT/偏好对齐/在线 RL 训练。通过 --backend 在 transformers 与 Megatron 后端间切换，CLI 配置 TP/PP/CP/EP 分布式并行；提供 swift.dev Python API 编写自定义训练循环；--mode remote 可连接 twinkle-server 在无本地 GPU 情况下训练。包内同时提供 v4（稳定）与 v5（开发线）两套 CLI，经 USE_SWIFT_V5 环境变量切换。
+ms-swift 是 ModelScope 社区面向文本与多模态模型的训练框架，覆盖 600+ 文本模型与 400+ 多模态模型。提供 CLI 与 Python API（swift.dev）两条路径，支持 transformers 与 Megatron 双后端及 TP/PP/CP/EP/VPP 并行配置；训练算法涵盖 SFT、LoRA、DPO/KTO 等偏好学习、GRPO/PPO/GKD 等在线 RL 与蒸馏，以及带沙箱的 Agentic RL。内置 150+ 数据集格式，可经 vLLM/SGLang 推理、导出量化模型并推送至 ModelScope/Hugging Face。v5 引入本地/Ray/remote 三种执行模式与 TrainBench WebUI，并提供 v4 兼容 CLI。
 
 ## 筛选速览
 
@@ -26,17 +26,17 @@ ms-swift 是 ModelScope 社区的文本与多模态模型训练框架，覆盖 6
 
 ## 能力要点
 
-- 600+ 纯文本与 400+ 多模态模型的 SFT/DPO/GRPO 训练支持
-- transformers 与 Megatron 双后端，CLI 配置 TP/PP/CP/EP/VPP 并行
-- 在线 RL（GRPO/PPO/GKD 等）含异步采样与多轮工具调用沙箱
-- 支持 GPTQ/AWQ/FP8/BNB 量化导出与 OpenAI 兼容端点部署
+- 600+ 文本模型与 400+ 多模态模型支持，含 Qwen、DeepSeek、GLM、Kimi 系列
+- transformers 与 Megatron 双后端，CLI 配置分布式并行训练
+- SFT/LoRA/RLHF/GRPO/Agentic RL 等训练算法，150+ 内置数据集
+- TrainBench WebUI 管理训练任务并支持 AutoResearch
 
 ## 适用场景
 
-- 对 Qwen、DeepSeek 等开源模型做 LoRA 或全参数微调
-- 运行 GRPO/PPO 在线强化学习与蒸馏训练流程
-- 无本地 GPU 时连接远程服务器执行训练任务
-- 训练后导出量化模型并部署推理服务
+- 用 LoRA 或全参数微调自有模型并部署 OpenAI 兼容接口
+- 在单卡或多节点集群上跑 GRPO/PPO 强化学习训练
+- 训练多模态模型的 embedding 或 reranker 任务
+- 无本地 GPU 时通过 remote 模式连接远程服务训练
 
 ## 场景标签
 
@@ -46,7 +46,6 @@ ms-swift 是 ModelScope 社区的文本与多模态模型训练框架，覆盖 6
 
 > L19: **ms-swift** is ModelScope's training framework for text-only and multimodal models. It supports **600+ text-only m
 > L22: - **Configure distributed training from the CLI.** Select the transformers or Megatron backend with `--backend` and
-> L25: - **Run online RL and distillation.** GRPO and its variants (DAPO / GSPO / CISPO / CHORD / DRO), PPO, RFT and GKD s
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `412fb534b456` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7d572a52be7f` · [字段定义](../../DATASET.md)*

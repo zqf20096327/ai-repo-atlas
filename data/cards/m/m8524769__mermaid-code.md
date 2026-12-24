@@ -1,6 +1,6 @@
 # m8524769/mermaid-code
 
-⭐ 22 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
+⭐ 22 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
 
 **面向 AI 工作流的桌面 Mermaid 图表编辑器**
 

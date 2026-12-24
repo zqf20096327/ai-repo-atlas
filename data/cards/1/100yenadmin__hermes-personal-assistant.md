@@ -1,6 +1,6 @@
 # 100yenadmin/hermes-personal-assistant
 
-⭐ 405 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
+⭐ 404 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
 **Hermes agent 的个人助理插件：代填表单停在最后一步等确认**
 

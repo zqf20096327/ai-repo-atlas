@@ -1,6 +1,6 @@
 # wzc520pyfm/open-intelligent-ui
 
-⭐ 999 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
+⭐ 1,455 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wzc520pyfm/open-intelligent-ui) · [官网](https://open-intelligent-ui.pages.dev) · 个人维护 · 中文 README
 
 **开发者框架：LLM 基于设计文档流式生成实时 UI**
 

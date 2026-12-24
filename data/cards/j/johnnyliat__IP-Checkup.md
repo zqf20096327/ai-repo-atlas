@@ -1,6 +1,6 @@
 # johnnyliat/IP-Checkup
 
-⭐ 25 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/johnnyliat/IP-Checkup) · 个人维护 · 中文 README
+⭐ 41 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/johnnyliat/IP-Checkup) · [官网](https://johnnyliat.github.io/IP-Checkup/) · 个人维护 · 中文 README
 
 **给普通用户的 IP 验货指令：让联网 AI 自主调查并出报告**
 

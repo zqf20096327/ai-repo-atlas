@@ -1,6 +1,6 @@
 # kubeflow/kale
 
-⭐ 709 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kubeflow/kale) · [官网](https://kale.kubeflow.org/) · 组织维护
+⭐ 710 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kubeflow/kale) · [官网](https://kale.kubeflow.org/) · 组织维护
 
 **数据科学家把 Jupyter 笔记本一键转为 Kubeflow 流水线**
 

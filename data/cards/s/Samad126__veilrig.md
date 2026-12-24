@@ -1,6 +1,6 @@
 # Samad126/veilrig
 
-⭐ 5 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Samad126/veilrig) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Samad126/veilrig) · 个人维护
 
 **本地运行的 Rust 计算机操作 agent：看屏听声代你点击输入**
 

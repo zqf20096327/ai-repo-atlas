@@ -1,6 +1,6 @@
 # brockamer/findajob
 
-⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/brockamer/findajob) · 个人维护
 
 **自托管求职流水线：筛职位并生成定制申请材料**
 

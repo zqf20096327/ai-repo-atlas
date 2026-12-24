@@ -1,6 +1,6 @@
 # MajidAsghariTabrizi/free-best-router
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MajidAsghariTabrizi/free-best-router) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MajidAsghariTabrizi/free-best-router) · [官网](https://quantiviq.xyz/work/free-best-router) · 个人维护
 
 **自托管路由网关：自动发现并路由请求到最佳免费 AI 模型**
 

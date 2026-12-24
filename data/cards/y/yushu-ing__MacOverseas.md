@@ -1,10 +1,10 @@
 # yushu-ing/MacOverseas
 
-⭐ 1,437 · Swift · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
+⭐ 1,687 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 个人维护 · 中文 README
 
-**跨区解锁 macOS Apple 生态功能与 Siri 接大模型的桌面工具**
+**macOS 跨区解锁工具：免关 SIP 解锁 Siri 接大模型、News、国际地图**
 
-原生 macOS 应用，用于检测本机硬件区码与系统资格状态，并解锁 Apple News、国际版地图、iCloud 私密代理、Apple 智能与 Siri 接入 Claude/DeepSeek/GPT/Gemini 等 8 项外区功能。开机免密码只读体检，国行机解锁 Apple 智能需在恢复模式放开第三方内核扩展；Siri 任意模型桥接免关 SIP，依赖 macOS 27.3+ 国区千问轨。提供 Universal 2 DMG 安装包，GPL-3.0 / Apache-2.0 双许可，界面支持简中/日语/英语三语热切。
+原生 macOS 应用，提供跨区 Apple 生态体检与解锁：覆盖 Siri 接任意模型、ChatGPT 扩展、Apple News、国际版地图、聚焦与天气、iCloud 私密代理、TV+ 等 8 个场景。核心机制包括开机免密码只读体检、区码伪装（RegionSpoof）、macOS 27.3 免 SIP 本地千问桥接接入 Claude/DeepSeek/GPT/Gemini 并流式传输。AI 相关 3 项仅支持 Apple Silicon（M 系列）且国行需半关 SIP；提供安全回退恢复定位与区码，Universal 2 DMG 安装包分发。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 8 大外区解锁场景，多数免关 SIP 一键生效
-- Siri 免关 SIP 本地桥接接入 Claude/DeepSeek/GPT/Gemini，支持 SSE 流式
-- 6 维网络纯净度体检，检测模型下载卡 13% 并生成代理规则
-- Ad-hoc 本地签名，提供 build.sh 供本地自编译
+- 免关 SIP 本地桥接：macOS 27.3 国区千问轨接入 Claude/DeepSeek/GPT/Gemini，支持 SSE 流式
+- 8 大跨区解锁场景，多数无需关闭 SIP，一键切换海外定位与区码
+- 只读体检 + 网络 6 维纯净度评分，检测模型 CDN 卡 13% 问题
+- 简中/日语/英语三语原生界面，免重启热切
 
 ## 适用场景
 
-- 在国行 Mac 上启用 Apple 智能与国际版地图、Apple News
-- 让 Siri 不走 ChatGPT 而接入自选大模型
-- 排查代理分流导致 ChatGPT 扩展/Apple News 登录失败
+- 国行 Mac 解锁 Apple 智能与海外版 ChatGPT 扩展
+- 让 Siri 使用 Claude、DeepSeek、GPT、Gemini 等任意大模型
+- 解锁 Apple News、国际版地图与 iCloud 私密代理
+- macOS 升级前一键恢复定位与国家码
 
 ## 场景标签
 
- · 领域:macOS 系统工具
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **原生 macOS 跨区 Apple 生态体检与解锁启动台。**
-> L67: |**Siri 使用任何模型**|**仅 Apple Silicon** + **macOS 27.3+ 国区千问轨**|免关 SIP 本地桥接，将 macOS 27.3+ 国区千问扩展接入 **Claude / DeepSeek
-> L90: - **极简启动台 + 多 AI 接管（`⇧⌘P`）**：首页 8 枚原生大图标瓷砖，已完成项自动收拢、只聚焦下一步；一键打包脱敏现状与待办，自动识别本机反重力（Antigravity）、ChatGPT、Claude、T3 Cod
+> L7: **原生 macOS 跨区 Apple 生态体检与解锁启动台**
+> L9: 一键解锁 **Apple 智能** · **ChatGPT 扩展** · **Siri 接任意模型（27.3）** · **Apple News** · **国际版地图** · **聚焦与天气** · **iCloud+ 私密代理*
+> L64: |**Siri AI / Apple 智能**|**仅 Apple Silicon（Intel 不支持）** + **macOS 15.1+**（中文 / 日语界面 **15.4+**，含 **27.3.1+**）|国行 `CH/
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e58450d196e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `65524d250fc0` · [字段定义](../../DATASET.md)*

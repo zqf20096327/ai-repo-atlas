@@ -1,6 +1,6 @@
 # Graph-COM/EAPrivacy
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Graph-COM/EAPrivacy) · 组织维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Graph-COM/EAPrivacy) · 组织维护
 
 **LLM 物理世界隐私意识评测基准（4 级分层）**
 

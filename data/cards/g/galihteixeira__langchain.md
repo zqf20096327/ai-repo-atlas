@@ -1,6 +1,6 @@
 # galihteixeira/langchain
 
-⭐ 60 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/galihteixeira/langchain) · [官网](https://galihteixeira.github.io/langchain/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/galihteixeira/langchain) · [官网](https://galihteixeira.github.io/langchain/) · 个人维护
 
 **面向开发者的 LangChain 工作流参考页（非官方）**
 

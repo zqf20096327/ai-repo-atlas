@@ -1,6 +1,6 @@
 # koed-labs/koed
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/koed-labs/koed) · [官网](https://koed.ai/) · 组织维护
 
 **给 AI 编码 Agent 提供本地长期记忆的存储与检索层**
 

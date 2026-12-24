@@ -1,6 +1,6 @@
 # derdennis1012/unofficial-samsung-food-mcp
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/derdennis1012/unofficial-samsung-food-mcp) · [官网](https://samsung-food-mcp.qadsoft.dev/) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/derdennis1012/unofficial-samsung-food-mcp) · [官网](https://samsung-food-mcp.qadsoft.dev/) · 个人维护
 
 **让 AI 客户端操作 Samsung Food 的 MCP 服务器与 CLI**
 

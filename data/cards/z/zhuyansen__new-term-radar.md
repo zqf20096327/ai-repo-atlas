@@ -1,6 +1,6 @@
 # zhuyansen/new-term-radar
 
-⭐ 2,302 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuyansen/new-term-radar) · [官网](https://agentskillshub.top/skill/zhuyansen/new-term-radar/) · 个人维护 · 中文 README
+⭐ 2,301 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhuyansen/new-term-radar) · [官网](https://agentskillshub.top/skill/zhuyansen/new-term-radar/) · 个人维护 · 中文 README
 
 **面向 SEO 与内容创作者的每日 AI 新词雷达报告**
 

@@ -1,6 +1,6 @@
 # max-ramas/rms-memory-mcp
 
-⭐ 66 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
+⭐ 66 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/max-ramas/rms-memory-mcp) · [官网](https://rms-ds.com/) · 个人维护
 
 **给 AI 编码代理提供跨 IDE 持久本地记忆的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # fanispapaspyrou/lineup
 
-⭐ 3 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/fanispapaspyrou/lineup) · [官网](https://www.meetlineup.app) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/fanispapaspyrou/lineup) · [官网](https://www.meetlineup.app) · 个人维护
 
 **为学生与开发者每日筛选并个性化评分科技活动机会的 PWA**
 

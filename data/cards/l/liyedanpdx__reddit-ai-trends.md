@@ -1,10 +1,10 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 881 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
+⭐ 881 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
-**自动抓取 Reddit AI 社区并生成每日中英文趋势报告的工具**
+**面向 AI 从业者的 Reddit AI 趋势自动监测报告工具**
 
-通过 Reddit 官方 API 采集 AI 相关社区的中英文帖子，调用 LLM（经 Groq 或 OpenRouter）分析讨论内容并生成每日趋势报告，含今日要点、周度对比、月度技术演进等章节。支持图片视觉分析（Qwen-VL、Gemini）、YouTube 字幕提取、网页内容抓取（Firecrawl）与评论集成，所有增强数据均有数据库缓存以降低 API 成本。需配置 Reddit API 凭据与 LLM API key，依赖 Docker 与 MongoDB 存储。
+通过 Reddit 官方 API 抓取中英文 AI 相关社区帖子，调用 LLM（经 Groq 或 OpenRouter 接入）分析帖子内容，生成每日趋势报告，包含当日要点、周趋势对比、月度技术演进等结构，按年/月/日目录存储并自动更新 README 链接。支持图片视觉分析、YouTube 字幕提取、网页内容抓取等可选富化步骤，全部带数据库缓存以减少 API 调用，通过 Docker Compose 或 Python 脚本定时运行，数据持久化到 MongoDB。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 扫描多个 AI 相关 subreddit，生成中英双语每日趋势报告
-- 多模态内容分析：图片（Qwen-VL/Gemini）、YouTube 字幕、网页抓取
-- 支持 Groq 与 OpenRouter 多家 LLM API
-- Docker Compose 部署，MongoDB 持久化，数据库缓存降低 API 成本
+- 中英文双语社区抓取与双语报告生成
+- 多模型接入：Groq 与 OpenRouter，含 Qwen-VL、Gemini 视觉分析
+- 数据库缓存所有富化结果以降低 API 成本
+- Docker Compose 部署与定时报告生成
 
 ## 适用场景
 
-- 每日自动追踪 AI 社区的新兴技术讨论
-- 对比历史数据发现 AI 领域的趋势变化
-- 以中英文双语生成 AI 资讯报告供阅读
+- 每天自动追踪 Reddit 上 AI 领域的热门讨论
+- 生成中英文双语的 AI 趋势日报
+- 监控小众 AI 社区中被忽视的独特讨论
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c4ab2c73acb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8c5fdf36a310` · [字段定义](../../DATASET.md)*

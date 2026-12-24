@@ -1,6 +1,6 @@
 # Dodaios/ste80-humanizer
 
-⭐ 1,452 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Dodaios/ste80-humanizer) · [官网](https://skills.sh/Dodaios/ste80-humanizer) · 组织维护
+⭐ 1,456 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Dodaios/ste80-humanizer) · [官网](https://skills.sh/Dodaios/ste80-humanizer) · 组织维护
 
 **让 AI 生成的文本更像人写的 agent 技能**
 

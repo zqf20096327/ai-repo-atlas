@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-LongCat-Avatar
 
-⭐ 51 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rookiestar28/ComfyUI-LongCat-Avatar) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/rookiestar28/ComfyUI-LongCat-Avatar) · 个人维护
 
 **把 LongCat Avatar 音频驱动数字人生成接入 ComfyUI 的自定义节点包**
 

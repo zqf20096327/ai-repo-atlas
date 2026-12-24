@@ -1,6 +1,6 @@
 # AliceArchiveX/CausalElastic-750B
 
-⭐ 59 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AliceArchiveX/CausalElastic-750B) · 个人维护
 
 **在消费级 Windows 电脑上本地运行 DeepSeek-V4.1-Flash 748B 官方权重的推理引擎**
 

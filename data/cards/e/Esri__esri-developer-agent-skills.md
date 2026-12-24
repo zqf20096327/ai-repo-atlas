@@ -1,6 +1,6 @@
 # Esri/esri-developer-agent-skills
 
-⭐ 65 · Shell · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Esri/esri-developer-agent-skills) · [官网](https://github.com/Esri/esri-agent-skills) · 组织维护
+⭐ 66 · Shell · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Esri/esri-developer-agent-skills) · [官网](https://github.com/Esri/esri-agent-skills) · 组织维护
 
 **ArcGIS 开发者 agent 技能包与文档 MCP 服务器**
 

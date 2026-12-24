@@ -1,6 +1,6 @@
 # MiniMax-AI/mini-vela
 
-⭐ 44 · Python · 推送 2026-04-02 · [GitHub](https://github.com/MiniMax-AI/mini-vela) · 组织维护 · 中文 README
+⭐ 45 · Python · 推送 2026-04-02 · [GitHub](https://github.com/MiniMax-AI/mini-vela) · 组织维护 · 中文 README
 
 **评测 AI 编程 Agent 指令遵循能力的基准框架（OctoBench）**
 

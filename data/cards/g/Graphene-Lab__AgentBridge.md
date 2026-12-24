@@ -1,6 +1,6 @@
 # Graphene-Lab/AgentBridge
 
-⭐ 25 · C# · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
+⭐ 26 · C# · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Graphene-Lab/AgentBridge) · [官网](https://graphenelab.it/AgentBridge/) · 组织维护
 
 **面向办公场景的本地自主 AI 助手，以 MCP 服务器形式提供**
 

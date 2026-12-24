@@ -1,6 +1,6 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,208 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 组织维护 · 中文 README
+⭐ 2,220 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的对话生图插件：一句话批量出图、改图**
 

@@ -1,6 +1,6 @@
 # Arnoldlarry15/ARES-Dashboard
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Arnoldlarry15/ARES-Dashboard) · [官网](https://ares-dashboard-mauve.vercel.app) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Arnoldlarry15/ARES-Dashboard) · [官网](https://ares-dashboard-mauve.vercel.app) · 个人维护
 
 **面向安全团队的 AI 红队对抗测试运营与审计控制台**
 

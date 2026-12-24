@@ -1,6 +1,6 @@
 # omnimind-ai/OmniBot
 
-⭐ 2,148 · Dart · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/omnimind-ai/OmniBot) · [官网](https://omnibot.omnimind.com.cn) · 组织维护 · 中文 README
+⭐ 2,149 · Dart · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/omnimind-ai/OmniBot) · [官网](https://omnibot.omnimind.com.cn) · 组织维护 · 中文 README
 
 **Android 端侧 AI 代理：理解-决策-执行-反思完成设备任务**
 

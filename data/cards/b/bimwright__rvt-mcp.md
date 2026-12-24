@@ -1,6 +1,6 @@
 # bimwright/rvt-mcp
 
-⭐ 225 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://bimwright.dev/rvt-mcp) · 组织维护
+⭐ 231 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bimwright/rvt-mcp) · [官网](https://bimwright.dev/rvt-mcp) · 组织维护
 
 **连接 AI 客户端与本地 Revit 的 MCP 网关，查询编辑 BIM**
 

@@ -1,6 +1,6 @@
 # Yu-Yang-Li/StarWhisper
 
-⭐ 335 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/Yu-Yang-Li/StarWhisper) · [官网](https://yu-yang-li.github.io/StarWhisper/) · 个人维护 · 中文 README
+⭐ 334 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/Yu-Yang-Li/StarWhisper) · [官网](https://yu-yang-li.github.io/StarWhisper/) · 个人维护 · 中文 README
 
 **天文语言模型与自主观测研究的代码数据集合**
 

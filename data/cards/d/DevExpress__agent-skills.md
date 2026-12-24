@@ -1,6 +1,6 @@
 # DevExpress/agent-skills
 
-⭐ 73 · PowerShell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
+⭐ 73 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DevExpress/agent-skills) · [官网](https://www.devexpress.com) · 组织维护
 
 **为 AI 编码助手提供 DevExpress 产品知识的技能包集**
 

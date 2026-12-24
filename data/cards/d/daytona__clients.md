@@ -1,6 +1,6 @@
 # daytona/clients
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/daytona/clients) · [官网](https://daytona.io) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/daytona/clients) · [官网](https://daytona.io) · 组织维护
 
 **Daytona 沙箱基础设施的官方 SDK 与 CLI 客户端库**
 

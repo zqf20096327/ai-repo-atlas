@@ -1,6 +1,6 @@
 # CatCatUncle/AijentraWork
 
-⭐ 470 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
+⭐ 472 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/CatCatUncle/AijentraWork) · [官网](https://aijentra.com/ai-office/) · 个人维护 · 中文 README
 
 **本地 AI 办公智能体：一句话生成可编辑的 PPT/Word/Excel**
 

@@ -1,6 +1,6 @@
 # koaning/scikit-lego
 
-⭐ 1,412 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/koaning/scikit-lego) · [官网](https://koaning.github.io/scikit-lego/) · 组织维护
+⭐ 1,413 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/koaning/scikit-lego) · [官网](https://koaning.github.io/scikit-lego/) · 组织维护
 
 **给 scikit-learn 用户提供额外的 transformers/模型/指标组件库**
 

@@ -1,6 +1,6 @@
 # Qingxuan365/oneAI
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Qingxuan365/oneAI) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Qingxuan365/oneAI) · 个人维护 · 中文 README
 
 **在持久终端并排运行多个 AI 编码 CLI 的 Windows 桌面工作台**
 

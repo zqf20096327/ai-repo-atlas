@@ -1,6 +1,6 @@
 # anthropics/anthropic-sdk-rust
 
-⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-rust) · [官网](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) · 组织维护
+⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/anthropic-sdk-rust) · [官网](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) · 组织维护
 
 **Anthropic 官方 Rust SDK：在 Rust 应用中调用 Claude API**
 

@@ -1,6 +1,6 @@
 # Tencent/AngelSlim
 
-⭐ 1,871 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent/AngelSlim) · [官网](https://angelslim.readthedocs.io) · 组织维护 · 中文 README
+⭐ 1,873 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent/AngelSlim) · [官网](https://angelslim.readthedocs.io) · 组织维护 · 中文 README
 
 **面向开发者的大模型压缩工具包（量化/投机解码/蒸馏）**
 

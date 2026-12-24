@@ -1,6 +1,6 @@
 # koven2049/abacat
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/koven2049/abacat) · [官网](https://abacat.koven2049.app) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/koven2049/abacat) · [官网](https://abacat.koven2049.app) · 个人维护 · 中文 README
 
 **本地统计 AI 编码工具 token 用量与成本的仪表盘**
 

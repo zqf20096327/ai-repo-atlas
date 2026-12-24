@@ -1,6 +1,6 @@
 # comet-ml/opik
 
-⭐ 23,697 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
+⭐ 23,713 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/comet-ml/opik) · [官网](https://www.comet.com/docs/opik/) · 组织维护 · 中文 README
 
 **给 LLM 应用与 AI Agent 团队的开源可观测与评测平台**
 

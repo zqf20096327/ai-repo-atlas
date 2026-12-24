@@ -1,10 +1,10 @@
 # danielmiessler/Fabric
 
-⭐ 45,013 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 45,017 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**面向命令行用户的 AI 提示词组织与调用框架**
+**组织众包 AI 提示词并以命令行调用的框架**
 
-开源 Go 框架，将众包收集的提示词（Patterns）按真实任务组织，供用户在各工具中复用，也可直接作为命令行界面调用。支持 YouTube/播客内容提取、论文摘要、写作、代码解释等场景模式。提供 REST API 与 Swagger 文档，支持 10 种语言的设置界面国际化，可通过环境变量按 Pattern 映射不同模型。安装方式覆盖一键脚本、二进制包、Homebrew/AUR/Winget/Scoop 与源码编译。
+以命令行为主要界面的提示词组织框架：将按真实任务分类的提示词（Patterns）集中收集、版本化管理，用户可在任意工具中调用，也可直接用 fabric 命令对输入执行摘要、转录、评分等任务。支持多种 AI 服务商的原生与 OpenAI 兼容接入，提供 REST API 服务器、Docker 镜像、多语言界面，并通过 Go 源码或安装包分发。使用前需运行 --setup 配置各服务商的密钥。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 按真实世界任务组织的 Patterns 提示词集合，支持自定义 Pattern
-- 支持 OpenAI 兼容协议的数十家提供商及 Ollama 本地模型
-- 提供 REST API 与 Swagger 交互式文档
-- 支持 --transcribe-file 等语音转写参数与 OpenAI speech-to-text
+- 按真实任务组织的 Patterns 提示词库，可作为命令直接调用
+- 支持 OpenAI/Anthropic/Gemini 等原生接入与大量 OpenAI 兼容服务商
+- 提供 REST API 服务器、Swagger 文档与 Docker 镜像
+- 支持按 Pattern 配置模型映射与多语言设置提示
 
 ## 适用场景
 
-- 在命令行中直接调用整理好的提示词完成任务
-- 把 YouTube 视频和播客提取成要点摘要
-- 集中管理和版本化自己常用的一批 AI 提示词
-- 通过 REST API 在自有应用中调用提示词能力
+- 提取 YouTube 视频和播客中最有价值的部分
+- 把艰深的学术论文生成摘要
+- 在命令行中对任意内容执行总结/评分/改写任务
+- 集中管理自己常用的提示词并在不同工具间复用
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
-> L262: - Ollama (local models)
+> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
+> L251: ### Supported AI Providers
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `98d0223e9714` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c654d2d56b95` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zjunlp/LightMem-Omni
 
-⭐ 140 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
+⭐ 141 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zjunlp/LightMem-Omni) · [官网](https://lightmem-ego.zjukg.cn/) · 组织维护 · 中文 README
 
 **智能眼镜/手机/桌面 agent 的自托管多模态记忆系统**
 

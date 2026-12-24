@@ -1,6 +1,6 @@
 # diguike/book-deepseek-harness
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/diguike/book-deepseek-harness) · [官网](https://inferloop.dev) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · NOASSERTION · 推送 2026-08-18 · [GitHub](https://github.com/diguike/book-deepseek-harness) · [官网](https://inferloop.dev) · 个人维护 · 中文 README
 
 **面向工程师的 DeepSeek Harness（dsh）源码精读与插件开发书籍**
 

@@ -1,6 +1,6 @@
 # ZedingZhang/ya-agent
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
 
 **面向 DeepSeek 的桌面与 CLI agent，以持久命名 bot 管理任务**
 

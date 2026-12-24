@@ -1,6 +1,6 @@
 # OmitNomis/Alvus
 
-⭐ 22 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/OmitNomis/Alvus) · 个人维护
+⭐ 21 · Go · MIT · 推送 2026-11-20 · [GitHub](https://github.com/OmitNomis/Alvus) · 个人维护
 
 **给 AI agent 轮换免费档 API key、吸收 429 限流的 Go 代理**
 

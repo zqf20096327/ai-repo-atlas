@@ -1,6 +1,6 @@
 # the-snowpear/omp-studio
 
-⭐ 359 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 个人维护 · 中文 README
+⭐ 362 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/the-snowpear/omp-studio) · [官网](https://the-snowpear.github.io/omp-studio/) · 个人维护 · 中文 README
 
 **oh-my-pi 编程 Agent 的桌面工作台：多窗口对话与代码审查**
 

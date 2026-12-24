@@ -1,6 +1,6 @@
 # ROCm/AMDMIGraphX
 
-⭐ 350 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ROCm/AMDMIGraphX) · [官网](https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/) · 组织维护
+⭐ 350 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ROCm/AMDMIGraphX) · [官网](https://rocm.docs.amd.com/projects/AMDMIGraphX/en/latest/) · 组织维护
 
 **AMD GPU 上的机器学习模型推理图优化引擎**
 

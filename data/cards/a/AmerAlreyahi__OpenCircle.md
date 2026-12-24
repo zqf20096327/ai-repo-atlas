@@ -1,6 +1,6 @@
 # AmerAlreyahi/OpenCircle
 
-⭐ 83 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
+⭐ 83 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
 **Windows/Linux 屏幕圈选搜索翻译工具，可问 AI、截屏标注**
 

@@ -1,6 +1,6 @@
 # steveopen1/ALKAID
 
-⭐ 3 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/steveopen1/ALKAID) · 个人维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/steveopen1/ALKAID) · 个人维护 · 中文 README
 
 **给授权渗透测试人员的 AI 自主渗透测试平台**
 

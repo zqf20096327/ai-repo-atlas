@@ -1,6 +1,6 @@
 # dtzp555-max/ocp
 
-⭐ 152 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/dtzp555-max/ocp) · 个人维护
+⭐ 152 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dtzp555-max/ocp) · 个人维护
 
 **把 Claude Pro/Max 订阅转成本地 OpenAI 兼容 API 的代理**
 

@@ -1,6 +1,6 @@
 # ayanoby/hexanima
 
-⭐ 46 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/ayanoby/hexanima) · 个人维护
+⭐ 48 · C++ · NOASSERTION · 推送 2026-11-18 · [GitHub](https://github.com/ayanoby/hexanima) · 个人维护
 
 **在骁龙 8 Gen 1 NPU 上离线生成动漫图的 Android 应用**
 

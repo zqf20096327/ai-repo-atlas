@@ -1,6 +1,6 @@
 # vivekchand/clawmetry
 
-⭐ 443 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 个人维护
+⭐ 443 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vivekchand/clawmetry) · [官网](https://clawmetry.com) · 个人维护
 
 **为 AI agent 运行时提供会话、工具调用、token 与成本的观测治理面板**
 

@@ -1,6 +1,6 @@
 # deepseek-ai/clangd-ascend
 
-⭐ 44 · C++ · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/deepseek-ai/clangd-ascend) · 组织维护 · 中文 README
+⭐ 45 · C++ · NOASSERTION · 推送 2026-09-29 · [GitHub](https://github.com/deepseek-ai/clangd-ascend) · 组织维护 · 中文 README
 
 **为 AscendC 算子开发定制的 clangd 语言服务器**
 

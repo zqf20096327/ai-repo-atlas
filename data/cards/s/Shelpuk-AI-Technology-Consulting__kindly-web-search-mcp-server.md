@@ -1,6 +1,6 @@
 # Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server
 
-⭐ 408 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护
+⭐ 409 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-search-mcp-server) · [官网](https://www.shelpuk.com) · 组织维护
 
 **给 AI 编码工具提供网页搜索与全文内容获取的 MCP 服务器**
 

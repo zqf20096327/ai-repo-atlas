@@ -1,16 +1,16 @@
 # qybaihe/skyphone
 
-⭐ 969 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
+⭐ 1,085 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
 
-**用语音经 ChatGPT Skydive 实时控制 Android 手机的 Rust CLI**
+**语音/文本控制 Android 手机，屏幕流接入 ChatGPT Skydive**
 
-单一二进制的 Rust CLI 与桌面/Android 应用：通过 scrcpy-server 编码手机屏幕，以 WebRTC 零转码推流到 ChatGPT Skydive 实时引擎，执行语音或文本指令；支持 USB/无线 ADB/模拟器连接、本地预览（不消耗配额）与多设备并发。内置 SKILL.md 与 stdio MCP server，可注册到 Codex/Claude Code/Cursor 由 agent 自主诊断和驱动手机。限制：实时 Skydive 控制需付费 ChatGPT 订阅，无确认提示与限速，仅限自有或授权设备。
+以单二进制 Rust CLI、桌面应用与 Android APK 三种形态提供：通过 scrcpy-server 在手机端硬件编码 H.264，经零转码 WebRTC 把屏幕流推给 ChatGPT Skydive 实时引擎，并支持语音或文本指令实时操作手机。另捆绑 SKILL.md 与 stdio MCP 服务器（screenshot/tap/swipe 等工具），可交给 Codex/Claude 等 agent 自主诊断与驱动设备。实时 Skydive 控制需要付费 ChatGPT 订阅；直接 MCP 设备工具无需订阅。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 零转码 WebRTC：手机硬件 MediaCodec 编码，约 2% CPU、17–24 fps，H.265 回退
-- 内置 MCP 工具集（screenshot/tap/swipe/tap_text/launch_app/nav 等，无需 Skydive 登录）
-- skyphone skill install 一步接入 Codex/Claude Code/Cursor，doctor --json 自诊断与修复
-- Android 13+ 独立 APK 可脱离电脑运行，支持屏幕标注与语音输入
+- 零转码 WebRTC：Annex-B 直接打包 RTP，实测约 2% CPU、17-24 fps，带 H.265 回退
+- 捆绑 MCP 服务器（协议 2024-11-05）与 SKILL.md，可注册到 Codex/Claude 等 agent
+- Android 13+ 签名 APK 可脱离电脑独立运行，手机浏览器直接登录 ChatGPT
+- 无硬编码分辨率：支持竖屏/横屏/折叠屏热切换与多设备并发
 
 ## 适用场景
 
-- 用语音让 AI 帮我操作手机上的设置和应用
-- 让编码 agent 自主连接并检查我的手机状态
-- 通过 ADB 预览和调试模拟器屏幕画面
-- 同时驱动多台手机执行自动化任务
+- 用语音让 AI 帮我操作手机上的应用
+- 把手机屏幕接给编码 agent，让它自主完成设备任务
+- 无电脑情况下在 Android 手机上直接运行独立会话
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: **Set up on your computer in one sentence — control your Android phone by voice with ChatGPT Skydive**
 > L24: > **Plan requirement:** Live Skydive control requires an **active paid ChatGPT subscription (Plus, Pro, or ProMax)*
-> L175: ## 🤖 Use with AI Agents
+> L177: Register the bundled `skyphone` skill and stdio MCP server once, then let your coding agent diagnose and drive you
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `439ebbf1b68c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3ff53d37d5e4` · [字段定义](../../DATASET.md)*

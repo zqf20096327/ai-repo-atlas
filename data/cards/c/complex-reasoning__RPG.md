@@ -1,6 +1,6 @@
 # complex-reasoning/RPG
 
-⭐ 79 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/complex-reasoning/RPG) · [官网](https://complex-reasoning.github.io/RPG/) · 组织维护 · 中文 README
+⭐ 80 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/complex-reasoning/RPG) · [官网](https://complex-reasoning.github.io/RPG/) · 组织维护 · 中文 README
 
 **面向 LLM 推理的 KL 正则化策略梯度 RL 训练框架（ICLR 2026 论文代码）**
 

@@ -1,6 +1,6 @@
 # sleuth-io/sx
 
-⭐ 319 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/sleuth-io/sx) · [官网](https://sleuth-io.github.io/sx/) · 组织维护
+⭐ 319 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sleuth-io/sx) · [官网](https://sleuth-io.github.io/sx/) · 组织维护
 
 **团队间共享分发 AI 技能资产的包管理工具**
 

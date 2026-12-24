@@ -1,6 +1,6 @@
 # nitsan-technologies/ns_t3af
 
-⭐ 24 · PHP · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nitsan-technologies/ns_t3af) · [官网](https://t3planet.de/ai-foundation-fur-typo3) · 组织维护
+⭐ 24 · PHP · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nitsan-technologies/ns_t3af) · [官网](https://t3planet.de/ai-foundation-fur-typo3) · 组织维护
 
 **为 TYPO3 CMS 提供 MCP 服务器与多 LLM 管理的扩展**
 

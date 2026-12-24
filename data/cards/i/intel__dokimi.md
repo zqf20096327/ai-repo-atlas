@@ -1,6 +1,6 @@
 # intel/dokimi
 
-⭐ 52 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/dokimi) · [官网](https://intel.github.io/dokimi/) · 组织维护
 
 **评测编码 agent 上下文资产是否有效的 A/B 实验工具**
 

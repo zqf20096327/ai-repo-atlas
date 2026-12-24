@@ -1,6 +1,6 @@
 # jehaad1/Deepbox
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
 
 **给 JS/TS 开发者的张量、机器学习与数值计算工具库**
 

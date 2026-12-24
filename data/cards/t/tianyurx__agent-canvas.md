@@ -1,6 +1,6 @@
 # tianyurx/agent-canvas
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tianyurx/agent-canvas) · [官网](https://canvas.playrill.app/) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tianyurx/agent-canvas) · [官网](https://canvas.playrill.app/) · 组织维护 · 中文 README
 
 **在一张画布上跟踪与编排多个 coding agent 的桌面工具**
 

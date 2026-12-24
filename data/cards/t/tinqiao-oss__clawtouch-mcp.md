@@ -1,6 +1,6 @@
 # tinqiao-oss/clawtouch-mcp
 
-⭐ 16 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tinqiao-oss/clawtouch-mcp) · [官网](https://clawtouch.cn) · 组织维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tinqiao-oss/clawtouch-mcp) · [官网](https://clawtouch.cn) · 组织维护 · 中文 README
 
 **把 USB HID 键鼠开发板暴露为 MCP 工具的 Python 服务器**
 

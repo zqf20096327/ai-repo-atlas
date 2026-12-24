@@ -1,6 +1,6 @@
 # dhpradeep/aegis
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/dhpradeep/aegis) · 个人维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-08-25 · [GitHub](https://github.com/dhpradeep/aegis) · 个人维护
 
 **自托管服务器：把 Claude 订阅封装为多租户 agent API**
 

@@ -1,10 +1,10 @@
 # tt-a1i/archify
 
-⭐ 113,664 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
+⭐ 113,883 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tt-a1i/archify) · [官网](https://archify.si) · 个人维护 · 中文 README
 
-**把想法/文档/代码库变成可交互图表的 Agent Skill**
+**面向编码 Agent 的图表生成 Skill：将想法与代码库转为交互式图表**
 
-Archify 是面向 AI 编码代理的技能（Skill）：向 Claude Code、Codex、Cursor 等代理描述想法、文档或仓库后，生成经校验、可离线浏览和分享的独立交互式 HTML 图表，覆盖 10 种图类型，并支持一页式问答页面（Explainer）、8 语言架构诊断（依赖环、耦合模块、复杂度热点、分层违规）、Story 视频导出与 PR 走查（archify-action 做 CI 漂移检查）。输出为自包含 HTML，查看无需安装 Archify；项目本体以 Apache 2.0 开源，第三方在线服务由外部运营方提供。
+以 Agent Skill 形式提供给 Claude Code、Codex、Cursor 等编码 Agent 使用，读取用户的想法描述、文档或代码仓库后生成经过验证的独立 HTML 交互图表，支持 10 种图表类型、离线 Shift+E 直接编辑、.excalidraw 与 .pptx 导出、8 语言架构诊断（依赖循环/耦合/热点）、PR 走查与 archify-action CI 漂移检查。也可作为浏览器内 Mermaid 转换工具零安装使用。Apache 2.0 许可，附微信/QQ 社群。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@ Archify 是面向 AI 编码代理的技能（Skill）：向 Claude Code、Codex�
 
 ## 能力要点
 
-- 10 种图表类型，输出独立交互式 HTML，查看端无需安装
-- 架构诊断支持 JS/TS、Python、Java、Kotlin、Go、Rust、C/C++ 共 8 种语言
-- archify-action GitHub Action 提供 CI 漂移检查与 PR 图表评论
-- Story 模式可导出 1080p/60fps 视频与可编辑 .pptx，另支持 .excalidraw 导出
+- 10 种图表类型与 8 种预设（含手绘风格）
+- Architecture Diagnosis 支持 JS/TS、Python、Java、Kotlin、Go、Rust、C/C++ 仓库诊断
+- Story 模式可录制 1080p/60fps 视频并导出可编辑 PPTX
+- archify-action GitHub Action 提供 fail-on-drift CI 检查与 PR 评论
 
 ## 适用场景
 
-- 让代理读取仓库生成带源码引用的架构图
-- 诊断模块耦合、依赖环与复杂度热点并把修复任务交回代理
-- 为 PR/MR 生成变更标注图表并纳入 CI 检查
-- 把问题答案整理成一页式图文说明并导出分享
+- 让编码 Agent 阅读仓库生成带来源引用的架构图
+- 诊断代码库的依赖循环、模块耦合与复杂度热点
+- 在 PR/MR 上一键附加架构图并自动化漂移检查
+- 生成带图表的单页解释性答案用于分享
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  Interactive diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals.
+> L3:  Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals w
 > L9:  Describe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, st
-> L28:  Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot
+> L140: **Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2907edf814f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c4c8e2a71a3` · [字段定义](../../DATASET.md)*

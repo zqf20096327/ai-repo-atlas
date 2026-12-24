@@ -1,6 +1,6 @@
 # aradfarahani/Remote-Sensing
 
-⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
+⭐ 39 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aradfarahani/Remote-Sensing) · [官网](https://FEZtool.com) · 个人维护
 
 **Python 遥感学习项目：覆盖影像导入到 CNN 岩性分类的 15 个主题**
 

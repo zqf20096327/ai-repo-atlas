@@ -1,6 +1,6 @@
 # labsai/EDDI
 
-⭐ 426 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
+⭐ 427 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/labsai/EDDI) · [官网](https://eddi.technology) · 组织维护
 
 **企业自托管 AI agent 管理系统：运行、限权、审批、审计**
 

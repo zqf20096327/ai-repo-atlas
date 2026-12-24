@@ -1,6 +1,6 @@
 # OpenNMT/OpenNMT-py
 
-⭐ 7,022 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OpenNMT/OpenNMT-py) · [官网](https://opennmt.net/) · 组织维护
+⭐ 7,021 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OpenNMT/OpenNMT-py) · [官网](https://opennmt.net/) · 组织维护
 
 **给研究者的开源神经机器翻译与 LLM 微调框架**
 

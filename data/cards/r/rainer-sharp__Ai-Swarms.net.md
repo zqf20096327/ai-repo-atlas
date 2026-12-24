@@ -1,6 +1,6 @@
 # rainer-sharp/Ai-Swarms.net
 
-⭐ 16 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
 
 **把多台机器上的本地模型组成 OpenAI 兼容的 P2P 模型群**
 

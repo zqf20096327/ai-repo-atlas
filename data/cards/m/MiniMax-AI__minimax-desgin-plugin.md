@@ -1,6 +1,6 @@
 # MiniMax-AI/minimax-desgin-plugin
 
-⭐ 11 · TypeScript · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/minimax-desgin-plugin) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/minimax-desgin-plugin) · 组织维护 · 中文 README
 
 **ComfyUI 插件：为 MiniMax Design 提供可视化工作流与本地推理**
 

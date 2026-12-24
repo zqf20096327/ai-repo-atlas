@@ -1,6 +1,6 @@
 # pengmoubuaixuexi/TAgent
 
-⭐ 199 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pengmoubuaixuexi/TAgent) · [官网](https://tagentapp.cn/) · 个人维护 · 中文 README
+⭐ 200 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/pengmoubuaixuexi/TAgent) · [官网](https://tagentapp.cn/) · 个人维护 · 中文 README
 
 **面向开发者的 Java/Spring AI Agent 工程化框架与实践项目**
 

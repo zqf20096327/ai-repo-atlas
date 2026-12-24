@@ -1,6 +1,6 @@
 # Ilhamyildiz62/make-mcp
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ilhamyildiz62/make-mcp) · [官网](https://ilhamyildiz62.github.io/make-mcp/) · 个人维护
+⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ilhamyildiz62/make-mcp) · [官网](https://ilhamyildiz62.github.io/make-mcp/) · 个人维护
 
 **面向 Windows 开发者的 MCP 服务器构建工具集**
 

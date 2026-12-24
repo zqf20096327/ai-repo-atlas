@@ -1,6 +1,6 @@
 # Dankpaws/DankAttn
 
-⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎，含 OpenAI 兼容服务**
 

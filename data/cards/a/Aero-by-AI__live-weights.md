@@ -1,6 +1,6 @@
 # Aero-by-AI/live-weights
 
-⭐ 6 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Aero-by-AI/live-weights) · 个人维护
+⭐ 9 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Aero-by-AI/live-weights) · 个人维护
 
 **给运行中的本地 LLM 实时读写权重的编辑器与自编辑实验台**
 

@@ -1,6 +1,6 @@
 # pegainfer-project/kern
 
-⭐ 277 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/pegainfer-project/kern) · [官网](https://kern-baa.pages.dev/) · 组织维护
+⭐ 278 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/pegainfer-project/kern) · [官网](https://kern-baa.pages.dev/) · 组织维护
 
 **面向 agent 的 GPU LLM 推理运行时，模型以清单+内核交付**
 

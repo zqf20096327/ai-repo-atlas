@@ -1,16 +1,16 @@
 # gi-dellav/zerostack
 
-⭐ 1,806 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
+⭐ 1,807 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/gi-dellav/zerostack) · [官网](https://gi-dellav.github.io/zerostack/) · 个人维护
 
-**面向开发者的 Rust 轻量编码 agent，终端内多模型代码助手**
+**开发者用的 Rust 轻量终端编程 agent**
 
-以 Rust 编写的终端编码 agent，提供多供应商接入（OpenRouter/OpenAI/Anthropic/Gemini/Ollama）、标准编码工具集、五档权限模式、会话保存与自动压缩、基于 crossterm 的终端 UI，以及 code/plan/review/debug 等 16 种内置提示模式。支持 MCP 服务器、子代理并行探索代码库、Markdown 持久记忆与 prompt chaining。可通过脚本、cargo、Homebrew、Nix 安装，可选 bubblewrap/zerobox 沙箱运行 bash 命令；Windows 未测试。
+以 Rust 编写的终端编程 agent，面向希望在终端内使用 LLM 完成编码任务的开发者。核心机制包括：多 provider 接入（OpenRouter 默认）、五级权限模式与 per-tool glob 规则、会话保存/恢复与上下文自动压缩、15 种可切换系统提示模式（code/plan/review/debug 等）、MCP 服务器支持、Markdown 持久记忆与子代理并行探索。可选 bubblewrap/zerobox 沙箱隔离 bash 命令。README 称内存占用约 16MB；Windows 支持未经测试。提供脚本、cargo、Homebrew、Nix 安装方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 五档权限模式（restrictive 至 yolo）配 per-tool glob 规则与会话允许清单
-- 16 种内置系统提示模式，运行时通过 /prompt 切换
-- 多供应商支持含 OpenRouter、Ollama 本地运行时及自定义 provider
-- 可选 bubblewrap/zerobox 沙箱，含凭证目录遮蔽与网络命名空间隔离
+- 五级权限模式与 per-tool glob 规则、会话内允许清单
+- 15 种内置提示模式与 brainstorm→plan→code→review 链式推进
+- MCP 服务器接入、子代理并行、Markdown 跨会话记忆
+- bubblewrap/zerobox 沙箱与网络命名空间隔离选项
 
 ## 适用场景
 
-- 在终端中让 AI 直接读写文件、运行命令完成编码任务
-- 用 plan/review/debug 等模式分别处理规划、代码评审与调试
-- 在低配硬件上运行占用内存较小的编码 agent
-- 通过 MCP 服务器或子代理扩展工具能力
+- 在终端里让 LLM agent 读写代码、跑测试、做重构
+- 以只读或受限权限模式让 agent 做代码审查与安全审查
+- 在低配机器上运行内存占用小的编程 agent
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L4: Minimal coding agent written in Rust, inspired by pi and opencode.
-> L12: - **Multi-provider**: OpenRouter, OpenAI, Anthropic, Gemini, Ollama, plus custom providers
-> L22: - **ACP support** (gated): Agent Communication Protocol server — lets editors (Zed, etc.) connect to zerostack as a
+> L12: - **Multi-provider**: OpenRouter, OpenAI (API key or ChatGPT subscription login), Anthropic, Gemini, Ollama, plus c
+> L17: - **Prompts system**: switch between system prompt modes at runtime (`code`, `plan`, `review`, `debug`, etc.) to ta
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `d9e4c48caa4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ac01ca9b8673` · [字段定义](../../DATASET.md)*

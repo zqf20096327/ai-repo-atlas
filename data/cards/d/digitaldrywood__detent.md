@@ -1,6 +1,6 @@
 # digitaldrywood/detent
 
-⭐ 20 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/digitaldrywood/detent) · [官网](https://digitaldrywood.com) · 组织维护
+⭐ 20 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/digitaldrywood/detent) · [官网](https://digitaldrywood.com) · 组织维护
 
 **看板驱动的编码 Agent 工作编排工具**
 

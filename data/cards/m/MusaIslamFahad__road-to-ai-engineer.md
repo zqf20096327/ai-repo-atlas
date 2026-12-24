@@ -1,6 +1,6 @@
 # MusaIslamFahad/road-to-ai-engineer
 
-⭐ 21 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MusaIslamFahad/road-to-ai-engineer) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/MusaIslamFahad/road-to-ai-engineer) · 个人维护
 
 **通才 AI 工程师学习路线图：23 模块覆盖 ML 到生产部署**
 

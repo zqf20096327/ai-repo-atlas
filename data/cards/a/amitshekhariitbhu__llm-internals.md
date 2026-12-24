@@ -1,10 +1,10 @@
 # amitshekhariitbhu/llm-internals
 
-⭐ 1,789 · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,789 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amitshekhariitbhu/llm-internals) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**面向学习者逐篇讲解 LLM 内部原理的博客/视频系列**
+**面向 AI/ML 学习者的 LLM 内部原理系列教程（博客+视频）**
 
-由 Outcome School 创始人 Amit Shekhar 维护的教程合集，以逐步深入的博客与视频形式讲解 LLM 内部机制：分词与 BPE、Stop Token、注意力 Q/K/V 数学与 √dₖ 缩放、因果掩码、Transformer 架构、FFN 与 SwiGLU、反向传播与交叉熵损失、logprobs、约束解码等。内容持续更新，每篇附数字示例与代码片段。纯学习资料，不含可安装运行的软件。
+由 Outcome School 创始人 Amit Shekhar 维护的学习资料合集，按主题组织一系列博客与视频，内容覆盖 tokenization（字符/词/子词、BPE）、Stop Token、Attention 的数学推导（Q/K/V、√dₖ 缩放、因果掩码）、反向传播与交叉熵损失、logprobs、受限解码、Transformer 架构、FFN 与 SwiGLU、归一化等。每个条目列出要点清单并附外部链接。作者声明系列会持续扩充。仓库本身不含可运行代码或安装流程。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 覆盖从分词、注意力数学到 Transformer 架构的系列教程
-- 多篇附逐步数字示例与代码片段（BPE、SwiGLU、反向传播）
-- 内容以博客+视频形式持续扩展
+- 从 tokenization 到 attention 到推理优化的分主题教程系列
+- Attention 数学部分提供逐步数值示例（Q/K/V、√dₖ、因果掩码）
+- 每个主题配博客或视频并列出覆盖要点
+- 声明系列持续增长，将补充新主题
 
 ## 适用场景
 
-- 系统学习 LLM 内部原理（分词、注意力、解码）
-- 通过数字示例理解注意力与损失函数的数学推导
-- 为 AI 工程学习路径补充 RAG/微调/量化等概念入门
+- 系统学习 LLM 从文本到 token 与嵌入的内部流程
+- 通过数值例子理解 attention 与反向传播的数学
+- 为团队准备 Transformer 架构相关的入门讲解材料
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 
 > L5: **Learn LLM internals step by step - from tokenization to attention to inference optimization.**
 > L7: Prepared and maintained by the **Founder** of Outcome School: Amit Shekhar
-> L9: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning.
+> L13: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5867895e2e30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b59a2bdb322` · [字段定义](../../DATASET.md)*

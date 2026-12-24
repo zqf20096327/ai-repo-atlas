@@ -1,6 +1,6 @@
 # plmbr/notebook-intelligence
 
-⭐ 363 · Python · GPL-3.0 · 推送 2026-11-14 · [GitHub](https://github.com/plmbr/notebook-intelligence) · [官网](https://nbi.plmbr.dev) · 个人维护
+⭐ 364 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/plmbr/notebook-intelligence) · [官网](https://nbi.plmbr.dev) · 个人维护
 
 **为 JupyterLab 提供多模型 AI 编程助手与可扩展 agent 框架**
 

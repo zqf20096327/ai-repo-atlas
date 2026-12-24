@@ -1,10 +1,10 @@
 # brycewang-stanford/Auto-Empirical-Research-Skills
 
-⭐ 5,684 · Stata · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
+⭐ 5,690 · Stata · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) · [官网](https://copaper.ai) · 组织维护 · 中文 README
 
-**面向实证社会科学研究的 AI 智能体技能库**
+**面向实证社会科学研究的 AI 智能体技能库（1,151 个 skill）**
 
-AERS 收录 78 个合集、1,151 个 agent skill，覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与投稿等研究环节。结构上分为少量自研旗舰 skill（数据清洗到投稿初稿的完整流程，以 StatsPAI 为计算后端）与经安全审计的社区 skill 快照（保留来源与许可证）。旗舰流程由 19 项数值基准与 42 个行为评测场景检验；提供 make quickstart、skill 检索页与 aers-score 外部评分入口。面向实证社会科学研究者。
+由 Stanford REAP × StatsPAI 团队维护的 agent skills 集合：收录 78 个合集、1,151 个 skill（以 catalog/skills.json 为准），覆盖选题、文献综述、数据获取、识别策略、估计、稳健性检验、表格图形、写作与投稿九个研究阶段；自研旗舰合集提供从数据清洗到投稿初稿的流程，行为由 19 项数值基准与 42 个行为评测场景检验。社区合集以上游快照收录并经安全审计。安装方式包括 Claude Code 插件市场、复制 skill 文件夹等。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AERS 收录 78 个合集、1,151 个 agent skill，覆盖选题、文献综述�
 
 ## 能力要点
 
-- 78 个合集、1,151 个 skill，附 119 仓库 23,000+ skill 生态地图
-- 旗舰流程经 19 项数值基准与 42 个行为评测场景检验
-- 覆盖九阶段端到端研究流程，含 Paper-WorkFlow 元编排器
-- 52 个合集（2,940 余文件）完成系统性安全审计
+- 收录 78 个合集、1,151 个 skill，按九个研究阶段组织
+- 自研 7 个旗舰合集，行为由 19 项数值基准与 42 个行为评测场景检验
+- 数值基准任务每次运行从原始数据重新计算标准答案
+- 提供外部评测评分器 aers-score 与公开榜单
 
 ## 适用场景
 
-- 为 Claude Code/Codex 智能体安装实证研究技能集
-- 组合 skill 跑通从数据到投稿初稿的完整论文流程
-- 按方法、研究阶段、语言筛选所需研究 skill
+- 为 Claude Code / Codex 智能体配置实证社会科学研究技能
+- 按方法、研究阶段、编程语言筛选可用的研究 skill
+- 用同一套试题评测自己的研究智能体并提交榜单
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`模型评测` `精选清单` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L28: AERS 是一个面向实证社会科学研究的 AI 智能体技能（agent skills）库，目前收录 78 个合集、共 1,151 个 skill（以 `catalog/skills.json` 为准），覆盖选题、文献综述、数据获取、
 > L30: 本库由两部分构成：其一，由 Stanford REAP × StatsPAI 团队开发的少量自研旗舰 skill，用于执行从数据清洗到投稿初稿的完整实证分析流程；其二，经过安全审计、按研究阶段组织的社区 skill 合集，均以上游
-> L22:  由斯坦福大学 REAP 实证研究方法团队开发与维护
+> L185: - **来源与致谢：** 「来源」列链接至上游原始仓库（`owner/repo`）。本仓库中的社区合集均为上游快照，请前往原仓库加星、提交 issue 并查阅其许可证。许可证与来源置信度的完整审计见 `docs/LICENSE_
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `91ac29d6c568` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `424045521532` · [字段定义](../../DATASET.md)*

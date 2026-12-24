@@ -1,6 +1,6 @@
 # openai/openai-imagegen-demo
 
-⭐ 101 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
+⭐ 102 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
 
 **OpenAI Image API 的 Next.js 大头贴风格图生成演示应用**
 

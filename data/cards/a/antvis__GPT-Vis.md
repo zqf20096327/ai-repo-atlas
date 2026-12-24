@@ -1,16 +1,16 @@
 # antvis/GPT-Vis
 
-⭐ 819 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/antvis/GPT-Vis) · [官网](https://gpt-vis.antv.vision) · 组织维护 · 中文 README
+⭐ 819 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/antvis/GPT-Vis) · [官网](https://gpt-vis.antv.vision) · 组织维护 · 中文 README
 
-**给 AI agent 和应用把回答渲染成图表的可视化库**
+**为 AI agent 与应用把模型输出渲染成图表的可视化库**
 
-AntV 出品的面向 AI agent 与应用的可视化库：接受 JSON 对象或类 Markdown 的 DSL 语法输入，渲染统计图、关系图与文本可视化，支持流式输出渲染与容错处理不完整数据；内置 28 种分析标注能力（均值、阈值、排名、区间等，由 SDK 计算统计参考），提供 ThemeSpec 可复用主题与 10 个画廊预设；附带 Agent Skill 供 AI 助手获取图表选型与配置指导。基于 G2、G6、T8 构建，以 npm 包形式提供。
+AntV 出品的开源可视化库：接受 JSON 对象或类 Markdown 的 DSL 语法输入，渲染统计图表、关系图与文本可视化，并提供 28 种分析标注（均值、阈值、排名、区间等，统计参考值由 SDK 计算）。输入支持流式部分渲染，可容错处理不完整或畸形的 AI 生成内容；主题以 ThemeSpec 形式跨图表复用。面向为 AI agent 和应用开发图表能力的前端开发者，另提供 Agent Skill 指导 AI 助手选图与配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ AntV 出品的面向 AI agent 与应用的可视化库：接受 JSON 对象或�
 
 ## 能力要点
 
-- 支持 JSON 与 DSL 两种输入格式，DSL 供 LLM 直接生成
-- 原生支持模型流式输出渲染，支持部分输入
-- 28 种分析标注能力，统计参考由 SDK 计算
-- ThemeSpec 主题可跨图表类型复用，附 Theme Studio 与 Agent Skill
+- JSON 与类 Markdown DSL 双输入格式，DSL 可由 LLM 直接生成
+- 支持流式部分输入渲染，容错不完整或畸形数据
+- 28 种分析标注能力，统计参考值由 SDK 计算
+- 基于 G2/G6/T8，兼容 vanilla JS、React、Vue 等框架
 
 ## 适用场景
 
-- 在 AI 问答应用中把模型回答实时渲染成图表
-- 为 AI agent 添加报表生成与可视化能力
-- 在多图表场景统一品牌主题风格
+- 在 AI 对话应用中把模型回答实时渲染为图表
+- 为 agent 配置图表选择与配置的技能指引
+- 统计报表、网络关系图与表格/摘要的统一主题输出
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:前端可视化/AI 应用开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0f5da96d8507` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c69afbd4a0b5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # albertobarnabo/lazy-cat
 
-⭐ 58 · JavaScript · MIT · 推送 2026-10-02 · [GitHub](https://github.com/albertobarnabo/lazy-cat) · 个人维护
+⭐ 58 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/albertobarnabo/lazy-cat) · 个人维护
 
 **Claude Code 技能包：约束 AI 编码代理优先选省 token 的最小方案**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

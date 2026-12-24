@@ -1,6 +1,6 @@
 # Alibaba-Quark/SSP
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Alibaba-Quark/SSP) · [官网](https://arxiv.org/abs/2510.18821) · 组织维护 · 中文 README
+⭐ 108 · Python · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Alibaba-Quark/SSP) · [官网](https://arxiv.org/abs/2510.18821) · 组织维护 · 中文 README
 
 **训练带搜索引擎调用能力的对抗自博弈 agent 的 RL 框架**
 

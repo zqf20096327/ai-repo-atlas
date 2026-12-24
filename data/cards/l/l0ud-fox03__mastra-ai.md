@@ -1,6 +1,6 @@
 # l0ud-fox03/mastra-ai
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/l0ud-fox03/mastra-ai) · [官网](https://l0ud-fox03.github.io/mastra-ai/) · 个人维护
+⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/l0ud-fox03/mastra-ai) · [官网](https://l0ud-fox03.github.io/mastra-ai/) · 个人维护
 
 **TypeScript 框架：开发者构建 AI agent、工作流与 RAG**
 

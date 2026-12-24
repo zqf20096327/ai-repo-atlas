@@ -1,10 +1,10 @@
 # intuitem/ciso-assistant-community
 
-⭐ 4,811 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
+⭐ 4,817 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/intuitem/ciso-assistant-community) · [官网](https://intuitem.com) · 组织维护
 
-**面向安全团队的一站式 GRC 合规与风险管理平台**
+**给安全与合规团队的 GRC 平台：风险管理/合规审计一站式管理**
 
-开源 GRC 平台，覆盖风险管理、应用安全、合规审计、第三方风险（TPRM）、业务影响分析、隐私与报告。核心机制是合规与控制解耦，支持跨框架复用评估结果与自动控制映射；内置 200+ 全球合规框架（ISO 27001、NIST CSF、SOC 2、DORA、GDPR 等）及威胁库。采用 API-first 设计，提供 REST API、CLI、Kafka 集成、SSO/RBAC/MFA，支持 Docker 与 Kubernetes (Helm) 部署，界面支持 28 种语言。由 Intuitem 公司维护，另提供 SaaS 免费试用。
+CISO Assistant 是面向网络安全管理的 GRC 平台，覆盖风险管理、AppSec、合规与审计、第三方风险、业务影响分析、隐私与报告。核心机制为合规与控制措施的解耦设计，支持跨框架复用评估结果；内置 200+ 全球合规框架及自动控制映射，提供 API-first 的 REST API、CLI 与 Kafka 集成以支持自动化。通过 Docker Compose 一键部署，预构建镜像支持多数标准硬件架构；main 分支代码不建议直接用于生产。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 200+ 合规框架与自动控制映射、映射浏览器
-- 合规与控制解耦设计，支持跨框架复用评估
-- REST API、CLI、Kafka、webhook 等自动化集成通道
-- AI 助手（RAG）与 MCP 支持
+- 内置 200+ 合规框架与威胁/TTP 目录，支持自动控制映射
+- 解耦合规与安全控制的设计，支持跨范围/框架复用评估
+- API-first：REST API、CLI、Kafka、webhook 等多种集成通道
+- 带 RAG 的 AI 助手与 MCP 支持；Kubernetes (Helm) 部署
 
 ## 适用场景
 
-- 统一管理 ISO 27001、SOC 2 等多框架合规审计
-- 开展风险评估、EBIOS RM 与威胁建模
-- 管理供应商与第三方风险及 DORA 信息登记
-- 生成合规报告与仪表盘分析
+- 统一管理 ISO 27001、NIST CSF 等多个框架的合规审计
+- 开展风险评估、风险登记册与整改跟踪
+- 对供应商进行第三方风险管理（含 DORA 信息登记）
+- 生成面向管理层的安全报告与仪表盘
 
 ## 场景标签
 
-`网络安全` `RAG` · 领域:知识与检索
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25: CISO Assistant offers a fresh perspective on Cybersecurity Management and **GRC** (Governance, Risk, and Compliance
-> L159: - MCP support
+> L31: - Developed with an **API-first** approach to support both UI interaction and external **automation**,
 > L160: - AI assistant with RAG
+> L189: CISO Assistant is developed and maintained by Intuitem, a company specialized in Cybersecurity, Cloud, and Data/AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `d2e2fbe3147a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `80f06b37bfbd` · [字段定义](../../DATASET.md)*

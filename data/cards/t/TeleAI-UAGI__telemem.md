@@ -1,6 +1,6 @@
 # TeleAI-UAGI/telemem
 
-⭐ 499 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
+⭐ 499 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TeleAI-UAGI/telemem) · [官网](https://teleai-uagi.github.io/telemem/) · 组织维护 · 中文 README
 
 **Agent 长期记忆管理层：多角色隔离记忆与视频多模态记忆**
 

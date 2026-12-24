@@ -1,6 +1,6 @@
 # khakhasshi/LLM_QUANT_FACTORY
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/khakhasshi/LLM_QUANT_FACTORY) · 个人维护 · 中文 README
+⭐ 73 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/khakhasshi/LLM_QUANT_FACTORY) · 个人维护 · 中文 README
 
 **A 股多因子研究工作台：LLM 辅助因子发现与受约束组合回测**
 

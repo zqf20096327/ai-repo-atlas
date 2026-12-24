@@ -1,6 +1,6 @@
 # PSYEONE/interviewr-ai
 
-⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PSYEONE/interviewr-ai) · 个人维护
+⭐ 14 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PSYEONE/interviewr-ai) · 个人维护
 
 **Linux 面试与会议实时转录并生成 AI 提示的本地副驾驶**
 

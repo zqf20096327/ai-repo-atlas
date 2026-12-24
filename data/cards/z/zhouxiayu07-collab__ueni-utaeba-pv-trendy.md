@@ -1,6 +1,6 @@
 # zhouxiayu07-collab/ueni-utaeba-pv-trendy
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhouxiayu07-collab/ueni-utaeba-pv-trendy) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/zhouxiayu07-collab/ueni-utaeba-pv-trendy) · 个人维护 · 中文 README
 
 **AI agent 脚本搭建的 AE 歌词 PV 工程技术演示**
 

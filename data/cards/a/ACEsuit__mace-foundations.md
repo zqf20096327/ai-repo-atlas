@@ -1,6 +1,6 @@
 # ACEsuit/mace-foundations
 
-⭐ 336 · Shell · MIT · 推送 2026-08-26 · [GitHub](https://github.com/ACEsuit/mace-foundations) · [官网](https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html) · 组织维护
+⭐ 337 · Shell · MIT · 推送 2026-08-26 · [GitHub](https://github.com/ACEsuit/mace-foundations) · [官网](https://mace-docs.readthedocs.io/en/latest/guide/foundation_models.html) · 组织维护
 
 **材料化学预训练机器学习势模型集合：覆盖 89 种元素**
 

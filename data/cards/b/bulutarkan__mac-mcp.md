@@ -1,6 +1,6 @@
 # bulutarkan/mac-mcp
 
-⭐ 106 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
 
 **让 AI 应用操作 Mac 的本地 MCP 服务器与菜单栏应用**
 

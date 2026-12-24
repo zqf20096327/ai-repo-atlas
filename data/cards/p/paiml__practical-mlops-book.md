@@ -1,10 +1,10 @@
 # paiml/practical-mlops-book
 
-⭐ 992 · Jupyter Notebook · 推送 2026-11-28 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
+⭐ 992 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
 
-**《Practical MLOps》图书代码示例仓库：MLOps 学习**
+**O'Reilly《Practical MLOps》图书配套代码示例集**
 
-O'Reilly 图书《Practical MLOps》的配套代码仓库，作者为 Noah Gift 与 Alfredo Deza。按 12 章组织代码与链接：MLOps 基础、模型部署与日志、持续交付、AutoML、AWS/Azure/GCP 云平台实践、模型互操作、命令行工具构建及案例研究，并收录读者贡献的社区示例项目（FastAPI+Kubernetes、TensorFlow.js 图像分类等）。仓库定位为只读的图书配套资源，同时导流至 Pragmatic AI Labs 的 Coursera/edX 课程。
+Noah Gift 与 Alfredo Deza 所著 O'Reilly 图书《Practical MLOps》的代码示例仓库，按 12 章组织内容，涵盖 MLOps 基础、模型生产部署、持续交付、AutoML、监控日志、AWS/Azure/GCP 三大云的 MLOps 实践、模型互操作与命令行工具构建；部分代码在本仓库内，其余存放在作者的其他仓库中，另附读者贡献的社区项目清单。面向机器学习工程师与学习者，本身是教学资料而非可安装软件。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ O'Reilly 图书《Practical MLOps》的配套代码仓库，作者为 Noah Gift 
 
 ## 能力要点
 
-- 按 12 章组织图书配套代码与外部仓库链接
+- 按图书 12 章组织的 MLOps 代码示例集合
 - 覆盖 AWS/Azure/GCP 三大云平台的 MLOps 章节
-- 收录读者贡献的社区实践项目
-- 提供 Docker 容器化与持续交付示例
+- 含 AutoML（CreateML/Ludwig/FLAML）与模型监控示例
+- 附读者贡献的社区项目清单
 
 ## 适用场景
 
-- 按章节跟随图书学习 MLOps 流程与代码
-- 查找模型部署、监控、持续交付的示例代码
-- 参考读者社区项目上手 ML 应用实践
+- 配合《Practical MLOps》图书学习各章代码
+- 参考云平台上机器学习部署与持续交付的做法
+- 查找 AutoML、监控日志等主题的入门示例
 
 ## 场景标签
 
-`教程课程` `MLOps` · 领域:学习与行业
+`MLOps` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Practical MLOps: Operationalizing Machine Learning Models
 > L3: **O'Reilly Media.** Code samples for the book by Noah Gift and Alfredo Deza.
-> L29: ### Chapter 1: Introduction to MLOps
+> L25: ## Chapters and code
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `402170f91a5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1438d17ca53a` · [字段定义](../../DATASET.md)*

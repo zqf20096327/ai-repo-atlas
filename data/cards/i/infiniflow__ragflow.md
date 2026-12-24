@@ -1,10 +1,10 @@
 # infiniflow/ragflow
 
-⭐ 95,830 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护
+⭐ 95,859 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/infiniflow/ragflow) · [官网](https://ragflow.io) · 组织维护 · 中文 README
 
-**为开发者与企业提供 RAG 引擎与上下文基础设施**
+**面向开发者的 RAG 引擎与 Agent 上下文基础设施平台**
 
-开源 RAG 引擎，定位为面向 agent 的上下文基础设施。核心机制包括基于模板的文档分块（支持 Word、PDF、扫描件、网页等异构数据源）、知识编译（生成 Wiki、图谱、思维导图等结构化产物）、多步 agentic 检索（Low 至 Ultra 四档思考模式）与带引用溯源的答案生成。提供 Docker 与源码两种本地部署方式，含 Web UI 与 API；模型侧需自行配置 LLM、embedding 与 reranker 服务地址及 API key。当前 Docker 部署不支持 macOS。
+RAGFlow 是一个开源 RAG 引擎，结合 Agent 能力为 LLM 提供上下文层。核心机制包括基于深度文档理解的模板化分块（支持人工干预的可视化分块）、文档与数据集级的知识编译（生成 Wiki、图谱、树、思维导图等产物）、带 Low/Medium/High/Ultra 思考档位的 Agentic 检索、多路召回与融合重排序，以及可追溯引用的溯源展示。兼容 Word/PDF/Excel/网页等异构数据源，通过 API 与业务集成。本地部署支持 Docker 与源码启动（源码需 Go/Clang/CMake 工具链），macOS Docker 平台当前不被支持。
 
 ## 筛选速览
 
@@ -25,16 +25,17 @@
 
 ## 能力要点
 
-- 基于深度文档理解的模板化分块，支持多种复杂格式
-- 知识编译：文档/数据集级生成 Wiki、Graphs、PageIndex 等产物
-- Agentic 多步检索，提供 Low/Medium/High/Ultra 四档思考模式
-- 可视化分块干预与可溯源引用
+- 模板化分块与可视化干预，深度文档理解抽取知识
+- 知识编译生成 Wiki/Graph/Tree/PageIndex/Mind Maps/Timelines/Skills
+- 四档思考模式的多步 Agentic 检索与证据验证
+- 提供 MCP 检索工具、Python SDK 与 Agent 技能插件市场
 
 ## 适用场景
 
-- 把企业非结构化文档构建为可检索的知识库
-- 为复杂问题做多步检索与证据核验的问答系统
-- 通过 API 将 RAG 能力集成到业务系统
+- 把企业非结构化文档变成可问答的知识库
+- 为复杂问题配置多步检索与可溯源引用的 RAG 工作流
+- 通过 API 把检索能力集成进业务系统
+- 对文档集批量编译生成结构化知识产物
 
 ## 场景标签
 
@@ -43,8 +44,8 @@
 ## 证据(README 行号)
 
 > L57: RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent
-> L126: Local deployment supports both Docker deployment and launching from source. Docker is suitable for quick evaluatio
-> L208: 6. After signing in, add an LLM, embedding, and reranker on the model provider page, including the model name, ser
+> L115: - Streamlined RAG orchestration catered to both personal and large businesses.
+> L118: - Intuitive APIs for seamless integration with business.
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `b3911149a339` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `218e03d31e8d` · [字段定义](../../DATASET.md)*

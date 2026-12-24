@@ -1,10 +1,10 @@
 # lobehub/awesome-rsi
 
-⭐ 1,345 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
+⭐ 1,349 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/lobehub/awesome-rsi) · 组织维护
 
-**递归自我改进（RSI）研究论文策展清单，含评测与安全**
+**递归自我改进（RSI）研究的策展清单与阅读地图**
 
-一份关于递归自我改进的研究资源索引：收录模型层、agent、harness、具身系统、自动化 AI R&D、基准与安全等方向的论文条目，按类别组织，并持续以 releases 形式追加新条目。清单给出 RSI 术语界定（自细化、持续改进、递归改进、RSI 基底）与三级证据框架（任务增益、保留增益、改进器增益），另提供研究工件索引以查找代码、数据、模型权重与评测脚本。面向研究者和读者检索与比对文献。
+面向研究者与工程师的 RSI 研究索引：按模型级 RSI、agent、harness、具身系统、自动化 AI R&D、评测基准与安全等主题组织论文与系统条目，持续更新新增条目。定义了自精炼、持续自我改进、递归自我改进、RSI substrate 等术语区分，并给出任务增益、留存增益、改进器增益三级证据判别标准，附研究工件索引以查找代码、数据、模型权重与评测脚本。入门部分提供一篇综述与两个系统的导读路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按 Model-level RSI、评测、安全等类别组织的论文索引
-- 提供 RSI 术语界定与三级证据判定框架
-- 研究工件索引可查代码、数据、权重与评测脚本
-- 以 releases 持续追加新收录条目
+- 按主题组织的 RSI 论文与系统策展清单，持续追加条目
+- 提供三级证据判别框架（task/retained/improver gain）
+- 附研究工件索引，可查找代码、数据、权重与评测脚本
+- 入门路径：一篇综述加两个对照系统导读
 
 ## 适用场景
 
-- 系统性了解递归自我改进方向的研究进展
-- 查找某篇 RSI 论文的代码、数据或评测脚本
-- 按证据强度比对不同自我改进系统的结果
+- 查找递归自我改进方向的相关论文与基准
+- 按证据等级比较各自我改进系统的声明
+- 为 AI 安全研究梳理自演化 agent 的文献脉络
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` `科研工具` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L7:  Awesome RSI (Recursive Self-Improvement)
 > L11: Recursive Self-Improvement (RSI) refers to processes in which AI systems improve their own capabilities and can als
-> L71: - A Survey of Self-Evolving Agents: On Path to Artificial Super Intelligence - Surveys what, when, and how foundati
+> L27: ## Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6b85cd57336e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b773d5e769c1` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # diodiogod/TTS-Audio-Suite
 
-⭐ 1,316 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
+⭐ 1,318 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/diodiogod/TTS-Audio-Suite) · 个人维护
 
-**ComfyUI 多引擎本地语音合成与变声节点套件**
+**ComfyUI 多引擎本地 TTS/语音转换扩展节点套件**
 
-面向 ComfyUI 用户的语音生成扩展：统一节点接入 24 个本地 TTS/ASR/VC 引擎（ChatterBox、F5-TTS、Higgs Audio、Qwen3-TTS、VoxCPM2、RVC 等），提供文本转语音、SRT 字幕驱动配音、ASR 转写、变声转换、语音设计与 RVC 模型训练。采用运行时隔离架构，主环境基于 Transformers 5，脆弱旧引擎使用共享 legacy 运行时；另可选接入 Audio.cpp 引擎目录（105 个模型家族）。
+面向 ComfyUI 用户的本地文字转语音扩展，整合 24 个 TTS/ASR/语音转换引擎（ChatterBox、F5-TTS、Higgs Audio、MOSS-TTS、RVC 等），提供统一 TTS 文本、SRT 字幕语音、ASR 转写、语音转换与 RVC 模型训练节点。支持可选的 Audio.cpp 运行时接入 GGUF 本地模型，SRT 工作流含分段缓存与智能时间轴调整；架构上采用 Transformers 5 主环境加隔离旧栈运行时的方式管理引擎依赖。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | — | README 未给出锁定关系 |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 统一节点接入 24 个本地 TTS/ASR/VC 引擎
-- SRT 字幕驱动 TTS：smart_natural 时序模式与分段级缓存
-- 集成 RVC 训练流程与 VoxCPM2 LoRA 训练/加载
-- 运行时隔离架构：Transformers 5 主环境 + legacy 隔离运行时
+- 统一节点接入 24 个 TTS/ASR/VC 引擎，含语言矩阵与特性对比
+- SRT 字幕语音：转写、按时间轴合成、分段缓存、smart_natural 时间模式
+- 集成 RVC 实时语音转换与训练工作流
+- 可选 Audio.cpp 引擎：113 模型族、406 个 GGUF 包用于 TTS/ASR/VC
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中按 SRT 字幕时间轴批量生成配音
-- 用参考音频克隆说话人并做多语言语音合成
-- 为视频/播客转写并重建带时间轴的字幕
-- 训练 RVC 变声模型并集成到工作流
+- 在 ComfyUI 中用本地模型批量生成多语言语音
+- 为视频生成与字幕时间轴同步的配音 SRT
+- 克隆音色并做多说话人对话音频
+- 训练并加载 RVC/VoxCPM2 LoRA 模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L11: *Universal multi-engine TTS extension for ComfyUI - evolved from the original ChatterBox Voice project.*
 > L15: A comprehensive ComfyUI extension providing unified Text-to-Speech, Voice Conversion, Audio Editing, and integrated
-> L17: Subtitle workflows are still a core focus: the suite can transcribe to SRT, rebuild subtitles from edited transcrip
+> L111: - 🎤 **Multi-Engine TTS**
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `abf7528f37d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ba049d4bfeaf` · [字段定义](../../DATASET.md)*

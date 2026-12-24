@@ -1,6 +1,6 @@
 # jmagly/kintsugi-usb
 
-⭐ 19 · Shell · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/kintsugi-usb) · 个人维护
+⭐ 20 · Shell · NOASSERTION · 推送 2026-07-31 · [GitHub](https://github.com/jmagly/kintsugi-usb) · 个人维护
 
 **给家用实验室/小机队运维者的 AI 辅助救援启动 U 盘**
 

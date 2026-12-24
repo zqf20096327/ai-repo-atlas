@@ -1,10 +1,10 @@
 # john-rocky/CoreML-Models
 
-⭐ 1,909 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 1,910 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/john-rocky/CoreML-Models) · [官网](https://john-rocky.github.io/) · 个人维护
 
-**面向 iOS/macOS 开发者的 Core ML 模型库目录**
+**iOS/macOS 开发者的 Core ML 模型库：转换好的 .mlpackage 与示例应用**
 
-收录已转换为 Core ML（.mlpackage）格式的模型清单，覆盖图像分类、目标检测、分割、图像生成、修复、上色、人脸识别、语音分离、TTS、Stable Diffusion 等类别。每个条目提供 Google Drive 下载链接、模型大小、输出格式、原始项目与许可证信息，部分条目附 Colab 转换脚本与 SwiftUI 示例工程。模型许可遵循各自原始项目；README 未提供统一安装命令，模型按条目单独下载。
+面向 iOS/macOS 开发者的 Core ML 模型目录：将 PyTorch/TensorFlow 等模型转换为可直接下载的 .mlpackage，按图像分类、目标检测、分割、图像生成、语音、TTS 等类别组织。每个条目附模型体积、输出张量规格、原始项目与许可证信息，多数条目提供 Google Drive 下载链接，部分提供 Colab 转换脚本与 SwiftUI 示例工程。各模型许可沿用原始项目，仓库本身提供 Pure Swift 实现的 ByteTrack 跟踪器代码。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按任务类别组织的 Core ML 模型目录（检测、分割、生成、语音等）
-- 每个模型附 Google Drive 下载链接与许可证来源标注
+- 按任务类别组织的 Core ML 模型目录，含输出张量规格与体积
+- 每个模型附原始项目与许可证信息
 - 部分条目提供 Colab 转换脚本与 SwiftUI 示例工程
-- 附带纯 Swift 实现的 ByteTrack 跟踪器，可叠加于检测结果
+- 提供 Pure Swift 的 ByteTrack 多目标跟踪实现（Kalman 滤波 + IoU 关联）
 
 ## 适用场景
 
-- 为 iOS/macOS 应用寻找可直接打包的 Core ML 模型
-- 参考示例工程学习模型在 Xcode 中的接入方式
-- 用 Colab 转换脚本自行转换 PyTorch 模型
+- 为 iOS 应用查找可直接集成的 Core ML 检测/分割模型
+- 查看某模型转 Core ML 后的输出张量格式与输入尺寸
+- 通过 Colab 脚本自行转换模型为 .mlpackage
 
 ## 场景标签
 
-`图像生成` `语音合成` `人脸识别` `图像视频处理` · 领域:内容生成
+`图像生成` `语音合成` `目标检测` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L9: This repository provides Core ML models and sample apps. Use the catalog below for existing Core ML integrations, ea
 > L13: Take a look this model zoo, and if you found the CoreML model you want,
-> L100: You can get the model converted to CoreML format from the link of Google drive.
+> L102: The license for each model conforms to the license for the original project.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `60fd9b8787ab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `58af130547a1` · [字段定义](../../DATASET.md)*

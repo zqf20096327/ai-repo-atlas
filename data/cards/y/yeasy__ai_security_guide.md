@@ -1,6 +1,6 @@
 # yeasy/ai_security_guide
 
-⭐ 148 · Python · 推送 2026-12-23 · [GitHub](https://github.com/yeasy/ai_security_guide) · [官网](https://baohua.ai/books/ai_security_guide/) · 个人维护 · 中文 README
+⭐ 149 · Python · 推送 2026-12-23 · [GitHub](https://github.com/yeasy/ai_security_guide) · [官网](https://baohua.ai/books/ai_security_guide/) · 个人维护 · 中文 README
 
 **面向学习者的中文大模型与智能体安全攻防指南书籍**
 

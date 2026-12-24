@@ -1,6 +1,6 @@
 # Rimagination/bili-note
 
-⭐ 373 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/bili-note) · 个人维护 · 中文 README
+⭐ 374 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Rimagination/bili-note) · 个人维护 · 中文 README
 
 **把 B 站课程视频和图文整理成 Markdown 学习笔记的 Agent 技能**
 

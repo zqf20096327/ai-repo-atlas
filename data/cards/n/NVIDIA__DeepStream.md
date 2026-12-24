@@ -1,6 +1,6 @@
 # NVIDIA/DeepStream
 
-⭐ 375 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/DeepStream) · [官网](https://docs.nvidia.com/metropolis/deepstream/dev-guide/) · 组织维护
+⭐ 378 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/NVIDIA/DeepStream) · [官网](https://docs.nvidia.com/metropolis/deepstream/dev-guide/) · 组织维护
 
 **NVIDIA 的 GPU 加速视频分析推理流水线开发 SDK**
 

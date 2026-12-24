@@ -1,6 +1,6 @@
 # ollama/ollama-claude-code
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama/ollama-claude-code) · 组织维护
 
 **让 Claude Code 使用 Ollama 本地/云端模型的插件**
 

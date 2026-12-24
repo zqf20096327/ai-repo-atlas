@@ -1,6 +1,6 @@
 # minthcm/minthcm
 
-⭐ 442 · PHP · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/minthcm/minthcm) · [官网](https://minthcm.org/) · 组织维护
+⭐ 443 · PHP · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/minthcm/minthcm) · [官网](https://minthcm.org/) · 组织维护
 
 **给中小企业和集成商的开源 HCM 人力资源管理系统**
 

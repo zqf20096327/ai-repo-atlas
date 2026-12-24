@@ -1,6 +1,6 @@
 # yixuzang01-design/xuan
 
-⭐ 6 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
+⭐ 6 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yixuzang01-design/xuan) · 个人维护 · 中文 README
 
 **在 AMD RDNA4 单卡上原生运行 MiniMax-H3 视频生成的 C++20/HIP 推理引擎**
 

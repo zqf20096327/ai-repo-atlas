@@ -1,6 +1,6 @@
 # rackslab/Slurm-web
 
-⭐ 627 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rackslab/Slurm-web) · [官网](https://slurm-web.com) · 组织维护
+⭐ 627 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rackslab/Slurm-web) · [官网](https://slurm-web.com) · 组织维护
 
 **为基于 Slurm 的 HPC/AI 集群提供 Web 监控仪表盘**
 

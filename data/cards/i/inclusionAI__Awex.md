@@ -1,6 +1,6 @@
 # inclusionAI/Awex
 
-⭐ 181 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/inclusionAI/Awex) · 组织维护
+⭐ 182 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/inclusionAI/Awex) · 组织维护
 
 **RL 训练-推理权重同步框架：秒级更新推理端模型参数**
 

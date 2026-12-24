@@ -1,6 +1,6 @@
 # unswitch-agent/unswitch
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
 
 **本地优先的个人 AI 助手，带沙箱安全与人工审批**
 

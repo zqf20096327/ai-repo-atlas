@@ -1,6 +1,6 @@
 # woctezuma/stable-diffusion-colab
 
-⭐ 321 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/woctezuma/stable-diffusion-colab) · [官网](https://github.com/Stability-AI/generative-models) · 个人维护
+⭐ 321 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/woctezuma/stable-diffusion-colab) · [官网](https://github.com/Stability-AI/generative-models) · 个人维护
 
 **在 Google Colab 上运行 SANA-Sprint 文生图模型的 notebook**
 

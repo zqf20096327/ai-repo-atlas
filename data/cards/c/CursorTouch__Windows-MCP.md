@@ -1,10 +1,10 @@
 # CursorTouch/Windows-MCP
 
-⭐ 13,176 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护
+⭐ 13,206 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护
 
-**让 AI agent 通过 MCP 控制Windows 系统的服务器**
+**让 AI Agent 通过 MCP 控制与操作 Windows 系统**
 
-轻量开源的 MCP 服务器，在 LLM 与 Windows 操作系统之间提供桥接，使接入的 agent 可执行文件导航、应用控制、UI 交互、QA 测试等任务。工具集覆盖键盘鼠标操作、窗口/UI 状态捕获，提供面向浏览器自动化的 DOM 模式（支持 Chrome/Edge/Firefox 等浏览器）。不依赖传统计算机视觉技术或特定微调模型，可配合任意 LLM 使用。以 PyPI 包分发，支持 uvx 直接运行、登录时后台任务，README 给出在 Claude Desktop、Perplexity Desktop、Gemini CLI、Qwen Code、Codex、Claude Code 等客户端中的配置方法。仅支持 Windows 10/11 与 Python 3.14+。
+一个连接 LLM Agent 与 Windows 操作系统的 MCP 服务器：提供文件导航、应用控制、窗口/桌面 UI 交互、键鼠模拟、UI 状态捕获等工具，供接入的 MCP 客户端调用完成自动化任务。不依赖传统视觉模型或微调模型，可配合任意 LLM（视觉可选），动作间延迟约 0.2-0.5 秒。要求 Windows 10/11 与 Python 3.14+，通过 PyPI（uvx）、源码或后台任务方式安装，README 给出在多个 MCP 客户端中的配置步骤。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 MCP 协议向客户端暴露 Windows UI 自动化工具（键鼠操作、窗口/UI 状态捕获）
-- 可配合任意 LLM，不依赖传统计算机视觉或微调模型
-- DOM 模式过滤浏览器 UI 元素，支持 Chrome/Edge/Firefox/Brave 等浏览器
-- 支持 uvx 运行、登录时计划任务后台运行与多种 MCP 客户端配置
+- 以 MCP 服务器形式为 Agent 提供 Windows UI 自动化工具集
+- 支持任意 LLM，不依赖计算机视觉技术或微调模型
+- use_dom 模式支持 Chrome/Edge/Firefox 等浏览器的网页内容自动化
+- 提供登录自启的后台任务（windows-mcp install/uninstall）
 
 ## 适用场景
 
 - 让 Claude Desktop 等 MCP 客户端代为操作 Windows 应用与文件
-- 用 LLM agent 做 Windows 应用的 QA 测试与 UI 自动化
-- 通过 DOM 模式做网页内容的自动化操作
+- 用 Agent 做 Windows 桌面应用的 QA 测试与流程自动化
+- 通过 DOM 模式自动化浏览器网页操作
 
 ## 场景标签
 
-`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L24: **Windows-MCP** is a lightweight, open-source project that enables seamless integration between AI agents and the W
 > L52: - **Use Any LLM (Vision Optional)**
-> L70: ## 🛠️Installation
+> L31: - Windows-MCP is now available on PyPI (thus supports `uvx windows-mcp`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cc20ad441b43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `423d2446d150` · [字段定义](../../DATASET.md)*

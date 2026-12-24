@@ -1,6 +1,6 @@
 # HamsterKun/Agent-Parliaments
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HamsterKun/Agent-Parliaments) · [官网](https://github.com/HamsterKun/Agent-Parliaments/releases/latest) · 个人维护 · 中文 README
 
 **让本地多个 AI Coding Agent 开会讨论并共识交付的桌面应用**
 

@@ -1,6 +1,6 @@
 # AltanS/collie
 
-⭐ 1,784 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AltanS/collie) · [官网](https://colliepwa.dev/) · 个人维护
+⭐ 1,785 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AltanS/collie) · [官网](https://colliepwa.dev/) · 个人维护
 
 **让开发者在手机上查看并回复终端 AI 编码代理的自托管 PWA**
 

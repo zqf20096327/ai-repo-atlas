@@ -1,6 +1,6 @@
 # jin-bo/agentao
 
-⭐ 318 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
+⭐ 318 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jin-bo/agentao) · [官网](https://agentao.cn) · 个人维护 · 中文 README
 
 **给 Python 开发者的本地优先、可治理的 AI agent 运行时**
 

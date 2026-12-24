@@ -1,6 +1,6 @@
 # iamvista/awesome-academic-map-tw
 
-⭐ 113 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
+⭐ 114 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
 
 **给台湾研究生与研究者的十站研究路线资源地图，含 AI 使用界线**
 

@@ -1,6 +1,6 @@
 # kkpkishan/llm-infra-planner
 
-⭐ 13 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/kkpkishan/llm-infra-planner) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/kkpkishan/llm-infra-planner) · 个人维护
 
 **浏览器端 LLM 硬件/成本估算计算器：VRAM、吞吐与云成本规划**
 

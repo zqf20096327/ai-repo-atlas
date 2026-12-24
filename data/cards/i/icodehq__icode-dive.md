@@ -1,6 +1,6 @@
 # icodehq/icode-dive
 
-⭐ 603 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
+⭐ 608 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
 **语音优先的桌面 computer-use 编排器，语音指挥编码 agent**
 

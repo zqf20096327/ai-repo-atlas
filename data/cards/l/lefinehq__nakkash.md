@@ -1,6 +1,6 @@
 # lefinehq/nakkash
 
-⭐ 97 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
+⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lefinehq/nakkash) · [官网](https://nakkash.lefine.ai) · 组织维护
 
 **面向 AI agent 的可编程动效与视频渲染引擎**
 

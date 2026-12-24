@@ -1,6 +1,6 @@
 # Davidyz/VectorCode
 
-⭐ 874 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Davidyz/VectorCode) · 个人维护
+⭐ 875 · Python · MIT · 推送 2026-02-23 · [GitHub](https://github.com/Davidyz/VectorCode) · 个人维护
 
 **为编程 LLM 提供代码仓库索引与上下文注入的工具，含 Neovim 插件**
 

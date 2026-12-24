@@ -1,6 +1,6 @@
 # 888newstep/ai-agent-platform
 
-⭐ 129 · Java · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/888newstep/ai-agent-platform) · 个人维护 · 中文 README
+⭐ 130 · Java · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/888newstep/ai-agent-platform) · 个人维护 · 中文 README
 
 **给开发者的 Java 企业 AI Agent 服务端：RAG+ReAct+评测**
 

@@ -1,6 +1,6 @@
 # purpleprobe/purpleprobe
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
 
 **给安全团队的开源 LLM 驱动自主渗透测试控制台**
 

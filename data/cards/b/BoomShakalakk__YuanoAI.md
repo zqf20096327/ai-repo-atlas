@@ -1,6 +1,6 @@
 # BoomShakalakk/YuanoAI
 
-⭐ 3 · PowerShell · 推送 2026-12-23 · [GitHub](https://github.com/BoomShakalakk/YuanoAI) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Photoshop UXP 插件：用即梦/ChatGPT 账号在 PS 内改图扩图**
 

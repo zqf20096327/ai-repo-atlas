@@ -1,6 +1,6 @@
 # kanfu-panda/pdlc-skills
 
-⭐ 19 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
+⭐ 19 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供 39 条命令的 PDLC 开发流程插件**
 

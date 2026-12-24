@@ -1,6 +1,6 @@
 # aquelity/AirBrowse
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/aquelity/AirBrowse) · [官网](https://aquelity.com) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/aquelity/AirBrowse) · [官网](https://aquelity.com) · 个人维护 · 中文 README
 
 **为 AI Agent 提供低 Token 浏览器自动化 MCP 服务器**
 

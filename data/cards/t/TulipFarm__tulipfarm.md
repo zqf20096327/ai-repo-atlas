@@ -1,6 +1,6 @@
 # TulipFarm/tulipfarm
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TulipFarm/tulipfarm) · [官网](https://tulipfarm.ai) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/TulipFarm/tulipfarm) · [官网](https://tulipfarm.ai) · 组织维护
 
 **自托管工作区：AI 代理操作共享记录前需人工审批**
 

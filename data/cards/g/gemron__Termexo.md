@@ -1,6 +1,6 @@
 # gemron/Termexo
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
+⭐ 131 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 个人维护 · 中文 README
 
 **为多种编码 Agent 提供本地终端工作台的桌面应用**
 

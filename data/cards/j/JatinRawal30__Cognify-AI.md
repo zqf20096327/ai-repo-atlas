@@ -1,6 +1,6 @@
 # JatinRawal30/Cognify-AI
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/JatinRawal30/Cognify-AI) · 个人维护
+⭐ 5 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JatinRawal30/Cognify-AI) · 个人维护
 
 **面向求职者的浏览器内 AI 编程面试模拟平台**
 

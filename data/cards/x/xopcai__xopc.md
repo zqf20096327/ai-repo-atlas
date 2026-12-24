@@ -1,6 +1,6 @@
 # xopcai/xopc
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
+⭐ 45 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
 
 **本地优先的个人 AI agent，统一管理工作记忆、任务与浏览器控制**
 

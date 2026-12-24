@@ -1,6 +1,6 @@
 # bbaz123/novel-studio
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bbaz123/novel-studio) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bbaz123/novel-studio) · 个人维护 · 中文 README
 
 **长篇小说作者：本地优先的 AI 小说创作与连续性管理工坊**
 

@@ -1,6 +1,6 @@
 # FunplayAI/funplay-unity-mcp
 
-⭐ 338 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FunplayAI/funplay-unity-mcp) · 组织维护 · 中文 README
+⭐ 339 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FunplayAI/funplay-unity-mcp) · 组织维护 · 中文 README
 
 **让 AI 助手直接操作 Unity Editor 的 MCP 服务器**
 

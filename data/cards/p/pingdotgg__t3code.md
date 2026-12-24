@@ -1,10 +1,10 @@
 # pingdotgg/t3code
 
-⭐ 109,695 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
+⭐ 110,769 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
 
-**从电脑或手机统一控制本机多个编程 Agent 的控制台**
+**开发者用统一界面远程控制多个编码 agent 的控制台**
 
-T3 Code 定位为编程 Agent 的控制平面：在本机运行用户已登录的编程 Agent（如 Claude Code、Codex、OpenCode 等，兼容任何 ACP 协议 Agent），并以统一界面对其发起任务、切换模型、在线程中传递任务、审批命令。提供桌面、Web 与 iOS/Android 客户端，通过一台服务器同步各端线程；支持经局域网、Tailscale 或 T3 Connect 远程访问；内置 Git 功能，每个线程可在独立 worktree 中运行并一键提交、推送、开 PR。源码采用 MIT 许可，但商标与品牌不可随 fork 沿用。
+开源的编码 agent 控制平面：在本机运行用户已登录的编码 agent（Claude Code、Codex、OpenCode、ACP 协议 agent 等），为它们提供统一线程界面。支持线程中途切换模型、跨 agent 交接任务；每个线程可用独立 Git worktree，一键查看 diff、提交、推送并开 PR。提供桌面端（macOS/Windows/Linux）、Web 端与 iOS/Android 应用，一台服务器同步所有客户端，可经局域网、Tailscale 或 T3 Connect 远程连接。需至少一个已安装并登录的 agent。源码 MIT 许可，商标另受限制。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ T3 Code 定位为编程 Agent 的控制平面：在本机运行用户已登录�
 
 ## 能力要点
 
-- 统一控制多个已登录的编程 Agent，兼容任何 ACP 协议 Agent
-- 桌面/Web/手机多端同步同一服务器上的线程
-- 每个线程可使用独立 Git worktree，一键 commit/push/开 PR
-- 支持局域网、Tailscale、T3 Connect 远程连接
+- 统一控制多个编码 agent，支持线程内切换模型与 agent 间任务交接
+- 驱动用户已有订阅的 agent，自身不转售 token
+- 内置 Git：每线程独立 worktree，一键 commit/push/开 PR
+- 桌面/Web/手机多端同步，支持局域网、Tailscale、T3 Connect 远程访问
 
 ## 适用场景
 
-- 在手机上远程审批家里/公司电脑上 Agent 的下一步操作
-- 在一个界面中管理并切换 Claude Code、Codex 等多个编程 Agent
-- 在线程中途更换模型或让一个 Agent 把任务交给另一个 Agent
-- 为 Agent 任务做隔离 worktree 与快捷 PR 流程
+- 在手机上审批办公室电脑里编码 agent 的下一步操作
+- 把 Claude 与 Codex 等多个编码 agent 收进一个界面管理
+- 给每个任务线程独立 worktree 做 PR 评审
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ T3 Code 定位为编程 Agent 的控制平面：在本机运行用户已登录�
 ## 证据(README 行号)
 
 > L7:  The open-source control plane for coding agents.
-> L22: It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP agent. If
-> L28: - **Desktop, web, and phone.** One server, and every client shows the same threads. There are apps for iOS and Andr
+> L20: T3 Code runs the coding agents on your machine and gives them one fast interface. Start a thread at your desk, then
+> L22: It works with Claude Code, Codex, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, GitHub Copilot, and a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c177f4280cf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0f6497aa82ff` · [字段定义](../../DATASET.md)*

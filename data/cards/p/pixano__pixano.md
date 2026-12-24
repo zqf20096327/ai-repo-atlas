@@ -1,6 +1,6 @@
 # pixano/pixano
 
-⭐ 65 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pixano/pixano) · [官网](https://pixano.github.io/) · 组织维护
 
 **计算机视觉数据集的 AI 辅助探索与标注工具**
 

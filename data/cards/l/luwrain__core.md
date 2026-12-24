@@ -1,6 +1,6 @@
 # luwrain/core
 
-⭐ 24 · Java · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护
+⭐ 24 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护
 
 **为视障用户无障碍平台的 Java 核心：让应用对盲人与 LLM 同样可操作**
 

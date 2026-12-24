@@ -1,6 +1,6 @@
 # rudrankriyam/Foundation-Models-Framework-CLI
 
-⭐ 67 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · [官网](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · 个人维护
+⭐ 67 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · [官网](https://github.com/rudrankriyam/Foundation-Models-Framework-CLI) · 个人维护
 
 **终端操作 Apple Foundation Models 框架的开发者 CLI**
 

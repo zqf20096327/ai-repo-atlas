@@ -1,6 +1,6 @@
 # attisvalentin/supacraft
 
-⭐ 19 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/attisvalentin/supacraft) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/attisvalentin/supacraft) · 个人维护
 
 **单二进制声明式后端：AI Agent 经 MCP 生成 supacraft.json 并运行 REST API**
 

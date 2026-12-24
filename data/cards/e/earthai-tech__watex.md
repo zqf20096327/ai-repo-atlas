@@ -1,6 +1,6 @@
 # earthai-tech/watex
 
-⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
+⭐ 17 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/earthai-tech/watex) · [官网](https://watex.readthedocs.io) · 组织维护
 
 **水文地质与ML研究者：从电法数据预测地下水**
 

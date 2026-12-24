@@ -1,6 +1,6 @@
 # mitulbidx/open-source-llm
 
-⭐ 12 · 推送 2026-12-16 · [GitHub](https://github.com/mitulbidx/open-source-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为需要无审查模型输出的用户托管 abliterated 模型推理 API**
 

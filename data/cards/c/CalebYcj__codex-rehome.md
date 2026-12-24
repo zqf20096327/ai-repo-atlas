@@ -1,6 +1,6 @@
 # CalebYcj/codex-rehome
 
-⭐ 477 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/CalebYcj/codex-rehome) · 个人维护 · 中文 README
+⭐ 478 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CalebYcj/codex-rehome) · 个人维护 · 中文 README
 
 **Codex Desktop 换机迁移与备份工具，打包代码与对话**
 

@@ -1,6 +1,6 @@
 # kenimo49/opencut-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/kenimo49/opencut-mcp) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kenimo49/opencut-mcp) · 个人维护
 
 **让 LLM agent 通过 MCP 操控 OpenCut 视频编辑器时间线的服务器**
 

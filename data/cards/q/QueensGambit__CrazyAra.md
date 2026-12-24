@@ -1,6 +1,6 @@
 # QueensGambit/CrazyAra
 
-⭐ 300 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/QueensGambit/CrazyAra) · [官网](https://lichess.org/@/CrazyAra) · 个人维护
+⭐ 301 · Jupyter Notebook · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/QueensGambit/CrazyAra) · [官网](https://lichess.org/@/CrazyAra) · 个人维护
 
 **深度学习国际象棋变体 UCI 引擎，下 Crazyhouse 等变体棋**
 

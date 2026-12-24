@@ -1,6 +1,6 @@
 # vahmoh/Veda
 
-⭐ 193 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/vahmoh/Veda) · [官网](https://www.vedaos.org) · 个人维护
+⭐ 211 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/vahmoh/Veda) · [官网](https://www.vedaos.org) · 个人维护
 
 **Rust 编写的桌面操作系统：内置可对话操作系统的 AI agent**
 

@@ -1,6 +1,6 @@
 # AGS26/basalt-manager
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AGS26/basalt-manager) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AGS26/basalt-manager) · 个人维护
 
 **为 Basalt 本地 LLM 服务器提供桌面安装、模型下载与调参聊天**
 

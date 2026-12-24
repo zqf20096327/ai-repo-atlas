@@ -1,6 +1,6 @@
 # Wlaeg/antigravity-pet
 
-⭐ 43 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护
+⭐ 44 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wlaeg/antigravity-pet) · [官网](https://wlaeg.github.io/antigravity-pet/) · 个人维护
 
 **Google Antigravity 的开源像素桌面宠物插件，实时展示 agent 状态**
 

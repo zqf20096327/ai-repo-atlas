@@ -1,6 +1,6 @@
 # octrow/ollama-rename-files
 
-⭐ 48 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/octrow/ollama-rename-files) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/octrow/ollama-rename-files) · 组织维护
 
 **用本地 Ollama 模型按文件内容重命名混乱文件的 CLI/GUI 工具**
 

@@ -1,6 +1,6 @@
 # lightsifter/sift-light
 
-⭐ 104 · JavaScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/lightsifter/sift-light) · 个人维护 · 中文 README
+⭐ 103 · JavaScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/lightsifter/sift-light) · 个人维护 · 中文 README
 
 **面向 AI agent 的本地证据优先搜索插件**
 

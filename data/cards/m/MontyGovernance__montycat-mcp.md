@@ -1,6 +1,6 @@
 # MontyGovernance/montycat-mcp
 
-⭐ 26 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/MontyGovernance/montycat-mcp) · [官网](https://montygovernance.com/docs) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MontyGovernance/montycat-mcp) · [官网](https://montygovernance.com/docs) · 组织维护
 
 **自托管 MCP 服务器：为 AI agents 提供共享持久记忆**
 

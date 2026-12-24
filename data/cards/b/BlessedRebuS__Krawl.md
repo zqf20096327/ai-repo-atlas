@@ -1,6 +1,6 @@
 # BlessedRebuS/Krawl
 
-⭐ 860 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BlessedRebuS/Krawl) · [官网](https://demo.krawlme.com/das_dashboard) · 个人维护
+⭐ 861 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BlessedRebuS/Krawl) · [官网](https://demo.krawlme.com/das_dashboard) · 个人维护
 
 **给安全团队提供 Web 蜜罐与反爬诱捕的云原生欺骗服务器**
 

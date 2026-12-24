@@ -1,6 +1,6 @@
 # dair-ai/AI-Papers-of-the-Week
 
-⭐ 13,449 · 推送 2026-12-21 · [GitHub](https://github.com/dair-ai/AI-Papers-of-the-Week) · 组织维护
+⭐ 13,452 · 推送 2026-12-21 · [GitHub](https://github.com/dair-ai/AI-Papers-of-the-Week) · 组织维护
 
 **面向研究者的每周精选 AI 论文清单**
 

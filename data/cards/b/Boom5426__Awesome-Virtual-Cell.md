@@ -1,6 +1,6 @@
 # Boom5426/Awesome-Virtual-Cell
 
-⭐ 350 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Virtual-Cell) · [官网](https://boom5426.github.io/Awesome-Virtual-Cell/) · 个人维护 · 中文 README
+⭐ 349 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Virtual-Cell) · [官网](https://boom5426.github.io/Awesome-Virtual-Cell/) · 个人维护 · 中文 README
 
 **虚拟细胞 AI 研究资源双语清单：1000+ 论文/数据集/基准**
 

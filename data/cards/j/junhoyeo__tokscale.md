@@ -1,10 +1,10 @@
 # junhoyeo/tokscale
 
-⭐ 6,082 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
+⭐ 6,089 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
 
-**终端 CLI：追踪多款 AI 编程 agent 的 token 用量与成本**
+**在终端追踪多种 AI 编码 agent 的 token 用量与成本**
 
-Tokscale 是一个 CLI 工具与可视化仪表盘，读取各 AI 编程 agent 在本地产生的会话/用量数据文件（SQLite、JSONL 等），汇总 token 消耗与成本，提供 TUI 视图（总览、按模型、按日、按小时、会话明细）及 Web 前端统计。支持读取的数据源覆盖数十个客户端（Claude Code、Codex CLI、Gemini CLI、Cursor、Cline、Devin 等），并支持将个人用量提交到全球排行榜生成公开主页。通过 npm/bunx 运行。
+Tokscale 是一个 CLI 工具加可视化面板，用于追踪多个 AI 编码 agent 的 token 消耗与成本。工作方式是读取各 agent 在本地的会话数据文件（如 Claude Code 的 ~/.claude/projects/、Codex CLI 的 ~/.codex/sessions/ 等约 60 个客户端的数据位置），汇总为总量、按模型、按日、按会话、按小时的统计视图，并通过 TUI 展示 Overview/Models/Daily/Session 等页面。用户可运行 submit 命令将用量数据提交到全球排行榜并生成公开主页。支持环境变量覆盖各客户端数据目录。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tokscale 是一个 CLI 工具与可视化仪表盘，读取各 AI 编程 agent �
 
 ## 能力要点
 
-- 读取数十个 AI 编程 agent 的本地会话数据文件并汇总 token 用量
-- TUI 提供总览、模型、每日、每小时与会话明细视图
-- bunx tokscale submit 可提交用量到全球排行榜并生成公开主页
-- 提供简体中文等多语言 README
+- 读取约 60 个 AI 编码 agent 的本地会话数据统计 token 用量与成本
+- TUI 面板提供总量、按模型、按日、按会话、按小时等视图
+- 支持 submit 命令提交数据到全球 token 排行榜并生成公开主页
+- 各客户端数据路径支持环境变量覆盖
 
 ## 适用场景
 
-- 统计自己在多个 AI 编程工具上的 token 花费
-- 按天/按模型分析 agent 使用情况
-- 查看全球开发者的 token 用量排行榜
+- 统计我在 Claude Code、Codex CLI 等 agent 上的 token 花费
+- 按模型和按日查看编码 agent 的用量分布
+- 把个人用量提交到排行榜生成公开主页
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ Tokscale 是一个 CLI 工具与可视化仪表盘，读取各 AI 编程 agent �
 
 > L3: > A high-performance CLI tool and visualization dashboard for tracking token usage and costs across multiple AI codi
 > L47: **Tokscale** helps you monitor and analyze your token consumption from:
-> L43: > **Run `bunx tokscale@latest submit` to submit your usage data to the leaderboard and create your public profile!*
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `ea5e2543794b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `445853e522d5` · [字段定义](../../DATASET.md)*

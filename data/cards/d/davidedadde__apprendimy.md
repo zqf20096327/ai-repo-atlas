@@ -1,6 +1,6 @@
 # davidedadde/apprendimy
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidedadde/apprendimy) · [官网](https://apprendimy.vercel.app) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidedadde/apprendimy) · [官网](https://apprendimy.vercel.app) · 个人维护
 
 **开源 AI 学习平台：把一个提示词变成带视频、测验和 AI 导师的课程**
 

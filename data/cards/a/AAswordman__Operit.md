@@ -1,6 +1,6 @@
 # AAswordman/Operit
 
-⭐ 10,376 · Kotlin · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AAswordman/Operit) · [官网](https://operit.app) · 个人维护 · 中文 README
+⭐ 10,404 · Kotlin · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AAswordman/Operit) · [官网](https://operit.app) · 个人维护 · 中文 README
 
 **Android 端 AI Agent 平台：本地与云模型执行设备任务**
 

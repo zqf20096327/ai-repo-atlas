@@ -1,6 +1,6 @@
 # Jian-app-90/anthropic-sdk
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Jian-app-90/anthropic-sdk) · [官网](https://jian-app-90.github.io/anthropic-sdk/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Jian-app-90/anthropic-sdk) · [官网](https://jian-app-90.github.io/anthropic-sdk/) · 个人维护
 
 **面向后端开发者的 Claude Messages API 类型化客户端介绍页**
 

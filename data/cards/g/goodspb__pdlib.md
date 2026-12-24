@@ -1,6 +1,6 @@
 # goodspb/pdlib
 
-⭐ 77 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
+⭐ 84 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
 
 **PHP 开发者的 dlib 绑定：人脸检测、关键点、识别与聚类**
 

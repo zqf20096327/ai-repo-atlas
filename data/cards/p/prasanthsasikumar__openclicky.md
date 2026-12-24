@@ -1,6 +1,6 @@
 # prasanthsasikumar/openclicky
 
-⭐ 84 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 个人维护
+⭐ 85 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/prasanthsasikumar/openclicky) · [官网](https://openclicky.org) · 个人维护
 
 **开源语音+屏幕助手：开口提问，指针指到答案并代为操作**
 

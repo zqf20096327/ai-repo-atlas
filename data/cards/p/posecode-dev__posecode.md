@@ -1,6 +1,6 @@
 # posecode-dev/posecode
 
-⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
+⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
 
 **面向动画工具、LLM 与网页产品的可检视 3D 人体动作文本格式**
 

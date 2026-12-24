@@ -1,6 +1,6 @@
 # joenorton/comfyui-mcp-server
 
-⭐ 416 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/joenorton/comfyui-mcp-server) · 个人维护
+⭐ 418 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/joenorton/comfyui-mcp-server) · 个人维护
 
 **让 AI 客户端通过 MCP 调用本地 ComfyUI 生成与迭代图像/音频/视频**
 

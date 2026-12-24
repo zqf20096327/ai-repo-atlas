@@ -1,6 +1,6 @@
 # AIDotNet/Sol
 
-⭐ 29 · C# · MIT · 推送 2026-10-09 · [GitHub](https://github.com/AIDotNet/Sol) · [官网](https://sol.routin.ai/) · 组织维护 · 中文 README
+⭐ 30 · C# · MIT · 推送 2026-10-09 · [GitHub](https://github.com/AIDotNet/Sol) · [官网](https://sol.routin.ai/) · 组织维护 · 中文 README
 
 **浏览器端可视化 AI 画布：节点式编排图像、视频与文本生成**
 

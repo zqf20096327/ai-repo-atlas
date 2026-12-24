@@ -1,6 +1,6 @@
 # onnx/onnx-shape-inference
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/onnx/onnx-shape-inference) · [官网](https://pypi.org/project/onnx-shape-inference/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onnx/onnx-shape-inference) · [官网](https://pypi.org/project/onnx-shape-inference/) · 个人维护
 
 **ONNX 模型的符号形状推理库，直接在 IR 上推算张量形状**
 

@@ -1,10 +1,10 @@
 # proxysoul/Empryo
 
-⭐ 1,697 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 个人维护
+⭐ 1,697 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/proxysoul/Empryo) · [官网](https://empryo.com/) · 个人维护
 
-**面向开发者与普通用户的多平台 AI 编码 agent**
+**多端编码 agent：映射代码库、按名改码并自查，可多代理协作**
 
-Empryo 提供桌面、终端与手机三端的编码 agent：先为项目建立代码地图，按函数/类名称精确编辑，并在同一回合内运行 typecheck、lint 和测试自查；按项目记录决策与历史缺陷。Mito 功能可同时管理多个单任务 agent，执行推送/发布前需用户确认。通过 /login 支持用已有订阅（ChatGPT、Copilot、Grok、Kimi）登录，也接受 API key 或本地模型。注意：仓库声明非开源，且当前版本私有开发，页面 release 不可安装。
+Empryo 是面向桌面、终端和手机的编码 agent：先建立代码库映射判断改动影响范围，按函数/类名精确替换编辑，并在同一轮内运行 typecheck、lint 与测试自查修复；按项目记住决策与历史缺陷。Mito 功能可同时调度多个 agent 分工执行任务，未经确认不推送或发布。支持通过已有订阅（ChatGPT/Copilot/Grok/Kimi）、API key 或本地模型接入；提供 CLI、桌面应用与移动端，支持 ACP 协议接入编辑器。仓库公开源码为旧版 SoulForge v2，当前版本为闭源私有开发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Empryo 提供桌面、终端与手机三端的编码 agent：先为项目建立�
 
 ## 能力要点
 
-- 基于代码地图先读后改，按函数/类名精确编辑
-- 同一回合内自查 typecheck、lint 与测试并修复
-- Mito 可并行管理多个单任务 agent，推送/发布需确认
-- 手机扫码 /remote 远程查看与控制电脑上的 agent
+- 基于代码库映射预判改动影响后按名称精确编辑
+- 同一轮内完成 typecheck/lint/测试的自查修复
+- Mito 多 agent 调度，分任务开道并汇总需人工确认
+- 支持已有订阅账号、API key、本地模型，并提供 ACP 接入编辑器
 
 ## 适用场景
 
-- 在桌面和终端用 AI agent 修改与重构代码
-- 让多个 agent 并行处理跨项目的编码任务
-- 在手机上远程查看并批准 agent 的执行步骤
+- 在终端、桌面或手机上让 agent 完成代码修改并自动跑测试
+- 用 Mito 同时驱动多个 agent 并行处理跨项目任务
+- 在 CI 脚本或支持 ACP 的编辑器中运行同一编码 agent
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Empryo 提供桌面、终端与手机三端的编码 agent：先为项目建立�
 
 ## 证据(README 行号)
 
+> L7: A coding agent for your desktop, terminal and phone. It maps your code, edits it by name and checks its own work. Wh
 > L41: Run `/login` and sign in with a subscription you have, like ChatGPT, Copilot, Grok or Kimi. An API key or a local m
 > L77: Same agent, same map, same memory. Run it in the terminal, without a screen in scripts and CI, or in any editor tha
-> L87: Issues, translations and morphs for Empryo. The source code you see here is SoulForge v2, the version before Empryo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `673b26a7fcd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `23f615bbb3d3` · [字段定义](../../DATASET.md)*

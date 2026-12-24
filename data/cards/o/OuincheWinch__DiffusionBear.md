@@ -1,6 +1,6 @@
 # OuincheWinch/DiffusionBear
 
-⭐ 54 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OuincheWinch/DiffusionBear) · [官网](https://www.diffusionbear.com/) · 组织维护
 
 **给 Apple Silicon Mac 用户的本地离线 AI 图像生成工作室**
 

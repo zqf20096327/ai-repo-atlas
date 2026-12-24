@@ -1,6 +1,6 @@
 # Vocaler-AI/music-skills
 
-⭐ 35 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vocaler-AI/music-skills) · [官网](https://skills.vocaler.ai) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Vocaler-AI/music-skills) · [官网](https://skills.vocaler.ai) · 组织维护
 
 **面向音乐创作者的 AI agent 技能集合：写歌、提示词、制作与发行**
 

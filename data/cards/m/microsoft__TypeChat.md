@@ -1,6 +1,6 @@
 # microsoft/TypeChat
 
-⭐ 8,693 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
+⭐ 8,694 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/TypeChat) · [官网](https://microsoft.github.io/TypeChat/) · 组织维护 · 中文 README
 
 **帮开发者用类型定义构建自然语言接口的库**
 

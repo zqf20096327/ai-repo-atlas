@@ -1,6 +1,6 @@
 # basionwang-bot/HermesPet
 
-⭐ 610 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/basionwang-bot/HermesPet) · [官网](https://hermespet.cc) · 个人维护 · 中文 README
+⭐ 609 · TypeScript · 推送 2026-12-19 · [GitHub](https://github.com/basionwang-bot/HermesPet) · [官网](https://hermespet.cc) · 个人维护 · 中文 README
 
 **macOS 刘海 AI 桌宠：多终端并行任务控制面**
 

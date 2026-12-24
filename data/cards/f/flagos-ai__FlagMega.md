@@ -1,6 +1,6 @@
 # flagos-ai/FlagMega
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/flagos-ai/FlagMega) · [官网](https://flagos-ai.github.io/FlagMega/) · 组织维护 · 中文 README
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/flagos-ai/FlagMega) · [官网](https://flagos-ai.github.io/FlagMega/) · 组织维护 · 中文 README
 
 **面向 FlagTree 的分段式模型编译器，可停靠编辑续跑**
 

@@ -1,6 +1,6 @@
 # TravnikovDev/Minecraft-GPT
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/TravnikovDev/Minecraft-GPT) · [官网](https://minecraft-gpt.com) · 个人维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/TravnikovDev/Minecraft-GPT) · [官网](https://minecraft-gpt.com) · 个人维护
 
 **Minecraft 里的自主 AI 玩家：自己玩全流程并接受主人聊天指令**
 

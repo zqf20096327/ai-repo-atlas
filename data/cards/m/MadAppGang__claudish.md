@@ -1,6 +1,6 @@
 # MadAppGang/claudish
 
-⭐ 1,022 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/MadAppGang/claudish) · [官网](https://claudish.com) · 组织维护
+⭐ 1,022 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/MadAppGang/claudish) · [官网](https://claudish.com) · 组织维护
 
 **让 Claude Code 通过本地代理使用任意 AI 模型的 CLI 工具**
 

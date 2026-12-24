@@ -1,6 +1,6 @@
 # linkml/linkml-store
 
-⭐ 28 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/linkml/linkml-store) · [官网](https://linkml.io/linkml-store) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/linkml/linkml-store) · [官网](https://linkml.io/linkml-store) · 组织维护
 
 **多后端数据管理与集成平台，提供统一查询、索引与 RAG 能力**
 

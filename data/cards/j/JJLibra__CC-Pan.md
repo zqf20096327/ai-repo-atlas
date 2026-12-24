@@ -1,6 +1,6 @@
 # JJLibra/CC-Pan
 
-⭐ 146 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/JJLibra/CC-Pan) · [官网](https://salad-pan.github.io) · 组织维护
+⭐ 145 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/JJLibra/CC-Pan) · [官网](https://salad-pan.github.io) · 组织维护
 
 **基于通道压缩扩散的全色锐化模型，生成高分辨率多光谱影像**
 

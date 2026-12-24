@@ -1,6 +1,6 @@
 # ThinkOffApp/tensorfold-iphone
 
-⭐ 446 · Swift · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护 · 中文 README
+⭐ 449 · Swift · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ThinkOffApp/tensorfold-iphone) · 组织维护 · 中文 README
 
 **iPhone 离线语音/文字聊天应用，本地运行 Qwen4-35B**
 

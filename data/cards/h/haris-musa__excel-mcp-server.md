@@ -1,6 +1,6 @@
 # haris-musa/excel-mcp-server
 
-⭐ 4,434 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
+⭐ 4,438 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
 
 **让 Claude/Cursor 等 AI 客户端创建和编辑 Excel 文件的 MCP 服务器**
 

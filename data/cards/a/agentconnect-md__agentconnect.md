@@ -1,10 +1,10 @@
 # agentconnect-md/agentconnect
 
-⭐ 1,583 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentconnect-md/agentconnect) · [官网](https://www.agentconnect.md) · 组织维护 · 中文 README
+⭐ 1,584 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agentconnect-md/agentconnect) · [官网](https://www.agentconnect.md) · 组织维护 · 中文 README
 
-**多智能体协作平台：让 AI 代理随团队在聊天与代码平台中协同工作**
+**让多 AI agent 在团队 IM 与代码平台上协作的开源平台**
 
-开源多代理平台，把 Claude Code、Codex、DeepSeek 等 ACP 兼容代理接入团队已有的 Slack、Teams、Telegram、GitHub 等会话与工作流。核心机制：为每个代理配置角色、运行时、模型、工作区、工具与沙箱策略；代理可互相调用并保留记忆；由 Jev 组件负责代理路由、会话决策与模型选择；架构分 Daemon、Relay、Control Plane 三层，支持 Docker Compose 与 Helm/Kubernetes 自托管，Apache-2.0 许可。
+开源多 agent 协作平台：把 Claude Code、Codex、DeepSeek 等 ACP 兼容运行时接入 Slack、Teams、Telegram、微信、Lark 等消息渠道，以及 GitHub、GitLab、Azure DevOps 等代码平台，人 agent 在共享会话中协同。各 agent 可配置独立运行时、模型、工具、沙箱与权限，通过 Jev 做路由与模型选择，支持记忆、知识发布、定时/webhook 触发。核心 Apache-2.0，可自托管，提供控制台管理 agent、会话、调度与守护进程。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 将 ACP 兼容代理接入 Slack/Teams/GitHub 等 25 种消息与代码平台
-- 每个代理可独立配置运行时、模型、工作区、工具与权限边界
-- Jev 提供 Decisions 机制：路由会话、选择评审代理与运行时/模型
-- Daemon/Relay/Control Plane 三层架构，代理执行留在自托管环境
+- 接入 Slack/Teams/Telegram/微信/Lark 等多平台与 GitHub/GitLab 等代码平台
+- 支持任意 ACP 兼容运行时并存，可按任务独立配置运行时、模型、工具与沙箱
+- Jev 负责 agent 路由与模型选择，可复用 Decisions 决定触发与路由
+- Docker Compose 一键启动，官方 Helm chart 支持 Kubernetes 部署
 
 ## 适用场景
 
-- 让多个 AI 代理和团队成员在同一个会话里协作分诊 issue
-- 按角色配置多个代理对 GitHub PR 做定制化代码评审
-- 从定时任务或 webhook 触发例行运维并让异常进入共享会话
-- 通过代理自动跟进上游变更并维护私有 fork
+- 在共享会话里让多个 agent 分工处理 issue 分诊与修复
+- 给新 PR 自动配置通用/架构/安全等多种审查 agent
+- 从 webhook 或定时任务启动运维流程并保持人工决策可见
+- 自托管管理团队全部 agent 的会话、调度与权限
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L59: AgentConnect is an open-source platform where teams and multiple AI agents work
 > L64: for agent routing and model selection.
-> L130: - **Stay in control.** Self-host the Apache-2.0 stack and keep agent execution
+> L112:  other ACP-compatible runtime run side by side, and changing one does not
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `db5de663e7b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b4b7c46454a9` · [字段定义](../../DATASET.md)*

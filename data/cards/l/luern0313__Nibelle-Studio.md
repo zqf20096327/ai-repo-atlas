@@ -1,6 +1,6 @@
 # luern0313/Nibelle-Studio
 
-⭐ 67 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luern0313/Nibelle-Studio) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luern0313/Nibelle-Studio) · 个人维护 · 中文 README
 
 **为 AI 设计的矢量绘画引擎，让 AI 生成可编辑画稿**
 

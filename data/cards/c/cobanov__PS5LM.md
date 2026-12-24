@@ -1,10 +1,10 @@
 # cobanov/PS5LM
 
-⭐ 942 · C++ · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
+⭐ 945 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
 
-**破解版 PS5 上的 llama.cpp 模型服务器：电视上跑 GGUF 模型并供全屋调用**
+**让越狱 PS5 在主机 GPU 上原生运行 GGUF 模型的本地服务器**
 
-面向已破解 PS5 的本地模型服务器应用：以 llama.cpp Vulkan 后端在主机 RDNA 2 GPU 上加载 GGUF 模型，通过 OpenAI、Anthropic 与 TypeSafe 风格 API 服务局域网设备，并在电视界面展示流式请求、温度功耗监控与模型管理。规划器按可用内存自动选取上下文长度与缓存配置，应用从 Hugging Face 自行下载模型。要求固件 7.00–13.60 且加载 kstuff-lite、etaHEN 等 payload；多主机 fleet 切分推理为实验性且 RPC 无鉴权。
+面向已越狱 PS5 的 llama.cpp 移植应用：将 GGUF 模型加载到主机 RDNA 2 GPU（Vulkan 后端，可用约 11.4 GB 共享内存），通过 OpenAI/Anthropic 兼容 API 与浏览器聊天页向局域网设备提供服务；支持 Hugging Face 自动下载模型、上下文长度规划、多模态输入、决策模型端点 /v1/systemone、可选 logits 内省端点，以及实验性的多主机 RPC 分片推理。需固件 7.00–13.60 并加载 kstuff-lite、etaHEN 等 payload，通过 FTP 安装 zip 包运行，无 GPL-3.0-or-later 许可之外的商业版本声明。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- llama.cpp Vulkan 后端运行于 PS5 GPU，支持其全部架构与量化格式
-- 提供 OpenAI /v1/chat/completions、Anthropic /v1/messages 及 /v1/systemone 决策 API
-- 内置规划器按空闲内存为 GGUF 选取最长上下文与缓存配置
-- 实验性 fleet 可将一个 GGUF 经 RPC 切分到多台 PS5 与 PC GPU/CPU
+- llama.cpp Vulkan 后端在 PS5 GPU 上运行任意 GGUF 架构与量化
+- 提供 OpenAI /v1/chat/completions、/v1/responses 与 Anthropic /v1/messages 兼容端点
+- 决策模型端点 /v1/systemone，一次前向输出带概率的类型化判定
+- 实验性 fleet：经 RPC 将一个 GGUF 分片到多台主机与 PC 的 CPU/GPU
 
 ## 适用场景
 
-- 把破解 PS5 变成家庭局域网内的私有模型服务器
-- 让笔记本、手机或 Codex/Claude Code 等编码工具连接主机上的模型
-- 在电视上直观查看模型生成过程与主机温度功耗负载
-- 单机内存不够时用多台主机加 PC 混合切分跑大模型
+- 在家里把 PS5 变成局域网内所有设备的私有模型服务器
+- 让编码工具（Codex、Claude Code、opencode）指向主机上的模型
+- 用决策模型对文本和图像做快速 yes/no 与评分判定
+- 把单卡放不下的模型分片到多台主机上运行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6:  llama.cpp on the console's GPU, with OpenAI and Anthropic APIs and a screen made for the TV.
-> L17: PS5LM is for anyone with a jailbroken PS5 who wants a private model server at home. It loads a GGUF
-> L34: - **It runs on the GPU.** llama.cpp's Vulkan backend on the console's RDNA 2 GPU, with 11.4 GB of the
+> L18: PS5LM is for anyone with a jailbroken PS5 who wants a private model server at home. It loads a GGUF
+> L35: - **It runs on the GPU.** llama.cpp's Vulkan backend on the console's RDNA 2 GPU, with 11.4 GB of the
+> L38: - **It answers your network.** OpenAI's `/v1/chat/completions` and `/v1/responses` (Codex works against
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `2e2c5689626a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5768e3cbfba9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # zacharytamas/spindle-runtime
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zacharytamas/spindle-runtime) · [官网](https://spindle.tools) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zacharytamas/spindle-runtime) · [官网](https://spindle.tools) · 个人维护
 
 **在 Node/Bun 上运行 Standard Agent 规范项目的自托管运行时**
 

@@ -1,6 +1,6 @@
 # Ratna-Babu/Ai-Website-Builder
 
-⭐ 229 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
+⭐ 230 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/Ratna-Babu/Ai-Website-Builder) · [官网](https://ai-website-builder-mu.vercel.app) · 个人维护
 
 **开发者自托管：用提示词生成 React 网站并浏览器内实时编辑**
 

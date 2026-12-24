@@ -1,6 +1,6 @@
 # pacocartones/free-llm-api-hub
 
-⭐ 216 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 个人维护
+⭐ 218 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 个人维护
 
 **面向开发者的免费层 LLM API 持续核验数据集（98 家）**
 

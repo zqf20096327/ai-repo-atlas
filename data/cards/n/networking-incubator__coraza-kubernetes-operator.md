@@ -1,6 +1,6 @@
 # networking-incubator/coraza-kubernetes-operator
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/networking-incubator/coraza-kubernetes-operator) · 组织维护
 
 **为 Kubernetes Gateways 提供声明式 WAF 管理的运维器**
 

@@ -1,6 +1,6 @@
 # AugmentedValueAcceleration/ava-supernova
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
 
 **开源 AI 编码 agent（VS Code 扩展），BYOK 或本地模型，带持久记忆**
 

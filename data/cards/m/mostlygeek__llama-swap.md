@@ -1,10 +1,10 @@
 # mostlygeek/llama-swap
 
-⭐ 6,588 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
+⭐ 6,595 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
 
-**本地多模型按需热切换代理：为本地 AI 服务器管理模型交换**
+**本地 AI 服务器按需热切换与多模型调度代理**
 
-用 Go 编写的本地推理服务器代理：按请求按需启动、切换和卸载多个本地 AI 服务器（llama.cpp、vllm、stable-diffusion.cpp、ComfyUI 等），对外提供 OpenAI/Anthropic 兼容端点及 Web UI。单二进制加单配置文件即可运行，无外部依赖；支持 Docker/Podman、API Key、TTL 自动卸载、profiles 路由、并发模型交换矩阵、日志流与 Prometheus 指标。提供 Homebrew/MacPorts/WinGet/预编译二进制/源码等多种安装方式。
+以 Go 编写的本地模型代理层，用户通过一个二进制与一份配置文件声明多个推理服务器（llama.cpp、vllm、stable-diffusion.cpp、audio.cpp、ComfyUI 等），请求到达时自动启动/卸载对应模型实现按需热切换。提供 OpenAI/Anthropic 兼容端点、Web UI、日志流、Prometheus 指标、API key、TTL 自动卸载与并发模型矩阵。安装途径覆盖 Docker、Homebrew、MacPorts、WinGet、发布二进制与源码编译（需 Go 与 Node.js）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按需热切换本地 AI 服务器，TTL 自动卸载与 hooks 预加载
-- OpenAI、Anthropic、llama-server、SDAPI 等多类 API 端点代理
-- 提供 Web UI、Playground、请求指标与日志流监控
-- profiles 与 swap matrix DSL 支持运行时路由与并发模型
+- 按需启动/卸载本地推理服务器实现模型热切换，支持自定义 swap 矩阵并发运行多模型
+- OpenAI、Anthropic、llama-server、SDAPI 等多套 API 端点转发
+- Web UI 含 Playground、请求指标与捕获，远程日志流与 /metrics Prometheus 端点
+- TTL 自动卸载、hooks 预加载、stripParams/setParams 请求过滤
 
 ## 适用场景
 
-- 单机 GPU 上按需运行多个本地大模型并自动切换
-- 为本地推理服务器提供 OpenAI/Anthropic 兼容 API 网关
-- 用 profiles 在不同模型组合间切换工作配置
+- 在本机按需运行多个 LLM 并自动切换
+- 为 ComfyUI/语音/图像生成服务器提供统一代理入口
+- 远程监控各模型的运行日志与 GPU 指标
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Run multiple generative AI models on your machine and hot-swap between them on demand. llama-swap works with any Ope
-> L10: Built in Go for performance and simplicity, llama-swap has zero dependencies and is incredibly easy to set up. Get 
 > L19: - ✅ On-demand model switching for many local AI servers (llama.cpp + forks, vllm, stable-diffusion.cpp, audio.cpp, 
+> L53: - ✅ llama-swap API
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1de0aaf72887` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4fd371ac8094` · [字段定义](../../DATASET.md)*

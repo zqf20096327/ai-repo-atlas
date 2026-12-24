@@ -1,6 +1,6 @@
 # microsoft/gpt-review
 
-⭐ 307 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/gpt-review) · 组织维护
+⭐ 308 · Python · MIT · 推送 2026-04-29 · [GitHub](https://github.com/microsoft/gpt-review) · 组织维护
 
 **用 OpenAI/Azure OpenAI 审查 PR、问答与生成提交信息的 CLI**
 

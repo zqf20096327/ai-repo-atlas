@@ -1,6 +1,6 @@
 # nickjvandyke/opencode.nvim
 
-⭐ 3,956 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
+⭐ 3,953 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nickjvandyke/opencode.nvim) · 个人维护
 
 **Neovim 插件：在编辑器中向 OpenCode 发送位置并回收编辑**
 

@@ -1,6 +1,6 @@
 # leondavi/NErlNet
 
-⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/leondavi/NErlNet) · 组织维护
+⭐ 54 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/NErlNet) · [官网](https://leondavi.github.io/NErlNet/) · 组织维护
 
 **面向研究者的 IoT/边缘分布式与联邦学习框架**
 

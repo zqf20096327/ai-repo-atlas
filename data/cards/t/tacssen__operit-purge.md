@@ -1,6 +1,6 @@
 # tacssen/operit-purge
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/tacssen/operit-purge) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/tacssen/operit-purge) · 个人维护 · 中文 README
 
 **给 Operit 注入破甲提示词与拒答自动重答的 ToolPkg 插件**
 

@@ -1,6 +1,6 @@
 # Jouqio/climate-aware-pv-forecasting
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/Jouqio/climate-aware-pv-forecasting) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-08-03 · [GitHub](https://github.com/Jouqio/climate-aware-pv-forecasting) · 个人维护
 
 **面向科研的印尼多站点光伏发电量预测与目标泄漏量化框架**
 

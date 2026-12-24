@@ -1,6 +1,6 @@
 # lhlizdabezt/NhapMonAI
 
-⭐ 35 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
+⭐ 36 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
 
 **读取图像/视频中越南车牌并做本地门禁核验的桌面应用**
 

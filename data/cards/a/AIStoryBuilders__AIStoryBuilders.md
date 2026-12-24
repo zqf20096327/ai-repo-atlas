@@ -1,6 +1,6 @@
 # AIStoryBuilders/AIStoryBuilders
 
-⭐ 73 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
+⭐ 73 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AIStoryBuilders/AIStoryBuilders) · [官网](https://aistorybuilders.com/) · 个人维护
 
 **AI 小说写作应用：Windows 桌面与浏览器双端**
 

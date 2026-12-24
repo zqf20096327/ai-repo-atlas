@@ -1,6 +1,6 @@
 # upgini/upgini
 
-⭐ 362 · Python · BSD-3-Clause · 推送 2026-12-18 · [GitHub](https://github.com/upgini/upgini) · [官网](https://upgini.com) · 组织维护
+⭐ 362 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/upgini/upgini) · [官网](https://upgini.com) · 组织维护
 
 **为 ML 管线从外部数据源检索并生成相关特征的 Python 库**
 

@@ -1,6 +1,6 @@
 # AnkitNayak-dev/CrawlAI-RAG
 
-⭐ 157 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/AnkitNayak-dev/CrawlAI-RAG) · 个人维护
+⭐ 158 · Python · MIT · 推送 2026-02-15 · [GitHub](https://github.com/AnkitNayak-dev/CrawlAI-RAG) · 个人维护
 
 **把网站爬取并索引成可用自然语言提问的知识库的 RAG 平台**
 

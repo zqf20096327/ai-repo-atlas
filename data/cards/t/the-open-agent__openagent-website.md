@@ -1,6 +1,6 @@
 # the-open-agent/openagent-website
 
-⭐ 10 · MDX · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/the-open-agent/openagent-website) · [官网](https://openagentai.org) · 组织维护
+⭐ 11 · MDX · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/the-open-agent/openagent-website) · [官网](https://openagentai.org) · 组织维护
 
 **OpenAgent 文档站的 Next.js/Fumadocs 源码**
 

@@ -1,6 +1,6 @@
 # malhotradarya/chatdev
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/malhotradarya/chatdev) · [官网](https://malhotradarya.github.io/chatdev/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/malhotradarya/chatdev) · [官网](https://malhotradarya.github.io/chatdev/) · 个人维护
 
 **给 Python 开发者用多智能体角色团队生成应用的开发框架**
 

@@ -1,6 +1,6 @@
 # txp666/PageBridge
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/txp666/PageBridge) · [官网](https://pagebridge.modusignal.cn/) · 个人维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/txp666/PageBridge) · [官网](https://pagebridge.modusignal.cn/) · 个人维护 · 中文 README
 
 **Mac/Win 原生 PDF 翻译阅读与 AI 问答工作区**
 

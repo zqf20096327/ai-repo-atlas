@@ -1,6 +1,6 @@
 # Porabuild/Poracode
 
-⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Porabuild/Poracode) · [官网](https://poracode.com) · 组织维护
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Porabuild/Poracode) · [官网](https://poracode.com) · 组织维护
 
 **多 AI 编码 agent 的统一桌面窗口：并行运行与编排**
 

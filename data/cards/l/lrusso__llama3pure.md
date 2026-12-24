@@ -1,6 +1,6 @@
 # lrusso/llama3pure
 
-⭐ 26 · HTML · MIT · 推送 2026-11-16 · [GitHub](https://github.com/lrusso/llama3pure) · [官网](https://lrusso.github.io/llama3pure) · 个人维护
+⭐ 26 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lrusso/llama3pure) · [官网](https://lrusso.github.io/llama3pure) · 个人维护
 
 **三套 Llama3/Gemma 推理引擎：纯 C 桌面版、纯 JS 的 Node.js 与 Web 版**
 

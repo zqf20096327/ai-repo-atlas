@@ -1,6 +1,6 @@
 # rafaeldjsm/accounting-agent
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rafaeldjsm/accounting-agent) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rafaeldjsm/accounting-agent) · 个人维护
 
 **课程项目：带工具调用与人工审批的会计 Agent**
 

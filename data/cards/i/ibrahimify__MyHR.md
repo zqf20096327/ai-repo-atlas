@@ -1,6 +1,6 @@
 # ibrahimify/MyHR
 
-⭐ 16 · Python · 推送 2026-12-23 · [GitHub](https://github.com/ibrahimify/MyHR) · [官网](https://ibrahimify.github.io/MyHR) · 个人维护
+⭐ 17 · Python · 推送 2026-12-24 · [GitHub](https://github.com/ibrahimify/MyHR) · [官网](https://ibrahimify.github.io/MyHR) · 个人维护
 
 **本地运行的人事记录与晋升/薪酬管理桌面应用**
 

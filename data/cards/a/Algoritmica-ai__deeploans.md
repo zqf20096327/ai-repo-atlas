@@ -1,6 +1,6 @@
 # Algoritmica-ai/deeploans
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/Algoritmica-ai/deeploans) · [官网](https://algoritmica.ai/) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Algoritmica-ai/deeploans) · [官网](https://algoritmica.ai/) · 组织维护
 
 **结构化金融贷款级数据的处理与建模开源框架**
 

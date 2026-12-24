@@ -1,6 +1,6 @@
 # dbeaver/dbeaver
 
-⭐ 52,794 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dbeaver/dbeaver) · [官网](https://dbeaver.io) · 组织维护
+⭐ 52,808 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dbeaver/dbeaver) · [官网](https://dbeaver.io) · 组织维护
 
 **面向开发者和数据库管理员的多平台通用数据库工具与 SQL 客户端**
 

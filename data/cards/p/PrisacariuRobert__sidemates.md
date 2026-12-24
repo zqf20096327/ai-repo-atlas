@@ -1,6 +1,6 @@
 # PrisacariuRobert/sidemates
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PrisacariuRobert/sidemates) · [官网](https://openbots.foundation) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PrisacariuRobert/sidemates) · [官网](https://openbots.foundation) · 个人维护
 
 **Mac 本地多 AI 队友应用：代操作 Mail/Calendar/浏览器并先请示**
 

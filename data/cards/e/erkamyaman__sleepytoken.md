@@ -1,10 +1,10 @@
 # erkamyaman/sleepytoken
 
-⭐ 2,593 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 2,669 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
-**夜间调度编码代理消耗剩余额度，把笔记想法变成项目**
+**夜间调度已装编码代理消耗剩余额度，把笔记想法做成项目**
 
-一个 Rust 编写的 CLI 工具：读取你的 Claude/Codex/Gemini 等 agent 会话、Markdown/org 笔记、TODO 注释、GitHub issues 等想法来源，排序后由 agent 挑选当晚任务，把想法逐项整理成 SPEC.md 并交给多个编码 agent 并行实现；额度用尽的任务回队等待窗口重置后接力，早晨生成 REPORT.md。支持 brew/npm/cargo 安装与三平台预编译二进制，本地运行时对敏感信息做脱敏。需已登录的编码 agent， paid overage 关闭时无额外费用。
+一个 CLI 编排器：读取用户与各编码代理的会话记录、Markdown/Org 笔记、TODO 注释、GitHub issues 等来源，对反复出现的想法排序并挑选当晚任务；逐项生成 SPEC.md 后，让用户已安装的代理（Claude Code、Codex、Gemini CLI、Grok CLI 等）并行执行，额度耗尽则等待窗口重置并由下一代理接手，晨间输出报告。各任务文件夹为独立 git 仓库，逐次 checkpoint，修复停留在本地分支不推送。提供 brew/npm/cargo 安装与预编译二进制。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 11 种 agent 会话、笔记、issues 等想法来源并排序
-- 多 agent 并行接力：额度耗尽自动等待窗口重置
-- 按各 agent 的用量报告规划夜间预算（reserve_percent 等）
-- 每个任务独立 git 仓库与检查点提交，早晨生成报告与 replay 回放
+- 读取 21 天内代理会话与多种笔记源，按频次/新近度对想法排序
+- 按各代理可读的额度与重置时间规划调度，额度耗尽后窗口重置再续
+- 任务文件夹独立 git 仓库，每次运行一个 checkpoint commit
+- 本地 Web 页面（仅 127.0.0.1）实时查看当晚运行
 
 ## 适用场景
 
-- 睡觉前让闲置的订阅额度自动完成积压的想法和修复
-- 从 Obsidian/org/Bear 笔记中批量消化未处理的 TODO
-- 多个编码 agent 订阅并存时统筹调度用量
+- 睡前把订阅套餐里将过期的额度变成实际产出的任务
+- 让代理通宵处理笔记里搁置已久的想法与仓库修复
+- 早上查看报告决定保留、继续或丢弃夜间成果
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L6: Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, pi
+> L33:  Every agent works in parallel. When one hits its limit, the next takes the task over from <code>NOTES.md</code>. W
 > L100: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
-> L114: Where a budget is readable, sleepytoken plans with it: an agent already at its limit waits for its
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5f5e9d3e27d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `90156d81212b` · [字段定义](../../DATASET.md)*

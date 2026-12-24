@@ -1,6 +1,6 @@
 # S2thend/cursor-history
 
-⭐ 154 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/S2thend/cursor-history) · [官网](https://www.npmjs.com/package/cursor-history) · 个人维护
+⭐ 153 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/S2thend/cursor-history) · [官网](https://www.npmjs.com/package/cursor-history) · 个人维护
 
 **为 Cursor 用户提供聊天历史的搜索、导出、备份与迁移 CLI**
 

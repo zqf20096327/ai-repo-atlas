@@ -1,6 +1,6 @@
 # aws-samples/rag-with-amazon-bedrock-and-opensearch
 
-⭐ 60 · Python · MIT-0 · 推送 2026-04-05 · [GitHub](https://github.com/aws-samples/rag-with-amazon-bedrock-and-opensearch) · 组织维护
+⭐ 61 · Python · MIT-0 · 推送 2026-04-05 · [GitHub](https://github.com/aws-samples/rag-with-amazon-bedrock-and-opensearch) · 组织维护
 
 **用 Amazon Bedrock 和 OpenSearch 部署 RAG 应用的 AWS 示例项目**
 

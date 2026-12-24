@@ -1,6 +1,6 @@
 # ai-hpc/awesome-ai-hardware
 
-⭐ 19 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 组织维护
+⭐ 20 · CC0-1.0 · 推送 2026-12-02 · [GitHub](https://github.com/ai-hpc/awesome-ai-hardware) · 组织维护
 
 **AI 硬件与边缘推理资源的 awesome 清单：芯片、编译器、运行时、基准**
 

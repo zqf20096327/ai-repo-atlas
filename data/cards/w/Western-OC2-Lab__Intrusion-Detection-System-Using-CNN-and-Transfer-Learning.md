@@ -1,6 +1,6 @@
 # Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning
 
-⭐ 207 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning) · 组织维护
+⭐ 208 · Jupyter Notebook · MIT · 推送 2026-04-20 · [GitHub](https://github.com/Western-OC2-Lab/Intrusion-Detection-System-Using-CNN-and-Transfer-Learning) · 组织维护
 
 **面向车联网的 CNN+迁移学习入侵检测系统论文代码**
 

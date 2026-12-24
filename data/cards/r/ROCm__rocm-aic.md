@@ -1,6 +1,6 @@
 # ROCm/rocm-aic
 
-⭐ 21 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ROCm/rocm-aic) · [官网](https://rocm.github.io/rocm-aic/) · 组织维护
+⭐ 21 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ROCm/rocm-aic) · [官网](https://rocm.github.io/rocm-aic/) · 组织维护
 
 **AMD GPU 上的分布式共享 KV Cache 推理基础设施**
 

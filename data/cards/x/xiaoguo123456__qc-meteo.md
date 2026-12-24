@@ -1,6 +1,6 @@
 # xiaoguo123456/qc-meteo
 
-⭐ 267 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaoguo123456/qc-meteo) · [官网](https://meteo.weishenai.cn/weather-api/) · 组织维护 · 中文 README
+⭐ 279 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiaoguo123456/qc-meteo) · [官网](https://meteo.weishenai.cn/weather-api/) · 组织维护 · 中文 README
 
 **面向开发者与 AI Agent 的免费中国气象/能源数据 API 平台**
 

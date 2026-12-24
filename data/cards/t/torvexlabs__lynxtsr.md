@@ -1,6 +1,6 @@
 # torvexlabs/lynxtsr
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/torvexlabs/lynxtsr) · [官网](https://torvexlabs-lynxtsr.static.hf.space/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/torvexlabs/lynxtsr) · [官网](https://torvexlabs-lynxtsr.static.hf.space/) · 个人维护
 
 **从表格图片一次推理出行列与合并单元格结构的轻量模型库**
 

@@ -1,6 +1,6 @@
 # pdewost/coding-constitution
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
 
 **为 AI 编码代理提供可执行的章程与钩子强制治理套件**
 

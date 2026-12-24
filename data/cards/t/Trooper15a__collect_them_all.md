@@ -1,6 +1,6 @@
 # Trooper15a/collect_them_all
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Trooper15a/collect_them_all) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Trooper15a/collect_them_all) · 个人维护
 
 **给 TCG 收藏者的自托管卡牌收藏追踪器，带手机端 AI 扫卡识别**
 

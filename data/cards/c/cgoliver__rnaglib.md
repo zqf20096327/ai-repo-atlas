@@ -1,6 +1,6 @@
 # cgoliver/rnaglib
 
-⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cgoliver/rnaglib) · [官网](https://rnaglib.org) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cgoliver/rnaglib) · [官网](https://rnaglib.org) · 组织维护
 
 **面向研究者的 RNA 结构深度学习 Python 工具包**
 

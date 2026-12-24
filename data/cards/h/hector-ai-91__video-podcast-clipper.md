@@ -1,6 +1,6 @@
 # hector-ai-91/video-podcast-clipper
 
-⭐ 15 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/hector-ai-91/video-podcast-clipper) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hector-ai-91/video-podcast-clipper) · 个人维护
 
 **将长视频转为竖屏短视频的本地流水线：AI 评分选段+人脸跟踪裁剪+动画字幕**
 

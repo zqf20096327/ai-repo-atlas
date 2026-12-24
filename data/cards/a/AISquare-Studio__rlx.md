@@ -1,6 +1,6 @@
 # AISquare-Studio/rlx
 
-⭐ 33 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://gorlx.ai/) · 组织维护
+⭐ 33 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AISquare-Studio/rlx) · [官网](https://gorlx.ai/) · 组织维护
 
 **给开发者的 AI 编码 agent 管理器：管 Claude Code 与 Codex 车队**
 

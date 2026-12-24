@@ -1,6 +1,6 @@
 # lucidrains/anymal-belief-state-encoder-decoder-pytorch
 
-⭐ 89 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/lucidrains/anymal-belief-state-encoder-decoder-pytorch) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-08-16 · [GitHub](https://github.com/lucidrains/anymal-belief-state-encoder-decoder-pytorch) · 个人维护
 
 **ETH Zürich 四足机器人论文信念状态编解码器的 PyTorch 实现**
 

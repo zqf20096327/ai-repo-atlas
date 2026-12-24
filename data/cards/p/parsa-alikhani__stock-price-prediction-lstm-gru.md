@@ -1,6 +1,6 @@
 # parsa-alikhani/stock-price-prediction-lstm-gru
 
-⭐ 7 · Jupyter Notebook · 推送 2026-11-08 · [GitHub](https://github.com/parsa-alikhani/stock-price-prediction-lstm-gru) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **对比 LSTM 与 GRU 预测五只科技股股价的 Jupyter 项目**
 

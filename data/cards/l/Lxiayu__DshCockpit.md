@@ -1,6 +1,6 @@
 # Lxiayu/DshCockpit
 
-⭐ 38 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lxiayu/DshCockpit) · [官网](dshcockpit.site) · 个人维护 · 中文 README
+⭐ 38 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Lxiayu/DshCockpit) · [官网](dshcockpit.site) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的桌面驾驶舱：监控 Agent 团队用量成本**
 

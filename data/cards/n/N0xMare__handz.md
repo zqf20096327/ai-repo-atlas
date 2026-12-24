@@ -1,6 +1,6 @@
 # N0xMare/handz
 
-⭐ 4 · Zig · MIT · 推送 2026-12-13 · [GitHub](https://github.com/N0xMare/handz) · 个人维护
+⭐ 4 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/N0xMare/handz) · 个人维护
 
 **Zig 编写的轻量 agent 运行框架，提供 CLI/守护进程/ACP/MCP 多形态**
 

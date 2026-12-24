@@ -1,6 +1,6 @@
 # rudra-saxena2020/llm-gateway
 
-⭐ 12 · 推送 2026-12-16 · [GitHub](https://github.com/rudra-saxena2020/llm-gateway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **托管托管无审查消融模型，提供 OpenAI 兼容 API**
 

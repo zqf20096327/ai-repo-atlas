@@ -1,6 +1,6 @@
 # NVIDIA/nsight-perf-sdk-for-ai
 
-⭐ 127 · CMake · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/nsight-perf-sdk-for-ai) · [官网](https://docs.nvidia.com/nsight-perf-sdk) · 组织维护
+⭐ 128 · CMake · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/NVIDIA/nsight-perf-sdk-for-ai) · [官网](https://docs.nvidia.com/nsight-perf-sdk) · 组织维护
 
 **面向 AI 工作负载的常驻低开销 GPU/CUDA 性能追踪 SDK**
 

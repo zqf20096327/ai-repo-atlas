@@ -1,6 +1,6 @@
 # tamtree-ai/tamtree
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
 
 **面向 AI agent 的自托管工作流编排：持久运行+人工审批**
 

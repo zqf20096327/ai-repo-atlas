@@ -1,6 +1,6 @@
 # okisdev/ChatChat
 
-⭐ 1,269 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/okisdev/ChatChat) · [官网](https://chat.okisdev.com) · 个人维护
+⭐ 1,269 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okisdev/ChatChat) · [官网](https://chat.okisdev.com) · 个人维护
 
 **自托管的统一 AI 聊天与搜索平台**
 

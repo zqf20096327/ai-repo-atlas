@@ -1,6 +1,6 @@
 # frandika06/docs-ai
 
-⭐ 255 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/frandika06/docs-ai) · [官网](https://docs-ai.codingers.id) · 组织维护
+⭐ 256 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/frandika06/docs-ai) · [官网](https://docs-ai.codingers.id) · 组织维护
 
 **给 AI 编码代理的即用型 AGENTS.md 规则集**
 

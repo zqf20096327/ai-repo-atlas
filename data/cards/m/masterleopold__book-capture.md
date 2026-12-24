@@ -1,6 +1,6 @@
 # masterleopold/book-capture
 
-⭐ 16 · JavaScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/masterleopold/book-capture) · [官网](https://github.com/masterleopold/book-capture) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-07-26 · [GitHub](https://github.com/masterleopold/book-capture) · [官网](https://github.com/masterleopold/book-capture) · 个人维护
 
 **Claude Code 插件：从 Kindle/Apple Books/PDF 截图取书并生成结构化 Markdown**
 

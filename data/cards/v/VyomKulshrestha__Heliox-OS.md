@@ -1,6 +1,6 @@
 # VyomKulshrestha/Heliox-OS
 
-⭐ 70 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
 
 **跨平台开源桌面 agent：自然语言让 AI 替你操作电脑**
 

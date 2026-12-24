@@ -1,6 +1,6 @@
 # five-plus-one/AI-Marker-Suite
 
-⭐ 258 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/five-plus-one/AI-Marker-Suite) · [官网](https://aimarking.five-plus-one.com/) · 个人维护 · 中文 README
+⭐ 261 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/five-plus-one/AI-Marker-Suite) · [官网](https://aimarking.five-plus-one.com/) · 个人维护 · 中文 README
 
 **面向教师的浏览器阅卷脚本：识别手写作答并按评分标准自动打分**
 

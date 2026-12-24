@@ -1,6 +1,6 @@
 # galyavin/pi-tuck
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/galyavin/pi-tuck) · [官网](https://www.npmjs.com/package/pi-tuck) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/galyavin/pi-tuck) · [官网](https://www.npmjs.com/package/pi-tuck) · 个人维护
 
 **Pi 编码代理的确定性上下文压缩扩展：不调模型即可裁剪并回溯历史**
 

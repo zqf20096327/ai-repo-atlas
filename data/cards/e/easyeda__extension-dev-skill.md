@@ -1,6 +1,6 @@
 # easyeda/extension-dev-skill
 
-⭐ 13 · JavaScript · 推送 2026-08-06 · [GitHub](https://github.com/easyeda/extension-dev-skill) · 组织维护 · 中文 README
+⭐ 14 · JavaScript · 推送 2026-08-06 · [GitHub](https://github.com/easyeda/extension-dev-skill) · 组织维护 · 中文 README
 
 **面向 AI Agent 的嘉立创EDA 扩展开发技能包**
 

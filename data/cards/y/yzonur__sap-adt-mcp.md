@@ -1,6 +1,6 @@
 # yzonur/sap-adt-mcp
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/yzonur/sap-adt-mcp) · [官网](https://github.com/yzonur/claude-for-abap) · 个人维护
+⭐ 22 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yzonur/sap-adt-mcp) · [官网](https://github.com/yzonur/claude-for-abap) · 个人维护
 
 **让 Claude 通过 MCP 实时读写 SAP 系统的 ADT 服务器**
 

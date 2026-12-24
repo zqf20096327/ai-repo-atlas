@@ -1,6 +1,6 @@
 # harishdigital/lavague
 
-⭐ 44 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/harishdigital/lavague) · [官网](https://harishdigital.github.io/lavague/) · 组织维护
+⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/harishdigital/lavague) · [官网](https://harishdigital.github.io/lavague/) · 组织维护
 
 **面向开发者的浏览器自然语言 Agent 自动化框架**
 

@@ -1,6 +1,6 @@
 # realZillionX/InspireSkill
 
-⭐ 565 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
+⭐ 564 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/realZillionX/InspireSkill) · 组织维护 · 中文 README
 
 **给科研者的启智平台本地 Agent 操控台：CLI+Skill+SDK**
 

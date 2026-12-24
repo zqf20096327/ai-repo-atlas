@@ -1,6 +1,6 @@
 # protocorn/clippy-vision
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
 
 **本地屏幕活动记忆助手：记录并供 MCP 客户端提问**
 

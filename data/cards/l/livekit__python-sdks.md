@@ -1,6 +1,6 @@
 # livekit/python-sdks
 
-⭐ 395 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/livekit/python-sdks) · [官网](https://docs.livekit.io) · 组织维护
+⭐ 395 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/livekit/python-sdks) · [官网](https://docs.livekit.io) · 组织维护
 
 **为 Python 应用接入 LiveKit 实时音视频与服务器 API 的 SDK**
 

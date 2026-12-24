@@ -1,6 +1,6 @@
 # lbiceman/iceCoder
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/lbiceman/iceCoder) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lbiceman/iceCoder) · 个人维护 · 中文 README
 
 **自托管的桌面与移动端 AI 编程 agent**
 

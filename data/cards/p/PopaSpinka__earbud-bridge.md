@@ -1,6 +1,6 @@
 # PopaSpinka/earbud-bridge
 
-⭐ 7 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PopaSpinka/earbud-bridge) · [官网](https://youtu.be/ES66j9E5c4M) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/PopaSpinka/earbud-bridge) · [官网](https://youtu.be/ES66j9E5c4M) · 个人维护
 
 **把 Soundcore AeroFit 2 耳机麦克风接入自建语音助手/听写的桥接工具**
 

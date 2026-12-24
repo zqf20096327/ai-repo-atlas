@@ -1,6 +1,6 @@
 # zywstudy123/qq-bak-chat-history-export
 
-⭐ 25 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/zywstudy123/qq-bak-chat-history-export) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-08-26 · [GitHub](https://github.com/zywstudy123/qq-bak-chat-history-export) · 个人维护 · 中文 README
 
 **把 QQ/NTQQ 聊天记录导出为 Agent 可读的 TXT/JSON/CSV 工具**
 

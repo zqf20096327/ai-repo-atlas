@@ -1,6 +1,6 @@
 # Imironman123/llm-interview-notes
 
-⭐ 118 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Imironman123/llm-interview-notes) · 个人维护 · 中文 README
+⭐ 119 · Python · 推送 2026-12-05 · [GitHub](https://github.com/Imironman123/llm-interview-notes) · 个人维护 · 中文 README
 
 **面向大模型算法/应用/Infra 岗位求职者的面试题库与面经合集**
 

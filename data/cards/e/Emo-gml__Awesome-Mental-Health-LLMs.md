@@ -1,6 +1,6 @@
 # Emo-gml/Awesome-Mental-Health-LLMs
 
-⭐ 146 · Vue · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
+⭐ 146 · Vue · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Emo-gml/Awesome-Mental-Health-LLMs) · [官网](https://arxiv.org/abs/2609.25186) · 组织维护 · 中文 README
 
 **面向研究者的心理健康领域 LLM 论文追踪清单**
 

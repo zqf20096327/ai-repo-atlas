@@ -1,6 +1,6 @@
 # mdoty4/batonbot
 
-⭐ 34 · JavaScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/mdoty4/batonbot) · [官网](https://batonbot.com) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-08-10 · [GitHub](https://github.com/mdoty4/batonbot) · [官网](https://batonbot.com) · 个人维护
 
 **本地优先的 AI 工作流编排器：串联模型、agent 与脚本**
 

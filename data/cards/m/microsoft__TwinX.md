@@ -1,6 +1,6 @@
 # microsoft/TwinX
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/TwinX) · [官网](https://microsoft.github.io/TwinX/) · 组织维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/TwinX) · [官网](https://microsoft.github.io/TwinX/) · 组织维护 · 中文 README
 
 **在 Microsoft Teams 中让员工与个人 AI twin 协作的企业自托管平台**
 

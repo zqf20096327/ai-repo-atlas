@@ -1,6 +1,6 @@
 # warc0s/opencode-permission-reviewer
 
-⭐ 30 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/warc0s/opencode-permission-reviewer) · 个人维护
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/warc0s/opencode-permission-reviewer) · 个人维护
 
 **为 OpenCode 的 ask 权限请求提供策略化 AI 审核的插件**
 

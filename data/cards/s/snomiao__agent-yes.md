@@ -1,6 +1,6 @@
 # snomiao/agent-yes
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
 **驱动多个 agent CLI 的元层工具：自动应答、监督与协调**
 

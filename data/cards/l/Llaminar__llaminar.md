@@ -1,6 +1,6 @@
 # Llaminar/llaminar
 
-⭐ 51 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Llaminar/llaminar) · [官网](https://llaminar.ai) · 组织维护
+⭐ 51 · C++ · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Llaminar/llaminar) · [官网](https://llaminar.ai) · 组织维护
 
 **C++ 编写的 LLM 推理引擎：在 CPU/GPU 混合硬件上运行 GGUF 模型**
 

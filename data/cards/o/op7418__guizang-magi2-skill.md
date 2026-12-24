@@ -1,6 +1,6 @@
 # op7418/guizang-magi2-skill
 
-⭐ 122 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/op7418/guizang-magi2-skill) · 个人维护 · 中文 README
+⭐ 123 · Python · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/op7418/guizang-magi2-skill) · 个人维护 · 中文 README
 
 **给 AI 助手装的视频生成工作流 Skill：视频转代码官网与代码控视频**
 

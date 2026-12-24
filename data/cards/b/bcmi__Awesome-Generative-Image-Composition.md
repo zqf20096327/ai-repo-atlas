@@ -1,6 +1,6 @@
 # bcmi/Awesome-Generative-Image-Composition
 
-⭐ 154 · Python · 推送 2026-11-10 · [GitHub](https://github.com/bcmi/Awesome-Generative-Image-Composition) · 组织维护
+⭐ 153 · Python · 推送 2026-11-10 · [GitHub](https://github.com/bcmi/Awesome-Generative-Image-Composition) · 组织维护
 
 **生成式图像合成（物体插入）论文与数据集清单**
 

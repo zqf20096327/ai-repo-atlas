@@ -1,6 +1,6 @@
 # CodingLikeCoking/MIT-No-Proprietary-AI
 
-⭐ 15 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) · 个人维护
+⭐ 18 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI) · 个人维护
 
 **排除 Claude 与闭源权重 AI 开发的 MIT 风格自定义许可证**
 

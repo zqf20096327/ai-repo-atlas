@@ -1,6 +1,6 @@
 # Dinesh210805/aura-android-use
 
-⭐ 32 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Dinesh210805/aura-android-use) · [官网](https://aura-android-use.vercel.app) · 个人维护
+⭐ 32 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Dinesh210805/aura-android-use) · [官网](https://aura-android-use.vercel.app) · 个人维护
 
 **让 AI 像人一样操作 Android 手机的端侧 agent + 手机内 MCP 服务器**
 

@@ -1,10 +1,10 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,720 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,725 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**面向专业工作的 1,876 个 Agent Skills 技能库**
+**面向 AI 助手的 1,876 个职业技能 markdown 清单**
 
-免费开源的 Agent Skills 库，收录 1,876 个技能，每个技能是一个纯 markdown 的 SKILL.md 文件，用于教会 AI 助手完成一项专业任务（写 PRD、解读租约、复盘、付费前设限等），包含框架、输出模板、质检项与反模式。MIT 许可，收录在 Anthropic 官方插件目录。提供 npx 安装器、npm 镜像、Claude Code 插件、MCP 服务器、离线 bundle 等多种分发途径，并附技能卡、多语言说明与更新机制。维护者自述多数 agent 场景未经其实测。
+以 SKILL.md 格式提供 1,876 个技能文件，每个文件用框架、输出模板、质量检查与反模式教 AI 助手完成一项专业任务（写 PRD、解读租约、复盘等）。面向产品经理、工程师、求职者、创业者及中小商家。通过 npm CLI、Claude Code 插件目录、MCP 服务器、粘贴卡等多种途径装入 17 个 agent 应用；为常驻 agent 设计 21 个含审批门与引用规则的 Duet-ready 技能。MIT 许可，提供离线 bundle 与中国大陆 npm 镜像。维护者自述尚未在 Duet/Muse 等常驻 agent 上实测。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 1,876 个 SKILL.md 技能，MIT 许可
-- 支持 npx 安装器、Claude Code 插件目录与托管 MCP 服务器
-- 21 个为无人值守 agent（Duet）设计的技能，含审批门与 kill-switch 流程
-- 每次发布附带可离线使用的 bundle，提供中国大陆 npm 镜像
+- 1,876 个单文件 markdown 技能，含框架、模板、质量检查与反模式
+- 三种装入路径：粘贴卡、技能文件夹、只读托管 MCP 服务器
+- 面向常驻 agent 的安全规则：收费前须确认、行动后给回执、禁止自行发送/支付/删除
+- 提供 15 条植入指令的注入演练与假应用沙箱用于安全测试
 
 ## 适用场景
 
-- 为 Claude、ChatGPT、Gemini、Cursor 等 agent 查找专业任务技能
-- 团队为新 agent 应用挑选并安装技能 starter pack
-- 用注入演练和沙箱测试 agent 是否会越权执行操作
+- 把客服访谈笔记一键转成 PRD、风险登记册和干系人通报
+- 为 Claude Duet / Meta Muse 等常驻 agent 配置带审批门的职业技能
+- 涉外法律团队在本地模型上使用中英双语技能处理客户材料
+- 小商家用 watcher 技能监控 Stripe、QuickBooks 等账户并生成晨报
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: **PM Skills is a free, open-source library of 1876 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L44: Then just say what you need: *"Decode this job ad and tell me where I am weak."* Nothing here can break your setup:
-> L33: ## ⚡ Install in 30 seconds
+> L109:  Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT 
+> L147: **Honest status:** every one of these skills is *designed for Duet*. None has been tested on Duet yet, because it'
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1a58e50760fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7b4664c4bef8` · [字段定义](../../DATASET.md)*

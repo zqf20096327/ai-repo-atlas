@@ -1,6 +1,6 @@
 # LuxDL/Lux.jl
 
-⭐ 748 · Julia · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LuxDL/Lux.jl) · [官网](https://lux.csail.mit.edu/) · 组织维护
+⭐ 748 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LuxDL/Lux.jl) · [官网](https://lux.csail.mit.edu/) · 组织维护
 
 **Julia 深度学习库：构建与训练神经网络，经 XLA 编译运行**
 

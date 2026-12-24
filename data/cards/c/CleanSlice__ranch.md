@@ -1,6 +1,6 @@
 # CleanSlice/ranch
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CleanSlice/ranch) · [官网](https://ranch.cleanslice.org) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CleanSlice/ranch) · [官网](https://ranch.cleanslice.org) · 组织维护
 
 **在自有 Kubernetes 上部署并管控产品 AI agent 的自托管平台**
 

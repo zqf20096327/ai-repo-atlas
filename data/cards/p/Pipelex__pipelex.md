@@ -1,6 +1,6 @@
 # Pipelex/pipelex
 
-⭐ 951 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
+⭐ 951 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Pipelex/pipelex) · [官网](https://pipelex.com) · 组织维护
 
 **用编码 agent 构建多步 AI 方法，并以 MCP/webapp/API 运行**
 

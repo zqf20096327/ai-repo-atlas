@@ -1,6 +1,6 @@
 # surpaimb/deepseek-harness-ios
 
-⭐ 6 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/surpaimb/deepseek-harness-ios) · [官网](https://www.npmjs.com/package/dsh-ios-runtime) · 个人维护 · 中文 README
+⭐ 7 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/surpaimb/deepseek-harness-ios) · [官网](https://www.npmjs.com/package/dsh-ios-runtime) · 个人维护 · 中文 README
 
 **在 iPhone/iPad 应用中嵌入 DeepSeek Harness 的 Swift SDK**
 

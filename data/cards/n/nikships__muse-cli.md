@@ -1,6 +1,6 @@
 # nikships/muse-cli
 
-⭐ 262 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nikships/muse-cli) · [官网](https://muse-cli-web.web.app) · 个人维护
+⭐ 265 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nikships/muse-cli) · [官网](https://muse-cli-web.web.app) · 个人维护
 
 **在终端访问 muse.ai 个人 AI agent 的命令行客户端**
 

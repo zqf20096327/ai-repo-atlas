@@ -1,6 +1,6 @@
 # writerslogic/warm
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
 
 **为 AI Agent 提供本地优先的关联记忆与向量检索引擎**
 

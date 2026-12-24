@@ -1,10 +1,10 @@
 # panxunying/ai-coding-welfare
 
-⭐ 1,686 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
+⭐ 1,689 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/panxunying/ai-coding-welfare) · [官网](https://panxunying.github.io/ai-coding-welfare/) · 个人维护 · 中文 README
 
-**免费 Claude Code/Codex API 中转与公益站收录导航**
+**免费 Claude Code / Codex API 福利站导航清单**
 
-以清单形式收录 20 余个提供免费额度的 API 中转站与公益站，按表格列出在线状态、首日可得额度、签到规则、兼容协议与模型，并附各站点详情、注册要求与邀请链接。数据由脚本抓取站点公开接口自动生成，每 6 小时更新。配套提供一键配置脚本（bash/PowerShell）写入环境变量，以及 Claude Code 与 Codex CLI 的接入配置示例。收录需站长发帖并通过会员实测回复后由维护者核对。
+收录约 21 个提供免费注册额度、签到奖励的 API 中转站与公益站，面向想零成本使用 Claude Code / Codex 的开发者。每站给出注册链接、邀请码、额度构成与兼容协议（Anthropic / OpenAI），站点数据由脚本抓取公开接口每 6 小时自动更新，并附论坛评分、可用性历史与 Atom 订阅。提供 macOS/Linux 与 Windows 一键配置脚本，把站点 Key 写入 Claude Code 环境变量；限制是额度为站内计价、部分站点需加群或绑定邮箱才能领取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 20+ 站点的额度、签到、兼容协议与模型表格化收录
-- 脚本抓取站点公开接口自动更新在线状态与价格
-- 提供 bash/PowerShell 一键配置脚本与 curl 连通性自测
-- 配套自动签到浏览器扩展与 Tokenhub FREE 论坛评分
+- 21 个福利站的额度、协议与邀请码结构化表格
+- 站点状态与模型价格由脚本自动抓取、每 6 小时更新
+- quickstart 脚本一键写入 Claude Code 环境变量
+- 配套自动签到浏览器扩展覆盖 9 个站点
 
 ## 适用场景
 
-- 我想免费体验 Claude Code / Codex，找有注册赠送额度的站点
-- 对比各公益站的额度构成、倍率与每日签到收益
-- 按站点示例配置环境变量接入编程客户端
+- 想免费使用 Claude Code 编程额度
+- 比较各中转站的模型、倍率与签到规则
+- 一键配置站点 Key 接入 Codex CLI
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: AI Coding 福利站导航
 > L5:  免费额度 · 白嫖 Claude Code / Codex / Cursor 的中转站与公益站合集
-> L82: > 「首日可得」= 注册基础额度 + 本页邀请链接额度 + 当天能领的签到额度（每日重置额度池的站点按一天的池子算）；模型、价格、在线状态由脚本抓取站点公开接口自动生成，最后更新：`2026-12-23 17:02 UTC`。
-> L100: git clone --depth 1 https://github.com/panxunying/ai-coding-welfare.git && cd ai-coding-welfare
+> L59: |站点|状态|用户评分|首日可得|额度构成|之后每天|兼容协议|模型|注册|邀请码|备注|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d32587c95966` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5f4f3033b641` · [字段定义](../../DATASET.md)*

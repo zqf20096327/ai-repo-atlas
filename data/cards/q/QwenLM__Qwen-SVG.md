@@ -1,6 +1,6 @@
 # QwenLM/Qwen-SVG
 
-⭐ 3,880 · 推送 2026-12-11 · [GitHub](https://github.com/QwenLM/Qwen-SVG) · 组织维护 · 中文 README
+⭐ 3,907 · 推送 2026-12-11 · [GitHub](https://github.com/QwenLM/Qwen-SVG) · 组织维护 · 中文 README
 
 **以纯代码统一生成视觉、语言与音频的多模态方法**
 

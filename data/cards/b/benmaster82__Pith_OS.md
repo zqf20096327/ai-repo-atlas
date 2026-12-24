@@ -1,6 +1,6 @@
 # benmaster82/Pith_OS
 
-⭐ 14 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
+⭐ 15 · Assembly · MIT · 推送 2026-12-01 · [GitHub](https://github.com/benmaster82/Pith_OS) · 个人维护
 
 **在 Linux 与裸机 x86-64 汇编上运行 LiquidAI LFM 模型的推理引擎**
 

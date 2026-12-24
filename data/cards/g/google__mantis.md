@@ -1,6 +1,6 @@
 # google/mantis
 
-⭐ 3,024 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/mantis) · [官网](https://cloud.google.com/) · 组织维护
+⭐ 3,029 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google/mantis) · [官网](https://cloud.google.com/) · 组织维护
 
 **让 AI agent 自主发现、复现并修补漏洞的安全工具包**
 

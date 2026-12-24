@@ -1,10 +1,10 @@
 # 100yenadmin/hermes-plan-mode
 
-⭐ 1,281 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
+⭐ 1,279 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
 
-**Hermes Agent 的强制计划模式插件：只读探索，批准前锁定编辑工具**
+**为 Hermes Agent 提供计划模式的插件：只读探索，批准后才能改文件**
 
-为 Hermes Agent 提供计划模式的插件：进入计划阶段后仅放行只读工具，文件写入、补丁、终端、代码执行、子代理与 MCP 工具在 pre_tool_call 钩子处被阻止，直到用户批准计划。计划以 Markdown 写入 .hermes/plans，通过审批卡（自动接受编辑/逐文件审查/继续计划）确认，批准后同一回合内按 todo 列表执行，并可在 Telegram/Discord/Slack 等平台显示实时进度卡。需要 Hermes ≥0.21.3，通过 hermes plugins install 安装，无 API key 与额外依赖。
+Hermes Agent 的插件，将 /plan 提示升级为工具级锁：规划阶段只放行一组只读工具，在 pre_tool_call 钩子处拦截文件写入、终端、代码执行、子代理与 MCP 工具，直到用户通过批准卡放行。流程包括用 clarify 卡片提问、Markdown 计划文件、单次批准整份计划、同回合执行并用 todo 列表跟踪进度。适用于 CLI、TUI、Desktop 及 Telegram/Slack/Discord 等消息平台，无需 API key 或额外依赖，要求 Hermes ≥0.21.3。Codex app-server 运行时与 /background、btw 侧代理不受该锁约束。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- pre_tool_call 钩子处强制锁定非只读工具，计划未批准前编辑被阻止
-- 审批卡支持自动接受、逐文件审查与继续计划三种选择，计划变更需重新批准
-- 同一回合内执行计划并以 todo 列表跟踪进度，多平台实时进度卡
-- 默认阻止 git commit/push，除非用户要求提交
+- 在 pre_tool_call 钩子处只放行只读工具，文件写入与终端默认被拦截
+- 整份计划一次批准；计划变更后需重新批准
+- 同回合执行计划并在 todo 列表与进度卡中跟踪各步骤状态
+- 覆盖 CLI/TUI/Desktop 及 Telegram、Slack、Discord 等消息平台的批准 UI
 
 ## 适用场景
 
-- 让 Hermes Agent 先出计划再动手，避免未经确认的文件改动
-- 在 Telegram/Slack 等消息平台上审批和跟踪代理的代码修改计划
-- 逐文件审查每次 write_file/patch 后再应用
+- 让 agent 先给出只读探索出的计划，批准后再动代码
+- 在 Telegram/Slack 等聊天平台远程审批 agent 的修改方案
+- 限制 agent 在规划阶段误写文件或执行命令
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you appro
-> L45: - **A real lock.** While it plans, Plan Mode lets through only a short read-only list of tools and blocks the rest
-> L66: Compared with other plan modes · Security model ·
+> L40: `/plan` in core Hermes is a prompt, which the model can ignore. Plan Mode turns it into a lock. The lock covers the
+> L43: It works on every interactive Hermes surface (CLI, TUI, Desktop and the messaging platforms) with no core changes.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1dc8ecb767f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f7eca0e40f4f` · [字段定义](../../DATASET.md)*

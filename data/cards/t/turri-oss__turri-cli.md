@@ -1,6 +1,6 @@
 # turri-oss/turri-cli
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/turri-oss/turri-cli) · [官网](https://turri.dev) · 组织维护
 
 **面向开发者的再生软件 coding agent CLI：维护系统定义而非代码**
 

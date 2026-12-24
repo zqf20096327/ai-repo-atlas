@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 481 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 485 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **在手机上运行或远程控制电脑端 DSH 会话的客户端**
 

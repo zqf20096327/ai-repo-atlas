@@ -1,6 +1,6 @@
 # ai4s-research/open-science
 
-⭐ 2,159 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ai4s-research/open-science) · [官网](https://openedscience.com/) · 组织维护 · 中文 README
+⭐ 2,161 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ai4s-research/open-science) · [官网](https://openedscience.com/) · 组织维护 · 中文 README
 
 **本地优先的桌面 AI 科研工作台，可替代 Claude Science**
 

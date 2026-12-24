@@ -1,6 +1,6 @@
 # agenttrailhq/guard
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
 
 **为 Claude Code/Cursor/Codex CLI 工具调用提供本地护栏检查的 CLI**
 

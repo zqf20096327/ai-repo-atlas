@@ -1,6 +1,6 @@
 # QuestMeet/questmeet-skill
 
-⭐ 389 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
+⭐ 400 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuestMeet/questmeet-skill) · [官网](https://questmeet.ai) · 组织维护 · 中文 README
 
 **让 AI agent 接入机会网络撮合人脉与商机的 Skill**
 

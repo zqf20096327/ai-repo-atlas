@@ -1,6 +1,6 @@
 # Maklith/Kitopia
 
-⭐ 29 · C# · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
+⭐ 29 · C# · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
 
 **面向桌面用户的快捷键启动器与效率工具箱，含截图 OCR 与场景编排**
 

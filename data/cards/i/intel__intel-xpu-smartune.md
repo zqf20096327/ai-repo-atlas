@@ -1,6 +1,6 @@
 # intel/intel-xpu-smartune
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/intel/intel-xpu-smartune) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/intel-xpu-smartune) · 组织维护
 
 **AI NAS 平台资源治理与调优工具：监控压力、限流应用、基准测试**
 

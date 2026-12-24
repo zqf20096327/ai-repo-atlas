@@ -1,6 +1,6 @@
 # Gdi01d/Muse-Codex-Bridge
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gdi01d/Muse-Codex-Bridge) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gdi01d/Muse-Codex-Bridge) · 个人维护 · 中文 README
 
 **让云端 Muse 直接指挥本地 Codex 的桥接工具，免去人工传话盯梢**
 

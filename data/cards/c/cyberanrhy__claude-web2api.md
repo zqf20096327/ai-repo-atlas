@@ -1,6 +1,6 @@
 # cyberanrhy/claude-web2api
 
-⭐ 16 · Python · 推送 2026-06-20 · [GitHub](https://github.com/cyberanrhy/claude-web2api) · 个人维护
+⭐ 17 · Python · 推送 2026-06-20 · [GitHub](https://github.com/cyberanrhy/claude-web2api) · 个人维护
 
 **把 Claude.ai 网页转成 OpenAI 兼容 API 的自托管代理**
 

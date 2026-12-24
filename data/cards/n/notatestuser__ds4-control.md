@@ -1,6 +1,6 @@
 # notatestuser/ds4-control
 
-⭐ 728 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/notatestuser/ds4-control) · [官网](https://github.com/antirez/ds4) · 个人维护
+⭐ 727 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/notatestuser/ds4-control) · [官网](https://github.com/antirez/ds4) · 个人维护
 
 **在 macOS 菜单栏启动、监控本地 DeepSeek V4 服务**
 

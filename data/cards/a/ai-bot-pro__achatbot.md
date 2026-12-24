@@ -1,6 +1,6 @@
 # ai-bot-pro/achatbot
 
-⭐ 91 · Python · BSD-3-Clause · 推送 2025-12-28 · [GitHub](https://github.com/ai-bot-pro/achatbot) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **构建语音/视觉多模态聊天机器人的开源框架**
 
@@ -11,7 +11,7 @@ Python 编写的聊天机器人架构库，以 pipeline 设计组织 VAD、ASR�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

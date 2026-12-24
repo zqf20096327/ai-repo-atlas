@@ -1,6 +1,6 @@
 # drt-hub/drt
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
 **数据仓库到业务工具的反向 ETL CLI：以 YAML 管理同步**
 

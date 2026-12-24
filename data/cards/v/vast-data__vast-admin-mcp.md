@@ -1,6 +1,6 @@
 # vast-data/vast-admin-mcp
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/vast-data/vast-admin-mcp) · [官网](https://pypi.org/project/vast-admin-mcp/) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vast-data/vast-admin-mcp) · [官网](https://pypi.org/project/vast-admin-mcp/) · 组织维护
 
 **面向 VAST Data 集群管理的 MCP 服务器，供 AI 助手调用**
 

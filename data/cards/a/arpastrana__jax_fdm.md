@@ -1,6 +1,6 @@
 # arpastrana/jax_fdm
 
-⭐ 124 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arpastrana/jax_fdm) · [官网](https://arpastrana.github.io/jax_fdm) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arpastrana/jax_fdm) · [官网](https://arpastrana.github.io/jax_fdm) · 组织维护
 
 **面向轻量结构找形的可微力密度法库（JAX）**
 

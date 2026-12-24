@@ -1,6 +1,6 @@
 # 0PeterAdel/airpilot
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/0PeterAdel/airpilot) · [官网](https://0peteradel.github.io/airpilot/) · 个人维护
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/0PeterAdel/airpilot) · [官网](https://0peteradel.github.io/airpilot/) · 个人维护
 
 **安卓语音与视觉 AI 代理：用自己的密钥控制手机应用**
 

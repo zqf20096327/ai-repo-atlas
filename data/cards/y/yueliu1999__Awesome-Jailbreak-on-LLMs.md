@@ -1,6 +1,6 @@
 # yueliu1999/Awesome-Jailbreak-on-LLMs
 
-⭐ 2,099 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) · 个人维护
+⭐ 2,102 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yueliu1999/Awesome-Jailbreak-on-LLMs) · 个人维护
 
 **面向安全研究者的 LLM 越狱方法论文集清单**
 

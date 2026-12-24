@@ -1,6 +1,6 @@
 # Amal-David/docingest
 
-⭐ 22 · TypeScript · MIT · 推送 2026-09-26 · [GitHub](https://github.com/Amal-David/docingest) · [官网](https://docingest.com) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Amal-David/docingest) · [官网](https://docingest.com) · 个人维护
 
 **将文档站点转为可搜索、MCP 可访问上下文的开源引擎**
 

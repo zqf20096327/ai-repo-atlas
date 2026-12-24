@@ -1,6 +1,6 @@
 # noahgift/edge-computer-vision
 
-⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/edge-computer-vision) · [官网](https://noahgift.github.io/edge-computer-vision/) · 个人维护
+⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/edge-computer-vision) · [官网](https://noahgift.github.io/edge-computer-vision/) · 个人维护
 
 **面向学习者的边缘计算机视觉课程大纲与资源清单**
 

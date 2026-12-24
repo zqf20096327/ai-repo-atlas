@@ -1,6 +1,6 @@
 # utkukose/ai-cardiology-tkd-NB-lecture
 
-⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-12 · [GitHub](https://github.com/utkukose/ai-cardiology-tkd-NB-lecture) · [官网](https://utkukose.github.io/ai-cardiology-tkd-NB-lecture/) · 组织维护
+⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utkukose/ai-cardiology-tkd-NB-lecture) · [官网](https://utkukose.github.io/ai-cardiology-tkd-NB-lecture/) · 组织维护
 
 **面向心脏病医生的 11 周 Python 与 AI 培训课程**
 

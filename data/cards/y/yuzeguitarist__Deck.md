@@ -1,6 +1,6 @@
 # yuzeguitarist/Deck
 
-⭐ 1,566 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
+⭐ 1,566 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yuzeguitarist/Deck) · [官网](https://deckclip.app) · 个人维护 · 中文 README
 
 **macOS 隐私优先剪贴板管理器，内置 AI 与加密同步**
 

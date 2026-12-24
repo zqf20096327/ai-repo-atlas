@@ -1,6 +1,6 @@
 # ccobcode/ocellus
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ccobcode/ocellus) · 个人维护 · 中文 README
+⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ccobcode/ocellus) · 个人维护 · 中文 README
 
 **自托管 AI 安全审计平台：多智能体团队执行渗透与代码审计**
 

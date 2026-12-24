@@ -1,6 +1,6 @@
 # pyg-team/pytorch_geometric
 
-⭐ 24,198 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
+⭐ 24,195 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/pyg-team/pytorch_geometric) · [官网](https://pyg.org) · 组织维护
 
 **给研究者和开发者的 PyTorch 图神经网络训练库**
 

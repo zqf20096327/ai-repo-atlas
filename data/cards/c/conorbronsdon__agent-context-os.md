@@ -1,6 +1,6 @@
 # conorbronsdon/agent-context-os
 
-⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
 
 **为编程 agent 提供跨主机的 Git 版本化上下文与工作流层**
 

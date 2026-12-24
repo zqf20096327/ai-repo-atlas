@@ -1,6 +1,6 @@
 # ranjiGT/ML-latex-amendments
 
-⭐ 67 · TeX · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ranjiGT/ML-latex-amendments) · 个人维护
+⭐ 68 · TeX · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ranjiGT/ML-latex-amendments) · 个人维护
 
 **机器学习硕士课程作业的 LaTeX 习题集（12 组，含解答）**
 

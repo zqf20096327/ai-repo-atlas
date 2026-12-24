@@ -1,10 +1,10 @@
 # bee-san/Ciphey
 
-⭐ 21,857 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bee-san/Ciphey) · 个人维护
+⭐ 21,857 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bee-san/Ciphey) · 个人维护
 
-**自动破解编码/加密与哈希的命令行工具：无需密钥直接出明文**
+**无需密钥和密码类型提示的自动解密/解码/哈希破解工具**
 
-Rust 编写的终端解码工具：输入经过编码或加密的文本，自动搜索解码链（最深可达多层嵌套），无需密钥或加密方式名称，输出明文并询问确认。内置 133 种解码器，覆盖 Base64 等编码、Caesar/Vigenère 等密码、压缩格式、哈希破解与文本花招；候选明文经 pyWhat 移植版识别 350+ 种格式（IP、令牌、CTF flag 等）。支持正则 crib 限定答案、词表匹配、JSON 输出供脚本调用，并可作为 Rust 库使用或通过 MCP 服务器接入 AI 助手。
+面向安全研究人员与 CTF 选手的终端工具：粘贴被编码或加密的文本，工具自动搜索解码链（最多多层嵌套）并输出明文，无需提供密钥或加密方式。以 Rust 重写（Ciphey 6），内置 133 个解码器/破解器，使用 A* 搜索与 Rayon 并行，结果缓存于本地 SQLite。候选明文经 pyWhat 移植识别 350+ 格式；支持正则 crib、词表精确匹配、JSON 输出供脚本与 AI agent 调用，并提供 MCP 服务端与 Rust 库接口。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ Rust 编写的终端解码工具：输入经过编码或加密的文本，自动
 
 ## 能力要点
 
-- 133 种解码器，支持多层嵌套解码（如 ROT13→Hex→Base64）
-- A* 搜索优先尝试最有希望的解码链，解码器经 Rayon 并行运行，结果缓存至 SQLite
-- pyWhat 识别 350+ 种格式（GitHub token、TOTP、IP、CTF flag 等）
-- 提供 MCP 服务器与 --json 模式，供 AI 助手与脚本调用
+- 133 个解码器/破解器，支持多层嵌套自动搜索（Base64/Hex/ROT13/Vigenère 等）
+- A* 搜索 + Rayon 并行 + SQLite 缓存，README 附与 Python 版的耗时对比表
+- --json 单行输出与退出码约定，供脚本与 AI agent 使用；提供 MCP 服务端
+- pyWhat 识别 350+ 格式（IP、token、CTF flag 等）；--guard 标记给模型阅读文本中的隐藏指令
 
 ## 适用场景
 
-- CTF 比赛中快速识别并解出未知编码/加密的字符串
-- 安全分析时解码日志或配置中的编码片段（--extract）
-- 脚本或 AI 助手中以 JSON 输出自动化解码流程
-- 以 Rust 库形式在自有代码中调用单个解码器
+- CTF 比赛中快速解多层编码拿到 flag
+- 已知明文片段时用 -r 正则定位特定解码结果
+- 脚本/agent 中以 --json 批量解码并按退出码处理
+- 在模型读取外部文本前用 --guard 检查隐藏内容
 
 ## 场景标签
 
@@ -46,7 +46,8 @@ Rust 编写的终端解码工具：输入经过编码或加密的文本，自动
 ## 证据(README 行号)
 
 > L5:  Paste in text that's been encoded or encrypted. Ciphey works out how and hands you the plaintext.
-> L222: `ciphey-mcp` is a Model Context Protocol server, so AI assistants such as Claude and Codex can decode text with Ci
+> L103: - An A* search tries the most promising chains of decoders first.
+> L113: It knows 133 decoders and crackers:
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `12d253c5b46a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c76afd02b0ee` · [字段定义](../../DATASET.md)*

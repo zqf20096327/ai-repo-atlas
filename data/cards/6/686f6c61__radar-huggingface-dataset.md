@@ -1,6 +1,6 @@
 # 686f6c61/radar-huggingface-dataset
 
-⭐ 28 · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护 · 中文 README
+⭐ 28 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护 · 中文 README
 
 **面向数据分析者的 HuggingFace 模型开源数据集：元数据、许可分类与中文档案**
 

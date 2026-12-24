@@ -1,6 +1,6 @@
 # deeplearning4j/deeplearning4j-examples
 
-⭐ 2,502 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
+⭐ 2,501 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/deeplearning4j/deeplearning4j-examples) · [官网](http://deeplearning4j.konduit.ai) · 组织维护
 
 **Eclipse DL4J 官方示例集：演示 JVM 深度学习全流程用法**
 

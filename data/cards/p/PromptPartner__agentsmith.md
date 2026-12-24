@@ -1,6 +1,6 @@
 # PromptPartner/agentsmith
 
-⭐ 146 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护
+⭐ 146 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PromptPartner/agentsmith) · [官网](https://agentsmith.diy) · 组织维护
 
 **给 AI agent 任务的验证护栏工具：让 agent 先出证明再完工**
 

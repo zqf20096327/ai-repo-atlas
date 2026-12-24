@@ -1,6 +1,6 @@
 # onlook-dev/onlook
 
-⭐ 28,571 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/onlook-dev/onlook) · [官网](https://onlook.com)
+⭐ 28,632 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onlook-dev/onlook) · [官网](https://onlook.com)
 
 **开源可视化设计工具：设计师在真实代码上用 AI 构建界面**
 

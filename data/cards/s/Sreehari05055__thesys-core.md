@@ -1,6 +1,6 @@
 # Sreehari05055/thesys-core
 
-⭐ 201 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sreehari05055/thesys-core) · 个人维护
+⭐ 205 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Sreehari05055/thesys-core) · 个人维护
 
 **面向研究者的本地优先论文库：检索文献、PDF 问答、引文导出**
 

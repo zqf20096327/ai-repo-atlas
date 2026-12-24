@@ -1,10 +1,10 @@
 # ENTERPILOT/GoModel
 
-⭐ 1,491 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
+⭐ 1,494 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ENTERPILOT/GoModel) · [官网](https://gomodel.enterpilot.io/?utm_source=github_desc) · 组织维护
 
-**面向 agent 的自托管 AI 网关：统一多家 LLM API 并集中管控用量**
+**面向 agent 的自托管 AI 网关：统一多厂商 API 接入与管理**
 
-用 Go 编写的自托管 AI 网关，运行 Coding agent（如 Claude Code、Codex）与自建 agent 的请求。提供 OpenAI、Anthropic、Gemini 三种兼容端点，官方 SDK 无需改动即可接入；支持 40 余家 LLM 提供商及任意 OpenAI 兼容后端。核心机制包括按用户/key 的预算与速率限制、精确与语义缓存、虚拟模型负载均衡、会话粘滞、故障转移与熔断、MCP 聚合、Prometheus/OpenTelemetry 可观测性。配置走 config.yaml/.env/环境变量，仪表盘可管理设置。商业版 Pro 另含提示压缩、智能路由与 OIDC SSO。
+用 Go 编写的自托管 AI 网关，让应用与 SDK 通过同一端点接入多个 LLM 提供商；接受 OpenAI、Anthropic、Gemini 三种兼容请求格式，官方 SDK 无需改动即可使用。网关层提供按用户/团队/密钥的预算与限流、模型访问控制、精确与语义缓存、虚拟模型负载均衡、会话粘滞、故障转移与熔断、护栏、插件、MCP 聚合，以及 Prometheus/OpenTelemetry 可观测性与仪表盘。配置支持 config.yaml、.env 与仪表盘管理；另有含提示压缩、智能路由、OIDC SSO 的商业版 GoModel Pro。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic/Gemini 三种兼容 API 端点，官方 SDK 无改动接入
-- 40 余家提供商支持及 OpenAI 兼容后端通用接入
-- 预算、速率限制、模型访问控制按用户路径分层管理
-- Prometheus 指标、OpenTelemetry 追踪与实时请求流
+- OpenAI/Anthropic/Gemini 三种兼容 API 格式，官方 SDK 直接可用
+- 按密钥的预算、限流、缓存、故障转移与模型访问控制
+- MCP 网关聚合与 Passthrough API
+- Prometheus 指标、OpenTelemetry 追踪与实时请求日志
 
 ## 适用场景
 
-- 为团队的多个 agent 统一分配 key、预算与模型权限
-- 通过缓存与故障转移降低 LLM 调用成本并保持可用性
-- 集中追踪各 agent 的 token 用量与花费明细
-- 把多个 MCP 服务器聚合到一个带鉴权的端点
+- 为团队统一管理各 LLM 提供商的密钥、预算与用量
+- 给自建 agent 一个带故障转移和缓存的单一接入端点
+- 在网关层执行请求/响应护栏与访问控制
+- 通过仪表盘追踪 token 成本与实时请求
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  GoModel - The AI gateway for agents
 > L17:  Run coding agents like Claude Code, Codex, and T3 Code - and the agents you build yourself - through one self-host
-> L29: This year, enterprises use AI through agents more than through plain SDK calls - and that traffic is where the spen
+> L96: - OpenAI-compatible at `/v1`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3a7ad687fa16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `150d01abccc0` · [字段定义](../../DATASET.md)*

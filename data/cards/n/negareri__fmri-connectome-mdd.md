@@ -1,6 +1,6 @@
 # negareri/fmri-connectome-mdd
 
-⭐ 10 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/negareri/fmri-connectome-mdd) · 个人维护
+⭐ 11 · Jupyter Notebook · 推送 2026-11-27 · [GitHub](https://github.com/negareri/fmri-connectome-mdd) · 个人维护
 
 **静息态 fMRI 功能连接与 MDD 分类的 Colab 教学流水线**
 

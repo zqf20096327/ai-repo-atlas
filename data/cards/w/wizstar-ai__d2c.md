@@ -1,6 +1,6 @@
 # wizstar-ai/d2c
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
 
 **给 AI 编程助手用的 Figma 设计稿还原 React/Vue 组件的 Skill**
 

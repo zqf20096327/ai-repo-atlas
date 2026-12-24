@@ -1,6 +1,6 @@
 # MusaIslamFahad/python-for-ai-engineers
 
-⭐ 35 · Jupyter Notebook · MIT · 推送 2026-06-06 · [GitHub](https://github.com/MusaIslamFahad/python-for-ai-engineers) · 个人维护
+⭐ 36 · Jupyter Notebook · MIT · 推送 2026-06-06 · [GitHub](https://github.com/MusaIslamFahad/python-for-ai-engineers) · 个人维护
 
 **面向 AI 工程师的 Python 实践课程：80+ 交互式 Jupyter 笔记本**
 

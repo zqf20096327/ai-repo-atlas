@@ -1,35 +1,35 @@
 # nejib1/Free-LLM
 
-⭐ 1,439 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护 · 中文 README
+⭐ 1,449 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**免费 LLM API 聚合目录+路由器：帮开发者找并整合免费模型**
+**开发者免费 LLM API 清单：85 家供应商、490+ 免费模型每日核验**
 
-每日校验的免费 LLM API 聚合仓库：收录 83 家免费 API 提供商、490+ 免费模型，标注注册门槛（是否需卡/手机/邮箱）、速率限制，表格每晚从数据库重建，附变更日志与 JSON 数据源。核心组件 Free-LLM Router 在本机暴露单一 OpenAI/Anthropic 兼容端点，将多个免费 key 叠加并在配额耗尽时故障转移，支持为 Claude Code、Codex、Cursor 等编码工具一键配置，另提供 15 个框架接入示例与 Agent Skill。
+以清单形式追踪提供免费额度的 LLM API 供应商：每条记录标注是否需要信用卡/手机号/邮箱、速率限制与可用模型，数据每晚从 free-llm.com 数据库重建并每日核验，变更历史记录免费额度的新增与终止。附带 Free-LLM Router：本地运行的路由程序，把多个免费 key 汇聚为一个 OpenAI/Anthropic 兼容端点，quota 用尽时自动切换下一家。提供 JSON 数据源、15 个框架的 starter 与 Agent Skill。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 83 家提供商、490+ 免费模型的每日校验目录，标注注册门槛与速率限制
-- Free-LLM Router：本地单一 OpenAI/Anthropic 兼容端点，多 key 故障转移
-- free-llm setup claude 一键为 Claude Code/Codex/OpenCode/aider 配置免费模型
-- JSON 数据源、Agent Skill 及 15 个框架（LangChain、CrewAI、n8n 等）接入示例
+- 85 家供应商与 490+ 免费模型的每日核验清单，含卡片/手机号要求与速率限制
+- Free-LLM Router 提供本地 OpenAI/Anthropic 兼容端点与 failover
+- 整库数据以 JSON feed 发布，附 15 个框架 starter 与 Agent Skill
+- 免费额度变更日志与每日状态检查（STATUS.md）
 
 ## 适用场景
 
-- 为个人项目找不用绑卡就能调用的免费 LLM API
-- 给 Claude Code 等 coding agent 接上多个免费额度做故障转移
-- 查询某款开源模型当前在哪些提供商处免费可用
+- 找一家不需要信用卡的免费 LLM API 来跑原型
+- 把 Claude Code/Cursor 等编码工具接到免费模型上
+- 聚合多个免费 key 避免单家供应商限流
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L23: Free LLM APIs come and go every week: a model is retired, a free tier starts asking for a card, a trial quietly end
+> L25: - 🔎 **Find**: which providers give free access, to which models, with what limits
 > L97: Every provider above gives a *small* free plan, each with its own key and limits. The router stacks them: your app 
-> L103: free-llm                                # guided setup, then open http://localhost:4000
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4ff04679ba15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5ccaa56b353a` · [字段定义](../../DATASET.md)*

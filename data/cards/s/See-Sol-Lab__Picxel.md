@@ -1,6 +1,6 @@
 # See-Sol-Lab/Picxel
 
-⭐ 51 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/See-Sol-Lab/Picxel) · 组织维护 · 中文 README
+⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/See-Sol-Lab/Picxel) · 组织维护 · 中文 README
 
 **把参考图重绘为像素风游戏素材的 Codex 技能**
 

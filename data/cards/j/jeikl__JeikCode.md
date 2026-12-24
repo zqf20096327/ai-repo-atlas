@@ -1,6 +1,6 @@
 # jeikl/JeikCode
 
-⭐ 91 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jeikl/JeikCode) · [官网](https://jeikcode.top) · 个人维护 · 中文 README
+⭐ 91 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jeikl/JeikCode) · [官网](https://jeikcode.top) · 个人维护 · 中文 README
 
 **面向开发者的跨平台 Rust 编码 Agent（TUI/WebUI/桌面/OpenWRT）**
 

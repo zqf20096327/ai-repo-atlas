@@ -1,6 +1,6 @@
 # JRufer/VoxCtrl
 
-⭐ 32 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JRufer/VoxCtrl) · [官网](https://jrufer.com/voxctrl/) · 个人维护
 
 **Linux/Windows 桌面语音输入网关：把语音转写并路由到任意目标**
 

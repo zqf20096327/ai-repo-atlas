@@ -1,6 +1,6 @@
 # ori129/agentsorg
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-06-30 · [GitHub](https://github.com/ori129/agentsorg) · [官网](https://agentsorg.ai) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ori129/agentsorg) · [官网](https://agentsorg.ai) · 个人维护
 
 **面向企业的 ChatGPT Enterprise 资产治理与分析平台**
 

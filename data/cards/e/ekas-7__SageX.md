@@ -1,6 +1,6 @@
 # ekas-7/SageX
 
-⭐ 13 · TypeScript · 推送 2026-05-01 · [GitHub](https://github.com/ekas-7/SageX) · [官网](https://sage-x.vercel.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/ekas-7/SageX) · [官网](https://sage-x.vercel.app) · 个人维护
 
 **2D RPG 游戏化平台：玩家在 AI 城市中通过任务学习 AI 工程**
 

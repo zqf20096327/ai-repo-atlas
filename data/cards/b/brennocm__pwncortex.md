@@ -1,6 +1,6 @@
 # brennocm/pwncortex
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/brennocm/pwncortex) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/brennocm/pwncortex) · 个人维护
 
 **自托管渗透测试编排平台，AI 上下文辅助**
 

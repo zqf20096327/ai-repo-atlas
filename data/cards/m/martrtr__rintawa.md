@@ -1,6 +1,6 @@
 # martrtr/rintawa
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
+⭐ 32 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
 
 **本地优先的交互式叙事世界运行时，以扩展与 AI 驱动**
 

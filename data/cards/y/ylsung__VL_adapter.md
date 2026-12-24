@@ -1,6 +1,6 @@
 # ylsung/VL_adapter
 
-⭐ 213 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ylsung/VL_adapter) · 个人维护
+⭐ 214 · Python · MIT · 推送 2026-09-26 · [GitHub](https://github.com/ylsung/VL_adapter) · 个人维护
 
 **CVPR 2022 论文 VL-Adapter 官方代码：视觉-语言任务参数高效迁移学习**
 

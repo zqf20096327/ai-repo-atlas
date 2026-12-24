@@ -1,6 +1,6 @@
 # basketikun/claude2api
 
-⭐ 221 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/basketikun/claude2api) · 个人维护 · 中文 README
+⭐ 222 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/basketikun/claude2api) · 个人维护 · 中文 README
 
 **把 Claude.ai 账号池转为 OpenAI/Anthropic 兼容 API 的 Go 网关**
 

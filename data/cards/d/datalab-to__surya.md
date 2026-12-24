@@ -1,6 +1,6 @@
 # datalab-to/surya
 
-⭐ 21,688 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/datalab-to/surya) · [官网](https://www.datalab.to) · 组织维护
+⭐ 21,691 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/datalab-to/surya) · [官网](https://www.datalab.to) · 组织维护
 
 **面向开发者的 90+ 语言 OCR、版面分析与表格识别工具**
 

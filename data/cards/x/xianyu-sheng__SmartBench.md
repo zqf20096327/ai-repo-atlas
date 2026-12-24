@@ -1,6 +1,6 @@
 # xianyu-sheng/SmartBench
 
-⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xianyu-sheng/SmartBench) · [官网](https://xianyu-sheng.github.io/SmartBench/) · 个人维护 · 中文 README
 
 **证据约束的代码 bug 诊断工作台：LLM 提假设、静态证据定裁决**
 

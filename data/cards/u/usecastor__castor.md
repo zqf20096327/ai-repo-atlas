@@ -1,6 +1,6 @@
 # usecastor/castor
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
+⭐ 19 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/usecastor/castor) · [官网](https://usecastor.dev) · 个人维护
 
 **让云端编码代理把杂活交给本地 GPU 模型执行的 MCP 工具**
 

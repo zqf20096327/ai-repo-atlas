@@ -1,6 +1,6 @@
 # i2y/jet
 
-⭐ 27 · Gleam · MIT · 推送 2026-07-30 · [GitHub](https://github.com/i2y/jet) · 个人维护
+⭐ 28 · Gleam · MIT · 推送 2026-07-30 · [GitHub](https://github.com/i2y/jet) · 个人维护
 
 **构建可监督 AI Agent 的 Ruby 风格 BEAM 编程语言**
 

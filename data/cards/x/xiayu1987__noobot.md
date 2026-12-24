@@ -1,6 +1,6 @@
 # xiayu1987/noobot
 
-⭐ 197 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiayu1987/noobot) · 个人维护 · 中文 README
+⭐ 197 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiayu1987/noobot) · 个人维护 · 中文 README
 
 **自托管 AI agent 工作区：工具调用、多模型路由、3D角色动画**
 

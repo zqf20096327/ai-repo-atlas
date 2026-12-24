@@ -1,6 +1,6 @@
 # MaxiDonkey/DelphiGenAI
 
-⭐ 90 · Pascal · MIT · 推送 2026-06-10 · [GitHub](https://github.com/MaxiDonkey/DelphiGenAI) · 个人维护
+⭐ 91 · Pascal · MIT · 推送 2026-06-10 · [GitHub](https://github.com/MaxiDonkey/DelphiGenAI) · 个人维护
 
 **Delphi 的 OpenAI API 封装库：同步/异步调用全套端点**
 

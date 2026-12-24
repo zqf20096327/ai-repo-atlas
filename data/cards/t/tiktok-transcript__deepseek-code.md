@@ -1,6 +1,6 @@
 # tiktok-transcript/deepseek-code
 
-⭐ 12 · 推送 2026-09-22 · [GitHub](https://github.com/tiktok-transcript/deepseek-code) · [官网](https://begin.sh?utm_source=github&utm_medium=ugc&utm_campaign=deepseek-code&utm_content=readme-top&utm_term=tier-r) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **非官方指南：DeepSeek Deep Code CLI 与 DeepSeek Coder 模型的使用说明**
 

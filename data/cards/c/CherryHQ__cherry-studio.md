@@ -1,6 +1,6 @@
 # CherryHQ/cherry-studio
 
-⭐ 54,745 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/CherryHQ/cherry-studio) · [官网](https://cherryai.com) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向个人与团队的跨平台 AI 工作站客户端**
 
@@ -11,7 +11,7 @@ Cherry Studio 是运行于 Windows/macOS/Linux 的桌面 AI 工作站（另提�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

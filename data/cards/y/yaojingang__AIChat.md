@@ -1,6 +1,6 @@
 # yaojingang/AIChat
 
-⭐ 248 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yaojingang/AIChat) · [官网](https://www.liekan.com) · 个人维护 · 中文 README
+⭐ 253 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yaojingang/AIChat) · [官网](https://www.liekan.com) · 个人维护 · 中文 README
 
 **自托管企业多站点 AI 智能客服与营销留资系统**
 

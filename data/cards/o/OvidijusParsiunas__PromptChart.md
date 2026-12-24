@@ -1,6 +1,6 @@
 # OvidijusParsiunas/PromptChart
 
-⭐ 24 · TypeScript · 推送 2026-05-23 · [GitHub](https://github.com/OvidijusParsiunas/PromptChart) · [官网](https://promptchart.live) · 个人维护
+⭐ 25 · TypeScript · 推送 2026-05-23 · [GitHub](https://github.com/OvidijusParsiunas/PromptChart) · [官网](https://promptchart.live) · 个人维护
 
 **框架无关的自然语言转数据可视化组件系统**
 

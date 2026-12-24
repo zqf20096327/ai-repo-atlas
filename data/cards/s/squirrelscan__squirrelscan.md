@@ -1,6 +1,6 @@
 # squirrelscan/squirrelscan
 
-⭐ 356 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/squirrelscan/squirrelscan) · [官网](https://squirrelscan.com) · 组织维护
+⭐ 357 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/squirrelscan/squirrelscan) · [官网](https://squirrelscan.com) · 组织维护
 
 **给编程 agent 用的网站 QA 审计 CLI：380+ 规则给出可执行修复**
 

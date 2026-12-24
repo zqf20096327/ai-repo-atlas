@@ -1,6 +1,6 @@
 # nekyialabs/resonant-mind
 
-⭐ 34 · JavaScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/nekyialabs/resonant-mind) · 组织维护
+⭐ 34 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nekyialabs/resonant-mind) · 组织维护
 
 **为 AI 系统提供持久记忆与身份连续性的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # study8677/awesome-architecture
 
-⭐ 2,635 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/study8677/awesome-architecture) · [官网](https://study8677.github.io/awesome-architecture/) · 组织维护 · 中文 README
+⭐ 2,641 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/study8677/awesome-architecture) · [官网](https://study8677.github.io/awesome-architecture/) · 组织维护 · 中文 README
 
 **AI 时代的系统架构教程与真实系统架构图知识库**
 

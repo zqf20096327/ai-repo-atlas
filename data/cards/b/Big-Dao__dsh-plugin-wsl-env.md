@@ -1,6 +1,6 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
+⭐ 26 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 个人维护 · 中文 README
 
 **DSH 桌面编码代理的 WSL 插件：命令与文件在发行版内执行**
 

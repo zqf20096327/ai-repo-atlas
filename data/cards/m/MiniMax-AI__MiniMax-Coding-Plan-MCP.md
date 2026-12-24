@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-Coding-Plan-MCP
 
-⭐ 103 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
+⭐ 104 · Python · MIT · 推送 2026-08-20 · [GitHub](https://github.com/MiniMax-AI/MiniMax-Coding-Plan-MCP) · [官网](https://www.minimax.io/platform) · 组织维护 · 中文 README
 
 **面向编码用户的 MiniMax MCP 服务器：网页搜索与图像理解工具**
 

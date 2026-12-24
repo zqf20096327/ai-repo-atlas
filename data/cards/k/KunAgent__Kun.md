@@ -1,6 +1,6 @@
 # KunAgent/Kun
 
-⭐ 6,398 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
+⭐ 6,398 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KunAgent/Kun) · [官网](https://www.kun-agent.com) · 组织维护 · 中文 README
 
 **本地优先的 AI 工作台：代码/文档/论文/Agent 一体**
 

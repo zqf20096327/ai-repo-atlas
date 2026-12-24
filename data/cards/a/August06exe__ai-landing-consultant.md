@@ -1,6 +1,6 @@
 # August06exe/ai-landing-consultant
 
-⭐ 43 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/August06exe/ai-landing-consultant) · 个人维护 · 中文 README
+⭐ 29 · Shell · MIT · 推送 2026-09-18 · [GitHub](https://github.com/August06exe/ai-landing-consultant) · 个人维护 · 中文 README
 
 **给非技术用户交付专属自托管 AI agent 的顾问方法库**
 

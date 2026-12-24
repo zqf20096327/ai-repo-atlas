@@ -1,6 +1,6 @@
 # zeal422/forge-harness
 
-⭐ 3 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/zeal422/forge-harness) · 个人维护
+⭐ 3 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/zeal422/forge-harness) · 个人维护
 
 **面向开发者的全栈编码任务 LLM agent 框架，自带密钥接入**
 

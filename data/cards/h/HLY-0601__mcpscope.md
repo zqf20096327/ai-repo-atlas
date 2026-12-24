@@ -1,6 +1,6 @@
 # HLY-0601/mcpscope
 
-⭐ 3 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HLY-0601/mcpscope) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HLY-0601/mcpscope) · 个人维护
 
 **一条命令巡检与管控 AI 客户端所连 MCP 服务器的 CLI**
 

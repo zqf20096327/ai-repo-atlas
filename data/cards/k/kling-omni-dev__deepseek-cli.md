@@ -1,6 +1,6 @@
 # kling-omni-dev/deepseek-cli
 
-⭐ 11 · 推送 2026-09-22 · [GitHub](https://github.com/kling-omni-dev/deepseek-cli) · [官网](https://begin.sh?utm_source=github&utm_medium=ugc&utm_campaign=deepseek-cli&utm_content=readme-top&utm_term=tier-r) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DeepSeek CLI（Deep Code）的非官方使用指南文档**
 

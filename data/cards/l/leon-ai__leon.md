@@ -1,6 +1,6 @@
 # leon-ai/leon
 
-⭐ 17,796 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/leon-ai/leon) · [官网](https://getleon.ai) · 个人维护 · 中文 README
+⭐ 17,795 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leon-ai/leon) · [官网](https://getleon.ai) · 个人维护 · 中文 README
 
 **开源个人 AI 助手：管理任务、记忆与工具执行**
 

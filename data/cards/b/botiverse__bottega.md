@@ -1,6 +1,6 @@
 # botiverse/bottega
 
-⭐ 238 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/botiverse/bottega) · [官网](https://www.npmjs.com/package/@botiverse/bottega) · 组织维护
+⭐ 239 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/botiverse/bottega) · [官网](https://www.npmjs.com/package/@botiverse/bottega) · 组织维护
 
 **面向开发者与团队的多模型 agent 运行时：状态存于应用而非上下文**
 

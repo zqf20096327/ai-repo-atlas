@@ -1,6 +1,6 @@
 # Correia-jpv/fucking-awesome-datascience
 
-⭐ 14 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-datascience) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Correia-jpv/fucking-awesome-datascience) · 个人维护
 
 **数据科学学习资源策展清单：课程、工具与 AI agent 框架收录**
 

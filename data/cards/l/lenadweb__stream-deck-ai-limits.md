@@ -1,6 +1,6 @@
 # lenadweb/stream-deck-ai-limits
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
 
 **在 Stream Deck 键/旋钮上监控 9 家 AI 编码服务的用量与重置时间**
 

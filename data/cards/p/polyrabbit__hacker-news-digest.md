@@ -1,6 +1,6 @@
 # polyrabbit/hacker-news-digest
 
-⭐ 755 · Python · LGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护 · 中文 README
+⭐ 755 · Python · LGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/polyrabbit/hacker-news-digest) · [官网](http://hackernews.betacat.io/) · 个人维护 · 中文 README
 
 **为 Hacker News 首页新闻生成 AI 摘要的静态站点**
 

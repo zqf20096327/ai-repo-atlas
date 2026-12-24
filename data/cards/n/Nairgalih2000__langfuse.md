@@ -1,6 +1,6 @@
 # Nairgalih2000/langfuse
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Nairgalih2000/langfuse) · [官网](https://nairgalih2000.github.io/langfuse/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Nairgalih2000/langfuse) · [官网](https://nairgalih2000.github.io/langfuse/) · 个人维护
 
 **面向工程团队的 LLM 可观测性平台：追踪提示词与评估模型输出**
 

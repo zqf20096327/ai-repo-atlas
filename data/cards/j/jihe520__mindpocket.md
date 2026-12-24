@@ -1,6 +1,6 @@
 # jihe520/mindpocket
 
-⭐ 359 · TypeScript · 推送 2026-07-28 · [GitHub](https://github.com/jihe520/mindpocket) · [官网](https://mindpocket.top) · 个人维护 · 中文 README
+⭐ 360 · TypeScript · 推送 2026-07-28 · [GitHub](https://github.com/jihe520/mindpocket) · [官网](https://mindpocket.top) · 个人维护 · 中文 README
 
 **开源多端个人收藏夹系统，集成 RAG 与 AI Agent**
 

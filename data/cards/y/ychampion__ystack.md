@@ -1,6 +1,6 @@
 # ychampion/ystack
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ychampion/ystack) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ychampion/ystack) · 个人维护
 
 **为 Claude Code/Codex 等 agent 提供 mods/skills/守卫规则的增强工具集**
 

@@ -1,6 +1,6 @@
 # Nano-Collective/prompt-scrubber
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber)
+⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Nano-Collective/prompt-scrubber)
 
 **本地清洗提示词中敏感信息的 CLI/代理工具**
 

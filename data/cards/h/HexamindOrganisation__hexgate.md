@@ -1,6 +1,6 @@
 # HexamindOrganisation/hexgate
 
-⭐ 30 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HexamindOrganisation/hexgate) · [官网](https://hexgate.ai) · 组织维护
+⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HexamindOrganisation/hexgate) · [官网](https://hexgate.ai) · 组织维护
 
 **为 AI agent 提供工具调用级运行时授权与审计的 SDK**
 

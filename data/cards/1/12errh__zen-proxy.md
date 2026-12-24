@@ -1,6 +1,6 @@
 # 12errh/zen-proxy
 
-⭐ 168 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/12errh/zen-proxy) · 个人维护
+⭐ 168 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/12errh/zen-proxy) · 个人维护
 
 **本地代理：让任意编码 agent 使用 OpenCode Zen 免费模型**
 

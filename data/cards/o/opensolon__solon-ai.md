@@ -1,6 +1,6 @@
 # opensolon/solon-ai
 
-⭐ 474 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opensolon/solon-ai) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
+⭐ 474 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/opensolon/solon-ai) · [官网](https://solon.noear.org) · 组织维护 · 中文 README
 
 **Java 全场景 AI 开发框架：LLM 调用、RAG、MCP、Agent 编排**
 

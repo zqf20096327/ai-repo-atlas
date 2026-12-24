@@ -1,6 +1,6 @@
 # Pasta-Devs/Marinara-Engine
 
-⭐ 843 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Pasta-Devs/Marinara-Engine) · [官网](https://marinaraengine.net/) · 组织维护
+⭐ 843 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Pasta-Devs/Marinara-Engine) · [官网](https://marinaraengine.net/) · 组织维护
 
 **本地运行的 AI 聊天/角色扮演/游戏引擎，面向终端玩家**
 

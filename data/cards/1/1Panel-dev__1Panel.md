@@ -1,6 +1,6 @@
 # 1Panel-dev/1Panel
 
-⭐ 37,687 · Go · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/1Panel-dev/1Panel) · [官网](https://1panel.cn) · 组织维护 · 中文 README
+⭐ 37,697 · Go · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/1Panel-dev/1Panel) · [官网](https://1panel.cn) · 组织维护 · 中文 README
 
 **Linux 服务器管理面板，兼轻量 AI 管理平台**
 

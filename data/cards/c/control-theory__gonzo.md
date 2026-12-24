@@ -1,6 +1,6 @@
 # control-theory/gonzo
 
-⭐ 2,806 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/control-theory/gonzo) · [官网](https://www.controltheory.com/gonzo/) · 组织维护
+⭐ 2,806 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/control-theory/gonzo) · [官网](https://www.controltheory.com/gonzo/) · 组织维护
 
 **面向开发者的终端实时日志分析 TUI，附 AI 洞察**
 

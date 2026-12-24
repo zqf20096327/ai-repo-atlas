@@ -1,6 +1,6 @@
 # NVIDIA/NeMo-Relay
 
-⭐ 295 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NeMo-Relay) · [官网](https://docs.nvidia.com/nemo/relay) · 组织维护
+⭐ 296 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/NeMo-Relay) · [官网](https://docs.nvidia.com/nemo/relay) · 组织维护
 
 **为 agent 的模型与工具调用提供观测、控制与优化的运行时库**
 

@@ -1,6 +1,6 @@
 # mikeoliphant/NeuralAudio
 
-⭐ 156 · C++ · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
+⭐ 156 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
 **C++ 库：在实时音频应用中运行 NAM 等神经网络音频模型**
 

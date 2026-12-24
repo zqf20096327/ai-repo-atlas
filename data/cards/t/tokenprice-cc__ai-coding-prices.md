@@ -1,6 +1,6 @@
 # tokenprice-cc/ai-coding-prices
 
-⭐ 11 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
+⭐ 14 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/tokenprice-cc/ai-coding-prices) · [官网](https://tokenprice.cc) · 组织维护 · 中文 README
 
 **API 中转站每日比价榜：帮 AI 编程用户找低价通道**
 

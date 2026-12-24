@@ -1,6 +1,6 @@
 # wiltodelta/remove-ai-watermarks
 
-⭐ 6,846 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
+⭐ 6,851 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wiltodelta/remove-ai-watermarks) · [官网](https://raiw.cc) · 个人维护
 
 **检测并去除图像/视频/音频/文本中的 AI 水印与溯源元数据**
 

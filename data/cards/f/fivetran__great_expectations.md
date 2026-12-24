@@ -1,6 +1,6 @@
 # fivetran/great_expectations
 
-⭐ 12,008 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fivetran/great_expectations) · [官网](https://docs.greatexpectations.io/) · 组织维护
+⭐ 12,009 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fivetran/great_expectations) · [官网](https://docs.greatexpectations.io/) · 组织维护
 
 **数据团队的数据质量验证库：用 Expectations 单元测试管理数据**
 

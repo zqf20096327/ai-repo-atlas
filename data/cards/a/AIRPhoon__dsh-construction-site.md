@@ -1,6 +1,6 @@
 # AIRPhoon/dsh-construction-site
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/AIRPhoon/dsh-construction-site) · [官网](https://github.com/AIRPhoon/dsh-construction-site) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **为 DSH 主 Agent 提供代码审查与模块监督的工作流插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness 的社区插件（独立于 DeepSeek AI），以施工现场协
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

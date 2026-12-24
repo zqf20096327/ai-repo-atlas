@@ -1,6 +1,6 @@
 # carlosh7/blender-mcp
 
-⭐ 31 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/carlosh7/blender-mcp) · [官网](https://github.com/carlosh7/blender-mcp/releases/latest) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/carlosh7/blender-mcp) · [官网](https://github.com/carlosh7/blender-mcp/releases/latest) · 个人维护
 
 **给 AI agent 提供的 Blender MCP 服务器，自然语言操控 3D 建模渲染**
 

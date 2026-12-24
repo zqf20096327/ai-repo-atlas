@@ -1,6 +1,6 @@
 # jush-ai/jush
 
-⭐ 34 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
+⭐ 34 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jush-ai/jush) · [官网](https://jush.ai) · 组织维护
 
 **自托管网页 AI agent：多设备共用同一对话与执行环境**
 

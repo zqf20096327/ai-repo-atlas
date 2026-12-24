@@ -1,6 +1,6 @@
 # okx/agent-skills
 
-⭐ 212 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/okx/agent-skills) · 组织维护 · 中文 README
+⭐ 213 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/okx/agent-skills) · 组织维护 · 中文 README
 
 **面向 LLM agent 的 OKX 交易所操作技能集**
 

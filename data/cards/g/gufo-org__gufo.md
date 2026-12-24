@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,741 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,756 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**AMD Ryzen AI 硬件的统一推理引擎：多模态模型单二进制部署**
+**面向 AMD Ryzen AI 主机的本地多模态模型推理引擎**
 
-面向带统一内存的 AMD Ryzen AI 机器（Strix Halo、Gorgon Halo、Strix Point、Gorgon Point，32–192 GiB）的推理引擎，以单个二进制提供文本、嵌入、重排、语音识别、语音合成、图像、视频和音乐模型服务，经 OpenAI 兼容 API 输出，内核针对 RDNA 3.5 调优。按模型类别与槽位管理（每类最多两个模型），内置面向 coding agent 的长对话缓存，支持扩展安装额外模型，跨双机经 USB4 运行大模型。运行于 Linux 与 Windows，提供容器化 quickstart 及 Debian/Arch 包、Nix 与源码构建。
+针对带统一内存的 AMD Ryzen AI 机器（Strix Halo、Gorgon Halo、Strix Point、Gorgon Point，32–192 GiB）的开源推理引擎，单一二进制内提供文本、嵌入、重排序、语音识别/合成、图像、视频与音乐模型的推理服务，通过 OpenAI 兼容 API 暴露。模型按类别与槽位管理（每槽最多两个模型），内核针对 RDNA 3.5 与统一内存调优；缓存为编码 agent 的长对话重发场景设计，支持模型扩展与双机 USB4 协同运行。自身代码 MIT，模型权重遵循各自发布方许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 单二进制服务文本/嵌入/语音/图像/视频/音乐模型，OpenAI 兼容 API
-- 针对 AMD 统一内存 APU 与 RDNA 3.5 编写并调优内核
-- 面向 coding agent 重发长对话场景的缓存设计
-- 扩展注册表安装模型扩展，支持 Loom 包
+- 单一二进制提供文本、嵌入、语音、图像、视频、音乐模型的 OpenAI 兼容 API
+- 内核针对 AMD 统一内存 APU（RDNA 3.5）调优，支持 32–192 GiB 统一内存机型
+- 类别/槽位模型管理机制，每个模型带独立质量报告
+- 面向编码 agent 的缓存设计与模型扩展（extension registry）
 
 ## 适用场景
 
-- 在 Strix Halo 等本地 APU 机器上部署本地 LLM 服务
-- 为 coding agent 提供带缓存的 OpenAI 兼容推理后端
-- 本地运行图像/语音等多模态模型服务
+- 在 Strix Halo 等本地主机上离线运行多模态模型服务
+- 为编码 agent 提供带长对话缓存的本地 LLM 后端
+- 本地部署语音识别、语音合成与图像生成等伴随模型
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L14: Gufo is an open-source inference engine for AMD Ryzen AI machines with
-> L17: recognition, speech synthesis, image, video and music models over
-> L114: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
+> L18: OpenAI-compatible APIs, from a single binary with kernels tuned
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b64df0c9a8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `30cbe6a9da14` · [字段定义](../../DATASET.md)*

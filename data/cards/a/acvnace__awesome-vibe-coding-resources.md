@@ -1,6 +1,6 @@
 # acvnace/awesome-vibe-coding-resources
 
-⭐ 436 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/acvnace/awesome-vibe-coding-resources) · [官网](https://yangmao.ai) · 个人维护
+⭐ 439 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/acvnace/awesome-vibe-coding-resources) · [官网](https://yangmao.ai) · 个人维护
 
 **面向 AI 辅助开发者的 vibe coding 资源策展清单**
 

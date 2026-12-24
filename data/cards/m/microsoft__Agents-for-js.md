@@ -1,6 +1,6 @@
 # microsoft/Agents-for-js
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/Agents-for-js) · 组织维护
 
 **M365 Agent SDK for JavaScript：为开发者构建多渠道企业级 Agent**
 

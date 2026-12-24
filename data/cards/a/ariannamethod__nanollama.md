@@ -1,6 +1,6 @@
 # ariannamethod/nanollama
 
-⭐ 56 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ariannamethod/nanollama) · 组织维护
+⭐ 56 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ariannamethod/nanollama) · 组织维护
 
 **给开发者从零预训练 Llama 3 架构模型的全流程框架**
 

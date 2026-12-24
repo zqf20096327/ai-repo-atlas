@@ -1,6 +1,6 @@
 # microsoft/hve-squad
 
-⭐ 35 · PowerShell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
+⭐ 35 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
 
 **基于 HVE 方法论协调 GitHub Copilot 多 Agent 工作的插件框架**
 

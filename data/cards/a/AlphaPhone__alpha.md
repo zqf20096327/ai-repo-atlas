@@ -1,6 +1,6 @@
 # AlphaPhone/alpha
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
 
 **运行在手机上的开源 agentic Android 系统/启动器**
 

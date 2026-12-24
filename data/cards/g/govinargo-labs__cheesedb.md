@@ -1,6 +1,6 @@
 # govinargo-labs/cheesedb
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
+⭐ 19 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
 
 **面向 AI agent 记忆的可溯源数据库引擎，支持按来源级联遗忘**
 

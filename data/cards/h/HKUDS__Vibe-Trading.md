@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 43,080 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 43,376 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**个人量化交易 Agent：对话式回测、模拟交易与多 Agent 研究**
+**个人量化交易 Agent：研究、回测与模拟交易**
 
-以 Python 包形式分发的个人交易代理系统，通过自然语言对话完成策略回测、因子研究、模拟（Paper）与影子账户跟踪、组合管理和多 Agent 协作研究（Desk）。支持配置不同模型、数据源、券商连接与通知渠道（Telegram/Discord/邮件），提供 Web UI、CLI 与 API/MCP 接口，任务可后台运行并在断开后继续。定期研究可能产生模型调用费用；实盘需显式确认且默认仅复盘不下单。
+由 HKUDS 维护的交易 Agent 项目，通过 pip 安装后提供 Web/桌面界面与 CLI：对话式完成市场研究、策略回测、因子分析（Alpha Zoo）、模拟盘（Paper/Shadow 账户）与组合管理；支持多 Agent 协作研究（Desk）、事件规则触发的定时研究、Telegram/Discord/邮件通知，以及 API/MCP 接入。回测报告区分输入区间与净值曲线日期，日志含来源与版本 ID 以供核验。技术报告见 arXiv 2611.24845。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 对话式回测引擎：报告区分输入区间、评估窗口与净值曲线日期
-- Paper 交易与影子账户：每日结算，常规更新可用零模型 token
-- Desk 多 Agent 研究画布：lead 分配任务、共享 token 预算
-- API / MCP 接口与 11 种语言的界面与阶段标签
+- 对话式研究与回测：回测各阶段在聊天中可视化跟踪
+- Paper/Shadow 账户模拟盘，每日自动结算，不上真实订单
+- Alpha Zoo 因子排名与含费用/滑点的回测 V2
+- Desk 多 Agent 研究团队与共享 token 预算
 
 ## 适用场景
 
-- 把交易日志交给 Agent 转成策略并回测
-- 对比因子在不同滑点假设下的净值与最大回撤
-- 开一个 Paper 账户持续跟踪策略表现
-- 让多 Agent 团队分步完成一项市场研究并出报告
+- 在聊天里让 Agent 跑策略回测并解读净值与回撤
+- 用模拟盘验证交易日志式策略的后续表现
+- 按回撤或外部事件自动触发研究任务
+- 搭建多角色研究团队分析多空论据
 
 ## 场景标签
 
@@ -45,9 +45,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Vibe-Trading: Your Personal Trading Agent
-> L97: - **2026-12-13** 📊 **Paper trading and shadow accounts** — Ask the agent to turn your trade journal into a strategy
-> L99: - **2026-12-12** 🔬 **Desk preview for multi-agent research** — Start a study with `/desk run` and keep chatting whi
+> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
+> L103: - **2026-12-13** 📊 **Paper trading and shadow accounts** — Ask the agent to turn your trade journal into a strateg
+> L105: - **2026-12-12** 🔬 **Desk preview for multi-agent research** — Start a study with `/desk run` and keep chatting wh
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `fe3bcc5096a9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3d91548e5f58` · [字段定义](../../DATASET.md)*

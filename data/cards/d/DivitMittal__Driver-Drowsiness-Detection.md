@@ -1,6 +1,6 @@
 # DivitMittal/Driver-Drowsiness-Detection
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DivitMittal/Driver-Drowsiness-Detection) · [官网](https://deepwiki.com/DivitMittal/Driver-Drowsiness-Detection) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/Driver-Drowsiness-Detection) · [官网](https://deepwiki.com/DivitMittal/Driver-Drowsiness-Detection) · 个人维护
 
 **基于孪生神经网络的实时驾驶员疲劳检测系统**
 

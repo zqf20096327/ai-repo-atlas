@@ -1,6 +1,6 @@
 # syiibfs-hash/cc-agent-brain
 
-⭐ 71 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/syiibfs-hash/cc-agent-brain) · 个人维护 · 中文 README
+⭐ 70 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/syiibfs-hash/cc-agent-brain) · 个人维护 · 中文 README
 
 **给 Claude Code 等 coding agent 加本地记忆库：捕获会话并供检索**
 

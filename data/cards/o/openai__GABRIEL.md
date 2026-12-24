@@ -1,6 +1,6 @@
 # openai/GABRIEL
 
-⭐ 456 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/GABRIEL) · 组织维护
+⭐ 457 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/openai/GABRIEL) · 组织维护
 
 **给社会/数据科学家用 GPT API 从文本图像音频生成量化测量数据集**
 

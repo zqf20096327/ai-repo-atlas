@@ -1,6 +1,6 @@
 # tensorcircuit/tensorcircuit-ng
 
-⭐ 100 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 个人维护 · 中文 README
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 个人维护 · 中文 README
 
 **AI 原生的量子线路张量网络模拟与实验框架**
 

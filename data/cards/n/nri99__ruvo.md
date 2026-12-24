@@ -1,6 +1,6 @@
 # nri99/ruvo
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nri99/ruvo) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nri99/ruvo) · 个人维护
 
 **本地运行的浏览器 AI agent：代替用户上网操作并在付款/预订前确认**
 

@@ -1,6 +1,6 @@
 # bigbobro/JustSaid-public
 
-⭐ 15 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bigbobro/JustSaid-public) · 个人维护 · 中文 README
+⭐ 15 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigbobro/JustSaid-public) · 个人维护 · 中文 README
 
 **给 macOS 用户本机实时转写并整理会议记录的工具**
 

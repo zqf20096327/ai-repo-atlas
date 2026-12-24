@@ -1,6 +1,6 @@
 # RandyNorthrup/muse-spark-code
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RandyNorthrup/muse-spark-code) · [官网](https://github.com/RandyNorthrup/muse-spark-code#install-in-your-editor) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RandyNorthrup/muse-spark-code) · [官网](https://github.com/RandyNorthrup/muse-spark-code#install-in-your-editor) · 个人维护
 
 **把 Meta Muse Spark 模型接入多款编辑器的编码 Agent 客户端**
 

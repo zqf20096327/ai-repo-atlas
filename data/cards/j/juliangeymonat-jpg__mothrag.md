@@ -1,6 +1,6 @@
 # juliangeymonat-jpg/mothrag
 
-⭐ 35 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/juliangeymonat-jpg/mothrag) · 个人维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/juliangeymonat-jpg/mothrag) · 个人维护
 
 **确定性多跳 RAG 框架：纯商用 API 实现，无 GPU，答案附带证明树**
 

@@ -1,6 +1,6 @@
 # robocorp/rpaframework
 
-⭐ 1,590 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/robocorp/rpaframework) · [官网](https://www.rpaframework.org/) · 组织维护
+⭐ 1,591 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/robocorp/rpaframework) · [官网](https://www.rpaframework.org/) · 组织维护
 
 **RPA 自动化开源库集合，供软件机器人开发者使用**
 

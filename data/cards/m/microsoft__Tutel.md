@@ -1,6 +1,6 @@
 # microsoft/Tutel
 
-⭐ 1,030 · C · MIT · 推送 2026-11-06 · [GitHub](https://github.com/microsoft/Tutel) · 组织维护
+⭐ 1,031 · C · MIT · 推送 2026-11-06 · [GitHub](https://github.com/microsoft/Tutel) · 组织维护
 
 **面向科研与工程的 MoE 优化推理/训练库：大模型高效并行**
 

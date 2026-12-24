@@ -1,6 +1,6 @@
 # owainlewis/skyfall
 
-⭐ 4 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/owainlewis/skyfall) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/owainlewis/skyfall) · 个人维护
 
 **macOS 语音控制工具：本地命令加可选 Codex 屏幕操作**
 

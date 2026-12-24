@@ -1,10 +1,10 @@
 # Human-Agent-Society/reef
 
-⭐ 7,623 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
+⭐ 7,623 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Human-Agent-Society/reef) · [官网](https://reefinfra.ai) · 组织维护 · 中文 README
 
-**面向 agent 开发者的持续自我改进推理与训练基础设施**
+**让 agent 从使用反馈中持续自我改进的训练与服务基础设施**
 
-Reef 将 agent 拆为模型与 harness（提示词、规则、技能）两部分，提供推理服务与持续学习的闭环：记录每次模型调用及其反馈（测试结果、评分、用户反馈），将反馈转为训练样本，训练新权重或新 harness，经评估后切换服务版本且服务不中断。学习路径覆盖模型权重训练（需 GPU 栈或 Tinker）、harness 优化（仅需模型 API）与测试时训练。以 PyPI 包与源码形式提供，recipe 在 Docker 容器中分轮运行。
+Reef 把 agent 视为 harness 与模型的组合，记录每次模型调用及其反馈（测试结果、评分、用户评价），据此训练新模型权重或演化 harness（提示词、规则、技能），并在 agent 持续运行时切换到选定版本。学习循环含 inference/sample/train/evaluate 四步；权重训练可用 Slime+SGLang 或 Tinker，harness 演化仅需模型 API 与 Docker，无 GPU 也可运行。以 Python 包 reef-infra 发布，recipe 以 Docker 容器按轮次执行。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Reef 将 agent 拆为模型与 harness（提示词、规则、技能）两部分
 
 ## 能力要点
 
-- 推理、采样、训练、评估四步闭环，服务在线时切换版本
-- 记录每次模型调用并通过 receipt 关联反馈报告
-- 支持 Slime/SGLang GPU 训练栈与 Tinker 训练组件
-- harness 优化路径无需 GPU，仅用模型 API 与 Docker
+- 记录模型调用与反馈（receipt 机制），转化为训练样本
+- 支持权重训练（Slime/SGLang/Tinker）与无 GPU 的 harness 演化（GEPA 等）
+- 版本管理与快照，新版本评估通过后切换服务且不中断
+- 通过 OpenAI 兼容 API（/v1/chat/completions、/v1/responses）服务流量
 
 ## 适用场景
 
-- 让业务 agent 从用户使用反馈中持续改进
-- 在不动权重的情况下迭代优化 coding agent 的规则与技能
-- 维护权重与 harness 的版本历史并按需回滚或分流
+- 让生产环境中的 agent 从用户反馈里持续训练改进
+- 用模型 API 优化编码 agent 的技能与规则而无 GPU
+- 在自有 GPU 上对特定任务做模型权重持续训练
+- 做 test-time training 类的科学发现实验
 
 ## 场景标签
 
-`强化学习` · 领域:训练与推理
+`提示工程` `强化学习` `微调` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Infrastructure for continually self‑improving agents
 > L14: An AI agent is a harness and a model. Reef encompasses both. It records each model call and the feedback on it, suc
 > L107: |Ability|Inference engine (vLLM, SGLang, …)|RL training framework (Slime, veRL, AReaL, …)|**Reef**|
+> L20: **Who it is for:** people who build or study agents and want them to improve from their own use. Train weights on
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a88a8f165881` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d9679c6e1a47` · [字段定义](../../DATASET.md)*

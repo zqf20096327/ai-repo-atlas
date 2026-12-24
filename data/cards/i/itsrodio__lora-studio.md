@@ -1,6 +1,6 @@
 # itsrodio/lora-studio
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/itsrodio/lora-studio) · [官网](https://github.com/itsrodio/lora-studio/releases) · 个人维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/itsrodio/lora-studio) · [官网](https://github.com/itsrodio/lora-studio/releases) · 个人维护
 
 **为 LoRA 训练者提供数据集整理、训练配置与硬件监控的本地桌面工作台**
 

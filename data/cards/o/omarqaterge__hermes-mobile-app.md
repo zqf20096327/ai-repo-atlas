@@ -1,6 +1,6 @@
 # omarqaterge/hermes-mobile-app
 
-⭐ 182 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarqaterge/hermes-mobile-app) · 个人维护
+⭐ 185 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/omarqaterge/hermes-mobile-app) · 个人维护
 
 **把 Hermes Agent 装进 Android 手机的原生 App，全程本机运行**
 

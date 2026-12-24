@@ -1,6 +1,6 @@
 # ThirdKeyAI/Symbiont
 
-⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
+⭐ 60 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ThirdKeyAI/Symbiont) · [官网](https://docs.symbiont.dev) · 组织维护 · 中文 README
 
 **带策略治理、身份与审计的 Rust AI agent 运行时**
 

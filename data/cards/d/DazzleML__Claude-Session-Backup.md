@@ -1,6 +1,6 @@
 # DazzleML/Claude-Session-Backup
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-09-09 · [GitHub](https://github.com/DazzleML/Claude-Session-Backup) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/DazzleML/Claude-Session-Backup) · 个人维护
 
 **Claude Code 会话的 git 备份与恢复 CLI（csb）**
 

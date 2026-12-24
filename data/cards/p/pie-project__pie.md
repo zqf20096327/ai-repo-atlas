@@ -1,6 +1,6 @@
 # pie-project/pie
 
-⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
+⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
 **可编程高性能模型推理服务引擎，应用级定制解码与推理**
 

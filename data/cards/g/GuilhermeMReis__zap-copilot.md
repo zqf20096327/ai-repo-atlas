@@ -1,6 +1,6 @@
 # GuilhermeMReis/zap-copilot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/GuilhermeMReis/zap-copilot) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向销售人员在 WhatsApp Web 内分析对话并按脚本回复的 Chrome 扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # janelia-cellmap/cellmap-segmentation-challenge
 
-⭐ 43 · Python · BSD-3-Clause · 推送 2026-07-10 · [GitHub](https://github.com/janelia-cellmap/cellmap-segmentation-challenge) · [官网](https://janelia-cellmap.github.io/cellmap-segmentation-challenge/) · 组织维护
+⭐ 43 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/janelia-cellmap/cellmap-segmentation-challenge) · [官网](https://janelia-cellmap.github.io/cellmap-segmentation-challenge/) · 组织维护
 
 **面向 CellMap 分割挑战的工具箱：数据下载、训练、预测、后处理与打包提交**
 

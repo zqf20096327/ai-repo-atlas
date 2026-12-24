@@ -1,6 +1,6 @@
 # ahb-sjsu/turboquant-pro
 
-⭐ 28 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
 
 **面向嵌入索引与 LLM KV cache 的消费端感知压缩库**
 

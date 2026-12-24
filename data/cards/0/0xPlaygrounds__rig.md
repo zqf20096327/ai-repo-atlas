@@ -1,6 +1,6 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,530 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,536 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
 **Rust 库与终端编码 agent，用于构建模块化 LLM 应用**
 

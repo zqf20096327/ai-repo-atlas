@@ -1,6 +1,6 @@
 # intel/agent-toolkit
 
-⭐ 66 · Shell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/intel/agent-toolkit) · 组织维护
+⭐ 67 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/agent-toolkit) · 组织维护
 
 **面向 Intel 平台的企业级 Agentic AI 部署工具包**
 

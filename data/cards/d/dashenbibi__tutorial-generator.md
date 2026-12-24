@@ -1,6 +1,6 @@
 # dashenbibi/tutorial-generator
 
-⭐ 18 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dashenbibi/tutorial-generator) · 个人维护 · 中文 README
+⭐ 19 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/dashenbibi/tutorial-generator) · 个人维护 · 中文 README
 
 **AI Agent Skill：从任意 URL 自动生成图文/视频教程**
 

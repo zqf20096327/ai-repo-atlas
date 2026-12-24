@@ -1,6 +1,6 @@
 # iFurySt/open-computer-use
 
-⭐ 3,339 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iFurySt/open-computer-use) · 个人维护 · 中文 README
+⭐ 3,345 · Swift · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iFurySt/open-computer-use) · 个人维护 · 中文 README
 
 **以 MCP 封装的跨平台开源 Computer Use 服务**
 

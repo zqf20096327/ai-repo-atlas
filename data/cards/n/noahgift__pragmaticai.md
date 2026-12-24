@@ -1,6 +1,6 @@
 # noahgift/pragmaticai
 
-⭐ 139 · Makefile · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/pragmaticai) · [官网](http://www.informit.com/store/pragmatic-ai-an-introduction-to-cloud-based-machine-9780134863863) · 个人维护
+⭐ 139 · Makefile · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/pragmaticai) · [官网](http://www.informit.com/store/pragmatic-ai-an-introduction-to-cloud-based-machine-9780134863863) · 个人维护
 
 **面向非专业数据科学家的云上机器学习图书配套 Notebook 合集**
 

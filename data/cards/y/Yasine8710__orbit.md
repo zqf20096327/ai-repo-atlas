@@ -1,6 +1,6 @@
 # Yasine8710/orbit
 
-⭐ 289 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
+⭐ 291 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Yasine8710/orbit) · [官网](https://orbit-sandy-two-36.vercel.app) · 个人维护
 
 **Windows/Linux 桌面划词 AI 助手：选中文字即调 AI 处理**
 

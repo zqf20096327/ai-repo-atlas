@@ -1,6 +1,6 @@
 # danielfullsite/memora-checks
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/danielfullsite/memora-checks) · [官网](https://memora.services/try#own) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/danielfullsite/memora-checks) · [官网](https://memora.services/try#own) · 个人维护
 
 **本地 RAG 检索回归检查工具：比对版本间答案来源 ID 变化**
 

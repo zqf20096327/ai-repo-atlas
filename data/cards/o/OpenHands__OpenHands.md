@@ -1,10 +1,10 @@
 # OpenHands/OpenHands
 
-⭐ 96,196 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
+⭐ 96,286 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OpenHands/OpenHands) · [官网](https://openhands.dev) · 组织维护
 
-**自托管编码 agent 控制中心：运行与自动化 AI 开发任务**
+**自托管的编码 agent 控制中心：管理运行多种 agent 与自动化**
 
-Agent Canvas 是面向开发者的自托管控制中心，用于运行 OpenHands、Claude Code、Codex、Gemini CLI 等 ACP 兼容编码 agent，并将日常任务自动化（如生成报告发布到 Slack、分解 GitHub issues 为任务）。默认本机运行，可切换本地、Docker、VM、云等多种 agent 后端；提供 npm 全局安装、Docker 沙盒、源码三种部署路径，通过 REST API 的 Agent Server 管理多个 agent 会话，支持定时与 webhook 触发的自动化流程。
+Agent Canvas 是面向开发者的自托管控制中心，用于启动对话和自动化日常任务（如生成报告推送 Slack、自动将 GitHub issue 拆解为任务）。默认本地运行，可连接多种 agent 后端：本地、Docker、VM、企业基础设施或 OpenHands Cloud。内置 OpenHands agent 开箱即用，也支持 Claude Code、Codex、Gemini CLI、Pi、OpenCode 等任何 ACP 兼容 agent。通过 Agent Server REST API 运行多个 agent，配合 Automation Server 实现定时与 webhook 触发。提供 npm 全局包、Docker 镜像、源码运行三种安装路径。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ Agent Canvas 是面向开发者的自托管控制中心，用于运行 OpenHands
 
 ## 能力要点
 
-- 运行 OpenHands 及 Claude Code、Codex、Gemini CLI 等 ACP 兼容 agent
-- 本地、Docker、VM、云后端之间切换而不丢失焦点
-- 与 Slack、GitHub、Notion 等第三方服务集成并支持定时/webhook 自动化
-- Agent Server REST API 支持单机运行多个 agent
+- 统一前端切换本地/远程/云多后端运行 agent
+- 支持 OpenHands、Claude Code、Codex、Gemini、Pi、OpenCode 等 ACP 兼容 agent
+- 自动化工作流集成 Slack、GitHub、Linear、Notion，支持定时与 webhook 触发
+- 可选用 Docker 沙箱隔离每个对话的执行环境
 
 ## 适用场景
 
-- 在本地或云服务器上持续运行编码 agent 处理任务
-- 把 GitHub issues 自动拆解为任务并集成到工作流
-- 定时运行生成报告并发布到 Slack
+- 自托管管理团队共享的代码审查与依赖更新 agent
+- 搭建定时/事件触发的开发自动化流程
+- 在同一界面切换使用多种第三方编码 agent
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4:  The self-hosted developer control center for coding agents and automations.
 > L6:  Run OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any ACP-compatible agent across local, remote, and clou
-> L197: Agent Canvas is powered by the OpenHands Agent Server, a REST API for running multiple agents on a single machine.
+> L37: |**Use with any agent**|Use with OpenHands, Claude Code, Codex, Gemini, Pi, OpenCode, or any agent with Agent-Clien
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `79f2e6e67dd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1defea827973` · [字段定义](../../DATASET.md)*

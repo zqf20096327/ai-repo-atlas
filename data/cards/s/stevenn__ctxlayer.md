@@ -1,6 +1,6 @@
 # stevenn/ctxlayer
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stevenn/ctxlayer) · 个人维护
 
 **部署在 Cloudflare Workers 的组织级 MCP 网关与文档上下文层**
 

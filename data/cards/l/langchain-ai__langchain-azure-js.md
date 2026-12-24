@@ -1,6 +1,6 @@
 # langchain-ai/langchain-azure-js
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/langchain-azure-js) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/langchain-azure-js) · 组织维护
 
 **为 LangChain.js 提供微软 Azure AI 服务集成的仓库**
 

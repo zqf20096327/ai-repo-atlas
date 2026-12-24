@@ -1,6 +1,6 @@
 # polakowo/vectorbt
 
-⭐ 10,280 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/polakowo/vectorbt) · [官网](https://vectorbt.dev) · 个人维护
+⭐ 10,293 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/polakowo/vectorbt) · [官网](https://vectorbt.dev) · 个人维护
 
 **面向交易者与研究员的 Python 回测研究工具包**
 

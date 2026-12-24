@@ -1,6 +1,6 @@
 # agentlang-ai/agentlang
 
-⭐ 58 · JavaScript · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/agentlang-ai/agentlang) · [官网](https://fractl.io/agentlang) · 组织维护 · 中文 README
+⭐ 59 · JavaScript · NOASSERTION · 推送 2026-10-24 · [GitHub](https://github.com/agentlang-ai/agentlang) · [官网](https://fractl.io/agentlang) · 组织维护 · 中文 README
 
 **面向开发者的声明式 AI Agent 与 Agentic 应用 DSL**
 

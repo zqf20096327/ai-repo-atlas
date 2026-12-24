@@ -1,6 +1,6 @@
 # iamaamir/pi-bifrost
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/iamaamir/pi-bifrost) · [官网](https://iamaamir.github.io/pi-bifrost/) · 个人维护
+⭐ 85 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/iamaamir/pi-bifrost) · [官网](https://iamaamir.github.io/pi-bifrost/) · 个人维护
 
 **为 Pi 编码助手按任务复杂度/价格/速度自动选择模型的扩展**
 

@@ -1,6 +1,6 @@
 # xberg-io/xberg
 
-⭐ 9,735 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xberg-io/xberg) · [官网](https://docs.xberg.io) · 组织维护
+⭐ 9,738 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xberg-io/xberg) · [官网](https://docs.xberg.io) · 组织维护
 
 **给开发者/企业的文档智能引擎：从 100+ 格式提取文本、表格与元数据**
 

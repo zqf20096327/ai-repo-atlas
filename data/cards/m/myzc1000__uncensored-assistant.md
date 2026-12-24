@@ -1,6 +1,6 @@
 # myzc1000/uncensored-assistant
 
-⭐ 50 · 推送 2026-12-21 · [GitHub](https://github.com/myzc1000/uncensored-assistant) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向用户的去审查化模型 API 托管服务**
 

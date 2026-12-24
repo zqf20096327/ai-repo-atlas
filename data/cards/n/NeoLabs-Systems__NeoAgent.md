@@ -1,6 +1,6 @@
 # NeoLabs-Systems/NeoAgent
 
-⭐ 28 · Dart · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/NeoLabs-Systems/NeoAgent) · [官网](https://neolabs-systems.github.io/NeoAgent/) · 个人维护
+⭐ 28 · Dart · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NeoLabs-Systems/NeoAgent) · [官网](https://neolabs-systems.github.io/NeoAgent/) · 个人维护
 
 **自托管的个人 AI agent：自动化、消息通道与设备控制**
 

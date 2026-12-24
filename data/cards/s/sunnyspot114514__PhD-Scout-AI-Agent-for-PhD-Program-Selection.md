@@ -1,6 +1,6 @@
 # sunnyspot114514/PhD-Scout-AI-Agent-for-PhD-Program-Selection
 
-⭐ 10 · Python · MIT · 推送 2025-12-28 · [GitHub](https://github.com/sunnyspot114514/PhD-Scout-AI-Agent-for-PhD-Program-Selection) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 CS 博士申请者的 LLM 代理：筛选项目并分析研究匹配度**
 
@@ -11,7 +11,7 @@ AI 驱动的博士项目早期搜索与评估助手，覆盖三项任务：依�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # mastra-ai/mastra
 
-⭐ 30,358 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mastra-ai/mastra) · [官网](https://mastra.ai) · 组织维护
+⭐ 30,368 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mastra-ai/mastra) · [官网](https://mastra.ai) · 组织维护
 
 **构建 AI 应用与 Agent 的 TypeScript 框架**
 

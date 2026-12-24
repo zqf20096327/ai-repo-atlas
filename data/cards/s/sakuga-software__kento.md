@@ -1,6 +1,6 @@
 # sakuga-software/kento
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/sakuga-software/kento) · [官网](https://kento-review.com) · 组织维护
+⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/sakuga-software/kento) · [官网](https://kento-review.com) · 组织维护
 
 **以 GitHub App 形式对 PR 做 AI 代码审查的服务，可自托管**
 

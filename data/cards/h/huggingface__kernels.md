@@ -1,6 +1,6 @@
 # huggingface/kernels
 
-⭐ 820 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
+⭐ 821 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/kernels) · [官网](https://huggingface.co/docs/kernels/) · 组织维护
 
 **让 Python 库和应用从 Hub 动态加载计算 kernel**
 

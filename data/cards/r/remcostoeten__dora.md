@@ -1,6 +1,6 @@
 # remcostoeten/dora
 
-⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/remcostoeten/dora) · [官网](https://doradb.app) · 个人维护
 
 **面向开发者的开源多数据库桌面客户端，含 AI SQL 生成**
 

@@ -1,6 +1,6 @@
 # google-marketing-solutions/feedgen
 
-⭐ 272 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/feedgen) · 组织维护
+⭐ 273 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/google-marketing-solutions/feedgen) · 组织维护
 
 **给电商商家用生成式 AI 优化 Shopping 商品标题与描述**
 

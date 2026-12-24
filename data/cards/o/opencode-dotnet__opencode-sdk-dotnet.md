@@ -1,6 +1,6 @@
 # opencode-dotnet/opencode-sdk-dotnet
 
-⭐ 48 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
+⭐ 48 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
 
 **.NET 开发者接入 opencode HTTP API 的类型化客户端 SDK**
 

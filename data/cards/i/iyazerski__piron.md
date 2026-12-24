@@ -1,6 +1,6 @@
 # iyazerski/piron
 
-⭐ 5 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
+⭐ 6 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iyazerski/piron) · [官网](https://iyazerski.github.io/piron/) · 个人维护
 
 **为 macOS/Linux/Windows 提供原生桌面编码代理运行环境**
 

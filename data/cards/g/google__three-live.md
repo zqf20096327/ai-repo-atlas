@@ -1,6 +1,6 @@
 # google/three-live
 
-⭐ 645 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
+⭐ 649 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
 **让 AI 安全生成并验证 Three.js 3D 场景的沙箱与工具链**
 

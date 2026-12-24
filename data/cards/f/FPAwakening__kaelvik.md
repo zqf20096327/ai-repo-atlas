@@ -1,6 +1,6 @@
 # FPAwakening/kaelvik
 
-⭐ 11 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/FPAwakening/kaelvik) · [官网](https://github.com/FPAwakening/kaelvik/releases) · 组织维护 · 中文 README
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/FPAwakening/kaelvik) · [官网](https://github.com/FPAwakening/kaelvik/releases) · 组织维护 · 中文 README
 
 **企业内网私有部署的 AI agent 桌面客户端**
 

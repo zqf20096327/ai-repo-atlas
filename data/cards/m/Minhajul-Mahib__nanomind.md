@@ -1,6 +1,6 @@
 # Minhajul-Mahib/nanomind
 
-⭐ 11 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Minhajul-Mahib/nanomind) · [官网](https://nanomind.ink) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/Minhajul-Mahib/nanomind) · [官网](https://nanomind.ink) · 个人维护
 
 **低配设备（1GB RAM）上的离线本地 LLM 服务器，OpenAI 兼容 API**
 

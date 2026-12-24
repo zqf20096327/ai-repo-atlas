@@ -1,6 +1,6 @@
 # chenshaorong0118/apple-hid-agent
 
-⭐ 73 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
+⭐ 81 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
 
 **让 AI 操作真实 iPhone/iPad：多点触控、输入与语音通话**
 

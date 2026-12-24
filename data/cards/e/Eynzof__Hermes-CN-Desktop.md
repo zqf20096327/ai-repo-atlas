@@ -1,35 +1,35 @@
 # Eynzof/Hermes-CN-Desktop
 
-⭐ 1,847 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
+⭐ 1,846 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Eynzof/Hermes-CN-Desktop) · [官网](https://hermesagent.org.cn) · 组织维护 · 中文 README
 
-**Hermes Agent 中文社区桌面客户端，Windows/macOS**
+**Hermes Agent 的中文社区桌面客户端（Windows/macOS）**
 
-Hermes Agent 中文社区推出的桌面端外壳，基于 Tauri v2、Rust、React 与 TypeScript 构建，内含社区修改版 Hermes-CN-Core 内核。提供原生窗口、本地进程与 runtime 管理（安装、签名校验、健康检查、回滚）、运行时诊断、面向 Agent 的聊天/MCP 工具/Skills/Memory/定时任务界面，以及生产模式下 Rust command 代理 REST 与 WS 中继的传输桥。安装包预置 runtime；开发需 Rust、Node.js 20+、pnpm。许可为 PolyForm NC 1.0.0，商业使用需单独授权。
+Hermes Agent 中文社区维护的桌面端外壳，基于 Tauri v2、Rust、React 与 TypeScript，内含社区修改版 Hermes-CN-Core 内核。提供原生窗口、本地进程与内核的安装/更新/签名校验/回滚管理、REST 代理与 WS 中继传输层。UI 覆盖聊天、流式输出、附件、MCP 工具、Skills、Memory、定时任务、飞书接入、用量统计与运行时诊断。安装包预置 runtime，配置 API Key 或本地模型端点即可使用；许可证为 PolyForm NC，商业使用需单独授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一键安装包预置 Hermes-CN-Core runtime，含托管下载/更新/签名校验/回滚
+- 一键安装包（Windows x64、macOS 双架构 DMG），内置签名校验与回滚的内核管理
+- 面向 Agent 的完整 UI：聊天、MCP 工具、Skills、Memory、定时任务、飞书接入
 - 覆盖云端服务商与 Ollama、vLLM、LM Studio、llama.cpp 等本地部署方案
-- YOLO 模式开关需二次确认，自动批准危险命令
-- 飞书平台接入配置与用量统计面板
+- YOLO 模式开关自动批准高风险命令，需二次确认并重启内核生效
 
 ## 适用场景
 
-- 在 Windows/macOS 桌面上管理并运行 Hermes Agent 内核
-- 通过图形界面配置模型服务商、Skills 与 Memory
-- 接入飞书并查看 Agent 用量与健康状态
+- 在桌面端通过对话方式使用 Hermes Agent 完成任务
+- 用飞书等平台接入 Agent 工作流
+- 通过本地模型端点在离线/私有环境运行 Agent
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Hermes Agent 中文社区推出的桌面端外壳，基于 Tauri v2、Rust、Rea
 ## 证据(README 行号)
 
 > L11: Hermes Agent CN Desktop 是 Hermes Agent 中文社区推出的桌面客户端，原生支持 Windows 与 macOS 系统。项目基于 Tauri v2、Rust、React 和 TypeScript 构
-> L86: 本仓库是桌面端外壳。Agent runtime 和 Dashboard 源码位于 Hermes-CN-Core。
+> L93: - **面向 Agent 的完整 UI**：支持聊天、流式输出、附件、MCP 工具、Skills、Memory、Profiles、定时任务、LaTeX/Mermaid 渲染和运行时健康面板。
 > L94: - **中文模型与平台生态**：覆盖主流云端模型服务商和 Ollama、vLLM、LM Studio、llama.cpp 等本地部署方案，并提供飞书等平台接入配置；更多中文生态内容见 Hermes Agent 中文社区。
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fd5e17e14732` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ff34d94ca5c9` · [字段定义](../../DATASET.md)*

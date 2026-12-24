@@ -1,6 +1,6 @@
 # ArefMozafari/keyboard_controller
 
-⭐ 3 · Dart · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ArefMozafari/keyboard_controller) · 个人维护
+⭐ 3 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ArefMozafari/keyboard_controller) · 个人维护
 
 **Flutter 聊天键盘交互组件：iOS 式下滑收起键盘与 AI 聊天行为**
 

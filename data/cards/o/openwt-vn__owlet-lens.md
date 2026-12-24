@@ -1,6 +1,6 @@
 # openwt-vn/owlet-lens
 
-⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/openwt-vn/owlet-lens) · [官网](https://openwt.vn/open-source/owlet-lens/) · 组织维护
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openwt-vn/owlet-lens) · [官网](https://openwt.vn/open-source/owlet-lens/) · 组织维护
 
 **给 PR 做 AI 代码评审的 CI 机器人：回复即关线程**
 

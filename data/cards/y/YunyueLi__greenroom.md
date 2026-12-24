@@ -1,6 +1,6 @@
 # YunyueLi/greenroom
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/YunyueLi/greenroom) · [官网](https://greenroom.ungetsu.net/) · 个人维护 · 中文 README
 
 **面试准备 agent 技能包：7 个技能+163 条岗位知识+Markdown 工作台格式**
 

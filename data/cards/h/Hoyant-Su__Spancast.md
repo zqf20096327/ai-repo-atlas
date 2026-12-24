@@ -1,6 +1,6 @@
 # Hoyant-Su/Spancast
 
-⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Hoyant-Su/Spancast) · [官网](https://hoyant-su.github.io/Spancast/) · 个人维护
+⭐ 3 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Hoyant-Su/Spancast) · [官网](https://hoyant-su.github.io/Spancast/) · 个人维护
 
 **为多款目标 LLM 提供推测解码加速的非 Transformer 草稿架构**
 

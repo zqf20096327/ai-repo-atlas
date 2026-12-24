@@ -1,6 +1,6 @@
 # guigulaoshi/catbox
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/guigulaoshi/catbox) · 组织维护 · 中文 README
+⭐ 68 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/guigulaoshi/catbox) · 组织维护 · 中文 README
 
 **本地 AI 工作台：同一聊天中切换多个 CLI agent 并自定义界面**
 

@@ -1,6 +1,6 @@
 # Ge-Shun/origin-mcp
 
-⭐ 193 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ge-Shun/origin-mcp) · [官网](https://ge-shun.github.io/origin-mcp/) · 个人维护 · 中文 README
+⭐ 194 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ge-Shun/origin-mcp) · [官网](https://ge-shun.github.io/origin-mcp/) · 个人维护 · 中文 README
 
 **MCP 服务器：让 AI 助手在 Windows 上自动化操作 Origin/OriginPro**
 

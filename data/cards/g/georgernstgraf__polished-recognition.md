@@ -1,6 +1,6 @@
 # georgernstgraf/polished-recognition
 
-⭐ 20 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/georgernstgraf/polished-recognition) · [官网](https://f-droid.org/packages/com.georgernstgraf.polishedrecognition) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/georgernstgraf/polished-recognition) · [官网](https://f-droid.org/packages/com.georgernstgraf.polishedrecognition) · 个人维护
 
 **Android 语音键盘：自选 STT+LLM，把口述打磨成成品文字**
 

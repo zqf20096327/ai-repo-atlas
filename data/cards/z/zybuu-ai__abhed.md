@@ -1,6 +1,6 @@
 # zybuu-ai/abhed
 
-⭐ 11 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zybuu-ai/abhed) · [官网](https://zybuu.com/abhed/) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/zybuu-ai/abhed) · [官网](https://zybuu.com/abhed/) · 组织维护
 
 **面向数据不出域场景的本地化 agent 运行平台（Go 单二进制）**
 

@@ -1,6 +1,6 @@
 # felipefontoura/pi-sdd-kit
 
-⭐ 40 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/pi-sdd-kit) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=pi-sdd-kit&utm_content=about) · 个人维护
+⭐ 41 · MIT · 推送 2026-10-21 · [GitHub](https://github.com/felipefontoura/pi-sdd-kit) · [官网](https://felipefontoura.com/get/sdd-book/?utm_source=github&utm_medium=referral&utm_campaign=pi-sdd-kit&utm_content=about) · 个人维护
 
 **Pi 编程 Agent 的规格驱动开发（SDD）技能包**
 

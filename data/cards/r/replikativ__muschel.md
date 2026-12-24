@@ -1,6 +1,6 @@
 # replikativ/muschel
 
-⭐ 25 · Clojure · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/replikativ/muschel) · [官网](https://simm.is) · 组织维护
+⭐ 25 · Clojure · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/replikativ/muschel) · [官网](https://simm.is) · 组织维护
 
 **为 LLM agent 提供带权限控制与沙箱的 bash 解释执行库**
 

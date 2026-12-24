@@ -1,6 +1,6 @@
 # ParisNeo/lollms
 
-⭐ 110 · Vue · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ParisNeo/lollms) · [官网](https://lollms.com) · 个人维护
+⭐ 110 · Vue · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ParisNeo/lollms) · [官网](https://lollms.com) · 个人维护
 
 **多用户自托管 LLM 聊天服务：RAG、人格系统、多模态**
 

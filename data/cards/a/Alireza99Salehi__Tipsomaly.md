@@ -1,6 +1,6 @@
 # Alireza99Salehi/Tipsomaly
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Alireza99Salehi/Tipsomaly) · [官网](https://arxiv.org/abs/2602.03594) · 组织维护
+⭐ 14 · Jupyter Notebook · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Alireza99Salehi/Tipsomaly) · [官网](https://arxiv.org/abs/2602.03594) · 组织维护
 
 **基于 TIPS 视觉语言模型的零样本异常检测 PyTorch 实现**
 

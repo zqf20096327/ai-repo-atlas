@@ -1,6 +1,6 @@
 # akari-sora/xiaomi-router-cli
 
-⭐ 6 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/akari-sora/xiaomi-router-cli) · [官网](https://gitlab.com/aa22396584/xiaomi-router-cli) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/akari-sora/xiaomi-router-cli) · [官网](https://gitlab.com/aa22396584/xiaomi-router-cli) · 个人维护
 
 **在终端或 AI agent 中管理小米路由器的 CLI + MCP 服务器**
 

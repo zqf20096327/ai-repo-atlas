@@ -1,6 +1,6 @@
 # nullsink/nullsink
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/nullsink/nullsink) · [官网](https://nullsink.is/) · 组织维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/nullsink/nullsink) · [官网](https://nullsink.is/) · 组织维护
 
 **无账户加密货币付费的模型 API 计量代理服务**
 

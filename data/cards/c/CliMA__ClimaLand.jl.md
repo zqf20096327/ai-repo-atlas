@@ -1,6 +1,6 @@
 # CliMA/ClimaLand.jl
 
-⭐ 75 · Julia · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CliMA/ClimaLand.jl) · [官网](https://clima.github.io/ClimaLand.jl/) · 组织维护
+⭐ 75 · Julia · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CliMA/ClimaLand.jl) · [官网](https://clima.github.io/ClimaLand.jl/) · 组织维护
 
 **面向科研的可模块化、GPU 兼容的陆面过程模拟模型**
 

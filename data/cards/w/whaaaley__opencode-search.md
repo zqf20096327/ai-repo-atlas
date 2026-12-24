@@ -1,6 +1,6 @@
 # whaaaley/opencode-search
 
-⭐ 20 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/whaaaley/opencode-search) · [官网](https://www.npmjs.com/package/opencode-search) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/whaaaley/opencode-search) · [官网](https://www.npmjs.com/package/opencode-search) · 个人维护
 
 **OpenCode 插件：给 agent 提供免 key 的十路搜索工具**
 

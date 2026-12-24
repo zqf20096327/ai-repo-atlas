@@ -1,6 +1,6 @@
 # myrialabs/clopen
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/myrialabs/clopen) · [官网](https://clopen.myrialabs.dev) · 组织维护
 
 **面向 AI 编码 agent 的一体化工作区，统一管理多引擎会话**
 

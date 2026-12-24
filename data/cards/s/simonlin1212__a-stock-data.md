@@ -1,6 +1,6 @@
 # simonlin1212/a-stock-data
 
-⭐ 12,752 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
+⭐ 12,779 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/simonlin1212/a-stock-data) · 个人维护 · 中文 README
 
 **A股数据 Skill 文件：让 AI 编程助手直接查询 37 个数据源**
 

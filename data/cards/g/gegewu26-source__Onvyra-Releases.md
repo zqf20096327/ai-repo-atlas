@@ -1,6 +1,6 @@
 # gegewu26-source/Onvyra-Releases
 
-⭐ 20 · Kotlin · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gegewu26-source/Onvyra-Releases) · [官网](https://github.com/gegewu26-source/Onvyra-Releases/releases/latest) · 个人维护 · 中文 README
+⭐ 21 · Kotlin · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/gegewu26-source/Onvyra-Releases) · [官网](https://github.com/gegewu26-source/Onvyra-Releases/releases/latest) · 个人维护 · 中文 README
 
 **安卓端 AI 助手：多模型对话、手机操控与网盘/小说/影视聚合**
 

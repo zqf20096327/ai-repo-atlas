@@ -1,6 +1,6 @@
 # HemulGM/DelphiOpenAI
 
-⭐ 320 · Pascal · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HemulGM/DelphiOpenAI) · 个人维护
+⭐ 321 · Pascal · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HemulGM/DelphiOpenAI) · 个人维护
 
 **Delphi 开发者接入 OpenAI 及兼容 API 的非官方客户端库**
 

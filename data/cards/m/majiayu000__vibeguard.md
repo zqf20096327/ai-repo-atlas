@@ -1,6 +1,6 @@
 # majiayu000/vibeguard
 
-⭐ 43 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
+⭐ 42 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex/Grok 等编码 agent 安装本地防护钩子的 Rust CLI**
 

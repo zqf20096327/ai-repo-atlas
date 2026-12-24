@@ -1,6 +1,6 @@
 # SuperBruceJia/Awesome-Mixture-of-Experts
 
-⭐ 76 · MIT · 推送 2026-07-13 · [GitHub](https://github.com/SuperBruceJia/Awesome-Mixture-of-Experts) · [官网](https://github.com/SuperBruceJia/Awesome-Mixture-of-Experts) · 个人维护
+⭐ 77 · MIT · 推送 2026-07-13 · [GitHub](https://github.com/SuperBruceJia/Awesome-Mixture-of-Experts) · [官网](https://github.com/SuperBruceJia/Awesome-Mixture-of-Experts) · 个人维护
 
 **MoE 与多模态专家混合方向的论文/资源策展清单**
 

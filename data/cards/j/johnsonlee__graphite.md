@@ -1,6 +1,6 @@
 # johnsonlee/graphite
 
-⭐ 81 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
+⭐ 81 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/johnsonlee/graphite) · [官网](http://johnsonlee.io/graphite/) · 个人维护 · 中文 README
 
 **为 AI agent 提供可查询代码程序图的 MCP 工具**
 

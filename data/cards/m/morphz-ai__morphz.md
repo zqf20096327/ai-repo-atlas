@@ -1,6 +1,6 @@
 # morphz-ai/morphz
 
-⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
 
 **为持久化 agent 提供结构化上下文事务与沙箱执行的 Rust 运行时**
 

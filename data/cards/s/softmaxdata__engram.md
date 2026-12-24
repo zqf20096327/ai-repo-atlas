@@ -1,6 +1,6 @@
 # softmaxdata/engram
 
-⭐ 51 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/softmaxdata/engram) · [官网](https://engram.so) · 个人维护
 
 **面向 AI agent 的类脑上下文数据库服务器**
 

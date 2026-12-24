@@ -1,6 +1,6 @@
 # dshakes/distil
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dshakes/distil) · [官网](https://dshakes.github.io/distil/) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dshakes/distil) · [官网](https://dshakes.github.io/distil/) · 个人维护
 
 **为编码 Agent 提供 LLM 上下文压缩与成本审计的工具**
 

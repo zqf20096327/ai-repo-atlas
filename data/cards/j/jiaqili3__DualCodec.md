@@ -1,6 +1,6 @@
 # jiaqili3/DualCodec
 
-⭐ 72 · Jupyter Notebook · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jiaqili3/DualCodec) · [官网](https://dualcodec.github.io) · 个人维护 · 中文 README
+⭐ 73 · Jupyter Notebook · MIT · 推送 2026-09-09 · [GitHub](https://github.com/jiaqili3/DualCodec) · [官网](https://dualcodec.github.io) · 个人维护 · 中文 README
 
 **面向语音生成的低帧率语义增强神经音频编解码器**
 

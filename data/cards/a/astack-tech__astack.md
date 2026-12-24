@@ -1,6 +1,6 @@
 # astack-tech/astack
 
-⭐ 55 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/astack-tech/astack) · [官网](https://astack.tech) · 个人维护 · 中文 README
 
 **TypeScript 组件化框架：构建 AI 应用与 Agent**
 

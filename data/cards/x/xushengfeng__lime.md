@@ -1,6 +1,6 @@
 # xushengfeng/lime
 
-⭐ 934 · TypeScript · GPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/xushengfeng/lime) · 个人维护 · 中文 README
+⭐ 937 · TypeScript · GPL-3.0 · 推送 2026-10-31 · [GitHub](https://github.com/xushengfeng/lime) · 个人维护 · 中文 README
 
 **大模型驱动的拼音输入法，用户拼音引导 token 采样**
 

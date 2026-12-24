@@ -1,6 +1,6 @@
 # dinhqhuy7/notebook-model-host
 
-⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/dinhqhuy7/notebook-model-host) · 个人维护
+⭐ 3 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dinhqhuy7/notebook-model-host) · 个人维护
 
 **在 Colab/Kaggle 上用 vLLM 托管开源模型的现成笔记本**
 

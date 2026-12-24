@@ -1,6 +1,6 @@
 # mist-medical/MIST
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
+⭐ 58 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mist-medical/MIST) · 组织维护
 
 **给医学影像研究者的 3D 分割端到端训练推理框架**
 

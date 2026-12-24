@@ -1,6 +1,6 @@
 # austenstone/myinstants-mcp
 
-⭐ 22 · JavaScript · 推送 2026-03-17 · [GitHub](https://github.com/austenstone/myinstants-mcp) · [官网](https://myinstants.com) · 个人维护
+⭐ 23 · JavaScript · 推送 2026-03-17 · [GitHub](https://github.com/austenstone/myinstants-mcp) · [官网](https://myinstants.com) · 个人维护
 
 **让 AI agent 播放 myinstants.com 音效按钮的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Guyungy/damaihelper
 
-⭐ 6,325 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Guyungy/damaihelper) · [官网](https://guyungy.github.io/damaihelper/) · 个人维护 · 中文 README
+⭐ 6,332 · HTML · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Guyungy/damaihelper) · [官网](https://guyungy.github.io/damaihelper/) · 个人维护 · 中文 README
 
 **抢票助工具：AI 识别偏好并定时自动选票档**
 

@@ -1,6 +1,6 @@
 # mantou132/browser4agent
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护 · 中文 README
 
 **让任意 AI agent 通过 MCP/CLI 操作真实登录的浏览器**
 

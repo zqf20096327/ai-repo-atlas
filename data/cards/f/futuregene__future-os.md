@@ -1,6 +1,6 @@
 # futuregene/future-os
 
-⭐ 124 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 组织维护 · 中文 README
+⭐ 124 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 组织维护 · 中文 README
 
 **跨终端/桌面/手机/IM 的统一个人 AI agent（Rust）**
 

@@ -1,6 +1,6 @@
 # mxxm-t/llmx
 
-⭐ 21 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
+⭐ 22 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mxxm-t/llmx) · 个人维护
 
 **本地运行 LLM 的零依赖 C++ 推理运行时与 OpenAI 兼容服务器**
 

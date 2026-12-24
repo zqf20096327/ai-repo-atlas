@@ -1,6 +1,6 @@
 # willGuimont/learnable_fourier_positional_encoding
 
-⭐ 55 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/willGuimont/learnable_fourier_positional_encoding) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/willGuimont/learnable_fourier_positional_encoding) · 个人维护
 
 **可学习傅里叶位置编码的 PyTorch 实现库**
 

@@ -1,6 +1,6 @@
 # chengxs1994/ChatGPT-SDImg-Web
 
-⭐ 165 · PHP · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/chengxs1994/ChatGPT-SDImg-Web) · [官网](https://xsai.online) · 个人维护 · 中文 README
+⭐ 166 · PHP · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/chengxs1994/ChatGPT-SDImg-Web) · [官网](https://xsai.online) · 个人维护 · 中文 README
 
 **自托管 ChatGPT 对话 + SD 绘图 Web 应用模板，带账号与计费**
 

@@ -1,6 +1,6 @@
 # bd-loser/opencode-bionic
 
-⭐ 63 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
+⭐ 64 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/bd-loser/opencode-bionic) · [官网](https://github.com/bd-loser/opencode-bionic#install) · 个人维护
 
 **在 Android/Termux 上原生运行 opencode AI 编程 agent 的打包仓库**
 

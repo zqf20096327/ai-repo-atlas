@@ -1,6 +1,6 @@
 # Breeze136/dsh-kb-rag
 
-⭐ 23 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护
 
 **面向科研者的本地文献 RAG 插件：模糊记忆定位到段落/图表并溯源**
 

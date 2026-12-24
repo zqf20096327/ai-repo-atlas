@@ -1,6 +1,6 @@
 # wwenj/zu-article-image-skill
 
-⭐ 58 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/wwenj/zu-article-image-skill) · 个人维护 · 中文 README
+⭐ 57 · Python · MIT · 推送 2026-06-23 · [GitHub](https://github.com/wwenj/zu-article-image-skill) · 个人维护 · 中文 README
 
 **给 Markdown 文章自动配图的 Agent Skill：两步生成插图并回写正文**
 

@@ -1,6 +1,6 @@
 # themains/rdomains
 
-⭐ 59 · R · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/themains/rdomains) · [官网](https://themains.github.io/rdomains/) · 组织维护
+⭐ 59 · R · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/themains/rdomains) · [官网](https://themains.github.io/rdomains/) · 组织维护
 
 **R 包：对网站域名做内容分类与多源类别查询**
 

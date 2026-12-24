@@ -1,6 +1,6 @@
 # pwnedlabs/ai-security-labs
 
-⭐ 136 · CC-BY-4.0 · 推送 2026-10-30 · [GitHub](https://github.com/pwnedlabs/ai-security-labs) · [官网](https://pwnedlabs.io) · 组织维护
+⭐ 137 · CC-BY-4.0 · 推送 2026-10-30 · [GitHub](https://github.com/pwnedlabs/ai-security-labs) · [官网](https://pwnedlabs.io) · 组织维护
 
 **AI 安全训练资源清单：LLM/RAG/Agent 攻防靶场与课程**
 

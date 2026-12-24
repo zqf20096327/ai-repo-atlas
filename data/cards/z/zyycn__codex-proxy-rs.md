@@ -1,6 +1,6 @@
 # zyycn/codex-proxy-rs
 
-⭐ 1,693 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zyycn/codex-proxy-rs) · [官网](https://codex-proxy-rs.ainz.cc) · 个人维护 · 中文 README
+⭐ 1,715 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zyycn/codex-proxy-rs) · [官网](https://codex-proxy-rs.ainz.cc) · 个人维护 · 中文 README
 
 **面向开发者的多账号 AI 网关与反向代理**
 

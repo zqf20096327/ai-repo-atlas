@@ -1,6 +1,6 @@
 # LetheChen/AgentOps-DSH
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LetheChen/AgentOps-DSH) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LetheChen/AgentOps-DSH) · 个人维护 · 中文 README
 
 **面向企业的多智能体办公调度与治理工作台**
 

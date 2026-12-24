@@ -1,10 +1,10 @@
 # zai-org/GLM-5
 
-⭐ 7,542 · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zai-org/GLM-5) · [官网](https://z.ai/blog/glm-5.4) · 组织维护 · 中文 README
+⭐ 7,552 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zai-org/GLM-5) · [官网](https://z.ai/blog/glm-5.4) · 组织维护 · 中文 README
 
-**智谱开源 GLM-5 系列大模型家族：面向代码与长程任务**
+**GLM-5 系列开源模型家族：面向代码与长程 agentic 任务**
 
-GLM-5 团队的开源模型家族页面，收录 GLM-5.4、5.3/5.3-Flash、5.2、5.1、5 等多个版本，定位为编码与长程 agentic 任务模型，采用 Loop Transformer、稀疏注意力、DSA 等架构并给出各版本参数量（744B-A40B / 320B-A18B）。提供 Hugging Face 与 ModelScope 下载链接（FP8/BF16），并列出 SGLang、vLLM、Transformers、KTransformers、Unsloth 等本地部署框架入口，以及 Slime、ms-swift 微调框架。API 服务经由 Z.ai 平台提供。
+GLM-5 系列开源权重模型家族官方仓库，收录 GLM-5/5.1/5.2/5.3/5.3-Flash/5.4 等版本，参数规模 320B-744B（激活 18B-40B），提供 BF16/FP8/MXFP8 精度，下载渠道为 Hugging Face 与 ModelScope。README 介绍各版本架构改动（Loop Transformer、稀疏/线性混合注意力、DSA、IndexShare、MTP）与基准结果，列出本地部署框架（SGLang、vLLM、Transformers、KTransformers、Unsloth、TokenSpeed）、微调框架（Slime、ms-swift）、reasoning_effort 参数用法与 Ascend NPU 部署说明，附技术报告引用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ GLM-5 团队的开源模型家族页面，收录 GLM-5.4、5.3/5.3-Flash、5.2�
 
 ## 能力要点
 
-- 多版本开源权重下载：Hugging Face 与 ModelScope，FP8/BF16 精度可选
-- 支持 SGLang、vLLM、Transformers、KTransformers、Unsloth 等本地部署框架
-- 支持 Slime（RL）与 ms-swift（SFT/PPO/GRPO）微调
-- 1M token 上下文版本与 reasoning_effort 思考预算参数
+- 13 个版本权重下载（Hugging Face / ModelScope），覆盖 BF16/FP8/MXFP8
+- 支持 SGLang、vLLM、Transformers、KTransformers、Unsloth、TokenSpeed 部署
+- GLM-5.3-Flash 采用稀疏与线性注意力混合架构降低长上下文服务成本
+- 支持 Slime 与 ms-swift 微调（SFT、PPO、GRPO）
 
 ## 适用场景
 
-- 下载开源权重并本地部署 GLM-5 系列模型做推理
-- 用 ms-swift/Slime 对模型做 SFT 或强化学习微调
-- 长程 agent 编码任务的模型选型
+- 下载开源权重自行部署 GLM 系列模型
+- 搭建代码生成与长程 agentic 应用
+- 对模型进行 SFT/PPO/GRPO 后训练
+- 在 Ascend NPU 平台部署推理
 
 ## 场景标签
 
- · 领域:大语言模型
+`代码生成` `微调` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # GLM-5 Open-Source Model Family
-> L95: ## Serve GLM-5 Series Models Locally
-> L64: We are launching GLM-5, targeting complex systems engineering and long-horizon agentic tasks. Scaling is still one 
+> L78: ## Download Model
+> L96: ## Serve GLM-5 Series Models Locally
+> L15: GLM-5.4 is our first flagship model built on the Loop Transformer architecture, reaching intelligence levels compar
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `49af695f84fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6b4d4eef98a5` · [字段定义](../../DATASET.md)*

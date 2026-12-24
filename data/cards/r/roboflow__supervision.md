@@ -1,6 +1,6 @@
 # roboflow/supervision
 
-⭐ 52,279 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
+⭐ 52,293 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/roboflow/supervision) · [官网](https://supervision.roboflow.com) · 组织维护
 
 **为 CV 开发者提供的模型预测后处理工具库**
 

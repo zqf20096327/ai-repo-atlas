@@ -1,6 +1,6 @@
 # jax-ml/jax-llm-examples
 
-⭐ 293 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jax-ml/jax-llm-examples) · 组织维护
+⭐ 294 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jax-ml/jax-llm-examples) · 组织维护
 
 **JAX 编写的高性能 LLM 实现示例集，覆盖多家主流模型**
 

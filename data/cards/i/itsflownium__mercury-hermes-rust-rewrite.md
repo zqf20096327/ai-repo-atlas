@@ -1,6 +1,6 @@
 # itsflownium/mercury-hermes-rust-rewrite
 
-⭐ 240 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
+⭐ 244 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/itsflownium/mercury-hermes-rust-rewrite) · 个人维护
 
 **Hermes Agent 桌面应用的 Rust 原生重写版**
 

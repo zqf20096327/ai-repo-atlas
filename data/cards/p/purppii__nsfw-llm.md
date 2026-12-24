@@ -1,6 +1,6 @@
 # purppii/nsfw-llm
 
-⭐ 56 · 推送 2026-12-21 · [GitHub](https://github.com/purppii/nsfw-llm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为开发者提供去审查化语言模型的 API 平台**
 

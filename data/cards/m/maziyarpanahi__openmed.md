@@ -1,6 +1,6 @@
 # maziyarpanahi/openmed
 
-⭐ 6,306 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护 · 中文 README
+⭐ 6,311 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/maziyarpanahi/openmed) · [官网](https://openmed.life/) · 个人维护 · 中文 README
 
 **本地优先医疗 AI SDK：临床 NER 与 PII 去标识**
 

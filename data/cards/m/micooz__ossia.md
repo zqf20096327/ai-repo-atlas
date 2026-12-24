@@ -1,6 +1,6 @@
 # micooz/ossia
 
-⭐ 51 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
+⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
 
 **开源乐谱编辑器，通过 MCP 让 AI agent 创建、编辑、转录乐谱**
 

@@ -1,6 +1,6 @@
 # anshuman-pandey/open-granola
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/anshuman-pandey/open-granola) · [官网](https://github.com/anshuman-pandey/open-granola) · 个人维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshuman-pandey/open-granola) · [官网](https://github.com/anshuman-pandey/open-granola) · 个人维护
 
 **本地优先的开源会议笔记桌面应用：本地 Whisper 转写加可选拆要模型**
 

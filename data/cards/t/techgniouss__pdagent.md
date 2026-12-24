@@ -1,6 +1,6 @@
 # techgniouss/pdagent
 
-⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/techgniouss/pdagent) · [官网](https://pypi.org/project/pocket-desk-agent/) · 个人维护 · 中文 README
 
 **自托管的 Telegram 机器人：远程控制 Windows PC，可选 Gemini AI**
 

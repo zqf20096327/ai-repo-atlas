@@ -1,6 +1,6 @@
 # maziluiosif/oxi
 
-⭐ 37 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/maziluiosif/oxi) · [官网](https://maziluiosif.github.io/oxi/) · 个人维护
 
 **让开发者在同一对话中切换多个编程 Agent 并保留上下文的桌面应用**
 

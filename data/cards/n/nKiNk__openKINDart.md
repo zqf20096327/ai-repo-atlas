@@ -1,6 +1,6 @@
 # nKiNk/openKINDart
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nKiNk/openKINDart) · [官网](https://nkink.github.io/openKINDart/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/nKiNk/openKINDart) · [官网](https://nkink.github.io/openKINDart/) · 个人维护
 
 **韩国上市公司披露从业者：本地编写 DART/KIND 公告并核验财报的 AI 工具**
 

@@ -1,6 +1,6 @@
 # disi3r/MentorIA_GovDesk
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/disi3r/MentorIA_GovDesk) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/disi3r/MentorIA_GovDesk) · 组织维护
 
 **市政服务 AI 助手：引用法规条文解答并代办申请**
 

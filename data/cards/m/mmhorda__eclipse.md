@@ -1,6 +1,6 @@
 # mmhorda/eclipse
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mmhorda/eclipse) · 个人维护
 
 **自托管的个人 AI agent：Rust 单二进制，TUI+面板+网关**
 

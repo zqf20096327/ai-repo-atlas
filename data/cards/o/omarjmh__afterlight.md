@@ -1,6 +1,6 @@
 # omarjmh/afterlight
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarjmh/afterlight) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarjmh/afterlight) · 个人维护
 
 **把 AI agent 的工具调用渲染为可交互答案的场景引擎**
 

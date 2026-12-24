@@ -1,6 +1,6 @@
 # liufeng2317/OpenSWI
 
-⭐ — · [GitHub]() · 组织维护 · 中文 README
+⭐ 20 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/liufeng2317/OpenSWI) · [官网](https://liufeng2317.github.io/OpenSWI/) · 组织维护 · 中文 README
 
 **面波频散曲线反演的大规模基准数据集（超2300万样本对）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | — |
+| 许可风险 | `viral` | CC-BY-4.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

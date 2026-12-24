@@ -1,6 +1,6 @@
 # mochow13/keen-code
 
-⭐ 92 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
+⭐ 92 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mochow13/keen-code) · [官网](https://mochow13.github.io/keen-code/) · 个人维护
 
 **面向开发者的终端 CLI 编码 agent，按上下文预算管理工具输出**
 

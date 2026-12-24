@@ -1,6 +1,6 @@
 # genged/capshelf
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/genged/capshelf) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/genged/capshelf) · 个人维护
 
 **跨仓库共享与版本锁定 Claude Code 技能配置的 CLI**
 

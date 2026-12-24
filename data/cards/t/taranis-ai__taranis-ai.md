@@ -1,6 +1,6 @@
 # taranis-ai/taranis-ai
 
-⭐ 1,259 · Python · EUPL-1.2 · 推送 2026-12-23 · [GitHub](https://github.com/taranis-ai/taranis-ai) · [官网](https://taranis.ai/) · 组织维护
+⭐ 1,259 · Python · EUPL-1.2 · 推送 2026-12-24 · [GitHub](https://github.com/taranis-ai/taranis-ai) · [官网](https://taranis.ai/) · 组织维护
 
 **OSINT 情报平台：采集多源资讯，AI 增强后由分析师生成报告**
 

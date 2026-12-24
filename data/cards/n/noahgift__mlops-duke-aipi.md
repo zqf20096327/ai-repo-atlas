@@ -1,6 +1,6 @@
 # noahgift/mlops-duke-aipi
 
-⭐ 34 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/mlops-duke-aipi) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlops-duke-aipi) · 组织维护
+⭐ 34 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/mlops-duke-aipi) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=mlops-duke-aipi) · 组织维护
 
 **杜克大学 MLOps 硕士课程大纲与周计划**
 

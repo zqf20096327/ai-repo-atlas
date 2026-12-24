@@ -1,6 +1,6 @@
 # IvanBBaev/instagram-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/IvanBBaev/instagram-mcp) · [官网](https://ivanbbaev.github.io/instagram-mcp/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IvanBBaev/instagram-mcp) · [官网](https://ivanbbaev.github.io/instagram-mcp/) · 个人维护
 
 **MCP 服务器：让 LLM agent 通过官方 API 管理 Instagram 专业账户**
 

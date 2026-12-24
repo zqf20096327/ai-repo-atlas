@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse-pasAgent
 
-⭐ 14 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://github.com/PassByYou888/Z-AgentHub) · 个人维护 · 中文 README
+⭐ 14 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://github.com/PassByYou888/Z-AgentHub) · 个人维护 · 中文 README
 
 **让 AI 直接调用存量 Pascal 代码的智能体接入体系**
 

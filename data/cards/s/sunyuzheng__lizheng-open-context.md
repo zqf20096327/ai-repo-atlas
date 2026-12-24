@@ -1,6 +1,6 @@
 # sunyuzheng/lizheng-open-context
 
-⭐ 182 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sunyuzheng/lizheng-open-context) · [官网](https://ask.lizheng.ai/) · 个人维护 · 中文 README
+⭐ 182 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sunyuzheng/lizheng-open-context) · [官网](https://ask.lizheng.ai/) · 个人维护 · 中文 README
 
 **课代表立正的公开资料库：文章、课程与访谈原文的检索与引用**
 

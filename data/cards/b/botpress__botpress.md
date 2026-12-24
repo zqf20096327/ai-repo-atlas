@@ -1,10 +1,10 @@
 # botpress/botpress
 
-⭐ 15,036 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
+⭐ 15,035 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/botpress/botpress) · [官网](https://botpress.com) · 组织维护
 
-**面向开发者的开源聊天机器人/Agent 构建与部署平台**
+**客服 AI agent 平台的集成、SDK、CLI 与插件仓库**
 
-Botpress Cloud 的主仓库，包含 Botpress Hub 的公开集成、开发者工具（CLI、SDK、API Client）以及仅用 SDK 和 CLI 编写的 "as code" 机器人示例。开发者可通过 npm/yarn/pnpm 安装 @botpress/cli，用 bp init 从模板生成集成，修改 integration.definition.ts 与 src/index.ts 后用 bp deploy 部署到工作区，并可设为公开分享到 Hub。所有包以 MIT 许可开源。README 明确说明 bots-as-code 不是官方推荐方式，Studio 才是主要构建途径。
+Botpress 定位为面向客户支持的 AI agent 平台，本仓库是其开源部分，包含集成、SDK、CLI 与插件。集成覆盖 Zendesk、Freshdesk、Intercom、Salesforce、HubSpot 等客服/CRM 系统，并提供 WhatsApp、Slack、Teams 等渠道接入；插件含人工接管、会话摘要、知识库同步等构建块；开发者工具含 TypeScript SDK、CLI、API Client 及 Zai/Vai/LLMz 三个 AI 库。平台核心（Studio/ADK/Cloud）不在本仓库内，需配合云端使用。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@ Botpress Cloud 的主仓库，包含 Botpress Hub 的公开集成、开发者工
 
 ## 能力要点
 
-- 提供 @botpress/cli、@botpress/client、@botpress/sdk 三类开发者工具包
-- bp init 从模板生成集成，bp deploy 部署并支持公开可见性
-- 包含 Botpress Hub 全部公开集成与 as-code 机器人示例
-- 全部包以 MIT 许可开源
+- 8 个客服/CRM 系统的官方集成（Zendesk、Freshdesk、Salesforce 等）
+- CLI 可不 fork 仓库直接创建、构建并部署集成
+- Zai（LLM 分类/结构化抽取）、Vai（LLM 断言）、LLMz（agent 写并执行 TypeScript）三个 AI 库
+- HITL、会话摘要、知识连接器等可复用插件
 
 ## 适用场景
 
-- 为 Botpress Hub 开发并发布自己的集成
-- 用 SDK 和 CLI 以代码方式程序化构建机器人
-- 基于 OpenAI 驱动的能力搭建业务聊天助手
+- 为客服团队把 AI agent 接入现有 helpdesk/CRM 工作流
+- 为自有服务开发并发布集成到 Botpress Hub
+- 在 bot 中用 LLM 做文本分类与结构化数据抽取
+- 构建带人工接管的多渠道客服机器人
 
 ## 场景标签
 
-`Agent 框架` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9: Botpress is the ultimate platform for building **next-generation chatbots** and assistants powered by OpenAI. Start 
-> L21: - **Integrations** – all public integrations on the Botpress Hub maintained by Botpress
-> L22: - **Devtools** – all Botpress Cloud dev tools (CLI, SDK, API Client)
+> L11: This repository is the open-source part of the platform: the integrations, SDK, CLI and plugins that developers use
+> L77: The `/packages` folder contains the developer tools used to build, deploy and manage bots, integrations and plugins
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `6865db38ddf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ebf899b960eb` · [字段定义](../../DATASET.md)*

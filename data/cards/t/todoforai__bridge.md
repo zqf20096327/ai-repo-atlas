@@ -1,6 +1,6 @@
 # todoforai/bridge
 
-⭐ 145 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/todoforai/bridge) · [官网](https://todofor.ai) · 组织维护
+⭐ 144 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/todoforai/bridge) · [官网](https://todofor.ai) · 组织维护
 
 **将用户机器接入 TODOforAI 后端的 C 边缘代理，供 AI 执行命令**
 

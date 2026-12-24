@@ -1,6 +1,6 @@
 # mostafaMaghool/bidiflow
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mostafaMaghool/bidiflow) · [官网](https://bidiflow-one.vercel.app) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mostafaMaghool/bidiflow) · [官网](https://bidiflow-one.vercel.app) · 个人维护
 
 **为流式 AI 界面提供 RTL/BiDi 文本处理的前端工具库**
 

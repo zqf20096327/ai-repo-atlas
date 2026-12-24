@@ -1,6 +1,6 @@
 # archestra-ai/archestra
 
-⭐ 4,503 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/archestra-ai/archestra) · [官网](https://Archestra.AI) · 组织维护
+⭐ 4,508 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/archestra-ai/archestra) · [官网](https://Archestra.AI) · 组织维护
 
 **企业 AI 平台：网关、MCP 注册表与编排加护栏**
 

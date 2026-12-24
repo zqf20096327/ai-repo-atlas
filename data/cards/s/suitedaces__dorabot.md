@@ -1,6 +1,6 @@
 # suitedaces/dorabot
 
-⭐ 251 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/suitedaces/dorabot) · [官网](https://dora.so) · 组织维护
+⭐ 252 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/suitedaces/dorabot) · [官网](https://dora.so) · 组织维护
 
 **macOS 用户的 24/7 常驻 AI agent 桌面应用**
 

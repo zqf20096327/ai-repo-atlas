@@ -1,6 +1,6 @@
 # leopechnicki/im_robot
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/leopechnicki/im_robot) · [官网](https://imrobot.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leopechnicki/im_robot) · [官网](https://imrobot.vercel.app) · 个人维护
 
 **反向验证码 SDK：验证网站访客是合法 AI Agent 而非人类**
 

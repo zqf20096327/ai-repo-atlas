@@ -1,6 +1,6 @@
 # FairyFali/SLMs-Survey
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 262 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FairyFali/SLMs-Survey) · 组织维护
 
 **小语言模型综述配套论文清单：SLM 技术与可信性研究汇编**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

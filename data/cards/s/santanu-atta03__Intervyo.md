@@ -1,6 +1,6 @@
 # santanu-atta03/Intervyo
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/santanu-atta03/Intervyo) · [官网](https://intervyo.tech) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/santanu-atta03/Intervyo) · [官网](https://intervyo.tech) · 个人维护
 
 **面向求职者的 AI 模拟面试平台，提供结构化评估与反馈**
 

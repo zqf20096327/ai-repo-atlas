@@ -1,6 +1,6 @@
 # DivitMittal/DocAssist-LLM
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-14 · [GitHub](https://github.com/DivitMittal/DocAssist-LLM) · [官网](https://deepwiki.com/DivitMittal/DocAssist-LLM) · 个人维护
+⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/DocAssist-LLM) · [官网](https://deepwiki.com/DivitMittal/DocAssist-LLM) · 个人维护
 
 **RAG 增强的 LLaMa 类 Transformer LLM，用于编程文档问答**
 

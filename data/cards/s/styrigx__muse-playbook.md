@@ -1,6 +1,6 @@
 # styrigx/muse-playbook
 
-⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/styrigx/muse-playbook) · 个人维护 · 中文 README
+⭐ 16 · Python · 推送 2026-12-20 · [GitHub](https://github.com/styrigx/muse-playbook) · 个人维护 · 中文 README
 
 **Meta Muse 个人 AI 助手的中文技巧用例手册**
 

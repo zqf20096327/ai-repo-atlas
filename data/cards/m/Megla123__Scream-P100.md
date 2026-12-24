@@ -1,6 +1,6 @@
 # Megla123/Scream-P100
 
-⭐ 162 · Cuda · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
+⭐ 168 · Cuda · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
 **在两块旧 Tesla P100 上本地运行大型 MoE/稠密模型的推理引擎集合**
 

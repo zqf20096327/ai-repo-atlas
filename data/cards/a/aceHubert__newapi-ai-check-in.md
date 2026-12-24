@@ -1,6 +1,6 @@
 # aceHubert/newapi-ai-check-in
 
-⭐ 278 · Python · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/aceHubert/newapi-ai-check-in) · [官网](https://anyrouter.top/register?aff=ZXtq) · 个人维护 · 中文 README
+⭐ 279 · Python · BSD-2-Clause · 推送 2026-12-17 · [GitHub](https://github.com/aceHubert/newapi-ai-check-in) · [官网](https://anyrouter.top/register?aff=ZXtq) · 个人维护 · 中文 README
 
 **基于 NewAPI 的公益站多账号每日自动签到脚本**
 

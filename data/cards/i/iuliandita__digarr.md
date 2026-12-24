@@ -1,6 +1,6 @@
 # iuliandita/digarr
 
-⭐ 352 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
+⭐ 352 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
 
 **自托管音乐发现工具：从收听历史找专辑并送入 Lidarr**
 

@@ -1,6 +1,6 @@
 # wecode-ai/Wegent
 
-⭐ 908 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
+⭐ 909 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wecode-ai/Wegent) · [官网](https://wecode-ai.github.io/wegent-docs) · 组织维护 · 中文 README
 
 **个人与团队的开源自托管 AI 工作台：写代码、协作与自动化**
 

@@ -1,6 +1,6 @@
 # schwarztim/freetaxusa-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/schwarztim/freetaxusa-mcp) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/schwarztim/freetaxusa-mcp) · 个人维护
 
 **让 AI 助手通过 FreeTaxUSA 代为报税的 MCP 服务器**
 

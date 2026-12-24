@@ -1,6 +1,6 @@
 # mankidev/antialgorithm
 
-⭐ 2,205 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护 · 中文 README
+⭐ 2,251 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mankidev/antialgorithm) · 个人维护 · 中文 README
 
 **面向 agent 的创意技能：让模型远离最初最平庸的选择**
 

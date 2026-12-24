@@ -1,6 +1,6 @@
 # MihaiBuilds/memory-vault
 
-⭐ 68 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MihaiBuilds/memory-vault) · [官网](https://mihaibuilds.com) · 个人维护
 
 **给 AI 应用与 Claude 提供持久记忆层的自托管 Postgres 记忆库**
 

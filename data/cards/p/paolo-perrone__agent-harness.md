@@ -1,6 +1,6 @@
 # paolo-perrone/agent-harness
 
-⭐ 20 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/paolo-perrone/agent-harness) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-20 · [GitHub](https://github.com/paolo-perrone/agent-harness) · 个人维护
 
 **用五层可运行示例讲解 agent harness 护栏的教程仓库**
 

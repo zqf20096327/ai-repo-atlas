@@ -1,6 +1,6 @@
 # meshackbahati/plagiarism-detection
 
-⭐ 29 · Python · 推送 2026-11-27 · [GitHub](https://github.com/meshackbahati/plagiarism-detection) · [官网](https://cheataidetector.vercel.app) · 个人维护
+⭐ 30 · Python · 推送 2026-11-27 · [GitHub](https://github.com/meshackbahati/plagiarism-detection) · [官网](https://cheataidetector.vercel.app) · 个人维护
 
 **本地部署的抄袭与 AI 生成内容检测工具**
 

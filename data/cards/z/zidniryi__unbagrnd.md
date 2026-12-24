@@ -1,6 +1,6 @@
 # zidniryi/unbagrnd
 
-⭐ 219 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zidniryi/unbagrnd) · [官网](https://zidniryi.space/unbagrnd/) · 个人维护 · 中文 README
+⭐ 220 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zidniryi/unbagrnd) · [官网](https://zidniryi.space/unbagrnd/) · 个人维护 · 中文 README
 
 **本地离线 AI 抠图桌面应用，支持四平台与批量处理**
 

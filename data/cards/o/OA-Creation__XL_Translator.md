@@ -1,6 +1,6 @@
 # OA-Creation/XL_Translator
 
-⭐ 66 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/OA-Creation/XL_Translator/releases/latest) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OA-Creation/XL_Translator) · [官网](https://github.com/OA-Creation/XL_Translator/releases/latest) · 个人维护 · 中文 README
 
 **给需要翻译文档的用户：Excel/Word/PDF/CAD 等格式 AI 翻译并写回原文件**
 

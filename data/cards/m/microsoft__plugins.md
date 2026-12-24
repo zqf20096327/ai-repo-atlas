@@ -1,6 +1,6 @@
 # microsoft/plugins
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/plugins) · 组织维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/microsoft/plugins) · 组织维护
 
 **为开发者编写的 Microsoft 365 Copilot 插件示例与教程集**
 

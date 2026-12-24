@@ -1,6 +1,6 @@
 # martian56/redcell
 
-⭐ 539 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 539 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
 **授权渗透测试的自主 LLM agent 平台，端到端执行并生成报告**
 

@@ -1,6 +1,6 @@
 # gordonfu/hermes-win7
 
-⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gordonfu/hermes-win7) · [官网](https://gordonfu.github.io/hermes-win7/) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gordonfu/hermes-win7) · [官网](https://gordonfu.github.io/hermes-win7/) · 个人维护
 
 **把 Hermes Agent 便携移植到 Windows 7 SP1 x64 的非官方打包**
 

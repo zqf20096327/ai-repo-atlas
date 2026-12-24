@@ -1,6 +1,6 @@
 # BrightGir/dota-ai-coach
 
-⭐ 35 · Go · MIT · 推送 2026-02-04 · [GitHub](https://github.com/BrightGir/dota-ai-coach) · 个人维护
+⭐ 36 · Go · MIT · 推送 2026-02-04 · [GitHub](https://github.com/BrightGir/dota-ai-coach) · 个人维护
 
 **Dota 2 实时战术建议 AI 助手：GSI 读局内状态，悬浮窗给建议**
 

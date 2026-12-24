@@ -1,6 +1,6 @@
 # heshengtao/ai-daw
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/heshengtao/ai-daw) · 个人维护 · 中文 README
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/heshengtao/ai-daw) · 个人维护 · 中文 README
 
 **AI 原生桌面数字音频工作站，让 AI Agent 操作编曲混音**
 

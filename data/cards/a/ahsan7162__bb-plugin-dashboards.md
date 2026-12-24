@@ -1,6 +1,6 @@
 # ahsan7162/bb-plugin-dashboards
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ahsan7162/bb-plugin-dashboards) · [官网](https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ahsan7162/bb-plugin-dashboards) · [官网](https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards) · 个人维护
 
 **bb 插件：让 agent 按提示生成可保留、可交互的面板**
 

@@ -1,6 +1,6 @@
 # pymc-labs/daimon
 
-⭐ 26 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pymc-labs/daimon) · [官网](https://daimon.pymc-labs.com/) · 组织维护
+⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pymc-labs/daimon) · [官网](https://daimon.pymc-labs.com/) · 组织维护
 
 **企业级 agent 工作流治理层：工具权限、独立审批与可验证运行记录**
 

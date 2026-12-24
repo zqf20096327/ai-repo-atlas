@@ -1,6 +1,6 @@
 # seanghay/awesome-khmer-language
 
-⭐ 211 · Python · 推送 2026-12-08 · [GitHub](https://github.com/seanghay/awesome-khmer-language) · 个人维护
+⭐ 212 · Python · 推送 2026-12-08 · [GitHub](https://github.com/seanghay/awesome-khmer-language) · 个人维护
 
 **高棉语 NLP 资源聚合清单：工具、数据集、论文与模型目录**
 

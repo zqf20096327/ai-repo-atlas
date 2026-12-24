@@ -1,6 +1,6 @@
 # hakata-project/hakata
 
-⭐ 3 · C# · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hakata-project/hakata) · 个人维护
+⭐ 3 · C# · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hakata-project/hakata) · [官网](https://gethakata.com) · 个人维护
 
 **使用自带 OpenAI 兼容 API Key 的开源跨平台桌面翻译器**
 

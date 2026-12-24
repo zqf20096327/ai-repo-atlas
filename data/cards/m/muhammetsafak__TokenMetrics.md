@@ -1,6 +1,6 @@
 # muhammetsafak/TokenMetrics
 
-⭐ 3 · Go · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/muhammetsafak/TokenMetrics) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **桌面应用：统计本地 AI 工具的 token 用量与成本估算**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

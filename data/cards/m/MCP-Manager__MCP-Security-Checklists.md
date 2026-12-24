@@ -1,6 +1,6 @@
 # MCP-Manager/MCP-Security-Checklists
 
-⭐ 202 · JavaScript · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/MCP-Manager/MCP-Security-Checklists) · [官网](https://mcpmanager.ai) · 组织维护
+⭐ 203 · JavaScript · AGPL-3.0 · 推送 2026-10-20 · [GitHub](https://github.com/MCP-Manager/MCP-Security-Checklists) · [官网](https://mcpmanager.ai) · 组织维护
 
 **MCP 服务器与 AI agent 安全采用的检查清单与指南仓库**
 

@@ -1,6 +1,6 @@
 # MerlinStacks/socaliseit
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MerlinStacks/socaliseit) · 组织维护
 
 **面向品牌与代理机构的自托管社交媒体运营平台**
 

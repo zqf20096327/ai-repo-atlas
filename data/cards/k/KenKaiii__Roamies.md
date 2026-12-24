@@ -1,6 +1,6 @@
 # KenKaiii/Roamies
 
-⭐ 686 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/KenKaiii/Roamies) · [官网](https://www.kenkais.com) · 个人维护
+⭐ 691 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/KenKaiii/Roamies) · [官网](https://www.kenkais.com) · 个人维护
 
 **带 AI 伴侣的桌面宠物：屏幕问答、提醒与操作指引**
 

@@ -1,10 +1,10 @@
 # ZSeven-W/op-studio
 
-⭐ 7,913 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
+⭐ 7,999 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
 
-**面向设计师与开发者的 AI 原生矢量/原型/3D 编辑器**
+**给设计师与开发者的开源 AI 编辑器：界面设计、原型与可编辑 3D**
 
-由 Rust 与自研 Jian 渲染框架构建的开源编辑器，前身名为 OpenPencil，同一份 .op 文档可包含界面布局、交互原型、幻灯片与可逐部件编辑的 3D 场景。支持从草图/截图生成界面、按钮连接屏幕的预览流程、3D 建模与骨骼动画，导出 GLB、HTML、PPTX、PDF、视频等。内置 MCP 服务器与 op CLI，可接入 Claude Code、Codex、OpenCode、Copilot 等本地客户端或内置 API provider；桌面端提供 Homebrew/Scoop/直接下载安装，WebAssembly 版本可嵌入产品。
+Rust 编写、支持原生桌面与 WebAssembly 的矢量设计编辑器（前身为 OpenPencil），一个文档可同时容纳界面布局、屏幕流转、幻灯片与可编辑 3D 部件；内置 MCP 服务器（HTTP 与 stdio）、`op` CLI、Figma 导入、GLB/DXF/PDF/PPTX 等导出，以及参考图建模的 agent 技能。AI 部分通过 Agent Settings 选择 provider，或连接 Claude Code、Codex 等本地客户端；绘图、布局、原型等核心编辑功能也可独立使用。macOS 用 Homebrew，Windows 用 Scoop/安装包，Linux 提供 AppImage/deb，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器与 op CLI，通过 HTTP MCP 控制桌面/浏览器/无头画布
-- 支持 Figma .fig 导入与 react-tailwind 代码生成导出
-- 3D 部件级编辑与 GLB 导出，每个可见部件保留名称、变换与材质
-- 参考图驱动建模技能（image-to-3d）与 12 种材质精修
+- 内置 MCP 服务器与 `op` CLI，通过 HTTP MCP 驱动画布
+- 文档内混合 UI、原型与可编辑 3D，GLB 导出保留命名网格节点
+- 支持 Figma .fig 导入与 React/Tailwind 代码生成
+- 参考图建模 skill 引导 agent 从三视图生成可编辑几何
 
 ## 适用场景
 
-- 从草图或截图生成可编辑的界面并继续手动调整
-- 制作可点击原型并导出 HTML/PPTX 演示
-- 在编辑器中逐部件建模 3D 资产并导出 GLB
-- 通过 MCP 让 agent 批量生成与修改设计页面
+- 从草图或截图生成界面再手动调整图层与组件
+- 制作可点击原型并导出 HTML/PDF/PPT
+- 逐部件编辑 3D 模型并导出 GLB 供其他工具使用
+- 通过 MCP 客户端或 CLI 自动化批量设计编辑
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Design interfaces, prototype interactions and build 3D models you can edit part by part.
-> L150: Choose a provider in **Agent Settings**. The desktop app can also connect to local clients such as Claude Code, Co
-> L158: The CLI drives OP Studio through HTTP MCP. Use `op start` to control the desktop canvas, `op start --web` for the 
+> L153: ## AI-Native Design
+> L155: Choose a provider in **Agent Settings**. The desktop app can also connect to local clients such as Claude Code, Co
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4bfa2f87f225` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0b30d1a90a4a` · [字段定义](../../DATASET.md)*

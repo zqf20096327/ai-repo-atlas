@@ -1,10 +1,10 @@
 # Kong/kong
 
-⭐ 44,537 · Lua · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Kong/kong) · [官网](https://konghq.com/install/) · 组织维护
+⭐ 44,544 · Lua · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kong/kong) · [官网](https://konghq.com/install/) · 组织维护
 
-**面向 API/LLM/MCP 流量的云原生网关**
+**面向企业的 API 与 LLM/MCP 流量网关**
 
-Kong Gateway 是一个云原生、平台无关的网关，提供代理、路由、负载均衡、健康检查、认证等功能，作为微服务或常规 API 流量的中央编排层，并扩展至 LLM 与 MCP 流量。AI 能力包括多 LLM 提供商路由、语义安全、MCP 流量治理与可观测性、语义路由与缓存等。支持 Kubernetes Ingress Controller、数据库无关部署与混合部署（控制面/数据面分离），通过插件机制扩展功能，另有 Kong Konnect 云托管与商业订阅版本。
+Kong Gateway 是一个云原生、平台无关的 API/LLM/MCP 网关，通过插件扩展提供代理、路由、负载均衡、健康检查、认证鉴权等功能，作为编排微服务、常规 API 流量及 agentic LLM/MCP 流量的中心层。AI 能力包括跨多家 LLM 提供商的 Universal LLM API、语义安全、语义路由、MCP 流量治理与可观测性等 60+ AI 特性。原生支持 Kubernetes Ingress，提供 RESTful Admin API 与声明式无数据库部署、混合部署（控制面/数据面分离）。安装支持 docker-compose、多种发行版及云托管版 Kong Konnect。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@ Kong Gateway 是一个云原生、平台无关的网关，提供代理、路由�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,17 +26,17 @@ Kong Gateway 是一个云原生、平台无关的网关，提供代理、路由�
 
 ## 能力要点
 
-- Universal LLM API 支持跨 OpenAI、Anthropic、Gemini、Bedrock 等多家提供商路由
-- MCP 流量治理、安全与可观测性，并可从任意 RESTful API 自动生成 MCP
-- 60+ AI 功能，含 AI 可观测性、语义安全与缓存、语义路由
-- 通过官方 Kubernetes Ingress Controller 原生运行于 Kubernetes
+- Universal LLM API 路由多家 LLM 提供商（OpenAI、Anthropic、Gemini、Bedrock、Azure AI 等）
+- MCP 流量治理、安全与可观测性，支持从任意 RESTful API 自动生成 MCP
+- 60+ AI 特性：AI 可观测性、语义安全与缓存、语义路由
+- DB-less 声明式部署与控制面/数据面分离的混合部署
 
 ## 适用场景
 
-- 为组织内微服务与 API 提供统一的认证、限流与路由网关
-- 统一接入和治理多个 LLM 提供商的流量
-- 对 MCP 流量做安全与可观测性管控
-- 在 Kubernetes 上以 Ingress Controller 方式管理入口流量
+- 为组织内微服务和 API 提供统一网关、认证与限流
+- 将多个 LLM 提供商接入统一路由层并做缓存与可观测性
+- 在 Kubernetes 中以 Ingress Controller 方式暴露服务
+- 对 agentic/MCP 流量做安全治理与监控
 
 ## 场景标签
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-18 · 置信度 high · 依据 README sha `63acf325c218` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `50257a500857` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dengxianghua888-ops/preference-lab
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dengxianghua888-ops/preference-lab) · 个人维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dengxianghua888-ops/preference-lab) · 个人维护 · 中文 README
 
 **把内容审核规则转成可溯源偏好数据的工具，供 ML/数据团队用**
 

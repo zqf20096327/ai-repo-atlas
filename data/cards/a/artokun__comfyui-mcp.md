@@ -1,10 +1,10 @@
 # artokun/comfyui-mcp
 
-⭐ 1,032 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护 · 中文 README
+⭐ 1,036 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护
 
-**用任意 LLM 驱动 ComfyUI 的 MCP 服务器与侧栏 Agent 控制面板**
+**用任意 LLM 驱动 ComfyUI 生成图像/视频/音频的 MCP 服务器与侧边栏 Agent**
 
-以 MCP 服务器形式连接本地或远程 ComfyUI，提供 38 个工具与 42 个技能，使 Claude Code、Agent Panel 等客户端能用自然语言生成图像/视频/音频、逐节点编写与编辑工作流、管理模型与自定义节点包。自带 4 个自主 Agent（探索/调试/优化/研究）、12 条斜杠命令、3 个 hooks 与 56 个一键安装包，内置 LLM Arena 对各模型打分。运行于 macOS/Linux/Windows，需已装 ComfyUI，通过 npx 运行，也可作为 RunPod GPU 镜像部署。
+为 ComfyUI 提供的 MCP 服务器加侧边栏 Agent 面板：通过 38 个 MCP 工具与 42 个 AI 技能，让 LLM 读取本地已装节点、编写并运行工作流、按自然语言编辑实时图、管理模型与自定义节点，覆盖图像/视频/音频生成。可接入 Claude、ChatGPT、Gemini、Ollama 本地模型或 OpenAI 兼容端点，支持本地、LAN、VPS、Comfy Cloud 四种部署，内置 LLM Arena 对模型在 ComfyUI 任务上打分，VRAM watchdog 在执行前检查显存。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 38 个 MCP 工具与 42 个 AI 技能（Flux/WAN/Qwen 等模型指南）
-- 自然语言实时编辑 ComfyUI 工作流图并执行渲染
-- 支持订阅（Claude/ChatGPT）、Google 登录、Ollama 离线本地模型或任一 OpenAI 兼容端点
-- 内置 LLM Arena 按真实 ComfyUI 任务对模型评分
+- 38 个 MCP 工具、42 个 AI 技能、56 个安装包、12 个斜杠命令
+- 支持 Claude/ChatGPT/Gemini/Ollama 本地模型及 OpenAI 兼容端点
+- 内置 4 个自治 Agent（探索/调试/优化/研究节点包）
+- --tunnel 一键生成带认证的远程 HTTP 端点
 
 ## 适用场景
 
-- 用自然语言让 Agent 搭建并运行 ComfyUI 出图工作流
-- 多模型对比后为本地 ComfyUI 挑选合适的 LLM 驱动端
-- 自动诊断工作流失败原因并获取修复建议
+- 用自然语言让 Agent 帮我搭 ComfyUI 工作流并出图
+- 在订阅账号上跑 Claude/ChatGPT，不用单独买 API key
+- 完全离线用本地模型驱动 ComfyUI 生成
+- 自动诊断工作流失败原因并给出修复建议
 
 ## 场景标签
 
-`图像生成` `视频生成` `模型评测` · 领域:评测与运维
+`图像生成` `视频生成` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
-> L19: comfyui-mcp MCP server
-> L65: **More than a bridge.** Most ComfyUI MCP servers are thin connectors. They forward a prompt and hand back an image.
+> L33: > An autonomous AI agent in your ComfyUI sidebar, running **on Claude, ChatGPT, Gemini, or ANY local/hosted LLM** (
+> L67: **More than a bridge.** Most ComfyUI MCP servers are thin connectors. They forward a prompt and hand back an image.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `adcd20ab78ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `efcd4fef925e` · [字段定义](../../DATASET.md)*

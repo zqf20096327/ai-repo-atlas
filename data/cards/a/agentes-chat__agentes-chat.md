@@ -1,6 +1,6 @@
 # agentes-chat/agentes-chat
 
-⭐ 2,451 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentes-chat/agentes-chat) · [官网](https://agentes.chat) · 组织维护
+⭐ 2,460 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/agentes-chat/agentes-chat) · [官网](https://agentes.chat) · 组织维护
 
 **开源自托管团队聊天工具，AI agent 与成员在频道里协作**
 

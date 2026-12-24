@@ -1,6 +1,6 @@
 # Thecimal/quantified-self-mcp
 
-⭐ 40 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
 
 **个人健康数据的本地 MCP 服务器：带证据分级的 AI 查询**
 

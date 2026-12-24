@@ -1,6 +1,6 @@
 # mclwh/xiaomaque
 
-⭐ 30 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/mclwh/xiaomaque) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/mclwh/xiaomaque) · 个人维护 · 中文 README
 
 **短剧/漫剧 AI 创作平台：剧本生成、分镜编辑与 AI 生图生视频**
 

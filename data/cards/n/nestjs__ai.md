@@ -1,6 +1,6 @@
 # nestjs/ai
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nestjs/ai) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nestjs/ai) · 组织维护
 
 **Nest 框架的 AI 模块：依赖注入方式接入语言模型与构建 agent**
 

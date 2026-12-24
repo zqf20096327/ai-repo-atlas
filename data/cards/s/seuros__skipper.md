@@ -1,6 +1,6 @@
 # seuros/skipper
 
-⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-18 · [GitHub](https://github.com/seuros/skipper) · 个人维护
+⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/seuros/skipper) · 个人维护
 
 **面向 git 仓库的 MCP server：统一本地 git 与 GitHub/GitLab/Gitea/Forgejo 操作**
 

@@ -1,6 +1,6 @@
 # HECer/ComfyUI-DLSS5
 
-⭐ 37 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/HECer/ComfyUI-DLSS5) · [官网](https://registry.comfy.org/publishers/hecer/nodes/experimental-dlss-neural-rendering) · 个人维护
+⭐ 38 · Python · GPL-3.0 · 推送 2026-10-25 · [GitHub](https://github.com/HECer/ComfyUI-DLSS5) · [官网](https://registry.comfy.org/publishers/hecer/nodes/experimental-dlss-neural-rendering) · 个人维护
 
 **Windows 版 ComfyUI 节点：NVIDIA DLSS 超分与实验性神经渲染**
 

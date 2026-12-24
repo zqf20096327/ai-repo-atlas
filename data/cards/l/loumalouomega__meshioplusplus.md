@@ -1,6 +1,6 @@
 # loumalouomega/meshioplusplus
 
-⭐ 26 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
+⭐ 26 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
 
 **给 CAE/科学计算用户的网格文件多格式读写与转换 C++ 库**
 

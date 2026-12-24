@@ -1,6 +1,6 @@
 # cpuguy96/StepCOVNet
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · 个人维护
 
 **把任意歌曲音频转成 StepMania 可玩谱面的深度学习工具**
 

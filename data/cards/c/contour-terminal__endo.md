@@ -1,6 +1,6 @@
 # contour-terminal/endo
 
-⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
 
 **跨平台、受 F# 函数式启发的 shell 与脚本语言**
 

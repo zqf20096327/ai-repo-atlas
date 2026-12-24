@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-2025
 
-⭐ 12 · Lean · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/google-deepmind/formal-papers-2025) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ 12 · Lean · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google-deepmind/formal-papers-2025) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **面向数学/计算机科学研究者的 Lean 4 论文形式化合集**
 

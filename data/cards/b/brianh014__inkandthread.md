@@ -1,6 +1,6 @@
 # brianh014/inkandthread
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/brianh014/inkandthread) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/brianh014/inkandthread) · 个人维护
 
 **单玩家 AI 视觉小说游戏：边玩边生成剧情与插画**
 

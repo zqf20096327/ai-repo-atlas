@@ -1,6 +1,6 @@
 # geohi-ai/geohi
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/geohi-ai/geohi) · [官网](https://geohi.ai) · 组织维护 · 中文 README
+⭐ 7 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/geohi-ai/geohi) · [官网](https://geohi.ai) · 组织维护 · 中文 README
 
 **自托管 GEO 平台：跟踪品牌在 AI 搜索答案中的提及与引用**
 

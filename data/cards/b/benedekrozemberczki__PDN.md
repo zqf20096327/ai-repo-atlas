@@ -1,6 +1,6 @@
 # benedekrozemberczki/PDN
 
-⭐ 58 · Python · GPL-3.0 · 推送 2025-12-28 · [GitHub](https://github.com/benedekrozemberczki/PDN) · [官网](https://arxiv.org/abs/2010.12878) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **WebConf'21 PDN 图神经网络的 PyTorch 官方实现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

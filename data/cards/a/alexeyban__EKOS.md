@@ -1,6 +1,6 @@
 # alexeyban/EKOS
 
-⭐ 31 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexeyban/EKOS) · [官网](https://ekos.dev) · 个人维护
+⭐ 31 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alexeyban/EKOS) · [官网](https://ekos.dev) · 个人维护
 
 **把代码、数据库与文档编译成可溯源知识图谱供 AI agent 查询**
 

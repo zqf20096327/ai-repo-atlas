@@ -1,6 +1,6 @@
 # inboxpraveen/Movie-Recommendation-System
 
-⭐ 249 · Python · MIT · 推送 2026-10-28 · [GitHub](https://github.com/inboxpraveen/Movie-Recommendation-System) · [官网](https://inboxpraveen.github.io/projects/project-3.html) · 个人维护
+⭐ 249 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Movie-Recommendation-System) · [官网](https://inboxpraveen.github.io/projects/project-3.html) · 个人维护
 
 **给开发者的内容型电影推荐系统：训练管线加 Django 服务**
 

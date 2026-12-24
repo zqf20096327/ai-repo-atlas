@@ -1,6 +1,6 @@
 # arcships/dim
 
-⭐ 694 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
+⭐ 694 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arcships/dim) · [官网](https://dimagent.com) · 组织维护
 
 **事件驱动时间线驱动的通用 agent 运行时与 CLI**
 

@@ -1,6 +1,6 @@
 # LiamPerson/Ollama-Minimal-HTML-UI
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2025-12-28 · [GitHub](https://github.com/LiamPerson/Ollama-Minimal-HTML-UI) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Ollama 的极简纯 HTML/CSS 聊天界面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

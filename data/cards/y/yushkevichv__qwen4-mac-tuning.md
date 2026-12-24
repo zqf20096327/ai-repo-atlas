@@ -1,6 +1,6 @@
 # yushkevichv/qwen4-mac-tuning
 
-⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yushkevichv/qwen4-mac-tuning) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yushkevichv/qwen4-mac-tuning) · 个人维护
 
 **Apple Silicon Mac 上运行 Qwen4-35B-A3B 的构建选型与引擎基准指南**
 

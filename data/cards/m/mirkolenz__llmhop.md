@@ -1,6 +1,6 @@
 # mirkolenz/llmhop
 
-⭐ 15 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mirkolenz/llmhop) · [官网](https://mirkolenz.github.io/llmhop/) · 个人维护
+⭐ 16 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mirkolenz/llmhop) · [官网](https://mirkolenz.github.io/llmhop/) · 个人维护
 
 **按 model 字段分发请求的 OpenAI 兼容 LLM 网关路由器**
 

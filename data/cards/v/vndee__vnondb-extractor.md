@@ -1,6 +1,6 @@
 # vndee/vnondb-extractor
 
-⭐ 20 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vndee/vnondb-extractor) · [官网](https://sites.google.com/view/icfhr2018-vohtr-vnondb) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/vndee/vnondb-extractor) · [官网](https://sites.google.com/view/icfhr2018-vohtr-vnondb) · 个人维护
 
 **把 VNOnDB 手写数据集转换为图片与文本标注的工具**
 

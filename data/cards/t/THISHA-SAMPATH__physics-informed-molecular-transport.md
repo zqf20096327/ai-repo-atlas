@@ -1,6 +1,6 @@
 # THISHA-SAMPATH/physics-informed-molecular-transport
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/THISHA-SAMPATH/physics-informed-molecular-transport) · 个人维护
 
 **给单颗粒追踪研究者的组间比较工具：避免伪差异**
 

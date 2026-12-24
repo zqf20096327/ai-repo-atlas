@@ -1,10 +1,10 @@
 # deusyu/translate-book
 
-⭐ 2,623 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,626 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**为 Claude Code 等 Agent 提供整本书并行翻译的技能**
+**用 AI agent 整本翻译书籍并生成双语对照的技能与 CLI 工具包**
 
-一个面向 Agent Skills 兼容代理（Claude Code、Codex、Cursor、OpenClaw 等）的翻译技能：将 PDF/DOCX/EPUB/Markdown 整本书切块后由 8 个并行子代理翻译，通过 run_state.json 支持断点续翻与选择性重译，用 SHA-256 清单校验防止合并过期或损坏输出，最终构建 HTML、DOCX、EPUB、PDF 多格式结果，可生成双语对照页。依赖 Calibre 与 Pandoc 做格式转换，仅支持 macOS/Linux（Windows 需 WSL）。提供 npx、git clone 与插件市场三种安装方式。
+以 Agent Skill 与 CLI 两种形式提供整本书翻译流程：导入 EPUB、MOBI、AZW3、PDF、DOCX、TXT、Markdown 等格式，由 agent 分块翻译，逐段生成双语 HTML 对照页，或导出为 EPUB、Word、PDF。按 chunk 保存进度可断点续翻，维护共享术语表以统一人名术语，可选择保留部分章节原文。要求宿主 agent 支持并行子代理，并安装 Python 3.9+、Pandoc 与 Calibre；翻译费用由所用的模型提供方收取。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 8 个并行子代理分块翻译，各自独立上下文窗口
-- chunk 级断点续翻与术语敏感的选择性重译
-- SHA-256 manifest 校验，多格式输出（HTML/DOCX/EPUB/PDF）与双语对照页
-- 可选保留封面、版权页、目录等章节为原语言
+- 支持 EPUB/MOBI/AZW3/PDF/DOCX/TXT/Markdown 导入，导出双语 HTML、EPUB、Word、PDF
+- 按 chunk 保存进度，新运行可复用仍有效的翻译
+- 共享术语表统一人名与术语，改动前可查看受影响分块
+- convert.py/run_state.py/merge_and_build.py 组成可搭配任意 agent 的 CLI 流程
 
 ## 适用场景
 
-- 把整本 PDF 或 EPUB 电子书翻译成中文等目标语言
-- 生成原文与译文对照的双语版本用于阅读
-- 只翻译书籍正文，保留封面与版权页为原文
+- 把整本英文书翻译成中文并逐段对照阅读
+- 翻译过程中统一多章节的人名与术语
+- 只翻译正文、保留版权页与索引为原文
+- 用自建 agent 配合 CLI 脚本完成分块翻译与 EPUB 重建
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:翻译/内容处理工具
 
 ## 证据(README 行号)
 
-> L5: An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates ent
-> L7:  translate-book — a whole book, translated in parallel: split into chunks, translated by 8 parallel sub-agents, veri
-> L24: - **Parallel subagents** — 8 concurrent translators per batch, each with isolated context
+> L14: `translate-book` is an open-source Agent Skill and CLI toolkit for translating entire books with AI.
+> L15: Import EPUB, MOBI, AZW3, PDF, DOCX, TXT, Markdown or another supported format. Compare the original and translation
+> L50: Use the CLI tools to split the book with `convert.py` and identify chunks to translate with `run_state.py plan`. Yo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `6428d87e45bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `593bb1029ad6` · [字段定义](../../DATASET.md)*

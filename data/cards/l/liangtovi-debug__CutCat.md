@@ -1,6 +1,6 @@
 # liangtovi-debug/CutCat
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/liangtovi-debug/CutCat) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向视频创作者的免费本地桌面剪辑软件，内置剪辑 Agent 与 MCP 接口**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

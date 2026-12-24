@@ -1,6 +1,6 @@
 # nbeitelman1/ratear
 
-⭐ 9 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
+⭐ 9 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
 
 **在 Colab 上将长音频转为带说话人标注的精确转录**
 

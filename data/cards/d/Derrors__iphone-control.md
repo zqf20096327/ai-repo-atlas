@@ -1,10 +1,10 @@
 # Derrors/iphone-control
 
-⭐ 761 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
+⭐ 775 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Derrors/iphone-control) · [官网](https://derrors.github.io/iphone-control/en/) · 个人维护 · 中文 README
 
-**让 AI agent 通过 USB/Wi-Fi 控制真实 iPhone/iPad 的 MCP 服务器**
+**让 AI agent 通过 MCP 控制真实 iPhone/iPad 的工具**
 
-单个 Rust 二进制，提供 MCP 服务器与后台守护进程，让 Claude Code、Codex 等 AI 客户端操作真实 iPhone/iPad：iOS 27+ 原生控制（辅助功能读屏、HID 注入触摸、CoreDevice 启动应用），iOS 17–26 经由免费 Apple ID 签名的 WebDriverAgent。提供 18 个 MCP 工具（截图、点击、滑动、输入、批量 20 步等），支持多设备并行、无人值守自恢复、人工审批介入，以及可选的浏览器 60fps 控制页。面向想把 AI agent 接到真实 iOS 设备上执行任务的开发者。
+单个 Rust 二进制，运行于 Linux 和 macOS（Windows 实验性），通过 MCP 提供 18 个工具驱动真实 iPhone/iPad：读取屏幕、点击、滑动、输入、启动应用、批量执行（单次最多 20 步）。iOS 27+ 原生控制无需在手机装任何东西；iOS 17–26 经 WebDriverAgent（免费 Apple ID 签名并自动续签）。支持 USB/Wi-Fi、多设备并行实例、无人值守自恢复、浏览器实时控制页，向导式配对与 Claude Code/Codex 注册。面向想让 AI agent 操作真实苹果设备的用户。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 18 个 MCP 工具，iphone_batch 单次调用最多 20 步
-- iOS 27+ 手机端无需安装任何东西，USB/Wi-Fi 秒级切换
-- 支付/删除/发送类操作需人工审批，支持中途接管与转向
-- 无人值守：重插、重启、断连自恢复，Telegram/Bark 告警与 doctor 健康检查
+- 18 个 MCP 工具，iphone_batch 单次最多 20 步
+- iOS 27+ 原生控制，无需 Xcode、付费开发者账号或越狱
+- USB/Wi-Fi 切换，多设备多 agent 并行
+- 人保持掌控：支付/删除/发送需人工批准，可暂停接管
 
 ## 适用场景
 
-- 让 Claude Code 在真实 iPhone 上完成设置、查询、应用操作等任务
-- 在 Linux 上构建 iOS GUI 自动化工作流
-- 多设备并行运行多个 agent 做手机端回归测试
-- 通过浏览器控制页实时观看手机屏幕并下达任务
+- 让 Claude Code/Codex 等 agent 代为操作真实 iPhone 完成任务
+- 无人值守的设备自动化并配 Telegram/Bark 告警
+- 多设备并行给多个 agent 分配任务
+- 通过浏览器 60fps 控制页远程查看与操控手机
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 
 ## 证据(README 行号)
 
-> L2:  iphone-control: Let AI agents operate real iPhones and iPads over USB or Wi-Fi
 > L37: - **Built for agents.** There are 18 MCP tools. Elements can be tapped by their text, and typed text is read back t
 > L59:  Architecture: AI clients use iphone-control mcp over stdio, and the optional control page serves browsers and remo
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c600f35f0bca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `abb65553996a` · [字段定义](../../DATASET.md)*

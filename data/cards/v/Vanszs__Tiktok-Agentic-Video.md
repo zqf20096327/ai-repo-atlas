@@ -1,6 +1,6 @@
 # Vanszs/Tiktok-Agentic-Video
 
-⭐ 58 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Vanszs/Tiktok-Agentic-Video) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Vanszs/Tiktok-Agentic-Video) · 个人维护
 
 **面向印尼 TikTok 联盟营销的多 Agent 自动视频生产与发布系统**
 

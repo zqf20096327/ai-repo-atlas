@@ -1,6 +1,6 @@
 # andrebrener/crypto_predictor
 
-⭐ 42 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/andrebrener/crypto_predictor) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/andrebrener/crypto_predictor) · 个人维护
 
 **用机器学习预测加密货币价格并给出建议的 Python 应用**
 

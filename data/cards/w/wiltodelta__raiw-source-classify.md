@@ -1,6 +1,6 @@
 # wiltodelta/raiw-source-classify
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/wiltodelta/raiw-source-classify) · [官网](https://huggingface.co/wiltodelta/raiw-source-classify) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wiltodelta/raiw-source-classify) · [官网](https://huggingface.co/wiltodelta/raiw-source-classify) · 个人维护
 
 **给开发者检测 AI 生成图像并分类 10 家来源管线的 CPU 模型库**
 

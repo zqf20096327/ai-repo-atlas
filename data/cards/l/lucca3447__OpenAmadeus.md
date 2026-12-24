@@ -1,6 +1,6 @@
 # lucca3447/OpenAmadeus
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
 **给《命运石之门0》粉丝的本地多模态 AI 伴生桌面应用**
 

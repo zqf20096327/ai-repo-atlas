@@ -1,6 +1,6 @@
 # huggingface/legion
 
-⭐ 180 · Python · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/legion) · 组织维护
+⭐ 184 · Python · 推送 2026-12-18 · [GitHub](https://github.com/huggingface/legion) · 组织维护
 
 **多 agent 协同集群编排器：在容器中运行协作 agent 团队**
 

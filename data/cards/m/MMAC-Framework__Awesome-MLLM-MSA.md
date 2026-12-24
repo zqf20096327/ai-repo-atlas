@@ -1,6 +1,6 @@
 # MMAC-Framework/Awesome-MLLM-MSA
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MMAC-Framework/Awesome-MLLM-MSA) · [官网](https://mmac-framework.github.io/Awesome-MLLM-MSA/) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/MMAC-Framework/Awesome-MLLM-MSA) · [官网](https://mmac-framework.github.io/Awesome-MLLM-MSA/) · 组织维护
 
 **面向研究者的 LLM/MLLM 多模态情感分析论文与基准审计清单**
 

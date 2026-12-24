@@ -1,6 +1,6 @@
 # microsoft/cpp-language-server
 
-⭐ 66 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
+⭐ 67 · MIT · 推送 2026-11-05 · [GitHub](https://github.com/microsoft/cpp-language-server) · 组织维护
 
 **为 GitHub Copilot CLI 提供 C++ 代码智能的语言服务器插件**
 

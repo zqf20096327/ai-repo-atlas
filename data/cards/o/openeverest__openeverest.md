@@ -1,6 +1,6 @@
 # openeverest/openeverest
 
-⭐ 1,018 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
+⭐ 1,018 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openeverest/openeverest) · [官网](https://openeverest.io/) · 组织维护
 
 **面向开发者在 Kubernetes 上部署管理数据库/存储/LLM 的平台**
 

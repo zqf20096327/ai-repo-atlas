@@ -1,6 +1,6 @@
 # ferrumox/fox
 
-⭐ 194 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/ferrumox/fox) · [官网](https://ferrumox.com) · 组织维护
+⭐ 195 · Rust · NOASSERTION · 推送 2026-08-22 · [GitHub](https://github.com/ferrumox/fox) · [官网](https://ferrumox.com) · 组织维护
 
 **面向并发场景的本地 LLM 服务器，Ollama 的替换品**
 

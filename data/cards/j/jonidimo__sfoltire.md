@@ -1,6 +1,6 @@
 # jonidimo/sfoltire
 
-⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
+⭐ 35 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
 
 **本地 OpenAI 兼容上下文网关：让编码 agent 长会话在单张消费级 GPU 上运行**
 

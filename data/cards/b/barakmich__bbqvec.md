@@ -1,6 +1,6 @@
 # barakmich/bbqvec
 
-⭐ 36 · Go · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/barakmich/bbqvec) · 个人维护
+⭐ 36 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/barakmich/bbqvec) · 个人维护
 
 **Go/Rust 嵌入式向量索引库，提供近似最近邻检索**
 

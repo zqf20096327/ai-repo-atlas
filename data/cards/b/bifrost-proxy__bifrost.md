@@ -1,6 +1,6 @@
 # bifrost-proxy/bifrost
 
-⭐ 187 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
+⭐ 188 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
 **给开发者与 Agent 用的 Rust 代理服务器，可拦截改写流量**
 

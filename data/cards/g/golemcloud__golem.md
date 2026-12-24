@@ -1,6 +1,6 @@
 # golemcloud/golem
 
-⭐ 1,538 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://golem.cloud/) · 组织维护
+⭐ 1,539 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/golemcloud/golem) · [官网](https://golem.cloud/) · 组织维护
 
 **托管应用与 AI agent 的持久执行云：中断恢复+权限强制**
 

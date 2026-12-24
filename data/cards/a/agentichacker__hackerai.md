@@ -1,6 +1,6 @@
 # agentichacker/hackerai
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/agentichacker/hackerai) · [官网](https://hackerai.sh) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-11-23 · [GitHub](https://github.com/agentichacker/hackerai) · [官网](https://hackerai.sh) · 组织维护
 
 **把多个编程 agent 汇入同一界面的开源控制台**
 

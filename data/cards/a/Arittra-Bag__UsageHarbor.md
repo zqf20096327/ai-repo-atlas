@@ -1,6 +1,6 @@
 # Arittra-Bag/UsageHarbor
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Arittra-Bag/UsageHarbor) · [官网](https://usage-harbor.vercel.app) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Arittra-Bag/UsageHarbor) · [官网](https://usage-harbor.vercel.app) · 个人维护
 
 **本地桌面应用：汇总各 AI 编码工具的套餐额度与花费**
 

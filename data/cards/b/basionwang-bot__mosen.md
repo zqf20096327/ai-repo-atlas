@@ -1,6 +1,6 @@
 # basionwang-bot/mosen
 
-⭐ 17 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/basionwang-bot/mosen) · [官网](https://basion.wang/mosen/) · 个人维护 · 中文 README
+⭐ 18 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/basionwang-bot/mosen) · [官网](https://basion.wang/mosen/) · 个人维护 · 中文 README
 
 **跨端持久化 AI 伙伴工作系统，含沙箱与电话终端开源框架**
 

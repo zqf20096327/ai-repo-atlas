@@ -1,6 +1,6 @@
 # AgentEra/Agently
 
-⭐ 1,680 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgentEra/Agently) · [官网](http://agently.tech) · 个人维护 · 中文 README
+⭐ 1,681 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/AgentEra/Agently) · [官网](http://agently.tech) · 个人维护 · 中文 README
 
 **给开发者构建可靠 AI 应用的 Python 运行时框架**
 

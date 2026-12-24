@@ -1,6 +1,6 @@
 # laboratoiresonore/spellcaster
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/laboratoiresonore/spellcaster) · 个人维护
+⭐ 61 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/laboratoiresonore/spellcaster) · 个人维护
 
 **面向 GIMP/Darktable/Resolve 的本地 AI 图像视频生成插件套件（75 工具）**
 

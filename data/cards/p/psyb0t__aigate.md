@@ -1,6 +1,6 @@
 # psyb0t/aigate
 
-⭐ 19 · Shell · WTFPL · 推送 2026-12-19 · [GitHub](https://github.com/psyb0t/aigate) · [官网](https://ciprian.51k.eu/aigate-your-own-ai-infrastructure/) · 个人维护
+⭐ 19 · Shell · WTFPL · 推送 2026-12-24 · [GitHub](https://github.com/psyb0t/aigate) · [官网](https://ciprian.51k.eu/aigate-your-own-ai-infrastructure/) · 个人维护
 
 **自托管 AI 网关：一个 OpenAI 兼容端点统一本地与云端模型**
 

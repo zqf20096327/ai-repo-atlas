@@ -1,6 +1,6 @@
 # cognicore-dev/cognicore-env
 
-⭐ 102 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
+⭐ 104 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cognicore-dev/cognicore-env) · [官网](https://www.cognicoree.tech/) · 组织维护
 
 **给 Claude Code/Codex 等 agent 提供本地持久会话记忆的 MCP 服务**
 

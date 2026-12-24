@@ -1,6 +1,6 @@
 # FuGuangzhi1/blog
 
-⭐ 4 · C# · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/FuGuangzhi1/blog) · 个人维护 · 中文 README
+⭐ 4 · C# · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/FuGuangzhi1/blog) · 个人维护 · 中文 README
 
 **给个人博客作者的一站式全栈博客系统，含 AI 助手**
 

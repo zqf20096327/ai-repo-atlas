@@ -1,6 +1,6 @@
 # etherfunlab/eros-engine
 
-⭐ 81 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
+⭐ 81 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/etherfunlab/eros-engine) · [官网](https://eros.etherfun.xyz) · 组织维护 · 中文 README
 
 **为 AI 陪伴产品提供记忆、关系状态与角色一致性的 Rust 引擎**
 

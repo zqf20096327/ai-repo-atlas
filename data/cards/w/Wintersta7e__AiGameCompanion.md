@@ -1,6 +1,6 @@
 # Wintersta7e/AiGameCompanion
 
-⭐ 11 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Wintersta7e/AiGameCompanion) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wintersta7e/AiGameCompanion) · 个人维护
 
 **游戏内悬浮 AI 问答窗：边玩边向 Gemini/Claude/OpenAI 提问**
 

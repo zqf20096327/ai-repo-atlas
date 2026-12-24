@@ -1,6 +1,6 @@
 # haiying-ai/ai-freebie-radar
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/haiying-ai/ai-freebie-radar) · [官网](https://ai-credit-hub-44763.app.workbuddy.host/?sharecode=RIOZLFZCRN) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/haiying-ai/ai-freebie-radar) · [官网](https://ai-credit-hub-44763.app.workbuddy.host/?sharecode=RIOZLFZCRN) · 个人维护 · 中文 README
 
 **给 AI 用户聚合各平台免费额度并每日核验的雷达站**
 

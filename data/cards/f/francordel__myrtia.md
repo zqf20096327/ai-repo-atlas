@@ -1,6 +1,6 @@
 # francordel/myrtia
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/francordel/myrtia) · [官网](https://myrtia.ai) · 个人维护
 
 **给安全测试者的 LLM 红队框架：多模型议会协作攻击目标**
 

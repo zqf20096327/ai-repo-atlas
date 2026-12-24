@@ -1,10 +1,10 @@
 # FranciscoMoretti/chat-js
 
-⭐ 1,210 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
+⭐ 1,209 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/FranciscoMoretti/chat-js) · [官网](https://chatjs.dev) · 个人维护
 
-**AI 应用的脚手架构建工具：选界面、配 Agent、加工具**
+**构建 AI 应用的脚手架工具集：界面+Agent+工具**
 
-ChatJS 提供 AI 应用的基础构建模块：用户选择界面、配置 Agent、添加所需工具，源码可自行编辑。通过 npx 命令创建项目，需 Node.js 24 及以上，主题标签显示基于 Next.js，支持多提供商与 MCP。1.0 版本处于 beta 阶段，需使用 beta 标签安装，API、配置与生成代码在稳定版发布前可能变更。采用 Apache 2.0 许可。
+提供构建 AI 应用的基础组件：选择界面、配置 Agent 并添加所需工具，生成的源代码可自行编辑。以 npm 包形式分发，通过 npx 命令创建项目，要求 Node.js 24+。1.0 版本处于 beta 阶段，API、配置与生成代码在稳定版发布前可能变更，许可证为 Apache 2.0。主题标签涉及多 provider、MCP、Electron、Next.js 等，但 README 可见部分未展开细节。
 
 ## 筛选速览
 
@@ -20,16 +20,14 @@ ChatJS 提供 AI 应用的基础构建模块：用户选择界面、配置 Agent
 
 ## 能力要点
 
-- npx 一条命令创建 AI 应用项目
-- 可选界面 + 可配置 Agent + 可插拔工具的模块化结构
-- 支持多提供商（multi-provider）与 MCP
-- 生成代码归用户所有，可自由编辑
+- npx create 命令一键生成 AI 应用项目
+- 生成代码归用户所有、可自行编辑
+- 支持选择界面、配置 Agent、按需添加工具
 
 ## 适用场景
 
-- 快速搭建一个可自定义的 AI 聊天应用
-- 基于脚手架开发多模型接入的 Agent 应用
-- 以 MCP 工具扩展自己的 AI 助手
+- 快速创建带聊天界面的 AI 应用
+- 搭建可自定义工具的 Agent 项目
 
 ## 场景标签
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `e0018afe3d6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a3f36b57f4d5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # junforge-dev/voxplane
 
-⭐ 278 · Python · 推送 2026-12-23 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
+⭐ 277 · Python · 推送 2026-12-23 · [GitHub](https://github.com/junforge-dev/voxplane) · [官网](https://junforge-dev.github.io/voxplane/) · 组织维护 · 中文 README
 
 **本地运行的 macOS/Windows DICOM 阅片器，浏览 CT/MR/PET 与分割**
 

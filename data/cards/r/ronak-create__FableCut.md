@@ -1,6 +1,6 @@
 # ronak-create/FableCut
 
-⭐ 866 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
+⭐ 867 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
 
 **浏览器内视频编辑器，AI agent 可通过 MCP/REST 驱动剪辑**
 

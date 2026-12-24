@@ -1,6 +1,6 @@
 # kalodata-pricing/awesome-deepseek-pricing
 
-⭐ 10 · 推送 2026-09-22 · [GitHub](https://github.com/kalodata-pricing/awesome-deepseek-pricing) · [官网](https://synexa.ai?utm_source=github&utm_medium=ugc&utm_campaign=awesome-deepseek-pricing&utm_content=readme-top&utm_term=tier-r) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **DeepSeek API 定价信息策展清单：费率表、缓存与限流文档索引**
 

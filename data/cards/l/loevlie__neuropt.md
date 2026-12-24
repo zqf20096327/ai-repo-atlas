@@ -1,6 +1,6 @@
 # loevlie/neuropt
 
-⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/loevlie/neuropt) · [官网](https://loevlie.github.io/neuropt/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/loevlie/neuropt) · [官网](https://loevlie.github.io/neuropt/) · 个人维护
 
 **给 ML 研究者：用 LLM 读取训练曲线设计下一轮实验的优化器**
 

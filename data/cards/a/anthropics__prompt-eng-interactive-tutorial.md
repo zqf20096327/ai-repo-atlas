@@ -1,6 +1,6 @@
 # anthropics/prompt-eng-interactive-tutorial
 
-⭐ 40,952 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/prompt-eng-interactive-tutorial) · 组织维护
+⭐ 40,961 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/prompt-eng-interactive-tutorial) · 组织维护
 
 **面向开发者的 Anthropic Claude 提示工程交互式教程**
 

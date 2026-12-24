@@ -1,6 +1,6 @@
 # mjwsolo/localcode
 
-⭐ 219 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
+⭐ 220 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
 
 **在 Mac 上用本地模型执行 agentic 编码任务的 CLI**
 

@@ -1,6 +1,6 @@
 # seaninai/finalcheck
 
-⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/seaninai/finalcheck) · [官网](https://finalcheck.app) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/seaninai/finalcheck) · [官网](https://finalcheck.app) · 个人维护 · 中文 README
 
 **给 AI 写的代码做交付前 11 维静态体检的工具**
 

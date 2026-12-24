@@ -1,6 +1,6 @@
 # meepolabs/routectl
 
-⭐ 21 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
+⭐ 21 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/meepolabs/routectl) · 组织维护
 
 **本地 LLM 网关：多供应商格式转换、重试与回退链**
 

@@ -1,6 +1,6 @@
 # Hugues-DTANKOUO/olga
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/Hugues-DTANKOUO/olga) · [官网](https://hugues-dtankouo.github.io/olga/) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Hugues-DTANKOUO/olga) · [官网](https://hugues-dtankouo.github.io/olga/) · 个人维护
 
 **为 LLM/RAG 流水线解析 PDF/DOCX/XLSX/HTML 为 Markdown 与类型化 JSON**
 

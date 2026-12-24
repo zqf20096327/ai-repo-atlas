@@ -1,6 +1,6 @@
 # HautaniemiLab/histolytics
 
-⭐ 23 · Python · BSD-3-Clause · 推送 2026-10-20 · [GitHub](https://github.com/HautaniemiLab/histolytics) · [官网](https://hautaniemilab.github.io/histolytics/) · 组织维护
+⭐ 24 · Python · BSD-3-Clause · 推送 2026-10-20 · [GitHub](https://github.com/HautaniemiLab/histolytics) · [官网](https://hautaniemilab.github.io/histolytics/) · 组织维护
 
 **面向病理全切片图像的全景分割与空间分析 Python 库**
 

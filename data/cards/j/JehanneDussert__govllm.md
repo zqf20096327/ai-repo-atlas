@@ -1,6 +1,6 @@
 # JehanneDussert/govllm
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
+⭐ 33 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/JehanneDussert/govllm) · [官网](https://arxiv.org/abs/2605.24737) · 个人维护
 
 **面向受监管环境的自托管 LLM 治理持续监测平台**
 

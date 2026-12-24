@@ -1,6 +1,6 @@
 # omarfarouk228/togolm
 
-⭐ 41 · Python · 推送 2026-12-22 · [GitHub](https://github.com/omarfarouk228/togolm) · [官网](https://togolm.com) · 个人维护
+⭐ 41 · Python · 推送 2026-12-24 · [GitHub](https://github.com/omarfarouk228/togolm) · [官网](https://togolm.com) · 个人维护
 
 **为多哥及法语西非开发者提供本地语料 RAG API 与微调 LLM 的知识层**
 

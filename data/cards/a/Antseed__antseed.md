@@ -1,6 +1,6 @@
 # Antseed/antseed
 
-⭐ 220 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Antseed/antseed) · [官网](https://antseed.com) · 组织维护
+⭐ 221 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Antseed/antseed) · [官网](https://antseed.com) · 组织维护
 
 **P2P 去中心化 LLM 推理交易网络：供给方与购买方撮合**
 

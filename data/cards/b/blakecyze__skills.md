@@ -1,6 +1,6 @@
 # blakecyze/skills
 
-⭐ 10 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/blakecyze/skills) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/blakecyze/skills) · 个人维护
 
 **面向 AI 编码 agent 的技能库集合：代码/文案/编排/设计等十库**
 

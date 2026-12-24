@@ -1,10 +1,10 @@
 # Tanu-N-Prabhu/Python
 
-⭐ 2,349 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
+⭐ 2,349 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/Tanu-N-Prabhu/Python) · [官网](https://github.com/Tanu-N-Prabhu) · 个人维护
 
-**Python/数据科学/机器学习教程合集，供初学者学习**
+**Python/数据科学/机器学习入门教程仓库：从零学习**
 
-以 Jupyter Notebook 为主的教程内容库，按章节组织 Python 基础、内置函数、NumPy/Pandas 库、API 使用、练习题、测验与面试准备材料；另含数据科学分级材料与机器学习板块（回归、聚类、神经网络、MLOps 及十余个端到端项目如 MNIST 手写数字识别、欺诈检测等）。面向初学者、数据爱好者与开发者。内容在 Google Colab 等环境中运行，仓库本身无需安装构建。
+以 Jupyter Notebook 为主的教程集合，内容分三大板块：Python 编程（基础语法、内置函数、库、API 调用、练习与面试题、设计原则）、数据科学（Pandas 数据加载、网页抓取、数据预处理与特征工程）和机器学习（数学基础、回归分类、聚类降维、神经网络、模型部署与监控，以及房价预测、情感分析等端到端项目）。面向初学者、数据爱好者和开发者，材料以分类目录组织，推荐配合 VS Code、Jupyter Notebook 或 Google Colab 阅读。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 按章节组织的 Python 基础到进阶教程（.ipynb 形式）
-- 数据科学 Level 0-5 分级材料与 25 道数据分析题
-- 机器学习板块含多个端到端项目（MNIST、欺诈检测、推荐系统等）
-- 提供练习题、测验与面试准备材料
+- Python 编程 9 章教程：基础、内置函数、库、API、练习、面试题、设计原则
+- 机器学习板块覆盖回归、分类、聚类、神经网络到部署监控
+- 提供 10+ 端到端 ML 项目（房价预测、欺诈检测、推荐系统等）
+- 推荐在 Google Colab 云端运行，无需本地安装
 
 ## 适用场景
 
-- 从零开始学 Python 基础语法与常用库
-- 按分级路径入门数据科学与 EDA 分析
-- 通过端到端项目练习机器学习建模
-- 准备 Python/ML 面试题
+- 从零开始系统学习 Python 编程基础
+- 按目录练习数据科学与机器学习入门项目
+- 准备 Python/机器学习面试题
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3:  The Best Place to Learn Python, Data Science and Machine Learning!
 > L130: #### 4. Machine Learning Materials
 > L405: ## Machine Learning
-> L207: #### This repository is divided into two parts such as Python Coding and Data Science for Beginners.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e328a41f93ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e2e5afed3611` · [字段定义](../../DATASET.md)*

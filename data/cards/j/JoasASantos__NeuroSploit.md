@@ -1,6 +1,6 @@
 # JoasASantos/NeuroSploit
 
-⭐ 1,690 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JoasASantos/NeuroSploit) · [官网](https://neurosploitai.github.io/) · 个人维护
+⭐ 1,691 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JoasASantos/NeuroSploit) · [官网](https://neurosploitai.github.io/) · 个人维护
 
 **面向授权安全评估的自主渗透测试框架（Rust CLI）**
 

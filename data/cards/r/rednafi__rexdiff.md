@@ -1,6 +1,6 @@
 # rednafi/rexdiff
 
-⭐ 95 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rednafi/rexdiff) · 个人维护
+⭐ 100 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rednafi/rexdiff) · 个人维护
 
 **在 Rex 旁审查编码 agent 代码改动的 diff 工具**
 

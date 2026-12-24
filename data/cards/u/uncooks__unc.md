@@ -1,6 +1,6 @@
 # uncooks/unc
 
-⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/uncooks/unc) · [官网](https://unc.sh) · 个人维护
+⭐ 12 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/uncooks/unc) · [官网](https://unc.sh) · 个人维护
 
 **自托管编码 agent 编排平台：手机端遥控多 agent 协作开发**
 

@@ -1,6 +1,6 @@
 # KnockOutEZ/wigolo
 
-⭐ 5,738 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
+⭐ 5,747 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KnockOutEZ/wigolo) · [官网](https://wigolo.app) · 个人维护
 
 **给 AI 编码代理用的本地化网页搜索/抓取/研究 MCP 服务器**
 

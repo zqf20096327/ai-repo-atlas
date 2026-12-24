@@ -1,6 +1,6 @@
 # chaserbisoninterface/Batch-AI-Image-Upscale-Prep
 
-⭐ 18 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chaserbisoninterface/Batch-AI-Image-Upscale-Prep) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/chaserbisoninterface/Batch-AI-Image-Upscale-Prep) · 个人维护
 
 **为本地放大器与 LoRA 训练批量裁剪缩放图片的 Windows 工具**
 

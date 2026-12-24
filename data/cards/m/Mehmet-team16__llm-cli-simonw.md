@@ -1,6 +1,6 @@
 # Mehmet-team16/llm-cli-simonw
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Mehmet-team16/llm-cli-simonw) · [官网](https://mehmet-team16.github.io/llm-cli-simonw/) · 组织维护
+⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Mehmet-team16/llm-cli-simonw) · [官网](https://mehmet-team16.github.io/llm-cli-simonw/) · 组织维护
 
 **给脚本开发者的 LLM 命令行工具：发提示、流式回复、打印 token 用量**
 

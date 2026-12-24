@@ -1,6 +1,6 @@
 # Sheltercosmo/jev4pg
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Sheltercosmo/jev4pg) · [官网](https://jev4pg.com) · 个人维护 · 中文 README
+⭐ 245 · Python · Apache-2.0 · 推送 2026-10-26 · [GitHub](https://github.com/Sheltercosmo/jev4pg) · [官网](https://jev4pg.com) · 个人维护 · 中文 README
 
 **为 PostgreSQL 提供自然语言转 SQL 与语义算子的扩展**
 

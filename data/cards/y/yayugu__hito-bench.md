@@ -1,6 +1,6 @@
 # yayugu/hito-bench
 
-⭐ 12 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/yayugu/hito-bench) · [官网](https://yayugu.github.io/hito-bench/) · 个人维护
+⭐ 15 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/yayugu/hito-bench) · [官网](https://yayugu.github.io/hito-bench/) · 个人维护
 
 **对 LLM 日语表达自然度进行人工盲评的基准**
 

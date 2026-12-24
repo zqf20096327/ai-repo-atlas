@@ -1,6 +1,6 @@
 # vanshyadav1408/Omentir
 
-⭐ 66 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vanshyadav1408/Omentir) · [官网](https://omentir.com) · 个人维护
 
 **自托管 LinkedIn 自动化与 AI 销售助手，可接入聊天代理**
 

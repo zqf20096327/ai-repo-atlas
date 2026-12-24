@@ -1,6 +1,6 @@
 # av/harbor
 
-⭐ 3,310 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
+⭐ 3,311 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/av/harbor) · [官网](https://discord.gg/8nDRphrhSF) · 个人维护
 
 **给本地 LLM 用户一键启动完整预配置服务栈的 CLI**
 

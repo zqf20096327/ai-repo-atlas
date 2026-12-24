@@ -1,6 +1,6 @@
 # jooler/kepcup
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jooler/kepcup) · [官网](https://kepcup.app) · 组织维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jooler/kepcup) · [官网](https://kepcup.app) · 组织维护
 
 **给个人/小团队提供本地运行的开源数字员工协作应用**
 

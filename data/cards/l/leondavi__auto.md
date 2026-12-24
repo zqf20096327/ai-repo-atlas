@@ -1,6 +1,6 @@
 # leondavi/auto
 
-⭐ 7 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
 
 **把重复交给 AI agent 的工作流固化为一条命令的 Rust CLI 运行器**
 

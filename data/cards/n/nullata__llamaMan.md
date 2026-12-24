@@ -1,6 +1,6 @@
 # nullata/llamaMan
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护 · 中文 README
 
 **为本地 llama.cpp/Strata 实例提供浏览器端启动、监控、集群与代理管理**
 

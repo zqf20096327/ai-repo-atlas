@@ -1,6 +1,6 @@
 # rumantic/chaos-destroyer-ai
 
-⭐ 100 · Python · 推送 2026-12-18 · [GitHub](https://github.com/rumantic/chaos-destroyer-ai) · 个人维护
+⭐ 99 · Python · 推送 2026-12-18 · [GitHub](https://github.com/rumantic/chaos-destroyer-ai) · 个人维护
 
 **开源『活体』AI 角色平台：日程、心情、动态与自拍**
 

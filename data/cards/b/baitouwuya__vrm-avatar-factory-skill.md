@@ -1,6 +1,6 @@
 # baitouwuya/vrm-avatar-factory-skill
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/baitouwuya/vrm-avatar-factory-skill) · [官网](https://baitouwuya.github.io/vrm-avatar-factory-skill/) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/baitouwuya/vrm-avatar-factory-skill) · [官网](https://baitouwuya.github.io/vrm-avatar-factory-skill/) · 个人维护 · 中文 README
 
 **给 AI 编程助手用的 VRM 1.0 角色端到端生产技能**
 

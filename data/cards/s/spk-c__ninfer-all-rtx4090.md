@@ -1,6 +1,6 @@
 # spk-c/ninfer-all-rtx4090
 
-⭐ 96 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
+⭐ 96 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/spk-c/ninfer-all-rtx4090) · [官网](https://spk-c.github.io/ninfer-all-rtx4090/) · 个人维护
 
 **面向 RTX 4090 用户的本地 LLM C++/CUDA 推理运行时**
 

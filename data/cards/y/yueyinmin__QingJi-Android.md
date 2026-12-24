@@ -1,6 +1,6 @@
 # yueyinmin/QingJi-Android
 
-⭐ 8 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yueyinmin/QingJi-Android) · 个人维护 · 中文 README
+⭐ 8 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yueyinmin/QingJi-Android) · 个人维护 · 中文 README
 
 **纯本地的 Android 饮食/训练/自律记录 App，AI 用自己的 Key**
 

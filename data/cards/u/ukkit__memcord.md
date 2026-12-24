@@ -1,6 +1,6 @@
 # ukkit/memcord
 
-⭐ 75 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/ukkit/memcord) · [官网](https://github.com/ukkit/memcord/releases) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-08-07 · [GitHub](https://github.com/ukkit/memcord) · [官网](https://github.com/ukkit/memcord/releases) · 个人维护
 
 **自托管隐私优先的 MCP 服务器：本地保存与检索 AI 对话长期记忆**
 

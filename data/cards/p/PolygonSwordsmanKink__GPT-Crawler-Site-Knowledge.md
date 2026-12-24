@@ -1,6 +1,6 @@
 # PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge
 
-⭐ 77 · 推送 2026-12-22 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 个人维护
+⭐ 75 · 推送 2026-12-22 · [GitHub](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge) · 个人维护
 
 **抓取网站文本生成知识文件，供上传至自定义 GPT**
 

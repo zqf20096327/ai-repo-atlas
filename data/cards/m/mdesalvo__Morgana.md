@@ -1,6 +1,6 @@
 # mdesalvo/Morgana
 
-⭐ 11 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mdesalvo/Morgana) · [官网](https://mdesalvo.github.io/Morgana/) · 个人维护
+⭐ 11 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mdesalvo/Morgana) · [官网](https://mdesalvo.github.io/Morgana/) · 个人维护
 
 **基于 .NET 与 Akka.NET 的多智能体对话 AI 框架**
 

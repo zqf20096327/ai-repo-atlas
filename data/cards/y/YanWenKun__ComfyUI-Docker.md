@@ -1,6 +1,6 @@
 # YanWenKun/ComfyUI-Docker
 
-⭐ 1,717 · Dockerfile · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/YanWenKun/ComfyUI-Docker) · [官网](https://hub.docker.com/r/yanwk/comfyui-boot) · 个人维护 · 中文 README
+⭐ 1,718 · Dockerfile · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/YanWenKun/ComfyUI-Docker) · [官网](https://hub.docker.com/r/yanwk/comfyui-boot) · 个人维护 · 中文 README
 
 **为 ComfyUI 提供 Docker 容器镜像与启动配置**
 

@@ -1,6 +1,6 @@
 # DsokeyyV/web-vuln-skills
 
-⭐ 80 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DsokeyyV/web-vuln-skills) · 个人维护
+⭐ 83 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/DsokeyyV/web-vuln-skills) · 个人维护
 
 **授权 Web 渗透测试参考库：21 类漏洞知识与 AI agent 技能文件**
 

@@ -1,6 +1,6 @@
 # olimorris/codecompanion.nvim
 
-⭐ 6,995 · Lua · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/olimorris/codecompanion.nvim) · [官网](https://codecompanion.olimorris.dev) · 个人维护
+⭐ 6,997 · Lua · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/olimorris/codecompanion.nvim) · [官网](https://codecompanion.olimorris.dev) · 个人维护
 
 **Neovim 中的 LLM 编码助手插件，可接入多家模型与 CLI Agent**
 

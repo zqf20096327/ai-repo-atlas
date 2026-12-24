@@ -1,6 +1,6 @@
 # binkljinokef/claude-code
 
-⭐ 60 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/binkljinokef/claude-code) · [官网](https://binkljinokef.github.io/claude-code/) · 个人维护
+⭐ 60 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/binkljinokef/claude-code) · [官网](https://binkljinokef.github.io/claude-code/) · 个人维护
 
 **面向 Claude Code 用户的配置生成与技能审计 CLI**
 

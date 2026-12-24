@@ -1,6 +1,6 @@
 # SciML/ReservoirComputing.jl
 
-⭐ 234 · Julia · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SciML/ReservoirComputing.jl) · [官网](https://docs.sciml.ai/ReservoirComputing/stable/) · 组织维护
+⭐ 234 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SciML/ReservoirComputing.jl) · [官网](https://docs.sciml.ai/ReservoirComputing/stable/) · 组织维护
 
 **面向科研用户的储层计算模型 Julia 库：构建与训练 ESN 等模型**
 

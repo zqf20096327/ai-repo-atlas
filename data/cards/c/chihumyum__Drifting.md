@@ -1,6 +1,6 @@
 # chihumyum/Drifting
 
-⭐ 86 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/chihumyum/Drifting) · [官网](https://drifting.cc) · 个人维护 · 中文 README
+⭐ 86 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chihumyum/Drifting) · [官网](https://drifting.cc) · 个人维护 · 中文 README
 
 **本地优先的 AI 原生小说写作应用，带全书 AI Agent**
 

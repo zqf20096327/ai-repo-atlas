@@ -1,6 +1,6 @@
 # aveproject/ave
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aveproject/ave) · [官网](https://aveproject.org/) · 组织维护
 
 **面向 agentic AI 组件的行为漏洞分类标准与记录目录**
 

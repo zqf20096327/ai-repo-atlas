@@ -1,6 +1,6 @@
 # openai/math
 
-⭐ 22,001 · Lean · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openai/math) · 组织维护
+⭐ 22,025 · Lean · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/openai/math) · 组织维护
 
 **OpenAI 内部模型产出的数学论文与形式化证明合集**
 

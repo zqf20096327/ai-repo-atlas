@@ -1,6 +1,6 @@
 # strickvl/hinbox
 
-⭐ 18 · Python · 推送 2026-12-21 · [GitHub](https://github.com/strickvl/hinbox) · 个人维护
+⭐ 18 · Python · 推送 2026-12-24 · [GitHub](https://github.com/strickvl/hinbox) · 个人维护
 
 **面向历史与科研人员的可配置实体抽取系统**
 

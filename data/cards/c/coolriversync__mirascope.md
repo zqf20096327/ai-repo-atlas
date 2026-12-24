@@ -1,6 +1,6 @@
 # coolriversync/mirascope
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/coolriversync/mirascope) · [官网](https://coolriversync.github.io/mirascope/) · 个人维护
+⭐ 169 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/coolriversync/mirascope) · [官网](https://coolriversync.github.io/mirascope/) · 个人维护
 
 **Mirascope LLM 开发工具链的 Windows 参考页**
 

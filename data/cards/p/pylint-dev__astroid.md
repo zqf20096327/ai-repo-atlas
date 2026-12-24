@@ -1,6 +1,6 @@
 # pylint-dev/astroid
 
-⭐ 591 · Python · LGPL-2.1 · 推送 2026-12-23 · [GitHub](https://github.com/pylint-dev/astroid) · [官网](https://pylint.readthedocs.io/projects/astroid/en/latest/) · 组织维护
+⭐ 591 · Python · LGPL-2.1 · 推送 2026-12-24 · [GitHub](https://github.com/pylint-dev/astroid) · [官网](https://pylint.readthedocs.io/projects/astroid/en/latest/) · 组织维护
 
 **为 pylint 等项目提供 Python 源码统一 AST 表示的库**
 

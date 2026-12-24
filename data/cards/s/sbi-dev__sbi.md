@@ -1,6 +1,6 @@
 # sbi-dev/sbi
 
-⭐ 904 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
+⭐ 905 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sbi-dev/sbi) · [官网](https://sbi.readthedocs.io) · 组织维护
 
 **面向科研与工程者的仿真推断 Python 库：估计参数后验分布**
 

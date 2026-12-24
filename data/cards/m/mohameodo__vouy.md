@@ -1,6 +1,6 @@
 # mohameodo/vouy
 
-⭐ 8 · Zig · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
+⭐ 8 · Zig · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mohameodo/vouy) · [官网](https://vo.uy) · 个人维护
 
 **桌面端 AI 编程 agent：修 bug、写测试、提交前审查**
 

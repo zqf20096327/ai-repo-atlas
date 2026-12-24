@@ -1,6 +1,6 @@
 # KunlunMeta-dev/Kcoder
 
-⭐ 32 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KunlunMeta-dev/Kcoder) · [官网](https://github.com/KunlunMeta-dev/Kcoder/releases) · 组织维护 · 中文 README
 
 **给开发者和办公用户的 agentic 编程/任务平台**
 

@@ -1,6 +1,6 @@
 # liusheng22/wxkit
 
-⭐ 329 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://liusheng22.github.io/wxkit/) · 个人维护 · 中文 README
+⭐ 339 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liusheng22/wxkit) · [官网](https://liusheng22.github.io/wxkit/) · 个人维护 · 中文 README
 
 **为 AI Agent 提供微信本机数据访问的工具箱（CLI/MCP）**
 

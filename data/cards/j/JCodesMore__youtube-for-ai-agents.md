@@ -1,6 +1,6 @@
 # JCodesMore/youtube-for-ai-agents
 
-⭐ 84 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/JCodesMore/youtube-for-ai-agents) · [官网](https://dsc.gg/jcodesmore) · 个人维护
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/JCodesMore/youtube-for-ai-agents) · [官网](https://dsc.gg/jcodesmore) · 个人维护
 
 **让 AI agent 搜索、观看、剪辑 YouTube 视频的 MCP 工具服务器**
 

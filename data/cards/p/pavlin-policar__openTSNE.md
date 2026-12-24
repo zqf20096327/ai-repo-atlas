@@ -1,10 +1,10 @@
 # pavlin-policar/openTSNE
 
-⭐ 1,626 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
+⭐ 1,627 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/pavlin-policar/openTSNE) · [官网](https://opentsne.rtfd.io) · 个人维护
 
-**给数据分析师提供并行加速的 t-SNE 降维嵌入 Python 库**
+**为高维数据可视化提供模块化并行 t-SNE 降维的 Python 库**
 
-模块化的 t-SNE Python 实现，用于高维数据可视化降维。整合 t-SNE 算法最新改进：支持向已有嵌入添加新数据点、可扩展至数百万数据点的加速实现（默认 FIt-SNE，另有 Barnes-Hut），以及改善全局对齐的多尺度核技巧。通过 conda-forge 或 PyPI 安装，源码安装需 C/C++ 编译器（支持 OpenMP 方可多线程），可选安装 FFTW3 提升 FFT 性能。提供文档、教程与四组示例，配套 2024 年论文。BSD-3-Clause 许可。
+openTSNE 是 t-SNE 降维算法的模块化 Python 实现，用于高维数据集的可视化嵌入。内置三种高效实现（Barnes-Hut、FIt-SNE、H²），默认少于 1 万点用 Barnes-Hut、更多点用 FIt-SNE，可扩展至百万级数据点；支持向已有嵌入添加新数据点，并提供改善全局对齐的多尺度核技巧等。通过 conda-forge 或 PyPI 安装，源码安装需 C/C++ 编译器与 Rust 工具链，多线程利用依赖 OpenMP，可选装 FFTW3 提升性能。BSD-3-Clause 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持向已有嵌入添加新数据点（transform 能力）
-- 实现 FIt-SNE 与 Barnes-Hut 两种高效 t-SNE 算法，可扩展至数百万数据点
-- 多尺度核技巧改善全局对齐
-- 并行实现，需编译器支持 OpenMP 以启用多线程
+- 三种 t-SNE 实现（Barnes-Hut/FIt-SNE/H²）按数据规模自动选择
+- 支持向已有嵌入添加新数据点
+- 可扩展至百万级数据点
+- conda-forge 与 PyPI 双渠道安装
 
 ## 适用场景
 
-- 单细胞转录组等高维生物数据的二维可视化
-- 数十万至百万级样本的加速降维嵌入
-- 将新样本映射到已有的 t-SNE 嵌入空间
+- 对单细胞转录组数据做 t-SNE 可视化
+- 高维特征降维后绘图探索数据结构
+- 将新样本映射到已训练的 t-SNE 嵌入空间
+- 大规模数据集（百万级点）的嵌入计算
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L5: openTSNE is a modular Python implementation of t-Distributed Stochasitc Neighbor Embedding (t-SNE) [1]_, a popular d
-> L53: in the root directory to install the appropriate dependencies and compile the necessary binary files.
-> L55: Please note that openTSNE requires a C/C++ compiler to be available on the system.
+> L110: openTSNE implements three efficient algorithms for t-SNE. Please consider citing the original authors of the algor
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `1e33814d7e50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2308b05cbff6` · [字段定义](../../DATASET.md)*

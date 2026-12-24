@@ -1,6 +1,6 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,125 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
+⭐ 6,125 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
 
 **macOS 菜单栏一体化控制工具，含桌面宠物与 AI 皮肤**
 

@@ -1,6 +1,6 @@
 # gaixianggeng/mimi-remote
 
-⭐ 121 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
+⭐ 121 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
 
 **在 iPhone/iPad 远程操控电脑上的 Codex、Claude Code 等 agent**
 

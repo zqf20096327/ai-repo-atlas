@@ -1,6 +1,6 @@
 # midagedev/bloomery
 
-⭐ 88 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护 · 中文 README
+⭐ 88 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护 · 中文 README
 
 **本地 MoE 推理服务器：在单工作站/Mac 上运行超显存大小的前沿 LLM**
 

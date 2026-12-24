@@ -1,6 +1,6 @@
 # neuronaline/local-ai-cad-agent
 
-⭐ 23 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护
 
 **通过对话本地生成可 3D 打印参数化 CAD 模型的 Web 应用**
 

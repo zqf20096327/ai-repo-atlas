@@ -1,6 +1,6 @@
 # PHOENIX-collab-bot/Una
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PHOENIX-collab-bot/Una) · [官网](https://myuna.ggff.net/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PHOENIX-collab-bot/Una) · [官网](https://myuna.ggff.net/) · 个人维护 · 中文 README
 
 **给 QQ/Telegram 用户提供 24/7 双人格 AI 陪伴机器人**
 

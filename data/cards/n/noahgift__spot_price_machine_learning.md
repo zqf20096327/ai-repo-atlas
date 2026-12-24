@@ -1,6 +1,6 @@
 # noahgift/spot_price_machine_learning
 
-⭐ 25 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/spot_price_machine_learning) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
+⭐ 25 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/spot_price_machine_learning) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
 
 **AWS Spot 价格机器学习 CLI 与 Jupyter 工具**
 

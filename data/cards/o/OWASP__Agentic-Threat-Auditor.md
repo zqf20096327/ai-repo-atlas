@@ -1,6 +1,6 @@
 # OWASP/Agentic-Threat-Auditor
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/OWASP/Agentic-Threat-Auditor) · [官网](https://owasp.org/projects/agentic-threat-auditor) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OWASP/Agentic-Threat-Auditor) · [官网](https://owasp.org/projects/agentic-threat-auditor) · 组织维护
 
 **多跳 AI Agent 的动态渗透测试与越权审计工具**
 

@@ -1,6 +1,6 @@
 # bonc-ai/cogseed
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bonc-ai/cogseed) · [官网](https://cogseed.ai) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bonc-ai/cogseed) · [官网](https://cogseed.ai) · 组织维护 · 中文 README
 
 **个人伴侣 Agent：将确认后的经验转为可复用认知资产**
 

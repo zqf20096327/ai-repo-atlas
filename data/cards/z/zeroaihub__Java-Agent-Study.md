@@ -1,6 +1,6 @@
 # zeroaihub/Java-Agent-Study
 
-⭐ 81 · Java · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zeroaihub/Java-Agent-Study) · 组织维护 · 中文 README
+⭐ 83 · Java · MIT · 推送 2026-10-17 · [GitHub](https://github.com/zeroaihub/Java-Agent-Study) · 组织维护 · 中文 README
 
 **Java 开发者转型 AI Agent 工程师的 30 天学习路线与实战源码**
 

@@ -1,6 +1,6 @@
 # nekko-labs/nekko-agent
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nekko-labs/nekko-agent) · [官网](https://nekkoagent.com) · 组织维护
 
 **本地运行的私有 AI 代理与内置模型服务器桌面应用**
 

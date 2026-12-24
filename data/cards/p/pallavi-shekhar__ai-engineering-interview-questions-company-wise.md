@@ -1,10 +1,10 @@
 # pallavi-shekhar/ai-engineering-interview-questions-company-wise
 
-⭐ 2,294 · Markdown · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
+⭐ 2,297 · Markdown · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/pallavi-shekhar/ai-engineering-interview-questions-company-wise) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 组织维护
 
-**AI 工程求职者：35 家公司面试真题与答案索引**
+**面向 AI 工程求职者的大厂面试题库（35 家公司）**
 
-由 Outcome School 维护的 AI 工程面试题汇编：整理自公开报道的 35 家公司面试经历，按公司分节组织，覆盖 LLM 内部机制、推理与 GPU 性能、RAG 检索、Agent 与工具调用等主题；每题标注出现该题的公司，部分题目附答案链接。面向 AI 工程师、LLM 工程师、MLOps 等岗位的求职准备。README 明确说明内容持续更新，且各公司面试流程因团队、级别和地区而异，仅作参考地图。
+由 Outcome School 维护的面试题清单：汇总 35 家公司公开报道的 AI 工程面试题，按公司分节组织，并设有跨公司通用题区，覆盖 LLM 架构、推理与 GPU 性能、RAG 检索、Agent 与工具调用等主题；部分问题在下方附有答案链接。README 声明题目来自公开报道、内容会持续更新，并提示各公司面试流程随团队与地区变化。适用对象为准备 AI 工程类岗位（LLM/GenAI/MLOps 等）的求职者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 收录 35 家公司的面试题，按公司分节并标注出处
-- 跨公司高频题单独汇总，每题只列一次并注明提问公司
-- 部分题目附答案链接（文章或视频）
-- 主题覆盖注意力机制、KV cache、推理优化、RAG、Agent 模式
+- 收录 35 家公司的公开面试题，按公司分节组织
+- 跨公司高频题单独汇总并标注出题公司
+- 覆盖 LLM 架构、推理与 GPU 性能、RAG、Agent 等主题
+- 部分问题附答案链接并持续更新
 
 ## 适用场景
 
-- 准备 AI Engineer / LLM Engineer 岗位的技术面试
-- 按目标公司查看其公开报道的面试考察重点
-- 系统梳理 LLM 推理与 RAG 的常见考点
+- 准备 OpenAI/NVIDIA/Meta 等公司的 AI 工程面试
+- 按主题系统复习 KV cache、量化、推理优化等知识点
+- 了解目标公司的面试流程与考察重点
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: > Real interview questions asked in AI Engineering interviews at 35 companies, organized company by company, with an
+> L40: > **Note: We will keep updating this with new questions and answers.**
 > L46: - Questions are compiled from publicly reported interview experiences. Nothing here is confidential. Interview loop
-> L51: ## Common Questions Asked Across Companies
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `369821d98c69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3d32237a60b5` · [字段定义](../../DATASET.md)*

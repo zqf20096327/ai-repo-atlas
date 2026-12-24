@@ -1,6 +1,6 @@
 # sigpanic/goink
 
-⭐ 573 · Go · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sigpanic/goink) · 个人维护 · 中文 README
+⭐ 575 · Go · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sigpanic/goink) · 个人维护 · 中文 README
 
 **给长篇小说作者的桌面 AI 写作助手，自动追踪角色与伏笔状态**
 

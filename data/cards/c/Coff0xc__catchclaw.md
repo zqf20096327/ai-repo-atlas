@@ -1,6 +1,6 @@
 # Coff0xc/catchclaw
 
-⭐ 35 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
+⭐ 35 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护 · 中文 README
 
 **对企业 AI/LLM 平台做授权安全评估的 Go 工具包**
 

@@ -1,6 +1,6 @@
 # sipyourdrink-ltd/hireex
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sipyourdrink-ltd/hireex) · [官网](https://hireex.ai) · 组织维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sipyourdrink-ltd/hireex) · [官网](https://hireex.ai) · 组织维护
 
 **求职者本地工作区：收集职位、与简历比对、跟踪申请**
 

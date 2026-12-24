@@ -1,6 +1,6 @@
 # burhan-mujahid/precedent
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/burhan-mujahid/precedent) · [官网](https://burhan-mujahid.github.io/precedent/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/burhan-mujahid/precedent) · [官网](https://burhan-mujahid.github.io/precedent/) · 个人维护
 
 **从团队聊天记录挖掘规则供 AI agent 遵循的治理层**
 

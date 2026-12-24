@@ -1,6 +1,6 @@
 # somastllc/machine-learning-projects
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/somastllc/machine-learning-projects) · [官网](https://youtu.be/Has3_C-tVP0) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/somastllc/machine-learning-projects) · [官网](https://youtu.be/Has3_C-tVP0) · 个人维护
 
 **Somast 的九个机器学习实战项目集：回归/分类/聚类**
 

@@ -1,6 +1,6 @@
 # owls-on-wires/keplearn
 
-⭐ 148 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/owls-on-wires/keplearn) · 个人维护
+⭐ 148 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/owls-on-wires/keplearn) · 个人维护
 
 **给科研与数据工作者的秒级符号回归 CLI 工具**
 

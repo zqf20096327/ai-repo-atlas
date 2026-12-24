@@ -1,6 +1,6 @@
 # xibe-ai/xibe
 
-⭐ 582 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
+⭐ 581 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
 
 **终端里的 AI 编程 agent 运行框架：接任意模型辅助写代码**
 

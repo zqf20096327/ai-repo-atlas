@@ -1,6 +1,6 @@
 # gtapps/hermitd
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gtapps/hermitd) · [官网](https://hermitd.dev) · 组织维护
 
 **自托管的常驻 Claude Code 插件 agent，可定制**
 

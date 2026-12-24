@@ -1,6 +1,6 @@
 # MiniMax-AI/Chip-First-Exam
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MiniMax-AI/Chip-First-Exam) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MiniMax-AI/Chip-First-Exam) · 组织维护
 
 **面向 AI Agent 的芯片工程设计全流程基准系列**
 

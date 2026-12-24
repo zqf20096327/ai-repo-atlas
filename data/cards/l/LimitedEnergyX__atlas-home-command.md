@@ -1,6 +1,6 @@
 # LimitedEnergyX/atlas-home-command
 
-⭐ 10 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/LimitedEnergyX/atlas-home-command) · [官网](https://limitedenergy.net/atlas) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LimitedEnergyX/atlas-home-command) · [官网](https://limitedenergy.net/atlas) · 个人维护
 
 **本地自托管的家庭状态与受控操作平台，含本地 AI 助手**
 

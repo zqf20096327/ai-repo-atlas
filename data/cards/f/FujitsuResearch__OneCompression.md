@@ -1,6 +1,6 @@
 # FujitsuResearch/OneCompression
 
-⭐ 777 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/FujitsuResearch/OneCompression) · [官网](https://fujitsuresearch.github.io/OneCompression/) · 组织维护
+⭐ 778 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FujitsuResearch/OneCompression) · [官网](https://fujitsuresearch.github.io/OneCompression/) · 组织维护
 
 **面向开发者的 LLM 量化压缩工具包，一行命令自动压缩模型**
 

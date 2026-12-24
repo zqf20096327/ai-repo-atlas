@@ -1,6 +1,6 @@
 # provos/planai
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/provos/planai) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/provos/planai) · 个人维护
 
 **给开发者提供的图式任务自动化框架，融合传统计算与 LLM**
 

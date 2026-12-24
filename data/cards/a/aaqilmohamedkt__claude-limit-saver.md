@@ -1,6 +1,6 @@
 # aaqilmohamedkt/claude-limit-saver
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
 
 **面向 Claude 用户的本地 CLI：压缩提示词、估算 token、省用量限额**
 

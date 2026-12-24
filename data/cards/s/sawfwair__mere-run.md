@@ -1,6 +1,6 @@
 # sawfwair/mere-run
 
-⭐ 102 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
+⭐ 102 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sawfwair/mere-run) · [官网](https://mere.run) · 组织维护
 
 **在 Mac 本地运行文本/图像/语音/视频/音乐 AI 模型的 CLI 与 Studio**
 

@@ -1,6 +1,6 @@
 # yannsouetre/cof
 
-⭐ 10 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yannsouetre/cof) · [官网](https://yannsouetre.github.io/cof/) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/yannsouetre/cof) · [官网](https://yannsouetre.github.io/cof/) · 个人维护
 
 **把 AI 角色的形象、语音、记忆、心理与权利打包为单一 .cof 开放文件格式**
 

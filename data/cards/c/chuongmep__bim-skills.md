@@ -1,6 +1,6 @@
 # chuongmep/bim-skills
 
-⭐ 96 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/chuongmep/bim-skills) · [官网](https://chuongmep.com/posts/2026-12-19-BIM-Skills-For-AI-Agents) · 个人维护
 
 **给 AI agent 提供 BIM/AEC 团队知识的 140+ 技能包**
 

@@ -1,6 +1,6 @@
 # SandeshYaar/antigravity-animated-shorts
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
 
 **为 Google Antigravity 提供的 2D-in-3D 竖屏动画短片制作技能包**
 

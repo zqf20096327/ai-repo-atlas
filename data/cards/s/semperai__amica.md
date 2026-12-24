@@ -1,6 +1,6 @@
 # semperai/amica
 
-⭐ 1,639 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/semperai/amica) · [官网](https://heyamica.com) · 组织维护
+⭐ 1,640 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/semperai/amica) · [官网](https://heyamica.com) · 组织维护
 
 **与可定制 3D 角色语音对话的开源聊天界面**
 

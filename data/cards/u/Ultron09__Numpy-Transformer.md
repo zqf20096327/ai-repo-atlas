@@ -1,6 +1,6 @@
 # Ultron09/Numpy-Transformer
 
-⭐ 10 · Python · 推送 2026-10-13 · [GitHub](https://github.com/Ultron09/Numpy-Transformer) · [官网](https://docs.airbornehrs.in/) · 个人维护
+⭐ 11 · Python · 推送 2026-10-13 · [GitHub](https://github.com/Ultron09/Numpy-Transformer) · [官网](https://docs.airbornehrs.in/) · 个人维护
 
 **纯 NumPy 从零实现 GPT 的教学项目**
 

@@ -1,6 +1,6 @@
 # qq836629074/AGY-Tavern
 
-⭐ 53 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qq836629074/AGY-Tavern) · 个人维护 · 中文 README
 
 **零依赖本地 AI 角色扮演/跑团引擎，兼容 SillyTavern**
 

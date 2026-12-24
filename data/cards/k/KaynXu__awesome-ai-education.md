@@ -1,6 +1,6 @@
 # KaynXu/awesome-ai-education
 
-⭐ 45 · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/KaynXu/awesome-ai-education) · 个人维护 · 中文 README
+⭐ 45 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/KaynXu/awesome-ai-education) · 个人维护 · 中文 README
 
 **面向教师与学生的教育 AI 工具策展清单**
 

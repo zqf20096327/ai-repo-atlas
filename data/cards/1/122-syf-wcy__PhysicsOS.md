@@ -1,6 +1,6 @@
 # 122-syf-wcy/PhysicsOS
 
-⭐ 297 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/122-syf-wcy/PhysicsOS) · [官网](https://physics.dongsiwei.com) · 组织维护 · 中文 README
+⭐ 298 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/122-syf-wcy/PhysicsOS) · [官网](https://physics.dongsiwei.com) · 组织维护 · 中文 README
 
 **面向初高中物理教学的开源可视化实验与学习平台**
 

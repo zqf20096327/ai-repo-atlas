@@ -1,6 +1,6 @@
 # jstradej/strideterm
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
 
 **把终端、AI 编码代理、PR 审查与 Docker 组织进可远程访问的工作区**
 

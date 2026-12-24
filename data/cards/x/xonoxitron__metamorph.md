@@ -1,6 +1,6 @@
 # xonoxitron/metamorph
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/xonoxitron/metamorph) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xonoxitron/metamorph) · 个人维护
 
 **给红队/漏洞研究者的零日漏洞挖掘 Agent Skill 与 CLI**
 

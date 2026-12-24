@@ -1,6 +1,6 @@
 # filipe-campos/walph
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/filipe-campos/walph) · [官网](https://filipe-campos.github.io/walph) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/filipe-campos/walph) · [官网](https://filipe-campos.github.io/walph) · 个人维护
 
 **内建 Claude Code 面板的跨平台桌面 IDE**
 

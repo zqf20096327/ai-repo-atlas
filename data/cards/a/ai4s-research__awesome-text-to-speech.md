@@ -1,6 +1,6 @@
 # ai4s-research/awesome-text-to-speech
 
-⭐ 13 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ai4s-research/awesome-text-to-speech) · 组织维护
+⭐ 13 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ai4s-research/awesome-text-to-speech) · 组织维护
 
 **面向 TTS/语音合成研究者的模型与论文策展清单（聚焦 2025–2026）**
 

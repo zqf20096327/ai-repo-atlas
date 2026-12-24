@@ -1,6 +1,6 @@
 # Conceptual-Machines/magda-core
 
-⭐ 291 · C++ · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Conceptual-Machines/magda-core) · [官网](https://magda.land/) · 组织维护 · 中文 README
+⭐ 291 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Conceptual-Machines/magda-core) · [官网](https://magda.land/) · 组织维护 · 中文 README
 
 **从底层集成 AI 的开源数字音频工作站（DAW）**
 

@@ -1,6 +1,6 @@
 # yunionio/cloudpods
 
-⭐ 2,982 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/yunionio/cloudpods) · [官网](https://www.cloudpods.org) · 组织维护 · 中文 README
+⭐ 2,982 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yunionio/cloudpods) · [官网](https://www.cloudpods.org) · 组织维护 · 中文 README
 
 **多云统一管理平台，含 LLM 推理与 AI 应用管理**
 

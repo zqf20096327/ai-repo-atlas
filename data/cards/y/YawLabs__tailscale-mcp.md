@@ -1,6 +1,6 @@
 # YawLabs/tailscale-mcp
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
 
 **让 AI 助手通过 MCP 管理 Tailscale 网络的 MCP server**
 

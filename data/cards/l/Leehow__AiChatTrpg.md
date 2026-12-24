@@ -1,6 +1,6 @@
 # Leehow/AiChatTrpg
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/Leehow/AiChatTrpg) · [官网](https://aichattrpg.com) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/Leehow/AiChatTrpg) · [官网](https://aichattrpg.com) · 个人维护 · 中文 README
 
 **面向 TRPG 玩家的开源 AI 游戏主持人，本地自托管运行**
 

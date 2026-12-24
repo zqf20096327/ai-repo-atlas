@@ -1,6 +1,6 @@
 # WSL043/DSH-Portable
 
-⭐ 129 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护 · 中文 README
+⭐ 128 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/WSL043/DSH-Portable) · [官网](https://wsl043.github.io/DSH-Portable/) · 个人维护 · 中文 README
 
 **DeepSeek Harness 桌面应用的便携分发：数据随文件夹迁移**
 

@@ -1,10 +1,10 @@
 # kaishi00/hermes-conduit
 
-⭐ 929 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
+⭐ 934 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kaishi00/hermes-conduit) · [官网](https://hermesconduit.app) · 个人维护
 
-**自托管 Hermes Agent 的 iOS/macOS 原生客户端应用**
+**为自托管 Hermes Agent 提供的原生 iOS/Apple Watch 客户端**
 
-原生 SwiftUI 编写的 iPhone、iPad 与 Apple Watch 应用，用于连接用户自托管的 Hermes Agent 仪表盘；登录后同步会话、profiles、bots、工具与定时任务，并与桌面版共享同一数据库。提供流式 Markdown/代码/数学/Mermaid 渲染、工具调用步骤展示、diff 审查卡片、文件与 Artifacts 浏览、Live Pages、项目与聊天分类，以及基于 Gemini Live、Qwen Live、GPT-Live、Grok Live 或本地语音服务器的实时语音通话、CallKit 来电与 CarPlay/Watch 通话。通知、实时语音等扩展功能需在主机上安装配套的 Notifier 插件。
+Conduit 是面向 iPhone、iPad 与 Apple Watch 的原生 SwiftUI 客户端，连接用户自托管的 Hermes Agent 仪表盘，同步会话、配置、机器人、工具与定时任务，并与桌面版共享同一数据库。提供流式 Markdown 回复、Mermaid 图表、diff 与审阅卡片、文件浏览器、Artifacts 管理等功能；语音部分支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 及本地语音服务器。通知、实时语音、Watch 通话等手机功能需在主机安装免费的 Notifier 插件。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 登录自托管 Hermes 仪表盘，与桌面版共享同一会话数据库
-- 支持 Gemini Live/Qwen Live/GPT-Live/Grok Live/本地语音服务器的实时通话与插话
-- 渲染工具调用、diff 审查卡片、HTML 预览页与 Live Pages
-- Apple Watch 独立通话、CarPlay、Siri 与 CallKit 来电审批
+- 连接自托管 Hermes 仪表盘，会话与桌面端同一数据库同步
+- Live 语音通话支持 Gemini Live、Qwen Live、GPT-Live、Grok Live 与本地语音服务器
+- diff/审阅卡片、Live Pages、Artifacts 与项目文件夹管理
+- Apple Watch 独立通话、CarPlay、Siri 与 Shortcuts 集成
 
 ## 适用场景
 
-- 在手机和手表上与自托管 Hermes Agent 对话和审批命令
-- 用车载 CarPlay 或 Watch 进行语音通话并听取任务结果
-- 在移动端浏览、编辑 Agent 产出的文件与 Live Pages
-- 通过语音启动、查询和取消 Hermes 定时任务
+- 在 iPhone/Watch 上随时与自托管的 Hermes Agent 对话和审批命令
+- 手机与桌面之间续接同一会话并同步已读状态
+- 通过语音在车内或手腕上查询任务结果与收件箱报告
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `62b9ea71077f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d056c8d7aa29` · [字段定义](../../DATASET.md)*

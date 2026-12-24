@@ -1,6 +1,6 @@
 # gpustack/genie
 
-⭐ 10 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gpustack/genie) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gpustack/genie) · 组织维护
 
 **面向 Apple Silicon 编程 Agent 的本地 LLM 推理引擎**
 

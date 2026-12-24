@@ -1,6 +1,6 @@
 # fastmachinelearning/hls4ml-tutorial
 
-⭐ 459 · Jupyter Notebook · 推送 2026-12-21 · [GitHub](https://github.com/fastmachinelearning/hls4ml-tutorial) · [官网](http://fastmachinelearning.org/hls4ml-tutorial/) · 组织维护
+⭐ 459 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/fastmachinelearning/hls4ml-tutorial) · [官网](http://fastmachinelearning.org/hls4ml-tutorial/) · 组织维护
 
 **hls4ml 的教程笔记本：教用户把 ML 模型部署到 FPGA**
 

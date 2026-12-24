@@ -1,6 +1,6 @@
 # pearjelly/deep-blend
 
-⭐ 94 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
+⭐ 94 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pearjelly/deep-blend) · [官网](https://github.com/pearjelly/deep-blend#quick-start) · 组织维护 · 中文 README
 
 **在 DeepSeek Harness 内创建与迭代 Blender 产品场景的插件**
 

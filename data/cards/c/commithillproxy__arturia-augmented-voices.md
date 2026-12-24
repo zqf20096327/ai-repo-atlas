@@ -1,6 +1,6 @@
 # commithillproxy/arturia-augmented-voices
 
-⭐ 392 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/commithillproxy/arturia-augmented-voices) · [官网](https://commithillproxy.github.io/arturia-augmented-voices/) · 个人维护
+⭐ 392 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/commithillproxy/arturia-augmented-voices) · [官网](https://commithillproxy.github.io/arturia-augmented-voices/) · 个人维护
 
 **Arturia Augmented Voices 插件的 Windows 参考页与安装指南**
 

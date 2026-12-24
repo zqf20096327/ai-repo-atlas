@@ -1,6 +1,6 @@
 # decolua/9router
 
-⭐ 33,640 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 组织维护
+⭐ 33,656 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/decolua/9router) · [官网](https://9router.com) · 组织维护
 
 **AI 编程 CLI 的路由网关：接入 40+ 提供商并自动降级省 token**
 

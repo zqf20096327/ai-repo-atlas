@@ -1,6 +1,6 @@
 # membaseai/membase
 
-⭐ 222 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
+⭐ 221 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/membaseai/membase) · [官网](https://membase.com) · 组织维护
 
 **为 AI agent 提供统一记忆层的 SDK、CLI 与 MCP server**
 

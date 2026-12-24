@@ -1,6 +1,6 @@
 # Gentleman-Programming/gentle-ai
 
-⭐ 10,098 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Gentleman-Programming/gentle-ai) · [官网](https://gentlemanprogramming.com/gentle-ai/) · 组织维护
+⭐ 10,107 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gentleman-Programming/gentle-ai) · [官网](https://gentlemanprogramming.com/gentle-ai/) · 组织维护
 
 **为已有 AI 编码 agent 配置记忆、工作流与审查的工具**
 

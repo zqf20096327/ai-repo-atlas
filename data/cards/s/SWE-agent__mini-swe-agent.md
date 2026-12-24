@@ -1,6 +1,6 @@
 # SWE-agent/mini-swe-agent
 
-⭐ 10,831 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SWE-agent/mini-swe-agent) · [官网](https://mini-swe-agent.com) · 组织维护
+⭐ 10,870 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SWE-agent/mini-swe-agent) · [官网](https://mini-swe-agent.com) · 组织维护
 
 **约100行代码的命令行编码 agent，用于解决 GitHub issue**
 

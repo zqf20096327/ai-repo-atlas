@@ -1,6 +1,6 @@
 # RYOITABASHI/Shelly
 
-⭐ 79 · TypeScript · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/RYOITABASHI/Shelly) · [官网](https://ryoitabashi.github.io/) · 个人维护
+⭐ 80 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/RYOITABASHI/Shelly) · [官网](https://ryoitabashi.github.io/) · 个人维护
 
 **Android 端 AI 终端与 agent 运行时，带审批门**
 

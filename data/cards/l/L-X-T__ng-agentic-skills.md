@@ -1,6 +1,6 @@
 # L-X-T/ng-agentic-skills
 
-⭐ 15 · Markdown · MIT · 推送 2026-12-03 · [GitHub](https://github.com/L-X-T/ng-agentic-skills) · [官网](https://agentic-software.io/blog/ae-skills) · 个人维护
+⭐ 16 · Markdown · MIT · 推送 2026-12-03 · [GitHub](https://github.com/L-X-T/ng-agentic-skills) · [官网](https://agentic-software.io/blog/ae-skills) · 个人维护
 
 **面向 Angular 开发的 AI agent 技能库，附博客系列配套**
 

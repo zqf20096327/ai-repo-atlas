@@ -1,6 +1,6 @@
 # ooples/token-optimizer-mcp
 
-⭐ 614 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ooples/token-optimizer-mcp) · [官网](https://www.npmjs.com/package/@ooples/token-optimizer-mcp) · 个人维护
+⭐ 615 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ooples/token-optimizer-mcp) · [官网](https://www.npmjs.com/package/@ooples/token-optimizer-mcp) · 个人维护
 
 **降低 AI 编码代理 token 开销的 MCP 工具集**
 

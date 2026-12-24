@@ -1,6 +1,6 @@
 # ChrisW09/Python-for-AI-Driven-Automation
 
-⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 组织维护
+⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 组织维护
 
 **面向自学者从 Python 入门到落地 AI 自动化的实战课程**
 

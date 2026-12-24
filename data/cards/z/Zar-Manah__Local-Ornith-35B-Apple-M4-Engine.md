@@ -1,6 +1,6 @@
 # Zar-Manah/Local-Ornith-35B-Apple-M4-Engine
 
-⭐ 3 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Zar-Manah/Local-Ornith-35B-Apple-M4-Engine) · 个人维护
 
 **在16GB Apple M4/M5上本地运行35B MoE模型的推理引擎**
 

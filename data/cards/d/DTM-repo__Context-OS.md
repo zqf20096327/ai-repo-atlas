@@ -1,6 +1,6 @@
 # DTM-repo/Context-OS
 
-⭐ 14 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/DTM-repo/Context-OS) · [官网](https://readthemanifest.net) · 个人维护
+⭐ 15 · Shell · MIT · 推送 2026-09-30 · [GitHub](https://github.com/DTM-repo/Context-OS) · [官网](https://readthemanifest.net) · 个人维护
 
 **为 AI 代理提供可移植的 Markdown 上下文与加载规则**
 

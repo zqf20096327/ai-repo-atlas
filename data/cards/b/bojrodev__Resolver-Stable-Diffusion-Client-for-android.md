@@ -1,6 +1,6 @@
 # bojrodev/Resolver-Stable-Diffusion-Client-for-android
 
-⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
+⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
 
 **安卓端 Stable Diffusion 生成客户端，连接 Forge/ComfyUI 后台**
 

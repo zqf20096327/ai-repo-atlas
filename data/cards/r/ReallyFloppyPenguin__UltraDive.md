@@ -1,6 +1,6 @@
 # ReallyFloppyPenguin/UltraDive
 
-⭐ 6 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ReallyFloppyPenguin/UltraDive) · [官网](https://reallyfloppypenguin.github.io/UltraDive/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ReallyFloppyPenguin/UltraDive) · [官网](https://reallyfloppypenguin.github.io/UltraDive/) · 个人维护
 
 **开源桌面 computer-use AI agent：语音或文字指挥它替你点击输入**
 

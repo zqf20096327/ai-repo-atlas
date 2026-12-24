@@ -1,6 +1,6 @@
 # kargnas/skills
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kargnas/skills) · [官网](https://kargn.as) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kargnas/skills) · [官网](https://kargn.as) · 个人维护
 
 **供 Claude Code/Codex/OpenCode 使用的个人 Agent 技能集合**
 

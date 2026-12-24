@@ -1,6 +1,6 @@
 # metareflection/guardians
 
-⭐ 167 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/metareflection/guardians) · 个人维护
+⭐ 168 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/metareflection/guardians) · 个人维护
 
 **AI agent 工作流的形式化验证框架：静态检查后再执行**
 

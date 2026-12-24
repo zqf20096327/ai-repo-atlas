@@ -1,6 +1,6 @@
 # danielkov/agentkit
 
-⭐ 12 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/danielkov/agentkit) · [官网](https://danielkov.github.io/agentkit/) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/danielkov/agentkit) · [官网](https://danielkov.github.io/agentkit/) · 个人维护
 
 **Rust 的 LLM agent 应用构建工具包：编码代理、CLI 助手、多代理工具**
 

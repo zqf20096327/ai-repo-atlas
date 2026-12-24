@@ -1,6 +1,6 @@
 # modelpath-dev/Distill
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/modelpath-dev/Distill) · [官网](https://github.com/modelpath-dev/Distill/discussions/23) · 组织维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/modelpath-dev/Distill) · [官网](https://github.com/modelpath-dev/Distill/discussions/23) · 组织维护
 
 **在 Mac 上蒸馏小模型接管你重复交给 Claude/GPT 的任务**
 

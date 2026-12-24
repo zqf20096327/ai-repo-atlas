@@ -1,6 +1,6 @@
 # voidless-03/one-for-all
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/voidless-03/one-for-all) · [官网](https://ofa.ergaton.com) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/voidless-03/one-for-all) · [官网](https://ofa.ergaton.com) · 组织维护
 
 **面向开发者的零输出token多模态System-One推理引擎**
 

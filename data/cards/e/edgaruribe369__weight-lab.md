@@ -1,6 +1,6 @@
 # edgaruribe369/weight-lab
 
-⭐ 4 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/edgaruribe369/weight-lab) · [官网](https://edgaruribe369.github.io/weight-lab/) · 个人维护
+⭐ 5 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/edgaruribe369/weight-lab) · [官网](https://edgaruribe369.github.io/weight-lab/) · 个人维护
 
 **个人研究者记录的模型权重合并/压缩/修复工具与小型定理集合**
 

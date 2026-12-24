@@ -1,6 +1,6 @@
 # allswebtech/trouteai
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/allswebtech/trouteai) · [官网](https://www.allsweb.com/trouteai) · 个人维护
 
 **自托管 AI 网关：一个兼容 OpenAI/Anthropic 的 API 接入多提供商**
 

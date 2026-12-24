@@ -1,6 +1,6 @@
 # XimilalaXiang/DeLive
 
-⭐ 262 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
+⭐ 263 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/XimilalaXiang/DeLive) · [官网](https://delive.me) · 个人维护 · 中文 README
 
 **系统音频实时转录与 AI 复核的本地优先桌面工作区**
 

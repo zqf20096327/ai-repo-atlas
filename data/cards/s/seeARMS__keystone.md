@@ -1,6 +1,6 @@
 # seeARMS/keystone
 
-⭐ 1,657 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
+⭐ 1,716 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/seeARMS/keystone) · [官网](https://keystone.armstr.ng) · 个人维护
 
 **为 UniFi Protect 提供虚拟 AI Key/AI Port 的本地模型软件**
 

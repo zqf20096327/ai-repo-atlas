@@ -1,6 +1,6 @@
 # robzilla1738/aux-browser
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/robzilla1738/aux-browser) · [官网](https://withaux.com) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/robzilla1738/aux-browser) · [官网](https://withaux.com) · 个人维护
 
 **面向 Apple silicon Mac 的 Chromium 浏览器，内置侧栏 AI agent**
 

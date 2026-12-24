@@ -1,6 +1,6 @@
 # datalayer/jupyter-mcp-server
 
-⭐ 1,350 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/datalayer/jupyter-mcp-server) · [官网](https://jupyter-mcp-server.datalayer.tech) · 组织维护
+⭐ 1,351 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/datalayer/jupyter-mcp-server) · [官网](https://jupyter-mcp-server.datalayer.tech) · 组织维护
 
 **让 AI agent 实时连接和管理 Jupyter Notebook 的 MCP 服务器**
 

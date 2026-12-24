@@ -1,6 +1,6 @@
 # prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark
 
-⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上运行 NemoChonk 95B 的部署配方**
 

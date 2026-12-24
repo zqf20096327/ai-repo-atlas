@@ -1,6 +1,6 @@
 # awoaCrim/AnonHub
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/awoaCrim/AnonHub) · 个人维护 · 中文 README
 
 **自托管个人 AI 助手：角色扮演+群聊 Bot 一体化**
 

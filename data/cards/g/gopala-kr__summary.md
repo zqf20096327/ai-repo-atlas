@@ -1,6 +1,6 @@
 # gopala-kr/summary
 
-⭐ 185 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gopala-kr/summary) · 个人维护
+⭐ 186 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gopala-kr/summary) · 个人维护
 
 **个人深度学习论文阅读摘要清单（2017-2019 按周/月组织）**
 

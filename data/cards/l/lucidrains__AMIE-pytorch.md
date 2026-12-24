@@ -1,6 +1,6 @@
 # lucidrains/AMIE-pytorch
 
-⭐ 80 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/AMIE-pytorch) · 个人维护
+⭐ 81 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/AMIE-pytorch) · 个人维护
 
 **复现 Google DeepMind AMIE 对话式诊断 AI 框架的 PyTorch 实现**
 

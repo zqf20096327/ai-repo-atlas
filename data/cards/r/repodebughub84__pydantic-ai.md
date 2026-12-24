@@ -1,6 +1,6 @@
 # repodebughub84/pydantic-ai
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/repodebughub84/pydantic-ai) · [官网](https://repodebughub84.github.io/pydantic-ai/) · 组织维护
+⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/repodebughub84/pydantic-ai) · [官网](https://repodebughub84.github.io/pydantic-ai/) · 组织维护
 
 **为开发者构建类型安全结构化输出的 Python agent 框架**
 

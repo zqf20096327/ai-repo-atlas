@@ -1,6 +1,6 @@
 # BuilderIO/agent-native
 
-⭐ 7,888 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BuilderIO/agent-native) · [官网](https://www.agent-native.com) · 组织维护
+⭐ 7,889 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BuilderIO/agent-native) · [官网](https://www.agent-native.com) · 组织维护
 
 **供开发者构建人与 agent 共用工具的应用框架及桌面应用商店**
 

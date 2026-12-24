@@ -1,6 +1,6 @@
 # AmberWandDiscover/ai-skill
 
-⭐ 22 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/AmberWandDiscover/ai-skill) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 学习平台：辅助个人学习新技能与追踪进度**
 

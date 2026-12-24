@@ -1,6 +1,6 @@
 # hermez-agency/ponos
 
-⭐ 101 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
+⭐ 100 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
 
 **在本地看板上用 Claude Code 跑工单，产出 PR、文稿或发布**
 

@@ -1,10 +1,10 @@
 # lemonade-sdk/lemonade
 
-⭐ 6,509 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
+⭐ 6,517 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
 
-**本地 AI 服务器：让用户在 GPU/NPU 上发现并运行本地 LLM 应用**
+**本地 AI 服务器：在用户 GPU/NPU 上运行 LLM 与多模态模型**
 
-以本地服务器形式提供与云 API 对等的能力：Lemonade Server 通过 OpenAI、Anthropic、Ollama 兼容 API 供数百个应用接入，Embeddable Lemonade 则以可嵌入二进制形式打包进应用。支持文本生成、语音识别/合成、音频、图像与 3D 生成等多模态，模型格式覆盖 GGUF、FLM、ONNX，可从 Hugging Face/ModelScope 拉取。提供 CLI（run/pull/alias/backends）、模型别名主备切换与实验性云卸载路由。安装覆盖 Windows/Linux/macOS/Docker/源码，含 iOS/Android 客户端。
+Lemonade 提供两种形态：Lemonade Server 以本地服务形式提供与云 API 相同的接口（OpenAI、Anthropic、Ollama 兼容 API，默认端口 13305），供数百款应用接入；Embeddable Lemonade 是可打包进应用的便携二进制。支持文本生成、语音识别、TTS、图像/音频/3D 生成与文本分类，模型管理器支持 GGUF、FLM、ONNX 格式，可从 Hugging Face 与 ModelScope 拉取。提供 Windows/Linux/macOS/Docker 安装途径及 iOS/Android 移动端。由社区维护，AMD 赞助，针对 Ryzen AI、Radeon 等平台提供优化。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 以 OpenAI/Anthropic/Ollama 兼容 API 提供本地推理服务（端口 localhost:13305/v1）
-- 支持 GGUF/FLM/ONNX 格式及文本、语音、图像、3D 多模态生成
-- CPU/GPU/NPU 多后端引擎矩阵，含 AMD Ryzen AI、Radeon、Strix Halo 优化
-- 提供 CLI、模型别名主备切换与实验性 OpenAI 兼容云卸载
+- 通过 OpenAI/Anthropic/Ollama 兼容 API 供数百款应用连接
+- 支持 GGUF/FLM/ONNX 模型及 whisper、stable diffusion 等多模态模型
+- 覆盖 CPU、GPU（CUDA/ROCm/Vulkan/Metal/SYL）与 XDNA2 NPU 的多后端矩阵
+- 模型别名管理与主备切换（active-standby failover）
 
 ## 适用场景
 
-- 在自己的 PC 上以本地方式运行聊天、代码、语音与图像生成模型
-- 让 Anyth­ngLLM、Open WebUI、Dify 等应用接入本地模型服务
-- 将本地 AI 能力打包嵌入自己的应用程序
-- 在 AMD NPU/GPU 设备上运行针对本地硬件优化的推理
+- 在自己的 PC 上本地运行聊天、编程、语音与图像生成模型
+- 为应用打包嵌入式的本地 AI 运行时
+- 把 Claude Code、Open WebUI、Dify 等应用连接到本地模型服务
+- 在本地与云服务商之间混合路由请求
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L24: Lemonade is the local AI server that gives you the same capabilities as cloud APIs, except 100% free and private. U
 > L28: * **Lemonade Server** installs a service you can connect to hundreds of great apps using standard OpenAI, Anthropic
-> L31: *This project is built by the community for every PC, with optimizations by AMD engineers to get the most from Ryze
-> L463: This is a community project with many maintainers, please see the maintainers list here to see their subject areas
+> L120: Lemonade supports multiple inference engines for LLM, speech, TTS, and image generation, and each has its own back
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6d71b008f883` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5a5223a4d367` · [字段定义](../../DATASET.md)*

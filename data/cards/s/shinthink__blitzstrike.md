@@ -1,6 +1,6 @@
 # shinthink/blitzstrike
 
-⭐ 565 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
+⭐ 565 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
 
 **面向 MCP agent 的渗透测试方法论工具带：侦察-分析-验证三阶段审计**
 

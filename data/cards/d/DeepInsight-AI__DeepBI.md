@@ -1,6 +1,6 @@
 # DeepInsight-AI/DeepBI
 
-⭐ 2,384 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/DeepInsight-AI/DeepBI) · [官网](https://www.deepbi.com/) · 组织维护 · 中文 README
+⭐ 2,383 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/DeepInsight-AI/DeepBI) · [官网](https://www.deepbi.com/) · 组织维护 · 中文 README
 
 **面向数据决策者的对话式 AI 数据分析（BI）平台**
 

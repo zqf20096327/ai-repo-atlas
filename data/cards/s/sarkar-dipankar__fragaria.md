@@ -1,6 +1,6 @@
 # sarkar-dipankar/fragaria
 
-⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sarkar-dipankar/fragaria) · [官网](https://pypi.org/project/fragaria/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sarkar-dipankar/fragaria) · [官网](https://pypi.org/project/fragaria/) · 组织维护
 
 **开发者可用的 CoT 推理 API 库：多 LLM 提供商+RL 路径选择**
 

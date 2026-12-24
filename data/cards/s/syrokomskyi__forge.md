@@ -1,6 +1,6 @@
 # syrokomskyi/forge
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
 
 **为 AI 辅助开发提供仓库内治理机制与 CLI 的平台**
 

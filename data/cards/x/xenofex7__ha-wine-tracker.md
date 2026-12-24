@@ -1,6 +1,6 @@
 # xenofex7/ha-wine-tracker
 
-⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xenofex7/ha-wine-tracker) · [官网](https://xenofex7.github.io/ha-wine-tracker/) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xenofex7/ha-wine-tracker) · [官网](https://xenofex7.github.io/ha-wine-tracker/) · 个人维护
 
 **酒窖管理器：AI 标签识别、Vivino 检索、适饮期与统计**
 

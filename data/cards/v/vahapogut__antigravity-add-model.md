@@ -1,6 +1,6 @@
 # vahapogut/antigravity-add-model
 
-⭐ 357 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护 · 中文 README
+⭐ 361 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/vahapogut/antigravity-add-model) · [官网](https://ipeclabs.com) · 个人维护 · 中文 README
 
 **让 Antigravity 接入自定义 LLM 提供商的代理补丁**
 

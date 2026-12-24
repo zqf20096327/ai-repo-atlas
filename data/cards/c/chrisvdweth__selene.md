@@ -1,6 +1,6 @@
 # chrisvdweth/selene
 
-⭐ 275 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/chrisvdweth/selene) · 组织维护
+⭐ 277 · Jupyter Notebook · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/chrisvdweth/selene) · 组织维护
 
 **面向 AI 等主题的开放交互式学习教科书平台（Jupyter 笔记本集）**
 

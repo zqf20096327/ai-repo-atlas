@@ -1,6 +1,6 @@
 # worldbench/VideoLucy
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/worldbench/VideoLucy) · [官网](https://videolucy.github.io) · 组织维护 · 中文 README
+⭐ 71 · Python · Apache-2.0 · 推送 2026-02-10 · [GitHub](https://github.com/worldbench/VideoLucy) · [官网](https://videolucy.github.io) · 组织维护 · 中文 README
 
 **长视频理解的深记忆回溯框架，附 EgoMem 评测基准**
 

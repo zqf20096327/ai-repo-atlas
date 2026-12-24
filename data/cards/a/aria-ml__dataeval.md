@@ -1,6 +1,6 @@
 # aria-ml/dataeval
 
-⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aria-ml/dataeval) · [官网](https://dataeval.readthedocs.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aria-ml/dataeval) · [官网](https://dataeval.readthedocs.io) · 组织维护
 
 **面向 AI 从业者的数据质量与偏移分析 Python 库**
 

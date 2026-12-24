@@ -1,6 +1,6 @@
 # Carlox2777/desktop-control-mcp
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Carlox2777/desktop-control-mcp) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Carlox2777/desktop-control-mcp) · 个人维护
 
 **Windows 桌面控制 MCP 服务器：让 AI agent 操控鼠标键盘与屏幕**
 

@@ -1,6 +1,6 @@
 # Minglink/Writer
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Minglink/Writer) · [官网](https://github.com/Minglink/Writer/releases/latest) · 个人维护 · 中文 README
+⭐ 28 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Minglink/Writer) · [官网](https://github.com/Minglink/Writer/releases/latest) · 个人维护 · 中文 README
 
 **面向网文长篇作者的本地优先 AI 写作 Agent 工作台**
 

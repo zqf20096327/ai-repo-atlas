@@ -1,6 +1,6 @@
 # aktor-lab/weight-xray
 
-⭐ 91 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aktor-lab/weight-xray) · [官网](https://aktorlab.com) · 组织维护
+⭐ 93 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aktor-lab/weight-xray) · [官网](https://aktorlab.com) · 组织维护
 
 **开源权重 LLM 的死神经元扫描与无损剪枝工具，无需下载完整分片**
 

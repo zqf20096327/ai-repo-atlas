@@ -1,6 +1,6 @@
 # mikael447/uncensored-chatbot
 
-⭐ 56 · 推送 2026-12-21 · [GitHub](https://github.com/mikael447/uncensored-chatbot) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向需要无审查输出的用户托管 abliterated 模型的 API**
 

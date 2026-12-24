@@ -1,6 +1,6 @@
 # phantomyard/phantombot
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/phantomyard/phantombot) · [官网](https://phantombot.bot/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/phantomyard/phantombot) · [官网](https://phantombot.bot/) · 组织维护
 
 **本地优先的终端/聊天/编辑器持久 AI 人格代理**
 

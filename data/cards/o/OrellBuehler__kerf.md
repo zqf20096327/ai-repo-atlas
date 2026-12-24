@@ -1,6 +1,6 @@
 # OrellBuehler/kerf
 
-⭐ 19 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
+⭐ 19 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OrellBuehler/kerf) · [官网](https://orellbuehler.github.io/kerf/) · 个人维护
 
 **给剪辑者与 AI Agent 用的非破坏性视频/音频编辑器**
 

@@ -1,6 +1,6 @@
 # xiweicheng/ai-helper
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
 
 **让大模型直接操作网页的开源浏览器插件**
 

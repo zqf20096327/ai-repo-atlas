@@ -1,10 +1,10 @@
 # openclaw/clawsweeper
 
-⭐ 2,010 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,012 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
-**OpenClaw 仓库的 AI 审查机器人：每周扫描 issue/PR 并给出关闭建议**
+**OpenClaw 仓库的周检 review bot：扫描 issue/PR 并给出关闭建议**
 
-面向 OpenClaw 系列仓库的保守型审查机器人，定时与事件驱动地扫描开放的 issue 和 PR，生成含判定、证据与维护者评论草稿的持久化审查记录，同步单一可编辑的公开评论。关闭操作需通过确定性安全门（标签、维护者署名、快照漂移、仓库规则等多重校验），仅在明确的白名单场景下提议关闭。支持维护者评论命令（review/explain/stop）、咨询性标签投影，状态存储于 Cloudflare Durable Object 与 R2，另有实时仪表盘。
+面向 OpenClaw 系仓库运行的自动化评审机器人：按周调度扫描开放 issue 与 PR，结合链接上下文生成含决策、证据与建议评论的评审记录，经确定性安全门控后才执行关闭或评论；评审记录持久化到 Cloudflare Durable Object 与 R2，并提供只读仪表盘与 triage 页面。维护者可通过 @clawsweeper 命令请求评审、解释或停止处理，Codex 参与生成结构化决策包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 定时+事件驱动的 issue/PR 审查，输出含证据与决策包的结构化记录
-- 确定性安全门：apply 前重取 GitHub 状态并校验标签、署名、漂移与仓库规则
-- 仅白名单场景可提议关闭（已实现/不可复现/重复/废弃等 11 类）
-- Cloudflare Durable Object + R2 状态存储与实时仪表盘
+- 每周调度扫描 open issue/PR 并产出含证据的评审记录
+- 确定性安全门控限制仅高置信场景可提议关闭
+- Cloudflare Durable Object + R2 持久化与只读仪表盘
+- @clawsweeper review/re-review/explain/stop 命令交互
 
 ## 适用场景
 
-- 大型开源仓库的 issue/PR 积压定期分类与关闭建议
-- 维护者通过 @clawsweeper 命令触发单项复审或获取结论摘要
-- 为 issue 打咨询性标签便于项目视图筛选
+- 自动清理长期无人处理的仓库积压 issue/PR
+- 为维护者过滤和分类 issue 打建议性标签
+- 通过评论命令按需触发单项评审
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: ClawSweeper is the conservative review bot for OpenClaw repositories. It keeps
-> L25: Scheduled runs scan open issues and pull requests, while target repositories can
-> L113: ClawSweeper may propose a close only when the item is clearly one of these:
+> L82: Apply and artifact replay also maintain Codex-authored decision packet JSON at
+> L84: maintainer ruling. Codex supplies the exact question, rationale, options,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `2962dfce477e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `bbae294948d5` · [字段定义](../../DATASET.md)*

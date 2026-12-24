@@ -1,6 +1,6 @@
 # ApiMartAI/best-gpt-image-2-prompts
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-04-22 · [GitHub](https://github.com/ApiMartAI/best-gpt-image-2-prompts) · [官网](https://apimart.ai) · 组织维护 · 中文 README
+⭐ 61 · Python · NOASSERTION · 推送 2026-04-22 · [GitHub](https://github.com/ApiMartAI/best-gpt-image-2-prompts) · [官网](https://apimart.ai) · 组织维护 · 中文 README
 
 **GPT-Image-2 提示词策展画廊（107 例，5 类）**
 

@@ -1,6 +1,6 @@
 # ken2425pm/mi-scream
 
-⭐ 9 · Cuda · MIT · 推送 2026-12-14 · [GitHub](https://github.com/ken2425pm/mi-scream) · 个人维护
+⭐ 10 · Cuda · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ken2425pm/mi-scream) · 个人维护
 
 **在 AMD MI-25/MI-50 旧卡上运行 MoE 大模型的双卡分片推理引擎**
 

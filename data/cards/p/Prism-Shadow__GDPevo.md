@@ -1,6 +1,6 @@
 # Prism-Shadow/GDPevo
 
-⭐ 129 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Prism-Shadow/GDPevo) · [官网](https://prism-shadow.github.io/GDPevo/) · 组织维护 · 中文 README
+⭐ 128 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Prism-Shadow/GDPevo) · [官网](https://prism-shadow.github.io/GDPevo/) · 组织维护 · 中文 README
 
 **评测 agent 自进化能力的真实业务任务基准（240 任务）**
 

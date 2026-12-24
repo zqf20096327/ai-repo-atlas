@@ -1,6 +1,6 @@
 # BESSER-PEARL/BESSER-Skills
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/BESSER-PEARL/BESSER-Skills) · [官网](https://besser.readthedocs.io) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/BESSER-PEARL/BESSER-Skills) · [官网](https://besser.readthedocs.io) · 组织维护
 
 **给 AI 编程代理注入 BESSER 建模知识的技能包**
 

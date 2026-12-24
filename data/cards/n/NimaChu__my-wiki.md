@@ -1,6 +1,6 @@
 # NimaChu/my-wiki
 
-⭐ 131 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NimaChu/my-wiki) · [官网](https://www.npmjs.com/package/my-wiki-skill) · 个人维护 · 中文 README
+⭐ 132 · JavaScript · MIT · 推送 2026-12-05 · [GitHub](https://github.com/NimaChu/my-wiki) · [官网](https://www.npmjs.com/package/my-wiki-skill) · 个人维护 · 中文 README
 
 **AI Agent 维护的本地优先知识库，问答结论可溯源到原文**
 

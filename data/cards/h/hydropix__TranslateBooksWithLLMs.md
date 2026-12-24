@@ -1,6 +1,6 @@
 # hydropix/TranslateBooksWithLLMs
 
-⭐ 2,741 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hydropix/TranslateBooksWithLLMs) · [官网](https://github.com/hydropix/TranslateBooksWithLLMs/wiki) · 个人维护
+⭐ 2,781 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/hydropix/TranslateBooksWithLLMs) · [官网](https://github.com/hydropix/TranslateBooksWithLLMs/wiki) · 个人维护
 
 **用 LLM 翻译整本书籍与文档的桌面/CLI 工具，保留格式、可断点续译**
 

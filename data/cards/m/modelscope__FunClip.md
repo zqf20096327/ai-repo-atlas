@@ -1,6 +1,6 @@
 # modelscope/FunClip
 
-⭐ 6,731 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
+⭐ 6,733 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/modelscope/FunClip) · [官网](https://huggingface.co/spaces/FunAudioLLM/FunClip) · 组织维护 · 中文 README
 
 **本地部署的语音识别视频剪辑工具：选文本或说话人即可出片段**
 

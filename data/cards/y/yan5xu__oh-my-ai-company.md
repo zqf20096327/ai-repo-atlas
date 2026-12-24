@@ -1,6 +1,6 @@
 # yan5xu/oh-my-ai-company
 
-⭐ 86 · TypeScript · 推送 2026-08-04 · [GitHub](https://github.com/yan5xu/oh-my-ai-company) · 个人维护 · 中文 README
+⭐ 85 · TypeScript · 推送 2026-08-04 · [GitHub](https://github.com/yan5xu/oh-my-ai-company) · 个人维护 · 中文 README
 
 **AI 公司研究图谱库：结构化沉淀公司、投资人与增长信号**
 

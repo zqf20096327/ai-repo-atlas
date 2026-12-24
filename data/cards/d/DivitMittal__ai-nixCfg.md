@@ -1,6 +1,6 @@
 # DivitMittal/ai-nixCfg
 
-⭐ 23 · Nix · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/DivitMittal/ai-nixCfg) · [官网](https://deepwiki.com/DivitMittal/ai-nixCfg) · 个人维护
+⭐ 23 · Nix · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/ai-nixCfg) · [官网](https://deepwiki.com/DivitMittal/ai-nixCfg) · 个人维护
 
 **为 AI 编码助手提供 Nix home-manager 声明式配置模块**
 

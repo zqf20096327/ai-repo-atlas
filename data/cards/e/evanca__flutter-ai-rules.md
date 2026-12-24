@@ -1,6 +1,6 @@
 # evanca/flutter-ai-rules
 
-⭐ 685 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/evanca/flutter-ai-rules) · 个人维护
+⭐ 686 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/evanca/flutter-ai-rules) · 个人维护
 
 **为 AI 编码 agent 提供 36 个 Flutter/Dart 技能与规则集**
 

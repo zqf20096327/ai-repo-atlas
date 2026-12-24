@@ -1,6 +1,6 @@
 # wochenlong/lora-scripts-next
 
-⭐ 298 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · 个人维护 · 中文 README
+⭐ 301 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · 个人维护 · 中文 README
 
 **给游戏角色与画风创作者的一站式本地 LoRA 训练工作台**
 

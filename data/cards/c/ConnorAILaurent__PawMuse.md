@@ -1,6 +1,6 @@
 # ConnorAILaurent/PawMuse
 
-⭐ 144 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 个人维护 · 中文 README
+⭐ 300 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 个人维护 · 中文 README
 
 **面向个人用户的桌面 3D AI 伴宠应用**
 

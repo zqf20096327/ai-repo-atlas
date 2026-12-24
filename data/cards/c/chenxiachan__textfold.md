@@ -1,6 +1,6 @@
 # chenxiachan/textfold
 
-⭐ 1,749 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护
+⭐ 1,755 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chenxiachan/textfold) · [官网](https://chenxiachan.github.io/textfold/) · 个人维护
 
 **把论文/网页/文件折叠成五级细读度的本地阅读工具**
 

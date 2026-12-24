@@ -1,6 +1,6 @@
 # 0xShug0/audio.cpp
 
-⭐ 4,993 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
+⭐ 5,123 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
 
 **纯 C++ 音频模型本地推理引擎，覆盖 TTS/ASR/音乐生成等**
 

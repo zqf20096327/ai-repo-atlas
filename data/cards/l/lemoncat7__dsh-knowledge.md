@@ -1,6 +1,6 @@
 # lemoncat7/dsh-knowledge
 
-⭐ 34 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/lemoncat7/dsh-knowledge) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lemoncat7/dsh-knowledge) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供知识库、笔记与工作日报的插件**
 

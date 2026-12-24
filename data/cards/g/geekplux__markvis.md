@@ -1,6 +1,6 @@
 # geekplux/markvis
 
-⭐ 1,600 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/geekplux/markvis) · [官网](https://markvis.js.org/) · 个人维护
+⭐ 1,601 · TypeScript · MIT · 推送 2026-10-26 · [GitHub](https://github.com/geekplux/markvis) · [官网](https://markvis.js.org/) · 个人维护
 
 **在 Markdown 中以文本块绘制图表的渲染库**
 

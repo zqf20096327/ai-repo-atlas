@@ -1,6 +1,6 @@
 # None9527/NofyAgents
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
 **面向自主 AI Agent 的 Rust 微内核运行时种子**
 

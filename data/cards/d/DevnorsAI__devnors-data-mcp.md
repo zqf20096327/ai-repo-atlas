@@ -1,6 +1,6 @@
 # DevnorsAI/devnors-data-mcp
 
-⭐ 978 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
+⭐ 988 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
 
 **MCP Server：让 AI Agent 用一个 API Key 调用中国法律/企业/科研等数据**
 

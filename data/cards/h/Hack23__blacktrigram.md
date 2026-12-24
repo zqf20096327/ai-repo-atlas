@@ -1,6 +1,6 @@
 # Hack23/blacktrigram
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Hack23/blacktrigram) · [官网](https://blacktrigram.com/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Hack23/blacktrigram) · [官网](https://blacktrigram.com/) · 组织维护
 
 **韩国武道 3D 格斗模拟游戏：70 个要害点解剖定位**
 

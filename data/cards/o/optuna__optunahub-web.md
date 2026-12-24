@@ -1,6 +1,6 @@
 # optuna/optunahub-web
 
-⭐ 11 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/optuna/optunahub-web) · [官网](https://hub.optuna.org) · 组织维护
+⭐ 11 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/optuna/optunahub-web) · [官网](https://hub.optuna.org) · 组织维护
 
 **OptunaHub 黑盒优化包注册平台的前端网站**
 

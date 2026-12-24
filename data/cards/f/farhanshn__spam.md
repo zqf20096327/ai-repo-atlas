@@ -1,6 +1,6 @@
 # farhanshn/spam
 
-⭐ 116 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/farhanshn/spam) · 个人维护
+⭐ 117 · Jupyter Notebook · MIT · 推送 2026-12-10 · [GitHub](https://github.com/farhanshn/spam) · 个人维护
 
 **用 Spambase 数据集做邮件垃圾邮件分类的 ML 学习项目**
 

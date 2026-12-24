@@ -1,6 +1,6 @@
 # yyexee/ai-agents
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/ai-agents) · [官网](https://yyexee.github.io/ai-agents/) · 个人维护
+⭐ 61 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yyexee/ai-agents) · [官网](https://yyexee.github.io/ai-agents/) · 个人维护
 
 **给开发者的 agent 框架对比打分与选型 CLI 工具**
 

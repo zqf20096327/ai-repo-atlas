@@ -1,6 +1,6 @@
 # Reider85/OriaHS
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
 
 **开箱即用的 PostgreSQL+Qdrant 混合搜索后端服务**
 

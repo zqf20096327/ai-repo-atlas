@@ -1,21 +1,21 @@
 # can1357/oh-my-pi
 
-⭐ 41,867 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
+⭐ 41,934 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
 
-**给开发者的编码 agent CLI：内置 60+ 提供商与 31 个工具**
+**面向开发者的编码 agent CLI：IDE 能力内置于终端**
 
-由 Stencil Labs 维护的命令行编码 agent（Pi 的 fork），核心约 8 万行 Rust。内置 60+ 模型提供商接入、31 个工具、14 个 LSP 操作、28 个 DAP 调试操作。功能覆盖：Python/Bun 持久代码执行内核可回调 agent 工具、写入经 LSP（含 workspace/willRenameFiles 重命名）、lldb/dlv/debugpy 调试器驱动、流中正则规则注入、子代理 worktree 分发、advisor 审阅模型逐轮旁注、/collab 会话共享链接、内建 bash 5.3 引擎与 58 个 in-process 命令、/review 分级 P0-P3 评审、hashline 按内容锚点编辑、跨会话记忆（retain/learn/recall）。提供 curl 脚本、Homebrew、bun、Nix、Windows PowerShell、mise 安装途径，支持 macOS/Linux/Windows（bun ≥1.4.4）。
+由 Stencil Labs 维护的编码 agent 命令行工具（Pi 的 fork），以 TUI 形式运行。内置 31 个工具、14 个 LSP 操作与 28 个 DAP 操作，核心约 80k 行 Rust；支持 60+ 模型提供商接入。关键机制包括：LSP 参与代码写入（重命名走 workspace/willRenameFiles）、可驱动 lldb/dlv/debugpy 调试器、正则命中时中断流并注入规则、子代理在隔离 worktree 中并行任务、advisor 模型逐轮审查、/collab 会话共享、基于内容 hash 的编辑格式与 /review 分级代码评审。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
@@ -27,26 +27,27 @@
 
 ## 能力要点
 
-- 60+ 模型提供商接入，31 个内置工具，14 个 LSP 操作与 28 个 DAP 操作
-- LSP 接入每次写入，重命名经 workspace/willRenameFiles 同步更新引用
-- 子代理在隔离 worktree 中分发任务并返回 schema 校验结果
-- 内建 bash 5.3 引擎与 58 个 in-process 命令行工具，同一二进制覆盖三平台
+- 31 个内置工具、14 个 LSP 操作、28 个 DAP 操作，约 80k 行 Rust 核心
+- 支持 60+ 模型提供商，multi-provider 接入
+- LSP 接入每次写入、可驱动 lldb/dlv/debugpy 实际调试器
+- 子代理隔离 worktree 并行、advisor 第二模型逐轮审查、/collab 会话共享
 
 ## 适用场景
 
-- 在终端用 LLM agent 直接读写、搜索、调试代码库
-- 把任务分发给多个子代理并行处理并汇总结论
-- 与队友共享 agent 会话链接进行结对或围观
+- 在终端里让 agent 读取、搜索、编辑代码库并运行调试器
+- 把任务拆给多个子代理在隔离 worktree 中并行完成
+- 与队友共享实时 agent 会话进行结对或围观
+- 对分支或提交做 P0-P3 分级的代码评审
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3:  A coding agent with the IDE wired in.
 > L21: **60+** providers · **31** built-in tools · **14** lsp ops · **28** dap ops · **~80k** lines of Rust core.
-> L129: ## The Pi _you love_, with **batteries included**.
+> L29: ## Install
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `07cec14fbee9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `09e01fc962a8` · [字段定义](../../DATASET.md)*

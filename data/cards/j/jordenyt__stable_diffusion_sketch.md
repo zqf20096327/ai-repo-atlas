@@ -1,6 +1,6 @@
 # jordenyt/stable_diffusion_sketch
 
-⭐ 130 · Java · GPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
+⭐ 131 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
 
 **安卓手绘草图客户端：连接自建 ComfyUI 生成 AI 图像**
 

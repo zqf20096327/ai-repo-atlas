@@ -1,6 +1,6 @@
 # rtgdgh/no-refusal-llm
 
-⭐ 16 · 推送 2026-12-16 · [GitHub](https://github.com/rtgdgh/no-refusal-llm) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **通过 OpenAI 兼容 API 提供去审查模型的服务**
 

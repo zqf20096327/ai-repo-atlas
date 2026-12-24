@@ -1,6 +1,6 @@
 # ketle-man/ComfyUI-Workflow-Studio
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ketle-man/ComfyUI-Workflow-Studio) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ketle-man/ComfyUI-Workflow-Studio) · 个人维护 · 中文 README
 
 **ComfyUI 的工作流与素材管理、批量生成插件**
 

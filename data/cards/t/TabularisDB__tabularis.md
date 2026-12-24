@@ -1,10 +1,10 @@
 # TabularisDB/tabularis
 
-⭐ 5,833 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护 · 中文 README
+⭐ 5,837 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TabularisDB/tabularis) · [官网](https://tabularis.dev) · 组织维护
 
-**面向开发者的桌面 SQL 工作台，内置 MCP 服务器供 AI 代理查库**
+**开源跨平台 SQL 工作台，内置 MCP 服务器供 AI 代理查库**
 
-开源桌面 SQL 工作台，原生支持 MySQL/MariaDB、SQLite、PostgreSQL，另可通过插件接入 30+ 数据库驱动（BigQuery、ClickHouse、MongoDB、Oracle、达梦等）。功能覆盖连接管理（SSH 隧道、Docker 容器目标、系统钥匙串存密码）、ER 图、SQL 编辑器、SQL+Markdown 笔记本、可视化查询构建器与 Visual EXPLAIN。AI 机制：内置 MCP 服务器让 AI 代理浏览 schema 与执行查询（写操作默认需批准），并提供基于本地模型 Ollama 的 text-to-SQL。通过 winget/brew/snap/Flatpak/AppImage 等多渠道分发安装包。
+面向开发者与数据库使用者的桌面 SQL 工作台，默认支持 MySQL/MariaDB、SQLite、PostgreSQL，并通过 JSON-RPC over stdio 插件机制提供 30+ 额外数据库驱动（BigQuery、ClickHouse、MongoDB、Oracle 等）。功能包括连接管理（SSH 隧道、Docker 容器目标、系统钥匙串存密码）、ER 图、SQL 编辑器、SQL Notebook（SQL+Markdown 单元格、跨单元格变量、图表）与可视化查询构建器。内置 MCP 服务器使 AI 代理可探索 schema 与执行查询，写操作默认需人工批准；支持 Ollama 本地模型的 text-to-SQL。提供 WinGet、Homebrew、Snap、Flatpak、AUR、AppImage 等安装途径。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器，AI 代理可探索 schema 与运行查询，写操作默认需批准
-- 基于本地模型 Ollama 的 AI text-to-SQL
-- 30+ 数据库驱动插件，任意语言经 JSON-RPC over stdio 编写
-- SQL 笔记本支持跨单元格变量、类型化参数与图表导出
+- 内置 MCP 服务器，AI 代理可查询数据库，写操作默认需批准
+- JSON-RPC over stdio 插件机制，任意语言编写驱动，30+ 额外数据库插件
+- SQL Notebook：SQL+Markdown 单元格、{{cell_N}} 跨单元格变量、参数化与图表
+- 连接管理支持 SSH 隧道、Docker 容器目标与系统钥匙串
 
 ## 适用场景
 
-- 一站式管理多种数据库连接并浏览、编辑表结构
-- 让 AI 代理通过 MCP 安全地查询数据库（写操作需人工批准）
-- 用 SQL+Markdown 笔记本做带图表的数据分析
-- 生成 ER 图和导出/导入数据库转储
+- 用一个桌面客户端管理 MySQL、PostgreSQL、SQLite 等多种数据库连接
+- 让 AI 代理通过 MCP 安全地探索和查询数据库
+- 用 SQL Notebook 混排查询、说明文档与图表做数据分析
+- 通过插件接入 BigQuery、ClickHouse、MongoDB 等额外数据源
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L6: Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers avai
 > L86: |Built-in MCP server for AI agents|✅|❌|❌|❌|
-> L88: |AI text-to-SQL with **local models** (Ollama)|✅|Cloud-based AI assistant|❌|❌|
+> L257: - Support for **MySQL/MariaDB**, **PostgreSQL** (with multi-schema support) and **SQLite**, with multi-database se
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ba971d135912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `baf19516df2d` · [字段定义](../../DATASET.md)*

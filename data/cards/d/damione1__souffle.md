@@ -1,6 +1,6 @@
 # damione1/souffle
 
-⭐ 30 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/damione1/souffle) · [官网](usesouffle.app) · 个人维护
+⭐ 30 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/damione1/souffle) · [官网](usesouffle.app) · 个人维护
 
 **macOS 本地会议转录与听写工具，数据不出设备**
 

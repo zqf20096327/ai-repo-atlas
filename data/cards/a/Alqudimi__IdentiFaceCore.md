@@ -1,6 +1,6 @@
 # Alqudimi/IdentiFaceCore
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Alqudimi/IdentiFaceCore) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Alqudimi/IdentiFaceCore) · 组织维护
 
 **人脸识别系统：可动态切换 AI 库并提供识别 API**
 

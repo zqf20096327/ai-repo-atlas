@@ -1,6 +1,6 @@
 # cyberxiaowan/cyber-xiaowan
 
-⭐ 430 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
+⭐ 429 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/cyberxiaowan/cyber-xiaowan) · [官网](https://xiaowanbuzai.com/?utm_source=github&utm_medium=repo_sidebar) · 个人维护 · 中文 README
 
 **给 Personal Agent 装的思考与决策外挂 Skill**
 

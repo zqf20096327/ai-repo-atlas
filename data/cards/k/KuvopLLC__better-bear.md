@@ -1,6 +1,6 @@
 # KuvopLLC/better-bear
 
-⭐ 68 · Swift · MIT · 推送 2026-11-09 · [GitHub](https://github.com/KuvopLLC/better-bear) · [官网](https://better-bear.com/) · 组织维护
+⭐ 69 · Swift · MIT · 推送 2026-11-09 · [GitHub](https://github.com/KuvopLLC/better-bear) · [官网](https://better-bear.com/) · 组织维护
 
 **为 Claude 接入 Bear 笔记的 MCP 服务器与 CLI**
 

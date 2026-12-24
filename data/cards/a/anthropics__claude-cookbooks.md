@@ -1,6 +1,6 @@
 # anthropics/claude-cookbooks
 
-⭐ 56,676 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-cookbooks) · 组织维护
+⭐ 56,730 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/claude-cookbooks) · 组织维护
 
 **面向开发者的 Claude 使用示例与教程合集**
 

@@ -1,6 +1,6 @@
 # axisvela/praxo-core-c
 
-⭐ 5 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-c) · [官网](https://axisvela.github.io/praxo-core/languages/c/) · 组织维护
+⭐ 5 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-c) · [官网](https://axisvela.github.io/praxo-core/languages/c/) · 组织维护
 
 **面向 C 开发者的可嵌入 AI Agent 框架实现**
 

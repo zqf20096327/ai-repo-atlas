@@ -1,6 +1,6 @@
 # tenstorrent/tt-metal
 
-⭐ 191 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tenstorrent/tt-metal) · [官网](https://docs.tenstorrent.com/tt-metal/latest/ttnn/) · 组织维护
+⭐ 192 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tenstorrent/tt-metal) · [官网](https://docs.tenstorrent.com/tt-metal/latest/ttnn/) · 组织维护
 
 **Tenstorrent AI 加速卡的神级算子库与内核编程模型**
 

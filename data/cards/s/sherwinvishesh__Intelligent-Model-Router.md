@@ -1,6 +1,6 @@
 # sherwinvishesh/Intelligent-Model-Router
 
-⭐ 1,107 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
+⭐ 1,102 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
 **本地为每个 prompt 打分的 LLM 路由器，帮 Claude 用户省钱**
 

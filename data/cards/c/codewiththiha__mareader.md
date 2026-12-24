@@ -1,6 +1,6 @@
 # codewiththiha/mareader
 
-⭐ 176 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/codewiththiha/mareader) · [官网](mareader.vercel.app) · 个人维护
+⭐ 176 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/codewiththiha/mareader) · [官网](mareader.vercel.app) · 个人维护
 
 **离线优先的 PDF/EPUB 阅读器，附带词汇学习与 AI 查词**
 

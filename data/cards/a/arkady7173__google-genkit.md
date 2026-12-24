@@ -1,6 +1,6 @@
 # arkady7173/google-genkit
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/arkady7173/google-genkit) · [官网](https://arkady7173.github.io/google-genkit/) · 组织维护
+⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/arkady7173/google-genkit) · [官网](https://arkady7173.github.io/google-genkit/) · 组织维护
 
 **面向开发者构建生成式 AI 应用流程的开源框架（Windows 指南）**
 

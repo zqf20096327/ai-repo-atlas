@@ -1,6 +1,6 @@
 # grayslawson/exile-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://grayslawson.github.io/exile-mcp/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grayslawson/exile-mcp) · [官网](https://grayslawson.github.io/exile-mcp/) · 个人维护
 
 **给任意 AI Agent 接入 PoE2 1.0 游戏知识引擎的 MCP 工具包**
 

@@ -1,6 +1,6 @@
 # rorkai/rork-markdown
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rorkai/rork-markdown) · 组织维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rorkai/rork-markdown) · 组织维护
 
 **为流式 AI 回复提供 iOS/Android 原生 Markdown 渲染**
 

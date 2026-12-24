@@ -1,6 +1,6 @@
 # Han-maker-wp/awesome-ai-api-hub
 
-⭐ 11 · HTML · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Han-maker-wp/awesome-ai-api-hub) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Han-maker-wp/awesome-ai-api-hub) · 个人维护 · 中文 README
 
 **面向开发者的 AI API 中转站/聚合网关精选清单（102 站）**
 

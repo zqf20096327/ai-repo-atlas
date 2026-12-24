@@ -1,6 +1,6 @@
 # AlbertS15/Lumi
 
-⭐ 10 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AlbertS15/Lumi) · [官网](https://alberts15.github.io/Lumi/) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-12-06 · [GitHub](https://github.com/AlbertS15/Lumi) · [官网](https://alberts15.github.io/Lumi/) · 个人维护
 
 **Spotlight 风格启动器，可搜索应用文件并向多家 AI 提问**
 

@@ -1,6 +1,6 @@
 # kunchenguid/baby-menu
 
-⭐ 255 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/kunchenguid/baby-menu) · 个人维护
+⭐ 255 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kunchenguid/baby-menu) · 个人维护
 
 **可被 AI agent 用自然语言实时改造的 macOS 菜单栏应用**
 

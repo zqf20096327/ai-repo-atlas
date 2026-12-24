@@ -1,6 +1,6 @@
 # matrixorigin/Astra
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/matrixorigin/Astra) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/matrixorigin/Astra) · 组织维护
 
 **面向企业 agent 的自托管上下文到执行运行时**
 

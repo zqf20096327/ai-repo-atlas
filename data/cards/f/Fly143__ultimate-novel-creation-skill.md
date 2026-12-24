@@ -1,6 +1,6 @@
 # Fly143/ultimate-novel-creation-skill
 
-⭐ 61 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
+⭐ 61 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Fly143/ultimate-novel-creation-skill) · 个人维护 · 中文 README
 
 **面向 AI Agent 的长篇小说全流程创作技能包**
 

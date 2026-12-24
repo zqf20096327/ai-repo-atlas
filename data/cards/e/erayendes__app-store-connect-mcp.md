@@ -1,6 +1,6 @@
 # erayendes/app-store-connect-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
 **让 AI 通过 MCP 操作 App Store Connect 与 TestFlight**
 

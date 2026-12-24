@@ -1,6 +1,6 @@
 # Jeryi-Sun/LLM-and-Law
 
-⭐ 342 · 推送 2026-12-23 · [GitHub](https://github.com/Jeryi-Sun/LLM-and-Law) · 个人维护
+⭐ 343 · 推送 2026-12-23 · [GitHub](https://github.com/Jeryi-Sun/LLM-and-Law) · 个人维护
 
 **面向法律领域研究者追踪 LLM 相关论文的资源清单**
 

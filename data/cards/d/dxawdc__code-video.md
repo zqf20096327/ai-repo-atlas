@@ -1,6 +1,6 @@
 # dxawdc/code-video
 
-⭐ 15 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/dxawdc/code-video) · [官网](https://github.com/dxawdc/code-video) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/dxawdc/code-video) · [官网](https://github.com/dxawdc/code-video) · 个人维护 · 中文 README
 
 **给 AI Agent 的代码做视频技能与 film CLI，一键出片**
 

@@ -1,6 +1,6 @@
 # hangox/AgyPulse
 
-⭐ 4 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hangox/AgyPulse) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hangox/AgyPulse) · 个人维护 · 中文 README
 
 **为 Antigravity 2.0 提供悬浮指标监控与桌面宠物的 macOS 伴侣应用**
 

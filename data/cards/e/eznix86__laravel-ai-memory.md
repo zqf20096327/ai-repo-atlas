@@ -1,6 +1,6 @@
 # eznix86/laravel-ai-memory
 
-⭐ 32 · PHP · MIT · 推送 2026-10-26 · [GitHub](https://github.com/eznix86/laravel-ai-memory) · [官网](https://packagist.org/packages/eznix86/laravel-ai-memory) · 个人维护
+⭐ 33 · PHP · MIT · 推送 2026-10-26 · [GitHub](https://github.com/eznix86/laravel-ai-memory) · [官网](https://packagist.org/packages/eznix86/laravel-ai-memory) · 个人维护
 
 **为 Laravel AI SDK 的 Agent 提供长期记忆的 PHP 包**
 

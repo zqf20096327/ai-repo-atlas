@@ -1,6 +1,6 @@
 # Zipstack/unstract
 
-⭐ 7,519 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Zipstack/unstract) · [官网](https://unstract.com) · 组织维护
+⭐ 7,523 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zipstack/unstract) · [官网](https://unstract.com) · 组织维护
 
 **用 LLM 把非结构化文档抽取为 JSON 的平台，供 API 与 ETL 使用**
 

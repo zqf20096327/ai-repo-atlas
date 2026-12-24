@@ -1,6 +1,6 @@
 # feuersteiner/contextrie
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feuersteiner/contextrie) · [官网](https://discord.gg/2xS7TEzGvc) · 个人维护
+⭐ 63 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/feuersteiner/contextrie) · [官网](https://discord.gg/2xS7TEzGvc) · 个人维护
 
 **给长跑 Agent 开发者的上下文筛选与编排工具包**
 

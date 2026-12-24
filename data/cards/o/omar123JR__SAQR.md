@@ -1,6 +1,6 @@
 # omar123JR/SAQR
 
-⭐ 4 · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/omar123JR/SAQR) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向中小机构的 Mini-SOC 威胁检测与自动化响应平台**
 
@@ -11,7 +11,7 @@ SAQR 是一个安全事件检测与自动响应平台，采用五层架构：隔
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

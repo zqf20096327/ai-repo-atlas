@@ -1,6 +1,6 @@
 # postory-io/postory
 
-⭐ 90 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
+⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
 **自托管 AI 社媒排程器：生成帖子/视频/图片并统一日历发布**
 

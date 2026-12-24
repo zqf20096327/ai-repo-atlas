@@ -1,6 +1,6 @@
 # easyeda/eext-run-api-gateway
 
-⭐ 158 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/easyeda/eext-run-api-gateway) · 组织维护 · 中文 README
+⭐ 159 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/easyeda/eext-run-api-gateway) · 组织维护 · 中文 README
 
 **给嘉立创EDA专业版与 MCP AI 编程工具之间提供 WebSocket/MCP 桥接网关**
 

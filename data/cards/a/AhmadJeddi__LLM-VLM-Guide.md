@@ -1,6 +1,6 @@
 # AhmadJeddi/LLM-VLM-Guide
 
-⭐ 12 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/AhmadJeddi/LLM-VLM-Guide) · 个人维护
+⭐ 11 · MIT · 推送 2026-09-07 · [GitHub](https://github.com/AhmadJeddi/LLM-VLM-Guide) · 个人维护
 
 **面向初学者的语言与多模态模型原理图文教程**
 

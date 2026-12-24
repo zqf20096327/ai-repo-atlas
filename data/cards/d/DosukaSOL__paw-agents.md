@@ -1,6 +1,6 @@
 # DosukaSOL/paw-agents
 
-⭐ 23 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/DosukaSOL/paw-agents) · 组织维护
+⭐ 22 · TypeScript · MIT · 推送 2026-04-22 · [GitHub](https://github.com/DosukaSOL/paw-agents) · 组织维护
 
 **自主 AI agent 框架：把自然语言转为安全可审计的跨渠道行动**
 

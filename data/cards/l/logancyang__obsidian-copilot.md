@@ -1,6 +1,6 @@
 # logancyang/obsidian-copilot
 
-⭐ 8,151 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/logancyang/obsidian-copilot) · [官网](https://www.obsidiancopilot.com) · 组织维护
+⭐ 8,153 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/logancyang/obsidian-copilot) · [官网](https://www.obsidiancopilot.com) · 组织维护
 
 **在 Obsidian 中运行 OpenCode/Claude Code/Codex 等 agent 的插件**
 

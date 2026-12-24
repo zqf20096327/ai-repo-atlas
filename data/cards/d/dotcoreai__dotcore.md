@@ -1,6 +1,6 @@
 # dotcoreai/dotcore
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dotcoreai/dotcore) · [官网](https://dotcore.ai) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dotcoreai/dotcore) · [官网](https://dotcore.ai) · 组织维护
 
 **给本地硬件管理 AI 模型并统一为单端点的运行平台**
 

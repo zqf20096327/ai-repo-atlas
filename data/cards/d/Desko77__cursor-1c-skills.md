@@ -1,6 +1,6 @@
 # Desko77/cursor-1c-skills
 
-⭐ 80 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Desko77/cursor-1c-skills) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Desko77/cursor-1c-skills) · 个人维护
 
 **为 Cursor IDE 提供 121 个 1C:Enterprise 开发技能与规则的工具集**
 

@@ -1,6 +1,6 @@
 # nurettincoban/ai-prd-workflow
 
-⭐ 321 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nurettincoban/ai-prd-workflow) · [官网](https://nurettincoban.github.io/ai-prd-workflow/) · 个人维护 · 中文 README
+⭐ 321 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nurettincoban/ai-prd-workflow) · [官网](https://nurettincoban.github.io/ai-prd-workflow/) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供需求漂移检查与 PRD 工作流提示**
 

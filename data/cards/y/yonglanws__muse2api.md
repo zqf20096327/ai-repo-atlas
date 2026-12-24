@@ -1,6 +1,6 @@
 # yonglanws/muse2api
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/yonglanws/muse2api) · 个人维护 · 中文 README
+⭐ 5 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/yonglanws/muse2api) · 个人维护 · 中文 README
 
 **自托管反向代理网关：把 muse.ai 网页 Agent 变成 OpenAI 兼容 API**
 

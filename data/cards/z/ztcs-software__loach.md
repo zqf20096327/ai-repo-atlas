@@ -1,6 +1,6 @@
 # ztcs-software/loach
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ztcs-software/loach) · [官网](https://loach.dev) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ztcs-software/loach) · [官网](https://loach.dev) · 组织维护
 
 **面向桌面用户的本地优先 AI 工作区，管理本地与远程 LLM 对话**
 

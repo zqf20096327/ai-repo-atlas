@@ -1,6 +1,6 @@
 # Nisyro/Nisyro-Harness
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Nisyro/Nisyro-Harness) · [官网](https://github.com/Inexplicable-YL/nisyro#readme) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Nisyro/Nisyro-Harness) · [官网](https://github.com/Inexplicable-YL/nisyro#readme) · 个人维护 · 中文 README
 
 **本地优先的桌面 Agent 工作区：编辑文件、审查代码、定时任务**
 

@@ -1,6 +1,6 @@
 # mitre-atlas/atlas-data
 
-⭐ 223 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitre-atlas/atlas-data) · [官网](https://atlas.mitre.org) · 组织维护
+⭐ 224 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitre-atlas/atlas-data) · [官网](https://atlas.mitre.org) · 组织维护
 
 **AI 系统对抗 TTP 知识库 MITRE ATLAS 的数据分发与工具库**
 

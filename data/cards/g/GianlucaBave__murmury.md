@@ -1,6 +1,6 @@
 # GianlucaBave/murmury
 
-⭐ 42 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
+⭐ 44 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
 **会议通话中隐藏于屏幕共享、基于自有文档实时生成答案的桌面助手**
 

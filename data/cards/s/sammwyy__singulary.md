@@ -1,6 +1,6 @@
 # sammwyy/singulary
 
-⭐ 77 · TypeScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/sammwyy/singulary) · 个人维护
+⭐ 78 · TypeScript · MIT · 推送 2026-05-25 · [GitHub](https://github.com/sammwyy/singulary) · 个人维护
 
 **自托管的 AI 应用构建平台，自带密钥与 Docker 运行时**
 

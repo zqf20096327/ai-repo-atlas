@@ -1,6 +1,6 @@
 # pytorch/ignite
 
-⭐ 4,817 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/pytorch/ignite) · [官网](https://pytorch-ignite.ai) · 组织维护
+⭐ 4,818 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/pytorch/ignite) · [官网](https://pytorch-ignite.ai) · 组织维护
 
 **PyTorch 高层库：简化神经网络训练与评估流程**
 

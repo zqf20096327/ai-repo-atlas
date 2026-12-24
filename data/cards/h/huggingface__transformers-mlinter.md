@@ -1,6 +1,6 @@
 # huggingface/transformers-mlinter
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/huggingface/transformers-mlinter) · [官网](https://huggingface.github.io/transformers-mlinter/) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/transformers-mlinter) · [官网](https://huggingface.github.io/transformers-mlinter/) · 组织维护
 
 **给 Transformers 贡献者：静态检查模型集成文件的结构约定**
 

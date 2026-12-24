@@ -1,6 +1,6 @@
 # lsszz2100/Codex_King
 
-⭐ 52 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
+⭐ 52 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
 
 **面向韩语读者从 Codex CLI 到 1 人 SaaS 的 100 节 Vibe Coding 教程**
 

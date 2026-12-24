@@ -1,6 +1,6 @@
 # 3294798852/magpie-doubao-work
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/3294798852/magpie-doubao-work) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/3294798852/magpie-doubao-work) · 个人维护 · 中文 README
 
 **为 Magpie 提供豆包工作供应商接入的插件**
 

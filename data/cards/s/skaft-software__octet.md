@@ -1,6 +1,6 @@
 # skaft-software/octet
 
-⭐ 267 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skaft-software/octet) · [官网](https://octet.skaft.org) · 个人维护
+⭐ 267 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/skaft-software/octet) · [官网](https://octet.skaft.org) · 个人维护
 
 **终端里的 Rust 编码 agent：读写代码、跑测试，可用任意语言扩展**
 

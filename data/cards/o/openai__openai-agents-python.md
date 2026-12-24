@@ -1,6 +1,6 @@
 # openai/openai-agents-python
 
-⭐ 31,518 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-agents-python) · [官网](https://openai.github.io/openai-agents-python/) · 组织维护
+⭐ 31,533 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-agents-python) · [官网](https://openai.github.io/openai-agents-python/) · 组织维护
 
 **供开发者构建多 agent 工作流的 Python SDK**
 

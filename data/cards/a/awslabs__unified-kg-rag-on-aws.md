@@ -1,6 +1,6 @@
 # awslabs/unified-kg-rag-on-aws
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/awslabs/unified-kg-rag-on-aws) · 组织维护
 
 **在 AWS 账户内部署与评测知识图谱 RAG 的框架**
 

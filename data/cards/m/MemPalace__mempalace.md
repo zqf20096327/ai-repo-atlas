@@ -1,6 +1,6 @@
 # MemPalace/mempalace
 
-⭐ 61,119 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,132 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
 **本地优先的 AI 对话记忆库：逐字存储并用语义检索召回**
 

@@ -1,6 +1,6 @@
 # lioisme/hermes-router
 
-⭐ 172 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
+⭐ 209 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
 
 **自托管 OpenAI 兼容多供应商 AI 网关（单 Rust 二进制）**
 

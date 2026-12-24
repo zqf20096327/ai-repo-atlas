@@ -1,6 +1,6 @@
 # infinigence/Infini-Memory
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/infinigence/Infini-Memory) · 组织维护 · 中文 README
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/infinigence/Infini-Memory) · 组织维护 · 中文 README
 
 **面向 LLM agent 的文本化持久记忆架构，按主题文档组织**
 

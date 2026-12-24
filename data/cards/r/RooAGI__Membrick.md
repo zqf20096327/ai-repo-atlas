@@ -1,6 +1,6 @@
 # RooAGI/Membrick
 
-⭐ 597 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
+⭐ 598 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
 
 **为 AI 编码 agent 提供跨会话持久化、可判时效的项目记忆层**
 

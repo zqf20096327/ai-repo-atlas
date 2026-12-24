@@ -1,6 +1,6 @@
 # juyterman1000/entroly
 
-⭐ 497 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
+⭐ 497 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
 **给编码 agent 与 LLM 应用做本地上下文预算、证据恢复与核对的效率层**
 

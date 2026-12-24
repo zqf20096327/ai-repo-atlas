@@ -1,10 +1,10 @@
 # volcengine/OpenViking
 
-⭐ 44,025 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
+⭐ 44,063 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/volcengine/OpenViking) · [官网](https://openviking.ai) · 组织维护 · 中文 README
 
-**给 AI Agent 提供统一上下文数据库：合并记忆、知识 RAG 与技能**
+**为 AI Agent 提供统一上下文数据库，整合记忆、知识与技能**
 
-OpenViking 将 Agent 的知识、记忆与技能组织为 `viking://` 虚拟文件系统，Agent 可用 ls/tree/read/write/grep 等文件操作导航，目录带 L0 摘要/L1 概览/L2 全文三层加载结构以控制上下文读取量。支持会话归档并将记忆提取为可编辑的 Markdown，语义搜索可限定在子树范围。提供 uv 安装的服务端、ov CLI、Python/Go/TypeScript SDK 与 HTTP API，并通过插件安装器接入 15 种编码 Agent，另有桌面端与 VikingBot 框架。开源版采用 AGPLv3，另有托管 SaaS 与 BYOC 商业版。
+OpenViking 是面向 AI Agent 的开源上下文数据库，将知识、记忆和技能组织为 `viking://` 虚拟文件系统，Agent 可用 ls/read/grep 等方式浏览检索。目录带自动生成的 L0/L1 摘要分层，Agent 可先读摘要判断相关性再读全文；会话可归档并抽取为可编辑的 Markdown 记忆。服务端需 Python 3.10+ 与 uv，模型侧需配备 embedding 模型与 VLM；提供 Python/Go/TypeScript SDK、HTTP API、CLI、桌面端与官方 Docker 镜像，开源版采用 AGPLv3。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@ OpenViking 将 Agent 的知识、记忆与技能组织为 `viking://` 虚拟文�
 
 ## 能力要点
 
-- 以虚拟文件系统统一知识、记忆、技能，每项带 viking:// URI 可浏览检索
-- L0 摘要/L1 概览/L2 全文三层加载，目录摘要先行判断相关性
-- 插件安装器覆盖 Claude Code、Codex、Cursor 等 15 种编码 Agent 并自动检测
-- DolphinBench 评测中 600 任务通过 475（79.2%）
+- 以虚拟文件系统统一承载 Agent 的知识、记忆与技能，每项带 viking:// URI
+- L0 摘要/L1 概览/L2 全文三层加载，Agent 先读摘要判断相关性
+- 插件安装器覆盖 Claude Code、Codex、Cursor 等多个编码 Agent，并自动检测本机已装工具
+- 提供桌面端应用（macOS/Windows/Linux）与官方 Docker 镜像
 
 ## 适用场景
 
-- 给我的编码 Agent 加跨会话记忆，让它记住我的偏好
-- 把项目文档、代码仓库导入后按子树做语义检索
-- 自托管一套带用户隔离与 ACL 的上下文服务
+- 为编码 Agent 提供跨会话的记忆与上下文
+- 把项目文档、仓库、网页导入为可语义检索的知识库
+- 将团队聊天中的讨论沉淀为共享 Agent 记忆
+- 自托管部署并做多用户隔离与资源 ACL 管控
 
 ## 场景标签
 
-`Agent 记忆` `RAG` `向量数据库` `语义搜索` · 领域:Agent 开发
+`Agent 记忆` `RAG` `向量数据库` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L31: OpenViking is an open-source context database for AI agents — one filesystem for everything an agent knows: knowled
+> L46: - **Search a directory, not the whole index.** Scope semantic search to a project or memory subtree instead of scan
 > L139: Connect your coding agent to OpenViking for cross-session context. The OpenViking plugin installer covers Claude C
-> L258: Run the open-source server in your own environment under AGPLv3. It requires no activation key. Start with server 
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ea5dda707feb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5a8c69d16759` · [字段定义](../../DATASET.md)*

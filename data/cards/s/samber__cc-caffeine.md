@@ -1,6 +1,6 @@
 # samber/cc-caffeine
 
-⭐ 74 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/samber/cc-caffeine) · 个人维护
+⭐ 74 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/samber/cc-caffeine) · 个人维护
 
 **在 Claude Code 工作时阻止电脑休眠的插件**
 

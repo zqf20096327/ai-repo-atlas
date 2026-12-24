@@ -1,6 +1,6 @@
 # 51bodila/all-uncensored-ai
 
-⭐ 8,511 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
+⭐ 8,598 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
 
 **一条命令为本机选型、安装并调优 Ollama 本地模型**
 

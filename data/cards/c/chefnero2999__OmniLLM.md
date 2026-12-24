@@ -1,6 +1,6 @@
 # chefnero2999/OmniLLM
 
-⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/chefnero2999/OmniLLM) · [官网](https://github.com/chefnero2999/OmniLLM/releases/latest) · 个人维护
+⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chefnero2999/OmniLLM) · [官网](https://github.com/chefnero2999/OmniLLM/releases/latest) · 个人维护
 
 **Android 零账号 AI 工作台：本地 GGUF 离线推理+免密钥云端路由**
 

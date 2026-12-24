@@ -1,6 +1,6 @@
 # qybgh/cn-vpn-proxy-optimizer
 
-⭐ 25 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qybgh/cn-vpn-proxy-optimizer) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qybgh/cn-vpn-proxy-optimizer) · 个人维护 · 中文 README
 
 **为中国大陆用户调优 Clash/VPN/iOS 代理配置的 AI Agent Skill**
 

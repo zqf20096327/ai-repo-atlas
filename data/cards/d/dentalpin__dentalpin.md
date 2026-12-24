@@ -1,6 +1,6 @@
 # dentalpin/dentalpin
 
-⭐ 171 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dentalpin/dentalpin) · [官网](https://www.dentalpin.com) · 组织维护
+⭐ 173 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dentalpin/dentalpin) · [官网](https://www.dentalpin.com) · 组织维护
 
 **面向牙科诊所的自托管管理系统，内置对话式 AI Copilot**
 

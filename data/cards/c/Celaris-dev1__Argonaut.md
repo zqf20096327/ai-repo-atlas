@@ -1,6 +1,6 @@
 # Celaris-dev1/Argonaut
 
-⭐ 4 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Celaris-dev1/Argonaut) · [官网](https://argoai.top/argonaut) · 组织维护
+⭐ 4 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/Celaris-dev1/Argonaut) · [官网](https://argoai.top/argonaut) · 组织维护
 
 **面向终端的编码 agent，主打安全研究/红队场景**
 

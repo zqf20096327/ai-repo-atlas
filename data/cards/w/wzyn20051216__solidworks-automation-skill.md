@@ -1,6 +1,6 @@
 # wzyn20051216/solidworks-automation-skill
 
-⭐ 3,535 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
+⭐ 3,562 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wzyn20051216/solidworks-automation-skill) · 个人维护 · 中文 README
 
 **让 Agent 用自然语言驱动桌面 CAD 自动化的 Skill/MCP 工具包**
 

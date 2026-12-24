@@ -1,6 +1,6 @@
 # HyunSeob/droidpod
 
-⭐ 921 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
+⭐ 948 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HyunSeob/droidpod) · [官网](https://hyunseob.github.io/droidpod/) · 个人维护
 
 **把闲置 Android 手机变成远程 MCP 服务器的 APK 应用**
 

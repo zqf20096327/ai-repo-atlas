@@ -1,6 +1,6 @@
 # langchain-ai/langchain-aws
 
-⭐ 357 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/langchain-aws) · 组织维护
+⭐ 358 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/langchain-aws) · 组织维护
 
 **为 LangChain/LangGraph 提供 AWS 服务集成组件的 Python 库**
 

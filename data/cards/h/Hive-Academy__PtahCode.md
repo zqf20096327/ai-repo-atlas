@@ -1,6 +1,6 @@
 # Hive-Academy/PtahCode
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护
 
 **给用编码 CLI 的开发者的 Electron 桌面端：多智能体编排与本地项目记忆**
 

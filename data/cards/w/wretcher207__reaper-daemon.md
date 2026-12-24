@@ -1,6 +1,6 @@
 # wretcher207/reaper-daemon
 
-⭐ 55 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wretcher207/reaper-daemon) · [官网](https://www.deadpixeldesign.com/workflows/reaper-daemon/) · 个人维护
 
 **让 AI agent 通过 MCP/文件桥驱动 REAPER 混音的 Lua+Python 工具**
 

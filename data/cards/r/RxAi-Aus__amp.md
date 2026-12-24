@@ -1,6 +1,6 @@
 # RxAi-Aus/amp
 
-⭐ 34 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/RxAi-Aus/amp) · [官网](https://amp.rxai.com.au/) · 组织维护
+⭐ 37 · JavaScript · NOASSERTION · 推送 2026-10-16 · [GitHub](https://github.com/RxAi-Aus/amp) · [官网](https://amp.rxai.com.au/) · 组织维护
 
 **基于 GitHub 仓库的 AI agent 共享记忆系统**
 

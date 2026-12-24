@@ -1,6 +1,6 @@
 # NousResearch/hermes-official-plugins
 
-⭐ 993 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
+⭐ 998 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NousResearch/hermes-official-plugins) · [官网](https://hermes-agent.nousresearch.com/docs/plugins) · 组织维护
 
 **为 Hermes Agent 提供官方插件合集与插件目录**
 

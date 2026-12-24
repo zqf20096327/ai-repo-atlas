@@ -1,6 +1,6 @@
 # IbrahimSiddiqui007/moe-cache
 
-⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IbrahimSiddiqui007/moe-cache) · 个人维护
 
 **在普通 PC 上用 SSD 流式运行超内存 MoE 大模型的 llama.cpp 插件**
 

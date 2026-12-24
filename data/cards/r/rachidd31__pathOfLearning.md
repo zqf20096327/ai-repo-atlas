@@ -1,6 +1,6 @@
 # rachidd31/pathOfLearning
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rachidd31/pathOfLearning) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/rachidd31/pathOfLearning) · 个人维护
 
 **面向学习者的本地自托管 AI 导师，以可视化方式讲解概念**
 

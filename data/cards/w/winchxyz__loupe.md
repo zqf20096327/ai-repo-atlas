@@ -1,6 +1,6 @@
 # winchxyz/loupe
 
-⭐ 24 · CSS · MIT · 推送 2026-08-06 · [GitHub](https://github.com/winchxyz/loupe) · [官网](https://tryloupe.app/) · 个人维护
+⭐ 25 · CSS · MIT · 推送 2026-08-06 · [GitHub](https://github.com/winchxyz/loupe) · [官网](https://tryloupe.app/) · 个人维护
 
 **Windows 本地 AI 网站构建与设计工作室，AI 生成+人工精修**
 

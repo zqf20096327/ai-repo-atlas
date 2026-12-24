@@ -1,10 +1,10 @@
 # saadkamal/opensky
 
-⭐ 7,817 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
+⭐ 8,107 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saadkamal/opensky) · [官网](https://saadkamal.github.io/opensky/) · 个人维护
 
-**开源桌面 AI agent：语音/文字指挥电脑操作，跨三平台**
+**跨平台桌面 AI 代理：用语音或文字控制桌面操作**
 
-Opensky 是一款 MIT 许可的跨平台（macOS/Windows/Linux）桌面 agent 应用：用户通过语音或文字下达指令，它能打开应用、指向按钮、点击、滚动和输入。提供安装包下载与源码构建，内置自动更新、本地语音转文字（Mac/Windows 默认本地）、操作前确认机制、编号选择控件、可保存的本地命令工作流，界面与 README 支持 74 种语言含简繁中文。
+面向 macOS、Windows 与 Linux 的免费开源桌面代理：用户通过语音或文本下达指令，由代理执行打开应用、指向按钮、点击、滚动和输入等桌面操作。接入方式包括 ChatGPT 账号登录、自备 API key（OpenAI/Google/OpenRouter/DeepSeek 等）或本地运行（Ollama、vLLM 等 OpenAI 兼容服务器，本地语音下载约 1.9 GB）。本地默认做语音转文字，发送/购买/删除等操作前需确认，支持编号选控与保存工作流。Electron 构建，MIT 许可，提供签名安装包与 AppImage，支持 74 种语言的 README 与界面。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Opensky 是一款 MIT 许可的跨平台（macOS/Windows/Linux）桌面 agent �
 
 ## 能力要点
 
-- 语音或文字控制桌面：打开应用、指向/点击按钮、滚动、输入
-- 多种模型接入：ChatGPT 登录、自有 API key、本地模型或自建服务器
-- Mac/Windows 默认本地语音识别；敏感操作前弹出确认
-- 支持 74 种语言界面，内置简体/繁体中文
+- 语音或文本控制桌面：打开应用、指向按钮、点击、滚动、输入
+- 四种 AI 接入：ChatGPT 登录、本地模型、API key、自建服务器（OpenAI 兼容 API）
+- Mac/Windows 默认本地语音转文字；高风险操作前显示确认
+- show numbers 编号选控与可复用的本地命令工作流
 
 ## 适用场景
 
-- 用语音让电脑帮忙查商品评价并加入购物车
-- 不联网使用：本地模型加本地语音识别全流程离线
-- 把重复的桌面操作序列保存为工作流每天复用
+- 不碰鼠标键盘，用语音让代理完成网页购物比价
+- 在本地运行模型，让桌面操作数据不出本机
+- 把每天的重复桌面操作保存成工作流一键执行
 
 ## 场景标签
 
-`GUI 自动化` `工作流自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can ope
-> L64: |**Use an API key**|Paste a key from OpenAI, Google, OpenRouter, Vercel, DeepSeek or TrustedRouter. Opensky recogni
-> L125: ## Opensky vs. OpenAI Skydive
+> L65: |**Connect your own server**|Enter the address of Ollama, MonstarX Studio, LM Studio, vLLM, Azure OpenAI or anythin
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e1a7745f2754` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `326e402f8e65` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # frectonz/stego
 
-⭐ 10 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/frectonz/stego) · [官网](https://youtu.be/YEQPft_-9Rk) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-07-28 · [GitHub](https://github.com/frectonz/stego) · [官网](https://youtu.be/YEQPft_-9Rk) · 个人维护
 
 **用 LLM 将密文藏入等长封面文本的 Rust 隐写工具**
 

@@ -1,6 +1,6 @@
 # cyanheads/openstreetmap-mcp-server
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/cyanheads/openstreetmap-mcp-server) · [官网](https://www.npmjs.com/package/@cyanheads/openstreetmap-mcp-server) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cyanheads/openstreetmap-mcp-server) · [官网](https://www.npmjs.com/package/@cyanheads/openstreetmap-mcp-server) · 个人维护
 
 **面向 AI agent 的 OpenStreetMap 地理编码与空间查询 MCP 服务器**
 

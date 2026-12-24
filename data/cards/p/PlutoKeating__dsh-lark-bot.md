@@ -1,6 +1,6 @@
 # PlutoKeating/dsh-lark-bot
 
-⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 个人维护 · 中文 README
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness coding agent 接入飞书的桥接机器人**
 

@@ -1,6 +1,6 @@
 # noahgift/managed_ml_systems_and_iot
 
-⭐ 41 · Jupyter Notebook · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/noahgift/managed_ml_systems_and_iot) · [官网](https://noahgift.github.io/managed_ml_systems_and_iot/) · 个人维护
+⭐ 41 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/managed_ml_systems_and_iot) · [官网](https://noahgift.github.io/managed_ml_systems_and_iot/) · 个人维护
 
 **面向学习者的托管 ML 与硬件 AI 课程笔记本集**
 

@@ -1,6 +1,6 @@
 # PawanOsman/OpenCursor
 
-⭐ 6,055 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PawanOsman/OpenCursor) · [官网](https://marketplace.visualstudio.com/items?itemName=pkrd.ocursor) · 个人维护
+⭐ 6,056 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PawanOsman/OpenCursor) · [官网](https://marketplace.visualstudio.com/items?itemName=pkrd.ocursor) · 个人维护
 
 **开源 AI 编码代理：VS Code 扩展与桌面应用双形态**
 

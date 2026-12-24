@@ -1,6 +1,6 @@
 # ToxicShot09/Skyfall
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ToxicShot09/Skyfall) · [官网](https://skyfall-silk.vercel.app) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ToxicShot09/Skyfall) · [官网](https://skyfall-silk.vercel.app) · 个人维护
 
 **本地运行的桌面 AI 代理：听/看屏幕并替你点击输入**
 

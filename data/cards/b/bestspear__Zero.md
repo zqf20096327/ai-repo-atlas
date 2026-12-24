@@ -1,6 +1,6 @@
 # bestspear/Zero
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bestspear/Zero) · 个人维护 · 中文 README
 
 **面向终端用户的桌面自主 AI Agent 工作区，长上下文持久运行**
 

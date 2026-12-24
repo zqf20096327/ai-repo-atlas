@@ -1,6 +1,6 @@
 # GrahamPrecious2002/openai-evals
 
-⭐ 51 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GrahamPrecious2002/openai-evals) · [官网](https://grahamprecious2002.github.io/openai-evals/) · 个人维护
+⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GrahamPrecious2002/openai-evals) · [官网](https://grahamprecious2002.github.io/openai-evals/) · 个人维护
 
 **Windows 10/11 上的 LLM 评测框架 OpenAI Evals 参考页面**
 

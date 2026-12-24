@@ -1,6 +1,6 @@
 # PDFMathTranslate/PDFMathReader
 
-⭐ 102 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护
+⭐ 103 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/PDFMathTranslate/PDFMathReader) · [官网](https://pdfmathtranslate.github.io/PDFMathReader/) · 组织维护
 
 **科研 PDF 实时翻译阅读器：保留版式读外文文献**
 

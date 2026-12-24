@@ -1,6 +1,6 @@
 # hansipie/ecotokens
 
-⭐ 27 · Rust · MIT · 推送 2026-12-14 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
+⭐ 27 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hansipie/ecotokens) · 个人维护
 
 **为 Claude Code 等 AI 编码代理压缩工具输出、节省上下文 token 的 Rust CLI**
 

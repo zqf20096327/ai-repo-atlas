@@ -1,6 +1,6 @@
 # fischerf/aar
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fischerf/aar) · [官网](https://fischerf.github.io/aar/) · 个人维护
 
 **面向开发者的可插拔编码 Agent 框架，支持多模型接入与沙箱执行**
 
@@ -34,7 +34,7 @@ AAR 是一个 provider 无关的编码 Agent 框架，提供细核心循环、�
 
 ## 场景标签
 
- · 领域:开发工具/AI Agent 框架
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 

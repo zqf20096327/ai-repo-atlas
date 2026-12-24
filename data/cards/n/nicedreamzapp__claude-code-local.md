@@ -1,10 +1,10 @@
 # nicedreamzapp/claude-code-local
 
-⭐ 3,728 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
+⭐ 3,731 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nicedreamzapp/claude-code-local) · [官网](https://nicedreamzapp.github.io/claude-code-local/) · 个人维护
 
-**让 Claude Code 在用量耗尽后切换到本地模型的代理服务器**
+**让 Claude Code 在用量耗尽后无缝切换本地模型继续工作**
 
-一个 Python 代理服务器（proxy/server.py）以 Anthropic Messages API 格式响应 Claude Code 请求，将请求转给本地运行的模型：Mac 上经 Apple MLX，Linux/Windows 上经 llama.cpp，无需 API key。附带工具调用格式转换与损坏 JSON 修复、提示缓存复用、单文件终端编码 Agent（Native Engine），以及 keep going 命令——在 Claude Code 用量达限后于同一终端恢复对话到本地或 OpenRouter 免费云模型。安装脚本按 Mac 内存自动选择模型档位，最低支持 16 GB。
+一个 Python 代理服务器（proxy/server.py），用 Apple MLX（Linux/Windows 用 llama.cpp）在本地运行开源模型，并以 Anthropic Messages API 格式直接响应 Claude Code，无需 API key 与云端。附带 keepgoing 命令在退出 Claude Code 后于同一终端恢复上一段对话、Native Engine 单文件终端编码 agent、模型自动按内存选型安装，以及语音/浏览器/手机等可选 add-on。要求 Apple Silicon Mac 或 Linux/Windows 机器与 Python 3.12。
 
 ## 筛选速览
 
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - 代理服务器直接说 Anthropic API 格式，无需中间翻译层
-- keep going 命令在同一终端续接 Claude Code 对话
-- 按 Mac 内存自动挑选模型档位（8 GB 到 96 GB+ 分档）
-- 工具调用格式转换（Gemma/Qwen/Llama JSON）与损坏 JSON 修复
+- keep going 在同一终端延续 Claude Code 对话
+- 按 Mac 内存自动挑选并下载合适模型（8GB 起）
+- 语音、浏览器、手机远程等一行命令可选 add-on
 
 ## 适用场景
 
-- Claude Code 用量达到 5 小时/周限额时继续本地工作
-- API 余额不足时用本地模型接续未完成的编码任务
-- 代码不出本机的离线开发环境
+- Claude Code 用量/额度用完时离线继续编码
+- 代码不出本机的隐私场景开发
+- 在 16GB MacBook 上跑小模型处理单步任务
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` `模型网关` · 领域:Agent 开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `684a45e50d95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e0cea0590b45` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Merziller/heyang-pan-workbench
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Merziller/heyang-pan-workbench) · [官网](https://github.com/Merziller/heyang-pan-workbench/releases/tag/v1.0.0) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Merziller/heyang-pan-workbench) · [官网](https://github.com/Merziller/heyang-pan-workbench/releases/tag/v1.0.0) · 个人维护 · 中文 README
 
 **网盘资源聚合换链工作台：为多网盘用户提供搜源、加工与AI Agent调度**
 

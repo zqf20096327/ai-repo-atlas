@@ -1,6 +1,6 @@
 # edspencer/herdctl
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/edspencer/herdctl) · [官网](https://herdctl.dev) · 个人维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/edspencer/herdctl) · [官网](https://herdctl.dev) · 个人维护
 
 **Claude Code 代理编排层：定时调度、Docker 隔离与 Discord/Slack 对话**
 

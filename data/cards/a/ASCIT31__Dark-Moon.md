@@ -1,6 +1,6 @@
 # ASCIT31/Dark-Moon
 
-⭐ 1,612 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ASCIT31/Dark-Moon) · [官网](https://dark-moon.org/) · 组织维护
+⭐ 1,614 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ASCIT31/Dark-Moon) · [官网](https://dark-moon.org/) · 组织维护
 
 **开源自主 AI 渗透测试工具：对自有基础设施运行多 agent 评估**
 

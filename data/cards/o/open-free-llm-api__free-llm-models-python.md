@@ -1,6 +1,6 @@
 # open-free-llm-api/free-llm-models-python
 
-⭐ 16 · Python · 推送 2026-12-21 · [GitHub](https://github.com/open-free-llm-api/free-llm-models-python) · [官网](https://freellm.net) · 组织维护
+⭐ 17 · Python · 推送 2026-12-21 · [GitHub](https://github.com/open-free-llm-api/free-llm-models-python) · [官网](https://freellm.net) · 组织维护
 
 **免费 LLM API 目录库：Python/CLI 查询 537+ 模型数据**
 

@@ -1,6 +1,6 @@
 # puckeditor/puck
 
-⭐ 13,895 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/puckeditor/puck) · [官网](https://puckeditor.com) · 组织维护
+⭐ 13,901 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/puckeditor/puck) · [官网](https://puckeditor.com) · 组织维护
 
 **给 React 应用嵌入拖拽式可视化页面编辑器的开发库**
 

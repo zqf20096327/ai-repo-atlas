@@ -1,6 +1,6 @@
 # sweetrb/apple-notes-mcp
 
-⭐ 223 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sweetrb/apple-notes-mcp) · 个人维护
+⭐ 224 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sweetrb/apple-notes-mcp) · 个人维护
 
 **让 AI 助手读写整理 macOS Apple Notes 的 MCP 服务器**
 

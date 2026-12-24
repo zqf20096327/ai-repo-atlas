@@ -1,6 +1,6 @@
 # MiniMax-AI/mcode-agent-table
 
-⭐ 62 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MiniMax-AI/mcode-agent-table) · 组织维护 · 中文 README
+⭐ 63 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/MiniMax-AI/mcode-agent-table) · 组织维护 · 中文 README
 
 **多智能体共享协作桌协议（BYOB）及 TypeScript 参考实现**
 

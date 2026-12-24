@@ -1,6 +1,6 @@
 # ayyitong888/VRCForge
 
-⭐ 25 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 组织维护 · 中文 README
+⭐ 25 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ayyitong888/VRCForge) · [官网](https://ayyitong888.github.io/VRCForge/) · 组织维护 · 中文 README
 
 **给 VRChat Avatar 创作者的 AI 辅助改模与 Unity MCP 工具**
 

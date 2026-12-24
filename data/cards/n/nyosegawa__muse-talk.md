@@ -1,6 +1,6 @@
 # nyosegawa/muse-talk
 
-⭐ 196 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nyosegawa/muse-talk) · [官网](https://nyosegawa.com/en/posts/muse-talk/) · 个人维护
+⭐ 309 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nyosegawa/muse-talk) · [官网](https://nyosegawa.com/en/posts/muse-talk/) · 个人维护
 
 **让 Muse agent 搭建可与自创角色语音对话的空间模板**
 

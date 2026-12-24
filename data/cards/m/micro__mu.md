@@ -1,6 +1,6 @@
 # micro/mu
 
-⭐ 447 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/micro/mu) · [官网](https://micro.mu) · 组织维护
+⭐ 447 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/micro/mu) · [官网](https://micro.mu) · 组织维护
 
 **个人 AI 工作区：运行 agent、管理邮件笔记日历并生成小应用**
 

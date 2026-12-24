@@ -1,6 +1,6 @@
 # aktor-lab/NemoChonk-95B-Basalt
 
-⭐ 6 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aktor-lab/NemoChonk-95B-Basalt) · [官网](https://aktorlab.com) · 组织维护
+⭐ 7 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aktor-lab/NemoChonk-95B-Basalt) · [官网](https://aktorlab.com) · 组织维护
 
 **在 Blackwell GPU 本地运行 Mistral NemoChonk 95B 的验证配方与打包**
 

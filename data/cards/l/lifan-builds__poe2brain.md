@@ -1,6 +1,6 @@
 # lifan-builds/poe2brain
 
-⭐ 411 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
+⭐ 417 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lifan-builds/poe2brain) · [官网](https://poe2brain.clifan.com/) · 个人维护 · 中文 README
 
 **为 PoE2 玩家与 AI 代理提供游戏数据计算与查询工具**
 

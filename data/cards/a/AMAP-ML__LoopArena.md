@@ -1,6 +1,6 @@
 # AMAP-ML/LoopArena
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/AMAP-ML/LoopArena) · [官网](https://amap-ml.github.io/LoopArena/) · 组织维护 · 中文 README
+⭐ 158 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AMAP-ML/LoopArena) · [官网](https://amap-ml.github.io/LoopArena/) · 组织维护 · 中文 README
 
 **评测模型作为 coding agent 运行时控制器的基准（三类设置）**
 

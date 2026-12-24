@@ -1,6 +1,6 @@
 # ml4t/skills
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ml4t/skills) · [官网](https://ml4trading.io) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ml4t/skills) · [官网](https://ml4trading.io) · 组织维护
 
 **为 AI 编码助手提供量化交易 ML 工作流的 61 个技能文件**
 

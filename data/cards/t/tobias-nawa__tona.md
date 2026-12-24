@@ -1,6 +1,6 @@
 # tobias-nawa/tona
 
-⭐ 3 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tobias-nawa/tona) · [官网](https://tobiasnawa.com/tona) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tobias-nawa/tona) · [官网](https://tobiasnawa.com/tona) · 个人维护
 
 **本地运行的 AI 助手与推理引擎，支持聊天/编码/语音转写**
 

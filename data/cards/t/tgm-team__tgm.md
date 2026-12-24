@@ -1,6 +1,6 @@
 # tgm-team/tgm
 
-⭐ 129 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tgm-team/tgm) · [官网](https://tgm.readthedocs.io/en/latest/) · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tgm-team/tgm) · [官网](https://tgm.readthedocs.io/en/latest/) · 组织维护
 
 **时序图机器学习研究库：统一离散/连续时间图训练**
 

@@ -1,6 +1,6 @@
 # plingjs/pling
 
-⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
+⭐ 122 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/plingjs/pling) · [官网](https://plingjs.dev) · 组织维护 · 中文 README
 
 **给 Web 应用声明 agent 能力边界的开放接口层**
 

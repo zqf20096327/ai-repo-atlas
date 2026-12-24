@@ -1,6 +1,6 @@
 # nguyenduytan/codex-context-optimizer
 
-⭐ 13 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/nguyenduytan/codex-context-optimizer) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-10-15 · [GitHub](https://github.com/nguyenduytan/codex-context-optimizer) · 个人维护 · 中文 README
 
 **为 Codex CLI 本地编译上下文与执行预算的开发者工具**
 

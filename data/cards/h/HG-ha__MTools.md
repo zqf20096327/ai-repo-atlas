@@ -1,16 +1,16 @@
 # HG-ha/MTools
 
-⭐ 1,409 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
+⭐ 1,410 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HG-ha/MTools) · 个人维护 · 中文 README
 
-**给个人用户的离线桌面工具箱：160+ 工具与本地 GPU AI**
+**离线优先桌面工具箱：160+ 工具与本地全模态 AI、MCP 服务**
 
-基于 Python 与 Flet 构建的跨平台桌面工具箱，将 160+ 项功能集成在单一软件内：图片处理、音视频剪辑与超分插帧、OCR、PDF/Office 文档、开发调试与远程连接工具，文件默认全部本机处理。内置本地模型工作台，原生驱动 llama.cpp 与 stable-diffusion.cpp，免配 Python/PyTorch 环境即可运行文本对话、文生图、文生视频、语音合成与克隆，并按平台自动调用 CUDA/DirectML/Metal 加速。可将本地模型暴露为 OpenAI/Ollama 双协议 HTTP 服务，并通过内置 MCP 服务供外部 Agent 调用全部桌面工具。提供 Windows/macOS/Linux 预编译安装包，也可从源码运行。
+基于 Python/Flet 的跨平台桌面工具箱，将图片、音视频、文档、开发运维等 160+ 项工具与本地全模态 AI 集成于单一应用，文件默认本机处理。AI 部分通过 llama.cpp 与 stable-diffusion.cpp 运行文本对话、视觉 OCR、文生图/视频、语音合成与克隆；可将本地模型暴露为 OpenAI/Ollama 双协议 API，并通过内置 MCP 服务让外部 Agent 调用全部桌面工具。提供 Windows/macOS/Linux 预编译安装包，或以 Python 3.12 + uv 从源码运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 160+ 项工具集成于单一桌面软件，文件默认本机离线处理
-- 免配 Python 环境直接本地运行 LLM/文生图/文生视频/语音克隆
-- OpenAI & Ollama 双协议本地 API 网关（默认 127.0.0.1:11435）
-- 内置 Streamable HTTP MCP 服务，供外部 Agent 调用全部桌面工具
+- 160+ 项本地工具，覆盖图片、音视频、文档与开发运维
+- OpenAI & Ollama 双协议本地 API 网关（含全模态端点）
+- Streamable HTTP MCP 服务，供 Claude Code/Cursor 等 Agent 调用工具
+- 自动调用 CUDA/DirectML/Apple Metal 硬件加速，免配 PyTorch 环境
 
 ## 适用场景
 
-- 本地离线处理图片、音视频与文档，不上传云端
-- 在没有 Python 环境的电脑上直接运行本地大模型与 AI 绘画
-- 把本地模型暴露成 API 给 Cursor、Claude Code 等工具调用
-- SSH/VNC/RDP/IPMI 多协议远程运维与开发调试一站式完成
+- 离线环境下完成图片、音视频、文档批量处理
+- 把本地大模型以标准 API 供其他客户端调用
+- 让 AI Agent 通过 MCP 直接操作桌面工具集
+- 用全局快捷键呼出剪贴板历史与记事浮窗
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` `OCR` · 领域:内容生成
+`图像生成` `语音合成` `OCR` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L22: - **告别广告网站与隐私上传**：内置 **160+ 项**图片处理、音视频剪辑与超分/插帧、OCR 识别、PDF/Office 文档、开发调试与系统效率工具，**所有文件与数据默认完全在本机处理**，开箱即用、免费开源。
-> L23: - **开箱即用的全模态本地 AI**：无需折腾 Python / PyTorch 环境，直接在桌面本地运行大模型对话、多模态看图识字、AI 绘画、AI 视频、离线语音转文字/配音克隆与 AI 音乐，自动调用 NVIDIA CUD
-> L25: - **为 AI Agent 与开发者而生**：一键把本机已安装的模型暴露为 **OpenAI & Ollama 双协议本地 API**，并通过内置 **MCP 服务**让 Claude Code、Cursor、OpenClaw 
+> L8: 一款**全能、离线优先、Agent 友好、支持本地 GPU 加速**的跨平台开源桌面工具箱
+> L28: - **为 AI Agent 与开发者而生**：一键把本机已安装的模型暴露为 **OpenAI & Ollama 双协议本地 API**，并通过内置 **MCP 服务**让 Claude Code、Cursor、OpenClaw 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `bd15e9d84920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f7b640bd7a86` · [字段定义](../../DATASET.md)*

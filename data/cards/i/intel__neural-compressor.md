@@ -1,6 +1,6 @@
 # intel/neural-compressor
 
-⭐ 2,744 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护 · 中文 README
+⭐ 2,744 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/intel/neural-compressor) · [官网](https://intel.github.io/neural-compressor/) · 组织维护 · 中文 README
 
 **面向深度学习开发者的低比特量化与模型压缩 Python 库**
 

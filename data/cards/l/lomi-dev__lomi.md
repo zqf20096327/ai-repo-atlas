@@ -1,6 +1,6 @@
 # lomi-dev/lomi
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lomi-dev/lomi) · [官网](https://lomi.dev/) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lomi-dev/lomi) · [官网](https://lomi.dev/) · 个人维护
 
 **面向终端驱动开发的开源桌面工作区**
 

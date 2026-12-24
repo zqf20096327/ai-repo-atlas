@@ -1,6 +1,6 @@
 # khoj-ai/flare
 
-⭐ 13 · Astro · 推送 2025-12-28 · [GitHub](https://github.com/khoj-ai/flare) · [官网](https://blog.khoj.dev) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Khoj 官方博客站点：基于 Astro 的静态博客页面**
 

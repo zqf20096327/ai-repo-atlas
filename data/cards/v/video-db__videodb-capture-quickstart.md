@@ -1,6 +1,6 @@
 # video-db/videodb-capture-quickstart
 
-⭐ 29 · Python · ISC · 推送 2026-12-03 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
+⭐ 29 · Python · ISC · 推送 2026-12-24 · [GitHub](https://github.com/video-db/videodb-capture-quickstart) · [官网](https://docs.videodb.io/pages/ingest/capture-sdks/overview) · 组织维护
 
 **让 AI agent 实时读取桌面屏幕与声音的开发者 SDK**
 

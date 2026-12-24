@@ -1,6 +1,6 @@
 # dzul019/termon-android
 
-⭐ 4 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dzul019/termon-android) · 个人维护
+⭐ 4 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dzul019/termon-android) · 个人维护
 
 **安卓 Root/Shizuku/无 Root 性能工具箱，内置本地 BYOK AI Agent**
 

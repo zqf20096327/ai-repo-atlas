@@ -1,6 +1,6 @@
 # DC-ET/mao
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 个人维护 · 中文 README
+⭐ 44 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 个人维护 · 中文 README
 
 **团队自托管 AI Agent 平台，统一管理角色化智能体**
 

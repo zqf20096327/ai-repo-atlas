@@ -1,6 +1,6 @@
 # v0lka/c0wrk
 
-⭐ 47 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/v0lka/c0wrk) · 组织维护
+⭐ 48 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/v0lka/c0wrk) · 组织维护
 
 **面向研发写作与编码任务的桌面 AI Agent 应用**
 

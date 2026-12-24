@@ -1,6 +1,6 @@
 # centminmod/or-cli
 
-⭐ 21 · 推送 2025-12-28 · [GitHub](https://github.com/centminmod/or-cli) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **通过 OpenRouter/Cloudflare/Ollama 调用 AI 模型的命令行工具**
 

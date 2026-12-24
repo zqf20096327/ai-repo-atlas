@@ -1,6 +1,6 @@
 # supermemoryai/memorybench
 
-⭐ 344 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
+⭐ 344 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/supermemoryai/memorybench) · [官网](https://supermemory.ai/docs/memorybench/overview) · 组织维护
 
 **AI 记忆系统评测框架：可复现、可审计地运行记忆基准**
 

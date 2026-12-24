@@ -1,6 +1,6 @@
 # ys-zong/awesome-self-supervised-multimodal-learning
 
-⭐ 280 · 推送 2026-11-07 · [GitHub](https://github.com/ys-zong/awesome-self-supervised-multimodal-learning) · [官网](https://arxiv.org/abs/2304.01008) · 个人维护
+⭐ 281 · 推送 2026-11-07 · [GitHub](https://github.com/ys-zong/awesome-self-supervised-multimodal-learning) · [官网](https://arxiv.org/abs/2304.01008) · 个人维护
 
 **自监督多模态学习论文与资源策展清单**
 

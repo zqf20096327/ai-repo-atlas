@@ -1,6 +1,6 @@
 # OpenQML-org/OpenQML
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
+⭐ 128 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OpenQML-org/OpenQML) · [官网](https://openqml.org) · 组织维护
 
 **量子态 AI 与量子-经典混合模型训练的 Python 库**
 

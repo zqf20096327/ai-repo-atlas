@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 156 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
 
 **为多个编码代理提供共享记忆、危险命令防护与代理间邮件的桌面应用/插件**
 

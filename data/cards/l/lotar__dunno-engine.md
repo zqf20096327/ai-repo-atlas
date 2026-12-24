@@ -1,6 +1,6 @@
 # lotar/dunno-engine
 
-⭐ 94 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
+⭐ 95 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/lotar/dunno-engine) · 个人维护
 
 **在单卡 Blackwell 与 Apple Silicon 上本地推理 LLM 的引擎**
 

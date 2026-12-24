@@ -1,6 +1,6 @@
 # qrcode-ai-com/qrcode-barcode-scanner-comfyui
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui) · [官网](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/comfyui) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui) · [官网](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/comfyui) · 组织维护
 
 **ComfyUI 节点：本地批量读取图像中的二维码与条形码**
 

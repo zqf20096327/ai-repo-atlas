@@ -1,6 +1,6 @@
 # basketikun/chatgpt2api
 
-⭐ 7,201 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
+⭐ 7,210 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/basketikun/chatgpt2api) · [官网](https://linux.do) · 个人维护 · 中文 README
 
 **为开发者提供 ChatGPT 官网能力的 OpenAI 兼容 API 代理**
 

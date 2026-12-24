@@ -1,6 +1,6 @@
 # BTekV4/comfyui-imagine
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/BTekV4/comfyui-imagine) · [官网](https://github.com/BTekV4/comfyui-imagine#readme) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BTekV4/comfyui-imagine) · [官网](https://github.com/BTekV4/comfyui-imagine#readme) · 个人维护
 
 **本地运行的 ComfyUI 工作室：一句话生成图像与视频**
 

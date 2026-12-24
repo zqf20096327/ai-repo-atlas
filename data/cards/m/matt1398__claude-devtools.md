@@ -1,6 +1,6 @@
 # matt1398/claude-devtools
 
-⭐ 4,100 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/matt1398/claude-devtools) · [官网](https://claude-dev.tools) · 个人维护
+⭐ 4,102 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/matt1398/claude-devtools) · [官网](https://claude-dev.tools) · 个人维护
 
 **给 Claude Code 用户的本地会话日志可视化调试工具**
 

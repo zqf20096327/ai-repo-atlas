@@ -1,16 +1,16 @@
 # Open-Source-Legal/OpenContracts
 
-⭐ 1,589 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Open-Source-Legal/OpenContracts) · [官网](https://open-source-legal.github.io/OpenContracts/) · 组织维护
+⭐ 1,590 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Open-Source-Legal/OpenContracts) · [官网](https://open-source-legal.github.io/OpenContracts/) · 组织维护
 
-**法律文档开源后端：摄入、标注、引用图谱与 Agent 接入**
+**法律 AI 的开源文档后端：语料入库、标注、引用图谱与 Agent**
 
-自托管的法律 AI 文档后端：将合同、SEC 文件、法规等文档摄入后构建可编程引用图谱，提供解析、权限、人工标注、结构化抽取、文档/语料级 AI Agent 与内置 MCP 服务器，全部通过 GraphQL、REST、MCP 与 React UI 四个界面访问。抽取任务经 Celery worker 分布执行，解析/嵌入/缩略图组件可插拔替换。MIT 许可，自 2019 年起迭代，属 Open Source Legal 技术栈的一部分。
+自托管的法律文档后端：将合同、SEC 文件、法规等入库为语料库，解析后构建可编程引用图谱，提供 GraphQL/REST API、内置 MCP 服务器与 React UI 三个访问面。机制包括人工标注作为图谱基准、fieldset 结构化抽取（Celery 并行、逐格人工审核）、可插拔解析/嵌入管线、向量与全文检索、版本化语料库（可 fork）。MIT 许可，桌面版支持单人本地运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一键安装 collection intelligence：Agent 描述/摘要每份文档并自动构建引用边
-- 内置 MCP 服务器（/mcp/ 端点、llms.txt 与 mcp.json 发现面）供 Claude、Cursor 等客户端访问语料
-- fieldset 结构化抽取经 Celery 分布执行，每单元格支持人工 approve/reject
-- 解析、嵌入、缩略图组件可插拔替换，下游功能不变
+- 一键安装 intelligence bundle：Agent 摘要文档并自动构建引用边
+- 内置 MCP 服务器，Claude/Cursor 等 MCP 客户端可直接检索语料并提议标注
+- fieldset 结构化抽取：自然语言查询跨数百文档运行，人工逐格审批
+- 语料库版本控制与 fork：分支、共享、恢复任意版本
 
 ## 适用场景
 
-- 把合同/SEC 文件库变成可导航的引用图谱
-- 通过 fieldset 对数百份文档批量做结构化条款抽取
-- 让团队 Agent 基于人工标注语料给出有出处的回答
-- 用 MCP 把文档语料接入 Claude、Cursor 等工具
+- 把合同/SEC 文件库转成可导航的引用图谱并溯源提问
+- 让外部 Agent 通过 MCP 检索和标注自有语料库
+- 跨数百份文档批量跑字段抽取并人工审核结果
+- 团队协作标注法律文档并共享语料
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: Point OpenContracts at a repository of contracts, filings or statutes and get a programmable citation graph — parsin
-> L37: agent whose answers come back grounded and cited.
-> L56: Spin up a document- or corpus-scoped agent in a couple of lines. Stream a chat response, or get a typed object back
+> L9: > Same graph, three surfaces: a **GraphQL + REST API** for your apps, a **Model Context Protocol** server for your a
+> L98: |Backend|**OpenContracts** (this repository)|Document backend: ingestion, annotation, permissions, citation graph a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b8ee8be8293b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `986d58958b50` · [字段定义](../../DATASET.md)*

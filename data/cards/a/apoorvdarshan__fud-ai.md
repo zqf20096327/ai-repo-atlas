@@ -1,6 +1,6 @@
 # apoorvdarshan/fud-ai
 
-⭐ 613 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
+⭐ 614 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
 
 **开源本地优先的 AI 卡路里与锻炼追踪 App（iOS/Android）**
 

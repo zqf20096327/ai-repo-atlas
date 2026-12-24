@@ -1,6 +1,6 @@
 # OWASP/wrongsecrets
 
-⭐ 1,487 · HTML · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
+⭐ 1,488 · HTML · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/OWASP/wrongsecrets) · [官网](https://owasp.org/www-project-wrongsecrets/) · 组织维护
 
 **密钥管理错误用法的教学挑战游戏，供开发者练习发现泄露的 secrets**
 

@@ -1,6 +1,6 @@
 # RiggdAI/uniqent
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/RiggdAI/uniqent) · [官网](https://uniqent.ai) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RiggdAI/uniqent) · [官网](https://uniqent.ai) · 组织维护
 
 **AI agent "大脑"打包与跨框架安装的开放标准与工具链**
 

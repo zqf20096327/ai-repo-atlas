@@ -1,6 +1,6 @@
 # ClickHouse/data-agent-mnist
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ClickHouse/data-agent-mnist) · [官网](https://clickhouse.com/blog/agentic-analytics-benchmark-data-agent-mnist) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ClickHouse/data-agent-mnist) · [官网](https://clickhouse.com/blog/agentic-analytics-benchmark-data-agent-mnist) · 组织维护
 
 **用自有 ClickHouse 数仓构建分析型 agent 评测基准的工具集**
 

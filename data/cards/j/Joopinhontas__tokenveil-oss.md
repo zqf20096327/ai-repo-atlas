@@ -1,6 +1,6 @@
 # Joopinhontas/tokenveil-oss
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Joopinhontas/tokenveil-oss) · [官网](https://tokenveil.eu/) · 个人维护 · 中文 README
 
 **自托管代理：发给 AI 前替换敏感值为令牌，返回后还原**
 

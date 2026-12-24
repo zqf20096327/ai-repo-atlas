@@ -1,6 +1,6 @@
 # d1vai/d1v-cli
 
-⭐ 26 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 个人维护 · 中文 README
+⭐ 25 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 个人维护 · 中文 README
 
 **Rust 编写的本地 coding-agent 守护进程，会话不随窗口关闭**
 

@@ -1,6 +1,6 @@
 # clearml/clearml-server
 
-⭐ 470 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/clearml/clearml-server) · [官网](https://clear.ml/docs) · 组织维护
+⭐ 470 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/clearml/clearml-server) · [官网](https://clear.ml/docs) · 组织维护
 
 **ClearML 自托管后端服务器：实验管理与协作的基础设施**
 

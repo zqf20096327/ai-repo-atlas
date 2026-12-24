@@ -1,6 +1,6 @@
 # rwjdk/agent-framework-samples
 
-⭐ 344 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rwjdk/agent-framework-samples) · [官网](https://youtube.com/playlist?list=PLhGl0l5La4sYXjYOBv7h9l7x6qNuW34Cx) · 个人维护
+⭐ 344 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rwjdk/agent-framework-samples) · [官网](https://youtube.com/playlist?list=PLhGl0l5La4sYXjYOBv7h9l7x6qNuW34Cx) · 个人维护
 
 **微软 Agent Framework 的 C# 示例代码集**
 

@@ -1,6 +1,6 @@
 # MatrixCoreX/RustClaw
 
-⭐ 28 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MatrixCoreX/RustClaw) · [官网](https://rustclaw.matrixai.one/) · 个人维护 · 中文 README
+⭐ 28 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/MatrixCoreX/RustClaw) · [官网](https://rustclaw.matrixai.one/) · 个人维护 · 中文 README
 
 **自托管 Rust AI agent 平台：树莓派/Ubuntu/macOS 运行任务**
 

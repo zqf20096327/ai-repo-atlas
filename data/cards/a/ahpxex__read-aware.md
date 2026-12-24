@@ -1,6 +1,6 @@
 # ahpxex/read-aware
 
-⭐ 552 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护
+⭐ 553 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护
 
 **面向读者的多格式电子书阅读器，内置可自演化的阅读 agent**
 

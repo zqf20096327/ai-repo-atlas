@@ -1,6 +1,6 @@
 # SAIL-Research-Lab/BenchNetRL
 
-⭐ 40 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/SAIL-Research-Lab/BenchNetRL) · [官网](https://arxiv.org/abs/2505.15040) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/SAIL-Research-Lab/BenchNetRL) · [官网](https://arxiv.org/abs/2505.15040) · 组织维护
 
 **强化学习中神经网络架构的基准测试套件：横评 PPO 变体**
 

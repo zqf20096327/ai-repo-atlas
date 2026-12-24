@@ -1,6 +1,6 @@
 # robinAKL/agent-room
 
-⭐ 139 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 组织维护 · 中文 README
+⭐ 139 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/robinAKL/agent-room) · [官网](https://agent-room.com) · 组织维护 · 中文 README
 
 **让多个 AI 编码 agent 经 MCP 在同一房间实时协作**
 

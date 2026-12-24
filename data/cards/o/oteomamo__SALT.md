@@ -1,6 +1,6 @@
 # oteomamo/SALT
 
-⭐ 18 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/oteomamo/SALT) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oteomamo/SALT) · 组织维护
 
 **长文档压缩库：发送给 LLM 前保留高信息句子**
 

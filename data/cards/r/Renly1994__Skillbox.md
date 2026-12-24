@@ -1,6 +1,6 @@
 # Renly1994/Skillbox
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
+⭐ 63 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Renly1994/Skillbox) · 个人维护 · 中文 README
 
 **统一管理 Claude Code、Codex、Cursor 等 Agent 的 Skill 与 MCP**
 

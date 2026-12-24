@@ -1,6 +1,6 @@
 # SakethKanchi/parley
 
-⭐ 40 · JavaScript · ISC · 推送 2026-12-21 · [GitHub](https://github.com/SakethKanchi/parley) · [官网](https://sakethkanchi.github.io/parley-landing/) · 个人维护
+⭐ 40 · JavaScript · ISC · 推送 2026-12-24 · [GitHub](https://github.com/SakethKanchi/parley) · [官网](https://sakethkanchi.github.io/parley-landing/) · 个人维护
 
 **自托管 Discord 机器人：录音、本地转录并生成结构化会议笔记**
 

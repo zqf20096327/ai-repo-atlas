@@ -1,6 +1,6 @@
 # cookiy-ai/user-research-skill
 
-⭐ 1,520 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cookiy-ai/user-research-skill) · [官网](https://cookiy.ai) · 组织维护
+⭐ 1,520 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cookiy-ai/user-research-skill) · [官网](https://cookiy.ai) · 组织维护
 
 **让 AI agent 直接开展用户研究的技能：访谈、调研、招募**
 

@@ -1,10 +1,10 @@
 # Panniantong/Agent-Reach
 
-⭐ 123,192 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Panniantong/Agent-Reach) · [官网](https://agent-reach.ai) · 个人维护 · 中文 README
+⭐ 123,408 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Panniantong/Agent-Reach) · [官网](https://agent-reach.ai) · 个人维护 · 中文 README
 
-**给 AI Agent 接入全网读取搜索能力的本地 CLI/MCP 工具**
+**给 AI Agent 装上互联网读取/搜索能力的本地 CLI**
 
-一个本地安装的命令行工具，通过 MCP 或本地命令让 AI Agent 读取和搜索 14 个渠道的内容，包括小红书、B站、YouTube、Reddit、GitHub、V2EX、雪球等，支持字幕提取、语音转文字、评论读取等操作。默认渠道装好即用，可选渠道（如小红书、Boss直聘）通过对话开启并自动安装依赖。只读不发帖，登录态仅保留本机。另有作者团队托管的云端版，提供 60+ 数据源并按量计费。安装通过 GitHub Release 包配合 uv 完成。
+一个本地 CLI/MCP 工具，把 14 个渠道（B站、V2EX、GitHub、YouTube、网页默认；小红书、雪球、Reddit 等可选/实验）的搜索与内容读取接入 Claude Code、Codex、Cursor 等支持 MCP 或本地命令的 Agent，让用户用自然语言让 Agent 抓取登录内容、字幕、行情等。安装走 install.md 一句话交给 Agent 完成，登录态仅存本机、只读不发帖；另有按量计费的云端版提供 60+ 数据源。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 14 个渠道的搜索与读取：小红书笔记评论、B站/YouTube 字幕、Reddit 帖子等
-- 通过 MCP 或本地命令接入 Claude Code、Codex、Cursor 等 Agent
-- 只读设计，登录态仅存本机独立专用浏览器，不读密码库
-- 云端版额外提供抖音、TikTok、微信公众号等 60+ 数据源
+- 14 个渠道的搜索与读取，字幕/播客语音转文字
+- 支持 MCP 与本地命令两种接入方式，可装进 Claude Code、Codex、Cursor 等 Agent
+- 登录态只留本机、只读不发帖；所有文件集中在 ~/.agent-reach/
+- 另提供托管运行的云端版（60+ 数据源，按量计费）
 
 ## 适用场景
 
-- 让 AI 帮我搜小红书上某产品的用户评价和高赞评论
-- 把 B站/YouTube 视频字幕拉出来让 AI 按要点总结
-- 让 AI 去 Reddit 和 V2EX 整理某工具的优缺点对比
+- 让 Agent 搜小红书评价、B站/YouTube 字幕并总结要点
+- 读 Reddit/V2EX 帖子整理优缺点对比
+- 查雪球实时行情与 GitHub 仓库/Issue 讨论
 
 ## 场景标签
 
@@ -43,8 +43,8 @@
 
 ## 证据(README 行号)
 
-> L90: - **本机 / 开源个人 Agent 与编程 Agent（开源版和云端版都支持）**：**Claude Code**、**Codex**、**Cursor**、**OpenClaw**、**WorkBuddy**，以及任何支持 
-> L102: |youtube|默认|视频信息、搜索、字幕、语音转文字|无；转文字需要 Groq 或 OpenAI Key|
+> L92: - **本机 / 开源个人 Agent 与编程 Agent（开源版和云端版都支持）**：**Claude Code**、**Codex**、**Cursor**、**OpenClaw**、**WorkBuddy**，以及任何支持 
+> L62: ||免费开源版（本仓库）|官方云端版 Agent Reach Cloud|
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `203feaa9ea8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `772a36d3c68f` · [字段定义](../../DATASET.md)*

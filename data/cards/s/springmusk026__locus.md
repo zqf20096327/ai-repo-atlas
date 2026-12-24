@@ -1,6 +1,6 @@
 # springmusk026/locus
 
-⭐ 22 · Kotlin · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/springmusk026/locus) · 个人维护
+⭐ 22 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/springmusk026/locus) · 个人维护
 
 **安卓本地优先 AI Agent：自带模型，带 Linux 工作区与可观察浏览器**
 

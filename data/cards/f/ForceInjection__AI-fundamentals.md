@@ -1,10 +1,10 @@
 # ForceInjection/AI-fundamentals
 
-⭐ 3,839 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
+⭐ 3,852 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ForceInjection/AI-fundamentals) · [官网](https://forceinjection.github.io) · 个人维护 · 中文 README
 
-**面向 AI 工程师的基础设施学习资源集：GPU/CUDA 到 LLM 与 Agent**
+**AI 基础设施工程师的系统学习资源库：GPU/CUDA/LLM/集群运维**
 
-以文章与学习路径形式组织的 AI 基础设施知识库，按六个主题线展开：硬件架构与互连、集群运维与 NCCL 通信、Kubernetes 云原生 AI 平台与 GPU 虚拟化、CUDA/TileLang/Triton 异构编程、LLM 应用开发（Spring AI、LangGraph、工作流编排）、机器学习与 LLM 理论基础。内容以中文文档为主，含 11 处可运行 Demo 的索引，附 2026 年度足迹交互页面；不提供可安装的软件产品本身。
+以文章与教程形式组织的 AI 基础设施学习资源集合，按六个主题线编排：硬件架构与互连、AI 集群运维与 NCCL 通信、云原生 AI 基础设施（Kubernetes/GPU 虚拟化/分布式存储）、CUDA 与异构编程（含 NPU/DPU）、LLM 应用开发与理论、机器学习基础。仓库提供 11 处可运行 Demo 的总索引及依赖说明，面向 AI 工程师、系统架构师与 GPU 编程开发者提供学习路径。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 六条主题线覆盖硬件互连、集群运维、云原生调度、CUDA 编程、LLM 开发与理论
-- 含 GPU 虚拟化与 HAMi 资源切分专题及参考实现代码与部署配置
-- 手搓系列：Attention/FlashAttention/GEMM/Tokenizer 的逐级实现与实测记录
-- 11 处可运行 Demo 的总索引，含依赖要求与验证状态
+- 六条主题线覆盖从 GPU 架构到 LLM 理论的技术栈
+- 含 HAMi GPU 虚拟化、TileLang、FlashAttention 手搓实现等专题文章
+- 提供 11 处可运行 Demo 的总索引（含依赖要求与验证状态）
+- 覆盖 NVIDIA CUDA 与华为昇腾 CANN 两条硬件路线
 
 ## 适用场景
 
-- 系统学习 GPU 架构、CUDA 编程与性能调优路径
-- 搭建或运维 Kubernetes 上的 AI 推理集群时查阅方案文章
-- 入门昇腾 NPU/CANN 编程与 PyTorch 迁移实战
-- 补齐 LLM 理论基础如 Tokenizer、RoPE、CoT 与嵌入技术
+- 系统学习 GPU 架构、CUDA 编程与性能调优
+- 搭建 Kubernetes 上的 AI 集群与 GPU 资源管理
+- 入门大语言模型理论与 Agent 应用开发
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: 本仓库是一个全面的人工智能基础设施（AI Infrastructure）学习资源集合，涵盖从硬件基础到高级应用的完整技术栈。内容包括 GPU 架构与编程、CUDA 开发、大语言模型、AI 系统设计、性能优化、企业级部署等核心领域，旨
+> L7: > - **适用人群**：AI 工程师、系统架构师、GPU 编程开发者、大模型应用开发者、技术研究人员。
 > L17: 727 篇新增文章 · 796 次提交 · 六条主题线，逐月生长：
-> L9: > - **想直接跑代码？** 全仓库 11 处可运行 Demo 的总索引见 **Demos 总索引**——含依赖要求、对应文章与验证状态。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26207d78f6e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0bace2a9c230` · [字段定义](../../DATASET.md)*

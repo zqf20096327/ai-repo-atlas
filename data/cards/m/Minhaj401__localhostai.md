@@ -1,6 +1,6 @@
 # Minhaj401/localhostai
 
-⭐ 14 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Minhaj401/localhostai) · [官网](https://local-host-ai.vercel.app) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Minhaj401/localhostai) · [官网](https://local-host-ai.vercel.app) · 个人维护
 
 **笔记本+安卓手机协同的本地 LLM 推理系统**
 

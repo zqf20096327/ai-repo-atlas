@@ -1,6 +1,6 @@
 # litefuse/litefuse
 
-⭐ 121 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/litefuse/litefuse) · [官网](https://litefuse.ai) · 组织维护 · 中文 README
+⭐ 121 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/litefuse/litefuse) · [官网](https://litefuse.ai) · 组织维护 · 中文 README
 
 **开源 LLM 工程平台：团队协作开发、监控、评测与调试 AI 应用**
 

@@ -1,6 +1,6 @@
 # cocoonstack/cocoon
 
-⭐ 275 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
+⭐ 275 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cocoonstack/cocoon) · [官网](https://cocoonstack.github.io/cocoon/) · 组织维护
 
 **基于 Cloud Hypervisor 的轻量 MicroVM 引擎，类 Docker CLI 管理 VM**
 

@@ -1,6 +1,6 @@
 # Nightbr/factorai
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 组织维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 组织维护
 
 **以会话为单位的桌面端多 Agent 开发环境管理器**
 

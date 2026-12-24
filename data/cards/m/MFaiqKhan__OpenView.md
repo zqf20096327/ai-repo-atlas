@@ -1,6 +1,6 @@
 # MFaiqKhan/OpenView
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MFaiqKhan/OpenView) · 个人维护
 
 **开源语音桌面操作 agent，Linux/Windows 可用本地模型**
 

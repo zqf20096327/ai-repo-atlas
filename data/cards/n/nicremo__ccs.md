@@ -1,6 +1,6 @@
 # nicremo/ccs
 
-⭐ 11 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/nicremo/ccs) · [官网](https://github.com/Nicremo/ccs) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-07-05 · [GitHub](https://github.com/nicremo/ccs) · [官网](https://github.com/Nicremo/ccs) · 个人维护
 
 **切换 Claude Code 后端模型的 CLI：免手改配置接入国产模型**
 

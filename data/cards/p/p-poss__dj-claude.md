@@ -1,6 +1,6 @@
 # p-poss/dj-claude
 
-⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-06-02 · [GitHub](https://github.com/p-poss/dj-claude) · [官网](https://www.claude.dj/) · 个人维护
+⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/p-poss/dj-claude) · [官网](https://www.claude.dj/) · 个人维护
 
 **供 AI agent 即时作曲演奏的音乐 MCP 服务器，支持多 agent 合奏**
 

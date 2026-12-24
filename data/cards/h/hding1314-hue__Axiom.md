@@ -1,6 +1,6 @@
 # hding1314-hue/Axiom
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hding1314-hue/Axiom) · [官网](https://github.com/hding1314-hue/Axiom/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hding1314-hue/Axiom) · [官网](https://github.com/hding1314-hue/Axiom/releases/latest) · 个人维护 · 中文 README
 
 **面向航空航天与工科的本地 AI 工程工作台**
 

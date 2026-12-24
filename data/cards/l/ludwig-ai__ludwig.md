@@ -1,16 +1,16 @@
 # ludwig-ai/ludwig
 
-⭐ 11,793 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
+⭐ 11,792 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
 
-**声明式低代码深度学习框架：YAML 配置训练微调 LLM 与多模态模型**
+**低代码深度学习框架：用 YAML 配置训练微调 LLM 与多模态模型**
 
-Ludwig 是一个声明式深度学习框架，用户通过 YAML 配置文件训练、微调和部署模型，覆盖 LLM 微调（SFT、DPO/KTO/ORPO/GRPO、LoRA 系 PEFT、QLoRA 量化、VLM 多模态微调）、表格/多模态分类、时序预测与图像分割等任务。提供 CLI 命令（train/predict/serve/generate_config）、REST API 服务、Ray 分布式训练后端、Optuna/Ray Tune 超参搜索，以及 Hugging Face Hub 上传与 vLLM 部署路径。需要 Python 3.12+ 与 PyTorch 2.7+。
+声明式深度学习框架，通过 YAML 配置文件和 CLI 命令完成模型训练、微调与部署，覆盖 LLM 微调（SFT、DPO/KTO/ORPO/GRPO 对齐、LoRA 类 PEFT 适配器、4-bit QLoRA 量化）、多模态与表格分类、时序预测、图像分割等任务。训练侧支持 Ray 分布式、超参搜索（Ray Tune/Optuna）与 AutoML；部署侧提供 FastAPI REST 服务、vLLM 服务、Ray Serve/KServe 及 HuggingFace Hub 导出。需 Python 3.12+，提供 Docker 镜像。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Ludwig 是一个声明式深度学习框架，用户通过 YAML 配置文件训�
 
 ## 能力要点
 
-- YAML 配置驱动训练，无模板代码（ludwig train/predict/serve CLI）
-- LLM 微调全谱系：SFT、DPO/KTO/ORPO/GRPO、LoRA/DoRA/VeRA/PiSSA、4-bit QLoRA
-- 多模态输入支持文本/图像/音频/时序等 12 类特征，含 VLM 微调（LLaVA、Qwen2-VL、InternVL）
-- 分布式训练（DDP/FSDP/DeepSpeed/Ray）与 vLLM、Ray Serve、KServe 部署路径
+- YAML 配置驱动，ludwig train/predict/serve 全流程 CLI
+- LLM 全谱微调：SFT、DPO/KTO/ORPO/GRPO、多类型 LoRA 适配器与量化
+- 多模态输入：文本/图像/音频/时序等 12 种特征类型
+- 部署通道：REST API、vLLM、Ray Serve、KServe、ONNX 导出
 
 ## 适用场景
 
-- 用一行 YAML + LoRA 微调 Llama 类模型做指令跟随
-- 对表格数据做分类/回归预测并自动搜索超参
-- 训练图文多模态分类或语义分割模型
-- 把训练好的模型导出并通过 REST API 或 vLLM 提供服务
+- 用自己的数据对 Llama 等基座模型做指令微调与对齐训练
+- 零样板代码搭建表格/多模态分类模型
+- 把训练好的模型通过 REST API 或 vLLM 提供服务
+- 用 Ray 集群做分布式训练与超参搜索
 
 ## 场景标签
 
@@ -39,7 +39,8 @@ Ludwig 是一个声明式深度学习框架，用户通过 YAML 配置文件训�
 ## 证据(README 行号)
 
 > L18: Ludwig is a **declarative deep learning framework** that lets you train, fine-tune, and deploy AI models — from LLM
-> L31: **Tech stack:** Python 3.12 · PyTorch 2.7+ · Pydantic 2 · Transformers 5 · Ray 2.54
+> L173: - **Distributed training**: HuggingFace Accelerate with DDP, FSDP, DeepSpeed (zero-code changes)
+> L193: - **REST API**: FastAPI server with Prometheus metrics and structured logging (`ludwig serve`)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3c2f019c2912` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ab9a38e0a5a1` · [字段定义](../../DATASET.md)*

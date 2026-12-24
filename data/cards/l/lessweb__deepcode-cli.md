@@ -1,6 +1,6 @@
 # lessweb/deepcode-cli
 
-⭐ 2,187 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lessweb/deepcode-cli) · [官网](https://deepcode.vegamo.cn) · 组织维护 · 中文 README
+⭐ 2,186 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lessweb/deepcode-cli) · [官网](https://deepcode.vegamo.cn) · 组织维护 · 中文 README
 
 **为 DeepSeek 模型调优的终端 AI 编码助手 CLI**
 

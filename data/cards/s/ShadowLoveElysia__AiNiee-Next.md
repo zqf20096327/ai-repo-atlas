@@ -1,6 +1,6 @@
 # ShadowLoveElysia/AiNiee-Next
 
-⭐ 270 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ShadowLoveElysia/AiNiee-Next) · 个人维护 · 中文 README
+⭐ 270 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ShadowLoveElysia/AiNiee-Next) · 个人维护 · 中文 README
 
 **面向译者与本地化者的 LLM 批量翻译工具**
 

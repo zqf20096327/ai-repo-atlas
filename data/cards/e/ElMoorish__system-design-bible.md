@@ -1,6 +1,6 @@
 # ElMoorish/system-design-bible
 
-⭐ 16 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/ElMoorish/system-design-bible) · 个人维护
+⭐ 17 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/ElMoorish/system-design-bible) · 个人维护
 
 **面向 AI 时代的系统设计参考手册：经典模式加 LLM/RAG/Agent 新内容**
 

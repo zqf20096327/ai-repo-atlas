@@ -1,6 +1,6 @@
 # NeptuneHub/audiomuse-ai-plugin
 
-⭐ 152 · C# · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NeptuneHub/audiomuse-ai-plugin) · 组织维护
+⭐ 153 · C# · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/NeptuneHub/audiomuse-ai-plugin) · 组织维护
 
 **把 AudioMuse-AI 音乐声学分析接入 Jellyfin 的插件**
 

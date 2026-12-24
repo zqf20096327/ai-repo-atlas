@@ -1,6 +1,6 @@
 # gogoymh/ontology-anything
 
-⭐ 1,831 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护
+⭐ 1,867 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gogoymh/ontology-anything) · [官网](https://goyodrive.com/) · 个人维护
 
 **把任意数据转成带出处的本体知识图谱的无状态 Rust CLI/服务**
 

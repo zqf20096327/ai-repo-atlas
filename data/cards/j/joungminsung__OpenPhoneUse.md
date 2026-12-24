@@ -1,6 +1,6 @@
 # joungminsung/OpenPhoneUse
 
-⭐ 271 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护 · 中文 README
+⭐ 280 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/joungminsung/OpenPhoneUse) · [官网](https://joungminsung.github.io/OpenPhoneUse/) · 组织维护 · 中文 README
 
 **Android 手机上的 AI 代理应用：替你读屏、点按、输入完成任务**
 

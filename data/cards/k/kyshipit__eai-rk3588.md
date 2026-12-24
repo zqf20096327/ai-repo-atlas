@@ -1,6 +1,6 @@
 # kyshipit/eai-rk3588
 
-⭐ 20 · C · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kyshipit/eai-rk3588) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **RK3588 边缘推理平台：检测-识别-语音对话流水线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

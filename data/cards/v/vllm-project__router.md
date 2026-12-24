@@ -1,6 +1,6 @@
 # vllm-project/router
 
-⭐ 573 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/router) · 组织维护
+⭐ 573 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/router) · 组织维护
 
 **vLLM 大规模部署的请求路由器：负载均衡与 P/D 分离**
 

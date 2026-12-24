@@ -1,6 +1,6 @@
 # Academic-ID/sapienAI
 
-⭐ 210 · Shell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Academic-ID/sapienAI) · [官网](https://academicid.io/) · 组织维护
+⭐ 209 · Shell · NOASSERTION · 推送 2026-11-20 · [GitHub](https://github.com/Academic-ID/sapienAI) · [官网](https://academicid.io/) · 组织维护
 
 **面向科研人员的自托管 AI 研究工作区与学术聊天应用**
 

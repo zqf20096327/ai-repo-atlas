@@ -1,6 +1,6 @@
 # juzhang1999/ai-image-enlarger-pro
 
-⭐ 392 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/juzhang1999/ai-image-enlarger-pro) · [官网](https://juzhang1999.github.io/ai-image-enlarger-pro/) · 个人维护
+⭐ 392 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/juzhang1999/ai-image-enlarger-pro) · [官网](https://juzhang1999.github.io/ai-image-enlarger-pro/) · 个人维护
 
 **面向摄影师与设计师的 Windows 图片放大与打印准备应用**
 

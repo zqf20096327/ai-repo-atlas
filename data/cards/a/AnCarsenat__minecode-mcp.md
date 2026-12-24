@@ -1,6 +1,6 @@
 # AnCarsenat/minecode-mcp
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/AnCarsenat/minecode-mcp) · [官网](https://pypi.org/project/minecode-mcp/) · 个人维护
+⭐ 16 · Python · GPL-3.0 · 推送 2026-11-08 · [GitHub](https://github.com/AnCarsenat/minecode-mcp) · [官网](https://pypi.org/project/minecode-mcp/) · 个人维护
 
 **面向 AI 助手的 Minecraft 版本数据 MCP 服务器**
 

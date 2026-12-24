@@ -1,6 +1,6 @@
 # naganandy/graph-based-deep-learning-literature
 
-⭐ 5,121 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/naganandy/graph-based-deep-learning-literature) · 个人维护
+⭐ 5,120 · Jupyter Notebook · MIT · 推送 2026-12-17 · [GitHub](https://github.com/naganandy/graph-based-deep-learning-literature) · 个人维护
 
 **图深度学习会议论文链接汇总清单，供研究者查阅**
 

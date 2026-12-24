@@ -1,6 +1,6 @@
 # theprototype-app/core
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 个人维护
+⭐ 39 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/theprototype-app/core) · [官网](https://theprototype.app) · 个人维护
 
 **浏览器内协作 P2P 3D 原型编辑器，可选 AI 场景助手**
 

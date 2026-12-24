@@ -1,10 +1,10 @@
 # TauricResearch/TradingAgents
 
-⭐ 127,169 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/TauricResearch/TradingAgents) · [官网](https://tauric.ai) · 组织维护 · 中文 README
+⭐ 127,255 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/TauricResearch/TradingAgents) · [官网](https://tauric.ai) · 组织维护
 
-**终端金融研究 Agent：提问后给出带来源标注的研究答案**
+**面向投资研究的终端多智能体金融研究助手**
 
-以终端 CLI 形式运行的金融研究 Agent：用户输入问题，主 Agent 制定研究计划、调用数据与计算工具，并向权益研究、宏观策略、量化研究、风险分析等专职 Agent 咨询，产出带来源编号的答案，可导出为 PDF 报告或 Markdown。支持自述的 agents 与 skills 扩展（Markdown 文件）。限制：仅做研究与回答，不执行交易；多数 Provider 需 API key。
+TradingAgents 是一个终端形态的 agentic 金融研究工具：主 agent 负责规划研究、调用数据与计算工具，并按需向股权研究、宏观策略、量化研究、风险分析四个专职 agent 分派任务，各自独立上下文运行。回答中每个数字均标注来源并附编号来源列表；已知研究类型走预置技能（公司分析、DCF 估值、技术分析、组合风险评估等），用户可用 Markdown 文件自行添加 agent 与技能。通过安装脚本或 npm 安装，运行需配置 API key 或自托管模型地址。
 
 ## 筛选速览
 
@@ -26,26 +26,26 @@
 
 ## 能力要点
 
-- 主 Agent 分派任务给权益/宏观/量化/风险四类专职 Agent（各自独立上下文）
-- 答案中每个数字标注来源，并附编号来源列表
-- 按公司/估值/市场/风险提供内置研究 skills，可用 Markdown 自定义扩展
-- 支持 /model 选择模型与推理强度、/resume 恢复会话、/export 导出报告
+- 主 agent 协调四个专职 agent（股权/宏观/量化/风险），各自独立上下文
+- 回答中每个数字标注来源并附编号来源列表
+- 预置估值、市场、风险等研究技能，可用 Markdown 文件自定义 agent 与技能
+- 支持多种模型后端，包括自托管 vLLM/Ollama 与 ChatGPT 订阅登录
 
 ## 适用场景
 
-- 在终端里向 Agent 提问并获取带出处的公司基本面研究
-- 生成收益预览、DCF 估值、技术分析等结构化研究报告
-- 对持仓做风险评估与组合回顾，并导出 PDF 报告
+- 对公司财报、估值与行业做结构化研究并生成带来源的报告
+- 分析仓位风险与可能触发亏损的因素
+- 导出会话为 PDF 报告或 Markdown 留存
 
 ## 场景标签
 
-`金融量化` · 领域:学习与行业
+`多智能体` `金融量化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L66: Type a question and press Enter. Every figure in the answer is marked with its source, and a numbered list of
 > L86: The main agent plans the research, reads what the question needs with its data tools, and works the numbers
-> L106: and answers; it does not place trades.
+> L91: |Equity Research|a company's statements, filings, estimates, valuation, ownership and news|
+> L58: |Self-hosted models (vLLM, Ollama)|its address and model|
 
 ## 星数曲线
 
@@ -61,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `c7d60b6fc387` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a0c5971e51a` · [字段定义](../../DATASET.md)*

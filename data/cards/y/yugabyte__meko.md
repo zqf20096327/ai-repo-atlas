@@ -1,6 +1,6 @@
 # yugabyte/meko
 
-⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yugabyte/meko) · [官网](https://mekodata.ai) · 组织维护
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yugabyte/meko) · [官网](https://mekodata.ai) · 组织维护
 
 **为 AI Agent 提供共享记忆与上下文的本地上下文引擎**
 

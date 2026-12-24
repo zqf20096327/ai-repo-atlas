@@ -1,10 +1,10 @@
 # HarnessRouter/harnessrouter
 
-⭐ 4,804 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
+⭐ 4,814 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/HarnessRouter/harnessrouter) · [官网](https://harnessrouter.ai/) · 组织维护
 
-**自托管 agent harness 统一接口：一个 API 运行多编码 Agent**
+**自托管网关：让产品经统一 API 调用多种 agent harness**
 
-Community Edition 以 Docker 镜像自托管，实现 Unified Harness Protocol（UHP），将 Codex、Claude Code、Hermes 等 36 个 agent harness 封装为可插拔后端，提供 OpenAI Responses 兼容 API，支持持久会话、流式进度、文件收发、任务取消、幂等重试与结构化错误。用户自带模型 provider API key（BYOK），通过 Console 配置 agent 并经 /v1/responses 集成到产品后端；不含捆绑模型，首次启动需安装各 harness CLI（约 12 GB 磁盘）。
+面向构建 agent 产品的开发者，把 Codex、Claude Code、Hermes、Pi 等多个 agent harness 统一为可插拔后端：实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API，支持持久会话、流式进度、文件传输、任务取消、幂等重试与结构化失败处理。以 Docker 镜像自托管运行（约需 12GB 磁盘），自带 Console 控制台，用户需自备模型 provider API key，不内置模型。声称支持 35 个 harness 基座，并提供任务追踪（W3C Trace Context）与密钥脱敏机制。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Community Edition 以 Docker 镜像自托管，实现 Unified Harness Protocol�
 
 ## 能力要点
 
-- 实现 UHP 协议，36 个 harness 作为可插拔 agent 后端
-- OpenAI Responses 兼容 API：流式、会话、文件、取消、幂等键
-- W3C Trace Context 串联调用方与任务的模型调用链路
-- vault/env 引用机制对敏感值做输出脱敏
+- 实现 Unified Harness Protocol（UHP），提供 OpenAI Responses 兼容 API
+- 统一管理 35 个 agent harness 基座，通过 metadata.harness_id 切换
+- 支持持久会话、流式 SSE、文件上传下载、任务取消与 Idempotency-Key 幂等重试
+- 密钥经 vault 引用注入并在输出/流/追踪记录中脱敏
 
 ## 适用场景
 
-- 产品后端通过一个 API 调用多个 agent harness 并可切换
-- 以 BYOK 方式在自有基础设施上自托管 agent 任务执行
-- 用幂等键与 trace 头对接已有服务的重试与可观测性体系
+- 在产品后端接入多个 coding agent harness 而无需逐一集成
+- 同一任务下对比切换不同 harness 与模型配置
+- 自托管环境用自己的 API key 运行 agent 任务
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `595212e98a15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `69e2ce5ac4d5` · [字段定义](../../DATASET.md)*

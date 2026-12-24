@@ -1,6 +1,6 @@
 # hystax/optscale-kompressor
 
-⭐ 101 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
+⭐ 103 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
 **压缩编码 agent 请求以降低 API 账单的本地代理**
 

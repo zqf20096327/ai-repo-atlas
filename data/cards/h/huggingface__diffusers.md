@@ -1,6 +1,6 @@
 # huggingface/diffusers
 
-⭐ 35,181 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护 · 中文 README
+⭐ 35,185 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/diffusers) · [官网](https://huggingface.co/docs/diffusers) · 组织维护 · 中文 README
 
 **给开发者的扩散模型工具箱：图像/音频/分子生成的推理与训练**
 

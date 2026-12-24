@@ -1,6 +1,6 @@
 # rusomacdalena-coder/kimi-dance-intro
 
-⭐ 10 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/rusomacdalena-coder/kimi-dance-intro) · [官网](https://kimidance.com) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/rusomacdalena-coder/kimi-dance-intro) · [官网](https://kimidance.com) · 个人维护 · 中文 README
 
 **给影视从业者做 AI 拉片：视频自动转剧本、节奏分析与分镜表**
 

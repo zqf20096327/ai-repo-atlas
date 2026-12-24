@@ -1,6 +1,6 @@
 # codewith-aditya/metaphor-bridge
 
-⭐ 6 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/codewith-aditya/metaphor-bridge) · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/codewith-aditya/metaphor-bridge) · 个人维护
 
 **Linux 下访问 Metaphor 模型网关的本地 OpenAI 兼容桥**
 

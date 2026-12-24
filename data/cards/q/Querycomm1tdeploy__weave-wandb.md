@@ -1,6 +1,6 @@
 # Querycomm1tdeploy/weave-wandb
 
-⭐ 50 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Querycomm1tdeploy/weave-wandb) · [官网](https://querycomm1tdeploy.github.io/weave-wandb/) · 组织维护
+⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Querycomm1tdeploy/weave-wandb) · [官网](https://querycomm1tdeploy.github.io/weave-wandb/) · 组织维护
 
 **面向 ML 团队的实验跟踪仪表盘参考页面：记录指标、比较训练运行**
 

@@ -1,6 +1,6 @@
 # pb33f/printing-press
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/pb33f/printing-press) · [官网](https://pb33f.io/printing-press/) · 组织维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/pb33f/printing-press) · [官网](https://pb33f.io/printing-press/) · 组织维护
 
 **将 OpenAPI/AsyncAPI 契约生成离线静态文档与 agent 输出物**
 

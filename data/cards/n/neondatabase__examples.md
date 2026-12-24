@@ -1,6 +1,6 @@
 # neondatabase/examples
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
+⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/neondatabase/examples) · [官网](https://fuzzy-semantic-search-nextjs-theta.vercel.app) · 组织维护
 
 **面向开发者的 Neon 数据库集成示例与起步项目集**
 

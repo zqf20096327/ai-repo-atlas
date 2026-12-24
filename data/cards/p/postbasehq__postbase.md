@@ -1,6 +1,6 @@
 # postbasehq/postbase
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/postbasehq/postbase) · [官网](https://www.postbase.so) · 组织维护
+⭐ 35 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/postbasehq/postbase) · [官网](https://www.postbase.so) · 组织维护
 
 **开源社交媒体排程器，支持 MCP 让 AI 客户端代发帖**
 

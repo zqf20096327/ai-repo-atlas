@@ -1,6 +1,6 @@
 # NJU-SOARLAB/soar-devflow
 
-⭐ 12 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/NJU-SOARLAB/soar-devflow) · [官网](https://soar-lab.org/soar-devflow/) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/NJU-SOARLAB/soar-devflow) · [官网](https://soar-lab.org/soar-devflow/) · 组织维护 · 中文 README
 
 **面向大项目开发的飞书进度管理与 VitePress 文档工作流**
 

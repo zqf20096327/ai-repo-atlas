@@ -1,6 +1,6 @@
 # rust-infra/tact
 
-⭐ 18 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/rust-infra/tact) · [官网](https://github.com/rust-infra/tact#readme) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rust-infra/tact) · [官网](https://github.com/rust-infra/tact#readme) · 个人维护 · 中文 README
 
 **Rust 编写的终端与桌面 AI 编码 Agent，自托管无账号**
 

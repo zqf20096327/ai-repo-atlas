@@ -1,6 +1,6 @@
 # andreapollastri/larapilot
 
-⭐ 29 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/andreapollastri/larapilot) · 个人维护
+⭐ 29 · PHP · MIT · 推送 2026-12-24 · [GitHub](https://github.com/andreapollastri/larapilot) · 个人维护
 
 **给 Laravel 开发团队的 AI 编码 spec 驱动工作流包**
 

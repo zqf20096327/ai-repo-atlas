@@ -1,6 +1,6 @@
 # rl-language/rlc
 
-⭐ 63 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/rl-language/rlc) · 组织维护
+⭐ 63 · Ragel · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rl-language/rlc) · 组织维护
 
 **Rulebook 语言与编译器：用于编写强化学习环境等交互系统**
 

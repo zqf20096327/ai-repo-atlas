@@ -1,6 +1,6 @@
 # VisualxIntelligence/motion-tools-and-skills
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VisualxIntelligence/motion-tools-and-skills) · 组织维护
 
 **面向动效设计的 Claude Code agent 技能与工具合集**
 

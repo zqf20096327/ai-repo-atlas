@@ -1,6 +1,6 @@
 # neul-labs/fast-langgraph
 
-⭐ 29 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
 **为 LangGraph 提供加速组件的 Rust 加速库**
 

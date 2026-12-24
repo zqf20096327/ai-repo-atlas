@@ -1,6 +1,6 @@
 # suhasbhairav/ai-agents-for-marketing
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/suhasbhairav/ai-agents-for-marketing) · [官网](https://github.com/suhasbhairav/ai-agents-for-marketing) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/suhasbhairav/ai-agents-for-marketing) · [官网](https://github.com/suhasbhairav/ai-agents-for-marketing) · 个人维护
 
 **面向 HubSpot 营销团队的 AI agent 工作台**
 

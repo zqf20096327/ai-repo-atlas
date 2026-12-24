@@ -1,6 +1,6 @@
 # lioisme/hermes-core
 
-⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/lioisme/hermes-core) · [官网](https://hermesrouter.org) · 个人维护
+⭐ 4 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lioisme/hermes-core) · [官网](https://hermesrouter.org) · 个人维护
 
 **为 AI 网关开发者提供 Rust 可复用基础设施库**
 

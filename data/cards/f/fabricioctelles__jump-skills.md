@@ -1,6 +1,6 @@
 # fabricioctelles/jump-skills
 
-⭐ 35 · Shell · MIT · 推送 2026-12-17 · [GitHub](https://github.com/fabricioctelles/jump-skills) · [官网](https://jumpskills.ninja) · 个人维护
+⭐ 35 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fabricioctelles/jump-skills) · [官网](https://jumpskills.ninja) · 个人维护
 
 **为 AI 编码 agent 提供按任务路由到专项技能的元技能库**
 

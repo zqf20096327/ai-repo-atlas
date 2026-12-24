@@ -1,6 +1,6 @@
 # erkamyaman/jev-enforce
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/erkamyaman/jev-enforce) · [官网](https://www.npmjs.com/package/jev-enforce) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/erkamyaman/jev-enforce) · [官网](https://www.npmjs.com/package/jev-enforce) · 个人维护
 
 **Claude Code 插件：用 Jev 逐轮校验回复和编辑是否遵守规则文件**
 

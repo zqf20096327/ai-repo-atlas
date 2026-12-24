@@ -1,6 +1,6 @@
 # aashari/mcp-server-atlassian-confluence
 
-⭐ 63 · TypeScript · 推送 2026-02-22 · [GitHub](https://github.com/aashari/mcp-server-atlassian-confluence) · 个人维护
+⭐ 63 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/aashari/mcp-server-atlassian-confluence) · 个人维护
 
 **让 AI 助手通过 MCP 访问 Confluence 知识库的服务器**
 

@@ -1,6 +1,6 @@
 # hjxwz123/Aivory
 
-⭐ 125 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
+⭐ 124 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/hjxwz123/Aivory) · [官网](https://docs.aivorygo.com) · 个人维护 · 中文 README
 
 **自托管 AI 工作区：对话、研究、知识库与团队协作一体**
 

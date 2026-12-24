@@ -1,6 +1,6 @@
 # mareasw/ontoskills
 
-⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
 
 **把 SKILL.md 与文档编译为可确定性查询的 OWL 2 本体的 agent 知识工具**
 

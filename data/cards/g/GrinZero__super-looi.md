@@ -1,6 +1,6 @@
 # GrinZero/super-looi
 
-⭐ 46 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/GrinZero/super-looi) · 组织维护 · 中文 README
+⭐ 46 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/GrinZero/super-looi) · 组织维护 · 中文 README
 
 **把手机变成可对话执行任务的桌面 AI 伴侣应用**
 

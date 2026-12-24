@@ -1,6 +1,6 @@
 # Lucki74/draggy
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lucki74/draggy) · [官网](https://draggy.org) · 个人维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Lucki74/draggy) · [官网](https://draggy.org) · 个人维护
 
 **跨平台本地 AI 助手与编码 Agent 桌面应用**
 

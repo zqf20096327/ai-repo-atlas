@@ -1,6 +1,6 @@
 # zircote/git-adr
 
-⭐ 14 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/zircote/git-adr) · 个人维护
+⭐ 15 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/zircote/git-adr) · 个人维护
 
 **基于 git notes 的架构决策记录(ADR)管理 CLI 工具**
 

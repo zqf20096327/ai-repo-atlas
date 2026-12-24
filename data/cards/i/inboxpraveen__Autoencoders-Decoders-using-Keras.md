@@ -1,6 +1,6 @@
 # inboxpraveen/Autoencoders-Decoders-using-Keras
 
-⭐ 20 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/inboxpraveen/Autoencoders-Decoders-using-Keras) · [官网](https://inboxpraveen.github.io/projects/project-11.html) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/Autoencoders-Decoders-using-Keras) · [官网](https://inboxpraveen.github.io/projects/project-11.html) · 个人维护
 
 **Keras 自编码器工具箱：图像压缩、去噪、检索与变形**
 

@@ -1,10 +1,10 @@
 # designcomputer/mysql_mcp_server
 
-⭐ 1,431 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/designcomputer/mysql_mcp_server) · [官网](https://designcomputer.com) · 个人维护
+⭐ 1,432 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/designcomputer/mysql_mcp_server) · [官网](https://designcomputer.com) · 个人维护
 
-**供 AI 客户端安全访问 MySQL 数据库的 MCP 服务器**
+**让 AI 应用安全访问 MySQL 数据库的 MCP 服务器**
 
-实现 Model Context Protocol 的 MySQL 服务器组件，在 AI 应用（如 Claude Desktop、VS Code）与 MySQL 数据库之间提供受控接口：列出表资源、读取表内容、执行 SQL（SELECT/SHOW/DESCRIBE 及 DML，仅支持单条语句）、提供 schema 元数据与最多 20 行的数据采样。支持 STDIO 与 SSE/HTTP 两种传输模式、SSH 隧道、SSL/TLS、多数据库模式、多实例工具名前缀，并通过 .env 或环境变量配置。标识符经白名单校验以防 SQL 注入，日志自动遮蔽密码与 SSH 密钥。需配合 MCP 客户端使用，不作为独立 Python 程序运行。
+实现 Model Context Protocol 的服务器组件，在 AI 应用（宿主/客户端）与 MySQL 数据库之间提供受控接口。支持 STDIO 与 Streamable HTTP (SSE) 两种传输模式，提供 execute_sql、get_schema_info、get_table_sample 三个工具及 explore_database、analyze_table 两个多步工作流 prompt。通过环境变量配置数据库连接，支持多数据库模式、SSH 隧道、SSL/TLS，并要求创建只读用户以最小权限方式部署。提供托管部署（Fronteir AI 代运行）与 PyPI 本地安装两种方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 execute_sql、get_schema_info、get_table_sample 三个工具及两个多步骤工作流 prompt
-- 支持 STDIO 与 SSE/HTTP 传输、SSH 隧道与 SSL/TLS 加密连接
-- 多数据库模式与跨库 database.table 查询
-- 标识符白名单校验、日志遮蔽凭据等安全机制
+- 提供 execute_sql / get_schema_info / get_table_sample 三个 MCP 工具与两个引导式 prompt
+- 支持 STDIO 与 SSE/HTTP 两种传输模式
+- 标识符白名单校验防 SQL 注入，日志中自动掩码密码与 SSH 私钥
+- 多实例场景支持 TOOL_NAME_PREFIX 工具名前缀
 
 ## 适用场景
 
-- 让 Claude Desktop / Claude Code 查询和分析 MySQL 数据库
-- 通过 AI 客户端探索数据库结构与采样数据
-- 以受控接口安全地对数据库执行 SQL
+- 在 Claude Desktop / Claude Code 中探索和分析 MySQL 数据库
+- 通过 AI 客户端以受控方式执行 SQL 查询并查看表结构
+- 远程/自托管部署时通过 SSE 模式提供数据库访问接口
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: A Model Context Protocol (MCP) implementation that enables secure interaction with MySQL databases. This server comp
-> L149: The MySQL MCP Server is designed to be integrated with AI applications like Claude Desktop and should not be run d
 > L7: > **Note**: MySQL MCP Server supports both standard input/output (STDIO) and Streamable HTTP (SSE) transport modes. 
+> L16: - Execute SQL queries with proper error handling
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9eb084eb2162` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7dd7d7e3731c` · [字段定义](../../DATASET.md)*

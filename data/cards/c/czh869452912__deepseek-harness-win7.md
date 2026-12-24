@@ -1,6 +1,6 @@
 # czh869452912/deepseek-harness-win7
 
-⭐ 44 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/czh869452912/deepseek-harness-win7) · [官网](https://github.com/czh869452912/deepseek-harness-win7/releases/latest) · 个人维护 · 中文 README
+⭐ 45 · TypeScript · 推送 2026-12-20 · [GitHub](https://github.com/czh869452912/deepseek-harness-win7) · [官网](https://github.com/czh869452912/deepseek-harness-win7/releases/latest) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Win7 兼容 Python 移植版 AI 编程助手**
 

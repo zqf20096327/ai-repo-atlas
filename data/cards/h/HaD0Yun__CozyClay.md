@@ -1,6 +1,6 @@
 # HaD0Yun/CozyClay
 
-⭐ 1,795 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
+⭐ 1,763 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/HaD0Yun/CozyClay) · [官网](https://cozyclay.org) · 个人维护
 
 **给影视预演作者的浏览器 3D 分镜工具，导出参考供 AI 视频模型使用**
 

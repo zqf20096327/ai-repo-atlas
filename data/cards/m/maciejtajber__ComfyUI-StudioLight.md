@@ -1,6 +1,6 @@
 # maciejtajber/ComfyUI-StudioLight
 
-⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
 
 **ComfyUI 3D 摄影棚布光与一致性重打光节点**
 

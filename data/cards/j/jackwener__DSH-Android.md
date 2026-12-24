@@ -1,6 +1,6 @@
 # jackwener/DSH-Android
 
-⭐ 1,251 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jackwener/DSH-Android) · 个人维护 · 中文 README
+⭐ 1,252 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jackwener/DSH-Android) · 个人维护 · 中文 README
 
 **免 ROOT 在安卓手机上运行 DeepSeek Harness 的手机 Agent App**
 

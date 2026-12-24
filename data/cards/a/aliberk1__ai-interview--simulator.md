@@ -1,6 +1,6 @@
 # aliberk1/ai-interview--simulator
 
-⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/aliberk1/ai-interview--simulator) · 个人维护
+⭐ 3 · Python · 推送 2026-12-24 · [GitHub](https://github.com/aliberk1/ai-interview--simulator) · 个人维护
 
 **面向求职者的实时可打断 AI 技术面试模拟器**
 

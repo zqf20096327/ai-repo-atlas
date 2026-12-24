@@ -1,6 +1,6 @@
 # genomoncology/biomcp
 
-⭐ 704 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/genomoncology/biomcp) · [官网](https://biomcp.org/) · 组织维护
+⭐ 706 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/genomoncology/biomcp) · [官网](https://biomcp.org/) · 组织维护
 
 **面向生物医学研究的 MCP 服务器与 CLI：供 AI 客户端检索基因/药物/试验/文献记录**
 

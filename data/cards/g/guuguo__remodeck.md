@@ -1,6 +1,6 @@
 # guuguo/remodeck
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/guuguo/remodeck) · [官网](https://hub.guuguo.top/agent-control) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 用户的多开桌面控制台与手机远程面板**
 

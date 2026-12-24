@@ -1,6 +1,6 @@
 # complydoc/complydoc
 
-⭐ 51 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
+⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/complydoc/complydoc) · [官网](complydoc.io) · 组织维护
 
 **文档加载的安全与观测层：遮蔽标识符并追踪每步摄取**
 

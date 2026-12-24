@@ -1,6 +1,6 @@
 # sb2702/websr
 
-⭐ 199 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sb2702/websr) · [官网](https://websr.dev) · 个人维护
+⭐ 200 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/sb2702/websr) · [官网](https://websr.dev) · 个人维护
 
 **在浏览器中实时超分辨率/放大视频与图像的 JS 库**
 

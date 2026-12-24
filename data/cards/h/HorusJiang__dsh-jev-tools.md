@@ -1,6 +1,6 @@
 # HorusJiang/dsh-jev-tools
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HorusJiang/dsh-jev-tools) · [官网](https://www.npmjs.com/package/dsh-jev-tools) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HorusJiang/dsh-jev-tools) · [官网](https://www.npmjs.com/package/dsh-jev-tools) · 个人维护 · 中文 README
 
 **DeepSeek Harness 插件：用 Jev 判定模型先筛后放行工具输出**
 

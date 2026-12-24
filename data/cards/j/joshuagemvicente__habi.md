@@ -1,6 +1,6 @@
 # joshuagemvicente/habi
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/joshuagemvicente/habi) · [官网](https://habicli.cc) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/joshuagemvicente/habi) · [官网](https://habicli.cc) · 个人维护
 
 **给开发者的终端编码 agent 编排器：线程、审批与委托集中管理**
 

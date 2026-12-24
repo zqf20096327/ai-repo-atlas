@@ -1,6 +1,6 @@
 # dean9703111/auto-edit-workspace
 
-⭐ 110 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dean9703111/auto-edit-workspace) · [官网](https://deanlin.net/auto-edit-workspace/) · 个人维护 · 中文 README
+⭐ 110 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dean9703111/auto-edit-workspace) · [官网](https://deanlin.net/auto-edit-workspace/) · 个人维护 · 中文 README
 
 **给内容创作者：用白话文指挥 AI Agent 自动剪辑讲解影片**
 

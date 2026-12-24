@@ -1,6 +1,6 @@
 # ilovemajiaqi/StudyMap-Release
 
-⭐ 3 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ilovemajiaqi/StudyMap-Release) · [官网](https://060709.xyz/studymap) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ilovemajiaqi/StudyMap-Release) · [官网](https://060709.xyz/studymap) · 个人维护 · 中文 README
 
 **AI 驱动的学习工作空间：把学习目标变成可学习的知识地图**
 

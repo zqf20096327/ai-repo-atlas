@@ -1,6 +1,6 @@
 # flxrnc/unsubscribe
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/flxrnc/unsubscribe) · [官网](https://flxrnc.github.io/unsubscribe/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/flxrnc/unsubscribe) · [官网](https://flxrnc.github.io/unsubscribe/) · 个人维护
 
 **为 18 种付费 AI 订阅逐一给出可本地运行的开源替代清单**
 

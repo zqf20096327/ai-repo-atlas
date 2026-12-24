@@ -1,6 +1,6 @@
 # REASY/k8s-ariadne-rs
 
-⭐ 23 · Rust · MIT · 推送 2026-07-23 · [GitHub](https://github.com/REASY/k8s-ariadne-rs) · 组织维护
+⭐ 25 · Rust · MIT · 推送 2026-07-23 · [GitHub](https://github.com/REASY/k8s-ariadne-rs) · 组织维护
 
 **把 Kubernetes 集群状态建模为属性图的 MCP 服务器，供编码代理用 Cypher 查询**
 

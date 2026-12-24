@@ -1,6 +1,6 @@
 # axisvela/praxo-core-powershell
 
-⭐ 4 · PowerShell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-powershell) · [官网](https://axisvela.github.io/praxo-core/languages/powershell/) · 组织维护
+⭐ 4 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-powershell) · [官网](https://axisvela.github.io/praxo-core/languages/powershell/) · 组织维护
 
 **给 PowerShell 自动化场景提供可嵌入的 AI agent 框架**
 

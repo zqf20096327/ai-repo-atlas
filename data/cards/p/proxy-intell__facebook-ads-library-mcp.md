@@ -1,6 +1,6 @@
 # proxy-intell/facebook-ads-library-mcp
 
-⭐ 341 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/proxy-intell/facebook-ads-library-mcp) · [官网](https://useproxy.dev/) · 组织维护
+⭐ 341 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/proxy-intell/facebook-ads-library-mcp) · [官网](https://useproxy.dev/) · 组织维护
 
 **把 Meta 广告库接入 Claude/Cursor 等 MCP 客户端的查询服务器**
 

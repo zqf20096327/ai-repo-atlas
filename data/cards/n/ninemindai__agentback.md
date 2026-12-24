@@ -1,6 +1,6 @@
 # ninemindai/agentback
 
-⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ninemindai/agentback) · [官网](https://agentback.dev/) · 组织维护
+⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ninemindai/agentback) · [官网](https://agentback.dev/) · 组织维护
 
 **单一 Zod schema 同时生成 REST API、MCP 工具与文档的 TS 框架**
 

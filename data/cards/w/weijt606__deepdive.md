@@ -1,6 +1,6 @@
 # weijt606/deepdive
 
-⭐ 3 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
+⭐ 3 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
 
 **让 DeepSeek 模型按自然语言指令操作 Mac 的开源桌面应用**
 

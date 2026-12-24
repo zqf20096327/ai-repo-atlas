@@ -1,6 +1,6 @@
 # KaiWU5/Awesome-AI4AI
 
-⭐ 225 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 个人维护
+⭐ 225 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KaiWU5/Awesome-AI4AI) · [官网](https://kaiwu5.github.io/Awesome-AI4AI/) · 个人维护
 
 **面向研究者的 AI4AI 论文策展清单：基准/框架/模型三线追踪**
 

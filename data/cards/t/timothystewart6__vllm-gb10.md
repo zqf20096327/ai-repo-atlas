@@ -1,6 +1,6 @@
 # timothystewart6/vllm-gb10
 
-⭐ 67 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/timothystewart6/vllm-gb10) · 个人维护
+⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/timothystewart6/vllm-gb10) · 个人维护
 
 **为 NVIDIA DGX Spark (GB10) 提供经真机验证的 vLLM Docker 镜像**
 

@@ -1,6 +1,6 @@
 # vSkyfall/sky
 
-⭐ 17 · HTML · MIT · 推送 2026-11-06 · [GitHub](https://github.com/vSkyfall/sky) · 个人维护
+⭐ 19 · HTML · MIT · 推送 2026-11-06 · [GitHub](https://github.com/vSkyfall/sky) · 个人维护
 
 **面向 Claude Code 的土耳其语一体化开发者插件：技能+agent+命令+hook**
 

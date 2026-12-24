@@ -1,6 +1,6 @@
 # gfargo/tui-design-skill
 
-⭐ 51 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gfargo/tui-design-skill) · [官网](https://griffen.codes/post/tui-design-skill-claude/) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/gfargo/tui-design-skill) · [官网](https://griffen.codes/post/tui-design-skill-claude/) · 个人维护
 
 **给编码 Agent 用的终端 UI/CLI 设计技能包**
 

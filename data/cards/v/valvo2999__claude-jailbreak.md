@@ -1,6 +1,6 @@
 # valvo2999/claude-jailbreak
 
-⭐ 129 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
+⭐ 135 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
 
 **面向公众的 Claude 越狱与提示注入科普教育指南**
 

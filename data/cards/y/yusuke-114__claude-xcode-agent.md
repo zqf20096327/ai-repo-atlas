@@ -1,6 +1,6 @@
 # yusuke-114/claude-xcode-agent
 
-⭐ 82 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/yusuke-114/claude-xcode-agent) · 个人维护
+⭐ 80 · Shell · MIT · 推送 2026-11-09 · [GitHub](https://github.com/yusuke-114/claude-xcode-agent) · 个人维护
 
 **让 Claude Code 作为 Xcode 27 内置编码 Agent 的桥接脚本**
 

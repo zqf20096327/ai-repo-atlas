@@ -1,6 +1,6 @@
 # zmyybc/AlphaNet
 
-⭐ 122 · Python · GPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护
+⭐ 122 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/zmyybc/AlphaNet) · 组织维护
 
 **面向原子体系模拟的等变局域坐标架机器学习势模型**
 

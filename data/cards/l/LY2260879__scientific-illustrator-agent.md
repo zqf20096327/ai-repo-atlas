@@ -1,6 +1,6 @@
 # LY2260879/scientific-illustrator-agent
 
-⭐ 351 · Python · 推送 2026-12-21 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
+⭐ 354 · Python · 推送 2026-12-21 · [GitHub](https://github.com/LY2260879/scientific-illustrator-agent) · 个人维护 · 中文 README
 
 **为科研人员在 Adobe Illustrator 中生成可编辑科学插图的 Agent Skill**
 

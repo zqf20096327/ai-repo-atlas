@@ -1,6 +1,6 @@
 # FB208/OpenBidKit_Yibiao
 
-⭐ 3,585 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/FB208/OpenBidKit_Yibiao) · [官网](https://yibiao.pro) · 组织维护 · 中文 README
+⭐ 3,589 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/FB208/OpenBidKit_Yibiao) · [官网](https://yibiao.pro) · 组织维护 · 中文 README
 
 **面向投标企业的开源免费 AI 标书编写与合规检查桌面工具**
 

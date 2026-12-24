@@ -1,6 +1,6 @@
 # AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash
 
-⭐ 154 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4) · 个人维护
+⭐ 155 · Python · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4-DFlash) · [官网](https://huggingface.co/AEON-7/Qwen3.6-35B-A3B-heretic-NVFP4) · 个人维护
 
 **在 DGX Spark 上部署 Qwen3.6-35B NVFP4 模型的 vLLM 镜像与指南**
 

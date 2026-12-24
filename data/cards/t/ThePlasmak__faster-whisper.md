@@ -1,6 +1,6 @@
 # ThePlasmak/faster-whisper
 
-⭐ 12 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/ThePlasmak/faster-whisper) · [官网](https://clawhub.ai/ThePlasmak/faster-whisper) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-02-22 · [GitHub](https://github.com/ThePlasmak/faster-whisper) · [官网](https://clawhub.ai/ThePlasmak/faster-whisper) · 个人维护
 
 **OpenClaw agent 技能：用 faster-whisper 转录音频并做说话人分离**
 

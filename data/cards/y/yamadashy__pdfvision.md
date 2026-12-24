@@ -1,6 +1,6 @@
 # yamadashy/pdfvision
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yamadashy/pdfvision) · [官网](https://pdfvision.dev) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yamadashy/pdfvision) · [官网](https://pdfvision.dev) · 个人维护
 
 **给 AI agent 读 PDF 的 CLI/MCP 工具：逐页报告提取质量**
 

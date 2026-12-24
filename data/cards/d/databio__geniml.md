@@ -1,6 +1,6 @@
 # databio/geniml
 
-⭐ 22 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/databio/geniml) · [官网](https://docs.bedbase.org/geniml/) · 组织维护
+⭐ 22 · Python · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/databio/geniml) · [官网](https://docs.bedbase.org/geniml/) · 组织维护
 
 **给基因组区间数据构建机器学习模型的 Python 包**
 

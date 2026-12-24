@@ -1,10 +1,10 @@
 # LeoYeAI/agent-master-skills
 
-⭐ 2,281 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 2,283 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LeoYeAI/agent-master-skills) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
-**面向 AI agent 的 3244+ 条技能策展清单，每日更新**
+**面向 AI agent 用户的 3000+ 技能策展清单，按 SKILL.md 规范多运行时可用**
 
-由 MyClaw.ai 维护的 agent 技能聚合仓库，收录 3244+ 条 SKILL.md 格式的技能条目，覆盖 AI/LLM 工具、搜索与网页、效率办公、编程、营销、设计、金融等类别。仓库本身不执行任务，仅按 Agent Skills 规范组织条目；README 给出 ClawHub 一键安装命令，并列出 OpenClaw、Claude Code、Codex CLI、Cursor、Gemini CLI 等 14 种 harness 的项目级与全局技能目录路径，供用户将技能复制到对应位置。文档提供 8 种语言版本。
+由 MyClaw.ai 维护的 agent 技能聚合清单，收录 3245+ 个（索引标注 388 个精选）SKILL.md 格式技能，涵盖 AI 与 LLM 工具、搜索与网页、生产力办公等类别。每个技能为符合 Agent Skills 规范的文件夹，可在任何读取该格式的运行时使用；README 提供 clawhub 一键安装、git clone 源码复制，并列出 OpenClaw、Claude Code、Codex、Cursor、Gemini CLI 等十余种 harness 的项目级与全局技能目录位置。清单每日更新，提供多语言版本。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 收录 3244+ 条 SKILL.md 格式技能，README 索引标注 388 条精选技能
-- 列出 14 种 agent harness（OpenClaw/Claude Code/Codex/Cursor 等）的技能目录映射表
-- 支持 clawhub install 一键安装整个合集或 git clone 后复制单个技能
-- README 提供 8 种语言版本，每日更新
+- 3245+ 技能按 SKILL.md 规范组织，harness-agnostic 可跨运行时使用
+- 提供 14 个 harness 的项目/全局技能目录对照表
+- clawhub install 一键安装，或 git clone 后按目录复制单个技能
+- 多语言说明（英文/中文/法语/德语/日语等 8 种）
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 等 agent 运行时批量补充技能
-- 按类别查找现成的浏览器自动化、网页抓取、文档解析技能
-- 通过自然语言技能扩展个人 AI 助手的能力范围
+- 为 Claude Code 或 Cursor 等 agent 添加浏览器自动化、搜索类技能
+- 按目录位置将技能配置到自己的 agent 运行时
+- 寻找文档解析、网页抓取、图片生成等即装即用的 agent 技能
 
 ## 场景标签
 
-`精选清单` `提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cbcac5a41ba9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `12a22a19946d` · [字段定义](../../DATASET.md)*

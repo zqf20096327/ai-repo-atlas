@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Memory
 
-⭐ 2,022 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Memory) · 组织维护 · 中文 README
+⭐ 1,927 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Memory) · 组织维护 · 中文 README
 
 **面向 LLM Agent 的双系统认知记忆引擎与 SDK**
 

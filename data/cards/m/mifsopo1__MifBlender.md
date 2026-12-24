@@ -1,6 +1,6 @@
 # mifsopo1/MifBlender
 
-⭐ 397 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
+⭐ 404 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/mifsopo1/MifBlender) · [官网](https://mifshowcase.store/mifblender) · 个人维护
 
 **让 AI 助手在运行中的 Blender 里建模/动画/渲染的 MCP 服务器与插件**
 

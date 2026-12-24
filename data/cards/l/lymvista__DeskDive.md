@@ -1,6 +1,6 @@
 # lymvista/DeskDive
 
-⭐ 5,806 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
+⭐ 6,099 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lymvista/DeskDive) · [官网](https://deskdive.dev/) · 组织维护 · 中文 README
 
 **给 AI 模型/编码代理的低延迟桌面操控工具，替代 OpenAI Skydive**
 

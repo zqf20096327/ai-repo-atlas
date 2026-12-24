@@ -1,6 +1,6 @@
 # Psycho051378/Pai_basalt_tray
 
-⭐ 3 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Psycho051378/Pai_basalt_tray) · 个人维护
+⭐ 4 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Psycho051378/Pai_basalt_tray) · 个人维护
 
 **给 Basalt-RTX40 本地 LLM 服务器做托盘管理与安装的工具**
 

@@ -1,6 +1,6 @@
 # Dharshaneshwaran/hyperpod
 
-⭐ 56 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Dharshaneshwaran/hyperpod) · 个人维护
+⭐ 56 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Dharshaneshwaran/hyperpod) · 个人维护
 
 **把多台消费级笔记本组成 Llama 本地推理池的控制器**
 

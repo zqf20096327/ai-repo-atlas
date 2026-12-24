@@ -1,6 +1,6 @@
 # akanthed/SecureAI-Scan
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/akanthed/SecureAI-Scan) · [官网](https://www.npmjs.com/package/secureai-scan) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akanthed/SecureAI-Scan) · [官网](https://www.npmjs.com/package/secureai-scan) · 个人维护
 
 **离线扫描器：检测代码中 LLM/MCP/RAG 相关安全漏洞**
 

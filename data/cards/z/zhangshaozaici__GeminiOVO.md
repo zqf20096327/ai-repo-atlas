@@ -1,6 +1,6 @@
 # zhangshaozaici/GeminiOVO
 
-⭐ 3 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zhangshaozaici/GeminiOVO) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zhangshaozaici/GeminiOVO) · 个人维护 · 中文 README
 
 **让 MCP Agent 以玩家身份进入原版 Minecraft 生存**
 

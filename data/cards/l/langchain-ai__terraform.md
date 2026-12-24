@@ -1,6 +1,6 @@
 # langchain-ai/terraform
 
-⭐ 25 · HCL · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/terraform) · 组织维护
+⭐ 25 · HCL · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/terraform) · 组织维护
 
 **给企业客户在自有云上部署 LangSmith 的 Terraform 模块集**
 

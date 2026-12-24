@@ -1,6 +1,6 @@
 # lizhuofan-curry/LLM-Pretrain-And-Infra
 
-⭐ 5 · Python · 推送 2026-12-23 · [GitHub](https://github.com/lizhuofan-curry/LLM-Pretrain-And-Infra) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-24 · [GitHub](https://github.com/lizhuofan-curry/LLM-Pretrain-And-Infra) · 个人维护 · 中文 README
 
 **大模型架构与预训练学习仓库：手写 GQA/MLA/MoE 与训练管线**
 

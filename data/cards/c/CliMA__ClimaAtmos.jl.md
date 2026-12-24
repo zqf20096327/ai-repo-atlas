@@ -1,6 +1,6 @@
 # CliMA/ClimaAtmos.jl
 
-⭐ 135 · Julia · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CliMA/ClimaAtmos.jl) · [官网](https://clima.github.io/ClimaAtmos.jl/dev/) · 组织维护
+⭐ 135 · Julia · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CliMA/ClimaAtmos.jl) · [官网](https://clima.github.io/ClimaAtmos.jl/dev/) · 组织维护
 
 **面向科研的 GPU 全球大气模拟模型，支持数据同化与机器学习校准**
 

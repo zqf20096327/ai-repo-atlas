@@ -1,6 +1,6 @@
 # senara-solutions/mika
 
-⭐ 14 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/senara-solutions/mika) · [官网](https://getmika.ai) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/senara-solutions/mika) · [官网](https://getmika.ai) · 组织维护
 
 **自托管 AI 执行助理：记住承诺、主动跟进并编排 agent 团队**
 

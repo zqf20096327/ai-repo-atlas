@@ -1,6 +1,6 @@
 # ariadne-mark/ComfyUI-Ariadne-Mark
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/ariadne-mark/ComfyUI-Ariadne-Mark) · [官网](https://ariadnemark.xyz/guides/comfyui-watermarking/?utm_source=github&utm_medium=referral&utm_campaign=comfyui) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ariadne-mark/ComfyUI-Ariadne-Mark) · [官网](https://ariadnemark.xyz/guides/comfyui-watermarking/?utm_source=github&utm_medium=referral&utm_campaign=comfyui) · 个人维护
 
 **为 ComfyUI 输出图像视频加隐形水印与 C2PA 签名凭证**
 

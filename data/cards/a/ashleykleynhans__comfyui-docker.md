@@ -1,6 +1,6 @@
 # ashleykleynhans/comfyui-docker
 
-⭐ 61 · Shell · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
+⭐ 61 · Shell · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
 
 **为 ComfyUI 提供 Docker 镜像与 RunPod 部署模板**
 

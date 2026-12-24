@@ -1,6 +1,6 @@
 # gluonfield/enchanted
 
-⭐ 6,035 · Swift · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/gluonfield/enchanted) · 个人维护
+⭐ 6,034 · Swift · Apache-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/gluonfield/enchanted) · 个人维护
 
 **macOS/iOS/visionOS 上连接私有 Ollama 模型的聊天客户端**
 

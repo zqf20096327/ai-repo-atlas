@@ -1,6 +1,6 @@
 # gendigitalinc/sage
 
-⭐ 340 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gendigitalinc/sage) · [官网](https://ai.gendigital.com/sage) · 组织维护
+⭐ 341 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gendigitalinc/sage) · [官网](https://ai.gendigital.com/sage) · 组织维护
 
 **为 AI 编码助手提供命令、文件、网页请求的安全防护层**
 

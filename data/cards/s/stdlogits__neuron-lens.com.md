@@ -1,6 +1,6 @@
 # stdlogits/neuron-lens.com
 
-⭐ 26 · Svelte · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
+⭐ 26 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/stdlogits/neuron-lens.com) · [官网](https://neuron-lens.com) · 个人维护
 
 **探索 Qwen3/Gemma 等开源模型中每个神经元与注意力头的激活解释**
 

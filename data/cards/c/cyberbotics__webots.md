@@ -1,6 +1,6 @@
 # cyberbotics/webots
 
-⭐ 4,839 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cyberbotics/webots) · [官网](https://cyberbotics.com) · 组织维护
+⭐ 4,841 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cyberbotics/webots) · [官网](https://cyberbotics.com) · 组织维护
 
 **开源机器人模拟器：建模、编程与仿真机器人/车辆/机械系统**
 

@@ -1,6 +1,6 @@
 # IronSecCo/ironclaw
 
-⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/IronSecCo/ironclaw) · [官网](https://ironsecco.github.io/ironclaw/) · 组织维护
+⭐ 20 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/IronSecCo/ironclaw) · [官网](https://ironsecco.github.io/ironclaw/) · 组织维护
 
 **自托管安全沙箱 AI agent 运行时：可验证的隔离边界**
 

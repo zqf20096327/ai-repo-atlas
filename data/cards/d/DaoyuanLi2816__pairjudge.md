@@ -1,6 +1,6 @@
 # DaoyuanLi2816/pairjudge
 
-⭐ 172 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://pypi.org/project/pairjudge/) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://daoyuanli2816.github.io/pairjudge/) · 个人维护
 
 **给偏好标注/RLHF 数据构建者的成对 LLM 评判库**
 

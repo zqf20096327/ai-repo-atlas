@@ -1,6 +1,6 @@
 # Arongjun/VibePaw
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Arongjun/VibePaw) · [官网](https://vibepaw.app) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Arongjun/VibePaw) · [官网](https://vibepaw.app) · 个人维护 · 中文 README
 
 **陪伴程序员工作写码的 3D 桌宠与动态光标应用**
 

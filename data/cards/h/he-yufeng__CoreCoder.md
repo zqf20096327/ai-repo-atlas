@@ -1,10 +1,10 @@
 # he-yufeng/CoreCoder
 
-⭐ 2,006 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 2,007 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**约千行 Python 的极简 AI 编码 agent，供学习与 fork**
+**极简可读的 AI 编码 agent，供学习与 fork 的教学参考实现**
 
-受 Claude Code 启发的极简编码 agent，引擎约 2,487 行、全包 6,339 行纯 Python，定位是可通读、可断点修改的参考实现而非日常生产力工具。核心是一个 while 主循环加 8 个工具（bash/读写文件/grep/sub-agent 等），支持 plan mode、hooks、checkpoints、三级上下文压缩、token/费用统计与本地预算上限。默认走 OpenAI 兼容 API，可用 LiteLLM 可选后端接入更多 provider。推荐 git clone 可编辑安装以便边读边改。
+以约 2,488 行引擎、6,655 行纯 Python 实现的极简编码 agent，定位为可通读、可断点改写的参考实现：agent 主循环、模型接口、上下文、工具与会话均可在一个下午读完。提供 bash/文件读写/grep 等 8 个内置工具，支持 plan mode、hooks、checkpoints、三级上下文压缩、token 花费统计与本地花费上限。默认走 OpenAI 兼容 API，可用 LiteLLM 可选后端接入更多供应商。README 附 8 篇中英双语源码解读文章；作者明确说明目的不是成为日常主力工具，而是供学习后 fork。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 引擎约 2,487 行，整个项目可在一个下午通读
-- 8 个核心工具：bash、文件读写编辑、glob、grep、todo、sub-agent
-- 支持 MCP：~/.corecoder/mcp.json 中的服务器作为额外工具接入
-- 费用统计与 CORECODER_MAX_COST_USD 本地支出上限
+- 约 2.4k 行引擎、全库可端到端通读的编码 agent 参考
+- 8 个内置工具 + MCP 服务器扩展为 mcp__* 工具
+- 默认 OpenAI 兼容 API，两个环境变量切换供应商；可选 LiteLLM 后端
+- plan mode、hooks、checkpoints、三级上下文压缩与花费预算控制
 
 ## 适用场景
 
-- 通读源码理解编码 agent 的内部机制
-- fork 出自己的编码 agent 变体
-- 用 DeepSeek/Kimi 等模型在本地跑通 agent 循环做实验
+- 通读源码理解编码 agent 的核心工作原理
+- 在此基础上 fork 出自己的 coding agent
+- 用不同 LLM 供应商（DeepSeek/Ollama 等）跑通 agent 循环
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: **The nanoGPT of coding agents. A 2.4k-line engine inside 6,339 readable lines of pure Python: understand how a codi
-> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
-> L97: Eight tools: `bash`, `read_file`, `write_file`, `edit_file`, `glob`, `grep`, `todo_write` (a task checklist the age
+> L3: **The nanoGPT of coding agents. A 2.4k-line engine inside 6,655 readable lines of pure Python: understand how a codi
+> L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
+> L103: Eight tools: `bash`, `read_file`, `write_file`, `edit_file`, `glob`, `grep`, `todo_write` (a task checklist the ag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `46a5f517532b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b7158020c0be` · [字段定义](../../DATASET.md)*

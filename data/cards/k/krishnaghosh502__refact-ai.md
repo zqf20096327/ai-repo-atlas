@@ -1,6 +1,6 @@
 # krishnaghosh502/refact-ai
 
-⭐ 53 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/krishnaghosh502/refact-ai) · [官网](https://krishnaghosh502.github.io/refact-ai/) · 个人维护
+⭐ 179 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krishnaghosh502/refact-ai) · [官网](https://krishnaghosh502.github.io/refact-ai/) · 个人维护
 
 **面向 Windows 代码工程师的 Refact AI 独立参考文档页**
 

@@ -1,6 +1,6 @@
 # howardpen9/kimi-code-mcp
 
-⭐ 64 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/howardpen9/kimi-code-mcp) · [官网](https://github.com/howardpen9/kimi-code-mcp#readme) · 个人维护 · 中文 README
+⭐ 65 · TypeScript · MIT · 推送 2026-11-02 · [GitHub](https://github.com/howardpen9/kimi-code-mcp) · [官网](https://github.com/howardpen9/kimi-code-mcp#readme) · 个人维护 · 中文 README
 
 **把 Claude Code 的批量代码阅读委托给 Kimi Code 的 MCP server**
 

@@ -1,6 +1,6 @@
 # firefly1office/whale-memory
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/firefly1office/whale-memory) · [官网](https://www.npmjs.com/package/whale-memory-core) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/firefly1office/whale-memory) · [官网](https://www.npmjs.com/package/whale-memory-core) · 个人维护 · 中文 README
 
 **为 AI 伴生角色提供自传式长期记忆的 MCP 记忆库**
 

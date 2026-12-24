@@ -1,6 +1,6 @@
 # kiingxo/slash-ai
 
-⭐ 20 · Dart · MIT · 推送 2026-12-11 · [GitHub](https://github.com/kiingxo/slash-ai) · [官网](https://useslash.dev/) · 个人维护
+⭐ 20 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kiingxo/slash-ai) · [官网](https://useslash.dev/) · 个人维护
 
 **从手机监控 Linux 服务器的 SSH 客户端，带需确认的 AI 运维代理**
 

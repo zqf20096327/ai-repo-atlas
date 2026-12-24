@@ -1,6 +1,6 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
 
 **把 AI 编码 CLI 变成聊天应用里的 AI 员工的自托管网关**
 

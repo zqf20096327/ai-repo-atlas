@@ -1,6 +1,6 @@
 # eudk/awesome-ai-tools
 
-⭐ 628 · CC0-1.0 · 推送 2026-06-07 · [GitHub](https://github.com/eudk/awesome-ai-tools) · 组织维护
+⭐ 629 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/eudk/awesome-ai-tools) · [官网](http://eudk.dev/awesome-ai-tools/) · 组织维护
 
 **AI 工具策展清单：收录模型、平台与工具的社区导航目录**
 

@@ -1,6 +1,6 @@
 # T3-Venture-Labs-Limited/ohmydsh
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · [官网](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · [官网](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · 组织维护
 
 **DeepSeek Harness 的一站式预配置插件套装**
 

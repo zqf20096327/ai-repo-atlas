@@ -1,6 +1,6 @@
 # emreocell/Praxi-Bot
 
-⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/emreocell/Praxi-Bot) · [官网](https://emreocel.com/en/projects/praxi-bot/) · 个人维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/emreocell/Praxi-Bot) · [官网](https://emreocel.com/en/projects/praxi-bot/) · 个人维护
 
 **本地优先的开源桌面 AI agent，代码级权限门控每次操作**
 

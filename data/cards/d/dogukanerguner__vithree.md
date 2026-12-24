@@ -1,6 +1,6 @@
 # dogukanerguner/vithree
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dogukanerguner/vithree) · [官网](https://dogukanerguner.github.io/vithree/) · 个人维护
 
 **用 three.js 代码生成帧精确 3D 视频（mp4 带声音）的工具**
 

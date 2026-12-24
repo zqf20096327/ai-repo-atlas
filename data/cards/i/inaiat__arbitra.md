@@ -1,6 +1,6 @@
 # inaiat/arbitra
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/inaiat/arbitra) · [官网](https://inaiat.github.io/arbitra/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inaiat/arbitra) · [官网](https://inaiat.github.io/arbitra/) · 个人维护
 
 **把代码评审反馈沉淀为可复用工程标准的 Rust CLI 与 MCP 服务器**
 

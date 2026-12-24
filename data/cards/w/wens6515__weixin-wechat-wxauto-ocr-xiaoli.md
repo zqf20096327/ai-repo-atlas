@@ -1,6 +1,6 @@
 # wens6515/weixin-wechat-wxauto-ocr-xiaoli
 
-⭐ 46 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/wens6515/weixin-wechat-wxauto-ocr-xiaoli) · 个人维护 · 中文 README
+⭐ 46 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wens6515/weixin-wechat-wxauto-ocr-xiaoli) · 个人维护 · 中文 README
 
 **微信 PC 4.x 桌面 AI 机器人：截图+OCR 自动回复与任务处理**
 

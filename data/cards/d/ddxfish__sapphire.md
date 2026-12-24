@@ -1,6 +1,6 @@
 # ddxfish/sapphire
 
-⭐ 343 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ddxfish/sapphire) · [官网](https://sapphireblue.dev/) · 个人维护
+⭐ 341 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ddxfish/sapphire) · [官网](https://sapphireblue.dev/) · 个人维护
 
 **自托管的语音 AI 伴侣代理框架，个人定制 AI 人格**
 

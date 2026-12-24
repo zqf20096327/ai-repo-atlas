@@ -1,6 +1,6 @@
 # coze-dev/coze-js
 
-⭐ 294 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/coze-dev/coze-js) · [官网](https://www.coze.cn/docs/developer_guides/coze_api_overview) · 组织维护 · 中文 README
+⭐ 293 · TypeScript · MIT · 推送 2026-05-18 · [GitHub](https://github.com/coze-dev/coze-js) · [官网](https://www.coze.cn/docs/developer_guides/coze_api_overview) · 组织维护 · 中文 README
 
 **面向开发者的 Coze API JavaScript SDK monorepo**
 

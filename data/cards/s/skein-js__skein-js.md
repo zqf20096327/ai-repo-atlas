@@ -1,6 +1,6 @@
 # skein-js/skein-js
 
-⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/skein-js/skein-js) · [官网](https://skein.js.org/) · 组织维护
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/skein-js/skein-js) · [官网](https://skein.js.org/) · 组织维护
 
 **自托管 LangGraph.js agent 的开源 TypeScript 运行时**
 

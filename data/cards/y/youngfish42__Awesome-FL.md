@@ -1,6 +1,6 @@
 # youngfish42/Awesome-FL
 
-⭐ 2,024 · Python · CC-BY-SA-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/youngfish42/Awesome-FL) · [官网](https://youngfish42.github.io/Awesome-FL) · 个人维护 · 中文 README
+⭐ 2,025 · Python · CC-BY-SA-4.0 · 推送 2026-12-19 · [GitHub](https://github.com/youngfish42/Awesome-FL) · [官网](https://youngfish42.github.io/Awesome-FL) · 个人维护 · 中文 README
 
 **联邦学习研究者按会议/期刊检索论文、框架与数据集的资源清单**
 

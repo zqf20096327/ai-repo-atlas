@@ -1,6 +1,6 @@
 # wananing/Smart-Health-Assistant
 
-⭐ 59 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wananing/Smart-Health-Assistant) · [官网](https://wananing.github.io/Smart-Health-Assistant/) · 个人维护 · 中文 README
+⭐ 60 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wananing/Smart-Health-Assistant) · [官网](https://wananing.github.io/Smart-Health-Assistant/) · 个人维护 · 中文 README
 
 **面向健康场景的多智能体问诊助手，支持实时语音与RAG**
 

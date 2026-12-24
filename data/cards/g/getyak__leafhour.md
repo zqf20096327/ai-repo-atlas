@@ -1,6 +1,6 @@
 # getyak/leafhour
 
-⭐ 67 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/getyak/leafhour) · [官网](https://leafhour.com) · 个人维护 · 中文 README
 
 **面向个人读者的开源阅读 Agent：边读书边提问并核验出处**
 

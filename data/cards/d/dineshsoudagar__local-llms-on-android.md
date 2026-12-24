@@ -1,6 +1,6 @@
 # dineshsoudagar/local-llms-on-android
 
-⭐ 548 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
+⭐ 550 · Kotlin · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dineshsoudagar/local-llms-on-android) · 个人维护
 
 **把 Android 手机变成离线本地 LLM 服务器与隐私聊天应用**
 

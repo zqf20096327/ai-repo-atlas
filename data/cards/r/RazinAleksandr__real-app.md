@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
 **为多会话运行 Claude Code/Codex 代理的跨设备桌面协调端**
 

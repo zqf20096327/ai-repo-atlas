@@ -1,6 +1,6 @@
 # takaakit/astah-pro-mcp
 
-⭐ 26 · Java · 推送 2026-12-16 · [GitHub](https://github.com/takaakit/astah-pro-mcp) · 个人维护
+⭐ 27 · Java · 推送 2026-12-16 · [GitHub](https://github.com/takaakit/astah-pro-mcp) · 个人维护
 
 **Astah Pro 的 MCP 插件，让 AI 代理进行 UML 建模**
 

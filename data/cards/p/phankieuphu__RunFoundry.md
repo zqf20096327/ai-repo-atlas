@@ -1,6 +1,6 @@
 # phankieuphu/RunFoundry
 
-⭐ 14 · Go · 推送 2026-12-17 · [GitHub](https://github.com/phankieuphu/RunFoundry) · 个人维护
+⭐ 14 · Go · 推送 2026-12-24 · [GitHub](https://github.com/phankieuphu/RunFoundry) · 个人维护
 
 **自托管工作流运行器：用本地已登录 AI CLI 编排多步任务**
 

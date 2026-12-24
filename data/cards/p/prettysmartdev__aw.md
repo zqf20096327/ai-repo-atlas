@@ -1,6 +1,6 @@
 # prettysmartdev/aw
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/prettysmartdev/aw) · [官网](https://prettysmart.dev/agent-wasm) · 个人维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/prettysmartdev/aw) · [官网](https://prettysmart.dev/agent-wasm) · 个人维护
 
 **给开发者的模块化 agent 运行时：Wasm 沙箱组件可热插拔替换**
 

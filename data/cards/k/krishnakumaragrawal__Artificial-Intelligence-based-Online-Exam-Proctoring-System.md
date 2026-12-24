@@ -1,6 +1,6 @@
 # krishnakumaragrawal/Artificial-Intelligence-based-Online-Exam-Proctoring-System
 
-⭐ 66 · Python · 推送 2026-05-25 · [GitHub](https://github.com/krishnakumaragrawal/Artificial-Intelligence-based-Online-Exam-Proctoring-System) · 个人维护
+⭐ 67 · Python · 推送 2026-05-25 · [GitHub](https://github.com/krishnakumaragrawal/Artificial-Intelligence-based-Online-Exam-Proctoring-System) · 个人维护
 
 **用计算机视觉监测在线考试考生行为的监考系统**
 

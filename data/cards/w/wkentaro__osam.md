@@ -1,6 +1,6 @@
 # wkentaro/osam
 
-⭐ 134 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wkentaro/osam) · 个人维护
+⭐ 135 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/wkentaro/osam) · 个人维护
 
 **本地运行 SAM/YOLO-World 等可提示视觉模型的 Python 库与 CLI**
 

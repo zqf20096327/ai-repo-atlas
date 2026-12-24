@@ -1,6 +1,6 @@
 # demirelmrtcn/AltyazAI
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/demirelmrtcn/AltyazAI) · 个人维护
 
 **给英文视频生成土耳其语字幕的本地桌面应用**
 

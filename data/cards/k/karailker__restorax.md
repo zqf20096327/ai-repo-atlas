@@ -1,6 +1,6 @@
 # karailker/restorax
 
-⭐ 15 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/karailker/restorax) · [官网](https://karailker.github.io/restorax) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/karailker/restorax) · [官网](https://karailker.github.io/restorax) · 个人维护
 
 **开源 AI 视频/音频修复平台：老片与档案影像的复原管线**
 

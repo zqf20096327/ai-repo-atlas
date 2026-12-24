@@ -1,6 +1,6 @@
 # Sysruna/rolemd
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Sysruna/rolemd) · [官网](https://www.sysruna.com) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Sysruna/rolemd) · [官网](https://www.sysruna.com) · 组织维护
 
 **为 AI agent 提供可编译的角色定义与管辖护栏规范**
 

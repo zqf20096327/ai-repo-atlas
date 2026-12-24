@@ -1,6 +1,6 @@
 # juejin-cn/juejin-usage
 
-⭐ 167 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/juejin-cn/juejin-usage) · [官网](https://juejin.cn/aiusage/dashboard) · 组织维护 · 中文 README
+⭐ 168 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/juejin-cn/juejin-usage) · [官网](https://juejin.cn/aiusage/dashboard) · 组织维护 · 中文 README
 
 **AI 编码工具 Token 用量追踪器：本地记录、云端同步、用量排行**
 

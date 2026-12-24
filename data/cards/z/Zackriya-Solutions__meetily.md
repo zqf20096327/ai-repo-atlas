@@ -1,6 +1,6 @@
 # Zackriya-Solutions/meetily
 
-⭐ 33,658 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zackriya-Solutions/meetily) · [官网](https://meetily.ai) · 组织维护
+⭐ 33,697 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Zackriya-Solutions/meetily) · [官网](https://meetily.ai) · 组织维护
 
 **本地运行的开源会议助手：录制、转写并生成会议纪要**
 

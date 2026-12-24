@@ -1,16 +1,16 @@
 # linshenkx/prompt-optimizer
 
-⭐ 44,017 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护
+⭐ 44,063 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/linshenkx/prompt-optimizer) · [官网](https://prompt.always200.com) · 个人维护 · 中文 README
 
-**优化 AI 提示词的工具，提升模型输出质量**
+**为写 AI 提示词的用户提供优化、测试与多模型对比**
 
-一个提示词优化工具：从手写、模板、本地导入或 Prompt Garden 获取提示词，对其进行优化、测试、评估并保存为可复用的提示词资产。支持四种使用形态：Web 应用、桌面应用、Chrome 扩展与 Docker 部署。核心机制包括多轮迭代优化、变量模板复用、Arena 多模型同任务对比、评估驱动的智能改写，以及通过 MCP 服务器让 Claude Desktop/Codex/Cursor 等客户端复用已有模型配置与收藏历史。数据默认本地存储，模型请求发往用户自行配置的服务；运行需先接入至少一个文本模型。
+Prompt Optimizer 是提示词优化工具：从手写、模板、本地导入或 Prompt Garden 获取提示词，经一键优化、变量模板复用、多轮对话测试、Arena 多模型对比与评估流水线改进提示词，并可保存为带版本历史的收藏资产。支持 Web、桌面、Chrome 扩展与 Docker 四种形态；数据默认本地存储，模型请求发往用户配置的服务。另提供 MCP 服务器（需 Node.js 24–26），供 Claude Desktop/Codex/Cursor 等客户端复用已有模型配置与收藏。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -26,17 +26,17 @@
 
 ## 能力要点
 
-- 一键提示词优化，支持多轮迭代与多模式（系统/用户提示词、变量模板、多消息上下文）
-- Arena 功能将同一提示词发给多个模型进行并排对比
-- 支持文本生成图像（T2I/I2I/多图）与视频提示词工作区
-- MCP 集成：AI 助手可复用桌面或 Web 端的模型、收藏与历史
+- 四种使用方式：Web 应用、桌面应用、Chrome 扩展、Docker 部署
+- Arena 同一任务多模型对比与评估驱动的智能改写
+- MCP 服务器（stdio）复用桌面/端已有模型、收藏与历史
+- 支持 T2I/I2I/多图生成与视频提示词工作区
 
 ## 适用场景
 
-- 优化提示词后对比模型输出，判断提示词是否真正改进
-- 用变量模板把变化输入抽象成变量，复用指令与约束
-- 同一任务在多个模型间并排对比以选择模型
-- 在 Claude Desktop/Cursor 中通过 MCP 复用已有提示词资产
+- 优化提示词并对比前后输出结构是否改进
+- 用变量模板一次优化、跨输入复用
+- 同一提示词给多个模型跑分比较以选型
+- 让 MCP 客户端复用已有配置做提示词优化与 A/B 测试
 
 ## 场景标签
 
@@ -44,8 +44,9 @@
 
 ## 证据(README 行号)
 
-> L34: Prompt Optimizer is a powerful AI prompt optimization tool that helps you write better AI prompts and improve the q
-> L74: - 🧩 **MCP Integration**: Connect Claude Desktop, Codex, Cursor, and other MCP clients via `@prompt-optimizer/mcp-se
+> L31: Prompt Optimizer is a powerful AI prompt optimization tool that helps you write better AI prompts and improve the q
+> L71: - 🧩 **MCP Integration**: Connect Claude Desktop, Codex, Cursor, and other MCP clients via `@prompt-optimizer/mcp-se
+> L172: With the redesigned `@prompt-optimizer/mcp-server` (requires Node.js 24–26), AI assistants can directly reuse your
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `342b02dc9b0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0992fb75cc84` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # metadist/synaplan
 
-⭐ 1,547 · PHP · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/metadist/synaplan) · [官网](https://www.synaplan.com) · 组织维护
+⭐ 1,562 · PHP · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/metadist/synaplan) · [官网](https://www.synaplan.com) · 组织维护
 
-**自托管 AI 平台：基于自有知识库和多渠道回答**
+**自托管 AI 知识问答平台：文档问答并经多渠道回复**
 
-自托管的开源平台，将用户文档接入 AI 问答：本地模型（Ollama）与云模型按任务搭配，每条回答显示来源文件、模型、token 与费用，邮件/工单发出前需人工批准。可通过网页、WhatsApp、Telegram、email、Outlook、网站组件及 API 接入提问；文件保留在 Nextcloud/OpenCloud/Dropbox。支持 MCP 消费/提供/桥接、agent 在沙箱 sidecar 容器中运行短程序、Jitsi/OpenTalk 实时字幕。Docker Compose 部署需 8 GB 内存，Apache-2.0。
+自托管的团队 AI 平台：文档接入知识库后以本地或云端模型回答，答案标注来源文件、模型与费用；回复渠道覆盖网站挂件、WhatsApp、Telegram、邮件、Outlook 与 API，邮件/工单经人工审批后发出。支持预置 Agent 模板、MCP 的消费/提供/桥接、agent 在沙箱 sidecar 容器中运行 Python/Node 程序、Jitsi/OpenTalk 实时字幕。Docker Compose 部署，Apache-2.0 许可，提供 Kubernetes Helm charts 与服务器安装脚本。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 本地与云模型并存，敏感内容走本地 Ollama，回答标注模型与费用
-- 多渠道接入：网站组件、WhatsApp、Telegram、email、Outlook、API
-- MCP 三重角色：消费 MCP 服务器、对外提供 MCP server、桥接已连接服务
-- agent 程序在只读根文件系统、默认无网络的 sidecar 容器中运行
+- 本地模型（Ollama）与云端模型按任务并行选配，答案显示费用
+- 同一助手经网站挂件、WhatsApp、Telegram、邮件、Outlook、API 回复
+- MCP 三种角色：消费外部 MCP 服务器、作为 MCP 服务器、桥接已连接服务
+- agent 程序在一次性 sidecar 容器中运行：只读根文件系统、默认无网络、非 root
 
 ## 适用场景
 
-- 让团队基于自有文档（手册、文章、知识库）构建问答助手
-- 在 WhatsApp/邮件等渠道接入同一个 AI 助手，敏感工作留在本地模型
-- 连接 MCP 工具（wiki、工单系统、网盘）并通过统一入口调用
-- 给 Jitsi/OpenTalk 会议生成实时字幕与会议纪要
+- 团队基于自己文档搭建带来源引用的问答助手
+- 让 WhatsApp/邮件等渠道的咨询由 AI 回复并人工审批后发出
+- 敏感数据不出内网时用本地模型处理，其他走云端模型
+- 内网/气隙环境部署多渠道 AI 服务
 
 ## 场景标签
 
-`聊天机器人` `RAG` `AI 助手` · 领域:对话与助手
+`聊天机器人` `文档问答` `RAG` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21:  Your documents flow into Synaplan. It answers with a local or a cloud model, shows the source and the cost, waits 
-> L159: Symfony and Vue, MariaDB VECTOR or Qdrant, Redis, Docker. The core is the app, the database and Redis. Local AI, o
+> L90: **Own the stack.** On-prem, EU cloud, Kubernetes, or fully air-gapped. No training on your data, no forced telemetr
+> L161: Symfony and Vue, MariaDB VECTOR or Qdrant, Redis, Docker. The core is the app, the database and Redis. Local AI, o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `69cfe6993a0e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6e399765442` · [字段定义](../../DATASET.md)*

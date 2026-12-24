@@ -1,6 +1,6 @@
 # monkilabs/opencastle
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 个人维护
 
 **团队共享 AI 编码助手指令/技能/记忆的仓库层工具**
 

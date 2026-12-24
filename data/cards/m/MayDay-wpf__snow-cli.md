@@ -1,6 +1,6 @@
 # MayDay-wpf/snow-cli
 
-⭐ 1,042 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MayDay-wpf/snow-cli) · 个人维护 · 中文 README
+⭐ 1,041 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MayDay-wpf/snow-cli) · 个人维护 · 中文 README
 
 **终端里的 AI 编程智能体，兼容多家模型 API**
 

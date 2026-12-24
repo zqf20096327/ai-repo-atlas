@@ -1,6 +1,6 @@
 # MohitBareja16/smriti
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/MohitBareja16/smriti) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MohitBareja16/smriti) · 个人维护
 
 **本地私有文档问答助手：快慢双路径回答自己笔记与证件**
 

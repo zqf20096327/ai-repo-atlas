@@ -1,6 +1,6 @@
 # Lakonik/ComfyUI-piFlow
 
-⭐ 604 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lakonik/ComfyUI-piFlow) · [官网](https://github.com/Lakonik/LakonLab) · 个人维护
+⭐ 605 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Lakonik/ComfyUI-piFlow) · [官网](https://github.com/Lakonik/LakonLab) · 个人维护
 
 **为 ComfyUI 提供 pi-H3/AsymFlow/pi-Flow 少步生成模型节点**
 

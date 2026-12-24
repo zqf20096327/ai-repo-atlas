@@ -1,6 +1,6 @@
 # eltociear/awesome-AI-driven-development
 
-⭐ 591 · 推送 2026-12-21 · [GitHub](https://github.com/eltociear/awesome-AI-driven-development) · 个人维护
+⭐ 592 · 推送 2026-12-21 · [GitHub](https://github.com/eltociear/awesome-AI-driven-development) · 个人维护
 
 **AI 驱动开发工具与资源的策展清单（收录 619 个工具）**
 

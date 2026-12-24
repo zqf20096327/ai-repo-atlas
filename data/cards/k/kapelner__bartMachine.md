@@ -1,6 +1,6 @@
 # kapelner/bartMachine
 
-⭐ 69 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
+⭐ 69 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
 
 **面向 R 用户的贝叶斯加性回归树（BART）建模包**
 

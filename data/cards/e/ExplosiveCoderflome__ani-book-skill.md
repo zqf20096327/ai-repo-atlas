@@ -1,6 +1,6 @@
 # ExplosiveCoderflome/ani-book-skill
 
-⭐ 138 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://github.com/ExplosiveCoderflome/ani-book-skill/releases/latest) · 个人维护 · 中文 README
+⭐ 140 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://github.com/ExplosiveCoderflome/ani-book-skill/releases/latest) · 个人维护 · 中文 README
 
 **面向 AI 助手的中英文长篇小说创作 Agent Skill**
 

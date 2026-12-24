@@ -1,6 +1,6 @@
 # Azure/azure-dev
 
-⭐ 582 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Azure/azure-dev) · [官网](https://aka.ms/azd) · 组织维护
+⭐ 582 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Azure/azure-dev) · [官网](https://aka.ms/azd) · 组织维护
 
 **面向开发者的 Azure 应用构建部署运维 CLI**
 

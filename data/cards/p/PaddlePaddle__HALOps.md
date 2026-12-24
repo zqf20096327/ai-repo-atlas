@@ -1,6 +1,6 @@
 # PaddlePaddle/HALOps
 
-⭐ 28 · Cuda · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
+⭐ 28 · Cuda · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PaddlePaddle/HALOps) · 组织维护 · 中文 README
 
 **面向开发者的 LLM 推理高性能算子库**
 

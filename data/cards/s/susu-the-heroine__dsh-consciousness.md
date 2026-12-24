@@ -1,6 +1,6 @@
 # susu-the-heroine/dsh-consciousness
 
-⭐ 7 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/susu-the-heroine/dsh-consciousness) · [官网](https://www.npmjs.com/package/shihai-mcp) · 个人维护 · 中文 README
+⭐ 8 · JavaScript · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/susu-the-heroine/dsh-consciousness) · [官网](https://www.npmjs.com/package/shihai-mcp) · 个人维护 · 中文 README
 
 **给 DSH 的本地离线长期记忆与语义检索插件**
 

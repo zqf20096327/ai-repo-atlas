@@ -1,6 +1,6 @@
 # Routstr/routstr-core
 
-⭐ 86 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Routstr/routstr-core) · [官网](http://docs.routstr.com/) · 组织维护
+⭐ 87 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Routstr/routstr-core) · [官网](http://docs.routstr.com/) · 组织维护
 
 **面向开发者/提供者的去中心化 AI 推理计费反向代理**
 

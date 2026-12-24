@@ -1,6 +1,6 @@
 # Alessmorelab/CareerFlow
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Alessmorelab/CareerFlow) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Alessmorelab/CareerFlow) · 个人维护 · 中文 README
 
 **本地运行的求职工作台：采集岗位、按简历评分、人工确认后投递**
 

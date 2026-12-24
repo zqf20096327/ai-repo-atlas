@@ -1,6 +1,6 @@
 # Elfsong/Afterburner
 
-⭐ 15 · Python · 推送 2026-04-05 · [GitHub](https://github.com/Elfsong/Afterburner) · [官网](https://arxiv.org/abs/2505.23387) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **用 RL 迭代优化 LLM 生成代码运行效率的训练框架与模型**
 

@@ -1,6 +1,6 @@
 # decionis/docker
 
-⭐ 144 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
+⭐ 144 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/decionis/docker) · [官网](https://www.decionis.com) · 组织维护
 
 **给 AI agent 敏感操作加策略门控与人工审批的 Docker 集成层**
 

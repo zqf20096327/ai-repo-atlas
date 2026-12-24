@@ -1,6 +1,6 @@
 # adrienm7/ergopti
 
-⭐ 14 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adrienm7/ergopti) · [官网](https://ergopti.fr/) · 个人维护
+⭐ 14 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/adrienm7/ergopti) · [官网](https://ergopti.fr/) · 个人维护
 
 **面向法语/英语/代码的人体工学键盘布局及配套本地打字自动化套件**
 

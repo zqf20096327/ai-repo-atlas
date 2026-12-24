@@ -1,6 +1,6 @@
 # academic/awesome-datascience
 
-⭐ 30,427 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/academic/awesome-datascience) · 个人维护
+⭐ 30,426 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/academic/awesome-datascience) · 个人维护
 
 **数据科学学习资源清单：为入门者梳理学习路径**
 

@@ -1,6 +1,6 @@
 # OldDat4Bird05/langsmith
 
-⭐ 46 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OldDat4Bird05/langsmith) · [官网](https://olddat4bird05.github.io/langsmith/) · 个人维护
+⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OldDat4Bird05/langsmith) · [官网](https://olddat4bird05.github.io/langsmith/) · 个人维护
 
 **面向平台工程师的 Langsmith 追踪与评测参考文档页**
 

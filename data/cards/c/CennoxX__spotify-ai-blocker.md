@@ -1,6 +1,6 @@
 # CennoxX/spotify-ai-blocker
 
-⭐ 169 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CennoxX/spotify-ai-blocker) · 个人维护
+⭐ 169 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CennoxX/spotify-ai-blocker) · 个人维护
 
 **在 Spotify 网页版自动屏蔽 AI 生成音乐的浏览器脚本**
 

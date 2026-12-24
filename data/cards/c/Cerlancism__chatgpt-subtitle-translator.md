@@ -1,6 +1,6 @@
 # Cerlancism/chatgpt-subtitle-translator
 
-⭐ 390 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Cerlancism/chatgpt-subtitle-translator) · [官网](https://cerlancism.github.io/chatgpt-subtitle-translator/) · 个人维护
+⭐ 392 · JavaScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Cerlancism/chatgpt-subtitle-translator) · [官网](https://cerlancism.github.io/chatgpt-subtitle-translator/) · 个人维护
 
 **基于 ChatGPT/OpenAI 兼容 API 的 SRT 字幕逐行翻译工具**
 

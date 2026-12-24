@@ -1,6 +1,6 @@
 # aftabalam999/AI-Interviewer
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aftabalam999/AI-Interviewer) · [官网](https://hiretrack-interview.vercel.app/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aftabalam999/AI-Interviewer) · [官网](https://hiretrack-interview.vercel.app/) · 个人维护
 
 **面向求职者的 AI 模拟面试平台，生成题目并逐题评分反馈**
 

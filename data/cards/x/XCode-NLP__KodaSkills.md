@@ -1,6 +1,6 @@
 # XCode-NLP/KodaSkills
 
-⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru) · 组织维护
+⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/XCode-NLP/KodaSkills) · [官网](https://kodacode.ru/skills) · 组织维护
 
 **为 Koda AI 助手提供技能（skills）的集合仓库**
 

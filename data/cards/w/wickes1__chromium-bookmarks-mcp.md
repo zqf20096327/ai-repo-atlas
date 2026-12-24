@@ -1,6 +1,6 @@
 # wickes1/chromium-bookmarks-mcp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/wickes1/chromium-bookmarks-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wickes1/chromium-bookmarks-mcp) · 个人维护
 
 **让 AI agent 实时读写浏览器书签的 MCP 服务器**
 

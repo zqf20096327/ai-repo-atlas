@@ -1,6 +1,6 @@
 # JIGGAI/ClawRecipes
 
-⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/JIGGAI/ClawRecipes) · [官网](https://clawkitchen.ai) · 组织维护
+⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/JIGGAI/ClawRecipes) · [官网](https://clawkitchen.ai) · 组织维护
 
 **为 OpenClaw 用户从 Markdown 配方一键搭建 agent 团队与工作流的插件**
 

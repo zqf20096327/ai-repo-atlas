@@ -1,6 +1,6 @@
 # patrick-kidger/torchcde
 
-⭐ 500 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
+⭐ 501 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/patrick-kidger/torchcde) · 个人维护
 
 **面向 PyTorch 的可微分 CDE 求解库：构建不规则时间序列的 Neural CDE 模型**
 

@@ -1,6 +1,6 @@
 # oyasmi/pipiclaw
 
-⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/oyasmi/pipiclaw) · [官网](https://www.npmjs.com/package/@oyasmi/pipiclaw) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/oyasmi/pipiclaw) · [官网](https://www.npmjs.com/package/@oyasmi/pipiclaw) · 个人维护 · 中文 README
 
 **常驻钉钉的个人 AI 研发助手运行时，统筹模型与 Coding Agent**
 

@@ -1,6 +1,6 @@
 # liliang-cn/cortexdb
 
-⭐ 553 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liliang-cn/cortexdb) · [官网](https://liliang-cn.github.io/cortexdb/) · 个人维护 · 中文 README
+⭐ 555 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liliang-cn/cortexdb) · [官网](https://liliang-cn.github.io/cortexdb/) · 个人维护 · 中文 README
 
 **给编码 Agent 的共享本地记忆库：知识图谱+单文件存储**
 

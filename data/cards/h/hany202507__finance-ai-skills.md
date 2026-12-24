@@ -1,6 +1,6 @@
 # hany202507/finance-ai-skills
 
-⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hany202507/finance-ai-skills) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hany202507/finance-ai-skills) · 个人维护
 
 **韩国会计师·税务师在 Claude Code 中使用的财务·税务·审计技能集**
 

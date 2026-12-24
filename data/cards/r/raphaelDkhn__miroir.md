@@ -1,6 +1,6 @@
 # raphaelDkhn/miroir
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/raphaelDkhn/miroir) · [官网](miroir.mintlify.site) · 个人维护
+⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/raphaelDkhn/miroir) · [官网](miroir.mintlify.site) · 个人维护
 
 **把产品 Docker 镜像封装成 agent RL 环境的工具**
 

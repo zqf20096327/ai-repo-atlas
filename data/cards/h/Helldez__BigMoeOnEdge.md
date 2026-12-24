@@ -1,10 +1,10 @@
 # Helldez/BigMoeOnEdge
 
-⭐ 1,713 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Helldez/BigMoeOnEdge) · 个人维护 · 中文 README
+⭐ 1,719 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Helldez/BigMoeOnEdge) · 个人维护 · 中文 README
 
-**在内存不足的设备上运行超大 MoE 模型的本地推理引擎**
+**在内存不足的设备上流式运行超大 MoE 模型的引擎**
 
-基于 llama.cpp 公共 API 的推理引擎：以 VRAM/RAM/Flash 三级缓存按需从闪存读取专家权重，使超出内存容量的 MoE GGUF 模型可在手机、笔记本与台式机上运行，输出与全量内存运行逐字节一致。内置 --auto 规划器，读取模型头并测量机器（内存、存储速度、CPU/GPU/NPU）后决定权重分布与缓存大小。以桌面/手机应用、CLI（bmoe-cli）与本地服务器（bmoe-server，暴露 OpenAI 与 Anthropic API）形式提供，覆盖 Android/iOS/macOS/Windows/Linux。
+基于 llama.cpp 公共 API 构建的 MoE 推理引擎：把每 token 必读权重与高频专家保留在 VRAM/RAM，其余专家按需从闪存原位读取（只读不写盘）。--auto 规划器读取模型头并测量内存、存储与各计算设备，自动决定权重放置、缓存大小与线程。以桌面/手机应用、bmoe-cli、bmoe-server 形态分发，服务器实现 OpenAI 与 Anthropic API 兼容端点，可一键接入多种编码 Agent，并带自己的文件操作 Agent。提供五平台安装包与源码构建路径。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 三级缓存（VRAM/RAM/Flash）流式读取专家权重，模型可大于内存
-- --auto 规划器测量机器后自动决定权重放置、缓存大小与线程
-- bmoe-server 兼容 OpenAI 与 Anthropic API，支持流式、工具调用与图像
-- 支持任意 MoE GGUF 与任意量化，无按模型编写的代码
+- 三级缓存（VRAM→RAM→Flash）专家流式读取，只读不磨损硬盘
+- --auto 规划器按实测硬件自动生成运行方案并记录最快配置
+- bmoe-server 提供 OpenAI（/v1/chat/completions、/v1/responses）与 Anthropic（/v1/messages）API，含流式、工具调用与图像
+- 支持 Android/iOS/macOS/Windows/Linux 及 CUDA/HIP/Vulkan/OpenCL/Metal/NPU 后端
 
 ## 适用场景
 
-- 在 12-16 GB 内存的手机或笔记本上运行百亿级 MoE 模型
-- 本地起一个 OpenAI 兼容服务器给编码 Agent 使用
-- 混合使用 CPU、多张不同厂商显卡与 NPU 推理
+- 在 12-16 GB 内存的手机或笔记本上运行数十至数百 GB 的 MoE 模型
+- 本地启动 OpenAI 兼容服务器供编码 Agent 连接
+- 为单卡或多卡 NVIDIA/AMD 桌面自动生成推理部署方案
+- 在租用 GPU 服务器上按需流式加载超大 GGUF 模型
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L15: and Linux. It is built on llama.cpp.
-> L39: You run it as a desktop or phone app, or as `bmoe-server`, which speaks the OpenAI and Anthropic APIs
-> L145: With `--auto` the planner reads the model's header and measures the machine: memory, storage speed,
+> L11: Run Mixture-of-Experts models larger than your device's memory. The engine keeps the weights every
+> L43: You run it as a desktop or phone app, or as `bmoe-server`, which speaks the OpenAI and Anthropic APIs
+> L143: memory runs on it whole. The engine uses llama.cpp's public API, so its quantizations, tokenizers and
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a6efe9a5a16b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d49b50de9b93` · [字段定义](../../DATASET.md)*

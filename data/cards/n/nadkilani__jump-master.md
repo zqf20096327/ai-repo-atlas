@@ -1,6 +1,6 @@
 # nadkilani/jump-master
 
-⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nadkilani/jump-master) · [官网](https://nadkilani.github.io/jump-master/) · 个人维护
 
 **Windows 11 语音控制桌面助手：说话即操作电脑与自动化任务**
 

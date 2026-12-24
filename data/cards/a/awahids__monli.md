@@ -1,6 +1,6 @@
 # awahids/monli
 
-⭐ 10 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/awahids/monli) · [官网](https://monli.fun) · 个人维护
+⭐ 10 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/awahids/monli) · [官网](https://monli.fun) · 个人维护
 
 **面向个人用户的记账与财务目标管理应用**
 

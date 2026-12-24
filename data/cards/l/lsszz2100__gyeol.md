@@ -1,6 +1,6 @@
 # lsszz2100/gyeol
 
-⭐ 22 · CSS · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
+⭐ 22 · CSS · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
 
 **面向韩/英语用户的 AI 演示文稿生成工作室**
 

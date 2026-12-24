@@ -1,6 +1,6 @@
 # lovelybbq/comfyui-custom-node-color
 
-⭐ 32 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lovelybbq/comfyui-custom-node-color) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/lovelybbq/comfyui-custom-node-color) · 个人维护
 
 **ComfyUI 节点颜色选择器插件：可视化改节点背景色**
 

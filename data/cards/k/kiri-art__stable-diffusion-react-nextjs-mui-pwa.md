@@ -1,6 +1,6 @@
 # kiri-art/stable-diffusion-react-nextjs-mui-pwa
 
-⭐ 133 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/kiri-art/stable-diffusion-react-nextjs-mui-pwa) · [官网](https://kiri.art/) · 个人维护
+⭐ 134 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/kiri-art/stable-diffusion-react-nextjs-mui-pwa) · [官网](https://kiri.art/) · 个人维护
 
 **面向 Web 开发者的 Stable Diffusion PWA 前端（React/NextJS/MUI）**
 

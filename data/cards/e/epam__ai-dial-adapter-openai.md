@@ -1,6 +1,6 @@
 # epam/ai-dial-adapter-openai
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/epam/ai-dial-adapter-openai) · [官网](https://dialx.ai) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/epam/ai-dial-adapter-openai) · [官网](https://dialx.ai) · 组织维护
 
 **将 Azure OpenAI 等模型接入 AI DIAL API 的适配器**
 

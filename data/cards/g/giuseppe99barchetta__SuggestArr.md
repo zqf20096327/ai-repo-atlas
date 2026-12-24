@@ -1,6 +1,6 @@
 # giuseppe99barchetta/SuggestArr
 
-⭐ 1,431 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
+⭐ 1,434 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/giuseppe99barchetta/SuggestArr) · [官网](https://giuseppe99barchetta.github.io/SuggestArr/) · 个人维护
 
 **媒体服务器用户的自动推荐请求工具：根据观看记录自动向 Radarr/Sonarr 发起下载请求**
 

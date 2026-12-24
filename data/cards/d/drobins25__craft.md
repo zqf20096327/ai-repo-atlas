@@ -1,6 +1,6 @@
 # drobins25/craft
 
-⭐ 87 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
+⭐ 87 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/drobins25/craft) · [官网](https://darinbuilds.com/projects/craft-platform) · 个人维护
 
 **面向开发者的 Claude Code 插件：以问答驱动功能规划、构建与测试**
 

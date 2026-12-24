@@ -1,6 +1,6 @@
 # codeworksh/codework
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
 
 **开源编码 agent CLI：在仓库或沙箱中运行 AI 编码会话**
 

@@ -1,6 +1,6 @@
 # aiddevgen-dev/aidevgen-engine
 
-⭐ 45 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
+⭐ 52 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
 **消费级 CPU/GPU 上本地快速运行 Qwen4-35B-A3B 的 LLM 推理引擎**
 

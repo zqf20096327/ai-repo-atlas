@@ -1,6 +1,6 @@
 # hackoilll000/OPENOFF_AI
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hackoilll000/OPENOFF_AI) · 个人维护
+⭐ 6 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hackoilll000/OPENOFF_AI) · 个人维护
 
 **Android 离线运行本地量化 LLM 的隐私应用**
 

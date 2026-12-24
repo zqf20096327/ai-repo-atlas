@@ -1,6 +1,6 @@
 # Yanyi-He/ai-engineer-roadmap
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Yanyi-He/ai-engineer-roadmap) · 个人维护 · 中文 README
 
 **基于 367 份真实 JD 的 AI 工程师学习路线图，中英双语**
 

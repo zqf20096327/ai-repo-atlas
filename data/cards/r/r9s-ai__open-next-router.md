@@ -1,6 +1,6 @@
 # r9s-ai/open-next-router
 
-⭐ 29 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/r9s-ai/open-next-router) · 组织维护 · 中文 README
+⭐ 29 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/r9s-ai/open-next-router) · 组织维护 · 中文 README
 
 **面向开发者的 DSL 驱动 LLM API 网关：路由与规范化多上游**
 

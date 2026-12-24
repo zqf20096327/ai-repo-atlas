@@ -1,10 +1,10 @@
 # sixtysevenlf/dsh-blender-plugin
 
-⭐ 2,597 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
+⭐ 2,606 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/sixtysevenlf/dsh-blender-plugin) · 个人维护 · 中文 README
 
-**让 AI agent 在 Blender 中建模/检查/导出 3D 场景的 DSH 插件**
+**让 AI Agent 直连 Blender 构建与导出 3D 场景的插件**
 
-将 DeepSeek Harness（DSH）连接到 Blender 的插件：agent 可在真实 Blender 会话中查看场景、运行 Python、截取视口帧并逐步迭代建模，支持事务与门禁校验、装配审计修复、参数化曲面与参考图测量；无 GUI 时可提交无头后台作业并收集渲染帧。提供 GUI 优先、无头备用的两条路径，附随包建模 skill，支持 WSL/Windows/macOS。要求 DSH 已安装、Blender 4.2 LTS（5.x 未验证），且随包 addon 为唯一受支持的 agent 桥接。
+该插件将 DSH（DeepSeek Harness）接入 Blender，使 Agent 能在真实 Blender 会话中构建、检查、验证并导出 3D 场景。默认 GUI 优先流程：启动 Blender、安装 addon 并连接后，Agent 可检查场景、在持久内核运行 Python、取视口或自定义视角帧并逐步迭代；无 GUI 时通过 headless 后台作业提交脚本并收集渲染帧。提供参考图测量、参数化曲面、装配审计修复、blockout 与转台视频输出、视觉验收门禁等工具，npm 安装为主，源码构建为开发者路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- GUI 优先交互：持久 Python 内核、视口/自定义视角取帧、逐步迭代
-- 无头作业模式：提交后台脚本并收集日志与渲染帧
-- 装配审计与修复：碰撞/间隙/浮动件分类校验后导出 GLB/FBX/OBJ
-- dsh-TUI 集成：选中 chip、@ 提及场景对象、/blender 命令
+- GUI 优先交互：持久内核运行 Python、视口/自定义视角取帧、单步迭代
+- 无 GUI 时 headless 作业提交脚本并返回渲染帧
+- 参考图测量在无比例时返回像素单位而非虚构毫米
+- 装配审计：分类干涉/间隙/浮动件，应用安全修复并导出 GLB/FBX/OB
 
 ## 适用场景
 
-- 让 AI agent 在 Blender 会话中逐步建模并自查验证
-- 无显示环境下批量跑建模/渲染脚本作业
-- 对装配体做碰撞与间隙审计并导出交付文件
-- 从参考图测量轮廓与比例后再建模
+- 让 Agent 在我正在查看的 Blender 会话中逐步建模并自查
+- 无 GUI 环境下批量提交渲染或长任务并收集产物
+- 装配清单校验与安全修复后导出带清单的模型文件
+- 为 Seedance 等视频模型生成转台参考视频
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: DSH × Blender connects DeepSeek Harness to Blender so an agent can build, inspect, validate, and export 3D scenes in
+> L17: - **GUI-first interactive modeling.** The agent works against the Blender session you are looking at. It can inspec
 > L34: - DSH (DeepSeek Harness) installed and working.
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9b9802028ac7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `851f8211653b` · [字段定义](../../DATASET.md)*

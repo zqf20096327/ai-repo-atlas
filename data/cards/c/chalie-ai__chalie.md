@@ -1,6 +1,6 @@
 # chalie-ai/chalie
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chalie-ai/chalie) · [官网](https://chalie.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/chalie-ai/chalie) · [官网](https://chalie.ai) · 组织维护
 
 **本地运行的个人 AI 助手：带长期记忆与 Allow/Ask/Deny 规则**
 

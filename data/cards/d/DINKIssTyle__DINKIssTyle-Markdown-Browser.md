@@ -1,6 +1,6 @@
 # DINKIssTyle/DINKIssTyle-Markdown-Browser
 
-⭐ 43 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/DINKIssTyle/DINKIssTyle-Markdown-Browser) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DINKIssTyle/DINKIssTyle-Markdown-Browser) · 个人维护 · 中文 README
 
 **跨平台 Markdown 阅读/编辑器，内置本地 LLM AI 助手**
 

@@ -1,6 +1,6 @@
 # DavidDingXu/learn-java-ai
 
-⭐ 10 · Java · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/DavidDingXu/learn-java-ai) · [官网](https://daviddingxu.github.io/learn-java-ai/) · 个人维护 · 中文 README
+⭐ 11 · Java · NOASSERTION · 推送 2026-10-31 · [GitHub](https://github.com/DavidDingXu/learn-java-ai) · [官网](https://daviddingxu.github.io/learn-java-ai/) · 个人维护 · 中文 README
 
 **Java 后端工程师的 AI 应用开发课程：52 篇文章 + 7 个配套工程**
 

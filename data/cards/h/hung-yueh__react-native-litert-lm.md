@@ -1,6 +1,6 @@
 # hung-yueh/react-native-litert-lm
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/hung-yueh/react-native-litert-lm) · [官网](https://litert.dev) · 个人维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hung-yueh/react-native-litert-lm) · [官网](https://litert.dev) · 个人维护
 
 **React Native 端侧 LLM 推理库，基于 LiteRT-LM 与 Nitro Modules**
 

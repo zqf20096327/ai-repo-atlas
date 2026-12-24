@@ -1,6 +1,6 @@
 # Puzzaks/PAIOS
 
-⭐ 178 · Dart · Unlicense · 推送 2026-12-23 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
+⭐ 178 · Dart · Unlicense · 推送 2026-12-24 · [GitHub](https://github.com/Puzzaks/PAIOS) · [官网](https://puzzak.page) · 个人维护
 
 **安卓端完全离线运行 Gemini Nano 的私人 AI 聊天应用**
 

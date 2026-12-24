@@ -1,6 +1,6 @@
 # Coder-YourAdm/AI-Gu-Farm
 
-⭐ 3 · Python · 推送 2026-11-15 · [GitHub](https://github.com/Coder-YourAdm/AI-Gu-Farm) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **考研数学 AI 助教：演化 prompt 教法并按掌握度出题讲解**
 

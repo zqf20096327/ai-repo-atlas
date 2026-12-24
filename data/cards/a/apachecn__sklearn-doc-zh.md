@@ -1,6 +1,6 @@
 # apachecn/sklearn-doc-zh
 
-⭐ 5,235 · CSS · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/apachecn/sklearn-doc-zh) · [官网](http://sklearn.apachecn.org) · 组织维护 · 中文 README
+⭐ 5,234 · CSS · NOASSERTION · 推送 2026-08-27 · [GitHub](https://github.com/apachecn/sklearn-doc-zh) · [官网](http://sklearn.apachecn.org) · 组织维护 · 中文 README
 
 **scikit-learn 0.21.3 官方文档中文翻译**
 

@@ -1,6 +1,6 @@
 # QAInsights/awesome-ai-tools
 
-⭐ 40 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/QAInsights/awesome-ai-tools) · [官网](https://ai.dosa.dev) · 组织维护
+⭐ 40 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/QAInsights/awesome-ai-tools) · [官网](https://ai.dosa.dev) · 组织维护
 
 **面向开发者的 AI 编码工具目录：550+ 工具按类编排**
 

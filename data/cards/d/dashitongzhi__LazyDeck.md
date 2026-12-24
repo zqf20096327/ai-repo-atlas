@@ -1,6 +1,6 @@
 # dashitongzhi/LazyDeck
 
-⭐ 3 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/dashitongzhi/LazyDeck) · 个人维护 · 中文 README
+⭐ 4 · Dart · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dashitongzhi/LazyDeck) · 个人维护 · 中文 README
 
 **零中转手机遥控 Mac 触控板与快捷键控制台**
 

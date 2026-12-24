@@ -1,6 +1,6 @@
 # kochetkov-ma/claude-brewcode
 
-⭐ 43 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
 
 **为 Claude Code 提供插件市场：评审、规划、语义搜索与文档发布**
 

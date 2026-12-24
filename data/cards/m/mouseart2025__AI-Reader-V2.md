@@ -1,6 +1,6 @@
 # mouseart2025/AI-Reader-V2
 
-⭐ 41 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mouseart2025/AI-Reader-V2) · [官网](https://ai-reader.cc) · 个人维护 · 中文 README
+⭐ 42 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/mouseart2025/AI-Reader-V2) · [官网](https://ai-reader.cc) · 个人维护 · 中文 README
 
 **把小说解析成关系图谱/地图/时间线/百科的本地知识库工具**
 

@@ -1,6 +1,6 @@
 # kyrolabs/awesome-langchain
 
-⭐ 9,622 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/kyrolabs/awesome-langchain) · 组织维护
+⭐ 9,624 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/kyrolabs/awesome-langchain) · 组织维护
 
 **LangChain 框架相关工具与项目的策展清单**
 

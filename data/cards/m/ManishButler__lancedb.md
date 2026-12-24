@@ -1,6 +1,6 @@
 # ManishButler/lancedb
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ManishButler/lancedb) · [官网](https://manishbutler.github.io/lancedb/) · 个人维护
+⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ManishButler/lancedb) · [官网](https://manishbutler.github.io/lancedb/) · 个人维护
 
 **LanceDB 在 Windows 10/11 上的参考页：本地向量检索工作流访谈**
 

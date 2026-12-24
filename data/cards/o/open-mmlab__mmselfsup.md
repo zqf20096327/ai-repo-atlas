@@ -1,6 +1,6 @@
 # open-mmlab/mmselfsup
 
-⭐ 3,306 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmselfsup) · [官网](https://mmselfsup.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 3,307 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmselfsup) · [官网](https://mmselfsup.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的自监督表征学习工具箱与基准**
 

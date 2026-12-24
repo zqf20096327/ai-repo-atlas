@@ -1,6 +1,6 @@
 # DefensiveSniper/Waisland
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DefensiveSniper/Waisland) · 个人维护 · 中文 README
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DefensiveSniper/Waisland) · 个人维护 · 中文 README
 
 **驻留 Mac 刘海的个人 AI 代理，可后台操控应用与浏览器**
 

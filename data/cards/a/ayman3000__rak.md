@@ -1,6 +1,6 @@
 # ayman3000/rak
 
-⭐ 5 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ayman3000/rak) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ayman3000/rak) · 个人维护
 
 **5MB 单二进制终端编码 agent：读项目、改文件、跑命令**
 

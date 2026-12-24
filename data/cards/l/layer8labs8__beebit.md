@@ -1,6 +1,6 @@
 # layer8labs8/beebit
 
-⭐ 31 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
+⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
 
 **单文件零依赖的 Rust GGUF 本地 LLM 推理引擎**
 

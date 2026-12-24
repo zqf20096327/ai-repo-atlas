@@ -1,6 +1,6 @@
 # electric-capital/quest
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/electric-capital/quest) · 组织维护
 
 **面向非工程师的自托管隐私优先 AI Agent 工作台**
 

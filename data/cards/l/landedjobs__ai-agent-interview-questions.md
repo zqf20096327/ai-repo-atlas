@@ -1,6 +1,6 @@
 # landedjobs/ai-agent-interview-questions
 
-⭐ 4 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-agent-interview-questions) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-agent-interview-questions&utm_content=repo-about) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-agent-interview-questions) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-agent-interview-questions&utm_content=repo-about) · 组织维护
 
 **AI agent 工程师面试题库：114 题含答案、5 个系统设计**
 

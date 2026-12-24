@@ -1,6 +1,6 @@
 # ChaoanLi/PaperArsenal
 
-⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChaoanLi/PaperArsenal) · [官网](https://chaoanli.com/PaperArsenal/) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChaoanLi/PaperArsenal) · [官网](https://chaoanli.com/PaperArsenal/) · 个人维护 · 中文 README
 
 **给定量论文研究者的自动化核验与自主修订工具包**
 

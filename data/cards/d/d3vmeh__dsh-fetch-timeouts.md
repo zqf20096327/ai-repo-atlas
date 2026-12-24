@@ -1,6 +1,6 @@
 # d3vmeh/dsh-fetch-timeouts
 
-⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/d3vmeh/dsh-fetch-timeouts) · 个人维护
+⭐ 17 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/d3vmeh/dsh-fetch-timeouts) · 个人维护
 
 **DeepSeek Harness 插件：提高 Node HTTP 超时避免慢速本地模型被切断**
 

@@ -1,6 +1,6 @@
 # Johnson-Durui/Companion-Space
 
-⭐ 1,001 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Johnson-Durui/Companion-Space) · [官网](https://johnson-durui.github.io/Companion-Space/) · 个人维护 · 中文 README
+⭐ 1,002 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Johnson-Durui/Companion-Space) · [官网](https://johnson-durui.github.io/Companion-Space/) · 个人维护 · 中文 README
 
 **本地自托管 AI 家教应用：讲解一页看不懂的课本内容**
 

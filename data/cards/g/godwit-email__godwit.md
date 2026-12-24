@@ -1,6 +1,6 @@
 # godwit-email/godwit
 
-⭐ 250 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/godwit-email/godwit) · [官网](https://godwit.email) · 个人维护 · 中文 README
+⭐ 252 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/godwit-email/godwit) · [官网](https://godwit.email) · 个人维护 · 中文 README
 
 **本地脱敏的 AI 邮件桌面客户端，跨 macOS/Windows/Linux**
 

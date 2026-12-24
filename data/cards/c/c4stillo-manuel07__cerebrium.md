@@ -1,6 +1,6 @@
 # c4stillo-manuel07/cerebrium
 
-⭐ 53 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/c4stillo-manuel07/cerebrium) · [官网](https://c4stillo-manuel07.github.io/cerebrium/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/c4stillo-manuel07/cerebrium) · [官网](https://c4stillo-manuel07.github.io/cerebrium/) · 个人维护
 
 **面向 ML 工程师的 Cerebrium serverless GPU 推理平台参考页**
 

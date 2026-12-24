@@ -1,6 +1,6 @@
 # Joinsyna-Co-Ltd/JoinFlow
 
-⭐ 21 · Python · MIT · 推送 2026-01-15 · [GitHub](https://github.com/Joinsyna-Co-Ltd/JoinFlow) · [官网](https://www.joinsyna.com) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-01-15 · [GitHub](https://github.com/Joinsyna-Co-Ltd/JoinFlow) · [官网](https://www.joinsyna.com) · 组织维护 · 中文 README
 
 **企业级多Agent自动化平台：任务执行、报告生成与RAG**
 

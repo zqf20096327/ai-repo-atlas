@@ -1,6 +1,6 @@
 # appergb/Qwen4-8G-Turbo
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/appergb/Qwen4-8G-Turbo) · [官网](https://drive.google.com/drive/folders/1bb7ycUwhioXovh3XWQbGbYdIGDiNJ3cL) · 个人维护 · 中文 README
+⭐ 100 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/appergb/Qwen4-8G-Turbo) · [官网](https://drive.google.com/drive/folders/1bb7ycUwhioXovh3XWQbGbYdIGDiNJ3cL) · 个人维护 · 中文 README
 
 **让 8GB 显存 Windows 笔记本本地运行 Qwen 35B 的推理引擎**
 

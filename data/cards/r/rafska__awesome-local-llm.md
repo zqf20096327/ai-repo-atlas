@@ -1,6 +1,6 @@
 # rafska/awesome-local-llm
 
-⭐ 3,168 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rafska/awesome-local-llm) · 个人维护
+⭐ 3,172 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rafska/awesome-local-llm) · 个人维护
 
 **本地运行 LLM 的平台、工具与资源策展清单**
 

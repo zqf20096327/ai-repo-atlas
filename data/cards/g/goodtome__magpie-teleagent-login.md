@@ -1,6 +1,6 @@
 # goodtome/magpie-teleagent-login
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/goodtome/magpie-teleagent-login) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/goodtome/magpie-teleagent-login) · 个人维护 · 中文 README
 
 **把天翼 TeleAgent 5 个模型接入 magpie/OpenCode 的登录插件**
 

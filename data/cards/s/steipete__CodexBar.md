@@ -1,6 +1,6 @@
 # steipete/CodexBar
 
-⭐ 23,884 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/steipete/CodexBar) · [官网](https://codex.bar) · 个人维护
+⭐ 23,887 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/steipete/CodexBar) · [官网](https://codex.bar) · 个人维护
 
 **菜单栏工具：展示各家 AI 编码服务的用量与额度**
 

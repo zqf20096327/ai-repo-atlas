@@ -1,6 +1,6 @@
 # ginobefun/BestBlogs
 
-⭐ 4,117 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 组织维护 · 中文 README
+⭐ 4,120 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 组织维护 · 中文 README
 
 **AI 驱动的私人阅读助手：为读者初筛、评分并摘要中英文内容**
 

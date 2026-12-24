@@ -1,6 +1,6 @@
 # alrisqi/MrD-Optimizer-Lab
 
-⭐ 55 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/alrisqi/MrD-Optimizer-Lab) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自述为概念演示的可视化深度学习训练工作室**
 

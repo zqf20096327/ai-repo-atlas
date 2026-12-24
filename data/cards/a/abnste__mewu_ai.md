@@ -1,6 +1,6 @@
 # abnste/mewu_ai
 
-⭐ 101 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/abnste/mewu_ai) · 组织维护 · 中文 README
+⭐ 98 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/abnste/mewu_ai) · 组织维护 · 中文 README
 
 **给桌面用户的 AI 截图协作软件：圈选标注、截图问答、OCR 与翻译**
 

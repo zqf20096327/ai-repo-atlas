@@ -1,6 +1,6 @@
 # Amandajindal/mistral-rs
 
-⭐ 50 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Amandajindal/mistral-rs) · [官网](https://amandajindal.github.io/mistral-rs/) · 个人维护
+⭐ 192 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Amandajindal/mistral-rs) · [官网](https://amandajindal.github.io/mistral-rs/) · 个人维护
 
 **Windows 10/11 本地运行量化 Mistral 模型的推理服务**
 

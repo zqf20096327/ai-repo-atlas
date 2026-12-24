@@ -1,6 +1,6 @@
 # mirror29/inalpha
 
-⭐ 55 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mirror29/inalpha) · [官网](https://inalpha.dev/) · 个人维护 · 中文 README
+⭐ 56 · Python · AGPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/mirror29/inalpha) · [官网](https://inalpha.dev/) · 个人维护 · 中文 README
 
 **开源量化 agent 框架：LLM 研究选因子写策略，机器审批下单**
 

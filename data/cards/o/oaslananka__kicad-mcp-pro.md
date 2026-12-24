@@ -1,6 +1,6 @@
 # oaslananka/kicad-mcp-pro
 
-⭐ 324 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
+⭐ 327 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
 **把 AI agent 接入 KiCad 原理图/PCB 流程的 MCP 服务器**
 

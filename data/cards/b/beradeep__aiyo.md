@@ -1,6 +1,6 @@
 # beradeep/aiyo
 
-⭐ 57 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/beradeep/aiyo) · 个人维护
+⭐ 58 · Kotlin · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/beradeep/aiyo) · 个人维护
 
 **安卓 BYOK AI 聊天应用：自带 OpenRouter key 对话数百模型**
 

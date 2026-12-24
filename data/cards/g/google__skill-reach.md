@@ -1,6 +1,6 @@
 # google/skill-reach
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/google/skill-reach) · [官网](https://google.github.io/skill-reach/) · 组织维护
+⭐ 37 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/google/skill-reach) · [官网](https://google.github.io/skill-reach/) · 组织维护
 
 **AI agent 技能触发与碰撞的评测套件：测路由是否命中**
 

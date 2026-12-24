@@ -1,6 +1,6 @@
 # ogkalu2/comic-translate
 
-⭐ 3,047 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ogkalu2/comic-translate) · [官网](https://comictranslate.com) · 个人维护 · 中文 README
+⭐ 3,048 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ogkalu2/comic-translate) · [官网](https://comictranslate.com) · 个人维护 · 中文 README
 
 **自动翻译漫画/日漫/韩漫/条漫的桌面应用与浏览器扩展**
 

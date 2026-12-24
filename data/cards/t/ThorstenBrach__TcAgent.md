@@ -1,6 +1,6 @@
 # ThorstenBrach/TcAgent
 
-⭐ 28 · C# · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
+⭐ 28 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ThorstenBrach/TcAgent) · 个人维护
 
 **让 AI agent 编写、构建、测试并部署 TwinCAT 3 PLC 项目的 MCP server 与 VS 扩展**
 

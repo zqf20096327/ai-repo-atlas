@@ -1,6 +1,6 @@
 # CC19990113/dsh-plugin-codegraph
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/CC19990113/dsh-plugin-codegraph) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/CC19990113/dsh-plugin-codegraph) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供 agent 用代码结构查询工具的插件**
 

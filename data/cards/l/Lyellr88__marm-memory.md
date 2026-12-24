@@ -1,6 +1,6 @@
 # Lyellr88/marm-memory
 
-⭐ 441 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lyellr88/marm-memory) · [官网](https://lyellr88.github.io/marm-memory) · 个人维护
+⭐ 441 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Lyellr88/marm-memory) · [官网](https://lyellr88.github.io/marm-memory) · 个人维护
 
 **本地优先的 AI Agent 记忆层与 MCP 服务器，跨会话保存上下文**
 

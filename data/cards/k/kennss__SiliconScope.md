@@ -1,6 +1,6 @@
 # kennss/SiliconScope
 
-⭐ 1,061 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kennss/SiliconScope) · [官网](https://siliconscope.calidalab.ai/) · 个人维护
+⭐ 1,062 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kennss/SiliconScope) · [官网](https://siliconscope.calidalab.ai/) · 个人维护
 
 **Apple Silicon 无 sudo 系统监视器：显示 ANE/媒体引擎/内存带宽**
 

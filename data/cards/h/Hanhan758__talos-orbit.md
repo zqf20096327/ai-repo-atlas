@@ -1,6 +1,6 @@
 # Hanhan758/talos-orbit
 
-⭐ 29 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Hanhan758/talos-orbit) · 个人维护 · 中文 README
+⭐ 29 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Hanhan758/talos-orbit) · 个人维护 · 中文 README
 
 **面向 Apple Silicon Mac 的系统监测与存储管理工具**
 

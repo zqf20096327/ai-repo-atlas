@@ -1,6 +1,6 @@
 # Derrors/reelay
 
-⭐ 116 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
+⭐ 118 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Derrors/reelay) · [官网](https://derrors.github.io/reelay/) · 个人维护 · 中文 README
 
 **为 NAS 用户把 Telegram 影视资源自动转存并整理进 115 媒体库**
 

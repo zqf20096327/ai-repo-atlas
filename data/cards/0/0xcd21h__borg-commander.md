@@ -1,6 +1,6 @@
 # 0xcd21h/borg-commander
 
-⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/0xcd21h/borg-commander) · [官网](https://0xcd21h.github.io/borg-commander/) · 个人维护
+⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/0xcd21h/borg-commander) · [官网](https://0xcd21h.github.io/borg-commander/) · 个人维护
 
 **双栏文件管理器内嵌 shell，并提供 Claude 代理远程接入**
 

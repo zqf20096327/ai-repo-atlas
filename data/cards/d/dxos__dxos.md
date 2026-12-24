@@ -1,6 +1,6 @@
 # dxos/dxos
 
-⭐ 530 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dxos/dxos) · [官网](https://dxos.org) · 组织维护
+⭐ 530 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dxos/dxos) · [官网](https://dxos.org) · 组织维护
 
 **去中心化应用开发平台 SDK 与协作工作区 Composer**
 

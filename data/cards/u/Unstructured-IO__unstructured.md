@@ -1,16 +1,16 @@
 # Unstructured-IO/unstructured
 
-⭐ 16,018 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Unstructured-IO/unstructured) · [官网](https://www.unstructured.io/) · 组织维护
+⭐ 16,025 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Unstructured-IO/unstructured) · [官网](https://www.unstructured.io/) · 组织维护
 
-**面向 LLM 的文档 ETL 库：把 PDF/HTML/Word 等转为结构化数据**
+**把 PDF/HTML/Word 等文档转为结构化数据的 ETL 库，供 LLM 数据流程使用**
 
-开源文档预处理工具库，提供摄取与解析组件，支持 PDF、HTML、Word 等多种文档类型，核心是 partition 函数——自动检测文件类型并路由到对应分区函数，输出结构化元素，面向 LLM 的数据处理流程。安装按文档类型提供 extras（如 [all-docs]、[docx,pptx]），也可通过官方 Docker 镜像运行；解析图片和 PDF 需系统级依赖 tesseract、poppler。官方同时提供商业 Transform v2 API 与 SaaS 平台，README 中给出两者基准对比。默认发送轻量遥测，可通过 DO_NOT_TRACK 环境变量关闭。
+开源文档摄取与预处理组件库：通过 partition 函数自动检测文件类型并路由到对应分区函数，将 PDF、HTML、Word、PPT、邮件等转换为结构化元素输出；本地处理图像与 PDF 需安装 tesseract、poppler 等系统依赖。库本身完全免费，另有 Transform v2 API（SaaS）提供更高精度的模型输出，README 附两者的准确率基准对比。支持 Docker 镜像运行、pip 按文档类型安装 extras。默认发送遥测数据，可通过 DO_NOT_TRACK 等环境变量关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- partition 函数自动检测文件类型并路由到对应的分区函数
-- 按文档类型提供 pip extras，无需全部依赖
-- 提供多平台 Docker 镜像（x86_64 与 Apple silicon），内置 Tesseract/Poppler/LibreOffice/libmagic 系统依赖
-- 默认遥测可通过 DO_NOT_TRACK 或 SCARF_NO_ANALYTICS 关闭
+- partition 函数自动检测文件类型并路由到对应分区函数
+- Docker 镜像支持 x86_64 与 Apple silicon，含 Tesseract/Poppler/LibreOffice 系统依赖
+- 按文档类型的 pip extras（docx/pptx/pdf 等）按需安装依赖
+- 默认遥测可通过 DO_NOT_TRACK/SCARF_NO_ANALYTICS 关闭
 
 ## 适用场景
 
-- 为 LLM 准备训练或检索用的结构化文档数据
-- 批量解析 PDF/Word/HTML 等混合文档到统一元素格式
-- 在容器中搭建可复现的文档解析环境
+- 为 LLM 应用预处理 PDF/Word 等文档语料
+- 批量将非结构化文档转换为结构化元素
+- 结合 LangChain 构建文档问答流水线
 
 ## 场景标签
 
@@ -44,7 +44,7 @@
 ## 证据(README 行号)
 
 > L29: The `unstructured` library provides open-source components for ingesting and pre-processing images and text documen
-> L97: - Install the Python SDK to support all document types with `pip install "unstructured[all-docs]"`
+> L32: > **The open-source library is, and will stay, completely free.** If you need higher-quality output, though, our la
 
 ## 星数曲线
 
@@ -60,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `cee1fe8801ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ec912bb7b19a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # shriarul5273/depth_estimation
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/shriarul5273/depth_estimation) · [官网](https://pypi.org/project/depth-estimation/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shriarul5273/depth_estimation) · [官网](https://pypi.org/project/depth-estimation/) · 个人维护
 
 **单目深度估计统一 Python 库：14 模型族一个 API**
 

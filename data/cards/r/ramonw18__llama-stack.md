@@ -1,6 +1,6 @@
 # ramonw18/llama-stack
 
-⭐ 49 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ramonw18/llama-stack) · [官网](https://ramonw18.github.io/llama-stack/) · 个人维护
+⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ramonw18/llama-stack) · [官网](https://ramonw18.github.io/llama-stack/) · 个人维护
 
 **面向 ML 工程师的本地/托管推理统一 API 层**
 

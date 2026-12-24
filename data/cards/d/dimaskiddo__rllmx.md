@@ -1,6 +1,6 @@
 # dimaskiddo/rllmx
 
-⭐ 4 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dimaskiddo/rllmx) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dimaskiddo/rllmx) · 个人维护
 
 **面向 LLM 使用者的多提供商 API 网关：单一端点路由所有模型**
 

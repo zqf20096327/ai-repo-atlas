@@ -1,6 +1,6 @@
 # ArturSaleev/MCPBox
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/ArturSaleev/MCPBox) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ArturSaleev/MCPBox) · 个人维护
 
 **个人/小团队本地 MCP 服务器管理中心：统一入口与权限审计**
 

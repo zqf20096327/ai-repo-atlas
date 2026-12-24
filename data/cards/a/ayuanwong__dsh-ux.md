@@ -1,6 +1,6 @@
 # ayuanwong/dsh-ux
 
-⭐ 14 · TypeScript · BSD-3-Clause · 推送 2026-08-16 · [GitHub](https://github.com/ayuanwong/dsh-ux) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · BSD-3-Clause · 推送 2026-08-16 · [GitHub](https://github.com/ayuanwong/dsh-ux) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的社区 Web UX 版：长任务进度清晰、完成后自动折叠**
 

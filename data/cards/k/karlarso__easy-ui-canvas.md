@@ -1,6 +1,6 @@
 # karlarso/easy-ui-canvas
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/karlarso/easy-ui-canvas) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/karlarso/easy-ui-canvas) · 个人维护 · 中文 README
 
 **本地多帧 UI 设计画布：评论元素、点击走流程，AI 编码代理接单**
 

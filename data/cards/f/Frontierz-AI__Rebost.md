@@ -1,6 +1,6 @@
 # Frontierz-AI/Rebost
 
-⭐ 54 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
+⭐ 54 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Frontierz-AI/Rebost) · [官网](https://rebost.ai/) · 组织维护
 
 **本地运行的桌面 AI 文档问答应用：对本地文件提问并给出引用**
 

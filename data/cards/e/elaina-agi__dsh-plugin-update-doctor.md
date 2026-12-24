@@ -1,6 +1,6 @@
 # elaina-agi/dsh-plugin-update-doctor
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
 
 **DSH 插件更新器：官方市场之外的批量升级与回退**
 

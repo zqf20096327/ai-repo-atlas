@@ -1,6 +1,6 @@
 # shan-eda/eda-flow-agent
 
-⭐ 11 · Python · 推送 2026-12-13 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-12-13 · [GitHub](https://github.com/shan-eda/eda-flow-agent) · 个人维护 · 中文 README
 
 **让 AI 客户端直连嘉立创EDA CLI 完成画板全流程的 Skill**
 

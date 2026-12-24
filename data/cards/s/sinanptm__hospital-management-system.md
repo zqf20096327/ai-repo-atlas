@@ -1,6 +1,6 @@
 # sinanptm/hospital-management-system
 
-⭐ 43 · TypeScript · 推送 2026-04-18 · [GitHub](https://github.com/sinanptm/hospital-management-system) · [官网](https://avm-ayurvedic.online) · 个人维护
+⭐ 44 · TypeScript · 推送 2026-04-18 · [GitHub](https://github.com/sinanptm/hospital-management-system) · [官网](https://avm-ayurvedic.online) · 个人维护
 
 **阿育吠陀医院的在线问诊平台：视频咨询、预约、支付与 AI 洞察**
 

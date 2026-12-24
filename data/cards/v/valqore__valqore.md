@@ -1,6 +1,6 @@
 # valqore/valqore
 
-⭐ 1,551 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/valqore/valqore) · [官网](https://www.valqore.io) · 组织维护
+⭐ 1,550 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/valqore/valqore) · [官网](https://www.valqore.io) · 组织维护
 
 **扫描 K8s/Terraform/云资源的 AI 基础设施治理引擎**
 

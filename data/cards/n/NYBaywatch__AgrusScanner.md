@@ -1,6 +1,6 @@
 # NYBaywatch/AgrusScanner
 
-⭐ 44 · C# · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
+⭐ 45 · C# · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/NYBaywatch/AgrusScanner) · [官网](https://github.com/NYBaywatch/AgrusScanner/releases/latest) · 个人维护
 
 **给安全团队/IT 管理员扫描网络发现 AI 服务与 MCP 服务器的 Windows 工具**
 

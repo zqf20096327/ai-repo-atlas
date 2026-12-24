@@ -1,6 +1,6 @@
 # AntigmaLabs/ante
 
-⭐ 2,489 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,513 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
 **本地优先的终端编程 agent 运行时：单二进制接任意模型**
 

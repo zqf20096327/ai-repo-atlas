@@ -1,6 +1,6 @@
 # eugene-kamenev/Infernix-dgx-spark-gb10
 
-⭐ 82 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
+⭐ 83 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/eugene-kamenev/Infernix-dgx-spark-gb10) · 个人维护
 
 **在 DGX Spark（GB10）等单 GPU 上本地运行 Qwen 模型的推理引擎**
 

@@ -1,6 +1,6 @@
 # Babyhamsta/Aimmy
 
-⭐ 1,674 · C# · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Babyhamsta/Aimmy) · 组织维护
+⭐ 1,677 · C# · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Babyhamsta/Aimmy) · 组织维护
 
 **面向操作障碍玩家的 AI 瞄准辅助工具（YOLOv8 检测）**
 

@@ -1,6 +1,6 @@
 # raojl/phonebuddy
 
-⭐ 12 · Rust · MIT · 推送 2026-09-22 · [GitHub](https://github.com/raojl/phonebuddy) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-09-22 · [GitHub](https://github.com/raojl/phonebuddy) · 个人维护 · 中文 README
 
 **给客服场景用的 SIP 软电话 AI Agent，接听/外呼并用语音对话**
 

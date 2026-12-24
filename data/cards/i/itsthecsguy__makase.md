@@ -1,6 +1,6 @@
 # itsthecsguy/makase
 
-⭐ 44 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
 **在 Omarchy 桌面上用自然语言改设置并执行白名单命令**
 

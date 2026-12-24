@@ -1,6 +1,6 @@
 # sonos/torch-to-nnef
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sonos/torch-to-nnef) · [官网](https://sonos.github.io/torch-to-nnef) · 组织维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sonos/torch-to-nnef) · [官网](https://sonos.github.io/torch-to-nnef) · 组织维护
 
 **将 PyTorch 模型导出为 NNEF 交换格式的 Python 工具**
 

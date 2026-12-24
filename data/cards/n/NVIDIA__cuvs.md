@@ -1,6 +1,6 @@
 # NVIDIA/cuvs
 
-⭐ 922 · Cuda · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/cuvs) · [官网](https://docs.nvidia.com/cuvs/) · 组织维护
+⭐ 923 · Cuda · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/NVIDIA/cuvs) · [官网](https://docs.nvidia.com/cuvs/) · 组织维护
 
 **面向开发者的 GPU 向量搜索与聚类库（C++/Python/C/Rust）**
 

@@ -1,6 +1,6 @@
 # Hearmeman24/Blockflow-Studio
 
-⭐ 44 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hearmeman24/Blockflow-Studio) · [官网](https://hearmemanai.com/blockflow-studio/) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hearmeman24/Blockflow-Studio) · [官网](https://hearmemanai.com/blockflow-studio/) · 个人维护
 
 **本地可视化节点编辑器：用自有 API key 串联 AI 图像/视频生成流水线**
 

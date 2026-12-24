@@ -1,6 +1,6 @@
 # duowaveai/duowave
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/duowaveai/duowave) · [官网](https://duowave.ai) · 组织维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/duowaveai/duowave) · [官网](https://duowave.ai) · 组织维护
 
 **为 root 过的 Yandex 音箱与电脑提供开源语音 AI 助手**
 

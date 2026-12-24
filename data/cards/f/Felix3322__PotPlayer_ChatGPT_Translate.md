@@ -1,6 +1,6 @@
 # Felix3322/PotPlayer_ChatGPT_Translate
 
-⭐ 1,099 · AngelScript · GPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) · 个人维护 · 中文 README
+⭐ 1,100 · AngelScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Felix3322/PotPlayer_ChatGPT_Translate) · 个人维护 · 中文 README
 
 **给 PotPlayer 用户提供实时 AI 字幕翻译的插件**
 

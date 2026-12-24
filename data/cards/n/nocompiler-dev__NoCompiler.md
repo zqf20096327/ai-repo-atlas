@@ -1,6 +1,6 @@
 # nocompiler-dev/NoCompiler
 
-⭐ 200 · Lean · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
+⭐ 237 · Lean · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nocompiler-dev/NoCompiler) · [官网](https://nocompiler.dev) · 个人维护
 
 **供 AI agent 直接编辑优化机器码并在 Lean 4 中形式化验证的类型化汇编框架**
 

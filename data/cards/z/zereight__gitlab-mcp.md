@@ -1,10 +1,10 @@
 # zereight/gitlab-mcp
 
-⭐ 2,167 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
+⭐ 2,167 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
-**给 AI 客户端接入 GitLab 的 MCP 服务器：294 个工具管理项目/MR/流水线**
+**给 AI 客户端接入 GitLab 的 MCP 服务器，提供 294 个操作工具**
 
-一个面向 MCP 客户端的 GitLab 服务器，通过 GitLab REST/GraphQL API 提供项目管理、合并请求、issue、流水线、wiki、发布等 294 个工具。默认只加载 40 个核心工具以控制上下文 token 开销，可按会话用 discover_tools 按类别激活。支持 PAT、本地 OAuth2、MCP OAuth 代理、远程授权四种认证方式，stdio/SSE/Streamable HTTP 三种传输；另提供不依赖 MCP 的 Skill + CLI 路径。需 Node.js >= 20，npm/Homebrew/npx/Docker 均可安装。
+通过 GitLab REST/GraphQL API 管理项目、合并请求、issue、流水线、wiki、release、tag、milestone 等资源的 MCP 服务器，供 Claude Code、Cursor、Copilot 等 MCP 客户端调用。默认仅加载 40 个核心工具以控制 schema token 开销，通过 discover_tools 按会话激活其余工具集；支持 stdio、SSE、Streamable HTTP 三种传输，PAT/本地 OAuth2/MCP OAuth/远程授权四种认证方式，并内置 Skill + CLI 的无 MCP 使用路径。需 Node.js ≥20。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 294 个工具覆盖项目、MR、issue、流水线、wiki、release 等
-- 默认 40 工具按需激活，控制 tools/list 的 token 预算（约 11k）
-- 支持 PAT、OAuth2、MCP OAuth、远程授权四种认证与 stdio/SSE/HTTP 传输
-- 提供不依赖 MCP 的 Skill + CLI 等价路径与 JMESPath 结果过滤
+- 294 个工具覆盖项目/MR/issue/流水线/wiki 等资源，默认仅加载 40 个以控制 token 预算
+- 支持 stdio、SSE、Streamable HTTP 传输与 PAT、OAuth2、MCP OAuth、远程授权四种认证
+- 提供 jmespath 结果过滤与压缩回复选项以缩减 MCP 响应体积
+- 内置 Agent Skill 与 CLI，可不经 MCP 注册直接在终端使用
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端直接查询和管理 GitLab 仓库
-- 在对话中分步审阅合并请求的变更文件与 diff
-- 通过 AI 助手查看失败的流水线作业日志
-- 团队托管部署 MCP 服务器并按用户分发 GitLab 令牌
+- 让 AI 助手直接读取 MR 变更文件与流水线作业日志
+- 在 IDE 中用自然语言管理 GitLab 项目与 issue
+- 为团队部署共享的 HTTP MCP 服务，多用户各自持 token 接入
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/LLM工具集成
 
 ## 证据(README 行号)
 
-> L21: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 294 tools exist in total (291 in toolsets + `execute
 > L142: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
 > L144: Supports PAT, OAuth, read-only mode, dynamic API URLs, and remote authorization for VS Code, Claude, Cursor, Copil
+> L152: - **Multiple transports** — stdio for local clients, SSE for legacy clients, and Streamable HTTP for modern remote
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9011fb1ae857` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e91822d8d6f3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CGCL-codes/AsymANN
 
-⭐ 6 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CGCL-codes/AsymANN) · 组织维护
+⭐ 7 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CGCL-codes/AsymANN) · 组织维护
 
 **面向科研的十亿级 SSD 向量图索引并发搜索与在线更新系统**
 

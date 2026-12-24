@@ -1,6 +1,6 @@
 # wynx1123/ai-welfare-hub
 
-⭐ 165 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wynx1123/ai-welfare-hub) · [官网](https://wynx1123.github.io/ai-welfare-hub/) · 个人维护 · 中文 README
+⭐ 167 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wynx1123/ai-welfare-hub) · [官网](https://wynx1123.github.io/ai-welfare-hub/) · 个人维护 · 中文 README
 
 **面向 Claude Code/Codex/Cursor 用户的免费 AI API 额度站点导航**
 

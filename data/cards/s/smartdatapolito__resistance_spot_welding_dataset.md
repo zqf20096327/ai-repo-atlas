@@ -1,6 +1,6 @@
 # smartdatapolito/resistance_spot_welding_dataset
 
-⭐ 15 · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/smartdatapolito/resistance_spot_welding_dataset) · 组织维护
+⭐ 16 · NOASSERTION · 推送 2026-10-04 · [GitHub](https://github.com/smartdatapolito/resistance_spot_welding_dataset) · 组织维护
 
 **电阻点焊故障检测数据集：1,976 条带标签工业时序数据**
 

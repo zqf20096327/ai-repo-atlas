@@ -1,6 +1,6 @@
 # getnable/finopsmcp
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/getnable/finopsmcp) · [官网](https://getnable.com) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/getnable/finopsmcp) · [官网](https://getnable.com) · 组织维护
 
 **本地 FinOps 工具：在 AI 代理执行云命令前定价与拦截**
 

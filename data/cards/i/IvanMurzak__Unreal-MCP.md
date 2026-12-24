@@ -1,6 +1,6 @@
 # IvanMurzak/Unreal-MCP
 
-⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
 
 **把 Unreal 编辑器接入 MCP AI 代理的游戏开发工具**
 

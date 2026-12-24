@@ -1,6 +1,6 @@
 # aibtcdev/skills
 
-⭐ 13 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/aibtcdev/skills) · [官网](https://aibtc.com/skills) · 组织维护
+⭐ 14 · TypeScript · 推送 2026-12-14 · [GitHub](https://github.com/aibtcdev/skills) · [官网](https://aibtc.com/skills) · 组织维护
 
 **给 Claude Code agent 的 Bitcoin/Stacks/DeFi 技能集**
 

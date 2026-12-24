@@ -1,6 +1,6 @@
 # comradelabs/prompt-grimoire
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/comradelabs/prompt-grimoire) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/comradelabs/prompt-grimoire) · 组织维护
 
 **让开发者把 YAML 提示词模板编译成类型安全 ES 模块的构建工具**
 

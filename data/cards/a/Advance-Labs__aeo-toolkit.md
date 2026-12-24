@@ -1,6 +1,6 @@
 # Advance-Labs/aeo-toolkit
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Advance-Labs/aeo-toolkit) · [官网](https://advancelabs.dev/tools) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Advance-Labs/aeo-toolkit) · [官网](https://advancelabs.dev/tools) · 组织维护
 
 **面向站点主与开发者的 AEO 审计工具包：检查 AI 引擎是否引用你的页面**
 

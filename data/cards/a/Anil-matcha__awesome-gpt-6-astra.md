@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-gpt-6-astra
 
-⭐ 22 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-gpt-6-astra) · 个人维护
+⭐ 23 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-gpt-6-astra) · 个人维护
 
 **面向开发者与团队的 GPT-6 Astra 用例/提示/评测资料合集**
 

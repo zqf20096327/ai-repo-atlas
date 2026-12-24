@@ -1,6 +1,6 @@
 # fchavelli/tsseg
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
 
 **时间序列分割 Python 库：40+ 算法统一 API**
 

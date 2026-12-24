@@ -1,6 +1,6 @@
 # SsssssSynqa/tether-agent-runtime
 
-⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/SsssssSynqa/tether-agent-runtime) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/SsssssSynqa/tether-agent-runtime) · 个人维护 · 中文 README
 
 **本地优先的 agent 运行时：为纯 API agent 提供跨通道连续会话与分层记忆**
 

@@ -1,6 +1,6 @@
 # SasanLabs/LLMForge
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/SasanLabs/LLMForge) · 组织维护
 
 **面向安全学习者的 LLM 漏洞实验场：攻破真实本地模型**
 

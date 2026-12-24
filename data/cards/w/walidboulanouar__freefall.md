@@ -1,10 +1,10 @@
 # walidboulanouar/freefall
 
-⭐ 41,480 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
+⭐ 42,601 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
-**面向 macOS/Win/Linux 用户的语音+屏幕操作 agent，可用任意模型**
+**面向 Mac/Win/Linux 用户的语音+屏幕桌面自动化 agent**
 
-Freefall 是一款语音与屏幕 agent 桌面应用：将屏幕流和语音输入喂给规划模型，边说边执行点击、输入等操作，快速判断交给轻量决策模型，大模型只负责规划；每条命令经过安全闸门，Esc 两次停止。模型可选 OpenAI、Anthropic、Gemini、OpenRouter 或本地模型（Ollama/LM Studio/vLLM 等 OpenAI 兼容服务），适配器为纯 HTTP 客户端，无厂商 SDK。macOS 需 macOS 14+ Apple silicon，未支持 Intel；Windows/Linux 为 preview。提供 DMG/MSI/AppImage、一行安装脚本、源码构建与 Python CLI。
+Freefall 是一款语音与屏幕 agent 桌面应用：把屏幕流与语音流交给规划模型，逐行生成命令（click/type/scroll 等）并在本机执行，快决策模型处理即时判断，每条命令经安全门控；常用指令（如 scroll down）走本地命令语法，无模型调用。模型可用 OpenAI、Anthropic、Gemini、OpenRouter 或本地 Ollama/LM Studio/vLLM。macOS 14+ Apple silicon 原生支持，Windows/Linux 处于 preview，未签名的 DMG 首次打开需手动放行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Freefall 是一款语音与屏幕 agent 桌面应用：将屏幕流和语音输�
 
 ## 能力要点
 
-- 语音+屏幕流驱动的实时桌面操作，边说边执行
-- 任意模型接入：OpenAI/Anthropic/Gemini/OpenRouter/Ollama/LM Studio/vLLM
-- 本地 Whisper 语音转写（127.0.0.1），命令语法无需模型调用
-- MCP server 供 Claude Code/Codex/Cursor 等 agent 调用
+- 边说话边执行：屏幕流+语音流驱动规划模型逐行输出命令
+- 任意模型接入：vendor:model 字符串选择 OpenAI/Anthropic/Gemini/OpenRouter/Ollama/vLLM 等
+- 本地语音转写 whisper-local，多语言语音指令（zh/fr/de 等）
+- Esc 两次全停、dry-run 默认、安全门控与本地 JSONL 六项计时日志
 
 ## 适用场景
 
-- 用语音让 agent 代为操作桌面应用
-- 通过 ChatGPT 订阅或本地模型驱动屏幕自动化
-- 让其他 AI agent 通过 MCP 观察屏幕并发送命令
+- 说一句话让 agent 在屏幕上完成点击、输入、滚动操作
+- 本地 Ollama/Whisper 模型离线跑语音桌面助手
+- 通过 MCP 让 Claude Code/Cursor 等 agent 操作屏幕任务
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Freefall 是一款语音与屏幕 agent 桌面应用：将屏幕流和语音输�
 
 ## 证据(README 行号)
 
+> L9:  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.
+> L11:  Freefall in motion: you say what you want, and the Freefall companion flies to the right spot on screen and does i
 > L13: Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any 
-> L124: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM St
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `126d939d64b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `226a99887214` · [字段定义](../../DATASET.md)*

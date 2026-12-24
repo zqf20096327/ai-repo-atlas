@@ -1,6 +1,6 @@
 # alacritree/alacritree
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/alacritree/alacritree) · 个人维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/alacritree/alacritree) · 个人维护
 
 **面向开发者的 Git worktree 工作区终端，基于 Alacritty 分叉**
 

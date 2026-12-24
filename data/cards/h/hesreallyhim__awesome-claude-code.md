@@ -1,10 +1,10 @@
 # hesreallyhim/awesome-claude-code
 
-⭐ 60,616 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hesreallyhim/awesome-claude-code) · 个人维护
+⭐ 60,678 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hesreallyhim/awesome-claude-code) · 个人维护
 
-**Claude Code 精选资源清单：技能、指南、插件导航**
+**面向 Claude Code 用户的手工筛选资源清单**
 
-面向 Claude Code 生态的手工筛选资源目录：按 Start Here、Anthropic 官方文档、Documentation/Knowledge & Learning 等章节组织条目，涵盖技能集合、使用指南、hooks/MCP/subagents 教程、插件目录与系统提示词索引；每个条目附维护者与描述，并展示 created、last-commit、license、stars 等元信息列。适合 Claude Code 使用者按层级查找学习与开发资源，README 未给出安装或运行步骤。
+收录与 Claude Code 相关的第三方资源：入门指南、官方文档链接、技能（skills）、hooks、子代理、插件、状态栏与开发工具等，按目录分类组织，并设有 GitHub 上 Claude Code 项目的展示区与最近新增栏目。面向从新手到资深使用者的 Claude Code 用户群体，强调代码质量、安全性与原创性，收录条目附创建时间、最近提交、许可与 star 元数据。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 分章节收录 Claude Code 技能、指南、插件与索引类资源
-- 条目附 created/last-commit/license/stars 元信息展示
-- 单列 Anthropic 官方资源章节（含 GitHub Action 与官方插件目录）
-- 收录 Claude Code 系统提示词完整索引与文档镜像等参考项
+- 按目录分类组织的手工筛选 Claude Code 资源清单
+- 收录 Anthropic 官方资源（Agent Skills、最佳实践、GitHub Action 等）
+- 条目附创建时间、最近提交、许可与 star 元数据
+- 含技能、hooks、子代理、插件等扩展机制相关资源
 
 ## 适用场景
 
-- 查找适合 Claude Code 的技能与插件资源
-- 按指南学习 hooks、MCP、subagents 等机制
-- 了解 Anthropic 官方发布的使用文档与工具
+- 为 Claude Code 查找入门教程与最佳实践文档
+- 寻找可安装的 Claude Code 技能与插件
+- 了解 Claude Code 的 agentic loop、hooks 等机制的学习资料
 
 ## 场景标签
 
@@ -45,7 +45,6 @@
 
 > L1: Awesome Claude Code
 > L5: _A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed cha
-> L15: # Table of Contents
 
 ## 星数曲线
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ea82274cec5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ac0c906eafe8` · [字段定义](../../DATASET.md)*

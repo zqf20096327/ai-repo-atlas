@@ -1,6 +1,6 @@
 # gethrbr/harbor
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 个人维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gethrbr/harbor) · [官网](https://gethrbr.com) · 个人维护
 
 **为编程 agent 提供共享记忆与命令护栏的本地管理应用**
 

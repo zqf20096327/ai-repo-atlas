@@ -1,6 +1,6 @@
 # omnirexflora-labs/omnicoreagent
 
-⭐ 255 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 个人维护
+⭐ 255 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/omnirexflora-labs/omnicoreagent) · [官网](https://docs-omnicoreagent.omnirexfloralabs.com/) · 个人维护
 
 **Python Agent 运行时：为无人值守代理提供策略、预算与崩溃恢复治理**
 

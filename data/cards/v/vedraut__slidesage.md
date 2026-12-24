@@ -1,6 +1,6 @@
 # vedraut/slidesage
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/vedraut/slidesage) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/vedraut/slidesage) · 个人维护
 
 **agent 技能：用 LLM 生成叙事化静态 .pptx 演示文稿**
 

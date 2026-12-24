@@ -1,6 +1,6 @@
 # HS1CMU/SkySilent
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HS1CMU/SkySilent) · [官网](https://www.skysilent.app/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HS1CMU/SkySilent) · [官网](https://www.skysilent.app/) · 个人维护
 
 **给 Mac 用户的无声语音接口：读唇替代麦克风向 Skydive 发指令**
 

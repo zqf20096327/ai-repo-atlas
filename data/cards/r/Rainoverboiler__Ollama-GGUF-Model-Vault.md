@@ -1,6 +1,6 @@
 # Rainoverboiler/Ollama-GGUF-Model-Vault
 
-⭐ 18 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Rainoverboiler/Ollama-GGUF-Model-Vault) · 个人维护
+⭐ 13 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/Rainoverboiler/Ollama-GGUF-Model-Vault) · 个人维护
 
 **Windows 下管理 Ollama GGUF 模型存储与环境变量的便携工具**
 

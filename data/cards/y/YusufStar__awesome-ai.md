@@ -1,6 +1,6 @@
 # YusufStar/awesome-ai
 
-⭐ 9 · TypeScript · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/YusufStar/awesome-ai) · [官网](https://awesome-ai.yusufstar.com) · 个人维护
+⭐ 9 · TypeScript · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/YusufStar/awesome-ai) · [官网](https://awesome-ai.yusufstar.com) · 个人维护
 
 **每周更新两次的 AI 工具/MCP/技能/开源模型人工核验目录，本身也是 MCP 服务器**
 

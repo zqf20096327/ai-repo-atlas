@@ -1,6 +1,6 @@
 # AIndoria/volition
 
-⭐ 70 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
+⭐ 69 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AIndoria/volition) · 个人维护
 
 **自托管多智能体系统：持久自治 Agent 管理你的 homelab**
 

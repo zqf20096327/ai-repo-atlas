@@ -1,6 +1,6 @@
 # termilly/termilly
 
-⭐ 83 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/termilly/termilly) · [官网](https://termilly.com) · 个人维护
+⭐ 84 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/termilly/termilly) · [官网](https://termilly.com) · 个人维护
 
 **给开发者的终端工作区：统一运行和管理 shell 与 AI 编码代理**
 

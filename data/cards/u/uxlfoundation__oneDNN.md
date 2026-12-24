@@ -1,6 +1,6 @@
 # uxlfoundation/oneDNN
 
-⭐ 4,114 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/uxlfoundation/oneDNN) · [官网](http://uxlfoundation.github.io/oneDNN/) · 组织维护
+⭐ 4,114 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/uxlfoundation/oneDNN) · [官网](http://uxlfoundation.github.io/oneDNN/) · 组织维护
 
 **为深度学习推理提供 CPU/GPU 优化算子的加速库**
 

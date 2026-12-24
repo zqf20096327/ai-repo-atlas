@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/dgem
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/GoogleCloudPlatform/dgem) · [官网](https://googlecloudplatform.github.io/dgem/) · 组织维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/GoogleCloudPlatform/dgem) · [官网](https://googlecloudplatform.github.io/dgem/) · 组织维护
 
 **把 DiffusionGemma 变为零样本决策引擎，供开发者输出策略判定**
 

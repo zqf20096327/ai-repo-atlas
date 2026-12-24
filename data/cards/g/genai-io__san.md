@@ -1,6 +1,6 @@
 # genai-io/san
 
-⭐ 148 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
+⭐ 139 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/genai-io/san) · [官网](https://genai-io.github.io/san/) · 组织维护 · 中文 README
 
 **Go 单二进制终端 coding agent 运行时：多 agent 协作与会话管理**
 

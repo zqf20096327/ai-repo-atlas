@@ -1,6 +1,6 @@
 # KoutaChan/Epsilon
 
-⭐ 63 · Java · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/KoutaChan/Epsilon) · 个人维护
+⭐ 64 · Java · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/KoutaChan/Epsilon) · 个人维护
 
 **Java 编写的立直麻将 AI，支持学习、自我对局与牌谱解析**
 

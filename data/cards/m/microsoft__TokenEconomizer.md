@@ -1,6 +1,6 @@
 # microsoft/TokenEconomizer
 
-⭐ 9,663 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
+⭐ 9,688 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/microsoft/TokenEconomizer) · 组织维护
 
 **为编程 Agent 提供经验驱动的黑盒成本控制的插件**
 

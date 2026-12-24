@@ -1,6 +1,6 @@
 # Zar-Manah/Local-Quen4-35B-Apple-M4-Engine
 
-⭐ 6 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) · 个人维护
+⭐ 6 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Zar-Manah/Local-Quen4-35B-Apple-M4-Engine) · 个人维护
 
 **在 16GB Apple Silicon M4/M5 上本地运行 Qwen4-35B GGUF 的推理引擎**
 

@@ -1,6 +1,6 @@
 # enmerasoftware/ai-design-check
 
-⭐ 299 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
+⭐ 300 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/enmerasoftware/ai-design-check) · [官网](https://www.npmjs.com/package/@enmera/ai-design-check) · 组织维护
 
 **为 AI 生成界面提供 147 条设计规则与零依赖检查器**
 

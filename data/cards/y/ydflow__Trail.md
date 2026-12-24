@@ -1,6 +1,6 @@
 # ydflow/Trail
 
-⭐ 191 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/ydflow/Trail) · [官网](https://github.com/ydflow/Trail#readme) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/ydflow/Trail) · [官网](https://github.com/ydflow/Trail#readme) · 个人维护 · 中文 README
 
 **本地优先的 AI 投研桌面工作台：核对财报原文、追溯判断依据**
 

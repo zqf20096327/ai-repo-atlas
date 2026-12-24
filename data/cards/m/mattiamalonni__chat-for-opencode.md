@@ -1,6 +1,6 @@
 # mattiamalonni/chat-for-opencode
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
 
 **VS Code 侧边栏聊天扩展：接入开源 OpenCode 编码 agent**
 

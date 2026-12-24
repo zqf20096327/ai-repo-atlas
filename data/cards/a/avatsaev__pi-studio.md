@@ -1,6 +1,6 @@
 # avatsaev/pi-studio
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
 
 **在任意机器后台运行 Pi 编码 agent 并随处接入的客户端**
 

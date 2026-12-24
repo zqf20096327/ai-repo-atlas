@@ -1,6 +1,6 @@
 # Ringo0115/project-keeper
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ringo0115/project-keeper) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Ringo0115/project-keeper) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编码 agent 提供仓库内持久 Markdown 记忆与本地工作台**
 

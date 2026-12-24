@@ -1,6 +1,6 @@
 # 2witstudios/PurePoint
 
-⭐ 27 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
 
 **编码 agent 多路复用器：工作区+CLI+远程操控**
 

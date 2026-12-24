@@ -1,6 +1,6 @@
 # perplexityai/perplexity
 
-⭐ 98 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
+⭐ 126 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
 
 **从终端启动和操控 Perplexity Computer 云端 agent 的 CLI 客户端**
 

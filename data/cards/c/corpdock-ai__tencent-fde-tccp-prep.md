@@ -1,6 +1,6 @@
 # corpdock-ai/tencent-fde-tccp-prep
 
-⭐ 51 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/corpdock-ai/tencent-fde-tccp-prep) · 组织维护 · 中文 README
+⭐ 111 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/corpdock-ai/tencent-fde-tccp-prep) · 组织维护 · 中文 README
 
 **腾讯云 FDE/TCCP 认证备考者的开源刷题与模拟考试系统**
 

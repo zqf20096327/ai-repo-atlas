@@ -1,10 +1,10 @@
 # whiteguo233/OpenBiliClaw
 
-⭐ 3,960 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
+⭐ 3,960 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
 
-**跑在本机、跨 14 个平台的个人内容推荐 Agent**
+**个人内容推荐 Agent：本地运行，跨 14 个平台找内容**
 
-一个本地优先的全网内容推荐 Agent：后端运行在用户自己的电脑上，从浏览、反馈和对话中构建五层兴趣画像（事件→偏好→觉察→洞察→灵魂，含 MBTI 推断），据此从 B 站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个内置平台及自定义网站/RSS 混排抓取内容并输出推荐理由。数据存于本机 SQLite，无自有服务器。入口包括浏览器插件、桌面/移动 Web、独立仓库 Flutter App 与 DeepSeek Harness 插件；预置硅基流动免费模型，也可换 OpenAI/Claude/Gemini/DeepSeek 或本地 Ollama。提供桌面安装包、Shell 脚本与 Docker Compose 部署。
+本地优先的个性化推荐 Agent：浏览器插件采集浏览/反馈信号，后端在用户电脑上生成五层画像（含 MBTI 推断），再从 B站、小红书、抖音、YouTube、X、知乎等 14 个内置平台及自定义网站/RSS 检索内容，每条推荐附理由，支持兴趣探针破茧与反馈闭环学习。画像与历史存本地 SQLite。提供桌面安装包、Docker、Shell 脚本及 AI 助手部署路径；内置硅基流动免费模型，可换自有 API Key 或本地 Ollama。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 跨 14 个内置平台及自定义网站/RSS 的混排推荐
-- 五层兴趣画像与苏格拉底式对话调教、兴趣/避雷探针
-- 行为、画像与对话历史默认留本机 SQLite，预置免费模型
-- 内置 Agent Bridge 与 Skill，可被 OpenClaw/Hermes/DSH 宿主接入
+- 14 个内置平台 + 聊天一句话订阅任意网站/RSS
+- 五层灵魂画像与自然语言推荐理由
+- Agent Bridge（22 个工具）支持 OpenClaw/Hermes/DeepSeek Harness 联动
+- 插件、桌面/移动 Web、Flutter App、DSH 插件五个入口
 
 ## 适用场景
 
-- 把分散在多个平台上的兴趣线索汇总成一份跨平台推荐流
-- 让 Agent 替我浏览全网并说清每条推荐的理由
-- 在本机保存浏览画像、不依赖云端账号体系
+- 替代各平台自带推荐，跨平台混排找内容
+- 通过对话和反馈持续调教个人兴趣画像
+- 主动探索没接触过的新领域内容
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L28: 平台的推荐替平台工作，OpenBiliClaw 替你工作。它是一个开源、专做全网内容推荐的 **Personal Agent**，跑在你自己的电脑上，只为你一个人工作：从你的浏览、反馈和对话里持续理解你，把这份理解写成你看得懂、也
-> L165: 一个开源的全网内容推荐 Personal Agent。它跑在你自己的电脑上，从你的浏览、反馈和对话里理解你，再替你去 14 个平台和任意网站找内容，每条推荐都附上理由。
 > L214: - 🆓 **预置免费模型 & 本地向量** — 开箱内置硅基流动免费 LLM（Qwen3-8B / Qwen3.5-4B）与云端 BGE-M3，也支持 Ollama 本地 `bge-m3` 或任意 OpenAI / Anthro
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8acfa39b06da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4e0ce84b4f88` · [字段定义](../../DATASET.md)*

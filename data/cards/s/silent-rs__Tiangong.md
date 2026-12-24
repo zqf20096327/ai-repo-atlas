@@ -1,6 +1,6 @@
 # silent-rs/Tiangong
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/silent-rs/Tiangong) · 个人维护 · 中文 README
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/silent-rs/Tiangong) · 个人维护 · 中文 README
 
 **面向个人用户的桌面 AI Agent 终端，可操作桌面应用与网页**
 

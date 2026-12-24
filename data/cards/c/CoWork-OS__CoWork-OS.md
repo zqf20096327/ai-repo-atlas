@@ -1,6 +1,6 @@
 # CoWork-OS/CoWork-OS
 
-⭐ 585 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
+⭐ 586 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CoWork-OS/CoWork-OS) · [官网](https://coworkosapp.com) · 组织维护
 
 **开源桌面 AI agent 应用：在本机用任意模型处理文件、邮件、浏览器任务**
 

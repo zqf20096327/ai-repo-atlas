@@ -1,6 +1,6 @@
 # erensrtky/cogit
 
-⭐ 228 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/erensrtky/cogit) · [官网](https://www.npmjs.com/package/@cogit/cli) · 个人维护
+⭐ 229 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/erensrtky/cogit) · [官网](https://www.npmjs.com/package/@cogit/cli) · 个人维护
 
 **为 AI 编码代理的每次决策留存意图记录并关联到代码提交**
 

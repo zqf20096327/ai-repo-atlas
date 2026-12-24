@@ -1,6 +1,6 @@
 # MIO-456/Lumi_Nox
 
-⭐ 268 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MIO-456/Lumi_Nox) · [官网](https://space.bilibili.com/544387533) · 个人维护 · 中文 README
+⭐ 267 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MIO-456/Lumi_Nox) · [官网](https://space.bilibili.com/544387533) · 个人维护 · 中文 README
 
 **双 AI 虚拟主播同台直播的实时编排引擎与中控**
 

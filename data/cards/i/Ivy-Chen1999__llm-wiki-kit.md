@@ -1,6 +1,6 @@
 # Ivy-Chen1999/llm-wiki-kit
 
-⭐ 21 · Shell · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Ivy-Chen1999/llm-wiki-kit) · 个人维护
+⭐ 22 · Shell · MIT · 推送 2026-07-07 · [GitHub](https://github.com/Ivy-Chen1999/llm-wiki-kit) · 个人维护
 
 **个人知识库工具包：20 个 agent 技能加 Obsidian 起始 vault**
 

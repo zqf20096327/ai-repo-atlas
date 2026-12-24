@@ -1,10 +1,10 @@
 # siddsachar/row-bot
 
-⭐ 1,700 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/siddsachar/row-bot) · [官网](https://row-bot.ai) · 个人维护
+⭐ 1,701 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/siddsachar/row-bot) · [官网](https://row-bot.ai) · 个人维护
 
 **本地优先的桌面 AI 助手：记忆、代理与工具执行**
 
-本地优先的桌面 AI 助手，通过对话驱动实际工作：本地知识图谱记忆、目标与委托代理、风险操作审批、工作流定时运行，以及设计/代码/视频面板。思考引擎可选订阅（ChatGPT/Claude/Grok）、API key、OpenRouter 免费模型或本地模型服务器（Ollama/LM Studio/vLLM/llama.cpp）。数据保留在本机，单个 React 应用同时服务桌面窗口、浏览器、手机与服务器模式。限制：单用户多设备设计，不支持多用户托管。
+本地优先的桌面 AI 助手，通过对话完成文件、代码、设计与浏览器中的实际工作；以本地知识图谱保存记忆，支持目标驱动的委托 Agent、工作流定时/ webhook 运行，风险操作前须人工批准并可审计。模型可来自 ChatGPT/Claude/Grok 订阅、API key、OpenRouter 免费模型或本机 Ollama/LM Studio/vLLM/llama.cpp。提供 Windows 安装包、macOS DMG、Linux 一行安装脚本、Docker 镜像与源码构建（Python 3.12/3.13 + Node.js）。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 本地知识图谱记忆，支持导入 ChatGPT/Claude/Gemini 的记忆
-- 风险操作需审批，Activity log 记录全部动作
-- 支持委托代理、目标追踪与从用户操作草拟技能
-- 语音对话、渠道接入（Telegram/WhatsApp/Discord/Slack/SMS）
+- 本地知识图谱记忆，可导入 ChatGPT/Claude/Gemini 的已有记忆
+- 本地语音：Whisper、流式语音模型与 Kokoro，也支持云 Realtime/Live 语音
+- Telegram/WhatsApp/Discord/Slack/SMS 多渠道接入与手机 QR 连接
+- 更新自动回滚：新版本无法启动时自行退回上一版
 
 ## 适用场景
 
-- 让助手在本地文件与代码文件夹中持续完成任务
-- 定时工作流与关注项变更提醒
-- 在个人设备上用本地模型运行私密助手
+- 让助手在我的文件和代码目录里直接创建报告或应用
+- 用本地模型保存隐私数据，同时获得工具执行能力
+- 把工作流接入 Telegram/Slack 并保留审批记录
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `知识图谱` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L12: Row-Bot is a local-first desktop AI assistant for doing real work with models,
-> L16: moment what needs you, and asks before anything risky. It thinks with your
-> L19: llama.cpp, or one Row-Bot downloads for you), and keeps your data on your
+> L40: - **Approvals wherever you are** - risky actions wait for Approve or Deny in
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ccbc3bd187ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `136c6b59da59` · [字段定义](../../DATASET.md)*

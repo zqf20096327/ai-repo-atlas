@@ -1,6 +1,6 @@
 # ThinkFlowLab/openSkydive
 
-⭐ 277 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
+⭐ 326 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
 **开源桌面代理：语音/文本/MCP 控制桌面操作，支持任意模型**
 

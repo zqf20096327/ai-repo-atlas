@@ -1,6 +1,6 @@
 # ForeverBlue816/PhysioWave
 
-⭐ 216 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ForeverBlue816/PhysioWave) · [官网](https://huggingface.co/ForeverBlue) · 个人维护
+⭐ 211 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/ForeverBlue816/PhysioWave) · [官网](https://huggingface.co/ForeverBlue) · 个人维护
 
 **面向 EEG/ECG/sEMG 的小波基础模型与多模态融合代码库**
 

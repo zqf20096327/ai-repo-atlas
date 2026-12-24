@@ -1,6 +1,6 @@
 # NitpickCode/Nitpick
 
-⭐ 59 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 个人维护
+⭐ 59 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NitpickCode/Nitpick) · [官网](https://nitpickcode.github.io/nitpick-website/) · 个人维护
 
 **面向开发者的 AI PR 代码审查工具，只报真实 bug 与安全问题**
 

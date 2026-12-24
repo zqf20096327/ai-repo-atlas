@@ -1,10 +1,10 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 787 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护
+⭐ 930 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
-**为 DSH 接入 ModelGo 模型的插件：一个 key 添加多个聊天模型**
+**给 DSH 用户的 ModelGo 模型插件：一个 Key 接入 100+ 模型**
 
-DeepSeek Harness (DSH) 的模型提供方插件，将 ModelGo 模型加入 DSH 模型选择器：安装后粘贴 API key 即可在对话中选用。插件支持模型分组开关、按用途（编码/日常/长文档/低成本/图像）推荐、逐轮与按日的用量与成本估算、对话内图像生成、自检诊断。密钥保存在 DSH 凭据存储；成本为按官方目录价格的估算值。要求 DSH 0.2.1–0.4.x，不支持 0.5.0。
+DeepSeek Harness（DSH）的模型插件：填入一个 ModelGo API Key 后，DSH 模型选择器中新增 ModelGo 模型分组，请求经 ModelGo 网关转发给上游模型。插件提供连接状态显示、余额与额度查看、模型管理（开关/搜索/改名）、场景推荐、按天/模型/项目的用量统计与费用估算、高峰加价提示、对话内图像生成（默认关闭）以及网络/Key/模型的连接自检。要求 DSH 0.2.1–0.4.x；命令行版 0.2.3 起需 Node.js 24.x（24.22.3+）或 26.13.1+。用量记录仅存本机，费用为估算非实际账单。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ DeepSeek Harness (DSH) 的模型提供方插件，将 ModelGo 模型加入 DSH �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个 key 将 ModelGo 的 100+ 模型加入 DSH 模型选择器
-- 按用途给出 Top score/Balanced/Budget 三档模型推荐
-- 逐轮成本估算：按目录价格缓存 6 小时，含峰值时段与分段计价规则
-- Self-check 自检 DSH 版本、网络、key、模型列表与协议
+- 一个 ModelGo Key 在 DSH 模型选择器中启用一组对话模型
+- 余额、预算明细与按天/模型/项目的用量统计与费用估算
+- 模型管理页签控制选择器显示，场景推荐每场景最多三个模型
+- 连接自检逐项检查网络、Key 和模型
 
 ## 适用场景
 
-- 在 DSH 对话中用一个 key 选用多家厂商模型
-- 按编码/日常问答等用途挑选合适模型
-- 跟踪每次调用的估算费用与按日用量统计
+- 在 DSH 里通过一个 Key 使用 ModelGo 的多家上游模型
+- 跟踪 AI 对话的用量与费用支出
+- 对话中直接生成图片
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: ModelGo model provider for DeepSeek Harness (dsh): adds ModelGo models to the DSH model picker. Install it, paste a
-> L67: |**Use ModelGo models in DSH**|Adds a ModelGo group to the model picker, with the chat models your key may use.|
+> L8: DeepSeek Harness（DSH）的模型插件：填一个 ModelGo Key，就能在 DSH 里用 ModelGo 的模型。
+> L63: |🤖 **在 DSH 里用 ModelGo 的模型**|模型选择器里多一组 ModelGo，列出你的 Key 能用的对话模型。|
+> L85: - 对话请求发往 ModelGo（默认 `https://api.modelgo.ai`），带上你的 Key、对话内容和插件与 DSH 的版本号，再由 ModelGo 转给上游模型。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `41ec8288daf8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `039efa7377b3` · [字段定义](../../DATASET.md)*

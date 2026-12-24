@@ -1,6 +1,6 @@
 # mokksy/mokksy
 
-⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
+⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
 **面向 LLM 与 agent 客户端测试的本地 mock HTTP 服务器**
 

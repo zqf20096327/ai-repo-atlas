@@ -1,6 +1,6 @@
 # santiagodaglio/model-hub
 
-⭐ 57 · 推送 2026-12-21 · [GitHub](https://github.com/santiagodaglio/model-hub) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **去审查语言模型的托管中心，经 OpenAI 兼容 API 提供推理**
 

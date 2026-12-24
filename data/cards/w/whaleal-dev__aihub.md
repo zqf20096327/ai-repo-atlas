@@ -1,6 +1,6 @@
 # whaleal-dev/aihub
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/whaleal-dev/aihub) · [官网](https://docs.whaleal.com/aihub/) · 组织维护 · 中文 README
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/whaleal-dev/aihub) · [官网](https://docs.whaleal.com/aihub/) · 组织维护 · 中文 README
 
 **面向 JDK 8+ 开发者的 Java 大模型统一客户端**
 

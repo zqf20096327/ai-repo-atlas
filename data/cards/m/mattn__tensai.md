@@ -1,6 +1,6 @@
 # mattn/tensai
 
-⭐ 125 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
+⭐ 125 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mattn/tensai) · [官网](https://mattn.github.io/tensai/) · 个人维护
 
 **纯 Go 实现的小型机器学习框架，含 SIMD 与推理能力**
 

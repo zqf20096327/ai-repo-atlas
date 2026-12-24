@@ -1,6 +1,6 @@
 # moming-Q/UniX-Campus
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/moming-Q/UniX-Campus) · [官网](https://github.com/moming-Q/UniX-Campus/releases/latest) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/moming-Q/UniX-Campus) · [官网](https://github.com/moming-Q/UniX-Campus/releases/latest) · 个人维护 · 中文 README
 
 **高校学生的课表教务直连 AI 学业工作台（西工大/北化）**
 

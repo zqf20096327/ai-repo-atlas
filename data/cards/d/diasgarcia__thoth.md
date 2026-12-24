@@ -1,6 +1,6 @@
 # diasgarcia/thoth
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/diasgarcia/thoth) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/diasgarcia/thoth) · [官网](https://diasgarcia.github.io/thoth/) · 个人维护
 
 **Windows 本地会议录音转写工具，生成 Obsidian 笔记**
 

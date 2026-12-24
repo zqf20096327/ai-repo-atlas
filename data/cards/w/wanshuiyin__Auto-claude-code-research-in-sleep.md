@@ -1,10 +1,10 @@
 # wanshuiyin/Auto-claude-code-research-in-sleep
 
-⭐ 21,256 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 个人维护 · 中文 README
+⭐ 21,295 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep) · 个人维护 · 中文 README
 
-**让 LLM 编码代理自动做 ML 研究的 Markdown 技能集**
+**ML 研究者的自主科研 Markdown 技能集与 CLI**
 
-ARIS 是一套仅由 Markdown 构成的技能/工作流，装入 Claude Code、Codex CLI、Cursor、OpenClaw 等 LLM 代理后，形成'执行者驱动、独立模型评审'的跨模型循环，覆盖想法发现、实验自动化与迭代评审。作者强调其为方法论而非平台，无框架绑定；另提供独立 CLI（ARIS-Code）、Claude Code/Codex/DeepSeek Harness 插件，以及多代理团队版 SuperARIS。使用依赖所宿主的编码代理及其模型账户。
+ARIS 是一套纯 Markdown 格式的技能文件，封装自主机器学习研究工作流：跨模型评审循环、研究想法发现与实验自动化。定位为方法论而非平台，可安装在 Claude Code、Codex CLI、Cursor、OpenClaw 等 agent 环境中使用；执行者驱动、独立模型（默认 Codex MCP）评审，替代模型组合不依赖 Claude 或 OpenAI API。另提供独立 ARIS-Code CLI（v0.4.28）及 Claude Code/Codex/DeepSeek Harness 插件，附带 SuperARIS 多 agent 团队与 AutoResearch Arena 评测框架。
 
 ## 筛选速览
 
@@ -27,26 +27,25 @@ ARIS 是一套仅由 Markdown 构成的技能/工作流，装入 Claude Code、C
 
 ## 能力要点
 
-- 纯 Markdown 技能，82-83 个技能可装入多种编码代理
-- 跨模型评审循环：执行者运行、独立模型（默认 Codex MCP）评审
-- 多形态分发：skills、ARIS-Code CLI、多平台插件、SuperARIS 多代理团队版
-- codex-cli 0.154 移除 mcp-server 后改用内置 codex exec 桥接
+- 纯 Markdown 技能集，82 个技能，无框架绑定
+- 跨模型评审循环：执行者驱动、独立模型评审
+- ARIS-Code 独立 CLI 与 Claude Code/Codex/DeepSeek Harness 插件发行
+- AutoResearch Arena 一条命令运行 8 个 auto-research 框架对比
 
 ## 适用场景
 
-- 让编码代理在夜间自动跑 idea 发现与实验循环
-- 在 Claude Code/Codex CLI 中接入独立的模型评审关卡
-- 用 SuperARIS 让多个代理并行做工程与写作并跨会话保留项目记忆
+- 让 LLM agent 在夜间自主运行 ML 实验与评审
+- 在 Claude Code 或 Codex 中按技能工作流做文献检索、实验与论文写作
+- 对比评测多个 auto-research 框架的产出质量
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`多智能体` `模型评测` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: 🌱 *ARIS is a methodology, not a platform. What matters is the research workflow — take it wherever you go.*
 > L11: 💡 *Use ARIS as a skill-based workflow in Claude Code / Codex CLI / Cursor / Trae / Antigravity / GitHub Copilot CLI
-> L13: 📦 *Those are the skills installed directly. Want it in one command? ARIS also ships as a standalone CLI and as plug
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `02cb049341b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `44f80f7bdcbd` · [字段定义](../../DATASET.md)*

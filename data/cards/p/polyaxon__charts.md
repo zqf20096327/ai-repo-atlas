@@ -1,6 +1,6 @@
 # polyaxon/charts
 
-⭐ 34 · Go Template · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
+⭐ 34 · Go Template · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/polyaxon/charts) · [官网](https://charts.polyaxon.com) · 组织维护
 
 **在 Kubernetes 上部署 Polyaxon 及训练算子的 Helm charts 集合**
 

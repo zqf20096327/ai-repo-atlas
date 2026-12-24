@@ -1,6 +1,6 @@
 # johannfaouzi/pyts
 
-⭐ 1,883 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/johannfaouzi/pyts) · [官网](https://pyts.readthedocs.io) · 个人维护
+⭐ 1,884 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/johannfaouzi/pyts) · [官网](https://pyts.readthedocs.io) · 个人维护
 
 **时间序列分类的 Python 机器学习库**
 

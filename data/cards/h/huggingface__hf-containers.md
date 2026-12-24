@@ -1,6 +1,6 @@
 # huggingface/hf-containers
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/huggingface/hf-containers) · 组织维护
 
 **HF CLI 扩展：在 Hugging Face 镜像仓库快速构建/推送/拉取/运行容器镜像**
 

@@ -1,6 +1,6 @@
 # Bobby-Gray/open-tabletop-gm
 
-⭐ 79 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
+⭐ 80 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/Bobby-Gray/open-tabletop-gm) · [官网](https://neuralinitiative.ai) · 个人维护
 
 **给桌面跑团玩家用的 LLM-agnostic 游戏主持人框架**
 

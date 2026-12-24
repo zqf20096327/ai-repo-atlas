@@ -1,6 +1,6 @@
 # suncityldp/zx-bench
 
-⭐ 199 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/suncityldp/zx-bench) · 个人维护 · 中文 README
+⭐ 200 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/suncityldp/zx-bench) · 个人维护 · 中文 README
 
 **在本机评测大模型的基准平台：11 维度、可复现、可审计**
 

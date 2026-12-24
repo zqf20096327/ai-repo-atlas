@@ -1,10 +1,10 @@
 # leejet/stable-diffusion.cpp
 
-⭐ 8,443 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/leejet/stable-diffusion.cpp) · 个人维护
+⭐ 8,457 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leejet/stable-diffusion.cpp) · 个人维护
 
-**纯 C/C++ 实现的扩散模型推理引擎，本地生成图像与视频**
+**纯 C/C++ 的扩散模型本地推理引擎，低显存生成图像/视频**
 
-基于 ggml 的纯 C/C++ 扩散模型推理实现，支持 SD、FLUX、Qwen Image、Wan 等数十种图像/图像编辑/视频/视频超分模型，覆盖 LoRA、ControlNet、IP-Adapter、PhotoMaker 等组件。提供内置 Web UI 的服务器模式与 CLI 两种使用方式，支持 CPU（AVX 系列指令集）、CUDA、Vulkan、Metal、OpenCL、SYCL 后端，读取 ckpt/safetensors/GGUF 权重并可转换格式。无外部依赖，提供预编译二进制，也可从源码构建；项目处于活跃开发期，API 与命令行选项可能频繁变更。
+以单个二进制形式运行扩散模型的推理程序：读取 .ckpt/.pth/Safetensors/GGUF 权重，通过 CLI、内置 Web UI、C API 或 OpenAI 兼容服务器 API 生成图像、图像编辑与视频，并支持放大与修复模型。基于 ggml 实现，无 Python 依赖，支持 CUDA/Vulkan/Metal/OpenCL/SYCL/CPU 后端、多 GPU 拆分、加载时量化与多种推理缓存。提供预编译二进制与源码构建，Docker 镜像可用；README 声明项目处于活跃开发期，API 与命令行选项可能在版本间变动。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 数十种图像、图像编辑与视频模型支持，含多款 Day-0 支持
-- CPU/CUDA/Vulkan/Metal/OpenCL/SYCL 六种后端，跨 Linux/macOS/Windows/Android 运行
-- 内置 Web UI 与 CLI 两种生成入口
-- 读取 ckpt/safetensors/GGUF 权重并提供格式转换
+- 纯 C/C++ 单二进制运行，无 Python/conda/pip 依赖
+- 支持 4 GB 或更低显存运行大模型，含 SageAttention、INT8/稀疏注意力等算子优化
+- 支持图像、图像编辑、视频、放大修复模型及 LoRA/ControlNet/IP-Adapter 等适配器
+- 提供 Web UI、CLI、C API 及 OpenAI 兼容服务器 API，可多 GPU/远程 RPC 拆分
 
 ## 适用场景
 
-- 本地离线用文生图模型生成图片
-- 在无 Python 环境的设备上运行扩散模型推理
-- 用单条 CLI 命令对已有模型做 img2img 与超分
+- 在低显存本地 GPU 或 CPU 上运行扩散模型生成图像
+- 用命令行或内置 Web UI 批量生成图片与视频
+- 在自己的应用中通过 C API 或兼容 API 嵌入图像生成能力
+- 在 Android（Termux）等平台本地运行扩散模型
 
 ## 场景标签
 
-`图像生成` `推理引擎` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` `模型量化` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L5: Diffusion model(SD,Flux,Wan,...) inference in pure C/C++
-> L35: - Plain C/C++ implementation based on ggml, working in the same way as llama.cpp
-> L37: - Built-in Web UI for image and video generation
+> L3:  Run diffusion models fast, on any GPU, even with 4 GB of VRAM or less.
+> L18: - 💾 **Low VRAM**: run large models on 4 GB of VRAM or less, with no manual
+> L31: - 🌐 **Built-in Web UI**, CLI, and C API: generate from the browser or the command
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d0f8697b4b18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1beca45821d8` · [字段定义](../../DATASET.md)*

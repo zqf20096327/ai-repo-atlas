@@ -1,6 +1,6 @@
 # brucefan1983/GPUMD
 
-⭐ 881 · Cuda · 推送 2026-12-23 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护 · 中文 README
+⭐ 882 · Cuda · 推送 2026-12-24 · [GitHub](https://github.com/brucefan1983/GPUMD) · [官网](https://gpumd.org/dev) · 组织维护 · 中文 README
 
 **GPU 上的分子动力学模拟包，含 NEP 机器学习势训练**
 

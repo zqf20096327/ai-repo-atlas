@@ -1,6 +1,6 @@
 # olegpustovit/agentpack
 
-⭐ 18 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/olegpustovit/agentpack) · [官网](https://olegpustovit.github.io/agentpack) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/olegpustovit/agentpack) · [官网](https://olegpustovit.github.io/agentpack) · 个人维护
 
 **为编码 agent 固定技能/插件/MCP 版本的清单与锁文件管理工具**
 

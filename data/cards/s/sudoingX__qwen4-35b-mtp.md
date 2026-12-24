@@ -1,6 +1,6 @@
 # sudoingX/qwen4-35b-mtp
 
-⭐ 35 · Shell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
+⭐ 36 · Shell · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sudoingX/qwen4-35b-mtp) · 个人维护
 
 **在自有硬件上用 llama.cpp 开启 Qwen4 MTP 解码加速的脚本集**
 

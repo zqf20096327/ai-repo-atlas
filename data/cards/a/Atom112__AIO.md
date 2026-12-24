@@ -1,6 +1,6 @@
 # Atom112/AIO
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Atom112/AIO) · 个人维护 · 中文 README
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Atom112/AIO) · 个人维护 · 中文 README
 
 **跨平台桌面 AI 工作台：本地 GGUF 推理、多提供商聊天与编码代理**
 

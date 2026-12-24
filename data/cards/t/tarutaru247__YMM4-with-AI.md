@@ -1,6 +1,6 @@
 # tarutaru247/YMM4-with-AI
 
-⭐ 5 · C# · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/tarutaru247/YMM4-with-AI) · 个人维护 · 中文 README
+⭐ 5 · C# · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/tarutaru247/YMM4-with-AI) · 个人维护 · 中文 README
 
 **让 AI 代理与用户共同操作 YMM4 编辑界面的 Windows 非官方插件**
 

@@ -1,6 +1,6 @@
 # UCAS-ZTC/Pelago
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 个人维护 · 中文 README
 
 **多 AI 员工的本地优先桌面「公司」工作台与编码室**
 

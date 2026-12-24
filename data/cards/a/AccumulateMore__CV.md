@@ -1,6 +1,6 @@
 # AccumulateMore/CV
 
-⭐ 24,458 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/AccumulateMore/CV) · 个人维护 · 中文 README
+⭐ 24,457 · Jupyter Notebook · 推送 2026-12-19 · [GitHub](https://github.com/AccumulateMore/CV) · 个人维护 · 中文 README
 
 **深度学习自学笔记合集：覆盖 PyTorch、CV、NLP、大模型与 Agent**
 

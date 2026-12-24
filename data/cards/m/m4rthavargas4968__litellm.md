@@ -1,6 +1,6 @@
 # m4rthavargas4968/litellm
 
-⭐ 50 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/m4rthavargas4968/litellm) · [官网](https://m4rthavargas4968.github.io/litellm/) · 个人维护
+⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/m4rthavargas4968/litellm) · [官网](https://m4rthavargas4968.github.io/litellm/) · 个人维护
 
 **面向平台工程师的 LLM 请求路由参考页：多提供商统一接入与成本追踪**
 

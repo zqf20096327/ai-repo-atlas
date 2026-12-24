@@ -1,6 +1,6 @@
 # EasyMetaAu/helm-api
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
+⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
 
 **自托管 LLM 网关：按配置路由多模型流量并记录每次请求**
 

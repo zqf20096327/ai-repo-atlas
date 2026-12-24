@@ -1,6 +1,6 @@
 # SaloQT/rdna4-amd-infer
 
-⭐ 38 · C · 推送 2026-12-08 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
+⭐ 37 · C · 推送 2026-12-08 · [GitHub](https://github.com/SaloQT/rdna4-amd-infer) · [官网](https://saloqt.github.io/rdna4-amd-infer/) · 个人维护
 
 **在 RX 9070 XT 上本地运行 GGUF 大模型的推理引擎**
 

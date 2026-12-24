@@ -1,10 +1,10 @@
 # IncarnaMind/IncarnaMind
 
-⭐ 863 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
+⭐ 863 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
-**桌面端事实核查库：逐句核对 AI 写出的内容与你的文件**
+**面向 agent 的桌面文档层：核验 AI 写作与文件出处**
 
-面向 macOS/Windows/Linux 的开源桌面应用，将用户文件统一为可搜索的 Library（支持 PDF/Word/Excel/PowerPoint 等），接入 Claude Code 等外部 agent 或自有 key/本地模型后，AI 产出的内容以 Note 形式写入并逐句与源文件比对：不吻合的句子被标注并给出对应页码与引文定位；表格数字在本地重算并展示过程；另含本地会议转录、Word 往返编辑与八种引注样式导出。无需注册账号，文件留在本机。
+开源桌面应用（macOS/Windows/Linux），将用户文件集中为可搜索的 Library，接入 Claude Code 等 agent 或自有 key 后，对 AI 写入的每个句子、图表逐句对照原文核验，标记需人工查看处并一键交付 AI 修改；支持 PDF/Word/PPT/Excel 原位读取与引用、本机会议转录、Word 编辑导出。当前为未签名的预发布测试构建，公开 alpha 计划于 2027 年初开放；苹果 Intel 芯片不受支持。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 逐句核查 AI 写入内容，标注对应页码并高亮引文
-- 整表数字由本地代码重算并展示计算过程
-- 接入 Claude Code 等 agent，或使用 ChatGPT 计划/自有 key/本地模型
-- 本地会议转录与带说话人引用的笔记
+- 逐句核验 AI 写作与文件出处，引用可定位到原页并高亮
+- 连接 Claude Code 等 agent，或使用自有 key / ChatGPT 套餐 / 本地模型
+- 本机完成会议转录与表格数字重算
+- 支持搜索 OpenAlex、arXiv、PubMed 及 Zotero/BibTeX 文献导入
 
 ## 适用场景
 
-- 核对 AI 起草的报告、备忘录是否与原始文件一致
-- 将本地文件夹作为统一知识库进行检索问答
-- 会议转录并生成引用发言人原话的纪要
-- 编辑并导出保留未改动部分的 Word 文件
+- 让 AI 基于本地文件撰写备忘录并逐句核对事实
+- 为客户文档做带引用的问答与批注
+- 会议实时转录并生成注明发言人的纪要
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5:  The artifact layer for any agent: what your AI writes, checked against your files.
-> L7:  A free, open-source desktop app for macOS, Windows and Linux. Your files in one Library, sorted and searchable, you
 > L60: |**Check**|Check a Note, or a PDF, Word file, deck or workbook someone sent you, against your files, sentence by se
+> L119: - **Which AI can I use?** Connect an agent you already use, such as Claude Code; docs/agents.md lists the others.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d2b9c3b7079e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4864694a7e9c` · [字段定义](../../DATASET.md)*

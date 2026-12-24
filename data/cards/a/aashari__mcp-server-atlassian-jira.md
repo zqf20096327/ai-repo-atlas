@@ -1,6 +1,6 @@
 # aashari/mcp-server-atlassian-jira
 
-⭐ 79 · TypeScript · 推送 2026-03-06 · [GitHub](https://github.com/aashari/mcp-server-atlassian-jira) · 个人维护
+⭐ 79 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/aashari/mcp-server-atlassian-jira) · 个人维护
 
 **让 AI 助手通过 MCP 操作 Jira 的 Node.js 服务器**
 

@@ -1,6 +1,6 @@
 # stixez/droid-mcp
 
-⭐ 85 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stixez/droid-mcp) · [官网](https://stixez.github.io/droid-mcp/) · 个人维护
+⭐ 87 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stixez/droid-mcp) · [官网](https://stixez.github.io/droid-mcp/) · 个人维护
 
 **Android 应用+SDK：把手机功能变成 170+ 个 MCP 工具供 AI 调用**
 

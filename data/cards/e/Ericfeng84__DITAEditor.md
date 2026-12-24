@@ -1,6 +1,6 @@
 # Ericfeng84/DITAEditor
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ericfeng84/DITAEditor) · [官网](https://ericfeng84.github.io/DITAEditor/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Ericfeng84/DITAEditor) · [官网](https://ericfeng84.github.io/DITAEditor/) · 个人维护 · 中文 README
 
 **面向技术文档团队的 Web DITA 1.3 结构化写作工作台**
 

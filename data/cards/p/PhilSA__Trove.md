@@ -1,6 +1,6 @@
 # PhilSA/Trove
 
-⭐ 350 · C# · MIT · 推送 2026-04-14 · [GitHub](https://github.com/PhilSA/Trove) · 个人维护
+⭐ 349 · C# · MIT · 推送 2026-04-14 · [GitHub](https://github.com/PhilSA/Trove) · 个人维护
 
 **Unity DOTS 工具包集合：状态机、属性、Utility AI 等 ECS 开发组件**
 

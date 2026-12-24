@@ -1,6 +1,6 @@
 # ManojDevarajulu/PocketAgent
 
-⭐ 8 · Kotlin · AGPL-3.0 · 推送 2026-11-15 · [GitHub](https://github.com/ManojDevarajulu/PocketAgent) · [官网](https://manojdevarajulu.cc) · 个人维护
+⭐ 10 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ManojDevarajulu/PocketAgent) · [官网](https://manojdevarajulu.github.io/PocketAgent/) · 个人维护
 
 **Android 端侧自主 AI 代理：免 PC/ADB/后端操作手机应用**
 

@@ -1,6 +1,6 @@
 # seeyaSisyphus/cyberslots
 
-⭐ 129 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
+⭐ 156 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/seeyaSisyphus/cyberslots) · 个人维护 · 中文 README
 
 **统一运行 8 种 AI 编码 CLI 的桌面/移动工作台**
 

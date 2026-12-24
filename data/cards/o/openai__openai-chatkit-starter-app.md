@@ -1,10 +1,10 @@
 # openai/openai-chatkit-starter-app
 
-⭐ 902 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
+⭐ 903 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-chatkit-starter-app) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
-**OpenAI ChatKit 集成的入门示例应用模板**
+**开发者用 OpenAI ChatKit 构建聊天前端与 Python agent 的启动模板**
 
-提供两个入门应用作为最小化 ChatKit 集成的参考实现：一个展示自托管 ChatKit 集成方式，另一个展示带托管工作流的 Managed ChatKit 集成方式。面向希望基于 OpenAI ChatKit 与 Agent Builder 搭建聊天界面的开发者，作为集成起点与参考代码。README 未给出具体安装命令，细节需进入各示例目录查看。
+React 前端 + FastAPI 后端的自托管启动应用：FastAPI 通过 Agents SDK 流式转发 OpenAI Responses API 的回复，agent、模型与存储可独立于 UI 更换。前置条件为 Node.js 26 LTS、npm 与 uv（自动获取 Python 3.11+）；需在 .env.local 配置 OPENAI_API_KEY 且密钥保留在服务端。默认临时存储按浏览器会话保存，重启即清空；对外提供服务前 README 要求自行添加认证、访问控制与持久化存储。
 
 ## 筛选速览
 
@@ -20,13 +20,16 @@
 
 ## 能力要点
 
-- 包含 ChatKit 自托管集成示例
-- 包含 Managed ChatKit 托管工作流集成示例
+- React 前端 + FastAPI 后端，经 Agents SDK 流式调用 OpenAI Responses API
+- agent、模型、存储均可独立于 UI 更换，支持 CHATKIT_MODEL 切换模型
+- 提供欢迎界面、可编辑提示词、文件上传/下载/引用等指引
+- 自托管部署路径与部署排障文档
 
 ## 适用场景
 
-- 开发者参考最小集成方式接入 OpenAI ChatKit
-- 基于模板起步搭建带托管工作流的聊天应用
+- 快速搭建基于 OpenAI 模型的自托管聊天应用原型
+- 替换 agent 与模型，定制自己的对话服务
+- 从托管版 ChatKit 迁移到自托管部署
 
 ## 场景标签
 
@@ -34,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: This repository contains two starter apps as reference implementations of minimal ChatKit integrations.
-> L7: - **ChatKit** - example of a self-hosted ChatKit integration.
-> L8: - **Managed ChatKit** – example of a managed ChatKit integration with hosted workflows.
+> L3: Run ChatKit with a React frontend and a Python agent on your own server. FastAPI streams replies from the OpenAI Res
+> L9: Install Node.js 26 LTS with npm and uv. uv manages the Python environment and downloads a compatible Python interpre
 
 ## 星数曲线
 
@@ -52,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `d103dc99748a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0d1252ec7845` · [字段定义](../../DATASET.md)*

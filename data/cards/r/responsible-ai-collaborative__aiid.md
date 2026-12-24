@@ -1,6 +1,6 @@
 # responsible-ai-collaborative/aiid
 
-⭐ 287 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
+⭐ 287 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/responsible-ai-collaborative/aiid) · [官网](https://incidentdatabase.ai) · 组织维护
 
 **人工智能事故数据库：收录与编目 AI 事故事件**
 

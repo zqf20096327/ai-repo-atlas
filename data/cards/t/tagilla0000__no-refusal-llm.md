@@ -1,6 +1,6 @@
 # tagilla0000/no-refusal-llm
 
-⭐ 58 · 推送 2026-12-21 · [GitHub](https://github.com/tagilla0000/no-refusal-llm) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **去审查语言模型的 API 托管平台，OpenAI 兼容格式调用**
 

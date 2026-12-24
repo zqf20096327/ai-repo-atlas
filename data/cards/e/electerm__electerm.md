@@ -1,10 +1,10 @@
 # electerm/electerm
 
-⭐ 15,928 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
+⭐ 15,934 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**开源跨平台终端/SSH/SFTP/RDP/VNC 客户端，含 AI 助手**
+**面向开发者的跨平台终端/SSH/SFTP 客户端，含 AI 助手**
 
-基于 Electron 的终端与远程连接客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice，覆盖 Linux/macOS/Windows/Android/HarmonyOS/iOS。功能包括书签同步（gist/webdav/自有云）、代理、Zmodem/Trzsz、隧道与连接跳板、多语言界面。AI 部分：内置助手支持 OpenAI Chat Completions/Responses 与 Anthropic Messages 格式，用于命令建议、脚本编写、解释终端内容，并带 agent 模式直接执行终端操作；另提供 MCP widget 供外部工具集成。
+基于 Electron 的开源终端应用，作为 terminal/文件管理器及 ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice 客户端运行，覆盖 Linux、Mac、Windows、Android、HarmonyOS、iOS。功能包括多种认证方式、Zmodem/Trzsz、隧道与连接跳转、代理、书签同步（GitHub/Gitee gist/WebDAV 等）、快捷命令。AI 部分：集成多格式 LLM API（OpenAI Chat Completions/Responses、Anthropic Messages）提供命令建议、脚本编写、终端内容解释与直接执行终端操作的 agent 模式，另有 MCP widget。提供 brew/snap/winget/npm 等多种安装途径。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 终端/文件管理器与 SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 客户端
-- AI 助手支持 OpenAI 与 Anthropic 多种 API 格式，含直接执行终端操作的 agent 模式
-- MCP widget 支持与 AI 助手及外部工具集成
-- 书签等数据同步到 GitHub/Gitee gist、WebDAV 或 electerm 云
+- 终端/SSH/SFTP 等多协议客户端，六平台分发
+- AI 助手支持 OpenAI/Anthropic 多种 API 格式，含直接操作终端的 agent 模式
+- MCP widget 供 AI 助手与外部工具接入
+- 书签同步至 gist/WebDAV/自定义服务器/electerm 云
 
 ## 适用场景
 
 - 管理多台服务器的 SSH/SFTP 连接与会话
-- 用 AI 助手生成命令或解释终端输出
-- 在手机/鸿蒙设备上远程连接终端
-- 通过深链 ssh://、telnet:// URL 直接发起连接
+- 在终端内用 AI 生成命令、解释报错并代为执行操作
+- 通过 RDP/VNC/串口等协议连接远程或硬件设备
+- 在 Android/HarmonyOS 等移动平台使用终端
 
 ## 场景标签
 
@@ -47,6 +47,7 @@
 
 > L13: electerm is an open-source terminal that supports SSH, SFTP, Telnet, serial connections, RDP, VNC, Spice, and FTP (
 > L65: - AI assistant integration (supporting multiple LLM API formats — OpenAI Chat Completions, OpenAI Responses, and An
+> L66: - MCP (Model Context Protocol) widget for AI assistants and external tools integration - see MCP Widget Usage Guide
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9b14f28d0994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c157719f891d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # prapaa-ai/agav
 
-⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
+⭐ 211 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/prapaa-ai/agav) · [官网](https://agav.dev) · 组织维护
 
 **终端原生 AI 编码助手：一套 CLI 接入多家模型并控制 token 开销**
 

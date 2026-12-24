@@ -1,6 +1,6 @@
 # Wzhongkai/UCAS-Gpu-Arch-Kb-2026
 
-⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Wzhongkai/UCAS-Gpu-Arch-Kb-2026) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wzhongkai/UCAS-Gpu-Arch-Kb-2026) · 个人维护 · 中文 README
 
 **为国科大 GPU 架构课程提供离线混合 RAG 问答与解题验算**
 

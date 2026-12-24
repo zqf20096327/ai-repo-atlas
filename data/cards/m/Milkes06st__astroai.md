@@ -1,6 +1,6 @@
 # Milkes06st/astroai
 
-⭐ 3 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Milkes06st/astroai) · [官网](https://astro.zetro.sbs) · 个人维护
+⭐ 3 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Milkes06st/astroai) · [官网](https://astro.zetro.sbs) · 个人维护
 
 **Android 离线本地 LLM 客户端，基于 GGUF 无需联网**
 

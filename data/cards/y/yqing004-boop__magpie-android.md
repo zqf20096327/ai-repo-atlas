@@ -1,6 +1,6 @@
 # yqing004-boop/magpie-android
 
-⭐ 204 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
+⭐ 209 · Java · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yqing004-boop/magpie-android) · [官网](https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665) · 个人维护 · 中文 README
 
 **安卓上的 magpie AI 网关移植：聚合多家供应商 API 为统一接口**
 

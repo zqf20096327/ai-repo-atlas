@@ -1,6 +1,6 @@
 # Kivy-CN/ml-for-humans-zh
 
-⭐ 255 · CSS · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Kivy-CN/ml-for-humans-zh) · [官网](https://www.gitbook.com/book/wizardforcel/ml-for-humans/details) · 个人维护 · 中文 README
+⭐ 256 · CSS · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Kivy-CN/ml-for-humans-zh) · [官网](https://www.gitbook.com/book/wizardforcel/ml-for-humans/details) · 个人维护 · 中文 README
 
 **《写给人类的机器学习》中文翻译电子书**
 

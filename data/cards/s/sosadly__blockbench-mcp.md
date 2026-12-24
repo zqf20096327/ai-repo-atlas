@@ -1,6 +1,6 @@
 # sosadly/blockbench-mcp
 
-⭐ 144 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sosadly/blockbench-mcp) · 个人维护
+⭐ 145 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/sosadly/blockbench-mcp) · 个人维护
 
 **让 AI 助手直接控制 Blockbench 编辑器的 MCP 服务器与插件**
 

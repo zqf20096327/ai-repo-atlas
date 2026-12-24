@@ -1,10 +1,10 @@
 # web-casa/divemakeup
 
-⭐ 1,386 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
+⭐ 1,431 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**开源跨平台桌面视觉导师与 AI Computer Use 伴侣（Go 实现）**
+**跨平台开源桌面 AI Computer Use 伴生工具，语音指令操控桌面**
 
-100% Go 编写的跨平台桌面应用，提供实时屏幕标注、语音交互与可控的 Computer Use 代理，定位为 OpenAI Skydive 的开源替代。支持 macOS 14+/Windows 10/11/Linux（Wayland & X11），采用 BYOK 模式接入 Qwen Omni、Gemini Live、OpenAI Realtime、豆包等实时模型，本地引擎内置 llama-server 并可接 Ollama、LM Studio、Lemonade、oMLX。默认只读（M1），写操作需显式 opt-in 与审批窗口，支持 MCP 2.0 互操作、13 个签名技能包、操作审计回放与预算护栏。
+纯 Go 编写的跨平台桌面 AI 伴生工具，支持 macOS 14+/Windows 10-11/Linux（Wayland 与 X11），通过语音与屏幕标注让 AI 观察并执行桌面操作。采用 BYOK 模式接入多家模型与 5 种本地推理后端，内置 4 级安全模式、隔离审批进程、0-LLM 确定性撤销，并提供 13 个 Ed25519 签名的桌面技能与 MCP 2.0 接口。内存占用约 30 MB，默认只读，经 7 个隔离进程拆分架构。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- BYOK 接入多厂商实时模型 + 5 后端本地引擎（Ollama/LM Studio/Lemonade/oMLX）
-- M1 只读默认与 S01–S32 安全矩阵，写操作独立审批窗口
-- MCP 2.0（stdio + loopback HTTP/SSE）与 LIFO ActionJournal 撤销
-- 13 个 Ed25519 签名的只读视觉技能包，8 种界面语言
+- 纯 Go + 原生 GPU 渲染，约 30 MB 内存，无 Electron
+- BYOK 多模型接入（Qwen Omni、Gemini Live、OpenAI 等）与 5 后端本地引擎
+- 4 级安全模式、独立审批进程与 0-LLM LIFO 撤销
+- 13 个签名桌面技能与 MCP 2.0（stdio + HTTP/SSE）
 
 ## 适用场景
 
-- 屏幕上实时圈注并语音指导我完成桌面操作
-- 让 AI 代理以只读模式先观察再代我操作电脑
-- 无 API key 时用本地模型零成本体验桌面辅导
-- 通过 MCP 把桌面代理接入其他 agent 工具链
+- 用语音让 AI 代为执行桌面操作并逐步确认
+- 以只读模式让 AI 讲解屏幕上的操作步骤
+- 通过 MCP 把桌面控制能力接入其他 agent 客户端
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Dive Makeup — Open-source cross-platform Skydive alternative, real-time visual desktop tutor and controllable AI Co
-> L40: |**Models &amp; Pricing**|Locked to ChatGPT Pro / Business Premium|**4-Tier BYOK Model Studio + 5-Backend Local Eng
-> L42: |**Default Permissions**|High-privilege desktop automation|**M1 Read-Only by Default** (zero OS write packages link
+> L15:  Open-source, cross-platform visual desktop AI tutor &amp; controllable Computer Use companion — built in 100% pure
+> L75: Looking for an open-source, cross-platform alternative to proprietary desktop companions like **OpenAI Skydive**?
+> L81: |**Models &amp; Privacy**|**BYOK + 5-Backend Local `$0` Engine + CLI Bridges** — Qwen Omni, Gemini Live, OpenAI, MO
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eed576617484` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6c1e5fff9044` · [字段定义](../../DATASET.md)*

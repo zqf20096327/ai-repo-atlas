@@ -1,10 +1,10 @@
 # juspay/xyne-spaces
 
-⭐ 948 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/juspay/xyne-spaces) · [官网](https://xyne.ai) · 组织维护
+⭐ 947 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/juspay/xyne-spaces) · [官网](https://xyne.ai) · 组织维护
 
-**面向企业的组织上下文层与人类/AI 协作平台**
+**给企业与 agent 共用的组织上下文协作平台（Org OS）**
 
-Juspay 开源的组织操作系统：连接器将 Slack、Google Workspace、Microsoft 365、Jira、Confluence 等来源的数据规范化入 PostgreSQL/Vespa，经权限感知 API 服务于人与 agent。围绕上下文提供 8 个组织应用（Call、Claw agent、Agentic Search、Automations、客服工单、Chat、Canvas、Tickets）。agent 运行在三层隔离沙箱中：运行时无密钥、shell 在 Kata QEMU microVM 内且无网络出口、写操作需用户审批。安装需 Node.js 22.x、pnpm 与容器运行时。
+Juspay 开源的 Apache 2.0 协作平台：通过连接器把 Slack、Google Workspace、Microsoft 365、Jira、Confluence 等来源的数据规范化入 PostgreSQL/Vespa 索引，形成带权限控制的组织上下文存储，并以 API 供人与 agent 共同读取。围绕该存储提供八个应用：Call、Claw（沙箱 agent）、Agentic Search、Automations、客服工单、Chat、Canvas、Tickets。agent 运行在无密钥的沙箱中，经网关校验权限，写操作需人工批准。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Juspay 开源的组织操作系统：连接器将 Slack、Google Workspace、Mic
 
 ## 能力要点
 
-- 连接器将多来源数据规范化入 PostgreSQL/Vespa 并附 ACL 索引
-- agent 沙箱三层隔离：无密钥运行时、Kata microVM shell、写操作人工审批
-- Claw Auth 提供 50+ MCP 集成，工具按用户连接情况作用域化
-- pnpm run up 一条命令完成本地环境搭建与多应用 TUI 启动
+- 连接器统一汇聚 Slack/Google Workspace/M365/Jira/Confluence 数据到带 ACL 的上下文存储
+- 三层 agent 沙箱架构：运行时不持密钥、shell 在 Kata QEMU microVM 中且断网
+- 写操作（代用户发消息/建工单/改画布）需线程内批准卡片确认
+- Claw Auth 提供 50+ MCP 集成（GitHub、Notion、BigQuery、Salesforce 等）
 
 ## 适用场景
 
-- 把组织内散落的对话、文档、工单集中为可检索的上下文库
-- 让 agent 在权限约束下搜索、起草、分诊并操作外部系统
-- 团队在实时协作应用中与 agent 共同处理工单与文档
+- 把分散在 Slack、邮件、工单里的组织知识汇成一个可搜索的上下文库
+- 让有权限继承的 agent 在团队线程中做检索、摘要、草拟与工单分诊
+- 用自动化任务做 SLA 跟踪、每日简报与实体抽取
+- 为客服团队搭建带队列与分诊的工单台
 
 ## 场景标签
 
-`AI 助手` `知识库管理` `工作流自动化` · 领域:效率与自动化
+`知识库管理` `聊天机器人` `语义搜索` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Real-time, permission-aware and built for agents.
-> L51: - **Context** — the store at the center: connectors bring in what the org knows, and
+> L24: Around that core sit the org apps — Call · Claw · Agentic Search ·
 > L73: Agents run inside an isolated sandbox with no credentials of their own, reach your context
+> L104: **The gateway holds everything.** `claw-auth` verifies the HMAC-signed webhook from Spaces,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `615e64d3aaff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ea70c965bd9b` · [字段定义](../../DATASET.md)*

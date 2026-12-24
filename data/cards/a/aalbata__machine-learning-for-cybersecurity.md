@@ -1,6 +1,6 @@
 # aalbata/machine-learning-for-cybersecurity
 
-⭐ 27 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aalbata/machine-learning-for-cybersecurity) · [官网](https://aalbata.github.io/machine-learning-for-cybersecurity/) · 个人维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aalbata/machine-learning-for-cybersecurity) · [官网](https://aalbata.github.io/machine-learning-for-cybersecurity/) · 个人维护
 
 **免费的网络安全机器学习课程，含课程、实验与测验**
 

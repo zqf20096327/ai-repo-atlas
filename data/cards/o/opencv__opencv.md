@@ -1,6 +1,6 @@
 # opencv/opencv
 
-⭐ 92,150 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opencv/opencv) · [官网](https://opencv.org) · 组织维护
+⭐ 92,161 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/opencv/opencv) · [官网](https://opencv.org) · 组织维护
 
 **开源计算机视觉库：读取处理图像并生成识别检测结果**
 

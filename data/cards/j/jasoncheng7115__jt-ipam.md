@@ -1,6 +1,6 @@
 # jasoncheng7115/jt-ipam
 
-⭐ 142 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
+⭐ 143 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jasoncheng7115/jt-ipam) · [官网](https://jasoncheng7115.github.io/jt-ipam/) · 组织维护 · 中文 README
 
 **自托管 IPAM：为网络团队集中管理 IP 并集成 DNS/DHCP/监控与本地 LLM**
 

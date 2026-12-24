@@ -1,6 +1,6 @@
 # yangheng95/opencorvus
 
-⭐ 308 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护
+⭐ 308 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护
 
 **多小时长任务的开源多智能体编排运行时与工作台**
 

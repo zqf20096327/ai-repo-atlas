@@ -1,6 +1,6 @@
 # observecraft/observecraft
 
-⭐ 18 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/observecraft/observecraft) · [官网](https://observecraft.com) · 组织维护
+⭐ 19 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/observecraft/observecraft) · [官网](https://observecraft.com) · 组织维护
 
 **自托管可观测性平台：日志、指标、链路、监控告警与 CI 可见性一站管理**
 

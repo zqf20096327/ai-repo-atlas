@@ -1,6 +1,6 @@
 # HyxiaoGe/fusion
 
-⭐ 55 · Python · 推送 2026-11-09 · [GitHub](https://github.com/HyxiaoGe/fusion) · [官网](https://fusion.seanfield.org/) · 个人维护 · 中文 README
+⭐ 53 · Python · 推送 2026-11-09 · [GitHub](https://github.com/HyxiaoGe/fusion) · [官网](https://fusion.seanfield.org/) · 个人维护 · 中文 README
 
 **面向任务执行的 AI 聊天工作台：单 Agent 循环、有据可查**
 

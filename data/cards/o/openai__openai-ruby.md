@@ -1,6 +1,6 @@
 # openai/openai-ruby
 
-⭐ 486 · Ruby · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-ruby) · 组织维护
+⭐ 486 · Ruby · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-ruby) · 组织维护
 
 **OpenAI API 的官方 Ruby SDK，供 Ruby 应用调用**
 

@@ -1,6 +1,6 @@
 # Gourieff/ComfyUI-ReActor
 
-⭐ 1,435 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gourieff/ComfyUI-ReActor) · 个人维护
+⭐ 1,436 · Python · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Gourieff/ComfyUI-ReActor) · 个人维护
 
 **ComfyUI 换脸节点扩展：在图像/视频工作流中执行人脸交换**
 

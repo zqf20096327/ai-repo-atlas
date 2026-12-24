@@ -1,6 +1,6 @@
 # optuna/optunahub
 
-⭐ 67 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/optuna/optunahub) · [官网](https://hub.optuna.org) · 组织维护
+⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/optuna/optunahub) · [官网](https://hub.optuna.org) · 组织维护
 
 **使用与发布 OptunaHub 优化算法包的 Python 客户端库**
 

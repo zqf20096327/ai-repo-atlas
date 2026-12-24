@@ -1,6 +1,6 @@
 # mathcodes/contentfordevelopers
 
-⭐ 34 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/mathcodes/contentfordevelopers) · [官网](https://www.contentfordevelopers.com) · 个人维护
+⭐ 34 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mathcodes/contentfordevelopers) · [官网](https://www.contentfordevelopers.com) · 个人维护
 
 **面向开发者的 LeetCode 题解学习资料协作仓库**
 

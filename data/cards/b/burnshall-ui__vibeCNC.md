@@ -1,6 +1,6 @@
 # burnshall-ui/vibeCNC
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/burnshall-ui/vibeCNC) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/burnshall-ui/vibeCNC) · 个人维护
 
 **给机加工人员的 Fanuc 风格 CNC 车床模拟器，附 AI G 代码辅助**
 

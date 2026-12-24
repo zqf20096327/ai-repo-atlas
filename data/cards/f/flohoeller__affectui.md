@@ -1,6 +1,6 @@
 # flohoeller/affectui
 
-⭐ 2,206 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
+⭐ 2,321 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flohoeller/affectui) · [官网](https://www.affectui.com) · 个人维护
 
 **为 AI agent 应用提供的 React UI 组件库**
 

@@ -1,6 +1,6 @@
 # mythgramx/mythopus
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mythgramx/mythopus) · [官网](https://mythgramx.github.io/mythopus/) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mythgramx/mythopus) · [官网](https://mythgramx.github.io/mythopus/) · 个人维护
 
 **本机运行的通用 AI 代理：读写文件、执行命令、完成任意任务**
 

@@ -1,6 +1,6 @@
 # zellige-ai/basinkv
 
-⭐ 245 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
+⭐ 246 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/zellige-ai/basinkv) · [官网](https://zellige.ai) · 组织维护
 
 **给 llama.cpp/SGLang/vLLM 提供有限显存下的稀疏 KV cache 卸载服务**
 

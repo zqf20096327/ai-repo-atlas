@@ -1,6 +1,6 @@
 # feenlace/mcp-1c
 
-⭐ 284 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 组织维护 · 中文 README
+⭐ 284 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/feenlace/mcp-1c) · [官网](https://feenlace.ru) · 组织维护 · 中文 README
 
 **把 AI 助手接入 1С:Enterprise 数据库或配置导出的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # yannelli/pi-rust
 
-⭐ 91 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
+⭐ 96 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yannelli/pi-rust) · [官网](https://pi-rust.com/) · 个人维护
 
 **pi 编码代理 harness 的 Rust 移植版，与上游 1:1 兼容**
 

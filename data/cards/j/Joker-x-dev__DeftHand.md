@@ -1,6 +1,6 @@
 # Joker-x-dev/DeftHand
 
-⭐ 245 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Joker-x-dev/DeftHand) · [官网](https://hand.jokerxdev.com) · 个人维护 · 中文 README
+⭐ 271 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Joker-x-dev/DeftHand) · [官网](https://hand.jokerxdev.com) · 个人维护 · 中文 README
 
 **让 AI 按自然语言目标操作 Android 手机的通用手机 Agent**
 

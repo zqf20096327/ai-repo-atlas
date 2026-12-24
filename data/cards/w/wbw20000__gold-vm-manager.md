@@ -1,6 +1,6 @@
 # wbw20000/gold-vm-manager
 
-⭐ 18 · Python · 推送 2026-12-23 · [GitHub](https://github.com/wbw20000/gold-vm-manager) · [官网](https://goldvmmanager.com) · 个人维护 · 中文 README
+⭐ 18 · Python · 推送 2026-12-24 · [GitHub](https://github.com/wbw20000/gold-vm-manager) · [官网](https://goldvmmanager.com) · 个人维护 · 中文 README
 
 **为 AI 编程 agent 提供隔离 Debian/macOS 虚拟机的管理器**
 

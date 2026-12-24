@@ -1,6 +1,6 @@
 # HydroRoll-Team/DropOut
 
-⭐ 22 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/HydroRoll-Team/DropOut) · [官网](https://dropout.hydroroll.team) · 组织维护 · 中文 README
+⭐ 22 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/HydroRoll-Team/DropOut) · [官网](https://dropout.hydroroll.team) · 组织维护 · 中文 README
 
 **用 Rust/Tauri 打造的可复现 Minecraft 启动器，含可选 AI 助手**
 

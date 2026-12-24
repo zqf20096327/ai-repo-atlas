@@ -1,6 +1,6 @@
 # Lutiancheng1/gemini-webapi-proxy
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Lutiancheng1/gemini-webapi-proxy) · [官网](https://github.com/Lutiancheng1/gemini-webapi-proxy/tree/main/docs) · 个人维护 · 中文 README
+⭐ 17 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Lutiancheng1/gemini-webapi-proxy) · [官网](https://github.com/Lutiancheng1/gemini-webapi-proxy/tree/main/docs) · 个人维护 · 中文 README
 
 **把 Gemini 网页登录转成 OpenAI 兼容接口的代理网关**
 

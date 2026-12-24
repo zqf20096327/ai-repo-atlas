@@ -1,6 +1,6 @@
 # yassineAbou/LLMS
 
-⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/yassineAbou/LLMS) · 个人维护
+⭐ 70 · Kotlin · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/yassineAbou/LLMS) · 个人维护
 
 **跨平台 AI 文本与图像生成应用，供用户选用开源模型**
 

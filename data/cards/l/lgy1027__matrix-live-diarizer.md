@@ -1,6 +1,6 @@
 # lgy1027/matrix-live-diarizer
 
-⭐ 127 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/lgy1027/matrix-live-diarizer) · 个人维护 · 中文 README
+⭐ 127 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lgy1027/matrix-live-diarizer) · 个人维护 · 中文 README
 
 **本机优先的会议转写工具：音频不出本机完成分离与纪要**
 

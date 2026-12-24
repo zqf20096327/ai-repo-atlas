@@ -1,6 +1,6 @@
 # google/adk-java
 
-⭐ 1,830 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/adk-java) · [官网](https://google.github.io/adk-docs/) · 组织维护
+⭐ 1,835 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/google/adk-java) · [官网](https://google.github.io/adk-docs/) · 组织维护
 
 **面向 Java 开发者的 AI Agent 构建工具包**
 

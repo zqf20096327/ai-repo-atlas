@@ -1,6 +1,6 @@
 # h3nock/scriptify
 
-⭐ 13 · Python · 推送 2026-12-01 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
+⭐ 13 · Python · 推送 2026-12-24 · [GitHub](https://github.com/h3nock/scriptify) · [官网](https://scriptify.h3nok.dev/) · 个人维护
 
 **基于 LSTM+attention 的手写合成端到端项目：训练到部署**
 

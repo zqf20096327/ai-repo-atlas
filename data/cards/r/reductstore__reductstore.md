@@ -1,6 +1,6 @@
 # reductstore/reductstore
 
-⭐ 594 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/reductstore/reductstore) · [官网](https://www.reduct.store) · 组织维护
+⭐ 593 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/reductstore/reductstore) · [官网](https://www.reduct.store) · 组织维护
 
 **面向机器人与工业 IoT 的按时间索引的对象存储**
 

@@ -1,6 +1,6 @@
 # EmilLindfors/mcp
 
-⭐ 18 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EmilLindfors/mcp) · [官网](https://crates.io/crates/mcp_rs) · 个人维护
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EmilLindfors/mcp) · [官网](https://crates.io/crates/mcp_rs) · 个人维护
 
 **面向微控制器的 Rust MCP 协议实现栈**
 

@@ -1,6 +1,6 @@
 # MICS-Lab/thunder
 
-⭐ 50 · Python · CC-BY-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/MICS-Lab/thunder) · [官网](https://mics-lab.github.io/thunder/) · 组织维护
+⭐ 51 · Python · CC-BY-4.0 · 推送 2026-12-02 · [GitHub](https://github.com/MICS-Lab/thunder) · [官网](https://mics-lab.github.io/thunder/) · 组织维护
 
 **病理基础模型评测基准：23个模型在16个数据集上比较**
 

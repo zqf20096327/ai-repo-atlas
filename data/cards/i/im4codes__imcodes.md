@@ -1,10 +1,10 @@
 # im4codes/imcodes
 
-⭐ 898 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
+⭐ 901 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
 
-**自托管 AI 工作台：统一编排多厂商智能体与远程机器**
+**自托管 AI Agent IM 工作台：统一指挥多机多模型编码代理**
 
-自托管（BSL 1.1 源可用）的 AI 工作台，把多个 AI 编码智能体、受控计算机与团队文档放在同一实时协作环境中。核心机制：旗舰 Brain 将目标分解为依赖性 Brief 与清单，向跨厂商执行池分发独立的 Executor×Auditor 对，以结构化 PASS/REWORK 收敛；NAT 后设备可注册为受控节点，配合内置 4K 远程桌面与约 $15 AIKVMbox 实现 BIOS 级控制。提供 Web、桌面安装包与移动端。声明为个人开发项目，无保修与 SLA。
+面向同时管理 5-10 个并行项目、跨多台机器运行的工程师，将 AI 编码代理会话统一到 Discord 风格的 IM 界面。机制包括：跨机器同步的 problem→solution 结构化记忆（本地嵌入+pgvector）、18+ CLI/SDK 传输通道、7 天配额自动均衡与故障转移、跨厂商 Executor×Auditor 隔离评审循环。源码可得许可为 BSL 1.1，推荐自托管，共享实例仅用于评估。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 跨厂商执行池：多模型互相校验，速率受限时在池内切换
-- Executor×Auditor 分屏与结构化 PASS/REWORK 收敛机制
-- NAT 后机器无需公网 IP/VPN 即可成为 AI 操作节点
-- ~$15 AIKVMbox 参考硬件实现 BIOS 级 IP-KVM 控制
+- 跨窗口/项目/服务器/供应商的结构化记忆召回卡（pgvector+本地嵌入）
+- 跨 18+ SDK/CLI 传输的 7 天配额均衡与执行池故障转移
+- Executor×Auditor 跨厂商隔离评审与共享资源锁
+- Behind-NAT 受控节点接入，浏览器内 4K 远程桌面与 OS UI 树自动化
 
 ## 适用场景
 
-- 同时指挥多个 AI 编码智能体协作完成复杂任务
-- 在外出时通过手机/手表继续监控和推进智能体工作
-- 把家里的机器变成可被 AI 操作的远程节点
-- 团队实时协作编辑文档与共享开发机器
+- 在统一界面管理多台机器上并行的 AI 编码代理会话
+- 用跨厂商评审对避免同一 AI 自查自改
+- 从手机/手表远程监控和指挥家中或机房的开发机
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: IM.codes unifies your AI agents, computers, and team documents in one real-time workbench. **Self-hosted, source-av
-> L19: |**Task Pairs & Cross-Vendor Execution Pool (`Pair`)**|Flagship Brain decomposes goals into dependent Briefs & chec
+> L11: IM.codes is a self-hosted, source-available (BSL 1.1), zero-lock-in **AI Agent IM** workbench built as a daily driv
+> L25: ### 3. Isolated servers, agents, and uneven weekly quotas
+> L83: ## Self-Host
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `45e2c31eb373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `188b9913c477` · [字段定义](../../DATASET.md)*

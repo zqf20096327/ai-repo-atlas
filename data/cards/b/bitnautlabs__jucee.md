@@ -1,6 +1,6 @@
 # bitnautlabs/jucee
 
-⭐ 12 · C · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/bitnautlabs/jucee) · [官网](https://jucee.ai) · 组织维护
+⭐ 13 · C · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bitnautlabs/jucee) · [官网](https://jucee.ai) · 组织维护
 
 **在单台或多台 Apple Silicon Mac 上运行大型本地开源模型的应用**
 

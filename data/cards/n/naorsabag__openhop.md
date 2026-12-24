@@ -1,6 +1,6 @@
 # naorsabag/openhop
 
-⭐ 52 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/naorsabag/openhop) · [官网](https://naorsabag.github.io/openhop/) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/naorsabag/openhop) · [官网](https://naorsabag.github.io/openhop/) · 个人维护
 
 **让 AI agent 生成交互式数据流图的技能与本地渲染工具**
 

@@ -1,6 +1,6 @@
 # chenshi723/hachineo
 
-⭐ 21 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
 **把 Android 手机变成本地 AI 编码工作站的应用**
 
@@ -11,7 +11,7 @@ HachiNeo 是一个原生 Android 应用，在设备上运行官方未修改的 A
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

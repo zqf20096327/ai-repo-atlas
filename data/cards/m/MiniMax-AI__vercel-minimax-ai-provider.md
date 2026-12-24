@@ -1,6 +1,6 @@
 # MiniMax-AI/vercel-minimax-ai-provider
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/MiniMax-AI/vercel-minimax-ai-provider) · [官网](https://platform.minimax.io/docs/guides/models-intro) · 组织维护 · 中文 README
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/MiniMax-AI/vercel-minimax-ai-provider) · [官网](https://platform.minimax.io/docs/guides/models-intro) · 组织维护 · 中文 README
 
 **为 Vercel AI SDK 接入 MiniMax 平台模型的社区 Provider**
 

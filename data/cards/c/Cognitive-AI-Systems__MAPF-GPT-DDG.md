@@ -1,6 +1,6 @@
 # Cognitive-AI-Systems/MAPF-GPT-DDG
 
-⭐ 67 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Cognitive-AI-Systems/MAPF-GPT-DDG) · [官网](https://sites.google.com/view/mapf-gpt-ddg) · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-02-21 · [GitHub](https://github.com/Cognitive-AI-Systems/MAPF-GPT-DDG) · [官网](https://sites.google.com/view/mapf-gpt-ddg) · 组织维护
 
 **基于模仿学习的去中心化多智能体路径规划求解器（IROS-2025）**
 

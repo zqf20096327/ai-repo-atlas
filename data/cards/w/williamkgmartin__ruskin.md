@@ -1,6 +1,6 @@
 # williamkgmartin/ruskin
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/williamkgmartin/ruskin) · [官网](https://pypi.org/project/ruskin/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/williamkgmartin/ruskin) · [官网](https://pypi.org/project/ruskin/) · 个人维护
 
 **在 8GB GPU 上直接从 GGUF 微调 35B–397B MoE 大模型的 QLoRA 训练器**
 

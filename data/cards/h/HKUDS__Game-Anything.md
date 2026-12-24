@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 9,142 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 9,286 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的知识变成可玩浏览器游戏的教育工具**
+**把想学的内容用 AI 生成为可玩的浏览器游戏**
 
-Game-Anything 提供一个 CLI 脚手架：运行 npx init 建立项目后，由用户的编码 agent 按描述生成可在浏览器运行的互动学习游戏，内置 Native/Guided 两种生成模式、游戏验证与回放测试工具（ga verify/ga arena/ga shots），并配套 GameHub 资产库与 22 个示例游戏。要求 Node.js 20.10+ 与 Python 3.10+，安装器自动配置 Chromium、隔离 Python 环境与 FFmpeg。
+Game-Anything 提供 npx 一键初始化的脚手架，用户用自然语言描述想学的知识，由编码 agent 借助 38 个专项 Skills、原生 MCP 工具与 GameHub 资产库生成可玩的浏览器游戏，支持 Native 与 Guided 两种构建模式。配套本地试玩链接、bug 复现回放、平衡性调参等测试工具，并内置 22 个覆盖数学、物理、法律等学科的教育游戏，附 PettingZoo/VecEnv 强化学习环境接口。要求 Node.js 20.10+ 与 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Game-Anything 提供一个 CLI 脚手架：运行 npx init 建立项目后，由
 
 ## 能力要点
 
-- 一句话描述经编码 agent 生成可玩浏览器游戏，支持 Native/Guided 双模式
-- 38 个专用 Skills 与原生 MCP 工具构成游戏生成 harness
-- 30 个可编辑游戏组件、Three.js 3D 场景与 84 个离线资产
-- 提供 ga verify/ga arena/ga shots 等验证、回放与评测 CLI
+- 一句描述生成为可玩游戏，支持 Native/Guided 双模式
+- 38 个专项 Skills 统一技能库与原生 MCP 工具
+- GameHub 提供 22 个教育游戏与 20 个可改 Canvas 场景资产
+- PettingZoo 并行游戏与 VecEnv 强化学习环境支持
 
 ## 适用场景
 
-- 把算法、乐理、法学等概念做成互动游戏来学习
-- 让编码 agent 生成并自动验证一个新游戏
-- 从 GameHub 资产库改编现有游戏场景与组件
-- 用 PettingZoo/VecEnv 环境做 agent 策略评测
+- 把算法、乐理等知识点变成互动游戏来学习
+- 让编码 agent 帮我搭建并试玩一个教育小游戏
+- 在 GameHub 上浏览和改编社区游戏素材
+- 给 agent 搭建带评分的强化学习游戏环境
 
 ## 场景标签
 
-`代码生成` `模型评测` · 领域:编码与开发
+`代码生成` `强化学习` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7:  npx --yes game-anything@latest init
-> L76: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creation
-> L112:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new 
+> L9:  Turn anything you want to learn into an interactive game—with AI.
+> L84: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creation
+> L116: - **2026-12-14** 🎮 **[Five new games on GameHub][gamehub]** bring the collection to **21**. Fly through twelve pai
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `e99ad4a28f2b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d2c2690a7119` · [字段定义](../../DATASET.md)*

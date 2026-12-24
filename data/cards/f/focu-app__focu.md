@@ -1,6 +1,6 @@
 # focu-app/focu
 
-⭐ 97 · TypeScript · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/focu-app/focu) · [官网](https://focu.app) · 组织维护
+⭐ 98 · TypeScript · AGPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/focu-app/focu) · [官网](https://focu.app) · 组织维护
 
 **macOS 端本地 AI 正念生产力应用（待办/日记/反思）**
 

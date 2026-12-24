@@ -1,6 +1,6 @@
 # IgnazioDS/Substak-MCP
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/Substak-MCP) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IgnazioDS/Substak-MCP) · 个人维护
 
 **让 Claude/Cursor 等 AI 客户端管理 Substack 的 MCP 服务器**
 

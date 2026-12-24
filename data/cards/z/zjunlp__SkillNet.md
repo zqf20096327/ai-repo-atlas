@@ -1,6 +1,6 @@
 # zjunlp/SkillNet
 
-⭐ 1,489 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zjunlp/SkillNet) · [官网](http://skillnet.openkg.cn/) · 组织维护 · 中文 README
+⭐ 1,509 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zjunlp/SkillNet) · [官网](http://skillnet.openkg.cn/) · 组织维护 · 中文 README
 
 **50万+ agent 技能开放目录，附 Python SDK 与 CLI 管理工具**
 

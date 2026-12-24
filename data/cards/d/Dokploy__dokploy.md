@@ -1,6 +1,6 @@
 # Dokploy/dokploy
 
-⭐ 39,175 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dokploy/dokploy) · [官网](https://dokploy.com/) · 组织维护
+⭐ 39,188 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Dokploy/dokploy) · [官网](https://dokploy.com/) · 组织维护
 
 **自托管 PaaS：为团队与 AI Agent 部署应用、数据库和服务器**
 

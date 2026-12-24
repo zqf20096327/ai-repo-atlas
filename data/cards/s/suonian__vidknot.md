@@ -1,6 +1,6 @@
 # suonian/vidknot
 
-⭐ 34 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/suonian/vidknot) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/suonian/vidknot) · 个人维护 · 中文 README
 
 **从 11+ 自媒体平台视频生成结构化笔记并同步知识库的工具**
 

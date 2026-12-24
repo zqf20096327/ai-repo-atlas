@@ -1,6 +1,6 @@
 # for-real-labs/brickbuilder-ai
 
-⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
 **面向乐高爱好者的文/图生成可搭建乐高模型的 AI Agent 应用**
 

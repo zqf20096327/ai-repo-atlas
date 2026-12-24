@@ -1,6 +1,6 @@
 # ljchang/mecha
 
-⭐ 11 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ljchang/mecha) · [官网](https://docs.mecha-factory.ai) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ljchang/mecha) · [官网](https://docs.mecha-factory.ai) · 个人维护
 
 **面向本地开源模型的个人助理 agent 运行框架**
 

@@ -1,10 +1,10 @@
 # huggingface/Repo2RLEnv
 
-⭐ 907 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
+⭐ 909 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/huggingface/Repo2RLEnv) · [官网](https://huggingface.github.io/Repo2RLEnv/) · 组织维护
 
-**把代码仓库转成可验证 RL 环境的任务生成工具**
+**为 coding agent 把代码仓库转成可验证的 RL 环境任务**
 
-将仓库、PR、agent 轨迹和任务种子转换为 Harbor 格式任务，每个任务含指令、起始环境、验证器与参考方案；内置 pr_diff、pr_runtime、Tasksmith 等多条流水线与一批研究配方。生成后可校验任务质量并按 unverified/verified 等标签分级，任务可发布到 Hugging Face Hub 数据集。需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker，PR-diff 评分需模型裁判 API key。
+将仓库、Pull Request、agent 轨迹与任务种子转换为 Harbor 格式任务，每个任务包含指令、起始环境、验证器与参考解；本工具负责生成与审查任务，Harbor 负责在其上运行 agent。提供 pr_diff、pr_runtime、Tasksmith 及多项研究配方等流水线，任务质量通过统一标签（unverified/verified/needs_repair/blocked）标注，可发布到 Hugging Face Hub 的数据集集合。使用需 Python 3.12+ 与 GitHub CLI；执行任务需 Docker，PR-diff 评分需要模型裁判（API key）。默认开启使用量上报，可用环境变量关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多条任务生成流水线：pr_diff、pr_runtime、cve_patches、trajectory_to_env 等
-- Tasksmith 用 LangGraph 驱动 agent 自动设计任务与验证器
-- 任务带 unverified/verified/needs_repair/blocked 统一标签与质量审查流程
-- 支持通过 HF Jobs 远程构建并发布私有任务数据集
+- 多种输入源（仓库/PR/轨迹/种子）转 Harbor 任务，含指令、环境、验证器与参考解
+- 内置 SWE-smith、R2E-Gym、Tasksmith 等多项流水线配方，实现均在本仓库内
+- 任务带 unverified/verified/needs_repair/blocked 统一质量标签
+- 支持 Hugging Face Jobs 远程构建与任务发布到 Hub
 
 ## 适用场景
 
-- 为自己的代码库批量生成可训练/评测的 coding agent 任务
-- 复现 SWE-smith、R2E-Gym 等研究配方构建 RL 环境
-- 把生成任务发布为 Hub 数据集供他人训练评测
+- 把 merged PR 转成可训练/评测的 coding agent 任务
+- 基于录制的 agent 会话构建轨迹来源的环境任务
+- 发布私有 RL 环境数据集到 Hugging Face Hub
+- 用 Tasksmith 批量生成并审查任务环境
 
 ## 场景标签
 
-`强化学习` `模型评测` · 领域:评测与运维
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L21: Repo2RLEnv turns repositories, pull requests, agent trajectories and task seeds into
 > L24: Repo2RLEnv generates and reviews the tasks; Harbor runs agents against them.
-> L95: Native generation uses local Docker when it executes code. Tasksmith and research
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `cb337cf3cf1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9694c15c949f` · [字段定义](../../DATASET.md)*

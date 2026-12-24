@@ -1,6 +1,6 @@
 # sailry/sailry-code
 
-⭐ 25 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sailry/sailry-code) · [官网](https://sailry.dev) · 组织维护 · 中文 README
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sailry/sailry-code) · [官网](https://sailry.dev) · 组织维护 · 中文 README
 
 **面向开发者的纯 Go 原生 AI 编码工作站与多 Bot 团队桌面**
 

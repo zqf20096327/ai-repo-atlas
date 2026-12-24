@@ -1,6 +1,6 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
 
 **面向创作者的 小说转漫画 生产 Agent，无需 GPU**
 

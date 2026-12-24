@@ -1,6 +1,6 @@
 # JuliaAI/MLFlowClient.jl
 
-⭐ 59 · Julia · MIT · 推送 2026-07-13 · [GitHub](https://github.com/JuliaAI/MLFlowClient.jl) · [官网](https://juliaai.github.io/MLFlowClient.jl/) · 组织维护
+⭐ 59 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JuliaAI/MLFlowClient.jl) · [官网](https://juliaai.github.io/MLFlowClient.jl/) · 组织维护
 
 **Julia 语言的 MLflow 客户端：实验追踪与模型管理**
 

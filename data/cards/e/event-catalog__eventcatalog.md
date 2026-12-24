@@ -1,6 +1,6 @@
 # event-catalog/eventcatalog
 
-⭐ 3,034 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/event-catalog/eventcatalog) · [官网](https://eventcatalog.dev) · 组织维护
+⭐ 3,035 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/event-catalog/eventcatalog) · [官网](https://eventcatalog.dev) · 组织维护
 
 **为工程团队与 AI agent 编目软件架构的文档工具**
 

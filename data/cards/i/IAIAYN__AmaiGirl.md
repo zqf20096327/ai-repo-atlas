@@ -1,6 +1,6 @@
 # IAIAYN/AmaiGirl
 
-⭐ 24 · C++ · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/IAIAYN/AmaiGirl) · 个人维护 · 中文 README
+⭐ 25 · C++ · Apache-2.0 · 推送 2026-04-16 · [GitHub](https://github.com/IAIAYN/AmaiGirl) · 个人维护 · 中文 README
 
 **跨平台原生 AI 桌面助手：Live2D 角色陪伴与 OpenAI 兼容对话/TTS**
 

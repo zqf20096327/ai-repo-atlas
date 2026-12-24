@@ -1,6 +1,6 @@
 # helasaoudi/llm-inspector
 
-⭐ 76 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/helasaoudi/llm-inspector) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/helasaoudi/llm-inspector) · 个人维护
 
 **LLM 推理进程的 GPU 显存分解与量化收益测算工具**
 

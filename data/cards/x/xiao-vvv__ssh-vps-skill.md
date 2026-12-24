@@ -1,6 +1,6 @@
 # xiao-vvv/ssh-vps-skill
 
-⭐ 24 · Shell · MIT · 推送 2026-06-23 · [GitHub](https://github.com/xiao-vvv/ssh-vps-skill) · 个人维护 · 中文 README
+⭐ 25 · Shell · MIT · 推送 2026-06-23 · [GitHub](https://github.com/xiao-vvv/ssh-vps-skill) · 个人维护 · 中文 README
 
 **给 AI agent 用的 VPS SSH 管理技能：密钥统一、别名管理、批量探活**
 

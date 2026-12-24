@@ -1,6 +1,6 @@
 # Ak-cybe/soc-roadmap-2026-27
 
-⭐ 304 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
+⭐ 305 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ak-cybe/soc-roadmap-2026-27) · 个人维护
 
 **SOC 分析师求职路线图：600 小时课程与 20 个实操项目清单**
 

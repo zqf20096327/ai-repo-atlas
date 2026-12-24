@@ -1,6 +1,6 @@
 # microsoft/pp-mcp
 
-⭐ 61 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/pp-mcp) · [官网](https://aka.ms/pp-mcp) · 组织维护
+⭐ 61 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/pp-mcp) · [官网](https://aka.ms/pp-mcp) · 组织维护
 
 **微软 Power Platform 的 MCP 实验与示例集合**
 

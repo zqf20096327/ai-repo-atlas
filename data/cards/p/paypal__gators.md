@@ -1,6 +1,6 @@
 # paypal/gators
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/paypal/gators) · [官网](https://paypal.github.io/gators/) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/paypal/gators) · [官网](https://paypal.github.io/gators/) · 组织维护
 
 **基于 Polars 的 Python 数据预处理与特征工程库（131 个 sklearn 风格转换器）**
 

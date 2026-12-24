@@ -1,6 +1,6 @@
 # HhhBZzz/SpringClaw
 
-⭐ 16 · Java · MIT · 推送 2026-11-09 · [GitHub](https://github.com/HhhBZzz/SpringClaw) · [官网](https://spring-claw.vercel.app) · 个人维护 · 中文 README
+⭐ 16 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HhhBZzz/SpringClaw) · [官网](https://spring-claw.vercel.app) · 个人维护 · 中文 README
 
 **可视化 Java Agent 运行时：7 种范式可切换，执行全程可观测**
 

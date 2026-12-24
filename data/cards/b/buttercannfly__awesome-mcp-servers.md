@@ -1,6 +1,6 @@
 # buttercannfly/awesome-mcp-servers
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/buttercannfly/awesome-mcp-servers) · [官网](https://buttercannfly.github.io/awesome/mcp-servers/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/buttercannfly/awesome-mcp-servers) · [官网](https://buttercannfly.github.io/awesome/mcp-servers/) · 个人维护
 
 **MCP 服务器/客户端/网关/SDK 的 AI-first 策展目录**
 

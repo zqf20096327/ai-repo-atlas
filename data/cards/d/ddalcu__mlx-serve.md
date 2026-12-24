@@ -1,6 +1,6 @@
 # ddalcu/mlx-serve
 
-⭐ 2,961 · Zig · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
+⭐ 2,974 · Zig · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ddalcu/mlx-serve) · [官网](https://mlxserve.com/) · 个人维护
 
 **Mac 本地 LLM 与媒体推理服务器，兼容 OpenAI/Anthropic/Ollama API**
 

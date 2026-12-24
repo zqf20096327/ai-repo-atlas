@@ -1,6 +1,6 @@
 # ftooling/fcode
 
-⭐ 349 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
+⭐ 353 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
 **本地优先的 Rust 编码代理 harness：CLI/TUI/桌面统一引擎**
 

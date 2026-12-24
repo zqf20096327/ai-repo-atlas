@@ -1,6 +1,6 @@
 # get-mcp-ads/meta-ads-mcp-server
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/get-mcp-ads/meta-ads-mcp-server) · [官网](https://www.getmcpads.com/tools/meta-ads) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 MCP 客户端的 Meta 广告账户查询与修改工具服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

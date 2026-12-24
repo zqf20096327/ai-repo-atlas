@@ -1,6 +1,6 @@
 # BigCactusLabs/dead-letter
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/BigCactusLabs/dead-letter) · [官网](https://pypi.org/project/dead-letter/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/BigCactusLabs/dead-letter) · [官网](https://pypi.org/project/dead-letter/) · 组织维护
 
 **将 .eml/.mbox 邮件（含 Gmail Takeout）转为 LLM 就绪 Markdown 的转换器**
 

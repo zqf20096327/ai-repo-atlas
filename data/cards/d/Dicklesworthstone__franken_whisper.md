@@ -1,6 +1,6 @@
 # Dicklesworthstone/franken_whisper
 
-⭐ 100 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
+⭐ 101 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
 **给 agent 用的纯 Rust Whisper 转写栈：统一接口+多后端路由**
 

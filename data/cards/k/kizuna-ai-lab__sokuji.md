@@ -1,10 +1,10 @@
 # kizuna-ai-lab/sokuji
 
-⭐ 1,603 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kizuna-ai-lab/sokuji) · [官网](https://sokuji.kizuna.ai) · 组织维护
+⭐ 1,605 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kizuna-ai-lab/sokuji) · [官网](https://sokuji.kizuna.ai) · 组织维护 · 中文 README
 
-**为双语会议提供实时双向语音翻译的桌面与浏览器应用**
+**双语会议实时双向语音翻译应用：桌面端与浏览器扩展**
 
-Sokuji 是跨平台实时语音翻译应用，提供桌面版（Electron）与浏览器扩展两种形态。核心机制：自动检测说话语言并在两种语言间双向翻译，同时采集麦克风与系统音频，输出实时字幕与翻译后语音（虚拟麦克风路由）。支持本地推理（WASM/WebGPU 上运行 ASR→翻译→TTS，离线无需 API key）与 8 个云服务商接入。桌面版覆盖 Windows/macOS/Linux 安装包，也可从源码构建。
+Kizuna AI Lab 开发的跨平台实时语音翻译工具，自动检测说话语言并在两个语言方向间实时互译。支持本地推理路径：ASR→翻译→TTS 全部在设备上运行（WASM/WebGPU），无需 API key、可完全离线；也可接入 OpenAI、Gemini、Palabra.ai、Soniox 等云服务商。桌面版提供 Windows/macOS/Linux 安装包，浏览器扩展可接入 Zoom、Meet、Teams 等网页会议平台，并支持虚拟麦克风路由与 AI 降噪。许可证为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Sokuji 是跨平台实时语音翻译应用，提供桌面版（Electron）与�
 
 ## 能力要点
 
-- 自动检测语言的双向实时翻译（Soniox two-way 模式，60+ 语言）
-- 本地推理：44 ASR + 75 翻译 + 137 TTS 模型，完全离线、无需 API key、无需 GPU
-- 支持 OpenAI、Gemini、Palabra.ai、Doubao、Soniox 等云服务商及任意 OpenAI 兼容端点
-- 虚拟麦克风将翻译音频路由至 Zoom、Meet、Teams 等任意应用
+- 自动检测说话语言的双向实时翻译（Soniox two-way 模式，60+ 语言/3,600+ 语言对）
+- 本地推理含 44 个 ASR、75 个翻译、137 个 TTS 模型，无需 API key 与网络
+- 虚拟麦克风与系统音频捕获，翻译音频可路由到任意应用
+- 30 种语言的本地化界面与 Simple/Advanced 双模式
 
 ## 适用场景
 
 - 双语会议中让双方各自听到母语翻译
-- 无网络环境下离线进行语音翻译
-- 直播或录屏时为观众提供实时翻译字幕
-- 在浏览器内的会议平台中直接使用翻译
+- 在 Zoom/Meet/Teams 网页会议中直接使用翻译字幕
+- 无网络或注重隐私的场景下离线运行语音翻译
+- 直播/录制时通过虚拟麦克风输出翻译语音
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ Sokuji 是跨平台实时语音翻译应用，提供桌面版（Electron）与�
 ## 证据(README 行号)
 
 > L25: Sokuji is a cross-platform live speech translation app for desktop and browser. It supports **Local Inference** — o
-> L98: Two people, two languages, one conversation. Sokuji auto-detects which
-> L113: ### Local Inference (Edge AI)
+> L109: > Powered by Soniox two-way mode — 60+ languages, 3,600+ language pairs.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `f47d1c9dbe66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d361f2a1bd80` · [字段定义](../../DATASET.md)*

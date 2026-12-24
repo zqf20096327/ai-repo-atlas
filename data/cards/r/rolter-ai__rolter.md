@@ -1,6 +1,6 @@
 # rolter-ai/rolter
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rolter-ai/rolter) · [官网](https://rolter-ai.github.io/rolter/) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rolter-ai/rolter) · [官网](https://rolter-ai.github.io/rolter/) · 组织维护
 
 **Rust 编写的 OpenAI/Anthropic 兼容 AI 网关与负载均衡器**
 

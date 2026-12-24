@@ -1,6 +1,6 @@
 # cv-cat/LarkAgentX
 
-⭐ 425 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/cv-cat/LarkAgentX) · [官网](https://larkagentx.cvcat.site) · 个人维护 · 中文 README
+⭐ 437 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/cv-cat/LarkAgentX) · [官网](https://larkagentx.cvcat.site) · 个人维护 · 中文 README
 
 **让飞书账号直连本地 coding agent 的消息桥**
 

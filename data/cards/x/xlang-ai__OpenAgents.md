@@ -1,6 +1,6 @@
 # xlang-ai/OpenAgents
 
-⭐ 4,868 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/xlang-ai/OpenAgents) · [官网](https://arxiv.org/abs/2310.10634) · 组织维护
+⭐ 4,867 · Python · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/xlang-ai/OpenAgents) · [官网](https://arxiv.org/abs/2310.10634) · 组织维护
 
 **面向普通用户的语言 Agent 开放平台：数据分析/插件/浏览网页三类 Agent**
 

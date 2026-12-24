@@ -1,6 +1,6 @@
 # oblien/openship
 
-⭐ 15,631 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/oblien/openship) · [官网](https://openship.io) · 组织维护
+⭐ 15,651 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/oblien/openship) · [官网](https://openship.io) · 组织维护
 
 **自托管部署平台：仓库一键构建、部署、路由与 TLS**
 

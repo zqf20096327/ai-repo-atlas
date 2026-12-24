@@ -1,6 +1,6 @@
 # xiaopeng66/magpie-model-lab
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaopeng66/magpie-model-lab) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaopeng66/magpie-model-lab) · 个人维护 · 中文 README
 
 **Magpie 插件：多维度评测与对比已配置的 LLM 模型**
 

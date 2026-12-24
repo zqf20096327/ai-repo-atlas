@@ -1,6 +1,6 @@
 # DeHor-Labs/mcp-fiscal-brasil
 
-⭐ 472 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · [官网](https://fiscal.dehor.dev) · 组织维护
+⭐ 475 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DeHor-Labs/mcp-fiscal-brasil) · [官网](https://fiscal.dehor.dev) · 组织维护
 
 **面向 AI 助手的巴西税务数据 MCP 服务器（44 个工具）**
 

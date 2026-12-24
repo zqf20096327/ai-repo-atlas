@@ -1,6 +1,6 @@
 # CognitiveAISystems/RATE
 
-⭐ 26 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CognitiveAISystems/RATE) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/CognitiveAISystems/RATE) · 组织维护
 
 **带记忆机制的离线强化学习智能体官方实现（ICLR 2026）**
 

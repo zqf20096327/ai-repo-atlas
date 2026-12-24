@@ -1,6 +1,6 @@
 # nouverse/nouride
 
-⭐ 138 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护 · 中文 README
+⭐ 138 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nouverse/nouride) · [官网](https://nouride.com) · 组织维护 · 中文 README
 
 **在小盒子/迷你服务器上运行多 agent 的单进程 AI 守护程序**
 

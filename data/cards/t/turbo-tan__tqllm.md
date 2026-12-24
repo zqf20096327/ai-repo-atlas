@@ -1,6 +1,6 @@
 # turbo-tan/tqllm
 
-⭐ 226 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
+⭐ 227 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/turbo-tan/tqllm) · [官网](https://tqllm.com) · 个人维护
 
 **在自有 GPU 上本地运行大模型的 C++ 推理引擎**
 

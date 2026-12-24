@@ -1,6 +1,6 @@
 # modu-ai/moai-adk
 
-⭐ 1,283 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modu-ai/moai-adk) · [官网](https://adk.mo.ai.kr) · 组织维护
+⭐ 1,282 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/modu-ai/moai-adk) · [官网](https://adk.mo.ai.kr) · 组织维护
 
 **在 Claude Code 内运行计划→实现→验证→独立评审工作流的开发套件**
 

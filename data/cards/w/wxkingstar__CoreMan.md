@@ -1,6 +1,6 @@
 # wxkingstar/CoreMan
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wxkingstar/CoreMan) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wxkingstar/CoreMan) · 个人维护 · 中文 README
 
 **自托管 AI 员工平台：让团队在飞书/企微里指挥 AI 编程助手干活**
 

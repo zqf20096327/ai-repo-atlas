@@ -1,6 +1,6 @@
 # akasecurity/aka-claude-tools
 
-⭐ 11 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/akasecurity/aka-claude-tools) · [官网](https://akasecurity.github.io) · 组织维护
+⭐ 11 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akasecurity/aka-claude-tools) · [官网](https://akasecurity.github.io) · 组织维护
 
 **为 Claude Code 提供安全加固配置的 CLI 工具集**
 

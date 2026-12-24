@@ -1,6 +1,6 @@
 # JesseRWeigel/minecraft-agent-swarm
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
 
 **五个本地 LLM 代理组队协作玩 Minecraft 的开源项目**
 

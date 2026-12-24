@@ -1,6 +1,6 @@
 # andrebrener/expected_goals
 
-⭐ 12 · Python · MIT · 推送 2026-06-03 · [GitHub](https://github.com/andrebrener/expected_goals) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/andrebrener/expected_goals) · 个人维护
 
 **足球射门期望进球(xG)预测的 scikit-learn 流水线**
 

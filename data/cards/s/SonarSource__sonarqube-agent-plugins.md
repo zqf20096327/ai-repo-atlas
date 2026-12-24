@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-agent-plugins
 
-⭐ 120 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
+⭐ 121 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SonarSource/sonarqube-agent-plugins) · 组织维护
 
 **给 AI 编码 agent 接入 SonarQube 代码质量与安全检测的插件集**
 

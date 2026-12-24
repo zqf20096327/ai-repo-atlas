@@ -1,6 +1,6 @@
 # Developer-Y/cs-video-courses
 
-⭐ 85,251 · 推送 2026-12-19 · [GitHub](https://github.com/Developer-Y/cs-video-courses) · 个人维护
+⭐ 85,253 · 推送 2026-12-19 · [GitHub](https://github.com/Developer-Y/cs-video-courses) · 个人维护
 
 **计算机科学公开课视频清单：按主题收录大学课程链接**
 

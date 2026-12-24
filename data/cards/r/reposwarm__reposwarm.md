@@ -1,6 +1,6 @@
 # reposwarm/reposwarm
 
-⭐ 325 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/reposwarm/reposwarm) · 组织维护
+⭐ 325 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/reposwarm/reposwarm) · 组织维护
 
 **为 AI 编码 agent 跨仓库生成架构文档的工具**
 

@@ -1,6 +1,6 @@
 # jyotisidorov/haystack-ai
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jyotisidorov/haystack-ai) · [官网](https://jyotisidorov.github.io/haystack-ai/) · 个人维护
+⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jyotisidorov/haystack-ai) · [官网](https://jyotisidorov.github.io/haystack-ai/) · 个人维护
 
 **本地文档与邮件桌面搜索工具，支持自然语言查询**
 

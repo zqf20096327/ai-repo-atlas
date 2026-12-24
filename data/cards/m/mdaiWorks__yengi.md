@@ -1,6 +1,6 @@
 # mdaiWorks/yengi
 
-⭐ 22 · C# · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mdaiWorks/yengi) · [官网](https://youtu.be/l0tdhvCmwNI) · 个人维护
+⭐ 23 · C# · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mdaiWorks/yengi) · [官网](https://youtu.be/l0tdhvCmwNI) · 个人维护
 
 **Windows 桌面 AI IDE：本地路由模型驱动代码、3D 与游戏引擎代理**
 

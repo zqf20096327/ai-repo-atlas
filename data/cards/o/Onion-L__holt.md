@@ -1,6 +1,6 @@
 # Onion-L/holt
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Onion-L/holt) · [官网](http://holt.onionl.dev) · 个人维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Onion-L/holt) · [官网](http://holt.onionl.dev) · 个人维护
 
 **本地桌面编程 Agent：崩溃可恢复、消息可回滚**
 

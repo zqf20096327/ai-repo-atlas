@@ -1,6 +1,6 @@
 # Albonire/notebooklm-watermark-remover
 
-⭐ 83 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Albonire/notebooklm-watermark-remover) · 个人维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Albonire/notebooklm-watermark-remover) · 个人维护 · 中文 README
 
 **去除 NotebookLM 导出文件中水印的 Python 工具**
 

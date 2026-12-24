@@ -1,6 +1,6 @@
 # anthropics/claude-constitution
 
-⭐ 189 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/claude-constitution) · 组织维护
+⭐ 191 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/anthropics/claude-constitution) · 组织维护
 
 **面向公众的 Claude 价值观与行为准则文档集**
 

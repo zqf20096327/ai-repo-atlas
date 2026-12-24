@@ -1,6 +1,6 @@
 # Orchis-ai-LLC/Konnect-EDA
 
-⭐ 317 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Orchis-ai-LLC/Konnect-EDA) · [官网](https://konnect-eda.orchis.ai) · 组织维护
+⭐ 319 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Orchis-ai-LLC/Konnect-EDA) · [官网](https://konnect-eda.orchis.ai) · 组织维护
 
 **让 Claude/Codex 通过 MCP 直接设计 KiCad PCB 的插件**
 

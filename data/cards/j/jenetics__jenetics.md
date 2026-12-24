@@ -1,6 +1,6 @@
 # jenetics/jenetics
 
-⭐ 912 · Java · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/jenetics/jenetics) · [官网](https://jenetics.io) · 个人维护 · 中文 README
+⭐ 912 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jenetics/jenetics) · [官网](https://jenetics.io) · 个人维护 · 中文 README
 
 **Java 遗传算法与多目标优化库，供开发者求解优化问题**
 

@@ -1,10 +1,10 @@
 # thom-heinrich/piratecontextprotocol
 
-⭐ 467 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
+⭐ 753 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thom-heinrich/piratecontextprotocol) · [官网](https://pcp.cx/) · 个人维护
 
-**开发者通过 HTTPS 链接让 AI agent 访问自己应用的开放协议**
+**让用户用 HTTPS 链接向 AI agent 分享应用访问的开放协议**
 
-Pirate Context Protocol 是一个开放协议及 Python 参考服务器：应用所有者生成带权限范围的 HTTPS 链接，agent 通过 GET 请求读取状态并跟随 NEXT/HELP 动作发起后续调用，服务器在每次调用时校验授权，链接可随时撤销。配套 cockpit 仪表盘管理应用、创建链接，支持连接 MCP 服务器、共享本地文件、接入自定义 JSON API。限制：使用 GET 执行写操作与 HTTP 安全方法语义冲突，URL 默认上限 2,000 字节。
+PCP 是一个开放协议与参考服务器实现：应用所有者生成带权限范围的 HTTPS 链接，AI agent 通过 GET 请求打开链接读取数据或执行动作，服务器在每次调用时校验授权并返回带 NEXT/HELP 后续动作的结果，链接可随时撤销。提供 cockpit 仪表盘管理应用、创建链接、MCP 结果映射与设备文件分享，支持 Docker 与 Python 3.11+ 本地运行，含临时工作区快速体验。限制：GET 写操作与 HTTP safe-method 语义冲突，URL 默认限制 2,000 字节，泄露链接即泄露权限。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ Pirate Context Protocol 是一个开放协议及 Python 参考服务器：应用
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 通过普通 HTTPS 链接让 AI agent 读取或修改数据，无需插件/SDK
-- 链接权限由所有者定义，可随时撤销，服务器每次调用校验授权
-- cockpit 仪表盘管理应用与链接，支持 MCP、文件共享、自定义 API 三类接入
-- 实现 Liberation Protocol LP-01/LP-02 的节点间发现与只读联邦
+- 通过普通 HTTPS GET 链接让 agent 访问应用，无需插件、SDK 或厂商审批
+- 链接持有可撤销的权限范围，服务器在每次调用时校验授权
+- cockpit 仪表盘管理应用与 agent 链接，支持 MCP 结果字段映射与本地文件分享
+- 参考服务器实现 PCP 0.5 Basic、NBL 0.1 标准库与 PCP 0.4 兼容
 
 ## 适用场景
 
-- 向网页版 AI agent 分享自己应用的受限读写权限
-- 把 MCP 工具结果以链接形式共享给任意 web agent
-- 通过仪表盘集中管理 agent 链接与访问控制
+- 向网页型 agent 分享自有应用的数据读取与操作入口
+- 在不暴露 API 凭证的情况下让 agent 调用工具
+- 从本设备向 agent 临时分享文件（链接 10 分钟内过期）
+- 通过 MCP 映射让 agent 反复读取指定的字段
 
 ## 场景标签
 
@@ -38,8 +39,9 @@ Pirate Context Protocol 是一个开放协议及 Python 参考服务器：应用
 ## 证据(README 行号)
 
 > L10: **Pirate Context Protocol (PCP)** is an open protocol that lets AI agents use applications through ordinary HTTPS l
-> L72: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP)
+> L92: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP)
+> L45: Installation guide · Docker · Server source · Temporary workspace source
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bde97ee39d03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f1139693c089` · [字段定义](../../DATASET.md)*

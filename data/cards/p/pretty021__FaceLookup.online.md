@@ -1,6 +1,6 @@
 # pretty021/FaceLookup.online
 
-⭐ 40 · 推送 2026-12-14 · [GitHub](https://github.com/pretty021/FaceLookup.online) · [官网](https://facelookup.online) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **网页版反向人脸搜索工具：上传照片查找全网相似人脸**
 

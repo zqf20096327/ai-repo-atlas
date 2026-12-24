@@ -1,6 +1,6 @@
 # mhmodDawoud/Smart-University-Course-Advisor
 
-⭐ 3 · Jupyter Notebook · 推送 2026-12-09 · [GitHub](https://github.com/mhmodDawoud/Smart-University-Course-Advisor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为学生推荐可选课程、生成无冲突课表并预测成绩的课程注册助手**
 

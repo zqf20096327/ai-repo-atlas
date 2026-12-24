@@ -1,6 +1,6 @@
 # themessie/comfy-sprite-lab
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/themessie/comfy-sprite-lab) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/themessie/comfy-sprite-lab) · 个人维护
 
 **游戏开发者用 ComfyUI 流水线生成 48×64 四方向像素画行走表**
 

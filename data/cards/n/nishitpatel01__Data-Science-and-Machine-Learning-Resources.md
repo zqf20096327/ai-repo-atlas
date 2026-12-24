@@ -1,6 +1,6 @@
 # nishitpatel01/Data-Science-and-Machine-Learning-Resources
 
-⭐ 80 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/nishitpatel01/Data-Science-and-Machine-Learning-Resources) · 个人维护
+⭐ 80 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nishitpatel01/Data-Science-and-Machine-Learning-Resources) · 个人维护
 
 **数据科学与机器学习学习资源的个人策展清单**
 

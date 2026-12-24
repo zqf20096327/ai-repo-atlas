@@ -1,6 +1,6 @@
 # anthropics/via-align
 
-⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/via-align) · 组织维护
+⭐ 76 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/via-align) · 组织维护
 
 **给结构生物学研究者：蛋白质结构快速搜索与比对工具**
 

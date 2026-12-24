@@ -1,10 +1,10 @@
 # langbot-app/LangBot
 
-⭐ 26,762 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
+⭐ 26,910 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/langbot-app/LangBot) · [官网](https://space.langbot.app/cloud) · 组织维护 · 中文 README
 
-**把 AI 助手接入聊天平台的机器人部署运行平台**
+**将 AI 机器人接入聊天平台的 agents 框架**
 
-LangBot 是一个自托管或云端使用的开源 AI 机器人平台：将 LLM/Agent 接入 Slack、Discord、Telegram、微信/QQ、飞书、钉钉等聊天应用，用于社区问答、团队文档检索、定时任务工作流和客服应答。提供 Web 仪表盘管理工作流编辑器、处理器（Chat/Agent/Workflow）、知识库与插件/MCP/Skill 市场；内置异常处理、限率、敏感词过滤、调用日志监控与多用户角色协作。部署方式包括云服务、桌面应用（beta）、一键脚本、Docker Compose 及 Zeabur/Railway 等平台。
+LangBot 是一个自托管或云部署的开源机器人平台，把 AI 助手接入 Discord、Telegram、Slack、QQ、微信/企业微信、飞书、钉钉等聊天应用，用于社区维护、团队内部文档查询、定时任务和客服问答。核心机制包括：可视化工作流画布（可接 n8n）、知识库问答、Web 控制台管理多平台机器人、插件/MCP/Skills 扩展市场。运行层面提供异常处理、限率、访问控制、敏感词过滤与调用日志监控。部署方式包括云端、桌面安装包、一键脚本与 Docker Compose。
 
 ## 筛选速览
 
@@ -26,28 +26,27 @@ LangBot 是一个自托管或云端使用的开源 AI 机器人平台：将 LLM/
 
 ## 能力要点
 
-- 官方维护 Discord/Telegram/Slack/LINE/QQ/微信/WeCom/飞书/钉钉 9 个平台适配器
-- 可视化工作流画布，可接入 n8n、Dify、Coze、Langflow 既有应用
-- 内置 MCP Server 与 lbctl CLI，支持让编码 Agent 部署和管理实例
-- 运行时能力：异常处理、限率、访问控制、敏感词过滤、调用日志与监控告警
+- 官方维护 9 个聊天平台适配，社区维护 KOOK、Matrix、WhatsApp 等更多
+- 接入云端模型与本地 Ollama/LM Studio，可直连 Dify/Coze/n8n/Langflow 应用
+- 可视化工作流画布与知识库，Web 控制台管理多平台机器人
+- 内置 MCP Server、lbctl CLI 与 AGENTS.md，支持 AI agent 部署和管理实例
 
 ## 适用场景
 
-- 在 QQ/Discord 群里用社区文档回答新人问题
-- 在 Slack/飞书里让同事检索内部文档、总结讨论
-- 把产品 FAQ 放入知识库做企微客服自动应答
-- 用定时和事件触发的工作流做提醒、报名和告警转发
+- 在 Discord/QQ 群里让机器人依据社区文档回答新成员问题
+- 接入企业微信或钉钉让同事在聊天中检索内部文档、总结讨论
+- 把产品 FAQ 和价格放进知识库做企微客服自动应答
+- 用定时与事件触发的工作流自动发提醒、收集报名、转发告警
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `RAG` `工作流自动化` · 领域:效率与自动化
+`聊天机器人` `文档问答` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7:  AI agents that work in your chats.
-> L8:  Bring AI assistants into Slack, Discord, Telegram, WeChat, QQ, Lark and other chat apps to look after your communit
-> L122: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
-> L132: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
+> L121: Connect major cloud models including OpenAI, Anthropic Claude, Google Gemini, DeepSeek, Qwen / Alibaba Cloud Baili
+> L131: Conversations support multi-turn context, tool calling, images and files, streaming responses and an isolated code
+> L22: LangBot web dashboard showing the workflow editor, live debug chat, monitoring, and model settings
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `db73c4baead1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `50302e3baeed` · [字段定义](../../DATASET.md)*

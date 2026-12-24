@@ -1,6 +1,6 @@
 # kdczyz/dsh-quaybot
 
-⭐ 17 · Kotlin · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
+⭐ 17 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kdczyz/dsh-quaybot) · 个人维护 · 中文 README
 
 **给 AI Agent 用户：手机端 DSH 编排客户端，含加密中继与虚拟屏**
 

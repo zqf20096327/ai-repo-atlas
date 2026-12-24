@@ -1,6 +1,6 @@
 # kiaashkan/LectureFlow
 
-⭐ 59 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
+⭐ 59 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
 
 **给学生：把课堂录音转成完整文字稿**
 

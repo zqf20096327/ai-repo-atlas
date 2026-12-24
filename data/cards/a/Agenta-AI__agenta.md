@@ -1,6 +1,6 @@
 # Agenta-AI/agenta
 
-⭐ 5,012 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
+⭐ 5,011 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Agenta-AI/agenta) · [官网](http://www.agenta.ai) · 组织维护 · 中文 README
 
 **团队协作构建与运行 AI agent 的开源工作区**
 

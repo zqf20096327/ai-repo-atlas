@@ -1,10 +1,10 @@
 # dstackai/dstack
 
-⭐ 2,351 · Python · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
+⭐ 2,351 · Python · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dstackai/dstack) · [官网](https://dstack.ai/docs) · 组织维护
 
-**为 AI 团队统一编排 GPU 云、K8s 与本地集群算力**
+**GPU 集群统一的算力编排与推理部署控制平面**
 
-dstack 提供一个统一的 GPU 供给与编排控制平面，支持在 GPU 云、Kubernetes、虚拟机或裸金属集群上运行开发环境、训练任务与推理服务。通过 YAML 配置文件定义 fleets、tasks、services、volumes 等，用 CLI、API 或 AI agent skills 提交，自动管理供给、排队、自动扩缩容、网络与端口转发。支持 NVIDIA、AMD、TPU、Tenstorrent 加速器，服务器可装于 Linux/macOS/Windows(WSL 2)，需 Git 与 OpenSSH，采用 MPL 2.0 许可。
+dstack 提供 GPU 供给与编排的统一控制平面，支持任意 GPU 云、Kubernetes 及本地集群；覆盖开发环境、训练任务、无服务器推理服务、卷管理与自动扩缩容。支持 NVIDIA、AMD、Google TPU、Tenstorrent 加速器。配置以 YAML 定义，通过 CLI、编程 API 或 AI agent 技能提交；提供 agent skills 使 Claude、Codex、Cursor 等 AI 代理可代为管理集群与提交工作负载。服务器需 Linux/macOS/Windows(WSL2)，依赖 Git 与 OpenSSH。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ dstack 提供一个统一的 GPU 供给与编排控制平面，支持在 GPU 云
 
 ## 能力要点
 
-- 统一管理 GPU 云、Kubernetes、SSH 本地集群的计算资源
-- 支持 NVIDIA/AMD/Google TPU/Tenstorrent 加速器
-- 模型推理可部署为安全可扩展的 endpoints（Services）
-- 提供 agent skills，Claude/Codex/Cursor 等 AI agent 可代为创建 fleet 与提交任务
+- 统一控制平面：跨 GPU 云、Kubernetes、本地集群供给与管理算力
+- 开箱支持 NVIDIA、AMD、Google TPU、Tenstorrent 加速器
+- 提供 agent skills（npx skills add），AI 代理可代管 fleet 与提交工作负载
+- 五类配置：Fleets/开发环境/任务/服务/卷，自动处理排队、扩缩容与端口转发
 
 ## 适用场景
 
-- 在多家 GPU 云与自有集群间统一调度训练与微调任务
-- 将模型推理部署为可扩展的服务端点
-- 让 AI agent 通过 skills 代管集群与提交工作负载
-- 为开发环境按需供给 GPU 实例
+- 在多云与本地集群上统一管理 GPU 供给与队列调度
+- 将模型推理部署为安全可扩展的端点
+- 为 AI 代理配置可访问的开发环境
+- 在多节点集群上运行训练与批处理作业
 
 ## 场景标签
 
-`微调` `推理引擎` · 领域:训练与推理
+ · 领域:AI 基础设施/算力编排
 
 ## 证据(README 行号)
 
 > L11: `dstack` is a unified control plane for GPU provisioning and orchestration that works with any GPU cloud, Kubernete
-> L84: AI agents like Claude, Codex, and Cursor can now create and manage fleets and submit workloads on your behalf.
+> L106: Apply the configuration via the `dstack apply` CLI command, a programmatic API, or through AI agent skills.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `cfda36702cc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `24ac8bd72bd8` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # JacobTheJacobs/claude-lean
 
-⭐ 506 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JacobTheJacobs/claude-lean) · [官网](https://www.npmjs.com/package/claude-lean) · 个人维护
+⭐ 508 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JacobTheJacobs/claude-lean) · [官网](https://www.npmjs.com/package/claude-lean) · 个人维护
 
 **为 Claude Code 用户降低 token 消耗与编码成本的优化器**
 

@@ -1,6 +1,6 @@
 # AdilShamim8/System-Design-For-AI
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AdilShamim8/System-Design-For-AI) · [官网](https://adilshamim8.github.io/System-Design-For-AI/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AdilShamim8/System-Design-For-AI) · [官网](https://adilshamim8.github.io/System-Design-For-AI/) · 个人维护
 
 **从零到生产的 AI 系统设计免费开源课程**
 

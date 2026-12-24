@@ -1,6 +1,6 @@
 # EricSanchezok/o-machine
 
-⭐ 4 · Rust · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/EricSanchezok/o-machine) · 个人维护 · 中文 README
+⭐ 34 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EricSanchezok/o-machine) · 个人维护 · 中文 README
 
 **个人 AI 代理运行时：可自定技能、工具与设备的助手**
 

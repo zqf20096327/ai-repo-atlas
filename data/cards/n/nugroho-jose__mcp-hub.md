@@ -1,6 +1,6 @@
 # nugroho-jose/mcp-hub
 
-⭐ 42 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nugroho-jose/mcp-hub) · [官网](https://nugroho-jose.github.io/mcp-hub/) · 个人维护
+⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nugroho-jose/mcp-hub) · [官网](https://nugroho-jose.github.io/mcp-hub/) · 个人维护
 
 **给 AI 客户端用户集中管理本地 MCP 服务器与工具权限的桌面应用**
 

@@ -1,6 +1,6 @@
 # Wilooper/Lyrica
 
-⭐ 112 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Wilooper/Lyrica) · [官网](https://test-0k.onrender.com) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Wilooper/Lyrica) · [官网](https://test-0k.onrender.com) · 个人维护
 
 **面向 Web 应用的多源歌词聚合 API，附 AI 翻译**
 

@@ -1,6 +1,6 @@
 # corpdock-ai/corpdock
 
-⭐ 588 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
+⭐ 618 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/corpdock-ai/corpdock) · 组织维护 · 中文 README
 
 **中小企业私有部署的 AI Agent 办公工作台**
 

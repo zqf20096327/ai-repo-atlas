@@ -1,6 +1,6 @@
 # Lagrange-Labs/deep-prove
 
-⭐ 3,363 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Lagrange-Labs/deep-prove) · [官网](https://lagrange.dev) · 组织维护
+⭐ 3,364 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/Lagrange-Labs/deep-prove) · [官网](https://lagrange.dev) · 组织维护
 
 **为神经网络/LLM 推理生成零知识证明的 Rust 框架**
 

@@ -1,6 +1,6 @@
 # C4rohan/Lampline
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/C4rohan/Lampline) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/C4rohan/Lampline) · 个人维护
 
 **在本地构建和测试电话语音 AI Agent 的开源平台**
 

@@ -1,6 +1,6 @@
 # XieWxx/maxhub-api-skills
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
+⭐ 76 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
 
 **让 AI Agent 查询小红书、抖音等 19 个平台数据的技能集**
 

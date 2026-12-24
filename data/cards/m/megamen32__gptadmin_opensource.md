@@ -1,6 +1,6 @@
 # megamen32/gptadmin_opensource
 
-⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/megamen32/gptadmin_opensource) · [官网](https://became.bezrabotnyi.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 MCP hub：让多种 AI 助手统一控制服务器基础设施**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # dav-niu474/onetake
 
-⭐ 12 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/dav-niu474/onetake) · [官网](https://onetake.is-an.ai/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/dav-niu474/onetake) · [官网](https://onetake-eno.pages.dev/) · 个人维护 · 中文 README
 
 **节点式 AI 视频创作画布：从提示词到成片的全链路可视化生成**
 

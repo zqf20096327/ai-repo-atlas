@@ -1,6 +1,6 @@
 # H20Zhang/Agent-Benchmark-Radar
 
-⭐ 24 · Python · 推送 2026-12-23 · [GitHub](https://github.com/H20Zhang/Agent-Benchmark-Radar) · [官网](https://h20zhang.github.io/Agent-Benchmark-Radar/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 Agent 评测研究者的 359 项基准饱和度与 SOTA 追踪清单**
 

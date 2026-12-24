@@ -1,6 +1,6 @@
 # XXX1694/usta
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/XXX1694/usta) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/XXX1694/usta) · [官网](https://github.com/XXX1694/usta/releases/latest) · 个人维护
 
 **围绕 Claude Code 的本地多 Agent 开发环境桌面端**
 

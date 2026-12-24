@@ -1,6 +1,6 @@
 # anthropics/FlashProve
 
-⭐ 1,345 · Lean · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/anthropics/FlashProve) · 组织维护
+⭐ 1,347 · Lean · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/anthropics/FlashProve) · 组织维护
 
 **AI 推理零知识证明的研究原型：验证回复是否来自所承诺的模型**
 

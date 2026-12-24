@@ -1,6 +1,6 @@
 # openonion/connectonion
 
-⭐ 1,576 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
+⭐ 1,576 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护
 
 **为 AI agent 提供统一命令行工具集的 CLI harness**
 

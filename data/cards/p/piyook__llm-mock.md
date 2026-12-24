@@ -1,6 +1,6 @@
 # piyook/llm-mock
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/piyook/llm-mock) · [官网](https://www.npmjs.com/package/llmock) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/piyook/llm-mock) · [官网](https://www.npmjs.com/package/llmock) · 个人维护
 
 **本地模拟 LLM API 的开发测试服务器，免 API 费用**
 

@@ -1,6 +1,6 @@
 # UnoDomination/glim
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/UnoDomination/glim) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/UnoDomination/glim) · 个人维护
 
 **运行在 BUSY Bar 硬件上的本地 LLM 桌面宠物**
 

@@ -1,6 +1,6 @@
 # flexpa/llm-fhir-eval
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/flexpa/llm-fhir-eval) · 组织维护
 
 **面向 FHIR 医疗互操作任务的 LLM 评测框架**
 

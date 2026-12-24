@@ -1,6 +1,6 @@
 # shakacreate/bettercolab
 
-⭐ 4 · Python · 推送 2026-12-22 · [GitHub](https://github.com/shakacreate/bettercolab) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-22 · [GitHub](https://github.com/shakacreate/bettercolab) · 个人维护 · 中文 README
 
 **本地桌面控制 Google Colab GPU 的多模态 AI 创作工作台**
 

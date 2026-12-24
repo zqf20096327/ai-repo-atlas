@@ -1,6 +1,6 @@
 # mlightcad/awesome-cad-agent
 
-⭐ 32 · 推送 2026-12-08 · [GitHub](https://github.com/mlightcad/awesome-cad-agent) · 个人维护
+⭐ 36 · 推送 2026-12-08 · [GitHub](https://github.com/mlightcad/awesome-cad-agent) · 个人维护
 
 **面向 CAD 从业者的 AI 代理与 MCP 服务器开源项目清单**
 

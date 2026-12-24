@@ -1,6 +1,6 @@
 # wil-pe/CATAI
 
-⭐ 61 · Swift · 推送 2026-05-27 · [GitHub](https://github.com/wil-pe/CATAI) · [官网](https://github.com/wil-pe/CATAI/releases/latest) · 个人维护
+⭐ 62 · Swift · 推送 2026-05-27 · [GitHub](https://github.com/wil-pe/CATAI) · [官网](https://github.com/wil-pe/CATAI/releases/latest) · 个人维护
 
 **带本地 AI 聊天与多猫辩论的 macOS 桌面宠物应用**
 

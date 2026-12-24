@@ -1,6 +1,6 @@
 # allenjoseph05/pithio
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/allenjoseph05/pithio) · [官网](https://pithio.dev) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/allenjoseph05/pithio) · [官网](https://pithio.dev) · 个人维护
 
 **AI 编码代理的本地上下文压缩器，削减工具输出的 token 开销**
 

@@ -1,6 +1,6 @@
 # cookit001/riksu
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cookit001/riksu) · [官网](https://cookit001.github.io/riksu/) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cookit001/riksu) · [官网](https://cookit001.github.io/riksu/) · 个人维护
 
 **给 AI agent 编写者做的编译期安全语言与运行时**
 

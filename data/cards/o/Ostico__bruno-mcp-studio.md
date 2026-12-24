@@ -1,6 +1,6 @@
 # Ostico/bruno-mcp-studio
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ostico/bruno-mcp-studio) · [官网](https://www.npmjs.com/package/@ostico/bruno-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Ostico/bruno-mcp-studio) · [官网](https://www.npmjs.com/package/@ostico/bruno-mcp) · 个人维护
 
 **让 AI agent 编写、读取并运行 Bruno API 集合的 MCP 服务器**
 

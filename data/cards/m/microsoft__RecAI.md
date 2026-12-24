@@ -1,6 +1,6 @@
 # microsoft/RecAI
 
-⭐ 1,229 · Jupyter Notebook · MIT · 推送 2026-01-27 · [GitHub](https://github.com/microsoft/RecAI) · 组织维护
+⭐ 1,230 · Jupyter Notebook · MIT · 推送 2026-01-27 · [GitHub](https://github.com/microsoft/RecAI) · 组织维护
 
 **微软 LLM4Rec 研究项目集：将 LLM 集成进推荐系统的多种方法**
 

@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy4
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4) · 组织维护 · 中文 README
+⭐ 98 · Python · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4) · 组织维护 · 中文 README
 
 **腾讯混元开源的 770B MoE 多模态大模型权重**
 

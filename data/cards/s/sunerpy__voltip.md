@@ -1,6 +1,6 @@
 # sunerpy/voltip
 
-⭐ 175 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
+⭐ 176 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
 
 **给四平台用户的按键说话语音打字与听写工具**
 

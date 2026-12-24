@@ -1,6 +1,6 @@
 # czg1225/PEAR-Go
 
-⭐ 78 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/czg1225/PEAR-Go) · 组织维护
 
 **面向机器人操作研究者的低成本强化学习 robot-use agent 训练框架**
 

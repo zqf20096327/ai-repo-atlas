@@ -1,6 +1,6 @@
 # IgnazioDS/langgraph-fastapi-starter
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/langgraph-fastapi-starter) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IgnazioDS/langgraph-fastapi-starter) · 个人维护
 
 **给 AI 工程师的 LangGraph+FastAPI 有状态 agent 后端脚手架**
 

@@ -1,6 +1,6 @@
 # Blackman99/deskfolk
 
-⭐ 110 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
+⭐ 111 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Blackman99/deskfolk) · [官网](https://blackman99.github.io/deskfolk/) · 个人维护 · 中文 README
 
 **开源多 Agent 桌面应用：托管 Codex/Claude 等完成长任务**
 

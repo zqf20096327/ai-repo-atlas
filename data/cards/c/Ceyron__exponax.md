@@ -1,6 +1,6 @@
 # Ceyron/exponax
 
-⭐ 236 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Ceyron/exponax) · [官网](https://fkoehler.site/exponax/) · 个人维护
+⭐ 237 · Jupyter Notebook · MIT · 推送 2026-11-01 · [GitHub](https://github.com/Ceyron/exponax) · [官网](https://fkoehler.site/exponax/) · 个人维护
 
 **科研/开发者用的可微分多维偏微分方程谱方法求解库**
 

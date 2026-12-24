@@ -1,6 +1,6 @@
 # bigduu/Bamboo-agent
 
-⭐ 28 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **本地优先的 Rust agent 运行时：让模型在终端或应用中操作文件与工具**
 
