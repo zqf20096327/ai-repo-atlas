@@ -1,6 +1,6 @@
 # halilural/electron-mcp-server
 
-⭐ 72 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/halilural/electron-mcp-server) · [官网](https://www.npmjs.com/package/electron-mcp-server) · 个人维护
+⭐ 73 · TypeScript · MIT · 推送 2026-08-06 · [GitHub](https://github.com/halilural/electron-mcp-server) · [官网](https://www.npmjs.com/package/electron-mcp-server) · 个人维护
 
 **让 AI 助手通过 CDP 自动化操控 Electron 应用的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "halilural/electron-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 71 --> 73
-    line [72, 72]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 71 --> 74
+    line [72, 73]
 ```
 
-2026-11-24 72 → 2026-12-23 72（+0）
+2026-11-25 72 → 2026-12-24 73（+1）
 
 
 ---

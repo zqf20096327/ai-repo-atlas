@@ -1,6 +1,6 @@
 # yandexdataschool/Practical_DL
 
-⭐ 1,792 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yandexdataschool/Practical_DL) · 组织维护
+⭐ 1,793 · Jupyter Notebook · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yandexdataschool/Practical_DL) · 组织维护
 
 **YSDA/HSE/Skoltech 合作的深度学习课程材料库**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "yandexdataschool/Practical_DL 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 1788 --> 1793
-    line [1789, 1791, 1792, 1791, 1792, 1791, 1792, 1792]
+    title "yandexdataschool/Practical_DL 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 1790 --> 1794
+    line [1791, 1792, 1791, 1792, 1791, 1792, 1793]
 ```
 
-2026-11-24 1,789 → 2026-12-23 1,792（+3）
+2026-11-25 1,791 → 2026-12-24 1,793（+2）
 
 
 ---

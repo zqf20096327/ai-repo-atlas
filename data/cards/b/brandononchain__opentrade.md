@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brandononchain/opentrade 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "brandononchain/opentrade 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 47 --> 50
-    line [48, 49]
+    line [48, 49, 49]
 ```
 
-2026-11-24 48 → 2026-12-23 49（+1）
+2026-11-25 48 → 2026-12-24 49（+1）
 
 
 ---

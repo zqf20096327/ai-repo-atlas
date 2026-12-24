@@ -41,6 +41,18 @@
 > L63: 1. Grok Bot: conversation, orchestration, connectors and verification.
 > L76: |`bin/pi-call.mjs`|One-shot RPC client: starts Pi, sends a prompt, waits for agent_settled and prints the final rep
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robbin/grokbot-local-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
+```
+
+2026-12-23 104 → 2026-12-24 104（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `58bc527cb70f` · [字段定义](../../DATASET.md)*

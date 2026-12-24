@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zakaria-narjis/nutrimind 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 256 --> 259
-    line [257, 258, 258]
+    title "zakaria-narjis/nutrimind 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 257 --> 259
+    line [258, 258]
 ```
 
-2026-11-24 257 → 2026-12-23 258（+1）
+2026-11-25 258 → 2026-12-24 258（+0）
 
 
 ---

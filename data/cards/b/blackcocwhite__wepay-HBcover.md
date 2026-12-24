@@ -1,6 +1,6 @@
 # blackcocwhite/wepay-HBcover
 
-⭐ 10 · TypeScript · 推送 2026-05-09 · [GitHub](https://github.com/blackcocwhite/wepay-HBcover) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · 推送 2026-05-09 · [GitHub](https://github.com/blackcocwhite/wepay-HBcover) · 个人维护 · 中文 README
 
 **生成微信红包封面上传素材的 AI Web 应用**
 
@@ -38,6 +38,18 @@
 
 > L3: AI 微信红包封面素材生成器。项目用于生成可上传到微信红包封面开放平台的干净封面素材，并内置微信尺寸、文件大小和模板遮挡区约束。
 > L9: - ModelScope 生图接入。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blackcocwhite/wepay-HBcover 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-23 10 → 2026-12-24 11（+1）
 
 
 ---

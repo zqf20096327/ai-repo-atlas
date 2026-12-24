@@ -1,6 +1,6 @@
 # BANG404/openagent
 
-⭐ 11 · JavaScript · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/BANG404/openagent) · [官网](https://bang404.github.io/openagent/) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/BANG404/openagent) · [官网](https://bang404.github.io/openagent/) · 个人维护 · 中文 README
 
 **多 agent 桌面 AI 客户端：文件/工具/长任务的本地工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BANG404/openagent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-24"]
     y-axis "stars" 10 --> 13
-    line [11, 12, 11, 11]
+    line [11, 12, 11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

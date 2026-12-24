@@ -1,6 +1,6 @@
 # theogbrand/yoink
 
-⭐ 38 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/theogbrand/yoink) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-04-04 · [GitHub](https://github.com/theogbrand/yoink) · 个人维护
 
 **给开发者的 Claude Code 插件：用 AI 重实现依赖包所需子集**
 
@@ -46,12 +46,12 @@ YOINK 是一个 Claude Code 插件，以 AI agent 形式将第三方 Python 依�
 ```mermaid
 xychart-beta
     title "theogbrand/yoink 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-24 38 → 2026-12-23 38（+0）
+2026-11-25 38 → 2026-12-24 39（+1）
 
 
 ---

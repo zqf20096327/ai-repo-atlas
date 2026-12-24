@@ -1,6 +1,6 @@
 # pernalin9/codex-remote-mcp
 
-⭐ 3 · TypeScript · 推送 2026-12-17 · [GitHub](https://github.com/pernalin9/codex-remote-mcp) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/pernalin9/codex-remote-mcp) · 个人维护 · 中文 README
 
 **将本机 Codex 封装为远程 MCP 的双 Agent 协作桥**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pernalin9/codex-remote-mcp 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-23 3（+0）
+2026-12-07 3 → 2026-12-24 3（+0）
 
 
 ---

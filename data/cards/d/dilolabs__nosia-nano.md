@@ -1,6 +1,6 @@
 # dilolabs/nosia-nano
 
-⭐ 6 · Cuda · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/dilolabs/nosia-nano) · 组织维护
+⭐ 7 · Cuda · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dilolabs/nosia-nano) · 组织维护
 
 **单台 DGX Spark 上运行 NemoChonk Nano 的 Rust/CUDA 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dilolabs/nosia-nano 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    title "dilolabs/nosia-nano 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 8
+    line [4, 5, 6, 7]
 ```
 
-2026-12-20 4 → 2026-12-23 6（+2）
+2026-12-20 4 → 2026-12-24 7（+3）
 
 
 ---

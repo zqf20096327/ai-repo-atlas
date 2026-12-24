@@ -1,6 +1,6 @@
 # Demonbane18/relmio
 
-⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
+⭐ 69 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Demonbane18/relmio) · [官网](https://relmio.jpfusin.tech/) · 个人维护
 
 **把 ChatGPT/SuperGrok/Claude 登录接入本地与自托管 n8n 的工具**
 
@@ -46,12 +46,12 @@ Relmio 是一个 Node.js CLI/向导工具，为 ChatGPT、Codex 客户端、Supe
 ```mermaid
 xychart-beta
     title "Demonbane18/relmio 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
     y-axis "stars" 67 --> 70
     line [68, 69, 69]
 ```
 
-2026-11-24 68 → 2026-12-23 69（+1）
+2026-11-25 68 → 2026-12-24 69（+1）
 
 
 ---

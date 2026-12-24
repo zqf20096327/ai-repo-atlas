@@ -1,6 +1,6 @@
 # skyzhao1223/zspace-cli
 
-⭐ 37 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/skyzhao1223/zspace-cli) · [官网](https://pypi.org/project/zspace-cli/) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-10-09 · [GitHub](https://github.com/skyzhao1223/zspace-cli) · [官网](https://pypi.org/project/zspace-cli/) · 个人维护 · 中文 README
 
 **极空间 NAS 的 CLI/SDK/MCP 工具，供终端与 AI Agent 管理文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skyzhao1223/zspace-cli 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 31 --> 38
-    line [32, 33, 34, 35, 36, 37]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 32 --> 39
+    line [33, 34, 35, 36, 37, 38]
 ```
 
-2026-11-24 32 → 2026-12-23 37（+5）
+2026-11-25 33 → 2026-12-24 38（+5）
 
 
 ---

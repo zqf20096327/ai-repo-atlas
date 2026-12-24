@@ -1,6 +1,6 @@
 # shixuanaa11/SKU-Lint
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shixuanaa11/SKU-Lint) · [官网](https://www.sku-lint.cn) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **跨境电商卖家/团队：本地检测商品图平台合规并写AI披露元数据**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

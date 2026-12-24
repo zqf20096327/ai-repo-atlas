@@ -1,6 +1,6 @@
 # jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide
 
-⭐ 71 · 推送 2026-12-14 · [GitHub](https://github.com/jibrinismail610/coregold-usdt-vcc-faraday-future-ffai-robotics-ai-pivot-hardware-procurement-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **面向机器人/具身智能团队的 CoreGold 虚拟卡跨境采购使用指南**
 

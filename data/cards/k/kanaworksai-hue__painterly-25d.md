@@ -1,6 +1,6 @@
 # kanaworksai-hue/painterly-25d
 
-⭐ 18 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/painterly-25d) · [官网](https://x.com/KanaWorks_AI) · 组织维护
+⭐ 19 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/kanaworksai-hue/painterly-25d) · [官网](https://x.com/KanaWorks_AI) · 组织维护
 
 **一键把 Blender 3D 场景转成手绘 2.5D 画面效果的免费插件**
 
@@ -45,13 +45,13 @@ Blender 5.0+ 扩展插件，通过 EEVEE 渲染管线将任意场景转为手绘
 
 ```mermaid
 xychart-beta
-    title "kanaworksai-hue/painterly-25d 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 10 --> 19
-    line [11, 12, 13, 14, 15, 16, 17, 18, 18]
+    title "kanaworksai-hue/painterly-25d 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 11 --> 20
+    line [12, 13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-11-24 11 → 2026-12-23 18（+7）
+2026-11-25 12 → 2026-12-24 19（+7）
 
 
 ---

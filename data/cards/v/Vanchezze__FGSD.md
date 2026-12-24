@@ -1,6 +1,6 @@
 # Vanchezze/FGSD
 
-⭐ 26 · CC-BY-4.0 · 推送 2026-10-24 · [GitHub](https://github.com/Vanchezze/FGSD) · [官网](https://vanchezze.gumroad.com/l/finally-get-shit-done-ai) · 个人维护
+⭐ 27 · CC-BY-4.0 · 推送 2026-10-24 · [GitHub](https://github.com/Vanchezze/FGSD) · [官网](https://vanchezze.gumroad.com/l/finally-get-shit-done-ai) · 个人维护
 
 **纯文本文件系统：把 Claude/ChatGPT 变成项目教练**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vanchezze/FGSD 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 27（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines
 
-⭐ 10 · 推送 2026-12-22 · [GitHub](https://github.com/borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-12-22 · [GitHub](https://github.com/borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教用户按 BIN 卡段在 CoreGold 选美区虚拟卡开卡教程**
 
@@ -38,6 +38,18 @@
 
 > L3: # ⚡ 虚拟卡卡段 BIN 深度科普：从卡号前 6 位看懂为什么有的卡总被拒付
 > L13: 对于不懂技术的小白来说，去研究几百个 BIN 数字太累了。**CoreGold 虚拟卡台** 提供的均为 **美国发行的卡 BIN**，并且后台已经帮你把通过率稳定的卡段按真实使用场景分好了组：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 24
+    line [10, 23]
+```
+
+2026-12-23 10 → 2026-12-24 23（+13）
 
 
 ---

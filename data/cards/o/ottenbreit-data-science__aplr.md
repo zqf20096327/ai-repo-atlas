@@ -1,6 +1,6 @@
 # ottenbreit-data-science/aplr
 
-⭐ 28 · C++ · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ottenbreit-data-science/aplr) · 个人维护
+⭐ 28 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ottenbreit-data-science/aplr) · 个人维护
 
 **Python 可解释回归/分类建模库：自动分段线性回归**
 
@@ -45,12 +45,12 @@ APLR 是一个 Python 机器学习库，使用由 Mathias von Ottenbreit 开发�
 ```mermaid
 xychart-beta
     title "ottenbreit-data-science/aplr 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

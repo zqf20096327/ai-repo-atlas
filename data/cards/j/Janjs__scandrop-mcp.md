@@ -1,6 +1,6 @@
 # Janjs/scandrop-mcp
 
-⭐ 41 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/Janjs/scandrop-mcp) · [官网](https://scandrop.janjs.dev/) · 个人维护
+⭐ 40 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/Janjs/scandrop-mcp) · [官网](https://scandrop.janjs.dev/) · 个人维护
 
 **让 LLM 理解室内 3D 扫描的 MCP 服务器**
 
@@ -47,12 +47,12 @@ Scandrop 是一个 MCP 服务器：接收 .glb/.gltf 房间扫描，用代码计
 ```mermaid
 xychart-beta
     title "Janjs/scandrop-mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 39 --> 42
+    line [41, 40]
 ```
 
-2026-11-24 41 → 2026-12-23 41（+0）
+2026-11-25 41 → 2026-12-24 40（-1）
 
 
 ---

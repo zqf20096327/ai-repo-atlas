@@ -1,6 +1,6 @@
 # adinurlanova218-png/ai-payment-router-proxy
 
-⭐ 109 · 推送 2026-11-02 · [GitHub](https://github.com/adinurlanova218-png/ai-payment-router-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 108 · 推送 2026-11-02 · [GitHub](https://github.com/adinurlanova218-png/ai-payment-router-proxy) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向开发者的 AI API 支付扣费避坑指南文档**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "adinurlanova218-png/ai-payment-router-proxy 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 72 --> 138
-    line [77, 94, 116, 117, 119, 127, 133, 130, 128, 123, 122, 109]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 91 --> 136
+    line [94, 116, 117, 119, 127, 133, 130, 128, 123, 122, 109, 108]
 ```
 
-2026-11-24 77 → 2026-12-23 109（+32）
+2026-11-25 94 → 2026-12-24 108（+14）
 
 
 ---

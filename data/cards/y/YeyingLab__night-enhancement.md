@@ -41,6 +41,18 @@ ECCV 2022 论文《Unsupervised Night Image Enhancement: When Layer Decompositio
 > L57: # 1. Low-Light Enhancement:
 > L113: # 2. Light-Effects Suppression:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YeyingLab/night-enhancement 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 467 --> 469
+    line [468, 468]
+```
+
+2026-12-23 468 → 2026-12-24 468（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d08bb23fe6bd` · [字段定义](../../DATASET.md)*

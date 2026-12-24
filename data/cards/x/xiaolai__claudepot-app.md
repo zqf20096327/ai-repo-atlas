@@ -1,6 +1,6 @@
 # xiaolai/claudepot-app
 
-⭐ 130 · Rust · ISC · 推送 2026-11-04 · [GitHub](https://github.com/xiaolai/claudepot-app) · [官网](https://claudepot.com) · 个人维护
+⭐ 130 · Rust · ISC · 推送 2026-12-23 · [GitHub](https://github.com/xiaolai/claudepot-app) · [官网](https://claudepot.com) · 个人维护
 
 **管理 Claude Code 与 Claude Desktop 的桌面控制面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaolai/claudepot-app 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 129 --> 131
     line [130, 130]
 ```
 
-2026-11-24 130 → 2026-12-23 130（+0）
+2026-11-25 130 → 2026-12-24 130（+0）
 
 
 ---

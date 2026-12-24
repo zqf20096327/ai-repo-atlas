@@ -1,6 +1,6 @@
 # vahapogut/claude-add-model
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/vahapogut/claude-add-model) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/vahapogut/claude-add-model) · 个人维护 · 中文 README
 
 **本地网关让 Claude Desktop/Code 使用自选的第三方模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vahapogut/claude-add-model 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

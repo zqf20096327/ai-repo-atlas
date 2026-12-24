@@ -1,6 +1,6 @@
 # WantongC/journal-adapt-writing-skill
 
-⭐ 785 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/WantongC/journal-adapt-writing-skill) · 个人维护
+⭐ 786 · MIT · 推送 2026-05-15 · [GitHub](https://github.com/WantongC/journal-adapt-writing-skill) · 个人维护
 
 **从目标期刊论文语料学习写作规范并逐节修改稿件的 agent 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "WantongC/journal-adapt-writing-skill 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-23"]
+    title "WantongC/journal-adapt-writing-skill 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 779 --> 787
-    line [780, 781, 782, 783, 784, 785, 786, 785]
+    line [780, 781, 782, 783, 784, 785, 786, 785, 786]
 ```
 
-2026-11-24 780 → 2026-12-23 785（+5）
+2026-11-25 780 → 2026-12-24 786（+6）
 
 
 ---

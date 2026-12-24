@@ -1,6 +1,6 @@
 # PT-Perkasa-Pilar-Utama/ppu-pdf
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PT-Perkasa-Pilar-Utama/ppu-pdf) · [官网](https://pt-perkasa-pilar-utama.github.io/ppu-pdf/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PT-Perkasa-Pilar-Utama/ppu-pdf) · [官网](https://pt-perkasa-pilar-utama.github.io/ppu-pdf/) · 组织维护
 
 **面向开发者的 PDF 文本提取库，支持扫描件 OCR 与画布渲染**
 
@@ -46,12 +46,12 @@ TypeScript/JavaScript 库，提供 PdfReader（基于 mupdfjs）与 PdfReaderLeg
 ```mermaid
 xychart-beta
     title "PT-Perkasa-Pilar-Utama/ppu-pdf 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 18（+1）
 
 
 ---

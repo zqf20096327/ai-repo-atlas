@@ -1,6 +1,6 @@
 # faisalthaheem/open-lpr
 
-⭐ 240 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/faisalthaheem/open-lpr) · 个人维护
+⭐ 240 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/faisalthaheem/open-lpr) · 个人维护
 
 **对图片做车牌检测与文字识别的开源 Web 应用**
 
@@ -46,12 +46,12 @@ Django 后端加 Next.js SPA 前端的车牌识别应用：默认在进程内以
 ```mermaid
 xychart-beta
     title "faisalthaheem/open-lpr 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-16", "2026-12-24"]
     y-axis "stars" 237 --> 241
     line [238, 239, 240, 240]
 ```
 
-2026-11-24 238 → 2026-12-23 240（+2）
+2026-11-25 238 → 2026-12-24 240（+2）
 
 
 ---

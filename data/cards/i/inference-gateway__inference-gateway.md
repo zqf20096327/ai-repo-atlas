@@ -1,6 +1,6 @@
 # inference-gateway/inference-gateway
 
-⭐ 212 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
+⭐ 212 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/inference-gateway/inference-gateway) · [官网](https://docs.inference-gateway.com) · 组织维护
 
 **为开发者提供统一多家 LLM 供应商的云原生 API 网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "inference-gateway/inference-gateway 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-24"]
     y-axis "stars" 209 --> 213
     line [210, 211, 212, 211, 212, 212]
 ```
 
-2026-11-24 210 → 2026-12-23 212（+2）
+2026-11-25 210 → 2026-12-24 212（+2）
 
 
 ---

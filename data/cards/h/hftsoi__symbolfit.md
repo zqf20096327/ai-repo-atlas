@@ -1,6 +1,6 @@
 # hftsoi/symbolfit
 
-⭐ 76 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
+⭐ 76 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hftsoi/symbolfit) · [官网](https://hftsoi.github.io/symbolfit/) · 个人维护
 
 **自动符号回归参数拟合库：为数据寻找带不确定度的闭式函数**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hftsoi/symbolfit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 75 --> 77
     line [76, 76]
 ```
 
-2026-11-24 76 → 2026-12-23 76（+0）
+2026-11-25 76 → 2026-12-24 76（+0）
 
 
 ---

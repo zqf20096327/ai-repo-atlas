@@ -1,6 +1,6 @@
 # subinium/Awesome-Scientific-LLM-Benchmarks
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) · [官网](https://awesome-scientific-llm-benchmarks.vercel.app) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/subinium/Awesome-Scientific-LLM-Benchmarks) · [官网](https://awesome-scientific-llm-benchmarks.vercel.app) · 个人维护
 
 **面向科研人员的 LLM 科学推理评测基准策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "subinium/Awesome-Scientific-LLM-Benchmarks 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-24 43 → 2026-12-23 46（+3）
+2026-11-25 43 → 2026-12-24 47（+4）
 
 
 ---

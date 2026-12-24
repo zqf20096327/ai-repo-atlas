@@ -1,6 +1,6 @@
 # ndpvt-web/deeptutor-claude-skill
 
-⭐ 52 · Python · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/ndpvt-web/deeptutor-claude-skill) · 个人维护
+⭐ 53 · Python · NOASSERTION · 推送 2026-03-12 · [GitHub](https://github.com/ndpvt-web/deeptutor-claude-skill) · 个人维护
 
 **Claude Code 技能：把文档变成图增强 RAG 辅导教学会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ndpvt-web/deeptutor-claude-skill 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 46 --> 53
-    line [47, 48, 50, 51, 52, 52]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 46 --> 54
+    line [47, 48, 50, 51, 52, 53]
 ```
 
-2026-11-24 47 → 2026-12-23 52（+5）
+2026-11-25 47 → 2026-12-24 53（+6）
 
 
 ---

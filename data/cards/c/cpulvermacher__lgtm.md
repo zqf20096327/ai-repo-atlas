@@ -1,6 +1,6 @@
 # cpulvermacher/lgtm
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/cpulvermacher/lgtm) · [官网](https://marketplace.visualstudio.com/items?itemName=cpulvermacher.lgtm) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cpulvermacher/lgtm) · [官网](https://marketplace.visualstudio.com/items?itemName=cpulvermacher.lgtm) · 个人维护
 
 **用 GitHub Copilot Chat 审查 PR 与 git 变更的 VS Code 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cpulvermacher/lgtm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 32（+0）
 
 
 ---

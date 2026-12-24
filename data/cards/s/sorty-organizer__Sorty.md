@@ -1,6 +1,6 @@
 # sorty-organizer/Sorty
 
-⭐ 68 · Swift · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 个人维护
+⭐ 68 · Swift · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/sorty-organizer/Sorty) · [官网](https://sorty-organizer.github.io/Sorty/) · 个人维护
 
 **macOS 原生 AI 文件夹整理应用，按语义归类文件**
 
@@ -46,12 +46,12 @@ SwiftUI 编写的 macOS 应用，读取文件内容与元数据并交给用户�
 ```mermaid
 xychart-beta
     title "sorty-organizer/Sorty 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24"]
     y-axis "stars" 60 --> 69
     line [61, 62, 63, 62, 63, 64, 65, 66, 67, 68, 68]
 ```
 
-2026-11-24 61 → 2026-12-23 68（+7）
+2026-11-25 61 → 2026-12-24 68（+7）
 
 
 ---

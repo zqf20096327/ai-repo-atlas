@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-21", "2026-12-23"]
+    title "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 71 --> 147
-    line [116, 117, 141, 77]
+    line [116, 117, 141, 77, 77]
 ```
 
-2026-12-10 116 → 2026-12-23 77（-39）
+2026-12-10 116 → 2026-12-24 77（-39）
 
 
 ---

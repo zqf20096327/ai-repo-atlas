@@ -45,13 +45,13 @@ OCTAVE 是一种结构化文档格式，配套提供 MCP 服务器与 CLI：文�
 
 ```mermaid
 xychart-beta
-    title "elevanaltd/octave-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 51 --> 54
-    line [52, 53, 53]
+    title "elevanaltd/octave-mcp 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-24 52 → 2026-12-23 53（+1）
+2026-11-25 53 → 2026-12-24 53（+0）
 
 
 ---

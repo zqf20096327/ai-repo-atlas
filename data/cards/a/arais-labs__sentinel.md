@@ -1,6 +1,6 @@
 # arais-labs/sentinel
 
-⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/arais-labs/sentinel) · 组织维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/arais-labs/sentinel) · 组织维护
 
 **把聊天、桌面、终端与 agent 工具聚合到一个桌面应用的 AI 工作区**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arais-labs/sentinel 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

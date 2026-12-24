@@ -1,6 +1,6 @@
 # emgucv/emgucv
 
-⭐ 2,298 · C# · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/emgucv/emgucv) · [官网](https://www.emgu.com/) · 组织维护
+⭐ 2,298 · C# · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/emgucv/emgucv) · [官网](https://www.emgu.com/) · 组织维护
 
 **OpenCV 的跨平台 .NET 绑定封装库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "emgucv/emgucv 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-10", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2297 --> 2303
     line [2302, 2301, 2299, 2298, 2298]
 ```
 
-2026-11-24 2,302 → 2026-12-23 2,298（-4）
+2026-11-25 2,302 → 2026-12-24 2,298（-4）
 
 
 ---

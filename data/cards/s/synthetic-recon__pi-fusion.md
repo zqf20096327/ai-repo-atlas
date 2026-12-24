@@ -1,6 +1,6 @@
 # synthetic-recon/pi-fusion
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 个人维护
+⭐ 58 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/synthetic-recon/pi-fusion) · [官网](https://www.npmjs.com/package/pi-fusion) · 个人维护
 
 **pi 多模型评审扩展：多模型并行作答后由 judge 综合**
 
@@ -46,12 +46,12 @@ Pi 的 npm 扩展包：把当前提示并行发给用户已在 Pi 认证的多�
 ```mermaid
 xychart-beta
     title "synthetic-recon/pi-fusion 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58]
 ```
 
-2026-11-24 56 → 2026-12-23 57（+1）
+2026-11-25 56 → 2026-12-24 58（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # EthicalML/awesome-artificial-intelligence-regulation
 
-⭐ 1,484 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
+⭐ 1,485 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/EthicalML/awesome-artificial-intelligence-regulation) · 组织维护
 
 **为从业者梳理全球 AI 准则、标准与法规的资源清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "EthicalML/awesome-artificial-intelligence-regulation 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-24"]
     y-axis "stars" 1483 --> 1488
-    line [1485, 1487, 1486, 1485, 1484, 1484]
+    line [1485, 1487, 1486, 1485, 1484, 1485]
 ```
 
-2026-11-24 1,485 → 2026-12-23 1,484（-1）
+2026-11-25 1,485 → 2026-12-24 1,485（+0）
 
 
 ---

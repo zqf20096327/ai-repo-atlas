@@ -1,6 +1,6 @@
 # Srivatsa03/rag-redteam
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Srivatsa03/rag-redteam) · [官网](https://pypi.org/project/rag-redteam/) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Srivatsa03/rag-redteam) · [官网](https://pypi.org/project/rag-redteam/) · 个人维护
 
 **面向开发者的 RAG 管线红队安全测试工具，在 CI 中运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Srivatsa03/rag-redteam 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-09", "2026-12-24"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-24 30 → 2026-12-23 32（+2）
+2026-11-25 30 → 2026-12-24 32（+2）
 
 
 ---

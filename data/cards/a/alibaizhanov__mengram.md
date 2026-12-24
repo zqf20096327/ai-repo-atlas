@@ -1,6 +1,6 @@
 # alibaizhanov/mengram
 
-⭐ 210 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/alibaizhanov/mengram) · [官网](https://mengram.io) · 个人维护
+⭐ 211 · Python · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/alibaizhanov/mengram) · [官网](https://mengram.io) · 个人维护
 
 **为 AI agent 提供语义/情景/程序三类持久记忆的服务**
 
@@ -46,12 +46,12 @@ Mengram 是面向 AI agent 的记忆层：存储语义记忆（事实/偏好）�
 ```mermaid
 xychart-beta
     title "alibaizhanov/mengram 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-19", "2026-12-13", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-17", "2026-11-19", "2026-12-13", "2026-12-14", "2026-12-24"]
     y-axis "stars" 205 --> 212
-    line [206, 207, 211, 210, 210]
+    line [206, 207, 211, 210, 211]
 ```
 
-2026-11-16 206 → 2026-12-23 210（+4）
+2026-11-17 206 → 2026-12-24 211（+5）
 
 
 ---

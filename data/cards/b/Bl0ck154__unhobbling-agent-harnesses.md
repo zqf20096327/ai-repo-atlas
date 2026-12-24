@@ -1,6 +1,6 @@
 # Bl0ck154/unhobbling-agent-harnesses
 
-⭐ 3 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Bl0ck154/unhobbling-agent-harnesses) · 个人维护
+⭐ 4 · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/Bl0ck154/unhobbling-agent-harnesses) · 个人维护
 
 **面向任意 LLM 的 Agent 提示与编排审计技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bl0ck154/unhobbling-agent-harnesses 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 4（+1）
 
 
 ---

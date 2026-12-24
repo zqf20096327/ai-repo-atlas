@@ -41,6 +41,18 @@
 > L25: orchalyst checks how your Orchestrator projects route models and deliver PR reviews. It compares each project's sav
 > L69: orchalyst is built for Linux, WSL and Windows. CI runs on Ubuntu and on Windows with Python 3.10 and 3.15. Selected
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catanet/orchalyst 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `27893b59cf3b` · [字段定义](../../DATASET.md)*

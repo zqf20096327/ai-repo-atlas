@@ -1,6 +1,6 @@
 # lvzaixian/jobflow
 
-⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lvzaixian/jobflow) · 个人维护 · 中文 README
 
 **本地优先的 AI 求职工作台：寻岗、定制简历与投递留证**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lvzaixian/jobflow 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 9 --> 21
-    line [10, 17, 20]
+    title "lvzaixian/jobflow 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 22
+    line [10, 17, 20, 21]
 ```
 
-2026-12-21 10 → 2026-12-23 20（+10）
+2026-12-21 10 → 2026-12-24 21（+11）
 
 
 ---

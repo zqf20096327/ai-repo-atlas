@@ -1,6 +1,6 @@
 # omarabid/cli-llm-coding
 
-⭐ 51 · 推送 2026-11-15 · [GitHub](https://github.com/omarabid/cli-llm-coding) · [官网](https://codeinput.com) · 个人维护
+⭐ 50 · 推送 2026-11-15 · [GitHub](https://github.com/omarabid/cli-llm-coding) · [官网](https://codeinput.com) · 个人维护
 
 **面向开发者的类 Claude Code CLI 编码工具清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "omarabid/cli-llm-coding 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 49 --> 52
+    line [51, 50]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 50（-1）
 
 
 ---

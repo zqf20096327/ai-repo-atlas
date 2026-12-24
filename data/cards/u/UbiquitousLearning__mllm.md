@@ -1,6 +1,6 @@
 # UbiquitousLearning/mllm
 
-⭐ 1,656 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/UbiquitousLearning/mllm) · [官网](https://ubiquitouslearning.github.io/mllm/) · 组织维护
+⭐ 1,657 · C++ · MIT · 推送 2026-12-14 · [GitHub](https://github.com/UbiquitousLearning/mllm) · [官网](https://ubiquitouslearning.github.io/mllm/) · 组织维护
 
 **面向移动/边缘设备的多模态 LLM 推理引擎**
 
@@ -46,12 +46,12 @@ C++ 实现的多模态大模型推理引擎，面向手机、Jetson、Ascend NPU
 ```mermaid
 xychart-beta
     title "UbiquitousLearning/mllm 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 1642 --> 1657
-    line [1643, 1645, 1646, 1649, 1652, 1653, 1654, 1656, 1656]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 1642 --> 1658
+    line [1643, 1645, 1646, 1649, 1652, 1653, 1654, 1656, 1657]
 ```
 
-2026-11-24 1,643 → 2026-12-23 1,656（+13）
+2026-11-25 1,643 → 2026-12-24 1,657（+14）
 
 
 ---

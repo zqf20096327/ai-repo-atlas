@@ -1,6 +1,6 @@
 # jimoto-no-llm/rustdsh
 
-⭐ 111 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
+⭐ 111 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jimoto-no-llm/rustdsh) · [官网](https://jimoto-no-llm.github.io/rustdsh/) · 组织维护
 
 **运行 AI agent 的 Rust CLI：连接云 API 或本地 Ollama**
 
@@ -45,12 +45,12 @@ rdsh 是面向终端与浏览器的 Rust 编写的 AI agent 启动器：可连�
 ```mermaid
 xychart-beta
     title "jimoto-no-llm/rustdsh 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-20", "2026-12-24"]
     y-axis "stars" 107 --> 112
     line [108, 110, 111, 111]
 ```
 
-2026-11-24 108 → 2026-12-23 111（+3）
+2026-11-25 108 → 2026-12-24 111（+3）
 
 
 ---

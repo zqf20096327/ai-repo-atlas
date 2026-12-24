@@ -1,6 +1,6 @@
 # Themis-Legal-Framework/themis-skills
 
-⭐ 10 · MIT · 推送 2025-12-28 · [GitHub](https://github.com/Themis-Legal-Framework/themis-skills) · 组织维护
+⭐ 13 · MIT · 推送 2025-12-28 · [GitHub](https://github.com/Themis-Legal-Framework/themis-skills) · 组织维护
 
 **面向诉讼律师的 AI 起草技能包：生成民事诉状等文书**
 
@@ -47,12 +47,12 @@ Themis Legal Framework 下的技能（skills）集合，由多个 SKILL.md 技�
 ```mermaid
 xychart-beta
     title "Themis-Legal-Framework/themis-skills 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 14
+    line [10, 13]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 13（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Celaris-dev1/Argonaut
 
-⭐ 3 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/Celaris-dev1/Argonaut) · [官网](https://argoai.top/argonaut) · 组织维护
+⭐ 4 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Celaris-dev1/Argonaut) · [官网](https://argoai.top/argonaut) · 组织维护
 
 **面向终端的编码 agent，主打安全研究/红队场景**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Celaris-dev1/Argonaut 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-23 3（+0）
+2026-12-18 3 → 2026-12-24 4（+1）
 
 
 ---

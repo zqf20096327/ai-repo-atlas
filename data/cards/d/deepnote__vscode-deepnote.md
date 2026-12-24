@@ -1,6 +1,6 @@
 # deepnote/vscode-deepnote
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/deepnote/vscode-deepnote) · [官网](https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote) · 组织维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/deepnote/vscode-deepnote) · [官网](https://marketplace.visualstudio.com/items?itemName=Deepnote.vscode-deepnote) · 组织维护
 
 **把 Deepnote 笔记本功能带进 VS Code/Cursor/Windsurf 的扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "deepnote/vscode-deepnote 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
     y-axis "stars" 46 --> 49
     line [47, 48, 48]
 ```
 
-2026-11-24 47 → 2026-12-23 48（+1）
+2026-11-25 47 → 2026-12-24 48（+1）
 
 
 ---

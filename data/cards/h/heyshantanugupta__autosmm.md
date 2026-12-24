@@ -46,12 +46,12 @@ AutoSMM 是一款桌面应用（Windows/Mac 安装包与便携版），将一段
 ```mermaid
 xychart-beta
     title "heyshantanugupta/autosmm 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-23 3（+0）
+2026-12-12 3 → 2026-12-24 3（+0）
 
 
 ---

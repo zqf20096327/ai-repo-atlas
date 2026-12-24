@@ -1,6 +1,6 @@
 # mljs/matrix
 
-⭐ 401 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mljs/matrix) · [官网](https://mljs.github.io/matrix/) · 组织维护
+⭐ 402 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/mljs/matrix) · [官网](https://mljs.github.io/matrix/) · 组织维护
 
 **面向 JavaScript/Node.js 的矩阵运算与线性代数库**
 
@@ -45,12 +45,12 @@ mljs 生态下的矩阵操作与计算库，以 npm 包 ml-matrix 提供：支�
 ```mermaid
 xychart-beta
     title "mljs/matrix 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
     y-axis "stars" 400 --> 403
-    line [402, 401, 401]
+    line [402, 401, 402]
 ```
 
-2026-11-24 402 → 2026-12-23 401（-1）
+2026-11-25 402 → 2026-12-24 402（+0）
 
 
 ---

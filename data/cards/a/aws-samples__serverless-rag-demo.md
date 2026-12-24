@@ -1,6 +1,6 @@
 # aws-samples/serverless-rag-demo
 
-⭐ 222 · Python · MIT-0 · 推送 2026-12-22 · [GitHub](https://github.com/aws-samples/serverless-rag-demo) · [官网](https://aws.amazon.com/blogs/big-data/build-scalable-and-serverless-rag-workflows-with-a-vector-engine-for-amazon-opensearch-serverless-and-amazon-bedrock-claude-models/) · 组织维护
+⭐ 222 · Python · MIT-0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/serverless-rag-demo) · [官网](https://aws.amazon.com/blogs/big-data/build-scalable-and-serverless-rag-workflows-with-a-vector-engine-for-amazon-opensearch-serverless-and-amazon-bedrock-claude-models/) · 组织维护
 
 **AWS 上部署的 Serverless RAG 文档问答与多 Agent 示例**
 
@@ -45,12 +45,12 @@ aws-samples 提供的参考实现：通过 AWS CDK（Python）一键部署文档
 ```mermaid
 xychart-beta
     title "aws-samples/serverless-rag-demo 星数(近 3 点)"
-    x-axis ["2026-11-16", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-17", "2026-12-13", "2026-12-24"]
     y-axis "stars" 221 --> 224
     line [223, 222, 222]
 ```
 
-2026-11-16 223 → 2026-12-23 222（-1）
+2026-11-17 223 → 2026-12-24 222（-1）
 
 
 ---

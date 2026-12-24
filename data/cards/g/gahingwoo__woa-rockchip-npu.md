@@ -1,6 +1,6 @@
 # gahingwoo/woa-rockchip-npu
 
-⭐ 5 · C · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/gahingwoo/woa-rockchip-npu) · 个人维护
+⭐ 5 · C · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gahingwoo/woa-rockchip-npu) · 个人维护
 
 **让 Rockchip NPU 在 Windows on Arm 上运行模型的驱动与运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gahingwoo/woa-rockchip-npu 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-16 4 → 2026-12-23 5（+1）
+2026-12-16 4 → 2026-12-24 5（+1）
 
 
 ---

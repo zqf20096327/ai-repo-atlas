@@ -1,6 +1,6 @@
 # vector-index-bench/vibe
 
-⭐ 83 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
+⭐ 83 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vector-index-bench/vibe) · [官网](https://vector-index-bench.github.io) · 组织维护
 
 **面向研究者的向量索引 ANN 检索基准测试框架**
 
@@ -45,12 +45,12 @@ VIBE 是一个可扩展的近似最近邻搜索（向量索引）基准测试框
 ```mermaid
 xychart-beta
     title "vector-index-bench/vibe 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-11-24 82 → 2026-12-23 83（+1）
+2026-11-25 82 → 2026-12-24 83（+1）
 
 
 ---

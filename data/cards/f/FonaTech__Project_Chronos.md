@@ -1,6 +1,6 @@
 # FonaTech/Project_Chronos
 
-⭐ 208 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/FonaTech/Project_Chronos) · 个人维护 · 中文 README
+⭐ 209 · Python · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/FonaTech/Project_Chronos) · 个人维护 · 中文 README
 
 **SSD+DRAM 混合推理的 MoE 训练与运行栈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FonaTech/Project_Chronos 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 206 --> 210
-    line [207, 208, 209, 208, 208]
+    title "FonaTech/Project_Chronos 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 207 --> 210
+    line [208, 209, 208, 209]
 ```
 
-2026-11-24 207 → 2026-12-23 208（+1）
+2026-11-25 208 → 2026-12-24 209（+1）
 
 
 ---

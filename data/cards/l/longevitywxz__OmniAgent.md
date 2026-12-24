@@ -46,13 +46,13 @@ OmniAgent 是一个报告核验工具：将 agent 生成的最终报告、引用
 
 ```mermaid
 xychart-beta
-    title "longevitywxz/OmniAgent 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    title "longevitywxz/OmniAgent 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 29 --> 53
-    line [51, 31]
+    line [51, 31, 31]
 ```
 
-2026-12-18 51 → 2026-12-23 31（-20）
+2026-12-18 51 → 2026-12-24 31（-20）
 
 
 ---

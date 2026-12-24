@@ -1,6 +1,6 @@
 # Normahub/dictator-liberated
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Normahub/dictator-liberated) · [官网](https://normahub.cc/dictator) · 组织维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Normahub/dictator-liberated) · [官网](https://normahub.cc/dictator) · 组织维护
 
 **Linux/Windows 开源 AI 桌面 Agent，VM 沙箱隔离执行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Normahub/dictator-liberated 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 2 --> 19
-    line [3, 10, 17, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 2 --> 20
+    line [3, 10, 17, 18, 19]
 ```
 
-2026-12-16 3 → 2026-12-23 18（+15）
+2026-12-16 3 → 2026-12-24 19（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # KuOnoda/AutoRef
 
-⭐ 41 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
+⭐ 42 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/KuOnoda/AutoRef) · 组织维护
 
 **论文代码库：自动优化多参考图像生成的编排程序**
 
@@ -45,13 +45,13 @@ ICLR 2027 论文 AutoRef 的官方实现。方法保持图像生成器与推理�
 
 ```mermaid
 xychart-beta
-    title "KuOnoda/AutoRef 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 41]
+    title "KuOnoda/AutoRef 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 36 --> 43
+    line [37, 38, 39, 41, 42]
 ```
 
-2026-11-24 37 → 2026-12-23 41（+4）
+2026-11-25 37 → 2026-12-24 42（+5）
 
 
 ---

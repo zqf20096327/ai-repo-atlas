@@ -1,6 +1,6 @@
 # themains/rdomains
 
-⭐ 59 · R · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/themains/rdomains) · [官网](https://themains.github.io/rdomains/) · 组织维护
+⭐ 59 · R · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/themains/rdomains) · [官网](https://themains.github.io/rdomains/) · 组织维护
 
 **R 包：网站内容分类与域名类别清单查询**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "themains/rdomains 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-24 59 → 2026-12-23 59（+0）
+2026-11-25 59 → 2026-12-24 59（+0）
 
 
 ---

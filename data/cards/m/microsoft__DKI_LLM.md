@@ -1,6 +1,6 @@
 # microsoft/DKI_LLM
 
-⭐ 45 · C · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/DKI_LLM) · 组织维护
+⭐ 46 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/DKI_LLM) · 组织维护
 
 **微软 DKI 团队 LLM 论文及配套代码集合仓库**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/DKI_LLM 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 40 --> 46
-    line [41, 42, 43, 44, 45]
+    title "microsoft/DKI_LLM 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 40 --> 47
+    line [41, 42, 43, 44, 45, 46]
 ```
 
-2026-11-24 41 → 2026-12-23 45（+4）
+2026-11-25 41 → 2026-12-24 46（+5）
 
 
 ---

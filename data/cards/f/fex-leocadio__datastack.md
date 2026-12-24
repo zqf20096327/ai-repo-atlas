@@ -1,6 +1,6 @@
 # fex-leocadio/datastack
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/fex-leocadio/datastack) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/fex-leocadio/datastack) · 个人维护
 
 **给 Claude Code 增加只读数据分析技能，回答业务问题**
 
@@ -40,6 +40,18 @@
 > L3: **A data team inside your coding agent.** Ask a business question in plain words. dataStack connects to your databas
 > L5: Built for every data stack. **Today:** Supabase and Postgres, in Claude Code. **Planned:** Snowflake, BigQuery, Data
 > L14: Install dataStack: clone https://github.com/fex-leocadio/datastack (branch stable) into ~/.claude/skills/datastack,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fex-leocadio/datastack 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

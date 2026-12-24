@@ -1,6 +1,6 @@
 # mage0535/ai-self-media-tools
 
-⭐ 12 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mage0535/ai-self-media-tools) · [官网](https://github.com/mage0535/ai-self-media-tools) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mage0535/ai-self-media-tools) · [官网](https://github.com/mage0535/ai-self-media-tools) · 个人维护 · 中文 README
 
 **面向自媒体运营者的多平台内容生成与发布工作流工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mage0535/ai-self-media-tools 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 12（+2）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

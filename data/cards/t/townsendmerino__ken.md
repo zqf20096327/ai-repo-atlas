@@ -42,6 +42,18 @@
 > L72: `ken-mcp` speaks JSON-RPC over stdio and serves the same two core tools (`search`, `find_related`) semble does, wit
 > L125: ## Tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "townsendmerino/ken 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-23 35 → 2026-12-24 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `de2a13feb0f5` · [字段定义](../../DATASET.md)*

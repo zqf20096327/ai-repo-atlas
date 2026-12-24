@@ -1,6 +1,6 @@
 # livekit/python-sdks
 
-⭐ 395 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/livekit/python-sdks) · [官网](https://docs.livekit.io) · 组织维护
+⭐ 395 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/livekit/python-sdks) · [官网](https://docs.livekit.io) · 组织维护
 
 **为 Python 应用接入 LiveKit 实时音视频与服务器 API 的 SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "livekit/python-sdks 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-23", "2026-12-24"]
     y-axis "stars" 393 --> 396
-    line [394, 395, 394, 395]
+    line [395, 394, 395, 395]
 ```
 
-2026-11-24 394 → 2026-12-23 395（+1）
+2026-11-25 395 → 2026-12-24 395（+0）
 
 
 ---

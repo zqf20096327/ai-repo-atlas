@@ -1,6 +1,6 @@
 # Li-Evan/manju-first-principles
 
-⭐ 5 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Li-Evan/manju-first-principles) · [官网](https://li-evan.github.io/manju-first-principles/) · 个人维护 · 中文 README
+⭐ 8 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Li-Evan/manju-first-principles) · [官网](https://li-evan.github.io/manju-first-principles/) · 个人维护 · 中文 README
 
 **给 AI 漫剧创作者的第一性原理提示词知识库与 Agent 技能**
 
@@ -41,6 +41,18 @@
 > L32: 全库硬规格：**11 大目录 · 26 篇一线工程指南 · 120 张全实图原理解构卡（38/38 子轴 100% 覆盖、240 个原创双语场景案例） · 11 条自动检测耦合定律 · 单文件离线工作台 · 开源 Agent Sk
 > L103: 仓库内置 `skills/manju-director/SKILL.md`，兼容 Claude Code、Codex、Cursor 与 Antigravity，安装后即可让 Agent 自动查库、检测 11 条跨维耦合冲突、编写
 > L144: |**`01-本质公理与生成引擎/`**|理论总纲、6 公理 × 8 维度 × 38 子轴本体、7 槽位 Director IR、11 条跨维耦合定律、Draft 2020-12 Schema 与 6 条原创红线|00-第一性原
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Li-Evan/manju-first-principles 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 9
+    line [5, 8]
+```
+
+2026-12-23 5 → 2026-12-24 8（+3）
 
 
 ---

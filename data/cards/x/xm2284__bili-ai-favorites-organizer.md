@@ -1,6 +1,6 @@
 # xm2284/bili-ai-favorites-organizer
 
-⭐ 10 · Svelte · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/xm2284/bili-ai-favorites-organizer) · [官网](https://raw.githubusercontent.com/xm2284/bili-ai-favorites-organizer/main/dist/bilibili-ai-favorites-organizer-pro.user.js) · 个人维护 · 中文 README
+⭐ 11 · Svelte · NOASSERTION · 推送 2026-11-04 · [GitHub](https://github.com/xm2284/bili-ai-favorites-organizer) · [官网](https://raw.githubusercontent.com/xm2284/bili-ai-favorites-organizer/main/dist/bilibili-ai-favorites-organizer-pro.user.js) · 个人维护 · 中文 README
 
 **B站用户的油猴脚本：AI 自动分类整理收藏夹**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xm2284/bili-ai-favorites-organizer 星数(近 5 点)"
-    x-axis ["2026-10-25", "2026-11-08", "2026-11-18", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 8, 10, 10]
+    x-axis ["2026-10-26", "2026-11-08", "2026-11-18", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 8, 10, 11]
 ```
 
-2026-10-25 6 → 2026-12-23 10（+4）
+2026-10-26 6 → 2026-12-24 11（+5）
 
 
 ---

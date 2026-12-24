@@ -1,6 +1,6 @@
 # dimivelev/droiddive-android
 
-⭐ 3 · Kotlin · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dimivelev/droiddive-android) · 个人维护
+⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/dimivelev/droiddive-android) · 个人维护
 
 **Android 无障碍语音+屏幕 AI agent，说话即可操控手机**
 
@@ -40,6 +40,18 @@
 > L7: **Talk or type to your phone: a Gemini 4 Live agent sees your screen, answers aloud, draws click-through annotations
 > L48: - **Live voice conversation with Gemini 4 Live** (`models/gemini-4-live` over the Live API WebSocket `BidiGenerateC
 > L51: - **Operates the phone via Accessibility:** tap by label (`tap_text`) or coordinates, long-press, swipe/scroll, typ
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dimivelev/droiddive-android 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-23 3 → 2026-12-24 5（+2）
 
 
 ---

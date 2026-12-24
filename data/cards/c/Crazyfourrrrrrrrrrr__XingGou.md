@@ -1,6 +1,6 @@
 # Crazyfourrrrrrrrrrr/XingGou
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
+⭐ 21 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Crazyfourrrrrrrrrrr/XingGou) · 个人维护 · 中文 README
 
 **千星奇域本机场景编辑器：原生资产布景并导出 GIA/GLB**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Crazyfourrrrrrrrrrr/XingGou 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-07", "2026-12-23"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-07", "2026-12-24"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 21（+3）
 
 
 ---

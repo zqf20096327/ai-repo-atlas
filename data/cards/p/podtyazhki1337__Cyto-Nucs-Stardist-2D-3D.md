@@ -1,6 +1,6 @@
 # podtyazhki1337/Cyto-Nucs-Stardist-2D-3D
 
-⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/podtyazhki1337/Cyto-Nucs-Stardist-2D-3D) · [官网](https://doi.org/10.64898/2026.12.11.771006) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/podtyazhki1337/Cyto-Nucs-Stardist-2D-3D) · [官网](https://doi.org/10.64898/2026.12.11.771006) · 个人维护
 
 **2D/3D 嵌套实例分割模型库：细胞核-细胞等父子对象联动分割**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "podtyazhki1337/Cyto-Nucs-Stardist-2D-3D 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 9 --> 13
-    line [10, 12]
+    title "podtyazhki1337/Cyto-Nucs-Stardist-2D-3D 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-21 10 → 2026-12-23 12（+2）
+2026-12-21 10 → 2026-12-24 13（+3）
 
 
 ---

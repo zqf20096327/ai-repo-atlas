@@ -1,6 +1,6 @@
 # weaviate/weaviate-python-client
 
-⭐ 232 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/weaviate/weaviate-python-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/python) · 组织维护
+⭐ 233 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/weaviate/weaviate-python-client) · [官网](https://docs.weaviate.io/weaviate/client-libraries/python) · 组织维护
 
 **Weaviate 向量数据库的官方 Python 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "weaviate/weaviate-python-client 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 229 --> 233
-    line [230, 231, 232]
+    title "weaviate/weaviate-python-client 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 229 --> 234
+    line [230, 231, 232, 233]
 ```
 
-2026-11-24 230 → 2026-12-23 232（+2）
+2026-11-25 230 → 2026-12-24 233（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # zvec-ai/zvec-agent-skills
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zvec-ai/zvec-agent-skills) · [官网](https://zvec.org/en/) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zvec-ai/zvec-agent-skills) · [官网](https://zvec.org/en/) · 组织维护 · 中文 README
 
 **给 AI Agent 用的 Zvec 向量数据库官方技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zvec-ai/zvec-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # xuhuawork/hermes-composer-predictions
 
-⭐ 13 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/xuhuawork/hermes-composer-predictions) · [官网](https://hermes-agent.nousresearch.com/marketplace/composer-predictions) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xuhuawork/hermes-composer-predictions) · [官网](https://hermes-agent.nousresearch.com/marketplace/composer-predictions) · 个人维护 · 中文 README
 
 **为 Hermes Desktop 生成下一步提示词建议的输入框插件**
 
@@ -45,12 +45,12 @@ Hermes Desktop 的官方插件目录收录扩展：在每轮回复结束后，�
 ```mermaid
 xychart-beta
     title "xuhuawork/hermes-composer-predictions 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-24"]
     y-axis "stars" 6 --> 14
-    line [7, 8, 10, 12, 13, 13]
+    line [7, 8, 10, 12, 13, 12]
 ```
 
-2026-12-04 7 → 2026-12-23 13（+6）
+2026-12-04 7 → 2026-12-24 12（+5）
 
 
 ---

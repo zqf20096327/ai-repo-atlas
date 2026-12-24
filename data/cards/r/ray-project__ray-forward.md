@@ -39,6 +39,18 @@ Ray Forward 社区活动的资料汇总仓库，收录 2020–2026 年间 42 套
 > L5: 42 original Ray Forward decks from 2022–2026. Select an event for its agenda, slides and recordings.
 > L17: ## Community Resources
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ray-project/ray-forward 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
+```
+
+2026-12-23 42 → 2026-12-24 42（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `047057961e88` · [字段定义](../../DATASET.md)*

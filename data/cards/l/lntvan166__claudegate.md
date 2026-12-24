@@ -1,6 +1,6 @@
 # lntvan166/claudegate
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lntvan166/claudegate) · [官网](https://open-vsx.org/extension/lntvan166/claudegate) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lntvan166/claudegate) · [官网](https://open-vsx.org/extension/lntvan166/claudegate) · 个人维护
 
 **给 Claude Code 改动做一键接受/回滚的 VS Code 审查扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lntvan166/claudegate 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-07 10 → 2026-12-23 10（+0）
+2026-12-07 10 → 2026-12-24 10（+0）
 
 
 ---

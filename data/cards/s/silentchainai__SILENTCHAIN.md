@@ -1,6 +1,6 @@
 # silentchainai/SILENTCHAIN
 
-⭐ 474 · Java · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/silentchainai/SILENTCHAIN) · [官网](https://silentchain.ai) · 组织维护
+⭐ 473 · Java · NOASSERTION · 推送 2026-10-03 · [GitHub](https://github.com/silentchainai/SILENTCHAIN) · [官网](https://silentchain.ai) · 组织维护
 
 **Burp Suite 扩展：用 AI 被动分析流量检测 Web 漏洞**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "silentchainai/SILENTCHAIN 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-24"]
     y-axis "stars" 467 --> 475
-    line [469, 468, 471, 472, 473, 472, 473, 474, 474]
+    line [469, 468, 471, 472, 473, 472, 473, 474, 473]
 ```
 
-2026-11-24 469 → 2026-12-23 474（+5）
+2026-11-25 469 → 2026-12-24 473（+4）
 
 
 ---

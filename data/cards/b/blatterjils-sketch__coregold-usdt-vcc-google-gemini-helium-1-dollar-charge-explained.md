@@ -1,6 +1,6 @@
 # blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained
 
-⭐ 9 · 推送 2026-12-22 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 24 · 推送 2026-12-22 · [GitHub](https://github.com/blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 Gemini API 虚拟卡绑卡 $1 预授权说明教程**
 
@@ -37,6 +37,18 @@ README 内容为一篇图文教程：解释 2026-12-18 发布的 Gemini Helium �
 
 > L2: Google launched Gemini Helium on December 18, 2026 at $1.50 per million input tokens across the Gemini API and AI St
 > L7: On December 18, 2026, **Google shipped Gemini Helium**, priced at **$1.50 per million input tokens** and **$7.50 per
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 8 --> 25
+    line [9, 24]
+```
+
+2026-12-23 9 → 2026-12-24 24（+15）
 
 
 ---

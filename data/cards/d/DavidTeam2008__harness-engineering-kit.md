@@ -1,6 +1,6 @@
 # DavidTeam2008/harness-engineering-kit
 
-⭐ 5 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/DavidTeam2008/harness-engineering-kit) · [官网](https://github.com/DavidTeam2008/harness-engineering-kit/blob/main/docs/adoption.md) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给 AI Coding Agent 项目生成可验收规则、门禁与证据链的脚手架**
 
@@ -11,7 +11,7 @@ Harness Engineering 项目管理工具（治理层），按 Instructions / State
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

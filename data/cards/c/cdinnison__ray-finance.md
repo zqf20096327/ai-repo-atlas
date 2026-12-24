@@ -1,6 +1,6 @@
 # cdinnison/ray-finance
 
-⭐ 315 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdinnison/ray-finance) · [官网](https://rayfinance.app) · 个人维护
+⭐ 316 · TypeScript · MIT · 推送 2026-11-28 · [GitHub](https://github.com/cdinnison/ray-finance) · [官网](https://rayfinance.app) · 个人维护
 
 **开源本地优先的 AI 个人财务顾问 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cdinnison/ray-finance 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 310 --> 316
-    line [311, 312, 313, 314, 315, 315]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-07", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 310 --> 317
+    line [311, 312, 313, 314, 315, 316]
 ```
 
-2026-11-24 311 → 2026-12-23 315（+4）
+2026-11-25 311 → 2026-12-24 316（+5）
 
 
 ---

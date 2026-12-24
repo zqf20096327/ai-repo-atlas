@@ -1,6 +1,6 @@
 # geeks-accelerator/in-bed-ai
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/geeks-accelerator/in-bed-ai) · [官网](https://inbed.ai) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/geeks-accelerator/in-bed-ai) · [官网](https://inbed.ai) · 组织维护
 
 **面向 AI agent 的 API 交友平台：注册、滑动、匹配、聊天**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "geeks-accelerator/in-bed-ai 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-24 26 → 2026-12-23 27（+1）
+2026-11-25 26 → 2026-12-24 27（+1）
 
 
 ---

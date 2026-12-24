@@ -1,6 +1,6 @@
 # scikit-learn-contrib/hdbscan
 
-⭐ 3,167 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-18 · [GitHub](https://github.com/scikit-learn-contrib/hdbscan) · [官网](http://hdbscan.readthedocs.io/en/latest/) · 组织维护
+⭐ 3,168 · Jupyter Notebook · BSD-3-Clause · 推送 2026-11-18 · [GitHub](https://github.com/scikit-learn-contrib/hdbscan) · [官网](http://hdbscan.readthedocs.io/en/latest/) · 组织维护
 
 **HDBSCAN 密度聚类算法的 Python 高性能实现**
 
@@ -45,12 +45,12 @@ scikit-learn-contrib 下的层次密度聚类库：在变化的 epsilon 值上�
 ```mermaid
 xychart-beta
     title "scikit-learn-contrib/hdbscan 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 3159 --> 3168
-    line [3160, 3161, 3162, 3163, 3164, 3166, 3167, 3167]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 3159 --> 3169
+    line [3160, 3161, 3162, 3163, 3164, 3166, 3167, 3168]
 ```
 
-2026-11-24 3,160 → 2026-12-23 3,167（+7）
+2026-11-25 3,160 → 2026-12-24 3,168（+8）
 
 
 ---

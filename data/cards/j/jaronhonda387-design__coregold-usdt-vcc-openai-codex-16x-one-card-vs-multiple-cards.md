@@ -1,6 +1,6 @@
 # jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards
 
-⭐ 3 · 推送 2026-12-22 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 18 · 推送 2026-12-22 · [GitHub](https://github.com/jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手的 CoreGold 虚拟卡分卡付费 AI 订阅教程**
 
@@ -39,6 +39,18 @@
 > L12: **The Smart 3-Card Beginner Setup on CoreGold**:
 > L17: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 > L22: #### Step 2: Deposit USDT Once into "My Wallet"
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaronhonda387-design/coregold-usdt-vcc-openai-codex-16x-one-card-vs-multiple-cards 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 19
+    line [3, 18]
+```
+
+2026-12-23 3 → 2026-12-24 18（+15）
 
 
 ---

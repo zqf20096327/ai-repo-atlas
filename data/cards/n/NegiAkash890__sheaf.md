@@ -1,6 +1,6 @@
 # NegiAkash890/sheaf
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NegiAkash890/sheaf) · [官网](https://sheaf-site-nine-rouge.vercel.app/) · 个人维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NegiAkash890/sheaf) · [官网](https://sheaf-site-nine-rouge.vercel.app/) · 个人维护
 
 **本地 AI 整理 Mac 杂乱文件夹的桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NegiAkash890/sheaf 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 3 --> 11
-    line [4, 6, 8, 9, 10, 10]
+    title "NegiAkash890/sheaf 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 5 --> 11
+    line [6, 8, 9, 10, 10]
 ```
 
-2026-11-24 4 → 2026-12-23 10（+6）
+2026-11-25 6 → 2026-12-24 10（+4）
 
 
 ---

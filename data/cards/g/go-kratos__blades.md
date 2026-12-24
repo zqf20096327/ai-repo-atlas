@@ -1,6 +1,6 @@
 # go-kratos/blades
 
-⭐ 826 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/go-kratos/blades) · [官网](https://go-kratos.dev/blades/) · 组织维护
+⭐ 826 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/go-kratos/blades) · [官网](https://go-kratos.dev/blades/) · 组织维护
 
 **Go 语言事件驱动的多模态 AI Agent 框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "go-kratos/blades 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-24"]
     y-axis "stars" 822 --> 827
     line [825, 824, 823, 824, 825, 826, 826]
 ```
 
-2026-11-24 825 → 2026-12-23 826（+1）
+2026-11-25 825 → 2026-12-24 826（+1）
 
 
 ---

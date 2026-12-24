@@ -43,13 +43,13 @@ langchain-ai 维护的部署示例仓库，提供一个在生产环境运行 Lan
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/deployment-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    title "langchain-ai/deployment-cookbook 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23, 23]
 ```
 
-2026-11-24 20 → 2026-12-23 23（+3）
+2026-11-25 21 → 2026-12-24 23（+2）
 
 
 ---

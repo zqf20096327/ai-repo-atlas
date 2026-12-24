@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmix-framework/jmix-crm 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 30 --> 33
-    line [31, 32, 32]
+    title "jmix-framework/jmix-crm 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-24 31 → 2026-12-23 32（+1）
+2026-11-25 32 → 2026-12-24 32（+0）
 
 
 ---

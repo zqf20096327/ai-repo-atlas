@@ -1,6 +1,6 @@
 # qiz029/dscode
 
-⭐ 383 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qiz029/dscode) · [官网](https://www.npmjs.com/package/@toddzheng024/dscode) · 个人维护 · 中文 README
+⭐ 382 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/qiz029/dscode) · [官网](https://www.npmjs.com/package/@toddzheng024/dscode) · 个人维护 · 中文 README
 
 **终端里的 DeepSeek 编码 agent：会话桥接与子代理协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qiz029/dscode 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 322 --> 1063
-    line [1002, 1001, 936, 832, 412, 383, 383]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 320 --> 1064
+    line [1002, 1001, 936, 832, 412, 383, 382]
 ```
 
-2026-11-24 1,002 → 2026-12-23 383（-619）
+2026-11-25 1,002 → 2026-12-24 382（-620）
 
 
 ---

@@ -1,6 +1,6 @@
 # evilmartians/agent-skills
 
-⭐ 76 · Shell · MIT · 推送 2026-12-18 · [GitHub](https://github.com/evilmartians/agent-skills) · [官网](https://evilmartians.com/agent-skills) · 组织维护
+⭐ 76 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/evilmartians/agent-skills) · [官网](https://evilmartians.com/agent-skills) · 组织维护
 
 **为 AI 编码 agent 提供可安装技能包的设计工程团队仓库**
 
@@ -46,12 +46,12 @@ Evil Martians 将其团队内部使用并打包的 Agent Skills 汇集于此仓�
 ```mermaid
 xychart-beta
     title "evilmartians/agent-skills 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 66 --> 77
-    line [67, 68, 69, 70, 71, 72, 73, 74, 76]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 67 --> 77
+    line [68, 69, 70, 71, 72, 73, 74, 76, 76]
 ```
 
-2026-11-24 67 → 2026-12-23 76（+9）
+2026-11-25 68 → 2026-12-24 76（+8）
 
 
 ---

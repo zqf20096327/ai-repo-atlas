@@ -1,6 +1,6 @@
 # wangwingzero/tokzip
 
-⭐ 14 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/wangwingzero/tokzip) · 个人维护 · 中文 README
+⭐ 14 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wangwingzero/tokzip) · 个人维护 · 中文 README
 
 **为 AI 编程助手减少重复上下文上传的自托管代理网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wangwingzero/tokzip 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-16 14 → 2026-12-23 14（+0）
+2026-12-16 14 → 2026-12-24 14（+0）
 
 
 ---

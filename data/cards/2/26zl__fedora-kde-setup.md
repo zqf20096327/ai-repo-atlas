@@ -1,6 +1,6 @@
 # 26zl/fedora-kde-setup
 
-⭐ 17 · Shell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/26zl/fedora-kde-setup) · 个人维护
+⭐ 17 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/26zl/fedora-kde-setup) · 个人维护
 
 **Fedora 45 KDE 装机后自动配置脚本集：按硬件适配游戏与桌面环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "26zl/fedora-kde-setup 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-24"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 17（+2）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

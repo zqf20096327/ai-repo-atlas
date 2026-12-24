@@ -1,6 +1,6 @@
 # JopenChen/dsh-go
 
-⭐ 30 · Go · MIT · 推送 2026-09-12 · [GitHub](https://github.com/JopenChen/dsh-go) · 个人维护 · 中文 README
+⭐ 31 · Go · MIT · 推送 2026-09-12 · [GitHub](https://github.com/JopenChen/dsh-go) · 个人维护 · 中文 README
 
 **纯 Go 进程内 DeepSeek Harness Agent 参考实现，供阅读复刻内核**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JopenChen/dsh-go 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 25 --> 31
-    line [26, 27, 26, 27, 28, 30, 30]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 25 --> 32
+    line [26, 27, 26, 27, 28, 30, 31]
 ```
 
-2026-11-24 26 → 2026-12-23 30（+4）
+2026-11-25 26 → 2026-12-24 31（+5）
 
 
 ---

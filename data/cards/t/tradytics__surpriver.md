@@ -1,6 +1,6 @@
 # tradytics/surpriver
 
-⭐ 1,895 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://tradytics.com/docs/options-flow?utm_source=github&utm_medium=about&utm_campaign=surpriver) · 个人维护
+⭐ 1,896 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/tradytics/surpriver) · [官网](https://tradytics.com/docs/options-flow?utm_source=github&utm_medium=about&utm_campaign=surpriver) · 个人维护
 
 **用机器学习与异常检测筛选异动股票的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tradytics/surpriver 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 1886 --> 1896
-    line [1887, 1888, 1890, 1892, 1893, 1894, 1895, 1894, 1895, 1894, 1895, 1895]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 1886 --> 1897
+    line [1887, 1888, 1890, 1892, 1893, 1894, 1895, 1894, 1895, 1894, 1895, 1896]
 ```
 
-2026-11-26 1,887 → 2026-12-23 1,895（+8）
+2026-11-26 1,887 → 2026-12-24 1,896（+9）
 
 
 ---

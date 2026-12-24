@@ -1,6 +1,6 @@
 # nntile/nntile
 
-⭐ 58 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nntile/nntile) · 组织维护
+⭐ 59 · C++ · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nntile/nntile) · 组织维护
 
 **面向大模型训练的分布式任务并行训练框架**
 
@@ -46,12 +46,12 @@ NNTile 是一个任务并行范式的神经网络训练框架，通过任务在�
 ```mermaid
 xychart-beta
     title "nntile/nntile 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-24 57 → 2026-12-23 58（+1）
+2026-11-25 57 → 2026-12-24 59（+2）
 
 
 ---

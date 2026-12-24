@@ -1,6 +1,6 @@
 # theshu2024/agent-pet
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/theshu2024/agent-pet) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/theshu2024/agent-pet) · 个人维护 · 中文 README
 
 **统一展示多个 AI 编码 Agent 运行状态的跨平台桌面宠物**
 
@@ -40,6 +40,18 @@ Monorepo 含两个包：agent-state 是 UI 无关的本地状态 SDK 与 SSE Hub
 > L4: 1. **`@agent-pet/agent-state`** (`packages/agent-state`) — A **UI-agnostic universal local AI Agent state SDK & SSE 
 > L11:                              │  Providers (Cordis / Hooks / Webhook)
 > L54: npx agent-pet connect workbuddy   # One-click inject hooks (with .bak backup)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "theshu2024/agent-pet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-23 6 → 2026-12-24 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/Agent-Framework-Samples
 
-⭐ 418 · Jupyter Notebook · MIT · 推送 2026-06-28 · [GitHub](https://github.com/microsoft/Agent-Framework-Samples) · [官网](https://github.com/microsoft/agent-framework) · 组织维护
+⭐ 419 · Jupyter Notebook · MIT · 推送 2026-06-28 · [GitHub](https://github.com/microsoft/Agent-Framework-Samples) · [官网](https://github.com/microsoft/agent-framework) · 组织维护
 
 **微软 Agent Framework 官方示例教程库：Python/.NET 双栈学建智能体**
 
@@ -45,13 +45,13 @@ microsoft/agent-framework 的配套实操示例仓库，含 10 个章节（00-09
 
 ```mermaid
 xychart-beta
-    title "microsoft/Agent-Framework-Samples 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 396 --> 420
-    line [398, 399, 404, 405, 407, 408, 409, 411, 412, 414, 415, 417, 418, 418]
+    title "microsoft/Agent-Framework-Samples 星数(近 13 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 397 --> 421
+    line [399, 404, 405, 407, 408, 409, 411, 412, 414, 415, 417, 418, 419]
 ```
 
-2026-11-24 398 → 2026-12-23 418（+20）
+2026-11-25 399 → 2026-12-24 419（+20）
 
 
 ---

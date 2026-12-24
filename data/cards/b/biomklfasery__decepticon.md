@@ -1,6 +1,6 @@
 # biomklfasery/decepticon
 
-⭐ 394 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/biomklfasery/decepticon) · [官网](https://biomklfasery.github.io/decepticon/) · 个人维护
+⭐ 398 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/biomklfasery/decepticon) · [官网](https://biomklfasery.github.io/decepticon/) · 个人维护
 
 **面向授权渗透测试场景的自主 AI 红队 Agent**
 
@@ -40,6 +40,18 @@
 > L7: **Autonomous AI red-team agent — orchestrates the full pentest workflow**
 > L18: Autonomous AI red-team agent — orchestrates the full pentest workflow
 > L21: - LangGraph orchestration with multi-tool collaboration
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "biomklfasery/decepticon 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 393 --> 399
+    line [394, 398]
+```
+
+2026-12-23 394 → 2026-12-24 398（+4）
 
 
 ---

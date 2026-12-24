@@ -1,6 +1,6 @@
 # ThinkFlowLab/openSkydive
 
-⭐ 244 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
+⭐ 277 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ThinkFlowLab/openSkydive) · [官网](https://thinkflowlab.ai/openskydive/) · 组织维护 · 中文 README
 
 **开源桌面代理：用语音/文字/MCP 让任意模型操控桌面应用**
 
@@ -45,13 +45,13 @@ Apache-2.0 许可的免费桌面 agent，覆盖 macOS、Windows、Linux。用户
 
 ```mermaid
 xychart-beta
-    title "ThinkFlowLab/openSkydive 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 267
-    line [12, 91, 126, 142, 166, 214, 244]
+    title "ThinkFlowLab/openSkydive 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 303
+    line [12, 91, 126, 142, 166, 214, 244, 277]
 ```
 
-2026-12-17 12 → 2026-12-23 244（+232）
+2026-12-17 12 → 2026-12-24 277（+265）
 
 
 ---

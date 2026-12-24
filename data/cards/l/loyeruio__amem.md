@@ -1,6 +1,6 @@
 # loyeruio/amem
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/loyeruio/amem) · 个人维护 · 中文 README
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/loyeruio/amem) · 个人维护 · 中文 README
 
 **给 AI 编码代理提供本地统一记忆层的 MCP 记忆中枢**
 
@@ -47,12 +47,12 @@ Amem (Agent Memory) 是面向 AI 编码代理的本地记忆中枢：以单个 R
 ```mermaid
 xychart-beta
     title "loyeruio/amem 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-23 3（+0）
+2026-12-19 3 → 2026-12-24 3（+0）
 
 
 ---

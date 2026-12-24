@@ -1,6 +1,6 @@
 # lancedb/lancedb-c
 
-⭐ 15 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/lancedb/lancedb-c) · 组织维护
+⭐ 15 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lancedb/lancedb-c) · 组织维护
 
 **LanceDB 的 C/C++ FFI 绑定，供 C 系应用使用向量数据库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lancedb/lancedb-c 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

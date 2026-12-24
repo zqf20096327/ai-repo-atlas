@@ -1,6 +1,6 @@
 # vbalagovic/cars-dataset
 
-⭐ 30 · 推送 2026-07-08 · [GitHub](https://github.com/vbalagovic/cars-dataset) · 个人维护
+⭐ 31 · 推送 2026-07-08 · [GitHub](https://github.com/vbalagovic/cars-dataset) · 个人维护
 
 **汽车/卡车/摩托车规格与市场价格数据集（含 API）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vbalagovic/cars-dataset 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 29, 30, 30]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-16", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 29, 30, 31]
 ```
 
-2026-11-24 29 → 2026-12-23 30（+1）
+2026-11-25 29 → 2026-12-24 31（+2）
 
 
 ---

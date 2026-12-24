@@ -1,6 +1,6 @@
 # VoxelCubes/PanelCleaner
 
-⭐ 495 · Python · GPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/VoxelCubes/PanelCleaner) · 个人维护
+⭐ 496 · Python · GPL-3.0 · 推送 2026-09-22 · [GitHub](https://github.com/VoxelCubes/PanelCleaner) · 个人维护
 
 **用机器学习自动清除漫画气泡文字的清理工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VoxelCubes/PanelCleaner 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 491 --> 496
-    line [493, 492, 493, 494, 495, 494, 495, 495]
+    title "VoxelCubes/PanelCleaner 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 491 --> 497
+    line [492, 493, 494, 495, 494, 495, 496]
 ```
 
-2026-11-24 493 → 2026-12-23 495（+2）
+2026-11-25 492 → 2026-12-24 496（+4）
 
 
 ---

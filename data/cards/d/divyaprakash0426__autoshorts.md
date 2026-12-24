@@ -1,6 +1,6 @@
 # divyaprakash0426/autoshorts
 
-⭐ 211 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/divyaprakash0426/autoshorts) · 个人维护
+⭐ 212 · Python · Apache-2.0 · 推送 2026-11-05 · [GitHub](https://github.com/divyaprakash0426/autoshorts) · 个人维护
 
 **把长视频自动剪成竖屏短片段的 AI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "divyaprakash0426/autoshorts 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-24"]
     y-axis "stars" 209 --> 213
-    line [210, 211, 212, 211, 211]
+    line [210, 211, 212, 211, 212]
 ```
 
-2026-11-24 210 → 2026-12-23 211（+1）
+2026-11-25 210 → 2026-12-24 212（+2）
 
 
 ---

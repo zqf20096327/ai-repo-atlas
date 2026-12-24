@@ -1,6 +1,6 @@
 # NITISH-R-G/campaign-intelligence-agent
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NITISH-R-G/campaign-intelligence-agent) · [官网](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/NITISH-R-G/campaign-intelligence-agent) · [官网](https://www.hackerrank.com/contests/hackerrank-orchestrate-december26/challenges/are-the-campaigns-working/leaderboard) · 个人维护
 
 **营销决策多模态 AI Agent：分析活动证据、评估实验并做预算分配**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NITISH-R-G/campaign-intelligence-agent 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-17 5 → 2026-12-23 6（+1）
+2026-12-17 5 → 2026-12-24 7（+2）
 
 
 ---

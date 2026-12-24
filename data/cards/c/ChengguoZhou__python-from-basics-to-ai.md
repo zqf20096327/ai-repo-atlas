@@ -1,6 +1,6 @@
 # ChengguoZhou/python-from-basics-to-ai
 
-⭐ 10 · Jupyter Notebook · 推送 2026-04-11 · [GitHub](https://github.com/ChengguoZhou/python-from-basics-to-ai) · [官网](https://www.bilibili.com/video/BV1sHU9BmEne) · 个人维护 · 中文 README
+⭐ 11 · Jupyter Notebook · 推送 2026-04-11 · [GitHub](https://github.com/ChengguoZhou/python-from-basics-to-ai) · [官网](https://www.bilibili.com/video/BV1sHU9BmEne) · 个人维护 · 中文 README
 
 **Python 初学者的入门学习练习合集，含 AI 应用方向**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChengguoZhou/python-from-basics-to-ai 星数(近 2 点)"
-    x-axis ["2026-11-16", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-17", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-16 10 → 2026-12-23 10（+0）
+2026-11-17 10 → 2026-12-24 11（+1）
 
 
 ---

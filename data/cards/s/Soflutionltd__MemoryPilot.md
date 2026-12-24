@@ -1,6 +1,6 @@
 # Soflutionltd/MemoryPilot
 
-⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 个人维护
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Soflutionltd/MemoryPilot) · [官网](https://soflution.com) · 个人维护
 
 **为 AI 编码代理提供本地记忆与笔记的 Rust MCP 服务器**
 
@@ -47,12 +47,12 @@ MemoryPilot 作为单一 Rust 二进制的本地 MCP 服务器，为 Cursor、Cl
 ```mermaid
 xychart-beta
     title "Soflutionltd/MemoryPilot 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-05", "2026-12-24"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 20（+2）
 
 
 ---

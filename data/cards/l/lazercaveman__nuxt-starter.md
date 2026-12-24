@@ -1,6 +1,6 @@
 # lazercaveman/nuxt-starter
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lazercaveman/nuxt-starter) · [官网](https://alisoueidan.com/blog/nuxt-starter-kit-your-launchpad-for-modern-web-development) · 个人维护
+⭐ 92 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lazercaveman/nuxt-starter) · [官网](https://alisoueidan.com/blog/nuxt-starter-kit-your-launchpad-for-modern-web-development) · 个人维护
 
 **预配置的 Nuxt 4 项目模板，含工具链与 Claude Code 配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lazercaveman/nuxt-starter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-24 92 → 2026-12-23 92（+0）
+2026-11-25 92 → 2026-12-24 92（+0）
 
 
 ---

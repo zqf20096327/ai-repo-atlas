@@ -1,6 +1,6 @@
 # yangheng95/opencorvus
 
-⭐ 308 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护
+⭐ 308 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yangheng95/opencorvus) · [官网](https://opencorvus.com) · 个人维护
 
 **多小时长任务的开源多智能体编排运行时与工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yangheng95/opencorvus 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-24"]
     y-axis "stars" 307 --> 309
     line [308, 308]
 ```
 
-2026-12-14 308 → 2026-12-23 308（+0）
+2026-12-14 308 → 2026-12-24 308（+0）
 
 
 ---

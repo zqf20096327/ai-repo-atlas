@@ -1,6 +1,6 @@
 # serpro69/capy
 
-⭐ 17 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/serpro69/capy) · 个人维护
+⭐ 17 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/serpro69/capy) · 个人维护
 
 **本地 MCP 服务器：帮编程代理处理大输出、免撑爆上下文**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "serpro69/capy 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 14 --> 18
     line [15, 17, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 17（+2）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

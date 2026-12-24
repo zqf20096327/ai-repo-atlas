@@ -1,6 +1,6 @@
 # bharinosha/ai-image
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bharinosha/ai-image) · [官网](https://bharinosha.github.io/ai-image/) · 个人维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/bharinosha/ai-image) · [官网](https://bharinosha.github.io/ai-image/) · 个人维护
 
 **面向 AI 图像生成用户的提示词构建 CLI 工具**
 
@@ -45,12 +45,12 @@ Python 编写的命令行工具，用于构建 AI 图像生成提示词：提供
 ```mermaid
 xychart-beta
     title "bharinosha/ai-image 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 9 --> 66
+    line [13, 62]
 ```
 
-2026-12-21 13 → 2026-12-23 13（+0）
+2026-12-21 13 → 2026-12-24 62（+49）
 
 
 ---

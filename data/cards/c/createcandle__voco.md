@@ -1,6 +1,6 @@
 # createcandle/voco
 
-⭐ 30 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/createcandle/voco) · [官网](https://www.candlesmarthome.com/voco-privacy-friendly-voice-control) · 组织维护
+⭐ 30 · Python · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/createcandle/voco) · [官网](https://www.candlesmarthome.com/voco-privacy-friendly-voice-control) · 组织维护
 
 **面向 Candle/WebThings 智能家居的本地语音控制助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "createcandle/voco 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-24 30 → 2026-12-23 30（+0）
+2026-11-25 30 → 2026-12-24 30（+0）
 
 
 ---

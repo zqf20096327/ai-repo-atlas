@@ -1,6 +1,6 @@
 # hexwander/colabhive
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hexwander/colabhive) · [官网](https://hexwander.github.io/colabhive/) · 个人维护 · 中文 README
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/hexwander/colabhive) · [官网](https://hexwander.github.io/colabhive/) · 个人维护 · 中文 README
 
 **把多个 Google Colab 账户池化成自托管 GPU 集群与 MCP 路由器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hexwander/colabhive 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 5, 7, 8, 9, 10, 10]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 7, 8, 9, 10, 12]
 ```
 
-2026-11-24 3 → 2026-12-23 10（+7）
+2026-11-25 3 → 2026-12-24 12（+9）
 
 
 ---

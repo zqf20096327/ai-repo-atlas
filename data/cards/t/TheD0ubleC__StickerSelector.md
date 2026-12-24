@@ -1,6 +1,6 @@
 # TheD0ubleC/StickerSelector
 
-⭐ 34 · Python · GPL-3.0 · 推送 2026-01-03 · [GitHub](https://github.com/TheD0ubleC/StickerSelector) · 个人维护 · 中文 README
+⭐ 33 · Python · GPL-3.0 · 推送 2026-01-03 · [GitHub](https://github.com/TheD0ubleC/StickerSelector) · 个人维护 · 中文 README
 
 **AI 聊天场景的表情包语义选择服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheD0ubleC/StickerSelector 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    line [33, 34, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 34（+1）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

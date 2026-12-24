@@ -1,6 +1,6 @@
 # prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark) · 个人维护
 
 **在单台 DGX Spark 上运行 NemoChonk 95B 的部署配方**
 
@@ -40,6 +40,18 @@
 > L12: an OpenAI-compatible API with the Hibana
 > L13: engine.
 > L141: |Engine|prestonlogan/hibana @ `09c401a1e9cf05f0a2640de7d7200a1a61b70fc7`, a fork of Hibana|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "prestonlogan/Mistral5-NemoChonk-Nano-Single-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-23 5 → 2026-12-24 7（+2）
 
 
 ---

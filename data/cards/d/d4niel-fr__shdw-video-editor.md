@@ -1,6 +1,6 @@
 # d4niel-fr/shdw-video-editor
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/d4niel-fr/shdw-video-editor) · [官网](https://github.com/d4niel-fr/shdw-video-editor/releases/latest) · 个人维护
+⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-10-16 · [GitHub](https://github.com/d4niel-fr/shdw-video-editor) · [官网](https://github.com/d4niel-fr/shdw-video-editor/releases/latest) · 个人维护
 
 **开发者/创作者的开源 AI 视频编辑器：agent 写代码做动效**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "d4niel-fr/shdw-video-editor 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 9 --> 19
-    line [10, 12, 13, 15, 16, 17, 18, 18]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 9 --> 20
+    line [10, 12, 13, 15, 16, 17, 18, 19]
 ```
 
-2026-11-24 10 → 2026-12-23 18（+8）
+2026-11-25 10 → 2026-12-24 19（+9）
 
 
 ---

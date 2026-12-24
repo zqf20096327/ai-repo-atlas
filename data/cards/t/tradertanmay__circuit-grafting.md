@@ -1,6 +1,6 @@
 # tradertanmay/circuit-grafting
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tradertanmay/circuit-grafting) · [官网](https://tradertanmay.github.io/circuit-grafting/) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tradertanmay/circuit-grafting) · [官网](https://tradertanmay.github.io/circuit-grafting/) · 个人维护
 
 **将精确算术电路零梯度编译进预训练 LLM 权重的研究复现套件**
 
@@ -40,6 +40,18 @@
 > L15: **Circuit-Grafting compiles exact algorithms directly into pretrained LLM weights without training data, gradient u
 > L17: We append a sparse circuit (`≤ 0.057%` extra active weights) alongside unmodified pretrained weights (`W_NL ⊕ W_cir
 > L99: |**Colab / Jupyter Notebook**|Notebook with `4.60 GiB` `INT4 + FP32 Sidecar` mode (fits on a free T4 GPU)|`notebook
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tradertanmay/circuit-grafting 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

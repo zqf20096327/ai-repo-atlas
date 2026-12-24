@@ -1,6 +1,6 @@
 # JGalego/shem
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/JGalego/shem) · [官网](https://jgalego.github.io/shem) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/JGalego/shem) · [官网](https://jgalego.github.io/shem) · 个人维护
 
 **把模型、容器和 VM 打包为 OCI 镜像并运行的实验性运行时**
 
@@ -45,12 +45,12 @@ Rust 编写的实验性工具，把宿主机当作 hypervisor：模型镜像可�
 ```mermaid
 xychart-beta
     title "JGalego/shem 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-18", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-23 4（+1）
+2026-12-13 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kolyan1414/ComfyUI-MeshAxiom-Base
 
-⭐ 11 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Kolyan1414/ComfyUI-MeshAxiom-Base) · 个人维护
+⭐ 12 · Python · 推送 2026-12-19 · [GitHub](https://github.com/Kolyan1414/ComfyUI-MeshAxiom-Base) · 个人维护
 
 **ComfyUI 节点：单张图片生成指定面数的 3D 网格**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kolyan1414/ComfyUI-MeshAxiom-Base 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 7 --> 12
-    line [8, 11]
+    title "Kolyan1414/ComfyUI-MeshAxiom-Base 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 7 --> 13
+    line [8, 11, 12]
 ```
 
-2026-12-21 8 → 2026-12-23 11（+3）
+2026-12-21 8 → 2026-12-24 12（+4）
 
 
 ---

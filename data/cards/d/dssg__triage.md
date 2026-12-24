@@ -1,6 +1,6 @@
 # dssg/triage
 
-⭐ 202 · Jupyter Notebook · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/dssg/triage) · 组织维护
+⭐ 201 · Jupyter Notebook · NOASSERTION · 推送 2026-10-28 · [GitHub](https://github.com/dssg/triage) · 组织维护
 
 **面向公共政策的通用风险建模与预测工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dssg/triage 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 201 --> 203
-    line [202, 202]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 200 --> 203
+    line [202, 201]
 ```
 
-2026-11-24 202 → 2026-12-23 202（+0）
+2026-11-25 202 → 2026-12-24 201（-1）
 
 
 ---

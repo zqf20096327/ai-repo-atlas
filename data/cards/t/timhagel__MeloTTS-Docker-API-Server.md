@@ -1,6 +1,6 @@
 # timhagel/MeloTTS-Docker-API-Server
 
-⭐ 55 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/timhagel/MeloTTS-Docker-API-Server) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/timhagel/MeloTTS-Docker-API-Server) · 个人维护
 
 **用 Docker 将 MeloTTS 语音合成封装为 HTTP API 的服务器镜像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "timhagel/MeloTTS-Docker-API-Server 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-18", "2026-12-24"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-12-18 55 → 2026-12-23 55（+0）
+2026-12-18 55 → 2026-12-24 56（+1）
 
 
 ---

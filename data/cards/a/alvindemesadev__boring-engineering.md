@@ -1,6 +1,6 @@
 # alvindemesadev/boring-engineering
 
-⭐ 28 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/alvindemesadev/boring-engineering) · [官网](boring-engineering.pages.dev) · 个人维护
+⭐ 29 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/alvindemesadev/boring-engineering) · [官网](boring-engineering.pages.dev) · 个人维护
 
 **防止 AI 编程代理过度设计的 SKILL.md 决策技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvindemesadev/boring-engineering 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 27, 28, 28]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 27, 28, 29]
 ```
 
-2026-11-24 25 → 2026-12-23 28（+3）
+2026-11-25 25 → 2026-12-24 29（+4）
 
 
 ---

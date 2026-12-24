@@ -1,6 +1,6 @@
 # HaiTrung-Workspace/tidymint
 
-⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/HaiTrung-Workspace/tidymint) · [官网](https://tidymint.app) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HaiTrung-Workspace/tidymint) · [官网](https://tidymint.app) · 个人维护
 
 **面向 AI 工具使用者的开源 Mac 清理工具**
 
@@ -46,12 +46,12 @@ macOS 14+ 的免费开源清理工具，核心机制是所有清理动作先移�
 ```mermaid
 xychart-beta
     title "HaiTrung-Workspace/tidymint 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-24 9 → 2026-12-23 10（+1）
+2026-11-25 9 → 2026-12-24 10（+1）
 
 
 ---

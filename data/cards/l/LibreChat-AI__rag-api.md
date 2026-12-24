@@ -1,6 +1,6 @@
 # LibreChat-AI/rag-api
 
-⭐ 935 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LibreChat-AI/rag-api) · [官网](https://librechat.ai/) · 组织维护
+⭐ 936 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LibreChat-AI/rag-api) · [官网](https://librechat.ai/) · 组织维护
 
 **基于 FastAPI 的 ID 级文档索引与检索 RAG API 服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LibreChat-AI/rag-api 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 927 --> 936
-    line [928, 929, 930, 931, 932, 933, 934, 935]
+    title "LibreChat-AI/rag-api 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 927 --> 937
+    line [928, 929, 930, 931, 932, 933, 934, 935, 936]
 ```
 
-2026-11-24 928 → 2026-12-23 935（+7）
+2026-11-25 928 → 2026-12-24 936（+8）
 
 
 ---

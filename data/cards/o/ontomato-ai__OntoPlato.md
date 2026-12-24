@@ -1,6 +1,6 @@
 # ontomato-ai/OntoPlato
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
+⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ontomato-ai/OntoPlato) · [官网](https://github.com/ontomato-ai/OntoPlato/blob/main/docs/README.md) · 组织维护 · 中文 README
 
 **企业本体与 Agent 平台：统一业务语义与权限治理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ontomato-ai/OntoPlato 星数(近 16 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 7 --> 47
-    line [10, 13, 15, 16, 22, 33, 35, 36, 37, 38, 40, 41, 42, 43, 44, 44]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 7 --> 49
+    line [10, 13, 15, 16, 22, 33, 35, 36, 37, 38, 40, 41, 42, 43, 44, 46]
 ```
 
-2026-12-03 10 → 2026-12-23 44（+34）
+2026-12-03 10 → 2026-12-24 46（+36）
 
 
 ---

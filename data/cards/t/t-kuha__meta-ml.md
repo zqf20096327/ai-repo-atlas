@@ -1,6 +1,6 @@
 # t-kuha/meta-ml
 
-⭐ 17 · BitBake · MIT · 推送 2026-12-19 · [GitHub](https://github.com/t-kuha/meta-ml) · 个人维护
+⭐ 17 · BitBake · MIT · 推送 2026-12-23 · [GitHub](https://github.com/t-kuha/meta-ml) · 个人维护
 
 **为 Zynq 嵌入式设备提供机器学习库的 Yocto 配方层**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "t-kuha/meta-ml 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 17（+0）
 
 
 ---

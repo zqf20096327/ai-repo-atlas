@@ -1,6 +1,6 @@
 # wangjue520/wwy-launcher
 
-⭐ 113 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
 
 **给不懂 Python 的用户一键部署和启动 ComfyUI/Forge 的启动器**
 
@@ -41,6 +41,18 @@ Windows 桌面启动器，管理 ComfyUI 与 Forge WebUI（Neo/Classic）两种�
 > L7: 面向不懂 Python 的用户：界面美观、开箱即用、出错有提示（界面支持简体中文 / English / 日本語 / 繁體中文，第一次打开跟随系统语言）。
 > L24: - **一个启动器管两种后端**：ComfyUI 和 Forge WebUI 都支持，自动识别安装类型
 > L27: - **一键部署**：Forge Neo（推荐）/ Classic / ComfyUI，便携 Python + Git + 源码 + torch 预下载全自动
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangjue520/wwy-launcher 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 112 --> 115
+    line [113, 114]
+```
+
+2026-12-23 113 → 2026-12-24 114（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # triwifarma-commits/sitaka-academic-research-suite
 
-⭐ 79 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
+⭐ 102 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
 
 **面向研究者的零幻觉学术研究套件：核查引用并产出论文**
 
@@ -40,6 +40,18 @@
 
 > L5: **Stop hallucinated citations — verified academic research across 25 scholarly databases, from literature discovery 
 > L22: **Sitaka** unifies **25 scholarly databases**, **biomedical & classical heritage companions**, **10 MCP servers**, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 77 --> 104
+    line [79, 102]
+```
+
+2026-12-23 79 → 2026-12-24 102（+23）
 
 
 ---

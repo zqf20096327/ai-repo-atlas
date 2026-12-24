@@ -1,6 +1,6 @@
 # tarepan/VoiceConversionLab
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tarepan/VoiceConversionLab) · [官网](https://twitter.com/VoiceConversion) · 个人维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tarepan/VoiceConversionLab) · [官网](https://twitter.com/VoiceConversion) · 个人维护
 
 **语音转换研究论文的自动收集与社区确认清单**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "tarepan/VoiceConversionLab 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-24 99 → 2026-12-23 99（+0）
+2026-11-25 99 → 2026-12-24 99（+0）
 
 
 ---

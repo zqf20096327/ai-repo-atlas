@@ -1,6 +1,6 @@
 # goccy/sheena
 
-⭐ 44 · Go · MIT · 推送 2026-09-10 · [GitHub](https://github.com/goccy/sheena) · 组织维护
+⭐ 45 · Go · MIT · 推送 2026-09-10 · [GitHub](https://github.com/goccy/sheena) · 组织维护
 
 **Go 进程内沙箱库：安全执行 AI agent 请求的工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "goccy/sheena 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 43 --> 45
-    line [44, 44]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 43 --> 46
+    line [44, 45]
 ```
 
-2026-11-24 44 → 2026-12-23 44（+0）
+2026-11-25 44 → 2026-12-24 45（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # skttr87/getsu
 
-⭐ 36 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skttr87/getsu) · [官网](https://skttr87.github.io/getsu/) · 个人维护
 
 **给 Windows 用户在任意应用中实时消除麦克风噪音的离线工具**
 
@@ -45,13 +45,13 @@ Getsu 是 Windows 桌面应用，通过 VB-CABLE 虚拟声卡介入麦克风链�
 
 ```mermaid
 xychart-beta
-    title "skttr87/getsu 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 26 --> 37
-    line [27, 28, 29, 30, 31, 33, 36, 36]
+    title "skttr87/getsu 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 27 --> 37
+    line [28, 29, 30, 31, 33, 36, 35]
 ```
 
-2026-11-24 27 → 2026-12-23 36（+9）
+2026-11-25 28 → 2026-12-24 35（+7）
 
 
 ---

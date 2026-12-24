@@ -1,6 +1,6 @@
 # bmarshall511/forexflow
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-05-16 · [GitHub](https://github.com/bmarshall511/forexflow) · [官网](https://bmarshall511.github.io/forexflow/) · 个人维护
+⭐ 15 · TypeScript · AGPL-3.0 · 推送 2026-05-16 · [GitHub](https://github.com/bmarshall511/forexflow) · [官网](https://bmarshall511.github.io/forexflow/) · 个人维护
 
 **自托管外汇交易平台：实时 OANDA 接入、AI 交易分析与自动交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bmarshall511/forexflow 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NiharShrotri/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "NiharShrotri/llm-wiki 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 57 --> 60
-    line [58, 59]
+    line [58, 59, 59]
 ```
 
-2026-11-24 58 → 2026-12-23 59（+1）
+2026-11-25 58 → 2026-12-24 59（+1）
 
 
 ---

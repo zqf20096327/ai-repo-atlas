@@ -1,6 +1,6 @@
 # icyaaaww/fathom
 
-⭐ 4 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/icyaaaww/fathom) · 个人维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-11-28 · [GitHub](https://github.com/icyaaaww/fathom) · 个人维护 · 中文 README
 
 **为编码 Agent 提供确定性代码上下文编译与爆炸半径门禁**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "icyaaaww/fathom 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-09 3 → 2026-12-23 4（+1）
+2026-12-09 3 → 2026-12-24 5（+2）
 
 
 ---

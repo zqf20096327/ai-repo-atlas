@@ -1,6 +1,6 @@
 # rtgdgh/abliterated-gpt
 
-⭐ 28 · 推送 2026-12-21 · [GitHub](https://github.com/rtgdgh/abliterated-gpt) · 个人维护
+⭐ 52 · 推送 2026-12-21 · [GitHub](https://github.com/rtgdgh/abliterated-gpt) · 个人维护
 
 **面向需要无审查模型用户的 LLM API 平台**
 
@@ -44,13 +44,13 @@ Abitmodels 是一个托管 abliterated（权重层面移除拒绝行为）开源
 
 ```mermaid
 xychart-beta
-    title "rtgdgh/abliterated-gpt 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 15 --> 29
-    line [16, 28]
+    title "rtgdgh/abliterated-gpt 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 55
+    line [16, 28, 52]
 ```
 
-2026-12-21 16 → 2026-12-23 28（+12）
+2026-12-21 16 → 2026-12-24 52（+36）
 
 
 ---

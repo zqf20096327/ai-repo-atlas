@@ -40,6 +40,18 @@
 > L8: LLM API Adapter is a lightweight, typed, provider-neutral Python SDK that calls provider APIs directly through a con
 > L35: Core includes OpenAI, Anthropic and Google Gemini. Other integrations are optional packages. The provider index lin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Inozem/llm_api_adapter 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-23 26 → 2026-12-24 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b1d5446c1b14` · [字段定义](../../DATASET.md)*

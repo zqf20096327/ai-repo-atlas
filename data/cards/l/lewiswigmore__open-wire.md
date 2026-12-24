@@ -1,6 +1,6 @@
 # lewiswigmore/open-wire
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lewiswigmore/open-wire) · [官网](https://marketplace.visualstudio.com/items?itemName=lewiswigmore.open-wire) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把 VS Code 已注册的语言模型以 OpenAI 兼容 REST API 暴露给本机调用者**
 
@@ -11,7 +11,7 @@ VS Code 扩展，基于官方 Language Model API（vscode.lm.selectChatModels）
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

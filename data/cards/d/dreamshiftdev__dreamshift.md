@@ -1,6 +1,6 @@
 # dreamshiftdev/dreamshift
 
-⭐ 360 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
+⭐ 393 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dreamshiftdev/dreamshift) · [官网](https://dreamshift.dev) · 组织维护
 
 **自托管后台 AI agent 运行环境：让代理完成任务后只回报需人工处理的部分**
 
@@ -45,13 +45,13 @@ Dreamshift（前身 Taskdesk）把每个聊天作为后台 agent 会话运行，
 
 ```mermaid
 xychart-beta
-    title "dreamshiftdev/dreamshift 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 194 --> 375
-    line [209, 229, 264, 320, 360]
+    title "dreamshiftdev/dreamshift 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 191 --> 411
+    line [209, 229, 264, 320, 360, 393]
 ```
 
-2026-12-19 209 → 2026-12-23 360（+151）
+2026-12-19 209 → 2026-12-24 393（+184）
 
 
 ---

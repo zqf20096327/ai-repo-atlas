@@ -1,6 +1,6 @@
 # ngageoint/hootenanny
 
-⭐ 398 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/ngageoint/hootenanny) · 组织维护
+⭐ 398 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ngageoint/hootenanny) · 组织维护
 
 **将多源地图合并为单一无缝地图的地理数据融合工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ngageoint/hootenanny 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-24"]
     y-axis "stars" 396 --> 400
     line [398, 397, 398, 399, 398, 398]
 ```
 
-2026-11-24 398 → 2026-12-23 398（+0）
+2026-11-25 398 → 2026-12-24 398（+0）
 
 
 ---

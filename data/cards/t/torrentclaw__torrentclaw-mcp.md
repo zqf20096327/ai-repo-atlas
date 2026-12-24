@@ -1,6 +1,6 @@
 # torrentclaw/torrentclaw-mcp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/torrentclaw/torrentclaw-mcp) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/torrentclaw/torrentclaw-mcp) · 组织维护
 
 **给 AI 助手接入 TorrentClaw 种子与流媒体搜索的 MCP 服务器**
 
@@ -45,12 +45,12 @@ TorrentClaw 的官方 Model Context Protocol 服务器，以 stdio 本地运行�
 ```mermaid
 xychart-beta
     title "torrentclaw/torrentclaw-mcp 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 19, 20, 20]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 19, 20, 21]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 21（+3）
 
 
 ---

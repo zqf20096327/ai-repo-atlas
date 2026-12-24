@@ -45,13 +45,13 @@ Unreal Engine 插件，基于 PuerTS 脚本桥接，让开发者用原生 React�
 
 ```mermaid
 xychart-beta
-    title "Caleb196x/ReactorUMG 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    title "Caleb196x/ReactorUMG 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 42 --> 45
+    line [43, 44, 44]
 ```
 
-2026-11-24 42 → 2026-12-23 44（+2）
+2026-11-25 43 → 2026-12-24 44（+1）
 
 
 ---

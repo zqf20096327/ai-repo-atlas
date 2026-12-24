@@ -1,6 +1,6 @@
 # YellowLaborerMarket/Gemini-Config-Checker-
 
-⭐ 255 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) · 个人维护
+⭐ 254 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/YellowLaborerMarket/Gemini-Config-Checker-) · 个人维护
 
 **检测代理配置能否真正进入 Google AI Studio 与 Gemini 的扫描工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "YellowLaborerMarket/Gemini-Config-Checker- 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 234 --> 492
-    line [471, 467, 454, 256, 255, 255]
+    title "YellowLaborerMarket/Gemini-Config-Checker- 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 233 --> 488
+    line [467, 454, 256, 255, 254]
 ```
 
-2026-11-24 471 → 2026-12-23 255（-216）
+2026-11-25 467 → 2026-12-24 254（-213）
 
 
 ---

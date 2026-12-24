@@ -1,6 +1,6 @@
 # Dri-water/observe-agents-do-things
 
-⭐ 11 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Dri-water/observe-agents-do-things) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Dri-water/observe-agents-do-things) · 个人维护
 
 **实时可视化观察 Claude Code 与 Codex agent 工作的只读仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dri-water/observe-agents-do-things 星数(近 7 点)"
-    x-axis ["2026-11-02", "2026-11-06", "2026-11-08", "2026-11-18", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 3 --> 12
-    line [5, 4, 5, 6, 10, 11, 11]
+    title "Dri-water/observe-agents-do-things 星数(近 6 点)"
+    x-axis ["2026-11-06", "2026-11-08", "2026-11-18", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 6, 10, 11, 12]
 ```
 
-2026-11-02 5 → 2026-12-23 11（+6）
+2026-11-06 4 → 2026-12-24 12（+8）
 
 
 ---

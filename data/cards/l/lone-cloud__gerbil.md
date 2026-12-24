@@ -1,6 +1,6 @@
 # lone-cloud/gerbil
 
-⭐ 480 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lone-cloud/gerbil) · 个人维护
+⭐ 481 · TypeScript · AGPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/lone-cloud/gerbil) · 个人维护
 
 **本地运行 LLM 与图像生成的跨平台桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lone-cloud/gerbil 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-05", "2026-12-24"]
     y-axis "stars" 478 --> 482
-    line [481, 479, 480, 480]
+    line [481, 479, 480, 481]
 ```
 
-2026-11-24 481 → 2026-12-23 480（-1）
+2026-11-25 481 → 2026-12-24 481（+0）
 
 
 ---

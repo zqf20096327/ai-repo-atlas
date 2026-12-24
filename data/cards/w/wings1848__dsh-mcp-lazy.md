@@ -1,6 +1,6 @@
 # wings1848/dsh-mcp-lazy
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wings1848/dsh-mcp-lazy) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wings1848/dsh-mcp-lazy) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的惰性 MCP 网关插件：单工具代理省 token**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wings1848/dsh-mcp-lazy 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    title "wings1848/dsh-mcp-lazy 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

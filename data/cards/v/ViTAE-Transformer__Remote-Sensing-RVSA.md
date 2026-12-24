@@ -41,6 +41,18 @@
 > L93: We resort to plain vision transformers with about 100M and make the first attempt to propose large vision models cu
 > L117: ### Object Detection
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViTAE-Transformer/Remote-Sensing-RVSA 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 470 --> 472
+    line [471, 471]
+```
+
+2026-12-23 471 → 2026-12-24 471（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2b5bc98d4cd1` · [字段定义](../../DATASET.md)*

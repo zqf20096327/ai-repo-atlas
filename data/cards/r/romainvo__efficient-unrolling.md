@@ -45,12 +45,12 @@ CVPR 2026 论文 'Efficient Unrolling for Large Scale 3D Inverse Problems' 的�
 ```mermaid
 xychart-beta
     title "romainvo/efficient-unrolling 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

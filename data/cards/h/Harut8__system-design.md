@@ -1,6 +1,6 @@
 # Harut8/system-design
 
-⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/Harut8/system-design) · [官网](https://harut8.github.io/system-design/) · 个人维护
+⭐ 17 · Python · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/Harut8/system-design) · [官网](https://harut8.github.io/system-design/) · 个人维护
 
 **面向工程师的系统设计学习笔记集（240+ 章节）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Harut8/system-design 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-24"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-13 17 → 2026-12-23 17（+0）
+2026-12-13 17 → 2026-12-24 17（+0）
 
 
 ---

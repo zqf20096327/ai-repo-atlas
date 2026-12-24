@@ -1,6 +1,6 @@
 # Dankpaws/DankAttn
 
-⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Dankpaws/DankAttn) · [官网](https://bench.dankpaws.com) · 个人维护
 
 **Apple Silicon 本地 LLM 推理引擎，含 OpenAI 兼容服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dankpaws/DankAttn 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 27 --> 40
-    line [28, 29, 30, 37, 38, 39]
+    title "Dankpaws/DankAttn 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 27 --> 43
+    line [28, 29, 30, 37, 38, 39, 42]
 ```
 
-2026-12-10 28 → 2026-12-23 39（+11）
+2026-12-10 28 → 2026-12-24 42（+14）
 
 
 ---

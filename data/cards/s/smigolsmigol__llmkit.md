@@ -1,6 +1,6 @@
 # smigolsmigol/llmkit
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/smigolsmigol/llmkit) · [官网](https://llmkit.sh) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/smigolsmigol/llmkit) · [官网](https://llmkit.sh) · 个人维护
 
 **面向 AI agent 的成本网关与 SDK 套件：预算准入与费用归因**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smigolsmigol/llmkit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

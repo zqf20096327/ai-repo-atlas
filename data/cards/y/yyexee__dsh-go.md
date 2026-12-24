@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 463 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 481 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **在手机上运行或远程控制电脑端 DSH 会话的客户端**
 
@@ -39,6 +39,18 @@
 
 > L20: - Run DeepSeek​ Harness natively on your phone (Flutter)
 > L22: - DSH plugin + TUI adapted
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/dsh-go 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 462 --> 482
+    line [463, 481]
+```
+
+2026-12-23 463 → 2026-12-24 481（+18）
 
 
 ---

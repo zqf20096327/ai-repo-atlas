@@ -1,6 +1,6 @@
 # movingpandas/mobiml
 
-⭐ 11 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/movingpandas/mobiml) · [官网](https://movingpandas.github.io/mobiml/) · 组织维护
+⭐ 12 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/movingpandas/mobiml) · [官网](https://movingpandas.github.io/mobiml/) · 组织维护
 
 **轨迹数据的机器学习框架：预处理、采样、建模一站式工具**
 
@@ -46,12 +46,12 @@ MovingPandas 团队维护的 Python 机器学习框架，面向移动/轨迹数�
 ```mermaid
 xychart-beta
     title "movingpandas/mobiml 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

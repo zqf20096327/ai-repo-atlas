@@ -1,6 +1,6 @@
 # hakata-project/hakata
 
-⭐ 3 · C# · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/hakata-project/hakata) · 个人维护
+⭐ 3 · C# · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/hakata-project/hakata) · 个人维护
 
 **使用自带 OpenAI 兼容 API Key 的开源跨平台桌面翻译器**
 
@@ -41,6 +41,18 @@
 > L1: Hakata — Desktop text translator for your own OpenAI-compatible API
 > L8:  A desktop text translator that runs on your own provider: any OpenAI-compatible API, your key, your bill.
 > L44: - **An OpenAI-compatible endpoint** - Opper or OpenRouter, the two this build is tested against, or any other `/cha
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hakata-project/hakata 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

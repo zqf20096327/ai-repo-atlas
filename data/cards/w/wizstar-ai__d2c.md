@@ -42,6 +42,18 @@
 > L71: |**AI 助手**|Claude Code、Codex CLI，以及其他支持 `SKILL.md` 规范、能执行终端命令的 AI 编程助手|
 > L72: |**运行环境**|Python 3.9+（只依赖 `Pillow`）、Node.js 18+、Playwright Chromium 或本机已安装的 Google Chrome|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wizstar-ai/d2c 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-23 5 → 2026-12-24 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `73e1161b7f71` · [字段定义](../../DATASET.md)*

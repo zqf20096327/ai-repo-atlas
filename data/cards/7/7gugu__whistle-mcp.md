@@ -1,6 +1,6 @@
 # 7gugu/whistle-mcp
 
-⭐ 46 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/7gugu/whistle-mcp) · [官网](https://www.npmjs.com/package/whistle-mcp-tool) · 个人维护 · 中文 README
+⭐ 47 · TypeScript · MIT · 推送 2026-11-04 · [GitHub](https://github.com/7gugu/whistle-mcp) · [官网](https://www.npmjs.com/package/whistle-mcp-tool) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 直接管理本地 Whistle 代理服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "7gugu/whistle-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-11-24 45 → 2026-12-23 46（+1）
+2026-11-25 45 → 2026-12-24 47（+2）
 
 
 ---

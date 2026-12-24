@@ -1,6 +1,6 @@
 # AliceLJY/recallnest
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/AliceLJY/recallnest) · [官网](https://aliceljy.github.io/recallnest/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AliceLJY/recallnest) · [官网](https://aliceljy.github.io/recallnest/) · 个人维护 · 中文 README
 
 **给各类 AI 客户端共享的本地长期记忆层**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AliceLJY/recallnest 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-24 15 → 2026-12-23 16（+1）
+2026-11-25 15 → 2026-12-24 16（+1）
 
 
 ---

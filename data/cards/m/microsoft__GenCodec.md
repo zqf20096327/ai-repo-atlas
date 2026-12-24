@@ -1,6 +1,6 @@
 # microsoft/GenCodec
 
-⭐ 66 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/GenCodec) · 组织维护
+⭐ 66 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/GenCodec) · 组织维护
 
 **微软亚洲研究院生成式图像视频压缩研究项目集合**
 
@@ -46,12 +46,12 @@ Microsoft Research Asia 的研究计划仓库，托管生成式与实用神经�
 ```mermaid
 xychart-beta
     title "microsoft/GenCodec 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-22", "2026-12-24"]
     y-axis "stars" 63 --> 67
     line [64, 65, 66, 66]
 ```
 
-2026-11-24 64 → 2026-12-23 66（+2）
+2026-11-25 64 → 2026-12-24 66（+2）
 
 
 ---

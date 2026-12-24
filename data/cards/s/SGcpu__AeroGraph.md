@@ -1,6 +1,6 @@
 # SGcpu/AeroGraph
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/SGcpu/AeroGraph) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SGcpu/AeroGraph) · 个人维护
 
 **多智能体 AI 工作流的可观测与调试层：本地回放、环检测、轨迹分叉**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SGcpu/AeroGraph 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

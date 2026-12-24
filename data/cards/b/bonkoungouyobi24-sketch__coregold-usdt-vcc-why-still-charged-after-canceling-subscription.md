@@ -1,6 +1,6 @@
 # bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription
 
-⭐ 14 · 推送 2026-12-21 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 29 · 推送 2026-12-21 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向海外服务订阅用户的取消扣款原因盘点与虚拟卡防扣费教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 7 --> 15
-    line [8, 14]
+    title "bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 31
+    line [8, 14, 29]
 ```
 
-2026-12-21 8 → 2026-12-23 14（+6）
+2026-12-21 8 → 2026-12-24 29（+21）
 
 
 ---

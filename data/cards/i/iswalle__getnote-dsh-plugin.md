@@ -41,6 +41,18 @@
 > L3: 把得到大脑接入 DeepSeek Harness（`dsh`）。安装后，直接用自然语言搜索、保存、
 > L4: 阅读和整理笔记。插件直接调用得到大脑 OpenAPI，不需要安装 GetNote CLI，也不需要
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iswalle/getnote-dsh-plugin 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c1865079da47` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nornscode/norns
 
-⭐ 15 · Elixir · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
+⭐ 15 · Elixir · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nornscode/norns) · [官网](https://nornscode.com) · 个人维护
 
 **长时间运行 Agent 的编排运行时：崩溃/部署不中断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nornscode/norns 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 11 --> 16
     line [12, 15, 15]
 ```
 
-2026-11-24 12 → 2026-12-23 15（+3）
+2026-11-25 12 → 2026-12-24 15（+3）
 
 
 ---

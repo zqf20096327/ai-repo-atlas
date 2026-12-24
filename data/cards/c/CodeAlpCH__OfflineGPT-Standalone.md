@@ -40,6 +40,18 @@
 > L15: OfflineGPT Standalone is an independent, local-first Android AI application built to run directly on your device—wi
 > L19: - **Local-first AI architecture** — Language models, image generation (including Snapdragon NPU support), speech re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CodeAlpCH/OfflineGPT-Standalone 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b4e1637bb750` · [字段定义](../../DATASET.md)*

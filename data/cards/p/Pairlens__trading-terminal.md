@@ -1,6 +1,6 @@
 # Pairlens/trading-terminal
 
-⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
+⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
 
 **本地优先的 AI 加持多市场交易终端，密钥不出本机**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Pairlens/trading-terminal 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 25 --> 32
     line [26, 28, 29, 30, 31, 31]
 ```
 
-2026-11-24 26 → 2026-12-23 31（+5）
+2026-11-25 26 → 2026-12-24 31（+5）
 
 
 ---

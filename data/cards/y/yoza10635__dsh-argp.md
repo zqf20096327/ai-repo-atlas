@@ -1,6 +1,6 @@
 # yoza10635/dsh-argp
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yoza10635/dsh-argp) · 个人维护 · 中文 README
 
 **dsh 宿主的上下文压缩插件：剪枝工具结果、遗忘可撤销**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yoza10635/dsh-argp 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 20, 20]
+    title "yoza10635/dsh-argp 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 20, 20]
 ```
 
-2026-11-24 15 → 2026-12-23 20（+5）
+2026-11-25 16 → 2026-12-24 20（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # cesartevisual/threejs-skills
 
-⭐ 34 · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cesartevisual/threejs-skills) · 个人维护
+⭐ 35 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cesartevisual/threejs-skills) · 个人维护
 
 **面向 Three.js 编码 agent 的 26 项技能包（SKILL.md 集合）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cesartevisual/threejs-skills 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
-    y-axis "stars" 32 --> 35
-    line [33, 34]
+    title "cesartevisual/threejs-skills 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35]
 ```
 
-2026-12-10 33 → 2026-12-23 34（+1）
+2026-12-10 33 → 2026-12-24 35（+2）
 
 
 ---

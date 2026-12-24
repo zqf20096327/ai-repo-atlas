@@ -41,6 +41,18 @@
 > L7: **Semantic search that runs entirely in the browser.** RustyRag is a 32 KB WebAssembly vector index for client-side 
 > L16: It is built for **1k–100k embeddings** (384–1536 dims). Instead of walking a graph over raw floats, it **compresses
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dremknit/RustyRag 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `7ddc11bcec16` · [字段定义](../../DATASET.md)*

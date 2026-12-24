@@ -45,13 +45,13 @@ Caliper 本身不是 agent，而是安装在本地、旁路读取 Claude Code �
 
 ```mermaid
 xychart-beta
-    title "AIScientists-Dev/Caliper 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    title "AIScientists-Dev/Caliper 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 197 --> 200
-    line [198, 199]
+    line [198, 199, 199]
 ```
 
-2026-12-19 198 → 2026-12-23 199（+1）
+2026-12-19 198 → 2026-12-24 199（+1）
 
 
 ---

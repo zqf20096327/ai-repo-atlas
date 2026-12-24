@@ -1,6 +1,6 @@
 # cgoinglove/thursday-agent
 
-⭐ 62 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/cgoinglove/thursday-agent) · [官网](https://youtu.be/7XmsAtwQGjo) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cgoinglove/thursday-agent) · [官网](https://youtu.be/7XmsAtwQGjo) · 个人维护
 
 **开源语音助手：你说话，一组 AI bot 操作浏览器、shell 和文件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cgoinglove/thursday-agent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-09", "2026-12-23"]
+    title "cgoinglove/thursday-agent 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-23", "2026-12-24"]
     y-axis "stars" 57 --> 63
-    line [58, 59, 60, 62]
+    line [58, 59, 60, 62, 62]
 ```
 
-2026-11-24 58 → 2026-12-23 62（+4）
+2026-11-25 58 → 2026-12-24 62（+4）
 
 
 ---

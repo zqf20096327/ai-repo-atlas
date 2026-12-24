@@ -1,6 +1,6 @@
 # chavaliadi/benizakura
 
-⭐ 14 · Python · 推送 2026-10-10 · [GitHub](https://github.com/chavaliadi/benizakura) · 个人维护
+⭐ 15 · Python · 推送 2026-10-10 · [GitHub](https://github.com/chavaliadi/benizakura) · 个人维护
 
 **面向 LLM 应用的行为回归测试与发布门禁框架**
 
@@ -40,6 +40,18 @@
 > L5: **Benizakura** is a research-first evaluation and regression-testing change-gate framework designed specifically for
 > L60: > **Architecture Boundary:** While Conquer serves as the initial benchmark domain, Benizakura's evaluation engine, 
 > L88: Benizakura is currently at the conclusion of the implementation-heavy portion of **Phase 3**. All infrastructure, b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chavaliadi/benizakura 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-23 14 → 2026-12-24 15（+1）
 
 
 ---

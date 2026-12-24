@@ -1,6 +1,6 @@
 # sb-ai-lab/SIRIN
 
-⭐ 63 · Python · NOASSERTION · 推送 2026-09-28 · [GitHub](https://github.com/sb-ai-lab/SIRIN) · [官网](https://hf.co/spaces/parchiev/SIRIN) · 组织维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/sb-ai-lab/SIRIN) · [官网](https://hf.co/spaces/parchiev/SIRIN) · 组织维护
 
 **检测 LLM 输出幻觉与问题可答性的 Python 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sb-ai-lab/SIRIN 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-16", "2026-12-24"]
     y-axis "stars" 62 --> 66
     line [64, 65, 64, 63, 63]
 ```
 
-2026-11-24 64 → 2026-12-23 63（-1）
+2026-11-25 64 → 2026-12-24 63（-1）
 
 
 ---

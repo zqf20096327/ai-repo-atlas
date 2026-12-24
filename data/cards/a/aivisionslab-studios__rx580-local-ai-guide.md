@@ -1,6 +1,6 @@
 # aivisionslab-studios/rx580-local-ai-guide
 
-⭐ 67 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/aivisionslab-studios/rx580-local-ai-guide) · [官网](https://setup-ia-local-rx580-vulkan.web.app) · 组织维护
+⭐ 68 · TypeScript · MIT · 推送 2026-06-23 · [GitHub](https://github.com/aivisionslab-studios/rx580-local-ai-guide) · [官网](https://setup-ia-local-rx580-vulkan.web.app) · 组织维护
 
 **AMD RX 580 8GB 上用 Vulkan 跑本地 AI 的完整指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aivisionslab-studios/rx580-local-ai-guide 星数(近 13 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 50 --> 68
-    line [51, 52, 53, 55, 56, 57, 58, 59, 63, 64, 65, 66, 67]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 51 --> 69
+    line [52, 53, 55, 56, 57, 58, 59, 63, 64, 65, 66, 67, 68]
 ```
 
-2026-11-24 51 → 2026-12-23 67（+16）
+2026-11-25 52 → 2026-12-24 68（+16）
 
 
 ---

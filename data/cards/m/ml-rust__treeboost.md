@@ -45,13 +45,13 @@ TreeBoost 是用 Rust 实现的表格数据梯度提升库，训练 GBDT、线�
 
 ```mermaid
 xychart-beta
-    title "ml-rust/treeboost 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-23"]
+    title "ml-rust/treeboost 星数(近 3 点)"
+    x-axis ["2026-11-28", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-23 11（+1）
+2026-11-28 10 → 2026-12-24 11（+1）
 
 
 ---

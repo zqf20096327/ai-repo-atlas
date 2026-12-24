@@ -1,6 +1,6 @@
 # mumblebox-gpt/mumblebox-foundry
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mumblebox-gpt/mumblebox-foundry) · [官网](https://pinokio.co/apps/github-com-mumblebox-gpt-mumblebox-foundry) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/mumblebox-gpt/mumblebox-foundry) · [官网](https://pinokio.co/apps/github-com-mumblebox-gpt-mumblebox-foundry) · 个人维护 · 中文 README
 
 **本地 GPU 上的 AI 3D 资产生成与实验性自动绑骨工具，面向游戏/3D 创作者**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "mumblebox-gpt/mumblebox-foundry 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

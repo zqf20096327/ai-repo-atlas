@@ -1,6 +1,6 @@
 # zestworks-io/justlikeme
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/zestworks-io/justlikeme) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zestworks-io/justlikeme) · 组织维护
 
 **从编码代理会话中提炼重复指令并写入各代理规则文件的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zestworks-io/justlikeme 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-24"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-17 4 → 2026-12-23 5（+1）
+2026-12-17 4 → 2026-12-24 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # depalmar/ai_for_the_win
 
-⭐ 174 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/depalmar/ai_for_the_win) · [官网](https://depalmar.github.io/ai_for_the_win/) · 个人维护
+⭐ 175 · Python · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/depalmar/ai_for_the_win) · [官网](https://depalmar.github.io/ai_for_the_win/) · 个人维护
 
 **面向安全从业者的 AI 安全实战训练课程：50+ 实验、4 个毕业项目、18 个 CTF 题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "depalmar/ai_for_the_win 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 169 --> 175
-    line [170, 171, 173, 174, 174]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 169 --> 176
+    line [170, 171, 173, 174, 175]
 ```
 
-2026-11-24 170 → 2026-12-23 174（+4）
+2026-11-25 170 → 2026-12-24 175（+5）
 
 
 ---

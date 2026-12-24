@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gabson0x/offsec-browser 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "Gabson0x/offsec-browser 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 25 --> 44
-    line [26, 43]
+    line [26, 43, 43]
 ```
 
-2026-12-21 26 → 2026-12-23 43（+17）
+2026-12-21 26 → 2026-12-24 43（+17）
 
 
 ---

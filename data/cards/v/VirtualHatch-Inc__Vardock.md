@@ -1,6 +1,6 @@
 # VirtualHatch-Inc/Vardock
 
-⭐ 6 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/VirtualHatch-Inc/Vardock) · 组织维护
+⭐ 7 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/VirtualHatch-Inc/Vardock) · 组织维护
 
 **给开发者按确定性规则运行自治 AI agent 的本地 harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VirtualHatch-Inc/Vardock 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 3 --> 8
+    line [4, 6, 7]
 ```
 
-2026-11-24 4 → 2026-12-23 6（+2）
+2026-11-25 4 → 2026-12-24 7（+3）
 
 
 ---

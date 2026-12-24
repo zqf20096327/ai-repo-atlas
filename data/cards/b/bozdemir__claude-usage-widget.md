@@ -1,6 +1,6 @@
 # bozdemir/claude-usage-widget
 
-⭐ 91 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bozdemir/claude-usage-widget) · [官网](https://pypi.org/project/claude-usage-widget/) · 个人维护
+⭐ 92 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/bozdemir/claude-usage-widget) · [官网](https://pypi.org/project/claude-usage-widget/) · 个人维护
 
 **给 Claude Code 用户的桌面用量悬浮窗：显示额度、成本与燃烧率告警**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bozdemir/claude-usage-widget 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 87 --> 92
-    line [88, 90, 91, 91]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 87 --> 93
+    line [88, 90, 91, 92]
 ```
 
-2026-12-16 88 → 2026-12-23 91（+3）
+2026-12-16 88 → 2026-12-24 92（+4）
 
 
 ---

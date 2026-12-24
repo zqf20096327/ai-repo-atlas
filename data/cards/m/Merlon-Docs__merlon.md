@@ -45,12 +45,12 @@ Merlon Docs（前身为 MDCP）以 Agent Skill 加 merlon CLI 的形式交付一
 ```mermaid
 xychart-beta
     title "Merlon-Docs/merlon 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 20（+0）
 
 
 ---

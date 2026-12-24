@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Anil-matcha/uncensored-ai-video-generator-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12, 12]
+    title "Anil-matcha/uncensored-ai-video-generator-comfyui 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12, 12]
 ```
 
-2026-11-24 9 → 2026-12-23 12（+3）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

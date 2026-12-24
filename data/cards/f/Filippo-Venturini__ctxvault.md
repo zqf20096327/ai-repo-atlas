@@ -1,6 +1,6 @@
 # Filippo-Venturini/ctxvault
 
-⭐ 71 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Filippo-Venturini/ctxvault) · [官网](https://filippo-venturini.github.io/ctxvault/) · 个人维护
 
 **AI agent 的本地记忆基础设施库：按类型组织的 vault 存储**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Filippo-Venturini/ctxvault 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72]
 ```
 
-2026-11-24 70 → 2026-12-23 71（+1）
+2026-11-25 70 → 2026-12-24 72（+2）
 
 
 ---

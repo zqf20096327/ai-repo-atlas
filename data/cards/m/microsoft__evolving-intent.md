@@ -1,6 +1,6 @@
 # microsoft/evolving-intent
 
-⭐ 32 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/microsoft/evolving-intent) · [官网](https://arxiv.org/abs/2607.20734) · 组织维护
+⭐ 32 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/evolving-intent) · [官网](https://arxiv.org/abs/2607.20734) · 组织维护
 
 **研究框架：把静态基准转为意图演变的多轮对话并评测 LLM**
 
@@ -45,12 +45,12 @@ Microsoft Research 的研究项目代码库：将 GSM8K、BIRD-SQL、BrowseComp+
 ```mermaid
 xychart-beta
     title "microsoft/evolving-intent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-24 31 → 2026-12-23 32（+1）
+2026-11-25 31 → 2026-12-24 32（+1）
 
 
 ---

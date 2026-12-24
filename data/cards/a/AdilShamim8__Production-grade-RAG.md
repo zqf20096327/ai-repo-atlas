@@ -1,6 +1,6 @@
 # AdilShamim8/Production-grade-RAG
 
-⭐ 14 · Python · 推送 2026-04-05 · [GitHub](https://github.com/AdilShamim8/Production-grade-RAG) · [官网](https://grade-rag.streamlit.app/) · 个人维护
+⭐ 15 · Python · 推送 2026-04-05 · [GitHub](https://github.com/AdilShamim8/Production-grade-RAG) · [官网](https://grade-rag.streamlit.app/) · 个人维护
 
 **面向开发者的生产级 RAG 系统：PDF 摄入与有据问答**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/Production-grade-RAG 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # vishcrv/templlm
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/vishcrv/templlm) · [官网](https://www.npmjs.com/package/templlm) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vishcrv/templlm) · [官网](https://www.npmjs.com/package/templlm) · 个人维护
 
 **终端 CLI 与本地 REST API 复用已登录浏览器调用 ChatGPT/Claude**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vishcrv/templlm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

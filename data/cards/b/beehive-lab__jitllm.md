@@ -1,6 +1,6 @@
 # beehive-lab/jitllm
 
-⭐ 310 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
+⭐ 311 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/beehive-lab/jitllm) · [官网](https://beehive-lab.github.io/jitllm/) · 组织维护
 
 **JVM 上的 LLM 推理与部署引擎，经 TornadoVM 运行于多种 GPU**
 
@@ -46,13 +46,13 @@ jitLLM 是面向 JVM 的 LLM 推理与服务引擎：Transformer 内核以 Java 
 
 ```mermaid
 xychart-beta
-    title "beehive-lab/jitllm 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 296 --> 311
-    line [297, 304, 305, 306, 305, 308, 309, 310]
+    title "beehive-lab/jitllm 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 296 --> 312
+    line [297, 304, 305, 306, 305, 308, 309, 310, 311]
 ```
 
-2026-11-24 297 → 2026-12-23 310（+13）
+2026-11-25 297 → 2026-12-24 311（+14）
 
 
 ---

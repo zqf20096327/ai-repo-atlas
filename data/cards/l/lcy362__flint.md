@@ -1,6 +1,6 @@
 # lcy362/flint
 
-⭐ 51 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lcy362/flint) · [官网](https://flint.lichuanyang.top) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lcy362/flint) · [官网](https://flint.lichuanyang.top) · 个人维护 · 中文 README
 
 **本地优先的个人 AI skills 资产管理器：集中管理并部署到各 agent**
 
@@ -46,12 +46,12 @@ Flint 将分散在各 agent 与项目中的 skills 集中到本地磁盘的普�
 ```mermaid
 xychart-beta
     title "lcy362/flint 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 43 --> 52
-    line [44, 45, 46, 47, 48, 49, 51, 51]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 43 --> 54
+    line [44, 45, 46, 47, 48, 49, 51, 53]
 ```
 
-2026-11-24 44 → 2026-12-23 51（+7）
+2026-11-25 44 → 2026-12-24 53（+9）
 
 
 ---

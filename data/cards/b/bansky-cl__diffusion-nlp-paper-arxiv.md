@@ -1,6 +1,6 @@
 # bansky-cl/diffusion-nlp-paper-arxiv
 
-⭐ 320 · Python · 推送 2026-12-22 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
+⭐ 320 · Python · 推送 2026-12-23 · [GitHub](https://github.com/bansky-cl/diffusion-nlp-paper-arxiv) · [官网](https://github.com/bansky-cl/Diffusion-LM-Papers) · 个人维护
 
 **自动汇总 arXiv 扩散语言模型论文的月度清单仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bansky-cl/diffusion-nlp-paper-arxiv 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
     y-axis "stars" 318 --> 321
     line [319, 320, 320]
 ```
 
-2026-11-24 319 → 2026-12-23 320（+1）
+2026-11-25 319 → 2026-12-24 320（+1）
 
 
 ---

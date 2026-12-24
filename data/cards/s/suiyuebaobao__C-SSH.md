@@ -1,6 +1,6 @@
 # suiyuebaobao/C-SSH
 
-⭐ 189 · Rust · 推送 2026-12-01 · [GitHub](https://github.com/suiyuebaobao/C-SSH) · [官网](https://c-ssh.com) · 个人维护 · 中文 README
+⭐ 189 · Rust · 推送 2026-12-23 · [GitHub](https://github.com/suiyuebaobao/C-SSH) · [官网](https://c-ssh.com) · 个人维护 · 中文 README
 
 **跨平台 SSH/RDP 主机管理客户端，内置 AI 助手与会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "suiyuebaobao/C-SSH 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 187 --> 190
     line [188, 189, 189]
 ```
 
-2026-11-24 188 → 2026-12-23 189（+1）
+2026-11-25 188 → 2026-12-24 189（+1）
 
 
 ---

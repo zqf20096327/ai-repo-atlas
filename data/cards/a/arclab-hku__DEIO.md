@@ -1,6 +1,6 @@
 # arclab-hku/DEIO
 
-⭐ 123 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/arclab-hku/DEIO) · [官网](https://kwanwaipang.github.io/DEIO/) · 组织维护
+⭐ 124 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/arclab-hku/DEIO) · [官网](https://kwanwaipang.github.io/DEIO/) · 组织维护
 
 **首个单目学习型事件-惯性里程计，输出高鲁棒位姿估计**
 
@@ -45,12 +45,12 @@ ICCV 2025 论文的官方代码实现：基于事件相机的循环网络，在�
 ```mermaid
 xychart-beta
     title "arclab-hku/DEIO 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 121 --> 124
-    line [122, 123, 123]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 121 --> 125
+    line [122, 123, 124]
 ```
 
-2026-11-24 122 → 2026-12-23 123（+1）
+2026-11-25 122 → 2026-12-24 124（+2）
 
 
 ---

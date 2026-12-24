@@ -1,6 +1,6 @@
 # apelabs-dev/sur9e
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/apelabs-dev/sur9e) · [官网](https://sur9e.com/) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/apelabs-dev/sur9e) · [官网](https://sur9e.com/) · 组织维护
 
 **本地自托管的 AI 求职工具箱：评估职位、筛选 JD、定制简历**
 
@@ -46,12 +46,12 @@ sur9e 将 AI 编程 CLI（Claude Code、Codex、OpenCode）作为运行时与命
 ```mermaid
 xychart-beta
     title "apelabs-dev/sur9e 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CastelDazur/gpu-memory-guard
 
-⭐ 10 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/CastelDazur/gpu-memory-guard) · [官网](https://castel.studio) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CastelDazur/gpu-memory-guard) · [官网](https://castel.studio) · 个人维护
 
 **加载模型前检查 NVIDIA 显存是否够用的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CastelDazur/gpu-memory-guard 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

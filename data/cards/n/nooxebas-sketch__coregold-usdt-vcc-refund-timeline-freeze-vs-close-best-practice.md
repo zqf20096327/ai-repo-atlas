@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice
 
-⭐ 10 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡用户的海淘退款到账时间线与冻结/注销操作指南**
 
@@ -38,6 +38,18 @@
 
 > L2:  刚在亚马逊海淘退了货，或者向 AI 平台申请了误订退款，能不能先把卡冻结？用大白话讲透退款入账时间线与 CoreGold 最稳妥的操作顺序。
 > L7: ### 1. 记住这个黄金口诀：“有待退款，只冻结、不注销！”
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 27
+    line [10, 26]
+```
+
+2026-12-23 10 → 2026-12-24 26（+16）
 
 
 ---

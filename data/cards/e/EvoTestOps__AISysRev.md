@@ -1,6 +1,6 @@
 # EvoTestOps/AISysRev
 
-⭐ 23 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/EvoTestOps/AISysRev) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EvoTestOps/AISysRev) · 组织维护
 
 **面向科研人员的 LLM 系统综述筛选工具**
 
@@ -47,12 +47,12 @@ AISysRev 是运行于浏览器的 Web 应用，为系统文献综述提供基于
 ```mermaid
 xychart-beta
     title "EvoTestOps/AISysRev 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 23（+1）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

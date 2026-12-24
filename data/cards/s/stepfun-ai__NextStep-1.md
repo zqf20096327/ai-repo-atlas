@@ -1,6 +1,6 @@
 # stepfun-ai/NextStep-1
 
-⭐ 696 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/stepfun-ai/NextStep-1) · 组织维护 · 中文 README
+⭐ 697 · Python · Apache-2.0 · 推送 2026-02-27 · [GitHub](https://github.com/stepfun-ai/NextStep-1) · 组织维护 · 中文 README
 
 **14B 连续 token 自回归图像生成模型的训练与推理代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stepfun-ai/NextStep-1 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-06", "2026-12-24"]
     y-axis "stars" 695 --> 698
-    line [696, 697, 696, 696]
+    line [696, 697, 696, 697]
 ```
 
-2026-11-24 696 → 2026-12-23 696（+0）
+2026-11-25 696 → 2026-12-24 697（+1）
 
 
 ---

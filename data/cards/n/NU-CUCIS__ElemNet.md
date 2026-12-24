@@ -1,6 +1,6 @@
 # NU-CUCIS/ElemNet
 
-⭐ 104 · Jupyter Notebook · NOASSERTION · 推送 2026-01-13 · [GitHub](https://github.com/NU-CUCIS/ElemNet) · 组织维护
+⭐ 104 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NU-CUCIS/ElemNet) · 组织维护
 
 **仅凭元素组成预测材料性质的深度神经网络模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NU-CUCIS/ElemNet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-24 104 → 2026-12-23 104（+0）
+2026-11-25 104 → 2026-12-24 104（+0）
 
 
 ---

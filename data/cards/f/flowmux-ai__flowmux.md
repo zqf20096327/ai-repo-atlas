@@ -1,6 +1,6 @@
 # flowmux-ai/flowmux
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/flowmux-ai/flowmux) · [官网](https://flowmux.org) · 组织维护
 
 **在 Linux/macOS 终端中并行运行与通知管理 AI 编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flowmux-ai/flowmux 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

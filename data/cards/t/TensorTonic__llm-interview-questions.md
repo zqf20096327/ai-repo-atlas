@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "TensorTonic/llm-interview-questions 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-07", "2026-12-23"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    title "TensorTonic/llm-interview-questions 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-07", "2026-12-24"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42, 42]
 ```
 
-2026-11-24 39 → 2026-12-23 42（+3）
+2026-11-25 40 → 2026-12-24 42（+2）
 
 
 ---

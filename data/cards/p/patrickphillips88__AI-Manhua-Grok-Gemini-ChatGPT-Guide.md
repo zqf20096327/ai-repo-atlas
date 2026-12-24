@@ -1,6 +1,6 @@
 # patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide
 
-⭐ 19 · 推送 2026-12-13 · [GitHub](https://github.com/patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide) · [官网](https://kjcard.com/new-account?referral_code=1138887463680120565343) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-12-13 · [GitHub](https://github.com/patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide) · [官网](https://kjcard.com/new-account?referral_code=1138887463680120565343) · 个人维护 · 中文 README
 
 **面向个人创作者的 AI 漫剧制作流程教程与海外订阅支付指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 3 --> 20
-    line [4, 7, 10, 13, 16, 19]
+    title "patrickphillips88/AI-Manhua-Grok-Gemini-ChatGPT-Guide 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 21
+    line [4, 7, 10, 13, 16, 19, 20]
 ```
 
-2026-12-16 4 → 2026-12-23 19（+15）
+2026-12-16 4 → 2026-12-24 20（+16）
 
 
 ---

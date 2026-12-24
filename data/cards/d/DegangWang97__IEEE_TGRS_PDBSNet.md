@@ -46,12 +46,12 @@ IEEE TGRS 2023 论文 PDBSNet 的官方 PyTorch 代码实现。面向高光谱�
 ```mermaid
 xychart-beta
     title "DegangWang97/IEEE_TGRS_PDBSNet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

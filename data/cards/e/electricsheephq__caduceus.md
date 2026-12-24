@@ -1,6 +1,6 @@
 # electricsheephq/caduceus
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/electricsheephq/caduceus) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/electricsheephq/caduceus) · 组织维护
 
 **本地保险库中基于个人 DNA 与健康数据生成带引用的健康回答**
 
@@ -47,12 +47,12 @@ Caduceus 是 Hermes Agent 的插件，将用户的 DNA 原始数据（23andMe、
 ```mermaid
 xychart-beta
     title "electricsheephq/caduceus 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

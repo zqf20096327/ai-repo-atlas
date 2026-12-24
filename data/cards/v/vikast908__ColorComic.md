@@ -1,6 +1,6 @@
 # vikast908/ColorComic
 
-⭐ 22 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/vikast908/ColorComic) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/vikast908/ColorComic) · 个人维护
 
 **本地给黑白漫画/韩漫 PDF 上色的深度学习 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vikast908/ColorComic 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-09", "2026-12-24"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 22, 22]
+    line [22, 23, 22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

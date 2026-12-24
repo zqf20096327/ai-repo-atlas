@@ -1,6 +1,6 @@
 # jutsuhq/kawarimi-local-character-swap
 
-⭐ 15 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jutsuhq/kawarimi-local-character-swap) · [官网](https://jutsustudio.com/kawarimi/) · 组织维护
+⭐ 16 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/jutsuhq/kawarimi-local-character-swap) · [官网](https://jutsustudio.com/kawarimi/) · 组织维护
 
 **本地 GPU 视频角色替换工具：单张图换掉视频中人物**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jutsuhq/kawarimi-local-character-swap 星数(近 10 点)"
-    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 16
-    line [3, 4, 6, 7, 8, 9, 11, 14, 15, 15]
+    x-axis ["2026-11-16", "2026-11-18", "2026-11-27", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 2 --> 17
+    line [3, 4, 6, 7, 8, 9, 11, 14, 15, 16]
 ```
 
-2026-11-16 3 → 2026-12-23 15（+12）
+2026-11-16 3 → 2026-12-24 16（+13）
 
 
 ---

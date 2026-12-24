@@ -1,6 +1,6 @@
 # MPCoreDeveloper/SharpCoreDB
 
-⭐ 46 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
 **.NET 内嵌加密 SQL 数据库，支持单文件存储与服务器模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MPCoreDeveloper/SharpCoreDB 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-24 43 → 2026-12-23 46（+3）
+2026-11-25 43 → 2026-12-24 47（+4）
 
 
 ---

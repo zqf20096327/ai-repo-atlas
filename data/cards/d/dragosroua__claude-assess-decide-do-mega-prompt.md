@@ -1,6 +1,6 @@
 # dragosroua/claude-assess-decide-do-mega-prompt
 
-⭐ 80 · Shell · MIT · 推送 2026-02-03 · [GitHub](https://github.com/dragosroua/claude-assess-decide-do-mega-prompt) · [官网](https://dragosroua.com/supercharging-claude-with-the-assess-decide-do-framework-mega-prompt-inside/) · 个人维护
+⭐ 81 · Shell · MIT · 推送 2026-02-03 · [GitHub](https://github.com/dragosroua/claude-assess-decide-do-mega-prompt) · [官网](https://dragosroua.com/supercharging-claude-with-the-assess-decide-do-framework-mega-prompt-inside/) · 个人维护
 
 **让 Claude 识别用户认知阶段（评估/决策/执行）的提示词框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dragosroua/claude-assess-decide-do-mega-prompt 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-11-24 80 → 2026-12-23 80（+0）
+2026-11-25 80 → 2026-12-24 81（+1）
 
 
 ---

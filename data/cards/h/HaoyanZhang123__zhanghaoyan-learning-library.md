@@ -1,6 +1,6 @@
 # HaoyanZhang123/zhanghaoyan-learning-library
 
-⭐ 4 · 推送 2026-12-21 · [GitHub](https://github.com/HaoyanZhang123/zhanghaoyan-learning-library) · 个人维护 · 中文 README
+⭐ 4 · 推送 2026-12-23 · [GitHub](https://github.com/HaoyanZhang123/zhanghaoyan-learning-library) · 个人维护 · 中文 README
 
 **AI/数据/生物/工程/产品方向八本自学 PDF 教材书架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HaoyanZhang123/zhanghaoyan-learning-library 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-23 4（+0）
+2026-12-21 4 → 2026-12-24 4（+0）
 
 
 ---

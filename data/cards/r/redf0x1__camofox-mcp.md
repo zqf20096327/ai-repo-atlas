@@ -1,6 +1,6 @@
 # redf0x1/camofox-mcp
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/redf0x1/camofox-mcp) · 个人维护
+⭐ 132 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/redf0x1/camofox-mcp) · 个人维护
 
 **给 MCP AI agent 提供反检测浏览器自动化工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "redf0x1/camofox-mcp 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 127 --> 132
-    line [128, 129, 131, 130, 131, 131]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 127 --> 133
+    line [128, 129, 131, 130, 131, 132]
 ```
 
-2026-11-24 128 → 2026-12-23 131（+3）
+2026-11-25 128 → 2026-12-24 132（+4）
 
 
 ---

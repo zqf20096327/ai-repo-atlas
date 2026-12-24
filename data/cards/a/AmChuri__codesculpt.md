@@ -42,6 +42,18 @@
 > L128: CodeSculpt is two programs: `codesculpt` (the command line) and `codesculpt-mcp` (the server your
 > L106: |Slice it|`codesculpt slice x.sculpt [--printer P1S] [--filament PETG]`: runs OrcaSlicer, Bambu Studio or PrusaSli
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AmChuri/codesculpt 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5cf0a1cf1cd9` · [字段定义](../../DATASET.md)*

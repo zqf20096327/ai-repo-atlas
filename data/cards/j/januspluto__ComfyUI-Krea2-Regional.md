@@ -1,6 +1,6 @@
 # januspluto/ComfyUI-Krea2-Regional
 
-⭐ 22 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/januspluto/ComfyUI-Krea2-Regional) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/januspluto/ComfyUI-Krea2-Regional) · 个人维护
 
 **ComfyUI 节点包：为 Krea 2 提供区域提示词与分区 LoRA 单次生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "januspluto/ComfyUI-Krea2-Regional 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 18 --> 23
-    line [19, 21, 22, 22]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 18 --> 24
+    line [19, 21, 22, 23]
 ```
 
-2026-11-24 19 → 2026-12-23 22（+3）
+2026-11-25 19 → 2026-12-24 23（+4）
 
 
 ---

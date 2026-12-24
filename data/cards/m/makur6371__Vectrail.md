@@ -1,6 +1,6 @@
 # makur6371/Vectrail
 
-⭐ 5 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/makur6371/Vectrail) · [官网](https://makur.top/vectrail/) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/makur6371/Vectrail) · [官网](https://makur.top/vectrail/) · 个人维护 · 中文 README
 
 **给 Windows 创作者的开源本地 AI 视频编辑器，支持 agent 自动剪辑**
 
@@ -41,6 +41,18 @@ MIT 许可的 Windows 10/11 本地视频编辑器，Electron + React + WebGL2 �
 > L5: **Open-source AI video editor for Windows | Editroom-inspired | MCP, Codex & Claude Code.**
 > L24: Vectrail is a free, MIT-licensed, locally running AI-native video editor for Windows 10/11 x64. It is an independen
 > L32: 1. **AI Agent Editing via MCP (88 Tools)**: Connect **Codex**, **Claude Code**, **Claude Desktop**, or any MCP agen
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "makur6371/Vectrail 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-23 5 → 2026-12-24 7（+2）
 
 
 ---

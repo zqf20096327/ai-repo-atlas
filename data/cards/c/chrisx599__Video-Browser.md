@@ -1,6 +1,6 @@
 # chrisx599/Video-Browser
 
-⭐ 29 · Python · 推送 2026-01-19 · [GitHub](https://github.com/chrisx599/Video-Browser) · [官网](https://arxiv.org/abs/2512.23044) · 组织维护
+⭐ 29 · Python · 推送 2026-12-23 · [GitHub](https://github.com/chrisx599/Video-Browser) · [官网](https://arxiv.org/abs/2512.23044) · 组织维护
 
 **自主检索、观看并分析视频以回答复杂问题的 AI agent**
 
@@ -45,12 +45,12 @@ VideoBrowser 是研究型开源代码仓库的官方实现，对应论文《Vide
 ```mermaid
 xychart-beta
     title "chrisx599/Video-Browser 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-24 29 → 2026-12-23 29（+0）
+2026-11-25 29 → 2026-12-24 29（+0）
 
 
 ---

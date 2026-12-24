@@ -1,6 +1,6 @@
 # hhblaze/DBreeze
 
-⭐ 582 · C# · BSD-2-Clause · 推送 2026-12-03 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
+⭐ 581 · C# · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
 
 **为 .NET 开发者提供嵌入式多范式 ACID NoSQL 存储**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hhblaze/DBreeze 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 581 --> 584
-    line [582, 583, 582, 583, 582, 582]
+    title "hhblaze/DBreeze 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 580 --> 584
+    line [583, 582, 583, 582, 581]
 ```
 
-2026-11-24 582 → 2026-12-23 582（+0）
+2026-11-25 583 → 2026-12-24 581（-2）
 
 
 ---

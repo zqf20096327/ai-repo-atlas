@@ -1,6 +1,6 @@
 # echoVic/blade-code
 
-⭐ 181 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/echoVic/blade-code) · [官网](https://echovic.github.io/blade-code/) · 个人维护 · 中文 README
+⭐ 182 · TypeScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/echoVic/blade-code) · [官网](https://echovic.github.io/blade-code/) · 个人维护 · 中文 README
 
 **终端/浏览器/无头三模式的 CLI 编程 Agent，多模型接入**
 
@@ -47,12 +47,12 @@ Blade Code 是开源 AI 编程助手，提供交互式 CLI、Web UI 与供脚本
 ```mermaid
 xychart-beta
     title "echoVic/blade-code 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 180 --> 182
-    line [181, 181]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 180 --> 183
+    line [181, 182]
 ```
 
-2026-11-24 181 → 2026-12-23 181（+0）
+2026-11-25 181 → 2026-12-24 182（+1）
 
 
 ---

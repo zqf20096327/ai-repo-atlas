@@ -1,6 +1,6 @@
 # braintrustdata/agentbehavior
 
-⭐ 392 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/braintrustdata/agentbehavior) · [官网](https://www.agentbehavior.dev/) · 组织维护
+⭐ 393 · TypeScript · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/braintrustdata/agentbehavior) · [官网](https://www.agentbehavior.dev/) · 组织维护
 
 **定义与评估 AI agent 行为的开放标准（BEHAVIOR.md）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "braintrustdata/agentbehavior 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 379 --> 393
-    line [380, 381, 383, 384, 385, 387, 389, 390, 391, 392, 392]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 379 --> 394
+    line [380, 381, 383, 384, 385, 387, 389, 390, 391, 392, 393]
 ```
 
-2026-11-24 380 → 2026-12-23 392（+12）
+2026-11-25 380 → 2026-12-24 393（+13）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RenderTool/infinite-canvas-zeroexo 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    title "RenderTool/infinite-canvas-zeroexo 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-24 40 → 2026-12-23 41（+1）
+2026-11-25 41 → 2026-12-24 41（+0）
 
 
 ---

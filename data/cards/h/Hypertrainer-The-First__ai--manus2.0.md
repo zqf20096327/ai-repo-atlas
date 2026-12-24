@@ -45,13 +45,13 @@ README 将 Manus 描述为一个自主运行的 AI Agent：可自行编写并执
 
 ```mermaid
 xychart-beta
-    title "Hypertrainer-The-First/ai--manus2.0 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-23"]
-    y-axis "stars" 19 --> 55
-    line [52, 40, 23, 22, 22]
+    title "Hypertrainer-The-First/ai--manus2.0 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-24"]
+    y-axis "stars" 21 --> 41
+    line [40, 23, 22, 22]
 ```
 
-2026-11-24 52 → 2026-12-23 22（-30）
+2026-11-25 40 → 2026-12-24 22（-18）
 
 
 ---

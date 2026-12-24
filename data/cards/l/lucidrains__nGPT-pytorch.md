@@ -40,6 +40,18 @@ lucidrains 对 NvidiaAI nGPT 论文的 PyTorch 实现，将表征学习置于超
 > L16: $ pip install nGPT-pytorch
 > L23: from nGPT_pytorch import nGPT
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucidrains/nGPT-pytorch 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 298 --> 300
+    line [299, 299]
+```
+
+2026-12-23 299 → 2026-12-24 299（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b9b4e42e2614` · [字段定义](../../DATASET.md)*

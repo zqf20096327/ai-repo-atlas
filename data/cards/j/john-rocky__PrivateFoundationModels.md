@@ -1,6 +1,6 @@
 # john-rocky/PrivateFoundationModels
 
-⭐ 13 · Swift · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/john-rocky/PrivateFoundationModels) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 14 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/john-rocky/PrivateFoundationModels) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **iOS 开发者的 Apple FoundationModels 兼容 Swift 库，多后端同调用点**
 
@@ -46,12 +46,12 @@ Swift 软件包，镜像 Apple FoundationModels API（LanguageModelSession、@Ge
 ```mermaid
 xychart-beta
     title "john-rocky/PrivateFoundationModels 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

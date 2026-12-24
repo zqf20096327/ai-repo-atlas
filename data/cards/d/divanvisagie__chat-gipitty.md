@@ -45,12 +45,12 @@ Rust 编写的命令行工具 cgip，面向 OpenAI Chat Completions API 及任�
 ```mermaid
 xychart-beta
     title "divanvisagie/chat-gipitty 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-23"]
+    x-axis ["2026-11-16", "2026-12-24"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-15 43 → 2026-12-23 43（+0）
+2026-11-16 43 → 2026-12-24 43（+0）
 
 
 ---

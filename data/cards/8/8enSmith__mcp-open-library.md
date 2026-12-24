@@ -1,6 +1,6 @@
 # 8enSmith/mcp-open-library
 
-⭐ 105 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
+⭐ 105 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/8enSmith/mcp-open-library) · 个人维护
 
 **Open Library 的 MCP 服务器：让 AI 助手检索图书与作者信息**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "8enSmith/mcp-open-library 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-13", "2026-12-24"]
     y-axis "stars" 102 --> 106
     line [103, 104, 105, 105]
 ```
 
-2026-11-24 103 → 2026-12-23 105（+2）
+2026-11-25 103 → 2026-12-24 105（+2）
 
 
 ---

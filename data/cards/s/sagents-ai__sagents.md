@@ -1,6 +1,6 @@
 # sagents-ai/sagents
 
-⭐ 281 · Elixir · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sagents-ai/sagents) · 组织维护
+⭐ 281 · Elixir · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/sagents-ai/sagents) · 组织维护
 
 **Elixir 交互式 AI agent 编排库：OTP 监督+HITL 审批**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sagents-ai/sagents 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 280 --> 282
     line [281, 281]
 ```
 
-2026-11-24 281 → 2026-12-23 281（+0）
+2026-11-25 281 → 2026-12-24 281（+0）
 
 
 ---

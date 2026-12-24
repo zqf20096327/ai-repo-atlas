@@ -46,12 +46,12 @@ TriageWall 面向自托管安全团队与 homelab 运维者，为 Suricata 和 W
 ```mermaid
 xychart-beta
     title "pherritelabs/triagewall 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-16 15 → 2026-12-23 15（+0）
+2026-12-16 15 → 2026-12-24 15（+0）
 
 
 ---

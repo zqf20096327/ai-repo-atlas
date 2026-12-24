@@ -1,6 +1,6 @@
 # convertscout/awesome-ai-prompts
 
-⭐ 20 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/convertscout/awesome-ai-prompts) · [官网](https://lovabledirectory.site/) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-02-11 · [GitHub](https://github.com/convertscout/awesome-ai-prompts) · [官网](https://lovabledirectory.site/) · 组织维护
 
 **AI 编程提示词策展清单：206+ 条面向主流 AI 编码工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "convertscout/awesome-ai-prompts 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 21（+1）
 
 
 ---

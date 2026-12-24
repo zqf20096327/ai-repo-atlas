@@ -1,6 +1,6 @@
 # socius-org/Centauri
 
-⭐ 19 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/socius-org/Centauri) · [官网](https://socius.org/research/small-foundation-models-of-human-cognition/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/socius-org/Centauri) · [官网](https://socius.org/research/small-foundation-models-of-human-cognition/) · 组织维护
 
 **训练心理学行为预测小型基础模型的研究代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "socius-org/Centauri 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

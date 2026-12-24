@@ -1,6 +1,6 @@
 # Sanaurrehmanarain/wqu-msc-financial-engineering
 
-⭐ 20 · Jupyter Notebook · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/Sanaurrehmanarain/wqu-msc-financial-engineering) · [官网](https://www.wqu.edu/) · 个人维护
+⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-08-19 · [GitHub](https://github.com/Sanaurrehmanarain/wqu-msc-financial-engineering) · [官网](https://www.wqu.edu/) · 个人维护
 
 **金融工程硕士课程作业与项目存档（WorldQuant University）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sanaurrehmanarain/wqu-msc-financial-engineering 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-21", "2026-12-24"]
     y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    line [18, 19, 20, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

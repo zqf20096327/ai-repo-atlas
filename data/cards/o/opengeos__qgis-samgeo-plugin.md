@@ -1,6 +1,6 @@
 # opengeos/qgis-samgeo-plugin
 
-⭐ 136 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/qgis-samgeo-plugin) · [官网](https://samgeo.gishub.org) · 个人维护
+⭐ 137 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/opengeos/qgis-samgeo-plugin) · [官网](https://samgeo.gishub.org) · 个人维护
 
 **用 SAM 模型在 QGIS 内分割遥感影像的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opengeos/qgis-samgeo-plugin 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 129 --> 137
-    line [130, 131, 132, 133, 134, 135, 136, 136]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 129 --> 138
+    line [130, 131, 132, 133, 134, 135, 136, 137]
 ```
 
-2026-11-24 130 → 2026-12-23 136（+6）
+2026-11-25 130 → 2026-12-24 137（+7）
 
 
 ---

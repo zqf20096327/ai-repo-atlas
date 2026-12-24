@@ -1,6 +1,6 @@
 # aifabrice/jev-rag
 
-⭐ 24 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/aifabrice/jev-rag) · [官网](https://aifabrice.github.io/jev-rag/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/aifabrice/jev-rag) · [官网](https://aifabrice.github.io/jev-rag/) · 个人维护 · 中文 README
 
 **本地知识库 RAG 搜索引擎：无向量库检索并生成带引用答案**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aifabrice/jev-rag 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "aifabrice/jev-rag 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-24 21 → 2026-12-23 24（+3）
+2026-11-25 22 → 2026-12-24 25（+3）
 
 
 ---

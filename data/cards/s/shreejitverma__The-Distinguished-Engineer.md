@@ -1,6 +1,6 @@
 # shreejitverma/The-Distinguished-Engineer
 
-⭐ 33 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/shreejitverma/The-Distinguished-Engineer) · [官网](https://www.shreejitverma.com/open-source/the-distinguished-engineer) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shreejitverma/The-Distinguished-Engineer) · [官网](https://www.shreejitverma.com/open-source/the-distinguished-engineer) · 个人维护
 
 **程序员进阶知识库：CS/系统设计/量化/Agentic AI 课程路线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shreejitverma/The-Distinguished-Engineer 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 25 --> 34
-    line [26, 27, 28, 29, 30, 32, 33, 33]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 25 --> 35
+    line [26, 27, 28, 29, 30, 32, 33, 34]
 ```
 
-2026-11-24 26 → 2026-12-23 33（+7）
+2026-11-25 26 → 2026-12-24 34（+8）
 
 
 ---

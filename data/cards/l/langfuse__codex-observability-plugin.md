@@ -1,6 +1,6 @@
 # langfuse/codex-observability-plugin
 
-⭐ 43 · TypeScript · MIT · 推送 2026-10-28 · [GitHub](https://github.com/langfuse/codex-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/codex) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langfuse/codex-observability-plugin) · [官网](https://langfuse.com/integrations/developer-tools/codex) · 组织维护
 
 **将 Codex CLI 会话遥测发送到 Langfuse 的观测插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langfuse/codex-observability-plugin 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 40 --> 44
-    line [41, 43, 43]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 40 --> 45
+    line [41, 43, 44]
 ```
 
-2026-11-24 41 → 2026-12-23 43（+2）
+2026-11-25 41 → 2026-12-24 44（+3）
 
 
 ---

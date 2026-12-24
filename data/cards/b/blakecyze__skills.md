@@ -41,6 +41,18 @@
 > L3: Ten skill libraries for AI coding agents: code, prose, orchestration, interface design, product delight, design rese
 > L5: Each library turns judgement into a concrete decision or check: which code to delete, what makes a sentence weak, wh
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "blakecyze/skills 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c020b40b2d40` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # walkinglabs/hands-on-world-models
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/walkinglabs/hands-on-world-models) · [官网](https://walkinglabs.github.io/hands-on-world-models/) · 组织维护 · 中文 README
+⭐ 47 · Python · NOASSERTION · 推送 2026-09-03 · [GitHub](https://github.com/walkinglabs/hands-on-world-models) · [官网](https://walkinglabs.github.io/hands-on-world-models/) · 组织维护 · 中文 README
 
 **中文世界模型动手课程：从零实现潜在动力学、JEPA、VLA 等模型**
 
@@ -44,13 +44,13 @@ WalkingLabs 维护的中文开源课件，系统讲解世界模型：从观察�
 
 ```mermaid
 xychart-beta
-    title "walkinglabs/hands-on-world-models 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 40 --> 47
-    line [41, 42, 43, 44, 45, 46, 46]
+    title "walkinglabs/hands-on-world-models 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 41 --> 48
+    line [42, 43, 44, 45, 46, 47]
 ```
 
-2026-11-24 41 → 2026-12-23 46（+5）
+2026-11-25 42 → 2026-12-24 47（+5）
 
 
 ---

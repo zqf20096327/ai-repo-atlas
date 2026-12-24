@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hkx521/deepseek-harness-android-updater 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-23"]
+    title "hkx521/deepseek-harness-android-updater 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 25, 25]
+    line [26, 25, 25]
 ```
 
-2026-11-24 25 → 2026-12-23 25（+0）
+2026-11-25 26 → 2026-12-24 25（-1）
 
 
 ---

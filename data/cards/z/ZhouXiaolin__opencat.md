@@ -1,6 +1,6 @@
 # ZhouXiaolin/opencat
 
-⭐ 71 · Rust · 推送 2026-12-18 · [GitHub](https://github.com/ZhouXiaolin/opencat) · [官网](http://www.catcut.cc) · 个人维护 · 中文 README
+⭐ 71 · Rust · 推送 2026-12-23 · [GitHub](https://github.com/ZhouXiaolin/opencat) · [官网](http://www.catcut.cc) · 个人维护 · 中文 README
 
 **给 agent 的 JSX 视频渲染 CLI：描述画面即出 MP4**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ZhouXiaolin/opencat 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-24"]
     y-axis "stars" 70 --> 73
     line [72, 71, 71]
 ```
 
-2026-11-24 72 → 2026-12-23 71（-1）
+2026-11-25 72 → 2026-12-24 71（-1）
 
 
 ---

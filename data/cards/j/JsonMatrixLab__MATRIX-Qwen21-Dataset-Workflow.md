@@ -1,6 +1,6 @@
 # JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow
 
-⭐ 32 · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow) · 组织维护
+⭐ 33 · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow) · 组织维护
 
 **ComfyUI 工作流：从少量参考图生成 32 张角色数据集图片**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JsonMatrixLab/MATRIX-Qwen21-Dataset-Workflow 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 26 --> 33
-    line [27, 28, 29, 31, 32, 32]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 26 --> 34
+    line [27, 28, 29, 31, 32, 33]
 ```
 
-2026-11-24 27 → 2026-12-23 32（+5）
+2026-11-25 27 → 2026-12-24 33（+6）
 
 
 ---

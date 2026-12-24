@@ -1,6 +1,6 @@
 # NavodPeiris/speechlib
 
-⭐ 271 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
+⭐ 272 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NavodPeiris/speechlib) · 个人维护
 
 **统一说话人分离、转录与识别的 Python 语音处理库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NavodPeiris/speechlib 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 266 --> 272
-    line [268, 267, 268, 269, 271]
+    title "NavodPeiris/speechlib 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 266 --> 273
+    line [268, 267, 268, 269, 271, 272]
 ```
 
-2026-11-24 268 → 2026-12-23 271（+3）
+2026-11-25 268 → 2026-12-24 272（+4）
 
 
 ---

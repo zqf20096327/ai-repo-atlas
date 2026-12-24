@@ -1,6 +1,6 @@
 # renezander030/agentic-task-system
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
 
 **把已有任务系统变成 agent 上下文记忆的 CLI + MCP 服务器**
 
@@ -44,13 +44,13 @@ ats 是一个 MCP 服务器与 CLI，读取用户已维护的任务系统（Tick
 
 ```mermaid
 xychart-beta
-    title "renezander030/agentic-task-system 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    title "renezander030/agentic-task-system 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

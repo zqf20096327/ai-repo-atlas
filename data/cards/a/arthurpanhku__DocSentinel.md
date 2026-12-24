@@ -1,6 +1,6 @@
 # arthurpanhku/DocSentinel
 
-⭐ 94 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护 · 中文 README
+⭐ 94 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护 · 中文 README
 
 **面向安全团队的 AI SSDLC 平台：自动评估安全文档与合规**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arthurpanhku/DocSentinel 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-24"]
     y-axis "stars" 89 --> 95
     line [90, 92, 93, 94, 94]
 ```
 
-2026-11-24 90 → 2026-12-23 94（+4）
+2026-11-25 90 → 2026-12-24 94（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # QInzhengk/Math-Model-and-Machine-Learning
 
-⭐ 663 · Jupyter Notebook · 推送 2026-11-05 · [GitHub](https://github.com/QInzhengk/Math-Model-and-Machine-Learning) · [官网](https://zread.ai/QInzhengk/Math-Model-and-Machine-Learning) · 个人维护 · 中文 README
+⭐ 665 · Jupyter Notebook · 推送 2026-11-05 · [GitHub](https://github.com/QInzhengk/Math-Model-and-Machine-Learning) · [官网](https://zread.ai/QInzhengk/Math-Model-and-Machine-Learning) · 个人维护 · 中文 README
 
 **数学建模与机器学习/深度学习/大模型的学习资料合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "QInzhengk/Math-Model-and-Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
-    y-axis "stars" 661 --> 664
-    line [662, 663, 663]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
+    y-axis "stars" 661 --> 666
+    line [662, 663, 665]
 ```
 
-2026-11-24 662 → 2026-12-23 663（+1）
+2026-11-25 662 → 2026-12-24 665（+3）
 
 
 ---

@@ -46,12 +46,12 @@ Doofinder 官方维护的 Magento 2 搜索模块：将商店目录自动索引�
 ```mermaid
 xychart-beta
     title "doofinder/doofinder-magento2 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 13（+0）
 
 
 ---

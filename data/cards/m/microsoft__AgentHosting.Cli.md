@@ -1,6 +1,6 @@
 # microsoft/AgentHosting.Cli
 
-⭐ 24 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/AgentHosting.Cli) · 组织维护
+⭐ 25 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/AgentHosting.Cli) · 组织维护
 
 **开发者用 CLI：以代码方式定义和管理 Copilot Studio 代理**
 
@@ -45,12 +45,12 @@ Microsoft.Agents.Hosting.CLI（msagent）将本地开发工作流与 Microsoft C
 ```mermaid
 xychart-beta
     title "microsoft/AgentHosting.Cli 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 14 --> 25
-    line [15, 18, 19, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 14 --> 26
+    line [15, 18, 19, 21, 22, 23, 24, 25]
 ```
 
-2026-11-24 15 → 2026-12-23 24（+9）
+2026-11-25 15 → 2026-12-24 25（+10）
 
 
 ---

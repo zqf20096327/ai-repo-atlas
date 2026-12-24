@@ -1,6 +1,6 @@
 # universal-everything/saypill
 
-⭐ 14 · Swift · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.universaleverything.io/) · 组织维护
+⭐ 16 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.universaleverything.io/) · 组织维护
 
 **Mac 本地听写工具：按键说话，语音在设备上转文字**
 
@@ -40,6 +40,18 @@
 > L3: **Talk. Your Mac types.** Free dictation for your Mac: hold **Fn**, say it, done. No cloud, no account, and your voi
 > L9: - **Private:** speech becomes text on your Mac. No account, no server, no tracking.
 > L13: - **Swappable speech models:** Cohere Transcribe 2.0 Nano (455 MB, 14 languages) or Parakeet Ultra (631 MB, 25 lang
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "universal-everything/saypill 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 17
+    line [14, 16]
+```
+
+2026-12-23 14 → 2026-12-24 16（+2）
 
 
 ---

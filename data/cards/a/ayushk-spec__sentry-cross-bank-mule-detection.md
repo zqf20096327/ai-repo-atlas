@@ -46,12 +46,12 @@ HACKDAY 2.0 FIN06 题目的研究原型：生成可复现的合成银行数据�
 ```mermaid
 xychart-beta
     title "ayushk-spec/sentry-cross-bank-mule-detection 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-23 4（+0）
+2026-12-21 4 → 2026-12-24 4（+0）
 
 
 ---

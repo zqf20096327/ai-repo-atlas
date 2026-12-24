@@ -1,6 +1,6 @@
 # STARMEXXX/rip-gpt-6.3-astra
 
-⭐ 106 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/STARMEXXX/rip-gpt-6.3-astra) · [官网](https://x.com/starmexxx) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/STARMEXXX/rip-gpt-6.3-astra) · [官网](https://x.com/starmexxx) · 个人维护
 
 **一条命令为你的电脑选装本地免费大模型，替代付费 Astra**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "STARMEXXX/rip-gpt-6.3-astra 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 6 --> 115
-    line [15, 23, 24, 27, 43, 88, 101, 106]
+    title "STARMEXXX/rip-gpt-6.3-astra 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 121
+    line [15, 23, 24, 27, 43, 88, 101, 106, 112]
 ```
 
-2026-12-14 15 → 2026-12-23 106（+91）
+2026-12-14 15 → 2026-12-24 112（+97）
 
 
 ---

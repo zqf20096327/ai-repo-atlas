@@ -1,6 +1,6 @@
 # casoukmilert/strata
 
-⭐ 208 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
+⭐ 294 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
 
 **在消费级硬件上运行大模型的一键安装推理运行时**
 
@@ -39,6 +39,18 @@ Strata 提供在消费级硬件上运行大型 AI 模型的本地推理方案，
 
 > L22: - Auto-tuned inference runtime
 > L7: **Big AI models on any consumer hardware — one-click install for Windows / Linux / Mac**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/strata 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 200 --> 302
+    line [208, 294]
+```
+
+2026-12-23 208 → 2026-12-24 294（+86）
 
 
 ---

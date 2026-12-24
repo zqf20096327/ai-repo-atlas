@@ -1,6 +1,6 @@
 # i-dot-ai/lex
 
-⭐ 86 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/i-dot-ai/lex) · [官网](https://lex.lab.i.ai.gov.uk/) · 组织维护
+⭐ 86 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/i-dot-ai/lex) · [官网](https://lex.lab.i.ai.gov.uk/) · 组织维护
 
 **英国立法数据 API：面向 AI agent 与法律研究者提供语义检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "i-dot-ai/lex 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-24"]
     y-axis "stars" 81 --> 87
     line [82, 83, 84, 85, 86, 86]
 ```
 
-2026-11-24 82 → 2026-12-23 86（+4）
+2026-11-25 82 → 2026-12-24 86（+4）
 
 
 ---

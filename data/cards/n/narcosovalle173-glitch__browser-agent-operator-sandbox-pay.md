@@ -1,6 +1,6 @@
 # narcosovalle173-glitch/browser-agent-operator-sandbox-pay
 
-⭐ 108 · 推送 2026-11-06 · [GitHub](https://github.com/narcosovalle173-glitch/browser-agent-operator-sandbox-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 107 · 推送 2026-11-06 · [GitHub](https://github.com/narcosovalle173-glitch/browser-agent-operator-sandbox-pay) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向浏览器自动化 Agent 的支付沙箱使用指南（CoreGold 商业卡）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "narcosovalle173-glitch/browser-agent-operator-sandbox-pay 星数(近 15 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 65 --> 134
-    line [70, 91, 112, 113, 114, 115, 118, 124, 129, 128, 129, 127, 122, 121, 108]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 88 --> 132
+    line [91, 112, 113, 114, 115, 118, 124, 129, 128, 129, 127, 122, 121, 108, 107]
 ```
 
-2026-11-24 70 → 2026-12-23 108（+38）
+2026-11-25 91 → 2026-12-24 107（+16）
 
 
 ---

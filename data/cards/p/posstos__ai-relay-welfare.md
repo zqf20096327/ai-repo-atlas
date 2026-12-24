@@ -1,6 +1,6 @@
 # posstos/ai-relay-welfare
 
-⭐ 39 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/posstos/ai-relay-welfare) · [官网](https://posstos.github.io/ai-relay-welfare/) · 个人维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-10-18 · [GitHub](https://github.com/posstos/ai-relay-welfare) · [官网](https://posstos.github.io/ai-relay-welfare/) · 个人维护 · 中文 README
 
 **36 个 AI 中转站邀请链接合集，含签到状态与实测备注**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "posstos/ai-relay-welfare 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 34 --> 40
-    line [35, 36, 35, 36, 37, 36, 38, 39, 39]
+    line [35, 36, 35, 36, 37, 36, 38, 39, 38]
 ```
 
-2026-11-24 35 → 2026-12-23 39（+4）
+2026-11-25 35 → 2026-12-24 38（+3）
 
 
 ---

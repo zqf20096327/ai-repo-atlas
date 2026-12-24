@@ -1,6 +1,6 @@
 # Cadman021/prompt-deck
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Cadman021/prompt-deck) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Cadman021/prompt-deck) · 个人维护 · 中文 README
 
 **本地离线桌面工具：多模型并排提示与基准测试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cadman021/prompt-deck 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-12-04", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-10-18", "2026-12-04", "2026-12-18", "2026-12-24"]
     y-axis "stars" 7 --> 12
     line [8, 10, 11, 11]
 ```
 
-2026-10-18 8 → 2026-12-23 11（+3）
+2026-10-18 8 → 2026-12-24 11（+3）
 
 
 ---

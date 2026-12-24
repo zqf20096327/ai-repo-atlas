@@ -39,6 +39,18 @@
 > L7: The goal of this project is to 1️⃣ learn how optimization methods work mathematically and their theoretical behaviou
 > L9: This project was started in an effort to replicate the original 2017 paper! Check it out for more information and a 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thetechdude124/Adam-Optimization-From-Scratch 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-23 24 → 2026-12-24 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `69e8ec82e14c` · [字段定义](../../DATASET.md)*

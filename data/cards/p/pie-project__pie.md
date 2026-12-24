@@ -1,6 +1,6 @@
 # pie-project/pie
 
-⭐ 251 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
+⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
 **给开发者的可编程高性能模型推理引擎**
 
@@ -45,12 +45,12 @@ Pie 将 WebAssembly 程序（inferlet）运行在模型旁：inferlet 驱动前�
 ```mermaid
 xychart-beta
     title "pie-project/pie 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 244 --> 252
-    line [245, 246, 247, 249, 250, 251, 251]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 244 --> 253
+    line [245, 246, 247, 249, 250, 251, 252]
 ```
 
-2026-11-24 245 → 2026-12-23 251（+6）
+2026-11-25 245 → 2026-12-24 252（+7）
 
 
 ---

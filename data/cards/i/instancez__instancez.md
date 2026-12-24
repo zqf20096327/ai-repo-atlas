@@ -1,6 +1,6 @@
 # instancez/instancez
 
-⭐ 69 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
+⭐ 69 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/instancez/instancez) · [官网](https://instancez.ai) · 组织维护
 
 **单个二进制的 Supabase 自托管替代后端，YAML 定义 schema**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "instancez/instancez 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-24"]
     y-axis "stars" 62 --> 70
     line [63, 65, 68, 69, 69]
 ```
 
-2026-11-24 63 → 2026-12-23 69（+6）
+2026-11-25 63 → 2026-12-24 69（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # Psycho051378/Pai_basalt_tray
 
-⭐ 3 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Psycho051378/Pai_basalt_tray) · 个人维护
+⭐ 3 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Psycho051378/Pai_basalt_tray) · 个人维护
 
 **给 Basalt-RTX40 本地 LLM 服务器做托盘管理与安装的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Psycho051378/Pai_basalt_tray 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

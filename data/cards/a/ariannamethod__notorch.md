@@ -1,6 +1,6 @@
 # ariannamethod/notorch
 
-⭐ 30 · C · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 个人维护
+⭐ 30 · C · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ariannamethod/notorch) · [官网](https://ariannamethod.com) · 个人维护
 
 **纯 C 实现的神经网络框架：训练与 GGUF 推理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ariannamethod/notorch 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-24 30 → 2026-12-23 30（+0）
+2026-11-25 30 → 2026-12-24 30（+0）
 
 
 ---

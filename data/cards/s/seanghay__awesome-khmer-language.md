@@ -1,6 +1,6 @@
 # seanghay/awesome-khmer-language
 
-⭐ 212 · Python · 推送 2026-12-08 · [GitHub](https://github.com/seanghay/awesome-khmer-language) · 个人维护
+⭐ 211 · Python · 推送 2026-12-08 · [GitHub](https://github.com/seanghay/awesome-khmer-language) · 个人维护
 
 **高棉语 NLP 资源聚合清单：工具、数据集、论文与模型目录**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seanghay/awesome-khmer-language 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-09", "2026-12-15", "2026-12-21", "2026-12-23"]
+    title "seanghay/awesome-khmer-language 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-09", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 208 --> 213
-    line [209, 210, 211, 210, 211, 212]
+    line [209, 210, 211, 210, 211, 212, 211]
 ```
 
-2026-11-24 209 → 2026-12-23 212（+3）
+2026-11-25 209 → 2026-12-24 211（+2）
 
 
 ---

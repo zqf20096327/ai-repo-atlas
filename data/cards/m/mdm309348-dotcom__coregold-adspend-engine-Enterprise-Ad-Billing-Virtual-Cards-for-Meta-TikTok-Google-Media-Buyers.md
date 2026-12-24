@@ -1,6 +1,6 @@
 # mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers
 
-⭐ 109 · 推送 2026-10-30 · [GitHub](https://github.com/mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 108 · 推送 2026-10-30 · [GitHub](https://github.com/mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向海外广告投手的虚拟发卡服务推广页，非软件项目**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "mdm309348-dotcom/coregold-adspend-engine-Enterprise-Ad-Billing-Virtual-Cards-for-Meta-TikTok-Google-Media-Buyers 星数(近 13 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 88 --> 137
-    line [92, 93, 116, 117, 119, 120, 127, 133, 130, 128, 123, 122, 109]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 89 --> 137
+    line [93, 116, 117, 119, 120, 127, 133, 130, 128, 123, 122, 109, 108]
 ```
 
-2026-11-24 92 → 2026-12-23 109（+17）
+2026-11-25 93 → 2026-12-24 108（+15）
 
 
 ---

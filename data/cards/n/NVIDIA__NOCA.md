@@ -1,6 +1,6 @@
 # NVIDIA/NOCA
 
-⭐ 8,348 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
+⭐ 10,937 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NOCA) · [官网](https://docs.nvidia.com/noca/docs/overview) · 组织维护
 
 **面向研究者的隔离环境 computer-use agent 实验工具包与 CLI**
 
@@ -46,13 +46,13 @@ NOCA 是面向研究计算机使用（computer use）安全性的实验工具包
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/NOCA 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 9117
-    line [651, 2113, 6169, 8348]
+    title "NVIDIA/NOCA 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 11965
+    line [651, 2113, 6169, 8348, 10937]
 ```
 
-2026-12-20 651 → 2026-12-23 8,348（+7,697）
+2026-12-20 651 → 2026-12-24 10,937（+10,286）
 
 
 ---

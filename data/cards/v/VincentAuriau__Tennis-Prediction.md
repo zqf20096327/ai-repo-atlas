@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "VincentAuriau/Tennis-Prediction 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 71 --> 74
-    line [72, 73, 73]
+    title "VincentAuriau/Tennis-Prediction 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 72 --> 74
+    line [73, 73]
 ```
 
-2026-11-24 72 → 2026-12-23 73（+1）
+2026-11-25 73 → 2026-12-24 73（+0）
 
 
 ---

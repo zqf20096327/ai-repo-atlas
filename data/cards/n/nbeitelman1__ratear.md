@@ -1,6 +1,6 @@
 # nbeitelman1/ratear
 
-⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
+⭐ 9 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nbeitelman1/ratear) · 个人维护
 
 **在 Colab 上将长音频转为带说话人标注的精确转录**
 
@@ -40,6 +40,18 @@ RatEar 是一个运行于 Google Colab 的两遍语音转录流水线：第一�
 > L11: RatEar turns long-form audio — meetings, calls, field recordings, voice memos — into accurate, speaker-labelled, li
 > L15: 1. **Pass 1 — the champion.** Whisper **large-v3** (via WhisperX) for words, **pyannote** for speaker diarization, 
 > L31: All three v7 tiers ship in this repo as preset notebooks (`notebooks/ratear-v7-large.ipynb`, `ratear-v7-normal.ipyn
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nbeitelman1/ratear 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-23 8 → 2026-12-24 9（+1）
 
 
 ---

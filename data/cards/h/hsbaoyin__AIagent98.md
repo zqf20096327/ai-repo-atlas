@@ -1,6 +1,6 @@
 # hsbaoyin/AIagent98
 
-⭐ 3 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hsbaoyin/AIagent98) · [官网](https://hsbaoyin.github.io/AIagent98/) · 个人维护 · 中文 README
+⭐ 4 · C · MIT · 推送 2026-12-07 · [GitHub](https://github.com/hsbaoyin/AIagent98) · [官网](https://hsbaoyin.github.io/AIagent98/) · 个人维护 · 中文 README
 
 **给 Windows 98 用户：本地运行的 AI agent 客户端，可操作文件与命令行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hsbaoyin/AIagent98 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-04", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-04 3 → 2026-12-23 3（+0）
+2026-12-04 3 → 2026-12-24 4（+1）
 
 
 ---

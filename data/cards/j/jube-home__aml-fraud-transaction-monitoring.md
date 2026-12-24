@@ -1,6 +1,6 @@
 # jube-home/aml-fraud-transaction-monitoring
 
-⭐ 121 · C# · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
+⭐ 121 · C# · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jube-home/aml-fraud-transaction-monitoring) · [官网](https://www.jube.io) · 组织维护
 
 **面向合规团队的开源实时反洗钱与欺诈交易监控平台**
 
@@ -44,13 +44,13 @@ Jube 提供实时交易监控平台：混合检测（规则、速度与制裁名
 
 ```mermaid
 xychart-beta
-    title "jube-home/aml-fraud-transaction-monitoring 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-23"]
+    title "jube-home/aml-fraud-transaction-monitoring 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 115 --> 122
-    line [116, 117, 118, 119, 120, 121]
+    line [116, 117, 118, 119, 120, 121, 121]
 ```
 
-2026-11-24 116 → 2026-12-23 121（+5）
+2026-11-25 116 → 2026-12-24 121（+5）
 
 
 ---

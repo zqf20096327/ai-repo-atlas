@@ -1,6 +1,6 @@
 # ilynt/awesome-turkish-datasets
 
-⭐ 12 · JavaScript · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/ilynt/awesome-turkish-datasets) · [官网](https://awesome-turkish-datasets.ilyntlabs.com/) · 个人维护
+⭐ 14 · JavaScript · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/ilynt/awesome-turkish-datasets) · [官网](https://awesome-turkish-datasets.ilyntlabs.com/) · 个人维护
 
 **土耳其语数据集核验目录：440 条覆盖 NLP/语音/视觉/OCR**
 
@@ -40,6 +40,18 @@
 > L5: A curated, verified catalog of datasets for Turkish across language, speech, vision, and multimodal AI: text corpora
 > L9: Turkish datasets are scattered across dataset cards, university pages, shared-task archives and catalog records, and
 > L13: **440 datasets** — 307 text/NLP · 61 speech · 72 vision/multimodal
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ilynt/awesome-turkish-datasets 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 15
+    line [12, 14]
+```
+
+2026-12-23 12 → 2026-12-24 14（+2）
 
 
 ---

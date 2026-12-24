@@ -41,6 +41,18 @@
 > L19: A free course on how speech recognition works, from air pressure to a multilingual speech-to-text model. Each lesso
 > L60: 10 modules and 46 lessons, plus 28 practice exercises, a cheatsheet per module and three blueprints of full systems
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Yash-1511/speech-from-scratch 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `328855ec5338` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # kkkano/FinSight
 
-⭐ 66 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kkkano/FinSight) · 个人维护 · 中文 README
 
 **面向投资者与开发者的证据可溯源 AI 金融研究平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kkkano/FinSight 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-17", "2026-12-24"]
     y-axis "stars" 62 --> 67
     line [63, 64, 65, 66, 66]
 ```
 
-2026-11-24 63 → 2026-12-23 66（+3）
+2026-11-25 63 → 2026-12-24 66（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # LOGIN-TB/claude-skills
 
-⭐ 95 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LOGIN-TB/claude-skills) · 个人维护
+⭐ 96 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LOGIN-TB/claude-skills) · 个人维护
 
 **面向 Claude 用户的德语 SKILL.md 技能集合仓库**
 
@@ -47,12 +47,12 @@ LOGIN 维护的 Claude 技能合集，条目遵循 SKILL.md 标准，可在 Clau
 ```mermaid
 xychart-beta
     title "LOGIN-TB/claude-skills 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 87 --> 96
-    line [88, 89, 92, 93, 95, 95]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 87 --> 97
+    line [88, 89, 92, 93, 95, 96]
 ```
 
-2026-11-24 88 → 2026-12-23 95（+7）
+2026-11-25 88 → 2026-12-24 96（+8）
 
 
 ---

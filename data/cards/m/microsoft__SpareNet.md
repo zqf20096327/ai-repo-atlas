@@ -41,6 +41,18 @@ SpareNet 是 CVPR 2021 论文的 PyTorch 实现，针对点云补全任务：生
 > L10: >We proposed a novel Style-based Point Generator with Adversarial Rendering (SpareNet) for point cloud completion. 
 > L99: ## Differentiable Renderer
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/SpareNet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 151 --> 153
+    line [152, 152]
+```
+
+2026-12-23 152 → 2026-12-24 152（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `53506dd62fc5` · [字段定义](../../DATASET.md)*

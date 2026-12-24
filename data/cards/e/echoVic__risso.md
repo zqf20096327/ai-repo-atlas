@@ -1,6 +1,6 @@
 # echoVic/risso
 
-⭐ 493 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护
+⭐ 493 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/echoVic/risso) · [官网](https://rissoagent.dev/) · 组织维护
 
 **面向终端开发者的 DeepSeek 原生终端编码 Agent**
 
@@ -45,13 +45,13 @@ Risso Agent 是运行于终端的 DeepSeek 原生编码 Agent：接收任务后�
 
 ```mermaid
 xychart-beta
-    title "echoVic/risso 星数(近 4 点)"
-    x-axis ["2026-12-06", "2026-12-16", "2026-12-20", "2026-12-23"]
+    title "echoVic/risso 星数(近 5 点)"
+    x-axis ["2026-12-06", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 488 --> 524
-    line [521, 491, 492, 493]
+    line [521, 491, 492, 493, 493]
 ```
 
-2026-12-06 521 → 2026-12-23 493（-28）
+2026-12-06 521 → 2026-12-24 493（-28）
 
 
 ---

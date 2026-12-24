@@ -1,6 +1,6 @@
 # rosetta-oss/semalith-runtime
 
-⭐ 6 · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/rosetta-oss/semalith-runtime) · [官网](https://github.com/rosetta-oss/semalith-runtime#quick-start) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 AI agent 的语义层：本体+知识库+MCP 工具**
 
@@ -11,7 +11,7 @@ Semalith Runtime 以 Docker 镜像发布（仓库不含源码），在数据与 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

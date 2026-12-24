@@ -44,13 +44,13 @@ Nature Computational Science 论文的官方 PyTorch 实现，包含 PSE（并�
 
 ```mermaid
 xychart-beta
-    title "x66ccff/PSRN 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "x66ccff/PSRN 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-24 27 → 2026-12-23 28（+1）
+2026-11-25 27 → 2026-12-24 28（+1）
 
 
 ---

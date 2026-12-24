@@ -1,6 +1,6 @@
 # Rap3/NuclearOption-PlayableVehicles
 
-⭐ 11 · C# · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Rap3/NuclearOption-PlayableVehicles) · 个人维护
+⭐ 12 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rap3/NuclearOption-PlayableVehicles) · 个人维护
 
 **在 Nuclear Option 中驾驶地面载具的游戏模组**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rap3/NuclearOption-PlayableVehicles 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 8 --> 12
-    line [9, 10, 11, 11]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 8 --> 13
+    line [9, 10, 11, 12]
 ```
 
-2026-11-23 9 → 2026-12-23 11（+2）
+2026-11-24 9 → 2026-12-24 12（+3）
 
 
 ---

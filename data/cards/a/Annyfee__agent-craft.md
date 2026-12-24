@@ -1,6 +1,6 @@
 # Annyfee/agent-craft
 
-⭐ 543 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Annyfee/agent-craft) · [官网](https://blog.csdn.net/2401_87328929/category_13070342.html) · 个人维护 · 中文 README
+⭐ 544 · Python · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Annyfee/agent-craft) · [官网](https://blog.csdn.net/2401_87328929/category_13070342.html) · 个人维护 · 中文 README
 
 **AI Agent 教学仓库：从零到部署的 15 模块实战代码与博客**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Annyfee/agent-craft 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 537 --> 544
-    line [538, 539, 540, 541, 542, 541, 542, 543, 543]
+    title "Annyfee/agent-craft 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 538 --> 545
+    line [539, 540, 541, 542, 541, 542, 543, 544]
 ```
 
-2026-11-24 538 → 2026-12-23 543（+5）
+2026-11-25 539 → 2026-12-24 544（+5）
 
 
 ---

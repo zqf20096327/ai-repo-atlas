@@ -1,6 +1,6 @@
 # venslabs/vens
 
-⭐ 27 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
+⭐ 27 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/venslabs/vens) · [官网](https://venslabs.github.io/vens/) · 组织维护
 
 **按自声明业务上下文用 OWASP 重评 CVE 优先级的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "venslabs/vens 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-24"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-24 24 → 2026-12-23 27（+3）
+2026-11-25 24 → 2026-12-24 27（+3）
 
 
 ---

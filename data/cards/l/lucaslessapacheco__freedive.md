@@ -1,6 +1,6 @@
 # lucaslessapacheco/freedive
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/lucaslessapacheco/freedive) · [官网](https://freedive.run) · 个人维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lucaslessapacheco/freedive) · [官网](https://freedive.run) · 个人维护
 
 **给 Windows/Linux 用户的语音与屏幕自动化 agent，用订阅计划免 API key**
 
@@ -40,6 +40,18 @@ FreeDive 是面向 Windows 10/11 与 Linux（beta）的语音与屏幕 agent：�
 > L21: FreeDive is a voice and screen agent for Windows 10 and 11, and for Linux (beta). Press **Ctrl+Space**, say or type
 > L24: clicks. It runs on **the ChatGPT or Claude plan you already pay for**, through the Codex or Claude
 > L109: **First run.** FreeDive looks for a signed-in Codex CLI (your ChatGPT plan), then Claude Code
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucaslessapacheco/freedive 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

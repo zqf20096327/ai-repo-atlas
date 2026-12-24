@@ -1,6 +1,6 @@
 # mohoel/home-assistant-voice-display
 
-⭐ 33 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
+⭐ 34 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
 
 **Home Assistant 语音卫星固件：带圆形 AMOLED 屏的语音交互终端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohoel/home-assistant-voice-display 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 27 --> 34
-    line [28, 29, 30, 32, 33]
+    title "mohoel/home-assistant-voice-display 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 27 --> 35
+    line [28, 29, 30, 32, 33, 34]
 ```
 
-2026-11-24 28 → 2026-12-23 33（+5）
+2026-11-25 28 → 2026-12-24 34（+6）
 
 
 ---

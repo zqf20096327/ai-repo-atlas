@@ -1,6 +1,6 @@
 # langfuse/langfuse-lite
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langfuse/langfuse-lite) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/langfuse/langfuse-lite) · 组织维护
 
 **为代码 agent 提供单进程 SQLite 版本地 Langfuse 追踪调试**
 
@@ -40,6 +40,18 @@ langfuse-lite 是 Langfuse 公共 API 的本地模拟器，面向代码 agent �
 > L3: A local Langfuse for code agents: **tracing and experiment runs** in one
 > L12: > **Before you use it.** langfuse-lite is a local emulator of Langfuse for
 > L44: When code agents add observability or evals to a project, they often name
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "langfuse/langfuse-lite 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-23 10 → 2026-12-24 11（+1）
 
 
 ---

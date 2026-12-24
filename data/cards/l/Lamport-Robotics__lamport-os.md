@@ -42,6 +42,18 @@
 > L116: lamportos mcp   robot.npz my_robot:connect     # a Model Context Protocol server on stdin and stdout
 > L126: **Seven numbers, for a policy that steers.** `lamportos.Steer` is the hand as the open robot
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lamport-Robotics/lamport-os 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `41339d86cd61` · [字段定义](../../DATASET.md)*

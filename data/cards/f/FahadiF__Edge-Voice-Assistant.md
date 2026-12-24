@@ -1,6 +1,6 @@
 # FahadiF/Edge-Voice-Assistant
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FahadiF/Edge-Voice-Assistant) · [官网](https://github.com/FahadiF/Edge-Voice-Assistant/releases) · 个人维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-06 · [GitHub](https://github.com/FahadiF/Edge-Voice-Assistant) · [官网](https://github.com/FahadiF/Edge-Voice-Assistant/releases) · 个人维护
 
 **本地离线运行的语音对话助手，语音与模型不出本机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FahadiF/Edge-Voice-Assistant 星数(近 11 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 5 --> 78
-    line [11, 51, 56, 58, 65, 68, 70, 72, 71, 72, 72]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 5 --> 79
+    line [11, 51, 56, 58, 65, 68, 70, 72, 71, 72, 73]
 ```
 
-2026-12-07 11 → 2026-12-23 72（+61）
+2026-12-07 11 → 2026-12-24 73（+62）
 
 
 ---

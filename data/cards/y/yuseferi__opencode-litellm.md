@@ -1,6 +1,6 @@
 # yuseferi/opencode-litellm
 
-⭐ 120 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
+⭐ 121 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
 
 **为 OpenCode 用户自动接入 LiteLLM 代理并动态发现模型的插件**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 OpenCode 插件（npm 包 opencode-plugin-litellm），自�
 ```mermaid
 xychart-beta
     title "yuseferi/opencode-litellm 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 111 --> 121
-    line [112, 113, 114, 115, 116, 117, 118, 119, 120, 120]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 111 --> 122
+    line [112, 113, 114, 115, 116, 117, 118, 119, 120, 121]
 ```
 
-2026-11-24 112 → 2026-12-23 120（+8）
+2026-11-25 112 → 2026-12-24 121（+9）
 
 
 ---

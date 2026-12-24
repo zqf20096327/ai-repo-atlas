@@ -1,6 +1,6 @@
 # Lincb522/chaichai-bot
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Lincb522/chaichai-bot) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lincb522/chaichai-bot) · 个人维护 · 中文 README
 
 **混在 Telegram 群里像真人群友一样闲聊的柴犬 Bot**
 
@@ -40,6 +40,18 @@
 > L5:  混在 Telegram 群里的熟人柴犬群友，不是一问一答的客服机器人。
 > L25: 整个项目只用了 Python 标准库和内置 SQLite，没有 `requirements.txt`，自带一个单文件 Web 管理后台。拷到任何装了 Python 的机器上，填好 Bot Token 和任意 OpenAI 兼容模型
 > L147: |`LLM_BASE_URL`|是|OpenAI 兼容接口地址，例如 `https://api.openai.com/v1`、DeepSeek、OpenRouter 或本地 Ollama|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Lincb522/chaichai-bot 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

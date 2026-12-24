@@ -1,6 +1,6 @@
 # pengwow/axon_quant
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
+⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pengwow/axon_quant) · [官网](https://pengwow.github.io/axon_quant/) · 个人维护 · 中文 README
 
 **面向量化开发者的 AI 原生事件驱动交易引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pengwow/axon_quant 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-06", "2026-12-18", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-06 10 → 2026-12-23 11（+1）
+2026-12-06 10 → 2026-12-24 11（+1）
 
 
 ---

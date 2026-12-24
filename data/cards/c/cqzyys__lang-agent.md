@@ -1,6 +1,6 @@
 # cqzyys/lang-agent
 
-⭐ 327 · TypeScript · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/cqzyys/lang-agent) · 个人维护 · 中文 README
+⭐ 328 · TypeScript · Apache-2.0 · 推送 2026-07-20 · [GitHub](https://github.com/cqzyys/lang-agent) · 个人维护 · 中文 README
 
 **面向开发者的可视化 AI Agent 配置平台，基于 LangGraph**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cqzyys/lang-agent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-24"]
     y-axis "stars" 326 --> 333
-    line [332, 329, 327, 327]
+    line [332, 329, 327, 328]
 ```
 
-2026-11-24 332 → 2026-12-23 327（-5）
+2026-11-25 332 → 2026-12-24 328（-4）
 
 
 ---

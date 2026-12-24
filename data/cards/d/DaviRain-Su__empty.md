@@ -1,6 +1,6 @@
 # DaviRain-Su/empty
 
-⭐ 21 · Swift · MIT · 推送 2026-06-21 · [GitHub](https://github.com/DaviRain-Su/empty) · [官网](https://empty-78c.pages.dev) · 个人维护 · 中文 README
+⭐ 22 · Swift · MIT · 推送 2026-06-21 · [GitHub](https://github.com/DaviRain-Su/empty) · [官网](https://empty-78c.pages.dev) · 个人维护 · 中文 README
 
 **带防剧透 AI 伴读的 EPUB/PDF 本地优先阅读应用**
 
@@ -45,12 +45,12 @@ SwiftUI 原生 EPUB/PDF 阅读器（macOS 深读工作台 + iOS/iPadOS 随身端
 ```mermaid
 xychart-beta
     title "DaviRain-Su/empty 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 22（+1）
 
 
 ---

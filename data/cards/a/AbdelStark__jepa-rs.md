@@ -1,6 +1,6 @@
 # AbdelStark/jepa-rs
 
-⭐ 36 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/AbdelStark/jepa-rs) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-03-16 · [GitHub](https://github.com/AbdelStark/jepa-rs) · 个人维护
 
 **Rust 实现的 JEPA 自监督学习与世界模型框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AbdelStark/jepa-rs 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 36, 36]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 36, 37]
 ```
 
-2026-11-24 33 → 2026-12-23 36（+3）
+2026-11-25 33 → 2026-12-24 37（+4）
 
 
 ---

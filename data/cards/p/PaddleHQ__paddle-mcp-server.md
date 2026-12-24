@@ -47,12 +47,12 @@ Paddle Billing 的 Model Context Protocol 服务器，为 LLM 与 AI agent 提�
 ```mermaid
 xychart-beta
     title "PaddleHQ/paddle-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-24 50 → 2026-12-23 50（+0）
+2026-11-25 50 → 2026-12-24 50（+0）
 
 
 ---

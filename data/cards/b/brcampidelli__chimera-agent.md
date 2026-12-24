@@ -1,6 +1,6 @@
 # brcampidelli/chimera-agent
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/brcampidelli/chimera-agent) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/brcampidelli/chimera-agent) · 个人维护
 
 **自托管的多模型协作 AI agent：多模型回答并合成，可跨会话记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brcampidelli/chimera-agent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
     y-axis "stars" 29 --> 33
-    line [30, 32, 32]
+    line [30, 32, 31]
 ```
 
-2026-11-24 30 → 2026-12-23 32（+2）
+2026-11-25 30 → 2026-12-24 31（+1）
 
 
 ---

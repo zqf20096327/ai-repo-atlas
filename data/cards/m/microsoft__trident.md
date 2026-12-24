@@ -1,6 +1,6 @@
 # microsoft/trident
 
-⭐ 34 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/trident) · 组织维护
+⭐ 34 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/trident) · 组织维护
 
 **面向 Azure Linux 的声明式安全优先 OS 生命周期代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/trident 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-24 33 → 2026-12-23 34（+1）
+2026-11-25 33 → 2026-12-24 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jarvist0254/herizon-linux
 
-⭐ 7 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/jarvist0254/herizon-linux) · [官网](https://jehorizon.com/herizon-linux/) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jarvist0254/herizon-linux) · [官网](https://jehorizon.com/herizon-linux/) · 个人维护
 
 **本地离线私有 AI 助手的 Debian 发行版**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jarvist0254/herizon-linux 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 3 --> 8
     line [4, 5, 7, 7]
 ```
 
-2026-12-18 4 → 2026-12-23 7（+3）
+2026-12-18 4 → 2026-12-24 7（+3）
 
 
 ---

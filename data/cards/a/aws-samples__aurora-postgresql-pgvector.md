@@ -1,6 +1,6 @@
 # aws-samples/aurora-postgresql-pgvector
 
-⭐ 74 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
+⭐ 74 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/aurora-postgresql-pgvector) · [官网](https://catalog.workshops.aws/pgvector) · 组织维护
 
 **AWS 官方教程：用 pgvector 与 Bedrock 构建 Agentic RAG 应用**
 
@@ -46,12 +46,12 @@ aws-samples 出品的自学式工作坊，含六个实验共约 4 小时：pgvec
 ```mermaid
 xychart-beta
     title "aws-samples/aurora-postgresql-pgvector 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-24"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-12-14 73 → 2026-12-23 74（+1）
+2026-12-14 73 → 2026-12-24 74（+1）
 
 
 ---

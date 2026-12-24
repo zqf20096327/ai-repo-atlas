@@ -1,6 +1,6 @@
 # zejazefugob456-ctrl/lingyu
 
-⭐ 65 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/zejazefugob456-ctrl/lingyu) · [官网](https://github.com/zejazefugob456-ctrl/lingyu/releases/latest) · 个人维护 · 中文 README
+⭐ 68 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/zejazefugob456-ctrl/lingyu) · [官网](https://github.com/zejazefugob456-ctrl/lingyu/releases/latest) · 个人维护 · 中文 README
 
 **面向普通用户的 Windows/macOS 中文语音桌面控制助手**
 
@@ -39,6 +39,18 @@
 
 > L25: **Lingyu (灵驭)** is an independent **Windows & macOS (Apple Silicon & Intel)** open-source AI desktop assistant orig
 > L27: It lets you speak naturally in Chinese or English to control your desktop, apps, browsers, and games — engineered f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zejazefugob456-ctrl/lingyu 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 64 --> 69
+    line [65, 68]
+```
+
+2026-12-23 65 → 2026-12-24 68（+3）
 
 
 ---

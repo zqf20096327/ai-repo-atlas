@@ -1,6 +1,6 @@
 # oficcejo/2pa-agent-rust
 
-⭐ 40 · Rust · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/oficcejo/2pa-agent-rust) · [官网](https://discord.gg/jk4mnW53gK) · 个人维护 · 中文 README
+⭐ 41 · Rust · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/oficcejo/2pa-agent-rust) · [官网](https://discord.gg/jk4mnW53gK) · 个人维护 · 中文 README
 
 **OKX 日内量化交易系统，LLM 两阶段分析、程序风控执行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "oficcejo/2pa-agent-rust 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 31 --> 41
-    line [32, 33, 34, 36, 37, 38, 39, 40]
+    title "oficcejo/2pa-agent-rust 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 31 --> 42
+    line [32, 33, 34, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-24 32 → 2026-12-23 40（+8）
+2026-11-25 32 → 2026-12-24 41（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZhuYichuan/infinite-canvas
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZhuYichuan/infinite-canvas) · [官网](https://canvas.imihoo.com) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 ComfyUI 的无限画布 AI 创作工作台，纯前端直连生图/视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

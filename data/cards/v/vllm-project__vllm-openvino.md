@@ -1,6 +1,6 @@
 # vllm-project/vllm-openvino
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/vllm-project/vllm-openvino) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-openvino) · 组织维护
 
 **为 vLLM 提供 OpenVINO 后端的推理插件，支持 Intel CPU/GPU**
 
@@ -45,12 +45,12 @@ vLLM 的 OpenVINO 后端插件，在支持 AVX2 的 x86-64 CPU 以及 Intel 集�
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-openvino 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-24 62 → 2026-12-23 64（+2）
+2026-11-25 62 → 2026-12-24 64（+2）
 
 
 ---

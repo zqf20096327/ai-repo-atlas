@@ -1,6 +1,6 @@
 # congwa/embedease-ai
 
-⭐ 89 · Python · 推送 2026-12-12 · [GitHub](https://github.com/congwa/embedease-ai) · [官网](https://embedease-ai.sub2.org/) · 个人维护 · 中文 README
+⭐ 90 · Python · 推送 2026-12-12 · [GitHub](https://github.com/congwa/embedease-ai) · [官网](https://embedease-ai.sub2.org/) · 个人维护 · 中文 README
 
 **给电商网站接入 AI 客服：商品推荐、FAQ 答复与人工接管**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "congwa/embedease-ai 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 80 --> 90
-    line [81, 83, 84, 86, 87, 88, 89, 89]
+    title "congwa/embedease-ai 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 82 --> 91
+    line [83, 84, 86, 87, 88, 89, 90]
 ```
 
-2026-11-24 81 → 2026-12-23 89（+8）
+2026-11-25 83 → 2026-12-24 90（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Dinnsen/ha-middagsro
 
-⭐ 16 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Dinnsen/ha-middagsro) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Dinnsen/ha-middagsro) · 个人维护
 
 **丹麦用户基于 REMA 1000 优惠用 AI 排晚餐计划与购物清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dinnsen/ha-middagsro 星数(近 4 点)"
-    x-axis ["2026-11-23", "2026-11-25", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-23 14 → 2026-12-23 16（+2）
+2026-11-24 14 → 2026-12-24 16（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # NativoML/JibarOS
 
-⭐ 32 · Shell · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/NativoML/JibarOS) · [官网](https://github.com/Jibar-OS/JibarOS) · 组织维护
+⭐ 33 · Shell · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/NativoML/JibarOS) · [官网](https://github.com/Jibar-OS/JibarOS) · 组织维护
 
 **Android 16 fork：把 12 项端侧 AI 能力做成平台级共享运行时**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NativoML/JibarOS 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32]
+    title "NativoML/JibarOS 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-13", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-24 29 → 2026-12-23 32（+3）
+2026-11-25 29 → 2026-12-24 33（+4）
 
 
 ---

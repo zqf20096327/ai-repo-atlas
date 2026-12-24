@@ -1,6 +1,6 @@
 # PawanSikawat/hangar
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PawanSikawat/hangar) · [官网](https://pawansikawat.github.io/hangar/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PawanSikawat/hangar) · [官网](https://pawansikawat.github.io/hangar/) · 个人维护
 
 **为 AI 编码代理提供本地优先的定时自动化控制平面**
 
@@ -39,6 +39,18 @@
 
 > L9: Hangar is a local-first control plane for agentic automations, running on your Mac or Linux machine. It schedules an
 > L33:  - Before a tool version runs anything, *Verify safety* probes that sandbox for real: a write outside the run, a se
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PawanSikawat/hangar 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-23 4 → 2026-12-24 5（+1）
 
 
 ---

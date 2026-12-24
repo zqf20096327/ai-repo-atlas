@@ -1,6 +1,6 @@
 # breezedeus/CnSTD
 
-⭐ 794 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/breezedeus/CnSTD) · [官网](https://www.breezedeus.com/article/cnocr) · 个人维护 · 中文 README
+⭐ 793 · Python · Apache-2.0 · 推送 2026-07-05 · [GitHub](https://github.com/breezedeus/CnSTD) · [官网](https://www.breezedeus.com/article/cnocr) · 个人维护 · 中文 README
 
 **中文/英文场景文字检测、数学公式检测与版面分析的 Python 包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "breezedeus/CnSTD 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 793 --> 797
-    line [794, 795, 796, 795, 794, 794]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-17", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 792 --> 797
+    line [794, 795, 796, 795, 794, 793]
 ```
 
-2026-11-24 794 → 2026-12-23 794（+0）
+2026-11-25 794 → 2026-12-24 793（-1）
 
 
 ---

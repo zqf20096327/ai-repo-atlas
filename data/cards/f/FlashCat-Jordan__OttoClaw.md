@@ -1,6 +1,6 @@
 # FlashCat-Jordan/OttoClaw
 
-⭐ 99 · C · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/FlashCat-Jordan/OttoClaw) · [官网](https://www.shanmaotech.cn/ottodiy) · 组织维护 · 中文 README
+⭐ 100 · C · NOASSERTION · 推送 2026-06-15 · [GitHub](https://github.com/FlashCat-Jordan/OttoClaw) · [官网](https://www.shanmaotech.cn/ottodiy) · 组织维护 · 中文 README
 
 **ESP32-S3 端侧全栈运行的 AI 桌面人形机器人（不开口、钉钉交互）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FlashCat-Jordan/OttoClaw 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 91 --> 100
-    line [92, 93, 94, 95, 96, 97, 98, 99, 99]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 91 --> 101
+    line [92, 93, 94, 95, 96, 97, 98, 99, 100]
 ```
 
-2026-11-24 92 → 2026-12-23 99（+7）
+2026-11-25 92 → 2026-12-24 100（+8）
 
 
 ---

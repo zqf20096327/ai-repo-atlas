@@ -1,6 +1,6 @@
 # directionally-local/hotcell
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/directionally-local/hotcell) · [官网](https://directionallylocal.com/hotcell/) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/directionally-local/hotcell) · [官网](https://directionallylocal.com/hotcell/) · 组织维护
 
 **给 AI agent 提供自托管隔离沙箱，API 密钥不进入沙箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "directionally-local/hotcell 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

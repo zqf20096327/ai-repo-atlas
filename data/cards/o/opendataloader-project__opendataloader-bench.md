@@ -1,6 +1,6 @@
 # opendataloader-project/opendataloader-bench
 
-⭐ 109 · Python · Apache-2.0 · 推送 2026-08-13 · [GitHub](https://github.com/opendataloader-project/opendataloader-bench) · [官网](https://opendataloader.org) · 组织维护
+⭐ 110 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opendataloader-project/opendataloader-bench) · [官网](https://opendataloader.org) · 组织维护
 
 **PDF 文档结构解析引擎的评测基准：帮助选择解析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opendataloader-project/opendataloader-bench 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
-    y-axis "stars" 108 --> 110
-    line [109, 109]
+    x-axis ["2026-12-13", "2026-12-24"]
+    y-axis "stars" 108 --> 111
+    line [109, 110]
 ```
 
-2026-12-13 109 → 2026-12-23 109（+0）
+2026-12-13 109 → 2026-12-24 110（+1）
 
 
 ---

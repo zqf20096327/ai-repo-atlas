@@ -1,6 +1,6 @@
 # cswry/SeeSR
 
-⭐ 658 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/cswry/SeeSR) · 组织维护
+⭐ 659 · Python · Apache-2.0 · 推送 2026-04-09 · [GitHub](https://github.com/cswry/SeeSR) · 组织维护
 
 **给研究者/开发者：真实世界图像语义感知超分辨率模型**
 
@@ -45,12 +45,12 @@ CVPR2024 论文 SeeSR 的官方实现：基于 Stable Diffusion 2-base 的真实
 ```mermaid
 xychart-beta
     title "cswry/SeeSR 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-22", "2026-12-24"]
     y-axis "stars" 657 --> 660
-    line [658, 659, 658, 658]
+    line [658, 659, 658, 659]
 ```
 
-2026-11-24 658 → 2026-12-23 658（+0）
+2026-11-25 658 → 2026-12-24 659（+1）
 
 
 ---

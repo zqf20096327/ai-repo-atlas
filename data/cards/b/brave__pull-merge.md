@@ -44,12 +44,12 @@ puLL-Merge 是一个 GitHub Action，在 pull request 工作流中调用 LLM 对
 ```mermaid
 xychart-beta
     title "brave/pull-merge 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 25（+1）
+2026-11-25 24 → 2026-12-24 25（+1）
 
 
 ---

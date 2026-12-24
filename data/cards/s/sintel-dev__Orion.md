@@ -1,6 +1,6 @@
 # sintel-dev/Orion
 
-⭐ 1,374 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/sintel-dev/Orion) · [官网](https://sintel.dev/Orion/) · 组织维护
+⭐ 1,375 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/sintel-dev/Orion) · [官网](https://sintel.dev/Orion/) · 组织维护
 
 **MIT 实验库：无监督时间序列异常检测**
 
@@ -45,12 +45,12 @@ Data to AI Lab at MIT 开发的 Python 机器学习库，面向无监督时间�
 ```mermaid
 xychart-beta
     title "sintel-dev/Orion 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 1371 --> 1375
-    line [1372, 1373, 1374, 1374]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 1371 --> 1376
+    line [1372, 1373, 1374, 1375]
 ```
 
-2026-11-24 1,372 → 2026-12-23 1,374（+2）
+2026-11-25 1,372 → 2026-12-24 1,375（+3）
 
 
 ---

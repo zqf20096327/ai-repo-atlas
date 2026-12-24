@@ -1,6 +1,6 @@
 # JsonShare/PrismClaw
 
-⭐ 41 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JsonShare/PrismClaw) · [官网](https://jsonshare.github.io/PrismClaw/) · 组织维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JsonShare/PrismClaw) · [官网](https://jsonshare.github.io/PrismClaw/) · 组织维护 · 中文 README
 
 **面向医疗/法律等机构私有化部署的多 Agent 办公平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "JsonShare/PrismClaw 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 44
-    line [3, 4, 13, 19, 26, 41]
+    title "JsonShare/PrismClaw 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 49
+    line [3, 4, 13, 19, 26, 41, 45]
 ```
 
-2026-12-10 3 → 2026-12-23 41（+38）
+2026-12-10 3 → 2026-12-24 45（+42）
 
 
 ---

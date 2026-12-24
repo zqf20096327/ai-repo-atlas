@@ -1,6 +1,6 @@
 # Harsh0704H/unsloth-windows-local-ai-dalelor
 
-⭐ 80 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor) · 个人维护
+⭐ 80 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/Harsh0704H/unsloth-windows-local-ai-dalelor) · 个人维护
 
 **Windows 本地 AI 环境一键便携运行套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Harsh0704H/unsloth-windows-local-ai-dalelor 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 79 --> 81
     line [80, 80]
 ```
 
-2026-12-10 80 → 2026-12-23 80（+0）
+2026-12-10 80 → 2026-12-24 80（+0）
 
 
 ---

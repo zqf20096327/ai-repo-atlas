@@ -1,6 +1,6 @@
 # Coff0xc/catchclaw
 
-⭐ 35 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护
+⭐ 35 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Coff0xc/catchclaw) · [官网](https://github.com/Coff0xc/catchclaw) · 个人维护
 
 **授权前提下的 AI/LLM 平台安全评估与验收工具集**
 
@@ -47,12 +47,12 @@ Go 编写的单二进制安全评估工具，面向自托管 AI 基础设施（�
 ```mermaid
 xychart-beta
     title "Coff0xc/catchclaw 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-21", "2026-12-24"]
     y-axis "stars" 32 --> 36
     line [33, 34, 35, 35]
 ```
 
-2026-11-27 33 → 2026-12-23 35（+2）
+2026-11-27 33 → 2026-12-24 35（+2）
 
 
 ---

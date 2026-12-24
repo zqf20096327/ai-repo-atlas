@@ -1,6 +1,6 @@
 # hlangdev/h-lang
 
-⭐ 33 · Ruby · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
+⭐ 34 · Ruby · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
 **面向 x86_64 与 ARM 的高/低级混合编程语言及工具链**
 
@@ -44,13 +44,13 @@ H 是一种静态类型、可原生编译（AOT）的编程语言，通过 LLVM 
 
 ```mermaid
 xychart-beta
-    title "hlangdev/h-lang 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 17 --> 34
-    line [18, 19, 31, 33]
+    title "hlangdev/h-lang 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 17 --> 35
+    line [18, 19, 31, 33, 34]
 ```
 
-2026-12-19 18 → 2026-12-23 33（+15）
+2026-12-19 18 → 2026-12-24 34（+16）
 
 
 ---

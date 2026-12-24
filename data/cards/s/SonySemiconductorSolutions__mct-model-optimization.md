@@ -1,6 +1,6 @@
 # SonySemiconductorSolutions/mct-model-optimization
 
-⭐ 452 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/SonySemiconductorSolutions/mct-model-optimization) · [官网](https://sonysemiconductorsolutions.github.io/mct-model-optimization/) · 组织维护
+⭐ 452 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SonySemiconductorSolutions/mct-model-optimization) · [官网](https://sonysemiconductorsolutions.github.io/mct-model-optimization/) · 组织维护
 
 **面向开发者的神经网络量化压缩工具库**
 
@@ -47,12 +47,12 @@ Sony 半导体开源的模型压缩工具库（Python 包），对预训练浮�
 ```mermaid
 xychart-beta
     title "SonySemiconductorSolutions/mct-model-optimization 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 449 --> 453
     line [450, 452, 452]
 ```
 
-2026-11-24 450 → 2026-12-23 452（+2）
+2026-11-25 450 → 2026-12-24 452（+2）
 
 
 ---

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "r-earth-or/cross-device-superagent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-23 5（+0）
+2026-12-21 5 → 2026-12-24 5（+0）
 
 
 ---

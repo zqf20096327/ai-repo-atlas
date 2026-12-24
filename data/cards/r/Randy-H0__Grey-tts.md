@@ -1,6 +1,6 @@
 # Randy-H0/Grey-tts
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/Randy-H0/Grey-tts) · [官网](https://thisvoiceisai.com) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Randy-H0/Grey-tts) · [官网](https://thisvoiceisai.com) · 个人维护 · 中文 README
 
 **开源多语言 TTS 与语音克隆模型，含 CLI、训练代码和离线 Windows 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Randy-H0/Grey-tts 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 3（+0）
 
 
 ---

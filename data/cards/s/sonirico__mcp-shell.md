@@ -1,6 +1,6 @@
 # sonirico/mcp-shell
 
-⭐ 115 · Go · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/sonirico/mcp-shell) · [官网](https://sonirico.dev/posts/the-allowlist-that-runs-anything/) · 个人维护
+⭐ 116 · Go · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/sonirico/mcp-shell) · [官网](https://sonirico.dev/posts/the-allowlist-that-runs-anything/) · 个人维护
 
 **MCP 服务器：让 LLM 以受控、可审计方式运行 shell 与文件/git 操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sonirico/mcp-shell 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 112 --> 116
-    line [113, 114, 115, 115]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 112 --> 117
+    line [113, 114, 115, 116]
 ```
 
-2026-11-24 113 → 2026-12-23 115（+2）
+2026-11-25 113 → 2026-12-24 116（+3）
 
 
 ---

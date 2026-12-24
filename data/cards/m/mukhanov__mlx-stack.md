@@ -1,6 +1,6 @@
 # mukhanov/mlx-stack
 
-⭐ 14 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/mukhanov/mlx-stack) · [官网](https://mukhanov.github.io/mlx-stack/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mukhanov/mlx-stack) · [官网](https://mukhanov.github.io/mlx-stack/) · 个人维护
 
 **macOS 菜单栏应用：把本地 MLX/llama.cpp 模型服务给编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mukhanov/mlx-stack 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 15
     line [3, 9, 14, 14]
 ```
 
-2026-11-28 3 → 2026-12-23 14（+11）
+2026-11-28 3 → 2026-12-24 14（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # KnotzerIO/find-the-impostor
 
-⭐ 10 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/KnotzerIO/find-the-impostor) · [官网](https://impostor.knotzer.io) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-02-16 · [GitHub](https://github.com/KnotzerIO/find-the-impostor) · [官网](https://impostor.knotzer.io) · 组织维护
 
 **AI 生成词库的多人派对词联想游戏（PWA）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KnotzerIO/find-the-impostor 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

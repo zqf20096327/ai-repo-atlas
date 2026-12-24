@@ -1,6 +1,6 @@
 # gpt-img-2/ai-image-prompt-cookbook
 
-⭐ 117 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/gpt-img-2/ai-image-prompt-cookbook) · [官网](https://gptimg2.art/zh/prompts/gpt-image-2) · 个人维护 · 中文 README
+⭐ 120 · NOASSERTION · 推送 2026-07-16 · [GitHub](https://github.com/gpt-img-2/ai-image-prompt-cookbook) · [官网](https://gptimg2.art/zh/prompts/gpt-image-2) · 个人维护 · 中文 README
 
 **面向电商与内容创作的中文 AI 图片提示词模板库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gpt-img-2/ai-image-prompt-cookbook 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 112 --> 118
-    line [113, 114, 115, 116, 117]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-15", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 113 --> 121
+    line [114, 115, 116, 117, 120]
 ```
 
-2026-11-24 113 → 2026-12-23 117（+4）
+2026-11-25 114 → 2026-12-24 120（+6）
 
 
 ---

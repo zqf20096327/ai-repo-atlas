@@ -1,6 +1,6 @@
 # fuxiaoai/tidings
 
-⭐ 5 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/fuxiaoai/tidings) · [官网](https://tidings.info) · 个人维护 · 中文 README
 
 **面向个人读者的 AI 原生本地优先桌面 RSS 阅读器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fuxiaoai/tidings 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-20 3 → 2026-12-23 5（+2）
+2026-12-20 3 → 2026-12-24 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # probcomp/Gen.jl
 
-⭐ 1,857 · Julia · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/probcomp/Gen.jl) · [官网](https://gen.dev) · 组织维护
+⭐ 1,856 · Julia · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/probcomp/Gen.jl) · [官网](https://gen.dev) · 组织维护
 
 **Julia 嵌入的通用概率编程系统，支持可编程推断**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "probcomp/Gen.jl 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
     y-axis "stars" 1855 --> 1858
-    line [1856, 1857, 1857]
+    line [1856, 1857, 1856]
 ```
 
-2026-11-24 1,856 → 2026-12-23 1,857（+1）
+2026-11-25 1,856 → 2026-12-24 1,856（+0）
 
 
 ---

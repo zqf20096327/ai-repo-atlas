@@ -1,6 +1,6 @@
 # gaia-research/gaia-skill-tree
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
 
 **面向 AI agent 开发者的技能注册表，验证并归因技能作者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gaia-research/gaia-skill-tree 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-23"]
+    x-axis ["2026-11-24", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-23 23 → 2026-12-23 23（+0）
+2026-11-24 23 → 2026-12-24 23（+0）
 
 
 ---

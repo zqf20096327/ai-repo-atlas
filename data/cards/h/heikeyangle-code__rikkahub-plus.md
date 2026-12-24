@@ -1,6 +1,6 @@
 # heikeyangle-code/rikkahub-plus
 
-⭐ 29 · Kotlin · AGPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/heikeyangle-code/rikkahub-plus) · 个人维护 · 中文 README
+⭐ 31 · Kotlin · AGPL-3.0 · 推送 2026-08-13 · [GitHub](https://github.com/heikeyangle-code/rikkahub-plus) · 个人维护 · 中文 README
 
 **给 AI 角色扮演与命理爱好者的 Android 聊天客户端定制分支**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "heikeyangle-code/rikkahub-plus 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 27 --> 30
-    line [28, 29, 29]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 31]
 ```
 
-2026-11-24 28 → 2026-12-23 29（+1）
+2026-11-25 28 → 2026-12-24 31（+3）
 
 
 ---

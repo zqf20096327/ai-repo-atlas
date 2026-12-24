@@ -1,6 +1,6 @@
 # uber/orbit
 
-⭐ 2,084 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/uber/orbit) · [官网](https://orbit-ml.readthedocs.io/en/stable/) · 组织维护
+⭐ 2,085 · Python · NOASSERTION · 推送 2026-05-22 · [GitHub](https://github.com/uber/orbit) · [官网](https://orbit-ml.readthedocs.io/en/stable/) · 组织维护
 
 **贝叶斯时间序列预测 Python 库：概率模型输出预测与推断**
 
@@ -45,12 +45,12 @@ Uber 维护的 Python 时间序列预测与推断库，提供 initialize-fit-pre
 ```mermaid
 xychart-beta
     title "uber/orbit 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2081 --> 2086
-    line [2082, 2083, 2084, 2085, 2084, 2083, 2084, 2084]
+    line [2082, 2083, 2084, 2085, 2084, 2083, 2084, 2085]
 ```
 
-2026-11-24 2,082 → 2026-12-23 2,084（+2）
+2026-11-25 2,082 → 2026-12-24 2,085（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # noumena-labs/Sipp
 
-⭐ 131 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/noumena-labs/Sipp) · [官网](https://www.sipp.sh) · 组织维护 · 中文 README
+⭐ 132 · Rust · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/noumena-labs/Sipp) · [官网](https://www.sipp.sh) · 组织维护 · 中文 README
 
 **面向 Web/桌面/边缘的 GGUF 推理运行时与统一 SDK**
 
@@ -46,12 +46,12 @@ Sipp 是用 Rust 与 C++ 构建的 AI 推理框架，核心 Sipp Engine 以 WebG
 ```mermaid
 xychart-beta
     title "noumena-labs/Sipp 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 126 --> 132
-    line [127, 129, 130, 131, 131]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 126 --> 133
+    line [127, 129, 130, 131, 132]
 ```
 
-2026-11-24 127 → 2026-12-23 131（+4）
+2026-11-25 127 → 2026-12-24 132（+5）
 
 
 ---

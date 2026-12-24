@@ -1,6 +1,6 @@
 # aimarket/awesome-autonomous-drone-racing
 
-⭐ 124 · CC0-1.0 · 推送 2026-06-19 · [GitHub](https://github.com/aimarket/awesome-autonomous-drone-racing) · 个人维护
+⭐ 125 · CC0-1.0 · 推送 2026-06-19 · [GitHub](https://github.com/aimarket/awesome-autonomous-drone-racing) · 个人维护
 
 **自主无人机竞速资源策展清单：赛事、仿真器、框架与论文**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aimarket/awesome-autonomous-drone-racing 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-13", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 120 --> 125
-    line [121, 122, 123, 124, 124]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-13", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 120 --> 126
+    line [121, 122, 123, 124, 125]
 ```
 
-2026-11-24 121 → 2026-12-23 124（+3）
+2026-11-25 121 → 2026-12-24 125（+4）
 
 
 ---

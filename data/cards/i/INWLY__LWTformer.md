@@ -1,6 +1,6 @@
 # INWLY/LWTformer
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/INWLY/LWTformer) · 组织维护 · 中文 README
+⭐ 41 · Python · NOASSERTION · 推送 2026-08-28 · [GitHub](https://github.com/INWLY/LWTformer) · 组织维护 · 中文 README
 
 **古文字图像修复的可学习小波 Transformer（PyTorch 官方实现）**
 
@@ -45,12 +45,12 @@ CVPR 2026 Findings 论文 LWTformer 的官方 PyTorch 实现，面向甲骨文�
 ```mermaid
 xychart-beta
     title "INWLY/LWTformer 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-23"]
-    y-axis "stars" 36 --> 41
-    line [37, 38, 39, 40, 40]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-24"]
+    y-axis "stars" 36 --> 42
+    line [37, 38, 39, 40, 41]
 ```
 
-2026-11-24 37 → 2026-12-23 40（+3）
+2026-11-25 37 → 2026-12-24 41（+4）
 
 
 ---

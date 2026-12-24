@@ -1,6 +1,6 @@
 # Under-Research-Labs/CONTINUUM
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
 
 **为长时运行 AI agent 提供可验证崩溃恢复与状态持久化**
 
@@ -47,12 +47,12 @@ CONTINUUM 以 Python 库与 CLI/MCP 服务器形式，为长时运行 AI agent �
 ```mermaid
 xychart-beta
     title "Under-Research-Labs/CONTINUUM 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 25 --> 32
-    line [27, 26, 27, 28, 31]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 25 --> 34
+    line [26, 27, 28, 31, 33]
 ```
 
-2026-11-24 27 → 2026-12-23 31（+4）
+2026-11-25 26 → 2026-12-24 33（+7）
 
 
 ---

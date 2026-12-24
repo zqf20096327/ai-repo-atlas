@@ -1,6 +1,6 @@
 # pennyzhaozhao/AI-interview-Assistant
 
-⭐ 41 · Swift · MIT · 推送 2026-12-14 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
+⭐ 41 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
 
 **面试准备的本地优先桌面 AI 助手（macOS/Windows）**
 
@@ -45,13 +45,13 @@ InterviewAssistant（应用内名 Jomi）是一款开源桌面应用，覆盖面
 
 ```mermaid
 xychart-beta
-    title "pennyzhaozhao/AI-interview-Assistant 星数(近 15 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "pennyzhaozhao/AI-interview-Assistant 星数(近 16 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 13 --> 43
-    line [15, 18, 19, 21, 23, 24, 27, 30, 32, 33, 34, 35, 37, 39, 41]
+    line [15, 18, 19, 21, 23, 24, 27, 30, 32, 33, 34, 35, 37, 39, 41, 41]
 ```
 
-2026-11-25 15 → 2026-12-23 41（+26）
+2026-11-25 15 → 2026-12-24 41（+26）
 
 
 ---

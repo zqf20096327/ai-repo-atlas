@@ -1,6 +1,6 @@
 # Wyatt-Happy/mcp-rag-agent
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Wyatt-Happy/mcp-rag-agent) · 个人维护 · 中文 README
 
 **个人与研发团队的自托管知识工作台：检索、问答与知识图谱**
 
@@ -40,6 +40,18 @@
 
 > L20: **MCP RAG Agent** 把资料检索、流式问答和知识图谱放在同一个工作台。你可以先用浏览器预览，再把前后端部署到一台机器上。管理员、数据、模型和工具都由你自己配置。
 > L111: |混合检索|检索服务融合 Milvus 稠密向量与 BM25 候选，再交给重排模型|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wyatt-Happy/mcp-rag-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 31 --> 39
+    line [32, 38]
+```
+
+2026-12-23 32 → 2026-12-24 38（+6）
 
 
 ---

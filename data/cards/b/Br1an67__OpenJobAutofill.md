@@ -1,6 +1,6 @@
 # Br1an67/OpenJobAutofill
 
-⭐ 133 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Br1an67/OpenJobAutofill) · 个人维护 · 中文 README
+⭐ 134 · JavaScript · MIT · 推送 2026-05-13 · [GitHub](https://github.com/Br1an67/OpenJobAutofill) · 个人维护 · 中文 README
 
 **隐私优先的网申表单自动填写浏览器扩展，AI 可选辅助字段理解**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Br1an67/OpenJobAutofill 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 126 --> 134
-    line [128, 127, 128, 129, 130, 132, 133, 133]
+    title "Br1an67/OpenJobAutofill 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 126 --> 135
+    line [127, 128, 129, 130, 132, 133, 134]
 ```
 
-2026-11-24 128 → 2026-12-23 133（+5）
+2026-11-25 127 → 2026-12-24 134（+7）
 
 
 ---

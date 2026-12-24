@@ -1,6 +1,6 @@
 # Desko77/claude-code-skills-1c
 
-⭐ 110 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护
+⭐ 110 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Desko77/claude-code-skills-1c) · 个人维护
 
 **为 Claude Code 提供 122 个 1C:Enterprise 源码操作技能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Desko77/claude-code-skills-1c 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 100 --> 111
-    line [101, 102, 103, 104, 106, 107, 108, 110, 110]
+    title "Desko77/claude-code-skills-1c 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 101 --> 111
+    line [102, 103, 104, 106, 107, 108, 110, 110]
 ```
 
-2026-11-24 101 → 2026-12-23 110（+9）
+2026-11-25 102 → 2026-12-24 110（+8）
 
 
 ---

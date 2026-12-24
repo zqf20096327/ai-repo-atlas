@@ -1,6 +1,6 @@
 # atomicarchitects/equiformer_v3
 
-⭐ 131 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/atomicarchitects/equiformer_v3) · [官网](https://arxiv.org/abs/2604.09130) · 组织维护
+⭐ 132 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/atomicarchitects/equiformer_v3) · [官网](https://arxiv.org/abs/2604.09130) · 组织维护
 
 **SE(3)-等变图注意力 Transformer 的官方 PyTorch 实现：材料与分子建模**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "atomicarchitects/equiformer_v3 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 129 --> 132
-    line [130, 131, 130, 131, 131]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 129 --> 133
+    line [130, 131, 130, 131, 132]
 ```
 
-2026-11-24 130 → 2026-12-23 131（+1）
+2026-11-25 130 → 2026-12-24 132（+2）
 
 
 ---

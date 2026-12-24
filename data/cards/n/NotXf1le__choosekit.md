@@ -45,12 +45,12 @@ choosekit 是一个 TypeScript 库（另带 MCP server），对调用者提供�
 ```mermaid
 xychart-beta
     title "NotXf1le/choosekit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 24（+0）
 
 
 ---

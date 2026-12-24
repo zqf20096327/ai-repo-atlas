@@ -41,6 +41,18 @@ SwiftAI 是一个零依赖的 Swift 包，面向 Apple 平台上的应用开发�
 > L15: SwiftAI is a Swift package for classical machine learning on Apple platforms: classification,
 > L17: developers who want to train or run a model on device, in Swift, without a Python toolchain or a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muhittincamdali/SwiftAI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cb801cef0d32` · [字段定义](../../DATASET.md)*

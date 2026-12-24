@@ -1,6 +1,6 @@
 # skylight0331/RisuPost
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
+⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/skylight0331/RisuPost) · [官网](https://github.com/skylight0331/RisuPost/releases/latest) · 个人维护
 
 **PC와 폰에서 대화를 이어 가는 AI 채팅·롤플레이 앱**
 
@@ -47,12 +47,12 @@ RisuAI에서 갈라진 PocketRisu v1.17.0의 비공식 포크로, Tauri/Svelte/R
 ```mermaid
 xychart-beta
     title "skylight0331/RisuPost 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-21 3 → 2026-12-23 5（+2）
+2026-12-21 3 → 2026-12-24 5（+2）
 
 
 ---

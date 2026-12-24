@@ -1,6 +1,6 @@
 # ITMO-NSS-team/Aiice
 
-⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-09-22 · [GitHub](https://github.com/ITMO-NSS-team/Aiice) · [官网](https://itmo-nss-team.github.io/Aiice/) · 组织维护
+⭐ 10 · Jupyter Notebook · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/ITMO-NSS-team/Aiice) · [官网](https://itmo-nss-team.github.io/Aiice/) · 组织维护
 
 **北极海冰浓度时空预测的标准化基准框架**
 
@@ -45,12 +45,12 @@ AIICE 是一个开源 Python 框架，作为北极海冰浓度时空预测的标
 ```mermaid
 xychart-beta
     title "ITMO-NSS-team/Aiice 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 10, 10]
 ```
 
-2026-12-04 10 → 2026-12-23 10（+0）
+2026-12-04 10 → 2026-12-24 10（+0）
 
 
 ---

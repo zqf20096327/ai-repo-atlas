@@ -1,6 +1,6 @@
 # Pixfanthav/Kengine
 
-⭐ 6 · C · GPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/Pixfanthav/Kengine) · 个人维护
+⭐ 6 · C · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Pixfanthav/Kengine) · 个人维护
 
 **在骁龙 Hexagon NPU 上运行扩散与文本模型的推理引擎**
 
@@ -45,12 +45,12 @@ Kroma Android 应用的推理引擎，在骁龙手机的 Hexagon NPU（HMX/HVX�
 ```mermaid
 xychart-beta
     title "Pixfanthav/Kengine 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-13 3 → 2026-12-23 6（+3）
+2026-12-13 3 → 2026-12-24 6（+3）
 
 
 ---

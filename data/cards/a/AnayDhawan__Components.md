@@ -1,6 +1,6 @@
 # AnayDhawan/Components
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AnayDhawan/Components) · [官网](https://anaydhawan.github.io/Components/) · 个人维护
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/AnayDhawan/Components) · [官网](https://anaydhawan.github.io/Components/) · 个人维护
 
 **让 AI 编码代理实时抓取经过验证的动效 React/Tailwind 组件的 Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnayDhawan/Components 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 17, 19, 20, 20]
+    line [17, 18, 17, 19, 20, 19]
 ```
 
-2026-11-24 17 → 2026-12-23 20（+3）
+2026-11-25 17 → 2026-12-24 19（+2）
 
 
 ---

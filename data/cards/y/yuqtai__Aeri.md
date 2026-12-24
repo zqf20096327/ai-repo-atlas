@@ -1,6 +1,6 @@
 # yuqtai/Aeri
 
-⭐ 3 · Rust · MIT · 推送 2026-11-18 · [GitHub](https://github.com/yuqtai/Aeri) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Windows 免手语音助手：说 Hey Aeri 即执行操作**
 
@@ -11,7 +11,7 @@ Rust 编写的 Windows 桌面语音助手：唤醒词本地检测，识别后执
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

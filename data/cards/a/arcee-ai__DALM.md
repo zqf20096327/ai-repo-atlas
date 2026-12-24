@@ -41,6 +41,18 @@
 > L23: - Inside the training folder, you'll find two codes to train the RAG-end2end and Retriever with contrastive learnin
 > L25: - All evaluations related to the Retriever and the Generator are located in the eval folder.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arcee-ai/DALM 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 344 --> 346
+    line [345, 345]
+```
+
+2026-12-23 345 → 2026-12-24 345（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c107d8553df2` · [字段定义](../../DATASET.md)*

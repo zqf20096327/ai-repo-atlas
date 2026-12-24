@@ -1,6 +1,6 @@
 # williamjinq/cetus
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
+⭐ 151 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/williamjinq/cetus) · [官网](https://cetus.run) · 个人维护 · 中文 README
 
 **macOS 桌面客户端：统一管理与审批多个 coding agent 的工作**
 
@@ -45,12 +45,12 @@ Cetus 是面向 macOS 的桌面客户端，用于审阅和管理多个 agent 运
 ```mermaid
 xychart-beta
     title "williamjinq/cetus 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 150 --> 154
     line [153, 152, 151, 151]
 ```
 
-2026-12-09 153 → 2026-12-23 151（-2）
+2026-12-09 153 → 2026-12-24 151（-2）
 
 
 ---

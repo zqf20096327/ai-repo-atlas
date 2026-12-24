@@ -1,6 +1,6 @@
 # verri/dsp-book
 
-⭐ 10 · TeX · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/verri/dsp-book) · [官网](https://leanpub.com/dsp) · 组织维护
+⭐ 11 · TeX · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/verri/dsp-book) · [官网](https://leanpub.com/dsp) · 组织维护
 
 **数据科学项目方法论的教科书源码仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "verri/dsp-book 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

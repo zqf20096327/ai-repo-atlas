@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pansysoft/openfiles.desktop 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "pansysoft/openfiles.desktop 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-11-24 54 → 2026-12-23 55（+1）
+2026-11-25 55 → 2026-12-24 55（+0）
 
 
 ---

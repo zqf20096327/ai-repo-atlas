@@ -1,6 +1,6 @@
 # blueokanna/Crabforge
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/blueokanna/Crabforge) · 个人维护 · 中文 README
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/blueokanna/Crabforge) · 个人维护 · 中文 README
 
 **本地 LLM 网关：统一端点、多供应商路由与故障转移**
 
@@ -45,12 +45,12 @@ Crabforge 在本地暴露单一带鉴权的 HTTP 端点，客户端通过 provid
 ```mermaid
 xychart-beta
     title "blueokanna/Crabforge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-23 3（+0）
+2026-12-14 3 → 2026-12-24 3（+0）
 
 
 ---

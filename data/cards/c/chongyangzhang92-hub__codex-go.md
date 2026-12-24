@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 151 · Kotlin · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 152 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **无需 ChatGPT 登录的 Android 实时语音操控与虚拟屏 GUI 代理 App**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chongyangzhang92-hub/codex-go 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 135 --> 152
-    line [136, 137, 141, 150, 151]
+    title "chongyangzhang92-hub/codex-go 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 135 --> 153
+    line [136, 137, 141, 150, 151, 152]
 ```
 
-2026-12-18 136 → 2026-12-23 151（+15）
+2026-12-18 136 → 2026-12-24 152（+16）
 
 
 ---

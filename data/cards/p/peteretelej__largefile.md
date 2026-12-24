@@ -1,6 +1,6 @@
 # peteretelej/largefile
 
-⭐ 12 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/peteretelej/largefile) · 个人维护
 
 **MCP 服务器：让 AI 读取搜索编辑超出上下文窗口的大文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "peteretelej/largefile 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

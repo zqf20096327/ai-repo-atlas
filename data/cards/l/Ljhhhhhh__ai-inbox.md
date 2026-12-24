@@ -1,6 +1,6 @@
 # Ljhhhhhh/ai-inbox
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Ljhhhhhh/ai-inbox) · 个人维护 · 中文 README
+⭐ 4 · Swift · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ljhhhhhh/ai-inbox) · 个人维护 · 中文 README
 
 **自托管个人收件箱：先收下链接/想法/语音/待办，再提炼提醒找回**
 
@@ -41,6 +41,18 @@
 > L5: **自托管的个人收件箱。先收下，再决定下一步。**
 > L32: 模型、转写、语义检索默认全部关闭。不配置任何模型时，收录、全文检索和提醒照常工作。
 > L87: ### 4. 接入模型（可选）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ljhhhhhh/ai-inbox 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
 
 
 ---

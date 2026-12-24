@@ -1,6 +1,6 @@
 # Gavinbombay/Thaladex
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/Gavinbombay/Thaladex) · [官网](https://huggingface.co/Gavinbombay) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Gavinbombay/Thaladex) · [官网](https://huggingface.co/Gavinbombay) · 个人维护
 
 **为本地 AI agent 提供可审计记忆引擎与检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gavinbombay/Thaladex 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-23 3（+0）
+2026-12-10 3 → 2026-12-24 3（+0）
 
 
 ---

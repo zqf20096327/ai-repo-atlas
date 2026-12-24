@@ -1,6 +1,6 @@
 # Harry-2546/url-date-slash-restore
 
-⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Harry-2546/url-date-slash-restore) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Harry-2546/url-date-slash-restore) · 个人维护
 
 **修复 LLM 复制 URL 时改写日期斜杠导致 404 的库与代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Harry-2546/url-date-slash-restore 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 23
     line [10, 12, 17, 22, 22]
 ```
 
-2026-12-18 10 → 2026-12-23 22（+12）
+2026-12-18 10 → 2026-12-24 22（+12）
 
 
 ---

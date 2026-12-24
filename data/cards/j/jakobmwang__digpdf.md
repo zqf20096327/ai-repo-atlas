@@ -1,6 +1,6 @@
 # jakobmwang/digpdf
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jakobmwang/digpdf) · [官网](https://digpdf.com) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jakobmwang/digpdf) · [官网](https://digpdf.com) · 个人维护
 
 **面向 AI agent 与数据管道的 PDF 转 HTML 解析器**
 
@@ -40,6 +40,18 @@ digpdf 是一个文本层 PDF 解析器，将原生数字 PDF 转为保留阅读
 
 > L5: **PDF to HTML for AI agents and ingestion pipelines**
 > L10: `digpdf` is a text-layer parser designed to empower and offload your vision model for document understanding. It su
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jakobmwang/digpdf 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-23 4 → 2026-12-24 6（+2）
 
 
 ---

@@ -45,13 +45,13 @@ Mathbox 提供两个可独立安装的工具：一是为 Claude Code、Codex、A
 
 ```mermaid
 xychart-beta
-    title "nidrissi/mathbox 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    title "nidrissi/mathbox 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-12-18 21 → 2026-12-23 22（+1）
+2026-12-18 21 → 2026-12-24 22（+1）
 
 
 ---

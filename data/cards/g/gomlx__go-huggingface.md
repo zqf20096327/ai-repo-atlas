@@ -1,6 +1,6 @@
 # gomlx/go-huggingface
 
-⭐ 95 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/gomlx/go-huggingface) · 组织维护
+⭐ 95 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gomlx/go-huggingface) · 组织维护
 
 **Go 库：下载 HuggingFace/ModelScope 文件、模型与分词器**
 
@@ -46,12 +46,12 @@ GoMLX 生态下的 Go 库，提供三组独立组件：hub 包访问 Hugging Fac
 ```mermaid
 xychart-beta
     title "gomlx/go-huggingface 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-06", "2026-12-24"]
     y-axis "stars" 92 --> 96
     line [93, 94, 95, 95]
 ```
 
-2026-11-24 93 → 2026-12-23 95（+2）
+2026-11-25 93 → 2026-12-24 95（+2）
 
 
 ---

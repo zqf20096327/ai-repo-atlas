@@ -41,6 +41,18 @@
 > L177: - `parallel_cot_reasoning(text, system_prompt)`: Main entry point that performs the complete CoT reasoning process
 > L184: - `select_cot_paths(problem_type, n)`: Selects reasoning paths using UCB algorithm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sarkar-dipankar/fragaria 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 19 --> 21
+    line [20, 20]
+```
+
+2026-12-23 20 → 2026-12-24 20（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `944603d51706` · [字段定义](../../DATASET.md)*

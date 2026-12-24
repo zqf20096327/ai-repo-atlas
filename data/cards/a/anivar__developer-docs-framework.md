@@ -1,6 +1,6 @@
 # anivar/developer-docs-framework
 
-⭐ 22 · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/anivar/developer-docs-framework) · [官网](https://skills.sh/anivar/developer-docs-framework) · 个人维护
+⭐ 23 · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/anivar/developer-docs-framework) · [官网](https://skills.sh/anivar/developer-docs-framework) · 个人维护
 
 **面向编码 agent 的技术文档写作框架技能包（27 规则）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anivar/developer-docs-framework 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-16", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 17 --> 23
-    line [18, 19, 20, 21, 22, 22]
+    title "anivar/developer-docs-framework 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-16", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 18 --> 24
+    line [19, 20, 21, 22, 23]
 ```
 
-2026-11-24 18 → 2026-12-23 22（+4）
+2026-11-25 19 → 2026-12-24 23（+4）
 
 
 ---

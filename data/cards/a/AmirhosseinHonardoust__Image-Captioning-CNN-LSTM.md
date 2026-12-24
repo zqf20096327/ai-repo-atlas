@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AmirhosseinHonardoust/Image-Captioning-CNN-LSTM 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-24 44 → 2026-12-23 43（-1）
+2026-11-25 44 → 2026-12-24 43（-1）
 
 
 ---

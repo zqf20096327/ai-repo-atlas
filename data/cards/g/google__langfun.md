@@ -1,6 +1,6 @@
 # google/langfun
 
-⭐ 922 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/langfun) · 组织维护
+⭐ 923 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google/langfun) · 组织维护
 
 **面向 LLM 的面向对象提示编程库，用对象与类型构造提示**
 
@@ -45,12 +45,12 @@ Langfun 是基于 PyGlove 的 Python 库，通过 Object-Oriented Prompting 让�
 ```mermaid
 xychart-beta
     title "google/langfun 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 920 --> 923
-    line [921, 922, 921, 922, 922]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 920 --> 924
+    line [921, 922, 921, 922, 923]
 ```
 
-2026-11-24 921 → 2026-12-23 922（+1）
+2026-11-25 921 → 2026-12-24 923（+2）
 
 
 ---

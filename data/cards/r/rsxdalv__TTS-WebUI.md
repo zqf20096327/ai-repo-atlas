@@ -1,10 +1,10 @@
 # rsxdalv/TTS-WebUI
 
-⭐ 3,336 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
+⭐ 3,336 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rsxdalv/TTS-WebUI) · [官网](http://TTSWebUI.com/) · 个人维护
 
-**整合多种 TTS 与音频生成模型的统一 WebUI**
+**集成本地 TTS/音频生成模型的一体化 Web 界面**
 
-基于 Gradio 与 React 的语音合成与音频生成界面，将数十个模型（Bark、XTTSv2、GPT-SoVITS、CosyVoice、Kokoro、MusicGen、Stable Audio、RVC、Demucs 等）按文本转语音、音乐/音频生成、音频转换工具三类整合到单一界面。各引擎以扩展形式安装，每个引擎使用独立 venv，通过 winget 安装器、zip 二进制、源码构建或 Docker 运行。内置 OpenAI 兼容 TTS API（localhost:7778），可对接 SillyTavern、OpenWebUI 等客户端。
+以 Gradio+React 构建的语音合成与音频生成 Web 界面，支持 20 余个 TTS 模型（Bark、XTTSv2、GPT-SoVITS、CosyVoice、Kokoro 等）、音乐/音频生成模型（MusicGen、Stable Audio、ACE-Step）及音频工具（RVC、Demucs、Vocos）。扩展以独立 venv 的 Python 包形式按需安装，每个模型额外占 2-8 GB。内置 OpenAI 兼容 TTS API，可接入 SillyTavern、OpenWebUI 等客户端。提供 Windows 安装器、zip、源码与 Docker 部署路径。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 整合 30+ 个 TTS、音乐生成与音频转换模型于单一 WebUI
-- 每个引擎安装到独立 venv，通过扩展页面按需安装
-- 内置 OpenAI 兼容 API，可接入 SillyTavern / OpenWebUI
-- 支持 winget、zip、源码与 Docker 多种安装方式
+- 支持 20+ 文本转语音、音乐生成与音频转换模型，多数以扩展形式按需安装
+- 内置 OpenAI 兼容 TTS API（/v1/audio/speech），可对接 SillyTavern、OpenWebUI、text-generation-webui
+- 每个引擎运行在独立 venv，扩展通过界面或 pip 安装
+- 提供 winget 安装器、zip、Go 启动器源码构建与 Docker Compose 多种部署方式
 
 ## 适用场景
 
-- 在本地一个界面里用多个 TTS 模型生成语音
-- 给 SillyTavern 角色扮演配置语音合成
-- 用 RVC / Demucs 做声音转换与音轨分离
-- 用 MusicGen / ACE-Step 生成音乐
+- 在本地界面中生成语音与音乐音频
+- 为 SillyTavern / OpenWebUI 等客户端提供 OpenAI 兼容的本地 TTS API
+- 用 RVC、Demucs 等工具做声音转换与音轨分离
 
 ## 场景标签
 
@@ -46,14 +45,14 @@
 
 ```mermaid
 xychart-beta
-    title "rsxdalv/TTS-WebUI 星数(近 18 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    title "rsxdalv/TTS-WebUI 星数(近 17 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24"]
     y-axis "stars" 3316 --> 3337
-    line [3318, 3317, 3318, 3317, 3319, 3321, 3322, 3323, 3324, 3327, 3329, 3330, 3331, 3332, 3333, 3334, 3336, 3336]
+    line [3317, 3318, 3317, 3319, 3321, 3322, 3323, 3324, 3327, 3329, 3330, 3331, 3332, 3333, 3334, 3336, 3336]
 ```
 
-2026-11-24 3,318 → 2026-12-23 3,336（+18）
+2026-11-25 3,317 → 2026-12-24 3,336（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `08f429288aea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4917e1556d63` · [字段定义](../../DATASET.md)*

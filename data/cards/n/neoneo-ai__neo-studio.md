@@ -42,6 +42,18 @@
 > L47: |Neo Prompt Encoder|Node|Prompt management + AI enhancement; CONDITIONING + text for txt2img → prompts.md|
 > L146:  or manual) + optional reference images → queue → IMAGE output. Needs a GPU / VRAM, and the skill must
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "neoneo-ai/neo-studio 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `4912efb56196` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # GasYt/GasChronoDAG
 
-⭐ 23 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GasYt/GasChronoDAG) · [官网](https://gasyt.github.io/GasChronoDAG/) · 个人维护 · 中文 README
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/GasYt/GasChronoDAG) · [官网](https://gasyt.github.io/GasChronoDAG/) · 个人维护 · 中文 README
 
 **为 AI/MCP agent 提供确定性录制回放、KV-Cache 诊断与上下文编译的调试工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GasYt/GasChronoDAG 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 22 --> 29
-    line [28, 23, 23]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 21 --> 29
+    line [28, 23, 22]
 ```
 
-2026-12-10 28 → 2026-12-23 23（-5）
+2026-12-10 28 → 2026-12-24 22（-6）
 
 
 ---

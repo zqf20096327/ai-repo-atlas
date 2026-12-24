@@ -1,6 +1,6 @@
 # JAICHANGPARK/ASD-STE100
 
-⭐ 58 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JAICHANGPARK/ASD-STE100) · [官网](https://github.com/JAICHANGPARK/ASD-STE100#readme) · 个人维护
+⭐ 59 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/JAICHANGPARK/ASD-STE100) · [官网](https://github.com/JAICHANGPARK/ASD-STE100#readme) · 个人维护
 
 **把 ASD-STE100 简明技术英语规范打包为 Claude Code 插件、技能与 linter**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JAICHANGPARK/ASD-STE100 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 42 --> 59
-    line [43, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 58]
+    title "JAICHANGPARK/ASD-STE100 星数(近 13 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 46 --> 60
+    line [47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-24 43 → 2026-12-23 58（+15）
+2026-11-25 47 → 2026-12-24 59（+12）
 
 
 ---

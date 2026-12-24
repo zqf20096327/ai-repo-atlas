@@ -1,6 +1,6 @@
 # sshwarts/skillscript
 
-⭐ 75 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/sshwarts/skillscript) · 个人维护
+⭐ 74 · TypeScript · MIT · 推送 2026-10-12 · [GitHub](https://github.com/sshwarts/skillscript) · 个人维护
 
 **供 agent 编写可审批自动化技能的声明式 DSL 与运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sshwarts/skillscript 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 74 --> 77
-    line [76, 75, 75]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 73 --> 77
+    line [76, 75, 74]
 ```
 
-2026-11-24 76 → 2026-12-23 75（-1）
+2026-11-25 76 → 2026-12-24 74（-2）
 
 
 ---

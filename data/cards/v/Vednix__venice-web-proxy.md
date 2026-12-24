@@ -1,6 +1,6 @@
 # Vednix/venice-web-proxy
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Vednix/venice-web-proxy) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Vednix/venice-web-proxy) · 个人维护
 
 **把 Venice.ai 网页订阅转成 OpenAI 兼容本地 API 代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Vednix/venice-web-proxy 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-10", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-10 3 → 2026-12-23 4（+1）
+2026-12-10 3 → 2026-12-24 5（+2）
 
 
 ---

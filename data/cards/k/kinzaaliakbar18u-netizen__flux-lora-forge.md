@@ -1,6 +1,6 @@
 # kinzaaliakbar18u-netizen/flux-lora-forge
 
-⭐ 53 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/kinzaaliakbar18u-netizen/flux-lora-forge) · 个人维护 · 中文 README
+⭐ 53 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/kinzaaliakbar18u-netizen/flux-lora-forge) · 个人维护 · 中文 README
 
 **面向 Flux1 的 LoRA 微调训练工具包，强调可复现与可观测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kinzaaliakbar18u-netizen/flux-lora-forge 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-24 53 → 2026-12-23 53（+0）
+2026-11-25 53 → 2026-12-24 53（+0）
 
 
 ---

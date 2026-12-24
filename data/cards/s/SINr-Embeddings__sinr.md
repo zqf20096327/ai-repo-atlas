@@ -1,6 +1,6 @@
 # SINr-Embeddings/sinr
 
-⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-06-11 · [GitHub](https://github.com/SINr-Embeddings/sinr) · 组织维护
+⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SINr-Embeddings/sinr) · 组织维护
 
 **为科研者提供可解释的词与图嵌入训练 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SINr-Embeddings/sinr 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

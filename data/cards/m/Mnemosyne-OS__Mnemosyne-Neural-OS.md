@@ -1,6 +1,6 @@
 # Mnemosyne-OS/Mnemosyne-Neural-OS
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) · [官网](https://mnemosyne-os.io) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Mnemosyne-OS/Mnemosyne-Neural-OS) · [官网](https://mnemosyne-os.io) · 组织维护
 
 **本地优先的 AI 记忆管理桌面应用，供用户控制记忆进出**
 
@@ -45,13 +45,13 @@ Mnemosyne OS 是一个 Electron 桌面应用，在用户本机保存文档、笔
 
 ```mermaid
 xychart-beta
-    title "Mnemosyne-OS/Mnemosyne-Neural-OS 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 24 --> 40
-    line [25, 26, 28, 29, 39, 36, 31, 33, 34, 34]
+    title "Mnemosyne-OS/Mnemosyne-Neural-OS 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 25 --> 40
+    line [26, 28, 29, 39, 36, 31, 33, 34, 34]
 ```
 
-2026-11-24 25 → 2026-12-23 34（+9）
+2026-11-25 26 → 2026-12-24 34（+8）
 
 
 ---

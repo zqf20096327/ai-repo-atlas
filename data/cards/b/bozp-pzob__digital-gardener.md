@@ -1,6 +1,6 @@
 # bozp-pzob/digital-gardener
 
-⭐ 88 · TypeScript · 推送 2026-04-07 · [GitHub](https://github.com/bozp-pzob/digital-gardener) · [官网](https://digitalgardener.io) · 组织维护
+⭐ 88 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/bozp-pzob/digital-gardener) · [官网](https://digitalgardener.io) · 组织维护
 
 **从多源采集内容并用 AI 汇总的 TypeScript 聚合系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bozp-pzob/digital-gardener 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-24 88 → 2026-12-23 88（+0）
+2026-11-25 88 → 2026-12-24 88（+0）
 
 
 ---

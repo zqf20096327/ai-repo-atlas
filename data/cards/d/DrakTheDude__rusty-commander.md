@@ -1,6 +1,6 @@
 # DrakTheDude/rusty-commander
 
-⭐ 3 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DrakTheDude/rusty-commander) · [官网](https://github.com/DrakTheDude/drax-commander-releases/releases/latest) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DrakTheDude/rusty-commander) · [官网](https://github.com/DrakTheDude/drax-commander-releases/releases/latest) · 个人维护
 
 **面向 Linux/macOS 用户的 Rust 双面板终端工作区，带本地 LLM Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DrakTheDude/rusty-commander 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

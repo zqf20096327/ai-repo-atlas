@@ -1,6 +1,6 @@
 # Scriptery69/P100-Laboratory
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Scriptery69/P100-Laboratory) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Scriptery69/P100-Laboratory) · 个人维护
 
 **在 4 张 Tesla P100 上运行现代 MoE 大模型的实验记录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scriptery69/P100-Laboratory 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 6, 10, 10]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 2 --> 12
+    line [3, 6, 10, 11]
 ```
 
-2026-12-12 3 → 2026-12-23 10（+7）
+2026-12-12 3 → 2026-12-24 11（+8）
 
 
 ---

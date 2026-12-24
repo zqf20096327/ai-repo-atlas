@@ -1,6 +1,6 @@
 # Blackwellboy/little-chits
 
-⭐ 24 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Blackwellboy/little-chits) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Blackwellboy/little-chits) · 个人维护
 
 **可接入任意 LLM 驱动小生物的人工生命文明模拟**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Blackwellboy/little-chits 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 25（+2）
 
 
 ---

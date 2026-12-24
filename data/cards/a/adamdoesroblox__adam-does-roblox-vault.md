@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "adamdoesroblox/adam-does-roblox-vault 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23"]
+    title "adamdoesroblox/adam-does-roblox-vault 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 4 --> 10
-    line [5, 6, 8, 9]
+    line [5, 6, 8, 9, 9]
 ```
 
-2026-12-10 5 → 2026-12-23 9（+4）
+2026-12-10 5 → 2026-12-24 9（+4）
 
 
 ---

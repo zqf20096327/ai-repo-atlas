@@ -1,6 +1,6 @@
 # J-Tech-sa/J-Decision
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/J-Tech-sa/J-Decision) · [官网](https://starify.thej.sa/) · 组织维护
 
 **本地开源权重大模型的 EN/AR 双语校准决策网关 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "J-Tech-sa/J-Decision 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-24"]
     y-axis "stars" 2 --> 21
     line [3, 14, 18, 19, 20, 20]
 ```
 
-2026-12-07 3 → 2026-12-23 20（+17）
+2026-12-07 3 → 2026-12-24 20（+17）
 
 
 ---

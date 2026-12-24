@@ -1,6 +1,6 @@
 # Dominic789654/awesome-deepseek-harness
 
-⭐ 467 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 468 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Dominic789654/awesome-deepseek-harness) · [官网](https://dominic789654.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
 **DeepSeek Harness (DSH) 插件生态的策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dominic789654/awesome-deepseek-harness 星数(近 16 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 433 --> 470
-    line [436, 441, 442, 444, 447, 449, 452, 453, 455, 458, 461, 462, 463, 464, 465, 467]
+    title "Dominic789654/awesome-deepseek-harness 星数(近 17 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 433 --> 471
+    line [436, 441, 442, 444, 447, 449, 452, 453, 455, 458, 461, 462, 463, 464, 465, 467, 468]
 ```
 
-2026-11-24 436 → 2026-12-23 467（+31）
+2026-11-25 436 → 2026-12-24 468（+32）
 
 
 ---

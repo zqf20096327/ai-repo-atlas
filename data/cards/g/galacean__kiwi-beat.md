@@ -1,6 +1,6 @@
 # galacean/kiwi-beat
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/galacean/kiwi-beat) · [官网](https://galacean.github.io/kiwi-beat) · 组织维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/galacean/kiwi-beat) · [官网](https://galacean.github.io/kiwi-beat/) · 组织维护 · 中文 README
 
 **AI 动效 agent：把提示词与图片转成可编辑 Lottie/Galacean 动画**
 
@@ -40,6 +40,18 @@
 > L5: KiwiBeat is an AI motion-graphics agent (Python CLI and Agent Skill) for generating, validating, and editing
 > L44: kiwibeat generate --request examples/particles/celebration-gift/request.json --out out/gift # Generate & validate D
 > L111: |`kiwibeat convert`|Convert validated DSL into Lottie, Galacean Effects JSONScene, and a standalone browser previe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galacean/kiwi-beat 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-23 3 → 2026-12-24 9（+6）
 
 
 ---

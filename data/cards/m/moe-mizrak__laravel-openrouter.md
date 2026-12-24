@@ -1,6 +1,6 @@
 # moe-mizrak/laravel-openrouter
 
-⭐ 160 · PHP · MIT · 推送 2026-06-11 · [GitHub](https://github.com/moe-mizrak/laravel-openrouter) · [官网](https://moe-mizrak.gitbook.io/laravel-openrouter/) · 个人维护
+⭐ 160 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/moe-mizrak/laravel-openrouter) · [官网](https://moe-mizrak.gitbook.io/laravel-openrouter/) · 个人维护
 
 **Laravel 包：将 OpenRouter 统一 LLM API 接入 Laravel 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moe-mizrak/laravel-openrouter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 159 --> 161
     line [160, 160]
 ```
 
-2026-11-24 160 → 2026-12-23 160（+0）
+2026-11-25 160 → 2026-12-24 160（+0）
 
 
 ---

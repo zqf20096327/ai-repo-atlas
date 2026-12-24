@@ -1,6 +1,6 @@
 # aimacode/aima-javascript
 
-⭐ 575 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 575 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-javascript) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 JavaScript 可视化与实现**
 
@@ -44,12 +44,12 @@ aimacode 官方子项目之一，为 Russell 与 Norvig《人工智能：一种�
 ```mermaid
 xychart-beta
     title "aimacode/aima-javascript 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-24"]
     y-axis "stars" 574 --> 579
     line [578, 577, 576, 575, 575]
 ```
 
-2026-11-30 578 → 2026-12-23 575（-3）
+2026-11-30 578 → 2026-12-24 575（-3）
 
 
 ---

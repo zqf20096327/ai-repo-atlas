@@ -40,6 +40,18 @@ Rust 编写的 CLI 工具，对仓库运行场景检查：比对文档默认值�
 > L18: Scans work offline. They need no AI model and never run your code or tests.
 > L52: codeparity review .                     # Scan the working tree, with local AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "techtheist/codeparity 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2b6c2fe98d98` · [字段定义](../../DATASET.md)*

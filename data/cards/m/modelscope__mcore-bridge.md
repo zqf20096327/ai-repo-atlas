@@ -1,6 +1,6 @@
 # modelscope/mcore-bridge
 
-⭐ 110 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/modelscope/mcore-bridge) · [官网](https://swift.readthedocs.io/en/latest/Megatron-SWIFT/Mcore-Bridge.html) · 组织维护 · 中文 README
+⭐ 110 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/mcore-bridge) · [官网](https://swift.readthedocs.io/en/latest/Megatron-SWIFT/Mcore-Bridge.html) · 组织维护 · 中文 README
 
 **基于 Megatron-Core 的大模型训练定义库，覆盖 500+ 模型**
 
@@ -46,12 +46,12 @@ ModelScope 社区开发的 LLM 与多模态模型定义库，为 300+ 文本模�
 ```mermaid
 xychart-beta
     title "modelscope/mcore-bridge 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 106 --> 111
     line [107, 108, 109, 110, 110]
 ```
 
-2026-11-24 107 → 2026-12-23 110（+3）
+2026-11-25 107 → 2026-12-24 110（+3）
 
 
 ---

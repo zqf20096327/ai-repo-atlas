@@ -1,6 +1,6 @@
 # continuousintelligence/ci
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
+⭐ 103 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/continuousintelligence/ci) · [官网](https://www.continuousintelligence.co.uk) · 组织维护
 
 **面向开发者的时间序列基础模型，零配置生成概率预测**
 
@@ -45,13 +45,13 @@ ci-proto 是一个时间序列预测基础模型，以 PyPI 包形式提供，�
 
 ```mermaid
 xychart-beta
-    title "continuousintelligence/ci 星数(近 15 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 83 --> 104
-    line [84, 86, 87, 88, 90, 92, 93, 95, 96, 97, 98, 101, 102, 103, 103]
+    title "continuousintelligence/ci 星数(近 14 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 85 --> 104
+    line [86, 87, 88, 90, 92, 93, 95, 96, 97, 98, 101, 102, 103, 103]
 ```
 
-2026-11-24 84 → 2026-12-23 103（+19）
+2026-11-25 86 → 2026-12-24 103（+17）
 
 
 ---

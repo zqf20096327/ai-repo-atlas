@@ -1,6 +1,6 @@
 # abubakarsiddik31/zdr
 
-⭐ 35 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
+⭐ 36 · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/abubakarsiddik31/zdr) · [官网](https://abubakar-siddik.com/guides/zero-data-retention-llm-providers) · 个人维护
 
 **面向开发者的 LLM 供应商零数据保留政策参考清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abubakarsiddik31/zdr 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-26", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-26 31 → 2026-12-23 35（+4）
+2026-11-26 31 → 2026-12-24 36（+5）
 
 
 ---

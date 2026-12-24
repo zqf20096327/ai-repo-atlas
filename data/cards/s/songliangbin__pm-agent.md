@@ -1,6 +1,6 @@
 # songliangbin/pm-agent
 
-⭐ 5 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/songliangbin/pm-agent) · 个人维护 · 中文 README
+⭐ 6 · HTML · MIT · 推送 2026-11-24 · [GitHub](https://github.com/songliangbin/pm-agent) · 个人维护 · 中文 README
 
 **产品经理的 Agent 技能包：对话交付 PRD 与可交互原型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "songliangbin/pm-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-23"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-11-26", "2026-12-24"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-11-26 5 → 2026-12-23 5（+0）
+2026-11-26 5 → 2026-12-24 6（+1）
 
 
 ---

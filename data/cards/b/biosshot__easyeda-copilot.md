@@ -1,6 +1,6 @@
 # biosshot/easyeda-copilot
 
-⭐ 240 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/biosshot/easyeda-copilot) · [官网](https://biosshot.github.io/easyeda-copilot/) · 个人维护 · 中文 README
+⭐ 241 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/biosshot/easyeda-copilot) · [官网](https://biosshot.github.io/easyeda-copilot/) · 个人维护 · 中文 README
 
 **把 MCP AI 代理接入 EasyEDA Pro 原理图/PCB 设计的工具**
 
@@ -45,13 +45,13 @@ EasyEDA Copilot 由 EasyEDA Pro 扩展（.eext 包）与 MCP 服务器组成，�
 
 ```mermaid
 xychart-beta
-    title "biosshot/easyeda-copilot 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-23"]
+    title "biosshot/easyeda-copilot 星数(近 13 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 227 --> 243
-    line [228, 231, 232, 234, 235, 237, 238, 239, 240, 241, 242, 240]
+    line [228, 231, 232, 234, 235, 237, 238, 239, 240, 241, 242, 240, 241]
 ```
 
-2026-11-24 228 → 2026-12-23 240（+12）
+2026-11-25 228 → 2026-12-24 241（+13）
 
 
 ---

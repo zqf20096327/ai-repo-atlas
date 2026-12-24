@@ -1,6 +1,6 @@
 # aftabalam999/AI-Interviewer
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/aftabalam999/AI-Interviewer) · [官网](https://hiretrack-interview.vercel.app/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aftabalam999/AI-Interviewer) · [官网](https://hiretrack-interview.vercel.app/) · 个人维护
 
 **面向求职者的 AI 模拟面试平台，生成题目并逐题评分反馈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aftabalam999/AI-Interviewer 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-24"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-24 13 → 2026-12-23 15（+2）
+2026-11-25 13 → 2026-12-24 15（+2）
 
 
 ---

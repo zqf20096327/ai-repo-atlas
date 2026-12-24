@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-Model-Connect
 
-⭐ 316 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/TensorRT-Model-Connect) · [官网](https://nvidia.github.io/TensorRT-Model-Connect/) · 组织维护
 
 **将 Hugging Face PyTorch 模型两命令部署为 TensorRT 推理**
 
@@ -46,12 +46,12 @@ NVIDIA 出品的 C++ TensorRT 模型参考实现集合：从支持的 Hugging Fa
 ```mermaid
 xychart-beta
     title "NVIDIA/TensorRT-Model-Connect 星数(近 15 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 298 --> 317
     line [299, 300, 301, 303, 305, 306, 307, 308, 309, 311, 312, 313, 315, 316, 316]
 ```
 
-2026-11-24 299 → 2026-12-23 316（+17）
+2026-11-25 299 → 2026-12-24 316（+17）
 
 
 ---

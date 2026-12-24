@@ -1,6 +1,6 @@
 # luciferfran/nan-mcp-server
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/luciferfran/nan-mcp-server) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/luciferfran/nan-mcp-server) · 个人维护
 
 **MCP 服务器：向 MCP 客户端暴露 NaN API 的图像、语音与嵌入工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luciferfran/nan-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

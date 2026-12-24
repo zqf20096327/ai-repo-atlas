@@ -1,6 +1,6 @@
 # ritenv/tokensift
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ritenv/tokensift) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/ritenv/tokensift) · 个人维护
 
 **面向 LLM 开发者的 prompt token 效率静态检查工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ritenv/tokensift 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 18（-1）
 
 
 ---

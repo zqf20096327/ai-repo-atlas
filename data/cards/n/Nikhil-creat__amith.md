@@ -1,6 +1,6 @@
 # Nikhil-creat/amith
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-11-07 · [GitHub](https://github.com/Nikhil-creat/amith) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **语音、视觉、任务与记忆的个人 AI 助手应用**
 
@@ -11,7 +11,7 @@ AMITH 是一个多模态 AI 助手应用：通过浏览器 PWA 提供语音输�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

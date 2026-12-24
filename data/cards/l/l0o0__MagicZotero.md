@@ -1,6 +1,6 @@
 # l0o0/MagicZotero
 
-⭐ 36 · 推送 2026-12-11 · [GitHub](https://github.com/l0o0/MagicZotero) · [官网](https://www.magiczotero.top/) · 组织维护 · 中文 README
+⭐ 36 · 推送 2026-12-23 · [GitHub](https://github.com/l0o0/MagicZotero) · [官网](https://www.magiczotero.top/) · 组织维护 · 中文 README
 
 **Zotero 插件：文献全文翻译与 AI 总结，付费订阅制**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "l0o0/MagicZotero 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-24 36 → 2026-12-23 36（+0）
+2026-11-25 36 → 2026-12-24 36（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Qinling-Melon-Farmers/dsh-memoir
 
-⭐ 43 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Qinling-Melon-Farmers/dsh-memoir) · [官网](https://www.npmjs.com/package/dsh-memoir) · 组织维护 · 中文 README
+⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Qinling-Melon-Farmers/dsh-memoir) · [官网](https://www.npmjs.com/package/dsh-memoir) · 组织维护 · 中文 README
 
 **DSH 的本地项目记忆插件：跨会话保留结论并用 BM25 召回**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Qinling-Melon-Farmers/dsh-memoir 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-24 41 → 2026-12-23 43（+2）
+2026-11-25 41 → 2026-12-24 44（+3）
 
 
 ---

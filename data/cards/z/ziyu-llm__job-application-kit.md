@@ -1,6 +1,6 @@
 # ziyu-llm/job-application-kit
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ziyu-llm/job-application-kit) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/ziyu-llm/job-application-kit) · 个人维护 · 中文 README
 
 **帮应届生投递 AI 岗位的 Chrome 插件：收岗位、改简历、填网申、练面试**
 
@@ -41,6 +41,18 @@
 > L3:  IntoAI，帮应届生投 AI 岗的 Chrome 插件：收岗位、改简历、填网申、准备面试
 > L5: **IntoAI 是一个帮应届生投 AI 岗的 Chrome 插件**，收岗位、改简历、填网申、准备面试都在一个地方做完，中文、英文岗位都能用。数据只存在你自己的电脑上，生成内容时用你自己的 Claude API key。
 > L15: 在岗位页点工具栏图标，右上角出现浮窗，点「收进我的投递」，自动取下岗位描述，再和你的简历比一遍，给出匹配度、优势和短板。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ziyu-llm/job-application-kit 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIPMAndy/awesome-openclaw-use-cases-cn
 
-⭐ 24 · Shell · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn) · 个人维护 · 中文 README
+⭐ 24 · Shell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AIPMAndy/awesome-openclaw-use-cases-cn) · 个人维护 · 中文 README
 
 **OpenClaw 中文实战案例集：13 个可复用工作流与配置**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/awesome-openclaw-use-cases-cn 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 24（+0）
 
 
 ---

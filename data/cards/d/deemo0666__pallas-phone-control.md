@@ -1,6 +1,6 @@
 # deemo0666/pallas-phone-control
 
-⭐ 23 · Python · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/deemo0666/pallas-phone-control) · [官网](https://pallas-agent.com/features/iphone-app-control) · 个人维护 · 中文 README
+⭐ 23 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/deemo0666/pallas-phone-control) · [官网](https://pallas-agent.com/features/iphone-app-control) · 个人维护 · 中文 README
 
 **让 Pallas Agent 在 iPhone/iPad 上操控其他应用的插件**
 
@@ -46,12 +46,12 @@ Pallas Agent（TestFlight）的可选插件，使 AI 通过无障碍树、OCR �
 ```mermaid
 xychart-beta
     title "deemo0666/pallas-phone-control 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-17", "2026-12-24"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-12-12 22 → 2026-12-23 23（+1）
+2026-12-12 22 → 2026-12-24 23（+1）
 
 
 ---

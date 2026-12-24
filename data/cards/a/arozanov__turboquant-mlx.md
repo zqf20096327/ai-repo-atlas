@@ -1,6 +1,6 @@
 # arozanov/turboquant-mlx
 
-⭐ 114 · Python · 推送 2026-04-30 · [GitHub](https://github.com/arozanov/turboquant-mlx) · 个人维护
+⭐ 115 · Python · 推送 2026-04-30 · [GitHub](https://github.com/arozanov/turboquant-mlx) · 个人维护
 
 **MLX 上的 KV cache 压缩库：Metal 融合内核降低长上下文显存**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arozanov/turboquant-mlx 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 113 --> 115
-    line [114, 114]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 113 --> 116
+    line [114, 115]
 ```
 
-2026-11-24 114 → 2026-12-23 114（+0）
+2026-11-25 114 → 2026-12-24 115（+1）
 
 
 ---

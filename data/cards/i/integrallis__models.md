@@ -1,6 +1,6 @@
 # integrallis/models
 
-⭐ 14 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
+⭐ 14 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/integrallis/models) · [官网](https://integrallis.github.io/models/) · 组织维护
 
 **Java 进程内小语言模型推理库：无需 Python 或模型服务直接生成文本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "integrallis/models 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

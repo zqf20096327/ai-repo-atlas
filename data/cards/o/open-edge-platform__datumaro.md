@@ -44,13 +44,13 @@ Dataset Management Framework (Datumaro) 是一个 Python 库加 CLI 工具，用
 
 ```mermaid
 xychart-beta
-    title "open-edge-platform/datumaro 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-23"]
+    title "open-edge-platform/datumaro 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-05", "2026-12-15", "2026-12-23", "2026-12-24"]
     y-axis "stars" 700 --> 707
-    line [701, 702, 704, 705, 706]
+    line [701, 702, 704, 705, 706, 706]
 ```
 
-2026-11-24 701 → 2026-12-23 706（+5）
+2026-11-25 701 → 2026-12-24 706（+5）
 
 
 ---

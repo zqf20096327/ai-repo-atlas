@@ -1,6 +1,6 @@
 # shareefmx/Minomeet
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shareefmx/Minomeet) · [官网](https://www.minomeet.in/) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shareefmx/Minomeet) · [官网](https://www.minomeet.in/) · 个人维护
 
 **给开会者的本地优先桌面会议助手：录制转写并生成纪要**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "shareefmx/Minomeet 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 15
-    line [3, 7, 12, 13, 14]
+    title "shareefmx/Minomeet 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 18
+    line [3, 7, 12, 13, 14, 17]
 ```
 
-2026-12-17 3 → 2026-12-23 14（+11）
+2026-12-17 3 → 2026-12-24 17（+14）
 
 
 ---

@@ -45,12 +45,12 @@ Qdrant 团队网络研讨会配套代码，实现 agentic RAG 系统：文件系
 ```mermaid
 xychart-beta
     title "qdrant/webinar-crewai-qdrant-obsidian 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-24 29 → 2026-12-23 29（+0）
+2026-11-25 29 → 2026-12-24 29（+0）
 
 
 ---

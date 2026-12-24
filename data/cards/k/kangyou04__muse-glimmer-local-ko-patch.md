@@ -1,6 +1,6 @@
 # kangyou04/muse-glimmer-local-ko-patch
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
+⭐ 14 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
 
 **Windows 一键安装 Muse-Glimmer-1.5-30B 本地模型并韩文化 UI 的启动器**
 
@@ -40,6 +40,18 @@
 > L3: Windows PC(NVIDIA GPU)에서 **Meta `Muse-Glimmer-1.5-30B` 무검열(GGUF) + 이미지 인식(`mmproj`) + `llama.cpp b13584`**를 **100% 로
 > L5: Python 설치나 별도 사전 설치가 필요 없으며, `install.bat` 더블클릭 한 번으로 엔진·모델·비전·한글 UI·바탕화면 바로가기까지 한꺼번에 준비됩니다.
 > L27: - **100% 로컬·오프라인**: `127.0.0.1:8080` 로컬 루프백 전용으로 동작하며 외부 서버로 대화나 이미지를 보내지 않습니다.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kangyou04/muse-glimmer-local-ko-patch 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 15
+    line [11, 14]
+```
+
+2026-12-23 11 → 2026-12-24 14（+3）
 
 
 ---

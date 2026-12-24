@@ -1,6 +1,6 @@
 # rudderlabs/rudder-agent-skills
 
-⭐ 20 · Shell · MIT · 推送 2026-12-19 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
+⭐ 20 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
 
 **让 AI 编码代理驱动 RudderStack 全套工具面的技能集与插件市场**
 
@@ -46,12 +46,12 @@ RudderStack 官方发布的 Agent Skills 集合与 Claude Code 插件市场，�
 ```mermaid
 xychart-beta
     title "rudderlabs/rudder-agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

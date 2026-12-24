@@ -1,6 +1,6 @@
 # joshuaswarren/omarchy-cluster
 
-⭐ 30 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
 **把一个本地模型跨多台 Mac/Linux 分片运行，暴露 OpenAI 兼容端点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joshuaswarren/omarchy-cluster 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 26 --> 31
-    line [27, 29, 30, 30]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 26 --> 32
+    line [27, 29, 30, 31]
 ```
 
-2026-11-24 27 → 2026-12-23 30（+3）
+2026-11-25 27 → 2026-12-24 31（+4）
 
 
 ---

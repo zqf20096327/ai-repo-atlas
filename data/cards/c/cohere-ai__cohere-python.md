@@ -1,6 +1,6 @@
 # cohere-ai/cohere-python
 
-⭐ 409 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cohere-ai/cohere-python) · [官网](https://docs.cohere.ai) · 组织维护
+⭐ 410 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cohere-ai/cohere-python) · [官网](https://docs.cohere.ai) · 组织维护
 
 **Cohere 官方 Python SDK：跨平台接入 Cohere 模型 API**
 
@@ -45,12 +45,12 @@ Cohere 官方 Python 库，提供 ClientV2 接入 Cohere 平台的 Chat、Embed�
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-python 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 406 --> 410
-    line [407, 408, 409, 409]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 406 --> 411
+    line [407, 408, 409, 410]
 ```
 
-2026-11-24 407 → 2026-12-23 409（+2）
+2026-11-25 407 → 2026-12-24 410（+3）
 
 
 ---

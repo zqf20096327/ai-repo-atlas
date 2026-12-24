@@ -1,6 +1,6 @@
 # hermez-agency/ponos
 
-⭐ 104 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
+⭐ 101 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
 
 **在本地看板上用 Claude Code 跑工单，产出 PR、文稿或发布**
 
@@ -41,6 +41,18 @@ Ponos 是围绕 Claude Code 的任务执行层：用户在本地看板写工单�
 > L40: **A harness around Claude Code that runs your tasks on
 > L115: Ponos needs Claude Code and nothing else. Each of these is one more token in the settings,
 > L148: It needs Linux, macOS or Windows through WSL (three steps; without systemd, the daemon then runs in the background
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hermez-agency/ponos 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 100 --> 105
+    line [104, 101]
+```
+
+2026-12-23 104 → 2026-12-24 101（-3）
 
 
 ---

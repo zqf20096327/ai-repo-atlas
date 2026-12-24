@@ -1,6 +1,6 @@
 # Istiyak-Ishan/Quantiva
 
-⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/Istiyak-Ishan/Quantiva) · [官网](https://github.com/Istiyak-Ishan/Quantiva/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地优先的桌面 Agentic RAG 与文档问答平台**
 

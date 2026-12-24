@@ -1,6 +1,6 @@
 # mrkhachaturov/hindclaw
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/mrkhachaturov/hindclaw) · 个人维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-08-25 · [GitHub](https://github.com/mrkhachaturov/hindclaw) · 个人维护
 
 **自托管 Hindsight 记忆管理平台：多租户权限与 Terraform 基础设施**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mrkhachaturov/hindclaw 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # foisalislambd/all-ai-provider-list
 
-⭐ 15 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/foisalislambd/all-ai-provider-list) · 个人维护
+⭐ 15 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/foisalislambd/all-ai-provider-list) · 个人维护
 
 **面向开发者的 AI/LLM 服务商目录与 MCP 查询服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "foisalislambd/all-ai-provider-list 星数(近 4 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-21", "2026-12-24"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-12-03 13 → 2026-12-23 15（+2）
+2026-12-03 13 → 2026-12-24 15（+2）
 
 
 ---

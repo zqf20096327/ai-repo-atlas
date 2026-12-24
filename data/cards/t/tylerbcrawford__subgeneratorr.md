@@ -1,6 +1,6 @@
 # tylerbcrawford/subgeneratorr
 
-⭐ 11 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/tylerbcrawford/subgeneratorr) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tylerbcrawford/subgeneratorr) · 个人维护
 
 **为 Plex/Jellyfin/Emby 生成并翻译字幕的 Docker 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tylerbcrawford/subgeneratorr 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

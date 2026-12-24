@@ -1,6 +1,6 @@
 # MGdaasLab/WHartOnto
 
-⭐ 6 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/MGdaasLab/WHartOnto) · [官网](https://whartonto.mgdaas.com) · 组织维护 · 中文 README
+⭐ 7 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/MGdaasLab/WHartOnto) · [官网](https://whartonto.mgdaas.com) · 组织维护 · 中文 README
 
 **企业业务本体平台，让 AI Agent 安全接入组织数据与操作**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MGdaasLab/WHartOnto 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 4 --> 7
-    line [5, 6]
+    title "MGdaasLab/WHartOnto 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-21 5 → 2026-12-23 6（+1）
+2026-12-21 5 → 2026-12-24 7（+2）
 
 
 ---

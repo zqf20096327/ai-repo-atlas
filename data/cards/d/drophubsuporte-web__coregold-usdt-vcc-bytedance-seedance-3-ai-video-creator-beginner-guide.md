@@ -1,6 +1,6 @@
 # drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide
 
-⭐ 43 · 推送 2026-12-16 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 60 · 推送 2026-12-16 · [GitHub](https://github.com/drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向视频创作者的虚拟卡订阅支付操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 19 --> 45
-    line [21, 27, 36, 43]
+    title "drophubsuporte-web/coregold-usdt-vcc-bytedance-seedance-3-ai-video-creator-beginner-guide 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 18 --> 63
+    line [21, 27, 36, 43, 60]
 ```
 
-2026-12-18 21 → 2026-12-23 43（+22）
+2026-12-18 21 → 2026-12-24 60（+39）
 
 
 ---

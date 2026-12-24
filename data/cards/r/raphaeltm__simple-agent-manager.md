@@ -1,6 +1,6 @@
 # raphaeltm/simple-agent-manager
 
-⭐ 75 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 组织维护
+⭐ 75 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/raphaeltm/simple-agent-manager) · [官网](https://www.simple-agent-manager.org/) · 组织维护
 
 **自托管云平台上并行管理多个编码 agent 的协调工具**
 
@@ -46,12 +46,12 @@ SAM 是在自有云 VM 上运行多个编码 agent 的自托管协调平台：�
 ```mermaid
 xychart-beta
     title "raphaeltm/simple-agent-manager 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-19", "2026-12-24"]
     y-axis "stars" 72 --> 76
     line [73, 74, 75, 75]
 ```
 
-2026-11-24 73 → 2026-12-23 75（+2）
+2026-11-25 73 → 2026-12-24 75（+2）
 
 
 ---

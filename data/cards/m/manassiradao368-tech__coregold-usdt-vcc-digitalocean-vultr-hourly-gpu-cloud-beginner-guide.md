@@ -1,6 +1,6 @@
 # manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide
 
-⭐ 21 · 推送 2026-12-18 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 35 · 推送 2026-12-18 · [GitHub](https://github.com/manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **新手用 USDT 虚拟卡开通 DigitalOcean/Vultr 按小时 GPU 的教程**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 22
-    line [5, 15, 21]
+    title "manassiradao368-tech/coregold-usdt-vcc-digitalocean-vultr-hourly-gpu-cloud-beginner-guide 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 38
+    line [5, 15, 21, 35]
 ```
 
-2026-12-19 5 → 2026-12-23 21（+16）
+2026-12-19 5 → 2026-12-24 35（+30）
 
 
 ---

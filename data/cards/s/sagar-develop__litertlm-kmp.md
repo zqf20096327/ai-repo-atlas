@@ -1,6 +1,6 @@
 # sagar-develop/litertlm-kmp
 
-⭐ 13 · Kotlin · AGPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/sagar-develop/litertlm-kmp) · 个人维护
+⭐ 14 · Kotlin · AGPL-3.0 · 推送 2026-06-23 · [GitHub](https://github.com/sagar-develop/litertlm-kmp) · 个人维护
 
 **给 Android 开发者的 Gemma 端侧运行引擎库及本地聊天示例应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sagar-develop/litertlm-kmp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

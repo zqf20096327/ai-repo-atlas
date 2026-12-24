@@ -1,6 +1,6 @@
 # PassByYou888/zAnalysis
 
-⭐ 63 · Pascal · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/zAnalysis) · [官网](https://www.zpascal.net) · 个人维护 · 中文 README
+⭐ 63 · Pascal · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/PassByYou888/zAnalysis) · [官网](https://zpascal.net/capability/vision-gauge.html) · 个人维护 · 中文 README
 
 **纯 Pascal 科学计算库：数据分析、渲染引擎与统计学习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PassByYou888/zAnalysis 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-12-21 63 → 2026-12-23 63（+0）
+2026-12-21 63 → 2026-12-24 63（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chrisgagne/grounded-forge
 
-⭐ 10 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/chrisgagne/grounded-forge) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chrisgagne/grounded-forge) · 个人维护
 
 **在 Claude Code 中构建可分发、有源可溯的助手工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chrisgagne/grounded-forge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-23 10（+0）
+2026-12-10 10 → 2026-12-24 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # pirateface/pirateface_cli
 
-⭐ 214 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
+⭐ 220 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pirateface/pirateface_cli) · [官网](https://pirateface.co) · 组织维护
 
 **用 BitTorrent P2P 从 swarm 下载 Hugging Face 模型的 CLI**
 
@@ -46,12 +46,12 @@ pirateface_cli 是一个 Python CLI 工具，通过 BitTorrent 从 Pirate Face �
 ```mermaid
 xychart-beta
     title "pirateface/pirateface_cli 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 13 --> 232
-    line [31, 32, 35, 37, 40, 117, 160, 167, 182, 195, 199, 204, 212, 214]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 238
+    line [32, 35, 37, 40, 117, 160, 167, 182, 195, 199, 204, 212, 214, 220]
 ```
 
-2026-11-24 31 → 2026-12-23 214（+183）
+2026-11-25 32 → 2026-12-24 220（+188）
 
 
 ---

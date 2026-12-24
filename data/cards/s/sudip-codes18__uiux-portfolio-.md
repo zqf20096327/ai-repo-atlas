@@ -1,6 +1,6 @@
 # sudip-codes18/uiux-portfolio-
 
-⭐ 3 · HTML · 推送 2026-12-15 · [GitHub](https://github.com/sudip-codes18/uiux-portfolio-) · [官网](https://sudip-tamang.com.np) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **UI/UX 设计师兼全栈开发者的个人简介页仓库**
 

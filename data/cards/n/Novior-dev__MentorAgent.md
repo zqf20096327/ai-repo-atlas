@@ -1,6 +1,6 @@
 # Novior-dev/MentorAgent
 
-⭐ 16 · C# · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Novior-dev/MentorAgent) · [官网](https://mentoragent.net/) · 组织维护
+⭐ 16 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Novior-dev/MentorAgent) · [官网](https://mentoragent.net/) · 组织维护
 
 **为 .NET 应用接入 AI agent 的框架：方法变工具并带权限与人工确认**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Novior-dev/MentorAgent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 16（+0）
 
 
 ---

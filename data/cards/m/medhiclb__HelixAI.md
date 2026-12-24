@@ -1,6 +1,6 @@
 # medhiclb/HelixAI
 
-⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 组织维护
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/medhiclb/HelixAI) · [官网](https://helix-agence.fr) · 组织维护
 
 **面向团队的自托管本地 AI 工作台：文档问答、Agent、编码与微调**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "medhiclb/HelixAI 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-24"]
     y-axis "stars" 38 --> 47
     line [39, 40, 41, 44, 46, 46]
 ```
 
-2026-11-24 39 → 2026-12-23 46（+7）
+2026-11-25 39 → 2026-12-24 46（+7）
 
 
 ---

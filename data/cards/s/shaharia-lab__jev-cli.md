@@ -1,6 +1,6 @@
 # shaharia-lab/jev-cli
 
-⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/shaharia-lab/jev-cli) · 组织维护
 
 **对任意文本提问并返回校准概率的终端/CI/Agent 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shaharia-lab/jev-cli 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-13", "2026-12-17", "2026-12-24"]
     y-axis "stars" 46 --> 51
-    line [47, 48, 49, 50, 50]
+    line [47, 48, 49, 50, 49]
 ```
 
-2026-11-24 47 → 2026-12-23 50（+3）
+2026-11-25 47 → 2026-12-24 49（+2）
 
 
 ---

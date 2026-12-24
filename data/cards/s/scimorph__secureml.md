@@ -46,12 +46,12 @@ SecureML 是一个开源 Python 库，与 TensorFlow 和 PyTorch 集成，为开
 ```mermaid
 xychart-beta
     title "scimorph/secureml 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
     y-axis "stars" 35 --> 38
     line [37, 36, 36]
 ```
 
-2026-11-24 37 → 2026-12-23 36（-1）
+2026-11-25 37 → 2026-12-24 36（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # beynar/svelte-streamdown
 
-⭐ 111 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/beynar/svelte-streamdown) · [官网](https://svelte-streamdown.beynar.workers.dev/) · 个人维护
 
 **面向 AI 流式应用的开源 Svelte Markdown 渲染组件库**
 
@@ -46,12 +46,12 @@ Vercel Streamdown 的 Svelte 移植版，为流式 AI 应用提供一体化 Mark
 ```mermaid
 xychart-beta
     title "beynar/svelte-streamdown 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 107 --> 112
-    line [108, 109, 110, 111, 111]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-06", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 107 --> 113
+    line [108, 109, 110, 111, 112]
 ```
 
-2026-11-24 108 → 2026-12-23 111（+3）
+2026-11-25 108 → 2026-12-24 112（+4）
 
 
 ---

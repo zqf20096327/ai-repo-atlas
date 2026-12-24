@@ -1,6 +1,6 @@
 # mkbhardwas12/prismos-ai
 
-⭐ 366 · Rust · MIT · 推送 2026-11-02 · [GitHub](https://github.com/mkbhardwas12/prismos-ai) · [官网](https://github.com/mkbhardwas12/prismos-ai) · 个人维护
+⭐ 366 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mkbhardwas12/prismos-ai) · [官网](https://github.com/mkbhardwas12/prismos-ai) · 个人维护
 
 **本地优先桌面 AI：离线对话文档、生成 3D 场景与日志取证**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mkbhardwas12/prismos-ai 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-15", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-15", "2026-12-21", "2026-12-24"]
     y-axis "stars" 364 --> 370
     line [369, 368, 367, 366, 365, 366, 365, 366, 366]
 ```
 
-2026-11-24 369 → 2026-12-23 366（-3）
+2026-11-25 369 → 2026-12-24 366（-3）
 
 
 ---

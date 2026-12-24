@@ -1,6 +1,6 @@
 # Robby955/FormalSLT
 
-⭐ 35 · Lean · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
+⭐ 36 · Lean · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Robby955/FormalSLT) · [官网](https://robby955.github.io/FormalSLT/) · 个人维护
 
 **给科研人员提供机器可验证的统计学习理论 Lean 4 形式化证明库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Robby955/FormalSLT 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 31 --> 36
-    line [33, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 31 --> 37
+    line [33, 32, 33, 34, 35, 36]
 ```
 
-2026-11-24 33 → 2026-12-23 35（+2）
+2026-11-25 33 → 2026-12-24 36（+3）
 
 
 ---

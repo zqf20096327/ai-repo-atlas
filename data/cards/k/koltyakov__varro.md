@@ -1,6 +1,6 @@
 # koltyakov/varro
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://varro.one) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://varro.one) · 个人维护
 
 **在 VS Code 中运行 OpenCode 的工作台扩展**
 
@@ -45,13 +45,13 @@ Varro 是一个 VS Code/VSCodium 扩展，在编辑器内运行 OpenCode 并提�
 
 ```mermaid
 xychart-beta
-    title "koltyakov/varro 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-19", "2026-12-23"]
+    title "koltyakov/varro 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 28 --> 34
-    line [29, 30, 31, 32, 33]
+    line [29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-24 29 → 2026-12-23 33（+4）
+2026-11-25 29 → 2026-12-24 33（+4）
 
 
 ---

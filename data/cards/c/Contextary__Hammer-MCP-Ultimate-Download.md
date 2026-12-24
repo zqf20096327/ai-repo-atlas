@@ -41,6 +41,18 @@ Contextary 出品的 Windows 桌面应用与 MCP 服务器，将支持 MCP 的 A
 > L55: Hammer MCP Ultimate connects your MCP-compatible AI agent to **Garry's Mod Hammer** or a **GMod build of Hammer++**
 > L120: Hammer MCP Ultimate is **commercial software**. See pricing, terms, and the license supplied with the installer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Contextary/Hammer-MCP-Ultimate-Download 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bc1ea074988b` · [字段定义](../../DATASET.md)*

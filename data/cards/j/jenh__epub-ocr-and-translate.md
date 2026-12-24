@@ -46,12 +46,12 @@ eoat 是一个 Python CLI 工具链：读取扫描版或数字版 PDF/EPUB，用
 ```mermaid
 xychart-beta
     title "jenh/epub-ocr-and-translate 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-23"]
+    x-axis ["2026-12-05", "2026-12-24"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-12-05 45 → 2026-12-23 45（+0）
+2026-12-05 45 → 2026-12-24 45（+0）
 
 
 ---

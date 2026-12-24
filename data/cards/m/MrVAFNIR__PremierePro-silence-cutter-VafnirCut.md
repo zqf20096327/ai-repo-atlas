@@ -44,13 +44,13 @@ Adobe Premiere Pro 的 CEP 扩展插件，调用 auto-editor 神经网络自动�
 
 ```mermaid
 xychart-beta
-    title "MrVAFNIR/PremierePro-silence-cutter-VafnirCut 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "MrVAFNIR/PremierePro-silence-cutter-VafnirCut 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12, 11]
+    line [10, 11, 12, 11, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 11（+1）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

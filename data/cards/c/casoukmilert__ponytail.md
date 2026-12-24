@@ -41,6 +41,18 @@
 > L23: - Works with Claude Code / Codex
 > L30: python -m ponytail
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/ponytail 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 218 --> 220
+    line [219, 219]
+```
+
+2026-12-23 219 → 2026-12-24 219（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `41020f05b9f7` · [字段定义](../../DATASET.md)*

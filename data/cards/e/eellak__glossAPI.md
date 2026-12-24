@@ -1,6 +1,6 @@
 # eellak/glossAPI
 
-⭐ 139 · Python · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/eellak/glossAPI) · [官网](https://glossapi.gr/) · 组织维护
+⭐ 139 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/eellak/glossAPI) · [官网](https://glossapi.gr/) · 组织维护
 
 **把学术 PDF 批量转为结构化 Markdown 与语料数据的处理管线**
 
@@ -46,12 +46,12 @@ GFOSS 维护的文档处理管线，通过 Corpus API 或 CLI 将学术 PDF 依�
 ```mermaid
 xychart-beta
     title "eellak/glossAPI 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-13", "2026-12-24"]
     y-axis "stars" 138 --> 142
     line [141, 140, 139, 139]
 ```
 
-2026-11-24 141 → 2026-12-23 139（-2）
+2026-11-25 141 → 2026-12-24 139（-2）
 
 
 ---

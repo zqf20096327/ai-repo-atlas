@@ -1,6 +1,6 @@
 # theogravity/white-whale
 
-⭐ 10 · LiveScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/theogravity/white-whale) · 个人维护
+⭐ 12 · LiveScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/theogravity/white-whale) · 个人维护
 
 **Rust+CUDA 推理引擎：双 RTX PRO 6000 上服务 DeepSeek 4.1 Flash**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "theogravity/white-whale 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 5, 10]
+    title "theogravity/white-whale 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 13
+    line [3, 5, 10, 12]
 ```
 
-2026-12-18 3 → 2026-12-23 10（+7）
+2026-12-18 3 → 2026-12-24 12（+9）
 
 
 ---

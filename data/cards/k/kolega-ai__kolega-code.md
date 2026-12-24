@@ -1,6 +1,6 @@
 # kolega-ai/kolega-code
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/kolega-ai/kolega-code) · [官网](https://kolega-ai.github.io/kolega-code/) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kolega-ai/kolega-code) · [官网](https://kolega-ai.github.io/kolega-code/) · 组织维护
 
 **终端编码 agent：模型自写多 agent 编排程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kolega-ai/kolega-code 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

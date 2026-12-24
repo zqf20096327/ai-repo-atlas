@@ -1,6 +1,6 @@
 # AbdulRahmanAzam/AI-Season-Course-Material
 
-⭐ 12 · Python · 推送 2026-09-25 · [GitHub](https://github.com/AbdulRahmanAzam/AI-Season-Course-Material) · [官网](https://aiseason.tech/free-ai-agents-course) · 个人维护
+⭐ 12 · Python · 推送 2026-12-23 · [GitHub](https://github.com/AbdulRahmanAzam/AI-Season-Course-Material) · [官网](https://aiseason.tech/free-ai-agents-course) · 个人维护
 
 **AI agents 训练营配套的可运行课程代码（乌尔都语+英语授课）**
 
@@ -45,12 +45,12 @@ AI Season Cohort 01 训练营的教学代码仓库：每个目录为独立课时
 ```mermaid
 xychart-beta
     title "AbdulRahmanAzam/AI-Season-Course-Material 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

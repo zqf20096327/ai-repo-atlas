@@ -1,6 +1,6 @@
 # Kyscn/longtemps-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Kyscn/longtemps-agent) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kyscn/longtemps-agent) · 个人维护 · 中文 README
 
 **给 AI agent 提供带证据溯源的长期记忆与人格引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kyscn/longtemps-agent 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhurudong/andrej-karpathy-llm-wiki
 
-⭐ 37 · Shell · 推送 2026-10-16 · [GitHub](https://github.com/zhurudong/andrej-karpathy-llm-wiki) · 个人维护 · 中文 README
+⭐ 38 · Shell · 推送 2026-10-16 · [GitHub](https://github.com/zhurudong/andrej-karpathy-llm-wiki) · 个人维护 · 中文 README
 
 **单文件 CLAUDE.md 模板：把任意 LLM CLI 变成个人知识库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhurudong/andrej-karpathy-llm-wiki 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-10", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 32 --> 38
-    line [33, 34, 35, 36, 37]
+    title "zhurudong/andrej-karpathy-llm-wiki 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-10", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 32 --> 39
+    line [33, 34, 35, 36, 37, 38]
 ```
 
-2026-11-24 33 → 2026-12-23 37（+4）
+2026-11-25 33 → 2026-12-24 38（+5）
 
 
 ---

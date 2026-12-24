@@ -1,6 +1,6 @@
 # serefkaynak/AITokenBar
 
-⭐ 4 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/serefkaynak/AITokenBar) · [官网](https://serefkaynak.github.io/AITokenBar/) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/serefkaynak/AITokenBar) · [官网](https://serefkaynak.github.io/AITokenBar/) · 个人维护
 
 **macOS 菜单栏工具：查看各 AI 工具的 token 用量、限额与成本**
 
@@ -39,6 +39,18 @@
 
 > L7: A native SwiftUI app that shows your AI token usage in the macOS menu bar. · Türkçe
 > L32: **Sources:** Claude Code · ChatGPT (Codex CLI + live plan limits) · GitHub Copilot · OpenRouter · Ollama · Gemini C
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "serefkaynak/AITokenBar 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-23 4 → 2026-12-24 5（+1）
 
 
 ---

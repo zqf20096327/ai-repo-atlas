@@ -1,6 +1,6 @@
 # vuachuotpro/CAedit
 
-⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vuachuotpro/CAedit) · [官网](https://caedit.freedev.app/) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vuachuotpro/CAedit) · [官网](https://caedit.freedev.app/) · 个人维护 · 中文 README
 
 **本地 AI 自动剪辑工具：分析素材并导出 CapCut 桌面版工程**
 
@@ -47,12 +47,12 @@ CAedit 是面向 macOS 与 Windows 的自动视频剪辑与素材整理应用，
 ```mermaid
 xychart-beta
     title "vuachuotpro/CAedit 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-19 3 → 2026-12-23 4（+1）
+2026-12-19 3 → 2026-12-24 5（+2）
 
 
 ---

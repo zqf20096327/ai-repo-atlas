@@ -43,12 +43,12 @@ CRAN 官方任务视图之一，聚焦用 R 进行模型部署（model deploymen
 ```mermaid
 xychart-beta
     title "cran-task-views/ModelDeployment 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 20（+0）
 
 
 ---

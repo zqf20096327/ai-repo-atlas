@@ -45,12 +45,12 @@ Complex-YOLO 的非官方 PyTorch 实现：以 YOLOv3 为骨干、结合 LiDAR �
 ```mermaid
 xychart-beta
     title "ghimiredhikura/Complex-YOLOv3 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 199 --> 201
     line [200, 200]
 ```
 
-2026-12-21 200 → 2026-12-23 200（+0）
+2026-12-21 200 → 2026-12-24 200（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ai4sd/llm-chem-bench
 
-⭐ 5 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai4sd/llm-chem-bench) · [官网](https://arxiv.org/abs/2612.15588) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/ai4sd/llm-chem-bench) · [官网](https://arxiv.org/abs/2612.15588) · 组织维护
 
 **化学发现循环的语言模型：训练、评估与数据集复现代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai4sd/llm-chem-bench 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-16 4 → 2026-12-23 5（+1）
+2026-12-16 4 → 2026-12-24 6（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # herliansyah/9router-auto-free
 
-⭐ 64 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/herliansyah/9router-auto-free) · [官网](https://www.npmjs.com/package/9router-auto-free) · 个人维护
+⭐ 65 · JavaScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/herliansyah/9router-auto-free) · [官网](https://www.npmjs.com/package/9router-auto-free) · 个人维护
 
 **为 9router 自动聚合免费 AI 编程模型的抓取与注入工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "herliansyah/9router-auto-free 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 61 --> 65
-    line [62, 63, 62, 63, 64, 64]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 61 --> 66
+    line [62, 63, 62, 63, 64, 65]
 ```
 
-2026-11-24 62 → 2026-12-23 64（+2）
+2026-11-25 62 → 2026-12-24 65（+3）
 
 
 ---

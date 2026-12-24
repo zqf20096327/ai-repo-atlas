@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir-mcp
 
-⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
 
 **供 AI 编程助手读取代码结构摘要的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L9: MCP server for `sentinel-ir`:
 > L11: Model Context Protocol client read a
 > L12: compact **structural IR** of JavaScript, TypeScript, Python and Rust files instead of the raw source.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jakcmencz/sentinel-ir-mcp 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 16 --> 22
+    line [17, 21]
+```
+
+2026-12-23 17 → 2026-12-24 21（+4）
 
 
 ---

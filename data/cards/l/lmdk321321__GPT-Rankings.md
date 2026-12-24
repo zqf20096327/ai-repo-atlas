@@ -1,6 +1,6 @@
 # lmdk321321/GPT-Rankings
 
-⭐ 1,330 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/lmdk321321/GPT-Rankings) · [官网](https://share-codex.top) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向国内用户的 GPT/Claude API 中转站排行榜**
 

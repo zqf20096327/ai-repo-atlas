@@ -1,6 +1,6 @@
 # changkun/minllm
 
-⭐ 10 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/changkun/minllm) · [官网](https://changkun.de/minllm/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/changkun/minllm) · [官网](https://changkun.de/minllm/) · 个人维护
 
 **为学习者提供的从零实现 LLM 全流程教学管线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "changkun/minllm 星数(近 4 点)"
-    x-axis ["2026-11-07", "2026-11-25", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 5 --> 11
-    line [6, 7, 10, 10]
+    x-axis ["2026-11-08", "2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 5 --> 12
+    line [6, 7, 10, 11]
 ```
 
-2026-11-07 6 → 2026-12-23 10（+4）
+2026-11-08 6 → 2026-12-24 11（+5）
 
 
 ---

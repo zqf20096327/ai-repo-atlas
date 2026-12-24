@@ -1,6 +1,6 @@
 # iamvista/awesome-muse-map-tw
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/iamvista/awesome-muse-map-tw) · [官网](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/iamvista/awesome-muse-map-tw) · [官网](https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide) · 个人维护 · 中文 README
 
 **台湾用户的 Meta Muse 个人 AI 代理学习资源地图（清单）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "iamvista/awesome-muse-map-tw 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-24"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-12-12 11 → 2026-12-23 13（+2）
+2026-12-12 11 → 2026-12-24 13（+2）
 
 
 ---

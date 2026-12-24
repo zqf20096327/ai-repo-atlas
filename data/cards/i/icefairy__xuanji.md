@@ -1,6 +1,6 @@
 # icefairy/xuanji
 
-⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/icefairy/xuanji) · [官网](https://icefairy.github.io/xuanji/) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/icefairy/xuanji) · [官网](https://icefairy.github.io/xuanji/) · 个人维护 · 中文 README
 
 **Go 单二进制 AI 网关：OpenAI/Anthropic 双协议上游汇聚与成本分流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "icefairy/xuanji 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 15（+1）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # xiweicheng/ai-helper
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
 
 **让大模型直接操作网页的开源浏览器插件**
 
@@ -47,12 +47,12 @@ Chrome/Edge 浏览器扩展，通过 ReAct 推理循环调用 46 个内置工具
 ```mermaid
 xychart-beta
     title "xiweicheng/ai-helper 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-20", "2026-12-24"]
     y-axis "stars" 13 --> 20
     line [14, 15, 16, 17, 19, 19]
 ```
 
-2026-11-24 14 → 2026-12-23 19（+5）
+2026-11-25 14 → 2026-12-24 19（+5）
 
 
 ---

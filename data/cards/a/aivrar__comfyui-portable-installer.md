@@ -1,6 +1,6 @@
 # aivrar/comfyui-portable-installer
 
-⭐ 13 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/aivrar/comfyui-portable-installer) · [官网](https://github.com/aivrar/comfyui-portable-installer) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-04-26 · [GitHub](https://github.com/aivrar/comfyui-portable-installer) · [官网](https://github.com/aivrar/comfyui-portable-installer) · 个人维护
 
 **Windows 一键便携安装 ComfyUI 的安装器与管理 GUI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aivrar/comfyui-portable-installer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

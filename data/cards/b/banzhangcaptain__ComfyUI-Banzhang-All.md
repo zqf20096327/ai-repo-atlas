@@ -1,6 +1,6 @@
 # banzhangcaptain/ComfyUI-Banzhang-All
 
-⭐ 242 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
+⭐ 275 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
 **ComfyUI 插件：MiniMax H3 视频生成与剪辑增强**
 
@@ -41,6 +41,18 @@
 > L5: A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model. Built around the "three-
 > L44: - **MiniMax H3 model weights** (MiniMax H3 Community License, with territory and revenue restrictions), **NVIDIA VF
 > L20: 1. Put this repository into `ComfyUI/custom_nodes/ComfyUI-Banzhang-All`.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 239 --> 278
+    line [242, 275]
+```
+
+2026-12-23 242 → 2026-12-24 275（+33）
 
 
 ---

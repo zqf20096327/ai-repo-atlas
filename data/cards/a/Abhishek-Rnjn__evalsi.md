@@ -1,6 +1,6 @@
 # Abhishek-Rnjn/evalsi
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Abhishek-Rnjn/evalsi) · [官网](https://evalsi.dev) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Abhishek-Rnjn/evalsi) · [官网](https://evalsi.dev) · 个人维护
 
 **AI 系统评估流水线：CI 门禁、在线打分与 RL 奖励复用同一套评估器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Abhishek-Rnjn/evalsi 星数(近 3 点)"
-    x-axis ["2026-11-14", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-14", "2026-11-26", "2026-12-24"]
     y-axis "stars" 3 --> 11
     line [4, 10, 10]
 ```
 
-2026-11-14 4 → 2026-12-23 10（+6）
+2026-11-14 4 → 2026-12-24 10（+6）
 
 
 ---

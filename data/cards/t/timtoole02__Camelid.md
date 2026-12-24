@@ -1,6 +1,6 @@
 # timtoole02/Camelid
 
-⭐ 223 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/timtoole02/Camelid) · 个人维护
+⭐ 224 · Rust · MIT · 推送 2026-11-13 · [GitHub](https://github.com/timtoole02/Camelid) · 个人维护
 
 **Rust 本地 LLM 推理后端+桌面/浏览器聊天应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timtoole02/Camelid 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 220 --> 224
-    line [221, 222, 223, 223]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 220 --> 225
+    line [221, 222, 223, 224]
 ```
 
-2026-11-24 221 → 2026-12-23 223（+2）
+2026-11-25 221 → 2026-12-24 224（+3）
 
 
 ---

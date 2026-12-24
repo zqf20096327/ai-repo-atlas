@@ -1,6 +1,6 @@
 # AdilShamim8/ML-Roadmap-and-Notes
 
-⭐ 51 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AdilShamim8/ML-Roadmap-and-Notes) · [官网](https://adilshamim8.github.io/) · 个人维护
+⭐ 52 · Jupyter Notebook · MIT · 推送 2026-11-26 · [GitHub](https://github.com/AdilShamim8/ML-Roadmap-and-Notes) · [官网](https://adilshamim8.github.io/) · 个人维护
 
 **机器学习学习路线图与笔记资源合集，指导入门到进阶**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdilShamim8/ML-Roadmap-and-Notes 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 49 --> 52
-    line [50, 51, 51]
+    title "AdilShamim8/ML-Roadmap-and-Notes 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-24 50 → 2026-12-23 51（+1）
+2026-11-25 51 → 2026-12-24 52（+1）
 
 
 ---

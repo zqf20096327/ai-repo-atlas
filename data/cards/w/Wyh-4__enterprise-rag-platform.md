@@ -1,6 +1,6 @@
 # Wyh-4/enterprise-rag-platform
 
-⭐ 15 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Wyh-4/enterprise-rag-platform) · 个人维护 · 中文 README
+⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Wyh-4/enterprise-rag-platform) · 个人维护 · 中文 README
 
 **企业私有化多模态 RAG 知识库平台，文档入库可问答**
 
@@ -40,6 +40,18 @@
 > L11: **Yunfan** is a **private, multimodal Retrieval-Augmented Generation (RAG) knowledge-base platform** for enterprise
 > L13: - **Ingest everything**: PDF (text + OCR for scanned pages), Word, Excel, PPT, TXT/Markdown/CSV, and images (OCR) —
 > L14: - **Retrieve smart**: hybrid sparse BM25/TF-IDF + dense vectors (float16, mmap) with weighted RRF fusion, no-hit as
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wyh-4/enterprise-rag-platform 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 45
+    line [15, 43]
+```
+
+2026-12-23 15 → 2026-12-24 43（+28）
 
 
 ---

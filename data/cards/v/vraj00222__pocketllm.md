@@ -1,6 +1,6 @@
 # vraj00222/pocketllm
 
-⭐ 16 · HTML · 推送 2026-04-13 · [GitHub](https://github.com/vraj00222/pocketllm) · [官网](https://pocketllm-site.vercel.app/) · 个人维护
+⭐ 16 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/vraj00222/pocketllm) · [官网](https://pocketllm-site.vercel.app/) · 个人维护
 
 **U 盘便携本地 LLM 工具包：即插即用聊天、拔出无痕**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vraj00222/pocketllm 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-24"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-24 13 → 2026-12-23 16（+3）
+2026-11-25 13 → 2026-12-24 16（+3）
 
 
 ---

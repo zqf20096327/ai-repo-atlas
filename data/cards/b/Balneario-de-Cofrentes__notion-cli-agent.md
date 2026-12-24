@@ -46,13 +46,13 @@ Node.js 编写的 Notion 命令行工具，供需要读写 Notion 工作区的 A
 
 ```mermaid
 xychart-beta
-    title "Balneario-de-Cofrentes/notion-cli-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "Balneario-de-Cofrentes/notion-cli-agent 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 90 --> 93
-    line [92, 91]
+    line [92, 91, 91]
 ```
 
-2026-11-24 92 → 2026-12-23 91（-1）
+2026-11-25 92 → 2026-12-24 91（-1）
 
 
 ---

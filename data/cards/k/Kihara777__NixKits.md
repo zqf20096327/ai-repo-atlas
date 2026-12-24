@@ -1,6 +1,6 @@
 # Kihara777/NixKits
 
-⭐ 29 · Nix · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
+⭐ 29 · Nix · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
 **面向 AI 编码助手的 Nix/NixOS 软件、补丁与技能合集**
 
@@ -45,13 +45,13 @@ NixKits 是一个 Nix flake 仓库，提供四类内容：软件包（B 站 CLI�
 
 ```mermaid
 xychart-beta
-    title "Kihara777/NixKits 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-23"]
+    title "Kihara777/NixKits 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 28 --> 31
-    line [29, 30, 29, 29]
+    line [30, 29, 29]
 ```
 
-2026-11-24 29 → 2026-12-23 29（+0）
+2026-11-25 30 → 2026-12-24 29（-1）
 
 
 ---

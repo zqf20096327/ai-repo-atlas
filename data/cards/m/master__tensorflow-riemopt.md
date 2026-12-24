@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "master/tensorflow-riemopt 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "master/tensorflow-riemopt 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 109 --> 112
-    line [111, 110]
+    line [111, 110, 110]
 ```
 
-2026-11-24 111 → 2026-12-23 110（-1）
+2026-11-25 111 → 2026-12-24 110（-1）
 
 
 ---

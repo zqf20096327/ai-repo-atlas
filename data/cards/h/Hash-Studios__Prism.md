@@ -1,6 +1,6 @@
 # Hash-Studios/Prism
 
-⭐ 685 · Dart · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/Hash-Studios/Prism) · [官网](https://play.google.com/store/apps/details?id=com.hash.prism) · 组织维护
+⭐ 685 · Dart · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/Hash-Studios/Prism) · [官网](https://play.google.com/store/apps/details?id=com.hash.prism) · 组织维护
 
 **面向 Android/iOS 用户的社区壁纸与主屏设置应用，支持 AI 生成壁纸**
 
@@ -47,12 +47,12 @@ Hash Studios 用 Flutter/Dart 开发的开源壁纸应用：将社区上传、Wa
 ```mermaid
 xychart-beta
     title "Hash-Studios/Prism 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 678 --> 686
-    line [679, 680, 681, 680, 681, 682, 683, 684, 685]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 679 --> 686
+    line [680, 681, 680, 681, 682, 683, 684, 685, 685]
 ```
 
-2026-11-24 679 → 2026-12-23 685（+6）
+2026-11-25 680 → 2026-12-24 685（+5）
 
 
 ---

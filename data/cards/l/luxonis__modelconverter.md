@@ -1,6 +1,6 @@
 # luxonis/modelconverter
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/luxonis/modelconverter) · [官网](https://www.luxonis.com/) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/luxonis/modelconverter) · [官网](https://www.luxonis.com/) · 组织维护
 
 **将 ONNX/OpenVINO/TFLite 模型转换为 Luxonis 相机可用格式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "luxonis/modelconverter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # RitechSolutions/genassist
 
-⭐ 64 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RitechSolutions/genassist) · [官网](https://genassist.ai/) · 组织维护
+⭐ 64 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RitechSolutions/genassist) · [官网](https://genassist.ai/) · 组织维护
 
 **构建、管理和部署 AI agent 的自托管平台，含对话与分析**
 
@@ -45,12 +45,12 @@ GenAssist 是一个用于构建、管理和部署 AI agent 的开源平台，内
 ```mermaid
 xychart-beta
     title "RitechSolutions/genassist 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-24 64 → 2026-12-23 64（+0）
+2026-11-25 64 → 2026-12-24 64（+0）
 
 
 ---

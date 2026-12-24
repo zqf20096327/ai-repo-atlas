@@ -1,6 +1,6 @@
 # mauri870/dlssnr-pytorch
 
-⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mauri870/dlssnr-pytorch) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mauri870/dlssnr-pytorch) · 个人维护
 
 **复现 NVIDIA DLSS 5 神经渲染网络的 PyTorch 参考实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mauri870/dlssnr-pytorch 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-24 10 → 2026-12-23 12（+2）
+2026-11-25 10 → 2026-12-24 13（+3）
 
 
 ---

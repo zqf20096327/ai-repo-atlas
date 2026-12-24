@@ -1,6 +1,6 @@
 # p-j-jx/Nono
 
-⭐ 13 · TypeScript · MIT · 推送 2026-05-31 · [GitHub](https://github.com/p-j-jx/Nono) · [官网](https://ai-cea.com  ) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/p-j-jx/Nono) · [官网](https://ai-cea.com  ) · 个人维护 · 中文 README
 
 **面向跨境电商卖家的 AI 商品文案与图片生成 Web 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "p-j-jx/Nono 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 13（+0）
 
 
 ---

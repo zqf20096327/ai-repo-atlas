@@ -1,6 +1,6 @@
 # runtypelabs/persona
 
-⭐ 276 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
+⭐ 276 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/runtypelabs/persona) · [官网](https://persona-chat.dev) · 组织维护
 
 **网站嵌入式 AI 聊天 widget：零框架依赖、WebMCP 原生**
 
@@ -45,12 +45,12 @@ TypeScript 编写的可主题化、可插拔聊天 widget，零框架依赖，�
 ```mermaid
 xychart-beta
     title "runtypelabs/persona 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 264 --> 277
     line [266, 265, 266, 267, 268, 270, 271, 274, 276, 276]
 ```
 
-2026-11-24 266 → 2026-12-23 276（+10）
+2026-11-25 266 → 2026-12-24 276（+10）
 
 
 ---

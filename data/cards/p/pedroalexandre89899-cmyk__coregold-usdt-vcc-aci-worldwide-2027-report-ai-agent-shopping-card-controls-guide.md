@@ -1,6 +1,6 @@
 # pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide
 
-⭐ 92 · 推送 2026-12-08 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 94 · 推送 2026-12-08 · [GitHub](https://github.com/pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向跨境网购者的 USDT 充值虚拟卡平台使用指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 13 --> 99
-    line [20, 36, 56, 64, 77, 76, 79, 87, 92]
+    title "pedroalexandre89899-cmyk/coregold-usdt-vcc-aci-worldwide-2027-report-ai-agent-shopping-card-controls-guide 星数(近 10 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 101
+    line [20, 36, 56, 64, 77, 76, 79, 87, 92, 94]
 ```
 
-2026-12-10 20 → 2026-12-23 92（+72）
+2026-12-10 20 → 2026-12-24 94（+74）
 
 
 ---

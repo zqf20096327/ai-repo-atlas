@@ -1,6 +1,6 @@
 # rubiojr/rugo
 
-⭐ 26 · Go · MIT · 推送 2026-10-29 · [GitHub](https://github.com/rubiojr/rugo) · [官网](https://rugo-lang.dev) · 个人维护
+⭐ 26 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rubiojr/rugo) · [官网](https://rugo-lang.dev) · 个人维护
 
 **Ruby 语法编译为 Go 原生二进制的编程语言**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rubiojr/rugo 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 26（+0）
 
 
 ---

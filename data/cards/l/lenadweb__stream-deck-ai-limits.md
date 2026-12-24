@@ -1,6 +1,6 @@
 # lenadweb/stream-deck-ai-limits
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lenadweb/stream-deck-ai-limits) · [官网](https://marketplace.elgato.com/product/ai-usage-limits-b78ef6c4-0165-4bf2-8ba8-889f723e915f) · 个人维护
 
 **在 Stream Deck 键/旋钮上监控 9 家 AI 编码服务的用量与重置时间**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lenadweb/stream-deck-ai-limits 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-12-18", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-12-18 32 → 2026-12-23 32（+0）
+2026-12-18 32 → 2026-12-24 33（+1）
 
 
 ---

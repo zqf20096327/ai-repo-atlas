@@ -1,6 +1,6 @@
 # amirhosssein0/ai-platform-lab
 
-⭐ 14 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/amirhosssein0/ai-platform-lab) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/amirhosssein0/ai-platform-lab) · 个人维护
 
 **单节点本地 K8s 集群上自建的 AI 平台工程实验仓**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amirhosssein0/ai-platform-lab 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

@@ -40,6 +40,18 @@ XHToken 开源社区的入口仓库，说明如何参与其生态：贡献流程
 > L7: This is the starting point for joining and contributing to the XHToken open source ecosystem - improving docs, impro
 > L19: We welcome contributions of all kinds — code, documentation, bug reports, and more. To get started:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XHToken/community 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `3088d11bcbc1` · [字段定义](../../DATASET.md)*

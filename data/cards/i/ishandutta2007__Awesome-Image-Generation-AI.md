@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ishandutta2007/Awesome-Image-Generation-AI 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-19", "2026-12-23"]
+    title "ishandutta2007/Awesome-Image-Generation-AI 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-19", "2026-12-24"]
     y-axis "stars" 18 --> 22
-    line [20, 21, 20, 19, 19]
+    line [21, 20, 19, 19]
 ```
 
-2026-11-24 20 → 2026-12-23 19（-1）
+2026-11-25 21 → 2026-12-24 19（-2）
 
 
 ---

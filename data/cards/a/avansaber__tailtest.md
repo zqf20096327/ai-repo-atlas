@@ -45,12 +45,12 @@ tailtest 是以 MIT 许可开源的 Claude Code 插件，作为 AI 编码过程�
 ```mermaid
 xychart-beta
     title "avansaber/tailtest 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

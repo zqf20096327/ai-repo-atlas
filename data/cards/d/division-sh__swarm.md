@@ -1,6 +1,6 @@
 # division-sh/swarm
 
-⭐ 25 · Go · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
+⭐ 25 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
 
 **多智能体系统的确定性运行时：用 YAML 声明持久化 agent 编排**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "division-sh/swarm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-24 25 → 2026-12-23 25（+0）
+2026-11-25 25 → 2026-12-24 25（+0）
 
 
 ---

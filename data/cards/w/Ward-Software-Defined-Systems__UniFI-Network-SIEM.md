@@ -1,6 +1,6 @@
 # Ward-Software-Defined-Systems/UniFI-Network-SIEM
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Ward-Software-Defined-Systems/UniFI-Network-SIEM) · [官网](https://www.wsds.io) · 组织维护
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/Ward-Software-Defined-Systems/UniFI-Network-SIEM) · [官网](https://www.wsds.io) · 组织维护
 
 **为 UniFi 网络环境提供日志采集、实时安全仪表盘与 AI 威胁分析**
 
@@ -45,12 +45,12 @@ Node.js 单进程应用：UDP 监听 UniFi 控制台/网关 syslog，自动解�
 ```mermaid
 xychart-beta
     title "Ward-Software-Defined-Systems/UniFI-Network-SIEM 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-24 20 → 2026-12-23 21（+1）
+2026-11-25 20 → 2026-12-24 22（+2）
 
 
 ---

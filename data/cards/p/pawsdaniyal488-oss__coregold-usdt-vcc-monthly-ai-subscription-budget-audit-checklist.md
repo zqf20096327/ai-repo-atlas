@@ -1,6 +1,6 @@
 # pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist
 
-⭐ 7 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 18 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 AI 工具订阅用户的月度预算管理教程与开卡流程清单**
 
@@ -38,6 +38,18 @@
 
 > L2: AI 工具每个月出新，旧会员忘了取消白白扣钱？教你用 10 分钟时间 + CoreGold 母钱包管理法，每月轻松省下 $50+ 的隐形订阅浪费。
 > L7: ### 3 步打造你的“零浪费” AI 订阅习惯：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pawsdaniyal488-oss/coregold-usdt-vcc-monthly-ai-subscription-budget-audit-checklist 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 19
+    line [7, 18]
+```
+
+2026-12-23 7 → 2026-12-24 18（+11）
 
 
 ---

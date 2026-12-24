@@ -41,6 +41,18 @@
 > L9: 开拍是装在你自己电脑上的 AI 剪辑智能体：把视频、照片、音乐放进来，说想要什么，它自己看素材、挑镜头、剪辑，配上字幕和音乐，然后导出成片。每剪一版，对话里就出一条能直接播放的小样，哪里不满意，直接说就行。
 > L55: - `lev/core/`：智能体的大脑，现在有两套，可以换：Claude Agent SDK（`claude_sdk.py`），和接 OpenAI、DeepSeek 等模型的 LiteLLM（`litellm_loop.py`）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seqi781/kaipai-app 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d742bf4f8bd2` · [字段定义](../../DATASET.md)*

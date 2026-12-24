@@ -1,6 +1,6 @@
 # denishark333/SerialClipPRO-Local-AI
 
-⭐ 113 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
+⭐ 115 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
 
 **给主播/播客主：本地 AI 从 VOD 自动选出精彩片段并生成竖版字幕视频**
 
@@ -41,6 +41,18 @@ Windows 桌面应用，读取 Twitch、YouTube、Kick 的 VOD 或本地视频，
 > L18: Serial ClipPRO: local AI finds the best moments of your VODs and turns them into vertical clips with subtitles
 > L53: |**Local AI** (default)|Runs on your PC with Ollama. The speech text does not leave it.|
 > L182: A local app that turns files and VODs from Twitch, YouTube and Kick into vertical clips. React interface, FastAPI 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "denishark333/SerialClipPRO-Local-AI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 112 --> 116
+    line [113, 115]
+```
+
+2026-12-23 113 → 2026-12-24 115（+2）
 
 
 ---

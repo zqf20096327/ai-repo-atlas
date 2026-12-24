@@ -1,6 +1,6 @@
 # 3xian/PinkCollab
 
-⭐ 19 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
+⭐ 20 · Kotlin · MIT · 推送 2026-11-29 · [GitHub](https://github.com/3xian/PinkCollab) · [官网](https://3xian.github.io/PinkCollab/) · 个人维护
 
 **手机远程操控 PC 上 OMP 编码会话的 Android 客户端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3xian/PinkCollab 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 19, 18, 20, 19, 19]
+    line [17, 18, 19, 18, 20, 19, 20]
 ```
 
-2026-11-24 17 → 2026-12-23 19（+2）
+2026-11-25 17 → 2026-12-24 20（+3）
 
 
 ---

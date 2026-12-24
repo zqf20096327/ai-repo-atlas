@@ -1,6 +1,6 @@
 # xopcai/xopc
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
+⭐ 45 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xopcai/xopc) · [官网](https://xopc.ai) · 组织维护 · 中文 README
 
 **本地优先的个人 AI agent，统一管理工作记忆、任务与浏览器控制**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xopcai/xopc 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-17", "2026-12-23"]
+    title "xopcai/xopc 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
     y-axis "stars" 40 --> 46
-    line [41, 42, 43, 45]
+    line [41, 42, 43, 45, 45]
 ```
 
-2026-11-24 41 → 2026-12-23 45（+4）
+2026-11-25 41 → 2026-12-24 45（+4）
 
 
 ---

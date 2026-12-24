@@ -1,6 +1,6 @@
 # nahyeonkaty/textboost
 
-⭐ 59 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nahyeonkaty/textboost) · [官网](https://textboost.github.io) · 个人维护
+⭐ 60 · Jupyter Notebook · MIT · 推送 2026-11-23 · [GitHub](https://github.com/nahyeonkaty/textboost) · [官网](https://textboost.github.io) · 个人维护
 
 **单样本个性化文生图方法：仅微调文本编码器**
 
@@ -44,13 +44,13 @@ TMLR 论文官方代码库。提出 TextBoost 单样本个性化方法：只选�
 
 ```mermaid
 xychart-beta
-    title "nahyeonkaty/textboost 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 56 --> 60
-    line [57, 58, 59, 59]
+    title "nahyeonkaty/textboost 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60]
 ```
 
-2026-11-24 57 → 2026-12-23 59（+2）
+2026-11-25 58 → 2026-12-24 60（+2）
 
 
 ---

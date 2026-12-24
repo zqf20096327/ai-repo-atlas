@@ -1,6 +1,6 @@
 # codeworksh/codework
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/codeworksh/codework) · [官网](https://www.codework.sh) · 组织维护
 
 **开源编码 agent CLI：在仓库或沙箱中运行 AI 编码会话**
 
@@ -46,12 +46,12 @@ Node.js/TypeScript 编写的开源编码 agent，CLI 名称 codework，可在本
 ```mermaid
 xychart-beta
     title "codeworksh/codework 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-17", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-17", "2026-12-20", "2026-12-24"]
     y-axis "stars" 25 --> 30
     line [26, 27, 28, 29, 29]
 ```
 
-2026-11-24 26 → 2026-12-23 29（+3）
+2026-11-25 26 → 2026-12-24 29（+3）
 
 
 ---

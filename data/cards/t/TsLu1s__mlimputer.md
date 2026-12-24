@@ -1,6 +1,6 @@
 # TsLu1s/mlimputer
 
-⭐ 10 · Python · MIT · 推送 2026-11-15 · [GitHub](https://github.com/TsLu1s/mlimputer) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TsLu1s/mlimputer) · 个人维护
 
 **给数据科学者的表格数据缺失值 ML 插补框架**
 
@@ -45,12 +45,12 @@ MLimputer 是一个 Python 框架，用监督学习算法自动化处理表格�
 ```mermaid
 xychart-beta
     title "TsLu1s/mlimputer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # eaplatanios/ryft
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/eaplatanios/ryft) · [官网](https://platanios.ai/ryft/) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/eaplatanios/ryft) · [官网](https://platanios.ai/ryft/) · 个人维护
 
 **Rust 数值计算与机器学习框架：自动微分+JIT 编译**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "eaplatanios/ryft 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    title "eaplatanios/ryft 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 18 --> 29
-    line [19, 20, 22, 23, 25, 28]
+    line [19, 20, 22, 23, 25, 28, 28]
 ```
 
-2026-11-24 19 → 2026-12-23 28（+9）
+2026-11-25 19 → 2026-12-24 28（+9）
 
 
 ---

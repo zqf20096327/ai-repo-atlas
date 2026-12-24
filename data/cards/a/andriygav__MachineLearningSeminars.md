@@ -1,6 +1,6 @@
 # andriygav/MachineLearningSeminars
 
-⭐ 416 · Jupyter Notebook · MIT · 推送 2026-10-16 · [GitHub](https://github.com/andriygav/MachineLearningSeminars) · [官网](https://andriygav.github.io/MachineLearningSeminars/) · 个人维护
+⭐ 417 · Jupyter Notebook · MIT · 推送 2026-10-16 · [GitHub](https://github.com/andriygav/MachineLearningSeminars) · [官网](https://andriygav.github.io/MachineLearningSeminars/) · 个人维护
 
 **机器学习课程的研讨课 notebook 与作业合集（俄语）**
 
@@ -44,13 +44,13 @@ A. V. Grabovoy 为 K. V. Vorontsov 机器学习课程配套的研讨课材料仓
 
 ```mermaid
 xychart-beta
-    title "andriygav/MachineLearningSeminars 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 414 --> 417
-    line [415, 416, 415, 416, 416]
+    title "andriygav/MachineLearningSeminars 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 414 --> 418
+    line [416, 415, 416, 417]
 ```
 
-2026-11-24 415 → 2026-12-23 416（+1）
+2026-11-25 416 → 2026-12-24 417（+1）
 
 
 ---

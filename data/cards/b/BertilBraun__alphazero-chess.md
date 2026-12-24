@@ -1,6 +1,6 @@
 # BertilBraun/alphazero-chess
 
-⭐ 10 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/BertilBraun/alphazero-chess) · [官网](https://bertil-braun.de/projects/alphazero/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-10-03 · [GitHub](https://github.com/BertilBraun/alphazero-chess) · [官网](https://bertil-braun.de/projects/alphazero/) · 个人维护
 
 **低算力自对弈训练的 AlphaZero 风格国际象棋引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BertilBraun/alphazero-chess 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-13", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-13 10 → 2026-12-23 10（+0）
+2026-12-13 10 → 2026-12-24 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tobi-kern/nextjs-ai-chat-ui
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/tobi-kern/nextjs-ai-chat-ui) · 个人维护 · 中文 README
+⭐ 8 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tobi-kern/nextjs-ai-chat-ui) · 个人维护 · 中文 README
 
 **自托管的 Next.js 多模型 AI 聊天界面（NextChat 社区分支）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tobi-kern/nextjs-ai-chat-ui 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-10 8 → 2026-12-23 8（+0）
+2026-12-10 8 → 2026-12-24 8（+0）
 
 
 ---

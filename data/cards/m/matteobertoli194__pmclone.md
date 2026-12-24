@@ -40,6 +40,18 @@ pmclone 从公开链上数据重建 Polymarket BTC 5 分钟 Up/Down 市场中每
 > L5: pmclone rebuilds, from public on-chain data only, every trade of every wallet in these markets, the market state at
 > L178: Can a model learn a bot's behaviour from its public fills and make money with it? Short answer: it can learn *when
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "matteobertoli194/pmclone 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9616ac5795f4` · [字段定义](../../DATASET.md)*

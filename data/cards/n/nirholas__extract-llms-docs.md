@@ -1,6 +1,6 @@
 # nirholas/extract-llms-docs
 
-⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nirholas/extract-llms-docs) · [官网](https://llm.energy) · 个人维护
+⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nirholas/extract-llms-docs) · [官网](https://llm.energy) · 个人维护
 
 **为 AI agent 抓取转换 llms.txt/install.md 文档的 Web 应用与 MCP 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nirholas/extract-llms-docs 星数(近 4 点)"
-    x-axis ["2026-10-20", "2026-10-22", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-10-21", "2026-10-22", "2026-12-20", "2026-12-24"]
     y-axis "stars" 33 --> 37
     line [34, 35, 36, 36]
 ```
 
-2026-10-20 34 → 2026-12-23 36（+2）
+2026-10-21 34 → 2026-12-24 36（+2）
 
 
 ---

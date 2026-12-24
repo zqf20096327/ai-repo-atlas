@@ -1,6 +1,6 @@
 # attisvalentin/supacraft
 
-⭐ 19 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/attisvalentin/supacraft) · 个人维护
+⭐ 19 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/attisvalentin/supacraft) · 个人维护
 
 **单二进制声明式后端：AI Agent 经 MCP 生成 supacraft.json 并运行 REST API**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "attisvalentin/supacraft 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

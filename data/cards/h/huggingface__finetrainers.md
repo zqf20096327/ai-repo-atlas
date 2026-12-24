@@ -1,6 +1,6 @@
 # huggingface/finetrainers
 
-⭐ 1,367 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/finetrainers) · 组织维护
+⭐ 1,368 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/huggingface/finetrainers) · 组织维护
 
 **扩散模型微调训练库：LoRA/全参训练视频与图像生成模型**
 
@@ -46,12 +46,12 @@ Hugging Face 维护的扩散模型训练库，支持 LTX-Video、HunyuanVideo、
 ```mermaid
 xychart-beta
     title "huggingface/finetrainers 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 1364 --> 1368
-    line [1365, 1366, 1367, 1366, 1367, 1367]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 1364 --> 1369
+    line [1365, 1366, 1367, 1366, 1367, 1368]
 ```
 
-2026-11-24 1,365 → 2026-12-23 1,367（+2）
+2026-11-25 1,365 → 2026-12-24 1,368（+3）
 
 
 ---

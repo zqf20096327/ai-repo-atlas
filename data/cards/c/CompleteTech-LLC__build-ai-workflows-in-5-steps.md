@@ -45,12 +45,12 @@ CompleteTech LLC 发布的 Jupyter 教学课程（29 个 cell），演示一套�
 ```mermaid
 xychart-beta
     title "CompleteTech-LLC/build-ai-workflows-in-5-steps 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 17（+0）
 
 
 ---

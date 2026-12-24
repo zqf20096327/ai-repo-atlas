@@ -1,6 +1,6 @@
 # enrell/animesubs
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/enrell/animesubs) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-11-09 · [GitHub](https://github.com/enrell/animesubs) · 个人维护
 
 **桌面应用：用 LLM 提取、翻译并嵌入视频字幕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "enrell/animesubs 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-16", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-16 10 → 2026-12-23 10（+0）
+2026-12-16 10 → 2026-12-24 11（+1）
 
 
 ---

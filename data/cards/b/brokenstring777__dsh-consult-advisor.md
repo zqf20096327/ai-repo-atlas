@@ -1,6 +1,6 @@
 # brokenstring777/dsh-consult-advisor
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/brokenstring777/dsh-consult-advisor) · [官网](https://www.npmjs.com/package/dsh-consult-advisor) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brokenstring777/dsh-consult-advisor) · [官网](https://www.npmjs.com/package/dsh-consult-advisor) · 个人维护 · 中文 README
 
 **DSH 的只读第二模型顾问插件：审读、复核、脱敏**
 
@@ -39,6 +39,18 @@
 
 > L5: `dsh-consult-advisor` is a DeepSeek Harness plugin that pairs your main model with a second, independent advisor mod
 > L15: 1. Install the plugin in DSH Desktop or DSH Go.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brokenstring777/dsh-consult-advisor 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Yaromir-Anokhin/MeshForge3D 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-23"]
+    title "Yaromir-Anokhin/MeshForge3D 星数(近 3 点)"
+    x-axis ["2026-11-30", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-30 10 → 2026-12-23 11（+1）
+2026-11-30 10 → 2026-12-24 11（+1）
 
 
 ---

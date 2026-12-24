@@ -1,6 +1,6 @@
 # wentbackward/hikyaku
 
-⭐ 12 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wentbackward/hikyaku) · [官网](https://hikyaku.ai/) · 个人维护
+⭐ 13 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wentbackward/hikyaku) · [官网](https://hikyaku.ai/) · 个人维护
 
 **AI 推理代理与负载均衡器：虚拟化模型、统一本地与云端后端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wentbackward/hikyaku 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

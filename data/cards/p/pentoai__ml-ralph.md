@@ -1,6 +1,6 @@
 # pentoai/ml-ralph
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/pentoai/ml-ralph) · 组织维护
+⭐ 43 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pentoai/ml-ralph) · 组织维护
 
 **给 ML 研究者的自主实验循环工具：自主验证 agent 产出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pentoai/ml-ralph 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-24"]
     y-axis "stars" 40 --> 44
     line [41, 42, 43, 43]
 ```
 
-2026-11-24 41 → 2026-12-23 43（+2）
+2026-11-25 41 → 2026-12-24 43（+2）
 
 
 ---

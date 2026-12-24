@@ -44,13 +44,13 @@ llama.cpp 的便携 Vulkan 发行版，面向无独立显卡的消费级迷你�
 
 ```mermaid
 xychart-beta
-    title "ArifiLabs/llama.cpp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "ArifiLabs/llama.cpp 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-21 11 → 2026-12-23 12（+1）
+2026-12-21 11 → 2026-12-24 12（+1）
 
 
 ---

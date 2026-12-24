@@ -1,6 +1,6 @@
 # hackafterdark/phosphor
 
-⭐ 21 · C · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hackafterdark/phosphor) · 个人维护
+⭐ 22 · C · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hackafterdark/phosphor) · 个人维护
 
 **为开发者提供安全加固的终端 AI 编码代理运行时**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hackafterdark/phosphor 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21]
+    title "hackafterdark/phosphor 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-12-14 19 → 2026-12-23 21（+2）
+2026-12-14 19 → 2026-12-24 22（+3）
 
 
 ---

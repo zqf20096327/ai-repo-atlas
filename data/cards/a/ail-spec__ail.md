@@ -1,6 +1,6 @@
 # ail-spec/ail
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ail-spec/ail) · [官网](https://ail-spec.github.io/ail/) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ail-spec/ail) · [官网](https://ail-spec.github.io/ail/) · 组织维护
 
 **定义 AIL 开放链接格式：让二维码/链接唤起用户自己的 AI 助手并预填提示词**
 
@@ -45,12 +45,12 @@ AIL 是一个开放格式规范（实验性 v0.1）：用小型 JSON manifest �
 ```mermaid
 xychart-beta
     title "ail-spec/ail 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

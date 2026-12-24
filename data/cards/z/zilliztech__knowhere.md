@@ -1,6 +1,6 @@
 # zilliztech/knowhere
 
-⭐ 397 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/zilliztech/knowhere) · [官网](https://github.com/milvus-io/milvus) · 组织维护
+⭐ 397 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zilliztech/knowhere) · [官网](https://github.com/milvus-io/milvus) · 组织维护
 
 **Milvus 内部核心向量检索引擎，面向开发者从源码构建**
 
@@ -46,12 +46,12 @@ Knowhere 是以 C++ 编写的向量检索引擎，作为 Milvus 的内部核心�
 ```mermaid
 xychart-beta
     title "zilliztech/knowhere 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-24"]
     y-axis "stars" 393 --> 398
     line [394, 395, 396, 397, 397]
 ```
 
-2026-11-24 394 → 2026-12-23 397（+3）
+2026-11-25 394 → 2026-12-24 397（+3）
 
 
 ---

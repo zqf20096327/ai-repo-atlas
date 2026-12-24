@@ -38,6 +38,18 @@ Machine Learning for Humans 一书的中文翻译项目，由飞龙等译者完�
 > L1: # 写给人类的机器学习
 > L3: 原书：Machine Learning for Humans
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kivy-CN/ml-for-humans-zh 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 254 --> 256
+    line [255, 255]
+```
+
+2026-12-23 255 → 2026-12-24 255（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3c25cc588f75` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sandpies/ComfyUI-Hand-Tie-Clips
 
-⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护
 
 **ComfyUI 节点包：将 MiniMax H3 多次生成串成保持身份的连续视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandpies/ComfyUI-Hand-Tie-Clips 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-16", "2026-12-24"]
     y-axis "stars" 13 --> 20
     line [14, 16, 17, 18, 19, 19]
 ```
 
-2026-11-24 14 → 2026-12-23 19（+5）
+2026-11-25 14 → 2026-12-24 19（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # openclaw/ask-molty
 
-⭐ 30 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
+⭐ 30 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openclaw/ask-molty) · [官网](https://docs.openclaw.ai) · 组织维护
 
 **OpenClaw 文档站问答机器人：基于文档/源码/GitHub 讨论回答问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openclaw/ask-molty 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-24 29 → 2026-12-23 30（+1）
+2026-11-25 29 → 2026-12-24 30（+1）
 
 
 ---

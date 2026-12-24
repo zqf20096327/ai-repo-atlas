@@ -1,6 +1,6 @@
 # browserbase/stagehand-go
 
-⭐ 23 · Go · MIT · 推送 2026-10-23 · [GitHub](https://github.com/browserbase/stagehand-go) · [官网](https://stagehand.stldocs.app/api/go) · 组织维护
+⭐ 22 · Go · MIT · 推送 2026-10-23 · [GitHub](https://github.com/browserbase/stagehand-go) · [官网](https://stagehand.stldocs.app/api/go) · 组织维护
 
 **Stagehand AI 浏览器自动化框架的官方 Go SDK**
 
@@ -45,12 +45,12 @@ Browserbase 官方维护的 Go 语言 API 库，封装 Stagehand 托管 API：St
 ```mermaid
 xychart-beta
     title "browserbase/stagehand-go 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 22（-1）
 
 
 ---

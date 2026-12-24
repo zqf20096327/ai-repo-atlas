@@ -1,6 +1,6 @@
 # BradPerbs/acestes-agent
 
-⭐ 85 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 个人维护 · 中文 README
+⭐ 85 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/BradPerbs/acestes-agent) · [官网](https://tryacestes.com) · 个人维护 · 中文 README
 
 **面向开发者与运维的桌面 agent 工作台，统一管理多个编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BradPerbs/acestes-agent 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 80 --> 87
     line [81, 82, 81, 83, 84, 85, 86, 85, 85]
 ```
 
-2026-12-12 81 → 2026-12-23 85（+4）
+2026-12-12 81 → 2026-12-24 85（+4）
 
 
 ---

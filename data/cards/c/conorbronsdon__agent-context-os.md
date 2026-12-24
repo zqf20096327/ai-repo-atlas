@@ -1,6 +1,6 @@
 # conorbronsdon/agent-context-os
 
-⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/conorbronsdon/agent-context-os) · [官网](https://chainofthought.show/go/agent-context-os) · 个人维护
 
 **为编程 agent 提供跨主机的 Git 版本化上下文与工作流层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "conorbronsdon/agent-context-os 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 35, 36, 36]
+    title "conorbronsdon/agent-context-os 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36, 35, 36, 36]
 ```
 
-2026-11-24 33 → 2026-12-23 36（+3）
+2026-11-25 34 → 2026-12-24 36（+2）
 
 
 ---

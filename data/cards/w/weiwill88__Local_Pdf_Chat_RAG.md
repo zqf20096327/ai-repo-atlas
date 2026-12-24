@@ -1,6 +1,6 @@
 # weiwill88/Local_Pdf_Chat_RAG
 
-⭐ 962 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/weiwill88/Local_Pdf_Chat_RAG) · [官网](https://github.com/weiwill88/Local_Pdf_Chat_RAG#readme) · 个人维护 · 中文 README
+⭐ 963 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/weiwill88/Local_Pdf_Chat_RAG) · [官网](https://github.com/weiwill88/Local_Pdf_Chat_RAG#readme) · 个人维护 · 中文 README
 
 **本地 PDF 问答的 RAG 参考实现：混合检索+重排+双接口**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weiwill88/Local_Pdf_Chat_RAG 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-24"]
     y-axis "stars" 960 --> 965
-    line [964, 962, 963, 962, 961, 962, 962]
+    line [964, 962, 963, 962, 961, 962, 963]
 ```
 
-2026-11-24 964 → 2026-12-23 962（-2）
+2026-11-25 964 → 2026-12-24 963（-1）
 
 
 ---

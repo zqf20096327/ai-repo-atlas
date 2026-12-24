@@ -45,12 +45,12 @@ IEEE Wireless Communications Letters 2024 论文 'Diffusion-Based Generative Pri
 ```mermaid
 xychart-beta
     title "benediktfesl/Diffusion_channel_est 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-24 89 → 2026-12-23 89（+0）
+2026-11-25 89 → 2026-12-24 89（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # franzmoca/ds41-gufo-extension
 
-⭐ 19 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/franzmoca/ds41-gufo-extension) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-12-06 · [GitHub](https://github.com/franzmoca/ds41-gufo-extension) · 个人维护
 
 **在单台 AMD Strix Halo 上运行 DeepSeek-V4.1-Flash 的 Gufo 扩展**
 
@@ -47,12 +47,12 @@ Gufo 源码扩展：构建进 Gufo 的 OpenAI 兼容服务器与 CLI，自带 gf
 ```mermaid
 xychart-beta
     title "franzmoca/ds41-gufo-extension 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 8 --> 20
-    line [9, 12, 14, 17, 18, 17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 8 --> 21
+    line [9, 12, 14, 17, 18, 17, 18, 19, 20]
 ```
 
-2026-11-24 9 → 2026-12-23 19（+10）
+2026-11-25 9 → 2026-12-24 20（+11）
 
 
 ---

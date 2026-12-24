@@ -1,6 +1,6 @@
 # jchristn/SharpAI
 
-⭐ 11 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jchristn/SharpAI) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jchristn/SharpAI) · 个人维护
 
 **.NET 本地推理平台：GGUF 模型服务 + Ollama/OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jchristn/SharpAI 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

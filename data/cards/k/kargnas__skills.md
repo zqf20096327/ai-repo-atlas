@@ -1,6 +1,6 @@
 # kargnas/skills
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/kargnas/skills) · [官网](https://kargn.as) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kargnas/skills) · [官网](https://kargn.as) · 个人维护
 
 **供 Claude Code/Codex/OpenCode 使用的个人 Agent 技能集合**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kargnas/skills 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-23 10（+0）
+2026-12-21 10 → 2026-12-24 10（+0）
 
 
 ---

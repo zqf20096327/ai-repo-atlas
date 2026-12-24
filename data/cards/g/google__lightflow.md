@@ -1,6 +1,6 @@
 # google/lightflow
 
-⭐ 37 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
 **面向 AI agent 的本地 DAG 工作流编译与执行引擎**
 
@@ -44,13 +44,13 @@ Python 实现的本地优先 DAG 工作流引擎，将 prose 式 SKILL.md 清单
 
 ```mermaid
 xychart-beta
-    title "google/lightflow 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 18 --> 38
-    line [19, 20, 21, 22, 25, 27, 31, 35, 37]
+    title "google/lightflow 星数(近 10 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 17 --> 41
+    line [19, 20, 21, 22, 25, 27, 31, 35, 37, 39]
 ```
 
-2026-11-24 19 → 2026-12-23 37（+18）
+2026-11-25 19 → 2026-12-24 39（+20）
 
 
 ---

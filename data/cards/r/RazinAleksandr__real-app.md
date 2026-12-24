@@ -1,6 +1,6 @@
 # RazinAleksandr/real-app
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
 **为多会话运行 Claude Code/Codex 代理的跨设备桌面协调端**
 
@@ -44,13 +44,13 @@ Real 是面向 Mac 与 Windows 的开源应用，供同时运行多个 Claude Co
 
 ```mermaid
 xychart-beta
-    title "RazinAleksandr/real-app 星数(近 10 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 43
-    line [3, 5, 6, 12, 15, 19, 21, 22, 31, 40]
+    title "RazinAleksandr/real-app 星数(近 11 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 45
+    line [3, 5, 6, 12, 15, 19, 21, 22, 31, 40, 42]
 ```
 
-2026-12-09 3 → 2026-12-23 40（+37）
+2026-12-09 3 → 2026-12-24 42（+39）
 
 
 ---

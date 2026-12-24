@@ -1,6 +1,6 @@
 # knowtific/helppuff
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/knowtific/helppuff) · [官网](https://knowtific.github.io/helppuff/) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/knowtific/helppuff) · [官网](https://knowtific.github.io/helppuff/) · 组织维护
 
 **部署在自有 Cloudflare 账号上的网站 AI 聊天助手与 CRM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "knowtific/helppuff 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-18", "2026-12-24"]
     y-axis "stars" 15 --> 20
     line [16, 18, 19, 19]
 ```
 
-2026-11-24 16 → 2026-12-23 19（+3）
+2026-11-25 16 → 2026-12-24 19（+3）
 
 
 ---

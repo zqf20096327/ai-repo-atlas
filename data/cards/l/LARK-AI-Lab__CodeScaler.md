@@ -1,6 +1,6 @@
 # LARK-AI-Lab/CodeScaler
 
-⭐ 51 · Python · 推送 2026-09-27 · [GitHub](https://github.com/LARK-AI-Lab/CodeScaler) · [官网](https://lark-ai-lab.github.io/codescaler.github.io/) · 组织维护
+⭐ 52 · Python · 推送 2026-09-27 · [GitHub](https://github.com/LARK-AI-Lab/CodeScaler) · [官网](https://lark-ai-lab.github.io/codescaler.github.io/) · 组织维护
 
 **免执行的代码奖励模型：用于代码 LLM 的 RL 训练与测试时推理扩展**
 
@@ -45,12 +45,12 @@ NeurIPS 2026 论文的官方仓库，发布 CodeScaler 免执行奖励模型（1
 ```mermaid
 xychart-beta
     title "LARK-AI-Lab/CodeScaler 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 52（+1）
 
 
 ---

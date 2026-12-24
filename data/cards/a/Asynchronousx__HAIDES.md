@@ -1,6 +1,6 @@
 # Asynchronousx/HAIDES
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Asynchronousx/HAIDES) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Asynchronousx/HAIDES) · 个人维护
 
 **把多个 Claude Code 会话收进一个窗口管理的桌面应用**
 
@@ -40,6 +40,18 @@ HAIDES 是一个 Linux x86_64 桌面应用，将多个编码 CLI 会话集中到
 > L7: Run many coding sessions at once: see which one needs you, switch, type, and close the window without losing any.
 > L26: HAIDES puts them in one window. Each session runs your own coding CLI, unmodified, in its own terminal, and the lis
 > L196: HAIDES lists and drives the sessions of Claude Code, so Claude Code must be installed and **signed in with your ow
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Asynchronousx/HAIDES 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

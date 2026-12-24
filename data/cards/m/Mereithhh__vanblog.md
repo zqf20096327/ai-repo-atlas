@@ -1,6 +1,6 @@
 # Mereithhh/vanblog
 
-⭐ 3,582 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,579 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
 **自托管的 AI 辅助博客与无头 CMS，支持对话管理博客**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mereithhh/vanblog 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 3579 --> 3584
-    line [3582, 3583, 3580, 3581, 3582, 3582]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 3578 --> 3584
+    line [3582, 3583, 3580, 3581, 3582, 3579]
 ```
 
-2026-12-16 3,582 → 2026-12-23 3,582（+0）
+2026-12-16 3,582 → 2026-12-24 3,579（-3）
 
 
 ---

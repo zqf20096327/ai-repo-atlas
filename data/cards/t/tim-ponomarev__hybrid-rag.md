@@ -1,6 +1,6 @@
 # tim-ponomarev/hybrid-rag
 
-⭐ 10 · Python · 推送 2026-04-12 · [GitHub](https://github.com/tim-ponomarev/hybrid-rag) · 个人维护
+⭐ 11 · Python · 推送 2026-04-12 · [GitHub](https://github.com/tim-ponomarev/hybrid-rag) · 个人维护
 
 **混合检索 RAG 管线：BM25+稠密检索+重排+LLM 评估**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tim-ponomarev/hybrid-rag 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

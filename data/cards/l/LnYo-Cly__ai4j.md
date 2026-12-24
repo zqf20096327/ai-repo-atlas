@@ -1,6 +1,6 @@
 # LnYo-Cly/ai4j
 
-⭐ 444 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
+⭐ 444 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/LnYo-Cly/ai4j) · [官网](https://lnyo-cly.github.io/ai4j/) · 个人维护 · 中文 README
 
 **给 Java 开发者的统一 LLM 接入与 Agent 开发框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LnYo-Cly/ai4j 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
     y-axis "stars" 441 --> 445
     line [442, 443, 444, 444]
 ```
 
-2026-11-24 442 → 2026-12-23 444（+2）
+2026-11-25 442 → 2026-12-24 444（+2）
 
 
 ---

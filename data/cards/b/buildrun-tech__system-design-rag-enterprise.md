@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "buildrun-tech/system-design-rag-enterprise 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 19, 19]
+    title "buildrun-tech/system-design-rag-enterprise 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 16 --> 20
+    line [17, 19, 19]
 ```
 
-2026-11-24 16 → 2026-12-23 19（+3）
+2026-11-25 17 → 2026-12-24 19（+2）
 
 
 ---

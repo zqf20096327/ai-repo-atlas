@@ -1,6 +1,6 @@
 # ZedingZhang/ya-agent
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
 
 **面向 DeepSeek 的桌面与 CLI agent，以持久命名 bot 管理任务**
 
@@ -45,12 +45,12 @@ Ya 是围绕 DeepSeek 模型构建的桌面（Electron）与 CLI 双形态 agent
 ```mermaid
 xychart-beta
     title "ZedingZhang/ya-agent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

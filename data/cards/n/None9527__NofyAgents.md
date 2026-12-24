@@ -1,6 +1,6 @@
 # None9527/NofyAgents
 
-⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/None9527/NofyAgents) · 个人维护 · 中文 README
 
 **为自主 AI Agent 提供持久执行与沙箱隔离的 Rust 微内核**
 
@@ -47,12 +47,12 @@ Nofy 定位为 Agent-Native OS 的种子：用户态 Rust 微内核包含持久�
 ```mermaid
 xychart-beta
     title "None9527/NofyAgents 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-24 39 → 2026-12-23 39（+0）
+2026-11-25 39 → 2026-12-24 39（+0）
 
 
 ---

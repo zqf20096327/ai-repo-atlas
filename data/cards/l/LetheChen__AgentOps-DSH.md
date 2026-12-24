@@ -1,6 +1,6 @@
 # LetheChen/AgentOps-DSH
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/LetheChen/AgentOps-DSH) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LetheChen/AgentOps-DSH) · 个人维护 · 中文 README
 
 **面向企业的多智能体办公调度与治理工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LetheChen/AgentOps-DSH 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-10 5 → 2026-12-23 5（+0）
+2026-12-10 5 → 2026-12-24 5（+0）
 
 
 ---

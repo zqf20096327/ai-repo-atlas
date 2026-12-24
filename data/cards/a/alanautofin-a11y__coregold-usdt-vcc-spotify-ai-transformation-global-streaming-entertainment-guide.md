@@ -1,6 +1,6 @@
 # alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide
 
-⭐ 91 · 推送 2026-12-10 · [GitHub](https://github.com/alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 93 · 推送 2026-12-10 · [GitHub](https://github.com/alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海外流媒体与 AI 音频工具订阅者的虚拟卡使用指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 20 --> 97
-    line [26, 34, 59, 61, 77, 86, 91]
+    title "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 20 --> 99
+    line [26, 34, 59, 61, 77, 86, 91, 93]
 ```
 
-2026-12-13 26 → 2026-12-23 91（+65）
+2026-12-13 26 → 2026-12-24 93（+67）
 
 
 ---

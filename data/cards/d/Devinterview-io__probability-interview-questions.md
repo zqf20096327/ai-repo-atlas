@@ -45,12 +45,12 @@ Devinterview.io 维护的概率面试问答集合，收录 45 道概率常见面
 ```mermaid
 xychart-beta
     title "Devinterview-io/probability-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

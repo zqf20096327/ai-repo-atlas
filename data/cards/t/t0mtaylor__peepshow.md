@@ -1,6 +1,6 @@
 # t0mtaylor/peepshow
 
-⭐ 73 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
+⭐ 74 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/t0mtaylor/peepshow) · 个人维护
 
 **把视频/动图抽取为帧+转录，供 LLM CLI '观看'**
 
@@ -46,12 +46,12 @@ peepshow 是一个 Node CLI（npm 安装，要求 Node ≥22），将视频、GI
 ```mermaid
 xychart-beta
     title "t0mtaylor/peepshow 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 69 --> 74
-    line [70, 72, 73, 73]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 69 --> 75
+    line [70, 72, 73, 74]
 ```
 
-2026-11-24 70 → 2026-12-23 73（+3）
+2026-11-25 70 → 2026-12-24 74（+4）
 
 
 ---

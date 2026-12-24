@@ -1,6 +1,6 @@
 # ikermoel/open-alternative-jev
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/ikermoel/open-alternative-jev) · [官网](https://huggingface.co/spaces/IkerMoel/open-alternative-jev) · 个人维护
+⭐ 81 · Python · Apache-2.0 · 推送 2026-09-25 · [GitHub](https://github.com/ikermoel/open-alternative-jev) · [官网](https://huggingface.co/spaces/IkerMoel/open-alternative-jev) · 个人维护
 
 **开源库：让任意开源权重 LLM 一次前向输出类型化、校准的决策**
 
@@ -46,12 +46,12 @@ Python 包 `open-alternative-jev`（导入名 so1），实现 TypeSafe Jev 所�
 ```mermaid
 xychart-beta
     title "ikermoel/open-alternative-jev 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 81 --> 84
-    line [82, 83, 83]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 80 --> 84
+    line [82, 83, 81]
 ```
 
-2026-11-24 82 → 2026-12-23 83（+1）
+2026-11-25 82 → 2026-12-24 81（-1）
 
 
 ---

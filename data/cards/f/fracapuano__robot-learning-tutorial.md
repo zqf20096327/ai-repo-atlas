@@ -1,6 +1,6 @@
 # fracapuano/robot-learning-tutorial
 
-⭐ 615 · TeX · NOASSERTION · 推送 2026-04-09 · [GitHub](https://github.com/fracapuano/robot-learning-tutorial) · [官网](http://arxiv.org/abs/2510.12403) · 个人维护
+⭐ 616 · TeX · NOASSERTION · 推送 2026-04-09 · [GitHub](https://github.com/fracapuano/robot-learning-tutorial) · [官网](http://arxiv.org/abs/2510.12403) · 个人维护
 
 **机器人学习教程源码仓库，基于 lerobot 提供实践示例**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "fracapuano/robot-learning-tutorial 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 609 --> 616
-    line [610, 611, 612, 613, 612, 613, 614, 615, 615]
+    title "fracapuano/robot-learning-tutorial 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 610 --> 617
+    line [611, 612, 613, 612, 613, 614, 615, 616]
 ```
 
-2026-11-24 610 → 2026-12-23 615（+5）
+2026-11-25 611 → 2026-12-24 616（+5）
 
 
 ---

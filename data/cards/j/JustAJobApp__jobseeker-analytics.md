@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JustAJobApp/jobseeker-analytics 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-18", "2026-12-23"]
+    title "JustAJobApp/jobseeker-analytics 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 206 --> 209
-    line [208, 207, 208, 208]
+    line [207, 208, 208]
 ```
 
-2026-11-24 208 → 2026-12-23 208（+0）
+2026-11-25 207 → 2026-12-24 208（+1）
 
 
 ---

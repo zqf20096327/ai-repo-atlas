@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "octrow/ollama-rename-files 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    title "octrow/ollama-rename-files 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
 ```
 
-2026-11-24 47 → 2026-12-23 48（+1）
+2026-11-25 48 → 2026-12-24 48（+0）
 
 
 ---

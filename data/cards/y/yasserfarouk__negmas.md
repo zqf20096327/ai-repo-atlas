@@ -1,6 +1,6 @@
 # yasserfarouk/negmas
 
-⭐ 104 · Jupyter Notebook · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/yasserfarouk/negmas) · 个人维护
+⭐ 104 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yasserfarouk/negmas) · 个人维护
 
 **构建自主谈判智能体的 Python 库，支持多边谈判与仿真**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yasserfarouk/negmas 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-24 104 → 2026-12-23 104（+0）
+2026-11-25 104 → 2026-12-24 104（+0）
 
 
 ---

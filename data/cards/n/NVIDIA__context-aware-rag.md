@@ -1,6 +1,6 @@
 # NVIDIA/context-aware-rag
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/NVIDIA/context-aware-rag) · 组织维护
+⭐ 96 · Python · Apache-2.0 · 推送 2026-10-20 · [GitHub](https://github.com/NVIDIA/context-aware-rag) · 组织维护
 
 **NVIDIA 的 RAG 管道库：数据摄取、检索与知识图谱构建**
 
@@ -46,12 +46,12 @@ Context Aware RAG（CA-RAG）是 NVIDIA 维护的库，面向已有数据处理�
 ```mermaid
 xychart-beta
     title "NVIDIA/context-aware-rag 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 93 --> 97
+    line [94, 95, 96]
 ```
 
-2026-11-24 94 → 2026-12-23 95（+1）
+2026-11-25 94 → 2026-12-24 96（+2）
 
 
 ---

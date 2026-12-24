@@ -1,6 +1,6 @@
 # SekiyoKana/minimax-studio-webui
 
-⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SekiyoKana/minimax-studio-webui) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SekiyoKana/minimax-studio-webui) · 个人维护 · 中文 README
 
 **MiniMax H3 视频/音频生成的统一网页与 API 控制服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SekiyoKana/minimax-studio-webui 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    line [12, 13, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

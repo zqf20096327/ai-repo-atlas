@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yudaprasetya007/routeVSCODE 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "yudaprasetya007/routeVSCODE 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 166 --> 173
-    line [172, 167]
+    line [172, 167, 167]
 ```
 
-2026-11-24 172 → 2026-12-23 167（-5）
+2026-11-25 172 → 2026-12-24 167（-5）
 
 
 ---

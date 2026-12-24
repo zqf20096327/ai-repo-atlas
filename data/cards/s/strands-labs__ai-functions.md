@@ -1,6 +1,6 @@
 # strands-labs/ai-functions
 
-⭐ 357 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/strands-labs/ai-functions) · [官网](https://strandsagents.com) · 组织维护
+⭐ 358 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/strands-labs/ai-functions) · [官网](https://strandsagents.com) · 组织维护
 
 **供 Python 开发者用 AI agent 执行函数并验证结果的库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "strands-labs/ai-functions 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-14", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 351 --> 358
-    line [352, 353, 354, 355, 357]
+    title "strands-labs/ai-functions 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-14", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 351 --> 359
+    line [352, 353, 354, 355, 357, 358]
 ```
 
-2026-11-24 352 → 2026-12-23 357（+5）
+2026-11-25 352 → 2026-12-24 358（+6）
 
 
 ---

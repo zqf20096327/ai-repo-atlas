@@ -39,6 +39,18 @@ IEEE TGRS'22 论文《An Empirical Study of Remote Sensing Pretraining》的官�
 > L60: This repository contains codes, models and test results for the paper "An Empirical Study of Remote Sensing Pretrai
 > L62: The aerial images are usually obtained by a camera in a birdview perspective lying on the planes or satellites, per
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViTAE-Transformer/RSP 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 158 --> 160
+    line [159, 159]
+```
+
+2026-12-23 159 → 2026-12-24 159（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0f7b26332633` · [字段定义](../../DATASET.md)*

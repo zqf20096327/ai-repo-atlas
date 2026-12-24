@@ -1,6 +1,6 @@
 # qdrant/rust-client
 
-⭐ 425 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/qdrant/rust-client) · [官网](https://crates.io/crates/qdrant-client) · 组织维护
+⭐ 425 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/qdrant/rust-client) · [官网](https://crates.io/crates/qdrant-client) · 组织维护
 
 **Qdrant 向量数据库的 Rust 客户端库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qdrant/rust-client 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 421 --> 429
-    line [422, 423, 424, 425, 426, 427, 428, 427, 425, 425]
+    title "qdrant/rust-client 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 422 --> 429
+    line [423, 424, 425, 426, 427, 428, 427, 425, 425]
 ```
 
-2026-11-24 422 → 2026-12-23 425（+3）
+2026-11-25 423 → 2026-12-24 425（+2）
 
 
 ---

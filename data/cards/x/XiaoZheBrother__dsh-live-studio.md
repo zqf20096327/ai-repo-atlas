@@ -1,6 +1,6 @@
 # XiaoZheBrother/dsh-live-studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/XiaoZheBrother/dsh-live-studio) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **让 AI Agent 成为 B 站虚拟主播的 DSH 插件**
 
@@ -11,7 +11,7 @@ DeepSeek Harness (DSH) 的虚拟主播插件：接收 B 站直播弹幕并合并
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

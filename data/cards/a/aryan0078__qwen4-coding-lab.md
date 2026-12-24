@@ -1,6 +1,6 @@
 # aryan0078/qwen4-coding-lab
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
 
 **Qwen4 编码能力实验框架：在消费级硬件上做验证式修复与评测**
 
@@ -40,6 +40,18 @@
 > L11: **Make Qwen4-35B-A3B-Unbound solve unfamiliar coding tasks more reliably on consumer hardware, then measure how clo
 > L39: The public **core-v2** suite checks 18 generated Python functions against 189 cases. It is a small development suit
 > L102: Compare one submitted solution per task using fixed tools, context, token and time limits. Score each track separa
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aryan0078/qwen4-coding-lab 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-23 3 → 2026-12-24 6（+3）
 
 
 ---

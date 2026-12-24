@@ -1,6 +1,6 @@
 # judahpaul16/gpt-home
 
-⭐ 654 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
+⭐ 654 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
 
 **树莓派上的自托管语音家居助手，替代商业智能音箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "judahpaul16/gpt-home 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 653 --> 655
     line [654, 654]
 ```
 
-2026-11-24 654 → 2026-12-23 654（+0）
+2026-11-25 654 → 2026-12-24 654（+0）
 
 
 ---

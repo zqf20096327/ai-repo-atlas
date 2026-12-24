@@ -1,6 +1,6 @@
 # taskade/taskade
 
-⭐ 74 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
+⭐ 74 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
 **AI 工作区平台 Taskade 的公开文档与应用套件仓库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "taskade/taskade 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-24"]
     y-axis "stars" 70 --> 75
     line [71, 72, 73, 71, 72, 73, 74, 74]
 ```
 
-2026-11-24 71 → 2026-12-23 74（+3）
+2026-11-25 71 → 2026-12-24 74（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # gesta-run/subpool
 
-⭐ 119 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护 · 中文 README
+⭐ 118 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gesta-run/subpool) · 组织维护 · 中文 README
 
 **给团队自托管的 AI 订阅额度池化与治理控制面**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gesta-run/subpool 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 116 --> 120
-    line [117, 118, 119, 118, 119, 119]
+    title "gesta-run/subpool 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 117 --> 120
+    line [118, 119, 118, 119, 118]
 ```
 
-2026-11-24 117 → 2026-12-23 119（+2）
+2026-11-25 118 → 2026-12-24 118（+0）
 
 
 ---

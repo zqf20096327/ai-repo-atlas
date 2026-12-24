@@ -1,6 +1,6 @@
 # S2thend/cursor-history
 
-⭐ 153 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/S2thend/cursor-history) · [官网](https://www.npmjs.com/package/cursor-history) · 个人维护
+⭐ 154 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/S2thend/cursor-history) · [官网](https://www.npmjs.com/package/cursor-history) · 个人维护
 
 **为 Cursor 用户提供聊天历史的搜索、导出、备份与迁移 CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "S2thend/cursor-history 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21", "2026-12-23"]
+    title "S2thend/cursor-history 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-21", "2026-12-24"]
     y-axis "stars" 151 --> 159
-    line [155, 154, 155, 156, 157, 158, 152, 153, 153]
+    line [154, 155, 156, 157, 158, 152, 153, 154]
 ```
 
-2026-11-24 155 → 2026-12-23 153（-2）
+2026-11-25 154 → 2026-12-24 154（+0）
 
 
 ---

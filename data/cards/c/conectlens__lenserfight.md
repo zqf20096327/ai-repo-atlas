@@ -47,12 +47,12 @@ LenserFight 是开源的提示词管理与 AI 工作流自动化平台：将 pro
 ```mermaid
 xychart-beta
     title "conectlens/lenserfight 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

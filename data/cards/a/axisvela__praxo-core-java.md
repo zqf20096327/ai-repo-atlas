@@ -1,6 +1,6 @@
 # axisvela/praxo-core-java
 
-⭐ 6 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axisvela/praxo-core-java) · [官网](https://axisvela.github.io/praxo-core/languages/java/) · 组织维护
+⭐ 9 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-java) · [官网](https://axisvela.github.io/praxo-core/languages/java/) · 组织维护
 
 **可嵌入 Java 应用的 AI Agent 框架实现**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 契约的 Java 实现，以 Maven 包（com.axisvela:praxo-core）发
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-java 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 3 --> 7
-    line [4, 6, 6]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 9]
 ```
 
-2026-11-24 4 → 2026-12-23 6（+2）
+2026-11-25 4 → 2026-12-24 9（+5）
 
 
 ---

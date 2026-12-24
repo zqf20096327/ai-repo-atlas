@@ -1,6 +1,6 @@
 # ProjectDMX/BigRabbit
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
+⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ProjectDMX/BigRabbit) · [官网](https://projectdmx.github.io/) · 组织维护 · 中文 README
 
 **单消费级 GPU 并行运行多 AI Agent 的本地推理引擎**
 
@@ -45,13 +45,13 @@ BigRabbit 是面向 Linux x86-64 与 NVIDIA GPU 的本地 LLM 推理引擎，支
 
 ```mermaid
 xychart-beta
-    title "ProjectDMX/BigRabbit 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 19 --> 33
-    line [20, 32]
+    title "ProjectDMX/BigRabbit 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 19 --> 34
+    line [20, 32, 33]
 ```
 
-2026-12-21 20 → 2026-12-23 32（+12）
+2026-12-21 20 → 2026-12-24 33（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # burgonet-eu/gateway
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/burgonet-eu/gateway) · [官网](https://burgonet.eu) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/burgonet-eu/gateway) · [官网](https://burgonet.eu) · 个人维护
 
 **企业 LLM 网关：统一入口管理模型访问与合规控制**
 
@@ -40,6 +40,18 @@ Rust 实现的企业级 LLM 网关，作为员工与项目访问云端模型或�
 > L3: **AI enterprise gateway** implemented in Rust 🦀 that provides secure access to LLM and compliance controls for AI sy
 > L7: cloud based LLM providers or self-hosted models via that single entrypoint, it can be seen as a reverse firewall.
 > L14: - 🔀 **Unified API**: All the providers behind one OpenAI-compatible API, with streaming
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "burgonet-eu/gateway 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-23 12 → 2026-12-24 12（+0）
 
 
 ---

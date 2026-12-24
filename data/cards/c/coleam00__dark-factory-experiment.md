@@ -1,6 +1,6 @@
 # coleam00/dark-factory-experiment
 
-⭐ 179 · Python · 推送 2026-08-14 · [GitHub](https://github.com/coleam00/dark-factory-experiment) · [官网](https://chat.dynamous.ai) · 个人维护
+⭐ 178 · Python · 推送 2026-08-14 · [GitHub](https://github.com/coleam00/dark-factory-experiment) · [官网](https://chat.dynamous.ai) · 个人维护
 
 **AI 自主开发维护的 YouTube RAG 聊天应用与自主工作流实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "coleam00/dark-factory-experiment 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 175 --> 180
-    line [176, 177, 176, 178, 179, 179]
+    line [176, 177, 176, 178, 179, 178]
 ```
 
-2026-11-24 176 → 2026-12-23 179（+3）
+2026-11-25 176 → 2026-12-24 178（+2）
 
 
 ---

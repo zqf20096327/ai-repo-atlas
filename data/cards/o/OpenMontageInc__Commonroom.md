@@ -1,6 +1,6 @@
 # OpenMontageInc/Commonroom
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OpenMontageInc/Commonroom) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/OpenMontageInc/Commonroom) · 组织维护
 
 **让用户与多个 AI 编码代理共享同一工作区的桌面工具**
 
@@ -46,12 +46,12 @@ Commonroom 是一个 Electron 桌面应用，为每个项目文件夹提供一�
 ```mermaid
 xychart-beta
     title "OpenMontageInc/Commonroom 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-23"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 9, 9]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-24"]
+    y-axis "stars" 5 --> 11
+    line [6, 7, 9, 10]
 ```
 
-2026-11-28 6 → 2026-12-23 9（+3）
+2026-11-28 6 → 2026-12-24 10（+4）
 
 
 ---

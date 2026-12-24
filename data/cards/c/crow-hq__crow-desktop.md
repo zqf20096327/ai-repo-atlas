@@ -1,6 +1,6 @@
 # crow-hq/crow-desktop
 
-⭐ 19 · 推送 2026-11-14 · [GitHub](https://github.com/crow-hq/crow-desktop) · 组织维护
+⭐ 19 · 推送 2026-11-14 · [GitHub](https://github.com/crow-hq/crow-desktop) · [官网](https://crowllmwiki.com/) · 组织维护
 
 **把本地文档变成可对话的 Markdown 知识库的桌面应用**
 
@@ -47,12 +47,12 @@ Crow 是一款跨平台桌面应用，扫描用户指定文件夹中的 PDF、Wo
 ```mermaid
 xychart-beta
     title "crow-hq/crow-desktop 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

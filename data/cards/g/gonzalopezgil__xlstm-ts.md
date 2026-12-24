@@ -1,6 +1,6 @@
 # gonzalopezgil/xlstm-ts
 
-⭐ 47 · Jupyter Notebook · MIT · 推送 2026-05-02 · [GitHub](https://github.com/gonzalopezgil/xlstm-ts) · 组织维护
+⭐ 48 · Jupyter Notebook · MIT · 推送 2026-05-02 · [GitHub](https://github.com/gonzalopezgil/xlstm-ts) · 组织维护
 
 **面向时间序列预测（含股市趋势）的 xLSTM-TS 模型实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gonzalopezgil/xlstm-ts 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-24 47 → 2026-12-23 47（+0）
+2026-11-25 47 → 2026-12-24 48（+1）
 
 
 ---

@@ -40,6 +40,18 @@ LLM-SMDX 是用 C 实现的本地 LLM 推理运行时，支持 GGUF 与 .mtmd �
 > L35: LLM-SMDX 是一个用 C 实现的本地推理运行时
 > L38: OpenGL Vulkan OpenGL ES CUDA 为可选后端
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qingcaimaomao/LLM-SMDX 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-23 5 → 2026-12-24 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `798988a9b858` · [字段定义](../../DATASET.md)*

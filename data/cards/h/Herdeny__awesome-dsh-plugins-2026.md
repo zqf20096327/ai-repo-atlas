@@ -1,6 +1,6 @@
 # Herdeny/awesome-dsh-plugins-2026
 
-⭐ 12 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2026) · 组织维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2026) · 组织维护 · 中文 README
 
 **面向中文开发者的 DSH 插件/Skill/客户端策展目录（358 项）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Herdeny/awesome-dsh-plugins-2026 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-13", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-05", "2026-12-13", "2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-12-05 10 → 2026-12-23 12（+2）
+2026-12-05 10 → 2026-12-24 12（+2）
 
 
 ---

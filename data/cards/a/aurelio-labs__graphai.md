@@ -1,6 +1,6 @@
 # aurelio-labs/graphai
 
-⭐ 24 · Python · 推送 2026-09-11 · [GitHub](https://github.com/aurelio-labs/graphai) · [官网](https://pypi.org/project/graphai-lib/) · 组织维护
+⭐ 24 · Python · 推送 2026-12-23 · [GitHub](https://github.com/aurelio-labs/graphai) · [官网](https://pypi.org/project/graphai-lib/) · 组织维护
 
 **面向 AI 工程师的极简异步图式 Agent 框架**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "aurelio-labs/graphai 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

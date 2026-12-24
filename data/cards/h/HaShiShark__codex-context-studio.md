@@ -1,6 +1,6 @@
 # HaShiShark/codex-context-studio
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/HaShiShark/codex-context-studio) · 个人维护 · 中文 README
+⭐ 38 · Python · GPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/HaShiShark/codex-context-studio) · 个人维护 · 中文 README
 
 **Codex 上下文可视化管理面板：查看、编辑与压缩上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HaShiShark/codex-context-studio 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-24"]
     y-axis "stars" 37 --> 41
-    line [40, 39, 38, 39, 39]
+    line [40, 39, 38, 39, 38]
 ```
 
-2026-11-24 40 → 2026-12-23 39（-1）
+2026-11-25 40 → 2026-12-24 38（-2）
 
 
 ---

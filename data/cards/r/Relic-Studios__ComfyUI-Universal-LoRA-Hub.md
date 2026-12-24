@@ -1,6 +1,6 @@
 # Relic-Studios/ComfyUI-Universal-LoRA-Hub
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/Relic-Studios/ComfyUI-Universal-LoRA-Hub) · 组织维护
 
 **ComfyUI 多 LoRA 编排自定义节点：免接线堆叠与过滤**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Relic-Studios/ComfyUI-Universal-LoRA-Hub 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 11 --> 22
-    line [12, 13, 16, 17, 20, 21, 21]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 11 --> 23
+    line [12, 13, 16, 17, 20, 21, 22]
 ```
 
-2026-12-13 12 → 2026-12-23 21（+9）
+2026-12-13 12 → 2026-12-24 22（+10）
 
 
 ---

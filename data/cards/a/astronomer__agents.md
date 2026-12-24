@@ -1,6 +1,6 @@
 # astronomer/agents
 
-⭐ 470 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/astronomer/agents) · [官网](https://astronomer.io) · 组织维护
+⭐ 471 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/astronomer/agents) · [官网](https://astronomer.io) · 组织维护
 
 **面向数据工程师的 Airflow AI agent 工具集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "astronomer/agents 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 462 --> 471
-    line [463, 464, 465, 466, 467, 468, 469, 470, 470]
+    title "astronomer/agents 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-04", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 463 --> 472
+    line [464, 465, 466, 467, 468, 469, 470, 471]
 ```
 
-2026-11-24 463 → 2026-12-23 470（+7）
+2026-11-25 464 → 2026-12-24 471（+7）
 
 
 ---

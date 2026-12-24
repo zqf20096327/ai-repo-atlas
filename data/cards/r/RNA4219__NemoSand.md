@@ -1,6 +1,6 @@
 # RNA4219/NemoSand
 
-⭐ 125 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/RNA4219/NemoSand) · 个人维护
+⭐ 207 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/RNA4219/NemoSand) · 个人维护
 
 **为本地 LLM 推理提供跨模型条件记忆嫁接的 Python 工具库**
 
@@ -45,13 +45,13 @@ NemoSand 提供将预训练的 Engram 条件记忆查找表从捐赠模型嫁接
 
 ```mermaid
 xychart-beta
-    title "RNA4219/NemoSand 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 95 --> 127
-    line [97, 125]
+    title "RNA4219/NemoSand 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 86 --> 218
+    line [97, 125, 207]
 ```
 
-2026-12-21 97 → 2026-12-23 125（+28）
+2026-12-21 97 → 2026-12-24 207（+110）
 
 
 ---

@@ -1,6 +1,6 @@
 # LSP-Game-Studio/dream-engine
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LSP-Game-Studio/dream-engine) · 个人维护 · 中文 README
+⭐ 6 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LSP-Game-Studio/dream-engine) · 个人维护 · 中文 README
 
 **供 AI 编码代理驱动的 WebGPU 风格化 3D 网页游戏工具箱**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 WebGPU 工具箱，用于风格化 3D 网页游戏，设计
 ```mermaid
 xychart-beta
     title "LSP-Game-Studio/dream-engine 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-14", "2026-12-24"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
 ```
 
-2026-12-14 4 → 2026-12-23 4（+0）
+2026-12-14 4 → 2026-12-24 6（+2）
 
 
 ---

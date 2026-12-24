@@ -1,6 +1,6 @@
 # SnowSky1/universal-imagegen-agent
 
-⭐ 233 · Python · Apache-2.0 · 推送 2026-10-11 · [GitHub](https://github.com/SnowSky1/universal-imagegen-agent) · 个人维护 · 中文 README
+⭐ 233 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SnowSky1/universal-imagegen-agent) · [官网](https://snowsky1.github.io/open-source/#imagegen) · 个人维护 · 中文 README
 
 **给任意智能体的生图 CLI/skill：复用 Codex 提示词工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SnowSky1/universal-imagegen-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 232 --> 234
     line [233, 233]
 ```
 
-2026-11-24 233 → 2026-12-23 233（+0）
+2026-11-25 233 → 2026-12-24 233（+0）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: A from-scratch, reproducible PyTorch implementation of an **88.1M-parameter decoder-only Transformer** (`RoPE`, `GQA
 > L7: Live SSE streaming inference on CPU (`bfloat16`, lean `169 MB` checkpoint) showing preset execution, real-time token
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ronitkapar/nano-forge 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-23 5 → 2026-12-24 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f1364182266e` · [字段定义](../../DATASET.md)*

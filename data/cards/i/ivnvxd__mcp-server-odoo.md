@@ -1,6 +1,6 @@
 # ivnvxd/mcp-server-odoo
 
-⭐ 425 · Python · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ivnvxd/mcp-server-odoo) · 个人维护
+⭐ 424 · Python · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ivnvxd/mcp-server-odoo) · 个人维护
 
 **让 AI 助手通过 MCP 安全读写 Odoo ERP 数据的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivnvxd/mcp-server-odoo 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 418 --> 426
-    line [419, 420, 421, 422, 423, 424, 425, 425]
+    title "ivnvxd/mcp-server-odoo 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 419 --> 426
+    line [420, 421, 422, 423, 424, 425, 424]
 ```
 
-2026-11-24 419 → 2026-12-23 425（+6）
+2026-11-25 420 → 2026-12-24 424（+4）
 
 
 ---

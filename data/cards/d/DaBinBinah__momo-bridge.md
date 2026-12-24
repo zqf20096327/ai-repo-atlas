@@ -45,13 +45,13 @@ hey-momo 的非官方反代插件，通过 Momo 网页端接口把用户的 Momo
 
 ```mermaid
 xychart-beta
-    title "DaBinBinah/momo-bridge 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "DaBinBinah/momo-bridge 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 6
-    line [3, 5]
+    line [3, 5, 5]
 ```
 
-2026-12-21 3 → 2026-12-23 5（+2）
+2026-12-21 3 → 2026-12-24 5（+2）
 
 
 ---

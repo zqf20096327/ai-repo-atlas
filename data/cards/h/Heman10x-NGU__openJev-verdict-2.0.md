@@ -1,6 +1,6 @@
 # Heman10x-NGU/openJev-verdict-2.0
 
-⭐ 307 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Heman10x-NGU/openJev-verdict-2.0) · [官网](https://heman10x-ngu.github.io/openJev-verdict-2.0/) · 个人维护
+⭐ 306 · Python · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/Heman10x-NGU/openJev-verdict-2.0) · [官网](https://heman10x-ngu.github.io/openJev-verdict-2.0/) · 个人维护
 
 **149.6M 非自回归类型化决策模型：给确定性代码提供分类判定**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Heman10x-NGU/openJev-verdict-2.0 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-15", "2026-12-24"]
     y-axis "stars" 303 --> 308
-    line [305, 304, 306, 307, 307]
+    line [305, 304, 306, 307, 306]
 ```
 
-2026-11-24 305 → 2026-12-23 307（+2）
+2026-11-25 305 → 2026-12-24 306（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # snomiao/agent-yes
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/snomiao/agent-yes) · [官网](https://agent-yes.com) · 个人维护
 
 **驱动多个 agent CLI 的元层工具：自动应答、监督与协调**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snomiao/agent-yes 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-24 32 → 2026-12-23 34（+2）
+2026-11-25 32 → 2026-12-24 35（+3）
 
 
 ---

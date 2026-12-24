@@ -1,6 +1,6 @@
 # YellowDuckStudio/deferred-topk
 
-⭐ 20 · Metal · MIT · 推送 2026-12-18 · [GitHub](https://github.com/YellowDuckStudio/deferred-topk) · 个人维护
+⭐ 19 · Metal · MIT · 推送 2026-12-18 · [GitHub](https://github.com/YellowDuckStudio/deferred-topk) · 个人维护
 
 **面向 Apple silicon 的 Gemma 3 270M 延迟验证批量解码器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "YellowDuckStudio/deferred-topk 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-12-21 20 → 2026-12-23 20（+0）
+2026-12-21 20 → 2026-12-24 19（-1）
 
 
 ---

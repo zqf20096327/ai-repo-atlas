@@ -1,6 +1,6 @@
 # stoyan-stoyanov/openbotpolice
 
-⭐ 9 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/stoyan-stoyanov/openbotpolice) · [官网](https://openbotpolice.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/stoyan-stoyanov/openbotpolice) · [官网](https://openbotpolice.com) · 个人维护
 
 **后台监控 Claude Code/Codex 的桌面应用：提醒 agent 违规行为**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "stoyan-stoyanov/openbotpolice 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 7 --> 10
-    line [8, 9, 9]
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10]
 ```
 
-2026-12-14 8 → 2026-12-23 9（+1）
+2026-12-14 8 → 2026-12-24 10（+2）
 
 
 ---

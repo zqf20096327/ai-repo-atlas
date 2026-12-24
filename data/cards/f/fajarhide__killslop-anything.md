@@ -41,6 +41,18 @@
 > L16: Every finding names the line, the rule, and the exact phrase. Rewriting is left to the coding agent you already use
 > L108: - **Pack selection**: git messages get `commit`; UI files (`.css`, `.scss`, `.html`, `.vue`, `.svelte`, `.astro`) 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fajarhide/killslop-anything 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d2c253d74b3a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide
 
-⭐ 92 · 推送 2026-12-07 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 93 · 推送 2026-12-07 · [GitHub](https://github.com/jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向企业的海外虚拟卡开卡充值操作指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 100
-    line [6, 30, 44, 66, 74, 77, 81, 87, 92]
+    title "jemimahimaikop/coregold-usdt-vcc-miit-213-industry-standards-ai-model-management-finops-guide 星数(近 10 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 101
+    line [6, 30, 44, 66, 74, 77, 81, 87, 92, 93]
 ```
 
-2026-12-09 6 → 2026-12-23 92（+86）
+2026-12-09 6 → 2026-12-24 93（+87）
 
 
 ---

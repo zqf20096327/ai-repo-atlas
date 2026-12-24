@@ -1,6 +1,6 @@
 # microsoft/SharePoint-Embedded-MCP-Server
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/SharePoint-Embedded-MCP-Server) · 组织维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/SharePoint-Embedded-MCP-Server) · 组织维护
 
 **微软官方的 SharePoint Embedded MCP 服务器：让 AI 客户端管理 SPE 资源**
 
@@ -46,12 +46,12 @@ Microsoft 维护的 Model Context Protocol 服务器，以 stdio 方式经 npx �
 ```mermaid
 xychart-beta
     title "microsoft/SharePoint-Embedded-MCP-Server 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-19", "2026-12-24"]
     y-axis "stars" 13 --> 17
     line [14, 15, 16, 16]
 ```
 
-2026-11-24 14 → 2026-12-23 16（+2）
+2026-11-25 14 → 2026-12-24 16（+2）
 
 
 ---

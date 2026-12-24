@@ -1,6 +1,6 @@
 # video-db/videodb-cookbook
 
-⭐ 37 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/video-db/videodb-cookbook) · [官网](https://docs.videodb.io/build-with-videodb-35) · 组织维护
+⭐ 38 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/video-db/videodb-cookbook) · [官网](https://docs.videodb.io/build-with-videodb-35) · 组织维护
 
 **VideoDB SDK 的示例与教程合集，面向 AI 应用开发者**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "video-db/videodb-cookbook 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-24 37 → 2026-12-23 37（+0）
+2026-11-25 37 → 2026-12-24 38（+1）
 
 
 ---

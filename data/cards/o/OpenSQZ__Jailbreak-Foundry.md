@@ -1,6 +1,6 @@
 # OpenSQZ/Jailbreak-Foundry
 
-⭐ 176 · Python · 推送 2026-11-11 · [GitHub](https://github.com/OpenSQZ/Jailbreak-Foundry) · 组织维护 · 中文 README
+⭐ 177 · Python · 推送 2026-11-11 · [GitHub](https://github.com/OpenSQZ/Jailbreak-Foundry) · 组织维护 · 中文 README
 
 **把越狱研究论文转成可运行攻击模块并统一评测的系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenSQZ/Jailbreak-Foundry 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 175 --> 177
-    line [176, 176]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 175 --> 178
+    line [176, 177]
 ```
 
-2026-11-24 176 → 2026-12-23 176（+0）
+2026-11-25 176 → 2026-12-24 177（+1）
 
 
 ---

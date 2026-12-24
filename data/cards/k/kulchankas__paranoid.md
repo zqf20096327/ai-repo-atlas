@@ -1,6 +1,6 @@
 # kulchankas/paranoid
 
-⭐ 49 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kulchankas/paranoid) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/kulchankas/paranoid) · 个人维护
 
 **AI 编程 agent 的安全技能：对本地运行的应用做渗透测试并修复**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kulchankas/paranoid 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-15", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 47 --> 50
-    line [48, 49, 48, 49, 49]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-15", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 47 --> 51
+    line [48, 49, 48, 49, 50]
 ```
 
-2026-11-24 48 → 2026-12-23 49（+1）
+2026-11-25 48 → 2026-12-24 50（+2）
 
 
 ---

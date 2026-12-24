@@ -1,6 +1,6 @@
 # Mindola-ai/awesome-second-brain
 
-⭐ 14 · CC0-1.0 · 推送 2026-09-18 · [GitHub](https://github.com/Mindola-ai/awesome-second-brain) · [官网](https://mindola.ai) · 组织维护
+⭐ 15 · CC0-1.0 · 推送 2026-09-18 · [GitHub](https://github.com/Mindola-ai/awesome-second-brain) · [官网](https://mindola.ai) · 组织维护
 
 **构建第二大脑的工具与资源中立清单（笔记/PKM/个人 AI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mindola-ai/awesome-second-brain 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 15（+3）
 
 
 ---

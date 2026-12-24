@@ -1,6 +1,6 @@
 # IHUI-INF-AI/IHUI-AI
 
-⭐ 33 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/IHUI-INF-AI/IHUI-AI) · [官网](https://aizhs.top) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IHUI-INF-AI/IHUI-AI) · [官网](https://aizhs.top) · 个人维护 · 中文 README
 
 **面向自托管需求的全栈 AI 平台：模型网关+Agent 编排+多租户后端+8 端前端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IHUI-INF-AI/IHUI-AI 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-11-24 32 → 2026-12-23 33（+1）
+2026-11-25 32 → 2026-12-24 34（+2）
 
 
 ---

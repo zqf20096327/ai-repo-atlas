@@ -1,6 +1,6 @@
 # shashank-sn/holdyourvoice
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shashank-sn/holdyourvoice) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shashank-sn/holdyourvoice) · 个人维护
 
 **本地校验写作风格的 CLI/MCP 工具，保作者声线于 AI 编辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shashank-sn/holdyourvoice 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

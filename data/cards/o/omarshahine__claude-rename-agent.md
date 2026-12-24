@@ -1,6 +1,6 @@
 # omarshahine/claude-rename-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/omarshahine/claude-rename-agent) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/omarshahine/claude-rename-agent) · 个人维护
 
 **基于 Claude Agent SDK 的 AI 文件重命名代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omarshahine/claude-rename-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

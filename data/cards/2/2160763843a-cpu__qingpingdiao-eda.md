@@ -43,6 +43,18 @@
 > L96: - **暴露 17 个闭环 MCP 工具**：
 > L101: - **配合标准 Agent Skill**：将 `skills/qingpingdiao/SKILL.md` 注册到你的 AI 助手技能目录，即可按标准工程流程自动编排审计、大板子电路提取、仿真与安全 ECO 回写。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "2160763843a-cpu/qingpingdiao-eda 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `7e90d6ac5bd9` · [字段定义](../../DATASET.md)*

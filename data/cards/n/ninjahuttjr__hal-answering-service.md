@@ -1,6 +1,6 @@
 # ninjahuttjr/hal-answering-service
 
-⭐ 20 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/ninjahuttjr/hal-answering-service) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-03-06 · [GitHub](https://github.com/ninjahuttjr/hal-answering-service) · 个人维护
 
 **本地 GPU 接听并筛查来电的 AI 电话应答服务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ninjahuttjr/hal-answering-service 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 19（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ringo0115/project-keeper
 
-⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Ringo0115/project-keeper) · 个人维护 · 中文 README
+⭐ 11 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ringo0115/project-keeper) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编码 agent 提供仓库内持久 Markdown 记忆与本地工作台**
 
@@ -46,13 +46,13 @@ keeper 把项目状态、决策与经验以可 diff、可手编的 Markdown 存�
 
 ```mermaid
 xychart-beta
-    title "Ringo0115/project-keeper 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "Ringo0115/project-keeper 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 18
-    line [17, 11]
+    line [17, 11, 11]
 ```
 
-2026-12-21 17 → 2026-12-23 11（-6）
+2026-12-21 17 → 2026-12-24 11（-6）
 
 
 ---

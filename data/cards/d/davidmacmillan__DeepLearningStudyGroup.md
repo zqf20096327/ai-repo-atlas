@@ -1,6 +1,6 @@
 # davidmacmillan/DeepLearningStudyGroup
 
-⭐ 43 · 推送 2026-12-16 · [GitHub](https://github.com/davidmacmillan/DeepLearningStudyGroup) · 个人维护
+⭐ 43 · 推送 2026-12-23 · [GitHub](https://github.com/davidmacmillan/DeepLearningStudyGroup) · 个人维护
 
 **深度学习论文研读小组的论文与资料清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "davidmacmillan/DeepLearningStudyGroup 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-24 43 → 2026-12-23 43（+0）
+2026-11-25 43 → 2026-12-24 43（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # sutro-sh/sutro
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/sutro-sh/sutro) · [官网](https://sutro.sh) · 组织维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sutro-sh/sutro) · [官网](https://sutro.sh) · 组织维护
 
 **供团队批量构建并运行 LLM 评判器、分类器与抽取器**
 
@@ -46,12 +46,12 @@ Sutro 是一个 Python SDK/CLI，用户先定义任务并部署可复用的 Sutr
 ```mermaid
 xychart-beta
     title "sutro-sh/sutro 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

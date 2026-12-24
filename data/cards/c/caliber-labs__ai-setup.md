@@ -1,6 +1,6 @@
 # caliber-labs/ai-setup
 
-⭐ 1,331 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/caliber-labs/ai-setup) · [官网](https://trycaliber.ai) · 组织维护
+⭐ 1,332 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/caliber-labs/ai-setup) · [官网](https://trycaliber.ai) · 组织维护
 
 **为 AI 编码 agent 统一同步生成配置、技能与 MCP 的 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "caliber-labs/ai-setup 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 1326 --> 1332
-    line [1327, 1329, 1330, 1331]
+    title "caliber-labs/ai-setup 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1326 --> 1333
+    line [1327, 1329, 1330, 1331, 1332]
 ```
 
-2026-12-14 1,327 → 2026-12-23 1,331（+4）
+2026-12-14 1,327 → 2026-12-24 1,332（+5）
 
 
 ---

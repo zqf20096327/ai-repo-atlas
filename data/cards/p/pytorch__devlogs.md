@@ -1,6 +1,6 @@
 # pytorch/devlogs
 
-⭐ 26 · CSS · 推送 2026-12-18 · [GitHub](https://github.com/pytorch/devlogs) · [官网](https://docs.pytorch.org/devlogs/) · 组织维护
+⭐ 26 · CSS · 推送 2026-12-23 · [GitHub](https://github.com/pytorch/devlogs) · [官网](https://docs.pytorch.org/devlogs/) · 组织维护
 
 **PyTorch 开发者技术笔记库：可检索、机器可索引的开发文档**
 
@@ -45,13 +45,13 @@ PyTorch 官方开发者博客仓库，收录关于设计决策、性能分析与
 
 ```mermaid
 xychart-beta
-    title "pytorch/devlogs 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    title "pytorch/devlogs 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
+    y-axis "stars" 24 --> 27
+    line [25, 26, 26]
 ```
 
-2026-11-24 24 → 2026-12-23 26（+2）
+2026-11-25 25 → 2026-12-24 26（+1）
 
 
 ---

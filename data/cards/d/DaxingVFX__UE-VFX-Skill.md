@@ -1,6 +1,6 @@
 # DaxingVFX/UE-VFX-Skill
 
-⭐ 71 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
+⭐ 72 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DaxingVFX/UE-VFX-Skill) · 组织维护 · 中文 README
 
 **给特效师的 UE5 Niagara AI 技能包：视频复刻与设计稿转特效**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DaxingVFX/UE-VFX-Skill 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 11 --> 76
-    line [16, 23, 53, 60, 63, 68, 71]
+    title "DaxingVFX/UE-VFX-Skill 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 77
+    line [16, 23, 53, 60, 63, 68, 71, 72]
 ```
 
-2026-12-16 16 → 2026-12-23 71（+55）
+2026-12-16 16 → 2026-12-24 72（+56）
 
 
 ---

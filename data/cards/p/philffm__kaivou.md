@@ -1,6 +1,6 @@
 # philffm/kaivou
 
-⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/philffm/kaivou) · [官网](http://kaivo.byphil.eu/) · 个人维护
+⭐ 26 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/philffm/kaivou) · [官网](http://kaivo.byphil.eu/) · 个人维护
 
 **本地或自带密钥的浏览器扩展：总结网页/PDF/YouTube 并管理阅读库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "philffm/kaivou 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-12-12 26 → 2026-12-23 26（+0）
+2026-12-12 26 → 2026-12-24 26（+0）
 
 
 ---

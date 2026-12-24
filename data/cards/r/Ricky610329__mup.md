@@ -1,6 +1,6 @@
 # Ricky610329/mup
 
-⭐ 12 · HTML · MIT · 推送 2026-11-29 · [GitHub](https://github.com/Ricky610329/mup) · [官网](https://www.npmjs.com/package/mup-mcp-server) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ricky610329/mup) · [官网](https://www.npmjs.com/package/mup-mcp-server) · 个人维护 · 中文 README
 
 **给 LLM 聊天嵌入可交互 UI 组件的协议**
 
@@ -46,12 +46,12 @@ MUP（Model UI Protocol）定义一种嵌入 LLM 聊天界面的交互式 UI 组
 ```mermaid
 xychart-beta
     title "Ricky610329/mup 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-12-06", "2026-12-09", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-06 11 → 2026-12-23 12（+1）
+2026-12-06 11 → 2026-12-24 12（+1）
 
 
 ---

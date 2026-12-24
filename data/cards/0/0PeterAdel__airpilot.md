@@ -1,6 +1,6 @@
 # 0PeterAdel/airpilot
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/0PeterAdel/airpilot) · [官网](https://0peteradel.github.io/airpilot/) · 个人维护
+⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/0PeterAdel/airpilot) · [官网](https://0peteradel.github.io/airpilot/) · 个人维护
 
 **安卓语音与视觉 AI 代理：用自己的密钥控制手机应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "0PeterAdel/airpilot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "0PeterAdel/airpilot 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 4（+1）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

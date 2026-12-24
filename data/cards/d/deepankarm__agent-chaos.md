@@ -45,12 +45,12 @@ Python 库，面向构建生产级 agent 的团队：通过 scenario（baseline 
 ```mermaid
 xychart-beta
     title "deepankarm/agent-chaos 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-24 35 → 2026-12-23 35（+0）
+2026-11-25 35 → 2026-12-24 35（+0）
 
 
 ---

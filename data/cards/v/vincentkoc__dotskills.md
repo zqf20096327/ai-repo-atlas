@@ -1,6 +1,6 @@
 # vincentkoc/dotskills
 
-⭐ 110 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vincentkoc/dotskills) · 个人维护
+⭐ 111 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/vincentkoc/dotskills) · 个人维护
 
 **为 Codex/Cursor/OpenClaw 等工具提供可安装的 agent 技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincentkoc/dotskills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
     y-axis "stars" 109 --> 112
-    line [111, 110, 110]
+    line [111, 110, 111]
 ```
 
-2026-11-24 111 → 2026-12-23 110（-1）
+2026-11-25 111 → 2026-12-24 111（+0）
 
 
 ---

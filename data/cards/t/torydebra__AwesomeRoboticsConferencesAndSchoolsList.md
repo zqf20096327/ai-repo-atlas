@@ -1,6 +1,6 @@
 # torydebra/AwesomeRoboticsConferencesAndSchoolsList
 
-⭐ 89 · JavaScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/torydebra/AwesomeRoboticsConferencesAndSchoolsList) · [官网](https://torydebra.github.io/AwesomeRoboticsConferencesAndSchoolsList/) · 个人维护
+⭐ 90 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/torydebra/AwesomeRoboticsConferencesAndSchoolsList) · [官网](https://torydebra.github.io/AwesomeRoboticsConferencesAndSchoolsList/) · 个人维护
 
 **机器人学术会议与暑期学校清单：交互式表格选会**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "torydebra/AwesomeRoboticsConferencesAndSchoolsList 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 88 --> 90
-    line [89, 89]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 88 --> 91
+    line [89, 90]
 ```
 
-2026-11-24 89 → 2026-12-23 89（+0）
+2026-11-25 89 → 2026-12-24 90（+1）
 
 
 ---

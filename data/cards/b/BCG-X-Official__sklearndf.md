@@ -1,6 +1,6 @@
 # BCG-X-Official/sklearndf
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BCG-X-Official/sklearndf) · [官网](https://bcg-x-official.github.io/sklearndf/) · 组织维护
+⭐ 63 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/BCG-X-Official/sklearndf) · [官网](https://bcg-x-official.github.io/sklearndf/) · 组织维护
 
 **让 scikit-learn 估计器保持 DataFrame 结构与特征名溯源的库**
 
@@ -45,12 +45,12 @@ sklearndf 是 BCG（BCG GAMMA）维护的开源 Python 库，封装 scikit-learn
 ```mermaid
 xychart-beta
     title "BCG-X-Official/sklearndf 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-24 63 → 2026-12-23 63（+0）
+2026-11-25 63 → 2026-12-24 63（+0）
 
 
 ---

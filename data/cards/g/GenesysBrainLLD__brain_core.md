@@ -1,6 +1,6 @@
 # GenesysBrainLLD/brain_core
 
-⭐ 51 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
+⭐ 71 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
 
 **为 AI agent 提供带访问控制与脱敏的共享记忆基础设施**
 
@@ -46,12 +46,12 @@ GenesysBrain 为 agent 与人维护跨会话记忆：写入文本先经独立的
 ```mermaid
 xychart-beta
     title "GenesysBrainLLD/brain_core 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 49 --> 73
+    line [51, 71]
 ```
 
-2026-12-21 51 → 2026-12-23 51（+0）
+2026-12-21 51 → 2026-12-24 71（+20）
 
 
 ---

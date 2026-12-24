@@ -1,6 +1,6 @@
 # SkardiLabs/skardi
 
-⭐ 114 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
+⭐ 115 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SkardiLabs/skardi) · [官网](https://skardi.ai) · 组织维护
 
 **给 AI agent 用的自改进上下文框架：记录查询意图并沉淀为工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SkardiLabs/skardi 星数(近 5 点)"
-    x-axis ["2026-11-16", "2026-11-23", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 110 --> 115
-    line [111, 112, 113, 114, 114]
+    x-axis ["2026-11-17", "2026-11-23", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 110 --> 116
+    line [111, 112, 113, 114, 115]
 ```
 
-2026-11-16 111 → 2026-12-23 114（+3）
+2026-11-17 111 → 2026-12-24 115（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs
 
-⭐ 130 · Jupyter Notebook · MIT · 推送 2026-09-05 · [GitHub](https://github.com/PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs) · 组织维护
+⭐ 129 · Jupyter Notebook · MIT · 推送 2026-09-05 · [GitHub](https://github.com/PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs) · 组织维护
 
 **Packt 出版的 NLP 到 LLM 教学图书配套代码库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "PacktPublishing/Mastering-NLP-from-Foundations-to-LLMs 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 129 --> 131
-    line [130, 130]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 128 --> 131
+    line [130, 129]
 ```
 
-2026-11-24 130 → 2026-12-23 130（+0）
+2026-11-25 130 → 2026-12-24 129（-1）
 
 
 ---

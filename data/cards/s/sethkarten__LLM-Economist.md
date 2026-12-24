@@ -1,6 +1,6 @@
 # sethkarten/LLM-Economist
 
-⭐ 130 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sethkarten/LLM-Economist) · 组织维护
+⭐ 131 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/sethkarten/LLM-Economist) · 组织维护
 
 **科研框架：用 LLM 驱动多智能体经济模拟研究税收机制设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sethkarten/LLM-Economist 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
-    y-axis "stars" 128 --> 131
-    line [129, 130, 130]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-24"]
+    y-axis "stars" 128 --> 132
+    line [129, 130, 131]
 ```
 
-2026-11-24 129 → 2026-12-23 130（+1）
+2026-11-25 129 → 2026-12-24 131（+2）
 
 
 ---

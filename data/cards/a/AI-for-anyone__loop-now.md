@@ -1,6 +1,6 @@
 # AI-for-anyone/loop-now
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AI-for-anyone/loop-now) · 组织维护 · 中文 README
 
 **本地多 Agent 协作工作台：让编码 Agent 组队干活**
 
@@ -46,12 +46,12 @@ Loop Now 是一个本地运行的开源工作台，把用户已使用的编码 A
 ```mermaid
 xychart-beta
     title "AI-for-anyone/loop-now 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-10", "2026-12-24"]
     y-axis "stars" 21 --> 27
     line [22, 24, 25, 26, 26]
 ```
 
-2026-11-24 22 → 2026-12-23 26（+4）
+2026-11-25 22 → 2026-12-24 26（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # HuanMeng-official/LumenFlow
 
-⭐ 28 · Dart · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HuanMeng-official/LumenFlow) · 个人维护 · 中文 README
+⭐ 28 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HuanMeng-official/LumenFlow) · 个人维护 · 中文 README
 
 **本地优先的多平台 AI 聊天与角色扮演客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HuanMeng-official/LumenFlow 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

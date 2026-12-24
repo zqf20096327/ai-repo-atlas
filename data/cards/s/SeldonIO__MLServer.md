@@ -1,6 +1,6 @@
 # SeldonIO/MLServer
 
-⭐ 910 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/SeldonIO/MLServer) · [官网](https://mlserver.readthedocs.io/en/latest/) · 组织维护
+⭐ 910 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/SeldonIO/MLServer) · [官网](https://mlserver.readthedocs.io/en/latest/) · 组织维护
 
 **开源机器学习模型推理服务器：REST/gRPC 多框架多模型服务**
 
@@ -46,12 +46,12 @@ MLServer 是面向机器学习模型的推理服务器，通过 REST 与 gRPC �
 ```mermaid
 xychart-beta
     title "SeldonIO/MLServer 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 902 --> 911
-    line [903, 904, 906, 909, 908, 909, 910]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 903 --> 911
+    line [904, 906, 909, 908, 909, 910, 910]
 ```
 
-2026-11-24 903 → 2026-12-23 910（+7）
+2026-11-25 904 → 2026-12-24 910（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChaoticQubit/troupekit
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ChaoticQubit/troupekit) · [官网](https://troupekit.org) · 个人维护
 
 **Rust 编写的 LLM agent 框架：工具、记忆、RAG 与可恢复工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ChaoticQubit/troupekit 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 9
     line [4, 5, 6, 7, 8, 8]
 ```
 
-2026-12-04 4 → 2026-12-23 8（+4）
+2026-12-04 4 → 2026-12-24 8（+4）
 
 
 ---

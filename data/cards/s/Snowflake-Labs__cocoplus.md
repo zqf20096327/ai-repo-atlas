@@ -1,6 +1,6 @@
 # Snowflake-Labs/cocoplus
 
-⭐ 781 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Snowflake-Labs/cocoplus) · [官网](https://cocoplus.dev/) · 组织维护
+⭐ 780 · JavaScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/Snowflake-Labs/cocoplus) · [官网](https://cocoplus.dev/) · 组织维护
 
 **面向 Snowflake Coco 的数据工程多智能体工作流插件系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Snowflake-Labs/cocoplus 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-20", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-20", "2026-12-21", "2026-12-24"]
     y-axis "stars" 724 --> 786
-    line [729, 730, 780, 781, 781]
+    line [729, 730, 780, 781, 780]
 ```
 
-2026-11-24 729 → 2026-12-23 781（+52）
+2026-11-25 729 → 2026-12-24 780（+51）
 
 
 ---

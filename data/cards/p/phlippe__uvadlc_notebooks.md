@@ -1,6 +1,6 @@
 # phlippe/uvadlc_notebooks
 
-⭐ 3,213 · Jupyter Notebook · MIT · 推送 2026-06-01 · [GitHub](https://github.com/phlippe/uvadlc_notebooks) · [官网](https://uvadlc-notebooks.readthedocs.io/en/latest/) · 组织维护
+⭐ 3,214 · Jupyter Notebook · MIT · 推送 2026-06-01 · [GitHub](https://github.com/phlippe/uvadlc_notebooks) · [官网](https://uvadlc-notebooks.readthedocs.io/en/latest/) · 组织维护
 
 **阿姆斯特丹大学深度学习课程的 Jupyter 教程笔记本集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "phlippe/uvadlc_notebooks 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-23"]
+    title "phlippe/uvadlc_notebooks 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3207 --> 3216
-    line [3209, 3210, 3209, 3208, 3209, 3210, 3212, 3213, 3215, 3213]
+    line [3209, 3210, 3209, 3208, 3209, 3210, 3212, 3213, 3215, 3213, 3214]
 ```
 
-2026-11-24 3,209 → 2026-12-23 3,213（+4）
+2026-11-25 3,209 → 2026-12-24 3,214（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # KeaBase/kea-research
 
-⭐ 200 · TypeScript · NOASSERTION · 推送 2026-01-25 · [GitHub](https://github.com/KeaBase/kea-research) · [官网](https://research.keabase.com) · 组织维护
+⭐ 201 · TypeScript · NOASSERTION · 推送 2026-01-25 · [GitHub](https://github.com/KeaBase/kea-research) · [官网](https://research.keabase.com) · 组织维护
 
 **多 AI 协作研究平台：多模型交叉验证产出共识答案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KeaBase/kea-research 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 199 --> 201
-    line [200, 200]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 199 --> 202
+    line [200, 201]
 ```
 
-2026-11-24 200 → 2026-12-23 200（+0）
+2026-11-25 200 → 2026-12-24 201（+1）
 
 
 ---

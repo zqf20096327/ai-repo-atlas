@@ -1,6 +1,6 @@
 # clearframes/mcp-observatory
 
-⭐ 112 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/clearframes/mcp-observatory) · [官网](https://clearframecode.com/observatory/?utm_source=mcp-observatory&utm_medium=github&utm_campaign=opensource) · 组织维护 · 中文 README
+⭐ 112 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clearframes/mcp-observatory) · [官网](https://clearframecode.com/observatory/?utm_source=mcp-observatory&utm_medium=github&utm_campaign=opensource) · 组织维护 · 中文 README
 
 **MCP 服务器安全测试工具：扫描、审计、对比与回放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "clearframes/mcp-observatory 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-24"]
     y-axis "stars" 111 --> 115
     line [114, 113, 114, 113, 112, 112]
 ```
 
-2026-11-24 114 → 2026-12-23 112（-2）
+2026-11-25 114 → 2026-12-24 112（-2）
 
 
 ---

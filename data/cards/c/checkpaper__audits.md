@@ -1,6 +1,6 @@
 # checkpaper/audits
 
-⭐ 3 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/checkpaper/audits) · [官网](https://checkpaper.app) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/checkpaper/audits) · [官网](https://checkpaper.app) · 组织维护
 
 **对高影响力论文做可复现数字一致性核查并公开审计清单**
 
@@ -45,12 +45,12 @@ CheckPaper Audits 收录对当前受关注论文（Hugging Face Daily Papers、�
 ```mermaid
 xychart-beta
     title "checkpaper/audits 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-23 3（+0）
+2026-12-10 3 → 2026-12-24 3（+0）
 
 
 ---

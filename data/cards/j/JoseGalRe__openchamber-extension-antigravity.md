@@ -1,6 +1,6 @@
 # JoseGalRe/openchamber-extension-antigravity
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/JoseGalRe/openchamber-extension-antigravity) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JoseGalRe/openchamber-extension-antigravity) · 个人维护
 
 **在 OpenChamber 中运行 Google Antigravity 并展示 Gemini 用量配额的扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JoseGalRe/openchamber-extension-antigravity 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
 ```
 
-2026-12-21 6 → 2026-12-23 6（+0）
+2026-12-21 6 → 2026-12-24 7（+1）
 
 
 ---

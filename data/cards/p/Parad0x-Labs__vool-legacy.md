@@ -1,6 +1,6 @@
 # Parad0x-Labs/vool-legacy
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Parad0x-Labs/vool-legacy) · [官网](https://parad0x-labs.github.io/vool-legacy/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地优先的个人 AI 代理运行时：记忆、工具与签名凭证**
 
@@ -11,7 +11,7 @@ Parad0x Labs 开发的本地优先个人代理：读取项目、编辑文件、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

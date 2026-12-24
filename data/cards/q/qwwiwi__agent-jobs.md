@@ -1,6 +1,6 @@
 # qwwiwi/agent-jobs
 
-⭐ 10 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qwwiwi/agent-jobs) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/qwwiwi/agent-jobs) · 个人维护
 
 **让 Claude Code 主会话把长任务派发为受管控的后台 claude -p 作业**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "qwwiwi/agent-jobs 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "qwwiwi/agent-jobs 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-24 9 → 2026-12-23 10（+1）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

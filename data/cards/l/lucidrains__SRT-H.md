@@ -1,6 +1,6 @@
 # lucidrains/SRT-H
 
-⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/SRT-H) · 个人维护
 
 **SRT-H 手术机器人分层策略的模型架构 PyTorch 实现**
 
@@ -45,12 +45,12 @@ lucidrains 对斯坦福/约翰霍普金斯 SRT-H 论文模型架构的开源实�
 ```mermaid
 xychart-beta
     title "lucidrains/SRT-H 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-24 30 → 2026-12-23 30（+0）
+2026-11-25 30 → 2026-12-24 30（+0）
 
 
 ---

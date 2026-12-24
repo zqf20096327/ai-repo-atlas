@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan-MT
 
-⭐ 726 · Python · NOASSERTION · 推送 2025-12-30 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan-MT) · 组织维护 · 中文 README
+⭐ 726 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan-MT) · 组织维护 · 中文 README
 
 **腾讯混元开源翻译模型：7B 翻译模型与集成模型，33 语言互译**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/Hunyuan-MT 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-22", "2026-12-24"]
     y-axis "stars" 725 --> 729
     line [727, 728, 727, 726, 727, 726, 726]
 ```
 
-2026-11-24 727 → 2026-12-23 726（-1）
+2026-11-25 727 → 2026-12-24 726（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # almide/almide
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护 · 中文 README
+⭐ 41 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/almide/almide) · [官网](https://almide.github.io/docs/) · 组织维护 · 中文 README
 
 **为 LLM 编写与修改代码而设计的静态类型编程语言**
 
@@ -45,12 +45,12 @@ Almide 是一门静态类型编程语言，面向 AI agent 编写和修改代码
 ```mermaid
 xychart-beta
     title "almide/almide 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-20", "2026-12-24"]
     y-axis "stars" 35 --> 42
     line [36, 39, 41, 41]
 ```
 
-2026-11-24 36 → 2026-12-23 41（+5）
+2026-11-25 36 → 2026-12-24 41（+5）
 
 
 ---

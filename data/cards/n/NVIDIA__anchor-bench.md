@@ -1,6 +1,6 @@
 # NVIDIA/anchor-bench
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/anchor-bench) · 组织维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/anchor-bench) · 组织维护
 
 **为机器人执行器建模与调参的配置驱动工具库**
 
@@ -46,12 +46,12 @@ Anchor Bench 是 NVIDIA DevTech 的配置驱动工具库，面向机器人执行
 ```mermaid
 xychart-beta
     title "NVIDIA/anchor-bench 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

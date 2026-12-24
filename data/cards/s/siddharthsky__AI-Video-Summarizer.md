@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "siddharthsky/AI-Video-Summarizer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-11-24 99 → 2026-12-23 99（+0）
+2026-11-25 99 → 2026-12-24 99（+0）
 
 
 ---

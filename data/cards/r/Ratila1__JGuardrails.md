@@ -1,6 +1,6 @@
 # Ratila1/JGuardrails
 
-⭐ 17 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Ratila1/JGuardrails) · 个人维护
+⭐ 17 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ratila1/JGuardrails) · 个人维护
 
 **Java LLM 应用的可编程护栏库：输入/输出校验、PII 掩码、越狱检测**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ratila1/JGuardrails 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 17（+0）
 
 
 ---

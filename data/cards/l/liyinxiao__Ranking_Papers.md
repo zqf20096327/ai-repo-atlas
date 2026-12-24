@@ -1,6 +1,6 @@
 # liyinxiao/Ranking_Papers
 
-⭐ 52 · Python · 推送 2026-12-22 · [GitHub](https://github.com/liyinxiao/Ranking_Papers) · 个人维护
+⭐ 52 · Python · 推送 2026-12-23 · [GitHub](https://github.com/liyinxiao/Ranking_Papers) · 个人维护
 
 **给搜索/推荐排序从业者提供的论文与演讲集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "liyinxiao/Ranking_Papers 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-24 52 → 2026-12-23 52（+0）
+2026-11-25 52 → 2026-12-24 52（+0）
 
 
 ---

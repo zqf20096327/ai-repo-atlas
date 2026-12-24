@@ -1,6 +1,6 @@
 # oaze-aigc/wechat-official-account-ops-skill
 
-⭐ 42 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 组织维护 · 中文 README
+⭐ 64 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/oaze-aigc/wechat-official-account-ops-skill) · 组织维护 · 中文 README
 
 **微信公众号全链路自动托管 skill：扫码接管账号到定时群发**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 6 --> 45
-    line [9, 10, 16, 42]
+    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 69
+    line [9, 10, 16, 42, 64]
 ```
 
-2026-12-18 9 → 2026-12-23 42（+33）
+2026-12-18 9 → 2026-12-24 64（+55）
 
 
 ---

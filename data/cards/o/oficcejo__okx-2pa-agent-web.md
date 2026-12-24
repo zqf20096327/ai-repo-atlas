@@ -1,6 +1,6 @@
 # oficcejo/okx-2pa-agent-web
 
-⭐ 32 · Python · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/oficcejo/okx-2pa-agent-web) · [官网](https://2pa.zhongdu.net) · 个人维护 · 中文 README
+⭐ 33 · Python · NOASSERTION · 推送 2026-09-19 · [GitHub](https://github.com/oficcejo/okx-2pa-agent-web) · [官网](https://2pa.zhongdu.net) · 个人维护 · 中文 README
 
 **面向 OKX 的 AI 两阶段价格行为自动交易 Web 程序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "oficcejo/okx-2pa-agent-web 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32, 32]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-06", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-24 29 → 2026-12-23 32（+3）
+2026-11-25 29 → 2026-12-24 33（+4）
 
 
 ---

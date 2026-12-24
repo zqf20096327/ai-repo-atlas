@@ -1,6 +1,6 @@
 # RongpengGong/PaperMap
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/RongpengGong/PaperMap) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **给科研人员的本地文献库：PDF 阅读器+证据笔记+AI 协作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

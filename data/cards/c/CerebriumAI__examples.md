@@ -1,6 +1,6 @@
 # CerebriumAI/examples
 
-⭐ 524 · Python · 推送 2026-12-22 · [GitHub](https://github.com/CerebriumAI/examples) · [官网](https://docs.cerebrium.ai/) · 组织维护
+⭐ 524 · Python · 推送 2026-12-23 · [GitHub](https://github.com/CerebriumAI/examples) · [官网](https://docs.cerebrium.ai/) · 组织维护
 
 **Cerebrium 无服务器 GPU 平台的官方示例集合**
 
@@ -45,12 +45,12 @@ Cerebrium（Serverless GPU 平台）官方维护的示例仓库，收录在平�
 ```mermaid
 xychart-beta
     title "CerebriumAI/examples 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-15", "2026-12-24"]
     y-axis "stars" 523 --> 527
     line [525, 526, 525, 524, 524]
 ```
 
-2026-11-24 525 → 2026-12-23 524（-1）
+2026-11-25 525 → 2026-12-24 524（-1）
 
 
 ---

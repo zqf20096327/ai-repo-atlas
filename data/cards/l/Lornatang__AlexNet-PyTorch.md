@@ -1,6 +1,6 @@
 # Lornatang/AlexNet-PyTorch
 
-⭐ 95 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/AlexNet-PyTorch) · 个人维护 · 中文 README
+⭐ 96 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lornatang/AlexNet-PyTorch) · 个人维护 · 中文 README
 
 **AlexNet 的 PyTorch 复现：供开发者训练与图像分类推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lornatang/AlexNet-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 94 --> 96
-    line [95, 95]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 94 --> 97
+    line [95, 96]
 ```
 
-2026-11-24 95 → 2026-12-23 95（+0）
+2026-11-25 95 → 2026-12-24 96（+1）
 
 
 ---

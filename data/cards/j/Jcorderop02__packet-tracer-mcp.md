@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jcorderop02/packet-tracer-mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "Jcorderop02/packet-tracer-mcp 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 16 --> 19
-    line [17, 18]
+    line [17, 18, 18]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 18（+1）
 
 
 ---

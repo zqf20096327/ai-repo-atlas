@@ -1,6 +1,6 @@
 # zenui-labs/readme-studio
 
-⭐ 111 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/zenui-labs/readme-studio) · [官网](https://readmestudio.zenui.net) · 组织维护
+⭐ 112 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/zenui-labs/readme-studio) · [官网](https://readmestudio.zenui.net) · 组织维护
 
 **AI 生成 README 的 Web 编辑器，面向开发者文档撰写**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zenui-labs/readme-studio 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 109 --> 112
-    line [110, 111, 111]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 109 --> 113
+    line [110, 111, 112]
 ```
 
-2026-11-24 110 → 2026-12-23 111（+1）
+2026-11-25 110 → 2026-12-24 112（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # robert-mcdermott/kiro-acp-gateway
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/robert-mcdermott/kiro-acp-gateway) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/robert-mcdermott/kiro-acp-gateway) · 个人维护
 
 **让脚本与编程工具经 OpenAI/Anthropic 协议调用 Kiro CLI 的 API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "robert-mcdermott/kiro-acp-gateway 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-10-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 4 --> 11
     line [5, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-23 10（+5）
+2026-10-18 5 → 2026-12-24 10（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # jongoh369/aurax-ucil
 
-⭐ 4 · HTML · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/jongoh369/aurax-ucil) · [官网](https://jongoh369.github.io/aurax-ucil/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给生成式 AI 工作流提供防止回归的 DPC 护栏工具包**
 
@@ -11,7 +11,7 @@ AuraX-UCIL Community Edition 是开源的护栏引擎，实现差分保持契约
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ProjectMIKA/GachaSwipe
 
-⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ProjectMIKA/GachaSwipe) · [官网](https://www.gachaswipe.com) · 个人维护
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ProjectMIKA/GachaSwipe) · [官网](https://www.gachaswipe.com) · 个人维护
 
 **Layla Network 宿主的 AI 角色养成/约会/RP 单文件 WebView 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ProjectMIKA/GachaSwipe 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-23 4（+1）
+2026-12-03 3 → 2026-12-24 4（+1）
 
 
 ---

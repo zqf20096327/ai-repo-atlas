@@ -1,6 +1,6 @@
 # 0xtresser/cn-humanizer
 
-⭐ 20 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/0xtresser/cn-humanizer) · 个人维护 · 中文 README
+⭐ 21 · Shell · 推送 2026-03-10 · [GitHub](https://github.com/0xtresser/cn-humanizer) · 个人维护 · 中文 README
 
 **去除中文 AI 写作痕迹、翻译去腔的 Agent Skill**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xtresser/cn-humanizer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # edujbarrios/trainlens
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护 · 中文 README
+⭐ 58 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护 · 中文 README
 
 **为 ML 训练者从 notebook 与保存的运行中生成确定性诊断证据与报告**
 
@@ -46,12 +46,12 @@ TrainLens 是 Python/Jupyter 库：读取 notebook 变量或便携 run JSON 中�
 ```mermaid
 xychart-beta
     title "edujbarrios/trainlens 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-24"]
     y-axis "stars" 22 --> 61
     line [25, 26, 27, 32, 58, 58]
 ```
 
-2026-11-24 25 → 2026-12-23 58（+33）
+2026-11-25 25 → 2026-12-24 58（+33）
 
 
 ---

@@ -1,6 +1,6 @@
 # TheWonderlandStudio/Idiot_Box
 
-⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TheWonderlandStudio/Idiot_Box) · [官网](https://thewonderlandstudio.github.io/Idiot_Box/) · 组织维护
+⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/TheWonderlandStudio/Idiot_Box) · [官网](https://thewonderlandstudio.github.io/Idiot_Box/) · 组织维护
 
 **开源桌面 IDE：编辑、预览、终端与模拟器合一工作区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TheWonderlandStudio/Idiot_Box 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    title "TheWonderlandStudio/Idiot_Box 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-11-24 14 → 2026-12-23 17（+3）
+2026-11-25 14 → 2026-12-24 18（+4）
 
 
 ---

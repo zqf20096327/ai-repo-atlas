@@ -1,6 +1,6 @@
 # pab1it0/awesome-a2a
 
-⭐ 193 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/pab1it0/awesome-a2a) · [官网](https://github.com/pab1it0/awesome-a2a) · 个人维护
+⭐ 194 · MIT · 推送 2026-11-22 · [GitHub](https://github.com/pab1it0/awesome-a2a) · [官网](https://github.com/pab1it0/awesome-a2a) · 个人维护
 
 **A2A 协议服务器、客户端与教程的策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pab1it0/awesome-a2a 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 191 --> 194
-    line [192, 193, 193]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 191 --> 195
+    line [192, 193, 194]
 ```
 
-2026-11-24 192 → 2026-12-23 193（+1）
+2026-11-25 192 → 2026-12-24 194（+2）
 
 
 ---

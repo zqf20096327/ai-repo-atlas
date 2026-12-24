@@ -1,6 +1,6 @@
 # simula/datasets.simula.no
 
-⭐ 25 · JavaScript · 推送 2026-10-29 · [GitHub](https://github.com/simula/datasets.simula.no) · [官网](https://datasets.simula.no) · 组织维护
+⭐ 26 · JavaScript · 推送 2026-10-29 · [GitHub](https://github.com/simula/datasets.simula.no) · [官网](https://datasets.simula.no) · 组织维护
 
 **Simula 发布的开放数据集目录（医学/体育等约 50 个）**
 
@@ -45,12 +45,12 @@ Simula Research Laboratory 与 SimulaMet 发布的开放数据集聚合目录，
 ```mermaid
 xychart-beta
     title "simula/datasets.simula.no 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-24 24 → 2026-12-23 25（+1）
+2026-11-25 24 → 2026-12-24 26（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ltspace/dowse
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
 
 **Windows 本地全盘搜索工具：文件名、文档内容与截图 OCR，供用户与 AI agent 使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ltspace/dowse 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 51 --> 53
-    line [52, 52]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
 ```
 
-2026-12-21 52 → 2026-12-23 52（+0）
+2026-12-21 52 → 2026-12-24 53（+1）
 
 
 ---

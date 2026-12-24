@@ -1,6 +1,6 @@
 # NX-AI/mlstm_kernels
 
-⭐ 98 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NX-AI/mlstm_kernels) · [官网](https://arxiv.org/abs/2503.14376) · 组织维护
+⭐ 99 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/NX-AI/mlstm_kernels) · [官网](https://arxiv.org/abs/2503.14376) · 组织维护
 
 **为研究者提供快速 mLSTM 训练与推理 Triton 核函数库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NX-AI/mlstm_kernels 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 95 --> 99
-    line [96, 97, 98, 98]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 95 --> 100
+    line [96, 97, 98, 99]
 ```
 
-2026-11-24 96 → 2026-12-23 98（+2）
+2026-11-25 96 → 2026-12-24 99（+3）
 
 
 ---

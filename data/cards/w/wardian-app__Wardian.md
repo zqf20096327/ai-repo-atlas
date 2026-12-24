@@ -1,6 +1,6 @@
 # wardian-app/Wardian
 
-⭐ 11 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wardian-app/Wardian) · [官网](https://wardian.org) · 组织维护
+⭐ 11 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wardian-app/Wardian) · [官网](https://wardian.org) · 组织维护
 
 **本地桌面端多 CLI Agent 编排与可视化管理工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wardian-app/Wardian 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-28", "2026-12-20", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-28 10 → 2026-12-23 11（+1）
+2026-11-28 10 → 2026-12-24 11（+1）
 
 
 ---

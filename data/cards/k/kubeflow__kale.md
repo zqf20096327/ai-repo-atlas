@@ -1,6 +1,6 @@
 # kubeflow/kale
 
-⭐ 709 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/kubeflow/kale) · [官网](https://kale.kubeflow.org/) · 组织维护
+⭐ 709 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kubeflow/kale) · [官网](https://kale.kubeflow.org/) · 组织维护
 
 **数据科学家把 Jupyter 笔记本一键转为 Kubeflow 流水线**
 
@@ -46,12 +46,12 @@ KALE（Kubeflow Automated pipeLines Engine）是 Kubeflow 旗下工具，用于�
 ```mermaid
 xychart-beta
     title "kubeflow/kale 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 706 --> 711
     line [707, 708, 709, 710, 709, 709]
 ```
 
-2026-11-24 707 → 2026-12-23 709（+2）
+2026-11-25 707 → 2026-12-24 709（+2）
 
 
 ---

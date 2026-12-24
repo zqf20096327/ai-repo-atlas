@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-jev-by-typesafe
 
-⭐ 11 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Anil-matcha/awesome-jev-by-typesafe) · [官网](https://typesafe.ai/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-10-13 · [GitHub](https://github.com/Anil-matcha/awesome-jev-by-typesafe) · [官网](https://typesafe.ai/) · 个人维护 · 中文 README
 
 **面向开发者的 Jev 决策模型用例、模式与示例代码集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-jev-by-typesafe 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 2 --> 12
-    line [3, 4, 5, 8, 10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-12", "2026-11-14", "2026-11-20", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 2 --> 13
+    line [3, 4, 5, 8, 10, 11, 12]
 ```
 
-2026-11-08 3 → 2026-12-23 11（+8）
+2026-11-08 3 → 2026-12-24 12（+9）
 
 
 ---

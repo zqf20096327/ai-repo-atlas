@@ -1,6 +1,6 @@
 # omarTBakr/notebookllm-minus
 
-⭐ 15 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/omarTBakr/notebookllm-minus) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarTBakr/notebookllm-minus) · 个人维护
 
 **本地优先的开源 NotebookLM 替代：带精确引用的文档问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omarTBakr/notebookllm-minus 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

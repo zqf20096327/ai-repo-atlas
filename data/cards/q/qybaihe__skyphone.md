@@ -1,6 +1,6 @@
 # qybaihe/skyphone
 
-⭐ 767 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
+⭐ 969 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/qybaihe/skyphone) · [官网](https://skyphone.dev) · 个人维护 · 中文 README
 
 **用语音/文字让 ChatGPT 实时操控 Android 手机的工具**
 
@@ -46,13 +46,13 @@ skyphone 提供单二进制 Rust CLI、桌面应用与 Android 独立 APK，通�
 
 ```mermaid
 xychart-beta
-    title "qybaihe/skyphone 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 307 --> 808
-    line [348, 767]
+    title "qybaihe/skyphone 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 286 --> 1031
+    line [348, 767, 969]
 ```
 
-2026-12-21 348 → 2026-12-23 767（+419）
+2026-12-21 348 → 2026-12-24 969（+621）
 
 
 ---

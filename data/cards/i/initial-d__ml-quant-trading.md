@@ -1,6 +1,6 @@
 # initial-d/ml-quant-trading
 
-⭐ 119 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/initial-d/ml-quant-trading) · [官网](https://initial-d.github.io/ml-quant-trading/) · 个人维护 · 中文 README
 
 **基于 PyTorch 的 A 股多因子量化研究工具库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "initial-d/ml-quant-trading 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 111 --> 120
-    line [112, 113, 114, 115, 116, 117, 118, 119, 119]
+    title "initial-d/ml-quant-trading 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 112 --> 120
+    line [113, 114, 115, 116, 117, 118, 119, 119]
 ```
 
-2026-11-24 112 → 2026-12-23 119（+7）
+2026-11-25 113 → 2026-12-24 119（+6）
 
 
 ---

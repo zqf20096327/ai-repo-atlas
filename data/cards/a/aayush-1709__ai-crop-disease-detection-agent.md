@@ -1,6 +1,6 @@
 # aayush-1709/ai-crop-disease-detection-agent
 
-⭐ 16 · HTML · MIT · 推送 2026-03-19 · [GitHub](https://github.com/aayush-1709/ai-crop-disease-detection-agent) · [官网](https://ai-crop-doctor-app.onrender.com/) · 个人维护
+⭐ 17 · HTML · MIT · 推送 2026-03-19 · [GitHub](https://github.com/aayush-1709/ai-crop-disease-detection-agent) · [官网](https://ai-crop-doctor-app.onrender.com/) · 个人维护
 
 **面向种植者的叶片病害识别全栈 Web 应用**
 
@@ -45,12 +45,12 @@ AI Crop Doctor 是一个 Flask 全栈 Web 应用，服务农民、园艺爱好�
 ```mermaid
 xychart-beta
     title "aayush-1709/ai-crop-disease-detection-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 17（+1）
 
 
 ---

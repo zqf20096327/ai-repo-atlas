@@ -1,6 +1,6 @@
 # Xilinx/brevitas
 
-⭐ 1,609 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Xilinx/brevitas) · [官网](https://xilinx.github.io/brevitas/) · 组织维护
+⭐ 1,610 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Xilinx/brevitas) · [官网](https://xilinx.github.io/brevitas/) · 组织维护
 
 **PyTorch 神经网络量化库：支持 PTQ 与 QAT**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Xilinx/brevitas 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 1600 --> 1610
-    line [1601, 1602, 1605, 1606, 1607, 1608, 1609, 1609]
+    title "Xilinx/brevitas 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 1601 --> 1611
+    line [1602, 1605, 1606, 1607, 1608, 1609, 1610]
 ```
 
-2026-11-24 1,601 → 2026-12-23 1,609（+8）
+2026-11-25 1,602 → 2026-12-24 1,610（+8）
 
 
 ---

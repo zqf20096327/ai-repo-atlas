@@ -1,6 +1,6 @@
 # noname-tools/noname
 
-⭐ 6 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/noname-tools/noname) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 Claude Code 提供的 Rust 编写终端界面客户端**
 
@@ -11,7 +11,7 @@ noname 是用 Rust 与 ratatui 构建的 Claude Code 终端界面（TUI），替
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

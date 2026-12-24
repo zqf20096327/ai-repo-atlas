@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vstorm-co/agentcanvas 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 83 --> 86
-    line [84, 85, 85]
+    title "vstorm-co/agentcanvas 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 84 --> 86
+    line [85, 85]
 ```
 
-2026-11-24 84 → 2026-12-23 85（+1）
+2026-11-25 85 → 2026-12-24 85（+0）
 
 
 ---

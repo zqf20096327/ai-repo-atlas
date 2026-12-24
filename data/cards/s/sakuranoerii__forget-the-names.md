@@ -1,6 +1,6 @@
 # sakuranoerii/forget-the-names
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sakuranoerii/forget-the-names) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sakuranoerii/forget-the-names) · 个人维护 · 中文 README
 
 **给研究者：用匿名科研画像引导多会话 AI 做科学探索**
 
@@ -40,6 +40,18 @@ FTN 是一个开源项目：将 65 份隐去姓名的科研画像（源自科学
 > L7: **Forget the Names（FTN）是一个探索如何让 AI 像科学家一样思考的开源项目。**
 > L23: 1. **分别探索。** 默认情况下，FTN 根据题面从 65 份完整画像中选出三份，把每份画像和你的原题放在一起，生成三份起草提示。你或主持讨论的智能体把它们分别交给三个会话。三个会话可以共享你提供的研究背景，各自在读到其他初稿
 > L35: FTN 在本地选取研究材料并为每一步生成提示，推演和写作由你选择的模型完成。你可以在聊天窗口中手动传递提示和回答，也可以交给智能体框架安排。全程可以使用同一个模型。由于画像和提示主要用中文写成，请选用能读懂中文的模型。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sakuranoerii/forget-the-names 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-23 6 → 2026-12-24 9（+3）
 
 
 ---

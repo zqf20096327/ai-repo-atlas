@@ -1,6 +1,6 @@
 # stubbi/openclaw-operator
 
-⭐ 402 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
+⭐ 402 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stubbi/openclaw-operator) · [官网](https://paperclip.inc/openclaw) · 组织维护
 
 **在 Kubernetes 上部署和管理 OpenClaw AI agent 实例的 operator**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stubbi/openclaw-operator 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-10", "2026-12-20", "2026-12-24"]
     y-axis "stars" 398 --> 403
     line [401, 400, 399, 400, 402, 402]
 ```
 
-2026-11-24 401 → 2026-12-23 402（+1）
+2026-11-25 401 → 2026-12-24 402（+1）
 
 
 ---

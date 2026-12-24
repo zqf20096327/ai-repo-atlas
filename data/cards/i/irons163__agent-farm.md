@@ -1,6 +1,6 @@
 # irons163/agent-farm
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/irons163/agent-farm) · 个人维护 · 中文 README
+⭐ 13 · JavaScript · MIT · 推送 2026-11-25 · [GitHub](https://github.com/irons163/agent-farm) · 个人维护 · 中文 README
 
 **把本机 AI agent 显示为农场动物的可视化状态面板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "irons163/agent-farm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

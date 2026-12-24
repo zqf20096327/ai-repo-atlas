@@ -1,6 +1,6 @@
 # tadshino/free-model-rotation-skill-for-ai-agents
 
-⭐ 60 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tadshino/free-model-rotation-skill-for-ai-agents) · 个人维护
+⭐ 61 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tadshino/free-model-rotation-skill-for-ai-agents) · 个人维护
 
 **给 AI Agent 的免费 LLM 轮换运维技能（SKILL.md 手册）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tadshino/free-model-rotation-skill-for-ai-agents 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 51 --> 61
-    line [52, 55, 56, 57, 56, 57, 59, 58, 60, 60]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 51 --> 62
+    line [52, 55, 56, 57, 56, 57, 59, 58, 60, 61]
 ```
 
-2026-12-10 52 → 2026-12-23 60（+8）
+2026-12-10 52 → 2026-12-24 61（+9）
 
 
 ---

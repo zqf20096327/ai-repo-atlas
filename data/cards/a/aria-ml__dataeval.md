@@ -1,6 +1,6 @@
 # aria-ml/dataeval
 
-⭐ 22 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aria-ml/dataeval) · [官网](https://dataeval.readthedocs.io) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aria-ml/dataeval) · [官网](https://dataeval.readthedocs.io) · 组织维护
 
 **面向 AI 从业者的数据质量与偏移分析 Python 库**
 
@@ -46,12 +46,12 @@ DataEval 提供 image/video 数据集的分析工具，覆盖图像分类、目�
 ```mermaid
 xychart-beta
     title "aria-ml/dataeval 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

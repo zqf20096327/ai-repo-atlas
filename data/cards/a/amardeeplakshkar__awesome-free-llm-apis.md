@@ -1,6 +1,6 @@
 # amardeeplakshkar/awesome-free-llm-apis
 
-⭐ 254 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
+⭐ 254 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
 
 **面向开发者的 53 家永久免费 LLM API 策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "amardeeplakshkar/awesome-free-llm-apis 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "amardeeplakshkar/awesome-free-llm-apis 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 248 --> 255
-    line [249, 251, 252, 254]
+    line [249, 251, 252, 254, 254]
 ```
 
-2026-12-16 249 → 2026-12-23 254（+5）
+2026-12-16 249 → 2026-12-24 254（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # li4nee/Ailoom
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/li4nee/Ailoom) · [官网](https://li4nee.github.io/Ailoom/) · 个人维护
+⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/li4nee/Ailoom) · [官网](https://li4nee.github.io/Ailoom/) · 个人维护
 
 **自托管 AI 客服系统：知识库问答、人工接管与共享收件箱**
 
@@ -47,12 +47,12 @@ AiLoom 是一个自托管的 AI 客户支持平台，将知识索引检索（Pos
 ```mermaid
 xychart-beta
     title "li4nee/Ailoom 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-24"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-12 5 → 2026-12-23 6（+1）
+2026-12-12 5 → 2026-12-24 6（+1）
 
 
 ---

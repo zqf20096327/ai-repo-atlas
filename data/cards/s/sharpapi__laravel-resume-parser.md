@@ -1,6 +1,6 @@
 # sharpapi/laravel-resume-parser
 
-⭐ 10 · PHP · MIT · 推送 2026-09-24 · [GitHub](https://github.com/sharpapi/laravel-resume-parser) · [官网](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing) · 组织维护
+⭐ 10 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sharpapi/laravel-resume-parser) · [官网](https://sharpapi.com/en/catalog/ai/hr-tech/resume-cv-parsing) · 组织维护
 
 **为 Laravel 应用接入简历解析与数据提取的 PHP 包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sharpapi/laravel-resume-parser 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

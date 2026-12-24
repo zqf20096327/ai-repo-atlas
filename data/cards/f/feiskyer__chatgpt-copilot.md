@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "feiskyer/chatgpt-copilot 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "feiskyer/chatgpt-copilot 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 163 --> 166
-    line [164, 165]
+    line [164, 165, 165]
 ```
 
-2026-11-24 164 → 2026-12-23 165（+1）
+2026-11-25 164 → 2026-12-24 165（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dimagi/open-chat-studio
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/dimagi/open-chat-studio) · [官网](https://docs.openchatstudio.com) · 组织维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/dimagi/open-chat-studio) · [官网](https://docs.openchatstudio.com) · 组织维护
 
 **构建、部署与评估 LLM 聊天应用的 Web 平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dimagi/open-chat-studio 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 46 --> 49
-    line [48, 47, 47]
+    title "dimagi/open-chat-studio 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-24 48 → 2026-12-23 47（-1）
+2026-11-25 47 → 2026-12-24 47（+0）
 
 
 ---

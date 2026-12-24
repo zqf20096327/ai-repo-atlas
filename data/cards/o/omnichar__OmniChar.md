@@ -1,6 +1,6 @@
 # omnichar/OmniChar
 
-⭐ 633 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
+⭐ 634 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
 
 **为创作者提供角色 LoRA 训练与跨模型生成的本地训练工作室**
 
@@ -40,6 +40,18 @@
 
 > L28: - **LoRA training** on 8 models, image & video. Ideogram 4.6 trains on a 6GB card.
 > L35: - **Omnichar Cloud** trains without a GPU, & an MCP server lets Claude drive your characters.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omnichar/OmniChar 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 632 --> 635
+    line [633, 634]
+```
+
+2026-12-23 633 → 2026-12-24 634（+1）
 
 
 ---

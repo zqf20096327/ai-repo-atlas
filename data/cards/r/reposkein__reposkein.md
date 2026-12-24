@@ -1,6 +1,6 @@
 # reposkein/reposkein
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/reposkein/reposkein) · [官网](https://www.npmjs.com/package/@reposkein/mcp) · 个人维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/reposkein/reposkein) · [官网](https://www.npmjs.com/package/@reposkein/mcp) · 个人维护
 
 **为 AI 编程 agent 提供代码库代码图谱的本地 MCP 服务**
 
@@ -45,12 +45,12 @@ RepoSkein 用 Tree-sitter 为代码库构建确定性的 Code Property Graph（�
 ```mermaid
 xychart-beta
     title "reposkein/reposkein 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-24"]
     y-axis "stars" 12 --> 15
     line [14, 13, 14, 13, 13]
 ```
 
-2026-11-24 14 → 2026-12-23 13（-1）
+2026-11-25 14 → 2026-12-24 13（-1）
 
 
 ---

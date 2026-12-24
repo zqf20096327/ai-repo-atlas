@@ -1,6 +1,6 @@
 # przeprogramowani/10x-bench
 
-⭐ 15 · Astro · MIT · 推送 2026-12-20 · [GitHub](https://github.com/przeprogramowani/10x-bench) · [官网](https://10xbench.ai/) · 组织维护
+⭐ 15 · Astro · MIT · 推送 2026-12-23 · [GitHub](https://github.com/przeprogramowani/10x-bench) · [官网](https://10xbench.ai/) · 组织维护
 
 **LLM 一次性网站生成基准：多模型结果与评分看板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "przeprogramowani/10x-bench 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

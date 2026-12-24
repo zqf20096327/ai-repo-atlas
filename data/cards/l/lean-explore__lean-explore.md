@@ -1,6 +1,6 @@
 # lean-explore/lean-explore
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
 
 **面向 Lean 4 开发者与 agent 的声明搜索引擎**
 
@@ -46,12 +46,12 @@ LeanExplore 为 Lean 4 声明提供搜索服务，已索引 Mathlib、Batteries�
 ```mermaid
 xychart-beta
     title "lean-explore/lean-explore 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 82 --> 88
-    line [83, 84, 85, 86, 87, 87]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 82 --> 89
+    line [83, 84, 85, 86, 87, 88]
 ```
 
-2026-11-24 83 → 2026-12-23 87（+4）
+2026-11-25 83 → 2026-12-24 88（+5）
 
 
 ---

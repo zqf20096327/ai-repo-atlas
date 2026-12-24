@@ -1,6 +1,6 @@
 # Amet13/paper-pipeline
 
-⭐ 27 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Amet13/paper-pipeline) · 个人维护
+⭐ 27 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Amet13/paper-pipeline) · 个人维护
 
 **论文处理流水线的共享库与三工具一致性标准仓**
 
@@ -45,12 +45,12 @@ paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共�
 ```mermaid
 xychart-beta
     title "Amet13/paper-pipeline 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-12-17 27 → 2026-12-23 27（+0）
+2026-12-17 27 → 2026-12-24 27（+0）
 
 
 ---

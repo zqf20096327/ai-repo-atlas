@@ -1,6 +1,6 @@
 # SirryChen/ClinVerse
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/SirryChen/ClinVerse) · 组织维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/SirryChen/ClinVerse) · 组织维护 · 中文 README
 
 **医疗智能体的多智能体诊断训练与评估环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SirryChen/ClinVerse 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-03", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-03 10 → 2026-12-23 10（+0）
+2026-12-03 10 → 2026-12-24 11（+1）
 
 
 ---

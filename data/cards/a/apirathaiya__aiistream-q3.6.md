@@ -1,6 +1,6 @@
 # apirathaiya/aiistream-q3.6
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/apirathaiya/aiistream-q3.6) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-09-29 · [GitHub](https://github.com/apirathaiya/aiistream-q3.6) · 个人维护
 
 **在 16GB Mac 上逐字节一致地流式运行 Qwen3.6-35B MoE 的引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apirathaiya/aiistream-q3.6 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 19（+2）
 
 
 ---

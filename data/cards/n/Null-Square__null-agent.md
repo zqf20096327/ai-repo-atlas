@@ -1,6 +1,6 @@
 # Null-Square/null-agent
 
-⭐ 37 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 个人维护
+⭐ 37 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Null-Square/null-agent) · [官网](https://nullsquare.net) · 个人维护
 
 **面向安全测试者的本地优先 AI 渗透测试平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Null-Square/null-agent 星数(近 4 点)"
-    x-axis ["2026-11-27", "2026-12-09", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-17", "2026-12-24"]
     y-axis "stars" 36 --> 39
     line [37, 38, 37, 37]
 ```
 
-2026-11-27 37 → 2026-12-23 37（+0）
+2026-11-27 37 → 2026-12-24 37（+0）
 
 
 ---

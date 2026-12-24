@@ -1,6 +1,6 @@
 # MichaelShii/dsh-plugin-teamflow
 
-⭐ 26 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MichaelShii/dsh-plugin-teamflow) · 个人维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/MichaelShii/dsh-plugin-teamflow) · 个人维护 · 中文 README
 
 **研发团队多 Agent 流水线插件：一句话需求走到验收交付**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）宿主的分发插件，把用户一句话需求编排�
 ```mermaid
 xychart-beta
     title "MichaelShii/dsh-plugin-teamflow 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24"]
     y-axis "stars" 22 --> 27
-    line [23, 24, 25, 24, 25, 26, 26]
+    line [23, 24, 25, 24, 25, 26, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 26（+3）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

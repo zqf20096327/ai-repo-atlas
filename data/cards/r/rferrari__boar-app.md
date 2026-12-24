@@ -1,6 +1,6 @@
 # rferrari/boar-app
 
-⭐ 48 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
+⭐ 48 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rferrari/boar-app) · [官网](https://boarapp.com) · 个人维护
 
 **手机离线运行的开源 AI 研究助手，回答附来源引文**
 
@@ -48,13 +48,13 @@ BOAR 是一个在手机本地运行的开源研究助手：内置语言模型（
 
 ```mermaid
 xychart-beta
-    title "rferrari/boar-app 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-10", "2026-12-23"]
+    title "rferrari/boar-app 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 44 --> 49
-    line [45, 46, 47, 48]
+    line [45, 46, 47, 48, 48]
 ```
 
-2026-11-24 45 → 2026-12-23 48（+3）
+2026-11-25 45 → 2026-12-24 48（+3）
 
 
 ---

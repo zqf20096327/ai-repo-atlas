@@ -1,6 +1,6 @@
 # DepressionCenter/AI-prompt-database
 
-⭐ 19 · CSS · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/DepressionCenter/AI-prompt-database) · [官网](https://teamdynamix.umich.edu/TDClient/210/DepressionCenter/KB/Article/10725/Tips-for-using-U-M-Generative-AI-Tools) · 组织维护
+⭐ 20 · CSS · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/DepressionCenter/AI-prompt-database) · [官网](https://teamdynamix.umich.edu/TDClient/210/DepressionCenter/KB/Article/10725/Tips-for-using-U-M-Generative-AI-Tools) · 组织维护
 
 **密歇根大学维护的可复用 AI 提示词模板库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DepressionCenter/AI-prompt-database 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 18 → 2026-12-24 20（+2）
 
 
 ---

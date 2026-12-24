@@ -1,6 +1,6 @@
 # Avazbek22/DevProjex
 
-⭐ 51 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Avazbek22/DevProjex) · [官网](https://github.com/Avazbek22/DevProjex) · 个人维护
+⭐ 52 · C# · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Avazbek22/DevProjex) · [官网](https://github.com/Avazbek22/DevProjex) · 个人维护
 
 **为 Claude Code 等 coding agent 提供低 token、脱敏代码上下文的 MCP 服务器**
 
@@ -46,13 +46,13 @@ DevProjex 由本地 MCP 服务器、桌面应用（Avalonia）、Terminal Worksp
 
 ```mermaid
 xychart-beta
-    title "Avazbek22/DevProjex 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 44 --> 52
-    line [45, 46, 47, 48, 51, 51]
+    title "Avazbek22/DevProjex 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 45 --> 53
+    line [46, 47, 48, 51, 52]
 ```
 
-2026-11-24 45 → 2026-12-23 51（+6）
+2026-11-25 46 → 2026-12-24 52（+6）
 
 
 ---

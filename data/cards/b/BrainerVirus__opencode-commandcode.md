@@ -1,6 +1,6 @@
 # BrainerVirus/opencode-commandcode
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BrainerVirus/opencode-commandcode) · [官网](https://www.npmjs.com/package/@brainervirus/opencode-commandcode) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BrainerVirus/opencode-commandcode) · [官网](https://www.npmjs.com/package/@brainervirus/opencode-commandcode) · 个人维护
 
 **为 OpenCode 接入 Command Code Provider API 的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrainerVirus/opencode-commandcode 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
+    title "BrainerVirus/opencode-commandcode 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 14
-    line [11, 12, 13]
+    line [11, 12, 13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

@@ -1,10 +1,10 @@
 # JetBrains/koog
 
-⭐ 4,698 · Kotlin · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/JetBrains/koog) · [官网](https://docs.koog.ai) · 组织维护
+⭐ 4,699 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/JetBrains/koog) · [官网](https://docs.koog.ai) · 组织维护
 
-**JVM/Kotlin 多平台 AI agent 构建框架**
+**为 JVM/多平台开发者提供构建 AI Agent 的 Kotlin 框架**
 
-Koog 是 JetBrains 开源的 Kotlin 框架，用于以惯用 Kotlin/Java API 构建并运行 AI agent，覆盖 JVM、JS、WasmJS、Android、iOS 目标。核心机制包括：工具调用、图式工作流、状态持久化与重试、会话历史压缩、运行中切换 LLM 提供商、MCP/ACP 协议集成、基于向量嵌入的 RAG 记忆、流式 API 与 OpenTelemetry 可观测性。通过 Gradle/Maven 依赖引入，JVM 需 JDK 17+，遵循语义化版本。
+JetBrains 开源的 Kotlin 框架，用于以纯 Kotlin/Java API 构建并运行 AI Agent，支持工具调用、复杂工作流与用户交互。基于 Kotlin Multiplatform，可部署到 JVM、JS、WasmJS、Android 与 iOS。内置重试与状态持久化容错、历史压缩、RAG 与记忆、流式 API、图式工作流、MCP/ACP 集成、OpenTelemetry 可观测性（W&B Weave、Langfuse），并支持多 LLM 间切换且保留对话历史。经 Maven Central 以 Gradle/Maven 依赖引入，要求 JDK 17+ 与 Kotlin 2.3.10+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Koog 是 JetBrains 开源的 Kotlin 框架，用于以惯用 Kotlin/Java API 构
 
 ## 能力要点
 
-- 多平台部署：JVM/JS/WasmJS/Android/iOS
-- Agent 持久化与内置重试的容错机制
-- 不丢失历史的运行时 LLM 切换
-- MCP 与 ACP 协议集成、可组合的模块化特性系统
+- Kotlin Multiplatform 覆盖 JVM/JS/WasmJS/Android/iOS 部署
+- 内置重试、状态持久化与 LLM 切换的容错机制
+- MCP 与 Agent Client Protocol 集成、向量嵌入 RAG 记忆
+- Spring Boot/Ktor 集成与 OpenTelemetry 可观测性导出
 
 ## 适用场景
 
-- 在 Spring Boot/Ktor 应用中嵌入 AI agent
-- 构建跨后端与移动端的多平台 agent
-- 用图式工作流编排复杂的多工具 agent 行为
-- 对 agent 执行做追踪与可观测性监控
+- 用 Kotlin/Java 在后端服务中构建企业级 AI Agent
+- 开发能运行在 Android/iOS 上的跨平台智能体应用
+- 需要在多 LLM 提供商间切换并保留会话历史的场景
 
 ## 场景标签
 
@@ -47,13 +46,13 @@ Koog 是 JetBrains 开源的 Kotlin 框架，用于以惯用 Kotlin/Java API 构
 ```mermaid
 xychart-beta
     title "JetBrains/koog 星数(近 24 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4665 --> 4701
-    line [4668, 4671, 4674, 4675, 4676, 4678, 4677, 4678, 4680, 4682, 4683, 4686, 4692, 4691, 4690, 4688, 4690, 4689, 4690, 4691, 4692, 4693, 4696, 4698]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4669 --> 4701
+    line [4671, 4674, 4675, 4676, 4678, 4677, 4678, 4680, 4682, 4683, 4686, 4692, 4691, 4690, 4688, 4690, 4689, 4690, 4691, 4692, 4693, 4696, 4698, 4699]
 ```
 
-2026-11-24 4,668 → 2026-12-23 4,698（+30）
+2026-11-25 4,671 → 2026-12-24 4,699（+28）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `95640f84546f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8e6176d8ee13` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # snowfluke/sentimeter
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/snowfluke/sentimeter) · [官网](https://sentimeter.my.id) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/snowfluke/sentimeter) · [官网](https://sentimeter.my.id) · 个人维护
 
 **基于新闻情绪的印尼股市每日买入建议生成系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "snowfluke/sentimeter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 23（-1）
 
 
 ---

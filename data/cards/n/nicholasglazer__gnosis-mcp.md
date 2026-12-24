@@ -1,6 +1,6 @@
 # nicholasglazer/gnosis-mcp
 
-⭐ 33 · Python · MIT · 推送 2026-10-15 · [GitHub](https://github.com/nicholasglazer/gnosis-mcp) · [官网](https://gnosismcp.com) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nicholasglazer/gnosis-mcp) · [官网](https://gnosismcp.com) · 个人维护
 
 **零配置的本地文档搜索 MCP 服务器，供 AI agent 检索自有文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nicholasglazer/gnosis-mcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 31 --> 35
+    line [33, 32, 33, 34]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 34（+1）
 
 
 ---

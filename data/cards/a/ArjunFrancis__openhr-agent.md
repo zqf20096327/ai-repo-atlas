@@ -42,6 +42,18 @@
 > L209: ### Auto-Apply Engine
 > L307: - **Language:** JavaScript (Node.js)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArjunFrancis/openhr-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1120b92f9be5` · [字段定义](../../DATASET.md)*

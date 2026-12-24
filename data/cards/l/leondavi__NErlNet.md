@@ -1,6 +1,6 @@
 # leondavi/NErlNet
 
-⭐ 54 · Python · GPL-3.0 · 推送 2026-03-08 · [GitHub](https://github.com/leondavi/NErlNet) · 个人维护
+⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/leondavi/NErlNet) · 个人维护
 
 **在 IoT 设备上研究部署分布式机器学习的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leondavi/NErlNet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-24 54 → 2026-12-23 54（+0）
+2026-11-25 54 → 2026-12-24 54（+0）
 
 
 ---

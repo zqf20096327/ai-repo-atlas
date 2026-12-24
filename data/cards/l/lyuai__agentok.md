@@ -1,6 +1,6 @@
 # lyuai/agentok
 
-⭐ 426 · TypeScript · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/lyuai/agentok) · [官网](http://studio.agentok.ai/) · 个人维护
+⭐ 425 · TypeScript · NOASSERTION · 推送 2026-07-08 · [GitHub](https://github.com/lyuai/agentok) · [官网](http://studio.agentok.ai/) · 个人维护
 
 **可视化拖拽构建 AG2 多智能体应用并生成 Python 代码的 Studio**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lyuai/agentok 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-17", "2026-12-23"]
+    title "lyuai/agentok 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-17", "2026-12-24"]
     y-axis "stars" 424 --> 428
-    line [426, 425, 426, 425, 426, 427, 426, 426]
+    line [425, 426, 425, 426, 427, 426, 425]
 ```
 
-2026-11-24 426 → 2026-12-23 426（+0）
+2026-11-25 425 → 2026-12-24 425（+0）
 
 
 ---

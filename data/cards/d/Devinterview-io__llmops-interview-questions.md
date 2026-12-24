@@ -45,12 +45,12 @@ Devinterview.io 维护的 LLMOps 面试准备知识仓库：以问答形式覆�
 ```mermaid
 xychart-beta
     title "Devinterview-io/llmops-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

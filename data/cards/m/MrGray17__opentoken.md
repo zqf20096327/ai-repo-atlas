@@ -1,6 +1,6 @@
 # MrGray17/opentoken
 
-⭐ 176 · TypeScript · MIT · 推送 2026-05-29 · [GitHub](https://github.com/MrGray17/opentoken) · [官网](https://www.npmjs.com/package/@mrgray17/opentoken) · 个人维护
+⭐ 177 · TypeScript · MIT · 推送 2026-05-29 · [GitHub](https://github.com/MrGray17/opentoken) · [官网](https://www.npmjs.com/package/@mrgray17/opentoken) · 个人维护
 
 **AI 编程 agent 的工具输出压缩引擎，降低 LLM 输入 token 消耗**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MrGray17/opentoken 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 171 --> 177
-    line [172, 173, 175, 176, 176]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 171 --> 178
+    line [172, 173, 175, 176, 177]
 ```
 
-2026-11-24 172 → 2026-12-23 176（+4）
+2026-11-25 172 → 2026-12-24 177（+5）
 
 
 ---

@@ -45,12 +45,12 @@ Human Capability Protocol (HCP) 的 Node.js 参考实现：自托管 HTTP 节点
 ```mermaid
 xychart-beta
     title "TheHumanAPI/the-human-api 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-23 3（+0）
+2026-12-18 3 → 2026-12-24 3（+0）
 
 
 ---

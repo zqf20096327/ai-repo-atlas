@@ -1,6 +1,6 @@
 # mokksy/mokksy
 
-⭐ 55 · Kotlin · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
+⭐ 56 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mokksy/mokksy) · [官网](https://mokksy.dev) · 组织维护
 
 **为开发者提供 LLM/Agent API 的本地 mock 服务器测试方案**
 
@@ -46,12 +46,12 @@ Mokksy 是一个带真实 SSE/NDJSON 流式响应的 mock HTTP 服务器，用�
 ```mermaid
 xychart-beta
     title "mokksy/mokksy 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 52 --> 56
-    line [53, 55, 55]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 52 --> 57
+    line [53, 55, 56]
 ```
 
-2026-12-12 53 → 2026-12-23 55（+2）
+2026-12-12 53 → 2026-12-24 56（+3）
 
 
 ---

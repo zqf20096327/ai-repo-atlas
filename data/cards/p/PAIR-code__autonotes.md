@@ -45,13 +45,13 @@ PAIR-code（Google）发布的实验性 AI 笔记应用原型：支持导入/新
 
 ```mermaid
 xychart-beta
-    title "PAIR-code/autonotes 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    title "PAIR-code/autonotes 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-24 45 → 2026-12-23 46（+1）
+2026-11-25 46 → 2026-12-24 46（+0）
 
 
 ---

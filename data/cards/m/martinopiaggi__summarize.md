@@ -1,6 +1,6 @@
 # martinopiaggi/summarize
 
-⭐ 243 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
+⭐ 243 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
 
 **从 11+ 来源生成视频 AI 摘要的多接口工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "martinopiaggi/summarize 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "martinopiaggi/summarize 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-03", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 237 --> 244
-    line [238, 239, 238, 239, 241, 242, 243, 243]
+    line [239, 238, 239, 241, 242, 243, 243]
 ```
 
-2026-11-24 238 → 2026-12-23 243（+5）
+2026-11-25 239 → 2026-12-24 243（+4）
 
 
 ---

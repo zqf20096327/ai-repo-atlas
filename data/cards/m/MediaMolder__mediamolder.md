@@ -1,6 +1,6 @@
 # MediaMolder/mediamolder
 
-⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-19 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
+⭐ 113 · Go · LGPL-2.1 · 推送 2026-12-23 · [GitHub](https://github.com/MediaMolder/mediamolder) · 个人维护
 
 **FFmpeg 的图形化重设计：JSON 图配置的媒体处理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MediaMolder/mediamolder 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 112 --> 114
     line [113, 113]
 ```
 
-2026-11-24 113 → 2026-12-23 113（+0）
+2026-11-25 113 → 2026-12-24 113（+0）
 
 
 ---

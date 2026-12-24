@@ -1,6 +1,6 @@
 # jjjjjjjjnnjnn/open-koma
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
 
 **8 GB 显卡本地运行的动漫视频生成导演流水线**
 
@@ -40,6 +40,18 @@ Apache-2.0 的本地文生视频导演编排工具：输入一句自然语言愿
 > L3:  Wish-to-Video, locally. Break closed-model paywalls.
 > L47: 1. **StoryRoom 5-step script + `G6` (`koma_h3/wish_brain/story_room.py`, `critic/story_critic.py`)**
 > L105: |`--execution-mode`|`native`|`native` (zero-daemon planner) or opt-in `external_legacy` (ComfyUI / external LLM)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jjjjjjjjnnjnn/open-koma 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-23 3 → 2026-12-24 5（+2）
 
 
 ---

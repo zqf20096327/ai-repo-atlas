@@ -1,6 +1,6 @@
 # HengXin666/HX-CF-Drive
 
-⭐ 5 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/HengXin666/HX-CF-Drive) · [官网](https://hengxin666.github.io/HX-CF-Drive/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HengXin666/HX-CF-Drive) · [官网](https://hengxin666.github.io/HX-CF-Drive/) · 个人维护 · 中文 README
 
 **自托管者：在 Cloudflare 免费额度上用 Telegram 频道搭建网盘**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "HengXin666/HX-CF-Drive 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-24"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-14 3 → 2026-12-23 5（+2）
+2026-12-14 3 → 2026-12-24 5（+2）
 
 
 ---

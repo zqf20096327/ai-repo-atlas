@@ -1,6 +1,6 @@
 # badhope/astra
 
-⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/badhope/astra) · [官网](https://xingji.badhope.top) · 个人维护 · 中文 README
+⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/badhope/astra) · [官网](https://xingji.badhope.top) · 个人维护 · 中文 README
 
 **自托管 AI 网关+Agent 工作台：聚合模型接入与多步任务执行**
 
@@ -46,12 +46,12 @@ Astra 将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作台合并为单�
 ```mermaid
 xychart-beta
     title "badhope/astra 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 48 --> 52
     line [49, 51, 51]
 ```
 
-2026-12-21 49 → 2026-12-23 51（+2）
+2026-12-21 49 → 2026-12-24 51（+2）
 
 
 ---

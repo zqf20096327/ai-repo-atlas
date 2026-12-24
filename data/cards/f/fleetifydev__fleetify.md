@@ -1,6 +1,6 @@
 # fleetifydev/fleetify
 
-⭐ 17 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
+⭐ 17 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/fleetifydev/fleetify) · [官网](https://fleetify.dev) · 组织维护
 
 **在一个桌面应用中并行运行多个 AI 编码代理的控制中心**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fleetifydev/fleetify 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-18", "2026-12-24"]
     y-axis "stars" 5 --> 18
     line [6, 13, 15, 16, 17, 17]
 ```
 
-2026-11-25 6 → 2026-12-23 17（+11）
+2026-11-25 6 → 2026-12-24 17（+11）
 
 
 ---

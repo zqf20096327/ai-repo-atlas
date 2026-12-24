@@ -1,6 +1,6 @@
 # doocs/anything-md
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/doocs/anything-md) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/doocs/anything-md) · 组织维护 · 中文 README
 
 **部署在 Cloudflare Workers 上的 URL/文档转 Markdown API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "doocs/anything-md 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

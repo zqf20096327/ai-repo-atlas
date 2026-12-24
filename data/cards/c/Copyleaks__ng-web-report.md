@@ -1,6 +1,6 @@
 # Copyleaks/ng-web-report
 
-⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Copyleaks/ng-web-report) · [官网](https://copyleaks.com) · 组织维护
+⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Copyleaks/ng-web-report) · [官网](https://copyleaks.com) · 组织维护
 
 **Angular 组件库：在应用内渲染查重与 AI 检测报告**
 
@@ -45,12 +45,12 @@ Copyleaks 官方发布的 Angular 模块，用于在其应用中嵌入查重与 
 ```mermaid
 xychart-beta
     title "Copyleaks/ng-web-report 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

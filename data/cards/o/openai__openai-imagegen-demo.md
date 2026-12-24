@@ -1,6 +1,6 @@
 # openai/openai-imagegen-demo
 
-⭐ 100 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
+⭐ 101 · TypeScript · MIT · 推送 2026-11-05 · [GitHub](https://github.com/openai/openai-imagegen-demo) · 组织维护
 
 **OpenAI Image API 的 Next.js 大头贴风格图生成演示应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "openai/openai-imagegen-demo 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 94 --> 101
-    line [95, 96, 97, 98, 100, 100]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 94 --> 102
+    line [95, 96, 97, 98, 100, 101]
 ```
 
-2026-11-24 95 → 2026-12-23 100（+5）
+2026-11-25 95 → 2026-12-24 101（+6）
 
 
 ---

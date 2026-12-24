@@ -44,13 +44,13 @@ Towards AI 团队构建的对话式 AI 导师：Next.js 前端 + FastAPI 后端�
 
 ```mermaid
 xychart-beta
-    title "towardsai/ai-tutor-app 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "towardsai/ai-tutor-app 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-24 34 → 2026-12-23 35（+1）
+2026-11-25 35 → 2026-12-24 35（+0）
 
 
 ---

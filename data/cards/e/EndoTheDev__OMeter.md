@@ -1,6 +1,6 @@
 # EndoTheDev/OMeter
 
-⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EndoTheDev/OMeter) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EndoTheDev/OMeter) · 个人维护
 
 **Ollama 模型性能基准测试 CLI：跨本地与云端测 TTFT/TPS**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EndoTheDev/OMeter 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 25 --> 30
-    line [29, 28, 27, 26, 26]
+    title "EndoTheDev/OMeter 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 25 --> 29
+    line [28, 27, 26, 26]
 ```
 
-2026-11-24 29 → 2026-12-23 26（-3）
+2026-11-25 28 → 2026-12-24 26（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # second-state/echokit_box
 
-⭐ 220 · Rust · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/second-state/echokit_box) · [官网](https://echokit.dev/) · 组织维护
+⭐ 221 · Rust · GPL-3.0 · 推送 2026-05-05 · [GitHub](https://github.com/second-state/echokit_box) · [官网](https://echokit.dev/) · 组织维护
 
 **EchoKit 语音设备的 ESP32 固件（Rust 编写）**
 
@@ -44,12 +44,12 @@ Second State 维护的 EchoKit 语音设备固件，面向 ESP32-S3（xtensa-esp
 ```mermaid
 xychart-beta
     title "second-state/echokit_box 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 217 --> 221
-    line [218, 219, 220, 220]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 217 --> 222
+    line [218, 219, 220, 221]
 ```
 
-2026-11-24 218 → 2026-12-23 220（+2）
+2026-11-25 218 → 2026-12-24 221（+3）
 
 
 ---

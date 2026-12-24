@@ -1,6 +1,6 @@
 # gogi2305/PDF2MD
 
-⭐ 13 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gogi2305/PDF2MD) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gogi2305/PDF2MD) · 个人维护 · 中文 README
 
 **桌面应用：批量把文档转 Markdown 并检索问答（带引用）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gogi2305/PDF2MD 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 13（+0）
 
 
 ---

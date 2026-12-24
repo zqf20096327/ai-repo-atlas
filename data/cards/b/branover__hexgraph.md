@@ -1,6 +1,6 @@
 # branover/hexgraph
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/branover/hexgraph) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/branover/hexgraph) · 个人维护
 
 **自托管 AI 漏洞研究工作台：对二进制/固件做分析并记录到类型化图谱**
 
@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "branover/hexgraph 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

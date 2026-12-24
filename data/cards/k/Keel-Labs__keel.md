@@ -45,13 +45,13 @@ Electron 桌面应用（macOS/Windows）：以磁盘上的纯 markdown 文件夹
 
 ```mermaid
 xychart-beta
-    title "Keel-Labs/keel 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 50 --> 53
-    line [51, 52, 52]
+    title "Keel-Labs/keel 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 51 --> 53
+    line [52, 52]
 ```
 
-2026-11-24 51 → 2026-12-23 52（+1）
+2026-11-25 52 → 2026-12-24 52（+0）
 
 
 ---

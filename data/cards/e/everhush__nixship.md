@@ -1,6 +1,6 @@
 # everhush/nixship
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/everhush/nixship) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/everhush/nixship) · 个人维护
 
 **给自托管开发者的 Nix flake 应用部署控制台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "everhush/nixship 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

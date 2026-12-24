@@ -1,6 +1,6 @@
 # karlkfi/claude-bouncer
 
-⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/karlkfi/claude-bouncer) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/karlkfi/claude-bouncer) · 个人维护
 
 **为 Claude Code 提供 PreToolUse 钩子防护的插件市场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "karlkfi/claude-bouncer 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 14（+1）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

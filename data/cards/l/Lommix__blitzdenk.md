@@ -1,6 +1,6 @@
 # Lommix/blitzdenk
 
-⭐ 14 · Zig · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Lommix/blitzdenk) · [官网](https://blitzdenk.com) · 个人维护
+⭐ 14 · Zig · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lommix/blitzdenk) · [官网](https://blitzdenk.com) · 个人维护
 
 **用 Lua 编写的可自我改写的极简编码 agent harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lommix/blitzdenk 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 14（+1）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

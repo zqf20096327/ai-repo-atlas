@@ -1,6 +1,6 @@
 # Bndrwe/idea-generation
 
-⭐ 8 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Bndrwe/idea-generation) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Bndrwe/idea-generation) · 个人维护
 
 **给 Claude/Codex 用户的反套路创意生成技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bndrwe/idea-generation 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 9
-    line [3, 5, 7, 8]
+    title "Bndrwe/idea-generation 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 10
+    line [3, 5, 7, 8, 9]
 ```
 
-2026-11-24 3 → 2026-12-23 8（+5）
+2026-11-25 3 → 2026-12-24 9（+6）
 
 
 ---

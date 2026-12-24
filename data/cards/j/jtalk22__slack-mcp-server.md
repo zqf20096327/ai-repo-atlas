@@ -1,6 +1,6 @@
 # jtalk22/slack-mcp-server
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/jtalk22/slack-mcp-server) · [官网](https://mcp.revasserlabs.com) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jtalk22/slack-mcp-server) · [官网](https://mcp.revasserlabs.com) · 个人维护
 
 **把 Slack 会话暴露为 25 个 MCP 工具的本地服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jtalk22/slack-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-19 33 → 2026-12-23 33（+0）
+2026-12-19 33 → 2026-12-24 33（+0）
 
 
 ---

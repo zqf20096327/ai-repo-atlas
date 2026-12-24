@@ -1,6 +1,6 @@
 # Loom-AI-Labs/ai-fabric-framework
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Loom-AI-Labs/ai-fabric-framework) · [官网](https://ai-fabric.dev) · 组织维护
+⭐ 11 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Loom-AI-Labs/ai-fabric-framework) · [官网](https://ai-fabric.dev) · 组织维护
 
 **Java/Spring Boot 应用的 AI 编排框架：RAG、受治理动作与多租户安全**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Loom-AI-Labs/ai-fabric-framework 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

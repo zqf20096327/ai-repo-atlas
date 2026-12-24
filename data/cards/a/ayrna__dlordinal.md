@@ -1,6 +1,6 @@
 # ayrna/dlordinal
 
-⭐ 75 · Python · BSD-3-Clause · 推送 2026-12-14 · [GitHub](https://github.com/ayrna/dlordinal) · 组织维护
+⭐ 75 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/ayrna/dlordinal) · 组织维护
 
 **深度学习序数分类方法的 Python 工具库**
 
@@ -44,13 +44,13 @@ dlordinal 是基于 PyTorch 的 Python 库，汇集文献中的深度序数分�
 
 ```mermaid
 xychart-beta
-    title "ayrna/dlordinal 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 73 --> 76
-    line [74, 75, 75]
+    title "ayrna/dlordinal 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 74 --> 76
+    line [75, 75]
 ```
 
-2026-11-24 74 → 2026-12-23 75（+1）
+2026-11-25 75 → 2026-12-24 75（+0）
 
 
 ---

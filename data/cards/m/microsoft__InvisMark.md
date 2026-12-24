@@ -1,6 +1,6 @@
 # microsoft/InvisMark
 
-⭐ 68 · Jupyter Notebook · MIT · 推送 2026-04-13 · [GitHub](https://github.com/microsoft/InvisMark) · 组织维护
+⭐ 67 · Jupyter Notebook · MIT · 推送 2026-04-13 · [GitHub](https://github.com/microsoft/InvisMark) · 组织维护
 
 **AI 生成图像的不可见鲁棒水印方法论文代码**
 
@@ -44,12 +44,12 @@ WACV2025 论文 InvisMark 的源码仓库，为 AI 生成图像添加不可见�
 ```mermaid
 xychart-beta
     title "microsoft/InvisMark 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
     y-axis "stars" 66 --> 69
-    line [67, 68, 68]
+    line [67, 68, 67]
 ```
 
-2026-11-24 67 → 2026-12-23 68（+1）
+2026-11-25 67 → 2026-12-24 67（+0）
 
 
 ---

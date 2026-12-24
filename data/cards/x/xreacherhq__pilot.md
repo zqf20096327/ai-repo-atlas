@@ -1,6 +1,6 @@
 # xreacherhq/pilot
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/xreacherhq/pilot) · [官网](https://xreacher.com/pilot) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xreacherhq/pilot) · [官网](https://xreacher.com/pilot) · 组织维护
 
 **终端里的外贸/销售获客 AI agent：找线索、写文案、跑外联活动**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xreacherhq/pilot 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    title "xreacherhq/pilot 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-23 4（+1）
+2026-12-17 3 → 2026-12-24 4（+1）
 
 
 ---

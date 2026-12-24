@@ -1,6 +1,6 @@
 # FavioVazquez/learnship
 
-⭐ 63 · Shell · MIT · 推送 2026-05-28 · [GitHub](https://github.com/FavioVazquez/learnship) · [官网](https://faviovazquez.github.io/learnship/) · 个人维护
+⭐ 62 · Shell · MIT · 推送 2026-05-28 · [GitHub](https://github.com/FavioVazquez/learnship) · [官网](https://faviovazquez.github.io/learnship/) · 个人维护
 
 **给 AI 编程 agent 用户的上下文工程与规范驱动开发脚手架**
 
@@ -46,12 +46,12 @@ learnship 是一个安装在 AI 编程 agent（Claude Code、Cursor、Windsurf�
 ```mermaid
 xychart-beta
     title "FavioVazquez/learnship 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
     y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    line [62, 63, 62]
 ```
 
-2026-11-24 62 → 2026-12-23 63（+1）
+2026-11-25 62 → 2026-12-24 62（+0）
 
 
 ---

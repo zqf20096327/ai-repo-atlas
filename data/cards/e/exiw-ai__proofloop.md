@@ -46,12 +46,12 @@ Proofloop 是一个 Python 3.12+ 的 AI agent 编排器，用于长时间编码�
 ```mermaid
 xychart-beta
     title "exiw-ai/proofloop 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-24 37 → 2026-12-23 37（+0）
+2026-11-25 37 → 2026-12-24 37（+0）
 
 
 ---

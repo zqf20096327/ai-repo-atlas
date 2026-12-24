@@ -1,6 +1,6 @@
 # chapin666/NuClaw
 
-⭐ 16 · C++ · 推送 2026-04-03 · [GitHub](https://github.com/chapin666/NuClaw) · [官网](https://chapin666.github.io/NuClaw/) · 个人维护 · 中文 README
+⭐ 15 · C++ · 推送 2026-04-03 · [GitHub](https://github.com/chapin666/NuClaw) · [官网](https://chapin666.github.io/NuClaw/) · 个人维护 · 中文 README
 
 **C++17 从零构建 AI Agent 的渐进式教程项目（21 章）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chapin666/NuClaw 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-24"]
     y-axis "stars" 11 --> 17
-    line [12, 13, 14, 16, 16]
+    line [12, 13, 14, 16, 15]
 ```
 
-2026-11-24 12 → 2026-12-23 16（+4）
+2026-11-25 12 → 2026-12-24 15（+3）
 
 
 ---

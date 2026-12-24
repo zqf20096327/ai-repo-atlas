@@ -1,10 +1,10 @@
 # agentset-ai/agentset
 
-⭐ 2,140 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/agentset-ai/agentset) · [官网](https://agentset.ai) · 组织维护
+⭐ 2,140 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agentset-ai/agentset) · [官网](https://agentset.ai) · 组织维护
 
-**开源 RAG 平台：从摄入到托管的端到端工具链**
+**开源 RAG 平台：为开发者提供构建、评估与部署 RAG 应用的端到端工具**
 
-Agentset 是构建、评估与上线 RAG 及 agentic 应用的开源平台，提供端到端工具链：文档摄入、分块、向量索引、评估基准、带引用的聊天 playground、多租户、托管（预览链接与自定义域名），以及 API 与类型化 SDK（含 OpenAPI 规范）。模型与向量库可自选（model agnostic），技术栈基于 TypeScript、Next.js、AI SDK、Prisma、Supabase 与 Trigger.dev。可通过 Agentset Cloud（免费额度 1,000 页/10,000 次检索）使用，或按官方指南自托管，本地开发用 bun 运行脚本。
+Agentset 是一个用于构建、评估与部署生产级 RAG 与 agentic 应用的开源平台，提供从数据摄取、分块、嵌入、向量索引到检索的完整流程，附带评估/基准、聊天 playground、托管部署与开发者 API。模型层面声明为 agnostic，可搭配用户自选的 LLM、嵌入模型与向量数据库；内置多租户支持，提供类型化 SDK 与 OpenAPI 规范。使用 TypeScript、TanStack Start、AI SDK、Drizzle、Supabase 与 Trigger.dev 构建，采用 MIT 许可，支持云服务与自托管两种方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Agentset 是构建、评估与上线 RAG 及 agentic 应用的开源平台，提
 
 ## 能力要点
 
-- Turnkey RAG：摄入、分块、嵌入、检索一体化
-- Model agnostic：可自选 LLM、嵌入模型与向量库
-- 内置多租户与 API + 类型化 SDK（OpenAPI 规范）
-- 带消息编辑与引用的聊天 playground，支持生产托管
+- 端到端工具链：摄取、分块、嵌入、检索、评估与托管
+- 模型无关：支持自选 LLM、嵌入与向量数据库
+- 带引用的聊天 playground 与内置多租户
+- API + 类型化 SDK，提供 OpenAPI 规范
 
 ## 适用场景
 
-- 为自有应用搭建带引用的 RAG 问答服务
-- 自托管一套多租户的知识检索平台
-- 对 RAG 检索质量做评估与基准测试
+- 快速搭建带引用来源的 RAG 问答应用
+- 自托管一套多租户 RAG 服务给团队使用
+- 对 RAG 流水线做评估与基准测试
 
 ## 场景标签
 
@@ -38,21 +38,20 @@ Agentset 是构建、评估与上线 RAG 及 agentic 应用的开源平台，提
 ## 证据(README 行号)
 
 > L21: Agentset is the open-source platform to build, evaluate, and ship production-ready RAG and agentic applications. It
-> L27: - Turnkey RAG: ingestion, chunking, embeddings, and retrieval
-> L31: - API + typed SDKs, OpenAPI spec
+> L28: - Model agnostic: works with your choice of LLM, embeddings, and vector DB
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "agentset-ai/agentset 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-24"]
     y-axis "stars" 2129 --> 2141
     line [2130, 2132, 2134, 2136, 2137, 2136, 2137, 2138, 2140, 2140]
 ```
 
-2026-11-24 2,130 → 2026-12-23 2,140（+10）
+2026-11-25 2,130 → 2026-12-24 2,140（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f4d856082bc6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `adc3623d7bbc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # aimacode/aima-julia
 
-⭐ 129 · Julia · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aimacode/aima-julia) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
+⭐ 129 · Julia · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aimacode/aima-julia) · [官网](https://aima.cs.berkeley.edu/) · 组织维护
 
 **AIMA 教材算法的 Julia 实现：配套学习与运行代码**
 
@@ -45,12 +45,12 @@ Russell 和 Norvig 所著《Artificial Intelligence: A Modern Approach》一书�
 ```mermaid
 xychart-beta
     title "aimacode/aima-julia 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-23"]
+    x-axis ["2026-11-30", "2026-12-24"]
     y-axis "stars" 128 --> 130
     line [129, 129]
 ```
 
-2026-11-30 129 → 2026-12-23 129（+0）
+2026-11-30 129 → 2026-12-24 129（+0）
 
 
 ---

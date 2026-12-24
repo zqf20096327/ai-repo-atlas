@@ -1,6 +1,6 @@
 # payloadcms/skills
 
-⭐ 180 · 推送 2026-08-10 · [GitHub](https://github.com/payloadcms/skills) · 组织维护
+⭐ 179 · 推送 2026-08-10 · [GitHub](https://github.com/payloadcms/skills) · 组织维护
 
 **面向 AI 编码 agent 的 Payload CMS 开发技能包**
 
@@ -42,13 +42,13 @@ Payload 官方维护的 AI agent 技能集合：以打包的指令与脚本形�
 
 ```mermaid
 xychart-beta
-    title "payloadcms/skills 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-23"]
+    title "payloadcms/skills 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-23", "2026-12-24"]
     y-axis "stars" 174 --> 181
-    line [175, 176, 177, 178, 179, 180]
+    line [175, 176, 177, 178, 179, 180, 179]
 ```
 
-2026-11-24 175 → 2026-12-23 180（+5）
+2026-11-25 175 → 2026-12-24 179（+4）
 
 
 ---

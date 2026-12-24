@@ -40,6 +40,18 @@ TGRS 2021 论文 Fully Contextual Network 的官方实现，面向图像级高�
 > L28: ## Usage
 > L44: Then the evalution accuracies, the trained models and the classification map are separately saved.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DotWang/FullyContNet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-23 13 → 2026-12-24 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9e31a7ebfc30` · [字段定义](../../DATASET.md)*

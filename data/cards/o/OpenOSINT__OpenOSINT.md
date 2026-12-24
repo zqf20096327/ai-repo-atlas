@@ -1,10 +1,10 @@
 # OpenOSINT/OpenOSINT
 
-⭐ 2,124 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
+⭐ 2,124 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OpenOSINT/OpenOSINT) · [官网](https://openosint.tech) · 组织维护
 
-**OSINT agent：21+工具以自然语言对话调用，附 MCP server**
+**面向调查者与安全研究员的开源 OSINT 智能体**
 
-面向调查人员与安全研究员的开源 OSINT agent，将 DNS/WHOIS/泄露查询、用户名与邮箱侦察等 22 个公开来源工具置于自然语言界面之后，提供 CLI、REPL、带 3D 地球与实体图谱的 Web UI。默认仅被动查询，主动接触目标的工具需 --allow-active 显式开启且不进入 MCP tools/list。每个发现要求标注所来源的工具调用（由 agent skill 约定，无强制）。通过 uvx/pip 运行，多数工具无需 API key， sherlock/holehe 等需自行安装本地二进制。
+把 22 个公开来源查询工具（DNS/WHOIS/RDAP、泄露库、Shodan 等）封装在自然语言聊天、CLI、Web UI 与 MCP server 之后；默认仅启用被动查询，主动接触目标需 --allow-active 显式开启。工具以真实 Python 代码执行，AI 文本前先列出各检查运行情况；agent skill 要求每条发现引用其工具调用来源。启动无需 API key，部分工具需第三方 key；提供 pip/uvx 安装与 docker compose 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 22 个 OSINT 工具经自然语言界面与 MCP server 暴露
-- 默认被动查询，主动工具需 --allow-active 且不出现在 MCP tools/list
-- Web UI 提供流式聊天、3D 新闻地球与 FollowTheMoney 实体图谱
-- 可在 Claude Code 以插件形式安装，或经 MCP 接入任意客户端
+- 22 个公开来源工具经自然语言接口调用，多数无需 key
+- 默认被动模式：接触目标的工具需 --allow-active 且不出现在 MCP tools/list
+- MCP server 与 Claude Code 插件，兼容 Cursor 等客户端
+- FollowTheMoney 实体图谱与 statement 级来源追溯
 
 ## 适用场景
 
-- 对邮箱、域名、用户名做来源可溯的被动情报查询
-- 给域名做 A–F 级外部暴露（邮件认证/TLS/响应头）评分
-- 通过 Claude Code 或 Cursor 等 MCP 客户端调用 OSINT 工具
+- 对可疑发件邮箱做被动来源核查并给出带出处的判定
+- 以自然语言批量查询域名注册、DNS 与暴露面信息
+- 在 Claude Code / MCP 客户端中直接调用 OSINT 工具链
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L2:  OpenOSINT is an open-source OSINT agent for investigators and security researchers: 22 public-source tools behind a
-> L102: Agents and MCP clients are only offered tools that query third-party sources or compute locally. Anything that tou
+> L26: # Or one direct check, no AI involved. --allow-active lets it contact the domain (TLS, headers)
+> L97: Tools run as real Python code. In the shell, `multi` and the web chat, code lists which checks ran, failed or did n
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "OpenOSINT/OpenOSINT 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 1944 --> 2140
-    line [1960, 1965, 1971, 1973, 1975, 1977, 1979, 2016, 2054, 2057, 2062, 2065, 2068, 2073, 2076, 2083, 2088, 2092, 2096, 2097, 2098, 2107, 2110, 2115, 2117, 2122, 2124]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1950 --> 2139
+    line [1965, 1971, 1973, 1975, 1977, 1979, 2016, 2054, 2057, 2062, 2065, 2068, 2073, 2076, 2083, 2088, 2092, 2096, 2097, 2098, 2107, 2110, 2115, 2117, 2122, 2124, 2124]
 ```
 
-2026-11-24 1,960 → 2026-12-23 2,124（+164）
+2026-11-25 1,965 → 2026-12-24 2,124（+159）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c74f1f58cdfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `88fa3b670338` · [字段定义](../../DATASET.md)*

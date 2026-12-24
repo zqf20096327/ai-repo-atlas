@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Leci37/TensorFlow-stocks-prediction-Machine-learning-RealTime 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 313 --> 316
     line [314, 315, 315]
 ```
 
-2026-11-24 314 → 2026-12-23 315（+1）
+2026-11-25 314 → 2026-12-24 315（+1）
 
 
 ---

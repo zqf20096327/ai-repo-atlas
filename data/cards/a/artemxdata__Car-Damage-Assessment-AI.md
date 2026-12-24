@@ -1,6 +1,6 @@
 # artemxdata/Car-Damage-Assessment-AI
 
-⭐ 25 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/artemxdata/Car-Damage-Assessment-AI) · 个人维护
+⭐ 26 · Jupyter Notebook · MIT · 推送 2026-05-19 · [GitHub](https://github.com/artemxdata/Car-Damage-Assessment-AI) · 个人维护
 
 **面向保险/车队的车辆损伤视觉检测与决策系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "artemxdata/Car-Damage-Assessment-AI 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 25]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-11-24 23 → 2026-12-23 25（+2）
+2026-11-25 23 → 2026-12-24 26（+3）
 
 
 ---

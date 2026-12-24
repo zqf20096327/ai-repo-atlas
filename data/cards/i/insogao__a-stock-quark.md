@@ -1,6 +1,6 @@
 # insogao/a-stock-quark
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/insogao/a-stock-quark) · [官网](https://insogao.github.io/a-stock-quark/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/insogao/a-stock-quark) · [官网](https://insogao.github.io/a-stock-quark/) · 个人维护 · 中文 README
 
 **免费免注册的 A 股历史行情与 Level-2 高频数据集，含退市股便于回测**
 
@@ -40,6 +40,18 @@
 > L3: # a-stock-quark · A 股全市场免费量化数据集（历史行情 + 高频逐笔）
 > L41: - **Full-market coverage (SSE / SZSE / BSE, including delisted stocks)**: Complete **1-minute OHLCV bars** (241 bar
 > L5: **2011 年至今 · 沪深北全市场含退市 · 分钟级/分时 1 分钟线（241 根/日）+ 日线 + 宽基指数 · 另附 Level-2 十档盘口与逐笔 tick 高频数据（含 ETF 与可转债）· Parquet 离线下载 ·
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "insogao/a-stock-quark 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 13
+    line [5, 12]
+```
+
+2026-12-23 5 → 2026-12-24 12（+7）
 
 
 ---

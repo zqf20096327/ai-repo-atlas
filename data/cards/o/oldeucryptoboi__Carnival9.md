@@ -1,6 +1,6 @@
 # oldeucryptoboi/Carnival9
 
-⭐ 12 · TypeScript · MIT · 推送 2026-03-21 · [GitHub](https://github.com/oldeucryptoboi/Carnival9) · [官网](https://github.com/oldeucryptoboi/KarnEvil9) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-03-21 · [GitHub](https://github.com/oldeucryptoboi/Carnival9) · [官网](https://github.com/oldeucryptoboi/KarnEvil9) · 个人维护
 
 **确定性 AI agent 运行时：结构化计划、类型化工具与可回放执行**
 
@@ -46,12 +46,12 @@ TypeScript 实现的开源 agent 运行时，将自然语言任务转为显式�
 ```mermaid
 xychart-beta
     title "oldeucryptoboi/Carnival9 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

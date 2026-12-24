@@ -1,6 +1,6 @@
 # open-mmlab/mmpose
 
-⭐ 8,137 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmpose) · [官网](https://mmpose.readthedocs.io/en/latest/) · 组织维护 · 中文 README
+⭐ 8,139 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-mmlab/mmpose) · [官网](https://mmpose.readthedocs.io/en/latest/) · 组织维护 · 中文 README
 
 **基于 PyTorch 的开源姿态估计工具箱与基准**
 
@@ -40,6 +40,18 @@ MMPose 是 OpenMMLab 项目下的姿态估计开源工具箱，基于 PyTorch（
 > L57: MMPose is an open-source toolbox for pose estimation based on PyTorch.
 > L68:  We support a wide spectrum of mainstream pose analysis tasks in current research community, including 2d multi-per
 > L73:  MMPose implements multiple state-of-the-art (SOTA) deep learning models, including both top-down & bottom-up appro
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-mmlab/mmpose 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 8136 --> 8140
+    line [8137, 8139]
+```
+
+2026-12-23 8,137 → 2026-12-24 8,139（+2）
 
 
 ---

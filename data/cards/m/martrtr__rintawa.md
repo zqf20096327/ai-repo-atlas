@@ -1,6 +1,6 @@
 # martrtr/rintawa
 
-⭐ 24 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
 
 **本地优先的交互式叙事世界运行时，以扩展与 AI 驱动**
 
@@ -45,12 +45,12 @@ Rintawa 是一个本地优先的运行时，用于承载由不可变 RTW 包组�
 ```mermaid
 xychart-beta
     title "martrtr/rintawa 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-14", "2026-12-24"]
     y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    line [22, 23, 24, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 24（+2）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

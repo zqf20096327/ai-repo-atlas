@@ -1,6 +1,6 @@
 # Lotfi-2007/margin
 
-⭐ 17 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lotfi-2007/margin) · 个人维护
+⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/Lotfi-2007/margin) · 个人维护
 
 **Windows 屏幕顶部的 AI 助手：看屏幕、画图讲解、代你操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lotfi-2007/margin 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 18
-    line [5, 10, 13, 16, 17]
+    title "Lotfi-2007/margin 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 19
+    line [5, 10, 13, 16, 17, 18]
 ```
 
-2026-12-19 5 → 2026-12-23 17（+12）
+2026-12-19 5 → 2026-12-24 18（+13）
 
 
 ---

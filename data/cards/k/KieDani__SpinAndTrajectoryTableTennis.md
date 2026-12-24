@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KieDani/SpinAndTrajectoryTableTennis 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "KieDani/SpinAndTrajectoryTableTennis 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 28 --> 31
-    line [29, 30]
+    line [29, 30, 30]
 ```
 
-2026-11-24 29 → 2026-12-23 30（+1）
+2026-11-25 29 → 2026-12-24 30（+1）
 
 
 ---

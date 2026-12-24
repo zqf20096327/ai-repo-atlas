@@ -1,6 +1,6 @@
 # 0xblewalker/dayflow
 
-⭐ 55 · JavaScript · AGPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/0xblewalker/dayflow) · 个人维护 · 中文 README
+⭐ 56 · JavaScript · AGPL-3.0 · 推送 2026-08-16 · [GitHub](https://github.com/0xblewalker/dayflow) · 个人维护 · 中文 README
 
 **面向日常陪伴聊天的缓存感知上下文压缩与遗忘层库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xblewalker/dayflow 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-24 54 → 2026-12-23 55（+1）
+2026-11-25 54 → 2026-12-24 56（+2）
 
 
 ---

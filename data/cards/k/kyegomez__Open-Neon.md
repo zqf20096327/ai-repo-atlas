@@ -1,6 +1,6 @@
 # kyegomez/Open-Neon
 
-⭐ 134 · Python · 推送 2026-12-17 · [GitHub](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) · 个人维护
+⭐ 135 · Python · 推送 2026-12-17 · [GitHub](https://github.com/kyegomez/Open-Neon) · [官网](https://kyegomez.com) · 个人维护
 
 **研究者的 Gemini 4 Neon 风格架构单文件 PyTorch 实现**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kyegomez/Open-Neon 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 147
-    line [4, 94, 114, 123, 131, 132, 134]
+    title "kyegomez/Open-Neon 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 148
+    line [4, 94, 114, 123, 131, 132, 134, 135]
 ```
 
-2026-12-17 4 → 2026-12-23 134（+130）
+2026-12-17 4 → 2026-12-24 135（+131）
 
 
 ---

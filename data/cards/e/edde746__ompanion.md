@@ -1,6 +1,6 @@
 # edde746/ompanion
 
-⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/edde746/ompanion) · [官网](https://ompanion.app) · 个人维护
+⭐ 13 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/edde746/ompanion) · [官网](https://ompanion.app) · 个人维护
 
 **omp 编码 agent 的跨平台 GUI 客户端，支持本地与 SSH/Tailscale 远程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "edde746/ompanion 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-24"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

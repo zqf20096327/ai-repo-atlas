@@ -1,6 +1,6 @@
 # khang99kl/ai-video
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/khang99kl/ai-video) · [官网](https://khang99kl.github.io/ai-video/) · 个人维护
+⭐ 62 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/khang99kl/ai-video) · [官网](https://khang99kl.github.io/ai-video/) · 个人维护
 
 **纯 Python CLI：把主题变成 AI 视频分镜清单与故事板 CSV**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "khang99kl/ai-video 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 9 --> 66
+    line [13, 62]
 ```
 
-2026-12-21 13 → 2026-12-23 13（+0）
+2026-12-21 13 → 2026-12-24 62（+49）
 
 
 ---

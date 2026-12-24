@@ -1,6 +1,6 @@
 # AranNomante/is-bul
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/AranNomante/is-bul) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/AranNomante/is-bul) · 个人维护
 
 **为土耳其求职者匹配 CV 岗位并准备申请材料的 CLI/Agent 工具**
 
@@ -40,6 +40,18 @@
 
 > L7: is-bul finds jobs that fit your CV, in Turkey or remote from Turkey, and gets your applications ready. It collects p
 > L17: 3. **Prepare.** Most applications go out with your general CV and a sheet of ready answers (both from `/cv`), which
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AranNomante/is-bul 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

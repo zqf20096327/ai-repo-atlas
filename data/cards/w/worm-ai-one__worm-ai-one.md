@@ -41,6 +41,18 @@
 > L37: |**`wormgpt-sdk`**|Official Node.js, TypeScript & Python SDK + Cursor/Cline configs|`Node.js` · `Python` · `SSE`|
 > L43: |**`wormgpt-mcp-server`**|Zero-dependency MCP server for Cursor, Claude Desktop, Cline & Windsurf|`MCP` · `Node.js`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "worm-ai-one/worm-ai-one 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `76300250b4ac` · [字段定义](../../DATASET.md)*

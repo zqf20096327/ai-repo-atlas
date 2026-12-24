@@ -1,6 +1,6 @@
 # jobmetric/laravel-toon
 
-⭐ 25 · PHP · MIT · 推送 2025-12-27 · [GitHub](https://github.com/jobmetric/laravel-toon) · [官网](https://packagist.org/packages/jobmetric/laravel-toon) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Laravel 包：将 JSON 编解码为面向 LLM 的 TOON 紧凑格式**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ATOM00blue/machine-learning-library
 
-⭐ 265 · Python · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/ATOM00blue/machine-learning-library) · 个人维护
+⭐ 264 · Python · NOASSERTION · 推送 2026-08-10 · [GitHub](https://github.com/ATOM00blue/machine-learning-library) · 个人维护
 
 **923 篇 ML 论文/讲义策展知识库 + 自研 APRL 表格学习算法**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ATOM00blue/machine-learning-library 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-18", "2026-12-23"]
+    title "ATOM00blue/machine-learning-library 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-18", "2026-12-24"]
     y-axis "stars" 263 --> 267
-    line [265, 264, 265, 266, 265, 265]
+    line [264, 265, 266, 265, 264]
 ```
 
-2026-11-24 265 → 2026-12-23 265（+0）
+2026-11-25 264 → 2026-12-24 264（+0）
 
 
 ---

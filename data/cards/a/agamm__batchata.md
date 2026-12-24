@@ -1,6 +1,6 @@
 # agamm/batchata
 
-⭐ 87 · Python · 推送 2026-04-28 · [GitHub](https://github.com/agamm/batchata) · [官网](https://agamm.github.io/batchata/) · 个人维护
+⭐ 86 · Python · 推送 2026-04-28 · [GitHub](https://github.com/agamm/batchata) · [官网](https://agamm.github.io/batchata/) · 个人维护
 
 **统一 Python API 库：跨厂商提交 AI 批量请求并跟踪成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agamm/batchata 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 85 --> 88
+    line [87, 86]
 ```
 
-2026-11-24 87 → 2026-12-23 87（+0）
+2026-11-25 87 → 2026-12-24 86（-1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mlwithme/MachineLearningWithMe 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    title "mlwithme/MachineLearningWithMe 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-23", "2026-12-24"]
     y-axis "stars" 281 --> 285
-    line [284, 283, 282]
+    line [284, 283, 282, 282]
 ```
 
-2026-11-24 284 → 2026-12-23 282（-2）
+2026-11-25 284 → 2026-12-24 282（-2）
 
 
 ---

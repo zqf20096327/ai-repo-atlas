@@ -1,6 +1,6 @@
 # MattyB95/Jabberjay
 
-⭐ 17 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/MattyB95/Jabberjay) · [官网](https://mattyb95.github.io/Jabberjay/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MattyB95/Jabberjay) · [官网](https://mattyb95.github.io/Jabberjay/) · 个人维护
 
 **合成语音检测工具库：统一 API/CLI 判别音频真伪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MattyB95/Jabberjay 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-24 14 → 2026-12-23 17（+3）
+2026-11-25 14 → 2026-12-24 17（+3）
 
 
 ---

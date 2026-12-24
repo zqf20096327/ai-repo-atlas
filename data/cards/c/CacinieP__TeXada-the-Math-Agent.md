@@ -1,6 +1,6 @@
 # CacinieP/TeXada-the-Math-Agent
 
-⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
+⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/CacinieP/TeXada-the-Math-Agent) · 个人维护 · 中文 README
 
 **本地运行的数学公式识别排版桌面应用：转写为 LaTeX 并预览**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CacinieP/TeXada-the-Math-Agent 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 79 --> 86
-    line [80, 83, 85, 82, 80, 81]
+    line [83, 85, 82, 80, 81, 81]
 ```
 
-2026-11-24 80 → 2026-12-23 81（+1）
+2026-11-25 83 → 2026-12-24 81（-2）
 
 
 ---

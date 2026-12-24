@@ -1,6 +1,6 @@
 # mapleleavessssssss-wq/vivado-mcp
 
-⭐ 186 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/mapleleavessssssss-wq/vivado-mcp) · [官网](https://pypi.org/project/vivado-mcp/) · 个人维护 · 中文 README
+⭐ 187 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/mapleleavessssssss-wq/vivado-mcp) · [官网](https://pypi.org/project/vivado-mcp/) · 个人维护 · 中文 README
 
 **驱动本地 Xilinx Vivado 的 MCP server，供 AI Agent 完成 FPGA 全流程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mapleleavessssssss-wq/vivado-mcp 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 177 --> 187
-    line [178, 180, 181, 180, 181, 182, 183, 185, 186, 186]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 177 --> 188
+    line [178, 180, 181, 180, 181, 182, 183, 185, 186, 187]
 ```
 
-2026-11-24 178 → 2026-12-23 186（+8）
+2026-11-25 178 → 2026-12-24 187（+9）
 
 
 ---

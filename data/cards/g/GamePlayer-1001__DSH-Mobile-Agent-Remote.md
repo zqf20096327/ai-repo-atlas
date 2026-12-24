@@ -1,6 +1,6 @@
 # GamePlayer-1001/DSH-Mobile-Agent-Remote
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) · [官网](https://dsh.claud.ing) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) · [官网](https://dsh.claud.ing) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供手机端控制台的独立插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GamePlayer-1001/DSH-Mobile-Agent-Remote 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

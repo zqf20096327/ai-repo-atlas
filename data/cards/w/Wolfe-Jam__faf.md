@@ -1,6 +1,6 @@
 # Wolfe-Jam/faf
 
-⭐ 18 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Wolfe-Jam/faf) · [官网](https://faf.one) · 个人维护
+⭐ 19 · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Wolfe-Jam/faf) · [官网](https://faf.one) · 个人维护
 
 **给开发者的 IANA 注册 AI 上下文格式规范（.faf）及配套 CLI/MCP 工具链**
 
@@ -47,12 +47,12 @@ FAF 是一个面向 AI 上下文的开放格式规范：以结构化 YAML 文件
 ```mermaid
 xychart-beta
     title "Wolfe-Jam/faf 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

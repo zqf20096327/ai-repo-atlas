@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Likhithasamala/automated-job-application-agent 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23"]
+    title "Likhithasamala/automated-job-application-agent 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-12-17 5 → 2026-12-23 8（+3）
+2026-12-17 5 → 2026-12-24 8（+3）
 
 
 ---

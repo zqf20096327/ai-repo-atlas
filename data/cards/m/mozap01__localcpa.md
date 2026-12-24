@@ -1,6 +1,6 @@
 # mozap01/localcpa
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mozap01/localcpa) · [官网](https://github.com/mozap01/localcpa/releases/latest) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mozap01/localcpa) · [官网](https://localcpa.app) · 个人维护
 
 **面向 CPA 的本地记账/工作底稿应用，可接 Claude 等 agent**
 
@@ -40,6 +40,18 @@
 
 > L17: > 3. **Explore with Claude Desktop (1-click connect) — or use LocalCPA standalone:** in LocalCPA, click **Load Samp
 > L55: - **Who it's for:** CPAs, EAs, bookkeepers, auditors, and small-business owners who want **cash-basis catch-up & mo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mozap01/localcpa 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

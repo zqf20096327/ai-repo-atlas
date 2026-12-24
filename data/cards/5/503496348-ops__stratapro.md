@@ -42,6 +42,18 @@
 > L463: 将 Stratapro 的全部能力暴露为 MCP (Model Context Protocol) 工具，支持 Cursor、Claude Code、Codex 等 AI 编程助手直接调用。
 > L427: |动态权重配置|牛(60/25/15) / 熊(25/50/25) / 震荡(40/35/25) 三档自动切换|✅ 闭环|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "503496348-ops/stratapro 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `89ea122f817e` · [字段定义](../../DATASET.md)*

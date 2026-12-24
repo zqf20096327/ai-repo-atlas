@@ -1,6 +1,6 @@
 # togettoyou/zke
 
-⭐ 111 · Go · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/togettoyou/zke) · 个人维护 · 中文 README
+⭐ 112 · Go · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/togettoyou/zke) · 个人维护 · 中文 README
 
 **AI 原生的多集群 Kubernetes 操作环境与受控 AIOps Agent**
 
@@ -46,12 +46,12 @@ ZKE 把数据中心、私有云、公有云与边缘的多个 Kubernetes 集群�
 ```mermaid
 xychart-beta
     title "togettoyou/zke 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 107 --> 112
-    line [108, 109, 110, 111, 111]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 107 --> 113
+    line [108, 109, 110, 111, 112]
 ```
 
-2026-11-24 108 → 2026-12-23 111（+3）
+2026-11-25 108 → 2026-12-24 112（+4）
 
 
 ---

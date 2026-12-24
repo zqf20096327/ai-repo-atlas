@@ -1,6 +1,6 @@
 # danishashko/yahoo-finance-mcp
 
-⭐ 28 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/danishashko/yahoo-finance-mcp) · [官网](https://www.npmjs.com/package/yahoo-finance-mcp-server) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/danishashko/yahoo-finance-mcp) · [官网](https://www.npmjs.com/package/yahoo-finance-mcp-server) · 个人维护
 
 **给 Claude 等 MCP 客户端提供 Yahoo Finance 免费金融数据的服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danishashko/yahoo-finance-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-24 27 → 2026-12-23 28（+1）
+2026-11-25 27 → 2026-12-24 29（+2）
 
 
 ---

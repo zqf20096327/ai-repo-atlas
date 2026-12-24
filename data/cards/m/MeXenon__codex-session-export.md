@@ -1,6 +1,6 @@
 # MeXenon/codex-session-export
 
-⭐ 131 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/MeXenon/codex-session-export) · 个人维护
+⭐ 130 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/MeXenon/codex-session-export) · 个人维护
 
 **面向 Codex 用户的会话日志导出与过滤终端工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MeXenon/codex-session-export 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-16", "2026-12-24"]
     y-axis "stars" 128 --> 132
-    line [129, 130, 131, 131]
+    line [129, 130, 131, 130]
 ```
 
-2026-11-24 129 → 2026-12-23 131（+2）
+2026-11-25 129 → 2026-12-24 130（+1）
 
 
 ---

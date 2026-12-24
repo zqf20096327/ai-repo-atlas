@@ -1,6 +1,6 @@
 # woheller69/gptAssist
 
-⭐ 472 · Java · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/woheller69/gptAssist) · 个人维护
+⭐ 473 · Java · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/woheller69/gptAssist) · 个人维护
 
 **Android 上的 ChatGPT WebView 轻量封装应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "woheller69/gptAssist 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 466 --> 473
-    line [467, 468, 470, 471, 472, 472]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-10", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 466 --> 474
+    line [467, 468, 470, 471, 472, 473]
 ```
 
-2026-11-24 467 → 2026-12-23 472（+5）
+2026-11-25 467 → 2026-12-24 473（+6）
 
 
 ---

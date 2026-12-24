@@ -1,6 +1,6 @@
 # memgrafter/flatmachines
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/memgrafter/flatmachines) · 个人维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-06-02 · [GitHub](https://github.com/memgrafter/flatmachines) · 个人维护
 
 **用 YAML 状态机网络编排 AI agent 的运行时框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "memgrafter/flatmachines 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-24 38 → 2026-12-23 38（+0）
+2026-11-25 38 → 2026-12-24 39（+1）
 
 
 ---

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shadylukin/Neumann 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    title "Shadylukin/Neumann 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
 ```
 
-2026-11-24 75 → 2026-12-23 76（+1）
+2026-11-25 76 → 2026-12-24 76（+0）
 
 
 ---

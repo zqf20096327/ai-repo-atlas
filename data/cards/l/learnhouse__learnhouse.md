@@ -1,10 +1,10 @@
 # learnhouse/learnhouse
 
-⭐ 2,560 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/learnhouse/learnhouse) · [官网](https://learnhouse.app) · 个人维护
+⭐ 2,562 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/learnhouse/learnhouse) · [官网](https://learnhouse.app) · 组织维护
 
-**开源 LMS 学习平台：课程、测评与 AI 辅导一体**
+**面向教育者的开源学习平台：建课、测验、社区与 AI 助教**
 
-面向机构与个人的开源学习平台，提供块编辑器课程创作（实时协作）、测验与作业（30+ 语言代码题自动评分）、播客、证书、学习路径、社区、22 语言界面。AI 部分包括课程大纲生成、课程内容问答导师与评分辅助，支持 Gemini 或通过 Ollama 接入本地模型。通过 CLI+Docker 一键部署，提供 REST API、webhooks、MCP server 及 React/Vue/SDK 前端包；企业版另行提供 Atlas agent、支付、SSO 等功能。
+开源 LMS：块编辑器实时协作写课、测验与作业（30+ 语言代码自动评分）、学习路径、证书、播客与社区，界面支持 22 种语言。AI 部分提供课程大纲生成、基于课程内容的答疑助教与评分辅助，可用 Gemini 或本地 Ollama 模型。核心功能全部开源免费，企业版在此之上提供 Atlas AI 代理、支付、SSO/LTI 等功能；通过 CLI 一条命令用 Docker 部署，提供 REST API、SDK 与 MCP server。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 课程大纲生成与基于课程内容的 AI 导师
-- AI 模型可选 Gemini 或经 Ollama 的本地模型
-- 块编辑器实时协作，测验/作业在 30+ 语言自动评分
-- REST API、webhooks、MCP server 与 React/Vue/SDK 嵌入包
+- 块编辑器支持实时协作、测验、闪卡、代码挑战等教学组件
+- AI 课程规划器与基于课程内容的学员答疑助教（Gemini 或本地 Ollama）
+- CLI 一条命令 Docker 部署，含更新、备份与诊断命令
+- 提供 REST API、React/Vue/SDK 嵌入包与 MCP server
 
 ## 适用场景
 
-- 搭建自己的在线学院或课程网站
-- 在课程中启用基于教材内容的 AI 辅导
-- 把课程活动嵌入已有的 React/Vue 应用或移动端
+- 自托管搭建自己的 academy 站点售卖或交付课程
+- 为课程生成大纲并让学员在课程内容范围内提问
+- 把课程内容嵌入自己的官网、客户门户或移动应用
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5:  The complete learning platform, built for how people learn now.
 > L63: |🤖 **AI**|Course planner, lesson tutor and grading help, with Gemini or a local model through Ollama|
-> L73: Everything above is open source and free forever. Teams that sell courses, train staff or plug into a school's syst
 > L164: Needs Node.js 22+ and Docker with Compose v2. Every command is in the CLI docs.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "learnhouse/learnhouse 星数(近 22 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2485 --> 2566
-    line [2491, 2495, 2499, 2502, 2505, 2511, 2519, 2522, 2525, 2529, 2532, 2537, 2540, 2542, 2546, 2547, 2549, 2551, 2554, 2556, 2559, 2560]
+    title "learnhouse/learnhouse 星数(近 23 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2484 --> 2569
+    line [2491, 2495, 2499, 2502, 2505, 2511, 2519, 2522, 2525, 2529, 2532, 2537, 2540, 2542, 2546, 2547, 2549, 2551, 2554, 2556, 2559, 2560, 2562]
 ```
 
-2026-11-24 2,491 → 2026-12-23 2,560（+69）
+2026-11-25 2,491 → 2026-12-24 2,562（+71）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `20556bed4ec9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b912103dbd8d` · [字段定义](../../DATASET.md)*

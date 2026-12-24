@@ -1,6 +1,6 @@
 # RiggdAI/uniqent
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-10-17 · [GitHub](https://github.com/RiggdAI/uniqent) · [官网](https://uniqent.ai) · 组织维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/RiggdAI/uniqent) · [官网](https://uniqent.ai) · 组织维护
 
 **AI agent "大脑"打包与跨框架安装的开放标准与工具链**
 
@@ -46,12 +46,12 @@ Uniqent 定义 .uniqent 开放捆绑包格式，把 agent 的 persona、MCP 栈�
 ```mermaid
 xychart-beta
     title "RiggdAI/uniqent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

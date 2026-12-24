@@ -1,6 +1,6 @@
 # diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner
 
-⭐ 20 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner) · 个人维护
+⭐ 18 · MIT · 推送 2026-12-13 · [GitHub](https://github.com/diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner) · 个人维护
 
 **Windows 下 ComfyUI/SD 缓存与模型文件的去重清理备份工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "diamondpondhide/ComfyUI-SD-Cache-Venv-Cleaner 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-12-14", "2026-12-24"]
+    y-axis "stars" 17 --> 21
+    line [20, 18]
 ```
 
-2026-12-14 20 → 2026-12-23 20（+0）
+2026-12-14 20 → 2026-12-24 18（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # quantifylabs/aegis-memory
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/quantifylabs/aegis-memory) · [官网](https://www.aegismemory.com/) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-08-20 · [GitHub](https://github.com/quantifylabs/aegis-memory) · [官网](https://www.aegismemory.com/) · 组织维护
 
 **面向 AI agent 的安全记忆与上下文层：写入前拦截注入与泄密**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quantifylabs/aegis-memory 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 26 --> 29
-    line [27, 28]
+    title "quantifylabs/aegis-memory 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-24 27 → 2026-12-23 28（+1）
+2026-11-25 27 → 2026-12-24 29（+2）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuvaDevelop/AgentEfficiency 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    title "YuvaDevelop/AgentEfficiency 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 5 --> 10
-    line [6, 8, 9]
+    line [6, 8, 9, 9]
 ```
 
-2026-12-21 6 → 2026-12-23 9（+3）
+2026-12-21 6 → 2026-12-24 9（+3）
 
 
 ---

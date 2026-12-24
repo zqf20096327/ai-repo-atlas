@@ -1,6 +1,6 @@
 # PassByYou888/zAI
 
-⭐ 70 · Pascal · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/zAI) · [官网](https://www.zpascal.net) · 个人维护 · 中文 README
+⭐ 70 · Pascal · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/zAI) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
 
 **面向机器视觉方向的 Pascal/Delphi AI 开源库**
 
@@ -37,6 +37,18 @@ zAI 是作者老张（PassByYou888）维护的机器视觉方向 AI 项目，主
 
 > L21: - AI 体系（S17）
 > L34: - 语言构成：Pascal 872,529 行（99.1%）；C/C++ 6,602 行（0.7%）；ASM 1,231 行（0.1%）；Shell/Bat/PS 211 行（0.0%）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PassByYou888/zAI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 69 --> 71
+    line [70, 70]
+```
+
+2026-12-23 70 → 2026-12-24 70（+0）
 
 
 ---

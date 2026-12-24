@@ -1,6 +1,6 @@
 # jparkerweb/ai-assist-skills
 
-⭐ 90 · HTML · 推送 2026-08-22 · [GitHub](https://github.com/jparkerweb/ai-assist-skills) · 个人维护
+⭐ 91 · HTML · 推送 2026-08-22 · [GitHub](https://github.com/jparkerweb/ai-assist-skills) · 个人维护
 
 **可装到多个 AI 编码助手的工程工作流技能集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jparkerweb/ai-assist-skills 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 89 --> 91
-    line [90, 90]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
 ```
 
-2026-11-24 90 → 2026-12-23 90（+0）
+2026-11-25 90 → 2026-12-24 91（+1）
 
 
 ---

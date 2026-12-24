@@ -1,6 +1,6 @@
 # devxdh/tokrim
 
-⭐ 57 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
+⭐ 73 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/devxdh/tokrim) · [官网](https://medium.com/@devdhanadiya07/your-ai-agent-is-wasting-90-of-its-tokens-on-gh-and-curl-51e53bbe0d96) · 个人维护
 
 **给编码 agent 精简 CLI 输出的本地 Rust 工具，降低 token 消耗**
 
@@ -44,13 +44,13 @@ tkr 是一个 Rust 编写的本地命令行工具，置于 40 个常用 CLI（gi
 
 ```mermaid
 xychart-beta
-    title "devxdh/tokrim 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 62
-    line [7, 14, 18, 24, 37, 51, 57]
+    title "devxdh/tokrim 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1 --> 79
+    line [7, 14, 18, 24, 37, 51, 57, 73]
 ```
 
-2026-12-16 7 → 2026-12-23 57（+50）
+2026-12-16 7 → 2026-12-24 73（+66）
 
 
 ---

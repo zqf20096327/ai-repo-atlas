@@ -1,6 +1,6 @@
 # connor-john/greyfox-archive
 
-⭐ 15 · TeX · 推送 2026-11-24 · [GitHub](https://github.com/connor-john/greyfox-archive) · [官网](https://www.instagram.com/greyfox.iix) · 个人维护
+⭐ 16 · TeX · 推送 2026-11-24 · [GitHub](https://github.com/connor-john/greyfox-archive) · [官网](https://www.instagram.com/greyfox.iix) · 个人维护
 
 **greyfox 笔记片段的 PDF 归档集，供个人阅读**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "connor-john/greyfox-archive 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 10 --> 16
-    line [11, 12, 13, 14, 15, 15]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 10 --> 17
+    line [11, 12, 13, 14, 15, 16]
 ```
 
-2026-12-10 11 → 2026-12-23 15（+4）
+2026-12-10 11 → 2026-12-24 16（+5）
 
 
 ---

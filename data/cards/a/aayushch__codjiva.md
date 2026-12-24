@@ -1,6 +1,6 @@
 # aayushch/codjiva
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/aayushch/codjiva) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aayushch/codjiva) · 个人维护
 
 **面向开发者的代码可视化桌面应用：AI 将代码绘制为蓝图与动画**
 
@@ -47,13 +47,13 @@ Codjiva 是用 Tauri 和 Svelte 构建的桌面应用（macOS/Windows/Linux）�
 
 ```mermaid
 xychart-beta
-    title "aayushch/codjiva 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    title "aayushch/codjiva 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 7
-    line [4, 5, 6]
+    line [4, 5, 6, 6]
 ```
 
-2026-11-24 4 → 2026-12-23 6（+2）
+2026-11-25 4 → 2026-12-24 6（+2）
 
 
 ---

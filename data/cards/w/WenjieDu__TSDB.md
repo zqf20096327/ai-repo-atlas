@@ -1,6 +1,6 @@
 # WenjieDu/TSDB
 
-⭐ 244 · Python · BSD-3-Clause · 推送 2026-12-16 · [GitHub](https://github.com/WenjieDu/TSDB) · [官网](https://pypots.com/ecosystem/#TSDB) · 个人维护
+⭐ 244 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/WenjieDu/TSDB) · [官网](https://pypots.com/ecosystem/#TSDB) · 个人维护
 
 **为 ML 研究者提供一行代码加载 173 个公开时间序列数据集**
 
@@ -46,12 +46,12 @@ TSDB（Time Series Data Beans）是开源 Python 工具箱，通过统一 API �
 ```mermaid
 xychart-beta
     title "WenjieDu/TSDB 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 243 --> 245
     line [244, 244]
 ```
 
-2026-11-24 244 → 2026-12-23 244（+0）
+2026-11-25 244 → 2026-12-24 244（+0）
 
 
 ---

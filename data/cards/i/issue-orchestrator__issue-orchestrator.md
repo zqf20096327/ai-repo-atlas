@@ -1,6 +1,6 @@
 # issue-orchestrator/issue-orchestrator
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/issue-orchestrator/issue-orchestrator) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/issue-orchestrator/issue-orchestrator) · 组织维护
 
 **给开发团队编排 AI agent 按 GitHub issue 受控干活**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "issue-orchestrator/issue-orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

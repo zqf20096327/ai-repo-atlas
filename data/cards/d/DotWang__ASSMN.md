@@ -41,6 +41,18 @@ TGRS 2020 论文《Adaptive Spectral–Spatial Multiscale Contextual Feature Ext
 > L11: 1. Install Pytorch 1.1 with Python 3.5.
 > L24: CUDA_VISIBLE_DEVICES=0 python trainval.py \
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DotWang/ASSMN 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
+```
+
+2026-12-23 46 → 2026-12-24 46（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e4223c4d607e` · [字段定义](../../DATASET.md)*

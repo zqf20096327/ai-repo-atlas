@@ -1,6 +1,6 @@
 # corrm/beflow
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/corrm/beflow) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/corrm/beflow) · 个人维护
 
 **看板任务驱动 AI 编码代理生成 PR 的编排 CLI**
 
@@ -46,12 +46,12 @@ beflow 是一个 AI 代理编排 CLI：将项目看板（Plane 或 Linear）上�
 ```mermaid
 xychart-beta
     title "corrm/beflow 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-10", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-10 10 → 2026-12-23 10（+0）
+2026-12-10 10 → 2026-12-24 11（+1）
 
 
 ---

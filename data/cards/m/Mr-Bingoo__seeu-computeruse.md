@@ -1,6 +1,6 @@
 # Mr-Bingoo/seeu-computeruse
 
-⭐ 16 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mr-Bingoo/seeu-computeruse) · 个人维护 · 中文 README
 
 **让 AI 在 Mac/Windows/Linux 后台看屏、点击、打字的计算机操作工具**
 
@@ -47,12 +47,12 @@ SeeU（Computer Use 谐音）以代理鼠标和悬浮窗的形式，让接入的
 ```mermaid
 xychart-beta
     title "Mr-Bingoo/seeu-computeruse 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 10 --> 17
-    line [11, 12, 13, 14, 15, 16]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-24 11 → 2026-12-23 16（+5）
+2026-11-25 12 → 2026-12-24 17（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # saadkamal/monstarx-studio
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/saadkamal/monstarx-studio) · [官网](https://monstarx.com) · 组织维护
 
 **本地运行模型文件夹并提供 OpenAI 兼容 API 的 Mac/Windows 聊天应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "saadkamal/monstarx-studio 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 3 --> 21
-    line [4, 6, 15, 17, 18, 20]
+    title "saadkamal/monstarx-studio 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 22
+    line [4, 6, 15, 17, 18, 20, 21]
 ```
 
-2026-12-16 4 → 2026-12-23 20（+16）
+2026-12-16 4 → 2026-12-24 21（+17）
 
 
 ---

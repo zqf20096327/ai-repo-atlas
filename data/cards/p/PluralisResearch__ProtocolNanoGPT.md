@@ -45,12 +45,12 @@ Pluralis Research 发起的竞速赛仓库，改编自 modded-nanogpt：在单�
 ```mermaid
 xychart-beta
     title "PluralisResearch/ProtocolNanoGPT 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-20", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-20 14 → 2026-12-23 14（+0）
+2026-12-20 14 → 2026-12-24 14（+0）
 
 
 ---

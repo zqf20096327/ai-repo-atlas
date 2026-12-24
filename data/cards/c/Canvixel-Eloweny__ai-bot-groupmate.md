@@ -1,6 +1,6 @@
 # Canvixel-Eloweny/ai-bot-groupmate
 
-⭐ 105 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Canvixel-Eloweny/ai-bot-groupmate) · [官网](https://github.com/Canvixel-Eloweny/ai-bot-groupmate) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Canvixel-Eloweny/ai-bot-groupmate) · [官网](https://github.com/Canvixel-Eloweny/ai-bot-groupmate) · 个人维护 · 中文 README
 
 **把 QQ 小号接入 OpenAI 兼容模型，做群聊里的 AI 群友**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Canvixel-Eloweny/ai-bot-groupmate 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 101 --> 106
-    line [102, 104, 105, 105]
+    title "Canvixel-Eloweny/ai-bot-groupmate 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 103 --> 106
+    line [104, 105, 105]
 ```
 
-2026-11-24 102 → 2026-12-23 105（+3）
+2026-11-25 104 → 2026-12-24 105（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # marceloeatworld/clopinette-ai
 
-⭐ 30 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/marceloeatworld/clopinette-ai) · [官网](https://clopinette.app) · 个人维护
+⭐ 29 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/marceloeatworld/clopinette-ai) · [官网](https://clopinette.app) · 个人维护
 
 **部署在 Cloudflare Workers 的个人 AI agent，多平台机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "marceloeatworld/clopinette-ai 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-24"]
     y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    line [28, 29, 30, 29]
 ```
 
-2026-11-24 28 → 2026-12-23 30（+2）
+2026-11-25 28 → 2026-12-24 29（+1）
 
 
 ---

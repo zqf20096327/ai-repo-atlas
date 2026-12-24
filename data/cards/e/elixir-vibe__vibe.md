@@ -1,6 +1,6 @@
 # elixir-vibe/vibe
 
-⭐ 117 · Elixir · MIT · 推送 2026-06-11 · [GitHub](https://github.com/elixir-vibe/vibe) · [官网](https://hexdocs.pm/vibe) · 组织维护
+⭐ 118 · Elixir · MIT · 推送 2026-06-11 · [GitHub](https://github.com/elixir-vibe/vibe) · [官网](https://hexdocs.pm/vibe) · 组织维护
 
 **面向 Elixir/OTP 项目的 BEAM 原生编码 agent（终端+Web）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "elixir-vibe/vibe 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 114 --> 118
-    line [115, 116, 117, 117]
+    title "elixir-vibe/vibe 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 115 --> 119
+    line [116, 117, 118]
 ```
 
-2026-11-24 115 → 2026-12-23 117（+2）
+2026-11-25 116 → 2026-12-24 118（+2）
 
 
 ---

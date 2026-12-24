@@ -1,6 +1,6 @@
 # tristmeister/HEISS-UI
 
-⭐ 94 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
+⭐ 94 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tristmeister/HEISS-UI) · [官网](https://heiss-ui.vercel.app/) · 个人维护
 
 **给 ComfyUI 用户的本地图像生成前端，无需节点图**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tristmeister/HEISS-UI 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-20", "2026-12-24"]
     y-axis "stars" 84 --> 95
     line [85, 86, 88, 90, 91, 92, 93, 94, 94]
 ```
 
-2026-11-24 85 → 2026-12-23 94（+9）
+2026-11-25 85 → 2026-12-24 94（+9）
 
 
 ---

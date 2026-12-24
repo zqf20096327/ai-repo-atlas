@@ -1,6 +1,6 @@
 # MrFadiAi/kino-seedance-studio
 
-⭐ 14 · TypeScript · MIT · 推送 2026-08-24 · [GitHub](https://github.com/MrFadiAi/kino-seedance-studio) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MrFadiAi/kino-seedance-studio) · 个人维护
 
 **自托管 AI 电影工作室：导演 Agent 生成视频并剪辑导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MrFadiAi/kino-seedance-studio 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-19", "2026-12-24"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-03 13 → 2026-12-23 14（+1）
+2026-12-03 13 → 2026-12-24 14（+1）
 
 
 ---

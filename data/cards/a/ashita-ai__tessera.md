@@ -1,6 +1,6 @@
 # ashita-ai/tessera
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ashita-ai/tessera) · [官网](https://ashita-ai.github.io/tessera/) · 组织维护
+⭐ 16 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ashita-ai/tessera) · [官网](https://ashita-ai.github.io/tessera/) · 组织维护
 
 **API/数据契约协调服务器：破坏性变更需消费者确认后才发布**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashita-ai/tessera 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 16（+0）
 
 
 ---

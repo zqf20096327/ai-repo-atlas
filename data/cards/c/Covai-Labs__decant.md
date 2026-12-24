@@ -1,6 +1,6 @@
 # Covai-Labs/decant
 
-⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Covai-Labs/decant) · [官网](http://decant.js.org/) · 组织维护
+⭐ 12 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Covai-Labs/decant) · [官网](http://decant.js.org/) · 组织维护
 
 **AI 对话与网页文章的共享提取解析层，供开发者复用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Covai-Labs/decant 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 12（+2）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

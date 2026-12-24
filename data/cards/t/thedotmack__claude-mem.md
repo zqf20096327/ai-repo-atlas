@@ -1,10 +1,10 @@
 # thedotmack/claude-mem
 
-⭐ 123,855 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
+⭐ 123,959 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/thedotmack/claude-mem) · [官网](https://claude-mem.ai) · 个人维护
 
-**为 AI 编码 agent 提供跨会话持久记忆的插件工具**
+**给编程 agent 跨会话记忆：捕获-压缩-回注入上下文**
 
-Claude-Mem 在编码 agent 工作时运行一个记录 agent，将每个会话中发生的事情压缩为观察记录，下次会话开始时注入紧凑的过往观察索引，按需展开细节。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ 个 agent；部分 agent（Copilot CLI、Goose、Roo Code、Warp、Zed、Amp）仅支持记忆搜索、不录制会话。提供本地 worker 与 My Work 网页面板、mem-search 三步检索、Cloud Sync 订阅（$12/月）与 <private> 隐私过滤。
+Claude-Mem 是一个为编程 agent 提供持久化跨会话记忆的工具：在 agent 工作时由第二个 agent 记录观察，用 AI 压缩，并在后续会话按需回注相关上下文。本地记忆存储于 ~/.claude-mem，通过本地 worker 或托管 MCP 端点对外提供；本地 stdio 接入无需云端账号或 API key。支持 Claude Code、Codex、Cursor、OpenCode 等 13+ agent，部分 agent（Copilot CLI、Goose、Roo Code、Warp、Zed、Amp）仅支持记忆搜索、不记录会话。通过 npx 安装器或 Claude Code 插件市场安装，Cloud Sync 为 30 天试用后 $12/月的可选付费功能。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ Claude-Mem 在编码 agent 工作时运行一个记录 agent，将每个会话�
 
 ## 能力要点
 
-- 会话观察自动捕获、压缩并注入下一次会话
-- 支持 13+ 编码 agent，安装器自动发现本机 agent
-- My Work 本地面板：焦点区、请求列表、审查卡、规则管理
-- mem-search 分三步（索引/时间线/详情）按需消耗 token
+- 第二个 agent 边观察边记录，按需回注上下文而非全量注入
+- 本地 stdio MCP 接入无需云端账号或 API key
+- 一份记忆同时服务多个 agent 与 MCP 客户端（Dify、n8n、Vercel AI SDK 等集成）
+- 提供 OpenClaw 网关一键安装与零依赖的 Claude-Mem Lite 插件
 
 ## 适用场景
 
-- 让 Claude Code 新会话直接延续上一个会话的上下文
-- 跨多个 agent 统一检索项目历史工作记录
-- 团队共享 agent 工作清单与发现（TeamBrain 可选）
+- 让编程 agent 在新会话延续上次会话的决策与修复记录
+- 多个 agent 工具共享同一份项目记忆
+- 团队跨设备同步 agent 会话记忆（Cloud Sync）
 
 ## 场景标签
 
@@ -44,21 +44,22 @@ Claude-Mem 在编码 agent 工作时运行一个记录 agent，将每个会话�
 
 ## 证据(README 行号)
 
-> L104:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
-> L215: - 🧠 **The next session starts where the last one left off.** Each session opens with a compact index of past obser
+> L46:  Your coding agent forgets everything between sessions. Claude-Mem remembers for it.
+> L105:  Claude-Mem runs a second agent beside it that takes notes while it works. The next session starts with a short in
+> L215: Coming from another agent, workflow tool, or SDK? Every integration below talks to the same Claude-Mem memory — ei
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "thedotmack/claude-mem 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 118568 --> 124335
-    line [119048, 119329, 119760, 119976, 120203, 120399, 120645, 120950, 121297, 121535, 121755, 121869, 122000, 122159, 122398, 122536, 122626, 122733, 122829, 122973, 123054, 123233, 123330, 123442, 123571, 123723, 123855]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 118866 --> 124422
+    line [119329, 119760, 119976, 120203, 120399, 120645, 120950, 121297, 121535, 121755, 121869, 122000, 122159, 122398, 122536, 122626, 122733, 122829, 122973, 123054, 123233, 123330, 123442, 123571, 123723, 123855, 123959]
 ```
 
-2026-11-24 119,048 → 2026-12-23 123,855（+4,807）
+2026-11-25 119,329 → 2026-12-24 123,959（+4,630）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7a3d7254ee33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39c6f62b9112` · [字段定义](../../DATASET.md)*

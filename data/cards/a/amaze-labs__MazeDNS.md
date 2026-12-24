@@ -1,6 +1,6 @@
 # amaze-labs/MazeDNS
 
-⭐ 18 · Go · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/amaze-labs/MazeDNS) · 组织维护
+⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/amaze-labs/MazeDNS) · 组织维护
 
 **多站点自托管 DNS 过滤解析器，可选 AI 域名分类**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "amaze-labs/MazeDNS 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 16 --> 25
+    line [17, 18, 24]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 24（+7）
 
 
 ---

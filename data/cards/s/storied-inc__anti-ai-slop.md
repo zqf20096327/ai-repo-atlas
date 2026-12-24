@@ -1,6 +1,6 @@
 # storied-inc/anti-ai-slop
 
-⭐ 17 · Shell · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/storied-inc/anti-ai-slop) · [官网](https://storiedinc.com) · 组织维护
+⭐ 18 · Shell · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/storied-inc/anti-ai-slop) · [官网](https://storiedinc.com) · 组织维护
 
 **面向 AI 写作工具用户的提示词套件：消除机器腔文风**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "storied-inc/anti-ai-slop 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 13 --> 19
+    line [14, 15, 16, 17, 18]
 ```
 
-2026-12-10 14 → 2026-12-23 17（+3）
+2026-12-10 14 → 2026-12-24 18（+4）
 
 
 ---

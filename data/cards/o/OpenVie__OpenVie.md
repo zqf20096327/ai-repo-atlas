@@ -1,6 +1,6 @@
 # OpenVie/OpenVie
 
-⭐ 21 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenVie/OpenVie) · 组织维护
+⭐ 24 · Java · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/OpenVie/OpenVie) · 组织维护
 
 **开源业务应用构建平台：声明式 JSON 清单生成企业内部应用并内置 RAG**
 
@@ -43,13 +43,13 @@ OpenVie 是构建、运行和扩展企业内部业务应用的开源框架：hea
 
 ```mermaid
 xychart-beta
-    title "OpenVie/OpenVie 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 9 --> 22
-    line [10, 11, 19, 20, 21]
+    title "OpenVie/OpenVie 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 25
+    line [10, 11, 19, 20, 21, 24]
 ```
 
-2026-11-24 10 → 2026-12-23 21（+11）
+2026-11-25 10 → 2026-12-24 24（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # pieria-art/Pieria
 
-⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
+⭐ 16 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/pieria-art/Pieria) · [官网](https://pieria.org) · 个人维护
 
 **自托管的数字画框系统：把电视/显示器/墨水屏变成博物馆展墙**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pieria-art/Pieria 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    title "pieria-art/Pieria 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 11 --> 17
-    line [12, 15, 16]
+    line [12, 15, 16, 16]
 ```
 
-2026-12-21 12 → 2026-12-23 16（+4）
+2026-12-21 12 → 2026-12-24 16（+4）
 
 
 ---

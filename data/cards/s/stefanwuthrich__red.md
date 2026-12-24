@@ -1,6 +1,6 @@
 # stefanwuthrich/red
 
-⭐ 4 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/stefanwuthrich/red) · [官网](https://stefanwuthrich.github.io/red/) · 个人维护
+⭐ 5 · HTML · 推送 2026-12-20 · [GitHub](https://github.com/stefanwuthrich/red) · [官网](https://stefanwuthrich.github.io/red/) · 个人维护
 
 **面向逆向工程与重制爱好者的多清单可搜索目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stefanwuthrich/red 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "stefanwuthrich/red 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-21 3 → 2026-12-23 4（+1）
+2026-12-21 3 → 2026-12-24 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luckycat133/gemini-web-app
 
-⭐ 7 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luckycat133/gemini-web-app) · [官网](https://github.com/Luckycat133/gemini-web-app/releases/latest) · 个人维护 · 中文 README
+⭐ 7 · Swift · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Luckycat133/gemini-web-app) · [官网](https://github.com/Luckycat133/gemini-web-app/releases/latest) · 个人维护 · 中文 README
 
 **macOS 控制中心：把本地 Gemini Web 会话接入 Claude Code/Cursor/Codex**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Luckycat133/gemini-web-app 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "Luckycat133/gemini-web-app 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-21 6 → 2026-12-23 7（+1）
+2026-12-21 6 → 2026-12-24 7（+1）
 
 
 ---

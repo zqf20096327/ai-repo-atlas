@@ -41,6 +41,18 @@
 > L28: - **Multi-agent, not one assistant.** Twelve coding agents' CLIs run side by side in tabs, as many
 > L53: |**What**|WezTerm with a curated config, twenty live-switchable themes and FiraCode Nerd Font. On Linux and macOS i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nexow-ai/kalipso 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `fe492969bafa` · [字段定义](../../DATASET.md)*

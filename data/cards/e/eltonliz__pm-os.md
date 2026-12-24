@@ -1,6 +1,6 @@
 # eltonliz/pm-os
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/eltonliz/pm-os) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/eltonliz/pm-os) · 个人维护 · 中文 README
 
 **给产品经理的 Spec-IR 驱动 AI 工作流插件**
 
@@ -40,6 +40,18 @@
 
 > L4: > 一套 **Spec-First 工程级五层工作流插件（13 个 Commands + 6 个独立只读评审 Subagent[4常驻+2按需] + 16 个工程级 Skills & 28 份行业知识库[15深度模型+13速查/C端
 > L5: > 适配 **Claude Code（完整 5 层原生）· Google Antigravity（原生插件）· OpenAI Codex / Cursor / Windsurf / Trae / CodeBuddy / WorkBu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eltonliz/pm-os 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

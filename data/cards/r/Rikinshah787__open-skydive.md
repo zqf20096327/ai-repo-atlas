@@ -1,6 +1,6 @@
 # Rikinshah787/open-skydive
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
+⭐ 47 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
 **macOS 实时语音控制计算机的开源 agent，可手机远程使用**
 
@@ -46,13 +46,13 @@ Rust 编写的 macOS（Linux 实验性）computer-use agent：用户通过语音
 
 ```mermaid
 xychart-beta
-    title "Rikinshah787/open-skydive 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 47
-    line [5, 17, 31, 34, 35, 38, 42, 44]
+    title "Rikinshah787/open-skydive 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1 --> 51
+    line [5, 17, 31, 34, 35, 38, 42, 44, 47]
 ```
 
-2026-12-16 5 → 2026-12-23 44（+39）
+2026-12-16 5 → 2026-12-24 47（+42）
 
 
 ---

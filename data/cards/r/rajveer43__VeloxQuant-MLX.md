@@ -1,6 +1,6 @@
 # rajveer43/VeloxQuant-MLX
 
-⭐ 39 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
 **为 Apple Silicon 压缩 MLX 模型 KV cache，跑更长上下文**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rajveer43/VeloxQuant-MLX 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-13", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-18", "2026-12-24"]
     y-axis "stars" 35 --> 40
     line [36, 37, 38, 39, 39]
 ```
 
-2026-11-24 36 → 2026-12-23 39（+3）
+2026-11-25 36 → 2026-12-24 39（+3）
 
 
 ---

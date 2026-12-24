@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ahumblenerd/tour-of-agents 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 44 --> 48
-    line [45, 47, 47]
+    title "ahumblenerd/tour-of-agents 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
 ```
 
-2026-11-24 45 → 2026-12-23 47（+2）
+2026-11-25 47 → 2026-12-24 47（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mohitahlawat2001/ApothecaryShop
 
-⭐ 33 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mohitahlawat2001/ApothecaryShop) · [官网](https://apothecary-shop.vercel.app) · 个人维护
+⭐ 33 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mohitahlawat2001/ApothecaryShop) · [官网](https://apothecary-shop.vercel.app) · 个人维护
 
 **药房的库存/采购/分销一体化管理系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohitahlawat2001/ApothecaryShop 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

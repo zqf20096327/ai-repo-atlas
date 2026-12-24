@@ -1,6 +1,6 @@
 # chusimin/zhiheng-agent-eval
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chusimin/zhiheng-agent-eval) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/chusimin/zhiheng-agent-eval) · 个人维护 · 中文 README
 
 **给 Agent 团队做评测门禁的本地平台：AI 拆需求出题判分**
 
@@ -40,6 +40,18 @@
 
 > L18: 大多数评测工具解决「怎么把题跑起来、怎么打分」。知衡补齐的是前后两头：**题从哪来、能不能上线、错了怎么改**。
 > L79: - **需要**：Node.js 22+；一个 OpenAI 兼容接口的模型密钥（AI 拆解、出题、LLM 裁判、归因）；导入 Word 需要 Python 3（macOS、Linux 自带）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chusimin/zhiheng-agent-eval 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

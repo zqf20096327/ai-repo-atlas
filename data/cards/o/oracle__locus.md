@@ -1,6 +1,6 @@
 # oracle/locus
 
-⭐ 29 · Python · UPL-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
+⭐ 29 · Python · UPL-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
 **Oracle 出品的多智能体编排 SDK，含动作准入门控**
 
@@ -46,13 +46,13 @@ Python SDK，提供单一 Agent 类与八种多智能体组合形态（流水线
 
 ```mermaid
 xychart-beta
-    title "oracle/locus 星数(近 7 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    title "oracle/locus 星数(近 8 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 20 --> 30
-    line [21, 22, 24, 25, 26, 28, 29]
+    line [21, 22, 24, 25, 26, 28, 29, 29]
 ```
 
-2026-12-09 21 → 2026-12-23 29（+8）
+2026-12-09 21 → 2026-12-24 29（+8）
 
 
 ---

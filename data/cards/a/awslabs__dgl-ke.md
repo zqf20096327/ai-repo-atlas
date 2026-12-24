@@ -1,6 +1,6 @@
 # awslabs/dgl-ke
 
-⭐ 1,337 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/awslabs/dgl-ke) · [官网](https://dglke.dgl.ai/doc/) · 组织维护
+⭐ 1,338 · Python · Apache-2.0 · 推送 2026-07-06 · [GitHub](https://github.com/awslabs/dgl-ke) · [官网](https://dglke.dgl.ai/doc/) · 组织维护
 
 **大规模知识图谱嵌入训练工具包，供图学习开发者使用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "awslabs/dgl-ke 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 1335 --> 1338
-    line [1336, 1337, 1336, 1337, 1337]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 1335 --> 1339
+    line [1336, 1337, 1336, 1337, 1338]
 ```
 
-2026-11-24 1,336 → 2026-12-23 1,337（+1）
+2026-11-25 1,336 → 2026-12-24 1,338（+2）
 
 
 ---

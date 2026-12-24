@@ -1,6 +1,6 @@
 # tensorflow/serving
 
-⭐ 6,368 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/tensorflow/serving) · [官网](https://www.tensorflow.org/serving) · 组织维护
+⭐ 6,368 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/tensorflow/serving) · [官网](https://www.tensorflow.org/serving) · 组织维护
 
 **面向生产环境的机器学习模型推理服务系统**
 
@@ -44,13 +44,13 @@ TensorFlow 官方维护的模型 serving 系统：在模型训练完成后接管
 
 ```mermaid
 xychart-beta
-    title "tensorflow/serving 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-03", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 6363 --> 6369
-    line [6364, 6365, 6366, 6367, 6366, 6367, 6368, 6368]
+    title "tensorflow/serving 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-03", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 6364 --> 6369
+    line [6365, 6366, 6367, 6366, 6367, 6368, 6368]
 ```
 
-2026-11-24 6,364 → 2026-12-23 6,368（+4）
+2026-11-25 6,365 → 2026-12-24 6,368（+3）
 
 
 ---

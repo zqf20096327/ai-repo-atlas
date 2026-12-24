@@ -1,6 +1,6 @@
 # captivus/chrome-agent
 
-⭐ 319 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/captivus/chrome-agent) · [官网](https://pypi.org/project/chrome-agent/) · 个人维护
+⭐ 319 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/captivus/chrome-agent) · [官网](https://pypi.org/project/chrome-agent/) · 个人维护
 
 **让 AI 编码智能体通过 CDP 直接操作 Chrome 的 CLI**
 
@@ -47,12 +47,12 @@ Python 编写的命令行工具，为 AI 编码智能体提供 Chrome DevTools P
 ```mermaid
 xychart-beta
     title "captivus/chrome-agent 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 309 --> 320
     line [310, 311, 312, 314, 315, 316, 317, 318, 317, 318, 319, 319]
 ```
 
-2026-11-24 310 → 2026-12-23 319（+9）
+2026-11-25 310 → 2026-12-24 319（+9）
 
 
 ---

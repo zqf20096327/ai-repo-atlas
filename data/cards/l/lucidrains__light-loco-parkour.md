@@ -1,6 +1,6 @@
 # lucidrains/light-loco-parkour
 
-⭐ 79 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lucidrains/light-loco-parkour) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/lucidrains/light-loco-parkour) · 个人维护
 
 **机器人四足感知运动技能的论文官方实现（进行中）**
 
@@ -43,13 +43,13 @@ Light Origins Labs 论文《Light Loco Parkour: Versatile Perceptive Whole-Body 
 
 ```mermaid
 xychart-beta
-    title "lucidrains/light-loco-parkour 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    title "lucidrains/light-loco-parkour 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 77 --> 81
+    line [78, 79, 80]
 ```
 
-2026-11-24 77 → 2026-12-23 79（+2）
+2026-11-25 78 → 2026-12-24 80（+2）
 
 
 ---

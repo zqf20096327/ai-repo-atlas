@@ -1,6 +1,6 @@
 # illien-dev/svipall
 
-⭐ 24 · Rust · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/illien-dev/svipall) · [官网](https://svipall.illien.dev) · 组织维护
+⭐ 24 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/illien-dev/svipall) · [官网](https://svipall.illien.dev) · 组织维护
 
 **本地网页抓取与搜索 MCP：让 AI 应用绕过反爬墙读取网页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "illien-dev/svipall 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-23"]
+    x-axis ["2026-12-02", "2026-12-24"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-02 24 → 2026-12-23 24（+0）
+2026-12-02 24 → 2026-12-24 24（+0）
 
 
 ---

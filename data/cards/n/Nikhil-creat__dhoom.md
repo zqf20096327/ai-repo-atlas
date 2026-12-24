@@ -1,6 +1,6 @@
 # Nikhil-creat/dhoom
 
-⭐ 4 · JavaScript · 推送 2026-11-08 · [GitHub](https://github.com/Nikhil-creat/dhoom) · [官网](https://nikhil-creat.github.io/dhoom/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给音乐听众的 AI 音乐流媒体 PWA：AI DJ、同步听歌房、卡拉OK歌词**
 

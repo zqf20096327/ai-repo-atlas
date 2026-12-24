@@ -1,6 +1,6 @@
 # krillclaw/KrillClaw
 
-⭐ 199 · Zig · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/krillclaw/KrillClaw) · [官网](https://krillclaw.com) · 个人维护
+⭐ 200 · Zig · NOASSERTION · 推送 2026-03-02 · [GitHub](https://github.com/krillclaw/KrillClaw) · [官网](https://krillclaw.com) · 个人维护
 
 **Zig 编写的微型 AI agent 运行时，可跑在微控制器上**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "krillclaw/KrillClaw 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 196 --> 200
-    line [197, 198, 199, 199]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 196 --> 201
+    line [197, 198, 199, 200]
 ```
 
-2026-11-24 197 → 2026-12-23 199（+2）
+2026-11-25 197 → 2026-12-24 200（+3）
 
 
 ---

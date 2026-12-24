@@ -1,6 +1,6 @@
 # kirushyk/le
 
-⭐ 26 · C · MIT · 推送 2026-05-17 · [GitHub](https://github.com/kirushyk/le) · 个人维护
+⭐ 26 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kirushyk/le) · 个人维护
 
 **纯 C 编写的底层机器学习库，提供回归、SVM、MLP、k-NN 等模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kirushyk/le 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 26（+0）
 
 
 ---

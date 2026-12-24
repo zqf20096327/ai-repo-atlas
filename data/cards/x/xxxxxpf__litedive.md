@@ -1,6 +1,6 @@
 # xxxxxpf/litedive
 
-⭐ 5 · Python · 推送 2026-12-21 · [GitHub](https://github.com/xxxxxpf/litedive) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 macOS/Windows 的语音桌面操控助手**
 

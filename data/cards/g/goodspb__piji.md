@@ -1,6 +1,6 @@
 # goodspb/piji
 
-⭐ 8 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/goodspb/piji) · 组织维护
+⭐ 23 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 组织维护
 
 **终端里的 Java 编码 agent，含可复用的 Java agent 库**
 
@@ -41,6 +41,18 @@
 > L3: A coding agent for the terminal, and the Java libraries it is built from.
 > L6: tools (`read`, `write`, `edit`, `bash`), sessions saved as a tree you can branch and resume, and a streaming LLM
 > L128: |`piji-ai`|Streaming LLM API: messages, providers (Anthropic, OpenAI Responses, Google Gemini, OpenAI-compatible),
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goodspb/piji 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 7 --> 24
+    line [8, 23]
+```
+
+2026-12-23 8 → 2026-12-24 23（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # lsszz2100/Nuri
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护
 
 **Windows 桌面 AI 浏览器：代理代你在网页与本地应用中执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/Nuri 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-18 19 → 2026-12-23 19（+0）
+2026-12-18 19 → 2026-12-24 19（+0）
 
 
 ---

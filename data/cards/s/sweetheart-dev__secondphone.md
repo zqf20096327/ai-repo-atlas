@@ -1,6 +1,6 @@
 # sweetheart-dev/secondphone
 
-⭐ 15 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sweetheart-dev/secondphone) · 组织维护 · 中文 README
+⭐ 20 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 组织维护 · 中文 README
 
 **把闲置安卓手机变成 AI 助手可用的 MCP 服务器**
 
@@ -40,6 +40,18 @@ SecondPhone 将一部 Android 手机转换为 MCP 服务器，使 AI 助手能�
 > L3: **Give your AI a second phone.**
 > L37: npx -y github:sweetheart-dev/secondphone#v0.4.11 setup --usb --agent claude
 > L60: Every AI uses the same address (Home tab → **MCP URL**) and is approved once.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sweetheart-dev/secondphone 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 21
+    line [15, 20]
+```
+
+2026-12-23 15 → 2026-12-24 20（+5）
 
 
 ---

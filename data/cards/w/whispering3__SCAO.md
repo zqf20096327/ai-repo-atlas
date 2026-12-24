@@ -1,6 +1,6 @@
 # whispering3/SCAO
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-11-13 · [GitHub](https://github.com/whispering3/SCAO) · 个人维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/whispering3/SCAO) · 个人维护
 
 **面向 PyTorch 训练的稀疏二阶优化器，可替换 AdamW**
 
@@ -46,12 +46,12 @@ SCAO 是用于稠密张量的 PyTorch 优化器，结合 Adam 式动量与分块
 ```mermaid
 xychart-beta
     title "whispering3/SCAO 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

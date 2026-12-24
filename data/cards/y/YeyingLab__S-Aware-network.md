@@ -40,6 +40,18 @@ AAAI 2023 论文《Estimating Reflectance Layer from A Single Image: Integrating
 > L4: This is an implementation of the following paper.
 > L12: ## Datasets
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YeyingLab/S-Aware-network 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
+```
+
+2026-12-23 90 → 2026-12-24 90（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d791cdcfdfd8` · [字段定义](../../DATASET.md)*

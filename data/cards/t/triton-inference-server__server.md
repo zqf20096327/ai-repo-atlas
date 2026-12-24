@@ -1,10 +1,10 @@
 # triton-inference-server/server
 
-⭐ 11,222 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/triton-inference-server/server) · [官网](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html) · 组织维护
+⭐ 11,224 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/triton-inference-server/server) · [官网](https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html) · 组织维护
 
-**面向云/边/数据中心的模型推理服务运行时**
+**模型推理服务运行时：部署多框架模型并提供推理 API**
 
-开源推理服务软件，用于将来自多种框架（TensorRT、PyTorch、ONNX、OpenVINO、Python、RAPIDS FIL 等）的模型部署为服务，支持 NVIDIA GPU、x86/ARM CPU 与 AWS Inferentia。提供并发模型执行、动态批处理、序列批处理、模型编排（Ensembling/BLS）、HTTP/REST 与 gRPC 推理协议（基于 KServe 协议）、C API 与 Java API 进程内集成，以及 GPU 利用率、吞吐与延迟指标。当前版本 2.75.0，对应 NGC 26.11 容器发布。
+开源推理服务软件：将来自 TensorRT、PyTorch、ONNX、OpenVINO、Python、RAPIDS FIL 等框架的模型部署为服务，通过 HTTP/REST 与 gRPC 协议（基于 KServe 协议）对外提供推理。支持并发模型执行、动态批处理、序列批处理、模型 Ensembling/BLS 流水线，提供 GPU 利用率、吞吐与延迟指标。运行于 NVIDIA GPU、x86/ARM CPU 与 AWS Inferentia，覆盖云、数据中心、边缘与嵌入式设备；可用 C API/Java API 进程内嵌入，可自定义 backend，推荐以 Docker 镜像部署。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多框架后端（TensorRT/PyTorch/ONNX/OpenVINO/Python 等）与 Backend API 自定义扩展
-- 动态批处理、序列批处理与模型 Ensemble/BLS 流水线
-- HTTP/REST 与 gRPC 推理协议，提供 Python/C++/Java 客户端库
-- GPU 利用率、吞吐、延迟等指标，配 Model Analyzer 与 Performance Analyzer
+- 多框架后端（TensorRT/PyTorch/ONNX/OpenVINO/Python/RAPIDS FIL）
+- HTTP/REST 与 gRPC 推理协议（KServe 协议）及 Python/C++/Java 客户端库
+- 动态批处理、Ensembling/BLS 流水线与自定义 Backend API
+- GPU 利用率、吞吐、延迟等服务指标
 
 ## 适用场景
 
-- 把多个框架训练的模型统一部署为云或数据中心的推理服务
-- 在 Jetson/边缘设备或 CPU-only 环境运行模型推理
-- 用 Kubernetes/Helm 在 GCP/AWS 上部署推理服务
-- 对实时、批量与音视频流推理做性能优化与监控
+- 在生产环境以 API 形式部署深度学习模型
+- 多模型共享 GPU 资源并做动态批处理
+- 在边缘/嵌入式设备（Jetson）上运行推理服务
+- 以 Docker/Kubernetes 部署模型服务集群
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L10: Triton Inference Server is an open source inference serving software that
+> L42: - [HTTP/REST and GRPC inference
 > L90: The recommended way to build and use Triton Inference Server is with Docker
 
 ## 星数曲线
@@ -46,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "triton-inference-server/server 星数(近 23 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 11152 --> 11228
-    line [11158, 11161, 11164, 11165, 11166, 11172, 11176, 11178, 11183, 11184, 11185, 11191, 11197, 11196, 11198, 11205, 11208, 11210, 11213, 11216, 11219, 11220, 11222]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 11155 --> 11230
+    line [11161, 11164, 11165, 11166, 11172, 11176, 11178, 11183, 11184, 11185, 11191, 11197, 11196, 11198, 11205, 11208, 11210, 11213, 11216, 11219, 11220, 11222, 11224]
 ```
 
-2026-11-24 11,158 → 2026-12-23 11,222（+64）
+2026-11-25 11,161 → 2026-12-24 11,224（+63）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `9cd6e903d34d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ae032d80e1ba` · [字段定义](../../DATASET.md)*

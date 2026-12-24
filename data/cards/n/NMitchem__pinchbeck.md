@@ -1,6 +1,6 @@
 # NMitchem/pinchbeck
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NMitchem/pinchbeck) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NMitchem/pinchbeck) · 个人维护
 
 **可复现的 AI agent 技能扫描器规避测试基准**
 
@@ -39,6 +39,18 @@
 
 > L3: Can security scanners still spot a malicious AI agent skill when the attack is hidden?
 > L29: - Scanners run offline with no AI modes, so anyone can repeat a run and get the same answer.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NMitchem/pinchbeck 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
+```
+
+2026-12-23 10 → 2026-12-24 11（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "demiralpdev/Caphlon-Model 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 19 --> 24
-    line [20, 22, 23, 23]
+    title "demiralpdev/Caphlon-Model 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-11-24 20 → 2026-12-23 23（+3）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # lorenzofamiglini/The-Forge-Protocol-Agent
 
-⭐ 16 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/lorenzofamiglini/The-Forge-Protocol-Agent) · [官网](https://github.com/lorenzofamiglini/The-Forge-Protocol-Agent) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-04-23 · [GitHub](https://github.com/lorenzofamiglini/The-Forge-Protocol-Agent) · [官网](https://github.com/lorenzofamiglini/The-Forge-Protocol-Agent) · 个人维护
 
 **防去技能化的人机协作框架：让 AI 只提问不代答**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "lorenzofamiglini/The-Forge-Protocol-Agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 15（-1）
 
 
 ---

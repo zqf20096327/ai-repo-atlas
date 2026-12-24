@@ -1,6 +1,6 @@
 # FerventOrange/cutpoint
 
-⭐ 14 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/FerventOrange/cutpoint) · [官网](https://pypi.org/project/cutpoint/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/FerventOrange/cutpoint) · [官网](https://pypi.org/project/cutpoint/) · 个人维护
 
 **本地 AI 视频剪辑工具：自动找精彩片段并剪成成片**
 
@@ -45,13 +45,13 @@ Cutpoint 从长录像（游戏、运动相机、体育、谈话、360 视频）�
 
 ```mermaid
 xychart-beta
-    title "FerventOrange/cutpoint 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-23"]
+    title "FerventOrange/cutpoint 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14]
+    line [10, 11, 12, 13, 14, 14]
 ```
 
-2026-11-24 10 → 2026-12-23 14（+4）
+2026-11-25 10 → 2026-12-24 14（+4）
 
 
 ---

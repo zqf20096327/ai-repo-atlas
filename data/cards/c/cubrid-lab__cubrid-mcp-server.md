@@ -1,6 +1,6 @@
 # cubrid-lab/cubrid-mcp-server
 
-⭐ 36 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cubrid-lab/cubrid-mcp-server) · [官网](https://cubrid-lab.github.io/cubrid-mcp-server/) · 组织维护
 
 **面向 CUBRID 数据库的 MCP 服务器，让 LLM 检查 schema 并执行只读查询**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cubrid-lab/cubrid-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-24 36 → 2026-12-23 36（+0）
+2026-11-25 36 → 2026-12-24 36（+0）
 
 
 ---

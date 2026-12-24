@@ -1,6 +1,6 @@
 # thor726/Thor-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/thor726/Thor-agent) · [官网](https://docs.thoragent.web.id) · 组织维护
+⭐ 5 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/thor726/Thor-agent) · [官网](https://docs.thoragent.web.id) · 组织维护
 
 **自托管终端 AI 助手：带学习循环、技能与消息网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thor726/Thor-agent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-23 5（+0）
+2026-12-21 5 → 2026-12-24 5（+0）
 
 
 ---

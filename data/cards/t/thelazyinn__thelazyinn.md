@@ -1,6 +1,6 @@
 # thelazyinn/thelazyinn
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/thelazyinn/thelazyinn) · [官网](https://thelazyinn.app) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/thelazyinn/thelazyinn) · [官网](https://thelazyinn.app) · 个人维护
 
 **本地优先的 AI 角色扮演与故事创作应用，覆盖桌面/安卓/Web**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "thelazyinn/thelazyinn 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-20", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-20 5 → 2026-12-23 5（+0）
+2026-12-20 5 → 2026-12-24 5（+0）
 
 
 ---

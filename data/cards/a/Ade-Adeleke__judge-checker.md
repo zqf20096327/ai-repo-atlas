@@ -1,6 +1,6 @@
 # Ade-Adeleke/judge-checker
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
 **检验 LLM judge 可信度并校正其评分的 CLI/Python 工具**
 
@@ -46,13 +46,13 @@ judge-checker 是一个验证 LLM 评审（judge）质量的工具：将 judge �
 
 ```mermaid
 xychart-beta
-    title "Ade-Adeleke/judge-checker 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23"]
+    title "Ade-Adeleke/judge-checker 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 17 --> 79
-    line [22, 26, 74]
+    line [22, 26, 74, 74]
 ```
 
-2026-12-19 22 → 2026-12-23 74（+52）
+2026-12-19 22 → 2026-12-24 74（+52）
 
 
 ---

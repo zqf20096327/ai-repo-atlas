@@ -1,6 +1,6 @@
 # hexsyro/kaggle-dress-rehearsal
 
-⭐ 44 · HTML · MIT · 推送 2026-11-19 · [GitHub](https://github.com/hexsyro/kaggle-dress-rehearsal) · 个人维护
+⭐ 44 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hexsyro/kaggle-dress-rehearsal) · 个人维护
 
 **Kaggle 验证纪律教学项目：分层CV、三种调参对比与榜上过拟合模拟**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hexsyro/kaggle-dress-rehearsal 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 43 --> 46
     line [45, 44, 44]
 ```
 
-2026-11-24 45 → 2026-12-23 44（-1）
+2026-11-25 45 → 2026-12-24 44（-1）
 
 
 ---

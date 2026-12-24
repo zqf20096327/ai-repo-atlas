@@ -1,6 +1,6 @@
 # HeiGeAi/google-perks-manager
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/HeiGeAi/google-perks-manager) · [官网](https://www.heigeai.com/) · 个人维护 · 中文 README
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/HeiGeAi/google-perks-manager) · [官网](https://www.heigeai.com/) · 个人维护 · 中文 README
 
 **多账号 Google AI 订阅权益与 Colab 算力的本地桌面管理工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HeiGeAi/google-perks-manager 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-24"]
     y-axis "stars" 7 --> 19
     line [8, 11, 13, 14, 15, 17, 18, 18]
 ```
 
-2026-12-10 8 → 2026-12-23 18（+10）
+2026-12-10 8 → 2026-12-24 18（+10）
 
 
 ---

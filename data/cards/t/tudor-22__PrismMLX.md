@@ -1,6 +1,6 @@
 # tudor-22/PrismMLX
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tudor-22/PrismMLX) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/tudor-22/PrismMLX) · 个人维护 · 中文 README
 
 **面向 Apple silicon 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 
@@ -46,12 +46,12 @@ PrismMLX 是运行于 MLX 的本地文本模型推理引擎，组合普通目标
 ```mermaid
 xychart-beta
     title "tudor-22/PrismMLX 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 7 --> 12
-    line [8, 9, 10, 11, 11]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 7 --> 13
+    line [8, 9, 10, 11, 12]
 ```
 
-2026-12-16 8 → 2026-12-23 11（+3）
+2026-12-16 8 → 2026-12-24 12（+4）
 
 
 ---

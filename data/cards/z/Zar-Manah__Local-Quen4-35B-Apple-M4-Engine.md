@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zar-Manah/Local-Quen4-35B-Apple-M4-Engine 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "Zar-Manah/Local-Quen4-35B-Apple-M4-Engine 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-21 3 → 2026-12-23 6（+3）
+2026-12-21 3 → 2026-12-24 6（+3）
 
 
 ---

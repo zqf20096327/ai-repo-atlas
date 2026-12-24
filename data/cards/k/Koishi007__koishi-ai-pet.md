@@ -1,6 +1,6 @@
 # Koishi007/koishi-ai-pet
 
-⭐ 31 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Koishi007/koishi-ai-pet) · 个人维护 · 中文 README
+⭐ 31 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Koishi007/koishi-ai-pet) · 个人维护 · 中文 README
 
 **桌面 AI 虚拟宠物：感知屏幕、与用户对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Koishi007/koishi-ai-pet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-24 31 → 2026-12-23 31（+0）
+2026-11-25 31 → 2026-12-24 31（+0）
 
 
 ---

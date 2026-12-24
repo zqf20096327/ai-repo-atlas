@@ -1,6 +1,6 @@
 # Mohammad-Hasan-Kaman/kaman-ai-translator
 
-⭐ 83 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
+⭐ 86 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
 **整本 PDF/EPUB 书籍 AI 翻译的 Windows 桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 69 --> 84
-    line [70, 72, 73, 74, 75, 76, 77, 80, 82, 83]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 71 --> 87
+    line [72, 73, 74, 75, 76, 77, 80, 82, 83, 86]
 ```
 
-2026-11-24 70 → 2026-12-23 83（+13）
+2026-11-25 72 → 2026-12-24 86（+14）
 
 
 ---

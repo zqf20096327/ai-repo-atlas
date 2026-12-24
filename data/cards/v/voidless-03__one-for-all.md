@@ -1,6 +1,6 @@
 # voidless-03/one-for-all
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/voidless-03/one-for-all) · [官网](https://ofa.ergaton.com) · 组织维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/voidless-03/one-for-all) · [官网](https://ofa.ergaton.com) · 组织维护
 
 **面向开发者的零输出token多模态System-One推理引擎**
 
@@ -41,6 +41,18 @@
 > L3: Unified zero-output-token **multimodal System-One engine** covering **Text · Image · Video · Audio** across **CPU**,
 > L16: |`POST /v1/decide`|Text, Image, Video, Audio|Calibrated `noul` (yes/no), `choice` (up to 64 options), and `score` (
 > L69: ### 3. MCP Server (`ofa-mcp`, stdio JSON-RPC 2.0)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voidless-03/one-for-all 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

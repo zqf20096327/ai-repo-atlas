@@ -39,6 +39,18 @@ TNNLS 2023 论文 HKNAS 的官方 PyTorch 实现，通过超核（Hyper Kernel�
 > L5: ### Pytorch implementation of our paper for Neural Architecture Search based hyperspectral image classification.
 > L18: 4. Search, Training, Validation, Testing and Predicion (Taka an example of WHU-Hi-HongHu dataset):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DotWang/HKNAS 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-23 13 → 2026-12-24 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ae9352ebeb5c` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "leonardocardoso/poirot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "leonardocardoso/poirot 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 216 --> 219
-    line [218, 217]
+    line [218, 217, 217]
 ```
 
-2026-12-21 218 → 2026-12-23 217（-1）
+2026-12-21 218 → 2026-12-24 217（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ammaar-Alam/minebench
 
-⭐ 343 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ammaar-Alam/minebench) · [官网](https://minebench.ai) · 个人维护
+⭐ 344 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ammaar-Alam/minebench) · [官网](https://minebench.ai) · 个人维护
 
 **Minecraft 体素构建风格的 AI 空间推理评测竞技场**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ammaar-Alam/minebench 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 340 --> 344
-    line [342, 343, 341, 342, 341, 342, 343]
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-16", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 340 --> 345
+    line [343, 341, 342, 341, 342, 343, 344]
 ```
 
-2026-11-24 342 → 2026-12-23 343（+1）
+2026-11-25 343 → 2026-12-24 344（+1）
 
 
 ---

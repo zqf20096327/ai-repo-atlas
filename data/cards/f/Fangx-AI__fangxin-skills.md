@@ -1,6 +1,6 @@
 # Fangx-AI/fangxin-skills
 
-⭐ 1,033 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
+⭐ 1,035 · JavaScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Fangx-AI/fangxin-skills) · [官网](https://fxin.cc) · 个人维护 · 中文 README
 
 **给一人公司实践者提供可安装的 Agent Skills 与实战记录**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fangx-AI/fangxin-skills 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 1022 --> 1156
-    line [1143, 1145, 1072, 1076, 1077, 1033, 1033]
+    line [1143, 1145, 1072, 1076, 1077, 1033, 1035]
 ```
 
-2026-12-10 1,143 → 2026-12-23 1,033（-110）
+2026-12-10 1,143 → 2026-12-24 1,035（-108）
 
 
 ---

@@ -1,6 +1,6 @@
 # omarluq/cc-relay
 
-⭐ 107 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/omarluq/cc-relay) · [官网](https://cc-relay.ai) · 个人维护
+⭐ 107 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/omarluq/cc-relay) · [官网](https://cc-relay.ai) · 个人维护
 
 **面向 Claude Code 的多供应商 LLM API 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "omarluq/cc-relay 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 102 --> 108
     line [103, 104, 105, 106, 107, 107]
 ```
 
-2026-11-24 103 → 2026-12-23 107（+4）
+2026-11-25 103 → 2026-12-24 107（+4）
 
 
 ---

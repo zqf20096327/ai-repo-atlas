@@ -1,6 +1,6 @@
 # ollama4j/ollama4j
 
-⭐ 505 · Java · MIT · 推送 2026-12-07 · [GitHub](https://github.com/ollama4j/ollama4j) · [官网](https://ollama4j.github.io/ollama4j) · 组织维护
+⭐ 505 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ollama4j/ollama4j) · [官网](https://ollama4j.github.io/ollama4j) · 组织维护
 
 **Java 库：封装 Ollama REST API，供 Java 应用调用本地模型**
 
@@ -46,12 +46,12 @@ Ollama server 的 Java 包装库，把文本生成、多轮对话、流式输出
 ```mermaid
 xychart-beta
     title "ollama4j/ollama4j 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 504 --> 509
     line [508, 507, 506, 505, 505]
 ```
 
-2026-11-24 508 → 2026-12-23 505（-3）
+2026-11-25 508 → 2026-12-24 505（-3）
 
 
 ---

@@ -1,6 +1,6 @@
 # arpastrana/jax_fdm
 
-⭐ 122 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arpastrana/jax_fdm) · [官网](https://arpastrana.github.io/jax_fdm) · 组织维护
+⭐ 124 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/arpastrana/jax_fdm) · [官网](https://arpastrana.github.io/jax_fdm) · 组织维护
 
 **面向轻量结构找形的可微力密度法库（JAX）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "arpastrana/jax_fdm 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 120 --> 123
-    line [121, 122, 122]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 120 --> 125
+    line [121, 122, 124]
 ```
 
-2026-11-24 121 → 2026-12-23 122（+1）
+2026-11-25 121 → 2026-12-24 124（+3）
 
 
 ---

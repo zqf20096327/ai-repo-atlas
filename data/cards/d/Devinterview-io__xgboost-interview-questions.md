@@ -44,12 +44,12 @@ Devinterview.io 维护的 XGBoost 面试准备知识库：以 36 个问答条目
 ```mermaid
 xychart-beta
     title "Devinterview-io/xgboost-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

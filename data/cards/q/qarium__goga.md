@@ -1,6 +1,6 @@
 # qarium/goga
 
-⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/qarium/goga) · 个人维护
+⭐ 46 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/qarium/goga) · 个人维护
 
 **AI-SDLC 平台：把智能体开发流程编排为可复用流水线**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "qarium/goga 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    title "qarium/goga 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 45 --> 47
+    line [46, 46]
 ```
 
-2026-11-24 45 → 2026-12-23 46（+1）
+2026-11-25 46 → 2026-12-24 46（+0）
 
 
 ---

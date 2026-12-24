@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "premantchaudhari/deltacanvas-vae 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-23 4（+0）
+2026-12-17 4 → 2026-12-24 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CesiumGS/cesiumjs-ai-starter-app
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/CesiumGS/cesiumjs-ai-starter-app) · [官网](https://cesiumgs.github.io/cesiumjs-ai-starter-app/) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/CesiumGS/cesiumjs-ai-starter-app) · [官网](https://cesiumgs.github.io/cesiumjs-ai-starter-app/) · 组织维护
 
 **给开发者的 CesiumJS 3D 地球 + LLM 工具调用入门模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CesiumGS/cesiumjs-ai-starter-app 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 11（+1）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # SandeshYaar/antigravity-animated-shorts
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/antigravity-animated-shorts) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
 
 **为 Google Antigravity 提供的 2D-in-3D 竖屏动画短片制作技能包**
 
@@ -39,6 +39,18 @@
 
 > L20: |`SKILL.md`|The skill: the full pipeline, every rule, every fix, and the final look values|
 > L32: 3. In Google Antigravity, say: *"Use the cartoon short skill and make a short about …"*.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SandeshYaar/antigravity-animated-shorts 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 30 --> 33
+    line [31, 32]
+```
+
+2026-12-23 31 → 2026-12-24 32（+1）
 
 
 ---

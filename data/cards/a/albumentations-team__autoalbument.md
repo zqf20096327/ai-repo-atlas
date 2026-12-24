@@ -45,12 +45,12 @@ AutoAlbument 是基于 Faster AutoAugment 算法的 AutoML 工具，从数据中
 ```mermaid
 xychart-beta
     title "albumentations-team/autoalbument 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-24"]
     y-axis "stars" 204 --> 207
     line [206, 205, 205]
 ```
 
-2026-12-09 206 → 2026-12-23 205（-1）
+2026-12-09 206 → 2026-12-24 205（-1）
 
 
 ---

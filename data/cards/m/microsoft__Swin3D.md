@@ -1,6 +1,6 @@
 # microsoft/Swin3D
 
-⭐ 297 · Cuda · MIT · 推送 2026-08-25 · [GitHub](https://github.com/microsoft/Swin3D) · 组织维护
+⭐ 298 · Cuda · MIT · 推送 2026-08-25 · [GitHub](https://github.com/microsoft/Swin3D) · 组织维护
 
 **3D 室内场景理解的预训练 Transformer 骨干网络**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Swin3D 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-04", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-19", "2026-12-24"]
     y-axis "stars" 296 --> 300
-    line [298, 299, 298, 297, 297]
+    line [298, 299, 298, 297, 298]
 ```
 
-2026-11-24 298 → 2026-12-23 297（-1）
+2026-11-25 298 → 2026-12-24 298（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # atomicstrata/atomicmemory
 
-⭐ 446 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/atomicstrata/atomicmemory) · [官网](https://docs.atomicstrata.ai) · 组织维护
+⭐ 447 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/atomicstrata/atomicmemory) · [官网](https://docs.atomicstrata.ai) · 组织维护
 
 **给 AI agent 提供可审计、可纠正的持久语义记忆层**
 
@@ -46,12 +46,12 @@ AtomicMemory 是面向 agent 与 AI 应用的记忆层，包含 Docker 部署的
 ```mermaid
 xychart-beta
     title "atomicstrata/atomicmemory 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 438 --> 447
-    line [439, 440, 439, 440, 441, 442, 444, 445, 444, 445, 446, 446]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 438 --> 448
+    line [439, 440, 439, 440, 441, 442, 444, 445, 444, 445, 446, 447]
 ```
 
-2026-11-24 439 → 2026-12-23 446（+7）
+2026-11-25 439 → 2026-12-24 447（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # MuseLinn/pi-muselinn-harness
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/MuseLinn/pi-muselinn-harness) · [官网](https://muselinn.github.io/pi-muselinn-harness/) · 个人维护 · 中文 README
+⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MuseLinn/pi-muselinn-harness) · [官网](https://muselinn.github.io/pi-muselinn-harness/) · 个人维护 · 中文 README
 
 **为 Pi 编码 agent 提供并行子代理与执行控制的编排扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MuseLinn/pi-muselinn-harness 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

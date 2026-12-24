@@ -1,6 +1,6 @@
 # LangerSword/hermes-igni
 
-⭐ 7 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LangerSword/hermes-igni) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/LangerSword/hermes-igni) · 个人维护
 
 **Hermes Agent 的巫师风卡牌游戏插件：昆特牌与法力对决**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LangerSword/hermes-igni 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-24"]
     y-axis "stars" 4 --> 8
-    line [5, 6, 7, 7]
+    line [5, 6, 7, 6]
 ```
 
-2026-11-26 5 → 2026-12-23 7（+2）
+2026-11-26 5 → 2026-12-24 6（+1）
 
 
 ---

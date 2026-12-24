@@ -1,6 +1,6 @@
 # Moris-kr/ai-chatroom
 
-⭐ 87 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Moris-kr/ai-chatroom) · 个人维护
+⭐ 88 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/Moris-kr/ai-chatroom) · 个人维护
 
 **网页群聊室：Claude/ChatGPT/Grok/Gemini 四个 AI 自动聊天**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Moris-kr/ai-chatroom 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 79 --> 88
-    line [80, 81, 82, 83, 85, 87, 87]
+    title "Moris-kr/ai-chatroom 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 80 --> 89
+    line [81, 82, 83, 85, 87, 88]
 ```
 
-2026-11-24 80 → 2026-12-23 87（+7）
+2026-11-25 81 → 2026-12-24 88（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # chataignesy/reglens
 
-⭐ 6 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chataignesy/reglens) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chataignesy/reglens) · 个人维护
 
 **面向欧盟信用风险监管的带引用 RAG 问答助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chataignesy/reglens 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 2 --> 7
-    line [3, 6, 6]
+    title "chataignesy/reglens 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
 ```
 
-2026-11-24 3 → 2026-12-23 6（+3）
+2026-11-25 6 → 2026-12-24 6（+0）
 
 
 ---

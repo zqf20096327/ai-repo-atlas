@@ -1,6 +1,6 @@
 # NMar33/slightly-parallel
 
-⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
 
 **自托管的 coding agent 项目管理面板：多项目任务与上下文管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NMar33/slightly-parallel 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 21（+0）
 
 
 ---

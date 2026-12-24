@@ -1,6 +1,6 @@
 # sentencizer/sentencizer
 
-⭐ 49 · Go · MIT · 推送 2026-09-07 · [GitHub](https://github.com/sentencizer/sentencizer) · [官网](https://gosbd.pages.dev/) · 组织维护
+⭐ 50 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sentencizer/sentencizer) · [官网](https://gosbd.pages.dev/) · 组织维护
 
 **Go 语言的规则式句子切分库，服务 RAG 预处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sentencizer/sentencizer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-11-24 49 → 2026-12-23 49（+0）
+2026-11-25 49 → 2026-12-24 50（+1）
 
 
 ---

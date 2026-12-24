@@ -1,6 +1,6 @@
 # VuDZ/RoslynMcpServer
 
-⭐ 11 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/VuDZ/RoslynMcpServer) · 个人维护
+⭐ 11 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VuDZ/RoslynMcpServer) · 个人维护
 
 **给 AI 编码代理提供 C# 语义分析能力的本地 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VuDZ/RoslynMcpServer 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-03 11 → 2026-12-23 11（+0）
+2026-12-03 11 → 2026-12-24 11（+0）
 
 
 ---

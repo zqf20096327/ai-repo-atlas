@@ -46,12 +46,12 @@ Birdomation 是一个非官方的 Naver Bird 网关，配有 Naver 预订代理�
 ```mermaid
 xychart-beta
     title "remorser58/Birdomation 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-18 4 → 2026-12-23 5（+1）
+2026-12-18 4 → 2026-12-24 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mi4uu/brain.md
 
-⭐ 40 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/mi4uu/brain.md) · 个人维护
+⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/mi4uu/brain.md) · 个人维护
 
 **面向个人与 AI agent 的本地优先 Markdown 笔记库，内置 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mi4uu/brain.md 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-24 40 → 2026-12-23 40（+0）
+2026-11-25 40 → 2026-12-24 41（+1）
 
 
 ---

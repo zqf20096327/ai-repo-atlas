@@ -1,6 +1,6 @@
 # KrypticKode007/Golden-Agent
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-16 · [GitHub](https://github.com/KrypticKode007/Golden-Agent) · [官网](https://github.com/KrypticKode007/Golden-Agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **轻量级多智能体 DAG 编排与自愈运行时平台**
 
@@ -11,7 +11,7 @@ README 标题页仅提供三行信息：定位为轻量级自主多智能体 DAG
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # OpenDigitalProductFactory/opendigitalproductfactory
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenDigitalProductFactory/opendigitalproductfactory) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/OpenDigitalProductFactory/opendigitalproductfactory) · 组织维护
 
 **本地优先的企业运营平台：受人类授权约束的 AI 同事参与运行业务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenDigitalProductFactory/opendigitalproductfactory 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 16（+1）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

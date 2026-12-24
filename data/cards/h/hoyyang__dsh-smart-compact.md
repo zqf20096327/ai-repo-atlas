@@ -1,6 +1,6 @@
 # hoyyang/dsh-smart-compact
 
-⭐ 14 · TypeScript · BSD-3-Clause · 推送 2026-11-09 · [GitHub](https://github.com/hoyyang/dsh-smart-compact) · [官网](https://www.npmjs.com/package/dsh-smart-compact) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · BSD-3-Clause · 推送 2026-11-09 · [GitHub](https://github.com/hoyyang/dsh-smart-compact) · [官网](https://www.npmjs.com/package/dsh-smart-compact) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的上下文窗口自动换窗插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hoyyang/dsh-smart-compact 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 11 --> 17
+    line [12, 14, 16]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 16（+4）
 
 
 ---

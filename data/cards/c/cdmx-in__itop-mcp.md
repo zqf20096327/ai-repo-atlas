@@ -1,6 +1,6 @@
 # cdmx-in/itop-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cdmx-in/itop-mcp) · [官网](https://cdmx.in) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cdmx-in/itop-mcp) · [官网](https://cdmx.in) · 个人维护
 
 **让 AI 助手用自然语言查询 iTop ITSM 的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 
 > L17: A Model Context Protocol server for iTop ITSM. Your assistant (Claude Desktop, Claude Code, Open WebUI, …) asks a q
 > L29: - 🔒 **Read-only**: the server only ever reads from iTop
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cdmx-in/itop-mcp 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-23 19 → 2026-12-24 19（+0）
 
 
 ---

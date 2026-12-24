@@ -40,6 +40,18 @@ OpenMMLab 项目之一，基于 PyTorch 实现的自监督表征学习工具箱�
 > L57: MMSelfSup is an open source self-supervised representation learning toolbox based on PyTorch. It is a part of the O
 > L65:  MMSelfsup provides state-of-the-art methods in self-supervised learning. For comprehensive comparison in all bench
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-mmlab/mmselfsup 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3305 --> 3307
+    line [3306, 3306]
+```
+
+2026-12-23 3,306 → 2026-12-24 3,306（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `b2732ece0174` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # sharpapi/sharpapi-laravel-client
 
-⭐ 43 · PHP · MIT · 推送 2026-01-10 · [GitHub](https://github.com/sharpapi/sharpapi-laravel-client) · [官网](https://sharpapi.com) · 组织维护
+⭐ 43 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sharpapi/sharpapi-laravel-client) · [官网](https://sharpapi.com) · 组织维护
 
 **已弃用的 SharpAPI AI 自动化 API 的 Laravel 客户端 SDK**
 
@@ -46,12 +46,12 @@ SharpAPI 官方 Laravel 客户端包，接入 SharpAPI 的 AI API，覆盖电商
 ```mermaid
 xychart-beta
     title "sharpapi/sharpapi-laravel-client 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-24 43 → 2026-12-23 43（+0）
+2026-11-25 43 → 2026-12-24 43（+0）
 
 
 ---

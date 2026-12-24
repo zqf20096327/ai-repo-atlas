@@ -45,13 +45,13 @@ ProxMO 论文（arXiv:2602.19225）的官方实现，基于 verl 框架构建，
 
 ```mermaid
 xychart-beta
-    title "FlyTune/ProxMO-RL 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    title "FlyTune/ProxMO-RL 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-24 61 → 2026-12-23 62（+1）
+2026-11-25 62 → 2026-12-24 62（+0）
 
 
 ---

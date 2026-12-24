@@ -1,6 +1,6 @@
 # emreocell/Open-Translate-Meet
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/emreocell/Open-Translate-Meet) · 个人维护
 
 **自托管视频会议应用，可选实时语音翻译与字幕**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emreocell/Open-Translate-Meet 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-23 3（+0）
+2026-12-09 3 → 2026-12-24 3（+0）
 
 
 ---

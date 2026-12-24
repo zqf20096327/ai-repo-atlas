@@ -1,6 +1,6 @@
 # Chaarangan/Stepgate
 
-⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Chaarangan/Stepgate) · [官网](https://www.npmjs.com/package/stepgate) · 个人维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Chaarangan/Stepgate) · [官网](https://www.npmjs.com/package/stepgate) · 个人维护
 
 **MCP 服务器：以带闸门的步骤文件约束 agent 逐步执行流程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Chaarangan/Stepgate 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 13 --> 16
     line [15, 14, 14]
 ```
 
-2026-11-24 15 → 2026-12-23 14（-1）
+2026-11-25 15 → 2026-12-24 14（-1）
 
 
 ---

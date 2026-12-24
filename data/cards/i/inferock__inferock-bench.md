@@ -1,6 +1,6 @@
 # inferock/inferock-bench
 
-⭐ 111 · TypeScript · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/inferock/inferock-bench) · [官网](https://inferock.ai) · 组织维护
+⭐ 112 · TypeScript · NOASSERTION · 推送 2026-08-17 · [GitHub](https://github.com/inferock/inferock-bench) · [官网](https://inferock.ai) · 组织维护
 
 **本地 LLM API 计费审计代理：按调用生成账单凭证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inferock/inferock-bench 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 110 --> 112
-    line [111, 111]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 110 --> 113
+    line [111, 112]
 ```
 
-2026-11-24 111 → 2026-12-23 111（+0）
+2026-11-25 111 → 2026-12-24 112（+1）
 
 
 ---

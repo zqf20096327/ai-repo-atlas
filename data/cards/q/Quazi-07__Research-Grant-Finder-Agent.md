@@ -1,6 +1,6 @@
 # Quazi-07/Research-Grant-Finder-Agent
 
-⭐ 28 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Quazi-07/Research-Grant-Finder-Agent) · 个人维护
+⭐ 27 · Python · 推送 2026-07-08 · [GitHub](https://github.com/Quazi-07/Research-Grant-Finder-Agent) · 个人维护
 
 **面向科研人员的 NIH 基金机会智能检索与排序工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Quazi-07/Research-Grant-Finder-Agent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 27 --> 30
-    line [29, 28, 28]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 26 --> 30
+    line [29, 28, 27]
 ```
 
-2026-11-24 29 → 2026-12-23 28（-1）
+2026-11-25 29 → 2026-12-24 27（-2）
 
 
 ---

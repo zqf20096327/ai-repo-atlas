@@ -1,6 +1,6 @@
 # skkut/ComfyUI-skkut-utils
 
-⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
 
 **为 ComfyUI 用户提供一批一体化安装的实用自定义节点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skkut/ComfyUI-skkut-utils 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-20", "2026-12-24"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-12-20 21 → 2026-12-23 21（+0）
+2026-12-20 21 → 2026-12-24 21（+0）
 
 
 ---

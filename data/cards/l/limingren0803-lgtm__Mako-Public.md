@@ -45,13 +45,13 @@ Mako 是一个自托管的 AI 求职智能系统，面向计划回国求职的�
 
 ```mermaid
 xychart-beta
-    title "limingren0803-lgtm/Mako-Public 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 191 --> 200
-    line [192, 199, 199]
+    title "limingren0803-lgtm/Mako-Public 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 198 --> 200
+    line [199, 199]
 ```
 
-2026-11-24 192 → 2026-12-23 199（+7）
+2026-11-25 199 → 2026-12-24 199（+0）
 
 
 ---

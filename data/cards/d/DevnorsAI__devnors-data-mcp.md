@@ -1,6 +1,6 @@
 # DevnorsAI/devnors-data-mcp
 
-⭐ 972 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
+⭐ 978 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-mcp) · [官网](https://data.devnors.com/docs/sdk) · 组织维护 · 中文 README
 
 **MCP Server：让 AI Agent 用一个 API Key 调用中国法律/企业/科研等数据**
 
@@ -41,6 +41,18 @@
 > L8: Devnors Data MCP helps your assistant discover available capabilities, inspect
 > L10: APIs with your Devnors Data API Key.
 > L141: |`list_capabilities`|Discover live domain/type, filters, fields, examples, errors|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevnorsAI/devnors-data-mcp 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 971 --> 979
+    line [972, 978]
+```
+
+2026-12-23 972 → 2026-12-24 978（+6）
 
 
 ---

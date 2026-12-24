@@ -1,6 +1,6 @@
 # WellApp-ai/Well
 
-⭐ 354 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/WellApp-ai/Well) · [官网](https://wellapp.ai/) · 组织维护
+⭐ 355 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/WellApp-ai/Well) · [官网](https://wellapp.ai/) · 组织维护
 
 **自动抓取供应商发票并接入记账系统的 Chrome 扩展**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "WellApp-ai/Well 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 352 --> 355
-    line [353, 354, 354]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 352 --> 356
+    line [353, 354, 355]
 ```
 
-2026-11-24 353 → 2026-12-23 354（+1）
+2026-11-25 353 → 2026-12-24 355（+2）
 
 
 ---

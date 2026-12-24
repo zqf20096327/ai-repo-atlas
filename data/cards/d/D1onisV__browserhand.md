@@ -1,6 +1,6 @@
 # D1onisV/browserhand
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/D1onisV/browserhand) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 Claude Code 操控你真实浏览器的扩展+本地宿主**
 
@@ -11,7 +11,7 @@ BrowserHand 由一个 Chromium 扩展和一个仅监听 127.0.0.1 的本地 Node
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

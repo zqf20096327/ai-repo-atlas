@@ -1,6 +1,6 @@
 # tubeagentkit/youtube-mcp
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tubeagentkit/youtube-mcp) · [官网](https://getyoutubetranscript.com) · 组织维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tubeagentkit/youtube-mcp) · [官网](https://getyoutubetranscript.com) · 组织维护
 
 **远程 YouTube MCP 服务器：供 AI 客户端取转录、搜索视频与频道**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tubeagentkit/youtube-mcp 星数(近 8 点)"
-    x-axis ["2026-10-31", "2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-23"]
+    title "tubeagentkit/youtube-mcp 星数(近 7 点)"
+    x-axis ["2026-11-01", "2026-11-06", "2026-11-08", "2026-11-10", "2026-11-18", "2026-11-20", "2026-12-24"]
     y-axis "stars" 9 --> 25
-    line [23, 24, 22, 12, 10, 11, 10, 10]
+    line [24, 22, 12, 10, 11, 10, 10]
 ```
 
-2026-10-31 23 → 2026-12-23 10（-13）
+2026-11-01 24 → 2026-12-24 10（-14）
 
 
 ---

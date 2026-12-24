@@ -1,6 +1,6 @@
 # Latt1e/kit-study-assistant
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Latt1e/kit-study-assistant) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Latt1e/kit-study-assistant) · 个人维护 · 中文 README
 
 **KIT 学生的自托管 Telegram 学习助手：聚合邮件与 ILIAS 截止日期**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Latt1e/kit-study-assistant 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-23 4（+0）
+2026-12-17 4 → 2026-12-24 4（+0）
 
 
 ---

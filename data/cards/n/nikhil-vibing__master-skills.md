@@ -1,6 +1,6 @@
 # nikhil-vibing/master-skills
 
-⭐ 5 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nikhil-vibing/master-skills) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/nikhil-vibing/master-skills) · 个人维护
 
 **面向 Claude agent 的创意与设计类 SKILL.md 技能合集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nikhil-vibing/master-skills 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "nikhil-vibing/master-skills 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-12 3 → 2026-12-23 5（+2）
+2026-12-12 3 → 2026-12-24 6（+3）
 
 
 ---

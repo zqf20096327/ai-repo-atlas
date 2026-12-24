@@ -45,13 +45,13 @@ actual-cpp 是 Actual Computer 维护的 llama.cpp 分支，作为 Actual 客户
 
 ```mermaid
 xychart-beta
-    title "actual-computer/actual-cpp 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "actual-computer/actual-cpp 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 65 --> 79
-    line [66, 71, 72, 78]
+    line [66, 71, 72, 78, 78]
 ```
 
-2026-12-20 66 → 2026-12-23 78（+12）
+2026-12-20 66 → 2026-12-24 78（+12）
 
 
 ---

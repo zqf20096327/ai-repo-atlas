@@ -1,6 +1,6 @@
 # dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide
 
-⭐ 60 · 推送 2026-12-15 · [GitHub](https://github.com/dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 71 · 推送 2026-12-15 · [GitHub](https://github.com/dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向独立开发者与 DevOps 的 USDT 虚拟卡云账单管理指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 3 --> 65
-    line [8, 12, 38, 45, 54, 60]
+    title "dassamya860-netizen/coregold-usdt-vcc-shanghai-electric-ai-data-center-power-cloud-server-finops-guide 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 77
+    line [8, 12, 38, 45, 54, 60, 71]
 ```
 
-2026-12-16 8 → 2026-12-23 60（+52）
+2026-12-16 8 → 2026-12-24 71（+63）
 
 
 ---

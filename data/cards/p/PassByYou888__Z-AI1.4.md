@@ -1,6 +1,6 @@
 # PassByYou888/Z-AI1.4
 
-⭐ 15 · Pascal · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/Z-AI1.4) · [官网](https://zpascal.net) · 个人维护 · 中文 README
+⭐ 15 · Pascal · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/Z-AI1.4) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
 
 **Delphi 平台的 CV 识别建模工具链与算法库**
 
@@ -45,12 +45,12 @@ Z-AI 1.4 发行版本，面向 Delphi/FPC 开发者的计算机视觉识别建�
 ```mermaid
 xychart-beta
     title "PassByYou888/Z-AI1.4 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-21 15 → 2026-12-23 15（+0）
+2026-12-21 15 → 2026-12-24 15（+0）
 
 
 ---

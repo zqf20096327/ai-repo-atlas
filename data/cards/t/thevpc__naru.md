@@ -1,6 +1,6 @@
 # thevpc/naru
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/thevpc/naru) · 个人维护
+⭐ 19 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/thevpc/naru) · 个人维护
 
 **给 JVM 开发者的持久化 actor 式 AI agent 运行时**
 
@@ -46,12 +46,12 @@ NARU 是一个通用 Java agent 运行时与微内核风格平台，可作为库
 ```mermaid
 xychart-beta
     title "thevpc/naru 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

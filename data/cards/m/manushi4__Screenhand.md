@@ -1,6 +1,6 @@
 # manushi4/Screenhand
 
-⭐ 16 · TypeScript · AGPL-3.0 · 推送 2026-04-02 · [GitHub](https://github.com/manushi4/Screenhand) · [官网](https://screenhand.com) · 组织维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-04-02 · [GitHub](https://github.com/manushi4/Screenhand) · [官网](https://screenhand.com) · 组织维护
 
 **让 AI 客户端直接控制桌面与浏览器的开源 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "manushi4/Screenhand 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 16（+1）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

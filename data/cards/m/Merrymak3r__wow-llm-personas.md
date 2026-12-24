@@ -1,6 +1,6 @@
 # Merrymak3r/wow-llm-personas
 
-⭐ 24 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/Merrymak3r/wow-llm-personas) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-07-19 · [GitHub](https://github.com/Merrymak3r/wow-llm-personas) · 个人维护
 
 **给 CMaNGOS/playerbots 机器人注入本地 LLM 人格的游戏服务垫片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Merrymak3r/wow-llm-personas 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # olioDuan/CiteDeck
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/olioDuan/CiteDeck) · 个人维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/olioDuan/CiteDeck) · 个人维护
 
 **本地 RAG 学习助手：PDF 课件问答并逐句标注幻灯片出处**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "olioDuan/CiteDeck 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 82 --> 84
     line [83, 83]
 ```
 
-2026-12-10 83 → 2026-12-23 83（+0）
+2026-12-10 83 → 2026-12-24 83（+0）
 
 
 ---

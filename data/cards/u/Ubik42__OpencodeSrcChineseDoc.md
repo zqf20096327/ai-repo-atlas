@@ -1,6 +1,6 @@
 # Ubik42/OpencodeSrcChineseDoc
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Ubik42/OpencodeSrcChineseDoc) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Ubik42/OpencodeSrcChineseDoc) · 个人维护 · 中文 README
 
 **为读懂 OpenCode 源码的开发者提供逐模块中文讲解文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ubik42/OpencodeSrcChineseDoc 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-12-10", "2026-12-24"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-12-10 26 → 2026-12-23 26（+0）
+2026-12-10 26 → 2026-12-24 27（+1）
 
 
 ---

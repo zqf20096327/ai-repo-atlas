@@ -1,6 +1,6 @@
 # PBL-EDU/literacy-assessment-plugin
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/PBL-EDU/literacy-assessment-plugin) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **教师用 Obsidian 插件：项目式学习素材 AI 整理与报告生成**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `dual` | AGPL-3.0 |
+| 许可风险 | `dual` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

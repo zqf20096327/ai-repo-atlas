@@ -1,6 +1,6 @@
 # JawherKl/rag-explained
 
-⭐ 21 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/rag-explained) · [官网](https://www.pinecone.io/learn/retrieval-augmented-generation/) · 个人维护
+⭐ 22 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/JawherKl/rag-explained) · [官网](https://www.pinecone.io/learn/retrieval-augmented-generation/) · 个人维护
 
 **RAG 原理与组件的科普教程文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JawherKl/rag-explained 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-12-14 20 → 2026-12-23 21（+1）
+2026-12-14 20 → 2026-12-24 22（+2）
 
 
 ---

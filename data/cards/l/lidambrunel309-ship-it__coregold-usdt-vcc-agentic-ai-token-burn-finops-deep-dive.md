@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive
 
-⭐ 105 · 推送 2026-11-20 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 104 · 推送 2026-11-20 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **讲解 AI Agent 高频扣款风险与 CoreGold 虚拟卡开卡实操**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lidambrunel309-ship-it/coregold-usdt-vcc-agentic-ai-token-burn-finops-deep-dive 星数(近 16 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 1 --> 137
-    line [12, 34, 61, 74, 88, 104, 112, 113, 114, 121, 126, 123, 122, 117, 116, 105]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 25 --> 135
+    line [34, 61, 74, 88, 104, 112, 113, 114, 121, 126, 123, 122, 117, 116, 105, 104]
 ```
 
-2026-11-24 12 → 2026-12-23 105（+93）
+2026-11-25 34 → 2026-12-24 104（+70）
 
 
 ---

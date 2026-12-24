@@ -1,6 +1,6 @@
 # google-deepmind/mishax
 
-⭐ 158 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/google-deepmind/mishax) · 组织维护
+⭐ 159 · Python · Apache-2.0 · 推送 2026-10-30 · [GitHub](https://github.com/google-deepmind/mishax) · 组织维护
 
 **机制可解释性研究工具库：对深度学习代码做源码级插桩**
 
@@ -45,12 +45,12 @@ DeepMind 维护的机制可解释性研究辅助库，含两个模块：ast_patc
 ```mermaid
 xychart-beta
     title "google-deepmind/mishax 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 157 --> 159
-    line [158, 158]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 157 --> 160
+    line [158, 159]
 ```
 
-2026-11-24 158 → 2026-12-23 158（+0）
+2026-11-25 158 → 2026-12-24 159（+1）
 
 
 ---

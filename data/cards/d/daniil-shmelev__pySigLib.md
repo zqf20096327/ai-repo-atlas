@@ -1,6 +1,6 @@
 # daniil-shmelev/pySigLib
 
-⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
+⭐ 28 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/daniil-shmelev/pySigLib) · [官网](https://pysiglib.readthedocs.io) · 个人维护
 
 **面向深度学习与时间序列研究者的 rough path 签名计算库**
 
@@ -46,12 +46,12 @@ pySigLib 将路径签名、log-signatures、branched signatures 与 signature ke
 ```mermaid
 xychart-beta
     title "daniil-shmelev/pySigLib 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

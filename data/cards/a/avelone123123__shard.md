@@ -1,6 +1,6 @@
 # avelone123123/shard
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/avelone123123/shard) · [官网](https://avelone123123.github.io/shard/) · 个人维护
 
 **跨机器聚合显存/内存的分布式本地 LLM 推理引擎**
 
@@ -11,7 +11,7 @@ SHARD 是一个开源分布式本地 LLM 推理引擎（Python/FastAPI/PyTorch�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,13 +46,13 @@ SHARD 是一个开源分布式本地 LLM 推理引擎（Python/FastAPI/PyTorch�
 
 ```mermaid
 xychart-beta
-    title "avelone123123/shard 星数(近 8 点)"
-    x-axis ["2026-11-19", "2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-10", "2026-12-18"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 6, 7, 8, 9, 9]
+    title "avelone123123/shard 星数(近 7 点)"
+    x-axis ["2026-11-20", "2026-11-21", "2026-11-22", "2026-11-23", "2026-11-27", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 3 --> 11
+    line [4, 5, 6, 7, 8, 9, 10]
 ```
 
-2026-11-19 3 → 2026-12-18 9（+6）
+2026-11-20 4 → 2026-12-24 10（+6）
 
 
 ---

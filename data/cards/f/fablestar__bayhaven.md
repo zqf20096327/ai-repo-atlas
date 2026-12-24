@@ -1,6 +1,6 @@
 # fablestar/bayhaven
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fablestar/bayhaven) · [官网](https://fablestar.games/watch.html) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/fablestar/bayhaven) · [官网](https://fablestar.games/watch.html) · 组织维护
 
 **AI 编程模型逐行编写的开源开放世界浏览器游戏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fablestar/bayhaven 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-24 3 → 2026-12-23 3（+0）
+2026-11-25 3 → 2026-12-24 4（+1）
 
 
 ---

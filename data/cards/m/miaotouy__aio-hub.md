@@ -1,6 +1,6 @@
 # miaotouy/aio-hub
 
-⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/miaotouy/aio-hub) · [官网](http://aiohub-app.com) · 个人维护 · 中文 README
+⭐ 146 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/miaotouy/aio-hub) · [官网](http://aiohub-app.com) · 个人维护 · 中文 README
 
 **本地优先个人 AI 工作站：多模型对话、Agent 运行时与工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "miaotouy/aio-hub 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 143 --> 148
     line [144, 145, 146, 147, 146, 146]
 ```
 
-2026-11-24 144 → 2026-12-23 146（+2）
+2026-11-25 144 → 2026-12-24 146（+2）
 
 
 ---

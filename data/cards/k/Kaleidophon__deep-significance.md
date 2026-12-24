@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kaleidophon/deep-significance 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    title "Kaleidophon/deep-significance 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 343 --> 347
-    line [344, 345, 346]
+    line [344, 345, 346, 346]
 ```
 
-2026-11-24 344 → 2026-12-23 346（+2）
+2026-11-25 344 → 2026-12-24 346（+2）
 
 
 ---

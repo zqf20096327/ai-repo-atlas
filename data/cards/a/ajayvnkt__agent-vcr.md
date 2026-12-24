@@ -1,6 +1,6 @@
 # ajayvnkt/agent-vcr
 
-⭐ 15 · TypeScript · MIT · 推送 2026-11-15 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ajayvnkt/agent-vcr) · [官网](https://www.npmjs.com/package/agent-vcr) · 个人维护
 
 **LLM 工具调用的快照测试库：录制一次，CI 回放零 API 成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ajayvnkt/agent-vcr 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 15（+1）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

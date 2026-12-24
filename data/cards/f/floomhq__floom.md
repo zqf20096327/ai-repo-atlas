@@ -1,6 +1,6 @@
 # floomhq/floom
 
-⭐ 49 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/floomhq/floom) · [官网](https://floom.dev) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/floomhq/floom) · [官网](https://floom.dev) · 组织维护
 
 **自托管 AI Worker 运行时：定时/触发执行带审批与日志的后台智能体**
 
@@ -47,12 +47,12 @@ Floom 是一个开源的 AI worker 运行时：以文件夹（worker.yml + run.p
 ```mermaid
 xychart-beta
     title "floomhq/floom 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
     y-axis "stars" 46 --> 50
-    line [47, 48, 49, 49]
+    line [47, 48, 49, 48]
 ```
 
-2026-11-24 47 → 2026-12-23 49（+2）
+2026-11-25 47 → 2026-12-24 48（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide
 
-⭐ 9 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 23 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用 USDT(TRC20) 给 CoreGold 虚拟卡充值的教程**
 
@@ -39,6 +39,18 @@
 > L2: 没有海外银行卡怎么订阅 ChatGPT、Claude、Midjourney？一篇文章讲透用 USDT（TRC20） 给 CoreGold 虚拟卡 充值的 3 个关键细节，避免选错网络、少算手续费或卡内留钱不足。 Markdown
 > L3: # ⚡ 为什么用 USDT 充值虚拟卡最省心？新手必懂的 TRC20 充币与避坑指南
 > L21: ### 🧭 CoreGold 零基础保姆级开卡全流程（3 分钟搞定）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 8 --> 24
+    line [9, 23]
+```
+
+2026-12-23 9 → 2026-12-24 23（+14）
 
 
 ---

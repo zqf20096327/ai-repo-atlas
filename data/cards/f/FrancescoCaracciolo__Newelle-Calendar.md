@@ -43,12 +43,12 @@ Newelle 1.0+ 的扩展，单个 Python 文件加载后为 Newelle 增加 ics 日
 ```mermaid
 xychart-beta
     title "FrancescoCaracciolo/Newelle-Calendar 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 25（+1）
+2026-11-25 24 → 2026-12-24 25（+1）
 
 
 ---

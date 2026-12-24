@@ -44,13 +44,13 @@ KAIST 团队发表的 MambaGlue：将 Mamba 与 Transformer 混合用于两张�
 
 ```mermaid
 xychart-beta
-    title "url-kaist/MambaGlue 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 282 --> 286
-    line [283, 284, 285, 285]
+    title "url-kaist/MambaGlue 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 283 --> 286
+    line [284, 285, 285]
 ```
 
-2026-11-24 283 → 2026-12-23 285（+2）
+2026-11-25 284 → 2026-12-24 285（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # emrehangorgec/awesome-llm-on-anything
 
-⭐ 30 · CC0-1.0 · 推送 2026-12-05 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · 个人维护
+⭐ 30 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/emrehangorgec/awesome-llm-on-anything) · [官网](https://emrehangorgec.github.io/awesome-llm-on-anything/) · 个人维护
 
 **收录在老旧/极小硬件上本地运行 LLM 的项目清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "emrehangorgec/awesome-llm-on-anything 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-07", "2026-12-24"]
     y-axis "stars" 24 --> 31
     line [25, 26, 30, 30]
 ```
 
-2026-11-24 25 → 2026-12-23 30（+5）
+2026-11-25 25 → 2026-12-24 30（+5）
 
 
 ---

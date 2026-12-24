@@ -1,6 +1,6 @@
 # stubbi/paperclip-operator
 
-⭐ 32 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/stubbi/paperclip-operator) · [官网](https://paperclip.inc) · 个人维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/stubbi/paperclip-operator) · [官网](https://paperclip.inc) · 个人维护
 
 **在 Kubernetes 上部署与管理 Paperclip AI Agent 平台实例的 Operator**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stubbi/paperclip-operator 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

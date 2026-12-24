@@ -1,6 +1,6 @@
 # Hajimides/OpenTavern
 
-⭐ 10 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
+⭐ 12 · HTML · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Hajimides/OpenTavern) · [官网](https://opentavern.pages.dev) · 个人维护 · 中文 README
 
 **单文件浏览器角色扮演聊天应用，兼容 SillyTavern 角色卡**
 
@@ -41,6 +41,18 @@
 > L18: **OpenTavern** 是一个轻量、强大、单文件 AI 角色扮演聊天应用，兼容 SillyTavern V2/V3 角色卡与部分 World Info 能力，支持高级记忆系统和群聊功能。
 > L30: - **浏览器本地推理（WebLLM，新功能）**：
 > L221: - **Inference Backend** (New): Choose between **远程 API（OpenAI 兼容）** (default) or **浏览器本地 (WebLLM)**.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hajimides/OpenTavern 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-23 10 → 2026-12-24 12（+2）
 
 
 ---

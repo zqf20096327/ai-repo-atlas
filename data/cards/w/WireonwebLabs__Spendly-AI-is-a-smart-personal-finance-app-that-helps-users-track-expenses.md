@@ -1,6 +1,6 @@
 # WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses
 
-⭐ 5 · 推送 2026-12-17 · [GitHub](https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses) · [官网](https://wireonweblabs.netlify.app/app/spendly) · 组织维护
+⭐ 5 · 推送 2026-12-22 · [GitHub](https://github.com/WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses) · [官网](https://wireonweblabs.netlify.app/app/spendly) · 组织维护
 
 **面向个人用户的 Android 记账与 AI 收据扫描应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WireonwebLabs/Spendly-AI-is-a-smart-personal-finance-app-that-helps-users-track-expenses 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-18 4 → 2026-12-23 5（+1）
+2026-12-18 4 → 2026-12-24 5（+1）
 
 
 ---

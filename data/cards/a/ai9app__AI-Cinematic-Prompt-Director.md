@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai9app/AI-Cinematic-Prompt-Director 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 25 --> 30
-    line [26, 27, 28, 29, 29]
+    title "ai9app/AI-Cinematic-Prompt-Director 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29, 29]
 ```
 
-2026-11-24 26 → 2026-12-23 29（+3）
+2026-11-25 27 → 2026-12-24 29（+2）
 
 
 ---

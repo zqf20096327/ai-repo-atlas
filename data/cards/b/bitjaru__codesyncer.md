@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bitjaru/codesyncer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "bitjaru/codesyncer 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 67 --> 70
-    line [69, 68]
+    line [69, 68, 68]
 ```
 
-2026-11-24 69 → 2026-12-23 68（-1）
+2026-11-25 69 → 2026-12-24 68（-1）
 
 
 ---

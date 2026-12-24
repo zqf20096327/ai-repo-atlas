@@ -1,6 +1,6 @@
 # TheEagleByte/skylight-mcp
 
-⭐ 48 · TypeScript · MIT · 推送 2025-12-30 · [GitHub](https://github.com/TheEagleByte/skylight-mcp) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2025-12-30 · [GitHub](https://github.com/TheEagleByte/skylight-mcp) · 个人维护
 
 **让 AI 助手管理 Skylight 家庭日历的 MCP 服务器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "TheEagleByte/skylight-mcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 45 --> 49
-    line [46, 47, 48, 48]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 45 --> 50
+    line [46, 47, 48, 49]
 ```
 
-2026-11-24 46 → 2026-12-23 48（+2）
+2026-11-25 46 → 2026-12-24 49（+3）
 
 
 ---

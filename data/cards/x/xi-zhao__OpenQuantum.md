@@ -1,6 +1,6 @@
 # xi-zhao/OpenQuantum
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
+⭐ 75 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xi-zhao/OpenQuantum) · [官网](https://xi-zhao.github.io/OpenQuantum/) · 个人维护 · 中文 README
 
 **给量子科研者的 AI Agent 工作台：接 Qiskit 等工具并做科学验收**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xi-zhao/OpenQuantum 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-24"]
     y-axis "stars" 73 --> 77
     line [74, 75, 76, 74, 75, 75]
 ```
 
-2026-11-24 74 → 2026-12-23 75（+1）
+2026-11-25 74 → 2026-12-24 75（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # YOalphabet/YOalphabet
 
-⭐ 24 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YOalphabet/YOalphabet) · [官网](https://yoalphabet.github.io/YOalphabet/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **由 4-bit 数值规则生成的 16 字形几何文字系统与规范**
 
@@ -11,7 +11,7 @@ YOalphabet 是一套确定性生成的书写系统：每个字形由 4-bit 编�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # BloretCrew/CrewRouter
 
-⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
+⭐ 35 · JavaScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/BloretCrew/CrewRouter) · [官网](https://crewrouter.bloret.net) · 组织维护 · 中文 README
 
 **面向团队的 AI 模型 API 网关：统一接入并转发多种上游提供商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BloretCrew/CrewRouter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-24 35 → 2026-12-23 35（+0）
+2026-11-25 35 → 2026-12-24 35（+0）
 
 
 ---

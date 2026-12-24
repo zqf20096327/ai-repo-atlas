@@ -1,6 +1,6 @@
 # DeveloperPuneet/NinjaDuel
 
-⭐ 8 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DeveloperPuneet/NinjaDuel) · [官网](https://developerpuneet.github.io/NinjaDuel/) · 个人维护
+⭐ 8 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DeveloperPuneet/NinjaDuel) · [官网](https://developerpuneet.github.io/NinjaDuel/) · 个人维护
 
 **单文件浏览器忍者格斗游戏，对手为 Q-learning 自适应 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeveloperPuneet/NinjaDuel 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-24"]
     y-axis "stars" 6 --> 9
     line [7, 8, 8]
 ```
 
-2026-12-10 7 → 2026-12-23 8（+1）
+2026-12-10 7 → 2026-12-24 8（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # FareedKhan-dev/memo-vs-rag
 
-⭐ 10 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FareedKhan-dev/memo-vs-rag) · [官网](https://medium.com/gitconnected/44c98908a609) · 个人维护
+⭐ 11 · Jupyter Notebook · MIT · 推送 2026-11-28 · [GitHub](https://github.com/FareedKhan-dev/memo-vs-rag) · [官网](https://medium.com/gitconnected/44c98908a609) · 个人维护
 
 **复现 MeMo 论文并与 RAG 在 MuSiQue 上对照评测的研究仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/memo-vs-rag 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 4 --> 11
-    line [5, 8, 9, 10, 10]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 4 --> 12
+    line [5, 8, 9, 10, 11]
 ```
 
-2026-12-10 5 → 2026-12-23 10（+5）
+2026-12-10 5 → 2026-12-24 11（+6）
 
 
 ---

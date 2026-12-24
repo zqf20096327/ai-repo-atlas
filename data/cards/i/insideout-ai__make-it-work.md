@@ -1,6 +1,6 @@
 # insideout-ai/make-it-work
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
+⭐ 29 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
 
 **面向工程团队的 Claude Code SDLC 工作流技能集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "insideout-ai/make-it-work 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 12 --> 30
-    line [13, 14, 15, 27, 28, 29, 29]
+    title "insideout-ai/make-it-work 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 13 --> 30
+    line [14, 15, 27, 28, 29, 29]
 ```
 
-2026-11-24 13 → 2026-12-23 29（+16）
+2026-11-25 14 → 2026-12-24 29（+15）
 
 
 ---

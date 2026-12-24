@@ -1,6 +1,6 @@
 # pixgt-ai/pixgt-skills
 
-⭐ 5 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pixgt-ai/pixgt-skills) · [官网](https://www.pixgt.cn) · 组织维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/pixgt-ai/pixgt-skills) · [官网](https://www.pixgt.cn) · 组织维护 · 中文 README
 
 **给电商卖家的 AI 商品图/视频生成 Agent Skill 与 CLI**
 
@@ -40,6 +40,18 @@ PixGT / 流光AI 企业版 Open API v1 的官方 Agent Skill 和零依赖 Python
 > L43: **PixGT Skills (`pixgt-skills`)** is the official **Agent Skill** and **zero-dependency Python 3 CLI** for the PixG
 > L47: - **One Photo → Full Listing Suite (`pixgt suite`)**: Generate up to **8 structured e-commerce modules** (`main_ima
 > L49: - **AI Product & Fashion Showcase Videos (`pixgt video`)**: Transform product or lookbook images into ready-to-post
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixgt-ai/pixgt-skills 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-23 5 → 2026-12-24 6（+1）
 
 
 ---

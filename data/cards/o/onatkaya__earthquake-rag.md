@@ -1,6 +1,6 @@
 # onatkaya/earthquake-rag
 
-⭐ 6 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/onatkaya/earthquake-rag) · [官网](https://www.kaggle.com/datasets/onatkaya1/turkey-earthquake-relief-tweets-dataset/data) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 2023 土耳其地震推文的本地 RAG 问答助手**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

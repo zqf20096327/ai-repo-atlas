@@ -1,6 +1,6 @@
 # claymore666/ccu-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/claymore666/ccu-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/claymore666/ccu-mcp) · 个人维护
 
 **把 HomeMatic 智能家居设备暴露为 MCP 工具供 AI 客户端调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "claymore666/ccu-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-23 11（+1）
+2026-11-26 10 → 2026-12-24 11（+1）
 
 
 ---

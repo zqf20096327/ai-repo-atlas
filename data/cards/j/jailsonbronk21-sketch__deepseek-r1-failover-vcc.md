@@ -1,6 +1,6 @@
 # jailsonbronk21-sketch/deepseek-r1-failover-vcc
 
-⭐ 108 · 推送 2026-10-31 · [GitHub](https://github.com/jailsonbronk21-sketch/deepseek-r1-failover-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 107 · 推送 2026-10-31 · [GitHub](https://github.com/jailsonbronk21-sketch/deepseek-r1-failover-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向 DeepSeek 用户的付费开卡推广页：引导用 CoreGold 虚拟卡充值**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "jailsonbronk21-sketch/deepseek-r1-failover-vcc 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 81 --> 134
-    line [85, 94, 117, 118, 120, 126, 130, 128, 126, 122, 121, 108]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 91 --> 133
+    line [94, 117, 118, 120, 126, 130, 128, 126, 122, 121, 108, 107]
 ```
 
-2026-11-24 85 → 2026-12-23 108（+23）
+2026-11-25 94 → 2026-12-24 107（+13）
 
 
 ---

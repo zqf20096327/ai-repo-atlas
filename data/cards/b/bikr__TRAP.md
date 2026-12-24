@@ -1,6 +1,6 @@
 # bikr/TRAP
 
-⭐ 21 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/bikr/TRAP) · 个人维护
+⭐ 22 · MIT · 推送 2026-07-21 · [GitHub](https://github.com/bikr/TRAP) · 个人维护
 
 **让 AI 编码助手执行对抗式安全与上线就绪审计的提示词**
 
@@ -45,12 +45,12 @@ TRAP 是一个可复制粘贴的单一提示词，将 Claude Code、Cursor、Cop
 ```mermaid
 xychart-beta
     title "bikr/TRAP 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 22（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CheswickDEV/claude-opus-4.6-prompt-optimizer
 
-⭐ 20 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/CheswickDEV/claude-opus-4.6-prompt-optimizer) · 个人维护
+⭐ 21 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/CheswickDEV/claude-opus-4.6-prompt-optimizer) · 个人维护
 
 **把原始提示词改写为 Claude Opus 4.6 专用结构化提示词的元提示系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CheswickDEV/claude-opus-4.6-prompt-optimizer 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 21（+3）
 
 
 ---

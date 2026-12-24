@@ -1,6 +1,6 @@
 # Luckolite/Score-Reader
 
-⭐ 17 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
 
 **将乐谱图片/PDF 离线转成 MusicXML、MIDI、MP3 的 OMR 工具**
 
@@ -45,13 +45,13 @@ Score Reader 提供离线光学乐谱识别：输入乐谱图片与扫描 PDF，
 
 ```mermaid
 xychart-beta
-    title "Luckolite/Score-Reader 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17]
+    title "Luckolite/Score-Reader 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 20]
 ```
 
-2026-12-14 15 → 2026-12-23 17（+2）
+2026-12-14 15 → 2026-12-24 20（+5）
 
 
 ---

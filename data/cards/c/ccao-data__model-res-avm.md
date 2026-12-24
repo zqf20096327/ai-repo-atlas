@@ -1,6 +1,6 @@
 # ccao-data/model-res-avm
 
-⭐ 74 · R · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ccao-data/model-res-avm) · 组织维护
+⭐ 74 · R · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ccao-data/model-res-avm) · 组织维护
 
 **库克县住宅房产批量评估模型：用 ML 生成估定价值**
 
@@ -46,12 +46,12 @@ Cook County 评估官办公室的住宅再评估模型（AVM）仓库：基于�
 ```mermaid
 xychart-beta
     title "ccao-data/model-res-avm 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-24"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-11-24 73 → 2026-12-23 74（+1）
+2026-11-25 73 → 2026-12-24 74（+1）
 
 
 ---

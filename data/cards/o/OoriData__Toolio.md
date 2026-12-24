@@ -1,6 +1,6 @@
 # OoriData/Toolio
 
-⭐ 139 · Python · 推送 2026-02-27 · [GitHub](https://github.com/OoriData/Toolio) · [官网](https://www.oori.dev/Toolio/) · 组织维护
+⭐ 140 · Python · 推送 2026-02-27 · [GitHub](https://github.com/OoriData/Toolio) · [官网](https://www.oori.dev/Toolio/) · 组织维护
 
 **Apple Silicon 本地 LLM 服务器：JSON Schema 约束输出与工具调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OoriData/Toolio 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 138 --> 140
-    line [139, 139]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 138 --> 141
+    line [139, 140]
 ```
 
-2026-11-24 139 → 2026-12-23 139（+0）
+2026-11-25 139 → 2026-12-24 140（+1）
 
 
 ---

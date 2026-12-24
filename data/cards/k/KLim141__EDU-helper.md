@@ -1,6 +1,6 @@
 # KLim141/EDU-helper
 
-⭐ 6 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/KLim141/EDU-helper) · 个人维护
+⭐ 6 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/KLim141/EDU-helper) · 个人维护
 
 **面向 edu.stankin.ru 学生的浏览器 AI 答题助手扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KLim141/EDU-helper 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 2 --> 7
     line [3, 5, 6, 6]
 ```
 
-2026-12-16 3 → 2026-12-23 6（+3）
+2026-12-16 3 → 2026-12-24 6（+3）
 
 
 ---

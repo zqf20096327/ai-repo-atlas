@@ -40,6 +40,18 @@ Squinch 是一个面向 AI 编码 agent 的技能包：用户用一段文字描�
 > L21: Squinch is a skill for AI coding agents: describe the system in a paragraph and
 > L159: - **LLMs write it fluently.** Give your coding agent the bundled
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jquatier/squinch 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2fb81b89c608` · [字段定义](../../DATASET.md)*

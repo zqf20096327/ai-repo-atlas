@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kkirchheim/pytorch-ood 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "kkirchheim/pytorch-ood 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 353 --> 356
-    line [354, 355]
+    line [354, 355, 355]
 ```
 
-2026-11-24 354 → 2026-12-23 355（+1）
+2026-11-25 354 → 2026-12-24 355（+1）
 
 
 ---

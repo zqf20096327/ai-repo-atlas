@@ -1,6 +1,6 @@
 # sileod/reasoning-core
 
-⭐ 56 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sileod/reasoning-core) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sileod/reasoning-core) · 个人维护
 
 **程序化生成可验证推理数据的 Python 库：面向预训练/后训练/评测/RL**
 
@@ -46,12 +46,12 @@ Reasoning Core 以 Python 库形式程序化生成一阶逻辑、符号数学、
 ```mermaid
 xychart-beta
     title "sileod/reasoning-core 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-24"]
     y-axis "stars" 52 --> 57
     line [54, 53, 54, 55, 56, 56]
 ```
 
-2026-11-24 54 → 2026-12-23 56（+2）
+2026-11-25 54 → 2026-12-24 56（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-18", "2026-12-23"]
+    title "brianrisk/Stock-Prediction-Neural-Network-and-Machine-Learning-Examples 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 271 --> 276
-    line [274, 275, 273, 272]
+    line [274, 275, 273, 272, 272]
 ```
 
-2026-11-24 274 → 2026-12-23 272（-2）
+2026-11-25 274 → 2026-12-24 272（-2）
 
 
 ---

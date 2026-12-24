@@ -45,12 +45,12 @@ FSNet（Full-duplex Strategy Network）的官方实现仓库，发表于 ICCV 20
 ```mermaid
 xychart-beta
     title "GewelsJI/FSNet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-24 68 → 2026-12-23 68（+0）
+2026-11-25 68 → 2026-12-24 68（+0）
 
 
 ---

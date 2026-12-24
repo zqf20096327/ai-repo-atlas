@@ -1,6 +1,6 @@
 # rohitrppatil9188/ferrous-llm
 
-⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rohitrppatil9188/ferrous-llm) · 个人维护
 
 **纯 Rust 零依赖的本地 LLM 推理引擎，面向低显存笔记本**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rohitrppatil9188/ferrous-llm 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 59
-    line [3, 12, 19, 26, 37, 54]
+    title "rohitrppatil9188/ferrous-llm 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 66
+    line [3, 12, 19, 26, 37, 54, 61]
 ```
 
-2026-12-18 3 → 2026-12-23 54（+51）
+2026-12-18 3 → 2026-12-24 61（+58）
 
 
 ---

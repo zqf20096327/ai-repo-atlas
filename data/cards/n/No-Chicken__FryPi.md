@@ -1,6 +1,6 @@
 # No-Chicken/FryPi
 
-⭐ 402 · C · GPL-3.0 · 推送 2026-05-26 · [GitHub](https://github.com/No-Chicken/FryPi) · 个人维护 · 中文 README
+⭐ 403 · C · GPL-3.0 · 推送 2026-05-26 · [GitHub](https://github.com/No-Chicken/FryPi) · 个人维护 · 中文 README
 
 **基于 STM32F411RET6 的迷你开发板，面向 AI 与 UI 嵌入式开发**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "No-Chicken/FryPi 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 397 --> 403
-    line [398, 399, 400, 401, 402]
+    title "No-Chicken/FryPi 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 397 --> 404
+    line [398, 399, 400, 401, 402, 403]
 ```
 
-2026-11-24 398 → 2026-12-23 402（+4）
+2026-11-25 398 → 2026-12-24 403（+5）
 
 
 ---

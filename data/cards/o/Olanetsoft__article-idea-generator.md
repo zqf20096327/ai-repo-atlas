@@ -1,6 +1,6 @@
 # Olanetsoft/article-idea-generator
 
-⭐ 236 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/Olanetsoft/article-idea-generator) · [官网](https://www.articleideagenerator.com/) · 个人维护
+⭐ 236 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Olanetsoft/article-idea-generator) · [官网](https://www.articleideagenerator.com/) · 个人维护
 
 **面向创作者的 AI 文章标题/摘要生成器，附 8 个浏览器工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Olanetsoft/article-idea-generator 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 235 --> 237
     line [236, 236]
 ```
 
-2026-11-24 236 → 2026-12-23 236（+0）
+2026-11-25 236 → 2026-12-24 236（+0）
 
 
 ---

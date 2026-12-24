@@ -1,6 +1,6 @@
 # laolarou726/Pawsh
 
-⭐ 21 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
+⭐ 41 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
 **跨平台 GPU 加速终端，为开发者整合远程工作区**
 
@@ -41,6 +41,18 @@
 > L5:  A fast, GPU-accelerated terminal and all-in-one remote workspace for macOS, Windows, and Linux.
 > L37: Press `Cmd+K` *(macOS)* or `Ctrl+Shift+K` *(Windows / Linux)* to jump anywhere instantly — connect to saved servers
 > L71: All **31 built-in plugins** can be turned on or off live in **Preferences → Plugins** (the AI Assistant is **off by
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "laolarou726/Pawsh 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 19 --> 43
+    line [21, 41]
+```
+
+2026-12-23 21 → 2026-12-24 41（+20）
 
 
 ---

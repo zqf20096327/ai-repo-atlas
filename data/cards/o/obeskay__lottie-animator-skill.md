@@ -1,6 +1,6 @@
 # obeskay/lottie-animator-skill
 
-⭐ 28 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/obeskay/lottie-animator-skill) · [官网](https://obeskay.github.io/lottie-animator-skill/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/obeskay/lottie-animator-skill) · [官网](https://obeskay.github.io/lottie-animator-skill/) · 个人维护
 
 **给 AI agent 的 Lottie 动画技能与工具集：生成、检查、渲染动画**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "obeskay/lottie-animator-skill 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 24 --> 29
-    line [25, 26, 28, 28]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 24 --> 30
+    line [25, 26, 28, 29]
 ```
 
-2026-11-24 25 → 2026-12-23 28（+3）
+2026-11-25 25 → 2026-12-24 29（+4）
 
 
 ---

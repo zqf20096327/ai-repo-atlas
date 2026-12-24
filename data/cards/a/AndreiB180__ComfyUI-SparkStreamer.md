@@ -1,6 +1,6 @@
 # AndreiB180/ComfyUI-SparkStreamer
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AndreiB180/ComfyUI-SparkStreamer) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/AndreiB180/ComfyUI-SparkStreamer) · 个人维护
 
 **ComfyUI 节点：图像+提示词+相机路径生成带立体声视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AndreiB180/ComfyUI-SparkStreamer 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-20 4 → 2026-12-23 4（+0）
+2026-12-20 4 → 2026-12-24 5（+1）
 
 
 ---

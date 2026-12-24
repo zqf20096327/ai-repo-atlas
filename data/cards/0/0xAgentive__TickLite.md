@@ -46,13 +46,13 @@ TickLite 是本地优先的个人效率管理器，覆盖任务、子任务、�
 
 ```mermaid
 xychart-beta
-    title "0xAgentive/TickLite 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "0xAgentive/TickLite 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 4（+1）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

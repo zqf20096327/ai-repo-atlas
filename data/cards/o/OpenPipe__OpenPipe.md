@@ -1,6 +1,6 @@
 # OpenPipe/OpenPipe
 
-⭐ 2,839 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/OpenPipe/OpenPipe) · [官网](https://openpipe.ai) · 组织维护
+⭐ 2,840 · TypeScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/OpenPipe/OpenPipe) · [官网](https://openpipe.ai) · 组织维护
 
 **面向开发者的 LLM 微调与模型托管平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OpenPipe/OpenPipe 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
-    y-axis "stars" 2838 --> 2840
-    line [2839, 2839]
+    x-axis ["2026-12-17", "2026-12-24"]
+    y-axis "stars" 2838 --> 2841
+    line [2839, 2840]
 ```
 
-2026-12-17 2,839 → 2026-12-23 2,839（+0）
+2026-12-17 2,839 → 2026-12-24 2,840（+1）
 
 
 ---

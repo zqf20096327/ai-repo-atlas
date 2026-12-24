@@ -1,6 +1,6 @@
 # Carm1ne6/astra-6.3-usage-fix
 
-⭐ 8 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carm1ne6/astra-6.3-usage-fix) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carm1ne6/astra-6.3-usage-fix) · 个人维护
 
 **给 Codex 用户的用量报告与 10 个省额度技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Carm1ne6/astra-6.3-usage-fix 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 8]
+    title "Carm1ne6/astra-6.3-usage-fix 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 8, 9]
 ```
 
-2026-12-20 4 → 2026-12-23 8（+4）
+2026-12-20 4 → 2026-12-24 9（+5）
 
 
 ---

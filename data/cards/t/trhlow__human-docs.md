@@ -1,6 +1,6 @@
 # trhlow/human-docs
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
 
 **让 AI agent 写出人味越南语文本并按规范排 Word 文档的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "trhlow/human-docs 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-09 3 → 2026-12-23 3（+0）
+2026-12-09 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hidai25/eval-view
 
-⭐ 145 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/hidai25/eval-view) · [官网](https://evalview.com)
+⭐ 146 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hidai25/eval-view) · [官网](https://evalview.com)
 
 **AI agent 行为快照回归测试工具：CI 中捕获回归**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hidai25/eval-view 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 140 --> 146
-    line [142, 141, 143, 144, 145, 145]
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 140 --> 147
+    line [142, 141, 143, 144, 145, 146]
 ```
 
-2026-11-24 142 → 2026-12-23 145（+3）
+2026-11-25 142 → 2026-12-24 146（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # myzc1000/uncensored-assistant
 
-⭐ 28 · 推送 2026-12-21 · [GitHub](https://github.com/myzc1000/uncensored-assistant) · 个人维护
+⭐ 50 · 推送 2026-12-21 · [GitHub](https://github.com/myzc1000/uncensored-assistant) · 个人维护
 
 **面向用户的去审查化模型 API 托管服务**
 
@@ -45,13 +45,13 @@ Abitmodels 是一个去审查（abliterated）语言模型的托管服务：提�
 
 ```mermaid
 xychart-beta
-    title "myzc1000/uncensored-assistant 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 16 --> 29
-    line [17, 28]
+    title "myzc1000/uncensored-assistant 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 53
+    line [17, 28, 50]
 ```
 
-2026-12-21 17 → 2026-12-23 28（+11）
+2026-12-21 17 → 2026-12-24 50（+33）
 
 
 ---

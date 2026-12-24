@@ -1,6 +1,6 @@
 # Ascend/pytorch
 
-⭐ 624 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Ascend/pytorch) · [官网](https://www.hiascend.com/eng/developer/software/ai-frameworks/pytorch) · 组织维护 · 中文 README
+⭐ 624 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ascend/pytorch) · [官网](https://www.hiascend.com/eng/developer/software/ai-frameworks/pytorch) · 组织维护 · 中文 README
 
 **让 PyTorch 直接调用华为昇腾 NPU 的适配插件**
 
@@ -44,13 +44,13 @@ TorchNPU 是 Ascend for PyTorch 社区的深度学习适配插件，使 PyTorch 
 
 ```mermaid
 xychart-beta
-    title "Ascend/pytorch 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23"]
+    title "Ascend/pytorch 星数(近 13 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24"]
     y-axis "stars" 608 --> 625
-    line [609, 611, 612, 613, 614, 615, 616, 619, 621, 622, 623, 624]
+    line [609, 611, 612, 613, 614, 615, 616, 619, 621, 622, 623, 624, 624]
 ```
 
-2026-11-24 609 → 2026-12-23 624（+15）
+2026-11-25 609 → 2026-12-24 624（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIPMAndy/awesome-openclaw-skills-CN
 
-⭐ 131 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/awesome-openclaw-skills-CN) · [官网](https://github.com/AIPMAndy/awesome-openclaw-skills-CN/blob/main/CHINESE-MODELS.md) · 个人维护 · 中文 README
+⭐ 132 · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/awesome-openclaw-skills-CN) · [官网](https://github.com/AIPMAndy/awesome-openclaw-skills-CN/blob/main/CHINESE-MODELS.md) · 个人维护 · 中文 README
 
 **面向中文开发者的 OpenClaw Skills 中文分类目录与接入指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/awesome-openclaw-skills-CN 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 130 --> 132
-    line [131, 131]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 130 --> 133
+    line [131, 132]
 ```
 
-2026-11-24 131 → 2026-12-23 131（+0）
+2026-11-25 131 → 2026-12-24 132（+1）
 
 
 ---

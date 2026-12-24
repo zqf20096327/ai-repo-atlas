@@ -1,6 +1,6 @@
 # aaqilmohamedkt/claude-limit-saver
 
-⭐ 3 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
 
 **面向 Claude 用户的本地 CLI：压缩提示词、估算 token、省用量限额**
 
@@ -41,6 +41,18 @@ Rust 编写的本地命令行工具，通过多条子命令帮助用户在 Claud
 > L9: **Make your Claude usage limit last longer.** A fast, local Rust CLI that
 > L15: No account. No API key. No network. No telemetry. Your text never leaves
 > L19: cargo install claude-limit-saver
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aaqilmohamedkt/claude-limit-saver 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # mdelapenya/sbx-workshop
 
-⭐ 13 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/mdelapenya/sbx-workshop) · [官网](https://docs.docker.com/ai/sandboxes/) · 个人维护
+⭐ 14 · MIT · 推送 2026-09-02 · [GitHub](https://github.com/mdelapenya/sbx-workshop) · [官网](https://docs.docker.com/ai/sandboxes/) · 个人维护
 
 **动手教程：在 Docker 沙箱中安全驱动编码 agent 构建真实应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mdelapenya/sbx-workshop 星数(近 3 点)"
-    x-axis ["2026-11-29", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-29", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-29 12 → 2026-12-23 13（+1）
+2026-11-29 12 → 2026-12-24 14（+2）
 
 
 ---

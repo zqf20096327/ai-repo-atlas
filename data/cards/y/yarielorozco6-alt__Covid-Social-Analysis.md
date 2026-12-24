@@ -1,6 +1,6 @@
 # yarielorozco6-alt/Covid-Social-Analysis
 
-⭐ 57 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yarielorozco6-alt/Covid-Social-Analysis) · 个人维护 · 中文 README
+⭐ 59 · HTML · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yarielorozco6-alt/Covid-Social-Analysis) · 个人维护 · 中文 README
 
 **对疫情期微博文本做机器学习情感分析与可视化**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "yarielorozco6-alt/Covid-Social-Analysis 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 16 --> 60
-    line [19, 22, 49, 57]
+    title "yarielorozco6-alt/Covid-Social-Analysis 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 15 --> 63
+    line [19, 22, 49, 57, 59]
 ```
 
-2026-12-17 19 → 2026-12-23 57（+38）
+2026-12-17 19 → 2026-12-24 59（+40）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChrisVip001/Jeeves
 
-⭐ 112 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
+⭐ 112 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChrisVip001/Jeeves) · [官网](https://github.com/ChrisVip001/Jeeves/releases) · 个人维护 · 中文 README
 
 **本地运行的 Rust agent 工作台：编码、提醒与核验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChrisVip001/Jeeves 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 47 --> 119
-    line [53, 59, 65, 102, 111, 112, 113, 112, 112]
+    title "ChrisVip001/Jeeves 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 54 --> 118
+    line [59, 65, 102, 111, 112, 113, 112, 112]
 ```
 
-2026-11-24 53 → 2026-12-23 112（+59）
+2026-11-25 59 → 2026-12-24 112（+53）
 
 
 ---

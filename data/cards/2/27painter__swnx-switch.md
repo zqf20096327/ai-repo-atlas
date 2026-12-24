@@ -1,6 +1,6 @@
 # 27painter/swnx-switch
 
-⭐ 3 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/27painter/swnx-switch) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/27painter/swnx-switch) · 个人维护 · 中文 README
 
 **让 AI 读取与互转 SolidWorks/NX 零件并做公差校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "27painter/swnx-switch 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-23 3（+0）
+2026-12-10 3 → 2026-12-24 3（+0）
 
 
 ---

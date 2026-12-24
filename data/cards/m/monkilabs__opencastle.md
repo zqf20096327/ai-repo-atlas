@@ -1,6 +1,6 @@
 # monkilabs/opencastle
 
-⭐ 84 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 个人维护
+⭐ 84 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/monkilabs/opencastle) · [官网](http://www.opencastle.dev/) · 个人维护
 
 **团队共享 AI 编码助手指令/技能/记忆的仓库层工具**
 
@@ -47,12 +47,12 @@ OpenCastle 将 AI 编码助手的指令、技能、agent 定义与策略放入�
 ```mermaid
 xychart-beta
     title "monkilabs/opencastle 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 80 --> 85
     line [81, 82, 83, 84, 83, 84, 84]
 ```
 
-2026-11-24 81 → 2026-12-23 84（+3）
+2026-11-25 81 → 2026-12-24 84（+3）
 
 
 ---

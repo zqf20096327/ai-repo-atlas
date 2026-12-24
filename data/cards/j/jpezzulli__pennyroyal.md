@@ -1,6 +1,6 @@
 # jpezzulli/pennyroyal
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
+⭐ 231 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jpezzulli/pennyroyal) · [官网](https://msoexpert.com) · 个人维护
 
 **单卡 Blackwell GPU 上运行 Qwen3.8 长上下文推理的 SGLang 运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jpezzulli/pennyroyal 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "jpezzulli/pennyroyal 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 220 --> 232
-    line [221, 226, 230, 231]
+    line [221, 226, 230, 231, 231]
 ```
 
-2026-12-20 221 → 2026-12-23 231（+10）
+2026-12-20 221 → 2026-12-24 231（+10）
 
 
 ---

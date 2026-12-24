@@ -1,6 +1,6 @@
 # pedronahum/MetalHLO
 
-⭐ 26 · MLIR · Apache-2.0 · 推送 2026-10-12 · [GitHub](https://github.com/pedronahum/MetalHLO) · 个人维护
+⭐ 26 · MLIR · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pedronahum/MetalHLO) · 个人维护
 
 **在 Apple Silicon GPU 上执行 StableHLO 的编译器与 JAX 后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pedronahum/MetalHLO 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-17", "2026-12-24"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 26]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 26（+0）
 
 
 ---

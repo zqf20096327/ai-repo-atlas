@@ -1,6 +1,6 @@
 # gabe565/docker-obico
 
-⭐ 38 · 推送 2026-12-06 · [GitHub](https://github.com/gabe565/docker-obico) · [官网](https://obico.io) · 个人维护
+⭐ 38 · 推送 2026-12-23 · [GitHub](https://github.com/gabe565/docker-obico) · [官网](https://obico.io) · 个人维护
 
 **为 Obico 服务器提供预构建 Docker 镜像，便于在不支持本地构建的托管环境部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabe565/docker-obico 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-20", "2026-12-24"]
     y-axis "stars" 37 --> 40
     line [38, 39, 38, 38]
 ```
 
-2026-11-24 38 → 2026-12-23 38（+0）
+2026-11-25 38 → 2026-12-24 38（+0）
 
 
 ---

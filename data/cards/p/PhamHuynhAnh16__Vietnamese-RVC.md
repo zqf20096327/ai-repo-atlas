@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PhamHuynhAnh16/Vietnamese-RVC 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "PhamHuynhAnh16/Vietnamese-RVC 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 35 --> 38
-    line [36, 37]
+    line [36, 37, 37]
 ```
 
-2026-11-24 36 → 2026-12-23 37（+1）
+2026-11-25 36 → 2026-12-24 37（+1）
 
 
 ---

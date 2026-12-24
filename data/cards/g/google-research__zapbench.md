@@ -44,13 +44,13 @@ Google Research 维护的神经科学机器学习基准：衡量细胞分辨率�
 
 ```mermaid
 xychart-beta
-    title "google-research/zapbench 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-23"]
+    title "google-research/zapbench 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 78 --> 82
-    line [80, 81, 79, 79]
+    line [81, 79, 79]
 ```
 
-2026-11-24 80 → 2026-12-23 79（-1）
+2026-11-25 81 → 2026-12-24 79（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/purview-dlm-mcp
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/purview-dlm-mcp) · 组织维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/purview-dlm-mcp) · 组织维护
 
 **给管理员用 AI 助手诊断 Purview 数据生命周期管理问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/purview-dlm-mcp 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-23 10（+0）
+2026-12-14 10 → 2026-12-24 10（+0）
 
 
 ---

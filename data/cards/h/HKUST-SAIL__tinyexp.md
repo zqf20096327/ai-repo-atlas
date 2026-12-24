@@ -1,6 +1,6 @@
 # HKUST-SAIL/tinyexp
 
-⭐ 34 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
+⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/HKUST-SAIL/tinyexp) · [官网](https://hkust-sail.github.io/tinyexp/) · 组织维护 · 中文 README
 
 **单文件 CPU 深度学习实验集：一分钟跑通并理解算法**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HKUST-SAIL/tinyexp 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
+    title "HKUST-SAIL/tinyexp 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 31 --> 35
-    line [34, 32, 33, 34]
+    line [34, 32, 33, 34, 34]
 ```
 
-2026-12-19 34 → 2026-12-23 34（+0）
+2026-12-19 34 → 2026-12-24 34（+0）
 
 
 ---

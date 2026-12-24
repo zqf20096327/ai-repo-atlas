@@ -1,6 +1,6 @@
 # longyunfeigu/paoding-skill
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/longyunfeigu/paoding-skill) · 个人维护 · 中文 README
+⭐ 27 · Python · Apache-2.0 · 推送 2026-06-26 · [GitHub](https://github.com/longyunfeigu/paoding-skill) · 个人维护 · 中文 README
 
 **把 AI skill 拆解成解剖手册的 Claude Code skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "longyunfeigu/paoding-skill 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 27（+1）
 
 
 ---

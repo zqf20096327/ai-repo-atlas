@@ -1,6 +1,6 @@
 # nidhi-singh02/agent-router
 
-⭐ 125 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/nidhi-singh02/agent-router) · 个人维护
+⭐ 126 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/nidhi-singh02/agent-router) · 个人维护
 
 **配额感知的 CLI：为任务挑选 AI 编码 agent 与模型并启动**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nidhi-singh02/agent-router 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 123 --> 127
+    line [124, 125, 126]
 ```
 
-2026-11-24 124 → 2026-12-23 125（+1）
+2026-11-25 124 → 2026-12-24 126（+2）
 
 
 ---

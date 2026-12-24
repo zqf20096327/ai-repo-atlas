@@ -1,6 +1,6 @@
 # nekocode/agent-worktree
 
-⭐ 287 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nekocode/agent-worktree) · 个人维护 · 中文 README
+⭐ 288 · Rust · MIT · 推送 2026-12-03 · [GitHub](https://github.com/nekocode/agent-worktree) · 个人维护 · 中文 README
 
 **面向 AI 编码代理的 Git worktree 并行工作流工具**
 
@@ -45,12 +45,12 @@ npm 全局安装的命令行工具，基于 Git worktree 为 AI 编码代理提�
 ```mermaid
 xychart-beta
     title "nekocode/agent-worktree 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 281 --> 288
-    line [282, 283, 284, 285, 286, 287, 287]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 281 --> 289
+    line [282, 283, 284, 285, 286, 287, 288]
 ```
 
-2026-11-24 282 → 2026-12-23 287（+5）
+2026-11-25 282 → 2026-12-24 288（+6）
 
 
 ---

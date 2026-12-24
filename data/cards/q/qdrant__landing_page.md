@@ -1,6 +1,6 @@
 # qdrant/landing_page
 
-⭐ 66 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
+⭐ 66 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/qdrant/landing_page) · 组织维护
 
 **Qdrant 官网（qdrant.tech）的 Hugo 内容源码与维护指南**
 
@@ -45,13 +45,13 @@ qdrant.tech 官网的源码仓库，基于 Hugo 静态站点生成器构建。RE
 
 ```mermaid
 xychart-beta
-    title "qdrant/landing_page 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-21", "2026-12-23"]
+    title "qdrant/landing_page 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 62 --> 67
-    line [63, 64, 65, 66]
+    line [63, 64, 65, 66, 66]
 ```
 
-2026-11-24 63 → 2026-12-23 66（+3）
+2026-11-25 63 → 2026-12-24 66（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # apexcheng/yingdao-xbot-ai-agent
 
-⭐ 54 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/apexcheng/yingdao-xbot-ai-agent) · [官网](https://github.com/apexcheng/yingdao-xbot-ai-agent/tree/main/docs) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/apexcheng/yingdao-xbot-ai-agent) · [官网](https://github.com/apexcheng/yingdao-xbot-ai-agent/tree/main/docs) · 个人维护 · 中文 README
 
 **影刀 xbot/RPA 开发者的 AI 编程 Agent 中文知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "apexcheng/yingdao-xbot-ai-agent 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 49 --> 55
-    line [50, 51, 52, 53, 54, 54]
+    title "apexcheng/yingdao-xbot-ai-agent 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 53, 54, 54]
 ```
 
-2026-11-24 50 → 2026-12-23 54（+4）
+2026-11-25 51 → 2026-12-24 54（+3）
 
 
 ---

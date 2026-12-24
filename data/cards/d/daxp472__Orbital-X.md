@@ -1,6 +1,6 @@
 # daxp472/Orbital-X
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/daxp472/Orbital-X) · [官网](https://daxp472.github.io/Orbital-X/) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/daxp472/Orbital-X) · [官网](https://daxp472.github.io/Orbital-X/) · 个人维护
 
 **面向软件工程师的本地模型 AI 编码桌面 IDE**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "daxp472/Orbital-X 星数(近 2 点)"
-    x-axis ["2026-11-23", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 10]
+    title "daxp472/Orbital-X 星数(近 3 点)"
+    x-axis ["2026-11-23", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-11-23 3 → 2026-12-23 10（+7）
+2026-11-23 3 → 2026-12-24 11（+8）
 
 
 ---

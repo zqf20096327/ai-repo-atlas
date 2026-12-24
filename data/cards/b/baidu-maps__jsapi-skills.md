@@ -1,6 +1,6 @@
 # baidu-maps/jsapi-skills
 
-⭐ 47 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/baidu-maps/jsapi-skills) · 组织维护 · 中文 README
+⭐ 47 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/baidu-maps/jsapi-skills) · 组织维护 · 中文 README
 
 **为 AI 助手提供百度地图 JSAPI 技能包：生成代码时引用准确文档**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baidu-maps/jsapi-skills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 45 --> 48
     line [46, 47, 47]
 ```
 
-2026-11-24 46 → 2026-12-23 47（+1）
+2026-11-25 46 → 2026-12-24 47（+1）
 
 
 ---

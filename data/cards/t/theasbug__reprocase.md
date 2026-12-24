@@ -1,6 +1,6 @@
 # theasbug/reprocase
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/theasbug/reprocase) · [官网](https://theasbug.github.io/reprocase/) · 个人维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/theasbug/reprocase) · [官网](https://theasbug.github.io/reprocase/) · 个人维护
 
 **IDOR/BOLA 授权漏洞的可复现证明工具，给赏金猎人用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "theasbug/reprocase 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 19 --> 26
-    line [20, 22, 23, 24, 25, 24, 23, 22, 23, 23]
+    line [20, 22, 23, 24, 25, 24, 23, 22, 23, 24]
 ```
 
-2026-11-24 20 → 2026-12-23 23（+3）
+2026-11-25 20 → 2026-12-24 24（+4）
 
 
 ---

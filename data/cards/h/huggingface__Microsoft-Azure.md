@@ -44,12 +44,12 @@ Hugging Face 官方维护的 Azure 合作内容仓库：收录 Hugging Face on M
 ```mermaid
 xychart-beta
     title "huggingface/Microsoft-Azure 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 18（+1）
 
 
 ---

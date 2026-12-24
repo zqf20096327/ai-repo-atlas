@@ -1,6 +1,6 @@
 # dorukardahan/domain-search-mcp
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dorukardahan/domain-search-mcp) · [官网](https://www.npmjs.com/package/domain-search-mcp) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dorukardahan/domain-search-mcp) · [官网](https://www.npmjs.com/package/domain-search-mcp) · 个人维护
 
 **零配置域名可用性查询与命名评分 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dorukardahan/domain-search-mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

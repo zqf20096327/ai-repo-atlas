@@ -1,6 +1,6 @@
 # dzul019/termon-android
 
-⭐ 4 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dzul019/termon-android) · 个人维护
+⭐ 4 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dzul019/termon-android) · 个人维护
 
 **安卓 Root/Shizuku/无 Root 性能工具箱，内置本地 BYOK AI Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dzul019/termon-android 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-23 4（+1）
+2026-12-18 3 → 2026-12-24 4（+1）
 
 
 ---

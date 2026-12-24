@@ -1,6 +1,6 @@
 # YS-IMTech/EmbodiedStudio
 
-⭐ 8 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YS-IMTech/EmbodiedStudio) · [官网](https://ys-imtech.github.io/projects/EmbodiedStudio/) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YS-IMTech/EmbodiedStudio) · [官网](https://ys-imtech.github.io/projects/EmbodiedStudio/) · 组织维护
 
 **机器人任务基准工具：从规格到评测 MLLM 策略**
 
@@ -41,6 +41,18 @@ Embodied Studio 将机器人任务从简短规格推进到被评测的 MLLM 策�
 > L20: Embodied Studio takes a robot task from a short specification to an evaluated MLLM policy. An authoring agent build
 > L26: - **Evaluation**: run any connected MLLM as the policy on one task or a RoboCha-40 batch, and watch its cameras liv
 > L54: - **40 tasks in four capability dimensions**, ten in each:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YS-IMTech/EmbodiedStudio 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 7 --> 14
+    line [8, 13]
+```
+
+2026-12-23 8 → 2026-12-24 13（+5）
 
 
 ---

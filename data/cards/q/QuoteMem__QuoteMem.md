@@ -1,6 +1,6 @@
 # QuoteMem/QuoteMem
 
-⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
 
 **为 AI agent 提供可溯源引用的本地长期记忆 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QuoteMem/QuoteMem 星数(近 7 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 14 --> 40
-    line [16, 24, 31, 32, 29, 28, 38]
+    title "QuoteMem/QuoteMem 星数(近 8 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 45
+    line [16, 24, 31, 32, 29, 28, 38, 43]
 ```
 
-2026-12-03 16 → 2026-12-23 38（+22）
+2026-12-03 16 → 2026-12-24 43（+27）
 
 
 ---

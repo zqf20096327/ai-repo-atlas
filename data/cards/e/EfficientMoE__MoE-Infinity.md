@@ -1,6 +1,6 @@
 # EfficientMoE/MoE-Infinity
 
-⭐ 390 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/EfficientMoE/MoE-Infinity) · 组织维护
+⭐ 391 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/EfficientMoE/MoE-Infinity) · 组织维护
 
 **为 MoE 大模型提供低显存推理与 OpenAI 兼容服务的 PyTorch 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EfficientMoE/MoE-Infinity 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 383 --> 391
-    line [384, 385, 386, 387, 388, 389, 388, 389, 390, 390]
+    title "EfficientMoE/MoE-Infinity 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 384 --> 392
+    line [385, 386, 387, 388, 389, 388, 389, 390, 391]
 ```
 
-2026-11-24 384 → 2026-12-23 390（+6）
+2026-11-25 385 → 2026-12-24 391（+6）
 
 
 ---

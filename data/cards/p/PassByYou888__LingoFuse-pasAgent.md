@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse-pasAgent
 
-⭐ 14 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://zpascal.net) · 个人维护 · 中文 README
+⭐ 14 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PassByYou888/LingoFuse-pasAgent) · [官网](https://github.com/PassByYou888/Z-AgentHub) · 个人维护 · 中文 README
 
 **让 AI 直接调用存量 Pascal 代码的智能体接入体系**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PassByYou888/LingoFuse-pasAgent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

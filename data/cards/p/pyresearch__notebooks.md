@@ -1,6 +1,6 @@
 # pyresearch/notebooks
 
-⭐ 54 · Jupyter Notebook · MIT · 推送 2026-01-15 · [GitHub](https://github.com/pyresearch/notebooks) · [官网](https://pyresearch.org/) · 组织维护
+⭐ 54 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pyresearch/notebooks) · [官网](https://pyresearch.org/) · 组织维护
 
 **计算机视觉模型训练教程与 Colab 笔记本合集**
 
@@ -45,12 +45,12 @@ PyResearch 维护的计算机视觉教程仓库：以表格形式列出 14 个 J
 ```mermaid
 xychart-beta
     title "pyresearch/notebooks 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-24 54 → 2026-12-23 54（+0）
+2026-11-25 54 → 2026-12-24 54（+0）
 
 
 ---

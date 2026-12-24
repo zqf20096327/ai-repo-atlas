@@ -1,6 +1,6 @@
 # verygoodplugins/mcp-automem
 
-⭐ 68 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
+⭐ 68 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
 
 **给 MCP AI 工具接入 AutoMem 图+向量持久记忆的客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "verygoodplugins/mcp-automem 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-24 67 → 2026-12-23 68（+1）
+2026-11-25 67 → 2026-12-24 68（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sleepinginsummer/agent-ssh-cli
 
-⭐ 90 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
+⭐ 91 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sleepinginsummer/agent-ssh-cli) · [官网](https://www.npmjs.com/package/agent-ssh-cli) · 个人维护 · 中文 README
 
 **面向 AI Agent 的 CLI SSH 工具：远程执行/文件传输/黑白名单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sleepinginsummer/agent-ssh-cli 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 89 --> 92
-    line [90, 91, 90, 90]
+    line [90, 91, 90, 91]
 ```
 
-2026-11-24 90 → 2026-12-23 90（+0）
+2026-11-25 90 → 2026-12-24 91（+1）
 
 
 ---

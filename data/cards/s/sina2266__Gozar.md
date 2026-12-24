@@ -1,6 +1,6 @@
 # sina2266/Gozar
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/sina2266/Gozar) · 个人维护
+⭐ 130 · Python · NOASSERTION · 推送 2026-08-05 · [GitHub](https://github.com/sina2266/Gozar) · 个人维护
 
 **自托管 OpenAI 兼容 LLM 网关：统一入口路由多上游并带回退**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sina2266/Gozar 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 128 --> 130
-    line [129, 129]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 128 --> 131
+    line [129, 130]
 ```
 
-2026-11-24 129 → 2026-12-23 129（+0）
+2026-11-25 129 → 2026-12-24 130（+1）
 
 
 ---

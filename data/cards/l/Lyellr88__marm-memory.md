@@ -1,6 +1,6 @@
 # Lyellr88/marm-memory
 
-⭐ 441 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Lyellr88/marm-memory) · [官网](https://lyellr88.github.io/marm-memory) · 个人维护
+⭐ 441 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lyellr88/marm-memory) · [官网](https://lyellr88.github.io/marm-memory) · 个人维护
 
 **本地优先的 AI Agent 记忆层与 MCP 服务器，跨会话保存上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lyellr88/marm-memory 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-07", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-24"]
     y-axis "stars" 436 --> 442
     line [437, 438, 439, 440, 441, 440, 441, 441]
 ```
 
-2026-11-24 437 → 2026-12-23 441（+4）
+2026-11-25 437 → 2026-12-24 441（+4）
 
 
 ---

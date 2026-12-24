@@ -1,6 +1,6 @@
 # umutcandev/sepet
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/umutcandev/sepet) · [官网](https://www.trysepet.com) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/umutcandev/sepet) · [官网](https://www.trysepet.com) · 个人维护
 
 **AI 助手汇总土耳其连锁超市价格并优化购物车**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "umutcandev/sepet 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

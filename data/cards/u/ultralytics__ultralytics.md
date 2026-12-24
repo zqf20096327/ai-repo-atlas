@@ -1,10 +1,10 @@
 # ultralytics/ultralytics
 
-⭐ 64,475 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护 · 中文 README
+⭐ 64,496 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/ultralytics/ultralytics) · [官网](https://platform.ultralytics.com) · 组织维护
 
-**给开发者提供目标检测等视觉任务的 YOLO 模型训练与推理库**
+**YOLO 系列视觉模型库：检测/分割/姿态/跟踪一站式训练与推理**
 
-Ultralytics 维护的 YOLO 系列模型 Python 库，覆盖目标检测、实例分割、语义分割、深度估计、图像分类、姿态估计、目标跟踪与旋转框检测等任务，提供 n/s/m/l/x 五档预训练权重（首次使用时自动下载）。通过 `yolo` CLI 或 Python API 进行训练、验证、预测与部署；要求 Python>=3.8 与 PyTorch>=1.8；商业使用需申请 Enterprise License。
+Ultralytics 的 YOLO 模型 Python 包，支持目标检测、实例/语义分割、深度估计、图像分类、姿态估计、旋转框检测与视频目标跟踪等任务，各任务模型分别在 COCO、Cityscapes、ImageNet、DOTAv1 等数据集上预训练，首次使用自动下载权重。提供 CLI（yolo 命令）与 Python API 两种使用方式，覆盖训练、验证、预测与部署。安装要求 Python>=3.8 与 PyTorch>=1.8，另提供 Conda、Docker 与源码安装方式；商业使用需申请企业许可。
 
 ## 筛选速览
 
@@ -26,25 +26,26 @@ Ultralytics 维护的 YOLO 系列模型 Python 库，覆盖目标检测、实例
 
 ## 能力要点
 
-- CLI（yolo 命令）与 Python API 两种使用方式，支持 train/val/predict/deploy
-- 检测、分割、语义分割、深度估计、分类、姿态、跟踪、OBB 多任务模型
-- n/s/m/l/x 五档规模预训练权重，首次使用自动下载
-- 提供 PyPI、Conda、Docker、Git 源码多种安装途径
+- 一个包覆盖 7 类视觉任务（检测/分割/深度/分类/姿态/OBB/跟踪）
+- CLI 与 Python API 两种调用方式，预训练权重自动下载
+- 各任务均有 n/s/m/l/x 五档模型及公开基准数据
+- 支持 Conda/Docker/Git 源码等多种安装途径
 
 ## 适用场景
 
-- 在图像/视频上运行目标检测、实例分割或姿态估计推理
-- 在 COCO 等数据集上训练自定义检测模型
-- 通过 CLI 快速验证模型精度与延迟指标
+- 在图像和视频上做目标检测、分割与目标跟踪
+- 训练自定义数据集的检测或姿态估计模型
+- 部署轻量级检测模型到边缘设备
+- 做旋转框检测（遥感等 DOTA 类任务）
 
 ## 场景标签
 
-`目标检测` `微调` · 领域:感知与多模态
+`目标检测` `模型训练` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L19: Ultralytics creates cutting-edge, state-of-the-art (SOTA) YOLO models built on years of foundational research in co
-> L49: Install the `ultralytics` package, including all requirements, in a **Python>=3.8** environment with **PyTorch>=1.8
+> L91: Ultralytics supports a wide range of YOLO models, from early versions like YOLOv3 to the latest YOLO26. The tables 
 > L65: You can use Ultralytics YOLO directly from the Command Line Interface (CLI) with the `yolo` command:
 
 ## 星数曲线
@@ -52,13 +53,13 @@ Ultralytics 维护的 YOLO 系列模型 Python 库，覆盖目标检测、实例
 ```mermaid
 xychart-beta
     title "ultralytics/ultralytics 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 63589 --> 64555
-    line [63669, 63687, 63749, 63782, 63815, 63821, 63847, 63889, 63924, 63976, 64005, 64026, 64039, 64075, 64148, 64181, 64203, 64217, 64233, 64274, 64284, 64338, 64358, 64380, 64396, 64432, 64475]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 63607 --> 64576
+    line [63687, 63749, 63782, 63815, 63821, 63847, 63889, 63924, 63976, 64005, 64026, 64039, 64075, 64148, 64181, 64203, 64217, 64233, 64274, 64284, 64338, 64358, 64380, 64396, 64432, 64475, 64496]
 ```
 
-2026-11-24 63,669 → 2026-12-23 64,475（+806）
+2026-11-25 63,687 → 2026-12-24 64,496（+809）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4ddc5161757b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99500c1919bd` · [字段定义](../../DATASET.md)*

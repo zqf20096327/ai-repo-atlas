@@ -1,6 +1,6 @@
 # AlphaPhone/alpha
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AlphaPhone/alpha) · [官网](https://alphaphone.dev) · 组织维护
 
 **运行在手机上的开源 agentic Android 系统/启动器**
 
@@ -45,12 +45,12 @@ Alpha 是驻留在手机本地的个人 AI agent，通过 Ask Alpha 入口跨邮
 ```mermaid
 xychart-beta
     title "AlphaPhone/alpha 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-20", "2026-12-24"]
     y-axis "stars" 25 --> 30
     line [26, 28, 29, 29]
 ```
 
-2026-12-16 26 → 2026-12-23 29（+3）
+2026-12-16 26 → 2026-12-24 29（+3）
 
 
 ---

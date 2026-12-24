@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sonnhfit/SonAgent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    title "sonnhfit/SonAgent 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-24 39 → 2026-12-23 40（+1）
+2026-11-25 40 → 2026-12-24 40（+0）
 
 
 ---

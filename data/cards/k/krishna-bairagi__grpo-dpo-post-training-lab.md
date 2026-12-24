@@ -1,6 +1,6 @@
 # krishna-bairagi/grpo-dpo-post-training-lab
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/krishna-bairagi/grpo-dpo-post-training-lab) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/krishna-bairagi/grpo-dpo-post-training-lab) · 个人维护
 
 **从零实现 GRPO/DPO/SimPO 的 LLM 后训练实验库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "krishna-bairagi/grpo-dpo-post-training-lab 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "krishna-bairagi/grpo-dpo-post-training-lab 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-21 18 → 2026-12-23 19（+1）
+2026-12-21 18 → 2026-12-24 19（+1）
 
 
 ---

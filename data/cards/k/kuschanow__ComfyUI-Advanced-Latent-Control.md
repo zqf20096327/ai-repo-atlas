@@ -45,12 +45,12 @@ ComfyUI 的自定义节点扩展，提供对 latent 的多种变换：镜像翻�
 ```mermaid
 xychart-beta
     title "kuschanow/ComfyUI-Advanced-Latent-Control 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

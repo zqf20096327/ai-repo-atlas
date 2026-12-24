@@ -41,6 +41,18 @@
 > L11: - **AI Card Scanner** — Point your phone camera at a card. The browser creates an image embedding and sends it to t
 > L12: - **Portfolio Tracking** — Multiple portfolios, cost basis tracking, gain/loss calculations, daily price history ch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Trooper15a/collect_them_all 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-23 12 → 2026-12-24 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `e6a332e601bb` · [字段定义](../../DATASET.md)*

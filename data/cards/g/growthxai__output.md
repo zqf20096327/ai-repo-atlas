@@ -1,6 +1,6 @@
 # growthxai/output
 
-⭐ 447 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/growthxai/output) · [官网](https://output.ai) · 组织维护
+⭐ 448 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/growthxai/output) · [官网](https://output.ai) · 组织维护
 
 **TypeScript AI 工作流与 agent 构建框架，为 Claude Code 设计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "growthxai/output 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 443 --> 448
-    line [445, 444, 445, 444, 447, 447]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-06", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 443 --> 449
+    line [445, 444, 445, 444, 447, 448]
 ```
 
-2026-11-24 445 → 2026-12-23 447（+2）
+2026-11-25 445 → 2026-12-24 448（+3）
 
 
 ---

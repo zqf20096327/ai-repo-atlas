@@ -1,6 +1,6 @@
 # ahwurm/localharness
 
-⭐ 93 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
+⭐ 93 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ahwurm/localharness) · [官网](https://localharness.dev) · 个人维护
 
 **本地 LLM 的自托管编码 agent harness，替代闭源方案**
 
@@ -46,12 +46,12 @@ LocalHarness 是面向本地模型的开源自托管 agent harness：通过 Open
 ```mermaid
 xychart-beta
     title "ahwurm/localharness 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 76 --> 94
     line [77, 79, 80, 82, 83, 84, 86, 87, 89, 91, 93, 93]
 ```
 
-2026-11-24 77 → 2026-12-23 93（+16）
+2026-11-25 77 → 2026-12-24 93（+16）
 
 
 ---

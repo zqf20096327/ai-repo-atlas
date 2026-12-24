@@ -1,6 +1,6 @@
 # 4thfever/codex-document-mode
 
-⭐ 129 · JavaScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/4thfever/codex-document-mode) · 个人维护 · 中文 README
+⭐ 128 · JavaScript · MIT · 推送 2026-07-30 · [GitHub](https://github.com/4thfever/codex-document-mode) · 个人维护 · 中文 README
 
 **给 Codex 桌面端用户的公文式回复与圈阅反馈注入工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "4thfever/codex-document-mode 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 128 --> 130
-    line [129, 129]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 127 --> 130
+    line [129, 128]
 ```
 
-2026-11-24 129 → 2026-12-23 129（+0）
+2026-11-25 129 → 2026-12-24 128（-1）
 
 
 ---

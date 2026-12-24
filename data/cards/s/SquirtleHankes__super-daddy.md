@@ -1,6 +1,6 @@
 # SquirtleHankes/super-daddy
 
-⭐ 11 · Python · 推送 2026-03-16 · [GitHub](https://github.com/SquirtleHankes/super-daddy) · 个人维护 · 中文 README
+⭐ 12 · Python · 推送 2026-03-16 · [GitHub](https://github.com/SquirtleHankes/super-daddy) · 个人维护 · 中文 README
 
 **给 AI Agent 用的 0-6 岁科学育儿 Skill：喂养/生长/疫苗等 12 模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SquirtleHankes/super-daddy 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 11（+1）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

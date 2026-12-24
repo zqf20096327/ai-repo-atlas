@@ -1,6 +1,6 @@
 # Takeh1ko/GeoFree
 
-⭐ 74 · Shell · MIT · 推送 2026-07-05 · [GitHub](https://github.com/Takeh1ko/GeoFree) · 个人维护
+⭐ 75 · Shell · MIT · 推送 2026-07-05 · [GitHub](https://github.com/Takeh1ko/GeoFree) · 个人维护
 
 **修改 hosts 文件解锁 ChatGPT 等 AI 服务的 DNS 脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Takeh1ko/GeoFree 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-12", "2026-12-17", "2026-12-24"]
     y-axis "stars" 72 --> 76
-    line [75, 74, 73, 74, 74]
+    line [75, 74, 73, 74, 75]
 ```
 
-2026-11-24 75 → 2026-12-23 74（-1）
+2026-11-25 75 → 2026-12-24 75（+0）
 
 
 ---

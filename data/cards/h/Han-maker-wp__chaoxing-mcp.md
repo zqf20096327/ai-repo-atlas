@@ -1,6 +1,6 @@
 # Han-maker-wp/chaoxing-mcp
 
-⭐ 21 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/chaoxing-mcp) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Han-maker-wp/chaoxing-mcp) · 个人维护 · 中文 README
 
 **给学生的学习通 MCP 服务器：让 AI 助手查询作业与课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Han-maker-wp/chaoxing-mcp 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-12-20 21 → 2026-12-23 21（+0）
+2026-12-20 21 → 2026-12-24 22（+1）
 
 
 ---

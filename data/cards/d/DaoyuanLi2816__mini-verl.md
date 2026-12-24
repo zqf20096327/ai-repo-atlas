@@ -1,6 +1,6 @@
 # DaoyuanLi2816/mini-verl
 
-⭐ 316 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://pypi.org/project/miniverl/) · 个人维护 · 中文 README
+⭐ 316 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://pypi.org/project/miniverl/) · 个人维护 · 中文 README
 
 **单张消费级 GPU 上运行 verl 风格 RL 训练的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/mini-verl 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 312 --> 317
     line [313, 314, 315, 316, 316]
 ```
 
-2026-11-24 313 → 2026-12-23 316（+3）
+2026-11-25 313 → 2026-12-24 316（+3）
 
 
 ---

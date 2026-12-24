@@ -1,6 +1,6 @@
 # AOSSIE-Org/OpenVerifiableLLM
 
-⭐ 36 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AOSSIE-Org/OpenVerifiableLLM) · [官网](https://huggingface.co/datasets/AOSSIE/openverifiable-enwiki-20260901-20260918-r1-evidence) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AOSSIE-Org/OpenVerifiableLLM) · [官网](https://huggingface.co/datasets/AOSSIE/openverifiable-enwiki-20260901-20260918-r1-evidence) · 组织维护
 
 **可逐步逐位复算训练过程的开源小模型项目**
 
@@ -46,12 +46,12 @@ AOSSIE 旗下的可验证语言模型项目：首个发布版为 23.1M 参数模
 ```mermaid
 xychart-beta
     title "AOSSIE-Org/OpenVerifiableLLM 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 25 --> 37
-    line [26, 27, 28, 29, 30, 31, 34, 35, 36]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 26 --> 37
+    line [27, 28, 29, 30, 31, 34, 35, 36, 36]
 ```
 
-2026-11-24 26 → 2026-12-23 36（+10）
+2026-11-25 27 → 2026-12-24 36（+9）
 
 
 ---

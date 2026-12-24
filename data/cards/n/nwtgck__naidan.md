@@ -1,6 +1,6 @@
 # nwtgck/naidan
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
+⭐ 50 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
 
 **浏览器内运行的隐私优先本地 AI 聊天应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nwtgck/naidan 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-23"]
+    title "nwtgck/naidan 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-23", "2026-12-24"]
     y-axis "stars" 44 --> 51
-    line [45, 46, 47, 48, 50]
+    line [45, 46, 47, 48, 50, 50]
 ```
 
-2026-11-24 45 → 2026-12-23 50（+5）
+2026-11-25 45 → 2026-12-24 50（+5）
 
 
 ---

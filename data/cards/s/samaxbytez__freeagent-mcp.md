@@ -1,6 +1,6 @@
 # samaxbytez/freeagent-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/samaxbytez/freeagent-mcp) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/samaxbytez/freeagent-mcp) · 个人维护
 
 **给 MCP 客户端接入 FreeAgent 会计 API 的本地服务器（85 个工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "samaxbytez/freeagent-mcp 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-23 11（+1）
+2026-12-16 10 → 2026-12-24 11（+1）
 
 
 ---

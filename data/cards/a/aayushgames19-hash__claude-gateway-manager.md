@@ -1,6 +1,6 @@
 # aayushgames19-hash/claude-gateway-manager
 
-⭐ 119 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/aayushgames19-hash/claude-gateway-manager) · 个人维护 · 中文 README
+⭐ 119 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/aayushgames19-hash/claude-gateway-manager) · 个人维护 · 中文 README
 
 **Anthropic Messages API 的多账号代理网关：统一接入与负载调度**
 
@@ -46,12 +46,12 @@ OpusFlow 是一个包裹 Anthropic Messages API 的代理/编排层：接收标�
 ```mermaid
 xychart-beta
     title "aayushgames19-hash/claude-gateway-manager 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-24 119 → 2026-12-23 119（+0）
+2026-11-25 119 → 2026-12-24 119（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # kyrolabs/awesome-langchain
 
-⭐ 9,619 · CC0-1.0 · 推送 2026-12-03 · [GitHub](https://github.com/kyrolabs/awesome-langchain) · 组织维护
+⭐ 9,622 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/kyrolabs/awesome-langchain) · 组织维护
 
-**LangChain 生态工具与项目的策展清单（awesome list）**
+**LangChain 框架相关工具与项目的策展清单**
 
-由 kyrolabs 维护的 LangChain 框架生态策展清单，收录使用 LangChain 的工具与项目并按类别组织：低代码工具、服务（评测、可观测、安全扫描）、Agent、模板、平台及开源项目，另列 LangChain 官方资源与其他语言移植（Go/Ruby/Java/Dart/Haskell/Elixir/Rust）。条目附 GitHub stars 与简述；通过 PR/issue 接受贡献，要求先阅读贡献指南；提供 newsletter 订阅追踪生态动态。清单本身不提供安装或运行方式。
+由 kyrolabs 维护的 Awesome 清单，收录基于 LangChain 框架构建的工具与项目链接。条目按类别组织：LangChain 框架本体与多语言移植版（Go/Rust/Java 等）、低代码工具、服务、Agent 框架、模板、平台及开源项目。通过 GitHub stars 徽章展示热度，每月发送 newsletter 介绍新收录内容，接受 pull request 贡献并要求遵循贡献指南。本身不含安装步骤，仅提供链接导航。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按低代码/服务/Agents/模板/平台/开源项目分类组织条目
-- 收录 LangChain 在 7 种语言的社区移植
-- 条目附 GitHub stars 数据与一句话描述
-- 通过 PR/issue 接受社区贡献并设贡献指南
+- 收录 LangChain 多语言非官方移植版（Go/Ruby/Java/Dart/Haskell/Elixir/Rust）
+- 条目按低代码、服务、Agent、模板、平台、知识管理等类别组织
+- 每月 newsletter 通报新增收录的工具与文章
+- 开放 PR 贡献并有贡献指南约束
 
 ## 适用场景
 
-- 为 LLM 项目挑选基于 LangChain 的现成工具和组件
-- 了解 LangChain 在不同语言的移植情况
-- 寻找可复用的 LangChain 应用模板与部署栈
+- 为 LangChain 项目寻找可搭配的工具或模板
+- 按类别浏览 LangChain 生态的 agent 与 RAG 项目
+- 调研某语言是否有 LangChain 移植实现
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L1: # 🦜🔗 Awesome LangChain Awesome GitHub Repo stars
 > L3: > Curated list of tools and projects using LangChain.
-> L14: ## LangChain Framework
-> L35: ## Tools
+> L6: Here is an attempt to keep track of the initiatives around LangChain.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "kyrolabs/awesome-langchain 星数(近 18 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 9601 --> 9620
-    line [9602, 9603, 9604, 9606, 9608, 9607, 9610, 9611, 9612, 9613, 9615, 9614, 9616, 9615, 9612, 9614, 9618, 9619]
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9602 --> 9623
+    line [9603, 9604, 9606, 9608, 9607, 9610, 9611, 9612, 9613, 9615, 9614, 9616, 9615, 9612, 9614, 9618, 9619, 9622]
 ```
 
-2026-11-24 9,602 → 2026-12-23 9,619（+17）
+2026-11-25 9,603 → 2026-12-24 9,622（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `48e3b81bf7b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2f77fe29905d` · [字段定义](../../DATASET.md)*

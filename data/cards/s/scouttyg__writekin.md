@@ -1,6 +1,6 @@
 # scouttyg/writekin
 
-⭐ 22 · Swift · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/scouttyg/writekin) · [官网](https://scouttyg.github.io/writekin/) · 个人维护
+⭐ 21 · Swift · NOASSERTION · 推送 2026-07-28 · [GitHub](https://github.com/scouttyg/writekin) · [官网](https://scouttyg.github.io/writekin/) · 个人维护
 
 **在 Mac 上本地微调并生成个人文风文本的应用**
 
@@ -46,12 +46,12 @@ macOS 桌面应用：读取用户自己的 Mail、Messages、文档与聊天导�
 ```mermaid
 xychart-beta
     title "scouttyg/writekin 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 21（-1）
 
 
 ---

@@ -45,12 +45,12 @@ oobabooga text-generation-webui 的扩展插件，基于 llm_steer 库实现激�
 ```mermaid
 xychart-beta
     title "Hellisotherpeople/llm_steer-oobabooga 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-21 46 → 2026-12-23 46（+0）
+2026-12-21 46 → 2026-12-24 46（+0）
 
 
 ---

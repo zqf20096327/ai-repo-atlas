@@ -1,6 +1,6 @@
 # JuliaBayes/MGVI.jl
 
-⭐ 10 · Julia · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/JuliaBayes/MGVI.jl) · [官网](https://juliabayes.org/MGVI.jl/) · 个人维护
+⭐ 10 · Julia · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/JuliaBayes/MGVI.jl) · [官网](https://juliabayes.org/MGVI.jl/) · 个人维护
 
 **Julia 实现的 MGVI 贝叶斯变分推断算法库**
 
@@ -45,12 +45,12 @@ Metric Gaussian Variational Inference 算法的 Julia 实现：通过一系列�
 ```mermaid
 xychart-beta
     title "JuliaBayes/MGVI.jl 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-23 10（+0）
+2026-12-12 10 → 2026-12-24 10（+0）
 
 
 ---

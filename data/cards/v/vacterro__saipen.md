@@ -1,6 +1,6 @@
 # vacterro/saipen
 
-⭐ 10 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vacterro/saipen) · [官网](https://github.com/vacterro/saipen/blob/main/GUIDE.md) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vacterro/saipen) · [官网](https://github.com/vacterro/saipen/blob/main/GUIDE.md) · 个人维护
 
 **给 AI 编码 agent 的纯文件续接协议：冷启动恢复任务状态**
 
@@ -46,12 +46,12 @@ SAIPEN 是一套面向 AI 编码 agent 的续接协议：项目记忆以纯文�
 ```mermaid
 xychart-beta
     title "vacterro/saipen 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChanMeng666/server-google-news 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 131 --> 134
-    line [132, 133, 133]
+    title "ChanMeng666/server-google-news 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 132 --> 134
+    line [133, 133]
 ```
 
-2026-11-24 132 → 2026-12-23 133（+1）
+2026-11-25 133 → 2026-12-24 133（+0）
 
 
 ---

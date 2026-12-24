@@ -1,6 +1,6 @@
 # Valen-Team/open-skydive
 
-⭐ 613 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
+⭐ 670 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
 **用语音/文字指挥桌面操作的跨平台电脑使用助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Valen-Team/open-skydive 星数(近 7 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 39 --> 665
-    line [91, 273, 370, 418, 468, 557, 613]
+    title "Valen-Team/open-skydive 星数(近 8 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 34 --> 727
+    line [91, 273, 370, 418, 468, 557, 613, 670]
 ```
 
-2026-12-17 91 → 2026-12-23 613（+522）
+2026-12-17 91 → 2026-12-24 670（+579）
 
 
 ---

@@ -1,6 +1,6 @@
 # tylina/tylina-skill
 
-⭐ 15 · Typst · MIT · 推送 2026-09-18 · [GitHub](https://github.com/tylina/tylina-skill) · [官网](https://tylina.github.io/) · 组织维护 · 中文 README
+⭐ 15 · Typst · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tylina/tylina-skill) · [官网](https://tylina.github.io/) · 组织维护 · 中文 README
 
 **让 AI Agent 编写、编辑、校验并导出 Typst 文档的技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tylina/tylina-skill 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-10 15 → 2026-12-23 15（+0）
+2026-12-10 15 → 2026-12-24 15（+0）
 
 
 ---

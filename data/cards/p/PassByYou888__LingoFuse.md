@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse
 
-⭐ 21 · Pascal · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net) · 个人维护 · 中文 README
+⭐ 21 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net/platform.html) · 个人维护 · 中文 README
 
 **跨语言分布式 RPC 地基：让多语言多机器进程直接组合协作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PassByYou888/LingoFuse 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "PassByYou888/LingoFuse 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-24 20 → 2026-12-23 21（+1）
+2026-11-25 20 → 2026-12-24 21（+1）
 
 
 ---

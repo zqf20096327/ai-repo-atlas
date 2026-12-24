@@ -1,6 +1,6 @@
 # agencyenterprise/jev-recipes
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/agencyenterprise/jev-recipes) · [官网](https://jev-recipes.com) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/agencyenterprise/jev-recipes) · [官网](https://jev-recipes.com) · 组织维护
 
 **JS/TS 的类型化 LLM 决策函数库：路由、重排、门控等 248 个配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "agencyenterprise/jev-recipes 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-24 37 → 2026-12-23 37（+0）
+2026-11-25 37 → 2026-12-24 37（+0）
 
 
 ---

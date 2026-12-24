@@ -1,6 +1,6 @@
 # heyhuynhgiabuu/pot
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/heyhuynhgiabuu/pot) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/heyhuynhgiabuu/pot) · 个人维护
 
 **自托管的个人 AI bot 团队，每个 bot 运行在独立 Linux micro-VM 中**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "heyhuynhgiabuu/pot 星数(近 7 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 23
-    line [5, 7, 8, 9, 10, 22, 22]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 4 --> 24
+    line [5, 7, 8, 9, 10, 22, 23]
 ```
 
-2026-12-10 5 → 2026-12-23 22（+17）
+2026-12-10 5 → 2026-12-24 23（+18）
 
 
 ---

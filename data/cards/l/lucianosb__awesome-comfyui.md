@@ -1,6 +1,6 @@
 # lucianosb/awesome-comfyui
 
-⭐ 219 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/lucianosb/awesome-comfyui) · 个人维护
+⭐ 220 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/lucianosb/awesome-comfyui) · 个人维护
 
 **ComfyUI 工具、节点与工作流的策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lucianosb/awesome-comfyui 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 215 --> 220
-    line [216, 217, 218, 219, 219]
+    title "lucianosb/awesome-comfyui 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 216 --> 221
+    line [217, 218, 219, 220]
 ```
 
-2026-11-24 216 → 2026-12-23 219（+3）
+2026-11-25 217 → 2026-12-24 220（+3）
 
 
 ---

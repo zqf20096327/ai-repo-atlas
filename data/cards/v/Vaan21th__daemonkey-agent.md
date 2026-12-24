@@ -1,6 +1,6 @@
 # Vaan21th/daemonkey-agent
 
-⭐ 96 · Python · AGPL-3.0 · 推送 2026-10-06 · [GitHub](https://github.com/Vaan21th/daemonkey-agent) · 个人维护 · 中文 README
+⭐ 95 · Python · AGPL-3.0 · 推送 2026-10-06 · [GitHub](https://github.com/Vaan21th/daemonkey-agent) · 个人维护 · 中文 README
 
 **本地优先的 AI 搭档守护进程：带长期记忆，随用户成长**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Vaan21th/daemonkey-agent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 96, 96]
+    title "Vaan21th/daemonkey-agent 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 94 --> 98
+    line [97, 96, 95]
 ```
 
-2026-11-24 96 → 2026-12-23 96（+0）
+2026-11-25 97 → 2026-12-24 95（-2）
 
 
 ---

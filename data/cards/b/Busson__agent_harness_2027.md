@@ -1,6 +1,6 @@
 # Busson/agent_harness_2027
 
-⭐ 40 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Busson/agent_harness_2027) · [官网](https://busson.github.io/agent_harness_2027/) · 个人维护 · 中文 README
+⭐ 41 · Python · 推送 2026-12-20 · [GitHub](https://github.com/Busson/agent_harness_2027) · [官网](https://busson.github.io/agent_harness_2027/) · 个人维护 · 中文 README
 
 **用 Strands Agents 构建 AI Agent 的免费在线教材**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Busson/agent_harness_2027 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-12-21 39 → 2026-12-23 40（+1）
+2026-12-21 39 → 2026-12-24 41（+2）
 
 
 ---

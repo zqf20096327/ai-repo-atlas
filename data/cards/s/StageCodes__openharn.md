@@ -1,6 +1,6 @@
 # StageCodes/openharn
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/StageCodes/openharn) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/StageCodes/openharn) · 个人维护 · 中文 README
 
 **把 OpenCode 引擎包装成本地桌面 Agent 工作台的 Electron 外壳**
 
@@ -41,6 +41,18 @@
 > L9: OpenCode engine owns the agent loop, providers, tools, and tool-calls.
 > L24:        └─ Cordis patch replaces the built-in agent loop with
 > L38: - OpenCode **2.x** — `npm install -g @opencode/cli`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "StageCodes/openharn 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

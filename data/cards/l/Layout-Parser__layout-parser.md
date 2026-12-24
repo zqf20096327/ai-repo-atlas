@@ -1,6 +1,6 @@
 # Layout-Parser/layout-parser
 
-⭐ 5,778 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Layout-Parser/layout-parser) · [官网](https://layout-parser.github.io/) · 组织维护
+⭐ 5,780 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Layout-Parser/layout-parser) · [官网](https://layout-parser.github.io/) · 组织维护
 
 **文档图像分析的深度学习工具包：布局检测与 OCR**
 
@@ -40,6 +40,18 @@
 > L13: - LayoutParser provides a rich repository of deep learning models for layout detection as well as a set of unified 
 > L21:   layout = model.detect(image)
 > L37:   ocr_agent = lp.TesseractAgent()
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Layout-Parser/layout-parser 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5777 --> 5781
+    line [5778, 5780]
+```
+
+2026-12-23 5,778 → 2026-12-24 5,780（+2）
 
 
 ---

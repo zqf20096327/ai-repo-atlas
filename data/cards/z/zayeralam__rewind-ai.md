@@ -1,6 +1,6 @@
 # zayeralam/rewind-ai
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/zayeralam/rewind-ai) · [官网](https://zayeralam.github.io/rewind-ai/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/zayeralam/rewind-ai) · [官网](https://zayeralam.github.io/rewind-ai/) · 个人维护
 
 **给 Python AI agent 提供确定性回放调试与低延迟护栏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zayeralam/rewind-ai 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-24"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-30 3 → 2026-12-23 5（+2）
+2026-11-30 3 → 2026-12-24 5（+2）
 
 
 ---

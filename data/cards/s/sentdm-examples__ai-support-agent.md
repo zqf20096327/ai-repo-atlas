@@ -1,6 +1,6 @@
 # sentdm-examples/ai-support-agent
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sentdm-examples/ai-support-agent) · [官网](https://docs.sent.dm) · 组织维护
 
 **短信/WhatsApp 客服 AI 代理示例：模型回答+人工转接+护栏**
 
@@ -40,6 +40,18 @@
 > L5: An open source example of an AI customer support agent for SMS and WhatsApp: an LLM answers from a facts file, looks
 > L44: 4. The model gets the rules, the facts, the last six messages of the thread and the text. It may call `lookup_order
 > L98: The Sent MCP server (`https://mcp.sent.dm/mcp`) lets an AI client read your Sent account. Here it serves the staff 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sentdm-examples/ai-support-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-23 5 → 2026-12-24 6（+1）
 
 
 ---

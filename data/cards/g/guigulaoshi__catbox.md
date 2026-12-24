@@ -1,6 +1,6 @@
 # guigulaoshi/catbox
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/guigulaoshi/catbox) · 组织维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/guigulaoshi/catbox) · 组织维护 · 中文 README
 
 **本地 AI 工作台：同一聊天中切换多个 CLI agent 并自定义界面**
 
@@ -39,6 +39,18 @@ CatBox 是一个 MIT 许可的本地优先桌面应用，将 Antigravity、Claud
 
 > L7: - **Switch agents anytime**: Antigravity, Claude Code, Codex or any ACP agent, right in the same chat. The new one p
 > L11: Free and open source (MIT), no registration, works on macOS and Windows (Linux runs in the browser), and connects f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guigulaoshi/catbox 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 22 --> 62
+    line [25, 59]
+```
+
+2026-12-23 25 → 2026-12-24 59（+34）
 
 
 ---

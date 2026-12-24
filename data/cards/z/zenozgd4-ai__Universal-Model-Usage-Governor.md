@@ -46,12 +46,12 @@ UMUG 是一套模型无关（provider-neutral）的用量治理规范与工具�
 ```mermaid
 xychart-beta
     title "zenozgd4-ai/Universal-Model-Usage-Governor 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

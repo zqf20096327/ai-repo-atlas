@@ -1,6 +1,6 @@
 # Mukicheung/SymHost
 
-⭐ 9 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mukicheung/SymHost) · 个人维护 · 中文 README
+⭐ 83 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Mukicheung/SymHost) · 个人维护 · 中文 README
 
 **围绕本机 AI 编程工具的记忆检索、交互客户端与 Token 账单套件**
 
@@ -40,6 +40,18 @@
 > L3: 这是一套运行在你自己电脑上的个人 AI 原生交互、长期记忆与算力账单底座。它不把工作流寄生在第三方聊天软件里，而是直接围绕你本机的 AI 编程与桌面环境（Google Antigravity、Claude Code、OpenAI C
 > L45: - **留白系统 · 轻量记忆检索库（`palimpsest/chat-recall/`，推荐首选）**
 > L51: - **我们的 AGY（`agy-suite/`）**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mukicheung/SymHost 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 90
+    line [9, 83]
+```
+
+2026-12-23 9 → 2026-12-24 83（+74）
 
 
 ---

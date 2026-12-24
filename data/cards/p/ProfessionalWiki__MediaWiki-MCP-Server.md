@@ -1,6 +1,6 @@
 # ProfessionalWiki/MediaWiki-MCP-Server
 
-⭐ 157 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) · [官网](https://professional.wiki/en/mediawiki-mcp-server) · 组织维护
+⭐ 156 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ProfessionalWiki/MediaWiki-MCP-Server) · [官网](https://professional.wiki/en/mediawiki-mcp-server) · 组织维护
 
 **连接 LLM 客户端与任意 MediaWiki 的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ProfessionalWiki/MediaWiki-MCP-Server 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 149 --> 158
-    line [150, 152, 153, 154, 155, 156, 157, 156, 157, 156, 157, 157]
+    title "ProfessionalWiki/MediaWiki-MCP-Server 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 151 --> 158
+    line [152, 153, 154, 155, 156, 157, 156, 157, 156, 157, 156]
 ```
 
-2026-11-24 150 → 2026-12-23 157（+7）
+2026-11-25 152 → 2026-12-24 156（+4）
 
 
 ---

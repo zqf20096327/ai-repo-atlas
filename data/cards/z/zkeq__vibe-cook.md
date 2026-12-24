@@ -1,6 +1,6 @@
 # zkeq/vibe-cook
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
+⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
 
 **面向下厨用户，把 HowToCook 菜谱做成一步步引导的烹饪 App**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "zkeq/vibe-cook 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 37 --> 49
-    line [38, 40, 41, 42, 43, 45, 46, 45, 47, 48, 48]
+    title "zkeq/vibe-cook 星数(近 10 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 39 --> 50
+    line [40, 41, 42, 43, 45, 46, 45, 47, 48, 49]
 ```
 
-2026-11-24 38 → 2026-12-23 48（+10）
+2026-11-25 40 → 2026-12-24 49（+9）
 
 
 ---

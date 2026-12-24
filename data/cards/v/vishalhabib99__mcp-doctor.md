@@ -1,6 +1,6 @@
 # vishalhabib99/mcp-doctor
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vishalhabib99/mcp-doctor) · [官网](https://vishalhabib99.github.io/mcp-doctor/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vishalhabib99/mcp-doctor) · [官网](https://vishalhabib99.github.io/mcp-doctor/) · 个人维护
 
 **MCP 服务器与调用它的 AI agent 的静态检查与测试工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vishalhabib99/mcp-doctor 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 15 --> 32
-    line [16, 31]
+    title "vishalhabib99/mcp-doctor 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 15 --> 35
+    line [16, 31, 34]
 ```
 
-2026-12-21 16 → 2026-12-23 31（+15）
+2026-12-21 16 → 2026-12-24 34（+18）
 
 
 ---

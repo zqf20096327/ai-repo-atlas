@@ -1,6 +1,6 @@
 # DGTSAlight/learning-assistant
 
-⭐ 3 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/DGTSAlight/learning-assistant) · 个人维护 · 中文 README
+⭐ 3 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DGTSAlight/learning-assistant) · 个人维护 · 中文 README
 
 **让 AI Agent 承担任务驱动式辅导的学习技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DGTSAlight/learning-assistant 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

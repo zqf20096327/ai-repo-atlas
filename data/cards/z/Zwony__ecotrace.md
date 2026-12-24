@@ -1,6 +1,6 @@
 # Zwony/ecotrace
 
-⭐ 43 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Zwony/ecotrace) · [官网](https://ecotracelibrary.com) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Zwony/ecotrace) · [官网](https://ecotracelibrary.com) · 个人维护
 
 **Python/AI/LLM 工作负载的进程级能耗与碳排放测量库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Zwony/ecotrace 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 40 --> 44
-    line [41, 42, 43, 43]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-24 41 → 2026-12-23 43（+2）
+2026-11-25 41 → 2026-12-24 44（+3）
 
 
 ---

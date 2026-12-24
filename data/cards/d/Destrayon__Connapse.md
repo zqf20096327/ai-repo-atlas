@@ -1,6 +1,6 @@
 # Destrayon/Connapse
 
-⭐ 24 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 组织维护
+⭐ 24 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Destrayon/Connapse) · [官网](https://www.connapse.com) · 组织维护
 
 **自托管的 AI 代理知识库：MCP 接入、混合检索与代理记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Destrayon/Connapse 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rudrasamadhiya/android-agent-bridge
 
-⭐ 12 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Rudrasamadhiya/android-agent-bridge) · [官网](https://rudrasamadhiya.github.io/android-agent-bridge/) · 个人维护
+⭐ 12 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rudrasamadhiya/android-agent-bridge) · [官网](https://rudrasamadhiya.github.io/android-agent-bridge/) · 个人维护
 
 **让 AI agent 通过 MCP 控制真实 Android 手机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rudrasamadhiya/android-agent-bridge 星数(近 5 点)"
-    x-axis ["2026-11-20", "2026-11-21", "2026-12-13", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 4 --> 13
-    line [5, 6, 7, 12, 12]
+    title "Rudrasamadhiya/android-agent-bridge 星数(近 4 点)"
+    x-axis ["2026-11-21", "2026-12-13", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 12, 12]
 ```
 
-2026-11-20 5 → 2026-12-23 12（+7）
+2026-11-21 6 → 2026-12-24 12（+6）
 
 
 ---

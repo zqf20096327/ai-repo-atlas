@@ -42,6 +42,18 @@
 > L44: - **AI assistant (off by default)**: the bottom-right AI Dock supports streaming Markdown replies, stopping generat
 > L47: - **Multi-model support**: built-in Ollama and OpenAI-compatible presets, provider add/remove, default provider and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "skillful2002/MD-Writer 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-23 21 → 2026-12-24 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e8860e9db56f` · [字段定义](../../DATASET.md)*

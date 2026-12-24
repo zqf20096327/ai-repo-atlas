@@ -1,6 +1,6 @@
 # XueyanZhang/awesome-ai-model-api
 
-⭐ 33 · MIT · 推送 2026-12-07 · [GitHub](https://github.com/XueyanZhang/awesome-ai-model-api) · 个人维护
+⭐ 33 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/XueyanZhang/awesome-ai-model-api) · 个人维护
 
 **AI 模型 API 提供商与平台的中立收录清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XueyanZhang/awesome-ai-model-api 星数(近 4 点)"
-    x-axis ["2026-12-07", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-12-07 31 → 2026-12-23 33（+2）
+2026-12-07 31 → 2026-12-24 33（+2）
 
 
 ---

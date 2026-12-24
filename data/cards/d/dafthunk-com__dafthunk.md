@@ -1,6 +1,6 @@
 # dafthunk-com/dafthunk
 
-⭐ 154 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dafthunk-com/dafthunk) · [官网](https://www.dafthunk.com) · 组织维护
+⭐ 155 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/dafthunk-com/dafthunk) · [官网](https://www.dafthunk.com) · 组织维护
 
 **基于 Cloudflare 的可视化工作流自动化平台，含 AI 节点**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dafthunk-com/dafthunk 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 148 --> 156
-    line [149, 150, 151, 152, 153, 154, 155, 154, 154]
+    title "dafthunk-com/dafthunk 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 149 --> 156
+    line [150, 151, 152, 153, 154, 155, 154, 155]
 ```
 
-2026-11-24 149 → 2026-12-23 154（+5）
+2026-11-25 150 → 2026-12-24 155（+5）
 
 
 ---

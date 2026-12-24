@@ -1,6 +1,6 @@
 # ryan-yuuu/crypto-trading-arena
 
-⭐ 132 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/ryan-yuuu/crypto-trading-arena) · 个人维护
+⭐ 131 · Python · Apache-2.0 · 推送 2026-07-08 · [GitHub](https://github.com/ryan-yuuu/crypto-trading-arena) · 个人维护
 
 **多 AI agent 加密货币交易竞技场：接入实时行情自主交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ryan-yuuu/crypto-trading-arena 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 130 --> 133
-    line [131, 132, 132]
+    line [131, 132, 131]
 ```
 
-2026-11-24 131 → 2026-12-23 132（+1）
+2026-11-25 131 → 2026-12-24 131（+0）
 
 
 ---

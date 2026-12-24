@@ -1,6 +1,6 @@
 # sojibyyy6-lab/apple-pay-us-ai-subscription
 
-⭐ 109 · 推送 2026-11-04 · [GitHub](https://github.com/sojibyyy6-lab/apple-pay-us-ai-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 108 · 推送 2026-11-04 · [GitHub](https://github.com/sojibyyy6-lab/apple-pay-us-ai-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **教程：用 CoreGold 虚拟卡绑 Apple Pay 订阅海外 AI 服务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sojibyyy6-lab/apple-pay-us-ai-subscription 星数(近 15 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 63 --> 137
-    line [69, 91, 113, 114, 116, 117, 119, 125, 131, 128, 129, 127, 123, 122, 109]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 87 --> 135
+    line [91, 113, 114, 116, 117, 119, 125, 131, 128, 129, 127, 123, 122, 109, 108]
 ```
 
-2026-11-24 69 → 2026-12-23 109（+40）
+2026-11-25 91 → 2026-12-24 108（+17）
 
 
 ---

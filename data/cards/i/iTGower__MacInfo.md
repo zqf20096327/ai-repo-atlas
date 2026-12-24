@@ -1,6 +1,6 @@
 # iTGower/MacInfo
 
-⭐ 10 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iTGower/MacInfo) · 个人维护
 
 **macOS 系统监控工具，内置离线本地 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iTGower/MacInfo 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-23 10（+0）
+2026-12-21 10 → 2026-12-24 10（+0）
 
 
 ---

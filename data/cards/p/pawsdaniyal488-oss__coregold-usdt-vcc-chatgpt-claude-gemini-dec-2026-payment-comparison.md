@@ -1,6 +1,6 @@
 # pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison
 
-⭐ 4 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison) · 个人维护
+⭐ 20 · 推送 2026-12-22 · [GitHub](https://github.com/pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison) · 个人维护
 
 **用 CoreGold 虚拟卡为三家 AI 平台付费的步骤教程**
 
@@ -37,6 +37,18 @@
 
 > L5: **ChatGPT vs. Claude vs. Gemini (December 2026): Payment Methods Compared for Beginners**
 > L15: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pawsdaniyal488-oss/coregold-usdt-vcc-chatgpt-claude-gemini-dec-2026-payment-comparison 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 21
+    line [4, 20]
+```
+
+2026-12-23 4 → 2026-12-24 20（+16）
 
 
 ---

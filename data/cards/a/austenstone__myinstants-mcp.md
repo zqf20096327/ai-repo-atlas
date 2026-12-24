@@ -1,6 +1,6 @@
 # austenstone/myinstants-mcp
 
-⭐ 21 · JavaScript · 推送 2026-03-17 · [GitHub](https://github.com/austenstone/myinstants-mcp) · [官网](https://myinstants.com) · 个人维护
+⭐ 22 · JavaScript · 推送 2026-03-17 · [GitHub](https://github.com/austenstone/myinstants-mcp) · [官网](https://myinstants.com) · 个人维护
 
 **让 AI agent 播放 myinstants.com 音效按钮的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "austenstone/myinstants-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 19 --> 22
-    line [20, 21, 21]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22]
 ```
 
-2026-11-24 20 → 2026-12-23 21（+1）
+2026-11-25 20 → 2026-12-24 22（+2）
 
 
 ---

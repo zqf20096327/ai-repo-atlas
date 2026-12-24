@@ -1,6 +1,6 @@
 # SaltyPretz3l/jenny
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
+⭐ 47 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SaltyPretz3l/jenny) · 个人维护
 
 **用本地模型在桌面上读代码、改代码的免费应用**
 
@@ -45,12 +45,12 @@ MIT 许可的 Electron 桌面应用，打开项目文件夹后可针对代码提
 ```mermaid
 xychart-beta
     title "SaltyPretz3l/jenny 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-24 47 → 2026-12-23 47（+0）
+2026-11-25 47 → 2026-12-24 47（+0）
 
 
 ---

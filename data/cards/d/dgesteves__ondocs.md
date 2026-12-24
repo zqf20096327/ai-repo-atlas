@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dgesteves/ondocs 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 10 --> 14
-    line [11, 13, 13]
+    title "dgesteves/ondocs 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 13 → 2026-12-24 13（+0）
 
 
 ---

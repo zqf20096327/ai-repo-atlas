@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ivegotanheadache/BMO 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 31 --> 34
-    line [33, 32, 32]
+    title "ivegotanheadache/BMO 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-24 33 → 2026-12-23 32（-1）
+2026-11-25 32 → 2026-12-24 32（+0）
 
 
 ---

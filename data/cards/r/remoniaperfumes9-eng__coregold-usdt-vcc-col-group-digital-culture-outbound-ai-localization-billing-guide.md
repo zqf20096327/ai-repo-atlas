@@ -1,6 +1,6 @@
 # remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide
 
-⭐ 90 · 推送 2026-12-10 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 91 · 推送 2026-12-10 · [GitHub](https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向出海内容工作室的 USDT 充值虚拟卡平台使用指南**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 98
-    line [8, 33, 41, 65, 67, 77, 84, 90]
+    title "remoniaperfumes9-eng/coregold-usdt-vcc-col-group-digital-culture-outbound-ai-localization-billing-guide 星数(近 9 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 99
+    line [8, 33, 41, 65, 67, 77, 84, 90, 91]
 ```
 
-2026-12-12 8 → 2026-12-23 90（+82）
+2026-12-12 8 → 2026-12-24 91（+83）
 
 
 ---

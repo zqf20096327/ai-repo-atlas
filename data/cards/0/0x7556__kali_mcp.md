@@ -1,6 +1,6 @@
 # 0x7556/kali_mcp
 
-⭐ 70 · 推送 2026-06-07 · [GitHub](https://github.com/0x7556/kali_mcp) · [官网](http://www.18k.icu) · 个人维护 · 中文 README
+⭐ 71 · 推送 2026-06-07 · [GitHub](https://github.com/0x7556/kali_mcp) · [官网](http://www.18k.icu) · 个人维护 · 中文 README
 
 **让 AI 通过自然语言驱动 Kali 渗透测试工具的 MCP 工具集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "0x7556/kali_mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 69 --> 72
+    line [70, 71]
 ```
 
-2026-11-24 70 → 2026-12-23 70（+0）
+2026-11-25 70 → 2026-12-24 71（+1）
 
 
 ---

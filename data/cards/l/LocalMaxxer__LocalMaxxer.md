@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 12 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
 
 **面向 8 GB GPU 用户的本地 Qwen 4 桌面推理应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LocalMaxxer/LocalMaxxer 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 6, 12, 12]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 3 --> 17
+    line [4, 5, 6, 12, 16]
 ```
 
-2026-12-18 4 → 2026-12-23 12（+8）
+2026-12-18 4 → 2026-12-24 16（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # nocobase/NocoITAM
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nocobase/NocoITAM) · [官网](https://www.nocobase.com/solution-itam) · 组织维护 · 中文 README
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nocobase/NocoITAM) · [官网](https://www.nocobase.com/solution-itam) · 组织维护 · 中文 README
 
 **基于 NocoBase 的开源 IT 资产管理系统，配备审批与 MDM 差异 AI 代理**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "nocobase/NocoITAM 星数(近 4 点)"
-    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-12-23"]
+    title "nocobase/NocoITAM 星数(近 5 点)"
+    x-axis ["2026-10-28", "2026-11-08", "2026-11-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 11
-    line [3, 4, 5, 10]
+    line [3, 4, 5, 10, 10]
 ```
 
-2026-10-28 3 → 2026-12-23 10（+7）
+2026-10-28 3 → 2026-12-24 10（+7）
 
 
 ---

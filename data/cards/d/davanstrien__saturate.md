@@ -1,6 +1,6 @@
 # davanstrien/saturate
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/davanstrien/saturate) · 个人维护
 
 **数据集批量推理工具：自适应并发、可断点续跑、输出 Parquet**
 
@@ -45,13 +45,13 @@ saturate 是面向数据集的批量推理 Python 库：将任意行集合发送
 
 ```mermaid
 xychart-beta
-    title "davanstrien/saturate 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 57 --> 63
-    line [58, 59, 60, 61, 62, 62]
+    title "davanstrien/saturate 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 58 --> 63
+    line [59, 60, 61, 62, 62]
 ```
 
-2026-11-24 58 → 2026-12-23 62（+4）
+2026-11-25 59 → 2026-12-24 62（+3）
 
 
 ---

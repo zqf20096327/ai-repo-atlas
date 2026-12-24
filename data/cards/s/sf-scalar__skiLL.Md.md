@@ -1,6 +1,6 @@
 # sf-scalar/skiLL.Md
 
-⭐ 11 · Rust · MIT · 推送 2026-06-08 · [GitHub](https://github.com/sf-scalar/skiLL.Md) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-06-08 · [GitHub](https://github.com/sf-scalar/skiLL.Md) · 个人维护
 
 **供 AI 编码助手按需注入的软件工程技能 Markdown 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sf-scalar/skiLL.Md 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-14", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 13]
 ```
 
-2026-12-14 10 → 2026-12-23 11（+1）
+2026-12-14 10 → 2026-12-24 13（+3）
 
 
 ---

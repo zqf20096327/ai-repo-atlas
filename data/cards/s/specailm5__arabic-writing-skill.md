@@ -1,6 +1,6 @@
 # specailm5/arabic-writing-skill
 
-⭐ 10 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/specailm5/arabic-writing-skill) · [官网](https://specailm5.github.io/arabic-writing-skill/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/specailm5/arabic-writing-skill) · [官网](https://specailm5.github.io/arabic-writing-skill/) · 个人维护
 
 **供 AI 代理使用的阿拉伯语写作技能包：剔除翻译腔**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "specailm5/arabic-writing-skill 星数(近 5 点)"
-    x-axis ["2026-10-18", "2026-10-29", "2026-11-06", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 4 --> 11
-    line [5, 6, 5, 10, 10]
+    x-axis ["2026-10-18", "2026-10-29", "2026-11-06", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 4 --> 12
+    line [5, 6, 5, 10, 11]
 ```
 
-2026-10-18 5 → 2026-12-23 10（+5）
+2026-10-18 5 → 2026-12-24 11（+6）
 
 
 ---

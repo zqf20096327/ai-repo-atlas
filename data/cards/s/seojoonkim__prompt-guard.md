@@ -1,6 +1,6 @@
 # seojoonkim/prompt-guard
 
-⭐ 182 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/seojoonkim/prompt-guard) · 个人维护
 
 **为 LLM agent 检测并拦截 prompt injection 的 Python 安全库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "seojoonkim/prompt-guard 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 180 --> 183
-    line [181, 182, 182]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 180 --> 184
+    line [181, 182, 183]
 ```
 
-2026-11-24 181 → 2026-12-23 182（+1）
+2026-11-25 181 → 2026-12-24 183（+2）
 
 
 ---

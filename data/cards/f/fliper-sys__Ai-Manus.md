@@ -1,6 +1,6 @@
 # fliper-sys/Ai-Manus
 
-⭐ 46 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fliper-sys/Ai-Manus) · 个人维护
+⭐ 48 · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/fliper-sys/Ai-Manus) · 个人维护
 
 **通用 AI Agent：沙箱内执行代码并控制浏览器完成任务**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fliper-sys/Ai-Manus 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 50
-    line [6, 39, 46]
+    title "fliper-sys/Ai-Manus 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 52
+    line [6, 39, 46, 48]
 ```
 
-2026-12-17 6 → 2026-12-23 46（+40）
+2026-12-17 6 → 2026-12-24 48（+42）
 
 
 ---

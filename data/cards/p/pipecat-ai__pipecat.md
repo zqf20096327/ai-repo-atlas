@@ -1,10 +1,10 @@
 # pipecat-ai/pipecat
 
-⭐ 18,094 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
+⭐ 18,123 · Python · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/pipecat-ai/pipecat) · [官网](https://pipecat.ai) · 组织维护
 
-**实时语音与多模态 AI 代理的开源 Python 构建框架**
+**给开发者构建实时语音与多模态 AI Agent 的 Python 框架**
 
-pipecat 是一个用于构建实时语音和多模态对话代理的 Python 框架，支持单代理或多代理系统（handoff、并行 fan-out、共享总线、跨进程分布式部署）。框架按管道组织语音识别、TTS、LLM、传输（WebRTC/WebSocket）等组件；维护方 Daily 提供多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）、CLI 脚手架与 Pipecat Cloud 部署，并通过 extras 按需安装第三方服务依赖。运行要求 Python 3.11–3.14。
+Pipecat 是一个开源 Python 框架，用于构建实时语音与多模态对话 Agent，支持单 Agent 与多 Agent 系统（handoff、并行 fan-out、共享总线、跨进程/机器分布式部署），编排音频视频、AI 服务、传输层与对话管道。框架以可插拔方式集成语音识别、TTS、LLM、视觉、VAD 等数十类服务，默认仅含核心框架，第三方服务按 extras 安装；提供多平台客户端 SDK（JS/React/Swift/Kotlin/C++/ESP32）、CLI 脚手架、结构化对话组件 Pipecat Flows、调试器 Whisker 及云端部署路径。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@ pipecat 是一个用于构建实时语音和多模态对话代理的 Python 框�
 
 ## 能力要点
 
-- 语音/视频管道编排：STT、LLM、TTS、传输组件可组合
-- 多代理系统：handoff、并行 fan-out、sidecar、分布式部署
-- 内置 Pipecat Flows 结构化对话与多平台客户端 SDK
-- CLI 脚手架项目并支持部署到 Pipecat Cloud
+- 可插拔服务架构：STT/LLM/TTS/Speech-to-Speech/VAD 等数十项服务按 extras 选装
+- 多 Agent 编排：handoff、并行 fan-out、sidecar、分布式部署
+- 官方多平台客户端 SDK（JavaScript/React/Swift/Kotlin/C++/ESP32）
+- CLI 脚手架 pipecat init，可在极短时间内生成可运行的 bot
 
 ## 适用场景
 
-- 构建电话客服/外呼语音机器人
-- 开发带语音与视频的多模态对话助手
-- 搭建多代理协作的复杂对话系统
+- 构建电话客服/外呼 Agent（对接 Twilio、Telnyx 等语音通道）
+- 开发语音助手与 AI 陪伴类应用
+- 搭建需要低延迟实时交互的多模态界面
+- 实现带状态管理的结构化多步对话流程（餐厅预订等）
 
 ## 场景标签
 
-`语音 Agent` `多模态` `Agent 框架` · 领域:Agent 开发
+`语音 Agent` `Agent 框架` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Pipecat** is an open-source Python framework for building real-time voice and multimodal conversational agents. Bu
-> L24: - **Pluggable**: Supports many AI services and tools
 > L92: |LLMs|Anthropic, AWS, Azure, Baseten, Cerebras, Crusoe, Deepgram, DeepSeek, Fireworks AI, Gemini, Grok, Groq, Incep
+> L95: |Transport|Daily (WebRTC), FastAPI Websocket, LiveKit (WebRTC), SmallWebRTCTransport, Vonage (WebRTC), WebSocket Se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pipecat-ai/pipecat 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 17306 --> 18165
-    line [17377, 17401, 17438, 17457, 17484, 17496, 17515, 17542, 17564, 17581, 17606, 17627, 17635, 17652, 17694, 17720, 17744, 17765, 17784, 17819, 17837, 17880, 17912, 17936, 17947, 18042, 18094]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 17329 --> 18195
+    line [17401, 17438, 17457, 17484, 17496, 17515, 17542, 17564, 17581, 17606, 17627, 17635, 17652, 17694, 17720, 17744, 17765, 17784, 17819, 17837, 17880, 17912, 17936, 17947, 18042, 18094, 18123]
 ```
 
-2026-11-24 17,377 → 2026-12-23 18,094（+717）
+2026-11-25 17,401 → 2026-12-24 18,123（+722）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `17b3ca490a51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f7fb6500f73b` · [字段定义](../../DATASET.md)*

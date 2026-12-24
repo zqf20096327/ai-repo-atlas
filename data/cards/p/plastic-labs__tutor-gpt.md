@@ -1,6 +1,6 @@
 # plastic-labs/tutor-gpt
 
-⭐ 938 · TypeScript · GPL-3.0 · 推送 2026-02-20 · [GitHub](https://github.com/plastic-labs/tutor-gpt) · [官网](https://discord.gg/plasticlabs) · 组织维护
+⭐ 939 · TypeScript · GPL-3.0 · 推送 2026-02-20 · [GitHub](https://github.com/plastic-labs/tutor-gpt) · [官网](https://discord.gg/plasticlabs) · 组织维护
 
 **面向学习者的 LLM 对话辅导应用，动态更新自身提示词**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "plastic-labs/tutor-gpt 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 933 --> 939
-    line [934, 935, 936, 937, 936, 937, 938, 938]
+    title "plastic-labs/tutor-gpt 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 934 --> 940
+    line [935, 936, 937, 936, 937, 938, 939]
 ```
 
-2026-11-24 934 → 2026-12-23 938（+4）
+2026-11-25 935 → 2026-12-24 939（+4）
 
 
 ---

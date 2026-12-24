@@ -1,6 +1,6 @@
 # sktime/skpro
 
-⭐ 346 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
+⭐ 347 · Python · BSD-3-Clause · 推送 2026-12-20 · [GitHub](https://github.com/sktime/skpro) · [官网](https://skpro.readthedocs.io/en/latest) · 组织维护
 
 **Python 概率预测库：区间/分位/生存概率回归框架**
 
@@ -45,13 +45,13 @@ skpro 是 sktime 社区维护的 Python 监督式概率预测库，提供 scikit
 
 ```mermaid
 xychart-beta
-    title "sktime/skpro 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 338 --> 347
-    line [339, 340, 341, 342, 341, 343, 344, 345, 346, 346]
+    title "sktime/skpro 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 339 --> 348
+    line [340, 341, 342, 341, 343, 344, 345, 346, 347]
 ```
 
-2026-11-24 339 → 2026-12-23 346（+7）
+2026-11-25 340 → 2026-12-24 347（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # com-vitthalmirji/toon4s
 
-⭐ 32 · Scala · MIT · 推送 2026-11-04 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
+⭐ 33 · Scala · MIT · 推送 2026-12-23 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
 
 **JVM 上的 TOON 序列化库：压缩 LLM 提示词中的 JSON 数据**
 
@@ -47,12 +47,12 @@ toon4s 是 Token-Oriented Object Notation（TOON）在 JVM 上的 Scala 实现�
 ```mermaid
 xychart-beta
     title "com-vitthalmirji/toon4s 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

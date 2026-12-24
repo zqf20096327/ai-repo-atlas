@@ -1,6 +1,6 @@
 # sametbrr/llm-wiki-manager
 
-⭐ 74 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sametbrr/llm-wiki-manager) · 个人维护
+⭐ 75 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/sametbrr/llm-wiki-manager) · 个人维护
 
 **给 Claude Code/Codex 用的技能插件：让 LLM 维护持久化 markdown wiki**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sametbrr/llm-wiki-manager 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 72 --> 76
+    line [73, 74, 75]
 ```
 
-2026-11-24 73 → 2026-12-23 74（+1）
+2026-11-25 73 → 2026-12-24 75（+2）
 
 
 ---

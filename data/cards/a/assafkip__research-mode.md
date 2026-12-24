@@ -1,6 +1,6 @@
 # assafkip/research-mode
 
-⭐ 156 · 推送 2026-04-16 · [GitHub](https://github.com/assafkip/research-mode) · 个人维护
+⭐ 157 · 推送 2026-04-16 · [GitHub](https://github.com/assafkip/research-mode) · 个人维护
 
 **Claude Code 的防幻觉开关插件：强制引用与来源落地**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "assafkip/research-mode 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 154 --> 157
-    line [155, 156, 156]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 154 --> 158
+    line [155, 156, 157]
 ```
 
-2026-11-24 155 → 2026-12-23 156（+1）
+2026-11-25 155 → 2026-12-24 157（+2）
 
 
 ---

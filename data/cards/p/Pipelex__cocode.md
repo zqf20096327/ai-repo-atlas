@@ -1,6 +1,6 @@
 # Pipelex/cocode
 
-⭐ 21 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Pipelex/cocode) · [官网](https://pypi.org/project/cocode/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pipelex/cocode) · [官网](https://pypi.org/project/cocode/) · 组织维护
 
 **面向开发者的 CLI：将代码仓库转为上下文并做 AI 分析**
 
@@ -47,12 +47,12 @@ Cocode 是一个命令行工具，把代码仓库的结构与内容转换为文�
 ```mermaid
 xychart-beta
     title "Pipelex/cocode 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 21（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Phantom Phone 提供 gateway 服务器与 agent 运行时：agent 设定目标�
 ```mermaid
 xychart-beta
     title "DeezGit21/phantom-phone 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-07 3 → 2026-12-23 4（+1）
+2026-12-07 3 → 2026-12-24 4（+1）
 
 
 ---

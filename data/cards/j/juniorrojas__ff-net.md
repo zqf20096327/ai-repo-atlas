@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "juniorrojas/ff-net 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    title "juniorrojas/ff-net 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
 ```
 
-2026-11-24 56 → 2026-12-23 57（+1）
+2026-11-25 57 → 2026-12-24 57（+0）
 
 
 ---

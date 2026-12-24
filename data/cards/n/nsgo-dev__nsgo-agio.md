@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-agio
 
-⭐ 18 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nsgo-dev/nsgo-agio) · [官网](https://nsgo.dev/agio/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为 NSGo 应用提供运行 coding agent 并在手机/桌面展示其输出的核心库**
 
@@ -11,7 +11,7 @@ Agio 以库与应用两种形态提供：库内含各 agent CLI 的驱动、可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

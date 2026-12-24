@@ -1,6 +1,6 @@
 # 1yefuwang1/vectorlite
 
-⭐ 361 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
+⭐ 362 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/1yefuwang1/vectorlite) · [官网](https://1yefuwang1.github.io/vectorlite/) · 个人维护
 
 **SQLite 可加载扩展：为任意语言提供 SQL 接口的进程内向量检索**
 
@@ -45,13 +45,13 @@ Vectorlite 是基于 hnswlib 的 SQLite 运行时加载扩展，通过虚拟表�
 
 ```mermaid
 xychart-beta
-    title "1yefuwang1/vectorlite 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 359 --> 362
-    line [360, 361, 360, 361, 361]
+    title "1yefuwang1/vectorlite 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 359 --> 363
+    line [361, 360, 361, 362]
 ```
 
-2026-11-24 360 → 2026-12-23 361（+1）
+2026-11-25 361 → 2026-12-24 362（+1）
 
 
 ---

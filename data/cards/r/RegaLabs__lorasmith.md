@@ -1,6 +1,6 @@
 # RegaLabs/lorasmith
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/RegaLabs/lorasmith) · 个人维护
+⭐ 9 · Rust · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/RegaLabs/lorasmith) · 个人维护
 
 **一条命令在自有数据上微调开源 LLM 的 Rust 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RegaLabs/lorasmith 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-07", "2026-12-23"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 8, 8]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-07", "2026-12-24"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 8, 9]
 ```
 
-2026-11-24 4 → 2026-12-23 8（+4）
+2026-11-25 4 → 2026-12-24 9（+5）
 
 
 ---

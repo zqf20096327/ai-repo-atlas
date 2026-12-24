@@ -1,6 +1,6 @@
 # brainfish-ai/motion
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/brainfish-ai/motion) · [官网](https://motionsdk.dev) · 组织维护
 
 **给 AI agent 用的 3D 引擎：用 TypeScript 场景生成动画**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "brainfish-ai/motion 星数(近 8 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 4 --> 34
     line [6, 24, 29, 30, 32, 31, 32, 32]
 ```
 
-2026-12-12 6 → 2026-12-23 32（+26）
+2026-12-12 6 → 2026-12-24 32（+26）
 
 
 ---

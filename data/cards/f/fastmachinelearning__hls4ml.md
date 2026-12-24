@@ -1,10 +1,10 @@
 # fastmachinelearning/hls4ml
 
-⭐ 2,257 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
+⭐ 2,258 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fastmachinelearning/hls4ml) · [官网](https://fastmachinelearning.org/hls4ml) · 组织维护
 
-**把机器学习模型转为 FPGA 固件的 HLS 转换库**
+**将机器学习模型转为 FPGA 固件实现，用于超低延迟推理**
 
-Python 包，将 Keras/PyTorch/ONNX 等开源机器学习框架的模型转换为高层综合（HLS）代码，生成可在 FPGA 上运行的固件实现，面向超低延迟推理。构建后端可切换：支持 Xilinx Vivado HLS、Vitis HLS、Intel HLS、Catapult HLS、Altera HLS IP Gen，通过 backend 参数选择。起源于高能物理（CERN L1 触发系统），也用于量子计算控制、核聚变反馈、卫星低功耗监测、生物医学信号处理等场景。通过 PyPI 安装，提供 profiling 扩展依赖、文档、教程与 FAQ。
+Python 包，用高层综合（HLS）将开源机器学习框架的模型翻译为 FPGA 上的固件实现，面向超低延迟推理场景。转换时可配置 backend 参数，默认使用 AMD Vitis HLS，另支持 Catapult HLS、Altera HLS IP Gen 及已弃用的 Vivado HLS；支持 Keras 3 模型（需额外安装依赖与 JAX/TensorFlow/PyTorch 后端之一），并提供 profiling 额外依赖。起源于高能物理领域（如 CERN LHC 一级触发系统），文档与教程在独立站点提供，通过 PyPI 安装，引用条款要求同时引用相应论文。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Python 包，将 Keras/PyTorch/ONNX 等开源机器学习框架的模型转换�
 
 ## 能力要点
 
-- 将开源 ML 框架模型翻译为可综合的 HLS 固件实现
-- 支持 Vivado HLS、Vitis HLS、Intel HLS、Catapult HLS、Altera HLS 多种后端
-- 面向 FPGA 超低延迟推理设计
-- 提供 profiling 扩展依赖与在线教程
+- 将开源机器学习框架模型翻译为 HLS 固件实现
+- 多后端支持：Vitis HLS（默认）、Catapult HLS、Altera HLS IP Gen、Vivado HLS
+- 可转换 Keras 3 模型，配套 profiling 附加依赖
+- 提供报告读取工具（hls4ml.report.read_vivado_report）
 
 ## 适用场景
 
-- 把训练好的神经网络部署到 FPGA 做超低延迟推理
-- 粒子物理实验中构建 L1 触发系统的推断固件
-- 卫星等低功耗场景的板载环境监测模型部署
-- 生物医学信号（如心律不齐分类）的实时硬件推断
+- 在 FPGA 上部署超低延迟神经网络推理，如粒子物理触发系统
+- 量子计算控制系统与核聚变反馈回路中的实时推理
+- 卫星低功耗环境监测与生物医学信号处理（如心律失常分类）
 
 ## 场景标签
 
@@ -39,21 +38,21 @@ Python 包，将 Keras/PyTorch/ONNX 等开源机器学习框架的模型转换�
 ## 证据(README 行号)
 
 > L9: A package for machine learning inference in FPGAs. We create firmware implementations of machine learning algorithms
-> L44: We will build the project using Xilinx Vivado HLS, which can be downloaded and installed from here. Alongside Vivad
-> L25: pip install hls4ml
+> L11: hls4ml is designed for ultra-low-latency inference on FPGAs. While it has strong roots in high-energy physics appli
+> L48: We will build the project with the default Vitis backend, which uses AMD Vitis HLS. Vitis can be downloaded and ins
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fastmachinelearning/hls4ml 星数(近 23 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2210 --> 2261
-    line [2214, 2217, 2222, 2224, 2225, 2227, 2229, 2230, 2232, 2234, 2236, 2237, 2240, 2241, 2242, 2246, 2247, 2250, 2251, 2253, 2254, 2255, 2257]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2213 --> 2262
+    line [2217, 2222, 2224, 2225, 2227, 2229, 2230, 2232, 2234, 2236, 2237, 2240, 2241, 2242, 2246, 2247, 2250, 2251, 2253, 2254, 2255, 2257, 2258]
 ```
 
-2026-11-24 2,214 → 2026-12-23 2,257（+43）
+2026-11-25 2,217 → 2026-12-24 2,258（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `7492a5c18184` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2e2565da5b07` · [字段定义](../../DATASET.md)*

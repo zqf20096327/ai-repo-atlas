@@ -40,6 +40,18 @@
 > L14: Facial expressions are a universal way for people to communicate. This repository demonstrates several deep learnin
 > L18: Additionally, we apply our FER models to the real world with an on-device, real-time mobile web app.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amilkh/cs230-fer 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
+```
+
+2026-12-23 67 → 2026-12-24 67（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c27af14cb959` · [字段定义](../../DATASET.md)*

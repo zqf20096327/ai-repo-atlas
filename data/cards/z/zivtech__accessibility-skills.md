@@ -1,6 +1,6 @@
 # zivtech/accessibility-skills
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/zivtech/accessibility-skills) · [官网](https://zivtech.github.io/accessibility-skills/) · 组织维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/zivtech/accessibility-skills) · [官网](https://zivtech.github.io/accessibility-skills/) · 组织维护
 
 **面向 Claude Code 的网页无障碍测试与 WCAG 2.2 审计技能集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zivtech/accessibility-skills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 16（+1）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

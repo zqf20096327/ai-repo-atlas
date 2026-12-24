@@ -1,6 +1,6 @@
 # quimorpheus/alphamorph-1.0
 
-⭐ 71 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/quimorpheus/alphamorph-1.0) · [官网](https://alphamorph.si/) · 个人维护
 
 **进化人工脑研究代码库：电路化决策系统+可复现实验**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "quimorpheus/alphamorph-1.0 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
-    y-axis "stars" 70 --> 79
-    line [78, 71]
+    title "quimorpheus/alphamorph-1.0 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1 --> 85
+    line [78, 71, 8]
 ```
 
-2026-12-12 78 → 2026-12-23 71（-7）
+2026-12-12 78 → 2026-12-24 8（-70）
 
 
 ---

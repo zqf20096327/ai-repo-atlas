@@ -1,6 +1,6 @@
 # Evilander/Audrey
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Evilander/Audrey) · [官网](https://www.npmjs.com/package/audrey) · 个人维护
+⭐ 26 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Evilander/Audrey) · [官网](https://www.npmjs.com/package/audrey) · 个人维护
 
 **为 Claude Code/Codex 提供 Agent 持久记忆与动作检查的引擎**
 
@@ -47,12 +47,12 @@ Audrey 以 npm 包形式为 Codex 与 Claude Code 安装 hooks，形成本地记
 ```mermaid
 xychart-beta
     title "Evilander/Audrey 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 26（+0）
 
 
 ---

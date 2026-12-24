@@ -1,6 +1,6 @@
 # vntrevx/Cataly
 
-⭐ 43 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
+⭐ 43 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
 
 **通过 Discord/Telegram/Slack 远程操作本机 OMP 编码代理的桥接程序**
 
@@ -40,6 +40,18 @@ Cataly 是一个本地运行的 hub 进程，把用户自己的 OMP（编码代�
 > L7:  Cataly is one small program that puts your own OMP on
 > L79: 2. **Your OMP does the work.** Cataly answers through one long-running OMP session.
 > L43: - **OMP as it ships.** Cataly runs stock OMP with no patches, so OMP updates reach
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vntrevx/Cataly 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-23 43 → 2026-12-24 43（+0）
 
 
 ---

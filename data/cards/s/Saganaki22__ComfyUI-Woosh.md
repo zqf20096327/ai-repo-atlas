@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-Woosh
 
-⭐ 138 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/Saganaki22/ComfyUI-Woosh) · [官网](https://huggingface.co/drbaph/Woosh) · 个人维护 · 中文 README
+⭐ 139 · Python · MIT · 推送 2026-05-07 · [GitHub](https://github.com/Saganaki22/ComfyUI-Woosh) · [官网](https://huggingface.co/drbaph/Woosh) · 个人维护 · 中文 README
 
 **ComfyUI 音效生成节点：用 Woosh 模型做文本/视频转音频**
 
@@ -46,12 +46,12 @@ ComfyUI 自定义节点集，封装 Sony AI 的 Woosh 音效基础模型，提�
 ```mermaid
 xychart-beta
     title "Saganaki22/ComfyUI-Woosh 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 136 --> 139
-    line [137, 138, 138]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 136 --> 140
+    line [137, 138, 139]
 ```
 
-2026-11-24 137 → 2026-12-23 138（+1）
+2026-11-25 137 → 2026-12-24 139（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Loophole-LLC/lebron-james-is-president
 
-⭐ 14 · HTML · 推送 2026-09-19 · [GitHub](https://github.com/Loophole-LLC/lebron-james-is-president) · [官网](https://loophole.company) · 个人维护
+⭐ 15 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/Loophole-LLC/lebron-james-is-president) · [官网](https://loophole.company) · 个人维护
 
 **对生产环境 LLM 的对话重定框社会压力攻击研究报告与记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Loophole-LLC/lebron-james-is-president 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

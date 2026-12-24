@@ -1,6 +1,6 @@
 # Nekodificador/ComfyUI-NKD-Reroutes
 
-⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Nekodificador/ComfyUI-NKD-Reroutes) · 个人维护
+⭐ 18 · JavaScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Nekodificador/ComfyUI-NKD-Reroutes) · 个人维护
 
 **ComfyUI 连线样式与节点吸附整理扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nekodificador/ComfyUI-NKD-Reroutes 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-24"]
     y-axis "stars" 14 --> 19
     line [15, 16, 18, 18]
 ```
 
-2026-11-24 15 → 2026-12-23 18（+3）
+2026-11-25 15 → 2026-12-24 18（+3）
 
 
 ---

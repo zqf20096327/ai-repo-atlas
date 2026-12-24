@@ -1,6 +1,6 @@
 # jama1017/MoVer
 
-⭐ 43 · Python · Apache-2.0 · 推送 2026-10-23 · [GitHub](https://github.com/jama1017/MoVer) · [官网](https://mover-dsl.github.io/) · 个人维护
+⭐ 43 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jama1017/MoVer) · [官网](https://mover-dsl.github.io/) · 个人维护
 
 **面向动效动画的一阶逻辑验证 DSL 及 LLM 生成管线**
 
@@ -45,12 +45,12 @@ SIGGRAPH 2025 论文 MoVer 的官方实现：提供基于一阶逻辑的领域�
 ```mermaid
 xychart-beta
     title "jama1017/MoVer 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 41 --> 44
     line [42, 43, 43]
 ```
 
-2026-11-24 42 → 2026-12-23 43（+1）
+2026-11-25 42 → 2026-12-24 43（+1）
 
 
 ---

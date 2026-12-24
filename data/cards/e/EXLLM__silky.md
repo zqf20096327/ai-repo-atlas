@@ -1,6 +1,6 @@
 # EXLLM/silky
 
-⭐ 14 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/EXLLM/silky) · 个人维护 · 中文 README
+⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/EXLLM/silky) · 个人维护 · 中文 README
 
 **Rust + wgpu 打造的物理动效 AI 对话客户端（五平台）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EXLLM/silky 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 2 --> 15
-    line [3, 13, 14, 14]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 2 --> 17
+    line [3, 13, 14, 16]
 ```
 
-2026-12-13 3 → 2026-12-23 14（+11）
+2026-12-13 3 → 2026-12-24 16（+13）
 
 
 ---

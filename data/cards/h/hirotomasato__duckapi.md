@@ -1,6 +1,6 @@
 # hirotomasato/duckapi
 
-⭐ 51 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/hirotomasato/duckapi) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/hirotomasato/duckapi) · 个人维护
 
 **把 Duck.ai 网页封装成 OpenAI/Anthropic 兼容 API 的自托管代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hirotomasato/duckapi 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-17", "2026-12-24"]
     y-axis "stars" 46 --> 52
-    line [47, 48, 49, 50, 49, 50, 51, 51]
+    line [47, 48, 49, 50, 49, 50, 51, 50]
 ```
 
-2026-11-24 47 → 2026-12-23 51（+4）
+2026-11-25 47 → 2026-12-24 50（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ian-Tharp/CORE
 
-⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Ian-Tharp/CORE) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ian-Tharp/CORE) · 个人维护
 
 **自托管多智能体编排平台：认知流水线与桌面 UI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ian-Tharp/CORE 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 17（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HedayatFarahi/customs
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/HedayatFarahi/customs) · [官网](https://hedayatfarahi.github.io/customs/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/HedayatFarahi/customs) · [官网](https://hedayatfarahi.github.io/customs/) · 个人维护
 
 **拦截 AI Agent 网页搜索中夹带猜测值的本地检查工具**
 
@@ -39,6 +39,18 @@
 
 > L3: **customs catches guesses in your AI agent's web searches.**
 > L187: It checks web search, web fetch and MCP search tools (Exa, Tavily, Perplexity, Brave, Kagi).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HedayatFarahi/customs 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

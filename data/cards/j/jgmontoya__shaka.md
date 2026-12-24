@@ -1,6 +1,6 @@
 # jgmontoya/shaka
 
-⭐ 29 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jgmontoya/shaka) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jgmontoya/shaka) · 个人维护
 
 **给 AI 编码助手提供共享上下文、记忆与安全钩子的本地框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jgmontoya/shaka 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-24 28 → 2026-12-23 29（+1）
+2026-11-25 28 → 2026-12-24 29（+1）
 
 
 ---

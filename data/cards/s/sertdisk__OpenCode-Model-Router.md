@@ -1,6 +1,6 @@
 # sertdisk/OpenCode-Model-Router
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sertdisk/OpenCode-Model-Router) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sertdisk/OpenCode-Model-Router) · 个人维护
 
 **OpenCode 插件：为每个 agent 配置三级模型回退链与本地 Web UI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sertdisk/OpenCode-Model-Router 星数(近 4 点)"
-    x-axis ["2026-10-22", "2026-11-20", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 3 --> 13
-    line [4, 5, 11, 12]
+    title "sertdisk/OpenCode-Model-Router 星数(近 5 点)"
+    x-axis ["2026-10-23", "2026-11-20", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 14
+    line [4, 5, 11, 12, 13]
 ```
 
-2026-10-22 4 → 2026-12-23 12（+8）
+2026-10-23 4 → 2026-12-24 13（+9）
 
 
 ---

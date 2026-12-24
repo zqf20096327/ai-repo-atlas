@@ -1,6 +1,6 @@
 # Scanf-s/agent-rangers
 
-⭐ 4 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Scanf-s/agent-rangers) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Scanf-s/agent-rangers) · 个人维护
 
 **给单人开发者的配额感知多 agent 团队编排工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Scanf-s/agent-rangers 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-23 4（+0）
+2026-12-21 4 → 2026-12-24 4（+0）
 
 
 ---

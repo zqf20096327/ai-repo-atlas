@@ -1,6 +1,6 @@
 # NUS-Program-Verification/AutoRocq
 
-⭐ 40 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/NUS-Program-Verification/AutoRocq) · 组织维护
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/NUS-Program-Verification/AutoRocq) · 组织维护
 
 **LLM 驱动的 Rocq 定理证明 agent，用于程序验证**
 
@@ -45,12 +45,12 @@ AutoRocq 是运行于 Rocq（原 Coq）9.0.0 之上的 agent 定理证明器：L
 ```mermaid
 xychart-beta
     title "NUS-Program-Verification/AutoRocq 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-24 40 → 2026-12-23 40（+0）
+2026-11-25 40 → 2026-12-24 40（+0）
 
 
 ---

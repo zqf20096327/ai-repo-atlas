@@ -1,6 +1,6 @@
 # alexhawat/mergeCraft
 
-⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexhawat/mergeCraft) · [官网](https://github.com/alexhawat/mergeCraft#-get-started-in-3-steps) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexhawat/mergeCraft) · [官网](https://github.com/alexhawat/mergeCraft#-get-started-in-3-steps) · 个人维护
 
 **BYOK 自托管的 AI 代码审查引擎，以 GitHub Action 运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "alexhawat/mergeCraft 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-19", "2026-12-24"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

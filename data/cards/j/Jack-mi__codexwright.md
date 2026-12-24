@@ -1,6 +1,6 @@
 # Jack-mi/codexwright
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Jack-mi/codexwright) · [官网](https://jack-mi.github.io/codexwright/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Codex SDK 构建与验证 agentic 工作流的构建期服务**
 
@@ -11,7 +11,7 @@ codexwright 是面向 Codex SDK 的构建期架构与构造服务，由 Agent Sk
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

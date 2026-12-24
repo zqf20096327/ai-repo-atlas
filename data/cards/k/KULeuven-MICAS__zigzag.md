@@ -1,6 +1,6 @@
 # KULeuven-MICAS/zigzag
 
-⭐ 212 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KULeuven-MICAS/zigzag) · [官网](https://kuleuven-micas.github.io/zigzag/) · 组织维护
+⭐ 213 · C++ · MIT · 推送 2026-12-07 · [GitHub](https://github.com/KULeuven-MICAS/zigzag) · [官网](https://kuleuven-micas.github.io/zigzag/) · 组织维护
 
 **面向 DL 加速器的架构-映射设计空间探索框架**
 
@@ -45,12 +45,12 @@ ZigZag 是一个用于深度学习加速器的硬件架构与映射设计空间�
 ```mermaid
 xychart-beta
     title "KULeuven-MICAS/zigzag 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 210 --> 213
-    line [211, 212, 212]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 210 --> 214
+    line [211, 212, 213]
 ```
 
-2026-11-24 211 → 2026-12-23 212（+1）
+2026-11-25 211 → 2026-12-24 213（+2）
 
 
 ---

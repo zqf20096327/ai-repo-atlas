@@ -46,12 +46,12 @@ CSLE（Cyber Security Learning Environment）是用于在网络安全控制问�
 ```mermaid
 xychart-beta
     title "Kim-Hammar/csle 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 161 --> 163
     line [162, 162]
 ```
 
-2026-11-24 162 → 2026-12-23 162（+0）
+2026-11-25 162 → 2026-12-24 162（+0）
 
 
 ---

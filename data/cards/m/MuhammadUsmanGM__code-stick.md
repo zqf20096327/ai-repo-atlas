@@ -1,6 +1,6 @@
 # MuhammadUsmanGM/code-stick
 
-⭐ 66 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MuhammadUsmanGM/code-stick) · [官网](https://www.npmjs.com/package/code-stick) · 个人维护
+⭐ 66 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MuhammadUsmanGM/code-stick) · [官网](https://www.npmjs.com/package/code-stick) · 个人维护
 
 **把离线 AI 编程代理装进 U 盘，即插即用**
 
@@ -45,12 +45,12 @@ code-stick 是一个打包工具：把 opencode（终端编程代理）与 Ollam
 ```mermaid
 xychart-beta
     title "MuhammadUsmanGM/code-stick 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
     y-axis "stars" 64 --> 67
     line [65, 66, 66]
 ```
 
-2026-11-24 65 → 2026-12-23 66（+1）
+2026-11-25 65 → 2026-12-24 66（+1）
 
 
 ---

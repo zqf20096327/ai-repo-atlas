@@ -1,6 +1,6 @@
 # Jerrie425/xiaohui
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Jerrie425/xiaohui) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Jerrie425/xiaohui) · 个人维护 · 中文 README
 
 **Apple 芯片 Mac 上的微信 AI 自动回复助手**
 
@@ -39,6 +39,18 @@
 
 > L3:  Apple 芯片 Mac 上的微信 AI 助手。帮你起草回复，也能在指定的单聊和群聊中自动回复文字或语音。
 > L25: 也可以用自己的录音或已获授权的音色。小回通过 MLX 在本机运行 VoxCPM2，录音不会上传。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jerrie425/xiaohui 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-23 5 → 2026-12-24 6（+1）
 
 
 ---

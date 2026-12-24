@@ -1,6 +1,6 @@
 # Rinzii/ccmath
 
-⭐ 104 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
+⭐ 104 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Rinzii/ccmath) · [官网](https://ccmath.readthedocs.io/) · 个人维护
 
 **给 C++ 开发者的 constexpr 编译期数学库**
 
@@ -44,13 +44,13 @@ CCMath 是一个 header-only 的 constexpr C++ 数学库，定位为标准库 <c
 
 ```mermaid
 xychart-beta
-    title "Rinzii/ccmath 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "Rinzii/ccmath 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 101 --> 105
-    line [102, 104]
+    line [102, 104, 104]
 ```
 
-2026-12-21 102 → 2026-12-23 104（+2）
+2026-12-21 102 → 2026-12-24 104（+2）
 
 
 ---

@@ -44,13 +44,13 @@ Python 库，在数据送入 LLM 前用可插拔检测器（regex、NER、LLM、
 
 ```mermaid
 xychart-beta
-    title "Athroniaeth/piighost 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-23"]
-    y-axis "stars" 20 --> 24
-    line [21, 22, 23, 23]
+    title "Athroniaeth/piighost 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [22, 23, 23]
 ```
 
-2026-11-24 21 → 2026-12-23 23（+2）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

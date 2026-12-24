@@ -1,6 +1,6 @@
 # muammar-yacoob/GMail-Manager-MCP
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/muammar-yacoob/GMail-Manager-MCP) · [官网](https://www.npmjs.com/package/@spark-apps/gmail-manager-mcp) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/muammar-yacoob/GMail-Manager-MCP) · [官网](https://www.npmjs.com/package/@spark-apps/gmail-manager-mcp) · 个人维护
 
 **让 Claude 管理邮箱的 MCP 服务器：批量清理/归档/退订**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "muammar-yacoob/GMail-Manager-MCP 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-23 10（+0）
+2026-12-03 10 → 2026-12-24 10（+0）
 
 
 ---

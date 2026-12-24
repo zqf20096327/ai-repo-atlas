@@ -1,6 +1,6 @@
 # RedBeret/awesome-ollama-models
 
-⭐ 24 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/RedBeret/awesome-ollama-models) · 组织维护
+⭐ 23 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/RedBeret/awesome-ollama-models) · 组织维护
 
 **Ollama 本地/云端模型策展清单：含定价、选型建议与目录校验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RedBeret/awesome-ollama-models 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 22 --> 25
+    line [24, 23]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 23（-1）
 
 
 ---

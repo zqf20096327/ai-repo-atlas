@@ -45,12 +45,12 @@ pycht 读取输入图片，用 Scikit-Learn 的 K-Means 对像素按颜色聚类
 ```mermaid
 xychart-beta
     title "tlentali/pycht 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-24 26 → 2026-12-23 26（+0）
+2026-11-25 26 → 2026-12-24 26（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bytedance/axion1_0
 
-⭐ 108 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/bytedance/axion1_0) · [官网](https://axion1-0.github.io) · 组织维护 · 中文 README
+⭐ 109 · Python · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/bytedance/axion1_0) · [官网](https://axion1-0.github.io) · 组织维护 · 中文 README
 
 **开源 agent 基础模型及完整训练配方（2 SFT+RL）**
 
@@ -46,12 +46,12 @@ Axion 1.0 发布 35B/122B 两档开源 agent 基础模型（基于 Qwen MoE 底�
 ```mermaid
 xychart-beta
     title "bytedance/axion1_0 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 102 --> 109
-    line [103, 104, 106, 107, 108]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-16", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 103 --> 110
+    line [104, 106, 107, 108, 109]
 ```
 
-2026-11-24 103 → 2026-12-23 108（+5）
+2026-11-25 104 → 2026-12-24 109（+5）
 
 
 ---

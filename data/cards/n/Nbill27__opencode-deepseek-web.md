@@ -46,12 +46,12 @@ Python 编写的本地中继：从专用 Firefox 配置提取 chat.deepseek.com 
 ```mermaid
 xychart-beta
     title "Nbill27/opencode-deepseek-web 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

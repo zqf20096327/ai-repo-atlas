@@ -1,6 +1,6 @@
 # MohamedAbdallah-14/prompt-to-asset
 
-⭐ 25 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [官网](https://www.npmjs.com/package/prompt-to-asset) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MohamedAbdallah-14/prompt-to-asset) · [官网](https://www.npmjs.com/package/prompt-to-asset) · 个人维护
 
 **给开发者的免费图像资产生成 MCP server + CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MohamedAbdallah-14/prompt-to-asset 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-24 25 → 2026-12-23 25（+0）
+2026-11-25 25 → 2026-12-24 26（+1）
 
 
 ---

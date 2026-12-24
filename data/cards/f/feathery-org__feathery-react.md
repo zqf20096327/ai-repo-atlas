@@ -1,6 +1,6 @@
 # feathery-org/feathery-react
 
-⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/feathery-org/feathery-react) · [官网](https://feathery.io) · 组织维护
+⭐ 33 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/feathery-org/feathery-react) · [官网](https://feathery.io) · 组织维护
 
 **在 React 应用中嵌入与扩展 Feathery 表单的客户端库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "feathery-org/feathery-react 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-19 33 → 2026-12-23 33（+0）
+2026-12-19 33 → 2026-12-24 33（+0）
 
 
 ---

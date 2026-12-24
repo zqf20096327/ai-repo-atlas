@@ -1,6 +1,6 @@
 # PinWright/pinwright-ue
 
-⭐ 21 · C++ · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PinWright/pinwright-ue) · [官网](https://pinwright.com) · 组织维护
+⭐ 21 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PinWright/pinwright-ue) · [官网](https://pinwright.com) · 组织维护
 
 **MCP 服务器让 AI 助手操作 Unreal Editor**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "PinWright/pinwright-ue 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-24"]
     y-axis "stars" 14 --> 22
     line [15, 16, 17, 19, 20, 21, 21]
 ```
 
-2026-11-24 15 → 2026-12-23 21（+6）
+2026-11-25 15 → 2026-12-24 21（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # jeiel85/caduceus-android
 
-⭐ 4 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jeiel85/caduceus-android) · [官网](https://jeiel85.github.io/caduceus-android/) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jeiel85/caduceus-android) · [官网](https://jeiel85.github.io/caduceus-android/) · 个人维护
 
 **自托管 Hermes Agent 的非官方 Android 移动控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jeiel85/caduceus-android 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-13", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-09 3 → 2026-12-23 4（+1）
+2026-12-09 3 → 2026-12-24 3（+0）
 
 
 ---

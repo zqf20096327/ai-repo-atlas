@@ -1,6 +1,6 @@
 # VictorButoi/FleXray
 
-⭐ 124 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/VictorButoi/FleXray) · [官网](https://flexray.csail.mit.edu/) · 组织维护
+⭐ 125 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/VictorButoi/FleXray) · [官网](https://flexray.csail.mit.edu/) · 组织维护
 
 **给医生和研究者：对任意X光图像做全身解剖结构分割**
 
@@ -46,12 +46,12 @@ FleXray 是命令行工具与 Python 包（pip 包 flexray，导入为 fxr），
 ```mermaid
 xychart-beta
     title "VictorButoi/FleXray 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 117 --> 125
-    line [118, 119, 120, 121, 122, 121, 122, 124, 124]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 117 --> 126
+    line [118, 119, 120, 121, 122, 121, 122, 124, 125]
 ```
 
-2026-11-24 118 → 2026-12-23 124（+6）
+2026-11-25 118 → 2026-12-24 125（+7）
 
 
 ---

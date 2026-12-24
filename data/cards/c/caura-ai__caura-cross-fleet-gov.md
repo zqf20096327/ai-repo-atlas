@@ -1,6 +1,6 @@
 # caura-ai/caura-cross-fleet-gov
 
-⭐ 80 · PowerShell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/caura-ai/caura-cross-fleet-gov) · 组织维护
+⭐ 79 · PowerShell · MIT · 推送 2026-09-14 · [GitHub](https://github.com/caura-ai/caura-cross-fleet-gov) · 组织维护
 
 **多智能体共享记忆的舰队级隔离治理演示（MemClaw+OpenClaw）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caura-ai/caura-cross-fleet-gov 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-24"]
     y-axis "stars" 72 --> 82
-    line [74, 73, 75, 78, 80, 81, 80, 80]
+    line [74, 73, 75, 78, 80, 81, 80, 79]
 ```
 
-2026-11-24 74 → 2026-12-23 80（+6）
+2026-11-25 74 → 2026-12-24 79（+5）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CacinieP/TeXada-Studio-with-agentskills 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 53 --> 62
-    line [54, 61, 56, 55, 55]
+    title "CacinieP/TeXada-Studio-with-agentskills 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 54 --> 62
+    line [61, 56, 55, 55]
 ```
 
-2026-11-24 54 → 2026-12-23 55（+1）
+2026-11-25 61 → 2026-12-24 55（-6）
 
 
 ---

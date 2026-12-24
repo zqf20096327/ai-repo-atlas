@@ -1,6 +1,6 @@
 # pmady/keda-gpu-scaler
 
-⭐ 138 · Go · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/pmady/keda-gpu-scaler) · [官网](https://keda-gpu-scaler.readthedocs.io/en/latest/) · 个人维护
+⭐ 138 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pmady/keda-gpu-scaler) · [官网](https://keda-gpu-scaler.readthedocs.io/en/latest/) · 个人维护
 
 **KEDA 外部 gRPC 缩放器：用 NVML 原生 GPU 指标自动伸缩 K8s 推理负载**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pmady/keda-gpu-scaler 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-24"]
     y-axis "stars" 135 --> 139
     line [136, 137, 136, 137, 138, 138]
 ```
 
-2026-11-24 136 → 2026-12-23 138（+2）
+2026-11-25 136 → 2026-12-24 138（+2）
 
 
 ---

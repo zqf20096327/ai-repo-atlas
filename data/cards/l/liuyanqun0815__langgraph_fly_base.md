@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liuyanqun0815/langgraph_fly_base 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    title "liuyanqun0815/langgraph_fly_base 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-11-24 44 → 2026-12-23 46（+2）
+2026-11-25 45 → 2026-12-24 46（+1）
 
 
 ---

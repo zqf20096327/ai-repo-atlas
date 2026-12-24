@@ -1,6 +1,6 @@
 # Coff0xc/Github-API-scan
 
-⭐ 95 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Coff0xc/Github-API-scan) · 个人维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Coff0xc/Github-API-scan) · 个人维护 · 中文 README
 
 **扫描 GitHub/本地 git 仓库中泄露的 AI API 密钥并验证有效性**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Coff0xc/Github-API-scan 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 86 --> 96
-    line [87, 89, 91, 92, 93, 94, 95]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 88 --> 96
+    line [89, 91, 92, 93, 94, 95, 95]
 ```
 
-2026-11-24 87 → 2026-12-23 95（+8）
+2026-11-25 89 → 2026-12-24 95（+6）
 
 
 ---

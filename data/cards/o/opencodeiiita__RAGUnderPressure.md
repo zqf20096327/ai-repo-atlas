@@ -1,6 +1,6 @@
 # opencodeiiita/RAGUnderPressure
 
-⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/opencodeiiita/RAGUnderPressure) · 组织维护
+⭐ 3 · Python · 推送 2026-12-23 · [GitHub](https://github.com/opencodeiiita/RAGUnderPressure) · 组织维护
 
 **教学项目：基于 NCERT 生物教材构建并评估 RAG 检索**
 
@@ -45,13 +45,13 @@ IIIT Allahabad GeekHaven OpenCode 面向初学者的 RAG 实践项目：参与�
 
 ```mermaid
 xychart-beta
-    title "opencodeiiita/RAGUnderPressure 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-23"]
+    title "opencodeiiita/RAGUnderPressure 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-12-17 3 → 2026-12-23 3（+0）
+2026-12-17 3 → 2026-12-24 3（+0）
 
 
 ---

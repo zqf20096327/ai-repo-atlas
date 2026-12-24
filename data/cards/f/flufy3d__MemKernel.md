@@ -1,6 +1,6 @@
 # flufy3d/MemKernel
 
-⭐ 54 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/4ENut2K-vUY) · 个人维护 · 中文 README
+⭐ 207 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
 
 **为 LLM 智能体提供定长字节预算的记忆管理内核**
 
@@ -40,6 +40,18 @@
 > L3: **Memory as an operating system.** Fixed-byte memory for frontier LLM agents.
 > L21: **So we stopped patching the model — and gave it an operating system.** **MemKernel** treats agent memory like an *
 > L28: - **Native Windows + Linux First-Class C++ Core (`memkernel.dll` / `libmemkernel.so`) + `llama.cpp` Inference**:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "flufy3d/MemKernel 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 39 --> 222
+    line [54, 207]
+```
+
+2026-12-23 54 → 2026-12-24 207（+153）
 
 
 ---

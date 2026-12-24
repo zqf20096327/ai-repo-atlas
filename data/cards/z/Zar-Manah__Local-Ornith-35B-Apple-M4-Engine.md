@@ -41,6 +41,18 @@
 > L10: A ~16.5 GB 35B Mixture-of-Experts model (`1.62 GB` hot backbone + `14.91 GB` sparse experts across 256 experts, top
 > L110: * `--server --port <N>`: OpenAI `/v1/chat/completions` and `/v1/completions` HTTP/SSE server (`--separate-reasonin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Zar-Manah/Local-Ornith-35B-Apple-M4-Engine 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a6d6e6a6b2c5` · [字段定义](../../DATASET.md)*

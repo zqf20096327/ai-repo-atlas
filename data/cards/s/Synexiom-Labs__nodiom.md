@@ -41,6 +41,18 @@ Nodiom 把 Markdown 解析为树（标题为分支，列表/段落/表格/代码
 > L161: nodiom-mcp exposes these operations as MCP tools (`nodiom_tree`, `nodiom_read`, `nodiom_read_list`, `nodiom_query`
 > L17: |**The library** (this repo)|Structural read/write for Markdown in Node.js, on files or strings|`npm install @synex
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Synexiom-Labs/nodiom 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3be9da560667` · [字段定义](../../DATASET.md)*

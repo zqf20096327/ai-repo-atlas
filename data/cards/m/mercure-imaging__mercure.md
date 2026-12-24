@@ -1,6 +1,6 @@
 # mercure-imaging/mercure
 
-⭐ 106 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mercure-imaging/mercure) · [官网](https://mercure-imaging.org) · 组织维护
+⭐ 107 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/mercure-imaging/mercure) · [官网](https://mercure-imaging.org) · 组织维护
 
 **医学影像科用的 DICOM 路由与处理编排系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mercure-imaging/mercure 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 105 --> 108
+    line [106, 107]
 ```
 
-2026-11-24 106 → 2026-12-23 106（+0）
+2026-11-25 106 → 2026-12-24 107（+1）
 
 
 ---

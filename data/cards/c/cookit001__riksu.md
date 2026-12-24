@@ -1,6 +1,6 @@
 # cookit001/riksu
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cookit001/riksu) · [官网](https://cookit001.github.io/riksu/) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/cookit001/riksu) · [官网](https://cookit001.github.io/riksu/) · 个人维护
 
 **给 AI agent 编写者做的编译期安全语言与运行时**
 
@@ -45,13 +45,13 @@ Riksu 是面向自主 AI agent 的静态检查型编程语言与编译器：用�
 
 ```mermaid
 xychart-beta
-    title "cookit001/riksu 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "cookit001/riksu 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-21 4 → 2026-12-23 5（+1）
+2026-12-21 4 → 2026-12-24 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Haruno19/kuri
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/Haruno19/kuri) · 个人维护
+⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Haruno19/kuri) · 个人维护
 
 **macOS 原生本地优先 LLM 客户端：对话、思考并在沙盒中执行操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Haruno19/kuri 星数(近 2 点)"
-    x-axis ["2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-27", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-27 3 → 2026-12-23 3（+0）
+2026-11-27 3 → 2026-12-24 3（+0）
 
 
 ---

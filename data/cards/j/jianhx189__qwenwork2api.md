@@ -1,6 +1,6 @@
 # jianhx189/qwenwork2api
 
-⭐ 11 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-11-20 · [GitHub](https://github.com/jianhx189/qwenwork2api) · 个人维护 · 中文 README
 
 **把千问办公积分转为 OpenAI 兼容 API 的自托管网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jianhx189/qwenwork2api 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 6 --> 12
-    line [7, 8, 9, 10, 11, 11]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 6 --> 13
+    line [7, 8, 9, 10, 11, 12]
 ```
 
-2026-11-24 7 → 2026-12-23 11（+4）
+2026-11-25 7 → 2026-12-24 12（+5）
 
 
 ---

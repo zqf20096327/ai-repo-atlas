@@ -1,6 +1,6 @@
 # SnowWarri0r/laicai
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/SnowWarri0r/laicai) · 个人维护 · 中文 README
+⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SnowWarri0r/laicai) · 个人维护 · 中文 README
 
 **本地运行的个人资产看板与市场分析工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SnowWarri0r/laicai 星数(近 6 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 67 --> 74
     line [68, 69, 70, 71, 73, 73]
 ```
 
-2026-12-12 68 → 2026-12-23 73（+5）
+2026-12-12 68 → 2026-12-24 73（+5）
 
 
 ---

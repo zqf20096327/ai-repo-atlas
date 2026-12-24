@@ -1,6 +1,6 @@
 # Pixfanthav/Metheus
 
-⭐ 62 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护 · 中文 README
+⭐ 67 · Kotlin · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护 · 中文 README
 
 **在骁龙/天玑/部分 Galaxy NPU 上离线生成图像与音乐的 Android 应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Pixfanthav/Metheus 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 36 --> 64
-    line [38, 39, 41, 49, 56, 62]
+    title "Pixfanthav/Metheus 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 36 --> 69
+    line [38, 39, 41, 49, 56, 62, 67]
 ```
 
-2026-12-18 38 → 2026-12-23 62（+24）
+2026-12-18 38 → 2026-12-24 67（+29）
 
 
 ---

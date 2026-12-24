@@ -1,6 +1,6 @@
 # GianlucaBave/murmury
 
-⭐ 39 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
+⭐ 42 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
 **会议通话中隐藏于屏幕共享、基于自有文档实时生成答案的桌面助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GianlucaBave/murmury 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 29 --> 40
-    line [30, 31, 33, 34, 36, 37, 39, 39]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 29 --> 43
+    line [30, 31, 33, 34, 36, 37, 39, 42]
 ```
 
-2026-11-24 30 → 2026-12-23 39（+9）
+2026-11-25 30 → 2026-12-24 42（+12）
 
 
 ---

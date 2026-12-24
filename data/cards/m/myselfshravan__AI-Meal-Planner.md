@@ -1,6 +1,6 @@
 # myselfshravan/AI-Meal-Planner
 
-⭐ 58 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/myselfshravan/AI-Meal-Planner) · [官网](https://ai-meal-planner.streamlit.app) · 个人维护
+⭐ 58 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/myselfshravan/AI-Meal-Planner) · [官网](https://ai-meal-planner.streamlit.app) · 个人维护
 
 **按个人热量需求生成个性化三餐计划的 AI 应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "myselfshravan/AI-Meal-Planner 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-21 58 → 2026-12-23 58（+0）
+2026-12-21 58 → 2026-12-24 58（+0）
 
 
 ---

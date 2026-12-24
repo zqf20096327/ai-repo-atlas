@@ -41,6 +41,18 @@
 > L48: |Composer with model, permission and effort selectors|The composer carries four selectors: **engine** (Claude, a lo
 > L151: Claude Code's (user and local scope in `~/.claude.json`, a project's `.mcp.json`) and edits it through
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gonni/bridge 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-23 6 → 2026-12-24 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ca8d21eaac60` · [字段定义](../../DATASET.md)*

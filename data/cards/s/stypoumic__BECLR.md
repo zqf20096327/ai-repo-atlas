@@ -1,6 +1,6 @@
 # stypoumic/BECLR
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/stypoumic/BECLR) · [官网](https://stypoumic.github.io/BECLR/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-05-25 · [GitHub](https://github.com/stypoumic/BECLR) · [官网](https://stypoumic.github.io/BECLR/) · 个人维护
 
 **ICLR 2024 论文 BECLR 官方代码：无监督小样本学习训练与评测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "stypoumic/BECLR 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 17（+1）
 
 
 ---

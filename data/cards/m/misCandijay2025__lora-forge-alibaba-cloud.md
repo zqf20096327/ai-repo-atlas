@@ -1,6 +1,6 @@
 # misCandijay2025/lora-forge-alibaba-cloud
 
-⭐ 57 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/misCandijay2025/lora-forge-alibaba-cloud) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/misCandijay2025/lora-forge-alibaba-cloud) · 个人维护
 
 **LoRA 训练容器的自动化构建与阿里云镜像推送流水线**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "misCandijay2025/lora-forge-alibaba-cloud 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-24 57 → 2026-12-23 57（+0）
+2026-11-25 57 → 2026-12-24 57（+0）
 
 
 ---

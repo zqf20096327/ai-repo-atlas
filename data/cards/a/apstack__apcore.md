@@ -1,6 +1,6 @@
 # apstack/apcore
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
+⭐ 48 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apstack/apcore) · [官网](https://www.apstack.org/products/apcore/) · 组织维护
 
 **AI 可感知的跨语言模块治理标准库**
 
@@ -45,13 +45,13 @@ apcore 是可嵌入的跨语言标准库，为应用能力提供 schema 强制�
 
 ```mermaid
 xychart-beta
-    title "apstack/apcore 星数(近 9 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 24 --> 49
-    line [26, 34, 38, 42, 40, 39, 42, 45, 47]
+    title "apstack/apcore 星数(近 10 点)"
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 24 --> 50
+    line [26, 34, 38, 42, 40, 39, 42, 45, 47, 48]
 ```
 
-2026-12-02 26 → 2026-12-23 47（+21）
+2026-12-02 26 → 2026-12-24 48（+22）
 
 
 ---

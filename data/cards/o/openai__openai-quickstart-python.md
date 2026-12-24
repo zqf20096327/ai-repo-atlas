@@ -1,6 +1,6 @@
 # openai/openai-quickstart-python
 
-⭐ 1,838 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-quickstart-python) · [官网](https://platform.openai.com/docs/quickstart?context=python) · 组织维护
+⭐ 1,839 · MIT · 推送 2026-12-19 · [GitHub](https://github.com/openai/openai-quickstart-python) · [官网](https://platform.openai.com/docs/quickstart?context=python) · 组织维护
 
 **面向开发者的 OpenAI API Python 快速入门示例集**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "openai/openai-quickstart-python 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 1837 --> 1839
-    line [1838, 1838]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 1837 --> 1840
+    line [1838, 1839]
 ```
 
-2026-12-20 1,838 → 2026-12-23 1,838（+0）
+2026-12-20 1,838 → 2026-12-24 1,839（+1）
 
 
 ---

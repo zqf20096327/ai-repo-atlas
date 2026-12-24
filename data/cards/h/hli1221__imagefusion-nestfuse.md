@@ -41,6 +41,18 @@ NestFuse 是 IEEE TIM 2020 论文的官方代码库，实现基于嵌套连接�
 > L1: # NestFuse: An Infrared and Visible Image Fusion Architecture based on Nest Connection and Spatial/Channel Attention
 > L9: Python 3.7
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hli1221/imagefusion-nestfuse 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 95 --> 97
+    line [96, 96]
+```
+
+2026-12-23 96 → 2026-12-24 96（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c24c36a1b859` · [字段定义](../../DATASET.md)*

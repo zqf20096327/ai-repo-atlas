@@ -1,6 +1,6 @@
 # YeamimHossainSajid/CodeMonk
 
-⭐ 70 · Java · 推送 2026-12-18 · [GitHub](https://github.com/YeamimHossainSajid/CodeMonk) · 个人维护
+⭐ 70 · Java · 推送 2026-12-23 · [GitHub](https://github.com/YeamimHossainSajid/CodeMonk) · 个人维护
 
 **帮开发者理解复杂代码库的开源 AI 代码智能平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YeamimHossainSajid/CodeMonk 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-20", "2026-12-24"]
     y-axis "stars" 68 --> 71
     line [70, 69, 70, 70]
 ```
 
-2026-11-24 70 → 2026-12-23 70（+0）
+2026-11-25 70 → 2026-12-24 70（+0）
 
 
 ---

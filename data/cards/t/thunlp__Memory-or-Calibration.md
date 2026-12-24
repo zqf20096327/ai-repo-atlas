@@ -1,6 +1,6 @@
 # thunlp/Memory-or-Calibration
 
-⭐ 7 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/thunlp/Memory-or-Calibration) · 组织维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/thunlp/Memory-or-Calibration) · 组织维护 · 中文 README
 
 **审计上下文压缩器是否真正编码样本自身历史的评测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thunlp/Memory-or-Calibration 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-17", "2026-12-24"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-17 7 → 2026-12-23 7（+0）
+2026-12-17 7 → 2026-12-24 8（+1）
 
 
 ---

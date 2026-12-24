@@ -1,6 +1,6 @@
 # microsoft/argos
 
-⭐ 45 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/argos) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/argos) · 组织维护
 
 **用 LLM agent 自动生成可解释时序异常检测规则的系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/argos 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-24"]
     y-axis "stars" 41 --> 46
     line [42, 43, 44, 45, 45]
 ```
 
-2026-11-24 42 → 2026-12-23 45（+3）
+2026-11-25 42 → 2026-12-24 45（+3）
 
 
 ---

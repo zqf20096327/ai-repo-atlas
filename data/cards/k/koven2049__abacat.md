@@ -1,6 +1,6 @@
 # koven2049/abacat
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/koven2049/abacat) · [官网](https://abacat.koven2049.app) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/koven2049/abacat) · [官网](https://abacat.koven2049.app) · 个人维护 · 中文 README
 
 **本地统计 AI 编码工具 token 用量与成本的仪表盘**
 
@@ -39,6 +39,18 @@ Abacat 从 Codex、Claude Code 等 AI 编码工具本地采集使用记录，聚
 
 > L12: Abacat tracks usage locally from Codex, Claude Code, and other AI coding tools, with one dashboard for all your com
 > L65: Abacat collects usage at startup and every 15 minutes afterward. You can close the terminal. After a restart, run t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "koven2049/abacat 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

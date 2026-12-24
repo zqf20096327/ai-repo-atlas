@@ -1,6 +1,6 @@
 # mkassaf/langgraph-complete-guide
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/mkassaf/langgraph-complete-guide) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/mkassaf/langgraph-complete-guide) · 个人维护
 
 **面向博士生与研究者的 LangGraph 从零到多智能体教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mkassaf/langgraph-complete-guide 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 42 --> 47
-    line [43, 44, 45, 46, 46]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 42 --> 48
+    line [43, 44, 45, 46, 47]
 ```
 
-2026-11-24 43 → 2026-12-23 46（+3）
+2026-11-25 43 → 2026-12-24 47（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # QingYunA/agent-html
 
-⭐ 76 · HTML · 推送 2026-09-29 · [GitHub](https://github.com/QingYunA/agent-html) · [官网](https://agent-html-bice.vercel.app) · 个人维护 · 中文 README
+⭐ 77 · HTML · 推送 2026-09-29 · [GitHub](https://github.com/QingYunA/agent-html) · [官网](https://agent-html-bice.vercel.app) · 个人维护 · 中文 README
 
 **零依赖单文件 HTML 设计系统，作为编码 agent 技能供 LLM 使用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QingYunA/agent-html 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 69 --> 77
-    line [70, 71, 70, 71, 72, 73, 74, 76, 76]
+    title "QingYunA/agent-html 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-17", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 69 --> 78
+    line [71, 70, 71, 72, 73, 74, 76, 77]
 ```
 
-2026-11-24 70 → 2026-12-23 76（+6）
+2026-11-25 71 → 2026-12-24 77（+6）
 
 
 ---

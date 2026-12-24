@@ -1,6 +1,6 @@
 # smy383/claude-api-bridge
 
-⭐ 12 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/smy383/claude-api-bridge) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-03-23 · [GitHub](https://github.com/smy383/claude-api-bridge) · 个人维护
 
 **把 Claude Code 订阅转为 REST API 供远程调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "smy383/claude-api-bridge 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

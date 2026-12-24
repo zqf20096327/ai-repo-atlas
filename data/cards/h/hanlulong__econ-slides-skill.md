@@ -1,6 +1,6 @@
 # hanlulong/econ-slides-skill
 
-⭐ 40 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
 
 **为经济学者将论文转为带计时讲稿的 Beamer 演示文稿**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hanlulong/econ-slides-skill 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 32 --> 41
-    line [33, 35, 36, 37, 38, 40, 40]
+    title "hanlulong/econ-slides-skill 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 34 --> 42
+    line [35, 36, 37, 38, 40, 41]
 ```
 
-2026-11-24 33 → 2026-12-23 40（+7）
+2026-11-25 35 → 2026-12-24 41（+6）
 
 
 ---

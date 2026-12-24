@@ -1,6 +1,6 @@
 # KegangWangCCNU/FacePhys-Demo
 
-⭐ 67 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KegangWangCCNU/FacePhys-Demo) · [官网](https://kegangwangccnu.github.io/FacePhys-Demo/) · 个人维护
+⭐ 68 · JavaScript · NOASSERTION · 推送 2026-11-23 · [GitHub](https://github.com/KegangWangCCNU/FacePhys-Demo) · [官网](https://kegangwangccnu.github.io/FacePhys-Demo/) · 个人维护
 
 **浏览器端摄像头 rPPG 实时心率监测 Web 应用**
 
@@ -46,12 +46,12 @@ FacePhys Demo 是运行于浏览器的远程光电容积描记（rPPG）监测�
 ```mermaid
 xychart-beta
     title "KegangWangCCNU/FacePhys-Demo 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 64 --> 69
+    line [65, 66, 67, 68]
 ```
 
-2026-11-24 65 → 2026-12-23 67（+2）
+2026-11-25 65 → 2026-12-24 68（+3）
 
 
 ---

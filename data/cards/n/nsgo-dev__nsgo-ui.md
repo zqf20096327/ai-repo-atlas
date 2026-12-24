@@ -1,6 +1,6 @@
 # nsgo-dev/nsgo-ui
 
-⭐ 6 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/nsgo-dev/nsgo-ui) · [官网](https://nsgo.dev/ui/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 NSGo 开发者提供无样式 UI 组件与语义 Agent 桥接库**
 
@@ -11,7 +11,7 @@ Vercel UI SDK 的 NSGo 移植版，提供无样式（headless）UI 组件、可�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

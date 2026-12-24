@@ -1,6 +1,6 @@
 # caishi490-pixel/dsh-portable
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/caishi490-pixel/dsh-portable) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-11-30 · [GitHub](https://github.com/caishi490-pixel/dsh-portable) · 个人维护 · 中文 README
 
 **把 DeepSeek Harness 便携化打包进 U 盘的 Windows 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caishi490-pixel/dsh-portable 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-20 3 → 2026-12-23 3（+0）
+2026-12-20 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L73:  pipeline — STT → LLM → TTS → audio out — plus the
 > L162: **Action mode** is the agent operating your software on the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Peekin-AI/aelios-spark 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-23 11 → 2026-12-24 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `96b1bf7cb638` · [字段定义](../../DATASET.md)*

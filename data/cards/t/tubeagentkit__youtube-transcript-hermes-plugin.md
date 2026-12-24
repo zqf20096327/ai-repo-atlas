@@ -1,6 +1,6 @@
 # tubeagentkit/youtube-transcript-hermes-plugin
 
-⭐ 9 · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tubeagentkit/youtube-transcript-hermes-plugin) · [官网](https://getyoutubetranscript.com/youtube-mcp-server) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给 Hermes Agent 接入 YouTube 转录与检索的 MCP 插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

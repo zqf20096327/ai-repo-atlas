@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FutureisinPast/mcp-agent-switchboard 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-20", "2026-12-23"]
+    title "FutureisinPast/mcp-agent-switchboard 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 18 --> 22
-    line [19, 20, 21, 20]
+    line [19, 20, 21, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

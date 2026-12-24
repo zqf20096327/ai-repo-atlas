@@ -1,6 +1,6 @@
 # aduverger/lumiere
 
-⭐ 33 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
+⭐ 37 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
 **面向编程 agent 的终端并排 diff 审阅工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aduverger/lumiere 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 35
-    line [4, 6, 7, 8, 12, 24, 26, 31, 33]
+    title "aduverger/lumiere 星数(近 10 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1 --> 40
+    line [4, 6, 7, 8, 12, 24, 26, 31, 33, 37]
 ```
 
-2026-12-13 4 → 2026-12-23 33（+29）
+2026-12-13 4 → 2026-12-24 37（+33）
 
 
 ---

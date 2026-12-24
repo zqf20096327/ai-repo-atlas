@@ -1,6 +1,6 @@
 # saksham-jain177/agentic-deep-research
 
-⭐ 12 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/saksham-jain177/agentic-deep-research) · [官网](https://deep-research-ai-agent.streamlit.app/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/saksham-jain177/agentic-deep-research) · [官网](https://deep-research-ai-agent.streamlit.app/) · 个人维护
 
 **自动化网络调研并生成结构化报告的双 Agent 系统工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saksham-jain177/agentic-deep-research 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

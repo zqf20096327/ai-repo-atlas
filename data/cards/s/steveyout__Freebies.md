@@ -1,6 +1,6 @@
 # steveyout/Freebies
 
-⭐ 130 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 组织维护
+⭐ 130 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/steveyout/Freebies) · [官网](https://freeebies.site/) · 组织维护
 
 **社区维护的免费网络资源目录：14000+条分类索引**
 
@@ -45,13 +45,13 @@ Freebies 是一个社区共建的免费资源导航目录，收录 14,000+ 条�
 
 ```mermaid
 xychart-beta
-    title "steveyout/Freebies 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-23"]
+    title "steveyout/Freebies 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 122 --> 131
-    line [123, 124, 126, 127, 128, 129, 130]
+    line [123, 124, 126, 127, 128, 129, 130, 130]
 ```
 
-2026-11-24 123 → 2026-12-23 130（+7）
+2026-11-25 123 → 2026-12-24 130（+7）
 
 
 ---

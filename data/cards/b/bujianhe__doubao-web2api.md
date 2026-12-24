@@ -41,6 +41,18 @@
 > L3: **把豆包网页版变成你的本地 API：图片、视频、首尾帧、号池、并发、去水印，全部走网页免费额度。**
 > L16: |🌐 **网页 → HTTP / CLI**|OpenAI 兼容生图接口 + 异步视频任务 + CLI + Python 库，换 `base_url` 就能接|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bujianhe/doubao-web2api 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c7d8c451f673` · [字段定义](../../DATASET.md)*

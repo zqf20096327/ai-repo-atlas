@@ -1,6 +1,6 @@
 # utsrale/SwaraBumi
 
-⭐ 3 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/utsrale/SwaraBumi) · [官网](https://swarabumi.web.id) · 个人维护
+⭐ 4 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/utsrale/SwaraBumi) · [官网](https://swarabumi.web.id) · 个人维护
 
 **印尼地质灾害开放地理情报平台，含本地 ML 风险评分**
 
@@ -40,6 +40,18 @@
 > L38: - **100% Local AI/ML (`scikit-learn`):** Deteksi anomali multivariat **Isolation Forest**, **Explainable Multi-Haza
 > L26: - **Untuk Warga:** Informasi 4 bahaya geologi (Gunung Api, Gempa Bumi, Tsunami, Gerakan Tanah) yang ringkas, berbas
 > L37: - **Spatial Analytics:** Validasi QC GIS (`EPSG:4326`), matriks bobot spasial $W$ (*k*-NN & *Distance Band*), **Glo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "utsrale/SwaraBumi 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

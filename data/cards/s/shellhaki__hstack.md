@@ -1,6 +1,6 @@
 # shellhaki/hstack
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shellhaki/hstack) · [官网](https://hstack.shellhaki.dev) · 个人维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shellhaki/hstack) · [官网](https://hstack.shellhaki.dev) · 个人维护
 
 **让小模型写代码、前沿模型指挥的 agent 技能集**
 
@@ -45,13 +45,13 @@ hstack 是一组 agent 技能与 CLI 工具，将前沿模型用作高级工程�
 
 ```mermaid
 xychart-beta
-    title "shellhaki/hstack 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    title "shellhaki/hstack 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-23", "2026-12-24"]
     y-axis "stars" 6 --> 10
-    line [7, 8, 9]
+    line [7, 8, 9, 9]
 ```
 
-2026-11-24 7 → 2026-12-23 9（+2）
+2026-11-25 7 → 2026-12-24 9（+2）
 
 
 ---

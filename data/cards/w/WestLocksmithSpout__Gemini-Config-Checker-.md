@@ -1,6 +1,6 @@
 # WestLocksmithSpout/Gemini-Config-Checker-
 
-⭐ 252 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WestLocksmithSpout/Gemini-Config-Checker-) · 个人维护 · 中文 README
+⭐ 251 · Go · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WestLocksmithSpout/Gemini-Config-Checker-) · 个人维护 · 中文 README
 
 **检测代理配置能否登录 Google AI Studio 与 Gemini 的桌面/CLI 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WestLocksmithSpout/Gemini-Config-Checker- 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 231 --> 490
-    line [469, 464, 451, 253, 252, 252]
+    title "WestLocksmithSpout/Gemini-Config-Checker- 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 230 --> 485
+    line [464, 451, 253, 252, 251]
 ```
 
-2026-11-24 469 → 2026-12-23 252（-217）
+2026-11-25 464 → 2026-12-24 251（-213）
 
 
 ---

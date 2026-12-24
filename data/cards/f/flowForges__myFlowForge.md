@@ -1,6 +1,6 @@
 # flowForges/myFlowForge
 
-⭐ 66 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/flowForges/myFlowForge) · [官网](https://myflowforge.wzcu.com) · 个人维护 · 中文 README
+⭐ 66 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flowForges/myFlowForge) · [官网](https://myflowforge.wzcu.com) · 个人维护 · 中文 README
 
 **一个 GUI 管理多端本机 CLI coding agent**
 
@@ -47,12 +47,12 @@ Electron 桌面与移动端应用，用于统一接入和操作本机已安装�
 ```mermaid
 xychart-beta
     title "flowForges/myFlowForge 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-24"]
     y-axis "stars" 58 --> 67
     line [59, 61, 63, 65, 66, 66]
 ```
 
-2026-11-24 59 → 2026-12-23 66（+7）
+2026-11-25 59 → 2026-12-24 66（+7）
 
 
 ---

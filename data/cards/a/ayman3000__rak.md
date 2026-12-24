@@ -1,6 +1,6 @@
 # ayman3000/rak
 
-⭐ 5 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ayman3000/rak) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ayman3000/rak) · 个人维护
 
 **5MB 单二进制终端编码 agent：读项目、改文件、跑命令**
 
@@ -40,6 +40,18 @@
 
 > L21: **rak is a coding agent for the terminal.** You give it a task; it reads your project, edits files, runs commands, 
 > L106:  Any model Tested with OpenAI (an API key or your ChatGPT plan by signing in), Gemini, Anthropic, Ollama, Ollama C
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayman3000/rak 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-23 5 → 2026-12-24 5（+0）
 
 
 ---

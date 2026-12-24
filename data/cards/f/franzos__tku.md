@@ -1,6 +1,6 @@
 # franzos/tku
 
-⭐ 14 · Rust · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/franzos/tku) · 个人维护
+⭐ 14 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/franzos/tku) · 个人维护
 
 **本地 CLI：统计 Claude Code 等 AI 编码代理的用量与花费**
 
@@ -46,12 +46,12 @@ Rust 编写的本地优先 CLI，扫描本地会话文件并获取实时定价�
 ```mermaid
 xychart-beta
     title "franzos/tku 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 11 --> 15
     line [12, 14, 14]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "torchsynth/torchsynth 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 387 --> 390
-    line [389, 388, 388]
+    title "torchsynth/torchsynth 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 387 --> 389
+    line [388, 388]
 ```
 
-2026-11-24 389 → 2026-12-23 388（-1）
+2026-11-25 388 → 2026-12-24 388（+0）
 
 
 ---

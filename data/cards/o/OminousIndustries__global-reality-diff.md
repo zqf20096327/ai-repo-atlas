@@ -1,6 +1,6 @@
 # OminousIndustries/global-reality-diff
 
-⭐ 9 · Python · 推送 2026-12-15 · [GitHub](https://github.com/OminousIndustries/global-reality-diff) · 个人维护
+⭐ 10 · Python · 推送 2026-12-15 · [GitHub](https://github.com/OminousIndustries/global-reality-diff) · 个人维护
 
 **跨国比较同一搜索结果差异的交互式地球仪表盘**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OminousIndustries/global-reality-diff 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 4 --> 10
-    line [5, 7, 9, 9]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 4 --> 11
+    line [5, 7, 9, 10]
 ```
 
-2026-12-17 5 → 2026-12-23 9（+4）
+2026-12-17 5 → 2026-12-24 10（+5）
 
 
 ---

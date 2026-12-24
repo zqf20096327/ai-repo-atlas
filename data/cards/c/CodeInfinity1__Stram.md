@@ -47,12 +47,12 @@ Stram 同时是运行时和 Agent 本体：通过收集器（collectors）读取
 ```mermaid
 xychart-beta
     title "CodeInfinity1/Stram 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

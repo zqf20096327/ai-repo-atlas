@@ -1,6 +1,6 @@
 # df0-io/df0
 
-⭐ 119 · C++ · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/df0-io/df0) · [官网](https://df0.io) · 个人维护
+⭐ 119 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/df0-io/df0) · [官网](https://df0.io) · 个人维护
 
 **本地优先的 C++20 数据处理 SDK，供开发者构建可审计数据管道**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "df0-io/df0 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 118 --> 121
-    line [120, 119, 119]
+    title "df0-io/df0 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 118 --> 120
+    line [119, 119]
 ```
 
-2026-11-24 120 → 2026-12-23 119（-1）
+2026-11-25 119 → 2026-12-24 119（+0）
 
 
 ---

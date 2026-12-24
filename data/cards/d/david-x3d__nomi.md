@@ -1,6 +1,6 @@
 # david-x3d/nomi
 
-⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/david-x3d/nomi) · 个人维护
+⭐ 10 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/david-x3d/nomi) · 个人维护
 
 **Android 营养日记应用：用文字/语音/拍照/条码记录饮食**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "david-x3d/nomi 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-17 10 → 2026-12-23 10（+0）
+2026-12-17 10 → 2026-12-24 10（+0）
 
 
 ---

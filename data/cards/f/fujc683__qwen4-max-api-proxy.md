@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fujc683/qwen4-max-api-proxy 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 14 --> 25
-    line [15, 24, 24]
+    title "fujc683/qwen4-max-api-proxy 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-24 15 → 2026-12-23 24（+9）
+2026-11-25 24 → 2026-12-24 24（+0）
 
 
 ---

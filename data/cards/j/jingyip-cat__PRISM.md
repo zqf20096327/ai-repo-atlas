@@ -44,13 +44,13 @@ PRISM（Python 包名 mmem）是一个免训练、作用于检索侧的记忆框
 
 ```mermaid
 xychart-beta
-    title "jingyip-cat/PRISM 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "jingyip-cat/PRISM 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 12（+2）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

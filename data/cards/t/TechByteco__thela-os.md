@@ -1,6 +1,6 @@
 # TechByteco/thela-os
 
-⭐ 3 · JavaScript · 推送 2026-11-16 · [GitHub](https://github.com/TechByteco/thela-os) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向印度街头摊贩的 Gemini 多模态摊车管理系统**
 

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "beltromatti/start-hack-munich-2026 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    title "beltromatti/start-hack-munich-2026 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
 ```
 
-2026-11-24 3 → 2026-12-23 4（+1）
+2026-11-25 4 → 2026-12-24 4（+0）
 
 
 ---

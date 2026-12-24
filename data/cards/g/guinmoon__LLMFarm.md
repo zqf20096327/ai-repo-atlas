@@ -1,6 +1,6 @@
 # guinmoon/LLMFarm
 
-⭐ 2,087 · C · MIT · 推送 2026-01-30 · [GitHub](https://github.com/guinmoon/LLMFarm) · [官网](https://llmfarm.space) · 个人维护
+⭐ 2,088 · C · MIT · 推送 2026-01-30 · [GitHub](https://github.com/guinmoon/LLMFarm) · [官网](https://llmfarm.space) · 个人维护
 
 **在 iOS/macOS 上离线加载运行各类本地 LLM 的应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "guinmoon/LLMFarm 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 2081 --> 2088
-    line [2082, 2084, 2083, 2084, 2086, 2087]
+    title "guinmoon/LLMFarm 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2081 --> 2089
+    line [2082, 2084, 2083, 2084, 2086, 2087, 2088]
 ```
 
-2026-11-24 2,082 → 2026-12-23 2,087（+5）
+2026-11-25 2,082 → 2026-12-24 2,088（+6）
 
 
 ---

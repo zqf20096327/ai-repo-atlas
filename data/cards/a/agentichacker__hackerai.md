@@ -40,6 +40,18 @@ HackerAI 是面向编程 agent 的开源控制平面：运行用户本机已安�
 > L25: **HackerAI is the open-source control plane for coding agents.** It runs the agents already installed and signed in
 > L27: It works with Claude Code, Codex, Cursor, OpenCode, Grok Build, Antigravity, Kiro, Pi, Muse Code, fx, and any ACP a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "agentichacker/hackerai 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `319659bbd7d4` · [字段定义](../../DATASET.md)*

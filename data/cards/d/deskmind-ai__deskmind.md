@@ -1,6 +1,6 @@
 # deskmind-ai/deskmind
 
-⭐ 138 · Swift · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/deskmind-ai/deskmind) · [官网](https://deskmind.dev) · 组织维护 · 中文 README
+⭐ 139 · Swift · Apache-2.0 · 推送 2026-10-27 · [GitHub](https://github.com/deskmind-ai/deskmind) · [官网](https://deskmind.dev) · 组织维护 · 中文 README
 
 **macOS 本地计算机使用 agent：读屏、决策、操作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "deskmind-ai/deskmind 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 132 --> 140
-    line [133, 135, 136, 137, 138, 137, 138, 139, 138, 138]
+    title "deskmind-ai/deskmind 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 134 --> 140
+    line [135, 136, 137, 138, 137, 138, 139, 138, 139]
 ```
 
-2026-11-24 133 → 2026-12-23 138（+5）
+2026-11-25 135 → 2026-12-24 139（+4）
 
 
 ---

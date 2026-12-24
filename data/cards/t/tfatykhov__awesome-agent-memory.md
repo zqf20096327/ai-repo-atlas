@@ -40,6 +40,18 @@
 > L3: A curated list of research papers and code on **memory for LLM agents**: admission, consolidation, forgetting, typed
 > L8: - **There is an inclusion bar.** Papers should be peer-reviewed, from reputable workshops, or highly cited preprints
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tfatykhov/awesome-agent-memory 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-23 27 → 2026-12-24 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f6ae094198e1` · [字段定义](../../DATASET.md)*

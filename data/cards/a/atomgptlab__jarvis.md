@@ -1,6 +1,6 @@
 # atomgptlab/jarvis
 
-⭐ 16 · Python · 推送 2026-08-26 · [GitHub](https://github.com/atomgptlab/jarvis) · [官网](https://atomgptlab.github.io/jarvis/) · 组织维护
+⭐ 16 · Python · 推送 2026-12-23 · [GitHub](https://github.com/atomgptlab/jarvis) · [官网](https://atomgptlab.github.io/jarvis/) · 组织维护
 
 **面向原子级材料设计的开源数据驱动软件包**
 
@@ -44,12 +44,12 @@ JARVIS-Tools 是用于原子级数据驱动材料设计的开源软件包，功�
 ```mermaid
 xychart-beta
     title "atomgptlab/jarvis 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 16（+0）
 
 
 ---

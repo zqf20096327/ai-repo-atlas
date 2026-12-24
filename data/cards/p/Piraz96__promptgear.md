@@ -1,6 +1,6 @@
 # Piraz96/promptgear
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Piraz96/promptgear) · [官网](https://andreapirazzini.it) · 个人维护
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Piraz96/promptgear) · [官网](https://andreapirazzini.it) · 个人维护
 
 **Claude 桌面应用插件：按每条消息自动选择模型与档位以省费用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Piraz96/promptgear 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 4（+1）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

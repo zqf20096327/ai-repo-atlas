@@ -41,6 +41,18 @@
 > L33: 1. **Watch** a short video lesson for each section (2 to 4 minutes).
 > L82: To run the website locally: `pip install mkdocs-material && mkdocs serve`, then open http://127.0.0.1:8000. The liv
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hamzafarooq/awesome-engineering-course 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-23 13 → 2026-12-24 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `c70bb2dbd74a` · [字段定义](../../DATASET.md)*

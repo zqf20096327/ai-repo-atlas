@@ -1,6 +1,6 @@
 # QVerisAI/qveris-agent-toolkit
 
-⭐ 262 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/QVerisAI/qveris-agent-toolkit) · [官网](https://qveris.ai/) · 组织维护
+⭐ 262 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/QVerisAI/qveris-agent-toolkit) · [官网](https://qveris.ai/) · 组织维护
 
 **让 AI 助手发现并调用专业数据服务的 MCP/CLI/SDK 工具包**
 
@@ -46,12 +46,12 @@ QVeris 是面向 AI 的专业数据与工具访问平台，本开源工具包提
 ```mermaid
 xychart-beta
     title "QVerisAI/qveris-agent-toolkit 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-16", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-16", "2026-12-20", "2026-12-24"]
     y-axis "stars" 261 --> 265
     line [263, 264, 263, 262, 262]
 ```
 
-2026-11-24 263 → 2026-12-23 262（-1）
+2026-11-25 263 → 2026-12-24 262（-1）
 
 
 ---

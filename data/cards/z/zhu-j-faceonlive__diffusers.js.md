@@ -1,6 +1,6 @@
 # zhu-j-faceonlive/diffusers.js
 
-⭐ 203 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/diffusers.js) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js) · 个人维护
+⭐ 282 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/zhu-j-faceonlive/diffusers.js) · [官网](https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js) · 个人维护
 
 **在浏览器中用 WebGPU 生成图像/视频/音乐的库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zhu-j-faceonlive/diffusers.js 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 20 --> 219
-    line [36, 130, 203]
+    title "zhu-j-faceonlive/diffusers.js 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 306
+    line [36, 130, 203, 282]
 ```
 
-2026-12-21 36 → 2026-12-23 203（+167）
+2026-12-21 36 → 2026-12-24 282（+246）
 
 
 ---

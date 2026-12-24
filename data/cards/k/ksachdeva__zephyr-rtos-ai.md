@@ -1,6 +1,6 @@
 # ksachdeva/zephyr-rtos-ai
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-06-10 · [GitHub](https://github.com/ksachdeva/zephyr-rtos-ai) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ksachdeva/zephyr-rtos-ai) · 个人维护
 
 **Zephyr RTOS 固件开发 AI agent 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ksachdeva/zephyr-rtos-ai 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

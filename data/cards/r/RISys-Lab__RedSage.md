@@ -1,6 +1,6 @@
 # RISys-Lab/RedSage
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/RISys-Lab/RedSage) · [官网](https://risys-lab.github.io/RedSage/) · 组织维护
 
 **可在本地运行的 8B 网络安全领域大模型**
 
@@ -47,12 +47,12 @@ RedSage 是基于 Qwen3-8B 的开源网络安全助手模型，在约 11.8B toke
 ```mermaid
 xychart-beta
     title "RISys-Lab/RedSage 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 68 --> 75
-    line [69, 70, 71, 74, 74]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 68 --> 77
+    line [69, 70, 71, 74, 76]
 ```
 
-2026-11-24 69 → 2026-12-23 74（+5）
+2026-11-25 69 → 2026-12-24 76（+7）
 
 
 ---

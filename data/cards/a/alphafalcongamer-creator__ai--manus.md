@@ -1,6 +1,6 @@
 # alphafalcongamer-creator/ai--manus
 
-⭐ 137 · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/alphafalcongamer-creator/ai--manus) · 个人维护
+⭐ 136 · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/alphafalcongamer-creator/ai--manus) · 个人维护
 
 **面向个人用户的自主 AI Agent：代写代码并控制浏览器完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alphafalcongamer-creator/ai--manus 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 131 --> 203
-    line [197, 193, 180, 179, 139, 138, 137]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 131 --> 198
+    line [193, 180, 179, 139, 138, 137, 136]
 ```
 
-2026-11-24 197 → 2026-12-23 137（-60）
+2026-11-25 193 → 2026-12-24 136（-57）
 
 
 ---

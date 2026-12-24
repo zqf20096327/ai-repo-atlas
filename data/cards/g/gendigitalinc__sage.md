@@ -1,6 +1,6 @@
 # gendigitalinc/sage
 
-⭐ 339 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gendigitalinc/sage) · [官网](https://ai.gendigital.com/sage) · 组织维护
+⭐ 340 · TypeScript · Apache-2.0 · 推送 2026-12-03 · [GitHub](https://github.com/gendigitalinc/sage) · [官网](https://ai.gendigital.com/sage) · 组织维护
 
 **为 AI 编码助手提供命令、文件、网页请求的安全防护层**
 
@@ -46,12 +46,12 @@ Sage 是嵌入 AI agent 工具调用链路的安全层：拦截 shell 命令、U
 ```mermaid
 xychart-beta
     title "gendigitalinc/sage 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 326 --> 340
-    line [327, 328, 331, 332, 336, 338, 339, 339]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 326 --> 341
+    line [327, 328, 331, 332, 336, 338, 339, 340]
 ```
 
-2026-11-24 327 → 2026-12-23 339（+12）
+2026-11-25 327 → 2026-12-24 340（+13）
 
 
 ---

@@ -1,6 +1,6 @@
 # See-Sol-Lab/Picxel
 
-⭐ 51 · Python · GPL-3.0 · 推送 2026-10-19 · [GitHub](https://github.com/See-Sol-Lab/Picxel) · 组织维护 · 中文 README
+⭐ 51 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/See-Sol-Lab/Picxel) · 组织维护 · 中文 README
 
 **把参考图重绘为像素风游戏素材的 Codex 技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "See-Sol-Lab/Picxel 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-23"]
+    title "See-Sol-Lab/Picxel 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 45 --> 52
-    line [46, 47, 48, 49, 50, 51]
+    line [46, 47, 48, 49, 50, 51, 51]
 ```
 
-2026-11-24 46 → 2026-12-23 51（+5）
+2026-11-25 46 → 2026-12-24 51（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # harshithsunku/learn-jev-end-to-end
 
-⭐ 25 · Jupyter Notebook · MIT · 推送 2026-09-23 · [GitHub](https://github.com/harshithsunku/learn-jev-end-to-end) · [官网](https://harshithsunku.github.io/learn-jev-end-to-end/) · 个人维护
+⭐ 25 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/harshithsunku/learn-jev-end-to-end) · [官网](https://harshithsunku.github.io/learn-jev-end-to-end/) · 个人维护
 
 **免费动手课程：用 Jev 决策模型与 LLM 构建 13 个 AI agent 用例**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "harshithsunku/learn-jev-end-to-end 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "harshithsunku/learn-jev-end-to-end 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-24 22 → 2026-12-23 25（+3）
+2026-11-25 23 → 2026-12-24 25（+2）
 
 
 ---

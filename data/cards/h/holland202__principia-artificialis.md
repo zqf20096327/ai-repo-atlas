@@ -1,6 +1,6 @@
 # holland202/principia-artificialis
 
-⭐ 17 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/holland202/principia-artificialis) · [官网](https://holland202.github.io/principia-artificialis/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/holland202/principia-artificialis) · [官网](https://holland202.github.io/principia-artificialis/) · 个人维护
 
 **AI 数学基础的开源研究计划：可验证的研究笔记记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "holland202/principia-artificialis 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-24"]
     y-axis "stars" 16 --> 21
     line [20, 19, 18, 17, 17]
 ```
 
-2026-11-24 20 → 2026-12-23 17（-3）
+2026-11-25 20 → 2026-12-24 17（-3）
 
 
 ---

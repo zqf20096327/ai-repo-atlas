@@ -1,6 +1,6 @@
 # OPBR/build-claude-code
 
-⭐ 140 · TypeScript · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/OPBR/build-claude-code) · [官网](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU3MDgxMjA2MA==&action=getalbum&album_id=4480744185632391171#wechat_redirect) · 个人维护 · 中文 README
+⭐ 141 · TypeScript · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/OPBR/build-claude-code) · [官网](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU3MDgxMjA2MA==&action=getalbum&album_id=4480744185632391171#wechat_redirect) · 个人维护 · 中文 README
 
 **用 TypeScript 从零构建 Claude Code 式编程代理的渐进教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "OPBR/build-claude-code 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-10", "2026-12-23"]
+    title "OPBR/build-claude-code 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 138 --> 142
-    line [139, 140, 141, 140]
+    line [139, 140, 141, 140, 141]
 ```
 
-2026-11-24 139 → 2026-12-23 140（+1）
+2026-11-25 139 → 2026-12-24 141（+2）
 
 
 ---

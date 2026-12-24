@@ -1,6 +1,6 @@
 # Luckycat133/lucky-skydive
 
-⭐ 4 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Luckycat133/lucky-skydive) · 个人维护 · 中文 README
+⭐ 4 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Luckycat133/lucky-skydive) · 个人维护 · 中文 README
 
 **macOS 本地优先的语音/视觉/屏幕操作桌面 Agent**
 
@@ -39,6 +39,18 @@
 
 > L9: An open-source, bring-your-own-key (BYOK) & local-first native macOS Swift / SwiftUI / AppKit / Metal clean-room rec
 > L14: > Bring **any** multimodal model — local Apple Silicon MLX / Ollama, OpenRouter `:free`, Anthropic Claude, OpenAI-c
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luckycat133/lucky-skydive 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
 
 
 ---

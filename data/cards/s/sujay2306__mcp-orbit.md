@@ -1,6 +1,6 @@
 # sujay2306/mcp-orbit
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sujay2306/mcp-orbit) · [官网](https://mcp-orbit-docs.vercel.app) · 个人维护
 
 **自托管 MCP 网关：一个端点聚合所有 MCP 服务器并控制上下文**
 
@@ -40,6 +40,18 @@
 > L3:  One MCP endpoint for all your MCP servers, without flooding your AI's context window. A self-hosted MCP gateway and
 > L32: - ⚡ **Discovery mode.** The model gets 3 tiny tools (`search_tools`, `describe_tool`, `call_tool`) and looks up wha
 > L52: Needs Node.js 22.13 or newer.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sujay2306/mcp-orbit 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
+```
+
+2026-12-23 6 → 2026-12-24 10（+4）
 
 
 ---

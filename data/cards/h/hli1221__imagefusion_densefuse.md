@@ -1,6 +1,6 @@
 # hli1221/imagefusion_densefuse
 
-⭐ 309 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hli1221/imagefusion_densefuse) · 个人维护
+⭐ 310 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hli1221/imagefusion_densefuse) · 个人维护
 
 **红外与可见光图像融合的深度学习模型实现**
 
@@ -39,6 +39,18 @@ DenseFuse 论文的 TensorFlow 实现，面向红外与可见光图像融合任�
 
 > L17: In this paper, we present a novel deep learning architecture for infrared and visible images fusion problem.
 > L12: In 'main.py' file, you will find how to run these codes.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hli1221/imagefusion_densefuse 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 308 --> 311
+    line [309, 310]
+```
+
+2026-12-23 309 → 2026-12-24 310（+1）
 
 
 ---

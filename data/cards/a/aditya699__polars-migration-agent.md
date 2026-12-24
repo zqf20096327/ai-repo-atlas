@@ -41,6 +41,18 @@
 > L55: - **Migration agent.** Claude translates one function at a time with structured outputs, then
 > L70: - **Offline demo and evaluation.** `LLM_PROVIDER=fake` replays recorded translations, so the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aditya699/polars-migration-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `967dc3a21c87` · [字段定义](../../DATASET.md)*

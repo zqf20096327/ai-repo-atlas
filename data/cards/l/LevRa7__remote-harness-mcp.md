@@ -1,6 +1,6 @@
 # LevRa7/remote-harness-mcp
 
-⭐ 18 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LevRa7/remote-harness-mcp) · 个人维护
 
 **把 Gemini/ChatGPT/Claude 变成远程执行节点的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LevRa7/remote-harness-mcp 星数(近 7 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-24"]
     y-axis "stars" 11 --> 19
     line [12, 13, 15, 16, 17, 18, 18]
 ```
 
-2026-11-28 12 → 2026-12-23 18（+6）
+2026-11-28 12 → 2026-12-24 18（+6）
 
 
 ---

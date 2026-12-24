@@ -1,6 +1,6 @@
 # stepfun-ai/SteptronOss
 
-⭐ 591 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/stepfun-ai/SteptronOss) · 组织维护 · 中文 README
+⭐ 590 · Python · Apache-2.0 · 推送 2026-09-04 · [GitHub](https://github.com/stepfun-ai/SteptronOss) · 组织维护 · 中文 README
 
 **轻量级 LLM 训练框架：SFT/RLVR/评测的模块化实验**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stepfun-ai/SteptronOss 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "stepfun-ai/SteptronOss 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-18", "2026-12-22", "2026-12-24"]
     y-axis "stars" 588 --> 593
-    line [591, 592, 591, 592, 590, 589, 590, 591, 591]
+    line [592, 591, 592, 590, 589, 590, 591, 590]
 ```
 
-2026-11-24 591 → 2026-12-23 591（+0）
+2026-11-25 592 → 2026-12-24 590（-2）
 
 
 ---

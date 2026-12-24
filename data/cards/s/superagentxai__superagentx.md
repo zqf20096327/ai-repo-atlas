@@ -1,6 +1,6 @@
 # superagentxai/superagentx
 
-⭐ 212 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/superagentxai/superagentx) · [官网](https://superagentx.ai) · 组织维护
+⭐ 212 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/superagentxai/superagentx) · [官网](https://superagentx.ai) · 组织维护
 
 **开源模块化 agentic AI 框架：规划执行工作流并内置人工审批治理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "superagentxai/superagentx 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-09", "2026-12-23"]
+    title "superagentxai/superagentx 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-09", "2026-12-23", "2026-12-24"]
     y-axis "stars" 210 --> 213
-    line [211, 212, 211, 212]
+    line [211, 212, 211, 212, 212]
 ```
 
-2026-11-24 211 → 2026-12-23 212（+1）
+2026-11-25 211 → 2026-12-24 212（+1）
 
 
 ---

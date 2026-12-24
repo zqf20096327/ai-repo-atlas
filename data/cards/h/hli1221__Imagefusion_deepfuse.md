@@ -38,6 +38,18 @@
 > L3: Python>=3.0, TensorFlow=1.8.0
 > L7: This code is based on [K. Ram Prabhakar, V Sai Srikar, R. Venkatesh Babu. DeepFuse: A Deep Unsupervised Approach for
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hli1221/Imagefusion_deepfuse 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 102 --> 104
+    line [103, 103]
+```
+
+2026-12-23 103 → 2026-12-24 103（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9f4d6ac6571a` · [字段定义](../../DATASET.md)*

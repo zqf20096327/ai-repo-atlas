@@ -1,6 +1,6 @@
 # DeepPSP/torch_ecg
 
-⭐ 275 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DeepPSP/torch_ecg) · 个人维护
+⭐ 275 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DeepPSP/torch_ecg) · 个人维护
 
 **给心电研究者的 PyTorch 深度学习 ECG 模型框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeepPSP/torch_ecg 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 273 --> 276
     line [274, 275, 275]
 ```
 
-2026-11-24 274 → 2026-12-23 275（+1）
+2026-11-25 274 → 2026-12-24 275（+1）
 
 
 ---

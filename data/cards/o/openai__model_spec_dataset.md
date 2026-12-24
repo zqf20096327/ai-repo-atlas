@@ -1,6 +1,6 @@
 # openai/model_spec_dataset
 
-⭐ 18 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/model_spec_dataset) · 组织维护
+⭐ 19 · CC0-1.0 · 推送 2026-03-24 · [GitHub](https://github.com/openai/model_spec_dataset) · 组织维护
 
 **评估 OpenAI Model Spec 合规性的公开提示词数据集**
 
@@ -46,12 +46,12 @@ OpenAI 发布的公有领域数据集，包含 596 条提示词与场景，用�
 ```mermaid
 xychart-beta
     title "openai/model_spec_dataset 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

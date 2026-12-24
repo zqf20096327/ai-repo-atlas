@@ -1,6 +1,6 @@
 # cqfn/aibolit-mcp-server
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cqfn/aibolit-mcp-server) · [官网](https://www.npmjs.com/package/aibolit-mcp-server) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cqfn/aibolit-mcp-server) · [官网](https://www.npmjs.com/package/aibolit-mcp-server) · 组织维护
 
 **把 Aibolit Java 静态分析接入 AI Agent 的 MCP 服务器**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "cqfn/aibolit-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-24 27 → 2026-12-23 27（+0）
+2026-11-25 27 → 2026-12-24 27（+0）
 
 
 ---

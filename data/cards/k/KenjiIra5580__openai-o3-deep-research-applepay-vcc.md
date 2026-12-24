@@ -1,6 +1,6 @@
 # KenjiIra5580/openai-o3-deep-research-applepay-vcc
 
-⭐ 105 · 推送 2026-11-11 · [GitHub](https://github.com/KenjiIra5580/openai-o3-deep-research-applepay-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 104 · 推送 2026-11-11 · [GitHub](https://github.com/KenjiIra5580/openai-o3-deep-research-applepay-vcc) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **付费推广文：用 CoreGold 虚拟卡开通 OpenAI o3 订阅的教程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "KenjiIra5580/openai-o3-deep-research-applepay-vcc 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 61 --> 135
-    line [67, 89, 114, 115, 117, 124, 129, 126, 124, 119, 118, 105]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 85 --> 133
+    line [89, 114, 115, 117, 124, 129, 126, 124, 119, 118, 105, 104]
 ```
 
-2026-11-24 67 → 2026-12-23 105（+38）
+2026-11-25 89 → 2026-12-24 104（+15）
 
 
 ---

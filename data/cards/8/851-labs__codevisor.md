@@ -1,6 +1,6 @@
 # 851-labs/codevisor
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
+⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/851-labs/codevisor) · [官网](https://codevisor.dev) · 组织维护
 
 **在原生 macOS 应用中运行多种 ACP 编码 agent 的客户端**
 
@@ -45,12 +45,12 @@ Codevisor 是一个原生 macOS 应用，用于在同一界面运行 Claude Code
 ```mermaid
 xychart-beta
     title "851-labs/codevisor 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-24"]
     y-axis "stars" 28 --> 34
     line [29, 30, 31, 32, 33, 33]
 ```
 
-2026-11-24 29 → 2026-12-23 33（+4）
+2026-11-25 29 → 2026-12-24 33（+4）
 
 
 ---

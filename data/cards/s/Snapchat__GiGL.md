@@ -1,6 +1,6 @@
 # Snapchat/GiGL
 
-⭐ 89 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Snapchat/GiGL) · [官网](https://snapchat.github.io/GiGL/) · 组织维护
+⭐ 89 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Snapchat/GiGL) · [官网](https://snapchat.github.io/GiGL/) · 组织维护
 
 **为开发者提供十亿级图神经网络的训练与推理库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Snapchat/GiGL 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-24"]
     y-axis "stars" 85 --> 90
     line [86, 87, 88, 89, 89]
 ```
 
-2026-11-24 86 → 2026-12-23 89（+3）
+2026-11-25 86 → 2026-12-24 89（+3）
 
 
 ---

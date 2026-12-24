@@ -1,6 +1,6 @@
 # kapelner/bartMachine
 
-⭐ 69 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
+⭐ 69 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kapelner/bartMachine) · [官网](https://kapelner.github.io/bartMachine/) · 个人维护
 
 **面向 R 用户的贝叶斯加性回归树（BART）建模包**
 
@@ -46,12 +46,12 @@ R 语言的 BART（贝叶斯加性回归树）实现，按 Chipman 等人 2010 �
 ```mermaid
 xychart-beta
     title "kapelner/bartMachine 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-12", "2026-12-24"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-11-24 67 → 2026-12-23 69（+2）
+2026-11-25 67 → 2026-12-24 69（+2）
 
 
 ---

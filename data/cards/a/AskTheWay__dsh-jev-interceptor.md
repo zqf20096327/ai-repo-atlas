@@ -1,6 +1,6 @@
 # AskTheWay/dsh-jev-interceptor
 
-⭐ 22 · TypeScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/AskTheWay/dsh-jev-interceptor) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AskTheWay/dsh-jev-interceptor) · 个人维护 · 中文 README
 
 **dsh agent 的工具调用毫秒级风险分类插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）的插件，在每次工具调用前用 Jev 非生成�
 ```mermaid
 xychart-beta
     title "AskTheWay/dsh-jev-interceptor 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-16", "2026-12-24"]
     y-axis "stars" 21 --> 37
     line [35, 36, 22, 22]
 ```
 
-2026-11-24 35 → 2026-12-23 22（-13）
+2026-11-25 35 → 2026-12-24 22（-13）
 
 
 ---

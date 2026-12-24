@@ -1,6 +1,6 @@
 # dcnetio/web-dc-api
 
-⭐ 469 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
+⭐ 469 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/dcnetio/web-dc-api) · 组织维护 · 中文 README
 
 **面向浏览器开发者的去中心化 Web 应用 SDK，无需自建服务器**
 
@@ -47,12 +47,12 @@ web-dc-api 是面向浏览器的去中心化应用 SDK，将钱包登录、用�
 ```mermaid
 xychart-beta
     title "dcnetio/web-dc-api 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 435 --> 852
     line [818, 749, 510, 509, 469, 469]
 ```
 
-2026-11-24 818 → 2026-12-23 469（-349）
+2026-11-25 818 → 2026-12-24 469（-349）
 
 
 ---

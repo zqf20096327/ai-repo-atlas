@@ -46,12 +46,12 @@ Runloop 官方 Python SDK，用于创建和管理 Devbox——供 AI 代理和 A
 ```mermaid
 xychart-beta
     title "runloopai/api-client-python 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
     y-axis "stars" 26 --> 29
     line [28, 27, 27]
 ```
 
-2026-11-24 28 → 2026-12-23 27（-1）
+2026-11-25 28 → 2026-12-24 27（-1）
 
 
 ---

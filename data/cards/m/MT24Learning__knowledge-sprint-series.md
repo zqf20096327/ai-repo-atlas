@@ -1,6 +1,6 @@
 # MT24Learning/knowledge-sprint-series
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/MT24Learning/knowledge-sprint-series) · [官网](https://mt24learning.github.io/knowledge-sprint-series/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向学习者的 90 个可视化知识短跑学习路径，逐阶段 DOI 存档**
 
@@ -11,7 +11,7 @@ MT24 Learning 出品的开源可视化学习系列，规划 90 个 sprint、27 �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

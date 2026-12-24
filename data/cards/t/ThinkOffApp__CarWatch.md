@@ -1,6 +1,6 @@
 # ThinkOffApp/CarWatch
 
-⭐ 308 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/CarWatch) · [官网](https://carwatch.dev) · 个人维护
+⭐ 309 · Python · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/ThinkOffApp/CarWatch) · [官网](https://carwatch.dev) · 个人维护
 
 **让汽车成为聊天群里的离线本地 AI agent（树莓派 5）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/CarWatch 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 305 --> 309
-    line [306, 307, 306, 307, 308, 307, 308, 308]
+    title "ThinkOffApp/CarWatch 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 305 --> 310
+    line [307, 306, 307, 308, 307, 308, 309]
 ```
 
-2026-11-24 306 → 2026-12-23 308（+2）
+2026-11-25 307 → 2026-12-24 309（+2）
 
 
 ---

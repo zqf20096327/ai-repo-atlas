@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "XiaoxuYangLab/DeepMosaic 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 57 --> 61
-    line [58, 59, 60, 60]
+    title "XiaoxuYangLab/DeepMosaic 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 58 --> 61
+    line [59, 60, 60]
 ```
 
-2026-11-24 58 → 2026-12-23 60（+2）
+2026-11-25 59 → 2026-12-24 60（+1）
 
 
 ---

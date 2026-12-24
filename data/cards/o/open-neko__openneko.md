@@ -1,6 +1,6 @@
 # open-neko/openneko
 
-⭐ 26 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/open-neko/openneko) · [官网](https://openneko.app) · 个人维护
+⭐ 26 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/open-neko/openneko) · [官网](https://openneko.app) · 个人维护
 
 **自托管的开源 AI 运营平台：连接企业数据回答问题、跑流程并执行待批操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "open-neko/openneko 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-24"]
     y-axis "stars" 21 --> 27
     line [22, 25, 26, 26]
 ```
 
-2026-11-24 22 → 2026-12-23 26（+4）
+2026-11-25 22 → 2026-12-24 26（+4）
 
 
 ---

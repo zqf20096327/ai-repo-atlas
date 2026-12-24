@@ -1,6 +1,6 @@
 # Extremesarova/data-science-resources
 
-⭐ 171 · 推送 2026-12-19 · [GitHub](https://github.com/Extremesarova/data-science-resources) · [官网](https://t.me/data_science_weekly) · 个人维护
+⭐ 172 · 推送 2026-12-19 · [GitHub](https://github.com/Extremesarova/data-science-resources) · [官网](https://t.me/data_science_weekly) · 个人维护
 
 **面向数据科学求职者的面试准备与学习资源清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Extremesarova/data-science-resources 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 170 --> 172
-    line [171, 171]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 170 --> 173
+    line [171, 172]
 ```
 
-2026-11-24 171 → 2026-12-23 171（+0）
+2026-11-25 171 → 2026-12-24 172（+1）
 
 
 ---

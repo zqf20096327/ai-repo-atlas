@@ -1,6 +1,6 @@
 # contour-terminal/endo
 
-⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
+⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
 
 **跨平台 F# 风格函数式编程 shell 与脚本语言**
 
@@ -46,12 +46,12 @@ Endo 是运行于 Linux/macOS/Windows 的交互式 shell 与脚本语言，将 F
 ```mermaid
 xychart-beta
     title "contour-terminal/endo 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-24 34 → 2026-12-23 34（+0）
+2026-11-25 34 → 2026-12-24 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Afloat16/AI-Memory-Book
 
-⭐ 5 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Afloat16/AI-Memory-Book) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Afloat16/AI-Memory-Book) · 个人维护 · 中文 README
 
 **给 AI 编程客户端提供本地化、可溯源的对话记忆书库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Afloat16/AI-Memory-Book 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-24 5 → 2026-12-23 5（+0）
+2026-11-25 5 → 2026-12-24 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gin337/ChatGPTReversed
 
-⭐ 88 · TypeScript · 推送 2025-12-30 · [GitHub](https://github.com/gin337/ChatGPTReversed) · [官网](https://www.npmjs.com/package/chatgptreversed) · 个人维护
+⭐ 89 · TypeScript · 推送 2025-12-30 · [GitHub](https://github.com/gin337/ChatGPTReversed) · [官网](https://www.npmjs.com/package/chatgptreversed) · 个人维护
 
 **教学向 Node.js 库：逆向 ChatGPT 网页端 API 与前端令牌机制**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gin337/ChatGPTReversed 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 86 --> 89
-    line [87, 88]
+    title "gin337/ChatGPTReversed 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 86 --> 90
+    line [87, 88, 89]
 ```
 
-2026-11-24 87 → 2026-12-23 88（+1）
+2026-11-25 87 → 2026-12-24 89（+2）
 
 
 ---

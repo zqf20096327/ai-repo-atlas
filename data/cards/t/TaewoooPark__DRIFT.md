@@ -44,13 +44,13 @@ DRIFT 是一个无服务器、点对点的分布式 LLM 推理网络：把一个
 
 ```mermaid
 xychart-beta
-    title "TaewoooPark/DRIFT 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 24 --> 27
-    line [26, 25, 25]
+    title "TaewoooPark/DRIFT 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-24 26 → 2026-12-23 25（-1）
+2026-11-25 25 → 2026-12-24 25（+0）
 
 
 ---

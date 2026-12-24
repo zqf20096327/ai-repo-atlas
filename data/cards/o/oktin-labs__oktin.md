@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 3 · Rust · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/oktin-labs/oktin) · 组织维护
+⭐ 3 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/oktin-labs/oktin) · 组织维护
 
 **Rust 编写的本地 LLM 推理运行时，直接加载 SafeTensors 并量化**
 
@@ -40,6 +40,18 @@
 > L1: Oktin — Clean-Slate Local LLM Inference Runtime in Rust
 > L7: Oktin loads standard Hugging Face `SafeTensors` (single-file and sharded) and native `.oktin` weights directly via z
 > L5: LLM inference in Rust with minimal setup and minimal memory footprint.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "oktin-labs/oktin 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

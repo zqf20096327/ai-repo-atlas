@@ -1,6 +1,6 @@
 # StanfordSpezi/SpeziLLM
 
-⭐ 290 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StanfordSpezi/SpeziLLM) · [官网](https://swiftpackageindex.com/StanfordSpezi/SpeziLLM/documentation) · 组织维护
+⭐ 291 · Swift · MIT · 推送 2026-12-15 · [GitHub](https://github.com/StanfordSpezi/SpeziLLM) · [官网](https://swiftpackageindex.com/StanfordSpezi/SpeziLLM/documentation) · 组织维护
 
 **Swift 包：为 Spezi 应用集成 LLM（本地/OpenAI/局域网 Fog 节点）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "StanfordSpezi/SpeziLLM 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 289 --> 291
-    line [290, 290]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 289 --> 292
+    line [290, 291]
 ```
 
-2026-11-24 290 → 2026-12-23 290（+0）
+2026-11-25 290 → 2026-12-24 291（+1）
 
 
 ---

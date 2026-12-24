@@ -1,6 +1,6 @@
 # AmberWandDiscover/ai-skill
 
-⭐ 34 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/AmberWandDiscover/ai-skill) · 个人维护
+⭐ 22 · Shell · 推送 2026-12-01 · [GitHub](https://github.com/AmberWandDiscover/ai-skill) · 个人维护
 
 **AI 学习平台：辅助个人学习新技能与追踪进度**
 
@@ -43,13 +43,13 @@ README 自述为面向学习者的 AI 驱动学习平台，计划提供智能学
 
 ```mermaid
 xychart-beta
-    title "AmberWandDiscover/ai-skill 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
-    y-axis "stars" 33 --> 41
-    line [40, 34]
+    title "AmberWandDiscover/ai-skill 星数(近 3 点)"
+    x-axis ["2026-12-03", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 21 --> 41
+    line [40, 34, 22]
 ```
 
-2026-12-03 40 → 2026-12-23 34（-6）
+2026-12-03 40 → 2026-12-24 22（-18）
 
 
 ---

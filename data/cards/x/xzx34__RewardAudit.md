@@ -1,6 +1,6 @@
 # xzx34/RewardAudit
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/xzx34/RewardAudit) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/xzx34/RewardAudit) · 个人维护
 
 **为 LLM 评测与 RLVR 中的规则类校验器提供自动化测试的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xzx34/RewardAudit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-11-24 3 → 2026-12-23 3（+0）
+2026-11-25 3 → 2026-12-24 4（+1）
 
 
 ---

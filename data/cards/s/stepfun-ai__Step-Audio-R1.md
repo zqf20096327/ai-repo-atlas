@@ -1,6 +1,6 @@
 # stepfun-ai/Step-Audio-R1
 
-⭐ 704 · Python · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/stepfun-ai/Step-Audio-R1) · 组织维护 · 中文 README
+⭐ 703 · Python · Apache-2.0 · 推送 2026-04-29 · [GitHub](https://github.com/stepfun-ai/Step-Audio-R1) · 组织维护 · 中文 README
 
 **阶跃开源的音频推理语言模型：语音理解与推理生成**
 
@@ -46,12 +46,12 @@ Step-Audio-R1 系列音频推理模型仓库，含 R1/R1.1/R1.5 三代：R1 基�
 ```mermaid
 xychart-beta
     title "stepfun-ai/Step-Audio-R1 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-24"]
     y-axis "stars" 701 --> 705
-    line [703, 704, 702, 703, 704, 704]
+    line [703, 704, 702, 703, 704, 703]
 ```
 
-2026-11-24 703 → 2026-12-23 704（+1）
+2026-11-25 703 → 2026-12-24 703（+0）
 
 
 ---

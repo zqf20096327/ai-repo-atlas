@@ -1,6 +1,6 @@
 # syrokomskyi/forge
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
 
 **为 AI 辅助开发提供仓库内治理机制与 CLI 的平台**
 
@@ -39,6 +39,18 @@ Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织
 
 > L3: **Repository-native governance for AI-assisted software development** — project contracts, RFCs, ADRs, agent skills,
 > L9: |`packages/forge`|`@warpgogol/forge`|core runtime, CLI, plugin SDK|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syrokomskyi/forge 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-23 13 → 2026-12-24 15（+2）
 
 
 ---

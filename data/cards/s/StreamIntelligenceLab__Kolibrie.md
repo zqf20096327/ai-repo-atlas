@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "StreamIntelligenceLab/Kolibrie 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 64 --> 70
-    line [65, 66, 67, 69, 69]
+    title "StreamIntelligenceLab/Kolibrie 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 65 --> 70
+    line [66, 67, 69, 69]
 ```
 
-2026-11-24 65 → 2026-12-23 69（+4）
+2026-11-25 66 → 2026-12-24 69（+3）
 
 
 ---

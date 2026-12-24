@@ -1,6 +1,6 @@
 # georgemandis/tokenizer-mono
 
-⭐ 10 · Python · OFL-1.1 · 推送 2026-11-14 · [GitHub](https://github.com/georgemandis/tokenizer-mono) · [官网](https://george.mand.is/2026/11/the-tokenizer-font/) · 个人维护
+⭐ 11 · Python · OFL-1.1 · 推送 2026-11-14 · [GitHub](https://github.com/georgemandis/tokenizer-mono) · [官网](https://george.mand.is/2026/11/the-tokenizer-font/) · 个人维护
 
 **高亮 LLM tokenizer 切分效果的等宽彩色字体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "georgemandis/tokenizer-mono 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

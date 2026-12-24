@@ -42,6 +42,18 @@
 > L10: conversation through a multi-provider **agent runtime**, and grows new abilities
 > L18: - 🔌 **Multi-provider runtime.** Built-in `claude_sdk`, `anthropic`, `dashscope`, plus any OpenAI-compatible provide
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hxdflying/EvoPaw 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 50 --> 52
+    line [51, 51]
+```
+
+2026-12-23 51 → 2026-12-24 51（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d2a87fe97e6d` · [字段定义](../../DATASET.md)*

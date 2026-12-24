@@ -1,6 +1,6 @@
 # gs-ai/OSINTai
 
-⭐ 58 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 个人维护
+⭐ 60 · Python · 推送 2026-11-11 · [GitHub](https://github.com/gs-ai/OSINTai) · 个人维护
 
 **本地优先的 OSINT 爬虫：抓取网页并做情报分析与报告**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gs-ai/OSINTai 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 55 --> 59
-    line [56, 57, 58, 58]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 55 --> 61
+    line [56, 57, 58, 60]
 ```
 
-2026-11-24 56 → 2026-12-23 58（+2）
+2026-11-25 56 → 2026-12-24 60（+4）
 
 
 ---

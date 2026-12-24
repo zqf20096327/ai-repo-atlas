@@ -1,6 +1,6 @@
 # miloquinn/origo-reader
 
-⭐ 303 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
+⭐ 304 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
 
 **给多平台读者用的开源电子书阅读器，含 TTS 与 AI 辅助**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "miloquinn/origo-reader 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 299 --> 304
-    line [300, 303, 303]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 299 --> 305
+    line [300, 303, 304]
 ```
 
-2026-12-21 300 → 2026-12-23 303（+3）
+2026-12-21 300 → 2026-12-24 304（+4）
 
 
 ---

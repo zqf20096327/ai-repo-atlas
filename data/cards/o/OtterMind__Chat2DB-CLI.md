@@ -41,6 +41,18 @@ Rust 编写的命令行工具，配套同仓库发布的 Chat2DB Agent Skill（�
 > L14: - `skill/`: the Chat2DB Agent Skill for Codex and Claude Code.
 > L133: chat2db mcp enable --edition community --json
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OtterMind/Chat2DB-CLI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `49927c2aa97a` · [字段定义](../../DATASET.md)*

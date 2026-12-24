@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "diagram-of-thought/diagram-of-thought 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
-    y-axis "stars" 200 --> 204
-    line [201, 202, 203, 203]
+    title "diagram-of-thought/diagram-of-thought 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
+    y-axis "stars" 201 --> 204
+    line [202, 203, 203]
 ```
 
-2026-11-24 201 → 2026-12-23 203（+2）
+2026-11-25 202 → 2026-12-24 203（+1）
 
 
 ---

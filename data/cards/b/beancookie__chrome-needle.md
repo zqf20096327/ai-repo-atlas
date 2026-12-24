@@ -47,12 +47,12 @@ Chrome 扩展，内置 Needle 2（45M 参数 LLM），模型引擎与权重本�
 ```mermaid
 xychart-beta
     title "beancookie/chrome-needle 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iamtouchskyer/opc
 
-⭐ 201 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iamtouchskyer/opc) · 个人维护 · 中文 README
+⭐ 202 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iamtouchskyer/opc) · 个人维护 · 中文 README
 
 **单人多角色 Claude Code 技能：编排 21 个 agent 角色完成开发与质检**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamtouchskyer/opc 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 198 --> 202
-    line [199, 200, 201, 201]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 198 --> 203
+    line [199, 200, 201, 202]
 ```
 
-2026-11-24 199 → 2026-12-23 201（+2）
+2026-11-25 199 → 2026-12-24 202（+3）
 
 
 ---

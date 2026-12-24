@@ -1,6 +1,6 @@
 # seeyouagain-laoda/comfy-minimax-h3-tutorial
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/seeyouagain-laoda/comfy-minimax-h3-tutorial) · 个人维护 · 中文 README
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/seeyouagain-laoda/comfy-minimax-h3-tutorial) · 个人维护 · 中文 README
 
 **写给 Agent 与用户的 ComfyUI+MiniMax-H3 本地视频生成实战教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seeyouagain-laoda/comfy-minimax-h3-tutorial 星数(近 5 点)"
-    x-axis ["2026-10-29", "2026-11-10", "2026-11-19", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 5 --> 12
-    line [6, 7, 8, 10, 11]
+    title "seeyouagain-laoda/comfy-minimax-h3-tutorial 星数(近 6 点)"
+    x-axis ["2026-10-30", "2026-11-10", "2026-11-19", "2026-12-12", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 13
+    line [6, 7, 8, 10, 11, 12]
 ```
 
-2026-10-29 6 → 2026-12-23 11（+5）
+2026-10-30 6 → 2026-12-24 12（+6）
 
 
 ---

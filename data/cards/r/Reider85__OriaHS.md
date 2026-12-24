@@ -1,6 +1,6 @@
 # Reider85/OriaHS
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Reider85/OriaHS) · [官网](https://reider85.github.io/OriaAI/) · 个人维护
 
 **开箱即用的 PostgreSQL+Qdrant 混合搜索后端服务**
 
@@ -40,6 +40,18 @@
 > L27: **OriaHS** is a hybrid search backend that combines two orthogonal ranking channels:
 > L30: - 🧠 **Vector channel** — Qdrant 1.x + `bge-m3` (1024-dim, multilingual, kNN over dense vectors, semantic similarity
 > L31: - 🔀 **Fusion layer** — RRF, weighted fusion, cross-encoder rerank (`bge-reranker-v2-m3`), MMR diversification.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Reider85/OriaHS 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
 
 
 ---

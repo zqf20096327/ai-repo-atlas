@@ -1,6 +1,6 @@
 # lucidrains/x-mlps-pytorch
 
-⭐ 50 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/lucidrains/x-mlps-pytorch) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lucidrains/x-mlps-pytorch) · 个人维护
 
 **面向 PyTorch 用户的 MLP 及其变体的复用实现库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/x-mlps-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
     y-axis "stars" 49 --> 52
     line [51, 50, 50]
 ```
 
-2026-11-24 51 → 2026-12-23 50（-1）
+2026-11-25 51 → 2026-12-24 50（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # synapticore-io/marimo-flow
 
-⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/synapticore-io/marimo-flow) · 组织维护
 
 **面向物理信息 ML 的多智能体科学计算平台，编排 PINA 工作流**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "synapticore-io/marimo-flow 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-24 16 → 2026-12-23 17（+1）
+2026-11-25 16 → 2026-12-24 17（+1）
 
 
 ---

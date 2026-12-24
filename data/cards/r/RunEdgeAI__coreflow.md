@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "RunEdgeAI/coreflow 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    title "RunEdgeAI/coreflow 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-24 15 → 2026-12-23 14（-1）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

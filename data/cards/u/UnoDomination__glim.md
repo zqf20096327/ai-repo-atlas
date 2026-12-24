@@ -41,6 +41,18 @@
 > L10: ## A local LLM, 100% on the device
 > L206: The model is a transformer with 137,729 weights: 2 layers, 4 heads, 64 dimensions, about 5 bits to a weight, 1,096
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UnoDomination/glim 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f51d5ae29970` · [字段定义](../../DATASET.md)*

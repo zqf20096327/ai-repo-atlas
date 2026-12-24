@@ -1,6 +1,6 @@
 # huawei-noah/trustworthyAI
 
-⭐ 1,154 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/huawei-noah/trustworthyAI) · 组织维护 · 中文 README
+⭐ 1,155 · Python · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/huawei-noah/trustworthyAI) · 组织维护 · 中文 README
 
 **华为诺亚方舟实验室可信 AI 相关项目集合仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huawei-noah/trustworthyAI 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 1152 --> 1155
-    line [1154, 1153, 1154, 1153, 1154, 1154]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 1152 --> 1156
+    line [1154, 1153, 1154, 1153, 1154, 1155]
 ```
 
-2026-11-24 1,154 → 2026-12-23 1,154（+0）
+2026-11-25 1,154 → 2026-12-24 1,155（+1）
 
 
 ---

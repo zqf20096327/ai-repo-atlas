@@ -1,6 +1,6 @@
 # parolkar/context-engineering-for-writers
 
-⭐ 22 · Shell · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/parolkar/context-engineering-for-writers) · 个人维护
+⭐ 23 · Shell · NOASSERTION · 推送 2026-07-22 · [GitHub](https://github.com/parolkar/context-engineering-for-writers) · 个人维护
 
 **面向写作者的上下文工程框架：用 Claude 多代理生成深度文章**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "parolkar/context-engineering-for-writers 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

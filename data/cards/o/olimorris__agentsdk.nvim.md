@@ -1,6 +1,6 @@
 # olimorris/agentsdk.nvim
 
-⭐ 3 · Lua · MIT · 推送 2026-12-22 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
+⭐ 16 · Lua · MIT · 推送 2026-12-23 · [GitHub](https://github.com/olimorris/agentsdk.nvim) · [官网](https://agentsdk.olimorris.dev) · 个人维护
 
 **为 Neovim 插件连接 LLM 与 agent 提供 SDK**
 
@@ -40,6 +40,18 @@
 > L1: AgentSDK.nvim. The SDK for connecting Neovim plugins to LLMs and agents, over HTTP and ACP
 > L5: AgentSDK.nvim connects your plugin to LLMs and agents, over HTTP and ACP. It handles streaming, history, credentials
 > L32: To use AI in Neovim today, install CodeCompanion.nvim. AgentSDK is for building your own plugin. It started from Co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "olimorris/agentsdk.nvim 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 17
+    line [3, 16]
+```
+
+2026-12-23 3 → 2026-12-24 16（+13）
 
 
 ---

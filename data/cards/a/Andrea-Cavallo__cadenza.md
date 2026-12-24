@@ -1,6 +1,6 @@
 # Andrea-Cavallo/cadenza
 
-⭐ 16 · Go · MIT · 推送 2026-08-03 · [GitHub](https://github.com/Andrea-Cavallo/cadenza) · 个人维护
+⭐ 17 · Go · MIT · 推送 2026-08-03 · [GitHub](https://github.com/Andrea-Cavallo/cadenza) · 个人维护
 
 **面向渐进浩室/旋律 Techno 的 MIDI 生成器，输入 BPM+调性输出多轨 MIDI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andrea-Cavallo/cadenza 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "Andrea-Cavallo/cadenza 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 15 --> 18
-    line [17, 16]
+    line [17, 16, 17]
 ```
 
-2026-11-24 17 → 2026-12-23 16（-1）
+2026-11-25 17 → 2026-12-24 17（+0）
 
 
 ---

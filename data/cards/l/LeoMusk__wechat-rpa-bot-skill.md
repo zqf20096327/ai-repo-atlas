@@ -1,6 +1,6 @@
 # LeoMusk/wechat-rpa-bot-skill
 
-⭐ 120 · 推送 2026-11-25 · [GitHub](https://github.com/LeoMusk/wechat-rpa-bot-skill) · [官网](https://yobot.yokoagi.com) · 组织维护 · 中文 README
+⭐ 122 · 推送 2026-12-23 · [GitHub](https://github.com/LeoMusk/wechat-rpa-bot-skill) · [官网](https://yobot.yokoagi.com) · 组织维护 · 中文 README
 
 **给 AI 智能体安装的微信 RPA 技能：本地 MCP 服务驱动微信操作**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeoMusk/wechat-rpa-bot-skill 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 110 --> 121
-    line [112, 111, 112, 113, 114, 116, 118, 120, 120]
+    title "LeoMusk/wechat-rpa-bot-skill 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 110 --> 123
+    line [111, 112, 113, 114, 116, 118, 120, 122]
 ```
 
-2026-11-24 112 → 2026-12-23 120（+8）
+2026-11-25 111 → 2026-12-24 122（+11）
 
 
 ---

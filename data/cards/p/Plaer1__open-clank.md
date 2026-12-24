@@ -1,6 +1,6 @@
 # Plaer1/open-clank
 
-⭐ 264 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Plaer1/open-clank) · 个人维护
+⭐ 265 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Plaer1/open-clank) · 个人维护
 
 **自托管聊天/笔记/文件/代码一体化工作区，agent 可直接改文件**
 
@@ -40,6 +40,18 @@ Open Clank 是一个自托管工作区应用，将聊天、笔记（Journal，�
 
 > L5: Open Clank is a self-hosted workspace for chat, notes, files and code. Keep a journal page beside the source it desc
 > L52: 2. Open the local address printed by the launcher and create the first administrator account. In **Settings → Provi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Plaer1/open-clank 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 263 --> 266
+    line [264, 265]
+```
+
+2026-12-23 264 → 2026-12-24 265（+1）
 
 
 ---

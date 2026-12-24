@@ -1,6 +1,6 @@
 # pathorsAI/parley
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/pathorsAI/parley) · [官网](https://parley.tw) · 组织维护 · 中文 README
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pathorsAI/parley) · [官网](https://parley.tw) · 组织维护 · 中文 README
 
 **本地优先的 AI 会议笔记与谈判教练应用，提供实时话术建议**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "pathorsAI/parley 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-12", "2026-12-24"]
     y-axis "stars" 27 --> 32
     line [28, 30, 31, 31]
 ```
 
-2026-11-24 28 → 2026-12-23 31（+3）
+2026-11-25 28 → 2026-12-24 31（+3）
 
 
 ---

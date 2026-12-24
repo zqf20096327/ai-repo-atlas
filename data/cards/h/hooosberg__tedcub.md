@@ -1,6 +1,6 @@
 # hooosberg/tedcub
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
 
 **本地优先的桌面多模型聊天 OS，可接入多种 AI CLI 与 API**
 
@@ -46,12 +46,12 @@ SOP.md 协议的桌面参考实现：以群聊形式编排多个 AI 智能体，
 ```mermaid
 xychart-beta
     title "hooosberg/tedcub 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 8 --> 18
-    line [9, 12, 15, 16, 17, 17]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 8 --> 19
+    line [9, 12, 15, 16, 17, 18]
 ```
 
-2026-12-16 9 → 2026-12-23 17（+8）
+2026-12-16 9 → 2026-12-24 18（+9）
 
 
 ---

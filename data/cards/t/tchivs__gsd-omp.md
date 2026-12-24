@@ -1,6 +1,6 @@
 # tchivs/gsd-omp
 
-⭐ 23 · JavaScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/tchivs/gsd-omp) · [官网](https://github.com/tchivs/gsd-omp#readme) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tchivs/gsd-omp) · [官网](https://github.com/tchivs/gsd-omp#readme) · 个人维护 · 中文 README
 
 **把 GSD 编排系统接入 Oh My Pi 的第三方宿主插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tchivs/gsd-omp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-17", "2026-12-24"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-11-24 21 → 2026-12-23 23（+2）
+2026-11-25 21 → 2026-12-24 23（+2）
 
 
 ---

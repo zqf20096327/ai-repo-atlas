@@ -1,6 +1,6 @@
 # bonc-ai/cogseed
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bonc-ai/cogseed) · [官网](https://cogseed.ai) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bonc-ai/cogseed) · [官网](https://cogseed.ai) · 组织维护 · 中文 README
 
 **个人伴侣 Agent：将确认后的经验转为可复用认知资产**
 
@@ -46,12 +46,12 @@ Electron 桌面端 Agent 工作区，在任务完成后提取偏好、约束与�
 ```mermaid
 xychart-beta
     title "bonc-ai/cogseed 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
     y-axis "stars" 18 --> 22
     line [19, 21, 21]
 ```
 
-2026-11-24 19 → 2026-12-23 21（+2）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

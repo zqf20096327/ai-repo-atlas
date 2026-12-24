@@ -47,12 +47,12 @@ QA Pilot 通过 MCP 协议将 Antigravity IDE、Claude Code、Cursor 等 AI 编�
 ```mermaid
 xychart-beta
     title "hoanghadhpt/qa-pilot 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # joeyism/claude-code-config
 
-⭐ 22 · Python · MIT · 推送 2026-01-04 · [GitHub](https://github.com/joeyism/claude-code-config) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-01-04 · [GitHub](https://github.com/joeyism/claude-code-config) · 个人维护
 
 **管理 Claude Code 配置文件的 TUI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joeyism/claude-code-config 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 20 --> 23
+    line [22, 21]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 21（-1）
 
 
 ---

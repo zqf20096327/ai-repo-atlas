@@ -41,6 +41,18 @@
 > L15: > **OryaObservability** (package `agent_obs`) is a Python 3.11+ async observability SDK for LLM agents — ReAct loop
 > L23: LLM agents are hard to operate blind. Traditional APM was built for request/response services, not for multi-step a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Reider85/OryaObservability 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-23 12 → 2026-12-24 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6d518002d12a` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # lwplugins/lw-site-manager
 
-⭐ 11 · PHP · GPL-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/lwplugins/lw-site-manager) · 组织维护
+⭐ 11 · PHP · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lwplugins/lw-site-manager) · 组织维护
 
 **面向 AI Agent 的 WordPress 站点维护插件（190 个 abilities + MCP 服务器）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lwplugins/lw-site-manager 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 11（+1）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

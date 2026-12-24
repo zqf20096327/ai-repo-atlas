@@ -1,6 +1,6 @@
 # xero00000/expert-streaming-engine
 
-⭐ 33 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
+⭐ 33 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
 **让消费级 PC/安卓手机本地运行更大 MoE 模型的推理引擎与桌面应用**
 
@@ -47,12 +47,12 @@ ESE 是基于 ik_llama.cpp 与 llama.cpp 构建的本地推理引擎和桌面应
 ```mermaid
 xychart-beta
     title "xero00000/expert-streaming-engine 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24"]
     y-axis "stars" 20 --> 34
     line [21, 22, 25, 26, 29, 30, 31, 33, 33]
 ```
 
-2026-11-24 21 → 2026-12-23 33（+12）
+2026-11-25 21 → 2026-12-24 33（+12）
 
 
 ---

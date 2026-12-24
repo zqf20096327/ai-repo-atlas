@@ -1,6 +1,6 @@
 # Sigmanih/SigmaStudioAI
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Sigmanih/SigmaStudioAI) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/Sigmanih/SigmaStudioAI) · 个人维护
 
 **本地 AI 工作台：统一编排本地与云端模型、Agent 与 MCP 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sigmanih/SigmaStudioAI 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

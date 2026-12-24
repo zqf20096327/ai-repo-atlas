@@ -1,6 +1,6 @@
 # dropbox/hqq
 
-⭐ 967 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dropbox/hqq) · [官网](https://dropbox.github.io/hqq_blog/) · 组织维护
+⭐ 968 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/dropbox/hqq) · [官网](https://dropbox.github.io/hqq_blog/) · 组织维护
 
 **大模型免校准量化库：分钟级完成 1-8bit 量化**
 
@@ -45,13 +45,13 @@ Dropbox 官方维护的 Half-Quadratic Quantization（HQQ/HQQ+）实现：一种
 
 ```mermaid
 xychart-beta
-    title "dropbox/hqq 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 962 --> 968
-    line [963, 964, 966, 967, 967]
+    title "dropbox/hqq 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 963 --> 969
+    line [964, 966, 967, 968]
 ```
 
-2026-11-24 963 → 2026-12-23 967（+4）
+2026-11-25 964 → 2026-12-24 968（+4）
 
 
 ---

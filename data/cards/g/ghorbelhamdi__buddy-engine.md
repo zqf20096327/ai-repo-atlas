@@ -45,13 +45,13 @@ C++20 从零编写的本地 LLM 推理引擎，在 Android 手机上离线运行
 
 ```mermaid
 xychart-beta
-    title "ghorbelhamdi/buddy-engine 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
+    title "ghorbelhamdi/buddy-engine 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 9
-    line [4, 5, 8]
+    line [4, 5, 8, 8]
 ```
 
-2026-12-19 4 → 2026-12-23 8（+4）
+2026-12-19 4 → 2026-12-24 8（+4）
 
 
 ---

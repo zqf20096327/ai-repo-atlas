@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "gagolews/clustering-benchmarks 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 43 --> 48
-    line [44, 45, 47, 47]
+    title "gagolews/clustering-benchmarks 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 44 --> 48
+    line [45, 47, 47]
 ```
 
-2026-11-24 44 → 2026-12-23 47（+3）
+2026-11-25 45 → 2026-12-24 47（+2）
 
 
 ---

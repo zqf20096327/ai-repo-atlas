@@ -1,6 +1,6 @@
 # agi-templar/Awesome-Small-Language-Model
 
-⭐ 20 · TeX · 推送 2026-04-20 · [GitHub](https://github.com/agi-templar/Awesome-Small-Language-Model) · 个人维护
+⭐ 21 · TeX · 推送 2026-04-20 · [GitHub](https://github.com/agi-templar/Awesome-Small-Language-Model) · 个人维护
 
 **开源小语言模型（≤13B）策展清单：权重、论文、技术与部署工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agi-templar/Awesome-Small-Language-Model 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 17 --> 22
+    line [18, 19, 20, 21]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 18 → 2026-12-24 21（+3）
 
 
 ---

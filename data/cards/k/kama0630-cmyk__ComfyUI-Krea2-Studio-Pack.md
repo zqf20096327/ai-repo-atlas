@@ -1,6 +1,6 @@
 # kama0630-cmyk/ComfyUI-Krea2-Studio-Pack
 
-⭐ 4 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack) · [官网](https://registry.comfy.org/publishers/kama0630/nodes/krea2-studio-pack) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kama0630-cmyk/ComfyUI-Krea2-Studio-Pack) · [官网](https://registry.comfy.org/publishers/kama0630/nodes/krea2-studio-pack) · 个人维护
 
 **为 ComfyUI 提供 Krea 2 多角色参考与角色生成的自定义节点与工作流包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kama0630-cmyk/ComfyUI-Krea2-Studio-Pack 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-19 3 → 2026-12-23 4（+1）
+2026-12-19 3 → 2026-12-24 4（+1）
 
 
 ---

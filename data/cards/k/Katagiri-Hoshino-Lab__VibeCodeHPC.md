@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Katagiri-Hoshino-Lab/VibeCodeHPC 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    title "Katagiri-Hoshino-Lab/VibeCodeHPC 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 43 --> 45
+    line [44, 44]
 ```
 
-2026-11-24 43 → 2026-12-23 44（+1）
+2026-11-25 44 → 2026-12-24 44（+0）
 
 
 ---

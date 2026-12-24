@@ -1,6 +1,6 @@
 # 10Nates/ollama-autocoder
 
-⭐ 158 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/10Nates/ollama-autocoder) · 个人维护
+⭐ 157 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/10Nates/ollama-autocoder) · 个人维护
 
 **调用 Ollama 的 VSCode 代码自动补全扩展**
 
@@ -45,12 +45,12 @@ VSCode 扩展，通过本地 Ollama API 端点生成代码补全：按键或命�
 ```mermaid
 xychart-beta
     title "10Nates/ollama-autocoder 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 156 --> 159
-    line [157, 158, 158]
+    line [157, 158, 157]
 ```
 
-2026-11-24 157 → 2026-12-23 158（+1）
+2026-11-25 157 → 2026-12-24 157（+0）
 
 
 ---

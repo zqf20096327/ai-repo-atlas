@@ -1,6 +1,6 @@
 # Alan5168/fapiao-clipper
 
-⭐ 17 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Alan5168/fapiao-clipper) · [官网](https://i.laoli.site) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Alan5168/fapiao-clipper) · [官网](https://i.laoli.site) · 个人维护 · 中文 README
 
 **中国发票自动识别与报销管理工具，个人与小微企业用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alan5168/fapiao-clipper 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 17]
 ```
 
-2026-12-16 17 → 2026-12-23 17（+0）
+2026-12-16 17 → 2026-12-24 17（+0）
 
 
 ---

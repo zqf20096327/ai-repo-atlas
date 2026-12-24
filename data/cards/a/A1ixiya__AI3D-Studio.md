@@ -1,6 +1,6 @@
 # A1ixiya/AI3D-Studio
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/A1ixiya/AI3D-Studio) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/A1ixiya/AI3D-Studio) · 个人维护 · 中文 README
 
 **为 DSH 与 Codex 提供参考图拆解、分部分 Blender 程序化建模的插件**
 
@@ -40,6 +40,18 @@ AI3D Studio 是面向 DeepSeek Harness（DSH）与 OpenAI Codex 的 Windows 原�
 > L3: **让多模态大模型拆解参考图、智能选择合适的能力、分部分在 Blender 中真正建模。**
 > L7: AI3D Studio 是面向 DeepSeek Harness（DSH）与 OpenAI Codex 的 Windows 原生插件。它不把“生成一张 3D 效果图”当作建模，也不调用图像生成 3D 或文本生成 3D 的生成式模型。
 > L54: ### 1. 大模型才是建模者
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "A1ixiya/AI3D-Studio 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

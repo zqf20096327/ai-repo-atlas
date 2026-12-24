@@ -1,6 +1,6 @@
 # tobyandrews1985/basketeer
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tobyandrews1985/basketeer) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tobyandrews1985/basketeer) · 个人维护
 
 **面向开发者的 Tesco 超市账户 TypeScript SDK：用代码/终端/AI agent 完成购物**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tobyandrews1985/basketeer 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 18 --> 25
-    line [19, 20, 21, 22, 23, 24, 24]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 18 --> 26
+    line [19, 20, 21, 22, 23, 24, 25]
 ```
 
-2026-11-24 19 → 2026-12-23 24（+5）
+2026-11-25 19 → 2026-12-24 25（+6）
 
 
 ---

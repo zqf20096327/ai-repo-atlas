@@ -1,6 +1,6 @@
 # xinbetween/learn-llm-inference-from-scratch
 
-⭐ 16 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/xinbetween/learn-llm-inference-from-scratch) · [官网](https://llminference.xinbetween.com/) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-09-27 · [GitHub](https://github.com/xinbetween/learn-llm-inference-from-scratch) · [官网](https://llminference.xinbetween.com/) · 个人维护 · 中文 README
 
 **从零构建 LLM 推理引擎的动手教程（20 章 NumPy 实现）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xinbetween/learn-llm-inference-from-scratch 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 9 --> 17
-    line [10, 11, 12, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 9 --> 18
+    line [10, 11, 12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-24 10 → 2026-12-23 16（+6）
+2026-11-25 10 → 2026-12-24 17（+7）
 
 
 ---

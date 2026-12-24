@@ -1,6 +1,6 @@
 # pyk-boo/ai-interview-helper
 
-⭐ 30 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
+⭐ 31 · JavaScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/pyk-boo/ai-interview-helper) · [官网](https://pyk-boo.github.io/ai-interview-helper/) · 个人维护
 
 **面向求职者的实时 AI 面试辅助桌面应用**
 
@@ -46,12 +46,12 @@ Electron 桌面应用，定位为候选人一方的面试辅助工具：通过 W
 ```mermaid
 xychart-beta
     title "pyk-boo/ai-interview-helper 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 21 --> 31
-    line [22, 25, 27, 26, 27, 28, 27, 29, 30, 30]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-16", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 21 --> 32
+    line [22, 25, 27, 26, 27, 28, 27, 29, 30, 31]
 ```
 
-2026-11-24 22 → 2026-12-23 30（+8）
+2026-11-25 22 → 2026-12-24 31（+9）
 
 
 ---

@@ -45,12 +45,12 @@ ICML 2026 论文 'The Personality Illusion' 的官方代码仓库，研究 LLM �
 ```mermaid
 xychart-beta
     title "psychology-of-AI/Personality-Illusion 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
     y-axis "stars" 73 --> 76
     line [74, 75, 75]
 ```
 
-2026-11-24 74 → 2026-12-23 75（+1）
+2026-11-25 74 → 2026-12-24 75（+1）
 
 
 ---

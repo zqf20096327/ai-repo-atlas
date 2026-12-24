@@ -1,6 +1,6 @@
 # abhinav-bohra/abhinav-bohra.github.io
 
-⭐ 14 · HTML · 推送 2026-09-25 · [GitHub](https://github.com/abhinav-bohra/abhinav-bohra.github.io) · [官网](https://abhinav-bohra.github.io/) · 个人维护
+⭐ 14 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/abhinav-bohra/abhinav-bohra.github.io) · [官网](https://abhinav-bohra.github.io/) · 个人维护
 
 **展示 ML 与软件工程项目的个人作品集网站**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "abhinav-bohra/abhinav-bohra.github.io 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

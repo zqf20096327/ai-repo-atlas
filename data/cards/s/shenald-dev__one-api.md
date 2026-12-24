@@ -1,6 +1,6 @@
 # shenald-dev/one-api
 
-⭐ 37 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/shenald-dev/one-api) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
+⭐ 38 · JavaScript · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/shenald-dev/one-api) · [官网](https://shenald-portfolio.vercel.app) · 个人维护
 
 **面向开发者的多上游 LLM 网关：统一 OpenAI 兼容 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shenald-dev/one-api 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 29 --> 38
-    line [30, 31, 32, 33, 34, 35, 36, 37]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 30 --> 39
+    line [31, 32, 33, 34, 35, 36, 37, 38]
 ```
 
-2026-11-24 30 → 2026-12-23 37（+7）
+2026-11-25 31 → 2026-12-24 38（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # Embervy-ai/embervy
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Embervy-ai/embervy) · [官网](https://embervy.ai) · 组织维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Embervy-ai/embervy) · [官网](https://embervy.ai) · 组织维护
 
 **自托管服务器上给 AI agent 提供持久记忆与完整历史的运行层**
 
@@ -46,12 +46,12 @@ Embervy 把 agent 的记忆、身份、排序上下文与逐字历史放在模�
 ```mermaid
 xychart-beta
     title "Embervy-ai/embervy 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 3 --> 12
     line [4, 9, 11, 11]
 ```
 
-2026-12-14 4 → 2026-12-23 11（+7）
+2026-12-14 4 → 2026-12-24 11（+7）
 
 
 ---

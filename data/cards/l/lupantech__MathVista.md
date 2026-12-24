@@ -1,6 +1,6 @@
 # lupantech/MathVista
 
-⭐ 368 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/lupantech/MathVista) · [官网](https://mathvista.github.io/) · 组织维护
+⭐ 368 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/lupantech/MathVista) · [官网](https://mathvista.github.io/) · 组织维护
 
 **评测视觉语境数学推理的基准数据集与评测代码（6,141 例）**
 
@@ -45,12 +45,12 @@ ICLR 2024 论文的配套仓库：MathVista 基准由 28 个既有 多模态数�
 ```mermaid
 xychart-beta
     title "lupantech/MathVista 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
     y-axis "stars" 366 --> 369
     line [367, 368, 368]
 ```
 
-2026-11-24 367 → 2026-12-23 368（+1）
+2026-11-25 367 → 2026-12-24 368（+1）
 
 
 ---

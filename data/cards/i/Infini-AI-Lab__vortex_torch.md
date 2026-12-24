@@ -1,6 +1,6 @@
 # Infini-AI-Lab/vortex_torch
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/Infini-AI-Lab/vortex_torch) · [官网](https://infini-ai-lab.github.io/vortex_torch/) · 组织维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/Infini-AI-Lab/vortex_torch) · [官网](https://infini-ai-lab.github.io/vortex_torch/) · 组织维护
 
 **面向 AI Agent 的可编程稀疏注意力算法设计与评测框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Infini-AI-Lab/vortex_torch 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 68 --> 74
-    line [69, 70, 71, 72, 73, 73]
+    title "Infini-AI-Lab/vortex_torch 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 69 --> 75
+    line [70, 71, 72, 73, 74]
 ```
 
-2026-11-24 69 → 2026-12-23 73（+4）
+2026-11-25 70 → 2026-12-24 74（+4）
 
 
 ---

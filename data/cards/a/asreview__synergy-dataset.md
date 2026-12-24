@@ -1,6 +1,6 @@
 # asreview/synergy-dataset
 
-⭐ 122 · Python · CC0-1.0 · 推送 2026-12-13 · [GitHub](https://github.com/asreview/synergy-dataset) · 组织维护
+⭐ 122 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/asreview/synergy-dataset) · 组织维护
 
 **系统综述文献筛选的开放机器学习数据集（114 篇综述/168,948 条记录）**
 
@@ -45,12 +45,12 @@ SYNERGY+ 是 SYNERGY 数据集的新版本，面向系统综述中的文献筛�
 ```mermaid
 xychart-beta
     title "asreview/synergy-dataset 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-16", "2026-12-24"]
     y-axis "stars" 119 --> 123
     line [120, 121, 122, 122]
 ```
 
-2026-11-24 120 → 2026-12-23 122（+2）
+2026-11-25 120 → 2026-12-24 122（+2）
 
 
 ---

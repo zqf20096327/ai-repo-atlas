@@ -1,10 +1,10 @@
 # Zleap-AI/SAG-Wiki
 
-⭐ 2,229 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag.wiki) · 组织维护 · 中文 README
+⭐ 2,240 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Zleap-AI/SAG-Wiki) · [官网](https://sag.wiki) · 组织维护 · 中文 README
 
-**面向个人与 agent 的本地知识库：索引检索文档并溯源问答**
+**面向个人与 Agent 的轻量本地知识库，免 LLM 调用建索引与检索**
 
-本地文件知识库工具：将文件夹建立索引（索引与检索不调用 LLM），提供快速搜索、SAG2 证据检索与带引用的问答，可点击引用查看原文段落。桌面端基于 Tauri/Svelte，支持 PDF/Office/EPUB/CHM 转换，图像识别与音视频转录为按需下载的可选组件；另提供 Rust 编写的 CLI，可独立于桌面运行，并配有面向 Claude Code、Codex、OpenCode 的 Skill 安装入口。快速检索无需 API key，深度检索与问答需配置决策模型与回答模型。
+Rust + Tauri + Svelte 构建的桌面/CLI 知识库：添加本地文件夹后建立索引并检索，索引与检索不调用 LLM，支持带引用溯源的问答、Markdown 编辑与关系浏览。1.0.0 加入网站发布（Markdown 转 RSS 站点）、订阅离线保存与 Discover 浏览。数据源可导入 Notion、飞书、钉钉文档、语雀、GitHub 等。检索依赖其自研 SAG2 方法（Jev 证据打分 + 查询期扩展），深度检索与问答需配置决策模型/回答模型；macOS/Windows 提供安装包，CLI 经 npm 分发，可在 Linux 浏览器模式运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 索引与检索不调用 LLM，无需单独数据库
-- SAG2 证据检索，答案可点击引用定位原文段落
-- CLI 可独立运行并提供 Claude Code/Codex/OpenCode 的 Skill 安装
-- 可导入 Notion/飞书/语雀/GitHub 等在线数据源
+- SAG2 检索：建索引与检索均无需 LLM 调用，百万字符约 200ms
+- 问答附引用，可点击查看原文出处段落
+- 为 Claude Code、Codex、OpenCode 提供 Skill 与 CLI 接入
+- PDF/Office/EPUB/CHM 开箱转换，OCR 与音视频转写为可选组件
 
 ## 适用场景
 
-- 把本地文档和笔记变成可搜索的知识库
-- 跨文件提问并核对答案引用的原文
-- 让编码 agent 直接查询同一份知识库
-- 将 Markdown 文件夹发布为带 RSS 的网站
+- 把本地文档、笔记、代码文件夹变成可搜索的知识库
+- 让编码 Agent 通过 CLI 检索项目知识并带出处回答
+- 将 Notion/飞书/语雀等在线内容定期同步到本地检索
+- 把 Markdown 文件夹发布成带 RSS 的网站
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L16:  A lightweight knowledge base for people and agents. Index and search your local files without LLM calls, then ask 
-> L45: - **Fast:** index a million characters in approximately **200 ms**, with no LLM calls for indexing or retrieval.
 > L70: SAG-Wiki runs on **SAG2, our original retrieval method**. It builds a local index without embeddings or LLM calls, 
+> L132: SAG supports **Claude Code, Codex, and OpenCode**. The Skill includes CLI installation, configuration, project ind
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Zleap-AI/SAG-Wiki 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 1533 --> 2292
-    line [1596, 1657, 1688, 1698, 1713, 1721, 1732, 1753, 1767, 1773, 1783, 1785, 1794, 1802, 1962, 2024, 2050, 2072, 2102, 2147, 2153, 2184, 2192, 2197, 2206, 2220, 2229]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1599 --> 2298
+    line [1657, 1688, 1698, 1713, 1721, 1732, 1753, 1767, 1773, 1783, 1785, 1794, 1802, 1962, 2024, 2050, 2072, 2102, 2147, 2153, 2184, 2192, 2197, 2206, 2220, 2229, 2240]
 ```
 
-2026-11-24 1,596 → 2026-12-23 2,229（+633）
+2026-11-25 1,657 → 2026-12-24 2,240（+583）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `051d5f6a669a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `db678dbb791c` · [字段定义](../../DATASET.md)*

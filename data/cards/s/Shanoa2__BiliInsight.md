@@ -1,6 +1,6 @@
 # Shanoa2/BiliInsight
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Shanoa2/BiliInsight) · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-07-10 · [GitHub](https://github.com/Shanoa2/BiliInsight) · 个人维护 · 中文 README
 
 **B 站评论区视频问答 Agent：@机器人即可提问任意视频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Shanoa2/BiliInsight 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

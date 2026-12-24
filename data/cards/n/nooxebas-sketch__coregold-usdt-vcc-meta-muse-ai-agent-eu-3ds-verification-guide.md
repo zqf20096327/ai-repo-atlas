@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide
 
-⭐ 7 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 21 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向欧洲用户讲解 3DS 验证并提供 CoreGold 虚拟卡绑定钱包教程**
 
@@ -38,6 +38,18 @@
 
 > L9: **Plain-English Breakdown: What Is 3DS (3D Secure) Verification?**
 > L12: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nooxebas-sketch/coregold-usdt-vcc-meta-muse-ai-agent-eu-3ds-verification-guide 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 22
+    line [7, 21]
+```
+
+2026-12-23 7 → 2026-12-24 21（+14）
 
 
 ---

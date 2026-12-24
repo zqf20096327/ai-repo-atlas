@@ -1,6 +1,6 @@
 # liushh39/IVIF-Code-Interpretation
 
-⭐ 182 · 推送 2026-09-17 · [GitHub](https://github.com/liushh39/IVIF-Code-Interpretation) · 个人维护 · 中文 README
+⭐ 183 · 推送 2026-09-17 · [GitHub](https://github.com/liushh39/IVIF-Code-Interpretation) · 个人维护 · 中文 README
 
 **面向图像融合研究者的红外-可见光融合方法与代码汇总清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liushh39/IVIF-Code-Interpretation 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 175 --> 183
-    line [176, 177, 178, 180, 181, 182, 182]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 175 --> 184
+    line [176, 177, 178, 180, 181, 182, 183]
 ```
 
-2026-11-24 176 → 2026-12-23 182（+6）
+2026-11-25 176 → 2026-12-24 183（+7）
 
 
 ---

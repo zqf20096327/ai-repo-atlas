@@ -1,6 +1,6 @@
 # itsthecsguy/makase
 
-⭐ 42 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
+⭐ 44 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
 **Omarchy 桌面的自然语言设置工具：输入需求转为白名单内操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "itsthecsguy/makase 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 14 --> 44
-    line [16, 31, 40, 42, 41, 42, 42]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 14 --> 46
+    line [16, 31, 40, 42, 41, 42, 44]
 ```
 
-2026-12-12 16 → 2026-12-23 42（+26）
+2026-12-12 16 → 2026-12-24 44（+28）
 
 
 ---

@@ -1,6 +1,6 @@
 # skingko/PastAi
 
-⭐ 40 · Swift · MIT · 推送 2026-11-03 · [GitHub](https://github.com/skingko/PastAi) · [官网](https://github.com/skingko/PastAi/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · Swift · MIT · 推送 2026-11-03 · [GitHub](https://github.com/skingko/PastAi) · [官网](https://github.com/skingko/PastAi/releases/latest) · 个人维护 · 中文 README
 
 **带 AI 代理的 macOS 剪贴板管理器与划词工具栏**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "skingko/PastAi 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-24"]
     y-axis "stars" 39 --> 55
-    line [54, 53, 54, 53, 41, 40, 41, 40, 40]
+    line [54, 53, 54, 53, 41, 40, 41, 40, 41]
 ```
 
-2026-11-24 54 → 2026-12-23 40（-14）
+2026-11-25 54 → 2026-12-24 41（-13）
 
 
 ---

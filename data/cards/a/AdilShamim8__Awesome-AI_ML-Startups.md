@@ -1,6 +1,6 @@
 # AdilShamim8/Awesome-AI_ML-Startups
 
-⭐ 10 · HTML · MIT · 推送 2026-10-24 · [GitHub](https://github.com/AdilShamim8/Awesome-AI_ML-Startups) · [官网](https://adilshamim8.github.io/Awesome-AI_ML-Startups/) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-10-24 · [GitHub](https://github.com/AdilShamim8/Awesome-AI_ML-Startups) · [官网](https://adilshamim8.github.io/Awesome-AI_ML-Startups/) · 个人维护
 
 **每月更新的 AI/ML 创业公司数据追踪集（118 家公司+193 起融资事件）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/Awesome-AI_ML-Startups 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

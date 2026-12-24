@@ -1,6 +1,6 @@
 # node-llm/node-llm
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
 
 **Node.js 后端 LLM 运行时：统一 API 接入多提供商模型**
 
@@ -47,12 +47,12 @@ NodeLLM 是面向 Node.js 的后端 LLM 编排层，将 OpenAI、Anthropic、Gem
 ```mermaid
 xychart-beta
     title "node-llm/node-llm 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-24 41 → 2026-12-23 42（+1）
+2026-11-25 41 → 2026-12-24 42（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # gabrielxcom/ELYSY
 
-⭐ 13 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/gabrielxcom/ELYSY) · [官网](https://gabrielx.com/open-source-mit-ai-tools/) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-09-09 · [GitHub](https://github.com/gabrielxcom/ELYSY) · [官网](https://gabrielx.com/open-source-mit-ai-tools/) · 个人维护
 
 **给音乐爱好者的本地歌词逐字卡拉OK同步工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gabrielxcom/ELYSY 星数(近 6 点)"
-    x-axis ["2026-10-19", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 14
-    line [3, 10, 11, 12, 13, 13]
+    x-axis ["2026-10-19", "2026-12-04", "2026-12-05", "2026-12-17", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 15
+    line [3, 10, 11, 12, 13, 14]
 ```
 
-2026-10-19 3 → 2026-12-23 13（+10）
+2026-10-19 3 → 2026-12-24 14（+11）
 
 
 ---

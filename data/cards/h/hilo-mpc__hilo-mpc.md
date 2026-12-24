@@ -1,6 +1,6 @@
 # hilo-mpc/hilo-mpc
 
-⭐ 203 · Python · LGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/hilo-mpc/hilo-mpc) · [官网](https://www.ccps.tu-darmstadt.de/research_ccps/hilo_mpc/) · 组织维护
+⭐ 204 · Python · LGPL-3.0 · 推送 2026-04-03 · [GitHub](https://github.com/hilo-mpc/hilo-mpc) · [官网](https://www.ccps.tu-darmstadt.de/research_ccps/hilo_mpc/) · 组织维护
 
 **机器学习支持的最优控制与估计 Python 工具箱**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hilo-mpc/hilo-mpc 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 200 --> 204
-    line [201, 202, 203, 203]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 200 --> 205
+    line [201, 202, 203, 204]
 ```
 
-2026-11-24 201 → 2026-12-23 203（+2）
+2026-11-25 201 → 2026-12-24 204（+3）
 
 
 ---

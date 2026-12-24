@@ -1,6 +1,6 @@
 # Ker0el/StarryVT
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Ker0el/StarryVT) · 个人维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-05 · [GitHub](https://github.com/Ker0el/StarryVT) · 个人维护 · 中文 README
 
 **Windows 视频翻译工具：AI 字幕+中文配音+成片，支持 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Ker0el/StarryVT 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-24"]
     y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    line [13, 14, 15, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 15（+2）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

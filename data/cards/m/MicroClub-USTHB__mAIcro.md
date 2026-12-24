@@ -1,6 +1,6 @@
 # MicroClub-USTHB/mAIcro
 
-⭐ 41 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MicroClub-USTHB/mAIcro) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/MicroClub-USTHB/mAIcro) · 组织维护
 
 **面向社区与组织的 RAG 知识问答服务（基于 Discord）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MicroClub-USTHB/mAIcro 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 40 --> 42
-    line [41, 41]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 38 --> 42
+    line [41, 39]
 ```
 
-2026-11-24 41 → 2026-12-23 41（+0）
+2026-11-25 41 → 2026-12-24 39（-2）
 
 
 ---

@@ -40,6 +40,18 @@
 > L3: Strata is a locally-deployed, 7-billion parameter Retrieval-Augmented Generation (RAG) pipeline built for deep archa
 > L39: 1. **Smart Intent Routing:** Strata uses a custom regex router in its Streamlit UI. If you say "hello" or ask a gen
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srihari2020/Strata 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7515eed28597` · [字段定义](../../DATASET.md)*

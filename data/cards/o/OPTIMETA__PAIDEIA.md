@@ -1,6 +1,6 @@
 # OPTIMETA/PAIDEIA
 
-⭐ 95 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/OPTIMETA/PAIDEIA) · [官网](https://taewoopark.com/projects/paideia) · 个人维护 · 中文 README
+⭐ 96 · Python · MIT · 推送 2026-07-11 · [GitHub](https://github.com/OPTIMETA/PAIDEIA) · [官网](https://taewoopark.com/projects/paideia) · 个人维护 · 中文 README
 
 **把个人课程资料转化为本地学习图谱的备考用 Claude Code 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OPTIMETA/PAIDEIA 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 92 --> 96
-    line [93, 94, 95, 95]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 92 --> 97
+    line [93, 94, 95, 96]
 ```
 
-2026-11-24 93 → 2026-12-23 95（+2）
+2026-11-25 93 → 2026-12-24 96（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # TykTechnologies/ai-studio
 
-⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/TykTechnologies/ai-studio) · [官网](https://tyk.io/tyk-ai-studio/) · 组织维护
+⭐ 11 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/TykTechnologies/ai-studio) · [官网](https://tyk.io/tyk-ai-studio/) · 组织维护
 
 **给企业统一管理、治理与接入 AI 的开源网关平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TykTechnologies/ai-studio 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

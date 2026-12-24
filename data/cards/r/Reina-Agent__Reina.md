@@ -1,6 +1,6 @@
 # Reina-Agent/Reina
 
-⭐ 33 · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 组织维护 · 中文 README
+⭐ 33 · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Reina-Agent/Reina) · [官网](https://github.com/Reina-Agent/Reina/releases/latest) · 组织维护 · 中文 README
 
 **本地优先的桌面/CLI AI Agent，管理编码任务与多智能体协作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reina-Agent/Reina 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

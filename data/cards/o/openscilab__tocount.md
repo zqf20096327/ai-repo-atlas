@@ -1,6 +1,6 @@
 # openscilab/tocount
 
-⭐ 24 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/openscilab/tocount) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openscilab/tocount) · 组织维护
 
 **轻量级 token 数估算库：多种规则与 ML 策略估计文本 token 数**
 
@@ -46,12 +46,12 @@ Python 库 ToCount，用规则与机器学习两类方法估算文本的 token �
 ```mermaid
 xychart-beta
     title "openscilab/tocount 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

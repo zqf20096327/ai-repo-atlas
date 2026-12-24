@@ -1,6 +1,6 @@
 # sai-foundation/s-code
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/sai-foundation/s-code) · [官网](https://code.sai.foundation) · 组织维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sai-foundation/s-code) · [官网](https://code.sai.foundation) · 组织维护
 
 **面向开发者的安全、快速、可自进化的编码 agent**
 
@@ -40,6 +40,18 @@
 > L1: # S-Code: **safe, speedy, and self-evolving coding agent**
 > L53: Choose your provider, enter your API key and pick a model.
 > L66: **SAI · OpenAI · Claude · Gemini · DeepSeek · OpenRouter · Local · Custom**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sai-foundation/s-code 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
 
 
 ---

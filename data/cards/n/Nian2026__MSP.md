@@ -1,6 +1,6 @@
 # Nian2026/MSP
 
-⭐ 16 · JavaScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Nian2026/MSP) · 个人维护
+⭐ 17 · JavaScript · Apache-2.0 · 推送 2026-07-23 · [GitHub](https://github.com/Nian2026/MSP) · 个人维护
 
 **面向 AI agent 的应用内命令运行时协议与 Swift SDK**
 
@@ -45,12 +45,12 @@ Model Shell Protocol（MSP）定义应用内部的操作系统语义层：把应
 ```mermaid
 xychart-beta
     title "Nian2026/MSP 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 16（+1）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

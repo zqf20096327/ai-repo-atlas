@@ -1,6 +1,6 @@
 # irtazahashmi/ironpet
 
-⭐ 16 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
+⭐ 16 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/irtazahashmi/ironpet) · [官网](https://ironpet.ai) · 个人维护
 
 **在 Mac/iPhone/Watch 上监控并批准编程 agent 的桌面伴侣应用**
 
@@ -45,13 +45,13 @@ ironpet 是一款开源桌面宠物形态的 agent 管理伴侣：通过 hooks �
 
 ```mermaid
 xychart-beta
-    title "irtazahashmi/ironpet 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "irtazahashmi/ironpet 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-21 15 → 2026-12-23 16（+1）
+2026-12-21 15 → 2026-12-24 16（+1）
 
 
 ---

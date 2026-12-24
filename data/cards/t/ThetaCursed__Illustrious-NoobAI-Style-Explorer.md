@@ -1,6 +1,6 @@
 # ThetaCursed/Illustrious-NoobAI-Style-Explorer
 
-⭐ 101 · JavaScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/ThetaCursed/Illustrious-NoobAI-Style-Explorer) · [官网](https://xlstyles.thetacursed.com/) · 个人维护
+⭐ 103 · JavaScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/ThetaCursed/Illustrious-NoobAI-Style-Explorer) · [官网](https://xlstyles.thetacursed.com/) · 个人维护
 
 **面向 Illustrious XL/NoobAI-XL 用户的 16,000+ 画师风格视觉参考库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThetaCursed/Illustrious-NoobAI-Style-Explorer 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 94 --> 102
-    line [95, 96, 97, 98, 99, 100, 101]
+    title "ThetaCursed/Illustrious-NoobAI-Style-Explorer 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 94 --> 104
+    line [95, 96, 97, 98, 99, 100, 101, 103]
 ```
 
-2026-11-24 95 → 2026-12-23 101（+6）
+2026-11-25 95 → 2026-12-24 103（+8）
 
 
 ---

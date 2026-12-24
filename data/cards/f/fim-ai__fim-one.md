@@ -1,6 +1,6 @@
 # fim-ai/fim-one
 
-⭐ 1,593 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
+⭐ 1,594 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/fim-ai/fim-one) · [官网](https://one.fim.ai) · 组织维护 · 中文 README
 
 **面向全球×中国企业的一体化自托管 Agent 编排平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fim-ai/fim-one 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 1588 --> 1594
-    line [1589, 1590, 1591, 1592, 1593, 1593]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-18", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 1588 --> 1595
+    line [1589, 1590, 1591, 1592, 1593, 1594]
 ```
 
-2026-11-24 1,589 → 2026-12-23 1,593（+4）
+2026-11-25 1,589 → 2026-12-24 1,594（+5）
 
 
 ---

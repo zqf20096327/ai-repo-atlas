@@ -1,6 +1,6 @@
 # fenxer/llm-things
 
-⭐ 624 · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fenxer/llm-things) · [官网](https://df.fenx.work/llm-things/) · 个人维护 · 中文 README
+⭐ 625 · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fenxer/llm-things) · [官网](https://df.fenx.work/llm-things/) · 个人维护 · 中文 README
 
 **LLM 主题梗图与贴纸合集（png/svg）**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "fenxer/llm-things 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 620 --> 625
-    line [621, 623, 622, 621, 623, 624]
+    title "fenxer/llm-things 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 620 --> 626
+    line [621, 623, 622, 621, 623, 624, 625]
 ```
 
-2026-11-24 621 → 2026-12-23 624（+3）
+2026-11-25 621 → 2026-12-24 625（+4）
 
 
 ---

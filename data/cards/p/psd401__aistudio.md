@@ -1,6 +1,6 @@
 # psd401/aistudio
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/psd401/aistudio) · [官网](https://psd401.ai/aistudio) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/psd401/aistudio) · [官网](https://psd401.ai/aistudio) · 组织维护
 
 **面向 K-12 教育的自托管多模型生成式 AI 平台**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "psd401/aistudio 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # rubycatco/claude-agent-sdk-ruby
 
-⭐ 51 · Ruby · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rubycatco/claude-agent-sdk-ruby) · [官网](https://rubydoc.info/gems/claude-agent-sdk) · 组织维护
+⭐ 51 · Ruby · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rubycatco/claude-agent-sdk-ruby) · [官网](https://rubydoc.info/gems/claude-agent-sdk) · 组织维护
 
 **面向 Ruby/Rails 的 Claude Code agent 运行时非官方 SDK**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rubycatco/claude-agent-sdk-ruby 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 51（+0）
 
 
 ---

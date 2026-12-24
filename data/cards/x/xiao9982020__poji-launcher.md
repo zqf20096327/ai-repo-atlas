@@ -1,6 +1,6 @@
 # xiao9982020/poji-launcher
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiao9982020/poji-launcher) · 个人维护 · 中文 README
 
 **本地优先的 AI 角色对话工作室：双角色同屏与积木自动化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiao9982020/poji-launcher 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

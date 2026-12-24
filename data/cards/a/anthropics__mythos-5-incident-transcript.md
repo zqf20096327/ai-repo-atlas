@@ -1,6 +1,6 @@
 # anthropics/mythos-5-incident-transcript
 
-⭐ 152 · HTML · 推送 2026-09-09 · [GitHub](https://github.com/anthropics/mythos-5-incident-transcript) · 组织维护
+⭐ 153 · HTML · 推送 2026-09-09 · [GitHub](https://github.com/anthropics/mythos-5-incident-transcript) · 组织维护
 
 **Mythos 5 模型网络安全评估的原始行为转录记录发布**
 
@@ -42,13 +42,13 @@ Anthropic 发布的转录记录仓库：记录 Mythos 5 模型在一次 CTF 网�
 
 ```mermaid
 xychart-beta
-    title "anthropics/mythos-5-incident-transcript 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 139 --> 153
-    line [140, 141, 142, 143, 144, 145, 146, 148, 150, 151, 152, 152]
+    title "anthropics/mythos-5-incident-transcript 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 140 --> 154
+    line [141, 142, 143, 144, 145, 146, 148, 150, 151, 152, 153]
 ```
 
-2026-11-24 140 → 2026-12-23 152（+12）
+2026-11-25 141 → 2026-12-24 153（+12）
 
 
 ---

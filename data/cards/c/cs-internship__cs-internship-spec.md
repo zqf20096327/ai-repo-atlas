@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "cs-internship/cs-internship-spec 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 85 --> 89
-    line [86, 88, 88]
+    title "cs-internship/cs-internship-spec 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 87 --> 89
+    line [88, 88]
 ```
 
-2026-11-24 86 → 2026-12-23 88（+2）
+2026-11-25 88 → 2026-12-24 88（+0）
 
 
 ---

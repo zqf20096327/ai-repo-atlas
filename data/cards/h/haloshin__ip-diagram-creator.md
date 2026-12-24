@@ -1,6 +1,6 @@
 # haloshin/ip-diagram-creator
 
-⭐ 273 · MIT · 推送 2026-06-26 · [GitHub](https://github.com/haloshin/ip-diagram-creator) · 个人维护 · 中文 README
+⭐ 274 · MIT · 推送 2026-06-26 · [GitHub](https://github.com/haloshin/ip-diagram-creator) · 个人维护 · 中文 README
 
 **面向个人 IP 创作者的 Agent 技能：把形象与内容生成为图解**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "haloshin/ip-diagram-creator 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 269 --> 275
-    line [270, 271, 272, 271, 272, 274, 273, 273]
+    title "haloshin/ip-diagram-creator 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 270 --> 275
+    line [271, 272, 271, 272, 274, 273, 274]
 ```
 
-2026-11-24 270 → 2026-12-23 273（+3）
+2026-11-25 271 → 2026-12-24 274（+3）
 
 
 ---

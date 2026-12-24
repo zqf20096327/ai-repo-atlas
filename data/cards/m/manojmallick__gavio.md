@@ -1,6 +1,6 @@
 # manojmallick/gavio
 
-⭐ 10 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/manojmallick/gavio) · [官网](https://manojmallick.github.io/gavio) · 个人维护
+⭐ 12 · Java · MIT · 推送 2026-12-20 · [GitHub](https://github.com/manojmallick/gavio) · [官网](https://manojmallick.github.io/gavio) · 个人维护
 
 **给生产系统提供 LLM 请求拦截层的 AI 网关库**
 
@@ -46,12 +46,12 @@ Gavio 位于应用与 LLM 提供商之间，请求经 pre/post 拦截器链处�
 ```mermaid
 xychart-beta
     title "manojmallick/gavio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
 ```
 
-2026-12-21 10 → 2026-12-23 10（+0）
+2026-12-21 10 → 2026-12-24 12（+2）
 
 
 ---

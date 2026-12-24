@@ -42,6 +42,18 @@
 > L73: > 当前实现：`/ai/image` 支持 OpenAI 兼容的图片生成和参考图编辑；`/ai/audio` 支持 MiniMax 音色设计及试听音频；`/ai/video` 支持 Seedance 任务提交、查询和成片保存；`/
 > L44: - **模型管理与工作流接入**：文本 / 图片 / 视频 / 音频四类模型配置，内置 AutoDL ComfyUI、RunningHub、LiblibAI、ComfyUI 原生与自定义工作流模板，一键填入并从 API 自动拉取远
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zkloss/CDTV 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c0d5922f02c0` · [字段定义](../../DATASET.md)*

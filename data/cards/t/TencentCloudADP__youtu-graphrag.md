@@ -1,6 +1,6 @@
 # TencentCloudADP/youtu-graphrag
 
-⭐ 1,281 · Python · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/TencentCloudADP/youtu-graphrag) · [官网](https://arxiv.org/abs/2508.19855) · 组织维护 · 中文 README
+⭐ 1,280 · Python · NOASSERTION · 推送 2026-02-26 · [GitHub](https://github.com/TencentCloudADP/youtu-graphrag) · [官网](https://arxiv.org/abs/2508.19855) · 组织维护 · 中文 README
 
 **腾讯优图的 GraphRAG 框架：图谱构建+多智能体检索的复杂推理问答**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TencentCloudADP/youtu-graphrag 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23"]
+    title "TencentCloudADP/youtu-graphrag 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24"]
     y-axis "stars" 1276 --> 1282
-    line [1278, 1279, 1278, 1279, 1278, 1277, 1279, 1280, 1279, 1280, 1281, 1281]
+    line [1279, 1278, 1279, 1278, 1277, 1279, 1280, 1279, 1280, 1281, 1280]
 ```
 
-2026-11-24 1,278 → 2026-12-23 1,281（+3）
+2026-11-25 1,279 → 2026-12-24 1,280（+1）
 
 
 ---

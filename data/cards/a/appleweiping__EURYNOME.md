@@ -1,6 +1,6 @@
 # appleweiping/EURYNOME
 
-⭐ 131 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/appleweiping/EURYNOME) · 个人维护
+⭐ 130 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/appleweiping/EURYNOME) · 个人维护
 
 **面向仓库级编码 agent 的反过拟合程序修复运行时**
 
@@ -46,12 +46,12 @@ EURYNOME 是一个面向自主软件工程的运行时与反事实程序修复�
 ```mermaid
 xychart-beta
     title "appleweiping/EURYNOME 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-23"]
-    y-axis "stars" 130 --> 132
-    line [131, 131]
+    x-axis ["2026-12-09", "2026-12-24"]
+    y-axis "stars" 129 --> 132
+    line [131, 130]
 ```
 
-2026-12-09 131 → 2026-12-23 131（+0）
+2026-12-09 131 → 2026-12-24 130（-1）
 
 
 ---

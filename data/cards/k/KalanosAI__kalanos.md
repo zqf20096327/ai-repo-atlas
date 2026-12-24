@@ -1,6 +1,6 @@
 # KalanosAI/kalanos
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/KalanosAI/kalanos) · [官网](https://kalanos.ai/grader) · 组织维护
 
 **机器人数据集质量 CLI：训练前审计录制数据**
 
@@ -39,6 +39,18 @@
 
 > L7: **Catch bad robot recordings before you burn GPU hours.** Kalanos is a local, open-source robotics data quality grad
 > L47: - Scores LeRobot, HDF5, MCAP/ROS 2, CSV, and JSON datasets from 0–100 where the evidence supports a score. Decides 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KalanosAI/kalanos 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-23 11 → 2026-12-24 12（+1）
 
 
 ---

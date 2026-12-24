@@ -1,6 +1,6 @@
 # GentlemanHu/Tabby-MCP
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护 · 中文 README
+⭐ 90 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/GentlemanHu/Tabby-MCP) · [官网](https://www.npmjs.com/package/tabby-mcp-server) · 个人维护 · 中文 README
 
 **给 AI 助手提供 Tabby 终端完整控制能力的 MCP 服务器插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GentlemanHu/Tabby-MCP 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 75 --> 90
-    line [76, 77, 78, 79, 81, 83, 84, 85, 87, 88, 89, 89]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 75 --> 91
+    line [76, 77, 78, 79, 81, 83, 84, 85, 87, 88, 89, 90]
 ```
 
-2026-11-24 76 → 2026-12-23 89（+13）
+2026-11-25 76 → 2026-12-24 90（+14）
 
 
 ---

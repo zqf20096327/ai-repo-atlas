@@ -1,6 +1,6 @@
 # twhsi/skills
 
-⭐ 259 · Python · 推送 2026-07-21 · [GitHub](https://github.com/twhsi/skills) · [官网](https://www.twhsi.com/) · 个人维护 · 中文 README
+⭐ 259 · Python · 推送 2026-12-23 · [GitHub](https://github.com/twhsi/skills) · [官网](https://www.twhsi.com/) · 个人维护 · 中文 README
 
 **面向中文知识工作者的 AI Agent 技能注册表：写作/规划/出版工作流**
 
@@ -45,12 +45,12 @@ GitHub 托管的 agent 技能注册表，把周回顾、iMandalArt 九宫压缩�
 ```mermaid
 xychart-beta
     title "twhsi/skills 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 258 --> 260
     line [259, 259]
 ```
 
-2026-11-24 259 → 2026-12-23 259（+0）
+2026-11-25 259 → 2026-12-24 259（+0）
 
 
 ---

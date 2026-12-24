@@ -1,6 +1,6 @@
 # modamaan/Ai-mock-Interview
 
-⭐ 120 · JavaScript · 推送 2026-07-29 · [GitHub](https://github.com/modamaan/Ai-mock-Interview) · [官网](https://mockinterview-platform.vercel.app) · 个人维护
+⭐ 121 · JavaScript · 推送 2026-07-29 · [GitHub](https://github.com/modamaan/Ai-mock-Interview) · [官网](https://mockinterview-platform.vercel.app) · 个人维护
 
 **求职者的 AI 模拟面试平台：AI 出题并反馈评分**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "modamaan/Ai-mock-Interview 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 119 --> 121
-    line [120, 120]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 119 --> 122
+    line [120, 121]
 ```
 
-2026-11-24 120 → 2026-12-23 120（+0）
+2026-11-25 120 → 2026-12-24 121（+1）
 
 
 ---

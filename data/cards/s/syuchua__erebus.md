@@ -41,6 +41,18 @@ Erebus 是部署在 Cloudflare Workers 与 SQLite Durable Objects 上的自主�
 > L12: Erebus lives inside isolated per-shard **Cloudflare Durable Objects** (`primary`, `work`, `research`, or any custom
 > L17:  - **Workers AI (`AI` binding)**: Uses free Neurons strictly where Workers AI excels — `@cf/openai/whisper-large-v3
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "syuchua/erebus 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7fcae2e7b887` · [字段定义](../../DATASET.md)*

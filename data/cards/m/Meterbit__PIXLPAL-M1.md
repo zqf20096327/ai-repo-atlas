@@ -1,6 +1,6 @@
 # Meterbit/PIXLPAL-M1
 
-⭐ 36 · C · NOASSERTION · 推送 2026-09-26 · [GitHub](https://github.com/Meterbit/PIXLPAL-M1) · [官网](https://meterbitcyb.com) · 组织维护
+⭐ 36 · C · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Meterbit/PIXLPAL-M1) · [官网](https://meterbitcyb.com) · 组织维护
 
 **ESP32-S3 桌面 AIoT 伴侣机器人（RGB LED 矩阵屏）的固件**
 
@@ -46,12 +46,12 @@ Meterbit Cybernetics 的 Pixlpal-M1 固件，运行于 ESP32-S3（N16R8）之上
 ```mermaid
 xychart-beta
     title "Meterbit/PIXLPAL-M1 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-24 36 → 2026-12-23 36（+0）
+2026-11-25 36 → 2026-12-24 36（+0）
 
 
 ---

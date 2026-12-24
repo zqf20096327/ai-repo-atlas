@@ -1,6 +1,6 @@
 # JayceHuang/dsh-hxm-bdmx
 
-⭐ 47 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
+⭐ 49 · JavaScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/JayceHuang/dsh-hxm-bdmx) · [官网](https://bdmx.ai) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 按电脑配置推荐并一键启动本地模型**
 
@@ -45,13 +45,13 @@ DeepSeek Harness 的本地模型插件：检测电脑硬件（统一内存、显
 
 ```mermaid
 xychart-beta
-    title "JayceHuang/dsh-hxm-bdmx 星数(近 10 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 12 --> 50
-    line [15, 18, 21, 23, 30, 40, 43, 44, 46, 47]
+    title "JayceHuang/dsh-hxm-bdmx 星数(近 11 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 52
+    line [15, 18, 21, 23, 30, 40, 43, 44, 46, 47, 49]
 ```
 
-2026-12-13 15 → 2026-12-23 47（+32）
+2026-12-13 15 → 2026-12-24 49（+34）
 
 
 ---

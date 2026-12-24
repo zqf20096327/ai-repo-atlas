@@ -1,6 +1,6 @@
 # flowith-ai/canvas-cowork
 
-⭐ 46 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
+⭐ 46 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flowith-ai/canvas-cowork) · [官网](https://flowith.io/agent) · 组织维护
 
 **把 Flowith 画布接入 agent 的插件/技能/CLI 集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "flowith-ai/canvas-cowork 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-24"]
     y-axis "stars" 40 --> 47
     line [41, 42, 43, 44, 45, 46, 46]
 ```
 
-2026-11-24 41 → 2026-12-23 46（+5）
+2026-11-25 41 → 2026-12-24 46（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # MultipleAIModels/multimodels-python-script
 
-⭐ 112 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MultipleAIModels/multimodels-python-script) · [官网](https://www.ablitmodels.com) · 组织维护
+⭐ 122 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/MultipleAIModels/multimodels-python-script) · [官网](https://www.ablitmodels.com) · 组织维护
 
 **开发者通过统一 API 调用多家 LLM 的 Python 示例集**
 
@@ -45,13 +45,13 @@ ablitmodels 统一 AI API 平台的可运行 Python 示例仓库：复用官方 
 
 ```mermaid
 xychart-beta
-    title "MultipleAIModels/multimodels-python-script 星数(近 11 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 121
-    line [13, 29, 47, 57, 75, 82, 89, 99, 98, 96, 112]
+    title "MultipleAIModels/multimodels-python-script 星数(近 12 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 132
+    line [13, 29, 47, 57, 75, 82, 89, 99, 98, 96, 112, 122]
 ```
 
-2026-12-10 13 → 2026-12-23 112（+99）
+2026-12-10 13 → 2026-12-24 122（+109）
 
 
 ---

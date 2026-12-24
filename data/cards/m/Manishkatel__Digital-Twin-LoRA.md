@@ -1,6 +1,6 @@
 # Manishkatel/Digital-Twin-LoRA
 
-⭐ 14 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
+⭐ 15 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Manishkatel/Digital-Twin-LoRA) · 个人维护
 
 **个人数字分身 Character LoRA 权重与复现教程：文本一行生成带本人声音的说话视频**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Manishkatel/Digital-Twin-LoRA 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 3 --> 15
-    line [4, 6, 11, 12, 14]
+    title "Manishkatel/Digital-Twin-LoRA 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 16
+    line [4, 6, 11, 12, 14, 15]
 ```
 
-2026-12-16 4 → 2026-12-23 14（+10）
+2026-12-16 4 → 2026-12-24 15（+11）
 
 
 ---

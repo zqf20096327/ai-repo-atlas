@@ -1,6 +1,6 @@
 # Tsuin-AI/shibasuke
 
-⭐ 7 · Python · BSD-4-Clause · 推送 2026-12-17 · [GitHub](https://github.com/Tsuin-AI/shibasuke) · 个人维护
+⭐ 8 · Python · BSD-4-Clause · 推送 2026-12-17 · [GitHub](https://github.com/Tsuin-AI/shibasuke) · 个人维护
 
 **本机自托管的个人认知 AI 分身，模拟你的思维与行为**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tsuin-AI/shibasuke 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    x-axis ["2026-12-14", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-14 6 → 2026-12-23 7（+1）
+2026-12-14 6 → 2026-12-24 8（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Jeremy8776/AIModelDB
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Jeremy8776/AIModelDB) · 个人维护
+⭐ 14 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Jeremy8776/AIModelDB) · 个人维护
 
 **桌面端 AI 模型聚合目录：多源同步、检索与元数据校验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jeremy8776/AIModelDB 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 14（+1）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

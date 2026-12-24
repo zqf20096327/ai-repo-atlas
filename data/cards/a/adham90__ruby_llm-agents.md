@@ -1,6 +1,6 @@
 # adham90/ruby_llm-agents
 
-⭐ 140 · Ruby · MIT · 推送 2026-10-09 · [GitHub](https://github.com/adham90/ruby_llm-agents) · [官网](https://rubygems.org/gems/ruby_llm-agents) · 个人维护
+⭐ 141 · Ruby · MIT · 推送 2026-10-09 · [GitHub](https://github.com/adham90/ruby_llm-agents) · [官网](https://rubygems.org/gems/ruby_llm-agents) · 个人维护
 
 **Rails 引擎：构建并监控 LLM AI agent，含成本与预算管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adham90/ruby_llm-agents 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 137 --> 141
-    line [138, 139, 140, 140]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 137 --> 142
+    line [138, 139, 140, 141]
 ```
 
-2026-11-24 138 → 2026-12-23 140（+2）
+2026-11-25 138 → 2026-12-24 141（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # bowen-aigame/awesome-ai-game
 
-⭐ 112 · MIT · 推送 2026-06-13 · [GitHub](https://github.com/bowen-aigame/awesome-ai-game) · 个人维护
+⭐ 113 · MIT · 推送 2026-06-13 · [GitHub](https://github.com/bowen-aigame/awesome-ai-game) · 个人维护
 
 **可玩的 AI 游戏策展清单：AI 即玩法本身的游戏收录**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bowen-aigame/awesome-ai-game 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 111 --> 113
-    line [112, 112]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 111 --> 114
+    line [112, 113]
 ```
 
-2026-11-24 112 → 2026-12-23 112（+0）
+2026-11-25 112 → 2026-12-24 113（+1）
 
 
 ---

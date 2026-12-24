@@ -1,6 +1,6 @@
 # akynazh/tg-search-bot
 
-⭐ 204 · Python · GPL-3.0 · 推送 2026-08-30 · [GitHub](https://github.com/akynazh/tg-search-bot) · 个人维护 · 中文 README
+⭐ 203 · Python · GPL-3.0 · 推送 2026-08-30 · [GitHub](https://github.com/akynazh/tg-search-bot) · 个人维护 · 中文 README
 
 **Telegram 影视磁力搜索机器人：AI 理解自然语言并自动存 PikPak**
 
@@ -45,12 +45,12 @@ Python 3 编写的 Telegram 机器人，用于搜索影视磁力链接：聚合 
 ```mermaid
 xychart-beta
     title "akynazh/tg-search-bot 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 202 --> 205
-    line [203, 204, 204]
+    line [203, 204, 203]
 ```
 
-2026-11-24 203 → 2026-12-23 204（+1）
+2026-11-25 203 → 2026-12-24 203（+0）
 
 
 ---

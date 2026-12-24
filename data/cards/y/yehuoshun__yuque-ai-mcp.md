@@ -1,6 +1,6 @@
 # yehuoshun/yuque-ai-mcp
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yehuoshun/yuque-ai-mcp) · 个人维护 · 中文 README
 
 **给 AI Agent 提供语雀全功能操作的 MCP Server**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yehuoshun/yuque-ai-mcp 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-15", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-15", "2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 16
     line [10, 11, 14, 15, 15]
 ```
 
-2026-11-24 10 → 2026-12-23 15（+5）
+2026-11-25 10 → 2026-12-24 15（+5）
 
 
 ---

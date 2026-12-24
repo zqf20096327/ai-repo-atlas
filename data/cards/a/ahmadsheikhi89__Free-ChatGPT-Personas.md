@@ -1,6 +1,6 @@
 # ahmadsheikhi89/Free-ChatGPT-Personas
 
-⭐ 11 · MIT · 推送 2026-04-29 · [GitHub](https://github.com/ahmadsheikhi89/Free-ChatGPT-Personas) · [官网](https://opspro.ir) · 个人维护
+⭐ 12 · MIT · 推送 2026-04-29 · [GitHub](https://github.com/ahmadsheikhi89/Free-ChatGPT-Personas) · [官网](https://opspro.ir) · 个人维护
 
 **面向 ChatGPT 用户的 8 种角色 Custom instructions 模板集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahmadsheikhi89/Free-ChatGPT-Personas 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

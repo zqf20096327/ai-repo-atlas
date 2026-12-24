@@ -1,6 +1,6 @@
 # getnoyau/noyau
 
-⭐ 34 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/getnoyau/noyau) · [官网](https://getnoyau.com) · 组织维护
+⭐ 34 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/getnoyau/noyau) · [官网](https://getnoyau.com) · 组织维护
 
 **自托管的 AI coding agent 统一工作区：多引擎+共享记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "getnoyau/noyau 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-20", "2026-12-24"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-12-07 33 → 2026-12-23 34（+1）
+2026-12-07 33 → 2026-12-24 34（+1）
 
 
 ---

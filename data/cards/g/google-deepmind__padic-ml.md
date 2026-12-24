@@ -1,6 +1,6 @@
 # google-deepmind/padic-ml
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google-deepmind/padic-ml) · [官网](https://google-deepmind.github.io/padic-ml/) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/padic-ml) · [官网](https://google-deepmind.github.io/padic-ml/) · 组织维护
 
 **面向科研人员的 p-adic 模型连续优化 JAX 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/padic-ml 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-23 10（+0）
+2026-12-21 10 → 2026-12-24 10（+0）
 
 
 ---

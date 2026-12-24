@@ -1,6 +1,6 @@
 # AlicanKaya192/Mindgate
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AlicanKaya192/Mindgate) · [官网](https://alican-kaya.com/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Claude Code 提供护栏与 AI 维护的 Obsidian 第二大脑**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

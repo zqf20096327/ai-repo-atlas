@@ -1,6 +1,6 @@
 # pphboy/piwork
 
-⭐ 61 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pphboy/piwork) · [官网](https://pphboy.github.io/piwork/) · 个人维护 · 中文 README
+⭐ 60 · Go · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/pphboy/piwork) · [官网](https://pphboy.github.io/piwork/) · 个人维护 · 中文 README
 
 **面向开发者的可移植 AI 工作区：让 AI 构建并运行应用**
 
@@ -46,12 +46,12 @@ Piwork 将 AI 生成应用后的运行、集成、修改与分享整合到一个
 ```mermaid
 xychart-beta
     title "pphboy/piwork 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-24"]
     y-axis "stars" 57 --> 62
-    line [58, 61, 61]
+    line [58, 61, 60]
 ```
 
-2026-12-17 58 → 2026-12-23 61（+3）
+2026-12-17 58 → 2026-12-24 60（+2）
 
 
 ---

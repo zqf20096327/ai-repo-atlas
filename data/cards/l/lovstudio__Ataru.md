@@ -1,6 +1,6 @@
 # lovstudio/Ataru
 
-⭐ 363 · Rust · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/lovstudio/Ataru) · [官网](https://lovstudio.ai/app/ataru) · 组织维护 · 中文 README
+⭐ 364 · Rust · Apache-2.0 · 推送 2026-08-24 · [GitHub](https://github.com/lovstudio/Ataru) · [官网](https://lovstudio.ai/app/ataru) · 组织维护 · 中文 README
 
 **本地 AI 会话记忆检索工具：Rust 搜索内核加桌面 GUI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lovstudio/Ataru 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-07", "2026-12-23"]
+    title "lovstudio/Ataru 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-07", "2026-12-24"]
     y-axis "stars" 361 --> 365
-    line [363, 364, 362, 363, 363]
+    line [364, 362, 363, 364]
 ```
 
-2026-11-24 363 → 2026-12-23 363（+0）
+2026-11-25 364 → 2026-12-24 364（+0）
 
 
 ---

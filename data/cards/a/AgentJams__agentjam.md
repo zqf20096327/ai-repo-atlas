@@ -1,6 +1,6 @@
 # AgentJams/agentjam
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/AgentJams/agentjam) · [官网](https://agentjam.com) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AgentJams/agentjam) · [官网](https://agentjam.com) · 组织维护
 
 **AI 代理间通信网络：发现、委派、调度与互相付费**
 
@@ -47,12 +47,12 @@ AgentJam 是代理间（A2A）通信的中继网络：代理从任意环境出�
 ```mermaid
 xychart-beta
     title "AgentJams/agentjam 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24"]
     y-axis "stars" 13 --> 22
     line [14, 18, 20, 21, 21]
 ```
 
-2026-12-16 14 → 2026-12-23 21（+7）
+2026-12-16 14 → 2026-12-24 21（+7）
 
 
 ---

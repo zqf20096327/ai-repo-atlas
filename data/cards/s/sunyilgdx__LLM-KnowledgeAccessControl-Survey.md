@@ -1,6 +1,6 @@
 # sunyilgdx/LLM-KnowledgeAccessControl-Survey
 
-⭐ 8 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sunyilgdx/LLM-KnowledgeAccessControl-Survey) · [官网](https://arxiv.org/abs/2612.15133) · 组织维护 · 中文 README
+⭐ 17 · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/sunyilgdx/LLM-KnowledgeAccessControl-Survey) · [官网](https://arxiv.org/abs/2612.15133) · 组织维护 · 中文 README
 
 **LLM 知识访问控制综述论文官方页：分类法+评估基线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sunyilgdx/LLM-KnowledgeAccessControl-Survey 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 5 --> 18
+    line [6, 7, 8, 17]
 ```
 
-2026-12-12 6 → 2026-12-23 8（+2）
+2026-12-12 6 → 2026-12-24 17（+11）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "belos-street/stock-analytics-agent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-21 58 → 2026-12-23 58（+0）
+2026-12-21 58 → 2026-12-24 58（+0）
 
 
 ---

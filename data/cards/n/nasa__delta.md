@@ -1,6 +1,6 @@
 # nasa/delta
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/nasa/delta)
+⭐ 232 · Python · Apache-2.0 · 推送 2026-09-23 · [GitHub](https://github.com/nasa/delta)
 
 **NASA 的卫星影像深度学习分类框架**
 
@@ -46,12 +46,12 @@ DELTA 是基于 TensorFlow 的卫星影像深度学习框架，用神经网络�
 ```mermaid
 xychart-beta
     title "nasa/delta 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 230 --> 232
-    line [231, 231]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 230 --> 233
+    line [231, 232]
 ```
 
-2026-11-24 231 → 2026-12-23 231（+0）
+2026-11-25 231 → 2026-12-24 232（+1）
 
 
 ---

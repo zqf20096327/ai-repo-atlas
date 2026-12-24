@@ -45,13 +45,13 @@ CoChef 以虚拟手柄身份作为 Player 2 加入 Overcooked! 2 本地双人合
 
 ```mermaid
 xychart-beta
-    title "tungyee/overcooked-ai-teammate 星数(近 3 点)"
-    x-axis ["2026-11-18", "2026-11-25", "2026-12-23"]
+    title "tungyee/overcooked-ai-teammate 星数(近 4 点)"
+    x-axis ["2026-11-18", "2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 11
-    line [4, 6, 10]
+    line [4, 6, 10, 10]
 ```
 
-2026-11-18 4 → 2026-12-23 10（+6）
+2026-11-18 4 → 2026-12-24 10（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # USACE-RMC/Numerics
 
-⭐ 35 · C# · 0BSD · 推送 2026-12-17 · [GitHub](https://github.com/USACE-RMC/Numerics) · 组织维护
+⭐ 35 · C# · 0BSD · 推送 2026-12-22 · [GitHub](https://github.com/USACE-RMC/Numerics) · 组织维护
 
 **USACE 开发的 .NET/Python 数值计算与统计推断库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "USACE-RMC/Numerics 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-24 34 → 2026-12-23 35（+1）
+2026-11-25 34 → 2026-12-24 35（+1）
 
 
 ---

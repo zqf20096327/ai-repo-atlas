@@ -1,6 +1,6 @@
 # final-kk/kandle
 
-⭐ 10 · TypeScript · MIT · 推送 2026-01-30 · [GitHub](https://github.com/final-kk/kandle) · [官网](http://kandle-demo.vercel.app/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/final-kk/kandle) · [官网](http://kandle-demo.vercel.app/) · 个人维护 · 中文 README
 
 **给 JavaScript 开发者的 PyTorch 风格 ML 框架，基于 WebGPU**
 
@@ -46,12 +46,12 @@ Kandle 是一个 JavaScript 原生的机器学习框架，采用 Eager Mode（�
 ```mermaid
 xychart-beta
     title "final-kk/kandle 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

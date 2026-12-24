@@ -1,6 +1,6 @@
 # NamesMT/starter-monorepo
 
-⭐ 193 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NamesMT/starter-monorepo) · [官网](https://starter-monorepo.isthe.top) · 个人维护
+⭐ 193 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NamesMT/starter-monorepo) · [官网](https://starter-monorepo.isthe.top) · 个人维护
 
 **含 LLM Chat 的全栈 Monorepo 启动模板**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "NamesMT/starter-monorepo 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-20", "2026-12-24"]
     y-axis "stars" 190 --> 194
     line [191, 192, 193, 193]
 ```
 
-2026-11-24 191 → 2026-12-23 193（+2）
+2026-11-25 191 → 2026-12-24 193（+2）
 
 
 ---

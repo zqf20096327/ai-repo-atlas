@@ -41,6 +41,18 @@
 > L3: Make **"In this town..."** story videos: the vertical Roblox-style Shorts where a weird rule runs a whole town.
 > L5: describe the idea; **Google Antigravity writes it, stages it, voices it and renders it** on your own computer.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SandeshYaar/town-story-engine 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-23 7 → 2026-12-24 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `70b67fa5c071` · [字段定义](../../DATASET.md)*

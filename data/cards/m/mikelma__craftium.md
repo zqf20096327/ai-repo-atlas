@@ -1,6 +1,6 @@
 # mikelma/craftium
 
-⭐ 220 · C++ · NOASSERTION · 推送 2026-02-17 · [GitHub](https://github.com/mikelma/craftium) · [官网](https://craftium.readthedocs.io/) · 组织维护
+⭐ 221 · C++ · NOASSERTION · 推送 2026-02-17 · [GitHub](https://github.com/mikelma/craftium) · [官网](https://craftium.readthedocs.io/) · 组织维护
 
 **为 AI 研究创建类 Minecraft 3D 单/多智能体环境的框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikelma/craftium 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 215 --> 221
-    line [216, 217, 218, 220, 220]
+    title "mikelma/craftium 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 216 --> 222
+    line [217, 218, 220, 221]
 ```
 
-2026-11-24 216 → 2026-12-23 220（+4）
+2026-11-25 217 → 2026-12-24 221（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # open-mmlab/PowerPaint
 
-⭐ 1,124 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/open-mmlab/PowerPaint) · [官网](https://powerpaint.github.io/) · 组织维护 · 中文 README
+⭐ 1,126 · Python · MIT · 推送 2026-08-15 · [GitHub](https://github.com/open-mmlab/PowerPaint) · [官网](https://powerpaint.github.io/) · 组织维护 · 中文 README
 
 **单模型图像修补：插入/移除物体、外扩、形状可控生成**
 
@@ -46,12 +46,12 @@ ECCV 2024 论文『A Task is Worth One Word』对应的图像修补模型，基�
 ```mermaid
 xychart-beta
     title "open-mmlab/PowerPaint 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 1121 --> 1125
-    line [1122, 1123, 1124, 1124]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 1121 --> 1127
+    line [1122, 1123, 1124, 1126]
 ```
 
-2026-11-24 1,122 → 2026-12-23 1,124（+2）
+2026-11-25 1,122 → 2026-12-24 1,126（+4）
 
 
 ---

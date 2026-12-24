@@ -42,6 +42,18 @@
 > L50: 2. **MCP 侧车** — Cursor / Claude Code / Cline / Windsurf / 任意 MCP 客户端
 > L116: MemoryAgent 不做终端、浏览器、Git 自动化；这些交给 Cursor、Claude Code、OpenHands、Aider。它只做一件稀缺能力：**把跨会话偏好、禁忌和项目决策变成可控、可解释、可迁移的记忆层**。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jaychouya/MemoryAgent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-23 58 → 2026-12-24 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c658619db177` · [字段定义](../../DATASET.md)*

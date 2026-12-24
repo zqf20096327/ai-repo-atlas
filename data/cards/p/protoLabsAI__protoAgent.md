@@ -1,6 +1,6 @@
 # protoLabsAI/protoAgent
 
-⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/protoLabsAI/protoAgent) · [官网](https://agent.protolabs.studio) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/protoLabsAI/protoAgent) · [官网](https://agent.protolabs.studio) · 组织维护
 
 **本地桌面 agent，把编码任务交给 Claude Code 与 Codex**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "protoLabsAI/protoAgent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

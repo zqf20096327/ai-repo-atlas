@@ -1,6 +1,6 @@
 # amarnath3003/MCPify
 
-⭐ 108 · TypeScript · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/amarnath3003/MCPify) · [官网](https://mcpify.vercel.app) · 个人维护
+⭐ 109 · TypeScript · NOASSERTION · 推送 2026-07-01 · [GitHub](https://github.com/amarnath3003/MCPify) · [官网](https://mcpify.vercel.app) · 个人维护
 
 **把现有应用编译成 MCP 服务器的 AI 接入编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amarnath3003/MCPify 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 106 --> 110
+    line [107, 108, 109]
 ```
 
-2026-11-24 107 → 2026-12-23 108（+1）
+2026-11-25 107 → 2026-12-24 109（+2）
 
 
 ---

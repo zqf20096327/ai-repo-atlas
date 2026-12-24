@@ -1,6 +1,6 @@
 # TOPDEV99999/AI-Knowledge-Management-Platform
 
-⭐ 19 · Jupyter Notebook · MIT-0 · 推送 2026-08-03 · [GitHub](https://github.com/TOPDEV99999/AI-Knowledge-Management-Platform) · [官网](https://tkaxis.com/) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT-0 · 推送 2026-08-03 · [GitHub](https://github.com/TOPDEV99999/AI-Knowledge-Management-Platform) · [官网](https://tkaxis.com/) · 个人维护
 
 **企业文档智能问答助手：RAG+SQL 分析的多步推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TOPDEV99999/AI-Knowledge-Management-Platform 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

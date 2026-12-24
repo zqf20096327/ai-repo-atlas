@@ -46,12 +46,12 @@ aws-samples 出品的"产品发现助手"示例工程，演示以 AWS Step Funct
 ```mermaid
 xychart-beta
     title "aws-samples/sample-durable-multi-agent-step-functions-agentcore 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

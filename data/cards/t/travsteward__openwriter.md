@@ -1,6 +1,6 @@
 # travsteward/openwriter
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/travsteward/openwriter) · [官网](https://openwriter.io) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/travsteward/openwriter) · [官网](https://openwriter.io) · 个人维护
 
 **让 agent 起草、人工逐项审阅并发布内容的 Markdown 编辑器**
 
@@ -46,12 +46,12 @@ OpenWriter 是一个本地运行的 Markdown 写作与发布工具，编辑器�
 ```mermaid
 xychart-beta
     title "travsteward/openwriter 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-24 36 → 2026-12-23 37（+1）
+2026-11-25 36 → 2026-12-24 37（+1）
 
 
 ---

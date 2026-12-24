@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-claude-code-plugins
 
-⭐ 74 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/langchain-ai/langsmith-claude-code-plugins) · [官网](https://langchain.com) · 组织维护
+⭐ 74 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/langchain-ai/langsmith-claude-code-plugins) · [官网](https://langchain.com) · 组织维护
 
 **将 Claude Code 会话追踪上报到 LangSmith 的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-claude-code-plugins 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
     y-axis "stars" 72 --> 75
     line [73, 74, 74]
 ```
 
-2026-11-24 73 → 2026-12-23 74（+1）
+2026-11-25 73 → 2026-12-24 74（+1）
 
 
 ---

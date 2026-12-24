@@ -1,6 +1,6 @@
 # akustikrausch/amigent
 
-⭐ 23 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/akustikrausch/amigent) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/akustikrausch/amigent) · 个人维护
 
 **为 Amiga 提供远程桌面与 MCP 服务器，供 AI 代管操作**
 
@@ -45,13 +45,13 @@ Amigent 通过家庭网络连接 PC/Mac 与真实 Amiga 机器，提供两种访
 
 ```mermaid
 xychart-beta
-    title "akustikrausch/amigent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 23, 23]
+    title "akustikrausch/amigent 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 20 --> 24
+    line [21, 23, 23]
 ```
 
-2026-11-24 20 → 2026-12-23 23（+3）
+2026-11-25 21 → 2026-12-24 23（+2）
 
 
 ---

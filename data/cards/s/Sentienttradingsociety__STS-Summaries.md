@@ -46,12 +46,12 @@ Sentient Trading Society 发布的公共交易教学材料摘要仓库，覆盖�
 ```mermaid
 xychart-beta
     title "Sentienttradingsociety/STS-Summaries 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

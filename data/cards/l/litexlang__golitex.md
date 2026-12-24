@@ -1,6 +1,6 @@
 # litexlang/golitex
 
-⭐ 702 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/litexlang/golitex) · [官网](https://litexlang.com) · 个人维护 · 中文 README
+⭐ 703 · Rust · Apache-2.0 · 推送 2026-11-25 · [GitHub](https://github.com/litexlang/golitex) · [官网](https://litexlang.com) · 个人维护 · 中文 README
 
 **面向形式化数学的高阶语言，供数学证明的书写与机器检查**
 
@@ -45,13 +45,13 @@ Litex 是一种用于书写数学对象、定义、命题与证明的形式化�
 
 ```mermaid
 xychart-beta
-    title "litexlang/golitex 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 695 --> 703
-    line [696, 697, 698, 700, 701, 702]
+    title "litexlang/golitex 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 695 --> 704
+    line [696, 697, 698, 700, 701, 702, 703]
 ```
 
-2026-11-24 696 → 2026-12-23 702（+6）
+2026-11-25 696 → 2026-12-24 703（+7）
 
 
 ---

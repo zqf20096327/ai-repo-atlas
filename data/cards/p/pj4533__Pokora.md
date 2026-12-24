@@ -1,6 +1,6 @@
 # pj4533/Pokora
 
-⭐ 55 · Swift · MIT · 推送 2025-12-29 · [GitHub](https://github.com/pj4533/Pokora) · 个人维护
+⭐ 56 · Swift · MIT · 推送 2025-12-29 · [GitHub](https://github.com/pj4533/Pokora) · 个人维护
 
 **本地 Stable Diffusion 视频 AI 创作平台（macOS SwiftUI 应用）**
 
@@ -45,12 +45,12 @@ macOS 原生 SwiftUI 视频创作应用：读取本地视频，抽取帧并用 S
 ```mermaid
 xychart-beta
     title "pj4533/Pokora 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 52 --> 56
-    line [53, 54, 55, 55]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 55, 56]
 ```
 
-2026-11-24 53 → 2026-12-23 55（+2）
+2026-11-25 53 → 2026-12-24 56（+3）
 
 
 ---

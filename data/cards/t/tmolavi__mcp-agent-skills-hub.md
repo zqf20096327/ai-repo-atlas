@@ -1,6 +1,6 @@
 # tmolavi/mcp-agent-skills-hub
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tmolavi/mcp-agent-skills-hub) · [官网](https://molavi.pro) · 个人维护
+⭐ 11 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/tmolavi/mcp-agent-skills-hub) · [官网](https://molavi.pro/notes/mcp-agent-skills-hub-curation) · 个人维护
 
 **面向 AI 编码 agent 的 277 个技能与 MCP 配置清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tmolavi/mcp-agent-skills-hub 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

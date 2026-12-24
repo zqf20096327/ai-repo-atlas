@@ -1,6 +1,6 @@
 # isLinXu/paper-list
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
+⭐ 175 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
 
 **面向研究者的 arXiv 论文每日自动追踪清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "isLinXu/paper-list 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24"]
     y-axis "stars" 169 --> 176
     line [170, 171, 172, 173, 174, 175, 175]
 ```
 
-2026-11-24 170 → 2026-12-23 175（+5）
+2026-11-25 170 → 2026-12-24 175（+5）
 
 
 ---

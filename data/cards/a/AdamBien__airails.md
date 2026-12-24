@@ -1,6 +1,6 @@
 # AdamBien/airails
 
-⭐ 81 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
+⭐ 82 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AdamBien/airails) · [官网](https://airails.dev) · 个人维护
 
 **为 AI agent 安装 Java/Web 开发约定技能包的安装向导**
 
@@ -45,13 +45,13 @@ airails 是一个技能安装器：从发布渠道一次性选择、下载并安
 
 ```mermaid
 xychart-beta
-    title "AdamBien/airails 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 70 --> 82
-    line [71, 72, 76, 77, 78, 80, 81, 81]
+    title "AdamBien/airails 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 71 --> 83
+    line [72, 76, 77, 78, 80, 81, 82]
 ```
 
-2026-11-24 71 → 2026-12-23 81（+10）
+2026-11-25 72 → 2026-12-24 82（+10）
 
 
 ---

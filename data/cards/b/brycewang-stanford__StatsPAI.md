@@ -1,6 +1,6 @@
 # brycewang-stanford/StatsPAI
 
-⭐ 399 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
+⭐ 399 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brycewang-stanford/StatsPAI) · [官网](https://brycewang-stanford.github.io/StatsPAI/) · 组织维护 · 中文 README
 
 **面向实证研究者的 agent-native 计量经济学与因果推断 Python 工具包**
 
@@ -45,13 +45,13 @@ StatsPAI 是 Stanford REAP 团队维护、发表于 JOSS 的 Python 工具包，
 
 ```mermaid
 xychart-beta
-    title "brycewang-stanford/StatsPAI 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-23"]
+    title "brycewang-stanford/StatsPAI 星数(近 15 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 377 --> 401
-    line [379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397, 398, 399]
+    line [379, 385, 387, 388, 389, 391, 394, 395, 397, 398, 396, 397, 398, 399, 399]
 ```
 
-2026-11-24 379 → 2026-12-23 399（+20）
+2026-11-25 379 → 2026-12-24 399（+20）
 
 
 ---

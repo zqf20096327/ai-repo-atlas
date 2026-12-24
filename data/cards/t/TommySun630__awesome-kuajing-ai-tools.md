@@ -1,6 +1,6 @@
 # TommySun630/awesome-kuajing-ai-tools
 
-⭐ 19 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/TommySun630/awesome-kuajing-ai-tools) · 个人维护 · 中文 README
+⭐ 20 · CC0-1.0 · 推送 2026-11-23 · [GitHub](https://github.com/TommySun630/awesome-kuajing-ai-tools) · 个人维护 · 中文 README
 
 **给跨境卖家的 AI 工具分类清单（7 类，含坑点评）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TommySun630/awesome-kuajing-ai-tools 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 14 --> 20
-    line [15, 16, 17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 14 --> 21
+    line [15, 16, 17, 18, 19, 20]
 ```
 
-2026-11-24 15 → 2026-12-23 19（+4）
+2026-11-25 15 → 2026-12-24 20（+5）
 
 
 ---

@@ -45,13 +45,13 @@ searchgres.js 是 TypeScript 库，在用户自有的 PostgreSQL 中组合 BM25 
 
 ```mermaid
 xychart-beta
-    title "timescale/searchgres-js 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-12", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 17 --> 22
-    line [18, 19, 20, 21, 21]
+    title "timescale/searchgres-js 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21, 21]
 ```
 
-2026-11-24 18 → 2026-12-23 21（+3）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

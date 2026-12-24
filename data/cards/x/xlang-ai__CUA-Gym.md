@@ -1,6 +1,6 @@
 # xlang-ai/CUA-Gym
 
-⭐ 233 · Python · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/xlang-ai/CUA-Gym) · [官网](https://cua-gym.xlang.ai) · 组织维护
+⭐ 234 · Python · NOASSERTION · 推送 2026-08-13 · [GitHub](https://github.com/xlang-ai/CUA-Gym) · [官网](https://cua-gym.xlang.ai) · 组织维护
 
 **为计算机使用代理合成可验证 RLVR 训练数据的流水线与数据集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xlang-ai/CUA-Gym 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 229 --> 234
-    line [230, 231, 233, 233]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 229 --> 235
+    line [230, 231, 233, 234]
 ```
 
-2026-11-24 230 → 2026-12-23 233（+3）
+2026-11-25 230 → 2026-12-24 234（+4）
 
 
 ---

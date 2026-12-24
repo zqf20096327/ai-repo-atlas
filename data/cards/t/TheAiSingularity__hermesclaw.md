@@ -1,6 +1,6 @@
 # TheAiSingularity/hermesclaw
 
-⭐ 77 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/TheAiSingularity/hermesclaw) · 个人维护
+⭐ 78 · Shell · MIT · 推送 2026-04-24 · [GitHub](https://github.com/TheAiSingularity/hermesclaw) · 个人维护
 
 **将 Hermes Agent 运行于 NVIDIA OpenShell 硬件级沙箱的社区实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheAiSingularity/hermesclaw 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 75 --> 78
-    line [76, 77, 77]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 75 --> 79
+    line [76, 77, 78]
 ```
 
-2026-11-24 76 → 2026-12-23 77（+1）
+2026-11-25 76 → 2026-12-24 78（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rochanhlua/rca
 
-⭐ 3 · Rust · MIT · 推送 2026-11-24 · [GitHub](https://github.com/Rochanhlua/rca) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **AI 原生编程语言：内置张量与自动微分，Rust 实现**
 
@@ -11,7 +11,7 @@ RCA 是一门独立的静态类型编程语言，采用缩进式语法，编译�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

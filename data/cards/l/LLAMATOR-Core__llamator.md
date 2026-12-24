@@ -1,6 +1,6 @@
 # LLAMATOR-Core/llamator
 
-⭐ 232 · Python · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/LLAMATOR-Core/llamator) · [官网](https://llamator-core.github.io/llamator/) · 组织维护
+⭐ 233 · Python · NOASSERTION · 推送 2026-05-20 · [GitHub](https://github.com/LLAMATOR-Core/llamator) · [官网](https://llamator-core.github.io/llamator/) · 组织维护
 
 **测试聊天机器人与生成式 AI 系统的红队 Python 框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LLAMATOR-Core/llamator 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 229 --> 233
-    line [230, 231, 232, 232]
+    title "LLAMATOR-Core/llamator 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 230 --> 234
+    line [231, 232, 233]
 ```
 
-2026-11-24 230 → 2026-12-23 232（+2）
+2026-11-25 231 → 2026-12-24 233（+2）
 
 
 ---

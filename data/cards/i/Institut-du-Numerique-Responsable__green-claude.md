@@ -1,6 +1,6 @@
 # Institut-du-Numerique-Responsable/green-claude
 
-⭐ 97 · Shell · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [官网](https://institut-du-numerique-responsable.github.io/green-claude/) · 组织维护
+⭐ 97 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Institut-du-Numerique-Responsable/green-claude) · [官网](https://institut-du-numerique-responsable.github.io/green-claude/) · 组织维护
 
 **让 Claude Code 按生态设计规则写代码并提供本地审计的技能插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Institut-du-Numerique-Responsable/green-claude 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 88 --> 98
     line [89, 90, 91, 92, 93, 94, 96, 97, 97]
 ```
 
-2026-11-24 89 → 2026-12-23 97（+8）
+2026-11-25 89 → 2026-12-24 97（+8）
 
 
 ---

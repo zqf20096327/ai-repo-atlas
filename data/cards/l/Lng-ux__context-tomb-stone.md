@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lng-ux/context-tomb-stone 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
+    title "Lng-ux/context-tomb-stone 星数(近 3 点)"
+    x-axis ["2026-12-13", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-23 4（+1）
+2026-12-13 3 → 2026-12-24 4（+1）
 
 
 ---

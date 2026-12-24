@@ -1,6 +1,6 @@
 # Shaf2665/Hermes-router
 
-⭐ 123 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Shaf2665/Hermes-router) · [官网](https://hermes-router.vercel.app) · 个人维护
+⭐ 126 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Shaf2665/Hermes-router) · [官网](https://hermes-router.vercel.app) · 个人维护
 
 **面向开发者的多提供商 LLM 路由代理：故障转移与免费额度拼接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shaf2665/Hermes-router 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 110 --> 124
-    line [111, 112, 113, 115, 122, 123, 123]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 110 --> 127
+    line [111, 112, 113, 115, 122, 123, 126]
 ```
 
-2026-11-24 111 → 2026-12-23 123（+12）
+2026-11-25 111 → 2026-12-24 126（+15）
 
 
 ---

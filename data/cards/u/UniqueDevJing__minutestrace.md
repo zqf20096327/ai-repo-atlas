@@ -1,6 +1,6 @@
 # UniqueDevJing/minutestrace
 
-⭐ 4 · Python · 推送 2026-12-18 · [GitHub](https://github.com/UniqueDevJing/minutestrace) · [官网](http://182.92.240.104/minutestrace/) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-23 · [GitHub](https://github.com/UniqueDevJing/minutestrace) · [官网](http://182.92.240.104/minutestrace/) · 个人维护 · 中文 README
 
 **给团队用的循证 AI 会议纪要与行动项协作工作台**
 
@@ -46,12 +46,12 @@ MinutesTrace 是一套多租户（workspace_id）会议协作工作台，串联�
 ```mermaid
 xychart-beta
     title "UniqueDevJing/minutestrace 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-23 4（+0）
+2026-12-18 4 → 2026-12-24 4（+0）
 
 
 ---

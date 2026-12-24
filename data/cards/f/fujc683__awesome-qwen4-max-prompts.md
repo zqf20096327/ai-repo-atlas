@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fujc683/awesome-qwen4-max-prompts 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 11 --> 19
-    line [12, 18, 18]
+    title "fujc683/awesome-qwen4-max-prompts 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-24 12 → 2026-12-23 18（+6）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

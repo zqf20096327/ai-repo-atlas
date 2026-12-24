@@ -1,6 +1,6 @@
 # phibrowser/phibrowser-linux
 
-⭐ 10 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/phibrowser/phibrowser-linux) · [官网](https://phibrowser.com) · 组织维护
+⭐ 12 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/phibrowser/phibrowser-linux) · [官网](https://phibrowser.com) · 组织维护
 
 **Linux 平台的 Chromium 系浏览器，AI 可选、本地优先**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "phibrowser/phibrowser-linux 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 7, 8, 9, 10]
+    title "phibrowser/phibrowser-linux 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 13
+    line [4, 5, 7, 8, 9, 10, 12]
 ```
 
-2026-12-16 4 → 2026-12-23 10（+6）
+2026-12-16 4 → 2026-12-24 12（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # shy3130/devreaper
 
-⭐ 5 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/shy3130/devreaper) · 个人维护 · 中文 README
 
 **为开发者和 AI Agent 提供的本地磁盘清理与归档工具**
 
@@ -40,6 +40,18 @@
 > L9:  AI Agents and Harnesses (MCP, Hooks, Skill)
 > L25: **DevReaper equips AI agents with a built-in Skill, MCP tools, and session hooks to guard your disk automatically**
 > L42: - **Use it right inside chat, and reuse archived findings**: Ask your agent to audit disk space, run data analysis 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shy3130/devreaper 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 12
+    line [5, 11]
+```
+
+2026-12-23 5 → 2026-12-24 11（+6）
 
 
 ---

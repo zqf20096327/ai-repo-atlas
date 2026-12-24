@@ -45,13 +45,13 @@ Think-on-Graph 3.0 / RAG-Factory 是用于构建 RAG 管道的框架，覆盖标
 
 ```mermaid
 xychart-beta
-    title "DataArcTech/ToG-3 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 94 --> 97
-    line [95, 96, 96]
+    title "DataArcTech/ToG-3 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 95 --> 97
+    line [96, 96]
 ```
 
-2026-11-24 95 → 2026-12-23 96（+1）
+2026-11-25 96 → 2026-12-24 96（+0）
 
 
 ---

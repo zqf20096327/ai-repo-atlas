@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-blender-studio
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-blender-studio) · [官网](https://www.npmjs.com/package/dsh-blender-studio) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/STARDUSTLC666/dsh-blender-studio) · [官网](https://www.npmjs.com/package/dsh-blender-studio) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Blender 插件：AI 布光设机位并批量渲染**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STARDUSTLC666/dsh-blender-studio 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3, 3]
+    line [3, 4, 3, 4]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 4（+1）
 
 
 ---

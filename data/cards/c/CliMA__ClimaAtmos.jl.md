@@ -1,6 +1,6 @@
 # CliMA/ClimaAtmos.jl
 
-⭐ 135 · Julia · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CliMA/ClimaAtmos.jl) · [官网](https://clima.github.io/ClimaAtmos.jl/dev/) · 组织维护
+⭐ 135 · Julia · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CliMA/ClimaAtmos.jl) · [官网](https://clima.github.io/ClimaAtmos.jl/dev/) · 组织维护
 
 **面向科研的 GPU 全球大气模拟模型，支持数据同化与机器学习校准**
 
@@ -45,12 +45,12 @@ CliMA 地球系统模型中的大气分量：在立方球网格与单柱网格�
 ```mermaid
 xychart-beta
     title "CliMA/ClimaAtmos.jl 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
     y-axis "stars" 133 --> 136
     line [134, 135, 135]
 ```
 
-2026-11-24 134 → 2026-12-23 135（+1）
+2026-11-25 134 → 2026-12-24 135（+1）
 
 
 ---

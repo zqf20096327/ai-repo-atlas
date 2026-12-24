@@ -1,6 +1,6 @@
 # cablate/mcp-google-map
 
-⭐ 516 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/cablate/mcp-google-map) · [官网](https://www.npmjs.com/package/@cablate/mcp-google-map) · 个人维护 · 中文 README
+⭐ 517 · TypeScript · MIT · 推送 2026-10-22 · [GitHub](https://github.com/cablate/mcp-google-map) · [官网](https://www.npmjs.com/package/@cablate/mcp-google-map) · 个人维护 · 中文 README
 
 **为 AI agent 提供 Google Maps 位置查询与行程规划的 MCP 工具集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cablate/mcp-google-map 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 502 --> 517
-    line [503, 505, 507, 506, 507, 508, 510, 511, 512, 515, 516]
+    title "cablate/mcp-google-map 星数(近 12 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 502 --> 518
+    line [503, 505, 507, 506, 507, 508, 510, 511, 512, 515, 516, 517]
 ```
 
-2026-11-24 503 → 2026-12-23 516（+13）
+2026-11-25 503 → 2026-12-24 517（+14）
 
 
 ---

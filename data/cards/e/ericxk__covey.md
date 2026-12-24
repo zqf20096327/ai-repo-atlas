@@ -1,6 +1,6 @@
 # ericxk/covey
 
-⭐ 6 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ericxk/covey) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ericxk/covey) · 个人维护 · 中文 README
 
 **在飞书里调度编程 Agent 小队的自托管管家机器人**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ericxk/covey 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-20", "2026-12-24"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-11-26 3 → 2026-12-23 6（+3）
+2026-11-26 3 → 2026-12-24 6（+3）
 
 
 ---

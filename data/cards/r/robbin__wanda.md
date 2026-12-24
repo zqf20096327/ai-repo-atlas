@@ -1,6 +1,6 @@
 # robbin/wanda
 
-⭐ 137 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/wanda) · [官网](https://wandabot.app) · 个人维护 · 中文 README
+⭐ 140 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/robbin/wanda) · [官网](https://wandabot.app) · 个人维护 · 中文 README
 
 **本地优先的个人 AI Bot 中心：聚合记忆与资产，接 Telegram/Paseo**
 
@@ -40,6 +40,18 @@
 > L26: A lightweight, local Personal Bot hub built to capture and compound what matters most in the agent era: your person
 > L34: Wanda does not spend energy building UI/UX or reinventing an agent loop. It sits cleanly in the middle—powered by t
 > L47: - Bottom layer (`agy` / `claude` / `codex` / `pi`): model auth, subscriptions, tool execution, MCP, and general ski
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robbin/wanda 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 136 --> 141
+    line [137, 140]
+```
+
+2026-12-23 137 → 2026-12-24 140（+3）
 
 
 ---

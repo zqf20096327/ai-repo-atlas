@@ -1,6 +1,6 @@
 # OishiLab/OpenMAP-T1
 
-⭐ 50 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护
+⭐ 51 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OishiLab/OpenMAP-T1) · 组织维护
 
 **神经影像研究者：用深度学习对 3D T1 脑 MRI 做全脑 280 区分割**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OishiLab/OpenMAP-T1 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 49 --> 51
-    line [50, 50]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 49 --> 52
+    line [50, 51]
 ```
 
-2026-11-24 50 → 2026-12-23 50（+0）
+2026-11-25 50 → 2026-12-24 51（+1）
 
 
 ---

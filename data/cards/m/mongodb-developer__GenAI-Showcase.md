@@ -1,6 +1,6 @@
 # mongodb-developer/GenAI-Showcase
 
-⭐ 4,266 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mongodb-developer/GenAI-Showcase) · [官网](https://www.mongodb.com/cloud/atlas/register) · 组织维护
+⭐ 4,267 · Jupyter Notebook · MIT · 推送 2026-11-20 · [GitHub](https://github.com/mongodb-developer/GenAI-Showcase) · [官网](https://www.mongodb.com/cloud/atlas/register) · 组织维护
 
 **面向开发者的 MongoDB GenAI 示例与样例应用合集**
 
@@ -44,12 +44,12 @@ MongoDB 官方维护的生成式 AI 示例仓库，收录覆盖 RAG、AI Agents 
 ```mermaid
 xychart-beta
     title "mongodb-developer/GenAI-Showcase 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 4261 --> 4268
-    line [4262, 4263, 4262, 4263, 4264, 4267, 4266, 4265, 4266, 4265, 4266, 4266]
+    line [4262, 4263, 4262, 4263, 4264, 4267, 4266, 4265, 4266, 4265, 4266, 4267]
 ```
 
-2026-11-24 4,262 → 2026-12-23 4,266（+4）
+2026-11-25 4,262 → 2026-12-24 4,267（+5）
 
 
 ---

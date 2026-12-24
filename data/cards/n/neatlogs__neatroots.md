@@ -1,6 +1,6 @@
 # neatlogs/neatroots
 
-⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/neatlogs/neatroots) · 组织维护
+⭐ 83 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/neatlogs/neatroots) · 组织维护
 
 **本地优先的 AI agent 运行观测工具：查看、检查并重放 agent 运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neatlogs/neatroots 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 81 --> 85
-    line [82, 83, 84, 83, 83]
+    title "neatlogs/neatroots 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 82 --> 85
+    line [83, 84, 83, 83]
 ```
 
-2026-11-24 82 → 2026-12-23 83（+1）
+2026-11-25 83 → 2026-12-24 83（+0）
 
 
 ---

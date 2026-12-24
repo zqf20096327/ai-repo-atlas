@@ -45,13 +45,13 @@ Sauce 是一套面向编码 agent 的设计技能集：17 个技能与 15 种完
 
 ```mermaid
 xychart-beta
-    title "abundantbeing/sauce 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "abundantbeing/sauce 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 7
-    line [3, 6]
+    line [3, 6, 6]
 ```
 
-2026-12-21 3 → 2026-12-23 6（+3）
+2026-12-21 3 → 2026-12-24 6（+3）
 
 
 ---

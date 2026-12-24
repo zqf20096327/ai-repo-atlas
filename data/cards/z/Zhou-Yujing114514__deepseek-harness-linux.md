@@ -1,6 +1,6 @@
 # Zhou-Yujing114514/deepseek-harness-linux
 
-⭐ 238 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Zhou-Yujing114514/deepseek-harness-linux) · [官网](https://github.com/Zhou-Yujing114514/deepseek-harness-linux/releases) · 个人维护 · 中文 README
+⭐ 239 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Zhou-Yujing114514/deepseek-harness-linux) · [官网](https://github.com/Zhou-Yujing114514/deepseek-harness-linux/releases) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 桌面端提供 Linux 打包分发**
 
@@ -44,13 +44,13 @@ deepseek-ai/deepseek-harness 官方桌面端（MIT，仅发 macOS/Windows）的�
 
 ```mermaid
 xychart-beta
-    title "Zhou-Yujing114514/deepseek-harness-linux 星数(近 21 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 203 --> 241
-    line [206, 207, 211, 212, 213, 214, 218, 220, 221, 224, 226, 225, 227, 230, 231, 233, 234, 235, 236, 238, 238]
+    title "Zhou-Yujing114514/deepseek-harness-linux 星数(近 20 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 204 --> 242
+    line [207, 211, 212, 213, 214, 218, 220, 221, 224, 226, 225, 227, 230, 231, 233, 234, 235, 236, 238, 239]
 ```
 
-2026-11-24 206 → 2026-12-23 238（+32）
+2026-11-25 207 → 2026-12-24 239（+32）
 
 
 ---

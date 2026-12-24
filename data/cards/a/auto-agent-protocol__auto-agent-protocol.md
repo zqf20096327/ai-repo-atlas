@@ -1,6 +1,6 @@
 # auto-agent-protocol/auto-agent-protocol
 
-⭐ 115 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/auto-agent-protocol/auto-agent-protocol) · [官网](https://autoagentprotocol.org/) · 组织维护
+⭐ 116 · TypeScript · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/auto-agent-protocol/auto-agent-protocol) · [官网](https://autoagentprotocol.org/) · 组织维护
 
 **汽车经销商与买家 Agent 之间的开放契约规范（MCP/A2A/PAP）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "auto-agent-protocol/auto-agent-protocol 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 111 --> 116
-    line [112, 113, 114, 115, 115]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 111 --> 117
+    line [112, 113, 114, 115, 116]
 ```
 
-2026-11-24 112 → 2026-12-23 115（+3）
+2026-11-25 112 → 2026-12-24 116（+4）
 
 
 ---

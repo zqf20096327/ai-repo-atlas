@@ -1,6 +1,6 @@
 # 3IVIS/buildaharness
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/3IVIS/buildaharness) · [官网](https://buildaharness.com/studio/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/3IVIS/buildaharness) · [官网](https://buildaharness.com/studio/) · 个人维护 · 中文 README
 
 **开源 11 层 agent 治理控制层与可视化画布，及参考助手 Aielia**
 
@@ -46,12 +46,12 @@ Build A Harness 是围绕自主 agent 的治理与可靠性控制平面：提供
 ```mermaid
 xychart-beta
     title "3IVIS/buildaharness 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 16（+0）
 
 
 ---

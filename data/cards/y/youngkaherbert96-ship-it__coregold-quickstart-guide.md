@@ -1,6 +1,6 @@
 # youngkaherbert96-ship-it/coregold-quickstart-guide
 
-⭐ 109 · 推送 2026-10-30 · [GitHub](https://github.com/youngkaherbert96-ship-it/coregold-quickstart-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 108 · 推送 2026-10-30 · [GitHub](https://github.com/youngkaherbert96-ship-it/coregold-quickstart-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **CoreGold 虚拟卡开卡订阅操作指南，用于海外平台支付**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "youngkaherbert96-ship-it/coregold-quickstart-guide 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 87 --> 137
-    line [91, 94, 118, 119, 121, 128, 133, 130, 128, 123, 122, 109]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 91 --> 136
+    line [94, 118, 119, 121, 128, 133, 130, 128, 123, 122, 109, 108]
 ```
 
-2026-11-24 91 → 2026-12-23 109（+18）
+2026-11-25 94 → 2026-12-24 108（+14）
 
 
 ---

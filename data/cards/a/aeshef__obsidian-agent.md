@@ -45,13 +45,13 @@ Python 编写的 Telegram bot，在本地 Obsidian vault 之上运行：从 Tele
 
 ```mermaid
 xychart-beta
-    title "aeshef/obsidian-agent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
+    title "aeshef/obsidian-agent 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 10 --> 13
-    line [12, 11, 12, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

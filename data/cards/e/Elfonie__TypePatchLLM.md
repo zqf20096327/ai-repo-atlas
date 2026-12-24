@@ -1,6 +1,6 @@
 # Elfonie/TypePatchLLM
 
-⭐ 214 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
+⭐ 217 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Elfonie/TypePatchLLM) · [官网](https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1) · 个人维护
 
 **逆向工程师用本地 LLM 在 Ghidra 恢复剥离二进制的 C/C++ 类型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Elfonie/TypePatchLLM 星数(近 11 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 234
-    line [6, 76, 122, 154, 158, 186, 201, 205, 207, 209, 214]
+    title "Elfonie/TypePatchLLM 星数(近 12 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 238
+    line [6, 76, 122, 154, 158, 186, 201, 205, 207, 209, 214, 217]
 ```
 
-2026-12-13 6 → 2026-12-23 214（+208）
+2026-12-13 6 → 2026-12-24 217（+211）
 
 
 ---

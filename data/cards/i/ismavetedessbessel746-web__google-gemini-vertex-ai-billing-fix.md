@@ -1,6 +1,6 @@
 # ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix
 
-⭐ 107 · 推送 2026-11-10 · [GitHub](https://github.com/ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 106 · 推送 2026-11-10 · [GitHub](https://github.com/ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **推广 CoreGold 虚拟卡绑定 GCP 结算账号的图文指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ismavetedessbessel746-web/google-gemini-vertex-ai-billing-fix 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 62 --> 137
-    line [68, 89, 113, 115, 116, 117, 118, 125, 131, 128, 126, 121, 120, 107]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 85 --> 135
+    line [89, 113, 115, 116, 117, 118, 125, 131, 128, 126, 121, 120, 107, 106]
 ```
 
-2026-11-24 68 → 2026-12-23 107（+39）
+2026-11-25 89 → 2026-12-24 106（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide
 
-⭐ 66 · 推送 2026-12-14 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 73 · 推送 2026-12-14 · [GitHub](https://github.com/bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向 AI 视频制作团队的 USDT 虚拟卡开卡与费用管控指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 7 --> 71
-    line [12, 15, 43, 50, 59, 66]
+    title "bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 79
+    line [12, 15, 43, 50, 59, 66, 73]
 ```
 
-2026-12-16 12 → 2026-12-23 66（+54）
+2026-12-16 12 → 2026-12-24 73（+61）
 
 
 ---

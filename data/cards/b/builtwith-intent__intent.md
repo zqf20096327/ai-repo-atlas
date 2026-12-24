@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "builtwith-intent/intent 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    title "builtwith-intent/intent 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-23", "2026-12-24"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-12-12 27 → 2026-12-23 28（+1）
+2026-12-12 27 → 2026-12-24 28（+1）
 
 
 ---

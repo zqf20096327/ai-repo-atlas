@@ -1,6 +1,6 @@
 # zeus-12/uxie
 
-⭐ 197 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/zeus-12/uxie) · [官网](https://uxie.vercel.app) · 个人维护
+⭐ 197 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/zeus-12/uxie) · [官网](https://uxie.vercel.app) · 个人维护
 
 **面向学习者的 PDF 阅读器：批注笔记、RAG 问答、AI 抽认卡与 OCR**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zeus-12/uxie 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-18", "2026-12-24"]
     y-axis "stars" 195 --> 198
     line [197, 196, 197, 197]
 ```
 
-2026-11-24 197 → 2026-12-23 197（+0）
+2026-11-25 197 → 2026-12-24 197（+0）
 
 
 ---

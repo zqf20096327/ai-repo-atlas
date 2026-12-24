@@ -1,6 +1,6 @@
 # app-vox/vox
 
-⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/app-vox/vox) · [官网](https://usevox.app/) · 组织维护
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/app-vox/vox) · [官网](https://usevox.app/) · 组织维护
 
 **本地 Whisper 语音转文字工具，音频不出设备**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "app-vox/vox 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 34 --> 40
-    line [35, 36, 37, 39, 39]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 34 --> 41
+    line [35, 36, 37, 39, 40]
 ```
 
-2026-11-24 35 → 2026-12-23 39（+4）
+2026-11-25 35 → 2026-12-24 40（+5）
 
 
 ---

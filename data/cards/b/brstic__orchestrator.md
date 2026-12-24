@@ -1,6 +1,6 @@
 # brstic/orchestrator
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/brstic/orchestrator) · [官网](https://office-demo.sparkcan.com) · 个人维护
+⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/brstic/orchestrator) · [官网](https://office-demo.sparkcan.com) · 个人维护
 
 **以 3D 办公室形式管理真实 Claude Code 会话的多代理协作工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "brstic/orchestrator 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-11-24 6 → 2026-12-23 7（+1）
+2026-11-25 6 → 2026-12-24 7（+1）
 
 
 ---

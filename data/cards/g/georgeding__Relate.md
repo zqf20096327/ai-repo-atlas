@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "georgeding/Relate 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 71 --> 74
-    line [73, 72, 72]
+    title "georgeding/Relate 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 71 --> 73
+    line [72, 72]
 ```
 
-2026-11-24 73 → 2026-12-23 72（-1）
+2026-11-25 72 → 2026-12-24 72（+0）
 
 
 ---

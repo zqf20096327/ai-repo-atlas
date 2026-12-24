@@ -1,6 +1,6 @@
 # MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide
 
-⭐ 69 · 推送 2026-12-14 · [GitHub](https://github.com/MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 75 · 推送 2026-12-14 · [GitHub](https://github.com/MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向 AI/云 GPU 开发者的 CoreGold USDT 虚拟卡控费开卡教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 12 --> 74
-    line [17, 19, 47, 54, 64, 69]
+    title "MarceloBear8052/coregold-usdt-vcc-world-mechanics-a16z-30m-world-model-gpu-billing-guide 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 80
+    line [17, 19, 47, 54, 64, 69, 75]
 ```
 
-2026-12-16 17 → 2026-12-23 69（+52）
+2026-12-16 17 → 2026-12-24 75（+58）
 
 
 ---

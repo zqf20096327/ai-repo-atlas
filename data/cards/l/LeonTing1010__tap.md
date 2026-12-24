@@ -1,6 +1,6 @@
 # LeonTing1010/tap
 
-⭐ 19 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/LeonTing1010/tap) · [官网](https://taprun.dev/) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-11-20 · [GitHub](https://github.com/LeonTing1010/tap) · [官网](https://taprun.dev/) · 个人维护 · 中文 README
 
 **浏览器自动化 MCP：AI 编译一次任务，之后零 token 确定性重放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LeonTing1010/tap 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # willmartAQE/SyndicateAI
 
-⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/willmartAQE/SyndicateAI) · [官网](https://willmartaqe.github.io/SyndicateAI/) · 个人维护
 
 **给开发者的本地优先 AI 编码助手，支持分布式闲置算力交换**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "willmartAQE/SyndicateAI 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 2 --> 7
     line [3, 4, 5, 6, 6]
 ```
 
-2026-12-05 3 → 2026-12-23 6（+3）
+2026-12-05 3 → 2026-12-24 6（+3）
 
 
 ---

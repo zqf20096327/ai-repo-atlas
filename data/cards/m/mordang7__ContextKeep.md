@@ -1,6 +1,6 @@
 # mordang7/ContextKeep
 
-⭐ 161 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/mordang7/ContextKeep) · [官网](https://github.com/mordang7/ContextKeep) · 个人维护
+⭐ 162 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/mordang7/ContextKeep) · [官网](https://github.com/mordang7/ContextKeep) · 个人维护
 
 **为 AI agent 提供跨会话持久记忆的 MCP 服务器**
 
@@ -45,12 +45,12 @@ ContextKeep 是一个 MCP 服务器，为 MCP 兼容的 AI agent 提供基于 SQ
 ```mermaid
 xychart-beta
     title "mordang7/ContextKeep 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 159 --> 162
-    line [160, 161, 161]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 159 --> 163
+    line [160, 161, 162]
 ```
 
-2026-11-24 160 → 2026-12-23 161（+1）
+2026-11-25 160 → 2026-12-24 162（+2）
 
 
 ---

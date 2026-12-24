@@ -46,12 +46,12 @@ jev-cli 是一个零依赖的 Python CLI 与 stdio MCP 服务器，向 TypeSafe 
 ```mermaid
 xychart-beta
     title "tumf/jev-cli 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

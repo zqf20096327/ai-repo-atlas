@@ -1,6 +1,6 @@
 # MystenLabs/walrus-memory
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MystenLabs/walrus-memory) · [官网](https://walrus.xyz/memory) · 组织维护
+⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/MystenLabs/walrus-memory) · [官网](https://walrus.xyz/memory) · 组织维护
 
 **跨应用与会话的 AI agent 便携记忆层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MystenLabs/walrus-memory 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 137 --> 142
-    line [138, 139, 140, 141, 140, 141, 141]
+    title "MystenLabs/walrus-memory 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 138 --> 142
+    line [139, 140, 141, 140, 141, 141]
 ```
 
-2026-11-24 138 → 2026-12-23 141（+3）
+2026-11-25 139 → 2026-12-24 141（+2）
 
 
 ---

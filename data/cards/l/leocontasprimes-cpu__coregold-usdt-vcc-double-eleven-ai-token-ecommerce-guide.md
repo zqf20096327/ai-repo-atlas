@@ -1,6 +1,6 @@
 # leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide
 
-⭐ 105 · 推送 2026-11-19 · [GitHub](https://github.com/leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 104 · 推送 2026-11-19 · [GitHub](https://github.com/leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向电商与内容团队的虚拟卡（USDT 充值）开卡使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leocontasprimes-cpu/coregold-usdt-vcc-double-eleven-ai-token-ecommerce-guide 星数(近 16 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 4 --> 138
-    line [15, 38, 65, 78, 92, 109, 113, 114, 115, 122, 127, 124, 122, 117, 116, 105]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 30 --> 135
+    line [38, 65, 78, 92, 109, 113, 114, 115, 122, 127, 124, 122, 117, 116, 105, 104]
 ```
 
-2026-11-24 15 → 2026-12-23 105（+90）
+2026-11-25 38 → 2026-12-24 104（+66）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sibyl-Research-Team/AutoResearch-SibylSystem
 
-⭐ 293 · Python · 推送 2026-03-25 · [GitHub](https://github.com/Sibyl-Research-Team/AutoResearch-SibylSystem) · 组织维护 · 中文 README
+⭐ 294 · Python · 推送 2026-03-25 · [GitHub](https://github.com/Sibyl-Research-Team/AutoResearch-SibylSystem) · 组织维护 · 中文 README
 
 **全自动 AI 科研系统：从选题到论文无人干预**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Sibyl-Research-Team/AutoResearch-SibylSystem 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 289 --> 294
-    line [290, 291, 292, 291, 292, 293, 293]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 289 --> 295
+    line [290, 291, 292, 291, 292, 293, 294]
 ```
 
-2026-11-24 290 → 2026-12-23 293（+3）
+2026-11-25 290 → 2026-12-24 294（+4）
 
 
 ---

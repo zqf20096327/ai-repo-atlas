@@ -45,12 +45,12 @@ FastAPI 项目脚手架，集成 SQLModel 异步数据栈、JWT 双令牌认证�
 ```mermaid
 xychart-beta
     title "DimplesY/fastapi-ai-starter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-24 34 → 2026-12-23 34（+0）
+2026-11-25 34 → 2026-12-24 34（+0）
 
 
 ---

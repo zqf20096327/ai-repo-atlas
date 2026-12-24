@@ -1,6 +1,6 @@
 # MAz-Codes/Fragmenta
 
-⭐ 77 · JavaScript · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
+⭐ 78 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/MAz-Codes/Fragmenta) · [官网](https://misaghazimi.com/fragmenta) · 个人维护
 
 **给音乐人的桌面端文本到音频扩散模型工作台**
 
@@ -46,12 +46,12 @@ Fragmenta 是面向音乐人的开源桌面应用，覆盖文本到音频生成�
 ```mermaid
 xychart-beta
     title "MAz-Codes/Fragmenta 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 69 --> 78
-    line [70, 71, 72, 73, 74, 75, 76, 77, 77]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 69 --> 79
+    line [70, 71, 72, 73, 74, 75, 76, 77, 78]
 ```
 
-2026-11-24 70 → 2026-12-23 77（+7）
+2026-11-25 70 → 2026-12-24 78（+8）
 
 
 ---

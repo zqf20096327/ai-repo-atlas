@@ -1,6 +1,6 @@
 # NVIDIA/boro
 
-⭐ 71 · Rust · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/NVIDIA/boro) · 组织维护
+⭐ 72 · Rust · Apache-2.0 · 推送 2026-09-19 · [GitHub](https://github.com/NVIDIA/boro) · 组织维护
 
 **面向 Linux 内核开发者的 AI 补丁审查与测试 CLI**
 
@@ -47,12 +47,12 @@ Rust 编写的内核开发辅助 CLI，在开发者本地 git 树上运行：多
 ```mermaid
 xychart-beta
     title "NVIDIA/boro 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-11-24 71 → 2026-12-23 71（+0）
+2026-11-25 71 → 2026-12-24 72（+1）
 
 
 ---

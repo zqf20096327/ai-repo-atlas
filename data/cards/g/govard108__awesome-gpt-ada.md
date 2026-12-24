@@ -1,6 +1,6 @@
 # govard108/awesome-gpt-ada
 
-⭐ 3 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
+⭐ 4 · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
 
 **GPT-Ada 相关公告、访问渠道、基准与讨论的清单**
 
@@ -40,6 +40,18 @@
 > L3:  Awesome
 > L5: > Announcements, access channels, benchmarks, coverage and discussions about **GPT-Ada**, OpenAI's invite-only front
 > L22: ## Contents
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "govard108/awesome-gpt-ada 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

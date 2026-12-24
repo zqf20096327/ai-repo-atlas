@@ -1,6 +1,6 @@
 # aisingapore/SEA-HELM
 
-⭐ 44 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/aisingapore/SEA-HELM) · [官网](https://leaderboard.sea-lion.ai/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/aisingapore/SEA-HELM) · [官网](https://leaderboard.sea-lion.ai/) · 组织维护
 
 **东南亚语言 LLM 评测套件：五大维度评估模型表现**
 
@@ -45,12 +45,12 @@ AI Singapore 维护的东南亚语言大模型评测套件 SEA-HELM，覆盖 NLP
 ```mermaid
 xychart-beta
     title "aisingapore/SEA-HELM 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 41 --> 45
-    line [42, 43, 44, 44]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 41 --> 46
+    line [42, 43, 44, 45]
 ```
 
-2026-11-24 42 → 2026-12-23 44（+2）
+2026-11-25 42 → 2026-12-24 45（+3）
 
 
 ---

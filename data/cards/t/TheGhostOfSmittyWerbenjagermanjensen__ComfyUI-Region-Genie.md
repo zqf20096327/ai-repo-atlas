@@ -46,12 +46,12 @@ ComfyUI 自定义节点：在画布上绘制区域，为每个区域分配独立
 ```mermaid
 xychart-beta
     title "TheGhostOfSmittyWerbenjagermanjensen/ComfyUI-Region-Genie 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -47,12 +47,12 @@ ComfyUI 的自定义节点包：当模型超出主卡显存且系统 RAM 不足�
 ```mermaid
 xychart-beta
     title "Cinderella-Man/ComfyUI-GPU-Offload 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-20", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-20 4 → 2026-12-23 4（+0）
+2026-12-20 4 → 2026-12-24 4（+0）
 
 
 ---

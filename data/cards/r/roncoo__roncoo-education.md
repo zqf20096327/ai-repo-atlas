@@ -1,6 +1,6 @@
 # roncoo/roncoo-education
 
-⭐ 1,578 · Java · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/roncoo/roncoo-education) · [官网](https://www.roncoo.net) · 组织维护 · 中文 README
+⭐ 1,579 · Java · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/roncoo/roncoo-education) · [官网](https://www.roncoo.net) · 组织维护 · 中文 README
 
 **面向个人和企业的开源在线教育/网校系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "roncoo/roncoo-education 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "roncoo/roncoo-education 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 1571 --> 1580
-    line [1572, 1574, 1575, 1576, 1577, 1578, 1579, 1578]
+    line [1572, 1574, 1575, 1576, 1577, 1578, 1579, 1578, 1579]
 ```
 
-2026-11-24 1,572 → 2026-12-23 1,578（+6）
+2026-11-25 1,572 → 2026-12-24 1,579（+7）
 
 
 ---

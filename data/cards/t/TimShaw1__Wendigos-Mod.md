@@ -1,6 +1,6 @@
 # TimShaw1/Wendigos-Mod
 
-⭐ 32 · C# · 推送 2026-03-18 · [GitHub](https://github.com/TimShaw1/Wendigos-Mod) · [官网](https://www.youtube.com/@Tim-Shaw) · 个人维护
+⭐ 33 · C# · 推送 2026-03-18 · [GitHub](https://github.com/TimShaw1/Wendigos-Mod) · [官网](https://www.youtube.com/@Tim-Shaw) · 个人维护
 
 **Lethal Company 游戏模组：让怪物克隆玩家语音进行对话**
 
@@ -44,12 +44,12 @@ Lethal Company 的游戏模组：游戏内怪物 Masked 会收集玩家语音片
 ```mermaid
 xychart-beta
     title "TimShaw1/Wendigos-Mod 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

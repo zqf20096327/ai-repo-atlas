@@ -45,12 +45,12 @@ codecompanion.nvim 的扩展插件，在 nvim-dap 调试会话与 LLM 聊天缓�
 ```mermaid
 xychart-beta
     title "Davidyz/codecompanion-dap.nvim 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

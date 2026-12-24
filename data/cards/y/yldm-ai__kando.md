@@ -1,6 +1,6 @@
 # yldm-ai/kando
 
-⭐ 132 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yldm-ai/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
+⭐ 133 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yldm-ai/kando) · [官网](http://kando.yldm.ai/) · 组织维护 · 中文 README
 
 **桌面应用：从目标语言视频生成双语字幕辅助学语言**
 
@@ -47,12 +47,12 @@ Kando 是用 Go 编写的桌面语言学习应用：粘贴 YouTube/Bilibili 链�
 ```mermaid
 xychart-beta
     title "yldm-ai/kando 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 130 --> 133
-    line [131, 132, 132]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 130 --> 134
+    line [131, 132, 133]
 ```
 
-2026-12-18 131 → 2026-12-23 132（+1）
+2026-12-18 131 → 2026-12-24 133（+2）
 
 
 ---

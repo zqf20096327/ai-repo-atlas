@@ -39,13 +39,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmcquiggan/Deepfake-Workshop 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-11-29", "2026-12-23"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    title "jmcquiggan/Deepfake-Workshop 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-24"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9, 9]
 ```
 
-2026-11-24 6 → 2026-12-23 9（+3）
+2026-11-25 7 → 2026-12-24 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # camharris93/sediment
 
-⭐ 10 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/camharris93/sediment) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/camharris93/sediment) · 个人维护
 
 **面向分析工程师的离线数据栈框架：dbt+DuckDB+分层校验的 NL→SQL**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "camharris93/sediment 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 9 --> 15
+    line [10, 14]
 ```
 
-2026-12-20 10 → 2026-12-23 10（+0）
+2026-12-20 10 → 2026-12-24 14（+4）
 
 
 ---

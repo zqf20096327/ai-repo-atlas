@@ -1,6 +1,6 @@
 # ythx-101/antigravity-bridge
 
-⭐ 67 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/antigravity-bridge) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/ythx-101/antigravity-bridge) · 个人维护 · 中文 README
 
 **把 Google Antigravity 桌面端聊天封装成本地 REST API 的非官方桥**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ythx-101/antigravity-bridge 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 63 --> 68
-    line [65, 64, 65, 66, 67, 67]
+    title "ythx-101/antigravity-bridge 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 63 --> 69
+    line [64, 65, 66, 67, 68]
 ```
 
-2026-11-24 65 → 2026-12-23 67（+2）
+2026-11-25 64 → 2026-12-24 68（+4）
 
 
 ---

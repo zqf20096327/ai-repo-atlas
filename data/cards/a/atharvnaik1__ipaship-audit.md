@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "atharvnaik1/ipaship-audit 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    title "atharvnaik1/ipaship-audit 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-24 70 → 2026-12-23 71（+1）
+2026-11-25 71 → 2026-12-24 71（+0）
 
 
 ---

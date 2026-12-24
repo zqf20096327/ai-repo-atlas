@@ -1,6 +1,6 @@
 # xDarkzx/Audacity4-MCP
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/xDarkzx/Audacity4-MCP) · [官网](https://pypi.org/project/audacity4-mcp/) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-10-14 · [GitHub](https://github.com/xDarkzx/Audacity4-MCP) · [官网](https://pypi.org/project/audacity4-mcp/) · 个人维护
 
 **让 AI 助手通过 MCP 驱动 Audacity 4 完成音频编辑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xDarkzx/Audacity4-MCP 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 4, 10, 10]
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 10, 11]
 ```
 
-2026-10-18 3 → 2026-12-23 10（+7）
+2026-10-18 3 → 2026-12-24 11（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # null3d-engine/null3d
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/null3d-engine/null3d) · [官网](https://null3d.dev) · 个人维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/null3d-engine/null3d) · [官网](https://null3d.dev) · 个人维护
 
 **浏览器 3D 引擎：Rust+WASM worker 线程渲染，面向编程 agent**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "null3d-engine/null3d 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-23"]
+    title "null3d-engine/null3d 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 11
-    line [3, 10]
+    line [3, 10, 10]
 ```
 
-2026-10-18 3 → 2026-12-23 10（+7）
+2026-10-18 3 → 2026-12-24 10（+7）
 
 
 ---

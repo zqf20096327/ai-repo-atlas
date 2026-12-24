@@ -45,13 +45,13 @@ pymfe 是一个 Python 元特征提取库，按 General、Statistical、Informat
 
 ```mermaid
 xychart-beta
-    title "ealcobaca/pymfe 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-23"]
+    title "ealcobaca/pymfe 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-23", "2026-12-24"]
     y-axis "stars" 146 --> 149
-    line [147, 148, 147]
+    line [147, 148, 147, 147]
 ```
 
-2026-11-24 147 → 2026-12-23 147（+0）
+2026-11-25 147 → 2026-12-24 147（+0）
 
 
 ---

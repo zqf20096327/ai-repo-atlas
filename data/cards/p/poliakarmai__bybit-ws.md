@@ -1,6 +1,6 @@
 # poliakarmai/bybit-ws
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/poliakarmai/bybit-ws) · [官网](https://t.me/Gridbolbot) · 个人维护
 
 **面向交易者与 AI agent 的 Bybit 合约自动交易引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "poliakarmai/bybit-ws 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-24"]
     y-axis "stars" 21 --> 24
-    line [22, 23, 22, 22]
+    line [22, 23, 22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

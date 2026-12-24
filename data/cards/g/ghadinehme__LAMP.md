@@ -1,6 +1,6 @@
 # ghadinehme/LAMP
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/LAMP) · [官网](https://ghadinehme.github.io/lamp.github.io/) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/LAMP) · [官网](https://ghadinehme.github.io/lamp.github.io/) · 组织维护
 
 **参数可控 3D 形状生成研究框架：50 个样本即可训练并外推**
 
@@ -46,12 +46,12 @@ ICML 2026 论文 LAMP 的官方代码实现，为参数可控、可解释的 3D 
 ```mermaid
 xychart-beta
     title "ghadinehme/LAMP 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-07", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-07 10 → 2026-12-23 10（+0）
+2026-12-07 10 → 2026-12-24 11（+1）
 
 
 ---

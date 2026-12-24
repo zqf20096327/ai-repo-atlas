@@ -1,6 +1,6 @@
 # caioldcarvalho/whmcs-mcp
 
-⭐ 12 · JavaScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/caioldcarvalho/whmcs-mcp) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-07-27 · [GitHub](https://github.com/caioldcarvalho/whmcs-mcp) · 个人维护
 
 **面向 WHMCS 主机商的 MCP 服务器：让 Claude 管理客服与账务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "caioldcarvalho/whmcs-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-26 11 → 2026-12-23 12（+1）
+2026-11-26 11 → 2026-12-24 13（+2）
 
 
 ---

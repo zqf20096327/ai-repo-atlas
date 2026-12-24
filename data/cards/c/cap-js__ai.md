@@ -1,6 +1,6 @@
 # cap-js/ai
 
-⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/cap-js/ai) · 组织维护
+⭐ 32 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cap-js/ai) · 组织维护
 
 **为 CAP 应用提供开箱即用 AI 能力的 CDS 插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cap-js/ai 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 32（+0）
 
 
 ---

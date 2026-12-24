@@ -1,6 +1,6 @@
 # paulgmiller/careme
 
-⭐ 13 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/paulgmiller/careme) · [官网](https://careme.cooking) · 个人维护
+⭐ 13 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/paulgmiller/careme) · [官网](https://careme.cooking) · 个人维护
 
 **扫描本地超市库存并用 LLM 生成每周菜谱的 Web 应用**
 
@@ -45,12 +45,12 @@ Go 编写的服务端渲染 Web 应用：按用户位置选取食品店（Kroger
 ```mermaid
 xychart-beta
     title "paulgmiller/careme 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

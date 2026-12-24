@@ -1,6 +1,6 @@
 # rwnalds/engram
 
-⭐ 24 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/rwnalds/engram) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-08-14 · [GitHub](https://github.com/rwnalds/engram) · 个人维护
 
 **自托管 MCP 记忆服务器：让多个 AI agent 共享读写 git 化 markdown 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rwnalds/engram 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 25（+2）
 
 
 ---

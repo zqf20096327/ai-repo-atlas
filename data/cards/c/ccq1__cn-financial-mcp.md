@@ -1,6 +1,6 @@
 # ccq1/cn-financial-mcp
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/ccq1/cn-financial-mcp) · 个人维护 · 中文 README
+⭐ 48 · Python · Apache-2.0 · 推送 2026-03-15 · [GitHub](https://github.com/ccq1/cn-financial-mcp) · 个人维护 · 中文 README
 
 **面向 MCP AI Agent 的中国 A 股金融数据工具服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccq1/cn-financial-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 45 --> 48
-    line [46, 47, 47]
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 45 --> 49
+    line [46, 47, 48]
 ```
 
-2026-11-24 46 → 2026-12-23 47（+1）
+2026-11-25 46 → 2026-12-24 48（+2）
 
 
 ---

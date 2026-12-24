@@ -1,6 +1,6 @@
 # team-anomaly-ai/shetu-congress
 
-⭐ 3 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/team-anomaly-ai/shetu-congress) · [官网](https://shetu-congress.vercel.app) · 组织维护
+⭐ 4 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/team-anomaly-ai/shetu-congress) · [官网](https://shetu-congress.vercel.app) · 组织维护
 
 **长假（产假）期间岗位交接与回归保障的 HR 系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "team-anomaly-ai/shetu-congress 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 4（+1）
 
 
 ---

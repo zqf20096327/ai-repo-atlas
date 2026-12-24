@@ -1,6 +1,6 @@
 # supabase-community/database-build
 
-⭐ 2,949 · TypeScript · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/supabase-community/database-build) · [官网](https://database.build) · 组织维护
+⭐ 2,950 · TypeScript · Apache-2.0 · 推送 2026-06-03 · [GitHub](https://github.com/supabase-community/database-build) · [官网](https://database.build) · 组织维护
 
 **浏览器内 Postgres 沙箱，配 LLM 辅助建库与生成报表**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "supabase-community/database-build 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-23"]
+    title "supabase-community/database-build 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-16", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2946 --> 2952
-    line [2948, 2947, 2948, 2950, 2951, 2950, 2949]
+    line [2948, 2947, 2948, 2950, 2951, 2950, 2949, 2950]
 ```
 
-2026-11-24 2,948 → 2026-12-23 2,949（+1）
+2026-11-25 2,948 → 2026-12-24 2,950（+2）
 
 
 ---

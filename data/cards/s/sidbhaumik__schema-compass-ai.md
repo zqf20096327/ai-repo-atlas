@@ -1,6 +1,6 @@
 # sidbhaumik/schema-compass-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sidbhaumik/schema-compass-ai) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sidbhaumik/schema-compass-ai) · 个人维护
 
 **为数据迁移分析师做的语义级表/列映射匹配工具**
 
@@ -39,6 +39,18 @@
 
 > L3: **Find the right source table and column for every field of a target data product, with a confidence score, a plain-
 > L5: When teams migrate or consolidate data in Snowflake or Databricks, analysts spend days searching the source system f
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sidbhaumik/schema-compass-ai 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

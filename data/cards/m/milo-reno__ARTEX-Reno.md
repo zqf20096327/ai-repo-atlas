@@ -1,6 +1,6 @@
 # milo-reno/ARTEX-Reno
 
-⭐ 5 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/milo-reno/ARTEX-Reno) · 个人维护 · 中文 README
+⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/milo-reno/ARTEX-Reno) · 个人维护 · 中文 README
 
 **给安全研究者用的 AI 自主渗透测试系统，自动复核漏洞真伪**
 
@@ -46,12 +46,12 @@ Go 后端 + Next.js 前端 + PostgreSQL 的自主渗透测试平台：agent 探�
 ```mermaid
 xychart-beta
     title "milo-reno/ARTEX-Reno 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-16 3 → 2026-12-23 5（+2）
+2026-12-16 3 → 2026-12-24 6（+3）
 
 
 ---

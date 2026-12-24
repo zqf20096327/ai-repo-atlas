@@ -1,6 +1,6 @@
 # intigraph/quipu
 
-⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
+⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
 
 **为 AI agent 提供受治理、带历史版本的知识图存储**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "intigraph/quipu 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-05", "2026-12-12", "2026-12-24"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-24 19 → 2026-12-23 22（+3）
+2026-11-25 19 → 2026-12-24 22（+3）
 
 
 ---

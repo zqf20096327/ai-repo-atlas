@@ -1,6 +1,6 @@
 # Dramwig/FlowLine
 
-⭐ 398 · JavaScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/Dramwig/FlowLine) · 个人维护 · 中文 README
+⭐ 399 · JavaScript · Apache-2.0 · 推送 2026-01-12 · [GitHub](https://github.com/Dramwig/FlowLine) · 个人维护 · 中文 README
 
 **GPU 资源监控与并发任务调度的自动化工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Dramwig/FlowLine 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 395 --> 399
-    line [396, 397, 398, 398]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 395 --> 400
+    line [396, 397, 398, 399]
 ```
 
-2026-11-24 396 → 2026-12-23 398（+2）
+2026-11-25 396 → 2026-12-24 399（+3）
 
 
 ---

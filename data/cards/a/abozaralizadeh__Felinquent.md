@@ -1,6 +1,6 @@
 # abozaralizadeh/Felinquent
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/abozaralizadeh/Felinquent) · [官网](https://abozaralizadeh.github.io/Felinquent/) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/abozaralizadeh/Felinquent) · [官网](https://abozaralizadeh.github.io/Felinquent/) · 个人维护
 
 **macOS/Windows 桌面宠物：在真实窗口上自主活动的动物**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abozaralizadeh/Felinquent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-24 9 → 2026-12-23 10（+1）
+2026-11-25 9 → 2026-12-24 10（+1）
 
 
 ---

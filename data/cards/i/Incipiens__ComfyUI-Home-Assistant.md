@@ -1,6 +1,6 @@
 # Incipiens/ComfyUI-Home-Assistant
 
-⭐ 15 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Incipiens/ComfyUI-Home-Assistant) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Incipiens/ComfyUI-Home-Assistant) · 个人维护
 
 **在 Home Assistant 中调用 ComfyUI 生成图像的非官方集成**
 
@@ -44,12 +44,12 @@ Home Assistant 自定义组件，通过 HA 的 AI Task 平台 Generate Image 动
 ```mermaid
 xychart-beta
     title "Incipiens/ComfyUI-Home-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 16（+1）
 
 
 ---

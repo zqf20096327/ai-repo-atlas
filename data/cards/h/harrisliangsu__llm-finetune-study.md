@@ -1,6 +1,6 @@
 # harrisliangsu/llm-finetune-study
 
-⭐ 14 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/harrisliangsu/llm-finetune-study) · [官网](https://harrisliangsu.github.io/llm-finetune-study/) · 个人维护 · 中文 README
+⭐ 13 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/harrisliangsu/llm-finetune-study) · [官网](https://harrisliangsu.github.io/llm-finetune-study/) · 个人维护 · 中文 README
 
 **本地 LLM 微调实战课程，附浏览器训练工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "harrisliangsu/llm-finetune-study 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-24"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    line [11, 12, 13, 14, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 14（+3）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

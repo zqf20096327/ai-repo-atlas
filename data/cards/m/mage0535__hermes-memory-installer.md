@@ -1,6 +1,6 @@
 # mage0535/hermes-memory-installer
 
-⭐ 211 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
+⭐ 211 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
 
 **给 AI Agent 外挂持久记忆的 sidecar：归档会话并分层召回**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mage0535/hermes-memory-installer 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-07", "2026-12-16", "2026-12-24"]
     y-axis "stars" 207 --> 212
     line [208, 209, 210, 211, 211]
 ```
 
-2026-11-24 208 → 2026-12-23 211（+3）
+2026-11-25 208 → 2026-12-24 211（+3）
 
 
 ---

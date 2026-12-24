@@ -1,6 +1,6 @@
 # oracle/tribuo
 
-⭐ 1,422 · Java · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/oracle/tribuo) · [官网](https://tribuo.org) · 组织维护
+⭐ 1,423 · Java · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/oracle/tribuo) · [官网](https://tribuo.org) · 组织维护
 
 **Java 机器学习库：分类/回归/聚类等预测任务统一框架**
 
@@ -45,12 +45,12 @@ Oracle Labs 主导开发的纯 Java 机器学习库，覆盖多分类、多标�
 ```mermaid
 xychart-beta
     title "oracle/tribuo 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 1418 --> 1423
-    line [1419, 1420, 1421, 1422, 1422]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 1418 --> 1424
+    line [1419, 1420, 1421, 1422, 1423]
 ```
 
-2026-11-24 1,419 → 2026-12-23 1,422（+3）
+2026-11-25 1,419 → 2026-12-24 1,423（+4）
 
 
 ---

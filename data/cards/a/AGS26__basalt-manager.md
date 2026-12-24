@@ -1,6 +1,6 @@
 # AGS26/basalt-manager
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AGS26/basalt-manager) · 个人维护
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/AGS26/basalt-manager) · 个人维护
 
 **为 Basalt 本地 LLM 服务器提供桌面安装、模型下载与调参聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AGS26/basalt-manager 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [4, 3]
 ```
 
-2026-12-21 4 → 2026-12-23 4（+0）
+2026-12-21 4 → 2026-12-24 3（-1）
 
 
 ---

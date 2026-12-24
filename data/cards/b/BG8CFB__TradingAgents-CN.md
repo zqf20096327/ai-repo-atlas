@@ -1,6 +1,6 @@
 # BG8CFB/TradingAgents-CN
 
-⭐ 78 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/BG8CFB/TradingAgents-CN) · [官网](http://nas.aonas.cn:3000/dashboard) · 个人维护 · 中文 README
+⭐ 79 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/BG8CFB/TradingAgents-CN) · [官网](http://nas.aonas.cn:3000/dashboard) · 个人维护 · 中文 README
 
 **面向中文投资者的多智能体 AI 股票投研分析平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "BG8CFB/TradingAgents-CN 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 77 --> 79
-    line [78, 78]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
 ```
 
-2026-12-21 78 → 2026-12-23 78（+0）
+2026-12-21 78 → 2026-12-24 79（+1）
 
 
 ---

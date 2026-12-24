@@ -1,6 +1,6 @@
 # databio/geniml
 
-⭐ 22 · Python · BSD-2-Clause · 推送 2026-12-09 · [GitHub](https://github.com/databio/geniml) · [官网](https://docs.bedbase.org/geniml/) · 组织维护
+⭐ 22 · Python · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/databio/geniml) · [官网](https://docs.bedbase.org/geniml/) · 组织维护
 
 **给基因组区间数据构建机器学习模型的 Python 包**
 
@@ -45,12 +45,12 @@ Geniml 是用于对基因组区间数据（BED 文件）构建机器学习模型
 ```mermaid
 xychart-beta
     title "databio/geniml 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

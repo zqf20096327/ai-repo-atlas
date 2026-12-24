@@ -1,6 +1,6 @@
 # car-mrazomor/nanocode-agent
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/car-mrazomor/nanocode-agent) · [官网](https://car-mrazomor.github.io/nanocode-agent/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **单文件可读可改的终端编程 Agent，接 Claude 订阅、OpenRouter 或 Ollama 本地模型**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

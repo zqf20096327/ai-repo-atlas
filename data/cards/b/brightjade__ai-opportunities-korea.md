@@ -1,6 +1,6 @@
 # brightjade/ai-opportunities-korea
 
-⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/brightjade/ai-opportunities-korea) · [官网](https://brightjade.github.io/ai-opportunities-korea/) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brightjade/ai-opportunities-korea) · [官网](https://brightjade.github.io/ai-opportunities-korea/) · 个人维护
 
 **面向韩国 AI 研究者的资助与机会清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brightjade/ai-opportunities-korea 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    title "brightjade/ai-opportunities-korea 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-23 4（+1）
+2026-12-18 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ip2867/ctf-re-tool
 
-⭐ 22 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ip2867/ctf-re-tool) · [官网](https://github.com/ip2867/ctf-re-tool/releases) · 个人维护 · 中文 README
+⭐ 24 · JavaScript · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ip2867/ctf-re-tool) · [官网](https://github.com/ip2867/ctf-re-tool/releases) · 个人维护 · 中文 README
 
 **CTF 逆向 AI 解题工作台：AI 驱动工具循环求解逆向题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ip2867/ctf-re-tool 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 20 --> 25
+    line [21, 22, 24]
 ```
 
-2026-11-24 21 → 2026-12-23 22（+1）
+2026-11-25 21 → 2026-12-24 24（+3）
 
 
 ---

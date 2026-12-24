@@ -1,6 +1,6 @@
 # squadsi/squad-core
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/squadsi/squad-core) · [官网](https://squadcode.ai) · 组织维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/squadsi/squad-core) · [官网](https://squadcode.ai) · 组织维护 · 中文 README
 
 **自托管 AI 软件团队：自然语言请求生成已验证 PR**
 
@@ -40,6 +40,18 @@
 > L11: **Describe a change in plain language.** squad-core plans it against your real codebase, waits for
 > L12: your approval, writes the code on a branch, builds and tests it in a sandbox, and opens a pull
 > L24: - 🔑 **Any model, your key** — OpenAI, Anthropic, DeepSeek, GLM, Kimi, xAI, OpenRouter, or a local OpenAI-compatible
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "squadsi/squad-core 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

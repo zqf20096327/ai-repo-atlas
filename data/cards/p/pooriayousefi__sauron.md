@@ -1,6 +1,6 @@
 # pooriayousefi/sauron
 
-⭐ 4 · C++ · 推送 2026-11-20 · [GitHub](https://github.com/pooriayousefi/sauron) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **连接 OpenAI 兼容模型与 MCP 工具服务器的 C++20 单智能体运行时**
 

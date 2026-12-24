@@ -1,6 +1,6 @@
 # AndrosovAS/intvalpy
 
-⭐ 14 · Python · MIT · 推送 2026-04-25 · [GitHub](https://github.com/AndrosovAS/intvalpy) · [官网](https://intvalpy.readthedocs.io) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AndrosovAS/intvalpy) · [官网](https://intvalpy.readthedocs.io) · 个人维护
 
 **Python 区间运算库：解区间方程组并可视化解集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AndrosovAS/intvalpy 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

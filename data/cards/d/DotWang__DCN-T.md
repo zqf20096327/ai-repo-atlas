@@ -39,6 +39,18 @@
 > L5: ### Pytorch implementation of our paper for ImageNet Pretraining and Transformer-based image-level hyperspectral ima
 > L24: 1. Install Pytorch 1.9 with Python 3.8.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DotWang/DCN-T 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 46 --> 48
+    line [47, 47]
+```
+
+2026-12-23 47 → 2026-12-24 47（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6b6001f96f04` · [字段定义](../../DATASET.md)*

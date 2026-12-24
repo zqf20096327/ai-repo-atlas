@@ -1,6 +1,6 @@
 # skew202/antislop
 
-⭐ 18 · HTML · 推送 2026-12-21 · [GitHub](https://github.com/skew202/antislop) · 个人维护
+⭐ 18 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/skew202/antislop) · 个人维护
 
 **检测 AI 生成代码遗留问题的多语言 linter，供开发者使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skew202/antislop 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

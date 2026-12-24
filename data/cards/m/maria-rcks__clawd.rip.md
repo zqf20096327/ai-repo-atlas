@@ -1,6 +1,6 @@
 # maria-rcks/clawd.rip
 
-⭐ 259 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/maria-rcks/clawd.rip) · [官网](https://clawd.rip) · 个人维护
+⭐ 258 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/maria-rcks/clawd.rip) · [官网](https://clawd.rip) · 个人维护
 
 **与 Claude 相关的独立 Web 项目，内容仅见免责声明**
 
@@ -40,12 +40,12 @@ README 仅包含预览标题与免责声明：声明该项目为独立项目，�
 ```mermaid
 xychart-beta
     title "maria-rcks/clawd.rip 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-15", "2026-12-20", "2026-12-21", "2026-12-24"]
     y-axis "stars" 254 --> 260
-    line [255, 256, 257, 258, 259, 259]
+    line [255, 256, 257, 258, 259, 258]
 ```
 
-2026-11-24 255 → 2026-12-23 259（+4）
+2026-11-25 255 → 2026-12-24 258（+3）
 
 
 ---

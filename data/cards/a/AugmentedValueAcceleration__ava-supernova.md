@@ -1,6 +1,6 @@
 # AugmentedValueAcceleration/ava-supernova
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
 
 **开源 AI 编码 agent（VS Code 扩展），BYOK 或本地模型，带持久记忆**
 
@@ -40,6 +40,18 @@ Ava Supernova 是一个开源 AI 编码 agent，以 VS Code 扩展为主要形�
 > L28: Agentic coding shouldn't be a luxury. Ava Supernova is a full AI coding agent — she reads your codebase, plans the 
 > L32: - **No account, no sign-in, no subscription.** Install, add an API key from any supported provider (or point her at
 > L130: |**Local**|Ollama, LM Studio, vLLM, llama.cpp, Jan or any standard API-format endpoint — found on your computer au
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AugmentedValueAcceleration/ava-supernova 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-23 12 → 2026-12-24 12（+0）
 
 
 ---

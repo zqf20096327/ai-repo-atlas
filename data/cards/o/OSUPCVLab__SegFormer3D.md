@@ -44,13 +44,13 @@ SegFormer3D 的官方 PyTorch 实现，发表于 CVPR 2024 DEF-AI-MIA workshop�
 
 ```mermaid
 xychart-beta
-    title "OSUPCVLab/SegFormer3D 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 220 --> 224
-    line [221, 222, 223, 223]
+    title "OSUPCVLab/SegFormer3D 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 221 --> 224
+    line [222, 223, 223]
 ```
 
-2026-11-24 221 → 2026-12-23 223（+2）
+2026-11-25 222 → 2026-12-24 223（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ishan-parihar/AI-CAD
 
-⭐ 10 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ishan-parihar/AI-CAD) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ishan-parihar/AI-CAD) · 个人维护
 
 **将自然语言描述生成 CAD 户型图并导出 DXF 的平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ishan-parihar/AI-CAD 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-09", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-09 10 → 2026-12-23 10（+0）
+2026-12-09 10 → 2026-12-24 11（+1）
 
 
 ---

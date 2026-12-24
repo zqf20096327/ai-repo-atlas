@@ -1,6 +1,6 @@
 # UCAS-ZTC/Pelago
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 组织维护 · 中文 README
+⭐ 41 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/UCAS-ZTC/Pelago) · [官网](https://github.com/UCAS-ZTC/Pelago/releases/latest) · 组织维护 · 中文 README
 
 **本地优先桌面工作台：把多个 AI Agent 按公司组织架构管理运转**
 
@@ -47,12 +47,12 @@ Electron 桌面应用，提供公司模式（组织架构图、共享大脑、�
 ```mermaid
 xychart-beta
     title "UCAS-ZTC/Pelago 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-24"]
     y-axis "stars" 2 --> 44
     line [5, 13, 19, 31, 35, 41, 41]
 ```
 
-2026-12-13 5 → 2026-12-23 41（+36）
+2026-12-13 5 → 2026-12-24 41（+36）
 
 
 ---

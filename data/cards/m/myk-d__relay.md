@@ -1,6 +1,6 @@
 # myk-d/relay
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/myk-d/relay) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/myk-d/relay) · 个人维护
 
 **给小型团队用编码代理交付软件的轻量方法与 CLI**
 
@@ -47,12 +47,12 @@ Relay 为使用编码代理开发软件提供一套方法与小型 CLI：项目�
 ```mermaid
 xychart-beta
     title "myk-d/relay 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 3（+0）
 
 
 ---

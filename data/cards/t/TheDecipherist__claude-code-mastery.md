@@ -1,6 +1,6 @@
 # TheDecipherist/claude-code-mastery
 
-⭐ 562 · Shell · MIT · 推送 2026-05-07 · [GitHub](https://github.com/TheDecipherist/claude-code-mastery) · [官网](https://thedecipherist.com?utm_source=github&utm_medium=repo&utm_campaign=claude-code-mastery&utm_content=about-link    ) · 个人维护
+⭐ 563 · Shell · MIT · 推送 2026-05-07 · [GitHub](https://github.com/TheDecipherist/claude-code-mastery) · [官网](https://thedecipherist.com?utm_source=github&utm_medium=repo&utm_campaign=claude-code-mastery&utm_content=about-link    ) · 个人维护
 
 **Claude Code 使用指南与配置模板库（V2 已废弃）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TheDecipherist/claude-code-mastery 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 559 --> 563
-    line [560, 561, 560, 561, 562, 562]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 559 --> 564
+    line [560, 561, 560, 561, 562, 563]
 ```
 
-2026-11-24 560 → 2026-12-23 562（+2）
+2026-11-25 560 → 2026-12-24 563（+3）
 
 
 ---

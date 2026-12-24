@@ -1,6 +1,6 @@
 # ryanymt/podserve
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
+⭐ 61 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ryanymt/podserve) · 个人维护
 
 **在自有 GCP 项目中用 vLLM 于 GKE 部署 Hugging Face 模型的 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ryanymt/podserve 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-24"]
     y-axis "stars" 6 --> 67
-    line [11, 62, 62]
+    line [11, 62, 61]
 ```
 
-2026-11-27 11 → 2026-12-23 62（+51）
+2026-11-27 11 → 2026-12-24 61（+50）
 
 
 ---

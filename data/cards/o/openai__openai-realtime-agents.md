@@ -1,10 +1,10 @@
 # openai/openai-realtime-agents
 
-⭐ 7,052 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
+⭐ 7,056 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
 
-**基于 Realtime API 的语音 Agent 模式演示**
+**基于 Realtime API 的语音 Agent 模式演示，供开发者参考**
 
-OpenAI 官方示例项目，演示基于 Realtime API 与 Agents SDK 构建语音 Agent 的两种模式：Chat-Supervisor（语音代理将工具调用与复杂问答委托给文本监督代理）与 Sequential Handoff（用户在多个专用代理间依意图顺序交接）。支持 WebRTC 语音会话、本地转录、按需唤醒、push-to-talk、本地录音、托管 web search 及零售客服退货示例。需 Node.js 22+ 与 OPENAI_API_KEY，通话与转录产生计费。
+基于 OpenAI Realtime API 与 Agents SDK 的语音 agent 演示项目，展示两种多 agent 模式：Chat-Supervisor（语音 agent 委托文本 supervisor 调用工具与回答复杂问题）与 Sequential Handoff（专业 agent 间按意图顺序转接用户）。运行需 Node.js 22.x+ 与 OPENAI_API_KEY，通过 npm 启动后在浏览器中经 WebRTC 建立 speech-to-speech 会话，支持可选 Web 搜索与转录，相关模型调用均产生计费。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OpenAI 官方示例项目，演示基于 Realtime API 与 Agents SDK 构建语�
 
 ## 能力要点
 
-- Chat-Supervisor 与 Sequential Handoff 两种 agentic 模式示例
-- WebRTC speech-to-speech 会话，支持 push-to-talk 与按需唤醒两种发言策略
-- 可选托管 web search 场景与 guardrail 模型结构化输出检查
-- 提供零售客服退货流程与 simpleHandoff 代理配置示例
+- Chat-Supervisor 模式：语音 agent 转交文本 supervisor 调用工具（每请求限五轮工具调用）
+- Sequential Handoff 模式：按 agent 图在专业 agent 间转接用户
+- 可选 hosted web search 场景，要求返回 URL 引用
+- 实时转录、本地录音、push-to-talk 与唤醒词控制
 
 ## 适用场景
 
-- 为客服业务原型多代理实时语音应用
-- 将既有文本聊天代理逐步迁移为语音代理
-- 学习语音代理交接与监督模式的实现方式
+- 为客服场景原型化多 agent 实时语音应用
+- 把已有文本 agent 改造成语音 agent 并逐步迁移到 realtime
+- 演示和学习 WebRTC 会话、supervisor 工具调用模式
 
 ## 场景标签
 
@@ -39,20 +39,19 @@ OpenAI 官方示例项目，演示基于 Realtime API 与 Agents SDK 构建语�
 
 > L3: This is a demonstration of more advanced patterns for voice agents, using the OpenAI Realtime API and the OpenAI Age
 > L9: This project uses the OpenAI Agents SDK, a toolkit for building, managing, and deploying advanced AI agents. The SDK
-> L23: 2. **Sequential Handoff:** Specialized agents (powered by realtime api) transfer the user between them to handle sp
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openai/openai-realtime-agents 星数(近 20 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 7013 --> 7055
-    line [7018, 7016, 7019, 7021, 7023, 7022, 7021, 7020, 7021, 7022, 7020, 7019, 7025, 7034, 7037, 7039, 7041, 7045, 7051, 7052]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 7012 --> 7060
+    line [7016, 7019, 7021, 7023, 7022, 7021, 7020, 7021, 7022, 7020, 7019, 7025, 7034, 7037, 7039, 7041, 7045, 7051, 7052, 7056]
 ```
 
-2026-11-24 7,018 → 2026-12-23 7,052（+34）
+2026-11-25 7,016 → 2026-12-24 7,056（+40）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `16896f754324` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6f2e617a799e` · [字段定义](../../DATASET.md)*

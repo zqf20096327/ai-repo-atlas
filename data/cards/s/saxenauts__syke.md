@@ -1,6 +1,6 @@
 # saxenauts/syke
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/saxenauts/syke) · [官网](https://dev.mysyke.com) · 组织维护
 
 **为多 harness 编码代理提供跨设备自学习记忆的常驻 agent**
 
@@ -46,12 +46,12 @@ Syke 是常驻后台的记忆 agent：每台机器运行一个实例，定期（
 ```mermaid
 xychart-beta
     title "saxenauts/syke 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-22", "2026-12-24"]
     y-axis "stars" 59 --> 63
     line [60, 61, 62, 62]
 ```
 
-2026-11-24 60 → 2026-12-23 62（+2）
+2026-11-25 60 → 2026-12-24 62（+2）
 
 
 ---

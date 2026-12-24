@@ -1,6 +1,6 @@
 # saieeshward/clan
 
-⭐ 12 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/saieeshward/clan) · [官网](https://github.com/saieeshward/clan) · 组织维护
+⭐ 12 · Rust · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/saieeshward/clan) · [官网](https://github.com/saieeshward/clan) · 组织维护
 
 **agent 间任务交接的开放文件格式（.clan），强制溯源与确定性并行合并**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saieeshward/clan 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

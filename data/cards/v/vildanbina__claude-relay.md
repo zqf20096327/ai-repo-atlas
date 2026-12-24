@@ -1,6 +1,6 @@
 # vildanbina/claude-relay
 
-⭐ 61 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/vildanbina/claude-relay) · 个人维护
+⭐ 62 · TypeScript · MIT · 推送 2026-09-03 · [GitHub](https://github.com/vildanbina/claude-relay) · 个人维护
 
 **让本机多个 Claude Code 会话用自然语言互发消息的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vildanbina/claude-relay 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
 ```
 
-2026-11-24 61 → 2026-12-23 61（+0）
+2026-11-25 61 → 2026-12-24 62（+1）
 
 
 ---

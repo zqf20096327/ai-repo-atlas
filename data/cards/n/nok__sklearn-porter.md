@@ -1,6 +1,6 @@
 # nok/sklearn-porter
 
-⭐ 1,303 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/nok/sklearn-porter) · 个人维护
+⭐ 1,304 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/nok/sklearn-porter) · 个人维护
 
 **将训练好的 scikit-learn 模型转译为 7 种语言的代码库**
 
@@ -45,12 +45,12 @@ sklearn-porter 读取已训练的 scikit-learn 估计器与变换器，将其转
 ```mermaid
 xychart-beta
     title "nok/sklearn-porter 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 1302 --> 1304
-    line [1303, 1303]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 1302 --> 1305
+    line [1303, 1304]
 ```
 
-2026-11-24 1,303 → 2026-12-23 1,303（+0）
+2026-11-25 1,303 → 2026-12-24 1,304（+1）
 
 
 ---

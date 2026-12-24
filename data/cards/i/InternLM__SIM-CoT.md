@@ -1,6 +1,6 @@
 # InternLM/SIM-CoT
 
-⭐ 219 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/InternLM/SIM-CoT) · [官网](https://arxiv.org/pdf/2509.20317) · 组织维护 · 中文 README
+⭐ 220 · Python · Apache-2.0 · 推送 2026-10-28 · [GitHub](https://github.com/InternLM/SIM-CoT) · [官网](https://arxiv.org/pdf/2509.20317) · 组织维护 · 中文 README
 
 **ICLR 2026 隐式思维链训练方法的官方实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InternLM/SIM-CoT 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 218 --> 220
-    line [219, 219]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 218 --> 221
+    line [219, 220]
 ```
 
-2026-11-24 219 → 2026-12-23 219（+0）
+2026-11-25 219 → 2026-12-24 220（+1）
 
 
 ---

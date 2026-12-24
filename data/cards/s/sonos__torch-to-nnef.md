@@ -44,13 +44,13 @@ torch_to_nnef 追踪任意 nn.Module（含量化模型、transformer、多模态
 
 ```mermaid
 xychart-beta
-    title "sonos/torch-to-nnef 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-23"]
+    title "sonos/torch-to-nnef 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 23, 23]
+    line [22, 23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aerdem4/lofo-importance
 
-⭐ 872 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
+⭐ 872 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/aerdem4/lofo-importance) · 个人维护
 
 **机器学习特征重要性计算库：留一特征法评估各特征贡献**
 
@@ -45,12 +45,12 @@ LOFO Importance 通过逐个移除特征、重训模型并在验证集上评估�
 ```mermaid
 xychart-beta
     title "aerdem4/lofo-importance 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-24"]
     y-axis "stars" 871 --> 873
     line [872, 872]
 ```
 
-2026-12-03 872 → 2026-12-23 872（+0）
+2026-12-03 872 → 2026-12-24 872（+0）
 
 
 ---

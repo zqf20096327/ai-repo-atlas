@@ -1,6 +1,6 @@
 # Maklith/Kitopia
 
-⭐ 29 · C# · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
+⭐ 29 · C# · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
 
 **面向桌面用户的快捷键启动器与效率工具箱，含截图 OCR 与场景编排**
 
@@ -47,12 +47,12 @@ GPL-3.0 开源桌面效率工具箱：Alt+Space 唤起搜索，支持拼音匹�
 ```mermaid
 xychart-beta
     title "Maklith/Kitopia 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-24"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-24 27 → 2026-12-23 29（+2）
+2026-11-25 27 → 2026-12-24 29（+2）
 
 
 ---

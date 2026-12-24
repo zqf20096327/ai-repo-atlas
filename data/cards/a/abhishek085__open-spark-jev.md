@@ -41,6 +41,18 @@
 > L29: The model returns **structured decisions, probabilities, and confidence**.
 > L163: **3. Restrict the possible answers.** Instead of letting the model generate arbitrary text, the logits of the next
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "abhishek085/open-spark-jev 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-23 26 → 2026-12-24 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `734741dc84db` · [字段定义](../../DATASET.md)*

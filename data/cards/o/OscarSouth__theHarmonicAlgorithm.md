@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "OscarSouth/theHarmonicAlgorithm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "OscarSouth/theHarmonicAlgorithm 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 118 --> 122
-    line [121, 119]
+    line [121, 119, 119]
 ```
 
-2026-11-24 121 → 2026-12-23 119（-2）
+2026-11-25 121 → 2026-12-24 119（-2）
 
 
 ---

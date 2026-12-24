@@ -1,6 +1,6 @@
 # CorvinLabs/CorvinOS
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/CorvinLabs/CorvinOS) · [官网](https://corvin-labs.com) · 组织维护
 
 **为 Claude Code 提供记忆、门控与合规的自托管代理运行环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CorvinLabs/CorvinOS 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-19", "2026-12-24"]
     y-axis "stars" 24 --> 28
     line [25, 26, 27, 27]
 ```
 
-2026-11-24 25 → 2026-12-23 27（+2）
+2026-11-25 25 → 2026-12-24 27（+2）
 
 
 ---

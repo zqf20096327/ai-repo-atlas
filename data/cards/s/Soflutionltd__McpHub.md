@@ -1,6 +1,6 @@
 # Soflutionltd/McpHub
 
-⭐ 14 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Soflutionltd/McpHub) · [官网](https://soflutionltd.github.io/McpHub/) · 组织维护
+⭐ 14 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Soflutionltd/McpHub) · [官网](https://soflutionltd.github.io/McpHub/) · 组织维护
 
 **面向 AI 编辑器的 MCP 服务器安全网关，将数百工具收敛为 3 个**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Soflutionltd/McpHub 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-09", "2026-12-13", "2026-12-24"]
     y-axis "stars" 9 --> 15
     line [10, 12, 13, 14, 14]
 ```
 
-2026-11-30 10 → 2026-12-23 14（+4）
+2026-11-30 10 → 2026-12-24 14（+4）
 
 
 ---

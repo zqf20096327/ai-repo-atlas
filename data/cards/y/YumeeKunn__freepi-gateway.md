@@ -1,6 +1,6 @@
 # YumeeKunn/freepi-gateway
 
-⭐ 3 · JavaScript · 推送 2026-11-17 · [GitHub](https://github.com/YumeeKunn/freepi-gateway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 OpenAI/Anthropic 兼容网关：让任意编码 agent 接入 free-pi**
 

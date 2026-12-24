@@ -40,6 +40,18 @@
 > L3: The goal of this repository is to provide a Colab notebook to run the text-to-image [SANA-Sprint][huggingface-latest
 > L7: - Run [`stable_diffusion.ipynb`][colab-notebook-stable-diffusion].
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "woctezuma/stable-diffusion-colab 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 320 --> 322
+    line [321, 321]
+```
+
+2026-12-23 321 → 2026-12-24 321（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `533db1828df9` · [字段定义](../../DATASET.md)*

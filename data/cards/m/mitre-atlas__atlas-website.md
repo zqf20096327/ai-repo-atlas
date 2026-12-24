@@ -1,6 +1,6 @@
 # mitre-atlas/atlas-website
 
-⭐ 23 · Vue · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/mitre-atlas/atlas-website) · [官网](https://atlas.mitre.org) · 组织维护
+⭐ 23 · Vue · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitre-atlas/atlas-website) · [官网](https://atlas.mitre.org) · 组织维护
 
 **MITRE ATLAS 网站源码：展示 AI 系统威胁知识库的静态站点**
 
@@ -43,12 +43,12 @@ MITRE ATLAS（Adversarial Threat Landscape for AI Systems）网站的源码仓�
 ```mermaid
 xychart-beta
     title "mitre-atlas/atlas-website 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 23（+1）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

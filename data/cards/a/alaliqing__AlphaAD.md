@@ -1,6 +1,6 @@
 # alaliqing/AlphaAD
 
-⭐ 38 · HTML · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
+⭐ 38 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alaliqing/AlphaAD) · [官网](https://alaliqing.github.io/AlphaAD/) · 个人维护
 
 **自动驾驶 arXiv 论文每日自动编目清单（1392 篇，按主题分类）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alaliqing/AlphaAD 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-14", "2026-12-23"]
+    title "alaliqing/AlphaAD 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-14", "2026-12-24"]
     y-axis "stars" 35 --> 39
-    line [37, 36, 37, 38, 38]
+    line [36, 37, 38, 38]
 ```
 
-2026-11-24 37 → 2026-12-23 38（+1）
+2026-11-25 36 → 2026-12-24 38（+2）
 
 
 ---

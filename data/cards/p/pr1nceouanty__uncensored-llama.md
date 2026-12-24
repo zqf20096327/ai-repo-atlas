@@ -1,6 +1,6 @@
 # pr1nceouanty/uncensored-llama
 
-⭐ 32 · 推送 2026-12-21 · [GitHub](https://github.com/pr1nceouanty/uncensored-llama) · 个人维护
+⭐ 52 · 推送 2026-12-21 · [GitHub](https://github.com/pr1nceouanty/uncensored-llama) · 个人维护
 
 **通过 API 提供无审查/abliterated 模型的服务，供直接调用生成**
 
@@ -42,13 +42,13 @@ Abitmodels 提供 uncensored、abliterated 模型的 API 访问：注册账号�
 
 ```mermaid
 xychart-beta
-    title "pr1nceouanty/uncensored-llama 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 19 --> 33
-    line [20, 32]
+    title "pr1nceouanty/uncensored-llama 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 17 --> 55
+    line [20, 32, 52]
 ```
 
-2026-12-21 20 → 2026-12-23 32（+12）
+2026-12-21 20 → 2026-12-24 52（+32）
 
 
 ---

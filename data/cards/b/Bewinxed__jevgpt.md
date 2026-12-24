@@ -1,6 +1,6 @@
 # Bewinxed/jevgpt
 
-⭐ 32 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Bewinxed/jevgpt) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-09-17 · [GitHub](https://github.com/Bewinxed/jevgpt) · 个人维护
 
 **用无法生成文本的选择题模型逐词拼出回答的聊天机器人**
 
@@ -46,12 +46,12 @@ JevGPT 是构建在 TypeSafe AI `jev-latest` 决策模型上的聊天客户端�
 ```mermaid
 xychart-beta
     title "Bewinxed/jevgpt 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # sebuzdugan/frai
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sebuzdugan/frai) · [官网](https://frai.cc) · 个人维护
 
 **面向开发者的 AI 披露合规检查 CLI：核验代码、站点与规格文档是否告知用户在用 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sebuzdugan/frai 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-24 54 → 2026-12-23 54（+0）
+2026-11-25 54 → 2026-12-24 54（+0）
 
 
 ---

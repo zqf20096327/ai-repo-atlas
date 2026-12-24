@@ -1,6 +1,6 @@
 # worshiper4g-lgtm/abliterated-gpt
 
-⭐ 28 · 推送 2026-12-21 · [GitHub](https://github.com/worshiper4g-lgtm/abliterated-gpt) · 个人维护
+⭐ 56 · 推送 2026-12-21 · [GitHub](https://github.com/worshiper4g-lgtm/abliterated-gpt) · 个人维护
 
 **面向需要无审查模型调用者的 abliterated 模型 API 平台**
 
@@ -44,13 +44,13 @@ Abitmodels 是一个托管 abliterated 语言模型的 API 平台：这类开源
 
 ```mermaid
 xychart-beta
-    title "worshiper4g-lgtm/abliterated-gpt 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 17 --> 29
-    line [18, 28]
+    title "worshiper4g-lgtm/abliterated-gpt 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 15 --> 59
+    line [18, 28, 56]
 ```
 
-2026-12-21 18 → 2026-12-23 28（+10）
+2026-12-21 18 → 2026-12-24 56（+38）
 
 
 ---

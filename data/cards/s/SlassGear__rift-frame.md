@@ -1,6 +1,6 @@
 # SlassGear/rift-frame
 
-⭐ 97 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
+⭐ 103 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
 
 **独立游戏开发者的离线像素角色动画工坊，生成八向序列帧**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SlassGear/rift-frame 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 94 --> 98
-    line [95, 97]
+    title "SlassGear/rift-frame 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 94 --> 104
+    line [95, 97, 103]
 ```
 
-2026-12-21 95 → 2026-12-23 97（+2）
+2026-12-21 95 → 2026-12-24 103（+8）
 
 
 ---

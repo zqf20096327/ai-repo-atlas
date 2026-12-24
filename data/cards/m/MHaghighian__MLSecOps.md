@@ -1,6 +1,6 @@
 # MHaghighian/MLSecOps
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/MHaghighian/MLSecOps) · [官网](https://mhaghighian.github.io/MLSecOps/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/MHaghighian/MLSecOps) · [官网](https://mhaghighian.github.io/MLSecOps/) · 个人维护
 
 **面向安全与 MLOps 团队的开源 AI 安全实践手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "MHaghighian/MLSecOps 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-24"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-24 11 → 2026-12-23 14（+3）
+2026-11-25 11 → 2026-12-24 14（+3）
 
 
 ---

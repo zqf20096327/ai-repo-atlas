@@ -1,6 +1,6 @@
 # BoomShakalakk/YuanoAI
 
-⭐ 3 · 推送 2026-12-22 · [GitHub](https://github.com/BoomShakalakk/YuanoAI) · 个人维护 · 中文 README
+⭐ 3 · PowerShell · 推送 2026-12-23 · [GitHub](https://github.com/BoomShakalakk/YuanoAI) · 个人维护 · 中文 README
 
 **Photoshop UXP 插件：用即梦/ChatGPT 账号在 PS 内改图扩图**
 
@@ -40,6 +40,18 @@
 
 > L3: 在 Photoshop 面板里直接用即梦（Seedream）和 ChatGPT 出图、扩图、抠图、切图、找图标、瘦身文件，不用来回切软件复制粘贴。Windows / macOS 通用（UXP 插件）。
 > L103: 面板自己不算图，真正干活的是一个本地助手（Node 后台进程），它去调即梦和 Codex 的 CLI。两者靠一个文件夹对接 —— 这个文件夹就是「工作目录」：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BoomShakalakk/YuanoAI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

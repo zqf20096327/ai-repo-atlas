@@ -1,6 +1,6 @@
 # open-mexico/mcp
 
-⭐ 9 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/open-mexico/mcp) · [官网](https://mcp.open-mexico.com) · 组织维护
 
 **统一 MCP 服务器：让 AI 助手直接查询墨西哥开放数据**
 
@@ -40,6 +40,18 @@
 > L50: **`mcp-mexico`** is an open-source, production-hardened **Model Context Protocol (MCP)** server written in **Go 1.2
 > L69: |**Transportes**|`stdio` (local por defecto) y Streamable HTTP stateless (`/mcp`, `/healthz`, `/readyz`)|
 > L103: - 🔌 **Transporte dual y MCP `2026-07-28`:** funciona en modo **`stdio`** local (separación estricta `stdout`/`stde
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "open-mexico/mcp 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 8 --> 15
+    line [9, 14]
+```
+
+2026-12-23 9 → 2026-12-24 14（+5）
 
 
 ---

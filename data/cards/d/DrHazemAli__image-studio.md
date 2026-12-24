@@ -1,6 +1,6 @@
 # DrHazemAli/image-studio
 
-⭐ 37 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/DrHazemAli/image-studio) · [官网](https://imgst.dev) · 个人维护
+⭐ 38 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/DrHazemAli/image-studio) · [官网](https://imgst.dev) · 个人维护
 
 **基于 Azure AI 服务的网页端图像生成与编辑工作室**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DrHazemAli/image-studio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-12-18", "2026-12-24"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-12-18 37 → 2026-12-23 37（+0）
+2026-12-18 37 → 2026-12-24 38（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # opengenesishq/EastGenesis
 
-⭐ 102 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/opengenesishq/EastGenesis) · [官网](https://www.caogen.dev) · 组织维护 · 中文 README
+⭐ 101 · TypeScript · AGPL-3.0 · 推送 2026-09-27 · [GitHub](https://github.com/opengenesishq/EastGenesis) · [官网](https://www.caogen.dev) · 组织维护 · 中文 README
 
 **智能模型路由的本地 AI 助手桌面应用，自动为任务选模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "opengenesishq/EastGenesis 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 101 --> 114
-    line [112, 113, 106, 102, 102]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 100 --> 114
+    line [112, 113, 106, 102, 101]
 ```
 
-2026-11-24 112 → 2026-12-23 102（-10）
+2026-11-25 112 → 2026-12-24 101（-11）
 
 
 ---

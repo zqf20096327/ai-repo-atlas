@@ -44,13 +44,13 @@ Denis Rothman 所著《Context Engineering for Multi-Agent Systems》配套代�
 
 ```mermaid
 xychart-beta
-    title "Denis2054/Context-Engineering-for-Multi-Agent-Systems 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-23"]
+    title "Denis2054/Context-Engineering-for-Multi-Agent-Systems 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-07", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 303 --> 312
-    line [304, 305, 306, 307, 308, 311]
+    line [304, 305, 306, 307, 308, 311, 311]
 ```
 
-2026-11-24 304 → 2026-12-23 311（+7）
+2026-11-25 304 → 2026-12-24 311（+7）
 
 
 ---

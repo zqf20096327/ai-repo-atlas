@@ -1,6 +1,6 @@
 # auto-differentiation/xad-py
 
-⭐ 22 · C++ · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/auto-differentiation/xad-py) · [官网](https://www.xcelerit.com/xad/docs/) · 组织维护
+⭐ 22 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/auto-differentiation/xad-py) · [官网](https://www.xcelerit.com/xad/docs/) · 组织维护
 
 **给 Python 程序计算精确一阶/二阶导数的自动微分库**
 
@@ -46,12 +46,12 @@ XAD 自动微分库的 Python 绑定：对程序中的函数计算精确导数�
 ```mermaid
 xychart-beta
     title "auto-differentiation/xad-py 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

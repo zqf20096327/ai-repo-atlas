@@ -1,6 +1,6 @@
 # youpi0214/local-llm-lab
 
-⭐ 39 · Python · 推送 2026-12-22 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
+⭐ 59 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
 
 **面向开发者的本地 AI 基础设施搭建与基准测试工具包**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -41,6 +41,18 @@
 > L3: **Build a local AI setup for coding and chat with the hardware you have.**
 > L10: ## Start with your own agent
 > L13: Your coding agent can guide you through the choices. You can also follow the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "youpi0214/local-llm-lab 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 37 --> 61
+    line [39, 59]
+```
+
+2026-12-23 39 → 2026-12-24 59（+20）
 
 
 ---

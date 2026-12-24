@@ -1,6 +1,6 @@
 # jfrog/jfrog-skills
 
-⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
+⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jfrog/jfrog-skills) · 组织维护
 
 **供 AI 编码代理操作 JFrog 平台的技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jfrog/jfrog-skills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-24 27 → 2026-12-23 28（+1）
+2026-11-25 27 → 2026-12-24 28（+1）
 
 
 ---

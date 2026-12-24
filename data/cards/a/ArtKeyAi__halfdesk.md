@@ -1,6 +1,6 @@
 # ArtKeyAi/halfdesk
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ArtKeyAi/halfdesk) · [官网](https://halfdesk.io) · 组织维护
 
 **把 AI 工作流打包成桌面业务应用，由你自己的 agent 运行**
 
@@ -41,6 +41,18 @@
 > L7:  Halfdesk is a free, open-source desktop app for Windows, macOS and Linux.
 > L8:  It turns each AI workflow into an AI Suite , an app with its own pages, records, buttons and approvals.
 > L52: 1. **Connect the AI you already have.** Your own Claude Code or Antigravity, signed in by you; Codex on your OpenAI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArtKeyAi/halfdesk 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 10
+    line [7, 9]
+```
+
+2026-12-23 7 → 2026-12-24 9（+2）
 
 
 ---

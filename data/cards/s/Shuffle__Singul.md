@@ -1,6 +1,6 @@
 # Shuffle/Singul
 
-⭐ 28 · Go · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Shuffle/Singul) · [官网](https://singul.io) · 组织维护
+⭐ 29 · Go · AGPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/Shuffle/Singul) · [官网](https://singul.io) · 组织维护
 
 **一行代码连接各服务的 API 标准化客户端，用 LLM 做请求翻译**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Shuffle/Singul 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 26 --> 30
+    line [27, 28, 29]
 ```
 
-2026-11-24 27 → 2026-12-23 28（+1）
+2026-11-25 27 → 2026-12-24 29（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandbase-lab/awesome-gemini4-argon
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gemini4-argon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon) · 组织维护 · 中文 README
+⭐ 15 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/sandbase-lab/awesome-gemini4-argon) · [官网](https://www.sandbase.ai/lab/ai-videos/gemini-4-argon) · 组织维护 · 中文 README
 
 **Gemini 4 Argon 生成视频与提示词的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandbase-lab/awesome-gemini4-argon 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 15（+3）
 
 
 ---

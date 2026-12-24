@@ -1,6 +1,6 @@
 # VoxDroid/Galamay
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/VoxDroid/Galamay) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/VoxDroid/Galamay) · 个人维护
 
 **把浏览器中的 ChatGPT/Gemini 等网页聊天接入本地文件、命令与工具的桌面代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VoxDroid/Galamay 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-23 3（+0）
+2026-12-19 3 → 2026-12-24 3（+0）
 
 
 ---

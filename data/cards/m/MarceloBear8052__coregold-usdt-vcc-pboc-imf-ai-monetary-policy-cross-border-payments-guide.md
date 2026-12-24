@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 9 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "MarceloBear8052/coregold-usdt-vcc-pboc-imf-ai-monetary-policy-cross-border-payments-guide 星数(近 10 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 21 --> 96
-    line [27, 43, 62, 69, 75, 74, 77, 85, 90]
+    line [27, 43, 62, 69, 75, 74, 77, 85, 90, 90]
 ```
 
-2026-12-10 27 → 2026-12-23 90（+63）
+2026-12-10 27 → 2026-12-24 90（+63）
 
 
 ---

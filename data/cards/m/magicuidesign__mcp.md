@@ -1,6 +1,6 @@
 # magicuidesign/mcp
 
-⭐ 236 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
+⭐ 236 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/magicuidesign/mcp) · [官网](https://magicui.design) · 组织维护
 
 **Magic UI 组件库的 MCP 服务器，供 AI 编辑器检索安装组件**
 
@@ -44,13 +44,13 @@ Magic UI 官方的 Model Context Protocol 服务器，将 Magic UI 组件注册�
 
 ```mermaid
 xychart-beta
-    title "magicuidesign/mcp 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-23"]
+    title "magicuidesign/mcp 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-24"]
     y-axis "stars" 230 --> 237
-    line [232, 231, 232, 233, 234, 235, 236, 236]
+    line [231, 232, 233, 234, 235, 236, 236]
 ```
 
-2026-11-24 232 → 2026-12-23 236（+4）
+2026-11-25 231 → 2026-12-24 236（+5）
 
 
 ---

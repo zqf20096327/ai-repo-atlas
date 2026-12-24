@@ -1,6 +1,6 @@
 # BeckY824/daedalus-crm
 
-⭐ 21 · TypeScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/BeckY824/daedalus-crm) · [官网](https://ai-daedalus.com) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-11-02 · [GitHub](https://github.com/BeckY824/daedalus-crm) · [官网](https://ai-daedalus.com) · 组织维护 · 中文 README
 
 **本地优先的桌面端 AI CRM，AI 起草、人确认写入**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BeckY824/daedalus-crm 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-09", "2026-12-24"]
     y-axis "stars" 20 --> 23
-    line [21, 22, 21, 21]
+    line [21, 22, 21, 22]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 22（+1）
 
 
 ---

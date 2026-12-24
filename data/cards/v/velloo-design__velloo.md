@@ -1,6 +1,6 @@
 # velloo-design/velloo
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/velloo-design/velloo) · [官网](https://velloo.design) · 个人维护
 
 **给 AI 编码 agent 用的本地优先设计画布，可回写代码**
 
@@ -45,12 +45,12 @@ Velloo 是一个本地运行的开源设计画布，定位在应用旁边：setu
 ```mermaid
 xychart-beta
     title "velloo-design/velloo 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 9 --> 16
     line [10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-24 10 → 2026-12-23 15（+5）
+2026-11-25 10 → 2026-12-24 15（+5）
 
 
 ---

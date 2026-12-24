@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "derickschaefer/reserve 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "derickschaefer/reserve 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-12-21 11 → 2026-12-23 12（+1）
+2026-12-21 11 → 2026-12-24 12（+1）
 
 
 ---

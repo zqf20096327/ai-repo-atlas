@@ -1,6 +1,6 @@
 # RobotecAI/agentic-mobile-manipulator
 
-⭐ 55 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
+⭐ 56 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/RobotecAI/agentic-mobile-manipulator) · 组织维护
 
 **在 AMD Ryzen AI 上端到端运行仓储机器人 agentic 操作演示**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RobotecAI/agentic-mobile-manipulator 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 50 --> 56
-    line [51, 52, 53, 54, 55]
+    title "RobotecAI/agentic-mobile-manipulator 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 50 --> 57
+    line [51, 52, 53, 54, 55, 56]
 ```
 
-2026-11-24 51 → 2026-12-23 55（+4）
+2026-11-25 51 → 2026-12-24 56（+5）
 
 
 ---

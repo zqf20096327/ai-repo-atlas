@@ -1,6 +1,6 @@
 # sisinflab/WaveDiT
 
-⭐ 11 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sisinflab/WaveDiT) · [官网](https://danesed.github.io/wavedit-page/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sisinflab/WaveDiT) · [官网](https://danesed.github.io/wavedit-page/) · 组织维护
 
 **面向脑 MRI 研究者的小波流匹配 3D 脑部 MRI 合成模型**
 
@@ -46,12 +46,12 @@ MICCAI 2026 论文的官方 PyTorch 实现：在 3D Haar 小波域执行流匹�
 ```mermaid
 xychart-beta
     title "sisinflab/WaveDiT 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

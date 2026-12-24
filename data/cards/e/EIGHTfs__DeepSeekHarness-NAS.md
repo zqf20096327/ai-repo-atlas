@@ -1,6 +1,6 @@
 # EIGHTfs/DeepSeekHarness-NAS
 
-⭐ 35 · Shell · 推送 2026-12-22 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
+⭐ 35 · Shell · 推送 2026-12-23 · [GitHub](https://github.com/EIGHTfs/DeepSeekHarness-NAS) · [官网](https://deepseek-ai.github.io/deepseek-harness/) · 个人维护 · 中文 README
 
 **把 DeepSeek Agent 框架 dsh 打包为群晖/飞牛 NAS 套件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（dsh）Agent 框架的 NAS 适配仓库：为群晖 DSM 生成
 ```mermaid
 xychart-beta
     title "EIGHTfs/DeepSeekHarness-NAS 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 24 --> 36
     line [25, 26, 27, 28, 30, 31, 32, 33, 34, 35, 35]
 ```
 
-2026-11-24 25 → 2026-12-23 35（+10）
+2026-11-25 25 → 2026-12-24 35（+10）
 
 
 ---

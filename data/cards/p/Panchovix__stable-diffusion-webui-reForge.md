@@ -1,6 +1,6 @@
 # Panchovix/stable-diffusion-webui-reForge
 
-⭐ 1,049 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
+⭐ 1,049 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
 
 **基于 ComfyUI 后端的 Stable Diffusion 多模态生成 WebUI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Panchovix/stable-diffusion-webui-reForge 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    title "Panchovix/stable-diffusion-webui-reForge 星数(近 7 点)"
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 1043 --> 1050
-    line [1044, 1045, 1046, 1045, 1046, 1049]
+    line [1044, 1045, 1046, 1045, 1046, 1049, 1049]
 ```
 
-2026-12-13 1,044 → 2026-12-23 1,049（+5）
+2026-12-13 1,044 → 2026-12-24 1,049（+5）
 
 
 ---

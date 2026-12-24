@@ -1,6 +1,6 @@
 # TryCaspian/caspian-sdk
 
-⭐ 967 · Python · AGPL-3.0 · 推送 2026-08-25 · [GitHub](https://github.com/TryCaspian/caspian-sdk) · [官网](https://trycaspianai.com) · 组织维护 · 中文 README
+⭐ 968 · Python · AGPL-3.0 · 推送 2026-08-25 · [GitHub](https://github.com/TryCaspian/caspian-sdk) · [官网](https://trycaspianai.com) · 组织维护 · 中文 README
 
 **AI agent 多渠道通信 SDK：一套代码接入邮件/Slack/Discord 等**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TryCaspian/caspian-sdk 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-23"]
+    title "TryCaspian/caspian-sdk 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-20", "2026-12-24"]
     y-axis "stars" 966 --> 972
-    line [971, 969, 971, 970, 969, 970, 969, 968, 967, 967]
+    line [969, 971, 970, 969, 970, 969, 968, 967, 968]
 ```
 
-2026-11-24 971 → 2026-12-23 967（-4）
+2026-11-25 969 → 2026-12-24 968（-1）
 
 
 ---

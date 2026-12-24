@@ -1,6 +1,6 @@
 # qdleader/Awesome-AI-Pedia
 
-⭐ 572 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/qdleader/Awesome-AI-Pedia) · 个人维护 · 中文 README
+⭐ 573 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/qdleader/Awesome-AI-Pedia) · 个人维护 · 中文 README
 
 **面向开发者的 AI 知识库与博客平台，11 类 AI 工具指南**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qdleader/Awesome-AI-Pedia 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-21", "2026-12-24"]
     y-axis "stars" 570 --> 574
-    line [571, 572, 573, 572, 571, 572, 572]
+    line [571, 572, 573, 572, 571, 572, 573]
 ```
 
-2026-11-24 571 → 2026-12-23 572（+1）
+2026-11-25 571 → 2026-12-24 573（+2）
 
 
 ---

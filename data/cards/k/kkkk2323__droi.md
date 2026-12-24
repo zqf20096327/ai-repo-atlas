@@ -1,6 +1,6 @@
 # kkkk2323/droi
 
-⭐ 15 · Go · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
+⭐ 15 · Go · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kkkk2323/droi) · [官网](https://github.com/kkkk2323/droi/releases/latest) · 个人维护
 
 **Factory Droid 编码代理的 Mac/Windows/iPhone 原生客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kkkk2323/droi 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 15（+1）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

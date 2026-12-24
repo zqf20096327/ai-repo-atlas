@@ -1,6 +1,6 @@
 # RicterZ/Momoi
 
-⭐ 11 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RicterZ/Momoi) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RicterZ/Momoi) · 个人维护
 
 **在微信/QQ 私聊中长期陪伴、可语音通话的个人 Agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RicterZ/Momoi 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-03", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-03 10 → 2026-12-23 11（+1）
+2026-12-03 10 → 2026-12-24 12（+2）
 
 
 ---

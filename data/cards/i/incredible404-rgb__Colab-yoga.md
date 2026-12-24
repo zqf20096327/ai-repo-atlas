@@ -1,6 +1,6 @@
 # incredible404-rgb/Colab-yoga
 
-⭐ 42 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/incredible404-rgb/Colab-yoga) · 个人维护 · 中文 README
+⭐ 42 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/incredible404-rgb/Colab-yoga) · 个人维护 · 中文 README
 
 **给个人用户的 Colab 付费 GPU 常驻管理台：唤醒/释放大模型实例**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "incredible404-rgb/Colab-yoga 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-07", "2026-12-12", "2026-12-24"]
     y-axis "stars" 38 --> 44
     line [39, 40, 41, 43, 42, 42]
 ```
 
-2026-11-24 39 → 2026-12-23 42（+3）
+2026-11-25 39 → 2026-12-24 42（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Pantani/ableton-mind
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Pantani/ableton-mind) · [官网](https://pantani.xyz/ableton-mind) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pantani/ableton-mind) · [官网](https://pantani.xyz/ableton-mind) · 个人维护
 
 **面向 Ableton Live 的 MCP 服务器：让 LLM 操作 Live 创作音乐**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器，将 Ableton Live 的 Live Object Model 全�
 ```mermaid
 xychart-beta
     title "Pantani/ableton-mind 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

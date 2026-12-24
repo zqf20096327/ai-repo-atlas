@@ -1,6 +1,6 @@
 # rupakraj/DeepLearning
 
-⭐ 25 · Jupyter Notebook · GPL-3.0 · 推送 2026-10-29 · [GitHub](https://github.com/rupakraj/DeepLearning) · 个人维护
+⭐ 25 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/rupakraj/DeepLearning) · 个人维护
 
 **课堂教学用深度学习 Jupyter notebook 集合（12 个主题）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rupakraj/DeepLearning 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-19", "2026-12-24"]
     y-axis "stars" 22 --> 26
     line [23, 24, 25, 25]
 ```
 
-2026-11-24 23 → 2026-12-23 25（+2）
+2026-11-25 23 → 2026-12-24 25（+2）
 
 
 ---

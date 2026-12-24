@@ -1,6 +1,6 @@
 # AriesOxO/piz
 
-⭐ 45 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AriesOxO/piz) · 个人维护 · 中文 README
+⭐ 45 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AriesOxO/piz) · [官网](https://ariesoxo.github.io/projects/piz/) · 个人维护 · 中文 README
 
 **终端自然语言生成 Shell 命令的 CLI 助手，多 LLM 后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AriesOxO/piz 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 44 --> 46
     line [45, 45]
 ```
 
-2026-11-24 45 → 2026-12-23 45（+0）
+2026-11-25 45 → 2026-12-24 45（+0）
 
 
 ---

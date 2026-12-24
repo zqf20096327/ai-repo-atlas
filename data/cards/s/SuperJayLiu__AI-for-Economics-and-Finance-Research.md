@@ -1,6 +1,6 @@
 # SuperJayLiu/AI-for-Economics-and-Finance-Research
 
-⭐ 38 · HTML · MIT · 推送 2026-12-19 · [GitHub](https://github.com/SuperJayLiu/AI-for-Economics-and-Finance-Research) · [官网](https://www.chaojieliu.com) · 个人维护 · 中文 README
+⭐ 40 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SuperJayLiu/AI-for-Economics-and-Finance-Research) · [官网](https://www.chaojieliu.com) · 个人维护 · 中文 README
 
 **面向经济与金融研究的 AI/LLM 使用手册与技能库**
 
@@ -46,12 +46,12 @@ GitHub 原生的实用手册与资源库，指导经济学与金融学研究者�
 ```mermaid
 xychart-beta
     title "SuperJayLiu/AI-for-Economics-and-Finance-Research 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 33 --> 39
-    line [34, 35, 36, 38, 38]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 33 --> 41
+    line [34, 35, 36, 38, 40]
 ```
 
-2026-11-24 34 → 2026-12-23 38（+4）
+2026-11-25 34 → 2026-12-24 40（+6）
 
 
 ---

@@ -42,6 +42,18 @@
 > L15: 程序内置 .NET、GDRE、KeyDot 和界面，运行时按需释放组件到本机缓存。日常使用无需安装 SDK、Node.js 或 Godot 编辑器。资源处理可离线进行；AI 功能使用自行配置的模型服务。关于窗口提供开源地址、版本检
 > L28: |模型配置、翻译审校、术语与用量|AI|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Brilliant-Captain/GodotLocalizationExtractor 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `32638dea7a9b` · [字段定义](../../DATASET.md)*

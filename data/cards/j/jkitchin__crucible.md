@@ -1,6 +1,6 @@
 # jkitchin/crucible
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jkitchin/crucible) · [官网](http://kitchingroup.cheme.cmu.edu/crucible/) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jkitchin/crucible) · [官网](http://kitchingroup.cheme.cmu.edu/crucible/) · 个人维护
 
 **科研人员用 LLM 将论文、笔记、数据蒸馏成互联 org-mode 知识库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jkitchin/crucible 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-24 12 → 2026-12-23 15（+3）
+2026-11-25 12 → 2026-12-24 16（+4）
 
 
 ---

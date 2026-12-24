@@ -1,6 +1,6 @@
 # bitbytelabio/noruma
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bitbytelabio/noruma) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/bitbytelabio/noruma) · 组织维护
 
 **Rust 编写的 Agent 运行框架 SDK 与多账号 OAuth 网关**
 
@@ -40,6 +40,18 @@
 > L7: Agent Harness SDK + multi-account OAuth gateway for LLM subscriptions.
 > L17: noruma is the engine every agent on the **RedTeam Platform** runs on. One `Session` gives an agent a model, a toolb
 > L41: - **OAuth gateway**: many accounts behind one local Anthropic- and OpenAI-compatible endpoint, with session pinning
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bitbytelabio/noruma 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

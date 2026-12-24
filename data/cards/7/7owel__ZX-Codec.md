@@ -1,6 +1,6 @@
 # 7owel/ZX-Codec
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/7owel/ZX-Codec) · [官网](https://zxcodec.com) · 个人维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/7owel/ZX-Codec) · [官网](https://zxcodec.com) · 个人维护 · 中文 README
 
 **给摄影/HDR/3D 影像工作流提供离线无损编解码与桌面套件**
 
@@ -41,6 +41,18 @@
 > L17: > **License boundary:** Format specifications, test vectors, the C99 reference decoder (`reference/zxi_c99`), and e
 > L19: **Offline lossless codec family and desktop suite for high-bit-depth imaging, straight-alpha video, and 3D volumes.
 > L58: - **Python SDK (`zxcodec`)** — Supports **Windows x64 / Linux x86-64** with multi-core APIs for arrays, layers, flo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "7owel/ZX-Codec 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

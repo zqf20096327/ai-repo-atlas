@@ -1,6 +1,6 @@
 # langgptai/awesome-gemini-prompts
 
-⭐ 513 · CC0-1.0 · 推送 2026-11-14 · [GitHub](https://github.com/langgptai/awesome-gemini-prompts) · [官网](https://www.langgpt.ai) · 个人维护 · 中文 README
+⭐ 514 · CC0-1.0 · 推送 2026-11-14 · [GitHub](https://github.com/langgptai/awesome-gemini-prompts) · [官网](https://www.langgpt.ai) · 个人维护 · 中文 README
 
 **面向 Gemini 用户的提示词示例集合，含中文与思维链模板**
 
@@ -45,13 +45,13 @@ Gemini 模型的提示词示例集合：收录思维链模板、PDCA-ASK 学习�
 
 ```mermaid
 xychart-beta
-    title "langgptai/awesome-gemini-prompts 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 499 --> 514
-    line [500, 501, 503, 504, 505, 506, 507, 509, 510, 511, 513, 513]
+    title "langgptai/awesome-gemini-prompts 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 500 --> 515
+    line [501, 503, 504, 505, 506, 507, 509, 510, 511, 513, 514]
 ```
 
-2026-11-24 500 → 2026-12-23 513（+13）
+2026-11-25 501 → 2026-12-24 514（+13）
 
 
 ---

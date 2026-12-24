@@ -1,6 +1,6 @@
 # InternLM/VSR
 
-⭐ 36 · Python · Apache-2.0 · 推送 2026-06-28 · [GitHub](https://github.com/InternLM/VSR) · 组织维护 · 中文 README
+⭐ 36 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/InternLM/VSR) · 组织维护 · 中文 README
 
 **ICLR 2026 论文官方代码：像素引导反馈的图表解析方法**
 
@@ -45,12 +45,12 @@ ICLR 2026 论文 "Visual Self-Refine: A Pixel-Guided Paradigm for Accurate Chart
 ```mermaid
 xychart-beta
     title "InternLM/VSR 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-24 36 → 2026-12-23 36（+0）
+2026-11-25 36 → 2026-12-24 36（+0）
 
 
 ---

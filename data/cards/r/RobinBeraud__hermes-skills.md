@@ -1,6 +1,6 @@
 # RobinBeraud/hermes-skills
 
-⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/RobinBeraud/hermes-skills) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/RobinBeraud/hermes-skills) · 个人维护
 
 **为 Hermes Agent 提供 29 个即装即用技能的开源库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "RobinBeraud/hermes-skills 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    title "RobinBeraud/hermes-skills 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-14", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14, 14]
 ```
 
-2026-11-24 10 → 2026-12-23 14（+4）
+2026-11-25 11 → 2026-12-24 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandpies/ComfyUI-SandTie-PromptRig
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sandpies/ComfyUI-SandTie-PromptRig) · [官网](https://huggingface.co/sandpies/ComfyUI-SandTie-PromptRig) · 个人维护
 
 **ComfyUI 节点：为 MiniMax H3 视频工作流组装六字段提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandpies/ComfyUI-SandTie-PromptRig 星数(近 3 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-23"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-24"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-11-28 4 → 2026-12-23 5（+1）
+2026-11-28 4 → 2026-12-24 6（+2）
 
 
 ---

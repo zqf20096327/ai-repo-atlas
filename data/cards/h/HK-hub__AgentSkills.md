@@ -39,6 +39,18 @@
 > L9: A curated collection of **279 agent skills** for real-world engineering, design, and creative workflows.
 > L75: Below is the full catalog of all 279 skills, grouped by category. Each skill shows its
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HK-hub/AgentSkills 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `dde8f7095e64` · [字段定义](../../DATASET.md)*

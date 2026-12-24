@@ -1,6 +1,6 @@
 # DeezGit21/trigger-doctor
 
-⭐ 4 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DeezGit21/trigger-doctor) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DeezGit21/trigger-doctor) · 个人维护
 
 **Hermes Agent 技能：扫描并修复永不触发的技能触发条件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DeezGit21/trigger-doctor 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-07", "2026-12-13", "2026-12-24"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-07 3 → 2026-12-23 4（+1）
+2026-12-07 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # KHOAAI-HILL/llm-wiki-template
 
-⭐ 22 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/KHOAAI-HILL/llm-wiki-template) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-07-24 · [GitHub](https://github.com/KHOAAI-HILL/llm-wiki-template) · 个人维护
 
 **AI 维护个人知识库的 Obsidian 模板：LLM 编写并维护结构化 wiki**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "KHOAAI-HILL/llm-wiki-template 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 22, 22]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 20 --> 24
+    line [22, 21, 22, 23]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 23（+1）
 
 
 ---

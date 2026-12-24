@@ -1,6 +1,6 @@
 # praveen-ks-2001/hermes-agent-template
 
-⭐ 330 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/praveen-ks-2001/hermes-agent-template) · [官网](https://railway.com/deploy/hermes-agent-ai?referralCode=QXdhdr) · 个人维护
+⭐ 331 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/praveen-ks-2001/hermes-agent-template) · [官网](https://railway.com/deploy/hermes-agent-ai?referralCode=QXdhdr) · 个人维护
 
 **在 Railway 一键部署 Hermes Agent 的管理面板模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "praveen-ks-2001/hermes-agent-template 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 327 --> 331
-    line [328, 329, 330, 330]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 327 --> 332
+    line [328, 329, 330, 331]
 ```
 
-2026-11-24 328 → 2026-12-23 330（+2）
+2026-11-25 328 → 2026-12-24 331（+3）
 
 
 ---

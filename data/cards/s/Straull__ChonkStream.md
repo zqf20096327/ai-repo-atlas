@@ -1,6 +1,6 @@
 # Straull/ChonkStream
 
-⭐ 3 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Straull/ChonkStream) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Straull/ChonkStream) · 个人维护
 
 **让消费级 PC 在内存受限下本地运行 Mistral 5 Nano 的推理引擎**
 
@@ -40,6 +40,18 @@
 > L13: ChonkStream is a standalone C++20 and CUDA inference engine for Mistral 5 Nano (a 95B-parameter mixture of experts,
 > L23: - OpenAI-style chat completions with tool calls, images, log probabilities, stop strings and a thinking budget.
 > L161: |OpenAI-style server|`dist\nc.exe serve --quit-on-stdin` (`POST /v1/chat/completions` on port 8080)|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Straull/ChonkStream 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

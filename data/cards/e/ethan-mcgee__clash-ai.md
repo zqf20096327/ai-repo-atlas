@@ -1,6 +1,6 @@
 # ethan-mcgee/clash-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ethan-mcgee/clash-ai) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ethan-mcgee/clash-ai) · 个人维护
 
 **单一卡组克隆皇家大战 AI 代理，离线训练研究项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ethan-mcgee/clash-ai 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-23 3（+0）
+2026-12-13 3 → 2026-12-24 4（+1）
 
 
 ---

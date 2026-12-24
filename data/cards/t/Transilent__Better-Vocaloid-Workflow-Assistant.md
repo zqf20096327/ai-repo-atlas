@@ -1,6 +1,6 @@
 # Transilent/Better-Vocaloid-Workflow-Assistant
 
-⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
+⭐ 41 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
 
 **歌声合成流程桌面工作台，附带本地 MCP 服务器供 AI agent 调用**
 
@@ -41,6 +41,18 @@
 > L44:  - Automatic tempo estimation, note transcription, reference pitch extraction, independent MIDI shared-note suppres
 > L63:  - Read and convert across **16+ formats**: `SVP` (SV1/SV2), `USTX`, `VPR`, `VPRX`, `VSQX`, `ACEP` (including pitch
 > L87: VWA ships with a local **stdio MCP server** (`src/vwa/mcp/server.py`, 10 tools including song-level `song_ops`, `co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Transilent/Better-Vocaloid-Workflow-Assistant 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
+```
+
+2026-12-23 40 → 2026-12-24 41（+1）
 
 
 ---

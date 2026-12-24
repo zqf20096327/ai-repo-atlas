@@ -1,6 +1,6 @@
 # pugyy/dxkjailbreak
 
-⭐ 114 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
+⭐ 125 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 用户提供安全研究方向工作流预设与控制台的插件**
 
@@ -45,13 +45,13 @@ README 称其为面向 DeepSeek Harness (DSH) 的工作流预设插件，将渗�
 
 ```mermaid
 xychart-beta
-    title "pugyy/dxkjailbreak 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 125
-    line [3, 5, 47, 43, 47, 48, 49, 65, 92, 100, 114]
+    title "pugyy/dxkjailbreak 星数(近 12 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 137
+    line [3, 5, 47, 43, 47, 48, 49, 65, 92, 100, 114, 125]
 ```
 
-2026-11-25 3 → 2026-12-23 114（+111）
+2026-11-25 3 → 2026-12-24 125（+122）
 
 
 ---

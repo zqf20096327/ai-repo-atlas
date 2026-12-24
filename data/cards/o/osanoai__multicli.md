@@ -1,6 +1,6 @@
 # osanoai/multicli
 
-⭐ 77 · TypeScript · 推送 2026-09-14 · [GitHub](https://github.com/osanoai/multicli) · 组织维护
+⭐ 78 · TypeScript · 推送 2026-09-14 · [GitHub](https://github.com/osanoai/multicli) · 组织维护
 
 **让多个 AI 编码 CLI 互调的 MCP 桥接服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "osanoai/multicli 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 76 --> 78
-    line [77, 77]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 76 --> 79
+    line [77, 78]
 ```
 
-2026-11-24 77 → 2026-12-23 77（+0）
+2026-11-25 77 → 2026-12-24 78（+1）
 
 
 ---

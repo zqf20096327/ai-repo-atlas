@@ -1,6 +1,6 @@
 # Airavat-Research/cascaide-ts
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Airavat-Research/cascaide-ts) · [官网](https://www.cascaide-ts.com) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Airavat-Research/cascaide-ts) · [官网](https://www.cascaide-ts.com) · 组织维护
 
 **TS 全栈 agent 运行时：以图方式编排客户端/服务端节点**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Airavat-Research/cascaide-ts 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

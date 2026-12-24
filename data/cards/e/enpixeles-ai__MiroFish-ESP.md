@@ -1,6 +1,6 @@
 # enpixeles-ai/MiroFish-ESP
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/enpixeles-ai/MiroFish-ESP) · [官网](https://github.com/666ghj/MiroFish) · 个人维护 · 中文 README
+⭐ 60 · Python · AGPL-3.0 · 推送 2026-09-23 · [GitHub](https://github.com/enpixeles-ai/MiroFish-ESP) · [官网](https://github.com/666ghj/MiroFish) · 个人维护 · 中文 README
 
 **面向西语市场的多智能体社会模拟预测引擎（MiroFish 西语版）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "enpixeles-ai/MiroFish-ESP 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 54 --> 60
-    line [55, 57, 58, 59, 59]
+    title "enpixeles-ai/MiroFish-ESP 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 56 --> 61
+    line [57, 58, 59, 60]
 ```
 
-2026-11-24 55 → 2026-12-23 59（+4）
+2026-11-25 57 → 2026-12-24 60（+3）
 
 
 ---

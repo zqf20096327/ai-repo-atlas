@@ -1,6 +1,6 @@
 # perplexityai/perplexity
 
-⭐ 89 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
+⭐ 98 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/perplexityai/perplexity) · [官网](https://www.perplexity.ai) · 组织维护
 
 **从终端启动和操控 Perplexity Computer 云端 agent 的 CLI 客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "perplexityai/perplexity 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 97
-    line [3, 46, 65, 73, 84, 89]
+    title "perplexityai/perplexity 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 107
+    line [3, 46, 65, 73, 84, 89, 98]
 ```
 
-2026-12-18 3 → 2026-12-23 89（+86）
+2026-12-18 3 → 2026-12-24 98（+95）
 
 
 ---

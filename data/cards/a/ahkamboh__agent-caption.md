@@ -1,6 +1,6 @@
 # ahkamboh/agent-caption
 
-⭐ 45 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/ahkamboh/agent-caption) · [官网](https://ahkamboh.github.io/agent-caption/) · 个人维护
+⭐ 46 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/ahkamboh/agent-caption) · [官网](https://ahkamboh.github.io/agent-caption/) · 个人维护
 
 **本地离线给视频/歌曲加字幕的 Python CLI，支持 99 种语言**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahkamboh/agent-caption 星数(近 11 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-10-26", "2026-10-27", "2026-11-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 28 --> 46
-    line [29, 33, 34, 37, 41, 34, 41, 43, 44, 45, 45]
+    x-axis ["2026-10-18", "2026-10-19", "2026-10-22", "2026-10-26", "2026-10-27", "2026-11-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 28 --> 47
+    line [29, 33, 34, 37, 41, 34, 41, 43, 44, 45, 46]
 ```
 
-2026-10-18 29 → 2026-12-23 45（+16）
+2026-10-18 29 → 2026-12-24 46（+17）
 
 
 ---

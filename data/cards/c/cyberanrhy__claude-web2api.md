@@ -1,6 +1,6 @@
 # cyberanrhy/claude-web2api
 
-⭐ 15 · Python · 推送 2026-06-20 · [GitHub](https://github.com/cyberanrhy/claude-web2api) · 个人维护
+⭐ 16 · Python · 推送 2026-06-20 · [GitHub](https://github.com/cyberanrhy/claude-web2api) · 个人维护
 
 **把 Claude.ai 网页转成 OpenAI 兼容 API 的自托管代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cyberanrhy/claude-web2api 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 11 --> 17
+    line [12, 13, 14, 15, 16]
 ```
 
-2026-11-24 12 → 2026-12-23 15（+3）
+2026-11-25 12 → 2026-12-24 16（+4）
 
 
 ---

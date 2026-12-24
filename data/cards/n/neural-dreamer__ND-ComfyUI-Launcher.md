@@ -1,6 +1,6 @@
 # neural-dreamer/ND-ComfyUI-Launcher
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-11-17 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 组织维护
 
 **Windows 便携版 ComfyUI 的一窗口启动器：预设、更新、节点与模型管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "neural-dreamer/ND-ComfyUI-Launcher 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

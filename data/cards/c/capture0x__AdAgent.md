@@ -45,13 +45,13 @@ Standalone 自主 agent，将 59 个 Active Directory 攻击工具按杀伤链�
 
 ```mermaid
 xychart-beta
-    title "capture0x/AdAgent 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "capture0x/AdAgent 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

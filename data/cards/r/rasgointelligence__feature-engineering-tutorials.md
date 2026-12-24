@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rasgointelligence/feature-engineering-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 287 --> 289
     line [288, 288]
 ```
 
-2026-11-24 288 → 2026-12-23 288（+0）
+2026-11-25 288 → 2026-12-24 288（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # experir/unai-unity-ai-connector
 
-⭐ 12 · C# · MIT · 推送 2026-11-13 · [GitHub](https://github.com/experir/unai-unity-ai-connector) · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-11-13 · [GitHub](https://github.com/experir/unai-unity-ai-connector) · 个人维护
 
 **Unity 开发者的统一 C# LLM 接入包：运行时对话、Agent、编辑器助手与 MCP 一体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "experir/unai-unity-ai-connector 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

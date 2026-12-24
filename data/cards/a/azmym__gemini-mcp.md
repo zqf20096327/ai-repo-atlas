@@ -1,6 +1,6 @@
 # azmym/gemini-mcp
 
-⭐ 15 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/azmym/gemini-mcp) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/azmym/gemini-mcp) · 个人维护
 
 **把 Gemini/Imagen/Veo 能力接入 Claude Code 的 MCP server**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "azmym/gemini-mcp 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-24"]
     y-axis "stars" 10 --> 16
-    line [11, 14, 15, 15]
+    line [11, 14, 15, 14]
 ```
 
-2026-12-10 11 → 2026-12-23 15（+4）
+2026-12-10 11 → 2026-12-24 14（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel
 
-⭐ 97 · 推送 2026-12-01 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 96 · 推送 2026-12-01 · [GitHub](https://github.com/montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向持币用户的 USDT 充值虚拟卡消费场景使用指南**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel 星数(近 13 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel 星数(近 14 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 12 --> 104
-    line [19, 34, 41, 52, 51, 58, 79, 87, 84, 83, 84, 92, 97]
+    line [19, 34, 41, 52, 51, 58, 79, 87, 84, 83, 84, 92, 97, 96]
 ```
 
-2026-12-03 19 → 2026-12-23 97（+78）
+2026-12-03 19 → 2026-12-24 96（+77）
 
 
 ---

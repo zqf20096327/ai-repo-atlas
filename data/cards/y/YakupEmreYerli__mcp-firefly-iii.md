@@ -1,6 +1,6 @@
 # YakupEmreYerli/mcp-firefly-iii
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/YakupEmreYerli/mcp-firefly-iii) · [官网](https://yakupemreyerli.github.io/mcp-firefly-iii/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YakupEmreYerli/mcp-firefly-iii) · [官网](https://yakupemreyerli.github.io/mcp-firefly-iii/) · 个人维护 · 中文 README
 
 **让 AI 助手安全操作自托管 Firefly III 记账数据的 MCP 服务器与 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "YakupEmreYerli/mcp-firefly-iii 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-23 10（+0）
+2026-12-16 10 → 2026-12-24 10（+0）
 
 
 ---

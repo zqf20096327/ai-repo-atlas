@@ -42,13 +42,13 @@ HKUST-Aerial-Robotics 维护的空中机器人研究项目集合，目标是让�
 
 ```mermaid
 xychart-beta
-    title "HKUST-Aerial-Robotics/FC-Family 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "HKUST-Aerial-Robotics/FC-Family 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 12 --> 15
-    line [14, 13]
+    line [14, 13, 13]
 ```
 
-2026-11-24 14 → 2026-12-23 13（-1）
+2026-11-25 14 → 2026-12-24 13（-1）
 
 
 ---

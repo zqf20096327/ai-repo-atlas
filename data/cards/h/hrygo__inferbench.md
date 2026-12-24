@@ -1,6 +1,6 @@
 # hrygo/inferbench
 
-⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/hrygo/inferbench) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hrygo/inferbench) · 组织维护 · 中文 README
 
 **分布式大模型推理压测编排与离线分析工具链**
 
@@ -40,6 +40,18 @@
 > L1: InferBench — Agent-First Distributed LLM Inference Benchmarking Platform
 > L3: **面向分布式大模型推理的自动化压测编排 · 拓扑观测 · 离线分析平台**
 > L21: |**交互与自动化**|手工命令与界面两套口径|**6 视图 Web 界面 + 10 个 Agent 技能（51 个工具接口）** 同步支持|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hrygo/inferbench 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-23 12 → 2026-12-24 15（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # shaguocgl/buff-term
 
-⭐ 28 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
+⭐ 29 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/shaguocgl/buff-term) · [官网](https://buffterm.com) · 个人维护 · 中文 README
 
 **给运维/开发者：自然语言管理服务器的 AI-first SSH 客户端与 MCP 服务器**
 
@@ -47,12 +47,12 @@ buffTerm 是基于 Tauri 2（Rust 后端）与 React 的桌面 SSH 客户端，�
 ```mermaid
 xychart-beta
     title "shaguocgl/buff-term 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 20 --> 29
-    line [21, 22, 23, 24, 26, 27, 26, 27, 28, 28]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 20 --> 30
+    line [21, 22, 23, 24, 26, 27, 26, 27, 28, 29]
 ```
 
-2026-11-24 21 → 2026-12-23 28（+7）
+2026-11-25 21 → 2026-12-24 29（+8）
 
 
 ---

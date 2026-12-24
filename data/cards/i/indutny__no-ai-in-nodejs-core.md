@@ -1,6 +1,6 @@
 # indutny/no-ai-in-nodejs-core
 
-⭐ 159 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/indutny/no-ai-in-nodejs-core) · 个人维护
+⭐ 160 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/indutny/no-ai-in-nodejs-core) · 个人维护
 
 **呼吁 Node.js TSC 拒收 LLM 生成 PR 的请愿书**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "indutny/no-ai-in-nodejs-core 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 157 --> 160
-    line [158, 159, 159]
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 157 --> 161
+    line [158, 159, 160]
 ```
 
-2026-11-24 158 → 2026-12-23 159（+1）
+2026-11-25 158 → 2026-12-24 160（+2）
 
 
 ---

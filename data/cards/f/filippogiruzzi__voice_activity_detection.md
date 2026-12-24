@@ -1,6 +1,6 @@
 # filippogiruzzi/voice_activity_detection
 
-⭐ 373 · Python · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/filippogiruzzi/voice_activity_detection) · 个人维护
+⭐ 374 · Python · GPL-3.0 · 推送 2026-07-22 · [GitHub](https://github.com/filippogiruzzi/voice_activity_detection) · 个人维护
 
 **基于 MFCC+1D-ResNet 的深度学习语音活动检测项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "filippogiruzzi/voice_activity_detection 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 371 --> 374
-    line [373, 372, 373, 373]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 371 --> 375
+    line [373, 372, 373, 374]
 ```
 
-2026-11-24 373 → 2026-12-23 373（+0）
+2026-11-25 373 → 2026-12-24 374（+1）
 
 
 ---

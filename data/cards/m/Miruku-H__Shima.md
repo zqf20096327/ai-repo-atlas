@@ -1,6 +1,6 @@
 # Miruku-H/Shima
 
-⭐ 47 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
+⭐ 48 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
 **Windows 桌面灵动岛：AGY 额度监控、AirPods 电量与多源歌词**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Miruku-H/Shima 星数(近 8 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 51
-    line [6, 7, 9, 12, 13, 31, 46, 47]
+    title "Miruku-H/Shima 星数(近 9 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 52
+    line [6, 7, 9, 12, 13, 31, 46, 47, 48]
 ```
 
-2026-12-09 6 → 2026-12-23 47（+41）
+2026-12-09 6 → 2026-12-24 48（+42）
 
 
 ---

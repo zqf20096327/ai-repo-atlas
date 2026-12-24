@@ -46,13 +46,13 @@ C/C++ 神经网络框架，支持在手机、Tizen、Android、Linux、Windows �
 
 ```mermaid
 xychart-beta
-    title "nntrainer/nntrainer 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
+    title "nntrainer/nntrainer 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 214 --> 217
-    line [216, 215, 216, 216]
+    line [215, 216, 216]
 ```
 
-2026-11-24 216 → 2026-12-23 216（+0）
+2026-11-25 215 → 2026-12-24 216（+1）
 
 
 ---

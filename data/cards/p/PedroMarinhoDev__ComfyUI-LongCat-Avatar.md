@@ -1,6 +1,6 @@
 # PedroMarinhoDev/ComfyUI-LongCat-Avatar
 
-⭐ 31 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar) · [官网](https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI) · 个人维护
+⭐ 32 · Python · GPL-3.0 · 推送 2026-11-19 · [GitHub](https://github.com/PedroMarinhoDev/ComfyUI-LongCat-Avatar) · [官网](https://huggingface.co/PedroMarinhoDev/LongCat-Video-Avatar-1.6-ComfyUI) · 个人维护
 
 **在 ComfyUI 原生运行 LongCat 数字人视频生成的节点包**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点，接入美团 LongCat-Video-Avatar 1.6 模型：从起�
 ```mermaid
 xychart-beta
     title "PedroMarinhoDev/ComfyUI-LongCat-Avatar 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 21 --> 32
-    line [22, 24, 25, 26, 27, 29, 30, 31, 31]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 21 --> 33
+    line [22, 24, 25, 26, 27, 29, 30, 31, 32]
 ```
 
-2026-11-24 22 → 2026-12-23 31（+9）
+2026-11-25 22 → 2026-12-24 32（+10）
 
 
 ---

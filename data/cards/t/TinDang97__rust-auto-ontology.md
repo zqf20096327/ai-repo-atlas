@@ -46,12 +46,12 @@ NVIDIA Auto Ontology 的 Rust 重写版：先只读摄取数据库结构（表�
 ```mermaid
 xychart-beta
     title "TinDang97/rust-auto-ontology 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-11-24 3 → 2026-12-23 5（+2）
+2026-11-25 3 → 2026-12-24 5（+2）
 
 
 ---

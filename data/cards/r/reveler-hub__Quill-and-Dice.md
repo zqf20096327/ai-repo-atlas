@@ -1,6 +1,6 @@
 # reveler-hub/Quill-and-Dice
 
-⭐ 7 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
+⭐ 7 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/reveler-hub/Quill-and-Dice) · 个人维护
 
 **AI 当 GM 的终端单人 RPG：骰子和数值由程序负责**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "reveler-hub/Quill-and-Dice 星数(近 6 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-24"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-12-05 3 → 2026-12-23 7（+4）
+2026-12-05 3 → 2026-12-24 7（+4）
 
 
 ---

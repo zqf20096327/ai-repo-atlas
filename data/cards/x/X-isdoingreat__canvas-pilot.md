@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "X-isdoingreat/canvas-pilot 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "X-isdoingreat/canvas-pilot 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 124 --> 127
-    line [125, 126]
+    line [125, 126, 126]
 ```
 
-2026-11-24 125 → 2026-12-23 126（+1）
+2026-11-25 125 → 2026-12-24 126（+1）
 
 
 ---

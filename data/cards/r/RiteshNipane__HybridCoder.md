@@ -46,12 +46,12 @@ React 前端加 FastAPI 后端的编程助手，针对选定项目工作区提�
 ```mermaid
 xychart-beta
     title "RiteshNipane/HybridCoder 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-19", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-23 3（+0）
+2026-12-19 3 → 2026-12-24 3（+0）
 
 
 ---

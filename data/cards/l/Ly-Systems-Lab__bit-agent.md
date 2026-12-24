@@ -1,6 +1,6 @@
 # Ly-Systems-Lab/bit-agent
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Ly-Systems-Lab/bit-agent) · 组织维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Ly-Systems-Lab/bit-agent) · 组织维护 · 中文 README
 
 **本地优先的个人 AI 伙伴：聊天、记忆、控制端侧设备**
 
@@ -40,6 +40,18 @@ bit-agent 是一个本地优先的聊天与工具调用 Agent，核心在 app/co
 > L16: > bit-agent 是一个轻量、本地优先的**聊天 + 工具调用 Agent 伙伴**：
 > L34: |🗂️ **长期记忆**|`data/memory.json` 单真源；`/memory add/forget/search/clear confirm` 管理；聊天里明确说「记住…」由 `remember` 工具写入，只口头回复
 > L37: |🎮 **多设备控制**|通过 MQTT 接入任意可联网、可编程的端侧设备（按信封应答即可），**不绑定具体设备**。内置三台日常真实在用的最小闭环参考实现：P4 平板（音乐 / 小智 / 回桌面）、曼波小车（露一手 / 转圈 /
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ly-Systems-Lab/bit-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

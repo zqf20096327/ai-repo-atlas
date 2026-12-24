@@ -1,6 +1,6 @@
 # open-webui/helm-charts
 
-⭐ 297 · Go Template · 推送 2026-12-21 · [GitHub](https://github.com/open-webui/helm-charts) · 组织维护
+⭐ 298 · Go Template · 推送 2026-12-23 · [GitHub](https://github.com/open-webui/helm-charts) · 组织维护
 
 **Open WebUI 的 Helm Chart，用于 Kubernetes 部署**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "open-webui/helm-charts 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-24"]
     y-axis "stars" 294 --> 299
-    line [295, 296, 297, 298, 297, 297]
+    line [295, 296, 297, 298, 297, 298]
 ```
 
-2026-11-24 295 → 2026-12-23 297（+2）
+2026-11-25 295 → 2026-12-24 298（+3）
 
 
 ---

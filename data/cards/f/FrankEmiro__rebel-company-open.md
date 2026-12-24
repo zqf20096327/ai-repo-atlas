@@ -1,6 +1,6 @@
 # FrankEmiro/rebel-company-open
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
 
 **本地运行 AI 员工公司的编排桌面应用**
 
@@ -40,6 +40,18 @@
 > L6:  Hire AI employees that remember their job, talk to each other, ask before they act — and cost nothing while they wa
 > L33: It turns AI agent sessions (Claude Code, Codex, Antigravity, or any OpenRouter or local model through OpenCode) int
 > L46: |🛡️ **Safe by default**|Nobody changes their own permissions. Hiring, new tools and file deletion go through **your
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FrankEmiro/rebel-company-open 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

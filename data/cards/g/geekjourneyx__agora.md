@@ -1,6 +1,6 @@
 # geekjourneyx/agora
 
-⭐ 172 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/geekjourneyx/agora) · 个人维护 · 中文 README
+⭐ 173 · MIT · 推送 2026-04-09 · [GitHub](https://github.com/geekjourneyx/agora) · 个人维护 · 中文 README
 
 **面向 Claude Code 的多 Agent 审议技能集，31 位思想家辩证决策**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "geekjourneyx/agora 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 171 --> 173
-    line [172, 172]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 171 --> 174
+    line [172, 173]
 ```
 
-2026-11-24 172 → 2026-12-23 172（+0）
+2026-11-25 172 → 2026-12-24 173（+1）
 
 
 ---

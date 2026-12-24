@@ -1,6 +1,6 @@
 # niqibiao/unity-cli-skill
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/niqibiao/unity-cli-skill) · 个人维护 · 中文 README
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/niqibiao/unity-cli-skill) · 个人维护 · 中文 README
 
 **供 AI agent 控制 Unity Editor 的零配置技能（CLI+命令契约）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "niqibiao/unity-cli-skill 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-18", "2026-12-24"]
     y-axis "stars" 47 --> 50
     line [49, 48, 49, 49]
 ```
 
-2026-11-24 49 → 2026-12-23 49（+0）
+2026-11-25 49 → 2026-12-24 49（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AnnenkovLabs/girl-agent
 
-⭐ 400 · TypeScript · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/AnnenkovLabs/girl-agent) · [官网](https://oss.girl-agent.com/) · 个人维护 · 中文 README
+⭐ 399 · TypeScript · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/AnnenkovLabs/girl-agent) · [官网](https://oss.girl-agent.com/) · 个人维护 · 中文 README
 
 **Telegram AI 女友人格引擎：睡眠、日程、记忆与关系状态**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnnenkovLabs/girl-agent 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
+    title "AnnenkovLabs/girl-agent 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 392 --> 402
-    line [394, 393, 395, 397, 398, 399, 400, 399, 400, 401, 400, 400]
+    line [393, 395, 397, 398, 399, 400, 399, 400, 401, 400, 399]
 ```
 
-2026-11-24 394 → 2026-12-23 400（+6）
+2026-11-25 393 → 2026-12-24 399（+6）
 
 
 ---

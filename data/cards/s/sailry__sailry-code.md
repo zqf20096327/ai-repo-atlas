@@ -1,6 +1,6 @@
 # sailry/sailry-code
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sailry/sailry-code) · [官网](https://sailry.dev) · 组织维护 · 中文 README
+⭐ 25 · Go · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/sailry/sailry-code) · [官网](https://sailry.dev) · 组织维护 · 中文 README
 
 **面向开发者的纯 Go 原生 AI 编码工作站与多 Bot 团队桌面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sailry/sailry-code 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 16 --> 25
-    line [17, 18, 19, 21, 23, 24, 24]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 16 --> 26
+    line [17, 18, 19, 21, 23, 24, 25]
 ```
 
-2026-12-12 17 → 2026-12-23 24（+7）
+2026-12-12 17 → 2026-12-24 25（+8）
 
 
 ---

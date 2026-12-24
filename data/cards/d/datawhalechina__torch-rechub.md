@@ -1,6 +1,6 @@
 # datawhalechina/torch-rechub
 
-⭐ 1,252 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/datawhalechina/torch-rechub) · [官网](https://datawhalechina.github.io/torch-rechub/) · 组织维护 · 中文 README
+⭐ 1,253 · Jupyter Notebook · MIT · 推送 2026-12-15 · [GitHub](https://github.com/datawhalechina/torch-rechub) · [官网](https://datawhalechina.github.io/torch-rechub/) · 组织维护 · 中文 README
 
 **PyTorch 推荐系统学习与训练框架：教学+竞赛+小团队训练**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "datawhalechina/torch-rechub 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 1241 --> 1253
-    line [1243, 1242, 1243, 1244, 1245, 1247, 1248, 1249, 1250, 1249, 1252, 1252]
+    title "datawhalechina/torch-rechub 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 1241 --> 1254
+    line [1242, 1243, 1244, 1245, 1247, 1248, 1249, 1250, 1249, 1252, 1253]
 ```
 
-2026-11-24 1,243 → 2026-12-23 1,252（+9）
+2026-11-25 1,242 → 2026-12-24 1,253（+11）
 
 
 ---

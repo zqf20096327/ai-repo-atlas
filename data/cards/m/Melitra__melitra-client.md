@@ -1,6 +1,6 @@
 # Melitra/melitra-client
 
-⭐ 9 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Melitra/melitra-client) · [官网](https://www.melitra.com) · 组织维护
+⭐ 9 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Melitra/melitra-client) · [官网](https://www.melitra.com) · 组织维护
 
 **把专家判断接入终端与编码助手的 CLI/SDK**
 
@@ -46,12 +46,12 @@ Melitra 的客户端工具，提供 CLI 与 Python SDK，用于在开发流程�
 ```mermaid
 xychart-beta
     title "Melitra/melitra-client 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-24"]
     y-axis "stars" 3 --> 10
     line [4, 9, 9]
 ```
 
-2026-12-17 4 → 2026-12-23 9（+5）
+2026-12-17 4 → 2026-12-24 9（+5）
 
 
 ---

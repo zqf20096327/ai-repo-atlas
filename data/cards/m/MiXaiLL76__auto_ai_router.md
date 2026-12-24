@@ -1,6 +1,6 @@
 # MiXaiLL76/auto_ai_router
 
-⭐ 62 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
+⭐ 62 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/MiXaiLL76/auto_ai_router) · [官网](https://mixaill76.github.io/auto_ai_router/) · 个人维护
 
 **面向 LLM API 的代理路由网关：负载均衡、限流与封禁保护**
 
@@ -46,13 +46,13 @@ Go 编写的 LLM API 代理路由器，将客户端请求路由至 OpenAI、Vert
 
 ```mermaid
 xychart-beta
-    title "MiXaiLL76/auto_ai_router 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-23"]
+    title "MiXaiLL76/auto_ai_router 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-23", "2026-12-24"]
     y-axis "stars" 57 --> 63
-    line [58, 59, 60, 61, 62]
+    line [58, 59, 60, 61, 62, 62]
 ```
 
-2026-11-24 58 → 2026-12-23 62（+4）
+2026-11-25 58 → 2026-12-24 62（+4）
 
 
 ---

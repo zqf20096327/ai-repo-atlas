@@ -1,6 +1,6 @@
 # rajpoot-8047/Stonic-AI-Cracked
 
-⭐ 10 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rajpoot-8047/Stonic-AI-Cracked) · [官网](https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest) · 个人维护
+⭐ 11 · NOASSERTION · 推送 2026-11-26 · [GitHub](https://github.com/rajpoot-8047/Stonic-AI-Cracked) · [官网](https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest) · 个人维护
 
 **本地优先的 Windows AI 桌面伴侣：语音交互与自主桌面控制**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rajpoot-8047/Stonic-AI-Cracked 星数(近 5 点)"
-    x-axis ["2026-12-06", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 2 --> 11
-    line [3, 5, 6, 7, 10]
+    title "rajpoot-8047/Stonic-AI-Cracked 星数(近 6 点)"
+    x-axis ["2026-12-06", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 12
+    line [3, 5, 6, 7, 10, 11]
 ```
 
-2026-12-06 3 → 2026-12-23 10（+7）
+2026-12-06 3 → 2026-12-24 11（+8）
 
 
 ---

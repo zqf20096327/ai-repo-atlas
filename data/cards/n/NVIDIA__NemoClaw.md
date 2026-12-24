@@ -1,10 +1,10 @@
 # NVIDIA/NemoClaw
 
-⭐ 23,278 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
+⭐ 23,292 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/NVIDIA/NemoClaw) · [官网](https://docs.nvidia.com/nemoclaw/latest/) · 组织维护
 
-**在 NVIDIA OpenShell 沙箱中安全管理 agent 部署与推理**
+**在 NVIDIA OpenShell 沙箱中安全运行 AI agent 的部署工具**
 
-NemoClaw Agent Configs 用一份 YAML 声明式描述 agent 部署：选择 agent（OpenClaw/Hermes）、模型、工具与网络策略，通过 nemoclaw plan 预览、apply 应用变更。部署在 NVIDIA OpenShell 沙箱内运行，接入托管端点或托管 vLLM/Ollama/llama.cpp 推理服务，支持加载技能目录与 MCP 服务器、API 凭据经 OpenShell 路由、挂载存储持久化文件，并可部署为 Kubernetes/OpenShift pod。提供 CLI 与 Rust SDK，附 Linux 与 Apple silicon macOS 一键安装器；Windows ARM64 需在 WSL2 从源码构建。
+NemoClaw 提供以 YAML 声明式配置与部署沙箱化 AI agent 的 CLI 与 Rust SDK：选择 agent（OpenClaw/Hermes）、模型、工具与网络策略，通过 nemoclaw plan/apply 预览并应用部署变更，支持文件持久化与挂载存储。推理可接托管端点或本地 vLLM/Ollama/llama.cpp 服务，也可将 agent 沙箱以 pod 形式部署到 Kubernetes/OpenShift。要求 v0.1.2+ CLI，Windows 需经 WSL2 运行。
 
 ## 筛选速览
 
@@ -16,7 +16,7 @@ NemoClaw Agent Configs 用一份 YAML 声明式描述 agent 部署：选择 agen
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 动量与使用信号
 
@@ -26,39 +26,40 @@ NemoClaw Agent Configs 用一份 YAML 声明式描述 agent 部署：选择 agen
 
 ## 能力要点
 
-- YAML 声明式配置，plan/apply 预览并应用部署变更
-- 在 OpenShell 沙箱中运行 OpenClaw/Hermes 并声明网络策略
-- 支持托管 vLLM/Ollama/llama.cpp 或托管端点作为推理后端
-- 可部署为 Kubernetes/OpenShift pod，提供 CLI 与 Rust SDK
+- YAML 声明式 agent 部署：plan 预览、apply 应用、变更可审查
+- 运行于 NVIDIA OpenShell 沙箱，支持网络策略与凭据路由
+- 支持 Docker/Podman 镜像与 Kubernetes/OpenShift pod 部署
+- 提供 Rust SDK 与社区用例配方库
 
 ## 适用场景
 
-- 在隔离沙箱中以受控网络策略运行 agent
-- 用一份 YAML 统一管理多个 agent 的部署与模型选择
-- 在现有 K8s 集群上以 pod 方式部署 agent 沙箱
+- 以声明式配置批量部署和管理沙箱化 agent
+- 将 agent 沙箱部署到现有 Kubernetes/OpenShift 集群
+- 为 agent 接入托管或本地模型推理服务
+- 在同一 YAML 中编排多个独立沙箱的 agent
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:AI agent 基础设施/部署运维
 
 ## 证据(README 行号)
 
 > L10: Configure and deploy sandboxed AI agents from a YAML file.
-> L36: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
-> L53: |Deploy agents as pods on Kubernetes or OpenShift|Run each agent's sandbox as a pod on an existing cluster, using t
+> L36: |Run sandboxed agents|Deploy OpenClaw or Hermes in an NVIDIA OpenShell sandbox and connect through its native inter
+> L37: |Connect models|Use hosted endpoints or run managed vLLM, Ollama, or llama.cpp services, as inference configuration
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "NVIDIA/NemoClaw 星数(近 26 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 23049 --> 23298
-    line [23069, 23079, 23097, 23108, 23110, 23112, 23121, 23137, 23143, 23150, 23156, 23163, 23165, 23182, 23191, 23192, 23202, 23206, 23208, 23215, 23229, 23232, 23238, 23244, 23260, 23278]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 23058 --> 23313
+    line [23079, 23097, 23108, 23110, 23112, 23121, 23137, 23143, 23150, 23156, 23163, 23165, 23182, 23191, 23192, 23202, 23206, 23208, 23215, 23229, 23232, 23238, 23244, 23260, 23278, 23292]
 ```
 
-2026-11-24 23,069 → 2026-12-23 23,278（+209）
+2026-11-25 23,079 → 2026-12-24 23,292（+213）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e0beba17b84f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `57f25e06a614` · [字段定义](../../DATASET.md)*

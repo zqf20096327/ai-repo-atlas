@@ -1,6 +1,6 @@
 # ScrapeGraphAI/just-scrape
 
-⭐ 78 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/ScrapeGraphAI/just-scrape) · [官网](https://scrapegraphai.com) · 组织维护
+⭐ 79 · TypeScript · MIT · 推送 2026-09-21 · [GitHub](https://github.com/ScrapeGraphAI/just-scrape) · [官网](https://scrapegraphai.com) · 组织维护
 
 **ScrapeGraphAI 的 CLI：网页抓取、结构化提取与监控**
 
@@ -46,12 +46,12 @@ ScrapeGraphAI 官方命令行工具，封装 ScrapeGraph AI API 工作流：将�
 ```mermaid
 xychart-beta
     title "ScrapeGraphAI/just-scrape 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-11-24 76 → 2026-12-23 78（+2）
+2026-11-25 76 → 2026-12-24 79（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # PSYEONE/interviewr-ai
 
-⭐ 12 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PSYEONE/interviewr-ai) · 个人维护
+⭐ 13 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/PSYEONE/interviewr-ai) · 个人维护
 
 **Linux 面试与会议实时转录并生成 AI 提示的本地副驾驶**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PSYEONE/interviewr-ai 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-23 12（+2）
+2026-11-26 10 → 2026-12-24 13（+3）
 
 
 ---

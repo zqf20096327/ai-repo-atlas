@@ -1,6 +1,6 @@
 # derisk-ai/OpenDerisk
 
-⭐ 987 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/derisk-ai/OpenDerisk) · 组织维护 · 中文 README
+⭐ 986 · Python · MIT · 推送 2026-09-17 · [GitHub](https://github.com/derisk-ai/OpenDerisk) · 组织维护 · 中文 README
 
 **面向应用系统运维的 AI 风险智能管理与根因分析系统**
 
@@ -47,12 +47,12 @@ AI-Native 风险智能系统，用于 AIOps/SRE 场景的 7×24 小时系统保�
 ```mermaid
 xychart-beta
     title "derisk-ai/OpenDerisk 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-24"]
     y-axis "stars" 984 --> 988
-    line [986, 985, 987, 986, 987, 987]
+    line [986, 985, 987, 986, 987, 986]
 ```
 
-2026-11-24 986 → 2026-12-23 987（+1）
+2026-11-25 986 → 2026-12-24 986（+0）
 
 
 ---

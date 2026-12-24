@@ -1,6 +1,6 @@
 # render-examples/fastai-v3
 
-⭐ 221 · Python · 推送 2026-12-21 · [GitHub](https://github.com/render-examples/fastai-v3) · [官网](https://render.com) · 组织维护
+⭐ 222 · Python · 推送 2026-12-21 · [GitHub](https://github.com/render-examples/fastai-v3) · [官网](https://render.com) · 组织维护
 
 **在 Render 上部署 fast.ai 模型的起始模板应用**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "render-examples/fastai-v3 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 220 --> 222
-    line [221, 221]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 220 --> 223
+    line [221, 222]
 ```
 
-2026-11-24 221 → 2026-12-23 221（+0）
+2026-11-25 221 → 2026-12-24 222（+1）
 
 
 ---

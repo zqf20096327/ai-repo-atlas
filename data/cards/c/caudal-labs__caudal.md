@@ -1,6 +1,6 @@
 # caudal-labs/caudal
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/caudal-labs/caudal) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/caudal-labs/caudal) · 组织维护
 
 **给 AI agent 的时间衰减记忆库：告诉它现在什么重要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "caudal-labs/caudal 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-12-18 11 → 2026-12-23 12（+1）
+2026-12-18 11 → 2026-12-24 13（+2）
 
 
 ---

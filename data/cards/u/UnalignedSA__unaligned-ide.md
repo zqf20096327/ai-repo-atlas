@@ -41,6 +41,18 @@ Zed 编辑器的分支，用 Rust 编写、GPU 渲染，采用 VS Code 风格布
 > L45: - **One chat, two modes.** *Agent* reads and edits your files and runs commands. *Ask* only answers.
 > L57: - **Everything a real editor needs,** from Zed's editor underneath: language servers, git, terminal, debugger, proj
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "UnalignedSA/unaligned-ide 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d4edab5db51a` · [字段定义](../../DATASET.md)*

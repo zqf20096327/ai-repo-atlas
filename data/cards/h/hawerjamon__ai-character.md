@@ -1,6 +1,6 @@
 # hawerjamon/ai-character
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hawerjamon/ai-character) · [官网](https://hawerjamon.github.io/ai-character/) · 个人维护
+⭐ 175 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/hawerjamon/ai-character) · [官网](https://hawerjamon.github.io/ai-character/) · 个人维护
 
 **为角色扮演 agent 设计角色卡并导出提示词的 CLI 工具**
 
@@ -46,12 +46,12 @@ AI Character 是一个角色卡构建工具包：提供角色卡 schema 与校�
 ```mermaid
 xychart-beta
     title "hawerjamon/ai-character 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 0 --> 191
+    line [11, 175]
 ```
 
-2026-12-21 11 → 2026-12-23 11（+0）
+2026-12-21 11 → 2026-12-24 175（+164）
 
 
 ---

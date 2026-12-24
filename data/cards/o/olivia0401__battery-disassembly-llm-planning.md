@@ -1,6 +1,6 @@
 # olivia0401/battery-disassembly-llm-planning
 
-⭐ 19 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/battery-disassembly-llm-planning) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/olivia0401/battery-disassembly-llm-planning) · 个人维护
 
 **科研仓库：LLM 生成电池拆解机器人 ROS 2 动作及评估**
 
@@ -46,12 +46,12 @@ Gradio 应用将自然语言拆解指令转为经校验的 Kinova Gen3 机械臂
 ```mermaid
 xychart-beta
     title "olivia0401/battery-disassembly-llm-planning 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 10 --> 20
-    line [11, 13, 14, 16, 19, 19]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 10 --> 21
+    line [11, 13, 14, 16, 19, 20]
 ```
 
-2026-12-10 11 → 2026-12-23 19（+8）
+2026-12-10 11 → 2026-12-24 20（+9）
 
 
 ---

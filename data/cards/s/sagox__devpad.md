@@ -42,6 +42,18 @@
 > L84: ### 3. Offline MCP Server (`devpad mcp`) & Agent Skill
 > L24: |**devpad**|**7.2 MB static Go binary** (2 direct deps, 0 transitive, `CGO_ENABLED=0`)|Auto-detecting + 22 subcomma
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sagox/devpad 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-23 6 → 2026-12-24 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `61b278f118f6` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ pyvespa 是开源大数据服务引擎 Vespa 的 Python API 封装，供开发�
 ```mermaid
 xychart-beta
     title "vespa-engine/pyvespa 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 176 --> 178
     line [177, 177]
 ```
 
-2026-11-24 177 → 2026-12-23 177（+0）
+2026-11-25 177 → 2026-12-24 177（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # archimedes-run/omniHarness
 
-⭐ 10 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/archimedes-run/omniHarness) · [官网]( https://www.archimedes.run/omniHarness) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/archimedes-run/omniHarness) · [官网]( https://www.archimedes.run/omniHarness) · 组织维护
 
 **自托管多 agent 工作区：带策略引擎的分级操作审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "archimedes-run/omniHarness 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-23 10（+0）
+2026-12-16 10 → 2026-12-24 10（+0）
 
 
 ---

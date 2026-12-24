@@ -1,6 +1,6 @@
 # ChoMinGi/langfuse-otel-java
 
-⭐ 11 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ChoMinGi/langfuse-otel-java) · [官网](https://chomingi.github.io/langfuse-otel-java/) · 个人维护
+⭐ 11 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChoMinGi/langfuse-otel-java) · [官网](https://chomingi.github.io/langfuse-otel-java/) · 个人维护
 
 **Java/Spring AI/LangChain4j 应用接入 Langfuse 链路追踪**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ChoMinGi/langfuse-otel-java 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-23 11（+1）
+2026-12-16 10 → 2026-12-24 11（+1）
 
 
 ---

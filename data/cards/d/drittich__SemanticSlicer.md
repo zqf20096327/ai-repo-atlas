@@ -1,6 +1,6 @@
 # drittich/SemanticSlicer
 
-⭐ 42 · C# · MIT · 推送 2026-02-26 · [GitHub](https://github.com/drittich/SemanticSlicer) · [官网](https://drittich.github.io/SemanticSlicer/) · 个人维护
+⭐ 42 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/drittich/SemanticSlicer) · [官网](https://drittich.github.io/SemanticSlicer/) · 个人维护
 
 **面向 LLM 嵌入的 C# 文本语义分块库**
 
@@ -49,12 +49,12 @@
 ```mermaid
 xychart-beta
     title "drittich/SemanticSlicer 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-24 42 → 2026-12-23 42（+0）
+2026-11-25 42 → 2026-12-24 42（+0）
 
 
 ---

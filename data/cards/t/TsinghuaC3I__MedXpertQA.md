@@ -1,6 +1,6 @@
 # TsinghuaC3I/MedXpertQA
 
-⭐ 186 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/TsinghuaC3I/MedXpertQA) · [官网](https://medxpertqa.github.io) · 组织维护 · 中文 README
+⭐ 185 · Python · MIT · 推送 2026-09-07 · [GitHub](https://github.com/TsinghuaC3I/MedXpertQA) · [官网](https://medxpertqa.github.io) · 组织维护 · 中文 README
 
 **专家级医学推理与理解能力的评测基准数据集**
 
@@ -45,12 +45,12 @@ MedXpertQA 是 ICML 2025 论文发布的医学评测基准，含 4,460 道题目
 ```mermaid
 xychart-beta
     title "TsinghuaC3I/MedXpertQA 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
     y-axis "stars" 184 --> 187
-    line [185, 186, 186]
+    line [185, 186, 185]
 ```
 
-2026-11-24 185 → 2026-12-23 186（+1）
+2026-11-25 185 → 2026-12-24 185（+0）
 
 
 ---

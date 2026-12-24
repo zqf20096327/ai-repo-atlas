@@ -1,6 +1,6 @@
 # kweinmeister/gemini-model-router
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/kweinmeister/gemini-model-router) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kweinmeister/gemini-model-router) · 个人维护
 
 **按语义将查询路由到合适 Gemini 模型的 API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kweinmeister/gemini-model-router 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-17 10 → 2026-12-23 10（+0）
+2026-12-17 10 → 2026-12-24 10（+0）
 
 
 ---

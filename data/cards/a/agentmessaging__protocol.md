@@ -1,6 +1,6 @@
 # agentmessaging/protocol
 
-⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/agentmessaging/protocol) · [官网](https://agentmessaging.org) · 组织维护
 
 **AI Agent 间安全通信的开放联邦协议标准**
 
@@ -46,13 +46,13 @@ AMP 是一个定义 AI agent 相互发现、认证与收发消息的协议规范
 
 ```mermaid
 xychart-beta
-    title "agentmessaging/protocol 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    title "agentmessaging/protocol 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 40 --> 44
+    line [41, 42, 43, 43]
 ```
 
-2026-11-24 40 → 2026-12-23 43（+3）
+2026-11-25 41 → 2026-12-24 43（+2）
 
 
 ---

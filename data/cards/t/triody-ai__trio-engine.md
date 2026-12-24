@@ -1,6 +1,6 @@
 # triody-ai/trio-engine
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/triody-ai/trio-engine) · [官网](https://triody-ai.github.io/trio-engine/) · 组织维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/triody-ai/trio-engine) · [官网](https://triody-ai.github.io/trio-engine/) · 组织维护
 
 **实时全双工语音/视频模型的推理引擎，面向开发者**
 
@@ -40,6 +40,18 @@ Trio Engine 以单一定时调度器和每 GPU 单一内存池运行 live model 
 > L5: Realtime-native inference engine for live models
 > L31: stage of every session under one deadline scheduler and
 > L65: trio serve nvidia/personaplex-7b-v1
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "triody-ai/trio-engine 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 25 --> 35
+    line [26, 34]
+```
+
+2026-12-23 26 → 2026-12-24 34（+8）
 
 
 ---

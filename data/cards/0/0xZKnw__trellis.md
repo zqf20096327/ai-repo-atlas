@@ -1,6 +1,6 @@
 # 0xZKnw/trellis
 
-⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/0xZKnw/trellis) · [官网](https://trellis.0xzknw.tech/) · 个人维护
+⭐ 12 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/0xZKnw/trellis) · [官网](https://trellis.0xzknw.tech/) · 个人维护
 
 **给 Mac/Windows 用户在本地 GPU 上运行 AI 的桌面应用**
 
@@ -47,12 +47,12 @@ Trellis 是 macOS 与 Windows 的桌面本地 AI 应用：按任务组织工作�
 ```mermaid
 xychart-beta
     title "0xZKnw/trellis 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-16 11 → 2026-12-23 12（+1）
+2026-12-16 11 → 2026-12-24 12（+1）
 
 
 ---

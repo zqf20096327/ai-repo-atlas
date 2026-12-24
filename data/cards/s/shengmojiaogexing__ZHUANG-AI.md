@@ -1,6 +1,6 @@
 # shengmojiaogexing/ZHUANG-AI
 
-⭐ 3 · JavaScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/shengmojiaogexing/ZHUANG-AI) · [官网](https://www.zero-ai.cloud/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 Photoshop 用户接入多渠道 AI 生图的 UXP 修图面板**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

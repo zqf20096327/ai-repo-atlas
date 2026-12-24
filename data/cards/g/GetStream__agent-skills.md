@@ -1,6 +1,6 @@
 # GetStream/agent-skills
 
-⭐ 36 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/GetStream/agent-skills) · 组织维护
 
 **为 AI 编码代理提供 Stream Chat/Video/Feeds/Moderation 技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GetStream/agent-skills 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 20 --> 37
-    line [21, 22, 34, 36, 36]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-17", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 20 --> 38
+    line [21, 22, 34, 36, 37]
 ```
 
-2026-11-24 21 → 2026-12-23 36（+15）
+2026-11-25 21 → 2026-12-24 37（+16）
 
 
 ---

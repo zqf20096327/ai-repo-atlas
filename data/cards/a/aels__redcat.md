@@ -1,6 +1,6 @@
 # aels/redcat
 
-⭐ 359 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
+⭐ 370 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
 
 **给 AI Agent 用的假设驱动渗透测试技能库与流程插件**
 
@@ -39,6 +39,18 @@
 
 > L7: **A hypothesis-driven red-team plugin (pentest harness) for AI agents. For authorized security testing only.**
 > L16: - **Bookkeeping - deterministic routing and gates.** A router script picks the right technique file from your task 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aels/redcat 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 358 --> 371
+    line [359, 370]
+```
+
+2026-12-23 359 → 2026-12-24 370（+11）
 
 
 ---

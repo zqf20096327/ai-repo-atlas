@@ -1,6 +1,6 @@
 # decompteam/decompdecomp
 
-⭐ 294 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
+⭐ 296 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/decompteam/decompdecomp) · [官网](https://decomp.ndelic.com/) · 组织维护
 
 **AI agent 把你拥有的游戏反编译为可字节级重建的 C/C++**
 
@@ -40,6 +40,18 @@
 > L10: decompdecomp is an app that decompiles games you own. Helper agents write C or C++, the game's original compiler bu
 > L92: 2. **Start helper agents.** Click **Start agents**. Choose any API model (Anthropic, DeepSeek, OpenRouter, OpenAI, 
 > L94: 3. **Watch the map.** Each square is a function and turns green when it matches. The autopilot matches the easy fun
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "decompteam/decompdecomp 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 293 --> 297
+    line [294, 296]
+```
+
+2026-12-23 294 → 2026-12-24 296（+2）
 
 
 ---

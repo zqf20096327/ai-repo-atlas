@@ -1,6 +1,6 @@
 # Kira-Upscale/nakawari
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kira-Upscale/nakawari) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Kira-Upscale/nakawari) · 个人维护
 
 **为动画视频做 WebGPU 补帧：24fps 转换为 60fps**
 
@@ -40,6 +40,18 @@
 > L13: It runs entirely on the GPU through **WebGPU**: in the browser (it is the smoothness engine of
 > L36:  Pipeline: once per pair, FeatureNet, NeuFlow v2 motion and MetricNet; for each in-between, forward splatting, a RI
 > L67: |`tools/nakawari/`|PyTorch side: training (`train.py`), the light fusion (`student.py`), export, evaluation, previe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kira-Upscale/nakawari 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # stair-lab/mlhp
 
-⭐ 43 · TeX · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/stair-lab/mlhp) · [官网](https://mlhp.stanford.edu/) · 组织维护
+⭐ 44 · TeX · NOASSERTION · 推送 2026-03-23 · [GitHub](https://github.com/stair-lab/mlhp) · [官网](https://mlhp.stanford.edu/) · 组织维护
 
 **斯坦福团队的人类偏好机器学习开放教科书**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "stair-lab/mlhp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-24 43 → 2026-12-23 43（+0）
+2026-11-25 43 → 2026-12-24 44（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # NatsUIJM/autoContents
 
-⭐ 278 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NatsUIJM/autoContents) · 个人维护 · 中文 README
+⭐ 279 · Python · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/NatsUIJM/autoContents) · 个人维护 · 中文 README
 
 **为扫描版 PDF 自动生成可跳转书签的视觉 LLM 工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NatsUIJM/autoContents 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 275 --> 279
-    line [276, 278, 278]
+    title "NatsUIJM/autoContents 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 277 --> 280
+    line [278, 279]
 ```
 
-2026-11-24 276 → 2026-12-23 278（+2）
+2026-11-25 278 → 2026-12-24 279（+1）
 
 
 ---

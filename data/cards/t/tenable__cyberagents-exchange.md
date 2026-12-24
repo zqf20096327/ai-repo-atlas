@@ -1,6 +1,6 @@
 # tenable/cyberagents-exchange
 
-⭐ 28 · Python · 推送 2026-12-21 · [GitHub](https://github.com/tenable/cyberagents-exchange) · [官网](https://exchange.tenable.com) · 组织维护
+⭐ 28 · Python · 推送 2026-12-23 · [GitHub](https://github.com/tenable/cyberagents-exchange) · [官网](https://exchange.tenable.com) · 组织维护
 
 **网络安全 AI agent 的社区开源目录：发现、分享与链式编排**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tenable/cyberagents-exchange 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-23"]
+    title "tenable/cyberagents-exchange 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 23 --> 29
-    line [24, 25, 26, 27, 28]
+    line [24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-24 24 → 2026-12-23 28（+4）
+2026-11-25 24 → 2026-12-24 28（+4）
 
 
 ---

@@ -45,13 +45,13 @@ GraphFlow AI 是一个全栈交互式调试器，针对按 LangGraph StateGraph 
 
 ```mermaid
 xychart-beta
-    title "krishna-bairagi/langgraph-agent-studio-app 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "krishna-bairagi/langgraph-agent-studio-app 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 17 --> 20
-    line [18, 19]
+    line [18, 19, 19]
 ```
 
-2026-12-21 18 → 2026-12-23 19（+1）
+2026-12-21 18 → 2026-12-24 19（+1）
 
 
 ---

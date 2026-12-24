@@ -1,6 +1,6 @@
 # IgnazioDS/langgraph-fastapi-starter
 
-⭐ 18 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/langgraph-fastapi-starter) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/IgnazioDS/langgraph-fastapi-starter) · 个人维护
 
 **给 AI 工程师的 LangGraph+FastAPI 有状态 agent 后端脚手架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IgnazioDS/langgraph-fastapi-starter 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-03", "2026-12-13", "2026-12-22", "2026-12-24"]
     y-axis "stars" 16 --> 21
-    line [17, 18, 20, 19, 18, 18]
+    line [17, 18, 20, 19, 18, 19]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 19（+2）
 
 
 ---

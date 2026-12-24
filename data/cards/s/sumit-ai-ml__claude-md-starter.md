@@ -1,6 +1,6 @@
 # sumit-ai-ml/claude-md-starter
 
-⭐ 132 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/sumit-ai-ml/claude-md-starter) · 个人维护
+⭐ 133 · MIT · 推送 2026-06-16 · [GitHub](https://github.com/sumit-ai-ml/claude-md-starter) · 个人维护
 
 **给 Claude Code 用的 CLAUDE.md 行为规则模板，含验证与自治规则**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sumit-ai-ml/claude-md-starter 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-05", "2026-12-22", "2026-12-24"]
     y-axis "stars" 131 --> 135
-    line [133, 134, 133, 132, 132]
+    line [133, 134, 133, 132, 133]
 ```
 
-2026-11-24 133 → 2026-12-23 132（-1）
+2026-11-25 133 → 2026-12-24 133（+0）
 
 
 ---

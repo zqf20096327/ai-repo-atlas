@@ -46,12 +46,12 @@ DeepMind 维护的 DQN 变体参考实现集合，收录 DQN、Double Q、优先
 ```mermaid
 xychart-beta
     title "google-deepmind/dqn_zoo 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 512 --> 514
     line [513, 513]
 ```
 
-2026-11-24 513 → 2026-12-23 513（+0）
+2026-11-25 513 → 2026-12-24 513（+0）
 
 
 ---

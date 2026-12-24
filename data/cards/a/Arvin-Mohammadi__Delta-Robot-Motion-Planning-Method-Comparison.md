@@ -41,6 +41,18 @@
 > L25: 	Delta robots' parallel kinematic structure and high operation speed makes them ideal for high-speed high-precision
 > L32: This repository focuses on the trajectory planning stage, assuming a set of pre-determined points in 3D space, and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-23 15 → 2026-12-24 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `85f2140c5283` · [字段定义](../../DATASET.md)*

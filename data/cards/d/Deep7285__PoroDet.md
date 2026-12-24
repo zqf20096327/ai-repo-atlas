@@ -45,13 +45,13 @@ Python 包 PoroDet：用 U-Net CNN 对 Fresnel 衬度透射电镜（TEM）图像
 
 ```mermaid
 xychart-beta
-    title "Deep7285/PoroDet 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "Deep7285/PoroDet 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 14（+1）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # 01NGVI-QINGYI/dsh-mistral-pro
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/01NGVI-QINGYI/dsh-mistral-pro) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/01NGVI-QINGYI/dsh-mistral-pro) · 个人维护 · 中文 README
 
 **在 DeepSeek Harness 中接入 Mistral 订阅的插件**
 
@@ -45,12 +45,12 @@ DSH（DeepSeek Harness）的第三方插件：将 Mistral 订阅（Vibe Pro / Te
 ```mermaid
 xychart-beta
     title "01NGVI-QINGYI/dsh-mistral-pro 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-24 9 → 2026-12-23 10（+1）
+2026-11-25 9 → 2026-12-24 10（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AtlasOmnia/hermes-tool-router
 
-⭐ 151 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 个人维护
+⭐ 152 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AtlasOmnia/hermes-tool-router) · [官网](https://hermesagenttools.com/) · 个人维护
 
 **为 Hermes Agent 提供确定性工具路由的插件：缩小每轮发送给模型的工具列表**
 
@@ -46,12 +46,12 @@ AtlasOmnia Hermes Agent 工具集中的一个插件，控制每次聊天发送�
 ```mermaid
 xychart-beta
     title "AtlasOmnia/hermes-tool-router 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 145 --> 152
-    line [146, 150, 151, 151]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 145 --> 153
+    line [146, 150, 151, 152]
 ```
 
-2026-11-24 146 → 2026-12-23 151（+5）
+2026-11-25 146 → 2026-12-24 152（+6）
 
 
 ---

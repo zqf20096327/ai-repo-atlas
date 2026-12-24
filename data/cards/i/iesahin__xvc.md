@@ -1,6 +1,6 @@
 # iesahin/xvc
 
-⭐ 80 · Rust · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/iesahin/xvc) · 个人维护
+⭐ 80 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/iesahin/xvc) · 个人维护
 
 **Rust 编写的 Git 内数据与管道版本管理命令行工具（MLOps）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iesahin/xvc 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "iesahin/xvc 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 78 --> 81
-    line [79, 80]
+    line [79, 80, 80]
 ```
 
-2026-11-24 79 → 2026-12-23 80（+1）
+2026-11-25 79 → 2026-12-24 80（+1）
 
 
 ---

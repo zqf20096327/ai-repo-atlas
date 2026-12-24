@@ -1,6 +1,6 @@
 # NHERI-SimCenter/BrailsPlusPlus
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/NHERI-SimCenter/BrailsPlusPlus) · [官网](https://simcenter.designsafe-ci.org/backend-components/brails/) · 组织维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/NHERI-SimCenter/BrailsPlusPlus) · [官网](https://simcenter.designsafe-ci.org/backend-components/brails/) · 组织维护
 
 **为区域大尺度模拟生成建筑资产清单的 Python 框架**
 
@@ -44,12 +44,12 @@ BRAILS++ 是一个面向对象的 Python 框架，用于构建生成大地理区
 ```mermaid
 xychart-beta
     title "NHERI-SimCenter/BrailsPlusPlus 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 18 --> 22
-    line [19, 20, 21, 21]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 18 --> 23
+    line [19, 20, 21, 22]
 ```
 
-2026-11-24 19 → 2026-12-23 21（+2）
+2026-11-25 19 → 2026-12-24 22（+3）
 
 
 ---

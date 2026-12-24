@@ -1,6 +1,6 @@
 # vuics/h9y
 
-⭐ 38 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/vuics/h9y) · [官网](https://h9y.ai) · 组织维护
+⭐ 38 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/vuics/h9y) · [官网](https://h9y.ai) · 组织维护
 
 **自托管多用户联邦式 AI Agent 操作系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vuics/h9y 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-24 38 → 2026-12-23 38（+0）
+2026-11-25 38 → 2026-12-24 38（+0）
 
 
 ---

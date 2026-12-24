@@ -1,6 +1,6 @@
 # DO0OG/Ari-VoiceCommand
 
-⭐ 29 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DO0OG/Ari-VoiceCommand) · [官网](https://ari-voice-command.vercel.app) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/DO0OG/Ari-VoiceCommand) · [官网](https://ari-voice-command.vercel.app) · 个人维护 · 中文 README
 
 **Windows 语音助手与桌面自动化 agent，支持本地 LLM**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DO0OG/Ari-VoiceCommand 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 20 --> 30
-    line [21, 22, 23, 24, 25, 26, 27, 28, 29, 29]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-17", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 20 --> 31
+    line [21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
 ```
 
-2026-11-24 21 → 2026-12-23 29（+8）
+2026-11-25 21 → 2026-12-24 30（+9）
 
 
 ---

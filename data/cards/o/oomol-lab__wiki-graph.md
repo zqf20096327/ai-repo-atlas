@@ -1,6 +1,6 @@
 # oomol-lab/wiki-graph
 
-⭐ 437 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/oomol-lab/wiki-graph) · [官网](https://pdfcraft.ai/download/sdpub) · 组织维护 · 中文 README
+⭐ 438 · TypeScript · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/oomol-lab/wiki-graph) · [官网](https://pdfcraft.ai/download/sdpub) · 组织维护 · 中文 README
 
 **长文本知识库 CLI：把书和文档提炼为可溯源知识图谱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oomol-lab/wiki-graph 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 426 --> 438
-    line [427, 428, 429, 430, 431, 432, 433, 434, 436, 437, 437]
+    title "oomol-lab/wiki-graph 星数(近 10 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 427 --> 439
+    line [428, 429, 430, 431, 432, 433, 434, 436, 437, 438]
 ```
 
-2026-11-24 427 → 2026-12-23 437（+10）
+2026-11-25 428 → 2026-12-24 438（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # mrojz/PenRep
 
-⭐ 3 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mrojz/PenRep) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mrojz/PenRep) · 个人维护
 
 **自托管渗透测试报告与项目管理平台，集成 Burp Suite 与 AI 分析**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mrojz/PenRep 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -38,6 +38,18 @@ MARAGI 是 Microservices Architecture for Robotics and Artificial General Intell
 > L1: # MARAGI
 > L3: Main website: https://www.maragi.io/home
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daveshap/MARAGI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
+```
+
+2026-12-23 32 → 2026-12-24 32（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `128e68e8486c` · [字段定义](../../DATASET.md)*

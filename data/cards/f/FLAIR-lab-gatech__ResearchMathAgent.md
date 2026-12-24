@@ -42,6 +42,18 @@ RMA 是论文的官方代码发布，提供一个面向长程、研究级数学�
 > L29: Research Math Agents (RMA) is an agentic framework for long-horizon, research-level proof development. It keeps a p
 > L37: Requires Python ≥ 3.10. RMA runs on **your own Claude subscription** through the Claude Code CLI by default — no AP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FLAIR-lab-gatech/ResearchMathAgent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
+```
+
+2026-12-23 39 → 2026-12-24 39（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `70fe1222c58f` · [字段定义](../../DATASET.md)*

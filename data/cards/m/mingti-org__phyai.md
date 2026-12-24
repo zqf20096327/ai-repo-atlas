@@ -1,6 +1,6 @@
 # mingti-org/phyai
 
-⭐ 173 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
+⭐ 173 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mingti-org/phyai) · [官网](https://phyai.mintlify.app/) · 组织维护 · 中文 README
 
 **Physical AI 模型低延迟推理引擎：云端服务与端侧部署**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingti-org/phyai 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 157 --> 174
-    line [158, 159, 160, 161, 160, 171, 172, 173, 173]
+    title "mingti-org/phyai 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 158 --> 174
+    line [159, 160, 161, 160, 171, 172, 173, 173]
 ```
 
-2026-11-24 158 → 2026-12-23 173（+15）
+2026-11-25 159 → 2026-12-24 173（+14）
 
 
 ---

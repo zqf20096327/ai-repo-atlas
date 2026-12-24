@@ -1,6 +1,6 @@
 # mia03ther/agent-savepoint
 
-⭐ 4 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/mia03ther/agent-savepoint) · [官网](https://linux.do/t/topic/3322666) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mia03ther/agent-savepoint) · [官网](https://linux.do/t/topic/3322666) · 个人维护 · 中文 README
 
 **长任务 Agent 的自动存档读档 CLI：崩溃/限流后可续跑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mia03ther/agent-savepoint 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-13", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-23 4（+1）
+2026-12-10 3 → 2026-12-24 4（+1）
 
 
 ---

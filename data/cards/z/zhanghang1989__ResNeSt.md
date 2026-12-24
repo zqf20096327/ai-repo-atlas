@@ -1,6 +1,6 @@
 # zhanghang1989/ResNeSt
 
-⭐ 3,259 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/ResNeSt) · [官网](https://arxiv.org/abs/2004.08955) · 个人维护
+⭐ 3,258 · Python · Apache-2.0 · 推送 2026-09-11 · [GitHub](https://github.com/zhanghang1989/ResNeSt) · [官网](https://arxiv.org/abs/2004.08955) · 个人维护
 
 **ResNeSt：Split-Attention 结构的 ResNet 变体模型库，供视觉任务使用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhanghang1989/ResNeSt 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 3257 --> 3260
-    line [3258, 3259, 3259]
+    line [3258, 3259, 3258]
 ```
 
-2026-11-24 3,258 → 2026-12-23 3,259（+1）
+2026-11-25 3,258 → 2026-12-24 3,258（+0）
 
 
 ---

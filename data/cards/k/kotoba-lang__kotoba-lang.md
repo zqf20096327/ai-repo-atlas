@@ -41,6 +41,18 @@ Kotoba 是一门以 S 表达式为代码形式的 Lisp 机器语言：代码即�
 > L168: AI can produce useful software faster than a human can review every line. The
 > L206: **A language AI agents can use, not abuse.** This is an engineering direction,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kotoba-lang/kotoba-lang 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `62c7029ea973` · [字段定义](../../DATASET.md)*

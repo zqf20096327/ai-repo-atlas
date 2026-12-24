@@ -1,6 +1,6 @@
 # A1batr055/Drivesoid
 
-⭐ 86 · JavaScript · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/A1batr055/Drivesoid) · [官网](https://github.com/A1batr055/Drivesoid) · 个人维护 · 中文 README
+⭐ 87 · JavaScript · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/A1batr055/Drivesoid) · [官网](https://github.com/A1batr055/Drivesoid) · 个人维护 · 中文 README
 
 **AI 人格的情感驱动状态侧车：随对话演化的多维情绪模型**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "A1batr055/Drivesoid 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-05", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 80 --> 87
-    line [81, 82, 81, 82, 85, 86]
+    title "A1batr055/Drivesoid 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-05", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 80 --> 88
+    line [81, 82, 81, 82, 85, 86, 87]
 ```
 
-2026-11-24 81 → 2026-12-23 86（+5）
+2026-11-25 81 → 2026-12-24 87（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # 24kchengYe/desktop-controller-skill
 
-⭐ 15 · Python · MIT · 推送 2026-03-21 · [GitHub](https://github.com/24kchengYe/desktop-controller-skill) · [官网](https://github.com/24kchengYe/desktop-controller-skill#readme) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/24kchengYe/desktop-controller-skill) · [官网](https://github.com/24kchengYe/desktop-controller-skill#readme) · 个人维护 · 中文 README
 
 **让 Claude Code 控制 Windows 桌面与网页应用的 AI 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "24kchengYe/desktop-controller-skill 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 15（+1）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

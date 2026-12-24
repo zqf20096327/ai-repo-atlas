@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mftnakrsu/Comparison-of-OCR 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "mftnakrsu/Comparison-of-OCR 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 62 --> 65
-    line [63, 64]
+    line [63, 64, 64]
 ```
 
-2026-11-24 63 → 2026-12-23 64（+1）
+2026-11-25 63 → 2026-12-24 64（+1）
 
 
 ---

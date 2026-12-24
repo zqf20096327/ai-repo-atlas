@@ -1,6 +1,6 @@
 # IPADS-SAI/Mobiinfer-Android
 
-⭐ 898 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/IPADS-SAI/Mobiinfer-Android) · 组织维护 · 中文 README
+⭐ 987 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IPADS-SAI/Mobiinfer-Android) · 组织维护 · 中文 README
 
 **在骁龙手机 Hexagon NPU 上本地运行 35B 级 MoE 大模型的 Android 推理引擎**
 
@@ -40,6 +40,18 @@
 > L4: **在手机上本地运行 35B 级 MoE 大模型**
 > L37: > 用骁龙手机 Hexagon NPU 跑 35B-A3B 级 MoE；
 > L41: 仓库提供Android 应用安装包和源码（`Android-App/`），安装后即可在手机上直接使用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IPADS-SAI/Mobiinfer-Android 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 890 --> 995
+    line [898, 987]
+```
+
+2026-12-23 898 → 2026-12-24 987（+89）
 
 
 ---

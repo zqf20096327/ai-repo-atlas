@@ -1,6 +1,6 @@
 # Pipelex/pipelex-cookbook
 
-⭐ 39 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Pipelex/pipelex-cookbook) · [官网](https://pipelex.com) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Pipelex/pipelex-cookbook) · [官网](https://pipelex.com) · 组织维护
 
 **用 MTHDS 编写、经 Pipelex 运行的 AI 方法示例集**
 
@@ -47,12 +47,12 @@ Pipelex 官方示例仓库：以 MTHDS 语言编写的 AI 方法案例（AI 治�
 ```mermaid
 xychart-beta
     title "Pipelex/pipelex-cookbook 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 38 --> 41
     line [40, 39, 39]
 ```
 
-2026-11-24 40 → 2026-12-23 39（-1）
+2026-11-25 40 → 2026-12-24 39（-1）
 
 
 ---

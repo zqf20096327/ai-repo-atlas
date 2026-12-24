@@ -1,6 +1,6 @@
 # delphi-blocks/MCPConnect
 
-⭐ 52 · Pascal · MIT · 推送 2026-12-22 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
+⭐ 52 · Pascal · MIT · 推送 2026-12-23 · [GitHub](https://github.com/delphi-blocks/MCPConnect) · [官网](https://mcpconnect.delphiblocks.dev/) · 组织维护
 
 **给 Delphi 开发者提供构建 MCP 服务器 的属性驱动框架**
 
@@ -46,12 +46,12 @@ MCPConnect 是一个以 Embarcadero Delphi 编写 Model Context Protocol (MCP) �
 ```mermaid
 xychart-beta
     title "delphi-blocks/MCPConnect 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-24"]
     y-axis "stars" 48 --> 53
     line [49, 50, 51, 52, 52]
 ```
 
-2026-11-24 49 → 2026-12-23 52（+3）
+2026-11-25 49 → 2026-12-24 52（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # khairan-app/khairan
 
-⭐ 12 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/khairan-app/khairan) · [官网](https://khairan.app) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/khairan-app/khairan) · [官网](https://khairan.app) · 组织维护
 
 **本地优先的笔记与会议转录应用：转录会议并生成带出处摘要**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "khairan-app/khairan 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-20", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-20 12 → 2026-12-23 12（+0）
+2026-12-20 12 → 2026-12-24 12（+0）
 
 
 ---

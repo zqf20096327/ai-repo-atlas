@@ -46,12 +46,12 @@ Windows 桌面应用，通过 Discord 本地 RPC（named pipe）捕获语音通�
 ```mermaid
 xychart-beta
     title "ba1lly/Mynah 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-23 10（+0）
+2026-12-21 10 → 2026-12-24 10（+0）
 
 
 ---

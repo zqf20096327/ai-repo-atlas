@@ -1,6 +1,6 @@
 # ekondur/AI-Studio
 
-⭐ 52 · C# · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
+⭐ 52 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ekondur/AI-Studio) · [官网](https://marketplace.visualstudio.com/items?itemName=ekondur.AI-Studio) · 个人维护
 
 **Visual Studio 扩展：右键调用 AI 完成重构/测试/审查**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ekondur/AI-Studio 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-24 52 → 2026-12-23 52（+0）
+2026-11-25 52 → 2026-12-24 52（+0）
 
 
 ---

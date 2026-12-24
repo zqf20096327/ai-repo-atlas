@@ -1,6 +1,6 @@
 # boost-devs/ai-tech-interview
 
-⭐ 2,399 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/boost-devs/ai-tech-interview) · [官网](https://boostdevs.gitbook.io/ai-tech-interview/) · 组织维护
+⭐ 2,400 · MIT · 推送 2026-03-17 · [GitHub](https://github.com/boost-devs/ai-tech-interview) · [官网](https://boostdevs.gitbook.io/ai-tech-interview/) · 组织维护
 
 **韩语 AI 工程师技术面试题清单（统计/ML/DL/Python 等 7 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "boost-devs/ai-tech-interview 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 2393 --> 2400
-    line [2394, 2396, 2397, 2398, 2397, 2398, 2399, 2399]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 2393 --> 2401
+    line [2394, 2396, 2397, 2398, 2397, 2398, 2399, 2400]
 ```
 
-2026-11-24 2,394 → 2026-12-23 2,399（+5）
+2026-11-25 2,394 → 2026-12-24 2,400（+6）
 
 
 ---

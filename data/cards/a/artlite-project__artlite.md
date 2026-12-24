@@ -1,6 +1,6 @@
 # artlite-project/artlite
 
-⭐ 39 · Python · LGPL-2.1 · 推送 2026-12-22 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 组织维护
+⭐ 39 · Python · LGPL-2.1 · 推送 2026-12-23 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 组织维护
 
 **在 AMD Ryzen AI NPU 上运行 LLM/视觉/语音/图像生成的本地推理引擎**
 
@@ -46,12 +46,12 @@ Artlite 是面向 AMD Ryzen AI 处理器 XDNA 2 NPU 的本地推理引擎，运�
 ```mermaid
 xychart-beta
     title "artlite-project/artlite 星数(近 13 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
     y-axis "stars" 24 --> 40
     line [25, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 39]
 ```
 
-2026-11-24 25 → 2026-12-23 39（+14）
+2026-11-25 25 → 2026-12-24 39（+14）
 
 
 ---

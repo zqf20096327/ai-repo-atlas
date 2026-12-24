@@ -1,6 +1,6 @@
 # paberr/ownscribe
 
-⭐ 111 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/paberr/ownscribe) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-08-14 · [GitHub](https://github.com/paberr/ownscribe) · 个人维护
 
 **本地优先的会议录音转录与摘要命令行工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "paberr/ownscribe 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 109 --> 112
-    line [111, 110, 111, 111]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 109 --> 113
+    line [111, 110, 111, 112]
 ```
 
-2026-11-24 111 → 2026-12-23 111（+0）
+2026-11-25 111 → 2026-12-24 112（+1）
 
 
 ---

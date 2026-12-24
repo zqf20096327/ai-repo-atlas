@@ -1,6 +1,6 @@
 # 7836246/claude-team-mcp
 
-⭐ 49 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/7836246/claude-team-mcp) · [官网](https://www.npmjs.com/package/claude-team) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-04-14 · [GitHub](https://github.com/7836246/claude-team-mcp) · [官网](https://www.npmjs.com/package/claude-team) · 个人维护 · 中文 README
 
 **多模型协作 MCP 服务器：让 IDE 编排 GPT/Claude/Gemini 组成 AI 开发团队**
 
@@ -46,12 +46,12 @@ Node.js/TypeScript 实现的 MCP Server，供 Claude Code、Windsurf、Cursor �
 ```mermaid
 xychart-beta
     title "7836246/claude-team-mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 47 --> 50
+    line [49, 48]
 ```
 
-2026-11-24 49 → 2026-12-23 49（+0）
+2026-11-25 49 → 2026-12-24 48（-1）
 
 
 ---

@@ -41,6 +41,18 @@ ICCV 2021 论文 DC-ShadowNet 的官方代码库，从单张图像去除硬阴�
 > L27: conda install pytorch=1.10.2 torchvision torchaudio cudatoolkit=11.3 -c pytorch
 > L57: ## Single Image Test
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YeyingLab/DC-ShadowNet-Hard-and-Soft-Shadow-Removal 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 255 --> 257
+    line [256, 256]
+```
+
+2026-12-23 256 → 2026-12-24 256（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `92c877af6e53` · [字段定义](../../DATASET.md)*

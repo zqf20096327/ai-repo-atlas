@@ -1,6 +1,6 @@
 # sagawrr/react-native-nitro-vision-kit
 
-⭐ 58 · Kotlin · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sagawrr/react-native-nitro-vision-kit) · 个人维护
+⭐ 58 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sagawrr/react-native-nitro-vision-kit) · 个人维护
 
 **React Native 端侧视觉库：主体抠图、图像标签与 OCR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sagawrr/react-native-nitro-vision-kit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-24 58 → 2026-12-23 58（+0）
+2026-11-25 58 → 2026-12-24 58（+0）
 
 
 ---

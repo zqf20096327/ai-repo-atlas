@@ -1,6 +1,6 @@
 # Fandry96/k3-mcp-toolbox-public
 
-⭐ 12 · HTML · EPL-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/Fandry96/k3-mcp-toolbox-public) · 个人维护
+⭐ 12 · HTML · EPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Fandry96/k3-mcp-toolbox-public) · 个人维护
 
 **为编码 agent 提供 MCP 服务器与本地 GPU 语义记忆的工具箱**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fandry96/k3-mcp-toolbox-public 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-12 12 → 2026-12-23 12（+0）
+2026-12-12 12 → 2026-12-24 12（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kiaashkan/LectureFlow
 
-⭐ 59 · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
+⭐ 59 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/kiaashkan/LectureFlow) · [官网](https://lflow.kia.loc.cc) · 个人维护
 
 **给学生：把课堂录音转成完整文字稿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kiaashkan/LectureFlow 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 51 --> 60
     line [52, 59, 59]
 ```
 
-2026-12-21 52 → 2026-12-23 59（+7）
+2026-12-21 52 → 2026-12-24 59（+7）
 
 
 ---

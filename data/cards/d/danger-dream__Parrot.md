@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "danger-dream/Parrot 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    title "danger-dream/Parrot 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 25（+1）
+2026-11-25 25 → 2026-12-24 25（+0）
 
 
 ---

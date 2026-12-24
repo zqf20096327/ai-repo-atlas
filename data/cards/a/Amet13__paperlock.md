@@ -1,6 +1,6 @@
 # Amet13/paperlock
 
-⭐ 58 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
+⭐ 58 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Amet13/paperlock) · [官网](https://amet13.github.io/paperlock/) · 个人维护
 
 **科研写作者的 LaTeX 数字一致性校验 CLI：核对论文数字与实验结果**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具，将 `.tex` 论文中标记的数字与 JSON/CSV 
 ```mermaid
 xychart-beta
     title "Amet13/paperlock 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-24"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-12-13 58 → 2026-12-23 58（+0）
+2026-12-13 58 → 2026-12-24 58（+0）
 
 
 ---

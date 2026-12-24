@@ -1,6 +1,6 @@
 # beetlebugorg/ztk
 
-⭐ 5 · Zig · BSD-2-Clause · 推送 2026-12-22 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
+⭐ 5 · Zig · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/beetlebugorg/ztk) · [官网](https://beetlebug.org/ztk/) · 个人维护
 
 **供 AI agent 查看与操作的 Tk 兼容 GUI 工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beetlebugorg/ztk 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-24"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-12-05 3 → 2026-12-23 5（+2）
+2026-12-05 3 → 2026-12-24 5（+2）
 
 
 ---

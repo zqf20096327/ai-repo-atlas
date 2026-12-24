@@ -1,6 +1,6 @@
 # MehmoodCoder/Customer_Churn_Prediction_ML_System
 
-⭐ 11 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/MehmoodCoder/Customer_Churn_Prediction_ML_System) · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-10-18 · [GitHub](https://github.com/MehmoodCoder/Customer_Churn_Prediction_ML_System) · 个人维护
 
 **端到端客户流失预测 ML 管线：训练模型并经 FastAPI 提供预测服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MehmoodCoder/Customer_Churn_Prediction_ML_System 星数(近 4 点)"
-    x-axis ["2026-10-21", "2026-12-04", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 7 --> 12
-    line [8, 10, 11, 11]
+    x-axis ["2026-10-22", "2026-12-04", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 7 --> 13
+    line [8, 10, 11, 12]
 ```
 
-2026-10-21 8 → 2026-12-23 11（+3）
+2026-10-22 8 → 2026-12-24 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # NormanMises/modal-image-api
 
-⭐ 13 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NormanMises/modal-image-api) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/NormanMises/modal-image-api) · 个人维护 · 中文 README
 
 **在 Modal 上部署五个图像生成模型并提供 OpenAI 兼容 API**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NormanMises/modal-image-api 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 15]
 ```
 
-2026-12-14 10 → 2026-12-23 13（+3）
+2026-12-14 10 → 2026-12-24 15（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # CE0Alex/skill-hunter
 
-⭐ 23 · MIT · 推送 2026-02-06 · [GitHub](https://github.com/CE0Alex/skill-hunter) · 个人维护
+⭐ 24 · MIT · 推送 2026-02-06 · [GitHub](https://github.com/CE0Alex/skill-hunter) · 个人维护
 
 **分析代码仓库并推荐适配外部 agent 技能栈的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CE0Alex/skill-hunter 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-24 22 → 2026-12-23 23（+1）
+2026-11-25 22 → 2026-12-24 24（+2）
 
 
 ---

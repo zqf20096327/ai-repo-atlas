@@ -45,13 +45,13 @@ GenesisPotency-2026 汇集 ChEMBL 37、BindingDB、PubChem HTS 的公共蛋白-�
 
 ```mermaid
 xychart-beta
-    title "Genesis-Molecular-AI/genesis-potency-dataset 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-23"]
-    y-axis "stars" 12 --> 23
-    line [13, 19, 21, 22, 22]
+    title "Genesis-Molecular-AI/genesis-potency-dataset 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-24"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22, 22]
 ```
 
-2026-11-24 13 → 2026-12-23 22（+9）
+2026-11-25 19 → 2026-12-24 22（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # betagouv/ComparIA
 
-⭐ 89 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/betagouv/ComparIA) · [官网](https://comparia.beta.gouv.fr/) · 组织维护
+⭐ 89 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/betagouv/ComparIA) · [官网](https://comparia.beta.gouv.fr/) · 组织维护
 
 **面向组织/行业/语言的开源 LLM 竞技场平台，收集人类盲投票并发布开放数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "betagouv/ComparIA 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-09", "2026-12-16", "2026-12-22", "2026-12-24"]
     y-axis "stars" 85 --> 90
     line [87, 86, 87, 88, 89, 89]
 ```
 
-2026-11-24 87 → 2026-12-23 89（+2）
+2026-11-25 87 → 2026-12-24 89（+2）
 
 
 ---

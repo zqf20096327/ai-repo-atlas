@@ -1,6 +1,6 @@
 # PabloVip/vipcode
 
-⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/PabloVip/vipcode) · [官网](https://www.npmjs.com/package/vipcode) · 个人维护
+⭐ 17 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/PabloVip/vipcode) · [官网](https://www.npmjs.com/package/vipcode) · 个人维护
 
 **终端编程 AI 代理：免费调用 20+ 提供商并自动切换**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PabloVip/vipcode 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-24 16 → 2026-12-23 17（+1）
+2026-11-25 16 → 2026-12-24 17（+1）
 
 
 ---

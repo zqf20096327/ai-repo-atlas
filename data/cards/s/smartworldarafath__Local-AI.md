@@ -1,6 +1,6 @@
 # smartworldarafath/Local-AI
 
-⭐ 21 · Kotlin · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/smartworldarafath/Local-AI) · [官网](https://github.com/smartworldarafath/Local-AI/releases) · 个人维护
+⭐ 21 · Kotlin · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/smartworldarafath/Local-AI) · [官网](https://github.com/smartworldarafath/Local-AI/releases) · 个人维护
 
 **Android 本地优先 AI 助手：多模型对话、RAG 记忆与工具执行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "smartworldarafath/Local-AI 星数(近 13 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "smartworldarafath/Local-AI 星数(近 14 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 22
-    line [10, 11, 12, 13, 14, 13, 15, 16, 17, 18, 19, 20, 21]
+    line [10, 11, 12, 13, 14, 13, 15, 16, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-24 10 → 2026-12-23 21（+11）
+2026-11-25 10 → 2026-12-24 21（+11）
 
 
 ---

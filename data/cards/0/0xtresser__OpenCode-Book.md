@@ -1,6 +1,6 @@
 # 0xtresser/OpenCode-Book
 
-⭐ 38 · 推送 2026-02-20 · [GitHub](https://github.com/0xtresser/OpenCode-Book) · [官网](https://www.opencodebook.xyz/) · 个人维护 · 中文 README
+⭐ 39 · 推送 2026-02-20 · [GitHub](https://github.com/0xtresser/OpenCode-Book) · [官网](https://www.opencodebook.xyz/) · 个人维护 · 中文 README
 
 **讲解 OpenCode 架构与源码的技术书籍（目录大纲）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "0xtresser/OpenCode-Book 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 37 --> 39
-    line [38, 38]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 37 --> 40
+    line [38, 39]
 ```
 
-2026-11-24 38 → 2026-12-23 38（+0）
+2026-11-25 38 → 2026-12-24 39（+1）
 
 
 ---

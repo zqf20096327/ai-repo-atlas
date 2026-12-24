@@ -1,6 +1,6 @@
 # AgentLatch/agent-latch
 
-⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AgentLatch/agent-latch) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AgentLatch/agent-latch) · 组织维护
 
 **给 AI agent 项目做本地安全扫描与 MCP 流量记录的工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgentLatch/agent-latch 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 11 --> 18
-    line [12, 13, 14, 15, 16, 17, 17]
+    title "AgentLatch/agent-latch 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17, 17]
 ```
 
-2026-11-24 12 → 2026-12-23 17（+5）
+2026-11-25 13 → 2026-12-24 17（+4）
 
 
 ---

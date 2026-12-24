@@ -1,6 +1,6 @@
 # cmer81/open-meteo-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cmer81/open-meteo-mcp) · [官网](https://www.npmjs.com/package/open-meteo-mcp-server) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cmer81/open-meteo-mcp) · [官网](https://www.npmjs.com/package/open-meteo-mcp-server) · 个人维护
 
 **为 LLM 提供天气数据的 MCP 服务器（17 个工具）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cmer81/open-meteo-mcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-14", "2026-12-24"]
     y-axis "stars" 73 --> 77
     line [74, 75, 76, 76]
 ```
 
-2026-11-24 74 → 2026-12-23 76（+2）
+2026-11-25 74 → 2026-12-24 76（+2）
 
 
 ---

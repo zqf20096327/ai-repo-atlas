@@ -1,6 +1,6 @@
 # yaoyue123/VidDub
 
-⭐ 24 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yaoyue123/VidDub) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/yaoyue123/VidDub) · 个人维护 · 中文 README
 
 **给内容创作者：YouTube 视频自动中文配音并发布到国内平台**
 
@@ -45,13 +45,13 @@ VidDub 是一套端到端视频处理管线：通过 yt-dlp 下载 YouTube 视�
 
 ```mermaid
 xychart-beta
-    title "yaoyue123/VidDub 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 19 --> 25
-    line [20, 21, 22, 23, 24, 24]
+    title "yaoyue123/VidDub 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 20 --> 26
+    line [21, 22, 23, 24, 25]
 ```
 
-2026-11-24 20 → 2026-12-23 24（+4）
+2026-11-25 21 → 2026-12-24 25（+4）
 
 
 ---

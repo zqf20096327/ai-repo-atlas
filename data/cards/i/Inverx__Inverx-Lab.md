@@ -1,6 +1,6 @@
 # Inverx/Inverx-Lab
 
-⭐ 433 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Inverx/Inverx-Lab) · 个人维护 · 中文 README
+⭐ 434 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Inverx/Inverx-Lab) · 个人维护 · 中文 README
 
 **个人整理的 Agent Skill 与 AI 安全/逆向研究笔记集**
 
@@ -40,6 +40,18 @@
 > L5: |**Inverx Skill**|`inverx/SKILL.md`|我自己写的分析工作区 Skill：限制目录写入边界、按清单调工具、支持断点续接，并带分步汇报和「学习卡」|
 > L6: |**Subtext Skill**|`Subtext/SKILL.md`|灵感来自《大明王朝 1566》的“嘉靖揣意 / 严嵩办事” Skill：揣摩潜台词直接干活、零进言零辩解、按 `tool.md` 办事|
 > L7: |**Let Model Do 笔记**|`Let-Model-Do.md`|我在研究大模型拒答机制过程中的思路整理（Sandbox 默认假设、Skill 续接、上下文语境、产物飞轮和国模观察）|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Inverx/Inverx-Lab 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 432 --> 435
+    line [433, 434]
+```
+
+2026-12-23 433 → 2026-12-24 434（+1）
 
 
 ---

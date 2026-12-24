@@ -1,6 +1,6 @@
 # Mocas-12/aura-vision
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mocas-12/aura-vision) · [官网](https://aura-vision-beige.vercel.app) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-04 · [GitHub](https://github.com/Mocas-12/aura-vision) · [官网](https://aura-vision-beige.vercel.app) · 个人维护 · 中文 README
 
 **手机摄像头实时 AI 物体识别网页应用，赛博朋克 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mocas-12/aura-vision 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36]
 ```
 
-2026-11-24 31 → 2026-12-23 35（+4）
+2026-11-25 31 → 2026-12-24 36（+5）
 
 
 ---

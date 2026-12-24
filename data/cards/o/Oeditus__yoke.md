@@ -1,6 +1,6 @@
 # Oeditus/yoke
 
-⭐ 63 · Elixir · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Oeditus/yoke) · [官网](https://yoke.yokerhood.com/) · 个人维护
+⭐ 63 · Elixir · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Oeditus/yoke) · [官网](https://yoke.yokerhood.com/) · 个人维护
 
 **面向 DeepSeek 等模型的 Elixir CLI 编码代理 harness**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Oeditus/yoke 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24"]
     y-axis "stars" 57 --> 64
     line [58, 59, 58, 59, 60, 61, 62, 63, 63]
 ```
 
-2026-11-24 58 → 2026-12-23 63（+5）
+2026-11-25 58 → 2026-12-24 63（+5）
 
 
 ---

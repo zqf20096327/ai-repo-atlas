@@ -41,6 +41,18 @@
 > L102: In this study, we explore the Multi-Task Pretraining (MTP) paradigm for RS foundation models. Using a shared encod
 > L221: We conduct the MTP with SLURM. This is an example of pretraining ViT-L + RVSA:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViTAE-Transformer/MTP 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 251 --> 253
+    line [252, 252]
+```
+
+2026-12-23 252 → 2026-12-24 252（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d6c4a61c706e` · [字段定义](../../DATASET.md)*

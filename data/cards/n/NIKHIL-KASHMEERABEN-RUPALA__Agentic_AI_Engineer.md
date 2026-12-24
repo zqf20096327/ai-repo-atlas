@@ -1,6 +1,6 @@
 # NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer
 
-⭐ 18 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer) · 个人维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-09-27 · [GitHub](https://github.com/NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer) · 个人维护
 
 **个人 Agentic AI 工程师学习与实践项目集合**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 18]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 16 --> 20
+    line [19, 18, 17]
 ```
 
-2026-11-24 19 → 2026-12-23 18（-1）
+2026-11-25 19 → 2026-12-24 17（-2）
 
 
 ---

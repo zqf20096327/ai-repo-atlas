@@ -1,6 +1,6 @@
 # buyukakyuz/smith
 
-⭐ 16 · Rust · MIT · 推送 2025-12-27 · [GitHub](https://github.com/buyukakyuz/smith) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端中的开源 AI 编码 agent，读写文件并执行命令**
 
@@ -11,7 +11,7 @@ Rust 编写的命令行 AI 编码 agent：以当前工作目录为上下文，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # math89423-star/Atelier
 
-⭐ 3 · Vue · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/math89423-star/Atelier) · [官网](https://math89423-star.github.io/Atelier/showcase/) · 个人维护 · 中文 README
+⭐ 4 · Vue · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/math89423-star/Atelier) · [官网](https://math89423-star.github.io/Atelier/showcase/) · 个人维护 · 中文 README
 
 **给短剧/漫画/插画创作者的 AI 分镜与提示词方案工作台**
 
@@ -46,12 +46,12 @@ Flask+Vue 的方案工作台：把故事草稿经剧本、结构门、自动拆�
 ```mermaid
 xychart-beta
     title "math89423-star/Atelier 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-12", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-12 3 → 2026-12-23 3（+0）
+2026-12-12 3 → 2026-12-24 4（+1）
 
 
 ---

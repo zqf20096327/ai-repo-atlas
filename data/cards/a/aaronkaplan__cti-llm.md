@@ -1,6 +1,6 @@
 # aaronkaplan/cti-llm
 
-⭐ 24 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/aaronkaplan/cti-llm) · 个人维护
+⭐ 24 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/aaronkaplan/cti-llm) · 个人维护
 
 **LLM 用于 CTI 报告的用例演示代码集（会议演讲配套）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "aaronkaplan/cti-llm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-24 24 → 2026-12-23 24（+0）
+2026-11-25 24 → 2026-12-24 24（+0）
 
 
 ---

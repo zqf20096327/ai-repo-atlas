@@ -41,6 +41,18 @@ ECCV 2024 发布的雨滴去除数据集，含 15,186 对白天（5,442）与夜
 > L37:  Existing raindrop removal datasets have two shortcomings. First, they consist of images captured by cameras with a
 > L104: The code and models in this repository are licensed under the MIT License for academic and other non-commercial us
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YeyingLab/RaindropClarity 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 79 --> 81
+    line [80, 80]
+```
+
+2026-12-23 80 → 2026-12-24 80（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6f086e17c84c` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Integuru-AI/Integuru
 
-⭐ 4,811 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Integuru-AI/Integuru) · [官网](https://integuru.ai) · 组织维护
+⭐ 4,810 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Integuru-AI/Integuru) · [官网](https://integuru.com) · 组织维护
 
-**逆向平台内部 API 并生成可运行集成代码的 AI agent**
+**由浏览器网络请求自动生成平台 API 集成代码的 v0 原型**
 
-面向需要对接无官方 API 平台的开发者：用户用 create_har.py 抓取浏览器网络请求与 cookies，并以自然语言描述目标操作（如下载账单）；agent 识别触发该操作的内部请求，分析请求间的动态参数依赖并构建依赖图，遍历图生成可运行的 Python 代码去调用平台内部端点。本仓库为其最早公开版本（v0），新版本已迁移至 integuru.com。依赖云端 LLM（OpenAI GPT-4o/o1 系列），推荐具备 function calling 能力的模型；输入变量目前仅支持图生成阶段，代码生成阶段暂不支持。
+已归档的 2024 研究原型：用户通过脚本录制浏览器网络请求（.har）与 cookies，并用提示词描述目标操作，Agent 分析请求间依赖并构建依赖图，最终输出调用平台内部端点的可运行 Python 代码。运行依赖 OpenAI API key（建议 o1-mini 及以上），通过 poetry 安装，支持 Jupyter Notebook 使用；README 明确声明该仓库不再维护，现行产品为 integuru.com 的 npm CLI。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 从 HAR 网络请求数据构建请求间依赖图
-- 生成调用平台内部端点的可运行 Python 代码
-- 支持 OpenAI 多模型（gpt-4o/o3-mini/o1/o1-mini），图生成与代码生成可自动切换模型
-- 支持带 2FA 站点（需先完成认证获取 cookies/token）
+- 从 .har 网络请求构建请求依赖图并逐节点转为可运行函数
+- 输入 cookies/认证令牌后生成可复现目标操作的 Python 代码
+- 图生成推荐 gpt-4o（函数调用），代码生成自动切换 o1-preview
 
 ## 适用场景
 
-- 对接没有官方 API 的平台，自动化执行如下载账单等操作
-- 逆向分析平台内部请求的参数依赖关系
-- 为已有账号会话生成可复用的集成脚本
+- 为没有开放 API 的平台逆向工程内部端点并生成集成代码
+- 下载公用事业账单等需要多请求依赖链的操作
+- 研究基于网络请求录制的 Agent 代码生成方法
 
 ## 场景标签
 
-`代码生成` `工作流自动化` · 领域:效率与自动化
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L13: You use ```create_har.py``` to generate a file containing all browser network requests, a file with the cookies, an
-> L41: - Generate code to hit all requests in the graph to perform the desired action.
-> L121: The tool uses a cloud-based LLM (OpenAI's GPT-4o and o1-preview models).
+> L29: You use ```create_har.py``` to generate a file containing all browser network requests, a file with the cookies, an
+> L3: > **Looking for Integuru? This repo is not the current product.** It is the original 2024 research prototype, kept f
+> L63: 1. Set up your OpenAI API Keys and add the `OPENAI_API_KEY` environment variable. (We recommend using an account wi
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Integuru-AI/Integuru 星数(近 14 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23"]
+    title "Integuru-AI/Integuru 星数(近 15 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 4799 --> 4812
-    line [4800, 4801, 4803, 4804, 4802, 4804, 4803, 4804, 4805, 4806, 4808, 4809, 4810, 4811]
+    line [4800, 4801, 4803, 4804, 4802, 4804, 4803, 4804, 4805, 4806, 4808, 4809, 4810, 4811, 4810]
 ```
 
-2026-11-24 4,800 → 2026-12-23 4,811（+11）
+2026-11-25 4,800 → 2026-12-24 4,810（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 mid · 依据 README sha `8468642d9f31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b063ab953c03` · [字段定义](../../DATASET.md)*

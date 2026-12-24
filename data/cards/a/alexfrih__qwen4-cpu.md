@@ -1,6 +1,6 @@
 # alexfrih/qwen4-cpu
 
-⭐ 3 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/alexfrih/qwen4-cpu) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexfrih/qwen4-cpu) · 个人维护
 
 **在纯 CPU 上以 13-85 tok/s 运行 Qwen4-35B-A3B 的本地推理方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alexfrih/qwen4-cpu 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

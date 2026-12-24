@@ -1,6 +1,6 @@
 # DINKIssTyle/DINKIssTyle-Local-LLM-Gateway-with-TTS
 
-⭐ 14 · Go · 推送 2026-12-18 · [GitHub](https://github.com/DINKIssTyle/DINKIssTyle-Local-LLM-Gateway-with-TTS) · 个人维护 · 中文 README
+⭐ 14 · Go · 推送 2026-12-23 · [GitHub](https://github.com/DINKIssTyle/DINKIssTyle-Local-LLM-Gateway-with-TTS) · 个人维护 · 中文 README
 
 **本地 LLM 聊天服务器：整合多模型供应商与 Supertonic TTS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "DINKIssTyle/DINKIssTyle-Local-LLM-Gateway-with-TTS 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

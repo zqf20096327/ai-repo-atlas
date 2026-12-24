@@ -1,6 +1,6 @@
 # BiomedSciAI/causallib
 
-⭐ 837 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/BiomedSciAI/causallib) · 组织维护
+⭐ 838 · Python · Apache-2.0 · 推送 2026-05-26 · [GitHub](https://github.com/BiomedSciAI/causallib) · 组织维护
 
 **Python 因果推断分析库：从观察数据估计干预的因果效应**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BiomedSciAI/causallib 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 835 --> 838
-    line [836, 837, 837]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 835 --> 839
+    line [836, 837, 838]
 ```
 
-2026-11-24 836 → 2026-12-23 837（+1）
+2026-11-25 836 → 2026-12-24 838（+2）
 
 
 ---

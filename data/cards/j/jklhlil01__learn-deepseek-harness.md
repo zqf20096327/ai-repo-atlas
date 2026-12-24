@@ -1,6 +1,6 @@
 # jklhlil01/learn-deepseek-harness
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/jklhlil01/learn-deepseek-harness) · [官网](https://jklhlil01.github.io/learn-deepseek-harness/) · 个人维护 · 中文 README
 
 **从零手写 Agent 内核的 DeepSeek Harness 10 章中文实战教程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jklhlil01/learn-deepseek-harness 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 3 --> 10
-    line [4, 9, 9]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 3 --> 11
+    line [4, 9, 10]
 ```
 
-2026-12-09 4 → 2026-12-23 9（+5）
+2026-12-09 4 → 2026-12-24 10（+6）
 
 
 ---

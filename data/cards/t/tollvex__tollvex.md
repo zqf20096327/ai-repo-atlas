@@ -1,6 +1,6 @@
 # tollvex/tollvex
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/tollvex/tollvex) · [官网](https://tollvex.com) · 个人维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tollvex/tollvex) · [官网](https://tollvex.com) · 个人维护
 
 **为 AI agent 提供一把 key 接入 246 个工具与量子计算机的 API 网关**
 
@@ -48,12 +48,12 @@ Tollvex 是一个聚合 API 网关：把天气、地图、科研检索、政府�
 ```mermaid
 xychart-beta
     title "tollvex/tollvex 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-16", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 3（+0）
 
 
 ---

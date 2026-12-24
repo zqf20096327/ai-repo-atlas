@@ -1,6 +1,6 @@
 # vllm-project/vllm-dashboard
 
-⭐ 22 · TypeScript · 推送 2026-12-11 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
+⭐ 22 · Python · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
 
 **面向 agent 的 vLLM CI 观测仪表盘，展示构建/队列/成本/性能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-dashboard 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-24 21 → 2026-12-23 22（+1）
+2026-11-25 21 → 2026-12-24 22（+1）
 
 
 ---

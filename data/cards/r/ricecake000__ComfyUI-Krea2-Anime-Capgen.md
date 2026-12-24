@@ -1,6 +1,6 @@
 # ricecake000/ComfyUI-Krea2-Anime-Capgen
 
-⭐ 5 · Python · MIT · 推送 2026-11-17 · [GitHub](https://github.com/ricecake000/ComfyUI-Krea2-Anime-Capgen) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 ComfyUI 用户将 Danbooru 标签转成 Krea 2 Anime 风格训练式 caption**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

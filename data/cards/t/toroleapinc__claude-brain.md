@@ -1,6 +1,6 @@
 # toroleapinc/claude-brain
 
-⭐ 98 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/toroleapinc/claude-brain) · [官网](https://toroleapinc.github.io/claude-brain/) · 组织维护 · 中文 README
+⭐ 99 · Shell · MIT · 推送 2026-06-09 · [GitHub](https://github.com/toroleapinc/claude-brain) · [官网](https://toroleapinc.github.io/claude-brain/) · 组织维护 · 中文 README
 
 **跨机器同步 Claude Code 记忆/技能/规则等配置的插件，带语义合并**
 
@@ -44,13 +44,13 @@ Claude Code 插件，通过 Git 远端仓库在多台机器间同步 CLAUDE.md�
 
 ```mermaid
 xychart-beta
-    title "toroleapinc/claude-brain 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 94 --> 99
-    line [95, 96, 97, 96, 97, 98]
+    title "toroleapinc/claude-brain 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 94 --> 100
+    line [95, 96, 97, 96, 97, 98, 99]
 ```
 
-2026-11-24 95 → 2026-12-23 98（+3）
+2026-11-25 95 → 2026-12-24 99（+4）
 
 
 ---

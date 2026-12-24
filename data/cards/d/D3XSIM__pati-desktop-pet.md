@@ -1,6 +1,6 @@
 # D3XSIM/pati-desktop-pet
 
-⭐ 3 · GDScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/D3XSIM/pati-desktop-pet) · [官网](https://github.com/D3XSIM/pati-desktop-pet/releases/latest) · 个人维护
+⭐ 4 · GDScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/D3XSIM/pati-desktop-pet) · [官网](https://github.com/D3XSIM/pati-desktop-pet/releases/latest) · 个人维护
 
 **像素风桌面宠物，可接本地 LLM 聊天并代你操作电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "D3XSIM/pati-desktop-pet 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-10", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-10 3 → 2026-12-23 3（+0）
+2026-12-10 3 → 2026-12-24 4（+1）
 
 
 ---

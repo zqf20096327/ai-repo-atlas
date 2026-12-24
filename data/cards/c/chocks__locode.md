@@ -1,6 +1,6 @@
 # chocks/locode
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/chocks/locode) · [官网](https://locodecli.com) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chocks/locode) · [官网](https://locodecli.com) · 个人维护
 
 **本地优先的 AI 编程 CLI：简单任务走 Ollama，复杂任务走 Claude**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chocks/locode 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

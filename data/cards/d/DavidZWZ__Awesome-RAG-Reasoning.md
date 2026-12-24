@@ -1,6 +1,6 @@
 # DavidZWZ/Awesome-RAG-Reasoning
 
-⭐ 463 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/DavidZWZ/Awesome-RAG-Reasoning) · [官网](https://arxiv.org/abs/2507.09477) · 组织维护
+⭐ 464 · MIT · 推送 2026-07-23 · [GitHub](https://github.com/DavidZWZ/Awesome-RAG-Reasoning) · [官网](https://arxiv.org/abs/2507.09477) · 组织维护
 
 **RAG 与推理交叉领域的论文与资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DavidZWZ/Awesome-RAG-Reasoning 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-06", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 461 --> 464
-    line [462, 463, 462, 463, 463]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-06", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 461 --> 465
+    line [462, 463, 462, 463, 464]
 ```
 
-2026-11-24 462 → 2026-12-23 463（+1）
+2026-11-25 462 → 2026-12-24 464（+2）
 
 
 ---

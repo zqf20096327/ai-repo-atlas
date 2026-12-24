@@ -1,6 +1,6 @@
 # omaroubari/payloadcms-visual-editor
 
-⭐ 22 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
+⭐ 22 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/omaroubari/payloadcms-visual-editor) · 个人维护
 
 **Payload CMS 内联编辑插件：在页面直接改内容、标注反馈**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "omaroubari/payloadcms-visual-editor 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 17 --> 23
     line [18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-24 18 → 2026-12-23 22（+4）
+2026-11-25 18 → 2026-12-24 22（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # BackTrackCo/everjobs
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
 
 **在 Claude Code 内运行的求职 agent：找职位、写申请、经你确认投递**
 
@@ -40,6 +40,18 @@
 
 > L3: everjobs runs your job search inside Claude Code. Give it your resume once. On a schedule you choose, every day by d
 > L22: - **Checks fit:** it marks each job fit, possible or no based on your resume and note, and says why.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BackTrackCo/everjobs 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
 
 
 ---

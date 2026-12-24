@@ -40,6 +40,18 @@ ICPR 2018 论文《Infrared and Visible Image Fusion using a Deep Learning Frame
 > L22: ### Multi-layers fusion strategy
 > L24: ### Quality metric - Nabf
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hli1221/imagefusion_deeplearning 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 214 --> 216
+    line [215, 215]
+```
+
+2026-12-23 215 → 2026-12-24 215（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b85ea15e71bb` · [字段定义](../../DATASET.md)*

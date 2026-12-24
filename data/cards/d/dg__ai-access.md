@@ -1,6 +1,6 @@
 # dg/ai-access
 
-⭐ 70 · PHP · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
+⭐ 70 · PHP · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/dg/ai-access) · [官网](https://ai-access.deegee.dev) · 个人维护
 
 **PHP 库：以统一接口接入多家 LLM 提供商**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dg/ai-access 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-05", "2026-12-24"]
     y-axis "stars" 67 --> 71
     line [68, 69, 70, 70]
 ```
 
-2026-11-24 68 → 2026-12-23 70（+2）
+2026-11-25 68 → 2026-12-24 70（+2）
 
 
 ---

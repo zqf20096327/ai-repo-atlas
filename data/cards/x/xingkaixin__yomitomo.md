@@ -1,6 +1,6 @@
 # xingkaixin/yomitomo
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/xingkaixin/yomitomo) · [官网](https://yomitomo.app) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xingkaixin/yomitomo) · [官网](https://yomitomo.app) · 个人维护 · 中文 README
 
 **本地优先的 AI 阅读伴侣桌面应用：标注、问答与本地阅读记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xingkaixin/yomitomo 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-13", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-13", "2026-12-18", "2026-12-24"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-26 14 → 2026-12-23 17（+3）
+2026-11-26 14 → 2026-12-24 17（+3）
 
 
 ---

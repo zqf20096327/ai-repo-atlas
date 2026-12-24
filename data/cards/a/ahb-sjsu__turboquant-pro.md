@@ -1,6 +1,6 @@
 # ahb-sjsu/turboquant-pro
 
-⭐ 28 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
+⭐ 28 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ahb-sjsu/turboquant-pro) · 组织维护
 
 **面向嵌入索引与 LLM KV cache 的消费端感知压缩库**
 
@@ -46,13 +46,13 @@ TurboQuant Pro 提供 PCA-Matryoshka 与 TurboQuant 两类量化工具，按下�
 
 ```mermaid
 xychart-beta
-    title "ahb-sjsu/turboquant-pro 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-23"]
+    title "ahb-sjsu/turboquant-pro 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 26 --> 29
-    line [28, 27, 28, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 27 → 2026-12-24 28（+1）
 
 
 ---

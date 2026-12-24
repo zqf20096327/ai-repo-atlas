@@ -1,6 +1,6 @@
 # ModelJars/modeljars
 
-⭐ 32 · Java · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
+⭐ 32 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/ModelJars/modeljars) · [官网](https://modeljars.org) · 组织维护
 
 **给 JVM 开发者的本地模型 marker JAR 目录与运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ModelJars/modeljars 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-06", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-06", "2026-12-24"]
     y-axis "stars" 29 --> 33
     line [30, 31, 32, 32]
 ```
 
-2026-11-24 30 → 2026-12-23 32（+2）
+2026-11-25 30 → 2026-12-24 32（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # ToseaAI/llm-fingerprint-detector
 
-⭐ 58 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ToseaAI/llm-fingerprint-detector) · [官网](https://tosea.ai/free-tools/llm-api-fingerprint-checker) · 组织维护
+⭐ 59 · TypeScript · MIT · 推送 2026-07-21 · [GitHub](https://github.com/ToseaAI/llm-fingerprint-detector) · [官网](https://tosea.ai/free-tools/llm-api-fingerprint-checker) · 组织维护
 
 **核验 OpenAI 兼容 API 实际服务哪个 LLM 的指纹检测库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ToseaAI/llm-fingerprint-detector 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 46 --> 59
-    line [47, 48, 49, 50, 51, 52, 53, 54, 56, 57, 58, 58]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 46 --> 60
+    line [47, 48, 49, 50, 51, 52, 53, 54, 56, 57, 58, 59]
 ```
 
-2026-11-24 47 → 2026-12-23 58（+11）
+2026-11-25 47 → 2026-12-24 59（+12）
 
 
 ---

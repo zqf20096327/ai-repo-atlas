@@ -1,6 +1,6 @@
 # researchim-ai/models-at-home
 
-⭐ 43 · Python · 推送 2026-12-15 · [GitHub](https://github.com/researchim-ai/models-at-home) · 组织维护
+⭐ 43 · Python · 推送 2026-12-22 · [GitHub](https://github.com/researchim-ai/models-at-home) · 组织维护
 
 **在本地电脑上训练和微调语言/视觉/动作模型的工作室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "researchim-ai/models-at-home 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 42 --> 44
     line [43, 43]
 ```
 
-2026-11-24 43 → 2026-12-23 43（+0）
+2026-11-25 43 → 2026-12-24 43（+0）
 
 
 ---

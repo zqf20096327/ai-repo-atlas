@@ -1,6 +1,6 @@
 # IBM/READI
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/IBM/READI) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IBM/READI) · 组织维护
 
 **面向 AI 数据管线的隐私引擎：检测 PII/PHI 并去标识化与风险评估**
 
@@ -41,6 +41,18 @@ READI 是一个 pip 可安装的 Python 隐私引擎，嵌入数据与 ML 管线
 > L11: > **The privacy engine for AI data pipelines** — detect, mitigate, and assess privacy risk in Python, from free tex
 > L13: READI is a pip-installable engine that slots into data and ML pipelines: find personal and sensitive information, a
 > L40: For tabular data, lattice-based anonymization with formal privacy constraints (k-anonymity, l-diversity, t-closenes
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "IBM/READI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-23 11 → 2026-12-24 11（+0）
 
 
 ---

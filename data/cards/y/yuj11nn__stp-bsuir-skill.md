@@ -1,6 +1,6 @@
 # yuj11nn/stp-bsuir-skill
 
-⭐ 3 · Python · 推送 2026-12-08 · [GitHub](https://github.com/yuj11nn/stp-bsuir-skill) · 个人维护
+⭐ 4 · Python · 推送 2026-12-23 · [GitHub](https://github.com/yuj11nn/stp-bsuir-skill) · 个人维护
 
 **教 AI 代理按 БГУИР СТП 标准排版课程/毕业论文的技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yuj11nn/stp-bsuir-skill 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-23 3（+0）
+2026-12-16 3 → 2026-12-24 4（+1）
 
 
 ---

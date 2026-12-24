@@ -45,13 +45,13 @@ RAVEN Recon 是一个安全测试工作台：按程序划分工作区并强制�
 
 ```mermaid
 xychart-beta
-    title "9illcodelli6-cpp69cve/raven-recon 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 5 --> 9
-    line [6, 7, 8, 8]
+    title "9illcodelli6-cpp69cve/raven-recon 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 6 --> 9
+    line [7, 8, 8]
 ```
 
-2026-11-24 6 → 2026-12-23 8（+2）
+2026-11-25 7 → 2026-12-24 8（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # vunokfertoas/desktop-app
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/vunokfertoas/desktop-app) · [官网](https://vunokfertoas.github.io/desktop-app/) · 个人维护
+⭐ 66 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/vunokfertoas/desktop-app) · [官网](https://vunokfertoas.github.io/desktop-app/) · 个人维护
 
 **将网站封装为桌面应用配置的 CLI 工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vunokfertoas/desktop-app 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 14 --> 70
+    line [18, 66]
 ```
 
-2026-12-21 18 → 2026-12-23 18（+0）
+2026-12-21 18 → 2026-12-24 66（+48）
 
 
 ---

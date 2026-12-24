@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide
 
-⭐ 66 · 推送 2026-12-14 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
+⭐ 73 · 推送 2026-12-14 · [GitHub](https://github.com/lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护
 
 **面向国际旅行者的 USDT 充值虚拟卡服务使用教程**
 
@@ -45,13 +45,13 @@ README 是 CoreGold 虚拟卡平台的使用指南：介绍以 USDT（TRON/TRC20
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 9 --> 71
-    line [14, 17, 43, 50, 58, 66]
+    title "lashbrookauda-design/coregold-usdt-vcc-ai-hiking-route-warning-verified-travel-outdoor-gear-guide 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 78
+    line [14, 17, 43, 50, 58, 66, 73]
 ```
 
-2026-12-16 14 → 2026-12-23 66（+52）
+2026-12-16 14 → 2026-12-24 73（+59）
 
 
 ---

@@ -1,6 +1,6 @@
 # nupsea/luminary
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nupsea/luminary) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nupsea/luminary) · 组织维护
 
 **本地优先的个人学习工作区：文档问答、笔记与 FSRS 闪卡复习**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nupsea/luminary 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

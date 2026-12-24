@@ -1,6 +1,6 @@
 # madroidmaq/mlx-omni-server
 
-⭐ 745 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/madroidmaq/mlx-omni-server) · [官网](https://deepwiki.com/madroidmaq/mlx-omni-server/1-overview) · 个人维护
+⭐ 744 · Python · MIT · 推送 2026-05-09 · [GitHub](https://github.com/madroidmaq/mlx-omni-server) · [官网](https://deepwiki.com/madroidmaq/mlx-omni-server/1-overview) · 个人维护
 
 **Apple Silicon 上的本地推理服务器，兼容 OpenAI 与 Anthropic API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madroidmaq/mlx-omni-server 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-24"]
     y-axis "stars" 743 --> 746
-    line [745, 744, 745, 744, 745, 745]
+    line [745, 744, 745, 744, 745, 744]
 ```
 
-2026-11-24 745 → 2026-12-23 745（+0）
+2026-11-25 745 → 2026-12-24 744（-1）
 
 
 ---

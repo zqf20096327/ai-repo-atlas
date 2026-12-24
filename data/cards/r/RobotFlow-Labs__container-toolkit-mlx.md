@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RobotFlow-Labs/container-toolkit-mlx 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    title "RobotFlow-Labs/container-toolkit-mlx 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14, 14]
 ```
 
-2026-11-24 11 → 2026-12-23 14（+3）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

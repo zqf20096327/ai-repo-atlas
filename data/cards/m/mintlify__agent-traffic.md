@@ -1,6 +1,6 @@
 # mintlify/agent-traffic
 
-⭐ 92 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mintlify/agent-traffic) · [官网](https://agent-traffic.mintlify.site) · 组织维护
+⭐ 93 · TypeScript · MIT · 推送 2026-11-10 · [GitHub](https://github.com/mintlify/agent-traffic) · [官网](https://agent-traffic.mintlify.site) · 组织维护
 
 **区分人类与 AI 代理/爬虫/机器人的请求分类库**
 
@@ -46,12 +46,12 @@ Mintlify 开源的流量分类库：提供经过测试的 user agent、请求头
 ```mermaid
 xychart-beta
     title "mintlify/agent-traffic 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 87 --> 93
-    line [88, 89, 90, 91, 90, 91, 92, 92]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 87 --> 94
+    line [88, 89, 90, 91, 90, 91, 92, 93]
 ```
 
-2026-11-24 88 → 2026-12-23 92（+4）
+2026-11-25 88 → 2026-12-24 93（+5）
 
 
 ---

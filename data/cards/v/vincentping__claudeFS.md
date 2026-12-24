@@ -1,6 +1,6 @@
 # vincentping/claudeFS
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vincentping/claudeFS) · [官网](https://chromewebstore.google.com/detail/claudefs/dgejoeopjlibbnbglaheaokkhmddedcf?authuser=0&hl=en) · 个人维护 · 中文 README
+⭐ 20 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/vincentping/claudeFS) · [官网](https://chromewebstore.google.com/detail/claudefs/dgejoeopjlibbnbglaheaokkhmddedcf?authuser=0&hl=en) · 个人维护 · 中文 README
 
 **把本地文件夹接入 claude.ai 的浏览器扩展：Claude 直接读写本地文件**
 
@@ -45,12 +45,12 @@ MV3 浏览器扩展（Chrome/Edge），通过 File System Access API 将用户�
 ```mermaid
 xychart-beta
     title "vincentping/claudeFS 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

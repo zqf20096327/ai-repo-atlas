@@ -1,6 +1,6 @@
 # SonAIengine/graph-tool-call
 
-⭐ 18 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/SonAIengine/graph-tool-call) · [官网](https://pypi.org/project/graph-tool-call/) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SonAIengine/graph-tool-call) · [官网](https://pypi.org/project/graph-tool-call/) · 组织维护
 
 **LLM agent 大工具目录的图结构检索与 schema 精简层**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "SonAIengine/graph-tool-call 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

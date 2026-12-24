@@ -46,13 +46,13 @@ ProjectBuddy 是面向大学生的项目组队 Web 平台，基于 Flask + Postg
 
 ```mermaid
 xychart-beta
-    title "ssaaffaakk/Project-buddy-Pb 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 16 --> 21
-    line [20, 19, 18, 17, 17]
+    title "ssaaffaakk/Project-buddy-Pb 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 16 --> 20
+    line [19, 18, 17, 17]
 ```
 
-2026-11-24 20 → 2026-12-23 17（-3）
+2026-11-25 19 → 2026-12-24 17（-2）
 
 
 ---

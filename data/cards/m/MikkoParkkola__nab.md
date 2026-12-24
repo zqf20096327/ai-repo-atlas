@@ -1,6 +1,6 @@
 # MikkoParkkola/nab
 
-⭐ 20 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
 **给 LLM agent 用的网页抓取/音频转写 CLI 与 MCP server**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MikkoParkkola/nab 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 17 --> 21
-    line [18, 19, 20, 20]
+    title "MikkoParkkola/nab 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [19, 20, 20]
 ```
 
-2026-11-24 18 → 2026-12-23 20（+2）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

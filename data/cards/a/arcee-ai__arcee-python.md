@@ -41,6 +41,18 @@ Arcee 官方客户端，通过 Python SDK（import arcee）或终端 CLI（arcee
 > L5: This client may be used as a CLI by invoking `arcee` from the terminal, or as an SDK for programmatic use by `import
 > L83: You can easily train and use your Domain-Adapted Language Model (DALM) with Arcee using the CLI. Follow these steps
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arcee-ai/arcee-python 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-23 29 → 2026-12-24 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `043c5194111a` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Limitr 是一个以库形式嵌入应用的开源引擎（TypeScript/JavaScript 
 
 ```mermaid
 xychart-beta
-    title "dev-formata-io/limitr 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-23"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    title "dev-formata-io/limitr 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 13（+2）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L11: Everything runs in your browser. No server, no API calls, no data leaves your machine.
 > L26: 2. **Redact** - DocCloak detects names, emails, phone numbers, addresses, and other PII using a local ML model + re
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WLojek/DocCloak 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
+```
+
+2026-12-23 35 → 2026-12-24 35（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c11554ff99e5` · [字段定义](../../DATASET.md)*

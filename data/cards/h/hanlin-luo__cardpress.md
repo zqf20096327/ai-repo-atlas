@@ -1,6 +1,6 @@
 # hanlin-luo/cardpress
 
-⭐ 3 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hanlin-luo/cardpress) · [官网](https://hanlin-luo.github.io/cardpress/) · 个人维护 · 中文 README
+⭐ 4 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/hanlin-luo/cardpress) · [官网](https://hanlin-luo.github.io/cardpress/) · 个人维护 · 中文 README
 
 **把 Markdown/JSON 排成知识卡片 PNG 的渲染引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanlin-luo/cardpress 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-23 3（+0）
+2026-12-13 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # john-rocky/EdgeLLM
 
-⭐ 36 · Swift · Apache-2.0 · 推送 2026-05-28 · [GitHub](https://github.com/john-rocky/EdgeLLM) · [官网](https://john-rocky.github.io/) · 个人维护
+⭐ 37 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/john-rocky/EdgeLLM) · [官网](https://john-rocky.github.io/) · 个人维护
 
 **在 iOS 设备上本地运行 LLM 的 Swift 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "john-rocky/EdgeLLM 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 35 --> 37
-    line [36, 36]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
 ```
 
-2026-11-24 36 → 2026-12-23 36（+0）
+2026-11-25 36 → 2026-12-24 37（+1）
 
 
 ---

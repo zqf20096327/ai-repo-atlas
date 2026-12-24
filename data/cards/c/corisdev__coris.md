@@ -1,6 +1,6 @@
 # corisdev/coris
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/corisdev/coris) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **并行运行与监督 AI 编码代理的桌面开发环境**
 
@@ -11,7 +11,7 @@ Coris 是一个用 Rust 与 GPUI 构建的桌面应用（ADE），用于运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

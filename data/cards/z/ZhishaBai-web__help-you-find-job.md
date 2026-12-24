@@ -1,6 +1,6 @@
 # ZhishaBai-web/help-you-find-job
 
-⭐ 102 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/ZhishaBai-web/help-you-find-job) · [官网](https://app-you-find-job-sszicd3jn6vphnuuhtm84a.streamlit.app/) · 个人维护 · 中文 README
+⭐ 103 · Python · Apache-2.0 · 推送 2026-10-03 · [GitHub](https://github.com/ZhishaBai-web/help-you-find-job) · [官网](https://app-you-find-job-sszicd3jn6vphnuuhtm84a.streamlit.app/) · 个人维护 · 中文 README
 
 **面向中国求职者的 AI 求职助手：画像—规划—采集—匹配—分析全流程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZhishaBai-web/help-you-find-job 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 93 --> 103
-    line [94, 96, 97, 98, 99, 100, 101, 102, 102]
+    title "ZhishaBai-web/help-you-find-job 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 95 --> 104
+    line [96, 97, 98, 99, 100, 101, 102, 103]
 ```
 
-2026-11-24 94 → 2026-12-23 102（+8）
+2026-11-25 96 → 2026-12-24 103（+7）
 
 
 ---

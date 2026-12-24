@@ -1,6 +1,6 @@
 # QihongRuan/stanford-cs336-notes
 
-⭐ 88 · HTML · 推送 2026-07-12 · [GitHub](https://github.com/QihongRuan/stanford-cs336-notes) · 个人维护
+⭐ 89 · HTML · 推送 2026-07-12 · [GitHub](https://github.com/QihongRuan/stanford-cs336-notes) · 个人维护
 
 **斯坦福 CS336 课程的图解学习笔记站（17 讲）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QihongRuan/stanford-cs336-notes 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 80 --> 89
-    line [81, 82, 83, 84, 85, 86, 87, 88, 88]
+    title "QihongRuan/stanford-cs336-notes 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-14", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 81 --> 90
+    line [82, 83, 84, 85, 86, 87, 88, 89]
 ```
 
-2026-11-24 81 → 2026-12-23 88（+7）
+2026-11-25 82 → 2026-12-24 89（+7）
 
 
 ---

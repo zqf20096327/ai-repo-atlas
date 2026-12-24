@@ -1,6 +1,6 @@
 # k8adev/aiwkf
 
-⭐ 41 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
+⭐ 42 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
 
 **作者日常 AI 编程使用的 agents/skills/插件合集仓库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "k8adev/aiwkf 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 27 --> 42
-    line [28, 29, 37, 41]
+    title "k8adev/aiwkf 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 27 --> 43
+    line [28, 29, 37, 41, 42]
 ```
 
-2026-11-24 28 → 2026-12-23 41（+13）
+2026-11-25 28 → 2026-12-24 42（+14）
 
 
 ---

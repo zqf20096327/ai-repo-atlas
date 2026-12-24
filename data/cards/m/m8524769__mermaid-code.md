@@ -1,6 +1,6 @@
 # m8524769/mermaid-code
 
-⭐ 22 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
+⭐ 22 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/m8524769/mermaid-code) · [官网](https://mermaid-code.com) · 个人维护 · 中文 README
 
 **面向 AI 工作流的桌面 Mermaid 图表编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "m8524769/mermaid-code 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 18 --> 23
-    line [19, 20, 21, 22, 22]
+    title "m8524769/mermaid-code 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 19 --> 23
+    line [20, 21, 22, 22]
 ```
 
-2026-11-24 19 → 2026-12-23 22（+3）
+2026-11-25 20 → 2026-12-24 22（+2）
 
 
 ---

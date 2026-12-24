@@ -41,6 +41,18 @@ ACM MM 2023 论文《Enhancing Visibility in Nighttime Haze Images Using Guided 
 > L50: CUDA_VISIBLE_DEVICES=1 python main_test.py --dataset dehaze --datasetpath /diskc/yeying/night_dehaze/dataset/Intern
 > L77: ## APSF-Guided Nighttime Glow Rendering
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YeyingLab/nighttime_dehaze 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 185 --> 187
+    line [186, 186]
+```
+
+2026-12-23 186 → 2026-12-24 186（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `90bf49934bb8` · [字段定义](../../DATASET.md)*

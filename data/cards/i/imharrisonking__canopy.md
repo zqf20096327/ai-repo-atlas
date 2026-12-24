@@ -1,6 +1,6 @@
 # imharrisonking/canopy
 
-⭐ 14 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/imharrisonking/canopy) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/imharrisonking/canopy) · 个人维护
 
 **卫星影像建筑物轮廓分割项目，附光伏筛查路线图**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imharrisonking/canopy 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-10 14 → 2026-12-23 14（+0）
+2026-12-10 14 → 2026-12-24 14（+0）
 
 
 ---

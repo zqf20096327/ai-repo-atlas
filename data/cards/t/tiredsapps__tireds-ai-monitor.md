@@ -42,6 +42,18 @@
 > L8: on your PC (Ollama, llama.cpp, Strata, Basalt and others) and you get live speed dials, a look under the hood, a
 > L9: benchmark and quality check, a head-to-head "Shootout" to find your fastest setup, and a chat window with personas.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tiredsapps/tireds-ai-monitor 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8141f06eacda` · [字段定义](../../DATASET.md)*

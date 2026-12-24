@@ -1,6 +1,6 @@
 # web-casa/divemakeup
 
-⭐ 1,335 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
+⭐ 1,386 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
 **开源跨平台桌面 AI 助手：实时视觉指导与可控 computer-use**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "web-casa/divemakeup 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 54 --> 1451
-    line [170, 674, 987, 1167, 1295, 1335]
+    title "web-casa/divemakeup 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 49 --> 1507
+    line [170, 674, 987, 1167, 1295, 1335, 1386]
 ```
 
-2026-12-18 170 → 2026-12-23 1,335（+1,165）
+2026-12-18 170 → 2026-12-24 1,386（+1,216）
 
 
 ---

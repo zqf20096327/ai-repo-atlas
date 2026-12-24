@@ -1,6 +1,6 @@
 # fabio-rovai/tardygrada
 
-⭐ 27 · C · MIT · 推送 2026-08-11 · [GitHub](https://github.com/fabio-rovai/tardygrada) · 个人维护
+⭐ 28 · C · MIT · 推送 2026-08-11 · [GitHub](https://github.com/fabio-rovai/tardygrada) · 个人维护
 
 **AI agent 声明的验证运行时：8 层确定性流水线门控输出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fabio-rovai/tardygrada 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-24 26 → 2026-12-23 27（+1）
+2026-11-25 26 → 2026-12-24 28（+2）
 
 
 ---

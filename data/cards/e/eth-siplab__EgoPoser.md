@@ -1,6 +1,6 @@
 # eth-siplab/EgoPoser
 
-⭐ 64 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
+⭐ 65 · Python · 推送 2026-12-20 · [GitHub](https://github.com/eth-siplab/EgoPoser) · [官网](https://siplab.org/projects/EgoPoser) · 组织维护
 
 **从头/手稀疏观测估计全身姿态的研究代码（ECCV 2024）**
 
@@ -46,12 +46,12 @@ EgoPoser 是 ETH 苏黎世 SIPLab 发布的 ECCV 2024 论文官方实现：从�
 ```mermaid
 xychart-beta
     title "eth-siplab/EgoPoser 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 61 --> 65
-    line [62, 64, 64]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 61 --> 66
+    line [62, 64, 65]
 ```
 
-2026-12-21 62 → 2026-12-23 64（+2）
+2026-12-21 62 → 2026-12-24 65（+3）
 
 
 ---

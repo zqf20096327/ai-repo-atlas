@@ -1,6 +1,6 @@
 # ChaoanLi/PaperArsenal
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ChaoanLi/PaperArsenal) · [官网](https://chaoanli.com/PaperArsenal/) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChaoanLi/PaperArsenal) · [官网](https://chaoanli.com/PaperArsenal/) · 个人维护 · 中文 README
 
 **给定量论文研究者的自动化核验与自主修订工具包**
 
@@ -39,6 +39,18 @@
 
 > L9: PaperArsenal (`arsenal`) is a local-first Python toolkit (zero third-party `pip` dependencies; Python 3.10+) for res
 > L88: The `arsenal` Python CLI works standalone. You can also load the six bundled skills (`paper-rigor`, `academic-writi
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChaoanLi/PaperArsenal 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-23 3 → 2026-12-24 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # QwenLM/Qwen3-ASR-Toolkit
 
-⭐ 1,019 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/QwenLM/Qwen3-ASR-Toolkit) · 组织维护 · 中文 README
+⭐ 1,018 · Python · MIT · 推送 2026-02-05 · [GitHub](https://github.com/QwenLM/Qwen3-ASR-Toolkit) · 组织维护 · 中文 README
 
 **调用 Qwen-ASR API 的长音频转写命令行工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QwenLM/Qwen3-ASR-Toolkit 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 1018 --> 1022
-    line [1020, 1021, 1020, 1019, 1020, 1019]
+    title "QwenLM/Qwen3-ASR-Toolkit 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1017 --> 1022
+    line [1020, 1021, 1020, 1019, 1020, 1019, 1018]
 ```
 
-2026-11-24 1,020 → 2026-12-23 1,019（-1）
+2026-11-25 1,020 → 2026-12-24 1,018（-2）
 
 
 ---

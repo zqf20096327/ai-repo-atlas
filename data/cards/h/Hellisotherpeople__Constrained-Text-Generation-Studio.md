@@ -1,6 +1,6 @@
 # Hellisotherpeople/Constrained-Text-Generation-Studio
 
-⭐ 218 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Hellisotherpeople/Constrained-Text-Generation-Studio) · 个人维护
+⭐ 219 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/Hellisotherpeople/Constrained-Text-Generation-Studio) · 个人维护
 
 **为诗人与创作者提供基于约束过滤的语言模型写作辅助工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hellisotherpeople/Constrained-Text-Generation-Studio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 217 --> 220
+    line [218, 219]
 ```
 
-2026-12-21 218 → 2026-12-23 218（+0）
+2026-12-21 218 → 2026-12-24 219（+1）
 
 
 ---

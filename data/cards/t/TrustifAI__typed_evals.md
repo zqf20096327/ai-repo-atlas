@@ -1,6 +1,6 @@
 # TrustifAI/typed_evals
 
-⭐ 20 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/TrustifAI/typed_evals) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TrustifAI/typed_evals) · 个人维护
 
 **面向 LLM/RAG/Agent 的类型化评测与工具调用防护框架**
 
@@ -46,12 +46,12 @@ Python 评测工具包：输入请求、回答与证据，通过指标面板输�
 ```mermaid
 xychart-beta
     title "TrustifAI/typed_evals 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 18 --> 21
     line [19, 20, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

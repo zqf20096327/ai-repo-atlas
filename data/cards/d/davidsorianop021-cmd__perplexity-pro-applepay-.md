@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/perplexity-pro-applepay-
 
-⭐ 107 · 推送 2026-11-04 · [GitHub](https://github.com/davidsorianop021-cmd/perplexity-pro-applepay-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 106 · 推送 2026-11-04 · [GitHub](https://github.com/davidsorianop021-cmd/perplexity-pro-applepay-) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **Perplexity Pro 订阅支付避坑指南与 CoreGold 开卡教程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "davidsorianop021-cmd/perplexity-pro-applepay- 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 64 --> 136
-    line [70, 91, 116, 117, 118, 125, 130, 127, 125, 120, 119, 107]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 88 --> 133
+    line [91, 116, 117, 118, 125, 130, 127, 125, 120, 119, 107, 106]
 ```
 
-2026-11-24 70 → 2026-12-23 107（+37）
+2026-11-25 91 → 2026-12-24 106（+15）
 
 
 ---

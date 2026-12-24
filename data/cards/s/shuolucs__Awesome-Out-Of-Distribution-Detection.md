@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "shuolucs/Awesome-Out-Of-Distribution-Detection 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 173 --> 178
-    line [174, 175, 176, 177, 177]
+    title "shuolucs/Awesome-Out-Of-Distribution-Detection 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 174 --> 178
+    line [175, 176, 177, 177]
 ```
 
-2026-11-24 174 → 2026-12-23 177（+3）
+2026-11-25 175 → 2026-12-24 177（+2）
 
 
 ---

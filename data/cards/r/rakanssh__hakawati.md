@@ -1,6 +1,6 @@
 # rakanssh/hakawati
 
-⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rakanssh/hakawati) · [官网](https://hakawati.dev) · 个人维护
+⭐ 30 · TypeScript · GPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/rakanssh/hakawati) · [官网](https://hakawati.dev) · 个人维护
 
 **跨平台 AI 文字冒险游戏，自带推理可接入，支持端到端加密同步**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rakanssh/hakawati 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 23 --> 30
-    line [24, 25, 28, 29, 29]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 23 --> 31
+    line [24, 25, 28, 29, 30]
 ```
 
-2026-11-24 24 → 2026-12-23 29（+5）
+2026-11-25 24 → 2026-12-24 30（+6）
 
 
 ---

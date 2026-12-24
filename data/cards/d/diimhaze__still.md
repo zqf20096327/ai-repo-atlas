@@ -1,6 +1,6 @@
 # diimhaze/still
 
-⭐ 3 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/diimhaze/still) · [官网](https://diimhaze.github.io/still/) · 个人维护
+⭐ 5 · Rust · 推送 2026-12-15 · [GitHub](https://github.com/diimhaze/still) · [官网](https://diimhaze.github.io/still/) · 个人维护
 
 **给 Windows/macOS/Linux 用户的跨平台系统清理工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "diimhaze/still 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 3, 3]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 3, 5]
 ```
 
-2026-12-17 3 → 2026-12-23 3（+0）
+2026-12-17 3 → 2026-12-24 5（+2）
 
 
 ---

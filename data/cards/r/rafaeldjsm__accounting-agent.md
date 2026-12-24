@@ -39,6 +39,18 @@ I2A2 课程《生产级 AI Agent 工程》的 Python 会计 Agent 项目：实�
 > L3: Agente contábil em Python do curso Engenharia de Agentes de IA em Produção (I2A2): loop de agente, ferramentas tipad
 > L7: Projeto do curso **Engenharia de Agentes de IA em Produção (I2A2)**. Agente contábil com seleção de ferramentas, sch
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rafaeldjsm/accounting-agent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `62d3dcd28fb8` · [字段定义](../../DATASET.md)*

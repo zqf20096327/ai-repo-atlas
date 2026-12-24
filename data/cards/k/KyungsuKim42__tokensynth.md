@@ -45,12 +45,12 @@ TokenSynth 官方实现（ICASSP 2025 论文）：基于 decoder-only transforme
 ```mermaid
 xychart-beta
     title "KyungsuKim42/tokensynth 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
     y-axis "stars" 99 --> 102
     line [100, 101, 101]
 ```
 
-2026-11-24 100 → 2026-12-23 101（+1）
+2026-11-25 100 → 2026-12-24 101（+1）
 
 
 ---

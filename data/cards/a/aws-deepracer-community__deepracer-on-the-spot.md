@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aws-deepracer-community/deepracer-on-the-spot 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-24 55 → 2026-12-23 55（+0）
+2026-11-25 55 → 2026-12-24 55（+0）
 
 
 ---

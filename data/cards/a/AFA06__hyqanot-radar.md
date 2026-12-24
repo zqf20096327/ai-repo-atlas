@@ -1,6 +1,6 @@
 # AFA06/hyqanot-radar
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
+⭐ 6 · TypeScript · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/AFA06/hyqanot-radar) · [官网](https://afa06.github.io/hyqanot-radar/) · 组织维护
 
 **给航空公司收益与网络团队的竞争对手动向监测与决策支持平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AFA06/hyqanot-radar 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-09 3 → 2026-12-23 4（+1）
+2026-12-09 3 → 2026-12-24 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # SonarSource/sonarqube-cli
 
-⭐ 313 · TypeScript · LGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
+⭐ 313 · TypeScript · LGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/SonarSource/sonarqube-cli) · [官网](https://cli.sonarqube.com/) · 组织维护
 
 **接入 AI 编码代理的 SonarQube 命令行工具：本地扫描密钥与代码质量问题**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SonarSource/sonarqube-cli 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-23"]
+    title "SonarSource/sonarqube-cli 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 304 --> 314
-    line [305, 306, 308, 309, 310, 311, 312, 313]
+    line [305, 306, 308, 309, 310, 311, 312, 313, 313]
 ```
 
-2026-11-24 305 → 2026-12-23 313（+8）
+2026-11-25 305 → 2026-12-24 313（+8）
 
 
 ---

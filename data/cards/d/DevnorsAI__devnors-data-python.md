@@ -1,6 +1,6 @@
 # DevnorsAI/devnors-data-python
 
-⭐ 1,052 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-python) · [官网](https://data.devnors.com) · 组织维护 · 中文 README
+⭐ 1,061 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/DevnorsAI/devnors-data-python) · [官网](https://data.devnors.com) · 组织维护 · 中文 README
 
 **给 AI Agent 一个 API Key 调用中国法律/企业/海关等 8 类数据**
 
@@ -40,6 +40,18 @@ Devnors Data 的官方 Python SDK：统一 query() 方法通过单一 HTTPS 网�
 
 > L99: - **Built for agents.** Errors carry `code`, `retryable` and `next_action`, and the full spec is machine-readable: 
 > L167: **As a function-calling tool.** Any LLM that supports tool or function calling can use `query()` as a single gener
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DevnorsAI/devnors-data-python 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 1051 --> 1062
+    line [1052, 1061]
+```
+
+2026-12-23 1,052 → 2026-12-24 1,061（+9）
 
 
 ---

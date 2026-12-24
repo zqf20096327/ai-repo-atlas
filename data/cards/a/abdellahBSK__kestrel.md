@@ -1,6 +1,6 @@
 # abdellahBSK/kestrel
 
-⭐ 8 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/abdellahBSK/kestrel) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/abdellahBSK/kestrel) · 个人维护
 
 **本地运行的 AI agent 监控仪表盘：实时显示状态、成本与卡顿**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "abdellahBSK/kestrel 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-07", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 8, 8]
+    x-axis ["2026-12-04", "2026-12-07", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 8, 9]
 ```
 
-2026-12-04 5 → 2026-12-23 8（+3）
+2026-12-04 5 → 2026-12-24 9（+4）
 
 
 ---

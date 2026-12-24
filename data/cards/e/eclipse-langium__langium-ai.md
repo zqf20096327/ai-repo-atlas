@@ -46,12 +46,12 @@ Eclipse Langium 旗下的一套 npm 包，包含核心库 langium-ai-tools（评
 ```mermaid
 xychart-beta
     title "eclipse-langium/langium-ai 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
     y-axis "stars" 31 --> 34
     line [32, 33, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 33（+1）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

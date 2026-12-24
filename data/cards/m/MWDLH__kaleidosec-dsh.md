@@ -1,6 +1,6 @@
 # MWDLH/kaleidosec-dsh
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MWDLH/kaleidosec-dsh) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/MWDLH/kaleidosec-dsh) · 个人维护 · 中文 README
 
 **给 dsh Agent 注入渗透测试决策协议的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MWDLH/kaleidosec-dsh 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 13
-    line [5, 8, 9, 11, 12]
+    title "MWDLH/kaleidosec-dsh 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 16
+    line [5, 8, 9, 11, 12, 15]
 ```
 
-2026-12-17 5 → 2026-12-23 12（+7）
+2026-12-17 5 → 2026-12-24 15（+10）
 
 
 ---

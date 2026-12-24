@@ -45,13 +45,13 @@ C++ 包装库，封装 Darknet 的 C 功能（libdarknet.so）：加载 .cfg/.na
 
 ```mermaid
 xychart-beta
-    title "stephanecharette/DarkHelp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "stephanecharette/DarkHelp 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 183 --> 186
-    line [184, 185]
+    line [184, 185, 185]
 ```
 
-2026-11-24 184 → 2026-12-23 185（+1）
+2026-11-25 184 → 2026-12-24 185（+1）
 
 
 ---

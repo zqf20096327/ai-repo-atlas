@@ -1,6 +1,6 @@
 # wickes1/chromium-bookmarks-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/wickes1/chromium-bookmarks-mcp) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/wickes1/chromium-bookmarks-mcp) · 个人维护
 
 **让 AI agent 实时读写浏览器书签的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wickes1/chromium-bookmarks-mcp 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-17", "2026-12-21", "2026-12-24"]
     y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    line [11, 12, 13, 14, 13]
 ```
 
-2026-11-24 11 → 2026-12-23 14（+3）
+2026-11-25 11 → 2026-12-24 13（+2）
 
 
 ---

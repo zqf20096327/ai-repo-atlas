@@ -1,6 +1,6 @@
 # denizgolbas/faustian
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/denizgolbas/faustian) · [官网](https://denizgolbas.github.io/faustian/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/denizgolbas/faustian) · [官网](https://denizgolbas.github.io/faustian/) · 个人维护
 
 **macOS/Linux/Windows 编辑器，并行运行多个 AI 编码 agent**
 
@@ -40,6 +40,18 @@
 
 > L9: Run Claude Code, Codex, Gemini, OpenCode, DeepSeek, Antigravity and Grok side by side, one agent per tab, each with 
 > L20: - **Agents that work together.** A built-in MCP server lets agents message and start each other, and create project
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "denizgolbas/faustian 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

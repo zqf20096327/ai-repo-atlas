@@ -1,6 +1,6 @@
 # TseringYuu/anyviz
 
-⭐ 87 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
+⭐ 88 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/TseringYuu/anyviz) · [官网](https://anyviz.aiware.store) · 个人维护 · 中文 README
 
 **为编程 agent 提供数据可视化语法与模板的技能包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TseringYuu/anyviz 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 60 --> 89
-    line [62, 87, 87]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 60 --> 90
+    line [62, 87, 88]
 ```
 
-2026-11-24 62 → 2026-12-23 87（+25）
+2026-11-25 62 → 2026-12-24 88（+26）
 
 
 ---

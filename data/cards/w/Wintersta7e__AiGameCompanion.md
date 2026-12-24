@@ -1,6 +1,6 @@
 # Wintersta7e/AiGameCompanion
 
-⭐ 10 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Wintersta7e/AiGameCompanion) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Wintersta7e/AiGameCompanion) · 个人维护
 
 **游戏内悬浮 AI 问答窗：边玩边向 Gemini/Claude/OpenAI 提问**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Wintersta7e/AiGameCompanion 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

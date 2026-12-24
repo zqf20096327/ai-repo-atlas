@@ -40,6 +40,18 @@
 > L3: A fresh-context adversarial code reviewer and deep architect extension for **Pi** and **OMP (Oh My Pi)**.
 > L5: After your main coding agent finishes a turn that edits files, `fresh-critic` launches a **fresh-context, read-only 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashe-wb/fresh-critic 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `37f71c9a6d25` · [字段定义](../../DATASET.md)*

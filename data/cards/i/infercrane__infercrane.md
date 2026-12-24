@@ -1,6 +1,6 @@
 # infercrane/infercrane
 
-⭐ 334 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
+⭐ 333 · Go · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/infercrane/infercrane) · [官网](https://infercrane.com/) · 组织维护
 
 **面向开发者的开源自托管 LLM 推理优化与验证平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "infercrane/infercrane 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 371
-    line [32, 33, 35, 36, 341, 339, 337, 335, 334, 334]
+    title "infercrane/infercrane 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 3 --> 371
+    line [33, 35, 36, 341, 339, 337, 335, 334, 333]
 ```
 
-2026-11-24 32 → 2026-12-23 334（+302）
+2026-11-25 33 → 2026-12-24 333（+300）
 
 
 ---

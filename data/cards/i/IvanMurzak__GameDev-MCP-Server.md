@@ -1,6 +1,6 @@
 # IvanMurzak/GameDev-MCP-Server
 
-⭐ 26 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/GameDev-MCP-Server) · [官网](https://ai-game.dev) · 个人维护
+⭐ 27 · C# · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/IvanMurzak/GameDev-MCP-Server) · [官网](https://ai-game.dev) · 个人维护
 
 **连接 AI 代理与 Unity/Godot/Unreal 编辑器插件的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IvanMurzak/GameDev-MCP-Server 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 20 --> 27
-    line [21, 22, 23, 24, 25, 26, 26]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-14", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 20 --> 28
+    line [21, 22, 23, 24, 25, 26, 27]
 ```
 
-2026-11-24 21 → 2026-12-23 26（+5）
+2026-11-25 21 → 2026-12-24 27（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # lambda-calculus-LLM/lambda-RLM
 
-⭐ 309 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/lambda-calculus-LLM/lambda-RLM) · 组织维护
+⭐ 310 · Python · MIT · 推送 2026-04-24 · [GitHub](https://github.com/lambda-calculus-LLM/lambda-RLM) · 组织维护
 
 **面向 LLM 长上下文推理的 λ-演算类型化递归框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lambda-calculus-LLM/lambda-RLM 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-21", "2026-12-24"]
     y-axis "stars" 306 --> 311
-    line [308, 307, 308, 309, 310, 309, 309]
+    line [308, 307, 308, 309, 310, 309, 310]
 ```
 
-2026-11-24 308 → 2026-12-23 309（+1）
+2026-11-25 308 → 2026-12-24 310（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # amazon-mq/mcp-amqp-transport
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/amazon-mq/mcp-amqp-transport) · 组织维护
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/amazon-mq/mcp-amqp-transport) · 组织维护
 
 **让 MCP 客户端与服务端通过 AMQP 消息代理通信的 SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amazon-mq/mcp-amqp-transport 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-24 21 → 2026-12-23 21（+0）
+2026-11-25 21 → 2026-12-24 21（+0）
 
 
 ---

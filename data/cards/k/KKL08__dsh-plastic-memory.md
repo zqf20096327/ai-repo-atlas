@@ -1,6 +1,6 @@
 # KKL08/dsh-plastic-memory
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KKL08/dsh-plastic-memory) · 个人维护 · 中文 README
+⭐ 36 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KKL08/dsh-plastic-memory) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 提供记忆沉淀、检索与治理的插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KKL08/dsh-plastic-memory 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 29 --> 37
-    line [30, 31, 32, 33, 34, 35, 36, 36]
+    title "KKL08/dsh-plastic-memory 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 30 --> 37
+    line [31, 32, 33, 34, 35, 36, 36]
 ```
 
-2026-11-24 30 → 2026-12-23 36（+6）
+2026-11-25 31 → 2026-12-24 36（+5）
 
 
 ---

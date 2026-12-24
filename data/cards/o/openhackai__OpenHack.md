@@ -1,10 +1,10 @@
 # openhackai/OpenHack
 
-⭐ 4,828 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
+⭐ 5,669 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
 
-**给安全测试者的本地 AI 代码扫描与 Web 渗透测试工具**
+**本地 AI 安全扫描器：源码审计与授权 Web 渗透测试**
 
-本地运行的 AI 安全扫描器：源码扫描通过映射代码库、分配焦点审查、挑战候选发现并判定证据，确认项附带可运行的 PoC；渗透测试在 Docker 沙箱中从外部测试运行中的 Web 应用，由独立 agent 复现发现并编写运行 PoC。需要连接 AI provider 才能扫描，发现、历史与配置保存在本地工作区，无需账号。macOS/Linux 提供安装脚本与独立可执行文件；Windows 构建暂缓。渗透测试需 Docker，且仅支持 OpenAI、Morph 或 OpenAI 兼容端点。
+OpenHack 是一个本地运行的 AI 安全工具，做两件事：源码扫描（映射代码库、分配专项审查、质疑候选发现并判定证据，确认项附可自行运行的 PoC）与对运行中 Web 应用的外部渗透测试（在 Docker 沙箱内执行，由独立 agent 复现每条发现）。通过连接 AI provider（API key 或 Codex/Claude Code 订阅）驱动，发现与历史记录保存在本地工作区，无需账号。渗透测试需要 Docker；Linux 构建仅支持 glibc 系统。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 源码扫描：发现挑战与证据判定，确认项附 PoC
-- Docker 沙箱渗透测试，独立 agent 验证每个发现
-- 支持 API key、订阅登录及任意 OpenAI 兼容端点
-- 浏览器仪表盘：助手、发现收件箱、扫描成本估算
+- 源码扫描：多 agent 审查链（映射、专项审查、质疑、证据判定）并生成可运行 PoC
+- 渗透测试在 Docker 沙箱内进行，每条发现由独立 agent 复现
+- 支持 API key、Codex/Claude Code 订阅登录及任意 OpenAI 兼容端点
+- 浏览器仪表盘：扫描控制、发现汇总、成本估算与支出上限
 
 ## 适用场景
 
-- 对已获授权的项目做 AI 辅助源码安全审查
-- 对运行中的 Web 应用做沙箱内渗透测试并复现发现
-- 本地仪表盘集中管理扫描历史、发现与修复建议
+- 对自己授权测试的 Web 应用做外部渗透测试
+- 对本地代码库进行 AI 辅助的安全扫描与证据核验
+- 通过仪表盘用自然语言管理扫描、分诊发现
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized
-> L11: OpenHack does two things:
 > L13: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge th
+> L14: - **Pentests** test a running web app from the outside in a Docker sandbox, have each finding reproduced by a separ
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "openhackai/OpenHack 星数(近 19 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 8 --> 5266
-    line [446, 474, 491, 492, 493, 492, 493, 495, 498, 499, 500, 501, 502, 503, 889, 2068, 2671, 3983, 4828]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 6188
+    line [474, 491, 492, 493, 492, 493, 495, 498, 499, 500, 501, 502, 503, 889, 2068, 2671, 3983, 4828, 5669]
 ```
 
-2026-11-24 446 → 2026-12-23 4,828（+4,382）
+2026-11-25 474 → 2026-12-24 5,669（+5,195）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1029918e1bb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `25572ddd3ec1` · [字段定义](../../DATASET.md)*

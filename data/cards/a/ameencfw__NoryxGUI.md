@@ -1,6 +1,6 @@
 # ameencfw/NoryxGUI
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ameencfw/NoryxGUI) · [官网](https://www.amtixdev.xyz/NoryxGUI) · 个人维护
 
 **OpenCode 编码引擎的桌面图形客户端，无需终端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ameencfw/NoryxGUI 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-14", "2026-12-24"]
     y-axis "stars" 6 --> 12
     line [7, 10, 11, 11]
 ```
 
-2026-12-09 7 → 2026-12-23 11（+4）
+2026-12-09 7 → 2026-12-24 11（+4）
 
 
 ---

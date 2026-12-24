@@ -1,6 +1,6 @@
 # lobu-ai/lobu
 
-⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
+⭐ 245 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lobu-ai/lobu) · [官网](https://lobu.ai) · 组织维护
 
 **为 AI agent 提供共享上下文层与本体定义的基础设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lobu-ai/lobu 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-23"]
+    title "lobu-ai/lobu 星数(近 6 点)"
+    x-axis ["2026-12-02", "2026-12-07", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 239 --> 246
-    line [240, 241, 243, 244, 245]
+    line [240, 241, 243, 244, 245, 245]
 ```
 
-2026-12-02 240 → 2026-12-23 245（+5）
+2026-12-02 240 → 2026-12-24 245（+5）
 
 
 ---

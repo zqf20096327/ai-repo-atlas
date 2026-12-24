@@ -1,6 +1,6 @@
 # Strategic-Automation/violin
 
-⭐ 214 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
+⭐ 214 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Strategic-Automation/violin) · [官网](https://strategic-automation.github.io/violin/) · 组织维护
 
 **给安全工程师的 Hermes 监督式 AI 渗透测试配置：48 剧本+执行护栏**
 
@@ -45,13 +45,13 @@ Violin 是构建在 Hermes Agent 之上的 agentic 渗透测试 profile，覆盖
 
 ```mermaid
 xychart-beta
-    title "Strategic-Automation/violin 星数(近 11 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    title "Strategic-Automation/violin 星数(近 12 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 166 --> 218
-    line [170, 171, 173, 175, 176, 177, 180, 191, 208, 213, 214]
+    line [170, 171, 173, 175, 176, 177, 180, 191, 208, 213, 214, 214]
 ```
 
-2026-12-09 170 → 2026-12-23 214（+44）
+2026-12-09 170 → 2026-12-24 214（+44）
 
 
 ---

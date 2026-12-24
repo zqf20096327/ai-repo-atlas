@@ -1,6 +1,6 @@
 # aerth/orchard-tui
 
-⭐ 5 · Go · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/aerth/orchard-tui) · [官网](https://github.com/aerth/orchard-tui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **终端里的 AI Agent 聊天界面，接本地/远程 LLM 执行工具**
 
@@ -11,7 +11,7 @@ Orchard AI Agent 的终端界面（BETA），以单个 Go 可执行文件运行�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

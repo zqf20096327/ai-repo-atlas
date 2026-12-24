@@ -1,6 +1,6 @@
 # noddle-dev/noddle-draw
 
-⭐ 19 · TypeScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/noddle-dev/noddle-draw) · [官网](https://draw.noddle.dev) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noddle-dev/noddle-draw) · [官网](https://draw.noddle.dev) · 组织维护
 
 **匿名协作画板：无需登录即画，AI 可代改图（BYOK）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "noddle-dev/noddle-draw 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

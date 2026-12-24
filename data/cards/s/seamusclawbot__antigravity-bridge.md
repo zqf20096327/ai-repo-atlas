@@ -1,6 +1,6 @@
 # seamusclawbot/antigravity-bridge
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/seamusclawbot/antigravity-bridge) · [官网](https://www.youtube.com/playlist?list=PLJzVZZT1DsoQ) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/seamusclawbot/antigravity-bridge) · [官网](https://www.youtube.com/playlist?list=PLJzVZZT1DsoQ) · 个人维护
 
 **把 Google Antigravity 接入 NEAR AI、本地模型与多家服务商的桥接工具**
 
@@ -41,6 +41,18 @@
 > L5: Bridge **Google Antigravity CLI (`agy`)**, **Antigravity IDE**, and **Antigravity Desktop App** with **NEAR AI Cloud
 > L33: Antigravity Bridge lets you use cloud, local, and specialist AI models together inside your existing Google Antigra
 > L82: `nearai_agy.py` solves all three automatically — separating **intent** (`profiles/*.json`) from **snapshot**, synci
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seamusclawbot/antigravity-bridge 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

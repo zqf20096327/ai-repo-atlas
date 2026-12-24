@@ -1,10 +1,10 @@
 # pollinations/pollinations
 
-⭐ 5,396 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,397 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
-**开源生成式 AI 平台：一个 API 调用图像/文本/视频/音频模型**
+**开源生成式 AI 平台：一个 API 接入图像/文本/视频/音频模型**
 
-Pollinations.ai 提供统一的 OpenAI 兼容 API，覆盖图像、文本、视频、音频、3D、实时与嵌入模型，并配套 playground、SDK、CLI 与 MCP server，按用量计费。平台支持发布社区模型（自定价格，发布者获得 75% 生成费用）、托管社区 agent、SSH/VS Code 接入的代码沙箱、静态站点托管与媒体存储，并提供 Pollinations Pay 让用户用自有余额付费。仓库含 API 路由、认证计费、模型注册、SDK 与 CLI 等模块，MIT 许可。
+提供统一 OpenAI 兼容 API 的开源生成式 AI 平台，覆盖图像、文本、视频、音频、3D、realtime 与 embedding 模型，附带 playground、SDK、CLI 与 MCP server。平台托管代码、支持社区自托管模型入目录并自主定价（发布者获 75% 生成费用）、托管 agent 与沙箱、静态站点托管，以及 Pollinations Pay 余额付费机制。按量付费，使用单一 API key 访问官方模型、社区模型与 agent。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Pollinations.ai 提供统一的 OpenAI 兼容 API，覆盖图像、文本、视�
 
 ## 能力要点
 
-- OpenAI 兼容单一 API 覆盖图像/文本/视频/音频/3D/嵌入/实时模型
-- 社区模型发布：自带端点，平台处理发现、认证与计费
-- 社区 agent 发布与托管，可按 owner/agent-name 调用
-- 提供 SDK、CLI、MCP server 与沙箱、静态站点托管
+- 单一 OpenAI 兼容 API 覆盖图像/文本/视频/音频/3D/realtime/embedding
+- 社区模型发布与定价：发布者获得 75% 生成费用分成
+- 提供 SDK、CLI、playground 与托管 MCP server
+- 支持托管 agent 与自托管 agent，按 owner/agent-name 调用
 
 ## 适用场景
 
-- 在一个 API key 下调用多种生成模型构建应用
-- 将自己托管的模型发布到目录并设定价格
-- 发布托管 agent 供他人按名称调用
-- 为 coding assistant 或 MCP 客户端接入模型
+- 用一个 API key 在应用中接入多种生成式模型
+- 发布自己托管的模型到目录并设置定价
+- 构建并发布调用 Pollinations 模型的社区应用
+- 通过 MCP server 或 coding assistant 在编辑器中调用模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Pollinations.ai 提供统一的 OpenAI 兼容 API，覆盖图像、文本、视�
 ## 证据(README 行号)
 
 > L4:  Pollinations.ai is an open-source AI platform: one OpenAI-compatible API for image, text, video, audio, 3D, realtim
-> L88: Try a model hosted by another builder, or connect your own endpoint. You run the model. Pollinations handles discov
+> L53: |Community models|Bring a model you host to the catalog and set its price.|
 > L124: - `gen.pollinations.ai/` — API routing, generation, and caching.
 
 ## 星数曲线
@@ -47,13 +47,13 @@ Pollinations.ai 提供统一的 OpenAI 兼容 API，覆盖图像、文本、视�
 ```mermaid
 xychart-beta
     title "pollinations/pollinations 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 5372 --> 5398
-    line [5374, 5376, 5382, 5384, 5386, 5390, 5396, 5396]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 5372 --> 5399
+    line [5374, 5376, 5382, 5384, 5386, 5390, 5396, 5397]
 ```
 
-2026-12-16 5,374 → 2026-12-23 5,396（+22）
+2026-12-16 5,374 → 2026-12-24 5,397（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `34f096505960` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6d7fe1691a94` · [字段定义](../../DATASET.md)*

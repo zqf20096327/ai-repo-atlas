@@ -1,6 +1,6 @@
 # PlutoKeating/dsh-lark-bot
 
-⭐ 45 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 组织维护 · 中文 README
+⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 组织维护 · 中文 README
 
 **把 DeepSeek Harness 接入飞书的扫码即用桥接 bot**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PlutoKeating/dsh-lark-bot 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 44 --> 47
+    line [45, 46]
 ```
 
-2026-11-24 45 → 2026-12-23 45（+0）
+2026-11-25 45 → 2026-12-24 46（+1）
 
 
 ---

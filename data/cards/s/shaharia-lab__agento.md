@@ -1,6 +1,6 @@
 # shaharia-lab/agento
 
-⭐ 34 · Rust · MIT · 推送 2026-12-12 · [GitHub](https://github.com/shaharia-lab/agento) · [官网](https://myagento.app/) · 个人维护
+⭐ 34 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shaharia-lab/agento) · [官网](https://myagento.app/) · 个人维护
 
 **Claude Code 用户的桌面平台：会话成本分析与个人 Agent 运行**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "shaharia-lab/agento 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-24 34 → 2026-12-23 34（+0）
+2026-11-25 34 → 2026-12-24 34（+0）
 
 
 ---

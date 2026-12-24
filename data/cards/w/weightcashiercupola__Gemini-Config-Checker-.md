@@ -1,6 +1,6 @@
 # weightcashiercupola/Gemini-Config-Checker-
 
-⭐ 254 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/weightcashiercupola/Gemini-Config-Checker-) · 个人维护
+⭐ 253 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/weightcashiercupola/Gemini-Config-Checker-) · 个人维护
 
 **检测代理配置能否访问 Google AI Studio/Gemini 的跨平台工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "weightcashiercupola/Gemini-Config-Checker- 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 233 --> 491
-    line [470, 465, 452, 453, 255, 254, 254]
+    title "weightcashiercupola/Gemini-Config-Checker- 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 232 --> 486
+    line [465, 452, 453, 255, 254, 253]
 ```
 
-2026-11-24 470 → 2026-12-23 254（-216）
+2026-11-25 465 → 2026-12-24 253（-212）
 
 
 ---

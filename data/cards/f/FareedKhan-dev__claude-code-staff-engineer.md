@@ -1,6 +1,6 @@
 # FareedKhan-dev/claude-code-staff-engineer
 
-⭐ 97 · Shell · MIT · 推送 2026-04-13 · [GitHub](https://github.com/FareedKhan-dev/claude-code-staff-engineer) · [官网](https://medium.com/@fareedkhandev/building-a-senior-staff-engineer-with-sub-agent-teams-in-claude-code-771298151392) · 个人维护
+⭐ 98 · Shell · MIT · 推送 2026-04-13 · [GitHub](https://github.com/FareedKhan-dev/claude-code-staff-engineer) · [官网](https://medium.com/@fareedkhandev/building-a-senior-staff-engineer-with-sub-agent-teams-in-claude-code-771298151392) · 个人维护
 
 **教程/博文：用 Claude Code 构建带子代理团队的高级工程师代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/claude-code-staff-engineer 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 95 --> 99
+    line [96, 97, 98]
 ```
 
-2026-11-24 96 → 2026-12-23 97（+1）
+2026-11-25 96 → 2026-12-24 98（+2）
 
 
 ---

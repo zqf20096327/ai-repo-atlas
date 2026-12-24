@@ -1,6 +1,6 @@
 # helloxz/zacp
 
-⭐ 125 · Go · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/helloxz/zacp) · [官网](https://note.xiaoz.top/doc/zacp) · 个人维护 · 中文 README
+⭐ 124 · Go · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/helloxz/zacp) · [官网](https://note.xiaoz.top/doc/zacp) · 个人维护 · 中文 README
 
 **基于 ACP 协议的多 Agent Web 网关，浏览器使用 CLI Agent**
 
@@ -45,12 +45,12 @@ Zacp 是用 Go（Gin + acp-go-sdk + SQLite）与 Vue 3 构建的 Web 网关，�
 ```mermaid
 xychart-beta
     title "helloxz/zacp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    line [124, 125, 124]
 ```
 
-2026-11-24 124 → 2026-12-23 125（+1）
+2026-11-25 124 → 2026-12-24 124（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # LidiaGarrucho/MAMA-MIA
 
-⭐ 119 · Jupyter Notebook · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/LidiaGarrucho/MAMA-MIA) · [官网](https://doi.org/10.7303/syn60868042) · 组织维护
+⭐ 120 · Jupyter Notebook · NOASSERTION · 推送 2026-09-23 · [GitHub](https://github.com/LidiaGarrucho/MAMA-MIA) · [官网](https://doi.org/10.7303/syn60868042) · 组织维护
 
 **1,506 例多中心乳腺癌 DCE-MRI 公开数据集，含专家分割**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LidiaGarrucho/MAMA-MIA 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 116 --> 120
-    line [118, 117, 118, 119, 119]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 116 --> 121
+    line [118, 117, 118, 119, 120]
 ```
 
-2026-11-24 118 → 2026-12-23 119（+1）
+2026-11-25 118 → 2026-12-24 120（+2）
 
 
 ---

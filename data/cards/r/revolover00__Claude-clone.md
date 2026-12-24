@@ -1,6 +1,6 @@
 # revolover00/Claude-clone
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/revolover00/Claude-clone) · [官网](https://claude-clone.ai.studio/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/revolover00/Claude-clone) · [官网](https://claude-clone.ai.studio/) · 个人维护 · 中文 README
 
 **开发者自托管的多模型 BYOK 聊天界面，复刻 Claude.ai 体验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "revolover00/Claude-clone 星数(近 6 点)"
-    x-axis ["2026-11-08", "2026-11-14", "2026-11-21", "2026-12-09", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 3 --> 12
-    line [4, 7, 8, 10, 11, 11]
+    x-axis ["2026-11-08", "2026-11-14", "2026-11-21", "2026-12-09", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 3 --> 13
+    line [4, 7, 8, 10, 11, 12]
 ```
 
-2026-11-08 4 → 2026-12-23 11（+7）
+2026-11-08 4 → 2026-12-24 12（+8）
 
 
 ---

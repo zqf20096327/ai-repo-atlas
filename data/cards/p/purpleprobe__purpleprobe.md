@@ -1,6 +1,6 @@
 # purpleprobe/purpleprobe
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/purpleprobe/purpleprobe) · [官网](https://purplesecurity.org) · 组织维护
 
 **给安全团队的开源 LLM 驱动自主渗透测试控制台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "purpleprobe/purpleprobe 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    title "purpleprobe/purpleprobe 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 6 --> 11
-    line [7, 8, 10]
+    line [7, 8, 10, 10]
 ```
 
-2026-12-21 7 → 2026-12-23 10（+3）
+2026-12-21 7 → 2026-12-24 10（+3）
 
 
 ---

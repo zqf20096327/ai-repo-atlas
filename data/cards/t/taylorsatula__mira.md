@@ -1,6 +1,6 @@
 # taylorsatula/mira
 
-⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
+⭐ 483 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/taylorsatula/mira) · [官网](https://www.miraos.org) · 个人维护
 
 **自托管个人 AI 助手：单线程对话+自管理长期记忆实现持久性**
 
@@ -46,12 +46,12 @@ MIRA 起源于作者的食谱生成器项目，后演进为一个力求连续持
 ```mermaid
 xychart-beta
     title "taylorsatula/mira 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-04", "2026-12-24"]
     y-axis "stars" 482 --> 485
     line [483, 484, 483, 483]
 ```
 
-2026-11-24 483 → 2026-12-23 483（+0）
+2026-11-25 483 → 2026-12-24 483（+0）
 
 
 ---

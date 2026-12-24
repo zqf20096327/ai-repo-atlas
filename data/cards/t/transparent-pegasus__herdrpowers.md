@@ -1,6 +1,6 @@
 # transparent-pegasus/herdrpowers
 
-⭐ 16 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/transparent-pegasus/herdrpowers) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/transparent-pegasus/herdrpowers) · 个人维护
 
 **在 herdr 面板中运行 AI 编码代理的开发框架与技能包**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "transparent-pegasus/herdrpowers 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    title "transparent-pegasus/herdrpowers 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-23", "2026-12-24"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16]
+    line [14, 15, 16, 16]
 ```
 
-2026-11-24 14 → 2026-12-23 16（+2）
+2026-11-25 14 → 2026-12-24 16（+2）
 
 
 ---

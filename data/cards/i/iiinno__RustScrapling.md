@@ -1,6 +1,6 @@
 # iiinno/RustScrapling
 
-⭐ 138 · Rust · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/iiinno/RustScrapling) · [官网](https://iiinno.github.io/RustScrapling/) · 个人维护
+⭐ 140 · Rust · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/iiinno/RustScrapling) · [官网](https://iiinno.github.io/RustScrapling/) · 个人维护
 
 **单二进制 Rust 网页抓取与研究引擎，供人类与 AI agent 获取网页内容**
 
@@ -47,12 +47,12 @@ RustScrapling 是以 Rust 重写的 Scrapling v0.5 实现，将 38 个命令整�
 ```mermaid
 xychart-beta
     title "iiinno/RustScrapling 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 128 --> 139
-    line [129, 134, 136, 138, 138]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 128 --> 141
+    line [129, 134, 136, 138, 140]
 ```
 
-2026-12-17 129 → 2026-12-23 138（+9）
+2026-12-17 129 → 2026-12-24 140（+11）
 
 
 ---

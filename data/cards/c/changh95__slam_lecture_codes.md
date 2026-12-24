@@ -1,6 +1,6 @@
 # changh95/slam_lecture_codes
 
-⭐ 422 · C++ · 推送 2026-12-22 · [GitHub](https://github.com/changh95/slam_lecture_codes) · 个人维护
+⭐ 422 · C++ · 推送 2026-12-23 · [GitHub](https://github.com/changh95/slam_lecture_codes) · 个人维护
 
 **SLAM 系列课程的配套代码练习仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "changh95/slam_lecture_codes 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-02", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-19", "2026-12-24"]
     y-axis "stars" 418 --> 423
     line [419, 420, 421, 422, 422]
 ```
 
-2026-11-24 419 → 2026-12-23 422（+3）
+2026-11-25 419 → 2026-12-24 422（+3）
 
 
 ---

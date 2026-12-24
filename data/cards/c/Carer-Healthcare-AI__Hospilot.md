@@ -1,6 +1,6 @@
 # Carer-Healthcare-AI/Hospilot
 
-⭐ 19 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/Carer-Healthcare-AI/Hospilot) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Carer-Healthcare-AI/Hospilot) · 组织维护
 
 **医院运营的多智能体 AI 操作层，读 HIS 数据并协调执行**
 
@@ -46,13 +46,13 @@ Carer Healthcare AI 开源的医院运营智能体平台：通过 Fabric（FHIR 
 
 ```mermaid
 xychart-beta
-    title "Carer-Healthcare-AI/Hospilot 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-27", "2026-12-03", "2026-12-23"]
+    title "Carer-Healthcare-AI/Hospilot 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-24"]
     y-axis "stars" 17 --> 20
-    line [18, 19, 18, 19, 19]
+    line [19, 18, 19, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

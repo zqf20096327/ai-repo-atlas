@@ -1,6 +1,6 @@
 # Moissanite-Labs/weft
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Moissanite-Labs/weft) · [官网](https://w3ft.org) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在可检查约束内研究模型能力添加与迁移的开源研究项目**
 
@@ -11,7 +11,7 @@ Moissanite Labs 的研究仓库，研究向已训练网络添加能力或在独�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

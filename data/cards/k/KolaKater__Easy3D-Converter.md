@@ -1,6 +1,6 @@
 # KolaKater/Easy3D-Converter
 
-⭐ 3 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/KolaKater/Easy3D-Converter) · [官网](https://github.com/KolaKater/Easy3D-Converter/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把单张图片/视频转为 SBS 立体 3D 的 GPU 工具**
 
@@ -11,7 +11,7 @@ Easy3D Converter 是一个免费开源的 2D 转 SBS 立体 3D 生成工具，�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

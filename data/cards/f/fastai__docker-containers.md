@@ -1,6 +1,6 @@
 # fastai/docker-containers
 
-⭐ 182 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/fastai/docker-containers) · [官网](https://hub.docker.com/u/fastai) · 组织维护
+⭐ 183 · Shell · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/fastai/docker-containers) · [官网](https://hub.docker.com/u/fastai) · 组织维护
 
 **为 fastai 持续集成构建的 Docker 镜像集合**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "fastai/docker-containers 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-23"]
-    y-axis "stars" 181 --> 183
-    line [182, 182]
+    x-axis ["2026-12-02", "2026-12-24"]
+    y-axis "stars" 181 --> 184
+    line [182, 183]
 ```
 
-2026-12-02 182 → 2026-12-23 182（+0）
+2026-12-02 182 → 2026-12-24 183（+1）
 
 
 ---

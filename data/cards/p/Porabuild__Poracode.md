@@ -1,6 +1,6 @@
 # Porabuild/Poracode
 
-⭐ 127 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Porabuild/Poracode) · [官网](https://poracode.com) · 组织维护
+⭐ 128 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Porabuild/Poracode) · [官网](https://poracode.com) · 组织维护
 
 **多 AI 编码 agent 的统一桌面窗口：并行运行与编排**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Porabuild/Poracode 星数(近 8 点)"
-    x-axis ["2026-11-13", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-13", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 120 --> 128
-    line [121, 122, 123, 124, 125, 126, 127, 127]
+    x-axis ["2026-11-14", "2026-11-18", "2026-11-19", "2026-11-22", "2026-11-29", "2026-12-13", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 120 --> 129
+    line [121, 122, 123, 124, 125, 126, 127, 128]
 ```
 
-2026-11-13 121 → 2026-12-23 127（+6）
+2026-11-14 121 → 2026-12-24 128（+7）
 
 
 ---

@@ -41,6 +41,18 @@
 > L19: This is a skill loaded by an existing coding agent—not a standalone binary, MCP server, or background daemon. Basic
 > L25: |Agent|User-level directory|Invocation|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robbin/android-adb-control 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 104 --> 106
+    line [105, 105]
+```
+
+2026-12-23 105 → 2026-12-24 105（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `6a8db9f005d1` · [字段定义](../../DATASET.md)*

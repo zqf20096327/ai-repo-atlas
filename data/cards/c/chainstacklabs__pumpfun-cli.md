@@ -1,6 +1,6 @@
 # chainstacklabs/pumpfun-cli
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/chainstacklabs/pumpfun-cli) · 组织维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chainstacklabs/pumpfun-cli) · 组织维护
 
 **在 pump.fun/Raydium LaunchLab 交易与发币的命令行工具**
 
@@ -45,12 +45,12 @@ Chainstack Labs 维护的无状态 Solana 交易 CLI：在 pump.fun 与 letsbonk
 ```mermaid
 xychart-beta
     title "chainstacklabs/pumpfun-cli 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-24"]
     y-axis "stars" 23 --> 28
     line [24, 25, 26, 27, 27]
 ```
 
-2026-11-24 24 → 2026-12-23 27（+3）
+2026-11-25 24 → 2026-12-24 27（+3）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "davepartner/email-automation-AI-Agent-skill 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-24 5 → 2026-12-23 5（+0）
+2026-11-25 5 → 2026-12-24 5（+0）
 
 
 ---

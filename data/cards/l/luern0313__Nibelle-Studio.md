@@ -1,6 +1,6 @@
 # luern0313/Nibelle-Studio
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luern0313/Nibelle-Studio) · 个人维护 · 中文 README
+⭐ 67 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luern0313/Nibelle-Studio) · 个人维护 · 中文 README
 
 **为 AI 设计的矢量绘画引擎，让 AI 生成可编辑画稿**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "luern0313/Nibelle-Studio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 23 --> 47
-    line [25, 45]
+    title "luern0313/Nibelle-Studio 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 21 --> 71
+    line [25, 45, 67]
 ```
 
-2026-12-21 25 → 2026-12-23 45（+20）
+2026-12-21 25 → 2026-12-24 67（+42）
 
 
 ---

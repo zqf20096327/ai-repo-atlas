@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AI-Application-and-Integration-Lab/MegaRAG 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 76 --> 78
     line [77, 77]
 ```
 
-2026-11-24 77 → 2026-12-23 77（+0）
+2026-11-25 77 → 2026-12-24 77（+0）
 
 
 ---

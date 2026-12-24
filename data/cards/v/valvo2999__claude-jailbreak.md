@@ -1,6 +1,6 @@
 # valvo2999/claude-jailbreak
 
-⭐ 16 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
+⭐ 129 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/valvo2999/claude-jailbreak) · [官网](https://claude-jailbreak.space) · 个人维护
 
 **面向公众的 Claude 越狱与提示注入科普教育指南**
 
@@ -40,6 +40,18 @@
 > L32: Claude Jailbreak is an educational project. It explains what these risks are,
 > L15: ## What is an AI jailbreak?
 > L137: Claude Jailbreak is an independent educational project. It is not affiliated
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "valvo2999/claude-jailbreak 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 5 --> 140
+    line [16, 129]
+```
+
+2026-12-23 16 → 2026-12-24 129（+113）
 
 
 ---

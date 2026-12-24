@@ -1,6 +1,6 @@
 # transcriptionstream/transcriptionstream
 
-⭐ 950 · Python · GPL-3.0 · 推送 2026-01-18 · [GitHub](https://github.com/transcriptionstream/transcriptionstream) · 组织维护
+⭐ 949 · Python · GPL-3.0 · 推送 2026-01-18 · [GitHub](https://github.com/transcriptionstream/transcriptionstream) · 组织维护
 
 **自托管离线转写与说话人分离服务，含 LLM 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "transcriptionstream/transcriptionstream 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 949 --> 952
-    line [950, 951, 950, 950]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 948 --> 952
+    line [950, 951, 950, 949]
 ```
 
-2026-11-24 950 → 2026-12-23 950（+0）
+2026-11-25 950 → 2026-12-24 949（-1）
 
 
 ---

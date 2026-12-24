@@ -1,6 +1,6 @@
 # hora-search/hora
 
-⭐ 2,653 · Rust · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/hora-search/hora) · [官网](http://horasearch.com/) · 组织维护
+⭐ 2,654 · Rust · Apache-2.0 · 推送 2026-02-17 · [GitHub](https://github.com/hora-search/hora) · [官网](http://horasearch.com/) · 组织维护
 
 **Rust 编写的近似最近邻搜索（ANN）算法库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hora-search/hora 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-24"]
     y-axis "stars" 2652 --> 2656
-    line [2655, 2654, 2653, 2653]
+    line [2655, 2654, 2653, 2654]
 ```
 
-2026-11-24 2,655 → 2026-12-23 2,653（-2）
+2026-11-25 2,655 → 2026-12-24 2,654（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # weijt606/deepdive
 
-⭐ 3 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
+⭐ 3 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
 
 **让 DeepSeek 模型按自然语言指令操作 Mac 的开源桌面应用**
 
@@ -40,6 +40,18 @@
 > L17: DeepDive is an open-source Mac app that operates your computer for you. Type a task in plain language, and it reads
 > L100: 1. DeepDive reads the frontmost window through the macOS Accessibility API and turns it into a numbered list, such
 > L101: 2. It sends that list and your task to the model, which replies with tool calls such as "click 12", "type text" or
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weijt606/deepdive 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

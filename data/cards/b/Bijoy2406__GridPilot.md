@@ -1,6 +1,6 @@
 # Bijoy2406/GridPilot
 
-⭐ 3 · TypeScript · 推送 2026-12-13 · [GitHub](https://github.com/Bijoy2406/GridPilot) · [官网](https://gridpilot.xven.app) · 组织维护
+⭐ 3 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Bijoy2406/GridPilot) · [官网](https://gridpilot.xven.app) · 组织维护
 
 **多智能体工厂能源调度原型：优化器决策，LLM 解释**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bijoy2406/GridPilot 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-24 3 → 2026-12-23 3（+0）
+2026-11-25 3 → 2026-12-24 3（+0）
 
 
 ---

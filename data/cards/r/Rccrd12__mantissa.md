@@ -1,6 +1,6 @@
 # Rccrd12/mantissa
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Rccrd12/mantissa) · 个人维护
 
 **让小显存 GPU 笔记本本地运行大型 MoE 模型的推理服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rccrd12/mantissa 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-23"]
+    title "Rccrd12/mantissa 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 6
-    line [4, 5, 4]
+    line [4, 5, 4, 4]
 ```
 
-2026-12-18 4 → 2026-12-23 4（+0）
+2026-12-18 4 → 2026-12-24 4（+0）
 
 
 ---

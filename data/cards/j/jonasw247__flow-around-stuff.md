@@ -1,6 +1,6 @@
 # jonasw247/flow-around-stuff
 
-⭐ 11 · Python · CC-BY-4.0 · 推送 2026-11-16 · [GitHub](https://github.com/jonasw247/flow-around-stuff) · [官网](https://flow-around-stuff.com) · 个人维护
+⭐ 11 · Python · CC-BY-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/jonasw247/flow-around-stuff) · [官网](https://flow-around-stuff.com) · 个人维护
 
 **从 3D 表面网格快速预测物体周围气流的推理模型**
 
@@ -45,12 +45,12 @@ fas 模型接收任意三维物体的表面网格，预测定常不可压缩流�
 ```mermaid
 xychart-beta
     title "jonasw247/flow-around-stuff 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

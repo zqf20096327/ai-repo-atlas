@@ -1,6 +1,6 @@
 # AdilShamim8/RAG-Roadmap-with-Notes-and-Projects
 
-⭐ 13 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AdilShamim8/RAG-Roadmap-with-Notes-and-Projects) · 个人维护
 
 **面向工程师的 RAG 端到端学习路线：从文档处理到 Agentic RAG 与生产部署**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/RAG-Roadmap-with-Notes-and-Projects 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

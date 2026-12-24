@@ -1,6 +1,6 @@
 # illien-dev/sharur
 
-⭐ 12 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/illien-dev/sharur) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/illien-dev/sharur) · 个人维护
 
 **为 Claude Code 提供极简输出的单文件 output style，降低 token 与成本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "illien-dev/sharur 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-02 11 → 2026-12-23 12（+1）
+2026-12-02 11 → 2026-12-24 12（+1）
 
 
 ---

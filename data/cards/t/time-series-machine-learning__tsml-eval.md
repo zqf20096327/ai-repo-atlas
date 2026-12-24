@@ -1,6 +1,6 @@
 # time-series-machine-learning/tsml-eval
 
-⭐ 62 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/time-series-machine-learning/tsml-eval) · [官网](https://tsml-eval.readthedocs.io/) · 组织维护
+⭐ 62 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/time-series-machine-learning/tsml-eval) · [官网](https://tsml-eval.readthedocs.io/) · 组织维护
 
 **时间序列机器学习算法的评测与基准测试工具库**
 
@@ -42,13 +42,13 @@ tsml-eval 提供面向时间序列机器学习算法的基准测试与评测工�
 
 ```mermaid
 xychart-beta
-    title "time-series-machine-learning/tsml-eval 星数(近 3 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-12-23"]
-    y-axis "stars" 60 --> 63
-    line [61, 62, 62]
+    title "time-series-machine-learning/tsml-eval 星数(近 2 点)"
+    x-axis ["2026-11-23", "2026-12-24"]
+    y-axis "stars" 61 --> 63
+    line [62, 62]
 ```
 
-2026-11-22 61 → 2026-12-23 62（+1）
+2026-11-23 62 → 2026-12-24 62（+0）
 
 
 ---

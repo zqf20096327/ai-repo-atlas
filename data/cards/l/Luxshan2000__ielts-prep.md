@@ -1,6 +1,6 @@
 # Luxshan2000/ielts-prep
 
-⭐ 25 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Luxshan2000/ielts-prep) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/Luxshan2000/ielts-prep) · 个人维护
 
 **离线优先的雅思备考桌面应用，含 AI 口语考官与评分**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Luxshan2000/ielts-prep 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 24, 25, 25]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 20 --> 28
+    line [21, 22, 24, 25, 27]
 ```
 
-2026-11-24 21 → 2026-12-23 25（+4）
+2026-11-25 21 → 2026-12-24 27（+6）
 
 
 ---

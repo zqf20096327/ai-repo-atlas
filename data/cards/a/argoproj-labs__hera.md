@@ -1,6 +1,6 @@
 # argoproj-labs/hera
 
-⭐ 956 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/argoproj-labs/hera) · [官网](https://hera.rtfd.io) · 组织维护
+⭐ 956 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/argoproj-labs/hera) · [官网](https://hera.rtfd.io) · 组织维护
 
 **在 Python 中构建与提交 Argo Workflows 的原生 SDK**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "argoproj-labs/hera 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-19", "2026-12-24"]
     y-axis "stars" 950 --> 957
     line [951, 952, 954, 953, 954, 955, 956, 956]
 ```
 
-2026-11-24 951 → 2026-12-23 956（+5）
+2026-11-25 951 → 2026-12-24 956（+5）
 
 
 ---

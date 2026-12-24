@@ -1,6 +1,6 @@
 # notque/vexjoy-agent
 
-⭐ 457 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
+⭐ 457 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/notque/vexjoy-agent) · [官网](https://vexjoy.com) · 个人维护
 
 **为 Claude Code 等 AI 编码 CLI 提供技能路由、流程管控与安全门禁的工具包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "notque/vexjoy-agent 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-24"]
     y-axis "stars" 450 --> 458
     line [451, 452, 453, 454, 455, 457, 457]
 ```
 
-2026-11-24 451 → 2026-12-23 457（+6）
+2026-11-25 451 → 2026-12-24 457（+6）
 
 
 ---

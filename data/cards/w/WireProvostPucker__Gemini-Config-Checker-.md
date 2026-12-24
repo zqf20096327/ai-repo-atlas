@@ -1,6 +1,6 @@
 # WireProvostPucker/Gemini-Config-Checker-
 
-⭐ 253 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WireProvostPucker/Gemini-Config-Checker-) · 个人维护
+⭐ 252 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WireProvostPucker/Gemini-Config-Checker-) · 个人维护
 
 **扫描代理配置能否进入 Google AI Studio 与 Gemini 的检测工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "WireProvostPucker/Gemini-Config-Checker- 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 231 --> 490
-    line [469, 464, 451, 253, 252, 253, 253]
+    title "WireProvostPucker/Gemini-Config-Checker- 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 231 --> 485
+    line [464, 451, 253, 252, 253, 252]
 ```
 
-2026-11-24 469 → 2026-12-23 253（-216）
+2026-11-25 464 → 2026-12-24 252（-212）
 
 
 ---

@@ -1,6 +1,6 @@
 # loperdev/wingsuit
 
-⭐ 563 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
+⭐ 571 · Swift · MIT · 推送 2026-12-17 · [GitHub](https://github.com/loperdev/wingsuit) · [官网](https://www.fyltre.ai) · 组织维护
 
 **Mac 语音控制 AI agent，开源替代 OpenAI Skydive**
 
@@ -40,6 +40,18 @@
 > L6: An AI agent that uses your Mac for you when you ask out loud.
 > L86: - **Longer jobs get a "Wilco".** Wingsuit reads the app's real buttons and fields through macOS Accessibility, plan
 > L125: |**Claude** (default: Haiku 5.5)|Anthropic|Yes, the most|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "loperdev/wingsuit 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 562 --> 572
+    line [563, 571]
+```
+
+2026-12-23 563 → 2026-12-24 571（+8）
 
 
 ---

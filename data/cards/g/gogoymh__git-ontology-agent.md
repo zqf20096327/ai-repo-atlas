@@ -1,6 +1,6 @@
 # gogoymh/git-ontology-agent
 
-⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/gogoymh/git-ontology-agent) · [官网](https://goyodrive.com/) · 个人维护
 
 **以 git 分支与本体管理 agent 任务的中断请求与合并**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gogoymh/git-ontology-agent 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 22 --> 41
-    line [23, 31, 34, 35, 36, 37, 38, 39, 40, 40]
+    title "gogoymh/git-ontology-agent 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 30 --> 42
+    line [31, 34, 35, 36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-24 23 → 2026-12-23 40（+17）
+2026-11-25 31 → 2026-12-24 41（+10）
 
 
 ---

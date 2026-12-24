@@ -1,6 +1,6 @@
 # HuckleR2003/PC_Workman_HCK
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
+⭐ 77 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/HuckleR2003/PC_Workman_HCK) · [官网](https://pcworkman.dev) · 个人维护
 
 **学习你电脑正常基线的 Windows 监控工具，离线解释为何变慢**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HuckleR2003/PC_Workman_HCK 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-16", "2026-12-24"]
     y-axis "stars" 74 --> 78
     line [75, 76, 77, 77]
 ```
 
-2026-11-24 75 → 2026-12-23 77（+2）
+2026-11-25 75 → 2026-12-24 77（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # pgg3/delta-softmax
 
-⭐ 8 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/pgg3/delta-softmax) · [官网](https://papers.guo-ping.com/delta-softmax/) · 个人维护 · 中文 README
+⭐ 8 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/pgg3/delta-softmax) · [官网](https://papers.guo-ping.com/delta-softmax/) · 个人维护 · 中文 README
 
 **面向研究者的 Delta-Softmax 注意力机制实现：键选择性擦除与常数内存 KV 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pgg3/delta-softmax 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-21 8 → 2026-12-23 8（+0）
+2026-12-21 8 → 2026-12-24 8（+0）
 
 
 ---

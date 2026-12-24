@@ -1,6 +1,6 @@
 # DocZbs/ShallowTraining
 
-⭐ 4 · Python · 推送 2026-12-19 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
+⭐ 4 · Python · 推送 2026-12-23 · [GitHub](https://github.com/DocZbs/ShallowTraining) · [官网](https://doczbs.github.io/ShallowTraining/) · 组织维护
 
 **复现 Looped 模型浅层奖励微调研究的训练评测代码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DocZbs/ShallowTraining 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-13 3 → 2026-12-23 4（+1）
+2026-12-13 3 → 2026-12-24 4（+1）
 
 
 ---

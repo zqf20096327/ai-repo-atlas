@@ -1,6 +1,6 @@
 # weaviate/t2v-transformers-models
 
-⭐ 63 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/t2v-transformers-models) · 组织维护
+⭐ 62 · Python · BSD-3-Clause · 推送 2026-12-07 · [GitHub](https://github.com/weaviate/t2v-transformers-models) · 组织维护
 
 **Weaviate 文本向量化模块的模型推理容器镜像集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "weaviate/t2v-transformers-models 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 61 --> 64
+    line [63, 62]
 ```
 
-2026-11-24 63 → 2026-12-23 63（+0）
+2026-11-25 63 → 2026-12-24 62（-1）
 
 
 ---

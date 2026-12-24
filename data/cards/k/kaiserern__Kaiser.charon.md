@@ -1,6 +1,6 @@
 # kaiserern/Kaiser.charon
 
-⭐ 83 · JavaScript · 推送 2026-10-25 · [GitHub](https://github.com/kaiserern/Kaiser.charon) · 个人维护
+⭐ 84 · JavaScript · 推送 2026-10-25 · [GitHub](https://github.com/kaiserern/Kaiser.charon) · 个人维护
 
 **Solana pump.fun 交易机器人：Telegram 筛选代币并经 Jupiter 执行**
 
@@ -45,12 +45,12 @@ yunus-0x/charon 的 fork，Node.js 编写的 Telegram 交易机器人：从 Sign
 ```mermaid
 xychart-beta
     title "kaiserern/Kaiser.charon 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 78 --> 84
-    line [79, 80, 81, 82, 83, 83]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 78 --> 85
+    line [79, 80, 81, 82, 83, 84]
 ```
 
-2026-11-24 79 → 2026-12-23 83（+4）
+2026-11-25 79 → 2026-12-24 84（+5）
 
 
 ---

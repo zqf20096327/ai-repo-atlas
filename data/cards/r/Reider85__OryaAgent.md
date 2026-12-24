@@ -1,6 +1,6 @@
 # Reider85/OryaAgent
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Reider85/OryaAgent) · [官网](https://reider85.github.io/OryaAgent/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Reider85/OryaAgent) · [官网](https://reider85.github.io/OryaAgent/) · 组织维护
 
 **自托管 Python 编码 agent：带长期记忆与 Web UI**
 
@@ -40,6 +40,18 @@
 > L3: **Self-hosted AI coding agent with long-term memory, a web UI and 30+ LLM providers.**
 > L21: - 🤖 **A real agent loop** — LangGraph state machine with streaming SSE output, automatic failure recovery and an in
 > L24: - 🖥️ **Web UI out of the box** — Chainlit chat with session management, provider/model pickers, approve/deny dialog
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Reider85/OryaAgent 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-23 13 → 2026-12-24 13（+0）
 
 
 ---

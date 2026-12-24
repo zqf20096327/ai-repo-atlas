@@ -40,6 +40,18 @@
 > L9: SimpleKorean은 LLM이 기술 문서와 채팅 답변을 쉬운 한국어로 쓰게 하는 에이전트 스킬입니다. 항공 정비 매뉴얼에 쓰는 통제 영어(controlled English, 쓸 단어와 문법을 정해 둔 영어
 > L11: Agent Skills 표준을 읽는 에이전트에서 동작합니다. Claude Code, Cursor, Codex, Gemini CLI, OpenCode가 그 예입니다.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "say8425/SimpleKorean 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-23 11 → 2026-12-24 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cf90314eb2d7` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # taoq-ai/ziran
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/taoq-ai/ziran) · [官网](https://taoq-ai.github.io/ziran/) · 组织维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/taoq-ai/ziran) · [官网](https://taoq-ai.github.io/ziran/) · 组织维护
 
 **AI agent 安全测试工具：图式工具链漏洞发现与多阶段攻击验证**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "taoq-ai/ziran 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-12", "2026-12-23"]
+    title "taoq-ai/ziran 星数(近 4 点)"
+    x-axis ["2026-11-24", "2026-12-12", "2026-12-23", "2026-12-24"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-23 12 → 2026-12-23 14（+2）
+2026-11-24 12 → 2026-12-24 14（+2）
 
 
 ---

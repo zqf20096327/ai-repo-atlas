@@ -1,6 +1,6 @@
 # croutoncreations/redline
 
-⭐ 33 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 组织维护
+⭐ 33 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/croutoncreations/redline) · [官网](https://croutonhq.com/redline) · 组织维护
 
 **调度器：在订阅配额过期前排队并执行 coding agent 任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "croutoncreations/redline 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-05", "2026-12-13", "2026-12-24"]
     y-axis "stars" 29 --> 34
     line [30, 31, 32, 33, 33]
 ```
 
-2026-11-24 30 → 2026-12-23 33（+3）
+2026-11-25 30 → 2026-12-24 33（+3）
 
 
 ---

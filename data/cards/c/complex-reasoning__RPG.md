@@ -45,13 +45,13 @@ ICLR 2026 论文 "On the Design of KL-Regularized Policy Gradient Algorithms for
 
 ```mermaid
 xychart-beta
-    title "complex-reasoning/RPG 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "complex-reasoning/RPG 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 77 --> 80
-    line [78, 79]
+    line [78, 79, 79]
 ```
 
-2026-11-24 78 → 2026-12-23 79（+1）
+2026-11-25 78 → 2026-12-24 79（+1）
 
 
 ---

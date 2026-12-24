@@ -1,6 +1,6 @@
 # automataIA/graphrag-rs
 
-⭐ 545 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
+⭐ 547 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/automataIA/graphrag-rs) · [官网](https://automataia.github.io/graphrag-rs/) · 个人维护
 
 **给开发者用的 Rust 版 GraphRAG 工具包：文档建图检索问答**
 
@@ -45,13 +45,13 @@ Rust 编写的 GraphRAG 工具包，从文档构建知识图谱并支持自然�
 
 ```mermaid
 xychart-beta
-    title "automataIA/graphrag-rs 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-09", "2026-12-14", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 539 --> 546
-    line [541, 540, 542, 543, 544, 545, 545]
+    title "automataIA/graphrag-rs 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-09", "2026-12-14", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 539 --> 548
+    line [540, 542, 543, 544, 545, 547]
 ```
 
-2026-11-24 541 → 2026-12-23 545（+4）
+2026-11-25 540 → 2026-12-24 547（+7）
 
 
 ---

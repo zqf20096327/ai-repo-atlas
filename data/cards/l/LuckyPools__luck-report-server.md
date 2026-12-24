@@ -1,6 +1,6 @@
 # LuckyPools/luck-report-server
 
-⭐ 22 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/LuckyPools/luck-report-server) · 组织维护 · 中文 README
+⭐ 21 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/LuckyPools/luck-report-server) · 组织维护 · 中文 README
 
 **内置 AI 助手的开源中国式报表引擎，自然语言制表答疑**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LuckyPools/luck-report-server 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-15", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 18, 19, 20, 21, 22]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-15", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 15 --> 23
+    line [16, 18, 19, 20, 21, 22, 21]
 ```
 
-2026-11-24 15 → 2026-12-23 22（+7）
+2026-11-25 16 → 2026-12-24 21（+5）
 
 
 ---

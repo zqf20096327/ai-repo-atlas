@@ -1,6 +1,6 @@
 # TreeX-xx/JanusX
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/TreeX-xx/JanusX) · [官网](https://treex-xx.github.io/JanusX/) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TreeX-xx/JanusX) · [官网](https://treex-xx.github.io/JanusX/) · 个人维护 · 中文 README
 
 **AI 编程桌面工作区：集中管理项目、终端与 AI 助手会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TreeX-xx/JanusX 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 7 --> 13
     line [8, 12, 12]
 ```
 
-2026-11-24 8 → 2026-12-23 12（+4）
+2026-11-25 8 → 2026-12-24 12（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # b7s/whisper-php
 
-⭐ 23 · PHP · MIT · 推送 2026-07-03 · [GitHub](https://github.com/b7s/whisper-php) · 个人维护
+⭐ 24 · PHP · MIT · 推送 2026-07-03 · [GitHub](https://github.com/b7s/whisper-php) · 个人维护
 
 **PHP 库：在 PHP 应用中本地运行 Whisper.cpp 做语音转文字**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "b7s/whisper-php 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 22 --> 25
+    line [23, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 23（+0）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

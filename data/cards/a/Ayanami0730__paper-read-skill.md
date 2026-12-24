@@ -1,6 +1,6 @@
 # Ayanami0730/paper-read-skill
 
-⭐ 19 · 推送 2026-07-02 · [GitHub](https://github.com/Ayanami0730/paper-read-skill) · 个人维护 · 中文 README
+⭐ 20 · 推送 2026-07-02 · [GitHub](https://github.com/Ayanami0730/paper-read-skill) · 个人维护 · 中文 README
 
 **供 AI Agent 深度阅读论文与博客的 prompt 技能集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ayanami0730/paper-read-skill 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-24 17 → 2026-12-23 19（+2）
+2026-11-25 17 → 2026-12-24 20（+3）
 
 
 ---

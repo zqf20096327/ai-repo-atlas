@@ -1,6 +1,6 @@
 # bagidea/bagidea-office
 
-⭐ 270 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bagidea/bagidea-office) · [官网](https://bagidea.github.io/bagidea-office/) · 组织维护 · 中文 README
+⭐ 269 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/bagidea/bagidea-office) · [官网](https://bagidea.github.io/bagidea-office/) · 组织维护 · 中文 README
 
 **把 Claude Code 团队变成桌面壁纸上的 2.5D AI 办公室**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bagidea/bagidea-office 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-20", "2026-12-24"]
     y-axis "stars" 263 --> 271
-    line [264, 265, 267, 268, 269, 270, 270]
+    line [264, 265, 267, 268, 269, 270, 269]
 ```
 
-2026-11-24 264 → 2026-12-23 270（+6）
+2026-11-25 264 → 2026-12-24 269（+5）
 
 
 ---

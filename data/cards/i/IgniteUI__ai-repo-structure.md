@@ -1,6 +1,6 @@
 # IgniteUI/ai-repo-structure
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/IgniteUI/ai-repo-structure) · [官网](https://igniteui.github.io/ai-repo-structure/) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/IgniteUI/ai-repo-structure) · [官网](https://igniteui.github.io/ai-repo-structure/) · 组织维护
 
 **面向开发者的 AI-ready 仓库结构指南与模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "IgniteUI/ai-repo-structure 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-24 13 → 2026-12-23 14（+1）
+2026-11-25 13 → 2026-12-24 15（+2）
 
 
 ---

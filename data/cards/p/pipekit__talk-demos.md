@@ -1,6 +1,6 @@
 # pipekit/talk-demos
 
-⭐ 29 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pipekit/talk-demos) · [官网](https://pipekit.io) · 组织维护
+⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-07 · [GitHub](https://github.com/pipekit/talk-demos) · [官网](https://pipekit.io) · 组织维护
 
 **Pipekit 的会议演讲演示代码与文档合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "pipekit/talk-demos 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 28 --> 30
-    line [29, 29]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 28 --> 31
+    line [29, 30]
 ```
 
-2026-11-24 29 → 2026-12-23 29（+0）
+2026-11-25 29 → 2026-12-24 30（+1）
 
 
 ---

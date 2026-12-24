@@ -1,6 +1,6 @@
 # LottoLottoLotto/endpointmaxxing
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/LottoLottoLotto/endpointmaxxing) · [官网](https://localmaxxing.com) · 个人维护
 
 **统一 CLI 与网关，一站式启动本地推理引擎并暴露单一端点**
 
@@ -47,12 +47,12 @@ emx 是一个 Go 编写的命令行工具，为多种本地推理引擎（llama.
 ```mermaid
 xychart-beta
     title "LottoLottoLotto/endpointmaxxing 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 11 --> 20
-    line [12, 15, 16, 17, 19, 19]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 11 --> 21
+    line [12, 15, 16, 17, 19, 20]
 ```
 
-2026-11-29 12 → 2026-12-23 19（+7）
+2026-11-29 12 → 2026-12-24 20（+8）
 
 
 ---

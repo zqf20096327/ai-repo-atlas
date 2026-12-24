@@ -41,6 +41,18 @@ NeurIPS 2023 Datasets and Benchmarks Track 论文的官方仓库：利用 SAM �
 > L65: # Usage
 > L111: Di Wang's original code and documentation are licensed under MITNC-1.0. The research-only restriction remains in p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ViTAE-Transformer/SAMRS 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 382 --> 384
+    line [383, 383]
+```
+
+2026-12-23 383 → 2026-12-24 383（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `507b7bf2593e` · [字段定义](../../DATASET.md)*

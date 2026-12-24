@@ -1,6 +1,6 @@
 # Center-for-Applied-AI/delm
 
-⭐ 14 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/Center-for-Applied-AI/delm) · [官网](https://center-for-applied-ai.github.io/delm/) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Center-for-Applied-AI/delm) · [官网](https://center-for-applied-ai.github.io/delm/) · 组织维护
 
 **用 LLM 从非结构化文本抽取结构化数据的 Python 工具包**
 
@@ -47,12 +47,12 @@ DELM 是 Python 工具包，构建加载→分块→打分过滤→LLM 抽取→
 ```mermaid
 xychart-beta
     title "Center-for-Applied-AI/delm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 14（+0）
 
 
 ---

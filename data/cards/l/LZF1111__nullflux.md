@@ -1,6 +1,6 @@
 # LZF1111/nullflux
 
-⭐ 40 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/LZF1111/nullflux) · [官网](https://lzf1111.github.io/nullflux/) · 个人维护 · 中文 README
+⭐ 41 · JavaScript · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/LZF1111/nullflux) · [官网](https://lzf1111.github.io/nullflux/) · 个人维护 · 中文 README
 
 **面向多相流仿真的 CFD 智能体工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LZF1111/nullflux 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-24 39 → 2026-12-23 40（+1）
+2026-11-25 39 → 2026-12-24 41（+2）
 
 
 ---

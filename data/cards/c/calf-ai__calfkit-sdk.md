@@ -1,6 +1,6 @@
 # calf-ai/calfkit-sdk
 
-⭐ 148 · JavaScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/calf-ai/calfkit-sdk) · 组织维护
+⭐ 149 · JavaScript · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/calf-ai/calfkit-sdk) · 组织维护
 
 **构建分布式事件驱动多 agent 系统的 Python SDK**
 
@@ -46,12 +46,12 @@ Calfkit 提供一个 Python SDK，用于构建多 agent 系统：各 agent 作�
 ```mermaid
 xychart-beta
     title "calf-ai/calfkit-sdk 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-06", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-06", "2026-12-22", "2026-12-24"]
     y-axis "stars" 147 --> 150
-    line [149, 148, 149, 148, 148]
+    line [149, 148, 149, 148, 149]
 ```
 
-2026-11-24 149 → 2026-12-23 148（-1）
+2026-11-25 149 → 2026-12-24 149（+0）
 
 
 ---

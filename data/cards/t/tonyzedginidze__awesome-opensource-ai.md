@@ -1,10 +1,10 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,136 · Python · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
+⭐ 5,142 · Python · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 个人维护
 
-**开源 AI 项目精选清单：帮 AI 开发者快速找到可用资源**
+**开源 AI 项目精选清单：帮构建者找到模型、工具与基础设施**
 
-一个按类别组织的开源 AI 项目聚合清单，收录深度学习框架、高性能计算库、多语言（Rust/Julia）ML 框架、NLP 与 Transformers 工具、数据处理与存储组件等，覆盖模型、库、基础设施、工具、数据集与学习资源。条目附一句功能描述、许可证类型与 star 链接，软件项目需满足许可证、公开可得性、采用度与可用性等收录要求，每日更新。README 不含本产品的安装或运行说明。
+一份按类别组织的开源 AI 项目目录，面向使用 AI 进行构建的开发者。条目覆盖深度学习框架、高性能计算库、多语言（Rust/Julia）ML 框架、NLP 与 Transformers、数据处理与存储等类别，每条附许可证与功能简述。收录标准涵盖许可证、公开可得性、采用度与可用性，目标是让读者无需翻找目录堆即可定位模型、库、工具、基础设施、数据集与学习资源，列表持续更新。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按框架、计算库、NLP、数据处理等章节组织的分类清单
-- 条目附许可证类型与 GitHub star 信息
-- 声明每日更新并设有收录资格要求
+- 按框架、计算库、NLP、数据处理等类别组织的策展清单
+- 收录条目有许可证、公开性、采用度与可用性的准入要求
+- 覆盖 PyTorch/JAX/Rust/Julia 等多生态条目并标注许可证
 
 ## 适用场景
 
-- 为搭建 AI 项目寻找合适的开源框架或工具库
-- 按许可证类型筛选可商用的开源 AI 组件
-- 跟踪开源 AI 生态中的模型库与基础设施项目
+- 为 ML 项目选型时查找对应类别的开源库
+- 了解开源 AI 基础设施与工具生态的构成
+- 按许可证（Apache/MIT 等）筛选可用项目
 
 ## 场景标签
 
@@ -38,20 +38,20 @@
 
 > L19: Awesome Open Source AI is a curated list of open-source projects for people building with AI.
 > L21: The goal is to help readers find useful models, libraries, tools, infrastructure, datasets, and learning resources 
-> L25: Good entries should have a clear reason to exist. They should help people build, study, run, evaluate, or understan
+> L27: ## 1. Core Frameworks & Libraries
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "tonyzedginidze/awesome-opensource-ai 星数(近 16 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 5091 --> 5140
-    line [5095, 5100, 5104, 5107, 5113, 5115, 5116, 5117, 5118, 5120, 5123, 5125, 5127, 5130, 5134, 5136]
+    title "tonyzedginidze/awesome-opensource-ai 星数(近 17 点)"
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 5091 --> 5146
+    line [5095, 5100, 5104, 5107, 5113, 5115, 5116, 5117, 5118, 5120, 5123, 5125, 5127, 5130, 5134, 5136, 5142]
 ```
 
-2026-12-05 5,095 → 2026-12-23 5,136（+41）
+2026-12-05 5,095 → 2026-12-24 5,142（+47）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fd7f0a2e3ed2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0469f748bbab` · [字段定义](../../DATASET.md)*

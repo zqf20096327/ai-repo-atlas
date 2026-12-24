@@ -1,6 +1,6 @@
 # oddbit/shrtnr
 
-⭐ 34 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/oddbit/shrtnr) · [官网](https://oddbit.id/en/projects/shrtnr) · 组织维护
 
 **自托管短链接服务：REST API、类型化 SDK 与 MCP server**
 
@@ -47,12 +47,12 @@ shrtnr 是一个部署在 Cloudflare Workers 与 D1 上的自托管 URL 短链�
 ```mermaid
 xychart-beta
     title "oddbit/shrtnr 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 35, 34, 34]
+    line [33, 34, 35, 34, 35]
 ```
 
-2026-11-24 33 → 2026-12-23 34（+1）
+2026-11-25 33 → 2026-12-24 35（+2）
 
 
 ---

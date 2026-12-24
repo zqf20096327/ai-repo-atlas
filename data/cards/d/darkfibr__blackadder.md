@@ -1,6 +1,6 @@
 # darkfibr/blackadder
 
-⭐ 41 · C++ · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
+⭐ 41 · C++ · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/darkfibr/blackadder) · 个人维护
 
 **面向 AMD RDNA2/Mesa RADV 的裸机 C++17 Vulkan LLM 推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "darkfibr/blackadder 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    title "darkfibr/blackadder 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 23 --> 42
-    line [24, 39, 41]
+    line [24, 39, 41, 41]
 ```
 
-2026-12-21 24 → 2026-12-23 41（+17）
+2026-12-21 24 → 2026-12-24 41（+17）
 
 
 ---

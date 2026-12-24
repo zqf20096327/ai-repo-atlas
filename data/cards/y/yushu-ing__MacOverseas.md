@@ -1,6 +1,6 @@
 # yushu-ing/MacOverseas
 
-⭐ 1,362 · Swift · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 组织维护 · 中文 README
+⭐ 1,437 · Swift · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/yushu-ing/MacOverseas) · [官网](https://yushu-ing.github.io/MacOverseas/) · 组织维护 · 中文 README
 
 **给国行/海外 Mac 用户解锁 Apple 智能与 Siri 大模型桥接的工具**
 
@@ -41,6 +41,18 @@
 > L7: **原生 macOS 跨区 Apple 生态体检与解锁启动台。**
 > L8:  Native macOS unlock tool to diagnose &amp; **unlock** Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge,
 > L67: |**Siri 使用任何模型**|**仅 Apple Silicon** + **macOS 27.3+ 国区千问轨**|免关 SIP 本地桥接，将 macOS 27.3+ 国区千问扩展接入 **Claude / DeepSeek
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yushu-ing/MacOverseas 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 1355 --> 1444
+    line [1362, 1437]
+```
+
+2026-12-23 1,362 → 2026-12-24 1,437（+75）
 
 
 ---

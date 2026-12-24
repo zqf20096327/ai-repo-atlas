@@ -1,6 +1,6 @@
 # georgeguimaraes/arcana-adept
 
-⭐ 19 · Elixir · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/georgeguimaraes/arcana-adept) · 个人维护
+⭐ 20 · Elixir · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/georgeguimaraes/arcana-adept) · 个人维护
 
 **演示 Arcana RAG 工具包的 Phoenix 示例应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "georgeguimaraes/arcana-adept 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 20（+1）
 
 
 ---

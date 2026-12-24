@@ -1,6 +1,6 @@
 # tia-forge/awesome-plc-ai
 
-⭐ 24 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/tia-forge/awesome-plc-ai) · 组织维护 · 中文 README
+⭐ 25 · Shell · CC0-1.0 · 推送 2026-11-19 · [GitHub](https://github.com/tia-forge/awesome-plc-ai) · 组织维护 · 中文 README
 
 **面向 PLC 工程师的 AI 工具/MCP 网关策展清单**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "tia-forge/awesome-plc-ai 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 15 --> 25
-    line [16, 17, 18, 19, 20, 21, 23, 24]
+    title "tia-forge/awesome-plc-ai 星数(近 9 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-05", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 15 --> 26
+    line [16, 17, 18, 19, 20, 21, 23, 24, 25]
 ```
 
-2026-11-24 16 → 2026-12-23 24（+8）
+2026-11-25 16 → 2026-12-24 25（+9）
 
 
 ---

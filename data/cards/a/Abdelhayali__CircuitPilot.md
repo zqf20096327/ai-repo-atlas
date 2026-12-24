@@ -1,6 +1,6 @@
 # Abdelhayali/CircuitPilot
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
+⭐ 19 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
 
 **AI 辅助的电路原理图、PCB 布线与芯片设计编辑器**
 
@@ -47,12 +47,12 @@ CircuitPilot 是一个 AI 辅助的原理图与 PCB 编辑器：可用自然语�
 ```mermaid
 xychart-beta
     title "Abdelhayali/CircuitPilot 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-17", "2026-11-22", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-15", "2026-12-19", "2026-12-24"]
     y-axis "stars" 3 --> 21
-    line [4, 5, 12, 15, 16, 18, 19, 20, 20]
+    line [4, 5, 12, 15, 16, 18, 19, 20, 19]
 ```
 
-2026-11-16 4 → 2026-12-23 20（+16）
+2026-11-17 4 → 2026-12-24 19（+15）
 
 
 ---

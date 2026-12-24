@@ -1,6 +1,6 @@
 # notgamermx/OmniDev
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/notgamermx/OmniDev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者的本地 AI 辅助开发工作台（桌面/网页/CLI）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

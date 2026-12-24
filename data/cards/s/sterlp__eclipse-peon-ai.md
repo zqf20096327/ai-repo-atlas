@@ -1,6 +1,6 @@
 # sterlp/eclipse-peon-ai
 
-⭐ 33 · Java · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
+⭐ 33 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/sterlp/eclipse-peon-ai) · [官网](https://peon-ai-4e.sterl.org/) · 个人维护
 
 **Eclipse IDE 内置 LLM 助手插件，支持离线本地模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sterlp/eclipse-peon-ai 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-24 33 → 2026-12-23 33（+0）
+2026-11-25 33 → 2026-12-24 33（+0）
 
 
 ---

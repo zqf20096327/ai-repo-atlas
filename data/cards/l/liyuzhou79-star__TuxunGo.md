@@ -41,6 +41,18 @@
 > L5: **免费、开源的 Android 围棋应用，内置 KataGo 引擎，对局与分析完全离线**
 > L107: - AI 引擎为 KataGo v1.15.3（MIT 许可），经 NDK 编译后内置，通过 GTP 与分析协议驱动
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liyuzhou79-star/TuxunGo 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `660c527d0358` · [字段定义](../../DATASET.md)*

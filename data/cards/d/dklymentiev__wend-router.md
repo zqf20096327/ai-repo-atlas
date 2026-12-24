@@ -1,6 +1,6 @@
 # dklymentiev/wend-router
 
-⭐ 3 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/dklymentiev/wend-router) · 个人维护
+⭐ 3 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dklymentiev/wend-router) · 个人维护
 
 **本地 LLM 路由器：一个端点聚合多家供应商，带故障转移**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dklymentiev/wend-router 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-29", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-29 3 → 2026-12-23 3（+0）
+2026-11-29 3 → 2026-12-24 3（+0）
 
 
 ---

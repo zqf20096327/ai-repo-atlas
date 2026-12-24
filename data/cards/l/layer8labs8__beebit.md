@@ -1,6 +1,6 @@
 # layer8labs8/beebit
 
-⭐ 29 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
+⭐ 31 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
 
 **给本地跑 GGUF 模型的开发者的单文件 Rust 推理引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "layer8labs8/beebit 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4 --> 31
-    line [6, 13, 26, 28, 29]
+    title "layer8labs8/beebit 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 33
+    line [6, 13, 26, 28, 29, 31]
 ```
 
-2026-12-18 6 → 2026-12-23 29（+23）
+2026-12-18 6 → 2026-12-24 31（+25）
 
 
 ---

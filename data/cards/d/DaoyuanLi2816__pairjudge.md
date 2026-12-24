@@ -1,6 +1,6 @@
 # DaoyuanLi2816/pairjudge
 
-⭐ 172 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://pypi.org/project/pairjudge/) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://pypi.org/project/pairjudge/) · 个人维护
 
 **成对偏好评判库：判定 A 胜/B 胜/平局并做位置偏差校正**
 
@@ -46,12 +46,12 @@ Python 库与 CLI，输入一个 prompt 与两个回答，输出 A/B/tie 三类�
 ```mermaid
 xychart-beta
     title "DaoyuanLi2816/pairjudge 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 170 --> 173
     line [171, 172, 172]
 ```
 
-2026-11-24 171 → 2026-12-23 172（+1）
+2026-11-25 171 → 2026-12-24 172（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Apil-Shrestha/token-efficiency-lex
 
-⭐ 116 · HTML · 推送 2026-12-22 · [GitHub](https://github.com/Apil-Shrestha/token-efficiency-lex) · 个人维护
+⭐ 116 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/Apil-Shrestha/token-efficiency-lex) · 个人维护
 
 **量化 14 种语言表达同一语义所需 token 差异的基准与计算工具**
 
@@ -46,12 +46,12 @@ EchoLingua 是一个开源的多语言 token 效率基准框架：基于 10,000+
 ```mermaid
 xychart-beta
     title "Apil-Shrestha/token-efficiency-lex 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 115 --> 117
     line [116, 116]
 ```
 
-2026-11-24 116 → 2026-12-23 116（+0）
+2026-11-25 116 → 2026-12-24 116（+0）
 
 
 ---

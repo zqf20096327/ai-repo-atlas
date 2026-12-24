@@ -1,6 +1,6 @@
 # latrixlabs/ComfyUI-ObsSplat
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/latrixlabs/ComfyUI-ObsSplat) · [官网](https://docs.latrixlabs.com/obssplat/features/web-studio-and-comfyui) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/latrixlabs/ComfyUI-ObsSplat) · [官网](https://docs.latrixlabs.com/obssplat/features/web-studio-and-comfyui) · 个人维护
 
 **给 ComfyUI 用户的 ObsSplat 视频超分/插帧自定义节点包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "latrixlabs/ComfyUI-ObsSplat 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23"]
+    title "latrixlabs/ComfyUI-ObsSplat 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 7]
+    line [4, 5, 7, 7]
 ```
 
-2026-12-19 4 → 2026-12-23 7（+3）
+2026-12-19 4 → 2026-12-24 7（+3）
 
 
 ---

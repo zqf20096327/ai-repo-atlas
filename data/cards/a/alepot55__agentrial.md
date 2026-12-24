@@ -1,6 +1,6 @@
 # alepot55/agentrial
 
-⭐ 21 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/alepot55/agentrial) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alepot55/agentrial) · 个人维护
 
 **AI agent 统计评测框架：多次运行给出置信区间与失败归因**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alepot55/agentrial 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-15", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-15", "2026-12-24"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-24 20 → 2026-12-23 21（+1）
+2026-11-25 20 → 2026-12-24 21（+1）
 
 
 ---

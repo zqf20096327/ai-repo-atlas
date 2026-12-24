@@ -1,6 +1,6 @@
 # DefensiveSniper/Waisland
 
-⭐ 24 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DefensiveSniper/Waisland) · 个人维护 · 中文 README
+⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/DefensiveSniper/Waisland) · 个人维护 · 中文 README
 
 **驻留 Mac 刘海的个人 AI 代理，可后台操控应用与浏览器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DefensiveSniper/Waisland 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 9 --> 25
-    line [10, 17, 18, 19, 24, 24]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 9 --> 26
+    line [10, 17, 18, 19, 24, 25]
 ```
 
-2026-12-14 10 → 2026-12-23 24（+14）
+2026-12-14 10 → 2026-12-24 25（+15）
 
 
 ---

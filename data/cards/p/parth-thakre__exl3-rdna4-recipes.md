@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipes
 
-⭐ 30 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
+⭐ 33 · Shell · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
 **在 AMD RDNA4 GPU 上本地运行指定 LLM 的配置配方**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "parth-thakre/exl3-rdna4-recipes 星数(近 11 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 14 --> 31
-    line [15, 17, 18, 19, 20, 21, 22, 23, 24, 26, 30]
+    title "parth-thakre/exl3-rdna4-recipes 星数(近 12 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 34
+    line [15, 17, 18, 19, 20, 21, 22, 23, 24, 26, 30, 33]
 ```
 
-2026-12-04 15 → 2026-12-23 30（+15）
+2026-12-04 15 → 2026-12-24 33（+18）
 
 
 ---

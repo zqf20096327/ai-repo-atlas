@@ -46,12 +46,12 @@ AstrBot 插件，为主智能体提供 `dsh_ask`/`dsh_ping` 两个函数工具�
 ```mermaid
 xychart-beta
     title "Fantasality/astrbot_plugin_dsh_bridge 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

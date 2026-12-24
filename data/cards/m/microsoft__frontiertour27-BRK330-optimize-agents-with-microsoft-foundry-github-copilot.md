@@ -1,6 +1,6 @@
 # microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot
 
-⭐ 11 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot) · 组织维护
 
 **Microsoft Foundry 与 GitHub Copilot 的 agent 优化培训课程材料**
 
@@ -46,12 +46,12 @@ Microsoft Frontier Tour 2027 的 BRK330 分会场配套仓库，为讲授者与�
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-BRK330-optimize-agents-with-microsoft-foundry-github-copilot 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-12", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-12 11 → 2026-12-23 11（+0）
+2026-12-12 11 → 2026-12-24 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # MaxITService/OneClickPrompts
 
-⭐ 25 · JavaScript · 推送 2026-11-20 · [GitHub](https://github.com/MaxITService/OneClickPrompts) · [官网](https://chromewebstore.google.com/detail/chatgpt-quick-buttons-for/iiofmimaakhhoiablomgcjpilebnndbf) · 个人维护
+⭐ 25 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/MaxITService/OneClickPrompts) · [官网](https://chromewebstore.google.com/detail/chatgpt-quick-buttons-for/iiofmimaakhhoiablomgcjpilebnndbf) · 个人维护
 
 **在多个 AI 聊天网页一键插入常用提示词的浏览器扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MaxITService/OneClickPrompts 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-24 24 → 2026-12-23 25（+1）
+2026-11-25 24 → 2026-12-24 25（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Awa-sake/AI-at-webpage-searching
 
-⭐ 7 · Python · 推送 2026-12-13 · [GitHub](https://github.com/Awa-sake/AI-at-webpage-searching) · 个人维护 · 中文 README
+⭐ 7 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Awa-sake/AI-at-webpage-searching) · 个人维护 · 中文 README
 
 **给大学生用的 Edge 网页答题悬浮窗扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Awa-sake/AI-at-webpage-searching 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-24"]
     y-axis "stars" 6 --> 9
     line [8, 7, 7]
 ```
 
-2026-12-14 8 → 2026-12-23 7（-1）
+2026-12-14 8 → 2026-12-24 7（-1）
 
 
 ---

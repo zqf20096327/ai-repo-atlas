@@ -1,6 +1,6 @@
 # clawdotnet/SharpClawCode
 
-⭐ 113 · C# · MIT · 推送 2026-12-16 · [GitHub](https://github.com/clawdotnet/SharpClawCode) · 组织维护
+⭐ 113 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clawdotnet/SharpClawCode) · 组织维护
 
 **面向 .NET 开发者的 C# coding-agent 运行时与 CLI**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "clawdotnet/SharpClawCode 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-20", "2026-12-22", "2026-12-24"]
     y-axis "stars" 109 --> 114
     line [110, 111, 112, 113, 113]
 ```
 
-2026-11-24 110 → 2026-12-23 113（+3）
+2026-11-25 110 → 2026-12-24 113（+3）
 
 
 ---

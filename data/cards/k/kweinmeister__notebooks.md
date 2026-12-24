@@ -1,6 +1,6 @@
 # kweinmeister/notebooks
 
-⭐ 22 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/kweinmeister/notebooks) · 个人维护
+⭐ 23 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kweinmeister/notebooks) · 个人维护
 
 **Google Cloud AI/ML 工具演示与学习的 Jupyter 笔记本合集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kweinmeister/notebooks 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
     y-axis "stars" 21 --> 24
-    line [23, 22, 22]
+    line [23, 22, 23]
 ```
 
-2026-11-24 23 → 2026-12-23 22（-1）
+2026-11-25 23 → 2026-12-24 23（+0）
 
 
 ---

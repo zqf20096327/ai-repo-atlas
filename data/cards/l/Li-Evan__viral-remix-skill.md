@@ -1,6 +1,6 @@
 # Li-Evan/viral-remix-skill
 
-⭐ 10 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Li-Evan/viral-remix-skill) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Li-Evan/viral-remix-skill) · 个人维护 · 中文 README
 
 **给内容创作者的爆款发现与代码复刻 Agent Skills 套件**
 
@@ -40,6 +40,18 @@
 > L3: > 开源爆款发现与纯代码复刻 Agent Skills 套件：覆盖「跨池找真爆款 → 量化踢掉假样板 → 三问脱皮 → 纯代码复刻多页图文与 UI 动效短片 → 自动体检返工」全流程。
 > L22: - **上游 `viral-finder`** 负责找料、用无未来泄露滚动中位数算 `R ≥ 5` 与 `藏赞比 ≥ 1.5` 踢掉假爆款，过完三问脱皮输出标准 `remix_brief.json`。
 > L23: - **下游 `viral-remix`** 接手 `remix_brief.json`（或直接吃参考图/视频），把多页知识卡编译成 HTML 模板 + JSON 数据，把 UI 演示片编译成 `window.renderAt(t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Li-Evan/viral-remix-skill 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 25
+    line [10, 24]
+```
+
+2026-12-23 10 → 2026-12-24 24（+14）
 
 
 ---

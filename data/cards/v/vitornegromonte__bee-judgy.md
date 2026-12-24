@@ -1,6 +1,6 @@
 # vitornegromonte/bee-judgy
 
-⭐ 5 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vitornegromonte/bee-judgy) · 个人维护
+⭐ 6 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vitornegromonte/bee-judgy) · 个人维护
 
 **面向选拔流程的配置驱动 LLM 评审流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vitornegromonte/bee-judgy 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-18", "2026-12-24"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-18 5 → 2026-12-23 5（+0）
+2026-12-18 5 → 2026-12-24 6（+1）
 
 
 ---

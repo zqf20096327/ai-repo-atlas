@@ -1,6 +1,6 @@
 # awelist/awesome-chatgpt-prompts
 
-⭐ 10 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-chatgpt-prompts) · [官网](https://lnktr.net/awesome) · 个人维护
+⭐ 11 · Python · 推送 2026-12-07 · [GitHub](https://github.com/awelist/awesome-chatgpt-prompts) · [官网](https://lnktr.net/awesome) · 个人维护
 
 **面向 ChatGPT 用户的高质量提示词分类清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "awelist/awesome-chatgpt-prompts 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

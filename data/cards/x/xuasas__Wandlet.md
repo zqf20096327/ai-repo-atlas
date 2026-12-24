@@ -41,6 +41,18 @@
 > L19: 在 OpenCode、VS Code、Cursor、Antigravity、浏览器或微信等任意白名单输入框中输入内容（支持中文、英文、标点、数字与 emoji）并停顿 **1 秒**，输入框右侧自动浮现半透明抗锯齿魔法棒；点击或按
 > L24: 支持 OpenAI、DeepSeek、通义千问、Ollama 及任意 OpenAI 兼容接口，内置一键拉取 `/models` 列表与关键词过滤，自适应 Windows 深浅色主题，安装即自动识别系统语言并支持中英文实时切换。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xuasas/Wandlet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `c91acb838e97` · [字段定义](../../DATASET.md)*

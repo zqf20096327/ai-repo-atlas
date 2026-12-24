@@ -1,6 +1,6 @@
 # imprvhub/mcp-browser-agent
 
-⭐ 43 · TypeScript · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/imprvhub/mcp-browser-agent) · 个人维护
+⭐ 44 · TypeScript · MPL-2.0 · 推送 2026-12-04 · [GitHub](https://github.com/imprvhub/mcp-browser-agent) · 个人维护
 
 **为 Claude Desktop 提供自主浏览器自动化的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "imprvhub/mcp-browser-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 42 --> 45
+    line [43, 44]
 ```
 
-2026-11-24 43 → 2026-12-23 43（+0）
+2026-11-25 43 → 2026-12-24 44（+1）
 
 
 ---

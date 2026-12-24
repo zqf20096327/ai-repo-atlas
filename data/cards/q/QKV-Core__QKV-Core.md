@@ -1,6 +1,6 @@
 # QKV-Core/QKV-Core
 
-⭐ 32 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/QKV-Core/QKV-Core) · [官网](https://QKV-Core.github.io/QKV-Core) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-01-14 · [GitHub](https://github.com/QKV-Core/QKV-Core) · [官网](https://QKV-Core.github.io/QKV-Core) · 个人维护
 
 **让 7B LLM 在 4GB 旧显卡上运行的混合量化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QKV-Core/QKV-Core 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-24 32 → 2026-12-23 32（+0）
+2026-11-25 32 → 2026-12-24 33（+1）
 
 
 ---

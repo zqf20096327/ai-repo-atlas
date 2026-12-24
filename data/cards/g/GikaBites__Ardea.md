@@ -41,6 +41,18 @@
 > L42: Every verdict cites the log events it is based on, and the full investigation trail is kept. Guardrails in
 > L132: |Docker host|Linux with Docker Engine and Docker Compose v2. 2 CPU cores, 4 GB RAM and 10 GB of disk are enough fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GikaBites/Ardea 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d1128cbfccae` · [字段定义](../../DATASET.md)*

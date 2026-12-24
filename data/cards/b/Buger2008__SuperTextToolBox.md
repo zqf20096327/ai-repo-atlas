@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Buger2008/SuperTextToolBox 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "Buger2008/SuperTextToolBox 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 56 --> 59
-    line [58, 57]
+    line [58, 57, 57]
 ```
 
-2026-11-24 58 → 2026-12-23 57（-1）
+2026-11-25 58 → 2026-12-24 57（-1）
 
 
 ---

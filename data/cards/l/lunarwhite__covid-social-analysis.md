@@ -1,6 +1,6 @@
 # lunarwhite/covid-social-analysis
 
-⭐ 43 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/lunarwhite/covid-social-analysis) · 个人维护 · 中文 README
+⭐ 43 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lunarwhite/covid-social-analysis) · 个人维护 · 中文 README
 
 **疫情微博文本情感分析与可视化的机器学习项目**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lunarwhite/covid-social-analysis 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 42 --> 45
     line [44, 43, 43]
 ```
 
-2026-11-24 44 → 2026-12-23 43（-1）
+2026-11-25 44 → 2026-12-24 43（-1）
 
 
 ---

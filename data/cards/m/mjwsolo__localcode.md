@@ -1,6 +1,6 @@
 # mjwsolo/localcode
 
-⭐ 219 · C++ · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
+⭐ 219 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
 
 **在 Mac 上用本地模型执行 agentic 编码任务的 CLI**
 
@@ -41,6 +41,18 @@ LocalCode 是一个运行在 Apple Silicon Mac 上的 agentic 编码 CLI：读�
 > L8:  Agentic coding. Local models. On your Mac.
 > L52: - Reads and edits files in your project
 > L78: Choose from **15 models**, each in several sizes, for coding and image input. Models download from Hugging Face. Do
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mjwsolo/localcode 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 218 --> 220
+    line [219, 219]
+```
+
+2026-12-23 219 → 2026-12-24 219（+0）
 
 
 ---

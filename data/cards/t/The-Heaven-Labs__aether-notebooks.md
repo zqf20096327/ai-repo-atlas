@@ -42,6 +42,18 @@
 > L16: - **SQL Notebooks** — Write and execute SQL against Postgres, ClickHouse, OpenSearch, or Databricks, all within the
 > L18: - **AI Agent** — Built-in agent that can write queries, create charts, and explore your data conversationally
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Heaven-Labs/aether-notebooks 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a99a7df700b9` · [字段定义](../../DATASET.md)*

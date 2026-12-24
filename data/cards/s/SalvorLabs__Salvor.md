@@ -1,6 +1,6 @@
 # SalvorLabs/Salvor
 
-⭐ 14 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SalvorLabs/Salvor) · [官网](https://salvorknows.dev/) · 组织维护
+⭐ 15 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SalvorLabs/Salvor) · [官网](https://salvorknows.dev/) · 组织维护
 
 **给编码代理的仓库内工程知识层：留存决策、失败与待办**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SalvorLabs/Salvor 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-24 14 → 2026-12-23 14（+0）
+2026-11-25 14 → 2026-12-24 15（+1）
 
 
 ---

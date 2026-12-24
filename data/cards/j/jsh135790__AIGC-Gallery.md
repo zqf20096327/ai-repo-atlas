@@ -1,6 +1,6 @@
 # jsh135790/AIGC-Gallery
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/jsh135790/AIGC-Gallery) · [官网](https://aigc-gallery-three.vercel.app) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/jsh135790/AIGC-Gallery) · [官网](https://aigc-gallery-three.vercel.app) · 个人维护 · 中文 README
 
 **浏览器本地运行的 AI 图片管理与 PNG 元数据工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jsh135790/AIGC-Gallery 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 19]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 16 --> 21
+    line [17, 18, 19, 20]
 ```
 
-2026-11-24 17 → 2026-12-23 19（+2）
+2026-11-25 17 → 2026-12-24 20（+3）
 
 
 ---

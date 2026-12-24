@@ -1,6 +1,6 @@
 # ParthJadhav/DiffDeck
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ParthJadhav/DiffDeck) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ParthJadhav/DiffDeck) · 个人维护
 
 **给开发者：终端里在浏览器打开 git diff 并评论移交 AI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ParthJadhav/DiffDeck 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-24 28 → 2026-12-23 28（+0）
+2026-11-25 28 → 2026-12-24 28（+0）
 
 
 ---

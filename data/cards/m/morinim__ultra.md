@@ -1,6 +1,6 @@
 # morinim/ultra
 
-⭐ 21 · C++ · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/morinim/ultra) · [官网](https://ultraevolution.org/) · 个人维护
+⭐ 21 · C++ · MPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/morinim/ultra) · [官网](https://ultraevolution.org/) · 个人维护
 
 **给开发者的 C++23 进化算法框架，覆盖分类/符号回归/优化**
 
@@ -45,12 +45,12 @@ ULTRA 是 Vita 项目的完整重写版，以 C++23 静态库形式提供遗传�
 ```mermaid
 xychart-beta
     title "morinim/ultra 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-24 20 → 2026-12-23 21（+1）
+2026-11-25 20 → 2026-12-24 21（+1）
 
 
 ---

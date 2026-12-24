@@ -1,6 +1,6 @@
 # rudrankriyam/Core-AI-Framework-Lab
 
-⭐ 66 · Swift · MIT · 推送 2026-07-03 · [GitHub](https://github.com/rudrankriyam/Core-AI-Framework-Lab) · [官网](https://developer.apple.com/core-ai/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **探索 Apple Core AI 框架的原生模型工作台应用**
 
@@ -11,7 +11,7 @@ SwiftUI 编写的 macOS/iOS 应用，围绕 Apple 的 CoreAI.framework 提供模
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

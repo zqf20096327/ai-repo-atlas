@@ -1,6 +1,6 @@
 # VANdexj/OmniRisk
 
-⭐ 71 · C++ · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/VANdexj/OmniRisk) · [官网](https://arxiv.org/abs/2609.18191) · 组织维护
+⭐ 72 · C++ · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/VANdexj/OmniRisk) · [官网](https://arxiv.org/abs/2609.18191) · 组织维护
 
 **四旋翼动态避障的轨迹风险评估模型：一次前向为全部机动打分**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "VANdexj/OmniRisk 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 64 --> 72
-    line [65, 66, 67, 68, 69, 70, 71]
+    title "VANdexj/OmniRisk 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 64 --> 73
+    line [65, 66, 67, 68, 69, 70, 71, 72]
 ```
 
-2026-11-24 65 → 2026-12-23 71（+6）
+2026-11-25 65 → 2026-12-24 72（+7）
 
 
 ---

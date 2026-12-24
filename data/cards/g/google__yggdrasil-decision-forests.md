@@ -1,6 +1,6 @@
 # google/yggdrasil-decision-forests
 
-⭐ 683 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/yggdrasil-decision-forests) · [官网](https://ydf.readthedocs.io/) · 组织维护
+⭐ 684 · C++ · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/yggdrasil-decision-forests) · [官网](https://ydf.readthedocs.io/) · 组织维护
 
 **训练、评估与部署决策森林模型（RF/GBDT）的库**
 
@@ -44,13 +44,13 @@ YDF（Yggdrasil Decision Forests）是 Google 开发的决策森林机器学习�
 
 ```mermaid
 xychart-beta
-    title "google/yggdrasil-decision-forests 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 679 --> 684
-    line [680, 681, 682, 683, 683]
+    title "google/yggdrasil-decision-forests 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 680 --> 685
+    line [681, 682, 683, 684]
 ```
 
-2026-11-24 680 → 2026-12-23 683（+3）
+2026-11-25 681 → 2026-12-24 684（+3）
 
 
 ---

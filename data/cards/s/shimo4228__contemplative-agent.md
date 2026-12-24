@@ -1,6 +1,6 @@
 # shimo4228/contemplative-agent
 
-⭐ 11 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/shimo4228/contemplative-agent) · [官网](https://doi.org/10.5281/zenodo.19212118) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shimo4228/contemplative-agent) · [官网](https://doi.org/10.5281/zenodo.19212118) · 个人维护 · 中文 README
 
 **研究者驱动的自主 agent 实验：本地 LLM 自主发帖并提议修改自身约束**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shimo4228/contemplative-agent 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 11（+1）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # openteams-ai/whybook
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/openteams-ai/whybook) · [官网](https://whybook.dev) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/openteams-ai/whybook) · [官网](https://whybook.dev) · 组织维护
 
 **研究者向 JupyterLab 扩展：以提问驱动数据分析并披露每个结果的依据**
 
@@ -44,13 +44,13 @@ Whybook 是 JupyterLab 扩展，为笔记本提供一种提问式视图：分析
 
 ```mermaid
 xychart-beta
-    title "openteams-ai/whybook 星数(近 8 点)"
-    x-axis ["2026-11-15", "2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-23"]
-    y-axis "stars" 7 --> 18
-    line [8, 10, 12, 14, 15, 16, 17, 17]
+    title "openteams-ai/whybook 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24"]
+    y-axis "stars" 9 --> 18
+    line [10, 12, 14, 15, 16, 17, 17]
 ```
 
-2026-11-15 8 → 2026-12-23 17（+9）
+2026-11-25 10 → 2026-12-24 17（+7）
 
 
 ---

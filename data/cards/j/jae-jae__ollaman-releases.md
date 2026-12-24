@@ -1,6 +1,6 @@
 # jae-jae/ollaman-releases
 
-⭐ 31 · 推送 2026-12-15 · [GitHub](https://github.com/jae-jae/ollaman-releases) · [官网](https://ollaman.com) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-15 · [GitHub](https://github.com/jae-jae/ollaman-releases) · [官网](https://ollaman.com) · 个人维护 · 中文 README
 
 **Ollama 的原生桌面工作台：管理本地模型、VRAM 与聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jae-jae/ollaman-releases 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 29 --> 32
-    line [30, 31, 31]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 29 --> 33
+    line [30, 31, 32]
 ```
 
-2026-12-16 30 → 2026-12-23 31（+1）
+2026-12-16 30 → 2026-12-24 32（+2）
 
 
 ---

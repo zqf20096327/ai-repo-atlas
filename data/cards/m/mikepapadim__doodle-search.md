@@ -1,6 +1,6 @@
 # mikepapadim/doodle-search
 
-⭐ 4 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mikepapadim/doodle-search) · 个人维护
+⭐ 5 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mikepapadim/doodle-search) · 个人维护
 
 **边画边识别的涂鸦搜索演示：GPU 上命名并找相似涂鸦**
 
@@ -40,6 +40,18 @@
 > L3: Draw something. While the pen moves, a neural network names it, and the GPU compares it with a million doodles that 
 > L6: It is all Java. The network is built, trained and run with jitNN. The search is two
 > L7: kernels in this repository, and it has no index: it looks at every doodle, in 1 ms. TornadoVM
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mikepapadim/doodle-search 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-23 4 → 2026-12-24 5（+1）
 
 
 ---

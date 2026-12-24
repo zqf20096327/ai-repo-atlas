@@ -1,6 +1,6 @@
 # Lucenor/mnesis
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Lucenor/mnesis) · [官网](https://mnesis.lucenor.tech/) · 组织维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/Lucenor/mnesis) · [官网](https://mnesis.lucenor.tech/) · 组织维护
 
 **长程 LLM agent 的无损上下文管理 Python 库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Lucenor/mnesis 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

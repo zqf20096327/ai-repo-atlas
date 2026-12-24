@@ -1,6 +1,6 @@
 # teacherabdulloh1-dev/manus--ai
 
-⭐ 122 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/teacherabdulloh1-dev/manus--ai) · 个人维护
+⭐ 121 · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/teacherabdulloh1-dev/manus--ai) · 个人维护
 
 **面向个人用户的自主 AI Agent：自动执行代码与浏览器操作**
 
@@ -45,12 +45,12 @@ README 描述 Manus 为自主 AI 代理，可代用户编写并执行脚本、�
 ```mermaid
 xychart-beta
     title "teacherabdulloh1-dev/manus--ai 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 117 --> 180
-    line [175, 171, 159, 158, 124, 123, 122]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 116 --> 176
+    line [171, 159, 158, 124, 123, 122, 121]
 ```
 
-2026-11-24 175 → 2026-12-23 122（-53）
+2026-11-25 171 → 2026-12-24 121（-50）
 
 
 ---

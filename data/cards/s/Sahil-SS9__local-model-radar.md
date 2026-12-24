@@ -40,6 +40,18 @@
 > L14: Hundreds of local models appear every week. Most will not fit your hardware, and most that fit are no better than w
 > L25: How Model Radar works: public sources feed a daily run on your computer, which collects, checks fit, judges and sug
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sahil-SS9/local-model-radar 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `51e609dc8e79` · [字段定义](../../DATASET.md)*

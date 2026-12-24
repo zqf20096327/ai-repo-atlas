@@ -1,6 +1,6 @@
 # anthropics/via-align
 
-⭐ 72 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/via-align) · 组织维护
+⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/anthropics/via-align) · 组织维护
 
 **给结构生物学研究者：蛋白质结构快速搜索与比对工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthropics/via-align 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 50 --> 74
-    line [52, 63, 67, 70, 72]
+    title "anthropics/via-align 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 50 --> 75
+    line [52, 63, 67, 70, 72, 73]
 ```
 
-2026-12-19 52 → 2026-12-23 72（+20）
+2026-12-19 52 → 2026-12-24 73（+21）
 
 
 ---

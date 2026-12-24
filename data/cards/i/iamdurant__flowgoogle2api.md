@@ -1,6 +1,6 @@
 # iamdurant/flowgoogle2api
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/iamdurant/flowgoogle2api) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iamdurant/flowgoogle2api) · 个人维护 · 中文 README
 
 **把 Google Flow 图像生成/编辑封装为 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamdurant/flowgoogle2api 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-14", "2026-12-24"]
     y-axis "stars" 8 --> 15
     line [9, 10, 11, 13, 14, 14]
 ```
 
-2026-11-24 9 → 2026-12-23 14（+5）
+2026-11-25 9 → 2026-12-24 14（+5）
 
 
 ---

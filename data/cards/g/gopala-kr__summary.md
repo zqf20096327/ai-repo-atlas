@@ -1,6 +1,6 @@
 # gopala-kr/summary
 
-⭐ 184 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gopala-kr/summary) · 个人维护
+⭐ 185 · MIT · 推送 2026-12-04 · [GitHub](https://github.com/gopala-kr/summary) · 个人维护
 
 **个人深度学习论文阅读摘要清单（2017-2019 按周/月组织）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "gopala-kr/summary 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
-    y-axis "stars" 182 --> 185
-    line [183, 184, 184]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
+    y-axis "stars" 182 --> 186
+    line [183, 184, 185]
 ```
 
-2026-11-24 183 → 2026-12-23 184（+1）
+2026-11-25 183 → 2026-12-24 185（+2）
 
 
 ---

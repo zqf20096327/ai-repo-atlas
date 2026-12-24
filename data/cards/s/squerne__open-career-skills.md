@@ -1,6 +1,6 @@
 # squerne/open-career-skills
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
+⭐ 37 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/squerne/open-career-skills) · [官网](https://jobmentis.com/?ref=oss-prompts) · 组织维护
 
 **求职者的 Claude Code 技能集：基于真实履历改简历、模拟面试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "squerne/open-career-skills 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 29 --> 37
-    line [30, 33, 34, 35, 36, 36]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 29 --> 38
+    line [30, 33, 34, 35, 36, 37]
 ```
 
-2026-11-24 30 → 2026-12-23 36（+6）
+2026-11-25 30 → 2026-12-24 37（+7）
 
 
 ---

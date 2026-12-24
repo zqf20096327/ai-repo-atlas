@@ -1,6 +1,6 @@
 # ollmo-go/ollmo
 
-⭐ 22 · Go · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/ollmo-go/ollmo) · [官网](https://ollmo.com) · 组织维护 · 中文 README
+⭐ 23 · Go · NOASSERTION · 推送 2026-08-24 · [GitHub](https://github.com/ollmo-go/ollmo) · [官网](https://ollmo.com) · 组织维护 · 中文 README
 
 **私有部署的生产级 RAG 平台：文档变可对话的知识库助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ollmo-go/ollmo 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 20 --> 23
-    line [21, 22, 22]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 20 --> 24
+    line [21, 22, 23]
 ```
 
-2026-11-24 21 → 2026-12-23 22（+1）
+2026-11-25 21 → 2026-12-24 23（+2）
 
 
 ---

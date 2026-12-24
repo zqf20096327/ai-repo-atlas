@@ -1,6 +1,6 @@
 # leifdavisson/agentpot
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/leifdavisson/agentpot) · [官网](https://leifdavisson.github.io/agentpot/) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/leifdavisson/agentpot) · [官网](https://leifdavisson.github.io/agentpot/) · 个人维护
 
 **面向 T-Pot 的纯防御型 AI/MCP/LLM 蜜罐**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leifdavisson/agentpot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-21 15 → 2026-12-23 15（+0）
+2026-12-21 15 → 2026-12-24 15（+0）
 
 
 ---

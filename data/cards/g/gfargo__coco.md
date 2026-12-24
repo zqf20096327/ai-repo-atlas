@@ -1,6 +1,6 @@
 # gfargo/coco
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/gfargo/coco) · [官网](https://coco.griffen.codes) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gfargo/coco) · [官网](https://coco.griffen.codes) · 个人维护
 
 **CLI git 助手：AI 生成提交信息、变更日志、代码审查与 PR**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gfargo/coco 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-24 15 → 2026-12-23 15（+0）
+2026-11-25 15 → 2026-12-24 15（+0）
 
 
 ---

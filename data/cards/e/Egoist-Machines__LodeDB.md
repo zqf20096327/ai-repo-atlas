@@ -1,6 +1,6 @@
 # Egoist-Machines/LodeDB
 
-⭐ 107 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Egoist-Machines/LodeDB) · 组织维护
+⭐ 108 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Egoist-Machines/LodeDB) · 组织维护
 
 **面向本地 RAG 的进程内嵌入式向量数据库，支持 GPU 与多模态**
 
@@ -48,12 +48,12 @@ Apache-2.0 许可的嵌入式向量数据库，由 Egoist Machines, Inc. 维护�
 ```mermaid
 xychart-beta
     title "Egoist-Machines/LodeDB 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 106 --> 108
-    line [107, 107]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 106 --> 109
+    line [107, 108]
 ```
 
-2026-11-24 107 → 2026-12-23 107（+0）
+2026-11-25 107 → 2026-12-24 108（+1）
 
 
 ---

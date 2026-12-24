@@ -1,10 +1,10 @@
 # doobidoo/mcp-memory-service
 
-⭐ 2,223 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · 个人维护
+⭐ 2,231 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/doobidoo/mcp-memory-service) · [官网](https://mcpmemory.services) · 个人维护
 
-**为 AI agent 与 Claude 提供自托管持久记忆的后端服务**
+**AI agent 管线的自托管持久记忆服务（REST/MCP/知识图谱）**
 
-单进程自托管记忆服务：agent 将决策与项目上下文存入共享记忆库，通过 REST API 或 MCP 协议读写，以类型化边（causes/fixes/contradicts）构建因果知识图谱，并支持自动聚类压缩与矛盾检测的定期整合。嵌入默认经 ONNX 本地运行，核心存储为 SQLite，可选 Cloudflare/Milvus/Hybrid 后端做多设备同步。提供 CLI、Web 仪表盘与 JSON 导入导出。面向构建 agent 流水线（LangGraph/CrewAI/AutoGen）与使用 Claude 等客户端的开发者。
+自托管的 AI agent 记忆后端：agent 将决策、项目上下文存入本地 SQLite/ONNX 嵌入存储，通过 MCP 协议供 Claude Desktop/Claude Code 等 AI 客户端调用，或经 REST API 供 LangGraph、CrewAI、AutoGen 等任意 HTTP 客户端接入。提供带类型因果边的知识图谱、X-Agent-ID 按身份隔离检索、SSE 实时事件、自主整合（聚类压缩与遗忘）与矛盾检测，以及带八选项卡的 Web 管理面板。Apache 2.0 许可，可经 Cloudflare 或另一实例做多设备同步。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- REST API 与 MCP 双通道，X-Agent-ID 按智能体身份隔离检索
-- 因果知识图谱与自动整合（聚类、压缩、矛盾标记）
-- ONNX 本地嵌入，核心操作不出本地基础设施
-- JSON 导入导出含 mem0 迁移工具
+- 框架无关的 REST API 与 MCP 双通道，5ms 检索先前决策
+- 带类型因果边（causes/fixes/contradicts）的知识图谱与实体抽取
+- 嵌入经 ONNX 本地运行，记忆不出自建基础设施
+- 自主整合：聚类压缩、关联发现、可控遗忘与矛盾检测
 
 ## 适用场景
 
-- 让多智能体流水线跨会话共享项目决策上下文
-- Claude Code/Desktop 跨会话记住架构与代码约定
-- 自托管环境下为团队部署共享记忆服务
+- 为 agent 流水线（LangGraph/CrewAI/AutoGen）提供跨会话、跨 agent 的共享记忆
+- 让 Claude Desktop/Claude Code 等客户端跨会话记住项目上下文
+- 自托管替代 Redis+Pinecone 拼装的云端记忆方案
+- 通过 Remote MCP + OAuth 在浏览器端为 claude.ai/ChatGPT 提供持久记忆
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Open-source memory backend for AI agents — **REST API, MCP, OAuth, CLI, dashboard**. One self-hosted service, every 
 > L54: - **Framework-agnostic REST API** — no MCP client library needed; the live endpoint list is at `/api/docs`
-> L117:  Agent pipelines (REST API — LangGraph, CrewAI, AutoGen, any HTTP client)
+> L183: - **Agent frameworks (REST):** LangGraph · CrewAI · AutoGen · OpenClaw/Nanobot · any HTTP client
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "doobidoo/mcp-memory-service 星数(近 25 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2132 --> 2231
-    line [2140, 2151, 2155, 2157, 2161, 2166, 2168, 2174, 2179, 2181, 2186, 2187, 2190, 2193, 2202, 2204, 2206, 2207, 2209, 2214, 2216, 2215, 2216, 2219, 2223]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2143 --> 2239
+    line [2151, 2155, 2157, 2161, 2166, 2168, 2174, 2179, 2181, 2186, 2187, 2190, 2193, 2202, 2204, 2206, 2207, 2209, 2214, 2216, 2215, 2216, 2219, 2223, 2231]
 ```
 
-2026-11-24 2,140 → 2026-12-23 2,223（+83）
+2026-11-25 2,151 → 2026-12-24 2,231（+80）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4de7e69a8821` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `23ac6cb4ffb4` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # xaviviro/python-toon
 
-⭐ 338 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/xaviviro/python-toon) · 个人维护
+⭐ 337 · Python · MIT · 推送 2026-09-29 · [GitHub](https://github.com/xaviviro/python-toon) · 个人维护
 
 **TOON 格式的 Python 编解码库，降低 LLM 传输 token 量**
 
@@ -44,13 +44,13 @@ TOON（Token-Oriented Object Notation）的非官方 Python 实现，提供 enco
 
 ```mermaid
 xychart-beta
-    title "xaviviro/python-toon 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 337 --> 341
-    line [340, 339, 338, 338]
+    title "xaviviro/python-toon 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 336 --> 340
+    line [339, 338, 337]
 ```
 
-2026-11-24 340 → 2026-12-23 338（-2）
+2026-11-25 339 → 2026-12-24 337（-2）
 
 
 ---

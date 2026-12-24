@@ -1,6 +1,6 @@
 # Cosmo-Loop/action-gate
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Cosmo-Loop/action-gate) · [官网](https://cosmoax.pages.dev) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Cosmo-Loop/action-gate) · [官网](https://cosmoax.pages.dev) · 组织维护 · 中文 README
 
 **给业务系统 AI copilot 加审批门的执行管控库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Cosmo-Loop/action-gate 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-23"]
+    x-axis ["2026-12-13", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-13 3 → 2026-12-23 3（+0）
+2026-12-13 3 → 2026-12-24 3（+0）
 
 
 ---

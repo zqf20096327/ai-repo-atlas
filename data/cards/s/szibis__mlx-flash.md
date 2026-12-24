@@ -1,6 +1,6 @@
 # szibis/mlx-flash
 
-⭐ 15 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/szibis/mlx-flash) · [官网](https://github.com/szibis/MLX-Flash-compress) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/szibis/mlx-flash) · [官网](https://github.com/szibis/MLX-Flash-compress) · 个人维护 · 中文 README
 
 **让 Apple Silicon Mac 运行超出内存大小的 AI 模型的推理运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "szibis/mlx-flash 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 11 --> 16
-    line [13, 12, 13, 14, 15, 15]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 11 --> 17
+    line [13, 12, 13, 14, 15, 16]
 ```
 
-2026-11-24 13 → 2026-12-23 15（+2）
+2026-11-25 13 → 2026-12-24 16（+3）
 
 
 ---

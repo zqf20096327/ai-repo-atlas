@@ -41,6 +41,18 @@
 > L33: LandmarkDiff extracts MediaPipe's 478-point face mesh from the input photo, applies procedure-specific Gaussian RBF
 > L26: - **4 inference modes:** TPS (CPU), img2img, ControlNet, ControlNet+IP
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dreamlessx/LandmarkDiff-public 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3f95c7788f70` · [字段定义](../../DATASET.md)*

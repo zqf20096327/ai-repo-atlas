@@ -1,6 +1,6 @@
 # lobehub/lobe-editor
 
-⭐ 190 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/lobehub/lobe-editor) · [官网](https://editor.lobehub.com) · 组织维护
+⭐ 190 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lobehub/lobe-editor) · [官网](https://editor.lobehub.com) · 组织维护
 
 **给开发者构建 AI 应用的 React 富文本编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lobehub/lobe-editor 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24"]
     y-axis "stars" 183 --> 191
     line [184, 186, 187, 188, 189, 190, 190]
 ```
 
-2026-11-24 184 → 2026-12-23 190（+6）
+2026-11-25 184 → 2026-12-24 190（+6）
 
 
 ---

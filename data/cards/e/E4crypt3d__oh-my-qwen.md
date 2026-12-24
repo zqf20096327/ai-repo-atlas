@@ -1,6 +1,6 @@
 # E4crypt3d/oh-my-qwen
 
-⭐ 12 · Shell · 推送 2026-04-09 · [GitHub](https://github.com/E4crypt3d/oh-my-qwen) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Qwen Code CLI 装配 12 个子代理与 8 个编排技能的配置包**
 

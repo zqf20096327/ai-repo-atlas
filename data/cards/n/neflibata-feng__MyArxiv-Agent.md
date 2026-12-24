@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "neflibata-feng/MyArxiv-Agent 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-23"]
+    title "neflibata-feng/MyArxiv-Agent 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 118 --> 126
-    line [125, 119]
+    line [125, 119, 119]
 ```
 
-2026-10-18 125 → 2026-12-23 119（-6）
+2026-10-18 125 → 2026-12-24 119（-6）
 
 
 ---

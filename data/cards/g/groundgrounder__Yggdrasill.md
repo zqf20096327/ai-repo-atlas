@@ -1,6 +1,6 @@
 # groundgrounder/Yggdrasill
 
-⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/groundgrounder/Yggdrasill) · 个人维护 · 中文 README
 
 **给写作者与扮演者的纯文本世界书 AI 写作扮演工作台**
 
@@ -40,6 +40,18 @@
 
 > L5: Yggdrasill 是基于开放纯文本世界书的 AI 写作与扮演工作台。时间线、地点层级、人物阶段与事件因果为 AI 提供当前场景的设定，便于在同一世界中续写书稿、展开扮演。工作台支持 macOS, Linux, Windows, 
 > L43: 面向终端用户与外部 AI Agent，需 Node.js >= 20。在 Antigravity, Claude Code, Codex, Cursor 等外部 AI Agent 中发送下面这句话，即可一次配齐 `ygg` 命令行
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "groundgrounder/Yggdrasill 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
 
 
 ---

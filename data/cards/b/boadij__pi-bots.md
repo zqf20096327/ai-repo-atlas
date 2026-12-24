@@ -1,6 +1,6 @@
 # boadij/pi-bots
 
-⭐ 7 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/boadij/pi-bots) · [官网](https://pi.dev/packages/pi-bots) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/boadij/pi-bots) · [官网](https://pi.dev/packages/pi-bots) · 个人维护
 
 **把 Pi 编码 agent 接入 GitHub/Telegram 的通信扩展**
 
@@ -46,12 +46,12 @@ Pi Bots 是 Pi 编码 agent 的扩展包，将任意 Pi 会话变成可通过 Gi
 ```mermaid
 xychart-beta
     title "boadij/pi-bots 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-14", "2026-12-24"]
+    y-axis "stars" 5 --> 8
+    line [7, 6]
 ```
 
-2026-12-14 7 → 2026-12-23 7（+0）
+2026-12-14 7 → 2026-12-24 6（-1）
 
 
 ---

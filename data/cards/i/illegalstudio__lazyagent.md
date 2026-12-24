@@ -1,6 +1,6 @@
 # illegalstudio/lazyagent
 
-⭐ 199 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/illegalstudio/lazyagent) · [官网](https://lazyagent.dev/) · 组织维护
+⭐ 201 · Go · MIT · 推送 2026-12-04 · [GitHub](https://github.com/illegalstudio/lazyagent) · [官网](https://lazyagent.dev/) · 组织维护
 
 **从单一终端监控多个编码 agent 会话的 TUI/桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "illegalstudio/lazyagent 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 197 --> 201
-    line [199, 198, 199, 200, 199, 199]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 197 --> 202
+    line [199, 198, 199, 200, 199, 201]
 ```
 
-2026-11-24 199 → 2026-12-23 199（+0）
+2026-11-25 199 → 2026-12-24 201（+2）
 
 
 ---

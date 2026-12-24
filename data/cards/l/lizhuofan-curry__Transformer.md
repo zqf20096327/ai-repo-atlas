@@ -1,6 +1,6 @@
 # lizhuofan-curry/Transformer
 
-⭐ 3 · Python · 推送 2026-12-13 · [GitHub](https://github.com/lizhuofan-curry/Transformer) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-13 · [GitHub](https://github.com/lizhuofan-curry/Transformer) · 个人维护 · 中文 README
 
 **从零手写 Transformer 并精读奠基论文的系统学习仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lizhuofan-curry/Transformer 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-19", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-19 3 → 2026-12-23 3（+0）
+2026-12-19 3 → 2026-12-24 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # haqaliz/rereflect
 
-⭐ 10 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/haqaliz/rereflect) · [官网](https://rereflect-landing-web.vercel.app) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/haqaliz/rereflect) · [官网](https://rereflect-landing-web.vercel.app) · 个人维护
 
 **自托管的客户反馈分析平台，产出情感与流失风险**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "haqaliz/rereflect 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-17", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-17 10 → 2026-12-23 10（+0）
+2026-12-17 10 → 2026-12-24 11（+1）
 
 
 ---

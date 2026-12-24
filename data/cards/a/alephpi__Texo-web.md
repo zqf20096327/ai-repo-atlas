@@ -46,12 +46,12 @@ Texo-web 是 Texo LaTeX 公式识别模型的前端 Web 应用，基于 Nuxt 与
 ```mermaid
 xychart-beta
     title "alephpi/Texo-web 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 67 --> 69
     line [68, 68]
 ```
 
-2026-11-24 68 → 2026-12-23 68（+0）
+2026-11-25 68 → 2026-12-24 68（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # syou6162/go-easy-first
 
-⭐ 10 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/syou6162/go-easy-first) · 个人维护 · 中文 README
+⭐ 10 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/syou6162/go-easy-first) · 个人维护 · 中文 README
 
 **面向学习者与开发者的 Java Web 脚手架模板**
 
@@ -40,12 +40,12 @@
 ```mermaid
 xychart-beta
     title "syou6162/go-easy-first 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

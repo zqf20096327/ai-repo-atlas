@@ -1,6 +1,6 @@
 # Hieuej147/OwnBot
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hieuej147/OwnBot) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Hieuej147/OwnBot) · 个人维护
 
 **自托管 AI bot 平台：多运行时托管、策略管控与协作聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hieuej147/OwnBot 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

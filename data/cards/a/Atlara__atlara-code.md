@@ -1,6 +1,6 @@
 # Atlara/atlara-code
 
-⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Atlara/atlara-code) · [官网](https://atlara.ai/tools/atlara-code) · 组织维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Atlara/atlara-code) · [官网](https://atlara.ai/tools/atlara-code) · 组织维护
 
 **本地优先的 AI 编码代理：读项目、出计划、批准后执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Atlara/atlara-code 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-16", "2026-12-24"]
     y-axis "stars" 3 --> 7
     line [4, 5, 6, 6]
 ```
 
-2026-12-09 4 → 2026-12-23 6（+2）
+2026-12-09 4 → 2026-12-24 6（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # MasihMoafi/Elpis
 
-⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
+⭐ 55 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/MasihMoafi/Elpis) · [官网](https://elpis.masihmoafi.com/) · 个人维护
 
 **给 Linux 开发者的多 agent 编排工具，管理编码代理的上下文**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MasihMoafi/Elpis 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "MasihMoafi/Elpis 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-24 54 → 2026-12-23 55（+1）
+2026-11-25 54 → 2026-12-24 55（+1）
 
 
 ---

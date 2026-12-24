@@ -41,6 +41,18 @@ Aidevix CLI 是一个 bash 编写的交互式启动器：输入 aidevix 后弹�
 > L48: > ⚠️ **Aidevix nima — va nima EMAS.** Aidevix faqat **ishga tushirgich (launcher)**:
 > L60: |🎛️|**Yagona `aidevix` menyusi**|47 ta top AI CLI bitta interaktiv ro'yxatda (status + preview)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SUNNATBEE/sunnatbeeCLI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-23 21 → 2026-12-24 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cc2a8b733703` · [字段定义](../../DATASET.md)*

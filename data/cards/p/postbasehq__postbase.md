@@ -1,6 +1,6 @@
 # postbasehq/postbase
 
-⭐ 33 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/postbasehq/postbase) · [官网](https://www.postbase.so) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-01 · [GitHub](https://github.com/postbasehq/postbase) · [官网](https://www.postbase.so) · 组织维护
 
 **开源社交媒体排程器，支持 MCP 让 AI 客户端代发帖**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "postbasehq/postbase 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 30 --> 34
-    line [31, 32, 33, 33]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 33, 34]
 ```
 
-2026-11-24 31 → 2026-12-23 33（+2）
+2026-11-25 31 → 2026-12-24 34（+3）
 
 
 ---

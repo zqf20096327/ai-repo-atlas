@@ -45,12 +45,12 @@ PopuLoRA 论文的 Python 实现（标注 wip）：在共享基模型上维护 L
 ```mermaid
 xychart-beta
     title "lucidrains/populora 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-24 20 → 2026-12-23 20（+0）
+2026-11-25 20 → 2026-12-24 20（+0）
 
 
 ---

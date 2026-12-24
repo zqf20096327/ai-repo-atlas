@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gauravsharmaGG/mergejudge-runner 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-06", "2026-12-07", "2026-12-23"]
-    y-axis "stars" 28 --> 57
-    line [30, 55, 54, 53, 53]
+    title "gauravsharmaGG/mergejudge-runner 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-06", "2026-12-07", "2026-12-24"]
+    y-axis "stars" 52 --> 56
+    line [55, 54, 53, 53]
 ```
 
-2026-11-24 30 → 2026-12-23 53（+23）
+2026-11-25 55 → 2026-12-24 53（-2）
 
 
 ---

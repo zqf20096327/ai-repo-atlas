@@ -1,6 +1,6 @@
 # teo-nex/Sky
 
-⭐ 129 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
+⭐ 130 · Rust · MPL-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/teo-nex/Sky) · [官网](https://github.com/teo-nex/Sky/releases/latest) · 个人维护 · 中文 README
 
 **给 Codex 等 MCP 编码代理降低 API 成本的分层执行工具**
 
@@ -46,12 +46,12 @@ Rust 编写的 MCP 服务器与 CLI（sky-rs）：主代理设定目标后，Sky
 ```mermaid
 xychart-beta
     title "teo-nex/Sky 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 124 --> 130
-    line [125, 129, 129]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 124 --> 131
+    line [125, 129, 130]
 ```
 
-2026-12-21 125 → 2026-12-23 129（+4）
+2026-12-21 125 → 2026-12-24 130（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # basketikun/claude2api
 
-⭐ 218 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/basketikun/claude2api) · 个人维护 · 中文 README
+⭐ 221 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/basketikun/claude2api) · 个人维护 · 中文 README
 
 **把 Claude.ai 账号池转为 OpenAI/Anthropic 兼容 API 的 Go 网关**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "basketikun/claude2api 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-23"]
-    y-axis "stars" 217 --> 219
-    line [218, 218]
+    x-axis ["2026-12-20", "2026-12-24"]
+    y-axis "stars" 217 --> 222
+    line [218, 221]
 ```
 
-2026-12-20 218 → 2026-12-23 218（+0）
+2026-12-20 218 → 2026-12-24 221（+3）
 
 
 ---

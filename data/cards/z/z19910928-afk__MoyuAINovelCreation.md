@@ -1,6 +1,6 @@
 # z19910928-afk/MoyuAINovelCreation
 
-⭐ 14 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/z19910928-afk/MoyuAINovelCreation) · [官网](https://github.com/z19910928-afk/ai-creation/releases/latest) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/z19910928-afk/MoyuAINovelCreation) · [官网](https://github.com/z19910928-afk/ai-creation/releases/latest) · 个人维护 · 中文 README
 
 **网文作者的本地优先 AI 长篇小说创作桌面台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "z19910928-afk/MoyuAINovelCreation 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 9 --> 15
-    line [10, 12, 13, 14]
+    title "z19910928-afk/MoyuAINovelCreation 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 16
+    line [10, 12, 13, 14, 15]
 ```
 
-2026-12-18 10 → 2026-12-23 14（+4）
+2026-12-18 10 → 2026-12-24 15（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # QmiAI/Qmedia
 
-⭐ 642 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/QmiAI/Qmedia) · 组织维护 · 中文 README
+⭐ 643 · TypeScript · MIT · 推送 2026-04-09 · [GitHub](https://github.com/QmiAI/Qmedia) · 组织维护 · 中文 README
 
 **面向内容创作者的多模态 AI 内容搜索引擎，支持全本地部署**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QmiAI/Qmedia 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 640 --> 644
-    line [641, 642, 643, 642, 642]
+    title "QmiAI/Qmedia 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 641 --> 644
+    line [642, 643, 642, 643]
 ```
 
-2026-11-24 641 → 2026-12-23 642（+1）
+2026-11-25 642 → 2026-12-24 643（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ScaleBrick/founder-marketing-skills
 
-⭐ 96 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/ScaleBrick/founder-marketing-skills) · [官网](https://scalebrick.com) · 组织维护
+⭐ 97 · MIT · 推送 2026-05-01 · [GitHub](https://github.com/ScaleBrick/founder-marketing-skills) · [官网](https://scalebrick.com) · 组织维护
 
 **给创始人自做营销的 4 个 agent 技能：关键词/增长策略/竞品分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ScaleBrick/founder-marketing-skills 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 92 --> 97
-    line [93, 94, 95, 96, 96]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 92 --> 98
+    line [93, 94, 95, 96, 97]
 ```
 
-2026-11-24 93 → 2026-12-23 96（+3）
+2026-11-25 93 → 2026-12-24 97（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ericyoung-183/alpha-insights
 
-⭐ 79 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/Ericyoung-183/alpha-insights) · [官网](https://ericyoung-183.github.io/alpha-insights/) · 个人维护
+⭐ 80 · Python · MIT · 推送 2026-06-29 · [GitHub](https://github.com/Ericyoung-183/alpha-insights) · [官网](https://ericyoung-183.github.io/alpha-insights/) · 个人维护
 
 **面向 Claude Code/Codex 的商业研究 AI 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ericyoung-183/alpha-insights 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 73 --> 80
-    line [74, 75, 76, 78, 79, 79]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 73 --> 81
+    line [74, 75, 76, 78, 79, 80]
 ```
 
-2026-11-24 74 → 2026-12-23 79（+5）
+2026-11-25 74 → 2026-12-24 80（+6）
 
 
 ---

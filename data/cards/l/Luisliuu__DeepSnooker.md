@@ -1,6 +1,6 @@
 # Luisliuu/DeepSnooker
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Luisliuu/DeepSnooker) · [官网](https://direct.deepsnookerstudio.com/) · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Luisliuu/DeepSnooker) · [官网](https://direct.deepsnookerstudio.com/) · 个人维护 · 中文 README
 
 **面向斯诺克爱好者的 3D 模拟器：人机对战、训练与复盘**
 
@@ -40,6 +40,18 @@
 > L3: **一款集人机对战、专项训练和逐帧复盘于一体的 3D 斯诺克模拟器。** 六档 AI 球手根据比分选择进攻或防守，部分档位能提前规划三杆走位。实打、AI 试打和球路预测共用一套自研物理引擎，模拟旋转、碰库和多球碰撞。
 > L31: 神经网络辅助选择击球角度和评估走位，物理引擎逐一试打候选线路，裁判计算得分与犯规。下面两组实机回放分别展示比分和母球停点对选杆的影响。
 > L76: 当前源码采用 **DeepSnooker 非商业源码公开许可 1.1**。个人娱乐、学习和受限环境中的非商业教学与研究可免费使用。模型权重另有条款，历史版本按各自随附许可使用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Luisliuu/DeepSnooker 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-23 7 → 2026-12-24 10（+3）
 
 
 ---

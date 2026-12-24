@@ -1,6 +1,6 @@
 # VirusAid/Kira
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-08-08 · [GitHub](https://github.com/VirusAid/Kira) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-08-08 · [GitHub](https://github.com/VirusAid/Kira) · 个人维护
 
 **Windows 个人语音 AI 助手：本地运行、语音与屏幕交互、控制 PC**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "VirusAid/Kira 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 11 --> 16
+    line [12, 13, 14, 15]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 15（+3）
 
 
 ---

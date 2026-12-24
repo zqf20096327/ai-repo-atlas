@@ -1,6 +1,6 @@
 # holtwood/awesome-cursorrules-zh
 
-⭐ 243 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/holtwood/awesome-cursorrules-zh) · [官网](https://holtwood.github.io/awesome-cursorrules-zh/) · 个人维护 · 中文 README
+⭐ 243 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/holtwood/awesome-cursorrules-zh) · [官网](https://holtwood.github.io/awesome-cursorrules-zh/) · 个人维护 · 中文 README
 
 **Cursor AI 编程规则的中文翻译精选集（132 套，32 个领域）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "holtwood/awesome-cursorrules-zh 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
     y-axis "stars" 242 --> 245
     line [243, 244, 243, 243]
 ```
 
-2026-11-24 243 → 2026-12-23 243（+0）
+2026-11-25 243 → 2026-12-24 243（+0）
 
 
 ---

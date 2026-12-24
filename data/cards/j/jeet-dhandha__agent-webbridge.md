@@ -1,6 +1,6 @@
 # jeet-dhandha/agent-webbridge
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/jeet-dhandha/agent-webbridge) · [官网](https://jeet-dhandha.github.io/agent-webbridge/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jeet-dhandha/agent-webbridge) · [官网](https://jeet-dhandha.github.io/agent-webbridge/) · 个人维护
 
 **让 AI agent 驱动本机已登录 Chrome 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jeet-dhandha/agent-webbridge 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 13（+0）
 
 
 ---

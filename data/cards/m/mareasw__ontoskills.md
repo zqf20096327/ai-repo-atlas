@@ -1,6 +1,6 @@
 # mareasw/ontoskills
 
-⭐ 24 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mareasw/ontoskills) · [官网](https://ontoskills.sh) · 组织维护 · 中文 README
 
 **把 SKILL.md 与文档编译为可确定性查询的 OWL 2 本体的 agent 知识工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mareasw/ontoskills 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

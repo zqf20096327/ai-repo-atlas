@@ -1,6 +1,6 @@
 # wjsghk7664/AmpereXceed
 
-⭐ 11 · Cuda · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · 个人维护
+⭐ 13 · Cuda · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wjsghk7664/AmpereXceed) · 个人维护
 
 **面向 Ampere GPU 的 C++20/CUDA LLM 推理引擎与 HTTP 服务**
 
@@ -39,6 +39,18 @@
 
 > L10: **AmpereXceed** is a standalone C++20/CUDA inference engine specialized for **NVIDIA Ampere (`sm_80` + `sm_86`)**.
 > L16: - **Offloading & Serving**: **AVX2 / zero-copy `mmap` CPU offloading**, `--lang-guard`, and an OpenAI/Anthropic/Oll
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wjsghk7664/AmpereXceed 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 14
+    line [11, 13]
+```
+
+2026-12-23 11 → 2026-12-24 13（+2）
 
 
 ---

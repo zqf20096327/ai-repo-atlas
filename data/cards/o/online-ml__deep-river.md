@@ -44,13 +44,13 @@ Python 库，将 river 的在线机器学习 API 与 PyTorch 的神经网络构�
 
 ```mermaid
 xychart-beta
-    title "online-ml/deep-river 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "online-ml/deep-river 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 177 --> 181
-    line [178, 180]
+    line [178, 180, 180]
 ```
 
-2026-11-24 178 → 2026-12-23 180（+2）
+2026-11-25 178 → 2026-12-24 180（+2）
 
 
 ---

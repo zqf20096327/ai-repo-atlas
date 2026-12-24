@@ -1,6 +1,6 @@
 # Alllynnn/lark-doppel
 
-⭐ 5 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Alllynnn/lark-doppel) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Alllynnn/lark-doppel) · 个人维护 · 中文 README
 
 **以飞书为统一入口的多 Agent 协作开源模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alllynnn/lark-doppel 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-12", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-12 4 → 2026-12-23 5（+1）
+2026-12-12 4 → 2026-12-24 6（+2）
 
 
 ---

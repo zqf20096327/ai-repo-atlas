@@ -46,12 +46,12 @@ Foundry Nuke 的 Python 插件：将 ComfyUI 工作流转换为可复用的 Nuke
 ```mermaid
 xychart-beta
     title "francescolorussi/Nukomfy 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-24 36 → 2026-12-23 37（+1）
+2026-11-25 36 → 2026-12-24 37（+1）
 
 
 ---

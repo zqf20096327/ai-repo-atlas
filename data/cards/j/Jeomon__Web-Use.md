@@ -1,6 +1,6 @@
 # Jeomon/Web-Use
 
-⭐ 306 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Jeomon/Web-Use) · 个人维护
+⭐ 305 · Python · MIT · 推送 2026-08-06 · [GitHub](https://github.com/Jeomon/Web-Use) · 个人维护
 
 **基于 CDP 与 LLM 的自主浏览器代理框架**
 
@@ -45,12 +45,12 @@ Python 编写的浏览器自动化代理框架：通过 Chrome DevTools Protocol
 ```mermaid
 xychart-beta
     title "Jeomon/Web-Use 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 305 --> 308
-    line [306, 307, 306, 306]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 304 --> 308
+    line [306, 307, 306, 305]
 ```
 
-2026-11-24 306 → 2026-12-23 306（+0）
+2026-11-25 306 → 2026-12-24 305（-1）
 
 
 ---

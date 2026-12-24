@@ -1,6 +1,6 @@
 # foodaka/openllmrank
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/foodaka/openllmrank) · [官网](https://openllmrank.io) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/foodaka/openllmrank) · [官网](https://openllmrank.io) · 个人维护
 
 **CLI 工具：测量各大 AI 引擎对品牌的引用与竞品差距**
 
@@ -45,12 +45,12 @@ Bun workspace monorepo，核心是发布到 npm 的 MIT 开源 CLI：通过 Open
 ```mermaid
 xychart-beta
     title "foodaka/openllmrank 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-12 11 → 2026-12-23 11（+0）
+2026-12-12 11 → 2026-12-24 11（+0）
 
 
 ---

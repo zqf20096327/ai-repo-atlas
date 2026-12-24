@@ -1,6 +1,6 @@
 # AnastasiyaW/codex-claude-code-config
 
-⭐ 220 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/AnastasiyaW/codex-claude-code-config) · 个人维护
+⭐ 220 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AnastasiyaW/codex-claude-code-config) · 个人维护
 
 **给 Claude Code/Codex 编码 agent 的配置套件：原则、钩子与技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnastasiyaW/codex-claude-code-config 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-21", "2026-12-24"]
     y-axis "stars" 214 --> 221
     line [215, 216, 217, 218, 219, 220, 219, 220, 220]
 ```
 
-2026-11-24 215 → 2026-12-23 220（+5）
+2026-11-25 215 → 2026-12-24 220（+5）
 
 
 ---

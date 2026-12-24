@@ -1,6 +1,6 @@
 # kamdavad2152-bit/coregold-usdt-vcc-advanced-safety-finops-guide
 
-⭐ 106 · 推送 2026-11-17 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-advanced-safety-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 105 · 推送 2026-11-17 · [GitHub](https://github.com/kamdavad2152-bit/coregold-usdt-vcc-advanced-safety-finops-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海外 AI 订阅用户的虚拟卡安全与预算治理教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kamdavad2152-bit/coregold-usdt-vcc-advanced-safety-finops-guide 星数(近 16 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 25 --> 136
-    line [34, 54, 81, 96, 110, 113, 114, 116, 117, 123, 127, 126, 124, 119, 118, 106]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 47 --> 134
+    line [54, 81, 96, 110, 113, 114, 116, 117, 123, 127, 126, 124, 119, 118, 106, 105]
 ```
 
-2026-11-24 34 → 2026-12-23 106（+72）
+2026-11-25 54 → 2026-12-24 105（+51）
 
 
 ---

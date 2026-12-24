@@ -1,6 +1,6 @@
 # shiker1996/jianzi-editroom
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://wechat-newsroom-guide.vercel.app/) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/shiker1996/jianzi-editroom) · [官网](https://jianzi-editroom.vercel.app/) · 个人维护 · 中文 README
 
 **给公众号作者的本地优先内容编辑与图文生产工作台**
 
@@ -41,6 +41,18 @@
 > L36: ### 让 AI 参与判断，但把编辑权留给你
 > L44: ### 像桌面软件一样工作
 > L73: 见字既可以独立运行，也可以作为本机内容工作台接入外部 Agent。通过 MCP 与项目 Skills，Codex、WorkBuddy、DeepSeek Harness、Kimi 等支持本机 MCP 的 Agent 客户端可以读取账
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shiker1996/jianzi-editroom 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-23 18 → 2026-12-24 18（+0）
 
 
 ---

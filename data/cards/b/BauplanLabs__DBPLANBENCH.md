@@ -1,6 +1,6 @@
 # BauplanLabs/DBPLANBENCH
 
-⭐ 35 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/BauplanLabs/DBPLANBENCH) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/BauplanLabs/DBPLANBENCH) · 组织维护
 
 **用 LLM 进化采样优化 SQL 物理执行计划的论文复现工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "BauplanLabs/DBPLANBENCH 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-24 34 → 2026-12-23 35（+1）
+2026-11-25 34 → 2026-12-24 36（+2）
 
 
 ---

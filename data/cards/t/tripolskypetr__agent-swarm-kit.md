@@ -1,6 +1,6 @@
 # tripolskypetr/agent-swarm-kit
 
-⭐ 39 · TypeScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/tripolskypetr/agent-swarm-kit) · [官网](https://agent-swarm.github.io/) · 个人维护
+⭐ 40 · TypeScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/tripolskypetr/agent-swarm-kit) · [官网](https://agent-swarm.github.io/) · 个人维护
 
 **构建多智能体编排系统的 TypeScript 库，面向开发者**
 
@@ -46,12 +46,12 @@ TypeScript 多智能体编排库，不绑定特定框架：通过 addAgent/addSw
 ```mermaid
 xychart-beta
     title "tripolskypetr/agent-swarm-kit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-24 39 → 2026-12-23 39（+0）
+2026-11-25 39 → 2026-12-24 40（+1）
 
 
 ---

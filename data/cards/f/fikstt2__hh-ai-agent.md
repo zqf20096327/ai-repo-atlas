@@ -1,6 +1,6 @@
 # fikstt2/hh-ai-agent
 
-⭐ 267 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fikstt2/hh-ai-agent) · 个人维护
+⭐ 265 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/fikstt2/hh-ai-agent) · 个人维护
 
 **HH.ru 求职自动应答机器人：LLM 筛选职位并生成求职信**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fikstt2/hh-ai-agent 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-05", "2026-12-13", "2026-12-23"]
+    title "fikstt2/hh-ai-agent 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-05", "2026-12-13", "2026-12-24"]
     y-axis "stars" 263 --> 268
-    line [265, 264, 265, 266, 267, 267]
+    line [264, 265, 266, 267, 265]
 ```
 
-2026-11-24 265 → 2026-12-23 267（+2）
+2026-11-25 264 → 2026-12-24 265（+1）
 
 
 ---

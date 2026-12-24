@@ -1,6 +1,6 @@
 # guimatheus92/social-knowledge-base
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guimatheus92/social-knowledge-base) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/guimatheus92/social-knowledge-base) · 个人维护
 
 **把创作者短视频转成可检索知识库的自托管应用（下载+转录+RAG）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "guimatheus92/social-knowledge-base 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-05", "2026-12-23"]
+    title "guimatheus92/social-knowledge-base 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-05", "2026-12-23", "2026-12-24"]
     y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17]
+    line [14, 15, 16, 17, 17]
 ```
 
-2026-11-24 14 → 2026-12-23 17（+3）
+2026-11-25 14 → 2026-12-24 17（+3）
 
 
 ---

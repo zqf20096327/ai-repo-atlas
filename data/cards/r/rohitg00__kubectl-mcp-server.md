@@ -1,6 +1,6 @@
 # rohitg00/kubectl-mcp-server
 
-⭐ 979 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rohitg00/kubectl-mcp-server) · [官网](https://hub.docker.com/mcp/server/kubectl-mcp-server/overview) · 个人维护
+⭐ 978 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rohitg00/kubectl-mcp-server) · [官网](https://hub.docker.com/mcp/server/kubectl-mcp-server/overview) · 个人维护
 
 **通过自然语言对话管理 Kubernetes 集群的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rohitg00/kubectl-mcp-server 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-24"]
     y-axis "stars" 972 --> 980
-    line [976, 975, 974, 973, 975, 976, 977, 978, 979, 979]
+    line [976, 975, 974, 973, 975, 976, 977, 978, 979, 978]
 ```
 
-2026-11-24 976 → 2026-12-23 979（+3）
+2026-11-25 976 → 2026-12-24 978（+2）
 
 
 ---

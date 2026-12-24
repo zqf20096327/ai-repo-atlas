@@ -1,6 +1,6 @@
 # HeadyZhang/agent-audit
 
-⭐ 255 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/HeadyZhang/agent-audit) · [官网](https://headyzhang.github.io/agent-audit/) · 个人维护
+⭐ 254 · Python · MIT · 推送 2026-09-13 · [GitHub](https://github.com/HeadyZhang/agent-audit) · [官网](https://headyzhang.github.io/agent-audit/) · 个人维护
 
 **AI agent 代码静态安全扫描器：检测提示注入、MCP 配置风险**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HeadyZhang/agent-audit 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 248 --> 256
-    line [249, 250, 251, 252, 253, 254, 255, 255]
+    title "HeadyZhang/agent-audit 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 249 --> 256
+    line [250, 251, 252, 253, 254, 255, 254]
 ```
 
-2026-11-24 249 → 2026-12-23 255（+6）
+2026-11-25 250 → 2026-12-24 254（+4）
 
 
 ---

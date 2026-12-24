@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "vadimlitvimov-spec/ai-video-factory 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
+    title "vadimlitvimov-spec/ai-video-factory 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 3 --> 8
-    line [4, 5, 6, 7]
+    line [4, 5, 6, 7, 7]
 ```
 
-2026-12-17 4 → 2026-12-23 7（+3）
+2026-12-17 4 → 2026-12-24 7（+3）
 
 
 ---

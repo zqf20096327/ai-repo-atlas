@@ -1,6 +1,6 @@
 # icelab-research/icelab
 
-⭐ 25 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
+⭐ 25 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/icelab-research/icelab) · [官网](https://icelab.sh) · 组织维护
 
 **通过统一 API 让视频可搜索的服务配套 SDK 与文档库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "icelab-research/icelab 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-24"]
     y-axis "stars" 18 --> 26
     line [19, 21, 22, 23, 24, 25, 25]
 ```
 
-2026-11-24 19 → 2026-12-23 25（+6）
+2026-11-25 19 → 2026-12-24 25（+6）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/alphaevolve_repository_of_problems 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 240 --> 247
-    line [241, 243, 244, 245, 246, 246]
+    title "google-deepmind/alphaevolve_repository_of_problems 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 242 --> 247
+    line [243, 244, 245, 246, 246]
 ```
 
-2026-11-24 241 → 2026-12-23 246（+5）
+2026-11-25 243 → 2026-12-24 246（+3）
 
 
 ---

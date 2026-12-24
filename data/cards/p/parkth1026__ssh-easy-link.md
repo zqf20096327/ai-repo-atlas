@@ -1,6 +1,6 @@
 # parkth1026/ssh-easy-link
 
-⭐ 4 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/parkth1026/ssh-easy-link) · 个人维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/parkth1026/ssh-easy-link) · 个人维护 · 中文 README
 
 **为 AI agent 配置免密 SSH 的配对工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parkth1026/ssh-easy-link 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-23"]
+    x-axis ["2026-12-17", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-23 4（+0）
+2026-12-17 4 → 2026-12-24 4（+0）
 
 
 ---

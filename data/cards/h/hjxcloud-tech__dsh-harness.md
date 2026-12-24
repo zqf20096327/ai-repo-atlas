@@ -1,6 +1,6 @@
 # hjxcloud-tech/dsh-harness
 
-⭐ 43 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hjxcloud-tech/dsh-harness) · [官网](https://community.obsidian.md/plugins/dsh-harness) · 组织维护 · 中文 README
+⭐ 45 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hjxcloud-tech/dsh-harness) · [官网](https://community.obsidian.md/plugins/dsh-harness) · 组织维护 · 中文 README
 
 **在 Obsidian 内嵌入并管理 DSH 的桌面插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hjxcloud-tech/dsh-harness 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 42 --> 46
+    line [43, 45]
 ```
 
-2026-12-21 43 → 2026-12-23 43（+0）
+2026-12-21 43 → 2026-12-24 45（+2）
 
 
 ---

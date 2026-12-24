@@ -1,6 +1,6 @@
 # ruodaoai/ruodaomuse2api
 
-⭐ 3 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ruodaoai/ruodaomuse2api) · [官网](https://ruodao.com/open-source/ruodaomuse2api) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/ruodaoai/ruodaomuse2api) · [官网](https://ruodao.com/open-source/ruodaomuse2api) · 组织维护 · 中文 README
 
 **把 muse.ai 网页额度封装成 OpenAI 兼容本地 API 的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ruodaoai/ruodaomuse2api 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-23"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-23 3（+0）
+2026-12-14 3 → 2026-12-24 4（+1）
 
 
 ---

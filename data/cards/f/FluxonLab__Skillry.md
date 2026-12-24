@@ -1,6 +1,6 @@
 # FluxonLab/Skillry
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/FluxonLab/Skillry) · [官网](https://fluxonlab.com) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/FluxonLab/Skillry) · [官网](https://fluxonlab.com) · 组织维护
 
 **面向多平台 agent 运行时的可安装技能与子代理库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FluxonLab/Skillry 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-24 11 → 2026-12-23 14（+3）
+2026-11-25 11 → 2026-12-24 15（+4）
 
 
 ---

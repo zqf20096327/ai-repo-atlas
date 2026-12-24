@@ -1,6 +1,6 @@
 # ysichov/Smart-Debugger
 
-⭐ 69 · ABAP · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
+⭐ 69 · ABAP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ysichov/Smart-Debugger) · 个人维护
 
 **SAP GUI 的 ABAP 调试器脚本：记录每步变量并可回放追溯**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ysichov/Smart-Debugger 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-04", "2026-12-24"]
     y-axis "stars" 66 --> 70
     line [67, 68, 69, 69]
 ```
 
-2026-11-24 67 → 2026-12-23 69（+2）
+2026-11-25 67 → 2026-12-24 69（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # dinoy-raj/gemini-nano-playground
 
-⭐ 18 · Kotlin · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/dinoy-raj/gemini-nano-playground) · [官网](https://play.google.com/store/apps/details?id=com.dino.nanoplayground) · 个人维护
+⭐ 19 · Kotlin · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/dinoy-raj/gemini-nano-playground) · [官网](https://play.google.com/store/apps/details?id=com.dino.nanoplayground) · 个人维护
 
 **在安卓手机上直接试用 Gemini Nano 本地模型的应用**
 
@@ -45,12 +45,12 @@ Android 应用，通过 ML Kit GenAI Prompt API（com.google.mlkit:genai-prompt�
 ```mermaid
 xychart-beta
     title "dinoy-raj/gemini-nano-playground 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-24 17 → 2026-12-23 18（+1）
+2026-11-25 17 → 2026-12-24 19（+2）
 
 
 ---

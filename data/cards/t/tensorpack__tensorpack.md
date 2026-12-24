@@ -41,6 +41,18 @@
 > L12: 1. Focus on __training speed__.
 > L25: 3. Focus on reproducible and flexible research:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tensorpack/tensorpack 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6276 --> 6278
+    line [6277, 6277]
+```
+
+2026-12-23 6,277 → 2026-12-24 6,277（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `eb4599788f7d` · [字段定义](../../DATASET.md)*

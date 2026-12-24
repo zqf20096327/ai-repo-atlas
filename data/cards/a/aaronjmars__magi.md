@@ -1,6 +1,6 @@
 # aaronjmars/magi
 
-⭐ 11 · JavaScript · 推送 2026-12-09 · [GitHub](https://github.com/aaronjmars/magi) · 个人维护
+⭐ 12 · JavaScript · 推送 2026-12-09 · [GitHub](https://github.com/aaronjmars/magi) · 个人维护
 
 **Farcaster 的 meme 语义搜索引擎：AI 驱动的表情包检索 UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaronjmars/magi 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeHor-Labs/mcp-agro-brasil
 
-⭐ 71 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DeHor-Labs/mcp-agro-brasil) · [官网](https://dehor.dev) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DeHor-Labs/mcp-agro-brasil) · [官网](https://dehor.dev) · 个人维护
 
 **巴西农业数据的 MCP 服务器：牛/大豆/玉米/奶价与汇率等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeHor-Labs/mcp-agro-brasil 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 70 --> 72
-    line [71, 71]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 70 --> 73
+    line [71, 72]
 ```
 
-2026-11-24 71 → 2026-12-23 71（+0）
+2026-11-25 71 → 2026-12-24 72（+1）
 
 
 ---

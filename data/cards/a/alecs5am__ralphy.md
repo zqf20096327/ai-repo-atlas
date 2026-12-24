@@ -45,13 +45,13 @@ Ralphy 以插件形式接入 Claude Code、Codex 或任何读取 skills 的 Agen
 
 ```mermaid
 xychart-beta
-    title "alecs5am/ralphy 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-23"]
-    y-axis "stars" 143 --> 147
-    line [144, 145, 146, 146]
+    title "alecs5am/ralphy 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-24"]
+    y-axis "stars" 144 --> 147
+    line [145, 146, 146]
 ```
 
-2026-11-24 144 → 2026-12-23 146（+2）
+2026-11-25 145 → 2026-12-24 146（+1）
 
 
 ---

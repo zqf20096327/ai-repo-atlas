@@ -1,6 +1,6 @@
 # JS-banana/deals
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
 
 **中英双语软件优惠目录：比价格、优惠码与截止日期**
 
@@ -39,6 +39,18 @@
 
 > L21: Use Node.js 22.18 or later, pnpm 12.21.0, and Docker with Compose. From the root of a fresh clone, run these comman
 > L39: |apps/worker|Automated deal collection, AI extraction and verification, translation, and logo sync|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "JS-banana/deals 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

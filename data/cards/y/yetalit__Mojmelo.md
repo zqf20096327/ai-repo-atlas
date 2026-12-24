@@ -1,6 +1,6 @@
 # yetalit/Mojmelo
 
-⭐ 84 · Mojo · BSD-3-Clause · 推送 2026-12-17 · [GitHub](https://github.com/yetalit/Mojmelo) · [官网](https://yetalit.github.io/Mojmelo/index.html) · 个人维护
+⭐ 84 · Mojo · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/yetalit/Mojmelo) · [官网](https://yetalit.github.io/Mojmelo/index.html) · 个人维护
 
 **给 Mojo 开发者的纯 Mojo 机器学习算法库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yetalit/Mojmelo 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 83 --> 85
     line [84, 84]
 ```
 
-2026-11-24 84 → 2026-12-23 84（+0）
+2026-11-25 84 → 2026-12-24 84（+0）
 
 
 ---

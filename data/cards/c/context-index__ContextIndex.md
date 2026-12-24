@@ -1,6 +1,6 @@
 # context-index/ContextIndex
 
-⭐ 3 · C# · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/context-index/ContextIndex) · [官网](https://contextindex.ch) · 组织维护
+⭐ 3 · C# · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/context-index/ContextIndex) · [官网](https://contextindex.ch) · 组织维护
 
 **面向开发者与 AI 编程代理的离线代码知识引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "context-index/ContextIndex 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-23"]
+    x-axis ["2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-23 3（+0）
+2026-12-10 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # therealpan/scout
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/therealpan/scout) · [官网](https://scout.pallanca.net) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/therealpan/scout) · [官网](https://scout.pallanca.net) · 个人维护 · 中文 README
 
 **对话式 B2B 线索发现工具：从官方工商登记查找并排名企业**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "therealpan/scout 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 4 --> 7
     line [5, 6, 6]
 ```
 
-2026-12-18 5 → 2026-12-23 6（+1）
+2026-12-18 5 → 2026-12-24 6（+1）
 
 
 ---

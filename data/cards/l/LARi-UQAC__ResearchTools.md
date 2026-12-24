@@ -1,6 +1,6 @@
 # LARi-UQAC/ResearchTools
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/LARi-UQAC/ResearchTools) · [官网](https://lari-uqac.github.io/ResearchTools/) · 组织维护
+⭐ 17 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/LARi-UQAC/ResearchTools) · [官网](https://lari-uqac.github.io/ResearchTools/) · 组织维护
 
 **面向研究者的 AI 辅助工具箱：审计论文/论文/代码/PCB/CAD 设计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LARi-UQAC/ResearchTools 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-22", "2026-12-24"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-24 15 → 2026-12-23 17（+2）
+2026-11-25 15 → 2026-12-24 17（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Pedal-Intelligence/saypi-userscript
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Pedal-Intelligence/saypi-userscript) · [官网](https://www.saypi.ai/) · 组织维护
+⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Pedal-Intelligence/saypi-userscript) · [官网](https://www.saypi.ai/) · 组织维护
 
 **为 Pi/Claude/ChatGPT 提供免手语音交互的浏览器扩展**
 
@@ -46,12 +46,12 @@ Say, Pi 是一款浏览器扩展，为 Pi.ai、Claude.ai 与 ChatGPT 添加多�
 ```mermaid
 xychart-beta
     title "Pedal-Intelligence/saypi-userscript 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-24 25 → 2026-12-23 25（+0）
+2026-11-25 25 → 2026-12-24 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kmkarakaya/ragstation
 
-⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
+⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
 **自托管 RAG 服务器：为文档检索与引用回答提供多集合管理后端**
 
@@ -46,13 +46,13 @@ LLM 无关的自托管检索服务器：上传或就地读取本地文件夹中�
 
 ```mermaid
 xychart-beta
-    title "kmkarakaya/ragstation 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-23"]
+    title "kmkarakaya/ragstation 星数(近 8 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-23", "2026-12-24"]
     y-axis "stars" 23 --> 55
-    line [25, 28, 29, 35, 41, 50, 53]
+    line [25, 28, 29, 35, 41, 50, 53, 53]
 ```
 
-2026-12-07 25 → 2026-12-23 53（+28）
+2026-12-07 25 → 2026-12-24 53（+28）
 
 
 ---

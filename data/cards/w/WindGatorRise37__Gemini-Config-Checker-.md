@@ -1,6 +1,6 @@
 # WindGatorRise37/Gemini-Config-Checker-
 
-⭐ 252 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WindGatorRise37/Gemini-Config-Checker-) · 个人维护
+⭐ 251 · Makefile · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/WindGatorRise37/Gemini-Config-Checker-) · 个人维护
 
 **测试代理配置能否进入 Google AI Studio/Gemini 的链路扫描工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "WindGatorRise37/Gemini-Config-Checker- 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 231 --> 490
-    line [469, 464, 451, 253, 252, 252]
+    title "WindGatorRise37/Gemini-Config-Checker- 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 230 --> 485
+    line [464, 451, 253, 252, 251]
 ```
 
-2026-11-24 469 → 2026-12-23 252（-217）
+2026-11-25 464 → 2026-12-24 251（-213）
 
 
 ---

@@ -42,6 +42,18 @@
 > L15: Brok Bot is a pure-Swift macOS 14+ application (Apple Silicon) with zero Electron overhead, zero platform fees, and
 > L20: - **Pure-Swift BYOK & Local Models:** Native Swift streaming and tool-calling clients for **OpenAI Chat Completions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sam-eer12/brok-bot 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bb68ae9fc884` · [字段定义](../../DATASET.md)*

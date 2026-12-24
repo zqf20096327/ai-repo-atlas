@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NJUxlj/Travel-Agent-based-on-Qwen2-RLHF 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "NJUxlj/Travel-Agent-based-on-Qwen2-RLHF 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 82 --> 85
-    line [83, 84]
+    line [83, 84, 84]
 ```
 
-2026-11-24 83 → 2026-12-23 84（+1）
+2026-11-25 83 → 2026-12-24 84（+1）
 
 
 ---

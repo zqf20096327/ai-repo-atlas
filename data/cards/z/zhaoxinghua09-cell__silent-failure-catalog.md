@@ -1,6 +1,6 @@
 # zhaoxinghua09-cell/silent-failure-catalog
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/zhaoxinghua09-cell/silent-failure-catalog) · [官网](https://zhaoxinghua09-cell.github.io/silent-failure-catalog/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向 CI/测试/数据管道/Agent 的静默失效模式编目与检测**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

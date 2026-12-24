@@ -1,6 +1,6 @@
 # WanX609/PhotoMind
 
-⭐ 8 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/WanX609/PhotoMind) · 个人维护 · 中文 README
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/WanX609/PhotoMind) · 个人维护 · 中文 README
 
 **供 LLM agent 逐笔作画并导出分层 PSD 的无头绘画引擎**
 
@@ -39,6 +39,18 @@ PhotoMind 提供一个无头绘画引擎（Python 包 impasto），agent 通过 
 
 > L32: - Give your agent Python, CLI or MCP tools to paint directly, without clicking through menus.
 > L38: Connect Codex, Claude Code or DeepSeek Harness. Your agent supplies the model. PhotoMind runs the drawing engine lo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "WanX609/PhotoMind 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
+```
+
+2026-12-23 8 → 2026-12-24 9（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZakeryZhu/Agent-for-Research
 
-⭐ 75 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
+⭐ 84 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
 
 **给 Zotero 用户的文献研究助手插件：读 PDF、OCR、检索与溯源引用**
 
@@ -41,6 +41,18 @@
 > L3:  Search and compare papers in Zotero. Follow citations back to the source.
 > L35:  Ask about a passage or figure and follow a citation back to the PDF page.
 > L164:  Zotero PDFs feed a local index with optional OCR. The research agent combines relevant passages with optional web
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZakeryZhu/Agent-for-Research 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 74 --> 85
+    line [75, 84]
+```
+
+2026-12-23 75 → 2026-12-24 84（+9）
 
 
 ---

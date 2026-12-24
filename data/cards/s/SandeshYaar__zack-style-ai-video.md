@@ -1,6 +1,6 @@
 # SandeshYaar/zack-style-ai-video
 
-⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
 
 **把一个问题变成 3D 科普短视频的 agent 制作流水线**
 
@@ -40,6 +40,18 @@
 > L14: **Zack D Films AI Video Generator** is an agent-native production pipeline for fast, curiosity-driven 3D shorts. Gi
 > L16: It runs through the **MuAPI platform** (`api.muapi.ai`) with local **Python** and **ffmpeg**, and can be used from 
 > L92: |Production stage|Integration|Output|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SandeshYaar/zack-style-ai-video 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 28 --> 32
+    line [29, 31]
+```
+
+2026-12-23 29 → 2026-12-24 31（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # wmaslonek/guardian-db
 
-⭐ 216 · Rust · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/wmaslonek/guardian-db) · [官网](https://www.willsearch.com.br) · 个人维护
+⭐ 221 · Rust · Apache-2.0 · 推送 2026-08-04 · [GitHub](https://github.com/wmaslonek/guardian-db) · [官网](https://www.willsearch.com.br) · 个人维护
 
 **基于 Rust 与 Iroh 的本地优先 P2P 去中心化数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wmaslonek/guardian-db 星数(近 4 点)"
-    x-axis ["2026-11-16", "2026-12-14", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 213 --> 217
-    line [214, 215, 216, 216]
+    x-axis ["2026-11-17", "2026-12-14", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 213 --> 222
+    line [214, 215, 216, 221]
 ```
 
-2026-11-16 214 → 2026-12-23 216（+2）
+2026-11-17 214 → 2026-12-24 221（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # dbcls/togomcp
 
-⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
 
 **让 AI 助手经 SPARQL 查询生命科学 RDF 数据库的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dbcls/togomcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-12", "2026-12-24"]
     y-axis "stars" 21 --> 25
     line [22, 23, 24, 24]
 ```
 
-2026-11-24 22 → 2026-12-23 24（+2）
+2026-11-25 22 → 2026-12-24 24（+2）
 
 
 ---

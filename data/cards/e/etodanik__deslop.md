@@ -40,6 +40,18 @@
 > L3: deslop is a Claude skill that revises a draft to remove the fingerprints of LLM-generated prose. Its rules come from
 > L27: Then ask Claude to "deslop this", "make this sound less like AI", or "run a slop pass" on a draft.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "etodanik/deslop 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-23 58 → 2026-12-24 58（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `26665f5c35a0` · [字段定义](../../DATASET.md)*

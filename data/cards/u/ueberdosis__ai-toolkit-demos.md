@@ -1,6 +1,6 @@
 # ueberdosis/ai-toolkit-demos
 
-⭐ 26 · TypeScript · 推送 2026-12-18 · [GitHub](https://github.com/ueberdosis/ai-toolkit-demos) · [官网](https://tiptap.dev/docs/content-ai/capabilities/ai-toolkit/overview) · 组织维护
+⭐ 26 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/ueberdosis/ai-toolkit-demos) · [官网](https://tiptap.dev/docs/content-ai/capabilities/ai-toolkit/overview) · 组织维护
 
 **Tiptap AI Toolkit 的 Next.js 演示合集，面向开发者**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ueberdosis/ai-toolkit-demos 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-24 25 → 2026-12-23 26（+1）
+2026-11-25 25 → 2026-12-24 26（+1）
 
 
 ---

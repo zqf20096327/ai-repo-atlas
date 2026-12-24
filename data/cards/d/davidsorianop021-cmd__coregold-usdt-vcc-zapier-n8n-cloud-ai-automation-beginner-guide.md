@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide
 
-⭐ 23 · 推送 2026-12-18 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 37 · 推送 2026-12-18 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手：用 CoreGold 虚拟卡管控 Zapier/n8n AI 自动化订阅支出**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 6 --> 24
-    line [7, 17, 23]
+    title "davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4 --> 40
+    line [7, 17, 23, 37]
 ```
 
-2026-12-19 7 → 2026-12-23 23（+16）
+2026-12-19 7 → 2026-12-24 37（+30）
 
 
 ---

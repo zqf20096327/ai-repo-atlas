@@ -1,6 +1,6 @@
 # jjwheatley/mini-rag
 
-⭐ 18 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/jjwheatley/mini-rag) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-11-07 · [GitHub](https://github.com/jjwheatley/mini-rag) · 个人维护
 
 **Obsidian 插件：用本地 LLM 对笔记做检索问答与摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jjwheatley/mini-rag 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 18（+0）
+2026-11-25 18 → 2026-12-24 19（+1）
 
 
 ---

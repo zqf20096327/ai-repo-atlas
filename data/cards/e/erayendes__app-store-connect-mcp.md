@@ -1,6 +1,6 @@
 # erayendes/app-store-connect-mcp
 
-⭐ 76 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
+⭐ 76 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/erayendes/app-store-connect-mcp) · [官网](https://npmjs.com/package/@erayendes/asc-mcp) · 个人维护
 
 **让 AI 通过 MCP 操作 App Store Connect 与 TestFlight**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "erayendes/app-store-connect-mcp 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-12", "2026-12-23"]
-    y-axis "stars" 72 --> 77
-    line [73, 74, 75, 76, 76]
+    title "erayendes/app-store-connect-mcp 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
+    y-axis "stars" 73 --> 77
+    line [74, 75, 76, 76]
 ```
 
-2026-11-24 73 → 2026-12-23 76（+3）
+2026-11-25 74 → 2026-12-24 76（+2）
 
 
 ---

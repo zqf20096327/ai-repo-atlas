@@ -1,6 +1,6 @@
 # The-Bazzar/SubFlow-Parakeet
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
 
 **视频字幕自动化流水线与桌面工作台：识别、翻译、对轴、审校**
 
@@ -41,6 +41,18 @@
 > L3:  跨平台视频字幕自动化流水线与现代桌面工作台（Tauri 2 + React 19 + FastAPI）。
 > L29: - **防伤词多引擎听录**：默认搭载 **Parakeet TDT ONNX**（Silero VAD + 100ms RMS 能量谷底切窗，英文路由 `v2`、25 语种路由 `v3`，CPU 自动 `int8` 量化），支持
 > L30: - **双模式语义翻译**：支持 **AI Harness**（`antigravity` / `codex` / `deepseek` 自主完成联网术语查证、审阅、翻译、断句与 `inspect-frame` 帧核查）与 **直
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "The-Bazzar/SubFlow-Parakeet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

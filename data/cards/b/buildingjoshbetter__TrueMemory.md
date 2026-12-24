@@ -1,6 +1,6 @@
 # buildingjoshbetter/TrueMemory
 
-⭐ 384 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/buildingjoshbetter/TrueMemory) · [官网](https://truememory.net) · 个人维护
+⭐ 384 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/buildingjoshbetter/TrueMemory) · [官网](https://truememory.net) · 个人维护
 
 **本地优先的 AI agent 自动记忆层：自动捕获与召回对话记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "buildingjoshbetter/TrueMemory 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-12-13", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-12-13", "2026-12-22", "2026-12-24"]
     y-axis "stars" 383 --> 386
     line [385, 384, 385, 384, 384]
 ```
 
-2026-11-24 385 → 2026-12-23 384（-1）
+2026-11-25 385 → 2026-12-24 384（-1）
 
 
 ---

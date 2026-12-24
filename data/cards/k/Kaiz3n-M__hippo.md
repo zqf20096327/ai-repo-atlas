@@ -1,6 +1,6 @@
 # Kaiz3n-M/hippo
 
-⭐ 3 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
 
 **为 AI 编码代理提供本地长期记忆的 MCP 服务**
 
@@ -40,6 +40,18 @@ hippo 是一个运行在本机的长期记忆层，通过 MCP 为 Claude Code、
 > L5:  Local long-term memory for AI coding agents.
 > L6:  Runs on your machine, on the CPU · no LLM calls by default · nothing sent to the cloud · speaks MCP
 > L217: (about 100 tokens) asking it to call `recall`. Any other MCP client works too,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kaiz3n-M/hippo 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

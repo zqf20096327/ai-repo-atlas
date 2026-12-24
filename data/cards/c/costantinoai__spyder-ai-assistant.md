@@ -1,6 +1,6 @@
 # costantinoai/spyder-ai-assistant
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/costantinoai/spyder-ai-assistant) · [官网](https://pypi.org/project/spyder-ai-assistant/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/costantinoai/spyder-ai-assistant) · [官网](https://pypi.org/project/spyder-ai-assistant/) · 个人维护
 
 **Spyder IDE 的本地 AI 助手插件：聊天、内联补全与内核变量检查**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "costantinoai/spyder-ai-assistant 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-18", "2026-12-23"]
+    title "costantinoai/spyder-ai-assistant 星数(近 4 点)"
+    x-axis ["2026-12-07", "2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-07 10 → 2026-12-23 12（+2）
+2026-12-07 10 → 2026-12-24 12（+2）
 
 
 ---

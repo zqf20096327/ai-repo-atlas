@@ -1,6 +1,6 @@
 # suryanshsk/Python-Voice-Assistant-Suryanshsk
 
-⭐ 57 · Jupyter Notebook · MIT · 推送 2026-03-05 · [GitHub](https://github.com/suryanshsk/Python-Voice-Assistant-Suryanshsk) · 个人维护
+⭐ 56 · Jupyter Notebook · MIT · 推送 2026-03-05 · [GitHub](https://github.com/suryanshsk/Python-Voice-Assistant-Suryanshsk) · 个人维护
 
 **调用 Gemini AI 的 Python 语音助手，含天气/新闻/音乐等功能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "suryanshsk/Python-Voice-Assistant-Suryanshsk 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 55 --> 58
+    line [57, 56]
 ```
 
-2026-11-24 57 → 2026-12-23 57（+0）
+2026-11-25 57 → 2026-12-24 56（-1）
 
 
 ---

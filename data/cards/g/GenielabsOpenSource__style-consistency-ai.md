@@ -1,6 +1,6 @@
 # GenielabsOpenSource/style-consistency-ai
 
-⭐ 16 · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/GenielabsOpenSource/style-consistency-ai) · 组织维护
+⭐ 17 · NOASSERTION · 推送 2026-08-01 · [GitHub](https://github.com/GenielabsOpenSource/style-consistency-ai) · 组织维护
 
 **保持 AI 生成角色/画风一致性的 Claude Agent 技能包（免训练）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "GenielabsOpenSource/style-consistency-ai 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-11-24 13 → 2026-12-23 16（+3）
+2026-11-25 13 → 2026-12-24 17（+4）
 
 
 ---

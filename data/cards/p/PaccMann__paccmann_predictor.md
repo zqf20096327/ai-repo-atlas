@@ -46,12 +46,12 @@ PaccMann 的 PyTorch 实现，用于药物相互作用预测，包含抗癌药�
 ```mermaid
 xychart-beta
     title "PaccMann/paccmann_predictor 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-24 53 → 2026-12-23 53（+0）
+2026-11-25 53 → 2026-12-24 53（+0）
 
 
 ---

@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "mezentsevs/github-repo-to-single-file 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-20", "2026-12-23"]
+    title "mezentsevs/github-repo-to-single-file 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-20", "2026-12-23", "2026-12-24"]
     y-axis "stars" 11 --> 15
-    line [12, 13, 14]
+    line [12, 13, 14, 14]
 ```
 
-2026-11-24 12 → 2026-12-23 14（+2）
+2026-11-25 12 → 2026-12-24 14（+2）
 
 
 ---

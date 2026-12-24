@@ -1,6 +1,6 @@
 # Artificial-Sweetener/WhiteRabbit
 
-⭐ 87 · Python · AGPL-3.0 · 推送 2026-07-28 · [GitHub](https://github.com/Artificial-Sweetener/WhiteRabbit) · [官网](https://artificialsweeter.ai) · 个人维护 · 中文 README
+⭐ 88 · Python · AGPL-3.0 · 推送 2026-07-28 · [GitHub](https://github.com/Artificial-Sweetener/WhiteRabbit) · [官网](https://artificialsweeter.ai) · 个人维护 · 中文 README
 
 **给 ComfyUI 用户的视频帧处理节点包：补帧、变速、无缝循环与批量缩放**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Artificial-Sweetener/WhiteRabbit 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 86 --> 89
+    line [87, 88]
 ```
 
-2026-11-24 87 → 2026-12-23 87（+0）
+2026-11-25 87 → 2026-12-24 88（+1）
 
 
 ---

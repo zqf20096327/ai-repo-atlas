@@ -44,13 +44,13 @@ ToolBake 是一个创建自定义工具的平台：在浏览器中定义 UI 组�
 
 ```mermaid
 xychart-beta
-    title "WonderfulSoap/ToolBake 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "WonderfulSoap/ToolBake 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 25 --> 28
-    line [26, 27]
+    line [26, 27, 27]
 ```
 
-2026-11-24 26 → 2026-12-23 27（+1）
+2026-11-25 26 → 2026-12-24 27（+1）
 
 
 ---

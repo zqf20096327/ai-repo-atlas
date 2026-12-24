@@ -44,13 +44,13 @@ oobabooga/text-generation-webui 的扩展：让本地 LLM 通过原生工具调�
 
 ```mermaid
 xychart-beta
-    title "mamei16/LLM_Web_search 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 284 --> 288
-    line [285, 286, 287, 287]
+    title "mamei16/LLM_Web_search 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 285 --> 288
+    line [286, 287, 287]
 ```
 
-2026-11-24 285 → 2026-12-23 287（+2）
+2026-11-25 286 → 2026-12-24 287（+1）
 
 
 ---

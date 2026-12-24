@@ -1,6 +1,6 @@
 # brianirish/laravel-mcp-companion
 
-⭐ 38 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/brianirish/laravel-mcp-companion) · [官网](https://pypi.org/project/laravel-mcp-companion/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/brianirish/laravel-mcp-companion) · [官网](https://pypi.org/project/laravel-mcp-companion/) · 个人维护
 
 **为 AI 助手本地提供全版本 Laravel 文档的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "brianirish/laravel-mcp-companion 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-05", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
     y-axis "stars" 37 --> 40
     line [39, 38, 38]
 ```
 
-2026-11-24 39 → 2026-12-23 38（-1）
+2026-11-25 39 → 2026-12-24 38（-1）
 
 
 ---

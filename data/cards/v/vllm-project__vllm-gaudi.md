@@ -1,6 +1,6 @@
 # vllm-project/vllm-gaudi
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-gaudi) · 组织维护
 
 **为 vLLM 接入 Intel Gaudi 加速器的硬件插件**
 
@@ -45,12 +45,12 @@ vLLM 项目的 Intel Gaudi 硬件插件，按 vLLM 硬件可插拔 RFC 提供模
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-gaudi 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-12-17", "2026-12-21", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-17", "2026-12-21", "2026-12-24"]
     y-axis "stars" 67 --> 74
     line [68, 70, 71, 72, 73, 73]
 ```
 
-2026-11-24 68 → 2026-12-23 73（+5）
+2026-11-25 68 → 2026-12-24 73（+5）
 
 
 ---

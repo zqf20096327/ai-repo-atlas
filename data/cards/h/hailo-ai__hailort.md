@@ -1,6 +1,6 @@
 # hailo-ai/hailort
 
-⭐ 239 · C++ · 推送 2026-10-28 · [GitHub](https://github.com/hailo-ai/hailort) · [官网](https://hailo.ai/) · 组织维护
+⭐ 240 · C++ · 推送 2026-10-28 · [GitHub](https://github.com/hailo-ai/hailort) · [官网](https://hailo.ai/) · 组织维护
 
 **面向 Hailo 边缘 AI 加速芯片的推理运行时库**
 
@@ -44,13 +44,13 @@ HaloRT 是运行在主机处理器上的推理运行时库，通过用户空间 
 
 ```mermaid
 xychart-beta
-    title "hailo-ai/hailort 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 234 --> 240
-    line [235, 236, 237, 238, 239]
+    title "hailo-ai/hailort 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-06", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 234 --> 241
+    line [235, 236, 237, 238, 239, 240]
 ```
 
-2026-11-24 235 → 2026-12-23 239（+4）
+2026-11-25 235 → 2026-12-24 240（+5）
 
 
 ---

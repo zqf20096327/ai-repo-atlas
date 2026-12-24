@@ -1,6 +1,6 @@
 # xiaomoBoy/pi-durable-assistant
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomoBoy/pi-durable-assistant) · 个人维护 · 中文 README
+⭐ 58 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/xiaomoBoy/pi-durable-assistant) · 个人维护 · 中文 README
 
 **给个人用户的可自托管持久化 Agent：重启恢复任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaomoBoy/pi-durable-assistant 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 53 --> 58
-    line [55, 54, 55, 56, 57, 57]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 53 --> 59
+    line [55, 54, 55, 56, 57, 58]
 ```
 
-2026-11-24 55 → 2026-12-23 57（+2）
+2026-11-25 55 → 2026-12-24 58（+3）
 
 
 ---

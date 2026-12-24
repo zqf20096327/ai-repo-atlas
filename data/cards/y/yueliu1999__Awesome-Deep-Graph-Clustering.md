@@ -1,6 +1,6 @@
 # yueliu1999/Awesome-Deep-Graph-Clustering
 
-⭐ 1,026 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/yueliu1999/Awesome-Deep-Graph-Clustering) · 个人维护
+⭐ 1,025 · Python · MIT · 推送 2026-09-28 · [GitHub](https://github.com/yueliu1999/Awesome-Deep-Graph-Clustering) · 个人维护
 
 **深度图聚类方法策展清单：汇总论文、代码与数据集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "yueliu1999/Awesome-Deep-Graph-Clustering 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-17", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-17", "2026-12-24"]
     y-axis "stars" 1023 --> 1027
-    line [1024, 1025, 1026, 1026]
+    line [1024, 1025, 1026, 1025]
 ```
 
-2026-11-24 1,024 → 2026-12-23 1,026（+2）
+2026-11-25 1,024 → 2026-12-24 1,025（+1）
 
 
 ---

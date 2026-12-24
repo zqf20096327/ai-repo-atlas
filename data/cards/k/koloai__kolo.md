@@ -1,6 +1,6 @@
 # koloai/kolo
 
-⭐ 524 · 推送 2026-04-17 · [GitHub](https://github.com/koloai/kolo) · [官网](https://kolo.app) · 组织维护
+⭐ 523 · 推送 2026-04-17 · [GitHub](https://github.com/koloai/kolo) · [官网](https://kolo.app) · 组织维护
 
 **面向 AI agent 开发的 Python 追踪调试器**
 
@@ -45,12 +45,12 @@ Kolo 是一个基于文本的 Python 调试工具，用于追踪并可视化代�
 ```mermaid
 xychart-beta
     title "koloai/kolo 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 523 --> 525
-    line [524, 524]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 522 --> 525
+    line [524, 523]
 ```
 
-2026-11-24 524 → 2026-12-23 524（+0）
+2026-11-25 524 → 2026-12-24 523（-1）
 
 
 ---

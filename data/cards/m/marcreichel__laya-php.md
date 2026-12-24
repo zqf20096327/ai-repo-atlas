@@ -1,6 +1,6 @@
 # marcreichel/laya-php
 
-⭐ 116 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/marcreichel/laya-php) · [官网](https://packagist.org/packages/marcreichel/laya-php) · 个人维护
+⭐ 117 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/marcreichel/laya-php) · [官网](https://packagist.org/packages/marcreichel/laya-php) · 个人维护
 
 **PHP/Laravel SDK：接入 Laya 决策引擎，本地分类文本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcreichel/laya-php 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 114 --> 117
-    line [115, 116, 116]
+    title "marcreichel/laya-php 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 115 --> 118
+    line [116, 117]
 ```
 
-2026-11-24 115 → 2026-12-23 116（+1）
+2026-11-25 116 → 2026-12-24 117（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # seba2390/pistachio
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/seba2390/pistachio) · [官网](https://seba2390.github.io/pistachio/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/seba2390/pistachio) · [官网](https://seba2390.github.io/pistachio/) · 个人维护
 
 **pi 编码代理的原生桌面客户端：一键部署本地模型与语音/图像/文档功能**
 
@@ -40,6 +40,18 @@
 > L15: **Pistachio is an open-source, native desktop app for the pi coding agent.**
 > L20: Pistachio runs pi itself (`pi --mode rpc`) and draws pi's own event stream, so a session behaves
 > L32: - **Local models in one click.** Pistachio scans your computer's hardware, or another device's
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "seba2390/pistachio 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

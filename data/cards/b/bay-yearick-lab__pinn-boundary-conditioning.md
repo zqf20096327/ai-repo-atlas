@@ -1,6 +1,6 @@
 # bay-yearick-lab/pinn-boundary-conditioning
 
-⭐ 3 · Python · MIT · 推送 2026-11-29 · [GitHub](https://github.com/bay-yearick-lab/pinn-boundary-conditioning) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **PINN 边界罚函数条件数理论与可复现实验代码**
 
@@ -11,7 +11,7 @@ PINN 与 DeepONet 中边界软约束的科研复现仓库：给出边界罚参�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

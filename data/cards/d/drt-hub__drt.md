@@ -1,6 +1,6 @@
 # drt-hub/drt
 
-⭐ 38 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/drt-hub/drt) · [官网](https://drt-hub.github.io/drt-web/) · 组织维护
 
 **代码优先数据栈的反向 ETL CLI：仓库数据回写业务工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "drt-hub/drt 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 38]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 39]
 ```
 
-2026-11-24 37 → 2026-12-23 38（+1）
+2026-11-25 37 → 2026-12-24 39（+2）
 
 
 ---

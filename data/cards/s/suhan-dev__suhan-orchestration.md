@@ -41,6 +41,18 @@
 > L6: > whose model and reasoning effort *you* choose from the terminal (`oche`, with a keyboard TUI). A PreToolUse hook b
 > L9: > Python 3.8+ standard library only; tested on macOS only; Linux uses the same POSIX paths but is untested, and Wind
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suhan-dev/suhan-orchestration 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `184f8b06af1c` · [字段定义](../../DATASET.md)*

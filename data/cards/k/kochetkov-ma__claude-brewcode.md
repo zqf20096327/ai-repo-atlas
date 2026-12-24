@@ -1,6 +1,6 @@
 # kochetkov-ma/claude-brewcode
 
-⭐ 43 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
+⭐ 43 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kochetkov-ma/claude-brewcode) · [官网](https://doc-claude.brewcode.app/) · 个人维护
 
 **Claude Code 插件套件：技能/代理/规则生成与代码审查工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kochetkov-ma/claude-brewcode 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-05", "2026-12-18", "2026-12-24"]
     y-axis "stars" 39 --> 44
     line [40, 41, 42, 43, 43]
 ```
 
-2026-11-24 40 → 2026-12-23 43（+3）
+2026-11-25 40 → 2026-12-24 43（+3）
 
 
 ---

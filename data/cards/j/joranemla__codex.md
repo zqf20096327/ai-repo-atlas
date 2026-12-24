@@ -1,6 +1,6 @@
 # joranemla/codex
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/joranemla/codex) · [官网](https://joranemla.github.io/codex/) · 个人维护
+⭐ 63 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/joranemla/codex) · [官网](https://joranemla.github.io/codex/) · 个人维护
 
 **Codex 技能清单扫描打分与任务 harness 模板生成 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joranemla/codex 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 10 --> 67
+    line [14, 63]
 ```
 
-2026-12-21 14 → 2026-12-23 14（+0）
+2026-12-21 14 → 2026-12-24 63（+49）
 
 
 ---

@@ -1,6 +1,6 @@
 # alvintnw/news-intelligence-digest
 
-⭐ 14 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
+⭐ 13 · MIT · 推送 2026-10-15 · [GitHub](https://github.com/alvintnw/news-intelligence-digest) · 个人维护
 
 **n8n 新闻聚合工作流：去重聚类+主题评分+每日 Telegram 摘要**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alvintnw/news-intelligence-digest 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-24"]
     y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    line [10, 11, 12, 13, 14, 13]
 ```
 
-2026-12-09 10 → 2026-12-23 14（+4）
+2026-12-09 10 → 2026-12-24 13（+3）
 
 
 ---

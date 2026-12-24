@@ -1,6 +1,6 @@
 # lmxhappy/step-by-step-learning-ai
 
-⭐ 53 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lmxhappy/step-by-step-learning-ai) · 个人维护 · 中文 README
+⭐ 54 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lmxhappy/step-by-step-learning-ai) · 个人维护 · 中文 README
 
 **推荐/广告/搜索工业论文精读笔记库（300+篇，16 主题）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lmxhappy/step-by-step-learning-ai 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 44 --> 54
-    line [45, 46, 47, 49, 51, 52, 53, 53]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 44 --> 55
+    line [45, 46, 47, 49, 51, 52, 53, 54]
 ```
 
-2026-11-24 45 → 2026-12-23 53（+8）
+2026-11-25 45 → 2026-12-24 54（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # 520cxj/dsh-open
 
-⭐ 76 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
+⭐ 77 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/520cxj/dsh-open) · [官网](https://github.com/520cxj/dsh-open/releases/latest) · 个人维护 · 中文 README
 
 **DSH 宿主的红队插件：替换提示词与权限策略，带拒绝检测重试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "520cxj/dsh-open 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 71 --> 77
-    line [72, 73, 74, 76, 76]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 71 --> 78
+    line [72, 73, 74, 76, 77]
 ```
 
-2026-12-19 72 → 2026-12-23 76（+4）
+2026-12-19 72 → 2026-12-24 77（+5）
 
 
 ---

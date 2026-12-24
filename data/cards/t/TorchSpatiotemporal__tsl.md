@@ -1,6 +1,6 @@
 # TorchSpatiotemporal/tsl
 
-⭐ 395 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/TorchSpatiotemporal/tsl) · [官网](https://torch-spatiotemporal.readthedocs.io/) · 组织维护
+⭐ 396 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/TorchSpatiotemporal/tsl) · [官网](https://torch-spatiotemporal.readthedocs.io/) · 组织维护
 
 **面向研究的 PyTorch 时空（图神经网络）预测库**
 
@@ -44,13 +44,13 @@ Torch Spatiotemporal（tsl）是基于 PyTorch、PyG 与 PyTorch Lightning 构�
 
 ```mermaid
 xychart-beta
-    title "TorchSpatiotemporal/tsl 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 392 --> 396
-    line [394, 393, 394, 395, 395]
+    title "TorchSpatiotemporal/tsl 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 392 --> 397
+    line [393, 394, 395, 396]
 ```
 
-2026-11-24 394 → 2026-12-23 395（+1）
+2026-11-25 393 → 2026-12-24 396（+3）
 
 
 ---

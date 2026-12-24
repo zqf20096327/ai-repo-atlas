@@ -1,6 +1,6 @@
 # HMetcalfeW/drydock
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
+⭐ 4 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/HMetcalfeW/drydock) · 个人维护
 
 **本地 Kubernetes 沙箱一键搭建安全云原生 AI agent 栈**
 
@@ -40,6 +40,18 @@ drydock 用 OpenTofu 创建本地 kind 集群，运行 kagent 与 Agent Substrat
 > L5:  Start a local Kubernetes sandbox for AI agents with <code>make up</code>.
 > L13: The cluster runs kagent with Agent Substrate's gVisor sandboxes.
 > L14: agentgateway is the single OpenAI-compatible
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HMetcalfeW/drydock 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-23 3 → 2026-12-24 4（+1）
 
 
 ---

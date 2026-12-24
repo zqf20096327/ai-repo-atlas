@@ -1,6 +1,6 @@
 # KbWen/agent-virtual-office
 
-⭐ 87 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KbWen/agent-virtual-office) · 个人维护 · 中文 README
+⭐ 88 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KbWen/agent-virtual-office) · 个人维护 · 中文 README
 
 **浏览器中的像素办公室：实时可视化 AI 编码 agent 状态**
 
@@ -45,13 +45,13 @@ Node.js/React 19 构建的浏览器端可视化工具，将 Claude Code、Codex�
 
 ```mermaid
 xychart-beta
-    title "KbWen/agent-virtual-office 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 74 --> 88
-    line [75, 76, 77, 78, 79, 80, 82, 84, 85, 87]
+    title "KbWen/agent-virtual-office 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 74 --> 89
+    line [75, 76, 77, 78, 79, 80, 82, 84, 85, 87, 88]
 ```
 
-2026-11-24 75 → 2026-12-23 87（+12）
+2026-11-25 75 → 2026-12-24 88（+13）
 
 
 ---

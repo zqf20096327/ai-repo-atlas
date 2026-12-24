@@ -1,10 +1,10 @@
 # EverMind-AI/EverOS
 
-⭐ 14,133 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
+⭐ 14,152 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
 
-**为 AI agent 提供本地 Markdown 长期记忆的运行时**
+**给 AI agent 提供共享、本地优先的 Markdown 长期记忆**
 
-本地优先的 agent 共享记忆运行时：将每个 agent 的长期记忆以可读的 Markdown 文件存于 ~/.everos/，用 user_id/app_id/project_id 划分作用域，本地 SQLite 与 LanceDB 自动同步，无需 MongoDB、Redis 或外部向量库；支持文本、图片、PDF、音频与 Office 文件的多模态摄入，并有后台 reflection 机制随时间精炼 profile 与 skills。以 Python 包提供本地服务器（默认端口 8000），另提供 MCP server、多款 agent 宿主插件与 EverOS Cloud。需要 Python 3.12+ 与一个 LLM API key。
+EverOS 是一个供多个 AI agent 共享的本地长期记忆运行时：将持久化记忆以真实 .md 文件存放在 ~/.everos/，可用 VS Code/Obsidian/Git 直接查看编辑，无 Postgres/MongoDB/Redis 等外部数据库服务器；记忆按 user_id/app_id/project_id 分层，区分用户偏好、SKILL.md 技能与共享知识，内置 SQLite 与 LanceDB 做检索。通过插件或 MCP 服务器接入 Claude Code、Codex、OpenClaw 等 31 个本地 host，也提供零安装的 Cloud MCP 端点。自托管需 Python 3.12+ 和一个 LLM API key。README 列出 LoCoMo/LongMemEval 等基准数值。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 记忆以纯 Markdown 文件存储，可用编辑器/Obsidian 查看并用 Git 版本管理
-- 多 agent 共享记忆，按 user_id/app_id/project_id 清晰划分作用域
-- 零基础设施：Markdown + SQLite + LanceDB，无需外部数据库
-- 提供 MCP server、Claude Code/Codex/OpenClaw 等 10 余款宿主插件与 Cloud MCP 接入
+- 记忆以真实 .md 文件存储于 ~/.everos/，可用 Git/Obsidian 管理并可重建派生索引
+- 提供 MCP 服务器（uvx everos-mcp）及 11 个 host 插件，覆盖 31 个本地 agent
+- 支持多模态输入（图像、PDF、音频、Office 文档）与边缘硬件共享场景
+- 本地模式零外部基础设施（文件 + 内嵌 SQLite 与 LanceDB）
 
 ## 适用场景
 
-- 让 Claude Code 与 Codex 等多个 agent 共享同一份长期记忆
-- 为车载座舱、智能眼镜等共享硬件设备按用户隔离记忆
-- 为 Dify 工作流接入长期记忆能力
+- 让多个 agent（如 Claude Code 与 Codex）共享同一份长期记忆
+- 给智能座舱、声纹会议室、机器人等共享设备加跨会话记忆
+- 本地自托管一套可审计、可版本化的 agent 记忆存储
 
 ## 场景标签
 
@@ -45,22 +45,21 @@
 ## 证据(README 行号)
 
 > L1: EverOS: shared, local-first Markdown memory for every AI agent
-> L53: Every memory is stored as readable `.md` files in `~/.everos/` — inspect in your editor, browse in Obsidian, or ver
-> L101: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
-> L198:  EverOS (this repo) Local-first, Markdown-native long-term memory runtime for agents and devices.
+> L54: Most memory tools trap what your agents know inside a vector store, a Postgres database, or a virtual filesystem be
+> L114: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EverMind-AI/EverOS 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 13953 --> 14149
-    line [13969, 13980, 14003, 14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119, 14126, 14133]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 13963 --> 14169
+    line [13980, 14003, 14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119, 14126, 14133, 14152]
 ```
 
-2026-11-24 13,969 → 2026-12-23 14,133（+164）
+2026-11-25 13,980 → 2026-12-24 14,152（+172）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `7d686efe3d9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b80f0c1b041` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # nguyentatkiem/ai-video-studio
 
-⭐ 66 · HTML · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nguyentatkiem/ai-video-studio) · [官网](https://nguyentatkiem.com.vn/aiplusntk/) · 个人维护
+⭐ 67 · HTML · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/nguyentatkiem/ai-video-studio) · [官网](https://nguyentatkiem.com.vn/aiplusntk/) · 个人维护
 
 **本地 AI 视频剪辑软件（macOS/Windows），面向短视频创作者**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "nguyentatkiem/ai-video-studio 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 63 --> 67
-    line [64, 65, 66, 66]
+    title "nguyentatkiem/ai-video-studio 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 64 --> 68
+    line [65, 66, 67]
 ```
 
-2026-11-24 64 → 2026-12-23 66（+2）
+2026-11-25 65 → 2026-12-24 67（+2）
 
 
 ---

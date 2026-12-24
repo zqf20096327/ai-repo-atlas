@@ -1,6 +1,6 @@
 # Hamma111/nudgy
 
-⭐ 12 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Hamma111/nudgy) · 个人维护
+⭐ 13 · Swift · MIT · 推送 2026-09-03 · [GitHub](https://github.com/Hamma111/nudgy) · 个人维护
 
 **macOS 菜单栏通知应用：AI 编程代理任务完成或需确认时提醒**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hamma111/nudgy 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

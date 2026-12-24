@@ -1,6 +1,6 @@
 # cubxxw/blog
 
-⭐ 57 · JavaScript · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/cubxxw/blog) · [官网](https://cubxxw.com/zh) · 个人维护 · 中文 README
+⭐ 57 · JavaScript · CC0-1.0 · 推送 2026-12-23 · [GitHub](https://github.com/cubxxw/blog) · [官网](https://cubxxw.com/zh) · 个人维护 · 中文 README
 
 **个人博客：记录 AI/Agent 实践、工作流与个人思考**
 
@@ -45,12 +45,12 @@ cubxxw 的公开写作仓库，以 Hugo 站点形式通过 Netlify 发布，文�
 ```mermaid
 xychart-beta
     title "cubxxw/blog 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 54 --> 58
     line [55, 57, 57]
 ```
 
-2026-11-24 55 → 2026-12-23 57（+2）
+2026-11-25 55 → 2026-12-24 57（+2）
 
 
 ---

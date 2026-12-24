@@ -1,6 +1,6 @@
 # dokimos-dev/dokimos
 
-⭐ 64 · Java · MIT · 推送 2026-12-22 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
+⭐ 64 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
 
 **Java/Kotlin 开发者的 LLM 应用评估框架，可跑在 JUnit 与 CI 中**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dokimos-dev/dokimos 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-24 64 → 2026-12-23 64（+0）
+2026-11-25 64 → 2026-12-24 64（+0）
 
 
 ---

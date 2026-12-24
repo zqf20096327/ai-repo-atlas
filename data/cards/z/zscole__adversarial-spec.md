@@ -1,6 +1,6 @@
 # zscole/adversarial-spec
 
-⭐ 559 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/zscole/adversarial-spec) · 个人维护
+⭐ 558 · Python · MIT · 推送 2026-01-22 · [GitHub](https://github.com/zscole/adversarial-spec) · 个人维护
 
 **Claude Code 插件：多模型对抗辩论迭代完善产品规格文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zscole/adversarial-spec 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-28", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-24"]
     y-axis "stars" 557 --> 560
-    line [559, 558, 559, 559]
+    line [559, 558, 559, 558]
 ```
 
-2026-11-24 559 → 2026-12-23 559（+0）
+2026-11-25 559 → 2026-12-24 558（-1）
 
 
 ---

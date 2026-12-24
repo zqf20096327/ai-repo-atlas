@@ -1,6 +1,6 @@
 # posecode-dev/posecode
 
-⭐ 138 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 组织维护
+⭐ 139 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 组织维护
 
 **描述人体运动的文本 DSL：解析、校验并用 Three.js 渲染 3D 动作**
 
@@ -45,13 +45,13 @@ Posecode 是一种开源领域特定语言：以小型 .posecode 文本文档描
 
 ```mermaid
 xychart-beta
-    title "posecode-dev/posecode 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 133 --> 139
-    line [134, 135, 136, 137, 138, 138]
+    title "posecode-dev/posecode 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 134 --> 140
+    line [135, 136, 137, 138, 139]
 ```
 
-2026-11-24 134 → 2026-12-23 138（+4）
+2026-11-25 135 → 2026-12-24 139（+4）
 
 
 ---

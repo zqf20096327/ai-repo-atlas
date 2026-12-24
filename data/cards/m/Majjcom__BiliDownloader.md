@@ -1,6 +1,6 @@
 # Majjcom/BiliDownloader
 
-⭐ 980 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Majjcom/BiliDownloader) · 个人维护 · 中文 README
+⭐ 983 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Majjcom/BiliDownloader) · 个人维护 · 中文 README
 
 **给 B 站用户的视频下载 GUI 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Majjcom/BiliDownloader 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 971 --> 981
-    line [972, 975, 977, 979, 980]
+    title "Majjcom/BiliDownloader 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 971 --> 984
+    line [972, 975, 977, 979, 980, 983]
 ```
 
-2026-12-18 972 → 2026-12-23 980（+8）
+2026-12-18 972 → 2026-12-24 983（+11）
 
 
 ---

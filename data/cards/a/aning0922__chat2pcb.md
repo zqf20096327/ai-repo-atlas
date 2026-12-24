@@ -1,6 +1,6 @@
 # aning0922/chat2pcb
 
-⭐ 40 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aning0922/chat2pcb) · 个人维护 · 中文 README
 
 **面向嘉立创EDA专业版的AI画板助手，从对话生成可编辑PCB**
 
@@ -46,12 +46,12 @@ Chat2PCB 让用户以自然语言描述电路，通过 Codex CLI、Claude Code �
 ```mermaid
 xychart-beta
     title "aning0922/chat2pcb 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 7 --> 43
-    line [10, 25, 30, 33, 40, 40]
+    line [10, 25, 30, 33, 40, 39]
 ```
 
-2026-12-18 10 → 2026-12-23 40（+30）
+2026-12-18 10 → 2026-12-24 39（+29）
 
 
 ---

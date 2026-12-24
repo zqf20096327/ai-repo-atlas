@@ -1,6 +1,6 @@
 # blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide
 
-⭐ 55 · 推送 2026-12-15 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 72 · 推送 2026-12-15 · [GitHub](https://github.com/blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向工程与运营团队的 AI agent 支付层限额管控指南**
 
@@ -45,13 +45,13 @@ README 围绕 CoreGold 虚拟卡服务展开：引用一项 EY 高管调查（1,
 
 ```mermaid
 xychart-beta
-    title "blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide 星数(近 5 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 0 --> 60
-    line [3, 33, 39, 49, 55]
+    title "blessingyakubu400-art/coregold-usdt-vcc-ey-survey-99-percent-ai-agent-near-misses-financial-guardrails-guide 星数(近 6 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 0 --> 78
+    line [3, 33, 39, 49, 55, 72]
 ```
 
-2026-12-17 3 → 2026-12-23 55（+52）
+2026-12-17 3 → 2026-12-24 72（+69）
 
 
 ---

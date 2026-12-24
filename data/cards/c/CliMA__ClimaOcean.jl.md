@@ -1,6 +1,6 @@
 # CliMA/ClimaOcean.jl
 
-⭐ 66 · Julia · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/CliMA/ClimaOcean.jl) · [官网](https://clima.github.io/ClimaOceanDocumentation/stable/) · 组织维护
+⭐ 66 · Julia · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/CliMA/ClimaOcean.jl) · [官网](https://clima.github.io/ClimaOceanDocumentation/stable/) · 组织维护
 
 **面向海洋科研的全球海洋-海冰耦合模拟 Julia 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CliMA/ClimaOcean.jl 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-24 66 → 2026-12-23 66（+0）
+2026-11-25 66 → 2026-12-24 66（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # t8y2/dbx
 
-⭐ 34,304 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
+⭐ 34,409 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/t8y2/dbx) · [官网](https://dbxio.com) · 个人维护 · 中文 README
 
-**为开发者提供支持 100+ 数据库的轻量客户端，内置 AI 助手**
+**轻量跨平台数据库客户端，内置 AI 助手与 MCP**
 
-单二进制约 25 MB 的跨平台数据库管理工具，原生支持 MySQL、PostgreSQL、Redis、达梦等 100+ 数据库，另有基于 Agent 的 JDBC 扩展连接。提供桌面端（macOS/Windows/Linux）、Docker 自托管与 CLI 三种运行形态，附带消息队列与中间件控制台、签名沙箱插件商店、SSH 隧道与连接加密导入导出。AI 部分：自然语言生成 SQL、查询解释与优化，生成 SQL 经内置安全检查后执行；并通过 MCP Server 将已配置的数据库连接暴露给 AI 编码代理。
+单二进制约 25 MB 的数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端（macOS/Windows/Linux）、Docker 自托管、Web 与 CLI 形态。查询编辑器、数据网格、Schema 工具、数据导入导出之外，还内置消息队列与中间件控制台及签名沙箱插件系统。AI 部分：自然语言生成/解释/优化 SQL 并经安全检查执行，支持 Claude、OpenAI 与本地模型；通过 MCP Server 让 AI 编码代理查询已配置的数据库连接。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 单二进制约 25 MB，无 JRE/venv/Chromium 运行时依赖
-- AI SQL 助手支持 Claude、OpenAI、本地模型及 OpenAI 兼容端点，生成 SQL 经安全检查
-- MCP Server 使 Claude Code、Cursor、Windsurf 等代理可查询已配置数据库
-- 签名沙箱插件系统，提供 Go/TypeScript SDK
+- 单二进制约 25 MB，无 JRE/Python/Chromium 依赖
+- AI SQL 助手支持 Claude、OpenAI、本地模型及任意 OpenAI 兼容端点
+- MCP Server 供 Claude Code、Cursor 等代理查询数据库
+- 100+ 数据库连接，含达梦、人大金仓等国产数据库，另有 Kafka 等中间件控制台
 
 ## 适用场景
 
-- 用一个工具连接和管理多种数据库与消息队列
-- 用自然语言描述需求生成并执行 SQL
-- 自托管 Docker 版供团队统一访问数据库
-- 让 AI 编码代理通过 MCP 查询现有数据库连接
+- 用统一客户端管理多种数据库与消息队列连接
+- 自然语言生成 SQL 并在执行前经安全检查
+- 通过 MCP 让 AI 编码代理访问已有数据库连接
+- Docker 自托管供团队共享使用
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L137:  🤖 AI that lives in your editor
-> L141:  DBX speaks the Model Context Protocol. Claude Code, Cursor, Windsurf, and other AI coding agents can query your d
-> L164: Describe what you want in plain language — get SQL back. DBX can explain queries, optimize SQL, fix errors, and ru
+> L135:  🤖 AI that lives in your editor
+> L139:  DBX speaks the Model Context Protocol. Claude Code, Cursor, Windsurf, and other AI coding agents can query your d
+> L152: ### 100+ Databases, One Tool
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "t8y2/dbx 星数(近 27 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 30825 --> 34620
-    line [31141, 31226, 31428, 31537, 31711, 31766, 31834, 31980, 32189, 32326, 32434, 32482, 32528, 32641, 32842, 32979, 33064, 33110, 33161, 33333, 33455, 33766, 33916, 33973, 34036, 34189, 34304]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 30908 --> 34727
+    line [31226, 31428, 31537, 31711, 31766, 31834, 31980, 32189, 32326, 32434, 32482, 32528, 32641, 32842, 32979, 33064, 33110, 33161, 33333, 33455, 33766, 33916, 33973, 34036, 34189, 34304, 34409]
 ```
 
-2026-11-24 31,141 → 2026-12-23 34,304（+3,163）
+2026-11-25 31,226 → 2026-12-24 34,409（+3,183）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ee33b6a2e9db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `269f91150acd` · [字段定义](../../DATASET.md)*

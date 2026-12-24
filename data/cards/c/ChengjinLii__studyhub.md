@@ -1,6 +1,6 @@
 # ChengjinLii/studyhub
 
-⭐ 19 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChengjinLii/studyhub) · [官网](https://study-hub.cn) · 组织维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ChengjinLii/studyhub) · [官网](https://study-hub.cn) · 组织维护 · 中文 README
 
 **高校知识共享与校园互助平台，附带 RAG Agent 与 AI 内容审核**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChengjinLii/studyhub 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-22", "2026-12-23"]
+    title "ChengjinLii/studyhub 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
     y-axis "stars" 17 --> 20
-    line [19, 18, 19, 19]
+    line [18, 19, 18]
 ```
 
-2026-11-24 19 → 2026-12-23 19（+0）
+2026-11-25 18 → 2026-12-24 18（+0）
 
 
 ---

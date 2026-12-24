@@ -1,6 +1,6 @@
 # sisinflab/warprec
 
-⭐ 21 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/sisinflab/warprec) · [官网](https://warprec.readthedocs.io/en/latest/index.html) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sisinflab/warprec) · [官网](https://warprec.readthedocs.io/en/latest/index.html) · 组织维护
 
 **面向研究者的推荐系统训练评估框架（87 个模型）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sisinflab/warprec 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-19", "2026-12-24"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-24 19 → 2026-12-23 21（+2）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

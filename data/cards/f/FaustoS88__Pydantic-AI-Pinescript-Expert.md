@@ -1,6 +1,6 @@
 # FaustoS88/Pydantic-AI-Pinescript-Expert
 
-⭐ 72 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/FaustoS88/Pydantic-AI-Pinescript-Expert) · 个人维护
 
 **面向 TradingView 开发者的 Pine Script v6 问答与代码生成 RAG 助手**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FaustoS88/Pydantic-AI-Pinescript-Expert 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
     y-axis "stars" 69 --> 73
     line [70, 71, 72, 72]
 ```
 
-2026-11-24 70 → 2026-12-23 72（+2）
+2026-11-25 70 → 2026-12-24 72（+2）
 
 
 ---

@@ -45,12 +45,12 @@ University of Memphis 的教学课程仓库，讲授癌症生物学中的大数�
 ```mermaid
 xychart-beta
     title "yongmeiwang/AI_BigData_CancerBiology 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

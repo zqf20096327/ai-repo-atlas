@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "daturkel/learning-papers 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "daturkel/learning-papers 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 724 --> 727
-    line [726, 725]
+    line [726, 725, 725]
 ```
 
-2026-11-24 726 → 2026-12-23 725（-1）
+2026-11-25 726 → 2026-12-24 725（-1）
 
 
 ---

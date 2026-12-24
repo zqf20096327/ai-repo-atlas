@@ -1,6 +1,6 @@
 # CometWorks/skills
 
-⭐ 12 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CometWorks/skills) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CometWorks/skills) · 个人维护
 
 **Space Engineers 插件/Mod/游戏内脚本开发的 AI 编码技能库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CometWorks/skills 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

@@ -42,6 +42,18 @@ Windows 桌面应用，调用开源引擎 h3-ncnn-vulkan 运行 MiniMax-H3 模�
 > L23: - **三种创作方式**：文字生成（T2VA）、首尾帧（FL2VA）、参考创作（图片/视频/音频，Ref2VA）
 > L44: 1. 下载 **h3-ncnn-vulkan** 官方 Windows 发布包，把 `h3-ncnn-vulkan.exe` 放到本软件同一目录：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wyl-cmd/KXNS-Studio 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9bfded6f2dbf` · [字段定义](../../DATASET.md)*

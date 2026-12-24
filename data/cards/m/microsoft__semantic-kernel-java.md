@@ -1,6 +1,6 @@
 # microsoft/semantic-kernel-java
 
-⭐ 279 · Java · MIT · 推送 2026-12-21 · [GitHub](https://github.com/microsoft/semantic-kernel-java) · 组织维护
+⭐ 279 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/semantic-kernel-java) · 组织维护
 
 **面向 Java 开发者的 LLM 编排 SDK：插件链式调用与 AI 规划**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/semantic-kernel-java 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 278 --> 280
     line [279, 279]
 ```
 
-2026-11-24 279 → 2026-12-23 279（+0）
+2026-11-25 279 → 2026-12-24 279（+0）
 
 
 ---

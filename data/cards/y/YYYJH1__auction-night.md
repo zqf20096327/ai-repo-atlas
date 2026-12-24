@@ -1,6 +1,6 @@
 # YYYJH1/auction-night
 
-⭐ 51 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/YYYJH1/auction-night) · [官网](https://yyyjh1.github.io/auction-night/) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/YYYJH1/auction-night) · [官网](https://yyyjh1.github.io/auction-night/) · 个人维护 · 中文 README
 
 **六个 LLM 在六种拍卖规则下竞拍的回放实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YYYJH1/auction-night 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 51（+0）
 
 
 ---

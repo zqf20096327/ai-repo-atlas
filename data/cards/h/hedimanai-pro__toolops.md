@@ -1,6 +1,6 @@
 # hedimanai-pro/toolops
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-05-30 · [GitHub](https://github.com/hedimanai-pro/toolops) · [官网](https://hedimanai.vercel.app/projects/toolops.html) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/hedimanai-pro/toolops) · [官网](https://hedimanai.vercel.app/projects/toolops.html) · 个人维护 · 中文 README
 
 **AI Agent 工具调用的中间件 SDK：装饰器加缓存/熔断/观测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hedimanai-pro/toolops 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-24 12 → 2026-12-23 12（+0）
+2026-11-25 12 → 2026-12-24 12（+0）
 
 
 ---

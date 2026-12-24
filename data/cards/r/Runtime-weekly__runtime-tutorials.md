@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Runtime-weekly/runtime-tutorials 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-10-19", "2026-12-23"]
+    title "Runtime-weekly/runtime-tutorials 星数(近 4 点)"
+    x-axis ["2026-10-18", "2026-10-19", "2026-12-23", "2026-12-24"]
     y-axis "stars" 4 --> 11
-    line [5, 6, 10]
+    line [5, 6, 10, 10]
 ```
 
-2026-10-18 5 → 2026-12-23 10（+5）
+2026-10-18 5 → 2026-12-24 10（+5）
 
 
 ---

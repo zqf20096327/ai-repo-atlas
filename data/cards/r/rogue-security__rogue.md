@@ -1,6 +1,6 @@
 # rogue-security/rogue
 
-⭐ 1,080 · Python · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/rogue-security/rogue) · [官网](https://qualifire.ai) · 组织维护
+⭐ 1,081 · Python · NOASSERTION · 推送 2026-08-04 · [GitHub](https://github.com/rogue-security/rogue) · [官网](https://qualifire.ai) · 组织维护
 
 **AI agent 评测与红队测试平台：安全与合规扫描**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rogue-security/rogue 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 1077 --> 1081
-    line [1080, 1079, 1078, 1079, 1080, 1079, 1080]
+    title "rogue-security/rogue 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1077 --> 1082
+    line [1080, 1079, 1078, 1079, 1080, 1079, 1080, 1081]
 ```
 
-2026-11-24 1,080 → 2026-12-23 1,080（+0）
+2026-11-25 1,080 → 2026-12-24 1,081（+1）
 
 
 ---

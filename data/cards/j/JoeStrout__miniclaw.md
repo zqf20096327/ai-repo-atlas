@@ -42,13 +42,13 @@ MiniClaw 用 MiniScript 编写、运行于 Mini Micro 虚拟机内，是一个�
 
 ```mermaid
 xychart-beta
-    title "JoeStrout/miniclaw 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "JoeStrout/miniclaw 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

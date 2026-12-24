@@ -1,6 +1,6 @@
 # lechmazur/debate
 
-⭐ 40 · 推送 2026-12-22 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
+⭐ 41 · 推送 2026-12-22 · [GitHub](https://github.com/lechmazur/debate) · 个人维护
 
 **面向研究者的 LLM 辩论质量对抗式多轮基准与排行榜**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lechmazur/debate 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 38 --> 41
-    line [39, 40, 40]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41]
 ```
 
-2026-11-24 39 → 2026-12-23 40（+1）
+2026-11-25 39 → 2026-12-24 41（+2）
 
 
 ---

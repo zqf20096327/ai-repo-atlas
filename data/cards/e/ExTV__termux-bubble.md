@@ -1,6 +1,6 @@
 # ExTV/termux-bubble
 
-⭐ 16 · Shell · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/ExTV/termux-bubble) · 个人维护
+⭐ 17 · Shell · GPL-3.0 · 推送 2026-10-24 · [GitHub](https://github.com/ExTV/termux-bubble) · 个人维护
 
 **安卓全局悬浮的 DeepSeek AI 助手：剪贴板快捷操作+可执行 shell 命令的 agent 聊天**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ExTV/termux-bubble 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-24 16 → 2026-12-23 16（+0）
+2026-11-25 16 → 2026-12-24 17（+1）
 
 
 ---

@@ -42,13 +42,13 @@ Doubango Telecom 的研究与开发计算机视觉库，面向 ARM 与 x86 设�
 
 ```mermaid
 xychart-beta
-    title "DoubangoTelecom/compv 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-02", "2026-12-23"]
-    y-axis "stars" 211 --> 215
-    line [212, 213, 214, 214]
+    title "DoubangoTelecom/compv 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    y-axis "stars" 212 --> 215
+    line [213, 214, 214]
 ```
 
-2026-11-24 212 → 2026-12-23 214（+2）
+2026-11-25 213 → 2026-12-24 214（+1）
 
 
 ---

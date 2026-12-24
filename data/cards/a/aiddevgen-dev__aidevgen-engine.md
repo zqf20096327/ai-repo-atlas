@@ -1,6 +1,6 @@
 # aiddevgen-dev/aidevgen-engine
 
-⭐ 34 · C++ · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
+⭐ 45 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/aiddevgen-dev/aidevgen-engine) · [官网](https://aidevgen.org) · 组织维护
 
 **在消费级 CPU/GPU 上本地运行 Qwen4-35B-A3B 的推理引擎**
 
@@ -41,6 +41,18 @@
 > L8: Built by aidevgen, a local AI development company that delivers private AI and on-premise AI deployments: self-hoste
 > L10: **aidevgen engine** is built on llama.cpp, tuned to run
 > L116: That's it: aidevgen detects your hardware, downloads the right Qwen4-35B-A3B model for it once
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aiddevgen-dev/aidevgen-engine 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 33 --> 46
+    line [34, 45]
+```
+
+2026-12-23 34 → 2026-12-24 45（+11）
 
 
 ---

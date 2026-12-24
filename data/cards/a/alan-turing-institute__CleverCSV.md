@@ -1,6 +1,6 @@
 # alan-turing-institute/CleverCSV
 
-⭐ 1,346 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
+⭐ 1,347 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
 
 **面向数据工作者的 CSV 方言自动检测与处理库**
 
@@ -46,12 +46,12 @@ Python 包，为标准库 csv 模块提供即插即用的替代实现，核心�
 ```mermaid
 xychart-beta
     title "alan-turing-institute/CleverCSV 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 1342 --> 1347
-    line [1343, 1344, 1345, 1344, 1346, 1346]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 1342 --> 1348
+    line [1343, 1344, 1345, 1344, 1346, 1347]
 ```
 
-2026-11-24 1,343 → 2026-12-23 1,346（+3）
+2026-11-25 1,343 → 2026-12-24 1,347（+4）
 
 
 ---

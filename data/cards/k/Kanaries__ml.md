@@ -1,6 +1,6 @@
 # Kanaries/ml
 
-⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Kanaries/ml) · [官网](https://ml.kanaries.net/docs) · 组织维护
+⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Kanaries/ml) · [官网](https://ml.kanaries.net/docs) · 组织维护
 
 **JS/TS 版 scikit-learn 风格机器学习库：浏览器与 Node.js 直接训练运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kanaries/ml 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-24 23 → 2026-12-23 24（+1）
+2026-11-25 23 → 2026-12-24 24（+1）
 
 
 ---

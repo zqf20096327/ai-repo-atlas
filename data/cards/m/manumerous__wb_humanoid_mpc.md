@@ -1,6 +1,6 @@
 # manumerous/wb_humanoid_mpc
 
-⭐ 395 · C++ · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/manumerous/wb_humanoid_mpc) · 个人维护
+⭐ 396 · C++ · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/manumerous/wb_humanoid_mpc) · 个人维护
 
 **人形机器人全身非线性 MPC 规划与控制框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "manumerous/wb_humanoid_mpc 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 390 --> 396
-    line [391, 392, 393, 394, 395, 395]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 390 --> 397
+    line [391, 392, 393, 394, 395, 396]
 ```
 
-2026-11-24 391 → 2026-12-23 395（+4）
+2026-11-25 391 → 2026-12-24 396（+5）
 
 
 ---

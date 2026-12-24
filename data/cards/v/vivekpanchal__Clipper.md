@@ -43,6 +43,18 @@
 > L85:   -> transcribe   faster-whisper, with a time for every word
 > L86:   -> pick clips   a language model proposes, scores and ranks moments
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vivekpanchal/Clipper 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d017ba11d623` · [字段定义](../../DATASET.md)*

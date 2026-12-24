@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "iazaran/trace-replay 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 103 --> 106
-    line [104, 105, 105]
+    title "iazaran/trace-replay 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 104 --> 106
+    line [105, 105]
 ```
 
-2026-11-24 104 → 2026-12-23 105（+1）
+2026-11-25 105 → 2026-12-24 105（+0）
 
 
 ---

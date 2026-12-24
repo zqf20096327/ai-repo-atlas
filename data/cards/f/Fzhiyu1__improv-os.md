@@ -1,6 +1,6 @@
 # Fzhiyu1/improv-os
 
-⭐ 125 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/Fzhiyu1/improv-os) · [官网](https://os.fzhiyu.dev) · 个人维护 · 中文 README
+⭐ 124 · JavaScript · MIT · 推送 2026-06-18 · [GitHub](https://github.com/Fzhiyu1/improv-os) · [官网](https://os.fzhiyu.dev) · 个人维护 · 中文 README
 
 **每个应用都由 AI 现场生成的 macOS 风格网页 OS**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Fzhiyu1/improv-os 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
     y-axis "stars" 123 --> 126
-    line [124, 125, 125]
+    line [124, 125, 124]
 ```
 
-2026-11-24 124 → 2026-12-23 125（+1）
+2026-11-25 124 → 2026-12-24 124（+0）
 
 
 ---

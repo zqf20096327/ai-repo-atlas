@@ -40,6 +40,18 @@ Quinny 是一个开源 CLI，用于将可执行的验收规范（.qn 文件）�
 > L3: Quinny is an open-source CLI for checking AI-generated code against your
 > L31:  the code yourself, or use the local llama.cpp repair loop
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xavierhuang/quinny 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-23 13 → 2026-12-24 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2e72ea0d2c20` · [字段定义](../../DATASET.md)*

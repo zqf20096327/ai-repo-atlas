@@ -1,6 +1,6 @@
 # axisvela/praxo-core-csharp
 
-⭐ 4 · C# · MIT · 推送 2026-12-22 · [GitHub](https://github.com/axisvela/praxo-core-csharp) · [官网](https://axisvela.github.io/praxo-core/languages/csharp/) · 组织维护
+⭐ 4 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/axisvela/praxo-core-csharp) · [官网](https://axisvela.github.io/praxo-core/languages/csharp/) · 组织维护
 
 **.NET 开发者的可嵌入 AI agent 框架（策略/工具/检查点）**
 
@@ -45,12 +45,12 @@ PRAXO-CORE 的 C#/.NET 实现，以 NuGet 包 Praxo.Core 发布：提供 agent �
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-csharp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-24 3 → 2026-12-23 4（+1）
+2026-11-25 3 → 2026-12-24 4（+1）
 
 
 ---

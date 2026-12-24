@@ -1,6 +1,6 @@
 # EastStarAI/sanad-agent
 
-⭐ 47 · Dart · MIT · 推送 2026-12-22 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 组织维护 · 中文 README
+⭐ 47 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EastStarAI/sanad-agent) · [官网](https://sanad.eaststarai.com) · 组织维护 · 中文 README
 
 **跨平台 AI 开发 agent 与客户端，本地/远程统一管理**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EastStarAI/sanad-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-24 47 → 2026-12-23 47（+0）
+2026-11-25 47 → 2026-12-24 47（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # doodersrage/castcut
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/doodersrage/castcut) · [官网](https://doodersrage.github.io/castcut/) · 个人维护
 
 **本地优先的 AI 电影制作工作台，保持角色全片一致**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "doodersrage/castcut 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-23"]
+    title "doodersrage/castcut 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-23", "2026-12-24"]
     y-axis "stars" 17 --> 26
-    line [18, 19, 20, 22, 23, 24, 25]
+    line [18, 19, 20, 22, 23, 24, 25, 25]
 ```
 
-2026-11-24 18 → 2026-12-23 25（+7）
+2026-11-25 18 → 2026-12-24 25（+7）
 
 
 ---

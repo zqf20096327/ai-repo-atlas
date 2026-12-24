@@ -1,6 +1,6 @@
 # BichengWang/multi-agents
 
-⭐ 193 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BichengWang/multi-agents) · [官网](https://bichengwang.github.io/multi-agents/) · 个人维护
+⭐ 194 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BichengWang/multi-agents) · [官网](https://bichengwang.github.io/multi-agents/) · 个人维护
 
 **在隔离 worktree 中运行编码 agent 团队并与单 agent 对比成本效果**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "BichengWang/multi-agents 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-28", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23"]
+    title "BichengWang/multi-agents 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-06", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24"]
     y-axis "stars" 191 --> 203
-    line [200, 201, 202, 198, 193, 192, 193, 193]
+    line [201, 202, 198, 193, 192, 193, 194]
 ```
 
-2026-11-24 200 → 2026-12-23 193（-7）
+2026-11-25 201 → 2026-12-24 194（-7）
 
 
 ---

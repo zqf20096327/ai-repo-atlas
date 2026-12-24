@@ -1,6 +1,6 @@
 # worldbench/awesome-spatial-intelligence
 
-⭐ 157 · HTML · MIT · 推送 2026-07-12 · [GitHub](https://github.com/worldbench/awesome-spatial-intelligence) · [官网](https://worldbench.github.io/awesome-spatial-intelligence) · 组织维护
+⭐ 158 · HTML · MIT · 推送 2026-07-12 · [GitHub](https://github.com/worldbench/awesome-spatial-intelligence) · [官网](https://worldbench.github.io/awesome-spatial-intelligence) · 组织维护
 
 **自动驾驶多模态预训练论文路线图与数据集清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "worldbench/awesome-spatial-intelligence 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 155 --> 158
-    line [157, 156, 157, 157]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 155 --> 159
+    line [157, 156, 157, 158]
 ```
 
-2026-11-24 157 → 2026-12-23 157（+0）
+2026-11-25 157 → 2026-12-24 158（+1）
 
 
 ---

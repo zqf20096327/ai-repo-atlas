@@ -1,6 +1,6 @@
 # alvi-se/ai-ublock-blacklist
 
-⭐ 744 · Adblock Filter List · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/alvi-se/ai-ublock-blacklist) · [官网](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw%2Egithubusercontent%2Ecom%2Falvi%2Dse%2Fai%2Dublock%2Dblacklist%2Fmaster%2Flist%2Etxt&title=AI%20Content%20Farms) · 个人维护
+⭐ 746 · Adblock Filter List · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/alvi-se/ai-ublock-blacklist) · [官网](https://subscribe.adblockplus.org/?location=https%3A%2F%2Fraw%2Egithubusercontent%2Ecom%2Falvi%2Dse%2Fai%2Dublock%2Dblacklist%2Fmaster%2Flist%2Etxt&title=AI%20Content%20Farms) · 个人维护
 
 **个人维护的 AI 内容农场屏蔽清单，供 uBlock Origin/uBlacklist 订阅**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alvi-se/ai-ublock-blacklist 星数(近 15 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 727 --> 745
-    line [728, 729, 730, 731, 732, 733, 734, 737, 738, 739, 741, 742, 743, 744, 744]
+    title "alvi-se/ai-ublock-blacklist 星数(近 14 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 728 --> 747
+    line [729, 730, 731, 732, 733, 734, 737, 738, 739, 741, 742, 743, 744, 746]
 ```
 
-2026-11-24 728 → 2026-12-23 744（+16）
+2026-11-25 729 → 2026-12-24 746（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # maheshvaikri-code/snapllm
 
-⭐ 44 · C++ · NOASSERTION · 推送 2026-09-27 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
+⭐ 44 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
 
 **本地多模型 LLM 推理引擎：常驻多模型免重载切换**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maheshvaikri-code/snapllm 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-24 44 → 2026-12-23 44（+0）
+2026-11-25 44 → 2026-12-24 44（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # gitmotion/ntfy-me-mcp
 
-⭐ 79 · TypeScript · GPL-3.0 · 推送 2026-10-08 · [GitHub](https://github.com/gitmotion/ntfy-me-mcp) · [官网](https://npmjs.com/package/ntfy-me-mcp) · 个人维护
+⭐ 79 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/gitmotion/ntfy-me-mcp) · [官网](https://npmjs.com/package/ntfy-me-mcp) · 个人维护
 
 **让 AI 助手通过 ntfy 收发通知的 MCP 服务器**
 
@@ -45,12 +45,12 @@ TypeScript 实现的 Model Context Protocol 服务器，供 AI 助手向 ntfy.sh
 ```mermaid
 xychart-beta
     title "gitmotion/ntfy-me-mcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-07", "2026-12-24"]
     y-axis "stars" 76 --> 80
     line [77, 78, 79, 79]
 ```
 
-2026-11-24 77 → 2026-12-23 79（+2）
+2026-11-25 77 → 2026-12-24 79（+2）
 
 
 ---

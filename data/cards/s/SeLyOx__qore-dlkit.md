@@ -1,6 +1,6 @@
 # SeLyOx/qore-dlkit
 
-⭐ 3 · Shell · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SeLyOx/qore-dlkit) · 个人维护
+⭐ 3 · Shell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SeLyOx/qore-dlkit) · 个人维护
 
 **Ubuntu 上一键安装 NVIDIA 驱动、CUDA 与 PyTorch/TensorFlow/JAX**
 
@@ -40,6 +40,18 @@
 > L12: Qore Deep Learning Kit sets up an Ubuntu computer for deep learning. It looks at the GPU, picks the driver and vers
 > L26: wget -nv -O- https://raw.githubusercontent.com/SeLyOx/qore-dlkit/main/install-qore-dlkit.sh | bash
 > L120: ||Lambda Stack|Qore Deep Learning Kit 2026.12|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SeLyOx/qore-dlkit 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # apache/texera
 
-⭐ 345 · Scala · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/apache/texera) · [官网](https://texera.apache.org/) · 组织维护
+⭐ 345 · Scala · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apache/texera) · [官网](https://texera.apache.org/) · 组织维护
 
 **给数据分析师提供 AI 智能体辅助的可视化数据科学工作流平台**
 
@@ -47,12 +47,12 @@ Apache Texera（孵化中）是一个开源平台，用户通过图形界面构�
 ```mermaid
 xychart-beta
     title "apache/texera 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-20", "2026-12-24"]
     y-axis "stars" 334 --> 347
     line [335, 343, 344, 346, 345, 345]
 ```
 
-2026-11-24 335 → 2026-12-23 345（+10）
+2026-11-25 335 → 2026-12-24 345（+10）
 
 
 ---

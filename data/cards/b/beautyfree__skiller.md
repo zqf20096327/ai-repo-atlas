@@ -1,6 +1,6 @@
 # beautyfree/skiller
 
-⭐ 57 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/beautyfree/skiller) · [官网](https://skiller.download) · 个人维护
+⭐ 58 · TypeScript · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/beautyfree/skiller) · [官网](https://skiller.download) · 个人维护
 
 **桌面端 AI agent 技能管理器：跨 49 个编码 agent 统一安装同步 SKILL.md**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "beautyfree/skiller 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 55 --> 58
-    line [57, 56, 57, 57]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
+    y-axis "stars" 55 --> 59
+    line [57, 56, 57, 58]
 ```
 
-2026-11-24 57 → 2026-12-23 57（+0）
+2026-11-25 57 → 2026-12-24 58（+1）
 
 
 ---

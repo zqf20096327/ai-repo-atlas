@@ -1,6 +1,6 @@
 # wehnsdaefflae/llmsectest
 
-⭐ 10 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wehnsdaefflae/llmsectest) · [官网](https://llmsec.dev) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wehnsdaefflae/llmsectest) · [官网](https://llmsec.dev) · 个人维护
 
 **对运行中的 LLM 应用做黑盒安全测试的 pytest 插件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wehnsdaefflae/llmsectest 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-23 10（+0）
+2026-12-18 10 → 2026-12-24 10（+0）
 
 
 ---

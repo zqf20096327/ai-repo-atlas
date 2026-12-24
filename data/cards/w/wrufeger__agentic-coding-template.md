@@ -1,6 +1,6 @@
 # wrufeger/agentic-coding-template
 
-⭐ 12 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wrufeger/agentic-coding-template) · [官网](https://wrufeger.github.io/agentic-coding-template-docs/) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/wrufeger/agentic-coding-template) · [官网](https://wrufeger.github.io/agentic-coding-template-docs/) · 个人维护
 
 **AI 编码助手的项目模板：规则、技能、子代理与强制钩子**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wrufeger/agentic-coding-template 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-19", "2026-12-24"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-24 10 → 2026-12-23 12（+2）
+2026-11-25 10 → 2026-12-24 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # rusomacdalena-coder/kimi-dance-intro
 
-⭐ 10 · JavaScript · 推送 2026-12-17 · [GitHub](https://github.com/rusomacdalena-coder/kimi-dance-intro) · [官网](https://kimidance.com) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/rusomacdalena-coder/kimi-dance-intro) · [官网](https://kimidance.com) · 个人维护 · 中文 README
 
 **给影视从业者做 AI 拉片：视频自动转剧本、节奏分析与分镜表**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rusomacdalena-coder/kimi-dance-intro 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-23"]
+    x-axis ["2026-12-09", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-23 10（+0）
+2026-12-09 10 → 2026-12-24 10（+0）
 
 
 ---

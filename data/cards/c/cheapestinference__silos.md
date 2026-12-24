@@ -1,6 +1,6 @@
 # cheapestinference/silos
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/cheapestinference/silos) · [官网](https://silosplatform.com) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cheapestinference/silos) · [官网](https://silosplatform.com) · 组织维护
 
 **OpenClaw AI agent 的自托管 Web 管理面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cheapestinference/silos 星数(近 3 点)"
-    x-axis ["2026-11-10", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-11", "2026-12-10", "2026-12-24"]
     y-axis "stars" 2 --> 18
     line [17, 3, 3]
 ```
 
-2026-11-10 17 → 2026-12-23 3（-14）
+2026-11-11 17 → 2026-12-24 3（-14）
 
 
 ---

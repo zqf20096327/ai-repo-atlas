@@ -1,6 +1,6 @@
 # wq2012/SimpleDER
 
-⭐ 63 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/wq2012/SimpleDER) · [官网](https://wq2012.github.io/SimpleDER) · 组织维护
+⭐ 64 · Python · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/wq2012/SimpleDER) · [官网](https://wq2012.github.io/SimpleDER) · 组织维护
 
 **说话人日志评测指标库：计算 DER/JER/WDER 及分解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wq2012/SimpleDER 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 62 --> 64
-    line [63, 63]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 62 --> 65
+    line [63, 64]
 ```
 
-2026-11-24 63 → 2026-12-23 63（+0）
+2026-11-25 63 → 2026-12-24 64（+1）
 
 
 ---

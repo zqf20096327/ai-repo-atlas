@@ -1,6 +1,6 @@
 # mehmetkahya0/AI-Catalog
 
-⭐ 513 · HTML · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
+⭐ 514 · HTML · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mehmetkahya0/AI-Catalog) · [官网](https://mehmetkahya0.github.io/AI-Catalog/) · 个人维护
 
 **面向普通用户发现 AI 工具的 500+ 条目目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mehmetkahya0/AI-Catalog 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 503 --> 514
-    line [504, 505, 507, 508, 509, 512, 513, 513]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 503 --> 515
+    line [504, 505, 507, 508, 509, 512, 513, 514]
 ```
 
-2026-11-24 504 → 2026-12-23 513（+9）
+2026-11-25 504 → 2026-12-24 514（+10）
 
 
 ---

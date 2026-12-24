@@ -1,6 +1,6 @@
 # nanless/audio-research-workbench
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
+⭐ 53 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nanless/audio-research-workbench) · [官网](https://nanless.github.io/audio-research-portal/) · 个人维护 · 中文 README
 
 **面向语音/音频/音乐 AI 研究者的论文日更与中文精读生产引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "nanless/audio-research-workbench 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-23"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-10", "2026-12-24"]
     y-axis "stars" 44 --> 54
     line [45, 46, 48, 49, 53, 53]
 ```
 
-2026-11-28 45 → 2026-12-23 53（+8）
+2026-11-28 45 → 2026-12-24 53（+8）
 
 
 ---

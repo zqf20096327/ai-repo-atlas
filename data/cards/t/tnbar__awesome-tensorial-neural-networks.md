@@ -1,6 +1,6 @@
 # tnbar/awesome-tensorial-neural-networks
 
-⭐ 159 · MIT · 推送 2026-07-15 · [GitHub](https://github.com/tnbar/awesome-tensorial-neural-networks) · 组织维护
+⭐ 160 · MIT · 推送 2026-07-15 · [GitHub](https://github.com/tnbar/awesome-tensorial-neural-networks) · 组织维护
 
 **张量神经网络研究论文清单：综述修订版的分类策展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tnbar/awesome-tensorial-neural-networks 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-24"]
     y-axis "stars" 158 --> 161
-    line [160, 159, 159]
+    line [160, 159, 160]
 ```
 
-2026-11-24 160 → 2026-12-23 159（-1）
+2026-11-25 160 → 2026-12-24 160（+0）
 
 
 ---

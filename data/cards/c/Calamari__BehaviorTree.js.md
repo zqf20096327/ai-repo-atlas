@@ -1,6 +1,6 @@
 # Calamari/BehaviorTree.js
 
-⭐ 339 · JavaScript · 推送 2026-03-09 · [GitHub](https://github.com/Calamari/BehaviorTree.js) · 个人维护
+⭐ 340 · JavaScript · 推送 2026-03-09 · [GitHub](https://github.com/Calamari/BehaviorTree.js) · 个人维护
 
 **给游戏开发者的 JavaScript 行为树实现库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Calamari/BehaviorTree.js 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 338 --> 340
-    line [339, 339]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 338 --> 341
+    line [339, 340]
 ```
 
-2026-11-24 339 → 2026-12-23 339（+0）
+2026-11-25 339 → 2026-12-24 340（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # syndicalt/eventloom
 
-⭐ 13 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/syndicalt/eventloom) · [官网](http://syndicalt.github.io/eventloom) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-06-02 · [GitHub](https://github.com/syndicalt/eventloom) · [官网](http://syndicalt.github.io/eventloom) · 个人维护
 
 **多智能体系统的事件日志运行时：确定性重放与可观测性导出**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "syndicalt/eventloom 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-24 13 → 2026-12-23 13（+0）
+2026-11-25 13 → 2026-12-24 14（+1）
 
 
 ---

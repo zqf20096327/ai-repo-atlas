@@ -1,6 +1,6 @@
 # xiaofuqing13/echarts-bigscreen-skill
 
-⭐ 17 · MIT · 推送 2026-07-12 · [GitHub](https://github.com/xiaofuqing13/echarts-bigscreen-skill) · 个人维护 · 中文 README
+⭐ 18 · MIT · 推送 2026-07-12 · [GitHub](https://github.com/xiaofuqing13/echarts-bigscreen-skill) · 个人维护 · 中文 README
 
 **给 AI 编程工具装的大屏技能：一句话生成 ECharts 大屏**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaofuqing13/echarts-bigscreen-skill 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 13, 14, 15, 16, 17, 17]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-12", "2026-12-21", "2026-12-24"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-24 11 → 2026-12-23 17（+6）
+2026-11-25 11 → 2026-12-24 18（+7）
 
 
 ---

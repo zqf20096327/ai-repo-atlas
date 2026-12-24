@@ -1,6 +1,6 @@
 # tanbro/uiautomator2-mcp-server
 
-⭐ 62 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
+⭐ 62 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tanbro/uiautomator2-mcp-server) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 控制 Android 设备的服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanbro/uiautomator2-mcp-server 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 57 --> 64
     line [58, 59, 60, 61, 62, 63, 62, 62]
 ```
 
-2026-11-24 58 → 2026-12-23 62（+4）
+2026-11-25 58 → 2026-12-24 62（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # FareedKhan-dev/agentic-knowledge-graph
 
-⭐ 79 · Jupyter Notebook · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/FareedKhan-dev/agentic-knowledge-graph) · 个人维护
+⭐ 80 · Jupyter Notebook · NOASSERTION · 推送 2026-08-15 · [GitHub](https://github.com/FareedKhan-dev/agentic-knowledge-graph) · 个人维护
 
 **基于结构化元数据的知识图谱 RAG：在 PubMedQA 上做可溯源问答研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FareedKhan-dev/agentic-knowledge-graph 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 70 --> 80
-    line [71, 72, 73, 74, 75, 76, 77, 78, 79, 79]
+    x-axis ["2026-11-25", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 70 --> 81
+    line [71, 72, 73, 74, 75, 76, 77, 78, 79, 80]
 ```
 
-2026-11-24 71 → 2026-12-23 79（+8）
+2026-11-25 71 → 2026-12-24 80（+9）
 
 
 ---

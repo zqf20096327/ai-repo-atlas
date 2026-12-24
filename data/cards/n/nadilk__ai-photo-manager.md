@@ -41,6 +41,18 @@
 > L5: Back from a trip with a thousand photos? AI Photo Manager groups similar shots, helps you pick the best ones and fin
 > L43: All three models work both as built-in downloads and through an existing Ollama installation.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nadilk/ai-photo-manager 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-23 7 → 2026-12-24 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `70d24ae921fb` · [字段定义](../../DATASET.md)*

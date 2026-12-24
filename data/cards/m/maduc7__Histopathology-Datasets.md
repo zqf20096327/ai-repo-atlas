@@ -1,6 +1,6 @@
 # maduc7/Histopathology-Datasets
 
-⭐ 583 · 推送 2026-03-06 · [GitHub](https://github.com/maduc7/Histopathology-Datasets) · 个人维护
+⭐ 582 · 推送 2026-03-06 · [GitHub](https://github.com/maduc7/Histopathology-Datasets) · 个人维护
 
 **公开组织病理学数据集清单，供分类/分割/配准任务检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maduc7/Histopathology-Datasets 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-24"]
     y-axis "stars" 579 --> 584
-    line [580, 581, 582, 583, 583]
+    line [580, 581, 582, 583, 582]
 ```
 
-2026-11-24 580 → 2026-12-23 583（+3）
+2026-11-25 580 → 2026-12-24 582（+2）
 
 
 ---

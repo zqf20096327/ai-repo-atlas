@@ -1,6 +1,6 @@
 # sajanv88/full_stack_fastapi_react_template
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/sajanv88/full_stack_fastapi_react_template) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sajanv88/full_stack_fastapi_react_template) · 个人维护
 
 **多租户全栈 Web 模板：FastAPI+React 起步套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sajanv88/full_stack_fastapi_react_template 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 51（+0）
 
 
 ---

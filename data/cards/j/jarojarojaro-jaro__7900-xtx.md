@@ -1,6 +1,6 @@
 # jarojarojaro-jaro/7900-xtx
 
-⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jarojarojaro-jaro/7900-xtx) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jarojarojaro-jaro/7900-xtx) · 个人维护
 
 **AMD RX 7900 XTX 单卡本地 LLM 搭建与基准教程**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "jarojarojaro-jaro/7900-xtx 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-23"]
-    y-axis "stars" 10 --> 18
-    line [11, 13, 14, 15, 16, 17]
+    title "jarojarojaro-jaro/7900-xtx 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 19
+    line [11, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-12-14 11 → 2026-12-23 17（+6）
+2026-12-14 11 → 2026-12-24 18（+7）
 
 
 ---

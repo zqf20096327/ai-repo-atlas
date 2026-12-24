@@ -1,6 +1,6 @@
 # PCDCK/ozon-mcp
 
-⭐ 28 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/PCDCK/ozon-mcp) · [官网](https://github.com/PCDCK/ozon-mcp) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/PCDCK/ozon-mcp) · [官网](https://github.com/PCDCK/ozon-mcp) · 个人维护
 
 **连接 AI 代理与 Ozon 卖家后台的 MCP 服务器（15 个工具）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PCDCK/ozon-mcp 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-17", "2026-12-23"]
-    y-axis "stars" 25 --> 29
-    line [26, 27, 28, 28]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-17", "2026-12-24"]
+    y-axis "stars" 25 --> 30
+    line [26, 27, 28, 29]
 ```
 
-2026-11-24 26 → 2026-12-23 28（+2）
+2026-11-25 26 → 2026-12-24 29（+3）
 
 
 ---

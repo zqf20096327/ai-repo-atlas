@@ -42,6 +42,18 @@
 > L19: - NumPy Tensor engine (`Tensor` in `tensor.py`): `matmul` (`@`), broadcasting-aware `_unbroadcast`, `sum`, `mean`, 
 > L20: - Neural networks (`nn.py`): `Module`, `Neuron`, `Layer`, `MLP`, `TensorLinear`, `TensorMLP`, `mse_loss`, `tensor_m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sihem-gherissi/mini-autograd 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `23f6546128a6` · [字段定义](../../DATASET.md)*

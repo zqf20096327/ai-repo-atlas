@@ -41,6 +41,18 @@ CSHI（Controllable, Scalable, Human-Involved）用 LLM 扮演与推荐系统对
 > L58: Stage configuration sets the execution order. Plugin settings control model names, attributes and triggers. You can
 > L64: The study evaluates recommenders in two settings. **ReDial** and the movie subset of **OpenDialKG** supply annotate
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zlxxlz1026/CSHI 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-23 15 → 2026-12-24 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `24c04c0a3d24` · [字段定义](../../DATASET.md)*

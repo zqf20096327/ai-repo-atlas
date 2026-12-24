@@ -1,6 +1,6 @@
 # Pr0fess0rOP/free-llm-router
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Pr0fess0rOP/free-llm-router) · [官网](https://llmrouter.dpdns.org/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Pr0fess0rOP/free-llm-router) · [官网](https://llmrouter.dpdns.org/) · 个人维护
 
 **自托管 BYOK LLM API 网关：多提供商路由与故障转移**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pr0fess0rOP/free-llm-router 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 11（+1）
 
 
 ---

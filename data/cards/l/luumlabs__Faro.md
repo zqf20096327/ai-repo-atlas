@@ -1,6 +1,6 @@
 # luumlabs/Faro
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/luumlabs/Faro) · 组织维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/luumlabs/Faro) · 组织维护
 
 **自托管的常驻个人 AI agent，Mac/Linux 基座配合手机使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luumlabs/Faro 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-23"]
+    x-axis ["2026-12-18", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-23 4（+0）
+2026-12-18 4 → 2026-12-24 4（+0）
 
 
 ---

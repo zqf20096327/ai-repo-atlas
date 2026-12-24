@@ -1,6 +1,6 @@
 # BA-CalderonMorales/terminal-jarvis
 
-⭐ 138 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/BA-CalderonMorales/terminal-jarvis) · [官网](https://terminal-jarvis.com) · 个人维护
+⭐ 138 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BA-CalderonMorales/terminal-jarvis) · [官网](https://terminal-jarvis.com) · 个人维护
 
 **统一终端界面管理多个 AI 编码 agent 工具的切换与调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BA-CalderonMorales/terminal-jarvis 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-12", "2026-12-16", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-16", "2026-12-24"]
     y-axis "stars" 137 --> 140
     line [139, 138, 139, 138, 138]
 ```
 
-2026-11-24 139 → 2026-12-23 138（-1）
+2026-11-25 139 → 2026-12-24 138（-1）
 
 
 ---

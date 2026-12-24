@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Arnoldlarry15/ARES-Dashboard 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    title "Arnoldlarry15/ARES-Dashboard 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
 ```
 
-2026-11-24 18 → 2026-12-23 19（+1）
+2026-11-25 19 → 2026-12-24 19（+0）
 
 
 ---

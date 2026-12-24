@@ -1,6 +1,6 @@
 # ROCm/hip-python
 
-⭐ 42 · Cython · MIT · 推送 2026-11-18 · [GitHub](https://github.com/ROCm/hip-python) · [官网](https://rocm.github.io/hip-python/) · 组织维护
+⭐ 42 · Cython · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ROCm/hip-python) · [官网](https://rocm.github.io/hip-python/) · 组织维护
 
 **HIP/ROCm 的 Python 与 Cython 底层绑定及 CUDA 互操作层**
 
@@ -45,12 +45,12 @@ AMD ROCm 官方仓库，提供 HIP 及 ROCm 库（hipblas/hipfft/rccl/amdsmi 等
 ```mermaid
 xychart-beta
     title "ROCm/hip-python 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-24 42 → 2026-12-23 42（+0）
+2026-11-25 42 → 2026-12-24 42（+0）
 
 
 ---

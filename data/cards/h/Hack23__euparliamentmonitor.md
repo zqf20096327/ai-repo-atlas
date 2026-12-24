@@ -1,6 +1,6 @@
 # Hack23/euparliamentmonitor
 
-⭐ 16 · HTML · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Hack23/euparliamentmonitor) · [官网](https://euparliamentmonitor.com/) · 组织维护 · 中文 README
+⭐ 16 · HTML · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Hack23/euparliamentmonitor) · [官网](https://euparliamentmonitor.com/) · 组织维护 · 中文 README
 
 **AI 自动生成欧洲议会多语言新闻的开源新闻平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hack23/euparliamentmonitor 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-23"]
+    title "Hack23/euparliamentmonitor 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 13 --> 17
-    line [14, 16]
+    line [14, 16, 16]
 ```
 
-2026-10-18 14 → 2026-12-23 16（+2）
+2026-10-18 14 → 2026-12-24 16（+2）
 
 
 ---

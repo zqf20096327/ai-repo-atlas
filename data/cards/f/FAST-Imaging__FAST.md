@@ -1,6 +1,6 @@
 # FAST-Imaging/FAST
 
-⭐ 522 · C++ · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/FAST-Imaging/FAST) · [官网](https://fast-imaging.github.io) · 组织维护
+⭐ 523 · C++ · BSD-2-Clause · 推送 2026-12-08 · [GitHub](https://github.com/FAST-Imaging/FAST) · [官网](https://fast-imaging.github.io) · 组织维护
 
 **医学图像高性能处理、神经网络推理与可视化框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FAST-Imaging/FAST 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-16", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-19", "2026-12-24"]
     y-axis "stars" 521 --> 524
-    line [522, 523, 522, 522]
+    line [522, 523, 522, 523]
 ```
 
-2026-11-24 522 → 2026-12-23 522（+0）
+2026-11-25 522 → 2026-12-24 523（+1）
 
 
 ---

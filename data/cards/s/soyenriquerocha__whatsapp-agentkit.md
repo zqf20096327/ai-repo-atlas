@@ -1,6 +1,6 @@
 # soyenriquerocha/whatsapp-agentkit
 
-⭐ 598 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/whatsapp-agentkit) · [官网](https://soyenriquerocha.github.io/whatsapp-agentkit/) · 个人维护
+⭐ 602 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/soyenriquerocha/whatsapp-agentkit) · [官网](https://soyenriquerocha.github.io/whatsapp-agentkit/) · 个人维护
 
 **用 Claude Code 30 分钟内为中小企业生成 WhatsApp 客服 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "soyenriquerocha/whatsapp-agentkit 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 590 --> 599
-    line [591, 592, 593, 594, 596, 598, 598]
+    x-axis ["2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 590 --> 603
+    line [591, 592, 593, 594, 596, 598, 602]
 ```
 
-2026-12-12 591 → 2026-12-23 598（+7）
+2026-12-12 591 → 2026-12-24 602（+11）
 
 
 ---

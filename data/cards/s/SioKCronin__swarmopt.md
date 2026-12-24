@@ -1,6 +1,6 @@
 # SioKCronin/swarmopt
 
-⭐ 37 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SioKCronin/swarmopt) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SioKCronin/swarmopt) · 个人维护
 
 **Python 群体智能优化库：一个接口调用 61 种优化算法**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SioKCronin/swarmopt 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-24 37 → 2026-12-23 37（+0）
+2026-11-25 37 → 2026-12-24 37（+0）
 
 
 ---

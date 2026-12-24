@@ -42,6 +42,18 @@
 > L18: |Threads and home threads|Threads|Talk with one agent or several; agents mention each other|
 > L23: |Agents|Agents|Roles, instructions and models you choose per agent|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "snaglet-org/snaglet 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-23 4 → 2026-12-24 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `caba906a06b1` · [字段定义](../../DATASET.md)*

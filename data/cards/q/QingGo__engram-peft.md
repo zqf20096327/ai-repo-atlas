@@ -1,6 +1,6 @@
 # QingGo/engram-peft
 
-⭐ 58 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/QingGo/engram-peft) · 个人维护 · 中文 README
+⭐ 59 · Python · Apache-2.0 · 推送 2026-11-08 · [GitHub](https://github.com/QingGo/engram-peft) · 个人维护 · 中文 README
 
 **DeepSeek Engram 论文的非官方 PEFT 实现，为 LLM 注入条件记忆**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QingGo/engram-peft 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-02", "2026-12-17", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 52 --> 59
-    line [53, 54, 55, 56, 57, 58]
+    title "QingGo/engram-peft 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-17", "2026-12-19", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 52 --> 60
+    line [53, 54, 55, 56, 57, 58, 59]
 ```
 
-2026-11-24 53 → 2026-12-23 58（+5）
+2026-11-25 53 → 2026-12-24 59（+6）
 
 
 ---

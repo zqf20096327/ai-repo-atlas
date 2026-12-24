@@ -44,13 +44,13 @@ Bosch AIShield 开源的安全扫描工具：自动发现仓库中的 AI/ML 模�
 
 ```mermaid
 xychart-beta
-    title "bosch-aisecurity-aishield/watchtower 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-23"]
+    title "bosch-aisecurity-aishield/watchtower 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-23", "2026-12-24"]
     y-axis "stars" 200 --> 204
-    line [201, 202, 203]
+    line [201, 202, 203, 203]
 ```
 
-2026-11-24 201 → 2026-12-23 203（+2）
+2026-11-25 201 → 2026-12-24 203（+2）
 
 
 ---

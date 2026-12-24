@@ -44,13 +44,13 @@ GROBID 的扩展模块，面向技术与科学文献和专利（支持文本、X
 
 ```mermaid
 xychart-beta
-    title "lfoppiano/grobid-quantities 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "lfoppiano/grobid-quantities 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 84 --> 87
-    line [85, 86]
+    line [85, 86, 86]
 ```
 
-2026-11-24 85 → 2026-12-23 86（+1）
+2026-11-25 85 → 2026-12-24 86（+1）
 
 
 ---

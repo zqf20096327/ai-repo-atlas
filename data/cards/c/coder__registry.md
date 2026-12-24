@@ -1,6 +1,6 @@
 # coder/registry
 
-⭐ 85 · HCL · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/coder/registry) · [官网](https://registry.coder.com) · 组织维护
+⭐ 85 · HCL · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/coder/registry) · [官网](https://registry.coder.com) · 组织维护
 
 **发布与发现 Coder 工作区 Terraform 模块的社区注册平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coder/registry 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-19", "2026-12-20", "2026-12-24"]
     y-axis "stars" 83 --> 86
     line [84, 85, 84, 85, 85]
 ```
 
-2026-11-24 84 → 2026-12-23 85（+1）
+2026-11-25 84 → 2026-12-24 85（+1）
 
 
 ---

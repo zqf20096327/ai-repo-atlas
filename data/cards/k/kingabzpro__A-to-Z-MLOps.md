@@ -1,6 +1,6 @@
 # kingabzpro/A-to-Z-MLOps
 
-⭐ 17 · Jupyter Notebook · MIT · 推送 2026-10-13 · [GitHub](https://github.com/kingabzpro/A-to-Z-MLOps) · 个人维护
+⭐ 18 · Jupyter Notebook · MIT · 推送 2026-10-13 · [GitHub](https://github.com/kingabzpro/A-to-Z-MLOps) · 个人维护
 
 **新闻分类端到端 MLOps 管道：训练、部署、监控一体化**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kingabzpro/A-to-Z-MLOps 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-24 17 → 2026-12-23 17（+0）
+2026-11-25 17 → 2026-12-24 18（+1）
 
 
 ---

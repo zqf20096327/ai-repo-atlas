@@ -1,6 +1,6 @@
 # tensorcircuit/tensorcircuit-ng
 
-⭐ 99 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 个人维护 · 中文 README
+⭐ 100 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tensorcircuit/tensorcircuit-ng) · [官网](https://tensorcircuit-ng.readthedocs.io/en/latest/platform/index.html) · 个人维护 · 中文 README
 
 **AI 原生的量子线路张量网络模拟与实验框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tensorcircuit/tensorcircuit-ng 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-23"]
-    y-axis "stars" 94 --> 100
-    line [95, 96, 97, 98, 97, 99, 99]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-24"]
+    y-axis "stars" 94 --> 101
+    line [95, 96, 97, 98, 97, 99, 100]
 ```
 
-2026-11-24 95 → 2026-12-23 99（+4）
+2026-11-25 95 → 2026-12-24 100（+5）
 
 
 ---

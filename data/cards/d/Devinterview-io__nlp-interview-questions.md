@@ -43,13 +43,13 @@ Devinterview.io 维护的 NLP 面试准备资料库，收录 2026 年 50 道核�
 
 ```mermaid
 xychart-beta
-    title "Devinterview-io/nlp-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "Devinterview-io/nlp-interview-questions 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 114 --> 117
-    line [115, 116]
+    line [115, 116, 116]
 ```
 
-2026-11-24 115 → 2026-12-23 116（+1）
+2026-11-25 115 → 2026-12-24 116（+1）
 
 
 ---

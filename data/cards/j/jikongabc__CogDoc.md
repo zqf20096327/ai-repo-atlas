@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jikongabc/CogDoc 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-23"]
-    y-axis "stars" 20 --> 23
-    line [22, 21, 21]
+    title "jikongabc/CogDoc 星数(近 2 点)"
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
 ```
 
-2026-11-24 22 → 2026-12-23 21（-1）
+2026-11-25 21 → 2026-12-24 21（+0）
 
 
 ---

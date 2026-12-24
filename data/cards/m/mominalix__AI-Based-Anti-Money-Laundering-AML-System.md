@@ -1,6 +1,6 @@
 # mominalix/AI-Based-Anti-Money-Laundering-AML-System
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/mominalix/AI-Based-Anti-Money-Laundering-AML-System) · 个人维护
+⭐ 21 · Python · Apache-2.0 · 推送 2026-09-07 · [GitHub](https://github.com/mominalix/AI-Based-Anti-Money-Laundering-AML-System) · 个人维护
 
 **面向开发者的可解释反洗钱监测参考平台**
 
@@ -46,12 +46,12 @@ Apache-2.0 的 AML 工程参考平台：将客户、账户与交易记录转换�
 ```mermaid
 xychart-beta
     title "mominalix/AI-Based-Anti-Money-Laundering-AML-System 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-23"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-24 19 → 2026-12-23 20（+1）
+2026-11-25 19 → 2026-12-24 21（+2）
 
 
 ---

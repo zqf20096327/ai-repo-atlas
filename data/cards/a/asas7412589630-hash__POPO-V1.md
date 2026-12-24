@@ -1,6 +1,6 @@
 # asas7412589630-hash/POPO-V1
 
-⭐ — · [GitHub]() · 个人维护 · 中文 README
+⭐ 10 · Python · NOASSERTION · 推送 2026-11-11 · [GitHub](https://github.com/asas7412589630-hash/POPO-V1) · 个人维护 · 中文 README
 
 **本机自托管的模型 API 閘道，统一多上游为 OpenAI 相容 API**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asas7412589630-hash/POPO-V1 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-27", "2026-12-22"]
+    x-axis ["2026-11-24", "2026-11-27", "2026-12-24"]
     y-axis "stars" 8 --> 11
-    line [10, 9, 9]
+    line [10, 9, 10]
 ```
 
-2026-11-23 10 → 2026-12-22 9（-1）
+2026-11-24 10 → 2026-12-24 10（+0）
 
 
 ---

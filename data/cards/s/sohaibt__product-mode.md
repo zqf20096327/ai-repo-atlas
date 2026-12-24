@@ -1,6 +1,6 @@
 # sohaibt/product-mode
 
-⭐ 164 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sohaibt/product-mode) · [官网](https://sohaibthiab.me/product-mode/) · 个人维护
+⭐ 165 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sohaibt/product-mode) · [官网](https://sohaibthiab.me/product-mode/) · 个人维护
 
 **为用编码 agent 的 PM 与工程团队提供产品判断准则的指令文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sohaibt/product-mode 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-02", "2026-12-06", "2026-12-23"]
-    y-axis "stars" 161 --> 165
-    line [162, 163, 164, 164]
+    x-axis ["2026-11-25", "2026-12-02", "2026-12-06", "2026-12-24"]
+    y-axis "stars" 161 --> 166
+    line [162, 163, 164, 165]
 ```
 
-2026-11-24 162 → 2026-12-23 164（+2）
+2026-11-25 162 → 2026-12-24 165（+3）
 
 
 ---

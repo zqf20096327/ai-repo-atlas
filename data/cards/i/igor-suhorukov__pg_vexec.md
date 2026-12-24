@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "igor-suhorukov/pg_vexec 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    title "igor-suhorukov/pg_vexec 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-12-21 15 → 2026-12-23 16（+1）
+2026-12-21 15 → 2026-12-24 16（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "devdotbo/perplexity-web-mcp 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "devdotbo/perplexity-web-mcp 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 20 --> 24
-    line [21, 23]
+    line [21, 23, 23]
 ```
 
-2026-11-24 21 → 2026-12-23 23（+2）
+2026-11-25 21 → 2026-12-24 23（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/github-constellation-software
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/microsoft/github-constellation-software) · [官网](https://microsoft.github.io/github-constellation-software/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/github-constellation-software) · [官网](https://microsoft.github.io/github-constellation-software/) · 组织维护
 
 **面向 CSI 旗下企业的 GitHub 与 Copilot 资源策展中心**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/github-constellation-software 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-24 12 → 2026-12-23 13（+1）
+2026-11-25 12 → 2026-12-24 13（+1）
 
 
 ---

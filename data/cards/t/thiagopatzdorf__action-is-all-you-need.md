@@ -1,6 +1,6 @@
 # thiagopatzdorf/action-is-all-you-need
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/thiagopatzdorf/action-is-all-you-need) · 个人维护 · 中文 README
+⭐ 9 · Python · Apache-2.0 · 推送 2026-11-14 · [GitHub](https://github.com/thiagopatzdorf/action-is-all-you-need) · 个人维护 · 中文 README
 
 **以 agent 轨迹从零训练小模型并评测动作正确性的研究工件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "thiagopatzdorf/action-is-all-you-need 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-18", "2026-12-23"]
-    y-axis "stars" 3 --> 9
-    line [4, 6, 8]
+    title "thiagopatzdorf/action-is-all-you-need 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-18", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 8, 9]
 ```
 
-2026-11-24 4 → 2026-12-23 8（+4）
+2026-11-25 4 → 2026-12-24 9（+5）
 
 
 ---

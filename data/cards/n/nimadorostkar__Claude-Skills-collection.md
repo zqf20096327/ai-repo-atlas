@@ -1,6 +1,6 @@
 # nimadorostkar/Claude-Skills-collection
 
-⭐ 44 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nimadorostkar/Claude-Skills-collection) · [官网](https://github.com/nimadorostkar/Claude-Skills-collection) · 个人维护
+⭐ 45 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nimadorostkar/Claude-Skills-collection) · [官网](https://github.com/nimadorostkar/Claude-Skills-collection) · 个人维护
 
 **面向 Claude Code 等 AI agent 的开发技能合集（139 个，17 类）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nimadorostkar/Claude-Skills-collection 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 38 --> 45
-    line [39, 40, 41, 42, 43, 44, 44]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-24"]
+    y-axis "stars" 38 --> 46
+    line [39, 40, 41, 42, 43, 44, 45]
 ```
 
-2026-11-24 39 → 2026-12-23 44（+5）
+2026-11-25 39 → 2026-12-24 45（+6）
 
 
 ---

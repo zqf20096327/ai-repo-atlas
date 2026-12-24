@@ -1,6 +1,6 @@
 # madfam-org/tezca
 
-⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/madfam-org/tezca) · [官网](https://tezca.mx) · 组织维护
+⭐ 10 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/madfam-org/tezca) · [官网](https://tezca.mx) · 组织维护
 
 **面向墨西哥法律场景的法律数据平台：30,000+ 部法律可检索可机读**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "madfam-org/tezca 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-23 10（+0）
+2026-11-25 10 → 2026-12-24 10（+0）
 
 
 ---

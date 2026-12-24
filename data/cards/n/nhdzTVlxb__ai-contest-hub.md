@@ -1,6 +1,6 @@
 # nhdzTVlxb/ai-contest-hub
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nhdzTVlxb/ai-contest-hub) · [官网](https://nhdzTVlxb.github.io/ai-contest-hub/) · 个人维护 · 中文 README
 
 **面向参赛者的 AI 赛事聚合观测台：聚合奖金与算力信息**
 
@@ -39,6 +39,18 @@
 
 > L5: **全球 AI 赛事观测台 — 聚合国内外主流竞赛、黑客松、顶会赛题与算子优化挑战，自动拆解分名次奖金明细与算力供给门槛，每日自动同步。**
 > L29: - **13 大国内外公开平台零依赖同步**：纯 Python 3 标准库并发抓取（无需安装第三方依赖或浏览器驱动），每日由 GitHub Actions 自动同步并输出 `data/competitions.json`，同时内置
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nhdzTVlxb/ai-contest-hub 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-23 10 → 2026-12-24 10（+0）
 
 
 ---

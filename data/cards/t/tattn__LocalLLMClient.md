@@ -1,6 +1,6 @@
 # tattn/LocalLLMClient
 
-⭐ 221 · Swift · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tattn/LocalLLMClient) · 个人维护
+⭐ 222 · Swift · MIT · 推送 2026-08-26 · [GitHub](https://github.com/tattn/LocalLLMClient) · 个人维护
 
 **Swift 包：在 iOS/macOS/Linux 上运行本地 LLM**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "tattn/LocalLLMClient 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-12-23"]
-    y-axis "stars" 219 --> 222
-    line [220, 221, 221]
+    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
+    y-axis "stars" 219 --> 223
+    line [220, 221, 222]
 ```
 
-2026-11-24 220 → 2026-12-23 221（+1）
+2026-11-25 220 → 2026-12-24 222（+2）
 
 
 ---

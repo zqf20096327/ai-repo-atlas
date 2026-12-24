@@ -1,6 +1,6 @@
 # fjlmcm/glimmer-apex
 
-⭐ 4 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fjlmcm/glimmer-apex) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/fjlmcm/glimmer-apex) · 个人维护
 
 **面向 Muse Glimmer 1.5 30B 的 CUDA+Rust 推理引擎与基准套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fjlmcm/glimmer-apex 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-23 4（+0）
+2026-12-21 4 → 2026-12-24 4（+0）
 
 
 ---

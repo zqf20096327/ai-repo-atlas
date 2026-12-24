@@ -1,6 +1,6 @@
 # lazyand/lanchong-retouch
 
-⭐ 3 · Kotlin · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/lazyand/lanchong-retouch) · 个人维护 · 中文 README
+⭐ 3 · Kotlin · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/lazyand/lanchong-retouch) · 个人维护 · 中文 README
 
 **Android 端侧离线 AI 修图：智能构图裁剪+调色，照片不出设备**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lazyand/lanchong-retouch 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
+    x-axis ["2026-12-21", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-23 3（+0）
+2026-12-21 3 → 2026-12-24 3（+0）
 
 
 ---

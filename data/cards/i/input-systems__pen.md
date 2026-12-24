@@ -45,13 +45,13 @@ Pen 是一个 block-native 富文本编辑器 SDK，运行时 headless，文档�
 
 ```mermaid
 xychart-beta
-    title "input-systems/pen 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    title "input-systems/pen 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 50 --> 53
+    line [51, 52, 52]
 ```
 
-2026-11-24 50 → 2026-12-23 52（+2）
+2026-11-25 51 → 2026-12-24 52（+1）
 
 
 ---

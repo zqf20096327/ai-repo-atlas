@@ -1,6 +1,6 @@
 # lightningfaucet/lightning-wallet-mcp
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lightningfaucet/lightning-wallet-mcp) · [官网](https://lightningfaucet.com/ai-agents/) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lightningfaucet/lightning-wallet-mcp) · [官网](https://lightningfaucet.com/ai-agents/) · 组织维护
 
 **给 AI agent 配比特币闪电钱包的 MCP Server 与 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lightningfaucet/lightning-wallet-mcp 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-30", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-30", "2026-12-24"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-24 11 → 2026-12-23 12（+1）
+2026-11-25 11 → 2026-12-24 12（+1）
 
 
 ---

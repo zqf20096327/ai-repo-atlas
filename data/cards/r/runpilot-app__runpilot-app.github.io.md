@@ -41,6 +41,18 @@
 > L17: 说一句话，剩下的交给 AI：它会调用手机上已安装的 DeepSeek / Kimi / 豆包 / 千问 / 元宝 / ChatGPT 生成脚本。
 > L37: |**用 AI 写脚本**|说一句需求，自动打开已装的 AI 应用并带入提示词，生成后即可运行|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "runpilot-app/runpilot-app.github.io 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-24 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `202c95f4e757` · [字段定义](../../DATASET.md)*

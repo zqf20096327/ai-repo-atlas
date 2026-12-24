@@ -1,6 +1,6 @@
 # neiii/bridle
 
-⭐ 443 · Rust · MIT · 推送 2026-11-07 · [GitHub](https://github.com/neiii/bridle) · 个人维护
+⭐ 444 · Rust · MIT · 推送 2026-11-07 · [GitHub](https://github.com/neiii/bridle) · 个人维护
 
 **多 AI 编码助手的统一配置管理器（TUI/CLI）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neiii/bridle 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-02", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-24"]
     y-axis "stars" 441 --> 445
-    line [444, 442, 443, 443]
+    line [444, 442, 443, 444]
 ```
 
-2026-11-24 444 → 2026-12-23 443（-1）
+2026-11-25 444 → 2026-12-24 444（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Alisa0808/vibe-creating-skill
 
-⭐ 171 · JavaScript · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/Alisa0808/vibe-creating-skill) · [官网](https://www.atlascloud.ai?ref=F27PTG) · 个人维护 · 中文 README
+⭐ 172 · JavaScript · NOASSERTION · 推送 2026-06-17 · [GitHub](https://github.com/Alisa0808/vibe-creating-skill) · [官网](https://www.atlascloud.ai?ref=F27PTG) · 个人维护 · 中文 README
 
 **给视频创作者的 AI 文生视频提示词改写技能（Agent Skill）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Alisa0808/vibe-creating-skill 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 163 --> 172
-    line [164, 168, 167, 168, 169, 170, 171, 171]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 163 --> 173
+    line [164, 168, 167, 168, 169, 170, 171, 172]
 ```
 
-2026-11-24 164 → 2026-12-23 171（+7）
+2026-11-25 164 → 2026-12-24 172（+8）
 
 
 ---

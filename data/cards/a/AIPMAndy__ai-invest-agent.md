@@ -1,6 +1,6 @@
 # AIPMAndy/ai-invest-agent
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/ai-invest-agent) · [官网](https://github.com/AIPMAndy/ai-invest-agent) · 个人维护 · 中文 README
+⭐ 52 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/AIPMAndy/ai-invest-agent) · [官网](https://github.com/AIPMAndy/ai-invest-agent) · 个人维护 · 中文 README
 
 **AI 投资复盘工具：量化估值覆盖A股/港股/美股**
 
@@ -45,12 +45,12 @@ Python 形式的投资复盘系统，核心功能分三块：交易记录与管�
 ```mermaid
 xychart-beta
     title "AIPMAndy/ai-invest-agent 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 50 --> 52
-    line [51, 51]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 50 --> 53
+    line [51, 52]
 ```
 
-2026-11-24 51 → 2026-12-23 51（+0）
+2026-11-25 51 → 2026-12-24 52（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # theteatoast/local-vuln-research-pipeline
 
-⭐ 177 · Python · 推送 2026-09-05 · [GitHub](https://github.com/theteatoast/local-vuln-research-pipeline) · 个人维护
+⭐ 179 · Python · 推送 2026-09-05 · [GitHub](https://github.com/theteatoast/local-vuln-research-pipeline) · 个人维护
 
 **本地 LLM 驱动的白盒漏洞研究管线，穷举源到污点汇聚点路径**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "theteatoast/local-vuln-research-pipeline 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 174 --> 178
-    line [175, 176, 177, 177]
+    title "theteatoast/local-vuln-research-pipeline 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 175 --> 180
+    line [176, 177, 179]
 ```
 
-2026-11-24 175 → 2026-12-23 177（+2）
+2026-11-25 176 → 2026-12-24 179（+3）
 
 
 ---

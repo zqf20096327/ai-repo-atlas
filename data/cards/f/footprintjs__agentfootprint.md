@@ -1,6 +1,6 @@
 # footprintjs/agentfootprint
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/footprintjs/agentfootprint) · [官网](https://agentfootprint.dev/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/footprintjs/agentfootprint) · [官网](https://agentfootprint.dev/) · 个人维护
 
 **为 AI agent 提供执行记录与答案校验的 TypeScript 框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "footprintjs/agentfootprint 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-24 22 → 2026-12-23 22（+0）
+2026-11-25 22 → 2026-12-24 22（+0）
 
 
 ---

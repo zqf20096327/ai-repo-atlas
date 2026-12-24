@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucasgattas/ComfyUI-Egregora-Audio-Super-Resolution 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-04", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-11-24 61 → 2026-12-23 62（+1）
+2026-11-25 61 → 2026-12-24 62（+1）
 
 
 ---

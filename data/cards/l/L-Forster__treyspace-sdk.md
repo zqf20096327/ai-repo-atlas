@@ -1,6 +1,6 @@
 # L-Forster/treyspace-sdk
 
-⭐ 12 · JavaScript · MIT · 推送 2025-12-27 · [GitHub](https://github.com/L-Forster/treyspace-sdk) · [官网](https://www.treyspace.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 Excalidraw 画布数据的 RAG 框架/SDK**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

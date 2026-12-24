@@ -1,6 +1,6 @@
 # drpwchen/ask-your-library
 
-⭐ 10 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/drpwchen/ask-your-library) · [官网](https://drpwchen.com/posts/obsidian-vault-search/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/drpwchen/ask-your-library) · [官网](https://drpwchen.com/posts/obsidian-vault-search/) · 个人维护 · 中文 README
 
 **本地优先的个人笔记库语义搜索，回答附页码引用**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "drpwchen/ask-your-library 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-24"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-23 10（+0）
+2026-12-12 10 → 2026-12-24 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide
 
-⭐ 29 · 推送 2026-12-17 · [GitHub](https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 44 · 推送 2026-12-17 · [GitHub](https://github.com/victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手用 USDT 开美国虚拟卡支付 AI 订阅的教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 3 --> 31
-    line [5, 13, 21, 29]
+    title "victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 2 --> 47
+    line [5, 13, 21, 29, 44]
 ```
 
-2026-12-18 5 → 2026-12-23 29（+24）
+2026-12-18 5 → 2026-12-24 44（+39）
 
 
 ---

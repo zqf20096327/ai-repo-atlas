@@ -1,6 +1,6 @@
 # SolvAI/PocketCompanion
 
-⭐ 4 · C++ · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/SolvAI/PocketCompanion) · [官网](https://solvai.github.io/PocketCompanion/) · 组织维护
+⭐ 5 · C++ · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/SolvAI/PocketCompanion) · [官网](https://solvai.github.io/PocketCompanion/) · 组织维护
 
 **安卓离线 AI 数字人伴侣：语音/文字/照片对话，全程本地运行**
 
@@ -46,12 +46,12 @@ Android 端的离线 AI 伴侣应用：LLM（Gemma 4 E2B，经 llama.cpp 本地�
 ```mermaid
 xychart-beta
     title "SolvAI/PocketCompanion 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-19 3 → 2026-12-23 4（+1）
+2026-12-19 3 → 2026-12-24 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # replikativ/muschel
 
-⭐ 25 · Clojure · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/replikativ/muschel) · [官网](https://simm.is) · 组织维护
+⭐ 25 · Clojure · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/replikativ/muschel) · [官网](https://simm.is) · 组织维护
 
 **为 LLM agent 提供带权限控制与沙箱的 bash 解释执行库**
 
@@ -46,12 +46,12 @@ muschel 是一个 Clojure(Script) 库，将 bash/POSIX shell 源码解析为结�
 ```mermaid
 xychart-beta
     title "replikativ/muschel 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-19", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-19", "2026-12-24"]
     y-axis "stars" 21 --> 26
     line [22, 23, 25, 25]
 ```
 
-2026-11-24 22 → 2026-12-23 25（+3）
+2026-11-25 22 → 2026-12-24 25（+3）
 
 
 ---

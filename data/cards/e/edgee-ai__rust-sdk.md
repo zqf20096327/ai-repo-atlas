@@ -44,13 +44,13 @@ Edgee 公司为其 AI Gateway 发布的官方 Rust 客户端库：通过 send() 
 
 ```mermaid
 xychart-beta
-    title "edgee-ai/rust-sdk 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    title "edgee-ai/rust-sdk 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
     y-axis "stars" 79 --> 82
-    line [80, 81]
+    line [80, 81, 81]
 ```
 
-2026-11-24 80 → 2026-12-23 81（+1）
+2026-11-25 80 → 2026-12-24 81（+1）
 
 
 ---

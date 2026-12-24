@@ -1,6 +1,6 @@
 # hiesabx/reservoirflow
 
-⭐ 11 · Python · NOASSERTION · 推送 2026-10-23 · [GitHub](https://github.com/hiesabx/reservoirflow) · [官网](http://reservoirflow.hiesab.com) · 组织维护
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hiesabx/reservoirflow) · [官网](http://reservoirflow.hiesab.com) · 组织维护
 
 **油藏模拟与工程的 Python 库，支持物理信息神经网络求解**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hiesabx/reservoirflow 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-24 11 → 2026-12-23 11（+0）
+2026-11-25 11 → 2026-12-24 11（+0）
 
 
 ---

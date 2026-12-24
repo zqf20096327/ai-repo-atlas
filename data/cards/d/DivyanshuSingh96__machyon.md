@@ -1,6 +1,6 @@
 # DivyanshuSingh96/machyon
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DivyanshuSingh96/machyon) · [官网](https://divyanshusingh96.github.io/machyon/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DivyanshuSingh96/machyon) · [官网](https://divyanshusingh96.github.io/machyon/) · 个人维护
 
 **给 ML 从业者的可靠异步图片批量下载 Python 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DivyanshuSingh96/machyon 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-23"]
-    y-axis "stars" 6 --> 16
-    line [7, 9, 13, 14, 15, 15]
+    title "DivyanshuSingh96/machyon 星数(近 5 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-05", "2026-12-24"]
+    y-axis "stars" 8 --> 16
+    line [9, 13, 14, 15, 15]
 ```
 
-2026-11-24 7 → 2026-12-23 15（+8）
+2026-11-25 9 → 2026-12-24 15（+6）
 
 
 ---

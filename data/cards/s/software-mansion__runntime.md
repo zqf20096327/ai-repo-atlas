@@ -1,6 +1,6 @@
 # software-mansion/runntime
 
-⭐ 139 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
+⭐ 139 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/software-mansion/runntime) · [官网](http://docs.swmansion.com/runntime/) · 组织维护
 
 **面向 Web/Electron/React Native 的本地 GPU 推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "software-mansion/runntime 星数(近 11 点)"
-    x-axis ["2026-11-24", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23"]
+    title "software-mansion/runntime 星数(近 12 点)"
+    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 124 --> 140
-    line [125, 126, 127, 128, 129, 130, 131, 132, 133, 135, 139]
+    line [125, 126, 127, 128, 129, 130, 131, 132, 133, 135, 139, 139]
 ```
 
-2026-11-24 125 → 2026-12-23 139（+14）
+2026-11-25 125 → 2026-12-24 139（+14）
 
 
 ---

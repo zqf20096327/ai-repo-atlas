@@ -1,6 +1,6 @@
 # nddipiazza/robos
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nddipiazza/robos) · 个人维护
+⭐ 13 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nddipiazza/robos) · 个人维护
 
 **基于知识图谱的开源桌面应用套件，AI 功能可选**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nddipiazza/robos 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-12-21 12 → 2026-12-23 12（+0）
+2026-12-21 12 → 2026-12-24 13（+1）
 
 
 ---

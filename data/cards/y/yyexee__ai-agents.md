@@ -1,6 +1,6 @@
 # yyexee/ai-agents
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/ai-agents) · [官网](https://yyexee.github.io/ai-agents/) · 个人维护
+⭐ 61 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/yyexee/ai-agents) · [官网](https://yyexee.github.io/ai-agents/) · 个人维护
 
 **给开发者的 agent 框架对比打分与选型 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yyexee/ai-agents 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-23"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-12-21", "2026-12-24"]
+    y-axis "stars" 8 --> 65
+    line [12, 61]
 ```
 
-2026-12-21 12 → 2026-12-23 12（+0）
+2026-12-21 12 → 2026-12-24 61（+49）
 
 
 ---

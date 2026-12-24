@@ -1,6 +1,6 @@
 # aahl/mcp-aktools
 
-⭐ 392 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/aahl/mcp-aktools) · 个人维护 · 中文 README
+⭐ 391 · Python · MIT · 推送 2026-03-26 · [GitHub](https://github.com/aahl/mcp-aktools) · 个人维护 · 中文 README
 
 **基于 akshare 的股票与加密货币数据查询 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "aahl/mcp-aktools 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-24"]
     y-axis "stars" 389 --> 393
-    line [392, 390, 391, 392, 392]
+    line [392, 390, 391, 392, 391]
 ```
 
-2026-11-24 392 → 2026-12-23 392（+0）
+2026-11-25 392 → 2026-12-24 391（-1）
 
 
 ---

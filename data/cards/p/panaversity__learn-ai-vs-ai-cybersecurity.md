@@ -1,6 +1,6 @@
 # panaversity/learn-ai-vs-ai-cybersecurity
 
-⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
+⭐ 15 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity) · 组织维护
 
 **构建 AI 防守与安全攻击智能体的网络安全实战训练营**
 
@@ -39,6 +39,18 @@ Panaversity 的实操训练营（课程代码 FDE-561）：学员在自己的隔
 
 > L7: *A Panaversity bootcamp (course code FDE-561), the hands-on companion to The AI Agent Factory for networking and cyb
 > L18: |**Size**|37 steps, 7 milestones and 3 exam steps, 7 recorded defences|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "panaversity/learn-ai-vs-ai-cybersecurity 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-23 12 → 2026-12-24 15（+3）
 
 
 ---

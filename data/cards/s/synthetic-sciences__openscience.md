@@ -1,10 +1,10 @@
 # synthetic-sciences/openscience
 
-⭐ 4,506 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/synthetic-sciences/openscience) · [官网](https://openscience.sh) · 组织维护
+⭐ 4,509 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/synthetic-sciences/openscience) · [官网](https://openscience.sh) · 组织维护
 
-**科研工作台的 AI 研究 agent：读文献、跑实验、写报告**
+**面向科研人员的开源 AI 研究代理工作台**
 
-OpenScience 是面向科研的 agent 与工作台：用户用自然语言描述任务，它规划、检索文献、编写并运行代码和实验、产出可核查的结果与完整执行轨迹。支持桌面应用、浏览器工作区和终端 CLI 三种形态，本地运行于用户机器并直接操作项目文件。提供 shell/Python/R 内核、文件读写授权、数百个科学技能包及 ChEMBL/UniProt/PubMed/arXiv 等数据库连接器；主 agent 可将任务分派给并行的 worker。模型接入支持自有 API key、本地模型（Ollama/LM Studio）或托管的按量计费 Ace。
+OpenScience 是一个科学研究代理及配套工作台：用户用自然语言描述任务，代理规划步骤、检索文献、编写并运行代码与实验、产出可核查的结果，全程留下可追溯的执行记录。提供桌面应用、浏览器工作区和 CLI 三种形态，运行在本地并访问本机文件。内置数百个覆盖生物、化学、物理、ML 领域的技能，连接 ChEMBL、UniProt、PubMed、arXiv 等数据库；主代理可将任务分派给并行 worker。模型接入支持自有 API key、本地模型或 Ace 按量付费。支持 Modal/SSH/Slurm 等远程计算。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ OpenScience 是面向科研的 agent 与工作台：用户用自然语言描述�
 
 ## 能力要点
 
-- 每一步操作（思考/搜索/执行/写文件）记录为可回看的 trace
-- 内置数百个覆盖生物/化学/物理/ML/数据工程的技能，连接 ChEMBL、UniProt、PubMed、arXiv 等数据库
-- 本地 Python/R 内核，远程算力支持 Modal、SSH、Slurm/PBS 集群
-- 文件读写与网络命令的显式授权机制，主 agent 分派 worker 并行执行
+- 每步操作可见：思考、检索、执行与产出全程留痕
+- Shell、Python/R 内核、带显式授权的文件系统与远程计算
+- 数百个内置科学技能及 ChEMBL/UniProt/PubMed/arXiv 连接器
+- 主代理可将限定任务并行分派给多个 worker
 
 ## 适用场景
 
-- 检索文献并整理带引用的证据
-- 检查数据缺失值、跑分析代码并生成图表报告
-- 复现实验声明并比对测量结果
-- 通过 Modal/SSH/Slurm 调度 GPU 长任务
+- 让代理检索文献、比对结论并保存带引用的证据
+- 检查数据质量问题并生成可复现的报告与图表
+- 约定断言与预算后复现他人实验结果
+- 通过 Slurm/PBS 集群或 Modal 运行长时 GPU 任务
 
 ## 场景标签
 
-`科研工具` `Agent 框架` · 领域:Agent 开发
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L18: OpenScience is a research agent with a workbench around it. You describe the task in plain language; it plans, gath
+> L3: **The open-source AI workbench for scientific research.**
 > L5: Give it a goal. It reads the literature, writes and runs the code, runs the experiments, and writes up what it found
+> L18: OpenScience is a research agent with a workbench around it. You describe the task in plain language; it plans, gath
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "synthetic-sciences/openscience 星数(近 25 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 4404 --> 4518
-    line [4413, 4423, 4439, 4444, 4446, 4450, 4454, 4459, 4468, 4472, 4476, 4483, 4492, 4495, 4496, 4499, 4501, 4508, 4509, 4493, 4494, 4495, 4498, 4502, 4506]
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 4415 --> 4517
+    line [4423, 4439, 4444, 4446, 4450, 4454, 4459, 4468, 4472, 4476, 4483, 4492, 4495, 4496, 4499, 4501, 4508, 4509, 4493, 4494, 4495, 4498, 4502, 4506, 4509]
 ```
 
-2026-11-24 4,413 → 2026-12-23 4,506（+93）
+2026-11-25 4,423 → 2026-12-24 4,509（+86）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 high · 依据 README sha `95c7cb799b96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cad50948deba` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ea-toolkit/architecture-catalog
 
-⭐ 42 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/ea-toolkit/architecture-catalog) · [官网](https://architecture-catalog.web.app) · 组织维护
+⭐ 44 · TypeScript · MIT · 推送 2026-05-01 · [GitHub](https://github.com/ea-toolkit/architecture-catalog) · [官网](https://architecture-catalog.web.app) · 组织维护
 
 **Markdown 驱动的企业架构建模目录静态站点生成器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ea-toolkit/architecture-catalog 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 40 --> 43
-    line [41, 42]
+    title "ea-toolkit/architecture-catalog 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 44]
 ```
 
-2026-11-24 41 → 2026-12-23 42（+1）
+2026-11-25 41 → 2026-12-24 44（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Connor9220/freecad-mcp-plus
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Connor9220/freecad-mcp-plus) · 个人维护
 
 **让 AI 助手在 FreeCAD 会话中建模与操作 CAM 的 MCP 桥接**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Connor9220/freecad-mcp-plus 星数(近 4 点)"
-    x-axis ["2026-11-01", "2026-11-02", "2026-11-12", "2026-11-22"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-01", "2026-11-02", "2026-11-12", "2026-12-24"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 10]
 ```
 
-2026-11-01 3 → 2026-11-22 5（+2）
+2026-11-01 3 → 2026-12-24 10（+7）
 
 
 ---

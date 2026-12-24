@@ -1,6 +1,6 @@
 # vkorost/weekend-diy-book
 
-⭐ 37 · Shell · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/vkorost/weekend-diy-book) · 个人维护
+⭐ 38 · Shell · CC0-1.0 · 推送 2026-11-03 · [GitHub](https://github.com/vkorost/weekend-diy-book) · 个人维护
 
 **面向资深开发者的 Claude Code 智能体开发指南书（AI 撰写）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vkorost/weekend-diy-book 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-24 36 → 2026-12-23 37（+1）
+2026-11-25 36 → 2026-12-24 38（+2）
 
 
 ---

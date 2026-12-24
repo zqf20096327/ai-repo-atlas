@@ -1,6 +1,6 @@
 # Coframe/coffee
 
-⭐ 1,529 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Coframe/coffee) · [官网](https://twitter.com/coframe_ai) · 组织维护
+⭐ 1,530 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Coframe/coffee) · [官网](https://twitter.com/coframe_ai) · 组织维护
 
 **在 IDE 内用 AI 生成与迭代 React UI 组件的 Docker 工具**
 
@@ -45,13 +45,13 @@ Coframe 开源的 AI 前端生成工具：通过 Docker 容器监听 React 项�
 
 ```mermaid
 xychart-beta
-    title "Coframe/coffee 星数(近 8 点)"
-    x-axis ["2026-11-23", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 1524 --> 1530
-    line [1526, 1525, 1526, 1525, 1526, 1527, 1528, 1529]
+    title "Coframe/coffee 星数(近 9 点)"
+    x-axis ["2026-11-24", "2026-12-02", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 1524 --> 1531
+    line [1526, 1525, 1526, 1525, 1526, 1527, 1528, 1529, 1530]
 ```
 
-2026-11-23 1,526 → 2026-12-23 1,529（+3）
+2026-11-24 1,526 → 2026-12-24 1,530（+4）
 
 
 ---

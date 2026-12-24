@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 182 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **无操作系统的 Rust 内核直接在手机上运行 LLM**
 
@@ -40,6 +40,18 @@
 > L23: So we wrote a kernel in Rust that does one job: **think**. It loads into RAM
 > L24: over USB, starts all 8 CPU cores, draws its own chat screen and runs the model.
 > L71: All four share one inference core (`crates/inference-core`) with a portable
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quanliew28/baremetal.llm 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 14 --> 197
+    line [29, 182]
+```
+
+2026-12-23 29 → 2026-12-24 182（+153）
 
 
 ---

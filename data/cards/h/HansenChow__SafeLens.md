@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HansenChow/SafeLens 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
+    title "HansenChow/SafeLens 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-23", "2026-12-24"]
     y-axis "stars" 47 --> 54
-    line [53, 48]
+    line [53, 48, 48]
 ```
 
-2026-12-16 53 → 2026-12-23 48（-5）
+2026-12-16 53 → 2026-12-24 48（-5）
 
 
 ---

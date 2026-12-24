@@ -1,6 +1,6 @@
 # j5onrf/dots
 
-⭐ 121 · CSS · 推送 2026-12-20 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
+⭐ 122 · CSS · 推送 2026-12-20 · [GitHub](https://github.com/j5onrf/dots) · 个人维护
 
 **Hyprland 桌面 dotfiles 与本地 AI 配置的截图档案库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "j5onrf/dots 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 120 --> 122
-    line [121, 121]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 120 --> 123
+    line [121, 122]
 ```
 
-2026-11-24 121 → 2026-12-23 121（+0）
+2026-11-25 121 → 2026-12-24 122（+1）
 
 
 ---

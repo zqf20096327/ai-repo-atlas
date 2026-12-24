@@ -1,6 +1,6 @@
 # xsoway/auto-api-test-harness
 
-⭐ 19 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/xsoway/auto-api-test-harness) · [官网](https://xsoway.github.io/auto-api-test-harness/) · 个人维护 · 中文 README
 
 **给 API 测试团队把接口契约与回归失败转成可执行用例与诊断**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xsoway/auto-api-test-harness 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 3 --> 20
-    line [4, 5, 7, 8, 10, 12, 14, 15, 16, 18, 19, 19]
+    title "xsoway/auto-api-test-harness 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 4 --> 21
+    line [5, 7, 8, 10, 12, 14, 15, 16, 18, 19, 20]
 ```
 
-2026-11-24 4 → 2026-12-23 19（+15）
+2026-11-25 5 → 2026-12-24 20（+15）
 
 
 ---

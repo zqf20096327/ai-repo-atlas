@@ -1,6 +1,6 @@
 # bozsi-debug/AiFrameGenerator
 
-⭐ 76 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
+⭐ 76 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/bozsi-debug/AiFrameGenerator) · [官网](https://github.com/bozsi-debug/AiFrameGenerator/releases/latest) · 个人维护
 
 **给 Windows 任意窗口视频做本地 RIFE 插帧的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bozsi-debug/AiFrameGenerator 星数(近 11 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
     y-axis "stars" 15 --> 81
     line [20, 48, 60, 63, 67, 68, 70, 71, 73, 76, 76]
 ```
 
-2026-12-12 20 → 2026-12-23 76（+56）
+2026-12-12 20 → 2026-12-24 76（+56）
 
 
 ---

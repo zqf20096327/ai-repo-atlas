@@ -1,6 +1,6 @@
 # tolitius/cupel
 
-⭐ 65 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tolitius/cupel) · [官网](https://cupel.run) · 个人维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/tolitius/cupel) · [官网](https://cupel.run) · 个人维护
 
 **用自定义 prompt 和可配置 judge 给本地/云端 LLM 打分的评测工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tolitius/cupel 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
-    y-axis "stars" 64 --> 66
-    line [65, 65]
+    x-axis ["2026-11-25", "2026-12-24"]
+    y-axis "stars" 64 --> 67
+    line [65, 66]
 ```
 
-2026-11-24 65 → 2026-12-23 65（+0）
+2026-11-25 65 → 2026-12-24 66（+1）
 
 
 ---

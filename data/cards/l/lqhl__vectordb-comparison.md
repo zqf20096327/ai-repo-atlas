@@ -39,6 +39,18 @@
 > L9: This repository provides a comprehensive comparison of various vector databases, focusing on their unique features, 
 > L11: ## Databases Compared
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lqhl/vectordb-comparison 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-23 11 → 2026-12-24 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8b9b13bd39b7` · [字段定义](../../DATASET.md)*

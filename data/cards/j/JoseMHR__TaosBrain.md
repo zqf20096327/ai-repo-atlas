@@ -1,6 +1,6 @@
 # JoseMHR/TaosBrain
 
-⭐ 3 · HTML · 推送 2026-11-30 · [GitHub](https://github.com/JoseMHR/TaosBrain) · [官网](https://josemhr.github.io/TaosBrain/) · 个人维护
+⭐ 3 · HTML · 推送 2026-12-23 · [GitHub](https://github.com/JoseMHR/TaosBrain) · [官网](https://josemhr.github.io/TaosBrain/) · 个人维护
 
 **面向开发者的多语言 IT 教学门户（158 主题·6 语言）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JoseMHR/TaosBrain 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-23"]
+    x-axis ["2026-12-03", "2026-12-24"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-03 3 → 2026-12-23 3（+0）
+2026-12-03 3 → 2026-12-24 3（+0）
 
 
 ---

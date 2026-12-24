@@ -1,6 +1,6 @@
 # jabberjabberjabber/ImageIndexer
 
-⭐ 404 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/jabberjabberjabber/ImageIndexer) · 个人维护
+⭐ 405 · Python · GPL-3.0 · 推送 2026-08-17 · [GitHub](https://github.com/jabberjabberjabber/ImageIndexer) · 个人维护
 
 **本地视觉模型为图片生成关键词与说明并写入元数据**
 
@@ -46,12 +46,12 @@ LLMII 是一个本地运行的图像标注与索引工具：通过本机视觉�
 ```mermaid
 xychart-beta
     title "jabberjabberjabber/ImageIndexer 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-23"]
-    y-axis "stars" 399 --> 405
-    line [400, 401, 403, 404, 404]
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-24"]
+    y-axis "stars" 399 --> 406
+    line [400, 401, 403, 404, 405]
 ```
 
-2026-11-24 400 → 2026-12-23 404（+4）
+2026-11-25 400 → 2026-12-24 405（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # we0091234/Chinese_license_plate_detection_recognition
 
-⭐ 1,900 · Python · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/we0091234/Chinese_license_plate_detection_recognition) · 个人维护 · 中文 README
+⭐ 1,901 · Python · GPL-3.0 · 推送 2026-06-05 · [GitHub](https://github.com/we0091234/Chinese_license_plate_detection_recognition) · 个人维护 · 中文 README
 
 **基于 YOLOv5 的中文车牌检测与识别工具，支持 12 种车牌**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "we0091234/Chinese_license_plate_detection_recognition 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-05", "2026-12-15", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 1894 --> 1901
-    line [1895, 1897, 1898, 1899, 1900, 1900]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-15", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 1894 --> 1902
+    line [1895, 1897, 1898, 1899, 1900, 1901]
 ```
 
-2026-11-24 1,895 → 2026-12-23 1,900（+5）
+2026-11-25 1,895 → 2026-12-24 1,901（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # HRNPH/AIwaifu
 
-⭐ 519 · Python · GPL-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/HRNPH/AIwaifu) · 个人维护
+⭐ 520 · Python · GPL-2.0 · 推送 2026-07-07 · [GitHub](https://github.com/HRNPH/AIwaifu) · 个人维护
 
 **自托管可定制的 AI 虚拟伴侣（waifu）平台，可对话/直播**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HRNPH/AIwaifu 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-12-09", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 516 --> 520
-    line [517, 518, 519, 519]
+    x-axis ["2026-11-25", "2026-12-09", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 516 --> 521
+    line [517, 518, 519, 520]
 ```
 
-2026-11-24 517 → 2026-12-23 519（+2）
+2026-11-25 517 → 2026-12-24 520（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # chavaliadi/conquer
 
-⭐ 21 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/chavaliadi/conquer) · [官网](https://conquer-drab.vercel.app) · 个人维护
+⭐ 22 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/chavaliadi/conquer) · [官网](https://conquer-drab.vercel.app) · 个人维护
 
 **面向求职者的简历感知自适应技术面试模拟平台**
 
@@ -45,13 +45,13 @@ Next.js 15.5 全栈应用，模拟技术、行为与架构面试：解析用户�
 
 ```mermaid
 xychart-beta
-    title "chavaliadi/conquer 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-23"]
-    y-axis "stars" 12 --> 22
-    line [13, 21]
+    title "chavaliadi/conquer 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 12 --> 23
+    line [13, 21, 22]
 ```
 
-2026-12-16 13 → 2026-12-23 21（+8）
+2026-12-16 13 → 2026-12-24 22（+9）
 
 
 ---

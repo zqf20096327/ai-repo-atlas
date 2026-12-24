@@ -1,6 +1,6 @@
 # LucaOne/LucaOne
 
-⭐ 375 · Python · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/LucaOne/LucaOne) · [官网](https://doi.org/10.5281/zenodo.15171943) · 组织维护 · 中文 README
+⭐ 376 · Python · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/LucaOne/LucaOne) · [官网](https://doi.org/10.5281/zenodo.15171943) · 组织维护 · 中文 README
 
 **统一核酸与蛋白质语言的生物基础模型（LucaOne）资源库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LucaOne/LucaOne 星数(近 3 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-23"]
-    y-axis "stars" 373 --> 376
-    line [374, 375, 375]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
+    y-axis "stars" 373 --> 377
+    line [374, 375, 376]
 ```
 
-2026-11-24 374 → 2026-12-23 375（+1）
+2026-11-25 374 → 2026-12-24 376（+2）
 
 
 ---

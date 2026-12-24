@@ -1,6 +1,6 @@
 # Renumics/renumics-rag
 
-⭐ 210 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Renumics/renumics-rag) · 组织维护
+⭐ 210 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Renumics/renumics-rag) · 组织维护
 
 **RAG 助手演示与数据可视化：回答问题并探索检索数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Renumics/renumics-rag 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 209 --> 211
     line [210, 210]
 ```
 
-2026-11-24 210 → 2026-12-23 210（+0）
+2026-11-25 210 → 2026-12-24 210（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # d1vai/d1v-cli
 
-⭐ 25 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 个人维护 · 中文 README
+⭐ 26 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 个人维护 · 中文 README
 
 **Rust 编写的本地 coding-agent 守护进程，会话不随窗口关闭**
 
@@ -40,6 +40,18 @@ d1vd 是一个用 Rust 实现的开源 coding-agent 守护进程：会话与后�
 > L17:  <code>d1vd</code> is an open-source coding-agent daemon in Rust. Sessions and their background
 > L36: - **Bring your own model.** Any endpoint that speaks OpenAI Chat Completions, OpenAI Responses
 > L42: - **MCP, rewind and headless runs.** MCP servers over stdio and Streamable HTTP, rewind that
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "d1vai/d1v-cli 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
+```
+
+2026-12-23 25 → 2026-12-24 26（+1）
 
 
 ---

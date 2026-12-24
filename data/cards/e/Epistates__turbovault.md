@@ -1,6 +1,6 @@
 # Epistates/turbovault
 
-⭐ 163 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
+⭐ 164 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
 
 **让 AI agent 安全读写 Obsidian 笔记库的 MCP 服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Epistates/turbovault 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-23"]
-    y-axis "stars" 158 --> 164
-    line [159, 161, 160, 161, 162, 163]
+    title "Epistates/turbovault 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 158 --> 165
+    line [159, 161, 160, 161, 162, 163, 164]
 ```
 
-2026-11-24 159 → 2026-12-23 163（+4）
+2026-11-25 159 → 2026-12-24 164（+5）
 
 
 ---

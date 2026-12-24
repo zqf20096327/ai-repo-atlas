@@ -1,6 +1,6 @@
 # off-grid-ai/awesome-private-ai-apps
 
-⭐ 8 · 推送 2026-12-19 · [GitHub](https://github.com/off-grid-ai/awesome-private-ai-apps) · [官网](https://getoffgridai.co) · 个人维护
+⭐ 8 · 推送 2026-12-23 · [GitHub](https://github.com/off-grid-ai/awesome-private-ai-apps) · [官网](https://getoffgridai.co) · 个人维护
 
 **面向注重隐私的用户，汇总可在本地运行的 AI 应用清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "off-grid-ai/awesome-private-ai-apps 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-24"]
     y-axis "stars" 2 --> 9
     line [3, 5, 6, 7, 8, 7, 8, 8]
 ```
 
-2026-11-26 3 → 2026-12-23 8（+5）
+2026-11-26 3 → 2026-12-24 8（+5）
 
 
 ---

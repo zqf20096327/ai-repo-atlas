@@ -1,6 +1,6 @@
 # akshayaggarwal99/jarvis-ai-assistant
 
-⭐ 688 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/akshayaggarwal99/jarvis-ai-assistant) · [官网](https://jarvis.ceo) · 个人维护
+⭐ 690 · TypeScript · MIT · 推送 2026-09-23 · [GitHub](https://github.com/akshayaggarwal99/jarvis-ai-assistant) · [官网](https://jarvis.ceo) · 个人维护
 
 **Mac 语音听写助手：按住 Fn 说话，文本出现在任意应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "akshayaggarwal99/jarvis-ai-assistant 星数(近 10 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 673 --> 689
-    line [674, 675, 677, 679, 682, 684, 685, 686, 687, 688]
+    title "akshayaggarwal99/jarvis-ai-assistant 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-24"]
+    y-axis "stars" 673 --> 691
+    line [674, 675, 677, 679, 682, 684, 685, 686, 687, 688, 690]
 ```
 
-2026-11-24 674 → 2026-12-23 688（+14）
+2026-11-25 674 → 2026-12-24 690（+16）
 
 
 ---

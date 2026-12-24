@@ -1,6 +1,6 @@
 # BishopFox/eyeballer
 
-⭐ 1,306 · Python · GPL-3.0 · 推送 2026-03-08 · [GitHub](https://github.com/BishopFox/eyeballer) · 组织维护
+⭐ 1,307 · Python · GPL-3.0 · 推送 2026-03-08 · [GitHub](https://github.com/BishopFox/eyeballer) · 组织维护
 
 **用卷积神经网络分析渗透测试截图、标注高价值目标的工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BishopFox/eyeballer 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-03", "2026-12-04", "2026-12-23"]
-    y-axis "stars" 1303 --> 1307
-    line [1305, 1304, 1305, 1306, 1306]
+    title "BishopFox/eyeballer 星数(近 4 点)"
+    x-axis ["2026-11-25", "2026-12-03", "2026-12-04", "2026-12-24"]
+    y-axis "stars" 1303 --> 1308
+    line [1304, 1305, 1306, 1307]
 ```
 
-2026-11-24 1,305 → 2026-12-23 1,306（+1）
+2026-11-25 1,304 → 2026-12-24 1,307（+3）
 
 
 ---

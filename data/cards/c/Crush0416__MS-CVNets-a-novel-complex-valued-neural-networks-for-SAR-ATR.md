@@ -45,12 +45,12 @@ IEEE TGRS 论文 'SAR Automatic Target Recognition Method Based on Multi-Stream 
 ```mermaid
 xychart-beta
     title "Crush0416/MS-CVNets-a-novel-complex-valued-neural-networks-for-SAR-ATR 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-24"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-24 49 → 2026-12-23 49（+0）
+2026-11-25 49 → 2026-12-24 49（+0）
 
 
 ---

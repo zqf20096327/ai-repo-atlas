@@ -1,6 +1,6 @@
 # ry-ops/unifi-mcp-server
 
-⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.github.io/unifi-mcp-server/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.github.io/unifi-mcp-server/) · 个人维护
 
 **给 AI 客户端暴露 UniFi 全套 API 工具的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ry-ops/unifi-mcp-server 星数(近 6 点)"
-    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-23"]
+    x-axis ["2026-11-30", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-24"]
     y-axis "stars" 14 --> 20
     line [15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-30 15 → 2026-12-23 19（+4）
+2026-11-30 15 → 2026-12-24 19（+4）
 
 
 ---

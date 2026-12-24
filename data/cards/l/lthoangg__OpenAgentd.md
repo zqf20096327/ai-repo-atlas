@@ -1,6 +1,6 @@
 # lthoangg/OpenAgentd
 
-⭐ 226 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
+⭐ 227 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/lthoangg/OpenAgentd) · [官网](https://openagentd.dev) · 个人维护
 
 **本地运行的桌面编码 agent：可视化每次工具调用与 diff**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lthoangg/OpenAgentd 星数(近 9 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 216 --> 227
-    line [217, 218, 219, 220, 221, 222, 225, 226, 226]
+    title "lthoangg/OpenAgentd 星数(近 8 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 217 --> 228
+    line [218, 219, 220, 221, 222, 225, 226, 227]
 ```
 
-2026-11-24 217 → 2026-12-23 226（+9）
+2026-11-25 218 → 2026-12-24 227（+9）
 
 
 ---

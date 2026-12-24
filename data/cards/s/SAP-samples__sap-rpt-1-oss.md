@@ -45,13 +45,13 @@ SAP 发布的深度学习模型实现，即论文 ConTextTab: A Semantics-Aware 
 
 ```mermaid
 xychart-beta
-    title "SAP-samples/sap-rpt-1-oss 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-10", "2026-12-23"]
-    y-axis "stars" 195 --> 199
-    line [196, 197, 198, 198]
+    title "SAP-samples/sap-rpt-1-oss 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    y-axis "stars" 196 --> 199
+    line [197, 198, 198]
 ```
 
-2026-11-24 196 → 2026-12-23 198（+2）
+2026-11-25 197 → 2026-12-24 198（+1）
 
 
 ---

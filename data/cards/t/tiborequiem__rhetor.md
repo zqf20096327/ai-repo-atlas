@@ -1,6 +1,6 @@
 # tiborequiem/rhetor
 
-⭐ 72 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/tiborequiem/rhetor) · 个人维护
+⭐ 74 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/tiborequiem/rhetor) · 个人维护
 
 **研究者用 Scikit-learn 做新闻文本句子级偏见检测与解释**
 
@@ -39,6 +39,18 @@
 
 > L10: Rhetor is an **explainable machine learning workbench** that analyzes news articles sentence by sentence to surface
 > L16: Rhetor treats bias detection as a **binary sentence-level classification** task (`0 = Non-biased`, `1 = Biased`) co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tiborequiem/rhetor 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-24"]
+    y-axis "stars" 71 --> 75
+    line [72, 74]
+```
+
+2026-12-23 72 → 2026-12-24 74（+2）
 
 
 ---

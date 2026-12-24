@@ -44,13 +44,13 @@ Python pytest 插件，用于将 AI agent 的运行轨迹转为离线 CI 回归�
 
 ```mermaid
 xychart-beta
-    title "NHTanvir/agent-ci-regression 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23"]
+    title "NHTanvir/agent-ci-regression 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
     y-axis "stars" 2 --> 8
-    line [3, 6, 7]
+    line [3, 6, 7, 7]
 ```
 
-2026-12-21 3 → 2026-12-23 7（+4）
+2026-12-21 3 → 2026-12-24 7（+4）
 
 
 ---

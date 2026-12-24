@@ -1,6 +1,6 @@
 # luongnv89/idd
 
-⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/luongnv89/idd) · [官网](http://luongnv.com/idd/) · 个人维护
 
 **把 GitHub Issue 结构化为可执行工单的 8 个 agent 技能集**
 
@@ -47,12 +47,12 @@ IDD Stack 是一组面向 AI 编码代理的技能包（SKILL.md 格式），覆
 ```mermaid
 xychart-beta
     title "luongnv89/idd 星数(近 6 点)"
-    x-axis ["2026-11-24", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-23"]
+    x-axis ["2026-11-25", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-24"]
     y-axis "stars" 14 --> 20
     line [15, 16, 17, 18, 19, 19]
 ```
 
-2026-11-24 15 → 2026-12-23 19（+4）
+2026-11-25 15 → 2026-12-24 19（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # AgentEra/Agently-Daily-News-Collector
 
-⭐ 647 · Python · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/AgentEra/Agently-Daily-News-Collector) · [官网](http://agently.tech) · 组织维护
+⭐ 648 · Python · Apache-2.0 · 推送 2026-03-10 · [GitHub](https://github.com/AgentEra/Agently-Daily-News-Collector) · [官网](http://agently.tech) · 组织维护
 
 **基于 Agently v4 的自动每日新闻收集工作流示例**
 
@@ -45,12 +45,12 @@ Agently 团队的应用示例项目：输入一个主题，自动执行大纲生
 ```mermaid
 xychart-beta
     title "AgentEra/Agently-Daily-News-Collector 星数(近 4 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-15", "2026-12-23"]
-    y-axis "stars" 644 --> 648
-    line [645, 646, 647, 647]
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-15", "2026-12-24"]
+    y-axis "stars" 644 --> 649
+    line [645, 646, 647, 648]
 ```
 
-2026-11-24 645 → 2026-12-23 647（+2）
+2026-11-25 645 → 2026-12-24 648（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # devforth/adminforth
 
-⭐ 391 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
+⭐ 391 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/devforth/adminforth) · [官网](https://adminforth.dev) · 组织维护
 
 **供团队与 AI agent 共用的开源后台管理面板框架**
 
@@ -44,13 +44,13 @@ TypeScript + Vue 3 的后台/业务管理应用框架：声明数据库资源即
 
 ```mermaid
 xychart-beta
-    title "devforth/adminforth 星数(近 5 点)"
-    x-axis ["2026-11-24", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-23"]
+    title "devforth/adminforth 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-18", "2026-12-23", "2026-12-24"]
     y-axis "stars" 386 --> 392
-    line [388, 387, 389, 390, 391]
+    line [388, 387, 389, 390, 391, 391]
 ```
 
-2026-11-24 388 → 2026-12-23 391（+3）
+2026-11-25 388 → 2026-12-24 391（+3）
 
 
 ---

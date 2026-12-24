@@ -1,6 +1,6 @@
 # alibaba/UnifiedModel
 
-⭐ 488 · Go · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/alibaba/UnifiedModel) · [官网](https://alibaba.github.io/UnifiedModel/) · 组织维护 · 中文 README
+⭐ 490 · Go · NOASSERTION · 推送 2026-11-25 · [GitHub](https://github.com/alibaba/UnifiedModel) · [官网](https://alibaba.github.io/UnifiedModel/) · 组织维护 · 中文 README
 
 **面向企业 AI agent 的语义层运行时：统一建模并查询对象图**
 
@@ -45,13 +45,13 @@ UModel 是阿里巴巴开源的厂商中立语义运行时，将企业分散的 
 
 ```mermaid
 xychart-beta
-    title "alibaba/UnifiedModel 星数(近 12 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-23"]
-    y-axis "stars" 464 --> 490
-    line [466, 467, 470, 471, 472, 476, 479, 482, 485, 486, 488, 488]
+    title "alibaba/UnifiedModel 星数(近 11 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-24"]
+    y-axis "stars" 465 --> 492
+    line [467, 470, 471, 472, 476, 479, 482, 485, 486, 488, 490]
 ```
 
-2026-11-24 466 → 2026-12-23 488（+22）
+2026-11-25 467 → 2026-12-24 490（+23）
 
 
 ---

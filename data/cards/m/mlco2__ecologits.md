@@ -1,6 +1,6 @@
 # mlco2/ecologits
 
-⭐ 371 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mlco2/ecologits) · [官网](https://ecologits.ai/) · 组织维护
+⭐ 372 · Python · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mlco2/ecologits) · [官网](https://ecologits.ai/) · 组织维护
 
 **为开发者估算生成式 AI API 调用能耗与环境足迹的 Python 库**
 
@@ -44,13 +44,13 @@ EcoLogits 以 Python 库形式提供，通过封装主流模型 API 的客户端
 
 ```mermaid
 xychart-beta
-    title "mlco2/ecologits 星数(近 8 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 362 --> 372
-    line [363, 364, 365, 366, 368, 369, 371, 371]
+    title "mlco2/ecologits 星数(近 7 点)"
+    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 363 --> 373
+    line [364, 365, 366, 368, 369, 371, 372]
 ```
 
-2026-11-24 363 → 2026-12-23 371（+8）
+2026-11-25 364 → 2026-12-24 372（+8）
 
 
 ---

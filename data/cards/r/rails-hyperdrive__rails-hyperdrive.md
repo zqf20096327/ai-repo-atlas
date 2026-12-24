@@ -1,6 +1,6 @@
 # rails-hyperdrive/rails-hyperdrive
 
-⭐ 90 · Ruby · MIT · 推送 2026-10-02 · [GitHub](https://github.com/rails-hyperdrive/rails-hyperdrive) · 组织维护
+⭐ 91 · Ruby · MIT · 推送 2026-10-02 · [GitHub](https://github.com/rails-hyperdrive/rails-hyperdrive) · 组织维护
 
 **开发期 Rails 引擎：向 AI 编码 agent 提供应用实时内省与栈匹配技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rails-hyperdrive/rails-hyperdrive 星数(近 7 点)"
-    x-axis ["2026-11-24", "2026-11-25", "2026-11-26", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-23"]
-    y-axis "stars" 82 --> 91
-    line [83, 84, 85, 86, 89, 90, 90]
+    title "rails-hyperdrive/rails-hyperdrive 星数(近 6 点)"
+    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-24"]
+    y-axis "stars" 83 --> 92
+    line [84, 85, 86, 89, 90, 91]
 ```
 
-2026-11-24 83 → 2026-12-23 90（+7）
+2026-11-25 84 → 2026-12-24 91（+7）
 
 
 ---

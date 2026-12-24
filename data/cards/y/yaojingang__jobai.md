@@ -1,6 +1,6 @@
 # yaojingang/jobai
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yaojingang/jobai) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/yaojingang/jobai) · 个人维护 · 中文 README
 
 **给 HR 用的 BYO-AI 初面招聘系统：候选人在自己 AI 工作台完成面试**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yaojingang/jobai 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-23"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-24"]
+    y-axis "stars" 12 --> 18
+    line [13, 14, 15, 16, 17]
 ```
 
-2026-12-10 13 → 2026-12-23 16（+3）
+2026-12-10 13 → 2026-12-24 17（+4）
 
 
 ---
