@@ -2,15 +2,15 @@
 
 ⭐ 46 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/PlutoKeating/dsh-lark-bot) · [官网](https://dsh-lark-bot.plutokeating.beer) · 个人维护 · 中文 README
 
-**把 DeepSeek Harness coding agent 接入飞书的桥接机器人**
+**把 DeepSeek Harness 桥接进飞书的扫码即用机器人**
 
-以 dsh 插件形式运行的飞书/Lark 桥接机器人：通过 WebSocket 长连接绑定飞书应用，无需公网 IP 与服务器。支持流式过程卡片、会话隔离的 git worktree 工作区、同群并行任务、/role 多角色切换、跨会话通知，以及 /config 卡片内切换供应商与热更新密钥；dsh 崩溃后安全网守护仍可回复并进入 safemode 自愈。前置要求本机已装 dsh 并配置 DEEPSEEK_API_KEY，Node.js ^24.22.3 或 >=26.13.1，Linux/macOS/Windows 通用。AGPL-3.0，商用需另行授权。
+一个 dsh 插件形态的桥接机器人，通过飞书 WebSocket 长连接把本机 DeepSeek Harness coding agent 接入飞书私聊、群聊与话题，免公网 IP 与服务器。提供流式过程卡片、消息插话、控制台菜单卡片、会话隔离的 git worktree 工作区、并行多任务、多角色 Agent、跨会话通知，以及对话内模型/密钥管理与权限控制；内置「安全网守护」在 dsh 崩溃后仍可回复并自愈、恢复排队任务。需本机已装 dsh 并配置 DEEPSEEK_API_KEY，Node.js 24/26 以上，Linux/macOS/Windows 可用，仅提供 npx 安装方式并明确不提供 exe 安装包。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 扫码绑定飞书，WebSocket 出站长连接免公网服务器
-- dsh 崩溃后安全网守护仍可回复，/safemode 自愈并恢复排队任务
-- 每会话自动创建隔离 git worktree，支持并行多任务与多角色 Agent
-- /config 卡片对话内切换供应商、模型与密钥热更新
+- 飞书 WebSocket 长连接，免公网 IP、域名与内网穿透
+- 安全网守护：dsh 崩溃后飞书仍可回复、自愈并恢复排队任务
+- 并行多任务、多角色 Agent 与跨会话通知转发
+- 对话内 /config 切换供应商与热更新密钥
 
 ## 适用场景
 
-- 在手机飞书里远程指挥本机 coding agent
-- 群聊中并行运行多个开发任务并跨会话接收完成通知
-- 为团队配置 PM/开发/文档等角色的 agent 协作
+- 在手机飞书里远程指挥本机 coding agent 写代码
+- 团队在群聊中并行下发多个开发任务并按角色协作
+- 任务完成或失败时在其他 IM 收到单向通知
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L21: 让 DeepSeek Harness 成为你飞书里的一员，在手机、群聊、话题里直接指挥本机 coding agent。
-> L118: - **DeepSeek Harness（`dsh`）**：已验证 **0.3.0-rc.4**（2026-12-22），经官方 `@deepseek-ai/dsh-sdk-client` 接入；锁定版本与升级政策见 `docs
+> L26: **前置**：本机已安装 DeepSeek Harness（`dsh`）并配置好 `DEEPSEEK_API_KEY`；Node.js 24.22.3 以上（或 26.13.1 以上）；一个飞书 / Lark 账号。
+> L54: - **安全网守护**：dsh 崩溃后飞书仍会回复你，`/safemode` 进入仅核心安全模式直接自愈；重启后自动恢复排队任务，`/jobs` 可显式重试。多数桥接方案是「串行单聊 + 崩溃就失联」。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1e1ddd6f8bfb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e7e1c95821f7` · [字段定义](../../DATASET.md)*

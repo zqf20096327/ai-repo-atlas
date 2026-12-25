@@ -1,10 +1,10 @@
 # bernardopg/AiOverviewControl
 
-⭐ 43 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护 · 中文 README
+⭐ 43 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bernardopg/AiOverviewControl) · [官网](https://duxlabs.dev/plugins) · 个人维护
 
-**Dux Shell 插件：本地汇总 50+ AI 提供商的配额与用量**
+**Dux Shell 状态栏插件：汇总 50+ AI 服务商的用量与额度**
 
-面向 Dux Shell（DankMaterialShell）桌面用户的 AI 用量监控插件：读取本机已有凭据与本地数据，汇总各 AI 提供商的配额、余额、认证状态与 token/成本分析，在状态栏 pill 与仪表盘中统一展示，无需外部服务。通过 Bash 命令从 Dux Shell 插件商店安装；需 Dux Shell 2.0+，DMS 1.6 用户需停留在 1.22.0。凭据仅发送到对应提供商官方 API，密钥可存于桌面 keyring，支持 75/85/95% 桌面通知与五种界面语言。
+为 Dux Shell（原 DankMaterialShell）桌面环境提供的插件，在状态栏集中显示多家 AI 服务商的配额、余额、认证状态与本地遥测数据。所有数据在本机读取：配额来自各服务商官方 API，token/成本/模型分析读取本地磁盘上已有的工具数据。支持检测本机已登录的服务商与 API key、按阈值桌面通知、密钥保存在桌面 keyring 不外显。依赖 Dux Shell 2.0+，默认功能依赖 bash/jq/curl 等命令行工具。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 50+ 提供商的配额、余额、认证状态统一仪表盘与状态栏 pill
-- 一键探测本机已有工具、登录与 API key 并纳入追踪
-- 从本地磁盘读取 token、成本与模型分析的七天图表
-- 凭据只发送到对应提供商官方 API，密钥可留在桌面 keyring
+- 50+ 服务商的配额、余额、认证状态同屏显示
+- 检测本机已有工具、登录凭据与 API key 并一键纳入跟踪
+- 本地遥测：token、成本、模型与七天图表，读取本地磁盘数据
+- 五种界面语言，包括简体中文
 
 ## 适用场景
 
-- 在桌面上集中查看多个已付费 AI 服务的剩余配额与重置时间
-- 为 Claude/Codex 等本地 agent 的 token 与成本做七天用量分析
-- 在配额用到 75/85/95% 时收到桌面通知
-- 管理本机多个 Claude 账户或 Google 账户的用量卡片
+- 同时使用多家付费 AI 服务时在状态栏查看各家的用量与余额
+- 在配额达到 75/85/95% 时收到桌面通知
+- 查看本地编码 agent 的 token 消耗与七天成本曲线
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L7: A Dux Shell (formerly DankMaterialShell) plugin that tracks
 > L8: quota, billing, authentication, and local usage for 50+ AI providers — locally, honestly,
-> L45: **📊 One dashboard, 50+ providers**
+> L36: different dashboard, CLI, or API. AiOverviewControl reads every provider
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3cfcb969847a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0c67799bd71f` · [字段定义](../../DATASET.md)*

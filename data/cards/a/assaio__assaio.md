@@ -2,9 +2,9 @@
 
 ⭐ 38 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/assaio/assaio) · [官网](https://assaio.dev) · 组织维护
 
-**离线 CLI：分析 AI 编码工具使用情况与成本估算**
+**离线 Go CLI：为工程团队观测 AI 编码工具使用与成本估算**
 
-Go 编写的单二进制 CLI（assaio-agent），内嵌 SQLite，读取 Claude Code、Codex CLI、Gemini CLI、GitHub Copilot CLI、Cline 和 Antigravity CLI 的本地日志，产出使用广度统计、基于 LiteLLM 价格快照的 API 等效成本估算，以及会话→提交候选项与有界的 PR/review/CI 观测（经用户自己的 gh）。不采集 prompt、响应或代码内容，默认假名化且拒绝按人排名。面向平台团队、工程效能团队与个人开发者；可选自托管 team mode 为 MVP。
+单个 Go 二进制（内嵌 SQLite）的离线优先 CLI，读取 Claude Code、Codex CLI、Gemini CLI、GitHub Copilot CLI、Cline、Antigravity CLI 的本地日志，输出使用广度、API 等价成本估算与有界本地 PR/评审/CI 证据；不采集提示词、响应或代码，不做个人排行。提供 dashboard（离线 HTML 报告）、evidence、digest、doctor 等子命令，可选自托管 team 模式聚合用量（MVP 状态），支持任意语言的解析器/指标/规则插件扩展。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Go 编写的单二进制 CLI（assaio-agent），内嵌 SQLite，读取 Claude C
 
 ## 能力要点
 
-- 读取 6 种 AI 编码工具的本地日志，跨工具统一口径估算 API 等效成本
-- evidence 命令报告 session→commit 候选关系（matched/ambiguous/unmatched，不做因果归因）
-- 离线优先：正常分析路径无网络请求、无遥测，数据存本地 SQLite
-- 每个指标附来源覆盖率、样本量、新鲜度与解析器版本，缺失数据不计为零
+- 单二进制内嵌 SQLite，离线分析路径不发起网络请求
+- 读取 6 种 AI 编码工具本地日志，成本为 LiteLLM 价格快照的 API 等价估算
+- evidence 命令输出 session→commit 候选，标注 matched/ambiguous/unmatched
+- 插件协议支持任意语言扩展解析器、指标与规则
 
 ## 适用场景
 
-- 我在团队内盘点各 AI 编码工具的使用广度与估算成本
-- 在本地仓库中查看候选提交周边的 PR/review/CI 证据
-- 生成离线自包含 HTML 仪表盘并与下载的账单导出对账
+- 跨工具统计团队实际使用过哪些 AI 编码工具与项目
+- 在统一口径下比较各工具的估算成本并暴露未计价用量
+- 选点调查前查看本地 PR/评审/CI 证据
+- 以不建员工排行榜的方式试点工程效能改进
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:开发者工具/工程效能分析
 
 ## 证据(README 行号)
 
 > L5: assaio is an open-source, offline-first Go CLI (`assaio-agent`) with embedded SQLite for Claude
-> L7: teams can inspect observed usage breadth, API-equivalent cost estimates and bounded local PR,
-> L25: - What are the API-equivalent cost estimates for Claude Code, Codex, Gemini CLI, Copilot CLI and Cline?
+> L21: Use vendor dashboards for plan limits and vendor administration. `assaio` gives a local view across
+> L158: ## Supported AI coding tools
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `923ddef50b3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `481e2ada8110` · [字段定义](../../DATASET.md)*

@@ -1,45 +1,45 @@
 # jonidimo/sfoltire
 
-⭐ 35 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护
+⭐ 35 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护 · 中文 README
 
-**本地 OpenAI 兼容上下文网关：让编码 agent 长会话在单张消费级 GPU 上运行**
+**本地运行的上下文网关：为编码 Agent 提供离线记忆**
 
-用 Rust + PostgreSQL 17 (pgvector) 实现的本地 OpenAI 兼容代理：客户端把 base URL 指向本地 :8083/v1，网关通过 ReFold 高水位折叠历史消息、4 路混合检索（FTS/trigram/向量/PageRank）、双时相 Truth Ledger 标记 VERIFIED_TRUE/FALSIFIED/STALE 等状态来覆盖陈旧上下文，并处理 4K 图片与短视频关键帧。依赖 PostgreSQL 17 + pgvector 和一个 OpenAI 兼容的 embedding 端点；作者声明混合检索为 Top-K 而非全局计数聚合，B4 基准为单次运行（n=1）。提供 Web UI、安装器、Docker Compose 与原生二进制。
+用 Rust 编写的 HTTP 上下文网关，基于 PostgreSQL 17 与 pgvector，提供四路混合 RAG、上下文压缩（EOQ 折叠）与双时态 Truth Ledger，目标是在单张消费级 GPU 上延长长会话，避免 KV-cache 超限导致的 HTTP 400。以 OpenAI/Anthropic 兼容端点与 MCP 接口暴露，编码代理将其作为上游接入。Windows 提供一键安装脚本与便携式 PostgreSQL，Linux/macOS 用 docker compose 或安装脚本。后台嵌入队列在单进程内运行，多副本需外部队列。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 许可风险 | `viral` | AGPL-3.0 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 HTTP/SSE 透传网关，保留 json_schema/tools/GBNF 约束解码
-- ReFold 高水位上下文折叠与 CoT 剪枝（可配置前缀保留阈值）
-- 4 路混合检索（RRF + Personalized PageRank）与双时相 Truth Ledger
-- 安装器支持 Full Native 模式（免 Docker、免管理员，便携 PostgreSQL 17）
+- 四路混合检索：pgvector HNSW、pg_trgm、原生 FTS、递归 SQL CTE
+- OpenAI Chat/Responses、Anthropic Messages、Streamable HTTP MCP 多协议端点
+- Windows 一行安装自带用户态便携 PostgreSQL 17 + 预编译 pgvector，无需管理员权限
+- 默认嵌入器为 Harrier-OSS-0.6B ONNX INT8 多架构镜像（约 373 MB 权重）
 
 ## 适用场景
 
-- 让 Cline/Roo Code/OpenCode 等编码 agent 在 24 GB 本地 GPU 上跑长上下文会话
-- 为本地 LLM（Ollama/LM Studio/llama.cpp/TabbyAPI）加一层上下文压缩代理
-- 为 agent 会话建立可验证的持久化记忆与陈旧上下文纠错
+- 在本地 GPU 上跑编码 Agent 的长会话，绕开 KV-cache 上下文上限
+- 让 Claude Code、Codex CLI、Cursor 等工具接入本地记忆与压缩网关
+- 为 Agent 会话建立可审计的事实账本与软撤销
 
 ## 场景标签
 
-`编码 Agent` `RAG` `模型网关` · 领域:Agent 开发
+`RAG` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: A local, OpenAI-compatible **Context Gateway**, **4-Leg Hybrid RAG** and **Bi-Temporal Truth Ledger** built in Rust 
-> L88:         point every client's OpenAI base URL at http://127.0.0.1:8083/v1
-> L87:                 └──► Ollama · LM Studio · llama.cpp · TabbyAPI (:8080 / :1234 / :11434)
+> L7: A 100% offline Rust **Context Gateway**, **4-Leg Hybrid RAG**, and **Bi-Temporal Truth Ledger v2.1** built on Postgr
+> L85: - OpenAI Chat: `http://127.0.0.1:8083/v1` (or project-scoped `http://127.0.0.1:8083/p/<slug>/v1`, upstream-routed `
+> L92:         └──► sfoltire :8083  (context gateway · DBSF RAG · EOQ ReFold · Truth Ledger v2.1 · /mcp)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3f369539a414` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7491424574f0` · [字段定义](../../DATASET.md)*

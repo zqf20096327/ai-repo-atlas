@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
-**MCP 服务器：让 Claude/Codex 等 AI 客户端对话式管理 MikroTik 路由器**
+**MCP 服务器：让 Claude/Codex 等 AI 客户端通过对话管理 MikroTik 路由器**
 
-一个 MCP 服务器，通过 SSH 或 RouterOS 二进制 API 连接一台或多台 MikroTik 路由器，供 Claude、Codex 等 MCP 客户端检查网络、排查连接问题、预览变更并验证结果；路由器侧无需部署 agent。运行在 Bun 运行时上，提供各客户端插件安装方式与手动 mcpServers 配置，附带本地仪表盘（127.0.0.1:9090），包含设备管理、变更计划/快照/回滚、工具调用追踪、OAuth 2.1/RBAC、OpenTelemetry 追踪与 Docker 可选部署。
+将 Claude、Codex 等 MCP 客户端接入一台或多台 MikroTik 路由器的 MCP 服务器：检查网络状态、排查连接问题、预览变更并验证结果，默认通过 SSH 连接路由器，路由器侧无需安装 agent。运行在 Bun 运行时上，提供本地 dashboard（默认 127.0.0.1:9090）用于设备管理、诊断、Safe Mode 变更与回滚、带宽测试等；企业功能包括 OAuth 2.1/OIDC JWT 认证、RBAC 角色与限流，Docker 为可选部署方式。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 MCP 协议连接多台 MikroTik 路由器，默认使用 SSH，路由器上无需 agent
-- 为 Codex/Claude Code/Gemini CLI/Antigravity/Cursor 等提供插件安装方式
-- 本地仪表盘含变更计划、Safe Mode、快照与多设备回滚工作流
-- 支持 OAuth 2.1/OIDC JWT+RBAC 角色与 OpenTelemetry OTLP 追踪
+- 默认 SSH 连接路由器，无需在路由器上装 agent
+- 为 Claude Code、Codex、Gemini CLI、Antigravity、Cursor 提供插件安装方式
+- 本地 dashboard 集成诊断、Safe Mode 变更、快照与回滚工作流
+- 支持 OAuth 2.1/OIDC JWT 认证与 RBAC 角色（viewer 到 admin）
 
 ## 适用场景
 
-- 通过对话排查网络连接问题并调取 NetFlow 证据
-- 在 AI 客户端中以受控变更流程（计划/快照/回滚）管理路由器配置
-- 多路由器环境中做故障转移与带宽测试
+- 用对话式 AI 客户端检查和管理 MikroTik 路由器
+- 排查网络连接问题并回看 NetFlow 等流量证据
+- 对多台路由器做有回滚保障的配置变更
+- 自托管 dashboard 集中管理多路由器与带宽测试
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:网络管理/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L10: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
-> L3:  RouterOS management, diagnostics and evidence for your AI assistant.
+> L87: Import the matching **public** key into the intended RouterOS user, then verify connectivity with `auth-check` befo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99612358982a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2d9bbfdae7e6` · [字段定义](../../DATASET.md)*

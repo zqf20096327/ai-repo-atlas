@@ -2,9 +2,9 @@
 
 ⭐ 58 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rmitsuboshi/miniboosts) · 个人维护
 
-**Rust 提升算法库：实现与比较多种 boosting 分类器**
+**Rust 提升算法库：实现并比较多种 boosting 算法**
 
-以 Rust crate 和可选 Python 绑定发布的提升算法集合，实现 AdaBoost、ERLPBoost、GradientBoosting 等 20 种 booster，并内置决策树、RBF、朴素贝叶斯等弱学习器；各算法共享 Booster/WeakLearner/Classifier trait，可在同一数据与弱学习器上做实验对比。优化求解使用 Clarabel，无需 Gurobi 许可。训练好的假设支持 serde 序列化保存，Python 侧提供 fit/predict 接口并兼容 sklearn 估计器。要求 Rust 1.85+，仅保存最终假设、不能从文件续训。
+用 Rust 编写的 boosting 算法集合库，通过 Booster/WeakLearner/Classifier 三个 trait 统一接口，可在不同实验间复用同一数据与弱学习器。收录 AdaBoost、ERLPBoost、GradientBoosting、BrownBoost 等二分类、多分类与回归算法，附决策树、朴素贝叶斯、RBF 等内置弱学习器；模型可经 serde 序列化保存，优化内核使用 Clarabel 而非 Gurobi。提供 crates.io 的 Rust crate 与 PyPI 的 Python 绑定（fit/predict 接口，兼容 sklearn 估计器），另有浏览器内 Playground。要求 Rust 1.85+，仅支持 -1/+1 二分类标签需映射。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 实现 20 种提升算法（AdaBoost、ERLPBoost、GradientBoosting、BrownBoost 等）并附论文出处
-- 统一 Booster/WeakLearner/Classifier trait，booster 可嵌套组合
-- 内置决策树、RBF、LogisticRegression、两层网络等弱学习器，支持自定义
-- 提供浏览器内 Playground 与 Python 绑定（PyPI 预编译 wheel）
+- 21 种以上二分类 boosting 算法及多分类/回归变体，附论文出处
+- 统一 Booster/WeakLearner/Classifier trait，支持自定义弱学习器与 booster 嵌套
+- Python 绑定暴露 AdaBoostClassifier 等类，兼容自定义 sklearn 估计器
+- 浏览器内 Playground 无需安装即可可视化训练过程
 
 ## 适用场景
 
-- 在同一数据与弱学习器上对比不同 boosting 算法的表现
-- 在 Rust 项目中训练二分类模型并序列化保存假设
-- 用 Python 接口结合 sklearn 自定义弱学习器做提升学习实验
+- 在 Rust 项目中训练二分类/多分类/回归模型
+- 用同一数据与弱学习器对比不同 boosting 算法的表现
+- 通过 Python 的 sklearn 风格接口调用 boosting 算法
 
 ## 场景标签
 
- · 领域:机器学习/算法实现
+ · 领域:机器学习/算法库
 
 ## 证据(README 行号)
 
 > L3: MiniBoosts is a Rust library for implementing and comparing boosting algorithms.
-> L22: You can also use the algorithms from Python with `pip install miniboosts` (see
+> L142: |`AdaBoost`|[Freund and Schapire][adaboost]|
+> L83: through classes such as `AdaBoostClassifier`, with `fit(X, y)`, `predict(X)`,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `e969bff04842` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `30e87d4ba8a3` · [字段定义](../../DATASET.md)*

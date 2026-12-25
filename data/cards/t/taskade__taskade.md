@@ -2,9 +2,9 @@
 
 ⭐ 74 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/taskade/taskade) · [官网](https://www.taskade.com) · 组织维护
 
-**面向企业与开发者的 AI 工作区：一句提示词生成应用、代理与自动化**
+**Taskade 官方文档库：一个提示词生成带 AI agent 的应用**
 
-Taskade 官方文档仓库，本身不包含产品源码，收录公开文档、对比内容和可克隆的 App Kit。产品 Taskade Genesis 从一条提示词生成带数据库、AI 代理、自动化流程和界面的在线应用，通过 Workspace DNA 将项目数据、代理与自动化三者连接；提供 SKILL.md、托管 MCP 服务器、Claude Code 插件和 REST API 供开发者与 AI 代理接入。产品为商业托管服务，提供从 $0/月起的定价档位。
+该仓库为 Taskade 平台的公开文档、App Kit 模板与更新说明集合，不含产品源码。产品 Taskade Genesis 接受一个自然语言提示词，生成包含数据、AI agent、自动化流程与界面的在线应用（CRM、门户、表单、商店等），基于 Workspace DNA 的项目/agent/自动化三支柱结构。README 提供多平台客户端入口、REST API、托管 MCP 服务器、Claude Code 插件与 SKILL.md 文件供开发者和 AI agent 接入；产品本身为 taskade.com 托管服务，按订阅定价。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Taskade 官方文档仓库，本身不包含产品源码，收录公开文档、
 
 ## 能力要点
 
-- 一句提示词生成带数据库、AI 代理与自动化的在线应用
-- 提供 SKILL.md、托管 MCP 服务器与 Claude Code 插件供代理接入
-- 支持 100+ 集成（Stripe、Gmail、Slack 等）与内置支付
-- 覆盖 Web、桌面、移动端与浏览器扩展等多平台
+- 一个提示词生成带数据库、AI agent、自动化与界面的在线应用
+- 托管 MCP 服务器、REST API、Claude Code 插件与 SKILL.md 供 agent 接入
+- 100+ 集成（Stripe、Gmail、Slack 等）与 App Kit 克隆模板
+- 覆盖 Web/macOS/Windows/Linux/iOS/Android/浏览器扩展
 
 ## 适用场景
 
-- 不写代码为团队搭建客户门户、CRM 或预订页
-- 部署基于自有项目与文件训练的 AI 代理回答业务问题
-- 用触发器和多步流程自动化表单、邮件与支付环节
+- 用自然语言快速生成客户门户、CRM、预约页等业务应用
+- 把自有 AI agent 通过 MCP/SKILL.md 接入 Taskade 工作区
+- 克隆现成 App Kit 改造成自己的应用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Taskade 官方文档仓库，本身不包含产品源码，收录公开文档、
 
 ## 证据(README 行号)
 
+> L5: **Taskade Genesis** turns one prompt into a live app with its own data, AI agents, automations, and interface, conne
 > L84: **Taskade is an AI-native workspace where one prompt builds a running app with its own data, AI agents and automati
-> L95: > **TL;DR:** Taskade Genesis is the only AI app builder that delivers living software with built-in agents, automat
 > L15:  This repo holds public docs, honest comparisons, and clone-ready App Kits. It is not the product source. Bug repor
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1ac67dc8f430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `95ed5941c0ac` · [字段定义](../../DATASET.md)*

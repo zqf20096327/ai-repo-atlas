@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sreenathmmenon/llmswap) · [官网](https://llmswap.org) · 个人维护
 
-**统一接口访问 10 家 LLM 的 Python SDK/CLI：问答、对比与综合**
+**统一调用、切换与保护 15+ LLM 提供商的 Python SDK 与 CLI**
 
-BYOK（自带密钥）的 Python SDK 与 CLI，通过同一接口接入 OpenAI、Anthropic、Gemini、Ollama 等 10 家提供商，支持问答、聊天、函数调用、异步客户端、本地 stdio MCP 服务器与工作区上下文管理。Best Answer 机制生成 2-5 个独立候选回答并由 judge 模型综合，返回一致性、分歧与警示；默认同提供商以保持隐私，跨提供商需显式同意。附带本地浏览器 Arena 对比多模型。需 Python 3.9+，通过 pip 安装。
+进程内运行的轻量 Python SDK 与 CLI，通过统一同步/异步接口调用 15+ 个 LLM 提供商与 MCP 工具，无需部署代理服务器。提供提供商自动 fallback、逻辑模型别名、Pydantic 结构化输出、多模型 Best Answer 合成、本地 Arena UI、shadow evals、OpenTelemetry GenAI span、出站 DLP 防火墙与 OS 沙箱化的 MCP 工具授权。核心仅 5 个依赖，MIT 许可、BYOK，要求 Python 3.11+，从 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ BYOK（自带密钥）的 Python SDK 与 CLI，通过同一接口接入 OpenAI�
 
 ## 能力要点
 
-- 统一 API/CLI 接入 10 家 LLM 提供商，自带密钥
-- Best Answer 多候选+judge 综合模式，含一致性与分歧标注
-- 本地 Arena 浏览器对比多模型的延迟与 token 用量
-- 本地 stdio MCP 服务器与 llmswap doctor 安装诊断
+- 一个接口调用 15+ 提供商，支持自动 fallback 与 @flagship/@fast 等逻辑别名
+- 原生 Pydantic JSON Schema 结构化输出与出站密钥/PII DLP 防火墙
+- llmswap shadow 在自有数据集上验证模型切换前后的对等性
+- guard_mcp_session() 三行封装零信任 MCP 授权与 OS 沙箱 stdio
 
 ## 适用场景
 
-- 在应用中切换 LLM 提供商而不改写周边代码
-- 对比多个模型的回答并生成交叉核验的综合答案
-- 通过 CLI 与本地 MCP 服务器用自然语言调用工具
+- 在多个 LLM 提供商之间切换与 fallback 而不重写代码
+- 上线前用自有 JSONL 数据集回放验证模型替换是否对等
+- 在进程内拦截并脱敏发往 API 的密钥与 PII
+- 为 MCP 工具调用配置 deny-first 策略与 OS 级沙箱
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: Ask one model, compare many, or synthesize one cross-checked answer. LLMSwap is
-> L10: an open-source Python SDK, CLI, and local Arena for working directly with 10 LLM
-> L13: Bring your own provider keys, keep control of routing, and switch models without
+> L9: **One lightweight Python SDK and CLI to call, swap, compare, and secure 15+ LLM providers and MCP tools in-process, 
+> L11: A lightweight, in-process alternative to heavy wrapper frameworks and external LLM proxy gateways. Build, route, st
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `34a75335895a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4e745791df64` · [字段定义](../../DATASET.md)*

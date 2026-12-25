@@ -1,10 +1,10 @@
 # Oaklight/llm-rosetta
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护 · 中文 README
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护
 
-**自托管 LLM API 网关与格式转换库：多格式双向互转**
+**面向开发者的 LLM API 格式互转库与自托管网关**
 
-以中心中间表示（IR）实现 OpenAI、Anthropic、Google 等 API 线格式的双向转换，可作为 Python 库使用（转换器/管道/工具箱三级入口），也可运行自托管网关，为 Claude Code、Codex CLI、Aider 等 OpenAI 兼容客户端做后端。网关保留用户自己的上游凭证与路由配置，不含托管聚合服务；Python 3.11+ 核心零第三方依赖，转换可能损失信息并以警告形式报告。
+提供 Python 库与自托管网关两种形态，通过中心中间表示（IR）在 OpenAI、Anthropic、Google 等多种 API 格式间做双向转换，覆盖请求、响应、流式分块、工具调用与推理块。库形态不引入 provider SDK、运行时不依赖第三方包；网关提供加权轮询路由、密钥轮换、故障转移、限流、日志指标与管理控制台。格式差异以声明式 provider shim 描述。发布渠道含 PyPI、Docker Hub 与 GitHub standalone 二进制。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- hub-and-spoke IR：任意支持格式间双向转换，含流式 chunk
-- 自托管网关：按模型名路由、密钥轮换、限流、日志与用量报告
-- Python 3.11+ 核心零第三方运行时依赖
-- 内置管理控制台管理 providers、模型、API key 与可观测性数据
+- 任意支持格式经 hub-and-spoke IR 双向转换，含流式分块
+- 库与网关运行同一套转换器，库内转换无需网络请求
+- 网关内置加权轮询/亲和路由、密钥轮换、failover 与管理控制台
+- 核心零第三方运行时依赖（Python 3.11+）
 
 ## 适用场景
 
-- 让使用不同 API 方言的客户端共用自有的模型上游
-- 会话中途切换模型供应商时转换已有对话记录
-- 在不持有各厂商账号的情况下自建多格式网关
-- 以 IR 形式保存历史与编排状态，调用时再渲染为特定方言
+- 让只支持 OpenAI 格式的客户端调用 Anthropic/Google 模型
+- 自托管统一接入多家上游并集中管理密钥与路由
+- 在应用内以 IR 形式保存会话历史，切换 provider 不改代码
+- 校验自建端点是否符合各官方 API 格式（配合 llm-comply）
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L23: Representation (IR). Use it as a Python library, or run the self-hosted gateway
-> L100: |**Entry point**|`tool_ops`, `transforms`, `capabilities`|`ChatCompletionsConverter()`|`convert()` / `ConversionPi
-> L171: provider under `models`. The gateway routes by model name and converts between
+> L19: **Making AI APIs interoperable.** LLM-Rosetta is an open-source Python library
+> L27: - **Self-hosted gateway** — connect coding agents, SDKs and other HTTP clients
+> L110: - **Gateway** — an HTTP proxy with weighted round-robin and affinity routing,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ed8f30f55e85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dbb009108cbe` · [字段定义](../../DATASET.md)*

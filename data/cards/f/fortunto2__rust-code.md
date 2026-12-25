@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fortunto2/rust-code) · 个人维护
 
-**Rust 编写的终端 AI 编程 agent，TUI 交互与自主任务循环**
+**终端内的 Rust 编码 agent：TUI 对话+工具执行改代码**
 
-基于 Ratatui 的终端编程 agent：内置 22 个工具（文件读写、bash 前后台、git、记忆、任务、agent swarm、MCP、OpenAPI 转工具等），以 SGR 类型化工具分派驱动 agent 循环，默认走 Gemini Pro→Flash→Flash Lite 降级链。支持多种 LLM 后端（Google/Anthropic/OpenAI/OpenRouter/Ollama/vLLM 等 OpenAI 兼容端点），提供模糊文件与符号搜索、tmux 后台任务实时预览、skills.sh 技能安装、BigHead 自主循环与自演化模式。经 Homebrew、install.sh 脚本或 cargo 安装，需 tmux 等依赖（doctor 可自动安装）。
+用 Rust 编写的终端编码 agent，提供 Ratatui TUI 与 headless 两种运行方式，内置 28 个工具（文件读写/补丁、bash、搜索、git、memory、agent swarm、MCP、OpenAPI）用于在代码库中执行任务。通过 SGR agent loop 调用 LLM，支持 Gemini、Anthropic、OpenAI、OpenRouter、Ollama 及任意 OpenAI 兼容后端；会话持久化于 .rust-code/，可用 --resume 恢复。后台长任务依赖 tmux；首次启动需通过 setup 配置至少一个 LLM provider。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 22 个内置工具与 SGR 类型化工具分派循环
-- BigHead 自主循环（断路器、控制文件）与自演化模式
-- 任意 REST API 经 OpenAPI 规范转为可搜索调用的工具
-- 模糊文件/符号搜索、tmux 后台任务实时预览、MCP 外部工具接入
+- 28 个内置工具与 agent swarm 并行任务执行
+- SGR agent loop：Gemini Pro→Flash→Flash Lite fallback 链
+- OpenAPI→Tool：任意 REST API 转为可搜索调用的工具
+- BigHead 自主循环与 --evolve 自演化模式
 
 ## 适用场景
 
-- 在终端里用自然语言完成代码审查、修 bug、加功能
-- 把常用 REST API 接入 agent 作为工具直接调用
-- 跑自主循环批量执行多步骤编程任务
+- 在终端内让 agent 定位并修复 bug、补测试
+- 通过 tmux 后台窗口运行 dev server 并实时查看输出
+- 接入 MCP 服务器扩展外部工具（Playwright、Supabase 等)
+- 用 --loop 让 agent 自主循环完成一个功能开发
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: `rust-code` is a terminal coding agent written in Rust.
-> L9: It combines a Ratatui-based TUI, typed tool execution, fuzzy navigation, session history, and an SGR-driven agent lo
-> L52: - **SGR agent loop** — typed tool execution with fallback chain (Gemini Pro → Flash → Flash Lite)
+> L53: - **28 built-in tools** — file read/write/edit/patch, bash (fg + bg), search, git, memory, tasks, agent swarm, MCP,
+> L109: Supported providers include:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `22d284e2aabc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c85032f2b81a` · [字段定义](../../DATASET.md)*

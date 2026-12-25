@@ -2,9 +2,9 @@
 
 ⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/agentcommunity/agent-identity-discovery) · [官网](https://aid.agentcommunity.org/) · 组织维护
 
-**基于 DNS TXT 记录的 agent 服务发现开放标准与多语言库**
+**为 agent 服务提供基于 DNS TXT 记录的发现标准与多语言解析库**
 
-Agent Identity & Discovery (AID) 是一个开放标准：在域名下发布一条 DNS TXT 记录（_agent.<domain>），即可声明该域名的 agent 服务入口及其协议（MCP、A2A、OpenAPI、gRPC 等），并提供 HTTPS .well-known JSON 回退。v2.1 含 Ed25519 PKA 端点证明（RFC 9421）、key 别名、多语言库（TypeScript/Python/Go/Rust/.NET/Java）与 CLI 工具 aid-doctor。采用 PNPM/Turborepo monorepo 结构。面向构建 agent 客户端与服务发布的开发者与标准采纳者。
+AID 是一个开放协议与配套工具集：通过在 `_agent.<domain>` 发布 DNS TXT 记录（失败时可回退 `.well-known` JSON），声明某域名下 agent 交互入口及其所用协议（MCP、A2A、OpenAPI 等），并可用 Ed25519 HTTP 消息签名做端点证明。仓库提供 TypeScript/Python/Go/Rust/.NET/Java 多语言库（部分尚未发布包）、aid-doctor CLI 用于检查/生成记录，以及带在线解析器的 Workbench。面向需要发布或解析 agent 服务的开发者；Go/Rust/.NET/Java 包尚未发布，需从源码使用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Agent Identity & Discovery (AID) 是一个开放标准：在域名下发布一�
 
 ## 能力要点
 
-- 单条 DNS TXT 记录声明 agent 服务入口与协议，.well-known HTTPS 回退
-- v2 PKA 端点证明：Ed25519 RFC 9421 签名、nonce、created/expires
-- TypeScript/Python/Go/Rust/.NET/Java 多语言 SDK 与 aid-doctor CLI
-- 去中心化：控制域名即可发布 AID 记录，无中心注册表
+- 以单条 DNS TXT 记录发布 agent 发现信息，无需中央注册表
+- 支持 MCP、A2A、OpenAPI、gRPC、GraphQL 等多种协议的发现
+- 提供 Node/浏览器/Python/Go 等多语言发现库与 aid-doctor CLI
+- v2 含基于 RFC 9421 的 Ed25519 端点证明与域名绑定指示
 
 ## 适用场景
 
-- 让我的 agent 客户端通过域名自动发现对方的 MCP/A2A 服务入口
-- 为我的 agent 服务域名发布 AID 记录供他方发现
-- 校验域名 agent 身份的 PKA 端点证明
+- 为自己的域名发布 agent 服务发现记录
+- 在客户端中解析任意域名的 agent 入口与协议
+- 用 CLI 校验/生成 AID DNS 记录
 
 ## 场景标签
 
- · 领域:agent 基础设施/协议标准
+ · 领域:Agent 基础设施/协议
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `75920ec711d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b03d87220488` · [字段定义](../../DATASET.md)*

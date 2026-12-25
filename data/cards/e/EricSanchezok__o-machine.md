@@ -1,16 +1,16 @@
 # EricSanchezok/o-machine
 
-⭐ 34 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EricSanchezok/o-machine) · 个人维护 · 中文 README
+⭐ 34 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EricSanchezok/o-machine) · 组织维护 · 中文 README
 
-**个人 AI 代理运行时：可自定技能、工具与设备的助手**
+**跨设备跨机器运行的个性化个人 AI agent，Rust 内核**
 
-Rust 编写的个人 AI 代理：核心为事件记录内核，调度任务、维护历史并调用语言模型。提供终端 CLI 与 Homie 桌面伴侣接入同一代理，跨设备共享记忆；支持一条消息重定向多个并行任务、通过 MCP 连接工具、教授技能、定时自动化，另有 Embodied 扩展经适配器接入 Minecraft、LIBERO Kitchen 等环境，可用 Python/TypeScript SDK 编写适配器。安装需 Linux/macOS 上的 Docker Compose v2，运行 setup 向导。
+以 Rust 微内核为核心的个人 AI agent 系统：内核保存会话历史、调度任务并调用语言模型决策。桌面端 Homie、移动端 Roamie 与 CLI 连接同一内核，实现跨设备延续；扩展以独立进程运行，可分布在多台机器上（浏览器、工作区、调度器、记忆、语音、推送、实体具身等），通过 om-ext/1 协议接入，支持用 Python/TypeScript/Rust SDK 自建扩展与技能定制。安装依赖 Linux/macOS 与 Docker Compose v2，桌面端与 Android APK 从 Releases 下载。附 arXiv 论文与调度策略评估。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Rust 编写的个人 AI 代理：核心为事件记录内核，调度任务、�
 
 ## 能力要点
 
-- Rust 内核以事件溯源记录状态，前台可并行处理多个请求并合并/丢弃待发回复
-- MCP 接入工具、可教授技能、配置工作区与定时自动化
-- Homie 桌面伴侣 + CLI 多端接入同一代理，偏好跨设备生效
-- Embodied 扩展提供 Minecraft 与 LIBERO Kitchen 适配器，SDK 支持自建
+- 单一 agent 跨设备与多机扩展接入（om-ext/1 协议）
+- Rust 内核负责任务调度与会话历史，一条消息可重定向多个并行任务
+- Embodied 扩展连接 Minecraft 与 LIBERO Kitchen 等模拟环境
+- 提供 Python/TypeScript/Rust SDK 自建扩展
 
 ## 适用场景
 
-- 在终端/桌面端与个人助手对话并让其后台执行任务
-- 通过 MCP 将工作区测试、issue 跟踪等工具接入代理流程
-- 让代理以机器人/机械臂形态进入模拟环境行动
+- 在桌面、手机与终端间延续使用同一个个人 agent
+- 把扩展部署到有文件/硬件访问权的多台机器上协同工作
+- 让 agent 接入游戏或机器人模拟环境执行操作
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Rust 编写的个人 AI 代理：核心为事件记录内核，调度任务、�
 
 ## 证据(README 行号)
 
-> L74: The name comes from Alan Turing’s 1939 *oracle machine*. In O-Machine, a Rust kernel keeps a record of events and c
-> L76:  Homie and the CLI connect to the Rust kernel, which schedules work, maintains history and communicates with models
+> L1: O-Machine — Your personal AI agent, yours to shape.
+> L88: O-Machine takes its name from Alan Turing’s 1939 *oracle machine*. A Rust kernel keeps the agent’s history, schedul
+> L118: MPL-2.0 license&nbsp; · &nbsp;上海创智学院 · Shanghai Innovation Institute
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `676501d011a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `efaed49a1d97` · [字段定义](../../DATASET.md)*

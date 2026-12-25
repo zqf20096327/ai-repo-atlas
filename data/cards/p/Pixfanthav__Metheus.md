@@ -1,10 +1,10 @@
 # Pixfanthav/Metheus
 
-⭐ 72 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护 · 中文 README
+⭐ 72 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Pixfanthav/Metheus) · 个人维护
 
-**在骁龙/天玑/部分 Galaxy NPU 上离线生成图像与音乐的 Android 应用**
+**在 Android 手机 NPU 上离线运行图像与音乐生成**
 
-一个在手机 NPU 上本地运行图像生成与音乐生成模型的 Android 应用，支持 Krea 2、Anima、SDXL、FLUX.2 Klein、MOSS-Image、Z-Image 与 YuE2，提供 fp16/INT8/Q4 量化、运行时加载 LoRA（含 LoKr/DoRA）、.safetensors 与 .gguf 微调的在机转换，以及 txt2img、img2img、inpainting、outpainting、放大与参考图编辑。自带 NPU 引擎 Kengine，不依赖芯片厂商 SDK；模型下载后可完全离线使用，提示词与生成图片不离开手机。面向拥有相应 SoC 手机的终端用户，通过 APK 分发。
+Metheus 是一个 Android 应用，在骁龙、天玑及部分 Galaxy 手机的 NPU 上运行图像生成模型（Krea 2、Anima、Z-Image、SDXL、FLUX.2 Klein、MOSS-Image）与音乐生成模型 YuE2，支持 fp16/INT8/Q4 权重、LoRA/LoKr/DoRA 运行时加载、手机端微调转换，以及 txt2img/img2img/inpainting/outpainting/放大/参考图编辑等功能。自带 NPU 引擎 Kengine，不依赖芯片厂商 AI SDK。提供本地图片 API（127.0.0.1:8081）供本机其他应用调用。模型下载后可完全离线运行。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- fp16/INT8/Q4 权重可选，.safetensors 与 .gguf 微调在手机上转换
-- 运行时加载 LoRA（含 LoKr、DoRA），支持 Civitai 与 Hugging Face 内置浏览器
-- 本地图片 API（127.0.0.1:8081）供 SillyTavern 等应用调用
-- 内置多语言提示词翻译、Danbooru 标签建议与内容过滤器
+- 自有 NPU 引擎 Kengine，不依赖芯片厂商 AI runtime/SDK
+- 支持 fp16/INT8/Q4 权重与运行时 LoRA（含 LoKr、DoRA）
+- txt2img、img2img、inpainting、outpainting、×2 放大与参考图编辑
+- 本地 127.0.0.1:8081 图片 API 供 SillyTavern 等本机应用调用
 
 ## 适用场景
 
-- 在没有网络的情况下在手机上生成图片
-- 本地为 SillyTavern 等应用提供图片生成接口
-- 在手机上给歌曲生成带人声的演唱（YuE2）
-- 加载 LoRA 与微调模型定制出图风格
+- 在手机上无网络生成图像与歌曲
+- 从 Civitai/Hugging Face 加载 LoRA 做本地创作
+- 给本机 SillyTavern 等应用提供图片生成接口
 
 ## 场景标签
 
-`图像生成` `模型量化` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: Metheus (formerly Kroma) is an Android app that runs image generation models on the NPU of Snapdragon phones. It can
-> L24: * txt2img, img2img, inpainting (a tap picks a thing for the mask), outpainting, ×2 upscale, and FLUX.2 Klein editin
 > L50: A Snapdragon phone with 12 GB of RAM or more is recommended; phones with 8 GB have not been tested. The image model
+> L132: The app is under the GPL-3.0 license (`LICENSE`, `LICENSE.NOTE.md`). Each model has its own license; the full text
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c72f739f2d13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4c0959b7ec31` · [字段定义](../../DATASET.md)*

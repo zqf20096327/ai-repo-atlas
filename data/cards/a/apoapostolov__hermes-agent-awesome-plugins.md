@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
-**为 Hermes Agent 桌面/CLI 提供的 27 个插件包**
+**为 Hermes Agent 提供的 27 个插件包，覆盖配额、会话与记忆管理**
 
-面向 Hermes Agent 桌面版与 CLI 用户的插件合集：统一显示各模型供应商配额、中断工具控制、推理与迭代预算、会话外观与置顶、记忆写入审批、RSS 阅读器等。仓库分 personal 与 public 两棵树：personal 版可触达桌面内部接口，public 版遵循 Hermes 插件 SDK 并可入目录。二十一个插件由 hermes-pack.yaml 锁定，六个需单独安装。以 Python 与 JavaScript 编写，MIT 许可，通过 hermes plugins install 命令安装。
+面向 Hermes Desktop 与 CLI 工作流的 Python/JavaScript 插件集合，共 27 个插件、其中 25 个有公开版。功能包括统一查看各模型服务商的配额余量与轮换、停滞工具中断控制、推理与迭代预算计量、会话外观/置顶/滚动、记忆写入审批队列、RSS 阅读器等。仓库分 personal 与 public 两棵树：personal 版可触及 Desktop 内部，Desktop 更新可能失效；public 版遵循插件 SDK 合约。MIT 许可，通过 hermes plugins install 命令安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 27 个插件，25 个有 public 目录版
-- Provider Status 显示 17 家供应商配额与多账户轮换
-- personal/public 双树：SDK 内版与触达桌面内部版
-- hermes-pack.yaml 锁定 21 个插件的 SHA 版本
+- Provider Status 支持 17 家服务商的配额展示、多账号与低配额轮换
+- 记忆写入需经 Approve/Reject 审批队列确认
+- personal/public 双版本：SDK 合约版与触及 Desktop 内部版分离
+- Twenty-one plugins 由 hermes-pack.yaml 按 SHA 固定，可复现安装
 
 ## 适用场景
 
-- 在状态栏统一查看各模型供应商的配额与用量
-- 审批 Agent 的记忆写入操作
-- 给 Hermes 会话添加 RSS 阅读与队列管理功能
+- 统一监控多家 LLM 服务商的配额使用与重置窗口
+- 审批 agent 的记忆写入，避免自动落盘
+- 长会话中控制迭代与推理预算
+- 在 Hermes 里搭建自有的电台与 RSS 阅读界面
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `Agent 框架` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Plugins for Hermes Desktop: provider limits, long sessions, feeds, memory, the Windows desktop itself, and the agen
-> L53: **public/** is the catalog edition. These builds stay inside the Hermes plugin SDK (`ctx.register*`, `host.state` /
+> L72: |Provider Status · public|Status-bar quota used/remaining. DeepSeek and GLM peak/off-peak gauges with countdowns. M
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `6c794aca7c57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8e4059e72f95` · [字段定义](../../DATASET.md)*

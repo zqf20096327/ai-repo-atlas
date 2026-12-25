@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
-**为 LangGraph 提供加速组件的 Rust 加速库**
+**为 LangGraph 提供 Rust 加速组件的 Python 库**
 
-面向使用 LangGraph 构建 AI agent 的开发者，将检查点持久化、状态合并、执行器复用与 LLM 响应缓存等热点路径移入 Rust 实现，保持与 LangGraph 的 API 兼容。提供两种加速方式：通过环境变量或 patch 调用实现无需改代码的透明加速；或直接使用 RustSQLiteCheckpointer、@cached、langgraph_state_update 等组件。附带 GraphProfiler 性能分析工具。性能数据部分正在重新测量（#13），@cached 在模拟 LLM 调用、90% 命中率下标注约 10x 提速。要求 Python 3.10+。
+用 Rust 重新实现 LangGraph 的热点路径，提供三类加速：Rust 后端的 SQLite checkpoint 持久化、高频 state 合并更新，以及 LLM 响应缓存装饰器与 executor 复用。支持两种接入方式：通过环境变量或 patch_langgraph() 自动透明加速（无需改代码），或直接导入组件手动替换（需少量改动）。另提供 GraphProfiler 性能分析工具与示例目录。以 pip/uv 安装的 Python 包分发，MIT 许可，要求 Python 3.10+，CI 针对锁定的 LangGraph 1.1.10 与最新 1.3.x 跑测试。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Rust 实现的 SQLite 检查点器，可替换 LangGraph 默认 SQLite checkpointer
-- 环境变量 FAST_LANGGRAPH_AUTO_PATCH=1 即可透明加速现有 LangGraph 应用
-- @cached 装饰器缓存 LLM 响应以减少重复 API 调用
-- GraphProfiler 以低开销定位图执行瓶颈
+- RustSQLiteCheckpointer 作为 LangGraph SQLite checkpointer 的 drop-in 替换
+- @cached 装饰器缓存 LLM 响应（README 给出模拟调用 90% 命中率下 ~10x 数据）
+- 环境变量 FAST_LANGGRAPH_AUTO_PATCH=1 启用自动透明加速，无需改代码
+- GraphProfiler 以最小开销定位图执行瓶颈
 
 ## 适用场景
 
-- LangGraph agent 生产环境中降低检查点与高频状态更新开销
-- 对重复 prompt 缓存 LLM 响应以节省 API 成本
-- 为现有 LangGraph 应用在不改代码的情况下开启加速
-- 分析 agent 图执行的性能瓶颈
+- 现有 LangGraph 应用不改代码启用透明加速
+- agent 状态持久化需要 Rust 后端的 SQLite checkpoint
+- 重复 prompt 场景缓存 LLM 响应以减少 API 调用
+- 高频状态更新场景做性能剖析与优化
 
 ## 场景标签
 
- · 领域:LLM 基础设施/agent 框架加速
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Rust accelerators for LangGraph — Rust-backed checkpointing, state updates and caching.** Drop-in components that 
 > L20: Fast-LangGraph solves these by reimplementing critical paths in Rust while maintaining full API compatibility.
-> L40: Enable transparent acceleration with a single environment variable or function call. No code changes required to yo
+> L163: - Python 3.10+
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `41fa880e0c92` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2adede1d00f` · [字段定义](../../DATASET.md)*

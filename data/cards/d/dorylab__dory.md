@@ -2,9 +2,9 @@
 
 ⭐ 360 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dorylab/dory) · [官网](https://getdory.dev) · 组织维护 · 中文 README
 
-**人与 AI agent 协作的数据分析工作台与 SQL 客户端**
+**给数据分析师与 AI agent 协作的 SQL 数据工作台**
 
-Dory 是一个数据分析工作台，日常作为 SQL 客户端使用：提供数据库浏览器、多标签 SQL 编辑器、结果图表导出、模式关系图与执行历史；针对 ClickHouse 提供慢查询、错误、延迟等监控面板与用户权限管理。在 Work 模式中可让 AI agent 基于项目知识库中的指标定义生成报告图表，报告可回到 SQL 工作区继续分析。桌面端通过 Homebrew 或安装包获取，另支持 Docker Compose 自托管，通过 MCP 向 Codex CLI、Claude Code 等外部客户端开放数据库连接。
+数据工作区工具，包含 SQL 客户端（多标签编辑、数据库浏览、模式图、结果图表导出）与 Work 区域：AI agent 可依据项目知识库中的指标定义生成与更新报告。提供桌面版、在线试用与自托管部署；通过 MCP 将已配置的数据库连接开放给 Codex CLI、Claude Code 等外部 agent，仅允许只读 SQL。ClickHouse 有深度集成，提供监控仪表盘与用户权限管理，另支持 PostgreSQL、MySQL、Snowflake 等数据库。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Dory 是一个数据分析工作台，日常作为 SQL 客户端使用：提供�
 
 ## 能力要点
 
-- 数据库浏览器、多标签 SQL 编辑器、结果图表与导出、执行历史
-- 模式关系图可搜索表、过滤 schema 并导出 PNG/SVG
-- AI agent 基于项目知识库的指标定义生成报告，可继续追问分析
-- MCP 服务端将已有数据库连接开放给 Codex CLI、Claude Code 等客户端
+- SQL 客户端：多标签编辑、执行历史、模式图与结果图表导出
+- AI agent 依据知识库指标定义生成与更新报告
+- MCP 服务开放已有数据库连接给外部 agent（只读 SQL）
+- ClickHouse 深度集成：慢查询监控与集群权限管理
 
 ## 适用场景
 
-- 日常浏览数据库、编写 SQL 并对结果做图表分析
-- 让 AI agent 按团队指标定义生成可视化报告
-- 监控 ClickHouse 集群的慢查询、错误与延迟
-- 把已配置的数据库连接通过 MCP 共享给外部编码 agent
+- 日常用 SQL 探索数据库并图表化结果
+- 团队沉淀指标定义让 AI 按同一口径出报告
+- 让 Codex/Claude Code 连接已有数据连接做只读分析
+- 自托管部署集中管理团队数据访问
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  A data analysis workspace where people and AI agents work together
-> L12: Use Dory as your everyday SQL client to explore databases, run queries, and chart the results. In Work, you can als
 > L102: Codex CLI, Claude Code, and other MCP clients can use the database connections you’ve already set up in Dory. An a
+> L87: |ClickHouse|✅ Deep integration|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `3ef028000fe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2b7b37894ecb` · [字段定义](../../DATASET.md)*

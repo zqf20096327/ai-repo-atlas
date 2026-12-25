@@ -1,10 +1,10 @@
 # nairiai/nairid
 
-⭐ 26 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 组织维护
+⭐ 26 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 个人维护
 
-**把 AI 编码助手接入 Slack/Discord 协作的守护进程**
+**把 AI 编码代理接入 Slack/Discord 的守护进程**
 
-nairid 是连接 AI 编码助手与团队协作平台的守护进程：在本机运行 Claude Code、Cursor、Codex、OpenCode 等 CLI agent，使其可由 Slack/Discord 触发，自主创建分支、修改代码并生成 PR。要求 Go 1.24 或 Homebrew 安装，运行依赖 Git、GitHub CLI 与 Nairi API key。支持会话超时、日志留存清理、优雅关停等配置，并区分安全模式（编辑需审批）与旁路权限模式。
+nairid 是 nairi.ai 平台的守护进程，运行 AI 编码代理（默认 Claude Code，另支持 Codex 与 OpenCode）并将其桥接到 Slack、Discord 等协作平台：从平台接收任务，代理在本地仓库中自主建分支、改代码、通过 GitHub CLI 创建 PR。提供会话超时、日志轮转与清理、优雅停机等守护进程机制，并区分 acceptEdits 与 bypassPermissions 两种权限模式。需 Nairi API key、Git 与 GitHub CLI；提供 Homebrew 安装与 Go 源码构建，覆盖 macOS/Linux/Windows 的 Intel 与 ARM 原生二进制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ nairid 是连接 AI 编码助手与团队协作平台的守护进程：在本机
 
 ## 能力要点
 
-- 支持 4 种 AI 编码助手（Claude Code 默认）并可指定模型
-- 连接 Slack/Discord，触发 agent 自主建分支、提 PR
-- 提供 acceptEdits 与 bypassPermissions 两种权限模式及安全建议
-- 支持会话超时控制、日志轮转/清理与优雅关停配置
+- 支持 Claude Code（默认）、Codex、OpenCode 三种编码代理
+- 桥接 Slack 与 Discord 接收任务并自动创建 PR
+- 提供会话超时、日志管理、SIGTERM 排水等守护进程机制
+- 区分 acceptEdits 与 bypassPermissions 权限模式
 
 ## 适用场景
 
-- 让团队成员在 Slack 中指派 AI agent 处理代码任务
-- 通过 Discord 远程驱动编码 agent 并自动产出 PR
-- 为团队用专用 bot 账号管理 AI 提交的代码变更
+- 在 Slack/Discord 里给编码代理派发代码修改任务
+- 团队用专属 bot 账号让代理批量处理 PR
+- 在隔离服务器或容器中运行代理处理长任务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ nairid 是连接 AI 编码助手与团队协作平台的守护进程：在本机
 ## 证据(README 行号)
 
 > L3: The Nairi daemon - runs your AI coding agents and connects them to the Nairi platform. nairid bridges AI assistants 
-> L7: - **Claude Code**: Anthropic's official CLI tool for software engineering (default)
-> L51: **Important**: nairid will autonomously create branches, make changes, and create pull requests. To avoid conflicts
+> L5: ### Supported AI Assistants
+> L104: By default, nairid uses Claude Code as the AI assistant with `acceptEdits` permission mode.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ece7c7362026` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5ae3685801bf` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
 
-**用纯 NumPy 从零实现 28 个机器学习算法的教学代码库**
+**为学习者用纯 NumPy 从零实现 28 种机器学习算法**
 
-以教学为目的的实现集合：28 个算法（线性回归、决策树、XGBoost、UMAP、HMM、Prophet、Learning-to-Rank 等）各含一个可运行的 .py 演示与一份 .md 指南，指南逐步推导数学公式并映射到代码行，标注与标准算法的简化差异。所有实现只用 NumPy，演示内置合成数据、固定随机种子，并有 pytest 套件验证全部 28 个演示可运行。编号即推荐学习顺序，分五个阶段组织。作者声明这些是参考实现，速度为 scikit-learn 的 20-300 倍慢，不建议用于生产。
+以纯 NumPy 实现 28 种机器学习算法（回归、分类、聚类、集成提升、降维、序列模型、排序、推荐等），每个算法附可运行的演示脚本与逐步推导数学的 .md 指南，公式映射到代码行。所有演示固定随机种子保证可复现，并有 pytest 套件验证 28 个演示在 Python 3.10-3.12 下通过。面向学生、开发者、面试备考者与授课教师。官方明确这是参考实现，优先清晰性而非速度，生产场景建议改用优化库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 28 个算法纯 NumPy 实现，每个含可运行 demo 与数学推导指南
-- 指南将公式逐行映射到代码，并设 Simplifications 章节说明与标准实现的差异
-- 演示固定随机种子、内置合成数据，无需下载数据集
-- pytest 套件验证全部 28 个演示在 Python 3.10-3.12 可运行
+- 28 种算法纯 NumPy 实现，仅依赖 numpy 即可运行
+- 每个算法配可运行 demo 与公式映射到代码的数学指南
+- 演示固定种子可复现，与 scikit-learn/SciPy 或原始论文对照验证
+- pytest 套件覆盖全部 28 个演示
 
 ## 适用场景
 
-- 按五个阶段系统学习机器学习算法原理
+- 按编号顺序系统学习机器学习算法原理
 - 准备数据科学岗位的技术面试
-- 教师为课程寻找可运行、可复现的教学示例
-- 将实现作为参照来核对自己代码的行为
+- 教师为课程提供可运行的示例
+- 作为可读参照实现对比其他库的行为
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L12: XGBoost, UMAP and learning-to-rank. Each one comes with a runnable demo and a guide that
-> L18: - Students learning machine learning fundamentals
-> L41: - **Honest about shortcuts**: where an implementation simplifies the canonical algorithm, its
+> L11: Twenty-eight machine learning algorithms implemented in plain NumPy, from linear regression to
+> L21: - Instructors who need runnable, reproducible examples for a course
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `e7013d0c96c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `999fd4769ee9` · [字段定义](../../DATASET.md)*

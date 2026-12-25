@@ -1,16 +1,16 @@
 # tastyeffectco/sandboxd
 
-⭐ 1,013 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 个人维护
+⭐ 1,013 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tastyeffectco/sandboxd) · [官网](https://sandboxd.io/) · 组织维护
 
-**自托管 Agent 平台：在本地沙箱中运行 AI Agent 并按需生成应用**
+**自托管 AI agent 团队平台：沙箱中构建并运行真实应用**
 
-以单个 Go 程序驱动 Docker 的自托管引擎：每个 Agent 运行在独立隔离容器中，可执行定时任务、浏览网页、通过 Telegram 通知用户；内置的编码 Agent 在私有沙箱中构建应用并通过 Traefik 提供实时预览 URL。所有控制台功能均为 /v1 HTTP API，可用于搭建面向自己用户的沙箱服务。Windows/macOS 提供桌面安装器，Linux/服务器用一条安装脚本部署，依赖 Docker 与 git。
+一个开源（MIT）自托管的 AI 应用构建与 agent 运行平台：用户在 Home 聊天中下达任务，由 Hermes、OpenClaw、OpenMausBot 等常驻 agent 按计划执行（浏览网页、Telegram 通知、定时任务），编码 agent 在隔离容器沙箱中生成应用并提供实时预览 URL。单个 Go 程序驱动 Docker，用 Traefik 提供链接、SQLite 存状态，每个应用一个加固容器，任务可检查点回滚。桌面端一键安装，Linux/服务器一条命令自托管，另提供 /v1 HTTP API 供二次开发。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每个 Agent 与应用运行在隔离 hardened 容器，带独立文件、限制与预览链接
-- 编码 Agent（OpenCode、Claude Code、Codex、Pi）执行任务时凭证经代理注入，不进入沙箱
-- 支持 React/Vite、Next.js、Expo、Node/Express、FastAPI 等运行时预设
-- 提供 cosign 签名验证的预构建镜像与 ./install.sh --build 源码构建路径
+- 编码 agent 在私有沙箱构建应用，实时预览且每步可回滚
+- 常驻 agent 支持定时任务、网页浏览与 Telegram 通知
+- 自带 API 密钥保险库与本地语音听写（录音不离开本机）
+- 全部功能为 /v1 HTTP 调用，可运行多租户沙箱环境
 
 ## 适用场景
 
-- 在自己的服务器上运行会定时汇报的 AI Agent
-- 用一句话让编码 Agent 生成网页或手机应用并实时预览
-- 通过 /v1 API 为自己的用户批量提供沙箱预览环境
-- 一键安装 Excalidraw 等开源应用
+- 让 agent 定时盯机票价格并推送通知
+- 用一句话生成待办、习惯追踪等自用小应用
+- 在自有服务器上为用户提供每个独立的预览环境
+- 一键安装 Excalidraw 等开源应用自用
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L139: sandboxd is also an **engine you can build on**. Everything the console does is a
-> L154: - **One Go program driving Docker,** with Traefik for links and SQLite for state:
-> L36: **An AI crew that works for you: agents first, apps on demand.**
+> L37: Chatbots answer and forget. sandboxd's agents **keep working**: they remember
+> L151: sandboxd is also an **engine you can build on**. Everything the console does is a
+> L67: 3. **Apps when you need them.** A coding agent builds each app in a private
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `876ea4b20bb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8408fb553e37` · [字段定义](../../DATASET.md)*

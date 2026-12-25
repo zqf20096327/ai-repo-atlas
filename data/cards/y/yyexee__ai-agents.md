@@ -2,17 +2,17 @@
 
 ⭐ 61 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yyexee/ai-agents) · [官网](https://yyexee.github.io/ai-agents/) · 个人维护
 
-**给开发者的 agent 框架对比打分与选型 CLI 工具**
+**面向 RAG 的网页爬取与结构化提取 CLI 工具**
 
-一个 Python CLI 工具，对 AI agent 框架按自主性、工具、记忆、成本四个维度加权打分，输出透明分数排名表，并根据用户任务推荐对应的 agent 技术栈。数据来自内置的快照 CSV，无需联网即可离线运行排名。README 声明仅供教育/信息用途，不构成投资建议，并给出 BibTeX 引用方式。
+一个网页爬取工具，将任意页面转为适合 RAG 使用的干净 Markdown，支持按 schema 做结构化提取、带并发限制的批量爬取，以及按链接相关性自适应跟进。以 Python 包形式提供，通过 git clone 获取后可直接命令行运行，支持自托管在本地机器，另有 Telegram 群组的免费 beta 渠道，采用 MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按自主性/工具/记忆/成本四维加权百分位打分
-- 任务输入 → 推荐 agent 技术栈
-- 内置快照 CSV，离线可运行
-- 提供网页版排名表站点
+- 任意页面转为适合 RAG 的干净 Markdown
+- 按 schema 进行结构化提取
+- 带并发限制的批量爬取与自适应链接跟进
+- 支持本地自托管运行
 
 ## 适用场景
 
-- 为某个任务挑选合适的 agent 框架
-- 查看开源 agent 框架的多维分数排名
-- 离线浏览 agent 生态项目快照数据
+- 为 RAG 知识库批量抓取并清洗网页内容
+- 按自定义 schema 从页面提取结构化数据
+- 在本地自托管运行爬取任务
 
 ## 场景标签
 
- · 领域:AI 生态/评测选型
+`网页抓取` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  AI agents comparator: score frameworks on autonomy, tools, memory and cost, then pick the right one for a task.
-> L13: - Compare agent frameworks with transparent scores
-> L14: - Task → recommended agent stack
+> L7: **LLM-ready web crawling and extraction**
+> L20: - Any page → clean Markdown suited for RAG
+> L30: python -m crawl4ai crawl https://example.com
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `832a8d437d5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `90859df0d57c` · [字段定义](../../DATASET.md)*

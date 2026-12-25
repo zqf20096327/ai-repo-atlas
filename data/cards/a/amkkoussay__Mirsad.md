@@ -1,10 +1,10 @@
 # amkkoussay/Mirsad
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amkkoussay/Mirsad) · 个人维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/amkkoussay/Mirsad) · 个人维护
 
-**给多个 AI agent 提供共享记忆的本地 MCP 服务器**
+**为多个 AI agent 提供共享记忆的 MCP 服务器**
 
-基于 MCP 的共享记忆服务器：所有 MCP 客户端（Claude、ChatGPT 等）读写同一个本地 SQLite 文件。核心机制包括双时态事实（更新作废不删除）、以一等单元存储决策及其理由与证据、跨 agent 冲突进入队列由所有者裁决而非机器自动胜出。写入路径无 LLM，确定性存储，无需 API key 或外部服务。提供 19 个 MCP 工具与实时图查看器，支持 stdio 与 HTTP 两种传输方式；作者明确说明单 agent 单仓库场景下它不带来额外收益。
+基于 MCP 协议的共享记忆服务器：为 Claude、ChatGPT 等多个 MCP 客户端提供同一个可读写的记忆库，包含双时间轴事实、带原因与证据的决策记录、跨 agent 冲突队列（由所有者裁决）以及实时图查看器。写入路径不含 LLM，存储为单个 SQLite 文件，无需 API key 或外部服务；通过 PyPI 包以 stdio 方式接入客户端，也可源码运行提供 HTTP。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双时态事实：可查询"当时什么是真的"，作废不删除
-- 决策为一等单元：理由、证据、被否方案、结果可经 why 查询追溯
-- 跨 agent 冲突队列由所有者裁决，机器版本不因后到而自动胜出
-- 单 SQLite 文件、零外部服务、零 API key，写入路径无 LLM
+- 双时间轴事实：更新作废不删除，可查询过去某时点的真值
+- 决策作为一等单元，可用 why 查询追溯原因与被否方案
+- 跨 agent 冲突进入队列，由所有者裁决而非机器自动取胜
+- 单 SQLite 文件、零外部服务、零 API key，可在手机 Termux 运行
 
 ## 适用场景
 
-- 多个 agent/客户端在没有共享仓库的同一项目上协作时共享记忆
-- 聊天中做出的决策需要落到项目记录并可追溯原因
-- 长期项目中避免会话反复重新决定已定问题
+- 多个 agent 或客户端协作同一项目但没有共享仓库时同步事实与决策
+- 聊天中做出的决策需要沉淀到可追溯的记录
+- 长期项目中避免不同会话反复重新决定已定事项
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L25: **MIRSAD** is a shared memory server for AI agents over MCP: one local
-> L50: MIRSAD is a **shared memory server for AI agents**, built on the
-> L84: - **Zero LLM in the write path** — deterministic storage on a single
+> L58: In technical words: MIRSAD is a **shared memory server for AI agents**,
+> L93: - **Zero LLM in the write path** — deterministic storage on a single
+> L230:     A["AI agents<br/>Claude - ChatGPT - any MCP client"] -->|"remember_fact - record_decision"| S["MIRSAD MCP serv
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b865dfdd27f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1cb38231670b` · [字段定义](../../DATASET.md)*

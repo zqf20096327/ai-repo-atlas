@@ -2,15 +2,15 @@
 
 ⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
-**把已有 LLM agent 变成桌面 VRM 桌宠伴侣的应用**
+**把你已运行的 AI agent 变成桌面 VRM 形象的伴侣应用**
 
-YUI 是一款桌面透明叠加层应用，为用户已运行的 agent（OpenClaw、Hermes Agent）或任意 Chat Completions 兼容端点提供 VRM 角色形象：在窗口上行走、跟随光标、以表情/口型/语音呈现 agent 回复，支持主动搭话、最多 4 个角色同台、插件与技能扩展、TTS/STT 语音接线。本体不含模型，需外部 brain；工具调用能力依赖模型质量（README 自述 GPT-OSS-120B/Gemma-4-26B 下部分功能可靠性较低）。支持 macOS（Apple Silicon）与 Windows x64 安装包。
+桌面伴侣应用，为用户已有的 agent（OpenClaw、Hermes Agent）或任意 OpenAI 兼容端点提供 VRM 角色载体：角色在窗口上行走、表情与口型随对话变化、语音 TTS/STT、最多四个角色共享桌面。本体不含模型，记忆、主动发起、后台任务等能力依赖接入的 agent；工具调用脚本编写需要擅长 tool calling 的模型，README 明示部分模型不可靠。提供 macOS/Windows 安装包，仅支持 Apple Silicon 与 Windows x64。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,26 +20,26 @@ YUI 是一款桌面透明叠加层应用，为用户已运行的 agent（OpenCla
 
 ## 能力要点
 
-- VRM 桌宠行为：窗口边缘行走、跳跃、跌落与物理落地
-- 接入 OpenClaw/Hermes Agent 或任意 OpenAI 兼容端点作为 brain
-- TTS（Irodori/OpenAI/Fish Audio）与 STT（兼容端点/Groq）语音支持
-- 插件/技能系统与多角色同屏对话
+- VRM 角色以透明置顶覆盖层形式在窗口上行走、停留、互动
+- 接入 OpenClaw/Hermes Agent 或任意 OpenAI 兼容端点作为大脑
+- TTS（Irodori/OpenAI/Fish Audio）与 STT（OpenAI 兼容/Groq）语音链路
+- 插件与技能系统扩展工具，无遥测、无自动更新
 
 ## 适用场景
 
-- 给已有的 coding agent 配一个桌面形象并语音对话
-- 桌面环境里用 VRM 角色接收提醒与主动问候
-- 导入自己的 VRM 模型和 Tavern Card 建立角色
+- 让已有的 OpenClaw/Hermes Agent 以桌面角色形式与我对话
+- 用语音和表情与接入的 LLM 模型互动
+- 加载自己的 VRM 模型自定义桌面角色
 
 ## 场景标签
 
-`AI 助手` `语音合成` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L22: YUI connects to two kinds of backend: an agent over the `websocket` protocol (OpenClaw or Hermes Agent), or any ser
+> L7: License: PolyForm Noncommercial 1.0.0
 > L80: YUI is the body, and the model or agent you connect is the brain. YUI notices what happens, such as a message from 
-> L88: YUI supports OpenClaw and Hermes Agent today. Another agent can join by implementing the WebSocket contract (every 
+> L82: YUI ships no model of its own, so pick the brain by what it can do. Her settings, your Threads, terminals and plugi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `49c3c790990d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76bae9468cc9` · [字段定义](../../DATASET.md)*

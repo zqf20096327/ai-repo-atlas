@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · GPL-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/chrisgleissner/c64bridge) · 个人维护
 
-**让编码代理连接并操控 C64 模拟器与 Ultimate 硬件的 MCP 服务器**
+**让编码代理通过 MCP 控制 C64 模拟器与 Ultimate 硬件**
 
-以 MCP 服务器形式将 Claude Code、Codex 等 MCP 客户端接入 VICE 模拟器或 Ultimate 系列 C64 设备。代理可启动与调试程序（断点、读屏幕/RAM）、向真实硬件上传程序与挂载磁盘、用 SIDWave 文本格式合成与转换 SID 音乐，并查询内置的 C64 编程知识库。通过 npm 分发，客户端以 stdio 启动；需 Node.js 24+，目标可为 c64u/u2/vice，由 C64_MODE 或配置文件选定。SID 文件重建为实验性功能。
+C64 Bridge 是一个 Model Context Protocol 服务器，将 Claude Code、Codex 等 MCP 客户端连接到 VICE 模拟器或 Ultimate 系列 C64 设备。代理可运行调试程序（读屏、读内存、设断点）、上传程序/挂载磁盘/修改硬件设置、通过 SIDWave 格式作曲转换播放 SID 音乐，并查询内置的 C64 编程与硬件知识库。通过 npm 分发，客户端以 stdio 方式启动本地服务器，支持 C64U/U2/VICE 三类后端及运行时切换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- MCP 服务器：运行、断点调试、读取屏幕与 RAM 的闭环测试工具
-- 支持 C64 Ultimate、Ultimate 64、U2 系列卡带与 VICE 三类后端
-- SIDWave 音乐格式：从 MIDI/ProTracker 转换并生成汇编可用的乐谱与音效
+- 运行与调试：启动程序、读取屏幕/RAM、在 VICE 中设置断点
+- 驱动真实硬件：上传程序、挂载磁盘、修改 C64 Ultimate/Ultimate 64/U2 设置
+- SIDWave 文本格式与编译器：从 MIDI/ProTracker 转换 SID 音乐并接入游戏构建
 - 内置 C64 编程与硬件知识库供代理查询
 
 ## 适用场景
 
-- 让编码代理在模拟器中运行并调试我写的 6510 汇编或 BASIC 程序
-- 为 C64 游戏合成 SID 音乐与音效并检查转换损失
-- 通过代理向真实 Ultimate 硬件上传 PRG、挂载磁盘并验证运行结果
+- 让编码代理在模拟器或真机上编写并自测 C64 BASIC/汇编程序
+- 为 C64 游戏开发配乐并构建进游戏
+- 通过代理管理 Ultimate 硬件上的程序、磁盘与设置
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L11: C64 Bridge is a Model Context Protocol (MCP) server that connects coding agents such as Claude Code and Codex to th
 > L32: Install C64 Bridge by registering it with your client. The client launches `npx -y c64bridge@latest`, which fetches
-> L17: - **Run and debug.** Start a program, read the screen or RAM, set breakpoints in VICE, and use the results to fix t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1ae64d5d4040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4e1982799436` · [字段定义](../../DATASET.md)*

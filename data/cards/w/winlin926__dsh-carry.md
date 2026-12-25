@@ -2,17 +2,17 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/winlin926/dsh-carry) · [官网](https://awesome-dsh-plugin.com/p/winlin926/dsh-carry/) · 个人维护 · 中文 README
 
-**给 DSH 用户的手机扫码远程控制插件**
+**DSH 远程控制插件：手机扫码访问官方 Web 界面**
 
-DeepSeek Harness（DSH）的远程控制插件：电脑端开启连接后生成二维码，手机浏览器扫码即可在同网或公网接管正在运行的 DSH，继续对话、审批工具调用、查看工作区文件与预览 HTML。提供一键外网通道（Tailscale 固定地址或 Cloudflare 临时兜底）、多线路并发测速、双端防休眠、设备指纹校验与手机端权限隔离。模型与会话留在本地电脑，手机仅作屏幕；可选 Docker 部署自建中转服务器实现多机切换。
+DeepSeek Harness 的远程控制插件，安装到桌面端或通过 dsh CLI 添加后，手机用浏览器或 Android 应用扫码配对即可访问 DSH 会话：阅读流式回复、批准工具调用、预览下载工作区文件、远程添加工作区。支持同 Wi-Fi 直连与远程访问（Tailscale Funnel/Cloudflare Tunnel/自定义域名/自建 relay），内置电脑防休眠与手机亮屏开关、设备吊销与指纹核对。要求 DSH 0.2.2-rc.1 及以上与对应 Node.js 版本，Android 端需 8.0+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@ DeepSeek Harness（DSH）的远程控制插件：电脑端开启连接后生成�
 
 ## 能力要点
 
-- 手机扫码直连官方原生 Web 界面，免装 App，支持添加到主屏幕
-- 一键开启外网：优先 Tailscale，自动兜底 Cloudflare 临时通道，支持多域名并发测速
-- 双端防休眠与屏幕常亮，待审批与长任务完成通知
-- 双端指纹校验与权限隔离，电脑端可撤销设备
+- 扫码配对后手机可批准工具调用、预览文件、接收通知
+- 远程访问支持 Tailscale Funnel、Cloudflare Tunnel、自定义域名与自建 relay
+- 双端防休眠：电脑 keep-awake 与手机亮屏独立开关
+- 桌面端插件安装与 dsh CLI 安装两种途径
 
 ## 适用场景
 
-- 长任务跑着时离开工位，用手机继续查看回复和补充指令
-- 在手机上批准工具调用或回答 AI 提问
-- 外出时通过公网线路远程访问家里的电脑
-- 用自建服务器在多台电脑之间切换
+- 离开电脑时用手机继续跟进 AI 会话并批准工具调用
+- 跨网络（蜂窝数据）远程访问家里/公司电脑上的 DSH
+- 在多台电脑间切换并集中管理配对设备
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L15: `dsh-carry` 是 DeepSeek Harness（DSH）的远程控制插件。手机浏览器扫码即可接管电脑上正在运行的 DSH——继续对话、审批工具调用、查看工作区文件或预览 HTML 页面。所有模型、会话与文件都留在你的电
-> L18: - **一键开启外网 + 线路测速**：免域名、免服务器一键开通（优先 Tailscale 固定地址，自动兜底 Cloudflare 临时通道）；同时配了多条自定义域名（FRP / ZeroNews / cpolar / Cadd
-> L20: - **双端指纹校验与权限隔离**：首次外网配对核对两端指纹；手机端提供防休眠、线路偏好、通知与屏幕等日常开关，只能管理本机设备；开启/关闭连接、改代理、改转发端口、管理域名与撤销其他设备等设置仍锁定在电脑端。
+> L3:  An open-source remote control plugin for DeepSeek Harness (DSH) — continue sessions, approve tool calls, and previe
+> L57: Tools and workspace files still run inside DSH on your computer—keep your computer online with DSH running.
+> L75: Test over cellular data before leaving your desk. In **Remote Access**, click **Enable remote access** (prefers Tai
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `49d79c6b8e63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f3d843b547de` · [字段定义](../../DATASET.md)*

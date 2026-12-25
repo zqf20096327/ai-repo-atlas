@@ -2,9 +2,9 @@
 
 ⭐ 33 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/stubbi/paperclip-operator) · [官网](https://paperclip.inc) · 个人维护
 
-**在 Kubernetes 上部署与管理 Paperclip AI Agent 平台实例的 Operator**
+**在 Kubernetes 上部署管理 Paperclip AI agent 平台的 operator**
 
-用 Go 编写的 Kubernetes Operator：将 Paperclip（开源 AI Agent 编排平台）的部署需求编码为单个 Instance 自定义资源，自动生成 StatefulSet、Service、PVC、NetworkPolicy、Ingress、HPA、PDB 等资源并持续调和。支持三种数据库模式（托管 PostgreSQL 17、外部数据库、PGlite 嵌入）、Better Auth 认证生命周期、加密密钥管理、S3 对象存储、定时备份、Prometheus 指标与云沙箱 Pod 隔离执行。面向需要在 Kubernetes 上运行 Paperclip 的运维与平台团队。
+以 Kubernetes operator 形式管理开源 AI agent 编排平台 Paperclip：将数据库、密钥、存储、健康检查、网络隔离、扩缩容、备份与配置下发编码进单个 Instance 自定义资源并自动调和。支持 Helm/kubectl/Kustomize 安装，提供三种数据库模式（托管 PostgreSQL 17/外部库/PGlite）、Better Auth 认证（OAuth、邮箱验证、管理员引导）、S3 备份与对象存储、Prometheus 指标，以及隔离 Pod 形式的云沙箱运行时。需 Kubernetes 1.28+ 与 Helm 3 或 kubectl。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 单个 Instance CRD 声明整套资源栈，自动调和与自愈
-- 托管 PostgreSQL 17 供给与定时 S3 快照备份、时间点恢复
-- LLM API key 从 Kubernetes Secret 透传，模型由 Paperclip 从 provider API 自动发现
-- 云沙箱：隔离 Pod、持久工作区、推理计量代理与多命名空间隔离
+- 单个 Instance CRD 声明式定义整套资源栈（StatefulSet/Ingress/HPA/NetworkPolicy 等）
+- 三种数据库模式：托管 PostgreSQL 17、外部库、内嵌 PGlite
+- S3 备份快照与按时间点恢复到新实例
+- Kubernetes Pod 隔离的云沙箱，含持久工作区与推理计量代理
 
 ## 适用场景
 
-- 在 Kubernetes 集群中以声明式方式部署 Paperclip 实例
-- 多副本部署需共享文件时配置 S3/MinIO/R2 对象存储
-- 按企业命名空间隔离 Agent 沙箱 Pod 并做资源分级
-- 为 Paperclip 实例配置定时备份与自动扩缩容
+- 在 K8s 集群中生产级部署 Paperclip agent 平台
+- 统一管理多个 Paperclip 实例的备份、扩缩容与自动更新
+- 为 agent 运行时提供按命名空间隔离的沙箱环境
 
 ## 场景标签
 
- · 领域:云原生/Kubernetes 基础设施
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f3c27847c5b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9a4f9394a19b` · [字段定义](../../DATASET.md)*

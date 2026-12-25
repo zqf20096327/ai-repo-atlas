@@ -2,9 +2,9 @@
 
 ⭐ 29 · C# · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Maklith/Kitopia) · 个人维护 · 中文 README
 
-**面向桌面用户的快捷键启动器与效率工具箱，含截图 OCR 与场景编排**
+**开源桌面效率工具箱：快捷启动、搜索、截屏 OCR 与可视化自动化**
 
-GPL-3.0 开源桌面效率工具箱：Alt+Space 唤起搜索，支持拼音匹配启动应用、文件与文档内容搜索（全盘搜索依赖 Everything）、PDF 预览、区域截图与标注、本地 OCR、批量重命名、局域网聊天与文件传输（Windows/Android）。可拖拽节点编排可视化 scenario。AI 相关功能以插件与可选后端提供：语义图片/文档搜索需 KitopiaSemanticSearch 插件、本地 ONNX 推理后端与本地索引；MCP 服务器默认关闭，供支持 MCP 的助手起草场景草稿，保存与运行权限分离。提供 Windows 安装包/portable zip 与 Android APK。
+基于 Avalonia 的 GPL-3.0 桌面生产力工具箱，通过 Alt+Space 启动应用、搜索文件、预览 PDF；支持语义照片/文档搜索（需 KitopiaSemanticSearch 插件、本地 ONNX 推理后端与本地索引）、区域截屏、本地 OCR、批量重命名、局域网聊天与文件传输。提供节点式可视化 scenario 编排，可手写或经 MCP 协议由 AI 助手起草草稿；MCP 服务器默认关闭，保存/运行/读取结果分权限授权。Windows 提供安装包与便携版，Linux 支持部分功能，Android 提供 LAN 传输应用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ GPL-3.0 开源桌面效率工具箱：Alt+Space 唤起搜索，支持拼音匹�
 
 ## 能力要点
 
-- Alt+Space 快捷键启动应用、搜索文件、预览 PDF、按图片描述语义搜索
-- 本地 OCR 与二维码识别（KitopiaEx），HDR 截图与录屏（KitopiaFfmpeg）
-- 节点式可视化 scenario 编排，可绑定快捷键与入口
-- MCP 服务器默认关闭，支持 Pi/Codex/Claude Code/Cursor/Gemini CLI 等客户端起草场景
+- Alt+Space 启动应用、搜文件、拼音匹配、PDF 预览，全盘搜索配合 Everything
+- 本地 OCR、HDR 截屏、滚动长截图、区域录屏（KitopiaEx/KitopiaFfmpeg 插件）
+- 语义搜索：本地 ONNX 后端（CPU/GPU/OpenVINO）+ 本地索引，文件与嵌入不出本机
+- 节点式可视化 scenario 编排，MCP 服务器支持 AI 助手起草并分权限审批
 
 ## 适用场景
 
-- 用快捷键统一启动应用、搜索文件并预览文档
-- 截图后直接提取图内文字并翻译到剪贴板
-- 在同一局域网的手机与电脑间免登录传文件
-- 把重复的截图-识别-翻译流程编排为一键场景
+- 一个快捷键统一管理应用启动、文件搜索和 PDF 预览
+- 截图后本地 OCR 提取文字并翻译到剪贴板
+- 局域网内无登录传输消息和文件到手机
+- 把重复操作串成可视化场景，或让 AI 助手代为起草
 
 ## 场景标签
 
-`语义搜索` `OCR` `工作流自动化` · 领域:效率与自动化
+`语义搜索` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Kitopia is an open-source (GPL-3.0) desktop productivity toolbox. Press `Alt + Space` to launch apps, search files, 
 > L37: Switch between list and split preview views, match apps by Pinyin, pin favorites, or paste a path to open it. Full-
-> L81: Install extensions in the plugin center and pick a local ONNX inference backend (CPU, Windows GPU, or Intel OpenVIN
+> L113: An assistant supporting the Model Context Protocol (MCP) can draft scenarios for you to review. Kitopia's MCP serv
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `798ae2e2be43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f5415a9df55b` · [字段定义](../../DATASET.md)*

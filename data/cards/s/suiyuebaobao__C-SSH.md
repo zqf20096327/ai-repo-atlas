@@ -2,9 +2,9 @@
 
 ⭐ 189 · Rust · 推送 2026-12-24 · [GitHub](https://github.com/suiyuebaobao/C-SSH) · [官网](https://c-ssh.com) · 个人维护 · 中文 README
 
-**多平台 SSH 工作空间：集成终端、文件、监控与 AI 助手**
+**跨平台 SSH 客户端，集成 AI 助手、文件管理与服务器监控**
 
-C-SSH 是一个跨平台（Windows/macOS/Linux/Android）的 SSH 管理客户端，把主机管理、终端连接、文件管理、监控与 AI 助手放在同一工作空间。支持 Agent 与普通 SSH 连接、SSH 密钥加密同步、服务器浏览器，AI 助手随主机切换并支持多轮对话缓存与大型结果分段读取。提供安装包手动下载，升级前需备份本地数据，仅手动更新、不强制更新。
+Rust 编写的跨平台 SSH 工作空间，将终端、文件管理、CPU/内存/磁盘监控与 AI 助手整合在同一界面，覆盖 Windows、macOS（Apple Silicon）、Linux 与 Android。连接方式支持 Agent 与普通 SSH；AI 可在全局、项目或单台主机范围使用并查看任务进度；配置可云端同步也可离线本机使用。当前版本仅提供手动下载替换，升级前需备份数据，iOS 版暂停。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ C-SSH 是一个跨平台（Windows/macOS/Linux/Android）的 SSH 管理客户端
 
 ## 能力要点
 
-- 集成终端、文件、监控与 AI 助手的统一工作空间
-- SSH 密钥加密同步与跨设备授权
-- AI 助手支持多轮对话缓存和大型结果分段读取
-- 提供 Windows/macOS/Linux/Android 四平台安装包
+- 同一工作空间内管理主机、终端、文件与监控，支持 Agent 与普通 SSH 连接
+- AI 助手可在全局、项目或单台主机范围使用，显示任务进度和结果
+- 提供 Windows 便携包、macOS DMG、Linux AppImage、Android APK 四类安装包并附 SHA-256
+- 加密同步云端配置，也可不登录使用本机功能
 
 ## 适用场景
 
-- 在一处管理多台服务器的终端与文件
-- 跨设备同步 SSH 密钥并在新设备继续使用
-- 在运维主机过程中调用 AI 助手查看任务进度与结果
+- 在桌面和手机上统一管理多台服务器的终端与文件
+- 通过 AI 助手在各主机上执行运维任务并跟踪结果
+- 监控服务器 CPU、内存、磁盘用量并接收阈值提示
 
 ## 场景标签
 
@@ -38,7 +38,6 @@ C-SSH 是一个跨平台（Windows/macOS/Linux/Android）的 SSH 管理客户端
 ## 证据(README 行号)
 
 > L5: C-SSH 把终端、文件、监控和 AI 助手放在同一工作空间，支持 Windows、macOS、Linux 和 Android。
-> L19: - 管理主机、终端、文件和监控，支持 Agent 与普通 SSH 连接。
 > L20: - 在全局、项目或单台主机中使用 AI，查看任务进度和结果。
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `beda80fb6c6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `49bd5267a29f` · [字段定义](../../DATASET.md)*

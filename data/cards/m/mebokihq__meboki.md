@@ -2,9 +2,9 @@
 
 ⭐ 86 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mebokihq/meboki) · [官网](https://meboki.com/) · 个人维护
 
-**macOS 本地离线语法检查器：本地开源 LLM 纠正任意应用中的英文文本**
+**macOS 本地隐私语法检查器：开源自托管 LLM 修正任意应用中的英文**
 
-macOS 菜单栏应用，通过打包的 llama.cpp 服务器运行 Gemma 4 模型，对任意应用文本框中的拼写与语法错误以下划线标注并给出修正，文本不离开本机；也支持 macOS 26 的 Apple Intelligence 端侧模型，可选接入用户自备的 OpenRouter/OpenAI 密钥启用云端检查。要求 Apple Silicon、macOS 14+、约 5 GB 模型磁盘空间。源码 GPL-3.0 开放，官网签名版提供 7 天试用，部分功能需付费许可。
+菜单栏应用，通过捆绑的 llama.cpp 服务器在 Apple Silicon Mac 上本地运行 Gemma 4 模型，借助 Accessibility 接口读取并修正任意应用文本框中的拼写与语法错误，文本不离开本机。支持 Apple Intelligence 设备端模型作为零下载选项，可选接入自有 OpenRouter/OpenAI key 的云端检查。提供打字即检、快捷键按需检查、下划线与弹出卡片式修正确认、逐应用开关。已知限制：不适用于 Google Docs 等画布编辑器，需应用暴露 Accessibility 文本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ macOS 菜单栏应用，通过打包的 llama.cpp 服务器运行 Gemma 4 模型
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过内置 llama.cpp 服务器本地运行 Gemma 4，下载后离线可用
-- 支持任意应用文本框（Safari、Chrome、Gmail、Notion 等），随输入检查或 ⌃⌥G 按需检查
-- 支持 Apple Intelligence 端侧模型与可选的自备密钥云端检查（默认关闭）
-- 支持美式/英式英语及德、荷、意、西语（beta），按应用开关
+- 本地运行 Gemma 4（捆绑 llama.cpp server），离线可用，文本不上传
+- 支持任意应用的文本框，含 Safari/Chrome 与 Gmail、Notion、Obsidian 等网页编辑器
+- 支持英语（美/英）、德语、荷兰语、意大利语、西班牙语（beta）
+- 可选自有 OpenRouter/OpenAI key 的云端检查，默认关闭
 
 ## 适用场景
 
-- 在无网络环境下对邮件与文档做本地隐私语法检查
-- 按应用设置不同语言与检查模式
-- 在 macOS 26 上直接用 Apple Intelligence 零下载检查
+- 在任意应用中写英文时获得本地隐私的语法修正
+- 无网络环境下离线检查文本
+- 对隐私敏感、不愿注册账号或发送遥测的用户
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `feaa625abdca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a0663fd62043` · [字段定义](../../DATASET.md)*

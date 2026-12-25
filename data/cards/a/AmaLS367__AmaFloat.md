@@ -2,9 +2,9 @@
 
 ⭐ 65 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
-**LLM 的无损 BF16 权重压缩编解码器与多后端推理运行时**
+**LLM 无损 BF16 权重压缩编解码器与多后端推理运行时**
 
-纯 Rust 编写的 BF16 大模型与扩散模型无损压缩格式（.amaf）及推理运行时：按指数实际位数分配比特并用 Huffman 编码权重，压缩至原 BF16 大小约 67%，SHA-256 逐位一致回读，无校准数据、无量化误差。运行时支持 CUDA（sm_75+）、Vulkan 1.2、Metal 与 CPU 后端，提供终端聊天 CLI、OpenAI/Ollama/Anthropic 兼容 API 服务器、投机解码与无损 KV 压缩，并以 PyPI 包分发；CUDA 路径需从源码用 cargo 构建。
+用纯 Rust 编写的 BF16 无损压缩编解码器与推理运行时：按指数实际位数重编码权重并以 Huffman 存于显存、在 GEMV 内核寄存器中即时解码，输出与 BF16 位级一致（SHA-256 校验），权重压缩至约 67%，无需校准数据。支持 CUDA（sm_75+）、Vulkan 1.2、Metal 3 与 CPU 后端，提供终端聊天、OpenAI/Ollama/Anthropic 兼容 API 服务器、投机解码、无损 KV 缓存与 MoE 专家缓存，并以 mistral.rs `--isq amaf` 形式集成。CUDA 大内核路径需从源码 cargo 编译。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- .amaf 无损压缩至 BF16 的 67.0–67.7%，SHA-256 位一致往返
-- 多后端运行时：CUDA megakernel、Vulkan、Metal、CPU（经 mistral.rs / candle）
-- 投机解码（--spec/--mtp）、无损 KV cache（--kvz）与 MoE 专家缓存
-- amafloat serve 提供 OpenAI / Ollama / Anthropic 兼容 API
+- .amaf 格式将 BF16 权重压缩至 67.0–67.7%，SHA-256 位级一致往返，零困惑度损失
+- 多后端：CUDA sm_75+ 常驻大内核、Vulkan 1.2、Metal 3、CPU
+- 投机解码（--spec/--mtp）、无损 KV 缓存（--kvz）与 MoE 专家缓存（--expert-cache）
+- pip 安装即含 Vulkan 引擎，无需 Rust 编译器或 CUDA toolkit
 
 ## 适用场景
 
-- 在 4–8 GB 显存 GPU 上以无损方式运行原本放不下的模型
-- 为本地推理服务提供 OpenAI/Ollama 兼容 API 端点
-- 对 .safetensors 权重做磁盘体积压缩并逐位校验
-- 在 diffusers / ComfyUI 中降低扩散模型显存占用
+- 在 4 GB 显卡上无损运行原本放不下的 8B 级模型
+- 为自建客户端提供 OpenAI/Ollama/Anthropic 兼容的本地推理服务
+- 将 .safetensors 权重离线压缩以减少磁盘与显存占用
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L39: **AmaFloat** is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models
-> L50: - 🌐 **One-line install & broad ecosystem.** `pip install amafloat` (Vulkan on Windows & Linux), portable CUDA megak
-> L54: Install AmaFloat from PyPI and start a terminal chat. The PyPI wheels bundle the **Vulkan** engine for **Windows x6
+> L40: **AmaFloat** is a lossless compression codec and multi-backend inference runtime for BF16 LLMs and diffusion models
+> L51: - 🌐 **One-line install & broad ecosystem.** `pip install amafloat` (Vulkan on Windows & Linux), portable CUDA megak
+> L86: |**Vulkan** (`1.2`)|✅ Supported|Powers `pip install amafloat` & standalone ZIPs (`--backend vulkan` on AMD, Intel, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `141d78fee48a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1fc3fcdc563d` · [字段定义](../../DATASET.md)*

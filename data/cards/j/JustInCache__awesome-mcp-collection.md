@@ -1,10 +1,10 @@
 # JustInCache/awesome-mcp-collection
 
-⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 组织维护
 
-**开发者向 MCP 服务器分类清单：含即用配置**
+**面向 AI 工具用户的 MCP 服务器精选清单与配置集合**
 
-一个按类别组织的 Model Context Protocol (MCP) 服务器清单，收录开发与版本控制、云基础设施、数据库、Web 搜索、生产力协作、金融、安全、AI/ML 等分类下的服务器条目，每条附仓库地址、语言、Star 数与描述，并标注官方实现与传送方式。清单提供 Quick Start 部分，说明如何选择客户端（Claude Desktop、Cursor 等）、用 npx/uvx 安装首个服务器，以及配置客户端的 JSON 片段；另有 configs/ 目录按用例提供完整配置，以 MIT 许可发布。
+按 Model Context Protocol 标准组织的 MCP 服务器清单：收录 Anthropic 官方参考实现及按开发、云与基础设施、数据库、网页搜索、生产力、金融、安全、AI/ML 等类别整理的第三方服务器，每条附仓库、语言、星数与功能描述。提供客户端选择指南（Claude Desktop、Cursor 等）、npx/uvx 启动命令、JSON 配置示例以及按场景分类的现成配置目录，MIT 许可，接受 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 8 个类别组织的 MCP 服务器条目，附仓库、语言、Star 数
-- 区分 Anthropic/MCP 团队维护的官方参考实现列表
-- 提供 Quick Start：客户端选择、npx/uvx 安装命令与客户端配置 JSON
-- configs/ 目录提供按用例的即用配置文件
+- 按 8 个类别组织 MCP 服务器条目，附仓库与传输方式
+- 收录 Anthropic 官方参考实现（Filesystem、Fetch、Git 等 13 个）
+- 提供 npx/uvx 一行启动命令与 JSON 配置示例
+- configs/ 目录提供按用例分类的现成配置
 
 ## 适用场景
 
-- 为 Claude Desktop 或 Cursor 挑选要接入的 MCP 服务器
-- 按数据库/云/安全等类别查找对应的 MCP 集成
-- 复制即用配置快速完成客户端设置
+- 为 Claude Desktop 或 Cursor 查找并接入 MCP 服务器
+- 按开发、数据库、搜索等场景挑选合适的 MCP 服务器
+- 复制现成配置快速完成客户端设置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L3: # 🔌 Awesome MCP Servers
 > L10: > **The most comprehensive, curated collection of Model Context Protocol (MCP) servers.**
-> L23: **Model Context Protocol (MCP)** is an open standard that enables AI assistants to securely connect with external t
-> L91: ## 📂 By Category
+> L21: ## 📖 What is MCP?
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `7358ad2994b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3163656c933a` · [字段定义](../../DATASET.md)*

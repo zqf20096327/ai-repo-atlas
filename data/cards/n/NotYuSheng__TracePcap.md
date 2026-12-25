@@ -2,9 +2,9 @@
 
 ⭐ 73 · Java · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NotYuSheng/TracePcap) · [官网](https://notyusheng.github.io/TracePcap/) · 个人维护
 
-**自托管 PCAP 网络取证分析平台：还原设备、拓扑与威胁**
+**自托管 PCAP 网络取证分析工具：离线重建设备、拓扑与威胁**
 
-从数据包捕获文件出发重建网络全貌：上传 PCAP/PCAPNG 后自动识别设备并分类（路由器/IoT/手机等）、重建会话与流量走向、提取传输文件，并经 tshark、nDPI、Suricata 做威胁检测与自定义规则告警；支持跨捕获对比监控网络变化，生成 PDF 报告。本地 LLM 为可选功能，用于生成事件叙述与问答。后端 Spring Boot、前端 React，以 Docker Compose 全容器运行，数据不出本机，可离线部署。
+面向网络取证的自托管 PCAP 分析平台：上传 PCAP/PCAPNG 后，基于 tshark、nDPI 与 Suricata 从流量中识别设备与类型、重建会话与载荷、提取文件、输出 IDS 告警与 JA3/TLS 分析，并支持跨多次抓包监控网络变化。可选接入本地 LLM（OpenAI 兼容接口）生成事件叙述与对话式查询，整个流程在本机离线运行。通过 Docker Compose 部署，Spring Boot + React + PostgreSQL + MinIO，另有 Helm chart 支持 Kubernetes。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 从纯流量还原设备清单、网络拓扑与会话重建
-- 内置 Suricata IDS 与 nDPI/JA3/TLS 分析，支持自定义检测规则
-- 可选本地 LLM 生成带证据的事件叙述与问答
-- 完全离线运行，支持 Helm 部署到 Kubernetes
+- 设备发现与分类（路由器/IoT/手机等）及同 IP 换用设备的区分
+- Suricata IDS 告警与 nDPI 应用、风险、JA3/TLS 分析
+- 自建检测规则（地址/端口/JA3/载荷模式）与跨抓包变化监控
+- 可选本地 LLM 生成带证据的事件故事与对话查询
 
 ## 适用场景
 
-- 只拿到一份抓包文件时做网络审计与资产盘点
-- 事件响应中从包证据重建攻击过程
-- 渗透测试前从捕获流量测绘未知网络
-- 教学与研究场景下探索来源不明的捕获
+- 仅有抓包文件时从零绘制第三方网络的资产与拓扑
+- 事件响应中从数据包证据重建攻击经过
+- 渗透测试中对未知网络做流量侦察
+- 教学与研究中在无背景信息下探索任意抓包
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L29: knowledge of the network. Upload packet captures (PCAP or PCAPNG) and it works out which devices
-> L61: - **Turn on the AI features** (story, chat, insights): point `LLM_API_BASE_URL` in `.env` at a
+> L30: are there, what each one is, who talked to whom, and what looks wrong, using tshark, nDPI and
+> L32: between captures, and an LLM can write up what happened. Everything runs on your own machine,
+> L62:  local or LAN OpenAI-compatible server such as LM Studio or Ollama, never a public API. Everything
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `874845dd2f7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9998acb544a4` · [字段定义](../../DATASET.md)*

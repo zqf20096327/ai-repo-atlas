@@ -1,10 +1,10 @@
 # mnemoverse/awesome-agent-memory
 
-⭐ 71 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 个人维护
+⭐ 71 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/mnemoverse/awesome-agent-memory) · 组织维护
 
-**AI agent 记忆系统的框架、基准与研究的策展清单**
+**面向 AI agent 开发者的记忆系统策展清单**
 
-面向 AI agent 记忆领域的 awesome 清单，收录记忆系统、框架、基准与研究，按条目类别组织：托管记忆 API 服务（含 proprietary 与开源托管）、开源框架与引擎等，条目以事实性描述注明许可证、存储方式、检索策略与接入接口。接受社区贡献，要求条目保持事实性、无营销语言，每个 PR 收录一个工具，按字母序排列。
+收录 AI agent 记忆系统的清单，按托管记忆 API 服务、开源框架与引擎等板块组织条目，每条说明许可方式（MIT/Apache-2.0/AGPL 等）、部署形态（托管云/自托管/本地优先）、检索机制（BM25、向量、知识图谱、混合检索）与接入方式（MCP、REST、SDK/CLI）。同时收录基准测试与研究内容，接受社区贡献并要求条目按字母序排列、措辞客观。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按托管记忆 API 与开源框架/引擎等类别组织条目
-- 每条注明许可证、部署方式与接口（REST/MCP/CLI/SDK）
-- 贡献准则要求条目事实性、无营销语言、一 PR 一工具
+- 按托管 API、开源框架等板块组织条目，含基准与研究板块
+- 每条标注许可证、部署形态（托管/自托管/本地）与检索机制
+- 覆盖 MCP、REST、SDK 等接入方式与向量/图谱/BM25 检索
+- 明确贡献规范：一次一个工具、板块内字母序
 
 ## 适用场景
 
-- 为 agent 项目挑选合适的长期记忆组件
-- 了解 agent 记忆领域的工具与研究版图
-- 按许可证与部署方式筛选可自托管的记忆引擎
+- 为 agent 项目挑选合适的记忆层或托管记忆 API
+- 对比开源记忆引擎的许可证与部署要求
+- 了解 agent 记忆方向的基准测试与研究进展
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A curated list of memory systems, frameworks, benchmarks, and research for AI agents.
-> L9: ## Contents
 > L11: ## Managed memory APIs and services
+> L37: ## Open-source frameworks and engines
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `d2fb4999a690` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e534ab8240d0` · [字段定义](../../DATASET.md)*

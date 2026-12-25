@@ -1,10 +1,10 @@
 # casoukmilert/downloader
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/casoukmilert/downloader) · [官网](https://casoukmilert.github.io/downloader/) · 组织维护
 
-**为视频下载规划 URL→格式→文件名并生成 yt-dlp 风格命令的工具集**
+**开源自托管 ERP 系统：记账/制造/库存/HR/CRM 全栈**
 
-一个 Python 命令行工具集，提供三方面功能：URL 到格式与清晰度的规划、文件名清洗、yt-dlp 风格命令行生成，并附带一个可追踪的队列规划器（README 称 live queue planner with real engine stats）。FAQ 明确说明本工具不执行下载，只做规划与命令生成；声明仅供教育与信息用途。安装方式为 git clone 源码后 pip install 依赖。样例输出展示了对多个下载引擎的评分数字，其计算方式 README 未说明。
+README 声明这是一个免费开源的 ERP 系统，模块覆盖会计与多币种总账、制造 BOM 与工单排程、库存采购仓储、HR/薪酬/项目/CRM。支持自托管，在用户机器上运行；提供 git clone 获取源码并通过 python 模块命令查看信息的快速启动方式；采用 MIT 许可，另有 Telegram 群组提供的免费 beta 渠道。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- URL → 格式与清晰度规划器
-- 文件名清洗（sanitizer）
-- yt-dlp 风格命令行生成
-- 可追踪的下载队列规划
+- 覆盖会计、制造、库存、HR/CRM 等模块的 ERP 功能集
+- 自托管运行，MIT 许可
+- git clone 源码获取，python -m erpnext info 查看
 
 ## 适用场景
 
-- 生成规范化的视频下载命令
-- 批量清洗和规整下载文件名
-- 规划下载队列并比较引擎评分
+- 自托管部署企业记账与多币种总账
+- 管理制造 BOM、工单与排程
+- 统一管理库存、采购与仓库
 
 ## 场景标签
 
- · 领域:工具/下载命令生成
+ · 领域:企业管理软件/ERP
 
 ## 证据(README 行号)
 
-> L9:  Downloader toolkit: plan downloads (URL → format → filename), generate yt-dlp style command lines and track a queue
-> L39: **Does this download anything?** — No — it plans and generates commands.
+> L7: **Free and open-source ERP — full stack, no locked modules**
+> L36: **Is it self-hosted?** — Yes — it runs on your machine.
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 low · 依据 README sha `98053c8d6e9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `06c9e25bb388` · [字段定义](../../DATASET.md)*

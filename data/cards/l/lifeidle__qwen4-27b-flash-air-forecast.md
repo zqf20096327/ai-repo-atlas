@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · 推送 2026-12-24 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
-**追踪未发布 Qwen4-27B/Flash/Air 传闻与本地部署数据的情报页**
+**追踪未发布 Qwen4 27B/Flash/Air 档位的情报与本地部署台账**
 
-面向关注 Qwen4 未发布型号的本地部署用户，聚合公开渠道的发布线索、预期规格与本地部署记录。核心机制为证据分级（🟢一手 / 🟡线索 / 🔴传闻 / ⚫空白），对未发布型号不做数值外推；收录同档位开源对位模型（Muse Glimmer 1.5-30B、Mistral 5 Nano 95B）作为本地参照，并给出 Hugging Face、ModelScope 等监控来源清单。标注权重发布后将切换为实测数据；README 提示勿据预期做硬件采购决策。
+聚合 Qwen4-27B / Flash / Air 三个未发布档位的公开线索：按证据分级（🟢第一方/🟡线索/🔴传闻/⚫空白）组织新闻时间线、预期规格对比、家族排位、开放权重替代模型（Muse Glimmer、Mistral 5 Nano）与本地部署台账（VRAM/内存实测配置）。声明在权重发布后切换为实测结果，不进行数值外推，双语维护。不含安装或运行指令，属于情报追踪文档而非可运行软件。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对传闻按🟢/🟡/🔴/⚫四级标注证据等级
-- 按时间线记录 Qwen4 各档位发布进展与官方空白项
-- 提供 27B/Flash 槽位的开源对位模型及其量化、显存数据
-- 列出 5 个监控来源（HF/ModelScope/Model Studio/Qwen Code/博客）
+- 对未发布档位做证据分级（🟢/🟡/🔴/⚫），不做数值外推
+- 跟踪 HF @Qwen、ModelScope、Bailian 等五个首发渠道
+- 记录 24GB VRAM + 63.4GB RAM 环境的量化部署实测台账
+- 提供等位开放权重替代模型与厂商自报基准对照
 
 ## 适用场景
 
-- 等 Qwen4 Flash 权重发布前先看开源对位模型跑本地推理
-- 跟踪 Qwen4 未发布档位的一手证据与传闻
-- 评估现有 24GB 显卡部署同档模型的显存需求
+- 等待 Qwen4 新档位权重发布时跟踪首发渠道
+- 评估等位开源模型在 24GB 显卡上的本地部署可行性
+- 查证关于 Qwen4 未发布档位的传闻是否有一手依据
 
 ## 场景标签
 
- · 领域:LLM 生态/信息聚合
+ · 领域:LLM 生态/情报追踪
 
 ## 证据(README 行号)
 
 > L3: > Tracking the latest public leads on the unreleased **Qwen4-27B / Flash / Air** tiers · switches to measured result
 > L14: > Both repos' `archive/` trees are preserved: Flash / Air at the repo root, 27B under `qwen4-27b/archive/`. Evidenc
-> L103: ## 🎯 Watch sources (real IDs and weights only appear here)
+> L104: ## 🎯 Watch sources (real IDs and weights only appear here)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c22aaa05907d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `596628c49c89` · [字段定义](../../DATASET.md)*

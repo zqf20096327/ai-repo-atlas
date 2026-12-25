@@ -2,15 +2,15 @@
 
 ⭐ 27 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Amet13/paper-pipeline) · 个人维护
 
-**论文处理流水线的共享库与三工具一致性标准仓**
+**三个论文处理工具共享的 Rust 库与规范仓库**
 
-paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共享的资源库：核心是 pipeline-core Rust crate，提供不展开宏的 LaTeX 读取器（解析注释、花括号分组、\cmd{arg} 调用）与共享 Severity；另有 finding-v1 JSON 格式、三工具站点共用的设计系统 CSS、仓库标准与 CI 脚本。仓库本身不安装，通过 git 依赖以固定 commit 引入 pipeline-core，用 sync-shared.sh 脚本向各仓库分发共享文件。
+paper-pipeline 是 paperlock、overfull、proofback 三个工具的共享库与标准仓库，本身不作为独立工具安装。内容包括 pipeline-core Rust crate（LaTeX 读取器，处理注释、花括号分组与命令调用，不做宏展开）、三工具共用的 finding-v1 JSON 输出 schema、共享设计系统 CSS 与主题脚本、自动化脚本及仓库标准。通过 git 依赖方式引入 crate，需固定 commit，未发布到 crates.io。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@ paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共�
 
 ## 能力要点
 
-- pipeline-core：无宏展开的 LaTeX 读取器 Rust crate
-- 统一 finding/v1 JSON 输出格式（JSON Schema）
-- MANIFEST+sync-shared.sh 跨仓库同步共享文件机制
-- 共享设计系统 CSS 与仓库标准
+- pipeline-core：LaTeX 读取器（注释、分组、命令调用，无宏展开）
+- 三工具统一输出 paper-pipeline/finding/v1 JSON schema
+- 共享设计系统 CSS、字体与主题脚本由三个工具站点共用
+- shared/MANIFEST 与 sync-shared.sh 脚本向各仓库同步共享文件
 
 ## 适用场景
 
-- 为三个流水线工具的开发提供共享 LaTeX 解析能力
-- 跨多个仓库保持文件、样式与仓库配置一致
+- 为 paperlock/overfull/proofback 的开发引入共享 crate
+- 保持三个论文流水线工具的输出格式一致
+- 统一管理多个仓库的 CI 与发布流程
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ paper-pipeline 是 paperlock、overfull、proofback 三个论文处理工具共�
 
 > L8: This repository is not a tool you install. It is what paperlock, overfull and proofback
 > L13: |`pipeline-core`|`crates/pipeline-core`|Rust crate: a LaTeX reader (comments, `{...}` groups, `\cmd{arg}` calls, no
-> L30: pipeline-core = { version = "0.3.0", git = "https://github.com/Amet13/paper-pipeline", rev = "<commit>" }
+> L17: |Automation|`shared/*.yml`, `shared/*.sh`|Merge, release proposal and watchdog (paperlock, proofback); weekly cover
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `d446fdb1e265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `8f3ac949d683` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # ashanpicture-hue/narrowband
 
-⭐ 61 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ashanpicture-hue/narrowband) · [官网](https://narrowband.us.ci) · 组织维护
 
-**MCP 代理：压缩工具 schema 并限制超长响应，节省 token**
+**MCP 代理：为 AI 客户端精简工具定义并限制超大响应**
 
-以 stdio 方式插入现有 MCP 客户端与服务器之间的代理（npm 包 @narrowband/proxy）：对 tools/list 返回的工具 schema 做瘦身，对 tools/call 的超大响应设置上限，使 agent 的 token 花在任务而非工具描述上。提供 wrap 命令改写现有 mcp.json（保留备份，unwrap 可还原）、audit 命令测量每个服务器的 token 开销。README 声明无 shell 执行、无网络调用与遥测、离线运行，错误与图片/资源项不做截断；MIT 许可，README 未说明开发语言细节以外的限制。
+以 stdio 代理形式（@narrowband/proxy）夹在 MCP 客户端与服务器之间：精简工具 schema、按需延迟加载工具、为超大响应设置上限，目标是降低 agent 的 token 消耗。无需改动代码，支持 wrap 现有 mcp.json 并可用 unwrap 还原，提供 audit 命令测量各服务器的 upfront token 占用。自带基准测试（69 工具、5 服务器），面向团队提供付费审计服务。README 给出 Cursor、Windsurf、VS Code、Cline、n8n 的接入配置片段。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对 tools/list schema 瘦身、对 tools/call 超大响应设上限
-- wrap 命令改写现有 mcp.json（备份保留，unwrap 可还原），audit 命令测量 token 开销
-- 声明 100% 离线：无 shell 执行、无网络调用与遥测
-- isError 响应、image 与 resource 项不截断，直接透传
+- 精简 MCP 工具定义、按需加载工具、限制超大响应
+- wrap/unwrap 直接包裹现有 mcp.json，无需改代码
+- audit 命令测量每个服务器的 upfront token 占用
+- 声明不执行 shell、无遥测、错误与媒体响应不截断
 
 ## 适用场景
 
-- 为 Cursor/Windsurf/VS Code/Cline 等客户端的 MCP 服务器接入瘦身代理
-- 审计现有 mcp.json 中每个服务器的 token 开销
-- 减少多工具服务器场景下的上下文 token 消耗
+- 为 Cursor/Windsurf 等客户端的 MCP 服务器降低 token 开销
+- 接入大量 MCP 工具后排查响应过大与 token 浪费
+- 团队上线前评估 MCP 配置的 token 成本
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A drop-in stdio MCP proxy (`@narrowband/proxy`) that slims `tools/list` schemas and bounds oversized `tools/call` re
-> L18: npx @narrowband/proxy wrap ~/.cursor/mcp.json
+> L7: A drop-in MCP proxy (`@narrowband/proxy`) that slims tool definitions, loads tools on demand and caps oversized resp
+> L29: Full usage, configuration and client snippets: packages/proxy/README.md.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `797b9b3a15df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a2c9efe193cd` · [字段定义](../../DATASET.md)*

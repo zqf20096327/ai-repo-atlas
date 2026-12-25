@@ -2,9 +2,9 @@
 
 ⭐ 56 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/jbkunst/visual-data-lab) · [官网](https://jkunst.com/visual-data-lab/) · 个人维护
 
-**数据、统计与机器学习交互式教学实验画廊**
+**统计与机器学习交互式实验画廊，供学习者可视化理解模型**
 
-个人维护的交互式实验集合：每个顶层文件夹是一个 Shiny 应用，通过 Shinylive（WebAssembly 运行时）在浏览器中运行，无需本地安装 R。仓库定义了应用模板、DESCRIPTION 元数据规范、依赖池机制（同池应用共享运行时以改善冷启动）、GitHub Actions 构建画廊站点，以及 Posit Connect Cloud 服务器部署路径。README 主要面向应用贡献者，规定了主题包 vdltheme 的 WebAssembly 发布流程、视觉风格与文案长度限制。
+一组基于 R/Shiny 构建的交互式实验应用，用于观察统计模型与机器学习算法的行为，如移动数据点、更换决策树、调整聚类数量并实时查看结果。仓库提供统一的应用模板与 DESCRIPTION 元数据规范，通过 Shinylive 导出或 Posit Connect Cloud 部署到 GitHub Pages 画廊；附带主题包 vdltheme（Bootstrap、IBM Plex Sans 字体、Highcharts），并提供 base R 编写的构建检查脚本在 GitHub Actions 中验证应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Shinylive/WebAssembly 运行时使应用在浏览器中直接运行
-- 依赖池机制按依赖栈分组以改善冷启动性能
-- GitHub Actions 自动构建画廊与 Shinylive 导出
-- 共享主题包 vdltheme 提供 WebAssembly 标签发布流程
+- 交互式调整参数并实时观察模型/聚类结果变化
+- Shinylive 默认导出，依赖池共享缓存包，可纯浏览器运行
+- 统一应用模板、元数据规范与构建检查脚本
+- 部署双路径：Shinylive 或 Posit Connect Cloud
 
 ## 适用场景
 
-- 在浏览器中交互探索 kmeans 聚类、过拟合欠拟合等概念
-- 按仓库模板新增一个教学用 Shiny 应用
-- 搭建按依赖池组织的教学应用画廊站点
+- 交互式学习 k-means 聚类、决策树等算法原理
+- 模拟 ARMA 时间序列并观察自相关模式
+- 教学场景中展示欠拟合/过拟合等现象
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Interactive experiments in data, statistics, machine learning, and visualization.
-> L7: Visual Data Lab is a personal space to build interactive experiments around data, statistics and machine learning. I
-> L40: Shinylive is the default runtime. It does not need to be declared explicitly.
+> L5: I build these Shiny experiments to understand how statistical models and machine learning algorithms work. Try movin
+> L51: **Shinylive** is the default. Choose a dependency pool to share cached packages. The build generates `live/<pool>/<
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `0394ba15766e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e6188417762c` · [字段定义](../../DATASET.md)*

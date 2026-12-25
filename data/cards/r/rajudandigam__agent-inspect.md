@@ -2,9 +2,9 @@
 
 ⭐ 227 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rajudandigam/agent-inspect) · [官网](https://agentinspect.vercel.app) · 个人维护
 
-**TypeScript AI agent 的本地证据调试与轨迹测试工具**
+**TypeScript AI agent 的本地轨迹调试与 CI 检查工具**
 
-AgentInspect 将 TypeScript agent 运行记录保存为本地 JSONL，生成可读执行树、确定性轨迹检查与可离线核验的 Evidence v2 证据包。工作流分三步：Debug 查看嵌套步骤、工具调用、LLM 元数据与首个因果失败；Prevent 在 CI 中按 preset 规则对错误轨迹退出非零；Share 生成脱敏、带哈希清单的离线产物。默认仅记录元数据，原始提示/输出需显式开启；无需账号、采集器或默认上传。要求 Node.js ≥20，MIT 许可，发布基线 6.31.52，为 18 个包的固定发布组。
+面向 TypeScript agent 开发者的本地调试工具：将 agent 运行记录为本地 JSONL 轨迹，生成可读的执行树（含工具调用、LLM 调用、模型与 token 元数据、时长与首个因果失败），并以确定性、不依赖模型提供方的规则在 CI 中校验轨迹（如必需工具与调用顺序），还能生成去重脱敏、带文件哈希的 Evidence v2 离线证据包供 PR/事件评审。默认仅元数据采集，无需账号或上传；框架接入依赖可选适配包；脱敏与 verify-safe 声明为尽力而为而非合规认证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ AgentInspect 将 TypeScript agent 运行记录保存为本地 JSONL，生成可�
 
 ## 能力要点
 
-- 本地 JSONL 轨迹，一条 trace 支撑调试、CI 阻断与离线分享
-- 确定性、无 provider 依赖的轨迹检查，同一 trace 与规则产生同一结果
-- 官方适配器覆盖 LangChain/LangGraph、AI SDK、OpenAI Agents JS
-- 默认元数据捕获与写入时脱敏，bundle verify 可离线核验文件哈希
+- 本地 JSONL 轨迹生成可读执行树与首个因果失败定位
+- 确定性轨迹检查在 CI 中拦截错误工具路径（退出码 0/1）
+- Evidence v2 离线证据包：脱敏、清单哈希离线校验
+- 18 包家族覆盖 LangChain/AI SDK/OpenAI Agents 适配与 Vitest/Jest 报告器
 
 ## 适用场景
 
-- 在 CI 中拦截工具调用顺序错误的 agent 回归
-- 离线查看某次 agent 运行的嵌套执行路径与首个失败点
-- 为 PR 或事故复盘附加脱敏且可哈希验证的证据包
+- 在 CI 中断言 agent 必须调用 retrieve_policy 且顺序正确
+- 本地排查 agent 多步运行中首次失败的因果链路
+- 为 PR 或事件评审附上脱敏且可哈希校验的运行证据
+- 对 demo-good/demo-regression 做回归轨迹检查
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `60f6f47a7a6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `13c8169ed029` · [字段定义](../../DATASET.md)*

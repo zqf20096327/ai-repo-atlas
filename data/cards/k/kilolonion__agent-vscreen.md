@@ -2,15 +2,15 @@
 
 ⭐ 315 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**给 AI agent 提供安卓后台虚拟屏，代操作应用不打扰主屏**
+**安卓手机后台虚拟屏：让手机/电脑/云端的 AI agent 操作应用**
 
-在 Android 手机上创建不可见的虚拟显示屏，供手机本机、电脑或云端的 AI agent 通过 CLI、MCP 或 HTTP 连接并操作应用（打开、点击、滑动、输入），主屏使用不受影响。悬浮小窗实时镜像执行过程，用户可随时接管或停止。权限模型按 agent 分配 token 与六行权限表，支付等高风险操作需生物识别/PIN 确认。手机端不运行任何 AI 模型。需 Android 11+ 且通过 Shizuku 或 root 授权。
+在安卓 11+ 手机上创建一块不可见的虚拟显示屏，AI agent 可在副屏上打开应用、点击、滑动、输入并逐步校验结果，主屏使用不受影响；悬浮窗实时镜像 AI 操作，长按即可随时接管或中止。手机侧不运行任何模型，通过 vscreen CLI、MCP 或 HTTP 接入外部 agent。权限基于 Shizuku（或兼容分支）或 Root，每个 agent 有独立 token 与 6 档权限表，支付等高风险操作需生物识别/PIN 确认。远程访问经内置 Tailscale/SSH，公共 MCP 为实验性并默认关闭。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 虚拟显示屏上的真实后台执行：打开应用、点击、滑动、输入并逐步校验
-- 模型无关：手机端不运行模型，任何支持 CLI/MCP/HTTP 的 agent 均可接入
-- 悬浮窗接管/停止、ask 提问、teach 录制、handoff 密码验证等人在环控制
-- 按 agent 的 token 与权限表，支持 Tailscale/SSH 私有远程与实验性公共 MCP
+- 隔离虚拟显示屏上的后台执行：打开应用、点击、滑动、输入并逐步校验
+- 悬浮窗实时镜像与长按 0.5 秒接管/停止的人工介入机制
+- 每 agent 独立 token 与 Look only/Steady/Easy/Full 权限分级，支付需生物识别/PIN 确认
+- 接入方式覆盖 vscreen CLI、MCP、HTTP，远程经 Tailscale（支持 Headscale）/SSH
 
 ## 适用场景
 
-- 让手机上的 agent 在后台屏操作应用，同时自己继续用主屏
-- 从电脑或云端通过 Tailscale/SSH 远程驱动手机应用
-- 为多个 Android agent（Minis、Eta、RikkaHub、Muse）统一提供操作通道
+- 让手机上的 agent 在后台屏上开应用跑任务，同时继续用主屏
+- 通过电脑或云端的 agent 远程操控手机应用
+- 为多 agent 场景分配独立的连接 token 与操作权限
+- 涉及支付或敏感操作时要求手机上人工确认
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 
 ## 证据(README 行号)
 
-> L9:  MCP
+> L11: **A background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.*
 > L17: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
 > L48: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4585c20456fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ad76dafe0850` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Codrihub/memora) · [官网](https://memora.codrihub.tech) · 组织维护
 
-**给 AI Agent 的自托管记忆库：Markdown 笔记经 MCP 读写**
+**AI agent 的自托管长期记忆库：markdown + MCP 读写**
 
-自托管的 Agent 记忆库：笔记为纯 Markdown 文件，存放于 git 管理的文件夹，Agent 通过 MCP（89 个工具）读写，用户通过 Web UI 浏览、编辑与治理。单个 Rust 二进制在同端口提供 HTTP API、MCP 端点与 Web UI，状态存于内嵌 SQLite。内置笔记 Agent Mnemo，使用用户自己的 OpenAI/Anthropic/OpenAI 兼容 API key，无网页、shell 或彻底删除权限；每个 Agent 可配独立密钥、范围与隐私规则。通过 npm、Docker 或原生安装脚本部署。
+自托管的 AI agent 记忆库：笔记以纯 markdown 文件存放在 git 支持的文件夹中，agent 通过 MCP 协议的 89 个工具读写，用户通过 Web UI 浏览、编辑和治理。单个 Rust 二进制在同一端口提供 HTTP API、MCP 端点、Web UI 和实时更新，状态存于内嵌 SQLite。内置笔记 agent Mnemo 可用用户自备的 API key 检索和整理笔记；支持每 agent 的 API key/OAuth、权限范围与隐私规则。通过 npm、Docker、原生安装脚本或源码部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史、看板等
-- 笔记为 Markdown + [[wikilinks]]，git 提交可 diff 与恢复
-- Mnemo 笔记 Agent 支持子 Agent 并行与工具/隐私白名单
-- 单进程单端口承载 API、MCP、UI 与 WebSocket
+- 89 个 MCP 工具覆盖笔记、搜索、图遍历、历史与导入导出
+- 笔记为带 frontmatter 与 wikilinks 的纯 markdown，git 版本历史可 diff 与恢复
+- 内置 notes agent Mnemo，支持子 agent 并行、图表预览与多语言
+- 每 agent 独立 API key/OAuth，带 scope、工具开关与隐私规则
 
 ## 适用场景
 
-- 为多个 AI Agent 提供长期记忆与共享知识库
-- 在浏览器中与自己的笔记对话并让 Agent 整理笔记
-- 让 Agent 与人工编辑并存，外部改动可审计与恢复
+- 给 Claude Code 等 MCP 客户端接入持久长期记忆
+- 在浏览器中浏览和治理 agent 产出的知识库
+- 团队用 markdown + Kanban 管理与 agent 协作的知识
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: Memora is a self-hosted memory vault for AI agents. Notes are plain markdown
 > L22: files in a git-backed folder. Agents read and write them over the Model Context
-> L52: - **MCP for agents.** 89 tools for notes, folders, search, tags, graph traversal,
+> L68: - **Mnemo, a built-in notes agent.** Chat with your notes in the browser or the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b14f69cfe9f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `401cd140ad77` · [字段定义](../../DATASET.md)*

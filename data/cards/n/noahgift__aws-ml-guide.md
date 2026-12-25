@@ -2,9 +2,9 @@
 
 ⭐ 123 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/aws-ml-guide) · [官网](https://noahgift.github.io/aws-ml-guide/) · 个人维护
 
-**AWS 机器学习专业认证考试的配套学习指南**
+**AWS 机器学习专业认证视频课程的 Jupyter/Colab 配套学习材料**
 
-AWS Certified Machine Learning-Specialty (ML-S) 视频课程（Pearson 出版）的配套交互式 Jupyter/Colab 学习书。仓库作为认证学习指南，附带作者 Noah Gift 的后续学习路径（Coursera MLOps 课程、云专业化专项）及系列书籍、视频课程与在线课程清单，面向备考 AWS 机器学习认证的学习者。仓库以资源导航与推荐准备内容为主，未提供产品安装命令或部署说明。
+这是 Noah Gift 的 AWS Certified Machine Learning-Specialty (Pearson, 2019) 视频课程的配套交互式 Jupyter/Colab 书籍仓库。README 本身以推广性内容为主：列出作者的其他书籍（Python MLOps Cookbook、Practical MLOps 等）、视频课程清单（Pearson 系列）、Coursera/Udacity/DataCamp 课程入口，以及 Pragmatic AI Labs 邮件列表订阅链接。仓库面向备考 AWS ML-S 认证的学习者。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ AWS Certified Machine Learning-Specialty (ML-S) 视频课程（Pearson 出版）
 
 ## 能力要点
 
-- 提供 AWS ML-S 认证考试的 Jupyter/Colab 交互式配套书
-- 列出 Coursera MLOps 课程等后续学习路径
-- 收录作者系列书籍与视频课程清单
-- 关联 Pragmatic AI Labs 邮件列表与订阅资源
+- 与 AWS ML-S 认证视频课程配套的 Jupyter/Colab 交互书籍
+- 提供作者系列课程与书籍的延伸学习路径（MLOps、云数据工程等）
+- Colab 作为运行入口
 
 ## 适用场景
 
-- 备考 AWS Certified Machine Learning-Specialty 认证考试
-- 在 Jupyter/Colab 环境中跟学机器学习课程
-- 规划 MLOps 与云计算方向的后续学习路径
+- 备考 AWS Certified Machine Learning-Specialty 认证
+- 按课程配套代码在 Colab 中动手练习
+- 规划 MLOps 与云机器学习工程的后续学习路径
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `65ab030fc350` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f1b45569be34` · [字段定义](../../DATASET.md)*

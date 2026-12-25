@@ -2,9 +2,9 @@
 
 ⭐ 53 · Nix · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/ALH477/Oligarchy) · 个人维护
 
-**个人维护的一体化 NixOS 桌面平台：实时音频/开发/游戏/本地 AI**
+**作者自用的可复现 NixOS 计算平台，集成实时音频、开发、游戏与本地 AI**
 
-作者 ALH477 以 Nix flake 形式构建的可复现 NixOS 发行版，目标硬件为 Framework 16/13 等 AMD 7040 平台，含 Nvidia Optimus 支持。功能覆盖实时 DSP 协处理器（QEMU/KVM 虚拟机 + NetJack2，宣称 0.38–2.66ms 延迟）、四台专用 VM、多桌面（Hyprland/Plasma 6/IceWM/LeftWM）、本地 Ollama AI 栈（ROCm/CUDA/CPU）、本地 TTS 语音（Coqui XTTS-v2/Piper）、只读 MCP agent 接口与 P2P Nix substituter。README 主体为讽刺文体，实际细节指向 docs/architecture.md。
+由作者 ALH477 开发并作为日常操作系统的可复现 NixOS 配置，从个人学习 Nix 的实验演化为集成环境，覆盖实时音频（QEMU/KVM DSP 虚拟机 + NetJack2）、开发沙箱、游戏、虚拟化（DSP/Coding/Kali/OpenWRT 四个 VM）、本地 AI（Ollama 配 ROCm/CUDA/CPU，含 ai-stack CLI）与实验性分发计算（DCF）。基于 pinned flakes 构建，提供五套按硬件划分的 nixos-rebuild 配置；README 为讽刺风格，实用说明在 docs/architecture.md。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 单一 flake 产出多目标配置（AMD 7040 Framework 16/13 等）
-- DSP 协处理器以 QEMU/KVM 虚拟机隔离运行，经 NetJack2 接入宿主
-- 内置 Ollama AI 栈（ROCm/CUDA/CPU），附 ai-stack CLI 与预设
-- 68,372 行代码跨 278 文件（35k Nix / 24k Rust / 4k Shell / 3k Kotlin）
+- 单 flake 提供五套按硅片划分的 nixos-rebuild 配置
+- 本地 AI 栈：Ollama + ROCm/CUDA/CPU，附 ai-stack CLI 与预设
+- DSP 虚拟机（QEMU/KVM + NetJack2）与本地 TTS/语音克隆（XTTS-v2、Piper）
+- 分层沙箱插件运行时（wasm/native+lua/microVM）与 P2P Nix substituter
 
 ## 适用场景
 
-- 在 Framework 笔记本上获得可复现的开发/游戏/实时音频一体化环境
-- 低延迟音频制作场景下将 DSP 隔离到专用虚拟机
-- 本地运行 Ollama 模型并配合语音助手使用
+- 在 NixOS 上搭建实时音频工作站（低延迟 DSP 虚拟机）
+- 一套 flake 管理日常系统、开发沙箱、游戏与虚拟机
+- 本地运行 Ollama 模型并与语音助手/工具集成
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`语音合成` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L103: |Host OS|Oligarchy NixOS (CachyOS/Zen/XanMod/BORE kernel, Hyprland primary, Plasma 6 optional)|
+> L14: Oligarchy NixOS isn’t some boring distro hack.
+> L107: |Personas|studio / gaming / dev / battery / minimal — one switch re-arms kernel, DSP, AI tier, audio quantum & pow
 > L116: |AI Stack|Ollama + ROCm / CUDA / CPU (whichever silicon you conscript), `ai-stack` CLI, presets|
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `4e19e12d50a2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e23d89c64d73` · [字段定义](../../DATASET.md)*

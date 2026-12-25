@@ -2,17 +2,17 @@
 
 ⭐ 59 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeeekh35k/sms) · [官网](https://zeeekh35k.github.io/sms/) · 个人维护
 
-**面向开发者的 SMS CSV 解析 CLI：提取 OTP、垃圾短信评分**
+**Zig 从零编写的无头浏览器，面向自动化场景**
 
-以 Python CLI 形式提供的短信工具包：读取短信收件箱 CSV 导出，完成三类处理——OTP/验证码提取、基于关键词规则的垃圾短信评分、根据 CSV 生成转发规则。通过 git clone 仓库后 pip 安装依赖、python -m sms scan 运行，处理在 CSV 数据上进行，README 说明无需手机设备。README 标注仅供教育/信息用途。
+README 主体介绍 Lightpanda：一个用 Zig 从零编写、非 Chromium 分支的无头浏览器，宣称与 ES/CDP 兼容以复用现有自动化脚本，面向 AI 与大规模自动化场景。提供 git clone 加 python 模块的快速启动方式，运行在用户本机，采用 MIT 许可，通过 Telegram 群组提供免费 beta 渠道。注意：仓库描述与主题标签为 SMS/OTP 工具，与 README 内容不一致，编目以 README 正文为准。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 从 CSV 短信导出中提取 OTP/验证码
-- 基于关键词规则的垃圾短信评分
-- 根据 CSV 生成短信转发规则
-- 提供 CLI 命令 python -m sms scan 运行
+- 从零编写于 Zig，非 Chromium 分支的无头浏览器
+- ES/CDP 兼容，可对接现有自动化脚本
+- 提供 git clone 后以 python 模块方式运行
+- 通过 Telegram 群组提供免费 beta
 
 ## 适用场景
 
-- 从短信备份 CSV 里批量提取验证码
-- 对短信导出做关键词规则的垃圾短信标记
-- 根据 CSV 数据生成转发规则
+- 用现有 CDP 自动化脚本驱动无头浏览器
+- 在本机自托管运行无头浏览任务
 
 ## 场景标签
 
- · 领域:开发者工具/消息处理
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  SMS toolkit: parse messages, extract OTP codes, score spam and generate forward rules from a CSV inbox.
-> L13: - OTP/verification-code extraction
-> L14: - Spam score with keyword rules
+> L7: **Headless browser written from scratch in Zig — not a Chromium fork**
+> L22: - ES / CDP compatible for existing automation scripts
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `796a227dd91d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `2c543ff40cbc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 71 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aunysillyme/model-orchestrator) · [官网](https://model-orchestrator.aunysillyme.dev) · 个人维护
 
-**为 AI 编码代理安装模型路由规则，把常规任务分给更便宜模型**
+**为 AI 编码 agent 配置模型路由：常规任务分流到更低成本模型**
 
-一个以 npm/npx 分发的安装器：在项目中写入路由规则、8 个子代理、hooks 与一个 CLI runner，让用户已有的编码代理按任务类型（批量工作、阅读、规划、审查、验证）选择不同强度与成本的模型。它位于请求层之上，由代理读取规则自行选择通道；与请求级代理/网关可组合使用。支持 Claude Code、Codex、Antigravity CLI、Grok、Hermes 等宿主，安装有交互确认、备份、--dry-run 预览与卸载保留备份等机制。
+一个 npm 安装器，向已有编码 agent 的项目写入路由规则、8 个子代理、hooks 和 lane runner，使主 agent 按任务类型（批量工作、阅读、审查、规划等）把工作分配到不同模型层级。支持 Level 1（单客户端）与 Level 2（多客户端协调），提供安装验证、回滚备份、--dry-run 预览、本地路由指标与配额耗尽时切换 lane。包本身位于请求层之上，实际 API 调用仍由 agent 或底层代理完成。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 安装路由规则、8 个子代理与 hooks，按任务分派不同模型层级
-- lane runner 记录每次运行所用模型/effort，支持验证命令失败退出（exit 24）与配额后切换通道
-- 交互式安装器自动检测已有 AI 工具，写入前有确认、时间戳备份与 --dry-run 预览
-- 本地路由指标统计；MANIFEST.json 存储模型分配供 aunx route 读取
+- 路由规则决策树：按任务类型分配轻量模型或强推理模型
+- 8 个子代理与 Claude Code hooks 的项目级安装
+- lane runner 记录每次运行的模型/成本并提供退出码校验
+- 交互式安装器带 --dry-run 预览与时间戳备份回滚
 
 ## 适用场景
 
-- 让编码代理把机械性批量任务交给低成本模型，难题留给强推理模型
-- 多个 AI CLI 并存时统一任务委派与结果核验流程
-- 某模型达到配额时自动切换到另一计费池的可用通道
+- 让常规编码任务路由到低成本模型，困难任务用更强模型
+- 在 Claude Code、Codex 等多个 CLI 之间协调任务委派
+- 用现有订阅内的模型搭建多 agent 分工流程
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Model router for AI coding agents: routes routine work to cheaper models with routing rules, 8 subagents, hooks an
-> L100: An HTTP proxy or gateway such as LiteLLM, Portkey, OpenRouter or claude-code-router swaps the model per request un
-> L119: The installer detects your AI tools, shows the proposed setup and asks **Write these files?** with `[Y/n/e]`. Conf
+> L59: The package sits **above the request layer**: your agent reads the rules and picks the lane. Request-level proxies 
+> L111: An HTTP proxy or gateway such as LiteLLM, Portkey, OpenRouter or claude-code-router swaps the model per request un
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5f8f2487077c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `efafbbeb3f1c` · [字段定义](../../DATASET.md)*

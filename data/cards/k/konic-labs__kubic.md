@@ -2,9 +2,9 @@
 
 ⭐ 34 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/konic-labs/kubic) · [官网](https://konic.io) · 组织维护
 
-**面向团队/企业的终端 AI 编程代理，可控可撤销**
+**面向团队与企业的终端编程 Agent CLI**
 
-Konic 开源的终端编码代理（TUI，Node 22.19+）：用户自选模型（Anthropic/OpenAI/Google/Bedrock/OpenRouter 或自定义端点）执行编码任务，所有文件改动记录在可审查、可 /undo 的日志中（不依赖 git），危险操作前需经 TUI 或 broker 审批，支持会话分支（/tree）与可选 Seatbelt/bubblewrap bash 沙箱。团队功能包括托管策略、审计账本、消费上限与 OIDC。MIT 许可，npm 全局安装。
+Kubic 是 Konic Labs 开源的编程 Agent，在终端或编辑器（通过 Agent Client Protocol 接入 Zed 等）中运行，可选用多家模型提供商。每次文件变更记录在 journal 中，可用 /undo 回滚（不依赖 git）；风险操作需先经用户批准，bash 可选 Seatbelt/bubblewrap 沙箱隔离；会话可持久化并从任意提示分叉。面向团队额外提供托管策略、审计台账、支出上限与 OIDC。需 Node 22.19+，通过 npm 全局安装，MIT 许可，底层运行在 Pi agent harness 上。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Konic 开源的终端编码代理（TUI，Node 22.19+）：用户自选模型（
 
 ## 能力要点
 
-- 任意模型接入：Anthropic/OpenAI/Google/Bedrock/OpenRouter/自定义端点
-- 每次改动入日志，/undo 可撤销（有无 git 均可）
-- 危险操作审批 + 可选 Seatbelt/bubblewrap bash 沙箱
-- 团队功能：托管策略、审计账本、消费上限、OIDC
+- 每次变更记录 journal，/undo 无需 git 即可回滚
+- 风险操作先批准，bash 可选 Seatbelt/bubblewrap 沙箱
+- 支持多家模型提供商或自建 endpoint
+- 团队功能：托管策略、审计台账、支出上限、OIDC
 
 ## 适用场景
 
-- 在终端用自选模型让 AI 代理完成编码任务并审查/撤销改动
-- 企业为团队统一管理 AI 编程代理的策略与开销
-- 在无 git 的项目中回退 AI 产生的文件改动
+- 在终端里让 Agent 读取、编辑代码并运行测试
+- 通过 ACP 把 Kubic 接入 Zed 等编辑器作为 Agent
+- 企业团队需要对 Agent 操作做审计与支出管控
+- 误改后用 /undo 恢复任意一轮变更
 
 ## 场景标签
 
@@ -37,8 +38,9 @@ Konic 开源的终端编码代理（TUI，Node 22.19+）：用户自选模型（
 
 ## 证据(README 行号)
 
-> L5: **Kubic is Konic's open-source coding agent.** It runs in your terminal with the
-> L18:  Anthropic, OpenAI, Google, Bedrock, OpenRouter or your own endpoint.
+> L5: **Kubic is Konic's open-source coding agent.** It runs in your terminal, or as the
+> L6: agent of your editor, with the model you choose. It records every file change in a
+> L52: npm install -g kubic
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c012f73a390f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3f988ff11304` · [字段定义](../../DATASET.md)*

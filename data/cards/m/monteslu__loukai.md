@@ -2,15 +2,15 @@
 
 ⭐ 50 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/monteslu/loukai) · 个人维护
 
-**本地运行的开源卡拉OK软件：播放并制作分轨卡拉OK文件**
+**本地运行的卡拉OK软件：用 AI 分离音轨并转录歌词创建卡拉OK文件**
 
-基于 Electron/React 的跨平台桌面卡拉OK应用（Linux/Windows/macOS），播放与制作基于 NI Stems（MPEG-4 多轨音频）的卡拉OK文件，兼容 Traktor、Mixxx 等 DJ 软件。内置 Creator 功能用 Demucs 做音轨分离、Whisper 转写歌词、CREPE 检测调性，此功能需 WebGPU 真实 GPU、无 CPU 回退。另含实时音高修正、Web 远控与手机点歌、手柄操控、可视化与 CDG 旧格式支持。AGPL v3 许可，可通过 npx 或源码构建安装。
+基于 Electron 的桌面卡拉OK软件，本地运行，播放和创建基于 M4A Stems（NI Stems 标准）的卡拉OK文件。内置 Creator 处理本地音频：用 Demucs 做人声/伴奏分离、Whisper 转录歌词、CREPE 检测调性，打包为 .stem.mp4。播放支持逐轨音量控制、双输出路由、实时修音、游戏手柄操作、Web 管理端远程点歌。跨平台打包为 AppImage/Flatpak/NSIS/DMG。许可证为 AGPL-3.0。限制：歌曲创建需要支持 WebGPU 的 GPU，无 CPU 回退。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Demucs 音轨分离 + Whisper 歌词转写 + CREPE 调性检测，打包为 .stem.mp4
-- 基于 NI Stems 开放格式，兼容 Traktor/Mixxx 等 DJ 软件
-- Web 远程管理与手机扫码点歌（Socket.IO/WebRTC）
-- 跨平台桌面应用（Linux/Windows/macOS，x64 与 ARM64）
+- Creator 流程：Demucs 分离音轨 + Whisper 转录歌词 + CREPE 检测调性，输出 .stem.mp4
+- 基于 NI Stems 开放格式，兼容 Traktor、Mixxx 等 DJ 软件
+- 逐轨实时控制、PA/IEM 双输出路由与实时 Auto-Tune 修音
+- Web 管理端支持远程点歌、审批与 Socket.IO 多设备同步
 
 ## 适用场景
 
-- 在家用电脑上办卡拉OK 并用手机点歌
-- 把自己的音乐做成带逐字歌词的分轨卡拉OK文件
-- KJ 场景下管理队列、双输出（PA+返听）与请求审批
+- 用自己的音乐本地创建和播放卡拉OK曲库
+- 现场演出时给歌手监听轨与人声修音
+- 通过网络让宾客扫码点歌并管理队列
 
 ## 场景标签
 
- · 领域:音频/娱乐软件
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L24: - **Create Your Own**: Built-in Creator processes your audio files into stem-separated karaoke with AI-transcribed 
-> L261:  - Separate audio into stems using Demucs (AI stem separation)
-> L262:  - Transcribe lyrics using Whisper (AI speech recognition)
+> L14: Loukai is a free, open source karaoke software that runs locally on your computer to **play** and **create** karaok
+> L26: - **Create Your Own**: Built-in Creator processes your audio files into stem-separated karaoke with AI-transcribed 
+> L264:  - Separate audio into stems using Demucs (AI stem separation)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `fdbd10838110` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `216abc721f2e` · [字段定义](../../DATASET.md)*

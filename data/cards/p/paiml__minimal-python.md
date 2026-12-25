@@ -2,9 +2,9 @@
 
 ⭐ 73 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/paiml/minimal-python) · [官网](https://www.coursera.org/learn/ai-debugging?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=minimal-python) · 组织维护
 
-**《minimal Python》书籍的公开配套源码，供读者练习**
+**Minimal Python 图书配套源码：Python 入门到数据/AI 工程教程**
 
-Pragmatic AI Labs 出版的《minimal Python》一书的公开源码仓库，按章节组织内容：Python 命令执行、数据存储、函数创建与测试、用 Click 构建命令行工具、Flask 构建Web 应用、Pandas 数据科学、sklearn 预测等。多数章节提供 Colab Notebook，面向书籍读者与 Python 初学者，需购买书籍配套阅读；仓库标注为 paiml-read-only。
+书籍《minimal Python》的公开源码仓库，按章节组织示例代码：Python 命令执行、数据存储、函数与测试、Click 命令行工具、Flask Web 应用、Pandas 数据科学、sklearn 预测等，多个章节提供 Colab Notebook 形式；并附求职作品集项目构建与面试案例（贪心算法、旅行商问题、Big O 等）。面向购买该书的读者及 Python 初学者，主题标签标注为 paiml-read-only 只读仓库。
 
 ## 筛选速览
 
@@ -20,13 +20,13 @@ Pragmatic AI Labs 出版的《minimal Python》一书的公开源码仓库，按
 
 ## 能力要点
 
-- 按章节组织的源码，覆盖测试、Click、Flask、Pandas、sklearn
-- 章节 1/3 等提供 Colab Notebook 形式
-- 含面试题解析与技术求职作品集章节
+- 10 章示例代码覆盖 Python 基础到 Flask/sklearn 应用
+- 多章节提供 Colab Notebook 可在线运行
+- 附求职作品集项目与面试题案例章节
 
 ## 适用场景
 
-- 配合书籍边读边跑 Colab Notebook 练习
+- 跟随图书章节在 Colab 中练习 Python 编程
 - 学习用 Click 和 Flask 构建命令行与 Web 工具
 - 准备技术面试中的算法与 Big O 题目
 
@@ -36,9 +36,8 @@ Pragmatic AI Labs 出版的《minimal Python》一书的公开源码仓库，按
 
 ## 证据(README 行号)
 
-> L17: # minimal-python
-> L18: Public Source code for book minimal Python
-> L25: * Chapter 1: Learn to execute commands in Python- Colab Notebooks
+> L2: Public Source code for book minimal Python
+> L8: * Introduction
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `b39fd5543ab7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8a9d13641489` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 组织维护
 
-**面向自学者从 Python 入门到落地 AI 自动化的实战课程**
+**从零基础 Python 到落地 AI 自动化的自学课程（134 个笔记本）**
 
-以 134 个可运行 Jupyter notebook、20 个模块、300+ 练习与 389 个课堂检查点组织的 Python 到 AI 工程课程，覆盖基础语法、数据科学、机器学习、PyTorch 深度学习、AI 工程（LLM/RAG/Agent/MCP）、部署与毕业项目。所有 notebook 标注 100% 离线运行——内置 MockLLM 与离线替代库，无需 API key；提供约 129 小时完整路径与约 26.5 小时快速路径，可经 Google Colab 或本地 Jupyter 运行，另附 HSBI 授课用讲义幻灯片。
+一套覆盖 Python 基础、数据科学、机器学习、深度学习、AI 工程与 Agent/MCP 的 20 模块自学或课堂教学课程，包含 134 个可运行笔记本、300+ 练习与 394 个课内检查点，全部经内核执行验证。核心机制是每个笔记本 100% 离线运行：通过内置 MockLLM 与替代库，使 LLM/RAG/Agent 课程无需 API key 或付费服务。可通过 Google Colab 一键运行或本地 Jupyter（Python 3.11+）安装，另附两套带 LaTeX 演讲备注的课件 PDF 与快车道（约 26.5 小时）路径。面向自学者与商科课堂教学者。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 134 个 notebook、389 个检查点全部经内核验证可离线运行
-- 内置 MockLLM，LLM/RAG/Agent 课程无需 API key
-- 提供完整与快速两条学习路径及课程讲义幻灯片
-- 覆盖 Agent 工具、MCP 与多智能体系统等模块
+- 134 个可运行笔记本、20 模块、300+ 练习、394 个内核验证检查点
+- 全部笔记本 100% 离线运行，内置 MockLLM，无需 API key
+- Colab 一键运行或本地 venv + pip + Jupyter Lab 两种路径
+- 附两套带演讲备注的课件 PDF（AI 辅助编码、LLM/RAG/Agent）
 
 ## 适用场景
 
-- 我想从零自学 Python 直到能构建并部署 AI 自动化项目
-- 我是老师，想用现成的检查点与讲义开展一学期的 AI 课程
-- 我想用离线环境学习 LLM、RAG 与 Agent 的原理和实现
+- 想从零开始系统学习 Python 并最终构建 AI 自动化项目
+- 需要在无 API key、无付费服务的离线环境下学习 LLM/RAG/Agent
+- 把课程作为一学期的课堂教学材料（快车道适配 12 讲×180 分钟）
+- 学习 PyTorch 深度学习、RAG、Agent harness 与复合 AI 评估
 
 ## 场景标签
 
@@ -38,8 +39,9 @@
 ## 证据(README 行号)
 
 > L4:  From your first line of Python to shipping a real AI-driven automation —
-> L16:  134 runnable notebooks · 20 modules · 300+ end-of-lesson exercises · 389 in-lesson checkpoints · 100% offline
-> L30: These are the lecture decks for **AI-Driven Automation** (Bielefeld School of Business, HSBI). Each deck has a PDF 
+> L5:  a hands-on curriculum (self-paced or instructor-led) across Python fluency, business data science,
+> L16:  134 runnable notebooks · 20 modules · 300+ end-of-lesson exercises · 394 in-lesson checkpoints · 100% offline
+> L70: - **🔌 100% offline, end to end.** Every notebook — including the LLM, RAG, agent, and scraping lessons — runs with 
 
 ## 星数曲线
 
@@ -55,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `30a133489c68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c924b96faa78` · [字段定义](../../DATASET.md)*

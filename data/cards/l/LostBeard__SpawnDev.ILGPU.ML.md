@@ -2,9 +2,9 @@
 
 ⭐ 28 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
 
-**.NET 跨后端神经网络推理与训练引擎**
+**供 .NET/Blazor 开发者使用的多后端神经网络推理与训练引擎**
 
-面向 .NET 开发者的推理与训练库：全部计算层以 C# kernel 编写，经 SpawnDev.ILGPU 编译为 WebGPU、WebGL、Wasm、CUDA、OpenCL 或 SIMD CPU 代码，同一套代码与模型可在浏览器（Blazor WebAssembly）与桌面运行。自动识别 ONNX、TFLite、GGUF、SafeTensors、TF GraphDef、PyTorch、Core ML 七种格式并统一为图 IR，提供 200+ ONNX 算子与图优化器，覆盖图像/视频/3D 生成、GGUF LLM、语音与 LoRA 训练。通过 NuGet 安装，要求 .NET 10。
+基于 SpawnDev.ILGPU 的 .NET 推理与训练引擎：C# 编写的内核经 ILGPU 编译为 WGSL、GLSL、PTX、OpenCL C、WebAssembly 或 SIMD CPU 代码，在浏览器（Blazor WebAssembly）与桌面运行，无需 ONNX Runtime 或原生推理二进制。自动识别 ONNX、TFLite、GGUF、SafeTensors、PyTorch 等 7 种模型格式并统一为图 IR，支持 200+ ONNX 算子、图优化器、GGUF LLM 推理、Whisper 语音转写、LoRA 微调。要求 .NET 10，通过 NuGet 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一套 C# kernel 编译到 WebGPU/WebGL/Wasm/CUDA/OpenCL/CPU 六种后端
-- 七种模型格式自动检测并统一为同一图 IR
-- 支持 GGUF LLM 推理、Whisper 语音识别、TTS 与图像/视频/3D 生成
-- 支持在设备上进行 GGUF 模型的 LoRA 微调（PEFT 格式适配器）
+- 一份 C# 代码库编译到 WebGPU、WebGL、Wasm、CUDA、OpenCL、CPU 六种后端
+- 7 种模型格式自动检测并统一为图 IR，含 200+ ONNX 算子与图优化器
+- GGUF LLM 推理（KV-cache、量化）与 LoRA 微调，适配 PEFT 格式
+- 提供模型检查器、算子兼容性报告与 Ollama 兼容 GGUF 服务器示例
 
 ## 适用场景
 
-- 在 Blazor WebAssembly 应用里让模型完全在用户设备上运行
-- 在 Windows/Linux/macOS 桌面上用 CUDA 或 OpenCL 跑模型推理
-- 用一套 .NET 代码加载 ONNX/GGUF/SafeTensors 等多来源模型
-- 在浏览器页签内做小网络的训练与 LoRA 微调
+- 在浏览器端离线运行图像/视频生成、语音与 LLM 推理
+- 在 .NET 桌面应用中接入 ONNX/GGUF 模型并跨 GPU 后端运行
+- 在设备上对 GGUF 语言模型做 LoRA 微调
+- 对模型文件做架构检查与算子兼容性评估
 
 ## 场景标签
 
-`推理引擎` `微调` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` `微调` `语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L23: SpawnDev.ILGPU.ML is an inference and training engine for .NET whose every layer, from matrix multiply to a 5.6B-pa
-> L33: - **Seven model formats, auto-detected.** ONNX, TFLite, GGUF, SafeTensors, TensorFlow GraphDef, PyTorch checkpoints
-> L60: ## Install
+> L32: - **One codebase, six backends.** WebGPU, WebGL, WebAssembly, CUDA, OpenCL and CPU (the Velocity SIMD backend by de
+> L63: dotnet add package SpawnDev.ILGPU.ML
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d107bb297af9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bcad141a4bf4` · [字段定义](../../DATASET.md)*

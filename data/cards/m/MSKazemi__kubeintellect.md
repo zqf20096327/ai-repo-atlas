@@ -2,15 +2,15 @@
 
 ⭐ 42 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MSKazemi/kubeintellect) · [官网](https://kubeintellect.com) · 个人维护
 
-**面向 Kubernetes 运维人员的自然语言 AI SRE 排障助手**
+**Kubernetes 的对话式 AI SRE：诊断根因并经审批执行修复**
 
-一个以 LLM 编排多 agent 的 Kubernetes 运维框架：用自然语言提问后，系统分发到 pod、metrics、logs、events 等子 agent，实时查询 kubectl、Prometheus（PromQL）与 Loki（LogQL），关联证据给出根因解释；scale/restart/delete 等变更操作须人工审批并通过 RBAC（admin/operator/readonly）门控。需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+，支持 Docker、PyPI、Snap 安装；v4 为当前版本，v1–v3 为历史架构。
+KubeIntellect 是开源的 LLM 编排多代理框架，定位为 Kubernetes 运维（SRE）助手：以自然语言提问，分发到 pod、指标、日志、事件子代理，实时查询 kubectl、Prometheus（PromQL）与 Loki（LogQL），关联证据后给出根因解释。任何变更操作（scale/restart/delete）暂停等待明确的人工审批，并有 RBAC（admin/operator/readonly）控制。需 OpenAI 或 Azure OpenAI API key 与 Python 3.12+。仓库含 v1–v4 四代实现，v4 为当前支持版本；作者自述社区尚小，仅列出一名实际采用者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多 agent 协调器实时关联 kubectl 状态、Prometheus 指标与 Loki 日志
-- 所有变更操作（scale/restart/delete）暂停等待人工审批，带 RBAC 门控
-- 提供 kq CLI 客户端与 API server，可自托管
-- init 向导可部署故障 pod 场景供练习 RCA
+- 只读查询立即执行，变更操作需人工审批并受 RBAC 限制
+- 协调器分发到 pod/metrics/logs/events 子代理，关联 kubectl、Prometheus、Loki 证据
+- 提供 Docker 镜像（GHCR 与 Docker Hub，含 sigstore 签名证明与 SBOM）、PyPI 包与 `kq` CLI 客户端
+- 仓库包含 v1–v4 四代架构，v1 为论文所述架构，v4 为当前支持版本
 
 ## 适用场景
 
-- 事故响应：关联事件、日志与指标给出根因解释
-- 对话式探索集群状态、重启计数与 PromQL/LogQL 结果
-- 在审批门控下执行 scale/restart/delete 等运维操作
-- 部署故障场景练习排障诊断
+- 事故响应：用自然语言询问 pod 崩溃原因并得到根因分析
+- 对话式探查集群状态、重启次数、资源压力与 PromQL/LogQL 结果
+- 带审批门的扩缩容、重启、删除等受控运维操作
+- 通过 init 向导部署故障 pod 场景做学习练习
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: KubeIntellect is an open-source, LLM-orchestrated multi-agent framework — **the human-governed AI SRE for Kubernete
-> L45: - **It is for** platform engineers, DevOps engineers, SREs, and Kubernetes operators who want to troubleshoot and m
-> L172: - **Incident response** — "why is this pod crashlooping?" correlates events, logs, and metrics into a root-cause a
+> L44: - **KubeIntellect is an open-source framework for conversational, natural-language Kubernetes operations** — root-c
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc70a7982e41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `29f780f30022` · [字段定义](../../DATASET.md)*

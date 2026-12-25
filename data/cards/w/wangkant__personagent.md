@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wangkant/personagent) · 个人维护 · 中文 README
 
-**多平台拟人聊天 agent：自主人格、记忆与发言判断**
+**多平台聊天平台上扮演人格化角色的 AI 聊天代理**
 
-personagent 是运行在用户自己电脑上的拟人化聊天 agent：可接入 QQ、微信、Telegram、Discord 等 22 个聊天平台及本地窗口与编码助手；提供 7 个预设人格、Tavern 角色卡导入、按聊天的记忆（摘要/事件/事实）、从群聊纠正中学习并记录可回滚的变更；由模型判断是否发言， nighttime 安静；支持任何 OpenAI 兼容模型与网页搜索、MCP 工具；一行脚本安装，自带 Python，支持 Docker 与服务器部署。敏感信息（密码/卡号/身份证号）不保存为笔记。
+将一个 AI 角色接入 Telegram、Discord、Slack、微信、QQ 等聊天平台，或在本机单独对话；角色以短消息形式回复，记住交谈对象的信息（可查看、更正、删除记忆），并自行判断是否发言、群聊中不发言时显示原因。内置七个角色，也支持一句话描述或导入角色卡。本机运行，模型服务由用户自选，数据存于本地文件夹；提供一行命令安装脚本，另有部署指南覆盖服务器、NAS 与 Docker。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ personagent 是运行在用户自己电脑上的拟人化聊天 agent：可接�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@ personagent 是运行在用户自己电脑上的拟人化聊天 agent：可接�
 
 ## 能力要点
 
-- 22 个聊天平台一个页面接入，扫码或粘贴配置
-- 每个聊天的独立记忆（摘要、事件、人物事实），Activity 视图可遗忘/恢复
-- 从群聊纠正中学习，变更全部留档可回滚
-- 支持 OpenAI 兼容模型与 MCP 工具、网页搜索
+- 群聊中自行判断是否发言，并显示只有用户可见的不发言原因
+- 跨对话的对象记忆，可读、可更正、可删除
+- 内置七个角色，支持一句话描述或导入角色卡
+- 支持约二十余个聊天平台连接（扫码、bot 凭据或 webhook 方式）
 
 ## 适用场景
 
-- 让有人格的 bot 在群聊/私聊中代我聊天
-- 在 Claude Code/Codex 编码时与同一角色对话
-- 用本地 Ollama 模型零 key 试用
+- 在微信/QQ/Twitter 等群聊里放入一个有性格的 AI 角色
+- 让 AI 角色记住朋友告知的信息并在对话中使用
+- 在本机用本地模型（Ollama/LM Studio）离线运行聊天角色
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3:  An agent that behaves like a person, on every platform you use. It has a character of its own, remembers, learns fr
-> L12: personagent runs on your own computer and keeps everything it stores there. It works wherever you do: in group chat
+> L12: personagent brings an AI character into your chats: on Telegram, Discord, Slack, WeChat, QQ and many other platform
+> L14: It is free and runs on your own computer, with a language model you choose; some of these are free as well. The cha
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `2ad6afd27507` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `25b3d75aef5a` · [字段定义](../../DATASET.md)*

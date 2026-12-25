@@ -2,9 +2,9 @@
 
 ⭐ 2,585 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jnMetaCode/agency-orchestrator) · [官网](https://ao.aiolaola.com) · 个人维护 · 中文 README
 
-**一句话组建多 AI 角色协作的工作流编排器，交付完整方案**
+**一句话组建多 AI 角色团队并交付完整方案的个人编排工具**
 
-Agency Orchestrator 是一个多智能体工作流编排工具：用户输入一句话，AI 从 276 个中文角色库中自动组队，按 YAML 定义的 DAG 并行执行任务并输出方案，支持验收标准、失败重试、断点续跑与意见返工。提供网页 Studio（图形界面拖拽画布）、Electron 桌面客户端、CLI 与 Docker 部署四种形态。支持 20+ 家 API 与 10 种免 key 方式（复用已登录的编码 CLI 或本地 Ollama），可一键安全切换系统 Claude Code 的服务商配置。中文角色 276 个、英文 191 个，另有韩/俄/葡等语言包。
+以 npm CLI、Web Studio（`ao web`）与 Electron 桌面客户端三种形态提供的多智能体编排工具：输入一句话后自动拆解任务、从 276 个中文（另有英/韩/俄等角色库）角色中组队，按 YAML 定义构建 DAG 并行执行，产物落盘到 `ao-output/`，支持 `--resume` 复跑与分享报告页。接入 20+ 家 API 与 9 个已登录编码 CLI，提供 10 种免 key 运行方式；内置验收标准核验、老板签字闸门、钉钉/飞书/企微 webhook 推送与 Docker/NAS 部署镜像。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Agency Orchestrator 是一个多智能体工作流编排工具：用户输入一
 
 ## 能力要点
 
-- 一句话自动从角色库组队，按 DAG 并行执行工作流
-- 20+ API 供应商与 10 种免 key 运行方式（复用已登录 CLI/本地 Ollama）
-- 系统 Claude Code 服务商安全切换与一键修复，写前自动备份
-- 产物可复跑（--resume）、可带意见返工（--feedback）、可生成自包含分享页
+- 一句话自动组队：从 276 个专业角色中匹配并按 DAG 并行执行
+- 10 种免 key 方式：复用已登录的 9 个编码 CLI 加本地 Ollama
+- 20+ 家 API 与任意 OpenAI 兼容接口，支持自定义 base_url
+- Web Studio 可视化画布、文生图/文生视频流水线与可分享报告页
 
 ## 适用场景
 
-- 一句话生成创业可行性分析、商业计划书、定价策略等多视角方案
-- 零代码拖拽节点搭建并运行多角色工作流
-- 方案定稿后交给编码 Agent 落地成脚手架代码
-- 跑完自动推送结果到钉钉/飞书/企业微信群
+- 一句话生成创业可行性分析、商业计划书或技术选型报告
+- 复用 Claude Max/Copilot 等已有订阅免 key 跑多智能体工作流
+- 方案到代码流水线：需求评审后直接落盘项目脚手架
+- 跑完自动把结果推送到钉钉/飞书/企业微信群定时交活
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `代码生成` `图像生成` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L93: **不用写代码，不用写配置，不用选角色。** 一句话 → AI 自动拆解任务 → 从 276 个角色中匹配 → 按 DAG 并行执行 → 输出完整方案。
-> L207: 1. 解析 YAML → 构建 **DAG**（有向无环图）
-> L222: > 统计口径（以源码为准）：**免 key** = 复用已登录订阅的 9 个编码 CLI（Claude Code / Antigravity / Copilot / Codex / OpenClaw / Hermes / Cod
+> L120: **Agency Orchestrator = 让多个 AI 专家各干各的，最后汇总。相当于一个人 vs 一个团队。**
+> L215: 1. 解析 YAML → 构建 **DAG**（有向无环图）
+> L230: > 统计口径（以源码为准）：**免 key** = 复用已登录订阅的 9 个编码 CLI（Claude Code / Antigravity / Copilot / Codex / OpenClaw / Hermes / Cod
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `ac89b22fb9df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9bd16918b5cb` · [字段定义](../../DATASET.md)*

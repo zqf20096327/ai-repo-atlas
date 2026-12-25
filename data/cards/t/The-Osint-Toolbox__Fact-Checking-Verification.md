@@ -2,9 +2,9 @@
 
 ⭐ 69 · 推送 2026-12-24 · [GitHub](https://github.com/The-Osint-Toolbox/Fact-Checking-Verification) · 组织维护
 
-**面向 OSINT 从业者的事实核查与图像验证工具资源清单**
+**面向 OSINT 从业者的事实核查与图像验证工具清单**
 
-The-Osint-Toolbox 下的资源聚合页面，为 OSINT 从业者整理事实核查与伪造内容验证工具，分三类组织：事实核查（20-Minutes、Google FCE、Politifact 等平台）、图像验证（AI or Not、FotoForensics、EXIF Hound 等 AI 生成/篡改检测工具）、培训资源（Bellingcat、Verification Handbook 等指南）。条目附简短说明，部分注明局限（如检测结果需人工复核）。本身不提供工具代码，仅做外部资源链接编目。
+The-Osint-Toolbox 组织维护的资源目录页，按事实核查、图像验证、培训资源三类整理外部工具链接。事实核查部分收录 BBC Verify、PolitiFact、Google FCE 等核查平台与 Telegram 频道审计工具；图像验证部分收录 AI 生成图像检测、EXIF 元数据检查、篡改取证类工具，部分条目附结果局限性说明（如检测结论为信号而非证据）；培训部分指向 Bellingcat、Verification Handbook 等指南。本体不包含代码与安装内容，仅为链接清单。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ The-Osint-Toolbox 下的资源聚合页面，为 OSINT 从业者整理事实核�
 
 ## 能力要点
 
-- 按事实核查、图像验证、培训资源三类组织条目
-- 收录 AI 生成图像检测工具（AI or Not、Illuminarty、wedetect.ai 等）
-- 部分条目标注使用限制，如检测结果仅为信号、需交叉验证
+- 按事实核查/图像验证/培训资源三类组织的工具链接清单
+- 图像验证条目覆盖 AI 生成检测、EXIF 元数据、篡改取证
+- 部分条目附结果可靠性说明（信号而非证据、需交叉验证）
 
 ## 适用场景
 
-- 核查新闻或社交媒体内容的真实性
-- 判断图片是否为 AI 生成或经过篡改
-- 查找事实核查与验证方法的培训资料
+- 为 OSINT 调查查找事实核查工具
+- 甄别图片是否为 AI 生成或经篡改
+- 查找核查技能的学习与培训资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3:  With the rise of AI and its many applicationsa nd fake news, it is important for an OSINT practitioner that they ve
 > L5:  Fact Checking
-> L27:  Image Verification
+> L47:  Training & Resources
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `d4aa3b4ebe64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e6fa2a0d0abb` · [字段定义](../../DATASET.md)*

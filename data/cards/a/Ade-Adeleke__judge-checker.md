@@ -2,9 +2,9 @@
 
 ⭐ 74 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**核验 LLM judge 可信度并修正其评分的评估工具库**
+**检验 LLM 评分是否可信并校正其评分的评测校验工具**
 
-judge-checker 是一个 Python 库与 CLI 工具，用于校验 LLM judge 的评分质量：将 judge 已产出的 verdicts 与人工标签对比，输出 kappa、Krippendorff's alpha、95% CI 等一致性统计并生成 judge card（JSON/Markdown/HTML）。支持 pass/fail、有序（如 1-5）、名义类别与 pairwise（A/B/tie）四种量表，多标注者时与共识比较；probe 检查位置/长度/自偏好偏差；correct_pass_rate 按敏感度与特异度修正测试集通过率；reliability 报告 pass@k/pass^k；LLM judge 可经 YAML（LiteLLM 模型名）描述并运行，含 SQLite 缓存。面向运行评测的开发者，人工标签为校准前提。
+面向已有 LLM-as-judge 评测流程的校验库：以人类标注为基准，计算 judge 与人的一致性（Cohen/加权 kappa、Krippendorff's alpha）与跨次运行一致性（flip rate、Fleiss kappa），支持 pass/fail、序数、名义与 pairwise 四种量表及多标注者共识；按 judge 误差率校正测试集通过率，并输出含置信区间的 judge card（JSON/Markdown/HTML/badge）。提供 validate/estimate/probe/report 等 CLI 子命令与 Python API，可经 --fail-under-kappa 接入 CI 门禁；带 [llm]/[html] 可选扩展。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ judge-checker 是一个 Python 库与 CLI 工具，用于校验 LLM judge 的评
 
 ## 能力要点
 
-- validate 支持四种量表（binary/ordinal/nominal/pairwise）与多标注者共识比较，输出含方法说明的 judge card
-- estimate 一条命令完成 judge 运行、一致性与跨 run 稳定性检查及误差修正后的通过率
-- probe 检查 position/length/self-preference 偏差；--fail-under-kappa 可接入 CI 门禁
-- SQLite 缓存 judge 调用，同输入同种子产出字节一致的卡片
+- validate 命令对四种量表与多标注者场景计算一致性统计与置信区间
+- 按灵敏度/特异度校正 judge 的原始通过率并给出区间与样本量建议
+- probe 子命令检查 judge 的位置/长度/自偏好偏差
+- adapters 读取 Promptfoo、Inspect、DeepEval、MLflow 中的既有 judge 结果
 
 ## 适用场景
 
-- 上线评测流水线前核验 LLM judge 与人工标注的一致性
-- 在 CI 中对 judge 质量设置 kappa 门槛自动拦截
-- 用校准集修正 judge 在测试集上的偏差通过率
-- 检查 judge 多次运行下判定结果是否稳定
+- 把 judge 卡片与 kappa 门禁接入 CI，防止评分质量回退
+- 校准 LLM judge 后修正测试集上的通过率偏差
+- 检查 judge 在重复运行下的判分稳定性
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ judge-checker 是一个 Python 库与 CLI 工具，用于校验 LLM judge 的评
 
 ## 证据(README 行号)
 
-> L3: **Check whether your LLM judge can be trusted, and correct the scores it produces.**
+> L5: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
 > L11: > a YAML file and get agreement, consistency across runs and a pass rate corrected for the
-> L245: Describe the judge in a `judge.yaml`: the model (any LiteLLM model
+> L16: > Inspect, DeepEval and MLflow (`judge_checker.adapters`). For agents, `judge-checker reliability`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `106cd72d88bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0bc21250f5af` · [字段定义](../../DATASET.md)*

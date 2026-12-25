@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/RohanMuppa/brightspace-mcp-server) · [官网](https://www.npmjs.com/package/brightspace-mcp-server) · 个人维护
 
-**面向学生的 Brightspace (D2L) MCP 服务器：让 AI 读取课程信息**
+**面向学生的 Brightspace(D2L) MCP 服务器，让 AI 读取课程信息**
 
-以 MCP 服务器形式接入 D2L Brightspace 平台，向 Claude Desktop、Claude Code、Cursor 等 MCP 客户端暴露 30 余个只读工具：查询课程、成绩、截止日期、作业与评分标准、公告、讨论、教学大纲、课程视频转录、课件文件下载与增量同步等，另提供教师/TA 用 submissions 工具。仅读取不提交、编辑或删除。通过 npx 安装运行，需 Node.js 22+；密码存于系统密码库，支持多所高校自动登录与导出日历文件。
+以 MCP 服务器形式实现、供 Claude Desktop/Cursor 等 AI 应用调用的 Brightspace(D2L) 读取接口：提供 32 个只读工具，覆盖课程列表、成绩、截止日期、作业与评分标准、公告、讨论、教学视频转录、课程文件批量下载与增量同步等；并含教师/助教用的作业文件夹与提交查看工具。凭据存于系统密码库，首次提问即完成登录，支持多所高校的自动登录参数与 2FA 批准流程。仅读取，不提交或修改任何数据。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 30+ 个只读 MCP 工具覆盖课程、成绩、作业、公告、讨论与文件
-- 整课文件下载与增量同步（只拉取新增内容）
-- 截止日期导出为 Apple/Google/Outlook 日历文件
-- 10 所高校自动登录，其他 D2L 学校手动填地址
+- 32 个只读 MCP 工具，覆盖课程、成绩、截止日期、公告、讨论等
+- 课程文件批量下载与增量同步（sync 命令）
+- 支持 Purdue、SUNY、TU Delft 等多所学校的自动登录参数
+- 提供 doctor 诊断命令与可选环境变量配置
 
 ## 适用场景
 
-- 向 AI 询问近期各门课的截止日期并纳入周计划
-- 让 AI 根据成绩计算期末考需要多少分
-- 从课程视频与课件生成复习资料
-- 把整门课的文件同步到本地文件夹
+- 让学生通过对话查询近期截止日期与成绩
+- 从课件和讲座视频生成学习材料
+- 把整门课程文件下载到本地并增量更新
+- 教师/助教查看作业提交与反馈
 
 ## 场景标签
 
-`AI 助手` `数据分析` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L19: It works with Claude Desktop, Claude Code, Cursor, ChatGPT Desktop, Windsurf, and any app that supports MCP (a stan
+> L84: Your AI picks from 32 tools. You never call them yourself. Every argument is in docs/reference/tools.md.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `ad995e696c66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ada09735fe10` · [字段定义](../../DATASET.md)*

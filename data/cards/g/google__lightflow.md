@@ -2,9 +2,9 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
-**给 AI agent 的本地 DAG 工作流编译与执行引擎**
+**给 AI Agent 用的本地 DAG 工作流编译与执行引擎**
 
-Lightflow 将 SKILL.md 类散文式清单替换为可执行的 DAG 清单（lightflow.yaml）：机械步骤封装为 python_action，人工/主 agent 签核为 operator_action 检查点（exit 2 挂起进程后可跨进程恢复），长等待用 polling_policy，隔离子代理用 subagent_action，循环用 repeat_until 静态展开。状态存于本地 passport.json 附加式台账，失败后 resume 只重跑失败子图。纯 Python 包，无服务端或守护进程，不支持分布式多机执行与多用户共享状态。
+以 lightflow.yaml 清单替代 prose 型 SKILL.md 检查清单的 Python DAG 工作流引擎：机械步骤编译为 python_action，人工/主 Agent 审批为 operator_action 检查点（进程以 exit 2 暂停并给出 resume 命令），支持 polling_policy、隔离上下文的 subagent_action 与有界 repeat_until 循环。状态存于本地 passport.json 追加式账本，支持失败子图选择性恢复、JSON Schema 参数校验与秘密脱敏。纯 Python 实现，无服务端或守护进程，通过 CLI 由 Agent 驱动。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Lightflow 将 SKILL.md 类散文式清单替换为可执行的 DAG 清单（ligh
 
 ## 能力要点
 
-- operator_action 检查点：exit 2 挂起、JSON Schema 签核、跨 CLI 调用恢复
-- passport.json 附加式本地状态账本，resume 仅重跑失败子图
-- subagent_action 提供受控上下文与 toolset（READ_WRITE/READ_ONLY/NONE）
-- pre-1.0 基准报告：相对散文清单减少 18% turns、23% tokens、21% 时间
+- operator_action 检查点以 exit 2 暂停进程并生成 lightflow resume 命令
+- passport.json 追加式本地状态账本，resume 仅重跑失败子图
+- subagent_action 提供隔离 LLM 上下文与 READ_WRITE/READ_ONLY/NONE 工具集契约
+- repeat_until 在编译期静态展开为无环 DAG
 
 ## 适用场景
 
-- 把 agent skill 的多步骤流程固化为可校验、可恢复的 DAG
-- 需要人工在中间步骤审批后再继续的自动化任务
-- 带副作用的多阶段流程需要安全重试与审计记录
+- 让 Agent 执行带副作用的多步骤流程，失败后不重复已完成阶段
+- 在关键发布/发送步骤插入人工审批检查点
+- 把现有 SKILL.md 流程转换为可执行的 YAML 清单
+- 跨多次 CLI 调用或压缩后的 Agent 会话恢复运行
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: # Lightflow: Deterministic DAG Workflow Engine for Python and AI Agents
-> L5: Agent skills (`SKILL.md`) are typically written as prose checklists: run a query, analyze the output, ask the user t
 > L7: **Lightflow** replaces the prose checklist with an executable DAG (`lightflow.yaml`). Mechanical steps become Python
+> L50: |**Manifest (`lightflow.yaml`)**|Declarative YAML or JSON file defining `actions` (Python import paths) and `stages
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `897f28c555d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e18ee7a9b98e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/censgate/redact) · [官网](https://censgate.com) · 组织维护
 
-**检测并脱敏提示词/代码/数据库中 PII 与密钥的 Rust 引擎**
+**Rust 编写的 PII/密钥检测与脱敏引擎，含 CLI、网关、扫描器**
 
-单一 Rust 引擎提供四种形态：CLI（analyze/anonymize 命令，--fail-on-detect 用于 CI 与 pre-commit 拦截密钥）、OpenAI 兼容网关（请求转发至模型提供商前脱敏提示词）、Postgres 只读扫描器（redact-scan，输出位置与计数）、redact-core 库与 WASM。默认编译 61 类实体，NER 默认关闭、加载后按语言生效；证据链机制提供哈希链、Rekor 外部锚定与 redact-verify 离线第三方核验。面向需要在 CI 拦截密钥、盘点 Postgres PII、并向第三方提交证据包的团队。Apache-2.0，Cargo 安装，可从源码编译 WASM。
+单一 Rust 引擎提供四种形态：CLI（CI 中拦截密钥）、OpenAI 兼容网关、Postgres 只读 PII 发现扫描器（redact-scan）、嵌入库与 WASM（redact-core/pattern WASM）。默认编译 61 种实体类型的确定性模式识别，NER 为可选 ONNX 组件，需另行加载。审计侧通过 JetStream 发布 CBOR 记录并用 Ed25519 签名离线验证决策证据。面向需在 CI 拦密钥、盘点数据库 PII、或将提示词发送给模型服务商前做脱敏的团队。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CLI/网关/Postgres 扫描器/库+WASM 四种交付形态
-- 哈希链 + Rekor 锚定的证据包，支持 redact-verify 离线核验
-- 默认 61 类编译实体，NER 为可选 ONNX 模块
-- 只读 Postgres 扫描，拒绝超级用户与写权限，样本值不出主机
+- CLI/网关/Postgres 扫描器/WASM/REST 多形态同一引擎
+- 确定性模式引擎无需网络，默认 61 种实体类型，NER 可选
+- redact-scan 只读扫描，输出位置与计数，不外传样本值
+- CBOR 证据流 + Ed25519 签名的离线决策审计链
 
 ## 适用场景
 
-- CI/pre-commit 中检测到密钥即失败退出
-- LLM 网关在提示词送达模型提供商前脱敏
-- 为 GDPR Art.30 处理记录盘点数据库中的 PII 位置与数量
-- 向第三方提供可离线核验的数据外发证据包
+- 在 CI 与 pre-commit 中拦截含密钥的提交
+- 对 Postgres 库做只读 PII 盘点以支撑 GDPR Art.30 记录
+- 将含 PII 的提示词发送给模型服务商前做脱敏与网关审计
+- 在 Rust/WASM 应用中嵌入检测引擎
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: **Detect and redact PII and secrets — then prove what left.**
-> L101: The gateway redacts prompts on the way to a provider. The ledger pack is what
-> L22: - **Secrets in CI** — `redact analyze --fail-on-detect`. Deterministic, no NER, no network. Adjacent to gitleaks, a
+> L11: For teams that gate secrets in CI, inventory PII in Postgres, or send prompts
+> L12: to a model provider and need a third party to verify the evidence pack.
+> L116: Image: `ghcr.io/censgate/redact-gateway:latest`.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a1bb5c3bd048` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d7fa9b9d563f` · [字段定义](../../DATASET.md)*

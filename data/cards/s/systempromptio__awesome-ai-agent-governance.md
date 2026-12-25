@@ -2,9 +2,9 @@
 
 ⭐ 64 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/systempromptio/awesome-ai-agent-governance) · [官网](https://systemprompt.io) · 组织维护
 
-**生产环境 AI Agent 治理工具与标准策展清单**
+**面向生产环境 AI Agent 治理的工具与标准策展清单**
 
-面向生产环境的 AI Agent 治理资源清单，收录工具、框架、标准与监管文件，覆盖策略执行、审计追踪、访问控制、成本管理与合规证据。范围限定运行时治理，明确排除 AI 安全研究与对齐理论。按国际标准、监管框架、行业标准、开源治理工具包等分类组织，面向在企业软件团队中部署 agent 并需满足 EU AI Act、ISO 42001、NIST AI RMF 等合规要求的读者，接受社区贡献并标注更新时间。
+以 awesome list 形式聚合 AI Agent 运行时治理资源，范围限定在策略执行、审计追踪、访问控制、成本管理与合规工具，不含 AI 安全理论研究。内容分国际标准（ISO/IEC 42001 等）、监管框架（EU AI Act、NIST AI RMF）、行业标准（OWASP、MITRE ATLAS）与开源治理工具包四大板块，逐条附许可与安装方式说明。面向需要为 Agent 建立治理证据的企业软件团队与合规人员，通过 PR 接受社区贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 ISO/IEC 42001、EU AI Act、NIST AI RMF 等标准与法规条目
-- 收录 OWASP Agentic AI、MITRE ATLAS 等威胁模型参考
-- 整理约 20+ 个开源治理工具包（策略门控、审计账本、凭证、沙箱）
-- 范围限定运行时治理，声明排除安全研究与伦理议题
+- 覆盖国际标准、监管框架、行业威胁建模与开源工具包四类资源
+- 收录 ISO/IEC 42001、EU AI Act、NIST AI RMF 等合规标准条目
+- 开源工具包条目注明许可证与语言（Apache-2.0/MIT/AGPL 等）
+- 明确划界：仅运行时治理，不含安全研究与对齐理论
 
 ## 适用场景
 
-- 为上线 agent 的团队查找策略执行与审计追踪工具
+- 为接入工具调用的 AI Agent 选择治理与审计工具
 - 按 EU AI Act / ISO 42001 / NIST AI RMF 准备合规证据
-- 参考威胁模型（MAESTRO、ATLAS）设计 agent 安全方案
+- 了解 prompt 注入与过度授权等 Agent 攻击模式的参考框架
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `efce227ddeb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `204a37123427` · [字段定义](../../DATASET.md)*

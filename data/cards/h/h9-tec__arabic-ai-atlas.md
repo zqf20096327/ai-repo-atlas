@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
 
-**为 agent 与研究者提供阿拉伯语 AI 生态目录、地图与可安装技能**
+**阿拉伯语 AI 生态的清单、交互地图与可安装 agent 技能**
 
-将阿拉伯语 AI 生态整理为交互地图、分类清单与可安装的 agent 技能三合一形态：按国家统计各类型条目（LLM 393、ASR 174、TTS 85、OCR 51、嵌入 66、数据集 1163 等），每条附组织、许可、下载量与 Hugging Face 链接。数据以 data/ 下的 YAML 为唯一人工编辑源，CI 校验 schema，夜间任务拉取下载数并重建地图与 dist 产物。仓库本身是 Claude Code 插件，含 5 个技能与一个离线读取目录的 MCP 服务器（recommend/lineage 工具），也可经 .mcp.json 接入任意 MCP 客户端，运行需 uv。
+收录阿拉伯语 AI 生态条目的聚合仓库，按 17 个阿拉伯国家/国际组织与 11 种类型（LLM、ASR、TTS、OCR、嵌入、数据集、工具、基准、论文、机构等）组织，条目含许可与 Hugging Face 下载量。仓库同时是一个 Claude Code 插件：包含 5 个 skills 与离线读取清单的 MCP 服务器，提供 recommend 与 lineage 工具供 agent 查询推荐。数据以 YAML 手工维护，CI 校验 schema，夜间任务拉取下载量并重新生成地图、README 与 dist 产物。安装需 PATH 中有 uv。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按国家×类型组织的条目清单（LLM/ASR/TTS/OCR/Embedding/数据集/基准/论文/工具/组织）
-- 交互地图支持搜索、按方言或许可过滤、分享过滤链接
-- 作为 Claude Code 插件分发：5 个技能 + 离线 MCP 服务器（recommend、lineage 工具）
-- YAML 为唯一人工编辑源，CI 校验 schema，夜间任务更新下载数据
+- 按国家×类型组织的条目矩阵（如 393 个 LLM、174 个 ASR、1163 个数据集）
+- 可作为 Claude Code 插件安装：5 个 skills + MCP 服务器离线读取
+- YAML 数据源 + schema 校验 CI + 夜间任务自动重建地图与 dist/atlas.json、llms.txt
+- 交互地图支持搜索、按方言与许可筛选并分享过滤链接
 
 ## 适用场景
 
-- 给接入 MCP 的 agent 安装技能，让它回答阿拉伯语模型/ASR/TTS 选型问题
-- 按国家或许可筛选可用的阿拉伯语模型与数据集
-- 查找某方言（如 Darija、埃及方言）的语音识别或 TTS 资源
+- 查找特定国家或方言的阿拉伯语模型/数据集
+- 让 Claude 等agent 通过 MCP 工具回答阿拉伯语工具选型问题
+- 跟踪阿拉伯语 NLP 资源的许可与下载量变化
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `298a2056ee9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cc3fcfbd2ff2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
 
-**连接本地与远程 AI agent 的开源互操作平台**
+**面向开发者的多 Agent 互操作平台：连接、协调与审查 AI agent**
 
-Hybro AI 是面向 agent 互操作的开源基础设施：独立构建的本地与远程 agent 通过 A2A 协议通信协作、执行多步工作流，用户通过检查规则（Allow/Deny/Ask）控制 agent 调用。后端为异步 FastAPI，前端为 Next.js 仪表板，提供实时 SSE 流、agent 时间线、A2A Inspector、执行房间与 MCP 网关。单个 Docker 镜像内含 UI、API、MCP 网关、MongoDB 与五个内置 agent；模型提供商需在浏览器设置中配置后方可使用 LLM 相关 agent，Echo Agent 与 MCP 无需密钥即可工作。
+开源的 agent 互操作性基础设施：基于 A2A 协议实现本地与远程 agent 间协议无关的消息路由，开发者可部署、协调并检查自主 agent 集群。技术栈为异步 FastAPI 后端加 Next.js 仪表盘，提供实时 SSE 消息流、多 agent 回合时间线、A2A Agent Inspector、执行房间管理与检查规则（Allow/Deny/Ask）。单镜像容器内含 UI、API、MCP 网关、MongoDB 及五个内置 agent；模型提供方需在浏览器中配置，未配置时仅 Echo Agent 与 MCP 可用。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Hybro AI 是面向 agent 互操作的开源基础设施：独立构建的本地�
 
 ## 能力要点
 
-- 基于 A2A 协议的 agent 互操作与消息路由
-- 单容器运行 UI、API、MCP 网关、MongoDB 与内置 agent
-- 检查规则按 agent 与 Allow/Deny/Ask 控制调用
-- 内置 MCP 网关，客户端经 Bearer token 接入
+- 基于 Agent2Agent (A2A) 开放协议的标准化 agent 间通信
+- 单镜像运行 UI、API、MCP 网关、MongoDB 与内置 agent
+- 实时 SSE 流式消息与交互式 A2A Agent Inspector
+- 检查规则与 Inbox 人工审批：客户端会话步骤需 owner 批准
 
 ## 适用场景
 
-- 让多个专项 agent 在执行房间协作完成多步任务
-- 注册自建 A2A agent 并用子网分组管理
-- 通过 MCP 客户端远程调用 agent 并处理审批问答
+- 让独立构建的多个 agent 组队协作完成多步任务
+- 通过 MCP 客户端（Claude Code/Cursor 等）接入 agent 网络
+- 将 Hybro 部署到服务器并经反向代理统一管理 agent 访问
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `004bc44dbab4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e5c5dacd9cb7` · [字段定义](../../DATASET.md)*

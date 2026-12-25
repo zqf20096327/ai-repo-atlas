@@ -2,15 +2,15 @@
 
 ⭐ 31 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sphinxid/ocd) · 个人维护
 
-**用 Rust 重写的 opencode v2 终端 AI 编码 agent，可直接替换**
+**终端 AI 编码 agent opencode 的 Rust 重写替代品**
 
-将 opencode v2（终端 AI 编码 agent）以 Rust 重写为单个自包含二进制，包含 TUI、HTTP 服务器与 Web UI；保持相同的 CLI、TUI、HTTP API（217 个端点）、配置文件与数据目录，可读取既有 opencode.json、会话、凭据与插件。README 记录与上游 2.6.4 的逐项兼容对照（596 个场景中 569 个输出一致）、启动与内存对比数据，并自带 ocd upgrade 自升级与沙箱模式。MIT 许可，是 opencode 的衍生作品。
+opencode v2 的 Rust 重写版：提供相同 CLI、TUI、HTTP API（217 个端点）、配置文件与数据目录，兼容读取 opencode.json、会话、凭据、插件及 OPENCODE_* 变量，可作为 drop-in 替换。全部功能打包为单个自包含二进制（含 TUI、server 与 web UI），支持自升级与后台服务管理。跟踪上游 opencode 2.6.4，596 个并排场景中 569 个输出一致；TUI 插件、语音端点等部分功能尚未实现。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单个自包含二进制：TUI、server 与 web UI 一体，ocd upgrade 自升级
-- 兼容 opencode 的 CLI、TUI、HTTP API、配置、数据目录与 OPENCODE_* 变量
-- 569/596 个并排对照场景与 opencode 2.6.4 输出一致
-- 安装脚本校验 release checksum，无需 root
+- 单自包含二进制包含 TUI、server 与 web UI，支持 ocd upgrade 自升级
+- 读取 opencode 的配置、会话、凭据与插件，drop-in 兼容
+- 569/596 并排场景与上游 opencode 2.6.4 输出一致
+- macOS/Windows/Linux 提供 CI 全测试套件
 
 ## 适用场景
 
-- 在终端中用 AI agent 阅读、解释与修改代码仓库
-- 沿用现有 opencode 配置与会话数据切换到该二进制
-- 在资源受限环境下运行低内存占用的编码 agent
+- 在终端以 TUI 或命令行方式运行 AI 编码 agent 操作本地项目
+- 需要更低内存与更快启动的 opencode 兼容运行环境
+- 通过 ocd serve 提供 HTTP API 与 web UI 接入
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: **ocd is opencode v2, the terminal AI coding agent, rewritten in Rust.**
-> L6: - **Drop-in:** it reads your `opencode.json`, `.opencode/`, `~/.config/opencode`, sessions, credentials, plugins
 > L68: |✅ **Same as upstream**|Sessions and history, the agent loop, permissions, built-in tools, Code Mode, agents/comman
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `01fcd75543c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `41b5bc3cc1d3` · [字段定义](../../DATASET.md)*

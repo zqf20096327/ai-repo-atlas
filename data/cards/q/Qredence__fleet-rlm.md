@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
-**在沙箱中递归运行语言模型处理文件与代码的工作台**
+**在隔离沙箱中对文件运行递归语言模型的开源工作台**
 
-面向开发者的开源工作区，用于在自有文件、研究与代码上运行递归语言模型（RLM）。Agent 在 Daytona 隔离沙箱中编写并运行 Python，将任务分派给子代理，并实时流式展示每一步。基于 Recursive Language Models 与 DSPy 的 dspy.RLM 构建。支持上传至 100 MiB 的表格、PDF、Office 文档与代码，通过项目在线程间共享来源与结果，可固定内置技能（如 @xlsx）或安装自定义技能，并用 DSPy 审阅记忆与调优提示词。需 Python 3.13/3.14、Node.js、Neon Postgres 及 Daytona 与 LLM API key。
+面向需要在自有文件、研究与代码上运行递归语言模型（RLM）的用户：Agent 在 Daytona 隔离沙箱中编写并执行 Python，将任务分派给子代理，并流式回传每一步。构建于 Recursive Language Models 与 DSPy 的 dspy.RLM 之上，支持上传最大 100 MiB 的表格、PDF、Office 文档与代码，跨线程共享项目资源，捆绑技能（如 @xlsx、@report-writing），并可用 DSPy 调优记忆与提示。部署需 Python 3.13/3.14、Node.js/pnpm、Neon Postgres 及 Daytona 与 LLM API key；0.16.0 之后版本可从 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 在 Daytona 隔离沙箱中编写并执行 Python，实时流式展示过程
-- 将任务分派给子代理的递归语言模型运行机制
-- 上传 100 MiB 以内的表格/PDF/Office/代码并下载图表与报告
-- 固定或安装技能，并用 DSPy 审阅记忆与调优提示词
+- 在 Daytona 沙箱中编写并执行 Python，子代理分工，全程流式可见
+- 支持上传 100 MiB 以内的表格/PDF/Office/代码文件并下载产物
+- 项目跨线程共享源、结果与知识，可安装自定义技能
+- 通过 DSPy 的 dspy.RLM 实现记忆管理、提示优化与评测
 
 ## 适用场景
 
-- 上传表格让 AI 检查缺失数据、绘制趋势图并导出清洗结果
-- 处理超出单模型上下文窗口的超大文件集
-- 在项目内跨线程共享文件、结果与知识
-- 对 RLM 的记忆和提示词做审阅与优化
+- 上传销售表格让 Agent 清洗缺失数据、绘制趋势并导出结果
+- 让模型处理超出其上下文窗口的超大文件集
+- 在隔离沙箱中让 Agent 对自己的代码做分析
+- 跨多个线程沉淀共享的项目知识与记忆
 
 ## 场景标签
 
-`编码 Agent` `数据分析` `提示工程` · 领域:Agent 开发
+`文档解析` `数据分析` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  An open-source workspace for running recursive language models on your files, research, and code.
 > L17: The agent writes and runs Python in an isolated Daytona sandbox, hands parts of a task to subagents, and streams ev
-> L79: A React workspace talks to a FastAPI backend, which runs `dspy.RLM` against a Daytona sandbox. Postgres and object 
+> L82: A React workspace talks to a FastAPI backend, which runs `dspy.RLM` against a Daytona sandbox. Postgres and object 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `a53395e8b07b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `3bbe277b6d57` · [字段定义](../../DATASET.md)*

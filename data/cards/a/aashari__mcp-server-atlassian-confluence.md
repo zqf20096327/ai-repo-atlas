@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/aashari/mcp-server-atlassian-confluence) · 个人维护
 
-**让 AI 助手通过 MCP 访问 Confluence 知识库的服务器**
+**把 AI 助手接入 Atlassian Confluence 知识库的 MCP 服务器**
 
-Node.js/TypeScript 实现的 MCP server，把 Atlassian Confluence 的 REST API（空间/页面/评论/博客/CQL 搜索）以 5 个通用工具（conf_get/post/put/patch/delete）暴露给 Claude Desktop、Cursor 等 AI 助手，另提供镜像同参数的 CLI。凭据通过环境变量、.env 或 ~/.mcp/configs.json 配置，需 Atlassian API Token。默认输出 TOON 格式（自称较 JSON 少 30-60% token），支持 JMESPath 过滤；超约 4 万字符的响应自动截断并将全文存至 /tmp/mcp/。可运行 STDIO 或 HTTP（SSE）两种传输模式。
+Node.js/TypeScript 实现的 MCP 服务器，提供 5 个通用工具（conf_get/post/put/patch/delete）访问任意 Confluence API 端点，支持空间与页面读取（内容转 Markdown）、CQL 搜索及内容创建更新。默认输出 TOON 格式以减少 token 消耗，支持 JMESPath 过滤与超长响应截断处理。配置方式包括环境变量、.env 与 ~/.mcp/configs.json，附带镜像 MCP 工具的 CLI。需要 Confluence API Token 凭据。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Node.js/TypeScript 实现的 MCP server，把 Atlassian Confluence 的 REST API�
 
 ## 能力要点
 
-- 5 个通用工具覆盖 Confluence API 的读写删改
-- 默认 TOON 输出格式与 JMESPath 过滤以降低 token 消耗
-- 超过约 4 万字符的响应自动截断并保存完整原文到临时文件
-- 提供与 MCP 工具同参数的 CLI 及 MCP Inspector 调试方式
+- 5 个通用工具覆盖任意 Confluence API 端点的读写删除
+- TOON 输出格式与 JMESPath 过滤降低 token 消耗
+- 提供与 MCP 工具同参数的 CLI 终端访问
+- 支持 STDIO 与 HTTP 两种传输模式
 
 ## 适用场景
 
-- 在 Claude Desktop / Cursor 中用自然语言查询团队 Confluence 文档
-- 通过 AI 助手创建或更新 Confluence 页面与评论
-- 在终端直接调用 CLI 访问 Confluence API
+- 用自然语言在 Confluence 中检索文档与知识库文章
+- 通过 AI 助手创建、更新页面并添加评论
+- 让 Cursor、Continue.dev 等 MCP 客户端读取团队文档
 
 ## 场景标签
 
- · 领域:AI 连接器/企业知识库集成
+ · 领域:LLM 基础设施/MCP 连接器
 
 ## 证据(README 行号)
 
-> L3: Transform how you access and interact with your team's knowledge by connecting Claude, Cursor AI, and other AI assis
+> L62: Most AI assistants support MCP (Cursor AI, Continue.dev, and others). Install the server globally:
 > L101: This MCP server provides 5 generic tools that can access any Confluence API endpoint:
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `9e3c062fa640` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4e07e24238e4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/apexcheng/yingdao-xbot-ai-agent) · [官网](https://github.com/apexcheng/yingdao-xbot-ai-agent/tree/main/docs) · 个人维护 · 中文 README
 
-**影刀 xbot/RPA 开发者的 AI 编程 Agent 中文知识库**
+**为影刀 RPA 开发者提供的 AI Agent 中文开发知识库**
 
-个人维护的中文开发知识库，收录影刀 xbot 编码版 API、市场指令、浏览器/Excel/WPS/Windows 自动化的经核验结论，以及 CLI、项目创建、同步、发布、排错等工具经验。以 AGENTS.md、SKILL.md、llms.txt、project-template、参考案例源码组织，供 Codex、Claude Code、Cursor 等宿主工具按 Skill 加载；安装方式为克隆到共享 Skill 目录。作者声明非影刀官方文档，不追求覆盖全部 API。
+面向影刀 xbot/编码版、RPA 自动化的中文开发知识库，内容来自作者真实项目调用、源码核验与可复现问题。收录 xbot API 文档（浏览器、Excel/WPS、Windows 自动化）、市场指令事实页、CLI 工具专题、开发规则（AGENTS.md/SKILL.md）、llms.txt 文档导航及真实项目源码案例。通过 git clone 安装到共享 Skill 目录，供 Codex、Claude Code、Cursor 等编程 Agent 加载。声明非官方文档，不追求覆盖所有 API，宿主侧插件/MCP/Computer Use 不在维护范围。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 收录 xbot 对象、元素库、图像库与市场指令的正式调用事实页
-- 提供 SKILL.md/llms.txt/llms 导航供 AI Agent 按需加载
-- 含抖音经营报表、库存监控等本地冻结源码参考案例
-- git clone 到共享 Skill 目录后各影刀项目无需重复安装
+- 提供 llms.txt 精简文档导航与 SKILL.md 常驻开发规则
+- project-template 提供 run.py、config.py、.gitignore 模板
+- 用户级共享 Skill 目录一次安装，各影刀项目无需重复安装
+- 包含抖音经营报表、库存监控等本地冻结源码案例库
 
 ## 适用场景
 
-- 用 Claude Code/Codex 开发影刀编码版项目时查阅 API 用法
-- 排查影刀项目的浏览器、Excel/WPS 自动化问题
-- 维护多个影刀项目时共享一套开发规则
+- 我在用 Codex/Claude Code 开发影刀编码版项目时查 API 用法
+- 我需要排查影刀 RPA 项目的浏览器、Excel/WPS 自动化问题
+- 我想复用登录、钉钉通知、下载等待等常用功能模板
 
 ## 场景标签
 
-`浏览器自动化` `工作流自动化` `编码 Agent` · 领域:效率与自动化
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `4413075cc66d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6638b074852d` · [字段定义](../../DATASET.md)*

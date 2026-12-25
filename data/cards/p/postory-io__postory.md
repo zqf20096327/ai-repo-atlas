@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
-**自托管 AI 社媒排程器：生成帖子/视频/图片并统一日历发布**
+**自托管 AI 社媒排期与内容创作工具，多平台发布**
 
-开源社交媒体排程与 AI 内容生成工具：在 ChatGPT、Claude 或 Postory Agent 中生成帖子、图片与短视频，排入统一日历并定时发布到 12 个平台。支持三种接入方式：OpenRouter/Gemini API key、经 Claude Code/Codex/Grok 等订阅使用、本地模型（Ollama）。提供 MCP 端点、REST API、webhooks 与 n8n 集成以便接入流水线。Docker Compose 自托管，AGPL-3.0；自带 Cloud 仅用于发布与存储同步。需在各平台创建开发者应用获取密钥，部分平台要求公网 https 地址。每周发送安装量遥测，可通过环境变量关闭。
+开源社交媒体排期工具：支持 Instagram、TikTok、YouTube、X、LinkedIn 等 12 个网络的发布排期，统一日历管理（发布时段、队列、拖拽）。内容创作部分接入外部 AI（API key、订阅或本地模型）生成帖子、图片、竖版视频与轮播。提供 MCP 端点、REST API、webhook 与 n8n 集成。通过 Docker Compose 自托管，AGPL-3.0 许可，默认发送每周安装统计（可关闭）。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 统一日历排程发布到 12 个社交平台
-- 三种 AI 接入：API key、订阅（Claude Code/Codex 等）、Ollama 本地模型
-- MCP 端点、REST API、webhooks 与 n8n 集成
-- 生成短视频、产品图与轮播图
+- 12 个社交网络统一日历排期，支持队列与拖拽
+- Bring-your-own-AI：OpenRouter/Gemini key、订阅或 Ollama 本地模型
+- MCP 端点、REST API、webhook 与 n8n 管道集成
+- Docker Compose 一键自托管，Cloud 仅用于发布与存储
 
 ## 适用场景
 
-- 自托管管理多平台社媒账号的定时发布
-- 用 AI 批量生成帖子、广告视频和轮播图
-- 通过 n8n/MCP 把发帖接入自动化工作流
+- 把各社交平台的帖子统一排期到一张日历
+- 用自带 AI 生成产品广告视频、图片和轮播再发布
+- 通过 n8n 或 MCP 把发帖接入自动化流水线
 
 ## 场景标签
 
-`工作流自动化` `图像生成` · 领域:效率与自动化
+`工作流自动化` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `129854e94d1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5eced2e66bb7` · [字段定义](../../DATASET.md)*

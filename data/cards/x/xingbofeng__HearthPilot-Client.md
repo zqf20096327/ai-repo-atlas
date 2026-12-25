@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xingbofeng/HearthPilot-Client) · 个人维护 · 中文 README
 
-**炉石开源神经搜索引擎的模型训练与评测桌面客户端**
+**炉石 AI 模型训练与同种子配对评测的 Electron 研究客户端**
 
-围绕上游开源项目 HearthPilot 构建的第三方训练与评测客户端，覆盖训练数据采集、离线自博弈训练、同种子配对评测与端到端实测验证四环节。支持基于 FasterStone 离线模拟器的自博弈训练（ExIt/Gumbel）、同随机种子镜像对弈并输出胜率变化与 McNemar 检验、.pt2 便携模型导出，以及多数据源加权的竞技场选牌评分引擎。提供 Windows/macOS 预编译安装包，也可从源码构建。作者声明严禁商业用途与违规线上使用。
+围绕上游开源项目 HearthPilot 构建的第三方非官方训练、评测与复盘客户端：封装 FasterStone 离线模拟器开展自博弈轨迹训练（ExIt/Gumbel）与同种子镜像配对评测（输出胜率 pp、McNemar p 值），支持 `.jsonl.zst` 全通道轨迹旁路录制、错题基准集回归检验、`.pt2` 便携模型导出，以及多数据源加权的竞技场选牌评分。桌面壳为 Electron 34 + React 18 + Python 3.12/.NET 10 混合运行时，stdio JSON-RPC 无端口通信。首次启动须签署非商业承诺协议，全程本地离线运行、导出样本强制脱敏；操作层代码搬运自 hslegend-arriver 等上游项目。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- 同种子镜像配对评测：输出胜率净变化、McNemar p 值与学习曲线
-- PyTorch torch.export 导出零源码 .pt2 便携推理包
-- 支持 Apple Silicon Metal MPS 与 NVIDIA CUDA 训练加速
-- MIT 开放策略协议允许以纯 Python 规则/树搜索/LLM HTTP 接口接入评测
+- 同种子镜像配对评测：40–500 局、胜率净变化与 McNemar 显著性检验
+- 全通道轨迹旁路录制（.jsonl.zst + SQLite WAL）与错题基准回归检验
+- PyTorch torch.export 导出零源码便携计算图（.pt2）
+- MIT 开放策略评测协议，支持纯 Python/树搜索/LLM HTTP 策略接入
 
 ## 适用场景
 
-- 对 HearthPilot 不同权重版本做同种子配对胜率评测
-- 采集对局轨迹用于模仿学习/行为克隆训练数据
-- 在离线模拟器中基准测试自编策略与外部策略
-- 研究竞技场多数据源加权选牌评分算法
+- 对比自训模型与官方基线权重的对局决策质量
+- 录制实战对局轨迹并做错题复盘与定向加练
+- 用纯 Python 规则或树搜索策略参与卡组池基准测试
+- 研究 Electron + Python/.NET 跨平台桌面混合架构
 
 ## 场景标签
 
-`模型训练` `模型评测` `强化学习` · 领域:评测与运维
+`模型评测` `强化学习` `模型训练` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3:  基于上游 HearthPilot 构建的第三方非官方模型训练与评测客户端 —— 面向 PyTorch 强化学习评测、训练数据采集与 Electron 架构交流
-> L20: > 1. **纯技术学习与模型评测定位**：本项目定位为上游开源神经搜索引擎 `HearthPilot` 的**第三方开源模型训练与评测客户端（Evaluation & Training Client）**，由作者纯粹出于学习 *
-> L31: **HearthPilot-Client**（简称 `HPC`）是围绕上游开源项目 **`HearthPilot`** 构建的**第三方非官方模型训练与评测客户端（Evaluation & Training Client）**（独
-> L40: - **MIT 开放策略评测协议（`hpc-protocol`）**：面向不熟悉 PyTorch 或 `.NET` 的算法学习者，提供轻量级模板仓 `packages/hpc-strategy-template`（MIT 协议）。
+> L3:  基于上游 HearthPilot 构建的第三方非官方 AI 模型训练、评测与对局复盘客户端 —— 面向 PyTorch 强化学习训练、全通道轨迹采样、错题复盘与 Electron 架构交流
+> L36: - **离线博弈仿真与本地模型训练中心（PyTorch / ExIt / Gumbel · 官方冠军集成引擎）**：基于开源高速离线模拟器 `FasterStone` 与最新上游 `HearthPilot`，默认以官方 **8 模
+> L38: - **同种子镜像配对评测与端到端实测验证**：在离线侧严格隔离随机发牌种子，支持 52 套标准卡组池抽样评测与指定单卡组定向评测，在相同随机种子下先后手镜像对弈（40–500 局），输出胜率净变化（`pp`）、McNemar `
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a481d72aacf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `28cfaf7790e2` · [字段定义](../../DATASET.md)*

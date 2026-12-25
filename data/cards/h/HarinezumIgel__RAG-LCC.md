@@ -2,9 +2,9 @@
 
 ⭐ 38 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HarinezumIgel/RAG-LCC) · [官网](https://harinezumigel.github.io/RAG-LCC/) · 个人维护
 
-**本地 RAG 实验实验室：定位检索与上下文组装失败原因**
+**本地 RAG 实验场：调试检索质量、置信度与过滤链**
 
-定位为实验性 RAG 研究工作台（MIT 许可，状态 Experimental），围绕四个应用组成流水线：DocClassify 用 LLM 关键词抽取做文档预分类并输出可 SQL 过滤的 CSV；RAGLoad 构建 ChromDB 向量、BM25、实体共现图与正则词性四路并行索引，含合规过滤链与 7 种分块策略；RAGChat/RAGChatService 提供多轮对话与 Open WebUI 集成。每轮输出置信度分解（C_final、C_coverage 等，由 LLM judge 与静态分数动态确定，不与金标答案对比）。面向研究者、工程师与学习者，作者声明它是洞察工具而非日常生产 RAG。
+面向研究者与工程师的本地 RAG 实验环境，围绕四个应用组成流水线：DocClassify（LLM 关键词提取与批量分类、语义压缩）、RAGLoad（文档抽取与四路并行索引：ChromaDB 稠密向量、BM25、实体共现图、正则词性索引）、RAGChat/RAGChatService（多轮对话与 Open WebUI 集成）。每轮可输出启发式置信度分解（C_heuristic、C_top_score 等六项），几乎全部参数为配置项而非代码改动；项目自述为实验性洞察工具而非生产 RAG。状态为 Experimental。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每轮输出置信度分解指标，量化评估检索质量
-- 四路并行索引：向量、BM25、实体共现图、正则词性
-- 十阶段检索流水线：问题拆分、查询改写、混合检索、重排与上下文组装
-- DocClassify 支持 SQL 过滤决定哪些文档进入索引
+- 四路并行索引：稠密向量、BM25、实体共现图、正则词性索引
+- 每轮输出六项启发式置信度指标与 LLM judge 动态评分
+- 七种分块策略与可配置编排流、检索策略、合规过滤链
+- 支持 Open WebUI 集成与 DuckDuckGo 网络检索支路
 
 ## 适用场景
 
-- 调试多轮对话中代词漂移导致的 RAG 失败
-- 在小语料上对比不同检索策略与分块参数
-- 用置信度指标替代直觉评估检索改动效果
-- 在受限硬件上运行本地 RAG 实验
+- 在小型测试语料上对比不同检索配置找出 RAG 失败原因
+- 在有限显存/普通硬件上运行多语言文档 RAG 实验
+- 通过 Open WebUI 使用带来源标注的本地问答
+- 学习 RAG 内部机制的教学实验
 
 ## 场景标签
 
-`RAG` `模型评测` · 领域:评测与运维
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L57: **RAG‑LCC is an experimental Retrieval‑Augmented Generation (RAG) lab focused on understanding and controlling retr
 > L73: Short: If you want to understand *why* your RAG fails, RAG-LCC gives you a playground to experiment with the parame
-> L81: The system is built around four applications that form a deliberate pipeline:
+> L152: - **ChromaDB** — dense embedding vectors (Snowflake Arctic Embed L v2.0) for semantic search
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `141e5a2bc67b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e137f1bcbb8c` · [字段定义](../../DATASET.md)*

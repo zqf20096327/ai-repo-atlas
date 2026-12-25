@@ -2,9 +2,9 @@
 
 ⭐ 59 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OpenMachineLabs/openmachine) · [官网](https://openmachine.app/) · 组织维护 · 中文 README
 
-**让 AI 编码 agent 在多台机器间共享记忆与技能的基础设施**
+**为开发者提供跨机器的 AI agent 记忆与技能共享基础设施**
 
-在用户自己的机器上运行（`om` 守护进程），把多台设备组成私有网络，记录 agent（Claude Code、Codex、Gemini CLI 等）执行任务时学到的内容，形成可跨机器、跨 agent 复用的记忆与技能；提供 SSH 按名访问机器、访问权限分级（只读/工作区/完全）、命令与文件规则拦截、日志签名记录。安装通过 macOS 应用或 Linux 安装脚本；数据在机器间端到端加密同步，云端不运行命令。
+以本地守护进程形式运行的基础设施：把用户的机器组成私有网络，agent 可按名称通过 OM SSH 访问各机器；任务记忆在各机器间点对点同步，学到的做法沉淀为技能并可分发到指定机器。支持设置只读/工作区/完全访问三种权限与命令、文件级规则，命令在本地执行、记忆本地保存。提供 macOS 下载包与 Linux 安装脚本，核心程序为 `om` CLI，代码以 Apache-2.0 开源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 跨 agent、跨机器共享的记忆与技能沉淀
-- 按名 SSH 访问私有网络中的机器（ssh gpu-01.om）
-- 三级访问权限与内置命令/文件安全规则
-- 记忆本地存储、机器间直接同步，仓库代码可核验
+- agent 记忆跨机器点对点同步，全部 agent 共享学习结果
+- 技能一次添加、分发到多台机器
+- 三种访问级别加命令/文件规则控制 agent 行为
+- 支持 Claude Code、Codex、Gemini CLI、GitHub Copilot、OpenCode 等 agent
 
 ## 适用场景
 
-- 让多台 GPU 机器上的编码 agent 复用此前任务的经验
-- 团队共享机器、技能与记忆并控制成员访问
-- 在保持数据不出本机的前提下管理多个 agent
+- 让多个 agent 在多台机器上复用彼此积累的经验
+- 团队共享机器、技能与记忆并按成员分配权限
+- 限制 agent 对危险命令和敏感文件（.env、~/.ssh）的访问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20:  Works with Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode and 9 more.
+> L20:  Works with Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode and 10 more.
 > L27: |**Memory**|Every job is remembered. What any agent learns on any machine, all your agents can use.|
-> L98: |`om`|`cmd/om`, `daemon/`, `headless/`|The program on each machine. Joins the private network, serves OM SSH, keeps
+> L73: |**Nothing runs in our cloud.** Every command runs on your own machine.|`access/`, `daemon/ssh.go`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e28582f8c132` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6cb912c3c095` · [字段定义](../../DATASET.md)*

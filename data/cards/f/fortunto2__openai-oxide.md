@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/fortunto2/openai-oxide) · [官网](https://fortunto2.github.io/openai-oxide/) · 个人维护
 
-**Rust 核心、多语言绑定的 OpenAI API 客户端 SDK**
+**给 Rust/Node/Python 开发者的 OpenAI API 客户端 SDK**
 
-以 Rust crate 为单一核心实现的 OpenAI API 客户端，覆盖 Responses API、Chat Completions 等 20+ 端点，类型由独立 openai-types crate 提供（1100+ 类型，从 Python SDK 自动同步）。通过 napi-rs、PyO3、WASM 提供 Node.js、Python 与浏览器绑定。特性包括流式解析、WebSocket 连接池、结构化输出、函数调用早期解析、对冲请求与 HMAC webhook 校验。面向构建 agent 工作流与跨平台嵌入 AI 层的开发者。
+实现 OpenAI Responses API、Chat Completions 及 20+ 端点的多语言客户端 SDK，以 Rust crate 为单一核心，通过 napi-rs、PyO3、WASM 提供稳定的 Node.js、Python 与浏览器绑定。提供类型安全的 Structured Outputs、流式事件助手、WebSocket 持久连接池、函数调用提前解析、hedged 请求与 webhook 签名校验等机制。未覆盖 Evals、Graders、legacy Completions 与组织 Admin API。README 附带与 async-openai、genai 及官方 openai SDK 的基准对比。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- Rust 单核心 + Node/Python/WASM 绑定，跨平台共享同一实现
-- Responses API 持久 WebSocket 模式与连接池（WsPool）
-- 类型安全结构化输出 parse::<T>()（schemars 自动生成 JSON schema）
-- 函数调用流式早期解析，arguments.done 即可开始执行本地工具
+- 单一 Rust 核心，Rust/Node/Python/WASM 四平台绑定均为 stable
+- WebSocket 持久连接（WsPool）用于 Responses API 多轮 agent 循环
+- parse::<T>() 结构化输出：从 Rust 类型自动生成 JSON schema 并反序列化
+- Stream FC 提前解析：函数调用参数完成即触发本地工具执行
 
 ## 适用场景
 
-- 在 Rust 项目中接入 OpenAI Responses API 与 Chat Completions
-- 跨平台应用（含浏览器/WASM）嵌入统一的 OpenAI 调用层
-- agent 工作流中降低 SDK 开销与尾部延迟（对冲请求、连接池）
+- 在 Rust 项目中接入 OpenAI API 开发 agent 应用
+- 跨平台应用（含浏览器 WASM）复用同一套 AI 客户端层
+- 多轮工具调用场景下使用 WebSocket 连接降低延迟
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API 客户端
+ · 领域:AI 生态/SDK与客户端
 
 ## 证据(README 行号)
 
-> L3:  Feature-complete OpenAI client for Rust , Node.js , and Python . Streaming, WebSockets, structured outputs, WASM. B
+> L3:  OpenAI client for Rust , Node.js , and Python . Streaming, WebSockets, structured outputs, WASM. Built for agentic 
 > L14: `openai-oxide` implements the full Responses API, Chat Completions, and 20+ other endpoints with **persistent WebSo
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `652c1b88baae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8498e0548cf3` · [字段定义](../../DATASET.md)*

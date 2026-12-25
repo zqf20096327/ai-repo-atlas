@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Akunda123/SVIXAGENT) · 个人维护 · 中文 README
 
-**用对话操作 Synthesizer V Studio/Instrument X 的 AI 音乐制作助手**
+**给 Synthesizer V/Instrument X 用户的对话式 AI 编曲助理**
 
-AKDAgent 是基于 DSH（DeepSeek Harness）的桌面客户端，面向 Synthesizer V Studio（SV1/SV2）、Instrument X 及 ACE Studio 用户：通过悬浮球或宿主侧栏面板对话，经跑在宿主内的 Lua 桥读写工程，提供 53 个 MCP 工具，覆盖音频分析与对轨、音符/音高线/参数编辑、旋律和声生成、歌词对位、音素咬字、伴奏织体、声库编辑与五线谱识别（内置本地 OMR）。支持 12 个内置模型提供方与订阅登录，语音输入为本地模型按需下载。限制：macOS 仅 Apple Silicon，桥每次进宿主需手动运行，同时间仅 1 个 SV + 1 个 IX。
+以 DSH（DeepSeek Harness）为底层、通过自然语言操作 Synthesizer V Studio（SV1/SV2）与 Instrument X 的桌面助手，Electron 客户端提供悬浮球与宿主侧栏面板两种对话入口，经部署到宿主 scripts 目录的 Lua 桥读写工程。覆盖 44 项功能：音频分析与分离、对轨、工程文件生成与编辑、音符批量编辑、旋律与和声生成、对位填词与歌词复核、音素与说唱处理、音高线、参数、IX 织体与技法标注、声库编辑、乐谱图片识别。需自填模型提供方 API 密钥或用订阅登录；桥需每次进宿主手动运行一次。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ AKDAgent 是基于 DSH（DeepSeek Harness）的桌面客户端，面向 Synthesi
 
 ## 能力要点
 
-- 53 个 MCP 工具 + Lua 桥 32 个 op，经本机文件交换读写工程
-- 44 项功能分 11 类：音频分析/音符编辑/旋律和声/歌词/音素/音高/参数/IX 织体/声库/OMR 识谱
-- 12 个内置模型提供方 + 6 家订阅登录；凭据仅存本机
-- 语音输入本地识别不上传；识谱引擎（悦谱 Dolce）全本地离线
+- 53 个 MCP 工具 + Lua 桥 32 个 op，读写 SV/IX 工程
+- 音频分析、人声/伴奏分离与识谱（OMR）全程本地运行
+- 44 项功能含旋律/和声生成、对位填词、说唱音素专项
+- 12 个内置模型提供方预设与六家订阅免密钥登录
 
 ## 适用场景
 
-- 在 SV/IX 里用自然语言批量改音符、音高线与参数
-- 从伴奏音频分析和弦并自动铺伴奏织体
-- 把五线谱图片或 MusicXML 导入工程、歌词对位填词
-- 用语音输入代替打字与助手对话
+- 用对话批量改音符、参数与音高线，替代手工逐项调整
+- 把乐谱图片或 MusicXML 导入成 SV 工程
+- 从伴奏音频扒和弦并铺 IX 织体
+- 给已有旋律配和声、对位填词并复核倒字/韵脚
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ AKDAgent 是基于 DSH（DeepSeek Harness）的桌面客户端，面向 Synthesi
 
 > L3: > **以 DSH（DeepSeek Harness）为底层、用对话操作 Synthesizer V Studio / Instrument X 的智能助手。**
 > L20: **AKDAgent 是一个以 DSH 为底层、用对话操作 Synthesizer V Studio / Instrument X 的智能助手。**
-> L178: - **分析音频**：速度 / 节拍 · 调性 · **和弦** · **情绪**（喜 / 宁静 / 愤 / 悲伤 四类）· 音高中位数（可只分析某一段）—— **很快**：3 分钟的伴奏**十秒上下**出结果
+> L187: 共 **44 项**，按主题分 11 类。哪个功能在哪个宿主可用有差异，见 §4.1；**ACE Studio 单列一章**（§五）。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9af8bf426834` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7e0af023f05e` · [字段定义](../../DATASET.md)*

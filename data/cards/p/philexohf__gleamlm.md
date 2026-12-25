@@ -2,15 +2,15 @@
 
 ⭐ 67 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
 
-**从零实现的大语言模型全栈训练平台，学习与实战 LLM 工程链路**
+**给 LLM 工程师的全栈训练平台：手写轨与工业轨逐层对照**
 
-覆盖数据管道、BBPE 分词器、Decoder-only 模型架构、预训练（DDP/BF16 AMP/WSD 调度/断点续训）、后训练（SFT/DPO/PPO/GRPO/OPD、LoRA）、量化与推理部署的双轨 LLM 工程项目。手写轨用 PyTorch 从零实现核心算法，工业轨对接 Megatron、TRL、PEFT、DeepSpeed，两轨消费同一份数据可逐层对照；另带浏览器训练控制台、OpenAI 兼容 API 服务与 lm-evaluation-harness 评测。面向 LLM 预训练与后训练工程师；注意 FSDP/DeepSpeed 仅冒烟验证，多卡全量训练未验证。
+从零实现的 LLM 工程实践项目，覆盖数据管道、BBPE 分词器、Decoder-only 模型架构、预训练（SFT/DPO/PPO/GRPO/OPD、LoRA）到推理部署全流程。双轨设计：手写轨用 PyTorch 从零实现核心算法，工业轨对接 Megatron/TRL/PEFT/DeepSpeed，两轨消费同一份 .bin/.idx 数据可逐层对照。带浏览器可视化训练控制台与 OpenAI 兼容推理 API。面向想理解原理并进入工业团队的大模型训练工程师；官方标注 MoE/Mamba 等为教学实现且多卡全量训练尚未验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 手写轨/工业轨双轨设计，消费同一份数据逐层对照
-- SFT、DPO、PPO、GRPO、OPD 与 LoRA 后训练全流程
-- Nano ~40M 模型单卡 12GB 显存即可完整训练
-- WebUI 可视化训练控制台与 OpenAI 兼容推理服务
+- 双轨设计：手写 PyTorch 实现与 Megatron/TRL/PEFT/DeepSpeed 工业轨消费同一份数据逐层对照
+- 最低单卡 12GB 消费级显卡即可完整训练 Nano/Lite 模型
+- 覆盖 SFT/DPO/PPO/GRPO/OPD 后训练全流程与 BBPE 分词器从零训练
+- WebUI 可视化控制台：任务卡启动训练、实时 loss/lr 曲线、加载 checkpoint 直接对话
 
 ## 适用场景
 
-- 从数据清洗到预训练、对齐、部署走通完整 LLM 训练链路
-- 在消费级显卡上复现小规模模型预训练与后训练实验
-- 对照手写实现与 Megatron/TRL 工业实现来理解算法细节
-- 用 WebUI 起训实验并加载 checkpoint 对话调试
+- 在单张 12GB 消费级显卡上完整走一遍预训练到后训练的链路
+- 对照手写实现与工业框架来理解 GQA/RoPE/LoRA 等技术细节
+- 训练出现 loss spike 或梯度异常时定位原因
+- 为团队协作提前熟悉 Megatron/TRL/vLLM 工具链
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `模型量化` · 领域:训练与推理
+`微调` `模型训练` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: # GleamLM —— 大语言模型全栈训练平台
 > L3: GleamLM 是一套从零实现的 LLM 工程实践项目，覆盖数据管道、BBPE 分词器、模型架构、预训练与后训练，以及推理服务全流程。平台采用双轨设计，手写轨基于 PyTorch 从零实现核心算法，工业轨兼容 Hugging Fac
 > L18: GleamLM 面向大语言模型预训练与后训练工程师，目标是理解原理和工业实战。
+> L34: 项目采用**双轨设计**：
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3717fb614cd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `157965cf3db3` · [字段定义](../../DATASET.md)*

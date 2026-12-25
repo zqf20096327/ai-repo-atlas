@@ -1,10 +1,10 @@
 # CYFARE/Mariana-Studio
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 个人维护
+⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CYFARE/Mariana-Studio) · [官网](https://cyfare.net/) · 组织维护
 
-**本地一体化语言模型研发工作室：训练、微调、Agent、IDE 与导出**
+**面向 LLM 研究者的一站式本地训练/微调/Agent/IDE 工作室**
 
-以单一本地 UI 组织七个工作区的语言模型研发环境，覆盖模型下载、从零训练与微调、Agent 设计与调度、Agentic IDE 编码、评测与 GGUF/ONNX/safetensors 导出。训练技术（Sprint-DRV、SAINT、AXIOM、NCM、AML/AMP）各配白皮书与 runbook。设备选择按 CUDA → Intel XPU → Apple MPS → CPU 自动切换，支持 8 GB 消费级 GPU 的低显存训练路径。通过 git clone 源码安装，仓库不附带任何 checkpoint。
+Mariana Studio 将语言模型研究流程整合进一个本地 UI：七个工作区覆盖模型发现下载、从零训练与 LoRA/全量微调、AML/AMP Agent 设计与调度、agentic 编码 IDE、评测与导出。核心技术机制包括 Sprint-DRV 单次前向混合训练、面向 8 GB 级消费 GPU 的显存优化、自动 CUDA→XPU→MPS→CPU 设备选择，以及 GGUF/ONNX/safetensors 无损导出。每项技术附带白皮书与 runbook。仓库不带预训练权重，需自备语料训练。AGPL-3.0 许可，Python 3.10+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 七个工作区共享一个本地 UI：训练、微调、Agent、IDE、部署一体化
-- 自动设备选择 CUDA/XPU/MPS/CPU，带每设备混合精度
-- 导出 LLaMA 架构 GGUF/ONNX/safetensors，供 llama.cpp/Ollama/ONNX Runtime 使用
-- 五项训练技术各附白皮书、runbook 与实现代码
+- 七个工作区共享一个本地 UI：模型获取、训练/微调/Agent/IDE/导出
+- Sprint-DRV 训练附带白皮书、runbook 与可复现的实测数据
+- 自动设备选择 CUDA → Intel XPU → Apple MPS → CPU，含逐设备混合精度
+- 导出 GGUF/ONNX/safetensors，可注册到 Ollama 并提供 OpenAI 兼容本地 API
 
 ## 适用场景
 
-- 在单张小显存消费级 GPU 上训练或微调语言模型
-- 把训练好的模型导出为 GGUF/ONNX 供本地推理运行时使用
-- 在一个工作台里设计、调试与调度 agent 流程
-- 通过 SSH/SFTP 远程文件夹做 agentic 编码开发
+- 在小显存消费级 GPU 上从零训练或微调小型语言模型
+- 在本地搭建 Agent 流程并用 agentic IDE 编码
+- 把训练好的模型导出为 GGUF/ONNX 供 llama.cpp 或 Ollama 运行
+- 按白皮书 runbook 复现论文级实验测量
 
 ## 场景标签
 
-`Agent 框架` `模型训练` `微调` `模型评测` · 领域:Agent 开发
+`模型训练` `微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L23: fine-tune local or Hugging Face checkpoints, build and schedule agents, code in
 > L33:  Data, training, fine-tuning, agents, IDE, evaluation and deployment behind a single local UI.
-> L45:  Lossless AR export to GGUF, ONNX and safetensors, ready for llama.cpp, Ollama or ONNX Runtime.
-> L70: |💻|**IDE**|Agentic coding in project workspaces with skills, diagnostics, snapshots, revert and Ask/Edit/Auto modes
+> L52: Seven workspaces share one local UI: three ways to get a model, three ways to
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `afca7d3ed7db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1886882ef74c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/khalilgihub/android-black-screen-rescue) · 个人维护
 
-**盲屏安卓手机救援工具：AI/手动开启 USB 调试救数据**
+**黑屏安卓手机救回工具：AI 视觉代理辅助开启 USB 调试与数据备份**
 
-通过单一 libusb 句柄同时走 AOA 2.0 HID 与 Raw MTP 双通道的 Python 脚本 phone_bridge.py：向黑屏手机发送按键、锁屏密码与设置导航，并拉取实时截图到 latest.png，从而在无 ADB、无 HDMI、无 TalkBack 的前提下开启开发者选项与 USB 调试，最终用 scrcpy 投屏并用 adb pull 备份数据。可交给具备视觉能力的 AI 编码代理自动执行，也可按手动步骤逐步操作。仅支持 Windows（需 Zadig 换驱动），Linux/macOS 需原生 libusb。
+面向屏幕完全损坏的安卓手机的数据恢复工具：通过 libusb 在同一 USB 句柄上同时使用 AOA 2.0 HID（虚拟触摸屏/键盘/鼠标）与 Raw MTP（拉取截图与存储），实现唤醒、滑动、输入 PIN/密码或绘制九宫格图案，并经 MTP 截图让视觉型 AI 代理代为导航设置界面，最终开启开发者选项与 USB 调试并启动 scrcpy 投屏。仅 Python 标准库，无 pip 依赖；需 Windows + Zadig 替换 WinUSB 驱动，Samsung/Pixel 重启后 BFU 状态受限。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单 libusb 句柄并发 AOA 2.0 HID + Raw MTP 双通道，无第三方 Python 包
-- 按步截图 latest.png 使黑屏手机界面可视化
-- 可交给视觉型 AI 编码代理按 AI_AGENT_PROMPT.md 自动导航设置界面
-- approve-rsa 自动完成 RSA 授权弹窗确认并校验 adb devices
+- 同一 libusb 句柄双通道 AOA 2.0 HID + Raw MTP，零第三方 Python 包
+- 支持 PIN/密码（全可打印 US-ASCII）与 3×3 图案锁的校准触摸绘制
+- Tkinter 桌面 GUI 与 CLI 双形态，附带 AI 代理提示词文件 AI_AGENT_PROMPT.md
+- 图案仅发送一次且不自动重试的安全机制
 
 ## 适用场景
 
-- 屏幕完全损坏且从未开启 USB 调试的安卓手机数据救援
-- 无 HDMI 输出的手机外接电脑投屏与鼠标键盘操作
-- 解锁密码输入后截图确认界面再继续操作
-- 救回前备份相机照片、截图等目录
+- 屏幕摔坏且从未开启 USB 调试时救回手机数据
+- 让视觉型 AI 代理代替盲操作导航手机设置界面
+- 黑屏手机上完成 40 GB 级完整备份后再送修
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:设备工具/数据恢复
 
 ## 证据(README 行号)
 
 > L16: `phone_bridge.py` talks to **two USB protocols over the exact same `libusb` (`WinUSB`) handle** using zero third-pa
-> L38: 5. **(Recommended) A vision-capable AI coding agent** — e.g. **Google Antigravity**, **Claude Code**, **Cursor**, *
-> L53: ## Manual Step-by-Step Guide (No AI Required)
+> L49: 5. **(Recommended) A vision-capable AI coding agent** — e.g. **Google Antigravity**, **Claude Code**, **Cursor**, *
+> L74: Instead of manually guessing menu positions on your phone brand's Settings layout, hand this repo to any **vision-c
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b982e051a5f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c557abe1536c` · [字段定义](../../DATASET.md)*

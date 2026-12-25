@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机端管理本地 AI 编码 agent 的 Web 界面**
+**手机端网页界面：远程监控与操控本地 Herdr 中的编码 agent**
 
-Shepherdr 是 Herdr 的配套 Web 界面，运行在本机私有 HTTPS 地址上，用户可用手机查看 agent 状态（working/blocked/done 等）、读取并向终端发送按键与快捷键、接收通知、预览与下载 agent 共享的文件，以及通过双向工单回答 agent 的提问或下发任务。依赖本机运行的 Herdr 0.9.0+ 或 Herdr app；认证采用 passkey 信任设备机制；提供 Linux/macOS 二进制包、go install 与源码构建三种安装方式。
+以 Go 编写的自托管 Web 服务，与本机 Herdr TUI 或 Herdr app 并行运行，通过私有 HTTPS 地址（如 Tailscale Serve）从手机查看 agent 状态（working/blocked/done/error）、读取并操控终端、向运行中的 agent 发送文件与快捷键。提供双向工单（agent 提问、用户答复或派任务）、文件共享（agent 调 shepherdr share）、浏览器推送通知。鉴权用 passkey，无需账号；要求本机 Herdr 0.9.0+ 且同一 OS 账户运行。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Shepherdr 是 Herdr 的配套 Web 界面，运行在本机私有 HTTPS 地址上
 
 ## 能力要点
 
-- 手机端查看 agent 状态并直接操作终端（读输出、发文本/快捷键）
-- 双向工单系统：agent 请求决策，用户回复并注入 agent 终端
-- agent 可运行 shepherdr share 共享文件供预览/下载
-- passkey 信任设备登录，默认仅监听 loopback
+- 手机端查看 agent 状态并直接读写终端、发送按键与快捷键
+- 双向工单：agent 用 shepherdr ticket 请求决策，用户答复或派任务
+- agent 通过 shepherdr share 共享文件，支持预览与下载
+- passkey 登录与设备信任管理，默认仅监听 loopback
 
 ## 适用场景
 
-- 离开电脑时用手机监控并干预正在运行的编码 agent
-- agent 被阻塞或需要决策时通过推送通知及时响应
-- 在手机上查看 agent 生成的截图或文件
+- 离开电脑时用手机查看和推进编码 agent 的工作
+- agent 被阻塞时收到推送通知并远程答复其提问
+- 让 agent 把生成的截图或文件分享到手机上预览
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/agent 编排
 
 ## 证据(README 行号)
 
 > L19: Shepherdr lets you check and control your local Herdr workspaces, terminals, and agents from your phone. It runs on
-> L21: - **Agent status** — See working, blocked, idle, done, unknown, or error (Herdr app), and spot agents that need you
-> L26: - **Two-way tickets** — Answer agent questions, give agents tasks, and group tickets into projects (`shepherdr tick
+> L23: - **Agent shortcuts** — Keys and slash commands for Claude Code, Codex, Gemini, Antigravity, Grok, oh-my-pi, and op
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `247153b73680` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `17cb98b834a7` · [字段定义](../../DATASET.md)*

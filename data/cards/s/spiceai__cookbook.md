@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
 
-**Spice.ai OSS 官方示例集：数据与 AI 应用的上手配方**
+**Spice.ai OSS 示例配方集：教开发者上手数据与 AI 应用**
 
-Spice.ai OSS 的 cookbook 仓库，收录按场景组织的示例配方（recipes），每个配方为独立可运行示例，演示 Spice.ai 运行时的特定用法：联邦 SQL 查询、数据加速器、本地与托管模型接入、向量/全文混合检索、多种数据连接器与目录连接器、客户端 SDK（Rust/Python/Go/JavaScript/Java）、Kubernetes/Docker 部署、性能基准与安全配置。面向需要用 Spice.ai 构建和部署数据与 AI 应用的开发者。
+Spice.ai OSS 官方 Cookbook，收录按场景组织的自包含示例配方：联邦 SQL 查询（S3+PostgreSQL）、数据加速器、混合检索（BM25+向量）、在 SQL 中调用 LLM 的 ai() 函数、本地运行 Llama/Qwen/DeepSeek/GLM/Kimi 等模型、约 30 种数据连接器与目录连接器、Superset/Grafana 可视化客户端、Rust/Python/Go/JS/Java SDK 查询示例，以及 Kubernetes/Docker/微服务等部署配方。面向使用 Spice.ai 构建数据与 AI 应用的开发者，每条配方独立演示一个用例或集成。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Spice.ai OSS 的 cookbook 仓库，收录按场景组织的示例配方（recipe
 
 ## 能力要点
 
-- 覆盖数据连接器、目录连接器、模型接入、检索、部署、SDK 的配方目录
-- 本地模型运行配方：llama.cpp/Metal 在 Mac 上运行 Qwen/GLM/DeepSeek/Kimi
-- Hybrid-Search 结合关键词与向量检索；`ai()` SQL 函数在查询中调用 LLM
-- 部署配方含 Kubernetes、Docker、Sidecar 与微服务架构
+- SQL 内直接调用 LLM 的 ai() 函数与 Text-to-SQL 配方
+- 本地运行 Llama/Qwen/DeepSeek/GLM/Kimi 多个模型的配方
+- 约 30 种数据连接器（S3/Postgres/Kafka/Delta Lake 等）
+- 五种语言客户端 SDK 查询示例与部署架构配方
 
 ## 适用场景
 
-- 按配方快速上手 Spice.ai 的联邦 SQL 与数据加速
-- 查找在本地 Mac 运行开源模型的示例
-- 为 Superset/Grafana 等客户端接入 Spice 数据源
+- 学习用 Spice 做联邦 SQL 查询与数据加速
+- 参照配方在 MacBook 本地跑大模型
+- 把 Spice 接入 Superset/Grafana 做可视化
+- 用 SDK 从 Rust/Python/Go 等查询 Spice
 
 ## 场景标签
 
@@ -39,7 +40,6 @@ Spice.ai OSS 的 cookbook 仓库，收录按场景组织的示例配方（recipe
 
 > L1: # Spice.ai OSS Cookbook
 > L3: Welcome to the Spice.ai OSS Cookbook—a comprehensive collection of recipes for building and deploying data & AI appl
-> L49: - Language Model Evaluations - Use Spice to evaluate language models. Spice `v1.x` only: the evaluation subsystem w
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `70bffb19cadf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4cb4c22e9679` · [字段定义](../../DATASET.md)*

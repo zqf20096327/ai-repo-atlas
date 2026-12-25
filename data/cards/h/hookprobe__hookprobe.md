@@ -1,10 +1,10 @@
 # hookprobe/hookprobe
 
-⭐ 55 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
+⭐ 55 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 个人维护
 
-**面向家庭/高校网络的本地优先安全操作系统与入侵防护**
+**面向家庭/小型网络的本地优先安全操作系统**
 
-HookProbe OS 是一个本地优先的安全操作系统（当前 v0.0-26 预发布），在树莓派 CM5 上运行，提供网络观测、威胁检测（NAPSE/QSecBit/HYDRA）、证据图谱与统一管理界面。所有管理客户端通过统一管理 ABI 与唯一配置写入器 cfgd 交互，配置采用所有者签名与 trial/回滚机制。本地防护不依赖云、账户或 AI 服务；AEGIS 将授权意图确定性收敛为系统状态，AI 仅辅助规划不执行。许可为源码可得：家庭网络与高校研究免费，商用需商业许可。
+HookProbe OS 是一个本地优先的网络安全操作系统，运行在 Raspberry Pi CM5 上：通过 heqk 内核观测网络流量，经 NAPSE 等组件做威胁检测，将信号汇入统一证据模型，并通过 Mission Control 网页界面与 hsh 管理 shell 提供运营工作区。配置采用所有者签名与试运行自动回滚机制；检测与执行在设备本地完成，不强制依赖云端、账号或 AI 服务。当前为 v0.0-26 预发布，生产就绪度自评 72%，AI 规划器为可选项且不负责策略执行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HookProbe OS 是一个本地优先的安全操作系统（当前 v0.0-26 预发�
 
 ## 能力要点
 
-- 统一管理 ABI + 唯一配置写入器 cfgd，配置需所有者签名并支持 trial/自动回滚
-- 本地包检测与阻断，不依赖云或 AI 服务即可防护
-- Mission Control 设备端 Web UI，多工作区共享同一证据模型
-- 未来硬件规划 RK3588 NPU 与 M.2 AI 加速卡插槽，检测模型可本地运行
+- 本地检测与执行，不要求云连接、账号或 AI 服务
+- 所有者签名配置，试运行失败自动回滚到上次有效设置
+- 单一管理 ABI 与唯一配置写入者 cfgd，支持 hsh/Web UI/工具三类客户端
+- 证据图谱连接资产、事件、检测与响应，多工作区共享同一事实
 
 ## 适用场景
 
-- 为家庭或小型办公室网络提供本地网关级入侵检测与防护
-- 高校研究环境中部署并研究网络安全检测
-- 以签名配置和可回滚变更方式安全管理网络设备
+- 为家庭或小型办公室网关提供入侵检测与防护
+- 运营者在一个界面内完成观测、检测、调查与响应
+- 离线或断网环境下独立运行本地安全防护
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ HookProbe OS 是一个本地优先的安全操作系统（当前 v0.0-26 预发�
 
 ## 证据(README 行号)
 
-> L41: HookProbe OS is designed to put practical security within reach: a local-first security operating
-> L109: State an outcome instead of hand-editing a pile of device settings. AEGIS is designed to reconcile
-> L132: |**Local packet and policy path**|Examines supported traffic and applies an explicit, locally enforceable verdict.
+> L93: Inspect and respond at the device, without making cloud connectivity, an account, or an AI service a
+> L111: State an outcome instead of hand-editing a pile of device settings. AEGIS is designed to reconcile
+> L138: |**AEGIS**|Reconciles authorized intent into system state; optional AI assists planning but does not enforce it.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4b946b80e49c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d8b2cdec93aa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 70 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
 
-**跨平台开源桌面 agent：自然语言让 AI 替你操作电脑**
+**自然语言控制桌面操作的开源 agent，带计划审批与撤销**
 
-本地优先的桌面 agent，运行于 Windows、macOS 与 Linux 之上（非操作系统内核）。将文字或语音请求转为经验证的计划，经五级权限门与风险评分审查后才执行，支持事后撤销文件、剪贴板、环境变量等更改，并为执行过的任务提供可验证的签名回执。模型可自备 API key、使用订阅或经 Ollama/内置 llama.cpp 本地运行；语音识别与发声在本机完成。安装包未经签名/公证，首次安装需手动放行。
+本地优先的桌面 agent，将文字或语音请求转为经过校验的执行计划：每步标注权限层级与风险分，风险步骤需用户批准；内置三类审查者（复核模型、安全审查者、可选本地模型 Gnomon）可拦截计划但不可移除批准。执行后支持按任务撤销文件、剪贴板、环境变量等改动，并为已执行任务生成可验证的签名回执。支持自有 API key、订阅登录或经 Ollama/内置 llama.cpp 的本地模型，语音识别与合成在本机运行。提供 Windows/macOS/Linux 安装包。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 计划先行：每步带权限层级与风险评分，高危步骤需人工 Approve
-- 三个审查者（对照模型、安全审查、可选本地 Gnomon 模型）可拦截计划
-- 每步标注可否撤销，Undo 可恢复文件、剪贴板、环境变量、音量等
-- 162 类动作，支持自有 key（OpenAI/Gemini/Claude/OpenRouter/Meta）或本地模型
+- 计划先行：权限层级、风险评分与三重审查者机制
+- 每步标注 Can undo/Can't undo，支持按任务撤销改动
+- 签名任务回执，可用一条命令验证
+- 162 种动作类型，21 个可执行 specialist，支持文本/语音/手势/注视等多通道输入
 
 ## 适用场景
 
-- 用打字或说话的方式让 AI 代为完成桌面、文件、Git、浏览器等操作
-- 需要在执行不可逆操作前有人工审批和安全审查
-- 希望语音识别与本地模型在本机运行、减少云端依赖
+- 用对话或语音让 agent 代为执行文件、浏览器、Git 等桌面操作
+- 对有风险或不可逆的系统操作要求先审批、后执行、可撤销
+- 在本地模型/本地语音下使用桌面自动化
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L69: Heliox controls your computer with natural language, voice, and opt-in gestures: it plans supported work, applies p
-> L71: Heliox OS is an MIT-licensed, local-first desktop agent for Windows, macOS, and Linux. It translates typed or spoke
-> L24:  existing Codex or Claude subscription, or a local model through Ollama or the built-in llama.cpp runner. Speech
+> L70: Heliox OS is an MIT-licensed, local-first desktop agent for Windows, macOS, and Linux. It translates typed or spoke
+> L68: Heliox controls your computer with natural language, voice, and opt-in gestures: it plans supported work, applies p
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f30fd98a81a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c3b1187dbc55` · [字段定义](../../DATASET.md)*

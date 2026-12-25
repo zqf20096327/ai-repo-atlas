@@ -2,16 +2,16 @@
 
 ⭐ 73 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexarevalo9/ticktick-mcp-server) · 个人维护
 
-**为 AI 客户端接入 TickTick 任务管理的 MCP 服务器**
+**让 AI 助手通过 MCP 管理 TickTick 任务与项目的服务器**
 
-基于 Node.js 的 Model Context Protocol 服务器，封装 TickTick Open API，向 AI 客户端暴露 11 个工具：任务的增删改查、完成、子任务管理，以及项目的增删改查（支持 list/kanban/timeline 视图与 TASK/NOTE 类型）。采用 OAuth2 认证，通过浏览器授权流程生成访问令牌（有效期 180 天）。面向使用 Claude Desktop 等 MCP 客户端的开发者，提供 npx 运行、Docker 与 Smithery 安装方式。
+对接 TickTick API 的 MCP 服务器，向 AI 助手（如 Claude Desktop）暴露 16 个工具：任务与项目的增删改查、子任务管理、优先级/提醒/重复规则设置、批量更新、收件箱与已完成任务查询、用户信息获取。采用 OAuth2 认证，需在 TickTick 开发者平台注册应用获取凭据。通过 stdio 本地运行，凭据保存在本机环境。README 列明两个已知接口问题及 workaround。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 11 个工具覆盖任务/项目/子任务的完整 CRUD 操作
-- 完整 OAuth2 授权流程与访问令牌管理（180 天有效期）
-- 支持任务优先级、iCalendar 提醒与 RFC 5545 重复规则
-- 提供 npx、Docker、Smithery 三种安装运行方式
+- 16 个 MCP 工具覆盖任务/项目全生命周期操作
+- 完整 OAuth2 认证流程与 .env 凭据管理
+- 每个工具独立 Zod schema，同一 schema 用于描述与校验
+- 支持 NPX、Smithery 自动安装与 Docker 构建三种途径
 
 ## 适用场景
 
-- 在 Claude Desktop 中通过对话创建和管理 TickTick 任务
-- 让 AI 助手读取项目与任务列表以获取上下文
-- 自动化设置带提醒与重复规则的任务
+- 通过 Claude Desktop 用自然语言管理 TickTick 待办任务
+- 批量创建/更新/删除任务实现自动化整理
+- 查询指定日期范围内的已完成任务做复盘
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:生产力/任务管理集成
 
 ## 证据(README 行号)
 
-> L1: # TickTick MCP Server
-> L3: MCP Server for the TickTick API, enabling task management, project organization, habit tracking, and more.
+> L5: MCP Server for the TickTick API, enabling AI assistants to manage tasks and projects.
+> L176: - **It runs on your machine.** The server uses stdio, so your credentials stay in your own environment. The tradeo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f7b772cd98df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1074f4eea721` · [字段定义](../../DATASET.md)*

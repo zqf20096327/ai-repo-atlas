@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
 
-**开源赛车模拟遥测分析应用：圈速对比与可选 AI 驾驶指导**
+**开源模拟赛车遥测与圈速分析桌面应用，含 AI 教练**
 
-读取 iRacing、LMU、ACC 等赛车模拟游戏的遥测数据，提供实时仪表盘、圈速记录到本地数据库、圈速分析与对比、3D 回放、调校目录与社区设置范围比较，数据全部存储在本机 SQLite。AI 教练与 AI 分析为可选功能：在设置中填入 API key，直连提供商；也可参照指南配置本地 AI。Windows 安装包分发，控制台游戏需配合 Windows 主机经有线网络转发 UDP。
+面向模拟赛车玩家的遥测采集与分析工具：驾驶时提供实时仪表盘与游戏/OBS 覆盖层，会话后自动记录每圈数据到本地 SQLite 数据库，支持圈速对比、弯角检测、3D 回放、调校目录与驾驶历史追踪。AI 教练与对话为可选功能，需在设置中填入 API key（支持多提供商），也可配置本地 AI；核心录制分析不依赖 AI。提供 Windows/macOS/Linux 安装包，数据全部留在本地，无账号或订阅。目前为 Alpha 阶段软件。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 7 款赛车游戏的遥测捕获（自动检测或 UDP 配置）
-- 圈速对比、弯角检测、遥测轨迹与 3D 回放
-- 可选 AI 教练：API key 直连提供商或本地 AI，不经中间服务器
-- MoTeC 日志导入、OBS/Streamlabs 浏览器源 overlay、16 种界面语言
+- 实时遥测仪表盘与 OBS/Streamlabs 浏览器源覆盖层
+- 圈速自动记录、并排对比与弯角级分析、3D 回放
+- 可选 AI 教练：驾驶技巧与调校反馈，支持 API 或本地运行
+- 支持 7 款赛车游戏（iRacing、ACC、AC Evo、LMU、AMS2、F1 25、Forza）
 
 ## 适用场景
 
-- 分析自己在第 3 弯为什么比他人慢并对比圈速差异
-- 浏览社区快速调校并比较设置范围
-- 直播时通过 overlay 显示遥测与计时信息
-- 全程本地存储、无云账号的圈速数据管理
+- 记录并逐弯分析模拟赛车的圈速与驾驶表现
+- 驾驶时获取实时语音领航与进站策略提示
+- 社区调校数据的浏览与对比
+- 直播时叠加计时与排名覆盖层
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  Free, open-source sim racing telemetry app: real-time dashboard, lap analysis and iterative experiments for car set
-> L30: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
-> L112: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
+> L5:  The complete sim racing companion. Free, open-source sim racing telemetry, lap analysis, live dashboards, overlays,
+> L34: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
+> L118: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `11a2c8130cac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `196b6285773c` · [字段定义](../../DATASET.md)*

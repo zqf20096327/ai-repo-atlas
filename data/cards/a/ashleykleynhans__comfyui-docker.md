@@ -2,9 +2,9 @@
 
 ⭐ 61 · Shell · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashleykleynhans/comfyui-docker) · 个人维护
 
-**为 ComfyUI 提供 Docker 镜像与 RunPod 部署模板**
+**为开发者在 RunPod/本地以 Docker 部署 ComfyUI 的镜像**
 
-将 ComfyUI 打包为多个 Docker 镜像变体，按 CUDA 12.4/12.8 与 Python 3.11/3.12 组合区分，内置 ComfyUI v0.49.0、Jupyter Lab、code-server、rclone、CivitAI Downloader 等组件。主要面向 RunPod 云 GPU 平台提供部署模板，也可本地通过 docker run 启动；提供端口映射、环境变量（如 --lowvram 等额外参数）与日志文件路径说明。自建镜像需编辑 docker-bake.hcl 并缓存模型，模型缓存要求至少 32GB 系统内存。
+提供预装 ComfyUI 的 Docker 镜像，内置 CUDA/Torch/Python 环境组合（CUDA 12.4/12.8 × Python 3.11/3.12），并附带 Jupyter Lab、code-server、runpodctl、CivitAI Downloader 等配套工具。针对 RunPod 云 GPU 平台提供部署模板，区分 RTX 5090 与非 5090 GPU 对应的 CUDA 版本；也支持本地通过 docker run 启动，暴露 ComfyUI、Code Server、Jupyter Lab 等端口。构建镜像时缓存模型需至少 32GB 系统内存。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 4 个镜像变体覆盖 CUDA 12.4/12.8 × Python 3.11/3.12 组合
-- 内置 Jupyter Lab、code-server、runpodctl、rclone、CivitAI Downloader 等工具
-- 提供 RunPod 部署模板，区分 RTX 5090 与非 5090 GPU 类型
-- 支持 --lowvram、--disable-xformers 等通过环境变量传入 ComfyUI 参数
+- 四种镜像变体覆盖 CUDA 12.4/12.8 与 Python 3.11/3.12 组合
+- 提供 RunPod 一键部署模板，区分 RTX 5090 与非 5090 GPU
+- 镜像内含 Jupyter Lab、code-server、rclone、CivitAI Downloader 等工具
+- 支持通过 EXTRA_ARGS 传递 ComfyUI 命令行参数（如 --lowvram）
 
 ## 适用场景
 
-- 在 RunPod 上一键部署 ComfyUI 云端环境
-- 本地用 Docker 运行带 NVIDIA GPU 的 ComfyUI
-- 为 RTX 5090 选择 CUDA 12.8 镜像变体
-- 使用 Jupyter Lab 或 code-server 进行远程开发
+- 在 RunPod 云 GPU 上快速部署 ComfyUI 环境
+- 本地 NVIDIA GPU 环境下以容器方式运行 ComfyUI
+- 按自定义节点需求选择 Python 3.11 或 3.12 镜像
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L1: # Docker image for ComfyUI: The most powerful and modular stable diffusion GUI, api and backend with a graph/nodes i
-> L26: * ComfyUI v0.49.0
 > L39: This image is designed to work on RunPod.
+> L87: docker run -d \
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `cfdc90a38a59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a55ba2812c66` · [字段定义](../../DATASET.md)*

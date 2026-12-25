@@ -2,9 +2,9 @@
 
 ⭐ 73 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 个人维护
 
-**让 AI agent 操控你已登录的 Chrome 并可中途向用户询问的 MCP 服务器**
+**让 AI agent 操作你已登录的 Chrome 并可中途向你请求 2FA 的 MCP 服务器**
 
-由 Chrome 扩展与 MCP 服务器两部分组成：AI 客户端通过 MCP 协议调用服务器，服务器经扩展驱动用户当前已登录的 Chrome 浏览器，提供 47 个工具（导航、截图、点击、填写、网络监控等）。核心机制是 human-in-the-loop：agent 遇到 2FA 验证码、CAPTCHA 或敏感操作时可暂停并向页面上的用户提问；支持最多 20 个并发 agent，各占独立着色标签组。本地运行、MIT 许可、无账号与遥测。依赖 Chrome 扩展与 MCP 服务器配对（1.35+ 需一次性配对码）。
+由 Chrome 扩展与 MCP 服务器两部分组成：扩展将用户已登录的真实 Chrome 暴露给 agent，服务器提供 47 个浏览器工具（导航、截图、点击、填表、网络监控等）。核心机制是 human-in-the-loop——agent 遇到 2FA、CAPTCHA 或敏感操作时可暂停并向页面上的用户提问；扩展弹窗提供一键暂停全部 agent。通过 claude mcp add 或客户端配置注册，扩展与服务器 1.35.1 起自动配对。后台非可见标签页的鼠标键盘输入受 Chrome 限制，工具会如实报错。MIT，本地运行，无账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 提供 47 个浏览器操作工具，经扩展驱动用户已登录的真实 Chrome
-- browser_ask_user 支持 2FA/CAPTCHA/敏感操作时中途询问用户
-- 支持最多 20 个并发 agent，各自独立着色标签组
-- 扩展与服务器无遥测，本地运行，MIT 许可
+- 47 个浏览器工具，通过 Chrome Debugger API 支持严格 CSP、跨域 iframe、shadow DOM 页面
+- browser_ask_user 工具支持中途请求 2FA/CAPTCHA/凭据输入
+- 最多 20 个并发 agent，各用独立颜色标记的标签组
+- 扩展与服务器本地运行，无遥测、无账号
 
 ## 适用场景
 
-- 在无 API 的内部仪表盘或管理面板上自动执行已登录操作
-- 让 agent 读取 Gmail 验证码完成登录流程
-- 以真实用户浏览器对自己的产品做端到端 QA
-- 自动填写表单，敏感步骤前暂停征求确认
+- 让 agent 在我已登录的 Gmail、内部门户、分析后台等无 API 的站点上完成任务
+- 自动化流程中遇到 2FA 或 CAPTCHA 时由我人工介入后继续
+- 用真实用户浏览器对我自己的产品做端到端注册流程 QA
+- 同时跑多个 agent，各自在独立标签组里工作
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L3: Your agent in the Chrome you're already signed into. It can stop and ask you for a 2FA code. MIT, runs on your machi
-> L58: ||Browser MCP|Playwright MCP|BrowserMCP.io (`BrowserMCP/mcp`)|mcp-chrome (`hangwin/mcp-chrome`)|
+> L20: 2. Register the server. The extension does nothing on its own:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `9c03a1679372` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ba186f52e9cb` · [字段定义](../../DATASET.md)*

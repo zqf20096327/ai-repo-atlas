@@ -1,10 +1,10 @@
 # DA3M0/Cheetah
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护 · 中文 README
+⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
-**给开发者的本地 LLM 推理引擎：Rust 编写，CPU/Vulkan 双后端**
+**本地 LLM 推理引擎与 OpenAI 兼容 API 网关，面向 agent 与边缘场景**
 
-用 Rust 和 C 编写的本地语言模型 CLI 与 OpenAI 兼容 API 网关，运行 Safetensors 解码器模型。核心机制包括 Ant 分层内存（按张量在 VRAM/RAM/Disk 间调度真实内存页）、原生 CPU 后端（mmap BF16 权重、AVX2 SIMD、int8 KV 缓存）与 Vulkan GPU 后端；提供 cheetah init 将 Hugging Face 模型转换为 prepared 目录格式，不支持 GGUF。通过 cheetah serve 暴露 /v1/chat/completions（SSE 流式、工具调用、API key），并内置 MCP server/client 双向能力。安装器支持 Linux/macOS；macOS GPU（MoltenVK）与 Windows 安装包为后续计划。
+用 Rust 和 C 编写的本地语言模型 CLI 与 OpenAI 兼容 API 网关：运行 Safetensors 解码器模型（不支持 GGUF），提供 CPU（AVX2/BF16 mmap）与 Vulkan 双后端，带 Ant 分层内存机制按张量在 VRAM/RAM/磁盘间调度。提供 /v1/chat/completions（SSE 流式、工具调用、API key、JSON 结构化输出）、内置 MCP server 与 MCP client 双向能力，支持 LLaVA-OneVision 类视觉模型（image feature）。安装为源码优先路径：一键安装脚本或 cargo build，Windows 暂无安装器，macOS 安装路径尚待端到端验证。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI 兼容 API 网关（/v1/chat/completions，SSE 流式、工具调用、API key）
-- Ant 分层内存：per-tensor VRAM/RAM/Disk 页级驻留控制
-- CPU 与 Vulkan 双后端，支持运行时 Q8/Q4 量化与 int8 KV 缓存
-- MCP 双向：serve 内置 MCP server，CLI 可作为 MCP client 接入外部工具
+- OpenAI 兼容 /v1/chat/completions 端点：SSE 流式、工具调用、API key、JSON 语法约束输出
+- Ant 分层内存：按张量页级 VRAM/RAM/Disk 驻留控制
+- 内置 MCP server（POST /mcp）与 MCP client（agentic 工具循环）双向支持
+- CPU/Vulkan 双后端，支持 Q8/Q4 运行时量化与 int8 KV cache
 
 ## 适用场景
 
-- 在本地机器运行 Qwen 等开源模型进行对话
-- 为 Agent 提供 OpenAI 兼容的本地推理端点
-- 通过 MCP 协议把模型接入工具调用工作流
-- 在受限内存的边缘设备上用分层内存运行模型
+- 在本地为 agent 提供 OpenAI 兼容的模型推理端点
+- 边缘设备上用分层内存控制模型内存占用
+- 通过 MCP 让模型调用外部工具完成 agentic 任务
+- 消费 Hugging Face 上的 Qwen2 等开源模型做本地推理
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3: **Cheetah** is a local language-model CLI and OpenAI-compatible API gateway, written in Rust and C. It runs Safetens
 > L11: |🔌 **OpenAI-compatible API**|`/v1/chat/completions` with SSE streaming, tool calls, API keys|
+> L12: |🧰 **MCP, both directions**|**Server**: built into `cheetah serve` — the model is exposed at `POST /mcp` for any MC
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eaf1d701e438` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7f28cbafe511` · [字段定义](../../DATASET.md)*

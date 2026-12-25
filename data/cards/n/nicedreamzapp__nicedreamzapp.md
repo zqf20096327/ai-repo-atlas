@@ -2,15 +2,15 @@
 
 ⭐ 32 · Swift · 推送 2026-12-24 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**个人开发者主页：本地/端侧 AI 工具与 iOS 应用集锦**
+**个人开发者主页：本地/端侧 AI 工具与 App 作品集**
 
-nicedreamzapp 是开发者 Matt Macosko 的个人 GitHub 主页，围绕'在自有硬件上运行本地 AI'展示多个开源仓库与移动应用：Claude Code 本地回退工具、本地 agent 排行榜、Apple Silicon 上的 MLX 模型运行时、浏览器 agent，以及 RealTime AI Cam 等 5 款离线 iOS/Android 应用。页面还包含下载量统计表、机器人项目规划与求职联系方式。内容以项目清单和自述数据为主，未提供统一安装说明。
+Matt Macosko 的 GitHub 个人主页 README，汇总其开源项目与移动应用：以鸡舍看护为起点的本地视觉模型，扩展到 Claude Code 本地回退工具、浏览器 Agent、Apple Silicon 上的 MLX 模型运行时、RealTime AI Cam 等多款 iOS/Android 应用，并附下载量统计表。无统一产品本体与安装说明，各项目独立成仓库；作者声明开放求职（on-device/local AI 方向）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@ nicedreamzapp 是开发者 Matt Macosko 的个人 GitHub 主页，围绕'在自�
 
 ## 能力要点
 
-- Claude Code Local：达到用量上限后切换到本地模型继续编码
-- RealTime AI Cam：离线识别 601 类物体、OCR 与 LiDAR 测深
+- Claude Code Local：达 Claude 用量上限后回退到本地模型继续编码
 - nemotron-omni-mlx：为 NVIDIA Nemotron Omni 编写的 Mac 运行时
-- 页面含自动更新的应用下载量统计表
+- RealTime AI Cam：离线识别 601 类物体、OCR、LiDAR 测距
+- 含 5 款上架 App 的下载量与评分数据表
 
 ## 适用场景
 
-- 了解该开发者在本地/端侧 AI 方向的开源项目
-- 在 Claude 用量耗尽时改用本地模型继续编码
-- 寻找离线运行的相机识别类移动应用
+- 浏览该作者的本地 AI 编码与端侧视觉工具清单
+- 了解 Apple Silicon 上 MLX 模型移植项目
+- 联系作者洽谈 on-device/local AI 相关工作
 
 ## 场景标签
 
- · 领域:本地 AI 工具/移动应用（个人项目集）
+ · 领域:个人开发者作品集/本地 AI 工具
 
 ## 证据(README 行号)
 
-> L21: **Run AI on your own machine**
-> L36: **Models on Apple Silicon**
+> L1: Matt Macosko. Something was eating my chickens. That is the whole origin story. Local AI on Apple Silicon. Humboldt 
+> L19:  02. The toolbox. Click anything, it&#x27;s all open source
+> L23: 🧠 **Claude Code Local** · ⭐ ** 3,700+ stars, 661 forks **. Hit your Claude limit? Type exit and keep coding on a mo
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ba50f0d926b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dda429f38d00` · [字段定义](../../DATASET.md)*

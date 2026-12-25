@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/couchbase/mcp-server-couchbase) · [官网](https://docs.couchbase.com/mcp-server/1.1/reference/common-overview.html) · 组织维护
 
-**连接 AI 代理与 Claude/Cursor 等 LLM 到 Couchbase 数据库的 MCP 服务器**
+**自托管 MCP 服务器，让 AI 客户端连接 Couchbase/Capella 数据**
 
-自托管的 MCP 服务器，提供三个子命令：operational 连接 Capella 或自管 Couchbase 集群（52 个工具，覆盖集群健康、Schema、KV、SQL++、索引、全文与向量搜索、查询性能），operational-insights 连接 Operational Insights 集群（13 个工具），agent-memory 为预览状态。默认只读模式（写入工具不加载、修改数据的查询被阻断），可按工具禁用或要求用户确认；支持 STDIO 与 Streamable HTTP 传输及 OAuth 2.1，认证支持用户名密码、mTLS 与 JWT。企业支持需许可 Couchbase AI Data Plane。
+自托管的 Model Context Protocol 服务器，供 AI agent 与 MCP 客户端（如 Claude Desktop、Cursor）连接 Couchbase Server（Capella 或自管）及 Operational Insights 集群。包含三个子命令：operational（52 个工具：集群健康、schema、KV、SQL++、索引、全文与向量搜索）、operational-insights（13 个工具）、agent-memory（preview）。默认只读模式，写工具不加载，可按工具禁用；支持 STDIO 与带 OAuth 2.1 的 Streamable HTTP 传输；认证支持密码、mTLS 证书与 JWT。以 PyPI 包与 Docker 镜像分发，企业支持需授权 Couchbase AI Data Plane。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三个 MCP 服务器：operational（52 工具）、operational-insights（13 工具）、agent-memory（预览）
-- 默认只读安全模式，可细粒度禁用工具或要求用户确认
-- STDIO 与 Streamable HTTP 传输，HTTP 模式支持 OAuth 2.1（任意 JWKS IdP）
-- 认证方式含密码、mTLS 客户端证书与 JWT 短期令牌（支持按用户令牌交换）
+- 默认只读模式与细粒度工具禁用，写工具默认不加载
+- STDIO 与 Streamable HTTP 双传输，HTTP 支持 OAuth 2.1（JWKS IdP）
+- operational 服务器提供 52 个工具，覆盖查询、索引、向量搜索与性能分析
+- 认证支持密码、mTLS 与 JWT（含按用户的 RFC 8693 token exchange）
 
 ## 适用场景
 
-- 让 Claude Desktop/Cursor 等 MCP 客户端直接查询和操作 Couchbase 数据
-- 在只读模式下让 LLM 检查集群健康、Schema 与慢查询
-- 企业共享部署中通过 OAuth 实现按用户身份的数据库访问
+- 让 Claude Desktop/Cursor 等 MCP 客户端查询 Couchbase 集群的 schema 与文档
+- 用自然语言检查集群健康状态与最慢查询
+- 共享部署中以 OAuth 按用户身份做细粒度数据访问
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # Couchbase MCP Server
 > L3: Couchbase MCP Server is a self-hosted MCP Server that allows AI agents to connect to and interact with data in Couch
-> L23: - **Any MCP client** — tested with Claude Desktop, Cursor, Windsurf, VS Code and JetBrains AI Assistant/Junie.
+> L35: This package ships three MCP servers. Each one is started by its own subcommand, connects to a different kind of cl
+> L43: |Tools|52 — cluster health, schema, KV, SQL++, indexes, full-text and vector search, query performance|13 — schema,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bece1e07254d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b4740b1b4ff1` · [字段定义](../../DATASET.md)*

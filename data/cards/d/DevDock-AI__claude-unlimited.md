@@ -2,9 +2,9 @@
 
 ⭐ 420 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DevDock-AI/claude-unlimited) · [官网](https://github.com/DevDock-AI/claude-unlimited#readme) · 组织维护
 
-**给 Claude Code 池化多个订阅与 API key，额度用尽自动轮换不断会话**
+**在 Claude Code 内轮换多个订阅与 API key 的本地代理仪表盘**
 
-本地运行的账号池代理：将 Claude Pro/Max/Ultra、ChatGPT/Codex、Grok 订阅及 Anthropic/Gemini API key 汇集为一个供应池，供 Claude Code CLI 使用；某账号达到用量上限时在请求间隙切换到下一个账号，会话与上下文不中断。非订阅账号的请求被转换为 Anthropic API 形状，支持流式输出与模型映射配置。提供本地仪表盘展示用量、成本与活动日志，凭据存于操作系统密钥库，无遥测。通过一键脚本安装，需 Python 3.10+、git 与 claude CLI；macOS 为主要开发测试平台，Windows/Linux 为尽力支持。
+本地运行的代理与账户池工具：将 Claude Pro/Max/Ultra、ChatGPT/Codex、Grok 订阅及 Anthropic/Gemini API key 汇成一个池，在请求间隙自动切换账户，使 Claude Code 会话不中断。请求被翻译为 Anthropic API 形状，支持模型映射、按模型限额、用量统计与成本追踪仪表盘。凭据存于 OS keystore，无遥测与云组件；安装脚本要求 Python 3.10+、git 与 claude CLI，主要在 macOS 上开发测试，Windows/Linux 为尽力支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 多账号混合池在请求间隙自动轮换，会话不中断
-- Codex/Grok/Gemini 账号翻译为 Anthropic API 形状供 Claude Code 使用
-- 本地仪表盘：用量条、成本追踪、按项目归因、活动日志
-- 100% 本地：无账号、无遥测，凭据存于 Keychain/Secret Service/DPAPI
+- 订阅与 API key 混合池，请求间无缝轮换，会话上下文不变
+- Codex/Grok/Gemini 账户被翻译为 Anthropic API 形状，含流式输出
+- 本地仪表盘：用量条、成本追踪、按项目归属、活动日志
+- 凭据存于 Keychain/Secret Service/DPAPI，支持加密导出导入
 
 ## 适用场景
 
-- Claude Code 会话中额度用尽时无缝切到下一个订阅账号
-- 把 ChatGPT/Codex、Grok 订阅混入同一个账号池使用
-- 本地查看各账号用量、成本与请求归属统计
+- 多账户轮换避免 Claude Code 会话因用量上限中断
+- 用 ChatGPT/Codex 或 Grok 订阅驱动 Claude Code
+- 本地追踪各账户、各项目的 token 消耗与成本
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L6: Anthropic and Gemini API keys, into one continuous supply for Claude Code. When an account runs dry, the next one ta
+> L5: Claude Unlimited pools your Claude (Pro · Max · Ultra), ChatGPT/Codex and Grok subscriptions, plus
 > L58: |🔄|**Seamless rotation** — the handover happens between requests. Your session never breaks, never prompts, never r
-> L72: |🔒|**100% local** — no account, no telemetry, no cloud. Your credentials never leave your machine.|
+> L83:    claude  (or any Anthropic-API client)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `7db719a18623` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d846326f8713` · [字段定义](../../DATASET.md)*

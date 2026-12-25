@@ -2,9 +2,9 @@
 
 ⭐ 60 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gptme/gptme-agent-template) · [官网](https://gptme.org) · 组织维护
 
-**基于 gptme 创建持久化自主 Agent 的工作区模板**
+**为 gptme 创建持久化自主 Agent 的工作区模板**
 
-以 git 仓库作为 Agent 的工作区与“大脑”，用 ABOUT/SOUL/ARCHITECTURE 等文件承载身份、记忆、任务与日志，通过 gptme-agent CLI 从模板创建、用 doctor 做健康检查，支持 systemd/launchd 定时自主运行，内置 CASCADE 工作流、双队列与 GREEN/YELLOW/RED 安全分级。依赖 gptme、python3、pipx、uv 等工具；harness 与工作区分层，Claude Code 为随附的替代运行时。
+以 git 仓库作为 Agent 的“大脑”：身份、记忆、任务、日志、经验教训与工作流以版本化文件形式存放（ABOUT.md、SOUL.md、gptme.toml），Agent 在其中记录想法与计划。提供 gptme-agent create/doctor/install CLI 流程创建工作区、健康检查并注册为定时服务，支持 systemd/launchd 自主运行。除 gptme 原生支持外，模板也内置 Claude Code 备选运行时与共享系统提示构建脚本，其他运行时需外部适配器。运行需配置模型 provider（订阅登录或 API key）。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- git 仓库承载身份、记忆、任务、journal 与 lessons，可多运行时复用
-- gptme-agent create/doctor CLI 创建并检查工作区
-- 支持 systemd/launchd 定时自主运行与 tmux 循环
-- CASCADE 工作流与 GREEN/YELLOW/RED 安全分级
+- Agent 状态全部存于版本控制仓库，可跨运行时迁移
+- gptme-agent create/doctor/install 一套 CLI 创建、检查、调度 Agent
+- 支持 gptme 与 Claude Code 双运行时，共享同一身份与上下文文件
+- 自主运行含 CASCADE 工作流、双队列与 GREEN/YELLOW/RED 安全分级
 
 ## 适用场景
 
-- 为 gptme fork 出一个有独立身份的持久化 Agent
-- 让 Agent 按计划表在本地定时自主执行任务
-- 用同一工作区在 gptme 与 Claude Code 间切换运行
+- 用模板快速创建一个有持久记忆的自主 Agent
+- 在 Linux/macOS 上用 systemd/launchd 定时运行 Agent 任务
+- 同一份 Agent 工作区在多个运行时（gptme/Claude Code）间切换
 
 ## 场景标签
 
-`工作流自动化` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: > This is a template for a gptme-based agent. See the agents documentation for more information about gptme agents a
-> L14: This git repository is the brain of gptme-agent. It is a workspace of their thoughts and ideas.
+> L150: **Your agent is the workspace, not the harness.** Identity, memory, tasks,
 > L159: |**Harness / runtime**|Agent loop, tools, context loading, permissions|gptme, Claude Code, Codex, Grok Build|
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3c49a729312c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `222042f14937` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Chatway-app/chatway-mcp-server) · [官网](https://chatway.app/) · 组织维护
 
-**将 AI agent 接入 Chatway 客服会话管理的 MCP 服务器**
+**将 AI agent 接入 Chatway 客服收件箱的官方 MCP 服务器**
 
-Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端点（OAuth 2.1 认证）让 AI 客户端读取和管理客服会话、工单与联系人：搜索/总结会话、回复客户、分配客服、添加私密备注、搜索知识库及管理帮助中心文章。无需安装或托管，所有计划（含免费版）可用，部分功能（标签、自定义数据、帮助中心管理）需付费计划。另提供可经 npx 安装的 Agent Skills 工作流包，并支持 webhook 与 MCP Events 实时事件触发。
+Chatway 在线客服平台的官方 MCP 服务器，通过 Model Context Protocol（Streamable HTTP + OAuth 2.1）让 ChatGPT、Claude 等客户端读写客服会话、工单与联系人：搜索会话、回复客户、分配坐席、添加内部备注、搜索知识库、管理帮助中心文章等。无需安装或托管，全部套餐（含免费版）可用；可配合 webhooks 或 MCP Events 实现事件触发的自动化流程。另提供 8 个 Agent Skills 预置客服工作流，部分能力（标签、自定义数据、帮助中心管理）需付费套餐。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Chatway 客服平台的官方 MCP 服务器，通过远程 Streamable HTTP 端�
 
 ## 能力要点
 
-- 远程 MCP 端点，OAuth 2.1 认证，无需安装托管或管理 API key
-- 会话/回复/分配/联系人/知识库/帮助中心管理工具集
-- 8 个预置 Agent Skills（工单分诊、回复草拟、智能路由、实时事件等）
-- webhook 与 MCP Events 双通道实时事件（conversation.created、message.received 等）
+- 通过远程 MCP 服务器暴露会话、坐席、联系人、知识库等工具集
+- 支持 ChatGPT、Claude、Gemini CLI、Codex、Cline 等多客户端接入
+- 提供 8 个 Agent Skills 客服工作流，npx 一条命令安装
+- webhooks 与 MCP Events 两种实时事件机制，覆盖自动回复场景
 
 ## 适用场景
 
-- 让 ChatGPT/Claude 等 AI 客户端代为处理客服会话回复与分诊
-- webhook 触发 AI agent 实时自动回复访客消息
-- 通过自然语言批量总结、分配、检索客服会话
+- 用自然语言让 AI 助手查看、回复、分配客服会话
+- 结合 webhooks 构建 24/7 自动应答的客户支持流程
+- 让 AI 起草回复并由人工审核后发送
+- 分析客服会话，归纳高频客户问题并改进知识库
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`工作流自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: The Chatway MCP server connects AI agents to your Chatway inbox over the
-> L30: |Server URL|`https://mcp.chatway.app/mcp`|
-> L20: **Available on every Chatway plan, including Free.** There is nothing to install or host and no
+> L49: 1. Using Claude or Claude Code? Connect the official Chatway connector. Using ChatGPT or Codex? Install the officia
+> L102: ## Agent Skills: Ready-to-use AI Customer Support Workflows
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ddf4fc14ac97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `044671899fde` · [字段定义](../../DATASET.md)*

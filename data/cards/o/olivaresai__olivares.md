@@ -2,9 +2,9 @@
 
 ⭐ 26 · Go · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/olivaresai/olivares) · [官网](https://olivares.ai) · 组织维护 · 中文 README
 
-**在自有 Linux 服务器上集中运行多种 AI 编码工具与本地模型的控制台**
+**自托管 AI 编码代理控制台：浏览器统一运行多种官方代理**
 
-自托管的 AI 代理服务器与 Web 控制台：把各家官方编码代理（Claude Code、Codex、OpenCode 等原样程序）与本地模型部署在同一台自有 Linux 服务器上，用户经浏览器发起与管理会话。关键机制包括内核级会话隔离、密钥仅存服务器（每会话发独立令牌）、deny-closed 的动作前置检查、Ed25519 签名的哈希链审计账本与一键急停。开源版（AGPL-3.0）无人数限制，另有付费的 Engineer 与 Business 版本。
+在自有 Linux 服务器上运行官方 AI 编码代理（Claude Code、Codex、Cursor CLI 等）与本地模型，用户通过浏览器使用，桌面无需安装。提供浏览器内会话管理、终端与文件/Git 集成、内核级会话隔离、审批与紧急停止、Ed25519 签名的哈希链审计记录及四点拒绝关闭式动作检查。支持用户自有账号登录或服务器端统一配置 provider 密钥，密钥留在服务器不下发。社区版 AGPL-3.0 无人数限制，另有 Engineer/Business 付费版。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 浏览器内启动、跟随、暂停与恢复服务器上的代理会话，笔记本合上会话持续运行
-- 会话受 Linux 内核隔离，密钥留存服务器、每会话使用独立令牌
-- 四道 deny-closed 检查点（社区版含 Claude Code hook 与 MCP 工具调用门）
-- olivares audit verify 校验哈希链、Ed25519 签名的执行记录
+- 浏览器内启动/跟随/恢复代理会话，笔记本关闭后会话在服务器继续运行
+- 密钥留在服务器，每个会话获得独立令牌
+- 内核级会话隔离与 Ed25519 签名审计记录（olivares audit verify）
+- 每日自动备份并每周测试恢复，本地用户无席位限制
 
 ## 适用场景
 
-- 团队在自有服务器上统一运行多种 AI 编码代理
-- 需要在公司内网管控代理行为并留存可验证审计记录
-- 用自有 GPU 上的本地模型驱动编码代理
+- 团队在自托管服务器上集中管理多种 AI 编码代理
+- 需要代理操作审计与密钥不出服务器的合规场景
+- 统一管理自有 GPU 上的本地模型供代理调用
 
 ## 场景标签
 
-`编码 Agent` `LLM 可观测性` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L6: Run the official AI coding agents and your local models on a Linux server you own, for one builder, an engineering t
-> L31: - **Your own providers and local models.** A vendor sign-in, an API key, an OpenAI-compatible endpoint, or a model 
-> L53: Each tool is its vendor's own program, unmodified, from its vendor or the ACP Registry. It signs in with each perso
+> L101: Each tool is its vendor's own program, unmodified, from its vendor or the ACP Registry. It signs in with each pers
+> L18: This repository is **Olivares AI Community**: the open-source server, engine and web console. It is free under AGPL
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `bed5d3c2cecc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4b6df9fd27d2` · [字段定义](../../DATASET.md)*

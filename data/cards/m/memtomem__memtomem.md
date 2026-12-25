@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/memtomem/memtomem) · [官网](https://memtomem.com/ltm/) · 组织维护 · 中文 README
 
-**给 AI 编码代理的本地 Markdown 长期记忆库**
+**为 AI 编码 agent 提供本地 Markdown 长期记忆库与跨工具共享检索**
 
-以本地 Markdown 文件保存项目笔记与决策，通过 MCP 供多个编码代理（Claude Code、Codex CLI、OpenCode、Cursor 等）共享同一记忆库，支持跨代理 handoff 检查点保存/恢复。默认用 BM25 关键词检索且不调用 LLM、不外发文本；可选启用 ONNX 本地嵌入做关键词+语义混合检索，也可配置 Ollama/OpenAI 嵌入与 Cohere 重排。提供 mm CLI、Web UI 与浏览器演示；状态为 beta，Apache 2.0 许可。
+以 MCP 服务器与 `mm` CLI 形式运行的记忆层：将 agent 会话中完成的工作、决策与待办保存为本机 Markdown 文件，提供 BM25 关键词检索，启用嵌入后支持关键词+语义混合检索。通过插件或 MCP 注册接入 Claude Code、Codex CLI 等编码 agent，多工具共享同一本地存储；默认 hook-free，由用户或 agent 主动触发 save/brief/harvest 命令。提供 Web UI、浏览器演示与 Python SDK。当前状态为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 记忆以本地 Markdown 存储，用户可直接读取、编辑与版本管理
-- BM25 + 可选 ONNX 嵌入的混合检索，默认不调用 LLM
-- 单一存储跨 Claude Code/Codex/OpenCode/Kimi Code/Antigravity 共享，支持 handoff 会话交接
-- 提供 handoff/brief/harvest 三个按需调用的插件命令，默认 hook-free
+- handoff save/brief/harvest 三个会话检查点命令，均需显式调用、不后台运行
+- Markdown 文件本地存储，可直接读取、编辑与版本管理
+- BM25 关键词检索默认无需 LLM；可选 ONNX 多语言嵌入做混合检索
+- 一个存储跨 Claude Code、Codex CLI、OpenCode、Kimi Code、Antigravity 共享
 
 ## 适用场景
 
-- 在新会话中让编码代理找回上一个会话保存的决策与笔记
-- 在 Claude Code 与 Codex CLI 之间做会话交接
-- 跨多个编码工具共享同一份项目记忆
+- 在一个编码 agent 结束会话后，切到另一个 agent 继续同一任务
+- 把项目决策、bug 修复与偏好长期沉淀为本机可检索笔记
+- 离线或隐私敏感环境下为 agent 提供不外发的记忆检索
 
 ## 场景标签
 
@@ -37,9 +37,7 @@
 
 ## 证据(README 行号)
 
-> L7: > memtomem saves project notes and decisions as local Markdown files. Your coding agent can find them in a new sessi
-> L84: - **Share a store across tools.** Claude Code, Codex CLI, OpenCode, Kimi Code, and Antigravity share one local stor
-> L171: In a new Claude Code session, run `/memtomem:brief`. For the equivalent command in other agents, see the Project w
+> L7: > Stop in one coding agent and pick the work up in another. memtomem saves what was done, what was decided, and what
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b75cfa1d42a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `970971d70e45` · [字段定义](../../DATASET.md)*

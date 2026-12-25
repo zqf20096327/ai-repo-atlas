@@ -2,16 +2,16 @@
 
 ⭐ 46 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/priyanshusharan-cmd/campusiq) · [官网](https://priyanshusharan-cmd.github.io/campusiq/) · 个人维护
 
-**大学生的离线课表/考勤/GPA 应用，AI 拍照导入数据**
+**大学生的时间表/考勤/成绩管理应用，AI 可选、本地优先**
 
-面向大学生的 Expo + React Native 应用，将课表、考勤与 SGPA/CGPA 记录汇总在一处：出勤缺口计算、绩点统计与期末规划均由本地纯函数完成，不涉及 AI。AI 用于读取课表或成绩单照片并生成可逐行审阅的导入提案，用户确认后才保存；AI 提供者由用户自备 key 或连接本机电脑上的 Ollama（gemma4:e4b-it-qat），多个提供者按顺序回退。无后端、无账号，数据留在设备；提供 Android APK、iOS 侧载 IPA 与 GitHub Pages 网页版，也可从源码运行。
+Expo/React Native 构建的大学生伴侣应用，整合课表、考勤与 SGPA/CGPA 计算：支持按日/周/月查看课表、考勤缺勤推演、期末分数规划、PDF 报告导出。AI 部分为可选：可拍照让模型读取课表或成绩单生成待审核的导入提案（保存前逐行确认），无 AI 模式仍可手动录入并完成全部计算。无后端与账号，数据存于设备；AI 通过用户自备 API key 或本机 Ollama 运行，按优先级依次请求。提供 Android APK、iOS IPA 与 GitHub Pages 网页版，桌面端为网页布局。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,25 +20,28 @@
 
 ## 能力要点
 
-- AI 读取课表/成绩单照片，生成可审阅的导入提案后才保存
-- 考勤、SGPA/CGPA 与期末规划为本地确定性计算，不依赖 AI
-- 自带 key 或本机 Ollama (gemma4:e4b-it-qat)，多提供者顺序回退
-- 无后端无账号，数据留在设备；支持 APK/IPA/Web 与源码运行
+- 从照片读取课表/成绩单并生成可逐行审核的导入提案
+- 考勤/SGPA/CGPA 计算为本地纯函数，不依赖 AI
+- 自备 AI：Google AI Studio key、Anthropic/OpenAI API key 或本机 Ollama
+- 无后端无账号，数据留存在设备本地
 
 ## 适用场景
 
-- 拍下课表照片让 AI 导入，逐行核对后保存
-- 计算还差几节课能回到 75% 出勤目标
-- 按目标 SGPA 规划期末各科需要的分数
+- 把群聊里的课表照片导入并管理整个学期的课表与考勤
+- 计算能否翘课、回到 75% 考勤还差几节课
+- 规划期末各科需要考多少分才能达到目标 SGPA
+- 用本机 Ollama 免费运行 AI 读取成绩单
 
 ## 场景标签
 
- · 领域:教育/学生效率工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L125: CampusIQ's academic engine lives in `src/lib` as small, pure, testable functions. No AI is involved in these calcu
-> L162: |💻 **Your computer**|Ollama with `gemma4:e4b-it-qat`, on the same Wi-Fi|Free|
+> L3: **A college companion that turns scattered timetables, attendance records and marksheets into one clear picture of s
+> L89: |✨ **Ask**|Ask about your semester, or let AI read a timetable or marksheet photo for you to check. Past chats stay
+> L164: |💻 **Your Computer**|Ollama with `gemma4:e4b-it-qat`, on the same Wi-Fi|Free|
+> L165: |📴 **Without AI**|Nothing|Free. It answers from your saved data and marks attendance, but can't read photos|
 
 ## 星数曲线
 
@@ -54,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `401405014dba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `29dbbd55c291` · [字段定义](../../DATASET.md)*

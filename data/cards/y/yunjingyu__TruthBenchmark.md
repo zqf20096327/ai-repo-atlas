@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
 
-**Windows/Linux 桌面 LLM 基准测试工具：200 题对比准确率与延迟**
+**在 200 道题上对比本地 LLM 答案、准确率与延迟的桌面基准工具**
 
-Tauri 桌面应用，通过 OpenAI 兼容 API 对同一组 200 道题（AIME 数学、LiveCodeBench 编码、GPQA Diamond 科学、IFEval 指令）运行多个模型，对比答案、准确率、token 用量与延迟指标，并可将对比导出为 1080p MP4 视频。支持 Quick/Standard/Custom 评分模式、推理环境快照记录、GitHub Gist 发布与社区世界排名（含量化/引擎/并发维度）。仅支持 Windows x64 与 Linux x64，可连接本地或远程 OpenAI 兼容服务器。
+Tauri 桌面应用（Windows/Linux x64），面向在 OpenAI 兼容服务器上运行模型的用户：对固定题集（Truth 200：AIME/LiveCodeBench/GPQA/IFEval 各 50 题）逐题发送请求，比较答案、准确率、token 用量与首 token 延迟，并可将对比渲染为 1080p MP4。内置评分与测试判分，支持世界排名（经 GitHub 发布/撤回结果）、量化与引擎对比、按模型族分组。运行时连接用户自备的服务器 URL，自身不托管模型；项目记录保存在本地。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Tauri 桌面应用，通过 OpenAI 兼容 API 对同一组 200 道题（AIME 数
 
 ## 能力要点
 
-- 内置 Truth 200 题集（AIME/LiveCodeBench/GPQA/IFEval 各 50 题）与 Truth Challenge 150 题集
-- 连接任意 OpenAI 兼容服务器端点进行基准对比
-- 导出 1080p MP4 对比视频，支持英语/韩语
-- 社区世界排名：按准确率、速度、token、大小排序，支持发布与撤回
+- 200 道固定题集（数学/编程/科学/指令跟随）自动判分对比
+- 支持准确率、token 用量、首 token/decode 速率等指标
+- 可导出 1080p MP4 对比视频（英/韩语）
+- 经 GitHub Gist 发布/撤回结果参与世界排名
 
 ## 适用场景
 
-- 量化前后模型在同一题集上的准确率与解码速度对比
-- 测试自建 OpenAI 兼容服务的吞吐与首 token 延迟
-- 将模型对比结果导出视频分享给团队
+- 在本地 OpenAI 兼容服务器上对比不同量化版本的模型
+- 生成模型对比视频分享评测结果
+- 查看社区提交的世界排名数据
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Tauri 桌面应用，通过 OpenAI 兼容 API 对同一组 200 道题（AIME 数
 ## 证据(README 行号)
 
 > L6:  Compare model answers, accuracy and token usage on the same questions.
-> L111: 3. Open **Connect & run**. Enter your OpenAI-compatible server's base URL (for example `http://127.0.0.1:8080/v1`)
+> L128: 3. Open **Connect & run**. Enter your OpenAI-compatible server's base URL (for example `http://127.0.0.1:8080/v1`)
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e4904029358` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `66c778be946b` · [字段定义](../../DATASET.md)*

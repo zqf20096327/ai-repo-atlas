@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/YawLabs/tailscale-mcp) · [官网](https://yaw.sh/mcp-servers/tailscale-mcp/) · 组织维护
 
-**让 AI 助手通过 MCP 管理 Tailscale 网络的 MCP server**
+**面向 AI 助手的 Tailscale 网络管理 MCP 服务器**
 
-面向 AI 助手的 Tailscale MCP 服务器，把 Tailscale v2 管理 API 封装为 98 个工具（设备、ACL、DNS、密钥、用户、邀请、webhook、日志流等），另含 12 个可选本地 CLI 诊断工具与 1 个常驻目录工具。每个工具带 Zod 输入校验和 readOnlyHint/destructiveHint 等标注供客户端拦截写操作；可通过环境变量按预设、分组或只读模式裁剪暴露的工具面。以 npm 包分发，通过 .mcp.json 接入 MCP 客户端，需 Tailscale API key。
+将 Tailscale v2 管理 API 封装为 MCP 工具供 AI 客户端调用：98 个管理 API 工具 + 12 个可选本地 CLI 诊断工具 + 1 个常驻目录工具，覆盖设备、ACL、DNS、密钥、用户、邀请、webhooks、日志流等。写操作通过 readOnlyHint/destructiveHint/idempotentHint 注解声明性质，供客户端对变更操作做门控。提供 TAILSCALE_PROFILE/TOOLS/READONLY 等环境变量裁剪工具面，声称有 2300+ 单元测试。需要 Tailscale Admin API key 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 98 个管理 API 工具覆盖设备、ACL、DNS、密钥、用户、webhook、日志流等
-- 工具级 readOnlyHint/destructiveHint/idempotentHint 标注供客户端拦截写操作
-- TAILSCALE_PROFILE/TAILSCALE_TOOLS/TAILSCALE_READONLY 三种方式裁剪工具面
-- 声明 2300+ 单元测试与可选 live-tailnet 集成测试
+- 98 个管理 API 工具覆盖 Tailscale v2 API（设备/ACL/DNS/密钥/用户等）
+- 每个工具带 Zod 校验输入模式与 readOnlyHint/destructiveHint 注解
+- TAILSCALE_PROFILE/TAILSCALE_TOOLS/TAILSCALE_READONLY 三种工具裁剪机制
+- 常驻 tailscale_tool_groups 工具向 agent 说明被裁剪工具的情况
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 里用自然语言查询和管理 tailnet 设备
-- 让 agent 汇总审计日志并起草 ACL 变更 diff
-- 以只读模式接入，限制 agent 仅做查询
-- 批量轮换过期 auth key 或为 CI 创建 OAuth 客户端
+- 让 Claude Code/Cursor 等 agent 查询和梳理 tailnet 设备状态
+- 通过自然语言起草 ACL 变更并生成 diff
+- 审计日志查询：定位 DNS 或 ACL 的历史变更
+- 批量轮换过期 auth key 并按原标签重建
 
 ## 场景标签
 
- · 领域:网络管理/LLM 基础设施
+ · 领域:网络/基础设施运维
 
 ## 证据(README 行号)
 
 > L12: **Ask your agent questions about your tailnet and have it act on the answers.** 98 admin-API tools + 12 optional lo
 > L36: - **Cross-client, and updates arrive as a version bump.** An MCP server works in Claude Code, Claude Desktop, Curso
-> L84: {
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `dcc546c7faf3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ecc23003a3c0` · [字段定义](../../DATASET.md)*

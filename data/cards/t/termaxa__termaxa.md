@@ -2,9 +2,9 @@
 
 ⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/termaxa/termaxa) · [官网](https://termaxa.com) · 组织维护
 
-**拦截 AI 编码代理破坏性 shell 命令的 Rust 安全钩子**
+**给 AI 编码代理的 shell 命令把关的 Rust 钩子，先备份再拦截**
 
-以单一 Rust 二进制形式运行在 coding agent 的 hook 路径上，在命令执行前按仓库内策略文件判定 allow/ask/deny，展示删除将影响的文件、force push 将丢失的提交、DROP 将移除的行数等后果，并先行备份以便 rollback 撤销；带跨拼写计数的熔断器与哈希链审计日志，无模型、无服务、无账号。支持 Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent 等接线，提供 observe 模式与 doctor/report/replay 工具。适合无人值守运行 agent 的开发者。
+单个 Rust 二进制，作为钩子挂在 AI 编码代理与 shell 之间：命令执行前按仓库内策略判定 allow/ask/deny，展示命令的实际后果（将删除的文件、丢失的提交、被 DROP 的行），执行前复制文件/固定 ref/导出表以便 rollback 恢复；跨拼写与 shell 统计破坏意图的熔断器、追加式哈希链审计日志、replay 读取历史转录做回溯判定。无模型、无服务、无账号，不做沙箱。支持 Claude Code、Codex、Cursor、Copilot CLI、Hermes Agent 的接线方式。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 命令执行前预览后果（删除文件、丢失提交、DROP 行数）并先备份可回滚
-- 熔断器跨拼写与 shell 计数破坏性意图，第三次变体直接拒绝
-- 哈希链 append-only 审计日志，记录每次判定
-- replay 可回放本机 agent 历史命令并逐条判定
+- 命令执行前预览后果并先行备份，支持 termaxa rollback 恢复
+- 熔断器跨 shell 与拼写统计破坏意图（rm/Remove-Item/del 等）
+- 追加式哈希链审计日志与 termaxa report/replay 事后审计
+- observe 模式先观察后强制，init 生成可提交评审的策略文件
 
 ## 适用场景
 
-- 无人值守运行 AI 编码代理前设置命令防护门
-- 观察模式统计 agent 会触发多少询问再决定启用强制模式
-- 事后回放 agent 历史命令，评估采用前的影响面
+- 无人值守运行 Claude Code/Codex 等代理时拦截 rm -rf、reset --hard、DROP TABLE
+- 接手他人项目前用 replay 检查代理历史命令的破坏频率
+- 以 observe 模式收集数据后再切换到 enforce 强制策略
 
 ## 场景标签
 
- · 领域:开发者工具/agent 安全
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: **A gate between an AI coding agent and your shell.** Before a command runs, Termaxa shows what it would destroy, ta
 > L27: Termaxa is a single Rust binary that sits in the agent's hook path, with no model, no service and no account. For e
-> L80: termaxa init --claude-code --observe    # or --codex, --cursor, --copilot
+> L29: 1. **Decides** by a policy in your repository: allow, ask or deny. First matching rule wins; unmatched commands ask
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `4bf3a22fad16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b31c0e66c25c` · [字段定义](../../DATASET.md)*

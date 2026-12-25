@@ -2,9 +2,9 @@
 
 ⭐ 51 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dalisoft/awesome-ai-coding) · 个人维护
 
-**AI 编程工具清单：按最低价格整理 CLI/编辑器/IDE/Agent**
+**AI 编程工具清单：面向开发者的 IDE、Agent、订阅服务编目**
 
-一份策展清单，收录 AI 驱动的 CLI 工具、代码编辑器、IDE、扩展、SaaS、编码 Agent 与编排器，按最低套餐价格排序，并标注作者的信任状态徽章（可信/破损链接/不推荐/已停更等）。同时整理代理服务、订阅套餐、模型路由器与订阅用量追踪站点等接入渠道。本身不含代码与安装说明，属于选型参考目录，维护者为个人（另有多个 awesome 系列清单）。
+按最低订阅价格排序的 AI 编程工具精选清单，覆盖 CLI 工具、代码编辑器、IDE、浏览器扩展、SaaS、编码 Agent、编排器等类别，每条记录最低套餐价格、用量限制、试用与是否开源，并附作者可信度标注（✅/⚠️/⛔️/❌/🛑）。另收录代理服务、订阅套餐、模型路由器等 Provider 目录及订阅用量追踪站点。纯 Markdown 清单，无需安装运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 收录 IDE/编辑器、扩展、SaaS、Agent、编排器等类别的 AI 编程工具
-- 每条包含最低套餐价格、用量限制、试用与免费计划、是否开源等字段
-- 作者可信度徽章体系（✅/⚠️/⛔️/❌/🛑）
-- 整理代理服务、订阅套餐与模型路由器等接入渠道
+- 按最低套餐价格排序，覆盖 IDE/扩展/SaaS/Agent/编排器等类别
+- 条目含最低价格、用量限制、试用与开源属性字段
+- 作者可信度标注体系（Trusted/Not recommended/End of life 等）
+- 另含代理服务、订阅计划、模型路由器目录与用量追踪站链接
 
 ## 适用场景
 
-- 按预算筛选 AI 编程编辑器或 CLI Agent
-- 查找支持 BYOK（自带密钥）的开源编码工具
-- 对比各家订阅套餐的用量与限制
-- 了解第三方 API 代理服务与订阅用量追踪站点
+- 选型时按价格对比各 AI 编程 IDE 与 CLI Agent
+- 查找开源或 BYOK 模式的编码 Agent 工具
+- 了解各家 AI 编程订阅套餐的用量限制
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A curated list of AI-powered CLI, code editor and IDE's categorized by their usage,
-> L4: sorted by minimal plan price.
-> L24: ## Contents
+> L151: List of AI-powered IDEs and code editors.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1cb2434c28ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1ed44e59d744` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · 推送 2026-12-23 · [GitHub](https://github.com/chrisx599/Video-Browser) · [官网](https://arxiv.org/abs/2512.23044) · 组织维护
 
-**自主检索、观看并分析视频以回答复杂问题的 AI agent**
+**面向研究者的开放式网络视频浏览 AI Agent 及配套基准**
 
-VideoBrowser 是研究型开源代码仓库的官方实现，对应论文《Video-Browser: Towards Agentic Open-web Video Browsing》。它以自主 agent 方式在开放网络上研究、观看、分析视频内容来回答复杂用户查询，核心机制为实现'金字塔感知'（Pyramidal Perception）的高效视频理解。通过 git clone 源码安装，需在 .env 中配置 LLM API key，经 config.yaml 配置 provider，提供 CLI 脚本与基于 Chainlit 的本地 Web 聊天界面（localhost:8000）。
+Video-Browser 是论文 Video-Browser: Towards Agentic Open-web Video Browsing 的官方代码库，实现一个自主 AI Agent，用于研究、观看并分析视频内容以回答复杂用户查询，核心机制为 Pyramidal Perception 高效视频理解。仓库同时发布 Video-BrowseComp 基准：Hugging Face 上提供 Online（210 题）与 Offline（450 题、12,189 条视频元数据）两个轨道及 BM25 参考检索脚本。Agent 经 .env 配置 API key，通过 config.yaml 控制行为，支持 CLI 与 Chainlit Web UI 两种运行方式。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ VideoBrowser 是研究型开源代码仓库的官方实现，对应论文《Vide
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@ VideoBrowser 是研究型开源代码仓库的官方实现，对应论文《Vide
 
 ## 能力要点
 
-- 自主研究、观看、分析视频回答复杂查询
-- 实现 Pyramidal Perception 高效视频理解机制
-- 提供 CLI 运行方式与 Chainlit Web 聊天界面
-- 配套发布论文与 Hugging Face 基准数据集 Video-Browsecomp
+- 自主视频浏览 Agent，实现 Pyramidal Perception 视频理解机制
+- 配套 Video-BrowseComp 基准：Online/Offline 两轨道，共 12,189 条视频语料
+- 提供 BM25 参考检索与按 ID 下载单个 MP4 的脚本
+- 支持 CLI 与 Chainlit Chat UI 两种运行方式
 
 ## 适用场景
 
-- 向 agent 提出需要观看视频才能回答的复杂问题
-- 研究者复现论文方法或在 Video-Browsecomp 基准上评测
-- 通过本地聊天界面与视频浏览 agent 交互
+- 让 Agent 自主检索并观看网络视频回答复杂问题
+- 在 Video-BrowseComp 基准上评测视频深度研究 Agent
+- 下载离线视频语料做检索与 Agent 集成实验
 
 ## 场景标签
 
-`多模态` `AI 助手` · 领域:对话与助手
+`模型评测` `科研工具` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: VideoBrowser is an autonomous AI agent designed to research, watch, and analyze video content to answer complex user
-> L8:  <a href="https://arxiv.org/abs/2512.23044" target="_blank">
+> L17: The Online and Offline tracks are available on Hugging Face. You can run the reference BM25 search using only the v
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `111ab27b5c5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d788ef19bddd` · [字段定义](../../DATASET.md)*

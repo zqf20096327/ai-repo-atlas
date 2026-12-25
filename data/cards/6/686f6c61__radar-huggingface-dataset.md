@@ -1,10 +1,10 @@
 # 686f6c61/radar-huggingface-dataset
 
-⭐ 28 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护 · 中文 README
+⭐ 28 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护
 
-**面向数据分析者的 HuggingFace 模型开源数据集：元数据、许可分类与中文档案**
+**Hugging Face 模型的开源数据集：规范化元数据与西语档案**
 
-由 HF//RADAR 自动生成的版本化数据仓库，每日更新三次，覆盖 250,626 个 Hugging Face 模型：规范化元数据、三组分类的许可、每日点赞/下载时间序列、被移除模型（tombstones）与改名记录，并为每个模型生成西班牙语技术档案（92% 有英语翻译）。提供 Parquet 六表、按模型的 JSON/MD 文件、bulk JSONL 与 manifest（含 SHA-256）四种消费方式。限制：档案由语言模型撰写可能含错，指标序列最长 180 天窗口，非全 hub 镜像。
+由 HF//RADAR 生成的开源版本化数据集，收录 Hugging Face hub 上的模型信息：规范化元数据、三级许可分类（oss/non-commercial/unknown）、每日 likes 与下载序列、被下架模型留档（tombstones）与改名记录，并为每个模型生成西班牙语技术档案（大部分附英文）。以 Parquet 六表、按模型的 JSON/Markdown 文件、bulk JSONL 和 manifest 四种形式发布，每日三次增量更新，通过 CI 校验并按语义化版本发布 release。数据来自 HF API 与模型卡，档案由语言模型撰写，README 提示档案可能含错、需对照原始模型卡。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 六张 Parquet 表含 580 万+ 指标点的时间序列
-- 保留 21,284 个已从 hub 移除的模型记录及其移除模式
-- 每个模型附西班牙语技术档案，字段含 parameters、context_length
-- 每日三次增量更新，版本化 release 可复现分析
+- 257,291 个模型的元数据、许可分类与参数规模，附 21,854 条下架模型留档
+- 607 万点的每日 likes/下载时间序列，支持趋势分析
+- 每个模型一份西班牙语技术档案（91% 有英文版）
+- Parquet/单模型文件/JSONL/manifest 四种消费形式，每日三次增量更新
 
 ## 适用场景
 
-- 用 pandas/DuckDB 分析 Hugging Face 模型生态的许可与规模分布
-- 追踪某个模型被移除或改名的历史
-- 筛选最近 7 天下载增长最多的 GGUF 模型
+- 用 pandas/DuckDB 分析 HF 生态的发布趋势与许可分布
+- 追踪已从 hub 下架或改名的模型及其历史指标
+- 按 license_family='oss' 筛选开放许可模型做选型参考
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:AI 生态/开放数据集
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `16ab61eba855` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8a427d203538` · [字段定义](../../DATASET.md)*

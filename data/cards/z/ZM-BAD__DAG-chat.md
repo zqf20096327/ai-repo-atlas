@@ -2,9 +2,9 @@
 
 ⭐ 76 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZM-BAD/DAG-chat) · 个人维护 · 中文 README
 
-**以有向无环图组织对话的网页版 LLM 聊天应用**
+**以 DAG 图结构组织分支与合并对话的 LLM 聊天应用**
 
-面向终端用户的 Web 聊天应用：将每条消息作为节点组成 DAG，支持从任意回答分支、把多条回答合并为同一问题的上下文、并行路径切换与多模型对比，全程非破坏性编辑。通过统一接口接入 GLM、Kimi、Qwen、DeepSeek、MiniMax 等 API，也可经 Ollama 本地运行模型（免 API key，自动检测已装模型），另有可选的 OrcaRouter 免费网关。前端 React 19 + TypeScript，后端 FastAPI，数据存 MySQL 与 MongoDB；提供 Docker Compose 一键部署或 uv/npm 手动启动。
+一个 Web 端 LLM 对话应用，将对话组织为有向无环图：每条消息是节点，用户可在任意回答上分叉新路径，也可将多个回答合并为一个问题的上下文，支持路径即时切换且不删除任何分支。通过统一接口切换 GLM、Kimi、Qwen、DeepSeek、MiniMax 等模型，支持 Ollama 本地运行（自动检测已装模型、无需 API key）、深度思考模式、流式输出、Markdown/LaTeX 渲染与中英双语。后端 FastAPI/uv，前端 React 19 + Vite，依赖 MySQL 与 MongoDB，提供 Docker Compose 一键部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 对话按 DAG 组织：任意回答可分支、多条回答可合并为共同上下文
-- 统一接口多模型切换（GLM/Kimi/Qwen/DeepSeek/MiniMax）
-- Ollama 本地模型支持：免 API key、自动检测已装模型
-- 流式输出、深度思考模式、Markdown/LaTeX 渲染、中英双语
+- 对话以有向无环图组织：分支、合并、多路径并行探索
+- 多模型统一接口切换与多模型输出对比
+- Ollama 本地模型自动检测，无需 API key 即可使用
+- 流式响应、深度思考过程展示、Markdown/LaTeX 渲染与中英 i18n
 
 ## 适用场景
 
-- 对同一问题从多个角度提问并对比不同模型的回答
-- 把不同分支的回答合并起来做交叉分析
-- 无 API key 时用本地 Ollama 模型进行分支式对话
+- 对同一个问题探索多个提问角度并保留全部路径
+- 把多个回答合并为上下文做对比分析
+- 无 API key 环境下用 Ollama 本地模型聊天
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L10: *DAG-chat is a web-based LLM conversation application that organizes dialogues as Directed Acyclic Graphs — enablin
+> L33: - **DAG Conversation Structure** — Branch and merge conversations freely. Every response is a node; every question 
 > L34: - **Multi-LLM Support** — Seamlessly switch between GLM, Kimi, Qwen, DeepSeek, MiniMax, and more through a unified 
-> L35: - **Local LLM via Ollama** — Run models locally with zero API costs. Automatically detects installed Ollama models.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ab478e17ae20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c4266a4a7a21` · [字段定义](../../DATASET.md)*

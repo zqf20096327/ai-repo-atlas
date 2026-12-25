@@ -2,16 +2,16 @@
 
 ⭐ 28 · Java · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Zar-Manah/opencode-android-apk) · [官网](https://github.com/Zar-Manah/opencode-android-apk/releases/latest) · 个人维护
 
-**Android 原生 AI 编程代理：手机上自主编码并编译安装 APK**
+**在 Android 手机本地运行 OpenCode 编码代理的非官方移植**
 
-在 Android 设备上原生运行（arm64、musl 链接器、无 PRoot）的 AI 编程代理与 App 工厂：内置 OpenJDK 21、Android SDK 与 Gradle，可在设备上完成脚手架、编译、签名、安装 APK，并通过 pc 系列 CLI 截屏、点击、输入、启动应用形成自主验证闭环；提供跨会话的长期记忆与 24/7 前台守护通知。免 root，需 Android 8.0+/arm64-v8a，从 GitHub Releases 下载 APK 安装，支持免费 OpenCode 模型或自定义 API key。
+将官方 OpenCode（Rune）wasm/WebGPU 客户端与本地 arm64-v8a v2.5.1 引擎打包为 Android APK，无需 root。通过直接用户态动态链接器原生执行 musl 二进制，避开 PRoot；预置 OpenJDK 21、Android SDK 与 Gradle，使代理可在设备上脚手架、编译并签名 APK，再经系统 PackageInstaller 安装。另提供原生语音听写、持久化记忆、屏幕截图与包桥接命令，支持存储空间权限授予流程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | GPL-3.0 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 纯原生 arm64 执行（musl 动态链接器，无 PRoot/容器）
-- 设备端自主完成 APK 编译、签名、安装与 UI 截屏验证闭环
-- pc CLI 提供截屏/点击/滑动/输入/装包/发通知等设备控制
-- 内置 OpenJDK 21、Android SDK、Gradle 工具链，无需 PC
+- 本机原生执行 arm64-v8a OpenCode 引擎，无需 PRoot 与 root
+- 预置 OpenJDK 21 + Android SDK + Gradle，可在设备上编译并签名 APK
+- 原生语音听写与持久化会话恢复
+- pc 桥接 CLI 提供截图、启动应用、安装 APK、提醒等命令
 
 ## 适用场景
 
-- 只用手机完成 Android 应用的编码、编译与安装
-- 让 AI 代理通过截屏和点击在设备上验证自己的产出
-- 在无桌面 PC 的环境下运行长时 AI 编程任务
+- 在没有电脑时用手机让 AI 代理编写并构建 Android 应用
+- 在移动设备上运行 OpenCode 编码代理并与本地设备交互
+- 离线环境下进行 Android 工程的编译与安装验证
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: > **The first fully autonomous, native AI software engineering workstation and Android app factory directly on your
-> L48: ### 4. 🏭 Autonomous On-Device Android App Factory 🔥
-> L109: OpenCode includes the `pc` device control CLI, accessible directly from the agent's environment:
+> L13: > **Unofficial Android APK Port & Native Toolchain Wrapper** for **OpenCode (Rune)** — the current official wasm/We
+> L77: - **Official OpenCode (Rune) Frontend**: Fullscreen Android WebView hosting the compiled **OpenCode (Rune)** client
+> L96: - **Bundled Native Toolchain**: Pre-packaged **OpenJDK 21** (`java`, `javac`, `keytool`, `jar`), **Android SDK** (`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `191c16aee845` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e7d4788fcacd` · [字段定义](../../DATASET.md)*

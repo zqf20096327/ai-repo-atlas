@@ -2,9 +2,9 @@
 
 ⭐ 50 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rikinshah787/open-skydive) · [官网](https://rikinshah787.github.io/open-skydive/) · 个人维护
 
-**开源实时 computer-use agent：语音与屏幕驱动电脑完成任务**
+**macOS 上的开源实时电脑操作 agent，语音与屏幕驱动**
 
-用 Rust 编写的 macOS（Linux 实验、Windows 早期）实时 computer-use agent：读取屏幕视频与语音输入，点击、输入并语音回复，可经 Tailscale 从手机浏览器远程操作 Mac。默认用 Ollama 本地模型全本地运行，也可配置 OpenAI、Claude、OpenRouter、vLLM 等托管模型；支持 Gemini Live/OpenAI Realtime 实时通话、SKILL.md 技能、MCP 服务器、风险操作审批与终端防护。需 macOS 12.3+ 与 Rust 工具链，经 cargo 从源码运行或打包为 app。
+用 Rust 编写的 computer-use agent：读取屏幕画面，接收语音或文字指令，执行点击、输入等操作并语音回复，可从手机浏览器经 Tailscale 远程控制。默认走本地 Ollama（qwen3-vl），也支持 OpenAI、Anthropic、OpenRouter、LM Studio/vLLM 等托管模型。内建点击校验与 Jev 决策模型提升点击落点准确性；发送、支付、删除等操作需用户批准。Linux 为实验性，Windows 处于早期阶段。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 语音+屏幕驱动的 computer-use agent，42ms 片上反应引擎（无模型环回）
-- 可从手机浏览器实时通话与控制 Mac，经自有 Tailscale 网络访问
-- 默认 Ollama 全本地运行，屏幕画面不离开本机
-- SKILL.md 技能（内置 12 个）与 MCP 服务器工具扩展
+- 语音+屏幕实时输入，支持手机浏览器经 Tailscale 远程操控
+- 默认全本地运行（Ollama + qwen3-vl），也支持多家托管模型
+- 点击前经 Accessibility 校验，Jev 决策模型处理无名控件
+- 支持 SKILL.md 格式技能与 MCP server 工具扩展
 
 ## 适用场景
 
-- 用语音指挥 Mac 完成打开应用、重命名文件、查天气等操作
-- 出门在外时从手机远程查看并操作家里的 Mac
-- 配置本地模型让屏幕数据不出本机的自动化
+- 语音指挥电脑完成搜索、改文件名等日常操作
+- 发送、支付、删除前需人工批准的自动化操作
+- 在手机上远程查看并控制 Mac 上的任务执行
+- 接入本地模型实现屏幕数据不出机的私密运行
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `AI 助手` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **An open-source, real-time computer-use agent for macOS (Linux experimental, Windows early), written in Rust. Run i
-> L53: **Run it for real.** The default setup is fully local, using Ollama:
 > L53: **Run it for real.** The default setup is fully local, using Ollama:
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `91e80ac98604` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fbbf236336ef` · [字段定义](../../DATASET.md)*

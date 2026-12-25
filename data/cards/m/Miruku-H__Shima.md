@@ -2,9 +2,9 @@
 
 ⭐ 55 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Miruku-H/Shima) · [官网](https://shima.miruku.tech) · 个人维护 · 中文 README
 
-**给 Windows 用户的灵动岛桌面组件：显示额度、AirPods 电量与歌词**
+**开源 Windows 灵动岛：Antigravity 额度监控与 AirPods/歌词悬浮胶囊**
 
-基于 fttawa/IslandX（MIT）演进的 Windows 桌面灵动岛组件，常驻屏幕顶部，覆盖音乐控制与多源逐字歌词（AMLL TTML DB/网易云/LRCLIB）、AirPods 原生 BLE 电量卡片、Antigravity (agy) 5h/7d 额度与上下文只读解析、剪贴板历史与文件中转站等。空闲自动停渲，宣称约 0% 空闲 CPU；歌词、天气等联网功能默认关闭。提供安装版与免安装单文件两种形态，源码编译需 .NET 10 SDK。
+以 .NET/WPF 实现的 Windows 桌面顶部常驻胶囊，运行 Antigravity (agy) AI Agent 时自动展开。核心功能包括 AGY 5h/7d 双池额度与上下文窗口只读解析（读取 ~/.gemini/antigravity 本地数据库，不联网）、Codex/ChatGPT 限额读取（每 5 分钟）、AirPods 原生 BLE 三栏电量、AMLL/网易云/LRCLIB 多源逐字歌词与延迟自校准、DPAPI 加密剪贴板历史与文件中转站。提供安装版与免安装版，空闲自动停渲，联网功能默认关闭，MIT 许可，支持 x64/ARM64。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Antigravity 双池额度监控与本地只读上下文窗口拆解
-- 多源逐字歌词引擎（AMLL/网易云 YRC/LRCLIB）与耳机延迟自校准
-- AirPods 原生 BLE 三栏电量、开盖弹窗与摘下自动暂停
-- Windows x64/ARM64 双架构，安装版与免安装单文件
+- Antigravity (AGY) 额度与上下文窗口本地只读监控，支持多账号别名
+- AirPods 原生 BLE 开盖弹窗与三栏电量，摘下自动暂停
+- AMLL TTML DB / 网易云 yrc / LRCLIB 多源逐字歌词与 WASAPI 延迟自校准
+- DPAPI 加密剪贴板历史与临时文件中转站，零遥测、联网默认关闭
 
 ## 适用场景
 
-- 在使用 Antigravity 编码时随时查看额度与上下文余量
-- 桌面顶部显示逐句歌词并控制音乐播放
-- 在 Windows 上查看 AirPods 左右耳与充电盒电量
-- 用剪贴板历史与临时文件中转站辅助日常操作
+- 使用 Antigravity (agy) AI Agent 时在桌面实时查看额度与上下文用量
+- 连接 AirPods 后查看电量并在摘戴时自动控制播放
+- 桌面常驻显示逐字歌词并微调蓝牙耳机歌词延迟
+- 本地管理剪贴板历史与拖拽暂存文件
 
 ## 场景标签
 
- · 领域:桌面工具/系统美化
+ · 领域:桌面工具/系统组件
 
 ## 证据(README 行号)
 
 > L24: Shima 常驻屏幕顶部中央，还原 iOS 原生灵动岛流体质感（iOS-style fluid Dynamic Island），平时是一颗安静的胶囊；音乐响起、AirPods 开盖、文件拖近或运行 Antigravity（`agy
 > L45: - **Antigravity (AGY) 额度与上下文监控** — 同步展示 5 小时与 7 天双池额度及见底预估，支持多账号自定义短别名；内置零插件原生上下文窗口拆解（8 类 Token 占比、触顶 ETA 与外置预警微胶囊）
-> L152: 前往 Releases 或 官方网站 下载 **Windows 安装版（`Shima-Setup.exe`）** 或 **免安装单文件版（`Shima.exe`）**——两种版本共用本地设置，无需安装 .NET 运行时（Wind
+> L180: - **Antigravity 额度自动读取** — 检测到 `~/.gemini/antigravity` 目录时自动启用 AGY 模块，以只读方式读取其本地数据库（`conversations/*.db`）与外部同步数据（优
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ba4bbec501c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b0b3ca294823` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/local-falcon/mcp) · [官网](https://www.localfalcon.com/features/mcp) · 组织维护
 
-**将 Local Falcon 本地SEO/AI可见度平台接入 MCP 客户端的服务器**
+**给 MCP 客户端接入 Local Falcon 本地 SEO 与 AI 可见性平台的连接器**
 
-Local Falcon 平台的 MCP 服务器，向 MCP 客户端开放其扫描、追踪与报告能力及已连接的 Google Business Profile。提供 63 个工具，覆盖地理网格排名扫描、活动管理、评论分析、Falcon Guard 监控、趋势/位置/关键词/竞争对手报告与 GBP 管理。推荐使用托管服务器（OAuth 2.1 认证），也可通过 npm 包在本地以 STDIO 运行（需 Node.js 20+）。使用需 Local Falcon 账户与套餐额度；ChatGPT 会话不提供三个 On-Demand 工具。
+为 Local Falcon 平台提供 MCP server，使 ChatGPT、Claude 等 MCP 客户端可调用其 63 个工具：地理网格排名扫描、活动管理、竞品分析、评论分析、Falcon Guard 监控、趋势/位置/关键词报告以及 Google Business Profile 管理。推荐使用托管服务（OAuth 2.1 + PKCE，无需 API key），也支持 Bearer token、mcp-remote、SSE 旧端点及本地 STDIO 运行（需 Node.js 20+，或安装 .mcpb 包）。使用消耗 Local Falcon 账户额度；ChatGPT 会话不提供 3 个 On-Demand 工具。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Local Falcon 平台的 MCP 服务器，向 MCP 客户端开放其扫描、追踪
 
 ## 能力要点
 
-- 63 个 MCP 工具：扫描、活动、评论分析、监控、GBP 管理
-- OAuth 2.1（PKCE、动态客户端注册）或 API key Bearer token 认证
-- MCP Apps 交互式地理网格热力图组件（Google Maps + 排名图钉）
-- 托管端点免安装，本地运行支持 Claude Desktop .mcpb 包
+- 63 个 MCP 工具，覆盖扫描、活动、竞品、评论、GBP 管理
+- OAuth 2.1（PKCE、动态客户端注册）或 API key Bearer token 接入
+- MCP Apps 交互式地理网格热力图组件（Google Maps 排名图钉）
+- 工具显式声明 readOnlyHint/destructiveHint/openWorldHint 注解
 
 ## 适用场景
 
-- 在 Claude/ChatGPT 中运行地理网格排名扫描并读取报告
-- 定时批量追踪多家门店在 Maps 与 AI 搜索平台的可见度
-- 通过对话读取和管理 Google Business Profile 信息
+- 在 Claude/ChatGPT 里直接运行本地排名扫描并查看热力图
+- 定时创建排名追踪活动并管理多家门店位置
+- 通过 MCP 客户端读取和编辑已关联的 Google Business Profile
+- 分析评论并获取 AI 洞察报告
 
 ## 场景标签
 
- · 领域:本地 SEO / AI 搜索可见度
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An MCP (Model Context Protocol) server for the Local Falcon AI visibility and local search intelligence platform
-> L17: - **MCP tools** for scanning, reporting, campaign management, competitor analysis, reviews, Falcon Guard monitoring
-> L26: Most people should use the hosted server at `https://mcp.localfalcon.com`. There is nothing to install: you need a 
+> L13: Local Falcon tracks how visible a business is across AI search platforms, Google Maps, and Apple Maps. This server 
+> L19: - **MCP tools** for scanning, reporting, campaign management, competitor analysis, reviews, Falcon Guard monitoring
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8dc69e71add3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `31e4d32abaa3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/adops-tool/awesome-lead-generation) · [官网](https://adops-tool.github.io/awesome-lead-generation/) · 个人维护
 
-**销售线索获取与增长的 AI 工具策展目录**
+**面向销售/增长团队的获客工具清单：覆盖信号、数据、触达与社媒监听**
 
-按线索生成流水线组织的策展清单：发现信号（社区监控、意向数据、招聘/融资信号）→ 抓取与数据富化 → 外联 → CRM 管理。收录数百个工具条目，分属社交监听、网站变更监控、意向识别、网页抓取框架、代理网络与数据 API 等章节，标注来源类型（github/web）。定位为'现代增长栈'的文档化目录，接受社区 PR 贡献，本身不提供可安装的产品代码。
+以「现代增长栈」为主线的策展清单，按获客流程组织条目：发现意向信号（社媒监听、网站访客识别、融资/招聘信号）→ 采集与丰富数据（爬虫框架、数据 API）→ 后续延伸至外联与 CRM。收录条目按 web/github 分类标注，部分条目由维护者自建的 Apify Actor 构成，多个条目带 AI 过滤、意向评分或 LLM 结构化抽取能力。README 提示可通过 Star 跟踪更新并欢迎贡献。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 按线索生成流水线分章组织条目
-- 覆盖社区监控、意向数据、抓取、数据 API 等类别
-- 标注每个条目的形态（开源库/在线服务）
+- 按获客管线组织：信号发现→数据采集丰富→外联→CRM
+- 收录开源爬虫/抓取库（Scrapy、Crawlee、ScrapeGraph-ai 等）与商业数据 API
+- 多个条目带 AI 能力：意向评分、LLM 结构化抽取、自动回复草拟
+- 部分 Apify Actor 条目由维护者自建并附 API/MCP 服务
 
 ## 适用场景
 
-- 为 B2B 销售流程挑选线索生成与数据富化工具
-- 查找支持 AI agent 的抓取与 MCP 数据源
-- 跟踪增长工具生态的新条目
+- 为 B2B 销售流程挑选社媒监听与意向数据工具
+- 寻找无需付费 API key 的社交平台数据采集方案
+- 按技术栈、融资或招聘信号筛选潜在客户名单
 
 ## 场景标签
 
@@ -38,7 +39,6 @@
 
 > L5: A curated list of the best AI-powered tools for Lead Generation, Social Listening, Data Enrichment, and Automated Ou
 > L7: The goal of this repository is to document the **Modern Growth Stack**, moving away from static databases and toward
-> L9: The sections below follow the lead-generation pipeline: **find signals → collect & enrich data → run outreach → talk
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `241ef9a90d49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3f62e00670fe` · [字段定义](../../DATASET.md)*

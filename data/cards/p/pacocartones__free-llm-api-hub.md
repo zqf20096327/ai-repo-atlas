@@ -1,10 +1,10 @@
 # pacocartones/free-llm-api-hub
 
-⭐ 218 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 个人维护
+⭐ 218 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pacocartones/free-llm-api-hub) · [官网](https://freellmapihub.com/) · 组织维护
 
-**面向开发者的免费层 LLM API 持续核验数据集（98 家）**
+**面向开发者的免费 LLM API 免费层核验数据集（98 家）**
 
-持续核验的免费 LLM 及相邻模型 API（图像、语音、嵌入、rerank、OCR）数据集：每条目注明核验日期并溯源到服务商官方文档，无法确认的内容被标记；数据存放于 data/providers.json，机器可读，并经 API 端点（curl freellmapihub.com/api/v1/no-card.json）与交互式探索器访问。按需场景组织集合（无信用卡、商用允许、OpenAI 兼容等），并维护'并不免费'清单澄清 OpenAI、Anthropic、xAI 等的真实计费方式。为社区维护，不隶属任何服务商。
+持续核验的免费档 LLM 及相邻模型 API 数据集，覆盖文本、语音、嵌入、重排、图像生成与 OCR 共 98 家服务商，含 94 家已核验条目。每条标注核验日期并溯源至服务商官方文档，未独立确认的条目以标记区分；数据以 providers.json 机器可读格式发布，配套交互式检索页与按需求分类的集合（无卡、无手机验证、可商用等），另设"非免费"清单澄清常见误判。许可证为 MIT。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 98 家服务商条目，每条注明核验日期并溯源官方文档
-- 机器可读的 data/providers.json 与公开 JSON API 端点
-- 按需场景生成集合：无卡、无手机验证、商用可用、OpenAI 兼容等
-- 'Notably NOT free' 板块记录 OpenAI/Anthropic/xAI 等的真实计费条款
+- 98 家服务商条目均标注核验日期并溯源官方文档
+- 覆盖 7 类模型 API：文本/语音/嵌入/图像/视觉/OCR/重排
+- data/providers.json 机器可读，API 端点 freellmapihub.com 可查询
+- 含"Notably NOT free"澄清清单与 9 个按需求分类集合
 
 ## 适用场景
 
-- 为副业项目寻找有免费额度且可长期使用的 LLM API
-- 需要 OpenAI 兼容端点的免费替代后端时快速筛选
-- 确认某服务商 API 是否真的免费及其限制条款
-- 查找免费的嵌入、rerank、语音转写等相邻模型 API
+- 为副业项目找有持续免费额度的 LLM API
+- 挑选无信用卡或无手机验证要求的 API 注册渠道
+- 需要 OpenAI 兼容端点的免费服务选型
+- 查证某家 API（如 OpenAI/Anthropic）是否真有免费档
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7: A continuously-verified dataset of free LLM & AI-model APIs.
-> L10: Every entry is dated and sourced to the provider's own docs, and what we could not confirm is marked. Just what's a
+> L9: Free LLM APIs plus adjacent model APIs — image, speech, embeddings, rerank and OCR: free tiers, trial credits and no
 > L69: That's the shortlist. The full dataset — all 98 providers, every ongoing tier and one-time credit, filterable and m
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f4dba8e00afe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b3e4767518de` · [字段定义](../../DATASET.md)*

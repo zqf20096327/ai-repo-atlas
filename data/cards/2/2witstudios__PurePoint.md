@@ -1,10 +1,10 @@
 # 2witstudios/PurePoint
 
-⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 个人维护
+⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
 
-**编码 agent 多路复用器：工作区+CLI+远程操控**
+**给开发者的编码 agent 多路复用器：集中编排 Claude Code/Codex 等**
 
-面向编码 agent 的多路复用桌面应用与 CLI：在一个工作区内以窗格/标签页容纳 agent 聊天、终端、文件编辑器、diff 与浏览器；按任务创建嵌套 git worktree 与堆叠 PR，提供 pu 命令行以 JSON 输出和持久回执驱动 agent、worktree 与浏览器；支持 SSH 接入远程机器、iPhone/iPad 远程查看与应答、定时与触发器运行 agent 集群。无托管模型与账号，使用用户已登录的 agent 程序；桌面应用目前运行于 macOS 与 Windows，daemon/CLI 另支持 Linux 服务器。
+开源桌面与移动工作区，把 agent 对话、终端、文件编辑器和浏览器放进同一界面，通过 pu CLI 编排嵌套 git worktree 中的多个编码 agent（Claude Code、Codex、OpenCode、Pi、任意 ACP agent）。支持 Mac/Windows/Linux 组网、iPad/iPhone 远程查看与审批、swarm 批量运行。无托管模型与账号，agent 使用用户已有订阅。桌面应用尚处早期开发阶段，核心可用、部分功能在设计中。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单工作区多窗格容纳 agent 聊天、终端、文件、diff 与浏览器
-- 嵌套 git worktree 工作流与父子分支堆叠 PR
-- pu CLI 全命令支持 --json，发送带持久回执可等待
-- SSH 连接远程机器，iPhone/iPad 一次配对码远程操控
+- 每任务一个 git worktree，支持子任务嵌套 worktree 与堆叠 PR
+- pu CLI 驱动 agent/worktree/窗格/浏览器，全部命令支持 --json 与持久回执
+- 多机 mesh 组网，端到端加密，无托管中继，可从手机远程审批
+- 聊天层以 Rust crate（BYO Agent Kit）开源复用
 
 ## 适用场景
 
-- 为多个编码任务并行分配独立 worktree 和 agent
-- 从手机远程查看、批准和答复长时间运行的 agent
-- 在 Linux 服务器上定时跑 agent 集群过夜任务
-- 在一个界面里同时盯 Claude Code、Codex 等已付费 agent
+- 在同一界面并行管理多个编码 agent 的对话、diff 与审批
+- 大改动拆成嵌套 worktree 子任务，分别出 PR 逐层评审
+- 在 Linux 服务器上让 agent 持续运行，用手机远程跟进
+- 让 agent 之间通过 CLI 互相派发与检查子任务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **The multiplexer for coding agents.**
+> L5: Agents, terminals, files and a browser in one workspace. Orchestrate them from the `pu` CLI, steer them from your ph
 > L38: `pu` drives the same agents, worktrees, panes and browser you see in the app. Every command can print JSON, and sen
-> L75: PurePoint's chat layer is open source as a Rust crate, BYO Agent Kit. It gives your app one conversation model for 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bfe921d8e3da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `370b0793d393` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hankunpeng/skills) · 个人维护 · 中文 README
 
-**面向 Google Antigravity 等开源 agent 的自定义技能集合**
+**面向 AI agent 的日常工作技能合集（16 个，npx 安装）**
 
-收录 17 个可通过 npx skills add 安装的 AI agent 技能，覆盖开发流程（Conventional Commits 校验、语义化版本推荐、Playwright 配置）、文档写作（GFM/OFM、中文文案排版检查）、内容处理（YouTube 摘要、网页剪藏、LlamaParse 文档解析）与学习辅助（苏格拉底式导师）等场景。技能通过 `$skill` 指令触发，支持按名安装或全局批量安装，MIT 许可。
+为 Google Antigravity 与开放 agent skills 生态编写的技能集合，共 16 个技能，通过 `npx skills add` 按名或全量安装。覆盖范围包括：Git 提交规范化与语义化版本建议（cc、svr）、GFM/Obsidian Markdown 写作（gfm、ofm）、教学式讲解与苏格拉底式辅导（eli5、tutor）、YouTube 字幕下载并用 Gemini 模型总结、LlamaParse API 解析 PDF/docx/pptx/xlsx、网页抓取转 Markdown（clip）、中文排版 lint、X(Twitter) 发帖、系统 Chrome 复用配置、Codex 会话清理等。MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 17 个技能经 npx skills add 安装，支持单个/多个/全局安装
-- 开发流程技能：Conventional Commits 校验、提交推送工作流、SemVer 版本推荐
-- 内容处理技能：YouTube 字幕摘要、网页剪藏转 Markdown、LlamaParse 解析 PDF/docx/pptx/xlsx
-- 教育与协作技能：苏格拉底式导师、ELI5 解释、AGENTS.md 项目初始化
+- 16 个技能，按名/多选/全量/全局四种方式安装
+- clip 技能基于 Chrome CDP 抓取网页，多层去广告并转 GFM/OFM
+- yt-summarize 下载 YouTube 字幕并用 Gemini 模型总结
+- cc 技能执行 Conventional Commits 校验与带校验附件的 scoped Git 提交
 
 ## 适用场景
 
-- 给 agent 加装规范提交与版本推荐等开发流程技能
-- 让 agent 抓取网页或 YouTube 视频并转为结构化 Markdown
-- 用 agent 做苏格拉底式学习辅导与知识测验
+- 让 agent 按规范管理提交与推荐语义化版本号
+- 抓取网页或视频字幕并整理成 Markdown 笔记
+- 解析复杂 PDF/Office 文档为 Markdown 或结构化 JSON
+- 用 eli5/tutor 技能辅助学习与讲解复杂主题
 
 ## 场景标签
 
-`文档解析` `网页抓取` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: A collection of custom AI agent skills for improving daily work efficiency.
 > L7: ## Available Skills
+> L9: This repository contains the following skills:
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `85976d5714a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `37ad57bc8ecb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
 
-**歌声合成流程桌面工作台，附带本地 MCP 服务器供 AI agent 调用**
+**Windows 歌声合成工作台，附带本地 MCP 服务器供 AI agent 调用**
 
-面向 Windows 的歌声合成工作台，将人声/伴奏分离、歌词听写与对齐、音高与时长调校、批量填词、合唱修复、16 轨混音、PV 视频交付与 16+ 种歌声编辑器工程格式互转整合到一个工作区；不捆绑商业歌声库或合成引擎，最终渲染仍在 Synthesizer V、VOCALOID、OpenUtau、TuneLab、ACE Studio 等编辑器中完成。另内置本地 stdio MCP 服务器（10 个工具），供 Claude Code、Codex、Cursor 等支持 MCP 的 agent 检查、转换与导出工程。仅支持 Windows 10/11 x64。
+面向歌声合成翻唱与人声项目的 Windows 桌面工具，将前期准备（人声/伴奏分离、音符转录、参考人声注入）到后期（渲染 QA、人声修复、16 轨混音、PV 输出、16+ 格式工程互转）整合进单一工作区，导出默认写新文件不覆盖源工程。本身不捆绑商业歌声库与合成引擎，最终渲染仍在 Synthesizer V、VOCALOID、OpenUtau、ACE Studio、TuneLab 等编辑器中完成。另以 PyPI 包 vwa-mcp 与 Agent Skill 形式暴露 10 个 MCP 工具、23 个 song_ops 动作供 agent 调用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地 stdio MCP 服务器，提供 10 个工具含检查点与撤销机制
-- 16+ 种歌声编辑器工程格式读取与互转（SVP/USTX/VPR/ACEP 等）
-- 主唱/和声/伴奏分离，4 种和声修复策略，切换零模型重跑
-- 自动硬件检测（CUDA/DirectML/WebGPU/CPU）与离线组件管理器
+- 16+ 歌声合成工程格式读取与互转（SVP/USTX/VPR/ACEP/VSQX 等）
+- vwa-mcp 提供 10 个 MCP 工具与 23 个 song_ops 动作供 AI agent 使用
+- 分离/转录/参考注入支持中粤日英歌词识别与对齐
+- 自动检测 NVIDIA CUDA/DirectML/WebGPU/CPU 并提供组件与模型管理器
 
 ## 适用场景
 
-- 制作翻唱曲目时批量完成分离、听写与填词流程
-- 在多个歌声编辑器之间转换工程文件
-- 让支持 MCP 的 AI agent 代为检查、调校和导出歌声工程
-- 多轨混音与 PV 成片交付
+- 为翻唱项目批量做音频分离与音符转录
+- 在多个歌声合成编辑器格式之间转换工程文件
+- 让本地 AI agent 通过 MCP 检查乐句、附加汉字拼音或批量风格编译
+- 混音、渲染对比与 PV 视频交付
 
 ## 场景标签
 
- · 领域:音乐制作/音频工具
+ · 领域:音乐制作/歌声合成工具
 
 ## 证据(README 行号)
 
-> L44:  - Automatic tempo estimation, note transcription, reference pitch extraction, independent MIDI shared-note suppres
-> L63:  - Read and convert across **16+ formats**: `SVP` (SV1/SV2), `USTX`, `VPR`, `VPRX`, `VSQX`, `ACEP` (including pitch
-> L87: VWA ships with a local **stdio MCP server** (`src/vwa/mcp/server.py`, 10 tools including song-level `song_ops`, `co
+> L33: VWA (Vocaloid Workflow Assistant) is a song-centric Windows desktop tool that groups common pre- and post-productio
+> L86: VWA ships both a cross-platform pure-Python package **`vwa-mcp`** on PyPI and the Official MCP Registry (`io.github
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `0a6fbfed2d44` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b0578cfac0ee` · [字段定义](../../DATASET.md)*

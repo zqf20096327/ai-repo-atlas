@@ -2,9 +2,9 @@
 
 ⭐ 42 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/adirh3/Lumi) · [官网](https://letlumi.com) · 个人维护
 
-**跨平台桌面 AI agent 应用，可接入已有 AI 账号**
+**跨平台桌面 AI agent 应用：接入用户已有的 AI 账户执行任务**
 
-基于 C#/.NET 与 Avalonia 的原生桌面 agent 应用，支持 Windows、macOS、Linux，并提供 Android APK 与移动网页端 companion。用户可接入 GitHub Copilot、ChatGPT 登录、API key（OpenRouter、Microsoft Foundry 等）或本地模型服务器；agent 运行时由 Microsoft Copilot SDK 提供。功能覆盖代码/文件/文档/网页操作、流式工具活动展示、项目与技能组织、MCP 连接器、图像生成、后台任务及跨设备续接对话。桌面安装包为 self-contained，无需 .NET SDK；从源码构建则需 .NET SDK 与 Git。
+基于 C#/.NET 与 Avalonia 构建的桌面 agent 应用，支持 Windows、macOS 与 Linux，并带 Android 伴侣应用与移动网页端。用户可连接 GitHub Copilot、ChatGPT 计划登录、API key（含 OpenRouter、Microsoft Foundry）或本地模型服务器作为模型来源；agent 运行时由 Microsoft Copilot SDK 提供。功能包括代码修改、shell 命令执行、文件与网页操作、图像生成、MCP 连接器、后台任务、工具审批机制以及跨设备从手机继续对话。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 支持四种接入路径：GitHub Copilot、ChatGPT 登录、API providers、本地模型（Ollama/LM Studio）
-- Windows/macOS/Linux 原生安装包（self-contained，无需 .NET SDK）
-- Android APK 与移动网页端可配对续接桌面对话与后台任务
-- MCP 连接器、插件、skills 与 custom agents，工具审批与可选 Copilot 本地 OS 沙箱
+- 四种 AI 接入路径：GitHub Copilot、ChatGPT 登录、API provider、本地模型
+- 工具审批机制，可选 Copilot 本地 OS 沙箱执行命令
+- Android 伴侣应用与移动网页端，通过 Tailscale/Dev Tunnel/局域网配对
+- 支持 MCP 连接器、技能、自定义 agent 与记忆
 
 ## 适用场景
 
-- 在桌面端用已有的 Copilot/ChatGPT 订阅执行代码修改与文件任务
-- 从手机继续桌面端未完成的 agent 任务
-- 接入本地模型服务器运行 agent
-- 通过 MCP 连接器把自有服务接入聊天工作流
+- 用已有的 Copilot 或 ChatGPT 账户在桌面执行代码与文件任务
+- 通过 Ollama/LM Studio 本地模型驱动桌面 agent
+- 从手机继续桌面端正在进行的对话与后台任务
+- 通过 MCP 连接器把自有服务接入 agent 工作流
 
 ## 场景标签
 
-`AI 助手` `图像生成` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `95ac7b747767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `957316cd5890` · [字段定义](../../DATASET.md)*

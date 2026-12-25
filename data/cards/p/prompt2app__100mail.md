@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
 
-**开源本地优先的 Mac/Windows 邮件客户端，附带供 AI 智能体调用的命令行**
+**给 Mac/Windows 用户的本地优先开源邮件客户端，带 AI 命令行**
 
-用 Tauri 2 + Rust + React 构建的桌面邮箱客户端，支持 QQ 邮箱、163/126、腾讯企业邮、Gmail、iCloud、Outlook 等 IMAP/SMTP 账号，提供统一收件箱、约每 10 秒的持续收信、黑名单、收件规则、稍后提醒、定时发送、SQLite FTS5 中文全文搜索等功能，邮件数据仅存本机、授权码存系统密钥库。附带可开启的 CLI（accounts/list/search/send 等），供 Claude Code、Codex 等 AI 智能体读取和发送邮件。通过 Releases 安装包分发，Windows 版为未签名的预览版。
+基于 Tauri 2 + Rust + React 的桌面邮箱客户端，通过 IMAP/SMTP 接入 QQ、163/126、腾讯企业邮、Gmail、iCloud、Outlook 等邮箱。功能包括统一收件箱、每 10 秒轮询的快速收信、黑名单与收件规则、稍后提醒、撤回发送、基于 SQLite FTS5 的中文全文搜索。授权码存系统密钥库，邮件数据仅存本机。自带 100mail 命令行（默认关闭），供 Claude Code 等 AI 智能体查看、搜索、发送邮件；Gmail OAuth 需自行配置 Google Client ID。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 统一收件箱与持续连接收信，针对 QQ/网易服务器行为按序号补拉
-- 黑名单与收件规则：按地址/域名/主题自动处理新邮件
-- SQLite FTS5 全文搜索，支持中文与 from:/since: 等语法
-- 自带 CLI（search/send/reply 等）供 AI 智能体操作邮件，默认关闭、可按账号授权
+- 统一收件箱支持多账号 IMAP/SMTP，针对 QQ/网易服务器按序号补拉
+- 黑名单与收件规则，命中邮件不进收件箱、不弹通知
+- 基于 SQLite FTS5 的中文全文搜索与操作符语法
+- 自带 100mail CLI（accounts/list/search/send/reply 等）供 AI 智能体读写邮件，默认关闭且按账号授权
 
 ## 适用场景
 
-- 把多个 IMAP/SMTP 邮箱合并到一个桌面客户端管理
-- 让 Claude Code 等 AI 智能体通过命令行查看、搜索、发送邮件
-- 在无云端中转的本地环境下处理日常邮件并做规则过滤
+- 把 QQ、163、Gmail 等多个邮箱收进一个桌面收件箱
+- 用黑名单和收件规则自动拦截与分流邮件
+- 让 Claude Code 等 AI 助手通过命令行查看和发送邮件
 
 ## 场景标签
 
- · 领域:效率工具/邮件
+ · 领域:效率/桌面工具（邮件）
 
 ## 证据(README 行号)
 
-> L7:  开源、本地优先的 Mac / Windows 邮件客户端 · 统一收件箱 · 秒级收信 · 黑名单与收件规则 · 给 AI 用的命令行
-> L20: 百邮（100mail）是一个开源的桌面邮箱客户端，支持 macOS 和 Windows，用 Tauri 2 + Rust + React 构建，体积小、启动快。支持 QQ 邮箱、163/126、腾讯企业邮、Gmail、iCloud
-> L72: - 自带命令行工具 `100mail`（设置 → AI 智能体 中安装并选择可访问的账号），供 Claude Code、Codex 等 AI 智能体和终端查看、搜索、发送邮件：`accounts`、`list`、`search`、
+> L20: 100mail（百邮）是一个开源的桌面邮箱客户端，支持 macOS 和 Windows，用 Tauri 2 + Rust + React 构建，体积小、启动快。支持 QQ 邮箱、163/126、腾讯企业邮、Gmail、iCloud
+> L62: |给 AI 用的命令行|自带 100mail 命令，Claude Code 等 AI 助手可以查看、搜索、发送邮件。默认关闭，只能访问你勾选的账号。|`设置`|
+> L135: - 自带命令行工具 `100mail`（设置 → AI 智能体 中安装并选择可访问的账号），供 Claude Code、Codex 等 AI 智能体和终端查看、搜索、发送邮件：`accounts`、`list`、`search`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `88c0138fa4ad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e46571785506` · [字段定义](../../DATASET.md)*

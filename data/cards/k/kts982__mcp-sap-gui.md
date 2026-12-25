@@ -4,7 +4,7 @@
 
 **让 AI 助手通过 MCP 操作 SAP GUI 的服务器**
 
-一个 MCP server，通过 SAP 官方 Scripting API 让 MCP 客户端中的 AI 助手读取 SAP GUI for Windows 的屏幕、ALV 表格与树控件，填写字段、运行事务、处理弹窗，并在保存前展示屏幕与待写入值的预览等待用户批准。安全机制包括事务策略、按 SAP 系统的规则文件、审计日志，以及以登录 SAP 用户的权限运行。要求 Windows、SAP GUI 8.00/8.10 且启用 Scripting，通过 uv 从 PyPI 运行。
+一个 MCP 服务器，使 AI 助手能在 SAP GUI for Windows 中以自然语言工作：通过 SAP 官方 Scripting API 读取屏幕、ALV 表格与长列表，填写字段与表单，运行事务码，处理多语言弹窗。安全机制包括保存前预览并等待用户确认、事务策略限制、按 SAP 系统规则约束、审计日志，以及以登录用户权限运行。要求 Windows、SAP GUI 8.00+、uv 从 PyPI 运行，支持 Claude Code、GitHub Copilot 等任意可启动本地服务器的 MCP 客户端。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 SAP 官方 Scripting API 读写屏幕、表格、字段并运行事务
-- 保存前展示屏幕与值的预览，需用户确认（部分客户端不支持确认弹窗则拒绝保存）
-- 事务策略、按系统规则、审计日志与以登录用户权限执行的安全机制
-- 支持任意可启动本地 MCP server 的客户端
+- 通过 SAP 官方 Scripting API 读取屏幕/表格、填写字段、运行事务与处理弹窗
+- 保存操作前显示屏幕与写入值预览，等待用户批准
+- 事务策略、按系统规则、审计日志等多层安全控制
+- 支持任意可启动本地服务器的 MCP 客户端
 
 ## 适用场景
 
-- 用自然语言在 SAP 中查询事务和长表格数据
-- 让 AI 助手代填 SAP 表单与维护表内容
-- 以只读或受限事务策略方式让助手在试验系统中操作
+- 用自然语言查询 SAP 事务与长表格数据
+- 让 AI 助手代为填写 SAP 表单并人工确认保存
+- 以只读模式或受控事务策略辅助 SAP 日常操作
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: An MCP server that lets AI assistants work in **SAP GUI for Windows**: ask in plain language, and the assistant read
 > L9: It works with any MCP client that can start a local server: Claude Code, GitHub Copilot, Codex, Google Antigravity a
+> L27: - uv, which runs the server from PyPI.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `63881d6ab425` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `29a0b5a7c0d5` · [字段定义](../../DATASET.md)*

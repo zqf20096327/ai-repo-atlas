@@ -1,10 +1,10 @@
 # xFalzz/MoveiHub
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xFalzz/MoveiHub) · [官网](https://moveihub.vercel.app) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xFalzz/MoveiHub) · [官网](https://moveihub.vercel.app) · 个人维护
 
-**双语全球电影流媒体平台：合法片源放映厅+推荐+AI 影片管家**
+**面向影迷的双语电影流媒体平台：合法片源放映与推荐**
 
-基于 Next.js 15 / TypeScript / Prisma 的电影电视目录与放映平台：聚合 TMDB 影视档案、双片对比、区域化合法流媒体入口，内置 65 部公有领域/CC 许可影片的免广告放映厅（Bunny Stream HLS 播放）、5 层推荐引擎、MoveiBot AI 影片管家（Vercel AI SDK 驱动，带目录工具调用与防注入护栏）、创作者投稿门户与管理后台 CMS。面向电影爱好者与独立电影人；需自行配置 TMDB API key，AI 与数据库为推荐配置。
+基于 Next.js 15 + Prisma + PostgreSQL 的双语（英语/印尼语）电影电视平台，整合 TMDB 与 JustWatch 目录数据、地区化合法流媒体检索、65 部公有领域/CC 许可影片的无广告放映室、对比工作台、片单管理（Taste DNA 与 JSON 导出）、创作者提交门户与零信任管理后台。AI 部分：基于 Vercel AI SDK 的 MoveiBot 影院顾问（6 个目录工具调用、防剧透模式、多模型流式故障转移）与 5 层推荐引擎。支持 PWA 安装与离线回退。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 65 部经核验合法片源的免广告放映厅（44 现代+21 经典修复）
-- MoveiBot 影片管家：6 个实时目录工具调用、多模型流式故障切换、防注入护栏
-- 5 层推荐引擎（Taste DNA 匹配、双片配对、心情预设、AI 直达路由、每周选片）
-- PWA 支持：可安装独立应用、离线回退与移动端底部导航
+- 90 部经验证合法影片的放映室（公有领域/CC0/CC BY/CC BY-NC-SA 来源）
+- MoveiBot 影院顾问：6 个实时目录工具、防剧透模式、提示注入防护
+- 5 层推荐引擎（Taste DNA 匹配、双片连映、情绪预设等）
+- Bunny Stream HLS 路径级令牌签名与 HMAC 播放授权
 
 ## 适用场景
 
-- 在免广告的合法放映厅直接观看公有领域与 CC 许可电影
-- 用 AI 管家按心情和口味找片并直达播放卡片
-- 对比任意两部影片的评分、预算、票房 ROI 与流媒体平台覆盖
-- 独立电影人通过创作者门户提交作品分发
+- 观看无广告的公版与开放许可经典影片
+- 对比任意两部影视的评分、票房 ROI 与类型重叠
+- 让 AI 顾问按目录推荐并直接在聊天中播放影片
+-  filmmakers 通过创作者门户提交作品并分成
 
 ## 场景标签
 
-`推荐系统` `聊天机器人` `AI 助手` · 领域:对话与助手
+`推荐系统` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L17: **MoveiHub** is a production-grade, bilingual (**English & Bahasa Indonesia**) global cinema platform built on an e
+> L106: |**AI Concierge SDK**|Vercel AI SDK `7` (`ai`, `@ai-sdk/react`, `@ai-sdk/google`, `@ai-sdk/openai`)|
 > L35: ### MoveiBot Cinema Concierge (`/ai`)
-> L53: |`/ai`|**MoveiBot Concierge**|Dedicated full-page studio + lazy global drawer with 6 live catalog tools, spoiler-sa
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `314a3450417c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0a70a1c5d450` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zachisit/july-backtester) · 个人维护
 
-**美股策略回测引擎：蒙特卡洛与 Walk-Forward 验证**
+**美股量化策略回测引擎：Monte Carlo 与 Walk-Forward 检验策略有效性**
 
-面向美股股票策略的 Python 回测引擎：对全历史数据运行策略，执行 1,000 路径蒙特卡洛模拟与 Walk-Forward Analysis 以区分真实收益与曲线拟合，输出含 Sharpe、Calmar、胜率、MC Score、WFA 判定与 SPY/QQQ 超额表现的汇总表，并生成 PDF tearsheet（净值曲线、回撤、R-Multiple 直方图、VIX 状态热图）。支持日内 K 线、时点无幸存者偏差的指数成分股宇宙、高级仓位管理、数据质量校验及 ML 就绪的交易导出。MIT 许可，需 Python 3.10+。
+以 Python 库/CLI 形式运行的美股策略回测引擎：对全历史数据执行策略回测，生成 1,000 路径 Monte Carlo 模拟与 Walk-Forward Analysis，输出含 Sharpe、Calmar、胜率、MC Score、WFA 判定及 SPY/QQQ 超额表现的汇总表与 PDF 报告。支持时点无幸存者偏差指数成分宇宙、块自助法、多种仓位管理、1H/4H/5m/15m/30m 日内回测、数据质量校验与 ML 就绪的交易导出。数据源支持 Polygon、Norgate、Yahoo Finance、Databento、本地 CSV/Parquet，其中 Yahoo Finance 免费无需 API key。安装方式为 git clone 后 pip 安装依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 1,000 路径蒙特卡洛（含块自助法）与 Walk-Forward Analysis
-- 时点无幸存者偏差的 S&P 500 / Nasdaq 100 成分股宇宙
-- 五个数据源：Polygon、Norgate、Yahoo Finance、本地 CSV、本地 Parquet
-- @register_strategy 装饰器注册策略，引擎自动发现运行
+- 1,000 路径 Monte Carlo（含块自助法）与 Walk-Forward Analysis 输出 WFA 判定
+- 时点（point-in-time）S&P 500 / Nasdaq 100 成分宇宙，剔除幸存者偏差
+- 支持 Polygon、Norgate、Yahoo、Databento、本地 CSV/Parquet 五类数据源
+- PDF tearsheets 含权益曲线、回撤、R-Multiple 直方图与 VIX 状态热力图
 
 ## 适用场景
 
-- 在提交实盘前对策略做蒙特卡洛与滚动前推验证
-- 用无幸存者偏差的时点指数成分回测指数组合
-- 通过 hourly/分钟级 K 线做日内策略回测
+- 在部署前检验美股策略是否存在曲线拟合
+- 用无幸存者偏差的历史指数成分做组合回测
+- 在小时/分钟级数据上回测日内策略
 - 导出交易数据供机器学习流程使用
 
 ## 场景标签
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: > A professional-grade Python engine for stress-testing US equity strategies with Monte Carlo simulation and Walk-Fo
 > L9: Tests trading strategies against full historical US equity data, runs 1,000-path Monte Carlo simulation and Walk-For
+> L13: Supports Polygon, Norgate, Yahoo Finance, Databento, local CSV, and local Parquet. Free to run against Yahoo Financ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 low · 依据 README sha `0488cc0fc0b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `4648c25f24fe` · [字段定义](../../DATASET.md)*

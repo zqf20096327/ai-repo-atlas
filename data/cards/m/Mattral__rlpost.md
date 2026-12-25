@@ -2,15 +2,15 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Mattral/rlpost) · 个人维护
 
-**从零做 LLM 后训练的 Python 库：SFT/奖励模型/PPO/DPO**
+**从零实现的 LLM 后训练库：SFT/奖励模型/PPO/DPO**
 
-rlpost 是一个 Python 包，提供语言模型后训练流水线：监督微调（SFT）、奖励模型训练、PPO 与 DPO 四个环节均带 CLI 命令。项目以可验证性为核心卖点：DPO 损失、PPO 裁剪损失、KL 惩罚梯度等实现通过测试与 TRL 1.17.1 对照校验，检查点恢复与连续训练逐位一致。可在 CPU 上以内置 tiny_lm 运行、不下载外部模型；训练基准测试与 run-ppo 接入奖励模型等部分尚未完成。安装步骤位于 docs/DEVELOPMENT.md，Apache 2.0 许可。
+rlpost 是一个 Python 包，提供语言模型后训练的命令：监督微调、奖励模型训练、PPO 与 DPO。核心特点是逐项测试验证：DPO 损失与策略梯度在 TRL 1.17.1 之间做一致性测试，梯度累积、GAE 递归、KL 惩罚梯度、断点续训均以封闭形式或等值断言测试。README 明确列出未完成事项（无训练基准、run-ppo 未接入模型 id 与数据集）。CPU 上可用 tiny 模型运行，不下载外部模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ rlpost 是一个 Python 包，提供语言模型后训练流水线：监督微�
 
 ## 能力要点
 
-- SFT、奖励模型、PPO、DPO 四类训练流程带 CLI 可直接运行
-- DPO/PPO 损失与 KL 梯度经测试与 TRL 1.17.1 对照验证
-- 检查点恢复与连续训练的损失与权重逐位一致
-- CPU 上以 tiny_lm 运行，无需下载外部模型
+- DPO 损失与 TRL 1.17.1 DPOTrainer 做数值一致性测试
+- KL 惩罚梯度与解析梯度逐项验证，拒绝 k1 形式
+- 断点续训与不间断训练的权重用 torch.equal 断言等值
+- CPU 上 tiny_lm 快速启动，不下载模型
 
 ## 适用场景
 
-- 学习和复现 RLHF 后训练流程的实现细节
-- 在本地 CPU 环境跑通 DPO/PPO 训练的小规模演示
-- 以 TRL 对照测试为参考实现后训练组件
+- 从实现层面学习 RLHF 后训练算法的内部机制
+- 以 TRL 为参照验证自研 DPO/PPO 实现的数值正确性
+- 在小模型上跑通 SFT→奖励模型→PPO/DPO 流程
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d3301bc7e040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2c7dd1957496` · [字段定义](../../DATASET.md)*

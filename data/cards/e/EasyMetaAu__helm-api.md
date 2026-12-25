@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EasyMetaAu/helm-api) · 组织维护 · 中文 README
 
-**自托管 LLM 网关：按配置路由多模型流量并记录每次请求**
+**自托管 LLM 网关：用配置为多模型流量做路由与回退**
 
-以 Node/TypeScript + Hono 构建的自托管网关，把多个订阅账号、API 密钥与中继聚合到一个端点。请求经鉴权、分类、车道（lane）选择后按有序回退链执行，上游失败自动切换下一模型；支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议进出互转，含流式与工具调用。每次请求保留完整路由记录、成本与延迟；按密钥提供限额、预算与项目级记忆。通过 Docker Compose 或 Node ≥22 + pnpm 10 从源码构建运行。
+以 Node/TypeScript（Hono 框架）实现的自托管网关，把多个订阅账号、API key 与中转（如 OpenRouter）汇到一个端点后。请求按 config/*.yaml 驱动：先分类，再按 lane 选择主模型与有序回退链，配额耗尽或限流时自动切换下一个模型；支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议进出互译，含流式与工具调用。每个请求记录完整路由轨迹、成本与延迟；提供管理控制台、按 key 的限流/预算/记忆、订阅账号池与熔断。README 提示经网关路由订阅可能违反供应商条款，属自愿选项。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 多种订阅（Claude/ChatGPT Codex/Copilot/SuperGrok）与密钥池化共享，含配额窗口与冷却机制
-- 车道+有序回退链，客户端仅改 base_url 即接入
-- 协议互转：OpenAI Chat/Responses、Anthropic Messages、Gemini 输入，任意上游输出
-- 每请求完整决策记录，附管理控制台与密钥持有者门户
+- lane + 有序回退链：限流/故障自动切换模型，客户端不见错误
+- 四种协议（OpenAI Chat/Responses、Anthropic Messages、Gemini）互译
+- 订阅账号池：按 5 小时/7 天配额窗口比较选号，熔断与冷却
+- 请求级决策轨迹记录，管理控制台与 key 持有者门户
 
 ## 适用场景
 
-- 在多个 Agent/客户端间共用同一批模型账号与配额
-- 某个模型限流或故障时自动回退到备用模型
-- 给团队成员分发带限额与预算的 API 密钥
-- 审计每个请求走了哪条链路、花了多少钱
+- 多个 agent 客户端共用一套 key 与订阅，统一入口
+- 供应商限流时自动切到备用模型保持可用
+- 团队内分发带预算与限流的 key 并查看各自用量
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L25: Every tool keeps its own model list, its own keys and its own fallback habits. A subscription works in one app and 
 > L29: - **Use any client.** OpenAI Chat, Anthropic Messages, OpenAI Responses and Google Gemini in, any upstream out, str
-> L75: Architecture: your apps send OpenAI, Anthropic, Responses or Gemini requests to the Helm gateway. A request passes 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `9a2b975a385b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `32c2accdf3b6` · [字段定义](../../DATASET.md)*

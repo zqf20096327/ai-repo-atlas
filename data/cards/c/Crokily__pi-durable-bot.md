@@ -2,9 +2,9 @@
 
 ⭐ 489 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**跑在聊天应用里的开源个人 Agent，用已有 AI 订阅驱动**
+**跑在聊天软件里的开源个人 agent，用你已有的 AI 订阅**
 
-基于 pi-durable 构建的开源个人 Agent（Pots），接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，以用户已有的订阅登录、API key 或本地模型驱动，可在用户自己的机器上持续运行任务：主动监听群消息并自行判断是否回应、写并运行自己的脚本操作浏览器与应用、崩溃后从断点恢复、长任务交给后台子 Agent，并在需要人工步骤时发送链接交给用户。需要 Node 24+，支持 macOS、Linux、Windows。
+Pots 是构建在 pi-durable 之上的个人 agent：接入 Slack、Discord、Telegram、飞书/Lark、微信等聊天渠道，使用用户已有的订阅登录（ChatGPT/Claude 等）、API key 或本地模型驱动。以 code mode 运行：自写脚本操作 shell、文件、浏览器与屏幕；具备跨崩溃恢复、后台子任务、SQLite 消息日志、judge 分类器节制唤醒等机制。经 npm 安装，需 Node 24+，支持 macOS/Linux/Windows。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多渠道接入：Slack、Discord、Telegram、飞书/Lark、微信、邮件，Teams 与 WhatsApp 为预览
-- 模型接入：订阅登录（ChatGPT、Claude、Grok、Kimi 等）、40+ 提供商 API key、OpenAI 兼容端点或本地模型（Ollama/LM Studio/llama.cpp）
-- code mode：Agent 用少量通用工具自行编写并运行脚本操作浏览器、应用与文件
-- 崩溃恢复、跨渠道单一记忆、后台子 Agent 与 judge 唤醒机制
+- 接入 Slack/Discord/Telegram/飞书/微信等多渠道，一处记忆全渠道共享
+- code mode：agent 自写并运行 JavaScript 脚本，调用 shell/文件/MCP 工具
+- judge 分类器+被动旁听+定时例行任务三种唤醒机制
+- 崩溃恢复、后台子任务、消息不重复发送等持久化机制
 
 ## 适用场景
 
-- 在 Telegram/Slack 里派活给机器人，完成比价、装软件等事务
-- 群聊中放置 Agent 同事，按职责只在相关消息出现时响应
-- 在自己电脑上运行本地模型的隐私优先个人助理
-- 定时巡检网页、监控与表单填写等重复性工作
+- 在群聊里放一个只在该说话时说话的机器人同事
+- 手机发消息布置任务，让它自主完成并只在必要时通知我
+- 用已有 ChatGPT/Claude 订阅或本地模型驱动自己的私人 agent
+- 让它定时盯价格、跟进事项、监控网页或填表单
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` `浏览器自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: The full personal agent, right inside the chat apps you already use,
-> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
-> L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
+> L7: **The open-source Grok Bot, without the app.**
+> L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
+> L128: It has a real machine with a shell, files, the internet, and a screen it uses like a person: the browser and the a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `07db1897a228` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0848a5a3258b` · [字段定义](../../DATASET.md)*

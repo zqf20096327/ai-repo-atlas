@@ -2,9 +2,9 @@
 
 ⭐ 90 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dliedke/ClaudeCodeExtension) · [官网](https://marketplace.visualstudio.com/items?itemName=dliedke.ClaudeCodeExtension) · 个人维护
 
-**给 VS 开发者的 AI 编码 agent 集成扩展**
+**VS 扩展：在 Visual Studio 内操作多种 AI 编码 agent**
 
-面向 Visual Studio 2022/2026（Windows）的 .NET 扩展，把多种 AI 编码 agent（Claude Code、Codex、Cursor Agent、Open Code、Devin、PI、Google Antigravity、Reasonix、Qwen Code、Grok）以原生聊天或内嵌终端形式集成进 IDE。提供图片/文件粘贴与附件、集成 diff 查看器、agent 完工后自动动作、用量跟踪与会话历史、GitHub Issues 自动修复流程、20 种界面语言。安装方式为 VSIX（VS 内 Manage Extensions 或下载），系统要求 Windows 11，还需所选 agent 自身的依赖。
+面向 Visual Studio 2022/2026 用户的扩展，把 Claude Code、Codex、Cursor Agent 等多个 AI 编码 agent 嵌入 IDE 运行。提供两种形态：原生聊天标签页（格式化回答、彩色 diff、耗时/费用统计）与嵌入式终端。关键机制包括图片/文件粘贴附加、编辑器选区发送、@文件选择器、自定义命令、agent 完工后自动动作（构建/测试/脚本）、Git 集成（commit message 生成、GitHub issue 自动修复）、用量跟踪与会话历史。仅支持 Windows 11，部分功能需原生模式。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生聊天模式：格式化回答、文件编辑彩色 diff、耗时与费用显示
-- Agent 完工自动动作：声音、通知、构建/测试/脚本执行
-- GitHub Issues 列表并逐条在独立分支修复、提交与回复
-- 20 种界面语言与自定义命令/提示历史
+- 原生聊天模式：回答为格式化文本，文件编辑打开彩色 diff，附耗时与费用统计
+- agent 完工自动动作：声音、通知、构建/测试/脚本，可自动发送构建错误与调试异常
+- GitHub Issues 自动化：逐条 issue 在独立分支/worktree 修复并提交、合并、回复
+- 20 种界面语言与 Claude/Codex/Devin 会话历史管理
 
 ## 适用场景
 
-- 在 Visual Studio 内不切窗口直接使用 Claude Code 等 agent
-- 通过集成 diff 视图逐文件审查 agent 的代码改动
-- 让 agent 自动修复 GitHub Issues 并提交合并
-- 自动把构建错误与调试异常发送给 agent 修复
+- 在 Visual Studio 里同时使用多个 AI 编码 agent 而不切换窗口
+- 让 agent 自动修复构建错误和 GitHub issue
+- 在 IDE 内查看 agent 的文件改动 diff 并逐文件保留/撤销
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5: Native chat or terminal inside Visual Studio for the best AI coding agents on the market: **Claude Code, OpenAI Code
 > L17: - **Embedded AI terminal** — Run any supported AI coding agent inside a Visual Studio tool window. Auto-detects the
-> L83: ## Supported AI Providers
+> L85: ## Supported AI Providers
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3a2ebc208d21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `60be3138ae84` · [字段定义](../../DATASET.md)*

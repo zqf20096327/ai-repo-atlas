@@ -2,43 +2,43 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/InternLM/Sage-SciPerception) · [官网](https://internlm.github.io/Sage-SciPerception/) · 组织维护 · 中文 README
 
-**把晶体/光谱/生物序列接入语言模型的科学感知工具库**
+**连接科学数据与语言模型的科学感知投影器工具包**
 
-以模块化 projector 为核心，标准化科学表征与语言模型之间的四个接缝：encoder 数据契约、projector checkpoint（.safetensors）、backbone 注入接口（ProjectorSession/prompt_embeds）与评测验证（EvalKit）。以 scipkit 包发布，含 scip CLI 用于环境检查、权重下载与评测打分。覆盖 21 种模态（19 学科）、37 个基准、17 个 checkpoint，权重托管于 Hugging Face。支持 CPU 评分，推理搭配 vLLM，训练经 XTuner SFT。上游数据集与基础模型许可各归其主。
+标准化晶体、光谱、生物序列与生物信号四类科学表征接入语言模型的流程：通过模块化投影器（encoder/projector/backbone/task 四个接缝）、统一数据契约与可复现评测协议，将科学嵌入注入 vLLM 推理或 XTuner 训练。提供 scipkit Python 包与 scip CLI，覆盖 33 种模态、50 个基准、31 个已发布检查点，权重托管于 Hugging Face，Apache 2.0 许可，需 Python 3.12+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四接口标准化：encoder/projector/backbone/task-verifier
-- scip CLI：环境检查、权重下载、评测与 scorecard
-- 覆盖 21 种科学模态、37 个基准、17 个 checkpoint
-- 非侵入式科学嵌入注入 vLLM /v1/completions 与 XTuner SFT
+- 覆盖 33 种科学表征模态与 50 个基准，发布 31 个检查点
+- 统一的 `sage-projector-v1` 检查点格式（.safetensors + config.json）可在训练与服务间移植
+- 通过 `ProjectorSession`/`prompt_embeds` 向 vLLM `/v1/completions` 非侵入式注入科学嵌入
+- 提供 scip CLI：环境检查（scip doctor）、检查点下载、确定性 CPU 评分
 
 ## 适用场景
 
-- 让语言模型读取晶体、光谱、RNA/蛋白序列并输出预测
-- 训练与评测面向科学数据的模态 projector
-- 复现基准结果并提交可复现评测分数
+- 将晶体、光谱、ECG 等科学数据接入语言模型做预测
+- 在 vLLM 服务中为科学任务注入嵌入
+- 按版本化协议复现科学基准评测
 
 ## 场景标签
 
-`模型评测` `多模态` `推理引擎` · 领域:评测与运维
+`模型评测` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3:  Standardize how crystals, spectra, biological sequences, and biosignals connect to language models through modular 
-> L30: |**3. Backbone**|`ProjectorSession` / `prompt_embeds`|Non-invasive scientific embedding injection for vLLM `/v1/com
+> L26: Sage-SciPerception standardizes the four orthogonal seams between scientific representations and language models:
+> L32: |**3. Backbone**|`ProjectorSession` / `prompt_embeds`|Non-invasive scientific embedding injection for vLLM `/v1/com
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `fea8edeaab53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8525ee61aaee` · [字段定义](../../DATASET.md)*

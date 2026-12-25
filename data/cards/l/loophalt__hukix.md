@@ -2,15 +2,15 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://hukix.dev) · 组织维护
 
-**终端编码 agent：一条提示生成完整网站/应用并内置安全扫描**
+**终端编码 agent：一个提示生成完整 SEO 就绪的网站与应用**
 
-以 Python 3.10+ 标准库实现的终端编码 agent（Claude Code 风格），流程为：规划→选脚手架→写文件→运行构建→自我修复→用内置的 Loophalt 安全扫描器扫描。支持读取任意 URL 做站点画像（技术栈、SEO 信号、sitemap、联系人）。零第三方依赖，自带 Flask/FastAPI/Express/Next.js 脚手架；通过环境变量接入各家模型，支持四种本地运行时预设与 --offline 模式阻止任何提示外发。安装方式为 git clone 后 pip install；REPL 提供 /doctor、/plan、/scan、/undo、/model、技能包与子 agent 定义等命令。
+以 Python 3.10+ 标准库实现的零依赖终端编码 agent：接收单个提示后规划项目、选择脚手架、写入文件、运行构建并自行修复错误，再用内置的 Loophalt 安全扫描器扫描结果；支持读取任意 URL 对目标站点做技术栈/SEO 画像。面向希望在终端中从提示直达可用网站或应用的开发者。模型接入覆盖 Anthropic、OpenAI 兼容端点及 Ollama/LM Studio/llama.cpp/vLLM 本地运行时，并提供 --offline 模式阻止任何数据离开本机；支持从 Claude Code、Codex、Cursor 等其他编码 agent 导入现有配置。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单提示全流程：规划→脚手架→构建→自修复→Loophalt 安全扫描
-- 内置 14+ 模型提供方与四种本地运行时预设，--offline 模式仅允许 loopback
-- 支持从 Claude Code、Codex、Cursor、Copilot 等迁移既有配置
-- 技能/命令/子 agent/插件包均可打包为可安装的 bundle
+- 单提示流水线：规划 → 脚手架 → 构建 → 自修复 → 安全扫描
+- 支持 Ollama/LM Studio/llama.cpp/vLLM 四个本地预设与 --offline 离线模式
+- hukix import 可从 Claude Code/Codex/Cursor/Copilot/Gemini CLI 等导入配置
+- 内置 skills、子 agent 角色、插件包与分层项目记忆机制
 
 ## 适用场景
 
-- 一条命令生成 SEO 就绪的落地页或 Web 应用
-- 离线环境下用本地模型做不出网的编码任务
-- 把其他编码 agent 的配置一键迁移到 Hukix
+- 用一个提示生成 SEO 就绪的落地页或 Web 应用
+- 在无网络环境下用本地模型进行离线编码任务
+- 把其他编码 agent 的既有配置一键迁移过来
+- 生成代码后立即执行安全扫描
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: Hukix is a terminal coding agent (Claude Code-style) built around one
-> L21: > Hukix is the agent shell of a bigger programme: every tool in the
-> L104: are in docs/providers.md. Inside a session,
+> L17: Zero dependencies. Python 3.10+ standard library only. Bring your own
+> L131: hukix "build a landing page for a bakery"   # one-shot: plan → scaffold → build → scan
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b79154e95b68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `02381ea3ac3a` · [字段定义](../../DATASET.md)*

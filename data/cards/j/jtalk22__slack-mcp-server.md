@@ -2,9 +2,9 @@
 
 ⭐ 33 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jtalk22/slack-mcp-server) · [官网](https://mcp.revasserlabs.com) · 个人维护
 
-**把 Slack 会话暴露为 25 个 MCP 工具的本地服务器**
+**给 AI 编码客户端接入 Slack 的本地 MCP 服务器：25 个工具读未读/线程/搜索**
 
-一个本地运行的 MCP 服务器，将已登录的 Slack Desktop/Chrome 会话或受限 OAuth 应用的凭据封装为 25 个工具（15 读、7 写、3 工作流），覆盖未读扫描、线程展开、工作区搜索、文件/Canvas 读取与受限写入。通过 stdio、Docker（ghcr.io）或无状态 Streamable HTTP 接入 MCP 客户端。安全机制包括 --read-only 模式注销全部写工具、每条消息打信任层级标签（self/internal/external/bot）、严格来源模式下外发写入被暂存，以及按档位裁剪工具以降低 schema token 占用。需 Node.js 20+。
+以 MCP 服务器形式运行的 Slack 接入层：通过本地 Slack Desktop 或 Chrome 已登录会话（或自带 xoxp- 作用域应用）连接工作区，向 Cursor、Claude Code、VS Code、Codex CLI、Gemini CLI 等 MCP 客户端提供 25 个工具（15 只读、7 写入、3 工作流），覆盖未读扫描、线程展开、工作区搜索、文件与 Canvas 读取、引用式追更简报。支持 stdio、Docker、Streamable HTTP 三种运行方式；提供 --read-only/--draft-writes 写入控制、来源信任标记与 --tools 工具档位以削减 schema token。要求 Node.js 20+。另有付费托管云服务提供定时晨报与 365 天记忆。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 25 个工具覆盖未读、线程、搜索、文件、Canvas 与受限写入
-- --read-only 注销全部 7 个写工具，消息携带信任层级戳
-- --tools essentials/read 档位减少 72%/45% 的 schema token
-- npm 发布与 ghcr.io 容器带 Sigstore 签名溯源
+- 25 个 MCP 工具：未读、线程、搜索、文件、Canvas、追更简报
+- 复用本地 Slack Desktop/Chrome 会话，无需应用审批队列，Slack Free 可用
+- --read-only 卸载全部 7 个写工具，消息带 self/internal/external/bot 信任标记
+- stdio/Docker/Streamable HTTP 三种运行方式，支持 --tools 档位降低 token 开销
 
 ## 适用场景
 
-- 让 agent 汇总昨天的未读和 @mentions 并按需回复/知悉分组
-- 搜索工作区历史消息找到某决策的讨论线程
-- 汇总值班频道最近未解决的问题做交接简报
+- 让 Cursor/Claude Code 里的 agent 汇总我的未读与 @提及
+- 在工作区历史消息中检索某次决策的讨论线程
+- 值班交接时让 agent 总结未解决 issue
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 基础设施
+ · 领域:开发者工具/MCP 服务器
 
 ## 证据(README 行号)
 
 > L7:  25 local MCP tools for unreads, threads, workspace search, canvases, files, and replies.
-> L27: |**Every MCP client & runtime**|Works over `stdio`, Docker (`ghcr.io`), or stateless Streamable HTTP in **Cursor**,
+> L28: |**Every MCP client & runtime**|Works over `stdio`, Docker (`ghcr.io`), or stateless Streamable HTTP in **Cursor**,
+> L51: Requires **Node.js 20+** (Node 22/24 recommended). Follow your workspace’s acceptable-use policy; on Enterprise Gri
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `3acf59e9a5e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b6e5aa521a4f` · [字段定义](../../DATASET.md)*

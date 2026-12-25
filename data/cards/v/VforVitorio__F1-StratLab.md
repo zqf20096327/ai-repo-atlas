@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/VforVitorio/F1-StratLab) · [官网](https://f1stratlab.com/) · 个人维护
 
-**多智能体 F1 比赛回放与可解释策略模拟平台**
+**给 F1 车迷与研究者：多智能体回放比赛并给出可解释策略建议**
 
-面向 F1 赛车场景的多智能体系统：以 2D 界面逐圈回放比赛，六个专项 agent（配速、轮胎、比赛局势、进站、车队电台、FIA 规则）由 Monte Carlo 编排器协调，每条建议暴露各 agent 推理过程。数据来自 FastF1/OpenF1，模型涵盖 XGBoost、TCN+MC Dropout、LightGBM、RoBERTa/SetFit/BERT-large、Whisper 及基于 Qdrant 的 FIA 规则 RAG。提供 CLI、Arcade 桌面 UI、Docker 编排的 Web 应用三种运行方式，要求 Python 3.11.5–3.13。
+面向 F1 比赛分析与策略模拟的开源多智能体平台：六类专业代理（配速、轮胎、比赛形势、进站、车队电台、FIA 规则）由蒙特卡洛编排器协调，逐圈输出每条建议的推理依据。数据来自 FastF1 与 OpenF1，模型覆盖 XGBoost、TCN+MC Dropout、LightGBM、RoBERTa/SetFit/BERT-large、Whisper 及基于 Qdrant 的 FIA 规则 RAG。提供 CLI、Arcade 桌面回放与 React Web 应用三种运行形态，LLM 可走 ChatGPT 套餐、LM Studio 或 OpenAI API。作者标注为进行中的毕业设计项目。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个专项策略 agent + Monte Carlo 编排器，输出可解释建议
-- 车队电台转写与 NLP 管线（Whisper、RoBERTa、SetFit、BERT-large）
-- FIA 体育规则检索（Qdrant + BGE-M3）
-- CLI、Arcade、Web 三种运行界面共享同一代码库
+- 六个专业代理 + 蒙特卡洛编排器，逐圈输出可解释策略
+- 车队电台转写与 NLP（Whisper、RoBERTa、SetFit、BERT-large）
+- FIA 体育规则上的 RAG 检索（Qdrant + BGE-M3）
+- CLI / Arcade 2D 回放 / Web 应用三种运行面
 
 ## 适用场景
 
-- 逐圈回放并观察 agent 对某场比赛的策略判断过程
-- 赛后用自然语言对已结束的比赛进行问答分析
-- 复现论文中的 F1 策略模拟实验
+- 逐圈回放一场大奖赛并查看各代理的进站建议
+- 赛后对比赛数据做遥测分析与自然语言问答
+- 用 LLM 模拟安全车等突发局面下的策略决策
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: F1 StratLab is an open-source multi-agent AI platform for Formula 1 race replay and real-time strategy simulation. R
 > L29: In Formula 1, strategic decisions must be made within seconds while juggling weather, tire wear, track position, an
-> L105: Requires Python `>=3.11.5,<3.13` and an explicit provider for LLM runs (`F1_LLM_PROVIDER=lmstudio` or `F1_LLM_PROV
+> L133: Requires Python `>=3.11.5,<3.13`. Choose `chatgpt`, `lmstudio` or `openai` explicitly for LLM runs. Only `openai` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8f1a2f546e9c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f4de163a4f74` · [字段定义](../../DATASET.md)*

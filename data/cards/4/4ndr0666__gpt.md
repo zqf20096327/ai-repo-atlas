@@ -2,9 +2,9 @@
 
 ⭐ 29 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/4ndr0666/gpt) · 个人维护
 
-**对抗性 LLM 安全研究档案：越狱记录、白皮书与验证工具**
+**面向研究者的对抗性 LLM 安全研究档案库**
 
-个人维护的 LLM 安全研究资料仓库，收录 Paper-2 v1.7 白皮书、经典与量子红队协议、红队痕迹与执行截图等实证材料，并提供 JSON function 包、提示词存档、payload 目录及用户脚本等评测工具内容。研究主题为指令层级失效、跨模型状态迁移与对齐机制，覆盖 GPT、Gemini、Grok、Claude 与开源权重模型。以文档档案为主，无安装流程，验证依赖配套仓库（Lean 4、本地 Ollama harness 等）。
+个人维护的研究档案库，收录 LLM 对抗安全研究材料：SIPE、4NDR0MEDA 等白皮书（含 Zenodo DOI）、经典与量子红队协议、跨 GPT/Gemini/Grok/Claude 及开源权重模型的测试记录与截图，以及 JSON 函数 schema、评估用 prompt、编码测试样本和沙箱/测试生成模块。仓库以文档与工件归档为主，附评估工具模块；未提供安装与运行说明。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 收录白皮书 PDF、经典/量子红队协议与实证记录
-- /functions/ 提供可投放的 JSON function 包与提示词存档
-- 红队记录覆盖 GPT、Gemini、Grok、Claude 及开源权重模型
-- 提供 userscripts 将 LLM 对话转为本地 shell
+- 收录带 Zenodo DOI 的白皮书（Paper-2 v1.7 等）
+- 归档跨 GPT/Gemini/Grok/Claude 与开源权重模型的红队记录
+- 提供评估模块：Eidolon 沙箱与 Adversary 测试生成器
+- 含函数 schema、prompt 与编码测试样本集合
 
 ## 适用场景
 
-- 查阅针对多个前沿模型的红队测试历史记录
-- 研究指令层级失效与跨上下文状态持久化现象
-- 检索历史越狱提示词与执行截图作为研究素材
+- 查阅 LLM 指令层级与越狱行为的研究记录
+- 复现或对照其归档的红队测试用例
+- 研究 schema 覆盖安全指令的行为评估
 
 ## 场景标签
 
-`网络安全` `模型评测` · 领域:评测与运维
+`提示工程` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: # Adversarial LLM Security Research, Formal Alignment Proofs & Evaluation Archive Dependabot Updates
-> L17: 3. **Cross-Model Empirical Receipts:** Archived red-teaming traces, classical/quantum audit notes, and case studies
-> L21: 2. `/documentation/` — Classical Red-teaming, Quantum Red-teaming, White Papers, Receipts, PoC, algorithms, protoco
+> L22: 2. `/documentation/` — Classical and quantum red-team notes, white papers (`4NDR0MEDA`, `4NDR0666OS`, `SIPE`), rece
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ff90e19d8b43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a1da2303e1c1` · [字段定义](../../DATASET.md)*

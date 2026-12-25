@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/khang99kl/ai-video) · [官网](https://khang99kl.github.io/ai-video/) · 个人维护
 
-**纯 Python CLI：把主题变成 AI 视频分镜清单与故事板 CSV**
+**自托管的密钥、证书与身份管理开源平台**
 
-以纯 Python 命令行工具形式运行：输入一个主题与时长，本地生成视频大纲、场景拆分、镜头清单、场景提示词与时长预算，并可导出故事板 JSON/CSV。无需 API key，规划器在本地运行，示例显示 60 秒生成 6 场景/12 镜头的分配。README 仅声明教育与信息用途，附带引用信息与同类开源项目快照列表，未见模型推理或在线服务调用环节。
+一个开源的密钥、证书与身份管理平台，README 说明其功能包括：密钥加密存储并在运行时注入代码环境、证书生命周期管理、按环境的身份与访问策略，提供 CLI、SDK 与自托管部署方式。README 给出 git clone 的快速开始命令，声明 MIT 许可，并在 Telegram 群组提供免费 beta 渠道。README 未包含 AI 相关功能描述。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 主题到视频大纲与场景拆分的本地规划
-- 生成镜头清单、场景提示词与时长预算（hook/body/cta 分段）
-- 导出故事板 JSON/CSV
-- 无需 API key，纯 Python CLI 运行
+- 密钥加密存储，运行时注入，不写入代码
+- 证书生命周期管理
+- 按环境的身份与访问策略
+- 提供 CLI + SDK + 自托管部署
 
 ## 适用场景
 
-- 为 AI 视频生成器提前规划场景、镜头与提示词
-- 把一个主题快速整理成可导出的分镜故事板 CSV
-- 控制短视频时长分配（如 60 秒的 hook/body/cta 结构）
+- 团队集中管理应用密钥，避免密钥硬编码
+- 管理证书的全生命周期
+- 按环境配置访问策略并自托管部署
 
 ## 场景标签
 
- · 领域:视频创作/内容生产工具
+ · 领域:开发运维/安全
 
 ## 证据(README 行号)
 
-> L9:  AI video toolkit in pure Python: turn a topic into a shot list, scene prompts and a storyboard CSV — no API key.
-> L39: **Do I need an API key?** — No — the planner runs locally.
+> L7: **Open-source platform for secrets, certificates and identity**
+> L23: - CLI + SDK + self-hosted deployment
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `20d8f5b04927` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `83df28bca07e` · [字段定义](../../DATASET.md)*

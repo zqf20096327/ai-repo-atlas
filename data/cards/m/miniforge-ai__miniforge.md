@@ -2,44 +2,44 @@
 
 ⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
-**自主软件工厂：写一份 spec，自动产出带 PR 的完整开发流程**
+**约束 AI 编码 agent 行为的开源治理运行时**
 
-Miniforge 是一个自主软件开发系统，用户用自然语言或 EDN 写 spec，由多个专用 agent（Planner/Implementer/Tester/Reviewer/Releaser）按探索-计划-实现-验证-评审-发布-观察的流水线协作，生成代码、跑测试并开启 PR。通过四层嵌套控制循环（团队循环、内部循环、观察循环、元循环）治理执行：策略门禁校验每个产物，预算上限（token/成本/时间）作为硬停止，发布后 PR 监视器可自主处理评审意见。基于 Babashka/Clojure 构建，需外部 LLM CLI 后端与容器运行时，全流程目前端到端支持 Clojure 项目。
+Miniforge 是一个治理 AI 编码 agent 的运行时：按 agent 角色限定可用工具清单，改动需通过语法、lint、密钥、测试与策略检查，合并与部署需短时效的签名授权（merge 15 分钟、deploy 30 分钟）。主流程将书面 spec 经 Explore→Plan→Implement→Verify→Review→Release→Observe 各阶段推进到 pull request，任务各自在独立 git worktree 中运行并写事件记录，密钥在写入前脱敏。需 Babashka、agent CLI 与 gh CLI，governed 模式需 OCI 容器运行时且尚未完成。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 四层嵌套控制循环：团队协作、阶段内生成-校验-修复、PR 监视、元 agent 治理
-- 策略门禁（语法/lint/无密钥/测试通过/覆盖率）与 token/成本/时间预算硬停止
-- 每个阶段产出 evidence bundle，决策可追溯
-- 发布后监视器最长自主运行 72 小时，处理评审反馈并尝试合并
+- 按角色限定 agent 可用工具，未列入清单的工具被拒绝
+- 合并/部署需一次性签名授权，merge 15 分钟、deploy 30 分钟有效
+- spec 经八阶段流水线推进至 pull request，失败检查回流 implement
+- 每个任务独立 git worktree 运行，事件记录自动脱敏密钥
 
 ## 适用场景
 
-- 写一份 spec 让 agent 团队完成功能开发并开出 PR
-- 对小型明确改动走 Quick Fix 流程快速修复
-- 需要预算限制与决策留痕的自治开发流程治理
+- 让 AI agent 从书面 spec 自动生成待审 pull request
+- 限制 agent 在仓库中可执行的命令与可访问范围
+- 为 agent 的合并与部署操作引入签名授权门禁
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L7: Miniforge is an autonomous software factory. You describe what you want in plain English or structured EDN.
-> L8: Miniforge plans the work, writes the code, runs tests, reviews itself, and opens a PR. No prompt engineering. No
-> L23: A team of agents does the work; a tight inner loop enforces quality at every step.
+> L5: Miniforge is an open source runtime that governs AI coding agents.
+> L7: It limits what each agent can reach, checks every change before it moves on,
+> L133: - An LLM backend: OpenCode CLI, Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b9b4fc0bc16d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7208fd11577a` · [字段定义](../../DATASET.md)*

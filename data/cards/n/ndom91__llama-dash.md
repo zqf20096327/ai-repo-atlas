@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ndom91/llama-dash) · [官网](https://llama-dash.dev) · 个人维护
 
-**自托管 llama-swap+llama.cpp 栈的仪表盘与 API 网关**
+**本地 llama.cpp/llama-swap 栈的仪表盘与 API 网关**
 
-面向自托管本地 LLM 部署者的运维层：配合 llama-swap 与 llama.cpp，提供流量与 token 用量监控、成本估算、CPU/GPU 遥测、请求历史检查与 SQLite 持久化，支持加载/卸载模型、配置编辑与暂停推理。接入控制包括仪表盘登录、API key、速率限制、模型权限与 MCP 中继白名单；可重写模型名、注入系统提示并路由到本地模型或上游。同时可作为 HTTPS_PROXY 记录 agent 的连接元数据。通过 Docker Compose 或 Node 26+/pnpm 手动部署。
+为自托管 llama-swap + llama.cpp 栈提供仪表盘与 API 网关：监控流量、token 用量、成本估算与 CPU/GPU 健康via Prometheus 指标；管理模型加载/卸载与配置；通过仪表盘登录、API key、速率限制与模型权限控制客户端访问；支持请求历史检索、payload 捕获（Zstandard 压缩、三级保留策略）、会话导出 JSONL/Markdown；还可作为 HTTPS_PROXY 记录 agent 连接元数据（默认关闭）。Docker Compose 提供 AMD/Vulkan 与 NVIDIA/CUDA 两种栈，另支持手动 Node 26+ / pnpm 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 流量、token 用量、成本与 GPU 健康监控，支持混合 GPU 厂商遥测
-- API key、速率限制、模型权限与路由规则等客户端访问控制
-- 请求历史检查：payload 捕获、Zstandard 压缩、保留策略与 session 导出（JSONL/Markdown）
-- Playground 测试 chat/图像/语音/转录/实时语音模型
+- 请求/用量/成本/GPU 健康监控与 Prometheus /metrics 端点
+- API key、速率限制、模型权限与 MCP relay 允许列表的访问控制
+- 请求剖析：上下文窗口错误、prompt cache 复用、speculative draft 接受率等诊断
+- 兼作 HTTPS_PROXY 记录 agent 隧道元数据（不拦截 TLS）
 
 ## 适用场景
 
-- 为自托管 llama.cpp 推理栈做统一监控与请求审计
-- 用 API key 与权限控制管理多客户端接入
-- 排查请求耗时、上下文窗口错误与冷启动问题
-- 记录 agent 的网络连接行为（HTTPS_PROXY 元数据日志）
+- 统一管理本地 llama-swap 多模型栈并查看流量与成本
+- 为多个客户端分配 API key 并限制模型访问与速率
+- 诊断慢请求：冷启动、上下文溢出、缓存命中与预填充开销
+- 审计 agent 网络连接（仅元数据，不解密内容）
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: llama-dash is a dashboard and API gateway for your self-hosted llama-swap + llama.cpp stack. Manage models, inspect 
-> L34: - Route requests to local models, peers, or direct upstreams. Rewrite model names, reject requests, inject credenti
-> L72: The bundled stack runs llama-dash and llama-swap, with the dashboard and client API at `http://localhost:3000`. Cho
+> L31: - Control access with dashboard login, API keys, rate limits, model permissions, and MCP relay allow-lists.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `60e04c77bb65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `47b5e5e22257` · [字段定义](../../DATASET.md)*

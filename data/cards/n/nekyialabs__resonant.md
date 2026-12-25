@@ -2,9 +2,9 @@
 
 ⭐ 67 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nekyialabs/resonant) · 个人维护
 
-**自托管 Web UI：在浏览器和手机上接管 Claude Code 会话**
+**为 Claude Code 用户提供浏览器/手机端自托管 Web UI**
 
-自托管的常驻 Web UI，驱动本机已装的 Claude Code：发现计算机上已有的会话，在浏览器或手机上继续对话，会话在其进程内保持运行。围绕聊天提供 Home 页面、定时 routines、语音留言、工作台（Diff、终端、文件、实时预览）、Git 操作（提交/推送/PR/worktrees）与多机配对。需本机已登录 Claude Code，Node.js 20.12+，Apache 2.0 许可，提供 Windows/Linux 安装脚本。
+自托管的 Claude Code Web 界面：发现本机已有的 Claude Code 会话并在浏览器或手机中继续，会话在其进程内持续运行。围绕聊天提供 Home 页面、定时 routines、语音消息、Git 操作（提交/推送/PR/worktree）、终端、文件与实时预览、多机配对。依赖本机已登录的 Claude Code 与 Git，Node.js 20.12+，可选 Tailscale 实现手机访问。提供 Windows/Linux 安装脚本及手动安装文档。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 在浏览器或手机上接管本机已有的 Claude Code 会话，含 MCP 服务器与插件配置
-- 定时 prompts、计时器与 watcher 的 routines 机制
-- 工作台提供 Diff 评论、终端、文件与实时预览，Git 提交/推送/PR/worktrees
-- 语音留言：在本机监听语音并可针对用户声音调优
+- 在任何浏览器或手机上继续本机 Claude Code 会话
+- 语音消息：识别词语、语气与环境声音，可针对用户声音调校
+- Git 操作内嵌：commit、push、PR、worktrees 并行尝试
+- 定时/计时/监听型 routines 可由用户或 Claude 设置
 
 ## 适用场景
 
-- 从手机继续家里的 Claude Code 会话
-- 为 Claude Code 设置定时任务和触发器
-- 在网页上审查 Diff、跑终端并提交 PR
+- 在手机上随时查看和回复 Claude Code 会话
+- 为 Claude 设置定时任务或离开提醒
+- 管理多台机器上的所有 Claude Code 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `0f083fb2a8ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `239d9afd9cfa` · [字段定义](../../DATASET.md)*

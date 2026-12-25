@@ -2,9 +2,9 @@
 
 ⭐ 34 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kunalgoesbyken/pith) · [官网](https://pithtype.com) · 个人维护
 
-**Windows/Linux 全文本框本地离线自动补全工具**
+**本地运行的全系统文本框自动补全：灰色续写，Tab 采纳**
 
-系统级输入补全工具：用户在任意文本框停顿时，本地 CPU 运行的小模型在光标后以灰色文字给出句子的剩余部分，Tab 保留下一短语，Esc 隐藏。支持拼写纠正建议、Ctrl+Shift+Space 主动请求补全、Windows 离线听写（Whisper tiny.en 语音模型）。数据全部留在本机，无账号、无遥测，仅在下载模型与检查更新时联网。Windows 提供安装包/Scoop/便携版，Linux 为实验性支持（deb/AppImage/AUR/安装脚本），依赖 AVX2 CPU。
+面向 Windows 与 Linux 终端用户的输入补全工具：在任意支持的文本框中，暂停打字时于光标后以灰色显示句子续写，Tab 保留下一短语，Esc 隐藏；另提供拼写修正、快捷短语展开与 Windows 离线听写。小型 LLM 在 CPU 上本地推理，无账号、无遥测，密码框永不读取。Windows 提供安装包/Scoop，Linux 提供安装脚本/deb/AppImage，亦可从源码构建（Rust+CMake）。Linux 支持为实验性。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地小模型在 CPU 上运行，输入内容不离开本机
-- 4 个可选 base 模型（Granite 4.0 350M、Qwen3 0.6B/1.7B、Qwen3.5 2B），按内存与核心数自动挑选
-- 最小模型约 430 MB 内存、单个 15 MB 可执行文件
-- 密码框、密码管理器与登录界面永不读取
+- CPU 本地推理，8 GB 内存即可，最小模型约占用 430 MB，单个 15 MB exe
+- 四种可选本地模型（Granite 4.0 350M / Qwen3 0.6B / Qwen3 1.7B / Qwen3.5 2B，Apache 2.0）
+- Tab/Ctrl+Right/Esc 的灰色文本补全交互，支持拼写修正与快捷回复
+- Windows 离线听写（Whisper tiny.en，44 MB，本地运行）
 
 ## 适用场景
 
-- 在 Gmail/Notepad/Slack 等文本框中获得灰色幽灵文字补全
-- 离线环境下打字加速与拼写纠正
-- 隐私敏感用户不希望输入内容上传云端
+- 在 Gmail、Notepad、Slack 等应用中获得全系统离线补全
+- 离线环境或注重隐私的场景下替代云输入辅助
+- 用快捷键根据上文生成简短回复或展开速记
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L6:  Local autocomplete for every text box. Free, open source, and nothing you type leaves your PC.
 > L22:  A small model runs on your CPU. What you type is never sent anywhere. No account and no telemetry.
-> L32: Pause while you type and Pith shows the rest of your sentence in grey at the caret.
+> L118: |Granite 4.0 350M|`granite4-350m`|IBM|237 MB|~430 MB|Very fast|Fewer mistakes|Apache 2.0|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f80005867453` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2bbcfd95894f` · [字段定义](../../DATASET.md)*

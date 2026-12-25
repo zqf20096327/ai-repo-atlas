@@ -2,9 +2,9 @@
 
 ⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/devag7/Indian-Option-MCP) · [官网](https://www.npmjs.com/package/indian-option-mcp) · 个人维护
 
-**印度期权分析的 MCP 服务器：让 AI 助手获取 NSE 期权链与策略工具**
+**面向印度期权交易者的免费 MCP 服务器，提供 NSE 期权链与策略分析**
 
-面向 NSE 期货期权的 MCP 服务器，提供 36 个工具：实时期权链、Black-Scholes Greeks 与隐含波动率求解、34 种预设策略构建与收益测算、OI/Max Pain/PCR/GEX 分析、IV rank 与历史波动率对比、仓位与保证金估算等。数据来自 NSE 公开接口与官方 bhavcopy 存档，按四级来源自动降级，在 NSE 屏蔽网络或收盘后仍可返回数据（并标注为日终数据）。通过 npx 或源码构建运行，配置到 Claude Desktop、Cursor 等 MCP 客户端使用；只做分析计算，不下单，无 API key。
+一个 Node.js 实现的 MCP 服务器，向 Claude、Cursor 等任意 MCP 客户端提供 36 个工具：NSE F&O 期权链读取、Black-Scholes Greeks 与隐含波动率计算、34 种预设策略构建与收益/盈亏平衡计算、OI/最大痛点/PCR/GEX 分析、IV rank 与历史波动率对比、头寸分析与仓位管理。数据源为 NSE 公开网站与日终档案，内置四级回退以在 NSE 接口不可达或被封时仍可返回日终数据。不执行下单，非投资建议，无 API key 要求。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 36 个 MCP 工具覆盖期权链、Greeks、IV 分析与风险测算
-- 34 种预设策略构建，含收益、盈亏平衡与保证金估算
-- 四级数据源自动降级，NSE 屏蔽 IP 或盘后仍可应答
-- 无需 API key，npm 包分发，支持源码构建
+- 36 个 MCP 工具：期权链、Greeks、IV、OI、max pain、策略构建
+- 34 种预置策略与自定义多腿策略，含手续费后的 payoff 计算
+- 四级数据源回退（NSE live API 至官方 bhavcopy），网络被封时仍可用
+- 头寸分析支持粘贴 Kite/Upstox/Dhan/Angel One 持仓 JSON/CSV
 
 ## 适用场景
 
-- 在 Claude Desktop 里用自然语言查询 NIFTY/BANKNIFTY 期权链
-- 构建铁鹰、跨式等组合并计算盈亏与 Greeks
-- NSE 接口不可用时从官方 bhavcopy 获取日终链数据
-- 读取券商持仓 JSON 做只读的 P&L 与风险分析
+- 在 Claude Desktop 中用自然语言查询 NIFTY/BANKNIFTY 期权链与 Greeks
+- 构建 iron condor 等策略并计算最大盈亏与盈亏平衡点
+- 盘后或云服务器环境下通过 bhavcopy 获取日终期权链
+- 分析已持有的期权/期货头寸的 P&L 与净 Greeks
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L3:  An options desk for NSE F&amp;O inside your AI assistant.
-> L12:  36 tools
 > L39: **Claude Desktop** and any other MCP client: add this to the client's MCP config (for Claude Desktop, *Settings → D
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e52c68221b7b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cc31996f107b` · [字段定义](../../DATASET.md)*

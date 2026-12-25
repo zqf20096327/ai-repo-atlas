@@ -2,9 +2,9 @@
 
 ⭐ 301 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
 
-**面向建筑师工程师的开源 CAD-BIM 编辑器，AI 与人共用同一套建模工具**
+**人机共用同一套工具的开源 CAD-BIM 编辑器，AI 修改需人工 Apply**
 
-用 Rust 编写、自带几何内核的开源 CAD-BIM 编辑器，支持 Windows/macOS/Linux 安装包、浏览器 WebAssembly 版与 ddc 命令行工具。人手绘制与 AI 描述走同一套 144 个工具：AI 修改以预览形式呈现，按 Apply 才写入模型，单步撤销。提供 IFC 导入导出、PDF 图纸、XLSX 估算表、碰撞与规则检查、Lua/Python/MCP 接口，并可链接 OpenConstructionERP。内置生成器可在无 AI 情况下从 brief 生成初稿；macOS 与 Linux ARM 版为 CI 构建且未经实测，下载未签名。
+开源 CAD-BIM 编辑器，用户与 AI 通过同一份 144 工具目录操作同一 .ddc 项目文件；AI 生成的修改以预览草稿形式呈现，按下 Apply 前模型不变，且每次 Apply 后做完整性、碰撞与规则检查。支持 Windows/macOS/Linux 桌面安装包、浏览器（WebAssembly）版本与 ddc 命令行、Lua/Python 脚本与 MCP 服务（含无窗口 headless 模式）。格式上支持 IFC2X3/IFC4/IFC4.3 进出及 DWG/DXF/STEP/XLSX/BCF/IDS 等，并双向链接 OpenConstructionERP。提供 AGPL-3.0 许可；未经 AI 也可用 Lua 脚本或内置生成器建模。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 与用户共用 144 个工具，AI 修改以预览+Apply 流程写入模型
-- IFC 导入导出、PDF 图纸、XLSX 估算表输出
-- ddc 命令行、Lua 脚本、Python 包与 MCP 服务器（本地端口+令牌）四种接入方式
-- 内置无 AI 的 brief 生成器与碰撞/规则检查
+- 用户与 AI/Agent 共用同一 144 工具目录，AI 修改以草稿预览、Apply 后生效
+- IFC2X3/IFC4/IFC4.3 双向读写，另支持 DWG、DXF、STEP、XLSX、BCF、IDS 等格式
+- 桌面安装包、浏览器 WebAssembly 版、ddc CLI、Lua/JSON/Python 脚本与 MCP server（含 headless）
+- 每次 Apply 后自动完整性、碰撞与规则检查，支持版本分支与 3D 对比
 
 ## 适用场景
 
-- 建筑师从一个模型生成平面、剖面、图纸与 3D 视图
-- 工程师做结构、机电建模与模型检查后复核
-- 造价人员导出工程量与 XLSX 估算表
-- 通过 MCP 让 agent 在无窗口模式下批量建模并导出 IFC
+- 建筑师从一份模型出平面、剖面、图纸与 3D 视图
+- 用自然语言描述需求生成墙体等构件草稿再人工确认
+- 通过 MCP 让 agent 无头批量建模并导出 IFC/XLSX
+- 施工估价方导出工程量与 XLSX 估算表并链接 ERP 定价
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  A free, open-source CAD-BIM editor that you and your AI use with the same tools.
-> L87: Draw by hand, or describe what you need. An AI change arrives as a preview, and your model stays as
-> L160: **Developers and agent authors.** A command line, Lua, Python and MCP on the same tools.
+> L44: The examples folder has Lua scripts for `ddc`, the command-line tool in every download.
+> L133: **Developers and agent authors.** A command line, Lua, Python and MCP on the same tools.
+> L166: ### For AI agents (MCP)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cbced5391f2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `842bf59da91b` · [字段定义](../../DATASET.md)*

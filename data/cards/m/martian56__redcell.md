@@ -2,9 +2,9 @@
 
 ⭐ 539 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**授权渗透测试的自主 LLM agent 平台，端到端执行并生成报告**
+**AI agent 平台：自主跑完渗透测试并生成报告**
 
-REDCELL 由编排 agent 规划渗透测试任务，交给执行 agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具，并记录攻击面与发现；操作者通过聊天驱动编排器，可实时查看 agent 图、活动流、agent 驱动的浏览器与反弹 shell 终端。模型经 LiteLLM 插拔，支持 OpenAI、Anthropic、Google、GLM、DeepSeek、Kimi 及本地 Ollama。运行按检查点续传，工具门在工具层强制 read-only 等限制。报告导出 PDF/JSON/SARIF。架构为 FastAPI + React + PostgreSQL + Redis，通过 docker compose 运行，仅供授权测试使用。
+REDCELL 以 LLM agent 团队执行渗透测试：orchestrator 制定计划并分派目标给 executor agent，后者在 Kali 容器内通过 docker exec 运行 nmap、nuclei、Metasploit 等真实工具并记录发现。操作者通过聊天控制台观看并干预全过程，包括 agent 浏览器、reverse shell 终端与活动流。模型经 LiteLLM 可插拔，每次运行有检查点可续跑，报告支持 PDF/JSON/SARIF 导出。仅限授权测试用途，部署依赖 Docker。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ REDCELL 由编排 agent 规划渗透测试任务，交给执行 agent 在 Kali �
 
 ## 能力要点
 
-- LangGraph plan/act 多 agent 引擎，编排器分发目标给执行 agent
-- 结构化工具集成 nmap/nuclei/Metasploit，自动解析输出为攻击面与发现
-- 模型经 LiteLLM 插拔，含本地 Ollama 等多种后端
-- 反弹 shell 交互终端、SOCKS 隧道网络跳板、源码审计会话
+- LangGraph plan/act 循环驱动多 agent 渗透测试执行
+- 经 LiteLLM 可接入 OpenAI、Anthropic、DeepSeek、本地 Ollama 等
+- 工具级限制闸门：read-only/no exploitation 在工具层强制执行
+- 导出 PDF、JSON、SARIF 报告
 
 ## 适用场景
 
-- 对自己拥有书面授权的系统执行自动化渗透测试
-- 对公开 git 仓库或本地代码做安全审计并定位到文件行
-- 本地搭建 DVWA/Juice Shop/WebGoat 等靶场练习
+- 对自己拥有或有书面授权的系统做自动化渗透测试
+- 对公开或本地代码库做源码安全审查
+- 用 DVWA/Juice Shop 等本地靶场练习
 
 ## 场景标签
 
-`网络安全` `多智能体` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  AI agents that run a penetration test end to end and write the report.
 > L32: REDCELL runs a team of LLM agents through a pentest. An orchestrator plans the engagement and hands objectives to e
-> L34: Models are pluggable through LiteLLM, so you can point it at OpenAI, Anthropic, Google, GLM, DeepSeek, Kimi, a loca
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `8e8462af36b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `27c0668c3a39` · [字段定义](../../DATASET.md)*

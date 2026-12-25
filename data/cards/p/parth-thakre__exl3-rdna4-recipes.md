@@ -2,9 +2,9 @@
 
 ⭐ 33 · Shell · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
-**在 AMD RDNA4 GPU 上本地运行指定 LLM 的配置配方**
+**在 AMD RDNA4 GPU 上本地运行 Qwen4 等模型的配方集**
 
-针对 16 GB AMD RX 9070 XT 的本地推理部署配方集：通过修补版 ExLlamaV3 与 TabbyAPI 提供 OpenAI 兼容 API 与 Web 聊天，覆盖 NemoChonk-Nano-95B、Qwen4、Muse-Glimmer-1.5、Qwen3.8、Inkling 等模型，含 1M 上下文、DFlash2/MTP 投机解码、视觉与工具调用。安装路径含 Docker/Podman 容器、Windows 11 WSL2 脚本与 Linux 主机源码构建（需 ROCm 7.x），另提供交给编码代理执行的一键提示词。
+为 AMD RX 9070 XT（16 GB，gfx1201）提供的一组 ExLlamaV3/TabbyAPI 部署配方：通过打过 30 个 RDNA4/Zen 5 补丁的 ExLlamaV3 与 TabbyAPI，在本地运行 Qwen4、Muse-Glimmer-1.5、NemoChonk-Nano-95B、Inkling 2 Mini 等模型，支持 DFlash2 与自适应 MTP 投机解码、视觉、工具调用与原生 1M 上下文。提供 Docker/Podman 容器、Windows 11 WSL2、宿主机源码三种安装路径，并给出面向编码代理的复制的提示词。README 附带基准测试表与排障文档。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 容器方式无需宿主机 ROCm 或 Python，启动 OpenAI 兼容 API 与 /ui/ 网页聊天
-- Docker/Podman、Windows 11 WSL2 脚本、Linux 主机构建三种安装路径
-- 28-commit RDNA4/Zen5 补丁栈：gfx12 WMMA GEMV 内核与 AVX-512 CPU MoE
-- 附各模型在 RX 9070 XT 上的吞吐与预填充速度实测表
+- 提供容器（Docker/Podman）、WSL2、宿主机源码三种安装路径
+- 启动 OpenAI 兼容 API（127.0.0.1:8096）与网页聊天界面
+- 基于打补丁的 ExLlamaV3 与未修改的 TabbyAPI，含 DFlash2/MTP 投机解码与 1M 上下文
+- README 附各模型吞吐/预填充基准表与 GPU/内存配置配方
 
 ## 适用场景
 
-- 在 RX 9070 XT 上按预设一键跑起 Qwen4 或 Muse-Glimmer-1.5
-- 需要 1M 上下文或投机解码的本地 LLM 推理服务
-- Windows 11 用户通过 WSL2 部署本地模型 API
-- 用编码代理自动完成整套部署流程
+- 在 RX 9070 XT 上本地运行 Qwen4 等模型并暴露 OpenAI 兼容 API
+- 通过 WSL2 在 Windows 11 上部署本地模型服务
+- 让编码代理按 README 提示词自动完成部署
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: Native **1M context**, **DFlash2** & adaptive **MTP** speculative decoding, vision, and tool calling — up to **4.82×
-> L93: Built on patched ExLlamaV3 (`v1.7.5`, `603c31c4`) and unmodified TabbyAPI (`d6c644d`).
-> L126: Independent project, not affiliated with ExLlamaV3, TabbyAPI, DFlash2, Mistral AI, Qwen, Thinking Machines, Meta, 
+> L14: Linux with Docker or Podman — no host ROCm or Python needed. Starts an OpenAI-compatible API at `http://127.0.0.1:8
+> L95: Built on patched ExLlamaV3 (`dev` `62258151`, `v1.7.5` + 53 commits) and unmodified TabbyAPI (`e0a192d8`). The tabl
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b46ec828825` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4806927adbc9` · [字段定义](../../DATASET.md)*

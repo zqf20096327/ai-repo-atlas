@@ -2,9 +2,9 @@
 
 ⭐ 48 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
 
-**.NET 开发者接入 opencode HTTP API 的类型化客户端 SDK**
+**面向 .NET 开发者的 opencode HTTP API 非官方类型化 SDK**
 
-面向 C#/.NET 开发者的非官方类型化 SDK，封装 opencode 服务器（2.x 版本）的 HTTP API。可启动私有服务器进程或连接已有服务器、向会话发送 prompt 并流式读取回复、应答 agent 的权限请求、查看每轮变更。API 按领域拆分为多个可独立注入的子客户端；提供依赖注入扩展包与四个可运行示例（控制台、Blazor 仪表盘、托管服务、Native AOT）。支持 netstandard2.0/net472/net10.0/net11.0，仅支持 NuGet 最新版本；实时事件流无重放，订阅队列上限 4,096 条。
+非官方的 .NET 客户端库，封装 opencode 服务器 HTTP API：可启动私有服务器或连接已有服务器、发送提示并流式读取回复、应答 Agent 权限请求、查看回合的文件变更。覆盖 pin 版本的全部 HTTP API（除一项弃用操作与四个 WebSocket 连接），提供依赖注入扩展包、System.Text.Json 源生成与 AOT 兼容声明，附带四个可运行示例应用。版本号跟随上游 opencode 发布节奏，仅支持最新版。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 pin 版本下全部 opencode HTTP API，含无 discriminator 的联合类型
-- 四种连接模式：私有进程、已有服务器、CLI 共享后台服务、CLI 同款解析
-- System.Text.Json source generation、无反射，两个包声明 IsAotCompatible
-- 默认抛类型化异常，NoThrow 选项将声明性 API 错误返回在响应中
+- 覆盖 pin 版本的完整 opencode HTTP API，类型化请求/响应与类型化异常
+- 四种连接模式：私有服务器、已有服务器、后台服务、CLI 共享服务
+- 依赖注入扩展包与五个按 API 区域拆分的子客户端
+- System.Text.Json 源生成、无反射，net10.0/net11.0 声明 AOT 兼容
 
 ## 适用场景
 
-- 从 C# 程序驱动 opencode coding agent 并流式读取回复
-- 搭建本地仪表盘监控会话并处理权限请求
-- 在 CI 步骤中以退出码方式调用一次 agent prompt
+- 在 C# 程序中驱动 opencode 会话并流式接收模型回复
+- 构建本地仪表盘监控会话与审批权限请求
+- 编写随服务器退出而报告状态的托管服务
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:AI 生态工具/开发库
 
 ## 证据(README 行号)
 
+> L5: > **Unofficial.** This project is not affiliated with or endorsed by the opencode team.
 > L7: A typed .NET client for the opencode server: the HTTP API
-> L98: experimental browser tunnel has no door. `OpenCodeClient` exposes one sub-client per area of the API,
+> L10: agent's permission requests, and see what a turn changed. The SDK speaks the OpenCode 2.x API.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d205b111be32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7fc07ba961f8` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 169 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mistqkw/cl0udly-mobile) · [官网](https://almost-apps.vercel.app/en/download/cl0udly) · 个人维护
 
-**在 Android 手机上运行完整 OpenCode 服务器的客户端**
+**在 Android 手机上运行完整 OpenCode 服务器的触屏客户端**
 
-cl0udly 是一款非官方的 Android 客户端，通过 proot（免 root）在手机内解包 Ubuntu 24.04 并启动 `opencode serve`，为触屏提供聊天界面。Agent 可写并运行代码、生成图表与 SVG 图片、构建实时预览页面，并通过 MCP 服务器操作手机工具（通知、相机、剪贴板等）。支持多 agent 并行、SKILL.md 技能导入、GitHub 设备码登录。OpenCode 固定在 1.19.4 版本；因 Android 29+ 限制，以 APK 分发而非 Google Play。
+cl0udly 在 Android 8+ 设备上通过 proot（免 root）解包 Ubuntu 24.04，在手机内启动 `opencode serve` 并配以 Compose 构建的触屏应用；agent 可编写并运行代码、生成内联图表与 SVG、即时预览所建网站。支持多 agent 并行的子代理团队、SKILL.md 技能导入、GitHub 设备码登录（clone/commit/push/PR）、以及通知/相机/剪贴板等手机 MCP 工具。armv7 版本不带本地服务器，仅连接电脑上的 OpenCode；OpenCode 版本固定为 1.19.4。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,26 +20,26 @@ cl0udly 是一款非官方的 Android 客户端，通过 proot（免 root）在�
 
 ## 能力要点
 
-- proot 内运行完整 OpenCode 服务器，Android 8+ 免 root
-- 回复内绘制折线/柱状/饼图、数学图与 SVG
-- OpenCode subagent 并行的多 agent 团队
-- 经 MCP 服务器提供通知、相机、位置等手机工具
+- proot 免 root 在手机内运行 OpenCode 服务器（Ubuntu 24.04 rootfs）
+- 回复内联渲染折线/柱状/饼图、数学绘图与 SVG 图片
+- 多子代理并行协作与 SKILL.md 技能（兼容 Claude/ChatGPT 技能导入）
+- 通过 MCP 服务器向 agent 提供通知、相机、剪贴板、位置等手机工具
 
 ## 适用场景
 
-- 只带手机时让 agent 写代码并直接预览网页
-- 导入已有的 Claude/ChatGPT SKILL.md 技能
-- 通过 GitHub 让 agent 代为 clone、commit、push
+- 只用手机编写并运行 agent 代码任务、即时预览生成的网站
+- 给 agent 配置多个子代理分工完成长任务
+- 在手机上通过 agent 操作 GitHub 仓库与 PR
+- 让 agent 调用手机的通知、提醒、相机等能力
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L19: cl0udly runs a full OpenCode server on your Android phone. It unpacks Ubuntu 24.04 in proot (no root), starts `open
 > L68: **Any model.** OpenCode Zen and Go, the free models, GitHub Copilot, a key for any provider OpenCode supports, or y
-> L91: OpenCode is pinned to 1.19.4 (`RuntimeController.OC_VERSION`), the version the app is tested against.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0b272a74bfcd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `03e5a738997e` · [字段定义](../../DATASET.md)*

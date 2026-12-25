@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dsh-plugin-lab/dsh-workbuddy-bridge) · [官网](https://www.npmjs.com/package/dsh-workbuddy-bridge) · 组织维护 · 中文 README
 
-**把 WorkBuddy 桌面 App 模型接入 DSH 对话窗口的插件**
+**把 WorkBuddy 桌面 App 的模型接入 DSH 对话窗口的插件**
 
-DeepSeek Harness（DSH）的桥接插件：读取本机 WorkBuddy 桌面 App 的登录凭据（只在本机留加密副本，不出本机），把国内版与国际版 WorkBuddy 的模型分组注入 DSH 模型选择器，无需单独配置 provider。提供推理档位选择与手动检测、积分消耗与余额显示、模型显隐配置、图片输入；支持 Web/Desktop/TUI 三种界面。前置要求已安装并登录 WorkBuddy App；仅供个人学习研究使用，限自有账号本机调用。
+DSH（DeepSeek Harness）插件，复用本机 WorkBuddy 桌面 App 的登录凭据，将国内版与国际版的模型分组接入 DSH 模型选择器，无需单独配置 provider。功能包括推理档位选择与手动检测、每条回复积分消耗显示、模型显隐勾选、图片输入，提供 Web/Desktop/TUI 三种界面。凭据仅在本机留存加密副本。前提是已安装并登录 WorkBuddy 桌面 App；仅供个人学习研究，与腾讯、WorkBuddy、DeepSeek 无关联。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@ DeepSeek Harness（DSH）的桥接插件：读取本机 WorkBuddy 桌面 App 的
 ## 能力要点
 
 - 复用 WorkBuddy App 登录状态，凭据不出本机
-- 国内版/国际版模型分组隔离，各随各自账号与积分
-- 推理档位可选与手动检测（真实请求确认上游接受情况）
-- 回复下方显示积分消耗，选择器旁常驻剩余积分
+- 国内版/国际版分组隔离，各自账号与积分
+- 推理档位手动检测：向单个模型发少量真实请求确认档位接受情况
+- Web / Desktop / TUI 三种界面
 
 ## 适用场景
 
-- 在 DSH 对话窗口里直接使用 WorkBuddy App 的模型
-- 同时使用国内版与国际版账号并分别查看积分
-- 为推理模型确认可用的推理档位
+- 在 DSH 对话窗口中直接使用 WorkBuddy App 的模型
+- 查看每次回复的积分消耗与账户余额
+- 对推理档位不确定的模型做档位检测
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  把 WorkBuddy 桌面 App 的模型接进 DSH 对话窗口
 > L24: 各自用自己的账号与积分。模型直接出现在 DSH 的模型选择器里，不必为它单独配一个 provider。
-> L57: dsh plugin --profile web add dsh-workbuddy-bridge
+> L54: 前置只有一条：已安装并登录 **WorkBuddy 桌面 App**（国际版为 WorkBuddy AI App）—— 插件复用 App 的登录状态。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0ce9321a1070` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6fb3c673ebd2` · [字段定义](../../DATASET.md)*

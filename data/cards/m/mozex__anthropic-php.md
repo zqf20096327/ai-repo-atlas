@@ -2,9 +2,9 @@
 
 ⭐ 49 · PHP · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mozex/anthropic-php) · [官网](https://mozex.dev/docs/anthropic-php) · 个人维护
 
-**给 PHP 开发者的 Anthropic API 社区 SDK**
+**PHP 开发者接入 Anthropic API 的社区维护 SDK**
 
-社区维护的 PHP SDK，封装 Anthropic API：发送消息、流式响应、工具调用、扩展思考、网络搜索、代码执行、批处理等。基于 PSR-18 HTTP 客户端标准，兼容 Guzzle、Symfony HTTP Client 等任意实现；响应为只读类型化对象并提供 IDE 自动补全；内置 ClientFake 测试客户端无需 HTTP mock 库；参数直接透传 API，无需等待 SDK 发版即可使用新特性。经 Composer 安装，另有 Laravel 封装包。
+社区维护的 PHP SDK，封装 Anthropic API 的消息、流式响应、工具调用、扩展思考、网页搜索、代码执行与批处理等能力。基于 PSR-18 构建，可搭配 Guzzle、Symfony HTTP Client、Buzz 等任意 HTTP 客户端；提供 ClientFake 内置测试客户端、前向兼容的参数透传、类型化只读响应对象及响应中的速率限制元信息。要求 PHP 8.2+，经 Composer 安装，另有面向 Laravel 的封装包。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 支持 messages、streaming、tool use、extended thinking、web search、code execution、batches
-- 基于 PSR-18，兼容 Guzzle/Symfony HTTP Client 等任意 HTTP 客户端
-- 内置 ClientFake 测试客户端，可排队假响应并断言请求
-- 响应为类型化只读对象，meta() 可读取速率限制信息
+- 覆盖 messages、streaming、tool use、extended thinking、web search、code execution、batches 等 API 能力
+- 基于 PSR-18，支持任意 HTTP 客户端（Guzzle/Symfony/Buzz）
+- 内置 ClientFake 测试客户端，无需 HTTP mock 库即可断言请求
+- 参数原样透传，Anthropic 新特性无需等待 SDK 发版即可使用
 
 ## 适用场景
 
-- 在 PHP 项目中接入 Anthropic API 构建对话与 agent 功能
-- 在测试中用 ClientFake 模拟 API 响应而无需 mock 库
-- 在 Laravel 项目中通过配套封装包使用 Anthropic 服务
+- 在 PHP 项目中调用 Claude 消息与流式接口
+- 为 PHP 应用添加工具调用与扩展思考能力
+- 在 PHPUnit 中用 ClientFake 测试 API 调用逻辑
+- Laravel 项目经 Anthropic Laravel 封装包集成
 
 ## 场景标签
 
- · 领域:LLM 基础设施/API SDK
+ · 领域:LLM 基础设施/SDK
 
 ## 证据(README 行号)
 
 > L11: A community-maintained PHP SDK for the Anthropic API. Send messages, stream responses, call tools, use extended thi
-> L46: **Any HTTP client.** Built on PSR-18, so it works with Guzzle, Symfony HTTP Client, Buzz, or whatever your project 
+> L53: composer require mozex/anthropic-php
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `a7848dc947a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5e0f26b3f04f` · [字段定义](../../DATASET.md)*

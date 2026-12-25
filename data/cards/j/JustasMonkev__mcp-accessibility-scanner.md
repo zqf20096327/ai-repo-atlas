@@ -2,9 +2,9 @@
 
 ⭐ 60 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JustasMonkev/mcp-accessibility-scanner) · [官网](https://www.npmjs.com/package/mcp-accessibility-scanner) · 个人维护
 
-**让编码 agent 调用 axe-core 对网页执行无障碍审计的 MCP 服务器**
+**让编码 Agent 对网页执行 axe 无障碍审计的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，供编码 agent 调用对网页执行无障碍审计：基于 axe-core 扫描 WCAG 2.0/2.1/2.2 判据、检查键盘焦点、读取浏览器无障碍树，并生成 JSON 报告与标注截图。通过 npm、Docker、VS Code CLI 或 Bun 安装，以 stdio 或 HTTP 方式接入 MCP 客户端，另有终端交互 REPL 模式。README 声明自动化检查不能证明 WCAG 合规，且不使用真实屏幕阅读器测试。
+一个 Model Context Protocol 服务器，通过 stdio 或 HTTP 接入 Claude Desktop、Claude Code、VS Code 等客户端，提供 scan_page、audit_keyboard、audit_screen_reader、audit_text_spacing 等工具：运行 axe-core 检查 WCAG 2.0/2.1/2.2 判据、键盘焦点、无障碍树与文本间距，保存 JSON 报告与标注截图。README 声明自动检查不能认证 WCAG 合规，audit_screen_reader 不使用真实读屏软件，仍需人工测试。支持 npm 全局安装、Docker 镜像与交互式 REPL 模式。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- scan_page 等工具基于 axe-core 执行自动化 WCAG 检查并输出修复建议链接
-- 支持标注截图（annotateScreenshot）与 JSON 审计报告保存
-- 提供浏览器自动化：点击、键盘输入、截图、PDF、多标签页管理
-- 支持 npm、Docker、VS Code CLI 与 Bun 多种安装运行方式
+- scan_page 可输出带标注的全页 PNG 与 JSON 节点详情
+- 覆盖 WCAG 2.0/2.1/2.2 A/AA/AAA 级自动检查
+- 支持键盘焦点、表单校验、读屏树与文本间距审计
+- 提供 stdio MCP 服务器、交互 REPL 与浏览器扩展三种运行方式
 
 ## 适用场景
 
-- 在编码 agent 里对本地产的网页应用做自动化无障碍扫描
-- 对表单、键盘导航、颜色对比等违规类别做专项检查并留存报告
-- 配合浏览器扩展模式审计已登录的真实浏览器会话
+- 在编码 Agent 工作流中对本地页面跑无障碍扫描
+- 批量检查颜色对比、ARIA、表单、键盘导航等违规类别
+- 生成 JSON 审计报告与标注截图供团队复查
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # MCP Accessibility Scanner 🔍
 > L11: This MCP server lets your coding agent inspect a page, run axe checks, exercise keyboard focus and save findings fo
-> L27: Add this stdio server to your coding agent's MCP configuration, then restart or reconnect the client:
+> L194: When launched without a subcommand, the process starts an MCP server that communicates over stdio. This is the mod
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0cd239810ba4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6020b177311e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
-**本地运行的视频剪辑工具：把长视频转成可发布的短视频**
+**给主播本地生成可直接发布的短视频切片**
 
-面向内容创作者的桌面应用：拖入视频文件或粘贴 Kick/Twitch/YouTube 链接后，自动选取精彩片段、裁成 9:16 并生成字幕，净化脏话、生成标题，然后一键分享到 YouTube/TikTok/Instagram。语音识别、标题生成与视频剪辑均在本地 PC 运行，无账号、无订阅、无水印。另提供英雄联盟对局事件检测、长视频自动剪辑、12 种语言支持与应用内更新。Linux 无安装包，开发者可从源码运行。
+桌面应用：拖入视频文件或粘贴 Kick/Twitch/YouTube 链接，自动识别精彩片段并裁切为 9:16、加字幕、消脏话、写标题，一键分享到 YouTube，TikTok/Instagram 预填上传页。语音识别、标题生成与剪辑均在本地运行；支持 League of Legends 等游戏的击杀事件标记、比赛时间线、语音喊 "clip it"、12 种语言界面。Windows 提供安装包，macOS 经安装脚本，Linux 需从源码运行；剪辑代码贡献不被接受。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动选段、9:16 裁切、字幕、脏话净化与标题生成为一体
-- 语音识别、标题生成与剪辑全部本地运行，视频不上传
-- 支持粘贴 Kick/Twitch/YouTube 链接，读取聊天回放定位精彩时刻
-- 12 种语言界面与脏话词表支持
+- 本地语音识别与标题生成，视频不上传
+- 游戏事件驱动的片段定位（LoL/Delta Force 读屏，13 款游戏 beta）
+- 12 种语言的脏话消音与本地化标题生成
+- 整场录像自动剪辑为 10-14 分钟 YouTube 长视频
 
 ## 适用场景
 
-- 把 Twitch/Kick 直播录像批量剪成 Shorts/Reels
-- 根据英雄联盟对局事件自动定位击杀等片段
-- 本地处理后一键分享到 YouTube、TikTok 与 Instagram
+- 把直播录像批量切成短视频发布到 YouTube/TikTok/Instagram
+- 用游戏内击杀数据自动定位高光片段
+- 不联网上传的前提下本地剪辑视频
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L33: 1. **Drop** a video file, or paste a Kick, Twitch or YouTube link.
 > L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
 > L158: |Graphics card|Not needed: it also runs on the processor, more slowly|NVIDIA GeForce RTX with 6 GB or more|
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26d604fa85dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7c6107571c3b` · [字段定义](../../DATASET.md)*

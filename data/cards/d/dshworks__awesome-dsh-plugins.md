@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
 
-**面向 dsh 用户的经过筛选的插件/技能开源数据注册表**
+**经人工过滤的 DeepSeek Harness 插件/技能开源数据登记库**
 
-以数据为源的 DeepSeek Harness（dsh）插件、bundle 与技能注册表，收录 49,776 条条目（29,853 名作者、17 个功能领域），README 由 plugins.json 渲染。每条条目记录类别、标签、星级与验证信息（verifiedAgainst/lastVerified 及 evidence 路径）；设垃圾过滤与人审流程，拒绝条目连同原因发布于 rejected.json。提供 JSON 下载、可筛选画廊，及可在 dsh 0.2.1+ Discover 标签页添加的插件市场索引（实验性）。
+以数据而非散文形式组织的 dsh 插件、bundle 与技能登记库：data/plugins.json 为唯一数据源，README 由其渲染，收录 49,776 条来自 29,853 位作者的条目并按 17 个功能领域分类。每条记录附带证据路径（path#key）、验证版本与日期，npm 名称须与包的 repository.url 双向核对，被拒绝的仓库连同原因发布在 rejected.json。可通过 dsh 0.2.1+ 的 Discover 标签页添加 JSON 索引直接浏览安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 49,776 条条目覆盖 17 个功能领域，JSON 为唯一事实源
-- 每条记录验证文件路径与 dsh 版本（verifiedAgainst/lastVerified）
-- 垃圾过滤与人审：拒绝条目连同原因与复查日期发布
-- 提供 dsh Discover 标签页可添加的插件市场索引
+- 49,776 条条目，98% 的候选仓库经人工打开核查，拒绝记录连同理由公开
+- 每条记录带 evidence 路径、verifiedAgainst 版本与 lastVerified 日期
+- npm 名称与包的 repository.url 双向核对，失败名称停牌至 unpublished.json
+- 提供 plugins.json / stats.json 开放数据接口与 dsh Discover 索引
 
 ## 适用场景
 
-- 查找并安装经过筛选与版本验证的 dsh 插件
-- 基于 plugins.json 直接构建数据分析或工具
-- 在 dsh Discover 中添加自定义插件市场源
+- 为 dsh 按功能领域查找插件、bundle 与技能
+- 在 dsh Discover 标签页添加索引源浏览插件市场
+- 基于 plugins.json 构建自己的检索或统计工具
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L7: A spam-filtered, open-data registry of DeepSeek Harness (`dsh`) plugins, bundles, and skills — 49,776 entries from 2
 > L11: Most awesome lists are prose. This one is data: `data/plugins.json` is the source of truth, this README is rendered
-> L35: DeepSeek delegates the ecosystem to the community. There is no first-party marketplace yet (announced 2026-11-05, n
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7340e704d366` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e864d97e2a23` · [字段定义](../../DATASET.md)*

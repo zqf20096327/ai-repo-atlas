@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nomorehappypath/nomorehappypath) · [官网](https://nomorehappypath.com) · 个人维护
 
-**给开发者用编码 Agent 交付商业软件的治理系统**
+**为个人开发者提供带治理机制的 AI 编码代理交付系统**
 
-开源的 AI 代理软件交付系统：以软件公司部门划分角色（产品规格、测试先行 QA、构建、跨厂商独立审查、安全审计、CTO、发布、支持、成本估算），将任务拆为 26 步六阶段流程，测试由平台锁定且构建方不可编辑，审查者不得来自构建方同一厂商。运行在用户已有的 Codex CLI、Claude Code CLI 与可选 Gemini CLI 账户上，提供 Mission Control 网页界面（127.0.0.1:8740）展示每步进展与费用。需 macOS 13+ 或 Linux、Python 3.9+、git 及至少两个 CLI；Linux 需 tmux 与 bubblewrap，沙箱依赖操作系统强制，README 明确不保护家目录内其他文件。
+开源的软件交付编排系统，将开发流程组织为产品、QA、工程、安全、发布等角色，由 Codex CLI、Claude Code CLI 和可选的 Gemini（Antigravity）CLI 承担。关键机制：26 步六阶段流程、跨厂商独立评审、测试先行并锁定、代理不可直接编辑的任务看板、操作系统级沙箱。用户以 CEO 角色审批每步产出。要求 macOS 13+/Linux、Python 3.9+，任选两个支持的 CLI 并登录；Linux 另需 tmux 与 bubblewrap。
 
 ## 筛选速览
 
@@ -13,32 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 跨厂商独立审查：审查 Agent 永不来自构建方的同一家公司
-- 测试先写先锁：QA 先写测试并证明其可失败，构建方不可编辑
-- Mission Control 网页界面按步骤展示进展、成本与各 Agent 状态
-- 每个 Agent 由操作系统级沙箱隔离，任务板仅平台软件可写
+- 26 步六阶段交付流程，含测试先行锁定与跨厂商独立评审
+- Mission Control 网页面板逐步展示任务进度与成本
+- 三个角色（Builder/Reviewer/CTO）可在 Codex、Claude、Gemini 间分配，评审者与构建者必须来自不同厂商
+- 操作系统强制沙箱隔离平台记录与安装
 
 ## 适用场景
 
-- 用已有的 Claude/Codex 订阅按治理流程交付商业软件
-- 要求独立第三方 AI 审查代码质量的开发流程
-- 需要任务证据链与用户验收环节的 Agent 项目管理
+- 用已有的 Claude/Codex 订阅按流程交付商业软件
+- 要求测试先写且不可被构建代理修改的团队
+- 需要跨厂商交叉评审降低单点代理风险的场景
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: NoMoreHappyPath (nomorehappypath.com) is an open-source delivery system for building commercial software with AI age
-> L51: 1. **Check you have** macOS 13+ or Linux, Python 3.9+, git, and **any two** of the Codex CLI, Claude Code CLI and G
 > L82: - **A team of agents.** A builder, an independent reviewer from a different AI company, and a CTO that watches the 
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `7ae85ce393b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `a8dc4aad4dac` · [字段定义](../../DATASET.md)*

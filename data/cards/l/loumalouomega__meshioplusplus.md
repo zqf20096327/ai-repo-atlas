@@ -2,9 +2,9 @@
 
 ⭐ 26 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
 
-**给 CAE/科学计算用户的网格文件多格式读写与转换 C++ 库**
+**面向仿真/CAD 工作流的 C++ 网格文件多格式读写转换库**
 
-meshio++ 是用于非结构网格文件输入/输出与互相转换的 C++ 库，声称覆盖数十种网格格式（Abaqus、Gmsh、VTK/VTU、XDMF、Exodus、LS-DYNA、Nastran、CGNS 等），并通过 Python、C、Fortran、Julia、R、WASM 等多语言绑定暴露接口；含命令行 convert 工具、pipeline schema（v1/v2，含 Merge/Interpolate/Split/Partition）、Exodus/XDMF 时间序列读写，以及 MCP server 形式的工具暴露。厂商专有结果文件（如 .odb、.t16）通过 contrib/ 下的 vendor-runtime 脚本间接读取。
+C++ 编写的非结构化网格 I/O 库，支持读取与写入 Abaqus、ANSYS、Gmsh、VTK/VTU、XDMF、 Exodus、LS-DYNA、glTF 等大量网格格式并相互转换。提供 Python、C、Fortran、Julia、R、Octave、Rust、WASM、TypeScript 等多语言绑定，含 CLI convert 工具、管道 schema、结构化 JSON 报告，并暴露 MCP server 工具供外部调用。通过 PyPI 与 npm 分发，Spack 安装可选；厂商私有格式经 contrib/ 脚本在厂商 Python 运行时中转换。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ meshio++ 是用于非结构网格文件输入/输出与互相转换的 C++ 库�
 
 ## 能力要点
 
-- 读写并互转数十种网格格式（Abaqus、Gmsh、VTK、XDMF、Exodus、LS-DYNA 等）
-- 提供 Python/C/Fortran/Julia/R/Octave/Rust/WASM/TypeScript 多语言绑定
-- pipeline schema v2 支持 Merge/Interpolate/Split/Partition 等文件级操作
-- 提供 MCP server（mcp-tools）将功能以工具形式暴露
+- 支持读写数十种网格格式并相互转换
+- 提供 C/Fortran/Julia/R/WASM 等多语言绑定与 CLI
+- 暴露 MCP server 工具与 sets/data 转换接口
+- Exodus/XDMF 时间序列写入与管道 Merge/Interpolate/Partition 操作
 
 ## 适用场景
 
-- 有限元/CFD 前后处理中在不同求解器网格格式间转换
-- 深度学习数据管线中读取 CAE 网格样本（如 PhysicsNeMo/DoMINO 布局）
-- 批量处理点云与医学影像表面网格（LAS、GIFTI、FreeSurfer）
+- 有限元与 CFD 仿真前后的网格格式转换
+- 将 CAD/点云数据转为仿真求解器可读格式
+- 在多语言工程中统一网格数据处理管道
+- 通过 MCP 工具将网格转换接入外部工作流
 
 ## 场景标签
 
- · 领域:科学计算/工程仿真
+ · 领域:科学计算/工程仿真工具
 
 ## 证据(README 行号)
 
-> L2:  I/O for mesh files.
-> L13: There are various mesh formats available for representing unstructured meshes. meshio++ can read and write all of t
 > L6: [![C++][c++-image]][c++standard] Python C Fortran Julia R Octave Rust WebAssembly TypeScript Spack Blender
+> L13: There are various mesh formats available for representing unstructured meshes. meshio++ can read and write all of t
+> L17: Region-backed point/cell sets now convert to and from scalar integer data in the native core, C/Fortran/Julia/R/WAS
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `400a1ed48391` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5769fa6210ac` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/badhope/astra) · [官网](https://astra.badhope.top) · 个人维护 · 中文 README
 
-**自托管 AI 网关与 Agent 工作区：统一密钥、模型市场与多步任务**
+**给运营者提供模型网关与 Agent 工作区一体的自托管平台**
 
-将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作区合并在同一代码库：网关侧提供模型路由、渠道适配、配额计费、缓存核算与渠道健康检查；Agent 侧支持规划、步数限制、循环检测、沙箱文件/Shell 工具、网页抓取、浏览器自动化、MCP 服务器、子代理与定时任务等。两部分解耦，用户可自带上游 URL 与 API key。需 Go 与 Bun 从源码构建，或用 Docker/Compose 部署（PostgreSQL + Redis）。基于 New API 构建，遵循 AGPL-3.0。
+Astra 将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作区合并在同一代码库：网关侧提供模型路由、渠道适配、配额计费、缓存核算与渠道健康检查；Agent 侧支持规划、步骤限制、沙箱文件与 shell 工具、网页抓取、浏览器自动化、MCP、子代理与定时任务。用户可自带上游 URL 与 API key。基于 New API 二次开发，AGPL-3.0 许可，Go 构建，支持 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 端点，内置从建密钥到实测请求的引导流程
-- 模型市场展示价格、缓存命中与实测吞吐（70 模型 / 317 路由）
-- Agent 支持规划、沙箱工具、MCP、子代理、检查点与定时任务
-- systemd 沙箱 + 域名白名单出口代理控制 Agent 网络访问
+- OpenAI 兼容 /v1 端点与引导式密钥创建-测试流程
+- 实测流量支撑的模型市场：价格、缓存命中率与吞吐榜
+- Agent 引擎含沙箱网络出口（域名白名单 egress proxy）
+- 支持独立 Agent worker 横向扩容与复用数据库队列
 
 ## 适用场景
 
-- 自托管一个聚合多上游的 OpenAI 兼容 API 网关
-- 通过计费、配额与渠道管理运营 API 中转服务
-- 把多步代码与文件任务交给带沙箱的 Agent 工作区执行
+- 自托管一个带计费与配额的模型 API 中转网关
+- 给团队提供可执行多步任务的 Agent 工作区
+- 按实测吞吐与价格对比选择模型路由
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11: Astra puts two pieces of infrastructure that usually live apart into one codebase: an OpenAI-compatible model gatew
-> L45: Astra exposes an OpenAI-compatible `/v1` endpoint and a guided path from creating a key, copying the endpoint, choo
+> L51: |Gateway|Model routing, channel adapters, protocol conversion, quotas, billing, request logging|`relay/`, `relaykit
+> L52: |Agent|Planning, tool loop, sandbox, MCP, skills, subagents, workspaces, checkpoints, schedules, GitHub/CI|`control
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0e861c57c6da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1c08a7335a5e` · [字段定义](../../DATASET.md)*

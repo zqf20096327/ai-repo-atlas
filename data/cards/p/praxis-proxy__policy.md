@@ -2,9 +2,9 @@
 
 ⭐ 27 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/praxis-proxy/policy) · 组织维护
 
-**给 agent 流量做策略执行：决定谁能调用哪个工具、数据去向**
+**面向 agent 流量的策略执行引擎：决定谁能调用什么**
 
-Rust 编写的策略执行运行时，作为 agent 与其调用能力（工具、提示、资源、推理提供方、HTTP 端点）之间的确定性引用监控器。每次调用按固定序列执行：解析身份、校验参数、评估策略、转换结果、后置检查，结合 IdP 验证身份、会话信息流标签与委派链做允许/拒绝判定，并支持人工审批、字段脱敏、跨调用 Session Taint、限流与签名审计日志。以 crates.io 库发布，需 Rust 1.92+，API 在 0.x 阶段可能变更。
+以 Rust crate 形式发布的策略执行运行时，作为 agent 与其调用能力（工具、提示、资源、推理服务、HTTP 端点）之间的确定性 reference monitor。每次调用按统一序列执行：解析身份、校验参数、评估策略、转换结果、事后检查；委托链、人工审批、Session Taint 与决策日志嵌入同一序列。支持 JWT/OIDC/API key 等身份验证，授权策略可用 Cedar、CEL、OPA/Rego、APL 表达。需要 Rust 1.92+，API 在 minor 版本间可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的策略执行运行时，作为 agent 与其调用能力（工具�
 
 ## 能力要点
 
-- 覆盖 MCP 工具/提示/资源、llm: 推理路由与 HTTP 路由的策略执行
-- 身份验证支持 JWT/JWKS/OIDC/DPoP、API key、Kubernetes TokenReview、RFC 8693 委派链
-- 策略引擎可插拔 Cedar、CEL、OPA/Rego 等 Authorization 后端，主机可注册自定义插件
-- 内嵌 Limitador 限流与签名、哈希链式 OCSF 审计记录，提供 FIPS 构建配置
+- 覆盖 MCP 工具/提示/资源与 llm: 推理路由的统一策略执行
+- 支持 Cedar、CEL、OPA/Rego 等多种授权策略语言
+- OAuth RFC 8693 委托链与 OIDC CIBA 人工审批
+- 签名、哈希链式 OCSF 决策审计日志
 
 ## 适用场景
 
-- 给 MCP 工具调用加身份感知的访问控制、脱敏与人工审批
-- 按调用者授权在路由后注入对应的 LLM provider 凭据
-- 对 agent 会话做数据外流阻断（Session Taint）与决策留痕
-- 对企业内 agent 流量做限流与 fail-closed 外部元数据判定
+- 为 MCP 工具调用加身份感知的访问控制
+- 在模型调用前注入用户有权使用的 provider 凭证
+- 按会话做 PII 读取后的外发阻断与字段脱敏
+- 对每次 agent 调用生成可审计的签名决策记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Rust 编写的策略执行运行时，作为 agent 与其调用能力（工具�
 ## 证据(README 行号)
 
 > L12: A policy enforcement runtime covering both standard policy use cases as well as AI inference and agents. It decides
-> L18: PPE is a deterministic reference monitor between an agent and every capability it invokes: tools, prompts, resource
+> L14: Agent traffic passes through PPE, which reads verified identity from an IdP and labels from a session store, applie
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4b685d9f5b31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0f7fdbbcb6d8` · [字段定义](../../DATASET.md)*

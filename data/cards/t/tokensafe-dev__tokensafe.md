@@ -2,9 +2,9 @@
 
 ⭐ 49 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
 
-**为 AI 编码 agent 提供上下文裁剪、运行时验证与风险分级审查的基础设施**
+**给 AI coding agent 提供上下文裁剪、运行时验证与风险审查的基础设施平台**
 
-TokenSafe 是面向 AI 编码 agent 的本地基础设施平台，包含三个共享同一本地引擎与 SQLite 存储的能力：Context 通过 AST 切片、范围限定搜索与输出压缩减少 agent 读取的内容；Sextant 实现名为 OUMV（观察/理解/变更/验证）的协议，通过 18 个适配器接入 React、Next.js、FastAPI、Flask、Django、Gin、Express、Spring Boot 等运行中的应用；Review Gatekeeper 按工程风险将 diff 分为 Tier 0/1/2，仅将高风险变更路由给人工审查。通过 MCP 工具、CLI、hooks、代理层等形式接入既有 agent。部分功能（OUMV 写路径、Review Gatekeeper）需付费计划。
+面向使用 AI coding agent 的开发团队：Context 组件通过 AST 切片、范围检索与命令压缩减少 agent 读取的内容；Sextant 通过 OUMV 协议（Observe/Understand/Mutate/Verify）连接运行中的应用，支持 18 个适配器覆盖 React/Next.js/FastAPI/Flask/Django/Gin/Express 等技术栈，agent 可观察状态并验证改动结果；Review Gatekeeper 按 Tier 0/1/2 对 diff 做确定性风险分级，仅将高风险变更路由给人工，支持 GitHub App 与 GitLab 路径。三者共享本地引擎与 SQLite 存储，一次安装。无运行时时 verify 返回 OFFLINE_STATIC_VERIFY 标记的静态子集；写入路径需 Solo 及以上套餐。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenSafe 是面向 AI 编码 agent 的本地基础设施平台，包含三个�
 
 ## 能力要点
 
-- AST 感知代码切片与 BM25 排序的仓库搜索（Tree-sitter 覆盖 13 种语言）
-- OUMV 运行时协议：观察、理解、变更、验证运行中的应用
-- 18 个认证适配器覆盖 React/Vue/Angular/Next.js/FastAPI/Flask/Django/Gin/Express 等
-- 确定性风险路由：Tier 0 自动合并、Tier 1 快审、Tier 2 深审，带哈希链审计记录
+- AST 切片、BM25 检索与命令压缩减少 agent 上下文占用
+- OUMV 运行时验证：观察、理解、受控修改、验证运行中应用
+- Review Gatekeeper 按风险分级路由 diff，Tier 0 可自动合并
+- 18 个认证适配器覆盖 React/Next.js/FastAPI/Django/Gin/Express 等技术栈
 
 ## 适用场景
 
-- 减少 AI agent 的上下文消耗与 token 开销
-- 让 agent 在编辑代码后对运行中的应用做真实验证
-- 团队按风险分级自动化 PR 审查流程
+- 让 coding agent 只读仓库中相关的代码片段以节省上下文
+- agent 修改代码后在运行中的应用上验证改动是否生效
+- 对 AI 生成的大量 diff 按风险分级，只让人工审查高风险变更
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ TokenSafe 是面向 AI 编码 agent 的本地基础设施平台，包含三个�
 ## 证据(README 行号)
 
 > L7:  TokenSafe is an integrated infrastructure platform for AI coding agents. Context cuts what your agent reads. Sextan
-> L85: Sextant is the OUMV runtime shipped with TokenSafe. **OUMV** is the protocol — **Observe, Understand, Mutate, Verif
-> L107: Without a live runtime, `oumv` degrades deliberately: `status` reports `DISCONNECTED`, `observe`/`understand` answ
+> L16:  Trial
+> L23:  Pricing &bull;
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e266ed3414cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `d9eafa316a92` · [字段定义](../../DATASET.md)*

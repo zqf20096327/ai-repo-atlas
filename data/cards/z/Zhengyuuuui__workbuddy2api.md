@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Zhengyuuuui/workbuddy2api) · 个人维护 · 中文 README
 
-**面向开发者的 CodeBuddy/WorkBuddy 反代网关，转 OpenAI/Anthropic 协议**
+**将 CodeBuddy/WorkBuddy 接口转为 OpenAI/Anthropic/Responses 协议的本地网关**
 
-本地 API 代理服务，将腾讯 CodeBuddy（国内版）与 WorkBuddy AI（海外版）的底层接口转换为 OpenAI Chat Completions、Anthropic Messages 和 Responses 三种协议格式。通过启动参数在两平台间切换，复用同一套认证与代理逻辑。内置官方客户端请求头指纹模拟、429 熔断、限速器、消息压缩与脱敏模块，支持 function calling 与 SSE 流式输出。使用 uv 运行 Python 服务，浏览器登录后 token 存本地 session 文件。README 注明模型列表随平台更新变化，以实际接口返回为准。
+本地运行的 API 代理服务，把腾讯 CodeBuddy（国内版）与 WorkBuddy AI（海外版）的底层接口转换为 OpenAI Chat Completions、Anthropic Messages 与 Responses 三种协议格式，供 Codex CLI、Claude Code 及其他 OpenAI 兼容客户端接入。内置官方客户端请求头指纹模拟、429 熔断与限速防护、多账号隔离、消息压缩与脱敏模块。通过 uv 运行 Python 服务，浏览器登录后 token 存本地 session 文件；模型列表随上游变动，免费账号部分模型不可用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双平台（国内 copilot.tencent.com / 海外 workbuddy.ai）同一套代码一键切换
-- 三种协议转换：OpenAI Chat Completions / Anthropic Messages / Responses
-- 官方客户端指纹模拟与会话级 ID 链延续，含回归测试锁定
-- 熔断状态查看、额度查询与 429 全局限速（1 QPS）
+- OpenAI / Anthropic / Responses 三协议转换，兼容 Codex CLI、Claude Code、CC Switch 等客户端
+- 双平台独立路由，启动参数一键切换，同一套认证与代理逻辑
+- 官方客户端指纹模拟（UA、会话 ID 链、previous_response_id 等）与限速/熔断机制
+- 国内 37 个、海外 26 个实测模型列表及上下文档位报告（GET /v1/models）
 
 ## 适用场景
 
-- 在 Codex CLI 或 Claude Code 中接入 CodeBuddy/WorkBuddy 的模型池
-- 用标准 OpenAI 兼容客户端调用国内平台上的国产模型
-- 工作/个人多账号登录态隔离与切换
+- 把 CodeBuddy/WorkBuddy 账号接入 Codex CLI 或 Claude Code 等编码客户端
+- 在本地以 OpenAI 兼容接口统一调用多平台模型
+- 多账号场景下隔离并切换工作/个人登录态
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L18: 一个轻量级的本地 API 代理服务，将腾讯 **CodeBuddy（国内版）** 与 **WorkBuddy AI（海外版）** 的底层接口转换为标准的 OpenAI、Anthropic 和 Responses 协议格式。
 > L57: - **协议转换** - 支持 OpenAI Chat Completions、Anthropic Messages API 和 Responses 三种标准格式，兼容 Codex / Claude Code / DSH 等主流客
+> L66: ## 安装
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1e19b79de97a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d6ed4f40a5e3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · JavaScript · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/fatihkc/awesome-agentic-engineering) · [官网](https://awesomeagenticengineering.com) · 个人维护
 
-**面向工程师的 AI 编码代理（agentic engineering）资源策展清单**
+**面向工程师的 agentic 工程资源策展清单**
 
-由 Fatih Koc 维护的英文策展清单（awesome list），收录学习「通过指挥 AI 编码代理来构建与交付软件」的资源：按入门、基础文献、编码代理与工具、书籍、课程、播客、博客、文章、视频、生产案例研究等章节组织，条目附一句话说明与作者/出品方信息。收录对象包括 Claude Code、Codex CLI、Cursor、Aider 等工具与 ReAct、SWE-bench 等论文。另提供可浏览网站 awesomeagenticengineering.com，并接受社区贡献。
+一份按开发生命周期组织的 agentic 工程学习资源清单，由 Fatih Koc 维护并配有可浏览网站。内容按起点指南、基础文献、编码 agent 与工具、书籍、课程、播客、博客、文章、视频、生产案例研究等板块组织，收录 Anthropic、OpenAI 等来源的指南、论文与案例，鼓励社区贡献。清单本身不含代码或工具，属于资源索引性质；条目附一句摘要说明。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按学习路径分章节组织：入门、基础论文、工具、书籍、课程、播客、案例研究等
-- 收录编码代理工具条目：Claude Code、OpenAI Codex CLI、Cursor、Aider、Cline、OpenHands 等
-- 包含 ReAct、SWE-bench、SWE-agent 等基础论文条目
-- 附真实生产案例研究章节（Anthropic、WhatsApp、Razorpay 等）并提供配套浏览网站
+- 按生命周期板块组织的资源索引（基础文献、工具、课程、案例研究）
+- 收录编码 agent 工具条目（Claude Code、Codex CLI、Aider、Cline、OpenHands 等）
+- 包含约 400,000 会话分析等生产环境案例研究条目
+- 提供 browsable 网站形态并接受社区贡献
 
 ## 适用场景
 
-- 系统学习如何指挥 AI 编码代理完成开发工作流
-- 为团队挑选编码代理工具时查阅工具与案例条目
-- 查找 agentic engineering 相关的课程、播客与文章资源
+- 系统学习如何指挥 AI 编码 agent 开发软件
+- 为团队选型编码 agent 与 harness 时查找参考资料
+- 了解 agentic 工程在生产环境中的实际落地案例
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: Agentic engineering is the discipline of building and shipping software by directing AI coding agents across the dev
 > L23: ## Coding agents and tools
+> L78: ## Case studies and in practice
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `7c5f35e90e3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5d414be20e1b` · [字段定义](../../DATASET.md)*

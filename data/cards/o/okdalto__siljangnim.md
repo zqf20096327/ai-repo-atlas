@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/okdalto/siljangnim) · [官网](https://siljangnim.vercel.app) · 个人维护 · 中文 README
 
-**由 AI agent 驱动的创意编程工作室：对话生成实时视觉**
+**由 AI agent 驱动的创意编码工作室：对话生成与表演实时视觉**
 
-面向创作者的桌面/Web 创意编程工作室：用户用自然语言描述视觉效果，内置 agent 或外接 Claude Code/Codex/Cursor 等 MCP 客户端编写 WebGL2/WebGPU 场景代码，可对话修改、混合多个作品，通过滑块/旋钮/2D pad 等控件交互，支持鼠标、键盘、麦克风、MIDI、OSC（TouchOSC/Ableton/TouchDesigner）现场表演，并导出 MP4/WebM/PNG 帧。agent 可在本机安装并运行开源工具（Python 包、ffmpeg、Blender、ML 模型），成功的安装保存为 recipe 复用。内置 agent 默认运行于 Anthropic Claude，也可接任意 OpenAI 兼容服务器（OpenAI、vLLM、Ollama）。提供 macOS/Windows 安装包、MCP npm 包与浏览器版本；浏览器版无法运行本机工具，功能受限。安装包未代码签名，首次启动需手动放行。
+一个以对话为界面的实时视觉创作工具：用户描述想要的效果，agent 选择工具（着色器、物理引擎、几何库、Python 包、ML 模型）编写 WebGL2/WebGPU 场景，支持对话中调整、场景混合、MIDI/OSC/音频现场演出与 MP4/WebM/PNG 导出。提供 Electron 桌面应用、npm 发布的 MCP 服务器和网页版三种形态；聊天可运行在用户的 Claude Code 或 Codex 上，也可配置 API key。本地工具（Python 包、ffmpeg 等）需用户批准后运行，场景代码隔离在独立 origin。GPL-3.0-or-later 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自然语言描述生成 WebGL2/WebGPU 场景，对话中持续修改并支持版本回溯
-- MIDI/OSC/麦克风/摄像头实时控制，Perform 全屏输出与 Timeline 关键帧
-- agent 可在本机安装运行 Python 包、ffmpeg、Blender 等开源工具并保存 recipe 复用
-- 397 个基于开源项目（Three.js、p5.js、OpenCV 等）的示例，支持 MP4/WebM/4K 离线导出
+- 对话生成并迭代调整 WebGL2/WebGPU 实时视觉场景
+- 支持 MIDI/OSC/麦克风等输入的现场演出与视频导出
+- 400+ 示例基于开源项目构建，可混合与分享 project.md
+- 通过 MCP 接入 Claude Code、Codex、Cursor 等客户端
 
 ## 适用场景
 
-- 用对话描述并迭代生成实时视觉场景用于演出或短片
-- 现场 VJ 表演：MIDI 控制器/OSC/音频驱动画面并全屏投影
-- 把多个视觉作品混合、加控件调参并导出视频
+- 用自然语言生成交互式生成艺术场景
+- 用 MIDI 控制器和 OSC 进行实时视觉表演
+- 导出指定尺寸的离线渲染视频或帧序列
+- 通过 project.md 让他人的 agent 复建并继续混编项目
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  A creative coding studio run by an agent.
-> L23: > models, OSC — and the web can't do any of that. In the app, the chat runs on your own Claude Code or Codex, so it
-> L165:  agent, which runs on Anthropic (Claude Opus 5.5 by default) or any OpenAI-compatible server (OpenAI, vLLM, Ollama
+> L124: Siljangnim isn't a gallery of demos to download and run. It's a studio: you set the direction, the agent
+> L163:  agent, which runs on Anthropic (Claude Opus 5.5 by default) or any OpenAI-compatible server (OpenAI, vLLM, Ollama
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `032eb37983c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `14d09a623d65` · [字段定义](../../DATASET.md)*

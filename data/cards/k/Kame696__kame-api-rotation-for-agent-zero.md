@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
-**为 Agent Zero 提供 API key 轮换的插件，聚合多 key 应对限流**
+**给 Agent Zero 用户的 API key 轮换插件，避免限流中断**
 
-Agent Zero 的插件，将同一提供商的多个 API key（可跨项目/账号）填入同一字段组成一个池，遇 429 或配额耗尽时立即切换到下一个可用 key，并按 provider 返回的 retryDelay 精确休眠；回复延迟或中断时在其他 key 或备用模型上重发竞速。提供 /kame 系列 chat 命令、API Rotation 状态页与事件日志，日志仅使用 key 指纹、不输出明文，无遥测。要求 Agent Zero v1.14+ 或 V2 线，无额外依赖，卸载前需执行 /kame-keys undo。
+以 Agent Zero 插件形式提供的 API key 轮换与故障转移工具：把同一提供商的多个 API key 合成一个池，遇到 429、配额耗尽或无响应时按提供商指定的重试延迟切换到下一个健康 key，并支持在候选模型间竞速取最快回复。健康状态按 provider:model 维度记录，重启后可从磁盘恢复；通过设置界面、聊天命令（/kame 系列）与 API Rotation 页面管理，日志中只出现匿名化的 key 指纹。依赖 Agent Zero v1.14+，无需额外安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Agent Zero 的插件，将同一提供商的多个 API key（可跨项目/账号
 
 ## 能力要点
 
-- 多 key/项目/账号合成一个池，429 时按 provider 指示的等待时长轮换
-- 延迟或中途静默的回复在另一 key 或下一模型重发竞速
-- /kame-keys、/kame-quota、/kame events 等 chat 命令与 API Rotation 状态页
-- 日志与页面只显示匿名指纹，无遥测、无自身网络调用
+- 多 key 合一池，429 后按提供商 Retry-After 精确休眠并切换
+- 60 秒窗口选择负载最低的健康 key，并发调用分散到不同 key
+- 延迟/中断的请求同时发给下一个模型或 key，先答先出
+- 提供 /kame 命令、事件时间线与匿名 key 指纹日志
 
 ## 适用场景
 
-- 免费 API 配额频繁用尽，想把多个项目的 key 合成一个池用
-- Agent 运行中被 429 打断，需要自动切换到健康 key
-- 想查看每次回复用了哪个模型/key 以及等待原因
+- 用多个免费额度 key 时避免限流打断 agent 运行
+- 单个 key 偶发超时或卡顿需要自动重试与换 key
+- 多个提供商配置 fallback 模型列表自动接管
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/插件
 
 ## 证据(README 行号)
 
-> L17: KAME puts many API keys and models into one pool, so rate limits and quota errors never stop your agent. Free, zero
-> L65: |**Needs**|Agent Zero v1.14+ or the V2 line — nothing else, no extra package|
-> L152: |🤝 **Delegated execution**|Agent Zero makes the call; KAME picks the key and binds to A0's model layer by shape, s
+> L3: # 🐢⚡ KAME: free API key rotation for Agent Zero. When one key hits its limit, another answers
+> L86: |**Needs**|Agent Zero v1.14+ or the V2 line — nothing else, no extra package|
+> L119: All your keys, projects and accounts become **one pool** (on Gemini each project brings its own free quota). A `42
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `33570af72965` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c21409d3d206` · [字段定义](../../DATASET.md)*

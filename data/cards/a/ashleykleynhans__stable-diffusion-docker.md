@@ -2,9 +2,9 @@
 
 ⭐ 76 · Shell · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashleykleynhans/stable-diffusion-docker) · 个人维护
 
-**预装 Stable Diffusion 多款 WebUI 与训练工具的 Docker 镜像**
+**预装 Stable Diffusion WebUI 等多种应用的 Docker 镜像**
 
-一个将 Stable Diffusion 相关工具打包为 Docker 镜像的项目，镜像内预装 A1111 WebUI、ComfyUI、Kohya_ss、InvokeAI 及 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展，基于 Ubuntu 22.04 与 CUDA 12.8。各应用通过不同端口提供服务，支持环境变量配置、日志文件查看，并针对 RunPod 平台提供部署模板；也可本地通过 docker run 运行，构建镜像需自行 git clone 源码。
+提供打包了 A1111 Stable Diffusion Web UI（含 ControlNet、After Detailer、Dreambooth、Deforum、ReActor 等扩展）、Kohya_ss、ComfyUI 和 InvokeAI 的 Docker 镜像，基于 Ubuntu 22.04 与 CUDA 12.8，支持 SDXL。镜像内含 Jupyter Lab、code-server 等辅助工具，为每个应用预设端口与日志文件路径，并设计为可在 RunPod 上通过自定义模板运行。本地运行需 NVIDIA GPU 与相应驱动；构建镜像缓存模型需要至少 32GB 系统内存。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 镜像内预装 A1111、ComfyUI、Kohya_ss、InvokeAI 四套应用及多个扩展
-- 支持 SDXL，模型从 Hugging Face 下载
-- 提供 RunPod 部署模板与 runpodctl 等配套工具
-- 各应用分端口运行并提供日志文件
+- 一个镜像集成 A1111 WebUI（多个扩展）、Kohya_ss、ComfyUI 与 InvokeAI 四类应用
+- 支持 SDXL，内置模型下载路径与 TensorBoard 日志配置
+- 为各应用分配独立端口并提供日志文件，可通过环境变量调整行为
+- 提供 RunPod 自定义模板一键部署
 
 ## 适用场景
 
-- 在 RunPod GPU 实例上一键启动预配置的 Stable Diffusion 环境
-- 本地 Docker 运行多个 SD WebUI 与训练工具
-- 快速搭建包含 ControlNet、Dreambooth 等扩展的图像生成环境
+- 在本地 NVIDIA GPU 机器上通过 Docker 运行多个 Stable Diffusion 相关应用
+- 在 RunPod 云 GPU 上快速启动 SD WebUI、ComfyUI 或 Kohya_ss 训练环境
+- 通过 Kohya_ss 进行 LoRA/Dreambooth 模型训练
+- 使用 ControlNet、ADetailer、ReActor 等扩展进行图像生成与处理
 
 ## 场景标签
 
@@ -38,10 +39,7 @@
 ## 证据(README 行号)
 
 > L1: # Docker image for A1111 Stable Diffusion Web UI, Kohya_ss, ComfyUI and InvokeAI
-> L12: ## Installs
-> L20: * [Automatic1111 Stable Diffusion Web UI](
-> L37: * Kohya_ss v28.2.0
-> L38: * ComfyUI v0.49.0
+> L73: This image is designed to work on RunPod.
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cac97257dafb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d4b266bf3eb3` · [字段定义](../../DATASET.md)*

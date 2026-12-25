@@ -2,9 +2,9 @@
 
 ⭐ 29 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
 
-**面向 AMD Strix Halo 的本地 LLM 推理引擎与服务器**
+**面向 AMD Strix Halo 的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务**
 
-Super Roc 是一个针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最高 128GB 统一内存）的 LLM 推理引擎，从 MIT 许可的 ROCm 推理引擎 fork 而来。它以 GGUF 格式服务模型（含 ROCmFP4 4-bit 类型），提供 OpenAI 与 Anthropic 兼容的 API 服务器，支持 MTP/DSpark 投机解码、prompt cache 快照与多模型家族。附带 superroc-quant 量化器与随模型文件携带的 recipe 调优配置。仅支持 Linux x86-64 上的 Strix Halo 目标，需从源码或 Nix 构建。
+Super Roc 是针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最高 128 GB 统一内存）的 LLM 推理引擎。它以 GGUF 格式服务模型，包括 4-bit ROCmFP4 构建，通过 OpenAI 和 Anthropic 兼容的服务器输出；提供 MTP 与 DSpark/DFlash2 投机解码、可从任意早期对话状态恢复的 prompt cache、原生格式的工具调用，以及独立的 GGUF 量化器 superroc-quant。可作为 AMD Lemonade 的 drop-in 后端，运行不支持的模型时保留 Lemonade 自带 llama.cpp。目标用户是在该硬件上本地部署和推理大模型的用户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Super Roc 是一个针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最
 
 ## 能力要点
 
-- 支持 ROCmFP4/ROCmFPX 4-bit 张量类型与专用 prefill/decode 内核
-- 提供 superroc-quant 独立 GGUF 量化器（多种 ROC 配方）
-- OpenAI 与 Anthropic Messages 兼容 API，支持流式 SSE、工具调用与结构化输出
-- 支持嵌入/侧载 MTP 头与 DSpark 投机解码，prompt cache 可从任意早前会话状态恢复
+- 服务 GGUF 模型，含 4-bit ROCmFP4/ROCmFPX 张量类型与配套内核
+- MTP、DSpark、DFlash2 投机解码与 prompt-cache 快照
+- OpenAI 与 Anthropic 兼容服务器，支持各模型原生格式工具调用
+- 独立 GGUF 量化器 superroc-quant 与多种量化配方
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上本地运行大参数 MoE 模型
-- 为 Claude Code、Open WebUI、VS Code 等客户端提供本地 API 后端
-- 为 ROC 平台定制 4-bit 量化模型文件
+- 在 Strix Halo 机器上本地推理 GGUF 量化模型
+- 通过 OpenAI/Anthropic 兼容 API 接入本地模型
+- 作为 Lemonade 后端加速模型服务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Super Roc 是一个针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最
 
 ## 证据(README 行号)
 
-> L3: Super Roc is an LLM inference engine for AMD Strix Halo: Ryzen AI Max+ 395 systems with the Radeon 8060S GPU (`gfx11
-> L117: Then ask it something through the OpenAI-compatible API:
-> L197: Super Roc began as a fork of an MIT-licensed ROCm inference engine. The code is released under the MIT License in
+> L18: Super Roc is an LLM inference engine for AMD Strix Halo: Ryzen AI Max+ 395 systems with the Radeon 8060S GPU (`gfx1
+> L19: and up to 128 GB of unified memory. It serves GGUF models, including 4-bit ROCmFP4 builds, through an OpenAI- and
+> L24: Super Roc is its own engine project. Issues, pull requests and forks are welcome.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `ba073f2b62d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4711b2d7d305` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**面向工程师与 AI agent 的 FEM/CAE 治理技能包**
+**面向工程师与 AI agent 的 CAE/FEM 治理技能包**
 
-以 SKILL.md 加参考文档与零依赖 Python 脚本形式发布的 Agent Skill，用于在 FEM/CAE 仿真流程中约束 agent 行为：按新建装配、修改模型、审阅结果三类入口路由，执行求解前材料/边界条件核对、网格无关性 GCI 计算、单位与力平衡检查、DIAGNOSTIC/QUALIFIED 两态结论标注等五步验证。本身不运行求解器，需搭配 Ansys、Abaqus、OpenFOAM 等求解器的 CLI、API 或 MCP 服务使用。支持 OpenAI Codex、Claude Code 等多种 agent 宿主。
+以 SKILL.md 为路由的 Agent Skill，将 FEM/CAE 工作流知识（材料与边界条件核对、冒烟测试、五项结果检查、GCI 网格无关性、DIAGNOSTIC/QUALIFIED 两态声明规范）注入编码 agent。配套 7 个零依赖 Python stdlib 计算器、30 个领域参考文件、95 个测试函数与 40 个冻结离线评测用例。本身不运行求解器，需配合 Ansys、Abaqus、OpenFOAM 等求解器的 CLI/API/MCP；已测试的宿主仅为其子集，未测试宿主标注为原则上兼容。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 6 个 stdlib 工程计算器（gci.py、yplus.py、units_check.py 等）与 86 个测试函数
-- SKILL.md 按 3 类情境路由，5 步结果可信度检查与两态结论语言
-- 30 个按需加载的领域/求解器参考文档
-- 31 个冻结离线评测用例与中立 JSON 评分器
+- 7 个 stdlib-only Python 计算器（GCI、y+、单位/力平衡、雨流、MAC 等），95 个测试函数
+- 30 个按需加载的求解器与领域 field-note 参考文件
+- 五项结果检查与 DIAGNOSTIC/QUALIFIED 两态声明规范
+- 40 个冻结离线路由/决策评测用例与 JSON 评分器
 
 ## 适用场景
 
-- 为有限元仿真报告做网格无关性 GCI 校验并给出 WARN/PASS 判定
-- 在 Ansys/CalculiX 等 agent 会话中强制执行求解前核对清单
-- 审阅既有仿真结果时区分 DIAGNOSTIC 与 QUALIFIED 结论
+- 让 Claude Code 或 Codex 按验证与确认（V&V）规范执行 FEM 仿真任务
+- 对网格无关性做 GCI 计算并决定结论能否标记为 QUALIFIED
+- 在 Ansys/Abaqus/CalculiX 等求解器工作流中固化前处理与结果核查流程
+- 用只读审阅线程独立复核关键仿真声明
 
 ## 场景标签
 
- · 领域:工程仿真/CAE 治理
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: # FEMis — A practical CAE playbook for engineers and AI coding agents
-> L20: `SKILL.md` routes the agent by situation (*new assembly*, *modifying an existing model*, or
-> L128: |`references/` (`references_index.json`)|**30** domain & solver field-note files loaded on demand (structural/nonl
+> L65: Install into your agent's skill directory via the `skills` CLI (keeps `SKILL.md`, `references/`, `scripts/`,
+> L92: `femis` does not run solvers itself. Pair it with whichever CLI, API, or MCP server matches your stack
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7492cc5273f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `87b26273c46f` · [字段定义](../../DATASET.md)*

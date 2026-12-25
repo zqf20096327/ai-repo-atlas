@@ -4,7 +4,7 @@
 
 **面向 RTL 设计与验证的开源 Agentic 开发环境**
 
-Booley 为 RTL 设计与验证提供代理化开发环境：代理在容器沙箱中运行、网络仅限 LLM 提供商，通过统一命令调度仿真、综合、lint、FPGA 构建（基于 FuseSoC），指标从 EDA 工具报告直接读取；内置按内存学习的调度器、波形查询、突变测试与独立 AI 审查者。支持多个 Claude Code/Codex 代理并行，各自在独立 git worktree 工作。仅支持 Windows/Linux，需 Python 3.11+、Git、Docker。
+Booley 是面向 RTL（SystemVerilog/Verilog）设计与验证的 Agentic 开发环境：Agent 在沙箱容器中运行（仅访问项目与 LLM 提供商），通过 Web UI 编排多个 Claude Code / Codex agent 并行工作（各自独立 git worktree）。统一封装仿真、综合、lint、FPGA 构建等 EDA 工具命令（基于 FuseSoC），从工具报告读取设计指标而非依赖 agent 总结；提供内存感知调度、波形查询、变异测试与独立 AI 审查。通过 pipx 安装，需 Python 3.11+、Git、Docker；支持 Windows/Linux，不支持 macOS。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ Booley 为 RTL 设计与验证提供代理化开发环境：代理在容器沙�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 容器沙箱运行代理，网络访问限制为 LLM 提供商
-- 统一命令封装仿真/综合/lint/FPGA 构建（基于 FuseSoC）
-- 内存感知调度器并行启动多个 EDA 任务
-- 突变测试与设计指标限额检查
+- 沙箱容器运行 agent，网络访问限定为 LLM 提供商
+- 统一命令封装 EDA 工具（Verilator、Icarus、Yosys、OpenROAD、Vivado 等），指标取自工具报告
+- 多 agent 并行，各自 git worktree 与分支
+- 波形查询、变异测试与内存感知调度
 
 ## 适用场景
 
-- 让多个 AI 代理并行完成 RTL 编写与验证任务
-- 为代理提供统一的 EDA 工具命令与指标报告
-- 用突变测试量化测试 bench 的覆盖能力
+- 让 agent 在沙箱中无人值守完成长时仿真/综合任务
+- 用统一命令对 RTL 运行仿真、lint、综合与 FPGA 构建
+- 为测试 bench 建立变异分数目标并让 agent 改进
+- 对 area/timing/coverage 等指标设限并按 commit 出报告
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Booley combines the speed of agentic workflows with strict, deterministic EDA
 > L31: - **Many agents at once.** Run several Claude Code and Codex agents side by side
-> L88: or Verilog designs. It needs Python 3.11+, Git, Docker, a Claude Code or Codex
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9d8f4d214b63` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c853a3828361` · [字段定义](../../DATASET.md)*

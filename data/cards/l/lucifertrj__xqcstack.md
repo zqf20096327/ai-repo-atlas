@@ -2,15 +2,15 @@
 
 ⭐ 57 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucifertrj/xqcstack) · 个人维护
 
-**给编码 Agent 安装 xQc 风格提示词技能包（7 个技能）**
+**给编码 Agent 用的 xQc 风格提示词技能包（9 个）**
 
-从 xQc 的 vibe-coding 直播中提炼的 Agent Skills 集合，包含 swarm（任务拆分为并行子代理并合并报告）、cook-mode（构建循环）、narrate-it、good-cop-bad-cop（评审循环）、translator（混乱提示词转写）等 7 个技能。支持通过 Claude Code、Codex、Antigravity、Grok Build 的插件机制安装，或用 skills CLI / git clone 手动复制到各 Agent 的 skills 目录。触发方式为口令匹配或按名称调用，附带验证脚本与触发评测。
+从 xQc 直播编程片段整理出的 Agent Skills 集合，共 9 个技能：并行子代理分发（swarm）、构建循环（cook-mode）、评审循环（good-cop-bad-cop）、提示词翻译、氛围审查、游戏开发术语参考等。以插件/技能包形式安装到 Claude Code、Codex、Antigravity、Grok Build 等编码代理，技能按触发词或命令调用，并附 Python 校验脚本与评测脚本。声明为粉丝项目，与 xQc 无关联，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 7 个技能：swarm、ultra mode、cook mode、narrate-it、good-cop-bad-cop、translator 等
-- 支持 Claude Code/Codex/Antigravity/Grok Build 插件安装及 skills CLI 通用安装
-- 口令触发（如 "swarm it"、"let me cook"）或按名称调用
-- 附带 validate_skills.py 验证与 run_evals.py 触发评测脚本
+- 9 个 Agent Skills：并行子代理、构建循环、评审循环、提示词翻译等
+- 支持 Claude Code / Codex / Antigravity / Grok Build 插件安装，另有 skills CLI 通用安装
+- 提供 python3 校验脚本与基于 claude -p 的评测脚本（含免费离线检查）
 
 ## 适用场景
 
-- 让 Claude Code 等编码 Agent 以并行子代理方式拆分执行大型任务
-- 给自己的混乱提示词做领域化改写
-- 在编码流程中加入构建循环与评审循环的固定套路
+- 给编码代理安装多子代理并行协作的提示词流程
+- 按直播梗触发词驱动编码代理的构建与评审循环
+- 在 Cursor/Copilot/Gemini CLI 等代理中复用同一套技能文件夹
 
 ## 场景标签
 
-`多智能体` `提示工程` `编码 Agent` `模型评测` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Prompt like XQC.** Agent skills taken from xQc's vibe-coding streams, where he builds Roblox games by shouting at 
-> L9: ## Skills
-> L13: |`swarm`|Swarm|Split one task into pieces, give each piece its own parallel subagent, merge into one report.|"swarm
+> L62: One command with the `skills` CLI. It works with Cursor, Codex, Copilot, Gemini CLI, opencode and more. Add `-g` to
+> L82: |Agent|Plugin manifest|Skills folder (copy `skills/*` here)|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7b68e01c6df5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d99215bb5f1b` · [字段定义](../../DATASET.md)*

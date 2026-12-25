@@ -2,15 +2,15 @@
 
 ⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Quitetall/tritium) · [官网](https://docs.rs/tritium-core) · 个人维护
 
-**三元权重模型的量化、训练与推理库（CUDA/CPU）**
+**三元权重模型推理与训练库，供开发者量化与本地运行 LLM**
 
-Rust 编写的 Apache-2.0 库：将稠密神经网络转换为 {-1,0,+1} 三元权重模型，支持 1–3 平面的加性 PTQ（含校准回执）与基于 PyTorch STE 的 QAT，并以打包格式在 CPU、CUDA、Metal、ROCm、WASM、WebGPU 等运行时适配器上执行推理，附带 OpenAI 兼容的 HTTP serving。面向研究与工程用户。需注意仓库处于 1.1.0-rc.2 候选阶段，crates.io 仅发布预发布版本，多项发布门禁未通过。
+Rust 编写的推理与训练基础设施：将稠密神经网络转换为 {-1,0,+1} 三元平面模型，支持 1-3 平面加性 PTQ、校准回执、基于 PyTorch 的 QAT 与精调，并以打包格式在 CPU/CUDA/Metal/ROCm/WASM 等后端执行。附带 tritium CLI 支持 pull/chat/serve，提供 OpenAI 兼容的本地 HTTP API。当前为 1.1.0-rc.2 候选版本，多项发布门槛（wheel/crate/npm 制品、浏览器资格）尚未激活，README 明确区分实现与发布资格。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Rust 编写的 Apache-2.0 库：将稠密神经网络转换为 {-1,0,+1} 三元�
 
 ## 能力要点
 
-- 加性 PTQ（1–3 三元平面）与 PyTorch QAT 训练，含 Hugging Face 集成
-- CPU/CUDA/Metal/ROCm/wgpu/WASM/WebGPU 等多后端推理适配器
-- OpenAI 兼容 serving，带 bearer 认证、准入与 OCI/Kubernetes 资产
-- 回执式证据体系：校准、谱系、兼容性矩阵与发布门禁工具
+- 稠密模型到三元平面的 PTQ 转换，附校准回执与严格字节核算
+- 基于 PyTorch STE 的可微 QAT 训练与 Hugging Face 集成
+- CPU/CUDA/Metal/ROCm/wgpu/WASM/WebGPU 等多后端打包推理内核
+- OpenAI 兼容本地服务（127.0.0.1:8080/v1）与 CLI 聊天
 
 ## 适用场景
 
-- 把稠密 LLM 量化为 BitNet 式三元模型并测量质量
-- 在 CPU 或 CUDA 上以打包三元权重运行推理
-- 通过 OpenAI 兼容接口部署三元模型服务
+- 将稠密模型量化为三元权重并在本地 CPU/CUDA 推理
+- 对模型做量化感知训练与精调
+- 本地起 OpenAI 兼容 API 服务复用已加载模型
 
 ## 场景标签
 
-`模型量化` `推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L15: Tritium is Apache-2.0 infrastructure for converting dense neural networks into
-> L16: compact additive-ternary models, refining or training them with PyTorch, and
-> L51: - Packed inference kernels and runtime adapters for CPU, CUDA, Metal, ROCm,
+> L79: - Packed inference kernels and runtime adapters for CPU, CUDA, Metal, ROCm,
+> L84: - OpenAI-compatible serving with bounded requests, rotating bearer
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `894c3fcd86d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c67401ed6add` · [字段定义](../../DATASET.md)*

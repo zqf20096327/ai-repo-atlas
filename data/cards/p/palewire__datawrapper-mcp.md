@@ -2,9 +2,9 @@
 
 ⭐ 66 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/palewire/datawrapper-mcp) · 个人维护
 
-**让 AI 助手通过 MCP 创建 Datawrapper 图表的服务器与应用**
+**让 AI 助手通过 MCP 创建 Datawrapper 图表的服务器**
 
-基于 datawrapper Python 库构建的 MCP 服务器与应用，向 Claude Desktop、Claude.ai、Claude Code、Cursor、VS Code Copilot、ChatGPT、OpenAI Codex 等客户端提供 8 个图表工具：列出图表类型、读取配置 schema、创建/更新/发布/删除图表、导出 PNG，支持 bar、line、area、scatter 等类型。用户在对话中提供数据并描述需求即可生成图表。需 Datawrapper 账号与 API token，token 可经 Authorization 头、工具参数或环境变量传入；支持自定义指令注入编辑部风格规则。README 自声明为早期实验性项目，插件市场安装路径存在已知缺口。
+基于 datawrapper Python 库构建的 MCP 服务器与应用，向 AI 助手暴露 8 个工具：列出图表类型、读取配置 schema、创建/更新/发布/删除图表、导出 PNG。支持柱状、折线、面积、散点等 8 类图表，通过 Datawrapper API token 认证，提供托管部署下的 Bearer 头鉴权与自定义指令注入。需 Datawrapper 账号与 MCP 客户端，状态为早期实验性，插件市场安装路径存在已知缺陷。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 8 个 MCP 工具：创建/更新/发布/删除/导出图表与读取 schema
-- 通过 DATAWRAPPER_MCP_INSTRUCTIONS 注入自定义图表规范
-- 托管部署下用户可用自己的 API token 认证
-- 支持 Claude Desktop/Claude.ai/Cursor/ChatGPT 等 8 种客户端
+- 8 个 MCP 工具覆盖图表创建、发布、更新、删除与 PNG 导出全流程
+- 支持 Claude Desktop/Code、Cursor、VS Code Copilot、ChatGPT 等 8 种客户端
+- DATAWRAPPER_MCP_INSTRUCTIONS 环境变量注入自定义图表规范
+- 托管部署支持 Authorization 头携带自有 token
 
 ## 适用场景
 
-- 在聊天中对数据文件直接生成并发布 Datawrapper 图表
-- 新闻编辑室用 AI 助手按固定风格规范批量制作图表
-- 在自有客户端中通过 MCP 接入 Datawrapper 图表工作流
+- 在对话中直接生成并发布数据新闻图表
+- 将媒体机构图表规范（alt text、命名规则）注入 AI 助手
+- 通过聊天批量更新已发布图表的数据与样式
 
 ## 场景标签
 
- · 领域:数据可视化/数据新闻
+ · 领域:数据可视化/开发者工具
 
 ## 证据(README 行号)
 
 > L5: A Model Context Protocol (MCP) server and app for creating Datawrapper charts using AI assistants. Built on the data
-> L72: For other clients (Claude Desktop, Claude.ai, Cursor, VS Code Copilot, ChatGPT, OpenAI Codex, OpenClaw) and Kuberne
+> L32: |Tool|Description|
+> L54: - An MCP client such as Claude or OpenAI Codex
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4aee0198062b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1b4bbe455dbe` · [字段定义](../../DATASET.md)*

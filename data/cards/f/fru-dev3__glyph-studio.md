@@ -2,9 +2,9 @@
 
 ⭐ 38 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/fru-dev3/glyph-studio) · [官网](https://glyph.fru.dev) · 组织维护
 
-**Mac 上的本地优先个人 agent 入口：对话带引用、保存需确认**
+**Mac 本地个人助理 Glyph 系列应用的下载与已退役 Bot 源码仓库**
 
-Glyph 家族中的 agentic harness，以原生 Mac 应用形式提供。用户与 agent 对话，每条回复展示其读取的内容（编号引用）及请求保存的项，需用户确认后才写入；vault 对应用只读，保存经由 Glyph Engine 并支持 Undo。可读取 Well、Time、Jot、CRM、Omega 等 Glyph 应用的数据源，支持 Markdown 渲染与明暗模式，内置演示 vault。安装可用 Glyph Native 或签名 dmg，需 macOS 26；也可从源码构建。
+该仓库提供 Glyph 系列应用的下载入口，并保留 Glyph Bot 的源码；Glyph Bot 已于 2026 年 12 月 23 日退役，1.4.8 为最终版本，代码以 MIT 许可保留。Bot 本体是与 Glyph 系列应用（Well、Time、Jot、CRM、Omega）交互的 Mac 原生聊天应用：回复带编号引用显示读取来源，保存操作需用户确认并支持 Undo，vault 对应用只读，数据本地存储。提供 dmg 安装包，也可用 Xcode 从源码构建。
 
 ## 筛选速览
 
@@ -16,28 +16,28 @@ Glyph 家族中的 agentic harness，以原生 Mac 应用形式提供。用户�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 回复带编号引用，显示读取内容与请求保存项
-- vault 对应用只读，保存经 Glyph Engine 且支持 Undo
-- 本地运行，含演示 vault，无需上传数据
-- 提供 Glyph Native 安装器与 Apple 签名公证的 dmg
+- 回复带编号引用，保存需用户确认并支持 Undo
+- vault 对应用只读，agent 通过 Glyph Engine 写入
+- 本地运行，提供演示用示例 vault
+- 提供签名公证的 dmg 安装包与源码构建路径
 
 ## 适用场景
 
-- 在 Mac 本地管理个人知识与日程（Well/Time/Jot/CRM/Omega）
-- 要求保存动作可控可撤销的个人 agent 交互
-- 试用演示 vault 评估本地 agent 工作流
+- 在 Mac 上本地运行个人数据助理并下载 Glyph 系列应用
+- 查阅已退役 Glyph Bot 的 MIT 源码
+- 从源码自行构建并签名 Glyph Bot
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L9:  The agentic harness of the Glyph family, native on the Mac.
+> L10:  The agentic harness of the Glyph family, native on the Mac.
 > L15: Chat with your agents. Each reply shows what it read (numbered, cited) and what it asks to save,
 > L18: Replies render Markdown. Your vault is read-only to the app; agents save to it through Glyph Engine,
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a8abc917f778` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `aaaa9a0eecfa` · [字段定义](../../DATASET.md)*

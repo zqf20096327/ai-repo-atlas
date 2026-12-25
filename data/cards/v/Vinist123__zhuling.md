@@ -2,9 +2,9 @@
 
 ⭐ 55 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
 
-**面向 Java 开发者的零配置 AI Agent 开发脚手架**
+**Java 开发者的零配置 AI Agent 开发框架：一份 YAML 启动 Agent**
 
-基于 SpringBoot 4.1 + Spring AI 2.0 + DDD 六边形架构的 AI Agent 开发脚手架：通过一份 YAML 配置文件定义 Agent，支持多 Agent 独立注册与运行时隔离、同步与 SSE 流式对话接口、多轮会话记忆持久化（MySQL/PostgreSQL）、MCP 工具调用（Local/SSE/Stdio 三种模式）、Skills 脚本包加载，以及单 Agent ReAct 执行内核。提供 Token 统计、工具遥测、Trace ID 等可观测能力，并内置纯静态对话工作台 UI。需 JDK 21+、Maven 3.8+ 与数据库，从源码克隆编译运行。
+面向 Java 开发者的 AI Agent 开发脚手架，基于 SpringBoot 4.1 + Spring AI 2.0 + DDD 六边形架构。通过编写 YAML 配置文件即可注册运行 Agent，提供多 Agent 运行时隔离、多轮会话记忆与 MySQL/PostgreSQL 持久化、MCP 工具调用（Local/SSE/Stdio）、Skills 脚本包、ReAct 执行内核、Token 统计与 Trace 可观测性，并内置纯静态对话工作台 UI。需 JDK 21+、Maven 3.8+，从源码编译运行；多模态支持尚在路线图中未完成。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一份 YAML 定义 Agent，支持多 Agent 注册与运行时隔离
-- MCP 工具调用（Local / SSE / Stdio 三种模式）与 Skills 脚本包
-- 单 Agent ReAct 执行内核（thought→act→observe 多步循环）
-- 内置可观测对话工作台 UI 与版本化 SSE 事件信封
+- 一份 YAML 配置注册 Agent，支持配置校验与启动失败提示
+- 单 Agent ReAct 内核：thought → act → observe 多步执行与步骤轨迹
+- MCP 工具调用（Local/SSE/Stdio）与 @Tool 注解的 Java 本地工具开发
+- 可观测性：Token 统计、工具遥测、Trace ID、上下文占用比
 
 ## 适用场景
 
-- Java 开发者快速搭建带工具调用的 LLM Agent 服务
-- 通过 YAML 配置声明式管理多个 Agent 并隔离运行
-- 需要观测 Token 消耗、工具调用与推理步骤的 Agent 应用
+- 在 Java/Spring 技术栈中快速搭建 Agent 应用
+- 为业务系统接入多个隔离运行的 Agent 与 Workflow
+- 通过 MCP 或 @Tool 注解将业务函数暴露给 LLM 调用
+- 调试时观察 ReAct 步骤轨迹、Token 消耗与工具遥测
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: > 铸造 AI 灵魂 —— 基于 SpringBoot 4.1 + Spring AI 2.0 + DDD 六边形架构的 AI Agent 开发脚手架
-> L14: 铸灵（ZhuLing）帮助 Java 开发者**零代码启动 Agent 应用**。只需编写一份 YAML 配置文件，即可获得：
-> L16: - ✅ 多 Agent 独立注册与运行时隔离
+> L16: 铸灵（ZhuLing）帮助 Java 开发者**零代码启动 Agent 应用**。只需编写一份 YAML 配置文件，即可获得：
+> L26: - ✅ **单 Agent ReAct 执行内核**（多步 `thought → act → observe`、过程级观测、实时步骤轨迹）
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `4ed9abc1e5bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76a5786258b7` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # vincemakes/kiso
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vincemakes/kiso) · [官网](https://kiso.work) · 个人维护 · 中文 README
 
-**给开发者的持久化 agent 框架：崩溃可恢复的终端/浏览器编码代理**
+**崩溃可恢复的持久化 agent 运行框架与终端/浏览器编码 agent**
 
-kiso 是一个以 TypeScript 编写的持久化 agent harness：内核限制在 2,200 行，采用事件溯源方式将会话保存为 JSONL 日志，进程崩溃或 kill -9 后可用 kiso resume 从已提交前缀继续，未知结果的副作用交由人工确认而非静默重试。在内核之上提供终端 TUI 与本地浏览器两种界面，支持审批模式（default/accept-edits/plan/full-access）、后台任务、项目记忆笔记、上下文自动压缩（上限 400K）。同时作为库发布（@vincemakes/kiso-runtime），供开发者自行构建 agent。当前仅支持 macOS 与 Linux，Node ≥ 22。
+一个以 TypeScript 编写、核心限定 2,200 行的持久化 agent 框架（kiso-runtime），其上构建了一个终端与浏览器编码 agent。机制包括：会话以 JSONL 日志持久存储，`kiso resume` 从已提交前缀恢复崩溃或 kill -9 后的会话，未知结果的副作用交由人工确认而非重复执行；支持后台任务、持久化审批规则（deny>allow>ask 链）、上下文自动压缩、按仓库的记忆笔记，以及会话在终端/浏览器/手机间移交。限制：仅支持 macOS 与 Linux，不支持 Windows；kiso web 的主机进程须持续运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ kiso 是一个以 TypeScript 编写的持久化 agent harness：内核限制在 
 
 ## 能力要点
 
-- 崩溃/kill -9 后从持久化已提交前缀恢复会话，未知结果命令转交人工确认
-- 每个会话为可读的 JSONL 日志，每轮记录输入、输出、缓存命中与速度
-- 四档审批模式叠加 deny>allow>ask 规则链，不可恢复的破坏性命令一律拒绝
-- 内核上限 2,200 行，含 52 条 ADR 设计记录，发布为 SDK 供自行构建 agent
+- 崩溃/kill -9 后从持久化前缀恢复会话，未知结果交人工确认
+- 同一 agent 覆盖终端与浏览器（kiso web），会话可在多端移交
+- 持久化审批模式链（default/accept-edits/plan/full-access）与危险命令硬拒绝
+- 作为库使用：持久会话存储、agent 工厂与类型化事件流，内置 MCP/skills/subagents 等扩展
 
 ## 适用场景
 
-- 在终端里运行可崩溃恢复的编码代理执行长任务
-- 用 SDK 的 session store、agent factory 与事件流自建 agent
-- 在手机或浏览器上继续终端里未完成的会话并处理审批
+- 长时编码任务中崩溃或合上笔记本后从中断处继续
+- 在终端与浏览器/手机间切换继续同一个会话并处理审批
+- 让多个 Work 会话互发消息、派生子任务协作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ kiso 是一个以 TypeScript 编写的持久化 agent harness：内核限制在 
 
 ## 证据(README 行号)
 
-> L6: A TypeScript kernel capped at 2,200 lines, and a coding agent built on it.
 > L21: - **You build agents yourself.** The harness is a library: a durable session store, an agent factory and a typed ev
 > L142: The agent is built on `@vincemakes/kiso-runtime`: a durable, append-only session store, an agent factory and a typ
+> L23: If you want a cloud agent that works while your machine is off, or Windows today, kiso is not that yet.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `f3dc4fe5c881` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `13125e06273e` · [字段定义](../../DATASET.md)*

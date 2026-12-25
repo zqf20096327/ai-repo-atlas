@@ -2,9 +2,9 @@
 
 ⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Oaklight/toolregistry) · [官网](https://toolregistry.readthedocs.io) · 个人维护 · 中文 README
 
-**为函数调用型 LLM 提供跨协议统一的工具注册与执行库**
+**函数调用 LLM 的协议无关工具注册与管理库**
 
-一个协议无关的 Python 工具管理库，用于函数调用型 LLM 应用：通过统一接口注册来自原生 Python 函数/类、MCP 服务器、OpenAPI 规范、LangChain 工具的条目，并生成 OpenAI、Anthropic、Gemini 多家格式的工具 schema。提供线程/进程池并发执行、按工具的超时与并发控制、基于标签的权限策略（READ_ONLY/DESTRUCTIVE/NETWORK 等 allow/deny/ask 规则）以及 JSONC/YAML 声明式配置。核心零额外依赖（仅 pydantic 与 llm-rosetta），生态分核心库、server 适配器与即用工具集三个包，并有 arXiv 论文支撑。
+Python 库，为 function-calling LLM 提供统一的工具注册、schema 生成与执行层：可从原生 Python 函数/类、MCP 服务器、OpenAPI 规范、LangChain 工具注册工具，并生成 OpenAI、Anthropic、Gemini 三种格式的工具 schema。核心运行时依赖仅 pydantic 与 llm-rosetta，支持线程/进程池并发执行（含每工具超时与并发控制）、基于标签的权限策略（READ_ONLY/DESTRUCTIVE 等）。生态含 toolregistry-server（OpenAPI/MCP 服务端适配）与 toolregistry-hub（预置工具集）两个配套包。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 统一接口注册 Python/MCP/OpenAPI/LangChain 四类工具来源
-- 生成 OpenAI、Anthropic、Gemini 多 provider 工具 schema
-- 标签权限系统与线程/进程池并发执行（含超时控制）
-- 核心库仅依赖 pydantic 与 llm-rosetta，HTTP/YAML/JSON Schema 均内置
+- 统一接口注册 Python 函数、MCP、OpenAPI、LangChain 四类工具源
+- 生成 OpenAI/Anthropic/Gemini 三种工具 schema（经 llm-rosetta）
+- 线程/进程池并发执行，每工具超时与并发控制
+- 基于标签的权限策略与 JSONC/YAML 声明式配置
 
 ## 适用场景
 
-- 为 agent 应用统一管理来自不同协议的工具
-- 同一套工具定义适配多家 LLM 的函数调用格式
-- 通过权限标签控制工具的只读/网络/破坏性调用
+- 为多 provider 的 agent 应用统一管理函数工具
+- 将本地 MCP/OpenAPI 工具暴露给不同 LLM provider
+- 按权限标签控制 agent 可调用的工具范围
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a7258f105cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d226a0aa7b7e` · [字段定义](../../DATASET.md)*

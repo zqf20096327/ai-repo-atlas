@@ -1,10 +1,10 @@
 # alirezadir/AIMLInterviews
 
-⭐ 10,820 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alirezadir/AIMLInterviews) · [官网](https://www.aimlinterviews.io/) · 个人维护 · 中文 README
+⭐ 10,820 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alirezadir/AIMLInterviews) · [官网](https://www.aimlinterviews.io/) · 个人维护
 
-**面向 AI/ML 岗位求职者的面试备考指南与题库**
+**面向 AI/ML 求职者的生成式与智能体 AI 面试备考指南**
 
-面向大厂、前沿 AI 实验室与 AI 创业公司 AI/ML 面试的备考指南，按 AI Coding、GenAI/LLM 基础、AI 系统设计、项目深挖、行为面试、DSA 六个模块组织，另设经典 ML 分轨覆盖推荐/排名/广告/搜索岗位，附 2/4/8 周学习计划。附带 MCP 服务器 aimlinterviews-mcp，可将 MCP 兼容的 AI 助手变成基于该课程的面试教练，提供渐进提示与答案点评。作者自述 2020 年获 Meta/Google/Amazon/Apple/Roku 五个 offer。MIT 许可。
+覆盖 ML 编码、ML 基础、系统设计、项目深挖、行为与领导力、DSA 六个面试模块，每个模块分 GenAI/Agentic AI 与经典 ML 两条线；提供 2/4/8 周学习计划与外部资源清单。附带一个 MCP 服务器（aimlinterviews-mcp），可将兼容 MCP 的 AI 助手变为面试教练，提供渐进提示与答题点评。作者自述基于本人多家大厂面试录取经历整理；另有付费 1:1 辅导服务。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个面试模块与经典 ML 分轨的题目和答案体系
-- 2/4/8 周三档学习计划表
-- MCP 服务器将兼容 AI 助手变为基于课程的面试教练
-- 提供中英波斯三语版本
+- 六个面试模块，GenAI/Agentic AI 与经典 ML 双轨内容
+- 2/4/8 周学习计划按目标岗位裁剪
+- MCP 服务器将 AI 助手变为无剧透式面试教练
+- 含经测试的 ML 编码答案与系统设计 9 步公式
 
 ## 适用场景
 
-- 准备大厂或 AI 实验室的 LLM/Agent/AI 工程岗面试
-- 为推荐/搜索/广告类经典 ML 岗位补充复习
-- 用 MCP 面试教练练习并复盘答案
+- 准备大厂或 AI 创业公司的 AI/ML 工程技术面试
+- 按周计划系统复习 LLM、RAG、agent 与经典 ML
+- 把 Claude 等 MCP 兼容助手用作面试陪练教练
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: A guide to preparing for **AI engineering and ML technical interviews** at big tech companies, frontier AI labs, and
-> L54: Turn any MCP-compatible AI assistant into an AI/ML interview coach with `aimlinterviews-mcp`. It finds curriculum p
+> L22: A guide to preparing for **AI engineering and ML technical interviews** at big tech companies, frontier AI labs, an
+> L70: Turn any MCP-compatible AI assistant into an AI/ML interview coach with `aimlinterviews-mcp`. It finds curriculum p
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `2141e67afaa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2cdb1c1dd8e2` · [字段定义](../../DATASET.md)*

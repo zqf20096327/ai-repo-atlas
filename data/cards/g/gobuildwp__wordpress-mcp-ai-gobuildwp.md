@@ -2,9 +2,9 @@
 
 ⭐ 68 · PHP · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp) · [官网](https://gobuildwp.com) · 组织维护
 
-**把 WordPress 站点变成 MCP 服务器，供 AI 客户端建设与维护网站**
+**把 WordPress 站点变成 MCP 服务器的插件，供 AI 客户端建站运维**
 
-GoBuildWP（原名 WPPilot）是一个自托管的 WordPress 插件，将站点转换为 MCP 服务器，基于 WordPress Abilities API 注册 283 个类型化能力，AI 客户端通过三工具接口发现与调用，可建设页面、编辑 Elementor 与 Gutenberg 内容、运行 PageSpeed 与无障碍审计、SEO、重定向与站点加固。内置人工审批、逐项撤销（undo）与变更账本、安全配置档与速率限制。免费版含完整 MCP 服务器与 Elementor MCP；Pro 增加 WooCommerce 写入、备份、安全更新等；Cloud 提供多站点托管连接。
+GoBuildWP（前身 WPPilot）是一个自托管 WordPress 插件，将站点转换为 MCP 服务器，基于 WordPress Abilities API 与官方 MCP Adapter，通过三工具接口向 MCP 客户端暴露类型化能力。AI 客户端可据此建改页面、Elementor 布局、Gutenberg 区块、菜单、媒体与 SEO 元数据，检查 PageSpeed 与安全，读取 WooCommerce；写入受用户权限、安全配置与可撤销变更账本约束，需人工批准。插件本身不捆绑模型，模型由 MCP 客户端提供。免费版无许可密钥要求，Pro 与 Cloud 为可选付费扩展。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@ GoBuildWP（原名 WPPilot）是一个自托管的 WordPress 插件，将站点�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 283 个类型化 WordPress 能力，单次批量调用最多 20 项
-- 人工审批、逐变更撤销与哈希链变更账本
-- wp-admin 内置 Chat，支持 Ollama、LM Studio、DeepSeek、Kimi、Z.ai 等
-- 免费版即含 Elementor MCP 服务器与 WCAG 2.2 无障碍审计
+- 将 WordPress 站点转为 MCP 服务器，三工具接口暴露类型化 abilities
+- 所有写入进入可撤销变更账本，支持单条/批量/整会话 undo 与人工批准
+- 免费含 Elementor MCP 服务端：读取元素树并增改删移元素
+- PageSpeed 检查无需 Google key；单次批量调用最多 20 个 abilities
 
 ## 适用场景
 
-- 用 Claude、ChatGPT、Cursor 等 MCP 客户端对话式搭建和修改 WordPress 页面
-- 让 AI 代理运行 SEO、PageSpeed、无障碍与站点健康检查并给出可撤销的修复
-- 通过 GoBuildWP Cloud 集中管理多个站点
-- 限制代理可用工具范围（只读/SEO/设计等预设）后开放给团队使用
+- 用 Claude Code 或 Cursor 对话式修改 Elementor/Gutenberg 页面
+- 让 AI 客户端执行 SEO 审计、无障碍检查与站点健康巡检
+- 多站点通过 GoBuildWP Cloud 统一接入 AI 管理
+- AI 执行写操作前需人工批准并可整体撤销的团队协作场景
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:网站建设/内容管理
 
 ## 证据(README 行号)
 
 > L14: **GoBuildWP turns your WordPress site into an MCP server.** Connect Claude, ChatGPT, Claude Code, Codex, Cursor or 
-> L79: GoBuildWP is a self-hosted **WordPress MCP server** built on the WordPress Abilities API and the official WordPress
-> L81: It is a control layer, not an AI wrapper. **No AI model is bundled**: your MCP client brings its own model access, 
+> L67: GoBuildWP is a self-hosted **WordPress MCP server** built on the WordPress Abilities API and the official WordPress
+> L69: It is a control layer, not an AI wrapper. **No AI model is bundled**: your MCP client brings its own model access, 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6441610dbd2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `23679839c7ad` · [字段定义](../../DATASET.md)*

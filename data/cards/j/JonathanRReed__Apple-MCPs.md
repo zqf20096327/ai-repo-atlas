@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护
 
-**让 AI 客户端操作 macOS 应用（邮件/日历/提醒等）的 MCP 服务器**
+**让 AI agent 经 MCP 访问 Mac 上十个苹果应用的服务器**
 
-提供十个 MCP 服务器：统一版 Apple-Tools-MCP 与 Mail、Calendar、Reminders、Messages、Contacts、Notes、Shortcuts、Files、System、Maps 的独立单应用服务器，通过 AppleScript/自动化权限让 AI 客户端创建提醒、发送消息、查日历、搜邮件、管文件、取路线。提供每应用权限指南与健康检查工具、安全模式与目录/日历白名单、undo 与操作审计文件。stdio 默认，Streamable HTTP 需回环绑定与 bearer token。需 Python 3.11+ 与 macOS，MIT 许可。
+一组 MCP 服务器，向 AI 应用提供对本机 Mail、Calendar、Reminders、Messages、Contacts、Notes、Shortcuts、Files、System、Maps 十个 macOS 应用的读取与操作工具，提供统一服务器与按应用拆分的独立包。安装走 uvx 一条命令，可对接 Claude Code、Codex、Claude Desktop、Cursor，并提供 read/drafts/full 三档访问级别、macOS 权限引导、doctor 检查与本地回环 HTTP bearer token 认证；仅支持 macOS。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 统一服务器 + 十个可单独暴露给客户端的单应用服务器
-- 每应用权限指南与健康检查工具（如 mail_permission_guide、calendar_health）
-- HTTP 传输强制回环绑定与 bearer token，防 DNS rebinding
-- 操作记录于 actions.json 支持审计与 undo，提供 Python 工具目录与包装器
+- 统一服务器覆盖十个 Apple 应用，另有按应用的独立包
+- read/drafts/full 三档访问级别与权限引导
+- 提供 .mcpb 安装包与 doctor 自检命令
+- stdio 默认传输，HTTP 仅监听回环并要求 bearer token
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等客户端代我创建提醒、发消息、查日历
-- 生成每日/每周简报或自动分拣通信
-- 只向客户端暴露单个应用的独立服务器
-- 通过 Claude Desktop 的 .mcpb 扩展一键安装
+- 让 Claude Code 或 Cursor 读写日历、提醒事项和邮件草稿
+- 通过 iMessage 发消息、查联系人、开地图导航
+- 限制 AI 只读或只写草稿以控制应用操作权限
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+ · 领域:AI 基础设施/MCP 工具服务
 
 ## 证据(README 行号)
 
-> L7: MCP servers that let an AI client use Apple apps and macOS tools. Create reminders, send messages, check calendars, 
-> L11: Requires Python 3.11+ and macOS. Uses MCP specification `2026-07-28` and Python SDK 2.x, with support for older cli
+> L7: MCP servers that let an AI app use Apple apps on your Mac, covering ten apps through one unified server (Apple-Tools
+> L17: You need uv, Xcode Command Line Tools (`xcode-select --install`), and Python 3.11 or later. Run one command to conn
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `5115da853249` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a319db0f82e5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/KyuRish/mcp-dashboards) · 个人维护
 
-**MCP 服务器：让 AI 客户端内直接渲染交互式图表仪表盘**
+**让 AI agent 与人共享项目看板并在聊天中生成图表的 MCP 服务器**
 
-一个通过 npm 分发的 MCP 服务器，在支持 MCP Apps 的 AI 客户端（Claude Desktop、claude.ai、ChatGPT、VS Code、Goose 等）对话中渲染交互式 HTML 图表。提供 32 个图表工具覆盖 45+ 子类型、21 个主题、4 个可视化目录、live polling 与 PPT/A4/PNG/CSV 导出；2.5.0 新增 AI 与人共享的看板（kanban）项目管理，状态存于本地 JSON 文件。HTTP 模式绑定 localhost 且自身不做鉴权，远程访问需置于带认证的代理之后。
+一个本地运行的 MCP 服务器，提供两类工具：多 agent 共享的项目看板（agent 认领工单、提交前后截图等证据、互相交接与审查，人最终批准）和聊天内图表（服务器按固定模板绘制 26 种图表、21 主题、KPI 卡与流程图，点击图表点可回传为提问）。默认禁止 agent 完成或删除工单。数据存本机文件，仅监听本机，Node.js 20+，通过 npm 安装，支持 Claude Desktop/Code、VS Code 等客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 32 个 MCP 图表工具覆盖 45+ 图表子类型与 21 个主题
-- 对话内渲染交互式 HTML 图表，支持钻取、点击回传与 12x 缩放
-- AI 与人共享的项目看板，基于单个本地 JSON 状态文件
-- 支持 MCP Streamable HTTP 与 stdio 两种接入方式
+- agent 认领工单并提交证据，另一 AI 先审、人再批准的服务器端强制流程
+- AI 传数据、服务器按固定模板绘制 26 种图表与流程图，AI 不写图表代码
+- 点击图表数据点回传为下一个问题，支持 API 定时刷新实时数据
+- 导出幻灯片/A4 尺寸图片与 CSV 表格
 
 ## 适用场景
 
-- 在 Claude Desktop 或 ChatGPT 对话中直接生成数据可视化仪表盘
-- 用自然语言对比业务数据并导出 PPT/PNG 报告图表
-- 让 AI agent 通过共享看板协作管理项目工单
-- 定时轮询 API 做实时监控图表
+- 同时运行多个 AI agent 时在看板上跟踪谁在做哪项工作
+- 在对话中直接生成可交互的业务数据图表和仪表盘
+- 要求 agent 的'完成'必须附上前后对比证据后再批准
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`多智能体` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: MCP Dashboards renders interactive charts, dashboards, and KPI widgets directly inside your AI conversation. 32 cha
-> L81: Works in any MCP Apps-compatible client: **Claude Desktop**, **Claude Web**, **ChatGPT**, **VS Code** (GitHub Copil
+> L5: A project board your AI agents and you share, and live charts and dashboards right inside your chat. One MCP server,
+> L122: - It does not start or run your agents. They connect to it.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `edd9d3348b2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a03279d09afa` · [字段定义](../../DATASET.md)*

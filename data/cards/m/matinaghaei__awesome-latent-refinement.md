@@ -2,9 +2,9 @@
 
 ⭐ 46 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
-**潜空间迭代推理与规划研究论文清单**
+**为研究者收录迭代潜空间推理与规划研究的论文清单**
 
-以 awesome-list 形式整理「在潜空间进行迭代计算以完成推理与规划」的研究文献。收录条目按推理模型（专用推理架构、循环语言模型）与交互智能体（视觉-语言-动作模型、无模型规划、强化学习中的计算分配）等类别组织，按年份排列，并在可用时链接论文、代码、checkpoint 等工件。仓库还声明了收录范围，排除纯文本自细化等非潜空间迭代方法。面向研究人员，供检索与跟踪该方向的论文与开源实现。
+一份按主题组织的 awesome 类学术清单，收录通过迭代潜状态更新进行推理与规划的模型与 agent 研究。条目分为专门推理架构、循环语言模型、视觉-语言-动作模型与无模型规划等类别，按年份组织，每条附论文、代码、HuggingFace 链接等工件。收录范围明确排除纯文本自精炼与仅输出层搜索的方法。面向跟踪该方向进展的研究者。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按推理模型与交互智能体两大类组织论文条目
-- 条目附 arXiv/代码/HuggingFace 链接（可用时）
-- 明示收录标准并排除纯文本自细化类方法
+- 按年份与类别组织推理模型、循环语言模型、VLA、RL 规划等条目
+- 条目附 arXiv、OpenReview、代码、HuggingFace 等链接
+- 明确声明收录与排除标准（如排除纯文本自精炼）
 
 ## 适用场景
 
-- 调研潜空间迭代推理（looped/recurrent）方向的论文
-- 查找带开源代码与 checkpoint 的相关研究实现
-- 跟踪该领域按年份更新的新工作
+- 查找循环/潜空间推理方向的相关论文与开源实现
+- 了解该研究领域的分类脉络与代表工作
+- 为综述或课题调研收集代码与模型链接
 
 ## 场景标签
 
@@ -36,9 +36,8 @@
 
 ## 证据(README 行号)
 
-> L1: 🧬 Awesome Latent Refinement
 > L29: The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and
-> L203: ### 🚫 Excluded (Reasoning Models)
+> L207: - **Coconut**: "Training Large Language Models to Reason in a Continuous Latent Space". arXiv OpenReview Code
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2e0be7e01e29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b3655b4e5b61` · [字段定义](../../DATASET.md)*

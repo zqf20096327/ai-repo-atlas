@@ -1,10 +1,10 @@
 # littlebearapps/outlook-assistant
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 个人维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 组织维护
 
-**连接 AI 助手与 Outlook 邮箱/日历/联系人的 MCP server**
+**Outlook 邮件/日历/联系人的 MCP 服务器，让 AI 助手直接管理邮箱**
 
-通过 Model Context Protocol 将 AI 助手接入 Microsoft Outlook 账户，提供 22 个工具（由 55 个合并而来），覆盖邮件搜索/读取/发送/草稿、日历事件管理、联系人 CRUD、文件夹与收件规则、共享邮箱和会议室查询。安全机制包括工具级 MCP 注解、只读模式、发送限速、收件人白名单与 dry-run 预览。支持个人 Outlook.com 与工作/学校 Microsoft 365 账户，个人账户下 $search 受限时自动回退多种搜索策略。通过 npm 安装。
+通过 Model Context Protocol 将 AI 助手连接到 Microsoft Outlook 账户，提供 22 个工具，覆盖邮件搜索阅读、发送（带 dry-run 预览与白名单）、草稿、日历事件、联系人、文件夹/规则/分类、共享邮箱与会议室查询，支持 Markdown/EML/JSON/CSV/MBOX 等导出格式。安全机制包括每工具 MCP 注解、只读模式（OUTLOOK_READ_ONLY）、会话速率限制、delta 增量同步与服务器端指令注入。支持个人 Outlook.com 与工作/学校 Microsoft 365 账户，个人账户搜索功能有渐进式降级策略。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 22 个 MCP 工具覆盖邮件、日历、联系人、规则与设置
-- 安全控制：只读模式、dry-run、会话限速、收件人白名单
-- 渐进式搜索：$search 受限时最多 4 种策略自动回退
-- 邮件取证：DKIM/SPF/DMARC 原始头访问与 delta 增量同步
+- 22 个 MCP 工具覆盖邮件、日历、联系人、规则、共享邮箱
+- 发送安全控制：dry-run 预览、收件人白名单、会话限速、只读模式
+- 渐进式搜索：$search 受限时自动降级至 4 种策略并报告所用策略
+- 邮件取证头访问（DKIM/SPF/DMARC/投递链）用于钓鱼调查
 
 ## 适用场景
 
-- 在对话中直接让 AI 助手搜索、总结并起草邮件回复
-- 通过 AI 客户端管理日历会议与联系人
-- 批量导出邮件线程用于归档或合规审查
-- 调查钓鱼邮件的原始投递链路
+- 在对话中让 AI 助手搜索、阅读并代拟邮件回复
+- 通过 AI 助手安排会议、管理联系人与收件箱规则
+- 批量导出邮件线索为 Markdown/EML/MBOX 等格式
+- 调查可疑邮件的 DKIM/SPF/DMARC 头信息
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L5:  MCP server for Outlook email, calendar, and contacts — let your AI assistant manage your inbox directly from the co
 > L14: Outlook Assistant connects AI assistants to your Microsoft Outlook account through the Model Context Protocol. Ask 
-> L67: **22 tools total** — consolidated from 55 for optimal AI performance. See the Tools Reference for complete paramete
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c4d79a6fa246` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1ced206fec2d` · [字段定义](../../DATASET.md)*

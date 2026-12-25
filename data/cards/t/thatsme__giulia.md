@@ -2,9 +2,9 @@
 
 ⭐ 74 · Elixir · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/thatsme/giulia) · 个人维护
 
-**为 Elixir 开发者的 AI 助手提供持久化代码上下文的本地守护进程**
+**给单机 Elixir 开发者的持久化代码智能守护进程，供 AI 助手跨会话取上下文**
 
-以 Elixir/OTP 构建的常驻后台守护进程，扫描项目生成 AST 索引、属性图与嵌入，通过 80+ 端点的 REST API 和 MCP 集成对外提供数据；自身不调用 LLM、不编辑代码、不自主运行，推理由外部 LLM 客户端完成。支持多项目隔离、CubDB 持久化免冷启动、分布式 Erlang 运行时内省，以及接入 Credo/Dialyzer/Sobelow/ExCoveralls 等外部工具结果。当前为 pre-1.0，单用户单主机，API 可能在次版本间变更。
+以 Elixir/OTP 编写的常驻后台守护进程，对 Elixir/Phoenix 代码库做 AST 级静态分析、属性图构建、运行时 BEAM 内省与语义搜索，结果经 80+ REST 端点与 MCP（75 个工具）提供给外部 LLM 客户端；本身不调用 LLM、不修改源码。通过 CubDB 持久化实现重启后免重扫，支持多项目隔离与每 5 分钟自动更新 GitHub 克隆。面向单用户单主机，无团队认证；添加仓库会在容器内编译其代码，官方提示仅添加可信仓库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AST 级代码智能与属性图查询，毫秒级响应
-- MCP 集成使 LLM 客户端可将 82 个端点作为 75 个工具调用
-- CubDB 持久化与 Merkle 树完整性校验，重启免重新扫描
-- Phoenix LiveView 监控界面，含图、运行时、存储与配置页
+- 通过 REST API 与 MCP 向 LLM 客户端提供 75 个工具
+- CubDB 持久化与增量重扫，重启后无需重建索引
+- 支持 GitHub 仓库克隆（含私有仓库令牌）与本地文件夹两种项目来源
+- 集成 Credo、Dialyzer、Sobelow、ExCoveralls 等工具结果到知识图
 
 ## 适用场景
 
-- 让 AI 编程助手跨会话保留 Elixir 项目的代码上下文
-- 分析 Phoenix/OTP 代码库的依赖图、耦合度与死代码
-- 连接运行中的 BEAM 节点做运行时性能观测
+- 让 AI 编码助手跨会话保留 Elixir 项目的代码上下文
+- 分析 Phoenix/OTP 代码库的依赖图、影响面与死代码
+- 通过分布式 Erlang 对运行中的 BEAM 节点做性能画像
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`语义搜索` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: > **Giulia is the eyes, not the brain.** It analyzes your codebase and serves structured data over REST and MCP. You
-> L9: Giulia is a persistent, local-first code intelligence daemon built in Elixir/OTP. It runs as a long-lived background
 > L13: Solo Elixir developers and consultants working on real-world Phoenix / OTP codebases who want their AI assistant to
+> L171: The key is the `GIULIA_MCP_KEY` of the `.env` file (Build and Start). After changing it, run `docker compose up -d
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2e66299ad65d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5d234ea8f3d0` · [字段定义](../../DATASET.md)*

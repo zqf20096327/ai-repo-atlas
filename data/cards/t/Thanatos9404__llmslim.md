@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Thanatos9404/llmslim) · [官网](https://www.llmslim.app) · 个人维护
 
-**给 AI 代理提供免 LLM 调用长期记忆与上下文压缩的 MCP 服务器/库**
+**无 LLM 调用的 agent 长期记忆与上下文压缩 MCP 服务器**
 
-LLMSlim 逐字存储用户与代理消息到 SQLite/Postgres/MongoDB，检索时以确定性排序在指定 token 预算内返回回答问题的片段，全程不做 LLM 调用、不需 API key；另提供 compress 与 plan_context 在本地将提示、历史、RAG 文档与工具 schema 压缩进预算。以 Python 库、MCP 服务器与 HTTP 服务器形式运行，支持 Claude Code、Codex、Gemini CLI 等客户端接入；托管版 Orbit 与自托管版 Vault 为独立专有产品，不含在本仓库。
+LLMSlim 逐字存储用户与 agent 的消息到 SQLite/Postgres/MongoDB，召回时用确定性排序代码在 token 预算内返回相关片段，全程不做模型调用、无需 API key。提供五种 MCP 工具，可作为 MCP 服务器、Python 库或 HTTP 服务器运行；另含 LLMSlim Core 的抽取式提示压缩与自适应上下文规划器。服务器启动时固定用户与 agent id，防止注入文本跨用户读写。召回默认词法匹配，语义模式需安装可选 cross-encoder。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ LLMSlim 逐字存储用户与代理消息到 SQLite/Postgres/MongoDB，检索时
 
 ## 能力要点
 
+- 逐字存储、确定性召回，无 LLM/嵌入模型/API key
 - 五个 MCP 工具：remember/recall/list_memories/forget/fit_context
-- 存储与召回均为纯代码，无模型、无嵌入 API、无网络调用
-- fit_context 将长日志/文档压缩至 token 预算，默认抽取式输出确定
-- 提供 Python 库、MCP 服务器与 HTTP 服务器三种运行形式
+- 抽取式提示压缩与 Adaptive Context Planner（token 预算内规划上下文）
+- 支持 SQLite/Postgres/MongoDB 后端与 Python/TypeScript 双 SDK
 
 ## 适用场景
 
-- 给编码代理（Claude Code/Codex 等）加跨会话长期记忆
-- 在 token 预算内压缩提示、聊天历史与 RAG 文档
-- 需要可复现、可测试的记忆检索的 LLM 应用
-- 敏感上下文留在本地、仅发送计划后上下文到模型
+- 给 Claude Code 等 MCP 客户端加跨会话长期记忆
+- 把长日志或检索文档压缩进 token 预算以降低成本
+- 为多用户 agent 系统隔离存储各自的记忆
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ LLMSlim 逐字存储用户与代理消息到 SQLite/Postgres/MongoDB，检索时
 
 ## 证据(README 行号)
 
-> L5: LLMSlim stores what users and agents say word for word, then returns the parts that answer a question within a
+> L3: **Long-term memory and context selection for AI agents and coding tools, with no LLM call.**
 > L87: - **Makes no LLM call.** By default, storing and recalling are plain code: no model, no embedding API, no API key.
-> L141: *This repository is **LLMSlim Core** (v1.0.0, MIT): local-first context planning and compression that fits prompts
+> L151: |What it is|The open-source library, MCP server and HTTP server|The hosted edition, run by us|The self-hosted edit
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c22c688a5eef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `0f8820a39092` · [字段定义](../../DATASET.md)*

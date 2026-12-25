@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/emergencescience/histrategy) · [官网](https://emergence.science/play/histrategy) · 组织维护 · 中文 README
 
-**AI 驱动的历史叙事策略游戏，含三国、罗马与南明剧本**
+**面向玩家的 LLM 驱动历史策略游戏（三国/罗马/南明）**
 
-开源的 LLM 叙事策略游戏，提供 207 年三国、公元前 44 年罗马三巨头、1645 年南明（山河鼎革）三个剧本，支持英文与中文。玩家扮演势力指挥官，AI NPC 按个性与局势自主决策，顾问端点生成局势提案与编年史。V3 引擎结合确定性结算与宏观策略 LLM 模拟，V2 为纯确定性引擎（可离线/测试）。基于 FastAPI 服务器与 SQLite/PostgreSQL 持久化，可本地源码运行或 Docker Compose 部署；南明剧本云端服务已停止，需自建运行。
+开源的 AI 历史策略游戏，包含三国（207 AD）、罗马三头同盟（44 BC）、南明（1645 AD）三个剧本，支持中英双语。FastAPI 服务器 + Web UI 架构，房间持久化于 SQLite/PostgreSQL，通过 HTTP API 对外提供接口。默认 V3 引擎采用确定性结算叠加宏观策略 LLM 模拟，V2 为纯确定性结算可离线运行；无模型 key 时可用确定性结算与回退编年史测试。提供源码与 Docker Compose 两种运行方式，南明剧本云端服务已停，需自建运行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 三个历史剧本，服务器与 Web UI 支持英文和中文
-- V3 引擎：确定性基线 + 宏观策略 LLM 模拟；V2 无 LLM 可离线运行
-- AI NPC 基于个性与局势自主决策，顾问端点支持 JSON 与 SSE 流式输出
-- HTTP API 设计使外部 AI Agent 可托管多人游戏
+- 三个历史剧本，服务器与 Web UI 支持中英双语
+- V3 引擎：确定性基线 + 宏观策略 LLM 模拟；V2 可无 LLM 离线运行
+- 持久化房间可通过 HTTP API 恢复，外部 agent 可借 HTTP API 开设多人游戏
+- 提供 /advisor 与 /advisor-stream（SSE）势力顾问接口
 
 ## 适用场景
 
-- 本地自建游玩三国或罗马历史策略剧本
-- 让聊天 Agent 通过 REST API 为多个玩家托管游戏房间
-- 离线环境下用确定性引擎测试与平衡调整
+- 本地自建游玩 LLM 驱动的三国/罗马/南明策略游戏
+- 让聊天 agent 托管多人游戏房间并转发玩家指令
+- 离线或测试场景下用确定性引擎做平衡调整
 
 ## 场景标签
 
- · 领域:游戏/AI 叙事
+ · 领域:游戏/叙事娱乐
 
 ## 证据(README 行号)
 
 > L3: **An open-source, AI-powered historical strategy game.**
-> L89: - **AI NPCs**: Opposing warlords make their own decisions based on personality and situation.
+> L90: - **AI NPCs**: Opposing warlords make their own decisions based on personality and situation.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dcf2dc7b9cbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `248de2b10800` · [字段定义](../../DATASET.md)*

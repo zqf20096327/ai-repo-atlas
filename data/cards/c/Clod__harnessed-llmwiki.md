@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
 
-**本地运行的 LLM Wiki 应用与 RAG 测试台**
+**把文档转成本地可问答 wiki 的 RAG 应用与测试台**
 
-将 Karpathy 的 LLM Wiki 构想实现为本地应用：LLM 读取用户文档生成互链的 Markdown wiki，用户在本机阅读并向 wiki 提问，回答带页级引用。同时充当 RAG 系统测试台：在自己文档样本上尝试模型、输入/输出护栏、句级验证与 token 成本，比较关键词/向量/混合三种检索。基于 FastAPI + SQLite（FTS5、sqlite-vec），支持任意 OpenAI 兼容端点，内嵌 agent，另提供可选 MCP server 供 Claude Desktop 等客户端查询。服务器无鉴权，仅限单机单人使用。
+将文档摄入为互链的 Markdown wiki 页面，并可在聊天中以引用回答问题；同时作为 RAG 测试台，可在自有文档样本上试验模型、检索方式与护栏。内置输入/输出护栏（黑名单拒绝、无依据句子/数字标记）、每回答审计页与 token 统计，聊天/摄入/视觉模型均可指向任意 OpenAI 兼容端点且无需重启切换。运行于本机 localhost、无鉴权，面向单机单用户；PDF 与 office 文件摄入需 Java 运行时（office 另需 LibreOffice）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 文档自动生成互链 wiki，每句带来源引用，随新增文档持续更新
-- 输入/输出护栏与句级支持度验证， unanswered 句标红
-- 每个回答附审计页：检索片段、替换前 LLM 文本、OpenTelemetry span
-- 16 项 lint 检查自动发现矛盾/陈旧/孤儿页面并自动修复安全项
+- LLM 自动把文档生成互链 wiki 并随新增文档更新
+- 输入/输出护栏：黑名单拒绝、无来源句子与数字标红、支持概率阈值标记
+- 内置 16 项 lint 自维护检查与自动修复，wiki 每次变更即 git 提交
+- 任意 OpenAI 兼容端点可配置，含关键词/向量/混合三种检索对比
 
 ## 适用场景
 
-- 把本地文档变成可问答、带引用的知识 wiki
-- 正式开发前在自己文档上原型化并评测 RAG 方案
-- 比较不同模型在相同问题上的回答、引用与 token 开销
-- 让已有的 Claude Desktop/Code 等 MCP 客户端查询本地 wiki
+- 把自有文档变成带引用、可问答的本地知识库
+- 构建 RAG 系统前在样本文档上试选模型与护栏
+- 通过 MCP 客户端（如 Claude Desktop）查询 wiki 内容
 
 ## 场景标签
 
-`模型评测` `RAG` `文档问答` · 领域:评测与运维
+ · 领域:LLM 应用/知识库与 RAG
 
 ## 证据(README 行号)
 
+> L3: **Karpathy's LLM Wiki as a local application, and a test bench for RAG systems with guardrails and verification.**
 > L30: - **An implementation of Karpathy's LLM Wiki.** An LLM turns your documents into a wiki of interlinked Markdown pag
-> L56: **Prototype a RAG system before you build it.** Ingest a sample of your documents, choose a model and ask the quest
+> L39: You give the application your documents. The LLM reads each document and writes a wiki. The wiki is a set of interl
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `84ef35ced0cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `68854458c5f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/jmbarrancoml/awesome-european-ai) · 个人维护
 
-**欧洲 AI 生态策展清单：收录公司、研究实验室与开源项目**
+**欧洲 AI 公司、实验室、开源项目与资源策展清单**
 
-一个 Awesome 类策展清单，按公司、研究实验室等类别收录欧洲 AI 领域条目，使用 CC0-1.0 许可。公司部分分为基础模型、应用 AI、AI 基础设施与 AI 工具四节，以表格列出公司、国家、方向与备注（含融资/估值/收购信息）；研究实验室部分收录 DeepMind、ELLIS、Inria 等 10 家机构。清单开头声明其关注点为透明度、数据主权与 GDPR 合规。条目含 GitHub stars、最近提交与链接检查等徽章。
+按 awesome-list 形式组织欧洲 AI 生态目录，覆盖基础模型公司（Mistral AI、Aleph Alpha、Black Forest Labs 等）、应用 AI 公司（按建筑、客服、国防、教育、能源、金融等领域分节）、研究实验室、开源项目与资源。收录条目以国家、领域焦点和备注的表格形式呈现，README 明确以透明性、数据主权与 GDPR 合规为关注点。许可为 CC0-1.0，随附链接有效性检查徽章。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按基础模型/应用 AI/基础设施/AI 工具四类组织 150+ 家公司条目
-- 每条含国家、方向与融资/收购等备注信息
-- 收录 10 家欧洲学术与政府背景研究实验室
-- 以透明度、数据主权与 GDPR 合规为收录叙事主线
+- 基础模型公司表覆盖 16 家机构（LLM、图像、音频）
+- 按 6 个以上行业领域分节的应用 AI 公司目录
+- 条目附国家、焦点方向与融资/收购备注
+- 以数据主权与 GDPR 合规为收录关注点
 
 ## 适用场景
 
-- 查找欧洲本土的基础模型、云与推理服务供应商
-- 了解欧洲 AI 研究实验室的分布与研究方向
-- 按国家/领域筛选欧洲 AI 公司条目
+- 调研欧洲各国有哪些基础模型与应用 AI 公司
+- 了解某个行业（如国防、金融）的欧洲 AI 供应商分布
+- 查找欧洲相关的开源 AI 项目与资源
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11: A curated list of European AI companies, research labs, open source projects, and resources.
-> L13: Europe is building its own AI ecosystem with a focus on transparency, data sovereignty, and GDPR compliance. This l
+> L17: ## Companies
+> L21: Companies building foundation models (LLMs, image, audio).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `db895799e44d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2374da249e95` · [字段定义](../../DATASET.md)*

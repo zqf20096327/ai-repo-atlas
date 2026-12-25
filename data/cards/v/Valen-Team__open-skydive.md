@@ -2,9 +2,9 @@
 
 ⭐ 706 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Valen-Team/open-skydive) · [官网](https://valen-team.github.io/open-skydive/) · 组织维护 · 中文 README
 
-**开源跨平台桌面 AI 助手：语音/文本操控桌面并逐步审批**
+**开源桌面 AI 助手：语音/文本指令控制桌面并逐步审批**
 
-Electron 桌面应用，按口头或输入的指令在多个应用间查找信息、点击按钮、填写表单。支持离线语音识别（含英语/普通话，可选多语言包）、本地视觉模型（Ollama/LM Studio）或托管模型，提供 Single/Dual 模式、逐步点击审批、Esc 中断与接管机制。提供 macOS/Windows/Linux 安装包、shell/PowerShell/Homebrew 安装脚本，可从源码运行（Node.js 22.12+），并通过 stdio MCP 服务器接入 Claude Code、Codex、Cursor、OpenCode。Apache 2.0 许可。
+跨 macOS、Windows 与 Linux 的开源 AI 桌面助手，按语音或文字指令执行查找信息、点击按钮、填写表单等跨应用操作，提供逐步审批、Esc 中断与 Smart 模式自动执行已验证低风险步骤。本地能力包括离线英文/普通话语音识别、本地 OCR 视觉模型（Ollama/LM Studio），也可接入 Codex、Gemini Live、Qwen Live 等托管服务；通过 MCP server 供 Claude Code、Codex 等编码代理调用。安装提供签名 DMG/PKG、Windows EXE、Linux DEB、脚本安装器与 Homebrew。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Electron 桌面应用，按口头或输入的指令在多个应用间查找信�
 
 ## 能力要点
 
-- 离线语音识别（英语/普通话，可选孟加拉语/印地语/波兰语等多语言包）
-- 本地视觉模型支持（Ollama 或 LM Studio）
-- 逐步审批与 Esc 中断/双击退出桌面控制机制
-- 零依赖 stdio MCP 服务器接入 Claude Code/Codex/Cursor/OpenCode
+- 语音或文本指令跨应用操作桌面，逐步审批 + Esc 一键接管
+- 本地离线语音识别与本地视觉模型（Ollama/LM Studio）
+- 零依赖 stdio MCP server，可被 Claude Code/Codex/Cursor/OpenCode 连接
+- 提供 Apple silicon 签名安装包与 SHA-256 校验的脚本安装器
 
 ## 适用场景
 
-- 口述指令让助手在邮件与表单间复制信息
-- 比价后自动填写采购决策表并保存草稿
-- 在无网或无 API key 环境用本地命令练习桌面操作
-- 通过 MCP 让编码代理读取桌面状态并执行操作
+- 用语音让助手在多个应用间复制信息、填表单
+- 训练和演示场景在本地离线跑命令、不连云
+- 让编码代理通过 MCP 读取桌面状态并执行操作
 
 ## 场景标签
 
-`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f2596ded8b6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `093125db48d5` · [字段定义](../../DATASET.md)*

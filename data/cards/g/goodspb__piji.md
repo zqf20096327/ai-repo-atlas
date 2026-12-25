@@ -1,10 +1,10 @@
 # goodspb/piji
 
-⭐ 31 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 组织维护
+⭐ 31 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 个人维护
 
-**终端里的 Java 编码 agent，含可复用的 Java agent 库**
+**Java 21 编写的终端编程 Agent，提供可复用的 Agent 库**
 
-遵循 Pi 设计的终端编码 agent：提供 read/write/edit/bash 四个核心工具，会话以树结构保存、可分支与恢复，对话临近上下文窗口时自动压缩。提供交互、print、JSON、RPC 四种运行模式，支持 Agent Skills 标准的技能与可复用 prompt。本体由三个 Maven 模块构成（流式 LLM API、agent 循环、编码 agent），供 Java 21 开发者单独引入构建自己的 agent；CLI 通过 GraalVM 打包为单个原生二进制，也可用 Homebrew 或 JVM 包安装。1.0 前可能有破坏性变更。
+面向终端的编程 agent，遵循 Pi 的设计：read/write/edit/bash 四个核心工具、可分支与恢复的树状会话、流式 LLM API。通过 GraalVM 打包为单一原生二进制，另提供 Maven Central 上的三个 Java 模块（LLM API、agent 循环、编码工具）供自行构建 agent。支持 interactive/print/JSON/RPC 四种模式、Agent Skills 标准的技能、可复用 prompts、上下文压缩与 jar/进程两种扩展机制。声明处于早期阶段，1.0 前可能有破坏性变更。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单个 GraalVM 原生二进制，另有可运行于 Java 21 的 JVM 包
-- piji-ai/piji-agent/piji-coding-agent 三个 Maven 模块可独立使用
-- 会话以树结构保存，支持分支、恢复与 /compact 上下文压缩
-- 扩展机制支持 jar 与任意语言的 JSON-RPC 进程
+- read/write/edit/bash 四工具 agent 循环，会话以树状保存可分支恢复
+- GraalVM 单一原生二进制，另提供 piji-ai/piji-agent/piji-coding-agent 三个 Maven 模块
+- 遵循 Agent Skills 标准的技能目录与可复用 prompts（支持参数占位）
+- jar 与 JSON-RPC 进程两种扩展机制，--mode rpc 供编辑器等程序驱动
 
 ## 适用场景
 
-- 在终端里让 agent 读取、编辑代码并运行 bash 完成编码任务
-- 用 piji-ai 库在 Java 项目中调用多家流式 LLM API
-- 通过 RPC 模式让编辑器或其他语言程序驱动 agent
-- 用技能与 prompt 目录定制可复用的工作流命令
+- 在终端里让 agent 修复失败的测试、批量执行文件编辑
+- 通过 RPC 模式把 agent 集成进编辑器或其他程序
+- 用其 Java 库自建带工具调用与流式输出的 agent 服务
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A coding agent for the terminal, and the Java libraries it is built from.
-> L6: tools (`read`, `write`, `edit`, `bash`), sessions saved as a tree you can branch and resume, and a streaming LLM
-> L128: |`piji-ai`|Streaming LLM API: messages, providers (Anthropic, OpenAI Responses, Google Gemini, OpenAI-compatible),
+> L5: piji follows the design of Pi: a small, readable agent loop, four core
+> L129: |`piji-ai`|Streaming LLM API: messages, providers (Anthropic, OpenAI Responses, Google Gemini, OpenAI-compatible),
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e23316de08c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `eb9345357245` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 72 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/LrGenius/LrGeniusAI) · [官网](https://lrgenius.com) · 个人维护
 
-**面向摄影师的 Lightroom Classic AI 插件：打标/修图/语义搜索**
+**把 LLM 带入 Lightroom Classic 的照片标注/检索/修图插件**
 
-以 Lua 插件加 Rust 本地服务器（geniusai-server）形式接入 Adobe Lightroom Classic，提供照片自动打标与描述、AI develop 编辑（beta）、自然语言语义搜索、图像筛选分组、人脸聚类命名、设备端物种识别（BioCLIP 2）与相似图查找。支持本地推理（macOS 用 MLX、Windows 用 llama.cpp，GGUF/Vulkan）与云端 API，并内置 MCP 桥接供 Claude Code 等助手操作目录。需经 Plug-in Manager 安装，修改目录前需备份。
+面向 Adobe Lightroom Classic 的插件，由 Lua 插件与 Rust 后端（geniusai-server）组成。功能包括：LLM 自动生成标签与描述、AI 修图配方（beta）、语义自由文本搜索（SigLIP2 嵌入）、相似图查找、选片分组、人脸检测聚类（YuNet+FaceNet）、基于 BioCLIP 2 的端侧物种识别。本地推理支持 macOS 的 MLX 与 Windows 的 llama.cpp（GGUF/Vulkan），亦可接云端 API。提供 MCP 接口供 Claude Code、Cursor 等 AI 助手操作目录。安装方式为下载 Release ZIP 后经 Plug-in Manager 挂载；AGPL-3.0 许可，首次运行前需备份目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地推理：macOS MLX / Windows llama.cpp，模型内置下载
-- 云端与 OpenAI 兼容服务器（OpenRouter、LiteLLM、vLLM 等）均可接入
-- 设备端 BioCLIP 2 物种识别，不依赖 LLM
-- MCP 桥接与浏览器内聊天，让 AI 助手操作 Lightroom 目录
+- 本地推理引擎随平台内置：macOS 用 MLX，Windows 用 llama.cpp（GGUF/Vulkan），也支持 Ollama、LM Studio 与任意 OpenAI 兼容服务器
+- BioCLIP 2 端侧物种识别，不确定时停在确定的分类阶元
+- MCP 接口让 Claude Code、Cursor 等助手检索并操作 Lightroom 目录
+- Style Training：从用户自己的修图记录学习编辑风格
 
 ## 适用场景
 
-- 批量给照片库生成关键词和描述元数据
-- 用自然语言在图库里语义检索照片
-- 让 AI 按个人风格生成 Lightroom develop 编辑
-- 选片时自动分组连拍并挑出最佳帧
+- 为照片库批量生成标签、描述与关键词
+- 用自然语言在图库中做语义搜索
+- 离线环境下私密地完成图像分析与物种识别
+- 通过 MCP 让 AI 助手代为选片、评分与编辑
 
 ## 场景标签
 
-`语义搜索` `图像视频处理` · 领域:知识与检索
+`语义搜索` `人脸识别` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: **LrGeniusAI** brings the power of modern Large Language Models (LLMs) directly into Adobe Lightroom Classic. It an
 > L26: - **🏠 Built-In Local AI (no external app):** The backend runs vision models itself, using whichever engine suits th
-> L79: - **Frontend / Lightroom Plugin:** Lua (Lightroom SDK)
+> L27: - **☁️ Local & Cloud Models:** Also supports local AI models via **Ollama** and **LM Studio** (found automatically)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3bae44647f49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8bb82b62aff8` · [字段定义](../../DATASET.md)*

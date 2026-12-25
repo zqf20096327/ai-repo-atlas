@@ -1,10 +1,10 @@
 # FMXExpress/PasClaw
 
-⭐ 74 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护
+⭐ 74 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FMXExpress/PasClaw) · [官网](https://pasclaw.dev/) · 个人维护 · 中文 README
 
-**Pascal 编写的轻量个人 AI agent 框架，命令行+网关+工具调用**
+**Object Pascal 编写的轻量个人 AI agent 框架（Delphi/FPC）**
 
-以 Object Pascal 编写的个人 AI agent，主程序为单个约 4–5 MB 二进制。提供命令行助手、HTTP 网关与内置 web UI（聊天、工作流编辑器、web 桌面等标签页）、约 26 项 LLM 提供商目录、回退链、内置工具集（文件读写、shell、网页搜索/抓取、记忆检索、MCP 桥接、子代理等）、定时任务、技能系统与 Discord/Slack 等频道集成。支持 Docker 运行、FPC/Delphi 源码构建，另有 DOS 与 Windows XP 构建。
+以 Delphi Object Pascal 实现的命令行 AI agent，提供工具调用、MCP 集成、HTTP 网关、OpenAI 兼容 API、内嵌 Web UI、定时任务、技能系统与消息通道集成。内置沙盒文件读写、shell 执行、网络搜索/抓取、SQLite FTS5+本地向量混合记忆检索、子 agent 扇出等工具；~26 条 provider 目录覆盖三大协议族，支持回退链与可选自动路由。可经 Docker 运行，或编译为约 4–5 MB 的单二进制（依赖 SQLite 与 OpenSSL），另提供 DOS 与 Windows XP 构建。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 约 26 项提供商目录，覆盖三大协议族，SSE 流式输出
-- 内置工具集：沙盒文件系统、shell、web_search/fetch、SQLite FTS5+本地向量混合记忆检索
-- 回退链与可选自动路由，将简单轮次分流到更便宜模型
-- MCP 集成、子代理扇出、定时任务与频道消息推送
+- ~26 条 provider 目录，覆盖 Anthropic/OpenAI/Gemini 三协议族及 OpenAI 兼容后端，SSE 流式输出
+- 内置工具集：沙盒文件操作、shell_exec、6 家搜索源、FTS5+本地 MiniLM 向量混合记忆检索
+- 回退链与按模型回退、可选确定性离线自动路由到低价模型
+- 单二进制约 4–5 MB，支持 Docker、DOS 与 Windows XP 构建
 
 ## 适用场景
 
-- 在命令行或浏览器里运行带工具调用的个人 AI 助手
-- 接入多家 LLM 提供商并配置故障回退与自动路由
-- 通过 MCP 服务器扩展 agent 可用工具
-- 让 agent 通过 Discord/Slack 等渠道发送进度通知
+- 在终端/浏览器中运行具备文件、shell、记忆与定时任务能力的个人 AI agent
+- 通过 MCP 与 OpenAI 兼容 API 把 agent 接入自有工具链
+- 用回退链与自动路由控制多 provider 调用的可用性与成本
+- 在旧平台（DOS/Windows XP）或跨平台场景运行本地 agent
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`Agent 框架` `AI 助手` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9ddf3ba6e3f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5367d6c67c74` · [字段定义](../../DATASET.md)*

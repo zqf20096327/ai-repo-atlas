@@ -2,9 +2,9 @@
 
 ⭐ 29 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/insideout-ai/make-it-work) · [官网](https://insideoutai.io/make-it-work) · 组织维护
 
-**面向工程团队的 Claude Code SDLC 工作流技能集**
+**面向 Claude Code 的开源 SDLC 工作流技能集**
 
-为 Claude Code 提供的 16 个软件开发生命周期工作流技能，覆盖三条路径：onboarding 将现有代码库映射为知识库并建立测试策略；drive-the-epic 把想法细化为切片故事；implement 按风险选择轻量或计划路径完成实现、验证与代码评审。机制上以 go-deep 生成的领域/用例技能与交叉引用地图按需加载上下文，并通过 CLAUDE.md 强制知识库与代码同步。交付（提交、推送、PR）需用户单独显式批准；票据拉取需另行配置 tracker 集成。
+为 Claude Code 提供的 16 个工作流技能，覆盖代码库理解、需求梳理、实现、验证与发布环节：onboarding 生成项目知识库与测试策略，drive-the-epic 将想法拆为带依赖关系的 story，implement 按风险分级走 Lightweight/Planned/TDD 路线并输出审查后的变更与 HTML dashboard。面向处理大型、含领域规则的历史代码库的工程团队。要求已安装并认证 Claude Code；交付（commit/push/PR）需用户单独批准。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 16 个可按 /make-it-work:<skill> 调用的 SDLC 技能
-- go-deep 构建结构化知识库与领域/用例交叉引用地图
-- 按风险分级选择 Lightweight 或 Planned 实现（含 TDD 显式选项）
-- Autopilot 支持多仓库切片顺序执行与检查点保存，交付需显式批准
+- 16 个以 /make-it-work:<skill> 调用的工作流技能
+- go-deep 构建带交叉引用地图的结构化代码库知识库，按需加载以控制上下文
+- implement 按风险分级选择路线，交付需显式批准，变更保持未提交
+- CLAUDE.md 强制规则保持知识库与代码同步
 
 ## 适用场景
 
-- 为新加入的大型代码库建立项目知识与测试策略
-- 把一份需求简报拆解为有依赖关系的可执行故事
-- 让 Claude Code 在项目上下文约束下完成票据实现与评审
+- 新成员接手大型既有代码库时快速建立项目知识库与测试策略
+- 将产品想法经评审与切片拆解为可独立交付的 story
+- 从 ticket 出发走计划、测试、实现、审查到 PR 的完整流程
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `1a7ccdcdd77e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d6f04c88d8aa` · [字段定义](../../DATASET.md)*

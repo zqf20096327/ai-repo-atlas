@@ -2,9 +2,9 @@
 
 ⭐ 30 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
 
-**终端里的 Rust 编写的本地优先 AI 编码助手**
+**Rust 编写的终端 AI 编码助手，支持本地 LLM 保隐私**
 
-用 Rust 编写的终端 AI 编码助手：在聊天中读取代码、编辑文件、运行命令，执行风险操作前先征求用户批准。支持本地推理（Ollama 原生 API、llama.cpp 进程内加载 .gguf、Strata/LM Studio 等 OpenAI 兼容服务器）与云 API（Anthropic、OpenAI、Gemini、Azure、Qwen），可配置主备 provider 并在对话将离开本机时提醒。针对本地模型的小上下文窗口做工具与提示精简。提供 26 个内置工具、长期记忆、计划模式、子代理与技能扩展。项目处于开发阶段，尚未达到生产可用。
+Rust 编写的终端 AI 编码助手：读取代码、编辑文件、执行命令，风险操作前等待批准（写文件前显示 diff，自主级别可切换）。支持本地模型为一级公民：Ollama 原生 API、llama.cpp 进程内加载 .gguf、OpenAI 兼容端点（Strata/vLLM/LM Studio 等），以及 Anthropic/OpenAI/Gemini/Azure/Qwen 云端，可配置本地主用+云端 fallback（切换时警告数据离开本机）。针对本地模型处理小上下文窗口（32k 以下精简工具集）、慢生成与后台下载。含 28 个内置工具、MCP 扩展、子 Agent、长期记忆与 git undo。项目声明尚未 production-ready。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- Ollama 原生 provider：上下文/keep_alive 控制、模型内切换与下载
-- llama.cpp 进程内加载 .gguf，无需服务器
-- 26 个内置工具、MCP 扩展、长期记忆与子代理
-- 风险操作多级审批机制（Interactive/AutoPlan/FullAuto）
+- 本地模型一级支持：Ollama 原生 API、llama.cpp 进程内、OpenAI 兼容端点
+- 每次工具调用一行可视化，写入前 diff 审批，不可误触的批准机制
+- 小上下文优化：低于 32k tokens 自动精简工具与提示词并压缩历史
+- 28 个内置工具 + MCP 服务器扩展 + 子 Agent（explorer/implementer/reviewer）
 
 ## 适用场景
 
-- 在终端中让 AI 读取、编辑代码并运行命令
-- 用本地模型进行隐私优先的编码辅助
-- 本地模型为主、云 API 作故障回退的混合配置
-- 用 /review 多轮检查 diff 或 PR
+- 在终端里通过对话让 AI 读写代码并自动运行项目检查
+- 离线/隐私场景下用本地 LLM 完成编码任务
+- 本地模型为主、云端 API 为 fallback 的混合配置
+- 通过 /git undo 回滚 AI 做的修改，控制风险
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L5:  A fast AI coding assistant for your terminal, written in Rust.
 > L23: Crustly reads your code, edits files and runs commands from a chat in your
+> L31: > **Status:** the project is under active development, and not yet
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c1683de8ef45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9e2a412d6cf9` · [字段定义](../../DATASET.md)*

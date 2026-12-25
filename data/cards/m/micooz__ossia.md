@@ -2,45 +2,45 @@
 
 ⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
 
-**开源乐谱编辑器，通过 MCP 让 AI agent 创建、编辑、转录乐谱**
+**通过 AI agent 创建和编辑乐谱的开源乐谱编辑器**
 
-面向作曲者、编曲者、教师与记谱用户的 macOS/Windows 乐谱编辑器，本体用 Rust 编写。核心机制是一键连接本地 AI agent（MCP 协议），由 agent 创建、编配、分析、修改乐谱；软件提供乐谱库、播放练习（循环、变速、节拍器）、标注与触屏浏览。乐谱识别（OMR）与音频转录依赖可选的本地或在线模型服务，音频转录为实验功能且多数模型不支持 Intel Mac。安装包未签名，macOS 未公证。
+面向 macOS 与 Windows 的开源乐谱编辑器（GPL-3.0-or-later），支持独奏/合奏谱与简谱编写、乐谱与音频导入、PDF/PNG/SVG/MusicXML/MIDI/WAV 导出、播放练习（循环、节拍器、变速）、批注与局域网分享。核心机制是通过 MCP 与本机 AI agent 集成：可自动检测并连接多款 agent，也可按指南手动配置；乐谱识别（OMR）与音频转录依赖可选的本地或在线模型服务，转录结果需人工校对。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 MCP 一键连接 Codex、Claude Code 等 agent，$ossia 指令驱动乐谱任务
-- 导入 MusicXML、MIDI、PDF、图片，支持本地或在线 OMR 识别
-- 音频转录为草稿乐谱（MuScriptor、Piano Transcription 等可选服务）
-- 导出 PDF、PNG、SVG、MusicXML、MIDI、WAV，含 LilyPond 引擎
+- 通过 MCP 一键检测并连接本机 agent，支持手动配置其他 agent
+- 导入 MusicXML/MIDI/PDF/乐谱图像，可选本地或在线 OMR 识别
+- 实验性音频转录：多乐器/钢琴音频转 MIDI 并生成可读乐谱
+- 支持循环播放、节拍器、变速练习与乐谱版本历史
 
 ## 适用场景
 
-- 让 agent 按描述创建或编配乐谱并导出 MusicXML
-- 把乐谱图片/PDF 识别为可编辑乐谱并核对修正
-- 把录音转成草稿乐谱再人工校对
-- 循环选段、调节速度配合节拍器练习
+- 让 agent 帮我创建、编配乐谱或转成吉他谱/简谱
+- 把乐谱图片或 PDF 导入并让 agent 校对修正
+- 把录音转成草稿乐谱再调整速度与排版
+- 在乐谱上循环选段、开节拍器做练习
 
 ## 场景标签
 
- · 领域:音乐/记谱工具
+ · 领域:音乐/桌面工具
 
 ## 证据(README 行号)
 
 > L11: Ossia is open-source AI music notation software. Create, arrange, and practice music with the AI agent you already 
-> L21: Ossia connects to popular AI agents with one click (see Connect an agent for the full list). It also lets you:
-> L133: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
+> L116: ### 2. Connect an agent
+> L136: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d81cc38a1637` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3751a1d59f5c` · [字段定义](../../DATASET.md)*

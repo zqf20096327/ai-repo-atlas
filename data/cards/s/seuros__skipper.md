@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/seuros/skipper) · 个人维护
 
-**面向 git 仓库的 MCP server：统一本地 git 与 GitHub/GitLab/Gitea/Forgejo 操作**
+**给 AI agent 用的 git/代码托管 MCP server，统一 20 个工具**
 
-用 Rust 编写的 MCP server，通过 stdio 提供 20 个工具，覆盖本地 git 操作（经 gitoxide 进程内执行）与 GitHub、GitLab、Gitea、Forgejo 的查询与监听。按仓库 remote 动态决定工具可见性，默认全部工具只读，写操作（merge/push/pull/fetch）需全局配置开启并经 MCP elicitation 逐次确认。凭据复用 gh/glab/tea 等 CLI 的既有登录态，自身不存储 token。提供安装脚本与 cargo install 两种安装方式。
+一个 Rust 编写的 MCP server，让 agent 在 git 仓库中工作：本地 git 通过 gitoxide 进程内执行，GitHub/GitLab/Gitea/Forgejo 通过各自 CLI 或 REST/GraphQL API 提供统一工具集。注册 20 个工具并按仓库 remote 动态只暴露可用部分。默认所有工具对托管平台只读，合并与推送需在全局配置中显式开启并逐次确认。凭证复用 gh/glab/tea CLI 已登录的 token，自身不存储。提供安装脚本与 cargo 安装两种途径，预编译覆盖 Linux/macOS x86_64/arm64。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 注册 20 个工具，并按仓库 remote 与 CLI 可用性动态显示
-- 默认只读：写操作仅在全局配置开启且经确认后执行
-- 本地 git 经 gitoxide 进程内运行，无需 git 二进制
-- 复用 gh/glab/tea CLI 的凭据，自身不存储 token
+- 20 个统一工具替代多个 forge server 的 API 级工具暴露，按仓库动态可见
+- 默认只读：无 create/delete/close/fork，merge/push 需全局配置开启且逐次确认
+- 本地 git 经 gitoxide 进程内运行，无需 git 二进制；凭证复用 gh/glab/tea
+- 工具可见性随 remote 变化实时重估，无需重启
 
 ## 适用场景
 
-- 让 AI agent 在本地仓库读取状态、提交与 blame 信息
-- 在 agent 工作流中监听 PR 与 CI 状态变化
-- 为自托管 Forgejo/Gitea 实例提供受控的 MCP 接入
+- 让 AI agent 在仓库中查询状态、读 diff、提交代码
+- agent 监听 CI/PR 状态并等待构建完成
+- 跨 GitHub/GitLab/Gitea/Forgejo 用同一套工具操作 issue 与 PR
 
 ## 场景标签
 
- · 领域:开发工具/模型接入
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: MCP server for working in a git repository: local git in-process, and
-> L19: this repository is, whether the build passed, and what broke. Skipper exposes
-> L157: Skipper speaks MCP over stdio. Add it to your client config:
+> L13: Skipper registers 20, and shows fewer than that: only the ones this
+> L158: Skipper speaks MCP over stdio. Add it to your client config:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dbdef41bf75f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ccbc1fe53ec4` · [字段定义](../../DATASET.md)*

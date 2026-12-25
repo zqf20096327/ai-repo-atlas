@@ -2,9 +2,9 @@
 
 ⭐ 26 · MLIR · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/pedronahum/MetalHLO) · 个人维护
 
-**在 Apple Silicon GPU 上执行 StableHLO 的编译器与 JAX 后端**
+**在 Apple Silicon GPU 上编译执行 StableHLO 的 JAX 后端**
 
-面向 Apple Silicon（M1–M5）的 StableHLO MLIR 编译执行器：将 StableHLO 程序编译为 Metal 内核并执行，提供 Swift、C 和 PJRT API，可注册为标准 JAX 后端使 `import jax` 运行在 Apple GPU 上，也可作为独立库供任何产出 StableHLO 的程序使用。含三种执行后端（MPSGraph、自定义 Metal 内核、GPU+ANE+CPU 异构）与 XLA 风格 O0–O3 优化器，支持完整训练。限制：仅静态形状、单块 Apple GPU、macOS 专属；O3 与分布式为实验性。
+MetalHLO 将 StableHLO MLIR 程序编译并运行在 Apple Silicon GPU 上，提供 Swift、C 与 PJRT API，可作为 JAX 后端或独立库使用。支持三种执行后端（MPSGraph、自定义 Metal/MPP 内核、GPU+ANE+CPU 异构执行），含 O0–O3 优化管线与训练、LLM serving 支持。要求 macOS 14+、Swift 6.0+、Xcode 15.0+ 与 Apple Silicon（M1–M5），尚无 tagged release，需依赖 main 分支或从源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 通过 PJRT 插件作为标准 JAX 后端，兼容 jit/grad/vmap/scan 与 Flax/optax 训练
-- 三种执行后端：MPSGraph、自定义 Metal 内核、GPU+ANE+CPU 异构并行
-- XLA 风格优化器（O0–O3），含 attention/FFN/LayerNorm/GELU/softmax 模式融合
-- 覆盖 fp32/fp16/bfloat16 前向与梯度训练，Linear algebra 经 LAPACK FFI 路由
+- 以 PJRT C API 插件形式充当 JAX 后端，支持 Python jax 与 Kotlin Tlaloc 工作负载
+- 三种执行后端：MPSGraph、自定义 Metal/MPP 内核、GPU+ANE+CPU 异构执行
+- O0–O3 优化管线，包含融合、FlashAttention-2、内存感知调度
+- 支持 jit/grad/vmap/scan 及 optax 训练，覆盖 Flax linen 与 nnx 层
 
 ## 适用场景
 
-- 在 Mac 上让 JAX/Flax 程序直接跑 Apple GPU 训练与推理
-- C/C++/Swift 工程嵌入 StableHLO 编译执行能力
-- 利用统一内存在 GPU、神经引擎与 CPU 间做异构调度
+- 在 Apple Silicon GPU 上以 JAX 训练与推理模型
+- 将 emitting StableHLO 的程序跑在 Metal GPU 上
+- 在 M 系芯片上对 ML 工作负载做多级编译优化
 
 ## 场景标签
 
-`推理引擎` `模型训练` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: MetalHLO compiles and executes StableHLO MLIR
 > L7: PJRT APIs, so it works as a JAX
-> L10: - **JAX backend** via the standard PJRT plugin — `import jax` runs on the Apple GPU.
+> L8: backend or as a standalone library for anything that emits StableHLO.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `9eed1e4d57d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b3639152d26d` · [字段定义](../../DATASET.md)*

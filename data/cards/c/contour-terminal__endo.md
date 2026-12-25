@@ -2,9 +2,9 @@
 
 ⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
 
-**跨平台、受 F# 函数式启发的 shell 与脚本语言**
+**受 F# 启发的跨平台函数式 shell 编程语言**
 
-Endo 是一个交互式 shell 和脚本语言，将命令行惯例与函数式编程（主要来自 F#）结合。核心机制包括：管道传递类型化记录而非纯文本、模式匹配与代数类型（Option/Result/判别联合）、类型推断、默认不可变绑定。同时兼容 Bash 的常见用法（重定向、glob、&&/||）。支持 Linux/macOS/Windows，同一源码原生运行。项目处于早期开发阶段，语言与内建 API 可能变动。安装方式为源码构建或 Ubuntu LTS 的 .deb 包。
+Endo 是一个交互式 shell 与脚本语言，将命令行惯例（重定向、glob、&&/||）与函数式编程思想结合：结构化管道以类型化值传递数据、模式匹配与代数类型、类型推断、Result/Option 显式错误处理。原生运行于 Linux、macOS 与 Windows，无需兼容层。项目处于早期开发阶段，语言、内建命令与 API 可能变化；WebAssembly 编译与表格输出等功能尚缺。实验性 AI agent 功能默认关闭，需构建时开启。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Endo 是一个交互式 shell 和脚本语言，将命令行惯例与函数式�
 
 ## 能力要点
 
-- 结构化管道：数据以类型化记录在管道各阶段间传递，无需文本解析
-- F# 风格语言：模式匹配、类型推断、不可变绑定、一等函数
-- Bash 兼容：重定向、glob、&&/|| 与命令执行照常工作
-- 类型系统驱动的上下文感知 Tab 补全
+- 结构化管道：数据以类型化值而非纯文本流动
+- F# 风格的模式匹配、Option/Result 类型和类型推断
+- 跨平台原生运行（Linux/macOS/Windows）无需兼容层
+- 基于类型系统的上下文感知 Tab 补全
 
 ## 适用场景
 
-- 替代日常 shell，用结构化管道处理命令输出
-- 编写可跨 Linux/macOS/Windows 运行的脚本
-- 以函数式风格做数据过滤、映射与模式匹配
+- 用类型化管道做结构化数据处理脚本
+- 在多个操作系统间复用同一份 shell 脚本
+- 在交互式提示符中执行常规命令行操作
 
 ## 场景标签
 
- · 领域:开发工具/命令行
+ · 领域:开发工具/shell
 
 ## 证据(README 行号)
 
-> L19: Endo is an interactive shell and scripting language that combines familiar command-line
-> L143: The experimental AI agent features are off by default, also in the packages below; build from
-> L146: ### Debian / Ubuntu (`.deb`)
+> L22: Endo is an interactive shell and scripting language that combines familiar command-line
+> L130: The experimental AI agent features are off by default, also in the packages below; build from
+> L23: conventions with ideas from functional programming — primarily F#. It runs natively on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f7c26111fe35` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8e33cf9c40fd` · [字段定义](../../DATASET.md)*

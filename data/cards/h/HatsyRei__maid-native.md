@@ -1,10 +1,10 @@
 # HatsyRei/maid-native
 
-⭐ 46 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护 · 中文 README
+⭐ 46 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HatsyRei/maid-native) · 个人维护
 
-**连接任意 OpenAI 兼容端点的原生 Android 聊天客户端**
+**连接 OpenAI 兼容端点的轻量原生 Android 聊天客户端**
 
-Kotlin/Jetpack Compose 编写的 Material 3 原生 Android 应用，APK 约 2.0 MB，无账号、无遥测。通过任意 OpenAI 兼容端点对话（OpenAI、OpenRouter 或本地 llama.cpp），支持流式 Markdown 回复、对话分支、图像/音频附件、推理折叠与 Thinking 档位、内置工具（联网搜索、URL 抓取、沙箱 JS）、远程 MCP 服务器、上下文压缩。API 密钥本机加密，历史记录本地存储并可 JSON 导入导出。提供 F-Droid、GitHub、Obtainium 安装包，也可从源码 Gradle 构建（需 JDK 21 与 Android SDK）。
+基于 Kotlin 与 Jetpack Compose 的 Material 3 原生 Android 应用，连接任意 OpenAI 兼容 API 端点（OpenAI、OpenRouter、本地 llama.cpp 等）。支持流式 Markdown 回复、分支对话、图像/音频/文本附件、可折叠推理输出与 thinking 档位控制、内置工具（网页搜索、URL 抓取、沙箱 JavaScript）、远程 MCP 服务器及工具权限配置。对话历史本地存储离线可读，API 密钥设备内加密，可导入导出 JSON。安装包约 2 MB，无账号无遥测，通过 F-Droid/GitHub 分发，亦可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Kotlin/Jetpack Compose 编写的 Material 3 原生 Android 应用，APK 约 2.0 
 
 ## 能力要点
 
-- 连接任意 OpenAI 兼容端点，支持 LAN 扫描发现本地服务器
-- 流式 Markdown 回复、对话分支与每条回复的 token/速度统计
-- 内置工具（搜索、抓取 URL、沙箱 JS）与远程 MCP 服务器（Streamable HTTP）
-- API 密钥本机加密，历史本地存储，支持 JSON 导入导出
+- 支持任意 OpenAI 兼容端点，含 LAN 扫描发现本地服务器
+- 分支对话、回复预填与上下文压缩等长对话管理
+- 内置工具与远程 MCP 服务器（Streamable HTTP），权限可配置
+- API 密钥设备内加密，历史本地存储，无遥测
 
 ## 适用场景
 
-- 用自建或本地 llama.cpp 服务端在手机上进行私密对话
-- 需要对话分支、回复预填充等进阶聊天控制的用户
-- 多端点管理：保存预设并在不同模型间快速切换
+- 在 Android 手机上连接自己的 OpenAI 兼容服务器聊天
+- 连接本地 llama.cpp 实例在局域网内使用模型
+- 为对话配置工具权限与 MCP 服务器扩展能力
+- 无账号、离线可读的本地聊天记录管理
 
 ## 场景标签
 
@@ -38,7 +39,6 @@ Kotlin/Jetpack Compose 编写的 Material 3 原生 Android 应用，APK 约 2.0 
 ## 证据(README 行号)
 
 > L5: A lightweight, Material 3 themed native Android client for OpenAI-compatible
-> L30: - Streaming replies with Markdown rendering
 > L49: - Works with any OpenAI-compatible endpoint
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `61f07bdb55b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `286c4e97f3ff` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # fruyorsan/Kiro
 
-⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护
+⭐ 29 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fruyorsan/Kiro) · [官网](https://fruyorsan.github.io/Kiro/) · 个人维护 · 中文 README
 
-**Windows/Linux 任务栏替代品：灵动岛凹槽、Dock 与凹槽内七个 AI 助手**
+**Windows/Linux 桌面美化工具：灵动岛通知栏+Dock+7个AI助手**
 
-面向 Windows 10/11 与 Linux 的桌面定制工具：以弹簧动画凹槽与 Dock 替换系统任务栏，凹槽内集成音乐、控制中心、日历、笔记、图片转 PDF、番茄钟等面板；提供四种表面风格与二十三个季节主题。AI 部分支持七家服务商（Claude、ChatGPT、Gemini、OpenRouter、Groq、DeepSeek、Mistral）在凹槽内回答，可附最多四张截图。游戏全屏时性能层自动让出资源。核心 GPL 免费，高级主题与宠物为一次性付费。
+替换 Windows 10/11 任务栏的桌面定制软件，提供弹簧动画灵动岛、四 种表面风格（实色/磨砂/液态玻璃/Material You）与 23 种季节主题的 Dock。灵动岛内置音乐、控制中心、日历、笔记、番茄钟、图片转 PDF 等面板，并集成 7 个 AI 服务商的对话窗口（支持截图附件、可中断输出）。游戏全屏时自动进入性能模式让出资源。核心 GPLv3 免费，高级主题与宠物为一次性付费下载，无遥测、无账号。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 凹槽内七个 AI 服务商问答，支持截图附加与中途停止
-- 四种表面风格与二十三个季节主题，跟随日历或手动固定
-- 全屏游戏自动让位的性能层（暂停捕获、降低轮询、隐藏置顶窗口）
-- 图片批量转 PDF/JPG/PNG/WebP/ICO，按拖放顺序合并
+- 灵动岛+Dock 替换系统任务栏，4 种表面风格、23 种季节主题
+- 内置 7 个 AI 服务商对话入口（Claude/ChatGPT/Gemini/OpenRouter/Groq/DeepSeek/Mistral），支持区域截图与最多 4 张附件
+- 全屏游戏时 OS 级隐藏自身窗口并停止后台工作以提升帧率
+- 图片批量转 PDF/JPG/PNG/WebP/ICO、番茄钟/呼吸引导/饮水记录
 
 ## 适用场景
 
-- 替换 Windows 任务栏获得凹槽和 Dock 桌面布局
-- 不开浏览器标签页直接在凹槽里向 AI 助手提问
-- 玩游戏时自动释放系统资源保帧率
-- 用番茄钟、呼吸引导和饮水记录管理专注时段
+- 替换 Windows 默认任务栏并自定义桌面外观
+- 不开浏览器直接在灵动岛里向多个 AI 提问
+- 玩游戏时自动降低桌面组件的资源占用
+- 用桌面小组件管理番茄钟、日程与待办
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L5: ### A taskbar replacement and desktop customization for Windows and Linux.
 > L49: - **AI without a browser tab.** Seven assistants answer inside the notch —
+> L9: snow, ivy, autumn leaves or blossom on every edge; seven AI providers
 > L80: |**Automatic Performance Mode**|When a fullscreen game or app is in front, Kiro stops capturing previews/icons, slo
 
 ## 星数曲线
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1530dfe7c3d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `261362fac4d5` · [字段定义](../../DATASET.md)*

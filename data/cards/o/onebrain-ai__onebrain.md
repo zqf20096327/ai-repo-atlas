@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onebrain-ai/onebrain) · [官网](https://onebrain.run) · 组织维护
 
-**给 AI 编码助手的持久记忆与技能扩展层**
+**为 AI 编码代理提供持久记忆与技能层的开源 AI OS**
 
-OneBrain 是开源的 AI OS 层（MIT/Apache-2.0），扩展 Claude Code、Gemini CLI、Codex、Qwen 等 AI harness：提供跨 harness 的持久记忆（Working/Episodic/Semantic/Knowledge/Archive 五层 Markdown vault）、31 个技能命令（/braindump、/research、/distill 等）、个人校准与 OS 级定时调度（launchd/Task Scheduler/systemd），可经 Telegram 接收简报。由插件（Rust 编写的 onebrain-cli 工具链，含 lex+vector 混合搜索、checkpoint、MCP 服务）与插件层组成，数据为本地 Markdown。跨机器同步功能标记为 planned。
+OneBrain 是运行在本地的 AI OS 层，扩展 Claude Code、Gemini CLI、Codex、Qwen 等代理运行时：提供四层持久记忆（工作/情景/语义/知识，归档不删除）、31 个斜杠技能、OS 级定时任务（macOS/Windows/Linux 调度器）以及可携带的纯 Markdown vault 作为唯一事实源。由 Rust 编写的 onebrain-cli 提供索引、混合词法+向量搜索、任务查询等确定性操作；支持通过 Telegram 移动接收简报，内置 Web UI。同步功能仍为计划项。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OneBrain 是开源的 AI OS 层（MIT/Apache-2.0），扩展 Claude Code、Gemin
 
 ## 能力要点
 
-- 跨 Claude Code/Gemini CLI/Codex/Qwen 的持久记忆，本地 Markdown vault 为事实源
-- 31 个 vault 感知技能命令，按 INPUT/PROCESS/RECALL/MAINTAIN 四阶段组织
-- onebrain-cli 原生 Rust 工具链：混合 lex+vector 搜索、OS 级 cron 调度、checkpoint、MCP 服务
-- 内置 Web UI 与 Telegram 移动端简报
+- 四层记忆体系：工作/情景/语义/知识，加休眠归档层，数据永不删除
+- 31 个 vault 感知技能覆盖输入/处理/回忆/维护四个工作流阶段
+- Rust 原生 CLI 提供混合词法+向量搜索，可经 MCP (stdio) 服务
+- 多运行时共享同一 vault：Claude Code/Gemini CLI/Codex/Qwen/BYO LLM
 
 ## 适用场景
 
-- 在不同 AI 编码助手间切换时保留记忆、偏好与项目上下文
-- 把会话笔记、研究与决策沉淀为可检索的 Markdown 知识库
-- 定时生成晨间摘要与日常简报并推送到 Telegram
+- 在不同 AI 编码代理之间切换时保留个人记忆与偏好
+- 将日常想法自动分类归档为持久知识库
+- 定时运行晨报/周报技能并推送到 Telegram
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ OneBrain 是开源的 AI OS 层（MIT/Apache-2.0），扩展 Claude Code、Gemin
 
 > L11:  OneBrain is a free, open-source AI OS layer: persistent memory, 31 skills, scheduled skills that report to your va
 > L55: OneBrain doesn't compete with Claude Code, Gemini CLI, or any other AI harness — **it extends them**. Whichever har
-> L61: |01|**OneBrain**|OS layer (plugin + CLI)|31 skills · lifecycle hooks · local vault sync · indexing · checkpoints · 
+> L62: |02|**Harness**|Agentic runtime|Bring your own — Claude Code · Gemini CLI · Codex · Qwen · ...|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `e44c865b6c17` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `44bd3d9c63be` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 50 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/petekp/claude-code-setup) · 个人维护
 
-**个人 Claude Code / Codex 配置模板：技能链接与设置同步**
+**可 fork 的 Claude Code/Codex 配置集：技能、钩子与同步脚本**
 
-作者公开的 Claude Code 与 OpenAI Codex 个人配置仓库，供 fork 后自用：skills/ 内的 Markdown 技能通过 setup.sh 以符号链接接入 Claude Code、Codex、Gemini CLI 与 Antigravity 的技能目录；mods/ 内是带 TypeScript hooks 的 Claude Code 插件（如收集会话待办事项的 inbox mod）；另附 link-skills、skill-doctor、validate、设置快照/差异、技能用量统计、状态栏等 shell 脚本。纯 shell/Markdown/TypeScript，无构建步骤，需 PyYAML 运行 validate.sh。
+作者的 Claude Code 与 OpenAI Codex 个人配置仓库：包含多个 SKILL.md 格式的技能、TypeScript 钩子插件（mods）、以及把技能链接到 Claude Code、Codex、Gemini CLI 的 setup.sh 安装脚本。提供 skill-doctor 链接体检、settings 快照同步到私有仓库、技能使用统计等 Shell 脚本。无构建步骤，git clone 后运行 setup.sh 即完成部署；文档给出 fork 后定制为个人配置的步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- setup.sh 一键把 skills 链接进 Claude Code、Codex、Gemini CLI 技能目录
-- settings-snapshot.sh 将 Claude Code settings.json 快照到私有仓库并在新机器恢复
-- skill-usage.sh 从会话日志统计各技能使用频次
-- mods/ 提供运行在 Claude Code 内的 TypeScript hooks 插件（含 inbox mod）
+- setup.sh 将技能链接到 ~/.claude、~/.codex、~/.gemini 多个目录
+- settings-snapshot.sh 将 Claude Code 设置快照同步/对比
+- skill-usage.sh 从会话日志统计技能使用频次
+- --undo 一键移除链接，skill-doctor 检查链接健康
 
 ## 适用场景
 
-- fork 后维护自己在多个 AI 编码 CLI 间共享的技能库
-- 换机器时同步恢复 Claude Code 设置
-- 审计技能链接健康度与使用统计
+- 在多台机器间同步 Claude Code 技能与配置
+- 为 Claude Code/Codex/Gemini CLI 统一安装管理 agent 技能
+- fork 后定制一套自己的 agent 开发环境配置
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码工作流
+ · 领域:AI 开发工具/配置管理
 
 ## 证据(README 行号)
 
 > L3: My configuration for Claude Code and OpenAI Codex: skills, hook scripts, Claude
-> L15: `setup.sh` creates these links:
-> L44: `mods/` holds Claude Code mods: plugins whose TypeScript hooks run inside
+> L12: ./setup.sh
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 mid · 依据 README sha `d7beef4a6f58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `652e1dd3cc75` · [字段定义](../../DATASET.md)*

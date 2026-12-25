@@ -2,9 +2,9 @@
 
 ⭐ 46 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/edge-computer-vision) · [官网](https://noahgift.github.io/edge-computer-vision/) · 个人维护
 
-**面向学习者的边缘计算机视觉课程大纲与资源清单**
+**面向工程师的边缘计算机视觉应用课程大纲与资源**
 
-一份课程仓库，按 6 节课组织教学大纲：从应用计算机视觉导论、新兴技术、计算机视觉 API、AutoML（含 Ludwig 与 GCP AutoML 教程）到边缘端运行 CV 模型与结课演示。附带 GitHub Actions/CircleCI 构建状态，以及 GPU/CUDA、Streamlit、Apple Create ML 等扩展资源链接，并列出作者的相关书籍、视频与在线课程。适合按大纲自学的学习者与授课者。
+一份计算机视觉课程的教学大纲仓库，按 6 课组织：应用计算机视觉导论、新兴视觉技术、视觉 API、AutoML（含 Ludwig 与 GCP 教程）、边缘端运行视觉模型、结课演示。附带 GitHub Actions 与 CircleCI 构建状态检查，以及 GPU/CUDA、Streamlit、Apple Create ML 等参考资源链接。内容以讲授课题与外部资源清单为主，未在 README 中给出安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 6 节课的课程大纲覆盖 CV API、AutoML 与边缘部署
-- 包含 Ludwig 与 GCP AutoML 教程等实践内容
-- 附 GitHub Actions 与 CircleCI 构建状态
-- 附带 GPU/CUDA、Streamlit、Create ML 等资源链接
+- 6 课结构覆盖视觉 API、AutoML 与边缘端模型运行
+- 含 Ludwig 与 GCP AutoML 教程条目
+- 附 GitHub Actions 与 CircleCI 持续集成配置
+- 提供 GPU/CUDA、Streamlit、Create ML 参考资源
 
 ## 适用场景
 
-- 按课程大纲自学应用计算机视觉与边缘部署
-- 查找 AutoML 计算机视觉的入门教程材料
-- 了解边缘端运行 CV 模型的技术路径
+- 学习计算机视觉与边缘部署的课程路径
+- 搭建含 CI 的机器学习课程实践项目
+- 查找 AutoML 与边缘视觉的外部学习资源
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Edge Computer Vision Course
 > L11: ## Lesson 1: Introduction to Applied Computer Vision
+> L31: ## Lesson 5: Running Computer Vision ML models on the Edge
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `11598d08e41b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8a64dde0baaa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/glowfin-dev/Glowfin) · [官网](https://glowfin-dev.github.io/Glowfin/) · 组织维护
 
-**本地代码库问答引擎：逐句引用并核验 file:line 出处**
+**本地优先 RAG 代码问答引擎，带逐句引用核验与文档漂移检查**
 
-面向开发者与编程 agent 的代码库问答引擎：对本地 checkout 建索引（tree-sitter 解析 + 符号表），一次问题经四种检索方式与本地重排后，由语言模型仅从摘录中作答，并对每句引用从磁盘重读核验，标注 verified/partly supported/not supported。提供 ask/chat/guide/tour/drift/check 等命令、MCP 服务器接入 Claude Code/Cursor 等 agent，以及 GitHub Action 在 PR 上检测文档漂移。除模型调用外全部本地运行，无 GPU 与 PyTorch 依赖。
+面向开发者的本地代码问答工具：将磁盘上已检出的代码用 tree-sitter 解析为函数、类与符号表，四路检索加本地重排后交给语言模型生成逐句带 file:line 引用的回答，并在本地重读引用行、用本地模型标注每句是否被支持。索引、搜索、核验均在本机 CPU 运行，无需 GPU 与 PyTorch。提供 ask/chat/guide/tour/drift 等命令、MCP 服务器接入编码代理，以及可在 PR 上运行文档漂移检查的 GitHub Action。前身为 RepoLens，0.2 起改名。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每句答案附 file:line 引用并由本地模型核验标注
-- 四种检索方式并行 + 两个本地重排模型，仅 CPU 运行
-- glowfin mcp 将检索与核验暴露给 Claude Code/Cursor 等 MCP 客户端
-- 文档漂移检测可在 PR CI 中运行并导出 SARIF
+- 逐句 file:line 引用并在本地核验（verified/partly/not supported）
+- 索引、检索、重排与核验全本地 CPU 运行，无需 GPU/PyTorch
+- 文档漂移检查可经 GitHub Action 在每个 PR 上运行并导出 SARIF
+- 经 MCP 供 Claude Code、Cursor、VS Code 等调用
 
 ## 适用场景
 
-- 接手陌生代码库时获取带出处核验的导览与问答
-- 在 PR 中自动检测文档与代码不一致的地方
-- 通过 MCP 让编程 agent 调用经过核验的代码检索与事实核查
-- 配合 Ollama 在完全离线环境下使用
+- 向仓库提问并获得带出处的回答
+- 新入职时用 guide/tour 快速了解陌生代码库
+- CI 中检查文档与代码是否脱节
+- 给编码代理接入可核验的代码搜索工具
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L7: Ask about any repository and get answers taken only from its checked-out code,
 > L35: - **Answers come from your checkout, not from memory.** Glowfin searches the code you have on disk,
-> L38: - **Every sentence is checked.** Each citation is re-read from disk before you see it, and local
-> L88: your checkout ─► index ─► search ─► language model ─► check ─► answer with citations
+> L45: - **It is cheap and private.** Indexing, search and checking run on your machine. An answer is one
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39d5566e5eb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bd44bd0ab16d` · [字段定义](../../DATASET.md)*

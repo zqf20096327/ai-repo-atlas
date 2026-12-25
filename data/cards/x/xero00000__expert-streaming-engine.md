@@ -2,9 +2,9 @@
 
 ⭐ 33 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xero00000/expert-streaming-engine) · [官网](https://github.com/xero00000/expert-streaming-engine/releases/latest) · 个人维护
 
-**让消费级 PC/安卓手机本地运行大 MoE 模型的推理引擎与桌面应用**
+**消费级PC/安卓本地运行大型MoE模型的推理引擎与桌面应用**
 
-Expert Streaming Engine (ESE) 是基于 ik_llama.cpp 与 llama.cpp 的本地推理引擎和桌面应用（ESE Studio），把 NVIDIA GPU、系统内存与 NVMe SSD 组织为分层内存层级，以专家流式执行支持在消费级硬件上运行 26B–95B 级 MoE 模型与 1M token 上下文；提供 Android（Tauri v2）版本、OpenAI 兼容 /v1/chat/completions 局域网服务器、每模型配置档案、CPU-only 包以及 GGUF 模型的发现与下载入口。MIT 许可，发布于 GitHub Releases。
+Expert Streaming Engine 基于 ik_llama.cpp 与 llama.cpp 构建的本地推理引擎及桌面应用（ESE Studio），将 NVIDIA GPU、系统内存与 NVMe SSD 组织为分层显存体系：VRAM L1、Pinned RAM L2、io_uring NVMe L3 三层专家流式执行，配合 CUDA Graph、KV 压缩（TurboKV/FlashKV）、推测解码与 NVMe 专家缓存等机制，支持在消费级硬件上运行 26B–95B 级 MoE 模型与最长 1M token 上下文；另提供 Android 版 ESE Studio 及 CPU-only 包。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Expert Streaming Engine (ESE) 是基于 ik_llama.cpp 与 llama.cpp 的本地推�
 
 ## 能力要点
 
-- 基于 ik_llama.cpp/llama.cpp，VRAM/RAM/NVMe 三级专家流式执行
-- ESE Studio 桌面与 Android 版，支持模型自动发现与每模型配置档案
-- 提供 OpenAI 格式 /v1/chat/completions 局域网服务器（AI Hotspot）
-- 提供 CPU-only 包与 Mobile GGUF 下载（Hugging Face）
+- 三层专家流式执行（VRAM/RAM/NVMe）支持在消费级硬件运行 26B–95B MoE 模型
+- TurboKV/FlashKV KV 压缩，单卡 10 GB VRAM 支持 1M token 上下文
+- 提供 ESE Studio 桌面应用与 Android 移动版，含 OpenAI 兼容 /v1/chat/completions 本地服务
+- 配套 MoE 训练器 ese-moe-trainer 与 INT4 RL 工具 zerodrift-intrl
 
 ## 适用场景
 
-- 在没有大显存的消费级 PC 上本地运行大参数 MoE 模型
-- 在安卓旗舰手机上本地对话并经局域网提供 OpenAI 兼容接口
-- 需要 128K–1M 长上下文的本地推理
-- 多 GPU 环境下分配 VRAM 运行模型
+- 在单张消费级显卡的 PC 上本地运行大参数 MoE 模型对话
+- 在安卓旗舰手机上本地运行 GGUF 模型
+- 通过局域网 OpenAI 兼容接口为本地应用提供模型服务
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ce19d2851f5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `16af5e000570` · [字段定义](../../DATASET.md)*

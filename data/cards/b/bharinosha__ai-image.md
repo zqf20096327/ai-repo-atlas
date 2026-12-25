@@ -2,9 +2,9 @@
 
 ⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bharinosha/ai-image) · [官网](https://bharinosha.github.io/ai-image/) · 个人维护
 
-**面向 AI 图像生成用户的提示词构建 CLI 工具**
+**自托管的多角色交易研究台，辅助交易研究与回测**
 
-Python 编写的命令行工具，用于构建 AI 图像生成提示词：提供 1:1、16:9、4:5、9:16 宽高比预设、提示词结构检查（linter）和可导出的提示词包。FAQ 明确说明不调用图像生成 API，只生成提示词与预设参数。通过 git clone 源码配合 pip 安装依赖运行，并附示例输出展示 token 数与尺寸信息。
+一个可在本机运行的交易研究工具：提供宏观、基本面、量化、风险等多角色研究功能，支持用自有数据做策略回测，用实时行情做模拟盘交易，并输出结构化的每日研究笔记。README 给出 git clone 加 Python 模块运行的快速上手方式，自述为自托管、MIT 许可，另有 Telegram 免费测试群。
 
 ## 筛选速览
 
@@ -12,33 +12,34 @@ Python 编写的命令行工具，用于构建 AI 图像生成提示词：提供
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 提供 1:1、16:9、4:5、9:16 宽高比预设并输出对应分辨率
-- 内置提示词结构 linter 检查
-- 可导出提示词包
-- 明确声明不调用图像生成 API
+- 多角色研究台：宏观、基本面、量化、风险
+- 基于自有数据的策略回测
+- 实时行情的 paper trading
+- 导出结构化每日研究笔记
 
 ## 适用场景
 
-- 为图像生成模型快速构造带宽高比预设的提示词
-- 检查提示词结构是否符合规范
-- 批量管理和导出提示词模板
+- 对单个股票代码运行研究流程
+- 用自有数据回测交易策略
+- 每日生成结构化研究笔记
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`金融量化` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9:  AI image toolkit: prompt builder, aspect-ratio presets and a prompt-quality checklist for AI image generators.
-> L39: **Do you call an image API?** — No — it builds prompts and presets only.
+> L18: Your personal multi-role trading research desk
+> L21: - Strategy backtests on your own data
+> L30: python -m vibe_trading plan --ticker AAPL
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `1987493c8f4d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `4a4dbe53033f` · [字段定义](../../DATASET.md)*

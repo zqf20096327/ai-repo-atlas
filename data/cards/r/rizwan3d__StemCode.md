@@ -2,15 +2,15 @@
 
 ⭐ 32 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rizwan3d/StemCode) · [官网](https://growbitlabs.com/stemcode) · 个人维护
 
-**本地优先 AI 编码 agent，覆盖桌面/终端/编辑器/CI**
+**开发者的本地优先 AI 编程代理，覆盖桌面/终端/IDE/CI**
 
-面向真实本地仓库运行的 AI 编码代理，提供桌面应用、Web 界面、CLI、VS Code/Visual Studio/JetBrains 扩展和 CI 自动审查等多种使用面。核心机制包括：审批提示与权限规则控制敏感操作、`.stemcode/` 目录中以可提交文件形式存放命令与项目记忆、被跟踪编辑的撤销/重做、LSP 代码智能、子代理委派、多 provider 配置（订阅登录、API key、OpenAI 兼容端点、本地模型）。发布物附带 SHA256 校验与构建证明。Apache 2.0 许可。
+StemCode 是一个本地优先的 AI 编程代理，在真实本地仓库中运行：理解代码库、规划变更、编辑文件、运行校验、审查 diff，并自动化 PR/MR 评审，覆盖终端 CLI、桌面应用、自托管 Web、VS Code/Visual Studio/JetBrains 插件与 CI（GitHub Actions/GitLab CI/Bitbucket Pipelines）。关键机制包括权限规则与审批提示、可撤销的受追踪编辑、`.stemcode/` 目录中的可版本化命令与项目记忆、LSP 代码智能、子代理委托。支持订阅登录、API key 或本地模型接入；发行物提供 SHA256 校验与构建溯源。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 桌面/终端/IDE/CI 共用同一 agent，跨工作流一致
-- 审批提示、权限规则与 profile 分区实现人工控制
-- 项目记忆与斜杠命令存于 .stemcode/ 可提交文件
-- 本地语音输入、子代理、tracked edit 撤销/重做
+- 同一代理体验覆盖 CLI、桌面、Web、IDE 插件与 CI 自动化
+- 权限规则、审批提示与可撤销/重做的受追踪文件编辑
+- .stemcode/ 文件存储可评审、可提交的命令与项目记忆
+- 内置 LSP 代码智能与图感知本地代码库索引
 
 ## 适用场景
 
-- 在终端里交互式实现功能并迭代验证改动
-- 在 GitHub Actions 等流水线里自动审查 PR
-- 在 VS Code/Visual Studio 中就地审查与应用建议
-- 用本地模型（Ollama/LM Studio）保持工作区数据不出本机
+- 在终端里让代理理解陌生代码库并落地实现方案
+- 在 CI 中自动评审团队的 PR 与 MR
+- 桌面端带审批与撤销地执行多步代码修改
+- 用本地模型在离线环境中运行编程代理
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5:  Local AI coding agent for desktop, terminal, editor, and CI workflows.
-> L70: - Supports both subscription-style sign-in and API-key or local-model setups.
-> L305: The technical guide lives in docs/documentation.md. It covers installation details, first-run onboarding, desktop 
+> L52: StemCode is built for practical engineering work. It runs against a real local repository, uses real shells and too
+> L293: ## Built For Control
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `adf893dd4749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4560207ef781` · [字段定义](../../DATASET.md)*

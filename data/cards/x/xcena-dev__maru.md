@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xcena-dev/maru) · [官网](https://xcena-dev.github.io/maru/) · 组织维护
 
-**面向 LLM 推理的 CXL/RDMA 共享内存 KV 缓存存储引擎**
+**为 LLM 推理提供 CXL/RDMA 共享内存 KV 缓存存储引擎**
 
-Maru 是构建在共享内存池之上的 KV cache 存储引擎：一个引擎计算 prompt 的 KV 并存入共享池，其他引擎直接加载以避免重算前缀。支持三种池：通过 CXL 交换机直接映射的 CXL 内存池、单 GPU 节点内共享的本地池、以及无 CXL 的 GPU 节点经单向 RDMA 访问的内存节点池；MaruServer 仅维护元数据、不转发 KV 载荷。通过原生连接器接入 vLLM（要求 v0.14+），也可作为 LMCache 与 SGLang 的存储后端。需 Ubuntu 24.04+、Python 3.12+、gcc 13.3+/cmake 3.28.3+，从源码安装。
+Maru 是面向 LLM 推理的 KV cache 存储引擎：一个引擎计算 prompt 的 KV 并存入共享内存池，其他引擎加载该 KV 而非重算前缀。支持三种池：经 CXL 交换机直接映射的 CXL 内存池、单 GPU 节点内共享的本地 DRAM/CXL 池、无 CXL 的 GPU 节点经单向 RDMA 访问的内存节点池；MaruServer 仅管理元数据、不中继 KV 数据。通过原生 vLLM 连接器（MaruKVConnector，要求 vLLM v0.14+）接入 vLLM，并以 cxl 后端支持 LMCache 与 SGLang；附 marutop 监控工具与软失败插件机制。运行要求 Ubuntu 24.04+、Python 3.12+，CXL 路径需 DAX 设备，remote 存储需 RDMA NIC。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Maru 是构建在共享内存池之上的 KV cache 存储引擎：一个引擎�
 
 ## 能力要点
 
-- 共享 KV 缓存：引擎复用公共池中的 KV 而非重算前缀
-- 三种后端：CXL 直接映射、节点本地 DRAM/CXL、RDMA 内存节点池
-- MaruKVConnector 原生接入 vLLM，无需 LMCache
-- marutop 命令行监控工具：池用量、实例占用、时延/吞吐面板
+- CXL / RDMA / 本地节点三种共享内存池，KV 前缀跨引擎复用免重算
+- 原生 vLLM 连接器 MaruKVConnector，LMCache 与 SGLang 经 cxl 后端集成
+- marutop 监控与 DAX 设备管理工具随包安装
+- 软失败插件机制：插件缺失或损坏不影响 KV cache 运行
 
 ## 适用场景
 
-- 多个 vLLM 引擎间共享前缀 KV 缓存以减少重算
-- 无 CXL 网卡场景下通过 RDMA 共享内存节点的 KV 池
-- CXL 附加节点直接映射共享 CXL 内存部署 LMCache/SGLang
-- 监控与运维 DAX 设备与 KV 池容量
+- 多个 vLLM 引擎间共享 KV cache，避免重复计算相同 prompt 前缀
+- 无 CXL 硬件的 GPU 节点经 RDMA 使用内存节点的 DRAM/CXL 池
+- SGLang 或 LMCache 场景下接入共享 CXL 内存做 P2P KV 共享与 disaggregated prefill
 
 ## 场景标签
 
- · 领域:LLM 推理基础设施/存储
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: **Maru** is a KV cache storage engine for LLM inference, built on shared memory pools. One engine computes the KV of
+> L21: - **vLLM, LMCache and SGLang** — The native vLLM connector (`MaruKVConnector`) supports every backend. LMCache and 
 > L134: `MaruKVConnector` is a KV connector that plugs Maru into vLLM directly, without LMCache. vLLM loads it from the `m
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5145265a0cd0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `69918fd825f0` · [字段定义](../../DATASET.md)*

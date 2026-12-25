@@ -2,9 +2,9 @@
 
 ⭐ 171 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tilework-tech/nori-skillsets) · [官网](https://www.npmjs.com/package/nori-skillsets) · 组织维护
 
-**面向编码 agent 的技能集安装与切换管理 CLI**
+**给 coding-agent 用户集中管理并分发 agent 技能集合的工具**
 
-Nori Skillsets Client 是一个 npm 安装的全局 CLI，连接 noriskillsets.dev 注册表，下载并管理经过审核的 agent Skillset（技能、AGENTS.md/CLAUDE.md、子代理、斜杠命令、MCP 服务器配置）。核心机制是将同一 Skillset 翻译为各 agent 期望的磁盘格式并写入对应目录，支持一次面向多个 agent（Claude Code、Cursor、Codex、Gemini CLI 等 12 种）切换配置而不丢失原配置；提供跨 agent 内联标记语法与团队私有注册表。要求 Node.js 22+、Mac/Linux 及至少一个受支持的 agent CLI。
+将 coding-agent 的技能、子代理与指令集中存放在一个 Git 仓库，通过 sks CLI 一条命令编译写入 Claude Code、Codex、Cursor 等多个 agent 的各自配置目录。layer 命令拉取指定 skillset 最新发布并写入各 agent 目录，status 查看已应用内容，unlayer 仅移除本工具写入的部分；init 可将项目既有 agent 配置捕获为 skillset。依赖 Git 与 Node 20.10+，提供 shell 脚本与 npm 全局两种安装方式，采用 Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Nori Skillsets Client 是一个 npm 安装的全局 CLI，连接 noriskillsets.d
 
 ## 能力要点
 
-- 从 noriskillsets.dev 注册表下载经审核的 Skillset 与单个 Skill
-- 同一 Skillset 翻译为 12 种编码 agent 各自的磁盘格式
-- 多 Skillset 库存管理与无损切换（~/.nori/profiles）
-- 跨 agent 内联条件标记语法（{{claude-code …}}{{codex …}}）
+- 一个 Git 仓库集中管理技能、子代理与指令，一条命令分发到多个 agent
+- layer/unlayer/status 命令实现应用、查看与按写入记录精确移除
+- 支持 Claude Code、Codex、Cursor、Gemini CLI、GitHub Copilot 等多种 agent
+- init 可将项目已有的 agent 配置捕获为 skillset
 
 ## 适用场景
 
-- 在多个编码 agent 之间共享并同步同一套行为配置
-- 按项目切换不同的 agent 技能集与工作流
-- 团队通过私有注册表统一分发内部配置
+- 团队把共享的 agent 技能和指令集中在一个仓库统一分发
+- 在多个 coding-agent 之间同步同一套技能配置
+- 从零整理或接管项目中已有的 agent 配置
 
 ## 场景标签
 
- · 领域:AI 开发者工具/agent 配置管理
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: **CLI Client for installing and managing Nori Skillsets**
-> L12: The client supports a wide range of coding agents (Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot, OpenCode
-> L69: 2. Translates the skillset into the format each agent expects and writes it to the corresponding agent directory
+> L3: Keep your coding-agent skills, subagents, and instructions in one Git repository, and compile
+> L4: them into Claude Code, Codex, Antigtavity, Cursor, and many other agents with one command.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `23b4822382b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5fe27a883a0d` · [字段定义](../../DATASET.md)*

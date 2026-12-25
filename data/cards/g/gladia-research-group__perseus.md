@@ -2,9 +2,9 @@
 
 ⭐ 44 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
-**面向研究者的全同态加密 Transformer 推理框架（GPU）**
+**在 GPU 上运行全同态加密 Transformer 推理的全栈框架**
 
-Perseus 是一个在 GPU 上运行全同态加密（FHE）模型推理的全栈系统：Python 中定义模型、打包方式、非线性近似与 bootstrap 放置，编译为程序后由 Rust + CUDA 的 CKKS 运行时重放。支持 Llama-3-8B、Gemma-2-2B、GPT-2、BERT、ViT、ResNet-20、Whisper 编码器等模型的加密推理，并提供文本生成图像（SANA-Sprint）的 flow matching 路径与 Python API。支持单 GPU 与多 GPU 拆分前向计算，密钥按 128 位安全等级估计。
+Perseus 在单个或多个 GPU 上以全同态加密（FHE）运行 transformer 推理，服务器对数据全程不可见明文。模型、打包方式、非线性近似与 bootstrap 位置以 Python 编写，编译为由 Rust + CUDA CKKS 运行时执行的程序。支持的模型包括 GPT-2、Llama-3-8B、Gemma-2-2B、BERT、ViT、ResNet、Whisper base.en 编码器及 SANA-Sprint 文生图（flow matching）。机制包括复杂槽位利用（Cachemir 打包）、感知打包的 bootstrap 放置、核内密钥再生、CKKS→TFHE→CKKS 查找表，以及基于格攻击估计的 128-bit 安全性核验。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Perseus 是一个在 GPU 上运行全同态加密（FHE）模型推理的全栈�
 
 ## 能力要点
 
-- 加密状态下运行 Llama-3-8B、GPT-2、BERT、ViT、Whisper、ResNet-20 等模型推理
-- 支持单 GPU 与双 GPU（PCIe）前向拆分及 1/2/4/8 GPU 扩展
-- CKKS→TFHE→CKKS 查找表实现精确符号/argmax 等非线性
-- 提供 Python API 定义模型并编译为 Rust + CUDA 运行时程序
+- 单/双 GPU 全同态加密端到端推理（Llama-3-8B 128-token prefill 双 GPU 29.0s）
+- 复杂槽 Cachemir 打包与 packing/magnitude 感知 bootstrap 放置（GPT-2 每 token 416 次 bootstrap）
+- CKKS→TFHE→CKKS 可编程 bootstrap 查找表（ReLU sign、argmax、阈值）
+- 支持文本生成、图像/句子分类、语音识别与文生图等多类模型
 
 ## 适用场景
 
-- 在服务器不接触明文数据的前提下运行模型推理
-- 复现 FHE 模型推理的基准实验结果
-- 研究加密推理中的打包与 bootstrap 放置策略
+- 云端加密推理：服务器不可见用户数据的语言模型推理
+- 加密图像分类与句子分类（BERT/ViT/ResNet）
+- 加密语音转文本（Whisper base.en）
+- 加密文本生成图像（SANA-Sprint flow matching）
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`图像生成` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L32: Perseus runs transformers under fully homomorphic encryption on a single GPU, so the server computes
-> L34: placement are plain Python; each block is compiled into a program that a Rust + CUDA CKKS runtime
-> L43: - **Python models, compiled.** GPT-2, Llama-3, BERT, ViT, ResNet-20 on CIFAR-10 and SANA-Sprint (with its
+> L33: Perseus runs transformers under fully homomorphic encryption on a single GPU, so the server computes
+> L44: - **Python models, compiled.** GPT-2, Llama-3, BERT, ViT, ResNet-18 on ImageNet, ResNet-20 on CIFAR-10 and
+> L65: One NVIDIA RTX PRO 6000, 128-bit security. Prior results on their own hardware, or replicated on
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4bb84a53eb24` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `242821ea7625` · [字段定义](../../DATASET.md)*

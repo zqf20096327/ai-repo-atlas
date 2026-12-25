@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · 推送 2026-12-23 · [GitHub](https://github.com/yuxiaopeng/hacker-news-summarizer) · [官网](https://yuxiaopeng.com/hacker-news-summarizer/) · 个人维护 · 中文 README
 
-**每日用 Gemini 汇总翻译 Hacker News 热文摘要的中文读者内容站**
+**为中文读者每日总结 Hacker News Top 100 文章**
 
-以 GitHub 仓库形式每日自动更新 Hacker News 热门文章的中文摘要：README 页面展示当日 Top 10，并提供 Top 100 入口与按日期组织的历史记录（可见至 498 期）。每条条目包含原文标题、原文链接与中文摘要正文。据仓库描述，摘要与翻译由 Google Gemini API 生成并通过定时任务每日自动更新；README 中未包含安装或部署说明。
+该仓库以 Markdown 页面形式每日自动发布 Hacker News 热门文章的中文摘要：首页展示当日 Top 10，另有 Top 100 汇总，每条包含原文标题、原文链接与生成式中文摘要，并维护自 2025 年 7 月以来的 500 余期历史记录按日期归档。摘要由 Google Gemini API 生成并每日自动更新。README 未包含安装、部署或本地运行说明，页面本身即最终交付物。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每日自动更新的 Hacker News Top 10/Top 100 中文摘要
-- 每条含原文标题、原文链接与中文摘要
-- 按日期索引的历史记录（可见至 498 期）
-- 摘要与翻译由 Google Gemini API 生成
+- 每日自动更新 Hacker News Top 10/Top 100 中文摘要
+- 每条摘要附原文标题与原文链接
+- 维护 500 余期按日期归档的历史记录
 
 ## 适用场景
 
-- 中文读者快速了解 Hacker News 当日热门话题
-- 按日期回看往期科技热点的中文摘要
-- 从摘要跳转阅读英文原文
+- 每日快速了解 Hacker News 热门技术文章的中文概要
+- 按日期回溯查看往期热门文章摘要
+- 从摘要中的原文链接跳转阅读完整文章
 
 ## 场景标签
 
-`AI 写作` `工作流自动化` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L1: # Hacker News 每日摘要
 > L3: 这是 Top 10 的每日摘要，更多请点击 Top 100
-> L5: *最后自动更新时间: 2026-12-22 22:07:21*
+> L90: ## 历史记录
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f21cc7c9d1eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fa52f28e88fd` · [字段定义](../../DATASET.md)*

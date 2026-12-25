@@ -2,9 +2,9 @@
 
 ⭐ 26 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
 
-**多智能体系统的确定性运行时：用 YAML 声明持久化 agent 编排**
+**为开发者运行自治多智能体系统的持久化状态机平台**
 
-以单个 Go 二进制发布的多智能体运行时平台：将工作建模为实体在用户声明的状态机中流转，由确定性引擎负责调度、隔离、计费、持久化与崩溃恢复，LLM 仅在受限会话中推理并产出事件，路由决策不由模型做出。条件表达式使用 CEL，事件全部持久化因而可重放、可审计、可分叉重跑；人工审批作为一等事件参与者。默认本地 SQLite，生产可选 Postgres，支持多种 LLM 后端。
+以单个 Go 二进制运行 LLM 智能体集群：工作建模为实体经由 YAML 声明的状态机流转，确定性引擎负责状态持久化、路由、隔离、成本计量与崩溃恢复，LLM 不决定控制流。事件全部落盘，运行可回放、可从任意历史点分叉重跑；人工审批作为一等事件参与流程。默认 SQLite 存储，Postgres 为生产可选项；安装无需 Go 工具链。限制：流程不能在运行时被 LLM 重接，live 通道发送需各 provider 凭证。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 声明式 YAML 状态机，路由由确定性代码而非 LLM 决定
-- 事件溯源：任意运行可逐轮重建、审计或从检查点恢复
-- 运行可从历史任意点分叉，用于反事实对比与迭代
-- 实体级 Docker 工作区实现文件系统与进程隔离
+- YAML 声明状态机 + CEL 条件的确定性路由，控制环不含 LLM
+- 事件溯源：全量持久化，支持逐轮回放、审计与任意点分叉重跑
+- 按实体隔离的 Docker 工作区，智能体间不共享上下文窗口
+- 单二进制分发，SQLite 默认、Postgres 生产可选
 
 ## 适用场景
 
-- 长时间运行、需崩溃恢复的批量 agent 工作流
-- 需要审计与重放能力的 agent 生产部署
-- 人工审批节点嵌入自动化流程
-- 多 agent 协作时隔离各自上下文与工作目录
+- 长时间运行的自治智能体工作流，需要崩溃后从检查点恢复
+- 需要完整审计与回放记录的多智能体业务流程
+- 人工审批嵌入流程的多智能体自动化
+- 以反事实方式重跑历史运行并对比不同策略结果
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L12: **The operating system for autonomous multi-agent systems.**
 > L14: Swarm runs fleets of LLM agents as a durable, stateful system. You declare it in YAML and a deterministic engine ru
-> L16: More than a simple orchestrator that decides which agent runs next, Swarm runs the system around it. Work is modele
 > L18: Single Go binary, local/dev SQLite by default with Postgres as a production opt-in. Multiple LLM backends ship toda
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `041ae358b119` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `16cbb19beeea` · [字段定义](../../DATASET.md)*

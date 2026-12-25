@@ -2,9 +2,9 @@
 
 ⭐ 34 · Scala · MIT · 推送 2026-12-24 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
 
-**给 JVM 开发者的 LLM 友好数据格式 TOON 的 Scala 实现库**
+**面向 JVM/Scala 的 TOON 格式库，压缩 LLM 提示 token**
 
-TOON（Token-Oriented Object Notation）的 Scala 实现库，提供 JSON 与 TOON 之间的编码/解码，格式采用 YAML 式缩进加类 CSV 表头以压缩 LLM 提示中的 token 数量（README 声称可节省 30-60%）。核心零依赖、纯函数式设计，支持 Scala 3 派生与 Java/Kotlin 调用，附 CLI（含 token 统计、分隔符优化、JSON 修复），面向在 JVM 技术栈中向 LLM 传递结构化数据的开发者。
+TOON（Token-Oriented Object Notation）的 Scala 实现：一种缩进+表头式的紧凑数据格式，与 JSON 双向兼容，用于降低 LLM 提示中的 token 消耗（README 声称节省 30-60%）。提供纯函数式核心库（Scala 3/2.13，含 Java/Kotlin API）、sbt/Maven/Gradle/Mill/scala-cli 安装方式与 CLI（编码/解码、token 统计、分隔符优化）。目标 TOON v3.3 规范，核心零依赖，含 Strict/Lenient 两种解析模式与流式 visitor。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TOON（Token-Oriented Object Notation）的 Scala 实现库，提供 JSON 与 TO
 
 ## 能力要点
 
-- JSON↔TOON 编解码，兼容 toon-format v3.3 规范
-- Scala 3 Encoder/Decoder 派生，并提供 Java API（JToon4s）
-- CLI 支持 --stats token 计数与 --optimize 分隔符优化
-- 流式 visitor 遍历与 LLM 输出 JSON 修复
+- JSON 与 TOON 双向编解码，保持完全 JSON 兼容
+- CLI 提供 --stats token 统计与 --optimize 分隔符优化（基于 jtokkit）
+- Scala 3 case class 派生 Encoder/Decoder，含 JToon4s Java API
+- Strict/Lenient 严格度模式与流式 visitor 处理大规模表格数据
 
 ## 适用场景
 
-- 把结构化数据压缩后放进 LLM 提示以降低 token 成本
-- 校验 LLM 返回的 TOON 数据（行数/表头核对）
-- 在 Spark/流式场景下批量转换大表数据为 TOON
+- 在发给 LLM 的提示中用 TOON 载荷替代 JSON 以减少 token
+- 解码并校验 LLM 返回的 TOON 数据（表头行数校验）
+- 在 JVM 项目中序列化/反序列化结构化数据
+- CI/CD 中度量 token 节省效果
 
 ## 场景标签
 
@@ -40,7 +41,6 @@ TOON（Token-Oriented Object Notation）的 Scala 实现库，提供 JSON 与 TO
 > L11: `toon4s` is the idiomatic Scala implementation
 > L12: of Token-Oriented Object Notation (TOON),
 > L13: a compact, LLM-friendly data format that blends YAML-style indentation with CSV-like tabular efficiency.
-> L14: **Save 30-60% on LLM token costs** while maintaining full JSON compatibility.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4c68c05eb840` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c1e31b5880e3` · [字段定义](../../DATASET.md)*

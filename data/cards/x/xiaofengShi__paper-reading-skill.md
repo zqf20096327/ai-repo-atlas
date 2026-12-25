@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
-**给 AI agent 用的论文精读技能：产出单文件 HTML 讲解图谱**
+**面向研究者的 agent 论文精读技能：生成可溯源的单文件 HTML 讲解**
 
-一个安装到 Codex/Claude Code 等 agent 的论文阅读技能：对指定 arXiv 论文生成 Brief（聚焦讲解）或 Deep（全文技术重建）两种深度的离线 HTML，覆盖问题、机制、公式、图表与实验证据，并附 Markdown 审计源文件。方法上采用三遍阅读、概念图与来源忠实性校验三项检查。技能本身免费且无需单独 API key，使用 agent 已有的模型访问与计费。已有 86 篇已发布阅读画廊。
+一个供 Codex 等 agent 加载的论文阅读技能，提供 Brief/Deep 两种模式：Brief 输出问题、方法路径、关键机制与证据的聚焦讲解，Deep 做逐节技术重建（推导、实验与附录）。交付物为一个离线可读的 HTML 与 Markdown 审计源，图示、公式与证据须对照原文核验。方法上组合 Keshav 三遍读法、概念图方法与图表忠实性检查。安装依赖 Node.js 20+，免费且不需要单独 API key，但模型访问费用按所用 agent 计。
 
 ## 筛选速览
 
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - Brief/Deep 两种阅读模式，均输出离线 HTML 与 Markdown 审计源
-- 三重检查机制：三遍阅读法、概念图方法、图与公式对源文的忠实性校验
-- 通过 npx skills add 一条命令安装，npm ci 与 doctor 检查环境
-- 包含 86 篇已发布阅读的画廊与重建验证记录
+- 三重检查法：三遍读法起草/跟进/重建、概念图关系标注、图表与原文忠实性核对
+- 含 87 篇已发布精读的画廊，覆盖 ResNet、LoRA、DPO 等论文
+- 通过 npx skills add 安装，免费且无需单独 API key
 
 ## 适用场景
 
-- 让 agent 帮我精读一篇 arXiv 论文并生成可离线查阅的讲解
-- 为有领域基础但初次接触某论文的研究者提供机制级解读
-- 需要每条解释都能回溯到论文原文出处时做证据核查
+- 让 agent 生成一篇 arXiv 论文的可核对讲解页面
+- 按指定背景调整先修桥接，为自己精读新领域论文
+- 对方法与附录做逐节技术重建与推导复现
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L2:  Read it. Trace it. Explain it. Choose Brief Reading for a focused explanation or Deep Reading for full technical re
-> L12: npx --yes skills add xiaofengShi/paper-reading-skill --skill paper-reading --agent codex --copy --yes
 > L26: Expect `paper-readings/lora/reading.html` and its Markdown audit source after the agent completes the reading. The 
+> L85: 1. **Can we reconstruct the paper before explaining it** Keshav's three-pass approach moves from an overview to the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e3db53a72ac8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `577087ff938e` · [字段定义](../../DATASET.md)*

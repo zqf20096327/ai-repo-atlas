@@ -1,10 +1,10 @@
 # edujbarrios/trainlens
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护 · 中文 README
+⭐ 58 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/edujbarrios/trainlens) · 个人维护
 
-**为 ML 训练者从 notebook 与保存的运行中生成确定性诊断证据与报告**
+**本地分析 ML 训练过程的诊断与报告库**
 
-TrainLens 是 Python/Jupyter 库：读取 notebook 变量或便携 run JSON 中的指标历史，本地归一化指标、区分训练/验证/测试集，生成确定性发现、训练曲线图与报告，无需跟踪服务器。三种使用模式：本地确定性分析（无需 API key）、Agent Mode（为 Codex/Claude/Cursor 等外部 agent 准备带 ID 的证据并核验引用）、可选的直接 LLM 报告（通过 OpenAI 兼容端点）。提供 CLI 比较 run 并按阈值检查回归。它不训练模型、不做 AutoML，PyTorch 等训练框架需自装。
+TrainLens 读取训练历史、notebook 状态与已保存的运行记录，在本地输出确定性诊断、曲线图与证据报告，无需追踪服务器或 API key。可诊断收敛性、泛化、不稳定与非有限值观测，支持实时监控回调、运行对比与校验点选择（trainlens compare/check 命令行），可导出 Markdown/PDF。能读取 Keras、Hugging Face Trainer、Lightning 与 PyTorch 的指标，但不安装这些框架也不代为训练模型。Agent Mode 与直连 LLM 报告为可选功能。Python 3.11–3.14，Apache-2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ TrainLens 是 Python/Jupyter 库：读取 notebook 变量或便携 run JSON 中�
 
 ## 能力要点
 
-- 本地确定性分析与绘图，无需 API key 与跟踪服务器
-- Agent Mode 为外部 agent 提供带 ID 证据并核验引用是否存在
-- 可选直接 LLM 报告：OpenAI 兼容端点，支持本地 Ollama/vLLM/llama.cpp
-- CLI 比较 run JSON 并按阈值检查回归
+- 本地确定性诊断，无需追踪服务器或 API key
+- 读取 Keras/Hugging Face Trainer/Lightning/PyTorch 训练指标
+- CLI 对比运行并按指标阈值校验（compare/check）
+- 可选 LLM 报告支持本地服务器与 OpenAI 兼容 API
 
 ## 适用场景
 
-- 训练后在 notebook 中直接分析指标曲线与异常
-- 让编码/研究 agent 基于带 ID 证据解读训练过程
-- 比较两次实验并检查指标是否回退
-- 通过本地或托管 LLM 生成训练报告
+- 诊断训练中出现的收敛或不稳定问题
+- 对比基线与候选实验运行并选择校验点
+- 在 Jupyter 中实时监控训练并导出报告
+- 向 AI agent 提供训练证据供其分析
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`MLOps` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L47: 2. **Analyze locally:** normalize metrics, distinguish training/validation/test, and generate deterministic finding
-> L60: TrainLens prepares evidence with IDs for an external agent (such as Codex, Claude, or Cursor). The agent proposes a
+> L5: TrainLens analyzes training histories, notebook state, and saved runs. It
+> L39: - **Monitor live:** use callbacks, structured alerts and bounded monitoring windows.
+> L31: Keras histories, Hugging Face Trainer logs, Lightning and PyTorch metrics.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d997b0b9c25a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `de0a207921b8` · [字段定义](../../DATASET.md)*

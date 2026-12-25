@@ -2,15 +2,15 @@
 
 ⭐ 34 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
 
-**assistant-ui 框架的 Agent 技能包：指导构建 AI 聊天界面**
+**教编码 Agent 用 assistant-ui 构建 AI 聊天界面的技能包**
 
-面向使用 assistant-ui 框架开发者的 agent 技能集合：通过 npx skills add 安装后，在 Claude Code 中以 / 前缀调用 17 个技能（如 /setup 脚手架、/elements 组件目录、/runtime 运行时适配、/tools 工具与 MCP、/observability 后端追踪等），覆盖从项目搭建到迁移升级的开发环节。维护侧提供校验脚本，检查代码块中的 import 是否为真实导出、相对链接是否可解析，并拒绝已废弃写法。MIT 许可。
+assistant-ui 官方提供的 Agent 技能集，供 Claude Code、Codex、Cursor 等编码 Agent 读取后构建 AI 聊天界面。按主题拆分为 22 个 SKILL.md 技能，覆盖运行时选择、后端接入、组件目录、工具调用与 MCP、流式协议、可观测性、多框架（Vue/Solid/Svelte/React Native/Ink）等；通过 npx skills add 安装，Agent 依描述自动加载或按名称调用。附校验脚本对代码块做编译与解析检查。面向 assistant-ui 0.16 版本线。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 17 个技能覆盖架构、脚手架、组件、运行时、MCP、可观测性等主题
-- npx 一条命令安装，Claude Code 中以 / 技能名调用
-- 维护脚本校验代码块 import 与链接、拒绝废弃约定
+- 22 个 SKILL.md 技能，覆盖后端接入、组件、MCP、流式、可观测性等主题
+- npx skills add 安装，支持 --skill 单独安装
+- npx assistant-ui agent 可启动 Claude Code 并加载技能
+- 校验脚本编译 ts/tsx/vue/svelte 代码块并拒绝已废弃 API
 
 ## 适用场景
 
-- 在 Claude Code 里快速生成 assistant-ui 项目脚手架与组件
-- 开发聊天界面时查询运行时适配器、工具 UI 与 MCP 用法
-- 升级 assistant-ui 与 AI SDK 版本、运行 codemods 迁移
+- 用编码 Agent 快速搭建基于 assistant-ui 的聊天界面
+- 为已有应用添加聊天侧边栏等 AI 交互功能
+- 维护 assistant-ui 技能文档并校验代码示例
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: Agent skills for building AI chat interfaces with assistant-ui.
-> L35: After installation, type `/` followed by the skill name in Claude Code, for example `/setup` to scaffold a project 
+> L3: Agent skills that teach Claude Code, Codex, Cursor, and other coding agents to build AI chat interfaces with assista
+> L25: |`/assistant-ui`|Overview: how the parts fit together, choosing a runtime and packages, and which skill to use|
+> L26: |`/setup`|Installing with the CLI and connecting a backend: AI SDK, LangGraph, LangChain, Google ADK, A2A, AG-UI, E
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `eb9a8ab29b34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `981fbacdc52d` · [字段定义](../../DATASET.md)*

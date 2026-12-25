@@ -2,9 +2,9 @@
 
 ⭐ 29 · Zig · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
 
-**面向 Apple Silicon 的纯 Zig + Metal 4 LLM 推理引擎**
+**面向 Apple Silicon 的纯 Zig+Metal 本地 LLM 推理引擎**
 
-用纯 Zig 与 Metal 4 编写的本地推理引擎，面向 macOS 26.0+ Apple Silicon，支持 HINT8-PC 8-bit 量化、M5 NAX W8A8 执行、连续批量解码与多种推测解码（DFlash-2、SuffixDecoding、MTP-1）。提供 refract serve 的 OpenAI 兼容 HTTP/SSE 服务与 refract chat CLI，支持多模态 image_url 输入、工具调用解析与 Prometheus 指标。通过 Homebrew 安装预编译二进制，也可从源码构建；README 明示为实验性预发布版本，接口与检查点格式在 1.0 前可能变更。
+纯 Zig + Metal 4 实现的推理引擎，面向 macOS 26+ Apple Silicon（在 M5 Max 上验证），支持 HINT8-PC 纯 8 位量化与 M5 NAX int8 执行，可运行 Muse-Glimmer-30B、Qwen4-35B-A3B MoE、Qwen3.8-27B 等模型架构，含视觉塔与 1M/256K 上下文。内置 DFlash-2/MTP 投机解码、连续批处理、KV 量化，提供 OpenAI 兼容 HTTP/SSE 服务（refract serve）与聊天 CLI。运行时仅依赖 Apple 原生框架，需 Zig 0.17.1 与 Xcode Metal 工具链编译；权重不打包，预转换检查点发布于 Hugging Face。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 纯 Zig + Metal 4 实现，运行时仅依赖 Apple 原生框架（无 Python/MLX/PyTorch/llama.cpp）
-- HINT8-PC 8-bit 量化与 Apple M5 NAX W8A8 原生执行
-- OpenAI 兼容 HTTP/SSE 服务、流式 <think> 分离、工具调用解析与 Prometheus /metrics
-- 内嵌推测解码级联（DFlash-2 + SuffixDecoding + MTP-1）与连续批量解码
+- 纯 Zig + Metal 4，零 Python/PyTorch/MLX/llama.cpp 运行时依赖
+- HINT8-PC 纯 8 位量化，经 M5 NAX W8A8 int8 原生执行
+- 内置 DFlash-2 + SuffixDecoding 与 MTP-N 投机解码、连续批处理
+- 提供 OpenAI 兼容 HTTP/SSE 服务、工具调用解析、Prometheus 指标
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 上本地运行转换后的 HINT8 检查点模型
-- 通过本地 OpenAI 兼容 API 接入自己的应用
-- 带视觉塔的模型处理 image_url 多模态输入
-- 在 48–64 GiB 统一内存机型上做多并发批量推理
+- 在 Apple Silicon Mac 本地运行量化 LLM 并生成模型输出
+- 部署本地 OpenAI 兼容推理服务
+- 研究 PHOTON 层级架构、投机解码与 KV 量化
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: Hardware-native **Zig + Metal 4** inference and hierarchical autoregressive engine for **Apple Silicon** (`macOS 26.
 > L19: > Refract is an **experimental research inference engine** under active development and is **not production-ready**
-> L35: - **Pure-Zig OpenAI Serving & Chat (`refract serve` + `refract chat`):** Native HTTP/1.1 + SSE server (`127.0.0.1:8
+> L29: - **Runtime Dependencies:** Native Apple frameworks only (`Metal`, `Foundation`, `ImageIO`, `CoreGraphics`, `CoreFo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `30eee841fbcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a7a6c36c3aec` · [字段定义](../../DATASET.md)*

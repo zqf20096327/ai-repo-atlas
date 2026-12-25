@@ -2,9 +2,9 @@
 
 ⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kmkarakaya/ragstation) · 个人维护
 
-**自托管多租户 RAG 后端：文档检索与有据回答服务**
+**自托管多租户 RAG 服务器：为自有文档提供检索与有据回答**
 
-自托管的 LLM 无关检索服务：上传 TXT/PDF/DOCX 等多格式文档或以只读方式读取本地文件夹，建立多集合索引，内置 EmbeddingGemma 嵌入（CPU 运行）、混合检索、可选重排序与 OCR，通过 REST API 或 MCP 向应用与 AI 助手返回带出处的相关段落；可选接入任意 OpenAI 兼容 chat API 生成有据回答（聊天模型不随产品捆绑）。内置 Web 管理面板、用户角色、访问密钥与审计日志，面向企业、开发者与个人用户。
+以 Docker 部署的自托管检索服务：上传或挂载文档（TXT/PDF/DOCX/PPTX/EPUB/OCR 图片扫描等），按集合建索引，多集合各自持有嵌入模型与设置；提供混合检索、重排序、元数据过滤与来源定位，可选接入任意 OpenAI 兼容聊天 API 生成有据回答。内置 EmbeddingGemma 可在 CPU 上运行，支持 REST API、MCP 接入、Web 管理面板、用户角色与审计日志，向量库可选 Chroma/PostgreSQL/Qdrant/Weaviate/OpenSearch。面向需要在自己的服务器上检索自有文档的企业、开发者与个人。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 EmbeddingGemma 嵌入与可选多语言重排序，进程内 CPU 推理
-- 支持 Chroma/PostgreSQL/Qdrant/Weaviate/OpenSearch 五种向量库
-- 通过 MCP 协议供 Claude Code、Cursor 等 AI 助手检索文档
-- Web 管理面板：集合管理、索引任务、用户角色与审计日志
+- 多集合管理，每集合独立嵌入模型与索引，检索互不越界
+- 混合检索（关键词+语义）、可选重排序与元数据过滤
+- 内置 EmbeddingGemma 在 CPU 上运行，嵌入无需额外配置
+- REST API、MCP 工具与每集合只读访问键供应用/助手调用
 
 ## 适用场景
 
-- 在企业自己服务器上对手册、政策、产品文档做搜索与问答
-- 为聊天机器人或客服组件搭建文档检索后端
-- 个人在本地检索自己的文档库
-- 把文档接入 AI 助手/agent 作为检索工具
+- 在自有服务器上为手册、政策、产品文档建立检索与问答
+- 为聊天机器人或客服组件提供基于文档的检索后端
+- 把本地文档库接入 AI 助手或 agent（通过 MCP）
+- 个人在自己的电脑上检索文档库
 
 ## 场景标签
 
-`RAG` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L1: RAGStation: a self-hosted, LLM-agnostic RAG server with easy multi-collection management and a web admin panel
 > L5: An LLM-agnostic retrieval server that finds the evidence in your documents. Run it on your own computer or server an
-> L33: - **Search from AI assistants (MCP).** Assistants that speak the Model Context Protocol — Claude Code, Cursor, VS C
+> L14: RAGStation features: multi-collection management, per-collection embedding models, web admin panel, built-in or ext
+> L53: - **A documented API.** REST with an OpenAPI description, step-by-step HTTP examples and a guide for building apps 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `24d083d08618` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `363a45742682` · [字段定义](../../DATASET.md)*

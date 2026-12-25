@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
 
-**为 AI agent 提供毫秒级复用的 microVM 沙箱基础设施**
+**为 AI agent 提供毫秒级复用 microVM 沙箱的基础设施**
 
-以计算与磁盘解耦的 tinyVM 架构构建的 agent 沙箱运行时：定制精简 guest kernel 无内置 rootfs，通过 virtio-fs 按需挂载 SandFS 根目录，pip/apt 安装可跨轮次保留；空闲后异步换出并清除状态。Agent 经 MCP 或 HTTP 接口使用沙箱，无需 SDK 与代码改动，支持多网关部署（etcd+DNS 路由）、Prometheus 监控与 Kubernetes 部署。要求 Linux 宿主机提供 KVM 与 vhost-vsock。采用 BSL 1.1 许可，2028-11-30 起转为 Apache-2.0，年营收超 10 亿美元的实体生产使用需授权。
+以计算与磁盘解耦的 tinyVM 架构提供 AI agent 沙箱：纯计算 VM 无内置 rootfs，agent 的 SandFS 根目录按需经 virtio-fs 挂载（冷约 2.3ms、热约 0.96ms），闲置后异步换出并清理状态，单个 tinyVM 每秒可复用至 183 次。Agent 通过 HTTPS 与 MCP 接口访问沙箱（12 个 MCP 工具），自带 4 层隔离、不可伪造的流量标识与第三方 egress 策略执行。宿主需 Linux KVM（内核 ≥5.10），提供预编译 release 与源码构建两条路径。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- tinyVM 复用基准：单实例每秒复用至多 183 次，冷启动约 2.3 ms、温启动约 0.96 ms
-- SandFS 动态换入换出，文件与 pip/apt 安装跨轮次持久
-- 提供 MCP（12 个工具）与 HTTP 两类接口，agent 无需 SDK
-- 4 层隔离：定制 guest kernel、PID 1 warden、sandvmm 与宿主防御
+- 计算-磁盘解耦 tinyVM：无 boot、无镜像拉取，冷启动约 2.3ms
+- SandFS 异步换出实现毫秒级 VM 复用与状态清理
+- 提供 MCP（POST /mcp，12 工具）与 HTTPS 两种接入接口
+- 自研加固 guest kernel、PID 1 warden、sandvmm 等 4 层隔离
 
 ## 适用场景
 
 - 为 AI agent 的工具调用提供低延迟隔离执行沙箱
-- 降低按 agent 分配 microVM 的沙箱运行成本
-- serverless 场景下的毫秒级沙箱复用
-- 需要 egress 凭证与网络策略管控的 agent 环境
+- 用 Claude Code 等工具型 agent 接入命令执行与文件操作
+- 以 Kubernetes 或单机 systemd 方式部署沙箱服务
+- 需要持久化 pip/apt 安装结果的 agent 运行环境
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 沙箱
+ · 领域:AI 基础设施/agent 运行环境
 
 ## 证据(README 行号)
 
-> L44: Agents can use Sandswap sandboxes through the HTTPS and MCP interfaces.
-> L80: MCP (`POST /mcp`, 12 tools) ·
+> L46: Agents can use Sandswap sandboxes through the HTTPS and MCP interfaces.
+> L82: Agents themselves need no SDK and no code changes — point the tool backend
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b44f8c6abf50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `251c8ab79532` · [字段定义](../../DATASET.md)*

@@ -2,17 +2,17 @@
 
 ⭐ 63 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/joranemla/codex) · [官网](https://joranemla.github.io/codex/) · 个人维护
 
-**Codex 技能清单扫描打分与任务 harness 模板生成 CLI**
+**面向开发者的嵌入式分析型数据库，提供进程内 SQL 查询**
 
-面向 OpenAI Codex 编码 agent 的配套 CLI 工具：从打包的 CSV 构建技能清单并打分排序，生成任务 harness 模板，支持导出 JSON；无需 API key，本地通过 git clone 源码安装后以 `python -m codex scan` 运行，README 声明仅供教育用途。
+README 主体为 DuckDB 的说明页：定位为进程内高性能分析数据库，采用列式向量化执行引擎，无需独立服务器，支持完整 SQL 并可读取 Parquet/CSV/JSON，单文件存储且零配置。文档以关键词、快速开始、FAQ 和许可等模板化段落组织，给出 git clone 源码获取步骤与 python -m duckdb 入口说明，采用 MIT 许可。README 内容与仓库主题标签中的 codex 技能描述不一致，可见部分未出现 AI 相关功能说明。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 技能清单构建与打分（bundled CSV 数据源）
-- 任务 harness 模板生成器
-- 导出 JSON
-- 无需 API key 即可运行
+- 列式向量化执行引擎
+- 进程内运行，无需独立服务器
+- 完整 SQL，支持 Parquet/CSV/JSON 读取
+- 单文件数据库，零配置
 
 ## 适用场景
 
-- 盘点本地 Codex 技能并查看打分排行
-- 为任务生成 harness 模板
-- 导出 JSON 格式的技能清单数据
+- 在本地进程内对 Parquet/CSV/JSON 数据执行 SQL 分析
+- 搭建无需运维的嵌入式单文件数据库
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:数据库/数据分析
 
 ## 证据(README 行号)
 
-> L9:  Codex toolkit: inspect Codex skills, build a task harness and track skill inventory from a bundled CSV.
-> L38: **What is Codex?** — OpenAI's coding agent; this CLI inventories skills and harness configs.
+> L13: High-performance in-process analytical database
+> L16: - Runs inside your process — no server to manage
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `2f651e536081` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `0a5ec8157162` · [字段定义](../../DATASET.md)*

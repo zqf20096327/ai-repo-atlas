@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/luangrezende/neural-network-circuit-game) · [官网](https://github.com/luangrezende/neural-network-circuit-game/releases) · 个人维护
 
-**用四种进化算法观览 80 辆车学会开赛道的教学模拟**
+**用 NumPy 神经网络模拟 80 辆车学习跑赛道的可视化游戏**
 
-纯 Python+NumPy（约 2,600 行，不用深度学习框架）实现的驾驶学习模拟：每辆车是 8-14-2 固定结构的小神经网络，读取 7 个距离传感器，无反向传播，权重只靠复制/混合/加噪声更新。运行中可按 1-4 键切换随机搜索、爬山、遗传算法、进化策略四种算法并对比效果，内置 Interlagos 赛道与自绘赛道编辑器，benchmark.py 可无窗口复现基准结果。定位为可阅读观看的业余项目，作者明言实际项目应使用 NEAT-Python 或 ML-Agents。
+以 Python + NumPy 编写的驾驶进化模拟器（约 2,700 行，无深度学习框架）：80 辆车各自携带独立神经网络，用 7 个传感器读取赛道距离，网络输出转向与油门；每代结束后由所选算法根据得分生成下一代种群。内置 Interlagos 赛道，也可自绘赛道，支持运行中切换随机搜索、爬山法、遗传算法、进化策略四种算法，并回放实验。提供 Windows 可执行文件与源码运行两种方式。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 运行中按 1-4 键切换四种学习算法，共享赛道与评分
-- 固定 8-14-2 神经网络、156 个权重，无反向传播
-- 提供无窗口 benchmark.py 与多种子基准数据表
-- track_editor.py 自绘赛道并保存为 JSON
+- 同一赛道下对比四种学习算法（随机搜索/爬山/遗传算法/进化策略）
+- 每辆车独立神经网络，7 传感器输入控制转向与油门
+- 自绘赛道编辑器与同 seed 实验回放
+- 仅依赖 Python/NumPy，无深度学习框架
 
 ## 适用场景
 
-- 直观观看不同进化/搜索算法如何逐代改进驾驶行为
-- 教学演示无反向传播的权重更新机制
-- 复现基准对比四种算法在同一赛道的表现
-- 自绘赛道测试学习算法泛化
+- 直观观察不同进化算法在同一任务上的学习过程
+- 自绘赛道测试算法在新弯道上的泛化表现
+- 相同 seed 下复现实验并对比结果
 
 ## 场景标签
 
- · 领域:机器学习教育/模拟
+ · 领域:机器学习/教学演示
 
 ## 证据(README 行号)
 
-> L5: Watch 80 cars learn to drive Interlagos, or a track you draw, and switch between four learning algorithms while it
-> L28: Every car is a small neural network reading seven distance sensors. The whole population drives at once; when the
+> L11: - Compare random search, hill climbing, a genetic algorithm and an evolution strategy on the same track.
+> L34: Each car has its own neural network. Seven sensors measure the distance to the edge of the track. The network choos
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `b7da476b64ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7f954308a043` · [字段定义](../../DATASET.md)*

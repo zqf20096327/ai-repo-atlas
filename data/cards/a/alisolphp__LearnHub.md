@@ -2,9 +2,9 @@
 
 ⭐ 54 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/alisolphp/LearnHub) · [官网](https://LearnHubAI.github.io) · 个人维护
 
-**250+ 篇技术摘要库，配合 AI 聊天机器人教学、刷卡与测验**
+**给学习者提供 250+ 技术摘要并用 AI 流程教学、测验**
 
-由个人维护的技术学习摘要仓库，收录 250+ 篇针对课程、YouTube 视频、书籍与模拟面试的总结，覆盖系统设计面试、算法、数据库、云与 DevOps 等主题，多数条目提供最多 17 种自然语言版本。README 提供预置的 AI 按钮（思维导图、闪卡、类比、进阶教学、Ask AI）和一键生成学习计划的链接，配合用户的 AI 聊天机器人进行追问、翻译与面试演练。摘要为个人笔记，非官方材料、未经原作者背书，不接受摘要本身的众包编辑。
+LearnHub 是一个技术摘要内容库，收录课程、YouTube 视频、书籍与模拟面试的浓缩笔记，覆盖系统设计、后端、数据库、测试等主题，条目以多语言 markdown 组织。仓库为核心内容提供 AI 工作流入口：每条摘要顶部带 teach/flashcards/quiz/思维导图等 AI 按钮，可让用户自选的聊天机器人深入讲解、生成卡片与测验、翻译成指定自然语言或编程语言。摘要为个人笔记，非官方材料，未获原作者背书；摘要本身不开放众包编辑。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 250+ 篇摘要覆盖课程、YouTube、书籍与模拟面试
-- 每条摘要提供最多 17 种语言的 AI 按钮（teach/flashcards/quiz 等）
-- 一键生成个性化学习计划的 AI 入口
-- 配合任意 AI 聊天机器人追问、翻译与模拟面试
+- 250+ 技术摘要，覆盖课程、视频、书籍与模拟面试
+- 每条摘要内置 teach/flashcards/quiz/Ask AI 等 AI 按钮
+- 支持 17 种自然语言的快捷入口
+- README 提供配合 AI 助手使用的典型工作流与提示
 
 ## 适用场景
 
-- 面试前按主题快速复习系统设计题
-- 用母语通过闪卡和测验巩固课程要点
-- 让 AI 助手基于摘要生成学习计划
+- 面试前用摘要快速复习系统设计主题
+- 把 flashcards 摘要交给 AI 生成互动问答练习
+- 让聊天机器人按偏好的语言和编程语言讲解摘要
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L163: LearnHub is a curated collection of concise, high-signal summaries for courses, YouTube videos, books, and mock in
-> L173: ## 🧠 Using this repo with AI
-> L175: You can combine these summaries with an AI assistant to:
+> L9: ## AI-Augmented Learning Partner (250+ Summaries)
+> L169: LearnHub is a curated collection of concise, high-signal summaries for courses, YouTube videos, books, and mock in
+> L179: ## 🧠 Using this repo with AI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `c31671c0fb36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8b7cf155e6e4` · [字段定义](../../DATASET.md)*

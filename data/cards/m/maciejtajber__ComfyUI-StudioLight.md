@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/maciejtajber/ComfyUI-StudioLight) · [官网](https://metamaterial.dev) · 个人维护
 
-**ComfyUI 3D 摄影棚布光与一致性重打光节点**
+**ComfyUI 3D 布光节点：为图像做三点式影棚重打光**
 
-面向 ComfyUI 的自定义节点，用户在 3D 相机空间中摆放 Key/Fill/Rim 三盏灯（球坐标方位角/仰角/距离）、选择摄影级光效附件、按开尔文控制色温，对既有照片、成品渲染或生成草稿进行重打光。引擎先从源图估算法线、深度与本征反照率并复用，再经阴影 raymarching 输出直接重打光预览，可选 FLUX.1 模型做二次细化；支持叠加环境光或替换主体光两种合成契约。以 git clone 安装，附带 Create 与 Relight 两个工作流。
+作为 ComfyUI 自定义节点，在 3D 相机空间提供主光、补光、轮廓光三个可调光源，支持球坐标定位、摄影级光效器、2000K–10000K 黑体色温控制与阴影光线步进。工作流程为先做一次场景分析（法线/深度/反照率），之后调光预览无需重跑生成，最后可选 FLUX.1 精修。提供 FLUX.1 与 Krea 2 两套工作流文件；可选扩散精修模型需自行下载，Krea 2 需 ComfyUI ≥ v0.26.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3D C-Stand 坐标（方位角/仰角/距离）与三区瞄准指针控制三盏独立灯
-- 黑体开尔文 2000K–10000K 色温控制与摄影光效附件孔径建模
-- 阴影 raymarching 与 18% 灰球/镜面铬球实时探针、俯视雷达
-- Add Studio Light 与 Replace Subject Light 两种合成契约
+- 主/补/轮廓三灯的 3D 球坐标布光与 Kelvin 色温控制
+- 一次分析、多次调光的解耦流程与实时布光预览探针
+- Schema 1 合成契约：叠加影棚光或遮罩替换主体光
+- 附带 FLUX.1 与 Krea 2 Turbo/Raw 原生工作流文件
 
 ## 适用场景
 
-- 对同一张人像做多种布光方案而不改变人物与场景
-- 从照片重建反照率后替换主体光照
-- 在 ComfyUI 生成流程中用空间布光替代纯提示词描述光照
+- 不改脸和构图，只给生成的肖像换布光方案
+- 对已有照片或成品渲染图做影棚级补光
+- 对比同一张图在不同光位/色温下的效果
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8:  ComfyUI Custom Node
 > L26: Stop prompt gambling. StudioLight brings real, three-dimensional studio lighting control directly into ComfyUI.
-> L28: Instead of typing descriptive text and hoping the diffusion model understands your intent, you position physical li
+> L30: StudioLight is a multi-engine lighting system for ComfyUI. It ships dedicated native workflows for **FLUX.1 (includ
+> L87: 1. **Analyze Once:** StudioLight estimates surface orientation, relative depth, and intrinsic albedo from the sourc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `8c38ba4b19e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7afdc071346a` · [字段定义](../../DATASET.md)*

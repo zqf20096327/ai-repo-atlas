@@ -2,9 +2,9 @@
 
 ⭐ 45 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mims-harvard/Madrigal) · [官网](https://zitniklab.hms.harvard.edu/projects/Madrigal) · 组织维护
 
-**多模态模型，从临床前数据预测药物联用效果**
+**从临床前多模态数据预测药物组合结局的模型库**
 
-哈佛团队发布的开源深度学习模型：整合分子结构图、知识图谱、细胞活力与转录组学等多模态临床前数据，预测药物组合（药对）的临床结局与不良事件，输出预测分数及其在 DrugBank 全药对中的归一化排名。提供 conda/mamba 环境安装、预训练 checkpoint 推理 notebook、三阶段训练 SLURM 脚本及论文复现图表 notebook。数据与模型经 Harvard Dataverse 分发，预计算预测分数文件达 80 GB；代码 MIT 许可，第三方数据集各有许可条款。
+哈佛团队发布的开源模型库：以分子结构、知识图谱、细胞活力与转录组等临床前数据为输入，预测药物组合的结局（如药物相互作用），输出预测分数与在 DrugBank 全药物对中的归一化排名。环境通过 mamba/conda 创建并 pip 以可编辑模式安装；数据与 checkpoint 需从 Harvard Dataverse 下载，论文级排名查询依赖约 170 GB 磁盘的预计算分数。训练分三个阶段，提供 SLURM 脚本，单 GPU 约 1 小时完成一次 DrugBank 微调。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多模态（结构图/知识图谱/细胞活力/转录组学）药物联用效果预测
-- 三阶段训练：模态适配编码器、对比模态对齐、按结局微调
-- 提供发布 checkpoint 的推理 notebook 与论文全图表复现 notebook
+- 多模态输入：分子图、知识图谱、细胞活力与转录组
+- 五个 checkpoint 集成推理，预测分数含 DrugBank 全对排名
+- 三阶段训练流程，提供 SLURM 脚本与微调命令示例
 - 支持自定义数据集（binary/multiclass/multilabel 任务）
 
 ## 适用场景
 
-- 对指定药对查询预测分数与排名
-- 复现论文中药物联用安全性与疗效分析
-- 在自己的药物组合数据集上微调训练
-- 为临床试验联用方案做临床前风险预筛
+- 查询特定药物对的结局预测分数及其相对排名
+- 在 BeatAML、PDX 等自有队列上微调评估组合疗效
+- 复现论文各图表的分析与基准对比
 
 ## 场景标签
 
-`多模态` `微调` · 领域:感知与多模态
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Madrigal is an open-source model for predicting drug combination outcomes from multimodal preclinical data. This rep
-> L61: - generate_embeddings.ipynb: compute drug embeddings and predicted scores for a checkpoint, convert them to normali
+> L25: Building the environment takes about an hour (see the mamba installation guide if you do not have mamba yet). It ta
+> L98: Madrigal is trained in three stages. The scripts below are SLURM job scripts: edit the `#SBATCH` header and `base` 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `6ef33e64412f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dd458477ecd5` · [字段定义](../../DATASET.md)*

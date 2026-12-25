@@ -2,9 +2,9 @@
 
 ⭐ 92 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dynatrace-oss/dynatrace-ai-agent-instrumentation-examples) · [官网](https://www.dynatrace.com/solutions/ai-observability/) · 组织维护
 
-**给 AI Agent 加 Dynatrace 可观测性插桩的示例集**
+**面向开发者的 AI Agent 可观测性接入示例集**
 
-Dynatrace 官方维护的 AI Agent 插桩示例仓库：演示如何通过 OneAgent、OTel SDK 或 OTel Collector 将 agent 工作负载的遥测数据接入 Dynatrace，覆盖 agent 执行追踪、工具调用、token/成本统计与 LLM 评估（faithfulness、PII、bias 等）。按被监控对象组织示例：模型 provider SDK、agent 框架（LangGraph、CrewAI、LlamaIndex 等）以及零代码接入的 AI 编码 agent。面向开发 AI 应用的开发者、平台/DevOps 工程师。需要 Dynatrace 租户，各 demo 统一用 make install/run/request 接口运行。
+Dynatrace 开源的示例仓库，演示如何用 OpenTelemetry/OneAgent 为 AI Agent 工作负载接入可观测性，覆盖运行时监控、执行链路追踪、token 消耗与成本归因、内置 LLM 评估（faithfulness、PII、bias 等维度）以及 AI 编码 Agent 的零代码观测。按模型 SDK、Agent 框架、编码 Agent 三类提供多个 Python/TypeScript demo，统一以 make install/run/request 接口运行。运行需本地具备 uv、Docker 与 Dynatrace 租户。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Dynatrace 官方维护的 AI Agent 插桩示例仓库：演示如何通过 OneAg
 
 ## 能力要点
 
-- 覆盖模型 SDK、agent 框架、AI 编码 agent 三类监控示例
-- 支持 OneAgent、OTel SDK 与 OTel Collector 三条遥测通道
-- 内置 LLM 评估维度：faithfulness、PII 泄漏、bias、上下文相关性
-- AI 编码 agent 经内置 OTel 信号零代码接入
+- 按模型 SDK / Agent 框架 / AI 编码 Agent 三类组织 demo，列出 SDK 版本与接入方式
+- 支持经 OneAgent、OTel SDK 或 OTel Collector（含 Dynatrace 发行版）三种遥测路径
+- 内置 LLM 评估：faithfulness、PII 泄漏、bias、上下文相关性等
+- 编码 Agent 零代码变更即可采集 token、成本、会话与工具调用数据
 
 ## 适用场景
 
-- 给我的 agent 应用接入运行时追踪与成本监控
-- 调试多工具调用的复杂 agent 工作流
-- 对生产环境的 prompt/响应做规模化评估
+- 为自建 AI Agent 应用接入运行时监控与成本追踪
+- 排查 Agent 工作流中工具调用与跨服务依赖问题
+- 对租户内全部 prompt 做规模化质量评估
+- 观测团队内 Claude Code/Copilot 等编码 Agent 的使用情况
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`LLM 可观测性` `编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: This project demonstrates how to instrument AI agents with Dynatrace to gain observability into Agentic AI workloads
 > L45: - Developers building AI-powered applications
-> L66: Monitor specific AI provider SDKs with Dynatrace.
+> L138: - A Dynatrace tenant — start a free trial at https://dt-url.net/trial
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7597e402f13c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0daf726b62f6` · [字段定义](../../DATASET.md)*

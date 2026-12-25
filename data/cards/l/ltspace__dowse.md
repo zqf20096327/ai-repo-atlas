@@ -2,9 +2,9 @@
 
 ⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
 
-**Windows 本地全盘搜索工具：文件名、文档内容与截图 OCR，供用户与 AI agent 使用**
+**Windows 本地文件内容秒搜工具，为用户与 AI agent 提供离线检索**
 
-基于 Rust + Tantivy + Tauri 的 Windows 全盘搜索工具，以 Alt+` 唤起的命令面板形式提供，索引文件名、PDF/Office/代码文档内容与截图离线 OCR 文字（调用 Windows 内置 WinRT OCR，不下载模型），支持中文拼音、GBK 编码查询与编辑器 file:line 跳转。安装器自带 CLI 与 `dowse mcp` MCP 服务器，将本地索引以 6 个只读工具暴露给 AI agent，并内置 Secret Firewall 阻止索引 .env、私钥等敏感文件。零联网、零遥测。
+约 15 MB 的 Windows 桌面搜索工具，对 PDF、Office 文档、代码与截图内容建立本地索引，支持拼音/CJK/GBK 查询、`Alt+`` 快捷键呼出预览、跳转到编辑器指定行。通过 Windows 内置 WinRT OCR 离线识别截图与扫描件（扫描 PDF 上限 25 页），索引自动排除 .env 与私钥等敏感文件。内置 `dowse mcp` MCP 服务器经 stdio 向 agent 提供检索工具；索引与配置全部留在本机，无网络请求。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 离线 OCR 截图与扫描 PDF（WinRT 内置，0 B 模型）
-- Tantivy BM25 全文索引，支持拼音与 GBK 查询
-- MCP 服务器以 6 个只读工具向 agent 提供本地搜索
-- Secret Firewall 索引期拦截 .env*/私钥等文件
+- 100% 离线 OCR：截图与扫描 PDF 内容可搜索，无需下载模型或 Copilot+ NPU
+- 内置 `dowse mcp` MCP 服务器，向 AI agent 提供只读检索工具与内置 prompts
+- 支持拼音首字母/全拼、CJK、GBK 编码与精确短语等查询语法
+- 索引自动排除 .env、SSH/AWS 配置与私钥，严格只读
 
 ## 适用场景
 
-- 在大量截图和扫描合同里搜文字内容
-- 用拼音或首字母检索中文文件名并跳到编辑器对应行
-- 让 Claude 等 agent 通过 MCP 检索本地文件与最近截图
+- 在电脑里按内容秒搜 PDF、Office 文档与代码
+- 搜索截图里的报错信息并直接定位到原文件
+- 让 Claude 等 agent 通过 MCP 检索本地文档与代码
+- 中文环境下用拼音搜文件内容
 
 ## 场景标签
 
-`OCR` · 领域:感知与多模态
+`OCR` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L7:  Search inside PDFs, scanned contracts, code, and screenshots as fast as filenames — ~15 MB, 100% offline, for you a
-> L35: ### Connect Your AI Agent (`dowse mcp`)
+> L7:  Instantly search inside your files — PDFs, Office docs, code, and screenshots — in ~15 MB, 100% offline, for you an
+> L95: Stop burning context tokens with blind filesystem greps or heavy 1 GB local vector stacks. `dowse mcp` serves your 
+> L186: - **Two crates**: `dowse` (Tantivy BM25 + RRF core, `jieba`/pinyin, `chardetng`, extractors, Secret Firewall, WinR
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b334570657d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `05cbd934486d` · [字段定义](../../DATASET.md)*

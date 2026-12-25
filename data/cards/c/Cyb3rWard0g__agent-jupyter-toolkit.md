@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Cyb3rWard0g/agent-jupyter-toolkit) · 个人维护
 
-**为 AI Agent 提供经 Jupyter 内核执行代码的工具库与 MCP 服务器**
+**为 AI agent 提供经 Jupyter kernel 执行代码的工具库与 MCP server**
 
-提供 Python 库与 MCP 服务器两个包：库层面支持异步内核会话（本地/远程/附加）、代码执行、notebook 文档传输、单元格编辑、包管理、依赖追踪与变量检查；MCP 服务器将上述能力以标准化工具暴露给 AI Agent，可选附 PostgreSQL 查询工具与 Azure Monitor Logs 工具。通过 pip 安装，开发采用 uv monorepo 布局，Apache 2.0 许可。
+Python 库 + MCP server 的双层项目：核心库提供异步 kernel 会话（本地/远程/附加 notebook）、代码执行、notebook 文档传输、单元编辑、变量管理与依赖跟踪，供任意 agent 框架直接集成；同时按 Model Context Protocol 提供 mcp-jupyter-notebook server，将同一能力以标准化工具暴露，并附可选 PostgreSQL 数据工具与 Azure Monitor Logs 工具。pip 安装，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 异步 Jupyter 内核会话，支持本地、远程与附加 notebook 模式
-- MCP 服务器将工具套件标准化暴露（stdio 传输适配 VS Code/Cursor/Claude Desktop）
-- 可选 PostgreSQL 工具（schema 探索、查询转 DataFrame）与 Azure Monitor Logs 工具
-- 支持变量管理、依赖追踪与 MIME 序列化
+- 异步 kernel 会话支持本地/远程/附加 notebook 三种模式
+- MCP server 支持 stdio 传输（VS Code、Cursor、Claude Desktop）
+- 可选 PostgreSQL 工具：schema 探索与 query→DataFrame
+- 可选 Azure Monitor Logs 工具，KQL 查询以可见单元格保留结果
 
 ## 适用场景
 
-- 让 Agent 在 Jupyter 内核中执行代码并获得持久化、可复现的工作流
-- 将 Jupyter 能力通过 MCP 接入 VS Code/Cursor/Claude Desktop
-- 在 notebook 内做 PostgreSQL 数据查询与 Azure 日志分析
+- 让 agent 框架通过 Jupyter kernel 执行代码并维护持久会话
+- 为支持 MCP 的客户端接入 Jupyter 能力
+- 在 notebook 中连接 PostgreSQL 做数据工作流
+- 通过 notebook 查询 Azure Monitor Logs/Sentinel 日志
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L8: An open-source project to provide the right tools for AI agents to execute
+> L11: project offers a Python library with async kernel sessions, notebook document
+> L13: framework can integrate directly. To align with the community's adoption of
 > L14: Model Context Protocol (MCP), the project also ships an MCP server that exposes
-> L22: |**agent-jupyter-toolkit**|PyPI version Downloads|Async kernel sessions (local/remote/attach), code execution, note
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8820188ef171` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6f10ada893de` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 486 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/d-kuro/gwq) · 个人维护
 
-**带模糊查找的 Git worktree 管理 CLI，支持并行 AI 编码工作流**
+**面向并行 AI 编码工作流的 Git worktree 管理 CLI**
 
-Go 编写的命令行工具，用于创建、切换、删除 Git worktree，操作通过内置模糊查找界面完成。支持跨仓库的全局 worktree 管理（基于文件系统扫描，无需注册表）、状态仪表盘、tmux 会话管理、Shell 补全与集成、按仓库配置文件复制与 setup 命令（Go text/template 渲染后经 sh -c 执行）。面向开发者，README 将并行运行多个 AI 编码 agent 列为主要使用场景：每个 worktree 目录隔离，多个 agent 可同时工作而不产生合并冲突。安装途径为 Homebrew、go install 或源码构建，要求 Git 2.5+。
+用 Go 编写的 CLI 工具，管理同一仓库的多个 Git worktree：通过模糊选择器创建、切换、删除 worktree，提供全局 worktree 管理、状态仪表盘、tmux 会话集成、shell 补全与集成。支持按仓库配置文件复制与环境初始化命令，目录按 URL 层级组织避免命名冲突。README 将多 worktree 并行运行多个 AI 编码 agent 列为主要使用场景之一；需 Git 2.5+，PowerShell 不支持 shell 集成。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Go 编写的命令行工具，用于创建、切换、删除 Git worktree，操�
 
 ## 能力要点
 
-- 模糊查找界面完成分支与 worktree 选择
-- 跨仓库全局 worktree 管理，文件系统扫描无需注册表
-- tmux 集成管理与运行长时进程
-- 按仓库的 copy_files / setup_commands 自动化配置
+- 模糊选择器界面创建/切换/删除 worktree
+- 跨仓库全局 worktree 管理，基于文件系统扫描无需注册表
+- 状态仪表盘与 tmux 持久会话集成
+- 按仓库配置 copy_files 与 setup_commands 自动初始化
 
 ## 适用场景
 
-- 在同一仓库同时检出多个分支并行开发
-- 让多个 AI 编码 agent 在隔离目录中并行处理不同任务
-- 统一查看所有 worktree 的 git 状态与变更
+- 在多个 worktree 中同时运行多个 AI 编码 agent 处理不同任务
+- 同时开发多个功能分支且互不干扰
+- 在开发新功能的同时审查其他分支代码
 
 ## 场景标签
 
- · 领域:开发者工具/Git
+ · 领域:开发者工具/版本管理
 
 ## 证据(README 行号)
 
 > L10: - Running parallel AI coding agents on different tasks
 > L16: One of the most powerful applications of `gwq` is enabling parallel AI coding workflows. Instead of having a single
-> L351: For a powerful development workflow, you can integrate `gwq` with ghq (repository manager) and fzf (fuzzy finder).
+> L354: For a powerful development workflow, you can integrate `gwq` with ghq (repository manager) and fzf (fuzzy finder).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `9865254170a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `11dfb12b0e0d` · [字段定义](../../DATASET.md)*

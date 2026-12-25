@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oll4com/spaceapp) · [官网](https://spaceapp.dev) · 组织维护
 
-**自托管工作区：多个 AI 编码 CLI 在持久房间并排运行**
+**自托管工作区：并排持久运行多个 AI 编码 CLI**
 
-以 Docker Compose 栈部署的 Web 应用，将终端窗口替换为房间（rooms）与面板（panes），每个面板承载一个 AI 编码 CLI、copilot、浏览器或工具；面板共享记忆、Vault 凭据、网关、技能与 MCP 服务器。内置 Nous 代理读取各面板进度、按目标（/goal）分轮推进并在发布、删除等操作前征询用户。安装器自动装 Docker、校验镜像 SBOM 与来源证明；self-hosted 安装存在 Known Limitations，容器非针对恶意工作负载的沙箱。
+基于 Docker Compose 的自托管 Web 应用，把多个终端窗口替换为房间与面板：每个面板是一个 AI 编码 CLI、copilot、浏览器或工具，会话持久保留。内置 Nous 代理读取各面板进度并按 /goal 推进任务，另提供 6 个 copilot 与 3 个 studio 模块。CLI 使用用户自己的账号或 API key 登录，凭据存放在核心不挂载的容器卷中；各面板共享记忆与技能。提供 npm 启动器、备份/回滚、凭据管理等日常命令，房间声明不是安全边界。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 每房间可运行最多 16 个 AI 编码助手/终端/工具，房间保活使会话持续运行
-- Nous 代理读取面板进度并按 /goal 分轮工作，敏感操作前征询用户
-- Vault 填充登录凭据而不向代理展示；网关优先使用订阅而非 API key
-- 提供 backup/restore、doctor --fix、owner 密码重置等运维命令
+- 每房间最多运行 16 个 AI 编码助手/终端/工具，会话持久
+- Nous 代理读取面板进度并执行 /goal，敏感操作前询问
+- CLI 以用户自己的账号/API key 登录，凭据隔离存放
+- small/medium/large 三档 Docker Compose profile
 
 ## 适用场景
 
-- 在自己服务器上并排运行多个 AI 编码 CLI 处理同一仓库
-- 给 Nous 设定隔夜目标让其自主推进测试修复并在 push 前询问
-- 统一管理多个编码助手的登录凭据与订阅/API key 调用顺序
+- 在自托管服务器上让多个编码代理关闭电脑后继续工作
+- 把散落的 AI CLI 终端集中到带记忆的房间中管理
+- 给代理布置过夜目标，次日查看 Goals 标签的结果
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: SpaceApp is a web app you run on your own machine with Docker. It replaces a wall of terminal windows with **rooms*
+> L15:  Run OpenCode , OpenAI Codex , Claude Code , Google Gemini , Qwen , Kimi , Grok , and DeepSeek concurrently in pers
 > L31:  🤖 15 AI coding CLIs Run up to 16 AI coding assistants, terminals and tools per room. Rooms stay warm, so their ses
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cab5e44ad9b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2755bea3fad9` · [字段定义](../../DATASET.md)*

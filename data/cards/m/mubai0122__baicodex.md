@@ -2,9 +2,9 @@
 
 ⭐ 37 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
 
-**Android Agent 智能体：拆解任务并调用工具执行命令**
+**Android 端 Agent 应用：拆解任务自动调工具执行**
 
-面向 Android 设备的 Agent 应用：接收自然语言任务后自行拆步骤、调用工具表，覆盖屏幕操作（无障碍服务）、文件读写、命令执行、内置 proot Linux 沙箱、SSH、GitHub、浏览器等；支持 llama.cpp 本地推理与 OpenAI 兼容多模型配置、MCP 桥接、多角色卡、长期记忆、上下文压缩、定时任务与局域网多设备协作。提供普通 App/Shizuku/Root 三档运行模式。安装方式为 APK 装机即用；源码构建需 JAVA 17 与 Android SDK 37。
+面向 Android 用户的开源 Agent 应用，通过自然语言任务驱动设备自动拆步执行：屏幕操作（无障碍服务直连）、内置 proot + Ubuntu 24.04 沙箱运行命令与编译、文件读写、SSH/GitHub 工具、3D 建模与图表渲染等。支持 OpenAI 兼容接口的多模型配置与 llama.cpp 本地推理，凭据经 Android Keystore 包裹加密。提供普通身份/Shizuku/Root 三档运行模式，AGPL-3.0 协议，需从源码构建。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 proot + Ubuntu 24.04 rootfs Linux 沙箱，支持 apt/gcc/node 编译运行
-- llama.cpp 本地推理，支持自定义 gguf 导入与 GPU 加速（部分设备）
-- 无障碍服务屏幕操作与 Shizuku/Root 三档运行通道
-- 标准 MCP 桥，可连外部 MCP 服务或被其他 Agent 作为 MCP 使用
+- 内置 proot + Ubuntu 24.04 Linux 沙箱，支持 apt 装依赖与多语言编译
+- 无障碍服务直连实现屏幕点击、滑动、输入等操作，无需 Root
+- 原生 llama.cpp 本地推理，支持 gguf 导入与八核并发
+- MCP 双向桥接、米家互联、局域网多设备协作
 
 ## 适用场景
 
-- 在无电脑的情况下让 Agent 自动完成写代码、构建、定位报错
-- 用自然语言控制小米智能家居与网易云音乐播放
-- 同一 Wi-Fi 下多台设备组队协作与互传文件
-- 无需联网地在本地运行 AI 助手
+- 在手机上让 AI 自动定位报错、写脚本并执行
+- 语音或文字控制米家智能家居设备
+- 无 Root 环境下自动操作手机屏幕完成多步任务
+- 本地导入 gguf 模型离线使用 AI 功能
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L19: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
-> L61: 11. **本地推理**
-> L115: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
+> L15: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
+> L140: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
+> L75:  - 原生`llama.cpp`本地推理模型，无需联网即可使用AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7518d19942e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4ba14deadce9` · [字段定义](../../DATASET.md)*

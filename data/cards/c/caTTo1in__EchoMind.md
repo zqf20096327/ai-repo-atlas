@@ -2,9 +2,9 @@
 
 ⭐ 83 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/caTTo1in/EchoMind) · 个人维护 · 中文 README
 
-**面向课堂学习与面试备考的实时听写总结桌面助手**
+**给课堂学习与面试备考者的实时听写总结与透明悬浮桌面助手**
 
-Electron + FastAPI 架构的开源桌面应用：本地离线 SenseVoice 逐字听写（sherpa-onnx + Silero VAD 断句），配合 PPT/PDF/Word 课件与简历的 BM25 检索，实时生成结构化课程纪要；面试场景输出第一人称口述骨架与追问预警，附透明悬浮窗、全局快捷键、录音归档与 Markdown/SRT 导出。LLM 通过用户自填 Key 接入，数据与录音仅存本地。Windows 提供安装包，macOS/Linux 可运行基础桌面端。
+Electron + FastAPI 桌面应用，在本地实时逐字转写（sherpa-onnx + SenseVoiceSmall int8，纯 CPU 约 100ms 解码 3 秒音频）的同时，用快慢双通道多 Agent 架构生成结构化纪要与实时应答。课堂模式支持课件上传（BM25 检索、出处标注）、双轨内录与录音导入；面试准备区提供 JD/简历解析、STAR 闪卡、模拟面试与液态玻璃透明悬浮提词窗。数据与 API Key 仅存本地，大模型接口可插拔（兼容 OpenAI 格式），提供 Windows 安装包、bat 一键安装脚本、PWA 移动端与开发者手动启动四种方式。使用声明限定个人学习与模拟面试用途。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Electron + FastAPI 架构的开源桌面应用：本地离线 SenseVoice 逐字�
 
 ## 能力要点
 
-- 本地免费离线 SenseVoice 逐字听写 + Silero 神经 VAD 断句
-- 快慢双通道多 Agent 架构：实时应答、疑问胶囊与追问预警
-- 课件/简历 BM25 检索并附页码出处标注
-- 液态玻璃透明悬浮窗与 8 个自定义全局快捷键
+- 本地离线 SenseVoice 转写（纯 CPU 约 100ms/3 秒音频，中英日韩粤语）+ Silero 神经 VAD 断句
+- 快慢双通道多 Agent：意图路由实时应答 + 深度模型生成纪要与复盘报告
+- 课堂模式支持课件上传、BM25 检索与页码级出处标注；面试模式提供 STAR 闪卡与模拟面试打分
+- 液态玻璃透明悬浮窗（10%–92% 透明度）与 8 个可自定义全局快捷键
 
 ## 适用场景
 
-- 上网课时边听边生成结构化课堂纪要
-- 面试备考：STAR 闪卡、模拟面试对练与实时提词
-- 课后批量导入录音转写并归档复盘
-- 导出 Markdown 笔记到 Obsidian / Notion / 飞书
+- 上网课时实时生成结构化课程纪要并针对疑问点追问
+- 面试前用 JD、简历与 STAR 闪卡做备考与模拟对练
+- 课后导入录音文件批量转写并归档进资料库
+- 导出 Markdown 笔记导入 Obsidian / Notion / 飞书
 
 ## 场景标签
 
-`多智能体` `语音识别` `AI 助手` · 领域:Agent 开发
+`多智能体` `语音识别` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **面向课堂学习与面试备考的开源实时听写、结构化总结与智能应答桌面副驾驶（Desktop Copilot）**
 > L18: 不同于传统「只管录音转文字、不管理解与互动」的听写工具，**EchoMind** 是一个独立可双击启动的桌面应用，采用 **快慢双通道多 Agent 架构**，在本地逐字实时听写的同时，自动完成：
-> L31:  - 支持 **本地免费离线 SenseVoice（`sherpa-onnx`）+ Silero 神经网络 VAD** 精准断句（抗风扇/键盘噪声，自动防声学回声重复）与逐字实时流式预览，自动合并短句成连贯段落，无冗余碎片格子；
-> L110:  - 内置 **DeepSeek**、**OpenAI**、**本地 Ollama** 一键预设，也可填入硅基流动、通义千问、Kimi 等任意兼容 Base URL；
+> L115:  - **本地离线识别（推荐，免费）**：基于 `sherpa-onnx` + `SenseVoiceSmall int8` 模型（启动自动后台预热）与 **Silero 神经 VAD**，纯 CPU 约 100ms 即可完成 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f7da1f7be2b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c0f42bfde976` · [字段定义](../../DATASET.md)*

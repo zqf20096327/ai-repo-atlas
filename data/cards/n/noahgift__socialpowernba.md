@@ -2,9 +2,9 @@
 
 ⭐ 30 · Jupyter Notebook · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/socialpowernba) · [官网](https://www.amazon.com/Pragmatic-AI-Introduction-Cloud-based-Learning/dp/0134863860) · 个人维护
 
-**NBA 社交影响力与赛场表现的数据分析 notebook 集**
+**用 R 与 Jupyter 探索 NBA 社交影响力与赛场表现的教材项目**
 
-配套《Pragmatic AI》第 6 章的教学项目，用 Jupyter/IPython Notebook 与 R 分析 NBA 球队的社交媒体、薪资、影响力、表现与球队估值的关系。提供球队估值与球员两套数据集的字段说明（含 KMeans 聚类、ELO 评分等），并给出相关热图、3D 可视化等探索内容；另附 Strata 演讲、IBM 文章与 Kaggle Kernel 链接。README 未给出安装或运行命令。
+Pragmatic AI Labs 出品的配套项目（《Pragmatic AI》第 6 章），通过 Jupyter Notebook 与 Kaggle Kernel 分析 NBA 中社交媒体、薪资、影响力、表现与球队估值的关系。包含球队估值与球员两个数据集的字段说明（ELO、上座率、Wikipedia 页面浏览量、Twitter 数据等），并提供数据探索、KMeans 聚类、相关性热图、3D 绘图等分析内容，数据来源于 ESPN、Basketball-Reference、Twitter、Wikipedia 与 Forbes。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 球队估值与球员影响力两套数据集及字段说明
-- KMeans 聚类、ELO、PIE 等指标的探索性分析 notebook
-- 配套 Kaggle Kernel 可在线查看
-- 数据来源含 ESPN、Basketball-Reference、Twitter、Wikipedia、Forbes
+- 提供球队估值与球员两个数据集的完整字段说明
+- 包含 KMeans 聚类、相关性热图、3D 绘图等数据探索内容
+- 同时提供 Jupyter Notebook 与 Kaggle Kernel 两种形式
+- 配套 Strata 2018 演讲、IBM Developerworks 文章等资料
 
 ## 适用场景
 
-- 学习用 Python/R 做体育数据的探索性分析
-- 研究社交媒体影响力与球员薪资表现的关系
-- 获取 NBA 2016-2017 赛季的示例数据字段设计
+- 学习用 R 和 Python 做 NBA 数据分析
+- 研究社交媒体影响力与体育表现的关系
+- 作为机器学习入门教学素材
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: This project and the data explores the relationship between Social Media, Salary, Influence, Performance and Team Va
-> L88: ## Player Impact Estimation
-> L116: ## Explore Juypter Notebooks
+> L79: # Social Power, Influence and Performance in the NBA
+> L114: ## Explore Juypter Notebooks
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `9936e4931468` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2aab014d677c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AI-for-anyone/loop-now) · [官网](https://loop-now.app) · 组织维护 · 中文 README
 
-**本地多 Agent 协作工作台：让编码 Agent 组队干活**
+**本地运行的多 Agent 协作工作台：让多个编码 Agent 组队干活**
 
-Loop Now 是一个本地运行的开源工作台，把用户已使用的编码 Agent CLI（Claude Code、Codex、Pi、Antigravity、Grok 或任意 ACP 命令）组织成团队协作：Manager Agent 将请求拆解为任务工作流，每步在独立 git worktree 中运行，支持并行分支、审查循环与最终开 PR。支持手机扫码配对远程访问（经 Cloudflare Tunnel），提供 macOS 桌面应用、服务器 bundle 与 Android 应用；通过插件（Node 插件宿主）扩展事件、审批、通知等能力。服务器 bundle 需机器装有 Git 与所用 Agent CLI。
+本地开源工作台，把多个编码 Agent 组织成团队：Manager 将请求拆成任务工作流，各步骤在独立 git worktree 运行，支持并行分支、评审循环与每任务一个 PR。Agent 跑在用户已安装的 CLI（Claude Code、Codex、Pi 等）上，用用户自己的登录；手机通过二维码配对与 Cloudflare Tunnel 远程访问，可聊天、审批。提供 macOS Apple silicon 桌面应用与 macOS/Linux 服务器包（自带 Node），需本机安装 Git 与对应 Agent CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Loop Now 是一个本地运行的开源工作台，把用户已使用的编码 A
 
 ## 能力要点
 
-- 支持 Claude Code、Codex、Pi、Antigravity、Grok 与任意 ACP 命令作为 Agent 运行时，可随时切换并保留对话
-- 任务以 git worktree 隔离运行，支持并行步骤、合并与每任务一个 PR
-- 手机扫码配对，经 Cloudflare Tunnel 远程查看任务与审批请求
-- 插件系统：订阅事件、拦截动作、持有状态与密钥
+- Manager 生成任务工作流，步骤独立 git worktree、可并行、有界评审循环、一任务一 PR
+- Agent 跑在 Claude Code/Codex/Pi/ACP 等用户自有 CLI，可在任意消息处切换并延续对话
+- 手机二维码配对，经 Cloudflare Tunnel 从远程查看与审批
+- 插件系统：事件订阅、hook、状态与密钥、平台 API 调用
 
 ## 适用场景
 
-- 把多个付费编码 Agent 组织成团队并行开发
-- 在手机上跟进任务进度并审批 Agent 请求
-- 在本地以 git 工作流管理 Agent 产生的代码变更
+- 把一个开发需求拆成多 Agent 并行工作流并出 PR
+- 在手机上跟进任务、审批 Agent 请求
+- 在同一工作台切换不同编码 Agent CLI 而保留对话
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L25: Loop Now is a local, open-source workspace where your coding agents work as a team. Each Agent keeps its own folder
 > L30: - 🤝 **Bring the agents you already pay for.** Claude Code, Codex, Pi, Antigravity, Grok, any ACP command.
-> L166: A plugin is one directory whose `package.json` is the manifest. It runs in a Node plugin host next to the server a
+> L118: |**Claude Code, Codex, Pi**|The CLI installed on your computer, with your own login, subscription and configuratio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `422ce291336d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `339ee80d31fb` · [字段定义](../../DATASET.md)*

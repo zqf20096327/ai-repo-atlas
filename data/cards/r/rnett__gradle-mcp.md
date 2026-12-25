@@ -2,9 +2,9 @@
 
 ⭐ 71 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rnett/gradle-mcp) · [官网](https://gradle-mcp.rnett.dev/) · 个人维护
 
-**让 AI agent 探索与操作 Gradle 构建的 MCP 服务器**
+**给 AI agent 提供 Gradle 工具的 MCP 服务器**
 
-面向 AI agent 的 Gradle MCP 服务器，提供项目结构映射、后台构建执行与输出捕获、测试套件运行与日志读取、依赖与源码搜索、Kotlin REPL、Compose UI 渲染审计及 Gradle 文档检索等工具。内置 5 个 Agent Skills 引导 agent 完成常见 Gradle 工作流，数据格式面向降低 token 占用设计。通过 JBang 运行，要求 JDK 21+，支持配置到 Claude Code、Codex、opencode 等 MCP 客户端。
+面向 AI agent 的 Gradle MCP 服务器，提供项目结构探索、后台构建任务执行与监控、过滤测试套件运行并读取完整日志、依赖与源码搜索、持久 Kotlin REPL、Compose UI 渲染为图像、Gradle 文档检索及 Develocity 构建扫描发布等工具。数据格式针对低上下文占用设计。通过 JBang 运行，需 JDK 21 及以上；内置 5 个 Agent Skills 工作流指引 agent 完成 Gradle 任务，Claude Code 与 opencode 可直接从服务器加载。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 项目映射、任务执行、依赖审计、REPL 等 MCP 工具集
-- 内置 5 个引导 agent 的 Agent Skills，可通过 install_gradle_skills 安装
-- 针对 agent 场景的低 token 紧凑数据格式
-- 提供 Claude Code、pi、Antigravity、opencode、Codex 的配置示例
+- 项目映射、后台构建、测试日志与依赖审计等 MCP 工具集
+- 内置 5 个 Agent Skills 指引 agent 完成 Gradle 工作流
+- 持久 Kotlin REPL 与 Compose UI 渲染为图像
+- 紧凑数据格式以降低上下文占用
 
 ## 适用场景
 
-- 让编码 agent 探索多模块 Gradle 项目结构并运行构建
-- 在对话中排查依赖冲突与测试失败
-- 通过 Kotlin REPL 在项目运行时中验证代码逻辑
-- 渲染 Compose UI 组件图像供 agent 做视觉检查
+- 让 AI agent 探索和诊断 Gradle 多模块项目
+- 通过 agent 运行过滤测试并获取堆栈日志
+- 在 agent 会话中审计依赖并检索 Gradle 文档
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L9: A Model Context Protocol (MCP) server for Gradle. It gives AI agents the tools they need to explore project structur
-> L15: * **Agent Skills**: Built-in workflows that guide AI agents through complex Gradle tasks.
-> L133: Agent Skills are specialized guides that help AI agents navigate common Gradle workflows reliably.
+> L33: > JDK 21 or higher is required to run `gradle-mcp`.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `146da8ea3687` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `19772cbd7169` · [字段定义](../../DATASET.md)*

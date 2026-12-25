@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/emqnuele/projectBEA) · [官网](https://projectbea.emqnuele.dev/) · 个人维护
 
-**跨 Discord/Telegram/Twitch/Minecraft 的常驻 AI 人格引擎**
+**常驻 AI 人格引擎：跨 Discord/Telegram/Twitch/Minecraft 用同一个记忆陪伴交互**
 
-以常驻进程运行一个角色（默认 Bea），通过一个循环读取 Discord、Telegram、Twitch、Minecraft 等多个表面的输入，统一为感知总线并按优先级批量调用模型，输出语音、消息与游戏动作工具调用。记忆由本地嵌入的日记、人物卡与夜间自生成的 self-lore 组成，存于单个 SQLite 文件。提供 FastAPI 后端加 React 仪表盘（端口 8000），技能以插件形式由所有者运行时开关。安装器自动获取 uv 并运行设置向导，更新时对人格文件做合并备份。
+以长驻进程运行单一角色（默认 Bea），把各平台输入汇为一条感知总线，由注意力机制按批次决定回应、工具调用或忽略。记忆层包含本地嵌入检索的日记、人物卡片与夜间自我巩固，全部存于单个 SQLite 文件。输出侧提供 10 种语音引擎与 10 种转录器（部分本地无 GPU 运行）、三种直播形象后端（PNG/VRM/VTube Studio），以及 FastAPI + React 的管理面板。支持脚本一键安装与带记忆合并的更新流程。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一循环与单一记忆跨多平台（Discord/Telegram/Twitch/Minecraft）
-- 感知批量处理：每批调用一次模型并按优先级门控
-- 本地嵌入日记回忆、人物卡与夜间 consolidation 记忆机制
-- LLM/TTS/STT/Avatar 均位于抽象接口后，可换实现
+- 跨平台的单一感知总线与注意力批次调用，聊天繁忙时成本不随消息数线性增长
+- 本地嵌入日记检索与夜间 self-lore 巩固，记忆无需 API 调用
+- 10 种语音引擎/10 种转录器，含本地无 GPU 选项与语音混音工作台
+- 技能插件系统：Discord/Telegram/Twitch/YouTube/Minecraft/屏幕观看/OBS 导演等按需开关
 
 ## 适用场景
 
-- 在 Discord/Telegram 与朋友长期聊天的陪伴角色
-- 虚拟主播在 Twitch 直播中互动（PNG/VRM/VTube Studio 头像）
-- 在原版 Minecraft 服务器上与其他玩家一起游玩的 AI 玩家
+- 在直播中运行一个能语音互动、控制 OBS 场景的 AI 虚拟主播
+- 让 AI 角色作为普通玩家加入 Minecraft 原版服务器一起玩
+- 在 Discord/Telegram 与一个跨平台共享记忆的 AI 伙伴长期聊天
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `语音合成` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5:  An always-on AI persona engine for Discord, Telegram, Twitch and Minecraft.
+> L5:  An always-on AI persona engine for Discord, Telegram, Twitch, YouTube and Minecraft.
 > L23: ProjectBEA runs one character, Bea by default, as a long-lived process. It does
-> L285: Every surface pushes onto one bus, the attention gate assigns priorities, and
+> L25: to do, and acts.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5c62a402ffe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c93e0a2dcaab` · [字段定义](../../DATASET.md)*

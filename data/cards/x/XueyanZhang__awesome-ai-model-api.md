@@ -4,7 +4,7 @@
 
 **面向开发者的 AI 模型 API 提供商与平台清单**
 
-以清单形式组织 AI 模型 API 相关资源，分为 API Providers、API Platform、Open Source Projects、DIY 四个板块，收录约 40 个条目；每个条目附一行简介及 Home/Models/Pricing 链接。内容涵盖 OpenAI 兼容网关、聚合比价平台、图像/视频/语音生成 API、自托管方案（AWS/GCP/Azure）等。条目接受 issue 与 pull request 投稿，并注明投稿需先给仓库加星。个别条目标注 vendor-submitted，提示读者自行核验。
+以 Markdown 清单形式收录 AI 模型 API 提供商、平台与相关项目，按 API Providers、API Platform、Open Source Projects、DIY 四个板块组织，每条附 Home/Models/Pricing 链接。收录对象覆盖大模型推理 API 网关、图像/视频/语音生成 API、模型托管平台与云厂商 AI 服务，部分条目标注计费模式与协议兼容性。清单接受 issue 与 pull request 贡献，无安装或运行步骤。
 
 ## 筛选速览
 
@@ -20,23 +20,23 @@
 
 ## 能力要点
 
-- 按 API Providers / API Platform / Open Source Projects / DIY 四类组织条目
-- 每个条目附简介及 Home、Models、Pricing 链接
-- 收录多个 OpenAI/Anthropic 兼容协议的 API 网关条目
-- 通过 issue 和 pull request 接受贡献
+- 按 API Providers/API Platform/Open Source/DIY 四类组织条目
+- 每条收录 Home、Models、Pricing 链接
+- 部分条目注明 OpenAI/Anthropic 协议兼容与计费模式
 
 ## 适用场景
 
-- 为项目挑选模型 API 提供商或网关时查找候选
-- 需要图像、视频、语音生成类 API 时按类浏览
-- 寻找云上自行部署模型 API 的入口（AWS/GCP/Azure）
+- 为项目寻找可用的模型 API 提供商并对比定价
+- 查找支持特定协议的 API 网关接入编码 agent
+- 了解图像、视频、语音生成类 API 的可选平台
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: # Awesome AI Model API
 > L5: A list of awesome AI Model API providers, platforms, projects
 > L10: ## API Providers
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ceafe4c18b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a08b30993f9c` · [字段定义](../../DATASET.md)*

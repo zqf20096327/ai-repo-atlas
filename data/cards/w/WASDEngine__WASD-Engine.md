@@ -2,9 +2,9 @@
 
 ⭐ 52 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/WASDEngine/WASD-Engine) · [官网](https://wasdengine.com) · 组织维护
 
-**游戏开发者的 Agent 工具套件：让 AI 端到端构建并发布完整游戏**
+**让 AI agent 驱动 Godot 与 Blender 一体化开发游戏的开源 harness**
 
-将 Godot 4 与 Blender 打包为单一 agent harness，桌面应用支持 macOS 与 Windows。用户描述想做的游戏，由接入的 AI agent 规划、写代码、生成模型/贴图/音乐/语音/音效，并通过运行游戏（读取截图、日志与错误）自查迭代。内置 56 个按需安装的插件覆盖地形、角色动画、物理、NPC、UI、音频等环节；支持经 MCP 接入自有订阅的 agent， multiplayer 提供玩家主机与专用服务器两种模式，导出覆盖 Windows/Mac 应用、Web、Steam 与移动端。免费档开源，另有按月订阅档位。
+WASD Engine 是面向游戏开发的开源 agent harness：用户描述想做的游戏，接入的 agent 负责规划、写代码、生成模型/纹理/音频、运行试玩并交付。底层以 LibGodot 运行时按进程运行游戏、以 headless Blender 通过 MCP 服务建模，内置 56 个按需安装的 add-on 与游戏领域技能包，每个项目为 Git 仓库。提供 macOS/Windows 桌面应用，可通过 MCP 连接 Claude Code、Codex 等外部 agent，并含多人服务器与发布分发功能。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 打包 Godot 4 与 Blender（headless 经 MCP 服务），agent 在循环中运行、playtest、调试游戏
-- 56 个内置插件覆盖环境、角色动画、物理、玩法 NPC、UI 与音频
-- 经 MCP 兼容 Claude Code、Codex 等任意 agent，可接入自有订阅
-- 游戏导出到自有页面、Steam、itch.io 及 Android/iOS，支持 OTA 更新
+- 以 patched LibGodot 运行时让 agent 读截图/日志/错误并操作游戏（L172）
+- Blender headless 通过 MCP server 供 agent 建模与检查（L173）
+- 56 个覆盖地形/角色/物理/UI/音频的内置 add-on（L53、62-124）
+- 支持玩家自托管与专用服务器两种多人模式及语音聊天（L138-142）
 
 ## 适用场景
 
-- 从一句描述让 agent 一次性生成可玩的完整游戏
-- 为已有游戏一键加入多人联机与专用服务器
-- 自动生成带旁白配乐的开发日志视频
-- 将游戏发布到 Web、Steam 或移动端多个平台
+- 用一句描述让 agent 从零生成并试玩一个完整游戏
+- 把已有订阅的 agent（Claude Code/Codex 等）接入游戏开发工具链
+- 为生成的游戏添加多人联机、Steam/手机/网页多端发布
+- 自动生成带视频剪辑的开发日志（devlog）
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8:  into a single open-source agent harness, so any AI agent can build complete games.
-> L22: Describe the game you want. Your agent plans it, writes the code, makes the models, textures, music, voices, and so
-> L151: Connect your existing subscription to WASD Engine for free using MCP. Claude Code, Codex, or any other agent gets 
+> L5:  WASD Engine lets any AI agent use
+> L8:  to build complete games in a single open-source agent harness.
+> L154: Connect your existing subscription to WASD Engine for free using MCP. Claude Code, Codex, or any other agent gets 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `469900e114fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `20896c111bd5` · [字段定义](../../DATASET.md)*

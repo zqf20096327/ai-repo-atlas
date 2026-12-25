@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com/money/) · 个人维护
 
-**面向以色列银行与信用卡的自托管个人理财追踪面板**
+**面向以色列银行账户的自托管个人理财聚合仪表盘**
 
-聚合以色列各家银行与信用卡的交易数据，提供统一仪表盘、预算管理、周期性扣款追踪与 30 天余额预测。分类采用规则匹配、历史学习与按需补充三阶段机制，本地计算异常洞察（涨价、新增订阅、消费激增）并经 WhatsApp 推送日报。凭据以 AES-256-GCM 加密存于内存锁定的 Vault，支持 passkey 解锁。通过 Docker 或 Node.js/PostgreSQL 自托管，支持希伯来语/英语 RTL 界面，并可经 MCP 协议接入外部 AI 助手查询财务数据。
+聚合以色列各银行与信用卡交易，提供统一仪表盘、预算管理、余额预测与定期付款追踪。分类采用三阶段机制：正则规则、历史分类学习、按需数据补充。Insights 视图在本地计算异常（订阅涨价、新定期扣款、类别支出尖峰），并通过 WhatsApp 发送每日摘要。AI 部分为自然语言问答（任意 OpenAI 兼容 API）与通过 MCP 让 Claude/Cursor/Gemini 查询财务数据。凭据经 AES-256-GCM 加密并使用内存锁定的 vault；支持 Docker 与 Node.js 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聚合 13 家银行与 4 家信用卡机构交易数据
-- 三阶段自动分类机制与本地异常洞察计算
-- 内存锁定 Vault 加密凭据，支持 passkey/生物识别解锁
-- MCP 协议接入 Claude/Cursor/Gemini 等 AI 助手
+- 三阶段自动分类：规则匹配 + 历史学习 + 选择性补充
+- 本地计算的 Insights 异常检测（μ+2σ 类别尖峰、订阅涨价）
+- BYO AI provider：任意 OpenAI 兼容 API 接入问答
+- MCP 集成使 Claude/Cursor/Gemini 可查询交易与记账
 
 ## 适用场景
 
-- 把分散在多个银行 App 的以色列账户交易汇总到一个面板
-- 自动发现订阅涨价和被遗忘的免费试用转扣费
-- 让 AI 助手通过对话查询自己的消费记录
+- 把分散在多个以色列银行 App 的账单聚合到一个仪表盘
+- 自动发现悄悄涨价的订阅和被遗忘的试用转扣款
+- 用自然语言询问本月餐饮、生鲜支出等财务问题
 
 ## 场景标签
 
- · 领域:个人理财工具
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Your Personal Finance Command Center for Israeli Banking
-> L73: Ask questions about your finances in plain language. Bring your own AI provider — any OpenAI-compatible API works (
-> L204: - **Docker** (recommended) OR Node.js 22+ with PostgreSQL 16+
+> L5:  Automatically aggregate, categorize, and analyze your finances from all Israeli banks and credit cards in one beaut
+> L71: ### 🤖 AI-Powered Insights
+> L81: ### 🔌 MCP Integration for AI Assistants
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `6b4a48b5dfa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1c2973d3a678` · [字段定义](../../DATASET.md)*

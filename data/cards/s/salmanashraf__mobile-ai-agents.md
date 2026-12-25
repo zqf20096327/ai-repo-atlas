@@ -2,9 +2,9 @@
 
 ⭐ 41 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/salmanashraf/mobile-ai-agents) · [官网](https://salmanashraf.github.io/mobile-ai-agents/) · 个人维护
 
-**面向移动开发者的 AI agent 工作流工具包**
+**移动应用开发的 AI Agent 工作流编排工具包**
 
-面向移动应用开发的 AI agent 编排工具，通过 npm 安装到用户已有的 AI 编码工具（Claude Code、Codex、Cursor 等）中，提供可复用的 skills 与 workflows，覆盖需求澄清、实现、代码与安全审查、真机/模拟器测试及交付报告。支持 Android、iOS、Flutter、React Native、Kotlin Multiplatform 五类平台，可在 setup 时连接 GitHub、Jira、Figma、Mobile MCP 等服务，保存项目上下文以便跨会话续做。工具本身不装 SDK、不构建应用，实际构建由用户的编码工具与平台 SDK 完成。
+面向移动应用开发的 AI agent 编排工具包，以技能与工作流的形式接入 Claude Code、Codex、Cursor 等编程工具，覆盖需求澄清、规划、实现、代码与安全审查、设备测试到交付报告的流程。支持 Android、iOS、Flutter、React Native、Kotlin Multiplatform 五类平台，可连接 GitHub、Jira、Figma 与 Mobile MCP，保存项目上下文与验证证据。通过 npm 安装，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- npx 一条命令安装到 Claude Code/Codex/Cursor/Antigravity 等编码工具
-- Plan→Build→Review→Verify→Prepare delivery→Save context 的 agent 编排流程
+- 以 skills/workflows 在既有编程工具内编排 plan→build→review→verify 流程
 - 支持 Android/iOS/Flutter/React Native/KMP 五类移动平台
-- setup 可选连接 GitHub、Jira、Figma、Mobile MCP
+- 提供 /mobile-mcp-qa 设备测试与带验证状态的报告
+- 可选连接 GitHub、Jira、Figma 与 Mobile MCP
 
 ## 适用场景
 
-- 从产品简报或 Figma 设计出发规划并实现一个移动应用功能
-- 在已有 App 中加功能并跑真机/模拟器验证
-- 对发布候选做代码、安全、UI 与设备检查并产出交付报告
+- 在现有移动项目中让 AI 编程工具实现并真机验证新功能
+- 对发布候选做代码、安全、UI 与设备检查并生成交付报告
+- 从产品简报或 Figma 设计出发启动新应用开发
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7c8e338c82fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f05fb5902072` · [字段定义](../../DATASET.md)*

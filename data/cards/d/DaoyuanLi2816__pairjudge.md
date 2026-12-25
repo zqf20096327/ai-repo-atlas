@@ -2,9 +2,9 @@
 
 ⭐ 172 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DaoyuanLi2816/pairjudge) · [官网](https://daoyuanli2816.github.io/pairjudge/) · 个人维护
 
-**给偏好标注/RLHF 数据构建者的成对 LLM 评判库**
+**以 Python 库形式提供 A/B/tie 成对 LLM 裁判的训练与推理**
 
-Python 库与 CLI：输入一条 prompt 和两个回答，输出 A/B/tie 概率、内容保留诊断与可选的双顺序对照。核心机制包括预算感知的多轮 packing（balanced_v2 显式记录截断与丢弃轮次）、交换式位置偏差校正（A/B 双序评分取平均）、三类训练与软标签蒸馏（CE/KL 损失）。内置 0.5B 示例模型基于 Qwen2.5-0.5B-Instruct 微调，支持 CPU 推理与本地 Gradio demo；训练与蒸馏为可选 extras。方法源自 Kaggle LMSYS Chatbot Arena 第四名方案。
+pairjudge 读取一条 prompt 与两个回答，输出 A 胜/B 胜/平局概率、内容保留诊断与可选双向打分。机制包括预算感知的多轮打包（balanced_v2，截断与丢弃轮次显式报告）、交换顺序去偏（swap-averaging）与温度校准（fit_temperature/fit_swap_temperature 及 ECE/Brier 指标）。方法源自 LMSYS Chatbot Arena Kaggle 竞赛第 4 名方案。支持三分类训练与教师-学生蒸馏；随附 Qwen2.5-0.5B 微调示例模型，作者声明其未经竞赛奖牌背书，不用于高风险决策。MIT 代码，示例权重 Apache-2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Python 库与 CLI：输入一条 prompt 和两个回答，输出 A/B/tie 概率�
 
 ## 能力要点
 
-- 成对比较输出 A/B/tie 概率与保留内容诊断
-- balanced_v2 多轮 packing：预算分配与截断显式化
-- swap 双序评分平均，校正位置偏差
-- 三类训练、温度标定（fit_swap_temperature）与伪标签蒸馏工具链
+- 交换顺序打分求平均的 swap 去偏诊断
+- 预算感知多轮打包：显式报告截断与丢轮，保留字段内容 token
+- 后验温度校准（单次与 swap 感知）与 ECE/MCE/Brier 诊断
+- 三分类训练与软标签蒸馏管线（CE/KL 分组归一化）
 
 ## 适用场景
 
-- 为自己的偏好数据集批量打伪标签（JSONL 批处理）
-- RLHF/奖励建模流程前做 LLM-as-judge 预标注
-- 本地实验比较不同回答对的质量
+- 对自己的偏好标注数据训练成对偏好裁判
+- 批量给 prompt-回答对打 A/B/平局分数并保留诊断
+- 在本地 CPU 上实验小型成对裁判模型与校准流程
 
 ## 场景标签
 
-`微调` `模型评测` · 领域:评测与运维
+`模型评测` `微调` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L9: `pairjudge` compares a prompt and two responses, returning **A wins / B wins / tie** probabilities, retained-content
-> L24: The built-in model reference pins an exact Hub commit. Output is JSON with probabilities, verdict, model revision, 
-> L93: The public example fine-tunes Apache-2.0 Qwen2.5-0.5B-Instruct on Apache-2.0 Arena human preferences, using frozen 
+> L10: `pairjudge` compares a prompt and two responses, returning **A wins / B wins / tie** probabilities, retained-conten
+> L12: The methods originated in the **4th-place, gold-medal solution** to LMSYS — Chatbot Arena Human Preference Predicti
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e57650f5db7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ccf5dd54a536` · [字段定义](../../DATASET.md)*

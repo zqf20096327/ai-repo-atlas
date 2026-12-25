@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tscircuit/contribution-tracker) · [官网](https://contributions.tscircuit.com) · 组织维护
 
-**用 LLM 为 tscircuit 组织生成每周贡献概览与赞助评级**
+**用 LLM 生成开源项目贡献者周度贡献概览与评分**
 
-tscircuit 组织的贡献追踪项目：自动扫描组织内所有 PR，经 LLM 摘要并按属性分类打分，将结果组织为图表与表格发布到贡献概览网站，并生成月度 changelog。贡献按周评 1-3 星，中位数决定月度赞助金额（1 星 $70 至 3 星 $200）；4-5 星评级需人工审核。评分规则排除依赖升级、琐碎维护等无实质影响项。仓库以生成报告为主，本地运行指引指向 Development 章节。
+面向 tscircuit 组织的自动化贡献追踪工具：扫描组织内全部 PR，由 LLM 生成摘要并将每个 Diff/PR 分类为 Major/Minor/Tiny 等属性进行评分，汇总为图表和表格发布到网站。评分与赞助挂钩，每周 1-3 星，按月折算为 $70-$200 的赞助金额；4-5 星评级需人工审核。输出包括贡献者概览、按仓库/贡献者的 PR 统计、评审比率（SPR）和月度 changelog，支持通过 GitHub Actions 执行赞助打款流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ tscircuit 组织的贡献追踪项目：自动扫描组织内所有 PR，经 LLM
 
 ## 能力要点
 
-- LLM 扫描并摘要组织内全部 PR，按属性分类打分
-- 周度 1-3 星评级与月度赞助金额挂钩（$70/$135/$200）
-- 输出贡献者表格、按仓库/贡献者的 PR 图表与 SPR 指标
-- 自动生成月度 changelog（changelogs 目录）
+- LLM 自动扫描并摘要组织内全部 PR
+- 按 Major/Minor/Tiny 分类评分，输出 mermaid 图表与表格
+- 贡献评分与赞助金额（每周 1-3 星）自动关联
+- AI 生成月度 changelog 并存入 changelogs 目录
 
 ## 适用场景
 
-- 查看自己在 tscircuit 各仓库的周度贡献与评级
-- 开源组织按 AI 评分发放贡献者赞助金
-- 追踪组织内各仓库的 PR 活动与评审情况
+- 自动生成开源组织周度贡献报告
+- 按贡献评分发放赞助
+- 追踪各仓库 PR 活动与评审情况
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `461d011e6af4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6025de37a17b` · [字段定义](../../DATASET.md)*

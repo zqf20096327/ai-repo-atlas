@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aw3703/batchin-public) · [官网](https://batchin.tech) · 个人维护
 
-**面向 agent 开发者的开源模型 API 网关与可验证计费回执工具链**
+**面向开源模型调用方的 OpenAI/Anthropic 兼容 API 网关**
 
-BatchIn 是一个开源模型网关项目，提供单一 USD 计费的 API 接入点，兼容 OpenAI 与 Anthropic 协议，主打开源前沿模型的访问；同时附带 AltData 物理/控制评测样例（纯 Python、零依赖）、Ed25519 签名的 VaaS 计费回执及离线验证 SDK、面向 IDE agent 的 MCP server。monorepo 含 TS/Python SDK、Vercel AI SDK provider、CLI 等包。通过改设 BASE_URL 环境变量接入，无需重写 SDK。私有 7 家族 Harbor 评测套件不公开，公开样例样本量小（n=10）。
+提供单一网关端点 api.batchin.tech，以 OpenAI 与 Anthropic 兼容协议路由多个开源模型（Kimi、MiniMax、GLM、DeepSeek、Qwen 等），按 USD 计费，现有客户端无需改写 SDK 即可接入。附带 TypeScript/Python SDK、Vercel AI SDK provider、MCP server、CLI、Ed25519 签名用量回执及离线验证 SDK，并提供纯 Python、零依赖的本地模型一致性评测工具。主服务为托管 API；仓库内包以 Apache-2.0 许可发布。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ BatchIn 是一个开源模型网关项目，提供单一 USD 计费的 API 接�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 兼容 OpenAI 与 Anthropic 协议的 API 网关，改环境变量即可接入
-- 每次计费执行生成 RFC 8032 Ed25519 签名回执，支持离线验证
-- 零依赖纯 Python 的物理/控制评测 harness，含 pass@k、Wilson CI 等统计
-- monorepo 提供 TS/Python SDK、MCP server、CLI 与 Vercel AI SDK provider
+- OpenAI 与 Anthropic 兼容端点，支持 Claude Code、Cursor 等客户端直接指向
+- 对计费执行附带 RFC 8032 Ed25519 签名回执，可离线零网络验证
+- 提供 MCP server 供 IDE/desktop agent 查询模型目录、状态与回执验证
+- benchmarks/altdata-sample 提供零依赖物理/控制评测，含 OpenEnv/verifiers/Inspect AI 适配器
 
 ## 适用场景
 
-- 为 Claude Code、Cursor 等 agent 工具切换到开源模型网关
-- 对模型 API 调用做可验证的签名回执与计费核对
-- 在物理/控制任务上运行 OOD 评测并输出置信区间
+- 用现有 OpenAI SDK 代码切换到开源模型而无需改写客户端
+- 获取可审计的签名用量回执以核对模型与 token 计费
+- 在 IDE agent 中通过 MCP 接入模型目录与回执验证
+- 本地运行数值任务一致性评测，检测量化或模型替换导致的回归
 
 ## 场景标签
 
-`模型网关` `模型评测` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: ### Open-Source Model Gateway · AltData Physics/RLVR Sample · VaaS Ed25519 Receipts · MCP Server
-> L55: Coding agents (**Claude Code**, **Cline**, **Roo Code**, **Cursor**, **OpenHands**) burn millions of tokens on long
-> L103: |MCP Server|`packages/mcp-server`|Model Context Protocol server for IDE agents|
+> L3: **A single OpenAI- and Anthropic-compatible API gateway for coding agents and developers running open-source models 
+> L14: Point any OpenAI- or Anthropic-compatible client (Claude Code, Cline, Roo Code, Cursor, OpenHands, or the standard 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5526ae811926` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0cf89db4ed3d` · [字段定义](../../DATASET.md)*

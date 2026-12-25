@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aetna000/atmem) · [官网](https://atmem.ai) · 个人维护
 
-**为多 agent 团队提供本地加密共享记忆与投毒记忆处置**
+**给 AI agent 团队提供可控共享记忆库：检索、投毒拦截与读取审计**
 
-以 Python 包、CLI 与 MCP 服务器形式提供的 agent 共享记忆层：将编码 agent 的会话历史索引为可检索记忆，内置本地 nomic-embed-text 模型做语义检索（无需 API key），每次读取签发 Context Receipt 以支持按记录追踪所有接触过某条记忆的 agent；提供 incident 命令对投毒记忆执行 hold/freeze/release，支持每 agent 密钥与访问规则。默认数据存于本机 SQLCipher 加密 SQLite，另提供 Postgres/pgvector/Qdrant 后端与可选 AtMem.ai 账户。
+为多个编码 agent（Claude Code、Codex、Gemini CLI、Copilot、Cursor 等）提供单一共享记忆存储：内置本地 nomic-embed-text 语义检索模型，无需 API key；每个 agent 有独立密钥与访问规则，每次读取生成签名的 Context Receipt；发现被投毒记忆时用 incident 命令追溯所有读取过该记忆的会话并将其从检索中隔离（hold/freeze），支持 release 恢复。提供 MCP 服务器、CLI 与兼容 Mem0 的 Python API；数据默认本地 SQLite 加密存储，团队可用 Postgres/pgvector/Qdrant 后端及 atmem.ai 账户。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 内置本地嵌入模型（nomic-embed-text v1.5，ONNX Runtime），检索无需 API key
-- Context Receipt 记录每次读取，支持投毒记忆的追踪、hold 与 freeze
-- 只读接入 Claude Code/Codex/Gemini CLI/Copilot/Cursor 等会话文件并做密钥脱敏
-- 提供 MCP 服务器、CLI、与 Mem0 兼容的 Python API
+- 兼容 Mem0 的 Python API（更换 import 即迁移）与 MCP 服务器、CLI 接入
+- incident 命令基于 Context Receipt 追溯投毒记忆的所有副本并隔离/冻结，可 release 恢复
+- 本地运行 nomic-embed-text 模型做语义检索，数据默认本地 SQLCipher 加密
+- 以只读方式连接各编码 agent 的会话历史文件，提供 session 搜索与密钥脱敏
 
 ## 适用场景
 
-- 多个编码 agent 共享并检索过去会话中的决策与错误
-- 发现并隔离在 agent 间传播的投毒记忆
-- 审计每个 agent 被展示过哪些记忆
+- 多个编码 agent 之间共享项目记忆，避免重复说明项目背景
+- 发现可疑记忆后追溯它被哪些 agent 读到并全部隔离
+- 审计每个 agent 被展示了哪些记忆及读写记录
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7:  AtMem gives Claude Code, Codex, Gemini CLI, Copilot, Cursor and your own agents one memory: better recall than Mem0
-> L197: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
+> L211: - **Your agents' tools.** An MCP server (`atmem mcp`), the CLI, a Python API
+> L22:  90.5% right session ranked first (Mem0 with the same model: 86.7%). 144 of 144 poisonings fully contained (Mem0 67
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e4b2f4f450a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2a230a8b0734` · [字段定义](../../DATASET.md)*

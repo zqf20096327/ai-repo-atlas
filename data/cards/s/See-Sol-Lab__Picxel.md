@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/See-Sol-Lab/Picxel) · 组织维护 · 中文 README
 
-**把参考图重绘为像素风游戏素材的 Codex 技能**
+**把参考图转成像素风游戏素材的 Codex 技能，面向独立游戏开发者**
 
-面向独立游戏开发者的 Codex 技能（SKILL.md）：GPT 解读参考图主体并指导重绘，本地算法完成调色板选择（Oklab 色差比较）与像素网格转换，导出 32/64/128 像素、每张最多 16 色的透明 PNG。需要带图像生成工具的 Codex 会话与 Python 3.10+，使用会话自身额度，无需单独 API key。支持单张预览与最多 20 张批量处理，提供英文/中文面板，另有可选 ComfyUI 导入导出节点。
+Picxel 是一个以 Codex 技能（SKILL.md）形式分发的工作流：GPT 读取参考图并主导重绘，本地算法再将结果转换为精确的像素网格，输出带透明通道的 32/64/128 像素 PNG（每种最多 16 色）。支持单图预览或一次最多 20 张的批量处理，面板提供英文与中文界面。需要已具备图像生成工具的 Codex 会话，使用该会话的额度，无需单独 API key；本地面板可在浏览器打开或嵌入 Codex 应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- GPT 主体解读 + 本地算法像素网格转换的两段流程
-- 导出 32/64/128 像素透明 PNG，每张最多 16 色
-- Oklab 感知色差调色板选择与网格单元内投票像素转换
-- 支持最多 20 张批量处理与中英文面板
+- GPT 重绘 + 本地调色板/像素网格算法的两段式管线（Oklab 色差比较、网格单元投票）
+- 输出 32×32/64×64/128×128 透明 PNG，单批最多 20 张
+- 无需单独 API key，复用 Codex 会话的图像生成工具与额度
+- 提供可选的 ComfyUI 导入/导出节点
 
 ## 适用场景
 
-- 把参考图转成可直接使用的像素风游戏素材
-- 批量生成一套多尺寸（128/64/32）游戏精灵图
-- 在 Codex 会话内通过对话驱动素材生成流程
+- 把照片或概念参考图批量转成独立游戏的像素精灵
+- 在 Codex 对话旁用本地面板跟进素材生成进度
+- 生成后手动微调，再继续批量导出后续素材
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L13: Picxel helps indie game developers redraw references as recognizable game assets. GPT interprets the subject and di
-> L41: You need a **Codex session with image-generation tools** and Python 3.10+. Picxel uses that session's tools and quo
+> L47: You need a **Codex session with image-generation tools** and Python 3.10+. Picxel uses that session's tools and quo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `659bbabc8f80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c2ab8bf28623` · [字段定义](../../DATASET.md)*

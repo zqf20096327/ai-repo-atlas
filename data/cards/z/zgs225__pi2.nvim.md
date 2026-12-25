@@ -2,15 +2,15 @@
 
 ⭐ 26 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zgs225/pi2.nvim) · 个人维护
 
-**Neovim 编码 agent 插件：聊天、diff 审查、会话与子 agent**
+**Neovim 里的编码 agent 插件：自主 pursuing 目标与定时循环**
 
-基于 pi 引擎的 Neovim 插件，通过 RPC 驱动 `pi --mode rpc` 并补足编辑器侧能力：agent 独占标签页、双向 diff 审查编辑、每标签页会话与子会话、隔离 git worktree 并行工作。支持 @文件/行区间/git-diff 上下文、slash 命令、图片附件、todo 面板、注意力队列与 OSC 7501 终端状态。模型与 provider 凭据配置在引擎侧 `~/.pi/agent/settings.json`。依赖 Neovim 0.10+ 与 pi CLI 0.65.2+。
+基于 pi 引擎的 Neovim 编码 agent 插件：通过 /goal 下达目标后自主调度回合，由独立评估器与用户 verify 命令判定完成，护栏机制在超支前暂停；支持 /loop 定时循环（cron/间隔）、在隔离 git worktree 中并行运行子会话并中途转向，编辑以双向 diff 呈现供接受/拒绝（diff-review 扩展为 opt-in，默认编辑直接落盘）。依赖 $PATH 中的 pi CLI（0.65.2+）与 render-markdown.nvim；模型目录与凭据配置在引擎侧 settings.json。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 双向 diff 审查：可编辑、加注、接受或拒绝 agent 的编辑（经 contrib 扩展启用）
-- 父会话派生子会话，各自模型与思考级别，实时查看器与 dispatch/wait 控制
-- `:PiNewTab worktree=` 为对话提供隔离 git checkout
-- 通过 OSC 7501 将运行状态输出到终端标签页
+- /goal 自主目标：独立评估器 + verify 命令 + 护栏暂停
+- /loop 定时循环：cron/间隔/at，Loop Builder 表单与任务中心
+- 并行子会话：独立模型与 thinking level，可选 worktree 隔离
+- TypeScript 扩展机制，捆绑 13 个扩展（goal、sub-agents、todo 等）
 
 ## 适用场景
 
-- 在 Neovim 中与编码 agent 对话并审查其改动后再落盘
-- 用隔离 worktree 并行推进多个 agent 会话
-- 给 agent 附加图片与精确文件区间作为上下文
+- 在 Neovim 中让 agent 自主完成一个编码目标并监督其进度
+- 把周期性维护任务挂到 cron 式循环上自动执行
+- 多个子会话并行改代码，用 worktree 避免相互覆盖
+- 落盘前在双向 diff 中批注、修改并接受/拒绝编辑
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `聊天机器人` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L8: # π² — a coding agent for Neovim
-> L14: **π²** (pi2.nvim) is a coding agent for Neovim, built on the pi engine. It drives `pi --mode rpc` and supplies what
-> L146: ## Models & providers
+> L14: **π²** (pi2.nvim) is a coding agent for Neovim, built on the pi engine. Hand it a goal and it pursues it autonomous
+> L79: - **Pursue a goal autonomously** — `/goal <objective> [--done <text>] [--verify <cmd>]` keeps scheduling turns unti
+> L82: - **Review before it lands** — with the diff-review extension from `contrib/permission/` installed, an `edit`/`writ
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e7dc509d0c00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ae26ca745582` · [字段定义](../../DATASET.md)*

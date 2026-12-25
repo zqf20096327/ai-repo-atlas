@@ -2,9 +2,9 @@
 
 ⭐ 39 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jia1217/vigenflow) · 个人维护
 
-**在 AMD Ryzen AI NPU 上本地运行图像/视频扩散模型的工具**
+**在 AMD Ryzen AI NPU 上本地运行图像/视频扩散模型**
 
-VigenFlow 在 AMD Ryzen AI 300 系列 NPU 上本地运行扩散模型，提供文生图、图像编辑、超分辨率放大及文/图生视频（含声音）功能，附带浏览器 UI 与 OpenAI 兼容 API，无需 Python 或 Docker（亦有 Docker/Podman 部署路径）。权重以 BFP16 预转换格式提供，部分模型（MiniMax-H3）在本地转换。支持 Windows x64 与 Ubuntu 24.04，提供 ComfyUI 节点与 OpenWebUI 接入方式。部分模型权重限制商业用途。
+VigenFlow 是一个本地推理程序：在 AMD Ryzen AI 300 系列的 XDNA 2 NPU 上运行文本生图、图像编辑、放大与文/图生视频（含声音）模型，内置浏览器 UI，无需 Python 或 Docker，文件保留在本地 PC。提供 Windows 与 Ubuntu 安装包及 Docker/Podman 镜像，通过 prepare 脚本下载预转换的 BFP16 权重，列出各模型权重体积、步数与耗时；Ubuntu 视频模型需 ffmpeg，MiniMax-H3 在本机转换约 93 GB 官方权重。部分模型许可限制商用。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ VigenFlow 在 AMD Ryzen AI 300 系列 NPU 上本地运行扩散模型，提供�
 
 ## 能力要点
 
-- 文生图、图像编辑、×1/×2/×4 超分与文/图生视频（含声音）
-- 模型权重预转换为 NPU 所用的 BFP16 块格式
-- 浏览器 UI 与 OpenAI 兼容 API，文件保留本地
-- 提供 ComfyUI 节点与 OpenWebUI 可选接入
+- 支持 9 个文生图、7 个编辑/放大、3 个视频模型的 NPU 推理
+- 内置浏览器 UI 与 API，无需 Python 或 Docker
+- 提供模型权重体积、步数与耗时对照表及性能测量说明
+- 提供 Windows/Ubuntu 安装包与 Docker/Podman 一键安装脚本
 
 ## 适用场景
 
-- 在没有独显的 Ryzen AI 笔记本上本地生成图像和短视频
-- 对已有照片做本地编辑和超分辨率放大
-- 通过 ComfyUI 工作流调用本地 NPU 生成能力
-- 本地化处理图片视频，文件不上传云端
+- 在没有联网云服务的本地 PC 上生成和编辑图像
+- 本地生成带声音的短视频
+- 将照片放大至最高 4096 像素
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Create, edit and upscale images, and make short videos, on your own PC with an AMD Ryzen AI NPU.**
-> L5: ⚡ **Up to 4x faster than the built-in GPU.** Browser UI included, no Python or Docker, and your files stay on your P
-> L93: - **Processor:** AMD Ryzen AI 300 series with an XDNA 2 NPU and AVX-512. VigenFlow is tested on the Ryzen AI 9 HX 3
+> L99: - **Processor:** AMD Ryzen AI 300 series with an XDNA 2 NPU and AVX-512. VigenFlow is tested on the Ryzen AI 9 HX 3
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `01467dc17150` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `023b960d5045` · [字段定义](../../DATASET.md)*

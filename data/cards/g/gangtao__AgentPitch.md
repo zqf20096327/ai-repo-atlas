@@ -2,9 +2,9 @@
 
 ⭐ 30 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gangtao/AgentPitch) · [官网](https://gangtao.github.io/AgentPitch/) · 个人维护
 
-**LLM 驱动的足球模拟：每个球员是 AI agent，策略随比赛进化**
+**面向球迷与策略爱好者的 LLM 驱动足球模拟平台**
 
-面向开发者的足球比赛模拟系统：每位球员由 decide() 回调决定行为，回调代码可由 LLM 生成（Python/JavaScript/Rust，在 RestrictedPython/QuickJS/Wasmtime 沙箱中执行，无宿主机访问）。赛前 Code Generation Pipeline 让 LLM 生成策略，赛后 Post-Match Evolution Pipeline 将比赛日志回喂 LLM 使策略迭代。提供浏览器实时比赛视图、比赛回放单文件 HTML、杯赛与联赛赛制。支持 OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter/Ollama 作为 LLM 提供方，API key 仅存本地。提供 CLI 与 Docker 运行方式。
+一个足球比赛模拟系统：场上每名球员的行为由 `decide()` 策略回调驱动，策略可由 LLM 自动生成（Python/JavaScript/Rust），赛后通过 Post-Match Evolution Pipeline 将比赛日志回喂 LLM 以迭代改进策略。生成代码在 RestrictedPython/QuickJS/Wasmtime 沙箱中执行。提供 2D/3D 浏览器观赛界面、杯赛/联赛/竞技场等赛制，比赛可用种子复现，并可导出为单文件 HTML 回放。无 LLM key 时可用内置 baseline 策略运行。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- LLM 生成并进化球员策略代码，赛后日志反馈迭代
-- Python/JS/Rust 三语言沙箱执行（RestrictedPython/QuickJs/Wasmtime）
-- 杯赛、联赛与对战竞技场模式，浏览器实时视图与事件流
-- 支持 6 种 LLM 提供方含本地 Ollama，key 仅本地存储
+- LLM 生成策略代码并在语言级沙箱中按 tick 执行
+- 赛后进化管线：将比赛日志回喂 LLM 迭代策略
+- 支持 OpenAI/Anthropic/Gemini/DeepSeek/OpenRouter 及本地 Ollama
+- 比赛可复现（相同种子/策略/配置得相同结果），可导出单文件 HTML 回放
 
 ## 适用场景
 
-- 用 LLM 生成并进化球队策略进行模拟比赛
-- 举办单败淘汰杯赛或循环联赛观察策略对抗
-- 回放并分享比赛（单文件 HTML，无需服务器）
+- 为自己设计的球队策略与其他策略进行对抗比赛
+- 观察 LLM 生成并逐场进化的比赛策略表现
+- 组织和运行杯赛、联赛等锦标赛并回放比赛
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: An LLM-powered soccer simulation where every player on the field is an AI agent. Each player's decision logic is gen
-> L26: Each player runs a `decide(game_state, player_state, history)` callback that you or an LLM writes in Python, JavaSc
+> L35: Each player runs a `decide(game_state, player_state, history)` callback that you or an LLM writes in Python, JavaSc
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `783f71f3af6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `8da85f98ffc6` · [字段定义](../../DATASET.md)*

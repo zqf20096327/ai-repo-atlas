@@ -2,9 +2,9 @@
 
 ⭐ 31 · Elixir · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/T0ha/camelot) · [官网](https://camelotai.tech) · 个人维护
 
-**自托管看板：让编码 Agent 在 GitHub issue 上干活，人审批每个计划**
+**在容器中后台运行编码 agent 的任务看板编排工具**
 
-以看板形式调度多个编码 Agent CLI（Claude Code、Kimi Code、Codex、Antigravity），每个任务在独立容器中运行。Agent 从看板或 GitHub Issues 领取任务，先提交计划，用户批准后才写入代码并开 PR，合并需人工 review；运行按用量限额调度。提供实时会话流、按项目可定制的提示词模板、工具白名单权限。后端为 Elixir/Phoenix，要求 PostgreSQL；支持自托管，亦有免费公测的 Cloud 服务。
+开源 agent harness：把 Claude Code、Codex、Kimi Code、Antigravity 等 CLI 编码 agent 接入看板工作流，每个 agent 在独立容器中执行 GitHub issues 任务。工作流为六阶段状态机（todo→planning→executing→pr→done），agent 先写计划待用户批准才写代码，PR 合并需人工审查。支持基于订阅额度的调度、多 agent 并行、实时会话流、GitHub App 集成与每用户自动配置的 SSH key。技术栈为 Elixir/Phoenix/Ash/PostgreSQL，提供免费 beta 云版本与自托管核心，二者同一代码。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- human-in-the-loop：Agent 先出计划，批准后才写代码与合并
-- 多 Agent 并行调度，按用量限额排期，6 阶段工作流
-- GitHub 原生：issue 同步、PR 跟踪、CI 检查，合并后任务自动完成
-- 自托管部署，代码不离开本地基础设施
+- 六阶段看板工作流与按优先级的多 agent 任务调度
+- human-in-the-loop：agent 先出计划，批准后才执行，PR 合并需审查
+- 每任务独立容器运行，WebSocket 实时会话流与完整日志
+- 自托管，代码不出本机基础设施；官方云 beta 免费开放
 
 ## 适用场景
 
-- 让编码 Agent 后台处理我的 GitHub issue 积压任务
-- 团队希望所有 Agent 产出经人工审批后再合并
-- 在同一看板上并行运行多个编码 Agent
+- 把 GitHub issues 交给后台 agent 处理，本地电脑不被占用
+- 并行调度多个编码 CLI agent 跨项目执行任务
+- 自托管环境下安全运行 agent 并保留审批环节
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `工作流自动化` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: 🏰 Camelot AI runs Claude Code, Kimi Code, Codex and Antigravity on your GitHub issues, each in
-> L18: you approve it. Runs are scheduled around your usage limits, and nothing merges
-> L31: 2. **AI agents pick up tasks**, write a plan, and wait for your approval
+> L16: 🏰 Camelot AI is an open-source agent harness that runs Claude Code, Codex, Kimi Code and
 > L39: - **Multi-agent coordination** — Run Claude Code, Kimi Code, Codex and Antigravity agents in parallel across projec
+> L143: - **Agent CLI** configs wrap a CLI tool (Claude Code, Kimi Code, Codex or Antigravity) — executable, args, parser,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d20f0f85e794` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `24f6f024e275` · [字段定义](../../DATASET.md)*

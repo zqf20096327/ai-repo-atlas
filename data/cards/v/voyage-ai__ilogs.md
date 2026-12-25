@@ -2,9 +2,9 @@
 
 ⭐ 71 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/voyage-ai/ilogs) · [官网](https://voyage-ai.github.io/ilogs/research) · 组织维护
 
-**面向开发者的 AI agent 日志压缩、分类与搜索工具包**
+**面向 AI/agent 日志的压缩、分类与搜索工具包**
 
-voyage-ai 开发的 Python 工具包，分三步处理大规模 agent 日志：压缩环节用语言模型加算术编码思路实现更快的压缩（默认约 12.7x，--long 约 14.6x），归档跨机器字节一致并带 CRC32 校验；分类环节在训练期使用 LLM、运行时退化为词典查找，预置 9 个安全类别（钓鱼、提示注入等），支持自定义类别训练；搜索环节仍在早期。需 Python 3.11+ 与 C 编译器，支持 Linux/macOS，模型首次使用时从 Hugging Face 下载。
+voya​ge-ai 维护的 Python 包，分三步处理大规模 agent 日志：基于 LLM 与算术编码思想的无损压缩（pip 安装后一条命令压缩/还原，跨机器字节一致）；文本分类（运行时仅词典查找，单 CPU 核约每秒 100MB，内置 9 类安全预训练分类器并支持自训练）；搜索仍处早期阶段。压缩需 Python 3.11+ 与 C 编译器，可在 NVIDIA GPU（约 12GB）、Apple Silicon 或 CPU 运行；分类仅需 CPU。项目自述处于早期。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ voyage-ai 开发的 Python 工具包，分三步处理大规模 agent 日志：�
 
 ## 能力要点
 
-- LLM 驱动的无损日志压缩，GPU/Apple 芯片/CPU 三种后端产出字节一致的归档
-- 运行时为词典查找的快速文本分类，单核每类约 100 MB/秒，预置 9 个安全类别
-- 支持从文本与标签列表训练自定义分类器并保存为 safetensors
-- 自检工具：--verify 解码校验、--doctor 验证机器复现归档
+- 无损压缩：压缩/解压命令行与 Python API，归档跨机器字节一致，含 CRC32 校验与 --verify/--doctor 检查
+- 分类运行时为词典查找，单 CPU 核约每秒 100MB/类，内置 9 类安全分类器并支持自定义训练
+- 文本与二进制输入均支持，非文本回退到 xz
+- 附带 FM-index 语料搜索等研究子项目
 
 ## 适用场景
 
-- 安全审计前压缩留存海量 agent 日志
-- 按钓鱼、提示注入等安全类别批量筛查 agent 日志
-- 训练针对自有日志类别的轻量分类器
+- 压缩归档海量 agent 日志以备后续安全审计
+- 批量筛查日志中的 prompt 注入、钓鱼等安全风险文本
+- 训练自有类别的日志分类器并在多机部署
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ voyage-ai 开发的 Python 工具包，分三步处理大规模 agent 日志：�
 
 > L9: We will soon be swamped with agent logs, like agent traces recording how swarms built our software or did something 
 > L46: Flagging text (ex. phishing or prompt injection) needs a classifier cheap enough to run over every byte. ilogs make
+> L56: ilogs classify messages.txt                   # prints the flagged lines, for 9 safety categories
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d1fbd49fe122` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `633358fcc0ba` · [字段定义](../../DATASET.md)*

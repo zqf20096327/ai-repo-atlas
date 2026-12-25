@@ -1,10 +1,10 @@
 # leondavi/NErlNet
 
-⭐ 54 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/NErlNet) · [官网](https://leondavi.github.io/NErlNet/) · 组织维护
+⭐ 54 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/NErlNet) · [官网](https://leondavi.github.io/NErlNet/) · 个人维护
 
-**面向研究者的 IoT/边缘分布式与联邦学习框架**
+**在 IoT/边缘设备上研究部署分布式与联邦学习的框架**
 
-基于 Erlang/OTP 的分布式机器学习框架：用户以三个 JSON 文件描述集群（设备、数据源、路由器、客户端及所承载的神经网络 worker），框架在单机或多机部署，通过 libtorch 或 ONNX Runtime worker 进行训练与预测，并报告逐 worker/逐链路的 loss、accuracy、吞吐与丢包统计。内置 FedAvg、FedProx、Krum 等联邦策略、差分隐私与压缩更新，支持网络仿真（延迟、抖动、带宽、丢包）。通过 Python API、Jupyter 或 NerlWorld/NerlDesigner 桌面应用驱动；仅支持 Linux 与 macOS。
+Nerlnet 是面向 IoT 与边缘设备的分布式机器学习开源框架：用户用 dc/conn/exp 三个 JSON 描述集群（设备、数据源、路由器、客户端与神经网络 worker），框架将其部署到单机或多设备，流式传输数据，在各 worker 上训练与预测，并输出 loss、准确率、吞吐与丢包等统计。通信层基于 Erlang/OTP（每个实体为 Cowboy HTTP 服务器），worker 通过 NIF 调用 libtorch 或 ONNX Runtime；实验由 NerlWorld/NerlDesigner 桌面应用、Python API 或 Jupyter 驱动。支持 macOS 与 Ubuntu/Debian，经一行安装脚本或源码构建安装。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 以 JSON 声明集群拓扑与联邦策略（FedAvg/FedProx/FedAdam、Krum 等鲁棒聚合）
-- libtorch 与 ONNX Runtime 双推理/训练后端，覆盖 CPU、CUDA、MPS、CoreML
-- 网络仿真为一等实验变量：逐链路延迟/抖动/带宽/丢包与 FP16/bfloat16/int8 量化传输
-- Python ApiServer 与 Jupyter 全程控制，桌面应用 NerlDesigner/NerlWorld 设计与监控
+- 内置联邦学习策略：FedAvg/FedProx/FedAdam、Byzantine 鲁棒聚合、差分隐私、非 IID 划分
+- libtorch 与 ONNX Runtime 双后端，覆盖 CPU/CUDA/MPS/CoreML
+- 网络仿真为一等实验变量：链路延迟、抖动、带宽、丢失与路由策略
+- NerlDesigner/NerlWorld 桌面应用提供集群设计、运行监控与结果对比
 
 ## 适用场景
 
-- 在真实边缘设备上研究联邦学习在网络延迟与丢包条件下的表现
-- 教学场景中让学生先在笔记本单机运行再扩展到教室设备集群
-- 为传感器、摄像头、机器人等设备群原型化端上学习并评估链路规模
+- 在真实边缘设备上做联邦学习实验而非纯仿真
+- 评估不同网络条件（延迟/丢包/带宽）对分布式训练的影响
+- 通过 Python API 或 Jupyter 编排集群实验并导出统计结果
+- 在多台设备上部署推理与训练 worker 并集中监控
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: Nerlnet is an open-source framework for **researching and deploying distributed machine
-> L31: Cowboy), the workers run **libtorch** or **ONNX Runtime**
-> L43: - **Federated learning built in.** Strategies, privacy, compression, topologies and non-IID
+> L28: Nerlnet is an open-source framework for **researching and deploying distributed machine learning
+> L34: The communication layer is written in **Erlang/OTP** (every entity is an HTTP server on
+> L35: Cowboy), workers run **libtorch** or **ONNX Runtime** through
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e452485f06f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `946e3d2540b4` · [字段定义](../../DATASET.md)*

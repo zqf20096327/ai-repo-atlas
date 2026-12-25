@@ -2,9 +2,9 @@
 
 ⭐ 40 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nsgo-dev/nsgo-scenra) · [官网](https://nsgo.dev/scenra/) · 组织维护 · 中文 README
 
-**通过对话让 AI 助手绘制应用界面与流程图的桌面设计器**
+**通过对话让 AI 助手绘制应用界面与流程图的桌面设计工具**
 
-面向应用设计者的桌面工具：在文件夹中用方块、文本、图标与 Tailwind CSS 类绘制手机/平板/桌面设计稿与流程图，可播放交互、管理组件变体与多语言目录，保存为纯文本 .scenra 文件。核心机制是接入用户已有的编码代理（Claude Code、Codex 等），由其在对话中直接读写设计文件；提供 scenra 命令行供脚本或代理驱动运行中的应用，跨 macOS、Windows、Linux，支持英文与简体中文。
+跨平台桌面应用与流程设计器：以文件夹为单位管理屏幕设计稿与流程图，使用盒子、文本、图标、图片和 Tailwind CSS 类绘制手机、平板与桌面界面，可将设计按应用方式播放演示。核心工作方式是与用户已有的编码代理（如 Claude Code、Codex 等）对话，由其提问确认后写出并重绘 `.scenra` 纯文本文件。支持组件共享、变量与多语言目录、`scenra` 命令行驱动运行中的应用、匿名使用统计（可关闭）。需安装 Go 从源码运行，或使用各平台安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 对话式设计：AI 助手绘制屏幕与流程图并直接写入文件
-- 设计稿与流程图保存为纯文本 .scenra 文件
-- 接入 Claude Code、Codex 等用户已有的编码代理
-- 内置 Kiln 支持 3D 模型的导入、动画与导出
+- 对话式驱动编码代理生成并重绘屏幕与流程图，每轮助手操作可整体撤销
+- 以 Tailwind CSS 类绘制设计，纯文本 .scenra 文件存储，支持 Git 变更查看
+- scenra 命令行可从终端、脚本或编码代理驱动运行中的应用
+- 内置 Kiln 支持 3D 模型导入、绑定、动画与导出
 
 ## 适用场景
 
-- 在动手画之前先与 AI 对话草拟应用屏幕与流程
-- 把应用的信息流整理成可版本管理的流程图
-- 与编码代理协作，让它读取并修改设计文件
+- 用自然语言描述应用界面，让助手生成屏幕设计稿
+- 对话绘制业务流程图，如订单处理流程
+- 将设计以可交互方式播放演示给团队
+- 把 .scenra 编辑器嵌入其他 NSGo 应用（scenraview）
 
 ## 场景标签
 
- · 领域:开发工具/UI 设计
+ · 领域:设计/原型工具
 
 ## 证据(README 行号)
 
 > L9:  A desktop app and flow designer where you design an app's screens and flow charts by talking with an AI assistant t
 > L21: - Talk to a coding agent you already use, such as Claude Code, Codex, pi or CodeBuddy Code; it asks what it needs, 
-> L27: - Keep designs and flow charts as plain-text `.scenra` files on macOS, Windows (x64 and ARM64) and Linux, in Englis
+> L20: - Draw phone, tablet and desktop designs from boxes, texts, icons, images and SVG shaped by Tailwind CSS classes, s
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `dd901d7595b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9a0519bf374c` · [字段定义](../../DATASET.md)*

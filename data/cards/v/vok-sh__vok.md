@@ -4,7 +4,7 @@
 
 **零 Python 依赖的本地 LLM 与多模态推理引擎及 LLVM 编译器**
 
-以自举 LLVM 语言（TypeScript 语法）实现的原生推理与编译平台：单一静态二进制提供 OpenAI/Anthropic/MCP 兼容的本地 LLM 服务与 /monitor 监控面板，另有 @vok/ai-media 运行 25+ 多模态模型家族（图像生成/视频/超分/3D GLB/语音克隆/ASR/OCR）。同仓库包含 Vok 编译器、VokDB（PostgreSQL 16 线协议）、实时 Web 应用框架与多语言 VM。提供 CLI 安装脚本与源码构建；标注为 Developer Preview 0.y.z，语法与 ABI 在 1.0 前仍会变动。
+one_liner 里补充：面向需要本地推理与原生开发环境的开发者
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单一原生二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 仪表板
-- 25+ 多模态模型家族进程内 GPU 推理（CUDA/ROCm/Metal），零 Python/PyTorch/ComfyUI
-- 自举 LLVM 编译器，984 KiB 静态二进制，支持 TypeScript 与 Vok 源文件
-- VokDB 采用 PostgreSQL 16 线协议与列式分析
+- 单原生二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 监控面板
+- 零 Python/PyTorch 的 25+ 多模态模型家族：图像生成、视频、TTS/ASR、3D GLB
+- CUDA/ROCm/Metal/CPU 多后端，从 8 GB 笔记本到 H100
+- 自举 LLVM 编译器，生成约 984 KiB 静态原生二进制
 
 ## 适用场景
 
-- 在本地 GPU 上运行 LLM 服务并通过 OpenAI 兼容 API 接入
-- 本地生成图像/视频/3D 资产与语音、转写音频
-- 用 TypeScript 语法编译独立原生程序与实时 Web 应用
-- 自托管带列式 SQL 的 VokDB 数据库
+- 在本地 GPU/CPU 上运行 LLM 并通过 OpenAI 兼容 API 接入
+- 本地生成图像、视频、语音与 3D 资产
+- 构建编译为原生二进制的实时 Web 应用
 
 ## 场景标签
 
-`推理引擎` `多模态` `图像生成` `语音合成` · 领域:内容生成
+`推理引擎` `多模态` `图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Zero-Python local LLM & multimodal (image, video, audio, 3D) inference engine — built in a self-hosted LLVM langua
-> L30: ### Track 1 — Local LLM Serving (CUDA / ROCm / Metal / CPU)
-> L142: |AI inference|`ai`|Local LLM serving (`vok serve`, OpenAI/Anthropic/MCP APIs), diffusion image/video/audio/3D infe
+> L32: One native binary serves OpenAI, Anthropic, and MCP APIs plus a live `/monitor` dashboard on NVIDIA from 8 GB lapto
+> L141: |AI inference|`ai`|Local LLM serving (`vok serve`, OpenAI/Anthropic/MCP APIs), diffusion image/video/audio/3D infe
+> L98: ## Maturity (Developer Preview `0.y.z`)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b7abf588cd83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e83d20930115` · [字段定义](../../DATASET.md)*

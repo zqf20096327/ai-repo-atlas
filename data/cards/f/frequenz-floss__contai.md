@@ -2,9 +2,9 @@
 
 ⭐ 62 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/frequenz-floss/contai) · 个人维护
 
-**用 Docker 沙箱运行 AI CLI 工具，保护宿主系统**
+**用 Docker 沙箱安全运行 AI CLI 工具的脚本**
 
-一个基于 Docker 的沙箱包装脚本，将 OpenCode、Claude Code、Gemini CLI、Codex CLI、Copilot CLI 等预装 AI CLI 工具隔离在容器内运行。启动时按宿主 UID/GID 构建镜像，持久化容器 home 目录，自动挂载当前工作目录，并在启动时自动配置 RTK；内置 pkgx 支持免 root 安装额外工具。主机端仅需 Docker 与 bash；已知问题是目前主要针对 OpenCode 测试。
+一个基于 Docker 的沙箱脚本，把 OpenCode、Codex CLI、Copilot CLI、Gemini CLI、Claude Code 等 AI CLI 工具隔离在容器中运行，避免其直接访问宿主系统。机制包括：宿主 UID/GID 映射保证文件权限、持久化容器 home 目录、自动挂载当前工作目录、启动时自动配置 RTK、可定义 sidecar 容器托管凭据、contai-oauth 辅助完成容器内 OAuth 登录。限制：容器可修改项目且有网络访问；宿主需 Docker 与 bash，可符号链接为工具名直接调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 预装 OpenCode、Codex、Copilot、Gemini、Claude Code、RTK 等工具
-- 宿主 UID/GID 映射与持久化容器 home 目录
-- 启动时自动配置 RTK，并支持 Copilot 项目级集成
-- 提供 contai-oauth 辅助完成容器内工具的浏览器 OAuth 登录
+- 预装 OpenCode、Codex、Copilot、Gemini、Claude Code 等 AI CLI 工具
+- 持久化 home 目录与 UID/GID 映射，容器会话间配置保留
+- sidecar 容器可托管凭据，仅向 AI 容器暴露服务
+- contai-oauth 解决容器内 OAuth 浏览器回调问题
 
 ## 适用场景
 
-- 在容器内安全运行 AI 编码 CLI 而不开放整个系统访问
-- 多台/多用户环境下统一管理 AI CLI 工具的配置与凭据
-- 通过符号链接以原工具名直接调用沙箱内工具
+- 想运行 AI 编码 CLI 但不希望它直接访问整个系统
+- 为 AI 工具持久保存配置并跨会话复用
+- 让 AI 容器调用本地服务而不暴露凭据
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/容器沙箱
 
 ## 证据(README 行号)
 
 > L3: `contai` is a very opinionated Docker-based sandbox for running AI CLI tools
 > L9: - **Sandboxed Environment**: Runs AI CLI tools in an isolated Docker container
-> L35: On the host you need Docker, usable
+> L45: On the host you need Docker, usable
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `89114af452e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `03d6469289b9` · [字段定义](../../DATASET.md)*
