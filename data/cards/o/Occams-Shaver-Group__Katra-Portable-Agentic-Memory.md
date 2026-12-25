@@ -45,13 +45,13 @@ Katra 是一个自包含的记忆设备：以 docker compose 栈（MongoDB + Red
 
 ```mermaid
 xychart-beta
-    title "Occams-Shaver-Group/Katra-Portable-Agentic-Memory 星数(近 3 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-24"]
+    title "Occams-Shaver-Group/Katra-Portable-Agentic-Memory 星数(近 4 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-02 10 → 2026-12-24 12（+2）
+2026-12-02 10 → 2026-12-25 12（+2）
 
 
 ---

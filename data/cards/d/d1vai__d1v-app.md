@@ -41,6 +41,18 @@
 > L57: No agent installed? Use your own key with a service that speaks the OpenAI or Anthropic API, or
 > L69: On iPhone and iPad, D1V works with your cloud projects on d1v.ai and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "d1vai/d1v-app 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `029527324703` · [字段定义](../../DATASET.md)*

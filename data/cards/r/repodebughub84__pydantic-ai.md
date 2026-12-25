@@ -40,6 +40,18 @@ Pydantic AI 是一个 Python agent 框架，用于构建由 LLM 驱动的应用�
 > L19: A backend engineer at a small logistics SaaS, building LLM agents for invoice parsing and dispatch triage. They hav
 > L31: A new agent starts as one file. The user defines a `BaseModel` for the output, instantiates `Agent` with that resul
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "repodebughub84/pydantic-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 197
+    line [49, 184]
+```
+
+2026-12-24 49 → 2026-12-25 184（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2d0ecd1f7480` · [字段定义](../../DATASET.md)*

@@ -38,6 +38,18 @@
 > L3: # ⚡ ChatGPT 网页订阅和苹果订阅有什么区别？（附 CoreGold 绑 Apple Pay 教程）
 > L16: ### 🧭 CoreGold 零基础“傻瓜式”保姆级开卡与绑 Apple Pay 全流程
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 8 --> 10
+    line [9, 9]
+```
+
+2026-12-24 9 → 2026-12-25 9（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `de622051f7e8` · [字段定义](../../DATASET.md)*

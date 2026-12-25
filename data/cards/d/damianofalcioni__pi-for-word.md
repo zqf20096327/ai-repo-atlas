@@ -44,12 +44,12 @@ Pi4Word 是一个 Microsoft Word 任务窗格加载项，通过 @mariozechner/pi
 ```mermaid
 xychart-beta
     title "damianofalcioni/pi-for-word 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-25 16 → 2026-12-24 16（+0）
+2026-11-26 16 → 2026-12-25 16（+0）
 
 
 ---

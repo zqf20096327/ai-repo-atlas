@@ -41,6 +41,18 @@
 > L33: 1. **Multi-Agent Scanning, Deduplication, Search & Filtering**:
 > L49:  - For persistent cross-agent installation, click **Install to Other Agents**. Installation reads local files direc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wuxutian2-bot/skill-dock 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-24 4 → 2026-12-25 8（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f34bad5968d3` · [字段定义](../../DATASET.md)*

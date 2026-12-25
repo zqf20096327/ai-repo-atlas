@@ -47,12 +47,12 @@ StrideBot 是运行在 Telegram 里的金融信息机器人：以自然语言或
 ```mermaid
 xychart-beta
     title "StreetLevelTechLab/stridebot-public 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-25"]
     y-axis "stars" 7 --> 12
     line [8, 11, 11]
 ```
 
-2026-12-20 8 → 2026-12-24 11（+3）
+2026-12-20 8 → 2026-12-25 11（+3）
 
 
 ---

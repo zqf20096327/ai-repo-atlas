@@ -44,13 +44,13 @@ OpenAI 维护的 Model Context Protocol 服务器构建蓝图：提供 Python �
 
 ```mermaid
 xychart-beta
-    title "openai/openai-mcpkit 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-15", "2026-12-21", "2026-12-24"]
+    title "openai/openai-mcpkit 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-15", "2026-12-21", "2026-12-25"]
     y-axis "stars" 87 --> 91
-    line [88, 89, 90, 88, 88]
+    line [89, 90, 88, 88]
 ```
 
-2026-11-25 88 → 2026-12-24 88（+0）
+2026-11-26 89 → 2026-12-25 88（-1）
 
 
 ---

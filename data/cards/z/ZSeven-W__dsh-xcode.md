@@ -42,6 +42,18 @@
 > L41: All 8 tools register on every host, auto-resolve `tabIdentifier` from the active workspace when omitted, and degrad
 > L95: `dsh-xcode` also ships a standalone zero-dependency MCP stdio server + native Codex &amp; Claude Code plugin manife
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZSeven-W/dsh-xcode 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `44073961faf6` · [字段定义](../../DATASET.md)*

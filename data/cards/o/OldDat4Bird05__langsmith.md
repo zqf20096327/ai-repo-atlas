@@ -40,6 +40,18 @@
 > L5:  Langsmith, LLM tracing, agent evaluation, datasets, feedback collection
 > L59: Langsmith is a product of LangChain, Inc. All trademarks belong to their respective owners. Screens, panels, and ev
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OldDat4Bird05/langsmith 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 197
+    line [46, 184]
+```
+
+2026-12-24 46 → 2026-12-25 184（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `66592d3a431b` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Teresis 将多个 AI agent（Claude Code、Codex、Cursor、Hermes 等）的记�
 ```mermaid
 xychart-beta
     title "raitoxlol/teresis 星数(近 4 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-22", "2026-12-25"]
     y-axis "stars" 2 --> 11
     line [3, 9, 10, 10]
 ```
 
-2026-12-09 3 → 2026-12-24 10（+7）
+2026-12-09 3 → 2026-12-25 10（+7）
 
 
 ---

@@ -46,12 +46,12 @@ Android 应用，将 Gemma 4 等本地大模型与 SD-Turbo 图像生成模型�
 ```mermaid
 xychart-beta
     title "raunakpatil/ronie-pocket-offline-mobile-ai 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-21", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-25 3 → 2026-12-24 4（+1）
+2026-11-26 3 → 2026-12-25 4（+1）
 
 
 ---

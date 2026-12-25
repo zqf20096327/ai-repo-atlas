@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "thetechdude124/Adam-Optimization-From-Scratch 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-23 24 → 2026-12-24 24（+0）
+2026-12-23 24 → 2026-12-25 24（+0）
 
 
 ---

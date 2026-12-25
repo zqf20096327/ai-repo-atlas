@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "missingus3r/friday-showcase 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 194 --> 197
-    line [195, 196, 196]
+    title "missingus3r/friday-showcase 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 195 --> 197
+    line [196, 196]
 ```
 
-2026-11-25 195 → 2026-12-24 196（+1）
+2026-11-26 196 → 2026-12-25 196（+0）
 
 
 ---

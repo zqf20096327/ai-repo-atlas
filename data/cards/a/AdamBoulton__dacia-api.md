@@ -42,6 +42,18 @@
 > L21: - **Connect AI assistants & agents:** Feed structured `--json` vehicle data into voice assistants, coding agents, o
 > L101: - Write/control POST actions (`actions/hvac-start`, `kcm charge/start`, `ev/settings` writes) are **not yet verifi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AdamBoulton/dacia-api 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
+```
+
+2026-12-24 16 → 2026-12-25 17（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d753bdf606de` · [字段定义](../../DATASET.md)*

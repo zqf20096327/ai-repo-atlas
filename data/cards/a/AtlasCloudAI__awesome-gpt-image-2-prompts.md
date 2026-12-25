@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AtlasCloudAI/awesome-gpt-image-2-prompts 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 55 --> 58
+    line [57, 56]
 ```
 
-2026-11-25 57 → 2026-12-24 57（+0）
+2026-11-26 57 → 2026-12-25 56（-1）
 
 
 ---

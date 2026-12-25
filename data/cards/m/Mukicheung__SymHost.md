@@ -2,9 +2,9 @@
 
 ⭐ 160 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Mukicheung/SymHost) · 个人维护 · 中文 README
 
-**围绕本机 AI 编程工具的记忆检索、交互客户端与 Token 账单套件**
+**个人 AI 系统：多机总控、三栏工作台与本地记忆库**
 
-由四个子模块组成的本地运行开源套件：ai-token-ledger 扫描本机 Antigravity、Claude Code、Codex CLI 会话并按官方 API 标价核算 Token 账单；palimpsest/chat-recall 将 AI 会话存入 SQLite FTS5 + CJK Bigram 索引做跨会话记忆检索并可挂载进 Antigravity 与 Claude Code；agy-suite 提供三栏网页工作台与 macOS 汉化；ai-town 提供桌面总控台、同步网关与 SwiftUI iOS 26 客户端。通过一键脚本启动，iOS 端编译需 macOS + Xcode 26+。
+由四个模块组成的本地优先个人 AI 计算系统：ai-town 提供跨多机/NAS 的硬件与服务遥测总控、会话流转网关及原生 iOS 26 Liquid Glass 客户端；agy-suite 提供三栏并发 agent 工作台与移动 PWA；palimpsest 基于 SQLite FTS5 实现跨 Claude Code、Codex CLI、Antigravity 的本地会话记忆检索；另有本地 token 用量统计工具。零 pip/npm 运行时依赖，数据全部留在本地磁盘。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 扫描去重本机 Antigravity/Claude Code/Codex CLI 会话并核算美元与人民币 Token 账单
-- SQLite FTS5 + CJK Bigram 本地记忆检索库，零 pip 依赖，可挂载为 Claude Code/Antigravity 技能
-- 三栏网页工作台支持三套主题与 Android/iOS 全屏 PWA 客户端
-- 各子模块内置 AGENTS.md 说明，可将代码包直接交给 AI 编程工具重构
+- 三栏并发工作台：工作区、任务流与 20+ 并发 subagent 同屏呈现
+- SQLite FTS5 + CJK Bigram 本地记忆引擎，跨工具 sub-10ms 检索
+- 多机/NAS 硬件端口遥测总控与 iOS 26 原生客户端
+- 零 pip/npm 运行时依赖，会话与索引 100% 本地
 
 ## 适用场景
 
-- 统计我在多个 AI 编程 CLI 上消耗的 Token 与账单
-- 让 Claude Code 在新会话中联想检索我过往的提问与回答
-- 在手机上查看本机 AI 会话与多机状态
+- 在桌面浏览器和 iPhone 之间同步接管 AI agent 会话
+- 让新会话召回跨 Claude Code/Codex/Antigravity 的历史工程决策
+- 统计本地多 agent 的 token 用量与开销
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: 这是一套运行在你自己电脑上的个人 AI 原生交互、长期记忆与算力账单底座。它不把工作流寄生在第三方聊天软件里，而是直接围绕你本机的 AI 编程与桌面环境（Google Antigravity、Claude Code、OpenAI C
-> L45: - **留白系统 · 轻量记忆检索库（`palimpsest/chat-recall/`，推荐首选）**
-> L51: - **我们的 AGY（`agy-suite/`）**
+> L3: **A local-first personal AI compute system synced across every screen — live agent session handoff across a 3-pane w
+> L54: - **Noise-Stripped SQLite FTS5 + CJK Bigram Engine**: Single-file Python stdlib engine (`palimpsest/chat-recall/rec
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Mukicheung/SymHost 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 2 --> 90
-    line [9, 83]
+    title "Mukicheung/SymHost 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 0 --> 175
+    line [9, 83, 160]
 ```
 
-2026-12-23 9 → 2026-12-24 83（+74）
+2026-12-23 9 → 2026-12-25 160（+151）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8fe1b35a0d30` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9427d24bcab2` · [字段定义](../../DATASET.md)*

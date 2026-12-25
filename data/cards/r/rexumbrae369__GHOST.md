@@ -40,6 +40,18 @@ GHOST 将一个目标转为 schema 校验的计划，按 deny-by-default 策略�
 > L11: GHOST turns a goal into a schema-validated plan, authorizes each step against a deny-by-default
 > L61: |`ghost-gateway`, `ghost-providers`|Go|HTTP and SSE edge, provider adapters, router (#231)|Yes, on the request path
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rexumbrae369/GHOST 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `93298daa3036` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ DeepSeek Harness 的非官方社区源码分支，不改变 Agent Loop、模型�
 
 ```mermaid
 xychart-beta
-    title "ayuanwong/dsh-ux 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "ayuanwong/dsh-ux 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 13 --> 16
-    line [15, 14]
+    line [15, 14, 15]
 ```
 
-2026-11-25 15 → 2026-12-24 14（-1）
+2026-11-26 15 → 2026-12-25 15（+0）
 
 
 ---

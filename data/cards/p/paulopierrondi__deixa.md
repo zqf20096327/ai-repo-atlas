@@ -42,6 +42,18 @@
 > L28: |Local transcription|Cloud API|**Whisper Large v3 Turbo** on Apple Silicon|
 > L50: - Every session starts **100% local** using `gemma4:12b-it-qat` on a dedicated Ollama lane (`127.0.0.1:11435`) with
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paulopierrondi/deixa 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f56ac19b5eb6` · [字段定义](../../DATASET.md)*

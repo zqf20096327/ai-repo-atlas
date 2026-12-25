@@ -2,9 +2,9 @@
 
 ⭐ 152 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**自托管 LLM 代理网关：给需要隐私合规的团队做访问控制与用量管理**
+**自托管零知识 LLM 代理与网关：访问控制、用量追踪与隐私保护**
 
-用 Go 编写的自托管 LLM 代理与 AI 网关，部署在应用与各家 LLM 提供商之间，提供 OpenAI 兼容接口、API key 管理、org/team/user RBAC、速率与 token 预算、多部署负载均衡与故障转移、用量追踪。架构上不存储、不记录任何 prompt/响应内容，只记录元数据（调用者、模型、token 数、延迟），内置 PII 匿名化与 MCP 网关，定位为面向 GDPR 合规场景的团队私有部署。单二进制运行，数据库默认 SQLite，可选 PostgreSQL。
+用 Go 编写的自托管 LLM 代理，位于应用与多个 LLM 提供商之间，提供 org/team/user/key 层级 RBAC、虚拟 API key、速率限制、token 与成本预算、模型别名路由、多部署负载均衡与自动故障转移。采用零知识架构：仅存元数据，prompt 与响应内容不落盘。内置 MCP 网关（外部 MCP 服务器代理、访问控制、会话管理）与 WASM 沙箱 Code Mode。部署方式包括二进制、Docker、Helm；提供 Pro/Enterprise/Enterprise Plus 付费版本及 30 天试用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识代理架构：prompt/响应内容不落盘，仅追踪元数据
-- OpenAI 兼容代理并提供 Anthropic /v1/messages 与 /v1/responses 原生转发
-- MCP 网关：外部 MCP 服务器代理、访问控制与 Code Mode（WASM 沙箱 JS 编排工具调用）
-- 负载均衡、自动故障转移、熔断器与健康感知路由
+- 零知识架构：prompt/响应内容不存储不落盘，仅记录元数据
+- 多提供商路由与多部署负载均衡（round-robin/least-latency/weighted/priority）与自动故障转移
+- MCP 网关：代理外部 MCP 服务器，Code Mode 在 WASM 沙箱中编排多工具调用
+- RBAC 层级、速率限制、token/成本预算与用量导出（CSV/JSON）
 
 ## 适用场景
 
-- 为团队自托管 LLM 基础设施提供统一的访问控制与用量看板
-- 因隐私或合规要求不能记录 prompt 的组织接入多家 LLM 提供商
-- 多提供商环境下做模型别名、负载均衡与故障转移
-- 通过 MCP 网关对内部 MCP 工具做访问控制与会话管理
+- 为团队自托管 LLM 基础设施建立统一控制平面与密钥管理
+- 因隐私或合规（GDPR）要求不能记录 prompt/响应的场景
+- 多提供商环境下实现模型别名、负载均衡与故障转移
+- 统一代理与管控 MCP 服务器工具调用
 
 ## 场景标签
 
@@ -40,20 +40,20 @@
 
 > L13: **A privacy-first LLM proxy and AI gateway for teams that take control seriously.**
 > L15: VoidLLM is a self-hosted LLM proxy that sits between your applications and LLM providers - OpenAI, Anthropic, Azure
-> L49: Your apps speak the OpenAI API to VoidLLM. It authenticates the key, applies RBAC, rate limits and budgets, resolve
+> L131: |MCP gateway|Proxy external MCP servers with access control and session management|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "voidmind-io/voidllm 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25"]
     y-axis "stars" 147 --> 153
     line [149, 150, 149, 148, 149, 150, 151, 152, 152]
 ```
 
-2026-11-25 149 → 2026-12-24 152（+3）
+2026-11-26 149 → 2026-12-25 152（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8e29f3bd8b57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2406bbfc5460` · [字段定义](../../DATASET.md)*

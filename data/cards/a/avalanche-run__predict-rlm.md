@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "avalanche-run/predict-rlm 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 436 --> 439
-    line [437, 438, 438]
+    title "avalanche-run/predict-rlm 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 437 --> 439
+    line [438, 438]
 ```
 
-2026-11-25 437 → 2026-12-24 438（+1）
+2026-11-26 438 → 2026-12-25 438（+0）
 
 
 ---

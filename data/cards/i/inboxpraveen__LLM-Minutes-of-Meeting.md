@@ -2,9 +2,9 @@
 
 ⭐ 177 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/LLM-Minutes-of-Meeting) · [官网](https://inboxpraveen.github.io/projects/project-8.html) · 个人维护
 
-**自托管会议纪要生成器：上传录音录像，出讲者标注转录与结构化纪要**
+**把会议录音转成转录、决定事项与行动项的自托管工具**
 
-本地部署的 Web 应用：上传会议录音或视频，经所选转录服务（Deepgram、AssemblyAI、ElevenLabs Scribe、Sarvam AI、任意 OpenAI 兼容端点或本地 Whisper）转为讲者标注文本，再由任意 OpenAI 兼容 LLM（含 Ollama/LM Studio/vLLM 本地模型）生成会议纪要。长录音分段处理再合并；后台任务基于 Celery 与 Redis，提供进度、取消与重试。所有数据与加密的 API key 存储在本机目录。推荐 Docker Compose 部署，也可用 Python 3.10+、ffmpeg 与 Redis 从源码运行。
+自托管的 Web 应用：上传会议录音/视频后经 Celery+Redis 后台任务完成转写与 LLM 摘要，输出带说话人标签的转录、决定与行动项，长录音分段处理后合并以绕过上传与上下文限制。转写与摘要的后端在设置页自由切换，支持本地模型与多家云服务，API key 加密存于本地目录。Docker 一键启动，提供健康检查、Prometheus 指标与任务取消/重试。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 讲者标注转录与 LLM 总结，转录与摘要服务均可在应用内切换
-- 长录音分段转录合并，不受上传限制与上下文窗口约束
-- 本地 Whisper 可选无 API key 转录，数据全部留在本机
-- Celery/Redis 后台任务、健康检查端点与 Prometheus 指标
+- 转写后端可选 Deepgram/AssemblyAI/ElevenLabs/Sarvam 或本地 Whisper（无 API key）
+- 摘要接任意 OpenAI 兼容端点，含 Ollama/LM Studio/vLLM 本地运行
+- Celery+Redis 后台任务，支持进度、取消与重试，长录音分段合并
+- 数据全部留存本地，无遥测，API key 加密存储
 
 ## 适用场景
 
-- 把每周例会录像整理成分派到人的行动项纪要
-- 在自有服务器上处理敏感会议录音，数据不出本机
-- 无 API key 场景下用本地 Whisper + Ollama 完成全流程
+- 把团队会议录像整理成带行动项的会议纪要
+- 本地运行 Whisper 与本地 LLM，敏感会议音频不出机器
+- 处理超长录音并追踪转写/摘要任务状态
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L9: Upload a meeting recording, get structured minutes back. Transcription and summarisation run on
-> L17: - **Your choice of transcription** — Deepgram, AssemblyAI, ElevenLabs Scribe, Sarvam AI, any
-> L19: - **Your choice of LLM** — any OpenAI-compatible API: OpenAI, OpenRouter, Groq, Together, Fireworks,
+> L1: MoM AI. Recorded meetings become summaries, decisions and action items.
+> L11: Upload a meeting recording, get structured minutes back. Transcription and summarisation run on
+> L22:  Mistral, Cerebras, Anthropic, Gemini, or Ollama / LM Studio / vLLM on your own hardware
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "inboxpraveen/LLM-Minutes-of-Meeting 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
     y-axis "stars" 175 --> 178
     line [176, 177, 177]
 ```
 
-2026-11-25 176 → 2026-12-24 177（+1）
+2026-11-26 176 → 2026-12-25 177（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `d729ef57ddde` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `926ce24573d1` · [字段定义](../../DATASET.md)*

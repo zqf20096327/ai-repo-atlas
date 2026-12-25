@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiddevgen-dev/aidevgen-engine 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 33 --> 46
-    line [34, 45]
+    title "aiddevgen-dev/aidevgen-engine 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 53
+    line [34, 45, 52]
 ```
 
-2026-12-23 34 → 2026-12-24 45（+11）
+2026-12-23 34 → 2026-12-25 52（+18）
 
 
 ---

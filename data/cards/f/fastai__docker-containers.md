@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "fastai/docker-containers 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-24"]
+    title "fastai/docker-containers 星数(近 3 点)"
+    x-axis ["2026-12-02", "2026-12-24", "2026-12-25"]
     y-axis "stars" 181 --> 184
-    line [182, 183]
+    line [182, 183, 183]
 ```
 
-2026-12-02 182 → 2026-12-24 183（+1）
+2026-12-02 182 → 2026-12-25 183（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L5:  Synapse Audio Dune 4 - wavetable synth, virtual analog, modulation matrix, VST plugin
 > L59: Synapse Audio and Dune are trademarks of Synapse Audio Software. This page is an independent write up by a user and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mergedataold/synapse-audio-dune-4 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 203
+    line [49, 189]
+```
+
+2026-12-24 49 → 2026-12-25 189（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7d68731fc8d1` · [字段定义](../../DATASET.md)*

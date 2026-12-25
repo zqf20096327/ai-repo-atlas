@@ -40,6 +40,18 @@
 > L3:  Status Stable&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026
 > L59: Vectara is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "eko-reddy/vectara 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 43 --> 202
+    line [56, 189]
+```
+
+2026-12-24 56 → 2026-12-25 189（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ec033fd09f9d` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L25: The index is the part I touch constantly. I keep a few project roots registered, and instead of digging through Exp
 > L31: I make the root and register it, then drop a small agent file at the top with two or three tasks. Nothing fancy on 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "micha3l8/agent-os 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 202
+    line [48, 188]
+```
+
+2026-12-24 48 → 2026-12-25 188（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `83a77d4d1534` · [字段定义](../../DATASET.md)*

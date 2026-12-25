@@ -46,12 +46,12 @@ falkordb-ts 提供 Node.js 环境下连接 FalkorDB 图数据库的 TypeScript �
 ```mermaid
 xychart-beta
     title "FalkorDB/falkordb-ts 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
     y-axis "stars" 53 --> 56
     line [55, 54, 54]
 ```
 
-2026-11-25 55 → 2026-12-24 54（-1）
+2026-11-26 55 → 2026-12-25 54（-1）
 
 
 ---

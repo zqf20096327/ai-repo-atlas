@@ -45,13 +45,13 @@ Tauri 桌面应用，在用户已安装的 Claude Code（或 Codex）CLI 之上�
 
 ```mermaid
 xychart-beta
-    title "itsfutsy/OmegaStar 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 15 --> 22
-    line [16, 19, 21, 21]
+    title "itsfutsy/OmegaStar 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 18 --> 22
+    line [19, 21, 21]
 ```
 
-2026-11-25 16 → 2026-12-24 21（+5）
+2026-11-26 19 → 2026-12-25 21（+2）
 
 
 ---

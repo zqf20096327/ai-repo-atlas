@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chaserbisoninterface/Batch-AI-Image-Upscale-Prep 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 17 --> 21
-    line [20, 19, 18]
+    title "chaserbisoninterface/Batch-AI-Image-Upscale-Prep 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 13 --> 21
+    line [20, 19, 18, 14]
 ```
 
-2026-12-14 20 → 2026-12-24 18（-2）
+2026-12-14 20 → 2026-12-25 14（-6）
 
 
 ---

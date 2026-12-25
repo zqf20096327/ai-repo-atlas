@@ -45,12 +45,12 @@ University of Trieste 2026/2027 学年《人工智能导论》课程的辅导材
 ```mermaid
 xychart-beta
     title "frekkoz3/Introduction-to-Artificial-Intelligence-2026-2027 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-25 13 → 2026-12-24 13（+0）
+2026-11-26 13 → 2026-12-25 13（+0）
 
 
 ---

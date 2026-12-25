@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Intelligent-Internet/opencode-a2a 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    title "Intelligent-Internet/opencode-a2a 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-24", "2026-12-25"]
     y-axis "stars" 41 --> 47
-    line [42, 44, 46]
+    line [42, 44, 46, 46]
 ```
 
-2026-11-25 42 → 2026-12-24 46（+4）
+2026-11-26 42 → 2026-12-25 46（+4）
 
 
 ---

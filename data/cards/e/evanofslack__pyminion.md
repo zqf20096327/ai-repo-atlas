@@ -46,12 +46,12 @@ Pyminion 是实现 Dominion（领土）卡牌游戏规则与逻辑的 Python 库
 ```mermaid
 xychart-beta
     title "evanofslack/pyminion 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-11-25 24 → 2026-12-24 24（+0）
+2026-11-26 24 → 2026-12-25 24（+0）
 
 
 ---

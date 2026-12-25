@@ -41,6 +41,18 @@ Kujo 是一门以 Rust 编写运行时的编程语言，定位为本地优先自
 > L124: Core AI-native runtime mechanisms are implemented for deterministic request hashing, offline record/replay cassett
 > L173: Kujo keeps deterministic mechanisms in the runtime and leaves provider routing,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kujolang/kujo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 28
+    line [16, 27]
+```
+
+2026-12-24 16 → 2026-12-25 27（+11）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `104e674d6769` · [字段定义](../../DATASET.md)*

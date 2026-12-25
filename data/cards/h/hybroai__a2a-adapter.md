@@ -2,9 +2,9 @@
 
 ⭐ 114 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hybroai/a2a-adapter) · [官网](https://pypi.org/project/a2a-adapter/) · 组织维护
 
-**把各类 AI agent 封装为 A2A 协议服务器的 SDK 与 CLI**
+**把任意 AI agent 包装成 A2A 协议服务器的 SDK 与 CLI**
 
-a2a-adapter 通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生命周期与流式输出，将 agent CLI、本地 agent、工作流引擎和 Python agent 框架封装为 A2A 服务器。提供两种用法：Python SDK（pip 安装，按框架装 extras，几行代码用 serve_agent 起服务）和 CLI（uv tool/pipx 安装，一条命令把 Claude Code、Pi 等本地 agent 暴露为 A2A 服务器）。需要 Python 3.11+；不安装被封装的 agent 本身；远程暴露需自行绑定 0.0.0.0 并配 auth_token。
+通过官方 A2A SDK 提供 AgentCard 生成、JSON-RPC、任务生命周期与流式输出，将 agent CLI、本地 agent、工作流引擎和 Python agent 框架封装为 A2A (Agent-to-Agent) 协议服务器。提供两种用法：Python SDK（几行代码接入自有 agent，可按框架安装 extras）与 CLI（一条命令把 Claude Code、Pi 等本地 agent 暴露为 A2A 服务）。需 Python 3.11+；不负责安装被包装的 agent；默认绑定 127.0.0.1，远程访问需自行配置 token；多数内置适配器仅读取文本，附件需适配器显式启用。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@ a2a-adapter 通过官方 A2A SDK 处理 AgentCard 生成、JSON-RPC、任务生�
 
 ## 能力要点
 
-- 支持 14 种适配器：Claude Code、Codex、Antigravity CLI、Pi、omp、OpenClaw、n8n、LangGraph、LangChain、CrewAI、Ollama、Hermes Agent、DeepSeek Harness 及自定义 Python 函数
-- 自动生成 AgentCard 并提供 /.well-known/agent-card.json 端点
-- CLI 一条命令将本地 agent 作为 A2A 服务器启动，支持 -- 透传底层 agent 参数
-- 图片输入支持（PNG/JPEG 等格式、大小与数量限制可配置）
+- Python SDK 与 CLI 两种接入方式，auto 生成 Agent Card（/.well-known/agent-card.json）
+- 内置 14+ 适配器：Claude Code、Codex、Antigravity CLI、Pi、n8n、LangGraph、CrewAI、Ollama 等
+- 支持流式输出（部分适配器）、认证 token、ASGI 挂载（to_a2a）
+- 支持 Python callable 与自定义类的扩展适配器
 
 ## 适用场景
 
-- 让自研 Python agent 或工作流引擎对外提供 A2A 协议接口
-- 把本地 Claude Code/Pi 等 CLI agent 一键挂到 A2A 服务器供客户端调用
-- 在 n8n/LangGraph 等已有框架项目上加 A2A 接入能力
+- 把自己写的 agent 几行代码暴露为 A2A 协议服务器
+- 把本地 CLI agent（如 Claude Code、Pi）无代码地发布到 A2A
+- 在多 agent 体系中让不同框架的 agent 通过 A2A 互操作
 
 ## 场景标签
 
- · 领域:AI 基础设施/agent 协议适配
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: **Make any AI agent an A2A Protocol server: a few lines of Python for your own
 > L10: `a2a-adapter` wraps agent CLIs, local agents, workflow engines, and Python agent
 > L11: frameworks behind the A2A (Agent-to-Agent) Protocol.
+> L12: It handles AgentCard generation, JSON-RPC, task lifecycle, and streaming through
+> L13: the official A2A SDK, so your adapter only needs to invoke the underlying agent.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "hybroai/a2a-adapter 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-23", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-09", "2026-12-12", "2026-12-19", "2026-12-23", "2026-12-25"]
     y-axis "stars" 107 --> 115
     line [108, 109, 110, 112, 113, 114, 114]
 ```
 
-2026-11-25 108 → 2026-12-24 114（+6）
+2026-11-26 108 → 2026-12-25 114（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `b2506e13215c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9fba90858d47` · [字段定义](../../DATASET.md)*

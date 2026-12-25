@@ -41,6 +41,18 @@
 > L3: **Fast time-series feature extraction for Python, powered by a native Rust engine.**
 > L13: Kymora borrows contiguous NumPy buffers directly via PyO3, releases the GIL, and computes curated feature catalogs 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kymora-org/Kymora 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d1026901117d` · [字段定义](../../DATASET.md)*

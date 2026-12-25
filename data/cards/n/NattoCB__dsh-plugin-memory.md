@@ -41,6 +41,18 @@ DeepSeek Harness (DSH) 的记忆插件：以用户画像、项目索引+主题�
 > L16: > A persistent five-layer memory system for DeepSeek Harness (DSH): a user profile (L1), a per-project semantic ind
 > L28: - 🛠️ **Six agent tools** registered via `ctx.tools.register` (`defineTool` from `@deepseek-ai/dsh-tools`):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NattoCB/dsh-plugin-memory 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-24 16 → 2026-12-25 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `37ba887c6aa8` · [字段定义](../../DATASET.md)*

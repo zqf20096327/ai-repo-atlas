@@ -2,9 +2,9 @@
 
 ⭐ 320 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/MicTx/spec-harness) · 个人维护 · 中文 README
 
-**给 AI 编程智能体提供任务包工作流与 Git 门禁的 CLI**
+**给 AI 编程智能体用的两相任务包工作流 CLI**
 
-两相任务包工作流工具：先冻结目标与验收标准，再按证据执行、恢复和交付，通过 Git 门禁约束长期改动。提供单一 /spec 技能入口（plan/run/repair/check/push/doctor/status/purge/learn 子意图），支持多宿主安装（原生插件包、npx skills、uv tool install）与自动探测宿主 hook，更新 CLI 支持国内镜像。需要 Python 3.9+、Git、Bash。代码采用 PolyForm Noncommercial 1.0.0，商业使用需另行授权。
+以 CLI/插件形式安装到多个 Agent 宿主的任务包工作流工具：先冻结目标与验收，再按证据执行、恢复和交付，通过 Git 门禁（freeze、worktree、推送授权）管理长期改动。提供单一 /spec 入口路由规划、续跑、修复、检查、推送等子意图，支持 /spec doctor 运行时自检、update 更新与国内镜像，并从任务包与 Git 记录学习业务级 skill。代码许可为 PolyForm Noncommercial，商业使用需另行授权。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- /spec 单一入口覆盖规划、执行、修复、交付与维护子命令
-- 安装器自动探测宿主并只写入自身 hook，支持 DRY_RUN 预览
-- update 命令支持 GitHub 与国内镜像双源及发布包校验
-- 运行态临时文件写入 .git/info/exclude，不改写提交历史
+- 两相工作流：先冻结目标与验收，再按证据执行交付
+- 单一 /spec 入口路由 plan/run/repair/check/push 等子意图
+- 自动探测并安装到多个 Agent 宿主，含宿主 hook 写入与备份
+- 提供 update 命令与国内镜像源（--source china）
 
 ## 适用场景
 
-- 让 AI 编程智能体按冻结的验收标准执行长期改动
-- 对智能体交付做证据与 Git 门禁校验
-- 多宿主（Claude Code/Gemini CLI/Codex 等）统一安装与更新任务包工作流
+- 让 AI 编程智能体按可验证范围和证据门禁处理长期改动
+- 管理智能体任务包的规划、恢复与授权推送交付
+- 在 Claude Code/Gemini CLI/Codex 等宿主中统一工作流规范
 
 ## 场景标签
 
@@ -45,13 +45,13 @@
 ```mermaid
 xychart-beta
     title "MicTx/spec-harness 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-25"]
     y-axis "stars" 315 --> 321
     line [316, 317, 318, 320, 320]
 ```
 
-2026-11-25 316 → 2026-12-24 320（+4）
+2026-11-26 316 → 2026-12-25 320（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `3307b16f2ccf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `24909a791c4c` · [字段定义](../../DATASET.md)*

@@ -42,13 +42,13 @@ NeoHaskell 是 Haskell 的方言及应用框架，保留 Haskell 类型安全，
 
 ```mermaid
 xychart-beta
-    title "neohaskell/NeoHaskell 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-24"]
-    y-axis "stars" 347 --> 351
-    line [348, 349, 350, 350]
+    title "neohaskell/NeoHaskell 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
+    y-axis "stars" 348 --> 351
+    line [349, 350, 350]
 ```
 
-2026-11-25 348 → 2026-12-24 350（+2）
+2026-11-26 349 → 2026-12-25 350（+1）
 
 
 ---

@@ -47,12 +47,12 @@ Tamtree 是一个 agent-first 的工作流编排器：在可视化编辑器中�
 ```mermaid
 xychart-beta
     title "tamtree-ai/tamtree 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-24 4（+0）
+2026-12-21 4 → 2026-12-25 4（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Luisliuu/DeepSnooker 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 6 --> 11
-    line [7, 10]
+    title "Luisliuu/DeepSnooker 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 12
+    line [7, 10, 11]
 ```
 
-2026-12-23 7 → 2026-12-24 10（+3）
+2026-12-23 7 → 2026-12-25 11（+4）
 
 
 ---

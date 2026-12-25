@@ -39,6 +39,18 @@
 > L18: ## The user
 > L60: Audio Ease and 360 Pan Suite are trademarks of their respective owner. This page is an independent write-up and is 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Popovricardo2005/audio-ease-360-pan-suite 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 188
+    line [49, 176]
+```
+
+2026-12-24 49 → 2026-12-25 176（+127）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `63cf4d64a14b` · [字段定义](../../DATASET.md)*

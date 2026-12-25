@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "chandraputrajogja-sudo/coregold-usdt-vcc-black-forest-labs-flux-3-1-image-ecommerce-design-billing-guide 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 0 --> 80
-    line [3, 6, 35, 42, 50, 57, 73]
+    line [3, 6, 35, 42, 50, 57, 73, 73]
 ```
 
-2026-12-16 3 → 2026-12-24 73（+70）
+2026-12-16 3 → 2026-12-25 73（+70）
 
 
 ---

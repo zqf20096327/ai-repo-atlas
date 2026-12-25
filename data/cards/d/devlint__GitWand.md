@@ -1,10 +1,10 @@
 # devlint/GitWand
 
-⭐ 207 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 个人维护
+⭐ 207 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/devlint/GitWand) · [官网](https://gitwand.app) · 组织维护
 
-**给开发者的桌面 Git 客户端：自动消解无需决策的合并冲突**
+**带确定性冲突自动解决引擎的桌面 Git 客户端（Tauri 2 + Rust）**
 
-基于 Tauri 2 + Rust + Vue 3 的跨平台桌面 Git 客户端，覆盖日常流程（变更、历史、分支、同步、PR），核心是一个确定性冲突解决引擎：合并/rebase/cherry-pick 停止时，自动解决无需人工决策的 hunk，其余带置信度与决策轨迹交还用户。同一引擎以库（@gitwand/core）、CLI、MCP server 和 VS Code 扩展分发。本地优先，无账户要求；AI 功能全部可选（提交信息、hunk 级审查、冲突解决建议等），支持 Claude API、OpenAI 兼容端点、Ollama 或本地 CLI agent。通过 Releases 安装包或 brew 安装。
+面向 macOS/Linux/Windows 的本地优先 Git 桌面客户端，覆盖日常变更、历史、分支、同步与 PR 工作流。核心是确定性冲突解决引擎：merge/rebase/cherry-pick 停止时，自动解决无需决策的 hunk（12 个模式中 8 个自动应用），其余给出置信度、解释与决策轨迹，并提供合并前模拟的 Conflict Predictor。同一引擎以库、CLI、MCP server 与 VS Code 扩展分发。所有 AI 功能可选且需明确授权，无账户要求，数据不出本机。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 确定性冲突引擎：12 个模式中 8 个自动应用，附带置信度与决策轨迹
-- 格式感知合并（JSON、YAML、lockfile、Vue、Cargo、Dockerfile 等）与 Conflict Predictor 预演合并
-- 同一引擎分发为库、CLI、MCP server 与 VS Code 扩展
-- AI 功能可选：支持 Claude API、OpenAI 兼容端点、Ollama 及本地 CLI agent
+- 8 个确定性模式自动解决平凡冲突，其余 hunk 给出解释与决策轨迹
+- Conflict Predictor 用 git merge-tree 预演合并，只停在需要人工的 hunk
+- 同一引擎提供 @gitwand/core 库、CLI、MCP server 与 VS Code 扩展
+- 支持 GitHub/GitLab/Bitbucket/Azure DevOps/Gitea/Forgejo 的 PR 审查与合并
 
 ## 适用场景
 
-- 让琐碎的合并冲突自动解决，只处理真正需要决策的 hunk
-- 一站式管理 stacked branches、worktree 环境与跨仓库工作区
-- 在桌面端浏览、审查并合并六个主流 forge 的 Pull Request
-- 把 AI agent 任务隔离在独立 worktree 中运行并合并回主分支
+- 合并/变基时自动处理无需决策的冲突 hunk
+- 跨多个仓库管理 PR、issue 与待办事项
+- 在隔离 worktree 中运行 AI agent 并合并回其产出
+- 通过 MCP server 让 AI agent 调用冲突解决引擎
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:开发者工具/版本控制
 
 ## 证据(README 行号)
 
@@ -46,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "devlint/GitWand 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
+    title "devlint/GitWand 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25"]
     y-axis "stars" 198 --> 208
-    line [199, 200, 199, 201, 202, 204, 205, 206, 207, 207]
+    line [200, 199, 201, 202, 204, 205, 206, 207, 207]
 ```
 
-2026-11-25 199 → 2026-12-24 207（+8）
+2026-11-26 200 → 2026-12-25 207（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f95d0944fe8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b5bd0650e3ae` · [字段定义](../../DATASET.md)*

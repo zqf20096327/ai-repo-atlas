@@ -2,9 +2,9 @@
 
 ⭐ 563 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
 
-**从数学到自主飞行的无人机工程自学习课程**
+**从零到自主飞行的机器人/AI 自学课程路径**
 
-一份自底向上的工程学习路线图，覆盖线性代数、李群、现代 C++、高性能计算、机器学习、2D/3D 视觉、状态估计、SLAM、机器人动力学、规划控制、嵌入式系统与四旋翼自主飞行共 12 个阶段。规则是先在纸上推导数学，再脱离库抽象从零实现核心算法，用现代 C++ 编写面向实时约束的软件架构。手写笔记、证明与验证实现按目录维护，适合自学机器人与自主系统的学习者。
+一个自下而上的工程课程仓库，规划从数学基础（线性代数、李群、概率、优化）、现代 C++ 与 HPC、机器学习、2D/3D 视觉、状态估计与 SLAM、机器人动力学仿真、规划控制，到嵌入式硬件与四旋翼自主飞行的学习路线，覆盖 12 个阶段。组织方式为每阶段目录下的推导、证明、手写笔记与从零验证实现，不依赖库抽象；最终指向 GPS 拒止导航与 Jetson/TensorRT 边缘部署。MIT 许可，含 CI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 12 阶段路线图：数学基础 → C++ 系统 → 感知/SLAM → 控制 → 嵌入式 → 自主飞行
-- 强调从零实现算法、不用库抽象，附手写推导与验证实现
-- 涵盖 ROS 2、Gazebo/Isaac Sim 仿真、PX4/Ardupilot、MAVLink 等机器人技术栈
-- GPS 拒止导航与边缘 AI 推理部署（Jetson、TensorRT）主题
+- 12 阶段课程路线：数学→C++/HPC→ML→视觉→SLAM→控制→嵌入式→自主飞行
+- 规则：先纸面推导，算法从零实现，不用库抽象
+- 涵盖 ROS 2、Gazebo/Isaac Sim 仿真、PX4/Ardupilot 与 MAVLink
+- 方向涵盖 GPU 编程（CUDA）与边缘 AI 推理部署
 
 ## 适用场景
 
-- 想从数学原理起步系统自学机器人与自主飞行
-- 按路线图从零实现感知、SLAM 与控制算法
-- 准备从事无人机嵌入式与飞控开发的学习路径规划
+- 自学机器人与自主系统的完整数学和工程基础
+- 按路线图从零实现感知、SLAM 与飞控算法
+- 为无人机 GPS 拒止导航与边缘部署储备知识
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L3: from first principles to autonomous flight: a ground-up engineering curriculum covering mathematics, modern c++, per
-> L7: that is why every concept in this repository follows one rule: derive the mathematics on paper first, implement core
+> L5: from first principles to autonomous flight: a ground-up engineering curriculum covering mathematics, modern c++, per
+> L9: that is why every concept in this repository follows one rule: derive the mathematics on paper first, implement core
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "emrealtindag/ai-path 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 170 --> 513
-    line [198, 249, 292, 389, 485]
+    title "emrealtindag/ai-path 星数(近 6 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 162 --> 599
+    line [198, 249, 292, 389, 485, 563]
 ```
 
-2026-12-20 198 → 2026-12-24 485（+287）
+2026-12-20 198 → 2026-12-25 563（+365）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4ef33a836916` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `23363c0a0734` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 116 · TeX · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/SalamLang/Salam) · [官网](https://en.salamlang.ir) · 组织维护
 
-**面向波斯语开发者的通用/系统编程语言与编译器**
+**支持英语与波斯语关键字的通用/系统编程语言及其编译器**
 
-Salam 是一门静态类型、可编译的通用编程语言，内建 DSL（page: 块编译为 HTML/CSS/JS），支持英文与波斯语关键词包，定位为面向波斯语使用者与初学者。编译器提供五种后端：LLVM、C、原生机器码、JavaScript 与字节码 VM 解释器；提供 shell/PowerShell/cmd 安装脚本、自建 CDN 镜像（供伊朗等受限网络回退）、salam new/init 项目脚手架，以及 VS Code 等 11 个编辑器的语法高亮集成。编译器、标准库与工具链均以 Salam 自举实现。
+Salam 是一门静态类型、可编译的通用与系统编程语言，内置页面领域专用语言（page: 块编译为 HTML/CSS/JS）。提供五种执行后端：LLVM、C、原生代码生成、JavaScript 输出和字节码 VM 解释器。支持英语与波斯语双语关键字，面向波斯语使用者与编程初学者。编译器、标准库与工具链以 Salam 自举实现；提供 shell/PowerShell 安装脚本、伊朗镜像 CDN、VS Code 等 11 个编辑器集成，以及 salam new/init 项目脚手架。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Salam 是一门静态类型、可编译的通用编程语言，内建 DSL（page
 
 ## 能力要点
 
-- 五种执行后端：LLVM/C/native/JS/字节码 VM
-- 支持英文与波斯语两套关键词，面向波斯语用户本地化
-- 自建 CDN 镜像并带 sha256 校验回退机制
-- page: 块编译为 HTML/CSS/JS，支持 web/android/ios/linux/macos/windows 多平台目标
+- 五种后端：LLVM、C、原生、JavaScript、字节码 VM（自带的 GC）
+- 内置 page: DSL 编译为 HTML/CSS/JS，一份代码目标 web/安卓/iOS/桌面多平台
+- 波斯语与英语双语关键字，编辑器词表由编译器表生成
+- 项目自带发布镜像 CDN（含 sha256 校验），面向受限网络环境
 
 ## 适用场景
 
-- 用母语（波斯语/英语）编写并编译通用程序
-- 初学者入门系统编程
-- 将同一 page: 程序构建为网页与桌面/移动端应用
+- 波斯语使用者用母语关键字学习与编写程序
+- 编译为多平台目标（web/桌面/移动）的应用开发
+- 受限网络环境下通过镜像安装与升级工具链
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Salam 是一门静态类型、可编译的通用编程语言，内建 DSL（page
 
 > L5: Salam is a general-purpose and systems programming language designed for efficient software development, featuring a
 > L172: Salam is statically typed and compiled. It has **five generators**, each one
+> L42: - 🌍 **Localized for Persian Speakers**: Write and read code in your native language.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SalamLang/Salam 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25"]
     y-axis "stars" 105 --> 117
-    line [106, 107, 106, 107, 108, 110, 111, 112, 113, 114, 115, 116]
+    line [107, 106, 107, 108, 110, 111, 112, 113, 114, 115, 116, 116]
 ```
 
-2026-11-25 106 → 2026-12-24 116（+10）
+2026-11-26 107 → 2026-12-25 116（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `96cb15e5a392` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `49cd3cda55dd` · [字段定义](../../DATASET.md)*

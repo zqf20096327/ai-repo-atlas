@@ -39,6 +39,18 @@ Gforce Icarus 2 是 Windows 10/11 上的复音合成器 VST 插件，包含双�
 > L1: Gforce Icarus 2 - Polyphonic Synthesizer Plugin on Windows 10/11
 > L19: A freelance sound designer who has used Gforce Icarus 2 for about three years, mostly building signature patches fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jagdishworks981/gforce-icarus-2 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 195
+    line [44, 182]
+```
+
+2026-12-24 44 → 2026-12-25 182（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `aa68ac54619e` · [字段定义](../../DATASET.md)*

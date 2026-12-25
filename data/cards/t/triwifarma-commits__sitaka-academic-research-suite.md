@@ -2,9 +2,9 @@
 
 ⭐ 108 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
 
-**面向研究者的零幻觉学术研究套件：核查引用并产出论文**
+**面向研究者与 AI agent 的零幻觉学术检索与论文写作套件**
 
-将 25 个学术数据库、10 个 MCP 服务器与 11 种端到端学术工作流（A–K）统一到单个 CLI、MCP 服务器与桌面安装向导中。核心机制是对每个 DOI、作者、年份、期刊等元数据实时调用学术 API 核验，标记撤稿与文献缺口；提供 APA 7th 引用生成、DOI 验证、差距分析、模块化起草、三道门期刊投稿打包与 DOCX 导出。18/25 数据库仅需 1 个邮箱即可使用，其余需可选 API key。支持 Windows/macOS/Linux 一行安装脚本。
+通过统一 CLI、内置 MCP 服务器与桌面 Setup Wizard，接入 25 个学术数据库（18 个仅需 1 个邮箱即可免费使用），对每条 DOI、作者、年份、摘要做实时 API 验证，撤稿论文与文献缺口以标记透明呈现而非猜测。提供 11 种模式：文献调研、草稿引用、DOI 验证、缺口分析、模块化写作、双语润色、期刊投稿三道闸、DOCX 导出、参考文献审计、全文抽取与 Mendeley/CSL 引文管理，附带 SUPP.AI 与 Shamela 古籍伴生模块。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对 DOI/作者/年份/期刊逐项实时核验，透明标记撤稿与文献缺口
-- 11 种模式覆盖文献调研、引用、起草、润色到投稿打包全流程
-- 内置 10 个 MCP 模板与桌面 Setup Wizard，含自动备份的配置同步
-- 18 个免费学术数据库开箱即用，仅需 1 个邮箱
+- 25 个学术数据库接入，18 个免费开箱即用
+- 所有引文元数据经实时 API 验证的零幻觉机制
+- 11 种端到端学术模式（调研/引用/写作/审计/投稿）
+- 内置 MCP 服务器并适配 10 个 AI agent 平台
 
 ## 适用场景
 
-- 检索文献并生成带真实引用的调研报告
-- 核查论文草稿中每条引用的真实性
-- 按目标期刊规范打包盲审投稿材料并导出 DOCX
-- 为 AI agent 提供 MCP 接入的学术检索与核验工具
+- 做文献综述时自动聚类主题并筛查证据
+- 给草稿段落挂接经过 DOI 验证的真实引文
+- 把 Markdown 手稿导出为期刊可提交的 DOCX
+- 审计 PDF/DOCX 论文的参考文献完整性
 
 ## 场景标签
 
@@ -40,19 +40,20 @@
 
 > L5: **Stop hallucinated citations — verified academic research across 25 scholarly databases, from literature discovery 
 > L22: **Sitaka** unifies **25 scholarly databases**, **biomedical & classical heritage companions**, **10 MCP servers**, 
+> L32: - **Multi-Agent Ready:** Works natively across **Antigravity**, **Hermes**, **Claude Code**, **Codex**, **Cursor**,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 77 --> 104
-    line [79, 102]
+    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 77 --> 110
+    line [79, 102, 108]
 ```
 
-2026-12-23 79 → 2026-12-24 102（+23）
+2026-12-23 79 → 2026-12-25 108（+29）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `921b266e0d28` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `37904b8b4646` · [字段定义](../../DATASET.md)*

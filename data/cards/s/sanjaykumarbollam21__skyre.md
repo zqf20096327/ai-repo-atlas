@@ -41,6 +41,18 @@
 > L12: Designed for developers who want local AI coding assistance without sacrificing explicit control, Skyre combines re
 > L14: Skyre is available through an interactive **Rich CLI** and a **localhost FastAPI service**.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sanjaykumarbollam21/skyre 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `89a60975113e` · [字段定义](../../DATASET.md)*

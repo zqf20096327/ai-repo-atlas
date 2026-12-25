@@ -40,6 +40,18 @@
 > L4: 仅用 **纯本地 `Qwen3-4B-Instruct-2507-Q4_K_M`（8K 上下文）** + 混合向量检索 + 规则/流程精确验算层 + 两阶段多选定向复核，零外置 API 即可实现高精度概念问答、公式/计算题验算、多选
 > L12: 2. **解题流程检索与约束验算层（Procedure RAG + `llama.cpp` Native `json_schema`）**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wzhongkai/UCAS-Gpu-Arch-Kb-2026 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-24 6 → 2026-12-25 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a681d3529eeb` · [字段定义](../../DATASET.md)*

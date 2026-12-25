@@ -45,12 +45,12 @@ MSR 2026 论文《Secret Leak Detection in Software Issue Reports using LLMs》�
 ```mermaid
 xychart-beta
     title "LLM4Secrets/secrets-in-issues 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-24"]
+    x-axis ["2026-12-04", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-04 10 → 2026-12-24 10（+0）
+2026-12-04 10 → 2026-12-25 10（+0）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "landedjobs/ai-agent-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-25 3 → 2026-12-24 4（+1）
+2026-11-26 3 → 2026-12-25 5（+2）
 
 
 ---

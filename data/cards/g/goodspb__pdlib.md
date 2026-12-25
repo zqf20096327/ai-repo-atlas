@@ -2,9 +2,9 @@
 
 ⭐ 84 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
 
-**PHP 开发者的 dlib 绑定：人脸检测、关键点、识别与聚类**
+**给 PHP 开发者提供 dlib 人脸检测/关键点/识别/聚类能力的扩展**
 
-将 dlib C++ 库封装为 PHP 扩展，使 PHP 代码可直接调用人脸检测（HOG 与 CNN 两种方式）、人脸关键点检测、128 维人脸描述符提取，以及基于 chinese_whispers 的聚类。要求 Dlib 19.13+、PHP 7.4+ 与 C++17 编译器，通过 PIE 安装器或 phpize 源码编译安装，编译需较多内存（建议 -j1）。模型文件需另行从 dlib 网站获取，CNN 检测方式对 CPU/内存要求高且建议 GPU。
+封装 dlib 的 PHP 扩展（PHP 7.4+，依赖 dlib 19.13+ 共享库），提供五项功能：HOG 与 CNN 两种人脸检测、68/5 点人脸关键点检测、深度人脸识别（输出 128D 描述子）、以及对 dlib chinese_whispers 的原始聚类访问。通过 PIE 官方安装器或源码 phpize 编译安装，本机编译需编译器、pkg-config 与 PHP 开发文件；CNN 检测对 CPU/内存开销大，README 建议 GPU。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 PHP 中提供 HOG 与 CNN 两种人脸检测接口
-- 人脸关键点检测（函数式与类式两种用法）
-- 提取 128 维人脸描述符用于识别
-- 暴露 dlib 的 chinese_whispers 聚类函数
+- HOG 与 CNN 两种人脸检测接口，CNN 路径可用 GPU
+- 人脸关键点检测支持 5 点与 68 点模型
+- 深度人脸识别生成 128D 面部描述子
+- 暴露 dlib chinese_whispers 聚类函数
 
 ## 适用场景
 
-- 在 PHP 项目中检测照片中的人脸位置
-- 提取人脸描述符并聚类人脸库
-- 给已有人脸框添加关键点定位
+- 在 PHP 项目中对图片做人脸检测与关键点定位
+- 提取人脸 128D 描述子用于人脸识别
+- 结合 chinese_whispers 做人脸聚类
 
 ## 场景标签
 
@@ -37,9 +37,22 @@
 
 ## 证据(README 行号)
 
-> L184: - [x] 1.Face Detection
-> L186: - [x] 3.Deep Face Recognition
+> L1: # PDlib - A PHP extension for Dlib
+> L163: Basically, if you just quickly want to get from your image to 128D descriptor of faces in image,
+> L250: - [x] 1.Face Detection
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "goodspb/pdlib 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 76 --> 85
+    line [77, 84]
+```
+
+2026-12-24 77 → 2026-12-25 84（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e5a916756d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9b467519afd4` · [字段定义](../../DATASET.md)*

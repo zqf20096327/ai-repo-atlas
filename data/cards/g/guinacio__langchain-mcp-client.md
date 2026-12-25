@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guinacio/langchain-mcp-client 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-11-07"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-10-18", "2026-12-25"]
+    y-axis "stars" 48 --> 51
+    line [49, 50]
 ```
 
-2026-10-18 49 → 2026-11-07 49（+0）
+2026-10-18 49 → 2026-12-25 50（+1）
 
 
 ---

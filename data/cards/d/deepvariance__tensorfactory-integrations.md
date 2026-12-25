@@ -46,12 +46,12 @@ TensorFactory 通过 OpenAI 兼容端点提供 DeepSeek、Qwen、Kimi、GLM 等�
 ```mermaid
 xychart-beta
     title "deepvariance/tensorfactory-integrations 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-24"]
+    x-axis ["2026-12-17", "2026-12-25"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-17 15 → 2026-12-24 15（+0）
+2026-12-17 15 → 2026-12-25 15（+0）
 
 
 ---

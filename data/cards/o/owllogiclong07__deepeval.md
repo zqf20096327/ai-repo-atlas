@@ -41,6 +41,18 @@
 > L19: An ML engineer at a small document automation startup, three years into building LLM features and one year into usi
 > L59: Deepeval is an open source Python library by Confident AI. Python, pytest, and OpenAI or similar providers mentione
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "owllogiclong07/deepeval 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 27 --> 196
+    line [41, 182]
+```
+
+2026-12-24 41 → 2026-12-25 182（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `29f62b466a8a` · [字段定义](../../DATASET.md)*

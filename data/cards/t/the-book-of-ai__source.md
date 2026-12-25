@@ -41,6 +41,18 @@
 > L21: - The mission is to capture sources & resources for agentic engineering.
 > L94: The book is built with Quarto. Its chapters and appendices are Quarto Markdown (`.qmd`) files, and _quarto.yml defi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "the-book-of-ai/source 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d620560ecdbf` · [字段定义](../../DATASET.md)*

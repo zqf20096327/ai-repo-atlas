@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zclllyybb/OpenGiraffe 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "zclllyybb/OpenGiraffe 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 103 --> 106
-    line [104, 105]
+    line [104, 105, 105]
 ```
 
-2026-11-25 104 → 2026-12-24 105（+1）
+2026-11-26 104 → 2026-12-25 105（+1）
 
 
 ---

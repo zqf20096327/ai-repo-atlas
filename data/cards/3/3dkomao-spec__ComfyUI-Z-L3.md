@@ -41,6 +41,18 @@
 > L23: **中文** — 模型权重在安全预算内尽可能贴近 GPU。磁盘缓存**只写入一次**，之后每次运行都复用。LoRA 补丁在运行时作为 GPU 侧的分层补丁应用，因此**一份缓存的基础模型可搭配任意 LoRA 组合**，切换 LoR
 > L178: - ComfyUI with `comfy.patcher_extension.CallbacksMP` (v0.48.1+).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "3dkomao-spec/ComfyUI-Z-L3 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-24 4 → 2026-12-25 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7b5e3f0408bb` · [字段定义](../../DATASET.md)*

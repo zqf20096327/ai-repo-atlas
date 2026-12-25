@@ -41,6 +41,18 @@ shelp 在终端中把英文请求转换为单条 shell 命令并附安全标签�
 > L12: safety label and a short explanation. It runs a tiny language model **locally on your CPU**: no
 > L16: shelp turns "undo the last commit but keep the changes" into git reset --soft HEAD~1 and puts it on the next prompt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kanai2003/shelp 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `23c0b2b3db38` · [字段定义](../../DATASET.md)*

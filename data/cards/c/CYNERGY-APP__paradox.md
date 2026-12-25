@@ -41,6 +41,18 @@
 > L12: - Extracts atomic directives (actor, modality, action, conditions, exceptions, temporal constraints) with a pluggab
 > L100: |`PARADOX_LLM_PROVIDER`|`heuristic`|`heuristic`, `anthropic`, `openai` or `deepseek`.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CYNERGY-APP/paradox 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-24 4 → 2026-12-25 8（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4761fa91f0bb` · [字段定义](../../DATASET.md)*

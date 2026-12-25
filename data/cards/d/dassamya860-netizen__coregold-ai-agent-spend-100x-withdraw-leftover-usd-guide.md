@@ -41,6 +41,18 @@
 > L11: With **CoreGold**, the answer is **no**. Your dashboard works like a hub-and-spoke system:
 > L21: ### 🧭 Zero-Experience, Step-by-Step CoreGold Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-24 5 → 2026-12-25 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a76140e6e0d6` · [字段定义](../../DATASET.md)*

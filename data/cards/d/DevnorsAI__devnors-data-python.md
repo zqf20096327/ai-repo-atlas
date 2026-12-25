@@ -45,13 +45,13 @@ Devnors Data 的官方 Python SDK：统一 query() 方法通过单一 HTTPS 网�
 
 ```mermaid
 xychart-beta
-    title "DevnorsAI/devnors-data-python 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 1051 --> 1062
-    line [1052, 1061]
+    title "DevnorsAI/devnors-data-python 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 1051 --> 1067
+    line [1052, 1061, 1066]
 ```
 
-2026-12-23 1,052 → 2026-12-24 1,061（+9）
+2026-12-23 1,052 → 2026-12-25 1,066（+14）
 
 
 ---

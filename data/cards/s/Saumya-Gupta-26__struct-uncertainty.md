@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saumya-Gupta-26/struct-uncertainty 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "Saumya-Gupta-26/struct-uncertainty 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 53 --> 56
-    line [55, 54]
+    line [55, 54, 54]
 ```
 
-2026-11-25 55 → 2026-12-24 54（-1）
+2026-11-26 55 → 2026-12-25 54（-1）
 
 
 ---

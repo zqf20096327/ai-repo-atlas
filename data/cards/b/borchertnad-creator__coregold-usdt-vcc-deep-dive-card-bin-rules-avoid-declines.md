@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 24
-    line [10, 23]
+    line [10, 23, 23]
 ```
 
-2026-12-23 10 → 2026-12-24 23（+13）
+2026-12-23 10 → 2026-12-25 23（+13）
 
 
 ---

@@ -46,12 +46,12 @@ ICRA 2025 论文官方代码库，出自 NYU arplaboratory。提出 UASTHN 方�
 ```mermaid
 xychart-beta
     title "arplaboratory/UASTHN 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-25 28 → 2026-12-24 28（+0）
+2026-11-26 28 → 2026-12-25 28（+0）
 
 
 ---

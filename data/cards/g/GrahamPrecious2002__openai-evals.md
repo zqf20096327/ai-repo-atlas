@@ -41,6 +41,18 @@
 > L25: Most mornings start with `oaieval` pointed at a fresh prompt variant and a registry eval like `fact.yaml`. I scan t
 > L59: Openai Evals is an open-source project maintained by OpenAI. OpenAI and related names are trademarks of their respe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GrahamPrecious2002/openai-evals 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 197
+    line [51, 184]
+```
+
+2026-12-24 51 → 2026-12-25 184（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5f579ad2afba` · [字段定义](../../DATASET.md)*

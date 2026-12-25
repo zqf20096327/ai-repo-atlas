@@ -40,6 +40,18 @@
 > L5:  Litellm, LLM routing, provider fallback, API cost tracking, Windows gateway
 > L31: I write the config first, before any application code. Two model groups, a router settings block, and a spend log p
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "m4rthavargas4968/litellm 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 189
+    line [50, 177]
+```
+
+2026-12-24 50 → 2026-12-25 177（+127）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `333a5c0bd86d` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L35: 本项目不做远程桌面、不截屏、不改 ZCode 客户端，而是直接读 ZCode 自己写进本地 SQLite 的会话数据（`session / message / part / todo`），再以 SSE 增量推给手机。**进度是原始
 > L52: 3. **下发走官方 CLI**：`zcode.cjs -p "..." --cwd ... --mode yolo`。桥接会在启动时补齐 CLI 需要的 provider 配置和默认模型（改前自动备份）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "csjad/zcode-mobile 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4206bc5267e3` · [字段定义](../../DATASET.md)*

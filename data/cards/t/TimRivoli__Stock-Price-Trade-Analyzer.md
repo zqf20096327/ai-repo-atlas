@@ -45,12 +45,12 @@ Python 3 工具包，含两个模块：PriceTradeAnalyzer 通过 Yahoo Finance �
 ```mermaid
 xychart-beta
     title "TimRivoli/Stock-Price-Trade-Analyzer 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-25 81 → 2026-12-24 81（+0）
+2026-11-26 81 → 2026-12-25 81（+0）
 
 
 ---

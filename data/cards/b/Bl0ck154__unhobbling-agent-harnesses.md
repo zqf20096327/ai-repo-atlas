@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bl0ck154/unhobbling-agent-harnesses 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-24"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "Bl0ck154/unhobbling-agent-harnesses 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-16 3 → 2026-12-24 4（+1）
+2026-12-16 3 → 2026-12-25 5（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "timhagel/MeloTTS-Docker-API-Server 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-24"]
+    title "timhagel/MeloTTS-Docker-API-Server 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 54 --> 57
-    line [55, 56]
+    line [55, 56, 56]
 ```
 
-2026-12-18 55 → 2026-12-24 56（+1）
+2026-12-18 55 → 2026-12-25 56（+1）
 
 
 ---

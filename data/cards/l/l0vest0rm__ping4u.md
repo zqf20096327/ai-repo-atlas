@@ -41,6 +41,18 @@
 > L85: 除比价与防封工具外，我们也维护免费的跨端多 Agent 工作台 **Ping4U Desktop**（桌面端基于 **Rust + GPUI** 原生渲染，支持配对 iOS / Android 手机通过加密 **WebRTC DT
 > L87: - **在一个工作区管理 6 大本地 Agent**：支持 Claude Code、Codex、OpenCode、Pi、WorkBuddy、DeepSeek Harness，直接复用本机官方 CLI/App 原生配置、登录态、MC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l0vest0rm/ping4u 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 18 --> 20
+    line [19, 19]
+```
+
+2026-12-24 19 → 2026-12-25 19（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `95f33756d35a` · [字段定义](../../DATASET.md)*

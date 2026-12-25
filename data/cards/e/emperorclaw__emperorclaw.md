@@ -1,10 +1,10 @@
 # emperorclaw/emperorclaw
 
-⭐ 476 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
+⭐ 476 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护
 
-**自托管 AI agent 团队控制平面：任务、审批、预算与 MCP**
+**自托管的 AI agent 团队控制平面：任务、审批与预算管理**
 
-面向运行 AI agent 团队的企业，提供自托管（PostgreSQL + Docker）控制平面：组织架构图、任务看板、人工审批门、按 agent 月度预算与成本追踪、作用域化的公司知识（Company Brain），并内置符合规范的 MCP 服务器（OAuth 2.1 + PKCE），供 Claude Code、Codex 等 MCP 客户端查询。附带 iPhone 与 Apple Watch 应用，无 Android 版。许可证为 FSL-1.1-Apache-2.0，两年后转为 Apache 2.0。
+部署在自有服务器（Docker + PostgreSQL）的控制平面，用于管理 Hermes/OpenClaw 等 agent 团队：提供组织架构图、任务看板、人工审批门、按 agent 的月度预算与成本追踪、按公司/客户/项目/单个 agent 限定范围的 Company Brain 知识库，并在 /mcp 暴露 MCP 服务器（OAuth 2.1 + PKCE 或 token），供 Claude Code、Codex 等外部 MCP 客户端读写受范围约束的公司数据。附 iPhone 与 Apple Watch 应用（iOS 17+），无 Android 版；许可为 FSL-1.1-Apache-2.0，两年后转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器（/mcp），外部 AI 可按作用域查询公司数据
-- 按 agent 预算与多维成本追踪（运行/模型/项目/客户），CSV 导出
-- 服务器端强制的成员与客户隔离（access scope）
-- 五个团队模板与九个角色模板一键创建 agent 与聊天
+- 自托管 Docker Compose 栈（含 PostgreSQL），支持多公司隔离租户
+- 内置 MCP 服务器，外部客户端以 OAuth 2.1+PKCE 或 token 接入
+- 按 agent 的预算告警/暂停与多维成本追踪（CSV 导出）
+- 成员与知识按客户/项目/agent 范围隔离，由服务端强制执行
 
 ## 适用场景
 
-- 在自有服务器上管理多个 AI agent 组成的工作团队
-- 按客户隔离 agent 工作内容并限制成员可见范围
-- 为每个 agent 设置月度预算与审批策略控制支出
+- 让多个 agent 分工协作并可视化组织架构与任务看板
+- 为不同客户隔离可见的 agent 工作内容与知识
+- 控制 agent 团队开销并在关键动作上人工审批
+- 通过手机审批 agent 的请求和通知
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  The control center for companies that run on AI agents.
 > L27: One agent is a tool. Five agents doing sales, support, research and content are a team, and a team needs an org cha
 > L56: EmperorClaw runs a spec-compliant **MCP server at `/mcp`**. Claude Code, Codex, Claude Desktop and any other MCP cl
+> L99: |**Multiple AI providers**|Model and provider are set per agent; any model the runtime supports.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "emperorclaw/emperorclaw 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 482 --> 558
-    line [552, 488, 489, 489]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 469 --> 559
+    line [552, 488, 489, 476]
 ```
 
-2026-12-19 552 → 2026-12-24 489（-63）
+2026-12-19 552 → 2026-12-25 476（-76）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f998e699e176` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `f075f5b654d5` · [字段定义](../../DATASET.md)*

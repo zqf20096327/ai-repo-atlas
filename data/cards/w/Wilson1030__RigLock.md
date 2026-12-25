@@ -41,6 +41,18 @@ RigLock 是一个本地优先的 CLI 工具，为 Claude Code、Codex CLI、Curs
 > L97: ## Supported Hosts & Agents
 > L116: |Engineering Providers|Solver Mode|Verification Boundary|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Wilson1030/RigLock 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 17 --> 53
+    line [20, 50]
+```
+
+2026-12-24 20 → 2026-12-25 50（+30）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8b2621248371` · [字段定义](../../DATASET.md)*

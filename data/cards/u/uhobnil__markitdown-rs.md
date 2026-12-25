@@ -44,13 +44,13 @@ markitdown Python 库的 Rust 实现，将 xlsx、docx、PowerPoint、PDF、图�
 
 ```mermaid
 xychart-beta
-    title "uhobnil/markitdown-rs 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    title "uhobnil/markitdown-rs 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    y-axis "stars" 76 --> 79
+    line [77, 78, 78]
 ```
 
-2026-11-25 76 → 2026-12-24 78（+2）
+2026-11-26 77 → 2026-12-25 78（+1）
 
 
 ---

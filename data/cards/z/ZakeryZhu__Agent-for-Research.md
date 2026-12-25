@@ -2,15 +2,15 @@
 
 ⭐ 98 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
 
-**Zotero 科研助手插件：读 PDF、OCR、索引与带引用的问答**
+**面向 Zotero 用户的 AI 科研助手插件：查文献、读 PDF、核来源**
 
-面向 Windows 与 Apple Silicon 的 Zotero 插件，为研究者提供论文阅读、多论文对比、文献库检索、扫描页 OCR 与在线文献检索。本地运行时负责文本抽取、关键词索引、RapidOCR 与嵌入/重排，客户端通过 MCP 以只读工具访问文献库。安装 .xpi 后需约 2 GB 本地空间；支持直连 Codex/Claude Code/Antigravity/DeepSeek Harness 等客户端或填入模型 API key。macOS 原生组件未经 Apple 公证。
+以 Zotero 插件（.xpi）加本地运行时形式提供的文献研究助手，支持 Zotero 8–11。功能覆盖本地/在线文献检索、对单篇或多篇 PDF 提问并回跳引用页面、扫描件 OCR（本地 RapidOCR 或云 MinerU）、文献嵌入与重排序、浏览器扩展检索 Web of Science/CNKI 等订阅库、导入 SKILL.md 技能。模型接入支持直连 Codex、Claude Code、Antigravity、DeepSeek Harness 客户端或自选模型 API；文档处理在本地运行，客户端经 MCP 以只读工具访问文献库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 论文问答引用回跳 PDF 原页，可核验出处
-- 本地 RapidOCR 或云 MinerU 使扫描页可检索可引用
-- 支持 Chrome/Edge 扩展检索已登录数据库或 TinyFish 公共搜索
-- 可导入 SKILL.md 技能并在聊天中以 / 选用
+- 对 PDF 提问并沿引用回跳原文页面核验出处
+- 本地 RapidOCR 与云 MinerU 两种扫描件 OCR 路径
+- 直连 Codex/Claude Code/Antigravity/DeepSeek Harness 或模型 API
+- 浏览器扩展可在已登录的 Web of Science、CNKI 等库内检索
 
 ## 适用场景
 
-- 在 Zotero 中向论文提问并核验引用原文
-- 跨文献库对比多篇论文的方法与局限
-- 检索自己的文献库中相似段落并定位页码
-- 让扫描版 PDF 可全文检索
+- 在 Zotero 里边读论文边向助手提问并核对原文段落
+- 跨多篇文献对比方法与结论
+- 通过浏览器扩展在订阅数据库中做文献检索
+- 让扫描版 PDF 可搜索、可引用
 
 ## 场景标签
 
-`科研工具` `OCR` `文档问答` `语义搜索` · 领域:知识与检索
+`科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L1: Agent for Research
-> L3:  Search and compare papers in Zotero. Follow citations back to the source.
-> L163:  Zotero PDFs feed a local index with optional OCR. The research agent combines relevant passages with optional web
+> L3:  An open-source AI research assistant integrated into Zotero
+> L166:  Zotero PDFs feed a local index with optional OCR. The research agent combines relevant passages with optional web
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ZakeryZhu/Agent-for-Research 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 74 --> 85
-    line [75, 84]
+    title "ZakeryZhu/Agent-for-Research 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 73 --> 100
+    line [75, 84, 98]
 ```
 
-2026-12-23 75 → 2026-12-24 84（+9）
+2026-12-23 75 → 2026-12-25 98（+23）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f32f282cdba7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c47138367f78` · [字段定义](../../DATASET.md)*

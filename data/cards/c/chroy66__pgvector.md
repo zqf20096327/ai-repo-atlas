@@ -41,6 +41,18 @@
 > L25: Most mornings start with checking recall on a fresh embedding batch. The user runs a few nearest neighbor queries t
 > L31: Enable the extension with `CREATE EXTENSION vector;`, then define the column as `vector(1536)` before any data land
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chroy66/pgvector 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 196
+    line [47, 183]
+```
+
+2026-12-24 47 → 2026-12-25 183（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `102287383a8f` · [字段定义](../../DATASET.md)*

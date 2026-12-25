@@ -46,12 +46,12 @@ Context Aware RAG（CA-RAG）是 NVIDIA 维护的库，面向已有数据处理�
 ```mermaid
 xychart-beta
     title "NVIDIA/context-aware-rag 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 93 --> 97
-    line [94, 95, 96]
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 94 --> 97
+    line [95, 96, 96]
 ```
 
-2026-11-25 94 → 2026-12-24 96（+2）
+2026-11-26 95 → 2026-12-25 96（+1）
 
 
 ---

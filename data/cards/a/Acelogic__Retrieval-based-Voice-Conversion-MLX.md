@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Acelogic/Retrieval-based-Voice-Conversion-MLX 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 29 --> 33
-    line [30, 32, 32]
+    title "Acelogic/Retrieval-based-Voice-Conversion-MLX 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-25 30 → 2026-12-24 32（+2）
+2026-11-26 32 → 2026-12-25 32（+0）
 
 
 ---

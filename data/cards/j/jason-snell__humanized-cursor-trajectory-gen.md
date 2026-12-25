@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "jason-snell/humanized-cursor-trajectory-gen 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 51 --> 55
-    line [52, 53, 54, 53, 53]
+    title "jason-snell/humanized-cursor-trajectory-gen 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 52 --> 55
+    line [53, 54, 53, 53]
 ```
 
-2026-11-25 52 → 2026-12-24 53（+1）
+2026-11-26 53 → 2026-12-25 53（+0）
 
 
 ---

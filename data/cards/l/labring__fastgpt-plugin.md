@@ -44,13 +44,13 @@ FastGPT 团队将原系统工具迁移至本仓库并在此开发新工具，目
 
 ```mermaid
 xychart-beta
-    title "labring/fastgpt-plugin 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    title "labring/fastgpt-plugin 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 49 --> 51
+    line [50, 50]
 ```
 
-2026-11-25 49 → 2026-12-24 50（+1）
+2026-11-26 50 → 2026-12-25 50（+0）
 
 
 ---

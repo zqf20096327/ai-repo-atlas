@@ -46,12 +46,12 @@ Agents League @ TechConnect 是微软面向内部员工举办的 2 小时线下 
 ```mermaid
 xychart-beta
     title "microsoft/agentsleague-techconnect 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-25 21 → 2026-12-24 22（+1）
+2026-11-26 21 → 2026-12-25 22（+1）
 
 
 ---

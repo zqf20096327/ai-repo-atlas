@@ -46,12 +46,12 @@ Frontier Tour 2027 会话 ILL335 的实验仓库：以虚构药企 Caldova 的 B
 ```mermaid
 xychart-beta
     title "microsoft/frontiertour27-ILL335-building-deploying-ai-agents-with-microsoft-foundry 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-05", "2026-12-12", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-12", "2026-12-25"]
     y-axis "stars" 22 --> 32
     line [23, 25, 31, 31]
 ```
 
-2026-11-25 23 → 2026-12-24 31（+8）
+2026-11-26 23 → 2026-12-25 31（+8）
 
 
 ---

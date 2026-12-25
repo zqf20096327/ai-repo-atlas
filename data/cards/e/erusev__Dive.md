@@ -40,6 +40,18 @@
 > L3: Dive is an open source, fully local alternative to Skydive for Mac. Say what you want, and Dive does it.
 > L19: Dive sends your request and a screenshot to Holo4, an open model by H Company that runs locally on Llama. The model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erusev/Dive 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
+```
+
+2026-12-24 5 → 2026-12-25 10（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f8b922f44da1` · [字段定义](../../DATASET.md)*

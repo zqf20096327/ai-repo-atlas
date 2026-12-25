@@ -41,6 +41,18 @@
 > L24: - **多引擎矩阵**：`llama.cpp`（任意 GGUF / VLM / Embed / Rerank）、`Strata`（前沿 MoE 分层卸载与 MTP 投机解码）、`vLLM`（Day-0 Safetensors + 
 > L30:  - 同时兼容 **OpenAI `/v1/chat/completions`**、**OpenAI `/v1/responses`**（Codex CLI 原生协议）与 **Anthropic `/v1/messages` + 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mingzi206-gh/AetherHub 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 1 --> 67
+    line [6, 62]
+```
+
+2026-12-24 6 → 2026-12-25 62（+56）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9da7d7f3f2cd` · [字段定义](../../DATASET.md)*

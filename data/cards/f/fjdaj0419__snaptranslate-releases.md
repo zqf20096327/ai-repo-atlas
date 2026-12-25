@@ -41,6 +41,18 @@
 > L25:  短句由 Apple 离线翻译 本机秒出；长文与专业语境可无缝切换至本机 Ollama / MLX 或自定义云端流式 AI，支持通用、学术、代码、口语多风格。
 > L31:  截屏与 Vision OCR 默认本机处理，不录制系统音频；API Key 存 macOS 钥匙串 （改址自动隔离旧密钥）；向任何非回环地址外发前均需明确确认。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fjdaj0419/snaptranslate-releases 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d45f61b72974` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5:  Groq Sdk - low latency inference, streaming responses, tool calling, Python and TypeScript
 > L59: Groq Sdk is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mustafaromanov847/groq-sdk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 194
+    line [45, 181]
+```
+
+2026-12-24 45 → 2026-12-25 181（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a20036458629` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ cc-continuity 是围绕 Claude Code 的会话管理工具：监控上下文占�
 ```mermaid
 xychart-beta
     title "pqant/claude-continuity 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-25 27 → 2026-12-24 27（+0）
+2026-11-26 27 → 2026-12-25 27（+0）
 
 
 ---

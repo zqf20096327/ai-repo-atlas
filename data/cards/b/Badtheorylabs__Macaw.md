@@ -45,13 +45,13 @@ Macaw 是基于 Liquid AI LFM2.5-2.6B 微调的 2.7B 模型及配套 macOS 应�
 
 ```mermaid
 xychart-beta
-    title "Badtheorylabs/Macaw 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "Badtheorylabs/Macaw 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-25 34 → 2026-12-24 35（+1）
+2026-11-26 35 → 2026-12-25 35（+0）
 
 
 ---

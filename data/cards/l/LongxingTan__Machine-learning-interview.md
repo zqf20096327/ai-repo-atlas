@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "LongxingTan/Machine-learning-interview 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-07", "2026-12-24"]
-    y-axis "stars" 354 --> 358
-    line [356, 355, 356, 357]
+    title "LongxingTan/Machine-learning-interview 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-07", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 354 --> 359
+    line [356, 355, 356, 357, 358]
 ```
 
-2026-11-25 356 → 2026-12-24 357（+1）
+2026-11-26 356 → 2026-12-25 358（+2）
 
 
 ---

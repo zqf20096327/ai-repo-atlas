@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/tlcdv/the_consciousness_ai) · [官网](https://theconsciousness.ai) · 个人维护
 
-**研究合成意识的模拟框架：以情绪稳态驱动 agent 行为**
+**面向研究者模拟合成意识涌现的开源研究框架**
 
-开源研究框架，探究合成意识（synthetic awareness）的产生机制，理论基础为作者提出的 Functionalist Emergentism。架构包含多模态感知层（视觉卷积编码、Gammatone 听觉管线、体感通道）、Kuramoto 振荡绑定（AKOrN/KomplexNet 两种机制）、全局工作空间广播、PAD 情绪核心与 RSSM 世界模型。README 记录了已证实的实现局限（如 Dominance 恒为 0、某训练目标未修复工作记忆），并以实验结果文档的形式公开失败结果。
+以'情感稳态'驱动行为的研究框架，基于 Feinberg & Mallatt 神经演化理论设计六项神经生物学特征，包含感知顶盖层（卷积视觉编码、Gammatone 听觉管线）、Kuramoto 振荡绑定、全局工作空间广播、PAD 情感核心与 RSSM 世界模型。提供交互式架构图（节点链接源码）、失败结果公开文档，并明确标注哪些模块（DINOv2、Qwen2-VL、语义通道）默认关闭或未接入训练循环。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六层生物启发架构：感知、振荡绑定、全局工作空间、情绪核心、世界模型等
-- 听觉管线含 Gamaton 滤波器组、双耳定位线索与 PAD 情绪声学特征提取
-- 两种可选振荡绑定机制（AKOrN 默认 / KomplexNet），训练时切换
-- 提供交互式架构图，节点带 git 校验的源码链接并可导出
+- 多层架构：感知顶盖、振荡绑定、全局工作空间、情感核心、RSSM 世界模型
+- AKOrN 与 KomplexNet 两种绑定机制可通过训练参数切换
+- 交互式架构图，每个组件带 git 校验的源码链接
+- 公开记录失败实验结果（如 WM 预测目标、Stage 2 评估）
 
 ## 适用场景
 
-- 复现或扩展意识理论相关的模拟实验
-- 研究全局工作空间与振荡绑定机制的实现方式
-- 跟踪该项目公开的失败实验与设计决策记录
+- 研究全局工作空间与振荡绑定等意识理论的计算模拟
+- 复现或扩展多模态感知融合与情感调节 agent
+- 查阅意识测量仪器（CE 2.0、Brian2 验证）的实现细节
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L21: **The Consciousness AI** is a research framework investigating the emergence of synthetic awareness. Unlike traditi
 > L55: The system is built on a biologically grounded architecture informed by Feinberg & Mallatt's neuroevolutionary theo
-> L65: * **Visual Pathway (Spatial):** A 4-layer strided convolutional stack (`RetinotopicConvStack`) that keeps the retin
+> L94: * **Global Neuronal Workspace (GNW):** A central information bottleneck where distinct sensory streams compete for 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "tlcdv/the_consciousness_ai 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-25"]
     y-axis "stars" 114 --> 118
     line [115, 116, 117, 116, 117, 117]
 ```
 
-2026-11-25 115 → 2026-12-24 117（+2）
+2026-11-26 115 → 2026-12-25 117（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4983baa23184` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `5b1122ea827e` · [字段定义](../../DATASET.md)*

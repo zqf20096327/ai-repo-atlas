@@ -41,6 +41,18 @@
 > L11: Audience: AI/RAG systems
 > L16: Each guide is a Markdown-native, model-facing knowledge repository built for AI/RAG ingestion, long-context workspa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Stunspot/stunspots-guides 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-24 25 → 2026-12-25 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `235a4b883db0` · [字段定义](../../DATASET.md)*

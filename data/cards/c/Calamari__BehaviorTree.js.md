@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Calamari/BehaviorTree.js 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "Calamari/BehaviorTree.js 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 338 --> 341
-    line [339, 340]
+    line [339, 340, 340]
 ```
 
-2026-11-25 339 → 2026-12-24 340（+1）
+2026-11-26 339 → 2026-12-25 340（+1）
 
 
 ---

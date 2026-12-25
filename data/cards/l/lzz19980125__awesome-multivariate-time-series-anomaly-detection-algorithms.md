@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "lzz19980125/awesome-multivariate-time-series-anomaly-detection-algorithms 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 81 --> 83
     line [82, 82]
 ```
 
-2026-11-25 82 → 2026-12-24 82（+0）
+2026-11-26 82 → 2026-12-25 82（+0）
 
 
 ---

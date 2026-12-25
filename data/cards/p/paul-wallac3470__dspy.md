@@ -41,6 +41,18 @@ DSPy 框架的 Windows 10/11 参考页面与安装入口：面向在法律科技
 > L5:  Dspy, LLM pipelines, prompt compiler, declarative programming, Windows
 > L26: Most mornings start by rerunning an evaluation script against last week's compiled program to see if a model swap b
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "paul-wallac3470/dspy 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 198
+    line [49, 185]
+```
+
+2026-12-24 49 → 2026-12-25 185（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8729b3e4791c` · [字段定义](../../DATASET.md)*

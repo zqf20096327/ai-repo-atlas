@@ -40,6 +40,18 @@
 > L9: It is made for the digital investigator and comes in two parts: a script to run on the machine, and a workbench in t
 > L13: One Python file for Windows, macOS and Linux, with no library to install. It needs Python 3.9 or later.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SiteQ8/LLM-DFIR 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-24 14 → 2026-12-25 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8711a4ac48d9` · [字段定义](../../DATASET.md)*

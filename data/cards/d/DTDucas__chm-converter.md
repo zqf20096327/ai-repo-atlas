@@ -44,13 +44,13 @@ Python 编写的 Compiled HTML Help（.chm）转换工具：通过 7-Zip 解包 
 
 ```mermaid
 xychart-beta
-    title "DTDucas/chm-converter 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 106 --> 110
-    line [107, 108, 109, 109]
+    title "DTDucas/chm-converter 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 107 --> 110
+    line [108, 109, 109]
 ```
 
-2026-11-25 107 → 2026-12-24 109（+2）
+2026-11-26 108 → 2026-12-25 109（+1）
 
 
 ---

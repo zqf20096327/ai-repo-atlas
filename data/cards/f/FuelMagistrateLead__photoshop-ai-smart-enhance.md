@@ -45,12 +45,12 @@ Adobe Photoshop 的 UXP 原生扩展（CC 2024+），用机器学习算法自动
 ```mermaid
 xychart-beta
     title "FuelMagistrateLead/photoshop-ai-smart-enhance 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 111 --> 113
     line [112, 112]
 ```
 
-2026-11-25 112 → 2026-12-24 112（+0）
+2026-11-26 112 → 2026-12-25 112（+0）
 
 
 ---

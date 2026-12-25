@@ -46,13 +46,13 @@ VideoDB 官方 Cookbook 仓库，收录针对常见任务的示例代码与快�
 
 ```mermaid
 xychart-beta
-    title "video-db/videodb-cookbook 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "video-db/videodb-cookbook 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 36 --> 39
-    line [37, 38]
+    line [37, 38, 38]
 ```
 
-2026-11-25 37 → 2026-12-24 38（+1）
+2026-11-26 37 → 2026-12-25 38（+1）
 
 
 ---

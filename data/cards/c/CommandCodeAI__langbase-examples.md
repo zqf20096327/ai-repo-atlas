@@ -43,12 +43,12 @@ Langbase 官方维护的示例仓库，收录基于 Langbase 平台构建的 LLM
 ```mermaid
 xychart-beta
     title "CommandCodeAI/langbase-examples 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 93 --> 95
     line [94, 94]
 ```
 
-2026-11-25 94 → 2026-12-24 94（+0）
+2026-11-26 94 → 2026-12-25 94（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # zhongkaifu/TensorSharp
 
-⭐ 732 · C# · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护 · 中文 README
+⭐ 732 · C# · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/zhongkaifu/TensorSharp) · [官网](https://tensorsharp.ai) · 个人维护
 
-**.NET 本地 GGUF 推理引擎与 agent 运行时，多端可用**
+**.NET 本地 GGUF 模型推理引擎与 Agent 运行时**
 
-面向 .NET 开发者与本地模型用户的推理引擎：加载 GGUF 及部分 Safetensors 模型，覆盖文本、多模态、嵌入、图像/视频/音频生成等模态；通过 CLI、浏览器聊天、Ollama/OpenAI/Anthropic 兼容 HTTP API 暴露模型输出，并可嵌入 .NET 应用。运行时支持 C# CPU 内核与 CUDA/Metal/Vulkan 后端，含连续批处理、前缀共享 KV 缓存、推测解码；附带 TensorHost agent 运行时（17 个内置技能、代码工具、子代理委派）与知识集合检索。服务器无内置认证或 TLS，需自置于防火墙/反向代理之后。
+面向 .NET 开发者与本地模型用户的推理引擎，读取 GGUF 与部分 Safetensors 权重，提供 CLI、浏览器聊天、兼容 Ollama/OpenAI/Anthropic 的 HTTP API 及可嵌入 .NET 应用的库形态；覆盖文本、多模态输入、嵌入、图像/视频生成、知识集合与带代码工具的 Agent Skills。CPU 用托管 C# 内核，GPU 支持 CUDA/Metal/Vulkan 后端（按模型而异）；另以 TensorAgent 应用发布 iPhone/iPad/Mac/Windows 桌面端。服务器无内置认证与 TLS，需自行置于防火墙或反向代理之后。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API 多接口访问同一引擎
-- C# CPU 内核与 CUDA/Metal/Vulkan 原生后端，支持多 GPU
-- 连续批处理、分页 Radix 前缀共享 KV 缓存、推测解码
-- AgentHost 提供 17 个内置技能、文件/shell/文档工具与子代理委派
+- 单一引擎提供 CLI、浏览器聊天与 Ollama/OpenAI/Anthropic 兼容 API
+- 托管 C# CPU 内核与原生 CUDA/Metal/Vulkan 加速后端
+- 默认开启 continuous batching 与 paged Radix 前缀共享 KV cache，支持投机解码与多 GPU
+- AgentHost 提供 17 个内置技能与文件/shell/文档工作流
 
 ## 适用场景
 
-- 在 Windows/macOS/Linux 本地运行 GGUF 大模型对话
-- 用兼容 API 把本地模型接入现有应用
-- 在 iPhone/iPad/Mac/Windows 桌面端使用本地聊天与技能
-- 构建带代码工具与知识集合检索的 agent 工作流
+- 在 Windows/macOS/Linux 本地运行 GGUF 模型并通过 API 接入自有程序
+- 搭建带个人知识集合与引用摘录的本地聊天服务
+- 用 Agent Skills 执行文件、shell 与文档处理工作流
+- 在 iPhone/iPad/Mac/Windows 桌面端使用本地聊天应用
 
 ## 场景标签
 
-`推理引擎` `多模态` `Agent 框架` · 领域:Agent 开发
+`推理引擎` `聊天机器人` `多模态` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it on
-> L24: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
+> L10: **TensorSharp is a .NET 11 inference engine for local GGUF models and supported Safetensors checkpoints.** Run it o
+> L27: - **Agent Skills and code tools.** `TensorSharp.AgentHost` adds file, shell and document workflows. The 17 bundled 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "zhongkaifu/TensorSharp 星数(近 16 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 678 --> 728
-    line [682, 684, 686, 687, 685, 686, 690, 693, 707, 714, 715, 717, 718, 719, 722, 724]
+    title "zhongkaifu/TensorSharp 星数(近 17 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 677 --> 737
+    line [682, 684, 686, 687, 685, 686, 690, 693, 707, 714, 715, 717, 718, 719, 722, 724, 732]
 ```
 
-2026-11-25 682 → 2026-12-24 724（+42）
+2026-11-26 682 → 2026-12-25 732（+50）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f3f4aa21bd01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9454685f67b5` · [字段定义](../../DATASET.md)*

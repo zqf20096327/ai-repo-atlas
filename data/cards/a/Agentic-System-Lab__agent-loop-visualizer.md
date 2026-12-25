@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Agentic-System-Lab/agent-loop-visualizer 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 56 --> 61
-    line [57, 58, 59, 60, 60]
+    title "Agentic-System-Lab/agent-loop-visualizer 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 57 --> 61
+    line [58, 59, 60, 60]
 ```
 
-2026-11-25 57 → 2026-12-24 60（+3）
+2026-11-26 58 → 2026-12-25 60（+2）
 
 
 ---

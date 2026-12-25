@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "dkackman/diffusers-workflow 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "dkackman/diffusers-workflow 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 18 --> 23
-    line [19, 22]
+    line [19, 22, 22]
 ```
 
-2026-11-25 19 → 2026-12-24 22（+3）
+2026-11-26 19 → 2026-12-25 22（+3）
 
 
 ---

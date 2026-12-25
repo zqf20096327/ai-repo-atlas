@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HoangTheQuyen/think-better 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 124 --> 127
-    line [125, 126, 126]
+    title "HoangTheQuyen/think-better 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 125 --> 127
+    line [126, 126]
 ```
 
-2026-11-25 125 → 2026-12-24 126（+1）
+2026-11-26 126 → 2026-12-25 126（+0）
 
 
 ---

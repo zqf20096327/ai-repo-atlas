@@ -44,13 +44,13 @@ A. V. Grabovoy 为 K. V. Vorontsov 机器学习课程配套的研讨课材料仓
 
 ```mermaid
 xychart-beta
-    title "andriygav/MachineLearningSeminars 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-22", "2026-12-24"]
+    title "andriygav/MachineLearningSeminars 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-22", "2026-12-24", "2026-12-25"]
     y-axis "stars" 414 --> 418
-    line [416, 415, 416, 417]
+    line [416, 415, 416, 417, 417]
 ```
 
-2026-11-25 416 → 2026-12-24 417（+1）
+2026-11-26 416 → 2026-12-25 417（+1）
 
 
 ---

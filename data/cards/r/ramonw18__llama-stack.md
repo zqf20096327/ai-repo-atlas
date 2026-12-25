@@ -41,6 +41,18 @@ Llama Stack 定位为运行开源模型推理与 agent 的统一 API 层，提�
 > L20: The user is an independent ML engineer who builds internal tooling for small language model apps. They have run Lla
 > L26: Most mornings start with a quick check that the inference endpoint is up, then I spend the day switching between pr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ramonw18/llama-stack 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 198
+    line [49, 185]
+```
+
+2026-12-24 49 → 2026-12-25 185（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `558b3d52c678` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 202 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/psinetron/opencode-visualiser) · [官网](https://github.com/psinetron/opencode-visualiser/blob/main/README.md) · 个人维护
 
-**把 OpenCode 终端日志可视化为 2D 像素办公室的插件**
+**把 OpenCode agent 终端日志可视化为 2D 像素办公室的插件**
 
-一个 OpenCode 插件：读取 agent 的终端活动日志，在浏览器窗口中实时渲染为 2D 像素办公室场景，展示 agent 执行工具、搜索文件、写代码时的角色动画。支持多个 agent（Explore、Scout 等）同处共享办公空间，每个 agent 自动分配像素皮肤并存于 .opencode/viz-skin.json 可手动编辑。无独立依赖，依赖 OpenCode 自带的 Bun 运行时，占用 localhost:5173 端口。分 OpenCode 1.x（1.16+）与 2.x 两种安装路径。
+一个 OpenCode 插件，读取 agent 运行时的终端日志，在浏览器窗口中以 2D 像素办公室场景实时呈现多个 agent 的移动、执行工具、搜索文件、写代码等状态。每个 agent 有独立皮肤（存于 .opencode/viz-skin.json）与待机/行走/工作/反应动画，多个实例共享同一办公室场景。无额外依赖，运行在 OpenCode 自带的 Bun 运行时上，通过原生系统调用启动独立 Chrome 应用窗口。支持 OpenCode 1.x（1.16+）与 2.x，含端口自动发现与实例接管机制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 实时将 OpenCode agent 活动渲染为 2D 像素办公室动画
-- 多 agent 同时在同一共享办公空间可视化
-- 每个 agent 自动分配像素皮肤，可经 viz-skin.json 自定义
-- 零依赖安装，复用 OpenCode 捆绑的 Bun 运行时
+- 实时可视化多个 OpenCode agent 在共享像素办公室中执行工具/搜索/写代码
+- 每 agent 独立像素皮肤与 5 套专属动画（idle/walk/work/reaction）
+- 零依赖安装，运行于 OpenCode 内置 Bun 运行时，经原生调用启动 Chrome 应用窗口
+- 本地端口自动发现（5173-5192）与宿主退出后实例接管
 
 ## 适用场景
 
-- 监控 OpenCode 多 agent 并行执行任务时的实时状态
-- 以游戏化界面直观了解 agent 工具调用与编码过程
-- 为不同 agent 配置自定义像素角色皮肤
+- 在 OpenCode 中运行多 agent 编排时直观查看各 agent 的实时状态
+- 为 AI 编码工作流增加游戏化的监控视图
+- 通过编辑 viz-skin.json 自定义各 agent 的外观
 
 ## 场景标签
 
- · 领域:开发工具/可视化
+ · 领域:开发工具/agent 可视化
 
 ## 证据(README 行号)
 
-> L7: **Turning raw OpenCode terminal logs into cozy 2D pixel office chaos.** Watch your agents work, idle, and celebrate 
 > L15: - **Real-time Visualization:** Watch your OpenCode agents move around their office as they execute tools, search fi
 > L20: - **Zero Friction Launch:** No dependencies to install — runs on the Bun runtime bundled with OpenCode. Launches a 
+> L29: opencode plugin add psinetron-opencode-visualizer
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "psinetron/opencode-visualiser 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 192 --> 203
-    line [193, 194, 195, 197, 199, 200, 201, 202, 202]
+    title "psinetron/opencode-visualiser 星数(近 8 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 193 --> 203
+    line [194, 195, 197, 199, 200, 201, 202, 202]
 ```
 
-2026-11-25 193 → 2026-12-24 202（+9）
+2026-11-26 194 → 2026-12-25 202（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6d697c7fc76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0f9ed90e234a` · [字段定义](../../DATASET.md)*

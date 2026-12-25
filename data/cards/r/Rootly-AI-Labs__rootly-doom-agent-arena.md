@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rootly-AI-Labs/rootly-doom-agent-arena 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-25 18 → 2026-12-24 18（+0）
+2026-11-26 18 → 2026-12-25 19（+1）
 
 
 ---

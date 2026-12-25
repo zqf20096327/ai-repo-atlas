@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arozanov/turboquant-mlx 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "arozanov/turboquant-mlx 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 113 --> 116
-    line [114, 115]
+    line [114, 115, 115]
 ```
 
-2026-11-25 114 → 2026-12-24 115（+1）
+2026-11-26 114 → 2026-12-25 115（+1）
 
 
 ---

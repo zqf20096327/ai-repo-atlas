@@ -2,9 +2,9 @@
 
 ⭐ 152 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Larens94/codedna) · [官网](https://larens94.github.io/codedna) · 个人维护
 
-**源码内注释协议：让 AI agent 跨会话共享代码库架构上下文**
+**为 AI 编程 Agent 提供代码库内嵌架构上下文的注释标准**
 
-面向 AI 编程 agent 的源码内通信协议与配套 CLI：在每个文件头部写入 exports/used_by/related/rules/message 等结构化注解，使下一个 agent 只读文件头部即可获得依赖链与业务约束，减少全文件读取与重复探索。支持 --no-llm 免费结构化模式（AST/tree-sitter），或接入 LLM 生成语义规则；提供 codedna install/init/check/verify/impact 等命令、Git pre-commit 门禁与可选 wiki 同步钩子，并为 Claude Code、Codex、Cursor 等 10+ 种 agent 工具生成原生指令文件。Python 测试最充分，非 Python 适配器实战使用较少。
+CodeDNA 是一套写入源码文件内部的注释协议与配套 CLI：通过 exports:/used_by:/rules: 等结构化头部，把架构上下文留在文件本身，供后续不同模型、不同工具的 Agent 会话直接读取，减少重复读文件与工具调用。提供 codedna scan/init/install 等命令、Git pre-commit 校验，以及面向 Claude Code、Codex、Cline、Cursor 等 11 种 Agent 工具的指令文件与 hooks 适配。标注可走 --no-llm 的纯结构路径，或接 LLM 生成语义规则。语言支持以 Python 最完善，其余语言用 tree-sitter 或结构解析器，作者声明实际使用较少。
 
 ## 筛选速览
 
@@ -16,43 +16,43 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 文件头部结构化注解（exports/used_by/rules/message）跨会话传递架构上下文
-- --no-llm 免费结构化路径（AST/tree-sitter），或 --model 接入 LLM 生成语义规则
-- 为 Claude Code/Codex/Cursor 等 10+ 种 agent 工具生成原生指令文件与 Git 钩子
-- 12+ 种语言自动检测（Python 最成熟，非 Python 适配器实战较少）
+- 源码内嵌注释协议：exports/used_by/rules/related 头部随文件传递上下文
+- --no-llm 结构化路径无需模型 API key；--model 可接 DeepSeek 或本地 Ollama 模型
+- 适配 11 种 Agent 工具的指令文件与 hooks（含 Git pre-commit 校验与 wiki 同步钩子）
+- 提供 check/verify/manifest/impact 等 CLI 命令，verify 支持 --json 用于 CI
 
 ## 适用场景
 
-- 多 agent 协作开发时避免重复探索代码库约束
-- 在 CI 中用 codedna check/verify 检查注解覆盖率与过期引用
-- 编辑前用 codedna impact 查看依赖链与传递调用方
+- 多 Agent 跨会话维护同一代码库时保留架构约束
+- Agent 修改高频被引用文件前查看依赖链与影响面
+- 在 CI 中检查注释覆盖率与过期引用
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L22: An in-source communication protocol where AI agents embed architectural context directly in the files they write. T
-> L50: pipx install git+https://github.com/Larens94/codedna.git   # requires Python 3.11+; isolated install (avoids global
-> L88: codedna init . --model deepseek/deepseek-chat  # with LLM rules: (~$0.40 for 200 files)
+> L69: |Agent|`--tools`|Instructions|When the rules reach the agent|
+> L127: |`codedna init <path>`|Annotate all files. `--no-llm` = free structural pass. `--model <m>` = add semantic `rules:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Larens94/codedna 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
     y-axis "stars" 150 --> 153
     line [151, 152, 152]
 ```
 
-2026-11-25 151 → 2026-12-24 152（+1）
+2026-11-26 151 → 2026-12-25 152（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 mid · 依据 README sha `ef4687defdec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c1f894edd8db` · [字段定义](../../DATASET.md)*

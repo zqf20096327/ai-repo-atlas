@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Treasure-hub-agent/interactive-fiction-skill 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-24"]
-    y-axis "stars" 39 --> 45
-    line [40, 41, 42, 43, 44, 44]
+    title "Treasure-hub-agent/interactive-fiction-skill 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-07", "2026-12-25"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44, 44]
 ```
 
-2026-11-25 40 → 2026-12-24 44（+4）
+2026-11-26 41 → 2026-12-25 44（+3）
 
 
 ---

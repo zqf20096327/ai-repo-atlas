@@ -46,12 +46,12 @@ Karpathy llm.c 的 Mojo 移植，在 NVIDIA GPU 上以手写 CUDA 内核达到 l
 ```mermaid
 xychart-beta
     title "ulmentflam/llm.mojo 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 32 --> 34
-    line [33, 33]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 32 --> 35
+    line [33, 34]
 ```
 
-2026-11-25 33 → 2026-12-24 33（+0）
+2026-11-26 33 → 2026-12-25 34（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 131 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
 
-**安卓手绘草图客户端：连接自建 ComfyUI 生成 AI 图像**
+**安卓绘图客户端：连接自己的 ComfyUI 生成 AI 图像**
 
-面向 Android 的客户端应用，通过 ComfyUI Restful API Gateway（ComfyuiGW）与用户自建的 ComfyUI 服务器通信，应用本身不内嵌 Stable Diffusion 后端。提供画笔绘制、拍照/相册/分享四种图像输入方式，支持文生图、图生图、局部重绘、参考引导生成、放大与视频等由网关发布的工作流模式，另含 prompt 增写文本工作流。生成任务经网关提交、轮询进度并取回结果，EXIF 元数据写入导出 JPEG。前置条件为服务器上运行 ComfyUI 与 ComfyuiGW，设备需 Android 8.0+。
+一款 Android 应用，用户在手机/平板上手绘草图，通过 ComfyUI Restful API Gateway（ComfyuiGW）提交到自建 ComfyUI 服务器生成图像。应用本身不嵌入任何 Stable Diffusion 后端，仅从网关拉取已发布的工作流模式（txt2img/img2img/inpainting），填充提示词、草图、遮罩等占位参数后提交任务并轮询进度、取回结果。支持参考图引导、LoRA 选择器、批量生成、AI 提示词扩写工作流，以及设置页的网关地址与后端服务控制。前置条件为服务器上运行 ComfyUI 与 ComfyuiGW，Android 8.0 及以上；提供 APK 下载与源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 ComfyuiGW 网关调用任意已发布的 ComfyUI 工作流（txt2img/img2img/inpainting 等模式）
-- 画笔绘图支持调色板、取色器、撤销/重做、缩放平移，可从画布/相机/相册/分享四种方式开始
-- 生成参数支持工作流 JSON、服务器配置、应用默认值、模式 JSON、prompt 内联标签五级配置
-- 前台通知显示节点进度与队列位置，导出 JPEG 写入 prompt/steps/相机等 EXIF 元数据
+- 手绘草图转 AI 图像：支持 txt2img、img2img、inpainting、参考图引导、放大与视频等工作流
+- 通过 ComfyuiGW 网关接入任意已发布的 ComfyUI 工作流，应用不内嵌推理后端
+- AI Prompt 功能可调用网关上的文本/视觉工作流扩写或改写提示词
+- 多层级参数覆盖：工作流 JSON、服务器默认、应用设置与逐次运行覆盖，含可搜索 LoRA 选择器
 
 ## 适用场景
 
-- 在安卓平板/手机上手绘草图并用自建 ComfyUI 生图
-- 通过局域网或路由器端口转发远程使用自己的 ComfyUI 服务器
-- 按项目整理生成结果并保留完整参数元数据
+- 在手机或平板上画画并用自建 ComfyUI 服务器生成图像
+- 对草图做 inpainting 修补或以参考图引导生成
+- 在同一网关下切换多种已发布的 ComfyUI 工作流和 LoRA
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: Sketch on your Android phone and turn your drawing into an AI image. The app talks to ComfyUI through the ComfyUI Re
-> L30: 1. ComfyUI running on a server
-> L49: The app does not embed any Stable Diffusion backend. It picks a **mode** published by the gateway, fills the mode's
+> L3: Sketch on your Android phone or tablet and turn your drawing into an AI image. The app talks to ComfyUI through the 
+> L21: - ✨ **AI generation** — text-to-image, image-to-image (sketch), inpainting, reference-guided generation, upscaling,
+> L59: The app does not embed any Stable Diffusion backend. It fetches published **modes** from the gateway, fills the mod
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "jordenyt/stable_diffusion_sketch 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-15", "2026-12-24"]
-    y-axis "stars" 127 --> 131
-    line [128, 129, 130, 130]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-15", "2026-12-25"]
+    y-axis "stars" 127 --> 132
+    line [128, 129, 130, 131]
 ```
 
-2026-11-25 128 → 2026-12-24 130（+2）
+2026-11-26 128 → 2026-12-25 131（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `ed429fa86977` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `61ea4f1c5560` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 677 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**可视化构建私有 AI Agent 的工作台：编排流程、工具与自动化**
+**本地优先的可视化 AI Agent 构建与自动化工作台**
 
-本地优先的开源 AI 工作区，以 Node.js+React 运行，可下载桌面安装包、脚本安装或 npx 运行。用户保存模型与应用连接后，用自然语言步骤或图式节点构建可复用 Agent，支持分支、循环、子流程与逐步调试（断点、状态查看、工具调用审批）。通过 MCP 协议接入文件、浏览器等外部工具；提供定时/Webhook/文件变更等触发方式的自动化、多 Agent 会议与 Persona 等实验功能，并暴露 OpenAI 兼容 API 供外部客户端调用已建流程。工作区数据存于本机，云端模型按所发请求处理。
+FLUJO 是一个开源的本地优先 AI 工作区（Next.js+React，MIT 许可）：保存模型与应用连接后，以纯语言步骤或可视化图形构建可复用 agent，支持分支、循环、子流程与多 agent 交接；通过 MCP 协议接入文件、浏览器、API 等工具，内置可视化调试器、断点与工具审批；支持定时、Webhook、文件变化等触发方式的自动化运行，并提供 OpenAI 兼容 API 与 MCP 传输供外部客户端调用。工作区存储在本机，支持 Windows/macOS/Linux 桌面应用与浏览器运行方式。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- Easy/Expert 双模式 Agent 构建：自然语言步骤或图式节点编排
-- MCP 原生接入：从注册表、GitHub 仓库或本地命令连接工具服务器并可检查
-- 可视化调试器：断点、逐步执行、工具调用审批
-- 多种自动化触发（cron、webhook、文件、工具轮询、页面变更）
+- 可视化图形化 Agent 构建器：Easy 纯语言模式与 Expert 节点图模式
+- MCP 原生连接：工具浏览、调用前检查、本地 MCP 代理复用
+- 多种自动化触发器：定时、Webhook、文件变化、工具轮询、网页变化
+- 可视化调试器：断点、单步执行、上下文窗口计量与工具审批
 
 ## 适用场景
 
-- 本地搭建私人 AI Agent 并接入自有工具与 API
-- 定时或事件触发地自动运行 Agent 流程
-- 将已构建流程通过 OpenAI 兼容接口嵌入其他软件
+- 以图形方式搭建多步骤、带分支与循环的 AI agent 工作流
+- 为定时报告、文件处理等任务设置自动化触发
+- 通过 MCP 让 agent 访问本地文件、浏览器与外部 API
+- 通过 OpenAI 兼容端点把 agent 暴露给 Cline、Cursor 等客户端
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
+`多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: FLUJO is an open-source, local-first AI workspace. Save your model and app connections once, build reusable agents 
 > L60: - **Choose your provider:** OpenAI, Azure OpenAI, Anthropic, Google Gemini, X.ai, OpenRouter, supported subscriptio
-> L204: Reuse FLUJO from Cline, Roo Code, Cursor, an OpenAI SDK client or another compatible MCP client.
+> L99: - **Expert visual mode:** connect Start, AI, connected-app, Static, Subflow and Finish nodes in a graph.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "mario-andreschak/FLUJO 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-25"]
     y-axis "stars" 673 --> 680
     line [674, 676, 677, 678, 677, 678, 679, 678, 677, 677]
 ```
 
-2026-11-25 674 → 2026-12-24 677（+3）
+2026-11-26 674 → 2026-12-25 677（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cd626027efac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e358f4795065` · [字段定义](../../DATASET.md)*

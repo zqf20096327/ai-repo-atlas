@@ -44,13 +44,13 @@ David Shapiro 的个人研究仓库，为其多本书籍（含 Labor Zero）收�
 
 ```mermaid
 xychart-beta
-    title "daveshap/PostLaborEconomics 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-15", "2026-12-24"]
-    y-axis "stars" 162 --> 167
-    line [163, 164, 165, 166, 166]
+    title "daveshap/PostLaborEconomics 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-15", "2026-12-25"]
+    y-axis "stars" 163 --> 167
+    line [164, 165, 166, 166]
 ```
 
-2026-11-25 163 → 2026-12-24 166（+3）
+2026-11-26 164 → 2026-12-25 166（+2）
 
 
 ---

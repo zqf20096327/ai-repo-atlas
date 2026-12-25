@@ -46,12 +46,12 @@ Zed 编辑器的分支，用 Rust 编写、GPU 渲染，采用 VS Code 风格布
 ```mermaid
 xychart-beta
     title "UnalignedSA/unaligned-ide 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-24 3（+0）
+2026-12-23 3 → 2026-12-25 3（+0）
 
 
 ---

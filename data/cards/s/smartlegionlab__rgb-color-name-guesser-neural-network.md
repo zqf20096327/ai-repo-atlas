@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smartlegionlab/rgb-color-name-guesser-neural-network 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-24"]
+    x-axis ["2026-11-30", "2026-12-25"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-30 4 → 2026-12-24 4（+0）
+2026-11-30 4 → 2026-12-25 4（+0）
 
 
 ---

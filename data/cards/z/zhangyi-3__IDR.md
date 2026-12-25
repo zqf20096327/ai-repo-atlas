@@ -45,12 +45,12 @@ CUHK-SenseTime 联合实验室发布的 IDR（Self-Supervised Image Denoising vi
 ```mermaid
 xychart-beta
     title "zhangyi-3/IDR 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
     y-axis "stars" 129 --> 132
     line [130, 131, 131]
 ```
 
-2026-11-25 130 → 2026-12-24 131（+1）
+2026-11-26 130 → 2026-12-25 131（+1）
 
 
 ---

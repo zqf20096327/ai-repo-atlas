@@ -44,13 +44,13 @@ PhotoMind 提供一个无头绘画引擎（Python 包 impasto），agent 通过 
 
 ```mermaid
 xychart-beta
-    title "WanX609/PhotoMind 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "WanX609/PhotoMind 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-23 8 → 2026-12-24 9（+1）
+2026-12-23 8 → 2026-12-25 9（+1）
 
 
 ---

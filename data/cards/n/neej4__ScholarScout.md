@@ -45,13 +45,13 @@ Flask 构成的本地 Web 应用：从 arXiv、OpenAlex、Semantic Scholar、Pub
 
 ```mermaid
 xychart-beta
-    title "neej4/ScholarScout 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-24"]
-    y-axis "stars" 43 --> 47
-    line [44, 45, 46, 46]
+    title "neej4/ScholarScout 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
+    y-axis "stars" 44 --> 47
+    line [45, 46, 46]
 ```
 
-2026-11-25 44 → 2026-12-24 46（+2）
+2026-11-26 45 → 2026-12-25 46（+1）
 
 
 ---

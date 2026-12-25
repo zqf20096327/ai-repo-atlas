@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "willGuimont/learnable_fourier_positional_encoding 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 54 --> 56
-    line [55, 55]
+    x-axis ["2026-12-21", "2026-12-25"]
+    y-axis "stars" 54 --> 57
+    line [55, 56]
 ```
 
-2026-12-21 55 → 2026-12-24 55（+0）
+2026-12-21 55 → 2026-12-25 56（+1）
 
 
 ---

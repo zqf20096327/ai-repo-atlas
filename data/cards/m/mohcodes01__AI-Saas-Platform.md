@@ -44,13 +44,13 @@ LibreChat 是一个自托管的开源 AI 对话平台，在单一界面中统一
 
 ```mermaid
 xychart-beta
-    title "mohcodes01/AI-Saas-Platform 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "mohcodes01/AI-Saas-Platform 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-25 20 → 2026-12-24 21（+1）
+2026-11-26 20 → 2026-12-25 21（+1）
 
 
 ---

@@ -41,6 +41,18 @@
 > L19: An automation engineer at a small logistics firm, using Agno Agents for about eight months to run teams of agents t
 > L25: The day usually starts with `agno run` on a team definition I keep in a project folder, then watching the agent log
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "masonzhou848/agno-agents 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 40 --> 197
+    line [53, 184]
+```
+
+2026-12-24 53 → 2026-12-25 184（+131）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a9dd5390bc00` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 76 · C# · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
-**.NET 开发者的 C# AI/ML 库，覆盖多类模型训练与推理**
+**.NET/C# 机器学习库：提供训练、推理与多类模型实现**
 
-以 NuGet 包分发的 C# AI/ML 框架，自称包含 2,100+ 模型与 10,600+ 公共类型，计数来自编译程序集中带 [ModelDomain] 特性的公共具体类型。功能覆盖神经网络、经典 ML、计算机视觉、音频、视频、强化学习、扩散模型、RAG 与 LoRA 微调等任务，每类附 C# 代码示例。张量引擎为托管 .NET 实现，另提供可选原生加速包（oneDNN、CLBlast）与 GPU 后端。要求 .NET 10.0/8.0+ 或 .NET Framework 4.7.1+。
+以 NuGet 包分发的 .NET AI/ML 框架，覆盖神经网络、经典机器学习（分类/回归/聚类）、计算机视觉、音频、视频、强化学习、扩散模型、LoRA 与 RAG 组件等模型族；README 声明计数来自编译程序集。通过 AiModelBuilder 配置模型与预处理，支持分布式训练与多 GPU，提供 GPU 后端可选加速包，托管 .NET 张量引擎下无需原生依赖即可运行。要求 .NET 8.0+ 或 .NET Framework 4.7.1+。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 2,100+ 模型、1,400+ 神经网络架构、390+ 经典 ML 算法（计数来自编译程序集）
-- 覆盖视觉检测/分割、语音识别/合成、视频生成、RL 智能体等任务并提供代码示例
-- 托管 .NET 张量引擎，可选原生加速包（oneDNN/CLBlast）与 CUDA/HIP/Metal 等 GPU 后端
-- 通过 dotnet add package 安装，支持 .NET 8.0+ 与 .NET Framework 4.7.1+
+- 提供神经网络、经典 ML、视觉、音频、视频、RL 等多模型族实现
+- dotnet add package AiDotNet 安装，附可选原生加速包（CLBlast/oneDNN）
+- 支持 CUDA、HIP、Metal、OpenCL、Vulkan、WebGPU 后端与多 GPU 分布式训练
+- README 自述模型计数来自编译程序集统计
 
 ## 适用场景
 
-- 在 .NET/C# 项目中做分类、回归、聚类等机器学习任务
-- 用 C# 调用 YOLO 等模型做图像目标检测
-- 在 C# 应用中集成 Whisper 语音识别或 TTS
-- 构建带向量检索的 RAG 聊天应用或用 LoRA 微调 LLM
+- 在 .NET 应用中做分类、回归、聚类预测
+- 在 C# 中运行目标检测、语音识别等模型
+- 用 LoRA 微调或训练强化学习智能体
 
 ## 场景标签
 
-`模型训练` `微调` `强化学习` `目标检测` · 领域:感知与多模态
+`RAG` `语音识别` `目标检测` `微调` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: ### The Most Comprehensive AI/ML Framework for .NET
-> L39: |GPU backends|**CUDA, HIP, Metal, OpenCL, Vulkan, WebGPU**|
+> L84: dotnet add package AiDotNet
 > L97: **Requirements:** .NET 10.0 / .NET 8.0+ (or .NET Framework 4.7.1+)
 
 ## 星数曲线
@@ -47,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ooples/AiDotNet 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
     y-axis "stars" 74 --> 77
     line [75, 76, 76]
 ```
 
-2026-11-25 75 → 2026-12-24 76（+1）
+2026-11-26 75 → 2026-12-25 76（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8d12eb6dd71f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2a50c10f98d5` · [字段定义](../../DATASET.md)*

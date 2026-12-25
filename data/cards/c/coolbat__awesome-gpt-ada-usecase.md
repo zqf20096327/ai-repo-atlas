@@ -41,6 +41,18 @@
 > L11: Current snapshot: **57** curated use cases (37 X · 20 official pages / GitHub), plus 8 official and partner-platfor
 > L13: Scope: entries must clearly concern the December 2026 OpenAI GPT-Ada. Older OpenAI `ada` models (such as `text-embe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "coolbat/awesome-gpt-ada-usecase 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c33c1683ed96` · [字段定义](../../DATASET.md)*

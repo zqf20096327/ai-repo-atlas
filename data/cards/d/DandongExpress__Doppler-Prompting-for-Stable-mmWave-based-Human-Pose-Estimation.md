@@ -41,6 +41,18 @@ ICML 2026 论文 PULSE 的官方实现：从毫米波雷达 RAD 张量构造空�
 > L17: Millimeter-wave (mmWave) radar enables privacy-preserving, illumination-robust human pose estimation (HPE). Each mm
 > L40: 4. **Pose regression** — motion-conditioned spatial tokens are processed by stacked transformer layers and a lightw
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 41
+    line [38, 40]
+```
+
+2026-12-24 38 → 2026-12-25 40（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `24e41e106ea4` · [字段定义](../../DATASET.md)*

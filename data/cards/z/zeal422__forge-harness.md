@@ -40,6 +40,18 @@
 > L3: Forge is a full-stack LLM harness for coding tasks. The model does the coding; Forge is everything around it: a tool
 > L22: - **Multi-provider with BYOK & OAuth**: 22 provider presets covering major hosted APIs, local Ollama, and custom Op
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeal422/forge-harness 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `24355dcefe41` · [字段定义](../../DATASET.md)*

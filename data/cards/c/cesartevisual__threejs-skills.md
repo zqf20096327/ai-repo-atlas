@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cesartevisual/threejs-skills 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-23", "2026-12-24"]
+    title "cesartevisual/threejs-skills 星数(近 4 点)"
+    x-axis ["2026-12-10", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 32 --> 36
-    line [33, 34, 35]
+    line [33, 34, 35, 35]
 ```
 
-2026-12-10 33 → 2026-12-24 35（+2）
+2026-12-10 33 → 2026-12-25 35（+2）
 
 
 ---

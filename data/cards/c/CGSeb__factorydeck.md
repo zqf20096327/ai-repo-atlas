@@ -45,12 +45,12 @@ FactoryDeck 是 factorydeck-skills（安装在项目中的 AI 软件工厂）的
 ```mermaid
 xychart-beta
     title "CGSeb/factorydeck 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-24"]
+    x-axis ["2026-12-17", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-24 3（+0）
+2026-12-17 3 → 2026-12-25 3（+0）
 
 
 ---

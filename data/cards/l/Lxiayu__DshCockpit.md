@@ -46,13 +46,13 @@ DeepSeek Harness（dsh）的开源桌面壳（Electron），提供原生会话�
 
 ```mermaid
 xychart-beta
-    title "Lxiayu/DshCockpit 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "Lxiayu/DshCockpit 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 37 --> 40
-    line [39, 38]
+    line [39, 38, 38]
 ```
 
-2026-11-25 39 → 2026-12-24 38（-1）
+2026-11-26 39 → 2026-12-25 38（-1）
 
 
 ---

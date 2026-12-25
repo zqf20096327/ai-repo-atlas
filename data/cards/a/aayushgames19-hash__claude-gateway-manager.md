@@ -46,12 +46,12 @@ OpusFlow 是一个包裹 Anthropic Messages API 的代理/编排层：接收标�
 ```mermaid
 xychart-beta
     title "aayushgames19-hash/claude-gateway-manager 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 118 --> 120
     line [119, 119]
 ```
 
-2026-11-25 119 → 2026-12-24 119（+0）
+2026-11-26 119 → 2026-12-25 119（+0）
 
 
 ---

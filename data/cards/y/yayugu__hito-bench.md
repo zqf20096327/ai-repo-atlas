@@ -41,6 +41,18 @@
 > L52: benchmark.yamlでモデルが設定できます
 > L67: technical-translation だけは人間ではなく LLM（gpt-6.1-sol）が採点します。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yayugu/hito-bench 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 11 --> 16
+    line [12, 15]
+```
+
+2026-12-24 12 → 2026-12-25 15（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0b7247206ff8` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L31: |Orchestrator rules|`ORCHESTRATOR_RULES.md`|Never write code. Delegate one small task at a time. Check every result
 > L79: ### 2. OpenCode (the workers)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "network-tocoder/Army-of-Qwen-4-a-Local-AI-Coding-Team-on-an-RTX-3060 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-24 7 → 2026-12-25 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `5a474667a703` · [字段定义](../../DATASET.md)*

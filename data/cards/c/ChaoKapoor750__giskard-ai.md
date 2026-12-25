@@ -40,6 +40,18 @@
 > L26: Most mornings start with the scan dashboard. I load the model build the data team pushed overnight, run the bias sc
 > L60: Giskard AI is a product of Giskard. Windows 10 and 11 are trademarks of Microsoft Corporation. This page is an inde
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChaoKapoor750/giskard-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 195
+    line [44, 182]
+```
+
+2026-12-24 44 → 2026-12-25 182（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f8066474000a` · [字段定义](../../DATASET.md)*

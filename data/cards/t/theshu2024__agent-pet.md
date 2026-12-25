@@ -45,13 +45,13 @@ Monorepo 含两个包：agent-state 是 UI 无关的本地状态 SDK 与 SSE Hub
 
 ```mermaid
 xychart-beta
-    title "theshu2024/agent-pet 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 5 --> 8
-    line [6, 7]
+    title "theshu2024/agent-pet 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 8]
 ```
 
-2026-12-23 6 → 2026-12-24 7（+1）
+2026-12-23 6 → 2026-12-25 8（+2）
 
 
 ---

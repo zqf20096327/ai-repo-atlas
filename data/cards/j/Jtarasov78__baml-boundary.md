@@ -41,6 +41,18 @@ README 以访谈形式描述一款 Windows 10/11 桌面工具的功能：Boundar
 > L5:  Baml Boundary - digital rights tool, license boundary mapping, entitlement checks, audit reporting
 > L59: Baml Boundary is a product name used here for descriptive purposes. Windows is a trademark of Microsoft Corporation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jtarasov78/baml-boundary 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 202
+    line [47, 188]
+```
+
+2026-12-24 47 → 2026-12-25 188（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `015965d8ecb9` · [字段定义](../../DATASET.md)*

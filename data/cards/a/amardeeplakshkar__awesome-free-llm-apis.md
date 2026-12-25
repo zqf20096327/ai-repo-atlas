@@ -2,9 +2,9 @@
 
 ⭐ 255 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
 
-**面向开发者的 55 个永久免费 LLM API 策展清单**
+**面向开发者的 56 家永久免费 LLM API 编目清单**
 
-以 Awesome 清单形式收录 55 个提供永久免费层的 LLM API 提供方，按第一方 Provider API 与第三方推理托管平台两类组织。每个条目以统一表格给出免费模型清单、RPM/RPD 速率限制、OpenAI SDK 兼容性与 base_url、官方 SDK、速度分级（Fast/Medium/Slow），并注明区域限制等注意事项。条目声称对照官方文档核验，清单接受 PR 更新，采用 CC0 许可。
+以 awesome 清单形式整理 56 个提供永久免费层的 LLM API，按第一方模型厂商与第三方推理托管平台两类组织。每个条目以表格列出免费模型、速率限制（RPM/RPD）、是否可通过替换 base_url 使用 OpenAI SDK、官方客户端库及速度分级，条目声明对照官方文档核验。注明 EU/UK/瑞士部分免费层不可用、部分平台限模型大小等限制。条目为目录性质，不含安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 55 个永久免费层的 LLM API，区分第一方 Provider 与第三方推理托管
-- 每个条目统一记录速率限制、OpenAI 兼容端点、SDK 与速度分级
-- 标注区域限制与额度细节，条目对照官方文档核验
-- CC0 许可，接受 PR 更新
+- 56 个永久免费 LLM API 条目，标注速率限制与速度分级
+- 标注各端点 OpenAI 兼容性与 base_url 替换方式
+- 区分第一方模型厂商与第三方推理托管两类
+- 声明条目对照官方 provider 文档核验
 
 ## 适用场景
 
-- 在免费层上开发 AI 应用前比较各家的速率限制与模型
-- 查找 OpenAI SDK 兼容、无需信用卡的 API 端点
-- 为模型切换或多后端兜底挑选推理服务
+- 为个人 AI 应用开发寻找免费额度的 LLM API
+- 比较各家免费层的速率限制与模型清单
+- 查找 OpenAI SDK 兼容的免费端点
 
 ## 场景标签
 
@@ -37,21 +37,21 @@
 
 ## 证据(README 行号)
 
-> L1: # Best Free LLM APIs - awesome-free-llm-apis 🧠
-> L3: > A curated list of 55 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
+> L3: > A curated list of 56 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
+> L25: ## Contents
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "amardeeplakshkar/awesome-free-llm-apis 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 248 --> 255
-    line [249, 251, 252, 254, 254]
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 248 --> 256
+    line [249, 251, 252, 254, 255]
 ```
 
-2026-12-16 249 → 2026-12-24 254（+5）
+2026-12-16 249 → 2026-12-25 255（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c115eaaf9f5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1f70c6bd00cf` · [字段定义](../../DATASET.md)*

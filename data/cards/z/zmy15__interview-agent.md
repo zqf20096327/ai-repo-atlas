@@ -47,12 +47,12 @@ FastAPI + React + DeepSeek 构建的 AI 模拟面试平台，面向求职准备�
 ```mermaid
 xychart-beta
     title "zmy15/interview-agent 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-25 14 → 2026-12-24 14（+0）
+2026-11-26 14 → 2026-12-25 14（+0）
 
 
 ---

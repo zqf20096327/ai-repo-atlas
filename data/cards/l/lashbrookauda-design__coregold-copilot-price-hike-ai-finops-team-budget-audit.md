@@ -41,6 +41,18 @@
 > L7: ### 🔍 干货拆解：个人计划 vs 团队计划，在 CoreGold 怎么选？
 > L17: ### 🧭 CoreGold 零基础“傻瓜式”保姆级开卡全流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `500e619f8de3` · [字段定义](../../DATASET.md)*

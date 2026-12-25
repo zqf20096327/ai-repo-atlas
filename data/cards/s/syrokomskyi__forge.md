@@ -44,13 +44,13 @@ Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织
 
 ```mermaid
 xychart-beta
-    title "syrokomskyi/forge 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 12 --> 16
-    line [13, 15]
+    title "syrokomskyi/forge 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16]
 ```
 
-2026-12-23 13 → 2026-12-24 15（+2）
+2026-12-23 13 → 2026-12-25 16（+3）
 
 
 ---

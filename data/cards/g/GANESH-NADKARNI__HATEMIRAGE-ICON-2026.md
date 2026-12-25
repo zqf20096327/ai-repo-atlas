@@ -46,12 +46,12 @@ ICON 2026 HateMirage 共享任务的参赛系统：对英文及印地-英语混�
 ```mermaid
 xychart-beta
     title "GANESH-NADKARNI/HATEMIRAGE-ICON-2026 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-21 7 → 2026-12-24 7（+0）
+2026-12-21 7 → 2026-12-25 7（+0）
 
 
 ---

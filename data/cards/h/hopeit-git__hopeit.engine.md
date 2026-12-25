@@ -47,12 +47,12 @@ hopeit.engine 是一个 Python 库与运行时，用于构建事件驱动微服�
 ```mermaid
 xychart-beta
     title "hopeit-git/hopeit.engine 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-25 22 → 2026-12-24 22（+0）
+2026-11-26 22 → 2026-12-25 22（+0）
 
 
 ---

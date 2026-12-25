@@ -42,6 +42,18 @@
 > L5: A short, opinionated list, kept up to date by the team at byself in Dubai. If something here is out of date or wrong
 > L7: ## Contents
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "byself-ae/awesome-private-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f3df8aff064d` · [字段定义](../../DATASET.md)*

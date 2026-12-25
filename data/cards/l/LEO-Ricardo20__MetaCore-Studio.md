@@ -47,12 +47,12 @@ MetaCore Studio 将自然语言硬件需求转化为覆盖需求澄清、硬件�
 ```mermaid
 xychart-beta
     title "LEO-Ricardo20/MetaCore-Studio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-24 10（+0）
+2026-12-21 10 → 2026-12-25 10（+0）
 
 
 ---

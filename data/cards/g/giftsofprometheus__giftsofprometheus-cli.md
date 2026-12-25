@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "giftsofprometheus/giftsofprometheus-cli 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 7 --> 15
-    line [8, 9, 11, 12, 14, 14]
+    title "giftsofprometheus/giftsofprometheus-cli 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-05", "2026-12-18", "2026-12-25"]
+    y-axis "stars" 8 --> 15
+    line [9, 11, 12, 14, 14]
 ```
 
-2026-11-25 8 → 2026-12-24 14（+6）
+2026-11-26 9 → 2026-12-25 14（+5）
 
 
 ---

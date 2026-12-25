@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "IFCA-Advanced-Computing/frouros 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 260 --> 264
-    line [261, 262, 263, 263]
+    title "IFCA-Advanced-Computing/frouros 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 261 --> 264
+    line [262, 263, 263]
 ```
 
-2026-11-25 261 → 2026-12-24 263（+2）
+2026-11-26 262 → 2026-12-25 263（+1）
 
 
 ---

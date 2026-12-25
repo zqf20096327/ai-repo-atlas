@@ -40,6 +40,18 @@
 > L5:  Agentops - agent trace logging, session replay, regression test suites, AI evaluation
 > L19: A is an ML engineer at a six-person AI product team, roughly two years into Agentops. Most days involve tracing mul
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Deploynet2003/agentops 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 42 --> 194
+    line [54, 182]
+```
+
+2026-12-24 54 → 2026-12-25 182（+128）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `c52ca4789a4e` · [字段定义](../../DATASET.md)*

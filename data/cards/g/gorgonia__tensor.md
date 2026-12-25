@@ -2,15 +2,15 @@
 
 ⭐ 378 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gorgonia/tensor) · 组织维护
 
-**Go 语言张量库：为机器学习提供通用 n 维数组运算**
+**为 Go 提供面向机器学习的通用 n 维张量运算库**
 
-Go 语言的张量包，提供通用 n 维数组数据结构，附带算术、比较和线性代数运算的函数与方法，设计目标是为 Gorgonia 提供所需的张量操作。当前仅支持 Dense 张量（稀疏矩阵支持标注为待完成），泛型性限于基本类型，底层为扁平数组加 *AP 元数据结构，可通过 Engine 自定义内存分配。安装用 go get，测试需要带 numpy 的 Python。许可证为 Apache 2.0 变体，限制非 Significant Contributor 直接商业盈利。
+Go 语言的 n 维数组（张量）库，提供算术、比较与线性代数运算的函数与方法，当前支持 dense 张量（稀疏矩阵文档待补）。主要用途是支撑 Gorgonia 框架所需的运算。API 设计对照 Go slice 语义（Shape/At/Slice/Stack 等），支持任意元素类型的泛型容器，支持 FlatBuffers、Protocol Buffers、gob、NumPy npy 与 CSV 的编解码，并可通过 Engine 接口自定义内存分配。安装用 go get，测试依赖带 numpy 的 Python。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,38 @@ Go 语言的张量包，提供通用 n 维数组数据结构，附带算术、�
 
 ## 能力要点
 
-- 提供算术、比较、线性代数运算的张量操作函数与方法
-- 与 Go 切片操作对应的 API 抽象（Shape/Slice/At/Stack 等）
-- 支持任意基本类型的 Dense 张量与 Engine 自定义内存分配
-- 代码大部分由 genlib2 目录下的生成器产出
+- 提供泛型 n 维数组及算术、比较、线性代数运算
+- 支持 FlatBuffers、Protocol Buffers、gob、NumPy npy、CSV 编解码
+- 可通过 Engine 接口自定义内存分配
+- API 对照 Go slice 语义抽象（Shape/At/Slice/Transpose 等）
 
 ## 适用场景
 
-- 在 Go 中进行需要多维数组的科学或数值计算
-- 为基于 Gorgonia 的机器学习程序提供张量底座
-- 需要 3 维以上 float32 数组而 Go 原生切片不便表达的场景
+- 在 Go 中做需要多维数组的数值与科学计算
+- 为 Gorgonia 图神经网络框架提供底层张量运算
+- 在 Go 程序中读写 NumPy npy 或 CSV 数组数据
 
 ## 场景标签
 
- · 领域:机器学习/数值计算基础库
+ · 领域:机器学习基础库/数值计算
 
 ## 证据(README 行号)
 
 > L3: Package `tensor` is a package that provides efficient, generic (by some definitions of generic) n-dimensional arrays
 > L5: The main purpose of this package is to support the operations required by Gorgonia.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gorgonia/tensor 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 377 --> 379
+    line [378, 378]
+```
+
+2026-12-24 378 → 2026-12-25 378（+0）
+
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e031ae71f5d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1bcd3b60674d` · [字段定义](../../DATASET.md)*

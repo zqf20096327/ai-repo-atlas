@@ -41,6 +41,18 @@
 > L26: Most mornings start with a `marqo.Client` session pointed at an index that holds product text and thumbnails togeth
 > L32: `create_index` is the first real decision, mainly the `tensor_fields` mapping. The engineer sets `modelProperties` 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nodeloud87/marqo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 187
+    line [44, 174]
+```
+
+2026-12-24 44 → 2026-12-25 174（+130）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `eb797781b76e` · [字段定义](../../DATASET.md)*

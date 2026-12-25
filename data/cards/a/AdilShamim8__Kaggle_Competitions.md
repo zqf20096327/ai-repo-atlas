@@ -39,6 +39,18 @@
 > L8: **A collection of my Kaggle competition solutions, notebooks, and learnings**
 > L16: This repository contains my solutions and approaches to various Kaggle competitions. Each competition folder includ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AdilShamim8/Kaggle_Competitions 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e83f26e04cdb` · [字段定义](../../DATASET.md)*

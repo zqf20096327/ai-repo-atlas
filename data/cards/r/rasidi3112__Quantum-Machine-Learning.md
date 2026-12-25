@@ -41,6 +41,18 @@
 > L19: It is the companion code of *Reproducible Benchmarks Reveal Feature-Scale Sensitivity of Quantum Kernel Methods and
 > L132: Interrupted stages resume. The two studies took 1.2 and 1.3 hours with six processes on an Apple M1.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rasidi3112/Quantum-Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 142 --> 144
+    line [143, 143]
+```
+
+2026-12-24 143 → 2026-12-25 143（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `38fbb57624e9` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Pi Bots 是 Pi 编码 agent 的扩展包，将任意 Pi 会话变成可通过 Gi
 
 ```mermaid
 xychart-beta
-    title "boadij/pi-bots 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-24"]
+    title "boadij/pi-bots 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-24", "2026-12-25"]
     y-axis "stars" 5 --> 8
-    line [7, 6]
+    line [7, 6, 6]
 ```
 
-2026-12-14 7 → 2026-12-24 6（-1）
+2026-12-14 7 → 2026-12-25 6（-1）
 
 
 ---

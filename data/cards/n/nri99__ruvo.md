@@ -42,6 +42,18 @@
 > L34: - **Uses real websites.** It searches, compares, fills in forms and reads pages in its own browser, while you watch
 > L82: - **Local first.** It runs on a consumer GPU with GGUF models (Qwen 9B and Qwen MoE) through
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nri99/ruvo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `82cd4fbdb366` · [字段定义](../../DATASET.md)*

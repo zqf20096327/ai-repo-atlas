@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "threedle/dynamesh 星数(近 2 点)"
-    x-axis ["2026-10-18", "2026-12-24"]
+    title "threedle/dynamesh 星数(近 3 点)"
+    x-axis ["2026-10-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 6 --> 11
-    line [7, 10]
+    line [7, 10, 10]
 ```
 
-2026-10-18 7 → 2026-12-24 10（+3）
+2026-10-18 7 → 2026-12-25 10（+3）
 
 
 ---

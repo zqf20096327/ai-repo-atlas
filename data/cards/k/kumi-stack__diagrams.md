@@ -44,13 +44,13 @@ KumiDiagrams 是基于 SvelteKit、Tauri 与 Rust 后端的桌面应用，用于
 
 ```mermaid
 xychart-beta
-    title "kumi-stack/diagrams 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-13", "2026-12-24"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    title "kumi-stack/diagrams 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-13", "2026-12-25"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15, 15]
 ```
 
-2026-11-25 12 → 2026-12-24 15（+3）
+2026-11-26 13 → 2026-12-25 15（+2）
 
 
 ---

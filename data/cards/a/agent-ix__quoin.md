@@ -46,12 +46,12 @@ Quoin 是面向 Claude Code、Codex 等 coding agent 的技能与工作流插件
 ```mermaid
 xychart-beta
     title "agent-ix/quoin 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-25 20 → 2026-12-24 20（+0）
+2026-11-26 20 → 2026-12-25 20（+0）
 
 
 ---

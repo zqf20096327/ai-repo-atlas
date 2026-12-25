@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "quantbelt/jupyter-quant 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 246 --> 249
-    line [248, 247, 247]
+    title "quantbelt/jupyter-quant 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 246 --> 248
+    line [247, 247]
 ```
 
-2026-11-25 248 → 2026-12-24 247（-1）
+2026-11-26 247 → 2026-12-25 247（+0）
 
 
 ---

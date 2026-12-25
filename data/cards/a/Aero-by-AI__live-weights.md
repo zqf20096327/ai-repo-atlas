@@ -42,6 +42,18 @@
 > L11: On top of the editor there is a harness that lets the model study and edit its own weights, with a judge written in
 > L69: 1. The model is already running. A small server finds its process and maps every tensor of the GGUF file to where i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aero-by-AI/live-weights 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-24 6 → 2026-12-25 9（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2808b5108f75` · [字段定义](../../DATASET.md)*

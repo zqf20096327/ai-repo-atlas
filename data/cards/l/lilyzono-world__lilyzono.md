@@ -41,6 +41,18 @@
 > L23: The app finds, removes and letters text on your computer and sends no picture anywhere for it. Once the models are 
 > L42: **A request with anything more in it**, such as "translate every page except the cover", goes to the model connecte
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lilyzono-world/lilyzono 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
+```
+
+2026-12-24 30 → 2026-12-25 31（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `be2d57958696` · [字段定义](../../DATASET.md)*

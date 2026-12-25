@@ -45,13 +45,13 @@ WinUI 3 桌面示例应用，在 ARM64 Snapdragon、x64 Intel Lunar Lake 与 x64
 
 ```mermaid
 xychart-beta
-    title "microsoft/Aion-Instruct-Preview-Sample 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-18", "2026-12-24"]
+    title "microsoft/Aion-Instruct-Preview-Sample 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 47 --> 53
-    line [48, 51, 52]
+    line [48, 51, 52, 52]
 ```
 
-2026-11-25 48 → 2026-12-24 52（+4）
+2026-11-26 48 → 2026-12-25 52（+4）
 
 
 ---

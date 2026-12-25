@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pytorch/pytorch_sphinx_theme 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 106 --> 109
-    line [107, 108, 108]
+    title "pytorch/pytorch_sphinx_theme 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 107 --> 109
+    line [108, 108]
 ```
 
-2026-11-25 107 → 2026-12-24 108（+1）
+2026-11-26 108 → 2026-12-25 108（+0）
 
 
 ---

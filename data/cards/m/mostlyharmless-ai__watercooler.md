@@ -45,12 +45,12 @@ Watercooler 是一个 git-backed 的 MCP 服务器，为使用 AI agent 的编�
 ```mermaid
 xychart-beta
     title "mostlyharmless-ai/watercooler 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-25 15 → 2026-12-24 15（+0）
+2026-11-26 15 → 2026-12-25 15（+0）
 
 
 ---

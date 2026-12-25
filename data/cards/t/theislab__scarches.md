@@ -44,13 +44,13 @@ scArches 是面向单细胞基因组学研究的 Python 包，提供基于参考
 
 ```mermaid
 xychart-beta
-    title "theislab/scarches 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 414 --> 417
-    line [415, 416, 416]
+    title "theislab/scarches 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 415 --> 417
+    line [416, 416]
 ```
 
-2026-11-25 415 → 2026-12-24 416（+1）
+2026-11-26 416 → 2026-12-25 416（+0）
 
 
 ---

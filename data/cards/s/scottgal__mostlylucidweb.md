@@ -46,12 +46,12 @@ Scott Galloway 的个人网站 mostlylucid.net 的源码仓库，同时聚合其
 ```mermaid
 xychart-beta
     title "scottgal/mostlylucidweb 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-25 22 → 2026-12-24 22（+0）
+2026-11-26 22 → 2026-12-25 22（+0）
 
 
 ---

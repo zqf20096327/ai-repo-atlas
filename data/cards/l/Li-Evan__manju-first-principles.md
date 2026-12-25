@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Li-Evan/manju-first-principles 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "Li-Evan/manju-first-principles 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 4 --> 9
-    line [5, 8]
+    line [5, 8, 8]
 ```
 
-2026-12-23 5 → 2026-12-24 8（+3）
+2026-12-23 5 → 2026-12-25 8（+3）
 
 
 ---

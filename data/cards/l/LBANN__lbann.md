@@ -43,13 +43,13 @@ Livermore Big Artificial Neural Network (LBANN) 是 Lawrence Livermore 国家实
 
 ```mermaid
 xychart-beta
-    title "LBANN/lbann 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 230 --> 233
-    line [231, 232, 232]
+    title "LBANN/lbann 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 231 --> 233
+    line [232, 232]
 ```
 
-2026-11-25 231 → 2026-12-24 232（+1）
+2026-11-26 232 → 2026-12-25 232（+0）
 
 
 ---

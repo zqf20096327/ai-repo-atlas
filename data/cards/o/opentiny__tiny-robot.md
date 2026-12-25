@@ -2,9 +2,9 @@
 
 ⭐ 119 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/opentiny/tiny-robot) · [官网](https://opentiny.design/tiny-robot) · 组织维护 · 中文 README
 
-**面向开发者的 Vue 3 AI 对话组件库**
+**给开发者的 Vue3 AI 对话 UI 组件库与聊天应用套件**
 
-基于 Vue 3 + TypeScript、遵循 OpenTiny 设计系统的 AI 对话组件库与应用开发套件，包含组件库、完整 Chat 套件、数据层 Kit 与 CLI 四个可独立使用的包。提供聊天界面、流式响应、多会话管理、MCP 服务器管理与工具调用审批等能力；接入模型服务要求端点兼容 OpenAI chat API 格式。提供 CLI 创建项目、整套装安装或按需组合组件三种上手方式。
+TinyRobot 是基于 Vue 3 和 OpenTiny 设计系统的 AI 组件库与应用开发套件，面向需要构建企业级聊天应用与业务助手的开发者。提供三层能力：完整 Chat 套件（模型服务接入、流式响应、多会话管理、主题定制）、可组合的基础组件（TrBubble/TrSender/TrHistory 等）与 Kit 数据层（useMessage/useConversation、LocalStorage/IndexedDB 存储）、以及工具调用展示与 MCP 服务器管理。后端接口需兼容 OpenAI chat API 格式；提供 CLI 创建项目或向已有 Vue 项目添加 Chat。MIT 许可。
 
 ## 筛选速览
 
@@ -22,38 +22,37 @@
 
 - Chat 套件：模型服务接入、流式响应、多会话管理与主题定制
 - 支持工具调用展示、MCP 服务器管理与审批流程
-- Kit 数据层支持 LocalStorage、IndexedDB 及自定义存储策略
-- 提供 CLI 向已有 Vue 项目添加 Chat 能力
+- 组件与 Kit 可按需组合，支持按需引入与类型化 API
+- CLI 可创建新项目或向已有 Vue 项目添加 Chat
 
 ## 适用场景
 
-- 为企业应用快速搭建智能对话界面
-- 在已有 Vue 项目中集成完整聊天套件
-- 按需组合组件与 Kit 自建 AI 聊天应用
-- 在聊天应用中管理 MCP 服务器与工具调用
+- 在 Vue 3 项目中快速搭建企业级 AI 聊天界面
+- 自建会话数据层并自定义请求对接模型或业务 API
+- 为 AI 应用接入 MCP 服务器与工具调用流程
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L12: **TinyRobot** is an AI component library and application development suite built with Vue 3 and following the OpenT
+> L21: - **Composable architecture**: Use Components and Kit to control the interface, runtime, message requests, and conv
 > L22: - **Tools and MCP**: Supports tool call display, MCP server management, tool selection, and approval workflows.
-> L86: Replace `apiUrl` with your model service URL or a backend endpoint that forwards requests to the model service. The
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "opentiny/tiny-robot 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 109 --> 119
-    line [110, 112, 113, 114, 116, 117, 118, 118]
+    title "opentiny/tiny-robot 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 111 --> 120
+    line [112, 113, 114, 116, 117, 118, 119]
 ```
 
-2026-11-25 110 → 2026-12-24 118（+8）
+2026-11-26 112 → 2026-12-25 119（+7）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `21b17161455c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `20d4fb4899c8` · [字段定义](../../DATASET.md)*

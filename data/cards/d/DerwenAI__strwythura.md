@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DerwenAI/strwythura 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 232 --> 235
-    line [233, 234, 234]
+    title "DerwenAI/strwythura 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 233 --> 235
+    line [234, 234]
 ```
 
-2026-11-25 233 → 2026-12-24 234（+1）
+2026-11-26 234 → 2026-12-25 234（+0）
 
 
 ---

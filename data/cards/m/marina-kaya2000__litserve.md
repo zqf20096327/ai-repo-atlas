@@ -41,6 +41,18 @@
 > L25: Most mornings start with a `LitAPI` subclass and a model I have not touched in weeks. I run it locally with `server
 > L59: Litserve is an open source project maintained by its contributors. Windows, FastAPI, and CUDA are trademarks of the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "marina-kaya2000/litserve 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 193
+    line [46, 180]
+```
+
+2026-12-24 46 → 2026-12-25 180（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cf65d25e5993` · [字段定义](../../DATASET.md)*

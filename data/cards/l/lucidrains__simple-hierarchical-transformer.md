@@ -46,12 +46,12 @@ lucidrains 的研究实验项目：在自回归 Transformer 中诱导多个分�
 ```mermaid
 xychart-beta
     title "lucidrains/simple-hierarchical-transformer 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
     y-axis "stars" 229 --> 232
     line [231, 230, 230]
 ```
 
-2026-11-25 231 → 2026-12-24 230（-1）
+2026-11-26 231 → 2026-12-25 230（-1）
 
 
 ---

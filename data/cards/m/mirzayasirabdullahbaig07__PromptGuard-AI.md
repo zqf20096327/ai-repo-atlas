@@ -45,12 +45,12 @@ PromptGuard 是一个纯 HTML/CSS/JS 单文件 Web 应用，实时扫描用户�
 ```mermaid
 xychart-beta
     title "mirzayasirabdullahbaig07/PromptGuard-AI 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-25 42 → 2026-12-24 42（+0）
+2026-11-26 42 → 2026-12-25 42（+0）
 
 
 ---

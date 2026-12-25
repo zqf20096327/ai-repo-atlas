@@ -45,12 +45,12 @@ lucidrains 对 Mimic-Video 论文（Video-Action Models for Generalizable Robot 
 ```mermaid
 xychart-beta
     title "lucidrains/mimic-video 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 124 --> 126
     line [125, 125]
 ```
 
-2026-11-25 125 → 2026-12-24 125（+0）
+2026-11-26 125 → 2026-12-25 125（+0）
 
 
 ---

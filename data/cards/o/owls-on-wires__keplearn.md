@@ -42,6 +42,18 @@
 > L19: Keplearn is named after Johannes Kepler, who deduced his laws of planetary motion by studying tables of astronomica
 > L36: |**Built for agents**|One JSON object per call with a fixed schema (`keplearn.result.v3`) and a `verdict` field, th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "owls-on-wires/keplearn 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 147 --> 149
+    line [148, 148]
+```
+
+2026-12-24 148 → 2026-12-25 148（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2907844a46e2` · [字段定义](../../DATASET.md)*

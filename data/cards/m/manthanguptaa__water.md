@@ -44,13 +44,13 @@ Water 是一个 agent harness 框架，提供 AI agent 周边的基础设施而�
 
 ```mermaid
 xychart-beta
-    title "manthanguptaa/water 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 342 --> 345
-    line [344, 343, 343]
+    title "manthanguptaa/water 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 341 --> 344
+    line [343, 342]
 ```
 
-2026-11-25 344 → 2026-12-24 343（-1）
+2026-11-26 343 → 2026-12-25 342（-1）
 
 
 ---

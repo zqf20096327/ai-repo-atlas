@@ -41,6 +41,18 @@
 > L5:  Bentoml - python model serving, inference API, adaptive batching, multi-model deployment
 > L61: Bentoml is an open source project maintained by its own contributors. Windows 10 and 11 are mentioned here as the r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ChaoTeam861/bentoml 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 49 --> 198
+    line [61, 186]
+```
+
+2026-12-24 61 → 2026-12-25 186（+125）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `480b4632326c` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "duemig/Stanford-Project-Predicting-stock-prices-using-a-LSTM-Network 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-25"]
     y-axis "stars" 298 --> 301
     line [300, 299, 299]
 ```
 
-2026-11-25 300 → 2026-12-24 299（-1）
+2026-11-26 300 → 2026-12-25 299（-1）
 
 
 ---

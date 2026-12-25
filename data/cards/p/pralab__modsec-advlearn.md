@@ -45,12 +45,12 @@ IEEE TIFS 论文 ModSec-AdvLearn 的实验复现代码：围绕 ModSecurity v3.0
 ```mermaid
 xychart-beta
     title "pralab/modsec-advlearn 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-25 11 → 2026-12-24 12（+1）
+2026-11-26 11 → 2026-12-25 12（+1）
 
 
 ---

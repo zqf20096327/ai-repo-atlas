@@ -46,12 +46,12 @@ IIIT Allahabad GeekHaven OpenCode 面向初学者的 RAG 实践项目：参与�
 ```mermaid
 xychart-beta
     title "opencodeiiita/RAGUnderPressure 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-23", "2026-12-25"]
     y-axis "stars" 2 --> 5
     line [3, 4, 3, 3]
 ```
 
-2026-12-17 3 → 2026-12-24 3（+0）
+2026-12-17 3 → 2026-12-25 3（+0）
 
 
 ---

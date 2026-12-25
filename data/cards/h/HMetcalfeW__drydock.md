@@ -45,13 +45,13 @@ drydock 用 OpenTofu 创建本地 kind 集群，运行 kagent 与 Agent Substrat
 
 ```mermaid
 xychart-beta
-    title "HMetcalfeW/drydock 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "HMetcalfeW/drydock 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-24 4（+1）
+2026-12-23 3 → 2026-12-25 4（+1）
 
 
 ---

@@ -39,6 +39,18 @@
 > L13:  Open reference page
 > L59: Cerebrium is a trademark of its respective owner. This page is an independent write-up and is not affiliated with o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "c4stillo-manuel07/cerebrium 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 40 --> 199
+    line [53, 186]
+```
+
+2026-12-24 53 → 2026-12-25 186（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `32cbfe301139` · [字段定义](../../DATASET.md)*

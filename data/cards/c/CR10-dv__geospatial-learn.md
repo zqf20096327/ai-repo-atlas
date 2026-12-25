@@ -45,12 +45,12 @@ geospatial-learn 是一个 Python 库，用于将 scikit-learn、xgboost 与 ker
 ```mermaid
 xychart-beta
     title "CR10-dv/geospatial-learn 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-24"]
+    x-axis ["2026-12-18", "2026-12-25"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-12-18 30 → 2026-12-24 30（+0）
+2026-12-18 30 → 2026-12-25 30（+0）
 
 
 ---

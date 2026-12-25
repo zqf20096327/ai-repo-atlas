@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "159159pzy-crypto/comfyui-random-image-generation 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-04", "2026-12-24"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    title "159159pzy-crypto/comfyui-random-image-generation 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-25"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19, 19]
 ```
 
-2026-11-25 16 → 2026-12-24 19（+3）
+2026-11-26 17 → 2026-12-25 19（+2）
 
 
 ---

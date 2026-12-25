@@ -40,6 +40,18 @@
 > L20: A backend engineer at a small legal-tech shop, running Weaviate on Windows for two years. The user indexes contract
 > L32: A fresh Docker container on the Windows machine, then a schema file pushed through the REST API. The user defines c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hemantdong9179/weaviate 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 193
+    line [46, 180]
+```
+
+2026-12-24 46 → 2026-12-25 180（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `59ef6144af25` · [字段定义](../../DATASET.md)*

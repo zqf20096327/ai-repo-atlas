@@ -40,6 +40,18 @@ Devika 是运行于 Windows 10/11 的本地 AI 编码代理：用户以自然语
 > L1: Devika - Local AI Coding Agent on Windows 10/11
 > L26: They start by typing the task in plain English, something like "add pagination to the shipments endpoint." Devika's
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixelgood8656/devika 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 192
+    line [42, 179]
+```
+
+2026-12-24 42 → 2026-12-25 179（+137）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7d1869ad1b4c` · [字段定义](../../DATASET.md)*

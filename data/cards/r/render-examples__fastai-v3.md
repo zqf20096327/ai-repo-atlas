@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "render-examples/fastai-v3 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "render-examples/fastai-v3 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 220 --> 223
-    line [221, 222]
+    line [221, 222, 222]
 ```
 
-2026-11-25 221 → 2026-12-24 222（+1）
+2026-11-26 221 → 2026-12-25 222（+1）
 
 
 ---

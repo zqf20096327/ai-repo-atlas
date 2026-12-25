@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yaroslavyaroslav/OpenAI-sublime-text 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-05", "2026-12-24"]
-    y-axis "stars" 466 --> 471
-    line [467, 468, 469, 470, 470]
+    title "yaroslavyaroslav/OpenAI-sublime-text 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-25"]
+    y-axis "stars" 467 --> 471
+    line [468, 469, 470, 470]
 ```
 
-2026-11-25 467 → 2026-12-24 470（+3）
+2026-11-26 468 → 2026-12-25 470（+2）
 
 
 ---

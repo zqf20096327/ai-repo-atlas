@@ -39,6 +39,18 @@ Autobahn 定位为本地 AI provider 与工作站软件，支持 Windows/macOS/L
 > L25: A complete workstation and local AI provider, tuned for your hardware and ready in minutes.
 > L31: After installation, Autobahn scans your machine, picks the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tebjan/autobahn 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
+```
+
+2026-12-24 21 → 2026-12-25 22（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b5ac051949ab` · [字段定义](../../DATASET.md)*

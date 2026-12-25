@@ -41,6 +41,18 @@
 > L51: - **Offline Custom Wake Word:** Runs locally via Vosk (`~40 MB`, zero idle API cost) and wakes with a resonant Siri
 > L67: - **Gemini TTS Priority + Fallback:** Uses `gemini-3.8-flash-lite-tts` first, rotates across all 5 Gemini TTS model
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jadhavJester/Muse-Native-Live 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7f8fef594687` · [字段定义](../../DATASET.md)*

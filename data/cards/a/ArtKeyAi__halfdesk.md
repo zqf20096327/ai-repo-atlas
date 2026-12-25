@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ArtKeyAi/halfdesk 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 6 --> 10
-    line [7, 9]
+    title "ArtKeyAi/halfdesk 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 11
+    line [7, 9, 10]
 ```
 
-2026-12-23 7 → 2026-12-24 9（+2）
+2026-12-23 7 → 2026-12-25 10（+3）
 
 
 ---

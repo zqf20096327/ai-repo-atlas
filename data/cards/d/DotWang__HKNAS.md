@@ -44,12 +44,12 @@ TNNLS 2023 论文 HKNAS 的官方 PyTorch 实现，通过超核（Hyper Kernel�
 ```mermaid
 xychart-beta
     title "DotWang/HKNAS 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-23 13 → 2026-12-24 13（+0）
+2026-12-23 13 → 2026-12-25 13（+0）
 
 
 ---

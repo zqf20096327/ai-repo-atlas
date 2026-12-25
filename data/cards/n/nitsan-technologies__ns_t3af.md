@@ -46,12 +46,12 @@ TYPO3 CMS 扩展，内置 MCP 服务器使 Claude Desktop、Cursor、n8n 等 age
 ```mermaid
 xychart-beta
     title "nitsan-technologies/ns_t3af 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-25 25 → 2026-12-24 24（-1）
+2026-11-26 25 → 2026-12-25 24（-1）
 
 
 ---

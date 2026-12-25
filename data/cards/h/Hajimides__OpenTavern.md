@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hajimides/OpenTavern 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "Hajimides/OpenTavern 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-12-23 10 → 2026-12-24 12（+2）
+2026-12-23 10 → 2026-12-25 12（+2）
 
 
 ---

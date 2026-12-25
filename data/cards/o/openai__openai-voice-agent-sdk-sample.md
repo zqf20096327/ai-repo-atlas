@@ -40,6 +40,18 @@ OpenAI 官方示例仓库，展示如何用 Agents SDK 与 Python 构建语音 A
 > L8: This repository contains a sample app to highlight how to build voice agents using the Agents SDK and Python. The ba
 > L17: This app is meant to be used as a starting point to build a conversational assistant that you can customize to your
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "openai/openai-voice-agent-sdk-sample 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 261 --> 263
+    line [262, 262]
+```
+
+2026-12-24 262 → 2026-12-25 262（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fd5a090c3b26` · [字段定义](../../DATASET.md)*

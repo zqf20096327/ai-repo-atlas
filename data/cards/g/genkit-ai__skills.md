@@ -42,13 +42,13 @@ Genkit 官方维护的 Agent Skills 集合：为 AI 编码 agent 提供指令性
 
 ```mermaid
 xychart-beta
-    title "genkit-ai/skills 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-20", "2026-12-24"]
-    y-axis "stars" 39 --> 44
-    line [40, 42, 43, 43]
+    title "genkit-ai/skills 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    y-axis "stars" 41 --> 44
+    line [42, 43, 43]
 ```
 
-2026-11-25 40 → 2026-12-24 43（+3）
+2026-11-26 42 → 2026-12-25 43（+1）
 
 
 ---

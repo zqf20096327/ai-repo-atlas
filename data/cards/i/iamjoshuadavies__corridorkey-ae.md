@@ -44,13 +44,13 @@ After Effects 原生抠像效果插件，面向影视合成工作者：内置色
 
 ```mermaid
 xychart-beta
-    title "iamjoshuadavies/corridorkey-ae 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 21 --> 26
-    line [22, 23, 24, 25, 25]
+    title "iamjoshuadavies/corridorkey-ae 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25, 25]
 ```
 
-2026-11-25 22 → 2026-12-24 25（+3）
+2026-11-26 23 → 2026-12-25 25（+2）
 
 
 ---

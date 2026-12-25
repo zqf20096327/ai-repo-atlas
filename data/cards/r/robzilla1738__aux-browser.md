@@ -46,12 +46,12 @@ Aux 是一个面向 Apple silicon Mac 的 Chromium 浏览器，提供标签页�
 ```mermaid
 xychart-beta
     title "robzilla1738/aux-browser 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-21", "2026-12-25"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-21 8 → 2026-12-24 8（+0）
+2026-12-21 8 → 2026-12-25 9（+1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L5:  Text Generation Webui - local LLM, GGUF models, character chat, OpenAI API
 > L39: I export the conversation as JSON from the Chat tab, then paste the useful parts into my own doc. For anything prog
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bumorales/text-generation-webui 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 199
+    line [51, 186]
+```
+
+2026-12-24 51 → 2026-12-25 186（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bfb431fb872e` · [字段定义](../../DATASET.md)*

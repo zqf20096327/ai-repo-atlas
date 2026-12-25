@@ -40,6 +40,18 @@
 > L20: A platform engineer at a twelve person AI startup, running a support assistant that answers customer tickets. They 
 > L60: Langfuse is developed and maintained by the Langfuse team. This page is an independent write up and is not affiliat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nairgalih2000/langfuse 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 200
+    line [42, 186]
+```
+
+2026-12-24 42 → 2026-12-25 186（+144）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d306089726ca` · [字段定义](../../DATASET.md)*

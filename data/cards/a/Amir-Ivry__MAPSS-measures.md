@@ -46,13 +46,13 @@ MAPSS 是 ICLR 2026 论文的配套 Python 指标包，用于评测音频源分�
 
 ```mermaid
 xychart-beta
-    title "Amir-Ivry/MAPSS-measures 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 17, 17]
+    title "Amir-Ivry/MAPSS-measures 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 14 --> 18
+    line [15, 17, 17]
 ```
 
-2026-11-25 14 → 2026-12-24 17（+3）
+2026-11-26 15 → 2026-12-25 17（+2）
 
 
 ---

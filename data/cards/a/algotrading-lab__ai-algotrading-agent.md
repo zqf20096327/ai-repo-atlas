@@ -44,13 +44,13 @@ TypeScript 编写的加密货币算法交易工具包，由原 Python 框架移�
 
 ```mermaid
 xychart-beta
-    title "algotrading-lab/ai-algotrading-agent 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-19", "2026-12-24"]
-    y-axis "stars" 125 --> 130
-    line [126, 127, 128, 129, 129]
+    title "algotrading-lab/ai-algotrading-agent 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-19", "2026-12-25"]
+    y-axis "stars" 126 --> 130
+    line [127, 128, 129, 129]
 ```
 
-2026-11-25 126 → 2026-12-24 129（+3）
+2026-11-26 127 → 2026-12-25 129（+2）
 
 
 ---

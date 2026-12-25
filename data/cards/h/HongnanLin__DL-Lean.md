@@ -47,12 +47,12 @@ DL-Lean 以 Python 库与 CLI（atlas-dl-lean）形式运行：输入答案键�
 ```mermaid
 xychart-beta
     title "HongnanLin/DL-Lean 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-24 3（+0）
+2026-12-21 3 → 2026-12-25 3（+0）
 
 
 ---

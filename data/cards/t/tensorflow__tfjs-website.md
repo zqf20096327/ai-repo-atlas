@@ -45,12 +45,12 @@ TensorFlow.js 官网（js.tensorflow.org / tensorflow.org/js）的源码仓库�
 ```mermaid
 xychart-beta
     title "tensorflow/tfjs-website 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 74 --> 76
     line [75, 75]
 ```
 
-2026-11-25 75 → 2026-12-24 75（+0）
+2026-11-26 75 → 2026-12-25 75（+0）
 
 
 ---

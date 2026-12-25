@@ -46,12 +46,12 @@ TensorFlow Metadata 定义用于 TensorFlow 模型训练的元数据标准序列
 ```mermaid
 xychart-beta
     title "tensorflow/metadata 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 110 --> 112
     line [111, 111]
 ```
 
-2026-11-25 111 → 2026-12-24 111（+0）
+2026-11-26 111 → 2026-12-25 111（+0）
 
 
 ---

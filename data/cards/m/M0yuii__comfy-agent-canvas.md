@@ -40,6 +40,18 @@
 > L5: 既是一个**开箱即用的高颜值极简本地网页画板**（主人点点鼠标就能画图、叠 LoRA、改图、逛画廊），也是一个**通用 MCP Server + WhaleLife 插件 + Agent Skill**（兼容 Antigravity
 > L11: - **纯 Python 标准库零依赖**：只需 Python 3.10+，无需 `pip install` 一堆包（装了 Pillow 会自动启用 WebP 缩略图加速，没装也能零报错优雅运行）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "M0yuii/comfy-agent-canvas 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `66500e7fcb0d` · [字段定义](../../DATASET.md)*

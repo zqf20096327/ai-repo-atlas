@@ -45,12 +45,12 @@ AUTOMATIC1111/Forge/reForge 的 WebUI 扩展，用可搜索的卡片网格替代
 ```mermaid
 xychart-beta
     title "KazeKaze93/sd-webui-style-organizer 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
     y-axis "stars" 40 --> 43
     line [42, 41, 41]
 ```
 
-2026-11-25 42 → 2026-12-24 41（-1）
+2026-11-26 42 → 2026-12-25 41（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 158 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manurueda/dardo) · 个人维护
 
-**语音控制 Mac 的开源屏幕 agent，用你的 Claude/ChatGPT 计划思考**
+**用语音指挥 Mac 操作的开源屏幕与语音代理**
 
-面向 Mac 用户的语音计算机使用 agent：本地语音模型转写指令，读取屏幕、点击、打字并核验结果。思考引擎默认走用户的 Claude 计划（经 Claude Code），也可配置 ChatGPT 计划、API key 或本地模型。应用本体 32 MB，语音模型 481 MB 下载后本地运行；支持 Live/Background 两种模式、自定义词表、操作历史、离线降级与倒计时取消等安全机制。仅支持 Apple silicon 与 macOS 14+，README 自述仅在一台 M3 Max 上验证过。
+运行于 Apple silicon Mac 的开源桌面代理：用户以语音下达指令，本机语音模型把语音转成文本，代理读取屏幕、移动指针、点击和输入，并检查操作是否完成。思考能力复用用户已有的 Claude 或 ChatGPT 订阅（通过 Claude Code / Codex CLI），也可用 API key 或本地模型。应用约 32 MB，自动更新，提供历史记录、任务列表、快捷词、后台操作开关等功能。需要 macOS 14+、Apple silicon；语音模型约 481 MB 会在首次使用时下载。
 
 ## 筛选速览
 
@@ -16,31 +16,43 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地语音转写（Cohere Transcribe Nano，14 语言），语音不上传
-- provider 可配置：Claude/ChatGPT 计划、六家 API key、ollama/lmstudio/vllm/自托管模型
-- 屏幕截图发送前询问、密码字段不读取、无统计上报的隐私设计
-- 提供 agent 自动安装脚本与 doctor 自检命令
+- 本机语音转写（Cohere Transcribe Nano，14 种语言），可配置 Parakeet（25 种语言）
+- 复用 Claude/ChatGPT 订阅驱动，无需另付 API 费用；也支持 ollama/lmstudio/vllm/openai-compatible 本地模型
+- 查看屏幕、点击、输入并验证执行结果；支持长任务分步列表与失败报告
+- 自定义快捷词与词汇学习（"learn Supabase"）
 
 ## 适用场景
 
-- 用语音让 Mac 回邮件、切标签页、截屏、填表
-- 让 agent 代为操作屏幕同时自己用鼠标键盘（Background 模式）
-- 用自己的 API key 或本地多模态模型驱动桌面 agent
+- 动口不动手地让 Mac 回邮件、切标签页、截图
+- 把口头长请求拆成清单逐步完成
+- 用自己的订阅计划驱动桌面自动化代理
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Tell your Mac what to do. It looks at the screen, clicks, types, and checks that it worked.
 > L7: Dardo is an open-source agent for your computer that you talk to. It hears you
-> L145: There is nothing to choose. Claude Code with Sonnet 5.6 thinks and talks with
+> L8: with a speech model on your own Mac, and it thinks with the Claude or ChatGPT
+> L181: There is nothing to choose. Claude Code with Sonnet 5.6 thinks and talks with
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "manurueda/dardo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 20 --> 170
+    line [32, 158]
+```
+
+2026-12-24 32 → 2026-12-25 158（+126）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `088e04fbb325` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9f3a2ed71a09` · [字段定义](../../DATASET.md)*

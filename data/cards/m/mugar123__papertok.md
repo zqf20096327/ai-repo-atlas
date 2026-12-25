@@ -2,59 +2,58 @@
 
 ⭐ 148 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
 
-**个性化学术论文滚动推荐流：发现、分级解读、收藏管理**
+**面向科研人员的个性化论文推荐与阅读流应用**
 
-一个开源的个性化论文发现应用：用户选择学科与主题后获得可滚动刷读的推荐流，支持检索论文/作者/机构、关注实体、相似论文与引文图谱浏览、阅读列表管理及 BibTeX/RIS 导出。数据源聚合 arXiv、OpenAlex、PubMed、OpenReview 等。阅读侧提供原文访问与三级 AI 释义（Beginner/University/Researcher），标注为改写不替代原文；可验证大学邮箱以检测图书馆访问途径。前端 React+Vite，API 为 Cloudflare Worker，认证与用户数据用 Firebase。项目仍在活跃开发中。
+以信息流形式聚合 arXiv、OpenAlex、PubMed、OpenReview 等来源的论文记录，用户先选兴趣领域，再通过 For you 推荐、作者/主题关注、相似论文与引文图谱发现文献；支持原文阅读、PDF/库路径访问、三级 AI 释义（Beginner/University/Researcher）、高亮批注、BibTeX/RIS 导出、Zotero 发送、大学图书馆访问校验与每周邮件更新。前端为 React/Vite，API 跑在 Cloudflare Worker，认证与用户数据用 Firebase。AI 摘要需全文支持且有用量限制，不含仅摘要的改写。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 个性化推荐流与 For you / Following 双通道
-- 三级 AI 释义（初学者/大学/研究者）与划词解释、高亮笔记
-- 引文图谱与相似论文推荐，可导出 BibTeX
-- 聚合 arXiv/OpenAlex/PubMed/OpenReview/Hugging Face 等数据源
+- 基于兴趣与关注信号的个性化论文推荐流
+- AI 全文释义支持三级阅读水平并标注为 AI 改写
+- 引文图谱、相似论文、BibTeX/RIS 导出与 Zotero 对接
+- 大学邮箱校验后可走图书馆路由获取全文
 
 ## 适用场景
 
-- 按兴趣刷读并跟踪自己领域的最新论文
-- 以不同深度阅读论文并获得通俗解释
-- 为论文/课程/读书小组建立可分享的阅读清单
-- 检测学校图书馆是否提供某篇文章的访问权限
+- 跨领域滚动发现未搜到过的相关论文
+- 按不同阅读水平获得论文的通俗或专业解释
+- 为课题、课程或读书会构建可共享的阅读清单
+- 通过 ORCID 与图书馆订阅获取可读全文
 
 ## 场景标签
 
-`推荐系统` `知识库管理` `科研工具` · 领域:知识与检索
+`推荐系统` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L16: PaperTok is a scrollable, personalized feed of scientific papers. Start with a field you
-> L78: **Read article → AI summary** opens an AI adaptation of supported full text when
-> L163: Requires **Node 22.18 or later**. The frontend uses React and Vite, the API runs on a
-> L192: This replaces `npm run dev` and requires **firebase-tools and Java 21 or later**. It starts
+> L81: On the web, **Read article → AI summary** opens an AI adaptation of supported full text when
+> L200: Requires **Node 22.18 or later**. The frontend uses React and Vite, the API runs on a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mugar123/papertok 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 134 --> 149
-    line [135, 136, 137, 136, 138, 139, 142, 143, 144, 145, 146, 147, 148, 148]
+    title "mugar123/papertok 星数(近 13 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 135 --> 149
+    line [136, 137, 136, 138, 139, 142, 143, 144, 145, 146, 147, 148, 148]
 ```
 
-2026-11-25 135 → 2026-12-24 148（+13）
+2026-11-26 136 → 2026-12-25 148（+12）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `29ac159f657d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `60ebb38fe229` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ OpenNMT 项目的 PyTorch 实现，MIT 许可的神经机器翻译框架，支�
 > L18: OpenNMT-py is the PyTorch version of the OpenNMT project, an open-source (MIT) neural machine translation (and beyo
 > L37: * LLM support with converters for: Llama (+ Mistral), OpenLlama, Redpajama, MPT-7B, Falcon.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenNMT/OpenNMT-py 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 7020 --> 7023
+    line [7022, 7021]
+```
+
+2026-12-24 7,022 → 2026-12-25 7,021（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c1aa7f4285ad` · [字段定义](../../DATASET.md)*

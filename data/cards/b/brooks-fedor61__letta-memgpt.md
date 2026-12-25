@@ -40,6 +40,18 @@
 > L1: Letta Memgpt - Stateful Agent Framework on Windows 10/11
 > L59: Letta and MemGPT are names used by their respective owners. This page is an independent write-up and is not affilia
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brooks-fedor61/letta-memgpt 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 24 --> 204
+    line [39, 189]
+```
+
+2026-12-24 39 → 2026-12-25 189（+150）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2ee6da248f4e` · [字段定义](../../DATASET.md)*

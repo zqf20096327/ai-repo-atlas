@@ -46,13 +46,13 @@ ai-skills.ai 官网的技能库目录仓库：收录 245 个公开技能（其�
 
 ```mermaid
 xychart-beta
-    title "allinherog-star/ai-skills 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    title "allinherog-star/ai-skills 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 56 --> 58
+    line [57, 57]
 ```
 
-2026-11-25 56 → 2026-12-24 57（+1）
+2026-11-26 57 → 2026-12-25 57（+0）
 
 
 ---

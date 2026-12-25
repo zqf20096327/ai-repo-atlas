@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "leondgarse/keras_cv_attention_models 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
-    y-axis "stars" 623 --> 627
-    line [624, 625, 626, 626]
+    title "leondgarse/keras_cv_attention_models 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    y-axis "stars" 624 --> 627
+    line [625, 626, 626]
 ```
 
-2026-11-25 624 → 2026-12-24 626（+2）
+2026-11-26 625 → 2026-12-25 626（+1）
 
 
 ---

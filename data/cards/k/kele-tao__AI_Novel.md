@@ -42,6 +42,18 @@
 > L54: |Story bible|Characters, locations, items, organisations, world rules, relations, timeline events and a **foreshado
 > L32: The app boots in **mock mode**: a deterministic local model produces believable
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kele-tao/AI_Novel 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 261 --> 263
+    line [262, 262]
+```
+
+2026-12-24 262 → 2026-12-25 262（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4799c1c684c9` · [字段定义](../../DATASET.md)*

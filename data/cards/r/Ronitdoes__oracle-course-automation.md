@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ronitdoes/oracle-course-automation 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-21 14 → 2026-12-24 14（+0）
+2026-12-21 14 → 2026-12-25 14（+0）
 
 
 ---

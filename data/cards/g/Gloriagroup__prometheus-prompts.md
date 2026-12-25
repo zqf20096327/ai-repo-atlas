@@ -40,6 +40,18 @@
 > L5:  Prometheus Prompts - versioned templates, variable substitution, reusable chains, prompt library
 > L19: A backend engineer at a small logistics startup who has used Prometheus Prompts for about four months. They maintai
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gloriagroup/prometheus-prompts 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 43 --> 203
+    line [56, 190]
+```
+
+2026-12-24 56 → 2026-12-25 190（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c667c5a70af0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DuckCoding-dev/DuckCoding 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 141 --> 144
-    line [142, 143, 143]
+    title "DuckCoding-dev/DuckCoding 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 142 --> 144
+    line [143, 143]
 ```
 
-2026-11-25 142 → 2026-12-24 143（+1）
+2026-11-26 143 → 2026-12-25 143（+0）
 
 
 ---

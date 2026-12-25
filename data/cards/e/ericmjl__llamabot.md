@@ -47,12 +47,12 @@ LlamaBot 为 Python 开发者提供类封装的 LLM 接口，用于在 Jupyter n
 ```mermaid
 xychart-beta
     title "ericmjl/llamabot 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-11-25 183 → 2026-12-24 183（+0）
+2026-11-26 183 → 2026-12-25 183（+0）
 
 
 ---

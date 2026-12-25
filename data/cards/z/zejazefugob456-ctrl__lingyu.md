@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zejazefugob456-ctrl/lingyu 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 64 --> 69
-    line [65, 68]
+    title "zejazefugob456-ctrl/lingyu 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 64 --> 71
+    line [65, 68, 70]
 ```
 
-2026-12-23 65 → 2026-12-24 68（+3）
+2026-12-23 65 → 2026-12-25 70（+5）
 
 
 ---

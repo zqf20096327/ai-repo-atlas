@@ -41,6 +41,18 @@
 > L7: 1. Request the ClueWeb22 dataset.
 > L40: Documents are scored by all scorers in `rating_methods`. In the above configuration file, we set a `length` scorer,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cxcscmu/Craw4LLM 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 667 --> 669
+    line [668, 668]
+```
+
+2026-12-24 668 → 2026-12-25 668（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `425a00fd4dcd` · [字段定义](../../DATASET.md)*

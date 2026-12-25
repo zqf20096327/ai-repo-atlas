@@ -41,6 +41,18 @@
 > L38: - **It works with the assistant you choose.** Centered is built from
 > L39:  skills in the open Agent Skills format, so
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "four-corner-circle/centered 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f49ac23d355e` · [字段定义](../../DATASET.md)*

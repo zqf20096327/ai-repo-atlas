@@ -41,6 +41,18 @@
 > L29: BootFather 是由程序员鱼皮与上海鱼鸢网络技术有限公司团队原创打造的开源企业级 Java 快速开发平台、后台脚手架与 AI 应用开发底座。整个项目的后端基于 JDK 21 虚拟线程、Spring Boot 4.2、Spri
 > L76: |核心底座|`bootfather-core-ai`|定义不依赖 Spring AI 的纯净领域契约，实现多模型主备路由、四层安全护栏、权限感知 RAG、受控 MCP 与断点状态管理|核心必选|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liyupi/bootfather 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `09f146dbbea1` · [字段定义](../../DATASET.md)*

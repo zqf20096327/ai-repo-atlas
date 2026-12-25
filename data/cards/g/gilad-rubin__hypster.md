@@ -44,13 +44,13 @@ Python 配置管理库，用于定义和实例化 AI/ML 工作流的配置：支
 
 ```mermaid
 xychart-beta
-    title "gilad-rubin/hypster 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    title "gilad-rubin/hypster 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 60 --> 62
+    line [61, 61]
 ```
 
-2026-11-25 60 → 2026-12-24 61（+1）
+2026-11-26 61 → 2026-12-25 61（+0）
 
 
 ---

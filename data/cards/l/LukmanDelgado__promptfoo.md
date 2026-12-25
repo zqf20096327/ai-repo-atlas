@@ -41,6 +41,18 @@ Promptfoo 的 Windows 参考页面，以从业者问答形式记录其用法：�
 > L26: Honestly, `promptfoo eval` is the first thing I run each morning. Our suite lives in a YAML config with about 220 t
 > L60: Promptfoo is an open source project maintained by its own team, and this page is an independent write-up, not an of
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LukmanDelgado/promptfoo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 191
+    line [45, 178]
+```
+
+2026-12-24 45 → 2026-12-25 178（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `22dd48e8f20e` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5:  Llama Cpp - local LLM inference, GGUF quantized models, CPU and GPU, llama-server API
 > L19: A backend developer at a small logistics firm, running Llama Cpp on a Windows workstation for about two years. The 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rainworks1989/llama-cpp 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 186
+    line [47, 174]
+```
+
+2026-12-24 47 → 2026-12-25 174（+127）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6ca30a20a9b2` · [字段定义](../../DATASET.md)*

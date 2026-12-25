@@ -44,13 +44,13 @@ C#/WPF 实现的《Magic: The Gathering》卡牌游戏，玩家在 Windows 上�
 
 ```mermaid
 xychart-beta
-    title "pinky39/grove 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 131 --> 134
-    line [132, 133, 133]
+    title "pinky39/grove 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 132 --> 135
+    line [133, 134]
 ```
 
-2026-11-25 132 → 2026-12-24 133（+1）
+2026-11-26 133 → 2026-12-25 134（+1）
 
 
 ---

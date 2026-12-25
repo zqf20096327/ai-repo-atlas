@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "arkin0x/cyberspace 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 70 --> 74
-    line [73, 71, 71]
+    title "arkin0x/cyberspace 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 70 --> 72
+    line [71, 71]
 ```
 
-2026-11-25 73 → 2026-12-24 71（-2）
+2026-11-26 71 → 2026-12-25 71（+0）
 
 
 ---

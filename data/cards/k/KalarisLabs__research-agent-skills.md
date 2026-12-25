@@ -1,10 +1,10 @@
 # KalarisLabs/research-agent-skills
 
-⭐ 334 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](skills.kalarislabs.com) · 组织维护
+⭐ 334 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KalarisLabs/research-agent-skills) · [官网](skills.kalarislabs.com) · 组织维护 · 中文 README
 
-**为 AI agent 提供学术研究技能的开源技能集（250+）**
+**为 AI agent 提供 250+ 学术科研技能的开源技能库**
 
-Kalaris Labs 维护的 Agent Skills 格式技能集，覆盖科研全流程：文献检索与引用核验、基金/论文写作、统计与假设检验、伦理（IRB）申请、复现包打包等。技能以文件夹形式包含分步指令、参考笔记与可复用的 Python 校验脚本，agent 按任务需要加载。面向非程序员科研人员（学生、博后、PI、科研支撑人员），通过 skills.sh、pip、Claude Code 插件市场、安装脚本等多种方式安装；限制包括：不代跑实验、不代提交，Node.js 18+ 与脚本所需的 Python 3.9+。
+由 Kalaris Labs 维护、遵循开放 Agent Skills 格式的技能库：每个技能是一个含步骤说明、参考笔记与可选脚本的文件夹，agent 在任务需要时按需读取。覆盖引文核验、PRISMA 系统综述、统计诊断、伦理申请、论文写作与投稿、可复现打包等科研环节；关键机制包括用脚本查证 DOI 与 p 值、将未确认事实标记为 [UNVERIFIED]。不代做实验或投稿，作者责任仍归用户。MIT 许可。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@ Kalaris Labs 维护的 Agent Skills 格式技能集，覆盖科研全流程：�
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 250+ 技能覆盖科研全生命周期（选题、文献、统计、写作、投稿、伦理）
-- 引用核验技能在 Crossref/DataCite/OpenAlex/arXiv 中查证每条参考文献并标记撤稿
-- 带校验脚本的防幻觉机制：强制查证、标记 [UNVERIFIED]、验证门与证据输出
-- MIT 许可，兼容读取开放 Agent Skills 格式的任意 agent
+- 250+ 技能，按 21 类科研领域与环节组织
+- citation-verification 对 Crossref/DataCite/OpenAlex/arXiv 逐条核验引文并标记撤稿
+- 用脚本而非模型猜测重算统计量，未确认事实标注 [UNVERIFIED]
+- 支持 npx skills、Claude Code 插件、Python、GitHub CLI、shell 脚本等多种安装方式
 
 ## 适用场景
 
-- 让我使用的 AI 编程工具帮我检索并逐条核验论文引用
-- 让 agent 按 NIH/NSF/ERC 的格式要求起草基金申请
-- 跑 PRISMA 系统综述或元分析并生成可复现的复现包
-- 投稿前让 agent 检查稿件统计与参考文献规范性
+- 投稿前核验参考文献是否存在、匹配与被撤稿
+- 让 agent 按 PRISMA 2020 流程做系统综述
+- 起草并润色论文段落、去除 AI 腔
+- 打包代码与数据形成可复现的 replication package
 
 ## 场景标签
 
@@ -38,22 +38,22 @@ Kalaris Labs 维护的 Agent Skills 格式技能集，覆盖科研全流程：�
 
 ## 证据(README 行号)
 
-> L7: **Agent skills that help AI coding agents do real research work: find and verify papers, write grant proposals and p
-> L38: ** 250+ free, open-source agent skills** for Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub
-> L39: Copilot, OpenCode, Windsurf and other tools that read the open Agent Skills format. A skill is a
+> L35: Research Agent Skills is a free, open-source library of ** 250+ agent skills** for academic and scientific
+> L36: research. Each skill is a folder with step-by-step instructions, reference notes and, where useful, small scripts. 
+> L127: Skills with scripts need Python 3.9 or newer. The optional Python installer needs 3.11 or newer. Tool permissions 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "KalarisLabs/research-agent-skills 星数(近 27 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 172 --> 343
-    line [186, 191, 194, 199, 202, 205, 213, 225, 228, 231, 236, 244, 255, 259, 262, 268, 274, 278, 281, 283, 293, 295, 297, 301, 315, 325, 329]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 177 --> 348
+    line [191, 194, 199, 202, 205, 213, 225, 228, 231, 236, 244, 255, 259, 262, 268, 274, 278, 281, 283, 293, 295, 297, 301, 315, 325, 329, 334]
 ```
 
-2026-11-25 186 → 2026-12-24 329（+143）
+2026-11-26 191 → 2026-12-25 334（+143）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ebbc89a1cdd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `08d35bf5870a` · [字段定义](../../DATASET.md)*

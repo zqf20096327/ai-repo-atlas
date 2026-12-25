@@ -45,13 +45,13 @@ MobiInfer-Android 是端侧 AI 推理引擎及配套 Android 应用，引入 Qua
 
 ```mermaid
 xychart-beta
-    title "IPADS-SAI/Mobiinfer-Android 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 890 --> 995
-    line [898, 987]
+    title "IPADS-SAI/Mobiinfer-Android 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 879 --> 1109
+    line [898, 987, 1090]
 ```
 
-2026-12-23 898 → 2026-12-24 987（+89）
+2026-12-23 898 → 2026-12-25 1,090（+192）
 
 
 ---

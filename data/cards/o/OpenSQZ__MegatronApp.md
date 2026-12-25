@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OpenSQZ/MegatronApp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 99 --> 102
-    line [100, 101, 101]
+    title "OpenSQZ/MegatronApp 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 100 --> 102
+    line [101, 101]
 ```
 
-2026-11-25 100 → 2026-12-24 101（+1）
+2026-11-26 101 → 2026-12-25 101（+0）
 
 
 ---

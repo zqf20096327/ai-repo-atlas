@@ -2,9 +2,9 @@
 
 ⭐ 473 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aaronsb/obsidian-mcp-plugin) · 个人维护
 
-**运行在 Obsidian 内的 MCP 服务器，让 AI 助手读写检索笔记库**
+**让 AI 助手经 MCP 直接读写检索 Obsidian 仓库**
 
-以 Obsidian 插件形式内置的 MCP 服务器，无需外部 Node 进程或独立 REST 桥接插件。向任意 MCP 兼容客户端（Claude Desktop、Claude Code、Cline、Continue.dev 等）暴露 8 个工具族：文件操作、编辑、查看、链接图遍历、workflow 提示、Dataview 查询、Bases 数据库操作与系统操作。支持全文检索（tag:/path:/content: 运算符、正则、相关性排序）、多跳图谱遍历、反向链接分析与模糊文本编辑。权限机制包括只读模式、按操作控制与路径允许/阻止清单；HTTP(3001)/HTTPS(3443) 传输，API key 鉴权。
+以 Obsidian 插件形态内置运行的 MCP 服务器，无需外部 Node 进程或 REST 桥接插件。向 Claude Desktop、Claude Code、VS Code Copilot 等 MCP 客户端通过 HTTP(S) 暴露 8 个工具族，覆盖文件读写搜索、链接图谱遍历、Dataview 与 Bases 查询等操作；权限由用户控制（只读模式、逐操作开关、路径白名单/黑名单）。支持 .mcpb 一键安装、API key 认证、自签证书信任配置，以 MIT 许可发布。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 服务器即插件：拖放 .mcpb 到 Claude Desktop 即完成安装
-- 8 个工具族覆盖文件、编辑、图谱、Dataview、Bases 操作
-- 只读模式、按操作权限控制与路径允许/阻止清单
-- 多跳图谱遍历、反向/正向链接分析与路径查找
+- 8 个 MCP 工具族：文件操作、编辑、图谱遍历、Dataview、Bases 等
+- 服务器即插件，无外部进程；.mcpb 拖拽安装到 Claude Desktop
+- 权限控制：只读模式、逐操作开关、路径 allow/block 列表
+- 图谱多跳遍历、反链/正链分析与全文搜索
 
 ## 适用场景
 
-- 让 AI 助手总结、检索并交叉关联我的 Obsidian 笔记
-- 通过对话让 AI 创建、编辑和整理笔记
-- 分析个人知识图谱中概念之间的连接
+- 用 Claude Desktop 对话式检索、总结和创建 Obsidian 笔记
+- 让 AI 分析笔记间的链接关系与知识图谱
+- 为多客户端提供本地仓库的受控 MCP 接入
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`知识库管理` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: **Read, write, search, and traverse your Obsidian vault from any AI assistant — through an MCP server that runs _in
-> L17: **Works with any MCP-compatible client** — Claude Desktop, Claude Code, Cline, Continue.dev, and anything that spea
 > L19: > **New to MCP?** The Model Context Protocol is the open standard that lets AI assistants interact with external to
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "aaronsb/obsidian-mcp-plugin 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
-    y-axis "stars" 470 --> 473
-    line [472, 471, 472]
+    title "aaronsb/obsidian-mcp-plugin 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 470 --> 474
+    line [472, 471, 472, 473]
 ```
 
-2026-11-25 472 → 2026-12-24 472（+0）
+2026-11-26 472 → 2026-12-25 473（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `dca4600a4f84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `769cc83f84a5` · [字段定义](../../DATASET.md)*

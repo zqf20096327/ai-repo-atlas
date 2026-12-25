@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NLPOptimize/flash-tokenizer 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 456 --> 459
-    line [458, 457, 457]
+    title "NLPOptimize/flash-tokenizer 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 456 --> 458
+    line [457, 457]
 ```
 
-2026-11-25 458 → 2026-12-24 457（-1）
+2026-11-26 457 → 2026-12-25 457（+0）
 
 
 ---

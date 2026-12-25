@@ -42,6 +42,18 @@
 > L32: **FreezeDesk sits in the middle.** It finds likely mules early, explains *why*, holds only the money traced to the 
 > L86: |**Explanations**|SHAP values turn every score into three plain-English reasons, such as *"Share of round amounts i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akshatkumark94-dotcom/Freezedesk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-24 3 → 2026-12-25 6（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `554c8e4e4db6` · [字段定义](../../DATASET.md)*

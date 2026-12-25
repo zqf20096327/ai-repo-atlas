@@ -2,9 +2,9 @@
 
 ⭐ 265 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZipengWu365/TOMC) · [官网](https://github.com/ZipengWu365/TOMC) · 个人维护 · 中文 README
 
-**为 MCP 客户端提供上下文压缩与任务记忆的服务器**
+**为 MCP 客户端提供 CPU 上下文压缩与任务记忆的服务器**
 
-以 MCP server 形式运行的 Python 工具：对手动提供的历史对话与保存的笔记做任务导向的压缩，保留变更事实的最新值及其来源行，支持 prepare_context 与 recall/remember/forget_memory 等接口，记忆存储在本地 ~/.tomc/memory.sqlite3。安装路径覆盖 Claude Code 插件、Codex 安装器、任意 MCP 客户端源码部署与 Python API。README 明确限制：不压缩客户端自身正在进行的会话，短历史收益有限，基于词匹配而非语义，且部分客户端未在真机验证。
+以 MCP server 形式运行的上下文压缩与任务记忆工具：用户交给它的历史记录与保存的笔记中，压缩后只保留事实的最新版本并附出处行，存储于本地 SQLite。安装路径包括 Claude Code 插件、Codex 插件包、任意 MCP 客户端的源码安装以及 Python API。限制：不缩减客户端自身正在进行的会话，约 10K token 以下历史收益有限，基于词匹配而非语义；Cursor/TRAE/WorkBuddy 等客户端未经真机验证，论文尚未公开。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 压缩历史时保留变更事实的最新值并附来源行，存疑值标记 STATE?
-- MCP server 接入 Claude Code、Codex、Cursor、TRAE、WorkBuddy 等客户端
-- 内置离线检查（144 题无模型调用，make reproduce 可复现）
-- 支持清华 PyPI 镜像与 uv 镜像应对大陆网络
+- prepare_context/recall_memory 输出最新值并附来源行，可标注 STATE? 待核对
+- 笔记保存在本地 ~/.tomc/memory.sqlite3，提供 forget_memory 与 tomc erase-all
+- 离线自测 144 题、BEAM 长历史基准等自报数据，证据账本可离线复现
+- 提供桌面伴侣（Windows/macOS）显示上下文缩减估算与周报
 
 ## 适用场景
 
-- 换新会话时让助手直接读取项目决策的最新版本，无需重复交代背景
-- 长历史对话传给模型前压缩输入以减少 token
-- 在 Codex 与 Claude Code 之间保留并延续任务记忆
+- 让 AI 助手在多次会话间记住项目决策的最新版本
+- 压缩长项目历史以减少请求输入 token
+- 在 Codex 与 Claude Code 之间切换时保留已保存笔记
 
 ## 场景标签
 
@@ -39,20 +39,19 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
-> L67: ```python
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ZipengWu365/TOMC 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
     y-axis "stars" 263 --> 266
     line [264, 265, 265]
 ```
 
-2026-11-25 264 → 2026-12-24 265（+1）
+2026-11-26 264 → 2026-12-25 265（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b4a86fef0f50` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d6b265bb74f7` · [字段定义](../../DATASET.md)*

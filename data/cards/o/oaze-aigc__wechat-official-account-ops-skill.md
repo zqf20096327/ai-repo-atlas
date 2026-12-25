@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 4 --> 69
-    line [9, 10, 16, 42, 64]
+    title "oaze-aigc/wechat-official-account-ops-skill 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 80
+    line [9, 10, 16, 42, 64, 74]
 ```
 
-2026-12-18 9 → 2026-12-24 64（+55）
+2026-12-18 9 → 2026-12-25 74（+65）
 
 
 ---

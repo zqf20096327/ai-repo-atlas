@@ -2,9 +2,9 @@
 
 ⭐ 246 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yile2020/fastapi-react-admin) · [官网](https://fra.wubunan.com) · 个人维护 · 中文 README
 
-**给开发者的 FastAPI+React 管理后台底座，含权限、审批与 MCP 接入**
+**FastAPI+React 单仓管理后台基座：权限、审批、MCP 接入开箱即用**
 
-pnpm+turbo 单仓管理后端（FastAPI+Celery）、Web 管理台、Electron 桌面模板与 Expo 移动模板，一个 pnpm dev 同时启动前后端。内置 RBAC 与行级数据权限、飞书式审批流设计器、S3 兼容文件存储、开放 API 与通知路由。AI 相关机制：能力经 MCP 以委派 JWT 按登录用户权限暴露给外部 agent 中心，写操作需 Web 端确认；审批流支持 AI 预审与表单填写，可接任意 OpenAI 兼容 API；目录级 CLAUDE.md/AGENTS.md 规则文件供编码助手读取。要求 Node ≥ 22.13、Python ≥ 3.11、uv 与 Docker。
+以 pnpm + turbo 单仓组织的管理后台基座：后端 FastAPI + Celery，前端 React 19 + shadcn/ui，同仓含 web 控制台、Electron 桌面模板与 Expo 移动模板。核心机制包括行级数据权限、飞书式审批流设计器、通过短期委托 JWT 与写操作预览确认的 MCP 接入、S3 分片续传上传，以及 OpenAPI 生成的类型契约。数据库可在 PostgreSQL / SQL Server / MySQL 三者间切换。AI 相关能力有 MCP 工具暴露、审批中的 AI 预审与表单填写，兼容任意 OpenAI 兼容 API。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ pnpm+turbo 单仓管理后端（FastAPI+Celery）、Web 管理台、Electron 桌
 
 ## 能力要点
 
-- 行级数据权限：同一张表按部门等规则限制可见行
-- 外部 agent 经 MCP 以短时委派 JWT 调用工具，写操作需 Web 确认并留审计
-- PostgreSQL / SQL Server / MySQL 三库同码切换
-- web、桌面（Electron）、移动（Expo）共用一个单仓与类型契约
+- 行级数据权限：同一张表按数据范围限制可见行
+- MCP 接入以登录用户身份调用工具，写操作需网页确认并留审计
+- 单仓覆盖 web / Electron 桌面 / Expo 移动端，一条命令启动前后端
+- 数据库三选一（PostgreSQL / SQL Server / MySQL），同一套代码
 
 ## 适用场景
 
-- 新建管理系统时直接在底座上写业务逻辑
-- 让外部 AI agent 在登录用户权限范围内查询和操作后台数据
-- 搭建带审批流的内部业务系统
-- 需要桌面端（静默打印、本地硬件）或移动端审批的管理场景
+- 新管理系统的权限与审批底座，直接写业务逻辑
+- 让外部 agent 以受权限约束的方式调用后台能力
+- 需要桌面端（打印/本地硬件）与移动端审批的内部系统
 
 ## 场景标签
 
@@ -38,7 +37,7 @@ pnpm+turbo 单仓管理后端（FastAPI+Celery）、Web 管理台、Electron 桌
 
 ## 证据(README 行号)
 
-> L64: - **A backend inside the AI ecosystem** — Python + FastAPI; capabilities are exposed over MCP to an external agent 
+> L7: **A batteries-included admin foundation · FastAPI + React 19 + shadcn/ui**
 > L71: - **MCP access that can't overreach** — an external agent hub (Yuxi, LibreChat, Claude Desktop…) calls tools as the
 > L100: |**MCP access**|expose capabilities to an external agent hub over MCP · delegation JWT acting as the signed-in use
 
@@ -46,14 +45,14 @@ pnpm+turbo 单仓管理后端（FastAPI+Celery）、Web 管理台、Electron 桌
 
 ```mermaid
 xychart-beta
-    title "yile2020/fastapi-react-admin 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    title "yile2020/fastapi-react-admin 星数(近 13 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
     y-axis "stars" 243 --> 268
-    line [257, 262, 263, 264, 263, 265, 266, 252, 253, 255, 245, 246, 247, 247]
+    line [262, 263, 264, 263, 265, 266, 252, 253, 255, 245, 246, 247, 246]
 ```
 
-2026-11-25 257 → 2026-12-24 247（-10）
+2026-11-26 262 → 2026-12-25 246（-16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d5fbad9d0277` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2d7af15329e1` · [字段定义](../../DATASET.md)*

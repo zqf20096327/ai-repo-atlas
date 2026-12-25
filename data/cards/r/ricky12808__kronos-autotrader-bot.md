@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ricky12808/kronos-autotrader-bot 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-24"]
+    title "ricky12808/kronos-autotrader-bot 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-24", "2026-12-25"]
     y-axis "stars" 109 --> 112
-    line [110, 111]
+    line [110, 111, 111]
 ```
 
-2026-12-14 110 → 2026-12-24 111（+1）
+2026-12-14 110 → 2026-12-25 111（+1）
 
 
 ---

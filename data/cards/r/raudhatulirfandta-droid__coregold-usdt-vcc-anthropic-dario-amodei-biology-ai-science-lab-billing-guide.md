@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "raudhatulirfandta-droid/coregold-usdt-vcc-anthropic-dario-amodei-biology-ai-science-lab-billing-guide 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 5 --> 50
-    line [8, 14, 25, 31, 47]
+    line [8, 14, 25, 31, 47, 47]
 ```
 
-2026-12-18 8 → 2026-12-24 47（+39）
+2026-12-18 8 → 2026-12-25 47（+39）
 
 
 ---

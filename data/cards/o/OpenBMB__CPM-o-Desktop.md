@@ -41,6 +41,18 @@
 > L19: Developers can connect their own model endpoints, add tools through plugins and MCP, and use the built-in task mana
 > L70: The foreground adapter translates each provider's protocol into the same internal events. Switch voice models for t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OpenBMB/CPM-o-Desktop 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 44
+    line [17, 42]
+```
+
+2026-12-24 17 → 2026-12-25 42（+25）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5c1140ac9301` · [字段定义](../../DATASET.md)*

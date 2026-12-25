@@ -42,6 +42,18 @@
 > L15: **One 26.92 MiB Rust binary gives you 32+ zero-key search, research, shopping, and intelligence workflows — ready a
 > L96: Run `bs install` (or `bs install --dry-run`) to configure installed clients without touching sibling MCP servers. R
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "priaansh-gupta/beast-search 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-24 12 → 2026-12-25 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3da27e62f8c3` · [字段定义](../../DATASET.md)*

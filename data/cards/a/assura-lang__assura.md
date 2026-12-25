@@ -47,12 +47,12 @@ Assura 是一种 contract-first 编程语言，编译为 Rust：开发者编写�
 ```mermaid
 xychart-beta
     title "assura-lang/assura 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-24"]
+    x-axis ["2026-12-18", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-24 10（+0）
+2026-12-18 10 → 2026-12-25 10（+0）
 
 
 ---

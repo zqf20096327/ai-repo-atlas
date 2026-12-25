@@ -2,9 +2,9 @@
 
 ⭐ 699 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
-**TypeScript AI agent 运行时：跨会话记忆、多智能体编排与工具锻造**
+**TypeScript AI agent 运行时框架：持久记忆+多agent协作**
 
-开源 TypeScript 的 AI agent 运行时框架，通过统一 API 接入 15 个 LLM provider。核心机制包括：Generalized Mind Instances（GMI）持久化人格与跨会话记忆（SOUL.md 工作区、HEXACO 人格、Ebbinghaus 记忆衰减、GraphRAG）、agency() 多智能体编排（7 种策略）、QuickJS WASM 运行时工具锻造、默认开启的 PremiseContradictionGuardrail 护栏、流式语音/电话通道，以及跨平台 SQL 存储。需要 Node.js 22+，通过 npm 安装或源码构建，密钥经环境变量配置。附 Apache-2.0 基准测试套件与可运行示例。
+面向构建持久化 AI agent 的 TypeScript 运行时，以 npm 包形式提供。核心机制包括：跨会话认知记忆（BM25+向量混合检索、RRF、Ebbinghaus 衰减、两层 Stacked GraphRAG）、SOUL.md 人格文件与 HEXACO 性格、默认开启的 PremiseContradictionGuardrail 假前提校验、agency() 七种策略的多 agent 团队与 workflow() DAG、node:vm/QuickJS 沙箱运行时工具锻造、流式 STT/TTS 与电话及 37 个消息渠道适配。要求 Node.js 22+。README 附带自建基准测试结果与月度预算配方。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- GMI 持久人格与跨会话认知记忆（HEXACO、Ebbinghaus 衰减、GraphRAG）
-- agency() 多智能体编排：7 种策略、HITL 审批门、运行时专家生成
-- QuickJS WASM 运行时工具锻造，可导出 SKILL.md
-- 内置 PremiseContradictionGuardrail 反迎合护栏，默认开启于 gmi()/souledAgent()
+- 认知记忆：混合 BM25+向量召回、RRF、交叉编码器重排与 Ebbinghaus 衰减
+- 默认开启的假前提守卫，对既往承诺类声明做历史交叉核验
+- agency() 支持 7 种团队策略并带 SpendBudget/CostGuard 支出上限
+- 运行时工具锻造（node:vm / QuickJS WASM）与 SKILL.md 技能导出
 
 ## 适用场景
 
-- 构建需要跨会话记住用户状态与人格的对话 agent
-- 编排多智能体团队跨不同 LLM provider 协作
-- 为 agent 添加语音、电话与多渠道（Telegram/Discord/Slack 等）接入
-- 基于 LongMemEval 等公开基准复现记忆能力评测
+- 构建跨会话记住用户的客服/计费 copilot
+- 做持久陪伴角色、家教或游戏 NPC
+- 搭建带支出上限的多 agent 研究或工作流团队
+- 打通网页聊天、WhatsApp 与电话渠道的语音助手
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `多智能体` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: # AgentOS — Open-Source TypeScript Runtime for Persistent AI Agents (GMIs)
-> L7: **Open-source TypeScript runtime for AI agents that remember across sessions, adapt personality and mood, orchestrat
-> L98: |**15 LLM Providers**|OpenAI, Anthropic, Gemini, Groq, Ollama, OpenRouter, Requesty, Opper, LiteLLM, Together, Mist
+> L2:  AgentOS: Open-Source TypeScript Runtime for Persistent AI Agents
+> L41: npm install @framers/agentos
+> L127: |**15 Providers, Voice & Channels**|OpenAI, Anthropic, Gemini, Groq, Ollama, OpenRouter, Together, Mistral, xAI, a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "framerslab/agentos 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 690 --> 700
-    line [691, 693, 692, 693, 694, 695, 696, 698, 699, 699]
+    title "framerslab/agentos 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 691 --> 700
+    line [693, 692, 693, 694, 695, 696, 698, 699, 699]
 ```
 
-2026-11-25 691 → 2026-12-24 699（+8）
+2026-11-26 693 → 2026-12-25 699（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `eb3b5fb39add` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b4cb2dd7b3e8` · [字段定义](../../DATASET.md)*

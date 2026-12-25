@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yohasebe/openai-chat-api-workflow 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    title "yohasebe/openai-chat-api-workflow 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-14", "2026-12-24", "2026-12-25"]
     y-axis "stars" 317 --> 321
-    line [318, 319, 320]
+    line [318, 319, 320, 320]
 ```
 
-2026-11-25 318 → 2026-12-24 320（+2）
+2026-11-26 318 → 2026-12-25 320（+2）
 
 
 ---

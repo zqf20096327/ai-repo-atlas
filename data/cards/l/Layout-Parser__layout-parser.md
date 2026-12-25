@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Layout-Parser/layout-parser 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "Layout-Parser/layout-parser 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 5777 --> 5781
-    line [5778, 5780]
+    line [5778, 5780, 5780]
 ```
 
-2026-12-23 5,778 → 2026-12-24 5,780（+2）
+2026-12-23 5,778 → 2026-12-25 5,780（+2）
 
 
 ---

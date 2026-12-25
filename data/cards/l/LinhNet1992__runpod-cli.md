@@ -42,6 +42,18 @@ Runpod 平台的 Windows 10/11 命令行工具，覆盖 pod 管理（list/create
 > L26: Most mornings start with `runpodctl pod list` to see what survived overnight, then `runpodctl pod create` for whate
 > L60: Runpod Cli is a tool from Runpod. This page is an independent write-up and is not affiliated with or endorsed by Ru
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LinhNet1992/runpod-cli 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 44 --> 195
+    line [56, 183]
+```
+
+2026-12-24 56 → 2026-12-25 183（+127）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4eea8f7f0cea` · [字段定义](../../DATASET.md)*

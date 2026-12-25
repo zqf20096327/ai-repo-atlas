@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "valvo2999/claude-jailbreak 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 5 --> 140
-    line [16, 129]
+    title "valvo2999/claude-jailbreak 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 146
+    line [16, 129, 135]
 ```
 
-2026-12-23 16 → 2026-12-24 129（+113）
+2026-12-23 16 → 2026-12-25 135（+119）
 
 
 ---

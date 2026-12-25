@@ -42,6 +42,18 @@
 > L73: |LLM|DeepSeek V4.1 Flash answers, or calls one of the tools below|Telnyx|
 > L165: - **A Mac** with Xcode Command Line Tools (`xcode-select --install`). Speech recognition needs Apple silicon and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "assoumaaa/jarvis 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7f03ada6916e` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ TGRS 2021 论文 Fully Contextual Network 的官方实现，面向图像级高�
 ```mermaid
 xychart-beta
     title "DotWang/FullyContNet 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-23 13 → 2026-12-24 13（+0）
+2026-12-23 13 → 2026-12-25 13（+0）
 
 
 ---

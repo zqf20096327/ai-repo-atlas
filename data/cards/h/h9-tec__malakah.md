@@ -41,6 +41,18 @@
 > L15: We trained **Dhad 90M** from random weights on three billion Arabic tokens. Its validation loss kept falling. It st
 > L61: Python 3.10+ is enough. These commands score **1,536 recorded generations**. They need no GPU, API key, model downl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "h9-tec/malakah 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-24 4 → 2026-12-25 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `89e5b2e5bc09` · [字段定义](../../DATASET.md)*

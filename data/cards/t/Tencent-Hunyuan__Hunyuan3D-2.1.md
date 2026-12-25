@@ -41,6 +41,18 @@ Hunyuan3D-2.1 是腾讯混元团队发布的图像到 3D 资产生成系统，�
 > L50: It takes 10 GB VRAM for shape generation, 21GB for texture generation and 29GB for shape and texture generation in 
 > L105: Follow the API quickstart to create and load `HY3D_API_KEY` and, if the checkout is shared, select a private cache
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tencent-Hunyuan/Hunyuan3D-2.1 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4847 --> 4874
+    line [4849, 4872]
+```
+
+2026-12-24 4,849 → 2026-12-25 4,872（+23）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d5e06d1858dc` · [字段定义](../../DATASET.md)*

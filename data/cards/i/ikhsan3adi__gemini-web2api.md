@@ -1,10 +1,10 @@
 # ikhsan3adi/gemini-web2api
 
-⭐ 91 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护
+⭐ 91 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ikhsan3adi/gemini-web2api) · 个人维护 · 中文 README
 
-**将 Gemini 网页版转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
+**把 Gemini 网页版转成 OpenAI/Anthropic 兼容 API 的 Go 代理**
 
-用 Go 编写的代理服务，把 Google Gemini 网页接口封装为 OpenAI 兼容（/v1/chat/completions、/v1/models、/v1/responses）与 Anthropic Messages API（/v1/messages）端点，另支持 Google 原生 /v1beta 端点。通过浏览器 Cookie 认证，零成本调用；提供工具调用、图像上传、会话状态延续、TLS 指纹伪装绕过 WAF、动态模型发现注册等机制。以单一静态二进制发布，也可 Docker 或源码构建运行，后台模式自带 pid/日志管理。
+以 Go 编写的代理服务，将 Google Gemini 网页接口封装为 OpenAI、Anthropic Messages 及 Google 原生三套 API 端点，支持 SSE 流式、工具调用、图像上传、多账号池（故障转移/冷却）与内置管理 Web UI。认证基于浏览器导入的 Cookie，支持 TLS 指纹模拟以绕过 WAF。提供单个静态二进制、Go 安装、源码构建与 Docker 四种运行方式，带后台守护与状态管理命令。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - 提供 OpenAI、Anthropic Messages 与 Google 原生三套兼容 API 端点
-- 支持工具调用、多模态图像上传与 @think=N 思考深度调节
-- TLS 指纹伪装（tls-client）绕过 Cloudflare/WAF
-- 动态模型发现：启动时从账户 roster 自动注册新模型
+- 多账号池管理：独立代理、自动故障转移与冷却，内置 /admin 管理界面
+- 工具调用与图像输入（Scotty Resumable Upload 协议、内置图片压缩）
+- 单静态二进制、零运行时依赖，支持后台守护运行
 
 ## 适用场景
 
-- 让 Claude Code、Codex CLI、Cherry Studio 等客户端接入 Gemini 网页账号
-- 为多轮 Agent 工作流提供带上下文延续的会话支持
-- 在无官方 API Key 的环境下以 Cookie 方式调用 Gemini
+- 让支持 OpenAI API 的客户端（Cherry Studio/ChatBox）接入 Gemini 网页账号
+- 配置 Claude Code 使用 Anthropic Messages 端点
+- 以 Codex CLI/Gemini CLI 通过本地代理调用模型
+- 集中管理多个 Gemini 账号并自动轮换
 
 ## 场景标签
 
@@ -37,22 +38,23 @@
 
 ## 证据(README 行号)
 
-> L9: High-performance Go proxy converting Google Gemini's web interface into OpenAI-compatible and Anthropic Messages API
-> L16: - **OpenAI Compatible**: Drop-in replacement for `/v1/chat/completions`, `/v1/models`, and `/v1/responses` (Codex C
-> L17: - **Anthropic Compatible**: `/v1/messages` and `/v1/messages/count_tokens` with SSE streaming for Claude Code 🔥.
+> L7: High-performance Go proxy converting Google Gemini's web interface into OpenAI-compatible and Anthropic Messages API
+> L14: - **OpenAI Compatible**: Drop-in replacement for `/v1/chat/completions`, `/v1/models`, and `/v1/responses` (Codex C
+> L15: - **Anthropic Compatible**: `/v1/messages` and `/v1/messages/count_tokens` with SSE streaming for Claude Code 🔥.
+> L17: - **Multi-Account Pool & Easy Management**: Manage multiple Gemini accounts with per-account proxies, automatic fai
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "ikhsan3adi/gemini-web2api 星数(近 17 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 62 --> 91
-    line [64, 65, 67, 68, 67, 68, 70, 71, 72, 74, 73, 75, 76, 79, 82, 86, 89]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 63 --> 93
+    line [65, 67, 68, 67, 68, 70, 71, 72, 74, 73, 75, 76, 79, 82, 86, 89, 91]
 ```
 
-2026-11-25 64 → 2026-12-24 89（+25）
+2026-11-26 65 → 2026-12-25 91（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `60cd167d02d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `adc511dffa8c` · [字段定义](../../DATASET.md)*

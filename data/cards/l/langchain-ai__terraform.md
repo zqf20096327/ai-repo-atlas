@@ -47,12 +47,12 @@ langchain-ai 官方维护的 Terraform 模块仓库，用于将 LangSmith Self-H
 ```mermaid
 xychart-beta
     title "langchain-ai/terraform 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-25 24 → 2026-12-24 25（+1）
+2026-11-26 24 → 2026-12-25 25（+1）
 
 
 ---

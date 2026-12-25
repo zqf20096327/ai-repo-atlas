@@ -45,12 +45,12 @@ DxGPT 的 Angular Web 客户端（API 在独立服务端仓库）：用户输入
 ```mermaid
 xychart-beta
     title "foundation29org/Dx29_client_gpt 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-21 13 → 2026-12-24 13（+0）
+2026-12-21 13 → 2026-12-25 13（+0）
 
 
 ---

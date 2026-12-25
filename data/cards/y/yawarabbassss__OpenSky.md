@@ -41,6 +41,18 @@ OpenSky 是一个 MIT 许可的开源桌面 computer-use 代理，覆盖 Windows
 > L12: **OpenSky is a free, open-source AI desktop agent.** Tell it what to do in plain words, by typing or by voice. It l
 > L24: OpenSky works through the screen, like a person, so it can use apps that have no API. Before a risky click it stops
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yawarabbassss/OpenSky 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `90930aca80ac` · [字段定义](../../DATASET.md)*

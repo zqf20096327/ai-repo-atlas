@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThetaCursed/ComfyUI-MOSSImageTextEncoder 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-16", "2026-12-24"]
-    y-axis "stars" 52 --> 57
-    line [53, 55, 56, 55, 55]
+    title "ThetaCursed/ComfyUI-MOSSImageTextEncoder 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-25"]
+    y-axis "stars" 54 --> 57
+    line [55, 56, 55, 55]
 ```
 
-2026-11-25 53 → 2026-12-24 55（+2）
+2026-11-26 55 → 2026-12-25 55（+0）
 
 
 ---

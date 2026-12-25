@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cc6pzupa/cc-deal-hunter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 2 --> 5
-    line [4, 3, 3]
+    title "cc6pzupa/cc-deal-hunter 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
 ```
 
-2026-11-25 4 → 2026-12-24 3（-1）
+2026-11-26 3 → 2026-12-25 3（+0）
 
 
 ---

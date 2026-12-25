@@ -41,6 +41,18 @@
 > L12: It is meant for ingestion tasks such as search indexing, document classification and feeding text to a language mod
 > L27: npm install sovereign-ooxml-text-extract
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ShatteredSovereign/sovereign-ooxml-text-extract 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `089e041eddca` · [字段定义](../../DATASET.md)*

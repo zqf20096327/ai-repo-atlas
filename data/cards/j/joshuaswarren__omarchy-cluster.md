@@ -45,13 +45,13 @@ omarchy-cluster 在局域网内多台机器（macOS Mac、Omarchy Linux Mac、iP
 
 ```mermaid
 xychart-beta
-    title "joshuaswarren/omarchy-cluster 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-06", "2026-12-10", "2026-12-24"]
+    title "joshuaswarren/omarchy-cluster 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-24", "2026-12-25"]
     y-axis "stars" 26 --> 32
-    line [27, 29, 30, 31]
+    line [27, 29, 30, 31, 31]
 ```
 
-2026-11-25 27 → 2026-12-24 31（+4）
+2026-11-26 27 → 2026-12-25 31（+4）
 
 
 ---

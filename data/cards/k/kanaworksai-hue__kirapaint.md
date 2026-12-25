@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kanaworksai-hue/kirapaint 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    title "kanaworksai-hue/kirapaint 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 10]
 ```
 
-2026-11-25 8 → 2026-12-24 10（+2）
+2026-11-26 9 → 2026-12-25 10（+1）
 
 
 ---

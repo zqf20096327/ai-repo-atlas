@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zaserbinomk/image-generation 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    title "zaserbinomk/image-generation 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 13 --> 70
-    line [17, 66]
+    line [17, 66, 66]
 ```
 
-2026-12-21 17 → 2026-12-24 66（+49）
+2026-12-21 17 → 2026-12-25 66（+49）
 
 
 ---

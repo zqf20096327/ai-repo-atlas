@@ -41,6 +41,18 @@
 > L9: It works with the engines you already use: **Claude Code, Codex, GitHub Copilot** or local models with **Ollama**.
 > L17: - **A real workflow, not one long chat.** Plan, development, tests, review and corrections are separate steps. A mi
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CorentinGuerrero/local-ai-team 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-24 7 → 2026-12-25 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1c19cf6e79f7` · [字段定义](../../DATASET.md)*

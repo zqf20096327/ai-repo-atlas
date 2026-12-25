@@ -42,6 +42,18 @@
 > L41: - 两个 MCP 服务：智能体可以查概念和指标、执行前检查 SQL、检索带出处的文档、发起本体构建、查看进度
 > L130: |情况|只让模型写 SQL|DataMind|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cosmoplat-opensource/cosmo-datamind 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 12 --> 16
+    line [13, 15]
+```
+
+2026-12-24 13 → 2026-12-25 15（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc3b92795473` · [字段定义](../../DATASET.md)*

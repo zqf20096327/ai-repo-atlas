@@ -45,13 +45,13 @@ jillclimb 是 OpenAI 发布的实验性 JavaScript 运行时（含 willclimb Web
 
 ```mermaid
 xychart-beta
-    title "openai/jillclimb 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 370 --> 901
-    line [414, 780, 857]
+    title "openai/jillclimb 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 368 --> 924
+    line [414, 780, 857, 878]
 ```
 
-2026-12-21 414 → 2026-12-24 857（+443）
+2026-12-21 414 → 2026-12-25 878（+464）
 
 
 ---

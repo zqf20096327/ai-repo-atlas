@@ -44,12 +44,12 @@ Gretl（GNU regression, econometrics and time-series library）包含三部分�
 ```mermaid
 xychart-beta
     title "gretl-project/gretl 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-07", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-07", "2026-12-25"]
     y-axis "stars" 20 --> 24
     line [21, 22, 23, 23]
 ```
 
-2026-11-25 21 → 2026-12-24 23（+2）
+2026-11-26 21 → 2026-12-25 23（+2）
 
 
 ---

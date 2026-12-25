@@ -41,12 +41,12 @@ langchain-ai 组织维护的 LangChain 与 Pinecone 集成包，仓库内含单�
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-pinecone 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-25 27 → 2026-12-24 27（+0）
+2026-11-26 27 → 2026-12-25 27（+0）
 
 
 ---

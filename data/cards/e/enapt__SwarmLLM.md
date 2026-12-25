@@ -2,15 +2,15 @@
 
 ⭐ 109 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/enapt/SwarmLLM) · [官网](https://enapt.github.io/SwarmLLM/) · 组织维护
 
-**本地运行开源大模型的桌面应用，支持多机协同跑超大模型**
+**在本地与联网设备间分布式运行开源大模型的桌面应用**
 
-基于 Rust 与 Candle 推理引擎的本地 LLM 应用：单机提供 ChatGPT 式聊天界面，并暴露 OpenAI/Anthropic 兼容 API（chat completions、Responses、Messages、embeddings、tool calls、MCP server），可接入 OpenAI SDK、Claude Code、Continue、Cline、Open WebUI 等工具。特色机制是通过 libp2p 点对点网络将模型按层切分到多台计算机 pipeline 并行运行（最高 70B），模型部件从 Hugging Face 分块下载并做哈希校验。面向想在自己电脑上免费使用开源模型的个人与开发者。
+Rust 编写的单二进制应用：本地以 ChatGPT 式界面运行 GGUF 开源模型，并可将模型切层分片、通过 libp2p 让多台计算机跨互联网以流水线并行方式共同运行超出单机容量的模型（最高 70B）。同时暴露 OpenAI/Anthropic 兼容 API（localhost:8800），供代码工具、agent 框架接入。提供 Windows/Mac/Linux 安装包、Docker 与 .deb/.rpm，应用可自我更新；宣传点含相对 llama.cpp 的速度数据，需自行验证。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 API（含 MCP server），单二进制、无 Python 运行时
-- libp2p 点对点多机 pipeline 并行，可运行单机装不下的 27B–70B 模型
-- GGUF 模型分块下载与哈希校验，各节点只保留持有的部分
-- 提供 Windows/Mac/Linux 安装包、Docker 与 .deb/.rpm
+- OpenAI 与 Anthropic 兼容 API：chat completions、Responses、Messages、embeddings、tool calls、MCP server
+- 基于 libp2p 的无中心 P2P 分层推理，模型按层分片跨机器接力执行
+- 基于 Candle 的自有推理引擎，含 CUDA kernel 与 x86/Apple 芯片调优代码
+- 单二进制、无 Python 依赖、支持 Docker 与自我更新，界面支持 21 种语言
 
 ## 适用场景
 
-- 在自己电脑上私密使用开源大模型，对话不离开本机
-- 把 Claude Code、Continue 等编码工具指向本地开源模型，不按 token 付费
-- 和朋友组网协同运行超出单机显存的大模型
-- 让家中闲置电脑加入网络贡献算力
+- 在个人电脑上离线运行开源模型做私密对话
+- 把 Claude Code/Continue/Cline 指向本地 API，用开源模型免按量计费写代码
+- 多台设备组网协同运行单机装不下的大模型
+- 给 Home Assistant、agent 框架等提供本地 OpenAI/Anthropic 兼容端点
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L11: A ChatGPT-style app for everyone, and an OpenAI- and Anthropic-compatible
-> L177: An AI model is built from a stack of layers. SwarmLLM cuts a model into parts,
-> L214: - **Its own inference engine.** Built on Candle with CUDA kernels of our own
+> L40: **Building something?** The same install is a drop-in API on `localhost:8800`:
+> L202: - **Pipeline-parallel across the internet.** A planner prices the ways to
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "enapt/SwarmLLM 星数(近 15 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-25"]
     y-axis "stars" 92 --> 110
     line [93, 94, 95, 96, 98, 97, 98, 99, 100, 101, 102, 103, 106, 109, 109]
 ```
 
-2026-11-25 93 → 2026-12-24 109（+16）
+2026-11-26 93 → 2026-12-25 109（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e9c4a874b815` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e1aa378fa323` · [字段定义](../../DATASET.md)*

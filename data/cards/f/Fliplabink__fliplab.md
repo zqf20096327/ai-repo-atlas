@@ -41,6 +41,18 @@
 > L18: People and AI agents pay GPU miners in $FLIP to run open-weight models. Each answer leaves fingerprints of the comp
 > L40: |**Familiar API**|The gateway speaks the OpenAI and Anthropic formats, with streaming. Tool calls depend on the mod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Fliplabink/fliplab 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-24 29 → 2026-12-25 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `aec5ac5d38a7` · [字段定义](../../DATASET.md)*

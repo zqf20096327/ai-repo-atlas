@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cjh-solver/MathModeling-Skills-Arsenal 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-24"]
-    y-axis "stars" 108 --> 115
-    line [109, 110, 113, 114, 114]
+    title "cjh-solver/MathModeling-Skills-Arsenal 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-25"]
+    y-axis "stars" 109 --> 115
+    line [110, 113, 114, 114]
 ```
 
-2026-11-25 109 → 2026-12-24 114（+5）
+2026-11-26 110 → 2026-12-25 114（+4）
 
 
 ---

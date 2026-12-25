@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adsorgcn/iLang-Adsense-Auditor 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "adsorgcn/iLang-Adsense-Auditor 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 33 --> 36
-    line [34, 35]
+    line [34, 35, 35]
 ```
 
-2026-11-25 34 → 2026-12-24 35（+1）
+2026-11-26 34 → 2026-12-25 35（+1）
 
 
 ---

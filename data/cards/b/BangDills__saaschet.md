@@ -40,6 +40,18 @@
 > L6: Platform AI coding agent dengan integrasi GitHub, live sandbox execution, multi-model OpenAI-compatible, dan dashboa
 > L16: ### AI Chat & Agent Mode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BangDills/saaschet 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-24 16 → 2026-12-25 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `290cc544e584` · [字段定义](../../DATASET.md)*

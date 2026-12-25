@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "walkpod1007/claude-project-ops 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 73 --> 76
-    line [75, 74, 74]
+    title "walkpod1007/claude-project-ops 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-25 75 → 2026-12-24 74（-1）
+2026-11-26 74 → 2026-12-25 74（+0）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/copilot-intellij-feedback 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 139 --> 141
     line [140, 140]
 ```
 
-2026-11-25 140 → 2026-12-24 140（+0）
+2026-11-26 140 → 2026-12-25 140（+0）
 
 
 ---

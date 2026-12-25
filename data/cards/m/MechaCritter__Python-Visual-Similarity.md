@@ -46,12 +46,12 @@ pyvisim 是一个计算机视觉库，提供从 PSNR、SSIM、Fisher Vectors、V
 ```mermaid
 xychart-beta
     title "MechaCritter/Python-Visual-Similarity 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-25 21 → 2026-12-24 22（+1）
+2026-11-26 21 → 2026-12-25 22（+1）
 
 
 ---

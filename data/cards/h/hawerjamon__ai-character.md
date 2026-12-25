@@ -45,13 +45,13 @@ AI Character 是一个角色卡构建工具包：提供角色卡 schema 与校�
 
 ```mermaid
 xychart-beta
-    title "hawerjamon/ai-character 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 0 --> 191
-    line [11, 175]
+    title "hawerjamon/ai-character 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 0 --> 192
+    line [11, 175, 176]
 ```
 
-2026-12-21 11 → 2026-12-24 175（+164）
+2026-12-21 11 → 2026-12-25 176（+165）
 
 
 ---

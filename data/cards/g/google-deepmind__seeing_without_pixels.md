@@ -45,12 +45,12 @@ CVPR 2026 论文 Seeing without Pixels 的官方代码：CamFormer 是作用于�
 ```mermaid
 xychart-beta
     title "google-deepmind/seeing_without_pixels 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-25 17 → 2026-12-24 17（+0）
+2026-11-26 17 → 2026-12-25 17（+0）
 
 
 ---

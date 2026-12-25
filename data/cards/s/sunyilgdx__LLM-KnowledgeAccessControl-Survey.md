@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sunyilgdx/LLM-KnowledgeAccessControl-Survey 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 5 --> 18
-    line [6, 7, 8, 17]
+    title "sunyilgdx/LLM-KnowledgeAccessControl-Survey 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-18", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 19
+    line [6, 7, 8, 17, 18]
 ```
 
-2026-12-12 6 → 2026-12-24 17（+11）
+2026-12-12 6 → 2026-12-25 18（+12）
 
 
 ---

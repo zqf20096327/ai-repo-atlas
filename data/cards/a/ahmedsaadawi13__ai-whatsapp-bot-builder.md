@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ahmedsaadawi13/ai-whatsapp-bot-builder 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-24"]
+    x-axis ["2026-11-25", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-24 10 → 2026-12-24 10（+0）
+2026-11-25 10 → 2026-12-25 10（+0）
 
 
 ---

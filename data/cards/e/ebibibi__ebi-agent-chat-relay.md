@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ebibibi/ebi-agent-chat-relay 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-24"]
-    y-axis "stars" 65 --> 69
-    line [66, 67, 68, 68]
+    title "ebibibi/ebi-agent-chat-relay 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
+    y-axis "stars" 66 --> 69
+    line [67, 68, 68]
 ```
 
-2026-11-25 66 → 2026-12-24 68（+2）
+2026-11-26 67 → 2026-12-25 68（+1）
 
 
 ---

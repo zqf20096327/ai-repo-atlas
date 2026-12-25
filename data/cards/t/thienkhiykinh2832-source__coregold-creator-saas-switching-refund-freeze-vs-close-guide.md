@@ -40,6 +40,18 @@
 > L5: 近期随着部分设计平台默认嵌入生成式 AI 功能引发热议，不少设计师和电商卖家开始退订旧软件、申请退款并切换到其他独立工具。这时小白最常问：**“我怕商家再乱扣钱，刚申请完退款就把虚拟卡冻了或者注销了，钱还能退回来吗？”**
 > L11: ### 🗺️ 创作者迁移工具的 3 步标准动作
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-24 6 → 2026-12-25 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `249ac206c847` · [字段定义](../../DATASET.md)*

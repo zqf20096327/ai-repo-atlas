@@ -44,13 +44,13 @@ DeepMind 维护的机制可解释性研究辅助库，含两个模块：ast_patc
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/mishax 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "google-deepmind/mishax 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 157 --> 160
-    line [158, 159]
+    line [158, 159, 159]
 ```
 
-2026-11-25 158 → 2026-12-24 159（+1）
+2026-11-26 158 → 2026-12-25 159（+1）
 
 
 ---

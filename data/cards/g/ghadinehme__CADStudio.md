@@ -40,6 +40,18 @@ Web 端参数化 CAD 环境：将 AI 模型生成的 CadQuery 脚本导入为可
 > L3: **An AI-native parametric CAD environment for the web.**
 > L23: Studio CAD is built to be that loop. It is an **AI-native CAD environment**:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ghadinehme/CADStudio 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `22245cfcf2a5` · [字段定义](../../DATASET.md)*

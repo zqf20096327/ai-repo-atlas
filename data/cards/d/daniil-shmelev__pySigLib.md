@@ -46,12 +46,12 @@ pySigLib 将路径签名、log-signatures、branched signatures 与 signature ke
 ```mermaid
 xychart-beta
     title "daniil-shmelev/pySigLib 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-25 28 → 2026-12-24 28（+0）
+2026-11-26 28 → 2026-12-25 28（+0）
 
 
 ---

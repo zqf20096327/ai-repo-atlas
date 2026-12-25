@@ -41,6 +41,18 @@ VS Code 扩展形态的 AI 编程代理：索引整个仓库做上下文注入�
 > L33: > **Free Repo Agent** brings a Claude/Cursor/Cline-style **agent** into VS Code. It indexes your whole repository, 
 > L152: **1. Get a DeepSeek API key** → platform.deepseek.com/api_keys — pay-as-you-go, a few dollars lasts a long time.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sumitsingh4411/repo-agent 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9e75a27e0b0b` · [字段定义](../../DATASET.md)*

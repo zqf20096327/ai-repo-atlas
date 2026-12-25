@@ -46,12 +46,12 @@ Google LiteRT-LM C API 的非官方 .NET 10 绑定，通过源码生成 P/Invoke
 ```mermaid
 xychart-beta
     title "OrihuelaConde/LiteRtLmSharp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-12", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-25 14 → 2026-12-24 15（+1）
+2026-11-26 14 → 2026-12-25 15（+1）
 
 
 ---

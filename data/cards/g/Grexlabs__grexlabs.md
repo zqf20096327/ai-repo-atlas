@@ -42,6 +42,18 @@ GrexLabs 提供一个 OpenAI 兼容端点，聚合来自 25+ 上游供应商的 
 > L42: **GrexLabs** (https://www.grexlabs.in) is a **free AI API platform** that gives you **one OpenAI-compatible endpoin
 > L48: |🔌 **3 API formats**|OpenAI `/v1/chat/completions` · Anthropic `/v1/messages` · Google Gemini `/v1/generateContent`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Grexlabs/grexlabs 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7010a4f8dd49` · [字段定义](../../DATASET.md)*

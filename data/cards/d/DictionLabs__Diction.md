@@ -41,6 +41,18 @@
 > L39: **This repo is the part you run yourself.** It's a small server, the Diction gateway, that sits between the keyboar
 > L44:     gateway -- "audio" --> speech["🎙️ Speech model<br>Parakeet, Whisper…"]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DictionLabs/Diction 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 267 --> 270
+    line [268, 269]
+```
+
+2026-12-24 268 → 2026-12-25 269（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `62cf6b759673` · [字段定义](../../DATASET.md)*

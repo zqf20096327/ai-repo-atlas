@@ -47,12 +47,12 @@ llmserver 是一个 bash 脚本，为用户安装并管理 llama.cpp、vLLM、Ol
 ```mermaid
 xychart-beta
     title "pavansreddy/llmserver 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-24"]
+    x-axis ["2026-12-03", "2026-12-25"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-03 18 → 2026-12-24 18（+0）
+2026-12-03 18 → 2026-12-25 18（+0）
 
 
 ---

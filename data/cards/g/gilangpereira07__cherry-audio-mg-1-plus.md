@@ -40,6 +40,18 @@
 > L19: A is a touring keyboardist and session sound designer who has used Cherry Audio Mg 1 Plus for about three years. Mo
 > L59: Cherry Audio Mg 1 Plus is a trademark of Cherry Audio. Minimoog is a trademark of its respective owner. This page i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gilangpereira07/cherry-audio-mg-1-plus 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 192
+    line [42, 179]
+```
+
+2026-12-24 42 → 2026-12-25 179（+137）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3b5644f3ac9d` · [字段定义](../../DATASET.md)*

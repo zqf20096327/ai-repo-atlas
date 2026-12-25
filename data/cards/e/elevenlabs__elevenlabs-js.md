@@ -46,13 +46,13 @@ ElevenLabs API 的官方 Node.js 库，提供 TTS 模型调用（Eleven v4、Mul
 
 ```mermaid
 xychart-beta
-    title "elevenlabs/elevenlabs-js 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-18", "2026-12-24"]
+    title "elevenlabs/elevenlabs-js 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 455 --> 458
-    line [456, 457, 456, 457]
+    line [456, 457, 456, 457, 457]
 ```
 
-2026-11-25 456 → 2026-12-24 457（+1）
+2026-11-26 456 → 2026-12-25 457（+1）
 
 
 ---

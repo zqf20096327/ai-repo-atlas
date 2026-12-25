@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "ingridha894-ship-it/coregold-usdt-vcc-shing-tung-yau-ai-mathematics-academic-tools-billing-guide 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 0 --> 86
-    line [4, 27, 30, 57, 64, 71, 77, 79]
+    line [4, 27, 30, 57, 64, 71, 77, 79, 79]
 ```
 
-2026-12-14 4 → 2026-12-24 79（+75）
+2026-12-14 4 → 2026-12-25 79（+75）
 
 
 ---

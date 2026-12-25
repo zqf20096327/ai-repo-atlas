@@ -46,12 +46,12 @@ Dynatrace 官方维护的 AI Agent 插桩示例仓库：演示如何通过 OneAg
 ```mermaid
 xychart-beta
     title "dynatrace-oss/dynatrace-ai-agent-instrumentation-examples 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 91 --> 93
     line [92, 92]
 ```
 
-2026-11-25 92 → 2026-12-24 92（+0）
+2026-11-26 92 → 2026-12-25 92（+0）
 
 
 ---

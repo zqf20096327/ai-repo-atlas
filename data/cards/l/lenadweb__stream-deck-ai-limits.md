@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lenadweb/stream-deck-ai-limits 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-24"]
-    y-axis "stars" 31 --> 34
-    line [32, 33]
+    title "lenadweb/stream-deck-ai-limits 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 35
+    line [32, 33, 34]
 ```
 
-2026-12-18 32 → 2026-12-24 33（+1）
+2026-12-18 32 → 2026-12-25 34（+2）
 
 
 ---

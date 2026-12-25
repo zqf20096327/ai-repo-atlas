@@ -43,13 +43,13 @@ Cohere 官方维护的 TypeScript/JavaScript SDK，提供 CohereClientV2 客户�
 
 ```mermaid
 xychart-beta
-    title "cohere-ai/cohere-typescript 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "cohere-ai/cohere-typescript 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 170 --> 173
-    line [171, 172]
+    line [171, 172, 172]
 ```
 
-2026-11-25 171 → 2026-12-24 172（+1）
+2026-11-26 171 → 2026-12-25 172（+1）
 
 
 ---

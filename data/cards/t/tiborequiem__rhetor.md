@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tiborequiem/rhetor 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "tiborequiem/rhetor 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 71 --> 75
-    line [72, 74]
+    line [72, 74, 73]
 ```
 
-2026-12-23 72 → 2026-12-24 74（+2）
+2026-12-23 72 → 2026-12-25 73（+1）
 
 
 ---

@@ -42,6 +42,18 @@ TellOffice 是一个可在本地或自建服务器运行的办公套件，包含
 > L5: TellOffice is built for agents first. A person can do each thing by hand too, and other agents can use it as their o
 > L7: TellOffice is open source. It runs on your computer or on your server, it has no account, and it works with the mode
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mvplab-ai/telloffice 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `459857a1af93` · [字段定义](../../DATASET.md)*

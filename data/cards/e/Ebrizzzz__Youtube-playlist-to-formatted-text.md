@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ebrizzzz/Youtube-playlist-to-formatted-text 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 588 --> 593
-    line [589, 590, 591, 592, 592]
+    title "Ebrizzzz/Youtube-playlist-to-formatted-text 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 589 --> 593
+    line [590, 591, 592, 592]
 ```
 
-2026-11-25 589 → 2026-12-24 592（+3）
+2026-11-26 590 → 2026-12-25 592（+2）
 
 
 ---

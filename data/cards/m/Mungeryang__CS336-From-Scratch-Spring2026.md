@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mungeryang/CS336-From-Scratch-Spring2026 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
+    title "Mungeryang/CS336-From-Scratch-Spring2026 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
     y-axis "stars" 78 --> 81
-    line [80, 79, 80, 80]
+    line [79, 80, 80]
 ```
 
-2026-11-25 80 → 2026-12-24 80（+0）
+2026-11-26 79 → 2026-12-25 80（+1）
 
 
 ---

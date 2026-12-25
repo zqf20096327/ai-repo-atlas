@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vectordbz/vectordbz) · [官网](http://vectordbz.com/) · 组织维护
 
-**开源向量数据库桌面管理客户端：连接、浏览、搜索与可视化**
+**向量数据库开源桌面客户端：连接、检索与嵌入可视化**
 
-跨平台桌面应用，用于连接本地或云端向量数据库实例：浏览 collection、执行向量与混合搜索、以 2D/3D 可视化 embedding，支持 Qdrant、Weaviate、Milvus、ChromaDB、Pinecone、pgvector、Elasticsearch、RedisSearch、Ahnlich 共 9 种数据库及各自最低版本要求。安装途径含 Homebrew cask（macOS）、各平台安装包（Windows exe、macOS zip、Linux deb/rpm）与 npm 源码运行；macOS 应用未签名，需手动放行。MIT 许可。
+面向使用向量数据库的开发者的原生桌面客户端：可连接本地或云端向量数据库实例，浏览集合、执行向量与混合检索，并在 2D/3D 视图中可视化 embeddings。支持 Qdrant、Weaviate、Milvus、ChromaDB、Pinecone、pgvector、Elasticsearch、RedisSearch、Ahnlich 共 9 种数据库并标注最低版本。macOS 经 Homebrew cask 安装，Windows/Linux 提供安装包；应用未做代码签名，macOS 首次启动需手动放行，应用内更新采用自替换机制。
 
 ## 筛选速览
 
@@ -20,37 +20,38 @@
 
 ## 能力要点
 
-- 支持 9 种向量数据库并标注各自最低版本
-- 向量/混合搜索与 embedding 2D/3D 可视化
-- 提供 macOS/Windows/Linux 桌面安装包与 Homebrew cask
+- 单一桌面客户端连接 9 种本地/云端向量数据库
+- 向量与混合检索执行，集合浏览管理
+- embeddings 的 2D/3D 可视化
+- macOS Homebrew cask 与 Windows/Linux 安装包分发
 
 ## 适用场景
 
-- 在图形界面中管理本地或云端向量数据库的 collection
-- 调试向量与混合搜索结果并可视化 embedding 分布
-- 在不部署额外基础设施的情况下浏览多种向量数据库
+- 无需搭建基础设施即可探索本地或云端向量库中的集合
+- 调试 RAG 应用时对 embeddings 做二维/三维可视化检查
+- 在多种向量数据库之间执行语义/混合检索验证
 
 ## 场景标签
 
- · 领域:数据库工具/AI 基础设施
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L5:  Open-source desktop client for vector databases
 > L13: VectorDBZ lets you connect to local or cloud vector database instances, explore collections, run vector and hybrid 
-> L15: ## Supported Databases
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "vectordbz/vectordbz 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-13", "2026-12-16", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-16", "2026-12-25"]
     y-axis "stars" 274 --> 278
     line [275, 276, 277, 277]
 ```
 
-2026-11-25 275 → 2026-12-24 277（+2）
+2026-11-26 275 → 2026-12-25 277（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d556a28af7e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `43b0051e7a8b` · [字段定义](../../DATASET.md)*

@@ -43,12 +43,12 @@ OpenAgent 项目文档站的源码仓库，由 Create Fumadocs 生成的 Next.js
 ```mermaid
 xychart-beta
     title "the-open-agent/openagent-website 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-24"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-20", "2026-12-25"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-20 10 → 2026-12-24 10（+0）
+2026-12-20 10 → 2026-12-25 11（+1）
 
 
 ---

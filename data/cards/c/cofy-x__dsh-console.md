@@ -45,12 +45,12 @@ DSH Console 是 DSH-native 的终端界面层：通过 React/Ink 提供流式多
 ```mermaid
 xychart-beta
     title "cofy-x/dsh-console 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-25 21 → 2026-12-24 21（+0）
+2026-11-26 21 → 2026-12-25 21（+0）
 
 
 ---

@@ -40,6 +40,18 @@ rolemd 定义 ROLE.md 开放规范：基于 ISCO-08 职业分类与 ISIC Rev.5 �
 > L12: **Standardized, compilable occupational roles and jurisdictional guardrails for AI agents — anchored to ISCO-08 and
 > L14: While the agentic ecosystem already standardizes tool calls (`MCP`), coding conventions (`AGENTS.md`), and task pro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sysruna/rolemd 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0e49b16a3519` · [字段定义](../../DATASET.md)*

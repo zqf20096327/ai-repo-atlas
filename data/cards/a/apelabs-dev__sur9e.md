@@ -46,12 +46,12 @@ sur9e 将 AI 编程 CLI（Claude Code、Codex、OpenCode）作为运行时与命
 ```mermaid
 xychart-beta
     title "apelabs-dev/sur9e 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-25 16 → 2026-12-24 16（+0）
+2026-11-26 16 → 2026-12-25 16（+0）
 
 
 ---

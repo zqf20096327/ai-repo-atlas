@@ -40,6 +40,18 @@
 > L5: 命令透镜用本地词典解释终端命令和文件操作，显示操作对象和执行结果。支持 Codex、Claude Code、DeepSeek Harness（DSH）和 HanaAgent。
 > L47: 命令解释在本机完成，无需调用模型。每 7 天自动向 GitHub 检查一次更新，也可随时手动检查。确认后下载并校验安装包。更新请求不上传命令、输出或词典。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TaugXn/CommandLens 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `28532e37c610` · [字段定义](../../DATASET.md)*

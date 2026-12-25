@@ -2,9 +2,9 @@
 
 ⭐ 565 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shinthink/blitzstrike) · [官网](https://github.com/shinthink/blitzstrike) · 个人维护
 
-**面向 MCP agent 的渗透测试方法论工具带：侦察-分析-验证三阶段审计**
+**给 AI agent 用的 MCP 渗透测试审计工具集**
 
-以 MCP server（TypeScript/Bun）形式交付的三层安全审计方法论：BLITZ 枚举攻击面，EAGLE-EYE 做 source-to-sink 数据流追踪与污点分析，STRIKE 对每个发现做带标记反射与阴性对照的在线验证后才输出。LLM 负责规划与路由，本工具提供确定性执行与护栏（scope 强制、预算上限、SSRF-safe 出站请求、审计日志哈希链）。附带 Web3 审计、CWE/CVE 情报、317+ 工具手册、17 本实战 playbook 与报告生成。通过 npx/bunx 零安装运行，install 命令自动写入检测到的 MCP 客户端配置。
+以 MCP 服务器形式交付的三层安全审计方法论：BLITZ 枚举攻击面、EAGLE-EYE 做源码到 sink 的数据流追踪、STRIKE 对每个发现做带 marker 与阴性对照的在线验证后才报告。由 LLM agent（Claude Code、Cursor 等 MCP 客户端）驱动规划与路由，Blitz Strike 提供确定性工具、playbook 知识库与防护栏（SSRF-safe safeFetch、预算上限、审计日志哈希链）。附带 Web3 审计、CWE/CVE 情报、CVSS 计算与 markdown/JSON 报告生成，通过 npx/bunx 零安装分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三层审计流水线（BLITZ/EAGLE-EYE/STRIKE），发现须经在线验证后报告
-- run_engagement 单调用完成全流程审计，自动附加漏洞利用工具手册
-- 130 个安全工具目录与 317+ 深度手册、17 本实战 playbook 知识库
-- SSRF-safe 出站请求、预算限制、动作日志与防篡改审计链
+- 三层方法论：BLITZ 攻击面枚举、EAGLE-EYE 污点/数据流追踪、STRIKE 在线验证
+- run_engagement 单次调用完成 scope 门控→triage→富化→findings 全流程
+- server-side 执行，适配任意 MCP 客户端并自动写入各客户端配置
+- 内置 130+ 工具目录、317+ 工具手册、17 份渗透 playbook 知识库
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 对源码目录或在线站点执行结构化渗透测试
-- 渗透测试中过滤模式匹配误报，仅报告经在线验证的发现
-- 对 MCP server 自身做只读安全审计
-- 按 CVSS v3.1 生成带 SHA-256 哈希的可复现审计报告
+- 让 agent 对源码仓库或线上站点做结构化渗透测试审计
+- 在报告前对扫描命中做 live 验证以排除误报
+- 给 agent 查询工具手册、攻击链与 fuzz payload 知识库
+- 对 MCP 服务器本身做只读安全审计
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 
 ## 证据(README 行号)
 
+> L15: source analysis, and validation — delivered as a universal MCP server. It
 > L30: Blitz Strike is a Model Context Protocol (MCP) server (TypeScript / Bun) that
-> L58: Blitz Strike is driven by the LLM — Claude, Hermes, OpenCode, Codex, or any
 > L33: Claude Code, Cursor, Hermes, OpenCode, Claude Desktop, Gemini, or any MCP client.
 
 ## 星数曲线
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "shinthink/blitzstrike 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-25"]
     y-axis "stars" 519 --> 569
     line [523, 560, 563, 564, 563, 564, 565, 565]
 ```
 
-2026-11-25 523 → 2026-12-24 565（+42）
+2026-11-26 523 → 2026-12-25 565（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5960d037f048` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `340c595272d3` · [字段定义](../../DATASET.md)*

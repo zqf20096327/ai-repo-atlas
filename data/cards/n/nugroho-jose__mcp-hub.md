@@ -40,6 +40,18 @@ Mcp Hub 是一款 Windows 10/11 本地桌面应用，用于管理 Model Context 
 > L59: Mcp Hub is a desktop application for managing Model Context Protocol servers locally. Model Context Protocol and re
 > L5:  Mcp Hub - MCP server manager, local AI tool hub, desktop MCP client connector, tool permissions
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nugroho-jose/mcp-hub 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 204
+    line [42, 190]
+```
+
+2026-12-24 42 → 2026-12-25 190（+148）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e2c3cbf60950` · [字段定义](../../DATASET.md)*

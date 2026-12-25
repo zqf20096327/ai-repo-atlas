@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "doctarock/local-ai-home-assistant 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-25 20 → 2026-12-24 20（+0）
+2026-11-26 20 → 2026-12-25 21（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5:  Openai Agents Sdk - agent orchestration, tool calling, multi-agent handoffs, Python agents
 > L59: Openai Agents Sdk is an OpenAI product and governed by its own license and documentation. This page is an independe
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cachekernel2/openai-agents-sdk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 205
+    line [51, 191]
+```
+
+2026-12-24 51 → 2026-12-25 191（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `eae62544e0e0` · [字段定义](../../DATASET.md)*

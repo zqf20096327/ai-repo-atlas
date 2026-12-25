@@ -43,12 +43,12 @@ FLOAT 论文（Generative Motion Latent Flow Matching for Audio-driven Talking P
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-FLOAT 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-16", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-16", "2026-12-25"]
     y-axis "stars" 271 --> 275
     line [273, 274, 272, 272]
 ```
 
-2026-11-25 273 → 2026-12-24 272（-1）
+2026-11-26 273 → 2026-12-25 272（-1）
 
 
 ---

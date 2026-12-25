@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "thalismind/comfyui-pixel-art-nodes 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-24"]
-    y-axis "stars" 2 --> 13
-    line [3, 4, 12]
+    title "thalismind/comfyui-pixel-art-nodes 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 1 --> 25
+    line [3, 4, 12, 23]
 ```
 
-2026-12-16 3 → 2026-12-24 12（+9）
+2026-12-16 3 → 2026-12-25 23（+20）
 
 
 ---

@@ -40,6 +40,18 @@
 > L15: Synapse is a **local-first personal memory operating system** that gives AI agents durable, typed long-term memory.
 > L122: Synapse exposes `memory_write`, `memory_retrieve`, `memory_digest`, and `memory_feedback` over MCP. Any MCP-capabl
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Danialsamadi/synapse 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 65 --> 67
+    line [66, 66]
+```
+
+2026-12-24 66 → 2026-12-25 66（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `73cceb50a442` · [字段定义](../../DATASET.md)*

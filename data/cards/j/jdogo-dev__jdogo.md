@@ -41,6 +41,18 @@ JDogo 是一种通过表头只写一次键名、列压缩与增量编码来减�
 > L16:  A compact, lossless, JSON-compatible data format for LLMs, MCP agents, and high-transfer services—byte-identical a
 > L38: - **Zero-code for agents:** put `npx -y @jdogo/mcp-proxy` in front of an MCP server. With the data in one message, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jdogo-dev/jdogo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4431969f3a30` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "leandromineti/ml-feynman-experience 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 218 --> 220
     line [219, 219]
 ```
 
-2026-11-25 219 → 2026-12-24 219（+0）
+2026-11-26 219 → 2026-12-25 219（+0）
 
 
 ---

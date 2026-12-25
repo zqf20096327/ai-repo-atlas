@@ -40,6 +40,18 @@
 > L3: Claude Code skills for checking your work before you hand it in or publish it.
 > L16: In Claude Code, run these one at a time:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Davidkp8/ProveIt 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9275bb6a9bde` · [字段定义](../../DATASET.md)*

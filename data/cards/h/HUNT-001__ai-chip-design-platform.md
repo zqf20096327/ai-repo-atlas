@@ -44,13 +44,13 @@ AVA 读取 RTL 后运行语义分析、生成 testbench、将设计与 Spike ISS
 
 ```mermaid
 xychart-beta
-    title "HUNT-001/ai-chip-design-platform 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    title "HUNT-001/ai-chip-design-platform 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-24", "2026-12-25"]
     y-axis "stars" 11 --> 16
-    line [12, 13, 15]
+    line [12, 13, 15, 15]
 ```
 
-2026-11-25 12 → 2026-12-24 15（+3）
+2026-11-26 12 → 2026-12-25 15（+3）
 
 
 ---

@@ -41,6 +41,18 @@ Tokori 是面向语言学习者的桌面工作区，围绕大量输入（读/听
 > L21: - **Bring your own model.** Ollama, OpenAI, Anthropic, Gemini, OpenRouter, or MiniMax — API keys stay on your machi
 > L24: - **A reader that meets your level.** Import a book, article, or YouTube transcript; the AI can rewrite any passage
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tokoriai/tokori 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `579853f69ca9` · [字段定义](../../DATASET.md)*

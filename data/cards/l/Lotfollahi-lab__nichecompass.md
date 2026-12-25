@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lotfollahi-lab/nichecompass 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "Lotfollahi-lab/nichecompass 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 135 --> 138
-    line [136, 137]
+    line [136, 137, 137]
 ```
 
-2026-11-25 136 → 2026-12-24 137（+1）
+2026-11-26 136 → 2026-12-25 137（+1）
 
 
 ---

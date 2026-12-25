@@ -41,6 +41,18 @@ Phidata 是用于构建 AI agent 的 Python 框架，支持通过 `Agent` 类配
 > L25: Most mornings I poke at one agent in a plain Python file, swap a tool in, see what breaks. Phidata's `Agent` class 
 > L39: I switch the storage from the default to a SQLite `storage=SqliteStorage(...)` on the agent or the team, run the sa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Celiknaledi1987/phidata 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 45 --> 195
+    line [57, 183]
+```
+
+2026-12-24 57 → 2026-12-25 183（+126）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f6d5f78d49a9` · [字段定义](../../DATASET.md)*

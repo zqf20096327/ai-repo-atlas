@@ -40,6 +40,18 @@
 > L19: A contracts paralegal at a mid-sized engineering firm, using Privategpt for about eight months to query tender docu
 > L25: Most mornings start with a document drop. The user ingests the day's PDFs into a named collection, sets the chunk s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DeployNet552/privategpt 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 198
+    line [51, 185]
+```
+
+2026-12-24 51 → 2026-12-25 185（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e3ebbddbdbad` · [字段定义](../../DATASET.md)*

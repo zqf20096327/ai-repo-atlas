@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FredYakumo/zihuan-next 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 100 --> 104
-    line [101, 103, 103]
+    title "FredYakumo/zihuan-next 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 102 --> 106
+    line [103, 105]
 ```
 
-2026-11-25 101 → 2026-12-24 103（+2）
+2026-11-26 103 → 2026-12-25 105（+2）
 
 
 ---

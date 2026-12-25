@@ -2,9 +2,9 @@
 
 ⭐ 222 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
-**Windows/Linux 本地 LLM 桌面运行器：选模型即提供 OpenAI 兼容 API**
+**Windows/Linux 桌面工具：一键在本地运行 Hugging Face 模型并提供 OpenAI 兼容 API**
 
-面向 Windows 10/11 x64 与 Linux x86_64 的桌面应用与命令行：读取 GGUF/safetensors 头部判断 Hugging Face 模型能否在本机运行、估算显存与推荐量化，校验式断点下载模型，启动 llama.cpp、Strata、PolyStrata、Basalt 推理引擎之一，并在固定本地地址提供 OpenAI 兼容 API 与 Anthropic Messages 接口。支持实时监控（速度/显存/GPU）、内置引擎基准、实例网关模式与嵌入接口，界面提供英文与简体中文。
+Plinth 提供桌面应用与命令行两种形态，用于在本地运行语言模型：读取 GGUF/safetensors 头部判断硬件兼容性与显存需求，下载模型文件并校验 SHA-256，启动推理引擎，并在固定地址 http://127.0.0.1:17870/v1 提供 OpenAI 兼容 API 与 Anthropic Messages 格式。内置监控面板展示速度、显存与 GPU 利用率，支持一键更新/回滚引擎、多实例网关与嵌入实例。限制：同一时间只运行一个模型（切换/实例模式除外），Linux 对 Strata 与 Basalt 引擎为尽力支持。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 下载前读取模型头部判断硬件适配与显存需求
-- 固定本地地址提供 OpenAI 兼容 /v1 API 与 Anthropic Messages
-- SHA-256 校验、损坏隔离与内容寻址硬链接导入
-- 实例网关模式支持多模型并发流与 /v1/embeddings
+- 下载前读取模型头部判断本机可否运行及所需显存/量化档位
+- 固定本地端口的 OpenAI 兼容 API，另支持 Anthropic Messages 格式
+- SHA-256 下载校验、内容寻址硬链接导入与可回滚的引擎更新
+- 多实例网关模式支持多模型并行与 /v1/embeddings
 
 ## 适用场景
 
-- 在本地电脑下载并运行 Hugging Face 上的 GGUF 模型
-- 给 Cherry Studio、Chatbox、Open WebUI、Claude Code 等客户端提供统一本地 API
-- 在本机对比不同推理引擎的速度表现
-- 用 CLI 以实例方式同时运行聊天与嵌入模型
+- 在 Windows/Linux 上不经命令行配置直接运行本地 GGUF 模型
+- 为 Cherry Studio、Chatbox、VS Code、Open WebUI 等客户端提供统一本地 API 地址
+- 用内置基准测试在本机比较不同推理引擎的表现
+- 通过局域网共享让同一网络内的设备访问本地模型
 
 ## 场景标签
 
@@ -39,21 +39,21 @@
 ## 证据(README 行号)
 
 > L19: Plinth is a desktop app and command line for Windows 10/11 x64 and Linux x86_64 (Ubuntu 24.04+, Debian 13+) that ru
+> L27:  Check the fit before the download Plinth reads GGUF and safetensors headers straight from Hugging Face and says wh
 > L76: **OpenAI-compatible** (Cherry Studio, Chatbox, VS Code, Open WebUI, the OpenAI SDKs):
-> L107: **Several models at once.** To keep two or more registered local instances running behind one gateway, write their
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Scorp1o117/plinth 星数(近 14 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 20 --> 231
-    line [37, 64, 81, 100, 124, 136, 153, 163, 168, 176, 186, 194, 205, 214]
+    title "Scorp1o117/plinth 星数(近 15 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 19 --> 240
+    line [37, 64, 81, 100, 124, 136, 153, 163, 168, 176, 186, 194, 205, 214, 222]
 ```
 
-2026-12-10 37 → 2026-12-24 214（+177）
+2026-12-10 37 → 2026-12-25 222（+185）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `90a9121a62b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8052a1ee7b10` · [字段定义](../../DATASET.md)*

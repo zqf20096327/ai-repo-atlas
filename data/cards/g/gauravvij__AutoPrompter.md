@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gauravvij/AutoPrompter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 57 --> 60
-    line [59, 58, 58]
+    title "gauravvij/AutoPrompter 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
 ```
 
-2026-11-25 59 → 2026-12-24 58（-1）
+2026-11-26 58 → 2026-12-25 58（+0）
 
 
 ---

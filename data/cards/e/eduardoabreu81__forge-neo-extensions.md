@@ -45,12 +45,12 @@ Stable Diffusion WebUI Forge Neo 的默认扩展索引：以 AUTOMATIC1111 经�
 ```mermaid
 xychart-beta
     title "eduardoabreu81/forge-neo-extensions 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-22", "2026-12-25"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-25 13 → 2026-12-24 15（+2）
+2026-11-26 13 → 2026-12-25 15（+2）
 
 
 ---

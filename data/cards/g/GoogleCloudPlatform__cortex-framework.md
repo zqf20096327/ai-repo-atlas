@@ -46,13 +46,13 @@ Google Cloud 官方维护的数据云解决方案框架，包含编排框架与�
 
 ```mermaid
 xychart-beta
-    title "GoogleCloudPlatform/cortex-framework 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-24"]
-    y-axis "stars" 16 --> 21
-    line [17, 18, 19, 20, 20]
+    title "GoogleCloudPlatform/cortex-framework 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-14", "2026-12-25"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20, 20]
 ```
 
-2026-11-25 17 → 2026-12-24 20（+3）
+2026-11-26 18 → 2026-12-25 20（+2）
 
 
 ---

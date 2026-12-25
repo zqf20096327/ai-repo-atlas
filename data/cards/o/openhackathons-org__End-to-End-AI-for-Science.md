@@ -44,13 +44,13 @@ OpenHackathons 发布的 Bootcamp 教材仓库：以 NVIDIA PhysicsNeMo 框架�
 
 ```mermaid
 xychart-beta
-    title "openhackathons-org/End-to-End-AI-for-Science 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-24"]
-    y-axis "stars" 284 --> 290
-    line [285, 286, 287, 288, 289, 289]
+    title "openhackathons-org/End-to-End-AI-for-Science 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-25"]
+    y-axis "stars" 285 --> 290
+    line [286, 287, 288, 289, 289]
 ```
 
-2026-11-25 285 → 2026-12-24 289（+4）
+2026-11-26 286 → 2026-12-25 289（+3）
 
 
 ---

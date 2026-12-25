@@ -41,6 +41,18 @@
 > L36: - **Searches your history**: the `mozuk_history` MCP tool finds past sessions by keyword and
 > L121: - The MCP server gives Claude the `mozuk_history` tool.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aransok/mozuk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e7988bd414bb` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ Rust + Tauri v2 构建的 Windows 10/11 原生桌面应用，基于上游 macOS 
 > L37: > *"Open Chrome and search for weather in Mumbai"* — Freefall captures your Windows 11 screen in **\~16 ms**, plans
 > L125: |**4 Execution Modes**|Start in **`Dry-run`** (plan only) or **`Guide`** (draw highlights only), or step up to **`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "voyager67/freefall-windows 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 18
+    line [10, 17]
+```
+
+2026-12-24 10 → 2026-12-25 17（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0a78863a16ea` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "davanstrien/awesome-synthetic-datasets 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    title "davanstrien/awesome-synthetic-datasets 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-24", "2026-12-25"]
     y-axis "stars" 342 --> 346
-    line [343, 344, 345]
+    line [343, 344, 345, 345]
 ```
 
-2026-11-25 343 → 2026-12-24 345（+2）
+2026-11-26 343 → 2026-12-25 345（+2）
 
 
 ---

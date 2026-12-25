@@ -40,6 +40,18 @@
 > L5:  Pinecone Cli, vector database CLI, index management, record upsert, Windows terminal tool
 > L60: Pinecone Cli is a command line client for the Pinecone vector database. Pinecone is a trademark of its respective o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CacheTrueRain02/pinecone-cli 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 194
+    line [49, 181]
+```
+
+2026-12-24 49 → 2026-12-25 181（+132）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ec0c1e18128f` · [字段定义](../../DATASET.md)*

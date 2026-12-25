@@ -41,6 +41,18 @@
 > L21: `./install.sh` checks your GPU (no `sudo`, never touches drivers/CUDA), clones the pinned Hyperflare stack, downloa
 > L91: ## Verified Speeds at a Glance
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aktor-lab/Muse-Glimmer-1.5-30B-Hyperflare 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-24 15 → 2026-12-25 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ec8e4d8cd167` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ Python 库加 CLI，将使用 asyncio 的 GenAI 异步函数或脚本转换为 B
 ```mermaid
 xychart-beta
     title "vienneraphael/batchling 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-25 23 → 2026-12-24 23（+0）
+2026-11-26 23 → 2026-12-25 23（+0）
 
 
 ---

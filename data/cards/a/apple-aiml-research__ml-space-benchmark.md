@@ -45,12 +45,12 @@ ICLR 2025 论文 "Does Spatial Cognition Emerge in Frontier Models?" 的配套�
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-space-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-25 30 → 2026-12-24 30（+0）
+2026-11-26 30 → 2026-12-25 30（+0）
 
 
 ---

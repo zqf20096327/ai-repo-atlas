@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdgaiWalker/gefei-agent 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-12"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-09", "2026-12-25"]
+    y-axis "stars" 4 --> 11
+    line [5, 10]
 ```
 
-2026-12-09 5 → 2026-12-12 5（+0）
+2026-12-09 5 → 2026-12-25 10（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L19: A freelance ML consultant who has used Huggingface Autotrain for about eight months. Most of the work is small fine
 > L59: Huggingface Autotrain is a product of Hugging Face, Inc. Windows is a trademark of Microsoft Corporation. This page
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Catherineparker9921/huggingface-autotrain 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 193
+    line [41, 180]
+```
+
+2026-12-24 41 → 2026-12-25 180（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e198397f1046` · [字段定义](../../DATASET.md)*

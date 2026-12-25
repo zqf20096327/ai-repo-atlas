@@ -45,12 +45,12 @@ CoSens 的 Python 与 TypeScript SDK，提供 Task/Execution/Revision 原子函�
 ```mermaid
 xychart-beta
     title "PreSeen/CoSens-SDK 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-16", "2026-12-24"]
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-16", "2026-12-25"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-28 17 → 2026-12-24 19（+2）
+2026-11-28 17 → 2026-12-25 19（+2）
 
 
 ---

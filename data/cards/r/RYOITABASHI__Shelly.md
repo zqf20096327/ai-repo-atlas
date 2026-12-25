@@ -2,9 +2,9 @@
 
 ⭐ 80 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/RYOITABASHI/Shelly) · [官网](https://ryoitabashi.github.io/) · 个人维护
 
-**Android 端 AI 终端与 agent 运行时，带审批门**
+**让 AI agent 在 Android 手机上安全使用设备的本地运行时**
 
-运行在 Android 手机上的开源 AI 终端与 agent 运行时：底层是应用自有的 JNI PTY 终端，APK 内置 bash/git/Python 3/Node.js；上层接入 Codex CLI、Claude Code、API 服务与本地模型，agent 步骤与 MCP run/execute/write 调用经手机上的审批门确认后才执行。支持 AlarmManager 定时唤醒的无人值守 agent、Ask AI 引用终端报错、ClosePaw 集成操作其他应用。复用用户的 ChatGPT/Claude 订阅，无需单独付费 LLM API。仅支持 arm64、Android 7.0+，APK 约 700 MB。
+运行在手机上的终端与 agent 运行时：内置 bash、Git、Node.js、Python 等真实二进制，agent 的命令与文件操作经过审批门（可拒绝、按客户端/操作/目标粒度授权）、在手机上留存审计记录；可安装本地模型（llama.cpp）实现飞行模式下离线写作与定时任务，也可经 MCP 让局域网/VPN 内的任意 MCP 客户端连接控制。限制包括：gate 基于模式匹配而非沙箱、仅在一台设备上验证、定时任务依赖厂商后台策略。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,40 +20,39 @@
 
 ## 能力要点
 
-- 手机端真实终端（JNI PTY），内置 bash/git/Python 3/Node.js
-- agent 步骤与 MCP 调用的手机端审批门与安全门
-- 复用 ChatGPT/Claude 订阅，另支持 API 与本地模型
-- AlarmManager 定时唤醒的无人值守 agent 与 A/B 对比评测示例
+- 设备端终端与 agent 运行时，无需 PC、中继服务器或 root
+- 本地模型（llama.cpp）支持飞行模式下离线聊天与定时写作
+- 审批门按客户端/操作/目标限制授权，无人值守时拒绝而非猜测
+- MCP 服务器（默认关闭）暴露只读到命令执行的分级工具组
 
 ## 适用场景
 
-- 只用手机运行 Codex/Claude Code 完成代码与文件任务
-- 注册定时 agent 在手机上自动抓取论文并生成带引用的摘要
-- 通过 ChatGPT 远程让手机上的 agent 操作其他 App
-- 长按终端报错调用本地模型解释修复方案
+- 在 Android 手机上让 coding agent 执行 shell 任务并经审批门管控
+- 离线定时生成内容（如每日 7 点自动写入草稿）
+- 通过 MCP 从同网络的客户端安全地操作手机终端与文件
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `推理引擎` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L9:  An open-source AI terminal and agent runtime that lives on the phone. No PC. No Termux. No cloud runner.
-> L60:  You ask from your phone. Codex, Claude Code, and APIs & local models connect to Shelly, the execution hub on your 
-> L62:  Shelly is the hub: AI services connect to it, commands and agent actions execute on the phone, and its approval ga
+> L7:  A local-first runtime that lets AI agents use your Android phone safely.
+> L14: Shelly is a real terminal and agent runtime that lives on the phone. It is not an assistant. It is the layer your a
+> L21: - **Any MCP agent can connect.** The server is off by default.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "RYOITABASHI/Shelly 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-02", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 75 --> 80
-    line [76, 77, 78, 79, 79]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 75 --> 81
+    line [76, 77, 78, 79, 80]
 ```
 
-2026-11-25 76 → 2026-12-24 79（+3）
+2026-11-26 76 → 2026-12-25 80（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `27a58e867d90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d6ca1eb43c3c` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L31: - **仅支持 ComfyUI**：生成渠道已全面收敛为本地自建 ComfyUI（默认 `http://127.0.0.1:8188`），浏览器前端直连 ComfyUI 官方 REST / WebSocket 端点，已移除 Ope
 > L35: ComfyUI 无限画布（ComfyCanvas）是一款面向 AI 创作的开源可视化工作台：画布编排、AI 生图 / 视频生成、参考图编辑、Agent 智能助手、提示词库与素材管理都集中在同一个界面里，适合连续探索与迭代视觉方案。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZhuYichuan/ComfyCanvas 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 77 --> 80
+    line [78, 79]
+```
+
+2026-12-24 78 → 2026-12-25 79（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26e66e0c0332` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L26: This is a modern continuation of `thuiar/AWESOME-MSA` and complement to `thuiar/MMSA`. The earlier repositories rem
 > L47: These snapshots are intentionally narrow. Each table states the task, metric family, alignment, Acc-2/F1 protocol, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MMAC-Framework/Awesome-MLLM-MSA 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a3d0f93bffd` · [字段定义](../../DATASET.md)*

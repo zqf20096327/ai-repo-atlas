@@ -47,12 +47,12 @@ DeepAiUG 社区的开源项目：基于 Datapizza AI 的 Streamlit 界面，用�
 ```mermaid
 xychart-beta
     title "EnzoGitHub27/datapizza-streamlit-interface 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-25 42 → 2026-12-24 42（+0）
+2026-11-26 42 → 2026-12-25 42（+0）
 
 
 ---

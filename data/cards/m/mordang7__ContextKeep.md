@@ -44,13 +44,13 @@ ContextKeep 是一个 MCP 服务器，为 MCP 兼容的 AI agent 提供基于 SQ
 
 ```mermaid
 xychart-beta
-    title "mordang7/ContextKeep 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    title "mordang7/ContextKeep 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-24", "2026-12-25"]
     y-axis "stars" 159 --> 163
-    line [160, 161, 162]
+    line [160, 161, 162, 162]
 ```
 
-2026-11-25 160 → 2026-12-24 162（+2）
+2026-11-26 160 → 2026-12-25 162（+2）
 
 
 ---

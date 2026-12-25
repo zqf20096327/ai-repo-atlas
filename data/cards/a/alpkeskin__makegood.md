@@ -46,12 +46,12 @@ makegood 是一个运行在 AI agent 与其调用的 API/MCP 服务之间的自�
 ```mermaid
 xychart-beta
     title "alpkeskin/makegood 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-12-21 3 → 2026-12-24 4（+1）
+2026-12-21 3 → 2026-12-25 7（+4）
 
 
 ---

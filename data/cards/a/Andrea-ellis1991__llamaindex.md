@@ -39,6 +39,18 @@
 > L1: Llamaindex - RAG Pipeline Framework on Windows 10/11
 > L59: Llamaindex is a project of LlamaIndex, Inc. This page is an independent write-up and is not affiliated with or endo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Andrea-ellis1991/llamaindex 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 200
+    line [46, 186]
+```
+
+2026-12-24 46 → 2026-12-25 186（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1cd0dc3e77bf` · [字段定义](../../DATASET.md)*

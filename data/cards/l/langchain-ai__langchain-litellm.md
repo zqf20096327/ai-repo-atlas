@@ -41,13 +41,13 @@ langchain-litellm 是 LangChain 官方生态中的集成包，为 LiteLLM 提供
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langchain-litellm 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "langchain-ai/langchain-litellm 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 61 --> 64
-    line [62, 63]
+    line [62, 63, 63]
 ```
 
-2026-11-25 62 → 2026-12-24 63（+1）
+2026-11-26 62 → 2026-12-25 63（+1）
 
 
 ---

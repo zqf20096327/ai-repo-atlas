@@ -47,12 +47,12 @@ b-data 维护的多架构（linux/amd64、linux/arm64/v8）JupyterLab Python Doc
 ```mermaid
 xychart-beta
     title "b-data/jupyterlab-python-docker-stack 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-25 41 → 2026-12-24 41（+0）
+2026-11-26 41 → 2026-12-25 41（+0）
 
 
 ---

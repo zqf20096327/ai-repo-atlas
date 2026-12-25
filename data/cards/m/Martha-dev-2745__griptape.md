@@ -40,6 +40,18 @@ Griptape 为开发者提供 Python 框架用于构建 AI agent 与工作流，�
 > L59: Griptape is an open source project maintained by Griptape, Inc. Model providers and local runtimes referenced here 
 > L25: Most mornings start with a prompt I want to test against a local model. I run it through a small `Agent` with a `Pr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Martha-dev-2745/griptape 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 194
+    line [44, 181]
+```
+
+2026-12-24 44 → 2026-12-25 181（+137）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `917fe7716b4c` · [字段定义](../../DATASET.md)*

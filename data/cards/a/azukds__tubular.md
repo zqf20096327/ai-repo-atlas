@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/azukds/tubular) · [官网](https://tubular.readthedocs.io/en/latest/index.html) · 组织维护
 
-**为 ML 流水线提供 pandas/polars 通用特征工程变换器**
+**面向 pandas/polars 数据框的表格数据 ML 预处理库**
 
-tubular 是一个 Python 库，为表格数据实现机器学习流水线常用的预处理步骤。变换器以 narwhals 编写，可在 pandas/polars（含 lazyframe）间通用，兼容 scikit-learn Pipeline，每个变换器提供 fit/transform 方法，覆盖封顶、日期、插补、映射、类别编码、数值运算等类别，并支持将变换器与流水线保存/读取为 JSON。通过 PyPI 安装，文档托管于 readthedocs，测试使用 pytest，项目处于活跃开发中并接受贡献。
+tubular 是一个 Python 包，为表格数据的机器学习流程提供预处理步骤。各 transformer 提供 fit/transform 方法，兼容 scikit-learn Pipeline；底层基于 narwhals 编写，可同时作用于 pandas、polars 数据框及 polars lazyframe。功能覆盖 capping、日期处理、填补、映射、类别编码与数值运算。支持将 transformer 与 pipeline 保存/读取为 JSON 格式，文档托管于 readthedocs，示例以 doctest 形式保留在 docstring 中。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@ tubular 是一个 Python 库，为表格数据实现机器学习流水线常用�
 
 ## 能力要点
 
-- 基于 narwhals，变换器在 pandas 与 polars（含 lazyframe）间通用
-- 兼容 scikit-learn Pipelines，提供 fit/transform 接口
-- 支持将变换器与流水线以 JSON 格式保存/读取
-- 覆盖封顶、日期、插补、映射、类别编码、数值运算等预处理类别
+- 提供 fit/transform 接口并兼容 scikit-learn Pipeline
+- 基于 narwhals，支持 pandas/polars 数据框及 polars lazyframe
+- 支持将 transformer 与 pipeline 以 JSON 格式保存和读取
 
 ## 适用场景
 
-- 为机器学习流水线做表格数据的特征工程与预处理
-- 在 pandas 与 polars 数据框间复用同一套预处理代码
-- 以 JSON 形式持久化与共享预处理流水线
+- 在机器学习建模前对表格数据做填补、编码与数值变换
+- 构建与 scikit-learn 兼容的预处理 pipeline 并序列化复用
+- 同一份预处理代码在 pandas 与 polars 之间切换使用
 
 ## 场景标签
 
@@ -38,6 +37,7 @@ tubular 是一个 Python 库，为表格数据实现机器学习流水线常用�
 ## 证据(README 行号)
 
 > L11: `tubular` implements pre-processing steps for tabular data commonly used in machine learning pipelines.
+> L13: The transformers are compatible with scikit-learn Pipelines. Each has a `transform` method to apply the pre-process
 > L15: The transformers in `tubular` are written in narwhals narwhals, so are agnostic between pandas and polars dataframe
 
 ## 星数曲线
@@ -45,13 +45,13 @@ tubular 是一个 Python 库，为表格数据实现机器学习流水线常用�
 ```mermaid
 xychart-beta
     title "azukds/tubular 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-13", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-13", "2026-12-25"]
     y-axis "stars" 108 --> 111
     line [109, 110, 109, 109]
 ```
 
-2026-11-25 109 → 2026-12-24 109（+0）
+2026-11-26 109 → 2026-12-25 109（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d17325ce71c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bae073b1e31b` · [字段定义](../../DATASET.md)*

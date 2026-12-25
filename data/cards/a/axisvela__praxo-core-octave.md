@@ -46,12 +46,12 @@ PRAXO-CORE 的 GNU Octave 实现版本（源码版本 0.17.0），以 MIT 许可
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-octave 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-24 3（+0）
+2026-12-21 3 → 2026-12-25 3（+0）
 
 
 ---

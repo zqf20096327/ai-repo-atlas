@@ -41,6 +41,18 @@
 > L27: Most mornings start with two or three open questions from sales, things like who just raised a round in a niche or 
 > L61: Gpt Researcher is a standalone Windows application. Windows, OpenAI, and any cited third-party services are tradema
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GreenCoreFast/gpt-researcher 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 204
+    line [49, 190]
+```
+
+2026-12-24 49 → 2026-12-25 190（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `54f2f042e695` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L5:  Air Music Tech Mini Grand - acoustic grand piano, velocity layers, piano presets, built-in reverb
 > L59: Air Music Tech Mini Grand is a product of Air Music Technology. Product names and trademarks belong to their respec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AjayBelyaev7/air-music-tech-mini-grand 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 39 --> 189
+    line [51, 177]
+```
+
+2026-12-24 51 → 2026-12-25 177（+126）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0fd31ad20daf` · [字段定义](../../DATASET.md)*

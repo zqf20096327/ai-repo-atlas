@@ -41,6 +41,18 @@
 > L36: Research directly involving programmatic inspection, construction, or modification of neural-network weights, with 
 > L38: **134 papers and manuscripts** · 2026 (134)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Boom5426/Awesome-Weight-Space-Programming 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 48 --> 50
+    line [49, 49]
+```
+
+2026-12-24 49 → 2026-12-25 49（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `dc4a96b6372b` · [字段定义](../../DATASET.md)*

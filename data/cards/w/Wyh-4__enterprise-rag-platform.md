@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wyh-4/enterprise-rag-platform 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 13 --> 45
-    line [15, 43]
+    title "Wyh-4/enterprise-rag-platform 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 71
+    line [15, 43, 66]
 ```
 
-2026-12-23 15 → 2026-12-24 43（+28）
+2026-12-23 15 → 2026-12-25 66（+51）
 
 
 ---

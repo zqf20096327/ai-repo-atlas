@@ -41,6 +41,18 @@
 > L5:  H2ogpt, local LLM server, private chatbot, document retrieval, embeddings
 > L25: Most mornings start by dropping new PDFs into a watched folder and letting H2ogpt re-index them with its embedding 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amiralewis774/h2ogpt 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 195
+    line [51, 182]
+```
+
+2026-12-24 51 → 2026-12-25 182（+131）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e3ef9bec9a77` · [字段定义](../../DATASET.md)*

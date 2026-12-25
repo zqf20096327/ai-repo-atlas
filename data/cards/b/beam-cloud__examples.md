@@ -42,12 +42,12 @@ beam-cloud 维护的官方示例仓库，README 仅说明 examples 文件夹包�
 ```mermaid
 xychart-beta
     title "beam-cloud/examples 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-25 25 → 2026-12-24 25（+0）
+2026-11-26 25 → 2026-12-25 25（+0）
 
 
 ---

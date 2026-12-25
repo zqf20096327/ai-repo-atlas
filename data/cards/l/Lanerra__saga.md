@@ -2,9 +2,9 @@
 
 ⭐ 149 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Lanerra/saga) · 个人维护
 
-**让小说作者用本地模型辅助规划与撰写章节故事的桌面/CLI 工具**
+**用本地模型的图形化小说写作助手：规划、逐章审阅与修订**
 
-SAGA（Semantic And Graph-enhanced Authoring）为写作者提供基于本地模型的小说创作流程：从设定开始，生成并编辑章节计划，逐章起草、审阅、修订，支持追回某段情节变更、分支尝试不同结局，最终导出 Markdown。每本书使用独立的本地 Neo4j 图存储与可选嵌入检索；模型由用户自行在 Ollama、LM Studio、llama.cpp 或其他 OpenAI 兼容服务器上运行，SAGA 不下载权重。提供 Linux 安装脚本与 macOS 源码运行方式，另有命令行界面与离线样例故事。
+基于 Neo4j 知识图谱与嵌入检索的小说写作系统：从设定出发生成计划，逐章起草、审阅、修订，支持段落级溯源链接、分支出不同结局，完成后导出 Markdown。每本书拥有独立的本地图存储，可启用嵌入做语义搜索。模型自备——接入 Ollama/LM Studio/llama.cpp 等 OpenAI 兼容服务器，不下载权重；支持最长 65,536 输出 token。提供 Linux 桌面安装脚本、macOS 源码运行和 CLI 两条使用路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SAGA（Semantic And Graph-enhanced Authoring）为写作者提供基于本地模
 
 ## 能力要点
 
-- 逐章计划—起草—审阅—修订的工作流，支持段落级溯源与分支改写
-- 每本书独立本地 Neo4j 图存储，可选 Ollama/OpenAI 兼容嵌入做语义检索
-- 支持 Ollama、LM Studio、llama.cpp 等 OpenAI 兼容本地服务作为写作模型后端
-- Linux 一键安装脚本自带 Java 与 Neo4j，无需 sudo；支持中日泰等无空格语言写作
+- 每本书独立 Neo4j 图存储，段落链接可追溯场景
+- 支持 Ollama、LM Studio、llama.cpp 等 OpenAI 兼容后端
+- 逐章审阅/修订流程，支持分支出不同结局
+- 提供桌面与 CLI 两种使用方式，导出 Markdown
 
 ## 适用场景
 
-- 用本地模型逐章规划并撰写小说，审阅后再接受
-- 回溯某个角色的情节变化并尝试不同结局
-- 离线环境下将完成的书籍导出为 Markdown
+- 用本地模型逐章创作并审阅长篇小说
+- 回溯角色变化所在的段落并改写结局
+- 在日语/中文/泰语等无空格语言下按字数写作
 
 ## 场景标签
 
@@ -39,20 +39,20 @@ SAGA（Semantic And Graph-enhanced Authoring）为写作者提供基于本地模
 
 > L3: **Semantic And Graph-enhanced Authoring** helps you write fiction with a local
 > L14: Have a writing model running in **Ollama, LM Studio, llama.cpp** or another
-> L100: 4. **Approve and draft** locks the plan and writes the first chapter.
+> L92:  save**. SAGA gives each book its own local graph. You can enable
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Lanerra/saga 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
     y-axis "stars" 112 --> 152
     line [115, 116, 137, 146, 149, 149]
 ```
 
-2026-11-25 115 → 2026-12-24 149（+34）
+2026-11-26 115 → 2026-12-25 149（+34）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f0a69d876a72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `58706c5cdc2f` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ Node.js/TypeScript SDK，为 AI agent 提供运行时授权层：拦截每一次
 ```mermaid
 xychart-beta
     title "useveto/node 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-25 20 → 2026-12-24 20（+0）
+2026-11-26 20 → 2026-12-25 20（+0）
 
 
 ---

@@ -45,12 +45,12 @@ ICPR 2018 论文《Infrared and Visible Image Fusion using a Deep Learning Frame
 ```mermaid
 xychart-beta
     title "hli1221/imagefusion_deeplearning 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 214 --> 216
     line [215, 215]
 ```
 
-2026-12-23 215 → 2026-12-24 215（+0）
+2026-12-23 215 → 2026-12-25 215（+0）
 
 
 ---

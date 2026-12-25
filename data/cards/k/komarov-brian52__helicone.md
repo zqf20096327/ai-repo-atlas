@@ -41,6 +41,18 @@ README 将 Helicone 描述为面向 LLM 应用的可观测性层，提供请求�
 > L19: A backend engineer at a twelve person SaaS company, running Helicone as a local Windows proxy for their support ass
 > L59: Helicone is a trademark of its respective owner. This page is an independent write up based on hands on use. Produc
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "komarov-brian52/helicone 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 201
+    line [51, 188]
+```
+
+2026-12-24 51 → 2026-12-25 188（+137）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8023752affc3` · [字段定义](../../DATASET.md)*

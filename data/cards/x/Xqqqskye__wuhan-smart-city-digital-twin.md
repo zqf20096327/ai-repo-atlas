@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Xqqqskye/wuhan-smart-city-digital-twin 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-12-21 50 → 2026-12-24 50（+0）
+2026-12-21 50 → 2026-12-25 50（+0）
 
 
 ---

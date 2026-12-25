@@ -41,6 +41,18 @@
 > L98: LangGraph 先解析位置，并行采集竞品、交通、天气和生活设施。深度分析可补充竞争与价格解释。营收模型借鉴 CompeteAI 的多轮竞争思路，分别计算价格渗透、均衡经营和品质溢价情景。
 > L93: - 可选的模型解释支持 `qwen`、`openai`、`deepseek`、`siliconflow`。模型只补充文字，规则分数、样本和排名由代码计算。若要使用本机 Claude 配置的 Krill 备用服务，需主动设置 `EN
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SnowSky1/restaurant-report-agent 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 89 --> 92
+    line [90, 91]
+```
+
+2026-12-24 90 → 2026-12-25 91（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `22dc73672609` · [字段定义](../../DATASET.md)*

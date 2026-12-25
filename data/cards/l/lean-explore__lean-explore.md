@@ -2,9 +2,9 @@
 
 ⭐ 88 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lean-explore/lean-explore) · [官网](https://www.leanexplore.com/) · 个人维护
 
-**为开发者与 AI 编码代理检索 Lean 4 声明的搜索引擎**
+**Lean 4 声明的语义搜索引擎：供 agent 与研究者检索定理库**
 
-面向 Lean 4 生态的声明搜索引擎，已索引 Mathlib、Batteries、FLT、Lean 等项目。提供 PyPI 包：基础版连接远程 API，无需重型 ML 依赖；本地后端可选安装额外依赖，用端侧嵌入与重排模型，检索链路为 BM25 + FAISS + 重排，支持 fusion/reranker/tree 等排序方式。仓库附带 Claude Code 与 Codex 的 MCP 插件，也可接入 Cursor 等任意 MCP 客户端；MCP 工具均为只读，托管端点有每 IP 60 秒 30 次 POST 的限流。
+面向 Lean 4 生态的声明搜索引擎，已索引 Mathlib、Batteries、FLT 等项目。提供两种使用方式：基础包通过远程 API 检索，无需重量级 ML 依赖；或安装本地后端，使用设备端嵌入与重排模型（混合 BM25 + FAISS + 重排）。以 pip 包发布，附带 CLI、Python API 客户端，以及面向 Claude Code、Codex、Gemini CLI 的 MCP 插件/扩展，全部工具为只读。托管端点对每客户端 IP 限速 60 秒 30 次 POST。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 索引 Mathlib、Batteries、FLT 等 9 个 Lean 4 项目
-- 本地后端支持 BM25 + FAISS + 重排的混合检索与多种排序方式
-- 提供 Claude Code 与 Codex 插件及 MCP server，工具均为只读
-- 远程 API 与本地部署两种后端可选
+- 远程 API 与本地后端（BM25 + FAISS + 重排）两种检索路径
+- 提供 MCP server 与 Claude Code / Codex / Gemini CLI 插件
+- 多种排序风格：fusion、reranker、tree、tree+jev
+- 含从 Lean 源码重建数据集的抽取管线
 
 ## 适用场景
 
-- 在写 Lean 4 证明时搜索需要用到的定理与声明
-- 把声明检索接入 Claude Code/Cursor 等编码代理
-- 在本地离线运行声明检索索引
-- 从 Lean 源码重建数据集（贡献者）
+- 在 Mathlib 等库中搜索相关定理与定义
+- 让 Claude Code / Codex 等 agent 通过 MCP 工具检索 Lean 声明
+- 本地部署带嵌入与重排模型的离线检索后端
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L50: lean-explore mcp serve --backend local
+> L18: A search engine for Lean 4 declarations. This project provides tools and resources for exploring the Lean 4 ecosyst
 > L55: The repository includes a plugin for both Claude Code and Codex. It connects to
-> L94: |MCP Server|Wire LeanExplore into Claude, Cursor, or any MCP client.|
+> L101: |Local Search Backend|How hybrid BM25 + FAISS + reranking works.|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lean-explore/lean-explore 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-24"]
+    title "lean-explore/lean-explore 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 82 --> 89
-    line [83, 84, 85, 86, 87, 88]
+    line [83, 84, 85, 86, 87, 88, 88]
 ```
 
-2026-11-25 83 → 2026-12-24 88（+5）
+2026-11-26 83 → 2026-12-25 88（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `56ee1f2b7908` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `906d527013f1` · [字段定义](../../DATASET.md)*

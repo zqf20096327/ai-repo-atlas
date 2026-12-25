@@ -46,13 +46,13 @@ Ponos 是围绕 Claude Code 的任务执行层：用户在本地看板写工单�
 
 ```mermaid
 xychart-beta
-    title "hermez-agency/ponos 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 100 --> 105
-    line [104, 101]
+    title "hermez-agency/ponos 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 99 --> 105
+    line [104, 101, 100]
 ```
 
-2026-12-23 104 → 2026-12-24 101（-3）
+2026-12-23 104 → 2026-12-25 100（-4）
 
 
 ---

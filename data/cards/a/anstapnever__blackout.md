@@ -41,6 +41,18 @@
 > L59: One director session and parallel agent teams in Claude Code, working from a shared contract
 > L65: Requirements: Node 18+, Google Chrome (set `CHROME` if it is not in the default place), `ffmpeg` on `PATH`, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anstapnever/blackout 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a6da8fcb370d` · [字段定义](../../DATASET.md)*

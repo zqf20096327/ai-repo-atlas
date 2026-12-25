@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "branespaceai/branespace 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 9 --> 50
-    line [12, 45, 47]
+    title "branespaceai/branespace 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 7 --> 75
+    line [12, 45, 47, 70]
 ```
 
-2026-12-21 12 → 2026-12-24 47（+35）
+2026-12-21 12 → 2026-12-25 70（+58）
 
 
 ---

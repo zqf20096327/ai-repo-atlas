@@ -45,13 +45,13 @@ Swarmauri 是一个 monorepo 形式的 Python SDK，将组件契约与实现分�
 
 ```mermaid
 xychart-beta
-    title "swarmauri/swarmauri-sdk 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-24"]
+    title "swarmauri/swarmauri-sdk 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
     y-axis "stars" 105 --> 108
-    line [106, 107, 106, 106]
+    line [107, 106, 106]
 ```
 
-2026-11-25 106 → 2026-12-24 106（+0）
+2026-11-26 107 → 2026-12-25 106（-1）
 
 
 ---

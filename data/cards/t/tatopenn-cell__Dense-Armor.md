@@ -45,13 +45,13 @@ Python 工具库，提供三层原语：在线学习（逐样本 learn_one/score
 
 ```mermaid
 xychart-beta
-    title "tatopenn-cell/Dense-Armor 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
+    title "tatopenn-cell/Dense-Armor 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
     y-axis "stars" 11 --> 14
-    line [13, 12, 13, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-25 13 → 2026-12-24 13（+0）
+2026-11-26 12 → 2026-12-25 13（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ge-limin/shad-expo-studio 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 176 --> 179
-    line [177, 178, 178]
+    title "Ge-limin/shad-expo-studio 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 177 --> 179
+    line [178, 178]
 ```
 
-2026-11-25 177 → 2026-12-24 178（+1）
+2026-11-26 178 → 2026-12-25 178（+0）
 
 
 ---

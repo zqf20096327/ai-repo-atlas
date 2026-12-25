@@ -41,6 +41,18 @@
 > L19: A backend engineer at a small integrations consultancy, two years on Make Mcp, wiring Model Context Protocol server
 > L31: `mcpmake init` scaffolds the config and a manifest; I keep the manifest in git and let it drive everything else. Th
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ilhamyildiz62/make-mcp 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 196
+    line [42, 182]
+```
+
+2026-12-24 42 → 2026-12-25 182（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `951ff5e66fd6` · [字段定义](../../DATASET.md)*

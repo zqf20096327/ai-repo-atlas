@@ -45,12 +45,12 @@ nicedreamzapp 是开发者 Matt Macosko 的个人 GitHub 主页，围绕'在自�
 ```mermaid
 xychart-beta
     title "nicedreamzapp/nicedreamzapp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
     y-axis "stars" 29 --> 33
     line [30, 32, 32]
 ```
 
-2026-11-25 30 → 2026-12-24 32（+2）
+2026-11-26 30 → 2026-12-25 32（+2）
 
 
 ---

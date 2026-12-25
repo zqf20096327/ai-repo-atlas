@@ -41,6 +41,18 @@ Tauri 2 桌面 IDE，用于运行和管控多个 AI 编码 agent：每个 agent 
 > L7: Every agent works in its own git worktree: you give it a task, watch how it works, and when it finishes the IDE buil
 > L17: The agent tree shows every agent, the helpers it started and the review of its changes, live, on one screen. Give a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kantorarthur/AGENTCode-IDE 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-24 7 → 2026-12-25 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `dd970e3fda09` · [字段定义](../../DATASET.md)*

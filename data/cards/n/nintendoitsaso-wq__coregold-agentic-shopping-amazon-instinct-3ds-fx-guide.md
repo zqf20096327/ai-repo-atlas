@@ -40,6 +40,18 @@
 > L2: AI 助手开始帮你跨站海淘比价，海外电商结账频率暴增——一篇文章用大白话讲透 3DS 验证弹窗、非美元多币种汇率折算，以及怎么在 CoreGold 秒拿 Apple Pay / Google Pay 验证码。
 > L3: # ⚡ 亚马逊接入 AI 导购 Instinct：什么是 3DS 验证码？非美元海淘怎么付最稳？
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e1c41a4e55f3` · [字段定义](../../DATASET.md)*

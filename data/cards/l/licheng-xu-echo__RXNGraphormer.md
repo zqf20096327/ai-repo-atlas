@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "licheng-xu-echo/RXNGraphormer 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 60 --> 64
-    line [61, 62, 63, 63]
+    title "licheng-xu-echo/RXNGraphormer 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 61 --> 64
+    line [62, 63, 63]
 ```
 
-2026-11-25 61 → 2026-12-24 63（+2）
+2026-11-26 62 → 2026-12-25 63（+1）
 
 
 ---

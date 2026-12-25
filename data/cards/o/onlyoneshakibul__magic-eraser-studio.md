@@ -46,12 +46,12 @@ PhotoWeaver 是一个基于生成式 inpainting 的图像编辑服务：用户�
 ```mermaid
 xychart-beta
     title "onlyoneshakibul/magic-eraser-studio 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-25 114 → 2026-12-24 114（+0）
+2026-11-26 114 → 2026-12-25 114（+0）
 
 
 ---

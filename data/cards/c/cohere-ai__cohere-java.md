@@ -45,12 +45,12 @@ Cohere 官方发布的 Java SDK，提供 ChatRequest、ChatMessage 等类供 Jav
 ```mermaid
 xychart-beta
     title "cohere-ai/cohere-java 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-25 30 → 2026-12-24 30（+0）
+2026-11-26 30 → 2026-12-25 30（+0）
 
 
 ---

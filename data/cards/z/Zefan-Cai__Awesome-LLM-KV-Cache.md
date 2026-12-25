@@ -2,9 +2,9 @@
 
 ⭐ 478 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache) · 个人维护
 
-**LLM KV Cache 论文与代码策展清单（10+ 类）**
+**LLM KV Cache 相关论文的分类汇编清单**
 
-个人维护的 LLM KV Cache 论文聚合清单，按主题分类组织：趋势推理话题、KV Cache 压缩、合并、预算分配、查询感知检索、跨层利用、量化、低秩分解、观测与评测基准等。每条目含日期、论文标题、PDF 链接、代码仓库链接与推荐星级，部分附方法注释（如层级预算分配、注意力选择）。收录 DeepSeek-V2、YOCO、Mooncake、StreamingLLM、KVQuant 等论文。仅供学习与分类查阅，不提供安装运行。
+由维护者出于个人学习与分类目的整理的论文清单，收录 KV Cache 相关论文及其代码链接，按主题分为压缩、合并、预算分配、查询感知检索、跨层利用、量化、低秩分解、评测、系统等类别，条目以表格形式列出日期、标题、论文链接、代码链接与推荐度标注。仓库不含自有代码或安装方式，内容以外部论文与代码仓库链接为主。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按压缩/合并/量化/预算分配/评测等 10+ 主题分类
-- 条目含论文 PDF 链接与代码仓库链接
-- 推荐星级与方法注释标注
+- 按 12 个主题类别组织 KV Cache 论文条目
+- 每条包含论文链接、代码链接与星级推荐标注
+- 部分条目附一句话机制注释
 
 ## 适用场景
 
-- 查找 KV Cache 压缩与量化方向的论文及代码
-- 了解 KV Cache 研究的分类体系与代表工作
-- 查阅长上下文评测基准论文
+- 调研 KV Cache 压缩与量化的相关论文
+- 查找某篇 KV Cache 论文的开源实现
+- 跟踪 LLM 推理优化方向的新论文
 
 ## 场景标签
 
@@ -37,20 +37,20 @@
 ## 证据(README 行号)
 
 > L2: Awesome-LLM-KV-Cache: A curated list of 📙Awesome LLM KV Cache Papers with Codes. This repository is for personal use
-> L6: ## 📖Contents
+> L23: |Date|Title|Paper|Code|Recom|Comment|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "Zefan-Cai/Awesome-LLM-KV-Cache 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-20", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-20", "2026-12-25"]
     y-axis "stars" 475 --> 479
     line [476, 477, 478, 478]
 ```
 
-2026-11-25 476 → 2026-12-24 478（+2）
+2026-11-26 476 → 2026-12-25 478（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `35be391d00a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2afbea0fcad8` · [字段定义](../../DATASET.md)*

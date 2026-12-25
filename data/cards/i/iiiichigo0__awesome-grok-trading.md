@@ -42,6 +42,18 @@
 > L85: 3. **19 Hard Deterministic Risk Rules (`core/risk_engine.py`):** Pure Python prop-desk guardrail. **Grok cannot ove
 > L94: |**1**|**4-Agent Committee Desk**|`grok-4.20-multi-agent`|`x_search` + `web_search` + `code_execution` internal 4-a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iiiichigo0/awesome-grok-trading 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cebed35cccfe` · [字段定义](../../DATASET.md)*

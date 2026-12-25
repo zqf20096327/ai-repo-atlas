@@ -2,9 +2,9 @@
 
 ⭐ 80 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
-**在消费级 RTX 3090 上以原生上下文服务开源模型的 vLLM 分支引擎**
+**在消费级 Ampere/Ada GPU 上以长上下文服务开源模型的推理引擎**
 
-基于 vLLM 的分支推理引擎，面向 NVIDIA Ampere 与 Ada 架构 GPU，在同一 OpenAI 兼容 API 后服务 13 个开源模型（视觉、推理、工具调用），单机 1-4 张 RTX 3090 运行 262K 至 1M 上下文。通过嵌入表驻留主机内存、Ampere FP8 KV cache 自研内核、投机解码（DFlash2/MTP）等机制扩展 KV 池；setup.sh 检测 GPU 后给出预调优配置，仅 Linux x86-64、需 Python 3.13 与 GCC，采用 Apache-2.0 许可。
+基于 vLLM 的分支项目，面向 NVIDIA Ampere 与 Ada 架构 GPU，将 14 个开源模型（含多个 MoE 与稠密模型）以 262K 至 1M 上下文、单 OpenAI 兼容 API 的形式对外服务，支持视觉、推理与工具调用。安装脚本自动检测 GPU 并套用预调参数，默认启用投机解码（DFlash2/MTP/lookup），嵌入表驻留主机内存以扩大 KV 池，提供 Swarm 模式提升会话上限。要求 Linux x86-64、R580+ 驱动、Python 3.13（uv）与 GCC。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 同时服务 13 个模型，含视觉、推理与工具调用
-- 1-4 张 RTX 3090 运行 262K 至 1M 上下文，embedding 表驻留主机内存扩大 KV 池
-- Ampere 上 FP8 KV cache 自研内核；默认开启 DFlash2/MTP 投机解码
-- setup.sh 自动检测 GPU 并套用预调优配置，merlin doctor 检查系统
+- 14 个开源模型经单一 OpenAI 兼容 API 服务，支持视觉/推理/工具调用
+- 嵌入表驻留主机 RAM 以扩大 KV 池，最长 1M 上下文
+- 默认启用投机解码（DFlash2、MTP、lookup drafting）
+- 一键脚本检测 GPU 并匹配预调布局，`merlin serve <model>` 直接启动
 
 ## 适用场景
 
-- 在消费级 RTX 3090 多卡上本地部署长上下文开源模型
-- 为需要视觉与工具调用的 agent 应用提供 OpenAI 兼容 API
-- 本地多会话高并发推理（KV RAM cache 与 Swarm 模式）
+- 在 RTX 3090 多卡环境本地部署长上下文开源模型
+- 为 agent 应用提供带工具调用与缓存的推理后端
+- 用一张 RTX 3090 运行 27B 模型
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L12: Merlin is a vLLM fork tuned for NVIDIA Ampere and Ada GPUs. It serves thirteen open
-> L13: models at long context (262K, up to 1M) on one to four RTX 3090s, behind one OpenAI-compatible API with vision, rea
-> L158: Built on vLLM and the open-source work listed in CREDITS.md.
+> L12: Merlin is a vLLM fork tuned for NVIDIA Ampere and Ada GPUs. It serves fourteen open
+> L108: - **One command:** `merlin serve <model>` picks the layout for your GPUs.
+> L165: Built on vLLM and the open-source work listed in CREDITS.md.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "halt95/merlin-engine 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
     y-axis "stars" 74 --> 81
     line [75, 76, 77, 79, 80, 80]
 ```
 
-2026-12-14 75 → 2026-12-24 80（+5）
+2026-12-14 75 → 2026-12-25 80（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c90fb9a1adc8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0618e058e8ce` · [字段定义](../../DATASET.md)*

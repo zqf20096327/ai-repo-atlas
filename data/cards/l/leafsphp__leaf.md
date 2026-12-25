@@ -40,6 +40,18 @@ Leaf 是一个精简的 PHP Web 框架，面向开发者体验与高性能，用
 > L22: Leaf is a slim and lightweight PHP framework focused on developer experience, usability, and high-performance code.
 > L107:  Anthropic Anthropic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leafsphp/leaf 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 1344 --> 1346
+    line [1345, 1345]
+```
+
+2026-12-24 1,345 → 2026-12-25 1,345（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fc3efd3267d8` · [字段定义](../../DATASET.md)*

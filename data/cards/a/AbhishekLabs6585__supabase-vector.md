@@ -40,6 +40,18 @@
 > L20: A backend engineer building retrieval features for a document Q&A product, using Supabase Vector for about two year
 > L60: Supabase Vector runs on Supabase and Postgres with the pgvector extension. Supabase, Postgres, and pgvector are tra
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AbhishekLabs6585/supabase-vector 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 193
+    line [42, 180]
+```
+
+2026-12-24 42 → 2026-12-25 180（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4e1c1efc27df` · [字段定义](../../DATASET.md)*

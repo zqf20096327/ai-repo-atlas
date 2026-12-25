@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mnstanchev/pi-codemode-kit 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-22", "2026-12-24"]
+    title "Mnstanchev/pi-codemode-kit 星数(近 4 点)"
+    x-axis ["2026-12-13", "2026-12-22", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 3]
+    line [3, 4, 3, 3]
 ```
 
-2026-12-13 3 → 2026-12-24 3（+0）
+2026-12-13 3 → 2026-12-25 3（+0）
 
 
 ---

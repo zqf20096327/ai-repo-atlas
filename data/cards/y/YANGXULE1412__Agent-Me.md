@@ -41,6 +41,18 @@
 > L7: 基于 Tauri 2 构建的跨平台（macOS / Windows / Android / iOS）多 AI 账号隔离工作台、实时无感保活与多智能体协同平台。安装后应用名称为 **AgentMe**（仓库：**YANGXULE141
 > L26:  - **外部 API / CLI / 自定义网页站点**：支持 OpenAI 兼容 API、本地 CLI（Claude Code / Codex 等）及任意隔离网页站点。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YANGXULE1412/Agent-Me 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 47
+    line [33, 46]
+```
+
+2026-12-24 33 → 2026-12-25 46（+13）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1a79bdc1aa83` · [字段定义](../../DATASET.md)*

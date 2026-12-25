@@ -40,6 +40,18 @@
 > L1: Agentgpt - Autonomous Browser Automation Framework on Windows 10/11
 > L25: Most mornings I write one or two goal prompts and let the agent walk through a portal while I watch the action log.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Ekaterina-nikitin/agentgpt 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 196
+    line [42, 182]
+```
+
+2026-12-24 42 → 2026-12-25 182（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e5e41bc2fabd` · [字段定义](../../DATASET.md)*

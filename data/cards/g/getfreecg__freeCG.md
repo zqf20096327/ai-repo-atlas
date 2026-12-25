@@ -41,6 +41,18 @@ freeCG 用 Rust 实现的单一原生程序，把 Git checkout 索引为函数�
 > L10: freeCG indexes a Git checkout into a graph of functions, types, files and the links between them. Your agent then a
 > L23: {"mcpServers": {"freecg": {"command": "freecg", "args": ["mcp"]}}}
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "getfreecg/freeCG 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f1833169c89d` · [字段定义](../../DATASET.md)*

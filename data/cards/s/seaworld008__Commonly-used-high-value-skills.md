@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "seaworld008/Commonly-used-high-value-skills 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 73 --> 78
-    line [74, 75, 76, 77, 77]
+    title "seaworld008/Commonly-used-high-value-skills 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 74 --> 78
+    line [75, 76, 77, 77]
 ```
 
-2026-11-25 74 → 2026-12-24 77（+3）
+2026-11-26 75 → 2026-12-25 77（+2）
 
 
 ---

@@ -41,6 +41,18 @@ Ruskin 是一个直接读取 GGUF 的 QLoRA 训练工具，冻结基座保持原
 > L8: **Ruskin** (`ruskin`) is a direct-GGUF QLoRA trainer for Mixture-of-Experts models including **Qwen4-35B-A3B**, **In
 > L110: - **Supported MoE architectures** (see docs/MODELS.md for adapted modules and recipes):
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "williamkgmartin/ruskin 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 16
+    line [3, 15]
+```
+
+2026-12-24 3 → 2026-12-25 15（+12）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e0c8f9d1d0e5` · [字段定义](../../DATASET.md)*

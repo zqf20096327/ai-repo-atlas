@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "adops-tool/awesome-ai-outreach 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-24"]
+    title "adops-tool/awesome-ai-outreach 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-16 3 → 2026-12-24 5（+2）
+2026-12-16 3 → 2026-12-25 5（+2）
 
 
 ---

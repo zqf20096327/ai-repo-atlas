@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Banhmimohanh/adaptive-multi-agent-v3.2-omo 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-24"]
+    x-axis ["2026-12-20", "2026-12-25"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-20 6 → 2026-12-24 6（+0）
+2026-12-20 6 → 2026-12-25 6（+0）
 
 
 ---

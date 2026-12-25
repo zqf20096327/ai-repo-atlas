@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mirzayasirabdullahbaig07/Tumor-Detection-Model-Using-YOLOV11-And-SAM2 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "mirzayasirabdullahbaig07/Tumor-Detection-Model-Using-YOLOV11-And-SAM2 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-11-25 54 → 2026-12-24 55（+1）
+2026-11-26 55 → 2026-12-25 55（+0）
 
 
 ---

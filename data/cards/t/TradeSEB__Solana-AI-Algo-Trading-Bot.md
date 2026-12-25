@@ -36,6 +36,18 @@
 > L1: # Solana-AI-Algo-Trading-Bot
 > L2: Solana trading bot AI-based algorithm
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TradeSEB/Solana-AI-Algo-Trading-Bot 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-24 4 → 2026-12-25 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `5e4eab56d53d` · [字段定义](../../DATASET.md)*

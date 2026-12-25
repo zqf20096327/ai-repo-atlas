@@ -41,6 +41,18 @@
 > L47: Mac 用户的装法见上面。Windows 上有一个打包版：程序和一个 Windows 版 Node 一起装进压缩包，不用装 Node、不用装 Claude Code，AI 走 DeepSeek 的接口。
 > L49: **装**：把压缩包整个解压到任意文件夹 → 双击 `setup.bat`（中文名 `安装.bat` 是同一个东西）→ 粘一把 DeepSeek 的 `sk-` API Key（在 https://platform.deepsee
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhangzhang990804-ui/VibeLearning-for-Windows 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bfbc86a6ee2f` · [字段定义](../../DATASET.md)*

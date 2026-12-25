@@ -46,12 +46,12 @@ Linchpin 是一个 Apache-2.0 开源、可自托管的 managed AI agent 运行�
 ```mermaid
 xychart-beta
     title "linchpinhq/linchpin 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-25 13 → 2026-12-24 13（+0）
+2026-11-26 13 → 2026-12-25 13（+0）
 
 
 ---

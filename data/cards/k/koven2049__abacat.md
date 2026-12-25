@@ -45,12 +45,12 @@ Abacat 从 Codex、Claude Code 等 AI 编码工具本地采集使用记录，聚
 ```mermaid
 xychart-beta
     title "koven2049/abacat 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-24 3（+0）
+2026-12-23 3 → 2026-12-25 3（+0）
 
 
 ---

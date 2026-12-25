@@ -42,6 +42,18 @@
 > L31: It checks which sources were retrieved, not the wording of the generated answer.
 > L80: Already have retrieval evaluations? Keep them. Memora only compares the same reviewed cases across two knowledge ve
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "danielfullsite/memora-checks 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b5539ede7efe` · [字段定义](../../DATASET.md)*

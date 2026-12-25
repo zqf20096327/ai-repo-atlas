@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "0xtresser/OpenClaw-Book 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 237 --> 240
-    line [238, 239, 239]
+    title "0xtresser/OpenClaw-Book 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 238 --> 240
+    line [239, 239]
 ```
 
-2026-11-25 238 → 2026-12-24 239（+1）
+2026-11-26 239 → 2026-12-25 239（+0）
 
 
 ---

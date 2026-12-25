@@ -46,12 +46,12 @@ Harmony 是面向心理学家与社会科学研究者的工具：从 PDF、Excel
 ```mermaid
 xychart-beta
     title "harmonydata/harmony 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 66 --> 69
+    line [67, 68]
 ```
 
-2026-11-25 67 → 2026-12-24 67（+0）
+2026-11-26 67 → 2026-12-25 68（+1）
 
 
 ---

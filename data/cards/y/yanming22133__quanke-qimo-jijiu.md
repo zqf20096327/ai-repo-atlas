@@ -46,12 +46,12 @@ ReviewCraft 是一套供 AI Agent 使用的工作流包（Skill），由 SKILL.m
 ```mermaid
 xychart-beta
     title "yanming22133/quanke-qimo-jijiu 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-12-24 5（+0）
+2026-11-26 5 → 2026-12-25 5（+0）
 
 
 ---

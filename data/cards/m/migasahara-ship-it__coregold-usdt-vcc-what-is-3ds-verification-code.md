@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    title "migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 7 --> 33
-    line [9, 15, 31]
+    line [9, 15, 31, 31]
 ```
 
-2026-12-21 9 → 2026-12-24 31（+22）
+2026-12-21 9 → 2026-12-25 31（+22）
 
 
 ---

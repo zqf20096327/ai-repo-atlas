@@ -45,13 +45,13 @@ HAIDES 是一个 Linux x86_64 桌面应用，将多个编码 CLI 会话集中到
 
 ```mermaid
 xychart-beta
-    title "Asynchronousx/HAIDES 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "Asynchronousx/HAIDES 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-24 4（+1）
+2026-12-23 3 → 2026-12-25 4（+1）
 
 
 ---

@@ -2,15 +2,15 @@
 
 ⭐ 156 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
-**C++ 库：在实时音频应用中运行 NAM 等神经网络音频模型**
+**C++ 神经音频模型推理库：实时加载运行 NAM 等模型**
 
-面向推理（播放）场景的 C++ 库，读取 NAM WaveNet/LSTM 及 RTNeural keras 模型文件，在实时音频应用中逐样本处理音频并输出模型推理结果。内置针对多种 A1/A2 静态架构的优化实现，不支持的架构回退到动态实现或 NAM Core/RTNeural。提供模型加载器 API、缓冲区上限设置、输入输出电平校准、质量缩放、过采样率调整与元数据读取。通过 CMake 从源码构建，需自行配置优化编译参数。
+面向实时音频应用的 C++ 推理库，用于加载并运行神经网络机器学习模型（如吉他音箱捕获/建模文件）。内部实现 NAM WaveNet 与 LSTM 的 A1/A2 静态优化架构，不支持的模型回退到动态实现或 NAM Core/RTNeural。提供模型加载器、缓冲区上限设置、输入输出电平校准、质量缩放（性能与音质折中）、过采样与元数据读取等 API，并附带 C 与 C# API。仅用于推理（播放），不含训练；需用户自行配置编译器优化标志。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 支持 NAM WaveNet 与 LSTM（A1/A2）及 RTNeural keras（LSTM/GRU）模型
-- 内置多种优化静态架构实现，不支持的架构动态回退
-- 提供质量缩放（性能与质量权衡）与过采样率支持
-- 模型加载器 API 支持指定内部/NAM Core/RTNeural 实现路径
+- 支持 NAM WaveNet（A1 Standard/Lite/Feather/Nano、A2 Lite/Full）与多种 LSTM 静态架构
+- 不支持的模型自动回退到动态实现、NAM Core 或 RTNeural
+- 质量缩放因子在 0.0–1.0 之间权衡性能与音质
+- 提供 C API 共享库及基于它的 C# API，自动选择 AVX2 版本
 
 ## 适用场景
 
-- 在吉他音频应用中实时加载并播放 NAM 音箱模型
-- 为音频插件或宿主程序集成神经网络模型推理
-- 在树莓派等设备上运行音频网络模型并调优性能
+- 在音频插件或宿主应用中实时加载吉他音箱建模文件
+- 为不同平台编译带优化指令集的推理库
+- 在有限算力设备上通过质量缩放调整模型开销
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: NeuralAudio is a C++ library designed to make it easy to use neural network machine learning models (ie: guitar ampl
 > L7: This library is for inference (playback). If you are interested in optimized NAM *training*, see nam-cpu-trainer.
+> L94: **NOTE:** Because of compile time and executable size considerations, only the internal, NAM Core and dynamic RTNeu
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "mikeoliphant/NeuralAudio 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-24"]
-    y-axis "stars" 150 --> 157
-    line [151, 152, 153, 152, 153, 155, 156, 156]
+    title "mikeoliphant/NeuralAudio 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-25"]
+    y-axis "stars" 151 --> 157
+    line [152, 153, 152, 153, 155, 156, 156]
 ```
 
-2026-11-25 151 → 2026-12-24 156（+5）
+2026-11-26 152 → 2026-12-25 156（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `164beb3a7154` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1c3f95caa5d6` · [字段定义](../../DATASET.md)*

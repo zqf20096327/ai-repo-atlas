@@ -45,13 +45,13 @@ StarDash 是一个运行在本地的 GitHub 星标管理工具：支持按名称
 
 ```mermaid
 xychart-beta
-    title "boffti/stardash 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    title "boffti/stardash 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
 ```
 
-2026-11-25 36 → 2026-12-24 37（+1）
+2026-11-26 37 → 2026-12-25 37（+0）
 
 
 ---

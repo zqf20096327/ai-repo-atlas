@@ -45,13 +45,13 @@ DINCAE.jl 是用 Julia 实现的数据插值卷积自编码器，用于重建卫
 
 ```mermaid
 xychart-beta
-    title "gher-uliege/DINCAE.jl 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 37 --> 41
-    line [38, 40, 40]
+    title "gher-uliege/DINCAE.jl 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 39 --> 41
+    line [40, 40]
 ```
 
-2026-11-25 38 → 2026-12-24 40（+2）
+2026-11-26 40 → 2026-12-25 40（+0）
 
 
 ---

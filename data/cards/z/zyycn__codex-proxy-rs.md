@@ -41,6 +41,18 @@
 > L9: A self-hosted AI gateway for Codex CLI, Claude Code, Grok Build, and Antigravity.
 > L22: - **多账号调度**　根据负载、剩余额度和健康状态选择可用账号，也可轮询分配请求
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zyycn/codex-proxy-rs 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 1691 --> 1717
+    line [1693, 1715]
+```
+
+2026-12-24 1,693 → 2026-12-25 1,715（+22）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e907d4228072` · [字段定义](../../DATASET.md)*

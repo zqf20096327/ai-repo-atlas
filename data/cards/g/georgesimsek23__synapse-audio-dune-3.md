@@ -39,6 +39,18 @@
 > L3:  Status Stable&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026.1
 > L17: ## The user
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "georgesimsek23/synapse-audio-dune-3 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 190
+    line [44, 177]
+```
+
+2026-12-24 44 → 2026-12-25 177（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cab11f64c3f3` · [字段定义](../../DATASET.md)*

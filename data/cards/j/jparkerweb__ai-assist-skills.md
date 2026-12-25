@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jparkerweb/ai-assist-skills 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "jparkerweb/ai-assist-skills 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 89 --> 92
-    line [90, 91]
+    line [90, 91, 91]
 ```
 
-2026-11-25 90 → 2026-12-24 91（+1）
+2026-11-26 90 → 2026-12-25 91（+1）
 
 
 ---

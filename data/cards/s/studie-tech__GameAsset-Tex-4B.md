@@ -41,6 +41,18 @@
 > L11: Runs locally in standard ComfyUI on **any 12+ GB NVIDIA GPU (RTX 30, 40, and 50 series)**. No Blackwell GPU or cust
 > L51: Open `comfyui/gameasset_tex_4b_workflow.json` in ComfyUI, point `UTXLoadMeshV2` to your `.glb`/`.obj`/`.fbx` mesh, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "studie-tech/GameAsset-Tex-4B 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 16
+    line [6, 15]
+```
+
+2026-12-24 6 → 2026-12-25 15（+9）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0e4b7af10e5e` · [字段定义](../../DATASET.md)*

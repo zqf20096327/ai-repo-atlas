@@ -2,9 +2,9 @@
 
 ⭐ 214 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/matrixarkai/TemporalStore) · [官网](https://github.com/matrixarkai/TemporalStore) · 组织维护
 
-**面向 LLM 上下文与在线特征服务的 Rust 存储引擎**
+**面向推荐/LLM 场景的 Rust 存储引擎：特征服务与上下文管理**
 
-用 Rust 编写的开源存储引擎，将特征服务与 LLM 上下文作为两类一等负载：支持最新值服务、长序列与高基数聚合、WindowReduce 特征、频控、控制状态，以及对话/实体/可复用记忆的检索与按 token 预算的上下文组装。通过原生 Feast provider 接入 Feast 工作流，提供 Python SDK 与 Feast HTTP 网关；支持与 LMCache/vLLM 共享 KV cache。提供 gRPC 与 HTTP 双端口，Apache-2.0 许可。
+以 Rust 实现的在线存储引擎，把特征服务与 LLM 上下文作为同等地位的工作负载：提供最新值查询、长序列与高基数聚合、WindowReduce 特征、频控计数器、风控状态，以及对话/资源的检索与按 token 预算打包的上下文组装。作为 Feast 的原生 provider 提供在线存储与物化钩子，并可经 LMCache 为 vLLM 提供跨请求、跨 worker 的 KV cache 共享。通过 Python SDK、Rust gRPC 客户端、HTTP/gRPC 双监听端口访问。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- LLM 上下文与 agent 记忆：检索与 token 预算打包
-- vLLM/LMCache 共享 L2 KV cache，跨 worker 复用 KV 块
-- 原生 Feast provider 与 Feast HTTP 网关转发
-- 控制状态、频控、配额与风险决策能力
+- Feast 原生 provider 与 HTTP 网关，沿用 Feast 服务端契约
+- 与 LMCache/vLLM 集成的共享 L2 KV cache，按模型布局分表存储 KV chunk
+- WAL 提供预取/回写/BF16 打包等可选开关，滚动时先同步再发布
+- 控制状态能力：原子计数器、配额、pacing、抑制与风控/欺诈判定
 
 ## 适用场景
 
-- 为推荐/搜索/广告提供在线特征与画像查询
-- 为 LLM 应用管理对话历史并按 token 预算组装上下文
-- vLLM 多 worker 间共享复用 KV cache
-- 广告投放中的频次控制与风控状态管理
+- 为推荐/搜索/广告系统提供在线特征与实体画像查询
+- 为 LLM 应用组装带 token 预算的对话上下文与 agent 记忆
+- vLLM 多 worker 部署中共享复用 prompt KV cache
+- 投放系统按用户/渠道做频控与风控状态管理
 
 ## 场景标签
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "matrixarkai/TemporalStore 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-05", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-22", "2026-12-25"]
     y-axis "stars" 211 --> 215
     line [212, 213, 214, 214]
 ```
 
-2026-11-25 212 → 2026-12-24 214（+2）
+2026-11-26 212 → 2026-12-25 214（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5cc523754244` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ab390efea649` · [字段定义](../../DATASET.md)*

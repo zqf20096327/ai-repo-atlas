@@ -41,6 +41,18 @@
 > L74: * 一个能执行本地命令的智能体：Claude Code、Codex、DeepSeek Harness 等。模型能看图更好，不能看图也可以
 > L144: * **平台**：目前只支持 macOS + Illustrator；智能体不限，能执行本地命令即可。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RongpengGong/Taionis-image-AI 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5e3508e28070` · [字段定义](../../DATASET.md)*

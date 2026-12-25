@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "victorcuscahua1974-afk/coregold-usdt-vcc-cursor-2-5-multi-agent-refactoring-beginner-guide 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 47
-    line [5, 13, 21, 29, 44]
+    line [5, 13, 21, 29, 44, 44]
 ```
 
-2026-12-18 5 → 2026-12-24 44（+39）
+2026-12-18 5 → 2026-12-25 44（+39）
 
 
 ---

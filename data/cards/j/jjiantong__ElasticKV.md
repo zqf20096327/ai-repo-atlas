@@ -41,6 +41,18 @@ ElasticKV 是论文的官方实现，一个面向 LLM serving 的混合保真 KV
 > L40: ElasticKV is built on vLLM (0.15.0). Its runtime and Triton attention backend can be installed without rebuilding v
 > L185: - NVIDIA CUDA and AMD ROCm platforms with the `ELASTIC_TRITON_ATTN` backend.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jjiantong/ElasticKV 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `304bf1588538` · [字段定义](../../DATASET.md)*

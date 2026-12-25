@@ -2,9 +2,9 @@
 
 ⭐ 79 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ratneshjha/Clapboard) · 个人维护
 
-**把故事转成分镜、静帧和 AI 视频片段的本地应用**
+**把故事转成分镜、剧照与 AI 视频片段的本地应用**
 
-一个运行在自己电脑上、通过浏览器使用的 Flask 应用：读取故事后由 LLM 写手切分场景、撰写对白（默认印地语）、生成图像提示词，再用 ComfyUI 本地工作流或 fal.ai/Ideogram 云服务生成静帧与 MiniMax H3 视频片段，最后拼接成片并导出 EDL/.srt 供 DaVinci Resolve 使用。支持角色一致性（照片参考、服装计划、180 度轴线规则）、草稿预渲染与风险提示。提供 Windows 安装包、便携 zip 与源码运行；Mac/Linux 仅作者自测过 Windows。
+基于 Flask 的本地 Web 应用：读取故事后由 LLM writer 拆分场景节拍、撰写对话（默认印地语，约 10 秒/段）、规划机位与服装，再用 Qwen-Image/P-H3/Ideogram 生成剧照、用 ComfyUI 或 fal.ai 的 MiniMax H3 工作流生成视频片段并合成为成片。提供角色/场景参考图保持一致性、草稿预览与花费上限控制。可选本机 ComfyUI 路径或云端路径，本机路径需要显存充足的显卡；输出含 .srt 字幕与供 DaVinci Resolve 使用的 EDL。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 写手 LLM 可选 Ollama（离线）、Gemini 或 NVIDIA/OpenAI 兼容服务
-- 视频片段通过 ComfyUI 本地 MiniMax H3 工作流或 fal.ai 云端生成
-- 角色/服装/机位/构图一致性机制与镜头连续性检查
-- 导出剪辑包（片段、EDL、镜头表）至 DaVinci Resolve
+- 故事→节拍→对话→剧照→视频片段→成片的完整流水线
+- Writer 支持 Ollama（离线）、Gemini 或 NVIDIA/OpenAI 兼容 API
+- 剧照生成支持 Qwen-Image 2.1、P-H3 与 Ideogram（JSON prompt）
+- 导出剪辑包（片段、EDL、shot list）供 DaVinci Resolve 使用
 
 ## 适用场景
 
-- 把一个故事完整制作成短片
-- 无高性能显卡时用云端方案试做影片
-- 离线环境下用 Ollama + ComfyUI 生成分镜与视频
+- 在本地 PC 上把小说/story 文本转成可剪辑的 AI 视频短片
+- 无强显卡时用云端 API（fal.ai/Ideogram）生成片段与剧照
+- 为角色设定参考图与服装方案，保持跨场景一致性
+- 生成分镜与字幕后导入 DaVinci Resolve 做后期剪辑
 
 ## 场景标签
 
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "ratneshjha/Clapboard 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 72 --> 79
-    line [73, 77, 78, 78]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 72 --> 80
+    line [73, 77, 78, 79]
 ```
 
-2026-12-21 73 → 2026-12-24 78（+5）
+2026-12-21 73 → 2026-12-25 79（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6bf4a59ba4bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c1cd5c9e27f0` · [字段定义](../../DATASET.md)*

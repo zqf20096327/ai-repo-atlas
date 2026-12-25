@@ -44,12 +44,12 @@ Packt 出版书籍 The Data Science Workshop 的配套仓库，提供全书课�
 ```mermaid
 xychart-beta
     title "PacktWorkshops/The-Data-Science-Workshop 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 247 --> 249
     line [248, 248]
 ```
 
-2026-11-25 248 → 2026-12-24 248（+0）
+2026-11-26 248 → 2026-12-25 248（+0）
 
 
 ---

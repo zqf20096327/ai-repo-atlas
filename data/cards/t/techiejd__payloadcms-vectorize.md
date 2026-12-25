@@ -45,12 +45,12 @@ Payload CMS 3.x 的插件，将集合内容向量化以支持语义搜索与 RAG
 ```mermaid
 xychart-beta
     title "techiejd/payloadcms-vectorize 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 97 --> 99
     line [98, 98]
 ```
 
-2026-11-25 98 → 2026-12-24 98（+0）
+2026-11-26 98 → 2026-12-25 98（+0）
 
 
 ---

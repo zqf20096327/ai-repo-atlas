@@ -46,13 +46,13 @@ Attc Code 通过 proot 在 Android 手机（arm64, Android 8+，无需 root）�
 
 ```mermaid
 xychart-beta
-    title "Attc-Config-Technician/Attc-Code 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-24"]
-    y-axis "stars" 16 --> 20
-    line [17, 18, 19, 18, 19, 19]
+    title "Attc-Config-Technician/Attc-Code 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-06", "2026-12-25"]
+    y-axis "stars" 17 --> 20
+    line [18, 19, 18, 19, 19]
 ```
 
-2026-11-25 17 → 2026-12-24 19（+2）
+2026-11-26 18 → 2026-12-25 19（+1）
 
 
 ---

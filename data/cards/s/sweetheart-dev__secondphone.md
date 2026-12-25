@@ -45,13 +45,13 @@ SecondPhone 将一部 Android 手机转换为 MCP 服务器，使 AI 助手能�
 
 ```mermaid
 xychart-beta
-    title "sweetheart-dev/secondphone 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "sweetheart-dev/secondphone 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 14 --> 21
-    line [15, 20]
+    line [15, 20, 20]
 ```
 
-2026-12-23 15 → 2026-12-24 20（+5）
+2026-12-23 15 → 2026-12-25 20（+5）
 
 
 ---

@@ -43,13 +43,13 @@ Ballerina 平台下的 ai 模块源码仓库，提供用 Ballerina 语言构建�
 
 ```mermaid
 xychart-beta
-    title "ballerina-platform/module-ballerina-ai 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 19 --> 26
-    line [20, 24, 25, 25]
+    title "ballerina-platform/module-ballerina-ai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 25]
 ```
 
-2026-11-25 20 → 2026-12-24 25（+5）
+2026-11-26 24 → 2026-12-25 25（+1）
 
 
 ---

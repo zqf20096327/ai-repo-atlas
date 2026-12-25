@@ -41,6 +41,18 @@ Rust 编写的单二进制 CLI 与 MCP 服务器，将反复出现的工程反�
 > L27: - **Zero-API-key SSO backends** — delegate structured evaluation/reconciliation directly to your authenticated **`c
 > L31: - **CLI for humans & CI** — review files, Git changes or staged content in human-readable text (with clickable `pat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inaiat/arbitra 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fbc3bd27e0b3` · [字段定义](../../DATASET.md)*

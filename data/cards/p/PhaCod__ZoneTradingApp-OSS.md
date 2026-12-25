@@ -41,6 +41,18 @@
 > L21: **ZoneTrading** is a local-first, non-custodial trading workstation and quantitative systems platform built for tra
 > L29: - **AI Chart Assistant & MCP Server (`/agent-console`, `mcp/zonetrading-mcp`)**: Interactive SSE Strategy Interview
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PhaCod/ZoneTradingApp-OSS 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-24 7 → 2026-12-25 8（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b325cef48513` · [字段定义](../../DATASET.md)*

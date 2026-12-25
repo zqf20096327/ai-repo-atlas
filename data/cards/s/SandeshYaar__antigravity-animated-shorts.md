@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "SandeshYaar/antigravity-animated-shorts 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 30 --> 33
-    line [31, 32]
+    title "SandeshYaar/antigravity-animated-shorts 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 30 --> 35
+    line [31, 32, 34]
 ```
 
-2026-12-23 31 → 2026-12-24 32（+1）
+2026-12-23 31 → 2026-12-25 34（+3）
 
 
 ---

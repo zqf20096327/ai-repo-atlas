@@ -41,6 +41,18 @@
 > L25: Most mornings start with `mcp inspect` against whatever server shipped a new build overnight. The inspector lists t
 > L31: I point it at the config file first. The built-in JSON config editor is where I register servers, copy a working en
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "crngo/mcp-cli 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 39 --> 201
+    line [52, 188]
+```
+
+2026-12-24 52 → 2026-12-25 188（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99c516382ab5` · [字段定义](../../DATASET.md)*

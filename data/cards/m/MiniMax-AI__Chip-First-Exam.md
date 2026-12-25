@@ -41,6 +41,18 @@ Chip First Exam 是一系列由从业者构建、经 EDA 验证的基准，覆�
 > L17: **Chip First Exam** is an ongoing series of practitioner-built, EDA-verified benchmarks spanning the chip engineeri
 > L23: |**01**|**Analog Design Bench** &nbsp;ICLR 2027|Transistor-level analog &amp; mixed-signal IC design (SKY130 + `ngs
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MiniMax-AI/Chip-First-Exam 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 12 --> 19
+    line [13, 18]
+```
+
+2026-12-24 13 → 2026-12-25 18（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bc88d5813804` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ SwarmIt 是一门编译到 WebAssembly 的静态类型编程语言，设计目�
 ```mermaid
 xychart-beta
     title "swarmit-lang/swarmit 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-24"]
+    x-axis ["2026-12-16", "2026-12-25"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-16 4 → 2026-12-24 4（+0）
+2026-12-16 4 → 2026-12-25 4（+0）
 
 
 ---

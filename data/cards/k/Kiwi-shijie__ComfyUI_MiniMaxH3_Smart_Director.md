@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kiwi-shijie/ComfyUI_MiniMaxH3_Smart_Director 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-17", "2026-12-24"]
-    y-axis "stars" 19 --> 23
-    line [20, 21, 22, 21, 21]
+    title "Kiwi-shijie/ComfyUI_MiniMaxH3_Smart_Director 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-17", "2026-12-25"]
+    y-axis "stars" 20 --> 23
+    line [21, 22, 21, 21]
 ```
 
-2026-11-25 20 → 2026-12-24 21（+1）
+2026-11-26 21 → 2026-12-25 21（+0）
 
 
 ---

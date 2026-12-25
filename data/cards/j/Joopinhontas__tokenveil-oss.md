@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Joopinhontas/tokenveil-oss 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 28 --> 33
-    line [29, 32]
+    title "Joopinhontas/tokenveil-oss 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 34
+    line [29, 32, 33]
 ```
 
-2026-11-25 29 → 2026-12-24 32（+3）
+2026-11-26 29 → 2026-12-25 33（+4）
 
 
 ---

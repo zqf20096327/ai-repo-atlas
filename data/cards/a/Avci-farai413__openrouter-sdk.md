@@ -41,6 +41,18 @@
 > L19: An integrations engineer at a small studio, using Openrouter Sdk for about a year and a half. Most of the work is g
 > L55: Set one habit from day one: always build requests through the typed builder, never raw maps. The compiler catches h
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Avci-farai413/openrouter-sdk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 201
+    line [49, 188]
+```
+
+2026-12-24 49 → 2026-12-25 188（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2861ef6fe137` · [字段定义](../../DATASET.md)*

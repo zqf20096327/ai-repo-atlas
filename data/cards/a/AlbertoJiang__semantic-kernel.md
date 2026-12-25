@@ -40,6 +40,18 @@
 > L19: A solutions architect who has worked with Semantic Kernel for about two years, shipping internal chat assistants an
 > L59: Semantic Kernel is an open source project maintained by Microsoft. Windows is a trademark of Microsoft Corporation.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AlbertoJiang/semantic-kernel 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 198
+    line [47, 185]
+```
+
+2026-12-24 47 → 2026-12-25 185（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f3fe7e99c353` · [字段定义](../../DATASET.md)*

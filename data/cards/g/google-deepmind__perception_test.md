@@ -44,13 +44,13 @@ DeepMind 维护的 Perception Test 基准仓库：提供真实世界视频数据
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/perception_test 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-24"]
+    title "google-deepmind/perception_test 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
     y-axis "stars" 264 --> 267
-    line [265, 266, 265, 265]
+    line [266, 265, 265]
 ```
 
-2026-11-25 265 → 2026-12-24 265（+0）
+2026-11-26 266 → 2026-12-25 265（-1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 252 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/RNA4219/NemoSand) · 个人维护
 
-**为本地 LLM 推理提供跨模型条件记忆嫁接的 Python 工具库**
+**向冻结 LLM 零拷贝移植跨分词器条件记忆（Engram）的工具**
 
-NemoSand 提供将预训练的 Engram 条件记忆查找表从捐赠模型嫁接到异构冻结接收模型的能力：通过因果 UTF-8 后缀桥接实现跨分词器哈希对齐，用共享词表锚点拟合线性投影，并在 llama.cpp 侧以只读 mmap sidecar 运行，不修改原 GGUF 文件。仓库提供 Python 包/CLI（nemosand / engram-graft）、适配器训练脚本、llama.cpp C++ 补丁与验证数据集 results/。核心包零外部依赖（Python 3.10+ 标准库），模型检查点需另行从 Hugging Face 下载。
+提供 Python 包与 CLI（nemosand / engram-graft），将预训练的条件记忆（Engram）查找表从供体模型移植到异构的冻结接收模型，不修改任何 GGUF 文件。关键机制包括因果 UTF-8 后缀桥接、基于共享词表锚点的线性投影对齐、post-sigmoid 流隔离与稀疏门控；附带 llama.cpp C++ 补丁、适配器训练脚本与实验验证数据。核心包零外部依赖（Python 3.10+ 标准库），训练适配器需安装可选 extras；运行 sidecar 需对 llama.cpp 打补丁并构建。模型检查点需从 Hugging Face 下载（供体 Engram 表 208.9 GB）。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ NemoSand 提供将预训练的 Engram 条件记忆查找表从捐赠模型嫁接
 
 ## 能力要点
 
-- 零拷贝跨分词器因果 UTF-8 后缀桥接（CPU 侧 N-gram 查表）
-- llama.cpp 只读 mmap sidecar 运行时，附 C++ 补丁与预训练适配器
-- 核心包仅用 Python 3.10+ 标准库，零外部依赖
-- 附 SHUFFLED_HASH 阴性对照与经验验证数据集
+- 零拷贝移植：不修改 GGUF 文件，sidecar 仅占 153 MiB VRAM
+- 跨分词器/跨架构：24 头因果 UTF-8 后缀桥接与 80,349 共享词表锚点对齐
+- llama.cpp sidecar 运行时补丁，OpenAI 兼容服务器
+- 附带 shuffled 对照与经验验证数据集（results/）
 
 ## 适用场景
 
-- 为本地 GGUF 模型挂载另一个模型的条件记忆表
-- 研究跨分词器、跨架构的模型能力嫁接
-- 复现捆绑的量化差距闭合与事实检索评测
+- 在不微调冻结骨干模型的情况下移植条件记忆
+- 在量化（IQ2_XS/MXFP4）骨干上弥补事实容量损失
+- 在本地 llama.cpp 部署中接入外部 Engram 查找表
 
 ## 场景标签
 
-`模型评测` `推理引擎` · 领域:评测与运维
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L8: **Zero-copy cross-tokenizer, cross-architecture Conditional Memory (`Engram`) grafting onto frozen LLMs.**
-> L20: - **`llama.cpp` Sidecar Runtime (`b13522`)**: Read-only `mmap` + batched `MADV_WILLNEED` NVMe readahead (`11.0×` co
+> L20: - **`llama.cpp` Sidecar Runtime (`b13522`)**: Read-only `mmap` + batched `MADV_WILLNEED` NVMe readahead (Wave-1 `wa
 > L23: > **Scope Note**: This repository provides the portable Python package/CLI (`nemosand` / `engram-graft`), adapter t
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "RNA4219/NemoSand 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 86 --> 218
-    line [97, 125, 207]
+    title "RNA4219/NemoSand 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 82 --> 267
+    line [97, 125, 207, 252]
 ```
 
-2026-12-21 97 → 2026-12-24 207（+110）
+2026-12-21 97 → 2026-12-25 252（+155）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b9eac5557faf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6c16d6b0803a` · [字段定义](../../DATASET.md)*

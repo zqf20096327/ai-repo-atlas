@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hwdsl2/scribecrate-live 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 38 --> 42
-    line [39, 41, 41]
+    title "hwdsl2/scribecrate-live 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-25 39 → 2026-12-24 41（+2）
+2026-11-26 41 → 2026-12-25 41（+0）
 
 
 ---

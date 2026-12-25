@@ -45,13 +45,13 @@ Rust 编写的单二进制 CI 工具，通过 baseline.toml 配置强制团队�
 
 ```mermaid
 xychart-beta
-    title "stewartjarod/baseline 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "stewartjarod/baseline 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-25 10 → 2026-12-24 11（+1）
+2026-11-26 11 → 2026-12-25 11（+0）
 
 
 ---

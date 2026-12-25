@@ -46,12 +46,12 @@ MacPaw 官方发布的 TypeScript SDK，定位为 Vercel AI SDK 的扩展层，�
 ```mermaid
 xychart-beta
     title "MacPaw/ai-sdk-typescript 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 57 --> 59
     line [58, 58]
 ```
 
-2026-11-25 58 → 2026-12-24 58（+0）
+2026-11-26 58 → 2026-12-25 58（+0）
 
 
 ---

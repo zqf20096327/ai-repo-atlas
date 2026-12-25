@@ -44,13 +44,13 @@ BarunLM-35M 是一个 35,072,768 参数的基座语言模型，在 5.7B token �
 
 ```mermaid
 xychart-beta
-    title "harrrshall/barunlm-35m 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 74 --> 77
-    line [75, 76, 76]
+    title "harrrshall/barunlm-35m 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 75 --> 77
+    line [76, 76]
 ```
 
-2026-11-25 75 → 2026-12-24 76（+1）
+2026-11-26 76 → 2026-12-25 76（+0）
 
 
 ---

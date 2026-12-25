@@ -42,6 +42,18 @@
 > L9: running and supervising AI coding agents (Claude Code, Codex and others), with
 > L46: - **Your own agents and logins.** Add any agent that speaks the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shoaldev/coris 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-24 5 → 2026-12-25 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6c37be829fee` · [字段定义](../../DATASET.md)*

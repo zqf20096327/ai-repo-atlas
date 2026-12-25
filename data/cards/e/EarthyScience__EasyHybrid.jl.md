@@ -45,12 +45,12 @@ EasyHybrid.jl 是一个 Julia 语言的混合建模框架，将神经网络与�
 ```mermaid
 xychart-beta
     title "EarthyScience/EasyHybrid.jl 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-25 29 → 2026-12-24 29（+0）
+2026-11-26 29 → 2026-12-25 29（+0）
 
 
 ---

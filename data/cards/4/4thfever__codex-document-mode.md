@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "4thfever/codex-document-mode 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "4thfever/codex-document-mode 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 127 --> 130
-    line [129, 128]
+    line [129, 128, 128]
 ```
 
-2026-11-25 129 → 2026-12-24 128（-1）
+2026-11-26 129 → 2026-12-25 128（-1）
 
 
 ---

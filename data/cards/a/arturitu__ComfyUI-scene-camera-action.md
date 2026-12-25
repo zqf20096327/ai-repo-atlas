@@ -45,13 +45,13 @@ ComfyUI 自定义节点套件，把 AI 视频生成前的预演做成可玩的 3
 
 ```mermaid
 xychart-beta
-    title "arturitu/ComfyUI-scene-camera-action 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-15", "2026-12-24"]
-    y-axis "stars" 53 --> 57
-    line [54, 55, 56, 56]
+    title "arturitu/ComfyUI-scene-camera-action 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
+    y-axis "stars" 54 --> 57
+    line [55, 56, 56]
 ```
 
-2026-11-25 54 → 2026-12-24 56（+2）
+2026-11-26 55 → 2026-12-25 56（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "shuishuipingan/workbuddy-qoder-trae-hub 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    title "shuishuipingan/workbuddy-qoder-trae-hub 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-24", "2026-12-25"]
     y-axis "stars" 19 --> 23
-    line [20, 21, 22]
+    line [20, 21, 22, 22]
 ```
 
-2026-11-25 20 → 2026-12-24 22（+2）
+2026-11-26 20 → 2026-12-25 22（+2）
 
 
 ---

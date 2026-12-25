@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide 星数(近 10 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "lashbrookauda-design/coregold-usdt-vcc-fortune-brainstorm-ai-2026-agentic-shopping-ecommerce-guide 星数(近 11 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 18 --> 99
-    line [24, 40, 61, 69, 75, 74, 77, 85, 91, 93]
+    line [24, 40, 61, 69, 75, 74, 77, 85, 91, 93, 93]
 ```
 
-2026-12-10 24 → 2026-12-24 93（+69）
+2026-12-10 24 → 2026-12-25 93（+69）
 
 
 ---

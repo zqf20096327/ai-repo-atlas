@@ -45,12 +45,12 @@ Wish 是一个以单个 Rust 二进制运行的 AI agent harness，内嵌存储�
 ```mermaid
 xychart-beta
     title "WindustH/wish-app 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-24"]
+    x-axis ["2026-12-14", "2026-12-25"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-14 18 → 2026-12-24 18（+0）
+2026-12-14 18 → 2026-12-25 18（+0）
 
 
 ---

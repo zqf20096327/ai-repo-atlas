@@ -2,9 +2,9 @@
 
 ⭐ 81 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
 
-**指导 agent 搭建并维护本地 LLM 基础设施的工具包**
+**本地 LLM 基础设施工具包：检查硬件、选型部署与基准**
 
-一个以 agent 引导为方式的工具包，覆盖从硬件探测、模型与推理引擎对比、客户端接入验证到基准测试和更新维护的本地 LLM 部署流程。核心是 Python CLI（python3 -B -m lab 系列），提供 simulate 模式可在无 GPU 下生成模拟推荐报告；也支持让 Codex CLI、Claude Code、OpenCode 等 agent 读取仓库提示词自动完成安装。基准测试提供 Quick/Standard/Comprehensive 分级模式，大模式需预留 GPU。
+一个 agent 引导的工具包，帮助用户在自有硬件上搭建、部署、基准测试和维护本地语言模型推理环境。流程覆盖硬件发现、模型与推理引擎比较、客户端连接验证与更新恢复；可由 Codex CLI、Claude Code、OpenCode 等 agent 按提示词代为执行，也提供手动命令路径。基准模式（Quick/Standard/Comprehensive）需保留 GPU，部分命令可在无 GPU 下以模拟配置运行。参考部署为 Linux x86-64 + NVIDIA Blackwell 系统。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 硬件探测与模型/引擎匹配的离线模拟推荐（low-vram、cpu-only 等示例 profile）
-- lab.choose、lab.rehearse、lab.update 等子命令覆盖选型、演练、更新回滚
-- 分级基准测试（Quick/Standard/Comprehensive）生成私有 Markdown/HTML 报告
-- 探测与规划本地运行，不向 provider 发送数据
+- 硬件发现与模型/引擎比较，支持自备配置文件
+- agent 引导与手动命令双路径安装、迁移与回滚
+- 三种基准模式生成私有报告，含 Markdown/HTML 图表
+- tool planner 基于工作负载与隐私需求建议工具组合
 
 ## 适用场景
 
-- 在自有硬件上选型并部署本地聊天/编程模型
-- 让编码 agent 按提示词自动完成本地 AI 环境搭建
-- 对本地部署的模型配置做基准对比并留存报告
-- 管理已有本地安装的更新与回滚
+- 在自有电脑上选型并部署可运行的本地模型
+- 对已运行的本地模型做基准对比并查看报告
+- 通过 coding agent 半自动完成安装、更新与恢复
+- 无 GPU 时先模拟评估哪些配置适合本机
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `推理引擎` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L3: **Run a local language model for chat or coding on the hardware you have.**
 > L5: Local LLM Lab helps you check hardware, compare models and inference engines,
-> L22: ## Start with your own agent
-> L24: Use Codex CLI, Claude Code, OpenCode or a local agent that can inspect and
+> L74: Use the engine and model comparison to explore
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "youpi0214/local-llm-lab 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 37 --> 61
-    line [39, 59]
+    title "youpi0214/local-llm-lab 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 85
+    line [39, 59, 81]
 ```
 
-2026-12-23 39 → 2026-12-24 59（+20）
+2026-12-23 39 → 2026-12-25 81（+42）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9f074042785f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7cb98d71d4fd` · [字段定义](../../DATASET.md)*

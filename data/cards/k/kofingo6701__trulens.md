@@ -40,6 +40,18 @@
 > L19: An ML engineer at a small applied research group, three years into building retrieval and chat assistants in Python
 > L31: I begin with a tiny script that wraps only the chain I am debugging, with `TruRecorder` around the app and two or t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kofingo6701/trulens 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 23 --> 199
+    line [37, 185]
+```
+
+2026-12-24 37 → 2026-12-25 185（+148）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `19f4aff37218` · [字段定义](../../DATASET.md)*

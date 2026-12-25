@@ -46,13 +46,13 @@ Daybreak 是一款可与 AI Agent 配合使用的 macOS 浏览器：用户在普
 
 ```mermaid
 xychart-beta
-    title "Constipationpustule/daybreak 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-23", "2026-12-24"]
+    title "Constipationpustule/daybreak 星数(近 4 点)"
+    x-axis ["2026-12-14", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-14 3 → 2026-12-24 5（+2）
+2026-12-14 3 → 2026-12-25 5（+2）
 
 
 ---

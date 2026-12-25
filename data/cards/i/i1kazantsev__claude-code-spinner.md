@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "i1kazantsev/claude-code-spinner 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-24"]
-    y-axis "stars" 320 --> 324
-    line [321, 322, 323, 323]
+    title "i1kazantsev/claude-code-spinner 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    y-axis "stars" 321 --> 324
+    line [322, 323, 323]
 ```
 
-2026-11-25 321 → 2026-12-24 323（+2）
+2026-11-26 322 → 2026-12-25 323（+1）
 
 
 ---

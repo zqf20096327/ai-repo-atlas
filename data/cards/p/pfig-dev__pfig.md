@@ -41,6 +41,18 @@ pfig 用一个小型严格 DSL 分离构建什么（算法）与如何运行（�
 > L122: - **AI agent rules:** Run `pfig install-rules <agent>` in your project to install rules that teach AI coding agent
 > L148: `pfig` originated during work at **Ocado Group plc** and is now personally maintained. **Ocado Group plc** is grat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pfig-dev/pfig 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1facb2967d4f` · [字段定义](../../DATASET.md)*

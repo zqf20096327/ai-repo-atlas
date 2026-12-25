@@ -41,6 +41,18 @@
 > L16: **AI-assisted passive Wi-Fi and BLE attack watcher for Raspberry Pi + Waveshare 1.44" LCD HAT.**
 > L42:  - **Local language model**: SmolLM2-135M (about 105 MB) runs on the Pi through llama.cpp. It reads the radio state
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Amarprojunior125/airwatch 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-24 6 → 2026-12-25 9（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `62248f2764bb` · [字段定义](../../DATASET.md)*

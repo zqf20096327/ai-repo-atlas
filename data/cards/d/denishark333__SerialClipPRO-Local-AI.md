@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/denishark333/SerialClipPRO-Local-AI) · [官网](https://www.serialclip.pro/) · 个人维护
 
-**给主播/播客主：本地 AI 从 VOD 自动选出精彩片段并生成竖版字幕视频**
+**本地 AI 自动把长 VOD 切成竖版字幕短视频，供主播发布**
 
-Windows 桌面应用，读取 Twitch、YouTube、Kick 的 VOD 或本地视频，用转录与本地 LLM 打分挑选精彩时刻，生成 9:16 竖版剪辑，带动画字幕、AI 建议的标题与发布文案。默认用内置 Ollama 本地运行（Gemma 4 12B 或 Llama 3.1 8B），也可切换 Gemini、ChatGPT 账号或任意 OpenAI 兼容端点，此时仅文本出站。提供混合/深度/音频峰值三种 AI 分析模式及无 AI 的手动分段模式；无显卡时可运行但更慢。
+面向主播/内容创作者的 Windows 桌面应用（FastAPI + React），读取 Twitch、YouTube、Kick 的 VOD 或本地视频，用 AI 找出亮点并渲染成 9:16 竖版剪辑，带动画字幕、AI 建议标题与发布文案。默认全部本地运行：选片用 Ollama，转录用 Whisper，渲染支持 NVIDIA/AMD/Intel 或 CPU；也可改用自有 API key（Gemini 等）、ChatGPT 账号或任意 OpenAI 兼容地址。提供播客人脸追踪取景、视频队列、手机浏览器远程操作。需 Windows 10/11 64 位，无显卡时处理明显变慢。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ Windows 桌面应用，读取 Twitch、YouTube、Kick 的 VOD 或本地视频，
 
 ## 能力要点
 
-- 本地 AI 选段：Ollama 默认，转录与渲染默认不出站
-- 三种 AI 分析模式加无 AI 手动分段模式
-- Podcast/Webcam/React 场景的自动人物取景（Studio Mode）
-- 安装器内置 FFmpeg、Ollama、Whisper，无需另装组件
+- 本地选片（Ollama）与本地转录（Whisper），语音文本不出本机
+- 渲染支持 NVENC、AMD/AMF、QuickSync 或 CPU
+- 播客模式按人脸切换特写/分屏，Webcam 框可自动重找
+- My segments 模式无 AI，可跨最多 5 个视频拼接片段
 
 ## 适用场景
 
-- 直播结束后自动从整场 VOD 切出竖版短片
-- 播客多机位画面自动跟随发言人做分屏/特写
-- 手动标记多个视频片段合并为一条剪辑
-- 本地生成字幕、水印与发布文案后自行发布
+- 直播 VOD 太长没时间剪，让 AI 自动出候选竖版剪辑
+- 播客录像按说话人自动分屏/特写转竖版
+- 无外网账号订阅依赖，在本地批量跑剪辑队列
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`语音识别` `图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L18: Serial ClipPRO: local AI finds the best moments of your VODs and turns them into vertical clips with subtitles
+> L22: Long streams and no time to edit? Serial ClipPRO analyzes your VODs and prepares vertical clips while you are away 
 > L53: |**Local AI** (default)|Runs on your PC with Ollama. The speech text does not leave it.|
-> L182: A local app that turns files and VODs from Twitch, YouTube and Kick into vertical clips. React interface, FastAPI 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "denishark333/SerialClipPRO-Local-AI 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 112 --> 116
-    line [113, 115]
+    title "denishark333/SerialClipPRO-Local-AI 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 112 --> 118
+    line [113, 115, 117]
 ```
 
-2026-12-23 113 → 2026-12-24 115（+2）
+2026-12-23 113 → 2026-12-25 117（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3de86c22f482` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `cab5564d82af` · [字段定义](../../DATASET.md)*

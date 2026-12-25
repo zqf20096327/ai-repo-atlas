@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "codewith-aditya/metaphor-bridge 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 5 --> 7
-    line [6, 6]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 4 --> 7
+    line [6, 5]
 ```
 
-2026-11-25 6 → 2026-12-24 6（+0）
+2026-11-26 6 → 2026-12-25 5（-1）
 
 
 ---

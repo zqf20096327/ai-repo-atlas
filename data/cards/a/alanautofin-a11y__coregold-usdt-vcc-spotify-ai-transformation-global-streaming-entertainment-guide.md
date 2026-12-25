@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide 星数(近 8 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "alanautofin-a11y/coregold-usdt-vcc-spotify-ai-transformation-global-streaming-entertainment-guide 星数(近 9 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 20 --> 99
-    line [26, 34, 59, 61, 77, 86, 91, 93]
+    line [26, 34, 59, 61, 77, 86, 91, 93, 93]
 ```
 
-2026-12-13 26 → 2026-12-24 93（+67）
+2026-12-13 26 → 2026-12-25 93（+67）
 
 
 ---

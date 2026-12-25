@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kirollosatef/quadruple-verification 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-23 17 → 2026-12-24 17（+0）
+2026-12-23 17 → 2026-12-25 17（+0）
 
 
 ---

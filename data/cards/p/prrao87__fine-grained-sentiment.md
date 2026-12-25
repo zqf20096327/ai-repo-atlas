@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "prrao87/fine-grained-sentiment 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 170 --> 173
-    line [171, 172, 172]
+    title "prrao87/fine-grained-sentiment 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 171 --> 173
+    line [172, 172]
 ```
 
-2026-11-25 171 → 2026-12-24 172（+1）
+2026-11-26 172 → 2026-12-25 172（+0）
 
 
 ---

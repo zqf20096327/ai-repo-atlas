@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DiegoLopez0208/RpgMakerMVUltimate-MCP 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 31 --> 36
-    line [32, 33, 34, 35, 35]
+    title "DiegoLopez0208/RpgMakerMVUltimate-MCP 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 32 --> 36
+    line [33, 34, 35, 35]
 ```
 
-2026-11-25 32 → 2026-12-24 35（+3）
+2026-11-26 33 → 2026-12-25 35（+2）
 
 
 ---

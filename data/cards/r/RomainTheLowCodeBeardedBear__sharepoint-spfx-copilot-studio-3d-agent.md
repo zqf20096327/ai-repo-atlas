@@ -40,6 +40,18 @@
 > L5: Low Code Bearded Bear Park is a 3D adventure game for new employees that runs inside a SharePoint intranet. You are 
 > L64: - **Copilot Studio** gives the bears their answers, through an agent on the Microsoft Copilot harness. It is option
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RomainTheLowCodeBeardedBear/sharepoint-spfx-copilot-studio-3d-agent 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7ffc342d020e` · [字段定义](../../DATASET.md)*

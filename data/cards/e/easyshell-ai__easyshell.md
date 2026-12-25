@@ -2,9 +2,9 @@
 
 ⭐ 124 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/easyshell-ai/easyshell) · [官网](https://easyshell.ai) · 组织维护 · 中文 README
 
-**自托管 Linux 服务器运维 AI 工作台：诊断、审批、修复**
+**自托管 AI 工作区：Linux 服务器运维的调查、审批与修复**
 
-面向 Linux 服务器运维的自托管 AI 工作台，由 Java Server 与 Go Agent 组成。AI Chat 结合主机实时上下文做故障排查，提出修复建议但需人工审批；支持告警触发的 AI 运维（allow once/always allow 两级授权与复测验证）、可视化 runbook 工作流、多主机终端与文件管理、风险登记、规则引擎、调度巡检与审计。单控制器 2 vCPU/2 GiB 内存基准下管理 100 个容器 Agent。提供一键安装脚本与 Docker 部署。
+面向 Linux 服务器运维的自托管工作区，提供主机与集群管理、规则引擎、AI 风险评估、定时巡检、知识库、可视化 runbook 工作流、脚本库与多主机终端。AI 聊天基于渐进式工具发现接入主机上下文，修复提议需经审批门控，支持 Allow once/Always allow 两级授权并独立复测验证。架构为 Java Server + Go Agent + React Web，数据层用 MySQL 与 Redis，通过 Docker 交付，MIT 许可。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- AI Chat 基于主机实时证据提方案，Plan 模式不授权执行修复
-- AI Operations 支持告警触发与两级授权（allow once/always allow），修复需复测验证
-- 可视化 runbook 画布含 AI 分析与人工审批节点，发布后版本化
-- 风险分级调度、敏感数据过滤与审计追踪等执行控制
+- AI 聊天接入主机上下文，Plan 模式只提提议不授权执行
+- 风险分类、审批门控、主机身份代际围栏与审计追踪
+- 100 容器 Agent 基准：2 vCPU/2 GiB 控制器承载 100 主机在线
+- 可视化 runbook 工作流，发布后版本化且不可变
 
 ## 适用场景
 
-- 排查服务器磁盘、日志等故障并按建议审批执行修复
-- 为重复性巡检构建可复用的运维工作流
-- 多主机批量管理与集群资源监控
-- 运维团队留存审批与操作审计记录
+- 排查多台 Linux 服务器的磁盘/日志/资源问题
+- 告警触发后由 AI 提出修复方案并经人工审批执行
+- 用 runbook 工作流沉淀可复用的运维流程
+- 集中管理多集群主机的终端、文件与任务历史
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  An open-source, self-hosted AI workspace for Linux server operations.
-> L41: **Server and Agent.** The Server checks the execution mode, target scope, permissions and required approvals before
-> L108: Build a reusable runbook on the canvas with scripts, conditions, AI analysis, notifications, and human approval st
+> L89: **Requirements:** Ubuntu 22.04–26.04, Debian 12/13 and derivatives (Linux Mint, Pop!_OS, Kali, Raspbian); RHEL/Rock
+> L126: Build a reusable runbook on the canvas with scripts, conditions, AI analysis, notifications, and human approval st
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "easyshell-ai/easyshell 星数(近 13 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 75 --> 127
-    line [79, 83, 84, 88, 93, 109, 110, 113, 114, 115, 122, 123, 123]
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 75 --> 128
+    line [79, 83, 84, 88, 93, 109, 110, 113, 114, 115, 122, 123, 124]
 ```
 
-2026-12-02 79 → 2026-12-24 123（+44）
+2026-12-02 79 → 2026-12-25 124（+45）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d4c4f5b2162a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7bdffd6ec9d4` · [字段定义](../../DATASET.md)*

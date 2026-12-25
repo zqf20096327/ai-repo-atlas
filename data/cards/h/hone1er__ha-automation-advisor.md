@@ -42,6 +42,18 @@
 > L12: **Bring your own AI.** Use a model at home (Ollama, LM Studio, vLLM, llama.cpp), in the cloud (OpenAI, Anthropic,
 > L19: - Home Assistant 2025.9 or newer. Tested on 2025.9.4 and 2026.10.4.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hone1er/ha-automation-advisor 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `40872ea98998` · [字段定义](../../DATASET.md)*

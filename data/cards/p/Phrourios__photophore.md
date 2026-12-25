@@ -41,6 +41,18 @@
 > L87: - **Sensors** watch one thing each: the network, a host, a decoy, model use, Prometheus or Wazuh. Each one signs it
 > L99: |**An AI assistant**|A read-only MCP server with profiles that limit how much it can see. Setup for the Pi agent is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Phrourios/photophore 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-24 8 → 2026-12-25 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `26ce0b086d7f` · [字段定义](../../DATASET.md)*

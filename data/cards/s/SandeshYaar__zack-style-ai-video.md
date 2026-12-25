@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SandeshYaar/zack-style-ai-video 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "SandeshYaar/zack-style-ai-video 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 28 --> 32
-    line [29, 31]
+    line [29, 31, 31]
 ```
 
-2026-12-23 29 → 2026-12-24 31（+2）
+2026-12-23 29 → 2026-12-25 31（+2）
 
 
 ---

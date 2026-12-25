@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide 星数(近 5 点)"
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 4 --> 40
-    line [7, 17, 23, 37]
+    line [7, 17, 23, 37, 37]
 ```
 
-2026-12-19 7 → 2026-12-24 37（+30）
+2026-12-19 7 → 2026-12-25 37（+30）
 
 
 ---

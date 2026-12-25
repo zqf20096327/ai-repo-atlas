@@ -41,6 +41,18 @@ Google Genkit 是 Google 维护的开源 AI 应用框架，用于构建生成式
 > L19: A staff engineer at a small logistics software shop, on Google Genkit for about eighteen months, builds internal to
 > L31: `genkit init` scaffolds the project, then the engineer picks a plugin, usually the Google AI or OpenAI provider, an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arkady7173/google-genkit 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 188
+    line [45, 175]
+```
+
+2026-12-24 45 → 2026-12-25 175（+130）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d7bed0168404` · [字段定义](../../DATASET.md)*

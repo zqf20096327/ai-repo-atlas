@@ -47,12 +47,12 @@ RIFA Text Series 是一个小型语言模型家族，权重发布在 Hugging Fac
 ```mermaid
 xychart-beta
     title "smshahbaj/RIFA-Text-Series 星数(近 2 点)"
-    x-axis ["2026-11-01", "2026-11-02"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-11-01", "2026-12-25"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
 ```
 
-2026-11-01 8 → 2026-11-02 8（+0）
+2026-11-01 8 → 2026-12-25 10（+2）
 
 
 ---

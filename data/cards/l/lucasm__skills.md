@@ -40,6 +40,18 @@ README 内容为 Aspiral.app：一个新闻标题聚合站点，从多个新闻�
 > L15: Aspiral is a feed of breaking news headlines powered by trusted journalism sources and fact-checking agencies. Aspi
 > L27: - **RSS** — All feeds are backed by RSS technology and redirect to original sources.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lucasm/skills 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-24 15 → 2026-12-25 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `e7179ebd96cb` · [字段定义](../../DATASET.md)*

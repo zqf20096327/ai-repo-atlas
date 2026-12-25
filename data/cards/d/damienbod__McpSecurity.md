@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "damienbod/McpSecurity 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 21 --> 25
-    line [22, 24, 24]
+    title "damienbod/McpSecurity 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-25 22 → 2026-12-24 24（+2）
+2026-11-26 24 → 2026-12-25 24（+0）
 
 
 ---

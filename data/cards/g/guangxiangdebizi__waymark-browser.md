@@ -42,6 +42,18 @@
 > L37: - **Automation first, AI second, people last**: pointer trajectories, human-paced typing, settling, isolated clipbo
 > L83: Most agent browsers send every wait, scroll and retry to the LLM. Waymark puts a **deterministic local automation l
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "guangxiangdebizi/waymark-browser 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `138b1b0ee460` · [字段定义](../../DATASET.md)*

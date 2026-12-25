@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MockingbirdSqueeze/LLM-VRAM-Quant-Calculator 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 18 --> 21
-    line [20, 19, 19]
+    x-axis ["2026-12-14", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 12 --> 21
+    line [20, 19, 13]
 ```
 
-2026-12-14 20 → 2026-12-24 19（-1）
+2026-12-14 20 → 2026-12-25 13（-7）
 
 
 ---

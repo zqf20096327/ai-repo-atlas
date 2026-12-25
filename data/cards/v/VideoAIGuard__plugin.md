@@ -42,6 +42,18 @@
 > L71: - **模型与后端自由**：支持 OpenAI 兼容、Anthropic 兼容、System One 与本地模型（Ollama / LM Studio / vLLM），并可在高级设置页自由配置多个主用/备用共享后端。
 > L126: 插件需要配置大语言模型 API 才能执行视频 AI 文案检测。模型能力会影响检测准确度，建议使用支持长文本理解的模型。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VideoAIGuard/plugin 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 856 --> 858
+    line [857, 857]
+```
+
+2026-12-24 857 → 2026-12-25 857（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `deeb21871b07` · [字段定义](../../DATASET.md)*

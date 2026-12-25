@@ -46,13 +46,13 @@ MIT 许可的 Windows 10/11 本地视频编辑器，Electron + React + WebGL2 �
 
 ```mermaid
 xychart-beta
-    title "makur6371/Vectrail 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 4 --> 8
-    line [5, 7]
+    title "makur6371/Vectrail 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 10
+    line [5, 7, 9]
 ```
 
-2026-12-23 5 → 2026-12-24 7（+2）
+2026-12-23 5 → 2026-12-25 9（+4）
 
 
 ---

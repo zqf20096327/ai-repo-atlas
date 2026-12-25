@@ -45,13 +45,13 @@ Hermes Deck 是面向 Hermes Agent 的桌面管理应用，覆盖 Windows、macO
 
 ```mermaid
 xychart-beta
-    title "Hermes-Deck/hermes-deck 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-12", "2026-12-24"]
+    title "Hermes-Deck/hermes-deck 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-12", "2026-12-24", "2026-12-25"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 50]
+    line [49, 50, 49, 50, 50]
 ```
 
-2026-11-25 49 → 2026-12-24 50（+1）
+2026-11-26 49 → 2026-12-25 50（+1）
 
 
 ---

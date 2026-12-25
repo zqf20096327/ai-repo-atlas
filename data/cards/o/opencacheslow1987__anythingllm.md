@@ -40,6 +40,18 @@
 > L19: A support lead at a twelve-person accounting firm, using Anythingllm for about eighteen months. The firm points it 
 > L59: Anythingllm is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "opencacheslow1987/anythingllm 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 43 --> 188
+    line [55, 176]
+```
+
+2026-12-24 55 → 2026-12-25 176（+121）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `63114b7f3988` · [字段定义](../../DATASET.md)*

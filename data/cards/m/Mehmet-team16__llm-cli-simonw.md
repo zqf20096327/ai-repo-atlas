@@ -41,6 +41,18 @@ Windows 10/11 下的命令行工具，面向在定时任务和 CI 步骤中调�
 > L20: A backend engineer who runs batch summarization and log triage scripts against several LLM providers. Has used Llm 
 > L32: I keep a small `simonw.toml` per repo with the default model, temperature, and a named profile for each provider. T
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Mehmet-team16/llm-cli-simonw 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 201
+    line [49, 188]
+```
+
+2026-12-24 49 → 2026-12-25 188（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a37a88662737` · [字段定义](../../DATASET.md)*

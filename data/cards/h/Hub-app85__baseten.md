@@ -40,6 +40,18 @@
 > L19: A backend engineer at a small applied ML consultancy, the user has run Baseten for about two years. Most weeks invo
 > L59: Baseten is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Hub-app85/baseten 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 198
+    line [43, 184]
+```
+
+2026-12-24 43 → 2026-12-25 184（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d31155f772b9` · [字段定义](../../DATASET.md)*

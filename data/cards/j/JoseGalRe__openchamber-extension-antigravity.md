@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JoseGalRe/openchamber-extension-antigravity 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    title "JoseGalRe/openchamber-extension-antigravity 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 5 --> 8
-    line [6, 7]
+    line [6, 7, 7]
 ```
 
-2026-12-21 6 → 2026-12-24 7（+1）
+2026-12-21 6 → 2026-12-25 7（+1）
 
 
 ---

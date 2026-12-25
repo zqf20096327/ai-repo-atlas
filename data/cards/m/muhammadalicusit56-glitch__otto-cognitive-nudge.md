@@ -46,12 +46,12 @@ EchoPact 监听用户经授权的通讯消息（邮件、聊天、任务板）�
 ```mermaid
 xychart-beta
     title "muhammadalicusit56-glitch/otto-cognitive-nudge 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 141 --> 143
-    line [142, 142]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 141 --> 144
+    line [142, 143]
 ```
 
-2026-11-25 142 → 2026-12-24 142（+0）
+2026-11-26 142 → 2026-12-25 143（+1）
 
 
 ---

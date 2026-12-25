@@ -42,6 +42,18 @@
 > L12: > manusia, audit, bukti, dan orkestrasi. Ia **tidak memuat kode eksploitasi**.
 > L124: **Planner model nyata, tunduk gate.** `artex_id.llm.GuardedLLMPlanner`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "akademikecerdasanbuatan/ARTEX-INDONESIA 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 26
+    line [10, 25]
+```
+
+2026-12-24 10 → 2026-12-25 25（+15）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4eaf8c9d3564` · [字段定义](../../DATASET.md)*

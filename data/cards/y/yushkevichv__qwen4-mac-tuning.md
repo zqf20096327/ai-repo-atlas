@@ -40,6 +40,18 @@
 > L7: A practical guide to running `Qwen4-35B-A3B` locally on Apple Silicon (`MacBook Pro M5 Pro, 48 GB`): which build to 
 > L24: *¹ `ISTA IQ3_XXS` (`14.5 GB`) was paired with the same cached `10.7 GB` PLE table used by the other builds for equa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yushkevichv/qwen4-mac-tuning 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-24 7 → 2026-12-25 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `286ad8411b29` · [字段定义](../../DATASET.md)*

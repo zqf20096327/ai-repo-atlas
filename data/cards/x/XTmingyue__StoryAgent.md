@@ -40,6 +40,18 @@ Python CLI 工具，将长篇网文 TXT 拆解为结构化产物：逐章章纲�
 > L12: StoryAgent 面向网文拆书场景：先逐章提取章纲、节奏、故事线和亮点，再从已完成的章节拆解中滚动归纳故事片段、整体大纲与叙事循环。拆解结果可用于研究节奏、复盘爽点设计，或作为后续新小说构思的参考资料。
 > L51: - 支持 OpenAI 兼容接口的 LLM 服务，例如 DeepSeek、智谱 GLM、Kimi 等
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XTmingyue/StoryAgent 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e008463c7a53` · [字段定义](../../DATASET.md)*

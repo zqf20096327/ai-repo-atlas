@@ -40,6 +40,18 @@ Ragas 是一个开源的 LLM 应用评估框架，围绕 EvaluationDataset 对�
 > L26: Most mornings start with `ragas evaluate` on the last night's regression run. The engineer pulls the per metric bre
 > L60: Ragas is an open source evaluation framework maintained by its project team. Metric names and results formats may c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Johngoel2000/ragas 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 30 --> 191
+    line [43, 178]
+```
+
+2026-12-24 43 → 2026-12-25 178（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c21f34534e34` · [字段定义](../../DATASET.md)*

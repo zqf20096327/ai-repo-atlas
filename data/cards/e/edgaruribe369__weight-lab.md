@@ -41,6 +41,18 @@
 > L3: **What can you do with the numbers inside a language model, without a data center?** Tools, small theorems and hones
 > L93: Edgar Uribe, independent researcher. **Nothing here has been peer reviewed yet.** Corrections are welcome, and they
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "edgaruribe369/weight-lab 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-24 4 → 2026-12-25 5（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5feea5bdffba` · [字段定义](../../DATASET.md)*

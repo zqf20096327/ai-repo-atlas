@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "geraldtrure-create/coregold-usdt-vcc-tsinghua-future-city-forum-ai-digital-twins-compute-guide 星数(近 10 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 100
-    line [16, 40, 48, 72, 74, 79, 86, 91, 93]
+    line [16, 40, 48, 72, 74, 79, 86, 91, 93, 93]
 ```
 
-2026-12-12 16 → 2026-12-24 93（+77）
+2026-12-12 16 → 2026-12-25 93（+77）
 
 
 ---

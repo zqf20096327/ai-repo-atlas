@@ -45,13 +45,13 @@ Live Tennis API 的 MCP 服务器，向 Claude、Cursor、Zed、Codex 等 MCP �
 
 ```mermaid
 xychart-beta
-    title "livetennisapi/livetennisapi-mcp 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-07", "2026-12-14", "2026-12-24"]
+    title "livetennisapi/livetennisapi-mcp 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-14", "2026-12-25"]
     y-axis "stars" 124 --> 127
-    line [126, 125, 126, 125, 125]
+    line [125, 126, 125, 125]
 ```
 
-2026-11-25 126 → 2026-12-24 125（-1）
+2026-11-26 125 → 2026-12-25 125（+0）
 
 
 ---

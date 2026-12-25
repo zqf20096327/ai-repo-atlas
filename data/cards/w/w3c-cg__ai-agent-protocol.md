@@ -43,13 +43,13 @@ W3C AI Agent Protocol Community Group 的工作仓库，托管两份核心文档
 
 ```mermaid
 xychart-beta
-    title "w3c-cg/ai-agent-protocol 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 76 --> 81
-    line [77, 78, 79, 80, 80]
+    title "w3c-cg/ai-agent-protocol 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 77 --> 81
+    line [78, 79, 80, 80]
 ```
 
-2026-11-25 77 → 2026-12-24 80（+3）
+2026-11-26 78 → 2026-12-25 80（+2）
 
 
 ---

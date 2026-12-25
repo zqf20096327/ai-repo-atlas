@@ -45,12 +45,12 @@ Kivotos 是 DeepSeek Harness（dsh）的开源第三方插件：在任意一台�
 ```mermaid
 xychart-beta
     title "dsh-labs/kivotos 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-25 10 → 2026-12-24 10（+0）
+2026-11-26 10 → 2026-12-25 10（+0）
 
 
 ---

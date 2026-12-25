@@ -39,6 +39,18 @@
 > L2: #### All 151 classes of pokemon Generation 1 classification with torch-vision model.
 > L38: I used resnet18 model from `torchvision.models` for training on KAGGLE.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vovod/pytorch-who-is-that-pokemon 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-24 15 → 2026-12-25 15（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1b581d193021` · [字段定义](../../DATASET.md)*

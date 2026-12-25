@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-24"]
-    y-axis "stars" 80 --> 86
-    line [81, 82, 84, 85, 84, 85, 85]
+    title "Rayyan9477/AutoApply-AI-Agentic-Browser-Automation-for-Job-Search 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-25"]
+    y-axis "stars" 81 --> 86
+    line [82, 84, 85, 84, 85, 85]
 ```
 
-2026-11-25 81 → 2026-12-24 85（+4）
+2026-11-26 82 → 2026-12-25 85（+3）
 
 
 ---

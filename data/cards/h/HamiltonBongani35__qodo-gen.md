@@ -40,6 +40,18 @@
 > L9:  🖱️ Windows 10/11 Setup Guide
 > L59: Qodo Gen is a trademark of Qodo. Feature availability, pricing, and behaviour may change between releases and IDE v
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HamiltonBongani35/qodo-gen 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 194
+    line [50, 181]
+```
+
+2026-12-24 50 → 2026-12-25 181（+131）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2762088cc19a` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L41: - **Your models.** Connect local **Ollama**, OpenAI-compatible APIs, or opt-in local CLI providers (`codex`, `claud
 > L46: - **Infrastructure you control.** Isolated Docker execution (`2 vCPU`, egress blocked during validation) and privat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "usewrenly/wrenly 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 21
+    line [15, 20]
+```
+
+2026-12-24 15 → 2026-12-25 20（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e7f2b196ffa4` · [字段定义](../../DATASET.md)*

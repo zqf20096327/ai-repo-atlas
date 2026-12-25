@@ -2,9 +2,9 @@
 
 ⭐ 525 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/peterdsharpe/NeuralFoil) · 个人维护
 
-**给飞机设计者的翼型气动快速分析工具，机器学习替代 XFoil**
+**机翼翼型气动分析的快速 Python 工具：纯 NumPy 推理直接输出气动系数**
 
-基于物理信息机器学习与解析模型混合的翼型气动分析库，核心网络在近 800 万次 XFoil 运行数据上训练，以纯 Python+NumPy 运行（训练用 PyTorch）。提供 8 个不同规模模型（xxsmall~xxxlarge），输出升力/阻力/力矩系数、转捩位置、边界层信息，并附带 analysis_confidence 不确定度输出；单次分析约 1.2-6.1 毫秒，向量化批处理。支持全攻角、任意雷诺数、控制面偏转；跨声速/超声速与失速后特性需配合 AeroSandbox 使用。
+NeuralFoil 是翼型气动特性快速分析工具，混合物理约束机器学习与分析模型，核心网络在合成 XFoil 数据集上训练、运行时以纯 NumPy 执行。提供 5 个规模递增的模型，返回升/阻/力矩系数、转捩位置及自评估的 analysis_confidence 不确定度输出，支持亚声速压缩性与向量化批量计算，保证返回结果（无不收敛）。MIT 许可，pip 安装，运行需 Python 3.11+；±40° 攻角、Mach 0.7、Re 10³–10⁸ 之外的预测可能偏差极大。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 8 个模型规模可选，精度与计算成本可权衡
-- 输出 analysis_confidence 自评可信度，可用于鲁棒设计优化
-- 近 800 万次 XFoil 运行训练，嵌入物理不变量
-- 纯 Python+NumPy 运行，依赖极少，用户可见代码 <500 行
+- 5 个模型规模（xsmall–xlarge）在精度与计算成本间取舍，默认 large
+- 输出 analysis_confidence 自评估不确定度，可作优化约束
+- 向量化批量分析与 C∞ 连续性，支持梯度优化流程
+- 纯 Python+NumPy 运行时，用户面代码 <500 行
 
 ## 适用场景
 
-- 翼型设计与气动优化中快速替代 XFoil 求升阻力
-- 梯度优化中用 C∞ 连续输出与不确定度约束做鲁棒设计
-- 批量多点气动分析（10 万次运行约秒级）
-- 风机叶片/螺旋桨根部大攻角工况分析（配合 AeroSandbox）
+- 翼型设计的快速气动极线分析
+- 基于梯度的气动外形优化（提供平滑可微预测）
+- 批量评估大量翼型方案的气动性能
 
 ## 场景标签
 
- · 领域:航空航天/气动工程
+ · 领域:航空航天/工程仿真
 
 ## 证据(README 行号)
 
 > L10: **NeuralFoil** is a tool for rapid aerodynamics analysis of airfoils, similar to XFoil. NeuralFoil is a hybrid of p
-> L12: NeuralFoil is available here as a pure Python+NumPy standalone (trained in PyTorch, runtime-executed in NumPy), but
+> L12: NeuralFoil is available here as a pure Python+NumPy standalone (trained in PyTorch, runtime-executed in NumPy) and 
+> L19: pip install neuralfoil
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "peterdsharpe/NeuralFoil 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 509 --> 525
-    line [510, 512, 515, 517, 518, 519, 520, 521, 523, 524, 524]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-21", "2026-12-23", "2026-12-25"]
+    y-axis "stars" 509 --> 526
+    line [510, 512, 515, 517, 518, 519, 520, 521, 523, 524, 525]
 ```
 
-2026-11-25 510 → 2026-12-24 524（+14）
+2026-11-26 510 → 2026-12-25 525（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `b00ebf8896dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `92f4c61de7bb` · [字段定义](../../DATASET.md)*

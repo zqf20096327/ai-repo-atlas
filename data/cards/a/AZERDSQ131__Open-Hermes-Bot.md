@@ -45,13 +45,13 @@ Electron 桌面应用，为运行在用户自己机器或服务器上的 Hermes 
 
 ```mermaid
 xychart-beta
-    title "AZERDSQ131/Open-Hermes-Bot 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    title "AZERDSQ131/Open-Hermes-Bot 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
 ```
 
-2026-11-25 47 → 2026-12-24 48（+1）
+2026-11-26 48 → 2026-12-25 48（+0）
 
 
 ---

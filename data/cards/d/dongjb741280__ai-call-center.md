@@ -2,9 +2,9 @@
 
 ⭐ 115 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dongjb741280/ai-call-center) · [官网](https://dongjb741280.github.io/ai-call-center/) · 个人维护 · 中文 README
 
-**给企业客服/外呼业务的开源呼叫中心系统**
+**基于 FreeSWITCH 的开源呼叫中心：呼入呼出、ACD、IVR、WebRTC 坐席**
 
-基于 FreeSWITCH、Spring Boot 与 Vue 3 的微服务呼叫中心，模块含管理 API、呼叫控制、IVR 引擎与外呼任务调度，覆盖呼入呼出、ACD 技能组路由、IVR 流程、WebRTC/SIP 坐席、录音上传与统计报表；面向大规模人工呼入呼出场景，也可作为 AI 语音应用的呼叫底座。部署需自行准备 MySQL、Redis、Nacos、RabbitMQ、MinIO 与 FreeSWITCH，仓库未提供一体化 Compose 栈，MySQL 为唯一提供导入脚本的数据库。AI 无人值守能力在姊妹项目 IntelliCall-Pro，当前为规划阶段。
+以 FreeSWITCH 为呼叫引擎、Spring Boot/Spring Cloud 为后端、Vue 3 为前端的多租户呼叫中心系统。功能覆盖人工呼入呼出、转接/保持/静音、ACD 六种分配策略、技能组队列、IVR 流程引擎、外呼任务引擎、实时监控与报表导出，并提供 CRM 集成（记录点击拨号、通话记录同步、录音回放、批量外呼）。AI 部分由独立服务 IntelliCall-Pro 承担：语音识别、LLM 对话与语音合成，管理员发布机器人版本并配置到呼入路由，引擎不可用时回退到人工技能组。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 多租户、多技能组管理，支持多种 ACD 分配策略（最少接听/最长就绪/轮询等）
-- IVR 引擎按节点图执行播放/收号/转接，VDN 支持按星期与时间段选路
-- 坐席支持 SIP、WebRTC、话机多种登录方式，实时状态监控与 Excel 报表导出
-- 与 CRM 集成提供点击外呼、软电话嵌入、批量外呼与录音回放
+- ACD 智能路由（最少接听/最短通话/最长就绪/随机/轮询/自定义六种策略）
+- IVR 流程引擎按节点图执行播放/收号/转接
+- IntelliCall-Pro 独立 AI 服务承担 ASR、LLM 对话与 TTS，支持版本发布与回退技能组
+- CRM 集成：点击拨号、通话记录同步、录音回放、批量外呼与跟进分配
 
 ## 适用场景
 
-- 搭建企业客服呼入中心，按技能组排队与 VIP 优先级分配坐席
-- 执行批量外呼任务并跟踪跟进状态
-- 作为 AI 语音应用的呼叫底座接入 ASR/LLM/TTS 服务
+- 搭建企业客服中心的呼入接听与坐席管理
+- 运行智能外呼任务做批量客户跟进
+- 将 AI 语音机器人接入呼入路由并在必要时转人工
+- 在 CRM 中直接发起通话并管理通话记录与录音
 
 ## 场景标签
 
- · 领域:通信/呼叫中心
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: 基于 FreeSWITCH、Spring Boot 和 Vue 3 的开源呼叫中心系统，支持多租户、人工呼入呼出、智能外呼任务、ACD 技能组路由、IVR、WebRTC 坐席与录音管理，适用于企业客服和外呼业务，也可作为 AI 语音
-> L23: > This project is primarily intended for large-scale human inbound and outbound calling scenarios, or as the founda
-> L181: IntelliCall-Pro will run as an independent AI service. Operators will configure models, voices, prompts, greetings
+> L24: - IntelliCall-Pro runs as a separate service for speech recognition, LLM conversations, and speech synthesis. Admin
+> L124: - **Route types** (`cc_vdn_config.route_type`): skill group / playback / IVR / agent / outbound / AI bot (6)
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dongjb741280/ai-call-center 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-24"]
+    title "dongjb741280/ai-call-center 星数(近 7 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 111 --> 116
-    line [113, 114, 115, 112, 114, 115]
+    line [113, 114, 115, 112, 114, 115, 115]
 ```
 
-2026-11-25 113 → 2026-12-24 115（+2）
+2026-11-26 113 → 2026-12-25 115（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `01b4f77bbf0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6716bd0f3044` · [字段定义](../../DATASET.md)*

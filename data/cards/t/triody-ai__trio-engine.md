@@ -45,13 +45,13 @@ Trio Engine 以单一定时调度器和每 GPU 单一内存池运行 live model 
 
 ```mermaid
 xychart-beta
-    title "triody-ai/trio-engine 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 25 --> 35
-    line [26, 34]
+    title "triody-ai/trio-engine 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 25 --> 43
+    line [26, 34, 42]
 ```
 
-2026-12-23 26 → 2026-12-24 34（+8）
+2026-12-23 26 → 2026-12-25 42（+16）
 
 
 ---

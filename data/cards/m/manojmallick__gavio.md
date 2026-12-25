@@ -45,13 +45,13 @@ Gavio 位于应用与 LLM 提供商之间，请求经 pre/post 拦截器链处�
 
 ```mermaid
 xychart-beta
-    title "manojmallick/gavio 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    title "manojmallick/gavio 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 13
-    line [10, 12]
+    line [10, 12, 12]
 ```
 
-2026-12-21 10 → 2026-12-24 12（+2）
+2026-12-21 10 → 2026-12-25 12（+2）
 
 
 ---

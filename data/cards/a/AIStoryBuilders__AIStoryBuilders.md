@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AIStoryBuilders/AIStoryBuilders 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 72 --> 74
     line [73, 73]
 ```
 
-2026-11-25 73 → 2026-12-24 73（+0）
+2026-11-26 73 → 2026-12-25 73（+0）
 
 
 ---

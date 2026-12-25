@@ -46,12 +46,12 @@ nexus 是一个跨 macOS、Linux、Windows 的统一窗口客户端，通过全�
 ```mermaid
 xychart-beta
     title "robotgamedevelopers/nexus 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-24 3（+0）
+2026-12-21 3 → 2026-12-25 3（+0）
 
 
 ---

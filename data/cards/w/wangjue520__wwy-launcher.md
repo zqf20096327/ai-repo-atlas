@@ -46,13 +46,13 @@ Windows 桌面启动器，管理 ComfyUI 与 Forge WebUI（Neo/Classic）两种�
 
 ```mermaid
 xychart-beta
-    title "wangjue520/wwy-launcher 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 112 --> 115
-    line [113, 114]
+    title "wangjue520/wwy-launcher 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 112 --> 117
+    line [113, 114, 116]
 ```
 
-2026-12-23 113 → 2026-12-24 114（+1）
+2026-12-23 113 → 2026-12-25 116（+3）
 
 
 ---

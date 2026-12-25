@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "namin/llm-verified-with-monte-carlo-tree-search 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 296 --> 298
     line [297, 297]
 ```
 
-2026-11-25 297 → 2026-12-24 297（+0）
+2026-11-26 297 → 2026-12-25 297（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alvasafin-art/ComfyUI-AVS-Pixel-Perfect 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
+    title "alvasafin-art/ComfyUI-AVS-Pixel-Perfect 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 15
-    line [3, 10, 13, 14]
+    line [3, 10, 13, 14, 14]
 ```
 
-2026-12-20 3 → 2026-12-24 14（+11）
+2026-12-20 3 → 2026-12-25 14（+11）
 
 
 ---

@@ -41,6 +41,18 @@ habi 是一个终端 TUI 工具，把用户已安装并登录的编码 agent CLI
 > L9: and the login. habi owns the threads, the approvals, the background service and the screen. It never
 > L10: calls a model API itself.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joshuagemvicente/habi 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e7c08d9a32de` · [字段定义](../../DATASET.md)*

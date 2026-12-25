@@ -45,13 +45,13 @@ GoodWatch 是一个影视发现与追踪的 Web 应用：将 IMDb、Rotten Tomat
 
 ```mermaid
 xychart-beta
-    title "alp82/goodwatch-monorepo 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
+    title "alp82/goodwatch-monorepo 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-24", "2026-12-25"]
     y-axis "stars" 49 --> 53
-    line [50, 51, 52]
+    line [50, 51, 52, 52]
 ```
 
-2026-11-25 50 → 2026-12-24 52（+2）
+2026-11-26 50 → 2026-12-25 52（+2）
 
 
 ---

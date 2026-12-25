@@ -2,9 +2,9 @@
 
 ⭐ 119 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/Sets88/sets88_telegram_bot) · 个人维护
 
-**个人 Telegram AI 助手机器人：多模型对话、生图、语音与网页应用生成**
+**个人 Telegram 机器人：接入多家模型提供 AI 助手与生成功能**
 
-自托管的 Telegram 机器人，聚合多家模型服务：OpenAI（GPT-4/5、DALL-E、Whisper、TTS）、Anthropic Claude 系列、Replicate 图像/视频模型，以及经 Ollama 运行的本地模型。功能含函数调用、跨会话记忆、Veo 视频生成、语音转文字、图像分析、17 种 AI 人设和任务调度脚本语言。支持用自然语言生成自包含网页应用，作为 Telegram Mini Apps 在聊天内打开并通过内置 REST API 调用 LLM。需自行部署到服务器，通过 config.json 配置令牌与按用户权限。作者自述代码处于永久概念验证阶段。
+面向个人用户的 Telegram 机器人，提供多模型 AI 助手：支持 OpenAI 与 Anthropic 的对话模型、Ollama 本地模型、Replicate 的图像/视频/音乐生成模型；内置函数调用与联网搜索、跨会话记忆、语音转写与合成、图像分析、17 种 AI 人设与按用户的权限控制。可基于自然语言生成自包含 HTML/JS/CSS 应用并作为 Telegram Mini App 在聊天中打开和分享。部署需在服务器上克隆仓库、在 config.json 中配置 Telegram token、用户白名单与各模型 API key，通过 run.sh 启动。
 
 ## 筛选速览
 
@@ -16,44 +16,44 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 聚合 OpenAI/Anthropic/Replicate/Ollama 多家模型服务
-- 自然语言生成网页应用并以 Telegram Mini Apps 形式运行，提供内置 REST API
-- 跨会话记忆系统与按用户/功能的细粒度权限控制
-- 17 种 AI 人设与元语言任务调度器
+- 支持 OpenAI、Anthropic、Ollama 本地模型与 Replicate 模型
+- 函数调用、联网搜索、跨会话记忆与按用户粒度的权限控制
+- 自然语言生成 Web 应用并以 Telegram Mini App 打开、经 REST API 调用模型
+- 语音转写/合成、图像分析、视频与音乐生成、17 种 AI 人设
 
 ## 适用场景
 
-- 在 Telegram 里用一个机器人访问多种 AI 模型的对话、生图、语音能力
-- 用自然语言生成小工具网页应用并在聊天中直接使用和分享
-- 限定白名单用户访问、按人分配功能权限的私人 AI 助手
+- 在 Telegram 中与多个模型对话并生成图像、视频、语音
+- 用自然语言生成可分享的小型 Web 应用
+- 为个人或小群组搭建带权限控制的私人 AI 助手
+- 通过 Ollama 使用本地开源模型
 
 ## 场景标签
 
-`AI 助手` `图像生成` `语音合成` `语音识别` · 领域:对话与助手
+`AI 助手` `语音识别` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L1: Personal Telegram bot with a comprehensive AI assistant platform:
 > L4: - **OpenAI Models**: GPT-4, GPT-5, O3, O4-mini, DALL-E, Whisper, TTS
-> L5: - **Anthropic Models**: Claude 3/3.5, Claude Haiku/Sonnet/Opus 4.x series
-> L6: - **Local Models via Ollama**: Qwen, Gemma, open-source GPT models
+> L22: The bot can generate and host fully functional web applications directly in Telegram:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Sets88/sets88_telegram_bot 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 117 --> 120
-    line [118, 119, 119]
+    title "Sets88/sets88_telegram_bot 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 118 --> 120
+    line [119, 119]
 ```
 
-2026-11-25 118 → 2026-12-24 119（+1）
+2026-11-26 119 → 2026-12-25 119（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `08413bd89f16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d20f4b4bca4e` · [字段定义](../../DATASET.md)*

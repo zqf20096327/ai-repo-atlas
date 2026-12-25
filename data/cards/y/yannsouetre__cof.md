@@ -46,13 +46,13 @@ COF 是一个开放文件格式规范及配套工具集：.cof 为 ZIP 容器，
 
 ```mermaid
 xychart-beta
-    title "yannsouetre/cof 星数(近 2 点)"
-    x-axis ["2026-11-10", "2026-12-24"]
-    y-axis "stars" 3 --> 11
-    line [4, 10]
+    title "yannsouetre/cof 星数(近 3 点)"
+    x-axis ["2026-11-10", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 12
+    line [4, 10, 11]
 ```
 
-2026-11-10 4 → 2026-12-24 10（+6）
+2026-11-10 4 → 2026-12-25 11（+7）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 276 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**面向开发者与研究者的策展 AI 工具与资源目录**
+**AI 工具与资源精选目录：帮开发者一站检索生态工具**
 
-一个 awesome-list 型开源社区项目，收录按类别（3D、农业、应用构建、艺术、音频与语音、头像、浏览器、商业等）组织的 AI 工具条目，每条附一句话说明与定价标签（#free/#freemium/#paid/#opensource），搜索时可用这些标签过滤。收录对象包括工具、MCP 服务器、提示词、技能与热门仓库；社区通过 Pull Request 与贡献指南协作扩充条目。仓库本身不含可安装运行的产品代码，仅以清单形式提供检索与浏览。
+一个开源社区维护的 AI 工具与资源精选清单（collectiveai.tools）：按类别（3D、农业、应用构建、艺术、语音、头像、浏览器等）分节收录工具条目，每条附一句话描述与 #free/#freemium/#paid/#opensource 定价标签，可通过标签在站内检索过滤。社区通过 Pull Request 与贡献指南协作扩充条目，仓库含许可证、贡献者等元信息。内容为外部工具的链接式索引，本身不提供模型或运行时。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@
 
 ## 能力要点
 
-- 按类别组织的策展 AI 工具清单，附定价标签（#free/#freemium/#paid/#opensource）
-- 搜索时用标签过滤条目
-- 收录工具、MCP 服务器、提示词、技能与热门仓库
-- 社区通过 Pull Request 与贡献指南协作维护
+- 按类别组织的精选 AI 工具清单，含定价标签
+- 支持 #free/#freemium/#paid/#opensource 标签过滤
+- 社区协作维护，接受 PR 补充条目
 
 ## 适用场景
 
-- 按类别和定价筛选可用的 AI 工具
-- 查找特定领域（如音频转写、3D 生成）的 AI 服务
-- 通过 PR 向目录贡献新的 AI 工具条目
+- 按定价或开源属性筛选某领域的 AI 工具
+- 浏览 3D 生成、语音转写等类别的工具生态
+- 向社区贡献新的 AI 工具条目
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `语音识别` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > Explore a curated selection of AI tools and resources.
-> L31: # Table of Contents
-> L35: - 3DFY - Generate high-quality 3D models, automatically, in certain object categories using text-prompts. `#paid`
+> L6: We're thrilled to invite you to this our open-source community dedicated in creating a comprehensive collection of t
+> L33: ## 3D
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "hanishrao/collective-ai-tools 星数(近 8 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 261 --> 276
-    line [262, 263, 265, 266, 267, 270, 272, 275]
+    title "hanishrao/collective-ai-tools 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 261 --> 277
+    line [262, 263, 265, 266, 267, 270, 272, 275, 276]
 ```
 
-2026-11-25 262 → 2026-12-24 275（+13）
+2026-11-26 262 → 2026-12-25 276（+14）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b2c07e21fec1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a458ece0301a` · [字段定义](../../DATASET.md)*

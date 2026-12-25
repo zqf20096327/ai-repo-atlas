@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "piper-tts-apps/piper-app-apple 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 69 --> 73
-    line [70, 71, 72, 72]
+    title "piper-tts-apps/piper-app-apple 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 70 --> 73
+    line [71, 72, 72]
 ```
 
-2026-11-25 70 → 2026-12-24 72（+2）
+2026-11-26 71 → 2026-12-25 72（+1）
 
 
 ---

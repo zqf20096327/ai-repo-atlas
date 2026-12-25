@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "kingabzpro/JobFit-AI 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 17 --> 20
-    line [19, 18, 18]
+    title "kingabzpro/JobFit-AI 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-25 19 → 2026-12-24 18（-1）
+2026-11-26 18 → 2026-12-25 18（+0）
 
 
 ---

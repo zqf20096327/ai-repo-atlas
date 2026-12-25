@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "neurosymbolic-ai/open-medical-reasoning 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 2 --> 12
-    line [3, 9, 11]
+    title "neurosymbolic-ai/open-medical-reasoning 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 16
+    line [3, 9, 11, 15]
 ```
 
-2026-12-18 3 → 2026-12-24 11（+8）
+2026-12-18 3 → 2026-12-25 15（+12）
 
 
 ---

@@ -45,12 +45,12 @@ CodeBoundary 是一个位于源代码与 AI 模型（远程前沿 API 或本地�
 ```mermaid
 xychart-beta
     title "Atrayee-dev/secure-ai-agent-boundary 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 113 --> 115
     line [114, 114]
 ```
 
-2026-11-25 114 → 2026-12-24 114（+0）
+2026-11-26 114 → 2026-12-25 114（+0）
 
 
 ---

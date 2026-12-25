@@ -46,12 +46,12 @@ Flow Nexus 是构建在 MCP（Model Context Protocol）之上的云端 agentic �
 ```mermaid
 xychart-beta
     title "ruvnet/flow-nexus 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 107 --> 109
     line [108, 108]
 ```
 
-2026-11-25 108 → 2026-12-24 108（+0）
+2026-11-26 108 → 2026-12-25 108（+0）
 
 
 ---

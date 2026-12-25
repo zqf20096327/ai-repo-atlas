@@ -45,12 +45,12 @@ OpenSearch Flow Framework 是一个 OpenSearch 插件，面向在 OpenSearch 上
 ```mermaid
 xychart-beta
     title "opensearch-project/flow-framework 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-04", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-25 63 → 2026-12-24 64（+1）
+2026-11-26 63 → 2026-12-25 64（+1）
 
 
 ---

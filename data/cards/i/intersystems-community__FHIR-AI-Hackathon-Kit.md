@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "intersystems-community/FHIR-AI-Hackathon-Kit 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 11 --> 16
-    line [12, 13, 14, 15, 15]
+    title "intersystems-community/FHIR-AI-Hackathon-Kit 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15, 15]
 ```
 
-2026-11-25 12 → 2026-12-24 15（+3）
+2026-11-26 13 → 2026-12-25 15（+2）
 
 
 ---

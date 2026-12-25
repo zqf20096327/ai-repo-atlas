@@ -40,6 +40,18 @@
 > L3: 面向 AI Agent Skill 的本地多 CLI 统一调度器：**一个入口，多个 Agent，统一调度，真实验证。**
 > L21: - **四层轻量架构**：Skill 入口层（`SKILL.md`）→ 任务调度层（`delegate.py` + `core/`）→ Runner 适配层（`runners/`）→ 执行与验证层（`execution/` + `
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aiden-si/siyu-Prism 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-24 8 → 2026-12-25 8（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `47539f53a359` · [字段定义](../../DATASET.md)*

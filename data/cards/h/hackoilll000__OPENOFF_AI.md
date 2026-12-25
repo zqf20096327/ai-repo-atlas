@@ -41,6 +41,18 @@ LocalVault（OPENOFF AI）是离线优先的 Android 应用，直接在设备端
 > L28: Once you download or import a compatible model file, **inference runs entirely on your phone with zero cloud accoun
 > L63: - **Multi-Runtime Architecture:** Bundles `llama.cpp` (`0.5.3`), **ONNX Runtime** (`1.21.0`), and **TensorFlow Lite
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hackoilll000/OPENOFF_AI 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 7
+    line [4, 6]
+```
+
+2026-12-24 4 → 2026-12-25 6（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `247e588a12d7` · [字段定义](../../DATASET.md)*

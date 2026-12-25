@@ -2,9 +2,9 @@
 
 ⭐ 209 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lioisme/hermes-router) · [官网](https://hermesrouter.org) · 个人维护 · 中文 README
 
-**自托管 OpenAI 兼容多供应商 AI 网关（单 Rust 二进制）**
+**自托管 OpenAI 兼容的多供应商 AI 网关（单 Rust 二进制）**
 
-自托管的 AI 网关，将多个上游供应商统一到单个 OpenAI 兼容端点之后，内置计量钱包计费、按用户的 sk-… 密钥、六种路由策略与凭据健康状态管理，并嵌入 Vue 3 Web 控制台。以单个 Rust 二进制交付（Linux 为静态 musl 构建），数据存于捆绑的 SQLite，支持 Linux/Windows/macOS/Android（含 Magisk 模块）。注意 AGPL-3.0-only 许可，且与同名 Hermes Agent 项目无关。
+以一个 Rust 二进制交付的自托管 AI 网关：对外提供统一的 OpenAI 兼容端点，将请求路由到多个上游供应商，并内置计量钱包计费、按用户密钥、路由策略与嵌入式 Web 控制台（Vue 3，多语言）。支持 5 个第一方驱动与可扩展的 17 厂商驱动包，提供请求级故障转移、SOCKS5/vless 出口代理、/metrics 与结构化日志。数据库需先执行一次 migrate 命令创建，服务器运行时不自动迁移。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 单二进制内嵌控制台与 SQLite，四平台八构建目标
-- 5 个第一方驱动 + hermes-driver 扩展包新增 17 个供应商驱动
-- 6 种路由策略与凭据四态健康管理（重启后保留）
-- 钱包计费统一走不可绕过的调用器，含缓存 token 计量
+- 单 Rust 二进制，控制台嵌入式交付，Linux 为静态 musl 构建
+- 统一 OpenAI 兼容入口 + 4 种入口协议适配（OpenAI Chat/Responses、Anthropic Messages、Gemini）
+- 请求级计费事务：余额检查、路由、计量、配额一次性提交
+- ordered/weighted 路由策略与凭证轮换调度、请求内故障转移
 
 ## 适用场景
 
-- 自托管统一管理多个 AI 供应商密钥与配额
-- 给团队/用户分发按用户的 API 密钥并计量计费
-- 多上游模型间做故障转移与按成本路由
-- 在 Android 设备上通过 Magisk 模块运行网关
+- 自托管统一管理多个 LLM 供应商的 API 接入
+- 为团队/用户分发按额度计费的 API 密钥与钱包
+- 在多个上游凭证与模型间配置路由与故障转移
 
 ## 场景标签
 
@@ -38,22 +37,22 @@
 
 ## 证据(README 行号)
 
+> L5: **A self-hosted, OpenAI-compatible multi-provider AI gateway — one Rust binary.**
 > L24: AI providers ship incompatible APIs, quotas and billing models. Hermes Router puts
-> L54: - **5 first-party drivers** — anthropic, custom, deepseek, gemini and openai.
 > L26: per-user keys, routing policies and a web console — while shipping as a **single
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "lioisme/hermes-router 星数(近 13 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 0 --> 188
-    line [11, 18, 20, 22, 29, 33, 96, 97, 101, 110, 118, 121, 172]
+    title "lioisme/hermes-router 星数(近 14 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 0 --> 228
+    line [11, 18, 20, 22, 29, 33, 96, 97, 101, 110, 118, 121, 172, 209]
 ```
 
-2026-12-12 11 → 2026-12-24 172（+161）
+2026-12-12 11 → 2026-12-25 209（+198）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8a48f7f87a43` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a9b641e7ea2d` · [字段定义](../../DATASET.md)*

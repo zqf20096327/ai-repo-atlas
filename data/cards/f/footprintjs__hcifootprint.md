@@ -46,12 +46,12 @@ hcifootprint 是一个 TypeScript 库，用于声明 Web 应用的动作（actio
 ```mermaid
 xychart-beta
     title "footprintjs/hcifootprint 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-25 11 → 2026-12-24 11（+0）
+2026-11-26 11 → 2026-12-25 11（+0）
 
 
 ---

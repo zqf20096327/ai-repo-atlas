@@ -44,12 +44,12 @@ Microsoft 维护的 6 课时 GitHub Copilot 课程：从 GitHub 仓库基础、C
 ```mermaid
 xychart-beta
     title "microsoft/mastering-github-copilot-for-dotnet-csharp-developers 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-22", "2026-12-25"]
     y-axis "stars" 400 --> 403
     line [401, 402, 401, 401]
 ```
 
-2026-11-25 401 → 2026-12-24 401（+0）
+2026-11-26 401 → 2026-12-25 401（+0）
 
 
 ---

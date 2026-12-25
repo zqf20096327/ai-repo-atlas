@@ -41,6 +41,18 @@
 > L87: - **Cross-provider review.** Request formal review for independent findings, cross-examination, and a vote to cross
 > L112: *Built-in support for **nine cloud providers and local Ollama** (strict read-only review seats require CLIs with v
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tongtou-matrix/tongtou-matrix 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `87a143b95dbb` · [字段定义](../../DATASET.md)*

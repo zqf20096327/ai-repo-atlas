@@ -41,6 +41,18 @@
 > L19: A platform engineer at a small analytics consultancy, running Turbopuffer for about two years on Windows 11. Most d
 > L61: Turbopuffer is a trademark of its respective owner. This page is an independent interview-style write-up and is not
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "redstardeploy137/turbopuffer 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 27 --> 188
+    line [40, 175]
+```
+
+2026-12-24 40 → 2026-12-25 175（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `98bfb526be94` · [字段定义](../../DATASET.md)*

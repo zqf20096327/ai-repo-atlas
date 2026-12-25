@@ -44,13 +44,13 @@ Jon “GainSec” Gaines 发布的独立安全研究白皮书公开仓库，研�
 
 ```mermaid
 xychart-beta
-    title "GainSec/anti-crime-ecosystem-research 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-05", "2026-12-24"]
-    y-axis "stars" 251 --> 256
-    line [252, 253, 254, 255, 255]
+    title "GainSec/anti-crime-ecosystem-research 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-25"]
+    y-axis "stars" 252 --> 256
+    line [253, 254, 255, 255]
 ```
 
-2026-11-25 252 → 2026-12-24 255（+3）
+2026-11-26 253 → 2026-12-25 255（+2）
 
 
 ---

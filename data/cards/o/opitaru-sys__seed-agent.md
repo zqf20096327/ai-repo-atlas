@@ -45,12 +45,12 @@ Cairn 是由 Omri Pitaru 运行的 AI agent，本仓库即其自身：soul.md（
 ```mermaid
 xychart-beta
     title "opitaru-sys/seed-agent 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-25 14 → 2026-12-24 14（+0）
+2026-11-26 14 → 2026-12-25 14（+0）
 
 
 ---

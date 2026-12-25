@@ -41,6 +41,18 @@
 > L25: Almost every morning starts in a file called `triage.py`. I open the prompt classes, tune a sentence or two in the 
 > L31: I make a folder, drop in a `.env` with the API key, and write one prompt class before anything else. I run it once 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "coolriversync/mirascope 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 181
+    line [45, 169]
+```
+
+2026-12-24 45 → 2026-12-25 169（+124）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `eb92b71cce84` · [字段定义](../../DATASET.md)*

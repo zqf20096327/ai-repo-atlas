@@ -40,6 +40,18 @@
 > L1: Humanloop - Prompt Versioning and LLM Evaluation Workspace on Windows 10/11
 > L59: Humanloop is a trademark of its respective owner. This page is an independent write-up and is not affiliated with o
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rao271/humanloop 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 44 --> 191
+    line [56, 179]
+```
+
+2026-12-24 56 → 2026-12-25 179（+123）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f3bea0006dd3` · [字段定义](../../DATASET.md)*

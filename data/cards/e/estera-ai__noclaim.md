@@ -41,6 +41,18 @@
 > L43: - Works with any OpenAI-compatible API: OpenAI SDK, OpenRouter, Vercel AI Gateway, Azure, plain `fetch`
 > L61: `complete` is the only integration point: a function that takes a chat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "estera-ai/noclaim 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-24 5 → 2026-12-25 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fc8b5c4866f2` · [字段定义](../../DATASET.md)*

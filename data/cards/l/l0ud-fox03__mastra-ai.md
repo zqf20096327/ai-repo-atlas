@@ -40,6 +40,18 @@ Mastra AI 是一个开源 TypeScript 框架，用于构建 AI agent、编排工�
 > L1: Mastra AI - TypeScript Agent Framework on Windows 10/11
 > L5:  Mastra AI - TypeScript agents, workflow orchestration, RAG pipelines, agent evaluation
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "l0ud-fox03/mastra-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 193
+    line [45, 180]
+```
+
+2026-12-24 45 → 2026-12-25 180（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2723415d7b76` · [字段定义](../../DATASET.md)*

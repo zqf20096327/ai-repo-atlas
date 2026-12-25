@@ -40,6 +40,18 @@ Smol Developer 是一个在 Windows 10/11 本地运行的编码 agent，用于�
 > L1: Smol Developer - Local AI Project Scaffolding Agent for Windows 10/11
 > L25: Most mornings start with a plan: I describe what I want built, Smol Developer writes out the file plan, and I read 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Osen556/smol-developer 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 26 --> 199
+    line [40, 185]
+```
+
+2026-12-24 40 → 2026-12-25 185（+145）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e90de20c430a` · [字段定义](../../DATASET.md)*

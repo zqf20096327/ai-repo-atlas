@@ -45,12 +45,12 @@ Rust 编写的 Model Context Protocol 服务器，连接 Odoo ERP 实例：支�
 ```mermaid
 xychart-beta
     title "rachmataditiya/odoo-rust-mcp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-25 18 → 2026-12-24 19（+1）
+2026-11-26 18 → 2026-12-25 19（+1）
 
 
 ---

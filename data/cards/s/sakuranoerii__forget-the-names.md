@@ -45,13 +45,13 @@ FTN 是一个开源项目：将 65 份隐去姓名的科研画像（源自科学
 
 ```mermaid
 xychart-beta
-    title "sakuranoerii/forget-the-names 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 5 --> 10
-    line [6, 9]
+    title "sakuranoerii/forget-the-names 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 11
+    line [6, 9, 10]
 ```
 
-2026-12-23 6 → 2026-12-24 9（+3）
+2026-12-23 6 → 2026-12-25 10（+4）
 
 
 ---

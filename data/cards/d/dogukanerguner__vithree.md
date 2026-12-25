@@ -42,6 +42,18 @@
 > L50: ## Ask your AI agent for a cartoon
 > L86: The script is plain data, so it can be written by hand, generated, or produced by a language model.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dogukanerguner/vithree 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-24 7 → 2026-12-25 10（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cac93a5e9e03` · [字段定义](../../DATASET.md)*

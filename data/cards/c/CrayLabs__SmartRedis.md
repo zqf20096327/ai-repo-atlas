@@ -45,13 +45,13 @@ SmartRedis 是一组支持 RedisAI 能力的 Redis 客户端库，提供 Python�
 
 ```mermaid
 xychart-beta
-    title "CrayLabs/SmartRedis 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-05", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 58 --> 62
-    line [59, 60, 61, 60, 60]
+    title "CrayLabs/SmartRedis 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 59 --> 62
+    line [60, 61, 60, 60]
 ```
 
-2026-11-25 59 → 2026-12-24 60（+1）
+2026-11-26 60 → 2026-12-25 60（+0）
 
 
 ---

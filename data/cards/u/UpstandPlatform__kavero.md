@@ -46,13 +46,13 @@ Kavero 将产品数据（粘贴、从 MCP 服务器导入或由 AI 生成）转�
 
 ```mermaid
 xychart-beta
-    title "UpstandPlatform/kavero 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 8 --> 11
-    line [9, 10, 10]
+    title "UpstandPlatform/kavero 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
 ```
 
-2026-11-25 9 → 2026-12-24 10（+1）
+2026-11-26 10 → 2026-12-25 10（+0）
 
 
 ---

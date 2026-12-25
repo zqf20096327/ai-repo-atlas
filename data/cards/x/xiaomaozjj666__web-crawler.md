@@ -46,12 +46,12 @@ Scrapling 风格的 Python 爬虫库，核心能力包括：基于 lxml 的自�
 ```mermaid
 xychart-beta
     title "xiaomaozjj666/web-crawler 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-25 12 → 2026-12-24 12（+0）
+2026-11-26 12 → 2026-12-25 12（+0）
 
 
 ---

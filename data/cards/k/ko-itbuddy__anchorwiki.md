@@ -40,6 +40,18 @@
 > L14: - **내 컴퓨터에서 돕니다.** 따로 띄울 서버도, 벡터 DB도, API 키도 없습니다. 지식은 SQL 텍스트 파일로 Git에 저장해 팀이 함께 씁니다.
 > L17: Claude Code, Codex CLI, Antigravity, Gemini CLI에서 평소 말로 물어도 되고, 명령으로 직접 물어도 됩니다. 팀에 이미 지식 베이스가 있고 묻기만 한다면 기존 팀 지식 베
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ko-itbuddy/anchorwiki 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `38134788477b` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "khakhasshi/LLM_QUANT_FACTORY 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 71 --> 73
-    line [72, 72]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 71 --> 74
+    line [72, 73]
 ```
 
-2026-11-25 72 → 2026-12-24 72（+0）
+2026-11-26 72 → 2026-12-25 73（+1）
 
 
 ---

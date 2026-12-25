@@ -45,13 +45,13 @@ Python 库，将 LLM 推理任务编码为 SMT 程序并交由 Z3 求解，输�
 
 ```mermaid
 xychart-beta
-    title "DebarghaG/proofofthought 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 377 --> 381
-    line [378, 379, 380, 380]
+    title "DebarghaG/proofofthought 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 378 --> 381
+    line [379, 380, 380]
 ```
 
-2026-11-25 378 → 2026-12-24 380（+2）
+2026-11-26 379 → 2026-12-25 380（+1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "explosion/spacy-layout 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 913 --> 916
-    line [914, 915, 915]
+    title "explosion/spacy-layout 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 914 --> 916
+    line [915, 915]
 ```
 
-2026-11-25 914 → 2026-12-24 915（+1）
+2026-11-26 915 → 2026-12-25 915（+0）
 
 
 ---

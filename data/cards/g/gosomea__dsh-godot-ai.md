@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的插件包，新增一个 Godot Creator 预设：用�
 
 ```mermaid
 xychart-beta
-    title "gosomea/dsh-godot-ai 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-24"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    title "gosomea/dsh-godot-ai 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    y-axis "stars" 22 --> 25
+    line [23, 24, 24]
 ```
 
-2026-11-25 22 → 2026-12-24 24（+2）
+2026-11-26 23 → 2026-12-25 24（+1）
 
 
 ---

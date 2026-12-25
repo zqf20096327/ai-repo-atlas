@@ -2,9 +2,9 @@
 
 ⭐ 480 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
 
-**用印地/英文语音控制 Windows 和 Mac 桌面的开源助手**
+**开源语音桌面代理：用印地/英语/混语声控 Windows 与 Mac**
 
-基于 Electron 的桌面语音控制应用，支持印地语、英语和 Hinglish 唤醒词 "Hey Jiwa" 后执行打开应用、移动鼠标点击、滚动页面、记笔记、排列窗口、保存截图等桌面操作。模型接入通过 API key 配置，支持本地命令免 key 使用；Mac 上唤醒词识别由 Windows 语音识别在本地完成（README 如此表述）。提供 Windows/macOS 安装包下载，也可从源码构建。作者提示自动执行可能误操作，可用 Esc 停止或开启确认模式。
+基于 Electron 的桌面应用，通过唤醒词 "Hey Jiwa"（Windows 本地语音识别）后以印地语、英语或 Hinglish 语音执行桌面操作：打开应用、滚动点击、输入笔记、排列窗口、截图保存、Gmail 邮件确认发送等。连接 Gemini、OpenRouter、OpenAI、DeepSeek 等 API key 驱动，屏幕与语音仅在会话期间发送给所选服务商；危险操作（删除、发送、支付等）前请求确认，Esc 可随时中止。提供 Windows/macOS 安装包，可源码构建。
 
 ## 筛选速览
 
@@ -13,46 +13,47 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 Hindi/English/Hinglish 三种语言的语音指令
-- 支持浏览、点击、窗口排列、截图、记笔记等桌面操作
-- 模型接入支持 Gemini/OpenRouter/OpenAI/AI-ML API 及免 key 本地命令
-- 提供 Windows 安装包、Mac 构建与源码运行方式
+- 唤醒词 "Hey Jiwa" 由 Windows 本地语音识别，唤醒前音频不出本机
+- 支持印地语、英语、Hinglish 语音控制浏览、点击、排窗、截图等操作
+- API key 经系统安全存储加密留在本机
+- 永久删除/发送/支付等操作前请求确认，Esc 中止任务
 
 ## 适用场景
 
-- 双手占用时用语音打开应用和切换窗口
-- 通过口述指令在浏览器中搜索和滚动页面
-- 语音口述快速记录便签并保存截图
+- 双手不便时用语音完成浏览、点击与窗口操作
+- 口述在 Notepad 里记笔记并保存截图
+- 语音安排 Chrome 与 Notepad 并排布局
+- 语音确认 Gmail 邮件草稿发送
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Control your Windows PC or Mac by voice in **Hindi, English or Hinglish**.
-> L13: Jiwa opens Chrome, scrolls, chooses the right Review button, types and saves a trip note, moves the window left, sa
-> L44: |Connections with the Add API key button|Voice settings with the wake mode and Enable Hey Jiwa button|
+> L28: - **Browse** — “Naye tab mein YouTube kholo.” → “Aadha page neeche scroll karo.”
+> L59: |Gemini|Limited free tier|Google AI Studio|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "AryaBandhu/jiwa 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 0 --> 503
-    line [10, 139, 231, 350, 400, 433, 459]
+    title "AryaBandhu/jiwa 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 0 --> 527
+    line [10, 139, 231, 350, 400, 433, 459, 480]
 ```
 
-2026-12-18 10 → 2026-12-24 459（+449）
+2026-12-18 10 → 2026-12-25 480（+470）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ee1319b23dcb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `636423553315` · [字段定义](../../DATASET.md)*

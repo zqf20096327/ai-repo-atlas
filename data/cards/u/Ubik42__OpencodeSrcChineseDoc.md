@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ubik42/OpencodeSrcChineseDoc 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-24"]
+    title "Ubik42/OpencodeSrcChineseDoc 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-24", "2026-12-25"]
     y-axis "stars" 25 --> 28
-    line [26, 27]
+    line [26, 27, 27]
 ```
 
-2026-12-10 26 → 2026-12-24 27（+1）
+2026-12-10 26 → 2026-12-25 27（+1）
 
 
 ---

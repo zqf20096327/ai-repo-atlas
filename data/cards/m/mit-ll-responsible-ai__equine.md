@@ -44,13 +44,13 @@ MIT 林肯实验室维护的 Python 库，面向有监督标注任务中的深�
 
 ```mermaid
 xychart-beta
-    title "mit-ll-responsible-ai/equine 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "mit-ll-responsible-ai/equine 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-25 20 → 2026-12-24 21（+1）
+2026-11-26 20 → 2026-12-25 21（+1）
 
 
 ---

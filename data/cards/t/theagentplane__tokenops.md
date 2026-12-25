@@ -45,13 +45,13 @@ TokenOps 以 Python 包和 agent 插件形式提供 token 治理能力：为一�
 
 ```mermaid
 xychart-beta
-    title "theagentplane/tokenops 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    title "theagentplane/tokenops 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-24", "2026-12-25"]
     y-axis "stars" 83 --> 87
-    line [84, 85, 86]
+    line [84, 85, 86, 86]
 ```
 
-2026-11-25 84 → 2026-12-24 86（+2）
+2026-11-26 84 → 2026-12-25 86（+2）
 
 
 ---

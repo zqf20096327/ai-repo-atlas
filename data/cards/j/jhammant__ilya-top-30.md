@@ -41,6 +41,18 @@
 > L49: Ask any question about the papers and get AI-powered answers grounded in the actual content. The knowledge base is 
 > L171: |**RAG Engine**|LightRAG (knowledge graph-based retrieval)|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jhammant/ilya-top-30 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
+```
+
+2026-12-24 30 → 2026-12-25 30（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2f7ab61b7232` · [字段定义](../../DATASET.md)*

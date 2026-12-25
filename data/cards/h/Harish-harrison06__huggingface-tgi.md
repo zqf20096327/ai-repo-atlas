@@ -41,6 +41,18 @@
 > L7:  Huggingface Tgi on Windows, reference page banner
 > L59: Huggingface Tgi is a project of Hugging Face, Inc. This page is an independent write-up and is not affiliated with 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Harish-harrison06/huggingface-tgi 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 25 --> 202
+    line [39, 188]
+```
+
+2026-12-24 39 → 2026-12-25 188（+149）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0d2db50dcde2` · [字段定义](../../DATASET.md)*

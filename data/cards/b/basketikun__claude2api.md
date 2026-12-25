@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "basketikun/claude2api 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-24"]
-    y-axis "stars" 217 --> 222
-    line [218, 221]
+    title "basketikun/claude2api 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 217 --> 223
+    line [218, 221, 222]
 ```
 
-2026-12-20 218 → 2026-12-24 221（+3）
+2026-12-20 218 → 2026-12-25 222（+4）
 
 
 ---

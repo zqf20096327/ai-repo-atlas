@@ -41,6 +41,18 @@ Qodo Cover 是一个单元测试生成与覆盖率验证工具：针对代码（
 > L26: Most days I point Qodo Cover at a solution folder in the evening and read its report the next morning. The coverage
 > L36: I watch the coverage report panel update while Qodo Cover generates tests module by module. When a file fails verif
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "reyes973/qodo-cover 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 26 --> 201
+    line [40, 187]
+```
+
+2026-12-24 40 → 2026-12-25 187（+147）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ed7c87693b29` · [字段定义](../../DATASET.md)*

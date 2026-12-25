@@ -40,6 +40,18 @@ Basalt 的独立分支，面向 Windows/Linux 的本地推理引擎，支持 .ba
 > L14: Basalt Ampere Next is an independent fork of Basalt. We work inside the inference engine, from the CUDA kernels tha
 > L49: Point your OpenAI-compatible client at `http://127.0.0.1:19940/v1` and select `local`. The first request loads the 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Nevern1y/Basalt-Ampere-Next 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 7 --> 16
+    line [8, 15]
+```
+
+2026-12-24 8 → 2026-12-25 15（+7）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fef00b49682a` · [字段定义](../../DATASET.md)*

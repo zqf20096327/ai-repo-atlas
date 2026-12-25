@@ -4,7 +4,7 @@
 
 **开源语音输入与语音转文字工具的跨平台策展清单**
 
-按桌面、移动与 CLI 场景收录开源语音转文字/语音输入工具的清单：每条目录记平台、运行模式（本地/混合/云）、识别引擎与一句话摘要，并附近 30 天星标增长榜、Hacker News 讨论索引和相关 ASR 引擎资源。收录范围为开源应用、键盘与 CLI 工具，明确排除闭源产品、会议机器人与独立语音 API。以 Markdown 清单形式维护，接受 PR。
+收录覆盖 Linux、macOS、Windows、Android、iOS 的开源语音转文字与听写工具，按目录表以名称、平台、模式（Local/Hybrid/Cloud）、引擎、摘要五列组织；附 30 天趋势排名、Hacker News 讨论索引、语音识别引擎（Whisper、whisper.cpp、Parakeet、Vosk 等）的相关项目页。范围声明排除闭源产品、会议机器人和独立语音 API，仅收录本地或云端语音识别的听写类应用、键盘与 CLI 工具。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 50 个工具按平台与 Local/Hybrid/Cloud 模式编目
-- 标注每款工具所用的 ASR 引擎（Whisper.cpp、Parakeet、SenseVoice 等）
-- 提供近 30 天星标增长趋势表与 HN 讨论索引
-- 附 Whisper、Vosk、Parakeet 等识别引擎的关联项目小节
+- 50+ 个开源工具按平台、运行模式与引擎分类成表
+- 30 天趋势榜与 Hacker News 讨论索引
+- 相关项目页汇总底层 ASR 引擎与模型
+- 明确的收录范围声明（排除闭源与非听写类工具）
 
 ## 适用场景
 
-- 为自己操作系统挑一款开源离线语音输入工具
-- 对比各工具支持的本地识别引擎与云后端
-- 了解语音输入开源生态的活跃项目与趋势
+- 为自己的操作系统挑选本地离线语音听写工具
+- 比较各工具支持的 ASR 引擎与本地/云端模式
+- 了解语音输入类开源项目的社区热度变化
 
 ## 场景标签
 
@@ -38,21 +38,21 @@
 ## 证据(README 行号)
 
 > L7: A curated list of open-source speech-to-text tools for voice typing and dictation across desktop, mobile, and CLI.
-> L51: |Name|Platforms|Mode|Engine|Summary|
+> L49: `Mode`: `Local` means on-device speech recognition. `Hybrid` means the tool supports both local and cloud or BYO-cl
 > L119: This list focuses on open-source apps, keyboards, and CLI tools for voice typing and dictation across desktop, mob
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "primaprashant/awesome-voice-typing 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-24"]
+    title "primaprashant/awesome-voice-typing 星数(近 13 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-24", "2026-12-25"]
     y-axis "stars" 217 --> 230
-    line [219, 218, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229]
+    line [219, 218, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 229]
 ```
 
-2026-11-25 219 → 2026-12-24 229（+10）
+2026-11-26 219 → 2026-12-25 229（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `68c56396cd3f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ce66776c7221` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L17: ## The user
 > L59: Chroma Db is an open source project maintained by its contributors. Windows is a supported platform for the Python 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bearredlabs/chroma-db 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 198
+    line [47, 185]
+```
+
+2026-12-24 47 → 2026-12-25 185（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `81a4964e75b1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 113 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/imaxisXD/iris) · [官网](https://iris.imabhishek.fyi/) · 个人维护
 
-**Mac/Windows 菜单栏本地离线语法检查与语气改写工具**
+**Mac/Windows 离线本地 AI 语法检查与语气改写工具**
 
-Iris 是一款开源桌面应用，通过系统辅助功能读取当前文本框，用本地运行的模型修正语法、拼写并按 Professional/Friendly/Shorter/Clearer 等语气改写，替换前逐处标注差异，支持撤销与 Quick Fix 快捷键。模型完全本地推理（Mac 用 MLX，Windows 用 GGUF），文本不上传服务器；@提及、链接、代码、用户词表等内容在推理前摘出并回填。提供三档模型按内存选择，模型从 Hugging Face 下载一次后可离线使用。限制：仅支持英文（印地语/Hinglish 先翻译），单次约 1000 词。
+一款运行在本地设备上的桌面工具，用户在任意文本框按快捷键即可对聊天、邮件、笔记中的文本做语法修正或语气改写，通过系统辅助功能读取文本框内容并回填修改结果。基于自训练模型（Mac 用 MLX、Windows 用 GGUF），模型首次使用时从 Hugging Face 下载，之后完全离线运行，文本不上传服务器。提供 Fix、Quick Fix、四种内置语气及自定义语气、不改写词表等功能。限制：仅支持英语（Hindi/Hinglish 会翻译为英语），单次约 1000 词。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Iris 是一款开源桌面应用，通过系统辅助功能读取当前文本框
 
 ## 能力要点
 
-- 全局热键读取任意文本框，标注差异后确认替换或 Quick Fix 直接改写
-- 本地模型推理（Mac MLX / Windows GGUF），无账号、无云端、可离线运行
-- 受保护词表与 @提及、链接、代码等在模型处理前摘出并回填
-- 三档模型（Best quality/Fast/Tiny）按内存选择，可存放在外部驱动器
+- 本地运行模型，无账户、无云端、无跟踪，下载模型后可离线使用
+- 通过系统辅助功能在任意文本框内读取并回填修改，无需插件
+- Fix/Quick Fix 两种模式，内置 Professional/Friendly/Shorter/Clearer 语气，支持自定义语气
+- @mentions、代码、专有名词等在模型处理前被摘出、处理后还原
 
 ## 适用场景
 
-- 在聊天、邮件、笔记输入框里直接修正语法而不离开原应用
-- 不联网环境下处理敏感文本的语法与语气改写
-- 把印地语或 Hinglish 输入转成英文
-- 为不同应用设置不同默认语气和个人风格规则
+- 聊天和邮件输入时实时修正语法并保留个人语气
+- 离线环境下对敏感文本做语法检查
+- 将 Hindi/Hinglish 输入转为英语并对照显示
 
 ## 场景标签
 
@@ -40,19 +39,20 @@ Iris 是一款开源桌面应用，通过系统辅助功能读取当前文本框
 
 > L19: - **Private by design.** The model runs on your computer. Your text is never sent anywhere: no account, no cloud, n
 > L3: **Iris fixes your grammar and changes your tone right where you write: chat, email, notes, your browser.** Press its
+> L22: - **Trained for the job.** Iris's own models learned Fix and the tones from about 10,000 examples.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "imaxisXD/iris 星数(近 10 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 0 --> 119
-    line [3, 34, 47, 65, 69, 75, 87, 96, 103, 109]
+    title "imaxisXD/iris 星数(近 11 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 0 --> 124
+    line [3, 34, 47, 65, 69, 75, 87, 96, 103, 109, 113]
 ```
 
-2026-12-14 3 → 2026-12-24 109（+106）
+2026-12-14 3 → 2026-12-25 113（+110）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b35b94545097` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6a443c0f65d6` · [字段定义](../../DATASET.md)*

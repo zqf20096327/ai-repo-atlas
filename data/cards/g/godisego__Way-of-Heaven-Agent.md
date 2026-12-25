@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "godisego/Way-of-Heaven-Agent 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-25 37 → 2026-12-24 37（+0）
+2026-11-26 37 → 2026-12-25 38（+1）
 
 
 ---

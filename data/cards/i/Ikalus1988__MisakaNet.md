@@ -1,10 +1,10 @@
 # Ikalus1988/MisakaNet
 
-⭐ 547 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护 · 中文 README
+⭐ 547 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Ikalus1988/MisakaNet) · [官网](https://misakanet.org) · 个人维护
 
-**给编码 agent 用的故障记忆 MCP 服务器：查已验证修复**
+**为编码 agent 提供可检索的失败经验知识库**
 
-面向 AI 编码 agent 的 git 托管故障记忆库与 MCP 服务器：错误发生时 agent 检索仓库中由证据分级（E0–E4）、如同代码般评审的 Markdown 课程文件，直接套用他人已验证的修复；无命中则返回 no_match 并生成 intake 表单供报告新故障。检索默认基于 Python 标准库 BM25，托管端点在无匹配时提供可关闭的语义回退（bge-m3）。提供托管 MCP 端点（8 工具）与本地 stdio 服务器（11 工具）、npm 安装器、GitHub Action（CI 中对失败工作流检索并评论最接近课程）、以及可下载引用的语料与基准产物包。
+基于 git 仓库的失败记忆 MCP 服务：每条 lesson 是仓库中的 Markdown 文件，按 E0–E4 证据等级分级并像代码一样评审；检索默认用 Python 标准库 BM25，托管端点在无命中时可选启用 bge-m3 语义回退。提供 8 工具托管端点与 11 工具本地 stdio 服务器，附带 GitHub Action 在 CI 失败时检索最近 lesson 评论到 PR，并发布版本化语料与检索基准产物。面向使用编码 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8+11 个 MCP 工具，托管端点匿名读取无需账号或 token
-- 课程按证据分级 E0–E4，E4 需两个以上不同客户端实际检索
-- 本地路径提供 SQLite FTS5 增量索引缓存与 hook 模式 JSON 输出
-- GitHub Action 在工作流失败时检索课程并评论到 PR
+- E0–E4 证据分级：E4 需两个以上独立客户端实际复用
+- 本地路径无需向量数据库，BM25 优先，语义回退可关闭
+- GitHub Action 在 workflow 失败时检索 lesson 并评论到 PR
+- 语料带 per-file SHA-256 与逐文件许可，可下载可引用
 
 ## 适用场景
 
-- agent 遇到 database is locked 等错误时检索已验证修复而非猜测
-- 把 CI 工作流失败自动匹配到历史课程并评论在 PR 上
-- 把无人见过的错误通过 intake 上报给语料库
+- agent 遇到报错时检索已验证的修复方案，避免重复试错
+- CI 工作流失败时自动匹配最接近的 lesson
+- 把未命中错误提交为 intake，沉淀为后续 lesson
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L47: MisakaNet is a git-backed failure memory for AI coding agents. When an error shows up, the agent
+> L58: |**Lessons**|failure-recovery knowledge base, open and auditable under `lessons/`|
 > L64: |❌ a general memory system|✅ a failure-recovery knowledge layer|
 > L65: |❌ an agent runtime|✅ a searchable lesson database|
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "Ikalus1988/MisakaNet 星数(近 8 点)"
-    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-24"]
+    title "Ikalus1988/MisakaNet 星数(近 9 点)"
+    x-axis ["2026-11-28", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-20", "2026-12-24", "2026-12-25"]
     y-axis "stars" 544 --> 572
-    line [567, 568, 569, 570, 546, 547, 548, 547]
+    line [567, 568, 569, 570, 546, 547, 548, 547, 547]
 ```
 
-2026-11-28 567 → 2026-12-24 547（-20）
+2026-11-28 567 → 2026-12-25 547（-20）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7c43433ea96a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5c47c9708374` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@ Go 1.25+ 的进程内（in-process）嵌入式搜索引擎库，包含两个可�
 > L10: |Search documents by meaning|Semantic search|
 > L80: Use the optional llama.cpp adapter or wrap
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tryemys/emys 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-24 29 → 2026-12-25 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2b6eed49bb98` · [字段定义](../../DATASET.md)*

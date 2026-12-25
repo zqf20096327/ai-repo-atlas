@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Han-maker-wp/xuexitong-cli-skill 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-24"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-20", "2026-12-25"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-20 11 → 2026-12-24 11（+0）
+2026-12-20 11 → 2026-12-25 12（+1）
 
 
 ---

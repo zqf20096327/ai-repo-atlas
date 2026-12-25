@@ -41,6 +41,18 @@ Lavague 是一个开源框架，供开发者构建能在浏览器中导航并完
 > L35: The user begins with `lavague init`, picks the OpenAI or local model backend, and writes a first task in the YAML f
 > L19: A QA automation lead at a mid-size insurance software vendor, three years with Lavague. The user builds browser age
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harishdigital/lavague 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 190
+    line [44, 177]
+```
+
+2026-12-24 44 → 2026-12-25 177（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2493275d00af` · [字段定义](../../DATASET.md)*

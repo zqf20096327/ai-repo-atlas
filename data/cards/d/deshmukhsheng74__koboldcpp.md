@@ -40,6 +40,18 @@ Koboldcpp 是一个单文件形式的 GGUF 本地推理引擎，支持量化模�
 > L5:  Koboldcpp, GGUF inference, local LLM, OpenAI-compatible API, Windows CPU GPU offload
 > L59: Koboldcpp is developed as an open-source project; Kobold Lite is its bundled web interface. GGUF is a model file fo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deshmukhsheng74/koboldcpp 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 196
+    line [49, 183]
+```
+
+2026-12-24 49 → 2026-12-25 183（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5fd2c9e96d4d` · [字段定义](../../DATASET.md)*

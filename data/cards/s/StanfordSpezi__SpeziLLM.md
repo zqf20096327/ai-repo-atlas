@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "StanfordSpezi/SpeziLLM 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "StanfordSpezi/SpeziLLM 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 289 --> 292
-    line [290, 291]
+    line [290, 291, 291]
 ```
 
-2026-11-25 290 → 2026-12-24 291（+1）
+2026-11-26 290 → 2026-12-25 291（+1）
 
 
 ---

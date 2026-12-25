@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "decompteam/decompdecomp 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 293 --> 297
-    line [294, 296]
+    title "decompteam/decompdecomp 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 293 --> 298
+    line [294, 296, 297]
 ```
 
-2026-12-23 294 → 2026-12-24 296（+2）
+2026-12-23 294 → 2026-12-25 297（+3）
 
 
 ---

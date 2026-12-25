@@ -46,12 +46,12 @@ scverse 生态的 Python 包：读取 scRNA-seq 数据（AnnData），基于聚�
 ```mermaid
 xychart-beta
     title "quadbio/cell-annotator 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-25 30 → 2026-12-24 30（+0）
+2026-11-26 30 → 2026-12-25 30（+0）
 
 
 ---

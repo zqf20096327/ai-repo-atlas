@@ -45,12 +45,12 @@ SeekTTY 是 DeepSeek Harness（dsh）的终端前端插件：通过 dsh plugin �
 ```mermaid
 xychart-beta
     title "Hilbert-beinghappy/seektty 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
-    y-axis "stars" 181 --> 193
-    line [192, 182, 182]
+    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    y-axis "stars" 180 --> 193
+    line [192, 182, 181]
 ```
 
-2026-11-25 192 → 2026-12-24 182（-10）
+2026-11-26 192 → 2026-12-25 181（-11）
 
 
 ---

@@ -43,13 +43,13 @@ Sinch 官方维护的 AI agent 技能库：以 SKILL.md 文件为载体，向 AI
 
 ```mermaid
 xychart-beta
-    title "sinch/skills 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "sinch/skills 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-25 11 → 2026-12-24 12（+1）
+2026-11-26 11 → 2026-12-25 12（+1）
 
 
 ---

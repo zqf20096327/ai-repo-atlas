@@ -44,13 +44,13 @@ PromptLayer 的官方 Python SDK：提供对 PromptLayer API 的访问，功能�
 
 ```mermaid
 xychart-beta
-    title "MagnivOrg/prompt-layer-library 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 789 --> 794
-    line [790, 791, 792, 793, 792, 792]
+    title "MagnivOrg/prompt-layer-library 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25"]
+    y-axis "stars" 790 --> 794
+    line [791, 792, 793, 792, 792]
 ```
 
-2026-11-25 790 → 2026-12-24 792（+2）
+2026-11-26 791 → 2026-12-25 792（+1）
 
 
 ---

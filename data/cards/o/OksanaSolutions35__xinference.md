@@ -40,6 +40,18 @@ Xinference 是一个模型推理平台，通过统一 API 提供开源的语言�
 > L1: Xinference - Unified Model Inference Server for Windows 10/11
 > L20: A machine learning engineer at a small applied AI studio, running Xinference on a Windows 11 workstation for about 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OksanaSolutions35/xinference 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 197
+    line [48, 184]
+```
+
+2026-12-24 48 → 2026-12-25 184（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6607b4092127` · [字段定义](../../DATASET.md)*

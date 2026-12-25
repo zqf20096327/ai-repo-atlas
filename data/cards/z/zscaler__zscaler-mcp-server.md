@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zscaler/zscaler-mcp-server 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 54 --> 58
-    line [55, 56, 57, 57]
+    title "zscaler/zscaler-mcp-server 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 55 --> 58
+    line [56, 57, 57]
 ```
 
-2026-11-25 55 → 2026-12-24 57（+2）
+2026-11-26 56 → 2026-12-25 57（+1）
 
 
 ---

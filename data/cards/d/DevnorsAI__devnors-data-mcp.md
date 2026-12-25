@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DevnorsAI/devnors-data-mcp 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 971 --> 979
-    line [972, 978]
+    title "DevnorsAI/devnors-data-mcp 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 971 --> 989
+    line [972, 978, 988]
 ```
 
-2026-12-23 972 → 2026-12-24 978（+6）
+2026-12-23 972 → 2026-12-25 988（+16）
 
 
 ---

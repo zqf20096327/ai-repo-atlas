@@ -43,13 +43,13 @@ pyg-lib 是 PyG（PyTorch Geometric）体系的底层图神经网络算子库，
 
 ```mermaid
 xychart-beta
-    title "pyg-team/pyg-lib 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 242 --> 245
-    line [243, 244, 244]
+    title "pyg-team/pyg-lib 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 243 --> 245
+    line [244, 244]
 ```
 
-2026-11-25 243 → 2026-12-24 244（+1）
+2026-11-26 244 → 2026-12-25 244（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "InterDigitalInc/CompressAI-Vision 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 131 --> 135
-    line [132, 133, 134, 134]
+    title "InterDigitalInc/CompressAI-Vision 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 132 --> 135
+    line [133, 134, 134]
 ```
 
-2026-11-25 132 → 2026-12-24 134（+2）
+2026-11-26 133 → 2026-12-25 134（+1）
 
 
 ---

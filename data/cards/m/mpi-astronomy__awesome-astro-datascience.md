@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mpi-astronomy/awesome-astro-datascience 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-12-21 65 → 2026-12-24 65（+0）
+2026-12-21 65 → 2026-12-25 65（+0）
 
 
 ---

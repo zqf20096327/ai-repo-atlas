@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "galacean/kiwi-beat 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "galacean/kiwi-beat 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 10
-    line [3, 9]
+    line [3, 9, 9]
 ```
 
-2026-12-23 3 → 2026-12-24 9（+6）
+2026-12-23 3 → 2026-12-25 9（+6）
 
 
 ---

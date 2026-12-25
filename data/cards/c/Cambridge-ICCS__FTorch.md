@@ -45,13 +45,13 @@ FTorch 提供 Fortran 绑定，使用户将 Python/PyTorch 训练的模型以 To
 
 ```mermaid
 xychart-beta
-    title "Cambridge-ICCS/FTorch 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-24"]
-    y-axis "stars" 209 --> 214
-    line [210, 212, 213, 213]
+    title "Cambridge-ICCS/FTorch 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    y-axis "stars" 211 --> 214
+    line [212, 213, 213]
 ```
 
-2026-11-25 210 → 2026-12-24 213（+3）
+2026-11-26 212 → 2026-12-25 213（+1）
 
 
 ---

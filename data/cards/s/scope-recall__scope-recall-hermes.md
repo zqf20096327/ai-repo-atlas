@@ -2,9 +2,9 @@
 
 ⭐ 543 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/scope-recall/scope-recall-hermes) · 个人维护 · 中文 README
 
-**为 AI 编码助手提供本地长期记忆库：可溯源、可修改、可删除**
+**给 AI 编码/桌面助手提供本地长期记忆的 SQLite 存储与召回工具**
 
-以本地 SQLite 为唯一事实存储的长期记忆系统，为 Hermes、Codex、Claude Code、WorkBuddy 等 8 个 AI 代理宿主提供对话捕获与召回。结构化声明引用精确来源版本与文本片段，支持词法、结构化声明、日期、向量多通道检索，可选本地 ONNX 交叉编码器重排。含隐私脱敏、作用域隔离、导入导出备份，通过 hooks 与 MCP 接入宿主，提供本地 web UI 供检查、修正与删除记忆。
+本地优先的长期记忆层：把 AI 主机会话写入单一 SQLite 存储，结构化声明附带源文本与版本出处，支持按作用域/受众隔离，可跨八个主机共享同一存储。检索融合词法、结构化声明、日期与向量通道，可选本地 ONNX 交叉编码器重排；捕获与词法检索无需任何模型 key。提供 setup 命令、本地 Web UI、导入/导出/备份、私密模式与脱敏，README 给出三个记忆基准上的密封盲测数据。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单 SQLite 存储跨 8 个宿主共享，带作用域与项目边界隔离
-- 多通道检索（词法/结构化声明/日期/向量）+ 可选本地 ONNX 重排（hs-rerank-1）
-- 捕获与词法搜索无需模型密钥，零 API 成本起步
-- 本地 web UI（scope-recall ui）可浏览证据、修订或静默记忆
+- 单 SQLite 存储，声明引用精确源版本与文本片段
+- 多通道检索（词法/结构化声明/日期/向量）加可选本地 ONNX 重排
+- 连接八个主机（Hermes、Codex、Claude Code 等），条目按作用域与工作树隔离
+- 无需模型 key 即可捕获与词法检索；含私密模式与密钥清洗
 
 ## 适用场景
 
-- 让多个本地 AI 编码代理共享同一份长期记忆
-- 需要每条记忆可溯源、防止未验证复述覆盖原有决定
-- 隐私敏感场景下本地保存对话记忆并脱敏私有信息
+- 让编码助手跨会话记住项目决策并能溯源验证
+- 多个 agent 共享同一份本地记忆且互相隔离
+- 本地隐私优先：不外发对话、自动脱敏与私密暂停
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: **Local-first, source-backed long-term memory for AI coding and desktop assistants.**
-> L20: - **One store across eight hosts, strict isolation.** Connect Hermes, Codex, Claude Code, MiniMax Code, Antigravity
+> L57:     I["Native Provider / Hooks / MCP"]
 > L100: |**Hermes**|Native memory provider + hooks|Full capture, automatic recall, tools, remote client|Setup and local id
 
 ## 星数曲线
@@ -46,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "scope-recall/scope-recall-hermes 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25"]
     y-axis "stars" 541 --> 544
     line [543, 542, 543, 542, 543, 543]
 ```
 
-2026-12-16 543 → 2026-12-24 543（+0）
+2026-12-16 543 → 2026-12-25 543（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `a5ecc04257c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d28972c07b24` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ LLM-SMDX 是用 C 实现的本地 LLM 推理运行时，支持 GGUF 与 .mtmd �
 ```mermaid
 xychart-beta
     title "qingcaimaomao/LLM-SMDX 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-23 5 → 2026-12-24 5（+0）
+2026-12-23 5 → 2026-12-25 5（+0）
 
 
 ---

@@ -46,12 +46,12 @@ Ask Molty 是部署在 Cloudflare Worker 上的问答服务，基于 docs.opencl
 ```mermaid
 xychart-beta
     title "openclaw/ask-molty 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-25"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-25 29 → 2026-12-24 30（+1）
+2026-11-26 29 → 2026-12-25 31（+2）
 
 
 ---

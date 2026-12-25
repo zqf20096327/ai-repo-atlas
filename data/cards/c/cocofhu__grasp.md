@@ -2,9 +2,9 @@
 
 ⭐ 359 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cocofhu/grasp) · 个人维护 · 中文 README
 
-**自托管的编码 agent 工作区：从任务描述到可评审 PR**
+**自托管工作区：统一管理多个项目与并行编码 Agent**
 
-为软件交付设计的自托管编码 agent 工作区。提供两种工作模式：多阶段 workflow（Clarify→Implement→Test & review→Deliver，Agent 在同一对话与沙箱工作区接续交接）与一次性任务的 Solo 会话（带 IDE、终端、浏览器的独立沙箱）。核心机制包括一次一问的澄清卡片、结构化版本化工件（spec/plan/测试结果/review/HTML 预览）作为节点完成门槛、画布上可回滚的工作流编排，以及按工作流/模型统计的 token 成本追踪。Agent CLIs 在 Docker/Kubernetes/E2B 沙箱中运行，MIT 许可。
+Grasp 将编码 Agent、终端、预览与代码整合在一个项目工作区内，用户从任务描述出发，经 Agent 工作产出可供审查的 pull request。项目可脱离 Git 仓库创建，每个任务运行在独立沙箱目录，支持 Git worktree 分支隔离与并行审查；Agent 间通过 workspace_create 与 agent_handoff 两种 MCP 授权完成工作交接。Web 与 Go 服务端经 HTTP/WebSocket 通信，Runner 分配沙箱，支持 Docker/Kubernetes/E2B 部署，需 Linux 主机与 Docker Compose。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 画布式多阶段 workflow：成功/回滚边、版本历史与发布
-- 结构化工件（Artifact MCP）作为节点完成门槛，含 HTML 实时预览与批注
-- 八种编码 agent CLI 统一接入，凭证按 run 注入
-- token/成本按 workflow、来源与模型追踪
+- 在一个可视化工作流中管理多项目与并行编码 Agent，产出可审查的 PR
+- 任务级沙箱隔离，支持 Git worktree 分支与 Isolated 并行审查
+- Agent 间 handoff 交接机制，MCP 双授权（workspace_create/agent_handoff），聊天记录与结果不自动转发
+- 支持 Docker、Kubernetes、E2B 三种部署方式，提供消息/用量追踪与断线恢复回执
 
 ## 适用场景
 
-- 同时推进多个项目时追踪各编码 agent 的运行状态
-- 让 agent 交付前先澄清需求并确认范围
-- 查看测试结果与代码变更后再合并 agent 开出的 PR
-- 快速调试或一次性修改交给 Solo 会话
+- 同时运行多个编码 Agent 处理不同项目任务
+- 让两个 Agent 分别实现方案并对比代码
+- 团队自托管环境里审查并合并 Agent 产生的分支
+- 管理 Agent 会话的模型、工具与用量
 
 ## 场景标签
 
@@ -38,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L31: **Grasp** is a self-hosted workspace for software delivery with coding agents. Use a **workflow** for repeatable st
-> L33: Coding-agent CLIs do the work. Grasp runs **Cursor, Claude Code, Codex, CodeBuddy, Trae, OpenCode, DeepSeek Harness
+> L5:  A self-hosted workspace for coding Agents. Share changes, branch when needed and authorize Agents to hand off work.
+> L31: **Grasp** brings coding Agents, terminals, previews and code together in a project. Create a project on the home pa
+> L44: Requirements: a **Linux** host with Git, Docker and Docker Compose (services use host networking).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "cocofhu/grasp 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-19", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-19", "2026-12-25"]
     y-axis "stars" 352 --> 369
-    line [368, 353, 354, 356, 357, 358, 358]
+    line [368, 353, 354, 356, 357, 358, 359]
 ```
 
-2026-11-25 368 → 2026-12-24 358（-10）
+2026-11-26 368 → 2026-12-25 359（-9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `f307e66e12cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fe8fec56c0ab` · [字段定义](../../DATASET.md)*

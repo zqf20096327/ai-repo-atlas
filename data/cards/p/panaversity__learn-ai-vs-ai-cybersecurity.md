@@ -44,13 +44,13 @@ Panaversity 的实操训练营（课程代码 FDE-561）：学员在自己的隔
 
 ```mermaid
 xychart-beta
-    title "panaversity/learn-ai-vs-ai-cybersecurity 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 11 --> 16
-    line [12, 15]
+    title "panaversity/learn-ai-vs-ai-cybersecurity 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 11 --> 20
+    line [12, 15, 19]
 ```
 
-2026-12-23 12 → 2026-12-24 15（+3）
+2026-12-23 12 → 2026-12-25 19（+7）
 
 
 ---

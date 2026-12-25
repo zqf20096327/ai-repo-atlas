@@ -44,13 +44,13 @@ TMLR 2025 综述论文《Autoregressive Models in Vision: A Survey》的配套�
 
 ```mermaid
 xychart-beta
-    title "ChaofanTao/Autoregressive-Models-in-Vision-Survey 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-18", "2026-12-24"]
+    title "ChaofanTao/Autoregressive-Models-in-Vision-Survey 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-18", "2026-12-24", "2026-12-25"]
     y-axis "stars" 803 --> 808
-    line [804, 805, 806, 807]
+    line [804, 805, 806, 807, 807]
 ```
 
-2026-11-25 804 → 2026-12-24 807（+3）
+2026-11-26 804 → 2026-12-25 807（+3）
 
 
 ---

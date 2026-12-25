@@ -41,6 +41,18 @@
 > L19: A in-house talent acquisition lead at a mid-sized engineering firm, three years with Vespa AI, screens 60 to 100 ap
 > L25: Most mornings start with a stack of new applications. A pastes the job description into the Role Profile panel, dro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kozlov-monica-10/vespa-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 193
+    line [45, 180]
+```
+
+2026-12-24 45 → 2026-12-25 180（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `499ff018094c` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@ Unbloat 以 Agent Skill、MCP server、透明折叠代理与 CLI 四种形态提
 
 ```mermaid
 xychart-beta
-    title "GaryChen21/unbloat 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 6 --> 12
-    line [7, 10, 11]
+    title "GaryChen21/unbloat 星数(近 4 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 6 --> 19
+    line [7, 10, 11, 18]
 ```
 
-2026-12-20 7 → 2026-12-24 11（+4）
+2026-12-20 7 → 2026-12-25 18（+11）
 
 
 ---

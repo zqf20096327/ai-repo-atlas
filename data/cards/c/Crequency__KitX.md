@@ -42,6 +42,18 @@ KitX 是一个开放、共享、互联的工具平台：开发者可用自选语
 > L53: Plugin <-> Loader \
 > L113: |v3.25.04.x|Release|-|developing|2024.10 -> 2025.04|`Desktop`: .Net 8 (Also Self-Contained) `Mobile`: Native|Windo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Crequency/KitX 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 1152 --> 1155
+    line [1153, 1154]
+```
+
+2026-12-24 1,153 → 2026-12-25 1,154（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3831d0dec99b` · [字段定义](../../DATASET.md)*

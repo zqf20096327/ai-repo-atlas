@@ -46,12 +46,12 @@ Script Director 以参考台本校正 ASR 转录结果：台本提供正确文�
 ```mermaid
 xychart-beta
     title "MurthiNext/ScriptDirector 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-25 55 → 2026-12-24 55（+0）
+2026-11-26 55 → 2026-12-25 55（+0）
 
 
 ---

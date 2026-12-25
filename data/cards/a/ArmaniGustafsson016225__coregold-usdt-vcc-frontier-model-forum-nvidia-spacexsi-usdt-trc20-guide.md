@@ -38,6 +38,18 @@ README 为一篇操作教程：以 NVIDIA 与 SpaceXSI 加入 Frontier Model For
 > L2: With NVIDIA and SpaceXSI joining the Frontier Model Forum on December 21, 2026, global AI tools are becoming everyda
 > L14: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-24 16 → 2026-12-25 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `c325e0923cda` · [字段定义](../../DATASET.md)*

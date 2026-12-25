@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "drpedapati/sciclaw 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    title "drpedapati/sciclaw 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-25 90 → 2026-12-24 91（+1）
+2026-11-26 91 → 2026-12-25 91（+0）
 
 
 ---

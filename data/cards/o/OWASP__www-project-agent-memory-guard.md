@@ -2,9 +2,9 @@
 
 ⭐ 222 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/OWASP/www-project-agent-memory-guard) · [官网](https://owasp.org/projects/agent-memory-guard) · 组织维护
 
-**给 AI Agent 的记忆投毒运行时防御库（OWASP ASI06）**
+**拦截 AI agent 记忆投毒的运行时防护库**
 
-OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实现：位于 Agent 与其记忆存储之间，对每次写入运行检测器管道与声明式策略，支持 allow/redact/quarantine/block 动作；攻击可在上下文重置后存活的场景下拦截。提供 SHA-256 完整性基线、提示注入/敏感信息泄漏/受保护键篡改/尺寸异常/自我强化环检测、结构化安全事件与快照回滚，无 API key、本地运行。以 PyPI 包分发，附带 LangChain 中间件、AMSB 基准与 YAML 策略配置。
+OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实现：在 agent 与记忆存储之间筛查每次读写，内置提示注入、敏感数据泄漏、受保护键篡改、尺寸异常与自我强化循环检测器，按 YAML 声明策略执行 allow/redact/quarantine/block，并输出结构化 SecurityEvent 支持取证与回滚。以 PyPI 包分发，本地运行无需 API key，提供 LangChain 中间件及 OpenAI Agents、AutoGen、CrewAI、mem0 集成示例，附自研弹性基准 amg-bench。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实
 
 ## 能力要点
 
-- 写入拦截式检测器管道 + YAML 声明式策略（allow/redact/quarantine/block）
-- LangChain GuardedChatMessageHistory 中间件与框架无关 MemoryStore 协议
-- AMSB 基准（amg-bench）可对 mem0/Letta/Zep 等记忆系统评分
-- source_class 来源分级与 OpenTelemetry/SIEM 事件导出
+- 运行时筛查记忆读写操作，防护可在上下文重置后存活的投毒
+- 内置 5 类检测器 + YAML 策略映射到 allow/redact/quarantine/block
+- 每次决策输出结构化 SecurityEvent，支持快照回滚与 SIEM 关联
+- 提供 amg-bench 命令行，按三方法适配器给任意记忆系统评级
 
 ## 适用场景
 
-- 为 LangChain/AutoGen/CrewAI Agent 的持久记忆加防护中间件
-- 安全团队复现并评分自家记忆栈的投毒韧性
-- 合规场景下将记忆防护控制映射到 NIST AI RMF / EU AI Act
+- 为持久化记忆的 agent 加装记忆投毒防护中间件
+- 按 AMSB 基准给自己的记忆系统打弹性分
+- 按 NIST AI RMF / EU AI Act 映射做合规审计
 
 ## 场景标签
 
@@ -45,14 +45,14 @@ OWASP 官方 Lab 项目，作为 ASI06（记忆与上下文投毒）的参考实
 
 ```mermaid
 xychart-beta
-    title "OWASP/www-project-agent-memory-guard 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 210 --> 223
-    line [211, 212, 214, 215, 214, 216, 219, 220, 221, 222, 222]
+    title "OWASP/www-project-agent-memory-guard 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 211 --> 223
+    line [212, 214, 215, 214, 216, 219, 220, 221, 222, 222]
 ```
 
-2026-11-25 211 → 2026-12-24 222（+11）
+2026-11-26 212 → 2026-12-25 222（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `064574daa357` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `26fab6080839` · [字段定义](../../DATASET.md)*

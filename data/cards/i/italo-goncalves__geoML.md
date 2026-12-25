@@ -2,9 +2,9 @@
 
 ⭐ 119 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/italo-goncalves/geoML) · 个人维护
 
-**地质空间建模 Python 库：机器学习实现空间插值与隐式建模**
+**面向地质/空间数据的变分高斯过程建模 Python 库**
 
-面向地学（地质、采矿等）用户的 Python 包，提供带置信区间的空间插值与平滑的机器学习模型：1D/2D/3D 高斯过程（含各向异性椭球）、变分高斯过程分类与多变量建模、成分数据与方向性数据支持、基于边界数据的隐式地质建模、深度学习非平稳建模，结果导出 PyVista 格式，后端基于 TensorFlow。附带示例 notebook、教学材料与 Claude Code 插件。采用 GPL v3 与商业许可的双许可模式。
+geoML 是基于变分高斯过程的空间与地球科学数据建模 Python 包：单一模型可混合连续、类别与成分变量，通过训练的 warping 处理非高斯数据，支持块体支撑与全程条件模拟。面向矿业与地球科学场景，提供钻孔解译、混合长度区间训练、自适应块体模型预测、品位壳网格提取与空间折交叉验证，支持 Zarr/PyVista/DXF 等格式交换，后端为 TensorFlow，可在 CPU 或 GPU 运行。附十七章手册、API 文档及 Claude Code 插件。
 
 ## 筛选速览
 
@@ -16,42 +16,44 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1D/2D/3D 高斯过程与变分高斯过程建模，各向异性椭球支持
-- 成分数据、方向性数据与边界数据隐式建模
-- 非平稳建模的深度学习路径，结果导出 PyVista
-- 随包提供 Claude Code 插件与系列教学 notebook
+- 变分高斯过程统一建模连续、类别与成分变量
+- 钻孔数据处理到块体模型预测的矿业工作流
+- 每次预测附带条件模拟与空间连续实现
+- 随仓库发布 Claude Code 插件承载包的使用知识
 
 ## 适用场景
 
-- 地质隐式建模与结构趋势场建模
-- 矿产品位空间插值与多变量建模
-- 利用方向性数据（梯度、面理测量）做势场建模
+- 矿山钻孔数据建模与品位插值
+- 隐式地质建模与岩体/品位壳提取
+- 空间数据的条件模拟与不确定性评估
+- 太阳黑子周期等非平稳时间序列预测
 
 ## 场景标签
 
- · 领域:地学/空间统计
+ · 领域:地球科学/空间统计
 
 ## 证据(README 行号)
 
-> L13: This package contains machine learning models specialized in spatial interpolation and smoothing with calibrated co
-> L26: * Back-end powered by TensorFlow.
+> L9: geoML is a Python package of machine learning models for spatial and
+> L10: geoscientific data, built on **variational Gaussian processes**. Kriging's
+> L24: The grid now holds the prediction, its uncertainty, fifty realizations and
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "italo-goncalves/geoML 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-24"]
-    y-axis "stars" 116 --> 119
-    line [117, 118, 118]
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-25"]
+    y-axis "stars" 116 --> 120
+    line [117, 118, 119]
 ```
 
-2026-11-25 117 → 2026-12-24 118（+1）
+2026-11-26 117 → 2026-12-25 119（+2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `ccaf1847fae1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8dfb3d71159b` · [字段定义](../../DATASET.md)*

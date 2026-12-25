@@ -40,6 +40,18 @@
 > L42: A language model (Gemini Helium) decides *what* to change. Everything you hear is rendered
 > L94: **Without a key**, everything except the model works: starter grooves, the sound library, the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erayd176/helium-studio 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
+```
+
+2026-12-24 14 → 2026-12-25 15（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `02ef26580a59` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ ViralFactory 提供一套由编码 Agent 执行的角色换装（recasting）流
 ```mermaid
 xychart-beta
     title "HaojingChen/ViralFactory 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-24"]
-    y-axis "stars" 7 --> 9
-    line [8, 8]
+    x-axis ["2026-12-12", "2026-12-25"]
+    y-axis "stars" 7 --> 10
+    line [8, 9]
 ```
 
-2026-12-12 8 → 2026-12-24 8（+0）
+2026-12-12 8 → 2026-12-25 9（+1）
 
 
 ---

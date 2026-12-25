@@ -41,6 +41,18 @@
 > L20: **WATex** is a Python toolkit for groundwater. It images the ground from electrical surveys, predicts what a site c
 > L35: - 🧠 **Machine learning**: flow classes, expected flow and permeability, scored in areas that the model never saw.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "earthai-tech/watex 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-24 17 → 2026-12-25 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5bb54e9dd8c7` · [字段定义](../../DATASET.md)*

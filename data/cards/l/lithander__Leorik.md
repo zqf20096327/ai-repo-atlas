@@ -44,13 +44,13 @@ UCI 协议国际象棋引擎，用 C# / .NET 编写，运行于外部棋类 GUI�
 
 ```mermaid
 xychart-beta
-    title "lithander/Leorik 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 42 --> 45
-    line [44, 43, 43]
+    title "lithander/Leorik 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-11-25 44 → 2026-12-24 43（-1）
+2026-11-26 43 → 2026-12-25 43（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "suryanshsk/Python-Voice-Assistant-Suryanshsk 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "suryanshsk/Python-Voice-Assistant-Suryanshsk 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 55 --> 58
-    line [57, 56]
+    line [57, 56, 56]
 ```
 
-2026-11-25 57 → 2026-12-24 56（-1）
+2026-11-26 57 → 2026-12-25 56（-1）
 
 
 ---

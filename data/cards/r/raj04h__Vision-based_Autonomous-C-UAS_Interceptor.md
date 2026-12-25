@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "raj04h/Vision-based_Autonomous-C-UAS_Interceptor 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-16", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    title "raj04h/Vision-based_Autonomous-C-UAS_Interceptor 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-16", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16, 16]
 ```
 
-2026-11-25 12 → 2026-12-24 16（+4）
+2026-11-26 13 → 2026-12-25 16（+3）
 
 
 ---

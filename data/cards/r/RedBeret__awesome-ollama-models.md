@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "RedBeret/awesome-ollama-models 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "RedBeret/awesome-ollama-models 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 22 --> 25
-    line [24, 23]
+    line [24, 23, 23]
 ```
 
-2026-11-25 24 → 2026-12-24 23（-1）
+2026-11-26 24 → 2026-12-25 23（-1）
 
 
 ---

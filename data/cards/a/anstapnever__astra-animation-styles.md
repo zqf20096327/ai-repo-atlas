@@ -41,6 +41,18 @@
 > L24: 1. Open a style and copy the prompt with the button in the corner of the block.
 > L28: ## The prompts
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anstapnever/astra-animation-styles 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-24 24 → 2026-12-25 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a7b8ef8b7669` · [字段定义](../../DATASET.md)*

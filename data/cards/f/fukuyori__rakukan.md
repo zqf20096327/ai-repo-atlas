@@ -44,13 +44,13 @@ Windows の TSF（Text Services Framework）として動作する日本語 IME�
 
 ```mermaid
 xychart-beta
-    title "fukuyori/rakukan 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-14", "2026-12-24"]
+    title "fukuyori/rakukan 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
     y-axis "stars" 45 --> 48
-    line [47, 46, 47, 47]
+    line [46, 47, 47]
 ```
 
-2026-11-25 47 → 2026-12-24 47（+0）
+2026-11-26 46 → 2026-12-25 47（+1）
 
 
 ---

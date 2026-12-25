@@ -40,6 +40,18 @@ Milvus 的 Windows 10/11 参考页面与分发入口，本体是开源向量数�
 > L19: A machine learning engineer who builds retrieval systems for document search and recommendation. They have run Milv
 > L59: Milvus is an open source project maintained by Zilliz and a broad contributor community. Windows behavior and clien
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gunesmonica86/milvus 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 30 --> 200
+    line [44, 186]
+```
+
+2026-12-24 44 → 2026-12-25 186（+142）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `19edad2efca0` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@ Python 编写的生产导向多智能体编排系统：任务经五阶段流水�
 
 ```mermaid
 xychart-beta
-    title "Qredence/agentic-fleet 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 110 --> 113
-    line [111, 112, 112]
+    title "Qredence/agentic-fleet 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 111 --> 113
+    line [112, 112]
 ```
 
-2026-11-25 111 → 2026-12-24 112（+1）
+2026-11-26 112 → 2026-12-25 112（+0）
 
 
 ---

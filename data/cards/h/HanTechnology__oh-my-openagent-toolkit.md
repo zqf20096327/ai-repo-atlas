@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "HanTechnology/oh-my-openagent-toolkit 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-07", "2026-12-12", "2026-12-24"]
+    title "HanTechnology/oh-my-openagent-toolkit 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-25"]
     y-axis "stars" 37 --> 41
-    line [38, 39, 40, 39]
+    line [38, 39, 40, 39, 39]
 ```
 
-2026-11-25 38 → 2026-12-24 39（+1）
+2026-11-26 38 → 2026-12-25 39（+1）
 
 
 ---

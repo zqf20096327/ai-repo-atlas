@@ -41,6 +41,18 @@ README 自述为面向 Windows 10/11 的多智能体 LLM 工作流构建工具�
 > L31: I open the workflow graph editor and drop in three nodes: a user proxy, an assistant, and a code executor. Wiring t
 > L59: Autogen is an open source project maintained by its contributors, and Microsoft, Visual Studio, Windows, and Python
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cli-red/autogen 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 194
+    line [45, 181]
+```
+
+2026-12-24 45 → 2026-12-25 181（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `c6f372837558` · [字段定义](../../DATASET.md)*

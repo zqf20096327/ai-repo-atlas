@@ -45,13 +45,13 @@ MANTA（MAtryoshka Nesting with Tolerance-conditioned Allocation）的官方代�
 
 ```mermaid
 xychart-beta
-    title "SII-ljh/MANTA 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 3 --> 14
-    line [4, 10, 12, 13]
+    title "SII-ljh/MANTA 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 15
+    line [4, 10, 12, 13, 14]
 ```
 
-2026-12-21 4 → 2026-12-24 13（+9）
+2026-12-21 4 → 2026-12-25 14（+10）
 
 
 ---

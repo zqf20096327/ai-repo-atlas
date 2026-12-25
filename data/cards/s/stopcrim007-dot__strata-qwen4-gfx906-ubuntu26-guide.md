@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide 星数(近 4 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-24"]
+    title "stopcrim007-dot/strata-qwen4-gfx906-ubuntu26-guide 星数(近 5 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6]
+    line [3, 4, 5, 6, 6]
 ```
 
-2026-12-12 3 → 2026-12-24 6（+3）
+2026-12-12 3 → 2026-12-25 6（+3）
 
 
 ---

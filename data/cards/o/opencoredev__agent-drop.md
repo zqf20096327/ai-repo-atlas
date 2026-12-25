@@ -46,12 +46,12 @@ AgentDrop 是一个面向 AI agent 的静态页面托管服务：通过一次 HT
 ```mermaid
 xychart-beta
     title "opencoredev/agent-drop 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-25 18 → 2026-12-24 18（+0）
+2026-11-26 18 → 2026-12-25 18（+0）
 
 
 ---

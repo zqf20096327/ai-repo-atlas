@@ -2,9 +2,9 @@
 
 ⭐ 253 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
 
-**Zotero 本地语义检索插件，内置供 AI agent 的 MCP 服务器**
+**Zotero 本地语义搜索插件，供研究者按含义查找文献**
 
-作为 Zotero 插件运行的语义检索工具：用本地 Transformers.js 嵌入模型将文献转为向量索引，支持语义、关键词与 RRF 混合三种搜索模式，可定位匹配段落至 PDF 页码与段落。提供 4 个可选本地嵌入模型，并可选择 LM Studio、Ollama、llama.cpp 或 vLLM 作为本地推理服务器（OpenAI 兼容 API，仅限 localhost）。内置 MCP 服务器使 Claude Code 等 MCP 客户端可检索文献库并引用论文链接，完全本地、只读、默认关闭。检索与索引零网络请求，数据不离开本机。
+Zotero 插件，将文献库索引进 768 维本地嵌入向量，支持按语义、关键词或 RRF 融合的混合检索，可对 PDF 选中文本反查相关文献、右键查找相似论文、最多 4 个查询以 AND/OR 组合。默认嵌入模型内置（约 130MB），推理全部在本机 CPU/GPU 完成，检索与索引零网络请求。内置只读 MCP 服务器供 Claude Code 等 MCP 客户端检索并引用到 PDF 页码，另提供 REST API 与插件 API。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 100% 本地运行：推理在本机 CPU/GPU，无 API key、无订阅、无遥测
-- 语义 + 关键词的 RRF 混合搜索，匹配段落可定位到 PDF 页码
-- 内置 MCP 服务器，Claude Code 等 MCP 客户端可检索文献库
-- 可选 LM Studio/Ollama/llama.cpp/vLLM 本地推理服务器（仅限 localhost，默认关闭）
+- 100% 本地运行，检索与索引零网络请求，无需 API key
+- 语义+关键词 RRF 混合搜索，段落级定位到 PDF 页码
+- 内置只读 MCP 服务器与本地 REST API（/zotseek/search 等）
+- 可选本地推理服务器（LM Studio/Ollama/llama.cpp/vLLM，仅限 loopback）
 
 ## 适用场景
 
-- 在个人 Zotero 文献库中按语义含义查找论文而非仅关键词
-- 阅读 PDF 时选中文字，查找库中相关文献
-- 让 Claude Code 等 MCP 客户端检索并引用本地文献库
-- 离线或隐私敏感环境下做文献语义检索
+- 在大量 Zotero 文献中按研究概念而非关键词找论文
+- 读 PDF 时选中文本即查库内相关文献
+- 让 Claude Code 等 MCP 客户端检索并引用自己的文献库
+- 多主题交叉检索（如机器学习 AND 医疗 AND 伦理）
 
 ## 场景标签
 
@@ -39,20 +39,21 @@
 ## 证据(README 行号)
 
 > L3: Find similar papers by **meaning**, not just keywords. 100% local, no data leaves your machine. Now with a built-in 
-> L17: - 🤖 **AI Agent Access (MCP)** - Let Claude Code and other MCP clients search your library, fully local and opt-in (
+> L16: - 🧠 **True Semantic Search** - Find papers by meaning, not just keywords
+> L41: - 🌐 **REST API** - Other plugins and scripts can also call ZotSeek over HTTP on Zotero's local server (`/zotseek/se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "introfini/ZotSeek 星数(近 7 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 242 --> 253
-    line [243, 245, 247, 248, 250, 252, 252]
+    title "introfini/ZotSeek 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 244 --> 254
+    line [245, 247, 248, 250, 252, 253]
 ```
 
-2026-11-25 243 → 2026-12-24 252（+9）
+2026-11-26 245 → 2026-12-25 253（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `38ea462caded` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5be59a0f7fd6` · [字段定义](../../DATASET.md)*

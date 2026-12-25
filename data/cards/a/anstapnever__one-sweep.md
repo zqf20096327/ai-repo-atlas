@@ -40,6 +40,18 @@
 > L3: A 78-second anime short where every frame is made by code: no video model, no image model, no hand-drawn frames.
 > L53: One director session and parallel agent teams in Claude Code, working from a shared contract
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anstapnever/one-sweep 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-24 28 → 2026-12-25 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1027a6e7a92b` · [字段定义](../../DATASET.md)*

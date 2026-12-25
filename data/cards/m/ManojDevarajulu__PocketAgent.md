@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ManojDevarajulu/PocketAgent 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-17", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    title "ManojDevarajulu/PocketAgent 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 11
+    line [5, 6, 7, 8, 10]
 ```
 
-2026-11-25 5 → 2026-12-24 8（+3）
+2026-11-26 5 → 2026-12-25 10（+5）
 
 
 ---

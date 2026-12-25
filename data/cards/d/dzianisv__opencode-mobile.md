@@ -2,9 +2,9 @@
 
 ⭐ 389 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dzianisv/opencode-mobile) · [官网](https://agentlabs.cc/opencode) · 组织维护
 
-**Android 手机客户端：远程操控自建 opencode AI 编码 agent**
+**在手机上运行 opencode AI 编码代理会话的 Android 客户端**
 
-面向 opencode AI 编码 agent 的开源 Android 客户端（React Native/Expo 构建，MIT 许可）。本身是瘦客户端，通过 opencode 的 HTTP+SSE API 实现会话列表、消息发送、token 流式回复与文件变更事件订阅；所有模型调用由用户自建服务器处理，API key 由服务器持有。支持多服务器连接（局域网、Cloudflare Tunnel、ngrok、Tailscale），提供 diff 查看、工具调用审批、生物识别解锁、离线演示模式。安装渠道为 Google Play、F-Droid 自托管仓库与直接 APK，仅支持 Android 7.0+，无 iOS 版本。
+OpenCode Mobile 是一个 Android 移动客户端（React Native/Expo 构建），通过 opencode 的 HTTP+SSE API 连接用户自托管的 opencode 服务器，支持浏览/创建/恢复编码会话、逐 token 流式聊天、diff 查看、工具调用审批。支持局域网、Cloudflare Tunnel、ngrok 或 Tailscale 多种连接方式，多连接管理与生物识别解锁。提供离线演示模式；无 iOS 版本，IzzyOnDroid 提交尚待审。模型调用由服务器处理，客户端不代理代码或对话。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 opencode HTTP+SSE API 流式展示 agent 回复与文件变更
-- 工具调用执行前的审批/拒绝 UI 与逐文件 diff 查看
-- 多服务器连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale
-- 离线演示模式无需服务器即可回放完整 bug 修复流程
+- 通过 opencode HTTP+SSE API 连接自托管服务器，支持流式聊天与工具调用审批
+- 多连接管理：局域网、Cloudflare Tunnel、ngrok、Tailscale
+- 离线演示模式，无需服务器即可查看 bug 修复流程演示
+- 凭据经 expo-secure-store 存储于 Android Keystore，支持生物识别解锁
 
 ## 适用场景
 
-- 在手机上查看并批准自建 opencode agent 的代码修改
-- 通过 Tailscale 从外部网络远程操控家里/公司的编码会话
-- 向团队成员演示 AI agent 修复 bug 的完整过程
+- 在手机上查看并审批 AI 编码代理的代码修改
+- 外出时通过 Tailscale 远程连接自己的 opencode 服务器继续编码会话
+- 安装后无需服务器先用演示模式了解代理工作流程
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L3: **The open-source Android client for the opencode AI coding agent.**
 > L99: OpenCode Mobile is a thin client. It speaks the opencode HTTP + SSE API: listing sessions, sending messages, stream
-> L103: │         OpenCode Mobile             │
+> L39: OpenCode Mobile is a React Native / Expo app that brings the power of the opencode AI coding agent to your phone. C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "dzianisv/opencode-mobile 星数(近 22 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 327 --> 393
-    line [332, 336, 341, 350, 353, 354, 357, 359, 363, 365, 368, 369, 374, 379, 380, 382, 383, 384, 386, 385, 387, 388]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 331 --> 394
+    line [336, 341, 350, 353, 354, 357, 359, 363, 365, 368, 369, 374, 379, 380, 382, 383, 384, 386, 385, 387, 388, 389]
 ```
 
-2026-11-25 332 → 2026-12-24 388（+56）
+2026-11-26 336 → 2026-12-25 389（+53）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `ba895a52e861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c77ff3540498` · [字段定义](../../DATASET.md)*

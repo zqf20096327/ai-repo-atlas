@@ -40,6 +40,18 @@
 > L6:  Hesper 是一款用 Swift 编写的原生 iOS Agent，接入你自己配置的模型服务，在 iPhone 和 iPad 上调用工具完成任务。
 > L22: Hesper 接入用户自己的模型服务（官方接口、中转服务、自建服务，或同一局域网内电脑上运行的本地模型）。除对话外，它可以在 iPhone、iPad 上调用工具完成任务：运行代码、读写文件、操作内置浏览器、创建提醒和闹钟、检索历史
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nmzqe/hesper-agent-for-ios 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `90ada78f288f` · [字段定义](../../DATASET.md)*

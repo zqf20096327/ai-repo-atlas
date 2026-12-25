@@ -41,6 +41,18 @@
 > L2: * Pytorch implementation and pretrained models for DINO v2 in remote sensing.
 > L24: This project use the deepspeed interface for multi gpu training with DeepSpeed Zero Stage 3
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chagmgang/dinov2-remote-sensing 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
+```
+
+2026-12-24 43 → 2026-12-25 43（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c8555ab3b856` · [字段定义](../../DATASET.md)*

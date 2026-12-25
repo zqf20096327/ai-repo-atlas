@@ -41,6 +41,18 @@
 > L17: Paired with EDA Bridge Runtime (`>=0.6.0a8,<0.7`, Protocol v2), it connects **11 verified AI clients** (including *
 > L137: ADS Agent Bridge implements **Protocol v2** behind the 5 unified MCP tools (`eda.context`, `eda.docs`, `eda.inspec
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cottman99/ads-agent-bridge 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `15f10581f48f` · [字段定义](../../DATASET.md)*

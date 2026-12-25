@@ -46,13 +46,13 @@ gMAS 是一个开源 Python 框架，用图（RoleGraph）建模多智能体 LLM
 
 ```mermaid
 xychart-beta
-    title "frontier-ai-next/gMAS 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-24"]
-    y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    title "frontier-ai-next/gMAS 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    y-axis "stars" 29 --> 32
+    line [30, 31, 31]
 ```
 
-2026-11-25 29 → 2026-12-24 31（+2）
+2026-11-26 30 → 2026-12-25 31（+1）
 
 
 ---

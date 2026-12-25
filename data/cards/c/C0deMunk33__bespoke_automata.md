@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "C0deMunk33/bespoke_automata 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "C0deMunk33/bespoke_automata 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 221 --> 224
-    line [222, 223]
+    line [222, 223, 223]
 ```
 
-2026-11-25 222 → 2026-12-24 223（+1）
+2026-11-26 222 → 2026-12-25 223（+1）
 
 
 ---

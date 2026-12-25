@@ -46,13 +46,13 @@ LeanInteract 是一个 Python 包，封装 Lean REPL，支持从 Python 执行 L
 
 ```mermaid
 xychart-beta
-    title "augustepoiroux/LeanInteract 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-12-17", "2026-12-24"]
-    y-axis "stars" 137 --> 141
-    line [138, 140, 139, 140, 140]
+    title "augustepoiroux/LeanInteract 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-28", "2026-12-17", "2026-12-25"]
+    y-axis "stars" 138 --> 141
+    line [140, 139, 140, 140]
 ```
 
-2026-11-25 138 → 2026-12-24 140（+2）
+2026-11-26 140 → 2026-12-25 140（+0）
 
 
 ---

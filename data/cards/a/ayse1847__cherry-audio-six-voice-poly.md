@@ -38,6 +38,18 @@
 > L3:  Status Stable&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026.1
 > L60: Cherry Audio Six Voice Poly is a product of Cherry Audio. Windows is a trademark of Microsoft Corporation. All prod
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ayse1847/cherry-audio-six-voice-poly 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 195
+    line [48, 182]
+```
+
+2026-12-24 48 → 2026-12-25 182（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8a44ea32a97d` · [字段定义](../../DATASET.md)*

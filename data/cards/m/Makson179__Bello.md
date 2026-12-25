@@ -2,9 +2,9 @@
 
 ⭐ 449 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Makson179/Bello) · 个人维护
 
-**为编码 agent 提供监督/评审/对抗角色编排以降低用量的 CLI 工具**
+**为编程 agent 提供多模型协作编排的 CLI 工具**
 
-Bello 将一个编码任务交给 coder 执行，并在其外层提供四个可独立开关的角色：运行时监督者（拦截高风险命令、纠偏、重启失败运行）、完成评审者、对抗测试者和本地日志蒸馏器（微调的 ModernBERT，本地压缩工具输出）。各角色可用不同模型，支持 Codex/Claude Code 订阅、ACP harness 或 API provider，多 agent 并行与互相检查。Goal 模式按可测量目标持续运行，NNC 压缩历史上下文。安装为 pipx，Linux 依赖 bubblewrap 沙箱，Windows 需一次性沙箱准备。
+Bello 是一个 CLI 工具，将用户的编码任务交由一组模型组成的团队执行：coder 在项目副本中写代码、supervisor 拦截有风险的命令、reviewer 核对结果、adversary 攻击通过项。支持在 Codex、Claude Code、Antigravity、OpenCode 和 Pi 中以原生 harness 运行，混合搭配模型并并行执行 agent。附带日志蒸馏（40 KB 压至 4 KB）、Smart Execution 并行测试构建、成本节省报告与运行地图查询。安装仅需 pipx 两条命令。
 
 ## 筛选速览
 
@@ -13,46 +13,46 @@ Bello 将一个编码任务交给 coder 执行，并在其外层提供四个可�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- coder 外四个可选角色（监督/评审/对抗/日志蒸馏）可独立开关，各自使用独立模型
-- 本地运行的微调 ModernBERT 日志蒸馏器压缩工具输出
-- Goal 模式按可测量目标持续运行并记录 GOAL_MAP.md
-- NNC 将旧对话历史压缩为摘要以支持长任务
+- 多 agent 协作：coder/supervisor/reviewer/adversary 互相检查
+- 在 Codex、Claude Code、Antigravity、OpenCode、Pi 等原生 harness 中运行
+- 日志蒸馏与 Smart Execution 减少模型调用与等待
+- 运行地图与成本卡片显示节省金额
 
 ## 适用场景
 
-- 用已有的 Codex/Claude Code 订阅降低每周用量
-- 让多个模型并行编码并互相检查结果
-- 对有可量化目标的任务持续迭代到评审通过
-- 压缩冗长工具输出以降低 API 等效成本
+- 用同一订阅额度跑更多编程 agent 任务
+- 让多个模型并行工作并互相审查代码结果
+- 压缩 agent 日志以降低调用成本
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: Bello runs a coding task through a coder and four optional parts: a runtime
-> L21: Antigravity), or from an API provider. The four components can be enabled or
+> L1: Bello. We claim you have no idea what your model can do. It suffers from an inefficient setup: it reads junk logs, w
+> L9:  0px)" type="video/mp4" srcset="../bello/docs/readme/img/small/feed-02-agents-light.avif"> Each model gets an effici
+> L24:  Reads less. Waits less. Log distiller: 40 KB of log in, 4 KB out, nothing rewritten, 22% cheaper. Smart Execution:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Makson179/Bello 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 445 --> 510
-    line [478, 505, 503, 451, 452, 453, 452, 451, 450, 450]
+    title "Makson179/Bello 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 444 --> 510
+    line [505, 503, 451, 452, 453, 452, 451, 450, 449]
 ```
 
-2026-11-25 478 → 2026-12-24 450（-28）
+2026-11-26 505 → 2026-12-25 449（-56）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b4e9ad8115cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cef8577bc0fe` · [字段定义](../../DATASET.md)*

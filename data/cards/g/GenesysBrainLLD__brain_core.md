@@ -45,13 +45,13 @@ GenesysBrain 为 agent 和人维护共享记忆：写入方将文本送入项目
 
 ```mermaid
 xychart-beta
-    title "GenesysBrainLLD/brain_core 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    title "GenesysBrainLLD/brain_core 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 49 --> 73
-    line [51, 71]
+    line [51, 71, 71]
 ```
 
-2026-12-21 51 → 2026-12-24 71（+20）
+2026-12-21 51 → 2026-12-25 71（+20）
 
 
 ---

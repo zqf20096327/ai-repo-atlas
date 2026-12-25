@@ -2,9 +2,9 @@
 
 ⭐ 440 · Jupyter Notebook · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/noahgift/Python-MLOps-Cookbook) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=Python-MLOps-Cookbook) · 个人维护
 
-**面向 MLOps 学习者的容器化 Flask 机器学习服务示例库**
+**MLOps 教程示例：容器化 Flask 预测服务部署到多家云**
 
-配套 Practical MLOps 书籍与 Duke/Coursera 课程的教学示例仓库：包含一个基于 MLB 球员身高预测模型的容器化 Flask 微服务，提供预测 CLI（cli.py）与模型重训练 CLI（utilscli.py），模型以 joblib 存储。演示容器构建、GitHub Actions 自动化、以及部署到 AWS（Lambda/SAM、App Runner、Elastic Beanstalk、Copilot）、GCP（Cloud Run、App Engine、GKE）与 Azure 的多种方式。仓库部分章节标注 In progress。
+配套 Practical MLOps 书籍与 Duke Coursera 课程的示例仓库：一个容器化的 Flask 机器学习微服务，提供 MLB 球员身高预测 CLI 与 HTTP 接口，并支持模型重训练。仓库演示 Makefile、测试、lint、GitHub Actions 自动构建镜像并推送到 GitHub Container Registry 与 Docker Hub 的 DevOps/MLOps 流程，随后给出部署到 AWS（Lambda/SAM、App Runner、Copilot、Elastic Beanstalk）、GCP（Cloud Run、App Engine、GKE）与 Azure App Services 的多目标部署食谱。部分章节标注为进行中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两个 CLI 工具：身高预测与模型重训练
-- Flask 微服务支持本地运行与 Docker 容器化
-- GitHub Actions 自动构建并推送镜像到 GHCR 与 Docker Hub
-- 覆盖 AWS/GCP/Azure 多种部署目标清单
+- 提供预测 CLI（cli.py）与重训练 CLI（utilscli.py）两个命令行工具
+- Flask 预测微服务支持本地运行与 Docker 容器化运行
+- GitHub Actions 自动构建镜像并推送至 GHCR 与 Docker Hub
+- 提供 AWS Lambda/SAM、App Runner、GCP Cloud Run 等多种部署食谱
 
 ## 适用场景
 
-- 学习如何将机器学习模型打包成 Flask 微服务
-- 照着示例练习把容器部署到 AWS Lambda 或 Cloud Run
-- 以该仓库为模板搭建自己的 MLOps 工程脚手架
+- 作为 MLOps 课程与书籍的动手练习起点
+- 参考如何把 Flask 预测服务容器化并部署到 AWS/GCP/Azure
+- 学习 GitHub Actions 自动构建与推送容器镜像的配置
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L4: # Python MLOps Cookbook
+> L103: With the project using DevOps/MLOps best practices including linting, testing, and deployment, this project can be
 > L202: **Learn MLOps end to end:** Machine Learning with Databricks and MLflow (Coursera) · MLOps specialization, Duke (C
 
 ## 星数曲线
@@ -45,13 +46,13 @@
 ```mermaid
 xychart-beta
     title "noahgift/Python-MLOps-Cookbook 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
     y-axis "stars" 438 --> 441
     line [439, 440, 440]
 ```
 
-2026-11-25 439 → 2026-12-24 440（+1）
+2026-11-26 439 → 2026-12-25 440（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `bd8b090162ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `494893f6d875` · [字段定义](../../DATASET.md)*

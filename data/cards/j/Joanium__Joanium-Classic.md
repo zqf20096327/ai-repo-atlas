@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Joanium/Joanium-Classic 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 31 --> 34
-    line [32, 33, 33]
+    title "Joanium/Joanium-Classic 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 32 --> 34
+    line [33, 33]
 ```
 
-2026-11-25 32 → 2026-12-24 33（+1）
+2026-11-26 33 → 2026-12-25 33（+0）
 
 
 ---

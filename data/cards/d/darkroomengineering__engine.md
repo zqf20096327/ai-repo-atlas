@@ -46,12 +46,12 @@ Engine 是一个配置安装器：为 Claude Code、Codex CLI 和 Google Antigra
 ```mermaid
 xychart-beta
     title "darkroomengineering/engine 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-18", "2026-12-24"]
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18", "2026-12-25"]
     y-axis "stars" 56 --> 59
     line [58, 57, 58, 58]
 ```
 
-2026-12-13 58 → 2026-12-24 58（+0）
+2026-12-13 58 → 2026-12-25 58（+0）
 
 
 ---

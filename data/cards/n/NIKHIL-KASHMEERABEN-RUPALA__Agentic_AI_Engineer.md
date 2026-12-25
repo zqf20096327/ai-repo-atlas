@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    title "NIKHIL-KASHMEERABEN-RUPALA/Agentic_AI_Engineer 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-14", "2026-12-24", "2026-12-25"]
     y-axis "stars" 16 --> 20
-    line [19, 18, 17]
+    line [19, 18, 17, 17]
 ```
 
-2026-11-25 19 → 2026-12-24 17（-2）
+2026-11-26 19 → 2026-12-25 17（-2）
 
 
 ---

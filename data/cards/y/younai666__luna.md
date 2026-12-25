@@ -41,6 +41,18 @@ Flutter/Rust/Kotlin 构建的 Android 应用，提供角色私聊、群聊、语
 > L35: 1. Open the **Luna** chat. Tap the top-right settings button, then **模型 → 文本模型**. Choose an OpenAI-compatible, Anth
 > L7: Bring your own text model service. Providers may charge for requests. Voice and image generation are optional.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "younai666/luna 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 8 --> 11
+    line [10, 9]
+```
+
+2026-12-24 10 → 2026-12-25 9（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `73e74091981e` · [字段定义](../../DATASET.md)*

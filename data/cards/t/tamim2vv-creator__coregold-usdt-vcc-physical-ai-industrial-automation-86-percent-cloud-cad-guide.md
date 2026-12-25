@@ -44,13 +44,13 @@ README 介绍 CoreGold 平台：用户存入 USDT（TRON/TRC20 网络）后可�
 
 ```mermaid
 xychart-beta
-    title "tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "tamim2vv-creator/coregold-usdt-vcc-physical-ai-industrial-automation-86-percent-cloud-cad-guide 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 4 --> 92
-    line [11, 34, 37, 64, 70, 78, 83, 85]
+    line [11, 34, 37, 64, 70, 78, 83, 85, 85]
 ```
 
-2026-12-14 11 → 2026-12-24 85（+74）
+2026-12-14 11 → 2026-12-25 85（+74）
 
 
 ---

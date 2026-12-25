@@ -43,6 +43,18 @@
 > L31: **HearthPilot-Client**（简称 `HPC`）是围绕上游开源项目 **`HearthPilot`** 构建的**第三方非官方模型训练与评测客户端（Evaluation & Training Client）**（独
 > L40: - **MIT 开放策略评测协议（`hpc-protocol`）**：面向不熟悉 PyTorch 或 `.NET` 的算法学习者，提供轻量级模板仓 `packages/hpc-strategy-template`（MIT 协议）。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xingbofeng/HearthPilot-Client 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 69 --> 74
+    line [70, 73]
+```
+
+2026-12-24 70 → 2026-12-25 73（+3）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a481d72aacf` · [字段定义](../../DATASET.md)*

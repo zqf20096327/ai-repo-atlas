@@ -2,9 +2,9 @@
 
 ⭐ 171 · Java · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ThinkOffApp/tensorfold-android) · 组织维护
 
-**Android 离线语音与文字聊天应用，模型在手机 GPU 上运行**
+**安卓离线语音文字聊天应用：模型完全在手机 GPU/NPU 上运行**
 
-名为 LocalFrontier 的 Android 应用，由 TensorFold 引擎驱动，内置四款模型（最大 Qwen4-35B-A3B，约 47 GB），通过 Vulkan 在手机 GPU 上运行，MoE 层专家权重按需从存储读取并带缓存。提供语音识别与语音回复（均在端上）、Canvas 模式运行模型生成的 HTML、OpenAI 兼容本地 API 供其他应用或同网设备调用。要求 12 GB 以上内存与 Vulkan 1.2；可通过 Releases 下载 APK、Google Play 测试版或从源码构建。
+Android 应用 LocalFrontier，通过 TensorFold 引擎在手机本机运行四个模型（LFM3-1.7B 至 Qwen4-35B-A3B），语音识别与语音回复均在设备上完成，无云调用。要求 12 GB 以上内存、Vulkan 1.2 与模型所需存储空间（约 4–49 GB）。MoE 层的专家按需从存储读取，Fast 模式在特定 Snapdragon NPU 上读取提示词。提供 OpenAI 兼容 API 供本机其他应用或同 Wi-Fi 设备调用，另含 Canvas、工具调用、手机语音控制等版本差异功能。应用为 AGPL-3.0，引擎为 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 四款模型可选，最大 Qwen4-35B-A3B 约 47 GB，运行在手机 GPU（Vulkan）
-- Fast 模式在 Snapdragon 的 Hexagon NPU 上读取提示词
-- TensorFold Connect 提供 OpenAI 兼容本地 API 与服务器模式
-- 端上语音识别与语音合成，无网络回退
+- 四个模型可选，最大 Qwen4-35B-A3B（约 47 GB）在手机上运行
+- MoE 专家按需从存储读取加有界缓存，突破手机内存限制
+- Fast 模式在 Snapdragon Hexagon NPU (v81) 上读取提示词
+- OpenAI 兼容 API：本机应用与同 Wi-Fi 设备可共享该模型
 
 ## 适用场景
 
-- 无网络环境下在手机上进行语音或文字对话
-- 把手机作为局域网内的私有模型服务器供笔记本调用
-- 让本地模型执行定时器、日历、笔记等设备端操作
+- 无网络或不愿使用云端时在手机上离线对话
+- 把手机当作局域网内的私有模型服务器
+- 语音方式控制手机操作其他应用
+- 在聊天中生成并运行 HTML 页面（Canvas）
 
 ## 场景标签
 
-`聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7:  Offline voice and text chat on Android. Choose from four AI models, up to Qwen4-35B, all running on the phone
-> L98: No server and no cloud calls: the language models, speech recognition and spoken replies all run on the phone.
-> L111: - **On-device voice (`SpeechLoop`, `SpeechText`):** Android's own on-device speech recogniser and text-to-speech, 
+> L117: No server and no cloud calls: the language models, speech recognition and spoken replies all run on the phone.
+> L104: LocalFrontier shares its on-device model through an OpenAI-compatible API, so other software can use a
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "ThinkOffApp/tensorfold-android 星数(近 14 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "ThinkOffApp/tensorfold-android 星数(近 15 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 0 --> 186
-    line [13, 80, 115, 127, 143, 154, 157, 160, 162, 163, 164, 167, 170, 171]
+    line [13, 80, 115, 127, 143, 154, 157, 160, 162, 163, 164, 167, 170, 171, 171]
 ```
 
-2026-12-10 13 → 2026-12-24 171（+158）
+2026-12-10 13 → 2026-12-25 171（+158）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `4d49046000fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5fd369c9dad2` · [字段定义](../../DATASET.md)*

@@ -46,13 +46,13 @@ Embodied Studio 将机器人任务从简短规格推进到被评测的 MLLM 策�
 
 ```mermaid
 xychart-beta
-    title "YS-IMTech/EmbodiedStudio 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 7 --> 14
-    line [8, 13]
+    title "YS-IMTech/EmbodiedStudio 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 7 --> 19
+    line [8, 13, 18]
 ```
 
-2026-12-23 8 → 2026-12-24 13（+5）
+2026-12-23 8 → 2026-12-25 18（+10）
 
 
 ---

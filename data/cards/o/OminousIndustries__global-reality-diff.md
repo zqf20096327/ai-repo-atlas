@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "OminousIndustries/global-reality-diff 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24"]
+    title "OminousIndustries/global-reality-diff 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25"]
     y-axis "stars" 4 --> 11
-    line [5, 7, 9, 10]
+    line [5, 7, 9, 10, 10]
 ```
 
-2026-12-17 5 → 2026-12-24 10（+5）
+2026-12-17 5 → 2026-12-25 10（+5）
 
 
 ---

@@ -41,6 +41,18 @@
 > L13: It is built for turning raw web, forum or Q&A data into a clean corpus for Turkish LLM pre-training, fine-tuning or
 > L206:     P2 --> LLM[LLM pre-training /<br/>fine-tuning / RAG]
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "brs-aydin/parqclean 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `6ada68a81940` · [字段定义](../../DATASET.md)*

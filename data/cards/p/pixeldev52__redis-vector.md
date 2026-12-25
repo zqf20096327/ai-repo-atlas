@@ -40,6 +40,18 @@
 > L3:  Status Active&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026
 > L59: Redis is a trademark of Redis Ltd. Redis Vector here refers to the vector indexing and search capability built into
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "pixeldev52/redis-vector 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 197
+    line [50, 184]
+```
+
+2026-12-24 50 → 2026-12-25 184（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `eb1b7429636f` · [字段定义](../../DATASET.md)*

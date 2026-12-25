@@ -45,12 +45,12 @@ TSForecasting 是一个 Python 库，把时间序列预测流程组织为预处�
 ```mermaid
 xychart-beta
     title "TsLu1s/tsforecasting 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-25 31 → 2026-12-24 31（+0）
+2026-11-26 31 → 2026-12-25 31（+0）
 
 
 ---

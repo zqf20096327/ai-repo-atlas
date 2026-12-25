@@ -41,6 +41,18 @@
 > L43: > We do the opposite — **the bridge plugs into your native Codex.**
 > L159: (the only one you touch), **8766** is Muse's dispatch interface.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Gdi01d/Muse-Codex-Bridge 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1eb6b27b0831` · [字段定义](../../DATASET.md)*

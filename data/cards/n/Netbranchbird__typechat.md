@@ -40,6 +40,18 @@ Typechat 是一个面向 Windows 10/11 的桌面团队聊天客户端，提供�
 > L1: Typechat - Real-Time Team Chat Client for Windows 10/11
 > L59: Typechat is a product name referenced here for descriptive purposes. Windows is a trademark of Microsoft Corporatio
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Netbranchbird/typechat 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 204
+    line [47, 190]
+```
+
+2026-12-24 47 → 2026-12-25 190（+143）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `fc7679f1d19c` · [字段定义](../../DATASET.md)*

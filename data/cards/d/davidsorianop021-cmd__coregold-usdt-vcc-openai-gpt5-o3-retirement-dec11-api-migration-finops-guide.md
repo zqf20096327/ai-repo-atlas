@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "davidsorianop021-cmd/coregold-usdt-vcc-openai-gpt5-o3-retirement-dec11-api-migration-finops-guide 星数(近 10 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 7 --> 97
-    line [14, 21, 44, 47, 73, 74, 82, 87, 90]
+    line [14, 21, 44, 47, 73, 74, 82, 87, 90, 90]
 ```
 
-2026-12-13 14 → 2026-12-24 90（+76）
+2026-12-13 14 → 2026-12-25 90（+76）
 
 
 ---

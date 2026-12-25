@@ -2,9 +2,9 @@
 
 ⭐ 94 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arthurpanhku/DocSentinel) · 个人维护
 
-**面向安全团队的 AI SSDLC 文档评估与合规平台**
+**面向安全团队的 AI SSDLC 评估平台：自动分析文档并产出风险与整改**
 
-以证据驱动的 AI SSDLC 控制平面：安全团队提交安全问卷、设计文档或审计报告后，经多格式解析（PDF/Word/Excel/PPT/文本）与 RAG 知识库检索，由六个分阶段 Agent 生成风险分级、合规缺口与整改建议的结构化报告；Agent 输出仅作为提案，经确定性策略校验、审计留痕后须人工审批。架构为 React 控制台 + FastAPI 服务 + MCP/A2A 网关，可接入本地审查流程、CI/CD 与多 Agent 平台。
+DocSentinel 定位为证据驱动的 AI SSDLC 控制平面，由 React 控制台、FastAPI 服务与 MCP/A2A 代理网关组成。它解析 PDF/Word/Excel/PPT 等文档，调用 LangGraph 编排的六个阶段化 AI agent（需求、设计、开发、测试、部署、运维），输出分级安全风险、ISO 27001/PCI DSS 等合规缺口与整改步骤；内置 RAG 知识库（Chroma）供策略文档检索。Agent 输出仅作为提案，经确定性策略校验后仍需人工审批。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 六个 SSDLC 阶段 Agent：需求、设计（STRIDE/DREAD 威胁建模）、开发、测试、部署、运营
-- 证据优先策略：AI 摘要不能替代 SARIF、测试报告、SBOM 或来源证明
-- RAG 知识库按阶段分区，基于 Chroma 存储、可选 LightRAG 图工件
-- MCP 与 A2A 1.0 网关对外部 Agent 开放评估能力但不授予审批权
+- 多格式文档解析为统一格式并做安全问卷/报告自动评估
+- STRIDE/DREAD 威胁建模与威胁证据 critic（supported/contradicted/insufficient_evidence 判定）
+- RAG 知识库按 SSDLC 阶段分集合检索，持久化于 Chroma
+- MCP 与 A2A 双协议网关，agent 输出不含审批权限，保留人工放行
 
 ## 适用场景
 
-- 自动化安全问卷与设计文档的首轮评审与差距分析
-- 对 SAST/DAST 报告做分诊、优先级排序并映射到威胁模型
-- 上传企业安全政策与标准，做有据可查的合规评估
-- 在发布前由人工审批 AI 生成的控制证据与放行决策
+- 上传安全问卷与设计文档，自动产出风险清单与合规缺口
+- 在需求与设计阶段提前做威胁建模，减少发布前评审压力
+- 通过 MCP 将安全评估能力接入 Claude Desktop/Cursor 等编码 agent
+- 上传组织内部安全策略构建 RAG 知识库以统一评估口径
 
 ## 场景标签
 
-`多智能体` `文档解析` `RAG` `网络安全` · 领域:Agent 开发
+`网络安全` `RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L26: **DocSentinel** is an evidence-driven **AI SSDLC control plane** for security
-> L142: Six dedicated AI agents, each with phase-specific skills, prompts, and knowledge base collections. Run individual 
-> L151: Submit security questionnaires, design documents, or audit reports. DocSentinel analyzes them using configured LLM
+> L51: - **Multi-format input**: PDF, Word, Excel, PPT, text — parsed into a unified format for the LLM.
+> L53: - **Multiple LLMs**: Use OpenAI, Claude, Qwen, or **Ollama** (local) via a single interface.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "arthurpanhku/DocSentinel 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-25"]
     y-axis "stars" 89 --> 95
     line [90, 92, 93, 94, 94]
 ```
 
-2026-11-25 90 → 2026-12-24 94（+4）
+2026-11-26 90 → 2026-12-25 94（+4）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `bd880ce776b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `4547d4823c37` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L9:  🧰 Run the Setup
 > L59: Llama Factory is an open source project maintained by its own contributors. Model weights, tokenizers, and training
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chaochavez6098/llama-factory 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 198
+    line [49, 185]
+```
+
+2026-12-24 49 → 2026-12-25 185（+136）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cd4cc0edf99a` · [字段定义](../../DATASET.md)*

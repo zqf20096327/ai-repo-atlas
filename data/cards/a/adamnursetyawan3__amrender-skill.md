@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adamnursetyawan3/amrender-skill 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 2 --> 18
-    line [3, 17]
+    title "adamnursetyawan3/amrender-skill 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 22
+    line [3, 17, 21]
 ```
 
-2026-12-21 3 → 2026-12-24 17（+14）
+2026-12-21 3 → 2026-12-25 21（+18）
 
 
 ---

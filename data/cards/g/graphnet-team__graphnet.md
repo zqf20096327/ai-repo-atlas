@@ -43,13 +43,13 @@ GraphNeT 是面向中微子望远镜（IceCube、KM3NeT 等）的开源 Python �
 
 ```mermaid
 xychart-beta
-    title "graphnet-team/graphnet 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-18", "2026-12-24"]
-    y-axis "stars" 119 --> 123
-    line [120, 121, 122, 122]
+    title "graphnet-team/graphnet 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    y-axis "stars" 120 --> 123
+    line [121, 122, 122]
 ```
 
-2026-11-25 120 → 2026-12-24 122（+2）
+2026-11-26 121 → 2026-12-25 122（+1）
 
 
 ---

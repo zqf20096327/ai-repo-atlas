@@ -46,12 +46,12 @@ VS Code 扩展，提供 AI agent 技能/工作流/规则的图形化管理：d3-
 ```mermaid
 xychart-beta
     title "Zaious/Antigravity-Skills-Chronicle 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-25 40 → 2026-12-24 40（+0）
+2026-11-26 40 → 2026-12-25 40（+0）
 
 
 ---

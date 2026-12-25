@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "liuxiaomingskm/AI-Privacy-Guardrail 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 98 --> 100
     line [99, 99]
 ```
 
-2026-12-21 99 → 2026-12-24 99（+0）
+2026-12-21 99 → 2026-12-25 99（+0）
 
 
 ---

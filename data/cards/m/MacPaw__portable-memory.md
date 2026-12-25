@@ -47,12 +47,12 @@ MacPaw 提出的开放记忆格式：`.mem` 包由 JSONL 文件 + manifest + 校
 ```mermaid
 xychart-beta
     title "MacPaw/portable-memory 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-24"]
+    x-axis ["2026-12-12", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-24 10（+0）
+2026-12-12 10 → 2026-12-25 10（+0）
 
 
 ---

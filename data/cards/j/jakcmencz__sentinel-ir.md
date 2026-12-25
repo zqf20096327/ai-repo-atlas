@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jakcmencz/sentinel-ir 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 18 --> 24
-    line [19, 23]
+    title "jakcmencz/sentinel-ir 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 18 --> 26
+    line [19, 23, 25]
 ```
 
-2026-12-23 19 → 2026-12-24 23（+4）
+2026-12-23 19 → 2026-12-25 25（+6）
 
 
 ---

@@ -40,6 +40,18 @@
 > L19: A is a solo Python developer who builds internal tools for small clients. A has run Chatdev for about a year, mostl
 > L31: I write the brief as a single sentence with the stack named explicitly, then let the task decomposition step split 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "malhotradarya/chatdev 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 200
+    line [45, 186]
+```
+
+2026-12-24 45 → 2026-12-25 186（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `529f52607577` · [字段定义](../../DATASET.md)*

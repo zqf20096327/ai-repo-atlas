@@ -2,9 +2,9 @@
 
 ⭐ 249 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DecapodLabs/decapod) · [官网](https://decapodlabs.ai) · 组织维护
 
-**为编码 agent 提供仓库级治理内核与验证证据追踪**
+**为 AI 编码 agent 提供仓库内治理内核：意图共享与提交级证明**
 
-Decapod 是一个 Rust CLI 治理内核，为编码 agent 提供持久化状态、强制边界和提交绑定的验证证据。它将需求、决策、任务所有权和验证证据随仓库保存，跨 agent 与会话延续；agent 通过记录意图、认领任务、在隔离工作区执行、运行验证、输出可检验的 proof artifact。支持本地与云端后端，包含嵌入式工程 Constitution 参考层。安装通过 cargo binstall，每仓库执行一次 init。
+Decapod 是一个 Rust 编写的本地优先、无守护进程的治理内核 CLI，把项目意图、约束、任务所有权与验证状态存进仓库的 .decapod/ 目录。它不替代编码 agent，而是在 agent 工作循环中提供项目指引：编辑前读取意图、在隔离 Git worktree 工作、对候选提交运行真实验证检查、产出可审查的证明工件，未解决事项可跨会话与跨 agent 交接。支持本地或远端 Buildkite 预检，内置可社区贡献的工程 Constitution 参考层，项目可用 OVERRIDE.md 覆盖。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@ Decapod 是一个 Rust CLI 治理内核，为编码 agent 提供持久化状态�
 
 ## 能力要点
 
-- 持久化治理状态存于仓库 .decapod/ 目录，跨 agent 与会话延续
-- 多 agent 并发认领任务与隔离工作区，冲突显式可见
-- 验证证据绑定变更，失败检查保持未完成状态可追溯
-- 本地优先、无守护进程，默认本地验证，可选 Buildkite 远程预检
+- 提交绑定的验证检查与可审查证明工件
+- 隔离 Git worktree 与任务所有权/重叠检查
+- 跨会话与跨 agent 的未完成义务交接
+- 嵌入全局 Constitution + 项目级 OVERRIDE.md 覆盖
 
 ## 适用场景
 
-- 多个编码 agent 并行开发时明确任务所有权与边界
-- 跨会话/交接时保留未满足需求与验证状态
-- 要求变更完成须有可检验证据的团队协作流程
+- 多个编码 agent 并行开发时保持任务边界与所有权清晰
+- PR 打开前证明每个提交通过了项目要求的检查
+- 会话重置或换 agent 后恢复计划、决策与验证状态
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Metacognition for AI agents.
+> L18:  Decapod governance kernel: persistent state, enforced boundaries, and commit-bound proof.
 > L92: Decapod is a **Rust CLI**. Each invocation runs, returns its result, and exits. It is local-first and daemonless.
 
 ## 星数曲线
@@ -45,13 +45,13 @@ Decapod 是一个 Rust CLI 治理内核，为编码 agent 提供持久化状态�
 ```mermaid
 xychart-beta
     title "DecapodLabs/decapod 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-25"]
     y-axis "stars" 239 --> 250
     line [240, 242, 243, 242, 243, 242, 243, 249, 249]
 ```
 
-2026-11-25 240 → 2026-12-24 249（+9）
+2026-11-26 240 → 2026-12-25 249（+9）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `6623debdc9c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0a358e6b5de5` · [字段定义](../../DATASET.md)*

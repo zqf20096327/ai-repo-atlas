@@ -45,12 +45,12 @@ DeepSeek Harness 的社区插件，通过 ctx.memory 能力接缝提供跨会话
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-memento 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 146 --> 148
-    line [147, 147]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 146 --> 149
+    line [147, 148]
 ```
 
-2026-11-25 147 → 2026-12-24 147（+0）
+2026-11-26 147 → 2026-12-25 148（+1）
 
 
 ---

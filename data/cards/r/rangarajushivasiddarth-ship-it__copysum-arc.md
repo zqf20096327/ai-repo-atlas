@@ -41,6 +41,18 @@
 > L7: It is a zero-dependency Node.js ESM (`>=20`) toolkit with a CLI, TypeScript types (`index.d.ts`), and a local HTTP s
 > L70: - **Checksums alone do not stop neighbor swaps.** The model copied every alias check digit cleanly (`vaultErrors=0`
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rangarajushivasiddarth-ship-it/copysum-arc 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `34030ec42292` · [字段定义](../../DATASET.md)*

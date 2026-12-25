@@ -47,12 +47,12 @@ IBM 相关团队（BiomedSciAI）维护的生物医学基础模型包：支持 s
 ```mermaid
 xychart-beta
     title "BiomedSciAI/biomed-multi-omic 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-25 64 → 2026-12-24 64（+0）
+2026-11-26 64 → 2026-12-25 64（+0）
 
 
 ---

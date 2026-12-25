@@ -2,9 +2,9 @@
 
 ⭐ 231 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
-**无操作系统的 Rust 内核直接在手机上运行 LLM**
+**用 Rust 内核让手机脱离操作系统直接运行 LLM 的研究项目**
 
-用 Rust 编写的 no_std 裸机内核，通过 fastboot 加载到 POCO F3 内存后直接运行 GGUF 格式语言模型（Qwen3.5 0.8B、SmolLM2、TinyLlama 等），不依赖 Linux 或 Android；断电重启即恢复 Android，不写入手机存储。同一推理核心以四种形式运行：裸机、Android 应用（JNI）、主机命令行工具 bmllm、QEMU 模拟。含 8 核并行推理、热保护停机、与 llama.cpp 逐 token 一致性验证。当前为 alpha 阶段，裸机仅支持 POCO F3 一款机型，仅 CPU 推理，不支持大型 MoE 模型。
+一个以 no_std Rust 内核为核心的实验项目：通过 fastboot 将内核加载进 RAM，绕过 Android/Linux 直接在小米 POCO F3 的 8 核 CPU 上运行 GGUF 格式语言模型，并提供触屏、USB 串口和 USB 网页三种聊天界面，长按电源可回到 Android，不写入手机存储。同一推理内核还提供 Android 应用（JNI 调用）、命令行工具 bmllm 和 QEMU 仿真三种运行方式。README 声明为 alpha 阶段的开发者预览，裸机模式仅支持 POCO F3 一款机型；需要解锁 bootloader，GPU 加速仅覆盖 27B 三值模型，无 NPU 加速。
 
 ## 筛选速览
 
@@ -14,22 +14,23 @@
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Rust no_std 内核从 fastboot 直接引导进 LLM，不写入手机存储
-- 一套推理核心四端运行：裸机、Android 应用、CLI、QEMU
-- 标量与 ARM NEON/dot-product 双后端，量化内核与 llama.cpp 输出逐 token 一致
-- 热保护、看门狗与 failsafe 机制保障返回 Android
+- 免操作系统裸机运行：fastboot boot 加载进 RAM，不写入手机存储
+- 一套推理内核四种运行方式：裸机、Android 应用、命令行 bmllm、QEMU
+- ARM NEON/dot-product 与可移植标量双后端，量化核与 llama.cpp 输出逐 token 一致（测试提示词上）
+- 内置热停机与 panic/挂起自恢复等 failsafe 机制
 
 ## 适用场景
 
-- 在旧 Android 手机上无需操作系统直接运行小型语言模型
-- 在电脑上通过 QEMU 体验裸机 LLM 内核
-- 在 ARM64 设备上做推理性能与功耗基准测试
+- 在无操作系统的裸机 ARM64 环境下体验本地 LLM 推理
+- 用 QEMU 或桌面命令行研究 bare-metal 推理内核的实现
+- 在 Android 应用中加载自己的 GGUF 模型做聊天与基准测试
+- 对比同一机型上裸机与 llama.cpp 的推理性能
 
 ## 场景标签
 
@@ -37,22 +38,22 @@
 
 ## 证据(README 行号)
 
-> L23: So we wrote a kernel in Rust that does one job: **think**. It loads into RAM
-> L24: over USB, starts all 8 CPU cores, draws its own chat screen and runs the model.
+> L6:  Just a Rust kernel that boots a phone straight into a language model.
+> L66: |**Bare metal**|Xiaomi POCO F3 (`alioth`, Snapdragon 870)|A freestanding `no_std` kernel, booted into RAM over USB.
 > L71: All four share one inference core (`crates/inference-core`) with a portable
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "quanliew28/baremetal.llm 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 14 --> 197
-    line [29, 182]
+    title "quanliew28/baremetal.llm 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 251
+    line [29, 182, 231]
 ```
 
-2026-12-23 29 → 2026-12-24 182（+153）
+2026-12-23 29 → 2026-12-25 231（+202）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f9edf78cd75b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `85775acbfa29` · [字段定义](../../DATASET.md)*

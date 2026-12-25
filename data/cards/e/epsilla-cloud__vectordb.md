@@ -44,13 +44,13 @@ Epsilla 是一个用 C++ 实现的开源向量数据库，核心采用并行图�
 
 ```mermaid
 xychart-beta
-    title "epsilla-cloud/vectordb 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 872 --> 875
-    line [874, 873, 873]
+    title "epsilla-cloud/vectordb 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 872 --> 874
+    line [873, 873]
 ```
 
-2026-11-25 874 → 2026-12-24 873（-1）
+2026-11-26 873 → 2026-12-25 873（+0）
 
 
 ---

@@ -44,13 +44,13 @@ Express 后端 + Vite/React 前端的自托管 AI 网关，对外暴露 OpenAI �
 
 ```mermaid
 xychart-beta
-    title "ahwanulm/AMRouter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    title "ahwanulm/AMRouter 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-24", "2026-12-25"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 15]
+    line [15, 16, 15, 15]
 ```
 
-2026-11-25 15 → 2026-12-24 15（+0）
+2026-11-26 15 → 2026-12-25 15（+0）
 
 
 ---

@@ -46,12 +46,12 @@ FreeDive 是面向 Windows 10/11 与 Linux（beta）的语音与屏幕 agent：�
 ```mermaid
 xychart-beta
     title "lucaslessapacheco/freedive 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-24 3（+0）
+2026-12-23 3 → 2026-12-25 3（+0）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 298 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/taxueseek/argo) · 组织维护 · 中文 README
 
-**为 AI agent 提供跨 300+ 源的搜索、深研与证据核验**
+**面向 AI agent 的多引擎搜索与证据核验工具（MCP/CLI）**
 
-Argo 是面向 AI agent 的开源本地+网络搜索、网页抓取与证据核验引擎：按查询的领域与语言路由到学术、金融、代码、新闻等数百个源，覆盖 18 种语言，支持本地文件与代码检索（local-seek）；无 API key 时回退到免 key 引擎，并对抓取的整页文本做事实核验（--verify/--numverify）。以 MCP 服务器（15 个工具）、CLI 与 Skill 三种形态提供，内置 argo-rank 排序库，含 fast/auto/deep/budget 四种预算模式与 SSRF 防护、密钥脱敏等默认安全措施。需 Python 3.9+ 与 Node.js 18+。
+开源的本地+网页搜索、网页抓取与证据核验引擎，专为 AI agent 构建。按查询的领域与语言路由到数百个来源（学术/金融/代码/新闻）并支持 18 种语言，无 API key 时回退到免密钥引擎；提供 --verify 全页取证、数值交叉核验、紧凑 token 输出与 15 个 MCP 工具。通过 MCP/Skill/CLI 形式接入 Claude Code、Codex、Cursor、DSH 等 agent 运行时；需要 Python 3.9+ 与 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@ Argo 是面向 AI agent 的开源本地+网络搜索、网页抓取与证据核�
 
 ## 能力要点
 
-- 跨数百个源的领域+18 语言查询路由，含学术/金融/代码分类通道
-- 整页抓取的事实核验（--verify）与数值交叉校验（--numverify）
-- 免 key 引擎回退，可选 DeepSeek/Tavily/Exa 等密钥
-- MCP（15 工具）/CLI/Skill 三种接入形态，40%+ token 压缩的 agent 输出
+- 免密钥引擎回退，API key 可选（DEEPSEEK/TAVILY/EXA 等）
+- 按领域与语言的查询路由，覆盖学术/金融/代码等域
+- --verify 与 --numverify 证据评分与数值核验
+- --yaml/--agent 紧凑输出与 15 个 MCP 工具
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 具备带证据核验的网络搜索能力
-- 生成带引用清单与质量门控的深度研究档案
-- 用 BM25F+FTS5 检索本地笔记与代码
-- 无人值守批处理场景下按每日/每月配额限制搜索开销
+- 给 Claude Code/Codex 等 agent 接入统一网页搜索
+- 学术/金融问题的多来源检索与引用核验
+- 本地笔记与代码的混合检索（local-seek）
+- 无人值守批处理场景下的配额受限搜索
 
 ## 场景标签
 
-`网页抓取` `科研工具` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L33: **Argo** is an open-source **local + web search**, web-fetch, and evidence-verification engine **purpose-built for 
+> L36: > - **Runs in**: XiaoDou (小豆), Grok bot, Claude Code, Codex, Cursor, WorkBuddy, Antigravity, DeepSeek Harness (DSH)
 > L38: > - **Built for Agent Context**: Self-describing offline flags (`argo search --schema`), lossless compact `--yaml` 
-> L47:   claude mcp add argo -- npx -y argo-search
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "taxueseek/argo 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 284 --> 298
-    line [285, 286, 287, 291, 292, 293, 294, 293, 295, 294, 295, 296, 297, 297]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 284 --> 299
+    line [285, 286, 287, 291, 292, 293, 294, 293, 295, 294, 295, 296, 297, 298]
 ```
 
-2026-11-25 285 → 2026-12-24 297（+12）
+2026-11-26 285 → 2026-12-25 298（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `bf3ba9c5eda9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bf6d9a89aeae` · [字段定义](../../DATASET.md)*

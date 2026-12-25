@@ -41,6 +41,18 @@ Ocean 是一个本地优先的 AI 工作运行层：将项目、任务、决策�
 > L15: client through one runtime, with no hosted service in between.
 > L127: |🔌 **One-command client setup**|`ocean clients apply` wires MCP and hooks into every installed client, journaled a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "amoree-code/ocean 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e75d26409b8c` · [字段定义](../../DATASET.md)*

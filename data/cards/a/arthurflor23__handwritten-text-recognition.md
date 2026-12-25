@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "arthurflor23/handwritten-text-recognition 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-09", "2026-12-14", "2026-12-24"]
-    y-axis "stars" 306 --> 312
-    line [307, 308, 310, 311, 311]
+    title "arthurflor23/handwritten-text-recognition 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-14", "2026-12-25"]
+    y-axis "stars" 307 --> 312
+    line [308, 310, 311, 311]
 ```
 
-2026-11-25 307 → 2026-12-24 311（+4）
+2026-11-26 308 → 2026-12-25 311（+3）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 85 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gpillon/ignis) · 个人维护
 
-**单卡 RTX 上的 Qwen 模型推理引擎，服务编码 agent**
+**面向 NVIDIA RTX 单卡、为编码 agent 负载设计的推理引擎**
 
-Rust 核心 + C++/CUDA 内核的单 GPU 推理引擎，专门服务 Qwen 系列模型（Qwen4-35B-A3B MoE、Qwen3.8-27B 稠密、125B Flash-Next MoE、Qwen-Image-2.1-Turbo），面向一个主 agent 加若干子 agent 并发访问同一张卡的负载：多解码通道、按字节预算的 paged KV cache、会话状态跨请求保留、无 token 决策接口 /v1/decide。通过 OpenAI 兼容 HTTP API 提供，Playground、Monitor 与 Prometheus 指标内置在单一二进制中。发布版按 compute capability 8.6 与 12.0 构建，仅支持 RTX 30 系列起 12 GB 以上的 NVIDIA RTX 卡，Flash-Next、NVFP4 与图像模型仅限 32 GB 以上 Blackwell 卡。
+用 Rust 与 C++/CUDA 实现的单卡推理引擎，专注在 RTX 显卡上服务 Qwen 系列模型（Qwen4-35B-A3B、Qwen3.8-27B/125B Flash-Next MoE、Qwen-Image-2.1-Turbo），负载形态围绕一个主 agent 加多个 subagent 并发访问同一张卡：最多 8 条常驻解码 lane、按字节预算的 paged KV cache、会话状态跨请求保持、无需解码 token 的 /v1/decide 决策端点。通过 OpenAI 兼容 API 提供流式补全与图像生成，内置 Playground、Monitor 与 Prometheus 指标。发布物为 Windows/Linux 二进制与容器镜像，需 RTX 30 系列起 12GB 以上显存。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Rust 核心 + C++/CUDA 内核的单 GPU 推理引擎，专门服务 Qwen 系列�
 
 ## 能力要点
 
-- OpenAI 兼容 API + Playground + Monitor + Prometheus 指标合于单一二进制
-- 服务器不重启即可在多个 Qwen 模型间切换，空闲模型 5 分钟后卸载
-- 按显卡档位自动选择权重文件并下载（NVFP4/trellis 编码多种规格）
-- 图像模型支持生成与编辑（最多十张输入图），提示词可由 27B 先改写
+- OpenAI 兼容 API、Playground、Monitor 与 Prometheus 指标打包在单个二进制
+- 服务器可在不重启的情况下切换已加载模型，空闲 5 分钟后卸载
+- 支持结构化输出、严格工具调用、图像输入与无 token 解码的 /v1/decide 端点
+- 发布物按计算能力 8.6 与 12.0 构建，覆盖 RTX 30/40/50 与 RTX PRO 6000
 
 ## 适用场景
 
-- 在本地一张 RTX 卡上为编码 agent 及其子 agent 提供推理服务
-- 通过 OpenAI 兼容 API 把本地 Qwen 模型接入现有客户端工具链
-- 在 12-16 GB 显存的消费级卡上运行 35B MoE 或 27B 稠密模型
-- 本地生成与编辑高分辨率图像
+- 在本机 RTX 显卡上为编码 agent 及其 subagent 提供 LLM 后端
+- 通过 OpenAI 兼容 API 接入现有客户端做本地推理
+- 在单卡上生成与编辑图像（Qwen-Image-2.1-Turbo）
 
 ## 场景标签
 
@@ -38,22 +37,22 @@ Rust 核心 + C++/CUDA 内核的单 GPU 推理引擎，专门服务 Qwen 系列�
 
 ## 证据(README 行号)
 
-> L56: Ignis is a deliberately specialized engine: **Qwen models, on NVIDIA RTX
+> L5:  A single-GPU inference engine for Qwen4 (the 35B-A3B MoE), Qwen3.8 (the 27B and the 125B Flash-Next MoE) and Qwen-I
 > L58: non-streaming completions over the OpenAI v1 API, and is shaped around the
-> L12:  API OpenAI-compatible
+> L66: metrics ship in the binary.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gpillon/ignis 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 71 --> 86
-    line [72, 74, 75, 76, 79, 80, 81, 82, 83, 84, 85, 85]
+    title "gpillon/ignis 星数(近 11 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 73 --> 86
+    line [74, 75, 76, 79, 80, 81, 82, 83, 84, 85, 85]
 ```
 
-2026-11-25 72 → 2026-12-24 85（+13）
+2026-11-26 74 → 2026-12-25 85（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c06d0699043e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a8a07cbfa485` · [字段定义](../../DATASET.md)*

@@ -46,12 +46,12 @@ bit-agent 是一个本地优先的聊天与工具调用 Agent，核心在 app/co
 ```mermaid
 xychart-beta
     title "Ly-Systems-Lab/bit-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-24 3（+0）
+2026-12-23 3 → 2026-12-25 3（+0）
 
 
 ---

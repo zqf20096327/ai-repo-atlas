@@ -46,12 +46,12 @@ Salesforce AI Research 论文《The Illusion of Certainty》的官方代码。�
 ```mermaid
 xychart-beta
     title "SalesforceAIResearch/CaOPD 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-13", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-25 18 → 2026-12-24 19（+1）
+2026-11-26 18 → 2026-12-25 19（+1）
 
 
 ---

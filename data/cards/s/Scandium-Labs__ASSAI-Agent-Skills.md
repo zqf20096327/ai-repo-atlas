@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Scandium-Labs/ASSAI-Agent-Skills 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-24"]
+    x-axis ["2026-12-19", "2026-12-25"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-19 5 → 2026-12-24 5（+0）
+2026-12-19 5 → 2026-12-25 5（+0）
 
 
 ---

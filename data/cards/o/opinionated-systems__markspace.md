@@ -46,12 +46,12 @@ Markspace 是一个面向 LLM agent 编队的协调协议，基于 stigmergy 机
 ```mermaid
 xychart-beta
     title "opinionated-systems/markspace 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-25 20 → 2026-12-24 20（+0）
+2026-11-26 20 → 2026-12-25 20（+0）
 
 
 ---

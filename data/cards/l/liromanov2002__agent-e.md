@@ -41,6 +41,18 @@
 > L5:  Agent E - task scheduling, scripted workflows, app control, Windows desktop automation
 > L59: Agent E is a third-party desktop automation tool. Windows, Excel, and other application names are trademarks of the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liromanov2002/agent-e 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 28 --> 204
+    line [42, 190]
+```
+
+2026-12-24 42 → 2026-12-25 190（+148）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `065af7b60809` · [字段定义](../../DATASET.md)*

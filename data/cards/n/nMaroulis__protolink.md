@@ -2,9 +2,9 @@
 
 ⭐ 85 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
-**以 A2A 通信为核心的 Python 多智能体框架**
+**A2A 优先的 Python agent 框架：构建可插拔多智能体系统**
 
-ProtoLink 是一个以 Agent-to-Agent（A2A）协议为核心原语的 Python 框架，用于构建可插拔的单智能体与多智能体系统。每个 Agent 是自包含的运行时实体，具备身份、能力、生命周期、工具与基于任务的直接通信；LLM、RAG 知识、传输、注册中心、存储、遥测等模块均为可选并通过构造器组合。基础包仅依赖 Pydantic，各集成按需安装；提供本地 mock 后端，无需模型或网络即可试用。README 说明本地命令执行在宿主机运行、不是沙箱。
+以 A2A 协议为架构核心的轻量 Python 框架，把每个 Agent 视为带身份、能力、生命周期、工具与任务通信的独立运行时实体。所有模块可插拔：LLM、RAG 知识、MCP 工具、传输、注册表、存储、遥测、鉴权均可选可替换，基座包仅依赖 Pydantic。支持 Swarm 编排、注册表发现、HTTP/SSE/WebSocket/gRPC 传输，本地优先设计支持无网络离线运行，LLM 后端可换不需改写 agent。
 
 ## 筛选速览
 
@@ -20,40 +20,41 @@ ProtoLink 是一个以 Agent-to-Agent（A2A）协议为核心原语的 Python �
 
 ## 能力要点
 
-- 原生 A2A 运行时模型（AgentCard/Task/Message/Artifact），兼容 A2A 1.0 JSON-RPC
-- LLM 无关且本地优先，支持 Ollama/llama.cpp/LM Studio/vLLM 等本地后端与 JSON 回退
-- 可插拔模块化设计：基础包仅依赖 Pydantic，传输/存储/遥测/认证按需安装
-- MCP 工具适配器支持 stdio、Streamable HTTP 与 SSE 服务器
+- A2A 原生运行时模型（AgentCard/Task/Message/Part/Artifact）
+- 仅 Pydantic 一个运行时依赖，集成按需安装
+- 本地优先：Ollama/llama.cpp/vLLM 等本地后端 + JSON fallback
+- Swarm 编排与注册表 agent mesh 发现机制
+- MCP 工具适配器支持 stdio/Streamable HTTP/SSE
 
 ## 适用场景
 
-- 构建多个智能体通过注册中心互相发现并直接交换任务的系统
-- 用本地小模型运行智能体而无需改写工具与通信层
-- 为编码智能体或研究助手等应用提供任务执行与恢复引擎
-- 为智能体附加私有知识库并返回带引用的检索回答
+- 搭建 agent 间通过 A2A 协议直接通信的多智能体系统
+- 基于本地/自托管小模型构建代码执行 agent
+- 跨进程或跨机器部署可互相发现调用的 agent mesh
+- 为研究助手、数据处理等应用组合可插拔 agent 模块
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: ProtoLink is a lightweight, **A2A**-first Python framework for building **pluggable agents** and multi-agent system
 > L18: The agent is the stable composition surface. Plug in only what that agent needs: an API or local **LLM**, applicati
-> L176: |LLMs|OpenAI, Anthropic, Gemini, Grok, DeepSeek, Hugging Face, Ollama, llama.cpp, LM Studio, vLLM, OpenAI-compatib
+> L206: |LLMs|OpenAI, Anthropic, Gemini, Grok, DeepSeek, Hugging Face, Ollama, llama.cpp, LM Studio, vLLM, OpenAI-compatib
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nMaroulis/protolink 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-12", "2026-12-17", "2026-12-25"]
     y-axis "stars" 84 --> 87
     line [85, 86, 85, 86, 85, 85]
 ```
 
-2026-11-25 85 → 2026-12-24 85（+0）
+2026-11-26 85 → 2026-12-25 85（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `4b22795d19f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c8c42ee92345` · [字段定义](../../DATASET.md)*

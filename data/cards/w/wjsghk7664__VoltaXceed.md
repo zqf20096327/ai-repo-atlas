@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wjsghk7664/VoltaXceed 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 9 --> 15
-    line [10, 14]
+    title "wjsghk7664/VoltaXceed 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 19
+    line [10, 14, 18]
 ```
 
-2026-12-21 10 → 2026-12-24 14（+4）
+2026-12-21 10 → 2026-12-25 18（+8）
 
 
 ---

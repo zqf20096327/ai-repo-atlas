@@ -46,12 +46,12 @@ DefendAI 平台的开源组件，用于自动发现与清点企业内运行的�
 ```mermaid
 xychart-beta
     title "Defend-AI-Tech-Inc/agent-discover-scanner 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-25 23 → 2026-12-24 23（+0）
+2026-11-26 23 → 2026-12-25 23（+0）
 
 
 ---

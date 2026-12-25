@@ -41,6 +41,18 @@
 > L5:  Cherry Audio Synth Stack 4 - modular synth emulation, layered patches, preset browsing, MIDI mapping, Windows VST
 > L19: A sound designer who has spent eight years building patch libraries for games and short films. They have used Cherr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jacquelineflores1998/cherry-audio-synth-stack-4 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 36 --> 185
+    line [48, 173]
+```
+
+2026-12-24 48 → 2026-12-25 173（+125）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f2f769a06c59` · [字段定义](../../DATASET.md)*

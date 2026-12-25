@@ -41,6 +41,18 @@
 > L66: |Claude Code|Run `npm install -g repostride`, then `repostride init --agent claude` in your project.|Automatic with
 > L110: Claude Code and Codex have built-in integrations. Other local stdio MCP clients can request workflows and plans. M
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "parth271216/RepoStride 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d86c847a8183` · [字段定义](../../DATASET.md)*

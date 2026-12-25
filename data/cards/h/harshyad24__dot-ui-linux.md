@@ -41,6 +41,18 @@
 > L9: the **dot-ui notch** (one island for music, timers, calendar, camera and files), **Lumi**, an AI assistant
 > L17: The AI parts are optional and need an NVIDIA graphics card with 6 GB or more; everything else works without them.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "harshyad24/dot-ui-linux 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-24 12 → 2026-12-25 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `45a703494576` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "olimorris/agentsdk.nvim 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "olimorris/agentsdk.nvim 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 2 --> 17
-    line [3, 16]
+    line [3, 16, 16]
 ```
 
-2026-12-23 3 → 2026-12-24 16（+13）
+2026-12-23 3 → 2026-12-25 16（+13）
 
 
 ---

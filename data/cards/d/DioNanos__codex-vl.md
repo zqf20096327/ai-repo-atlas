@@ -45,12 +45,12 @@ Codex VL 是 OpenAI Codex CLI 的社区 fork，以 codex-vl 命令与官方 code
 ```mermaid
 xychart-beta
     title "DioNanos/codex-vl 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-25 18 → 2026-12-24 18（+0）
+2026-11-26 18 → 2026-12-25 17（-1）
 
 
 ---

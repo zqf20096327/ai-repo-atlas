@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "meetpateltech/convelyze 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 40 --> 43
-    line [42, 41, 41]
+    title "meetpateltech/convelyze 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
 ```
 
-2026-11-25 42 → 2026-12-24 41（-1）
+2026-11-26 41 → 2026-12-25 41（+0）
 
 
 ---

@@ -44,13 +44,13 @@ pytorch 组织维护的示例工程，含两个 C++/CUDA 扩展示例：extensio
 
 ```mermaid
 xychart-beta
-    title "pytorch/extension-cpp 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 1202 --> 1205
-    line [1203, 1204, 1204]
+    title "pytorch/extension-cpp 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 1203 --> 1205
+    line [1204, 1204]
 ```
 
-2026-11-25 1,203 → 2026-12-24 1,204（+1）
+2026-11-26 1,204 → 2026-12-25 1,204（+0）
 
 
 ---

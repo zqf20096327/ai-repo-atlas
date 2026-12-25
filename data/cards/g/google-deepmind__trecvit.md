@@ -46,12 +46,12 @@ Google DeepMind 发布的视频模型架构 TRecViT：用门控线性循环单�
 ```mermaid
 xychart-beta
     title "google-deepmind/trecvit 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-25 34 → 2026-12-24 34（+0）
+2026-11-26 34 → 2026-12-25 34（+0）
 
 
 ---

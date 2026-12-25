@@ -46,12 +46,12 @@ Rust 编写的 MCP 服务器：以 Markdown 库为单一事实来源，供 Claud
 ```mermaid
 xychart-beta
     title "max-ramas/rms-memory-mcp 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 65 --> 67
     line [66, 66]
 ```
 
-2026-11-25 66 → 2026-12-24 66（+0）
+2026-11-26 66 → 2026-12-25 66（+0）
 
 
 ---

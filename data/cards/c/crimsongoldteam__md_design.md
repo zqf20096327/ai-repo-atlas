@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "crimsongoldteam/md_design 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 184 --> 187
-    line [185, 186, 186]
+    title "crimsongoldteam/md_design 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 185 --> 187
+    line [186, 186]
 ```
 
-2026-11-25 185 → 2026-12-24 186（+1）
+2026-11-26 186 → 2026-12-25 186（+0）
 
 
 ---

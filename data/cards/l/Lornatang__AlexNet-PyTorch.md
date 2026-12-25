@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Lornatang/AlexNet-PyTorch 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "Lornatang/AlexNet-PyTorch 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 94 --> 97
-    line [95, 96]
+    line [95, 96, 96]
 ```
 
-2026-11-25 95 → 2026-12-24 96（+1）
+2026-11-26 95 → 2026-12-25 96（+1）
 
 
 ---

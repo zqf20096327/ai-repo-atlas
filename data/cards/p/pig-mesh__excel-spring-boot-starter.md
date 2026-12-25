@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "pig-mesh/excel-spring-boot-starter 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 647 --> 650
-    line [649, 648, 648]
+    title "pig-mesh/excel-spring-boot-starter 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 647 --> 649
+    line [648, 648]
 ```
 
-2026-11-25 649 → 2026-12-24 648（-1）
+2026-11-26 648 → 2026-12-25 648（+0）
 
 
 ---

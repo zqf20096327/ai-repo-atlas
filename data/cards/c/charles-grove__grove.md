@@ -40,6 +40,18 @@
 > L11: Grove is an open source workspace for everyday AI jobs: checking a message for scams, explaining a letter, writing 
 > L70: - `server/ai.js` is the only file that talks to a model. The default is `claude-opus-5-6`; change it with `GROVE_MO
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "charles-grove/grove 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 109 --> 112
+    line [110, 111]
+```
+
+2026-12-24 110 → 2026-12-25 111（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f5b38af65a59` · [字段定义](../../DATASET.md)*

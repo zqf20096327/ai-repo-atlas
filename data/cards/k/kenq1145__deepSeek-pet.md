@@ -46,12 +46,12 @@ Electron + three.js 构建的 Windows 桌面宠物，由一张立绘分层并程
 ```mermaid
 xychart-beta
     title "kenq1145/deepSeek-pet 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-25 10 → 2026-12-24 10（+0）
+2026-11-26 10 → 2026-12-25 10（+0）
 
 
 ---

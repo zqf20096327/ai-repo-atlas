@@ -2,16 +2,16 @@
 
 ⭐ 110 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/talirezun/the-curator) · 个人维护
 
-**把阅读的文档编译成自有 markdown wiki，供个人、团队与 AI agent 共用**
+**把文档沉淀为个人/团队/agent 共用的本地 markdown 知识库**
 
-本地优先的桌面应用（Node.js 18+，Mac/Windows 安装包，Linux 手动安装）：投入 PDF、Markdown 或文本后，由 AI 编译生成带实体与概念页的互联 wiki，保存在用户自己的 GitHub 仓库，可在 Obsidian 中阅读。支持 Ask 问答（答案引用页面来源）、3D 地图可视化、团队 Shared Brain 协同，以及通过 MCP 服务器让 agent 跨会话、跨机器接续上下文。费用为 MIT 开源，用户自付所接入 AI 提供商的调用费用；13 个 Shared Brain 后端文件为 source-available 企业许可。
+一款本地运行的桌面应用：投入 PDF、Markdown、文本或 CSV 等来源，由 AI 阅读一次并沉淀为互相链接的纯文本 wiki 页面，Ask 功能返回带编号来源的答案。agent 通过 MCP 接入读取同一份知识库，跨会话、跨工具接续工作；团队通过自己的 GitHub 共享部分主题。无服务器无账号，文件与密钥留在本机，产物可在 Obsidian 中查看。应用本身免费，AI 调用费用由用户自选的模型提供商承担。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 源文件编译为互联 wiki（每源约 18–20 个链接页面），非检索式
-- Shared Brain 基于团队自有 GitHub 仓库共享，可控制共享域
-- MCP 服务器让 agent harness 跨会话/模型/机器接续交接
-- Ask 答案引用页面来源，Health 检查坏链与重复页且可撤销
+- 来源一次性读取并沉淀为互相链接的 wiki 页面，输出为用户自有的纯文本文件
+- MCP 接入 Claude Code、Codex 等 agent，支持跨会话/跨工具的知识接续
+- Ask 回答附带编号来源与页面引用
+- Shared Brain 经用户自己的 GitHub 实现团队共享
 
 ## 适用场景
 
-- 把阅读的论文和文档沉淀成个人知识 wiki
-- 研究小组在自有 GitHub 上共建共享知识库
-- 多个 AI agent 在同一项目上跨会话交接任务
+- 把阅读的文献和文档沉淀成可持续增长的私人 wiki
+- 让多个编码 agent 在不同会话间共享并接续同一项目记忆
+- 团队在自有 GitHub 上共建共享知识库
 
 ## 场景标签
 
@@ -37,22 +37,21 @@
 
 ## 证据(README 行号)
 
-> L19: A second brain that compiles what you read into a wiki that compounds, shares it with your team, and gives every AI
-> L53: - **Add a source and watch the wiki grow.** An AI reads it once and writes a summary plus entity and concept pages,
-> L47: |**Agents' brain** *(the newest)*|Anyone who builds with AI agents|Per **project**: your brief, its foundations (ar
+> L5: The Curator is an app for your computer that turns what you read into a wiki that grows with every source. Your team
+> L44: **For agents:** in Setup, press **Connect** for Claude Code, the Claude app, Codex, Antigravity or OpenCode. You se
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "talirezun/the-curator 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-19", "2026-12-24"]
-    y-axis "stars" 104 --> 110
-    line [105, 107, 108, 109, 109]
+    title "talirezun/the-curator 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-19", "2026-12-25"]
+    y-axis "stars" 106 --> 111
+    line [107, 108, 109, 110]
 ```
 
-2026-11-25 105 → 2026-12-24 109（+4）
+2026-11-26 107 → 2026-12-25 110（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `df6587902d68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `39e54f022859` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jonidimo/sfoltire 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-24"]
-    y-axis "stars" 2 --> 29
-    line [4, 27]
+    title "jonidimo/sfoltire 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 1 --> 38
+    line [4, 27, 35]
 ```
 
-2026-12-19 4 → 2026-12-24 27（+23）
+2026-12-19 4 → 2026-12-25 35（+31）
 
 
 ---

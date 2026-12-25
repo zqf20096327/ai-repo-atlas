@@ -42,6 +42,18 @@ SafePasta 在剪贴板层拦截敏感信息：复制错误日志、配置文件�
 > L13: - **Nothing leaves your computer.** No account, no network requests, no dependencies.
 > L42: ## Install
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rabah-boucenna/safepasta 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 8
+    line [6, 7]
+```
+
+2026-12-24 6 → 2026-12-25 7（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1fbaa5acfb1c` · [字段定义](../../DATASET.md)*

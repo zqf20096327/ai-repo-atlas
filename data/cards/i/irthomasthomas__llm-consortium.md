@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "irthomasthomas/llm-consortium 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 408 --> 411
-    line [409, 410, 410]
+    title "irthomasthomas/llm-consortium 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 409 --> 411
+    line [410, 410]
 ```
 
-2026-11-25 409 → 2026-12-24 410（+1）
+2026-11-26 410 → 2026-12-25 410（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L43: 1. **Art / Anime / General Tagging — CAFormer B36 (`caformer_b36.dbv4-full`):** 12,476 Danbooru v4 tags in `snake_c
 > L44: 2. **Semantic Search & Meme/Photo Tags — SigLIP 2 Base (`384×384`):** Multilingual 768-D embeddings (EN & DE) for m
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dionyz0z/TagAll 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 8 --> 11
+    line [9, 10]
+```
+
+2026-12-24 9 → 2026-12-25 10（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f85016f7df2f` · [字段定义](../../DATASET.md)*

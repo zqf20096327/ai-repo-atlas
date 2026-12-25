@@ -40,6 +40,18 @@ Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同�
 > L11: Lecture slides by Haggai Roitman for a full course on building agentic AI systems, from the transformer up to produ
 > L20: - **Click the notebook link** to open the matching runnable notebook in the companion code repository. The notebook
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "haggair/agentic-ai-course 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 17 --> 36
+    line [18, 35]
+```
+
+2026-12-24 18 → 2026-12-25 35（+17）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a622523529f0` · [字段定义](../../DATASET.md)*

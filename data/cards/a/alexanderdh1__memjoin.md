@@ -40,6 +40,18 @@ memjoin 通过 Claude Code hooks 与 MCP 服务器，在本地单个 SQLite 文�
 > L3: A long-term memory for Claude Code about one person: you. It remembers facts with their history, what you know and h
 > L11: **Who it's for:** someone who uses Claude Code every day, across several projects, and wants it to remember them: h
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexanderdh1/memjoin 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5a7196df2adc` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L21: - **Memória de Curto Prazo (MCP)** e **Memória de Longo Prazo (MLP)**: contexto da sessão separado dos fatos persis
 > L25: - **Bypass invisível**: ao saturar o contexto, uma nova sessão continua a anterior com um resumo denso.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anthonystaiger8-bit/memory-model 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cb8737513103` · [字段定义](../../DATASET.md)*

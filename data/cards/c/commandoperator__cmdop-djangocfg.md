@@ -46,12 +46,12 @@ Django CFG 是可复用的 Python 库与 Docker 开发工作区，提供 Django 
 ```mermaid
 xychart-beta
     title "commandoperator/cmdop-djangocfg 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-24"]
+    x-axis ["2026-12-02", "2026-12-25"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-02 23 → 2026-12-24 23（+0）
+2026-12-02 23 → 2026-12-25 23（+0）
 
 
 ---

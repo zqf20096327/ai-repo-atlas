@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Projects-Developer/Top-40-Python-Projects-for-Beginners-to-Advanced 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-25 16 → 2026-12-24 16（+0）
+2026-11-26 16 → 2026-12-25 16（+0）
 
 
 ---

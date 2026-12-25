@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "pytraveler/LlamaServerLauncherAvalonia 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 82 --> 90
-    line [83, 85, 86, 88, 89, 89]
+    title "pytraveler/LlamaServerLauncherAvalonia 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 88, 89, 89]
 ```
 
-2026-11-25 83 → 2026-12-24 89（+6）
+2026-11-26 85 → 2026-12-25 89（+4）
 
 
 ---

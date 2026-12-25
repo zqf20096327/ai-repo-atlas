@@ -2,9 +2,9 @@
 
 ⭐ 117 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管国际象棋平台：复盘、对弈、教学与本地 LLM 教练**
+**自托管国际象棋平台：复盘、对弈、教学，AI 教练接入本地 LLM**
 
-单 Docker 容器的自托管国际象棋应用，复刻 Chess.com/Lichess 工作流：拉取 Chess.com/Lichess 对局或粘贴 PGN，用内置 Stockfish 做逐手分类（Brilliant 到 Blunder）、准确率、估计 Elo 与评估曲线；支持人机对弈（7 个 Stockfish 档位）、WebSocket 实时对战、69 节互动课程与开局训练器。AI 教练接入用户自备的 Ollama/LM Studio/vLLM 主机（或 DeepSeek/Gemini/OpenRouter），LLM 只解释服务器侧由 chess.js 与 Stockfish 计算出的事实，答案显示前会对照引擎判定校验。多用户家庭化设计，含 kid-mode，9 种语言。
+单 Docker 容器的自托管国际象棋应用，复刻 Chess.com/Lichess 工作流：拉取 Chess.com/Lichess 对局或粘贴 PGN，用内置 Stockfish 做逐步分类（Brilliant→Blunder）、准确率、估算 Elo 与评估曲线；支持对 Stockfish 七档对弈、同服务器 WebSocket 实时 PvP、69 课互动教学与开局训练器。AI 教练为可选功能：服务器端先用 chess.js 与 Stockfish 算出事实，再交给用户自备的 Ollama/LM Studio/vLLM 主机转述，且每个回答先对照引擎结论校验。多用户、多语言、无遥测。
 
 ## 筛选速览
 
@@ -20,40 +20,38 @@
 
 ## 能力要点
 
-- AI 教练只基于服务器侧引擎事实讲解，显示前对照 Stockfish 判定校验
-- 接入自备 Ollama/LM Studio/vLLM 主机，向导校验 URL 并列出可用模型
-- 单容器部署，可运行于 Pi/NAS/旧笔记本，无云、无遥测
-- 逐手分类、准确率、估计 Elo、评估曲线与主线引擎变化
+- 内置 Stockfish 的对局复盘：逐步分类、准确率、估算 Elo、引擎推荐线
+- AI 教练由服务器先算事实再交 LLM 转述，答案须过引擎校验以防幻觉
+- 对 Bot 七档对弈、同服实时 PvP、69 课教学与开局复习队列
+- 单容器部署于 Pi/NAS/旧笔记本，无云端依赖与遥测
 
 ## 适用场景
 
-- 在家里服务器上管理家人多账户的对弈与复盘
-- 用自己的本地模型给棋局错误做教练式讲解
-- 导入 Chess.com/Lichess 公开对局做复盘分析
-- 给孩子开 kid-mode 并用简化课程学棋
+- 在家里服务器上复盘我在 Chess.com/Lichess 的公开对局
+- 不用账号也能给孩子一个带 kid-mode 的家庭对弈平台
+- 接入我自己的 Ollama 让本地小模型解释每步棋的成败原因
 
 ## 场景标签
 
- · 领域:游戏/自托管应用
+ · 领域:游戏/自托管平台
 
 ## 证据(README 行号)
 
 > L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
-> L26: - **Bring your own LLM.** The AI coach runs against your own Ollama, LM Studio or vLLM host. The coach teaches, but
-> L105: > **What works without any extras:** play vs Stockfish, play vs friend on the same server,
+> L37: - **AI Coach (your LLM)** — point at any Ollama, LM Studio or vLLM host (or, if you have no GPU to spare, the hoste
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SikamikanikoBG/patzer 星数(近 18 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 78 --> 114
-    line [81, 82, 84, 86, 87, 88, 91, 93, 94, 97, 98, 100, 102, 103, 105, 109, 110, 111]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 79 --> 120
+    line [82, 84, 86, 87, 88, 91, 93, 94, 97, 98, 100, 102, 103, 105, 109, 110, 111, 117]
 ```
 
-2026-11-25 81 → 2026-12-24 111（+30）
+2026-11-26 82 → 2026-12-25 117（+35）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `1db3d1ec0b38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d67d24e4ed5e` · [字段定义](../../DATASET.md)*

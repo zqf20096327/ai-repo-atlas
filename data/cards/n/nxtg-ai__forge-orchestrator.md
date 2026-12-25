@@ -2,9 +2,9 @@
 
 ⭐ 169 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
-**为 Claude Code 等多 AI 编码工具提供任务编排、文件锁与知识沉淀的 MCP 服务器**
+**为 Claude Code 等多 AI 编码工具提供任务编排与文件锁的 MCP 服务器**
 
-单个 Rust 二进制（无运行时依赖），面向在同一代码仓库上使用多个 AI 编码工具的开发者：通过 12 个 MCP 工具暴露共享编排状态，提供文件锁定（任务声明所触文件，重叠则拒绝认领）、知识库自动分类与跨会话检索、从规格生成依赖感知的任务图、对照 SPEC.md 的漂移检测（需 openai brain）、TUI 面板与面向 CI 的 headless 模式。Claude Code 经 MCP stdio 接入，Codex CLI 与 Antigravity CLI（agy）作为任务运行器。Alpha 阶段，接口可能变更，无 SLA；文件锁不阻止写入且无超时机制。
+Rust 编写的单二进制编排器，面向在同一代码库上使用多个 AI 编码工具的场景：通过 MCP 服务器（12 个工具、stdio）向连接的 AI 客户端暴露共享状态，提供文件锁、任务规划、知识捕获（.forge/knowledge/ 自动分类与检索）与漂移检测。Codex CLI 与 Antigravity CLI 作为任务运行器接入。漂移检测需 openai brain，默认规则 brain 不评分。当前为 alpha 阶段，接口可能变更，无 SLA。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- 12 工具 MCP 服务器经 stdio 向任意接入的 AI 客户端暴露编排状态
-- 任务级文件锁定与跨工具共享任务板
-- 知识库按类别自动分类并支持跨会话检索
-- 单 Rust 二进制、无运行时依赖，支持 headless 模式跑 CI
+- 12 工具的 MCP 服务器，任何连接的 AI 客户端可创建/认领/完成任务
+- 基于 .forge/ 文件系统的任务文件锁，认领时检查重叠并拒绝冲突
+- 知识飞轮：决策/模式/经验自动分类、可跨会话检索
+- 单 Rust 二进制，无运行时依赖；另提供 forge_orchestrator Rust 库
 
 ## 适用场景
 
-- 多个 AI 编码工具同时改同一仓库时避免互相覆盖
-- 为规格文档自动生成依赖感知的任务计划
-- 沉淀各次会话中的决策与经验供后续会话检索
-- 在 CI 流水线中无人值守执行任务
+- 多个 AI 编码工具并行修改同一仓库时避免接口冲突
+- 在 CI/CD 中用 forge run 无头执行任务
+- 跨工具、跨会话沉淀团队决策与学习记录
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` `多智能体` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **Orchestration for Claude Code on shared repos, with Codex CLI and Antigravity CLI (`agy`) as task runners — single
 > L13: It adds file locking, knowledge capture, task planning, drift detection, and multi-tool orchestration to your devel
+> L94: |MCP server|12 tools accessible by any connected AI tool via stdio, including `forge_create_task`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "nxtg-ai/forge-orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 167 --> 169
-    line [168, 168]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 167 --> 170
+    line [168, 169]
 ```
 
-2026-11-25 168 → 2026-12-24 168（+0）
+2026-11-26 168 → 2026-12-25 169（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d2b36c3c75de` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `922e33f86cd1` · [字段定义](../../DATASET.md)*

@@ -45,12 +45,12 @@ tscircuit 组织的贡献追踪项目：自动扫描组织内所有 PR，经 LLM
 ```mermaid
 xychart-beta
     title "tscircuit/contribution-tracker 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-25 26 → 2026-12-24 26（+0）
+2026-11-26 26 → 2026-12-25 26（+0）
 
 
 ---

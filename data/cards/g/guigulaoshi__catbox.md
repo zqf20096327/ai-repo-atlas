@@ -44,13 +44,13 @@ CatBox 是一个 MIT 许可的本地优先桌面应用，将 Antigravity、Claud
 
 ```mermaid
 xychart-beta
-    title "guigulaoshi/catbox 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 22 --> 62
-    line [25, 59]
+    title "guigulaoshi/catbox 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 21 --> 72
+    line [25, 59, 68]
 ```
 
-2026-12-23 25 → 2026-12-24 59（+34）
+2026-12-23 25 → 2026-12-25 68（+43）
 
 
 ---

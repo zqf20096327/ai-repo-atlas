@@ -40,6 +40,18 @@
 > L3: AI presentation editor · 从提纲到成稿，逐页掌握编辑范围。
 > L18: 这条体验路径使用预置的 30 页模拟报告与一组对照图，离线也能完成。实际生成文字和编辑图片需要分别接入兼容服务。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dong-ziqi/pptbuddy 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `974d3cec37bb` · [字段定义](../../DATASET.md)*

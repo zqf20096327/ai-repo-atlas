@@ -2,9 +2,9 @@
 
 ⭐ 215 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
-**给 AI 编码 Agent 提供本地持久记忆层：检索、钩子与 MCP 服务器**
+**给 AI Agent 提供本地记忆层的工具：混合检索的持久化记忆**
 
-运行在设备本地的 Agent 记忆层，将 markdown 笔记、项目文档与对话导出转为可检索的持久记忆。混合检索架构组合 BM25、向量搜索、倒数排序融合、查询扩展与 cross-encoder 重排，叠加时间衰减、置信度与共激活强化的复合评分，并做语义/时间/因果多图遍历与自演化记忆笔记。通过 Claude Code hooks、MCP 服务器、OpenClaw 插件或 Hermes MemoryProvider 接入，各路径写入同一本地 SQLite vault，无需 API key 与云服务。TypeScript on Bun，MIT 许可。
+ClawMem 是运行在本地的 Agent 记忆层，将 markdown 笔记、项目文档与会话记录写入本地 SQLite 库，提供 BM25+向量+重排序的混合检索、意图分类、语义/时间/因果多图遍历与自我演化的记忆条目。通过 Claude Code hooks、MCP server、OpenClaw 插件或 Hermes MemoryProvider 接入，多种接入路径共享同一记忆库。本地 GGUF 模型做会话观察提取，无 API key、无云依赖；Windows 原生不推荐，建议 WSL2。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 混合检索：BM25 + 向量 + 倒数排序融合 + cross-encoder 重排
-- Claude Code hooks / MCP 服务器 / OpenClaw / Hermes 四种接入方式，共享同一本地 vault
-- 从会话记录提取决策、偏好与里程碑，支持导入 ChatGPT/Claude.ai/Slack 对话导出
-- 完全本地运行，无 API key、无云依赖
+- BM25+向量+RRF融合+交叉编码器重排序的混合检索
+- 通过 hooks/MCP server/OpenClaw/Hermes 插件四种方式接入，共享同一本地 SQLite 记忆库
+- 本地 GGUF 观察模型提取决策/偏好/里程碑，全程无 API key、无云依赖
+- 支持时间线导航、pin/snooze 生命周期与策略驱动归档
 
 ## 适用场景
 
-- 让编码 Agent 跨会话记住项目决策与偏好
-- 把散落的笔记和对话记录变成可检索的 Agent 记忆
-- 多个 Agent 工具（Claude Code/OpenClaw/Hermes）共享同一份项目记忆
-- 离线/私有环境下构建 Agent 记忆系统
+- 让 Claude Code 会话自动获得相关历史上下文
+- 多个 Agent（Claude Code/OpenClaw/Hermes）之间共享项目记忆
+- 导入 ChatGPT/Claude.ai/Slack 对话记录建立可检索知识库
+- 跨会话生成 handoff 文档接续工作
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `RAG` · 领域:Agent 开发
+`Agent 记忆` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -47,13 +47,13 @@
 ```mermaid
 xychart-beta
     title "yoloshii/ClawMem 星数(近 4 点)"
-    x-axis ["2026-11-17", "2026-12-13", "2026-12-15", "2026-12-24"]
+    x-axis ["2026-11-18", "2026-12-13", "2026-12-15", "2026-12-25"]
     y-axis "stars" 211 --> 216
     line [212, 214, 215, 215]
 ```
 
-2026-11-17 212 → 2026-12-24 215（+3）
+2026-11-18 212 → 2026-12-25 215（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `a0d2561d0d7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7bebd20ed06d` · [字段定义](../../DATASET.md)*

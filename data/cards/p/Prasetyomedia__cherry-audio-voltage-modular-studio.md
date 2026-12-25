@@ -39,6 +39,18 @@
 > L1: Cherry Audio Voltage Modular Studio - Virtual Modular Synthesis Rack for Windows 10/11
 > L59: Cherry Audio and Voltage Modular are trademarks of Cherry Audio. Windows is a trademark of Microsoft. This page is 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Prasetyomedia/cherry-audio-voltage-modular-studio 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 203
+    line [48, 189]
+```
+
+2026-12-24 48 → 2026-12-25 189（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8d7c372a42a1` · [字段定义](../../DATASET.md)*

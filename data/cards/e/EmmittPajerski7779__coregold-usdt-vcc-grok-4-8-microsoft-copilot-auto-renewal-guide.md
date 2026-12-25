@@ -39,6 +39,18 @@ README 以新闻事件（Grok 4.8 预告、Microsoft 365 Copilot 计划默认启
 > L9: **Plain-English Breakdown: 3 Simple Habits to Stop Wasting Money on AI Renewals**
 > L14: ### 🧭 Zero-Experience, Step-by-Step Setup Tutorial (~3 Minutes)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-24 18 → 2026-12-25 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f781f603c495` · [字段定义](../../DATASET.md)*

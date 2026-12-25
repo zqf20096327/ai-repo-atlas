@@ -45,12 +45,12 @@ CHI 2022 论文 Neo 的配套代码：一个可视化分析系统，支持创建
 ```mermaid
 xychart-beta
     title "apple-aiml-research/ml-hierarchical-confusion-matrix 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 311 --> 313
     line [312, 312]
 ```
 
-2026-11-25 312 → 2026-12-24 312（+0）
+2026-11-26 312 → 2026-12-25 312（+0）
 
 
 ---

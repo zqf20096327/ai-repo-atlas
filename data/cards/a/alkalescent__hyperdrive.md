@@ -2,9 +2,9 @@
 
 ⭐ 161 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alkalescent/hyperdrive) · [官网](https://Algotrade.io) · 个人维护
 
-**面向量化研究者的机器学习算法交易库**
+**面向量化交易者的 ML 数据采集与策略回测库**
 
-驱动量化研究机构 Algotrade.io 的算法交易 Python 库，专注数据采集与量化研究：从 Polygon、Robinhood、美国劳工统计局聚合市场数据，经 S3 存储历史数据，用 vectorbt 回测策略，通过 AutoGluon 做机器学习预测，并在 Binance、Alpaca、Kraken 下单执行。密钥通过环境变量传入；GitHub Actions 工作流支持数据自动更新；部分建模代码为闭源。MIT 许可，需 Python 3.11+。
+供 Algotrade.io 使用的算法交易 Python 库，需 Python 3.11+，MIT 许可。功能覆盖：从 Polygon、Robinhood、BLS 聚合市场数据并经 S3 存储历史数据；用 vectorbt 做策略回测；用 AutoGluon 训练模型做机器学习预测；支持在 Binance、Alpaca、Kraken 下单执行；提供 GitHub Actions 数据更新工作流。API key 与 secrets 通过环境变量传入。部分模型代码仍为闭源，仅开放 History 模块中的 Historian 类作参考。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 聚合 Polygon、Robinhood、BLS 市场数据并存入 S3
-- 基于 AutoGluon 的机器学习预测
-- 用 vectorbt 回测策略
-- 支持 Binance、Alpaca、Kraken 交易所下单
+- 从 Polygon、Robinhood、BLS 聚合 OHLC/盘中/分红/拆分/失业率数据
+- S3 云存储历史数据与 GitHub Actions 自动化数据更新
+- vectorbt 策略回测与 AutoGluon 机器学习预测
+- Binance、Alpaca、Kraken 交易所下单执行
 
 ## 适用场景
 
-- 采集并存储股票历史行情数据
-- 用机器学习模型生成交易预测
-- 对策略进行向量化回测
-- 在加密货币交易所程序化下单
+- 采集并存储股票 OHLC、盘中、分红等历史市场数据
+- 用机器学习模型做量化预测研究
+- 回测交易策略后通过交易所 API 执行订单
 
 ## 场景标签
 
@@ -40,19 +39,20 @@
 
 > L13: **_hyperdrive_** is an algorithmic trading library that powers quant research firm **Algotrade.io**.
 > L22: - **AI/ML**: Machine learning predictions with AutoGluon
+> L109: Much of this code is still closed-source, but you can take a look at the `Historian` class in the `History` module
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "alkalescent/hyperdrive 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
     y-axis "stars" 160 --> 163
     line [162, 161, 161]
 ```
 
-2026-11-25 162 → 2026-12-24 161（-1）
+2026-11-26 162 → 2026-12-25 161（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `501025c2ec8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `31f798f1ebe6` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@ LUWRAIN 无障碍平台的核心仓库，提供面向盲人的跨平台环境基
 > L27: - the chat and tool interfaces that form the AI harness.
 > L34: 2. The chat, implemented by ```AreaAiChat```, keeps the dialog history and connects a language model through LangCh
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luwrain/core 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-24 24 → 2026-12-25 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1339969dcd98` · [字段定义](../../DATASET.md)*

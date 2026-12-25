@@ -42,6 +42,18 @@
 > L64: - 可以完全不联网、不登录、不配置 AI 也能使用全部本地功能。
 > L98: 本仓库只用于发布安装包和收集反馈，不包含应用源代码。Hikabase 为闭源商业软件，文档、截图和名称版权归 Hikabase 所有。第三方软件与字体许可随应用附带。版本变更见 CHANGELOG.md。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "atlas-comstock/hikabase-public 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `94078327b982` · [字段定义](../../DATASET.md)*

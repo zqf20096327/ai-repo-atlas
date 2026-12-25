@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "astroautomata/SymbolicRegression.jl 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-29", "2026-12-03", "2026-12-24"]
-    y-axis "stars" 818 --> 824
-    line [819, 820, 821, 823, 823]
+    title "astroautomata/SymbolicRegression.jl 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-25"]
+    y-axis "stars" 819 --> 824
+    line [820, 821, 823, 823]
 ```
 
-2026-11-25 819 → 2026-12-24 823（+4）
+2026-11-26 820 → 2026-12-25 823（+3）
 
 
 ---

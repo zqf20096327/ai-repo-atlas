@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "stephenhky/PyShortTextCategorization 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-24"]
+    title "stephenhky/PyShortTextCategorization 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
     y-axis "stars" 472 --> 475
-    line [474, 473, 474, 474]
+    line [473, 474, 474]
 ```
 
-2026-11-25 474 → 2026-12-24 474（+0）
+2026-11-26 473 → 2026-12-25 474（+1）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 121 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
 
-**在 iPhone/iPad 远程操控电脑上的 Codex、Claude Code 等 agent**
+**在 iPhone/iPad 上远程控制 Codex、Claude Code 等 agent 会话**
 
-开源的移动端 agent 会话客户端：Mac/Windows/Linux 计算机上运行 agentd 网关，连接本机已登录的 Codex、Claude Code、Antigravity、DeepSeek Harness 四种运行时；手机端提供实时进度、子 agent 状态、命令审批、diff 审查与结束通知。会话数据留在本机，无 Mimi 账号与云端托管。连接走局域网、Tailscale、自托管 Tailcat，或仅限中国大陆 App Store 的付费 Mimi Relay 订阅。iOS/iPadOS 18+，宿主机需 macOS 15+/Windows 10/11/Linux 且保持在线。
+自托管的开源移动端 agent 会话客户端：桌面主机运行 agentd 网关，把本机 Codex、Claude Code、Antigravity、DeepSeek Harness 的会话转为 iPhone/iPad 原生界面，支持实时进度、回答提问、批准/拒绝命令、查看 diff 与多机切换。连接走局域网、Tailscale、自托管 Tailcat 或可选付费 Mimi Relay；无 Mimi 账号，会话留在本机。不运行 agent 本体，仅作为会话客户端。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一个应用接入四种 agent 运行时，支持多台电脑配对切换
-- 实时查看回复、工具步骤、子 agent 进度，并可审批或打断运行中的 turn
-- 会话与凭据留在本地，手机端不接触 agent 登录凭据
-- 支持局域网、Tailscale、自托管 Tailcat 与可选 Mimi Relay 连接
+- 一个应用接入四个 agent 运行时，多台电脑配对切换
+- 会话内实时回答提问、批准命令、查看 diff 与子代理进度
+- QR 码配对，LAN/Tailscale/Tailcat/Relay 多种连接方式
+- 无云端会话托管，数据留在自己电脑上
 
 ## 适用场景
 
-- 离开电脑时继续跟进编码 agent 的任务进度并回复提问
-- 在手机上审批或拒绝 agent 要执行的命令
-- 跨网络远程连接家中或公司的开发机
+- 离开电脑时跟进 agent 编码任务并批准命令
+- 在 iPad 上以多栏工作区管理多个项目会话
+- 跨网络回到家里的电脑继续未完成的 agent 会话
 
 ## 场景标签
 
@@ -39,20 +39,20 @@
 
 > L7:  Remote control for Codex , Claude Code , Antigravity , and DeepSeek Harness from your iPhone and iPad. Your Mac, Wi
 > L17: Your agents, projects, and session history all stay on your own computer. Mimi Remote connects over a trusted local
-> L24: - **One app, four agents:** switch between **Codex**, **Claude Code**, **Antigravity (`agy`)**, and **DeepSeek Harn
+> L95: Mimi Remote is a session client, not a remote shell, and does not run agents on iOS. Sessions created in Codex Desk
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "gaixianggeng/mimi-remote 星数(近 10 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-24"]
-    y-axis "stars" 111 --> 122
-    line [112, 113, 114, 116, 117, 118, 119, 120, 121, 121]
+    title "gaixianggeng/mimi-remote 星数(近 9 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-25"]
+    y-axis "stars" 112 --> 122
+    line [113, 114, 116, 117, 118, 119, 120, 121, 121]
 ```
 
-2026-11-25 112 → 2026-12-24 121（+9）
+2026-11-26 113 → 2026-12-25 121（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `ae412f7018f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `134ed539beb7` · [字段定义](../../DATASET.md)*

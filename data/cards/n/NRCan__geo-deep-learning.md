@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NRCan/geo-deep-learning 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 207 --> 210
-    line [208, 209, 209]
+    title "NRCan/geo-deep-learning 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 208 --> 210
+    line [209, 209]
 ```
 
-2026-11-25 208 → 2026-12-24 209（+1）
+2026-11-26 209 → 2026-12-25 209（+0）
 
 
 ---

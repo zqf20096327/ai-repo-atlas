@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "YuvrajSingh-mist/Paper-Replications-and-Experiments 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-10", "2026-12-24"]
+    title "YuvrajSingh-mist/Paper-Replications-and-Experiments 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-10", "2026-12-24", "2026-12-25"]
     y-axis "stars" 430 --> 434
-    line [431, 432, 433]
+    line [431, 432, 433, 433]
 ```
 
-2026-11-25 431 → 2026-12-24 433（+2）
+2026-11-26 431 → 2026-12-25 433（+2）
 
 
 ---

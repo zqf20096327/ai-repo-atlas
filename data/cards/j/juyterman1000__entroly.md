@@ -1,10 +1,10 @@
 # juyterman1000/entroly
 
-⭐ 497 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
+⭐ 497 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护 · 中文 README
 
-**给编码 agent 与 LLM 应用做本地上下文预算、证据恢复与核对的效率层**
+**给编码 Agent 与 LLM 应用做上下文压缩与证据恢复的本地工具层**
 
-Entroly 以本地优先方式为 AI 编码 agent 与 LLM 应用提供 token 效率工具：Context Assurance 在 token 预算内选择证据，Context Receipts 记录保留/省略内容及原因，并可从内容寻址本地存储恢复被省略的原始字节；WITNESS 核对回答与源码，entroly-work resume 支持跨 agent 恢复未完成任务。通过 pip/npm/brew/Docker/Rust 源码构建分发，可经代理路由 API 流量或以 MCP、宿主 hook 集成，无需更换现有模型与 agent。
+Entroly 为 AI 编码 Agent 和 LLM 应用提供本地运行的上下文效率工具：在 token 预算内选择证据，Context Receipts 记录保留与省略的内容及原因，并可从内容寻址的本地存储恢复被省略的原始字节；WITNESS 检查回答中的无出处声明，entroly-work resume 可从仓库证据重建未完成工作以在不同 Agent 间接力。通过代理、MCP、编辑器插件或 Python SDK 接入，无需更改现有模型与 Agent 配置。本地校验无需 API key；恢复依赖本地存储与源字节仍可用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Entroly 以本地优先方式为 AI 编码 agent 与 LLM 应用提供 token 效�
 
 ## 能力要点
 
-- Context Receipts 记录保留与省略原因，支持从本地存储逐字节恢复省略源码
-- WITNESS 标记无来源支持的声明，配合精确恢复核对源保真度
-- entroly-work resume 从仓库证据重建另一 agent 未完成的工作
-- 本地代理压缩超长会话，前缀字节稳定以保留 provider 缓存
+- token 预算内的上下文选择与 Context Receipts 记录保留/省略原因
+- 从内容寻址本地存储按字节精确恢复被省略的源代码片段
+- WITNESS 对回答与源码比对，标记无出处的声明
+- entroly-work resume 在多个编码 Agent 之间重建未完成任务
 
 ## 适用场景
 
-- 编码上下文超出预算时选择并恢复被省略的代码片段
-- 核对 agent 回答是否有源码依据
-- 任务中途切换编码 agent 并恢复工作状态
-- 经本地代理检查 provider 用量与账单构成
+- 长会话逼近上下文上限时压缩工具输出并保留可恢复证据
+- 检查 Agent 回答是否缺少对应源码支撑
+- 在不同编码 Agent 之间接续未完成的工作
+- 通过本地代理观察并管理模型输入 token 成本
 
 ## 场景标签
 
@@ -40,20 +40,20 @@ Entroly 以本地优先方式为 AI 编码 agent 与 LLM 应用提供 token 效�
 
 > L44:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
 > L65: Entroly provides token-efficiency tooling for AI coding agents and LLM apps.
-> L191: |**"I have an API key and my own app."** *(proxy user)*|`entroly proxy` → point `ANTHROPIC_BASE_URL` / `OPENAI_BAS
+> L125: |🐍 **Python** (pip) — *recommended*|`pip install -U entroly`|Everything: the command-line tool, the server your AI
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "juyterman1000/entroly 星数(近 9 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24"]
+    title "juyterman1000/entroly 星数(近 10 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 488 --> 498
-    line [489, 491, 492, 493, 495, 496, 495, 496, 497]
+    line [489, 491, 492, 493, 495, 496, 495, 496, 497, 497]
 ```
 
-2026-11-25 489 → 2026-12-24 497（+8）
+2026-11-26 489 → 2026-12-25 497（+8）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c90a3692d17d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `69c4b5c4878c` · [字段定义](../../DATASET.md)*

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "The-Martyr/Awesome-Multimodal-Reasoning 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-06", "2026-12-24"]
-    y-axis "stars" 108 --> 112
-    line [109, 110, 111, 111]
+    title "The-Martyr/Awesome-Multimodal-Reasoning 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
+    y-axis "stars" 109 --> 112
+    line [110, 111, 111]
 ```
 
-2026-11-25 109 → 2026-12-24 111（+2）
+2026-11-26 110 → 2026-12-25 111（+1）
 
 
 ---

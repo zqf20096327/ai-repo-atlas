@@ -41,6 +41,18 @@
 > L22: Hinglish**, it runs on a **free Gemini key**, and it **always asks before anything you can't take back**.
 > L49: |AI models|Gemini (default), Claude, OpenAI, OpenRouter after a test; local planner via Ollama|OpenAI only|Many pro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SiddharthDevmurari/Jonathan 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9e2045589076` · [字段定义](../../DATASET.md)*

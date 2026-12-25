@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "swagatskalita092/fullproof-project-toolkit 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 5 --> 15
-    line [6, 12, 14]
+    title "swagatskalita092/fullproof-project-toolkit 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 5 --> 16
+    line [6, 12, 14, 15]
 ```
 
-2026-12-21 6 → 2026-12-24 14（+8）
+2026-12-21 6 → 2026-12-25 15（+9）
 
 
 ---

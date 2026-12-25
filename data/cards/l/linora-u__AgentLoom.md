@@ -2,9 +2,9 @@
 
 ⭐ 167 · Python · 推送 2026-12-24 · [GitHub](https://github.com/linora-u/AgentLoom) · [官网](https://github.com/linora-u/AgentLoom#readme) · 个人维护 · 中文 README
 
-**面向多智能体应用开发的 YAML 工作流编排框架**
+**多 Agent AI 应用的工作流编排框架，YAML 配置、可恢复、可审计**
 
-AgentLoom 以'带执行契约的应用'方式构建多智能体系统：用 YAML 定义 Supervisor、带类型 Schema 的 Worker、模型、工具、Skills、Hooks 与权限策略，通过 CLI（agentloom/loom）或 Python API 运行并产出结构化执行证据（run_id、manifest、审计记录、artifacts）。机制上包含 Goal Mode 显式完成所有权与断点恢复、审阅门控的自学习记忆、持久化 Worker 队列（DBOS/SQLite）。安装需 Git/Bash 与 uv，支持 macOS/Linux shell；Linux 的 durable 执行与多主机场景未验证。附带四个示例应用（如十二 Worker 分阶段代码审查）。
+AgentLoom 用 YAML 定义 Supervisor/Worker 多 Agent 工作流，每个 Agent 可在 smolagents 与 Pi 两种运行时间切换，Worker 以带 schema 校验的类型化工具形式被 Supervisor 调用。每次 Run 生成不可变 run_id、manifest、生命周期事件、审计记录与产物，支持断点恢复与 Goal Mode 长任务。提供 CLI（loom/agentloom）与 Python API，持久化队列经可选 DBOS extra 实现，当前 macOS 适配经过验证，Linux 的持久化执行未经验证。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ AgentLoom 以'带执行契约的应用'方式构建多智能体系统：用 YAML
 
 ## 能力要点
 
-- YAML 定义 Supervisor/Worker/工具/权限，Worker 作为类型化工具被调用
-- Run 产出不可变 run_id、生命周期事件与审计证据，支持 resume
-- Goal Mode 显式目标完成所有权与检查点恢复
-- 审阅门控记忆：事实/经验候选需过证据门，晋升由人发起
+- 每个 Supervisor/Worker 可按 Agent 粒度选择 smolagents 或 Pi 运行时
+- Worker 声明 Draft 2020-12 input/output schema，由运行时校验为可执行契约
+- 每次 Run 生成不可变 run_id、manifest 与版本化生命周期事件，支持 checkpoint 恢复
+- 可选 DBOS durable extra 提供持久化队列、重试与恢复（默认 SQLite）
 
 ## 适用场景
 
-- 用 YAML 编排 Supervisor 与多个类型化 Worker 完成分阶段代码审查
-- 构建需断点恢复与执行证据留存的长时间多智能体任务
-- 以 JSON/JSONL 事件将应用执行接入外部调度程序
+- 编排多个 LLM Agent 分工完成代码审查等阶段性任务
+- 在同一工作流中混用两种 Agent 运行时的团队
+- 需要运行证据、审计记录与断点恢复的长时 Agent 任务
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: AgentLoom treats a multi-agent system as an **Application with an execution
-> L15: Hooks, permissions, and runtime policy. Run Applications through the CLI or
-> L193: The Python runtime owns model routing, Worker-tool generation, concurrency,
+> L13: AgentLoom coordinates Agents while each runtime controls its own execution
+> L14: loop. Define Worker interfaces and permissions in YAML, then use the CLI or
+> L21: Set `agent_runtime: smolagents` or `agent_runtime: pi` in each Agent's YAML.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "linora-u/AgentLoom 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-16", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
     y-axis "stars" 166 --> 169
     line [168, 167, 167]
 ```
 
-2026-11-25 168 → 2026-12-24 167（-1）
+2026-11-26 168 → 2026-12-25 167（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `0c182ea679a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `397a2a8244d5` · [字段定义](../../DATASET.md)*

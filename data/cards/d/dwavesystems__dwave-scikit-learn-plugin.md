@@ -44,12 +44,12 @@ D-Wave 出品的 scikit-learn 插件包，提供 SelectFromQuadraticModel 转换
 ```mermaid
 xychart-beta
     title "dwavesystems/dwave-scikit-learn-plugin 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-16", "2026-12-18", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-16", "2026-12-18", "2026-12-25"]
     y-axis "stars" 17 --> 20
     line [18, 19, 18, 18]
 ```
 
-2026-11-25 18 → 2026-12-24 18（+0）
+2026-11-26 18 → 2026-12-25 18（+0）
 
 
 ---

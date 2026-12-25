@@ -40,6 +40,18 @@
 > L5: I built MarketMind to follow that question from raw market observations to a public scorecard. It records each forec
 > L34: One model can earn its place on one ticker and lose it on another. In the historical run through December 14, 2026,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "robertkillinger-code/MarketMindAI 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e1e9c1b30d6` · [字段定义](../../DATASET.md)*

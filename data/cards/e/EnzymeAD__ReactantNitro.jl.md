@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnzymeAD/ReactantNitro.jl 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 26 --> 29
-    line [27, 28, 28]
+    title "EnzymeAD/ReactantNitro.jl 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
 ```
 
-2026-11-25 27 → 2026-12-24 28（+1）
+2026-11-26 28 → 2026-12-25 28（+0）
 
 
 ---

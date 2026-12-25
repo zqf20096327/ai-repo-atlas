@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PennyLaneAI/pennylane-rigetti 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 44 --> 47
-    line [46, 45, 45]
+    title "PennyLaneAI/pennylane-rigetti 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 44 --> 46
+    line [45, 45]
 ```
 
-2026-11-25 46 → 2026-12-24 45（-1）
+2026-11-26 45 → 2026-12-25 45（+0）
 
 
 ---

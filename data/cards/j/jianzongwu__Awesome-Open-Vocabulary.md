@@ -43,13 +43,13 @@ TPAMI 2024 综述《Towards Open Vocabulary Learning: A Survey》的配套仓库
 
 ```mermaid
 xychart-beta
-    title "jianzongwu/Awesome-Open-Vocabulary 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 1008 --> 1011
-    line [1009, 1010, 1010]
+    title "jianzongwu/Awesome-Open-Vocabulary 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 1009 --> 1011
+    line [1010, 1010]
 ```
 
-2026-11-25 1,009 → 2026-12-24 1,010（+1）
+2026-11-26 1,010 → 2026-12-25 1,010（+0）
 
 
 ---

@@ -41,6 +41,18 @@
 > L17: ## The user
 > L59: Qdrant is a vector database developed and maintained by Qdrant Solutions GmbH. This page is an independent write-up
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "daniel-ngo82/qdrant 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 203
+    line [49, 189]
+```
+
+2026-12-24 49 → 2026-12-25 189（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e0e0108537ee` · [字段定义](../../DATASET.md)*

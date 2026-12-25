@@ -44,13 +44,13 @@ Packt 出版图书《Hands-On Data Analysis with Pandas》（2019年7月26日第
 
 ```mermaid
 xychart-beta
-    title "stefmolin/Hands-On-Data-Analysis-with-Pandas 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 427 --> 430
-    line [429, 428, 428]
+    title "stefmolin/Hands-On-Data-Analysis-with-Pandas 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 427 --> 429
+    line [428, 428]
 ```
 
-2026-11-25 429 → 2026-12-24 428（-1）
+2026-11-26 428 → 2026-12-25 428（+0）
 
 
 ---

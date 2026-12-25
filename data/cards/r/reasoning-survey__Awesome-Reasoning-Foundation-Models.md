@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "reasoning-survey/Awesome-Reasoning-Foundation-Models 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-03", "2026-12-06", "2026-12-24"]
+    title "reasoning-survey/Awesome-Reasoning-Foundation-Models 星数(近 5 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-24", "2026-12-25"]
     y-axis "stars" 663 --> 668
-    line [664, 665, 666, 667]
+    line [664, 665, 666, 667, 667]
 ```
 
-2026-11-25 664 → 2026-12-24 667（+3）
+2026-11-26 664 → 2026-12-25 667（+3）
 
 
 ---

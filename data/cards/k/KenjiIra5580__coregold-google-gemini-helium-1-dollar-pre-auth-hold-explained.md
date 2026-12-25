@@ -39,6 +39,18 @@
 > L8: 在国际卡组织（Visa / Mastercard）的支付流程里，一笔交易分两步走：
 > L17: ### 🧭 CoreGold 零基础“傻瓜式”保姆级开卡全流程（3 分钟落地）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-24 13 → 2026-12-25 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `be48e5f86d90` · [字段定义](../../DATASET.md)*

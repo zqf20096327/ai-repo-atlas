@@ -45,12 +45,12 @@ Data Landing Zone (DLZ) 是一个 AWS CDK construct，提供 TypeScript 与 Pyth
 ```mermaid
 xychart-beta
     title "DataChefHQ/aws-data-landing-zone 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-06", "2026-12-14", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-14", "2026-12-25"]
     y-axis "stars" 22 --> 26
     line [25, 24, 23, 23]
 ```
 
-2026-11-25 25 → 2026-12-24 23（-2）
+2026-11-26 25 → 2026-12-25 23（-2）
 
 
 ---

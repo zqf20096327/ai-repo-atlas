@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24"]
+    title "bdmdakash348-crypto/coregold-usdt-vcc-one-com-askaida-smb-ai-assistant-ecommerce-website-guide 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 26 --> 71
-    line [29, 36, 44, 52, 68]
+    line [29, 36, 44, 52, 68, 68]
 ```
 
-2026-12-18 29 → 2026-12-24 68（+39）
+2026-12-18 29 → 2026-12-25 68（+39）
 
 
 ---

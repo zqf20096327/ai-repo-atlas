@@ -2,9 +2,9 @@
 
 ⭐ 225 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的社区 Docker/Kubernetes 部署封装**
+**将 DeepSeek Harness (DSH) 封装为 Docker/K8s 可部署运行环境**
 
-将官方 npm 发行物 @deepseek-ai/dsh 封装为可复现的容器运行环境，不修改 DSH 源码。提供 Dockerfile、Docker Compose、Rootless Podman overlay 与 Helm Chart（StatefulSet + PVC），默认含 Web UI、非 root Node.js 24 运行时、Chromium/noVNC 桌面，可选 Caddy HTTPS 局域网入口与 bubblewrap 沙箱变体。面向需把 Agent 运行环境部署到云上的企业用户；上游处于预发布阶段，升级需按迁移说明核对。
+社区项目，将官方 @deepseek-ai/dsh npm 发行物封装为可复现的 Docker 镜像，不修改 DSH 源码。提供 Docker Compose、Rootless Podman、Helm（单副本 StatefulSet+PVC）三种部署方式，默认含 Web UI、非 root Node.js 24 运行时与可视 Chromium/noVNC 桌面，可选 Caddy HTTPS 局域网入口与 bubblewrap 沙箱变体。默认仅回环发布、面向本机单用户开发环境，公网暴露不在支持范围内。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 提供 Docker Hub / GHCR 双架构镜像、Compose、Rootless Podman 与 Helm 多种部署方式
-- 非 root（UID 1000）、只读根文件系统、drop ALL capabilities 的加固镜像
-- dsh-home 卷与工作区分离持久化，容器可重建而会话与配置保留
-- 可选 bubblewrap 后端处理无 Landlock 内核的沙箱场景
+- 封装官方 npm 发行物为 Docker 镜像（Docker Hub/GHCR 双架构，arm64/amd64）
+- Docker Compose、Rootless Podman、Helm 三种部署方式
+- 默认回环端口发布，可选 Caddy HTTPS + Basic Auth 局域网入口
+- 非 root UID 1000、只读根文件系统、drop ALL 等容器加固
 
 ## 适用场景
 
-- 在企业内网用 Docker Compose 部署独立的 Agent Web 实例
-- 用 Helm 在 Kubernetes 上以 StatefulSet 运行有状态的 DSH 单副本
-- 在无 Landlock 内核的主机上用 bubblewrap 变体运行沙箱
-- 通过受保护的 Caddy HTTPS 入口从局域网访问 Web UI
+- 把 DeepSeek Harness 部署到云上按任务创建 Agent 实例
+- 用 Helm 在 Kubernetes 中以 StatefulSet 运行单个 Agent 实例并持久化会话
+- 在本机以容器方式运行带 Web UI 和 Chromium 的 DSH 环境
 
 ## 场景标签
 
- · 领域:云原生/Agent 运行时部署
+ · 领域:AI Agent 基础设施/云原生部署
 
 ## 证据(README 行号)
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "runzhliu/deepseek-harness-docker 星数(近 22 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 187 --> 226
-    line [190, 192, 194, 195, 197, 198, 199, 201, 202, 204, 205, 208, 210, 211, 212, 213, 214, 216, 218, 221, 223, 223]
+    title "runzhliu/deepseek-harness-docker 星数(近 21 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 189 --> 228
+    line [192, 194, 195, 197, 198, 199, 201, 202, 204, 205, 208, 210, 211, 212, 213, 214, 216, 218, 221, 223, 225]
 ```
 
-2026-11-25 190 → 2026-12-24 223（+33）
+2026-11-26 192 → 2026-12-25 225（+33）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7c5de0b0d8a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3c1ffe3af08f` · [字段定义](../../DATASET.md)*

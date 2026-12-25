@@ -45,12 +45,12 @@ AI Season Cohort 01 训练营的教学代码仓库：每个目录为独立课时
 ```mermaid
 xychart-beta
     title "AbdulRahmanAzam/AI-Season-Course-Material 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-25 12 → 2026-12-24 12（+0）
+2026-11-26 12 → 2026-12-25 12（+0）
 
 
 ---

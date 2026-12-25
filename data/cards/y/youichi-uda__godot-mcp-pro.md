@@ -2,9 +2,9 @@
 
 ⭐ 660 · GDScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/godot-mcp-pro) · [官网](https://godot-mcp.abyo.net/) · 个人维护
 
-**让 AI 客户端操作 Godot 4 编辑器建场景写脚本试玩游戏的 MCP 服务器**
+**让 AI 助手在 Godot 4 编辑器中建场景、写脚本、试玩游戏的 MCP 服务器**
 
-面向 Godot 4.4+ 的免费 MCP 服务器与编辑器插件：AI 客户端（Claude Code、Codex、Cursor 等）通过 63 个工具在打开的编辑器内建场景、写 GDScript/C#、启动游戏并以模拟输入试玩、读报错并修复。带检查点撤销机制（History 面板逐行查看与回滚）、连接自诊断（check_connection / setup.cmd doctor）。本地运行，无账号无遥测。另有 $15 一次性付费完整版，209 个工具，增加 bug 回放、测试、项目分析等。
+面向 Godot 4.4+ 的 MCP 服务器与编辑器插件：AI 客户端可读写场景、节点、GDScript/C# 脚本与项目设置，启动游戏并以模拟输入试玩、读取错误与截图后修复。免费版含 63 个工具，提供 zip 安装包、源码构建与手动配置三种方式；付费完整版（15 美元一次性）含 209 个工具，增加 bug 重放、测试、项目分析等。改动可经 History 标签检查点撤销，服务器仅在本机监听，无账号与遥测。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 63 个 MCP 工具覆盖场景、节点、脚本、瓦片地图、动画与运行中游戏
-- 模拟键鼠输入试玩游戏并读取截图与报错
-- AI 改动的检查点撤销与 History 面板逐行回滚
-- 付费完整版 209 工具：bug 回放、随机输入压力测试、项目分析
+- 63 个免费工具覆盖场景、节点、脚本、瓦片地图、UI、动画与运行中的游戏
+- AI 改动可撤销：检查点机制加 History 标签逐行查看
+- check_connection 与 setup.cmd doctor 可在无 AI 情况下诊断连接
+- 付费版提供 bug 重放、随机输入压力测试与整项目分析
 
 ## 适用场景
 
-- 让 AI 客户端代建 Godot 场景与脚本并自动试玩验证
-- 游戏开发中记录并回放 bug 输入验证修复
-- 无 Node.js 环境的 Windows 机器开箱运行
+- 让 AI 助手代为搭建 Godot 场景、编写脚本并试玩验证
+- 自动复现修复后的 bug（付费版 bug 重放）
+- 诊断 AI 客户端连不上编辑器的常见原因
 
 ## 场景标签
 
@@ -39,19 +39,20 @@
 
 > L3: A free MCP server and editor plugin for Godot 4.4 and later. Your AI assistant works in the Godot editor you have op
 > L9: - Works with Claude Code, Codex, Claude Desktop, Cursor, VS Code, Antigravity, Gemini CLI, Windsurf, Junie, OpenCode
+> L12: This repository holds the **Free Edition**: the server in `server/` and the plugin in `addons/godot_mcp/`. There is
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "youichi-uda/godot-mcp-pro 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 648 --> 660
-    line [649, 650, 651, 650, 649, 650, 652, 653, 656, 658, 657, 658, 659, 659]
+    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 648 --> 661
+    line [649, 650, 651, 650, 649, 650, 652, 653, 656, 658, 657, 658, 659, 660]
 ```
 
-2026-11-25 649 → 2026-12-24 659（+10）
+2026-11-26 649 → 2026-12-25 660（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f24d4e19d30b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `43ca6bd3421b` · [字段定义](../../DATASET.md)*

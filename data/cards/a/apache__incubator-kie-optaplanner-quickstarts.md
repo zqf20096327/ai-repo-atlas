@@ -45,12 +45,12 @@ Apache KIE 孵化项目维护的 OptaPlanner quickstarts 仓库，以 8 个运�
 ```mermaid
 xychart-beta
     title "apache/incubator-kie-optaplanner-quickstarts 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 333 --> 335
     line [334, 334]
 ```
 
-2026-11-25 334 → 2026-12-24 334（+0）
+2026-11-26 334 → 2026-12-25 334（+0）
 
 
 ---

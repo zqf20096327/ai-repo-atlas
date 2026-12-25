@@ -41,6 +41,18 @@ Falcon 是面向单张 RTX 5060 Ti 的 Rust 与 CUDA 推理引擎，针对 Gemma
 > L42: The first 24 layers write the KV cache. The last 18 reuse it, so only the final prompt row has to finish prefill. D
 > L22: Each engine served the same 32 prompts in six orders on a 16 GB RTX 5060 Ti. Each warm request had 512 input and 12
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Panta-Rhei-Labs/falcon 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `73cd2bf4d47c` · [字段定义](../../DATASET.md)*

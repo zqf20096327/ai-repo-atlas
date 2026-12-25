@@ -42,6 +42,18 @@
 > L5: El kit es gratis y todo corre en tu computadora. Solo necesitas Claude Code. Funciona en Windows, macOS y Linux.
 > L69: El montaje usa FFmpeg y HyperFrames. La transcripción usa Parakeet y los enlaces se bajan con yt-dlp. Para actualiz
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FrancoEscob/toolkit-video-ia 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 9
+    line [3, 8]
+```
+
+2026-12-24 3 → 2026-12-25 8（+5）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `50e6dd0b750e` · [字段定义](../../DATASET.md)*

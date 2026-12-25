@@ -44,12 +44,12 @@ Michael Mayer 在伯尔尼大学讲授的 Statistical Computing 课程讲义仓�
 ```mermaid
 xychart-beta
     title "mayer79/statistical_computing_material 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
     y-axis "stars" 12 --> 17
     line [13, 16, 16]
 ```
 
-2026-11-25 13 → 2026-12-24 16（+3）
+2026-11-26 13 → 2026-12-25 16（+3）
 
 
 ---

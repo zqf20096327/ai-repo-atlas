@@ -41,6 +41,18 @@
 > L8: In this repository, a COCO pre-trained YOLOX-x model is finetuned on BDD100K dataset. You can fine-tune any model th
 > L71: The detector is a TensorRT module of YOLOX-x. For every frame, `tracking.Tracker`:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "taylanates24/object_detection_and_tracking 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `eea1304841bc` · [字段定义](../../DATASET.md)*

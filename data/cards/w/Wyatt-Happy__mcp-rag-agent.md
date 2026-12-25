@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Wyatt-Happy/mcp-rag-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 31 --> 39
-    line [32, 38]
+    title "Wyatt-Happy/mcp-rag-agent 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 42
+    line [32, 38, 41]
 ```
 
-2026-12-23 32 → 2026-12-24 38（+6）
+2026-12-23 32 → 2026-12-25 41（+9）
 
 
 ---

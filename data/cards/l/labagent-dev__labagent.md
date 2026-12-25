@@ -42,6 +42,18 @@ labagent 是一个跨云 GPU 租用 CLI：汇总用户持有 API key 的各云�
 > L18: - JSON output and an MCP server, so AI coding agents can launch GPUs too
 > L79: `console/` is an optional web console: instructors create and delete instances, participants open their notebooks, 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "labagent-dev/labagent 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 43 --> 47
+    line [44, 46]
+```
+
+2026-12-24 44 → 2026-12-25 46（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `62acd8ab7086` · [字段定义](../../DATASET.md)*

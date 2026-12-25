@@ -41,6 +41,18 @@
 > L20: **AI capture with your own key.** Type "yesterday groceries 45, coffee 4.50", say it, or photograph the receipt. Yo
 > L22: **MCP server and REST API.** A built-in MCP server lets Claude Desktop, Cursor or Open WebUI read your month and ad
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microbiorna/zarfstack 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-24 5 → 2026-12-25 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `945a3bbe3e6d` · [字段定义](../../DATASET.md)*

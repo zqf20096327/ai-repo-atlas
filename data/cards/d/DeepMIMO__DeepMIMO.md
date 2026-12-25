@@ -45,13 +45,13 @@ DeepMIMO 提供 Python 工具链与场景数据库：将 Wireless InSite、Sionn
 
 ```mermaid
 xychart-beta
-    title "DeepMIMO/DeepMIMO 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-13", "2026-12-24"]
-    y-axis "stars" 138 --> 142
-    line [139, 140, 141, 141]
+    title "DeepMIMO/DeepMIMO 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    y-axis "stars" 139 --> 142
+    line [140, 141, 141]
 ```
 
-2026-11-25 139 → 2026-12-24 141（+2）
+2026-11-26 140 → 2026-12-25 141（+1）
 
 
 ---

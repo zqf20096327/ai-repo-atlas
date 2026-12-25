@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "binkljinokef/claude-code 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    title "binkljinokef/claude-code 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 7 --> 64
-    line [11, 60]
+    line [11, 60, 60]
 ```
 
-2026-12-21 11 → 2026-12-24 60（+49）
+2026-12-21 11 → 2026-12-25 60（+49）
 
 
 ---

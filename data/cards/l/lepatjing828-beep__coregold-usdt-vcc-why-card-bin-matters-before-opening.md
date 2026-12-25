@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    title "lepatjing828-beep/coregold-usdt-vcc-why-card-bin-matters-before-opening 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 8 --> 34
-    line [10, 16, 32]
+    line [10, 16, 32, 32]
 ```
 
-2026-12-21 10 → 2026-12-24 32（+22）
+2026-12-21 10 → 2026-12-25 32（+22）
 
 
 ---

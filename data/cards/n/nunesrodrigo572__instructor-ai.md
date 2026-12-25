@@ -41,6 +41,18 @@
 > L31: I start from the Outline Generator rather than a blank document. I paste in the source policy PDF, give it a target
 > L39: I run the Coverage Check before export, which flags any learning objective that has no lesson and no assessment att
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nunesrodrigo572/instructor-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 194
+    line [42, 181]
+```
+
+2026-12-24 42 → 2026-12-25 181（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b4f1f9dcef4b` · [字段定义](../../DATASET.md)*

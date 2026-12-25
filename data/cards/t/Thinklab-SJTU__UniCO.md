@@ -41,6 +41,18 @@ UniCO 是 ICLR 2025 论文的官方实现，提供 MatPOENet（强化学习序�
 > L8: **Abstract:** Various neural solvers have been devised for combinatorial optimization (CO), which are often tailored
 > L16: This repository provides the implementation of **MatPOENet**, **MatDIFFNet** and **UniCO-DIMES**, which is in part 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Thinklab-SJTU/UniCO 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-24 18 → 2026-12-25 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d01030fa948e` · [字段定义](../../DATASET.md)*

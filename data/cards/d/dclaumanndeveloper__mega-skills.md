@@ -41,6 +41,18 @@
 > L7: - One skill per folder: `skills/<name>/SKILL.md`, usable alone or chained with related skills.
 > L8: - Every skill follows the same format and is checked in CI (`scripts/check-conventions.py`): frontmatter, bilingual 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dclaumanndeveloper/mega-skills 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-24 4 → 2026-12-25 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5f68bb47f214` · [字段定义](../../DATASET.md)*

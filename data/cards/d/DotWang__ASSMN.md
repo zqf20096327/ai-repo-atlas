@@ -46,12 +46,12 @@ TGRS 2020 论文《Adaptive Spectral–Spatial Multiscale Contextual Feature Ext
 ```mermaid
 xychart-beta
     title "DotWang/ASSMN 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    x-axis ["2026-12-23", "2026-12-25"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-23 46 → 2026-12-24 46（+0）
+2026-12-23 46 → 2026-12-25 46（+0）
 
 
 ---

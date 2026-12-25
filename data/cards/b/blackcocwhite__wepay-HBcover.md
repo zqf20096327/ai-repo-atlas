@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "blackcocwhite/wepay-HBcover 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
+    title "blackcocwhite/wepay-HBcover 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-23 10 → 2026-12-24 11（+1）
+2026-12-23 10 → 2026-12-25 11（+1）
 
 
 ---

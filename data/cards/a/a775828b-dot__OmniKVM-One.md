@@ -41,6 +41,18 @@
 > L31: - **AI Agent 原生友好（点击工具栏蓝色 `AI接入` 按钮即可使用）**：
 > L32:  - **开箱即用**：内置 `127.0.0.1:8765` 本地控制桥接，点击工具栏 **`AI接入`** 一键复制通用提示词或本机自适应 **MCP Server JSON**，粘贴给任意 AI Agent（Cursor /
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "a775828b-dot/OmniKVM-One 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d8672a56dc0c` · [字段定义](../../DATASET.md)*

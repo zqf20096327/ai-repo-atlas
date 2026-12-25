@@ -40,6 +40,18 @@ Smolagents 是一个用于构建会编写代码的 AI agent 的轻量级 Python 
 > L5:  Smolagents, Python agent library, sandboxed code execution, multi-step tool calling
 > L59: Smolagents is an open source Python library maintained by its community of contributors. Windows is a supported pla
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "malhotrawesley/smolagents 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 193
+    line [45, 180]
+```
+
+2026-12-24 45 → 2026-12-25 180（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `78fbd3f0378f` · [字段定义](../../DATASET.md)*

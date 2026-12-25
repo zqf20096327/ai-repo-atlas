@@ -47,12 +47,12 @@ hypha 是一个 TypeScript 开源框架，由 Agent Core 与 Production Harness 
 ```mermaid
 xychart-beta
     title "CodeSoul-co/Hypha 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-05", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
     y-axis "stars" 451 --> 454
     line [452, 453, 453]
 ```
 
-2026-11-25 452 → 2026-12-24 453（+1）
+2026-11-26 452 → 2026-12-25 453（+1）
 
 
 ---

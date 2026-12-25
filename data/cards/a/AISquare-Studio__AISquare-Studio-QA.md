@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AISquare-Studio/AISquare-Studio-QA 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-16", "2026-12-24"]
+    title "AISquare-Studio/AISquare-Studio-QA 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
     y-axis "stars" 167 --> 170
-    line [169, 168, 169, 169]
+    line [168, 169, 169]
 ```
 
-2026-11-25 169 → 2026-12-24 169（+0）
+2026-11-26 168 → 2026-12-25 169（+1）
 
 
 ---

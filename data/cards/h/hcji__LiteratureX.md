@@ -42,6 +42,18 @@ Electron 桌面应用，将期刊 RSS 订阅发现、文献库管理（BibTeX/RI
 > L150: 1. 打开 **设置 → AI 模型**，填入 OpenAI 兼容地址、模型与 API Key，保存并测试连接。未配置时仍可使用本地分类器。
 > L200: - **自动**：有 API Key 用远程模型，否则本地分类器；**仅 OpenAI 兼容 API**：强制远程；**仅本地启发式**：完全离线。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hcji/LiteratureX 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `515c8860afb0` · [字段定义](../../DATASET.md)*

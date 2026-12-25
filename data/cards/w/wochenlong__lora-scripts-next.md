@@ -2,9 +2,9 @@
 
 ⭐ 301 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · 个人维护 · 中文 README
 
-**给游戏角色与画风创作者的一站式本地 LoRA 训练工作台**
+**Windows 本地 LoRA 训练桌面应用：一站式数据集与训练管理**
 
-本地训练工作台，将数据集准备、LoRA 训练与训练过程监控整合在同一界面。通过统一的引擎工作流接入 Kohya、Anima Fast、Musubi、AI Toolkit、DiffSynth-Studio、KohakuMossTrainer 六个训练引擎，按模型选择引擎，支持 MOSS-Image、Qwen-Image-2.1、Anima、SD 1.5/SDXL、Flux、Krea 2、Ideogram 4 等模型的 LoRA 训练。Windows 提供 7z 便携包与启动器，Linux 从源码运行；Kohya 运行时独立于主程序安装与更新。标注功能支持远程视觉 API 与本地 Qwen3.5-2B。
+面向 Windows 用户的本地 LoRA 训练器，用自有图片训练角色与画风 LoRA。以桌面应用形式整合多训练引擎（Kohya sd-scripts、Musubi、AI Toolkit、DiffSynth-Studio、KohakuMossTrainer 等），覆盖 WD14 自动打标、自然语言字幕生成、样图采样预览与训练监控。提供安装包、便携包与源码（含 Linux 脚本）三种运行方式；模型权重需单独获取，各模型的硬件要求与可用引擎随版本而异。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 一个界面接入 6 个训练引擎，按模型选择引擎
-- 支持 MOSS-Image、Qwen-Image-2.1、Krea 2 等模型的 LoRA 训练入口矩阵
-- Windows 便携包含基础运行时、WD tagger 模型与离线分词器资产
-- 自然语言打标支持远程视觉 API 与本地 Qwen3.5-2B，含整篇翻译
+- 一套界面管理多个训练引擎，含模型/引擎兼容表
+- WD14 自动打标与自然语言字幕生成（支持远程视觉 API 与本地 Qwen3.5-2B）
+- 训练样图采样、日志与 loss 监控
+- 提供便携包更新器与 Kohya 独立环境的修复/迁移流程
 
 ## 适用场景
 
-- 为游戏角色训练 LoRA 模型
-- 在本地训练特定画风 LoRA
-- 在同一工作台管理多模型多引擎的训练任务
+- 用自己的图片在本地训练角色 LoRA
+- 训练画风 LoRA 并在新场景上测试效果
+- 在 Windows 上为 MOSS-Image 等新模型跑 LoRA 训练
+- 批量准备图片数据集并自动生成标注
 
 ## 场景标签
 
@@ -37,21 +38,22 @@
 
 ## 证据(README 行号)
 
-> L3:  A local training workbench for multiple models and engines
-> L21: - **Multi-engine workbench:** Kohya, Anima Fast, Musubi, AI Toolkit, DiffSynth-Studio, and KohakuMossTrainer are pr
+> L5: Train character and art style LoRAs from your own images. Prepare datasets, auto-tag images with WD14, and monitor t
+> L64: ## Supported training engines
+> L68: **Kohya · Anima Fast · Musubi · AI Toolkit · DiffSynth-Studio · KohakuMossTrainer**
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "wochenlong/lora-scripts-next 星数(近 12 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24"]
-    y-axis "stars" 286 --> 299
-    line [287, 288, 289, 290, 292, 293, 294, 295, 296, 295, 297, 298]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 287 --> 302
+    line [288, 289, 290, 292, 293, 294, 295, 296, 295, 297, 298, 301]
 ```
 
-2026-11-25 287 → 2026-12-24 298（+11）
+2026-11-26 288 → 2026-12-25 301（+13）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8fb4a53ab57d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b7bec53daee0` · [字段定义](../../DATASET.md)*

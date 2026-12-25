@@ -41,6 +41,18 @@
 > L5: 轻量级原生桌面数据库客户端，基于 Wails v2 + Go 零 CGO 驱动 + Vue 3 / TypeScript / CodeMirror 6 构建。
 > L32: - **AI 对话与主工作区真联动**
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lsqingfeng/qingdb 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c2c35f850871` · [字段定义](../../DATASET.md)*

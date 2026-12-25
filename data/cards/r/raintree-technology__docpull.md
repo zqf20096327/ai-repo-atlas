@@ -45,13 +45,13 @@ DocPull 将任意公开网页源（文档站、定价页、changelog、GitHub �
 
 ```mermaid
 xychart-beta
-    title "raintree-technology/docpull 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    title "raintree-technology/docpull 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 29 --> 31
+    line [30, 30]
 ```
 
-2026-11-25 29 → 2026-12-24 30（+1）
+2026-11-26 30 → 2026-12-25 30（+0）
 
 
 ---

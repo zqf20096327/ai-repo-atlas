@@ -41,6 +41,18 @@
 > L125: - **Local-first:** all inference runs on the user's machine via Ollama. No API keys, no cloud dependencies, no dat
 > L32: Debates run for up to **5 rounds**, with the Blue Hat deciding after each round whether the discussion should conti
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "georgekobaidze/neuralhats 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b6bb5b7acbe` · [字段定义](../../DATASET.md)*

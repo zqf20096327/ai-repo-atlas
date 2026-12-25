@@ -41,6 +41,18 @@ PerfReviews 的 workshop 仓库，构建一个针对 pull request 的性能门�
 > L29: - 16 GB of RAM. With 8 GB, the `lite` profile, with no local LLM.
 > L125: Without Ollama, `ci` gives the same verdict and the same attribution, and the report points to the handoff for the
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nucliweb/agent-first-perf-audits 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9689d22a6ca6` · [字段定义](../../DATASET.md)*

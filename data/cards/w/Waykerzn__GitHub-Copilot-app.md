@@ -45,13 +45,13 @@ GitHub 官方的 agent-native 桌面应用，为从想法到 pull request 的软
 
 ```mermaid
 xychart-beta
-    title "Waykerzn/GitHub-Copilot-app 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 21 --> 41
-    line [40, 23, 22, 22]
+    title "Waykerzn/GitHub-Copilot-app 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 21 --> 24
+    line [23, 22, 22]
 ```
 
-2026-11-25 40 → 2026-12-24 22（-18）
+2026-11-26 23 → 2026-12-25 22（-1）
 
 
 ---

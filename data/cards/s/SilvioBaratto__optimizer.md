@@ -2,9 +2,9 @@
 
 ⭐ 177 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SilvioBaratto/optimizer) · 个人维护
 
-**基于 skfolio 的投资组合优化工具集，含数据管道与模拟交易桥**
+**基于 skfolio 的投资组合优化工具集与 LLM 桥接的纸面交易工作台**
 
-一个 uv workspace 形式的四包组合：纯 Python 的组合优化库（sklearn/skfolio 可组合原语，26 个子模块、15 个优化器构建器）、定时市场数据摄取守护进程（PostgreSQL 持久化）、共享数据库层，以及 LLM agent 桥接组件 fund——优化器计算候选组合，用户自行选择，仅记录模拟（paper）订单，不接入券商。库单独安装无需 Docker/DB；守护进程与 fund 需 Docker+PostgreSQL。声明为研究与教育软件，非投资建议。
+一个 uv workspace 形式的四个 Python 包：纯 Python 的 skfolio/scikit-learn 组合优化库（26 个子模块、15 个优化器构建器、VaR/回测/衍生品定价等研究工具）、定时行情摄取守护进程（PostgreSQL）、共享数据库层，以及 `fund` 桥接——优化器计算候选组合、LLM agent 准备与描述、用户自行选择，仅生成纸面订单，不向券商下单。声明为研究软件，非投资建议；源码以 PolyForm Noncommercial 1.0.0 提供。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 纯 Python 优化库含 26 个子模块、15 个优化器构建器（Mean-Risk/HRP/HERC/NCO 等）
-- fund 桥接中 LLM agent 准备并描述候选组合，用户选择，仅模拟票据
-- 数据摄取支持 Yahoo Finance（yfinance）与 FRED，含新闻全文下载
-- 风险工具：VaR（历史/参数/Cornish-Fisher/Monte Carlo）、Kupiec/Christoffersen 回测
+- 优化库零 Docker/DB 依赖可独立安装使用
+- fund 桥接：LLM agent 准备与描述候选组合，用户选择，仅纸面订单
+- 15 个优化器构建器与 8 个研究工具（VaR、Black-Scholes、Merton、Kelly 等）
+- cockpit 终端应用提供十个视图、价格图与数据表浏览
 
 ## 适用场景
 
-- 在自己的代码中构建和调优组合优化管道
-- 定时维护 PostgreSQL 中的市场/基本面/宏观数据
-- 让 LLM agent 准备候选组合并由本人决定后记录模拟订单
+- 在自己的代码中构建和调优组合优化流水线
+- 定时维护本地 PostgreSQL 的行情/基本面/宏观数据
+- 让 LLM agent 辅助生成候选组合并做纸面交易演练
 
 ## 场景标签
 
@@ -37,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L3: > Portfolio optimization in one **uv workspace**: a composable skfolio /
+> L6: > **bridge** (`fund`) where the optimizer computes candidate portfolios, you choose,
 > L52: |Have the optimizer compute candidate portfolios that LLM agents prepare and describe, then choose one yourself (pa
-> L97: |`fund/`|`portopt-fund`|`fund`|deepagents/langgraph bridge: *the optimizer computes candidate portfolios; you choos
+> L95: |`packages/portopt-core/` (declared from the repo-root `pyproject.toml`)|`portopt-core`|`optimizer`|Pure-Python opt
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "SilvioBaratto/optimizer 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 176 --> 178
     line [177, 177]
 ```
 
-2026-11-25 177 → 2026-12-24 177（+0）
+2026-11-26 177 → 2026-12-25 177（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `879509cfc770` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `82c6ea23b285` · [字段定义](../../DATASET.md)*

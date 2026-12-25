@@ -44,13 +44,13 @@ Foundry-ML 是面向材料科学与化学研究者的 Python 库，用于查找�
 
 ```mermaid
 xychart-beta
-    title "MLMI2-CSSI/foundry 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 88 --> 91
-    line [89, 90, 90]
+    title "MLMI2-CSSI/foundry 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
 ```
 
-2026-11-25 89 → 2026-12-24 90（+1）
+2026-11-26 90 → 2026-12-25 90（+0）
 
 
 ---

@@ -41,6 +41,18 @@ DYNAMO 是一部 50 秒、1,193 帧逐帧生成的绘画风格动画短片，作
 > L23: Every frame goes through the same chain:
 > L59: One director session and six parallel agent departments in Claude Code worked from a shared frame contract (CONTRAC
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anstapnever/dynamo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-24 5 → 2026-12-25 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c49bb4b4c30f` · [字段定义](../../DATASET.md)*

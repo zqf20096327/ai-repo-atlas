@@ -41,6 +41,18 @@
 > L19: A machine learning engineer who builds local semantic search tools for small teams has used Lancedb for about two y
 > L59: Lancedb is a trademark of its respective owner. This interview reflects one practitioner's opinions on local vector
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ManishButler/lancedb 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 196
+    line [45, 183]
+```
+
+2026-12-24 45 → 2026-12-25 183（+138）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5a32a4b9a467` · [字段定义](../../DATASET.md)*

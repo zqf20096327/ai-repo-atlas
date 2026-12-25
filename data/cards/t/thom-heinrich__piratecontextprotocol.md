@@ -42,6 +42,18 @@ PCP 是一个开放协议与参考服务器实现：应用所有者生成带权�
 > L92: **PCP** is for application owners who want to share access with a web-enabled agent. **Model Context Protocol (MCP)
 > L45: Installation guide · Docker · Server source · Temporary workspace source
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "thom-heinrich/piratecontextprotocol 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 439 --> 781
+    line [467, 753]
+```
+
+2026-12-24 467 → 2026-12-25 753（+286）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f1139693c089` · [字段定义](../../DATASET.md)*

@@ -42,6 +42,18 @@
 > L11: Drive **30 local coding CLIs** (Claude Code, Codex, Gemini, Kimi, Aider, and more) with your existing subscriptions
 > L27: |**30 Coding CLIs + Bridge Proxy**|Auto-detects 9 regional and 21 global CLIs (16 with ACP warm pools + Codex App S
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mateaix/mateone 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 8
+    line [3, 7]
+```
+
+2026-12-24 3 → 2026-12-25 7（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3d4b0ea395d5` · [字段定义](../../DATASET.md)*

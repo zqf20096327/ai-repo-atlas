@@ -41,6 +41,18 @@
 > L59: Weave Wandb is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an
 > L5:  Weave Wandb - experiment tracking, metrics logging, run comparison, ML dashboard
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Querycomm1tdeploy/weave-wandb 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 37 --> 202
+    line [50, 189]
+```
+
+2026-12-24 50 → 2026-12-25 189（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cfeac14f9007` · [字段定义](../../DATASET.md)*

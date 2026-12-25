@@ -41,6 +41,18 @@
 > L14: * Can perform automatic differentiation
 > L57: Gorgonia works by creating a computation graph and then executing it. Think of it as a programming language, but is
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gorgonia/gorgonia 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 5925 --> 5928
+    line [5926, 5927]
+```
+
+2026-12-24 5,926 → 2026-12-25 5,927（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c7afbf4544e8` · [字段定义](../../DATASET.md)*

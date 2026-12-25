@@ -39,6 +39,18 @@
 > L19: An independent AI consultant who builds internal tools for small companies and has worked with Langchain for just o
 > L59: LangChain is a trademark of its respective owner. This page is an independent, unofficial write-up and is not affil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galihteixeira/langchain 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 48 --> 198
+    line [60, 186]
+```
+
+2026-12-24 60 → 2026-12-25 186（+126）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `41b9703e4456` · [字段定义](../../DATASET.md)*

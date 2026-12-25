@@ -40,6 +40,18 @@
 > L3:  Status Active&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version v1.0
 > L20: A is a Windows-based applied ML engineer who builds internal document summarisation and code assistance tools for a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "catherineverma3159/cerebras-cloud 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 50 --> 186
+    line [61, 175]
+```
+
+2026-12-24 61 → 2026-12-25 175（+114）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f351897ba393` · [字段定义](../../DATASET.md)*

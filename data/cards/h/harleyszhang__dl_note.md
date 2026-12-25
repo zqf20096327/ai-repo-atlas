@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "harleyszhang/dl_note 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 534 --> 537
-    line [535, 536, 536]
+    title "harleyszhang/dl_note 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 535 --> 537
+    line [536, 536]
 ```
 
-2026-11-25 535 → 2026-12-24 536（+1）
+2026-11-26 536 → 2026-12-25 536（+0）
 
 
 ---

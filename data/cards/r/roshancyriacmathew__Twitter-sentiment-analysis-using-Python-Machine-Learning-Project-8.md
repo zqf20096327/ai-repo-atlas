@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "roshancyriacmathew/Twitter-sentiment-analysis-using-Python-Machine-Learning-Project-8 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-14", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
     y-axis "stars" 68 --> 71
     line [69, 70, 70]
 ```
 
-2026-11-25 69 → 2026-12-24 70（+1）
+2026-11-26 69 → 2026-12-25 70（+1）
 
 
 ---

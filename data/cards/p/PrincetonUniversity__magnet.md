@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "PrincetonUniversity/magnet 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-22", "2026-12-24"]
+    title "PrincetonUniversity/magnet 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
     y-axis "stars" 92 --> 95
-    line [93, 94, 93, 93]
+    line [94, 93, 93]
 ```
 
-2026-11-25 93 → 2026-12-24 93（+0）
+2026-11-26 94 → 2026-12-25 93（-1）
 
 
 ---

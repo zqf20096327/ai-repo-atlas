@@ -42,6 +42,18 @@
 > L17: **Ekaki** 采用 **Electron 外壳 + 独立 Rust 核心守护进程** 架构，以亮色系二次元创作工作室为设计语言，专为本地 **ComfyUI** 创作者打造：**通过你的打分与反馈持续学习审美偏好**，直接看
 > L23: - **真正看懂你的工作流 · 自主配词与多 LoRA 组合**：直接读取本地 ComfyUI 工作流拓扑（无需截屏喂给网页 AI），结合底模方言（Anima、Krea 2、Illustrious、NoobAI、SDXL、FLUX
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hy342736/Ekaki 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3ffa3c98946a` · [字段定义](../../DATASET.md)*

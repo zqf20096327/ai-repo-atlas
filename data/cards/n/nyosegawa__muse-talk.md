@@ -41,6 +41,18 @@
 > L17: - **Muse itself writes the replies.** It gets the character's personality, way of talking and memories. Each senten
 > L20: - **You can hear the character, and talk to them by voice.** The voice is made from your own recording or from a de
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nyosegawa/muse-talk 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 185 --> 320
+    line [196, 309]
+```
+
+2026-12-24 196 → 2026-12-25 309（+113）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `09b9e84fd5b4` · [字段定义](../../DATASET.md)*

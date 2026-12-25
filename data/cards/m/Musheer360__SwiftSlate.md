@@ -2,9 +2,9 @@
 
 ⭐ 719 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Musheer360/SwiftSlate) · 个人维护
 
-**Android 全局 AI 文本改写助手：任意应用内输入触发词即时改写文本**
+**Android 全局 AI 文本转换助手：任意输入框用触发词即时改写**
 
-基于 Android 无障碍服务的系统级文本处理应用：用户在任意应用的输入框末尾输入 ?fix、?translate:es 等触发词，应用检测后将文本发送至 Gemini、Groq 或任意 OpenAI 兼容端点（含 Ollama/LM Studio/vLLM 本地模型），并把结果原地替换回输入框。另提供免 API key 的离线文本替换命令、剪贴板命令、文本选择菜单入口、多 key 轮换与 AES-256-GCM 密钥加密存储。要求 Android 6.0+，部分自定义输入框的应用可能不被支持。
+通过 Android 无障碍服务实现的系统级文本助手：在任何应用输入框末尾键入触发词（如 ?fix、?formal、?translate:es）即可将文本发送到配置的 AI 提供商，生成结果直接原位替换原文，处理期间显示内联 spinner。内置 9 个 AI 命令、动态翻译、5 个离线本地命令和 4 个剪贴板命令，命令均可编辑自定义；另提供无需无障碍权限的文本选择菜单入口。支持多 API key 轮换、AES-256-GCM 加密存储、40 语言界面、零遥测。文本替换类命令完全离线执行，无需 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 无障碍服务系统级触发词检测，9 个内置 AI 命令 + 动态翻译
-- 多供应方：Gemini/Groq/任意 OpenAI 兼容端点（含本地 Ollama、LM Studio、vLLM）
-- API key 以 AES-256-GCM 加密存储于 Android Keystore，多 key 自动轮换
-- 离线文本替换命令零延迟运行，无需 API key 与网络
+- 无障碍服务监听全局输入，AI 结果用 ACTION_SET_TEXT 原位替换并带剪贴板回退
+- 支持 Gemini、Groq 及任意 OpenAI 兼容端点，含 Ollama/LM Studio 本地模型
+- 多 API key 轮换与 AES-256-GCM 加密存储
+- 文本替换与剪贴板命令完全离线执行，无需 API key
 
 ## 适用场景
 
-- 在聊天、邮件等任意应用内直接修正语法或调整语气，无需切换应用
-- 即时将消息翻译为其他语言后原地替换
-- 用本地 LLM 端点做文本改写，避免数据出网
-- 配置签名、常用回复等离线快速插入片段
+- 在聊天和邮件中随打随改错别字与语气
+- 选中文本后从菜单一键翻译或润色
+- 用离线触发词快速插入签名、地址等常用片段
 
 ## 场景标签
 
@@ -39,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: ### System-wide AI text assistant for Android — powered by Gemini, Groq, and any OpenAI-compatible endpoint
+> L64: Integrates at the system level via Android's Accessibility Service. Works in **most apps** — messaging, email, soci
 > L79: Ships with Google Gemini, Groq, or connect **any OpenAI-compatible endpoint** — cloud providers, or **local LLMs** 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "Musheer360/SwiftSlate 星数(近 13 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 705 --> 721
-    line [706, 708, 711, 713, 714, 715, 716, 717, 719, 718, 719, 720, 720]
+    title "Musheer360/SwiftSlate 星数(近 12 点)"
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-20", "2026-12-21", "2026-12-25"]
+    y-axis "stars" 707 --> 721
+    line [708, 711, 713, 714, 715, 716, 717, 719, 718, 719, 720, 719]
 ```
 
-2026-11-25 706 → 2026-12-24 720（+14）
+2026-11-26 708 → 2026-12-25 719（+11）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `3747c1030190` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `183db2afa44e` · [字段定义](../../DATASET.md)*

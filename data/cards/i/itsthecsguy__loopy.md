@@ -2,9 +2,9 @@
 
 ⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/itsthecsguy/loopy) · 个人维护
 
-**在 Apple Silicon 和 NVIDIA GPU 上本地运行 GGUF 模型的推理引擎**
+**本地运行 GGUF 模型的 Rust 推理引擎，支持 Metal 与 CUDA**
 
-用 Rust 编写的自托管 LLM 推理引擎，支持 Metal（Apple Silicon）与 CUDA（Linux + NVIDIA GPU）后端，读取 GGUF 格式模型。提供终端聊天（loopy run）与服务器模式（loopy serve，带 Web UI），暴露 OpenAI 和 Anthropic 兼容的 HTTP API，内置若干模型的快捷下载名，并支持直接传入本地 GGUF 路径。安装方式为 GitHub Releases 压缩包或从源码 cargo build；源码编译需 Rust 1.88+，Linux 需 NVIDIA 驱动与 CUDA Toolkit 12.8+。README 内含与 llama.cpp、Ollama 的吞吐对比基准及逐项脚注说明。
+以 Rust 编写的本地 LLM 推理引擎，在 Apple Silicon（Metal）或 NVIDIA GPU（CUDA）的 Linux 机器上读取 GGUF 模型，提供终端聊天、Web UI 与 HTTP API（兼容 OpenAI 与 Anthropic 客户端 Base URL）。支持从 Hugging Face 拉取内置命名的模型或直接传入本地 GGUF 路径，含连续批处理并行推理。基准章节列出与 llama.cpp、Ollama 在相同模型文件与机器上的吞吐对比及复现细节。提供 Releases 预编译压缩包，也可用 cargo 从源码构建（需 Rust 1.88+）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Metal 与 CUDA 双后端，运行 GGUF 模型
-- 内置 OpenAI 与 Anthropic 兼容 API 端点
-- 支持 DFlash/MTP 等 drafter 加速路径与连续批处理（loopy serve --parallel）
-- 提供终端聊天、Web UI 与 loopy bench 基准工具
+- 在 Metal 与 CUDA 后端本地运行 GGUF 模型
+- 提供 OpenAI 与 Anthropic 兼容的 HTTP API Base URL
+- 支持多用户连续批处理（--parallel B）
+- BENCHMARKS.md 提供逐 prompt 数据与贪心一致性校验
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 或 NVIDIA GPU 机器上本地运行 GGUF 模型
-- 将本地模型接入 OpenAI/Anthropic 兼容客户端
-- 对同一 GGUF 文件在不同运行时间做吞吐基准对比
+- 在 Apple Silicon Mac 或 NVIDIA GPU 机器上本地对话运行 GGUF 模型
+- 为 OpenAI/Anthropic 客户端提供本地 API 端点
+- 对同一模型文件在不同推理引擎间做吞吐对比
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L8: Run GGUF language models locally on Apple Silicon Macs or Linux machines with NVIDIA GPUs. Chat in a terminal or bro
-> L47: Install Rust 1.88 or newer. On Apple Silicon, install Xcode Command Line Tools. On Linux, install the NVIDIA driver
+> L90: ## Call the API
+> L95: curl http://127.0.0.1:8080/v1/chat/completions \
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "itsthecsguy/loopy 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 19 --> 79
-    line [24, 38, 40, 41, 42, 68, 70, 71, 74]
+    title "itsthecsguy/loopy 星数(近 10 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 19 --> 81
+    line [24, 38, 40, 41, 42, 68, 70, 71, 74, 76]
 ```
 
-2026-12-16 24 → 2026-12-24 74（+50）
+2026-12-16 24 → 2026-12-25 76（+52）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `07a396fcb07f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1b275ff1f00f` · [字段定义](../../DATASET.md)*

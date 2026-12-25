@@ -45,13 +45,13 @@ Blok Cerita 是一个 agent skill 包，指导 Claude/Claude Code/OpenCode/Codex
 
 ```mermaid
 xychart-beta
-    title "adhika26/skill-vidio-animation-roblox 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "adhika26/skill-vidio-animation-roblox 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 7]
 ```
 
-2026-12-21 3 → 2026-12-24 4（+1）
+2026-12-21 3 → 2026-12-25 7（+4）
 
 
 ---

@@ -40,6 +40,18 @@
 > L5: **Inferrax is an inference-only LLM engine and OpenAI/Anthropic server built from scratch in Rust and Metal 4.1. It 
 > L50: `inferrax serve` ships with a zero-dependency OpenAI + Anthropic HTTP/SSE server (`/v1/chat/completions`, `/v1/comp
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "erfanzar/inferrax 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 234 --> 682
+    line [271, 645]
+```
+
+2026-12-24 271 → 2026-12-25 645（+374）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cc2b3a2c8444` · [字段定义](../../DATASET.md)*

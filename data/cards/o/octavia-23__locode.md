@@ -41,6 +41,18 @@
 > L3: Locode is a local-first AI coding agent built to get the **best possible performance and reliability out of any open
 > L70: |**llama.cpp**|Local|Managed `.gguf` (`Spark X2.6 4B`, `LFM3 1.7B`, or any GGUF)|Up to 262k tokens|Bundled Vulkan s
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "octavia-23/locode 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 18
+    line [15, 17]
+```
+
+2026-12-24 15 → 2026-12-25 17（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cf31aa6b8ae7` · [字段定义](../../DATASET.md)*

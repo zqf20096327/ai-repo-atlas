@@ -46,13 +46,13 @@ Python CLI 与 MCP 服务器：扫描 Python/JS/TS/Go/Java 等代码库，生成
 
 ```mermaid
 xychart-beta
-    title "radpy-v4/mindmap-design 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 14 --> 19
-    line [15, 17, 18]
+    title "radpy-v4/mindmap-design 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 14 --> 25
+    line [15, 17, 18, 24]
 ```
 
-2026-12-21 15 → 2026-12-24 18（+3）
+2026-12-21 15 → 2026-12-25 24（+9）
 
 
 ---

@@ -2,9 +2,9 @@
 
 ⭐ 219 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
 
-**面向 AI 使用场景的隐私后量子 Rust 微内核操作系统**
+**面向 AI 场景的隐私操作系统：Rust 能力微内核 + 本地 LLM 运行**
 
-一个用 Rust 编写的 capability 微内核操作系统，面向在自有硬件上运行 AI 的场景。内核提供能力位权限检查、capsule 沙箱、ML-DSA-65+Ed25519 后量子签名与 STARK 证明的加载校验，配套 1,586 条 Lean 4 定理与 Kani 有界模型检查；关机/panic 时擦除内存实现无记忆会话；默认走 Nym 网络、备选 Tor。内置 Tide 运行时在 CPU 上运行本地 LLM，并支持代理（agent）在预密封验收测试约束下构建软件。构建仅需 Nix flakes，经 make 构建。0.9.4 为未发布预发布版本，未经外部审计。
+以 Rust 编写的能力型微内核操作系统，定位为'隐私优先、抗量子'：默认经 Nym（Tor 为备选）路由网络，关机时擦除内存与缓存（失忆会话）。关键机制包括：52 个能力位逐系统调用检查、ML-DSA-65+Ed25519 双签名与 STARK 证明的加载器、1,586 条无 sorry 的 Lean 4 定理、191 个胶囊（capsule）隔离单元。内置 Tide 推理引擎在 CPU 上运行本地 LLM（自测为 llama.cpp 的 1.12–1.55 倍解码速度）。支持 x86-64/aarch64/riscv64，构建需 Nix flakes，用 make 从源码编译。0.9.4 尚未发布，无外部审计。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Tide 运行时在 CPU 上运行本地 LLM（以 llama.cpp 为基准给出四类 x86 指令集解码数据）
-- capability 微内核：52 个能力位、234 个原生系统调用、191 个 capsule
-- 1,586 条无 sorry 的 Lean 4 定理与 122 个 Kani 有界模型检查
-- 无记忆会话与默认 Nym/Tor 的隐私网络路由
+- Rust 能力微内核，52 个能力位逐调用检查，无能力调用返回 EPERM
+- Lean 4 形式化验证：1,586 条定理、无 sorry，另有 122 个 Kani 有界模型检查
+- Tide 引擎在 CPU 上运行本地 LLM（Qwen2.5-Coder 1.5B 实测数据）
+- 默认 Nym/Tor 网络路由，关机擦除内存，无持久化除非用户安装
 
 ## 适用场景
 
-- 在自有硬件上以本地 CPU 推理方式运行 LLM
-- 需要形式化验证与后量子签名的操作系统研究环境
-- 以匿名网络默认路由运行桌面与开发工作负载
+- 在自有硬件上运行强调隐私与抗量子签名的操作系统
+- 在 CPU 上本地运行 LLM 而不经网络外传
+- 研究能力型安全与形式化验证微内核的实现
 
 ## 场景标签
 
@@ -39,19 +39,21 @@
 
 > L3: **The private operating system for AI.**
 > L14:  Private by default Nothing is kept unless the person installs. Nym by default, Tor the alternative, and no silent 
+> L109: `make` builds the kernel, every capsule and the loader; `make check` runs every proof crate and
+> L110: static check; `make dev-boot` boots a development image under QEMU. Nix with flakes is the only
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "NON-OS/microkernel 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 219 --> 222
-    line [221, 220, 221, 220]
+    title "NON-OS/microkernel 星数(近 5 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 218 --> 222
+    line [221, 220, 221, 220, 219]
 ```
 
-2026-12-16 221 → 2026-12-24 220（-1）
+2026-12-16 221 → 2026-12-25 219（-2）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `55a267625245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e85225f10a94` · [字段定义](../../DATASET.md)*

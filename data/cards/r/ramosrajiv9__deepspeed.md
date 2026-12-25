@@ -40,6 +40,18 @@
 > L18: ## The user
 > L62: Deepspeed is developed and maintained by Microsoft. Windows is a trademark of Microsoft Corporation. This page is a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ramosrajiv9/deepspeed 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 24 --> 192
+    line [38, 178]
+```
+
+2026-12-24 38 → 2026-12-25 178（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7bfc734d26dc` · [字段定义](../../DATASET.md)*

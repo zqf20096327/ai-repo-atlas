@@ -40,6 +40,18 @@
 > L17: ## The user
 > L59: Langfuse is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rawilliams486/langfuse-evals 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 25 --> 185
+    line [38, 172]
+```
+
+2026-12-24 38 → 2026-12-25 172（+134）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f6b2b94c5dcc` · [字段定义](../../DATASET.md)*

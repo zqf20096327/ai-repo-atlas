@@ -2,9 +2,9 @@
 
 ⭐ 177 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/maplexrain/unyra) · 个人维护 · 中文 README
 
-**本地优先的 AI 探索式学习桌面应用：把问题变成可持续生长的知识文档**
+**本地优先的探索式学习 AI 桌面应用，把问题变成可积累的学习资料**
 
-基于 Electron/React/TypeScript 的桌面学习应用：用户输入想理解的问题，导师智能体生成大纲与知识节点图，四角色智能体团队（导师/助理/测验/设计）在沙箱中调用文档、节点、考试、网页等工具，产出教学文档、交互课堂与试卷。数据（用户、文档、对话）以 YAML/JSON 存本地，模型请求仅发往用户配置的服务商。目前仅提供 Windows 10/11 x64 安装包，模型与 TTS/STT/OCR 能力需自行配置 API 或本地服务。
+Electron 桌面应用，将一个问题转化为目标、再展开为带依赖图的知识节点，由四个角色 agent（导师、助理、测验、设计）协作撰写教学文档、出题与制作课件。文档支持公式、图表、交互组件，附带可回放课堂、视频学习、PDF/网页精读与全屏考试。数据以本地 YAML/JSON 文件存储，模型请求只发往用户配置的 provider，主进程代理并限制请求地址。安装包面向 Windows 10/11 x64。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 四角色智能体团队分工：教学、调度、测验、课件设计，工作层任务可后台运行
-- 目标→大纲→节点→文档结构，节点依赖成图，概念可被多节点复用
-- 本地优先：数据为本地 YAML/JSON 文件，API 密钥留在本机，模型请求经主进程代理并限白名单地址
-- 支持 DOCX/EPUB 编辑阅读、KaTeX/Mermaid/函数绘图渲染、PDF OCR 标注与视频字幕摘要
+- 四角色 agent 团队：角色层对话、工作层后台执行任务并可关闭标签页继续运行
+- 每个 agent 独立配置模型、提示词、MCP 服务器与 SKILL.md 技能，支持上下文压缩
+- 本地文档工作区：Markdown/DOCX/EPUB 编辑阅读、导出 PDF、目标打包为 .unr 导入
+- 考试循环：客观题本地判分、主观题由导师批改并生成错题讲解
 
 ## 适用场景
 
-- 把一个问题展开成长期系统学习的大纲树与课程文档
-- 精读 PDF、网页、视频并生成笔记与讲解
-- 生成可反复重考的试卷并按错误历史安排练习
-- 阅读代码库或排查报错等一次性学习任务
+- 把想弄懂的问题展开成知识图谱并逐节点学习
+- 长期系统学习一门领域，积累可复用的本地文档
+- 给代码库或报错做一次性解读并生成练习
+- 离线敏感环境下用本地模型服务做学习助手
 
 ## 场景标签
 
-`知识库管理` `文档问答` · 领域:知识与检索
+`知识图谱` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  **A local-first AI desktop app for exploratory learning**
-> L29: - **AI writes directly**. Agents use the single `execute` tool to call document, node, exam, web, and other APIs in
-> L131: - Only three kinds of requests leave the machine: model/capability requests to your configured providers, anonymou
+> L7:  *Turn a question you want to understand into a goal, break it into knowledge nodes with an outline, and let a team 
+> L119: - **Models**: DeepSeek is the default; built-in providers include DeepSeek, Kimi, Zhipu GLM, Alibaba Cloud Bailian
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "maplexrain/unyra 星数(近 14 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 137 --> 177
-    line [140, 143, 145, 147, 148, 150, 156, 157, 158, 162, 163, 164, 167, 174]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 140 --> 180
+    line [143, 145, 147, 148, 150, 156, 157, 158, 162, 163, 164, 167, 174, 177]
 ```
 
-2026-11-25 140 → 2026-12-24 174（+34）
+2026-11-26 143 → 2026-12-25 177（+34）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `571a03a6b0e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `65b077b94e0d` · [字段定义](../../DATASET.md)*

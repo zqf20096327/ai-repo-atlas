@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChaoanLi/PaperArsenal 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 2 --> 8
-    line [3, 7]
+    title "ChaoanLi/PaperArsenal 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 9
+    line [3, 7, 8]
 ```
 
-2026-12-23 3 → 2026-12-24 7（+4）
+2026-12-23 3 → 2026-12-25 8（+5）
 
 
 ---

@@ -44,13 +44,13 @@ LoreGraph 将小说、剧本、歌剧脚本等虚构文本转换为可查询的�
 
 ```mermaid
 xychart-beta
-    title "YunyueLi/LoreGraph 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    title "YunyueLi/LoreGraph 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
 ```
 
-2026-11-25 13 → 2026-12-24 14（+1）
+2026-11-26 14 → 2026-12-25 14（+0）
 
 
 ---

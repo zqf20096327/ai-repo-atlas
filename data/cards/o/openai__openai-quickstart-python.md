@@ -44,13 +44,13 @@ OpenAI API 快速入门教程的 Python 示例仓库：通过 OpenAI Python SDK 
 
 ```mermaid
 xychart-beta
-    title "openai/openai-quickstart-python 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-24"]
+    title "openai/openai-quickstart-python 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-24", "2026-12-25"]
     y-axis "stars" 1837 --> 1840
-    line [1838, 1839]
+    line [1838, 1839, 1839]
 ```
 
-2026-12-20 1,838 → 2026-12-24 1,839（+1）
+2026-12-20 1,838 → 2026-12-25 1,839（+1）
 
 
 ---

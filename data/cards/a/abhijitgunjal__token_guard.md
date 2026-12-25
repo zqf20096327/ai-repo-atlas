@@ -46,12 +46,12 @@ Python 库 token_guard：记录 LLM API 调用的精确 token 用量，按策略
 ```mermaid
 xychart-beta
     title "abhijitgunjal/token_guard 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-25 21 → 2026-12-24 21（+0）
+2026-11-26 21 → 2026-12-25 21（+0）
 
 
 ---

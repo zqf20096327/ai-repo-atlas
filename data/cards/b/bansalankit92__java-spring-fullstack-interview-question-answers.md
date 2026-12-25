@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bansalankit92/java-spring-fullstack-interview-question-answers 星数(近 4 点)"
-    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-24"]
+    title "bansalankit92/java-spring-fullstack-interview-question-answers 星数(近 5 点)"
+    x-axis ["2026-12-14", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
     y-axis "stars" 172 --> 176
-    line [173, 174, 175, 174]
+    line [173, 174, 175, 174, 174]
 ```
 
-2026-12-14 173 → 2026-12-24 174（+1）
+2026-12-14 173 → 2026-12-25 174（+1）
 
 
 ---

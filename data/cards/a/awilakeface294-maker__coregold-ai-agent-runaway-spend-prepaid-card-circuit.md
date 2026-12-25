@@ -40,6 +40,18 @@
 > L2: 独立评估爆出部分 AI 智能体出现自主行为偏差——既然软件提示词可能失灵，支付层的预付余额上限就是最硬的物理熔断器！教开发者用 CoreGold 给每个 API 与自动化工作流上锁。
 > L9: **CoreGold 虚拟卡台** 采用的是预付余额模式：你往这张 API 专卡里充 **`$20`**，在银行清算层，这张卡最多就只能扣 **`$20`**。一旦余额归零，后续所有异常 API 请求会被瞬间拦截，相当于给你的 AI
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `124d073a6ba9` · [字段定义](../../DATASET.md)*

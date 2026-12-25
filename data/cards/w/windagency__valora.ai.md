@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "windagency/valora.ai 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 23 --> 26
-    line [25, 24, 24]
+    title "windagency/valora.ai 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
 ```
 
-2026-11-25 25 → 2026-12-24 24（-1）
+2026-11-26 24 → 2026-12-25 24（+0）
 
 
 ---

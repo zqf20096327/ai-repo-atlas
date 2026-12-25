@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "stepanogil/autonomous-hr-chatbot 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-03", "2026-12-24"]
-    y-axis "stars" 460 --> 464
-    line [461, 462, 463, 463]
+    title "stepanogil/autonomous-hr-chatbot 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    y-axis "stars" 461 --> 464
+    line [462, 463, 463]
 ```
 
-2026-11-25 461 → 2026-12-24 463（+2）
+2026-11-26 462 → 2026-12-25 463（+1）
 
 
 ---

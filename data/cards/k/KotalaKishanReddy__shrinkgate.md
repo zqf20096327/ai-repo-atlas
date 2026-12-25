@@ -46,12 +46,12 @@ ShrinkGate 是运行在本地回环地址的 Rust 网关，代理 coding agent �
 ```mermaid
 xychart-beta
     title "KotalaKishanReddy/shrinkgate 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-25 5 → 2026-12-24 5（+0）
+2026-11-26 5 → 2026-12-25 5（+0）
 
 
 ---

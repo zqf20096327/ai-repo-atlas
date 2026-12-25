@@ -45,13 +45,13 @@ GOOSE（German Outdoor and Offroad Dataset）数据集官方仓库：提供非�
 
 ```mermaid
 xychart-beta
-    title "FraunhoferIOSB/goose_dataset 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 23 --> 28
-    line [24, 25, 26, 27, 27]
+    title "FraunhoferIOSB/goose_dataset 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-22", "2026-12-25"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27, 27]
 ```
 
-2026-11-25 24 → 2026-12-24 27（+3）
+2026-11-26 25 → 2026-12-25 27（+2）
 
 
 ---

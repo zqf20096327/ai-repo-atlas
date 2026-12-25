@@ -42,6 +42,18 @@ ONB 定义了一个 256 维插件 ABI（ONB-Canon-v1），在冻结的 LLM 主�
 > L26: ### How ONB Differs from Existing Approaches
 > L118: 1. **Three-band split:** the canonical bus is `K_bus = 256`; `K_kernel = 48` structural directions are null-space 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jrvrc/open-neural-bus 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 11 --> 19
+    line [12, 18]
+```
+
+2026-12-24 12 → 2026-12-25 18（+6）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dbb6c36d0ce1` · [字段定义](../../DATASET.md)*

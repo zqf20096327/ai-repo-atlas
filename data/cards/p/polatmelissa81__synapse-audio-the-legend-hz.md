@@ -40,6 +40,18 @@
 > L3:  Status Working&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version v1.0
 > L60: Synapse Audio and The Legend Hz are trademarks of their respective owner. This page is an independent write-up and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "polatmelissa81/synapse-audio-the-legend-hz 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 193
+    line [47, 180]
+```
+
+2026-12-24 47 → 2026-12-25 180（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `648c09e01b30` · [字段定义](../../DATASET.md)*

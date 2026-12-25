@@ -41,6 +41,18 @@ Steward 以固定的 6 个纯文本工具（read/edit/write/glob/grep/bash）暴
 > L9: **Steward** exposes **permanently only 6 plain-text tools** (`read`, `edit`, `write`, `glob`, `grep`, `bash`) to the
 > L73: Run `steward connect` once to wire Steward into **Antigravity (`agy`)**, **Claude Code (`cc`)**, **Codex (`codex`)*
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "herenfor/steward 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `45470afeff45` · [字段定义](../../DATASET.md)*

@@ -41,6 +41,18 @@
 > L59: |**On-Device Linux & Python**|Bundled **Python 3.11** (Chaquopy) + unprivileged **Alpine Linux PRoot** sandbox so `
 > L61: |**Multi-Provider Model Support**|Connect **ChatGPT / OpenAI** (with live WebSocket `response.steer`), **Anthropic 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "x72-dev/FreeDroid 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `99c55ae96ba8` · [字段定义](../../DATASET.md)*

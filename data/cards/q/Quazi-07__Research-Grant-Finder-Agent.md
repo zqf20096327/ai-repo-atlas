@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Quazi-07/Research-Grant-Finder-Agent 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-09", "2026-12-24"]
+    title "Quazi-07/Research-Grant-Finder-Agent 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-09", "2026-12-24", "2026-12-25"]
     y-axis "stars" 26 --> 30
-    line [29, 28, 27]
+    line [29, 28, 27, 27]
 ```
 
-2026-11-25 29 → 2026-12-24 27（-2）
+2026-11-26 29 → 2026-12-25 27（-2）
 
 
 ---

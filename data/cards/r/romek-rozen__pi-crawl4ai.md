@@ -41,6 +41,18 @@
 > L59: The `crawl4ai` tool is available to the LLM in any pi session. Just ask:
 > L128: |`/crawl4ai-install [scope]`|Install/update isolated Crawl4AI (>=0.9.4) + Trafilatura (>=2.2.0) venvs; choose `pro
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "romek-rozen/pi-crawl4ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-24 10 → 2026-12-25 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `df474305389d` · [字段定义](../../DATASET.md)*

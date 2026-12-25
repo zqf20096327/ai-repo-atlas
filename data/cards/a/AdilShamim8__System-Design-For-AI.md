@@ -42,6 +42,18 @@
 > L92: |**Track C — Agentic AI**|7|5|build an agent loop by hand (no framework), design tool contracts, add guardrails|
 > L155: This course complements (and cites — it never copies) excellent free resources: ai-system-design-guide, ByteByteGo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AdilShamim8/System-Design-For-AI 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-24 11 → 2026-12-25 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b5df4cc26aa6` · [字段定义](../../DATASET.md)*

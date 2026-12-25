@@ -43,12 +43,12 @@ SAP CAP 生态的插件（protocol adapter），将 CAP 服务通过 Model Conte
 ```mermaid
 xychart-beta
     title "cap-js/mcp 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 21 --> 23
-    line [22, 22]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 21 --> 24
+    line [22, 23]
 ```
 
-2026-11-25 22 → 2026-12-24 22（+0）
+2026-11-26 22 → 2026-12-25 23（+1）
 
 
 ---

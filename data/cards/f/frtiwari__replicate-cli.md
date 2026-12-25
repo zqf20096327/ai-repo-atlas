@@ -40,6 +40,18 @@
 > L25: Most mornings start with `replicate run` against a model I already know, piping output into a file. When I need som
 > L59: Replicate Cli is a command line client for the Replicate platform. Replicate and model names referenced here are tr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "frtiwari/replicate-cli 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 33 --> 198
+    line [46, 185]
+```
+
+2026-12-24 46 → 2026-12-25 185（+139）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `08d4d9cd7b23` · [字段定义](../../DATASET.md)*

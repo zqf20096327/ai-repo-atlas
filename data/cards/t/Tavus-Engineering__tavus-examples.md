@@ -44,13 +44,13 @@ Tavus 维护的官方示例仓库：提供 5 个 CVI 快速上手示例（React 
 
 ```mermaid
 xychart-beta
-    title "Tavus-Engineering/tavus-examples 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 95 --> 98
-    line [96, 97, 97]
+    title "Tavus-Engineering/tavus-examples 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 96 --> 99
+    line [97, 98]
 ```
 
-2026-11-25 96 → 2026-12-24 97（+1）
+2026-11-26 97 → 2026-12-25 98（+1）
 
 
 ---

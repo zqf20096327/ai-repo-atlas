@@ -45,13 +45,13 @@ Glance Engine 是面向视觉决策模型的服务引擎：读取一张图像后
 
 ```mermaid
 xychart-beta
-    title "Vision-Decision/Glance-Engine 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 30 --> 36
-    line [31, 34, 35, 35]
+    title "Vision-Decision/Glance-Engine 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 33 --> 36
+    line [34, 35, 35]
 ```
 
-2026-11-25 31 → 2026-12-24 35（+4）
+2026-11-26 34 → 2026-12-25 35（+1）
 
 
 ---

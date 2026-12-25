@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "subinium/Awesome-Scientific-LLM-Benchmarks 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-12-02", "2026-12-03", "2026-12-22", "2026-12-24"]
-    y-axis "stars" 42 --> 48
-    line [43, 44, 45, 46, 47]
+    title "subinium/Awesome-Scientific-LLM-Benchmarks 星数(近 6 点)"
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-22", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 42 --> 49
+    line [43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-25 43 → 2026-12-24 47（+4）
+2026-11-26 43 → 2026-12-25 48（+5）
 
 
 ---

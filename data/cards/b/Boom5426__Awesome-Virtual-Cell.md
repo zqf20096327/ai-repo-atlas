@@ -40,6 +40,18 @@
 > L6:  Papers, datasets, benchmarks, and community resources for AI-powered virtual cell research.
 > L53: **1041 papers** · 2027 (3) · 2026 (740) · 2025 (231) · 2024 (67)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Boom5426/Awesome-Virtual-Cell 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 348 --> 351
+    line [350, 349]
+```
+
+2026-12-24 350 → 2026-12-25 349（-1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `44785e607320` · [字段定义](../../DATASET.md)*

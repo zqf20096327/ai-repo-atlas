@@ -46,12 +46,12 @@ Habitat-Mapper（原名 Kelp-O-Matic）是 Hakai Institute 发布的栖息地分
 ```mermaid
 xychart-beta
     title "HakaiInstitute/habitat-mapper 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-25 25 → 2026-12-24 25（+0）
+2026-11-26 25 → 2026-12-25 25（+0）
 
 
 ---

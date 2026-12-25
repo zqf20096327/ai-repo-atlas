@@ -40,6 +40,18 @@
 > L5: The repository contains 39 PDFs across 13 subject areas.
 > L91: Open a subject link above to browse its PDF files. If a file has not downloaded locally, use Git to clone the repos
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hrupam/standard-cs-books 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-24 18 → 2026-12-25 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b3e114553a31` · [字段定义](../../DATASET.md)*

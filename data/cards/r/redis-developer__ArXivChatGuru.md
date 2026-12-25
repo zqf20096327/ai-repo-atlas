@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "redis-developer/ArXivChatGuru 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-12", "2026-12-24"]
-    y-axis "stars" 559 --> 563
-    line [560, 561, 562, 562]
+    title "redis-developer/ArXivChatGuru 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    y-axis "stars" 560 --> 563
+    line [561, 562, 562]
 ```
 
-2026-11-25 560 → 2026-12-24 562（+2）
+2026-11-26 561 → 2026-12-25 562（+1）
 
 
 ---

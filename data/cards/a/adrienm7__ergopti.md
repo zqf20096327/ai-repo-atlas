@@ -41,6 +41,18 @@
 > L48: Ergoptia is the companion software — a complete typing-automation layer that runs
 > L59: |**Local AI predictions**|Sentence completion and correction via Ollama or MLX (Apple Silicon), 110-model curated c
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "adrienm7/ergopti 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-24 14 → 2026-12-25 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `78edf963f694` · [字段定义](../../DATASET.md)*

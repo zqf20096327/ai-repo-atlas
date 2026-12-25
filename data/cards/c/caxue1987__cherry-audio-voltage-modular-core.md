@@ -40,6 +40,18 @@
 > L3:  Status Active&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026.1
 > L60: Voltage Modular Core is a product of Cherry Audio. Windows is a trademark of Microsoft Corporation. This write-up i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caxue1987/cherry-audio-voltage-modular-core 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 29 --> 188
+    line [42, 175]
+```
+
+2026-12-24 42 → 2026-12-25 175（+133）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `65447f0e7396` · [字段定义](../../DATASET.md)*

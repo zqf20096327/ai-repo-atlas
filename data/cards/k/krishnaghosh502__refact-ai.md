@@ -39,6 +39,18 @@
 > L1: Refact AI - AI Code Review and Refactoring Assistant on Windows 10/11
 > L60: Refact AI is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an i
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krishnaghosh502/refact-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 41 --> 191
+    line [53, 179]
+```
+
+2026-12-24 53 → 2026-12-25 179（+126）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d41af46550a4` · [字段定义](../../DATASET.md)*

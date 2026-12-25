@@ -41,6 +41,18 @@
 > L32: Saydo is a local program with a browser UI. It is not a hosted service, and it has no installer: you download a sin
 > L42: With **Plan first** the agent looks around read-only and proposes steps. You approve, edit or decline the plan. Unt
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "HayderHekmat/saydo 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `63db36624a3a` · [字段定义](../../DATASET.md)*

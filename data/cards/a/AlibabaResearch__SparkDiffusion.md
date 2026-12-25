@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AlibabaResearch/SparkDiffusion 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
-    y-axis "stars" 375 --> 472
-    line [383, 449, 464]
+    title "AlibabaResearch/SparkDiffusion 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 373 --> 499
+    line [383, 449, 464, 489]
 ```
 
-2026-12-21 383 → 2026-12-24 464（+81）
+2026-12-21 383 → 2026-12-25 489（+106）
 
 
 ---

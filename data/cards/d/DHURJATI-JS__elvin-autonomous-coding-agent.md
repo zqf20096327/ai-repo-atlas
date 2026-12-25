@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "DHURJATI-JS/elvin-autonomous-coding-agent 星数(近 5 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-04", "2026-12-10", "2026-12-24"]
-    y-axis "stars" 6 --> 11
-    line [7, 9, 10, 9, 9]
+    title "DHURJATI-JS/elvin-autonomous-coding-agent 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-04", "2026-12-10", "2026-12-25"]
+    y-axis "stars" 8 --> 11
+    line [9, 10, 9, 9]
 ```
 
-2026-11-25 7 → 2026-12-24 9（+2）
+2026-11-26 9 → 2026-12-25 9（+0）
 
 
 ---

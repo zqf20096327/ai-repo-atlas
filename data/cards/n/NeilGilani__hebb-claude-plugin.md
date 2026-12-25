@@ -46,12 +46,12 @@ Claude Code 与 OpenAI Codex 的插件：通过 hooks 监听会话中的 shell �
 ```mermaid
 xychart-beta
     title "NeilGilani/hebb-claude-plugin 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-25 15 → 2026-12-24 15（+0）
+2026-11-26 15 → 2026-12-25 15（+0）
 
 
 ---

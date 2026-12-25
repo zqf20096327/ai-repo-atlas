@@ -42,6 +42,18 @@
 > L11: - **0 MB Extra VRAM:** Runs on Python's standard library (`http.server`) and a single `index.html`. Every megabyte 
 > L16: - **Auto H3 Prompt (Local GGUF + Vision `mmproj`):** Expands short ideas and reference images into structured MiniM
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fermandgn58/tela-studio 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4960ec893353` · [字段定义](../../DATASET.md)*

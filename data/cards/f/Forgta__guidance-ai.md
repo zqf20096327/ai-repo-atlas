@@ -41,6 +41,18 @@
 > L45: |AI cleanup|best kept at defaults|
 > L59: Guidance AI is a Windows desktop application; Windows 10/11 requirements and version behavior are set by the vendor
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Forgta/guidance-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 31 --> 200
+    line [45, 186]
+```
+
+2026-12-24 45 → 2026-12-25 186（+141）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `de3d2d413263` · [字段定义](../../DATASET.md)*

@@ -40,6 +40,18 @@
 > L3:  Status Stable&nbsp;&nbsp;Windows 10 | 11&nbsp;&nbsp;Type Reference&nbsp;&nbsp;License MIT&nbsp;&nbsp;Version 2026.1
 > L59: Voltage Modular and Ignite are trademarks of Cherry Audio. This page is an independent write-up and is not affiliat
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "labsdigital95/cherry-audio-voltage-modular-ignite 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 47 --> 186
+    line [58, 175]
+```
+
+2026-12-24 58 → 2026-12-25 175（+117）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c0c3f766637a` · [字段定义](../../DATASET.md)*

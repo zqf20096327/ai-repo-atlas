@@ -41,6 +41,18 @@
 > L8: Upload this skill into Google Gemini, paste any website URL, and get a deep, commercially grounded evaluation of how
 > L10: > **繁體中文簡介**：這是一套專為 **Google Gemini Skills** 設計的網站 GEO（生成式引擎優化）專業體檢技能（純 Markdown 架構，不含任何程式碼或腳本，完全兼容 Gemini 對話環境）。將此
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cherywsu/geo-site-audit-bygemini 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 4 --> 10
+    line [5, 9]
+```
+
+2026-12-24 5 → 2026-12-25 9（+4）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f70c270542ac` · [字段定义](../../DATASET.md)*

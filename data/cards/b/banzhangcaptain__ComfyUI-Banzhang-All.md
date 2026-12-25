@@ -2,9 +2,9 @@
 
 ⭐ 283 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/banzhangcaptain/ComfyUI-Banzhang-All) · [官网](https://space.bilibili.com/15838129) · 个人维护 · 中文 README
 
-**面向视频创作者的 MiniMax H3 ComfyUI 视频生成节点包**
+**面向 ComfyUI 用户的 MiniMax H3 视频生成节点包**
 
-中文界面的 ComfyUI 自定义节点包，围绕 MiniMax H3 模型的视频生成，核心是"三采"工作流：分三遍采样以在 6GB 显存显卡上输出高清视频。提供多段无缝续接、Director Studio 导演台、音频驱动与多图驱动一键 MV、SAM3 跟踪多角色换脸、超分与 RIFE 插帧等节点，配套显存预算管理与 WebGL2 实时调色。模型权重不随仓库分发，需按 MiniMax H3 Community License 自行获取。
+中文界面的 ComfyUI 自定义节点包，围绕 MiniMax H3 模型的视频生成：三采（三遍式）工作流宣称在 6GB 显存 GPU 上出高清视频，另提供多段无缝续接、Director Studio 导演工作台、AI Producer Hub、音频驱动与多图驱动一键 MV、多角色换脸（SAM3 跟踪）、超分与 RIFE 插帧。节点安装进 ComfyUI/custom_nodes 后完全重启生效；模型权重（含地域与营收限制的 MiniMax H3 Community License）与 NVIDIA VFX/DLSS/Topaz 专有引擎需自行获取，缺失时相关节点保持不可用。仓库采用 GPL-3.0-or-later，生成内容可商用，闭源打包分发需另立协议。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 三采工作流支持 6GB 显存运行高清视频生成
-- SAM3 跟踪的多角色换脸节点，支持音频驱动模式
-- Omni Model Loader 单节点加载 UNet/CLIP/视频与音频 VAE
-- 提供三个即用工作流 JSON（标准三采/Tela/ACE Music 一键）
+- 三采工作流：6GB 显存 GPU 上生成高清视频
+- 多段无缝续接与音频驱动/多图驱动一键 MV 流程
+- SAM3 跟踪的多角色换脸、超分与 RIFE 插帧节点
+- 内置 Tela 引擎的显存预算、量化（int8/bf16/w4a8 等）与采样加速选项
 
 ## 适用场景
 
-- 在低显存消费级显卡上跑 MiniMax H3 视频生成
-- 制作多段无缝续接的长视频或音乐 MV
-- 对生成视频做换脸、超分与插帧后处理
+- 在低显存 GPU 上用 ComfyUI 生成 MiniMax H3 视频
+- 为短视频/广告制作多段续接成片与换脸素材
+- 音频驱动的 MV 一键生成流程
 
 ## 场景标签
 
@@ -38,20 +38,21 @@
 ## 证据(README 行号)
 
 > L5: A Chinese-language ComfyUI custom node pack for video generation with the MiniMax H3 model. Built around the "three-
-> L7: Includes multi-segment continuation, Director Studio, the AI Producer Hub, pin-frame drift control, VRAM management,
+> L55: - **ComfyUI-H3-Motion-Context** (GPLv3): Director Studio's latent-continuation math, tensor slicing and grid checks
+> L56: - **MiniMax H3 model weights** (MiniMax H3 Community License, with territory and revenue restrictions), **NVIDIA VF
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-24"]
-    y-axis "stars" 239 --> 278
-    line [242, 275]
+    title "banzhangcaptain/ComfyUI-Banzhang-All 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 238 --> 287
+    line [242, 275, 283]
 ```
 
-2026-12-23 242 → 2026-12-24 275（+33）
+2026-12-23 242 → 2026-12-25 283（+41）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5923e28f0f8f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `41f2725e47c0` · [字段定义](../../DATASET.md)*

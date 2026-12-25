@@ -45,12 +45,12 @@ TorrentClaw 的官方 agent 技能：在支持 Agent Skills 规范的工具（Cl
 ```mermaid
 xychart-beta
     title "torrentclaw/torrentclaw-skill 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-19", "2026-12-24"]
+    x-axis ["2026-12-09", "2026-12-19", "2026-12-25"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-09 13 → 2026-12-24 14（+1）
+2026-12-09 13 → 2026-12-25 14（+1）
 
 
 ---

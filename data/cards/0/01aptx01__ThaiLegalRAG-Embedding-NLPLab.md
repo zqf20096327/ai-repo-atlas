@@ -40,6 +40,18 @@
 > L8: Thai Legal RAG เป็นโปรเจกต์ทดลองค้นตัวบทกฎหมายไทยและเปรียบเทียบ Retriever สี่วิธีบนคลังเดียวกัน ระบบจัดอันดับมาตรา แ
 > L57: ผลชุดนี้ใช้คำถาม NitiBench CCL Test ครบ **3,729 ข้อ** กับคลังตัวบท CCL (Corporate and Commercial Law หรือกฎหมายบริษ
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "01aptx01/ThaiLegalRAG-Embedding-NLPLab 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1214848042a2` · [字段定义](../../DATASET.md)*

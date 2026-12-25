@@ -41,6 +41,18 @@
 > L19: The user is a workflow automation engineer at a small logistics consultancy, three years into Crewai. They build ag
 > L59: Crewai is a trademark of its respective owner. This page is an independent overview and is not affiliated with or e
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "alexeyjenkins/crewai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 34 --> 202
+    line [48, 188]
+```
+
+2026-12-24 48 → 2026-12-25 188（+140）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5fb9d1fd10b2` · [字段定义](../../DATASET.md)*

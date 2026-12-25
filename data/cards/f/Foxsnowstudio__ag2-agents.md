@@ -41,6 +41,18 @@
 > L25: Most mornings I'm in the GroupChat manager, wiring a planner agent to two worker agents and watching the transcript
 > L59: Ag2 Agents is a framework name used here for descriptive purposes. Agent orchestration behavior, available tools, a
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Foxsnowstudio/ag2-agents 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 35 --> 187
+    line [47, 175]
+```
+
+2026-12-24 47 → 2026-12-25 175（+128）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `bc0774e56694` · [字段定义](../../DATASET.md)*

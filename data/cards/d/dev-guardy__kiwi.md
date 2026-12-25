@@ -42,6 +42,18 @@ KiWi 是自托管的开源 AI wiki 与检索引擎：agent 读取法规、标准
 > L28: the lines that relied on them. People and LLM assistants then search the pages and the sources through one engine,
 > L42:  cross-encoder; an MCP server and a REST API that answer with the permissions of the person asking.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dev-guardy/kiwi 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d6bf7dc8ca2b` · [字段定义](../../DATASET.md)*

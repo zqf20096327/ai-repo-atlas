@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "metareflection/dafny-replay 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    title "metareflection/dafny-replay 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 42 --> 44
+    line [43, 43]
 ```
 
-2026-11-25 42 → 2026-12-24 43（+1）
+2026-11-26 43 → 2026-12-25 43（+0）
 
 
 ---

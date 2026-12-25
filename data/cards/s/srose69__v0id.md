@@ -41,6 +41,18 @@ v0id 把语言模型定义为一组 YAML 配置（stem、残差流、逐层注�
 > L10: - training with AdamW, Muon or 4-bit (NVFP4) quantization-aware training
 > L80: - **Ship one file.** `pack.py` writes an `.srs`: config, weights (fp32, fp16 or NVFP4; SwiMGLU masks at 1 bit per w
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "srose69/v0id 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `910115561d53` · [字段定义](../../DATASET.md)*

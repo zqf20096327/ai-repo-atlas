@@ -47,12 +47,12 @@ bharatcode.ai（LLM 推理服务商）的 VS Code 客户端扩展，由 Kilo Cod
 ```mermaid
 xychart-beta
     title "thenabbu/BharatCode-VSCode-Extension 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-19", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
     y-axis "stars" 76 --> 79
     line [78, 77, 77]
 ```
 
-2026-11-25 78 → 2026-12-24 77（-1）
+2026-11-26 78 → 2026-12-25 77（-1）
 
 
 ---

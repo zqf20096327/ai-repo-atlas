@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "colonelwatch/abstracts-search 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    title "colonelwatch/abstracts-search 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
     y-axis "stars" 102 --> 105
-    line [103, 104]
+    line [103, 104, 104]
 ```
 
-2026-11-25 103 → 2026-12-24 104（+1）
+2026-11-26 103 → 2026-12-25 104（+1）
 
 
 ---

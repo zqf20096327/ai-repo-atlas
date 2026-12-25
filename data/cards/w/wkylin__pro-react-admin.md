@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wkylin/pro-react-admin 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 946 --> 950
-    line [947, 949, 949]
+    title "wkylin/pro-react-admin 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 948 --> 950
+    line [949, 949]
 ```
 
-2026-11-25 947 → 2026-12-24 949（+2）
+2026-11-26 949 → 2026-12-25 949（+0）
 
 
 ---

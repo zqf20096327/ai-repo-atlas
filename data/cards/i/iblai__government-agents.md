@@ -44,13 +44,13 @@ ibl.ai Government 解决方案段的 agent 配置目录：包含 1 个 Agency As
 
 ```mermaid
 xychart-beta
-    title "iblai/government-agents 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-30", "2026-12-24"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "iblai/government-agents 星数(近 3 点)"
+    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-11-25 10 → 2026-12-24 12（+2）
+2026-11-26 11 → 2026-12-25 12（+1）
 
 
 ---

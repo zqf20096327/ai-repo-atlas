@@ -1,10 +1,10 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 156 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护 · 中文 README
+⭐ 156 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
-**为多个编码代理提供共享记忆、危险命令防护与代理间邮件的桌面应用/插件**
+**给 Claude Code、Codex 等编码代理提供共享记忆的本地库**
 
-ECX 让你使用的每个编码代理读写同一个笔记文件夹（vault）与 hot.md，从而在不同代理间延续任务上下文。核心机制包括：共享记忆同步（读取各代理本地会话记录并互相转交）、Claude Code 中对每条 shell 命令前置检查的危险防护、代理间邮件、qmd 本地索引的 vault 检索（keyword/向量/知识图谱三档）、MCP 记忆服务器，以及手机端 vault 同步。通过 Claude Code/Codex 插件市场或 install.sh 脚本安装，桌面应用（Mac/Windows/Linux）为可选下载。
+ECX 让多个编码代理（Claude Code、Codex、Cursor、OpenCode 等）读写同一个本地 Markdown 记忆库（vault），代理间可互相留信（agent mail），并提供 MCP 服务器让外部客户端读取记忆。附带的 danger guard 在 Claude Code 中对每条 shell 命令做运行前检查。提供 Mac/Windows/Linux 桌面应用（免费下载）与终端脚本两种形态：install.sh 支持 dry-run、备份设置文件、qmd 关键词/向量搜索、ChromaDB+LightRAG 语义与知识图谱（经 Ollama）、GitHub 私有仓库手机同步及卸载。安装需要 git、Python 3.9+ 和至少一个已登录的代理。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ECX 让你使用的每个编码代理读写同一个笔记文件夹（vault）�
 
 ## 能力要点
 
-- 多个编码代理共享同一 vault 与 hot.md，一处记忆处处可用
-- Claude Code 危险防护在每条 Bash 命令运行前检查
-- Agent mail 代理间留言及 Agent Room 多代理协作房间（桌面应用）
-- 三档记忆检索：grep、qmd 关键词/向量、ChromaDB+LightRAG 知识图谱
+- 多代理共享同一本地 Markdown 记忆库并互相留信
+- Claude Code 每条 Bash 命令运行前的 danger guard
+- 三级记忆检索：grep、qmd 关键词、ChromaDB+LightRAG 语义/知识图谱
+- vault 经私有 GitHub 仓库同步到手机访问
 
 ## 适用场景
 
-- 让 Claude Code 和 Codex 共享项目约定，无需重复说明
-- 在手机上查看/使用代理记忆，笔记本合盖也能继续
-- 给 Claude Code 加一道 shell 命令安全检查
-- 多个代理各起草、互查，由人审批后应用
+- 在 Claude Code 与 Codex 之间交接同一个任务，不必重复交代背景
+- 让团队告知代理的约定（如统一用 pnpm）被所有代理共享
+- 合上笔记本后用手机继续查看代理记忆
+- 拦截并审查 Claude Code 即将执行的 shell 命令
 
 ## 场景标签
 
@@ -39,21 +39,20 @@ ECX 让你使用的每个编码代理读写同一个笔记文件夹（vault）�
 ## 证据(README 行号)
 
 > L22: **One memory for every coding agent you use, plus a danger guard for Claude Code.**
-> L24: Works with Claude Code, Codex, Antigravity, OpenCode, Cursor / Grok Build, Copilot CLI, Cline and Amp.
 > L26: Every agent you use reads the same notes folder (your vault) and the same `hot.md`, and sees the newest messages fr
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "saksham10arora-dotcom/ecx 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24"]
+    title "saksham10arora-dotcom/ecx 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 152 --> 157
-    line [153, 155, 156]
+    line [153, 155, 156, 156]
 ```
 
-2026-12-21 153 → 2026-12-24 156（+3）
+2026-12-21 153 → 2026-12-25 156（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `5f6d60e9b2e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `61cc9d03c268` · [字段定义](../../DATASET.md)*

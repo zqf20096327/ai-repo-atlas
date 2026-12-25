@@ -43,12 +43,12 @@ lucidrains 的实验性研究仓库（wip），探索以 Transformer 结合强�
 ```mermaid
 xychart-beta
     title "lucidrains/transformer-directed-evolution 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-25 72 → 2026-12-24 72（+0）
+2026-11-26 72 → 2026-12-25 72（+0）
 
 
 ---

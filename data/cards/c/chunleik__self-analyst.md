@@ -46,13 +46,13 @@ Tauri/Java 桌面应用，本地记录前台应用、窗口标题与活动时间
 
 ```mermaid
 xychart-beta
-    title "chunleik/self-analyst 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-24"]
+    title "chunleik/self-analyst 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-25"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-12-16 12 → 2026-12-24 13（+1）
+2026-12-16 12 → 2026-12-25 13（+1）
 
 
 ---

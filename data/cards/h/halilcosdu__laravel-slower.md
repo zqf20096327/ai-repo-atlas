@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "halilcosdu/laravel-slower 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 413 --> 416
-    line [415, 414, 414]
+    title "halilcosdu/laravel-slower 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 413 --> 415
+    line [414, 414]
 ```
 
-2026-11-25 415 → 2026-12-24 414（-1）
+2026-11-26 414 → 2026-12-25 414（+0）
 
 
 ---

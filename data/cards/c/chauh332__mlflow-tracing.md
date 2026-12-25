@@ -40,6 +40,18 @@
 > L5:  Mlflow Tracing - LLM observability, agent debugging, span inspection, run traces
 > L19: An ML platform engineer at a small document automation shop, on Windows, who has used Mlflow Tracing for about a ye
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chauh332/mlflow-tracing 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 24 --> 199
+    line [38, 185]
+```
+
+2026-12-24 38 → 2026-12-25 185（+147）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `9df9bc6ed4a4` · [字段定义](../../DATASET.md)*

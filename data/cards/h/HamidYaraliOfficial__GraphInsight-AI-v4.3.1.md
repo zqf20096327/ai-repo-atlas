@@ -46,12 +46,12 @@ GraphInsight AI 将科研论文中的图表图像转换为可复用的数值数�
 ```mermaid
 xychart-beta
     title "HamidYaraliOfficial/GraphInsight-AI-v4.3.1 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-24"]
+    x-axis ["2026-12-21", "2026-12-25"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-24 3（+0）
+2026-12-21 3 → 2026-12-25 3（+0）
 
 
 ---

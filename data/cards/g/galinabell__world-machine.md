@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "galinabell/world-machine 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-24"]
-    y-axis "stars" 185 --> 237
-    line [189, 233]
+    title "galinabell/world-machine 星数(近 3 点)"
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 175 --> 352
+    line [189, 233, 338]
 ```
 
-2026-12-18 189 → 2026-12-24 233（+44）
+2026-12-18 189 → 2026-12-25 338（+149）
 
 
 ---

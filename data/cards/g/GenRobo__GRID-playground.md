@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "GenRobo/GRID-playground 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 345 --> 348
-    line [347, 346, 346]
+    title "GenRobo/GRID-playground 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 345 --> 347
+    line [346, 346]
 ```
 
-2026-11-25 347 → 2026-12-24 346（-1）
+2026-11-26 346 → 2026-12-25 346（+0）
 
 
 ---

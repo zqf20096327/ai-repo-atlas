@@ -42,12 +42,12 @@ Deep Diamond 是基于 Clojure 的张量与神经网络计算库，底层调用�
 ```mermaid
 xychart-beta
     title "uncomplicate/deep-diamond 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 466 --> 468
     line [467, 467]
 ```
 
-2026-11-25 467 → 2026-12-24 467（+0）
+2026-11-26 467 → 2026-12-25 467（+0）
 
 
 ---

@@ -40,6 +40,18 @@ Rust + GPUI 编写的 macOS 原生桌面应用，面向同时驱动多个 Claude
 > L5:  A native, GPU-accelerated agentic development environment built around your own Claude Code.
 > L16: *Usta* is Kazakh for a master craftsman. It does not replace your agent. The brain is your real, interactive Claude
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XXX1694/usta 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-24 3 → 2026-12-25 4（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0e0b95086d8e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 91 · Ruby · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rails-hyperdrive/rails-hyperdrive) · 组织维护
 
-**开发期 Rails 引擎：向 AI 编码 agent 提供应用实时内省与栈匹配技能**
+**开发态 Rails engine：为 AI 编码 agent 提供运行中的应用内省与技能分发**
 
-开发环境专用的 Rails engine，通过在 /_hyperdrive/mcp 挂载 MCP 服务器，向 AI 编码 agent 提供 8 个工具（eval Ruby、只读 SQL、tail 日志、列出模型/路由、定位源码、查 RDoc、栈快照）和 2 个资源；另含发现机制，安装来自 companion gem 且与 Gemfile 版本匹配的 skills/guidelines/agents/commands 四类内容到 .claude/ 目录。内置 Bundler 插件在 bundle install 时自动同步，hyperdrive:sync 支持 merge/sidecar/resolve 等冲突策略，可配置外部命令（如 claude）自动合并 sidecar。本体不携带任何技能内容，仅提供机制与契约。由 Evil Martians 咨询公司开发。
+以 Rails engine 形式挂在开发环境的 `/_hyperdrive` 路径上的 MCP 服务器，提供 8 个工具（执行 Ruby、只读 SQL、tail 日志、列出模型/路由、定位源码、查 RDoc、栈快照），让编码 agent 直接读取已启动应用的实时状态。另一侧是内容分发机制：`hyperdrive:init` 按 Gemfile.lock 匹配安装 companion gem 携带的 skills/guidelines/agents/commands 四类制品到 `.claude/` 目录；bundler 插件与 `hyperdrive:sync` 负责增量同步，冲突时提供 merge/sidecar/overwrite 策略。仅供 development 环境使用，本 gem 不自带内容。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@
 
 ## 能力要点
 
-- MCP 服务器提供 8 个工具：eval Ruby、只读 SQL、tail 日志、列出模型/路由、定位源码、栈快照等
-- 按 Gemfile 版本匹配安装 companion gem 中的 skills/guidelines/agents/commands 四类内容
-- Bundler 插件在 bundle install 时自动落装工件，版本冲突经 git 三方 merge/sidecar/外部 resolve 命令处理
-- 本体零内容：仅提供契约与发现/安装引擎
+- 8 个 MCP 工具直接从 booted Rails 进程读取：只读 SQL 限 SELECT/WITH/EXPLAIN 且 100 行上限
+- 按 Gemfile.lock 匹配分发四类 agent 制品（skills/guidelines/agents/commands），只装匹配的
+- bundler 插件在 bundle install 时自动增量安装 companion gem 内容
+- sync 冲突处理提供 git 三方合并、sidecar 副本、overwrite 及可配置的 --resolve 命令管道
 
 ## 适用场景
 
-- 让 AI 编码 agent 查询运行中 Rails 应用的真实路由、schema 与模型信息
-- 把与当前依赖栈匹配的领域指导（如 Sidekiq）注入 agent 上下文
-- 在 bundle 更新后自动同步 agent 使用的技能与指导文件
+- 让 Claude Code 之类的 agent 直接查询运行中 Rails 应用的路由、模型与实时 schema
+- 按项目实际依赖自动为 agent 装入匹配版本的框架使用指南
+- 依赖升级后用 merge/sidecar 流程合并 agent 制品的本地修改
 
 ## 场景标签
 
- · 领域:开发工具/AI agent 基础设施
+ · 领域:开发者工具/Rails 生态
 
 ## 证据(README 行号)
 
 > L9: Rails Hyperdrive is a development-only Rails engine for working on Rails apps with AI coding agents. It gives the ag
 > L11: - **Live introspection.** The engine mounts an MCP (Model Context Protocol) server at `http://localhost:3000/_hyper
-> L14: **rails-hyperdrive is the mechanism; companion gems are the content.** The gem itself ships no skills or guidelines
+> L56: - **Skills**: *lazy*. Loaded on demand via Claude Code's native description matcher. Procedural knowledge: "how to 
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rails-hyperdrive/rails-hyperdrive 星数(近 6 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-24"]
-    y-axis "stars" 83 --> 92
-    line [84, 85, 86, 89, 90, 91]
+    x-axis ["2026-11-26", "2026-12-02", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 84 --> 92
+    line [85, 86, 89, 90, 91, 91]
 ```
 
-2026-11-25 84 → 2026-12-24 91（+7）
+2026-11-26 85 → 2026-12-25 91（+6）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 mid · 依据 README sha `1ad35480d4d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `20b639b12b92` · [字段定义](../../DATASET.md)*

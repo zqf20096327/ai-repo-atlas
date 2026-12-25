@@ -2,9 +2,9 @@
 
 ⭐ 629 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/eudk/awesome-ai-tools) · [官网](http://eudk.dev/awesome-ai-tools/) · 组织维护
 
-**AI 工具策展清单：收录模型、平台与工具的社区导航目录**
+**面向AI学习与选型者的800+工具/模型/学习资源清单**
 
-自 2023 年维护的社区驱动 AI 工具聚合清单，收录 LLM、多模态生成、AI agent、开发者平台与基础设施工具等类目。导航表覆盖主要 AI 平台（OpenAI、Google、Anthropic、xAI）、中国大模型、AI Graveyard、GPU 租赁、学习资源等 30 余个分类。README 明确声明独立、不背书任何收录工具，提示链接与定价可能过期，需自行核实；目前处于质量审查与清理阶段。无安装步骤，以浏览与贡献指南为主。
+自2023年起由社区维护的AI资源目录，收录800+条目，按19个类别组织：聊天助手、编程工具、Agent、模型API、本地与开源AI、图像/视频/音频生成、基础设施与学习资料等。每条目为一行链接加描述，按字母排序，声明无付费收录、无推广跟踪码。另设各厂商当前模型一览、基准榜单指引与已停服产品记录（AI Graveyard）。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `viral` | CC0-1.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 30+ 分类覆盖平台、agent、多模态生成、LLM Ops、学习资源
-- 收录中国大模型与 AI Graveyard（已停用工具）等专门类目
-- 自 2023 年持续维护，社区贡献驱动
+- 800+条目按19个类别组织，含助手、编程、Agent、本地AI、多媒体生成等
+- 按厂商（OpenAI/Anthropic/Google/Meta/DeepSeek/Qwen等）汇总当前模型清单
+- 声明无付费收录、无referral/跟踪链接，条目按字母序排列
+- 记录已停服或被收购产品的 AI Graveyard 章节
 
 ## 适用场景
 
-- 查找特定类别的 AI 工具或平台
-- 了解 AI 生态各厂商模型与定价概况
-- 作为学习 AI/ML 的资源入口
+- 想系统了解某个AI领域有哪些常用工具
+- 对比各厂商当前提供的模型与开放权重版本
+- 寻找本地/开源运行模型与学习入门资料
 
 ## 场景标签
 
@@ -36,22 +37,22 @@
 
 ## 证据(README 行号)
 
-> L25: Welcome to a curated collection of tools, models, and platforms across the rapidly evolving landscape of artificial
-> L27: This repository focuses on the most relevant systems across:
-> L66: |🧠 Major AI Platforms & Model Ecosystems|Overview of leading AI platforms and model ecosystems including OpenAI, Go
+> L5: > A curated, community-maintained directory of 800+ AI tools, models and learning resources in 19 categories.
+> L7: This list has been maintained since 2023. It covers assistants, coding tools, agents, model APIs, local and open-sou
+> L9: Every entry is one line: a link to the official site and a plain description of what the tool does. Entries are sort
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "eudk/awesome-ai-tools 星数(近 11 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-24"]
-    y-axis "stars" 616 --> 629
-    line [617, 619, 620, 622, 621, 623, 624, 625, 626, 627, 628]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25"]
+    y-axis "stars" 618 --> 630
+    line [619, 620, 622, 621, 623, 624, 625, 626, 627, 628, 629]
 ```
 
-2026-11-25 617 → 2026-12-24 628（+11）
+2026-11-26 619 → 2026-12-25 629（+10）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `359a0f80e565` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f112877074b7` · [字段定义](../../DATASET.md)*

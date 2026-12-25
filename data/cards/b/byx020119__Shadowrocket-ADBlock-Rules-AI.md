@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "byx020119/Shadowrocket-ADBlock-Rules-AI 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-23", "2026-12-24"]
+    title "byx020119/Shadowrocket-ADBlock-Rules-AI 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25"]
     y-axis "stars" 24 --> 29
-    line [25, 26, 28]
+    line [25, 26, 28, 28]
 ```
 
-2026-12-19 25 → 2026-12-24 28（+3）
+2026-12-19 25 → 2026-12-25 28（+3）
 
 
 ---

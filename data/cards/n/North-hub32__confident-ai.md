@@ -41,6 +41,18 @@
 > L5:  Confident AI - confidence calibration, prediction scoring, uncertainty estimation, threshold tuning
 > L59: Confident AI is a product of its respective vendor. Python, Windows, and any third-party libraries mentioned are tr
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "North-hub32/confident-ai 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 199
+    line [51, 186]
+```
+
+2026-12-24 51 → 2026-12-25 186（+135）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `d1cf6da3b7b3` · [字段定义](../../DATASET.md)*

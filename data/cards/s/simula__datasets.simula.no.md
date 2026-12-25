@@ -44,13 +44,13 @@ Simula Research Laboratory 与 SimulaMet 发布的开放数据集聚合目录，
 
 ```mermaid
 xychart-beta
-    title "simula/datasets.simula.no 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-12-06", "2026-12-24"]
+    title "simula/datasets.simula.no 星数(近 4 点)"
+    x-axis ["2026-11-26", "2026-12-06", "2026-12-24", "2026-12-25"]
     y-axis "stars" 23 --> 27
-    line [24, 25, 26]
+    line [24, 25, 26, 26]
 ```
 
-2026-11-25 24 → 2026-12-24 26（+2）
+2026-11-26 24 → 2026-12-25 26（+2）
 
 
 ---

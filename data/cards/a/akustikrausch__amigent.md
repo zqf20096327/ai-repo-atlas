@@ -45,13 +45,13 @@ Amigent 通过家庭网络连接 PC/Mac 与真实 Amiga 机器，提供两种访
 
 ```mermaid
 xychart-beta
-    title "akustikrausch/amigent 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-26", "2026-12-24"]
-    y-axis "stars" 20 --> 24
-    line [21, 23, 23]
+    title "akustikrausch/amigent 星数(近 2 点)"
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-25 21 → 2026-12-24 23（+2）
+2026-11-26 23 → 2026-12-25 23（+0）
 
 
 ---

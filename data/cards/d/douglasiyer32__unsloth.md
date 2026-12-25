@@ -41,6 +41,18 @@
 > L19: The user is a solo ML tinkerer who fine-tunes 7B and 8B models on a single 12GB consumer card, then runs them local
 > L25: A LoRA run on a small instruction set, usually a custom JSONL the user assembled that weekend. `UnslothTrainer` tak
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "douglasiyer32/unsloth 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 32 --> 195
+    line [45, 182]
+```
+
+2026-12-24 45 → 2026-12-25 182（+137）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1896f498368e` · [字段定义](../../DATASET.md)*

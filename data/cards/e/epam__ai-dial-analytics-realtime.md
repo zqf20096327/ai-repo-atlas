@@ -45,12 +45,12 @@ EPAM AI DIAL 生态的实时分析服务端：消费 AI DIAL Core 经 Vector 转
 ```mermaid
 xychart-beta
     title "epam/ai-dial-analytics-realtime 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-25 11 → 2026-12-24 11（+0）
+2026-11-26 11 → 2026-12-25 12（+1）
 
 
 ---

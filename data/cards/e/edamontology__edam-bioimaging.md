@@ -45,12 +45,12 @@ EDAM Bioimaging 是 EDAM 科学本体面向成像与生物图像信息学的扩�
 ```mermaid
 xychart-beta
     title "edamontology/edam-bioimaging 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-26", "2026-12-25"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-25 13 → 2026-12-24 13（+0）
+2026-11-26 13 → 2026-12-25 14（+1）
 
 
 ---

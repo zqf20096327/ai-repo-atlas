@@ -40,6 +40,18 @@ DBUSVN Memory 让编程 Agent 把决策、规则、偏好、已完成任务与�
 > L13: DBUSVN gives a coding agent a memory that outlives the session. Decisions, rules,
 > L21: It works with OpenCode, Claude Code, Codex, GitHub Copilot CLI, Gemini CLI, Pi,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "quangapit/dbusvn-memory 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-24 3 → 2026-12-25 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bbf46d701af5` · [字段定义](../../DATASET.md)*

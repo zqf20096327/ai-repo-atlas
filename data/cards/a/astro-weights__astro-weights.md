@@ -46,12 +46,12 @@ astro-weights 提供面向开源 LLM 权重编辑的 Python 工具集：从 nump
 ```mermaid
 xychart-beta
     title "astro-weights/astro-weights 星数(近 3 点)"
-    x-axis ["2026-11-25", "2026-11-29", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-11-29", "2026-12-25"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-25 10 → 2026-12-24 11（+1）
+2026-11-26 10 → 2026-12-25 11（+1）
 
 
 ---

@@ -40,6 +40,18 @@
 > L7: Design skills from Anthropic, OpenAI, Google, Vercel, HeyGen, GreenSock, Remotion, and LottieFiles sit next to ones 
 > L150: Your agent writes one brief, routes it, runs the designs in parallel, adds its own, and opens the gallery. You pic
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dylantarre/taste-test 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
+```
+
+2026-12-24 17 → 2026-12-25 18（+1）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f081ed0bea4f` · [字段定义](../../DATASET.md)*

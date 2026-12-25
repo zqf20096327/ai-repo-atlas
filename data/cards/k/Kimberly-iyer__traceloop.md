@@ -40,6 +40,18 @@ Traceloop 是面向 LLM 应用开发者的可观测性工具，追踪跨模型�
 > L31: A new agent gets its own project and an environment tag before the first prompt ever ships. The engineer keeps stag
 > L59: Traceloop is a trademark of its respective owner. This page is an independent write-up for Windows users and is not
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Kimberly-iyer/traceloop 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 38 --> 190
+    line [50, 178]
+```
+
+2026-12-24 50 → 2026-12-25 178（+128）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `77704b0bcb85` · [字段定义](../../DATASET.md)*

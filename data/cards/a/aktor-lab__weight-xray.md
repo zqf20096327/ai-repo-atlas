@@ -41,6 +41,18 @@
 > L41: CPU-only, supports **7 formats**: `BF16`, `F16`/`F32`, `FP8`, `MXFP4`/`NVFP4`, `GGUF` (single & split), `EXL3`, and
 > L83: |`--layout uniform` (default)|**None (0 changes)**|Computes `global_uniform_width = max(layer_uniform_widths)`, upd
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aktor-lab/weight-xray 星数(近 2 点)"
+    x-axis ["2026-12-24", "2026-12-25"]
+    y-axis "stars" 90 --> 94
+    line [91, 93]
+```
+
+2026-12-24 91 → 2026-12-25 93（+2）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `596870c5f70b` · [字段定义](../../DATASET.md)*

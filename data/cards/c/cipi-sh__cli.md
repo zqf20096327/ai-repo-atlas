@@ -44,12 +44,12 @@ Cipi 平台的命令行客户端：通过 API endpoint 加 token 以 profile 形
 ```mermaid
 xychart-beta
     title "cipi-sh/cli 星数(近 2 点)"
-    x-axis ["2026-11-25", "2026-12-24"]
+    x-axis ["2026-11-26", "2026-12-25"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-25 10 → 2026-12-24 10（+0）
+2026-11-26 10 → 2026-12-25 10（+0）
 
 
 ---
