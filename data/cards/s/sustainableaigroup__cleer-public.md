@@ -4,7 +4,7 @@
 
 **估算 AI 推理能耗与碳排放的公开数据仪表盘**
 
-Sustainable AI Group 的 CLEER Dashboard 公开数据与代码仓库，用于估算封闭与开源模型 AI 推理会话的能耗与碳排放。指标覆盖能源、碳与水（含芯片制造、数据中心冷却、电网环节），支持 PUE、电网强度、模型开发摊销与输出冗长度调整等开关，数据模式含 51 个模型（35 闭源、16 开源）的聊天与 agentic 负载结果。软件与数据采用分离许可。方法论见 CLEER Technical Report。
+Sustainable AI Group 维护的 CLEER Dashboard 公开仓库，提供代码与数据，估算封闭与开放模型单次 AI 推理的能耗、碳排放与用水量。模型卡片覆盖 99 个模型（72 封闭、27 开放），支持调整 PUE、电网碳强度、冷却类型与电网区域等参数，可选计入模型开发分摊与输出长度差异。数据以 schema 版本化 CSV 发布，软件与数据采用分开的许可证。性能分数因来源版本不可比已被移除。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Sustainable AI Group 的 CLEER Dashboard 公开数据与代码仓库，用于估
 
 ## 能力要点
 
-- 按会话估算 51 个模型（35 闭源/16 开源）的能耗与碳排放
-- 水指标覆盖芯片厂、数据中心冷却与电厂三部分，支持 AWARE 2.0 稀缺度加权
-- 可切换模型开发摊销与输出冗长度校正
-- 数据模式版本化（1.4.0），CSV 与 JSON 数据公开
+- 估算 99 个模型（72 封闭/27 开放）单次推理的能耗、碳与水指标
+- 可调参数：PUE、电网碳强度、冷却类型、7 个电网区域
+- 可选计入训练/研发分摊与 verbosity 归一化
+- 数据 schema 版本化，价格数据可在发布间隙更新
 
 ## 适用场景
 
-- 比较不同模型每次推理会话的能耗与碳足迹
-- 按不同电网区域和冷却类型估算数据中心环境影响
-- 查询各模型每百万输出 token 的价格
+- 比较不同 LLM 在同等负载下的能耗与碳排放
+- 按所在电网区域估算推理的碳与水足迹
+- 获取已发布的价格与排放 CSV 数据做研究
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Sustainable AI Group 的 CLEER Dashboard 公开数据与代码仓库，用于估
 
 ## 证据(README 行号)
 
-> L3: Public data and code for the CLEER Dashboard by
 > L4: Sustainable AI Group, which estimates the energy and carbon of
-> L44: - Public launch of the CLEER Dashboard: 51 models (35 closed, 16 open) across chat and agentic
+> L65: - Public launch of the CLEER Dashboard: 51 models (35 closed, 16 open) across chat and agentic
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `56cf95727238` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `28094a1ae6e0` · [字段定义](../../DATASET.md)*

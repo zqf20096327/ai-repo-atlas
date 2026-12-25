@@ -1,10 +1,10 @@
 # nicedreamzapp/browser-agent
 
-⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nicedreamzapp/browser-agent) · [官网](https://youtu.be/SIuMNa2k6Wc) · 组织维护
 
-**本地 AI 代理在你已登录的真实浏览器后台标签中执行网页任务**
+**让 AI agent 在你已登录浏览器的后台标签页中执行网页任务的工具**
 
-由两部分组成：broker 是常驻本地的代理程序，接管浏览器调试端口（9222），通过租约机制给每个 AI 代理分配独立后台标签页，阻止代理抢夺或重载用户正在使用的标签，并兼容任何讲 CDP 的工具（Playwright、browser-use 等）；agent 是运行在 Apple Silicon Mac 上的本地模型助手，输入英文任务后由模型规划步骤并驱动浏览器与 shell，不经云端 API。安装脚本支持 Mac 与 Windows 一行命令，Linux 暂无一键安装；Chrome 136+ 需单独 profile 才能接入。
+由两部分组成：broker 是常驻后台的本地代理，占用浏览器调试端口（默认 9222），为每个 agent 分配独立后台标签页（lease 机制），阻止抢占用户正在使用的标签页，并在任务结束后关闭标签；agent 运行在 Apple Silicon Mac 上，使用本地模型理解任务并在真实浏览器与 shell 中执行步骤，不调用云端 API。broker 兼容任何讲 Chrome DevTools Protocol 的工具（Playwright、browser-use 等）。限制：Linux 无一行安装命令；新版 Chrome 需独立 profile。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- broker 给每个代理独占标签租约，兼容 Playwright/browser-use 等 CDP 工具
-- 检测真实键鼠输入，用户操作中时代理动作被拒绝
-- 代理运行本地模型（Apple Silicon），无云端调用
-- 任务结束后自动关闭代理自己开的标签页
+- broker 为每个 agent 提供独立后台标签页的 lease 机制
+- 检测真实键鼠输入，用户操作期间拒绝 agent 点击与按键
+- 本地模型运行于 Apple Silicon，无云端 API
+- 兼容 CDP 的任意工具可继续连接端口 9222
 
 ## 适用场景
 
-- 让 AI 在已登录的网站后台代办事务（如填隐私退出表单）
-- 多个 AI 代理共享同一浏览器且互不干扰
-- 保持自己屏幕不被代理接管的同时让代理干活
+- 让 AI 在已登录的网页邮箱后台整理收件箱
+- 多个 agent 共用一个浏览器而互不干扰
+- 自动填写隐私退出表单并在遇到验证码时停下询问
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L17: browser-agent lets an AI agent use the web browser you already use, where you are already signed in, the way a care
 > L29: It has two parts. **The broker** runs quietly in the background and gives every agent its own tab, kept apart from 
 > L93: The repo is two pieces built to work together. **The agent** (`agent.py`): you type a task in plain English, a mode
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c7b6813dd7c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ac27f4e18713` · [字段定义](../../DATASET.md)*

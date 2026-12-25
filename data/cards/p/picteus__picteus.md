@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/picteus/picteus) · [官网](https://www.picteus.com) · 组织维护
 
-**本地优先的 AI 图像资产编目与编排框架（桌面+服务端）**
+**面向创作者的本地优先 AI 图像资产编目与编排框架**
 
-Picteus 是本地优先的桌面与服务端平台，用于编目、检查、标注和编排 AI 生成的图像资产，连接本地与远程机器学习运行时。内置集成本地推理引擎（ComfyUI、Automatic1111、Ollama、Stable Diffusion 放大器）与云服务（Anthropic Claude、Gemini、Midjourney、Replicate），支持 C2PA 溯源、向量相似检索（SQLite + Chroma DB），并通过 MCP 向 AI agent 暴露工具。桌面版提供 Windows x64 与 macOS ARM64 预打包安装包，也提供 Docker 镜像与 OpenAPI 3.1 REST API；当前处于 beta 阶段。
+Picteus 是一个本地优先的桌面与服务器平台，用于对 AI 生成图像资产进行编目、检查、标注与编排，通过结构化与向量持久层（SQLite + Chroma DB）支撑，并以扩展运行时连接本地与远程机器学习服务。架构含 NestJS 后端（OpenAPI 3.1 REST API）、React 前端、Electron 桌面壳、Python/TypeScript SDK 与内置扩展；内置集成覆盖 ComfyUI、Ollama、Claude、Gemini、Midjourney、Replicate 及 MCP 服务器。桌面端提供 Windows x64 与 macOS ARM 安装包，服务器端提供 Docker 镜像。许可证为 AGPL-3.0，目前处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Picteus 是本地优先的桌面与服务端平台，用于编目、检查、标
 
 ## 能力要点
 
-- 连接 ComfyUI/Automatic1111/Ollama 本地引擎与 Claude/Gemini/Midjourney 等云服务
-- 图像索引、分面检索、向量相似检索与标签管理
-- MCP server 集成，向 AI agent 暴露工具与图像搜索
-- 桌面安装包（Windows x64/macOS ARM64）与 Docker 容器双分发，Python/TypeScript 扩展 SDK
+- 本地优先架构：SQLite 关系元数据 + Chroma 向量嵌入检索
+- 扩展机制：Python/TypeScript SDK 与隔离扩展运行时，含 MCP 服务器集成
+- 本地与云双通道接入 ComfyUI、Ollama、Claude、Gemini、Midjourney、Replicate
+- 提供桌面安装包与 Docker 容器两种分发形式
 
 ## 适用场景
 
-- 为 AI 生成图像建立本地可检索的资产库并管理元数据
-- 在统一界面中编排本地与云端生成/推理工作流
-- 通过 MCP 让 AI agent 调用图像工具与检索能力
-- 编写自定义扩展接入新的模型或服务
+- 对 AI 生成图像进行本地编目、分面检索与向量相似度搜索
+- 通过 MCP 将图像搜索与工具暴露给 AI agent
+- 以扩展方式接入本地 ComfyUI/Ollama 推理与云端生成服务
+- 服务器/无头环境下用 Docker 部署资产编目服务
 
 ## 场景标签
 
-`工作流自动化` `图像生成` `语义搜索` · 领域:效率与自动化
+`图像生成` `知识库管理` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L10: **Extensible local-first framework for indexing and orchestrating AI image assets.**
 > L24: Picteus is a local-first desktop and server platform designed to catalog, inspect, annotate, and orchestrate AI-gen
-> L64: - **Local generation and inference**: ComfyUI, Automatic1111, Ollama, and local Stable Diffusion upscalers ;
 > L67: - **Agentic interoperability**: Model Context Protocol (MCP) server integration, exposing Picteus tools and image s
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `48fe70a98dd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `75c857525689` · [字段定义](../../DATASET.md)*

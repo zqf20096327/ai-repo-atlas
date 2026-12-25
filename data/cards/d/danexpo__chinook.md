@@ -2,9 +2,9 @@
 
 ⭐ 22 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/danexpo/chinook) · 个人维护
 
-**面向旧款 NVIDIA/AMD 显卡的推测解码 LLM 推理引擎**
+**面向旧款 NVIDIA/AMD GPU 的投机解码 LLM 推理引擎**
 
-以 llama-server 兼容替换形式提供的本地 LLM 推理引擎：读取标准 GGUF 文件，内置推测解码（MTP、6-gram lookup、符号重构草稿）与手写 CUDA/HIP 内核，README 称在 Tesla V100、RX 6900 XT、GTX 1080 Ti 等旧卡上获得无损贪心输出。提供 OpenAI/Anthropic 兼容 API、LoRA 加载、多槽并发服务、双卡张量/专家并行、NVMe 重启持久化与 host-RAM 视觉编码缓存。硬件支持以表格列明 Verified 与 Experimental 两级状态。
+llama-server 的 drop-in 替代引擎，读取标准 GGUF 模型文件，提供 OpenAI 与 Anthropic 兼容 API、Jinja 工具调用、LoRA 加载与多槽位并发服务。内置投机解码（MTP、6-gram lookup、符号重构草稿、DFlash2）与手写 CUDA/ROCm HIP 内核，针对 Tesla V100（sm_70）、Pascal（sm_61）与 RX 6900 XT（gfx1030）调优，另有实验性编译路径覆盖 Turing/Ampere/Ada 与 RDNA3/4。安装通过 tools/install.sh 按 GPU 架构编译，需 CUDA 12.x 或 ROCm 7.2+ 工具链。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 兼容 llama-server 的 OpenAI/Anthropic API 与 GGUF/LoRA 加载
-- 内置 MTP、6-gram lookup、符号重构与 DFlash2 多种推测解码机制
-- 同一代码库覆盖 NVIDIA Volta/Pascal 与 AMD RDNA2/3/4
-- 多槽并发、1M 级上下文槽位与 NVMe 冷重启恢复
+- Drop-in llama-server 替代，兼容 OpenAI/Anthropic API 与标准 GGUF
+- 内置投机解码：MTP、6-gram lookup、符号重构、DFlash2 块草稿
+- 统一代码库覆盖 NVIDIA Volta/Pascal 与 AMD RDNA2，双 GPU 并行与多节点分阶段
+- 多槽位服务、最高 1M 上下文/槽位、主机内存提示恢复与 NVMe 持久化
 
 ## 适用场景
 
-- 在二手 V100 / RX 6900 XT 上本地跑 Qwen、Gemma 等 GGUF 模型
-- 为本地编码 agent 提供多槽并发推理服务端
-- 双卡组机跑超模型权重的 MoE 推理
+- 在二手 V100 或 RX 6900 XT 上本地运行 MoE 与稠密 GGUF 模型
+- 为编码 agent 提供多用户并发推理服务
+- 用一套部署同时管理 NVIDIA 与 AMD GPU 推理节点
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L12:  A drop-in <code>llama-server</code> replacement for standard GGUF models supporting zero-flag auto-configuration, 
 > L24: Older workhorse GPUs like used **Tesla V100 32GB** and **Radeon RX 6900 XT 16GB** cards still pack serious memory b
-> L31: ## Supported Hardware
+> L26: - **Drop-in `llama-server` replacement:** Speaks the same OpenAI and Anthropic APIs with Jinja tool calling, load-t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `9ccbf05ec796` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1a8b226bb987` · [字段定义](../../DATASET.md)*

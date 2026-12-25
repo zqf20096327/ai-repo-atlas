@@ -2,9 +2,9 @@
 
 ⭐ 20 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
 
-**AMD RDNA 3/4 GPU 上的图像视频生成推理引擎社区移植版**
+**面向 AMD RDNA3/4 GPU 的 MiniMax-H3 等模型 C++/HIP 推理引擎社区移植**
 
-上游 sfumato-ai/tela（v0.5.21）的非官方社区 ROCm/HIP 移植，将面向 MiniMax-H3、Qwen-Image 2.1、Krea 2、Ideogram 4.6-dev 等模型的 C++20/HIP 推理引擎带到 AMD RDNA 3/4/3.5 GPU。核心机制包括硬件 v_wmma W4A8 量化内核、Spark 稀疏注意力、RelayVSR/SeedVR2 上采样、SelfLift 3D 潜空间放大，以及 OpenAI 兼容的 tela serve 服务。仅支持 Linux x86_64，需从源码用 CMake 编译，依赖 ROCm 7.2.4 或 10.2 工具链；许可证为 BUSL-1.1（年收入/融资 100 万美元以下免费商用）。
+sfumato-ai/tela v0.5.23 的非官方 AMD ROCm/HIP 社区移植，提供零 Python 依赖的 C++20/HIP 推理引擎，支持 MiniMax-H3 视频/音频/图像生成、Qwen-Image 2.1、Krea 2、Ideogram 4.6-dev 图像引擎，RelayVSR/SeedVR2 超分、SelfLift 3D 上采样，以及 OpenAI 兼容的 tela serve 服务。面向持有 AMD RDNA 3/4 GPU 的用户；仅支持 Linux x86_64，需 ROCm 7.2.4 或 10.2 工具链从源码编译；仅 R9700 (gfx1201) 与 7900 XTX (gfx1100) 经完整验证。许可为 BUSL-1.1，年营收/融资低于 $1M 可免费使用。
 
 ## 筛选速览
 
@@ -14,31 +14,32 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | `gpu-24g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 面向 RDNA 3/4 的原生硬件 v_wmma W4A8 内核与 Spark 稀疏注意力
-- 支持 Qwen-Image 2.1、Krea 2、Ideogram 4.6-dev 等 4 个图像引擎家族
-- RelayVSR ×2/×4、SeedVR2 7B 上采样与 SelfLift 3D 潜空间放大
-- OpenAI 兼容的 tela serve 服务接口
+- 原生 v_wmma W4A8 内核，针对 RDNA 3/4 硬件
+- 双 GPU 零 NCCL 的 MiniMax-H3 DiT TP=2
+- OpenAI 兼容的 tela serve 服务与 HTTP LoRA 切换
+- RelayVSR/SeedVR2 超分与 SelfLift 3D 上采样
 
 ## 适用场景
 
-- 在 7900 XTX 或 R9700 上本地生成 Qwen-Image / Krea 2 图像
-- 在 AMD GPU 上做视频超分和 1080p/2K 长视频渲染
-- 用 OpenAI 兼容接口把本地图像生成模型接入现有工具链
+- 在 7900 XTX / R9700 上本地运行视频与图像生成模型
+- 通过 OpenAI 兼容接口对外提供生成服务
+- 在 AMD GPU 上做 4K 视频超分与 3D 潜空间上采样
 
 ## 场景标签
 
-`图像生成` `视频生成` `推理引擎` `模型量化` · 领域:内容生成
+`图像生成` `视频生成` `推理引擎` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L6:  Bare-metal C++20 / HIP inference engine for MiniMax-H3 video/audio/stills, Qwen-Image 2.1, Krea 2, Ideogram 4.6-dev
-> L44:  - **Upstream `v0.5.20` Features Verified on ROCm:** `SelfLift` 3D latent upscaler (`--latent-upscaler`), `RelayVSR
+> L5:  Community AMD ROCm / HIP port of sfumato-ai/tela (based on upstream <code>v0.5.23</code>)
+> L6:  Bare-metal C++20 / HIP inference engine for MiniMax-H3 video/audio/stills (with Spectral Tracing, 3.26× native RDNA
+> L47:  - Zero-Python C++20 / HIP single binary with a self-contained ROCm compatibility layer (`native/compat/rocm/`).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5c99e91bbba1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `05c2e3329b59` · [字段定义](../../DATASET.md)*

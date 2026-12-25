@@ -2,15 +2,15 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hooosberg/tedcub) · [官网](https://tedcub.hooosberg.com/) · 个人维护 · 中文 README
 
-**本地优先的桌面多模型聊天 OS，可接入多种 AI CLI 与 API**
+**macOS/Windows 本地优先多智能体桌面聊天 OS，接入自有 AI**
 
-SOP.md 协议的桌面参考实现：以群聊形式编排多个 AI 智能体，内置免费模型聚合链（9Router→ZenGate）实现零成本开箱与自动故障转移，支持接入外部 CLI（Claude Code、Codex、OpenCode、Antigravity）、OpenAI 兼容 API 与本地 Ollama。提供任务思维导图、DAG 并行执行、按房间权限门控、Token 优化视图与跨会话记忆接力。分发形式为 macOS DMG（Universal，需 macOS 13+）与 Windows ZIP；LAN 手机端访问默认关闭、需扫码配对开启。
+基于 SOP.md 协议的本地优先多智能体桌面聊天应用，支持 macOS 与 Windows。用户接入自有的外部 CLI（Claude Code、Codex、OpenCode、Antigravity）、任意 OpenAI 兼容 API 或离线 Ollama，每个聊天房间独立配置通道与模型。核心机制包括：纯文本 SOP.md + 本地 SQLite 作为跨 CLI 迁移的记忆层、DAG 并行多智能体流水线与任务思维导图、KV-cache 复用与 token 优化视图、Read-Only/Ask/Full-Auto 三级权限与 215 向量命令防火墙。提供 DMG/ZIP 安装包，内置仅测试用免费网关供无 API key 试用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@ SOP.md 协议的桌面参考实现：以群聊形式编排多个 AI 智能体，
 
 ## 能力要点
 
-- 4 类模块化按房间路由：免费聚合 / 外部 CLI / 自定义 API / 离线 Ollama
-- 像素头像多智能体群聊与任务思维导图，DAG 并行波次执行
-- 内置 9Router→ZenGate 免费模型链，无付费订阅可开箱使用
-- 一键自动配置扫描本地 CLI 与可选 Ollama
+- 按房间独立路由外部 CLI / 自定义 API / 离线 Ollama 四类接入
+- SOP.md 纯文本记忆与本地 SQLite 存储，可跨 CLI 迁移
+- DAG 并行波次的多智能体群聊流水线与任务思维导图
+- 三级权限预设与 215 向量红队命令防火墙
 
 ## 适用场景
 
-- 在群聊中让多个 AI 智能体协作完成任务并追踪执行状态
-- 无付费订阅时通过免费聚合链使用聊天模型
-- 按房间独立切换模型与权限级别
-- 在局域网内用手机扫码加入桌面聊天会话
+- 把已订阅的 Claude Code、Codex 等 CLI 接入图形化聊天界面
+- 在本地磁盘管理跨模型的 SOP 规则与踩坑记忆
+- 多智能体并行执行长任务并中途暂停或调整方向
+- 无付费订阅时用内置测试网关快速试用
 
 ## 场景标签
 
-`多智能体` `聊天机器人` · 领域:Agent 开发
+`多智能体` `聊天机器人` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  Built-in Free Model Aggregators + Bring-Your-Own-AI, Local-First Desktop Chat OS — Flagship Reference App of SOP.md
-> L24: > **Built on SOP.md** — While **SOP.md** defines the open plain-text workflow contract, bounded time-decaying routi
+> L3:  SOP over model: Local-First Multi-Agent Desktop Chat OS for macOS &amp; Windows
+> L40: |**Bring-Your-Own-AI 4-Category Per-Room Routing**|Plug in what you already own: **External CLIs** (`Claude Code`, 
+> L32: > **Why Tedcub stays minimal:** Tedcub hides terminal, MCP, and sandbox complexity behind a familiar desktop chat a
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 low · 依据 README sha `945b65207349` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `9f4913b4bc4d` · [字段定义](../../DATASET.md)*

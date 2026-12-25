@@ -2,9 +2,9 @@
 
 ⭐ 20 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jiiim/ds-menu-bar) · 个人维护
 
-**管理本机 ds4-server 进程的 macOS 菜单栏控制面板**
+**管理本地 ds4-server 进程的 macOS 菜单栏控制面板**
 
-面向已有 DwarfStar 本地部署的 Mac 用户：在菜单栏启动/停止/监控单个 ds4-server 进程，展示状态、进程 ID 与可选的 prefill/生成吞吐显示。提供七个设置面板覆盖模型路径、服务端口、上下文与性能参数、KV cache 磁盘检查点、MTP 投机解码与日志/请求追踪。自身不下载或编译 ds4-server 与模型文件，要求用户自备可执行文件与 DwarfStar 专用 GGUF；崩溃时默认自动重启一次。支持 Homebrew cask 与 DMG 安装，需 Apple silicon 与 macOS 26+。
+面向已自建 DwarfStar 环境的 Mac 用户：在菜单栏启动、停止、配置与监控单个本地 ds4-server 进程，显示生成吞吐与服务状态，并按检测到的模型家族生成可预览的启动命令。应用不下载、构建或更新服务器与模型文件，仅管理自身启动的进程，不支持远程/分布式/CUDA/ROCm 服务器。提供 Homebrew cask 与签名公证的 DMG 两种安装方式，也可用 make 从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 菜单栏启停与监控单个 ds4-server 进程，显示状态与吞吐
-- 模型感知设置：识别 DwarfStar GGUF 家族并校验文件
-- KV cache 磁盘检查点与 MTP 投机解码配置
-- 崩溃检测与一次性自动重启，轮转日志与可选请求追踪
+- 菜单栏启停与监控 ds4-server，展示 prefill/生成吞吐
+- 检测 DwarfStar GGUF 模型家族并校验文件后启动
+- 七面板设置：性能、KV cache 磁盘检查点、MTP 推测解码等
+- 崩溃自动重启一次、旋转日志与可选请求 trace
 
 ## 适用场景
 
-- 在 Mac 菜单栏管理本地 ds4-server，不开终端窗口
-- 切换不同 ds4-server 构建或模型文件而无需重新下载
-- 为本地端点配置端口、上下文、KV cache 等服务参数
-- 服务器崩溃后自动重启并接收通知
+- 不想常开终端窗口地启停本地 ds4-server
+- 自选可执行文件与 GGUF 模型并保留自定义目录结构
+- 在菜单栏查看本地 LLM 服务的吞吐与状态
+- 用系统自带的 Console 查看服务器日志与诊断 trace
 
 ## 场景标签
 
- · 领域:本地 LLM 运行管理工具
+ · 领域:本地 LLM 运行/桌面工具
 
 ## 证据(README 行号)
 
-> L5: DS Menu Bar is a native macOS control surface for your existing
-> L7: configures, and monitors one local `ds4-server` process without keeping a
-> L37: - Starts, stops, and monitors `ds4-server` from
+> L5: DS Menu Bar is a native macOS control surface for your existing DwarfStar setup. It starts, stops, configures, and m
+> L7: DS Menu Bar manages a single `ds4-server` process on your Mac where the app is running. It does not manage remote, d
+> L21: - Use the resulting local endpoint with any client that speaks one of the HTTP APIs `ds4-server` serves: OpenAI, Re
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `07330cda94f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fbc6e422a215` · [字段定义](../../DATASET.md)*

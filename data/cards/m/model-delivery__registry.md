@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/model-delivery/registry) · [官网](https://model.delivery) · 组织维护
 
-**自托管模型仓库：HF 客户端可下载的模型镜像源**
+**自托管的 Hugging Face 模型/数据集镜像仓库，供现有 HF 工具读写**
 
-以单个二进制形式提供的自托管 AI 模型与数据集仓库，定位类似面向模型文件的 Docker registry/Artifactory。通过镜像或推送方式收录仓库，经 Hugging Face 兼容 API 向现有 huggingface_hub 生态客户端（transformers、diffusers、hf CLI）提供下载与上传，仅需设置 HF_ENDPOINT 环境变量。默认元数据存 SQLite、文件存磁盘，大部署可换 S3 兼容存储；支持按调度跟随上游更新、pull-through 缓存、SHA-256 内容校验、令牌访问控制、备份、Prometheus 指标与内置 Web UI。README 标注为早期版本，列有不支持功能清单与兼容性表。
+用 Go 编写的单一二进制，提供 Hugging Face 兼容 API：设置 HF_ENDPOINT 后，huggingface_hub、transformers、diffusers、hf CLI 等现有工具可直接从中下载和上传模型与数据集。支持镜像指定 revision、按需 pull-through 缓存、定时跟进上游、多上游容灾、私有/gated 仓库（HF token）、SHA-256 校验与不可变 revision。元数据存 SQLite、文件存本地磁盘或 S3 兼容桶，带 Web UI、token 访问控制、备份与 Prometheus 监控端点。README 注明为 early release，并列有不支持功能清单与兼容表。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单二进制、开箱即用：默认 SQLite 元数据+磁盘存储，可切换 S3 兼容桶
-- Hugging Face 兼容 API：改一个 HF_ENDPOINT 环境变量即可被现有客户端使用
-- 镜像/跟随上游、pull-through 缓存、多上游故障转移与命名空间限定
-- SHA-256 内容校验、不可变 revision、快照备份、Prometheus 指标与内置 Web UI
+- 单一 Go 二进制，开箱仅需 SQLite 与磁盘，大部署可换 S3 兼容桶
+- 镜像/缓存/推送模型与数据集，客户端仅需设置 HF_ENDPOINT 环境变量
+- SHA-256 校验、revision 不可变、无外网环境下可服务（air-gapped）
+- 提供 Docker、Homebrew、Scoop、Helm、go install 等多种安装方式
 
 ## 适用场景
 
-- 把 Hugging Face 仓库镜像到自己的服务器供内网环境下载
-- 离线/气隙网络中向现有 HF 客户端提供模型与数据集
-- 为 CI 和集群在 Hugging Face 前架一层按需缓存的代理
-- 托管并分发自己训练的模型仓库，配令牌访问控制
+- 在无外网/隔离网络中向训练与推理作业提供模型下载
+- 为 CI 和集群前置一个 HF pull-through 缓存代理
+- 托管团队自有的私有模型与数据集仓库
+- 规避上游故障、限流或仓库下线对构建的影响
 
 ## 场景标签
 
- · 领域:MLOps/模型分发基础设施
+ · 领域:MLOps/模型基础设施
 
 ## 证据(README 行号)
 
-> L3: **A self-hosted registry for AI models and datasets that existing Hugging Face tools can download from and upload to
-> L7: Think of a Docker registry or Artifactory, built for model files. Mirror
-> L22: > **Status: early release.** Downloading, uploading, mirroring, pull-through
+> L7: **A self-hosted registry and Hugging Face mirror for AI models and datasets. Existing Hugging Face tools download fr
+> L13: machine you control. Tools built on `huggingface_hub` (`transformers`,
+> L155: - **To existing clients**, through the Hugging Face compatible API,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a81cbca29303` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `73ac8f77454b` · [字段定义](../../DATASET.md)*

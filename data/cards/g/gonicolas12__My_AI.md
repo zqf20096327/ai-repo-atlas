@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gonicolas12/My_AI) · [官网](https://github.com/gonicolas12/My_AI/releases/latest) · 个人维护
 
-**面向桌面用户的本地离线 AI 助手，基于 Ollama 运行**
+**本地离线桌面 AI 助手：对话/文档/图像/语音全在本机运行**
 
-基于 Ollama 的桌面 AI 助手，模型在用户电脑上运行，对话、文档与记忆数据存储于本地（ChromaDB + SQLite）。提供 12 种语言界面，功能包括推理与带引用的网络搜索、9 个专用 agent 与可视化工作流编辑器、Word/PDF/Excel/PowerPoint 文档生成、本地图像生成（自动安装便携版 ComfyUI）、双向语音输入输出、MCP 连接器、VS Code 扩展及端到端加密的手机远程访问。首次启动向导检测 RAM 与 GPU 后下载适配模型（2-9B 参数）。安装需 Python 3.11-3.14 与 Ollama，通过 git clone 源码运行。
+基于 Ollama 的桌面私有 AI 助手，聊天、代理、文档、图像与语音均在本机运行，对话、文件与记忆存储于本地（ChromaDB + SQLite）。提供 9 个专用代理与可视化工作流编辑器，支持 Word/PDF/Excel/PowerPoint 文档生成、本地文生图、双向语音、网络搜索引用、定时任务与移动端端到端加密中继访问。首次启动向导检测 RAM 与 GPU 后自动下载适配模型（2-9B 参数），支持 12 种语言界面与回答。Python 3.11-3.14 环境，源码方式运行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 模型与数据全部本地运行与存储，除网络搜索和手机访问外可离线使用
-- 9 个专用 agent（代码/搜索/分析/安全等）与可视化工作流画布（支持并行与 DAG 执行）
-- 文档生成（docx/pdf/pptx/xlsx）与本地图像生成（ComfyUI 自动安装）
-- 首次启动向导检测 RAM/GPU 自动推荐并下载模型
+- 9 个专用代理与 n8n 风格的可视化工作流画布（顺序/并行/DAG）
+- 本地生成 Word/PDF/Excel/PowerPoint 并支持编辑附件且不改动原文件
+- 首次启动按硬件自动选择并下载模型（2-9B 参数）
+- SKILL.md 格式技能系统与 MCP 连接器
 
 ## 适用场景
 
-- 在普通硬件上离线运行私人 AI 助手，数据不出本机
-- 通过自然语言生成和编辑 Office 文档、PDF
-- 用可视化工作流编排多个 agent 完成复杂任务
-- 从手机或 VS Code 远程访问家中电脑上的模型
+- 在无网络或不便上传数据的环境下使用对话式 AI 助手
+- 用自然语言生成本地办公文档与演示文稿
+- 为本机代码项目做检索问答与代码调试
+- 通过手机端到端加密中继远程访问家中电脑上的 AI
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` `图像生成` · 领域:效率与自动化
+`AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L7: ### Your private AI assistant, running 100% on your computer
 > L27: - 🔒 **Private by design.** The model runs on your PC through Ollama. Conversations, documents and memory are stored
-> L31: - 🪶 **Made for ordinary hardware.** On first launch, the setup wizard detects your RAM and GPU, then downloads the 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c2ed58e3d0cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `d43dc0b47d4f` · [字段定义](../../DATASET.md)*

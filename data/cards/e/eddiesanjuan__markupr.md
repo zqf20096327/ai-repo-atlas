@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-11-20 · [GitHub](https://github.com/eddiesanjuan/markupr) · [官网](https://markupr.com/) · 个人维护
 
-**录屏+口述转结构化 Markdown 的桌面工具，供 AI 编码代理消费**
+**给 AI 编码代理提供屏幕与语音反馈的 macOS 录制工具**
 
-面向使用 AI 编码代理的开发者的桌面捕获应用：按热键录屏并口述问题，管线用 Whisper 在本地转录、ffmpeg 按时间戳抽取帧，附带光标位置、活动窗口、焦点提示等上下文，生成面向 LLM 的结构化 Markdown 报告。同一管线提供四种接口：桌面应用（默认）、CLI（analyze/watch/push，可建 GitHub/Linear issue）、MCP 服务器（截图、录音、视频分析等 6 个工具）与 GitHub Action。本地运行，无需 API key，管线在缺少 ffmpeg 或 Whisper 时降级。
+v3 为 Rust 重写版：按热键录制屏幕视频、系统音频、麦克风讲述与点击/按键事件，可选在调试浏览器中捕获控制台与网络日志；停止后在本地生成包含 SUMMARY.md、关键帧、点击裁剪图与提示词的上下文包（pack）。配置本地 Whisper 模型与 ffmpeg 后附带时间戳转录，未配置则跳过语音部分。以 CLI、菜单栏应用和 MCP 服务器形式提供，捕获与处理全部本地完成、不上传数据包，需 macOS 15 及以上。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Whisper 本地转录 + ffmpeg 按时间戳抽帧，输出结构化 Markdown
-- MCP 服务器提供 capture_screenshot / capture_with_voice / analyze_video 等 6 个工具
-- CLI 支持输出 markdown/json/github-issue/linear/jira/html 模板并推送建 issue
-- 无 ffmpeg/无 Whisper 模型/无 API key 时管线降级运行
+- 屏幕+语音+点击事件统一录制为结构化 Markdown 上下文包
+- 本地 Whisper 转录与 ffmpeg 音频/帧处理，全程不上传
+- 提供 MCP server、CLI 与菜单栏应用三种使用形态
+- doctor 命令检查权限、工具与模型路径
 
 ## 适用场景
 
-- 发现 UI bug 时录屏口述，把报告粘给 Claude Code/Cursor 等代理修复
-- 让 AI 代理通过 MCP 会话内直接截图、录音获取上下文
-- CI 中用 GitHub Action 对 PR 录像生成视觉反馈报告
+- 向 AI 编码代理描述界面问题并附上截图与转录
+- 录制浏览器中可复现的 bug 并捕获控制台/网络日志
+- 录制后生成提示词直接粘贴给 Claude Code 或 Cursor
 
 ## 场景标签
 
-`语音识别` `图像视频处理` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L103: Give your AI coding agent eyes and ears. Add markupR as an MCP server and it can capture screenshots, record your 
-> L116: **Cursor / Windsurf** -- same config in your MCP settings.
+> L3: markupR v3 is a complete Rust rewrite for giving an AI coding agent feedback from your Mac.
+> L4: **Just record, talk, and point or click. Marking is optional.** When you stop, markupR writes a local pack. Open `SU
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `916ffcd02f15` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `84d932dca380` · [字段定义](../../DATASET.md)*

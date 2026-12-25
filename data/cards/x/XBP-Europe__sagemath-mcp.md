@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/XBP-Europe/sagemath-mcp) · [官网](https://pypi.org/project/sagemath-mcp/) · 组织维护
 
-**给 LLM 客户端提供沙箱化 SageMath 数学能力的 MCP 服务器**
+**给 LLM 客户端提供沙箱 SageMath 会话的 MCP 服务器**
 
-基于 FastMCP 的 Model Context Protocol 服务器，将 SageMath 的符号计算、数论、线性代数、ODE、绘图、图论等能力以 40 个工具暴露给 MCP 客户端；每个会话有独立 Sage worker 进程，变量与假设跨调用持久。调用代码默认拒绝（deny-by-default），以 AST 策略限制导入与文件/进程原语，并对照 SageMath 自身 43.8 万条 doctest 校验策略覆盖。安装途径包括 pip（passagemath 运行时）、conda-forge、Docker 镜像与 .mcpb 桌面包；Windows 原生支持为部分支持。
+一个 Model Context Protocol 服务器，向 MCP 客户端（LLM）开放 SageMath 的数学子集：符号微积分、数论、线性代数、ODE、绘图、图论、椭圆曲线等，共 40 个工具；每个会话有持久化 Sage worker 进程，变量与假设跨工具调用保留。调用代码默认拒绝（deny-by-default）AST 策略限制导入与文件/外部 CAS 接口，容器镜像提供操作系统级隔离。支持 pip/conda/uvx/Docker/mcpb 多种安装，官方适配 Claude Desktop、Claude Code、Gemini CLI、Codex CLI、VS Code、Cursor 等客户端；原生 Windows 支持不完整。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 40 个 MCP 工具覆盖符号微积分、代数、数论、图论、绘图等
-- verify_claim 工具通过证明阶梯给出 proved/refuted/supported/undecided 判定
-- 每客户端独立 Sage worker 进程，状态跨工具调用持久
-- deny-by-default AST 策略，按 438,124 条 doctest 校验并在 CI 中复测
+- 40 个 MCP 工具覆盖微积分、代数、数论、图论、绘图等
+- 会话状态持久化：变量、函数、假设跨工具调用保留
+- verify_claim 工具通过证明阶梯输出 proved/refuted/supported/undecided
+- deny-by-default AST 策略，策略覆盖 98.9% SageMath 官方 doctest
 
 ## 适用场景
 
-- 让 Claude Desktop、VS Code 等客户端执行符号数学计算
-- 多步数学工作流中保持变量与假设的会话状态
-- 对 LLM 产出的数学断言做机械化验证
-- 以容器隔离方式在共享主机上运行数学工具服务
+- 在 Claude Desktop / Gemini CLI 中做符号计算与解方程
+- 让 LLM 跨多步调用维护同一数学会话的变量与假设
+- 在沙箱容器中运行不可信输入驱动的数学计算
+- 用 verify_claim 核验 LLM 陈述的数学结论
 
 ## 场景标签
 
- · 领域:LLM 基础设施/数学计算工具
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L31: A Model Context Protocol server that gives an
-> L36: calls**. It ships **40 MCP tools**, one of which — `verify_claim` — re-checks a
-> L270: │  MCP Client (Claude Desktop, Gemini CLI, Codex CLI, ...)    │
+> L34: graphs, groups, elliptic curves, and more. Each MCP session gets a dedicated Sage
+> L187: **Claude Code** — as a plugin from this repository's marketplace, inside a session:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ce265bd8e50b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `609e23917977` · [字段定义](../../DATASET.md)*

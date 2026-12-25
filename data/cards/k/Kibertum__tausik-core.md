@@ -1,10 +1,10 @@
 # Kibertum/tausik-core
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Kibertum/tausik-core) · [官网](https://tausik.tech) · 个人维护 · 中文 README
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Kibertum/tausik-core) · [官网](https://tausik.tech) · 个人维护
 
-**AI 编码代理的验证与控制层：无证据不得关闭任务**
+**为 AI 编码 agent 提供任务门禁与完成证据校验的控制层**
 
-运行在 Claude Code、Cursor、Codex 等 AI 编码代理之上的验证层。代理必须先以验收标准开启任务才能改代码，必须出示通过检查的证据并附 ed25519 签名回执（绑定 commit、可离线验证）才能关闭任务；钩子在编辑阶段直接拦截而非拦截 PR。含项目记忆（SQLite 记录决策与失败尝试）、151 个 MCP 工具、23 个实时钩子、25 套按技术栈的验证套件。需 Python 3.11+ 与 git，以 git submodule 加 bootstrap 脚本安装。声明不防故意绕过、不省 token。
+TAUSIK 叠加在既有 AI 编码 agent（Claude Code、Cursor、Codex 等）之上的校验与控制层：任务开始前须有验收标准，任务关闭前须有针对当前 commit 的通过检查，否则 fail-closed 阻断；可选 ed25519 签名回执支持离线验证。以 MCP（152 个工具）与 hooks（25 个）接入宿主 IDE，项目记忆存于本地 SQLite，含 25 个栈感知验证套件与度量/模型路由。Python 3.11+ 与 git 必需，0 核心依赖。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- QG-0/QG-2 双检查点：无验收标准不得开工，无通过检查不得收工
-- ed25519 签名回执绑定 commit，可离线用公钥验证
-- 23 个实时钩子含任务门、bash 防火墙、push 门、自动格式化
-- 项目记忆与共享知识库存于本地 SQLite，跨会话加载
+- 152 个 MCP 工具与 25 个实时 hooks（任务门禁、bash 防火墙、push 门禁等）
+- ed25519 签名回执可离线验证，绑定当前 commit
+- 项目记忆与共享知识库存储于本地 SQLite
+- 15249 测试、76% 记录覆盖率、0 核心依赖（Python 标准库）
 
 ## 适用场景
 
-- 要求 AI 代理在收工前出示真实通过的测试与审查证据
-- 阻止代理未经任务定义就大范围修改代码
-- 记录失败尝试，避免代理反复走同样的弯路
+- 要求 AI 编码 agent 先写验收标准再改代码
+- 防止 agent 在无证据情况下宣告任务完成
+- 记录失败尝试供后续会话复用
+- 为已完成的 AI 任务生成可离线核验的审计回执
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L9: TAUSIK sits on top of the AI coding agent you already use — Claude Code, Cursor, Codex and others — and checks its w
 > L11: **Where it sits.** The field calls this discipline *harness engineering*: a harness is the agent loop, the tool int
+> L46: Then **restart your IDE**. The IDE talks to TAUSIK through MCP (Model Context Protocol, the standard way an AI agen
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `c98d9eb32d1c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ede051ed7e1b` · [字段定义](../../DATASET.md)*

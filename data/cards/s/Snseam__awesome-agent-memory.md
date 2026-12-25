@@ -2,9 +2,9 @@
 
 ⭐ 24 · Ruby · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Snseam/awesome-agent-memory) · 个人维护 · 中文 README
 
-**LLM agent 长期记忆研究指南：论文笔记、产品与基准编目**
+**LLM 智能体长期记忆领域的论文、产品与基准清单**
 
-面向研究者和工程师的 agent 记忆领域资料库：收录 989 条去重论文条目（7 篇 full 笔记、129 篇 seed 笔记、988 个 stub、534 份本地 PDF）、46 个记忆产品笔记和 47 行基准目录。关键机制包括区分厂商声明、关联评测、方法论批评与独立复现的 claims ledger，以及要求 full note 才能支持设计决策的 impact report 流程。提供 sparse checkout 跳过 PDF 本地阅读，附 repo-local skill 供 agent 对比自己的项目。
+面向研究智能体记忆的开发者与研究者，聚合论文索引（989 条、含 534 份本地 PDF）、46 个产品笔记、51 条基准目录行与 claims ledger。按论文/产品/基准分区，每类给出阅读与核实指引：区分作者报告结果与独立复现，标注证据等级（stub/seed/full）。提供 git sparse-checkout 跳过 PDF 的本地阅读方式，以及供 agent 对比自身项目使用的仓库内 skill。收录不构成对产品的推荐或安全性背书。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 989 条去重论文索引与 534 份本地 PDF 存档
-- 47 行基准目录与区分证据来源的 claims ledger
-- 46 个记忆产品笔记附日期化摘要与快照
-- git sparse checkout 可跳过 PDF 本地阅读
+- 989 条论文条目去重收录，含 534 份本地 PDF 与 7 full + 134 seed 阅读笔记
+- 46 个记忆产品笔记与 51 条基准目录行，claims ledger 区分厂商声明与独立复现
+- 提供 git sparse-checkout 方式跳过 PDF 本地阅读笔记与索引
+- 提供仓库内 skill 供 agent 将自身项目与集合对比
 
 ## 适用场景
 
-- 为 LLM agent 记忆方向查找论文与阅读笔记
-- 对比不同记忆产品的文档化接口与默认行为
-- 核对 LongMemEval 等基准分数的评测来源
-- 让 agent 用 repo-local skill 对比自己项目的记忆实现
+- 查找智能体长期记忆方向的论文与综述
+- 对比不同记忆产品的接口与架构模式
+- 选择合适的记忆基准并核查各家分数的证据来源
 
 ## 场景标签
 
-`Agent 记忆` `精选清单` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3:  A field guide to agent memory
+> L1: Awesome Agent Memory
 > L8:  Papers · Products · Benchmarks · Updates
-> L55: |Paper index|**989** entries deduplicated across nine lists on May 19, 2026, plus manual additions through December
+> L41: **Papers** · A `stub` identifies a paper. A `seed` records an initial source check and open questions. A `full` not
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `16e6aa81e4fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2e5c367ac29d` · [字段定义](../../DATASET.md)*

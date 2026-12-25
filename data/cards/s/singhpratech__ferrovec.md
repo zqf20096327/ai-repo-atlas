@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/singhpratech/ferrovec) · [官网](https://singhpratech.github.io/ferrovec/) · 个人维护
 
-**浏览器内持久化向量库：Rust→WASM HNSW 引擎，OPFS 落盘、跨标签页一致**
+**浏览器内持久化向量库：为前端应用提供离线语义搜索**
 
-面向本地优先 Web 应用的向量存储库：用 Rust 实现的 HNSW 图编译为 WASM（77 KB），索引持久化到浏览器 OPFS，通过 Web Locks 单写者选举保持多标签页读写同一存储。内置 transformers.js 自动嵌入（Xenova/all-MiniLM-L6-v2，首次约 23 MB 下载后离线），提供三行 API。崩溃安全机制包括 CRC-32 校验快照（双槽位交替写入）、写前日志（durability strict/relaxed 两档）、混沌测试套件。声明的限制：不保证断电持久性（OPFS flush 非 fsync）、不支持跨用户/设备共享、索引需在一页内存内。
+Rust 编写并编译为 WASM 的浏览器内 HNSW 向量库：索引持久化到 OPFS，通过 Web Locks + BroadcastChannel 单写者选举保持多标签页一致；提供校验和快照与写前日志的崩溃安全存储、增量插入与 db.compact() 压缩，内置 transformers.js 自动嵌入（首次需下载约 23MB 模型，此后可离线运行）。发布为 crates.io Rust crate 与 npm 包，附带 LangChain.js 适配器、本地 RAG 示例及一个地址栏语义搜索的 Chrome 扩展 Ferrovec Retrace。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- HNSW 索引持久化到 OPFS，重载后无需重建或重新嵌入
-- Web Locks + BroadcastChannel 单写者选举实现跨标签页一致
-- 内置 transformers.js 自动嵌入，首次下载后全程离线
-- 双槽位校验和快照 + 写前日志，声明经 1,000 周期×2 浏览器崩溃测试
+- 索引持久化到 OPFS，刷新后无需重新嵌入
+- 多标签页单写者选举，共享一致存储
+- 校验和快照 + 写前日志，发布过 kill-the-tab 崩溃测试（1,000 次循环 × 2 浏览器）
+- 内置 MiniLM 自动嵌入，支持本地模型文件离线运行与 Manifest V3 扩展
 
 ## 适用场景
 
-- 本地优先笔记/PKM 应用做离线语义搜索
-- 法律/HR/健康等隐私文档的设备内 RAG
-- 离线作业类 PWA 在强制关闭后保住已写入数据
-- 多标签页控制台共享一个一致的向量索引
+- 本地优先笔记/日志/PKM 工具中对已写内容做语义搜索
+- 文档不出设备的隐私 RAG 场景
+- 浏览器扩展中保存已读页面历史并从地址栏检索
+- 无后端的离线 PWA 或信息亭设备的向量存储
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`RAG` `语义搜索` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: **The in-browser vector store that _remembers_.** A Rust→WASM HNSW engine that persists to disk (OPFS) and stays con
-> L15: Most in-browser vector libraries hand you an *in-memory* index: fast to query, but it evaporates on reload and dive
-> L40: **First open downloads the embedding model** (`Xenova/all-MiniLM-L6-v2`, about 23 MB quantized) from the Hugging Fa
+> L38: > **Status — both registries are on `0.6.0`.** crates.io `0.6.0` ships the Rust core (**M1**), WASM boundary (**M2*
+> L53: - **Privacy-bound RAG.** Chat-with-your-documents for legal, HR, health, or internal docs where nothing may leave t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `1f88f59215a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0f268d324f55` · [字段定义](../../DATASET.md)*

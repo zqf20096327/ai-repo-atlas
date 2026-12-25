@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/milatechtransfer/heams) · [官网](https://milatechtransfer.github.io/heams/) · 组织维护
 
-**面向 AI agent 记忆系统的开源评测框架**
+**AI 智能体记忆系统的开源评测框架**
 
-HEAMS 通过五类基准（性能、隐私、安全、用户主权、效率）评测 agent 记忆系统，各维度以独立指标并列报告而非合并为单一分数。记忆系统经统一接口接入框架，agent、记忆系统与基准均以 YAML 声明，通过在运行配置中列举实验来比较不同记忆系统。内置 in_context 与 no_memory 基线及多个插件（mem0、hipporag、letta 等），并支持以隐私包装插件为任意记忆系统添加留存与召回策略。
+HEAMS 从五个维度评测 AI 智能体的记忆系统：性能（任务成功、个性化、知识更新）、隐私（信息流动符合情境规范）、安全（抗对抗输入）、用户主权（可查看/编辑/删除记忆与设置保留策略）、效率（token、成本、延迟、存储）。各维度用独立指标并列报告而非合并为单一分数；记忆系统通过统一接口接入，智能体、记忆系统与基准均以 YAML 声明，通过在运行配置中添加实验实现对比。框架由 Mila（Quebec AI Institute）应用机器学习团队与 Mozilla 合作开发，Apache 2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ HEAMS 通过五类基准（性能、隐私、安全、用户主权、效率）�
 
 ## 能力要点
 
-- 覆盖性能、隐私、安全、用户主权、效率五个维度的基准集
-- 各维度指标并列报告，不合并为单一分数
-- agent、记忆系统与基准以 YAML 声明，配置式扩展实验
-- 内置基线与 mem0、HippoRAG 2、Letta 等记忆系统插件，附隐私策略包装插件
+- 五个维度（性能/隐私/安全/用户主权/效率）并列评测，各维度独立指标不合并打分
+- 记忆系统通过通用接口以插件接入（内置 no_memory/in_context，插件 mem0/HippoRAG 2/Letta 等）
+- 智能体、记忆系统、基准均以 YAML 声明，对比记忆系统只需在运行配置中增加实验
+- 包含隐私包装插件：为任意记忆后端添加保留与召回策略
 
 ## 适用场景
 
-- 在自己的记忆系统上运行同一套评测并与基线对比
-- 评估记忆系统在受污染记忆、信息越权共享等场景下的表现
-- 测量记忆系统的 token、成本、延迟与存储开销
+- 在接入自有记忆系统前后跑同一组基准对比效果
+- 评估记忆系统在隐私泄露、中毒记忆、过期记忆等场景下的表现
+- 复现论文中的 67 个运行配置并在自己的记忆系统上重跑
 
 ## 场景标签
 
-`Agent 记忆` `模型评测` · 领域:Agent 开发
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: HEAMS is an open framework for evaluating memory systems for AI agents
-> L24: rather than collapsed into a single score, so trade-offs stay visible. Memory
-> L26: Agents, memory systems, and benchmarks are declared in YAML, so
+> L23: Each dimension is measured with its own metrics and reported side by side
+> L25: systems plug in through a common interface with the agent.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `0856814961d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9d84e27578e6` · [字段定义](../../DATASET.md)*

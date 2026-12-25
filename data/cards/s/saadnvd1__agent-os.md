@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saadnvd1/agent-os) · [官网](https://runagentos.com) · 个人维护
 
-**自托管的 AI 编码 agent 会话管理平台，手机可查控**
+**自托管的 AI 编码会话管理面板，手机上编排多个编码 agent**
 
-一个自托管的 Web 应用，为 Claude Code、Codex、OpenCode 等 AI 编码 agent 提供统一管理界面：每个工作区配备编排器聊天，任务以独立 worktree/分支运行并以 pull request 收尾，经人工闸门审查合并；支持多窗格终端、git 面板、会话搜索、任务队列与多机互联。整个应用适配手机操作，并提供 iPhone 应用与 Connect 远程访问服务（含免费与付费档）。需 Node.js 22+、git、tmux 及至少一个 agent CLI。
+一个自托管的 Web 应用，用于在统一界面并行运行 Claude Code、Codex、OpenCode 等编码 agent CLI。每个工作区提供编排器聊天，任务以 pull request 结束并经门控合并；每个任务有独立 worktree、分支与端口，队列按优先级与机器负载排序。支持多面板终端、git 面板、全文搜索、会话书签、健康监视与自动更新。提供 iPhone App 与 Connect 服务（免费档与 Pro 付费档）实现跨网络手机访问。安装需 Node.js 22+、git、tmux 及至少一个 agent CLI。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 为每个工作区提供编排器聊天，管理任务、审查与合并 PR
-- 任务以独立 worktree、分支和端口运行，队列按优先级与机器负载排序
-- 整站适配手机操作，提供 iPhone 应用与 QR 配对
-- Connect 服务经 Cloudflare 隧道提供免路由器配置的远程访问
+- 多 agent 并行会话与编排器聊天，任务经门控合并为 PR
+- 移动端适配，提供 iPhone App 与 Connect 远程访问
+- 任务队列按优先级与机器负载调度，支持多机互联
+- 会话全文搜索、书签、健康监视与自动更新
 
 ## 适用场景
 
-- 在手机上查看和推进多台机器上运行的 AI 编码任务
-- 并行运行多个编码 agent 会话并统一审查其产出
-- 让编排器自动处理阻塞的 agent 并按闸门合并 PR
+- 在手机上查看和推进多个 AI 编码任务
+- 让多个编码 agent 并行工作并经审查合并 PR
+- 通过 Connect 从任意网络访问家里的开发机
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: A self-hosted home for your AI coding agents. Run Claude Code, Codex,
 > L16: - **An orchestrator for each workspace.** A chat that starts tasks, answers blocked agents, and merges pull request
-> L54: You need Node.js 22+, git, tmux, and at least one agent CLI (the installer offers to set up what's missing).
+> L76: AgentOS Connect is live. It gives your machine a private address at runagentos.com, so your phone reaches it from a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `57343a79b116` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5580dd57d18f` · [字段定义](../../DATASET.md)*

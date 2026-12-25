@@ -2,9 +2,9 @@
 
 ⭐ 25 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/rupakraj/DeepLearning) · 个人维护
 
-**课堂教学用深度学习 Jupyter notebook 集合（12 个主题）**
+**面向课堂教学的深度学习 PyTorch 教学笔记本集**
 
-个人维护的深度学习教学脚本仓库：以 PyTorch 为主要框架，用 Jupyter notebook 讲解梯度下降局限、自适应学习率（AdaGrad/RMSProp/Adam）、CNN、AlexNet、批归一化、自编码器与表示学习、Word2Vec、嵌入检索、GRU 序列模型、神经 N-Gram 语言模型等 12 个主题，配套玩具示例与 FashionMNIST/CIFAR-10/MNIST 等数据集实验。提供 venv + requirements.txt 的环境搭建步骤，说明在 VS Code 中以 Jupyter 内核运行。
+作者用于课堂教学的深度学习脚本与 Jupyter 笔记本集合，共 12 个主题，从 PyTorch 入门、正则化、优化器（AdaGrad/RMSProp/Adam）到 CNN、Batch Normalization、自编码器、Word2Vec、Embedding 检索、GRU 序列模型与神经 N-Gram 语言模型，数据集使用 FashionMNIST/CIFAR-10/MNIST/20 Newsgroups 等。提供 venv 环境搭建与 VS Code 运行步骤，另含表示学习与时序 LSTM 目录。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 12 个主题 notebook 覆盖优化、CNN、正则化、表示学习与序列模型
-- 以 PyTorch 实现并配玩具示例与公开数据集实验
-- 包含嵌入检索（EmbeddingGemma）与跨语言尼泊尔语查询示例
+- 12 个教学主题笔记本，覆盖 CNN、RNN、自编码器、语言模型等
+- 提供 python venv 环境搭建与 ipykernel 注册步骤
+- 含 EmbeddingGemma 嵌入检索与尼泊尔语跨语言查询示例
+- 附表示学习（Encoder/Decoder）与时序 LSTM（股票数据）专项目录
 
 ## 适用场景
 
-- 按主题逐步学习深度学习基础概念与实现
-- 课堂上跟随运行与修改教学 notebook
-- 参考表示学习与语言模型的入门实验代码
+- 课堂教学或自学深度学习基础概念
+- 按主题逐步理解梯度下降局限、优化器与正则化
+- 在 VS Code 中运行并修改笔记本做练习
 
 ## 场景标签
 
@@ -38,6 +39,7 @@
 
 > L3: Collection of scripts I use in Classroom
 > L23: |SN|Topic|Script|
+> L25: |1|Introduction to Pytorch (with toy example)|GO|
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 mid · 依据 README sha `8e06f3ac5b9d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b4e0283fc128` · [字段定义](../../DATASET.md)*

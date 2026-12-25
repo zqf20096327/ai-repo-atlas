@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hexamatic/pihole-mcp) · 个人维护
 
-**让 AI 助手管理 Pi-hole v6 的 MCP 服务器（82 个工具）**
+**让 AI 助手通过 MCP 管理 Pi-hole v6 的 Go 服务器**
 
-以单个 Go 二进制形式发布的 MCP 服务器，连接 Pi-hole v6 REST API，为 AI 助手提供 DNS 阻断、域名/列表/组管理、查询日志分析、DHCP、网络设备与备份恢复等 82 个工具（双实例为 84），另有 9 个 prompts 与 5 个 resources。支持多实例对比与带 dry-run 确认令牌的同步；提供只读模式（48 工具）与 toolsets 裁剪工具面；发布物带 cosign 签名与 SBOM。需配置 Pi-hole URL 与管理密码方可运行。
+面向 Pi-hole v6 REST API 的 MCP 服务器，以单个 Go 二进制分发，暴露 82 个工具、9 个 prompt 和 5 个资源，覆盖域名、列表、分组、DHCP、查询日志、Teleporter 备份等约 95% 的 API。支持多实例对比与带 dry-run/确认令牌的同步；PIHOLE_READ_ONLY=true 可锁定为只读（48 个工具），PIHOLE_TOOLSETS 进一步收窄工具面。配置经环境变量完成，提供 -check 自检命令验证连通与凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 82 个工具覆盖约 95% 的 Pi-hole v6 REST API，含多实例 diff/sync
-- PIHOLE_READ_ONLY 与 PIHOLE_TOOLSETS 两级收紧可调用工具面
-- 多实例同步采用 dry-run 计划加 confirm token，漂移即拒绝应用
-- 单一 Go 二进制，提供 Homebrew/Scoop/Docker/deb/rpm/预编译二进制多种安装方式
+- 82 个工具覆盖约 95% 的 Pi-hole v6 REST API
+- 只读模式在每个调用层面强制执行，而非仅隐藏工具列表
+- 多实例 diff/sync，写入前提供 dry-run 计划与确认令牌
+- 发布物带 cosign 签名、SPDX SBOM 与 SLSA 构建溯源
 
 ## 适用场景
 
-- 用自然语言让 AI 助手暂停/恢复 DNS 阻断、排查某域名被哪个列表拦截
-- 管理家庭网络中多台 Pi-hole 并对比、同步配置
-- 变更配置前先用只读模式查询统计与网络设备信息
+- 用自然语言暂停/恢复 DNS 拦截并排查误封域名
+- 让 AI 助手比对并同步两台 Pi-hole 的配置
+- 修改配置前先备份（Teleporter 导出）
+- 盘点网络上 Pi-hole 未识别的设备
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: A production-grade MCP server for Pi-hole v6.
-> L15: Gives AI assistants full control over your Pi-hole instance: DNS blocking, domain management, query analysis, stati
-> L20: - **82 tools** (84 once a second Pi-hole is configured) covering roughly 95% of the Pi-hole v6 REST API, including 
+> L16: Gives AI assistants full control over your Pi-hole instance: DNS blocking, domain management, query analysis, stati
+> L24: - **Listed in the official MCP Registry** as `io.github.hexamatic/pihole-mcp`, installable by name from any client 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dfa61e1d17e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f1b2b7dfa6ee` · [字段定义](../../DATASET.md)*

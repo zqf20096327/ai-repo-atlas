@@ -2,9 +2,9 @@
 
 ⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
-**带持久图记忆与持久身份的桌面 AI agent 运行时**
+**让 AI 人格跨会话保有持久记忆与身份的桌面运行时**
 
-面向个人开发者的桌面端长期运行 agent 运行时：每个 persona 拥有独立的持久记忆、身份与工具，跨会话、上下文压缩与重启保持线程连续。核心是内嵌单文件图记忆引擎，以命题为记忆单元，召回融合词法、端侧嵌入与图上多跳扩散激活三路信号；记忆治理在工具调用层强制执行（先存后答、行动前查记忆、红线硬过滤）。支持本地 API 事件驱动唤醒、Telegram/LINE 等多通道，以及 agent 自行编写并沙箱运行的插件。
+一款 Electron 桌面应用，为长期运行的 AI agent 提供持久化运行环境：每个人格拥有独立的图存储记忆、身份与工具，可在会话结束、上下文压缩与进程重启后延续工作线程。核心是自研的嵌入式单文件图数据库引擎，以命题为单位存取记忆，召回融合词法匹配、本地嵌入与图上多跳扩散激活三种信号；记忆治理（先存后答、行动前查询、红线拦截）在工具调用层强制执行。支持多渠道接入（Telegram、飞书、钉钉、Discord 等）与事件驱动的 POST /v1/poke 唤醒。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内嵌单文件图记忆引擎：命题级知识图谱 + 三路信号混合召回
-- 工具调用层强制的记忆治理：先存后答、行动前查询、红线硬拦截
-- 持久身份：上下文压缩后写交接记录，persona 可导出单文件迁移
-- agent 现场编写插件并沙箱热安装；事件驱动 POST /v1/poke 唤醒
+- 自研嵌入式单文件图记忆引擎，命题级知识图谱与三信号混合召回
+- 工具调用层强制记忆治理：先存后答、行动前查询、红线硬拦截
+- 上下文压缩时自动写交接并延续身份，人格可导出为单文件迁移
+- 多渠道常驻可达，支持 POST /v1/poke 事件驱动唤醒
 
 ## 适用场景
 
-- 让 AI 助手记住我的偏好、承诺与未完事项并跨会话跟进
-- 把编码伙伴的架构决策和历史 bug 根因沉淀为可检索记忆
-- 多个 persona（写手/分析师/审稿人）同机协作并互相咨询
-- 脚本、定时任务或监控告警通过本地 API 唤醒 persona 处理事件
+- 让跨项目长期协作的 AI 编程伙伴记住架构与历史教训
+- 个人首席参谋：记住偏好与待办，通过 Telegram 远程跟进提醒
+- 一个桌面运行多个人格（写手/分析师/审稿人）互相协作
+- 让脚本、定时任务或监控告警唤醒 AI 人格自动处理事件
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`多智能体` `知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: > aibutler is a desktop runtime for long-running AI agents. Every persona has its own persistent memory, identity a
-> L29: - **Purpose-built graph memory engine**: embedded, single-file, entirely on your machine. The unit of memory is a p
-> L33: - **Model-agnostic**: a native agent engine that connects to official APIs, OpenAI-compatible endpoints or your own
+> L34: - **Model-agnostic**: a native agent engine that connects to official APIs, OpenAI-compatible endpoints or your own
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `34c59a3cc904` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `982181d9fd35` · [字段定义](../../DATASET.md)*

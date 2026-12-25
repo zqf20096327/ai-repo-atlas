@@ -2,9 +2,9 @@
 
 ⭐ 21 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ortus-boxlang/bx-ai) · [官网](https://www.boxlang.io) · 组织维护
 
-**BoxLang 官方 AI 模块：统一 API 构建多模型 Agent 与 RAG**
+**BoxLang 官方 AI 模块：统一 API 编排多模型 Agent 与 RAG**
 
-BoxLang 语言的官方 AI 库模块，以统一流式 API 编排 16+ 个 AI 提供商的多模型工作流、自主 Agent、RAG 管道与 AI 应用。提供命名 Profile 机制按调用切换模型、多租户记忆（20+ 记忆类型）、12 个向量数据库接入、30+ 文件格式加载器、函数调用工具、流式输出、结构化输出、中间件与 35+ 生命周期事件。运行于 JVM 的 BoxLang 环境，可部署到 OS 应用、AWS Lambda 与 Web 应用。Apache 2 开源，另有付费企业支持版本。
+Ortus Solutions 维护的 BoxLang 官方 AI 模块，运行于 JVM 的 BoxLang 环境。提供统一流式 API，通过同一套接口调用 16+ 家 AI 提供商，配置切换即可更换模型；内置自主 Agent（记忆/工具/子 Agent）、向量记忆与 RAG（12 种向量库）、30+ 格式文档加载、AI Pipeline 编排、MCP 服务构建与消费、Skills 自动加载、流式输出与结构化输出。部署形态覆盖 OS 脚本、Web 应用与 AWS Lambda；安装依赖 BoxLang 模块安装器或 CommandBox。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ BoxLang 语言的官方 AI 库模块，以统一流式 API 编排 16+ 个 AI 提
 
 ## 能力要点
 
-- 单一 API 统一 16+ 个 AI 提供商，配置切换即可更换模型
-- 自主 Agent 支持记忆、工具、子代理与多步推理；含 MCP 协议构建与消费
-- 多租户记忆隔离与 12 个向量数据库（ChromaDB/Pinecone 等）的 RAG 支持
-- 运行时能力发现 API，调用不支持操作时抛出明确异常
+- 16+ 提供商统一 API，配置级切换（Profiles 命名组合）
+- Agent 支持记忆、工具调用、子 Agent 与多步推理
+- 12 种向量数据库与 30+ 格式文档加载器支持 RAG
+- 运行时能力发现 API，调用不支持的操作抛出明确异常
 
 ## 适用场景
 
-- 在 BoxLang/JVM 项目中接入多家大模型而无需改代码
-- 构建带记忆和工具调用的自主 Agent 应用
-- 用 Ollama 或 Docker Model Runner 在本地离线运行模型
-- 在 AWS Lambda 上部署无服务器 AI 应用
+- 在 BoxLang/JVM 项目中接入多家 LLM 而不绑定单一供应商
+- 构建带工具调用与多租户记忆的自主 Agent
+- 用 PDF/Word/网页等文档搭建 RAG 问答管线
+- 在 AWS Lambda 上部署 serverless AI 应用
 
 ## 场景标签
 
-`RAG` `Agent 框架` · 领域:Agent 开发
+`RAG` `Agent 框架` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L26: Welcome to the **BoxLang AI Module** 🚀 The official AI library for BoxLang that provides a unified, fluent API to o
 > L32: - 🔌 **16+ AI Providers** - Single API for OpenAI, Claude, AWS Bedrock, Gemini, Grok, MiniMax, Ollama, DeepSeek, and
-> L34: - 🤖 **AI Agents** - Autonomous agents with memory, tools, sub-agents, and multi-step reasoning
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `24cd720f7808` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `09506899481a` · [字段定义](../../DATASET.md)*

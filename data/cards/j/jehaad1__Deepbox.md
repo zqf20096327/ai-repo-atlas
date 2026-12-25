@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jehaad1/Deepbox) · [官网](https://deepbox.dev) · 个人维护
 
-**给 JS/TS 开发者的张量、机器学习与数值计算工具库**
+**TypeScript 的 AI 与数值计算工具库：张量/ML/NN/统计/绘图**
 
-一个零运行时依赖的 TypeScript 库，覆盖张量运算、线性代数、DataFrame、统计、经典 ML、神经网络、数据集与绘图 13 个模块，同时提供 ESM 与 CommonJS 构建。API 仿照 NumPy、pandas、scikit-learn 和 PyTorch 设计，含 autograd、优化器与 transformers 等组件。张量可指定 cpu/webgpu/wasm 设备，WebGPU 后端以 WGSL 计算内核加速部分算子；未实现的设备算子抛出 DeviceError。要求 Node.js >= 22.12.0。
+零运行时依赖的 TypeScript 库，覆盖张量与自动微分、线性代数、DataFrame、统计、经典 ML、神经网络、优化器、数据集与绘图 14 个模块，API 对齐 NumPy/pandas/scikit-learn/PyTorch。提供 CPU、WebGPU（WGSL 计算内核，支持子集算子）与 WASM 三种后端，ESM/CommonJS 双构建并带类型声明，Node.js ≥22.12.0。附带面向编码 agent 的 SKILL.md 使用指南。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 13 个模块覆盖张量、线性代数、DataFrame、统计、ML、神经网络与绘图
-- 支持 cpu/webgpu/wasm 三种后端，WebGPU 以 WGSL 内核运行矩阵乘、卷积等算子
-- API 仿照 NumPy/pandas/scikit-learn/PyTorch，含 autograd 与 fit/predict/score 模式
-- 附 SKILL.md 供编码 agent 阅读，随包安装在 node_modules 中
+- 张量/自动微分/神经网络训练，API 对齐 PyTorch 与 scikit-learn
+- CPU/WebGPU/WASM 三后端注册机制，WebGPU 走 WGSL 计算内核
+- 14 个子路径模块：linalg、stats、dataframe、nn、optim、plot 等
+- 安装于 node_modules 的 SKILL.md 供 AI 编码 agent 阅读
 
 ## 适用场景
 
-- 在 Node.js 或浏览器中做张量运算与神经网络训练
-- 用 TypeScript 处理表格数据与统计分析
-- 通过 WebGPU 在前端设备上加速部分算子
+- 在 Node/TypeScript 项目中训练小型神经网络
+- 用 JS 做表格数据分析与统计检验
+- 浏览器或 Node 中通过 WebGPU 加速张量运算
 
 ## 场景标签
 
-`模型训练` `数据分析` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L11: Deepbox is a TypeScript library for tensors, linear algebra, tabular data, machine learning, neural networks, stati
-> L143: |`deepbox/nn`|Modules, layers, recurrent models, transformers, losses, training utilities, initialization|
+> L10: Deepbox is a TypeScript library for tensors, linear algebra, tabular data, machine learning, neural networks, stati
+> L93: ## GPU and WASM Backends
+> L143: |`deepbox/ml`|Linear models, trees, ensembles, SVM, neighbors, Naive Bayes, clustering, manifold, pipelines, model
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ec55f346f957` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5beb9fa29789` · [字段定义](../../DATASET.md)*

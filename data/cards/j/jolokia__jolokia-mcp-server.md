@@ -2,9 +2,9 @@
 
 ⭐ 18 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jolokia/jolokia-mcp-server) · [官网](https://jolokia.org/mcp.html) · 组织维护
 
-**让 LLM 通过 JMX/Jolokia 管理 Java 应用的 MCP 服务器**
+**让 LLM 通过 MCP 管理 Java 应用的 JMX 服务器**
 
-Jolokia 的 MCP 服务器实现，Jolokia 是面向 Java 应用的 JMX-HTTP 桥。该服务器把已连接 JVM 的 JMX 能力以 MCP 工具形式暴露给 LLM：列出 MBeans、读写属性、执行操作，共 6 个工具。提供两种发行形态：独立 MCP 服务器（stdio 或 HTTP 传输，通过 Jolokia agent 连接目标应用）与 JVM Agent 形态（直接挂载到应用，开启 MCP HTTP 端口）。基于 Quarkus 构建，支持 jar 下载、JBang 与 Docker/Podman 容器运行。要求目标 Java 应用附带 Jolokia agent。
+Jolokia 的 MCP 服务器实现。Jolokia 本身是 Java 应用的 JMX-HTTP 桥接；本服务器将 JMX 操作封装为 MCP 工具，使接入 MCP host 的 LLM 能够列出 MBean、读写属性、执行操作。提供两种发行形态：独立 MCP Server（stdio 或 HTTP 传输，经 Jolokia 端点连接目标 JVM）与 JVM Agent 版（以 -javaagent 附加到应用，直接开放 MCP HTTP 端口）。共提供 6 个工具，可通过下载 jar、JBang 或 Docker/Podman 容器运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Jolokia 的 MCP 服务器实现，Jolokia 是面向 Java 应用的 JMX-HTTP 桥�
 
 ## 能力要点
 
-- 6 个 MCP 工具：列出 MBeans、读写属性、执行操作
-- 两种发行形态：独立服务器与 JVM Agent 挂载
-- 支持 stdio 与 HTTP 两种 MCP 传输方式
-- 提供 Docker/Podman 容器镜像与 JBang 运行方式
+- 6 个 MCP 工具：列出 MBean、列出/读写属性、执行 MBean 操作
+- 两种发行形态：独立 MCP Server 与 JVM Agent 嵌入式版本
+- 支持 stdio 与 HTTP 两种传输方式，提供 Docker/Podman 容器镜像
+- 多平台容器镜像构建与 Maven Central 发布
 
 ## 适用场景
 
-- 在 MCP 主机中让 LLM 查看和操作 Java 应用的 MBeans
-- 通过对话读写应用属性或触发 JMX 操作
-- 将 Java 应用直接变为 MCP 服务器（JVM Agent 形态）
+- 让 MCP host 中的 LLM 查看和管理 Java 应用的 MBean
+- 以 javaagent 方式将运行中的 Java 应用直接变为 MCP Server
+- 通过对话式界面执行 JMX 运维操作
 
 ## 场景标签
 
- · 领域:Java 运维/LLM 工具集成
+ · 领域:LLM 工具集成/Java 运维
 
 ## 证据(README 行号)
 
 > L8: MCP server for Jolokia, a JMX-HTTP bridge for Java applications. This MCP server enables an LLM to manage a Java app
 > L21: The Standalone MCP Server acts as a conventional MCP server; it is registered to the MCP host with either stdio or 
-> L44: This MCP server provides 6 tools.
+> L30: With this distribution, you simply attach the MCP Server's JVM Agent to your application instead of the standard Jo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7e0a9e378b7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c32702f8e2a4` · [字段定义](../../DATASET.md)*

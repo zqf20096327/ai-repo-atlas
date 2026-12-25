@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · 推送 2026-12-22 · [GitHub](https://github.com/black-yt/skills) · [官网](https://black-yt.github.io/skills/) · 个人维护 · 中文 README
 
-**个人维护的 Claude/Codex agent skills 复用清单（30+ 个）**
+**研究者日常维护的可复用 agent skills 集合**
 
-徐望瀚日常使用并维护的可复用 agent skills 合集，每个 skill 以独立子文件夹提供 SKILL.md（Anthropic/Claude Skills 风格），可选附脚本、参考资料与素材。内容覆盖论文写作/审稿/rebuttal、LaTeX 编译与模板迁移、文档格式转换、PDF 解析、LLM 部署训练、集群工作流、飞书机器人等科研与工程场景。提供 download_skill.py 脚本按个/批量下载指定 skill 文件夹，默认不覆盖已有文件，支持 GITHUB_TOKEN 应对限流。
+徐望瀚个人维护的一组 agent skills，按 Anthropic/Claude Skills 风格以 SKILL.md 组织，共 40 个子文件夹，覆盖 LLM 部署训练、论文写作与审稿、LaTeX 编译、文档格式转换、集群运维、前端渲染检查等场景。仓库提供 download_skill.py 脚本，可按名称下载单个或多个 skill 文件夹，默认不覆盖已存在文件，限流时可配置 GITHUB_TOKEN。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 30+ 个 SKILL.md 格式 skill，按独立子文件夹组织
-- 覆盖论文写作/审稿/rebuttal、LaTeX、PDF/Word/PPT 等科研全流程
-- download_skill.py 支持单个或批量下载指定 skill 文件夹
-- 含 LLM 部署训练、agent 编排、集群工作流等工程类 skill
+- 40 个 SKILL.md 格式 skill，覆盖 LLM 部署训练、论文写作、文档处理等
+- 提供 download_skill.py 脚本按需下载单个或多个 skill 文件夹
+- skill 结构统一：SKILL.md 加可选 scripts/references/assets 子目录
 
 ## 适用场景
 
-- 为 Claude Code/Codex 类 agent 查找科研写作与文献处理技能
-- 参考论文流程图与统计图的绘制模板和示例
-- 按需下载文档转换、PDF 解析等单一用途 skill
+- 为 Claude Code 或 Codex 类 agent 补充论文写作与审稿技能
+- 查找 LLM 部署训练、集群运维方面的工作流参考
+- 下载特定 skill 完成文档格式转换或 PDF 处理任务
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Skills
 > L3: 这是徐望瀚在日常工作中使用和维护的一组可复用 skills。每个 skill 使用独立子文件夹，并按 Anthropic/Claude Skills 风格提供 `SKILL.md`。
-> L17: |Skill|入口文档|用途|
+> L15: ## Skill 列表
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `66098f2e875d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e95baf5efb14` · [字段定义](../../DATASET.md)*

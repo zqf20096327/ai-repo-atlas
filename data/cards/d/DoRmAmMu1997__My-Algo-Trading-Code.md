@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DoRmAmMu1997/My-Algo-Trading-Code) · 个人维护
 
-**印度指数期权多策略量化交易套件，含可选 AI 交易 agent**
+**面向印度指数期权的多策略回测与模拟交易套件**
 
-面向印度 NIFTY/BANKNIFTY/FINNIFTY 指数期权的 Python 交易系统：通过 Dhan API 下载分钟级行情数据，对约 28 个策略（Renko、EMA、CPR、ORB 等）做回测，并以多线程运行器在盘中并行执行。默认全部走模拟盘，实盘需全局与策略级双开关同时打开。支持 Kotak、Zerodha 等 6 家券商的统一接口，内置成交确认、每日最大亏损熔断、Telegram 通知与 Google Sheets 记账。另含两个可选启用的 AI agent（Claude 与 Codex），默认关闭。
+Python 算法交易系统：一条 CLI 流水线（fetch-data → backtest → run）下载 DhanHQ 一分钟历史数据，回测约 29 个策略并以多线程方式并行模拟交易，支持六家经纪商的实盘切换（默认 paper，双重开关门控）。安全机制包括成交确认、每日最大亏损 kill-switch、行情健康门与崩溃恢复。含两个可选关闭的 AI agent（Claude 的 SL hunting 策略、Codex 的 CPR Trend-Day Rider）。MIT 许可的个人研究代码，非投资建议，需自行验证策略。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ~28 个核心策略共用一套行情、订单与熔断管路，多线程并行运行
-- 6 家券商（Kotak/Shoonya/Flattrade/Dhan/Zerodha/mStock）统一接口，默认模拟盘
-- 可选 Claude SL-Hunting agent 与 Codex CPR agent，仅接受或否决主机策略的候选信号
-- Telegram 进出场通知、只读浏览器面板、日终盈亏写入 Google Sheets
+- 一条 CLI 流水线覆盖取数、回测、多线程并行模拟交易
+- 六家经纪商统一接口，未知经纪商名失败回退到 paper 模式
+- 可选 Claude/Codex LLM trading agent，默认关闭且仅 paper
+- 成交确认、kill-switch、配置漂移审计等安全机制
 
 ## 适用场景
 
-- 在投入真金白银前并排纸面测试多个日内期权策略
-- 作为多线程交易运行器的 Python 实现参考（行情共享、券商抽象、订单核对）
-- 接入印度券商实现受双重开关保护的实盘执行
+- 在 DhanHQ 账户下并行模拟测试多个日内期权策略
+- 参考多线程交易 runner 的工程实现（行情共享、经纪商抽象、订单对账）
+- 回测五年印度指数数据评估策略盈亏
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: - **~28 core strategies** (Renko, EMA, Heikin-Ashi, CPR family, Supertrend, ORB, hedged puts, long strangle, a regi
-> L95: - An **optional, opt-in LLM trading agent** — the "SL Hunting AI Agent" — a Claude agent that trades a discretionar
-> L97: - An optional **CPR Codex AI Agent** running the **Trend-Day Rider**: a backtested host gate flags midday trend-day
+> L3: **A multi-strategy NIFTY index-options trading system in Python. It downloads market data, backtests strategies on i
+> L12: - **~29 core strategies** (Renko, EMA, Heikin-Ashi, CPR family, Supertrend, ORB, hedged puts, long strangle, short 
+> L107: - An **optional, opt-in LLM trading agent** — the "sl_hunting_ai_agent" — a Claude agent that trades a discretiona
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `81b03bb4f41e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6de127f7aad7` · [字段定义](../../DATASET.md)*

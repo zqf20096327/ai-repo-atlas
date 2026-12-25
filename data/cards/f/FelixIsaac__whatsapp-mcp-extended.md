@@ -2,9 +2,9 @@
 
 ⭐ 54 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
 
-**面向 AI agent 的 WhatsApp MCP 服务器：26 个消息管理工具**
+**给 AI 客户端提供 WhatsApp 收发与管理能力的 MCP 服务器**
 
-基于 MCP 协议的 WhatsApp 服务器，由 Go 桥接（whatsmeow）、Python MCP 服务器和 Web UI 三部分组成，供 Claude Desktop、Cursor 等 agent 客户端通过 MCP 接入。提供消息收发/编辑/删除、媒体、群组管理、投票、联系人、状态、频道等 26 个工具，支持按工具集或单个工具控制暴露面以压缩 agent 上下文。内置 webhook（HMAC 签名、指数退避重试）、发送白名单、配对码与 QR 配对及会话健康检查。README 提示其为非官方第三方桥接，存在账号封禁风险，建议使用专用号码。
+基于 MCP 的 WhatsApp 服务器，由 Go 桥接（whatsmeow）与 Python MCP 服务组成，另有 Web UI。默认暴露 26 个工具，按 toolset 分组：消息收发/编辑/撤回/反应、媒体下载、联系人搜索、群组管理、在线状态、频道、历史同步；提供带 HMAC 签名与重试的 webhook 系统。通过 stdio/SSE/streamable-http 传输接入 Claude Desktop、Cursor 等客户端。提供 Docker 部署、联系人白名单安全门，README 明确第三方桥接存在封号风险并建议使用非个人号码。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 26 个默认 MCP 工具，支持工具集门控与精简配置
-- webhook 支持多触发条件、HMAC-SHA256 签名与指数退避重试
-- whatsmeow 桥接 + FastMCP 服务器 + Web UI 三段架构
-- 提供发送白名单（WHATSAPP_ALLOWLIST_JIDS）与配对码配对
+- 26 个 MCP 工具按 10 个 toolset 门控，可裁剪为 15 个 lean 工具集
+- webhook 支持多触发器、正则匹配、HMAC-SHA256 签名与指数退避重试
+- 设计为原始数据传输层，返回原始文件路径与消息数组供 agent 组合
+- plugins/ 目录提供语音转写（whisper/mlx-whisper）与语义检索参考插件
 
 ## 适用场景
 
-- 让 Claude Desktop / Cursor 通过 MCP 读写和管理 WhatsApp 消息
-- 为 agent 搭建带 webhook 的 WhatsApp 事件接入层
-- 按白名单限制 agent 只能向指定联系人群组发消息
+- 让 Claude Desktop/Cursor 直接读写和搜索 WhatsApp 消息
+- 通过 webhook 把新消息实时推送到自有服务
+- 批量管理群组成员、频道订阅与在线状态
+- 给 agent 提供语音消息转写与历史语义检索素材
 
 ## 场景标签
 
- · 领域:AI 基础设施/MCP 服务器
+`工作流自动化` `聊天机器人` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: An extended Model Context Protocol (MCP) server for WhatsApp with a toolset-gated, agent-facing surface for messagin
-> L29: │   (Go + whatsmeow)  │◄────│   (Python + MCP)    │     │   (HTML/JS SPA)     │
+> L44: ### Claude Desktop / Cursor Integration
 > L162: * **Do One Thing Well:** Be a rock-solid, production-grade transport layer to WhatsApp (socket lifecycle, messagin
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9ddc47b95a82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `95a77b248c2a` · [字段定义](../../DATASET.md)*

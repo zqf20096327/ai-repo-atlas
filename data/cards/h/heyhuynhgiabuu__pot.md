@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/heyhuynhgiabuu/pot) · 个人维护
 
-**自托管的个人 AI bot 团队，每个 bot 运行在独立 Linux micro-VM 中**
+**自托管的个人 AI 机器人团队，每个运行在独立 micro-VM 中**
 
-自托管应用：在本地机器上运行多个个人 AI bot，每个 bot 拥有独立角色、记忆、对话、工作区和隔离的 Gondolin micro-VM。提供浏览器聊天界面（PWA 支持手机）、自然语言定时任务、文件库、应用连接（Todoist/Notion/Gmail 等）、密码保险库、内置无头浏览器、语音输入与双向实时语音、按模型计费追踪与支出上限。安全机制包括 VM 出网白名单、操作审批与不可信内容隔离。当前为 v0.1.0 Public Preview，MIT 许可，UI 支持英文与越南语。
+在自有机器上运行的开源自托管平台：每个机器人拥有独立角色、记忆、对话、工作区与 Gondolin Linux micro-VM，通过浏览器（桌面或手机 PWA）与机器人对话。提供 5 种预设模板、机器人间协作群聊、每周记忆清理、自然语言定时任务、写入/外发审批、Vault 凭据管理、无头浏览器、语音听写与实时双向语音、应用连接（Todoist/Notion/Gmail 等）与 MCP 自定义服务器。当前为 v0.1.6 Public Preview，UI 支持英语与越南语，暂不支持 Windows 原生运行。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 每个 bot 一个隔离 Gondolin micro-VM，仅挂载自身 workspace，出网默认为空白名单
-- 连接 Todoist/Notion/Linear/Gmail/Google 系列及自定义 MCP 服务器，写操作需逐次审批
-- 本地 whisper-cli 语音转录，及 OpenAI Realtime / Gemini Live 双向实时语音
-- 按天/bot/模型追踪支出，支持月度与每 bot 周支出上限
+- 每个机器人独立 micro-VM 隔离，仅挂载自身工作区目录
+- 16 个工具上限：沙箱编码工具、服务器核心工具与上下文门控工具
+- 自定义 OpenAI/Anthropic 兼容端点接入，含模型发现与上下文窗口覆盖
+- 外发网络默认空白名单、非 GET/HEAD 发送需审批、凭据不进入模型与 VM
 
 ## 适用场景
 
-- 在本机自托管一组有不同角色分工的个人 AI bot
-- 让 bot 代为操作浏览器登录、读写在线应用并逐次审批
-- 设定每日定时任务并收集 Markdown 结果报告
-- 通过手机 PWA 远程与 bot 对话并接收推送
+- 在自己机器上托管多个分工不同的个人 AI 助手
+- 让机器人定时执行后台任务并在静音时段外暂存通知
+- 隔离环境下运行可浏览网页、操作应用的 bot 并控制外发
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `2d33422413fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8b788f5173df` · [字段定义](../../DATASET.md)*

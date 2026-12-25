@@ -4,7 +4,7 @@
 
 **把 ppt-master 技能集封装为 DeepSeek Harness 插件**
 
-将上游 hugohe3/ppt-master AI 演示文稿技能集逐字节 vendor 封装为 DeepSeek Harness (DSH) 插件：注册技能与两个内存合成入口技能，暴露三个生命周期工具（信息查询、环境自检、幂等安装 Python 依赖），提供可选 venv 解释器隔离、插件页图形化配置卡片与工具可见范围控制。纯 Node 内置模块实现，无 npm 运行时依赖；支持脚本一键同步上游版本并通过完整性门校验。需 DSH ≥ 0.2.2-rc.1、Node ≥ 22.12 与 Python ≥ 3.10。
+将上游 ppt-master 演示文稿技能集逐字节 vendor 封装为 DeepSeek Harness（DSH）插件：注册技能、暴露三个生命周期工具（信息查询、环境自检、依赖安装），提供可选 venv 解释器隔离、插件页图形化配置卡片（中英双语）、工具可见范围控制与个人模板目录外置。支持一键同步上游版本并通过完整性门校验。面向 DSH 宿主的插件用户；要求 DSH ≥ 0.2.2-rc.1、Node.js ≥ 22.12、python3 ≥ 3.10。包装层自身不改写上游内容。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- vendor 目录与上游 release 逐字节一致，通过 attribution_guard.py 完整性门
-- 三个生命周期工具：ppt_master_info / check_env / setup_deps（幂等装依赖）
-- 可选 venv 解释器隔离（仅 POSIX 布局）与个人模板目录链接保护
-- 插件页配置卡片免重启热更新，支持按工作区收窄工具可见范围
+- vendor 的技能与上游 release 逐字节一致，通过 attribution_guard.py 完整性门
+- 三个生命周期工具：环境自检、幂等依赖安装、插件信息查询
+- 可选 venv 解释器隔离（POSIX 布局），配置卡片保存免重启生效
+- 工具可见范围支持全局/指定工作区两级宿主契约
 
 ## 适用场景
 
-- 在 DeepSeek Harness 中安装并使用 ppt-master 的 PPT 生成工作流
-- 容器环境中为上游脚本提供隔离的 venv 解释器
-- 升级插件时保留个人母版/模板不被覆盖
-- 多工作区场景下限制 PPT 工具只在指定工作区可见
+- 在 DeepSeek Harness 中使用 ppt-master 的 PPT 生成/重构/美化工作流
+- 在容器环境中为技能脚本提供持久化的 venv 解释器
+- 把 PPT 相关工具限定在指定工作区内可见
 
 ## 场景标签
 
- · 领域:AI Agent 插件/技能封装
+ · 领域:AI Agent 技能/插件生态
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `18d73659dc5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `bf9708492eb6` · [字段定义](../../DATASET.md)*

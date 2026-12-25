@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jorekai/db-timetable-mcp) · [官网](https://db-timetable-mcp-web.vercel.app/de) · 个人维护
 
-**接入德铁时刻表 API 的 MCP 服务器，供 LLM 查询车站班次**
+**把德国铁路 OpenBoards 时刻表数据接入 MCP 客户端的服务器**
 
-基于官方 TypeScript SDK 的 Model Context Protocol 服务器，读取 Deutsche Bahn Timetables API，将紧凑的 DB XML 转换为语义化 JSON，并把计划时刻表与实时变更合并为单一车站班次（planned/changed/effective 结构）。提供 getStationBoard、getPlannedTimetable、findStations 等 5 个工具，支持 stdio 本地与无状态 Streamable HTTP 远程两种传输，可经 Docker Compose 部署。使用需 Node.js 22/24 LTS 与 DB API Marketplace 订阅的 Timetables 产品凭证；文档当前为德语，数据需 CC BY 4.0 署名德铁。
+基于官方 TypeScript SDK 实现的 Model Context Protocol 服务器，将德铁 OpenBoards API 的到发信息转为带语义结构的 JSON，按车站合并到达与出发，并内置德国车站索引供名称/EVA/DS100 搜索。提供 getDepartures、getArrivals、getStationBoard、findStations 四个工具，支持 stdio 与 Streamable HTTP 两种传输，含 Docker Compose 部署方式。运行需 Node.js 22/24/26 LTS 及 DB API Marketplace 的 Open Boards 订阅凭证；v3 用 OpenBoards 取代了旧 Timetables API，部分旧工具已移除。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 将 DB XML 转为语义化 JSON，合并计划与实时变更为 effective 车站班次
-- 5 个工具含站名/EVA/DS100 检索与两分钟增量变更
-- stdio 与无状态 Streamable HTTP 双传输，Docker Compose 部署（非 root、只读文件系统、回环绑定）
-- 工具返回 structuredContent 与描述性 JSON schema，数据模型可作为 MCP resource 获取
+- 四个 MCP 工具：到发查询、合并车站板、车站搜索
+- 输出 structuredContent 与描述性 JSON schema，数据模型可经 MCP resource 读取
+- 支持 stdio 与 Streamable HTTP 传输，提供 Docker Compose 部署
+- 内置源自 NeTEx 导出的德国车站索引
 
 ## 适用场景
 
-- 在 Claude Desktop 等 MCP 客户端中查询德铁车站的实时到发与站台
-- 构建需要德国铁路时刻数据的旅行助手或 agent
-- 通过 Streamable HTTP 远程部署为团队共享的时刻表服务
+- 在 Claude Desktop 里用自然语言查询德国车站的实时到发
+- 自建远程 MCP 服务向多个客户端提供德铁时刻数据
+- 按站名、EVA 号或 DS100 代码检索德国车站
 
 ## 场景标签
 
- · 领域:公共交通数据/LLM 工具集成
+ · 领域:公共交通/数据接入
 
 ## 证据(README 行号)
 
-> L8: A Model Context Protocol server for the official Deutsche Bahn Timetables API. It converts the compact DB XML into s
+> L8: A Model Context Protocol server for the official Deutsche Bahn OpenBoards API. It turns departures and arrivals into
 > L14: - **MCP conformance.** Official TypeScript SDK, stdio for local clients, stateless Streamable HTTP for remote opera
+> L45: ## Claude Desktop
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `16c5ae6b1b6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `756a22279b9a` · [字段定义](../../DATASET.md)*

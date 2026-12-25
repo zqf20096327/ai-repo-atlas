@@ -1,10 +1,10 @@
 # fchavelli/tsseg
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 个人维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
 
-**时间序列分割 Python 库：40+ 算法统一 API**
+**时间序列分割 Python 库：统一 API 提供 50 种检测器**
 
-统一时间序列分割算法的 Python 工具包，覆盖变点检测（37 个检测器）与状态检测（10 个检测器）两类任务，全部以 scikit-learn 风格估计器实现，遵循 aeon 的 segmenter 接口（fit/predict/fit_predict）。提供 F1、Covering、ARI、SMS 等评估指标，支持无监督与给定段数的引导模式；核心依赖 NumPy/pandas/SciPy/scikit-learn/statsmodels，重型后端（PyTorch、TensorFlow、Prophet 等）通过 extras 按需安装。在 ECML-PKDD 2026 Demo Track 发表，提供浏览器端交互演示与 TSB-SEG 基准（592 条序列）。许可为 AGPL-3.0。
+面向时间序列分割任务的 Python 库，围绕三个问题组织：变点检测（输出分段起始索引）、状态检测（输出逐点状态标签）、在线检测（逐点到达时的告警事件）。50 个检测器从经典统计方法到神经网络统一在 scikit-learn 风格 API 之下，支持 NumPy 数组、pandas Series/DataFrame 输入，提供 F1、Covering、ARI、SMS 等评估指标与 TSB-SEG 基准。核心轻量安装，部分检测器需 Numba、PyTorch、Prophet 等可选扩展；许可证为 AGPL-3.0，且多个内嵌组件的再分发许可未经验证。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40+ 检测器统一为 scikit-learn 风格 API，兼容 aeon segmenter 接口
-- 变点与状态两类任务各有配套指标（F1/Covering/ARI/AMI/SMS）
-- 无监督与引导模式可选，带 TSB-SEG 基准与交互式分类学页面
-- 核心轻量，PyTorch/TensorFlow/Prophet 等按 extras 按需安装
+- 50 个检测器统一 scikit-learn 风格 API，覆盖变点、状态、在线三类任务
+- 支持 guided/non-guided 两种模式（已知或未知分段数）
+- 内置 F1、Covering、ARI、SMS 等指标与 TSB-SEG 基准（26 检测器、592 序列）
+- 浏览器交互式 demo 与 Colab/Binder notebook
 
 ## 适用场景
 
-- 对人体活动、生理信号等多元序列做变点定位
-- 给时间点打状态标签（睡眠阶段、行为状态等）
-- 在公开数据上对比多种分割算法的效果
-- 教学中交互式演示分割算法差异
+- 对传感器或生理信号记录做变点与状态分割
+- 按统一指标横向评估多种分割算法
+- 对流式数据在线检测行为变化并告警
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5:  Change point detection and state detection: 40+ algorithms, one scikit-learn-style API
-> L30: **tsseg** unifies algorithms for **time series segmentation**
-> L43: - **One API for every method.** Each detector is a scikit-learn estimator that
+> L5:  Change points, recurring states and online alarms: 50 detectors behind one scikit-learn-style API
+> L38: The detectors, from classic methods to neural networks, are used in the same way
+> L45: pip install "tsseg[accelerators]"
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `3f4261a180ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1f15af6b09d5` · [字段定义](../../DATASET.md)*

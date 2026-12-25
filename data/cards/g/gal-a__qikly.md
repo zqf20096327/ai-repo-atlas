@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gal-a/qikly) · [官网](https://www.qikly.com/) · 个人维护
 
-**从验收标准生成测试套件的 Python 测试工具，以 MCP 供编码代理使用**
+**从验收标准生成测试套件并驱动代码收敛的 Python 测试工具**
 
-基于 ISDD（独立规格驱动开发）方法的测试工具：从验收标准生成测试套件，编码代理始终看不到这些标准。工作流为 --score 定向植入故障并报告现有测试未覆盖的缺口，--scaffold 由规格代理从 README/文档起草任务文件，--tasks 由测试代理写测试、独立编码代理在副本上修复代码直至收敛。支持以 MCP server 形式在 VS Code、Claude Code 中调用，并提供 Skill 安装。适用对象为自包含的 Python 数据变换模块，尚不适用于大型既有仓库。
+基于独立规格驱动开发（ISDD）：从验收标准生成测试，编码 agent 全程不接触这些标准。--score 通过在代码副本中植入缺陷（变异测试）报告现有测试遗漏项；--scaffold 从文档起草规格任务文件；--tasks 由测试 agent 写测试、独立编码 agent 修复代码直至测试通过，不修改用户文件。步骤 2、3 需 LLM API key（Gemini/Anthropic/OpenAI）。适用于自包含 Python 数据处理模块，暂不适合大型既有仓库。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- --score 定向植入故障（mutation testing）并输出测试未覆盖的行为问题
-- --tasks 分离测试代理与编码代理，标准只给测试方，并保留完整审计记录
-- 以 MCP server 运行（uvx 启动），可在 Claude Code / VS Code 中由编码代理调用
-- 三阶段收敛：integration→system 先于代码生成，unit 最后生成，过段回滚重跑
+- 变异式缺陷植入检测测试盲区，操作代码副本不改原文件
+- 规格与代码隔离：编码 agent 永远看不到验收标准
+- 可作为 MCP server 接入编码 agent，并提供 Skill
+- 固定种子、并行 worker、95% 置信区间等可复现采样选项
 
 ## 适用场景
 
-- 检查自己或他人编写的 Python 模块现有测试遗漏了哪些行为
-- 为 ETL/计算/校验类模块从验收标准生成独立测试套件
-- 把 qikly 接入编码代理，让其按 withheld 标准被验证
-- 对 pull request 变更行单独评分测试覆盖
+- 评估 AI 编码 agent 所写代码的测试遗漏率
+- 为 ETL、计算、校验类 Python 模块补测试
+- 在 CI 中对 PR 变更行做缺陷植入评分
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L101: 3. **`--tasks` runs it.** A test-writing agent writes tests from your criteria before any code is shown
-> L160: qikly runs as an MCP server, tested in VS Code and Claude Code
+> L126: 2. **`--scaffold` drafts the spec** as a task file. With a key, a spec agent answers each
+> L197: qikly runs as an MCP server, tested in VS Code and Claude Code
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1a99ce197506` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c3bc370d3034` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
-**为 Claude Code 配置做体检的 CLI：评分并验证其规则真实生效**
+**为 Claude Code 配置做 lint 与测试的 CLI 工具**
 
-testbud 是一个面向 agentic coding 配置的终端工具：读取 CLAUDE.md、skills、hooks 和 subagents 文件，给出 Integrity 与 Safety 两项 A-F 评分并列出修复项，再通过 lint/test/eval 验证每条守卫是否真的拦截问题。lint/test 默认不调用模型（test 使用脚本化模型），eval 经用户自己的 claude 或 codex CLI 运行。无服务器、无遥测，sandbox 内运行 hooks（macOS 内置、Linux 用 bubblewrap/socat），支持 CI 集成，Node 22.12+，非 JavaScript 项目可 lint 11 种 linter。
+针对 Claude Code 配置（CLAUDE.md、skills、subagents、hooks）的检查工具：audit 在本机读取文件并按 Integrity/Safety 给出 A-F 评级；lint 与 test 不调用模型、可在 CI 中使构建失败，test 在沙箱中运行 hooks；eval 通过用户自己的 claude 或 codex CLI 用真实模型度量规则/技能触发率。以 npm 包分发，Node 22.12+，无服务器、不上传数据；Codex 支持进行中，其他 agent 尚未支持。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ testbud 是一个面向 agentic coding 配置的终端工具：读取 CLAUDE.md�
 
 ## 能力要点
 
-- audit 给出 Integrity/Safety A-F 评分并逐项给修复规则
-- lint/test 不调用模型；eval 走用户自己的 claude 或 codex CLI
-- hooks 在 sandbox 中运行（macOS 内置、Linux bubblewrap/socat），无可用 sandbox 时拒绝运行
-- 无服务器与遥测，全部检查在本机完成
+- audit 对配置的完整性与安全（数据泄露风险）分级并给出修复建议
+- lint 与 test 不调用模型，test 使用脚本化模型并在沙箱运行 hooks
+- eval 经用户 claude/codex CLI 用真实模型度量技能触发与规则遵循
+- 支持 rulesync、Ruler、npx skills 同步的技能，识别 11 种 linter
 
 ## 适用场景
 
-- 给仓库里的 CLAUDE.md 和 skills 做质量评分并修复
-- 在 CI 中拦截配置失真与数据外泄风险
-- 用 eval 统计真实模型触发 skill/遵守规则的频率
+- 检查 CLAUDE.md 中标记的路径、脚本与 linter 规则是否真实存在且启用
+- 在 CI 中测试 hooks 与 skills 是否按预期运行
+- 用真实模型度量 skill 触发率与规则遵循率
+- 排查公开插件中 agent 不可用的工具或泄露配置
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ testbud 是一个面向 agentic coding 配置的终端工具：读取 CLAUDE.md�
 
 ## 证据(README 行号)
 
-> L5:  Lint your CLAUDE.md. Test your skills, subagents and hooks.
-> L43: - `eval` runs a real model through your `claude` or `codex` CLI.
-> L83: - **Claude Code:** everything.
+> L5:  Tests for your Claude Code setup: check CLAUDE.md references, test skills, subagents and hooks.
+> L10: ✓ **No model unless you say yes:** `lint` and `test` never call one, and `audit` asks first. `test` uses a scripted
+> L42: - `test` runs your hooks in a sandbox: built into macOS, `bubblewrap` and `socat` on Linux. Where no sandbox works,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `feafdc0035b5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `eed7d8977cb6` · [字段定义](../../DATASET.md)*

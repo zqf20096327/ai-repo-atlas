@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/esanmohammad/Anvil) · [官网](https://drive.google.com/file/d/1IHTQiLEQ4tulpdbUzI2iD5dmy82jBK-m/view?usp=sharing) · 个人维护
 
-**自托管的开源 AI 编码 agent：按阶段混用多家模型交付功能流水线**
+**自托管 AI 编码流水线：按阶段混用多家 LLM 完成开发到 PR**
 
-用 TypeScript 编写、npm 全局安装的命令行 AI 编码 agent，围绕 clarify → plan → build → test → validate → ship 的多阶段流水线在多仓库项目上交付代码与 PR。支持 8 个模型供应方（Claude/OpenAI/Gemini/OpenRouter/Ollama/OpenCode 等），路由按阶段配置在 YAML 中，使用用户自有 API key，适配器为手写 fetch 而非各厂商 SDK。内置提供方故障自动降级、单 GPU 独占槽排队、实时成本账本、OpenTelemetry 观测（默认关闭）、SQLite 持久化执行、阶段级策略门禁与回滚，知识库检索引擎另以 MCP server 形式暴露。
+开源自托管的 AI 编码代理，将 clarify→plan→build→review→PR 流程组织为可跨仓库展开的流水线。核心机制：按阶段路由到八个内置 provider（本地 Ollama/OpenCode 或云端），BYOK 使用自有密钥；provider 故障时链式 failover；本地大模型经 exclusive_slot FIFO 队列串行占用 GPU；带实时成本账本、OpenTelemetry 可观测、SQLite 持久化执行与租约仲裁。限制：面向 Node 18+ 环境，无托管版，需自行部署。
 
 ## 筛选速览
 
@@ -16,24 +16,25 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按阶段混用 8 个供应方的模型路由（models.yaml / stage-policy.yaml）
-- 提供方 429/5xx/探活失败时链式自动降级，不重试同一故障模型
-- 单 GPU 多大模型的独占槽 FIFO 排队与显存逐出
-- SQLite 事件日志持久化执行，可断点续跑与一键回滚
+- 按阶段（而非按次运行）路由到八个内置 provider，单一流水线可混用多家模型
+- 故障自动 failover：liveness 探测 + UpstreamError 检测，模型烧毁后同层降级
+- exclusive_slot 串行化：多本地大模型共享单 GPU，含权重驱逐与入侵者检测
+- 知识库以 MCP server（code-search-mcp）形式独立暴露，兼容任意 MCP 客户端
 
 ## 适用场景
 
-- 在多仓库项目里跑从规划到 PR 的自动化编码流水线
-- 按阶段把任务路由到便宜或本地模型以控制 token 成本
-- 把项目知识库作为 MCP server 接入 Claude Code/Cursor 等客户端
+- 用自有 API 密钥在多个仓库自动化功能开发到提 PR 的全流程
+- 在单 GPU 机器上轮换运行多个本地大模型完成各阶段任务
+- 通过成本账本与阶段策略控制各阶段模型档次和支出上限
+- 把知识库检索接入 Claude Code、Cursor 等 MCP 客户端
 
 ## 场景标签
 
-`编码 Agent` `RAG` · 领域:编码与开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 low · 依据 README sha `e724d71781d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `5a0ee2391fbe` · [字段定义](../../DATASET.md)*

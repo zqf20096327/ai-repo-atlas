@@ -2,9 +2,9 @@
 
 ⭐ 22 · TypeScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/hassancs91/VidTSX-STUDIO) · [官网](https://vidtsx.com) · 个人维护
 
-**Windows 本地优先 AI 视频工作室：助手剪辑与生成动效**
+**Windows 本地优先 AI 视频工作室：AI 助手剪辑口播视频并生成动效**
 
-面向 Windows 的桌面应用（Electron + React + Remotion），包含四个模块：AI 辅助剪辑口播视频（转写、静音/口误自动切除、逐卡确认的助手操作）、TSX Creator（提示词或模板生成 Remotion 动效组件）、Agents 与 Flows（四个内置 agent、六个节点式流程）、图像/视频生成与转写。模型接入采取 BYOK：云 API 用自带密钥，图像/视频/转写/3D 亦可经本地运行时完全离线。仅发布 Windows x64 安装包，其余平台需源码构建；安装包未签名。
+面向 Windows 的本地优先视频创作应用：AI 助手对口播 footage 做转写、静默/口误自动剪除、TSX 镜头插入与导出排队；TSX Creator 从提示词生成 Remotion 动效合成并支持迭代修改；另含图像/视频生成、本地 whisper 转写、3D 模型生成、Agent 与节点式 Flows。用户自带 API key（经 Windows DPAPI 加密存储）或使用本地模型，无账号、默认无遥测。发布 Windows x64 安装包，macOS/Linux 需源码构建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- AI 剪辑助手：一次提示完成转写、剪切、TSX 镜头、字幕与导出排队，变更以卡片形式可接受/拒绝
-- TSX Creator 由提示词生成 Remotion TSX 组件，支持 2D/3D(three.js)/物理，带实时预览与 Monaco 编辑器
-- 本地生成：SD/SDXL/SD3/FLUX 经 sd-cli（CUDA/Vulkan 构建）离线运行，whisper.cpp 本地转写
-- 本地 API 与 MCP server（127.0.0.1，默认关闭）供脚本与 Claude Code 提交渲染任务
+- AI 剪辑助手：转写、Auto Cut、TSX 镜头落轨、逐卡接受/拒绝变更
+- 本地模型全离线：SD/FLUX 图像、Wan/LTX 视频、whisper.cpp 转写
+- TSX Builder 从提示词生成 Remotion 合成，支持 2D/3D/物理
+- 统一渲染队列与本地 API/MCP 服务器（默认关闭，127.0.0.1）
 
 ## 适用场景
 
-- 剪辑口播视频：自动去静音口误并生成配图镜头
-- 用提示词生成开场动画、社媒短视频等动效
-- 用自己的云密钥或本地模型批量生成图像与视频
-- 将音视频文件转写为 SRT/VTT 字幕
+- 口播视频一站式剪辑、加字幕并导出
+- 用提示词生成社媒动效图与短视频
+- 离线生成图像/视频/转写，密钥不出本机
+- 用 Agents 或 Flows 批量产出品牌化内容
 
 ## 场景标签
 
-`视频生成` `语音识别` `代码生成` · 领域:编码与开发
+`视频生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  A free app that edits your talking-head videos with an AI assistant and makes motion graphics, images and video cli
-> L29: No account and no middleman servers. Bring your own API keys, or use the local models and the Claude subscription y
+> L48: - Import your clips (4K HEVC included — edits run on proxies), transcribe them (AssemblyAI, ElevenLabs or local whi
 > L81: - **Local open-source models** — run SD 1.5 / SDXL / SD3 / FLUX (GGUF) fully on-device via `sd-cli`, which the app 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `ee14c56fd384` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `8758ee042f85` · [字段定义](../../DATASET.md)*

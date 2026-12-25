@@ -4,7 +4,7 @@
 
 **Daytona 沙箱基础设施的官方 SDK 与 CLI 客户端库**
 
-Daytona V2 的官方客户端仓库，包含 Python/TypeScript/Go 三种 SDK 与 Go 编写的 daytona CLI，通过 API 暴露沙箱的进程、文件、Git、代码执行、端口与 computer-use 等资源。关键机制包括可序列化的无凭据句柄以支持多 worker 重连（面向 RL rollouts）、可共享卷、可恢复的日志流与 SSE 文件监听、预签名文件传输链接、网络策略与密钥附件的 compare-and-swap 写入、进程退出动作。验证方式为各子目录内的 pytest/npm test/go test 套件，端到端测试需设置 DAYTONA_API_KEY 指向 Daytona 部署。
+Daytona 平台的官方客户端仓库，包含 Python/TypeScript/Go 三套 SDK 与 Go 编写的 daytona CLI，通过资源句柄与命名空间暴露进程、文件、Git、代码执行、端口和 computer-use 等 API。核心机制包括：可序列化的沙箱句柄支持跨 worker 重连（面向 RL rollout 场景）、共享卷管理、可回放的日志与 SSE 流、预签名文件传输 URL、网络策略与密钥附件的 compare-and-swap 写入。验证依赖 uv/npm/go 工具链，端到端测试需配置 DAYTONA_API_KEY。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Daytona V2 的官方客户端仓库，包含 Python/TypeScript/Go 三种 SDK 与
 
 ## 能力要点
 
-- Python/TypeScript/Go 三语言 SDK 共享同一 OpenAPI 契约
-- 可序列化 sandbox 句柄支持跨 worker 重连，面向 RL rollouts 场景
-- SSE 支持的文件监听、可恢复日志流与预签名传输链接
-- 网络策略、密钥附件等写入采用 If-Match compare-and-swap
+- Python、TypeScript、Go 三语言 SDK 共享同一 OpenAPI 契约
+- 沙箱句柄可序列化并在另一 worker 重连，适配 RL rollout 扇出场景
+- 预签名文件传输 URL 支持到期轮换，有效期上限 7 天
+- 网络策略与密钥附件采用 If-Match 全量替换写入
 
 ## 适用场景
 
-- 为 AI agent 提供沙箱中的代码执行环境
-- 在多个 worker 之间分发并重连 RL rollout 任务
-- 通过 CLI 或 SDK 管理沙箱的卷、密钥与网络策略
+- AI agent 生成的代码在隔离沙箱中执行
+- 多个 worker 分担 RL rollout 并重连同一沙箱
+- 为沙箱配置出站网络策略与密钥注入
 
 ## 场景标签
 
- · 领域:AI 基础设施/开发工具
+ · 领域:AI 基础设施/代码执行沙箱
 
 ## 证据(README 行号)
 
-> L1: # Daytona SDKs — V2 (TypeScript + Python + Go)
+> L3: The Daytona V2 client libraries and the `daytona` CLI. Package names are
 > L8: The SDKs expose Daytona's API through resource handles and namespaces for
-> L30:  process reconnects with `sandbox.process.connect(...)` — built for RL
+> L9: processes, files, Git, code execution, ports and computer use.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `78ee5104cb55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76c792f9db7b` · [字段定义](../../DATASET.md)*

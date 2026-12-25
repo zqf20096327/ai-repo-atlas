@@ -2,15 +2,15 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ketle-man/comfyui-comic-creator) · 个人维护
 
-**基于 ComfyUI 的漫画页面制作工具：分格排版、图层编辑与 AI 生成**
+**基于 ComfyUI 的漫画页制作 SPA：分镜、编辑、AI 生图一站式**
 
-运行在 ComfyUI 之上的单页应用形态漫画制作节点，按作品（页面组）管理页面，支持从模板创建分格并在格内放置图像、对话气泡、文本、图形与 3D 姿态，输出 JPEG/PNG/WebP/SVG/PDF/EPUB。功能涵盖基于图层的图像编辑器、字体管理、脚本管理、网点/集中线等漫画效果、PSD 读写、数位板笔压支持，以及通过 Nanobanana 与 Workflow Studio 的 I2I/T2I 生成联动。面向漫画创作者，需在 ComfyUI 环境中运行。
+运行在 ComfyUI 之上的单页应用（以 custom node 形式分发），面向漫画制作者。核心机制包括：按作品（页面组）管理页面、SVG 导入或向导绘制生成分镜模板、图层式图像编辑（Canvas 2D）、对话框/文字/形状/3D 姿态（VRM/GLB 模型）排版、PSD 读写，以及通过 Generate 按钮对页面、分镜或选区执行 I2I/T2I 生成并回填画布。输出支持 JPEG/PNG/WebP/SVG/PDF/EPUB，库文件随包内置于离线使用。AI 生成部分依赖 ComfyUI 侧的 Workflow Studio 配合。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 图层编辑器与分格模板（SVG 导入/向导划线分割）
-- 对话气泡、竖排文本（禁则处理）、字体与脚本管理
-- VRM/GLTF 3D 姿态摆放与 SAM 3D 姿态估计
-- I2I/T2I 生成联动（Generate/Workflow Studio）与漫画效果工具
+- 分镜模板：支持 Inkscape/Illustrator/Affinity 等软件导出的 SVG 导入，或可视化画线分割分镜
+- 图层式图像编辑器：裁剪/扩展、绘制、填色、蒙版、滤镜，支持 PSD 分层读写
+- Generate 串联：页面/分镜/图层三种粒度的 I2I/T2I 生成与批量替换
+- 3D 姿态与 3D 文字：VRM/GLB 模型摆姿（含 SAM 3D 人物姿态估计）与 Three.js 立体文字
 
 ## 适用场景
 
-- 用模板快速排版漫画页并在格内配置图像与台词
-- 在编辑器内直接调用图生图/文生图修改分格画面
-- 用 3D 姿态模型摆姿势生成参考图并烧录到分格
-- 导出多页 PDF/EPUB 电子漫画
+- 在 ComfyUI 工作流里直接排版、生成并导出漫画页
+- 用模板和向导快速做分镜并填入 AI 生成图像
+- 把带图层的画布导出为 PDF/EPUB 或可再编辑的 SVG
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `66631ddde91e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `d57b5cb14393` · [字段定义](../../DATASET.md)*

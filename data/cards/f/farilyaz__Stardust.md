@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/farilyaz/Stardust) · [官网](https://stardustchess.online) · 个人维护
 
-**Rust 从零实现的 UCI 国际象棋引擎（NNUE 评估）**
+**Rust 编写的 UCI 国际象棋引擎（NNUE 评估，双引擎同源）**
 
-Stardust 是用 Rust 从零编写的国际象棋引擎，单一代码库构建两个可执行文件：Stardust 使用手工规则并经自对弈调优的剪枝，StarWanderer 实验性地用学习到的走法剪枝网络替代手工剪枝。两者共享每侧 1024 神经元的 NNUE 评估网络，训练数据来自自对弈、Lichess 人间对局及 Leela Chess Zero 公开数据。引擎通过 UCI 协议接入棋类 GUI、python-chess、cutechess-cli，提供安装脚本、cargo 源码编译与 Releases 压缩包，MIT 许可。
+用 Rust 从零编写的国际象棋引擎，同一代码库产出两个可执行文件：Stardust 用手写剪枝规则（经自对弈调参），StarWanderer 将手写剪枝替换为学习得到的走法剪枝网络（实验性，作者声明目前较弱）。两者共享一个 NNUE 神经网络评估器（每方 1024 神经元），训练数据来自引擎自对弈、Lichess 人类对局及 Leela Chess Zero 公开数据，不使用 Stockfish 评估值。引擎以单一可执行文件分发、内嵌网络，讲 UCI 协议，可被任意棋类 GUI 或 python-chess 驱动，支持 Syzygy 残局库与 Chess960。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ Stardust 是用 Rust 从零编写的国际象棋引擎，单一代码库构建�
 
 ## 能力要点
 
-- 一套源码构建两个引擎（stardust / starwanderer）
-- NNUE 评估网络（每侧 1024 神经元），内嵌于单个可执行文件
-- StarWanderer 用学习式走法剪枝网络替代手工剪枝（实验性）
-- 支持 UCI 协议，可选 Hash/Threads/Ponder/SyzygyPath/UCI_Chess960 选项
+- 一个代码库构建两个引擎：手写剪枝 Stardust 与学习剪枝 StarWanderer
+- NNUE 评估器（每方 1024 神经元）内嵌于可执行文件
+- 讲 UCI 协议，支持 Hash/Threads/Ponder/SyzygyPath/UCI_Chess960 选项
+- 提供 install.sh 脚本安装、cargo 源码构建与浏览器对弈页面
 
 ## 适用场景
 
-- 在棋类 GUI（Cute Chess、Arena、ChessBase 等）中接入 UCI 引擎对弈
-- 用 cutechess-cli 或 python-chess 组织引擎对局测试
-- 在浏览器本地对弈（cargo run -- serve）
-- 研究学习式走法剪枝对搜索引擎的影响
+- 在棋类 GUI（Cute Chess、Arena、ChessBase 等）中作为 UCI 引擎对弈
+- 用 python-chess 或 cutechess-cli 编程驱动与赛制对局
+- 研究学习型走法剪枝网络在搜索中的实验效果
 
 ## 场景标签
 
- · 领域:游戏/AI 引擎
+ · 领域:游戏/棋类引擎
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `81b178d206d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a79772a45dfd` · [字段定义](../../DATASET.md)*

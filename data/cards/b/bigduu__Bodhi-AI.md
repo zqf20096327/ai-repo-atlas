@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**本地优先的开源桌面 AI 代理：读文件、跑命令、改项目**
+**面向项目开发者的开源桌面 AI agent，读取文件并执行修改**
 
-基于 Tauri 的桌面端开源代理应用：选择一个项目文件夹和模型后，可让代理读取文件、执行命令或修改代码，工具调用与审批在聊天界面中呈现。桌面壳负责 Bamboo 运行时的启动、复用与健康检查，打包版会打开 Bamboo 托管的 Lotus Next UI。提供 macOS（Apple Silicon，13.5+）、Windows x64/ARM64 与 Linux x64/ARM64 安装包，也支持终端脚本与 Homebrew tap 安装，支持从源码构建。会话保存在本地。
+基于 Tauri 的桌面端 Bodhi agent 外壳：用户选定项目文件夹与模型后，可让 agent 读取文件、运行命令或修改代码，并在聊天界面审查其工具调用与审批请求；负责 Bamboo 运行时的启动/复用与健康检查，打包版可打开 Bamboo 托管的 Lotus Next UI。提供 macOS（Apple Silicon, macOS 13.5+）、Windows（x64/ARM64）、Linux（x64/ARM64）安装包，也支持终端脚本与 Homebrew tap 安装；会话保存在本地计算机上。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地优先：会话数据保存在用户电脑上
-- 工具调用与审批在聊天界面中可视化
-- 支持配置自定义 provider、key 与默认模型
-- 管理 Bamboo 运行时的启动/复用与健康状态
+- 选文件夹和模型即可让 agent 读文件、跑命令、改代码
+- 聊天界面审查工具调用与审批
+- 会话本地保存，local-first 设计
+- 支持 Homebrew tap 安装与下载源/代理切换
 
 ## 适用场景
 
-- 让代理读取项目 README 并找出测试命令
-- 在本地对项目文件执行修改并逐条审批工具调用
-- macOS/Windows/Linux 桌面上运行本地模型的代理任务
+- 让 agent 读取项目 README 并找出测试命令
+- 在桌面端审查 agent 的每一步工具调用
+- 用本地模型在个人项目上运行自动化任务
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: Bodhi is an open-source desktop agent for your projects. Pick a folder and a model, then ask it to read files, run c
-> L9: Recorded in Bodhi 2026.11.39 on macOS with a local model and a sample project.
-> L13: The release has installers for Apple Silicon Macs (macOS 13.5+), Windows x64 and ARM64, and Linux x64 and ARM64.
+> L7: Bodhi is an open-source desktop agent for your projects. Pick a folder and a model, then ask it to read files, run c
+> L15: The release has installers for Apple Silicon Macs (macOS 13.5+), Windows x64 and ARM64, and Linux x64 and ARM64.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e441c4ccedfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fc5fb544b8b0` · [字段定义](../../DATASET.md)*

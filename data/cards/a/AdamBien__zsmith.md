@@ -4,7 +4,7 @@
 
 **Java 25 零依赖 AI agent 框架：单 jar 实现工具执行与代理循环**
 
-面向 Java 开发者的 agent 框架，整个实现为一个 296 KB 的 jar，仅依赖 JDK 25，无外部库。提供 agentic loop、工具执行、子代理与 SKILL.md 支持，附带文件读写沙箱、权限确认、分层 properties 配置、日志分流与超时控制。默认走 Anthropic API，也可接 Amazon Bedrock 或任何 OpenAI 兼容端点（Ollama、LM Studio、llama.cpp、vLLM）；Apple Silicon 上可经 LightMetal 做本地 GGUF 推理。安装用 zsinstall 脚本拉取预构建 jar，从源码构建需 zb（非 Maven/Gradle）。
+一个仅依赖 JDK 25 的 AI agent harness，整个实现打包为约 296 KB 的单个 jar。提供 agentic loop、工具执行、工具配置档（含沙箱文件工具与权限分级 allow/deny/confirm）、SKILL.md 支持、子代理及可在代理自身上启动的终端式 Web 控制台。默认对接 Anthropic API，也可用 Amazon Bedrock、OpenAI 兼容端点（Ollama、LM Studio、llama.cpp、vLLM）或经 LightMetal 在 Apple Silicon 上本地 GGUF 推理。通过 zsinstall 脚本获取预构建 jar，从源码构建需 zb 而非 Maven/Gradle。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 296 KB jar，仅依赖 JDK 25，无外部库
+- 单 jar（约 296 KB）零外部依赖，仅用 JDK 25
 - agentic loop、工具执行、子代理与 SKILL.md 支持
-- 内置 web console（withConsole）与工具权限确认机制
-- 支持本地 GGUF 推理（LightMetal，Apple Silicon）
+- 三层工具权限分级与目录沙箱机制
+- withConsole(port) 提供内置于同一 jar 的浏览器控制台
 
 ## 适用场景
 
-- 在纯 Java 项目里构建带工具调用的 agent
-- 通过 Ollama/llama.cpp 等本地端点无 key 运行 agent
-- 用沙箱文件工具限制 agent 的文件访问范围
+- 在纯 Java 25 环境中构建带工具调用的 agent
+- 用 LightMetal 在 Apple Silicon 上无 key 无网络做本地 GGUF 推理
+- 为 Java 应用添加需要确认/沙箱控制的文件操作 agent
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: Zero-dependency AI agent harness with tool execution, SKILL.md and agentic loop support. The entire agent implementa
 > L10: - **An LLM**: an **Anthropic API key** (`anthropic.api.key` in `~/.zsmith/app.properties` or as a system property) 
-> L70: var agent = new Agent("calculator", "You are a helpful assistant.")
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `d1987a50c579` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `aa6da5b3688c` · [字段定义](../../DATASET.md)*

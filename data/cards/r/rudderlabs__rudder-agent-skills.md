@@ -2,35 +2,34 @@
 
 ⭐ 20 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudderlabs/rudder-agent-skills) · [官网](https://www.rudderstack.com/) · 组织维护
 
-**让 AI 编码代理驱动 RudderStack 全套工具面的技能集与插件市场**
+**教 AI 编码代理操作 RudderStack 全套工具的技能集与插件市场**
 
-RudderStack 官方发布的 Agent Skills 集合与 Claude Code 插件市场，包含 6 个插件（rudder-core/rudder-cli/rudder-mcp/rudder-terraform/rudder-profiles/rudder-ai-events），教导 AI 编码代理以正确的预检、命令与恢复路径操作 RudderStack 的 CLI、MCP 服务器、Terraform provider、Profiles 与 AI events。支持 Claude Code、Cursor、Cline、OpenCode 等 40+ 代理，亦提供免安装的 AGENTS.md 模板。工具本身的安装（rudder-cli、Terraform 等）由各插件的 setup skill 引导完成。
+面向 Claude Code、Cursor 及 40+ AI 代理的 RudderStack Agent Skills 集合，打包为一个插件市场与七个插件加一个伞形安装器。技能覆盖事件埋点、跟踪计划、数据图谱、数据目录、transformation、Profiles、AI 事件接入，以及通过 CLI、托管 MCP 服务器和 Terraform provider 管理 RudderStack 资源，内置 validate→dry-run→apply 等预检与恢复路径。提供 Skills CLI（npx）、Claude Code 插件市场命令、Cursor 目录安装与免安装的 AGENTS.md 模板四种接入方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 6 个插件按领域知识与工具工作流拆分，避免跨插件重复
-- 通过 npx skills add 安装到 40+ AI 编码代理
-- MCP 连接走浏览器登录，无 token 写入配置文件
-- 提供 AGENTS.md 单文件免安装方案与端到端示例工程
+- 七个插件覆盖 CLI、MCP、Terraform、Profiles、AI events、Lookout 等工具面
+- npx skills add 一条命令安装到 Claude Code、Cursor、Cline、OpenCode 等 40+ 代理
+- 托管 MCP 服务器经浏览器登录鉴权，token 不写入配置文件
+- 提供免安装的 AGENTS.md 单文件模板与端到端示例工程
 
 ## 适用场景
 
-- 在应用中规划并埋点 RudderStack 事件与 tracking plan
-- 用 AI 代理管理 RudderStack 资源的 validate→dry-run→apply 循环
-- 为已有应用接入 RudderStack AI events 并验证采集
-- 审查触及分析埋点的代码变更对 tracking plan 的影响
+- 在应用中从零设计并实施 RudderStack 事件埋点体系
+- 用 AI 代理以 validate→dry-run→apply 流程管理 RudderStack 资源即代码
+- 生成类型安全客户端并校验 AI 事件是否符合规范
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ RudderStack 官方发布的 Agent Skills 集合与 Claude Code 插件市场，�
 ## 证据(README 行号)
 
 > L15: A Claude Code plugin **marketplace** and Agent Skills collection that teaches your AI coding agent how to drive eve
-> L39: The Skills CLI installs these skills into Claude Code, Cursor, Cline, OpenCode, and 40+ agents:
+> L19: One marketplace (`rudder-agent-skills`) bundling seven plugins, plus `rudderstack-skills`, an umbrella that install
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ff303f37825` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d311874d97e8` · [字段定义](../../DATASET.md)*

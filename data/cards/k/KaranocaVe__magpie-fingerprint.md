@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/KaranocaVe/magpie-fingerprint) · 个人维护 · 中文 README
 
-**Magpie 内的模型指纹诊断插件：排查疑似模型替换**
+**Magpie 插件：检测模型替换的指纹诊断工具**
 
-作为 Magpie 插件运行，复用其已配置的模型、认证与网关，对同一批最多 24 个模型发送三条数值指纹挑战，用内置 lmfpd-sdk 检测器对参考库中邻近模型排名，用于在服务变更后重跑对比、排查疑似模型替换。支持自定义请求头预设、实时采样计数、取消任务、查看实际响应路由，原始回复与数据版本存于本地历史并可导出 JSON。README 明确说明排名仅是调查证据，不构成模型身份证明。
+嵌入 Magpie 的模型指纹诊断插件，由 lm-detector 驱动：对所选模型发送相同的数值挑战，比较响应指纹，在参考库中排列邻近候选模型，用于调查疑似模型替换。复用 Magpie 已配置的模型、认证与网关，内置的 lmfpd-sdk 锚定 0.2.0 版本；支持批量最多 24 个模型、实时样本计数、取消任务、JSON 导出与本地历史。README 明确排名仅是调查证据而非身份证明，且远程参考数据未做版本锁定或哈希认证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 复用 Magpie 配置的模型与网关，单批最多 24 个模型、每个 3 条挑战
-- 提供 Codex CLI/Claude Code/OpenCode/Cline/Roo Code 可编辑请求头预设
-- 排名由固定版本的 lmfpd-sdk 检测器生成，支持取消与实时采样计数
-- 本地历史保留原始回复与数据版本，可导出/复制 JSON
+- 数值响应指纹比较，定位参考库中邻近模型
+- 复用 Magpie 认证与网关配置，支持 Codex CLI/OpenCode/Cline/Roo Code 头预设
+- 本地历史保留原始回复与数据版本，可导出 JSON
+- 离线测试无需下载依赖，SDK 以 vendor 方式固定版本
 
 ## 适用场景
 
-- 服务方更换通道后重跑指纹对比，排查疑似模型替换
-- 跨多个提供商对比同一批模型的数值响应指纹
-- 通过 --demo 固定数据隔离地演示检测流程
+- 怀疑服务商暗中替换了底层模型时收集证据
+- 服务变更后重复同一批挑战对比指纹变化
+- 跨多个提供商批量采样并检查实际响应路由
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Investigate suspected model substitution directly in Magpie. Compare numeric
 > L8: `lmfpd-sdk` detector ranks nearby reference-bank models. Rankings are evidence
-> L30: magpie plugin add github:KaranocaVe/magpie-fingerprint
+> L9: for investigation, not proof of model identity.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `adc0a90f64dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `24e0b1630f33` · [字段定义](../../DATASET.md)*

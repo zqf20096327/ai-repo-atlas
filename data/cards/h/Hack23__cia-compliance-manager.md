@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Hack23/cia-compliance-manager) · [官网](https://ciacompliancemanager.com/) · 组织维护
 
-**面向企业的 CIA 三性安全评估与多框架合规平台**
+**给企业安全团队做 CIA 三元组评估与多框架合规映射的平台**
 
-由 Hack23 AB 维护的 Web 评估平台与 npm 库双形态产品：以机密性/完整性/可用性（CIA）三元组为统一视角，基于 5 级成熟度模型评估安全态势，自动映射到 ISO 27001、NIST 800-53、GDPR、HIPAA、SOC 2、PCI DSS、EU CRA 七个框架的控制项；提供 CAPEX/OPEX 成本估算与 ROI 计算、STRIDE 威胁建模与攻击树、数据分级和业务影响量化。面向 CISO、合规官、IT 管理者等角色。仓库另含面向开发流程的 GitHub Copilot 自定义 agent 配置。
+以 CIA 三元组（保密性/完整性/可用性）为统一视角的安全评估与合规平台，支持将选定的安全等级自动映射到 ISO 27001、NIST 800-53、GDPR、HIPAA、SOC 2、PCI DSS、EU CRA 等框架的控制项，提供 CAPEX/OPEX 成本估算与 ROI 计算、STRIDE 威胁建模、数据分级标签和业务影响量化。同时发布为 npm 库（10 个子路径导出），供在自有 React 应用中嵌入评估与合规组件。面向 CISO、合规官、安全架构师等角色，仓库内还包含一组 GitHub Copilot 自定义 Agent 用于开发辅助。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- CIA 三元组 5 级成熟度评估，自动映射 7 个合规框架控制项
-- CAPEX/OPEX 成本明细与 ROI 计算器
-- STRIDE 威胁建模、攻击树与风险量化
-- 同时提供在线平台与 10 个子路径导出的 tree-shakeable npm 库（React 18.2+/19.x）
+- 安全等级自动映射到 7 个合规框架的控制项
+- CAPEX/OPEX 成本估算与 ROI 计算器
+- STRIDE 威胁建模与攻击树可视化
+- 可复用的 npm 库形式（10 个子路径导出）
 
 ## 适用场景
 
-- 系统化评估安全态势并生成多框架合规报告
-- 为安全投入编制预算并测算 ROI
-- 准备审计所需的证据工件与合规报告
-- 把 CIA 评估组件嵌入企业门户或 GRC 平台
+- 为企业系统选择安全等级并生成多框架合规报告
+- 为安全投资预算提供成本与 ROI 估算
+- 对数据进行分级并生成处理要求与保留策略
+- 在自有 React 门户中嵌入安全评估组件
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L67: CIA Compliance Manager is both a live assessment platform **and** a reusable npm library for building security-firs
+> L162: ## 🤖 GitHub Copilot Custom Agents
 > L164: CIA Compliance Manager includes a set of **specialized GitHub Copilot custom agents** tailored to this project's a
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `63c285c069d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `0cd9aa84749b` · [字段定义](../../DATASET.md)*

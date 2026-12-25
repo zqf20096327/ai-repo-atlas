@@ -1,10 +1,10 @@
 # olivia3395/TESS
 
-⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
+⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/olivia3395/TESS) · 组织维护
 
 **面向研究者的文本辅助时间序列预测模型（ICML 2026 论文代码）**
 
-TESS 是论文《From Text to Forecasts》的官方实现，将新闻、天气等外部事件文本转化为 4 类时间语义基元（分布偏移、波动、形态、滞后与衰减），经置信度感知门控网络过滤后作为前缀 token 输入 PatchTST 预测器。基元抽取由冻结的 Qwen3-8B 通过 OpenAI 兼容 API 完成，训练采用教师-学生蒸馏，提供脚本复现金融与通用数据集上的结果，四数据集的基元推理结果已预置于 data_cache/。
+TESS 是论文《From Text to Forecasts》的配套实现：用冻结 LLM 通过结构化提示从新闻等文本中抽取 4 类时间语义基元（分布偏移、波动、形态、滞后衰减），经置信度感知门控网络过滤后作为前缀 token 注入 PatchTST Transformer 预测器，端到端训练并提供教师-学生蒸馏流程。附四个数据集的基元推理缓存与训练脚本，模型使用 Qwen3-8B 的 OpenAI 兼容 API。面向复现论文结果的时间序列预测研究者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TESS 是论文《From Text to Forecasts》的官方实现，将新闻、天气�
 
 ## 能力要点
 
-- LLM 将文本抽取为 4 类可数值验证的时间语义基元
-- 置信度感知门控网络抑制不可靠抽取
-- 基元嵌入作为前缀 token 参与预测器每层注意力
-- 教师-学生蒸馏训练，含硬/软蒸馏两种变体
+- LLM 将文本抽取为 4 类可数值验证的时间语义基元（TSP）
+- 置信度感知门控网络基于 LLM 概率边缘抑制不可靠抽取
+- 基元嵌入作为语义前缀 token 参与预测器各注意力层
+- 提供 teacher-student 蒸馏（硬/软两种变体）训练流程
 
 ## 适用场景
 
-- 复现论文中金融与通用数据集的时间序列预测实验
-- 在事件驱动的非平稳数据上训练带文本信号的预测模型
-- 基于 Qwen3-8B API 重跑文本到基元的推理流程
+- 结合新闻/事件文本改进金融数据集的时间序列预测
+- 复现 ICML 2026 论文的实验结果
+- 在多模态时间序列基准上评估文本-数值融合方法
 
 ## 场景标签
 
-`多模态` · 领域:感知与多模态
+`金融量化` `多模态` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L40: An LLM distills text into 4 temporal primitives.
-> L63: **③ Primitives → Forecast** &nbsp;—&nbsp; Gated primitive embeddings are prepended as **semantic prefix tokens** al
-> L99: To reproduce the inference pipeline from scratch, TESS uses **Qwen3-8B** via an OpenAI-compatible API. Fill in your
+> L36: An LLM distills text into 4 temporal primitives.
+> L59: **③ Primitives → Forecast** &nbsp;—&nbsp; Gated primitive embeddings are prepended as **semantic prefix tokens** al
+> L150:  ICML 2026 Oral
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `318519cc7e03` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d983c3abca9e` · [字段定义](../../DATASET.md)*

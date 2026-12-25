@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/radekwojpl2/session-observer) · [官网](http://session-observer.ai/) · 个人维护
 
-**本地仪表盘：实时观察多个 AI 编码代理的会话与调用**
+**本地仪表盘：实时观测 Claude Code、Codex 等 AI 编码 agent 的每次会话**
 
-以 npm 包分发、npx 安装的本地 Web 仪表盘，接入 Claude Code、Codex、OpenCode、pi、omp 等编码代理，记录并展示每个会话的提示、工具调用、模型步骤、子代理、上下文占用与失败，覆盖会话对比、成本/token 统计、diff 查看等视图；数据仅存于本机 ~/.claude/session-observer，服务器仅监听 127.0.0.1。需 Node.js 18+ 与至少一个被代理；Analyze 视图与可选的模型摘要功能会把会话内容发给用户选定的模型。
+面向 AI 编码 agent 的本地实时观测仪表盘：安装后在 localhost:4777 提供网页界面，展示 Claude Code、Codex、OpenCode、pi、omp 五种 agent 的提示、工具调用、子代理、上下文占用与失败，含成本/令牌统计、会话对比、diff 查看与桌面通知；可选接本地或云端模型做会话摘要与错误解释。以 npm 包发布，零依赖，需要 Node.js 18+，数据留存本机，默认只监听 127.0.0.1，支持十种界面语言。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个仪表盘同时接入 Claude Code、Codex、OpenCode、pi、omp 五个代理
-- 逐回合展示提示、思考、工具调用、并行子代理与上下文占用
-- 按模型 API 价格估算每个会话/每天的成本与 token 用量，价格可经 prices.json 自定义
-- 本地运行：数据存于 ~/.claude/session-observer，服务器仅绑定 127.0.0.1，支持 10 种界面语言
+- 一个仪表盘同时观测 Claude Code、Codex、OpenCode、pi、omp 五种 agent
+- 逐轮查看提示、思考、工具调用与并行子代理，展示上下文占用与 diff
+- 按天/agent/模型/项目/主题统计成本与令牌用量
+- 可选模型摘要与错误解释，默认关闭；数据默认不发往外部
 
 ## 适用场景
 
-- 长时间运行代理任务时查看进度、上下文与失败点
-- 按项目/模型/天统计编码代理的成本与 token 消耗
-- 最多三个会话并排比较，对比模型表现
-- 审查会话产生的提交与未提交文件 diff
+- 同时跑多个编码 agent 时集中监控哪些会话需要我处理
+- 按天、按模型、按项目核对 agent 使用成本与令牌
+- 对比多次会话找出 agent 工作方式的改进点
+- 排查某次失败发生在哪个工具调用
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **One local dashboard for Claude Code, Codex, OpenCode, pi and omp.** Follow prompts, tool calls, model steps, subag
-> L84: - **Analyze**: an agent reviews a session and sends back a report
-> L86: - Local only: data stays in `~/.claude/session-observer`
+> L26: npx session-observer@latest install # every agent on this machine
+> L99: - **Model** (optional, off by default): a local or cloud model sums up each session, tags the kind of work, and exp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `31e2cbdda4f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e60b8d15f006` · [字段定义](../../DATASET.md)*

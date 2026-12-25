@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ayeshamumtaz1057/AI-Business-analytics-studio) · [官网](https://ai-business-analytics-studio-nevsltyu5qtzhgcrzhxzak.streamlit.app/) · 个人维护
 
-**面向业务用户：上传表格数据即得仪表盘、AI 洞察与报告**
+**给业务用户上传数据即得 AI 洞察仪表盘与报告的分析平台**
 
-基于 Streamlit 的商业数据分析平台：上传 CSV/Excel/JSON/ZIP/SQLite/SQL 数据后自动完成画像、清洗（带撤销栈）、转换，生成九项 KPI 仪表盘、14 种图表、四模型预测（回测 MAE/MAPE、95% 置信带）、异常检测（Z-score/IQR/Isolation Forest）、RFM 客户分群，并可导出 PDF/Excel/CSV/PowerPoint 报告。AI 部分默认用 Google Gemini 生成八段式洞察与自然语言查询（生成 pandas 表达式并经安全过滤执行）；无 API key 时回退到确定性离线规则引擎，全部模块仍可用。
+基于 Streamlit 构建的业务数据分析应用：上传 CSV/Excel/JSON/ZIP/SQLite/SQL 数据后，提供数据画像、清洗、转换、KPI 仪表盘、14 种图表、预测（四模型）、异常检测、RFM 客户分群与产品分析，并生成 PDF/Excel/CSV/PowerPoint 报告。AI 部分通过 Gemini 生成洞察摘要与自然语言问答（生成 pandas 表达式经沙箱执行）；无 API key 时回退到内置离线规则引擎，全部模块仍可运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 无 API key 时回退离线规则引擎，全部模块仍可用
-- 自然语言查询：Gemini 生成 pandas 表达式，经禁止模式正则 screened 后执行
-- 语义角色列映射层：按正则+dtype 打分自动识别 date/revenue 等角色，可人工覆盖
-- 仅发送聚合摘要而非原始行数据到 Gemini
+- 列名零硬编码：正则+dtype 评分自动识别列语义角色
+- Gemini 驱动洞察报告与自然语言问答，沙箱限制表达式执行范围
+- 无 API key 时确定性离线分析引擎接管全部 AI 功能
+- 面向高管报告的 PDF/Excel/PPT 多格式生成
 
 ## 适用场景
 
-- 上传销售数据快速生成 KPI 仪表盘和董事会级 PDF 报告
-- 用自然语言提问从自己的数据里查答案
-- 对客户做 RFM 分群、CLV 估算与流失风险分析
-- 无 API key 环境下离线完成整套分析
+- 上传销售数据快速生成 KPI 仪表盘与增长趋势
+- 用自然语言提问并获得基于实际数据的回答
+- 对客户做 RFM 分群、CLV 估算与流失风险识别
+- 一键产出可直接呈报的 PDF/PPT 分析报告
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5: **A mini Power BI + ChatGPT for business data — built entirely in Python.**
 > L128: |**AI**|Google Gemini|`gemini-2.0-flash` by default, with a deterministic offline fallback|
 > L219: Question ──► Gemini writes ONE pandas expression
+> L230: Without an API key, a deterministic rule engine takes over. It writes the same eight report sections
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6553a1dbae57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d5e8e130d774` · [字段定义](../../DATASET.md)*

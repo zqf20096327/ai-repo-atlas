@@ -2,15 +2,15 @@
 
 ⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
 
-**嵌入式开发的 AI Agent 工作台，内置串口/烧录/OTA 等全套工具**
+**面向嵌入式开发的 Windows AI Agent 工作台，内置全套调试工具**
 
-面向嵌入式开发的 Windows 桌面工作台（Tauri 2 + Rust），将串口/TCP/UDP/SSH 通信、固件烧录、OTA、设备文件、逻辑分析仪、示波器、ADB、VNC 等调试工具与 Agent 会话整合在同一窗口。每个工具同时可作为 Agent 的可调用工具，支持配置 OpenAI 兼容或 Anthropic 供应商、扩展自定义 skills 与 MCP。限制：仅支持 Windows x64 并依赖 WebView2，测试版未签名，模型调用会将日志片段与附件发送到所配置供应商。
+KDock 是运行于 Windows x64 的嵌入式开发工作台，以 Tauri 2 + Rust 构建：提供串口/TCP/UDP/SSH 多标签通信、逻辑分析仪、SCPI 示波器、烧录与固件升级（OpenOCD/J-Link/pyOCD 等）、ELF/BIN 运行时调用图、ADB、OCR 与可视化标注。其每个工具同时作为 Agent 工具暴露，Agent 支持接入 OpenAI 兼容或 Anthropic 提供方、本地技能（.kdock/skills）与 MCP 服务器，敏感操作经审批中心确认。安装方式为便携 ZIP 或安装包 EXE，依赖 WebView2 Runtime；当前为滚动预发布版本，构建未签名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 串口/网络 I/O、烧录、OTA、逻辑分析仪等工具集成为 Agent 可调用工具
-- 支持配置 OpenAI 兼容或 Anthropic 供应商，Vision 需兼容模型
-- Agent Talk 多房间协作：多人、多模型、外部 Agent 共同讨论与任务分配
-- 固件调用链分析（ELF/BIN）与跨日志/设置/会话的全局搜索
+- 串口/TCP/UDP/SSH 多标签连接与高精度定时发送、双模式日志对比
+- 烧录与固件升级支持 OpenOCD、J-Link、STM32CubeProgrammer、pyOCD、WCH-Link 及 ESP32/STM32 ROM bootloader
+- Agent + Skills + MCP Studio：接入 OpenAI 兼容/Anthropic 提供方，敏感操作有审批中心
+- 内置逻辑分析仪（sigrok-cli + DSView 解码器）、OCR、可视化标注与本地多 Agent 讨论室
 
 ## 适用场景
 
-- 在调试嵌入式板卡时让 Agent 辅助对比串口启动日志、定位初始化回归
-- 通过 UART 抓取并解码波形，配合逻辑分析仪检查 I²C/SPI 重试
-- 管理固件烧录、OTA 与设备文件的日常开发流程
-- 多个 Agent 房间围绕同一项目根目录协作并跟踪并行任务
+- 通过 UART 捕获并对比两次启动日志定位性能回退
+- 一站式完成串口调试、烧录、OTA 与固件调用链分析
+- 让 Agent 调用工具读取图像标注、解析 PDF/Office 文档辅助调试
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L16: A board now takes **267 ms** to boot instead of **184 ms**. Capture both runs over UART, search for the first retry
-> L44: - **Connect and capture.** Work with serial ports, TCP, UDP, SSH and file transfers. Inspect USB and network traffi
-> L46: - **Work with an Agent.** Configure an OpenAI-compatible or Anthropic provider under **Settings → Model & provider*
+> L5: **A Windows workbench for embedded development**
+> L39: - **Flashing & firmware upgrade**: External probes (OpenOCD, J-Link, STM32CubeProgrammer, pyOCD, WCH-Link, AURIX), 
+> L43: - **AI Agent + Skills & MCP Studio**: Connect OpenAI-compatible or Anthropic providers under **Settings → Model & p
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f6a792560f64` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0e272428d394` · [字段定义](../../DATASET.md)*

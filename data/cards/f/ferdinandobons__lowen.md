@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ferdinandobons/lowen) · [官网](https://ferdinandobons.github.io/lowen/) · 个人维护
 
-**让小内存 Apple Silicon Mac 本地运行大模型的推理引擎**
+**在 8 GB 内存的 Apple Silicon Mac 上本地运行大模型**
 
-面向 RAM 有限的 Apple Silicon Mac 的本地 LLM 推理工具：不将模型整体载入内存，而是用 MLX 与自研 Metal 内核把 MoE 专家权重按需从 SSD 流式读取，常用专家保留在 RAM 缓存中，直接在发布的量化权重上计算、不二次量化。提供 Mac 应用（dmg）、CLI 与本地 API 服务器三种使用方式，内置聊天、网页搜索与文件工具。安装模型需约 40 GB 空闲磁盘；README 标注项目为实验性，测试仅覆盖一台 8 GB M2 MacBook Air。
+面向内存有限的 Apple Silicon Mac 的本地推理引擎：将 Qwen4-35B 的专家权重保留在 SSD 上，常用专家驻留 RAM 缓存，通过自定义 Metal 内核直接在发布权重上计算，不经再量化。提供 Mac 应用（dmg 安装包）与 CLI/本地 API 服务器三种使用方式，支持接入 OpenCode、Claude Code 等编码代理客户端。README 标注项目为实验性，解码速度在 8 GB M2 上实测约 5.3 tokens/s，MMLU 与 llama.cpp 存在小幅精度差。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 从 SSD 流式读取 MoE 专家权重，8 GB 内存的 M2 Air 上运行 35B 级模型
-- 自研 Metal 内核直接计算发布的量化权重，不做二次量化
-- 提供 Mac 应用、CLI 与本地 API 服务器三种接口，可接入 OpenCode、Claude Code、Codex CLI 等客户端
-- 低缓存下输出与全量读取结果逐位一致（MMLU 1,000 题验证）
+- 从 SSD 流式读取专家权重，在 8 GB Mac 上运行 36.81 GB 的 Qwen4-35B GSQ 文件
+- 提供 OpenAI 与 Anthropic 兼容的本地 API 服务器，可接入编码代理客户端
+- 提供 dmg 签名公证的 Mac 应用、独立 CLI 与 API 服务器三种使用方式
+- 启动时按当前可用内存自动调整专家缓存与上下文长度
 
 ## 适用场景
 
-- 在 8–16 GB 内存的老款 Mac 上本地运行大模型
-- 为在本机后台运行的编程 agent 提供本地推理后端
-- 需要文档不出本机的私有文档问答
-- 离线环境下使用聊天与文件工具
+- 在低内存 Mac 上本地运行大模型进行对话
+- 为本地编码代理提供本地推理后端
+- 离线环境下使用 --offline 模式聊天
 
 ## 场景标签
 
-`推理引擎` `文档问答` · 领域:知识与检索
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L3:  Run large language models on Macs with limited RAM.
 > L43: |**Agents and apps**|Start the local API server and connect OpenCode, Claude Code, Codex CLI or another compatible 
+> L151: Lowen combines four techniques to run the published Qwen4 weights on an 8 GB Mac.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `b70f4be83c32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7840fe66fdcc` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/beskvladimir-create/pii-roundtrip) · [官网](https://pii-roundtrip.besk.tech) · 个人维护
 
-**本地可逆匿名化俄/英文文档，供外部 LLM 使用**
+**本地方案：发送文档给外部 LLM 前匿名化 PII，答后还原真实值**
 
-在本地对俄语与英式英语文档做可逆 PII 匿名化：检测个人数据并替换为一致占位符（如 [PERSON_1]），映射存入 AES-256-GCM 加密 vault，模型回答返回后在本地还原真实值；支持整文档一致性（含俄语格变化）与会话延续。提供 macOS/Windows 离线桌面安装包（内置模型）与命令行、Python 库接口。另含一份可复现基准，对比 pii-guard、Presidio、GLiNER Guard Omni 等既有工具在泄漏率、召回与还原率上的表现。俄语人名占位符还原未达 99% 阈值（README 自述 94.6%）。
+提供可逆的本地 PII 匿名化：将俄文与英文（UK/US 格式）文档中的人名、证件号、地址、电话、IBAN 等替换为一致性占位符，映射存于加密本地 vault，LLM 返回后在本地还原原值。附带一个开源、可复现的既有 PII 工具基准，含 held-out 测试集与预注册规则。以 PyPI 包和 macOS/Windows 桌面应用提供，桌面应用内置模型、首次启动后可离线运行；README 同时披露俄文人名还原率未达其 99% 阈值的限制。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 检测→占位符替换→加密 vault→本地还原的完整往返流程
-- 整文档与会话级占位符一致性，含俄语变格与大小写处理
-- 桌面应用内置模型，首次启动即离线运行
-- 附带可复现基准：对比 6 个既有 PII 工具的泄漏与还原指标
+- anonymize/deanonymize 双向 API，占位符一致性映射与加密本地 vault
+- 支持俄文与英文（UK/US 格式），首次下载模型后离线运行
+- 内置 GLiNER 的安装变体（pii-roundtrip[gliner]）
+- 附带对 Presidio、GLiNER Guard Omni、pii-guard 等工具的可复现基准
 
 ## 适用场景
 
-- 把含个人数据的合同/病历/HR 文件发给外部 LLM 前做匿名化
-- 多轮对话中持续对同一批人物与编号保持占位符一致
-- 复现或扩展 PII 匿名化工具的独立基准评测
-- 命令行批量处理俄语/英语文本的匿名化与还原
+- 把含个人数据的合同/信函/HR 文件发给 ChatGPT 等 LLM 时避免泄露
+- 在 152-FZ/GDPR 场景下本地方案化处理敏感文档
+- 评估与对比现有 PII 匿名化工具的泄漏率
 
 ## 场景标签
 
-`模型评测` `文档解析` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7: pii-roundtrip replaces personal data in a document with consistent placeholders such as `[PERSON_1]` or `[NHS_1]`, k
-> L75: For people who do not use the command line: drop in a Word file, a PDF or text, send the cleaned version to any AI 
-> L135: - **Detection.** pii-guard (rules with checksums and ruBERT) for Russian, GLiNER Guard Omni for both languages, pl
+> L3: **Send documents to ChatGPT, Gemini or any other LLM without the names, ID numbers and addresses in them, and get th
+> L54: pii-roundtrip replaces personal data in a document with consistent placeholders such as `[PERSON_1]` or `[NHS_1]`, 
+> L22: clean, session = anonymize(text, "en-GB")   # names, NI, NHS, IBAN, email, phone, address -> [PERSON_2], [NHS_1] ..
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `e45e25026024` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bb8d18f7a392` · [字段定义](../../DATASET.md)*

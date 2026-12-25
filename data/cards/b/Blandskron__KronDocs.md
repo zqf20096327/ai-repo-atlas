@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Blandskron/KronDocs) · [官网](https://blandskron.github.io/KronDocs/) · 组织维护
 
-**基于生成式 AI 的开源文档智能管理平台**
+**面向团队的开源 RAG 文档管理与问答平台**
 
-开源文档管理与智能平台，支持上传 PDF/DOCX/TXT/MD 等（含 OCR），本地 CPU 计算 E5 嵌入，PostgreSQL 16 + pgvector 存储，混合检索（pgvector HNSW + FTS，RRF 融合），带来源引用的文档问答、Google Drive OAuth 导入、PDF 导出、多租户 RBAC 与审计日志。可选用 Groq 云端或本地 Ollama（CPU 模型目录）作为生成后端，另有 Knowledge Studio、多步 Agent 与 Deno 沙箱 Code Mode 等可选模块。Docker Compose 一键部署。
+开源文档智能与文档管理平台：上传并整理 PDF/DOCX/TXT/MD/OCR 等文档，本地 CPU 计算 E5 嵌入，PostgreSQL 16 + pgvector 存储向量，检索采用 pgvector 与全文检索的 RRF 混合融合，聊天回答附带可点击的来源引用，并可导出 PDF。支持 Groq 云端与 Ollama 本地两种 LLM 接入（界面内切换，无需改代码），附带 Google Drive 导入、多租户 RBAC、审计日志与 docker compose 一键部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- RAG 混合检索（pgvector HNSW + FTS + RRF）与 [Fuente N] 引用定位
-- 本地 CPU E5 嵌入与 Ollama 本地模型选项，无需商业 API key 即可运行
-- 多步 Agent 与 Code Mode，Deno --deny-all 沙箱及人工审批
-- 多租户管理、15 项细粒度权限与不可变安全审计日志
+- 混合检索：pgvector HNSW + FTS，经 Reciprocal Rank Fusion 融合，回答带 [Fuente N] 来源引用
+- Groq 云端与 Ollama 本地双通道，界面内切换，本地模式无需商业 API key
+- 本地 CPU 计算 multilingual-e5-small（384 维）嵌入，无 GPU 要求
+- 多租户 RBAC、15 项细粒度权限与不可变审计日志
 
 ## 适用场景
 
-- 组织内部文档库并按内容提问、核对来源
-- 通过 Google Drive 导入 Obsidian/Logseq 等知识库
-- 本地运行模型、文档不出内网的使用场景
-- 多公司/多部门文档分发、审阅与签名记录
+- 搭建私有知识库并对文档提问，核验答案的页码/章节出处
+- 在不把文档发给第三方的前提下用本地模型做生成式问答
+- 导入 Google Drive 或 Obsidian/Logseq 集合并按内容检索
+- 企业内按部门/角色分配文档并追踪访问审计
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: Plataforma de código abierto para inteligencia y gestión documental, desarrollada por **BLANDSKRON** (anteriormente 
 > L31: |`01:01 – 01:22`|**4. Chat documental RAG híbrido con citas**|`/`|Fusión `pgvector` HNSW + FTS con Reciprocal Rank 
+> L91: - **Modo básico (embeddings locales CPU + Groq opcional):** 4 GB de RAM libre y ~3 GB de disco (la primera compilac
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3ad615ff86a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d321c888bcba` · [字段定义](../../DATASET.md)*

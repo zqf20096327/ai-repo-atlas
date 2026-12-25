@@ -2,16 +2,16 @@
 
 ⭐ 18 · Rust · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/newdee/git-commit-helper) · [官网](https://crates.io/crates/git-commit-helper) · 个人维护
 
-**用 LLM 分析 Git 变更并生成 commit 信息的命令行工具**
+**CLI 工具：用 LLM 为 Git 暂存区自动生成提交信息**
 
-Rust 编写的 CLI 工具，读取 Git 暂存区的 diff，调用大语言模型生成 commit 信息并提交，面向不愿手写提交信息的开发者。支持 OpenAI、Anthropic、Ollama 三种提供方（一次仅配置一个），未指定模型时按提供方选取默认模型。大于 --chunk-size（默认 200000 字节）的 diff 会按文件边界切分、并发摘要后再生成提交信息，也可调大参数让整个 diff 单次请求处理。可在 lazygit 中调用，通过 cargo install 或 release 包安装。
+命令行工具，读取 Git 暂存区的 diff 并调用大语言模型生成提交信息，支持在 lazygit 中配合使用。支持 OpenAI、Anthropic、Ollama 三种模型提供方，通过环境变量配置 API key 与端址，未指定 --model 时按提供方选择默认模型。大 diff 按文件边界切分为多块，并发分别摘要后再生成提交信息，块大小可通过 --chunk-size 调整。安装方式为下载 release 包或 cargo install。许可证为 MITNC-1.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,20 +20,20 @@ Rust 编写的 CLI 工具，读取 Git 暂存区的 diff，调用大语言模型
 
 ## 能力要点
 
-- 分析暂存 diff 生成 commit 信息并提交
-- 支持 OpenAI / Anthropic / Ollama 三种 LLM 提供方
-- 大 diff 按文件边界切分并发摘要，可调 chunk-size 适配长上下文模型
-- 可在 lazygit 中使用
+- 支持 OpenAI/Anthropic/Ollama 三种提供方，逐次配置一个
+- 大 diff 按 --chunk-size 切块并发摘要后生成提交信息
+- 可在 lazygit 内直接调用生成提交
+- cargo install 一条命令安装，或使用 release 包
 
 ## 适用场景
 
-- git add 后让 AI 生成并提交 commit 信息
-- 在 lazygit 工作流中快速完成提交
-- 大体积变更拆分摘要后生成提交信息
+- 写不出合适的 commit message 时自动生成
+- 在 lazygit 工作流中快速提交
+- 处理超出单次上下文的大体积暂存 diff
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e90c97fd4be3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fad6516d5a0e` · [字段定义](../../DATASET.md)*

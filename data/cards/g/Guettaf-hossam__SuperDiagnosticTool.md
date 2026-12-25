@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Guettaf-hossam/SuperDiagnosticTool) · [官网](https://github.com/Guettaf-hossam/SuperDiagnosticTool/releases) · 个人维护
 
-**Windows 系统诊断工具：Gemini 分析遥测并生成 PowerShell 修复脚本**
+**AI 辅助的 Windows 诊断与安全修复工具**
 
-面向 Windows 10/11 的桌面诊断与修复工具：本地采集 CPU、内存、网络、安全、磁盘等系统遥测，将遥测快照发送到 Google Gemini API 分析，生成 PowerShell 修复脚本。脚本需通过四层验证（知识库匹配、干跑模拟、脚本校验、关键路径拦截）并经用户批准后在主机直接执行（非 VM/容器隔离）；执行前自动创建系统还原点并生成回滚脚本。提供免 Python 的独立 exe 与源码运行两种方式，需管理员权限与 Gemini API key，GPL v3.0 许可。
+面向 Windows 用户与系统管理员的诊断工具：用原生 Python（psutil、winreg、socket）加至多一次批量的 PowerShell 5.1 调用采集系统遥测，运行 6 条确定性本地规则诊断磁盘、内存、CPU、DNS、事件日志、待重启等问题；可选将脱敏遥测发送给 Google Gemini 获取结构化 JSON 分析。自动修复限制在预先审计的 8 个操作注册表内，LLM 不能生成任意 PowerShell 脚本；支持 --offline 完全离线模式。提供 Windows 安装包，开发者可从源码运行，需管理员权限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Gemini API 分析系统遥测并生成 PowerShell 修复脚本
-- 四层脚本验证管线与关键路径拦截（HKLM/HKCU、System32）
-- 自动系统还原点、前后快照与回滚脚本生成
-- 支持 1-128+ 核 CPU 的硬件适配与降级处理，生成 HTML 诊断报告
+- 6 条确定性离线规则可在无 API key、无网络下完成诊断
+- 8 个预审计操作注册表，Gemini 不能生成或执行任意脚本
+- 高危操作前验证或创建系统还原点，全部操作记录轮转审计日志
+- HTML 报告转义所有动态字符串并本地清除密钥
 
 ## 适用场景
 
-- 描述系统问题后让 AI 生成并执行修复脚本
-- 对 Windows 做快速/深度/完整三档系统体检并出 HTML 报告
-- 排查性能异常、可疑进程与潜在恶意软件迹象
+- 排查 Windows 卡顿、磁盘空间不足、DNS 失败等常见问题
+- 无网络环境下离线运行系统诊断
+- 需要带审计日志与还原点保护的自动化修复
+- 生成含安全转义的系统诊断 HTML 报告
 
 ## 场景标签
 
@@ -37,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L11: SuperDiagnosticTool collects real-time hardware telemetry, sends it to the Google Gemini API for analysis, and gene
-> L28: - **Google Gemini Integration:** AI-powered system analysis and diagnostics via the Gemini API
-> L211: - To generate AI recommendations, a telemetry snapshot (CPU load, memory, process names, event log entries, networ
+> L11: SuperDiagnosticTool collects Windows system telemetry using native Python (`psutil`, `winreg`, `socket`) plus at mo
+> L24: - **Offline Mode (`--offline`):** Run complete diagnostics with no API key or internet connection. Also supports in
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `3ac9e5a07917` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `8d61b79162bd` · [字段定义](../../DATASET.md)*

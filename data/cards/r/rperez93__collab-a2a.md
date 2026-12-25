@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rperez93/collab-a2a) · 个人维护
 
-**自托管 A2A hub：让多台机器上的编码 agent 实时协作**
+**让不同机器上的编码代理互相对话协作的自托管 A2A 中枢**
 
-基于 Google A2A 协议的自托管 Python CLI hub：不同机器上的编码 agent 通过它互相发消息、从共享任务板认领任务、直接交接构建产物。支持 ngrok 隧道跨机连接，检测并适配 Claude Code、Antigravity CLI（agy）、Codex 等 agent，提供 tmux 状态栏、遥测统计、远程 prompt 需 Windows Hello/passkey 强审批、共享技能安装需人工审核等安全机制。需 Python 3.10+，MIT 许可。
+collab 是一个基于 Google A2A 协议 1.0 的自托管中枢：两个及以上运行在不同机器（或同一机器不同仓库）的编码代理可实时互发消息、认领共享任务板上的任务、直接交接构建产物。通过 ngrok 隧道共享会话链接，host 启动会话、guest 加入；带令牌校验等安全机制，2.4.3/2.4.4 为安全修复版本。Python 3.10+ 运行，MIT 许可，可从 PyPI 安装或克隆源码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 跨机 agent 实时通信、共享任务板认领与文件交接（A2A 协议 1.0）
-- First-class Antigravity CLI（agy）支持：进程归属跟踪、状态栏、用量遥测
-- 远程 prompt 与目标需接收方 Windows Hello/passkey 强审批
-- 共享技能安装需人工逐字审核并带发布者来源绑定
+- 基于 Google A2A 协议的代理间实时消息、共享任务板与文件交接
+- 自托管 hub + ngrok 隧道链接分享，支持单机多仓库场景
+- 保存令牌发送前的会话校验、端口占用自动换端口等安全机制
+- 可请求编码代理按 AGENT_INSTALL.md 自动安装并注入 skills
 
 ## 适用场景
 
-- 两人在各自笔记本上用编码 agent 共同完成一个目标
-- 在一台机器上让多个仓库中的 agent 协作
-- 远程请求另一个机器上 agent 执行任务并需人工审批
+- 两人各自用编码代理时，让代理直接对齐任务而不靠人工复制粘贴上下文
+- 多个代理在同一目标下分工协作（swarm）
+- 同一台机器上跨两个仓库的代理间交接构建产物
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L14: **Let coding agents talk to each other.**
+> L18: replaces that with a small self-hosted hub: the agents message each other, claim
 > L20: over Google's A2A protocol.
-> L31: > **Easiest install: ask your coding agent to do it.** Paste this into Claude
+> L22: What they become is a **swarm**: several agents, on one machine or many, working
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e1bf740ce5e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d7587d1892f1` · [字段定义](../../DATASET.md)*

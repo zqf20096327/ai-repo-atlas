@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Helixar-AI/HDP) · [官网](https://helixar.ai/about/labs/hdp/) · 组织维护
 
-**AI 代理人类委托的密码学审计协议与 SDK**
+**为 agentic AI 系统提供人类委托的密码学审计链协议**
 
-HDP 是一个开放协议，对 agentic AI 中人类向代理、代理向代理的委托链生成 Ed25519 签名、RFC 8785 规范化的防篡改令牌，验证完全离线且仅依赖签发者公钥。以 TypeScript/Python 多包形式提供，覆盖 CrewAI、Grok/xAI、AutoGen、LangChain、LlamaIndex、MCP 及机器人（Physical AI）等框架的中间件。边界明确：不是授权协议，仅记录与核验完整性；规范以 IETF 个人 Internet-Draft 形式提交。
+HDP 是一个开放协议与 SDK 集合：当人把任务委托给 AI agent、agent 再逐级转委时，对委托上下文与 agent 活动进行签名、编码与离线验证，形成防篡改的托管链记录。核心 SDK 提供 issue/extend/verify 令牌能力，并为 MCP、CrewAI、Grok/xAI、AutoGen、LangChain、LlamaIndex、Microsoft agent-framework 提供中间件包；另含面向机器人执行的 HDP-P 守护模块。协议已提交 IETF Internet-Draft。README 明确边界：它不是授权或访问凭证协议，验证仅证明记录完整，授权决策需由各服务自身的访问控制系统做出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ HDP 是一个开放协议，对 agentic AI 中人类向代理、代理向代理�
 
 ## 能力要点
 
-- Ed25519 签名 + RFC 8785 规范化的委托链令牌，离线验证
-- 12 个 SDK 包覆盖 CrewAI/Grok/AutoGen/LangChain/LlamaIndex/MCP/机器人
-- HDP-P 面向机器人：执行前核验 EDT、不可逆性上限与力/速度限制
-- IETF Internet-Draft 规范化（draft -03，record-only 语义）
+- Ed25519 签名的委托链令牌，离线验证、无网络调用
+- 为 MCP/CrewAI/Grok/AutoGen/LangChain/LlamaIndex/agent-framework 提供中间件包
+- 物理 AI 模块：执行前校验 EDT 签名并拦截超限动作
+- 协议规范以 IETF Internet-Draft 形式发布
 
 ## 适用场景
 
-- 为多代理系统的委托与活动建立可审计的防篡改记录
-- MCP 服务或代理框架中附加委托来源追踪
-- 机器人动作执行前做签名与安全边界检查
+- 为多级 agent 委托链保留可审计的签名记录
+- 给 MCP 服务器附加委托来源审计中间件
+- 机器人动作执行前校验委托与安全边界
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ HDP 是一个开放协议，对 agentic AI 中人类向代理、代理向代理�
 
 > L36: HDP (Human Delegation Provenance) is an open protocol that captures, structures, cryptographically signs, and verif
 > L40: **Who it is for:** developers building AI agents with Grok/xAI, CrewAI, MCP servers, or any OpenAI-compatible API w
-> L52: |Package|Registry|Language|Framework|Description|
+> L54: |`@helixar_ai/hdp`|npm|TypeScript|Any|Core SDK: issue, extend, verify HDP tokens|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `aef7abf41abb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `12b73057d77d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Xmax-AI/FaceNow
 
-⭐ 25 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护
+⭐ 25 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Xmax-AI/FaceNow) · [官网](https://xmaxai.com/facenow/guide) · 组织维护 · 中文 README
 
-**把 Xmax AI 虚拟形象实时推流到视频会议与直播的桌面虚拟摄像头**
+**把 AI 头像实时推送到视频会议与直播的桌面虚拟摄像头**
 
-FaceNow 是一款桌面应用：通过 XmaxSDK 从摄像头画面实时生成 AI 形象视频，再借助虚拟摄像头与虚拟麦克风将音视频同步输出给第三方应用。用户用一张参考图加文字提示即可实时变换形象，需登录 Xmax API key 使用。支持 macOS 13+ 与 Windows 11，采用 MIT 许可开源，README 附伦理使用条款，禁止未经同意生成他人形象及欺诈类用途。
+FaceNow 是一款桌面应用，通过虚拟摄像头将 Xmax AI 生成的实时头像视频流送入视频通话与直播；工作流程为：用 XmaxSDK 从摄像头画面实时生成视频，经虚拟摄像头输出给其他应用，并以虚拟麦克风保持音画同步。用户提供参考图与文本提示即可替换形象。支持 macOS 13+/Windows 11，需登录 Xmax API key，README 未提供安装包下载或源码编译说明，仅给出 setup guide 入口。附道德使用声明，禁止未经同意生成他人肖像及欺骗性内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ FaceNow 是一款桌面应用：通过 XmaxSDK 从摄像头画面实时生成 AI
 
 ## 能力要点
 
-- 实时生成 AI 形象视频并通过虚拟摄像头输出
-- 虚拟麦克风保持音视频同步
-- 参考图 + 文字提示定制形象
-- MIT 许可开源，可扩展自定义用途
+- 摄像头画面经 XmaxSDK 实时生成头像视频，经虚拟摄像头输出
+- 虚拟麦克风保持音画同步
+- 兼容支持虚拟摄像头接口的第三方应用（Zoom、Teams、微信等）
+- 以参考图与文本提示定制形象
 
 ## 适用场景
 
-- 在 Zoom/腾讯会议等视频通话中以 AI 形象出镜
-- 直播中实时变换虚拟形象
-- 基于开源代码构建自己的虚拟形象应用场景
+- 视频会议中以虚拟形象出镜
+- 直播中使用 AI 头像替代真人画面
+- 基于开源代码扩展自定义用途
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ FaceNow 是一款桌面应用：通过 XmaxSDK 从摄像头画面实时生成 AI
 ## 证据(README 行号)
 
 > L7: Introducing FaceNow, a desktop app that streams Xmax AI avatars into your video calls and live streams via a virtual
-> L11: - Use XmaxSDK to generate video from your camera feed in real time.
-> L44: - **Xmax API Key**. Get your key by signing in to the Xmax API Platform.
+> L13: - Use XmaxSDK to generate video from your camera feed in real time.
+> L37: 2. Sign in with your Xmax API key.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `7e109157c95c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `184400400be3` · [字段定义](../../DATASET.md)*

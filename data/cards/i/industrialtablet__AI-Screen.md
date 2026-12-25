@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · 推送 2026-12-21 · [GitHub](https://github.com/industrialtablet/AI-Screen) · [官网](http://www.we-signage.com) · 组织维护 · 中文 README
 
-**数字标牌与交互显示硬件厂商（HYY）的产品展示仓库**
+**HYY 数字标牌/触控显示硬件产品目录页**
 
-HYY（industrialtablet）的硬件产品目录页：涵盖六大产品线——桌面触摸一体机、树莓派显示屏、商用标牌（壁挂/落地/特种）、医疗显示、会议室显示（RGB 指示灯、NFC/RFID）以及 AI 盒子与迷你主机（RK3566/RK3568/RK3588 等芯片，Android/Windows/Linux）。面向学校、酒店、餐饮、零售、银行等安装集成场景，提供开机 Logo 定制、MDM 设备管理、远程控制等指南与 API 文档（部分为中文 PDF），并提供 GMS/CE 等认证确认与定制项目服务。
+HYY 品牌的显示与交互硬件产品页：覆盖桌面触控屏、树莓派配套屏、商业标牌、医疗屏、会议室屏以及 AI 盒子与 Mini PC 六个产品系列，支持 Android、Windows 与 Linux 平台，Rockchip 方案包括 RK3566/RK3568/RK3588。页面提供产品演示视频、开机 Logo 替换指南、MDM 设备管理、远程控制指南与 Android 框架 API 库等集成资源，并附团队与联系方式。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@ HYY（industrialtablet）的硬件产品目录页：涵盖六大产品线——�
 
 ## 能力要点
 
-- 六大产品线覆盖触摸显示、商用标牌与 AI 盒子/迷你主机
-- 支持 Android/Windows/Linux，Rockchip 芯片含 RK3566/RK3568/RK3588
-- 提供设备管理（MDM）、远程控制与 Android 框架 API 等开发者资源
+- 六个产品家族：桌面触控、树莓派屏、商业标牌、医疗、会议室、AI 盒子/Mini PC
+- 支持 Android/Windows/Linux，Rockchip RK3566/RK3568/RK3588 方案
+- 提供设备管理（MDM）、远程控制、API 库等开发者资源
+- 会议室标牌提供集成 API 文档
 
 ## 适用场景
 
-- 为零售、酒店、医疗等场所选型数字标牌与触摸显示硬件
-- 会议室预约显示与门牌集成项目选硬件
-- 基于 RK 芯片的边缘计算/标牌盒子集成开发
+- 为门店、银行、医院等场所选型数字标牌硬件
+- 会议室预订显示与触控集成
+- 基于 Rockchip 方案做边缘计算盒子集成
 
 ## 场景标签
 
- · 领域:数字标牌/商用显示硬件
+ · 领域:硬件/数字标牌与交互显示
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `d346127072c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `0eedfc155e59` · [字段定义](../../DATASET.md)*

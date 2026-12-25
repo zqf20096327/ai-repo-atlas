@@ -2,9 +2,9 @@
 
 ⭐ 25 · HCL · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/terraform) · 组织维护
 
-**给企业客户在自有云上部署 LangSmith 的 Terraform 模块集**
+**在 AWS/Azure/GCP/OpenShift 部署 LangSmith 自托管的 Terraform 模块**
 
-langchain-ai 官方维护的 Terraform 模块仓库，用于将 LangSmith Self-Hosted（LangChain 的可观测性、评测与提示工程平台）部署到 AWS/Azure/GCP/OpenShift。模块打包网络、集群、数据库、缓存、对象存储、密钥与 DNS 等云基础，并以 Helm chart 完成应用部署，采用两阶段流程：infra/ 供给云资源，随后执行 Helm 部署脚本。提供按云区分的密钥处理、规模配置档、负载测算工具与企业功能开关。注意：自托管模块处于活跃开发期，不接受 GitHub issue 与外部贡献，OpenShift 为 Preview。
+langchain-ai 官方仓库，将 LangSmith（LangChain 的可观测性、评估与 prompt 工程平台）自托管部署打包为可复用 Terraform 模块：覆盖网络、集群、数据库、缓存、对象存储、密钥、DNS 等云基础，并通过 Helm chart 安装应用。面向在企业自有云账户运行 LangSmith 的企业客户。提供两段式部署（infra/ 配云基础，Helm 脚本装应用）、各云的密钥流转、规模配置与负载压测工具。注意：自托管模块处于活跃开发期，不保证稳定性，不接受外部 issue/贡献，需通过客户支持渠道反馈。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ langchain-ai 官方维护的 Terraform 模块仓库，用于将 LangSmith Self-H
 
 ## 能力要点
 
-- 覆盖 AWS(AKS/EKS/GKE)、Azure、GCP、OpenShift 四类目标，含 BYOC IAM/VPC 模块
-- 两阶段部署：infra/ 供给云基础，Helm 脚本安装 LangSmith chart
-- 按云区分的密钥流转（SSM/Key Vault/Secret Manager → Kubernetes Secret）
-- utils/langsmith-sizing 与 langsmith-load-test 依据负载生成并验证规模方案
+- AWS/Azure/GCP 为 GA，OpenShift 为 Preview，另有 kubeadm/k3s 参考示例
+- 两段式部署：Terraform 配置云基础 + Helm 安装 LangSmith chart
+- 各云密钥流转（SSM/Key Vault/Secret Manager → Kubernetes Secrets）
+- 支持 LangGraph Platform、Fleet、Insights、Polly 等企业功能开关
 
 ## 适用场景
 
-- 在企业自有 AWS/Azure/GCP 账户中架设生产级 LangSmith
-- 在 OpenShift 集群上试用自托管部署（Preview）
-- 用 Lite 模块在单机上跑多租户追踪环境
-- 按预估负载生成容量规划与部署参数
+- 在企业自有 AWS/Azure/GCP 账户中自托管 LangSmith 生产环境
+- 用 langsmith-sizing/load-test 根据负载生成部署规格并验证
+- 用 BYOC 模块搭建客户侧 IAM 与 VPC
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c5bdb4dce30a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2068533991f` · [字段定义](../../DATASET.md)*

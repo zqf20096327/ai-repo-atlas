@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lwlee2608/tokentop) · 个人维护
 
-**终端仪表盘：实时监控 Claude Code/Codex/OpenRouter 的 API 用量**
+**面向开发者的终端仪表盘：实时监控各家 LLM API 用量**
 
-用 Go 编写的 TUI（bubbletea）仪表盘，实时读取 Claude Code、OpenAI Codex、OpenRouter、VelociRouter 四类 AI 编码服务的 API 用量数据。凭据自动从 Claude Code 的 macOS Keychain 或 ~/.claude/.credentials.json、Codex 的 ~/.codex/auth.json 检测，OpenRouter/VelociRouter 通过环境变量 API key 接入（活动与余额明细需 management key）。提供 curl 安装脚本、Homebrew 与源码编译三种安装方式。
+Go 编写的终端仪表盘，实时监控 Claude Code、OpenAI Codex、OpenRouter 等服务的 API 用量。核心机制是带时间窗的限额进度条，将已用配额与窗口内已流逝时间对比（pace 判定），提示配额能否撑到重置点，可按 provider 关闭。凭据自动从 Claude Code 会话、Codex auth 文件或 OPENROUTER_API_KEY 环境变量读取；通过安装脚本、Homebrew 或源码构建分发到单二进制。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 实时监控 Claude Code / Codex / OpenRouter / VelociRouter 四个服务的 API 用量
-- 自动检测 Claude Code 与 Codex 的本地凭据文件
-- 支持 Homebrew、curl 脚本、源码 make install 三种安装途径
+- 终端内实时监控多 provider 的 API 用量
+- pace 机制对比用量与时间流逝，预测限额是否撑到重置
+- 自动从本地凭据文件/macOS Keychain 检测 Claude 与 Codex 凭据
+- 安装脚本/Homebrew/源码三种安装途径，产出单二进制
 
 ## 适用场景
 
-- 跟踪多个 AI 编码助手的 token 消耗与余额
-- 在终端查看 Claude Code / Codex 会话用量
-- 配置 API key 后监控 OpenRouter 账户活动与额度
+- 重度使用 Claude Code / Codex 时盯紧限额窗口
+- 统一查看 OpenRouter 用量与信用余额
+- 判断配额消耗节奏是否会提前触顶
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+ · 领域:LLM 基础设施/用量监控
 
 ## 证据(README 行号)
 
-> L9: A terminal dashboard for monitoring your API usage in real time. Supports Claude Code, OpenAI Codex, OpenRouter, and
-> L37: - **Claude**: An active Claude Code session — credentials are picked up automatically from the macOS Keychain (`Cla
+> L9: A terminal dashboard for monitoring your API usage in real time. Supports Claude Code, OpenAI Codex, and OpenRouter.
+> L56: - Providers — how Codex, OpenRouter, and Claude credentials are detected
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `e2db51f70b02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `489c44631ae0` · [字段定义](../../DATASET.md)*

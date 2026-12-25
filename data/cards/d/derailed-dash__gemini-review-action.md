@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/derailed-dash/gemini-review-action) · [官网](https://github.com/derailed-dash/gemini-review-action) · 个人维护
 
-**给 GitHub 仓库提供 Gemini 驱动的 PR 审查与 Issue 自动分类**
+**以 GitHub Action 运行的 Gemini PR 审查与 Issue 自动分诊工具**
 
-以 GitHub Action 形式安装的自动化工具：扫描 PR diff，结合代码库上下文（小仓库全量载入，大仓库按文件树稀疏加载）调用 Google Gemini 生成逐行代码审查意见，输出结构化 JSON 并以 GitHub suggestion 块形式发布；同时按文本描述与截图对 Issue 打标签分类。支持 Gemini API Key 或 Google Cloud WIF 认证、TOML 自定义提示词、上下文缓存计费优化，并声明可作为已弃用的 run-gemini-cli 的直接替代。MIT 许可，以 composite action 运行。
+一个可安装为 GitHub Action 的自动化工具，使用 Google Gemini 模型对 Pull Request 执行逐行代码审查，并对新增 Issue 动态打标签与分诊。工作流包括扫描 PR diff、按代码库规模选择全量或稀疏上下文注入、利用 Gemini 上下文缓存与多轮复用降低成本、通过结构化 JSON 输出生成审查意见，并以 GitHub suggestion 块形式提交可一键应用的修改建议。支持 Gemini API Key 或 Vertex AI WIF 认证，可通过 TOML 配置自定义提示词与角色风格。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- PR 逐行 AI 审查与 Issue 自动打标分类
-- 混合代码库上下文：按仓库大小切换全量/稀疏模式
-- 结构化输出（Pydantic 校验）与原生 ```suggestion 交互建议
-- 支持 Vertex AI 上下文缓存与费用遥测报告
+- AI 逐行 PR 审查与基于文本、评论及截图的 Issue 自动分诊
+- 混合代码库上下文：小库全量加载、大库按文件树与关键文件稀疏注入
+- Gemini 上下文缓存与跨 PR 缓存复用机制降低 token 成本
+- 支持 MCP 查询 Google 开发者文档与 .agents/skills 按需加载项目规范
 
 ## 适用场景
 
 - 在 CI/CD 流水线中对每个 PR 自动执行代码审查
-- 用 /gemini-review 评论按需触发审查
-- 自动为新进 Issue 打标签并排序优先级
+- 为新提交的 Issue 自动打标签、排优先级
+- 通过 /gemini-review 评论按需触发审查
 
 ## 场景标签
 
-`代码审查` `工作流自动化` · 领域:效率与自动化
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: **Automated, Google Gemini-based Pull Request reviews and Issue Triaging for all your GitHub repositories and CI/CD 
 > L21: - **AI-Powered Code Reviews**: Automated, constructive line-specific feedback on Pull Requests using Google Gemini 
-> L32: - **Fast-Execution Composite Action**: Avoids containerisation build/pull latency (no slow `docker build` on every 
+> L22: - **Automated Issue Triage**: Dynamically labels, prioritises, and triages incoming issues using text descriptions,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `7fb25713bbc7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6d3514da99a5` · [字段定义](../../DATASET.md)*

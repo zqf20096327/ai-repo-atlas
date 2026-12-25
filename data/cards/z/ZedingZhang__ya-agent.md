@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZedingZhang/ya-agent) · 个人维护 · 中文 README
 
-**面向 DeepSeek 的桌面与 CLI agent，以持久命名 bot 管理任务**
+**面向 DeepSeek 的桌面与 CLI 持久化 agent 应用**
 
-Ya 是围绕 DeepSeek 模型构建的桌面（Electron）与 CLI 双形态 agent：用户为重复性工作创建持久命名 bot，每个 bot 携带常设指令、会话历史、草稿与单文件夹访问授权，历史存于本地。长期记忆经 octop-memory 以 SQLite 存储并需人工审核后召回；文件工具写入前展示 diff 且不可删除文件；CLI 的 shell 执行需单独确认且不沙箱。支持 ToA 多 agent 协调（最多两个 worker）、SKILL.md 技能、MCP 工具与双语界面。默认模型为 DeepSeek-V4.1-Flash-1017。
+Ya 是围绕持久命名 bot 而非一次性会话构建的 DeepSeek agent 客户端，提供 Electron 桌面应用与 CLI 两种界面，共享配置、认证与记忆。每个 bot 拥有独立会话历史、常驻指令、草稿与单文件夹访问授权；文件工具写入前展示 diff，shell 命令需单独确认。长期记忆存于可编辑的 ~/.ya/memory.md，支持子代理（最多 4 个并行只读）、SKILL.md 技能、最多 8 个 MCP 服务器、上下文满时摘要续接。提供 macOS/Linux/Windows 独立二进制及源码安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Ya 是围绕 DeepSeek 模型构建的桌面（Electron）与 CLI 双形态 agent
 
 ## 能力要点
 
-- 持久命名 bot：常设指令、历史、草稿与文件夹授权跨重启保留
-- 本地 SQLite 记忆（octop-memory），仅人工批准的记忆卡被召回
-- 文件工具写入前 diff 审批；CLI shell 执行需独立确认
-- ToA 协调最多两个 worker，SKILL.md 技能与 MCP 工具接入
+- 持久命名 bot 替代一次性会话，历史与草稿跨重启保留
+- 每 bot 单文件夹授权与写前 diff 审批，shell 命令独立确认
+- 可编辑 Markdown 长期记忆（~/.ya/memory.md）
+- 最多 4 个并行只读子代理，支持 MCP 工具与 SKILL.md 技能
 
 ## 适用场景
 
-- 为重复性开发任务维护专属 bot 并保留上下文
-- 让 agent 修改本地代码并逐条审批文件 diff 与命令
-- 通过 SKILL.md 复用既有工作流或接入 MCP 工具
+- 为重复性开发任务建立专用 bot 持续跟进项目
+- 在授权文件夹内让 agent 修复代码并运行测试验证
+- 用 CLI 一次性提问或管道输出 Markdown
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Ya is a desktop and CLI agent for DeepSeek built around **persistent named bots instead of disposable sessions**.
 > L7: Rather than opening throwaway chat sessions, you keep dedicated bots for recurring jobs—each with its own name, opti
+> L27: - **Desktop app & CLI:** both interfaces share config, auth, and memory; the Electron renderer has no direct Node.j
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c452c9745f3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b7eedfb1b912` · [字段定义](../../DATASET.md)*

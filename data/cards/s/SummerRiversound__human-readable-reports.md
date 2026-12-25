@@ -2,15 +2,15 @@
 
 ⭐ 22 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/SummerRiversound/human-readable-reports) · 个人维护
 
-**让 AI agent 写的分析报告对人类易读的 agent skill**
+**供 coding agent 使用的技术报告可读性改写规则集**
 
-面向 Claude Code 等 agent 的技能包：以 14 条写作规则（读者优先、结论先行、完整句子、术语解释或删除、证据放尾注、去冗余等）约束 agent 产出的人类面向报告/分析文档，减少 AI 冗长与术语堆砌。安装后 agent 在被要求写报告时自动加载规则；提供前后对比示例与 SKILL.md 完整规则及不适用边界（如供 agent 执行的 spec/plan 不适用）。Cursor 等其他 agent 可将规则粘贴进 system prompt 使用。
+一个面向编程 agent 的 Skill，包含 14 条技术报告写作规则与配套 SKILL.md 清单，用于将 agent 默认输出的术语堆砌、file:line 堆叠、电报式要点改写为面向人类读者的文档。规则覆盖读者定位、结论先行、术语解释、证据后置、去除填充语、共享文档格式一致性等。examples/ 提供 CI 测试报告的前后对照样例；明确界定不适用于 agent 逐步执行的规格与计划文档。以 MIT 许可发布。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 14 条人类可读性写作规则（读者定位、结论先行、证据后置等）
-- 以 Claude Code 插件或 git clone 到 skills 目录方式安装
-- 规则与框架、语言无关，可粘贴进任意 agent 的 system prompt
-- 提供 flaky CI 测试报告的前后对照示例
+- 14 条写作规则与 SKILL.md 中的完整清单及检查表
+- examples/ 提供 flaky CI 报告的前后改写对照
+- 界定「何时不用」边界：不适合 agent 执行用的 spec/plan 文档
+- 提供多语言 README（含简体/繁体中文）
 
 ## 适用场景
 
-- 团队里 coding agent 产出的报告没人读，需要让报告对人类可读
-- 规范 agent 生成技术分析与文档的写作风格
-- 为 Cursor 等其他 agent 复用这套写作规则
+- 让 coding agent 输出的分析报告更易被团队成员阅读
+- 统一团队共享文档的格式与语气规范
+- 作为写作规范参考约束 agent 生成人类向文档
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`AI 写作` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **Your coding agent writes reports that are technically correct and unreadable.** Walls of jargon, `file:line` dumps
-> L54: **Claude Code** — install it as a plugin, so `/plugin update` keeps it current:
-> L70: The agent loads it automatically when you ask for a report or analysis doc.
+> L46: Full rules, checklist, and the "when NOT to use it" boundary are in `SKILL.md`.
+> L5: **Your coding agent writes reports that are technically correct and unreadable.** Walls of jargon, `file:line` dumps
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `eb42d697591b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6a91ebbdaf89` · [字段定义](../../DATASET.md)*

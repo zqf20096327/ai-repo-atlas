@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Breeze136/dsh-kb-rag) · [官网](https://www.npmjs.com/package/dsh-kb-rag) · 个人维护
 
-**面向科研者的本地文献 RAG 插件：模糊记忆定位到段落/图表并溯源**
+**给研究者的本地文献库 RAG：把模糊记忆定位到段落、图表与 DOI**
 
-作为 DeepSeek Harness（DSH）插件与 MCP 服务运行：把 PDF 文件夹或 Zotero 库在本地建立可检索索引（SQLite+图注），检索采用词法+稠密混合表示并带重排序，模型基于检索段落生成回答。每条回答附来源论文、期刊、年份、DOI、章节与 PDF 页码及源句；kb_verify 对数值声明给出 matched/author claim/mismatch/not found 四种判定；kb_web/kb_fetch/kb_ingest 支持库外补文献。检索不调用模型 API，文档不上传，初始模型下载约 1.15 GiB。
+本地离线运行的文献检索增强系统，作为 DeepSeek Harness（DSH）插件及 MCP host 的工具集：将 PDF 文件夹或 Zotero 附件构建为本地索引（SQLite+图文件），检索混合词法与稠密表示并可加重排。每条回答附带来源期刊、年份、DOI、章节、页码与原句上下文，含原图时一并返回；kb_verify 对声明给出 matched/author_claim/mismatch/not found 四种判定。初始模型下载约 1.15 GiB，此后检索与摄取离线进行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 回答带 DOI、章节、PDF 页码与源句的段落级溯源
-- kb_verify 四值声明核验（matched/author claim/mismatch/not found）
-- 混合检索（词法+稠密）+重排序，全部本地运行，文档不上传
-- 图注检索返回原始图像，库外文献自动发现-下载-入库
+- 段级溯源：来源句、章节、页码与 DOI 一并给出，DOI 可直达原文
+- kb_verify 四类声明判定（matched/author_claim/mismatch/not found）
+- 混合词法+稠密检索，deep 模式加重排、引用链与相关论文
+- 库内缺失时可从公共书目源检索、下载并摄取新文献
 
 ## 适用场景
 
-- 写综述时把模糊记忆的数字定位到具体论文、页码和源句
-- 投稿前核验稿中每个数值是原文测量还是作者推断
-- 回复审稿意见时找支持或反驳某声明的原文段落
-- 复用论文原始图片并获取其图注
+- 写综述时追忆某段数值出自哪篇文献的哪一页
+- 投稿前核验稿件中每个数字是测量值还是推断值
+- 复用论文原图并附图注
+- 审稿回复中查找支持或反驳某声明的段落
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L13: kb-rag is a local, offline-first literature retrieval-augmented generation (RAG) system.
 > L16: **DSH** and any **MCP** host. Every answer reports the source publication, journal, year, DOI,
-> L64: - **Claim verification**: every answer keeps the source sentence it is based on; a separate check returns one of fo
+> L21: Everything runs on your machine: documents are not uploaded, retrieval does not call a model API,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1f7985be2d32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bf8305628cb2` · [字段定义](../../DATASET.md)*

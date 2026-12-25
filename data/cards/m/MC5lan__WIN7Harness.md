@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MC5lan/WIN7Harness) · [官网](https://mc5lan.github.io/) · 个人维护 · 中文 README
 
-**Win7 SP1 老机器上的本地 AI 编程智能体，单 exe 零依赖**
+**给 Win7 SP1 用户提供本地 AI 编程智能体**
 
-运行在 Windows 7 SP1 上的本地 AI 编程智能体，纯 Go 静态链接为单文件 exe，界面用 Win32 GDI/Canvas 自绘，不依赖 WebView2/.NET/Electron。通过 OpenAI Chat Completions 兼容端点接入 DeepSeek、Moonshot、Ollama、LM Studio、vLLM 等云端或本地模型；提供文件读写、代码搜索、符号索引、Git 操作、MCP、子代理与 9 个内置技能包。安装包与便携（U 盘）两种方式，本地模型路径可完全离线使用。
+以 Go 1.20.14 静态编译的单一核心承载 Agent、工具与会话，界面用随包分发的 WebView2 Fixed 109，无需 .NET、Electron 或系统 Evergreen 运行时，专为 Windows 7 SP1 x64（及 Win10/11）提供 32/64 位安装包与约 5 MB 的小分发包（自动识别架构、镜像下载并校验 SHA-256）。接入 OpenAI 兼容端点与 Anthropic、Gemini 协议，提供文件读写、命令执行、Git、LSP、MCP、子代理等编程工具，以及桌面/浏览器控制、会话记忆、签名插件市场与 Vosk 语音插件。README 提示 Win7 与 Go 1.20 已停止上游安全更新。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 通过 OpenAI 兼容端点接入云端与本地模型，本地模型（Ollama/vLLM/LM Studio）无需云端 Key
-- 编程智能体能力：文件读写、符号索引、Git 提交/回滚、MCP、子代理、9 个内置技能包
-- Win32 GDI/Canvas 自绘原生界面，单 exe 不依赖新系统运行库
-- U 盘便携模式，API Key 用 U 盘密码 + AES-256-GCM 加密
+- Go 静态核心 + 随包 WebView2 Fixed 109，无系统运行时依赖
+- 编程智能体：文件读写、命令执行、Git、LSP、MCP、子代理与并行任务
+- OpenAI/Anthropic/Gemini 多协议，流式、工具调用与自动降级
+- 签名插件市场、WASM 沙箱与 Ed25519 验签的自动更新
 
 ## 适用场景
 
-- 在内网/离线环境的 Win7 老机器上运行 AI 编程助手
-- 配合本地 Ollama/vLLM 模型做无需云端的代码任务
-- 用 U 盘便携模式在不同电脑间携带配置与会话
+- 在无法升级系统的 Windows 7 老机器上运行 AI 编程助手
+- 填写本地 Ollama 端点在局域网内离线使用编程智能体
+- 通过手机远程指挥台下达多会话编程指令
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11:  在 Windows 7 SP1 上运行的本地 AI 编程智能体。
-> L62: |🤖 **模型接入**|OpenAI Chat Completions 兼容端点：OpenCode Go / Go Plus、DeepSeek、Moonshot、GLM、通义、SiliconFlow、Ollama、LM Studi
-> L63: |🛠️ **编程智能体**|读 / 写 / 改文件、代码搜索、符号索引、命令执行、测试、Git 提交 / 回滚、补丁逐段审阅、项目长期记忆、内置技能包（9 个随 exe 分发）、MCP、子代理、并发任务。|
+> L15: WIN7 Harness 把现代 AI 编程智能体带到 **Windows 7 SP1**。单一 Go 静态核心承载 Agent、工具与会话，界面使用随包分发的 WebView2 Fixed 109，无需安装系统 Evergree
+> L60: - **编程智能体** — 文件读写与搜索、命令执行、测试、Git、LSP、代码索引、补丁审阅、MCP、子代理、技能包、并行任务与后台目标循环。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `7c927f37d60c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `3bd8827c8a83` · [字段定义](../../DATASET.md)*

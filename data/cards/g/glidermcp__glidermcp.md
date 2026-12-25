@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
-**面向编码 agent 的本地 C#/.NET 代码分析 MCP 工具集**
+**为编码 agent 提供本地代码分析的 MCP 工具集**
 
-GliderMCP 是一组通过 MCP 协议接入编码 agent 的本地代码工具：Glider 提供 C#/.NET 导航、诊断、编辑与重构，TGlider/Scout/JGlider 分别覆盖 TypeScript/JavaScript、仓库搜索与只读 Java 分析，另有知识共享的 Keep 与运行时取证的 GliderTrace。本仓库提供 Claude Code 与 Codex 的插件、技能与配置模板，产品服务器实现不在其中。Glider 系列要求 .NET 10 SDK，TGlider/JGlider 要求 Node.js 24+，JGlider 另需 JDK 21+；非商业用途免费，商业用途当前免费。
+为 MCP 客户端（如 Claude Code、Codex CLI）提供本地代码分析工具的服务器插件集合：Glider 负责 C#/.NET 导航、诊断、分析与重构，TGlider 覆盖 TypeScript/JavaScript，另有只读 Java 预览、仓库搜索（已冻结）等独立产品。每个产品通过插件接入 MCP 客户端并提供技能文件；代码在本地处理，服务器实现不在本仓库内。非商业使用免费，商业使用当前免费，包带 90 天有效期。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ GliderMCP 是一组通过 MCP 协议接入编码 agent 的本地代码工具：G
 
 ## 能力要点
 
-- 6 个产品分别覆盖 C#/.NET、TypeScript/JavaScript、仓库搜索、Java、知识共享与运行时取证
-- 提供 Claude Code 与 Codex 的插件（插件捆绑技能与 MCP 连接）
-- 服务器本地处理代码，返回内容由 MCP 客户端控制
-- 支持仅为已有手动连接安装技能、保留原配置
+- 多产品线：C#/.NET、TS/JS、Java（只读预览）代码导航与分析
+- 提供 Claude Code 与 Codex CLI 插件及配套 skill
+- 代码本地处理，由 MCP 客户端控制返回内容流向
+- 支持手动 MCP 连接与插件方式两种接入途径
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 等编码 agent 直接导航和重构 C#/.NET 代码
-- 在本地对 TypeScript/JavaScript 项目做代码分析
-- 通过仓库级搜索和运行时证据辅助 agent 理解工程
+- 让编码 agent 导航、诊断和重构 C#/.NET 项目
+- 在 Claude Code 中接入本地代码分析工具
+- 让 agent 查询 Java 源码与编译器证据
 
 ## 场景标签
 
- · 领域:开发工具/MCP 服务器
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Local tools for coding agents. Start with **Glider** to navigate, analyze, edit, and refactor C#/.NET code through M
-> L22: This repository provides plugins for Claude Code and Codex:
+> L18: Each product connects independently to your MCP client. Choose its installation guide for requirements, connection 
+> L83: This repository contains public support resources, plugins, and configuration templates. It does not contain the pr
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `35cad48b7f99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ea9ea44c94a5` · [字段定义](../../DATASET.md)*

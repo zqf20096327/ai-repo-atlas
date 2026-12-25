@@ -2,9 +2,9 @@
 
 ⭐ 35 · Python · 推送 2026-12-24 · [GitHub](https://github.com/youichi-uda/blender-mcp-pro) · [官网](https://blender-mcp-pro.abyo.net) · 个人维护
 
-**通过 MCP 从 AI 助手控制 Blender 的付费服务器与插件**
+**付费 MCP 服务器：让 AI 助手用自然语言控制 Blender**
 
-由 Blender 插件与 Python MCP 服务器组成的付费工具包，提供 134 个工具、覆盖 17 类操作（场景、材质、着色器节点、灯光、修改器、动画、几何节点、渲染、导入导出、绑骨等）。AI 客户端经 stdio 或 Streamable HTTP 连接服务器，以自然语言驱动 Blender。要求 Blender 4.2 LTS+ 与 Python 3.10+；产品通过 Gumroad 订阅（$5/月，含 7 天试用）或 itch.io 一次性购买（$15）分发，Gumroad 渠道需配置许可密钥。支持懒加载，初始仅注册 18 个核心工具。
+由 Blender 插件与 Python MCP 服务器组成，通过 MCP 协议（默认 stdio，可选 Streamable HTTP）把 Claude Code、Claude Desktop、Cursor、Windsurf、OpenAI Codex CLI 等客户端接入 Blender。提供 134 个工具、17 个类别，覆盖场景、材质、着色器节点、灯光、修改器、动画、几何节点、相机、渲染、导入导出、UV、绑定等，并有 Poly Haven/Sketchfab 资产集成、懒加载（初始仅 18 个核心工具）、MCP Pro Gate 审计/精简模式。为付费产品：Gumroad 订阅 $5/月或 itch.io 一次性 $15。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 134 个工具覆盖 17 类 Blender 操作（材质/几何节点/绑骨/渲染等）
-- 支持 Claude Code、Claude Desktop、Cursor、Windsurf、OpenAI Codex CLI 等客户端
-- 懒加载：初始 18 个核心工具，按类别 enable_tools 激活
-- 可选 MCP Pro Gate：execute_python 代码守卫、审计日志与 lean 模式
+- 134 个工具覆盖 17 个类别（材质、几何节点、绑定、渲染等）
+- 支持 Claude Code/Desktop、Cursor、Windsurf、Codex CLI 等 MCP 客户端
+- 懒加载机制：初始 18 个核心工具，按类别启用其余
+- 可选 MCP Pro Gate：execute_python 代码检查、审计日志与精简模式
 
 ## 适用场景
 
-- 用自然语言让 AI 助手搭场景、打灯、调材质并渲染
-- 批量处理多机位渲染与转台动画
-- 接入 Poly Haven / Sketchfab 资产并做绑骨诊断
+- 用自然语言在 Blender 里创建材质、灯光、动画和渲染
+- 批量处理多相机渲染与导出准备工作
+- 给 AI 客户端接入 Blender 并对代码执行做审计限制
 
 ## 场景标签
 
- · 领域:3D创作/AI工具集成
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: Control Blender entirely from AI assistants (Claude Code, Claude Desktop, Cursor, Windsurf) via MCP.
 > L5: **134 tools across 17 categories** — Scene management, materials, shader nodes, lights, modifiers, animation, geomet
+> L7: ## Pricing
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7229103df71b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4f932f7a1d30` · [字段定义](../../DATASET.md)*

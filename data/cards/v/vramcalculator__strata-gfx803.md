@@ -2,9 +2,9 @@
 
 ⭐ 24 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
 
-**在 AMD RX 580 8GB 上运行 Strata MoE 推理引擎的社区移植**
+**让 Strata MoE 推理引擎与官方 Web UI 跑在 AMD RX 580 等 Polaris 老显卡上**
 
-针对 Strata（热专家 MoE 推理引擎）不支持的 AMD Polaris gfx803 架构提供的社区移植与补丁集：在 RX 580 8 GB 上运行 Qwen 4 35B-A3B，提供补丁、脚本、复现步骤与实测数据。发布包捆绑 ROCm gfx803 运行时与内置 ld-linux/C 运行时，声称零宿主库依赖，可在多个发行版直接解压运行，无需 Docker 与系统级 ROCm。README 详细记录了不同量化格式的 decode/prefill 速度、显存/内存占用、与 llama.cpp Vulkan 的对照数据及正确性验证。
+该项目提供补丁、预编译二进制与脚本，使 Strata MoE 推理引擎及其官方 0.2.37 Web UI 能在 ROCm 不再支持的 AMD Polaris（gfx803）RX 470–590 显卡上运行，附全流程复现脚本与三台机型上的实测基准数据（各版本的吞吐、上下文长度、token 一致性校验）。提供 297 MB 一体化 Linux bundle（含 UI、Node、ROCm 10.1 运行时与多个引擎），无需系统级 ROCm/Node/Python。限制：不支持的 wave32 模型被显式门控；长上下文全速需 32 GB+ 内存。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 为 gfx803（RX 470-590）提供 Strata 移植补丁与脚本
-- 123 MB 免 Docker 独立运行时，捆绑 332 MB ROCm gfx803 运行库，零宿主 .so 依赖
-- 提供 OpenAI/Anthropic 兼容 server 模式（含 tool calling 与弹性 CPU vision）
-- 附多组实测基准日志（tok/s、VRAM/RAM 峰值、贪心 token 一致性验证）
+- 12 个引擎补丁文件适配 gfx803，其中 4 个已被上游合并
+- 一体化 Linux bundle 免依赖运行（hermetic env -i 启动，零宿主 Node/Python/ROCm）
+- 附各版本 CLI 与 UI 实测基准原始日志（results/ 目录）
+- 实时 amdgpu 硬件监控（VRAM、功耗、温度、PCIe 遥测）
 
 ## 适用场景
 
-- 让闲置的 RX 580 8GB 显卡本地运行 MoE 大模型推理
-- 在 Linux 上免 Docker 部署 Strata 推理服务并通过 LAN 提供给编码 agent
-- 复现或扩展 Polaris 老卡上的 LLM 推理实验
+- 在 RX 580 8 GB 等旧卡上本地运行 35B-A3B 级 MoE 模型
+- 复现或核对 gfx803 上的推理基准结果
+- 通过局域网在无头模式下使用 Web UI 对话模型
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Run Strata, the hot-expert MoE inference engine, on an **AMD Radeon RX 580 8 GB**:
-> L18: You do not need Docker, a system ROCm install, or Ubuntu 26.04. Release `v0.1.0` bundles **Strata `v0.2.30` (`engin
+> L3: Run Strata, the hot-expert MoE inference engine **and its official `0.2.37` web UI**, on an **AMD Radeon RX 580 8 GB
+> L55: # 1. Download and extract the all-in-one 297 MB Linux bundle (UI + Control 0.1.89 + Node + ROCm 10.1 + Polaris engi
+> L63: No terminal commands, no Docker, no system ROCm, and no host Node.js or Python install required. Release `v0.4.0` p
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `dc8716145767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d89b1fd64dab` · [字段定义](../../DATASET.md)*

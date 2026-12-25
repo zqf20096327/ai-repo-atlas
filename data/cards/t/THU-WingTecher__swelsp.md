@@ -1,10 +1,10 @@
 # THU-WingTecher/swelsp
 
-⭐ 22 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/THU-WingTecher/swelsp) · 组织维护
 
-**为编码 Agent 提供 LSP 语义代码导航工具的安装器**
+**给 Claude Code 等编码 agent 提供 LSP 语义代码导航工具**
 
-SWELSP 通过一条安装命令为 Claude Code 等编码 Agent 接入三个基于语言服务器（LSP）的导航工具：get_code_overview、read_def、find_refs，从语言服务器直接获取符号、定义与调用者。安装器创建隔离 venv、注册 MCP 服务器、在 CLAUDE.md 写入使用说明并添加非阻断的上下文提示 hooks。支持 Claude Code（主要目标，Python/Go/JS-TS 已测试）、Codex CLI、OpenHands 与 mini-swe-agent。Java 因 JDTLS 问题不支持。提供配对实验的测量结果，作者注明样本小且为有利场景。
+通过一条安装命令为编码 agent（Claude Code 为主要目标）接入基于语言服务器（Serena fork）的三个语义导航工具：get_code_overview、read_def、find_refs，用于符号概览、定义定位与引用查找；安装脚本创建隔离 venv、注册 MCP 服务器、写入 CLAUDE.md 管理块并添加不阻塞原生工具的提示钩子。支持 Python/Go/JS-TS 已验证，C/C++/Ruby/Rust/PHP 在测试中，Java 因 JDTLS 问题不支持。MIT 许可，需 Python 3.12+ 与 Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SWELSP 通过一条安装命令为 Claude Code 等编码 Agent 接入三个基�
 
 ## 能力要点
 
-- 三个语义导航工具：get_code_overview、read_def、find_refs，来自语言服务器
-- 一条命令安装：隔离 venv、MCP 服务器注册、CLAUDE.md 合并写入，保留已有配置并备份
-- hooks 采用一次性提示、不阻断原生工具的轻量引导方式
-- 兼容 Claude Code、Codex CLI、OpenHands、mini-swe-agent 四类 Agent 平台
+- 三个 LSP 工具：符号概览、定义读取、引用/调用者查找
+- 一条命令安装：隔离 venv、MCP 注册、CLAUDE.md 管理块、备份原配置
+- 提示式钩子建议使用，不阻塞 grep/Read/Bash 等原生工具
+- 支持 Claude Code、Codex CLI、OpenHands、mini-swe-agent 四类平台
 
 ## 适用场景
 
-- 让 Claude Code 用符号定义/引用查找代码，替代多轮 grep
-- 在 SWE-bench 类 agent 实验中加入符号感知导航工具
-- 在不改项目 Pyright 配置的情况下把 tests/ 纳入索引范围
+- 让编码 agent 用语义方式查找定义与调用者，减少 grep 轮次
+- 在严格 Pyright 配置下仍索引 tests 等目录
+- 在自有 agent 实验中复用 LSP 后端做符号感知探索
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ SWELSP 通过一条安装命令为 Claude Code 等编码 Agent 接入三个基�
 ## 证据(README 行号)
 
 > L18: **SWELSP closes that gap.** One installer command gives Claude Code three LSP-powered navigation tools, tells it ho
-> L127: 1. **LSP backend** — tool calls are routed through our Serena fork to your project's language servers.
+> L20: ## 🧩 Compatibility
+> L137: *Exposed in Claude Code as `mcp__swelsp__…`. Other MCP clients can launch the server with `swelsp mcp`; `swelsp ca
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ccff534cf0ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c9dc7ad9a414` · [字段定义](../../DATASET.md)*

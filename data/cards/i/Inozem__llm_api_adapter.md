@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Inozem/llm_api_adapter) · [官网](https://llm-api-adapter.dev/) · 个人维护
 
-**统一调用 10+ LLM 提供商 API 的轻量 Python SDK**
+**统一调用 10+ 家 LLM API 的轻量 Python SDK**
 
-直接调用各提供商 API 的统一聊天接口 SDK，唯一必需运行时依赖为 requests；支持同步/异步、流式、工具调用、结构化输出、图像与 PDF 输入、用量与成本的归一化统计。核心内置 OpenAI/Anthropic/Gemini，其余提供商为可选集成包；提供 openai_compatible 与 anthropropic_compatible 自定义端点接入。需 Python 3.10+，MIT 许可；Vertec 产品将其捆绑用于自定义 Python 扩展。
+一个轻量、类型化、供应商中立的 Python SDK，直接调用各家 LLM 提供商 API，唯一必需运行时依赖是 requests。提供统一的聊天接口，支持同步/异步请求、流式输出、工具调用、结构化输出、图像与文档输入，以及规范化的用量与错误处理，并包含用量与成本追踪。核心内置 OpenAI、Anthropic、Google Gemini，其余提供商（Mistral、xAI、Qwen、Kimi、DeepSeek、Z.ai、Infomaniak）以可选包形式提供。要求 Python 3.10+，面向直接对接多家 LLM API 的开发者。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,15 +21,15 @@
 ## 能力要点
 
 - 直接调用提供商 API，唯一必需运行时依赖为 requests
-- 支持同步/异步、流式、工具调用、结构化输出与用量/成本跟踪
-- openai_compatible / anthropropic_compatible 自定义端点接入
-- 核心内置三家提供商，其余为可选集成包
+- 支持流式、工具调用、结构化输出、图像与 PDF 输入
+- 内置 OpenAI/Anthropic/Gemini，其余提供商为可选包
+- 提供规范化的用量、成本追踪与错误处理
 
 ## 适用场景
 
-- 用统一接口在多个 LLM 提供商之间调用
-- 统计应用的 token 用量与成本估算
-- 接入 OpenAI 兼容或 Anthropic 兼容的自建端点
+- 用统一接口在多提供商之间切换调用 LLM
+- 在项目中追踪 LLM 调用的用量与成本
+- 需要流式输出与工具调用的应用开发
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b1d5446c1b14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3ebc879be5bc` · [字段定义](../../DATASET.md)*

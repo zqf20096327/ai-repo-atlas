@@ -2,9 +2,9 @@
 
 ⭐ 19 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 组织维护
 
-**基于 ISLP 教材的可直接授课的统计学习大学课程材料**
+**面向大学教学的统计学习完整课程材料（基于 ISLP 教材）**
 
-一套完整的大学统计学习课程讲义：10 个 LaTeX Beamer 幻灯片组（901 页核心+199 页附录）、10 个 Jupyter 实验笔记本、109 道带完整解答的习题、3+5 份模拟考试与 23 个数据集，内容结构沿用 ISLP（Springer 2023）教材章节。幻灯片 PDF 可直接阅读无需工具链，笔记本可一键在 Google Colab 打开并自动装载数据，也可用 pip 在本地虚拟环境运行（约 150 个包，ISLP 硬依赖 torch）。附教师指南：11 次课学期计划、分课时运行单与 make 命令同步。由 Prof. Dr. Christoph Weisser 编写。
+基于 ISLP（Springer 2023）教材构建的一学期大学课程材料包，含 10 套讲义幻灯（901+199 页）、10 个配套 Jupyter lab、109 道带完整解答的练习、8 份模拟考试与 23 个数据集，覆盖回归、分类、重采样、正则化、树方法等章节及 SVM、深度学习、生存分析等自学进阶模块。阅读用编译 PDF 无需工具链；实验可在 Google Colab 一键运行或本地 venv 环境运行，数据经 ISLP 包自动解析或回退到内置 CSV 以支持离线使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 901 页核心幻灯片+199 页附录，10 个实验笔记本均可在 Colab 一键运行
-- 109 道习题均带完整解答，按 Concept/Math/Python/Integrative 标签分类
-- 23 个数据集经 ISLP 包自动解析，离线时回退到内置 CSV 文件夹
-- 提供 11 次课的教学指南、运行单与同步用 make 命令
+- 10 套 LaTeX Beamer 讲义（901 页正文 + 199 页附录）与 10 个配套 Jupyter lab
+- 109 道练习与 8 份模拟考试均附完整解答
+- 所有 notebook 支持 Colab 一键打开并自动解析数据
+- 附教师教学包：11 次课学期计划、课时流程表、幻灯索引
 
 ## 适用场景
 
-- 直接开设一门 6 ECTS 的统计学习大学课程
-- 学生按幻灯片+笔记本自学 ISLP 各章内容
-- 用模拟考试与带解答的习题备考和练习
+- 作为统计学习/机器学习入门课程的教材与实验材料
+- 自学 ISLP 教材时运行配套 Python 实验
+- 教师复用整套讲义、练习与考试组织一学期课程
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  A complete, ready-to-teach university course in statistical learning —
+> L4:  ten slide decks, ten Jupyter notebooks, nine advanced modules, eight mock exams, and the course datasets.
 > L20: > **These materials are based on the textbook** *An Introduction to Statistical
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `56c9107781d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `926cddaa4236` · [字段定义](../../DATASET.md)*

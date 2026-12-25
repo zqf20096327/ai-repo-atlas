@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/redhat-performance/configiq) · [官网](https://configiq.io) · 组织维护
 
-**为工程师与基础设施团队做 LLM 推理 GPU 规模估算与成本建模**
+**为工程师与基础设施团队做 LLM 推理容量估算与成本建模的工具**
 
-提供一组 LLM 推理容量规划工具：基于模型与负载画像做 GPU 内存与成本估算、含批处理与量化的详细规模推荐、KV 缓存容量分析、GPU 跨内存/吞吐/成本对比、云/本地/混合成本节省建模、多节点集群成本估算与模型分层路由经济性分析。基于 Next.js + PatternFly 构建，后端调用 AISimulators REST API，并维护经验训练的性能包络分类器（由 Triton FIL 服务），仅对验证过的模型-硬件对给出判定。同一代码库可作公共站点、Kubernetes 独立部署或 OpenShift AI 仪表盘社区插件运行；站点匿名且不持有集群凭证。
+ConfigIQ 提供 LLM 推理容量估算、GPU 对比与成本建模的 Web 工具，包含性能估算、批量/量化定价、KV Cache 内存分析、GPU 对比、混合云节省、路由经济学与多节点集群成本七个工具模块。同一代码库可作为公开站点、Kubernetes 独立部署和 OpenShift AI 控制台社区插件三种形态运行，站点匿名访问且不持有集群凭据。基于 Next.js + PatternFly 构建，依赖 AISimulators REST API 做多模拟器估算。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 7 个工具覆盖性能估算、KV 缓存分析、GPU 对比、集群与路由成本建模
-- 基于经验数据训练的性能包络分类器，由 Triton FIL 服务
-- 同一代码库支持公共站点、Kubernetes 独立部署与 OpenShift AI 插件三种形态
-- 站点匿名运行，不持有集群凭证
+- 七个工具模块：性能估算、容量推荐、KV Cache 计算、GPU 对比、混合节省、路由经济学、集群成本
+- 三种运行形态：公开站点、Kubernetes 独立部署、OpenShift AI 控制台插件
+- 经实测验证的性能包络分类器，由 Triton FIL 提供
+- 匿名访问，不持有集群凭据
 
 ## 适用场景
 
-- 部署 LLM 服务前估算所需 GPU 内存与节点规模
-- 在云端、本地与混合部署之间比较推理成本
-- 为不同模型选型比较 GPU 的吞吐与成本
-- 在 OpenShift AI 仪表盘中作为插件直接创建 serving 资源
+- 部署 LLM 服务前估算 GPU 显存与成本
+- 对比不同 GPU 在内存、吞吐与成本上的表现
+- 评估云、本地与混合部署策略的成本差异
+- 在 OpenShift AI 控制台内嵌使用估算工具
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:LLM 基础设施/容量与成本规划
 
 ## 证据(README 行号)
 
 > L5: LLM inference sizing, GPU comparison, and cost modeling for engineers and infrastructure teams.
-> L75: ConfigIQ maintains empirically trained performance-envelope classifiers for
-> L124: |Backend APIs|AISimulators for multi-simulator sizing, estimation, and capabilities; aicostings for pricing|
+> L41: |**Performance**|Fast GPU memory and cost estimate from model + load profile|
+> L51: One codebase serves the public site, a Kubernetes install, and an OpenShift AI
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `1e51777e1a4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `976d259b2f9e` · [字段定义](../../DATASET.md)*

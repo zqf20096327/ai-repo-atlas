@@ -2,15 +2,15 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ng-galien/maket) · [官网](https://ng-galien.github.io/maket/) · 个人维护
 
-**给 AI 助手的视觉设计工作台：生成海报/传单等多页 HTML/CSS 文档**
+**让 AI 助手以 HTML/CSS 生成海报、传单、标签等版式文档**
 
-一个以 MCP server 形式运行的设计工作台，让 Claude、Codex、Gemini 等 MCP 客户端在带实时预览的 HTML/CSS 画布上创作海报、传单、标签与社交帖子。提供品牌 charte 设计令牌、图片库、基于 JSON Schema 的数据驱动集合（每行渲染一页变体）、文档状态与修订历史、批注反馈、无头 Chromium 导出印刷级 PDF 以及 Gmail 草稿交付。提供 macOS/Windows/Linux 桌面安装包（App 自带运行时，无需 Node.js），也可经 npm 部署 Maket Server 用于无头/CI/纯浏览器场景。
+Maket 提供 MCP server 与桌面应用，为 Claude、Codex、Gemini 等 MCP 客户端提供带实时预览的 HTML/CSS 画布。支持品牌设计令牌、图片素材库、按 JSON Schema 类型化行批量渲染的集合（每行一页）、绑定校验状态与版本历史的活文档；经 headless Chromium 导出打印级 PDF，或生成 Gmail 草稿由用户审阅发送。提供 macOS/Windows/Linux 安装包（内置运行时，无需 Node.js），也提供 npm 方式部署 headless 服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- MCP server 接入 Claude/Codex/Gemini 等客户端，AI 写入实时预览
-- 数据驱动集合：JSON Schema 字段绑定 {{ 占位符 }}，每行渲染一个页面变体
-- 文档状态模型：JSON Schema + 不可变修订历史，可经原生控件编辑并恢复
-- PDF 导出（无头 Chromium）与 Gmail 草稿移交
+- HTML/CSS 画布按毫米定尺寸，AI 写入即实时预览
+- JSON Schema 驱动的数据集合，每行渲染一页变体
+- 带版本历史与修订校验的活文档，支持原生 HTML 控件编辑
+- 三个内置 Agent 技能指导 AI 设计、套用品牌与审稿
 
 ## 适用场景
 
-- 让 AI 助手帮我排版海报、传单和活动徽章
-- 用一套模板批量生成产品标签或证书系列
-- 维护带品牌规范的设计令牌并约束 AI 输出风格
-- 把设计好的文档导出印刷级 PDF 或转成 Gmail 草稿
+- 批量生成产品标签、活动徽章、个性化传单系列
+- 用 AI 排版海报并导出打印级 PDF
+- 维护随数据更新而同步的状态板、清单或报告文档
+- 起草邮件文档并转交 Gmail 草稿自行审阅发送
 
 ## 场景标签
 
- · 领域:设计/文档生成工具
+ · 领域:AI 应用/文档设计工具
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5dc8a5929b12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `198c5547e61a` · [字段定义](../../DATASET.md)*

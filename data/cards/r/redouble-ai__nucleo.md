@@ -2,9 +2,9 @@
 
 ⭐ 19 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/redouble-ai/nucleo) · [官网](https://docs.redouble.ai) · 组织维护
 
-**让 AI agent 运行在 Java 应用内的运行时**
+**在 Java 应用进程内运行 AI agent 的运行时组件**
 
-面向 Java 应用的进程内 agent 运行时：agent 与业务系统运行在同一 JVM 与安全边界内，提供 Tool/Thinker/Doer 三类抽象，配合 Scope/Guardrail 代码边界与 Artifact 数据传输，由 JobDispatcher 在虚拟线程上调度数百个 agent 并做准入与限流，事件流记录每个 job、工具与模型调用。通过 Maven Central 引入，提供 Spring Boot 与 Quarkus 集成模块及 MCP 连接器；需要 Java 25 及以上 JDK。Redouble AI 另有商用平台 Silverlake 基于其构建。
+面向 Java 开发者的 agent 运行时，以 Maven Central 组件形式分发，agent 与业务系统同进程运行、不离开应用自身的安全边界。核心抽象包括 Tool（模型调用的类型化 Java 代码）、Thinker（多工具选择的 agent）、Doer（多步任务 agent）、Scope/Guardrail（任务边界与规则）、Artifact（字节级一致的数据传递）、JobDispatcher（虚拟线程上的作业调度与配额限流），并以事件流记录每次作业、工具调用与模型调用。通过 starter 集成 Spring Boot 与 Quarkus。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 进程内运行 agent，不将业务系统交给外部运行时
-- Scope/Guardrail 提供代码级边界与护栏
-- JobDispatcher 基于虚拟线程的并发调度、准入与限流
-- 支持 Spring Boot、Quarkus 与 MCP 服务器连接
+- Tool/Thinker/Doer/Scope/Guardrail 的 agent 抽象体系
+- JobDispatcher 基于虚拟线程在单 JVM 运行数百 agent，含准入与限流
+- 事件流记录全部作业、工具调用与模型调用（含输入输出）
+- 提供 Spring Boot starter 与 Quarkus 模块集成
 
 ## 适用场景
 
-- 在既有 Java 服务中让模型在业务边界内做判断
-- 让 agent 调用内部事务、权限与审计系统
-- 在单个 JVM 内运行大量受配额约束的 agent
-- 通过 MCP 连接器调用外部 MCP 服务器工具
+- 在既有 Java 业务系统内运行可调用业务代码的 agent
+- 让模型在代码设定的边界内对原本需人工确认的环节做判断
+- 多模型盲评比较，确定任务实际所需的模型质量档位
+- 并行处理一批文档的抽取任务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Nucleo is a runtime for AI agents that live inside your Java application: in-stack,
+> L11: Authoring frameworks give an engineer a way to write an agent. Nucleo is the layer those
 > L12: agents run in - it sits with them the way an application server sits with a web framework,
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `022567a2414c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `de8b58c7adab` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # footprintjs/agentfootprint
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/footprintjs/agentfootprint) · [官网](https://agentfootprint.dev/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/footprintjs/agentfootprint) · [官网](https://agentfootprint.dev/) · 组织维护
 
-**为 AI agent 提供执行记录与答案校验的 TypeScript 框架**
+**让 AI agent 回答可对照执行记录核验的框架**
 
-基于 FootprintJS 执行溯源的 TypeScript agent 框架：运行时将上下文、工具调用、结果与决策记录为关联记录，工具可声明缺失、覆盖范围与时间边界，答案校验按应用自定规则在交付前比对候选回答，Enforce 模式可扣留未通过或未验证的回答。支持技能、记忆、RAG、编排等上下文注入（三槽位×四触发器抽象），并可回放执行记录排查失败。Quick start 离线可跑、无需 API key，用 mock provider 演示接线。部分能力（如 negativeClaims）处于未度量状态，未启用基准门槛。
+基于 FootprintJS 执行溯源的 TypeScript agent 框架：agent 运行时将上下文、工具调用、结果与决策记录为关联数据，工具可声明缺失、覆盖范围与时间边界，可选的答案校验按应用自定义规则在交付前比对候选回答，enforce 模式可扣留未通过的回答；同一份记录用于调试与运行回放。通过 npm 安装，内置 mock 提供者可离线运行，无 API key 即可启动；框架声明不验证模型内部推理，也不证明外部事实为真。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 执行溯源记录：上下文、工具调用、结果与决策形成关联记录，支持回放排查
-- 可配置答案校验：Enforce 模式扣留失败/未验证回答，observe 模式仅记录
-- 上下文注入抽象：3 个 LLM 槽位 × 4 种触发器 × N 种 flavor
-- 工具返回三助手 describedResult/coverage/absent，将证据边界随答案传递
+- 执行溯源：上下文、工具调用、结果与决策成为关联记录
+- 答案校验按应用规则比对回答与证据，enforce 模式可扣留未验证回答
+- 工具侧三助手：describedResult/coverage/absent 声明覆盖与缺失边界
+- 上下文注入抽象：3 槽位 × 4 触发器 × N 味型，含 provider 缓存标记
 
 ## 适用场景
 
-- 构建需要答案可溯源、可审计的 agent 应用
-- 排查 agent 运行失败时回放执行记录
-- 在交付前拦截证据不支持的模型回答
-- 用注入抽象统一管理 skills/RAG/memory 等上下文
+- 对 agent 回答的执行依据做审计与争议复核
+- 工具返回空结果时让回答带上搜索范围与未覆盖声明
+- 回放记录排查一次失败的 agent 执行
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `37f6bd25b935` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `db431e005594` · [字段定义](../../DATASET.md)*

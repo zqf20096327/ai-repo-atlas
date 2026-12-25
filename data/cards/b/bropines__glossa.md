@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/bropines/glossa) · [官网](https://github.com/bropines/glossa/releases) · 个人维护
 
-**全局划词桌面翻译工具：任意程序选文本按热键即得翻译**
+**划词即译的桌面翻译工具，支持 OCR、词典与 AI 翻译接口**
 
-以 Rust 编写的跨平台桌面翻译器（Windows/macOS/Linux），在任意程序中选中文字按热键即弹出光标旁的翻译。内置多家免密钥翻译服务，支持配置 API 密钥的服务与任意 OpenAI 兼容端点作为 AI 翻译器；屏幕区域 OCR 内置 Google Lens 并提供离线引擎；支持在线/离线词典、朗读、鼠标模式、JavaScript/Python/Java 等模块扩展、命令行与本地 HTTP API。安装包未签名，Linux 尚处实验阶段。
+以 Rust 编写的跨平台（Windows/macOS/Linux）桌面翻译器：任意程序中选中文本按热键即可在光标旁弹出翻译，支持屏幕区域 OCR 识别与翻译、在线/离线词典（StarDict/DSL/XDXF/TSV）、文本朗读。内置免密钥翻译服务（Google、Microsoft、Yandex、DeepL 等），可配置任意数量的 OpenAI 兼容 AI 翻译端点；通过 JavaScript/Python/Java 等模块协议扩展，兼容 QTranslate 服务与 pot-app 插件。自述为 QTranslate 的 clean-room 继任者。0.1.0 首个稳定版，下载文件未签名。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 划词热键翻译、鼠标模式与整屏/区域 OCR 翻译
-- 支持任意 OpenAI 兼容端点（含本地 Ollama/LM Studio）作为 AI 翻译器，流式输出
-- OCR 内置 Google Lens 免安装，离线回退到 Windows OCR/Apple Vision/Tesseract
-- 多语言模块扩展协议，兼容经典 QTranslate 服务与 pot-app 插件
+- 全局划词热键翻译与鼠标模式，popup 显示于光标旁
+- Google Lens 内置 OCR，离线回退到 Windows OCR/Apple Vision/Tesseract
+- 任意 OpenAI 兼容端点作 AI 翻译器，流式输出，支持本地 Ollama/LM Studio
+- 多语言模块协议，兼容 QTranslate 服务与 pot-app 插件
 
 ## 适用场景
 
-- 在任意程序中划词即时翻译外文内容
-- 对屏幕上无法复制的文字做 OCR 翻译
-- 用本地模型或自有 API 密钥搭建私人翻译端点
+- 阅读外文资料时划词即时翻译
+- 识别屏幕区域内的文字并翻译
+- 接入自有 OpenAI 兼容接口做翻译
 - 从 QTranslate 迁移服务、主题与设置
 
 ## 场景标签
 
-`OCR` `语音合成` · 领域:内容生成
+`OCR` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L3:  A fast, small, extensible desktop translator.
-> L125: - **AI translators**: any number of OpenAI-compatible endpoints (OpenAI,
-> L139: - Google Lens is built in and needs nothing installed. Offline: Windows OCR
+> L147: - **AI translators**: any number of OpenAI-compatible endpoints (OpenAI,
+> L161: - Google Lens is built in and needs nothing installed. Offline: Windows OCR
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `3a3163eddde5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ed998e486a96` · [字段定义](../../DATASET.md)*

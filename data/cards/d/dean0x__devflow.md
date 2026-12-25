@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
-**给 Claude Code 装上组织化开发流程的元框架**
+**给 Claude Code 加编排、记忆与审查团队的 meta-harness**
 
-面向使用 Claude Code 的开发者，安装一套围绕其运行的开发组织：编排器、23 个专职 agent（按 Opus/Sonnet/Haiku 分配模型）、最多 20 个并行 Review agent、跨会话工作记忆、决策与陷阱记录、基于 OKF 格式的团队知识库、13 条常驻工程规则与 42 个技能。合规模块内置 GDPR、HIPAA 等 6 种框架；issue 跟踪支持 GitHub、Jira、Linear。多数功能默认关闭，经 devflow init 开启；通过 npx 安装，要求 Node.js 22+。
+面向 Claude Code 用户的开发流程编排层：安装后提供 23 个专职 agent（按 Opus/Sonnet/Haiku 分配模型）、最多 20 个并行 Review agent、跨会话工作记忆、决策沉淀（curation）、OKF v0.3 格式的团队知识库、13 条常驻工程规则与 42 个技能（200+ 来源）。支持 GitHub/Jira/Linear 三种 issue tracker，内置 GDPR/HIPAA 等 6 种合规框架审查。环境编排、工作记忆、curation 默认关闭，需 devflow init 显式开启。要求 Node.js 22+，通过 npx 安装。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 23 个专职 agent 与编排器，模型按 Opus/Sonnet/Haiku 分工
-- 最多 20 个并行 Review agent，覆盖安全、架构、性能等维度
-- 工作记忆、决策/陷阱记录与团队知识库（OKF v0.3 格式）跨会话持久化
-- HUD 显示上下文用量、成本与配额；合规覆盖 GDPR/HIPAA/PCI DSS/SOC 2/ISO 27001/SOX
+- 23 个专职 agent 与最多 20 个并行 Review agent（含 severity 与置信度评分）
+- 跨重启与 /clear 的工作记忆（8KB 上限，默认关闭）
+- 42 个技能、20 个插件按需安装，支持 shadowing 覆盖
+- 内置 GDPR/HIPAA/PCI DSS/SOC 2/ISO 27001/SOX 合规审查
 
 ## 适用场景
 
-- 让多个专职 agent 分工协作完成一个功能从计划到发布的流程
-- 团队通过 Git 共享编码模式、约定与踩坑记录
-- 对涉及受监管数据的代码自动触发合规审查
-- 在 HUD 上监控模型用量与配额重置时间
+- 用 Claude Code 时希望多 agent 分工与自动代码审查
+- 团队需要跨会话保留决策记录与工程知识库
+- 项目涉及合规场景需要自动触发合规审查
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` `代码审查` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `3f8a2bdf5da8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `494d69a94ff7` · [字段定义](../../DATASET.md)*

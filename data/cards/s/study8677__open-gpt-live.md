@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/study8677/open-gpt-live) · 个人维护 · 中文 README
 
-**可自托管的开源实时语音 AI 会话层参考实现**
+**自托管实时语音 AI 会话层：听、说、可打断**
 
-面向浏览器与 GPT 类模型基础设施之间的语音会话层，提供可自托管的参考实现：浏览器端采集音频与 VAD，经类型化 WebSocket 协议连接 Gateway，编排流式 STT、流式 LLM 回复、分句 TTS 播放与打断传播。模型通过 provider 接口替换，默认走 OpenAI 兼容 API；另有实验性 Docker profile 用 Ollama、faster-whisper 与 Kokoro 做本地推理。不含认证、计费、多租户与长期记忆，会话历史仅存于当前连接。
+一个可自托管的实时语音 AI 参考实现，连接浏览器音频与 GPT 类模型基础设施。浏览器端提供 VAD、实时转写、流式 LLM 回复与可打断的 TTS 播放，各环节通过可检视的 TypeScript WebSocket 协议连接；LLM、批量 STT、流式 STT、TTS 均置于可替换的 provider 适配接口之后。提供 pnpm 源码运行与实验性 Docker 本地 AI 档（Ollama + faster-whisper + Kokoro）。限制包括：会话历史仅存于当前连接、无认证/计费/多租户、实时 STT 适配器仅支持 OpenAI 协议、Chromium 为已验证浏览器基线。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 可检查、可替换的类型化 WebSocket 会话协议（packages/protocol）
-- 自适应浏览器 RMS VAD 与 400 ms PCM pre-roll 首音节保护
-- 每轮延迟遥测面板：首转录、首 token、首音频、噪声底与阈值
-- 实验性本地 AI profile：Ollama LLM + faster-whisper STT + Kokoro TTS
+- 浏览器 VAD、流式 STT、流式 LLM 回复与可打断 TTS 的完整语音回合链路
+- LLM/STT/TTS 均在 provider 接口之后，可替换模型
+- 逐回合延迟遥测：首转写、首 token、首音频、噪声底与阈值面板
+- 实验性本地 AI 档：Ollama + Speaches/faster-whisper/Kokoro，无需 OpenAI key
 
 ## 适用场景
 
-- 自建一套可打断、带实时字幕的语音对话管道
-- 为语音会话层做二次开发时参考可检查的协议与事件流
-- 在无云 API key 环境下用本地模型跑语音链路（实验性）
-- 测量并调优语音链路各环节延迟
+- 自托管搭建可打断的实时语音对话应用
+- 作为语音会话层参考实现，替换自己偏好的 LLM/STT/TTS 提供方
+- 无云 API key 时用本地容器跑通语音 AI 流程
+- 测量并调优语音回合的首响应延迟
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  An open voice-AI session layer that can listen, speak, and be interrupted.
+> L9:  Browser VAD, live transcripts, streamed LLM responses, and TTS playback—connected by a typed WebSocket protocol you
 > L99: OpenGPT Live is a self-hostable realtime voice AI reference implementation for the session layer between browser au
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d5c0146b99a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `735e09d066a8` · [字段定义](../../DATASET.md)*

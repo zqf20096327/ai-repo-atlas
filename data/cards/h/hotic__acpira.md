@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
 
-**为 coding agent 提供的本地工作台：统一运行与管理多个 agent**
+**编程 agent 的原生工作台：统一运行多种 coding agent 与内置 agent**
 
-基于 ACP 协议、Rust 编写的编码 agent 工作台：通过各厂商官方 CLI 运行 Claude Code、Codex、Kimi Code 等外部 agent，保留其自身 harness；对仅有模型 API 的场景提供内置 agent（读文件、改代码、执行命令、联网搜索、规划）。同一引擎支持桌面应用、VS Code/Cursor/IntelliJ 插件及 iOS/Android 配对手机端。提供插件系统（agent 可自写插件、逐版本确认回滚）、@提及跨 agent 委派、SSH 远程与扫码配对。桌面端 macOS/Windows/Linux 提供 Releases 下载。
+以 Rust 核心构建、基于 ACP（Agent Client Protocol）的工作台：可运行 Claude Code、Codex 等官方 agent CLI（保留其各自 harness），并自带一个内置 agent，可接任意 OpenAI 或 Anthropic 兼容端点。同一引擎支撑桌面应用、VS Code/Cursor/IntelliJ IDEA 插件及 iPhone/Android 配对应用；提供跨 agent 委派（@name）、热插拔可自扩展插件、SSH 远程文件夹与设备配对、会话内 diff/审批/排队等执行记录机制。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通过 ACP 连接 Claude Code/Codex 等 CLI，保留各 agent 自身工具与上下文管理
-- 内置 agent 支持任意 OpenAI/Anthropic 兼容端点
-- 自扩展插件系统：agent 可起草插件，用户确认后即时生效、可回滚
-- 桌面/IDE 插件/手机端共用同一引擎，SSH 远程与扫码配对免账号
+- 通过 ACP 接入 Claude Code、Codex、Kimi Code 等多种官方 agent CLI，各自保留其 harness
+- 内置 agent 支持任意 OpenAI 或 Anthropic 兼容端点
+- 热插拔插件系统：agent 可自行起草插件，每个版本需确认、可回滚，带安全模式
+- SSH 远程文件夹与手机扫码配对，无需账号，LAN/Tailscale/中继均端到端加密
 
 ## 适用场景
 
-- 在同一界面中管理多个编码 agent 的会话与执行记录
-- 用手机扫码远程批准/追加电脑上的 agent 任务
-- 为只有模型 API 的场景运行内置编码 agent
-- 通过插件为 agent 添加工具、hooks 与专属 agent
+- 在一个界面中集中管理多个编程 agent 的会话与执行记录
+- 为只有 API 没有官方 CLI 的模型使用内置 agent 完成读写代码与运行命令
+- 通过手机远程查看和驱动电脑上的 agent 会话、审批与终端
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L9: **A native workbench for coding agents.**
+> L2:  A native workbench for coding agents.
+> L11: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or 
 > L89: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
-> L125: The **Acpira** agent is built in and needs only a model endpoint and its key; see Built-in agent. Other agents are
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a30b2a0b624e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e6a988098685` · [字段定义](../../DATASET.md)*

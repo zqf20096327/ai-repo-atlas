@@ -2,9 +2,9 @@
 
 ⭐ 30 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/Readplace/readplace.com) · [官网](https://readplace.com/) · 个人维护
 
-**免费 read-it-later 应用：保存文章稍后阅读，无第三方跟踪**
+**免费 read-it-later 应用：存文章、稍后读、无第三方追踪**
 
-面向个人读者的稍后读应用，用于保存文章、AI 研究来源与邮件链接，标榜无第三方跟踪。技术上以超媒体为核心：同一 URL 空间通过内容协商同时服务浏览器（HTML）与浏览器扩展（Siren），服务端渲染、无客户端状态库；异步任务采用 Command→Event 架构，部署在 AWS 托管服务上（Lambda/DynamoDB/EventBridge），用 Pulumi 管理。开发流程中以 Claude 作为 CI Agent 审查 PR、修复 CI、合并冲突。提供 pnpm 安装依赖与 Playwright E2E 测试套件。
+由 js-cookie 作者基于十年个人阅读系统开发的免费稍后读应用，支持保存文章、AI 研究来源和 newsletter 链接。架构上以单一 URL 空间同时服务浏览器（HTML）与浏览器扩展（Siren hypermedia，内容协商分发）；页面服务端渲染，交互全部为表单提交/链接导航，无 React 与客户端状态库。异步任务采用 Command→System→Event 模式，运行在 AWS Lambda/DynamoDB/EventBridge/SQS 等托管服务上，以 Pulumi 管理。开发流程中集成 Claude 作为 agent 自动审查 PR、修 CI、解决冲突。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一 URL 空间经内容协商同时服务浏览器与扩展（HTML/Siren）
-- SSR + 表单提交，零客户端 JavaScript 也可工作
-- 基于 AWS 托管服务的 Command→Event 异步架构，Pulumi 部署
-- Claude 作为 CI Agent 审查每个 PR 并可响应 @claude 评论
+- 同一 URL 空间通过内容协商服务浏览器与扩展（HTML/Siren）
+- 无客户端 JS 的 SSR 架构，POST-Redirect-Get，无 React 与 JSON API
+- Claude 通过 GitHub Actions 自动审查 PR、修 CI、按 @claude 响应 issue
+- 共享文章的 redirect 劫持防护：以重定向落地页为文章身份
 
 ## 适用场景
 
-- 保存文章和阅读来源，等有空时再读
-- 替代带第三方跟踪的稍后读服务
-- 研究超媒体与 serverless 架构的工程实践
+- 保存文章和 newsletter 链接，稍后集中阅读
+- 阅读时不想被第三方追踪
+- 为 AI 研究收集来源链接
 
 ## 场景标签
 
- · 领域:阅读/生产力工具
+ · 领域:阅读工具/内容收藏
 
 ## 证据(README 行号)
 
 > L3: A free read-it-later app. Save articles, read them later. Built from a personal reading system refined over 10 years
-> L43: Claude reviews every PR, fixes CI failures, resolves merge conflicts, and applies high-priority review comments — a
+> L7: Built in public, with Claude as a working agent in the pipeline.
+> L45: Claude reviews every PR, fixes CI failures, resolves merge conflicts, and applies high-priority review comments — a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a3a2b951decc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `192a1042b1b3` · [字段定义](../../DATASET.md)*

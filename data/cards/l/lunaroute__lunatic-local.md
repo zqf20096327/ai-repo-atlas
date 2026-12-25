@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
-**纯 Rust 单二进制本地推理服务器：跑 LLM、视觉与语音转写**
+**在本地硬件运行 agent 背后模型的推理服务器**
 
-由 LunaRoute 开发的本地 AI 推理引擎，以单个 Rust 二进制提供 HTTP 服务：支持 GGUF 量化的 LLM 与视觉模型、决策类端点（/v1/decisions、/v1/systemone）以及语音转写（/v1/audio/transcriptions），提供 OpenAI/Anthropic 兼容 API。内置手写 Metal/CUDA/Vulkan 内核，无 Python 与 cuBLAS/NCCL 依赖；附 probe 命令探测本机 GPU 与内存并给出可运行模型清单。预编译包覆盖 macOS Apple Silicon 与 Linux CUDA/Vulkan，亦可 cargo 从源码构建（Rust 1.85+）。另提供可嵌入的 lunatic-asr Rust crate。
+单二进制的本地推理引擎与 OpenAI 兼容服务器：为 Claude Code、Codex 等编码 agent 或自建 agent 提供生成与工具调用端点，同一模型权重共享 GPU 前缀缓存，并可经 /v1/decisions 端点输出结构化决策（是/否概率、评分）。原生 Metal、CUDA、Vulkan 内核覆盖 Apple Silicon、NVIDIA、AMD 与 Intel Arc，支持 MTP/DFlash 投机解码、GGUF 权重缓存与 MoE 专家流式读取，配套 probe/catalog 命令按硬件估算模型适配。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单二进制运行，无 Python、cuBLAS、NCCL 及外部依赖（macOS）
-- 原生 Metal 4 / CUDA / Vulkan 1.3 内核，覆盖 23 种 GGUF 量化
-- 同一加载模型同时提供 Chat 与决策端点，共享 GPU 前缀缓存
-- 提供 AGENTS.md 指南供 Claude Code、Codex、Cursor 等 agent 自动化部署
+- 暴露 OpenAI Responses 与 Anthropic Messages 兼容端点，流式工具调用
+- 生成与决策两种模式共享同一模型权重与 GPU 前缀缓存
+- 原生 Metal/CUDA/Vulkan 内核，支持多 GPU（TP=2/4）与 MoE 专家 NVMe 流式加载
+- probe/catalog 命令按硬件估算内存占用与量化预设
 
 ## 适用场景
 
-- 在本机 GPU 上启动 OpenAI/Anthropic 兼容的推理 API 服务
-- 运行 Whisper/Cohere Transcribe 等模型做本地语音转写
-- 用 probe 命令查看本机硬件能运行哪些模型与量化版本
-- 在 Rust 应用中嵌入 GPU 语音转写能力
+- 让编码 agent 在自己机器上读取文件、改代码、跑测试
+- 用同一模型对失败测试路由或给修复方案打分
+- 本地运行语音转写、说话人分离与文本转语音
+- 16 GB 内存预算下选择合适量化运行 35B 级 MoE 模型
 
 ## 场景标签
 
-`语音识别` `推理引擎` · 领域:感知与多模态
+`推理引擎` `语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5:  Zero-bloat, bandwidth-saturated local AI inference in Rust.
-> L16: - **Single binary, zero bloat:** Pure Rust — no Python, `cuBLAS`, `NCCL`, or external deps on macOS.
-> L89: Point any SDK, IDE, or CLI tool at `OPENAI_BASE_URL=http://127.0.0.1:8080/v1` or `ANTHROPIC_BASE_URL=http://127.0.0
+> L17: `lunatic-local` runs the model behind your agent on your own hardware. Connect **Claude Code**, **Codex**, **Pi**, 
+> L22: - **Find a model that fits.** `lunatic-local probe` estimates memory use for your hardware. Native Metal, CUDA, and
+> L87: |Generation|Code, explanations, or tool calls on supported models|`/v1/responses` · `/v1/messages` · `/v1/chat/comp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `9108954c4581` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dfefbcf2f576` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/nocobase/NocoReach) · [官网](https://www.nocobase.com/solution-reach/) · 组织维护 · 中文 README
 
-**AI 增长运营平台：发现增长机会并交由 Agent 执行**
+**AI 增长运营平台：每日找增长机会交由 agent 执行**
 
-基于 NocoBase Core 构建的 AI 增长运营平台，自托管运行。接入 GA4、Search Console、AI 搜索（ChatGPT、Google AI Overviews）、社区与竞品等数据源，通过 44 条内置规则每日分析数据变化，由 AI 对变化给出处置判定并撰写营销机会。将值得执行的写作与优化任务通过 Runner 交给 Claude Code、Codex 等编码 Agent，发布前需人工审核，上线后第 7/28 天自动比较流量影响。
+连接 22 个数据源（GA4、Search Console、Google Trends、AI 搜索、社区与竞品等），每天按 44 条内置规则分析数据变化，AI 对每条变化给出处理判定并写成带证据的机会；营销动作交给 Claude Code / Codex 等 coding agent 通过 Runner 在本机或服务器执行，12 个内置 playbook 覆盖研究、内容创作与优化；发布前需人工审核，第 7/28 天自动对比搜索点击效果。Docker 一键安装或源码运行，支持自托管。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 接入 22 类数据源，含搜索引擎、AI 搜索、社区与竞品数据
-- 44 条内置分析规则，AI 为每项变化给出处置判定与证据
-- 通过 Runner 在本地或服务器并发运行编码 Agent，含 12 个内置 playbook
-- 自托管部署，数据留在自有服务器，可选任意模型与 Agent
+- 连接 22 个数据源，44 条内置规则每日分析变化
+- coding agent（Claude Code/Codex）经 Runner 并发执行营销任务
+- 发布前人工审核，上线后第 7/28 天自动对比效果
+- 支持 SKILL.md 技能、分析规则与 playbook 自定义
 
 ## 适用场景
 
-- 集中管理关键词、流量与 AI 搜索可见度数据
-- 让编码 Agent 按 playbook 执行内容创作与站点优化
-- 上线后自动对比页面搜索点击与浏览量变化
+- 每天从搜索、AI 搜索与社区数据里找可执行的营销机会
+- 让 agent 批量写文章和改页面，我审核后再发布
+- 自托管地把站点流量、关键词与竞品数据放一个系统里管理
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 mid · 依据 README sha `907d5b4d32e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e3812bc28740` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Shell · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/pmady/llmops) · 个人维护
 
-**LLMOps 工具、框架与资源的策展清单**
+**面向 LLM 运维从业者的 LLMOps 工具与资源策展清单**
 
-Awesome 风格的 LLMOps 资源目录：按模型、推理与服务、编排、Agent 框架、训练与微调、Prompt 工程、向量检索与 RAG、监控观测、安全、数据管理、性能优化、开发工具、LLMOps 平台等类别收录工具与项目条目，多以表格列出名称、简介与 Star 数。面向从事大语言模型运维与开发的读者，还包含 LLMOps 与 MLOps 的概念对比说明及学习资源链接。清单本身为 Markdown 文档，无安装运行流程。
+以表格形式组织的 LLMOps 资源聚合清单，按生命周期环节分类收录条目：模型（通用/多模态/音频）、推理与部署、编排、Agent 框架、训练与微调、提示工程、向量检索与 RAG、可观测性、安全、数据管理、优化与开发工具。每节附 LLMOps 概念说明与 LLMOps/MLOps 对比表，并按月更新新增与趋势条目。条目本身为其他项目链接，本仓库不含可安装代码。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Awesome 风格的 LLMOps 资源目录：按模型、推理与服务、编排、A
 
 ## 能力要点
 
-- 按 10 余个类别组织 LLMOps 工具与框架条目
-- 收录 LLM、多模态、音频基础模型条目
-- 含 LLMOps 与 MLOps 概念对比表
-- 跟踪近期新增与趋势条目
+- 按 LLMOps 生命周期十余个类别组织条目
+- 收录模型、推理引擎、Agent 框架、可观测性、安全等工具条目
+- 提供 LLMOps 概念定义与 MLOps 对比表
+- 按月更新新增条目与趋势板块
 
 ## 适用场景
 
-- 为 LLM 项目选型时查找推理、微调、监控等工具
-- 了解 LLMOps 各环节可用的开源项目
-- 按类别浏览 Agent 框架与安全工具生态
+- 为生产部署 LLM 应用时查找各环节的运维工具
+- 按推理/微调/监控等分类检索开源项目
+- 了解 LLMOps 生态的工具版图
 
 ## 场景标签
 
@@ -37,6 +37,7 @@ Awesome 风格的 LLMOps 资源目录：按模型、推理与服务、编排、A
 
 ## 证据(README 行号)
 
+> L1: # Awesome LLMOps Awesome
 > L9:  🚀 The Ultimate Curated List of LLMOps Tools, Frameworks, and Resources
 > L10:  A comprehensive collection of the best tools, frameworks, models, and resources for Large Language Model Operation
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `47cb912ffa71` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bbcef529a4e9` · [字段定义](../../DATASET.md)*

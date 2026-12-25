@@ -1,10 +1,10 @@
 # zenineasa/Konjugate
 
-⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 个人维护
+⭐ 51 · JavaScript · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zenineasa/Konjugate) · [官网](https://konjugate.com) · 组织维护
 
-**把动力系统画成图并用 C++ 引擎仿真的桌面/浏览器应用**
+**用图加 LaTeX 方程建模动力系统的本地仿真工具**
 
-Konjugate 将集中式微分方程组拆成节点与关系组成的图，每条关系用 LaTeX 写方程，由原生 C++ 引擎求解；内置显式、自适应、刚性（Rosenbrock）、多步（BDF）与辛方法。运行中可改参数、fork 分支，可拟合测量数据、通过 MQTT/OPC UA 接入实时数据构成数字孪生，并导出 C++/Python/FMU。macOS 走 Homebrew/DMG，Windows 走商店/安装包，Linux 走 apt/AppImage，另有浏览器版（浏览器版省略 C++ providers、FMU、add-on 与 Model Assistant）。目前为公开 beta，引擎、文件格式与界面在版本间仍会变动。
+以图结构组织集总参数常微分方程模型：节点承载状态，关系上直接书写 LaTeX 方程，由原生 C++ 引擎求解，内置显式、自适应、刚性（Rosenbrock）、多步（BDF）与辛积分方法。运行中可改参、分叉运行分支；支持拟合实测数据、经 MQTT/OPC UA 对接实时系统作为数字孪生、从 CSV 提出因果结构建议、导出 C++/Python/FMU/SSP。适用于 ODE 系统，不适用于 PDE 与需指标约简的非因果模型。桌面版覆盖 macOS/Windows/Linux，浏览器版省略 C++ providers、FMU 与 Model Assistant。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Konjugate 将集中式微分方程组拆成节点与关系组成的图，每条�
 
 ## 能力要点
 
-- 图式建模：节点持状态、关系带 LaTeX 方程，组件可复用
-- 运行中转向与 fork，多模型分块并行求解
-- 数据驱动：拟合参数、从 CSV 做因果推断提议结构、MQTT/OPC UA 数字孪生
-- 导出 C++/Python/FMI 2.0 与 3.0 FMU，项目格式公开文档化（MPL 2.0）
+- 图式建模：节点存状态，关系上以 LaTeX 写方程，组件可复用
+- 运行时可改参、分叉运行并对比分支；大模型分区并行求解
+- 数字孪生：经 MQTT/OPC UA/数据日志连接实时系统并预报
+- 导出独立 C++/Python 代码与 FMI 2.0/3.0 FMU，MPL 2.0 许可
 
 ## 适用场景
 
-- 把热网络、电路、机构等集总参数系统建模并仿真
-- 接入传感器数据让模型跟随真实系统做数字孪生
-- 从时序 CSV 出发让工具提议变量间的方程再人工审核
-- 把模型导出为 FMU 或 C++ 代码在别处使用
+- 把热网络、电路、控制器等系统画成图并用方程仿真
+- 把模型连接到实时测量数据做数字孪生
+- 从 CSV 时间序列出发让工具建议变量间的因果结构
+- 把模型导出为 FMU 或 C++/Python 代码用于其他流程
 
 ## 场景标签
 
- · 领域:工程仿真/科学计算
+ · 领域:工程仿真/系统建模
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `eb73d40c3091` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e85f4c8feee8` · [字段定义](../../DATASET.md)*

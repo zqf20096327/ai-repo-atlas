@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Delta-ChatBot) · 个人维护
 
-**对上传 PDF/TXT 文档提问的 Streamlit 问答应用**
+**上传 PDF/TXT 文档后用 RAG 对话问答的 Streamlit 应用**
 
-基于 Streamlit 的单用户本地文档问答应用：加载上传的 PDF 与 UTF-8 文本，按 256 字符/32 重叠切分，经嵌入与 Chroma 向量库检索后交给对话式 LangChain 链生成回答，并可展开面板查看被检索的原文段落。模型与嵌入调用外部的 OpenAI 或 Hugging Face 服务，API key 仅传入对应客户端不写入环境变量，上传文件在独立临时目录解析后删除。需 Poetry 与 provider 凭据方可运行，仓库无开源许可。
+基于 Streamlit 的本地单用户文档问答应用：上传 PDF 或 UTF-8 TXT 文件后，文档被解析、按 256 字符（重叠 32）分块、生成嵌入并存入 Chroma 向量库，用户在聊天界面提问并可展开来源面板查看检索到的原文段落。模型选择 OpenAI 或 Hugging Face，密钥在侧边栏输入并直接传给 provider client，不写入环境变量；每次上传使用独立临时目录并在解析后删除，文档集对应独立 Chroma collection。需要 uv 与外网连接，无在线演示。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- PDF/TXT 上传、分块、Chroma 检索与对话式问答的完整流程
-- 支持在侧栏选择 OpenAI 或 Hugging Face 模型
-- 回答可展开查看检索到的源文档段落
-- API key 按会话传入客户端，上传文档使用隔离的 Chroma collection
+- PDF/TXT 上传→分块→嵌入→Chroma 检索→对话问答的完整链路
+- 支持 OpenAI 与 Hugging Face 两种模型来源，侧边栏切换并输入密钥
+- API key 直接传入 provider client，不写入环境变量
+- 检索片段可在来源文档面板中查看
 
 ## 适用场景
 
-- 对上传的 PDF 报告或文本资料进行问答
-- 本地单用户环境下检索并核对文档出处
+- 本地对自己上传的 PDF 报告或文档提问
+- 查看回答所引用的原文片段以核对出处
+- 单用户会话中切换模型与密钥做文档问答实验
 
 ## 场景标签
 
@@ -36,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: A Streamlit application for asking questions about uploaded PDF and plain-text documents. It combines document loadi
-> L20: 1. Choose an OpenAI or Hugging Face model in the sidebar.
+> L5: A Streamlit application for asking questions about uploaded PDF and plain-text documents. It combines document loadi
+> L37: Embedding and language-model calls use the selected external provider. The original model list and API integrations
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3353efa04119` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `85245762f7ad` · [字段定义](../../DATASET.md)*

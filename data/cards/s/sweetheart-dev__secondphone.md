@@ -1,10 +1,10 @@
 # sweetheart-dev/secondphone
 
-⭐ 20 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 组织维护 · 中文 README
+⭐ 20 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 个人维护
 
-**把闲置安卓手机变成 AI 助手可用的 MCP 服务器**
+**让 AI agent 通过 MCP 查看并控制真实 Android 手机**
 
-SecondPhone 将一部 Android 手机转换为 MCP 服务器，使 AI 助手能打开应用、读屏、点击、输入和回复消息。通过 npx 一条命令完成安装，支持 Claude Code、Codex、ChatGPT、Gemini 等多种客户端，经 OAuth 一次性授权。流量经端到端加密中继传输，私钥仅存于手机；内置应用屏蔽列表（默认屏蔽支付/银行类应用）、暂停与撤销控制，无需 root、无需 VPN 或路由器配置。
+开源 Android MCP 服务器：将一台 Android 手机接入 Claude Code、Codex、ChatGPT 等 MCP 客户端，AI 可打开应用、读取屏幕、点击、输入并回复通知。通过 USB 一条命令完成安装（npx），无需 root、无需电脑常驻运行；手机主动外呼经中继转发，仅手机持有私钥。内置应用屏蔽清单（默认屏蔽支付/银行类应用）、暂停/撤销控制，要求 Android 9+ arm64 手机与 Node.js 20+ 电脑。源自 DroidPod（MIT）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ SecondPhone 将一部 Android 手机转换为 MCP 服务器，使 AI 助手能�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一条 npx 命令完成安装，无需 root 与 VPN
-- 端到端加密中继，私钥仅存手机端
-- 默认屏蔽支付/银行类应用，支持暂停与撤销
-- 支持 Claude Code/Codex/ChatGPT/Gemini 等多客户端接入
+- 一条 npx 命令完成 USB 安装，无需 root、无需电脑常驻
+- AI 可打开应用、读屏、点击、输入并回复通知
+- 应用屏蔽清单与 Pause/Revoke 控制机制
+- 端到端加密中继：私钥仅存于手机
 
 ## 适用场景
 
-- 让 AI 助手代为查看通知并回复消息
-- 通过对话控制手机应用执行操作（如计算器、发消息）
-- 屏蔽敏感应用后把闲置手机交给 AI 使用
+- 让 Claude Code 代为操作手机上的应用与消息回复
+- 用备用手机给 AI agent 提供真实的移动端操作环境
+- 通过屏蔽清单限定 AI 不可触碰的支付与银行应用
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ SecondPhone 将一部 Android 手机转换为 MCP 服务器，使 AI 助手能�
 
 ## 证据(README 行号)
 
-> L3: **Give your AI a second phone.**
-> L37: npx -y github:sweetheart-dev/secondphone#v0.4.11 setup --usb --agent claude
-> L60: Every AI uses the same address (Home tab → **MCP URL**) and is approved once.
+> L4: Your AI opens apps, reads the screen, taps, types and replies on an Android phone you choose.
+> L37: npx -y github:sweetheart-dev/secondphone#v0.4.17 setup --usb --agent claude
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `116817bdaf7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9c04bd0ce4af` · [字段定义](../../DATASET.md)*

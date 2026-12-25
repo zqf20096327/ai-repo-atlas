@@ -4,7 +4,7 @@
 
 **面向 DeepSeek Harness 用户的工具包：本地记忆、教程、一键安装与技能库**
 
-iLang 开发、面向 DeepSeek Harness 用户的开源工具包（基于 iLang 与 Mem-Forever，MIT 许可）。核心组件包括：以本地文件加 git 哈希链存储的记忆体（支持备份到私有仓库）、面向新手的四句话教程、按系统选择 bootstrap.ps1/bootstrap.sh 的一键安装流程，以及内置技能库与工程书货架。默认本机模式，出网仅限模型 API 请求与用户主动配置的备份。提供远程 MCP 只读接入与 WebMCP 调用。在 DeepSeek Harness 0.2.2-rc.1 上验证，官方标注为 Developer Preview 可能存在破坏性变更。
+iLang 开发、面向 DeepSeek Harness（DSH）用户的开源工具包，由四部分组成：把用户习惯与决定写成带 git 哈希链的本地记忆文件、四句话式 iLang 新手教程、按系统选择 bootstrap 脚本的一键安装、以及随包内置与持续迭代的技能库。安装采用「粘贴一句话由本地 Agent 执行」的流程，只从官方源装软件，默认本机模式。README 标注在 DeepSeek Harness 0.2.2-rc.1（Developer Preview）上验证，官方提示可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@ iLang 开发、面向 DeepSeek Harness 用户的开源工具包（基于 iLang �
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记忆体以本地文件存储，每笔记忆对应一次 git 提交并构成哈希链
-- 按系统分发 bootstrap.ps1（Windows）与 bootstrap.sh（macOS/Linux）一键安装
-- 提供远程 MCP 服务器（5 个只读工具）与 mcpServers 格式配置
-- 通过 Gitee/GitCode/腾讯 CNB 三处国内镜像与 GitHub 自动同步
+- 本地记忆体：每笔记忆对应一次 git 提交，哈希链作防伪链，可备份到私有仓库
+- 一键安装：Windows 用 bootstrap.ps1、macOS/Linux 用 bootstrap.sh，只从官方源安装
+- 内置技能库与九本工程书（自媒体、出片、一稿多发、SEO 体检、论文链等）
+- 提供远程 MCP 接入（Streamable HTTP、无认证），公开只读 5 个工具
 
 ## 适用场景
 
-- 新电脑上一句话完成 DeepSeek Harness 环境安装与配置
-- 跨窗口/跨设备保留 AI 协作进度与个人偏好记忆
-- 为 Agent 客户端接入 MCP 查询安装指引与技能市场
+- 新电脑上一句话装齐 DeepSeek Harness 环境与工具
+- 跨窗口、跨设备保留 AI 协作进度与个人偏好
+- 新手按四句话教程完成模型配置与人格设定
+- 通过 MCP 客户端查询安装指引与技能市场
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`教程课程` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: iLang 开发、面向 DeepSeek Harness 用户的开源工具包，提供本地记忆、新手教程、一键安装和技能库。
-> L43: **新手教程** · 第一句，先学 iLang。教程不教你用 DSH：第一句让它去读 iLang 运行文件，读完用三句话告诉你学到了什么；第二句让它把你跑起来；第三句配模型，新手默认 deepseek-flash；第四句把灵魂写进
+> L29: 剩下它全包：装环境先问你再动手，放好全套，问几个问题认识你。Windows 走 bootstrap.ps1，macOS 与 Linux 走 bootstrap.sh，由 DSH 按系统选；软件只从官方源装；默认本机模式，什么都不上
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `575b13943983` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `91959c22a649` · [字段定义](../../DATASET.md)*

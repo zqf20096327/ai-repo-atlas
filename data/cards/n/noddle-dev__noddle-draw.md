@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noddle-dev/noddle-draw) · [官网](https://draw.noddle.dev) · 组织维护
 
-**匿名协作画板：无需登录即画，AI 可代改图（BYOK）**
+**免登录在线协作图表白板，AI 协同编辑（自带 API key）**
 
-开源匿名架构图/白板协作应用：打开站点即可绘图，画板 URL 即分享能力，支持共享光标实时协作、形状置顶评论、版本历史与恢复。提供 47 种图形、云厂商图标模板、A* 自动布线连接线与动画效果，可导出 SVG/PNG/GIF/Mermaid 等。AI 联合编辑器（自带 API key）支持对话改图、Mermaid/照片转图，密钥仅存浏览器；另含 MCP server 供 agent 通过 REST API 编辑画板。可通过 Docker 一条命令自托管。
+开源匿名图表协作白板：分享链接即获编辑权，无账号，浏览器内自动生成身份。功能含 47 种图形与云厂商模板、A* 自动路由连接线、实时光标同步与评论线程、版本历史、多页演示模式，以及导入导出 SVG/PNG/Mermaid/draw.io。AI 部分通过 BYOK（key 存于浏览器 localStorage）实现对话式编辑、白板照片转可编辑图形、文本/Mermaid 转图，另提供 stdlib MCP 服务器供 AI agent 经 REST API 编辑画板。自托管需 Docker（FastAPI + React + Postgres，无 DATABASE_URL 时退化为文件存储）。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 免注册链接分享与 WebSocket 实时协作（光标/评论/版本历史）
-- AI 联合编辑器 BYOK：对话改图、Mermaid/照片转图、右键 AI 增强
-- 内置 MCP server，agent 可通过 REST API 编辑画板
-- Docker 一键自托管，无 DATABASE_URL 时降级为文件存储
+- 匿名链接即权限的实时协作（WebSocket 同步、评论、版本历史）
+- AI co-editor：对话编辑、白板照片转图形、Mermaid 转图，key 仅存浏览器
+- 内置 stdlib MCP 服务器，agent 可经 REST API 操作画板
+- 导出 SVG/PNG/GIF/Mermaid，可导入 draw.io 与 SVG
 
 ## 适用场景
 
-- 团队临时共享白板讨论架构图，无需账号
-- 把白板照片或 Mermaid 文本转成可编辑图形
-- 让 AI 按自然语言指令修改架构图
-- 自托管部署作为内部图表协作工具
+- 团队无需注册即可共享链接协作画架构图
+- 拍照白板一键转成可编辑图形
+- 让 AI agent 通过 MCP 生成和修改画板
 
 ## 场景标签
 
- · 领域:协作工具/图表绘制
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: **Open-source anonymous diagram board** — structured shapes and smart
 > L11: Excalidraw, plus an AI co-editor that edits the board with you (bring your
-> L27:  AI-Noddle chat (BYOK) : describe a change, and the board is edited for you. Your own key stays in your browser. Th
+> L118: - 🧩 **Agent-friendly** — a stdlib MCP server (boards as
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `bddee14b8950` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e48f387a2b1c` · [字段定义](../../DATASET.md)*

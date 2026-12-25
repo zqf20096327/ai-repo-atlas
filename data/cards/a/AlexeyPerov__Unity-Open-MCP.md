@@ -2,9 +2,9 @@
 
 ⭐ 22 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AlexeyPerov/Unity-Open-MCP) · 个人维护
 
-**让 AI agent 操控 Unity 的 MCP 工具集**
+**为 Unity 用户提供连接 AI agent 的 MCP 工具集，控制游戏对象与场景**
 
-面向 Unity 项目的 MCP 实现工具集，提供 270+ 带类型工具，充当 AI agent（Claude Code、Cursor 等）与 Unity 编辑器之间的桥梁：编辑 GameObject、场景、prefab、材质与包域，变更走 checkpoint→mutate→validate 流程；agent 可在运行中的游戏上模拟点击、输入、手势做 playtest 并生成 Markdown 报告，发现的问题可保存为无需模型即可回放的场景文件。支持在线、headless 与离线三种执行方式，需要 Unity 2022.3 LTS+ 与 Node.js 18+。
+面向 Unity 开发流程的开源 MCP 实现集合：提供 270+ 类型化工具，供 Claude Code、Cursor 等外部 AI agent 通过 MCP 协议读取与修改 GameObjects、场景、prefab、材质、脚本等资产，并驱动正在运行的 Unity 游戏进行自动化测试（读取屏幕文本、模拟点击拖拽、生成 Markdown 测试报告）。变更按 checkpoint→mutate→validate 流程执行，支持 live/headless/offline 三种运行方式。要求 Unity 2022.3 LTS 及以上与 Node.js 18+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 270+ 带类型工具，带安全门控的变更流程（checkpoint→mutate→validate）
-- agent 模拟测试者操控运行中的游戏并产出可回放的场景文件与报告
-- 支持 live、headless、offline 执行与 CI/CLI 流程
-- 一条命令完成包 pin、MCP 配置与 agent skill 安装
+- 270+ 类型化 MCP 工具，覆盖资产编辑、场景操作、测试与诊断
+- agent 自动化 playtest：模拟手势、按标签点击、生成含截图与错误的报告
+- 变更安全门控：checkpoint→mutate→validate→delta 带回归检查
+- 支持 live Editor、headless 与 Unity 关闭时离线读取资产
 
 ## 适用场景
 
-- 让 AI agent 帮我自动化编辑 Unity 场景与 prefab
-- 对游戏做自动化回归测试并生成审查报告
-- 在 CI 中加入基于 agent 的健康检查与回归门控
+- 让 AI agent 辅助编辑 Unity 场景与 prefab
+- 对游戏 UI 做自动化冒烟测试并生成报告
+- 在 CI 中执行回归门控与基线校验
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L11: Unity Open MCP is one of the broadest open-source MCP implementations for Unity,
-> L12: with **270+ typed tools** in a production-oriented automation stack. Safety-gated
+> L12: Unity Open MCP is one of the broadest open-source MCP implementations for Unity,
+> L13: with **270+ typed tools** in a production-oriented automation stack. Safety-gated
+> L113: Requires **Unity 2022.3 LTS or newer** and **Node.js 18+** for the MCP server.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `749ca397805d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e7cbf13a42c1` · [字段定义](../../DATASET.md)*

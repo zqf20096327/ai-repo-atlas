@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Kanaries/ml) · [官网](https://ml.kanaries.net/docs) · 组织维护
 
-**JS/TS 版 scikit-learn 风格机器学习库：浏览器与 Node.js 直接训练运行**
+**面向 JS/TS 开发者的 scikit-learn 风格机器学习库**
 
-零依赖的 JavaScript/TypeScript 经典机器学习库，采用 scikit-learn 风格 API，覆盖 93 个估计器与 65 个转换器（对照 scikit-learn 1.5 的覆盖率分别为 78.8% 与 73.9%），功能包括分类、回归、聚类、降维、TF-IDF 文本特征与异常检测。模型经 JSON 序列化后可在浏览器 localStorage、边缘 KV 与 Node.js 间保存恢复；支持 Web Worker/worker_threads 异步执行与子路径导入。面向在浏览器、Node.js 或边缘运行时做表格数据的开发者，无需 Python 后端或原生编译模块。
+零依赖的 JavaScript/TypeScript 经典机器学习库，提供 scikit-learn 风格 API：覆盖 93 个估计器与 65 个转换器，涵盖分类、回归、聚类、降维、TF-IDF 文本特征与异常检测。模型可通过 JSON 序列化在浏览器 localStorage、边缘 KV 与 Node.js 间保存恢复；支持 Web Worker/worker_threads 异步执行，可运行于浏览器、Node.js 及 Cloudflare Workers、Vercel Edge 等边缘运行时，无需 Python 后端或 node-gyp 原生编译。面向在 JS 环境处理表格数据的开发者。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 93 个估计器与 65 个转换器，通过 scikit-learn fixture 对比测试验证一致性
-- model.toJSON()/loadModel() 的 JSON 模型持久化，跨浏览器与 Node.js 使用
-- 运行于浏览器、Node.js、Cloudflare Workers/Vercel Edge 等边缘运行时，零运行时依赖
-- utils.asyncMode 将同步计算放入 Web Worker/worker_threads 并返回 Promise
+- 覆盖 scikit-learn 1.5 中 78.8% 估计器与 73.9% 转换器，并有 fixture 一致性测试
+- Pipeline 与 ColumnTransformer 组合式流水线，model.toJSON()/loadModel() 跨环境序列化
+- 含 HistGradientBoosting、XGBoost 风格、IsolationForest、DBSCAN/HDBSCAN 等算法实现
+- 发布 llms.txt、agent catalog.json 与搜索端点供编码代理读取
 
 ## 适用场景
 
-- 在浏览器端直接训练和运行分类、聚类模型
-- 在没有 Python 后端的环境中做表格数据回归与异常检测
-- 在边缘运行时部署轻量机器学习推理
-- 在 JS/TS 项目中做 TF-IDF 文本特征提取与朴素贝叶斯分类
+- 在浏览器或 Node.js 中做表格数据的分类、回归与聚类
+- 无 Python 后端的前端异常检测（IQR/Z-score/Isolation Forest）
+- 在边缘运行时部署训练好的 JSON 模型
+- RFM 客户分群等交互式分析工具
 
 ## 场景标签
 
- · 领域:机器学习/数据科学工具库
+ · 领域:机器学习/数据科学
 
 ## 证据(README 行号)
 
 > L10: **@kanaries/ml** is a zero-dependency classical machine learning library for JavaScript and TypeScript with a **sci
-> L16: - **78.8% scikit-learn estimator parity** — 93 estimators and 65 transformers across 30+ modules, verified by fixtu
+> L31: `@kanaries/ml` focuses on **classical tabular, clustering, anomaly-detection, and text ML** — the scikit-learn side
+> L35: |**@kanaries/ml**|Classical ML with a scikit-learn-style API (zero deps, pure TS)|You work with tabular data, clust
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `e5af1bef33f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c0ecb572b006` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
 
-**统一运行 Claude Code、Codex 等编码代理的开发环境**
+**统一运行多种编码 agent 的开发环境（ADE）**
 
-RustCode 是一个代理式开发环境（ADE）：通过一个应用和一条 `rustcode` 命令运行 Claude Code、Codex、Gemini CLI、OpenCode、Pi 及其自带 harness，将线程、项目、设置与用量数据集中管理。每个线程可单独选择代理、模型与 effort，可在独立 git worktree 中运行，代理之间可相互启动与通信。安装脚本同时提供桌面应用与终端 UI；内置 harness 支持 Ollama 本地模型并带 OS 沙箱。许可为 Apache 2.0。
+RustCode 是面向已有编码 agent 的开发环境：一个应用和一条 rustcode 命令运行 Claude Code、Codex、Gemini CLI、OpenCode、Pi 或内置 harness，把线程、项目、设置与用量数据集中管理。每条线程可选择 agent、模型与 effort，可在独立 git worktree 中运行，agent 之间可互相启动和通信。桌面应用另有 rustcode 终端 UI，可通过 ACP over stdio 提供服务。安装方式为官方安装脚本（macOS/Linux/Windows），许可证 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ RustCode 是一个代理式开发环境（ADE）：通过一个应用和一条 `
 
 ## 能力要点
 
-- 一个应用与 `rustcode` 命令统一运行多种编码代理
-- 线程级选择代理、模型与 effort，支持 git worktree 隔离
-- 代理间委派：启动并通信其他线程，fan-out 比较
-- 内置 harness 经 Ollama 运行本地模型，带 OS 沙箱
+- 一个应用统一运行 Claude Code、Codex、Gemini CLI、OpenCode、Pi 及内置 harness
+- 线程可选 agent、模型与 effort，支持 git worktree 并行与 agent 间委派
+- 审批、每轮 checkpoint 与变更审查机制
+- rustcode 命令支持 Ollama 本地模型运行与 OS 沙箱
 
 ## 适用场景
 
-- 在统一界面并行管理多个编码代理线程
-- 用 worktree 隔离并行运行代理任务并比较结果
-- 接入 Ollama 本地模型运行代理
+- 在同一个界面里管理多个编码 agent 的会话与用量
+- 用 worktree 并行运行多个 agent 任务并比较结果
+- 通过本地模型（Ollama）在沙箱中运行终端 agent
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  The agentic development environment (ADE) for your coding agents.
 > L10: RustCode is an agentic development environment (ADE) for the coding agents you
-> L35: - **A local agent too.** `rustcode` runs on any model, including local ones
+> L16: ## Install
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `87b1770fbe06` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `29d5b1ca98e3` · [字段定义](../../DATASET.md)*

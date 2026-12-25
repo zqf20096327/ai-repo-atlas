@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pgen0x/azimuth) · 个人维护
 
-**为 AI 交易代理筛选 Solana/Robinhood Chain 流动性池的信号守护进程**
+**给 AI 交易代理筛池子的 Solana/Robinhood 链流动性信号守护进程**
 
-Go 守护进程，持续轮询 Meteora DLMM 与 Uniswap v3/v4 的流动性池发现 API，经多层风险门槛筛选后，以 HMAC 签名的 webhook 把整批候选池交给基于 Hermes 的 AI 交易代理排名与部署。提供四种 Solana 筛选模式与四种 Robinhood Chain 模式、0–100 信念评分、PVP 同名代币检测、部署结果的达尔文式权重学习回路，以及配套 dlmm_monitor.py 退出管理脚本与只读仪表盘。需自行部署 Hermes 代理与受资金的钱包，默认 DRY_RUN，操作真实资金。
+Go 编写的守护进程，持续轮询 Meteora 池发现 API 与 GeckoTerminal/Uniswap GraphQL 网关，对集中流动性池做多层质量过滤（TVL、fee/TVL、持仓集中度、mint/freeze 权限等），将每轮全部通过筛选的池以 HMAC 签名 webhook 批量推送给 Hermes AI 代理排序并部署，另带 0-100 Degen Score 评分、对手代币检测与按池记录盈亏的权重学习回路。Solana 路径含自动出入场，Robinhood Chain 路径默认关闭退出循环；默认 DRY_RUN，转为实盘需交互输入确认短语。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Go 守护进程，持续轮询 Meteora DLMM 与 Uniswap v3/v4 的流动性池发
 
 ## 能力要点
 
-- 持续轮询池发现 API 并批量 HMAC 签名信号，非定时快照
-- 四种 Solana 与四种 Robinhood Chain 筛选模式，独立阈值与仓位预算
-- 部署/平仓日志构成学习回路，动态调整信号权重
-- 内置 DRY_RUN 安全门与 doctor 诊断命令
+- 连续池发现 + 批量 HMAC 签名 webhook 推送，供 AI 代理整批排序
+- 四条 Solana 筛选模式与四条 Robinhood Chain 模式，独立阈值与仓位预算
+- 0-100 Degen Score 与 conviction floor、PVP 同名代币对手检测
+- 部署快照与平仓日志驱动的 darwinian 信号权重重算学习回路
 
 ## 适用场景
 
-- 为 Meteora DLMM 自动筛选并入场 LP 池
-- 让 Hermes AI 代理在整批候选池中排名选优
-- Robinhood Chain 上 Uniswap v3/v4 池的信号筛选与监控
+- 在 Meteora DLMM 上让 AI 代理代管集中流动性仓位
+- 对 Solana 新池按风险门槛做自动筛选与信号推送
+- 为 Uniswap v3/v4 部署准备经 token-audit 过滤的候选池
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Go 守护进程，持续轮询 Meteora DLMM 与 Uniswap v3/v4 的流动性池发
 
 ## 证据(README 行号)
 
-> L3: # Azimuth — Concentrated-Liquidity Pool Signal Daemon for AI Agents
-> L15: and hands an **AI trading agent** (built on
+> L12: **Azimuth** is a Go daemon that watches concentrated-liquidity pools across two
+> L93: - **One install script** — wires the skill, webhook subscription, and
+> L171: Solana RPC with a live read-only test; entry route (deterministic, or Hermes AI
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `4cde605ede10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9c05524908e0` · [字段定义](../../DATASET.md)*

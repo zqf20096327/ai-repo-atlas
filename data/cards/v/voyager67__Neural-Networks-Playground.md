@@ -2,15 +2,15 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/voyager67/Neural-Networks-Playground) · [官网](https://voyager67.github.io/Neural-Networks-Playground/) · 个人维护
 
-**在浏览器中训练小型 MLP 并可视化权重、梯度与决策边界的教学实验台**
+**浏览器中训练并可视化小型 MLP 的交互式学习实验室**
 
-一个可视化优先的机器学习学习环境：用户在浏览器中训练 2D 二分类 MLP（1–4 个隐藏层，每层 2–32 单元），实时观察决策边界、损失曲线与训练准确率，点击神经元查看激活值、偏置、权重与小批量梯度，并可在同一合成数据集上对比 SGD/Momentum/Adam 与 Tanh/ReLU 等配置。全部计算由本地无依赖 JavaScript 引擎完成，无需 API key 与云端模型；另提供 NumPy + Matplotlib 的 CLI 实验轨，输出 JSON/CSV/PNG 结果。内置学习指南与数学推导文档，并声明训练指标不代表泛化性能。
+一个本地优先的神经网络教学实验室：浏览器端用无依赖 JavaScript 引擎训练 2D 二分类 MLP，可视化决策边界、神经元激活、权重与梯度，可对比 SGD/Momentum/Adam 等优化器在相同合成数据集上的表现；另附 NumPy + Matplotlib 实验轨道，通过 CLI 生成损失曲线与边界图并导出 JSON/CSV。支持 L2 权重衰减、Dropout、训练/验证分层划分与过拟合检测。托管版经 GitHub Pages 部署，本地运行需静态服务器，Python 轨道需 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 浏览器内训练 MLP，实时可视化决策边界、权重、激活与梯度
-- 同一数据集上对比多种优化器与激活函数配置并导出 CSV
-- 无依赖 JavaScript 引擎 + NumPy 参考实现双轨，本地计算无需 API key
-- 模型 JSON 导出/导入，合成数据集可控样本数、噪声与种子
+- 点击神经元查看激活、偏置、权重与最新 minibatch 梯度
+- 四种合成数据集（XOR、同心圆、双螺旋、月牙、高斯团）可调样本量/噪声/种子
+- 优化器对比实验台与 CSV 指标导出
+- 手绘自定义数据集画布、L2/Dropout 正则化与过拟合实时检测
 
 ## 适用场景
 
-- 学习神经网络训练机制时观察决策边界随训练变化
-- 课堂上演示优化器与激活函数对训练结果的影响
-- 用 NumPy CLI 做可复现的小型分类实验并导出图表
-- 调试和理解反向传播与梯度更新过程
+- 可视化理解反向传播与决策边界的形成过程
+- 在相同数据上对比不同优化器与激活函数的效果
+- 教学演示过拟合与正则化（L2、Dropout）的作用
+- 导出模型与实验数据做离线分析
 
 ## 场景标签
 
-`教程课程` `模型训练` · 领域:学习与行业
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L20: Most introductions to neural networks give you equations or a black-box training call. Neural Playground connects t
-> L85: |**Learning guide**|Concepts, equations, glossary, model contract, optimiser notes, and reproducibility advice|
-> L169: Built for learners who want to understand the mechanics behind neural-network training. The screenshot shows the l
+> L4:  An interactive, open-source lab for building, training, and inspecting small neural networks—one weight, gradient, 
+> L16: > **A visual-first machine-learning lab.** Train an MLP in your browser, watch its decision boundary change, inspec
+> L76: |**Synthetic datasets**|XOR, concentric circles, two spirals, interleaving moons, and Gaussian blobs; controllable 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `8e597c2d1736` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9b3724741327` · [字段定义](../../DATASET.md)*

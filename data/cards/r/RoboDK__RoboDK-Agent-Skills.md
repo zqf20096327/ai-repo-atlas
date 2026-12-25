@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/RoboDK/RoboDK-Agent-Skills) · [官网](https://robodk.com/) · 组织维护
 
-**教 AI agent 操作 RoboDK 的技能包：建模、写 API 代码、生成机器人程序**
+**教 AI agent 操作 RoboDK 的技能集：从描述生成机器人程序**
 
-RoboDK 官方发布的 agent 技能集合，以 SKILL.md 格式供 Claude Code 等 AI 编码 agent 读取。包含 7 个技能：robodk-api 代码编写与移植（离线查找 API 签名）、参数化组件构建、站点结构审计、后处理器生成（KRL/RAPID/URScript 等）、驱动器编写、Add-in 打包，以及唯一可操作真实硬件的 robodk-real-robot-control。运行需已安装 RoboDK 与 Python 3.9+，通过符号链接安装到 agent 技能目录。部分技能有专有许可例外。
+RoboDK 官方发布的 agent 技能集合，以 SKILL.md 形式供 Claude Code 等支持该格式的 AI 编码 agent 读取。包含 9 个技能，覆盖 RoboDK API 代码编写与移植、参数化单元组件建模、工位结构审计、后处理器与机器人驱动开发、Add-in/插件构建、自定义运动学库，以及经驱动器控制真实机器人（每次动作需显式确认）。要求已安装 RoboDK 与 Python 3.9+；通过脚本将技能软链接到 agent 的技能目录，或手动复制文件夹。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@ RoboDK 官方发布的 agent 技能集合，以 SKILL.md 格式供 Claude Code �
 
 ## 能力要点
 
-- 7 个 SKILL.md 技能：API 编码、组件构建、审计、后处理器、驱动器、Add-in、真机控制
-- robodk-api 技能捆绑 robodk 包，可离线查找 API 签名
-- 后处理器技能生成 ABB/FANUC/KUKA/UR 等控制器代码
-- 真机控制技能内置动作前显式确认
+- 9 个技能覆盖 API 编码、建模、审计、后处理器、驱动、Add-in、插件、运动学、真机控制
+- robodk-api 技能内置 robodk 包，支持离线查询 API 签名
+- 真机控制技能在每次动作前要求显式确认，其余技能仅限仿真
+- 提供软链接安装脚本，git pull 即可更新技能
 
 ## 适用场景
 
-- 用自然语言描述工位布局，让 agent 搭建并仿真机器人单元
-- 调试与移植基于 RoboDK API 的多语言代码
-- 为各品牌控制器生成并审计后处理器程序
-- 将 Add-in 打包成 .rdkp 分发
+- 用自然语言描述并让 agent 搭建、仿真机器人单元
+- 让 agent 编写或移植 RoboDK API 代码
+- 为 ABB/FANUC/KUKA/UR 等控制器生成真实程序
+- 排查后处理器生成的程序错误
 
 ## 场景标签
 
@@ -39,8 +39,7 @@ RoboDK 官方发布的 agent 技能集合，以 SKILL.md 格式供 Claude Code �
 ## 证据(README 行号)
 
 > L9: RoboDK Agent Skills teach AI agents such as Claude Code how to work with
-> L20: ## The skills
-> L24: |`robodk-api`|Write, port, or debug code against the RoboDK API — Python, C#, C++, MATLAB, TypeScript, C, Visual Ba
+> L34: Each skill's `SKILL.md` documents when to use it, the exact commands and API calls, and the
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 high · 依据 README sha `da51944b93fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `111d986f5b91` · [字段定义](../../DATASET.md)*

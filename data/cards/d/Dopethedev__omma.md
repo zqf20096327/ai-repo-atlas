@@ -2,15 +2,15 @@
 
 ⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Dopethedev/omma) · 个人维护
 
-**为 AI agent 将图像转为结构化文本/JSON 的 CLI 与 MCP 服务器**
+**为 AI agent 提供图像结构化分析的 CLI 与 MCP 服务器**
 
-一个图像感知工具：在 CLI 与 MCP 服务器后共用一个分析引擎，输出 OCR（词级框与置信度）、元数据、调色板与 64×36 空间色彩网格、布局区域，以及可选的视觉问答描述（标记为 untrusted）。除视觉调用外全部离线运行，图像不经明确配置不会离开本机。以 Rust 编写，需 Rust 1.89+ 编译，CI 提供 Linux/macOS/Windows 预编译二进制；OCR 依赖系统 tesseract 5.x（缺失则该子系统为 null）。
+以 Rust 编写的图像感知工具：一个分析引擎同时支撑 CLI 与 MCP 服务器两种前端。核心能力包括基于 Tesseract 的带框 OCR、调色板与 64×36 空间颜色网格、布局区域与 WCAG 对比度测量、表格重建、二维码解码、dHash 感知哈希及多图批量处理；可选通过 OpenAI 兼容端点调用视觉模型回答单条问题。除视觉调用外全部离线运行，输出带 schema 版本的 JSON，不可信内容标记 untrusted，非回环远端需显式配置并强制 HTTPS。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- OCR（Tesseract）含词级框、置信度与阅读顺序，双色块分割取长
-- 调色板、64×36 空间色彩网格与布局区域（九格位置标签）
-- 版本化 JSON 输出（schema_version 1.0），OCR/视觉内容均标记 untrusted
-- MCP 服务器提供 analyze_image / compare_images / omma_capabilities 三个工具
+- Tesseract OCR 输出词级框、置信度、行段块与阅读顺序
+- 调色板、空间颜色网格、WCAG 2.1 对比度与表格重建
+- MCP 服务器提供 analyze_image / compare_images 等工具与 4 个内置 prompt 模板
+- 可选视觉端点：本地（Ollama、llama.cpp、LM Studio、vLLM）或托管 OpenAI 兼容服务
 
 ## 适用场景
 
-- 给纯文本模型提供截图的 OCR 与布局数据
-- 让 agent 通过 MCP 分析并对比图像
-- 本地离线提取图像颜色与文本信息
+- 让只支持文本的模型获得截图中的文字、颜色与布局信息
+- 通过 MCP 把图像分析能力接入 agent 工作流
+- 对比前后两张界面图的像素、颜色与 OCR 差异
+- 离线提取图片文字与二维码而不上传图像
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L10: or hosted. One engine behind a CLI and an MCP server.
-> L45: An image-perception utility: one shared analysis engine behind a CLI and a
-> L46: Model Context Protocol (MCP) server. It measures what an image *is* — text,
+> L7: **Give a text-only model eyes.** `omma` turns an image into structured text and JSON
+> L51: An image-perception utility: one shared analysis engine behind a CLI and a
+> L89: - **MCP Server** — stdio and Streamable HTTP (`omma mcp serve --http 127.0.0.1:8787`),
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `62e6a0459df2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4ff067cfe7ae` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/mybigday/llama.node) · 个人维护
 
-**Node.js 开发者的 llama.cpp 绑定，本地运行 LLaMA 模型**
+**llama.cpp 的 Node.js 绑定，在 Node/浏览器中运行 LLM**
 
-llama.cpp 的 Node.js binding，API 设计与 llama.rn 尽量保持一致，供 Node.js 环境加载 GGUF 模型执行推理。支持 macOS/Windows/Linux 与 Web（WASM/WebGPU），提供 Metal/Vulkan/CUDA GPU 加速变体；除文本补全外还支持类型化决策模型（/v1/systemone API）、多模态输入与实验性 TTS。通过 npm 发布，浏览器构建以可选包 @fugood/node-llama-wasm 提供。
+llama.cpp 的 Node.js 绑定，API 尽量与 llama.rn 保持一致，通过 npm 包 @fugood/llama.node 分发，面向需要在 Node.js 或浏览器中运行 GGUF 模型的开发者。支持 macOS（Metal）、Windows/Linux（Vulkan/CUDA）与 WebAssembly/WebGPU。功能覆盖文本补全、typed decision 模型、语音识别（ASR）、实验性 TTS 及多模态输入；浏览器版作为可选 wasm 包发布，在 Web Worker 中运行以避免阻塞 UI 线程。MIT 许可。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ llama.cpp 的 Node.js binding，API 设计与 llama.rn 尽量保持一致，供 
 
 ## 能力要点
 
-- 跨平台支持：macOS/Windows/Linux 原生构建及 WebAssembly/WebGPU 浏览器构建
-- GPU 加速变体：Metal/Vulkan/CUDA，含各平台算力要求说明
-- 类型化决策模型支持（choice/score，/v1/systemone API）
-- 实验性 TTS：支持 OuteTTS、CSM 1B、CosyVoice 等模型家族
+- npm 安装，API 与 llama.rn 尽量一致
+- 多平台 GPU 加速：Metal/Vulkan/CUDA/WebGPU
+- 支持 typed decision、ASR、实验性 TTS 与多模态
+- 浏览器 WASM 构建在 Web Worker 中运行
 
 ## 适用场景
 
-- 在 Node.js 服务或工具中本地加载 GGUF 模型做推理
-- 在浏览器中通过 WASM/WebGPU 运行 LLM
-- 调用类型化决策模型对状态做选择/打分
-- 在 Node 侧生成 TTS 语音
+- 在 Node.js 服务中本地运行 GGUF 模型做文本生成
+- 在浏览器中加载并运行模型推理
+- 对状态用 decision 模型输出选择/打分
+- 用支持模型做语音转文字或实验性语音合成
 
 ## 场景标签
 
-`推理引擎` `多模态` `语音合成` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2904f84ea829` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `71ec47b0917c` · [字段定义](../../DATASET.md)*

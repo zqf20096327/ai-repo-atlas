@@ -2,9 +2,9 @@
 
 ⭐ 18 · Shell · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/pavansreddy/llmserver) · 个人维护
 
-**单脚本在 Linux 上一键安装与运行本地 LLM 并提供网关与团队聊天**
+**一条命令在 Linux 上安装运行本地 LLM 引擎并统一网关管理的 bash 脚本**
 
-llmserver 是一个 bash 脚本，为用户安装并管理 llama.cpp、vLLM、Ollama 三个推理引擎：启动前检查模型是否适配 GPU、自动选 GPU 与端口、对模型文件做 SHA-256 校验与安全扫描，引擎在 bubblewrap 沙箱中运行。每个模型暴露 OpenAI 兼容端点，网关把所有模型聚合到一个地址，支持按需加载与空闲停止；可选装 Open WebUI 团队聊天（含文档检索）、模型终端与 SearXNG 私有搜索。自装 Python，不用 Docker 与 sudo，全部内容位于 ~/.llmserver。
+单个 bash 脚本，负责安装并运行 llama.cpp、vLLM 和 Ollama 三个引擎：启动前检查模型是否适配 GPU、选定 GPU 与端口、对照 Hugging Face 扫描与 SHA-256 校验文件，并将引擎放入 bubblewrap 沙箱运行。每个模型获得独立的 OpenAI 兼容端点，网关提供统一地址与按需启动/空闲停止。可选装 Open WebUI 团队聊天、沙箱内 Open Terminal 与 SearXNG 私有搜索。无 Docker、无 sudo、无系统 Python，全部内容位于 ~/.llmserver，可一键卸载。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ llmserver 是一个 bash 脚本，为用户安装并管理 llama.cpp、vLLM、Ol
 
 ## 能力要点
 
-- 单脚本安装并管理 llama.cpp、vLLM、Ollama，自动规划 GPU 内存与端口
-- 模型启动前做 SHA-256 校验、Hugging Face 扫描核对与 YARA 规则检查
-- 网关聚合全部模型为 OpenAI 兼容端点，支持按需启动与空闲自动停止
-- 可选 Open WebUI 团队聊天、模型沙箱终端与 SearXNG 私有搜索
+- 单脚本安装运行 llama.cpp/vLLM/Ollama，自动选择引擎与 GPU 分配
+- 模型启动前安全链路：SHA-256 锚定、HF 扫描、恶意代码/模板读取、strict 模式首次启动前人工批准
+- 统一 OpenAI 兼容网关，密钥按角色分离，Ollama 经代理仅放行推理请求
+- 支持 Open WebUI 团队聊天（混合 RAG、SearXNG 私有搜索）与沙箱内模型终端
 
 ## 适用场景
 
-- 在 Linux 服务器或 WSL2 上一条命令搭起本地 LLM 服务
-- 给团队部署带文档检索的私有网页聊天
-- 把多个本地模型统一到单个 OpenAI 兼容 API 地址
-- 在下载模型前核查文件安全性与 GPU 适配
+- 在 Linux 工作站或服务器上一键搭建本地模型推理环境
+- 为团队提供带账号管理与文档检索的私有聊天入口
+- 通过统一网关让任意 OpenAI 兼容客户端访问多个本地模型
+- 以沙箱与校验流程约束下载与运行模型的安全风险
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`RAG` `推理引擎` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: llmserver is a single bash script. It installs and runs **llama.cpp**, **vLLM** and **Ollama** for you. Before a mod
+> L18: - one gateway address for all your models.
 > L22: - **One script.** No Docker, no sudo, no system packages, no system Python.
-> L24: - **Safe by default.** The engines run in a sandbox with a clean environment. Models must pass security checks befo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `5c92170a06ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7ac65623b039` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # sandpies/ComfyUI-Hand-Tie-Clips
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sandpies/ComfyUI-Hand-Tie-Clips) · 个人维护 · 中文 README
 
-**ComfyUI 节点包：将 MiniMax H3 多次生成串成保持身份的连续视频**
+**ComfyUI 节点包：将 MiniMax H3 生成链式串成连续视频**
 
-面向 ComfyUI 用户的单节点多镜头工作台：围绕 MiniMax H3 的 ref2va/t2va 生成，把逐个镜头（hop，5–15 秒）按脚本卡串接成一条连续视频，通过 motion_context 隐变量传递或 sand_tie 重叠窗口保持角色身份与画面衔接。提供参考图轨道（最多 9 张带 @tag）、无损缓存与单镜头重投、2 MP 上采样、换装/换头、口型锁定与去涂抹修复等功能；Write 等写作辅助功能需本地 OpenAI 兼容 LLM 服务（16k+ 上下文）。以 git clone 到 custom_nodes 安装，链路本身无 pip 依赖，部分可选功能需额外模型文件与包。
+面向 ComfyUI 的节点包，围绕 MiniMax H3 视频模型工作：以镜头卡（5–15 秒/卡）组织脚本，通过 motion_context 或 sand_tie 机制把多次生成衔接为无剪切长镜头，提供参考图轨道、无损缓存与单镜头重生成、2 MP 放大与去绳化处理。5.0 加入 Assistant 标签页，可接本地写作模型（LM Studio/Ollama 等）或在线 API key，也支持外部 MCP agent 以卡片形式提修改建议。核心链无需 pip 包，可选功能需另行安装依赖。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- sand_tie 模式将多个重叠窗口 hop 合为一条无接缝连续镜头
-- 无损 per-hop 缓存，可单独重投某一镜头而其余走缓存
-- 上采样支持 regen2k（LoRA）与 ic（in-context）两种方式
-- Write/Editorial 标签可接本地 OpenAI 兼容 LLM 起草脚本与文案
+- sand_tie 模式把多 hop 合成渲染为一段无剪切长镜头
+- 无损 per-hop 缓存，支持单镜头 retake 与 Fix a part 局部重绘
+- Assistant 可接本地模型（Ollama/LM Studio/vLLM 等）或在线 API，API key 仅存本地
+- 支持外部 AI agent（Claude Code 等 MCP 程序）以只读建议卡片参与
 
 ## 适用场景
 
-- 把一段歌曲生成为一条不断行走的长镜头 MV
-- 用角色参考图批量生成保持同一人物的多镜头短片
-- 对已有视频文件做 H3 上采样放大
+- 把一首歌做成一条不剪切的一镜到底 MV
+- 用角色参考图批量生成多镜头连续短片
+- 对成品镜头中的某一句台词或片段做局部重绘
+- 1–3 张照片生成节奏剪辑的竖版/横版广告短片
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L14: **Multi-shot studio for MiniMax H3, in one ComfyUI node.**
-> L62: |**🎬 Script**|**`Simple`** (`chains = 1`): paste a standard 6-field H3 `ref2va` / `t2va` prompt (passed through unt
-> L118: |**Write, Standard, Studio lyrics**|A local LLM on any OpenAI-compatible server (LM Studio, llama.cpp, Ollama, Kob
+> L105: The **Assistant** tab (called Write before 5.0) talks to an AI writer of your choice, picked under **Setup**:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f597741ac4fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `45dd4c4c5d45` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
 
-**远程操控 omp AI 编码代理的手机端/PWA 客户端**
+**omp AI 编程 agent 的手机端与 PWA 远程伴侣应用**
 
-面向 omp（Oh My Pi）编码代理的移动伴侣应用：桌面模式下在 Mac/Windows/Linux 运行一个小程序与 omp 并行，通过 Android APK 或 iPhone PWA 实时查看代理的文件读写与测试执行、一键回答代理提问、审查变更并在终端执行命令；另支持 Android 手机独立运行 omp（proot 环境，非安全沙箱）。提供会话按项目分组与搜索、插件扩展、语音听写（本地转写）、模型中途切换，支持 herdr/kitty/tmux 会话自动接入（Mac/Linux）。MIT 许可，与 omp 无官方关联。
+面向 omp（Oh My Pi）编程 agent 的移动伴侣应用，提供 Android 原生应用与 PWA 两种形态：桌面模式下，与本机 omp 共存的小程序通过 Tailscale 提供私有 HTTPS 地址，手机可实时查看 agent 的文件读写与测试运行、单点回答其提问、在终端中执行命令并审查变更；手机模式在 Android（64 位、7.0+、约 600 MB 空间）上直接运行 omp，无需电脑。无中间账号与服务器，凭据留在本地设备；手机模式基于 proot 且非安全沙箱；无 iOS 原生应用。MIT 许可，独立于 omp 官方。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 实时展示代理的文件读取、改动与测试运行，支持中途介入或停止
-- 无 Pulse 账号与中间服务器，代理直连用户已有的模型提供方
-- Android 手机模式可在无电脑情况下运行 omp（proot，非沙箱）
-- 插件系统可自定义按钮/状态芯片/卡片，需用户批准后才运行
+- 实时展示 agent 的文件读取、代码修改与测试运行，可中途介入或停止
+- 通过捆绑扩展链接任意终端中的活动 omp 会话，会话写入权仲裁防止双写
+- 本地语音转文字（在用户自己的电脑上处理），可中途切换模型
+- 支持插件扩展界面元素，需用户批准后运行
 
 ## 适用场景
 
-- 离开工位时跟进长时间运行的编码任务并回答代理提问
-- 在手机上审查代理改动后再合入
-- 只用 Android 手机完成克隆、测试、修复的编码流程
-- 用语音口述消息驱动编码代理
+- 离开工位时跟进长时间运行的编程任务并回答 agent 提问
+- 在无电脑条件下用 Android 手机直接运行 omp 完成编码
+- 在手机上审查 agent 即将落盘的代码改动
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5:  Your AI coding agent, in your pocket. Follow, answer and steer omp (Oh My Pi) from Android or iPhone, or run it nat
 > L46: The same app either way. There is no Pulse account and no Pulse server in the middle: your code stays on your hardw
-> L105: Pulse is one small program that runs next to omp on your computer, plus the app on your phone. The program keeps y
+> L102: Pulse is one small program that runs next to omp on your computer, plus the app on your phone. The program keeps y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `c0261fd04a3d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9532a789ddfa` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/adhit-r/fairmind) · [官网](https://www.fairmind.xyz) · 个人维护
 
-**面向模型与 Agent 的开源 AI 治理与审计证据工作台**
+**开源 AI 治理平台：为模型与 agent 生成可审计的合规证据链**
 
-以工作流形式治理 AI 系统与 Agent 的平台：每个工作流由 collect/check/suggest/decide 等步骤链组成，agent 可起草步骤，人工在每个 gate 审批；90 个工作流、109 项评估、51 个框架目录（ISO 42001、NIST AI RMF、EU AI Act 等）通过 29 个通用控制交叉映射，证据落在哈希链账本上可供事后核验。提供 CLI、GitHub Action、Python SDK 与 MCP server 接入发布门禁。声明不做认证、不在请求路径上、不自动批准发布。
+以工作流形式运行 AI 治理的平台：将 51 个治理框架（ISO/IEC 42001、NIST AI RMF、EU AI Act 等）分解为需求并映射到 29 个通用控制，运行 109 种评估（公平性、数据漂移、提示注入、PII 泄漏、agent 配置检查等），在发布关卡输出 go/conditional_go/no_go 判定。agent 仅起草工作步骤，人在每个关卡批准或拒绝；每步记录到哈希链账本，可离线核验。面向需要准备审计证据的 AI 团队与审计人员；状态为 alpha，不提供合规认证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 90 个 agentic 工作流 / 21 个包，覆盖 Govern/Evaluate/Secure/Comply 四支柱
-- 51 个治理框架目录，539 条需求经 29 个通用控制与 922 条交叉映射关联
-- 哈希链账本记录每步决策与证据，可导出只读审计链接与离线 verify
-- 发布门禁五项检查输出 go/conditional_go/no_go，含 EU AI Act Art 5 筛查
+- 51 个框架目录，38 个已分解需求，539 条需求经 922 条交叉映射条目关联
+- 109 种评估：上传文件分析、对在线端点发送探测、检查 agent/MCP 配置
+- 发布关卡五项检查与 EU AI Act 第 5 条筛查，输出 go/conditional_go/no_go
+- 哈希链账本记录决策，支持 fairmind verify 离线核验证据包
 
 ## 适用场景
 
-- 为 ISO 42001 / EU AI Act 等框架准备可审计的合规证据
-- 对上线前的 AI 系统跑公平性、提示注入、PII 泄露等评估并做发布门禁
-- 只读接入 Claude Managed Agents 配置，检查高风险工具与影子 MCP 服务器
-- 在 CI 中用 GitHub Action 把发布门禁嵌入流水线
+- 为 AI 系统上线准备满足多个治理框架的评估证据
+- 在 CI 中设置发布关卡，阻断存在未决问题的发布
+- 向审计人员导出可离线核验的检查包
+- 检查 agent 平台配置中的高风险工具与 MCP 服务器问题
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: FairMind: open-source agentic AI governance platform
 > L22: FairMind governs AI systems, including LLM applications and AI agents, by running governance as **workflows**. Each
-> L30: |**51** frameworks in the catalogue, **38** with decomposed requirements|**539** requirements, linked through **29*
-> L44: |**Evaluations**|Run any of the 109 evaluations, given the input it needs: on uploaded files, against your live AI 
+> L45: |**Release gate**|Five checks (fairness, data governance, human oversight, monitoring, environmental) give `go`, `c
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fa2c53c6653d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `939a47d6855c` · [字段定义](../../DATASET.md)*

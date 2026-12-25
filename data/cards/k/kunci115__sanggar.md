@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kunci115/sanggar) · [官网](https://kunci115.github.io/sanggar/) · 个人维护
 
-**让 Mac 用户从一句话生成本地旁白竖版影片的工作室**
+**在 16GB Mac 本地把一句话生成为带旁白的竖屏短片的工作室**
 
-以 Rust 编写的本地优先影片生成工作室，在 16 GB Apple Silicon Mac 上运行：输入一句话或自写场景后，完成写作、画面生成、旁白、字幕与成片检查，发布前等待用户确认。提供漫画（代码绘制矢量场景）、写实故事（Z-Image 加 Wan 2.2 5B）、3D 讲解（Blender）、产品广告等多种管线；写手可选云端 Claude 或本地 Ollama 12B 模型，配音可选 ElevenLabs 或本地语音。支持 Web 页面、HTTP API 与 MCP 工具调用。仅支持 macOS Apple Silicon，需 Rust 1.88+ 与 ffmpeg。
+Rust 编写的本地优先影视生成程序：用户输入一句话或自写场景，系统用可选的 writer（Claude 云端 agent、Ollama 本地 12B 模型或用户手写）生成文本，绘制画面（矢量代码绘制或 Z-Image/Wan 2.2 本地模型），配本地或 ElevenLabs 语音与字幕，并对成片做缺陷检查。默认全部在本机运行，无账号、无按条收费；仅 macOS on Apple Silicon，作者在 M5/16GB 上构建与实测。核心程序需从源码构建，五个小型子组件发布在 crates.io。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一句话生成含写作、画面、旁白、字幕与成片检查的完整竖版影片
-- 本地优先：写手与配音均可选本地模型，无账号且不按视频收费
-- 五种 Rust crate（core/ad/models/media/store）发布在 crates.io 供单独使用
-- 支持 Web、HTTP API 与 MCP 三种调用方式
+- 一句话输入生成 720x1280 竖屏旁白短片，含字幕与成片缺陷检查
+- writer/voice 可组合九种配对，界面标明哪些数据会离开本机
+- 五种产品形态：漫画、绘景故事、3D 讲解、产品广告、图/片生成
+- 五个子组件发布 crates.io，带 MCP 工具与本地 HTTP API
 
 ## 适用场景
 
-- 在本地 Mac 上从一句话生成带旁白的竖版短片
-- 制作漫画风格或写实风格的印尼语故事影片
-- 通过 HTTP API 或 MCP 把影片生成接入其他工具
-- 用本地模型与本地配音生成不离开本机的影片
+- 离线、隐私优先地生成竖屏短片初稿
+- 用本地 Ollama writer 与本地语音实现零数据外传的成片
+- 对比 ElevenLabs 云端管线与本地方案的输出差异
+- 通过 MCP 让助手调用 make_comic 等工具
 
 ## 场景标签
 
-`语音合成` `视频生成` · 领域:内容生成
+`视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L10: Type an idea, or paste your own scenes. Sanggar writes it, draws it, reads it aloud, adds captions,
-> L172: |**Local agent** (Ollama, a 12B model)|text leaves the Mac|**nothing leaves**|**nothing leaves**|
+> L60: |Made by|code draws flat vector scenes; no image model|Z-Image still, then Wan 2.2 5B (Q4)|the same, framed closer|
 > L197: |**Comic** (Make a video)|a topic, or your own scenes, optionally a reference video|vertical film, 720x1280, capti
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `36be0a1e1625` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f23e2b2bb3bc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · 推送 2026-12-23 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护
 
-**面向开发者的 Android/iOS 移动 IDE：SSH、编辑器、终端、Git 与 AI Agent**
+**Android/iOS 移动 IDE：SSH 工作区、编辑器、终端、Git 与 AI Agent**
 
-NimoteCode 是运行在 Android、iPhone 和 iPad 上的移动 IDE，支持本地与 SSH 项目：提供文件浏览编辑、终端、Git 状态与 diff 查看，并提供四种工作区模式（IDE、AI、Terminal、Host）。AI 部分为可选能力：AI Chat、内置 Agent、MCP 工具与外部 ACP Agent，用户接入自己的模型账户；也可通过 SSH 运行主机上已安装的 Agent CLI。Host 服务支持断开后恢复托管会话。安装来自 Google Play 与 App Store；Host 会话、部分高级功能需 Pro。
+面向本地与 SSH 项目的移动开发工作区，提供四种模式：IDE（文件浏览、拆分编辑器、搜索）、AI（Chat、内置 Agent、MCP 工具、外部 ACP Agent）、终端（构建与交互式 CLI）、Host（断连后恢复远程会话）。AI 部分为可选项，需用户自备 provider 与凭据；免费版含基础 Git、LSP、每日 10 次内置 Agent 任务，Host 会话与高级调试等需 Pro。支持 Android 本地无 root Linux（Ubuntu/Debian/Alpine/Kali），iOS 无本地 Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ NimoteCode 是运行在 Android、iPhone 和 iPad 上的移动 IDE，支持本�
 
 ## 能力要点
 
-- 四种模式：IDE、AI 协作、终端、Host 远程恢复
-- Android 本地 Linux（PRoot Ubuntu，免 root）
-- 内置 Agent 支持 MCP 工具与工具调用审批
-- 接入自有模型 provider，外部 ACP Agent 兼容
+- 四种工作区模式：IDE、AI、终端、Host 远程恢复
+- 内置 Agent 支持 MCP 工具接入与调用审批
+- 通过 SSH 在主机终端运行 Claude Code、Codex 等 Agent CLI
+- Android 无 root 本地 Linux（Ubuntu/Debian/Alpine/Kali）
 
 ## 适用场景
 
-- 在手机/平板上继续开发电脑上的 SSH 项目
-- 委托 Agent 修改文件并运行项目检查
-- Android 设备免 root 进行本地 Linux 开发
-- 断开后回到主机上仍在运行的 Agent 会话
+- 在手机或平板上通过 SSH 继续开发电脑上的项目
+- 委派 AI Agent 修改代码后在移动端审查 diff 并审批
+- 在支持的 Android 设备上本地运行 Linux 开发环境
 
 ## 场景标签
 
@@ -40,7 +39,7 @@ NimoteCode 是运行在 Android、iPhone 和 iPad 上的移动 IDE，支持本�
 
 > L27: NimoteCode is a **mobile IDE for local and SSH projects**. Browse source files, make an edit, run project commands 
 > L44: |**Work with AI in context**|AI Chat, the built-in Agent, MCP tools and compatible external ACP agents.|
-> L119: Local Linux is unavailable on iPhone and iPad; use an SSH host for development commands. Git, LSP, debugging, Task
+> L146: Connect your own provider and credentials. **Model credits and provider subscriptions are separate from NimoteCode
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6a9a4e8b429b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d1f4bbd62cc9` · [字段定义](../../DATASET.md)*

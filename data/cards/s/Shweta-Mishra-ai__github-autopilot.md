@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Shweta-Mishra-ai/github-autopilot) · 个人维护
 
-**自托管 AI GitHub App：自动审查 PR、分诊 issue、监控仓库健康**
+**自托管的 AI GitHub App：自动审查 PR、修复 bug、分诊 issue**
 
-以 GitHub App 形式部署的代码审查机器人：在 issue/PR 评论中使用 27 个斜杠命令触发 AI 修复（/fix）、解释、重构、安全扫描、CI 失败分析、仓库健康评分等，同时提供 MCP server（9 个工具）供编辑器内调用。核心机制是隐私优先：可配置 LLM_LOCAL_ONLY=1 指向本地 Ollama，路由 fail-closed，云模式依赖 Groq 等 API key；运行需 Redis 队列，可在 Render 免费层部署。评论会披露所用的模型，低置信输出不予发布。
+以 GitHub App 形式部署的代码审查机器人，提供 27 个斜杠命令（/fix、/security、/health 等）与 9 个 MCP 工具，覆盖 PR 审查、bug 修复、密钥扫描、CI 失败分析、仓库健康评分与 issue 摘要等场景。核心机制是本地化部署选项：通过 LLM_LOCAL_ONLY=1 指向本地 Ollama 且 fail closed，代码不出本机；带 Redis webhook 队列、熔断器、运维仪表盘与 /setup/doctor 自检端点；夜间 eval 套件对已知 bug 打分，每条评论披露所用模型。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 27 个斜杠命令覆盖修复、审查、安全扫描、健康评分
-- LLM_LOCAL_ONLY=1 fail-closed，本地模式代码不出机器
-- 内置 MCP server 与 Claude Code 插件，终端内即可审查 PR
-- 夜间 eval 套件对植入 bug 打分，掉分自动开 issue
+- LLM_LOCAL_ONLY=1 fail-closed 保证：本地模型不可达时报错而非回退云 API
+- 内置 MCP server 与 Claude Code 插件，可在终端/编辑器中调用
+- 27 个斜杠命令与 9 个 MCP 工具，覆盖审查/修复/安全/健康检查
+- 夜间 eval 套件实测质量并在分数下降时开 issue
 
 ## 适用场景
 
-- 让机器人在 PR 评论中自动给出审查与修复建议
-- 私有仓库在本地硬件上运行审查，代码不出内网
-- 通过 /health 与周报监控仓库健康与 token 用量
-- 在 Cursor/Claude Code 等 MCP 编辑器中直接调用审查工具
+- 让 PR 审查自动化且代码不出自建基础设施
+- 在 GitHub issue 评论中触发 bug 修复与安全扫描
+- 低成本（Render 免费层 + Groq 免费 key 或纯本地）维护开源仓库
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`代码审查` `编码 Agent` `网络安全` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `3d281df1cba4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `901f237e23bb` · [字段定义](../../DATASET.md)*

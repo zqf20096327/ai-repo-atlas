@@ -4,7 +4,7 @@
 
 **为 Pi 编码 agent 提供并行子代理与执行控制的编排扩展**
 
-以 Pi coding agent 扩展包形式分发，通过 `pi install` 一键安装后为现有 pi 会话追加编排能力：并发子代理（Swarm，带并发上限与实时进度）、带预算与优先级队列的目标跟踪、执行前的计划审批模式、18 级工具权限策略链（含破坏性命令与敏感文件拦截）、工具边界处的暂停/转向、后台任务与 cron 调度、16 事件生命周期钩子、技能发现与 Kimi Code 风格的盒式 TUI。兼容 pi 0.81.x–0.83.x，要求 Node 24/26，支持 macOS、Ubuntu、Windows。无独立模型调用，模型由宿主 pi 配置提供。
+作为 Pi 编码 agent 的扩展包，添加并发子代理（Swarm）、目标预算与队列、计划评审、18 级权限策略链、暂停与转向控制、后台与 cron 任务、16 事件生命周期钩子、技能发现及盒式 TUI。编排层不直接产出模型输出，而是管理子代理会话的派发、审批与恢复。安装方式为 pi install（npm 或 git），要求 pi >= 1.4.0（推荐 >= 1.8.0）、Node 24/26，在 macOS/Ubuntu/Windows 经 CI 测试；升级自 ≤0.7.4 需移除旧伴随扩展。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Swarm 并发子代理：worker pool 真实并发上限 + 30 分钟超时 + 后台运行
-- 18 级权限策略链：破坏性命令检测、.env/id_rsa 等敏感文件拦截、会话级审批指纹
-- Plan 模式：LLM 先写计划，审批后才执行，仅封锁计划文件外的写/编辑
-- 16 事件 Hooks 引擎 + 项目/用户双作用域技能发现与声明式资源包加载
+- Swarm 并发子代理：worker 池 max_concurrency 上限、30 分钟超时、后台运行与转录记录
+- 18 级权限策略链：破坏性命令正则识别、敏感文件拦截、会话级审批指纹
+- 计划模式：先评审后执行，Write/Edit 受限于计划文件
+- Kimi Code 风格的钩子引擎与盒式 TUI，16 事件全覆盖
 
 ## 适用场景
 
-- 在大任务上让多个子代理并行探查代码库并汇总结果
-- 执行前对 agent 的计划进行人工审批
-- 拦截危险命令（rm -rf、git push --force 等）与敏感文件访问
-- 用后台任务与 cron 定时调度 agent 提示词
+- 在编码任务中并行派发多个探索子代理并汇总结果
+- 给子代理的文件写入与 bash 命令加权限审批闸门
+- 用目标与预算控制长任务的 token/轮次/时长消耗
+- 用 cron 定时触发 agent 提示词任务
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`多智能体` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # pi-muselinn-harness: parallel agents and execution controls for pi
 > L3: Add concurrent subagents, goal budgets, plan review, and tool permissions to the Pi coding agent in one install.
-> L61: Compatible with pi 0.81.x–0.83.x on macOS, Ubuntu, and Windows · Node 24/26 · CI matrix: macOS + Ubuntu + Windows.
+> L5: Running a coding agent on a larger task means juggling parallel investigations, keeping their output from filling th
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `30560f151fa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `31adbf7b0a03` · [字段定义](../../DATASET.md)*

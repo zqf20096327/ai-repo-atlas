@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
-**自托管的《黑暗世界》跑团 AI Storyteller 网络应用**
+**自托管 AI 讲述人 Web 应用，运行 World of Darkness 跑团编年史**
 
-面向 World of Darkness（Classic/oWoD Revised 与 V5）跑团的 self-hosted 网络应用：服务器按角色卡计算骰池并掷骰，AI Storyteller 以本地 LLM 生成叙事回复，Discord 风格聊天支持语音朗读、录音转写（Piper/Pocket TTS、Whisper、tinyasr），ChromaDB + bge-m3 嵌入提供长期记忆与规则书检索，界面与叙事支持英语和希腊语。需 Linux 与 NVIDIA GPU，经 Docker 或无 Docker 的原生方式部署，模型经 llama-swap 或 LM Studio 在本机运行，可选接入 Anthropic/OpenAI 云 API（默认关闭）。
+自托管的 Web 应用，用于在 Classic（oWoD Revised）与 V5 两种规则下运行 World of Darkness 编年史：服务端掷骰并从角色卡计算骰池，Discord 风格聊天，AI 讲述人用本地模型（llama-swap 或 LM Studio）按玩家语言回答，用 bge-m3 嵌入在 ChromaDB 中做长期记忆与规则书检索；语音部分提供朗读、录音转录（Piper/Pocket TTS、tinyasr 与 Whisper）；支持 Docker 或无 root 原生安装，界面与讲述人支持英语和希腊语。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Classic 与 V5 两版规则骰制均在服务端实现，骰卡为真实掷骰
-- 本地语音链路：TTS 朗读、录音转写、tinyasr CPU 转写、转录纠错
-- 多角色模型分工（英/希叙事、编年史、翻译、分类器）+ ChromaDB RAG 记忆
-- 按角色卡自动计算骰池（专精、Hunger、损伤）
+- Classic（Revised）与 V5 双规则集的服务端骰池计算与骰卡
+- 本地 LLM 按角色分工（英语/希腊语讲述人、翻译、分类器），支持 ChromaDB + bge-m3 的 RAG 记忆
+- 语音朗读与转录：Piper/Pocket TTS、GPU Whisper、CPU tinyasr 回退
+- 可选接入 Anthropic 或 OpenAI 云端 API key，默认关闭
 
 ## 适用场景
 
-- 自托管跑团服务器，用 AI 担任 World of Darkness 编年史的 Storyteller
-- 玩家用语音与 AI 叙事者对话并转写发言
-- 希腊语玩家以母语参与英语团（内置翻译与朗读）
+- 自托管跑团平台，用 AI 讲述人运行 oWoD/V5 编年史
+- 玩家用语音朗读、录音转录参与文字跑团
+- 英语/希腊语混合交流的团内实时翻译
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L44: ShadowRealms AI is a web app for running World of Darkness chronicles with an AI Storyteller. You host it yourself,
 > L88: - Roles instead of one model: English Storyteller, Greek Storyteller, chronicler, translator, utility and classifie
-> L118: You need Linux and an NVIDIA GPU (strongly recommended), plus one of two ways to run it:
+> L89: - English with Strata Qwen4-35B-A3B (about 155 tokens/s, a reply in about 2.7 s once loaded), Greek with `llama-kri
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e02bf57a4c76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `630705c3f3c2` · [字段定义](../../DATASET.md)*

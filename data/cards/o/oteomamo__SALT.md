@@ -1,10 +1,10 @@
 # oteomamo/SALT
 
-⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oteomamo/SALT) · 组织维护
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oteomamo/SALT) · 个人维护
 
-**长文档压缩库：发送给 LLM 前保留高信息句子**
+**给开发者提供长上下文压缩的显著性感知词汇树库**
 
-SALT 在文档送入语言模型前将其压缩到固定 token 预算：把句子关键词组织成词频排序的词典树，按主题分支分配预算再选取句子，缓解单句评分压缩中次要主题被挤出的问题（theme collapse）。索引阶段每文档构建一次，可在多轮对话中复用。提供 salt/saltChat/saltServe/salt-mcp 四个命令，含交互聊天、持久服务与 MCP 服务器模式；CPU 可运行压缩但较慢，评估依赖 CUDA 12.8 与 gated 模型授权。
+SALT 在文档送入语言模型前将其压缩为固定规模的纯文本提示：先用词汇树（trie）组织句子关键词、建立可复用的主题图，再按主题分支分摊 token 预算选取句子，避免紧预算下主题吞占全部预算的 theme collapse 问题。提供 salt（一次性压缩）、saltChat（对话记忆 REPL）、saltServe（持久服务）与 salt-mcp（MCP 服务器）四个命令。支持 vLLM 与 Hugging Face 两种后端，无 GPU 时可回退 CPU 运行。EMNLP 2026 主会论文的配套实现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SALT 在文档送入语言模型前将其压缩到固定 token 预算：把句�
 
 ## 能力要点
 
-- 词典树按主题分支分配 token 预算，避免 theme collapse
-- 索引一次构建、跨对话轮次复用
-- 四个控制台命令：一次性压缩、聊天 REPL、持久服务、MCP 服务器
-- 支持 HF 后端与可选 vLLM 后端（前缀缓存）
+- 按主题分支分摊压缩预算，缓解 theme collapse
+- 主题索引每文档构建一次，可跨对话轮次复用
+- 提供 CLI 压缩、对话 REPL、持久服务与 MCP 服务器四种入口
+- 支持 vLLM/HF 双后端，无 GPU 时可切 CPU
 
 ## 适用场景
 
-- 长文档问答前压缩 prompt 以降低计算与等待时间
-- 多轮对话中把累积历史压缩进固定 token 预算的记忆块
-- 复现 EMNLP 2026 论文的压缩与评测结果
+- 长文档送入语言模型前压缩到 token 预算内
+- 多轮对话中维护固定大小的会话记忆
+- 复现论文中 LongBench 数据集的压缩评测
 
 ## 场景标签
 
-`文档问答` `RAG` · 领域:知识与检索
+`RAG` `Agent 记忆` `文档解析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: SALT shrinks a long document down to a fixed size before it is sent to a language
-> L105: This also installs the four console commands: `salt` (one-shot compression,
-> L165: `saltChat` is an interactive chat REPL where SALT is the conversation memory:
+> L107: This also installs the four console commands: `salt` (one-shot compression,
+> L172: `saltChat` is an interactive chat REPL where SALT is the conversation memory:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4a9879baa72d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0ac2b8a8a3f9` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
 
-**自托管视频档案库：自动转录与语义搜索本地视频**
+**自托管视频归档：自动转录与语义搜索**
 
-由 API、Worker、前端三个服务组成的自托管视频档案系统：将视频放入指定目录后由 Worker 用 WhisperX 转录，转写结果写入共享 SQLite 数据库，并以嵌入模型生成转录块的语义地图，支持按内容相似度浏览视频。LLM 相关功能通过连接外部 Ollama 实例完成（默认模型 qwen3:8b），嵌入默认使用 microsoft/harrier-oss-v1-0.6b。通过 docker compose 部署，媒体目录经 .env 配置；GPU 加速需在 compose.yml 中改用 CUDA 12.4 的 PyTorch 索引。
+由 API、Worker、Frontend 三个服务组成的自托管视频归档系统：用户将视频文件放入媒体目录后触发扫描，Worker 重封装 MTS 文件并用 WhisperX 转录，结果写入共享 SQLite 数据库；转录片段与查询用嵌入模型生成向量，前端以语义地图按内容相似度浏览视频。LLM 功能通过配置指向任一可达的 Ollama 实例（本地/局域网/远程）完成。通过 docker compose 一键启动，可选 CUDA 12.4 GPU 加速。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- WhisperX 自动转录视频并存入共享 SQLite（WAL 模式）
-- 语义地图按内容相似度浏览视频
-- 通过 OLLAMA_URL 连接任意可达的 Ollama 实例（局域网/远程/宿主机）
-- docker compose 一键部署三服务架构（API/Worker/Frontend）
+- WhisperX 自动转录并写入共享 SQLite（WAL 模式）
+- 嵌入模型驱动的语义地图按内容相似度浏览视频
+- LLM 功能通过 OLLAMA_URL 指向任意可达 Ollama 实例
+- docker compose up --build 一键部署
 
 ## 适用场景
 
-- 把家用摄像机/MTS 视频归档成可搜索的本地库
-- 用语义搜索按内容查找视频而非按文件名
-- 在局域网内自托管管理个人视频档案
+- 将家庭/个人视频库转为可按内容搜索的归档
+- 在局域网内用自有 Ollama 实例处理视频转录内容
+- 按语义相似度浏览大量视频素材
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: A self-hosted video archive with automatic transcription and a semantic memory map.
 > L32: 3. The worker picks them up, remuxes MTS files, transcribes with WhisperX, and writes results to the shared SQLite 
-> L58: MemoryVault uses Ollama for LLM-powered features. Set `OLLAMA_URL` in `.env` to point at any reachable Ollama insta
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5d0b23f04d3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9e302c807f94` · [字段定义](../../DATASET.md)*

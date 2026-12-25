@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Bullobis/kevrai-omni) · 个人维护 · 中文 README
 
-**给消费者的一键本地多模态 AI 工作站：下载模型即可离线生成**
+**给普通用户的一键本地 AI 工作站：下载模型并本地生成文本/图像/视频/语音**
 
-Electron + 原生 JS 桌面应用，搭配本地 Python（FastAPI）sidecar 负责模型目录、下载、引擎与推理；数据默认落在本机，不依赖远程服务即可运行已下载模型。功能覆盖模型市场（多源搜索、断点下载）、llama.cpp/MNN/vLLM 等引擎的按需下载管理、多芯片硬件检测（nvidia-smi/rocm-smi/npu-smi）并推荐模型与量化档；产出能力包括 LLM 对话、文生视频（LTX-2.5）、图像生成（ComfyUI）、3D、TTS、ASR、超分、本地 RAG 知识库与 Agent 助手。提供三平台安装包，也可从源码运行。
+Electron + 原生 JS 桌面应用，搭配本地 Python（FastAPI）sidecar 管理模型目录、下载与推理引擎，数据默认落在本机。功能覆盖模型市场（多源搜索、断点续传）、GGUF/safetensors 本地模型导入、llama.cpp/MNN/vLLM 等多引擎接入，以及 LLM 对话、TTS、ASR、文生图/视频、3D 生成、超分辨率、音乐生成、本地 RAG 知识库与 Agent 助手。提供 Linux/macOS/Windows 安装包，发行包内置 Python 运行时，不需预装 Python；从源码运行需 Node.js 22+ 与 Python 3.11+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@ Electron + 原生 JS 桌面应用，搭配本地 Python（FastAPI）sidecar 负�
 
 ## 能力要点
 
-- 模型市场支持 HuggingFace/魔搭/GitHub 多源搜索与国内镜像切换
-- llama.cpp + MNN 双引擎，llama.cpp/MNN/vLLM/SGLang/Ollama/MLX 多后端对话
-- 自动探测 NVIDIA/AMD ROCm/NPU 硬件并推荐模型与量化档
-- 覆盖 LLM/TTS/ASR/图像/视频/3D/音乐/超分/音源分离的本地生成能力
+- 模型市场：跨 HuggingFace/魔搭/GitHub 多源搜索与国内镜像切换
+- 多引擎接入：llama.cpp / MNN / vLLM / SGLang / ComfyUI 等
+- 硬件检测与模型/量化档推荐（nvidia-smi / rocm-smi / npu-smi）
+- LLM/TTS/图像/视频/3D/超分/ASR 多模态本地生成
 
 ## 适用场景
 
-- 在本地离线运行 LLM 对话、语音转写与语音合成
-- 不用写代码就下载模型并生成图像、视频与 3D 资产
-- 导入本地文档建知识库做 RAG 问答
-- 多模型对比回答与本地 Agent 技能编排
+- 在本地电脑离线运行大模型对话与文生图/视频
+- 统一下载、收藏、管理 GGUF 与 safetensors 模型
+- 本地文档导入做 RAG 问答
+- 无 GPU 时按硬件检测结果选合适的模型量化档
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Electron + 原生 JS 桌面应用，搭配本地 Python（FastAPI）sidecar 负�
 
 ## 证据(README 行号)
 
+> L3: > **官网：** <https://kevrai.dpdns.org/> · <https://kevrai-omni.pages.dev/> · **当前源码版本：v4.19.7** · 一键本地 AI 工作站：LLM / TT
 > L7: Kevrai Omni 是一个 **Electron + 原生 HTML/CSS/JS** 的桌面应用，搭配一个本地 Python（FastAPI）sidecar 负责模型目录、下载、引擎与推理。所有数据默认落在本机，不依赖远程服务
-> L17: - **AI 引擎管理**：llama.cpp 等引擎按需下载、安装 / 卸载 / 检查更新，已装自动跳过。
 > L20: - **LLM 对话**：llama.cpp / MNN / vLLM / SGLang / Ollama / MLX 多后端，支持流式输出、参数预设与多模型对比回答。
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb67f1ea14bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1c0994448c40` · [字段定义](../../DATASET.md)*

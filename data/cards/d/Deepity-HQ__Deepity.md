@@ -2,9 +2,9 @@
 
 ⭐ 25 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Deepity-HQ/Deepity) · [官网](https://deepity.dev) · 组织维护
 
-**预测编码神经网络训练引擎，面向研究者替代反向传播**
+**用 Python 接口训练预测编码神经网络的新兴 C++/CUDA 引擎**
 
-Deepity 是一个用 C++/CUDA 实现的预测编码（PC）模型训练引擎，通过 Python 包 pydeepity 提供接口，无需编写 C++ 即可定义和训练网络。核心机制：每层仅依据自身局部预测误差更新权重，不存储反向计算图。提供 SimplePCN、DKPPCN、FullPCN 及卷积变体。CPU 引擎已充分测试，CUDA 后端处于早期预发布阶段；源码构建需 CMake、Ninja、C++20 编译器与 BLAS 库。
+用于构建和训练预测编码网络（PCN）的引擎：核心以 C++ 实现（SIMD、Intel MKL 或 OpenBLAS 内核），提供 NVIDIA GPU 的 CUDA 后端，并通过 pydeepity Python 包暴露接口。实现 SimplePCN、DKPPCN、FullPCN 及卷积变体等多种网络类型，学习信号基于各层局部预测误差而非全局反向传播。安装支持 PyPI 预编译 wheel（Linux/Windows，Python 3.11-3.13）或从源码构建（需 CMake、C++20 编译器等）。README 声明当前为 beta，CUDA 后端较新仍有边界情况在处理。
 
 ## 筛选速览
 
@@ -24,16 +24,16 @@ Deepity 是一个用 C++/CUDA 实现的预测编码（PC）模型训练引擎，
 
 ## 能力要点
 
-- C++ 核心（SIMD/MKL/OpenBLAS）加 NVIDIA CUDA 后端
-- 多种 PCN 变体：SimplePCN、DKPPCN、FullPCN 及卷积变体
-- 局部更新不存储反向计算图，学习信号 O(1) 内存
-- 提供 MNIST 示例脚本与 ImageNet 级研究脚本
+- C++ 内核（SIMD/MKL/OpenBLAS）加 CUDA 后端，Python 包接口
+- 多种 PCN 变体：SimplePCN、DKPPCN、FullPCN 及卷积版本
+- 局部学习信号，不存储反向计算图
+- MNIST 等基准的原始日志与命令在仓库内可复现
 
 ## 适用场景
 
-- 在 Python 中几行代码定义并训练预测编码网络
-- 研究局部学习规则在深层网络上的扩展性
-- 对比预测编码与反向传播的训练性能
+- 训练 MNIST/ImageNet 上的预测编码网络实验
+- 研究局部学习规则与反向传播的深度扩展性差异
+- 为神经形态/边缘硬件方向做预测编码研究
 
 ## 场景标签
 
@@ -41,9 +41,9 @@ Deepity 是一个用 C++/CUDA 实现的预测编码（PC）模型训练引擎，
 
 ## 证据(README 行号)
 
-> L5: **A fast C++ / CUDA engine for training neural networks with predictive coding, a brain-inspired alternative to back
 > L19: Deepity is an engine for building and training these networks quickly:
-> L21: - **A C++ core** with hand-optimized CPU kernels (SIMD, Intel MKL or OpenBLAS) and a **CUDA backend** for NVIDIA GP
+> L5: **A fast C++ / CUDA engine for training neural networks with predictive coding, a brain-inspired alternative to back
+> L22: - **A Python package** (`pip install pydeepity`, `import deepity`) so you can define and train networks in a few li
 
 ## 星数曲线
 
@@ -59,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b3ec443d45cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `81d087e9819a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IgnazioDS/langgraph-fastapi-starter) · 个人维护
 
-**给 AI 工程师的 LangGraph+FastAPI 有状态 agent 后端脚手架**
+**LangGraph+FastAPI 有状态 Agent API 后端脚手架**
 
-开源 Python 后端模板，把 LangGraph agent 封装为 FastAPI REST API：提供 Bearer API-key 认证（可撤销、角色、租户隔离）、PostgreSQL 持久化多轮会话、首迁移即启用 pgvector 的 RAG 扩展点、Alembic 迁移、结构化 JSON 日志、Docker/Gunicorn 部署与 pytest/Ruff/MyPy/CI 质量门。agent 行为集中在四个可替换文件；明确不含 UI、计费、后台队列；需配置 OPENAI_API_KEY 与 POSTGRES_PASSWORD，SSE 流式为路线图项。面向想把图原型转成可部署服务的开发者。
+一个 Python 后端起始模板：将 LangGraph agent 图接入 FastAPI REST 服务，提供 API-key 认证与多租户隔离、PostgreSQL 持久化会话历史、pgvector+全文检索的文档 RAG、SSE 流式输出、Alembic 迁移、结构化日志与 pytest/Ruff/MyPy 质量门。agent 行为集中在四个文件（state/nodes/tools/graph）供替换，明确不包含 Redis、Celery、OAuth、计费与 UI。面向要把图原型转为可维护服务的 AI 工程师。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- LangGraph 工具调用循环封装为带认证的 FastAPI REST API
-- API-key 认证含角色、租户隔离与可撤销密钥哈希存储
-- PostgreSQL 单数据源：会话历史、应用数据、pgvector 向量
-- Alembic 迁移 + pytest/Ruff/MyPy strict + GitHub Actions CI
+- LangGraph 工具调用循环封装为 REST/SSE 端点
+- pgvector 与 PostgreSQL 全文检索混合的按租户 RAG
+- 可撤销 Bearer API key、admin/user 角色与租户隔离
+- make eval 用已知答案对真实模型打分
 
 ## 适用场景
 
-- 把 LangGraph 原型快速变成可部署的 REST API 服务
-- 搭建带持久会话与认证的 RAG 助手或内部 copilot 后端
-- 作为 AI SaaS 后端起点并按需扩展工具与数据表
+- 把 notebook 里的 LangGraph 原型变成带认证的 REST API
+- 搭建基于自有文档的内部 RAG 助手或客服 agent 后端
+- 作为 AI SaaS 的多租户后端起点
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L7: A lean, open-source, production-shaped Python backend for **LangGraph agents** with **FastAPI**, **PostgreSQL + pgve
 > L17: > Built for AI engineers turning a graph prototype into a durable REST API. Keep the backend plumbing, replace four
+> L90: |Model providers|OpenAI, or any OpenAI-compatible server through `OPENAI_BASE_URL`|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `f39c71be4ca9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ef51a93f0793` · [字段定义](../../DATASET.md)*

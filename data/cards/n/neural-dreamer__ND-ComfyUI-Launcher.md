@@ -1,10 +1,10 @@
 # neural-dreamer/ND-ComfyUI-Launcher
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 组织维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/neural-dreamer/ND-ComfyUI-Launcher) · 个人维护 · 中文 README
 
-**Windows 便携版 ComfyUI 的一窗口启动器：预设、更新、节点与模型管理**
+**Windows 上便携版 ComfyUI 的一窗口启动管理器**
 
-面向 Windows 的桌面启动器（PySide6），管理任意便携版 ComfyUI 构建：提供启动预设（VRAM 模式、attention 选择、fp8/fp16 等）、窗口内控制台与 GPU 监控、工作流管理（含缺失模型核对、拖入 zip 一并安装节点与模型）、一键更新与节点安装、Hugging Face/Civitai 模型下载（断点续传、SHA-256 校验）、CUDA/ROCm 环境切换、增量备份、构建迁移与 extra_model_paths.yaml 可视化编辑。原为 Neural Dreamer 构建开发，兼容任意便携版构建。源码分发，用户自行一键构建 exe。
+面向 Windows 用户管理任意便携版 ComfyUI 构建：通过预设启动（含 VRAM/注意力/fp8 等参数控件）、一键更新 ComfyUI 与自定义节点、粘贴仓库链接安装节点、粘贴 Hugging Face/Civitai 链接下载模型（支持断点续传与最多 16 并行连接）、workflow 管理与迁移、备份与 GPU 监控。以源码分发，需在本机用脚本构建 EXE。提供 REST API 与 MCP 工具目录（紧凑目录最多 20 个工具，完整目录最多 69 个）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 5 种启动预设加自定义参数控件（VRAM、attention、fp8/fp16、端口）
-- Hugging Face/Civitai 模型下载，16 并行连接、暂停续传、SHA-256 校验
-- 增量备份还原点与构建迁移（复制/移动/硬链接/链接）
-- CUDA/ROCm 便携环境一键切换（实验性，切换失败自动回滚）
+- 启动预设覆盖 Standard/Save VRAM/CPU only 等，VRAM、注意力、fp8/fp16 以控件形式设置
+- 模型下载支持暂停/续传、16 并行连接与 Hugging Face SHA-256 校验
+- 可从另一 ComfyUI 构建迁移模型、节点、workflow（支持硬链接/链接免复制）
+- REST API 与 MCP 目录（最多 69 个工具），可在外部客户端中管理 workflow 与下载
 
 ## 适用场景
 
-- 管理多个便携版 ComfyUI 构建的启动、更新与节点
-- 从 Hugging Face 或 Civitai 下载模型并断点续传
-- 把旧构建的模型、工作流、节点迁移到新构建
-- 不写 .bat 参数地切换 VRAM/速度/视频生成等启动预设
+- 不想记命令行参数，一键按预设启动便携版 ComfyUI
+- 粘贴链接下载 Hugging Face/Civitai 模型并断点续传
+- 把旧 ComfyUI 构建的模型、节点、workflow 迁移到新构建
+- 通过 MCP 客户端远程查看 workflow 与发起 Civitai 下载
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: **A one-window launcher for any portable ComfyUI build on Windows**
-> L15: No more `.bat` files and launch flags to remember. ND Launcher starts ComfyUI with the right settings, updates it a
+> L15: Once installed, you can start ComfyUI without editing launch scripts or remembering command-line options. ND Launch
+> L56: ### REST API · MCP 1.18.0
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `b38401a6ef7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `515d3f0c5783` · [字段定义](../../DATASET.md)*

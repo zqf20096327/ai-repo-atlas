@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/shadok-ai/shadok-ai) · [官网](https://shadok.ai) · 个人维护
 
-**给开发者并行调度 Claude Code agent 的驾驶舱，含定时与 Telegram 问答**
+**在既有 Claude 订阅上并行运行与调度多个 Claude Code agent 的驾驶舱**
 
-基于 Node.js 的 Web 控制面板，用 npx 启动，可在浏览器与 Telegram 中并行管理多个真实 claude CLI 会话。agent 可互相派生（各自 git worktree 与分支隔离）、按计划定时运行，guard 不经模型即可执行、无输出时零 token 消耗。支持按 profile 配置角色提示词、权限护栏（如禁止 git commit）、注入 secrets、按 agent 选模型与配额窗口计量；权限与多选提问转为可点击卡片。前置条件 Node ≥ 20 与用户自己的 Claude 订阅登录，AGPL-3.0 许可。
+基于 Node 的 Web 驾驶舱，用 npx 启动，在用户已有的 Claude 订阅上并行驱动多个真实 claude CLI 会话；支持 Telegram 镜像远程应答、定时任务与不调用模型的零 token 守卫、git worktree 隔离、角色护栏（如禁止 git commit）、秘密保管库与 5h/7d 配额计量。前置要求 Node ≥ 20 与 claude CLI（首启可代装），可选 tmux 保活；许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 并行运行多个 claude CLI 会话，agent 可派生子 agent 并分派 worktree/分支
-- 定时运行 guard 不经模型，静默日零 token 消耗
-- profile 权限护栏、secrets vault 注入与 5h/7d 配额窗口计量
-- Telegram topic 镜像会话，权限提问转为可点击卡片
+- 并行运行多个 claude CLI 会话，浏览器与 Telegram 状态实时同步
+- 定时任务配零 token 守卫：无事发生则不调用模型
+- agent 默认获得独立 git worktree 与分支，避免并行冲突
+- 档案（profile）捆绑角色提示词、权限护栏、模型与秘密注入
 
 ## 适用场景
 
-- 同时管理多个 Claude Code agent 并行改代码
-- 给 agent 定时任务，无输出时不消耗订阅额度
-- 离开工位时通过 Telegram 回答 agent 的提问
+- 同时跑多个 Claude Code 会话并在手机上批准其提问
+- 把固定提示词挂到 cron 定时执行并控制 token 开销
+- 为并行 agent 分配角色、护栏与秘密，隔离各自的 git 分支
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Run real Claude Code sessions side by side,
+> L14:  <code>npx shadok-ai</code>
 > L54: **Prerequisites:** Node ≥ 20. shadok-ai drives the
-> L115: - **Worktree isolation** — spawned agents get their own git worktree and branch
+> L79: - **Channels** — one `claude` process each, running in parallel. Renaming,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `32493e41fd77` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `61095616f954` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # PerryLink/dsh-mask
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 组织维护 · 中文 README
 
-**为 DSH 智能体会话提供 PII 脱敏的中间件插件**
+**为 DeepSeek Harness 提供模型调用前的 PII 脱敏中间件**
 
-面向 DeepSeek Harness（DSH）的纯主机端 PII 遮罩插件：消息进入模型前将电话、邮箱、身份证、银行卡、密钥（可选 IP）重写为占位符，工具结果亦可遮罩；占位符到原文的恢复表只存内存与受控 `dsh_mask` 存储域，原文绝不写会话日志，唯一显式还原面 `/mask restore` 以 0600 权限文件交付。纯正则实现、零网络请求、无模型调用，支持 `/mask` 命令与 `mask_test` 工具；姓名/地址识别需 NER 未捆绑，电话与身份证仅匹配中国大陆格式。
+作为 DeepSeek Harness 的社区插件，在用户消息进入模型前（agent/pre-step）及可选工具结果回喂前，用正则将电话、邮箱、身份证、银行卡、密钥与可选 IP 替换为可逆占位符；恢复表仅驻留本机内存与受控存储域，会话日志不含明文，还原需用户显式执行 /mask restore 并写入 0600 权限文件。纯正则实现、零外部依赖、零网络请求，并提供离线涉敏自检、OOXML 旁路扫描与可复现基准。当前不识别自由文本中的人名与地址。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent/pre-step 与 tools/post-execute 两级遮罩作用域，可组合配置
-- 恢复表仅存内存与受控存储域，审计事件只记计数与类型分布
-- 纯正则、零依赖、无网络请求与模型调用，加载期对未实现模式响亮失败
-- 108 个合成样本基准（Macro F1 0.972）可复现
+- 模型边界自动脱敏：占位符替换后原文不进入模型请求与会话日志
+- 主机侧受控恢复表，支持仅内存模式与有界淘汰
+- 本地离线涉敏自检，含身份证/银行卡校验位验真与国家秘密标识硬阻断
+- 零外联离线证明脚本与可复现正则基准（108 个合成样本）
 
 ## 适用场景
 
-- 让智能体会话中不出现电话、身份证等个人数据明文
-- 团队要求会话日志不含 PII 的合规场景
-- 工具结果回喂模型前遮蔽密钥等敏感串
+- 在与模型对话时避免手机号、身份证号、银行卡号等明文外泄
+- 对本地文档做离线涉敏内容审计
+- 工具返回结果回喂模型前同步脱敏
+- 高敏感会话启用仅内存模式，退出即销毁恢复表
 
 ## 场景标签
 
- · 领域:开发者工具/隐私安全
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: 面向 DeepSeek Harness 的纯主机端 PII 遮罩中间件：电话、邮箱、身份证、银行卡、密钥在模型边界变成占位符，恢复表只留在你自己的机器上。
-> L29: dsh plugin --profile <name> add dsh-mask
-> L46: 发消息给模型之前，`dsh-mask` 先把里面的电话、邮箱、身份证、银行卡、密钥换成 `<PHONE_1>` 这样的占位符——模型看到的、会话日志记下的，都只有占位符。真正的原文只存在主机侧的恢复表里（内存 + 受控的 `dsh
+> L10: *PII masking middleware for DeepSeek Harness: regex-masks Mainland-China phones and IDs, emails, bank cards, keys, 
+> L24: `dsh-mask` 是面向 DeepSeek Harness 的纯主机端 PII 遮罩中间件。在用户消息进入模型之前（`agent/pre-step`）以及可选的工具结果回喂之前（`tools/post-execute`），它将
+> L58: - **模型边界自动脱敏**：拦截 `agent/pre-step`（及可选 `tools/post-execute`），将敏感实体重写为带编号占位符后再落盘和送给模型。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `01fa0676688c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `56f52187f4e7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/faisalhussain-devs/MindCache) · [官网](https://medium.com/@faisaliitian/building-mindcache-designing-an-agentic-memory-system-for-long-term-ai-7359e0cf6e2a?sharedUserId=faisaliitian) · 个人维护
 
-**面向 LLM agent 的开源长期记忆引擎**
+**为 LLM agent 提供长期记忆引擎的 Python 库**
 
-MindCache 是为 LLM agent 提供长期记忆的 Python 库：将对话转化为 User、Decision、Episodic、Knowledge 四类结构化记忆，放入动态主题树中，随对话演化进行叶子拆分、兄弟合并、Leiden 图分区与增量摘要；记录决策状态以区分当前与历史决策。检索采用向量+BM25 混合搜索与 RRF 融合。默认 SQLite 存储，支持 PostgreSQL（pgvector），内置 MCP server 可接入 Claude Desktop、Cursor 等 AI 客户端，提取记忆时需配置 Gemini API key。
+将对话转为结构化持久记忆的引擎：把信息分为 User、Decision、Episodic、Knowledge 四类，存入动态主题树并做增量摘要；决策状态可被后续陈述取代但仍保留历史。检索采用向量+BM25 混合搜索与 RRF 融合，支持记忆类型配额。默认 SQLite 存储，支持 PostgreSQL(pgvector)。提供 Python SDK、内置 MCP server（6 个工具）及独立 CLI；可通过 Gemini API key 或 Codex CLI / Claude Code 会话完成生成环节。MIT 许可。
 
 ## 筛选速览
 
@@ -22,14 +22,14 @@ MindCache 是为 LLM agent 提供长期记忆的 Python 库：将对话转化为
 
 - 四类记忆（User/Decision/Episodic/Knowledge）与动态主题树组织
 - 决策生命周期跟踪（ACTIVE/SUPERSEDED/CONDITIONAL/REJECTED）
-- 向量+BM25 混合检索、RRF 融合与记忆类型配额
-- 内置 MCP server（mindcache-mcp），暴露 6 个记忆工具
+- 向量+BM25 混合检索、RRF 融合与记忆类型预算
+- 内置 MCP server，可接入 Claude Desktop、Cursor、Codex 等客户端
 
 ## 适用场景
 
-- 为跨多轮会话的 agent 维护结构化长期记忆
-- 追踪用户决策变更，区分当前有效与历史决策
-- 通过 MCP 将长期记忆接入 Claude Desktop、Cursor 等客户端
+- 为多会话长期运行的 agent 添加持久记忆
+- 让 agent 跟踪决策随时间的演变并避免旧信息干扰
+- 通过 MCP 为 Claude Desktop / Cursor 挂载记忆工具
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ MindCache 是为 LLM agent 提供长期记忆的 Python 库：将对话转化为
 ## 证据(README 行号)
 
 > L3: **An open-source long-term memory engine for LLM agents.**
-> L227: MindCache includes a built-in **MCP server** (`mindcache-mcp`) that exposes long-term memory tools to MCP-compatib
+> L218: * **`search(query, user_id)`**: Retrieve structured memory context and retrieval metadata for LLM prompt construct
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `655158a65e87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8c804b65969b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/cyeinfpro/codepier) · 个人维护 · 中文 README
 
-**自托管工作台：让 MCP 客户端与编程 CLI 安全操作本地开发环境**
+**自托管工作台：让 MCP 客户端与 AI CLI 安全操作本地项目与服务器**
 
-CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、权限、任务与审计）和 Agent（macOS/Windows/Linux 上执行）两部分组成。它把 ChatGPT 等 MCP 客户端、Pi/Codex/Claude Code 原生会话、开发电脑、VPS 和团队协作接入同一面板，在授权范围内读取项目、修改代码、运行测试。自身不提供模型服务，模型与费用沿用客户端原有配置；提供 Web SSH、tmux 持久会话、协作房间、微信接入与细粒度权限。Hub 通过 git clone 安装脚本部署，公网使用需自行配置 HTTPS。
+CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、权限、任务与审计）和部署在开发电脑上的 Agent 两部分组成。它把 MCP 客户端（ChatGPT、Claude 等）、原生 CLI 会话（Pi / Codex / Claude Code）、开发电脑、VPS 与团队协作房间接入同一面板，在授权范围内读取项目、修改代码、运行测试并核对回执。不提供模型服务，原生会话需在 Agent 电脑安装并登录相应 CLI；支持细粒度授权、Web SSH、tmux 持久会话与协作接入。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ CodePier 是自托管的 AI 开发与远程运维工作台，由 Hub（连接、
 
 ## 能力要点
 
-- Hub/Agent 架构：源码留在原电脑，开发电脑无需开放公网入站端口
-- MCP 接入与 Pi/Codex/Claude Code 原生 CLI 会话工作台，支持会话恢复
-- Web SSH、tmux 持久会话、VPS 管理与 SFTP 发布包 SHA-256 校验
-- 细粒度授权：Space/项目/工具/执行位置及 OAuth/PAT 范围
+- Hub/Agent 架构：源码留在原机，开发电脑无需开放公网入站端口
+- MCP 接入 ChatGPT/Gemini/Claude/Grok 客户端，支持文件读写、命令执行与差异审阅
+- 网页端使用 Pi、Codex、Claude Code 原生 CLI 会话，支持断线恢复
+- Web SSH 多标签终端、tmux 持久会话与 VPS 发布包 SFTP 暂存校验
 
 ## 适用场景
 
-- 让 ChatGPT 等 MCP 客户端安全读写本地项目并运行测试
-- 通过网页统一管理多台开发电脑与 VPS 终端
-- 团队通过协作房间和微信/dot 渠道分派开发任务
-- 远程交办长任务并按操作编号核对执行结果
+- 通过 ChatGPT/Claude 等 MCP 客户端远程读写本地项目并运行测试
+- 集中管理多台开发电脑与 VPS 的运维终端
+- 团队协作房间中分配 AI 执行任务并回传证据
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `198c664de6e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c961739f086e` · [字段定义](../../DATASET.md)*

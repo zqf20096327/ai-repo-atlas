@@ -2,9 +2,9 @@
 
 ⭐ 22 · Dart · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
 
-**把你的手机和电脑组成私有 AI 集群，聊天与批量处理**
+**把手机与电脑组成 P2P 集群，本地私有运行小模型**
 
-用 Dart 编写的开源分布式本地 AI 系统：将用户自己的手机与电脑组成 P2P 集群运行小型语言模型，提供聊天、摘要、翻译、分类、抽取等任务。设备自动发现并按租约机制分派任务，设备掉线后任务由其他设备接管；支持多个"专家"模型组成团队协同。模型通过 OpenAI chat API 兼容服务器（llama.cpp/Ollama）或 Mac 内置模型接入。无订阅、无账号、无数据中心，数据经 X25519/ChaCha20-Poly1305 加密传输。提供 Mac/Windows/Android/Linux 安装包及命令行工具。
+开源（Apache 2.0）的 Dart 应用，让用户在自己的手机和电脑上运行小型语言模型：设备在局域网自动互相发现，任务拆分成小作业分发、带租约恢复、结果校验重试，支持聊天、摘要、翻译、分类、抽取等技能，并可组建多专家模型团队。提供 Mac/Windows/Linux/Android 安装包与 Flutter 源码构建，命令行经 OpenAI 兼容 API 接入 llama.cpp/Ollama 等本地服务器。无账号、无订阅，数据留在自有设备；加密设计尚未独立审计，模型小可能输出错误事实。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多设备 P2P 组网，任务按租约分派，设备掉线自动接管
-- 支持摘要/翻译/分类/抽取等批处理任务拆分分发
-- 通过 OpenAI chat API 兼容服务器接入模型（llama.cpp/Ollama/Mac 内置）
-- 端到端加密（X25519 + ChaCha20-Poly1305），支持自建中继
+- 设备间 P2P 分发作业：租约、故障恢复、坏答案重试
+- 支持摘要/翻译/分类/抽取技能与多专家模型团队
+- 兼容 OpenAI chat API 的本地服务器（llama.cpp/Ollama）及 Mac 内置模型
+- 提供 Mac/Windows/Linux/Android 安装包与 dart 命令行工具
 
 ## 适用场景
 
-- 在无网络环境下用本地设备与 AI 聊天
-- 批量处理大量文档摘要或评论标注
-- 让家中闲置手机参与 AI 任务分摊
-- 在无云服务依赖的条件下做文本翻译与信息抽取
+- 在没有互联网的环境下用手机本地聊天
+- 把一批文档摘要/翻译/标注任务分给家里多台设备
+- 让家中学过/诊所等场景用已有设备运行私有 AI
 
 ## 场景标签
 
-`推理引擎` `聊天机器人` · 领域:对话与助手
+`推理引擎` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L18: **SmolFlock is AI that belongs to you.** Chat with it, and give it big piles of
-> L19: work. It runs on your own phones and computers, and they help each other: your phone
-> L162: smolflock run summarize letters/*.txt --out summaries.jsonl
+> L20: **SmolFlock is AI that belongs to you.** Chat with it, and give it big piles of
+> L21: work. It runs on your own phones and computers, and they help each other: your phone
+> L138: **3. Lend a model.** Use any server with the OpenAI chat API, such as llama.cpp or
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `51a3fd1a6ba4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `26221d54cc7c` · [字段定义](../../DATASET.md)*

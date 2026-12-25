@@ -1,16 +1,16 @@
 # miloserdev/numallama
 
-⭐ 21 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护
+⭐ 21 · C · MIT · 推送 2026-12-22 · [GitHub](https://github.com/miloserdev/numallama) · 个人维护 · 中文 README
 
-**面向 Arm 大服务器的 NUMA 感知 CPU LLM 推理引擎**
+**面向多路 NUMA Arm 服务器的 CPU 端 LLM 推理引擎**
 
-单翻译单元、无依赖的 C 语言推理引擎，支持 Llama 3.x、Qwen2.5、Qwen3/Qwen3-MoE 与 Qwen3.5/3.8 稠密模型，针对 Ampere Altra/Neoverse N1 等多路 NUMA 机器调优。机制包括 int8/4-bit 权重与 KV cache、权重与缓存跨 socket 切分（mbind）、持续批处理、投机解码、OpenAI 兼容服务器（chat/completions、工具调用、会话持久化）。限制：Linux 专用、自建权重格式不兼容 GGUF，非 SDOT CPU 走未调优的 portable 回退路径。
+numallama 是一个无外部依赖的 C 语言推理引擎（单翻译单元 runq.c），支持 Llama 3.x、Qwen2.5/Qwen3/Qwen3-MoE、Qwen3.5/3.8、GLM-5.3-Flash 与 Inkling-2-Mini 的 CPU 推理，针对 Ampere Altra/Neoverse N1 等 NUMA 架构调优，也提供 x86-64 与 ARMv8.0 可移植路径。提供 OpenAI 兼容服务器、CLI 聊天、Q8/Q4 量化、int8 KV cache、投机解码与模型导出脚本。要求 Linux、gcc/clang，模型文件需自备或从其 Hugging Face 仓库下载；自有格式不兼容 GGUF。项目源自 llama3.c/llama2.c 的 fork。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多路 NUMA：权重与 KV cache 按 socket 切分，2 socket 声称 +50-85% decode
-- OpenAI 兼容服务器：流式、工具调用、持续批处理、会话重启恢复
-- int8 KV cache 默认开启（-K f32 还原全精度），量化嵌入表按行按需反量化
-- 精确投机解码：prompt lookup 与可选 draft model（-d）
+- 多路 NUMA 权重/KV cache 切分，双路解码提升 50-85%
+- Q8/Q4 量化、int8 KV cache 与量化嵌入表降低内存占用
+- OpenAI 兼容服务器（SSE 流式、工具调用、continuous batching）
+- 附带 Hugging Face safetensors 到自有格式的导出与量化工具链
 
 ## 适用场景
 
-- 在 Ampere Altra 等多 socket Arm 服务器上做 CPU-only LLM 推理
-- 用 OpenAI 客户端接入本地模型服务（chat/completions + 工具调用）
-- 以 NUMA-local replica + 路由脚本横向扩展并发会话
+- 在多路 Arm 服务器上用纯 CPU 跑 Qwen/Llama 系列模型
+- 通过 OpenAI 兼容接口把本地模型接入现有客户端
+- 在没有 GPU 的板卡上用 portable 版本做推理
+- 自行将 safetensors 权重转换为 Q4/Q8 量化格式
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L41: - **OpenAI-compatible server** (`-m server`): `/v1/chat/completions` with streaming, tool calls and
-> L55: Requirements: Linux, gcc or clang, Python 3 with numpy (only for converting models), and RAM for the
-> L105: The files are numallama's own format, not GGUF: they do not work with llama.cpp, Ollama or transformers.
+> L3: # numallama — fast NUMA-aware CPU inference for Llama 3.x, Qwen2.5, Qwen3 / Qwen3-MoE, Qwen3.5 / 3.8 and Inkling-2-M
+> L51: - **OpenAI-compatible server (`-m server`)**: `/v1/chat/completions` with SSE streaming, tool
+> L73: Requires Linux (pthreads, NUMA syscalls, futex) and gcc or clang; Python 3 with numpy is needed
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `980152d79b9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `4dc1c50d7bd7` · [字段定义](../../DATASET.md)*

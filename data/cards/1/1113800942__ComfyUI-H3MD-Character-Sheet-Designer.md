@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-11 · [GitHub](https://github.com/1113800942/ComfyUI-H3MD-Character-Sheet-Designer) · [官网](https://huggingface.co/yj0942/H3MD-Character-Sheet-Designer) · 个人维护 · 中文 README
 
-**ComfyUI 角色设定图画板：从一张参考图生成多视角角色表**
+**ComfyUI 一键面板：用 Qwen Image 2.1 生成角色三视图/表情/特写参考表**
 
-以 ComfyUI 自定义节点面板形式运行的角色设定图（character sheet）生成工具：用户在图形面板中选择 8 种版式（单张肖像、Hero+4、Head 2×2、Turnaround、表情、特写等），放入面部/服装/背景图片后一键运行。机制上以全身图为基准，其余视角、姿势、表情从基准图改绘，并经 DWPose 骨架测量裁切保持人物高度一致；支持单格重绘、4K 放大与 H3 RefMod 导出。基于 Qwen Image 2.1 模型，模型权重与多个依赖节点需另行安装。
+以 ComfyUI 自定义节点形式提供的角色参考图（character sheet）生成面板：提供 8 种版式（Single portrait、Hero + 4、Head 2×2、Full body 2×2、Turnaround、Expressions 2×3、Closeups 2×2 等），从一张全身基准图出发派生其余视图，并基于 DWPose 骨架裁切保证各格人物高度一致；内置姿势库与初始服装库，表情可经 LivePortrait 面部引擎套用并带 17 个微调滑杆；支持单格重绘、1440p 结果放大到 4K、H3 RefMod 导出。不包含 Qwen Image 2.1 权重，需按 Setup 页补齐模型与节点包。首次发布版本（0.1.0），README 列明若干已知缺陷。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 8 种版式面板，一次运行生成整张设定图
-- 全身基准图机制：所有视角从同一基准改绘，保持服装/背景一致
-- DWPose 骨架测量裁切 + 4K 放大（VOSR2/SeedVR2）
-- 内置姿势库与服装库，支持 LivePortrait 表情微调
+- 8 种版式一键生成，所有视图派生自同一全身基准图以保持服装/背景一致
+- 基于 DWPose 骨架测量裁切半身与表情格，配合 VOSR2 放大小尺寸裁切
+- 表情套用走 LivePortrait 面部引擎，17 个微调滑杆
+- 每次运行保存单元格、设置与发送给模型的完整报告
 
 ## 适用场景
 
-- 为漫画/动画角色生成多视角设定图
-- 给游戏角色制作表情与特写参考表
-- 批量生成不同服装造型的同角色视图
+- 为角色设计流程生成 turnaround 与多视角参考表
+- 给同一角色生成不同表情与特写图
+- 将成图导出为 H3 RefMod 供 MiniMax H3 / H3MD Director 使用
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `1088f066e83b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `023168cde0df` · [字段定义](../../DATASET.md)*

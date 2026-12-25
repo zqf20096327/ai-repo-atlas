@@ -1,10 +1,10 @@
 # NMar33/slightly-parallel
 
-⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NMar33/slightly-parallel) · 个人维护
 
-**自托管的 coding agent 项目管理面板：多项目任务与上下文管理**
+**自托管的编码 agent 多项目任务管理仪表盘**
 
-运行在本地计算机上的开源仪表盘，用于在同一界面管理多个项目中的编程 agent（Claude Code、Codex、OpenCode）。通过 hooks 记录项目文件夹中的聊天并存储到自选数据文件夹，以纯文件形式保存（CSV + Markdown），无数据库服务器。提供 Kanban 任务板、#rule/#task/#prompt 等聊天命令、每日 standup、架构追踪（#core/#entrypoint/#scan）、规则/技能/prompt 收藏集，以及可选的 Electron SP 终端（需 Node 20+）。服务器默认仅监听 127.0.0.1，无登录功能，支持英语与俄语界面。
+运行在本机的开源仪表盘，通过 hooks 记录 Claude Code、Codex、OpenCode 等编码 agent 的对话，提供 Kanban 任务板、架构管理（#core/#entrypoint/#scan）、经验沉淀（#prompt/#skill/#rule 等）与上下文恢复。数据以纯文件（CSV+Markdown）存储，无需数据库服务器，服务器仅监听 127.0.0.1。可选 Electron 终端（需 Node 20+）。支持 Linux/macOS/Windows，界面有英文与俄文。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 通过 hooks 自动记录 Claude Code/Codex/OpenCode 聊天并存为纯文件
-- #task/#now/#rule/#skill 等聊天命令直接在 agent 会话中管理任务与经验
-- Kanban、standup、架构追踪（#core/#entrypoint/#scan）与 token 用量监控
-- 数据为 CSV/Markdown 纯文件，可整文件夹备份，无数据库服务器
+- 通过 hooks 自动记录 agent 聊天，无需改变既有终端工作流
+- #tag 命令系统：在聊天中直接管理任务、规则、提示词与架构
+- 数据为纯文件存储（CSV+Markdown），可整目录备份
+- SP 终端（Electron）支持多项目标签页分组与工作计时
 
 ## 适用场景
 
-- 同时推进多个项目时集中管理各项目中的编程 agent 任务
-- 按标签检索和恢复历史 agent 聊天记录，避免丢失上下文
-- 沉淀项目规则、决策、可复用 prompt 与技能并一键应用到新项目
+- 同时推进多个项目时统一管理编码 agent 的任务与上下文
+- 在 Claude Code 聊天里用 #now/#task 直接创建和流转任务
+- 沉淀项目规则、提示词与问题记录并复用到新项目
+- 恢复此前中断的任务而不丢失上下文
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: Slightly Parallel is an open-source dashboard that runs on your own computer and helps you to manage projects with m
-> L11: - Claude Code, Codex, OpenCode
-> L152: - Agents write only through the MCP server. For example, they use `write_entry` to record a decision. The contract
+> L9: Slightly Parallel is an open-source dashboard that runs on your own computer and helps you to manage projects with m
+> L13: - Claude Code, Codex, OpenCode
+> L63: You can work on the project as usual, in the tools you like. Once you integrate a project, SP uses hooks to record 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6516b3fd4da6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9576830534fa` · [字段定义](../../DATASET.md)*

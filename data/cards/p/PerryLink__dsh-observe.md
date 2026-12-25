@@ -1,10 +1,10 @@
 # PerryLink/dsh-observe
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 组织维护 · 中文 README
 
-**DeepSeek Harness 的 OTLP/Langfuse 可观测性导出插件**
+**给 DeepSeek Harness 加可观测性：导出 OTLP/Langfuse 遥测**
 
-面向 DeepSeek Harness 的社区插件，将 session/event 流翻译为标准可观测协议：一个 turn 一条 trace，step、工具调用与 LLM 生成各为一个 span，token 与 USD 成本为累计指标。导出前先做键名脱敏、内置密钥模式匹配与字符截断；发送为异步批量，失败走指数退避重试并落入有界持久离线缓冲。OTLP 与 Langfuse 两个后端可选其一或同接，默认关闭、显式配置才采集。插件不注册模型工具与用户命令，行为全部由配置决定，仅注入一个服务键并监听三个 session 事件。
+面向 DeepSeek Harness 的纯后台服务型可观测性导出插件，只读订阅会话生命周期事件，将 Agent 会话转译为标准 OpenTelemetry traces/metrics 与 Langfuse observations。构建 turn→step→tool/llm 嵌套调用树并输出 token、上下文占用与按自定义单价表计算的费用指标；导出前经三层脱敏与长度截断，采用异步批处理、本地有界离线缓冲（默认 10000 条）与指数退避重试。插件默认关闭，需显式启用；纯 JavaScript 实现，零原生二进制依赖，属社区插件、与 DeepSeek 官方无关。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- turn/step/tool/LLM 四类 span 与 token、成本指标导出
-- 入队前三层脱敏：键名、内置密钥模式、字符预算截断
-- 异步批量 + 有界持久离线缓冲 + 确定性指数退避重试
-- 默认关闭，OTLP 与 Langfuse 后端可独立启停
+- 双栈导出：OTLP/HTTP JSON 与 Langfuse Ingestion API，可单开或双开
+- 入队前三层脱敏：敏感键名打码、凭据正则清洗、字段截断
+- 异步批处理 + 有界离线缓冲（默认 10000 条）+ 指数退避重试
+- 48 项配置参数，prompt/reasoning 采集默认关闭
 
 ## 适用场景
 
-- 把 DeepSeek Harness 会话以标准 OTLP trace 接入现有可观测后端
-- 在 Langfuse 中查看会话的 turn 瀑布与 token/成本指标
-- 对 prompt/completion 外发有脱敏与默认不采集要求的团队
-- 网络不稳定环境下不丢失观测数据（离线缓冲）
+- 把 DeepSeek Harness 的 Agent 会话接入 Jaeger/Grafana Tempo 观测
+- 将 LLM 调用 trace 与 token 费用指标导入 Langfuse 分析
+- 后端监控服务不稳定时依赖本地缓冲保证遥测不丢
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: 面向 DeepSeek Harness 的可观测性导出器：turn/step/工具调用/LLM 生成 span，token 与 USD 成本指标，异步批量、有界离线缓冲、指数退避重试；OTLP 与 Langfuse 接其一或两个都接
-> L110: 本插件**不注册任何模型工具**，也不注册用户可见命令——它是后台导出器。它只有三类表面：
-> L266: |模型|与模型无关：它导出 session/event 流，自身不调用任何模型|
+> L24: `dsh-observe` 是面向 DeepSeek Harness 的纯后台服务型可观测性导出插件（不注册模型工具、不占用斜杠命令、不插入前端插槽）。它只读订阅 `session/event`、`session/flush` 与
+> L58: - **双栈标准导出**：原生支持 OTLP/HTTP JSON（`/v1/traces` 与 `/v1/metrics`）及 Langfuse Ingestion API，可单开或双开，零原生二进制依赖。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9cf7ba55bf31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9536dcaaa293` · [字段定义](../../DATASET.md)*

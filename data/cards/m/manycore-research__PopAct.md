@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manycore-research/PopAct) · 组织维护 · 中文 README
 
-**面向 AI agent 的开源 3D 产品视频工作室**
+**面向 AI agent 的开源 3D 产品视频工作室：AI 打初剪，人工精调**
 
-Electron 桌面应用：导入 .glb 模型后，通过本地 MCP (stdio) 服务器连接 Claude Code、Codex、WorkBuddy 等 agent 自动分镜（blocking），用户可在 3D 视口手动调整相机、焦距与时间线，再让 agent 基于新机位继续创作。内置 FFmpeg 本地渲染无声 H.264 视频（MP4/MOV，480p–1080p）与 PNG 单帧，支持版本化 .o3studio 项目包和导出 .glb 到 Blender/C4D/Unity/Rhino。核心功能本地免费运行、无需登录；3D/图像/视频生成 API 为可选的自带密钥服务。当前针对消费电子等小型产品展示优化。
+PopAct 是开源的 3D 产品视频工作室：导入 .glb 模型后，可连接 Claude Code、Codex 等 MCP 兼容 agent 起草首版镜头，随后在 3D 视口与时间线中手动调整相机、焦距与节奏，并让 agent 基于调整继续创作。内置 FFmpeg 本地渲染 H.264 视频（MP4/MOV，480p–1080p）与 PNG 静帧，支持版本化 .o3studio 项目包及导出 .glb 回 Blender、C4D、Unity。当前定位为消费电子与紧凑产品展示，非视频生成模型。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Electron 桌面应用：导入 .glb 模型后，通过本地 MCP (stdio) 服务�
 
 ## 能力要点
 
-- 本地 MCP (stdio) 服务器供 Claude Code/Codex/WorkBuddy 检查场景、编辑相机与时间线、触发导出
-- 基于真实 .glb 几何资产，相机与时间线可人工精修后交回 agent 继续
-- 内置 FFmpeg 本地渲染 MP4/MOV/PNG，导出 .glb 或 .o3studio 项目包
-- 核心功能 100% 本地运行，无需登录、无水印
+- 本地 MCP (stdio) 服务器：agent 可检查场景、编辑相机与时间线、触发导出
+- AI 打初剪 + 人工拖拽相机修改的双向工作流，改动仅影响所选镜头
+- 内置 FFmpeg 本地渲染无声 H.264 MP4/MOV 与 PNG 静帧
+- 版本化 .o3studio 项目包，可导出 .glb 回 Blender/C4D/Unity/Rhino
 
 ## 适用场景
 
-- 为 AI 视频模型生成结构可控的 3D 参考镜头
-- 与 agent 协作迭代调整 3D 产品广告分镜
-- 把手写 .glb 模型快速做成产品展示视频
+- 给消费电子产品制作可反复修改的 3D 展示视频
+- 让 coding agent 起草分镜，再手动微调相机后交 AI 继续
+- 生成 3D 预览视频作为 Seedance 等视频模型的参考
+- 把 3D 镜头导出给 Blender/C4D 做后续制作
 
 ## 场景标签
 
- · 领域:创意工具/3D 视频制作
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L30: PopAct is an open-source **3D product video studio**. Drop in your product's 3D model and let MCP-compatible coding
-> L32: **Scope note:** PopAct focuses on getting real 3D product shots accurate and painless to revise—it is not a video g
-> L61: > **Local-first & optional services:** Core scene editing, 3D preview, local MP4/MOV/PNG/GLB export, and MCP contro
+> L29: PopAct is an open-source **3D product video studio**. Drop in your product's 3D model and let MCP-compatible coding
+> L31: **Scope note:** PopAct focuses on getting real 3D product shots accurate and painless to revise—it is not a video g
+> L90: PopAct ships a local MCP (stdio) server. Connect **Claude Code**, **Codex**, or **WorkBuddy** to inspect the active
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `f602845cc045` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `afe08c1a6df8` · [字段定义](../../DATASET.md)*

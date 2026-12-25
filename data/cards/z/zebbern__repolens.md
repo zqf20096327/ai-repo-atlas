@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zebbern/repolens) · [官网](https://mgithub.com) · 个人维护
 
-**网页应用：在浏览器中用 AI 分析 GitHub 仓库并生成文档**
+**给开发者用的 GitHub 仓库 AI 分析与代码理解工具**
 
-面向开发者/团队的 GitHub 仓库分析 Web 应用：在任意 github.com URL 前加 m 即可分析，功能含项目概览与技术栈检测、语法高亮代码浏览、安全问题扫描、Mermaid 架构图、6 种预设 AI 文档生成、针对代码库的 AI 对话（15 个工具）、PR 浏览、代码漫游、仓库对比与 git 贡献洞察。支持 OpenAI/Google/Anthropic/OpenRouter 四家 API，密钥在应用内配置并存储于浏览器；用 Next.js 16 + Vercel AI SDK 构建，源码方式运行（Node.js 22.12+、pnpm）。
+Web 应用：在任何 github.com URL 前加 m 即进入该仓库的分析页面，功能包括技术栈识别与文件树概览、语法高亮代码浏览、安全与质量问题的自动扫描、Mermaid 架构图生成、6 种预设的 AI 文档生成、带 15 个工具的代码库问答、仓库对比与 Git 活动统计。AI 能力通过用户在应用内配置的 API key 调用 4 家服务商；大仓库按需加载内容，完整索引可缓存于 IndexedDB。MIT 许可，本地以 pnpm 运行 Next.js 项目，也可部署至 Vercel。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- m 前缀 URL 快捷分析任意公开 GitHub 仓库
-- AI 文档生成（6 种预设）与代码库 AI 对话（15 个工具）
-- 自动安全/质量问题扫描与 Mermaid 架构图生成
-- 支持 OpenAI/Google/Anthropic/OpenRouter 四家 AI 提供商
+- URL 前加 m 即可分析任意公开 GitHub 仓库
+- Issues 扫描检测安全漏洞与性能问题
+- 6 种预设的 AI 文档生成与 15 工具代码库问答
+- 支持 4 家 AI 服务商，key 存于浏览器本地
 
 ## 适用场景
 
-- 接手陌生仓库时快速生成架构与上手文档
-- 扫描代码中的安全隐患与性能问题
-- 对比候选依赖库，评估替代方案相似度
+- 快速了解陌生仓库的技术栈与架构
+- 扫描仓库潜在的安全与质量问题
+- 为新接手的项目生成入门与 API 文档
+- 向 AI 提问特定代码库的实现细节
 
 ## 场景标签
 
-`代码审查` `代码生成` `聊天机器人` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L23: - **Documentation Generator** — AI-powered docs generation with 6 presets, including Architecture, Setup, API Refer
 > L24: - **AI Chat** — Ask questions about a selected codebase with 15 progressively available analysis and skill tools
-> L111: |Chat with AI|Open the **Chat** tab and ask questions about the codebase|
+> L39: RepoLens supports 4 AI providers. You configure API keys directly in the app — no environment variables needed.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `199a323cae48` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `48dc3ff26e82` · [字段定义](../../DATASET.md)*

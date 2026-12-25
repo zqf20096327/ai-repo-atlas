@@ -1,10 +1,10 @@
 # rust-infra/tact
 
-⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rust-infra/tact) · [官网](https://github.com/rust-infra/tact#readme) · 个人维护 · 中文 README
+⭐ 18 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rust-infra/tact) · [官网](https://github.com/rust-infra/tact#readme) · 组织维护 · 中文 README
 
-**Rust 编写的终端与桌面 AI 编码 Agent，自托管无账号**
+**面向开发者的终端与桌面 AI 编码代理，自托管免账号**
 
-tact 是带终端 UI 和原生桌面应用的 AI 编码 Agent：读取代码库、编辑文件、执行命令、搜索代码，并通过子 Agent 协调任务。运行时自托管，无托管服务与账号，流量仅指向用户配置的模型提供商、MCP 服务器和转写服务。关键机制包括分层上下文压缩、持久化 Goals、任务依赖图、本地 SQLite 用量记录、MCP 插件/技能/hooks 管理，以及经 ACP 适配器供外部客户端调用。源码构建需 Rust 1.99+。
+以 Rust 编写的 AI 编码代理，提供终端 TUI 与原生桌面（GPUI）两种形态。多轮 agent 循环中读取代码库、编辑文件、执行命令、搜索代码并协调子代理；上下文压缩（auto-compact/micro-compact）、SQLite 会话持久化与 resume、MEMORY.md 记忆注入、SKILL.md 技能目录、MCP 服务器命令行管理与 hooks 审批机制构成其运行时核心。无托管服务与账号，流量仅指向用户自行配置的模型提供商与 MCP 服务器。安装脚本优先下载预编译二进制，否则需 Rust 1.99+ 从源码构建；桌面版在 Linux 需额外的平台库与 Vulkan 驱动。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ tact 是带终端 UI 和原生桌面应用的 AI 编码 Agent：读取代码库�
 
 ## 能力要点
 
-- 多轮 Agent 循环与子 Agent 协调，编辑文件并执行命令
-- 分层上下文压缩与本地 SQLite 记录每次调用的 token 用量
-- MCP 插件、自定义技能、hooks 与工具宏扩展，命令行管理插件与 MCP 服务器
-- 提供终端 TUI 与基于 GPUI 的 macOS/Windows/Linux 桌面应用，支持中英文界面切换
+- 终端 TUI 与原生桌面前端共用同一会话运行时
+- 分层上下文压缩（auto-compact 与 micro-compact）
+- MCP 服务器/插件/hook 的命令行管理与审批机制
+- 会话持久化到 SQLite，可按 ID 或最近会话恢复
 
 ## 适用场景
 
-- 在终端里让 Agent 读取代码库并完成修改任务
-- 通过 headless 模式或 ACP 协议把 Agent 接入其他客户端
-- 自托管运行编码 Agent，不依赖托管服务与账号
+- 在终端里让 agent 读代码库并执行文件编辑与命令
+- 通过 MCP 插件扩展 agent 的工具与外部服务
+- 从 ACP 客户端（如 T3 Code）接入同一套配置的会话运行时
+- 需要本地自托管、无遥测的编码代理环境
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ tact 是带终端 UI 和原生桌面应用的 AI 编码 Agent：读取代码库�
 ## 证据(README 行号)
 
 > L22: tact is an **AI coding agent with a terminal UI and a native desktop app**. It
-> L28: - 🏠 **Self-hosted runtime** — Tact has no hosted service and no account. The
-> L31: - 🔓 **MIT licensed** — open source
+> L23: reads your codebase, understands your intent, and executes. It edits files,
+> L26: - 🦀 **Written in Rust** — a terminal CLI and native desktop app, with no
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f958fae62f37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7b8e2663e138` · [字段定义](../../DATASET.md)*

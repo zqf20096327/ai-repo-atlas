@@ -1,10 +1,10 @@
 # neuronaline/local-ai-cad-agent
 
-⭐ 23 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neuronaline/local-ai-cad-agent) · 个人维护 · 中文 README
 
-**通过对话本地生成可 3D 打印参数化 CAD 模型的 Web 应用**
+**通过对话生成可 3D 打印参数化 CAD 模型的本地 AI 应用**
 
-本地优先的 Web 应用：从自然语言提示与参考图生成并迭代编辑参数化 OpenSCAD 模型，agent 通过 7 个结构化工具（读写文件、沙箱内编译校验、加载渲染视图、运行受限 Python、向用户提问）自主迭代。每次构建在 Bubblewrap 隔离容器中执行并验证流形拓扑、体积与边界，渲染 8 视角图供模型自查几何。支持导出 3MF/STL/.scad，含切片器内嵌配置。运行依赖 Linux 或 WSL2，UI 无内置鉴权，仅绑定本机地址。
+本地优先的 Web 应用：用户以自然语言和参考图像驱动 agent 编写与修改参数化 OpenSCAD 模型，每次构建进行流形拓扑、体积与边界校验，并渲染 8 视角图供 agent 自检几何。OpenSCAD 与数学脚本在 Bubblewrap 沙箱内隔离运行（断网、只读挂载、seccomp 过滤）。可完全离线经 Ollama 运行，也可接入多家云端 LLM。支持 Three.js 实时预览、版本回滚、3MF/STL 导出及针对打印机配置的切片参数建议。需 Linux 或 WSL2，无内置鉴权。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 对话式生成与编辑参数化 OpenSCAD 模型，内置 BOSL2（螺纹/齿轮/紧固件）
-- Bubblewrap 沙箱隔离执行，断网 + 只读挂载 + libseccomp 过滤
-- 每次构建确定性校验流形/体积/边界，8 视角图供 agent 视觉自查
-- 3MF 导出内嵌 Bambu Studio/OrcaSlicer/PrusaSlicer 切片设置
+- 文本提示与参考图像生成/编辑参数化 OpenSCAD 模型，内置 BOSL2 支持螺纹、齿轮、紧固件
+- 每次构建做流形、体积、边界校验并渲染 8 视角图供 agent 视觉自检
+- Bubblewrap 沙箱隔离执行（断网、只读系统挂载、libseccomp 过滤）
+- 导出 3MF（嵌入 Bambu Studio/OrcaSlicer/PrusaSlicer 切片设置）、STL 与 .scad
 
 ## 适用场景
 
-- 用自然语言设计可 3D 打印的参数化零件
-- 离线环境下通过本地 LLM 生成 CAD 模型
-- 导出带切片配置的 3MF 直接送打印机打印
-- 审计模型是否存在几何、流形或制造缺陷
+- 为 3D 打印生成参数化零件模型并直接导出打印文件
+- 离线环境下通过本地 LLM 设计 CAD 模型
+- 对模型进行几何缺陷与制造可行性的审计
 
 ## 场景标签
 
@@ -39,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7: A local-first web application for **creating and refining parametric 3D CAD models through natural language**. Built
-> L17: - **Deterministic Verification & Visual Review:** Validates manifold topology, volume, and bounds on every build, a
+> L16: - **Chat-Driven Parametric CAD:** Authors and edits clean, parametric OpenSCAD (`model.scad`) from text prompts and
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `fd30e51584c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1c625d8d503d` · [字段定义](../../DATASET.md)*

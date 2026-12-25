@@ -2,9 +2,9 @@
 
 ⭐ 24 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Aisuko/notebooks) · [官网](https://www.kaggle.com/aisuko/code) · 个人维护
 
-**在 Kaggle 免费 GPU 上实践 LLM 工具与量化技术的 notebook 集合**
+**Kaggle 免费 GPU 上运行 LLM/ML 学习笔记本合集**
 
-一组在 Kaggle 平台上运行的 ML/LLM 实验 notebook 合集，覆盖微调、量化、多模态、NLP、强化学习、计算机视觉等任务，使用 P100 单卡、T4x2 双卡或 CPU 完成。作者目标是在受限算力与消费级硬件上研究生成式 AI，熟悉 LLM 工具生态与量化技术。微调指标记录于 wandb.ai，并说明因 num_train_epochs 不足指标并非最优。部分大型 notebook（如 BERTopic 主题建模）需到 Kaggle 平台查看完整版本。
+面向想在消费级硬件上做 GenAI 研究的学习者，收录 312 个可在 Kaggle 免费 GPU（单 P100 或双 T4）或 CPU 上跑完的笔记本，覆盖 NLP、PyTorch、计算机视觉、Transformer、强化学习、量化等主题，并配有 AI 领域分层图、ML 任务/LLM 模型与工具地图、量化技术地图及 wandb 记录的微调指标仪表盘；部分大型笔记本需到 Kaggle 打开查看，基于 Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 全部 notebook 在 Kaggle 免费 GPU（P100/T4x2）或 CPU 上运行
-- 覆盖微调、量化、PEFT、多模态等 LLM 任务与工具生态实践
-- 微调指标（训练/评估/系统功耗）记录于 wandb.ai
+- 312 个笔记本，覆盖 NLP、CV、Transformer、强化学习等 28 类主题
+- 全部在 Kaggle 免费 GPU（P100/T4）或 CPU 上运行完成
+- 提供 ML 任务、LLM 模型/工具、量化技术等多张知识地图
+- 微调训练、评估与功耗指标记录在 wandb.ai
 
 ## 适用场景
 
-- 在免费 GPU 环境下学习 LLM 微调与量化流程
-- 参考受限算力下的模型实验做法与指标记录
-- 跟随 notebook 了解 LLM 工具生态与相关论文概念
+- 在免费 GPU 上学习 LLM 工具生态与量化技术
+- 按主题目录查找微调、多模态、强化学习的实操示例
+- 了解 AI 领域分层结构与概念来源论文
 
 ## 场景标签
 
-`教程课程` `微调` `模型量化` · 领域:学习与行业
+`教程课程` `微调` `模型量化` `强化学习` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: > We might agree that the operation of LLMs will embed in daily programming in the future. So, we use these notebook
-> L5: All these notebooks have been completed running on the Kaggle platform. With the free GPUs. Some of the notebooks us
-> L29: > Note: All the fine-tuning here is under the limited computing resource, so the metrics are not the best. Most of 
+> L11: Notebooks for getting familiar with the LLM tool ecosystem and quantization, with the aim of doing GenAI research w
+> L18: 312 notebooks. Pick a folder:
+> L22: |NLP|89|PyTorch|53|Visualisation and statistics|37|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `2b93db4e6759` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `014311f713f6` · [字段定义](../../DATASET.md)*

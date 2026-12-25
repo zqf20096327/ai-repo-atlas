@@ -1,10 +1,10 @@
 # luwrain/core
 
-⭐ 24 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护
+⭐ 24 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/luwrain/core) · [官网](https://luwrain.org) · 组织维护 · 中文 README
 
-**为视障用户无障碍平台的 Java 核心：让应用对盲人与 LLM 同样可操作**
+**盲人无障碍平台内核：将应用操作暴露为 LLM 工具**
 
-LUWRAIN 无障碍平台的核心仓库，提供面向盲人的跨平台环境基础：区域(area)模型、事件与热点的语音/盲文输出机制、严格 UI 线程模型和 Luwrain 门面。其 AI harness 通过 LangChain4j 连接语言模型，AreaAiOperations 接口将具体应用（如编辑器）的操作暴露为模型工具；模型请求在后台线程执行，工具经 runUiSafely 在 UI 线程落盘，错误以异常消息返回模型。面向使用 Java 构建可访问应用的开发者。
+LUWRAIN 无障碍平台的 Java 内核仓库，包含 area 模型、事件、热点、UI 线程规则与 ```Luwrain``` 门面。核心机制是以 area 为基础的统一基础设施：同一套描述机制对盲人提供语音/盲文输出，对 LLM 提供观察与操作环境的通道。通过 AreaAiChat 经 LangChain4j 连接语言模型，各应用实现 AreaAiOperations 接口即可将编辑器等操作暴露为模型工具；模型请求在后台线程执行，工具执行器在 UI 线程运行。本仓库仅为内核，不含完整平台。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ LUWRAIN 无障碍平台的核心仓库，提供面向盲人的跨平台环境基
 
 ## 能力要点
 
-- 区域模型同时服务语音/盲文输出与 AI 观察操作环境
-- AreaAiOperations 接口将应用操作暴露为 LLM 工具，聊天层通用复用
-- 模型调用在后台线程、工具执行在 UI 线程的线程安全架构
-- 基于 LangChain4j 连接语言模型
+- area/事件/热点模型同时服务盲文语音输出与 AI 可控性
+- AreaAiOperations 接口使应用操作成为模型工具，聊天层通用不变
+- 模型调用后台线程化、工具执行器经 runUiSafely 在 UI 线程运行
+- 工具结果遵循与人类用户相同的 area 保证与限制
 
 ## 适用场景
 
-- 构建从设计上就可通过语音/盲文访问的 Java 应用
-- 让 LLM 在编辑器等应用内代用户读选区、改写并插回文本
-- 为应用增加不改变聊天层的可扩展工具集
+- 为 LUWRAIN 平台开发天然无障碍的应用
+- 让语言模型通过工具在编辑器等应用内执行实际操作
+- 构建盲文/语音与 AI 共用的自描述应用环境
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ LUWRAIN 无障碍平台的核心仓库，提供面向盲人的跨平台环境基
 
 ## 证据(README 行号)
 
-> L6: This repository contains the shared core, including the area model and the harness infrastructure that turns accessi
-> L27: - the chat and tool interfaces that form the AI harness.
-> L34: 2. The chat, implemented by ```AreaAiChat```, keeps the dialog history and connects a language model through LangCh
+> L5: LUWRAIN Core is the kernel-level foundation of LUWRAIN, an accessibility-first, cross-platform environment for blind
+> L28: - the chat and tool interfaces that form the AI harness.
+> L35: 2. The chat, implemented by ```AreaAiChat```, keeps the dialog history and connects a language model through LangCh
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1339969dcd98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `01fb457312f3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/renezander030/agentic-task-system) · [官网](https://www.npmjs.com/package/@reneza/ats-cli) · 个人维护
 
-**把已有任务系统变成 agent 上下文记忆的 CLI + MCP 服务器**
+**把任务系统变成 agent 上下文层的 MCP 服务与 CLI**
 
-ats 是一个 MCP 服务器与 CLI，读取用户已维护的任务系统（TickTick、Notion、GitHub、Obsidian、Airtable 等）作为 AI agent 的上下文来源：跨源检索经 RRF 融合并保留出处，写入走补丁语义与幂等键，可回滚。含两层：任务层记录留在原后端（后端始终为权威数据源）；知识图谱层 ats kg 由 agent 提案三元组、人工批准后入库，支持时间有效性查询。推荐搭配 Graphiti（服务器）与 LadybugDB（嵌入式）作图引擎。面向使用 Claude Code、Cursor 等 MCP 客户端的开发者。
+ats 是一个 MCP 服务器加 CLI，将 TickTick、Notion、GitHub、Obsidian 等既有任务系统映射为统一任务契约，供 AI agent 做带来源溯源的检索与受控写回。核心机制包括 RRF 多路融合检索、五种置信度判定、--if-match 幂等写入、undo 回滚，以及 ats kg 知识图谱层（agent 提议、人工批准的三元组事实存储，默认无 LLM 无图服务器）。定位是 adapter 而非迁移：后端始终是权威记录。面向使用 Claude Code 等 MCP 客户端并已在任务系统中沉淀工作上下文的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ ats 是一个 MCP 服务器与 CLI，读取用户已维护的任务系统（Tick
 
 ## 能力要点
 
-- RRF 融合的多源检索，每条结果携带出处与置信度判定
-- 人工批准的知识图谱层：agent 提案、人类 ratified、append-only
-- 补丁语义写入：--if-match 内容哈希、幂等键、before-image 回滚
-- 适配器而非迁移：原任务应用始终为权威记录
+- 跨后端 RRF 融合检索，结果带来源溯源与置信度判定
+- 写回支持 --if-match、幂等键与 undo，防重放与并发冲突
+- ats kg 知识图谱层：agent 提议三元组、人工批准、可导出 Graphiti/LadybugDB
+- 组合适配器一次查询融合多个任务源
 
 ## 适用场景
 
-- 让编码 agent 跨 TickTick/Notion/GitHub 检索任务与决策上下文
-- 把 agent 从会议、任务、仓库中提炼的事实经人工审核沉淀为知识图谱
-- 团队任务系统中为多个 agent 提供可追溯的任务交接与执行记录
+- 让 agent 在 TickTick/Notion/GitHub 中检索并更新任务上下文
+- 为 agent 建立人工审核的事实知识图谱
+- 跨会话传递任务的决策、依赖与产出链接
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: `ats` is an **MCP server and CLI that keeps AI-agent context in the task systems you already maintain** — TickTick,
 > L14: **Two layers, one CLI: tasks and a knowledge graph.** The task layer is record-based on purpose — every entry lives
+> L38: - **Retrieval state is derived, not canonical.** Core keeps a five-minute corpus cache by default. Dense retrieval 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `72d11100c623` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `203179328a06` · [字段定义](../../DATASET.md)*

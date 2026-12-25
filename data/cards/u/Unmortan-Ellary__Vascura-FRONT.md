@@ -2,15 +2,15 @@
 
 ⭐ 23 · HTML · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Unmortan-Ellary/Vascura-FRONT) · [官网](https://unmortan-ellary.github.io/Vascura-FRONT/) · 个人维护
 
-**单 HTML 文件的便携 LLM 聊天前端，含 Lorebook 与宏引擎**
+**单文件浏览器端 LLM 聊天前端，面向本地/兼容 API 用户**
 
-以单个约 500KB HTML 文件运行的浏览器端 LLM 前端，无需 Python/Node.js 下载。连接任意 OpenAI 兼容 API 后端（默认预配置 LM Studio），提供即点即编的文本编辑、9 个 Web 搜索 agent（经 allOrigins 抓取，结果控制在 4K 上下文内）、基于标签触发的 Lorebook 动态注入、内置宏脚本语言（时间/随机/VAR 变量/条件逻辑/LLM 子请求链），以及按 USER 消息保存变量快照的 VAR 系统。附 Character Card 检查/转换工具，Apache 2.0 许可。
+以单个约 500KB HTML 文件运行的 LLM 前端，无需 Python/Node.js 或下载依赖，浏览器中直接打开使用。面向使用 OpenAI 兼容后端（如 LM Studio、KoboldCpp、Llama.cpp Server、Text Generation WebUI）的用户。核心机制包括：9 个网页搜索 Agent 将结果注入上下文（限 4K token）、Lorebook 动态注入文本与图片、宏引擎（变量/条件/骰子/子请求）、每条用户消息的 VAR 快照存档、Token 预测建议（Tab 接受）、LLM 主动发起对话定时器。采用 Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单个约 500KB HTML 文件，浏览器直接运行，无依赖安装
-- 9 个 Web 搜索 agent，适配 4K 上下文窗口
-- Lorebook 按标签触发注入文本/图片，Macro Engine 支持嵌套与 LLM 子请求
-- VAR 快照系统：每条 USER 消息保存变量状态，可回溯重生成
+- 单 HTML 文件免安装运行，无 Python/Node.js 依赖
+- 9 个搜索 Agent 将网页结果作为内部知识注入，适配 4K 上下文
+- 宏引擎支持变量快照、条件逻辑、嵌套 LLM 子请求（{{llm}}）
+- Lorebook 按标签触发注入文本/图片/宏脚本
 
 ## 适用场景
 
-- 搭配 LM Studio/Llama.CPP 等本地后端进行角色扮演聊天
-- 用 Lorebook 与 VAR 变量构建带状态 RPG 对话系统
-- 需要便携、免安装的 LLM 网页前端
-- 转换 Chub.AI 等平台的 Character Card 供本前端使用
+- 连接本地 LM Studio/Llama.cpp 后端进行角色扮演聊天
+- 用 Lorebook 与宏引擎构建带状态变量的 RPG 对话
+- 让 LLM 自主发起对话并自动补全未回复的消息
+- 转换 Chub.AI 角色卡（V1-V3）为本前端格式
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 ## 证据(README 行号)
 
 > L6: - **Dependency-Free:** No downloads, no Python, no Node.js - just a single compact (500~ kb) HTML file that runs in 
-> L11: - **OpenAI-compatible API:** The most widely supported standard, chat-completion format.
 > L35: 5. **Any OpenAI-API-Compatible Backend:**
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f12cbfc4d3ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3313f6da7ed4` · [字段定义](../../DATASET.md)*

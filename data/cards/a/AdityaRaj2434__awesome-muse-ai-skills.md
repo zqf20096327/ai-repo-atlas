@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AdityaRaj2434/awesome-muse-ai-skills) · 个人维护
 
-**面向 Muse/Claude 等 agent 的技能策展清单，覆盖视频/语音/3D/工程**
+**为 Muse/Claude 等助手提供 63 个技能的策展清单**
 
-一份收录 agent 技能的聚合清单（描述称 15 个，正文标题称 37 个），按视频动画、语音音频、Web/3D/图表、工程、研究、求职、写作、多 agent 编排、社交发布等类别组织条目。每条给出用途说明与 git clone 或 npx 安装命令；部分条目标注为无公开仓库的本地/自定义技能。列出各技能的前置要求（如本地后端、服务器），并提供安装前后的任务对照示例。面向运行支持技能包的 AI agent 的用户。
+一份面向 AI 助手的技能策展清单，收录 63 个结构化指令集（skill），按通用、视频创作、开发者、求职者/自由职业者等类别组织，覆盖视频制作、视频剪辑、安全审计、代码评审、求职投递等任务。每个条目附描述与来源/安装方式，多数通过 git clone 获取，部分通过复制提示词创建技能，部分提供免费下载。清单建议用户从 20 个起步技能中按需安装，而非全部安装。条目声称均已在实际环境中安装使用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 9 个类别收录 30+ 条技能条目，含安装命令
-- 逐条标注是否为 custom/local 技能及是否有公开仓库
-- 列出部分技能的依赖要求（本地后端/服务器）
-- 提供安装步骤说明（agent skills 文件夹）
+- 收录 63 个技能，按工作领域分组组织
+- 多数技能经 git clone 安装，部分通过复制提示词生成
+- 提供 20 个技能的起步子集，建议按需扩展
+- 技能兼容 Muse、Claude、ChatGPT 等 AI 助手
 
 ## 适用场景
 
-- 为支持技能包的 AI agent 找视频/语音/3D 等领域的现成技能
-- 按需复制安装命令将技能装入 agent 的 skills 目录
-- 查阅各技能的前置要求后再决定安装
+- 为 AI 助手挑选视频制作与剪辑类技能
+- 为代码安全审计配置现成的技能指令集
+- 按工作领域安装一小批起步技能后逐步扩展
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: > 37 battle-tested agent skills that turn **Muse AI** from a chatbot into a video studio, voice lab, 3D workshop, re
-> L9: ## 📦 The Skills
+> L5: A curated collection of 63 skills for AI assistants such as Muse, Claude, and ChatGPT. A skill is a structured instr
+> L11: Installing all 63 skills is neither necessary nor advisable. The following 20 skills form a practical starting set,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `491a0a356aa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4f64944c0fac` · [字段定义](../../DATASET.md)*

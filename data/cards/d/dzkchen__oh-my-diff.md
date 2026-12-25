@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dzkchen/oh-my-diff) · [官网](https://www.ohmydiff.me) · 个人维护
 
-**给 Codex CLI 加 mod 宿主的补丁运行时，用 TypeScript 扩展功能**
+**给 Codex CLI 加 mod 宿主的运行时，用 TypeScript 扩展功能**
 
-在固定的上游 Codex 版本（0.178.x）上打一个补丁，加入一个 mod 宿主，让用户以 TypeScript mod 的形式添加斜杠命令、工具、上下文与界面元素，每个 mod 在独立沙箱进程中运行，运行前展示其源码、许可与权限申请。提供 OMD+（宿主+内置 mods）与 OMD Core（仅宿主）两种安装档；内置分组工具行、状态栏、/mods 管理界面、用量统计、隐私脱敏等 mods。仍运行原 codex 命令，可随时回退到原生 Codex。目前处于 beta。
+在上游 Codex CLI 基础上打一个补丁，加入 mod 宿主，让用户用 TypeScript 编写 mod 来添加斜杠命令、工具、请求上下文与界面元素，且保留原有 Codex 设置、登录与会话，可随时回到原生 Codex。提供 OMD+（含内置 mod）与 OMD Core（仅宿主）两种安装配置，内置分组工具行、状态栏、/mods 管理屏、隐私脱敏、用量统计等 mod，另含实验性 mod。基于 Rust，支持 Apple Silicon Mac 与 64 位 Linux，处于 beta 阶段。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Codex CLI 的 mod 宿主：mod 为 TypeScript 程序，运行于独立沙箱进程
-- 运行前展示 mod 源码、许可与权限申请，用户控制加载
-- 内置分组工具行、状态栏、用量统计与隐私脱敏等 mods
-- 保留原 Codex 设置、登录与会话，可随时回退
+- 以 TypeScript mod 机制扩展 Codex CLI，每个 mod 运行在独立沙箱进程
+- /mods 屏幕列出并开关已安装 mod，mod 运行前展示源码与权限
+- 内置隐私脱敏、按请求的用量统计（context/cache/cost/quota）等 mod
+- 保留原 Codex 设置与会话，可随时回退到原生 Codex
 
 ## 适用场景
 
-- 为 Codex CLI 编写自定义命令与工具扩展
-- 按需开关 mods 管理编码 agent 的界面与行为
-- 对发送给模型的请求做隐私信息脱敏
+- 在 Codex CLI 中添加自定义命令与工具而不改动 Codex 本体
+- 对发送给模型的请求做秘密与个人数据脱敏
+- 查看每次请求的上下文、缓存与费用用量
+- 按需开关 mod 定制编码代理的界面与行为
 
 ## 场景标签
 
- · 领域:开发工具/编码 agent 运行时
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14:  Codex CLI with a host for TypeScript mods: add commands, tools, context and screens without leaving <code>codex</c
-> L106: A mod is a small TypeScript program. It can add a slash command, give the model a new tool, add context to a reque
 > L154: OMD is upstream Codex plus one patch pinned to a single Codex release. The patch adds a mod host
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `852e5b617a11` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `15486bb11594` · [字段定义](../../DATASET.md)*

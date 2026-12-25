@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/phantomyard/phantombot) · [官网](https://phantombot.bot/) · 组织维护
 
-**本地优先的终端/聊天/编辑器持久 AI 人格代理**
+**终端/聊天/编辑器共享的本地持久化 AI 人格运行时**
 
-Phantombot 为 AI harness 提供持久身份与长期记忆：记忆（日志/决策/知识库）、AES-256-GCM 加密凭据库、计划任务、浏览器操作、Telegram 与语音通道，可从 PhantomChat、终端或编辑器与同一人格交互。自带原生 harness，也可驱动已有的 Pi、Claude Code 或 Codex 安装，或任意 OpenAI 兼容端点。通过脚本安装并注册后台服务，需一个模型 API key；提供 doctor 健康检查。
+Phantombot 为 AI 代理提供持久身份、可本地检索的长期记忆、AES-256-GCM 加密凭据库、定时任务与多种触达渠道（PhantomChat、Telegram、终端、编辑器）。自带原生 harness，也可驱动已有的 Pi、Claude Code、Codex 安装或任意 OpenAI 兼容端点。内置浏览器工具、MCP 集成、ACP 编辑器接入，外部消息经威胁判定后沙箱执行。安装脚本校验校验和并注册后台服务。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Phantombot 为 AI harness 提供持久身份与长期记忆：记忆（日志/�
 
 ## 能力要点
 
-- 跨聊天、终端、编辑器会话的连续人格与可本地搜索的长期记忆
-- 原生 harness 或复用已有 Pi/Claude Code/Codex 安装，支持 fallback
-- AES-256-GCM 加密密钥库，人格状态保留在本机
-- 计划任务、webhook 与邮件经威胁判定后沙箱运行
+- 跨聊天/终端/编辑器的持续人格与可搜索长期记忆
+- 原生 harness 或 Pi/Claude Code/Codex，支持回退与 OpenAI 兼容端点
+- AES-256-GCM 加密 vault 与本地保存的人格状态
+- 定时任务、健康检查与通知的后台服务
 
 ## 适用场景
 
-- 在终端和编辑器中维护一个带记忆的长期 AI 助手
-- 通过 Telegram 或 PhantomChat 随时与同一代理对话
-- 给代理安排可跨重启存活的定时任务
+- 在终端和编辑器中与同一个有记忆的助手对话
+- 为个人或团队运行带加密凭据的本地代理服务
+- 通过 Telegram 或 Nostr 聊天随时联系家中运行的代理
+- 给代理安排定时任务并接收通知
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L10: Phantombot gives an AI harness a durable identity, long-term memory, encrypted
+> L8: **A persistent, local-first AI persona for your terminal, chats, and editor.**
 > L13: remembers. It ships with a native harness and can also drive your existing Pi,
 > L20: Phantombot is the agent runtime of **Phantomyard**:
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `42cb74eaa37f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b82c23b7eff9` · [字段定义](../../DATASET.md)*

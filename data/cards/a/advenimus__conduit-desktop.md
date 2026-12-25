@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
 
-**给 DevOps/运维的远程连接管理器，供 AI agent 经 MCP 驱动基础设施**
+**给运维/开发者的跨平台远程连接管理器，内置 MCP 供 agent 操作基础设施**
 
-跨平台远程连接管理器，支持 SSH、RDP（FreeRDP 3.x）、VNC 与 Web 会话，内置 AES-256 加密凭据库。核心机制是内置 MCP 服务器，把连接、会话、凭据操作暴露为 60+ 个工具，Claude Code 或 Codex 等兼容客户端可通过本地 socket 调用，配合逐工具审批门、敏感参数掩码与 120 秒自动拒绝等安全控制。本体不内置模型、不代理 AI 请求；桌面客户端 Apache 2.0 开源，团队保险库为可选 Pro/Team 功能。
+Conduit 是一个桌面端连接管理器，将 SSH、RDP、VNC 和 web 会话集中在一个窗口，提供标签页、分屏终端、凭据保险库（密码/SSH 密钥/一次性码）、多保险库隔离与锁定、手机配对远程审批等功能，可从 Devolutions Remote Desktop Manager 导入连接。AI 部分通过内置 MCP 服务器让 Claude Code 或 Codex 使用用户自己的账号驱动会话：审批模式分 Ask/Ask for changes/Full auto 三档，高风险命令需再次确认，支持保存聊天、记忆、定时聊天，Pro/Team 支持在 iPhone/iPad 上远程响应审批。所有连接管理功能无需 AI 订阅即可使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 内置 MCP 服务器，暴露 60+ 工具覆盖应用全部操作
-- 支持 SSH/RDP/VNC/Web 四类协议与 AES-256 加密凭据库
-- 逐工具审批、敏感参数掩码、120 秒自动拒绝等 agent 安全控制
-- 桌面客户端（Electron、FreeRDP helper、MCP 服务器）以 Apache 2.0 开源
+- 集中管理 SSH、RDP、VNC、web 会话，支持标签页与分屏
+- 内置 MCP 服务器，可接入 Claude Code/Codex 等外部 agent
+- 三级审批模式，rm 等高风险命令强制再次确认
+- 凭据保险库加密存储，支持多保险库锁定与个人保险库同步
 
 ## 适用场景
 
-- 让 Claude Code/Codex 对真实服务器执行命令、操作远程桌面
-- 集中管理混合 SSH/RDP/VNC 的服务器与凭据
-- 团队以零知识方式共享凭据库
-- 从 Devolutions RDM 导入现有连接配置
+- 在一个窗口里管理大量服务器的 SSH/RDP/VNC 连接
+- 让 Claude Code 在受控审批下检查磁盘、清理日志等运维任务
+- 离开工位时用 iPhone 批准或接管 agent 的操作
+- 团队隔离共享凭据并按角色管理保险库
 
 ## 场景标签
 
- · 领域:开发运维/远程桌面管理
+ · 领域:开发者/运维工具
 
 ## 证据(README 行号)
 
-> L11: Conduit is a cross-platform remote connection manager for **SSH, RDP, VNC, and web sessions** with an encrypted cre
-> L13: What makes it different: Conduit ships a **Model Context Protocol (MCP) server** that exposes every connection, eve
-> L15: Conduit does not ship its own AI. You bring your own: **Claude Code** (Anthropic) or **Codex** (OpenAI), using your
+> L30: Use tabs and split panes to work across servers. A connection manager, terminal, browser and credential vault are a
+> L43: Install and sign in to Claude Code or Codex on your computer. Desktop chats work on every plan. The agent uses your
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6015b1b016b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e38cfaa8a347` · [字段定义](../../DATASET.md)*

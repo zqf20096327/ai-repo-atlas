@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/observecraft/observecraft) · [官网](https://observecraft.com) · 组织维护
 
-**自托管可观测性平台：日志、指标、链路、监控告警与 CI 可见性一站管理**
+**自托管可观测平台：日志、指标、追踪、监控、事件一站式**
 
-基于 OpenTelemetry 与 ClickHouse 的开源自托管可观测性平台，以 Rust (axum) API 与 Kafka 前置 intake 保证数据可靠写入。功能覆盖日志查询与归档、APM、持续剖析、链路探索、指标、仪表盘、基础设施与 Kubernetes 容器视图、监控告警、事件管理、CI 流水线与 DORA 指标。兼容 Datadog Agent/API 格式接入，支持 SAML/OIDC/RBAC 与多租户；提供 MCP server 供 AI agent 只读查询遥测数据。
+基于 Rust + ClickHouse + Kafka + OpenTelemetry 构建的自托管可观测性平台，接受 Datadog Agent、dd-trace、DogStatsD 及 OTLP 格式数据，兼容 Datadog 管理与查询 API（含 Terraform provider）。功能覆盖日志、指标与仪表盘、APM、基础设施、RUM、安全（SIEM）、监控告警与事件响应、CI 可见性及集成目录。另含 Assist AI 助手（可指定模型提供商）、面向 AI agent 的 MCP server 与 LLM Observability。MIT 许可，数据留在自有 ClickHouse 表中，无按主机或按量计费。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 接受 OTLP 与 Datadog Agent/API 格式数据，存入用户自有的 ClickHouse 表
-- Rust intake 写 Kafka 后应答，处理重启与存储故障不丢数据
-- MCP server：AI agent 经 Model Context Protocol 只读查询日志/指标/链路
-- SPL 迁移翻译、日志索引/归档（S3 Parquet + DuckDB 搜索）、SAML/OIDC 多租户
+- 接受 Datadog Agent/SDK/日志格式并响应 Datadog 管理 API，现有配置只需改接入 URL
+- OTLP over HTTP/gRPC 原生接入，intake 先写 Kafka 再应答以避免重启丢数据
+- Assist AI 助手、MCP server 与 LLM Observability，模型提供商由用户自选
+- 单一 UI、统一查询语法与用户/角色体系，支持 SAML/OIDC SSO 与审计
 
 ## 适用场景
 
-- 替代拼接多个工具，自托管统一管理日志、指标与链路
-- 从 Datadog 迁移：保留现有 Agent 与 tracing 库，仅改接入地址
-- 让 Claude Code 等 AI agent 通过 MCP 查询遥测与安全发现
-- 用 DORA 指标与 CI 流水线 explorer 观察软件交付
+- 把 Datadog 的采集端指向自托管后端，保留现有 Agent 与 SDK
+- 团队需要日志、APM、RUM 与安全监控共用一套平台
+- 需要为 LLM 应用做可观测性与成本追踪
+- CI 流水线与 DORA 指标的统一查看
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: **Open-source, self-hosted observability platform: logs, metrics, traces, dashboards, monitors, incidents and CI
-> L59: |🤖|**MCP server**|AI agents (Claude Code, IDE assistants) query logs, metrics, traces, monitors, incidents, dashboa
-> L145: The intake accepts what Datadog accepts, so you can keep Datadog's open-source agents and libraries:
+> L3: **Open-source, self-hosted observability that speaks Datadog.**
+> L43: - **Built for teams.** Organizations, SSO (SAML, OIDC), MFA, roles, teams, an audit trail, and Assist, an AI
+> L60: |**AI**|Assist (chat, investigations, security verdicts, coding agent), an MCP server for AI agents, LLM Observabil
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `5b2a506e013e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9603cbd9f3b4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 18 · PHP · MIT · 推送 2026-12-19 · [GitHub](https://github.com/tony-stark-eth/news-aggregator) · 个人维护
 
-**自托管的 AI 增强 RSS/Atom 新闻聚合器**
+**自托管 AI 增强 RSS/Atom 聚合阅读器，含摘要分类**
 
-基于 Symfony 8 + FrankenPHP + PostgreSQL + DaisyUI 构建的自托管新闻聚合应用：聚合可配置的 RSS/Atom 源，通过 OpenRouter 免费模型（symfony/ai-bundle，ModelFailoverPlatform 失败转移链）对文章做 AI 分类、摘要、关键词与情感抽取、多语言翻译，无 API key 时回退到基于规则的处理。另提供智能告警（关键词/AI/混合三型）、周期性 AI 编辑摘要、全文检索（SEAL+Loupe）、OPML 导入导出、Mercure SSE 实时更新。部署方式为 Docker 拉取 GHCR 镜像或从源码构建。
+基于 Symfony 8 + FrankenPHP + PostgreSQL 的自托管 RSS/Atom 聚合器，以 Docker 服务或 Tauri 2 桌面/Android 独立应用（PHP 编译为 WebAssembly + SQLite）两种形态运行。AI 功能包括分类、摘要、关键词提取、情感评分与多语言翻译，经 OpenRouter 免费模型调用并带规则回退；文章问答通过 pgvector 混合检索生成引用回答。无 AI key 时规则路径仍提供富化。提供 Google Reader/Fever API 同步、OPML 导入、故事聚类与去重。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- AI 富集管线：分类、摘要、关键词抽取、情感评分、翻译，失败回退规则处理
-- OpenRouter 免费模型路由 + 失败转移链（minimax/glm/gpt-oss/qwen/nemotron）
-- 智能告警（keyword/ai/both 三种类型）与周期性 AI 编辑摘要
-- 全文检索、OPML 导入导出、Mercure SSE 实时更新
+- AI 分类/摘要/情感评分经 OpenRouter 免费模型，带规则回退与模型 failover 链
+- 可配置 Ollama、LM Studio、vLLM 等 OpenAI 兼容端点替代 OpenRouter
+- MCP 服务器供 Claude Code/Claude Desktop 检索与管理文章、告警、摘要
+- Tauri 2 独立应用：PHP WebAssembly + SQLite 离线运行于 Android 与桌面
 
 ## 适用场景
 
-- 自建家庭服务器上的新闻聚合与阅读平台
-- 按关键词或 AI 规则订阅特定主题新闻并接收通知
-- 多语言阅读 RSS 内容并按情感滑杆筛选文章
+- 在自己的服务器上聚合 RSS/Atom 并获得 AI 摘要与分类
+- 与 Reeder、NetNewsWire 等阅读器双向同步已读与书签
+- 用 Ask 问答检索自己订阅的文章并查看引用来源
+- 无服务器场景下在手机/桌面离线阅读聚合内容
 
 ## 场景标签
 
- · 领域:新闻聚合/自托管应用
+`文档问答` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: Self-hosted, AI-enhanced RSS/Atom news aggregator built with Symfony 8 + FrankenPHP.
-> L26: - **AI-powered categorization & summarization** via OpenRouter free models (with rule-based fallback)
-> L203: - **No API key required** — the system falls back to rule-based categorization/summarization.
+> L7: Self-hosted, AI-enhanced RSS/Atom news aggregator built with Symfony 8 + FrankenPHP. Run it on your server with Dock
+> L51: - **AI-powered categorization & summarization** via OpenRouter free models (with rule-based fallback)
+> L85: - **Own model endpoint** — run enrichment, chat, alerts and digests on Ollama, LM Studio, vLLM or any other OpenAI-
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `53f0f25c1df0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ec2719d23dae` · [字段定义](../../DATASET.md)*

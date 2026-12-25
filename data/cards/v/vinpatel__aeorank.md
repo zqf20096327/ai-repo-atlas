@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vinpatel/aeorank) · [官网](https://aeorank.dev) · 个人维护
 
-**给开发者的网站 AI 可见度扫描 CLI，评分并生成修复文件**
+**为网站生成 AI 可读文件与 AEO 可见性评分的 CLI 工具**
 
-AEOrank 是一个 AEO（答案引擎优化）工具：通过 CLI 扫描任意 URL，按 12 个维度（llms.txt、schema.org、AI 爬虫访问等）输出 0–100 评分，并生成 8 个面向 AI 的文件（llms.txt、llms-full.txt、CLAUDE.md、schema.json、robots-patch.txt 等）。提供三种使用方式：CLI、GitHub App（PR 自动 Check）、GitHub Action（可配置爬虫被封时使 PR 失败）。另有 11 个框架插件与实验性 SaaS 仪表盘。MIT 许可，npm 发布版本为 0.1.1。
+AEOrank 提供 CLI、GitHub App 与 GitHub Action 三种使用方式：扫描任意 URL，按 12 个维度（llms.txt、schema.org 标记、内容结构、AI 爬虫访问等）输出 0–100 评分，并生成 8 个 AI 可读文件（llms.txt、llms-full.txt、CLAUDE.md、schema.json、robots-patch.txt、faq-blocks.html、citation-anchors.html、sitemap-ai.xml）。面向需要被 AI 搜索引擎抓取理解的网站开发者。提供 11 个框架插件（Next.js/Astro/Nuxt 等）与实验性托管 Dashboard；Action 可在 robots.txt 屏蔽 GPTBot 等爬虫时使 PR 检查失败。npm 发布版本为 0.1.1。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ AEOrank 是一个 AEO（答案引擎优化）工具：通过 CLI 扫描任意 UR
 
 ## 能力要点
 
-- 12 维度 0–100 评分，输出 JSON 与 md/html 报告
-- 生成 8 个 AI 可读文件（llms.txt、CLAUDE.md、schema.json 等）
-- GitHub Action 可在 GPTBot/ClaudeBot 等被封时使 PR 失败
-- 提供 11 个框架插件（Next.js/Astro/Nuxt 等）
+- 扫描 URL 并按 12 个维度输出 0–100 评分（llms.txt/schema.org/内容结构为高权重）
+- 生成 8 个 AI 可读文件（llms.txt、CLAUDE.md、schema.json、robots-patch.txt 等）
+- 提供 11 个框架插件与 GitHub Action/App 两种 CI 集成方式
+- MIT 许可，CLI 免费无账户限制
 
 ## 适用场景
 
-- 扫描自己的网站，看 AI 爬虫能否正常抓取内容
-- 在 CI 流水线中把 AEO 分数作为门禁检查
-- 为站点批量生成 llms.txt 等 AI 可读文件
-- 替代付费监控服务做自托管的 AEO 检查
+- 扫描自己的网站，查看 AI 引擎抓取视角下的可见性评分与改进建议
+- 在 CI 中设置 PR 检查，robots.txt 屏蔽 GPTBot 时使检查失败
+- 用框架插件一键为 Next.js/Astro 等站点生成 llms.txt 等 AI 可读文件
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ AEOrank 是一个 AEO（答案引擎优化）工具：通过 CLI 扫描任意 UR
 
 ## 证据(README 行号)
 
-> L7:  AEOrank scores crawler access and extractability 0–100 across 12 dimensions (<code>aeorank-cli@0.1.1</code>), then 
-> L82: Install the AEOrank GitHub App on your repo. Every PR automatically gets an AEO score as a Check Run — no YAML, no 
+> L20: npx aeorank-cli@0.1.1 scan https://your-site.com
+> L83: |**high**|llms.txt, schema.org markup, content structure|
+> L114:  Next.js
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1c42e5d8f4a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bb121e2f4252` · [字段定义](../../DATASET.md)*

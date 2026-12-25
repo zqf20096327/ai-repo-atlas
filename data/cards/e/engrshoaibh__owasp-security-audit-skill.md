@@ -2,34 +2,35 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/engrshoaibh/owasp-security-audit-skill) · 个人维护
 
-**供 AI 编码代理执行的 OWASP 安全审计技能与漏洞扫描工具集**
+**给 AI 编码代理装的安全审计技能包，自动化 OWASP 扫描**
 
-面向 AI 编码代理（Claude Code、Cursor、Windsurf 等）的安全审计技能，同时附带可独立运行的 Python 自动化脚本。核心机制：通过 manifest 自动检测项目技术栈，按渐进式披露仅加载相关检查清单以节省上下文；编排 Gitleaks、Semgrep、Trivy、Checkov 等扫描器，自动管理无头 OWASP ZAP 进程生命周期，输出六步审计流程（含 SCA、DAST、修复登记表）。核心工具仅需 Python 3.10+，运行 ZAP 需 Java。
+以 SKILL.md 形式分发的安全技能包，安装到 Claude Code、Gemini CLI、Cursor、Windsurf、Codex 等 AI 编码工具后，由代理执行七类任务：运行前检查陌生项目恶意代码、新项目安全初始化、给各工具写入安全规则文件、推送前变更检查、既有应用审计（含本地追踪页）、对运行中应用做 ZAP 被动扫描、在 GitHub Actions 中拦截不安全代码。集成 ZAP、Gitleaks、Semgrep、Trivy、Checkov 扫描器（可选，安装前询问），遵循 OWASP Top 10:2025、ASVS、MASVS 等标准。唯一必需依赖为 Python 3.10+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 渐进式披露机制按项目栈自动裁剪加载的检查清单
-- 自动管理无头 ZAP 守护进程的启动、扫描与清理
-- 多工具编排：Gitleaks、Semgrep、Trivy、OSV-Scanner、Checkov 等
-- 内置纯标准库静态扫描器检测硬编码密钥、注入点与资源耗尽循环
+- 一条命令安装到 7 类 AI 编码工具（Claude Code 插件市场或 git clone）
+- 陌生项目运行前恶意陷阱检查：npm 安装脚本、隐藏 require、混淆代码等
+- 按工具生成对应格式的安全规则文件（.claude/rules、AGENTS.md 等）
+- 代理驱动 ZAP/Gitleaks/Semgrep/Trivy/Checkov 扫描器，扫描器可选且安装前询问
 
 ## 适用场景
 
-- 让 AI 编码代理对代码仓库执行 OWASP 对齐的安全审计
-- 检测项目中的泄露密钥、依赖漏洞与基础设施即代码配置问题
-- 对本地或预发布环境的 Web/API 端点运行 DAST 扫描
+- 接单或面试测试项目在运行前检查是否藏恶意代码
+- 新项目从第一天起配置 .gitignore、CI 安全检查、威胁模型
+- 让团队所有 AI 工具统一遵守安全规则并提交到仓库
+- 在 CI 中阻止不安全代码合入
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: > **Comprehensive, token-efficient security audit skill and automated loophole scanner for AI coding agents, develop
-> L24: The **OWASP Security Audit Skill** resolves both issues. It acts as an intelligent, progressive-disclosure skill fo
-> L31: - **Built-in Static Loophole & Resource Exhaustion Scanner:** Standard-library scanner detecting hardcoded secrets,
+> L1: # OWASP Security Skill for AI Coding Agents
+> L24: You don't need to be a security expert. You ask in plain language, and the agent does the work: it explains each
+> L50: The only requirement is **Python 3.10+** (`python --version`). Extra scanners are optional, and the agent
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-21 · 置信度 mid · 依据 README sha `5d40c79735f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2d1cbe7fbf3e` · [字段定义](../../DATASET.md)*

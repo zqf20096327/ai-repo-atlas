@@ -1,10 +1,10 @@
 # sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark
 
-⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 组织维护
+⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sfxnz/GLM-5.3-Flash-NVFP4-vLLM-2x-DGX-Spark) · 个人维护
 
-**在 2× DGX Spark 上以 vLLM 部署 GLM-5.3-Flash NVFP4 的配置方案**
+**在两台 DGX Spark 上以 vLLM 部署 GLM-5.3-Flash NVFP4 的配方**
 
-面向双 NVIDIA DGX Spark（GB10）节点的模型部署配方：以打过补丁的 vLLM 镜像链（v8-v13 Dockerfile）在张量并行 2 下服务 GLM-5.3-Flash NVFP4 量化模型（320B/18B 激活，约 190.5 GiB），默认启用 DFlash2 块扩散投机解码（7 个投机 token、双序列），服务 327,680 上下文。通过 NVFP4 drafter、INT8 目标组、自适应验证等开关调优吞吐，给出解码基准、质量分层验证与证据文件。需两节点 QSFP RoCE 互联、Docker 与 NVIDIA Container Toolkit，每节点约 220 GiB 磁盘。附带权衡：长上下文 prefill 慢约 10.5%；DFlash2 草稿模型为 CC BY-NC-ND 4.0 许可（商用需另授权）。
+一份部署配方（recipe）仓库：指导在两台 NVIDIA DGX Spark（GB10）节点上以张量并行 2 运行 GLM-5.3-Flash NVFP4 量化模型，服务 262k–327k 上下文。通过五层 Dockerfile 链对 vLLM 官方镜像打 sm_121 补丁，接入 DFlash2 1B 块扩散起草模型做无损投机解码，并提供 INT8 目标权重组、自适应校验、kpool 修复等开关。README 附三机实测解码速度表、质量分层验证、已尝试并回退的优化项及完整实验证据目录。需要双节点 QSFP RoCE 互联、SSH 与 HF token。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- v8-v13 Dockerfile 镜像链逐步叠加 sm_121 补丁、DFlash2 支持与运行时补丁
-- DFlash2 块扩散投机解码默认 7 个投机 token，贪婪输出与 MTP 逐字节一致
-- 每个调优开关（JIT 缓存、NVFP4 drafter、INT8 目标组、自适应验证）均有独立启动与证据文件记录
-- run.sh 校验双节点镜像一致性、拒绝不安全配置（MTP on nvidia pack、stock 镜像 tag）
+- 五层 Docker 镜像链（v8–v13）为 sm_121 打补丁并支持回滚到 v11
+- 默认接入 DFlash2 块扩散起草模型（7 投机 token），解码无损
+- 提供带实测数据（tok/s、TTFT、验收长度）的性能基准表与证据文件
+- 每项优化有独立开关（GLM53_* 环境变量），未设置时行为等同 v11
 
 ## 适用场景
 
-- 在两台 DGX Spark 上跑起 GLM-5.3-Flash 长上下文推理服务
-- 复现解码基准与质量验证流程
-- 在 MTP 与 DFlash2 投机解码之间切换并回滚
+- 在两台 DGX Spark 上以 TP=2 本地部署 GLM-5.3-Flash NVFP4
+- 复现实测解码基准并按证据调整投机解码参数
+- 需要长上下文（26万+ token）本地推理服务的场景
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: Serve nvidia/GLM-5.3-Flash-NVFP4 across two NVIDIA DGX Spark (GB10) nodes at tensor-parallel 2.
-> L7: Stock `vllm/vllm-openai:glm53-flash-arm64-cu130` loads on sm_121 and echoes the prompt. Build the local image chain 
-> L85: The v8 Dockerfile starts from `vllm/vllm-openai:glm53-flash-arm64-cu130` and applies the sm_121 patches (NoPE FA2 b
+> L7: Serve nvidia/GLM-5.3-Flash-NVFP4 across two NVIDIA DGX Spark (GB10) nodes at tensor-parallel 2.
+> L89: The v8 Dockerfile starts from `vllm/vllm-openai:glm53-flash-arm64-cu130` and applies the sm_121 patches (NoPE FA2 b
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `92a66f7193d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5254634f5a38` · [字段定义](../../DATASET.md)*

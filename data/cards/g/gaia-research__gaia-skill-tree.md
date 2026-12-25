@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gaia-research/gaia-skill-tree) · [官网](https://gaiaskilltree.com/) · 个人维护
 
-**面向 AI agent 开发者的技能注册表，验证并归因技能作者**
+**AI agent 技能的开放登记册：验证、评级并按树状图归档技能**
 
-一个开放的 AI agent 技能注册表，按星级分层的技能图谱组织：开发者通过 gaia CLI 提交技能，项目按九类证据（论文、仓库、同行评审、基准结果等）评估并授予铂金至灰色等级，2★ 起上树并永久署名人类作者。支持技能融合（fuse）生成复合技能，提供只读 JSON API、交互式 TUI 与面向 Claude Code 的 Skill Heaven 插件（内置 MCP server）。维护者为个人，接受社区贡献。
+Gaia 是一个开放的 AI agent 技能登记册，将社区提交的技能组织为带星级分级的技能图（0★ 至 6★）。提交者通过 CLI 扫描本地仓库中的技能并推送，项目按证据类型（论文、repo、benchmark、同行评审等 9 类）与等级（Platinum 至 Grey）计算 Trust Magnitude，并公开 Trust Ledger。分发方式包括 shell 安装脚本、pip/pipx、Windows 安装器，另提供只读 JSON API、交互式 TUI，以及面向 Claude Code 的 Skill Heaven 插件（内置 MCP server，/summon 按需调用）。由个人维护，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 九类证据分级的技能验证与信任等级体系（Platinum 至 Grey）
-- gaia CLI 支持扫描、提交、融合、模糊搜索技能
-- 提供免认证、无限流的只读 JSON API 与 OpenAPI 3.1 规范
-- Skill Heaven 插件通过 /summon 按需加载技能到会话上下文
+- 将技能组织为树状技能图，含 0★–6★ 星级分级与技能融合（fuse）机制
+- 9 类证据类型与 Platinum–Grey 证据等级构成 Trust Magnitude 评级体系
+- 提供 gaia CLI（init/scan/push/skills 等 27 个子命令）与交互式 TUI
+- 只读 JSON API（无认证、无限流）与 Agent Discovery 端点支持程序化抓取
 
 ## 适用场景
 
-- 提交我编写的 agent 技能并获得验证与永久署名
-- 在 Claude Code 中按需召唤技能而不占用常驻上下文
-- 通过 API 程序化发现和抓取注册表中的技能数据
+- 把我自己写的 agent 技能提交登记，获得署名与星级评级
+- 在 Claude Code 中通过 /summon 按需调用已登记的技能
+- 通过 JSON API 程序化浏览和抓取技能目录
+- 按证据等级查找可信的社区技能
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L7: Gaia is not a marketplace of skills, or an installer of some sorts. What we do is we verify your skill, check its ca
 > L34: **Keywords:** AI Agent Skill registry • Evidence-Backed Skill Graph • Capability Graph • Model Context Protocol • A
-> L271: registry/                 curated registry data and public generated catalogs
+> L92: |1|`arxiv`|scientific papers|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `52d767fa2dc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f8e591a2516f` · [字段定义](../../DATASET.md)*

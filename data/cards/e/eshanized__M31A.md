@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 个人维护
 
-**终端里的开源 AI 编码代理：读懂仓库、改代码并自查**
+**给开发者的终端编码 agent：理解仓库、改代码并复核**
 
-M31A 是一个在终端中运行的开源编码代理，用 TypeScript 编写，MIT 许可。它在用户打开的仓库内工作：解释代码、追踪依赖、规划变更、编辑文件、运行命令并复核结果。内置 M31A Impact 静态依赖影响分析（TypeScript/JavaScript、JSON、Python 分析器），支持工作区信任、审批模式与沙箱控制工具执行；可接入 MCP 服务器、Agent Skills、LSP 语言服务器，通过 Telegram 远程处理权限请求，支持无头 JSON 输出与后台调度。
+运行在终端的开源编码 agent，在打开的仓库中解释代码、追踪依赖、规划变更、编辑文件、执行命令并审查结果。执行受工作区信任、审批模式、策略与可选沙箱约束。内置静态依赖影响分析（M31A Impact，覆盖 TS/JS、JSON、Python），支持多 provider 路由（NVIDIA NIM 默认，另有 Groq、OpenRouter 等 8 种内置及自定义 OpenAI 兼容端点）、MCP 工具、LSP 客户端、子代理、Telegram 远程控制与无头 JSON 输出。MIT 许可，TypeScript 编写。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ M31A 是一个在终端中运行的开源编码代理，用 TypeScript 编写，
 
 ## 能力要点
 
-- M31A Impact：本地依赖图 + 确定性报告与 AI 影响评估（--json 原始输出）
-- 多提供商路由：NVIDIA NIM（默认）、Groq、OpenRouter 等及自定义 OpenAI 兼容端点
-- 工作区信任、审批模式、策略与可选容器/OS 级沙箱控制工具执行
-- MCP 服务器、Agent Skills、原生 LSP 客户端与实验性 Chrome Browser Agent
+- 静态依赖影响分析 /impact：确定性引擎加模型解读，输出 JSON 报告
+- 多 provider 路由：NVIDIA NIM 默认，Groq/OpenRouter/Cloudflare Workers AI 等 8 个内置及自定义 OpenAI 兼容端点
+- 会话恢复、检查点回退，可发现并延续 OpenCode 会话
+- MCP、Agent Skills、hooks、ACP 客户端接入与 Telegram 远程审批
 
 ## 适用场景
 
-- 在终端里让代理解释陌生代码库并追踪请求路径
-- 改动共享模块前查看静态依赖影响与关联测试
-- 通过 Telegram 远程批准代理的权限请求
-- 以无头 JSON 模式把代理任务接入脚本与后台调度
+- 让 agent 解释陌生代码库并追踪请求路径
+- 在共享模块或导出符号变更前评估影响范围
+- 审批模式下让 agent 做最小修改并运行相关测试
+- 通过 Telegram 远程处理权限请求与后台任务
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ M31A 是一个在终端中运行的开源编码代理，用 TypeScript 编写，
 
 ## 证据(README 行号)
 
-> L5:  A terminal-based coding agent for understanding repositories, making changes, and checking the work.
-> L30: M31A is an open-source coding agent that runs in your terminal and works in the
-> L36: M31A is written in TypeScript and released under the MIT License. It works with
+> L31: M31A is an open-source coding agent that runs in your terminal and works in the
+> L37: M31A is written in TypeScript and released under the MIT License. It works with
+> L67: - **A model provider account:** M31A uses NVIDIA NIM by default. You can use
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `017b4033caa8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `701c6fb290eb` · [字段定义](../../DATASET.md)*

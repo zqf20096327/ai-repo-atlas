@@ -4,7 +4,7 @@
 
 **为 TYPO3 CMS 提供 MCP 服务器与多 LLM 管理的扩展**
 
-TYPO3 CMS 扩展，内置 MCP 服务器使 Claude Desktop、Cursor、n8n 等 agent 可直接读写 TYPO3 内容，无需自定义中间件；支持 7 种传输方式、OAuth 2.1+PKCE、IP 白名单与多站点代理模式。后端模块集中管理多个 LLM 提供商（含 Ollama 本地运行），按扩展设置预算上限与故障转移顺序，并提供基于角色的权限、请求级用量日志与 63 个可编辑提示模板。GPL-2.0-or-later 许可，经 Composer 安装，自托管于自有基础设施、使用自有密钥。
+一个 TYPO3 CMS 扩展，为站点内置 MCP 服务器、AI 工具目录与多 LLM 管理，可连接 Claude、Cursor、n8n 等 AI agent 读写 TYPO3 内容。后端模块统一配置提供商、提示词、权限与预算；支持 7 种 MCP 传输方式、OAuth 2.1、按扩展的月度预算上限，内容默认经自托管服务器直达所配置的 AI 提供商，也可完全本地运行。以 Composer 包形式分发于 TER 与 GitHub，许可 GPL-2.0-or-later，要求 TYPO3 12.4-14.x 与 PHP 8.2-8.5。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ TYPO3 CMS 扩展，内置 MCP 服务器使 Claude Desktop、Cursor、n8n 等 age
 
 ## 能力要点
 
-- 内置 MCP 服务器，支持 7 种传输方式与 OAuth 2.1/PKCE、IP 白名单
-- 多 LLM 管理：OpenAI/Anthropic/Gemini/Ollama 及 OpenAI 兼容提供商，含预算上限与故障转移
-- 63 个可编辑提示模板、角色权限向导与请求级用量日志（30 天汇总、CSV 导出）
-- 批量 AI 操作与 Symfony Console 命令/Scheduler 任务自动化
+- 内置 MCP 服务器，支持 7 种传输方法与 OAuth 2.1/PKCE
+- 多 LLM 管理：OpenAI、Anthropic、Gemini、Ollama 及 OpenAI 兼容提供商，含故障转移与预算上限
+- 63 个可编辑提示词模板与 AI 用量日志（token、成本、导出）
+- 基于 TYPO3 用户组的 AI 角色权限与批量内容操作
 
 ## 适用场景
 
-- 让 Claude Desktop 或 Cursor 直接读写 TYPO3 内容
-- 多站点机构统一控制 AI 提供商、预算与权限
-- 通过 Ollama 在本地基础设施上运行 AI 功能
-- 批量生成页面元标签、翻译与图片替代文本
+- 让 Claude Desktop 或 Cursor 直接读写 TYPO3 站点内容
+- 为多站点机构统一管理各扩展的 AI 提供商与预算
+- 批量生成页面 meta 标签、翻译或替代文本并控制成本
+- 为客户与外包人员按角色限制 AI 功能与额度
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`提示工程` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f5bd228d1f80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a959bc1c43eb` · [字段定义](../../DATASET.md)*

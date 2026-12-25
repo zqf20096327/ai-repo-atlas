@@ -2,9 +2,9 @@
 
 ⭐ 20 · Ruby · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/jasl/cybros.ai) · [官网](https://cybros.pages.dev/) · 个人维护
 
-**面向专业用户与小团队的自托管 agent 内核平台**
+**自托管 agent 内核平台：自建与运行 agent 的统一服务**
 
-自托管 agent 平台，含三部分：Nexus 内核（成员账户、持久会话、跨提供商的模型网关、审批、调度、记忆、用量核算与保留策略）；rho 默认 agent（浏览器/Telegram/编辑器中的个人助手兼编码 agent）；Runners 在用户机器上执行工具。支持 API key、订阅授权或本地端点接入模型。安装需 Docker Compose，通过 curl 脚本一键部署，无需宿主 Ruby/JS 运行时。提供 Ruby/TypeScript/Rust SDK 用于构建自有 agent。采用滚动发布，接口与数据库模式仍可能不兼容变更。
+Cybros 是自托管 agent 平台，核心为 Nexus 内核：统一管理人类与 agent 成员账户、持久化会话与运行记录、跨供应商的模型网关、工具投递、审批、调度、记忆、用量核算与保留策略。默认 agent rho 是常驻个人助手，可通过浏览器、Telegram 或编辑器交互，并经 runner 在用户机器上执行编码任务；rho 仅基于 Nexus 公开 API 构建，兼作自建 agent 的参考实现。面向专业用户与小团队，支持自带模型供应商（API key、订阅授权或本地服务）。滚动发布，接口与数据库 schema 可能不兼容变更。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- Nexus 内核提供模型网关、审批、调度、记忆与用量核算
-- rho 默认 agent 兼作参考实现，基于公开 API 构建自有 agent
-- Runners 在工作站/服务器/容器执行工具，仅向 Nexus 外拨连接
-- 提供 Ruby/TypeScript/Rust 三种 SDK
+- Nexus 内核：模型网关、审批、调度、记忆、用量核算与保留策略
+- rho 默认 agent 可经浏览器/Telegram/编辑器交互，并作自建 agent 参考实现
+- Runners 在文件所在的工作站/服务器/容器执行工具，仅主动连接 Nexus
+- 提供 Ruby、TypeScript、Rust 三种 SDK 与 OpenAPI 3.2 参考
 
 ## 适用场景
 
-- 在自有机器上运行一个开箱可用的个人助手与编码 agent
-- 小团队自建 agent 平台并统一管理模型接入与用量
-- 基于公开 API 与 SDK 构建自定义 agent
+- 在自己的笔记本/局域网服务器/公网主机上自托管 agent 平台
+- 配置 API key、订阅授权或本地端点后与常驻助手对话
+- 通过 runner 让 agent 在本地项目上执行编码任务
+- 基于公开 API 和 SDK 构建自己的 agent
 
 ## 场景标签
 
-`模型网关` `AI 助手` `编码 Agent` `Agent 框架` · 领域:Agent 开发
+`模型网关` `AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L6: - **Nexus**, the kernel, keeps one account of human and agent members, durable
+> L3: Cybros is a self-hosted agent platform: a managed agent kernel you run on your
 > L7:  conversations and runs, a model gateway across providers, tool delivery to
 > L11:  your projects through a runner. It is built only on Nexus's public APIs, so it
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `ad2c9e6e54bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `421838067143` · [字段定义](../../DATASET.md)*

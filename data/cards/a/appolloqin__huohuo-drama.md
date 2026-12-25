@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/appolloqin/huohuo-drama) · [官网](https://www.seeddrama.com/) · 个人维护 · 中文 README
 
-**面向创作者的开源全栈 AI 短剧与 AI 小说创作平台**
+**面向短剧与小说创作者的开源 AI 全栈创作平台**
 
-全栈 SAAS 平台，在同一工作台内将原文推进为剧本、分镜、多模态素材并完成 TTS 配音、逐镜头 FFmpeg 合成与整集导出；每集支持 AI 视频与关键帧 Ken Burns 幻灯片两条流水线。小说模式由 Digital Writer 批量写作，默认因果链模式（章末变更记录：触发→过程→结果）加四层连贯性记忆保持长篇一致性；小说可一键导入短剧项目改写为剧本。另含 AI 文本检测与去 AI 化改写、积分制多渠道支付（Stripe/PayPal/PingPong/微信/支付宝）、uni-app 移动指挥端。基于 Nuxt 3 + Hono + Mastra，支持多厂商模型，Docker Compose 部署，FFmpeg 4.0+ 为必需依赖。
+开源全栈 SaaS 平台，在同一工作台内将原文推进为剧本、分镜与多模态素材：短剧支持 AI 图生视频与关键帧幻灯片（Ken Burns+FFmpeg 合成）双管线，TTS 配音后逐镜头混流并整集导出；小说侧 Digital Writer 批量写作，以因果链变更记录与四层连贯性记忆维持长篇一致性；另有 AI 文本检测与去 AI 化改写、积分制多通道支付（Stripe/PayPal/PingPong/微信/支付宝）与 uni-app 移动端指挥站。技术栈为 Nuxt 3 + Hono + Mastra agents，默认 SQLite，可切 MySQL。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 短剧双流水线：AI 图生视频或关键帧 Ken Burns 幻灯片 + TTS + FFmpeg 合成导出
-- Digital Writer 因果链模式与四层连贯性记忆支撑长篇小说连载
-- 小说一键转短剧：章节/全书导入后自动改写为可拍摄剧本
-- AI 文本检测与去 AI 化改写（文本/文件/音频/视频检测）
-- 积分计费支持 Stripe/PayPal/PingPong/微信/支付宝，附 uni-app 移动端
+- Mastra agents：剧本格式化、角色场景抽取、分镜拆解、配音指派、图像提示词
+- 小说四层连贯性记忆与因果链变更记录，支持批量写作与一致性检查循环
+- 多通道支付与积分账单，管理员经环境变量与设置界面启用渠道
+- uni-app 移动端（微信小程序/Android/iOS/H5）下发批量任务并跟踪进度
 
 ## 适用场景
 
-- 把小说或创意文本制作成带配音的短剧成片
-- 连载长篇 AI 小说并保持人物与伏笔连贯
-- 发布前检测并降低文本的 AI 痕迹
-- 小团队以积分计费方式运营 AI 创作工作台
+- 把 AI 小说按章或全书改写为可拍摄剧本并导出成片
+- 个人或小团队批量连载长篇小说并保持设定一致
+- 对发布文本做 AI 率检测与去 AI 化改写
 
 ## 场景标签
 
-`AI 写作` `视频生成` `语音合成` · 领域:内容生成
+`语音合成` `视频生成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L12: **Huohuo Drama** is an open-source, full-stack **AI short-drama** and **AI novel** production platform. One workspa
 > L16: **AI novel writing:** the built-in **Digital Writer** runs brief → draft → consistency review in batch. **Causal-ch
+> L245: |Agents|Mastra + AI SDK (OpenAI-compatible)|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1e22a46b9f02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `d7606a701f9b` · [字段定义](../../DATASET.md)*

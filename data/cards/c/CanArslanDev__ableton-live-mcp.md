@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CanArslanDev/ableton-live-mcp) · 个人维护
 
-**让 AI 助手通过 MCP 全面控制 Ableton Live 的服务器**
+**让 AI 助手通过 MCP 完整控制 Ableton Live 的服务器**
 
-由 MCP 服务器与 Ableton Live Remote Script 组成，将 Live Object Model 完整暴露给 AI 助手，覆盖曲目概览、混音与轨道管理、剪辑与音符编辑、编排与自动化、快照 A/B、浏览器检索与鼓组构建等约百余个工具；另含乐理生成器（和弦进行、鼓型、贝斯线、土耳其 makam/usul）、和声分析与音频测量（响度、混音诊断）。Fork 自 ahujasid/ableton-mcp 并新增约 40 个工具。要求 Live 11/12、Python 3.10+，部分 ML 功能（Demucs、Basic Pitch、CLAP、MusicGen）按需下载模型权重，MusicGen 权重限非商业使用。
+由 ahujasid/ableton-mcp 分叉而来的 MCP 服务器加 Live Remote Script，暴露完整的 Live Object Model，并新增约 40 个工具、工作流 prompt 与 Live 12.3 适配。功能覆盖轨道/设备/片段/自动化的读写、乐理生成器（和弦、鼓点、贝斯、土耳其 makam/usul）、音频分析与混音诊断，以及基于 Demucs、Basic Pitch、CLAP、MusicGen 的 stem 分离、audio-to-MIDI、样本搜索与文本生成音频。AI 任务由 uv 在独立环境中运行。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 通用桥接 Live Object Model 的 lom_get_object/lom_set_property/lom_call_method 与批量执行 run_batch
-- 乐理生成器与 24 种土耳其 makam/usul 支持，可写 .ascl 调谐文件
-- 音频分析工具链：measure_levels、mix_doctor 遮蔽诊断、compare_to_reference、实时分析仪
-- ML 任务：Demucs 分轨、Basic Pitch 音频转 MIDI、CLAP 语义找采样、MusicGen 文本生成音频
+- 暴露完整 Live Object Model（lom_get/set/call）与批量命令执行
+- 乐理生成器与土耳其 makam/usul 支持含 .ascl 调音导出
+- 集成 Demucs/Basic Pitch/CLAP/MusicGen 做音频分析与生成
+- agent_changes 撤销、快照 A/B、MCP elicitation 删除确认等安全机制
 
 ## 适用场景
 
-- 用自然语言让 AI 助手在 Ableton Live 里写和弦、鼓型与旋律
-- 对混音做电平、遮蔽与响度诊断并给出调整建议
-- 把参考曲目拆解后在工程里重建
-- 通过 MCP 客户端远程查看与控制 Live 工程
+- 用自然语言让 AI 助手搭建和编排 Live 工程
+- 对现有混音做电平、掩蔽、相位与响度诊断
+- 从参考曲目拆解结构并按 blueprint 重建
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: **Give an AI assistant the whole of Ableton Live, not just a handful of commands.**
 > L5: An MCP server and Live Remote Script that expose the complete Live Object Model,
-> L70: |**Panels**|In clients that support MCP Apps (Claude Desktop, claude.ai), 22 tools show an interactive panel with t
+> L67: |**Machine learning**|`separate_stems` splits a mix into drums, bass, vocals and other with Demucs, optionally onto
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d795e5db69e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7a2fccd5db0b` · [字段定义](../../DATASET.md)*

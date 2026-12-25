@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/microsoft/voice-agent) · [官网](https://learn.microsoft.com/en-us/azure/foundry/agents/quickstarts/prompt-voice-agent?pivots=portal) · 组织维护
 
-**开发者在 Foundry Agent Service 上构建语音 agent 的社区中心**
+**给企业开发者的语音 Agent 构建服务社区中心**
 
-微软 Foundry Agent Service 中 Voice Agent 功能的官方社区仓库，汇集问题反馈入口、文档/视频/博客链接、可运行样例与本地 Portal。Voice Agent 基于 Voice Live 实时语音能力，叠加 agent 管理、工具编排、知识接入与可观测性。支持 speech-to-speech 与级联（STT→LLM→TTS）两种管线，模型可选 OpenAI GPT Realtime/GPT Live、Azure 语音与 MAI 系列，并通过 Teams 与 Twilio 接入呼入呼出电话。提供 Python/Java/JS/C# SDK。README 同时存在 GA 与 public preview 两种表述。
+微软 Foundry Agent Service 中 Voice Agent 的官方社区仓库，用于汇集问题反馈、资源链接与可运行示例。Voice Live 提供实时语音交互（识别、合成、打断处理），Voice Agent 在其上增加托管 agent、版本化配置、工具与知识接入、会话状态管理、追踪与评测能力。支持 speech-to-speech 与级联（STT→LLM→TTS）两类管线，可通过 Teams 与 Twilio 接入呼入呼出电话，提供 Python/Java/JS/C# SDK 与本地 Portal UI（端口 9527）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 支持 speech-to-speech 与级联 STT→LLM→TTS 两种管线
+- 支持 speech-to-speech 与 STT→LLM→TTS 级联两类语音管线
 - 提供 Python、Java、JavaScript/TypeScript、C#/.NET 四种 SDK
-- 本地 Portal 运行于 127.0.0.1:9527，含模板示例与 mock MCP 工具调用
-- 支持 Teams/Twilio 电话接入与自定义语音、头像
+- 本地 Portal 提供示例模板，无需本地 MCP 进程或 Foundry 连接即可运行
+- 可通过 Teams 与 Twilio 连接呼入呼出通话
 
 ## 适用场景
 
-- 构建呼叫中心的实时语音 agent
-- 从 Voice Live 直连 LLM 迁移到托管的 Voice Agent
-- 在 Teams 会议中接入语音 agent 与虚拟形象
+- 构建呼叫中心的实时语音对话 agent
+- 将企业知识接入带语音与头像的客服 agent
+- 通过 Teams 电话接入语音应答服务
+- 对语音会话做追踪、监控与评测
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4: > Build and launch an enterprise-ready voice agent in under two minutes. Choose speech-to-speech or cascaded pipelin
-> L6: This repository is the official community hub for Voice Agent in Foundry Agent Service. Here you'll find:
 > L20: Voice Live is the foundation for real-time voice interaction, and Voice Agent builds on that foundation to deliver 
+> L113: ## Voice Agent Extended Samples
+> L6: This repository is the official community hub for Voice Agent in Foundry Agent Service. Here you'll find:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 mid · 依据 README sha `08f3bca83d3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0ff53b248bf9` · [字段定义](../../DATASET.md)*

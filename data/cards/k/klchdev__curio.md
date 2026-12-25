@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/klchdev/curio) · [官网](https://curio.klch.dev) · 个人维护
 
-**自托管的游戏游玩日志应用：基于你的文字生成下一步玩什么的建议**
+**自托管 Steam 游戏日志应用，基于你写的笔记生成下一步游戏建议**
 
-连接 Steam 库的自托管 Web 应用：玩家在游玩过程中随时写下多条评论，条目自动盖上真实 Steam 游戏时长戳；这些文字由 LLM 汇总为品味画像、未玩游戏分层清单与单游戏深度分析。BYOK 模式：用户自带模型 key（Gemini/Claude/OpenAI），key 以 AES-256-GCM 加密存储；也可走本机 Claude Code/Codex CLI 订阅计费。另含基于两个 Steam 信号的分钟级游玩记录追踪器。技术栈 Astro 6/React 19/PostgreSQL，提供 Render、Railway、Docker Compose 与本地 npm 四条部署路径。
+连接 Steam 库的游戏日志应用：玩家在游玩过程中多次写下短评，每条自动盖上 Steam 实际游玩时长；多条笔记累积成口味画像，据此把未玩的游戏分层排序并给出逐个游戏的深度分析。LLM 调用采用 BYOK——用户自备 Google Gemini/Anthropic/OpenAI 的 key（AES-256-GCM 加密存储），也可走本机 Claude Code/Codex CLI；内置游玩时长追踪器与 MCP server。技术栈为 Astro 6 (SSR) + React 19 + PostgreSQL/Drizzle，支持 Render、Railway 与 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多条评论按时间线累积，自动附带 Steam 真实时长戳
-- LLM 生成品味画像与未玩游戏分层建议，条目回链到自己的原话
-- BYOK：支持 Gemini/Claude/OpenAI key，或经本机 Claude Code/Codex CLI 订阅计费
-- 分钟级游玩历史追踪（双信号轮询）与小时级热力图
+- 基于用户自己笔记的口味画像与未玩游戏分层建议
+- BYOK 模型密钥：支持 Gemini/Claude/OpenAI 及 Claude Code、Codex CLI
+- 内置游玩时长追踪器（30 分钟与 3 分钟双轮询重建游玩历史）
+- 内置 MCP server，可将日志接入 Claude 等 MCP 客户端
 
 ## 适用场景
 
-- 记录自己对每个游戏不同阶段的看法并看演变
-- 根据自己写下的文字获得玩什么的分层建议
-- 自托管并用自己的模型 key 控制数据与费用
+- 记录自己玩每款游戏时观点的变化，形成游玩日志
+- 按自己的口味给 Steam 库里未玩的游戏分层排序
+- 把日志接入 Claude 等 MCP 客户端查询与追加记录
+- 用 Docker Compose 自托管一份私人实例
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+ · 领域:游戏/个人日志工具
 
 ## 证据(README 行号)
 
 > L179: The write-ups, the advice and the verdicts come from a language model, and
-> L184: Three key-based providers are supported:
-> L197: Two more providers need no key at all — **Claude Code (CLI)** and **Codex
+> L19: a game. The advice is built on that profile: your unplayed games get sorted into
+> L3: **A journal of what you've played that turns into advice on what to play next.**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `c55bfe5a143d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e4b41f6819fd` · [字段定义](../../DATASET.md)*

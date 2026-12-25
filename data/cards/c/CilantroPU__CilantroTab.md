@@ -2,16 +2,16 @@
 
 ⭐ 20 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/CilantroPU/CilantroTab) · [官网](https://github.com/CilantroPU/CilantroTab/releases) · 个人维护 · 中文 README
 
-**本地多环境指纹浏览器，供用户与 AI agent 管理隔离环境**
+**为多账号用户与 AI agent 提供本地指纹浏览器与代理隔离**
 
-本地运行的桌面指纹浏览器客户端（WebView2 承载本地页面），每个环境拥有独立 profile 目录、独立指纹参数与独立代理出口。原生解析 VLESS/AnyTLS/Hysteria2/TUIC 等分享链接并由 sing-box 拨号，无需单独代理客户端。对 AI agent 提供本地 API（profile 增删启停）与固定 CDP 端口，Playwright/Puppeteer 可直连接管页面，附 SKILL.md 供 agent 读取；API 默认关闭、监听 127.0.0.1 且需 token。Windows 提供构建脚本，Linux 从源码构建。
+基于 Rust/Tauri 2 的本地多环境指纹浏览器客户端：每个环境拥有独立的浏览器配置目录、由自编译 Chromium 150 内核生成的独立指纹（Canvas、WebGL、音频等信号），并通过 sing-box 原生解析 VLESS、AnyTLS、Hysteria2、TUIC 等分享链接，实现一环境一代理出口。提供环境健康检查、协议探测、出口地理对齐等管理功能。同时暴露仅监听 127.0.0.1 的本地 API 与每个 profile 固定的 CDP 调试端口，供 Playwright、Puppeteer 等 agent 工具连接操控页面，默认关闭且需 token 认证。macOS 构建暂缓，Windows/Linux 可从源码构建或用 GitHub Actions 云端构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | GPL-3.0 |
+| 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 原生解析 VLESS/AnyTLS/Hysteria2/TUIC 等分享链接，每环境独立 sing-box 出口
-- 基于 fingerprint-chromium 148 的每环境种子派生指纹隔离（Canvas/WebGL/音频等）
-- 本地 API + 固定 CDP 端口供 agent 接管页面，附 SKILL.md 接入指南
-- 零遥测、无服务器、代理链接仅存本地目录
+- 基于 sing-box 原生解析 VLESS/AnyTLS/Hysteria2/TUIC 等协议分享链接，一环境一出口
+- 自编译 Chromium 150 指纹内核，每环境独立且稳定的指纹参数
+- 本地 API + 固定 CDP 端口，供 agent 经 SKILL.md 指南创建 profile 并接管页面
+- 代理链接仅存本地、零遥测，API 默认关闭且需 token
 
 ## 适用场景
 
-- 多账号运营时为每个环境配置独立指纹与代理出口
-- 让 AI agent 通过 API/CDP 自动创建环境并接管页面操作
-- 校验代理出口的 IP、语言、时区一致性
+- 在本地隔离环境中管理多账号浏览会话
+- 让 AI agent 通过 CDP 自动化操控各环境中的页面
+- 粘贴代理分享链接直接使用，免去单独代理客户端转换
+- 检查各环境的出口漂移、WebRTC 泄漏与时区语言对齐
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L5: A local multi-environment fingerprint browser client with **native support for modern encrypted proxy protocols such
 > L7: **Not just for humans — for AI agents too.** CilantroTab exposes a complete local API and CDP debugging access: an a
-> L12: - **AI agent access** — the local API covers every profile operation: create, read, update, delete, start / stop, b
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `de2eda18caa1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a75868c701d4` · [字段定义](../../DATASET.md)*

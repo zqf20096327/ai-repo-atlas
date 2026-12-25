@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JosephOIbrahim/Comfy-Cozy) · 个人维护
 
-**ComfyUI 的自然语言副驾驶：对话编辑/运行生图工作流，全部可撤销**
+**ComfyUI 的自然语言 AI copilot：编辑工作流并支持撤销**
 
-以 MCP 服务器、独立 CLI 和 ComfyUI 原生侧边栏三种形态提供的 ComfyUI 代理：用户用自然语言描述意图，代理负责加载工作流、换模型、调参数、装缺失节点、排队渲染与分析输出；每次编辑均为可撤销的小步变更。提供 133 个 MCP 工具、6 种可切换 LLM 后端（Claude/GPT-4o/Gemini/Ollama/Nemotron/任意 OpenAI 兼容端点），以及不调用 LLM 的确定性参数宏（dreamier/sharper/faster）。另含 workflow.lock 来源固定（模型 SHA-256）、无密钥运行报告与约 30 次运行后的本地风格偏好。前提条件：Python 3.11+、本地运行的 ComfyUI、一个 LLM 后端。
+以 MCP 服务器与 ComfyUI 扩展形式提供的工具：用户用自然语言编辑 ComfyUI 工作流（调整 CFG、步数、采样器、接入模型、修复缺失节点），检查后在本地 GPU 上运行，每次修改可撤销，每次渲染保存报告；运行约 30 次后依据用户历史调整参数选择。提供 134 个工具，可由 Claude Code/Desktop 驱动，也可在终端以 API key 或本地模型运行；聊天面板可作为 ComfyUI 左侧边栏安装。需 Python 3.10+、正在运行的 ComfyUI 和一个 AI provider。Beta 阶段，MIT 许可，部分设计有 pending 专利申请。
 
 ## 筛选速览
 
@@ -15,32 +15,32 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 133 个 MCP 工具，支持 6 种可一键切换的 LLM 后端
-- 零 LLM 调用的确定性参数宏（dreamier/sharper/faster），即时且可撤销
-- workflow.lock 记录模型 SHA-256 与 pack commit，漂移时在 validate 阶段告警
-- 三种交付形态：Claude Code/Desktop 内的 MCP 服务器、独立 CLI、ComfyUI 原生侧边栏
+- 自然语言编辑工作流且每步可撤销
+- 提供 134 个 MCP 工具，可由 Claude Code/Desktop 驱动
+- 支持本地运行 Ollama（无需 API key）
+- comfy-cozy doctor / diagnose 自检与渲染诊断命令
 
 ## 适用场景
 
-- 用自然语言让代理加载并调整我的 ComfyUI 工作流
-- 让代理查找并修复工作流中的缺失节点和弃用节点
-- 渲染后用无密钥运行报告定位慢节点和异常
-- 在本地 GPU 上以对话方式运行生图流程并随时撤销修改
+- 用对话调整 ComfyUI 出图参数与采样器设置
+- 自动检测并修复工作流缺失节点
+- 按需下载并接入 Flux 等模型到现有工作流
+- 诊断渲染慢或失败的原因
 
 ## 场景标签
 
-`AI 助手` `图像生成` · 领域:对话与助手
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L19: > - **134 MCP tools · 6 LLM providers** — Claude, GPT-4o, Gemini, Ollama, NVIDIA Nemotron, or *any* OpenAI-compatib
-> L70:     Client["Claude Code /<br/>any MCP client"] --> Cozy["comfy-cozy MCP server<br/>133 tools · validate-first gate 
-> L212: comfy-cozy run
+> L3: # Talk to ComfyUI in plain English.
+> L5: Comfy Cozy edits your workflow, runs it on your own GPU, and lets you undo every change.
+> L40: |**Claude Code or Claude Desktop**|Add the block below to your MCP config. Claude drives all 134 tools from there|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 mid · 依据 README sha `7ab4df2bee41` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4a5501c57c8b` · [字段定义](../../DATASET.md)*

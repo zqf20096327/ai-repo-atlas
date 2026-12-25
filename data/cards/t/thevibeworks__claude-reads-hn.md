@@ -1,10 +1,10 @@
 # thevibeworks/claude-reads-hn
 
-⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/thevibeworks/claude-reads-hn) · [官网](https://thevibeworks.github.io/claude-reads-hn) · 个人维护
+⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/thevibeworks/claude-reads-hn) · [官网](https://thevibeworks.github.io/claude-reads-hn) · 组织维护
 
-**让 Claude 每日 4 次读 Hacker News 并生成毒舌摘要的自动化项目**
+**用 Claude 每日 4 次自动生成 Hacker News 摘要的 GitHub Actions 项目**
 
-基于 GitHub Actions 的定时流水线：cron 每日 4 次触发，抓取 HN 前 100 条故事及其评论与文章预览，由 Claude Code 读取内容后挑选 5 条撰写摘要，输出为 digests/ 下的 org 文件并重建 llms.txt 记忆索引与 GitHub Pages 静态站点，再通过 Bark/Telegram/Discord 推送。部署方式为 fork 仓库并配置 secrets（Claude Code OAuth token、GitHub App 凭据）。llms.txt 约 1000 条后需手动归档；Cloudflare Worker 触发器已停止派发，目前依赖 GitHub cron。
+该项目通过 GitHub Actions 定时任务，在每天 4 个 UTC 时段触发：抓取 Hacker News 前 100 条故事、评论及文章预览，去重后由 Claude（Claude Code）阅读内容并生成带点评的摘要，写入本仓库 digests/ 目录并重建 llms.txt 记忆索引与静态站点，经 GitHub Pages 发布，同时推送 Bark/Telegram/Discord 通知。部署方式为 fork 仓库并配置 Claude Code OAuth token、GitHub App 等密钥。README 明确说明由 Claude Code 的 5 小时配额重置机制驱动每日 4 次的调度设计。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 每日 4 次 cron 自动抓取 HN 故事、评论与文章并生成 AI 摘要
-- llms.txt 作为记忆索引避免重复选题并提供历史覆盖记录
-- 摘要提交至 Git 并渲染为 GitHub Pages 静态站点
-- Bark/Telegram/Discord 三种可选推送渠道
+- 每天 4 次 cron 触发，读取 HN 故事、评论与文章后由 Claude 生成摘要
+- llms.txt 记忆索引避免重复选题，Git 提交形成永久存档
+- 摘要发布到 GitHub Pages 静态站点，支持 Bark/Telegram/Discord 推送
+- Fork 仓库配置密钥即可运行，无需本地环境
 
 ## 适用场景
 
-- 订阅 Telegram 频道获取 HN 的 AI 风格新闻摘要
-- fork 后改造数据源，为其他论坛/社区生成定时摘要
-- 研究 AI 对科技新闻长期观点的存档记录
+- 自动跟踪 Hacker News 热点并收到摘要推送
+- 为其他论坛/订阅源 fork 改造同样的自动摘要流水线
+- 查阅 AI 对 2025 年科技新闻观点的时间序列存档
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` `网页抓取` · 领域:效率与自动化
+`编码 Agent` `工作流自动化` `网页抓取` `AI 写作` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L17: Claude wakes up 4x daily (01:00, 06:00, 11:00, 16:00 UTC; America/Los_Angeles: 17:00, 22:00, 03:00, 08:00 PST; in P
-> L57: 9. Skill scripts regenerate `llms.txt` and the site (one page per edition under `e/`, the front page, the archive l
-> L81: Every digest is committed to this repo and published to
+> L56: 8. Claude writes digest JSON, converts to `digests/YYYY/MM/DD-HHMM.org` via skill scripts
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `70e1d1670757` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2f66e681e5b` · [字段定义](../../DATASET.md)*

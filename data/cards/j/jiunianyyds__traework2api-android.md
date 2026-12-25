@@ -2,9 +2,9 @@
 
 ⭐ 23 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jiunianyyds/traework2api-android) · 个人维护 · 中文 README
 
-**把 Trae 国服账号额度转为手机本地 OpenAI 兼容 API 的安卓网关**
+**把 Trae 国服账号额度变成手机本地 OpenAI 兼容 API 的 Android 网关**
 
-运行在 Android 手机上的本地 API 网关，纯 Kotlin 原生实现，把 Trae（trae.cn）账号额度包装成本地 OpenAI 兼容接口，供 Chatbox、沉浸式翻译、Cherry Studio 等支持 OpenAI 协议的客户端调用。支持多账号管理、token 自动续期、按积分阈值自动换号与临期优先切换、每 30 秒积分监测、一键/定时签到、并发排队、账号 JSON 备份导入导出、局域网监听与多种保活机制。通过 GitHub Releases 提供安装包，也提供源码编译脚本。
+运行在 Android 手机上的本地 API 网关，把 Trae（trae.cn）账号额度暴露为 `/v1/chat/completions` 等 OpenAI 兼容接口，供 Chatbox、Cherry Studio、OpenAI SDK 等客户端连接使用。支持多账号保存与自动换号、积分临期优先策略、refresh token 轮换续期、一键签到与定时签到、按账号并发排队与限流冷却、账号 JSON 备份导入。前台服务加多级保活维持后台运行，服务监听 0.0.0.0 局域网可用。分发形式为 APK 安装包，也可自行编译；README 免责声明指出使用存在账号限制风险。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容端点：/v1/chat/completions（流式/非流式/工具调用）、/v1/models、/healthz
-- 多账号管理与自动换号：token 失效/限流自动切换，优先消耗临期积分
-- refresh token 轮换续期、一键全部签到与每日定时签到
-- 前台服务+看门狗+进程外保活闹钟等多重保活，监听 0.0.0.0 局域网可用
+- OpenAI 兼容接口：/v1/chat/completions（流式/非流式/工具调用）、/v1/models、/healthz
+- 多账号管理：自动换号、积分临期优先、refresh token 轮换续期
+- 一键签到全部账号与每日定时签到
+- 前台服务+进程外保活闹钟，局域网 0.0.0.0 监听
 
 ## 适用场景
 
-- 在手机上把自己的 Trae 账号额度提供给本机或同 WiFi 的 OpenAI 兼容客户端使用
-- 管理多个 Trae 账号并在额度不足或临期时自动切换
-- 备份/迁移账号到新手机而不重新登录
+- 让支持 OpenAI 协议的客户端直接消耗 Trae 账号额度聊天
+- 在多个 Trae 账号间自动切换以维持服务可用
+- 局域网内其他设备连接手机上的本地 API
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `3f54b1dd9af6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `753476149fbd` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # sepandhaghighi/mytext
 
-⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sepandhaghighi/mytext) · 个人维护 · 中文 README
 
-**面向 CLI 与 Python 的轻量 LLM 文本改写/润色/语气调整工具**
+**给终端用户的 LLM 文本改写 CLI 与 Python 库**
 
-MyText 是一个用 Python3 编写的文本处理工具，调用多家 LLM 提供商（Google AI Studio、Cloudflare Workers AI、OpenRouter、Cerebras、Groq、NVIDIA）对文本执行润色、改写、语法修正、摘要、简化、加表情、缩短等 8 种模式，并支持 12 种输出语气（如 formal、casual、biblical、viking 等）。提供命令行界面（单次运行与交互循环两种方式）和最小化 Python API，通过环境变量自动检测并选择首个可用的提供商，也可用 --provider/--model 覆盖。配置解析优先级为 CLI 参数 > 环境变量 > 内置默认值。
+MyText 是一个通过 LLM 提供商 API 对输入文本做改写、释义与语气调整的命令行工具和 Python 库。提供 8 种处理模式（润色、释义、语法、摘要、简化、列表化、缩短、表情化）和 12 种语气选项，支持按环境变量自动检测并选择第一个可用的提供商，也可用 --provider/--model 参数指定。配置优先级为 CLI 参数 > 环境变量 > 内置默认值。文本处理需调用云端 API，需具备相应 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MyText 是一个用 Python3 编写的文本处理工具，调用多家 LLM 提�
 
 ## 能力要点
 
-- 8 种文本处理模式（polish/paraphrase/grammar/summarize 等）
-- 12 种输出语气（formal/casual/academic/viking 等）
-- 6 家 LLM 提供商支持，按环境变量自动选择首个可用者
-- 同时提供 CLI（含交互 loop 模式）与 Python 库两种使用方式
+- 8 种文本处理模式与 12 种语气选项，可组合使用
+- 支持 6 个 LLM 提供商，按环境变量自动选择可用项
+- 提供单次运行与交互循环两种 CLI 用法
+- 同时提供 CLI 与 Python API（run_mytext 函数）
 
 ## 适用场景
 
-- 在命令行快速改写或润色一段文字并调整语气
-- 把英文邮件改写成正式或随和语气
-- 在 Python 程序中调用文本摘要、简化等转换功能
+- 把草稿文本改成正式/学术等指定语气
+- 对文本做语法纠正或摘要简化
+- 在终端以循环模式连续处理多段文本
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ MyText 是一个用 Python3 编写的文本处理工具，调用多家 LLM 提�
 
 ## 证据(README 行号)
 
-> L1: MyText: A Minimal AI-Powered Text Rewriting Tool
 > L9:  MyText is a lightweight AI-powered text enhancement tool that rewrites, paraphrases, and adjusts tone using modern 
-> L74: ℹ️ Supported modes: `polish`, `paraphrase`, `grammar`, `summarize`, `simplify`, `bulletize`, `shorten`, `emojify`
+> L75: > Supported modes: `polish`, `paraphrase`, `grammar`, `summarize`, `simplify`, `bulletize`, `shorten`, `emojify`
+> L81: > Supported providers: `auto`, `ai-studio`, `cloudflare`, `openrouter`, `cerebras`, `groq`, `nvidia`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `52bad8118978` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0daa31b4e60b` · [字段定义](../../DATASET.md)*

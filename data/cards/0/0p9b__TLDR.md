@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
 
-**为 43 个 AI 编码代理注入简洁回复规则的配置工具**
+**给 43 种 AI 编码代理注入简洁回复规则的提示词工具**
 
-TLDR 通过安装器向已安装的编码代理（Claude Code、Codex、Gemini 等 43 个）写入回复风格规则，使代理按 lite/full/ultra 三档输出简短回答，同时保留代码块、命令、安全警告与用户语言；`/tldr off` 可关闭，配置文件可设默认档位。安装器追加而非替换已有规则文件，提供 dry-run 预览、status/update/uninstall 命令；无 Node 环境时可用 install.sh 粘贴纯提示词。附基准数据：部分模型每回复输出 token 减少 25%-76%，但规则增加约 450 输入 token。
+TLDR 是一套注入 AI 编码代理的规则提示词，使代理回复以结论先行、去除客套填充文字，同时保留安全警告、代码块与用户语言。安装器扫描本机已有的编码代理并追加规则文件，不覆盖原有内容；提供 /tldr lite/full/ultra/off 四档输出级别，可在配置文件中设默认档。README 附带在 Claude Code 32 个问题上的输出 token 对比数据，并说明规则每请求增加约 450 输入 token、对工具调用为主的工作不一定省钱。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TLDR 通过安装器向已安装的编码代理（Claude Code、Codex、Gemini �
 
 ## 能力要点
 
-- 支持 43 个编码代理，自动检测并逐个配置
-- 四档简洁级别（lite/full/ultra/off），按会话生效
-- 保留安全警告、代码块与用户语言的完整性约束
-- 提供 dry-run、status、update、uninstall 与无 Node 的 install.sh 方案
+- 支持 43 个 AI 编码代理，覆盖 Claude Code、Codex、Gemini 等
+- 四档回复级别（lite/full/ultra/off），可按会话或全局默认配置
+- 安装器只追加规则文件、不替换，支持 --dry-run 预览
+- 保留安全警告、代码与工具调用，按用户语言回复
 
 ## 适用场景
 
-- 让编码代理回复更简短、减少不必要的客套文本
-- 对多个代理统一配置一致的回复风格
-- 用纯提示词方式给任意代理的 system prompt 加简洁规则
+- 让编码代理的回答更短、结论先行，减少阅读量
+- 在不丢失安全警告和代码的前提下精简代理输出
+- 对多个代理统一配置同一套回复风格规则
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ TLDR 通过安装器向已安装的编码代理（Claude Code、Codex、Gemini �
 
 ## 证据(README 行号)
 
-> L16: ## Install
+> L3:  Verdict first. Filler never.
 > L24: The installer finds the coding agents on your machine and sets up each one. It adds to the rules files you already 
-> L43: Four things stay as they are at every level:
+> L26: Then start a new chat. Claude Code, Codex, Gemini and 15 more agents use TLDR from the first message. In the others
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8bf860f11e0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `06248feaab58` · [字段定义](../../DATASET.md)*

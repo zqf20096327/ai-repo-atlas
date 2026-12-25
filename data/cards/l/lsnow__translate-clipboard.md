@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/lsnow/translate-clipboard) · 个人维护
 
-**GNOME 剪贴板内容翻译的桌面扩展，支持 Google 或 LLM**
+**GNOME 桌面取词翻译插件，支持 Google 与 LLM**
 
-GNOME Shell 桌面扩展，读取剪贴板内容并显示翻译结果；翻译后端可选 Google 翻译或 LLM，LLM 模式下可修改提示词以实现翻译、解释或回答问题等行为。项目受 clipboard-indicator、text-translator、gnome-translate-indicator 等扩展启发。README 目前仅含简介与致谢，安装方式、配置项与使用说明未在可见文本中给出。
+GNOME Shell 扩展，在鼠标附近弹窗显示选中文本的翻译，可自动翻译或快捷键触发；翻译源可选 Google 翻译或 LLM 提供方，并可修改 LLM 提示词使其翻译、解释或回答问题。附带剪贴板生成二维码（本地生成）以便跨设备分享文本/链接，以及文本转语音朗读翻译结果。通过 make 从源码构建并安装，需注销重登后启用。
 
 ## 筛选速览
 
@@ -15,19 +15,21 @@ GNOME Shell 桌面扩展，读取剪贴板内容并显示翻译结果；翻译�
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取剪贴板内容并显示翻译
-- 翻译后端可选 Google 或 LLM
-- LLM 提示词可修改，支持翻译/解释/问答等用途
+- 选中文本自动或快捷键翻译，弹窗显示在指针附近
+- 翻译源可选 Google 翻译或 LLM 提供方，提示词可自定义
+- 剪贴板内容本地生成二维码供跨设备分享
+- 支持文本转语音朗读翻译结果
 
 ## 适用场景
 
-- 在 GNOME 桌面取词翻译剪贴板文本
-- 通过自定义提示词让 LLM 解释或回答剪贴板内容
+- 在 GNOME 桌面划词即得翻译
+- 用 LLM 对选中文本解释或回答问题
+- 把剪贴板中的链接通过二维码传到手机
 
 ## 场景标签
 
@@ -35,7 +37,8 @@ GNOME Shell 桌面扩展，读取剪贴板内容并显示翻译结果；翻译�
 
 ## 证据(README 行号)
 
-> L2: Gnome shell extension.Show translation of clipboard content.
+> L3: Translate Clipboard is a GNOME Shell extension that shows translations in a pop-up near your pointer. Translate sele
+> L9: Make sure `make`, `gnome-extensions`, and GNU gettext (`msgfmt`) are installed. Run the following commands from the 
 
 ## 星数曲线
 
@@ -51,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 low · 依据 README sha `c3c4ebdc0f13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3a58d208eb04` · [字段定义](../../DATASET.md)*

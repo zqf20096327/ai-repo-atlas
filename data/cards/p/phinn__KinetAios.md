@@ -2,15 +2,15 @@
 
 ⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/phinn/KinetAios) · [官网](https://phinn.github.io/KinetAios/) · 个人维护 · 中文 README
 
-**本地优先的多引擎 AI agent 桌面工作台，无账号无中转**
+**本地优先的多引擎 AI agent 桌面仪表盘**
 
-面向 Windows 11 与 macOS 的 Electron 桌面应用：在单一窗口内并行运行多个 agent 会话，引擎包括自研 Direct V1/V2/V3（ReAct/Plan-Execute-Verify/DAG 并行）、Claude Code CLI、Codex CLI 与 DeepSeek Harness，可按会话切换并经 Pipeline 跨引擎编排。内置 30+ 工具（shell/文件/搜索/截图/Computer Use）、MCP 客户端与服务端、本地 SQLite 长期记忆（跨引擎共享）、技能自动扫描与插件系统。仅需用户自有 API key，无账号与中转服务器；从 release 安装包或 npm 源码运行。
+Electron 桌面应用，在一个窗口中并行运行七个 agent 引擎：五条自研 ReAct 线（V1–V5，含意图路由、DAG 并行工具调用、Plan-Execute-Verify、种群进化循环）加 Claude Code 与 Codex CLI。提供 30+ 内置工具（shell/文件/web/截图/鼠标键盘）、MCP 客户端与服务端、SQLite 长期记忆与记忆图谱、跨引擎 Pipeline 编排、会话分支与导出、插件系统（26 个内置插件）。仅支持 Windows 11 与 macOS，需用户自备 LLM API key，无账号与中继服务器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 四引擎（Direct V1/V2/V3 + Claude Code + Codex + DeepSeek Harness）按会话切换，Pipeline 跨引擎编排
-- 本地 SQLite 长期记忆，跨引擎/会话共享并可视化记忆图谱
-- 30+ 内置工具 + MCP 客户端/服务端 + 插件 SDK v3（21 个内置插件）
-- 本地优先：API key 为唯一凭证，无账号无中转
+- 七引擎一窗口，按会话切换并通过 Pipeline 传递上下文
+- 基于本地 SQLite 的长期记忆，跨引擎共享并在重启后保留
+- MCP 客户端自动扫描本地配置 + 内置 MCP Server 远程调用本地 agent
+- 30+ 内置工具与原生 Computer Use（截图/鼠标/键盘，无外部依赖）
 
 ## 适用场景
 
-- 在本地并行管理多个 AI agent 会话并跟踪 token 成本
-- 在 Claude Code、Codex 与自研引擎间切换并保留共享记忆
-- 经 MCP 接入外部工具，或让远程机器调用本地 agent
+- 在同一界面并行管理多个项目的 agent 会话并统计 token 成本
+- 让 Claude Code 与 Codex 共享同一份长期记忆
+- 通过 MCP Server 让远程机器调用本地完整 agent
+- 用 Pipeline 将多个引擎按阶段串联编排任务
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L20: A **local-first AI agent dashboard** for **Windows 11 and macOS — both first-class platforms** (the "Win" folder na
-> L24: - 🔀 **Four engines, one window** — Direct (in-house ReAct) + Claude Code + Codex + DeepSeek Harness; switch per ses
+> L22: A **local-first AI agent dashboard** for **Windows 11 and macOS — both first-class platforms** (the "Win" folder na
+> L26: - 🔀 **Seven engines, one window** — Direct V1–V5 (in-house ReAct line) + Claude Code + Codex; switch per session, h
+> L56: ## Install
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `02741b39f49b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1ad73315ea7f` · [字段定义](../../DATASET.md)*

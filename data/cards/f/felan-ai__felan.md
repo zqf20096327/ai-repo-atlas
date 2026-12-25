@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/felan-ai/felan) · 组织维护
 
-**面向开发者的开源编码 agent，以成本可测、结果可验证方式完成软件任务**
+**面向开发者的模型可移植编码 agent，以成本效率与可验证任务为核心**
 
-Felan Code 是本地终端编码 agent，围绕“优化只有在任务仍成功时才算数”的规则设计：通过模型路由（Prewalk 规划-实现交接）、渐进式上下文、压缩工具输出、显式任务状态等扩展降低成本，并以 /savings 报告估算节省。支持 TUI、text、json、ACP、headless 等运行模式，经 npm 分发，需 Node.js 22.19+。README 声明其非沙箱，以当前用户权限运行。与 felan.ai 云平台共享可移植核心但宿主边界不同。
+一个本地终端编码 agent，围绕"优化只在任务成功时才计数"的规则设计：通过模型路由（planner 到 implementation 模型的同会话交接）、渐进式嵌套上下文、RTK 命令输出压缩、显式任务图与本地项目记忆来降低 API 等价成本，并用 `/savings` 与基准评测报告估算节省。以 npm 包分发，需 Node.js 22.19+，支持 macOS/glibc Linux/原生 Windows（x64/arm64）。README 声明其为主机应用而非沙箱，普通 shell 与文件操作不受沙箱限制。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Felan Code 是本地终端编码 agent，围绕“优化只有在任务仍成功
 
 ## 能力要点
 
-- 模型路由：Prewalk 同会话内从规划模型切换到实现模型
-- 渐进式嵌套 AGENTS.md/CLAUDE.md 上下文发现与作用域子 agent
-- 工具输出压缩与 RTK 命令重写，保留失败与完整 JSON
-- /savings 与 felan savings 报告估算的 API 等价成本节省
+- 模型路由 Prewalk：规划与实现可在同会话使用不同模型
+- 六个扩展的受控基准：汇总成本较基线降低 46.7%（单项 14.5%–66.0%）
+- tracked 异步子代理、任务图、结构化提问等工作流扩展
+- `/savings` 与 Powerline 页脚报告估算的 API 等价成本节省
 
 ## 适用场景
 
-- 在终端里委托 agent 检查项目、解释测试运行方式并执行软件任务
-- 用异步子 agent 与任务图并行处理带依赖关系的开发工作
-- 在受控基准中比较不同扩展配置的成本与正确性
+- 在终端中委派编码任务并按质量门控验证结果
+- 通过模型路由与上下文压缩降低 API 调用成本
+- 用任务图与子代理管理多步骤软件工作
+- 在 CI/headless 场景以 jsonl 事件模式运行 agent
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Felan Code 是本地终端编码 agent，围绕“优化只有在任务仍成功
 ## 证据(README 行号)
 
 > L4:  An open-source, model-portable coding agent built for cost-efficient,
-> L99: Felan Code treats correctness as the constraint and cost as the optimization target.
+> L13: Felan Code is built around one rule: an optimization only counts when the task still
 > L121: `@felan-ai/felan` is the package for Felan Code, the account-free local terminal
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `daf1cb72a2b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b620f887083b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 22 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/MaxoPerf/load-testing-plugins) · [官网](https://www.maxoperf.com) · 组织维护
 
-**面向 JMeter/k6/Gatling/Locust 的开源压测插件集**
+**面向 JMeter/k6/Gatling/Locust 的开源负载测试插件集**
 
-为四大负载测试工具提供的 Apache-2.0 开源插件集合：覆盖 Locust 运行时控制、Gatling 吞吐量调节、四种工具的 LLM 流式指标（TTFT、tokens）、JMeter/k6 的 OAuth2 流程，以及 Locust/Gatling 的 gRPC 支持。插件不依赖 MaxoPerf 即可使用，无遥测上报；每个目录含独立 README、示例与支持版本说明，发布物附 SHA256SUMS 校验；specs/ 存放共享契约，testkit/ 为插件测试用 mock 服务器。
+MaxoPerf 发布的一组 Apache-2.0 负载测试插件，覆盖 JMeter、k6、Gatling、Locust、Selenium 与 Playwright。功能包括：动态轮换 JSON 字段与公共响应 ID 的自动关联、通过本地 AI runtime 校验 HTTP 响应、LLM 流式指标采集（TTFT、tokens）、OAuth2 流程、gRPC 支持，以及运行中测试的实时控制（调整用户数/吞吐量）。插件不依赖 MaxoPerf 平台即可工作，无遥测回传；各子目录含独立 README、安装步骤与示例，发布物附带 SHA256SUMS 校验。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 四款压测工具的 LLM 流式指标插件（TTFT、tokens）
-- Locust/Gatling 运行中测试的实时控制（用户数、吞吐、属性）
-- JMeter/k6 的 OAuth2 流程与 gRPC 插件
-- 无遥测、可脱离 MaxoPerf 独立使用，发布物附 SHA256SUMS
+- 四种负载测试工具（JMeter/k6/Gatling/Locust）的 correlation 与 llm 插件
+- LLM 流式指标采集（TTFT、tokens）
+- 通过本地 AI runtime 校验 HTTP 响应
+- 插件独立于 MaxoPerf 运行，无遥测无回传
 
 ## 适用场景
 
-- 对 LLM 服务做流式响应压测并采集 TTFT/token 指标
-- 压测运行中动态调整用户数与吞吐量
-- 为 gRPC 服务编写 Locust/Gatling 负载测试
+- 在 k6/JMeter/Gatling/Locust 中复用动态轮换字段与响应 ID 做关联
+- 对 LLM 接口做流式性能压测并统计 TTFT 与 tokens
+- 用本地 AI runtime 自动校验压测中的 HTTP 响应
+- 在运行中的 Locust/Gatling 测试里实时调整用户数与吞吐量
 
 ## 场景标签
 
- · 领域:测试/性能工程
+ · 领域:软件测试/性能工程
 
 ## 证据(README 行号)
 
-> L10: |`locust/llm`|LLM streaming (TTFT, tokens) for Locust|
-> L13: |`gatling/llm`|LLM streaming for Gatling|
+> L3: Apache-2.0 plugins for Apache JMeter, k6, Gatling, Locust, Selenium and Playwright. They work without
+> L12: |`k6/ai-runtime`|Check HTTP responses through a local AI runtime in k6|
+> L21: |`locust/llm`|LLM streaming (TTFT, tokens) for Locust|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 mid · 依据 README sha `e7205364cd37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e10b41042cdb` · [字段定义](../../DATASET.md)*

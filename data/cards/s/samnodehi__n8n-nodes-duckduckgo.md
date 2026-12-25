@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/samnodehi/n8n-nodes-duckduckgo) · [官网](https://www.npmjs.com/package/n8n-nodes-duckduckgo-search) · 个人维护
 
-**给 n8n 用户的 DuckDuckGo 搜索社区节点：网页/图片/新闻/视频四类搜索**
+**给 n8n 工作流接入 DuckDuckGo 搜索的社区节点**
 
-面向 n8n 工作流的社区节点，接入 DuckDuckGo 公开搜索端点，提供 Web、图片、新闻、视频四种搜索，以及页面正文提取、Instant Answer、搜索建议等操作。无需 API key 或注册；可挂载到 n8n AI Agent 节点作为工具使用。内置对 DuckDuckGo HTTP 202 人机验证页的识别与本地约一分钟的退避，数据中心/云 IP 易触发限流；结果 URL 去除广告追踪参数，按操作类型输出统一字段结构。通过 n8n 界面或 npm 安装。
+n8n 社区节点，封装 DuckDuckGo 公开搜索端点，提供 Web/图片/新闻/视频四类搜索以及页面正文提取、Instant Answer、搜索联想等操作，无需 API key。作为 n8n AI Agent 的工具使用（usableAsTool），可让模型填充查询参数。针对 DuckDuckGo 的 IP 限流做了识别与本地退避（约一分钟），返回空数组仅代表确实无结果。仅支持自托管 n8n，界面安装需 n8n ≥1.93.0；n8n 3 需设置 N8N_UNVERIFIED_PACKAGES_ENABLED 变量，旧版本需手动 npm 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Web/图片/新闻/视频四种搜索操作，另含页面提取、Instant Answer、搜索建议
-- 无需 API key 与注册，直连 DuckDuckGo 公开端点
-- 识别 HTTP 202 人机验证页并本地退避约一分钟，空数组仅表示无结果
-- AI Agent 兼容（usableAsTool: true），结果 URL 去除追踪参数
+- Web/图片/新闻/视频四类搜索与页面正文提取、Instant Answer、搜索联想操作
+- 可挂载为 n8n AI Agent 工具，模型自动填 query
+- 识别 IP 限流的人机验证页并本地退避约一分钟，区分无结果与被拦截
+- 结果 URL 剥离 utm_* 等广告跟踪参数
 
 ## 适用场景
 
-- 在 n8n 工作流中加入免费网页搜索节点
-- 给 n8n AI Agent 挂接搜索工具读取网页内容
-- 自动化流程中抓取新闻、图片或视频结果
+- 在 n8n 自动化工作流中检索网页、新闻或图片
+- 为 n8n AI Agent 提供联网搜索与读网页工具
+- 搭建无需注册付费搜索 API 的自托管搜索节点
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L9: An n8n community node for DuckDuckGo search. Search the web, find images, discover news, and explore videos — no API
 > L28: - **AI Agent compatible**: Works as a tool in n8n AI Agent workflows (`usableAsTool: true`)
-> L46: - **Works as an n8n AI Agent tool** — attach it to any Agent node; no extra setup needed
+> L54: This is a self-hosted n8n node: n8n Cloud does not run community nodes that n8n has not verified. On n8n 3, set one
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `faf6f63529b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cebdcb4a0710` · [字段定义](../../DATASET.md)*

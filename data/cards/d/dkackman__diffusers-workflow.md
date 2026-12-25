@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dkackman/diffusers-workflow) · 个人维护
 
-**让 agent 在本地 GPU 上驱动 Diffusers 图像/视频/音频生成的 MCP 服务器与 Web UI**
+**让 AI agent 驱动本地 GPU 跑 Diffusers 的 MCP 工作流服务**
 
-以任务形式在本机 GPU 上运行 Hugging Face Diffusers 的图像、视频、音频生成，通过 MCP 服务器供 Claude Code 等 agent 客户端调用：agent 选择或撰写工作流（JSON 格式的命名步骤）、校验参数与引用、按本机历史报价 GPU 分钟、执行并取回结果。内置 Web UI 展示工作流、运行记录与输出画廊，支持修改变量重跑与多工作区共享 GPU；每 GPU 一个持久 worker 保持模型常驻。安装器自带 Python 与 torch 构建，支持远程 GPU 与 Docker 镜像部署；多数内置模型为 gated，需在 Hugging Face 申请访问并 hf auth login。
+将 Hugging Face Diffusers 封装为 MCP server、工作流运行时与 Web 应用三部分：以 JSON 格式的命名步骤工作流串联图像、带声视频、音乐、语音与剪辑步骤，agent（Claude Code 或任意 MCP 客户端）选择/编写工作流、校验参数、按本机运行历史估算 GPU 分钟数后执行，结果在浏览器 UI 中查看、改参重跑。支持 CUDA、Apple Silicon MPS 与 CPU，安装器自带 Python；多数模型为 gated，需在 Hugging Face 申请访问并 hf auth login。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- MCP 服务器提供 69 个工具，覆盖工作流目录、pipeline 签名、任务队列、画廊与模型缓存
-- validate_workflow 在加载模型前做 schema、引用与真实 pipeline 签名校验，并按本机运行历史报价 GPU 分钟
-- 模板覆盖 FLUX/SDXL/Qwen Image、MiniMax/LTX 视频与 TTS、MMAudio、Whisper 转录及 OpenTimelineIO 导出
-- 支持 CUDA（NVIDIA）、MPS（Apple Silicon）与 CPU 三种运行后端
+- 工作流为 JSON 步骤文档，运行前做 schema 与管线签名校验并报价 GPU 分钟数
+- 覆盖文生图、视频、音乐/语音、修复增强、跨片段剪辑与 OpenTimelineIO 导出
+- 内置 ComfyUI 对照说明：工作流由 agent 编写而非手工连线
+- 支持 GPU 主机以 --mcp + token 经 HTTP 远程连接
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 在本地 GPU 上组合并运行 Diffusers 生成任务
-- 在浏览器画廊中修改变量、重跑并比较同一工作流的多份输出
-- 把笔记本作为客户端，远程连接另一台 GPU 机器上的引擎
-- 生成带音乐与旁白的多片段长视频并导出到 DaVinci Resolve
+- 让 Claude Code 帮我生成并剪辑一支音乐视频
+- 在本机 GPU 上批量跑文生图并对比多次出图
+- 给 footage 做放大、上色、补帧等修复处理
+- 把多段生成镜头拼成时间线导入 DaVinci Resolve
 
 ## 场景标签
 
-`图像生成` `语音合成` `语音识别` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: diffusers-workflow runs Hugging Face Diffusers
-> L9: Claude Code, or any MCP client, picks or writes the workflow, checks what it will
-> L32: It is not a ComfyUI replacement for hand-wiring a graph node by node. It is for
+> L11: diffusers-workflow turns Hugging Face Diffusers
+> L13: in between, each a step that can feed the next. **An agent does the work.** Claude Code,
+> L14: or any MCP client, picks or writes the workflow, checks what it
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `bc321ea32c93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c9dc420a7e3e` · [字段定义](../../DATASET.md)*

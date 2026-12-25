@@ -1,16 +1,16 @@
 # PerryLink/dsh-talk
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 组织维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 提供语音输入与语音朗读回复的社区插件**
+**给 DeepSeek Harness 加语音闭环的插件：说话转文字、回复朗读、开口打断**
 
-面向 DeepSeek Harness 的社区插件（声明与官方无关），补齐语音两端：输入端麦克风按钮经浏览器 Web Speech、FunASR HTTP 服务或本地 whisper.cpp 转写并回填输入框；输出端 agent 调用 speak 工具，用浏览器语音、edge-tts 或 piper 朗读回复。回合完成、待审批、出错三类事件自动播报，用户开口即打断播放。通过 dsh plugin 命令安装（git/npm/tarball 三通道），也可经 DSH Desktop 市场安装。本地引擎的可执行文件与模型需另行安装；浏览器麦克风仅在安全上下文可用。
+dsh-talk 是 DSH Web UI 的社区插件，通过 `dsh plugin` 命令安装，为代理会话增加语音优先闭环：输入框麦克风录音经浏览器 Web Speech、FunASR HTTP 或本地 whisper.cpp 转写回填草稿；`speak` 工具用浏览器语音、edge-tts 或本地 piper 朗读模型回复；回合完成、待审批、出错事件自动播报并可静音；开始说话即打断播报，支持能量 VAD 自动停录。默认零配置，音频字节不进入模型上下文；本地引擎可执行文件与模型需用户自行安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- speak 工具朗读 agent 回复，TTS 引擎阶梯：piper → edge-tts → 浏览器语音
-- 麦克风转写引擎阶梯：FunASR → whisper.cpp → Web Speech，本地引擎可全程离线
-- 说话即打断（talk/interrupt 回边）与三类事件语音播报
-- 本地合成音频导出至插件自有目录，带时间/数量二维清理，绝不进入会话日志
+- STT 四档阶梯降级：auto/web/funasr/whisper；TTS 四档：auto/browser/edge-tts/piper
+- 说话即打断与 MediaRecorder 能量 VAD 自动停录
+- 音频仅写入受限导出目录（二维自动清理），永不进入模型上下文
+- 32 个配置键，全离线可用 whisper+piper 组合
 
 ## 适用场景
 
-- 在 DSH Web UI 中按住麦克风用语音与 agent 对话
-- 让 agent 用语音朗读回复与事件播报
-- 全程本地引擎下离线使用语音交互
+- 在 DSH Web 界面用语音与代理对话而不用打字
+- 让代理朗读回合结果、审批请求与错误提示
+- 局域网离线环境下搭建本地双向语音交互
 
 ## 场景标签
 
-`语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: DeepSeek Harness 的 voice-first 会话闭环：语音转写回填输入框、`speak` 工具让 agent 朗读回答，回合完成/待审批/出错都有语音播报；语音引擎可全部留在本机。
-> L31: dsh plugin --profile <name> add dsh-talk
-> L34:  社区插件，与 DeepSeek 官方无关。唯一仓库：<https://github.com/PerryLink/dsh-talk>（Gitee 为镜像）。
+> L23: `dsh-talk` 为 DeepSeek Harness 构建完整的语音优先（voice-first）会话闭环：输入框旁增加麦克风录音与语音转文字（支持浏览器 Web Speech、FunASR HTTP 服务或本地 `whis
+> L38: - **多引擎双向语音通道**：STT 支持 `auto` / `web` / `funasr` / `whisper` 阶梯降级；TTS 支持 `auto` / `browser` / `edge-tts` / `piper` 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1694b7b1c2d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `f2c0ed15402c` · [字段定义](../../DATASET.md)*

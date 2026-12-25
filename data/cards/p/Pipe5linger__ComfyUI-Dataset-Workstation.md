@@ -2,43 +2,43 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Pipe5linger/ComfyUI-Dataset-Workstation) · [官网](https://registry.comfy.org/nodes/comfyui-dataset-workstation) · 个人维护
 
-**为角色 LoRA 数据集构建提供 ComfyUI 节点套件与策展工作台**
+**为角色 LoRA 数据集构建提供 ComfyUI 节点套件与策展工具**
 
-一套 ComfyUI 自定义节点与配套策展工具，用于构建角色 LoRA 训练数据集：2,275 个姿势的 5 层矩阵排序器生成提示词与训练 caption，InsightFace（CPU）与 Laplacian 清晰度构成筛选门控，FastAPI Curation Studio（端口 8886）提供缩略图分拣、评分快捷键与 Ollama 视觉 QA。默认 SFW，可通过环境变量开启成人内容包。安装方式为克隆至 ComfyUI custom_nodes 或外部工作区同步，支持 Flux、SDXL、Illustrious、Pony、Z-Image-Turbo 等扩散模型。
+面向构建角色 LoRA 训练数据集的 ComfyUI 自定义节点套件：包含 8 个节点（2275 姿势矩阵序列器、双通道提示/描述编译器、InsightFace 生物特征剔除门等）、5 层姿势/服装数据集方法论，以及一个 FastAPI 策展工作室（:8886），提供 11 个预置工作流支持 Flux、SDXL、Illustrious、Pony、Z-Image-Turbo 等扩散主干模型。默认 SFW，可选成人内容包通过 civitai.red 分发。安装方式为浅克隆至 ComfyUI custom_nodes 或外部同步。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 2,275 姿势 / 5 层矩阵排序器与双通道提示词/caption 编译器
-- InsightFace buffalo_l 生物特征相似度 + Laplacian 清晰度筛选门控
-- FastAPI Curation Studio（:8886）提供 K/L/X 快速分拣与 6 面板参考对比
-- 10 个经图校验的示例工作流，覆盖 Flux 与 SDXL/Pony/Illustrious 生成
+- 2,275 姿势的 5 层确定性矩阵序列器
+- CPU InsightFace 生物特征剔除门
+- FastAPI 策展工作室带光箱筛选与键盘快捷键
+- 11 个用于 Flux/SDXL/Chroma 等的图形验证工作流
 
 ## 适用场景
 
-- 为角色 LoRA 训练批量生成并筛选高质量数据集
-- 在 ComfyUI 中按姿势/服装矩阵自动化渲染与 caption 输出
-- 用浏览器工作台对生成图片做快速分拣与评分
+- 生成角色 LoRA 训练数据集
+- 筛选并管理生成的数据集图像
+- 为角色运行姿势矩阵提示生成
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: A cross-platform, SFW-by-default ComfyUI custom-node suite, deterministic 5-tier pose/wardrobe matrix (`2,275` autho
-> L54: 3. **Dataset Balance & Curation Studio** (`python run_studio.py` / `tools/curation/dataset_450_webui.py`, `http://1
+> L65: 3. **Dataset Balance & Curation Studio** (`python run_studio.py` / `tools/curation/dataset_450_webui.py`, `http://1
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f51c88772109` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `125c2dd2e022` · [字段定义](../../DATASET.md)*

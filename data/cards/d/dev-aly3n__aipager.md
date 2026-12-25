@@ -1,10 +1,10 @@
 # dev-aly3n/aipager
 
-⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dev-aly3n/aipager) · [官网](https://aipager.run) · 个人维护
 
-**通过 Telegram 在手机上远程操控本机 Claude Code 会话**
+**用 Telegram 在手机上远程操控本机 Claude Code 会话**
 
-aipager 在用户自己的计算机上运行一个守护进程，把 Telegram 消息键入本地终端里的 Claude Code 会话，并以自编辑消息卡片实时回显工具调用、上下文、成本与改动行。支持回合中插话、权限询问按钮化应答、Ask/Auto/Full access 三种权限模式、群组内按 owner/admin/user/read_only 角色执行并限制成员目录范围。会话运行于 dtach 之内，关闭终端或重启守护进程后继续存活；无中间服务器、无需开放端口。安装需要已登录的 Claude Code 与自建 Telegram bot。
+在用户自己的电脑上运行 Claude Code，并通过 Telegram Bot 转发会话：每轮生成一张自更新的消息卡片，展示工具调用、上下文、成本与改动行数；用户可中途插话、用按钮应答权限提示与提问。提供三种权限模式（Ask/Auto/Full access）、群组协作（owner/admin/user/read_only 角色、成员目录隔离、审计日志）、Telegram Mini App 面板（会话管理与 diff 查看器）与 15 种语言界面。会话运行在 dtach 内，关闭终端后继续。无中间服务器、不开端口。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ aipager 在用户自己的计算机上运行一个守护进程，把 Telegram �
 
 ## 能力要点
 
-- 每回合一张自编辑卡片，展示工具调用、上下文、成本与改动行
-- 权限询问按钮化，三种权限模式（Ask/Auto/Full access）可 /mode 随时切换
-- 群组协作：按角色执行、成员目录隔离、审计日志
-- 会话运行于 dtach，关闭终端/SSH 断开/守护进程重启后持续运行
+- 每轮一张自更新卡片：工具调用、上下文、成本与改动行
+- 三种权限模式与按钮式应答权限提示
+- 群组角色协作（4 种角色）与成员目录隔离、审计日志
+- dtach 会话在关闭终端、断开 SSH 或重启守护进程后继续
 
 ## 适用场景
 
-- 出门在外用手机跟进和干预家里电脑上运行的 Claude Code 会话
-- 团队共用一个 bot 群组，按角色协作审批 Claude 的操作
-- 在 VPS/NAS/树莓派上以 Docker 跑 Claude Code 并远程管理
+- 离开电脑时用手机查看并引导 Claude Code 任务
+- 团队把 Bot 加进群组，按角色协作审批代码修改
+- 在 VPS/NAS/树莓派上通过 Docker 运行会话
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ aipager 在用户自己的计算机上运行一个守护进程，把 Telegram �
 
 > L22:  You write in Telegram. aipager types it into Claude Code on your computer, and one card edits itself as the turn r
 > L121: Claude Code runs in a real terminal, inside `dtach`, so nobody has to keep a window open. Each step fires a hook t
-> L36: 💬 Ask, 🤖 Auto (the default for new sessions) and 🔓 Full access, set per session and switched any time with `/mode`.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `c710cb8f24e2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `99f8f72308a9` · [字段定义](../../DATASET.md)*

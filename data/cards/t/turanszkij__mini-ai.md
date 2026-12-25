@@ -2,9 +2,9 @@
 
 ⭐ 24 · C++ · 推送 2026-12-23 · [GitHub](https://github.com/turanszkij/mini-ai) · 个人维护
 
-**Windows 本地 AI 生成图形小工具：文生图/图生视频/问答**
+**本地运行文生图/问答/视频生成的 Windows 图形应用**
 
-用 C++ 与 WinAPI 编写的本地生成任务图形应用，无外部依赖。支持四种模式：文本生成图像（多模型可选）、基于提示词与参考图编辑图像、带参考图的文本问答、文生视频/图生视频。模型在首次使用时联网下载到 models/ 目录，生成结果保存至 output/ 目录。通过 build.bat 从源码构建，需安装 Visual Studio C++ 构建工具。底层使用 stable-diffusion.cpp 与 llama.cpp 等第三方库。
+用 C++ 和 WinAPI 编写、无外部依赖的本地 AI 生成应用，提供四种模式：文本生成图像（Z-Image Turbo、Flux 2 Klein、Qwen Image 2.1 等）、基于提示与参考图的图像编辑、支持参考图的文本问答（Qwen 3 VL 等）、文/图生成视频（Minimax H3、LTX 2.5）。首次使用时从网络下载模型到 models/ 文件夹（常为数 GB）。支持复制粘贴、撤销重做、分辨率预设、种子与负面提示文件配置，输出保存至 output/ 目录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 文本生成图像、图像编辑、文本问答、视频生成四种模式
-- 模型首次使用时自动下载至本地 models/ 文件夹
-- 无外部依赖，使用 stable-diffusion.cpp 与 llama.cpp 库
-- 支持 PNG/JPG/TGA/HEIC/ICO 格式与拖放、种子固定、负向提示词
+- 图像生成/编辑、文本问答、视频生成四种模式
+- 模型在本地运行，首次使用时自动下载到 models/ 文件夹
+- C++ 和 WinAPI 实现，无外部依赖
+- 支持 PNG/JPG/TGA/HEIC/ICO 格式与种子、负面提示配置文件
 
 ## 适用场景
 
-- 在本机离线生成图像并导出为图标等多分辨率文件
-- 用参考图对当前图像做提示词编辑
-- 本地运行视觉问答并附带参考图片
+- 在本地机器上离线生成图像和视频
+- 用带参考图像的方式编辑当前图片
+- 向本地视觉语言模型提问并附参考图
 
 ## 场景标签
 
-`图像生成` `视频生成` `多模态` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L2: A tiny graphical application for running simple AI generation tasks locally on your machine.
 > L7: - Image generation: You simply type a text and the image will be generated.
-> L17: - Ask: enter a text and the AI will answer, also supports reference images
+> L18: - Ask: enter a text and the AI will answer, also supports reference images
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `74fed895ab80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1e79f09bd96f` · [字段定义](../../DATASET.md)*

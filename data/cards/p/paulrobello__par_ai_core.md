@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/paulrobello/par_ai_core) · 个人维护
 
-**基于 LangChain 的 LLM 接入 Python 库：统一配置多家模型提供商**
+**给 AI 应用开发者的 LLM 接入与工具化 Python 库**
 
-构建在 LangChain 之上的 Python 库，为 LLM 集成提供工具、辅助函数与封装：统一接口配置多种提供商（OpenAI、Anthropic、Ollama、Groq 等）、支持同步/异步调用、收集文件作为提示上下文、格式化输出（JSON/CSV/表格）、可选的调用成本追踪与工具调用处理。通过 pip/uv 安装，使用可选 extras 只装所需后端，未安装的后端抛出 ImportError 提示对应 extra。按 MIT 许可发布，支持 Linux/macOS/Windows 与 x86-64/ARM/Apple Silicon。
+基于 LangChain 之上构建的 Python 库，提供统一的 LLM 提供商配置接口、同步/异步调用、提示词上下文文件收集、输出格式化（JSON/CSV/表格）、可选的调用成本追踪（LiteLLM）以及工具调用处理。支持十余家提供商的 API key 环境变量配置，Ollama/LlamaCpp/LiteLLM 无需 key。通过可选 extras（openai/anthropic/web/search/pricing/all）按需安装后端，未安装的功能抛出 ImportError 并指明所需 extra。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 统一接口配置多种 LLM 提供商与模型
-- 同步/异步调用、工具调用处理
-- 上下文收集、输出格式化、成本追踪等辅助工具
-- pip 可选 extras 按需安装后端
+- 统一接口配置多提供商 LLM，含默认模型表与 OpenAI 兼容端点扩展
+- 同步/异步调用、工具调用处理、多格式输出工具
+- 可选 extras 按需安装后端，覆盖 Playwright 网页抓取与多种搜索 API
+- 可选 LiteLLM 成本追踪与 Langsmith 追踪
 
 ## 适用场景
 
-- 在 Python 应用中快速接入多家 LLM 提供商
-- 统一管理项目中的 LLM 配置与环境变量
-- 追踪 LLM 调用成本并格式化模型输出
+- 快速搭建调用多家 LLM 的 Python 应用原型
+- 在项目中统一管理多个提供商的 API key 与模型配置
+- 为 LLM 提示词收集本地文件上下文并格式化输出
+- 追踪和展示 LLM 调用成本
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L17: Par AI Core is a Python library that provides a set of tools, helpers, and wrappers built on top of LangChain.
 > L37: * **Simplified LLM Configuration:** Easily configure and manage different LLM providers (OpenAI, Anthropic, etc.) a
+> L55: pip install par_ai_core
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b1c0fc329694` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b6de6262811e` · [字段定义](../../DATASET.md)*

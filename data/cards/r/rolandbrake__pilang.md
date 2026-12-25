@@ -2,9 +2,9 @@
 
 ⭐ 24 · C · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rolandbrake/pilang) · [官网](https://pi-lang.netlify.app/) · 个人维护
 
-**面向数值实验与可视化的轻量 C 实现脚本语言**
+**C 实现的轻量脚本语言：面向数值、模拟与可视化实验**
 
-用 C 编写的通用脚本语言，定位为数值计算、模拟、可视化实验与小型交互程序的单一语言环境。内置张量、图像处理、2D 图表、交互式 3D 绘图、绘制与音频模块，语法覆盖集合、函数/闭包、类与继承、运算符钩子。运行时静态链接，无 SDL 动态库依赖；发布 Windows/Linux x64 二进制，提供源码构建包与 WebAssembly 浏览器构建，支持打包 Windows exe 与 .px 字节码项目。macOS 暂无官方构建。
+用 C 编写的通用脚本语言，定位为数值计算、模拟、可视化实验与小型交互式程序的探索环境。语言机制包括集合、函数与闭包、类与继承、运算符钩子；内置张量、图像处理、2D 图表、交互式 3D 绘图、绘图与音频模块。运行时静态链接，Windows/Linux x64 提供预编译包，源码经 make release 构建；还支持 WebAssembly 浏览器构建、打包 Windows 应用与生成 .px 字节码项目。macOS 官方构建尚未发布。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 内置张量、图像处理、2D/3D 绘图、绘制与音频模块
-- 静态链接运行时，二进制与构建产物无 SDL 动态库依赖
-- 支持 WebAssembly 浏览器构建与 Windows exe 应用打包
-- 提供 .px 字节码编译与 fmt/min 等开发者工具
+- 内置张量、图像处理、2D/3D 绘图、音频等模块
+- 类、闭包与运算符钩子等语言机制
+- 静态链接运行时，无 SDL DLL/.so 依赖
+- 支持 WebAssembly 浏览器构建与 .px 字节码项目打包
 
 ## 适用场景
 
-- 不搭建多包技术栈快速做数值计算与模拟实验
-- 将数据和函数画成 2D 图表或交互式 3D 曲面
-- 用绘图、输入、图像与音频写小型交互游戏
-- 浏览器端通过 WebAssembly 运行语言示例
+- 快速做数值计算与模拟实验并直接绘图
+- 开发带绘图、输入、音频的小型交互游戏
+- 在浏览器中通过 WebAssembly 版运行脚本
 
 ## 场景标签
 
- · 领域:编程语言/开发工具
+ · 领域:编程语言/数值与可视化工具
 
 ## 证据(README 行号)
 
 > L21: first. It is a C-powered scripting language for numerical work, simulations,
-> L108: Pilang includes native SDL-backed drawing and plotting modules for quick visual feedback while experimenting with 
+> L25: are available as built-in modules. Pilang runs natively on Windows and Linux,
+> L267: - `ML/`: numerical and machine-learning experiments written in Pilang.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3e6b24eca710` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1431b8b70a7c` · [字段定义](../../DATASET.md)*

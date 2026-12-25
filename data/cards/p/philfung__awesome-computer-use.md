@@ -2,9 +2,9 @@
 
 ⭐ 25 · 推送 2026-12-24 · [GitHub](https://github.com/philfung/awesome-computer-use) · 个人维护
 
-**面向开发者的 GUI 自动化资源清单：论文与框架精选**
+**LLM 自动化操作 GUI 的论文与框架资源清单**
 
-关于 LLM 驱动 GUI 计算机使用的精选资源清单，收录约 30 个框架条目与十余篇论文。框架表按目标平台、接口（MCP/CLI/HTTP/voice）、宿主（local/cloud/self-hosted）、方法（a11y/pixel/OCR）与许可证等维度组织，并标注 GitHub stars（截至清单声明的统计日期）；论文表按日期、引用量、代码链接与作者机构排列。作者声明高度有主见，重质量而非数量，未提供安装与运行说明。
+以表格形式整理计算机 GUI 自动化（computer use）领域的资源：框架部分列出约 40 个项目，字段覆盖目标平台、接口方式（MCP/CLI/voice 等）、宿主环境、操作方法与许可证；论文部分收录 2013 至 2026 年间的研究条目，含代码与作者机构信息。面向需要了解或选型 GUI agent 框架与相关研究的读者，自述以质量优先于数量、带主观筛选立场。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 框架对比表：按平台/接口/宿主/方法/许可证多维组织
-- 论文清单：从 SoM(2023) 到 WebHarbor(2026) 按时间排列并附代码链接
-- 精选取向：作者声明重质量而非数量
+- 框架表格含平台、接口（MCP/CLI/voice）、宿主、方法与许可证字段
+- 论文列表覆盖 OSWorld、OmniParser、CogAgent 等条目并附代码链接
+- 按桌面、移动（iPhone/Android/HarmonyOS）、浏览器等平台分类覆盖
 
 ## 适用场景
 
-- 调研 computer-use agent 的框架与论文全景
-- 按平台和接口需求筛选合适的 GUI 自动化框架
-- 追踪 GUI agent 领域代表性研究脉络
+- 查找可自动化操作桌面/手机 GUI 的 agent 框架
+- 了解 computer use 方向的主要论文与基准
+- 按许可证和接口方式筛选适配本项目的框架
 
 ## 场景标签
 
-`精选清单` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `精选清单` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L2: Curated list of papers + libraries related to computer GUI use via LLMs.\
-> L3: Highly opinionated, focus on quality vs quantity.
 > L5: ## Frameworks
 
 ## 星数曲线
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5819f9e66fda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4052252fbf0a` · [字段定义](../../DATASET.md)*

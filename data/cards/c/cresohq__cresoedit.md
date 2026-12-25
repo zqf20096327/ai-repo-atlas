@@ -2,35 +2,35 @@
 
 ⭐ 53 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
 
-**跨平台原生代码编辑器，内置多个 AI 编码 Agent 并行运行**
+**内嵌多家 AI 编码 Agent 的原生跨平台代码编辑器**
 
-用 Rust/GPUI 编写、GPU 渲染的代码编辑器，覆盖 Linux/macOS/Windows，不基于 Electron 或 VS Code。核心机制是统一聊天界面接入九个 Agent CLI（Codex、Claude Code、Cursor、Copilot 等），可在对话中途切换提供方或账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR，经 gh CLI 完成 PR 审查、冲突修复与 CI 操作。编辑器部分提供 Quick Open、SSH 远程项目、无 LSP 的跳转定义、Git 操作与 19 个主题。Agent 功能需用户已有的各 CLI 订阅；远程伴侣默认关闭。
+用 Rust/GPUI 编写、GPU 渲染的代码编辑器，覆盖 Linux/macOS/Windows，无 Electron、非 VS Code fork。核心机制是在统一聊天 UI 中运行九个 Agent CLI（Codex、Claude Code、Cursor Agent、Copilot、OpenCode、Pi、Qwen Code、Grok Build、Antigravity），可在对话中途切换 provider 或账号；Creso Pilot 按 `agent:ready` 标签逐个处理 GitHub issue，在独立 Git worktree 中运行并以 PR 收尾，支持 provider 降级重试、PR 审查与冲突修复。编辑器提供 Quick Open、SSH 远程项目、Git 集成、终端、19 个主题等；Agent 功能需用户已有对应 CLI 订阅或账号，Pi 运行需 Node.js 22.19+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一个聊天 UI 接入九个 Agent CLI，支持对话中途切换提供方与账号
-- Creso Pilot 按 agent:ready issue 队列在独立 Git worktree 中运行并产出 PR
-- Provider fallback：某个 Agent 达到用量上限时由下一个继续同一 issue
-- Whisper 离线语音输入提示词，可下载至 Large Turbo 模型
+- 九个 Agent CLI 统一聊天 UI，可在对话中途切换 provider/账号
+- Creso Pilot 按 agent:ready 标签自动处理 issue 并产出 PR，带 provider 降级链
+- 自带本地 Whisper 离线语音输入与词汇表
+- Remote Companion 通过 QR 配对手机，默认关闭、端口不开放
 
 ## 适用场景
 
-- 在原生编辑器中并排使用多个 AI 编码 Agent
-- 给 GitHub issue 打标签后让 Agent 自动产出 PR 并处理冲突
-- 用手机通过 Remote Companion 审批工具权限和启动/暂停任务
-- 在 Linux/macOS/Windows 上使用非 Electron 的原生代码编辑器
+- 在同一个编辑器里搭配使用已订阅的多家编码 Agent
+- 把打好标签的 issue 队列交给 Agent 批量转成 PR 并审查合并
+- 在手机上远程查看和批准 Agent 的回复与工具权限
+- 在本地模型服务器上运行 Claude Code/Codex 等 Agent
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  One editor. Multiple AI agents.
 > L44: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
-> L53: **Label an issue. Press Play. Get a pull request.** Open the AI workspace (`⌘I`, `Ctrl+I` on Linux and Windows) → *
+> L86: ### Supported agents
+> L90: |Provider|CLI|Multiple accounts|Notes|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `000db66884c4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e9cb0c5ed3ef` · [字段定义](../../DATASET.md)*

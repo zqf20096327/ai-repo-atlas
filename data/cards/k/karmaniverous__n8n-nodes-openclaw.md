@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/karmaniverous/n8n-nodes-openclaw) · [官网](https://docs.karmanivero.us/n8n-nodes-openclaw/) · 个人维护
 
-**n8n 社区节点包：在 n8n 工作流中调用 OpenClaw Gateway API**
+**在 n8n 工作流中调用 OpenClaw Gateway API 的社区节点包**
 
-面向 n8n 自动化平台的社区节点包，通过 OpenClaw Gateway 的 POST /tools/invoke 端点暴露 20 个工具：会话管理、跨渠道消息收发（Slack/Discord/Telegram 等）、定时任务、浏览器控制、Shell 命令执行、网页抓取与 Brave 搜索、图像分析、语音合成、子 agent 派生与记忆检索。每个资源支持 Raw Mode 直发任意 JSON 参数。以凭据形式配置 Gateway URL 与 Token，经 n8n 社区节点面板或 npm 安装；另有可导入的示例工作流。
+为 n8n 提供的社区节点包，通过 OpenClaw Gateway 的 POST /tools/invoke 端点调用 OpenClaw 实例：以 Resource 下拉形式暴露 20 个工具，覆盖会话管理、消息收发、cron 任务、浏览器控制、Shell 命令执行、图像分析、语音合成、网页抓取与搜索等。每个资源支持 Raw Mode 发送任意 JSON 参数。凭据通过 Gateway URL 与 Token 配置；Gateway 部分状态管理命令不在 HTTP API 内，需借助 n8n 内置 Execute Command 节点运行 CLI 实现。支持 n8n 界面安装或 npm 手动安装，附示例工作流文件。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 20 个工具覆盖会话、消息、定时任务、浏览器、命令执行与子 agent 派生
-- Raw Mode 支持直发任意 JSON 参数
-- 调用 Gateway 的 POST /tools/invoke，由网关执行工具策略与认证
-- 提供 4 个可导入的示例 n8n 工作流
+- 20 个 Resource 工具：会话、消息、cron、浏览器、命令执行、图像分析等
+- 所有资源支持 Raw Mode，可发送任意 JSON 参数
+- 提供 examples/ 目录下可直接导入的 n8n 工作流
+- 支持子 agent 派生与跨会话消息传递
 
 ## 适用场景
 
-- 在 n8n 工作流中管理 OpenClaw 会话与发送消息
-- 用定时任务触发 agent 或跨渠道推送消息
-- 把网页搜索、抓取结果接入自动化流程
+- 在 n8n 工作流中自动化管理 OpenClaw 会话与消息
+- 编排定时任务与网页搜索结果推送
+- 在工作流中控制浏览器抓取网页内容
 
 ## 场景标签
 
-`工作流自动化` `网页抓取` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `0282a51f9994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `74ed1e8c1135` · [字段定义](../../DATASET.md)*

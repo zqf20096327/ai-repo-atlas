@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
 
-**给 LLM 应用加自托管 PII 脱敏与还原的代理网关**
+**自托管代理：在 LLM 请求中替换个人数据与密钥，回复中还原**
 
-一个自托管的 OpenAI 兼容代理（Apache 2.0），在请求离开网络前把检测到的卡号、邮箱、电话、SSN、API key 等替换为替身，响应返回时（含流式响应跨分片场景）还原真实值，应用只需改 base_url。内置 16 类模式检测与熵基密钥检测，默认 fail-closed。附带 pii-leak-benchmark 泄漏测试、mcp-ssrf-check、chunk-invariance 测试工具。可作为 LiteLLM 内置 guardrail 使用，支持 Kubernetes/Helm 与 Redis 多副本部署。
+自托管的 Apache 2.0 HTTP 代理：请求离开本机网络前，将检测到的卡号、邮箱、电话、SSN、API key 等替换为替身值，回复（含流式）返回前还原真实值；应用保留 OpenAI 或 Anthropic SDK，仅改 base_url 与 key。提供者 key 留在代理侧，客户端只持虚拟 key；无法脱敏的请求默认不发送（FAIL_CLOSED）。人名需另配本地 ONNX 模型或自建人名检测服务才替换；README 明确说明检测不完备，并列出多条已知限制。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 可逆脱敏：请求替身化、响应还原，流式分片也能还原
-- 默认 fail-closed：无法脱敏的请求不发送
-- 附 pii-leak-benchmark 泄漏测试工具与自检命令
-- LiteLLM 1.106.0+ 内置 guardrail 集成
+- 请求出网前可逆脱敏，回复前还原（支持流式）
+- LiteLLM guardrail、Open WebUI、Kubernetes Helm、MCP 网关、Envoy ext_proc 等多种接入路径
+- 默认 FAIL_CLOSED：无法脱敏的请求不发送
+- 附带 pii-leak-benchmark 泄漏检测工具与延迟基准脚本
 
 ## 适用场景
 
-- LLM 应用调用外部供应商前脱敏请求中的个人数据与密钥
-- 检测网关是否在流式响应中泄漏 PII
-- 让 Claude Code/Codex 等编码代理经代理运行以保护会话数据
+- 让应用在调用 LLM 时不把客户邮箱、卡号、API key 送出本机网络
+- 为已有 LiteLLM / Open WebUI / n8n 部署加一层出站脱敏
+- 面向 SOC 2、HIPAA、GDPR 等合规要求整理技术控制证据
+- 多副本部署时用 Redis 共享会话 vault 保证还原一致
 
 ## 场景标签
 
-`模型评测` `网络安全` · 领域:评测与运维
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: LLM-Shield-Proxy is a self-hosted, Apache 2.0 proxy for OpenAI-compatible APIs. It replaces the card
-> L14: before your application sees it. Your app changes only its `base_url` and the key it sends.
-> L24: |**Works with**|OpenAI, Gemini, DeepSeek, Groq, Ollama and any OpenAI-compatible endpoint; built into LiteLLM as a 
+> L21: LLM-Shield-Proxy is a self-hosted, Apache 2.0 HTTP proxy. It replaces the card numbers, emails,
+> L139: |LiteLLM guardrail (LiteLLM 1.106.0 or later)|Tested with the real client in CI|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1abfdb396883` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `87d3cfd91538` · [字段定义](../../DATASET.md)*

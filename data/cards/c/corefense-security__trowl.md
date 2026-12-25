@@ -2,9 +2,9 @@
 
 ⭐ 22 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/corefense-security/trowl) · 组织维护
 
-**为嵌入式 Linux 镜像扫描安全加固缺口、CVE 与 SBOM 差异**
+**嵌入式 Linux 镜像构建后安全扫描器：检测加固缺口与 CVE**
 
-Trowl 是面向嵌入式 Linux 镜像的构建后安全扫描器：解包镜像后检查内核与用户态的加固缺口、配置错误与已知 CVE，并比对 SBOM 与镜像实际内容；配合内核源码可为内核 CVE 生成 VEX 状态。支持 Yocto/Buildroot 目标、多种文件系统与压缩格式、SPDX/CycloneDX SBOM。报告输出 HTML/JSON/OpenVEX。可选启用本地 LLM（Qwen 系列权重，从 Hugging Face 下载）生成影响摘要；扫描数据来自 NVD/OSV/CISA KEV 等外部源。提供 Docker 与 Debian/Ubuntu 安装脚本，镜像经 Cosign 签名。
+Trowl 是面向嵌入式 Linux 镜像的构建后安全扫描工具：解包镜像后检查内核与用户态的加固缺口、错误配置与已知 CVE，比对 SBOM 与镜像实际内容的差异，并在提供内核源码树时为内核 CVE 赋予 VEX 状态。支持 Yocto/Buildroot 目标、多种文件系统与压缩格式、SPDX 与 CycloneDX 格式 SBOM。可选启用本地 LLM（Hugging Face 权重）生成影响摘要；提供 Docker 与 Debian/Ubuntu 安装脚本两种方式，输出 HTML/JSON/OpenVEX 报告。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Trowl 是面向嵌入式 Linux 镜像的构建后安全扫描器：解包镜像�
 
 ## 能力要点
 
-- 解包镜像检查内核/用户态加固缺口、密钥泄露与 CVE
-- SBOM 与镜像内容比对，标注 VEX 分歧
-- 支持 SPDX 2.2/3.0 与 CycloneDX JSON SBOM
-- 可选本地 LLM（Qwen 权重）生成影响摘要
+- 解包镜像检查特权二进制、内核加固、文件系统、密钥与弱加密
+- SBOM 与镜像内容差异比对及 VEX 不一致检测（SPDX 2.2/3.0、CycloneDX）
+- 本地 LLM 生成 CVE 影响摘要（qwen3.5-4b 默认，Apache 2.0 权重）
+- 查询 NVD/OSV/CISA KEV/EPSS 等外部 CVE 数据源并缓存
 
 ## 适用场景
 
-- 扫描 Yocto/Buildroot 产出镜像的加固与配置缺口
-- 比对 SBOM 声明与镜像实际交付物
-- 为内核 CVE 生成 VEX 状态与报告
+- 扫描 Yocto/Buildroot 构建出的固件镜像找加固缺口
+- 核对 SBOM 声明与镜像实际打包内容的偏差
+- 为内核 CVE 生成带 VEX 状态与 AI 摘要的报告
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `583348deb17b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `88163faabe77` · [字段定义](../../DATASET.md)*

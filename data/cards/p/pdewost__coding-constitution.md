@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pdewost/coding-constitution) · 个人维护
 
-**为 AI 编码代理提供可执行的章程与钩子强制治理套件**
+**为 AI 编码 agent 提供可执行章程与 hook 强制层**
 
-一套从作者真实多项目工作区洁净提取的 AI 编码代理治理套件：以章程文件定义政策，经 harness 中立的 POLICY_CORE 翻译为各工具的钩子适配器，含会话上下文注入、语法检查门、结束前验证门、删除类操作拒绝、上下文窗口警戒、循环次数约束与钩子完整性校验等机制。附对抗式评审流程记录与发布前密钥扫描脚本。当前为 Claude Code 适配器版本，钩子经外部模型评审并以失败测试复现每个发现。
+一套经批准的编码章程与跨 harness 的强制执行层：政策在 spec/POLICY_CORE.md 中统一定义，由各 harness 的适配器翻译为 hook（Claude Code 适配器随附）。机制包括会话冷启动上下文注入（ANCHOR）、逐提示提醒（GUARDRAIL）、交接恢复（HANDOFF）、编辑后语法门（COMPILE-GATE）、收尾验证门（CLOSEOUT-GATE）、独立评审凭证（VERIFY-GATE）、不可逆操作拒绝钩及上下文限额政策。带自检测试、发布前密钥扫描脚本 publish_scan.py，并记录两轮模型复审与修订历史。明确声明 deny 钩是纵深防御而非沙箱。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 政策在 spec/POLICY_CORE.md 单点定义，经适配器翻译到具体 harness
-- COMPILE-GATE/CLOSEOUT-GATE/VERIFY-GATE 在编辑与结束环节实施强制检查
-- 钩子完整性由 governance/hooks_approved.sha256 校验，篡改即报告
-- publish_scan.py 脚本在发布前强制执行密钥扫描门
+- 政策统一定义于 POLICY_CORE.md，经薄适配器翻译为各 harness 的 hook
+- VERIFY-GATE 要求独立锚定评审并发放可花费一次的凭证（receipt v3）
+- publish_scan.py 以代码强制发布前密钥门，支持 --root/--terms/--exceptions 等参数
+- 自带修订学说（Art. 11）与两轮外部模型复审记录
 
 ## 适用场景
 
-- 为使用 Claude Code 的项目引入钩子级强制规则
-- 约束 AI 代理的破坏性删除与归档操作
-- 在代理结束回合前强制要求运行过测试验证
+- 为使用 AI 编码 agent 的项目加一层可机械执行的治理规则
+- 在会话冷启动时自动注入项目状态与章程上下文
+- 阻止 agent 不可逆删除类操作并要求编辑后验证
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: # Coding Constitution — an Enforcement Regime for AI Coding Agents
+> L3: > Governance for agentic coding that you **run**, not just write down.
 > L70: The policies are defined once in `spec/POLICY_CORE.md` (harness-neutral) and translated by a thin
-> L74: (CONTEXT-GUARD, below). The Claude Code adapter ships the rest, each with fire/no-fire cases in its self-test (Self
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1e0d9728d8ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `51c4949d4dbc` · [字段定义](../../DATASET.md)*

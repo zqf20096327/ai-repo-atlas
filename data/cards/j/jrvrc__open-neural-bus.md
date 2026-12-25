@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jrvrc/open-neural-bus) · [官网](https://jrvrc.github.io/open-neural-bus/) · 个人维护
 
-**冻结 Transformer 的插件 ABI：热插拔 .nmod 专家匣零重训挂载**
+**冻结 Transformer 骨干上热插拔神经专家卡匣的开放 ABI**
 
-ONB 定义了一个 256 维插件 ABI（ONB-Canon-v1），在冻结的 LLM 主干上以一个 writer 的确定性控制器挂载可移植的 .nmod 专家包：开放集余弦路由在 Slot 0 单次触发，写更新投影到结构子空间正交方向并受径向上限约束，空闲时 PPL 漂移为零。提供 `onb forge` 一键编译、`onb serve` 多轮会话服务（默认 loopback、可选 bearer 认证，无内置 TLS/RBAC），以及 5 个官方 Hugging Face 包（CAD/机器人/DevOps 等）与同家族宽度迁移。机械人实时安全仍依赖底层硬件的急停/看门狗。
+ONB 定义 ONB-0.1 规范与运行时：在冻结的 Transformer Attention 骨干上通过 256 维标准总线挂载可移植的 .nmod 专家卡匣，含冻结主干与 fork、预解码 grounding/schema、可组合执行（Modulator×DecodeConstraint）、解码后 sanity 防火墙、SQLite 工具边界五层平面。提供 onb forge 一键编译、多轮 serve 会话与同族跨宽度迁移，以 PyPI 包发布，配套 Hugging Face 卡匣合集与 ZeroGPU 演示。面向在冻结 LLM 上构建可插拔专家能力的开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ ONB 定义了一个 256 维插件 ABI（ONB-Canon-v1），在冻结的 LLM 主�
 
 ## 能力要点
 
-- 256 维开放集余弦路由，零重训热插拔专家包
-- 冻结主干：0.0000% idle PPL 漂移、S_kernel 空值锁定与径向上限
-- onb forge 一键编译与 onb serve 有状态多轮服务
-- 5 个官方 Hugging Face 包，支持 0.5B→1.5B 同族宽度迁移
+- ONB-0.1 五平面架构 ABI（fork/grounding/执行/防火墙/工具边界）
+- onb forge 一键编译 .nmod 卡匣，支持多轮 serve 会话
+- 同族跨宽度迁移（0.5B → 1.5B），主干保持冻结
+- 发布 6 个 Hugging Face 卡匣 bundle 及 ZeroGPU 实况演示
 
 ## 适用场景
 
-- 在不改权重的前提下为冻结模型扩展 CAD/机器人/DevOps 能力
-- 多个专家包并发挂载同一宿主模型并按路由互斥写入
-- 通过 SQLite 策略表在线变更安全规则而不重训模型
-- 在-onb-serve 会话中做多轮工具调用路由
+- 在冻结 LLM 上挂载行为专家卡匣而不用重训权重
+- 多卡匣并发挂载同一宿主模型做能力联邦
+- 通过 SQLite 规则与安全覆盖做确定性输出管控
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18: **A 256d plugin ABI (`ONB-Canon-v1`) plus an N-reader / 1-writer deterministic controller for frozen LLMs.** ONB ke
-> L26: ### How ONB Differs from Existing Approaches
-> L118: 1. **Three-band split:** the canonical bus is `K_bus = 256`; `K_kernel = 48` structural directions are null-space 
+> L13: 1. **Frozen Trunk (`0 → L_fork`) + `onb.fork.v2`:** multimodal `inputs_embeds` and text share one universal `KV[0..
+> L19: **A 256d plugin ABI (`ONB-Canon-v1`) plus an N-reader / 1-writer deterministic controller for frozen LLMs.** ONB ke
+> L29: * **Not a Multi-LoRA Server (LoRAX, S-LoRA, vLLM):** Those scale request-level serving of standard, model-locked Lo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dbb6c36d0ce1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d392dd1f00e0` · [字段定义](../../DATASET.md)*

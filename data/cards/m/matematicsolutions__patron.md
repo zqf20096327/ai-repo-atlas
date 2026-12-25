@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/matematicsolutions/patron) · [官网](https://matematicsolutions.com) · 组织维护
 
-**律所本地优先的 AI 工作台：卷宗留在本机，自带可验证审计链**
+**律所本地优先 AI 工作台：案卷不出机、带可验证审计链**
 
-面向单一律师的单用户 Electron 桌面应用：案卷默认存本地 SQLite，提供对案卷文件的对话（引用带绿/黄/红核验标记）、批量合同表格审查、Word 修订式编辑、文书起草等能力。内置 20 个 MCP 连接器（波兰与欧盟法律源及 13 国 ELI 立法源）加离线 EU 合规语料。模型自选：本地 Ollama 或 Gemini/Claude/OpenRouter 自带 key，调用云端前先做人名与标识符脱敏。每次模型交互写入哈希链审计链，导出 ZIP 自带浏览器与 Python 校验器。明确不做的：多人共享服务器、匿名化保证、合规认证等。
+面向单个律师的 Electron 桌面应用（Mike 的 fork），案卷默认存于本机 SQLite，另提供 Postgres+MinIO 服务器模式。核心机制：对案例文件聊天时用本地改述判别器给引用打绿/黄/红三色可信度标记；20 个 MCP 连接器接入波兰与欧盟法律数据源并内置离线欧盟合规语料；本机逐页识别扫描 PDF；表格化合同审查、Word 修订式文档编辑、诉状起草流程；哈希链+Merkle 根审计轨迹随 ZIP 自带独立校验器；云端模型调用前做人名/PESEL 等令牌化掩码与出站检查；agent 写操作默认人工审批。限制：面向单用户单机，非签署的安装包，掩码器非保证匿名化。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 20 个波兰/欧盟/各国法律源 MCP 连接器 + 离线 EU 合规语料（GDPR/AI Act/DORA 等）
-- 哈希链 + Merkle 根审计链，导出包自带第三方可独立运行的校验器
-- 云端调用前对姓名、公司、PESEL/NIP/REGON 脱敏，并有出站流量守卫
-- 9 个司法辖区安装版（PL/EN/US/GB/BR/IT/DE/ES/FR），基于 Mike（AGPL-3.0）分叉并加波兰本地化
+- 引用三色可信度标记由本地改述判别器决定，不经云端
+- 哈希链+Merkle 根审计轨迹，导出 ZIP 自带浏览器/Python 校验器
+- 20 个 MCP 法律连接器（含 7 个波兰/欧盟源与 13 国 ELI 连接器）与离线合规语料
+- 本机扫描 PDF 识别与云端调用前的 PII 掩码、特权事务强制本地模型
 
 ## 适用场景
 
-- 律师在本机对案卷文件做带引用核验的问答与合同批量审查
-- 以 Word 修订模式审阅 AI 提出的文档修改并逐条接受/拒绝
-- 在满足 AI Act art. 12 记录义务的场景下留存的模型交互审计链
+- 在本机检索、问答与起草时保持案卷数据不出机器
+- 批量合同按自定义列提取答案并附原文引用与置信度
+- 向法院/监管方提交可独立验证的模型交互审计记录
+- 特权事务默认锁定本地模型并记录解锁同意
 
 ## 场景标签
 
-`文档问答` `AI 写作` · 领域:内容生成
+`文档问答` `AI 写作` `OCR` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L11: > **A local-first, self-hosted AI workspace for a law firm.** A single-user desktop
-> L53: - **Bring your own model** - a local Ollama model, or Gemini, Claude or OpenRouter with your own key,
+> L28: - **Chat over the case files** with a colour badge next to every citation from your own documents:
+> L58: - **Bring your own model** - a local Ollama model, or Gemini, Claude or OpenRouter with your own key,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `7ceb2a6f0141` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `306cc3590eb2` · [字段定义](../../DATASET.md)*

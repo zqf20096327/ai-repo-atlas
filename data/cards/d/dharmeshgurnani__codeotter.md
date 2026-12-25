@@ -1,10 +1,10 @@
 # dharmeshgurnani/codeotter
 
-⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护
+⭐ 18 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dharmeshgurnani/codeotter) · [官网](https://codeotter.io) · 个人维护 · 中文 README
 
-**自托管 AI 代码审查平台：为 PR 打分并设合并门禁**
+**自托管 AI 代码审查工具：对 PR 生成评分与合并门禁**
 
-面向开发团队的自托管代码审查工具：对每个 pull request 生成 6 项 0–100 校准评分与 9 项是/否合并门禁，输出流式审查、严重度排序的发现清单与可提交的行内修复。支持纯离线运行（llama.cpp/CodeT5 sidecar）或自带各家 API key；兼容 GitHub、Bitbucket、Azure DevOps、Forgejo、Gitea 多个 Git 平台，遵循仓库的 AGENTS.md/CLAUDE.md 约定。AGPL-3.0 开源，宣称零遥测，可通过 Docker 脚本或 Node 源码部署。
+自托管的 AI 拉取请求审查工具：通过 CLI、Web 面板、GitHub Action 与 MCP 服务器对 diff 生成审查意见、6 项 0-100 评分和 9 项合并门禁，可按 AGENTS.md/CLAUDE.md 团队规范执行并内联提交修复。支持 GitHub、GitLab、Gitea、Forgejo 等 git 平台；可用 Anthropic/OpenAI 等托管 API key，也可经 Ollama 或本地 GGUF 端点运行开源模型实现离线审查。npm 提供 CLI/TUI/MCP，Web 应用经 Docker 或源码运行，AGPL-3.0 许可，声明零遥测。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- System 1 模型单次通过产出 6 项评分与 9 项合并门禁
-- 支持 100% 离线：一键从 Hugging Face 下载 GGUF/CodeT5 模型并由 sidecar 运行
-- 支持 5 种 Git 平台与 /review /describe /improve 等 PR 命令
-- 提供 CLI、终端 UI 与 MCP server
+- 6 项 0-100 评分与 9 项合并门禁，由 System 1 模型单次通过产出
+- 支持本地开源模型（Ollama、GGUF）与多种托管 API 提供商混搭
+- 提供 CLI、终端 UI、MCP 服务器与 GitHub Action（standalone/server 两种）
+- 一键从 Hugging Face 下载 GGUF 与 CodeT5 模型，识别 GPU
 
 ## 适用场景
 
-- 在自有服务器上对团队 PR 做自动化审查与合并把关
-- 内网/离线环境下用本地模型审查代码
-- 替代按席位收费的托管审查服务以控制成本
+- 在 CI 中对每个 PR 自动留评分卡评论并按门禁拦截
+- 内网/离线环境下用本地模型做代码审查
+- 通过 Claude Code、Cursor 等 MCP 客户端调用审查工具
+- 接入 GitHub/Gitea/Forgejo 等多种 git 平台的 PR 流程
 
 ## 场景标签
 
-`代码审查` `推理引擎` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: ### Self-hosted AI code review that scores every pull request.
-> L77: A System 1 model answers 6 scored rubrics and 9 yes/no merge gates in one pass. Typed answers, not numbers guessed 
-> L85: Download open-weight GGUF and CodeT5 models from Hugging Face in one click. CodeOtter runs the sidecars and picks u
+> L5: ### AI pull request review that runs on a local model. No API key, no per-seat bill.
+> L160: A System 1 model answers 6 scored rubrics and 9 yes/no merge gates in one pass. Typed answers, not numbers guessed
+> L195: Works with **any local open-weight model or hosted API** — mix and match System 1 and System 2 engines freely.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `86bbaed20055` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e29a9d96519f` · [字段定义](../../DATASET.md)*

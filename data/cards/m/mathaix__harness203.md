@@ -2,9 +2,9 @@
 
 ⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mathaix/harness203) · [官网](https://claramap.com) · 组织维护
 
-**浏览器内运行的 Chrome 扩展 agent harness，用自己的模型读写网页**
+**浏览器侧栏 AI 助手 Chrome 扩展：用自己的模型读写网页**
 
-基于 Pi Agent Core 的开源 agent harness，以 Chrome 扩展形式在本地运行 agent 循环，浏览器工具可导航页面、点击、填表、抽取结构化数据、改版式并跨多标签页工作。用户自选模型（Claude、OpenAI、Gemini、OpenRouter 或本地模型），可通过 MCP 连接外部服务、创建可复用 skills、录制 Routines 例程并添加自定义 JavaScript 工具。无后端、无遥测，agent 循环与执行轨迹均保存在本地；安装目前仅支持从源码构建，需 Chrome 116+ 与 Node.js 22.19+。
+开源的 Chrome 扩展形态 agent harness，基于 Pi Agent Core 在浏览器本地运行 agent 循环。用户可通过聊天让模型总结评论、对比多个标签页的定价、把页面内容抽取为可导出的表格、编辑页面 HTML/CSS，并用 Routines 录制并重放任务。模型可接入 Claude、OpenAI、Gemini、OpenRouter 或本地模型，支持通过 MCP 服务器、可复用 skills 和自定义 JavaScript 工具扩展。Agent 循环本地运行，请求直连所选模型提供方；含权限审批、执行 trace，不收集遥测。当前版本为实验性质，仅能从源码安装，需 Chrome 116+ 与 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地运行 agent 循环的 Chrome 扩展，无后端、无遥测
-- 支持 Claude/OpenAI/Gemini/OpenRouter 或本地模型
-- 通过 MCP 服务器、skills、Routines 与 JavaScript 工具扩展
-- 权限、审批与执行轨迹管理，购买/发送/删除类操作强制审批
+- 基于 Pi Agent Core 的本地 agent 循环，以 Chrome 侧栏面板交付结果
+- 支持 Claude/OpenAI/Gemini/OpenRouter/本地模型与 MCP 服务器接入
+- 多标签页对比、DOM 表格抽取导出、页面编辑与 CSS Hooks
+- 权限审批、运行 trace、skills 变更失效校验等安全机制
 
 ## 适用场景
 
-- 在已登录的网页上总结评论、对比多个定价页并导出 CSV
-- 把会议日程页抽取成演讲者表格并下载
-- 录制查库存的例程并换参数重放
-- 通过 Tavily/Firecrawl 技能查找并筛选本地创作者
+- 在购物页总结差评主题、对比多个定价页的月费
+- 把会议日程页抽取成演讲者 CSV 表格
+- 录制供应商查货流程并用不同零件号重放
+- 翻译网页选中文本、隐藏广告并整理周末活动列表
 
 ## 场景标签
 
-`浏览器自动化` `Agent 框架` · 领域:Agent 开发
+`AI 助手` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Harness203 is an open-source agent harness that runs as a Chrome extension.
-> L30: Harness203 is an **open-source agent harness** that runs locally in your browser as a Chrome extension. Built on **
-> L34: Harness203 manages permissions, approvals and execution traces, giving you visibility into what the agent does at e
+> L31: Harness203 is an **open-source agent harness** that runs locally in your browser as a Chrome extension. Built on **
+> L142: Harness203 is experimental and currently installs from source. You'll need **Chrome 116+**, **Node.js 22.19+** and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e26e27dad083` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `67ed594e05b3` · [字段定义](../../DATASET.md)*

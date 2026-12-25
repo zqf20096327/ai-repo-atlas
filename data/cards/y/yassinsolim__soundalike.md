@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yassinsolim/soundalike) · [官网](https://soundalike.yassin.app) · 个人维护
 
-**基于音频相似度的开源音乐发现工具：找听起来像你喜欢的歌**
+**面向听众的音频相似歌曲发现工具，覆盖约 110 万首歌**
 
-围绕音频相似度构建的开源音乐推荐系统，索引约 110 万首歌。比较预计算的音频表示（EfficientNet 与 CLAP 两种表征）及节奏、动态、低频等特征，不使用听歌历史作为排序信号。提供四种使用形态：Spicetify 扩展（Spotify 桌面端右键找相似）、网页应用（免登录搜索任意 Deezer 歌曲）、iOS/Android 原生伴生应用，以及本地应用与命令行工具。搜索无结果数量限制，语言过滤与版本折叠等排序保护策略可见于 README。
+开源音频相似音乐发现系统：对预计算音频表示与节奏、动态、低频等特征做相似度匹配，不使用收听历史排序。可通过 Spotify 的 Spicetify 扩展、网页版、iPhone/Android 伴侣应用或本地命令行工具使用，索引约 110 万首歌（30 秒 Deezer 预览）。生产排序结合 EfficientNet 与 CLAP 两种音频表示，并有语言过滤、版本折叠等护栏。MIT 许可，需 Python 3.9+。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 基于音频相似度的推荐：EfficientNet 与 CLAP 两种音频表征组合排序
-- 多种使用形态：Spicetify 扩展、Web 应用、iOS/Android 应用、CLI 与本地应用
-- 索引约 110 万首歌，可对任意有 Deezer 预览的歌曲生成匹配
-- 提供研究代码、基准测试与工程记录（案例研究、V3 研究日志）
+- 基于音频相似度的候选池加五信号排序（声音、场景、播放列表、旋律、采样）
+- Spicetify 扩展带签名验证的运行时更新机制
+- Any-song 模式可对目录外的 Deezer 曲目在线嵌入
+- 提供本地应用、CLI、网页与多端伴侣应用
 
 ## 适用场景
 
-- 在 Spotify 桌面端右键一首歌找听感相似的歌曲
-- 在浏览器搜索任意 Deezer 歌曲并按声音排序相似曲目
-- 通过手机伴生应用对正在播放的歌曲找相似
-- 本地部署 CLI/服务用于自己的音乐发现实验
+- 在 Spotify 里右键一首歌找听起来相似的歌曲
+- 网页上搜索目录外的歌并按纯音频排序
+- 本地命令行批量获取相似歌曲列表
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: **Find songs that sound like a track you already enjoy.**
-> L29: recommender built around audio similarity. It compares precomputed audio
-> L34: covers, samples, and shared melodies first, then the songs a small model ranks
+> L31: recommender built around audio similarity. It compares precomputed audio
+> L36: covers, samples, and shared melodies first, then the songs a small model ranks
+> L265: - an EfficientNet-derived representation for timbre and texture;
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `ab10b79d5ecf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8dec8ae6ef36` · [字段定义](../../DATASET.md)*

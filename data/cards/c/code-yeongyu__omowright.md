@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/code-yeongyu/omowright) · 个人维护
 
-**为 AI agent 提供类 Playwright 浏览器自动化接口的库**
+**为 AI agent 设计的类 Playwright 浏览器自动化库**
 
-面向构建浏览器 agent 的开发者提供 Playwright 形状的 API（page.goto/locator/mouse.wheel 等），底层通过 CDP over 管道驱动 Chromium。核心机制包括带 ref 的可访问性快照、compactSnapshot 与 diff/find 缩减上下文占用、滚动时经网络抓取 JSON 列表数据、data-sensitive 标记脱敏、CAPTCHA 辅助与 OCR、飞行记录器（jsonl/HAR/截图）及人工接管接口。需自备 Chromium，Linux 需 util-linux/BusyBox 的 flock。
+提供 Playwright 形状的浏览器 API（page.goto、locator、mouse.wheel 等），底层以 CDP 管道传输驱动 Chromium，无监听端口。读取端以带 ref 的无障碍快照为主，compactSnapshot 去除重复 ref 映射以降低 token 占用；支持快照 diff 与按关键词过滤。面向滚动加载场景提供 collectWhileScrolling 网络采集、wheel 事件滚动等原语；另有 data-sensitive 敏感文本脱敏、CAPTCHA 辅助、飞行记录器与人类接管等 agent 辅助功能。需自行提供 Chromium 路径。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- Playwright 形状 API，模型无需新词汇即可调用
-- 快照 diff/find 与 compactSnapshot 降低上下文 token 占用
-- createNetworkSnoop + collectWhileScrolling 在滚动中收集接口数据
-- zero-port 管道传输 CDP，被驱浏览器不开放 TCP 端口
+- Playwright 形状的 API，无需在提示词中教模型新词汇
+- compactSnapshot 与 diff/find 快照降低上下文 token 占用
+- collectWhileScrolling 滚动采集网络 JSON 数据，自动判断停止
+- connectPipe 经 --remote-debugging-pipe 驱动浏览器，无 TCP 端口
 
 ## 适用场景
 
-- 为 LLM agent 提供浏览器操作工具层
-- 让 agent 采集无限滚动页面的列表数据
-- agent 自动化中隐藏密码与敏感页面文本
-- 记录失败运行的完整时间线以便排查
+- 让 AI agent 在浏览器中执行 goto、点击、填表等操作
+- 采集滚动加载页面的列表数据（经网络响应读取 JSON）
+- 在 agent 上下文中输出低 token 的页面快照
+- 处理登录、OTP、验证码等需要人工或辅助介入的页面
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Playwright-shaped browser automation for AI agents. The API a model already
-> L22:  any other browser API, so OmOWright keeps the Playwright shape:
 > L31: 3. **CDP underneath, never on top.** Every method is a thin wrapper over CDP
+> L32:  calls. The model writes Playwright; the library speaks the protocol.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `4ea84f79953d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `04cd29b1b8a7` · [字段定义](../../DATASET.md)*

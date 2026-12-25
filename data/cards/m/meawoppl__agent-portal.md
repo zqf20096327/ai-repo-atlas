@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · 推送 2026-12-24 · [GitHub](https://github.com/meawoppl/agent-portal) · [官网](https://txcl.io) · 个人维护
 
-**在自有机器上运行编码 agent 并从浏览器统一管理会话**
+**在自有电脑上运行编程 agent 并从任意浏览器接管会话的门户**
 
-在每个开发机上部署常驻 daemon，连接自托管或托管的 portal 服务器，为每台机器上的 agent 会话提供可在手机、平板、桌面浏览器访问的实时 Web UI。支持 Claude Code、OpenAI Codex 与 Meta Muse Code 三种 agent CLI，各配专属渲染器；会话输出实时流式传输，断线后从水位线恢复且消息带幂等键防重复。提供端口转发、会话间消息与工作队列、cron 式定时任务、按 turn 的 token/成本指标、权限卡片式交互，插件以独立仓库形式按机器安装。
+在本机部署常驻 launcher 守护进程，连接自托管或托管服务器，为每台机器上每个 agent 会话提供可分享的 Web UI；支持 Claude Code、OpenAI Codex 与 Meta Muse Code 三种 CLI，各配专属协议渲染器。提供断线重连不丢转录、git worktree 会话分叉、端口转发预览、agent 间消息与工作队列、定时任务、按轮次成本/性能指标、语音输入、Web Push 通知与基于角色的分享。端到端 Rust 实现（Axum + Yew/WASM），可使用托管门户或本地完整自建。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 支持三种 agent CLI，各自有协议专属渲染器与会话导入/恢复
-- 断线重连不丢 transcript，web 输入带幂等键
-- 端口转发带存活状态芯片、内嵌预览与默认私有令牌保护
-- 会话间消息/工作队列与 cron 定时任务复用同一会话上下文
+- 三种 agent CLI（Claude Code/Codex/Muse）统一仪表盘与协议渲染
+- 断线重连恢复转录，watermark 播放与幂等 outbox 机制
+- 会话级端口转发与内嵌预览，支持 WebSocket/SSE
+- agent 间消息、工作队列与恢复同一会话的定时任务
 
 ## 适用场景
 
-- 在手机上接续工作站上正在运行的编码 agent 会话
-- 把终端或 IDE 里已在跑的 agent 会话接入统一面板
-- 让一个 agent 写代码、另一个 agent 审查，通过会话间消息协作
-- 为夜间审查等重复任务配置定时运行的 agent 会话
+- 在手机上继续接管工作台上运行的 agent 会话
+- 一个仪表盘同时管理多台机器的多个编码 agent
+- 给同事分享某个 agent 会话的只读或可编辑视图
+- 为团队做 agent 用量、成本与性能监控
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `LLM 可观测性` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `52770fa2d53b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `816fdabf9975` · [字段定义](../../DATASET.md)*

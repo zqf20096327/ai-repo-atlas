@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
 
-**给个人用户的 Claude Code 加上 AI 员工组织与调度层**
+**围绕 Claude Code 组织 AI 员工与流程的个人公司桌面应用**
 
-Tauri 桌面应用，在用户已安装的 Claude Code（或 Codex）CLI 之上运行：按角色「雇佣」AI 员工，员工在用户登录下后台执行 claude -p，把对话纠正沉淀为可 diff、可撤销的 Agent Skills 格式技能，维护各自的例行日程，并通过组织图与真实同事的 Teams/Slack/邮箱/Jira 渠道协作。决策、提问与被拦截操作进入统一 Inbox 供批准；手机 App 通过扫码配对、端到端加密通知。需本机常开、无沙箱，状态为 alpha。
+一个桌面应用（Rust/Tauri 构建），在你已安装的 Claude Code（或 Codex CLI）之上提供“AI 员工”管理：按组织架构雇佣角色、对话式布置任务、把重复工作固化为可编辑可撤销的技能、维护定时例程与收件箱审批。员工默认以 claude -p 在本机你的登录下后台运行，无沙箱；手机端通过扫码配对并端到端加密通知。提供 macOS/Windows/Linux 安装包，AGPL-3.0 许可，状态为 alpha，手机应用需订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Tauri 桌面应用，在用户已安装的 Claude Code（或 Codex）CLI 之上�
 
 ## 能力要点
 
-- 复用已安装的 Claude Code/Codex CLI 作为员工执行引擎，无需自建 agent 运行时
-- 对话式教学沉淀为命名的、可 diff 与撤销的技能（开放 Agent Skills 格式）
-- 组织图纳入真实同事，员工可经 Teams/Slack/邮件/Jira 主动联系
-- Inbox 审批、监督模式、暂停日程等控制机制，后台默认并发上限 3 个任务
+- 以组织架构管理 AI 员工、经理与真实同事，含雇佣审批流程
+- 对话纠错自动更新为可 diff、可撤销的技能（Agent Skills 格式）
+- 定时例程、统一收件箱、一次批准/永久允许的权限控制
+- 扫码配对手机应用，端到端加密通知
 
 ## 适用场景
 
-- 把每周固定报告、邮件处理等重复工作交给 AI 员工定期完成
-- 以角色模板雇佣员工并教其学会团队流程
-- 在手机上批准员工提出的操作或重试失败的运行
+- 把每周例报、客服晨间邮件等重复工作交给 AI 员工定时完成
+- 已有 Claude Code 习惯、想在此基础上组建虚拟团队的个人创业者
+- 用手机批准 AI 员工的工具请求并随时沟通
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  AI agents you can trust to do real work on their own, with no agent know-how. Think who you'd hire and teach them l
 > L22: By default, each AI employee runs Claude Code in the background (`claude -p`) under your login. After setup you can
-> L91: 1. **Download and install** the app for your computer from the latest release:
+> L68: - **Runs under your login.** Employees use Claude Code or Codex on your computer. You can change the default in Set
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `aa2c81a136e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `26099c43c683` · [字段定义](../../DATASET.md)*

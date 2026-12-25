@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Eliav2/openclaw-openwebui-integration) · [官网](https://eliav2.github.io/openclaw-openwebui-integration/) · 个人维护
 
-**在 Open WebUI 中与 OpenClaw agent 对话的可视化集成**
+**在 Open WebUI 中对话并可视化 OpenClaw agent 的集成管道**
 
-连接 Open WebUI 与运行中的 OpenClaw Gateway 的集成层：通过 Gateway 原生协议通信，将 agent 的工具调用渲染为实时卡片、决策提问渲染为选项对话、子 agent 显示在独立面板，支持运行中追加消息、页面重载/重启后恢复回复、Gateway 全部模型选择与频道中被提及应答。通过安装脚本（uv 运行）部署，需在 Gateway 侧批准设备。本身不是 agent，且集成以 agent 全权限运行，暴露给他人聊天前需阅读安全文档。
+将 OpenClaw agent 接入 Open WebUI 的集成组件：通过 WebSocket 连接运行中的 Gateway 原生协议，在 Open WebUI 中以卡片呈现工具调用、以对话框呈现 agent 的提问选择、以独立面板展示子 agent 进度与上下文/限流状态。支持会话中插话不中断运行、页面重载与 Gateway 重启后续传回复、cron 与子 agent 主动回帖、频道中 @ 提及。安装需 uv，安装后需在 Gateway 侧批准设备。README 明确其本身不是 agent，且以完全权限驱动 agent，需阅读 Security 说明。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 工具调用实时卡片：可展开查看具体命令与输出
-- 决策提问以选项卡片呈现，选择后运行继续
-- 子 agent 独立卡片与 Status 对话框（上下文、限流、进度）
-- 重载/重启后回复在同一消息中继续
+- 工具调用以卡片实时展示命令与输出
+- agent 提问以选项卡片呈现，选择后运行继续
+- 每个子 agent 独立卡片，结果自动回传聊天
+- 重载/重启后续传，一个聊天对应一个 Gateway 会话
 
 ## 适用场景
 
-- 在 Open WebUI 界面中观察 OpenClaw agent 的执行过程
-- agent 需要决策时在聊天中直接点选答案
-- 在频道中提及 agent 并以线程方式跟进对话
+- 在 Open WebUI 界面中操作 OpenClaw agent 并观察执行过程
+- 让 agent 在执行中向用户提问并按选择继续任务
+- 在频道中 @ agent 使其在会话线程中作答
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `971c03810d0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2b8eec717983` · [字段定义](../../DATASET.md)*

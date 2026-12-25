@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
 
-**自托管控制台：统一管理多编码 agent 与工作流**
+**自托管控制平面：统一编排 AI 编码代理与确定性工作流**
 
-自托管的 agentic 工程平台：从一个仪表盘运行 Claude Code、Codex、Gemini CLI 等 CLI agent、Ollama 本地模型与 LiteLLM/NVIDIA/OpenRouter 等 HTTP 提供方，共享 MCP、加密密钥库与项目上下文。核心机制包括多 agent 房间与基于 git worktree 的任务编排、15 种步骤类型的工作流引擎（含零 token 的 ApiCall/Exec/Gate）、生成 docs/ 树的仓库审计与反幻觉守卫、以及用影子运行对比不同 agent/模型/提示词版本的步骤测试。AGPL-3.0，pre-1.0，minor 版本间可能有破坏性变更。
+自托管的控制平面，把 AI 代理、脚本和 API 集中在用户自己的电脑或服务器上运行。核心机制：房间内多代理协作，工作拆分到各自 git worktree 的 worker lane，按 Definition of Done 审查后整合为单个 PR；16 种步骤类型的工作流区分确定性步骤与代理步骤，仅在需要判断处调用模型；步骤影子在相同输入上并行对比不同代理/模型/提示版本；仓库审计生成 docs/ 树并带反幻觉守卫。前提是已有 CLI 代理、Ollama 或 LiteLLM 代理，自身不内置 LLM。AGPL-3.0，pre-1.0 次版本间存在破坏性变更。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一个界面管理 11 种 agent 类型：7 种 CLI agent、Ollama、LiteLLM、NVIDIA 及任意 OpenAI 兼容端点
-- 多 agent 房间编排：worker 各自 git worktree，按 Definition of Done 审查后合并为单个 PR
-- 步骤影子机制：同输入并行运行另一版本，比较 token/成本/输出后一键升级
-- 仓库审计生成 docs/ 树作为所有 agent 的项目上下文，并标记虚构的文件与行号
+- 房间式多代理编排：git worktree 隔离的 worker lane 与 DoD 审查，整合为单 PR
+- 16 种步骤类型的工作流引擎，确定性步骤不消耗 token
+- 步骤影子对比不同代理/模型/提示版本，输出 token、成本、时长差异
+- 仓库审计生成 AI 文档（16 步全量审计链），带反幻觉守卫
 
 ## 适用场景
 
-- 在本地或混合云环境下统一运行和管理多个编码 agent
-- 把重复任务固化成确定性与 agent 步骤混合的工作流
-- 为仓库生成供 agent 读取的结构化 AI 文档
-- 在多个仓库、多台机器间跨项目共享一次 agent 讨论
+- 在自有服务器上集中管理团队的多种 AI 编码代理
+- 把票据→编码→测试→复核流程固化为可复用工作流
+- 发布前用影子运行对比新提示或新模型的 token 消耗与产出
+- 为仓库生成供代理查阅的 docs/ 文档树
 
 ## 场景标签
 
-`模型网关` `多智能体` `工作流自动化` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L16: **Kronn is a self-hosted agentic engineering platform. Deterministic workflows handle repeatable tasks. You decide 
-> L18: Run your coding agents (Claude Code, Codex, Gemini CLI, OpenCode…), local models with Ollama and HTTP providers suc
-> L117: **Prerequisite:** at least one local CLI agent, Ollama, or an existing LiteLLM proxy. Kronn drives the runtime you
+> L16: **Kronn brings your AI agents, scripts and APIs together on your own computer or server.** Run repeatable tasks wit
+> L119: **Prerequisite:** at least one local CLI agent, Ollama, or an existing LiteLLM proxy. Kronn drives the runtime you
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9851d60b448a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5ab86b2a1c05` · [字段定义](../../DATASET.md)*

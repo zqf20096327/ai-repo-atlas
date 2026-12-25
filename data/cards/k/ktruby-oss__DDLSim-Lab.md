@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ktruby-oss/DDLSim-Lab) · [官网](https://ktruby-oss.github.io/DDLSIM/) · 个人维护
 
-**面向系统与安全研究的裸金属分布式仿真实验环境**
+**分布式深度学习训练仿真环境：在裸金属节点上做系统研究**
 
-DDLSim-Lab 是一个开源科研项目，基于裸金属节点构建分布式仿真环境，用于云与裸金属环境下的性能评估、可复现实验与网络安全训练。它提供网络仿真引擎（模拟延迟、抖动、丢包、链路故障）、网络安全靶场生成器、Kubernetes 基准测试套件、可复现实验流水线以及 Prometheus/Grafana 实时观测能力。README 说明其必须在裸金属基础设施上运行以保证测量保真度，安装通过 git clone 获取源码后以 Python 运行。
+面向系统研究的开源仿真平台，用裸金属节点模拟分布式深度学习训练，涵盖网络延迟、抖动、丢包与链路故障的仿真，支持云与裸金属的对比评测、Kubernetes 基准测试、容器隔离研究及网络安全攻防训练环境生成。要求部署在裸金属基础设施上以避免虚拟化噪声，内置 Prometheus/Grafana 可观测组件与版本化实验配置以保证可复现，通过 git clone 获取后用 Python 运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ DDLSim-Lab 是一个开源科研项目，基于裸金属节点构建分布式仿
 
 ## 能力要点
 
-- 网络仿真引擎：模拟 WAN 特征、丢包、延迟与抖动
-- 网络安全靶场生成器：自动生成隔离可扩展的训练环境
-- 云与裸金属对比工具：自动化供给、配置与性能测量
-- 内置 Prometheus 导出器与 Grafana 仪表盘实时观测
+- 模拟 WAN 延迟、抖动、丢包与链路故障的网络仿真引擎
+- 支持 Kubernetes 基准套件与容器安全隔离研究
+- 内置 Prometheus 导出器与 Grafana 面板的实时指标
+- 自动化安全训练靶场生成器
 
 ## 适用场景
 
-- 在受控条件下测试共识协议与分布式数据库
-- 搭建红队/蓝队攻防训练环境
-- 评估 MPI 应用与 AI 训练负载的性能
-- 做 Kubernetes 基准测试与优化实验
+- 在无昂贵物理测试床时复现分布式训练性能实验
+- 对比云环境与裸金属环境下的工作负载表现
+- 搭建红蓝队对抗的网络安全训练环境
+- 评测 MPI 应用与 AI 训练等 HPC 负载
 
 ## 场景标签
 
-`网络安全` `科研工具` · 领域:学习与行业
+`网络安全` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L25: ### Distributed Simulation Environment for Systems Research
-> L29: DDLSim-Lab is an open-source research project that provides a distributed simulation environment using bare metal n
-> L63: - **Bare-metal simulation framework** – A lightweight, high-fidelity simulator for deploying and managing experimen
+> L23: ### Distributed Simulation Environment for Systems Research
+> L27: DDLSim-Lab is an open-source research project that provides a distributed simulation environment using bare metal n
+> L31: ## Why Bare-Metal is Required
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f7af4bc1c588` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `61851ad5f8ff` · [字段定义](../../DATASET.md)*

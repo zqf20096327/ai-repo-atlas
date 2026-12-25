@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/shiguanggougouo/Time-image) · 个人维护 · 中文 README
 
-**面向 ComfyUI 用户的图像工具节点套装（19 个）**
+**ComfyUI 实用节点合集：提示词/图像管理、对齐修复与画布工具**
 
-Time image 是一套 ComfyUI 自定义节点（当前版本 2.8.0），提供提示词+参考图+分辨率组合、图像/遮罩尺寸对齐、全景图查看器、缓存清理、三版偏移修复合成、完成提示音、文字标签、存在判断、随机种、图像对比与多图排版等节点，另有浮动图像库按钮。合成功能基于 OpenCV 实现，不下载模型权重；通过 ComfyUI Manager、Git URL 或 comfy 命令行安装，重启 ComfyUI 后生效。授权为专有个人使用许可，禁止修改后重新分发。
+面向 ComfyUI 用户的节点套装（README 首段称二十个节点），包含提示词+参考图+分辨率设置、图像/遮罩尺寸对齐、全景图查看、AI 编辑图与原图的偏移合成（多版本，基于 SIFT 配准、光流、变化检测与颜色匹配）、历史记录PRO 全局功能（留档、素材库、A/B 对比）、缓存清理、播放提示音等。节点不需要下载模型权重；图像合成使用 OpenCV（ComfyUI 环境一般已自带）。安装经 ComfyUI Manager、Git URL 或 comfy CLI。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Time image 是一套 ComfyUI 自定义节点（当前版本 2.8.0），提供提
 
 ## 能力要点
 
-- 19 个节点覆盖提示词管理、尺寸对齐、合成、调试与显示等环节
-- 偏移修复提供三个版本：SIFT 配准、DIS 光流、LAB 颜色匹配等机制
-- 不下载模型权重，合成器使用 ComfyUI 环境已提供的 OpenCV
-- 支持 ComfyUI Manager、Git URL、comfy 命令行三种安装途径
+- 偏移修复系列：AI 编辑图与原图合成，保留编辑区、还原背景原色（SIFT/DIS 光流/LAB 变化检测）
+- 历史记录PRO 全局功能：自动留存提示词、种子与参数，支持素材复用与工作流恢复
+- Res Fixer 将图像与遮罩按 2–512 倍数对齐，多种适配与重采样方式
+- 节点无需下载模型或模型权重，图像合成基于 OpenCV
 
 ## 适用场景
 
-- 为 AI 图像生成工作流统一管理提示词、参考图与生成尺寸
-- 将 AI 编辑结果与原图合成，保留背景原色
-- 对齐图像尺寸以适配 SD/SDXL 或 patch-14 类模型的倍数要求
-- 在工作流中做图像对比、调试显示与缓存清理
+- 生成图像时集中管理提示词、参考图与目标分辨率
+- AI 编辑图背景被改色时把背景还原为原图
+- 工作流中把图像对齐到模型要求的尺寸倍数
+- 整理、收藏、对比历史生成结果并恢复工作流
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Time image 是一套 ComfyUI 自定义节点（当前版本 2.8.0），提供提
 
 ## 证据(README 行号)
 
-> L5: Time image 是一个包含 **十九个 ComfyUI 节点** 的小套装（当前版本 **2.8.0**）。整套节点默认使用统一的深绿色系，也可以在画布上单独调整某个节点的颜色。下面按顺序介绍提示词、图像与分辨率节点、图像和遮
-> L26: 这些节点不需要下载模型或模型权重。图像合成器使用 OpenCV；当前 ComfyUI 环境已提供，无需另行安装。如果移植到没有 OpenCV 的环境，需要在该 ComfyUI 的 Python 环境安装 `opencv-pytho
-> L30: 1. 在 ComfyUI Manager 中搜索 **Time image** 并安装；也可以用 **Install via Git URL** 填 `https://github.com/shiguanggougouo/Time
+> L5: Time image 是一个包含 **二十个 ComfyUI 节点** 的小套装（当前版本 **2.10.14**）。整套节点默认使用统一的深绿色系，也可以在画布上单独调整某个节点的颜色。下面按顺序介绍：
+> L37: 这些节点不需要下载模型或模型权重。图像合成器使用 OpenCV；当前 ComfyUI 环境已提供，无需另行安装。如果移植到没有 OpenCV 的环境，需要在该 ComfyUI 的 Python 环境安装 `opencv-pytho
+> L41: 1. 在 ComfyUI Manager 中搜索 **Time image** 并安装；也可以用 **Install via Git URL** 填 `https://github.com/shiguanggougouo/Time
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `43fbfae61b83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `be0dc9612387` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,45 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/XiangyuYue/boardwise) · 个人维护 · 中文 README
 
-**让 AI 助手离线审查 EasyEDA Pro 原理图/PCB 并安全落地修改**
+**面向 EasyEDA Pro/KiCad 的本地 AI 助手框架，做原理图与 PCB 审查**
 
-boardwise 是面向 EasyEDA Pro（及部分 KiCad）的 AI 助手 harness：把元件、引脚、网络等设计文件内容提供给 Claude Code、Codex、Kimi Code 等编码代理，供其执行离线原理图审查（23 条设计规则、数据手册缺口检查）、电源路径追踪、审查后本地修改（预览→授权→回读→复审），并支持一键导出 Gerber/贴片/BOM 和从电路意图编译图纸。三层架构全部本地运行、不经云端；作者明示部分能力尚处开发阶段，未覆盖 DRC 清理与生产签核。
+为 EasyEDA Pro 与 KiCad 文件提供本地 AI 助手框架：离线解析 .epro2/.eprj3/.kicad_sch/.kicad_pcb 文件，运行 24 条设计规则的电路语义审查（LDO 裕量、分压容差、电源路径追踪等），三值裁决并输出证据报告；支持受控原理图绘制（三重验证门）与带授权回读的守护式本地编辑。所有处理在本机环回运行，无需云服务。审查结果可通过 review-mark 画回打开的页面。面向使用 Claude Code/Codex 等 coding agent 的硬件工程师。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 23 条设计规则审查与数据手册缺口报告，离线运行示例无需编辑器
-- 审查到本地修改流程：预览→授权→回读→复审确认问题消除
-- 电路意图编译为可读图纸（分压/RC/LDO 等），拒绝错误连线
-- 标注评估集签名切分为调优/验收两堆，验收堆不泄漏进评分
+- 24 条设计规则的原理图与 PCB 语义审查，三值裁决（complete/complete-with-open-items/incomplete）
+- 每次写入走 preview → authorize → readback 流程
+- 受控原理图绘制，交付需通过格式校验、网表回读、原生渲染视觉审查三重门
+- 一条 export-fab 命令写出 Gerber、贴片坐标与 BOM
 
 ## 适用场景
 
-- 用 Claude Code 等代理对 EasyEDA Pro 项目做离线原理图审查
-- 追踪保险丝到负载的供电路径并估算压降与损耗
-- 让 AI 提出修改预览、人工批准后写回编辑器并复审
-- 一键导出 Gerber、贴片与 BOM 制造包
+- 画完原理图后让 AI 助手做离线设计审查并给出证据报告
+- 审查发现的问题授权后直接画回画布并复检
+- 无编辑器环境下命令行审查 KiCad 单页文件
+- 一键导出制板全套生产文件
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L11: Boardwise gives coding agents such as Claude Code, Codex and Kimi Code access
-> L175: Three layers, all on your own machine — nothing goes through a cloud:
-> L178: AI assistant
+> L5: A local AI-assistant harness for schematic and board judgment, controlled drawing
+> L62: **1. Schematic and PCB review (the judgment layer).** One `boardwise checkup`
+> L151: Everything runs on your own machine over loopback — no cloud service is required.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b279a4cd1d94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `bb86baafff0a` · [字段定义](../../DATASET.md)*

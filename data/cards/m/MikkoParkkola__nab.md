@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
-**给 LLM agent 用的网页抓取/音频转写 CLI 与 MCP server**
+**给 LLM agent 用的省 token 网页抓取与本地音视频转写工具**
 
-单个 Rust 二进制，提供三类能力：将任意 URL 抓取为面向 token 预算的干净 markdown（带浏览器 cookie、1Password/WebAuthn 登录、反爬绕过）、本地多语言 ASR 与说话人分离（Parakeet TDT v3/Qwen3-ASR/sherpa-onnx/whisper 可选后端）及 Apple Vision OCR、以及 URL 变更订阅推送。默认无 API key、全本地运行。默认开启两道提示注入防御 guard（该两模块为 Enterprise Edition，非商业用途免费）。通过 MCP server 接入 Claude Code/Cursor 等 agent 客户端。
+单一 Rust 二进制，三条主线：将任意 URL 抓取为干净 markdown（带真实浏览器 cookie、1Password 自动登录、passkey、指纹伪装、HTTP/3），本地运行多语言 ASR/说话人分离与 OCR（Parakeet TDT v3、可选 Qwen3-ASR、Apple Vision），并监视 URL 变更推送通知。默认开启提示注入防御（Secure Ingestion 与 YARA-X 签名守卫）。通过 CLI、MCP server（12 工具）与 Claude Code 插件交付，一切本地运行、默认无 API key；两个防御守卫为 Enterprise Edition 模块，商业使用需商业许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- nab fetch 将 URL 转为干净 markdown，支持 BM25-lite 聚焦提取与 token 预算
-- 本地 ASR/说话人分离与 OCR，无云依赖、默认无 API key
-- 默认开启 Secure Ingestion 与 YARA-X 两道提示注入防御（Enterprise Edition 模块）
-- 提供 MCP server（stdio + Streamable HTTP）与 Claude Code 插件
+- URL → 干净 markdown 抓取，含浏览器 cookie 注入、passkey 与指纹伪装
+- 本地 ASR/说话人分离与 OCR，无云端、默认无 API key，输出按 token 预算塑形
+- 默认开启提示注入检测与 YARA-X 签名脱敏
+- MCP server 与 Claude Code 插件，多客户端自动安装
 
 ## 适用场景
 
-- 让 agent 通过 MCP 抓取网页并控制 token 开销
-- 本地转写带多说话人的音视频文件
-- 订阅页面变更并在内容更新时收到推送
-- 抓取需登录的内部面板或付费研究页面
+- 让 AI agent 以更少 token 抓取并研究网页内容
+- 本地转写音视频并区分说话人
+- 监视网页或类 RSS 更新并接收通知
+- 访问需登录的内部面板或付费研究页面
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `6a130af27d2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2dc1252f799e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
 
-**给 agent 开发者：盲评 A/B 对比检验 skill 与 prompt 改动是否有效**
+**对 skill 与 prompt 做盲评 A/B 对比的 Claude Code 插件**
 
-Rashomon 是一个 Claude Code 插件（Codex 侧仅含 prompt-optimization），用于在发布前检验 skill 或 prompt 改动是否真正改善 agent 行为。机制：分析改动、在独立 Git worktree 中隔离执行同一任务的两个版本、重复配对试验、盲评（评判者先看输出后知版本），最终输出 ship/revise/reject 或 Use optimized 等建议，并将差异分为 Structural/Context Addition/Expressive/Variance 四类。依赖 Claude Code、Git 2.5+ 与 Python 3.9+。
+以 Claude Code 插件形式提供的评测工具：将同一任务在基线版本与修改版本下分别运行，评估者在不知晓版本来源的情况下对比结果，输出 ship/revise/reject 等Recommendation。机制包括 Git worktree 隔离执行、多轮配对试验、四类变更分类（结构/上下文/表达/方差）。支持评测新 skill、skill 修订与 prompt 优化，Codex 插件仅含 prompt-optimization。需 Python 3 与 Git 2.5+。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@ Rashomon 是一个 Claude Code 插件（Codex 侧仅含 prompt-optimization）�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 同一任务在 baseline 与改动版本间做盲评 A/B 配对试验
-- skill 评估输出 ship/revise/reject 建议，prompt 评估输出四种结论
-- 差异四分类：Structural/Context Addition/Expressive/Variance
-- 每个版本在独立 Git worktree 中从同一仓库状态执行
+- 盲评 A/B 对比：评估者先判质量再看版本归属
+- Git worktree 隔离执行与重复配对试验
+- 输出 ship/revise/reject 与四级评级报告
+- 变更四分类区分真实改进与模型方差
 
 ## 适用场景
 
-- 发布前验证新 skill 是否比无 skill 更好
-- 对比 prompt 优化版与原版的执行质量
-- 判断改写是真实改进还是正常模型波动
+- 发布 skill 前验证其是否改善 agent 行为
+- 对比优化后的 prompt 与原版执行质量
+- 评估 skill 修订是否构成实质改进
 
 ## 场景标签
 
-`模型评测` `提示工程` · 领域:Agent 开发
+`提示工程` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L8: **Find out whether a skill improves agent behavior before you ship it.**
 > L14: Rashomon tests that possibility. It runs the same task under a baseline and a changed version, then compares the re
-> L71: 4. **Compare blind.** The evaluator judges output quality before learning which result came from which version.
+> L18: Rashomon is a Claude Code plugin. Skill evaluation requires Python 3 and Git 2.5 or later.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `7d5baac2f006` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b22ed46b0b0b` · [字段定义](../../DATASET.md)*

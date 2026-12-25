@@ -1,10 +1,10 @@
 # docsector/docsector-reader
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 组织维护
+⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/docsector/docsector-reader) · [官网](https://docsector.com) · 个人维护
 
-**面向开发者的 Markdown 文档站点引擎，内置 AI 友好特性**
+**面向文档站的 Markdown 渲染引擎，带 AI 友好特性**
 
-基于 Vue 3、Quasar v2 与 Vite 的文档渲染引擎，将 Markdown 转为可导航的文档站点，提供 i18n、语法高亮、深浅色主题、锚点导航、SSR/SSG 构建、Mermaid 图表与 KaTeX 公式渲染等。AI 相关部分包括：页面一键复制为 Markdown、`Accept: text/markdown` 协商返回、llms.txt 生成、MCP 服务器、WebMCP 浏览器工具、针对已知 AI 爬虫的识别与放行，以及可选的基于 Cloudflare AI Search 的文档助手面板。以 npm 包形式发布。
+基于 Vue 3、Quasar v2 与 Vite 的文档渲染引擎：将 Markdown 构建为可导航的文档站点，支持 i18n、语法高亮、OS 自适应明暗主题、锚点导航、Mermaid/KaTeX、SSR/SSG 输出。AI 相关特性包括：页面复制为原始 Markdown、`.md` 后缀与 `Accept: text/markdown` 内容协商、面向 LLM 爬虫的 robots.txt 与原始 Markdown 响应、llms.txt 自动生成、可选 MCP Server、Cloudflare AI Search 驱动的文档助手面板。适合需要让文档内容可被 AI 工具读取的文档作者与维护者。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 自动生成 MCP 服务器与 llms.txt/llms-full.txt，供 AI 助手接入
-- Markdown 内容协商：AI 爬虫与 `.md` 请求获得原始 Markdown
-- 可选的 Cloudflare AI Search 支持的文档助手面板
-- i18n、SSR/SSG、Mermaid、KaTeX 等文档渲染能力
+- 一键复制页面为原始 Markdown，URL 追加 .md 直接查看纯文本
+- 自动生成 llms.txt / llms-full.txt 与多语言 sitemap
+- 可选自动生成的 MCP Server（/mcp），支持 Claude Desktop、VS Code 等接入
+- SSR/SSG 静态部署为纯文件，无需 Node 服务器
 
 ## 适用场景
 
-- 为自己的开源项目搭建多语言文档站点
-- 让 AI 爬虫与 agent 直接读取站点的 Markdown 原文
-- 通过 MCP 让 Claude Desktop、VS Code 等查询文档内容
+- 为自己的开源项目构建多语言文档站点
+- 让文档站内容可被 LLM 爬虫与 agent 工具读取
+- 在文档内嵌 AI 问答助手面板
 
 ## 场景标签
 
- · 领域:开发工具/文档
+ · 领域:开发者工具/文档渲染
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `76334833fef3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `34d7f4272da8` · [字段定义](../../DATASET.md)*

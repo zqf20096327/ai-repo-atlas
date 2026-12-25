@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/doronp/gitmemory) · 个人维护
 
-**为 AI agent 保存压缩丢失上下文的 git 版本化记忆工具**
+**为 AI agent 提供基于 git 的逐字节转录记忆与检索**
 
-面向使用本地追加式 transcript 文件的 AI 编码 agent（Claude Code、pi 等已适配）的记忆层：watcher 监听 transcript 增长，把新增字节作为连续段提交到本地 git 仓库，verify 命令校验段落无洞无重叠并比对摘要，recall 基于 SQLite FTS5 的 BM25 检索按字节偏移取回原始对话轮。运行时无 LLM、无网络调用、核心零依赖。可选 hook shim、key ideas/决策图推导与 Datasette 仪表盘。需 Python 3.13+ 与 git，经 uv/pipx 从 git 仓库安装。
+监视 agent 的转录文件，把每个新增字节作为连续片段提交进本地 git 仓库，用 contiguity 校验和哈希摘要证明记录无缺口，再建 SQLite FTS5 索引供 recall 查询，返回带字节偏移的原始对话轮。运行时不调用 LLM、不联网、核心零依赖，支持 claude-code 与 pi 两类 agent 的监视配置，可选 Datasette 只读仪表盘与 systemd/LaunchAgent 常驻服务。需要 Python 3.13+ 和 git。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- transcript 字节级捕获进 git，verify 提供无洞无重叠的连续性证明
-- BM25/SQLite FTS5 检索，运行时无 LLM、无网络调用、核心零依赖
-- 470 个 LongMemEval 跨压缩边界实例上轮次召回 0.7456（对照 live window 0.0000）
-- Claude Code 可作为插件安装并附加 /gitmemory:recall 技能
+- 转录逐字节入 git，verify 命令输出连续性校验结果
+- recall 检索基于 BM25/SQLite FTS5，运行时无 LLM、无网络调用
+- push 前强制经过不可覆盖的脱敏门
+- 可选 Claude Code 插件与 /gitmemory:recall 技能
 
 ## 适用场景
 
-- agent 压缩上下文后找回被丢弃的历史对话轮
-- 本地留存并审计完整的 agent 会话记录
-- 对 agent 会话做带出处（字节偏移）的检索
+- agent 上下文压缩后找回被丢弃的对话原文
+- 本地留存 agent 会话历史并按项目检索
+- 以只读仪表盘浏览 agent 记忆库
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L20: When an agent compacts its context, everything behind the boundary drops out of
-> L235: gitmemory works with any agent whose history is a **local, append-only file
-> L91: |`gitmemory recall "<query>"`|Searches the index and prints one line per turn, dated, the user's own words newest f
+> L21: the window. gitmemory copies each new byte of the transcript into a local git
+> L23: searchable. It has no LLM, makes no network calls, and its core has no
+> L87: gitmemory watch                  # tail the roots, capture what grew, commit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `a4da3b3adb54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ea0f954be084` · [字段定义](../../DATASET.md)*

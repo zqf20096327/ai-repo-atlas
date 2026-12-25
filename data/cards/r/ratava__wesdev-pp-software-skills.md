@@ -2,9 +2,9 @@
 
 ⭐ 21 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
 
-**教 AI 助手为 VideoExpress/Artistly 规划与生成提示词的技能包**
+**教 AI 助手为 VideoExpress/Artistly 规划脚本与提示词的技能集**
 
-面向 Claude、ChatGPT、Grok、Gemini、DeepSeek 的三个 Agent Skills：VideoExpress Scripting 从创意/脚本/歌曲生成逐镜头提示词包（项目问答、Core Bible、多镜头格式、连贯性、口型对白、浏览器驱动），VideoExpress Prompt 是单提示词向导，Artistly Picture Book 将故事转为插画童书并生成 Amazon KDP 文件。三个技能共享 75 个 Creative 风格表加 3 个季节附加包。以插件市场仓库分发，含 Claude 构建与平台中立 ChatGPT 构建。为独立社区项目，与 PaulPonna.com 无关联，采用 CC BY-NC 4.0 许可。
+三个 Agent Skills，用于教 AI 助手在 VideoExpress 3.5+ 与 Artistly（PaulPonna.com 出品）中规划、写脚本与生成提示词：多片段视频脚本（项目 intake、Core Bible、逐片段提示包、链式连续性）、单条提示词向导，以及用 Artistly 制作图书并生成 Amazon KDP 文件。共享 75 个 Creative 模式风格表加 3 个季节附加项；每个技能有 Claude 构建与平台中立的 ChatGPT 构建，仓库以插件市场形式提供。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三个技能：VideoExpress Scripting、VideoExpress Prompt、Artistly Picture Book（beta）
-- 75 个 Creative 模式风格表加 3 个季节附加包，均附演示片段
-- 多镜头提示词格式与跨镜头连贯性（Consistent Character、链接镜头）
-- 可用 Claude in Chrome 在浏览器中驱动 app.videoexpress.ai 执行提示词包
+- 75 个经 VideoExpress 测试的风格表（每个含演示片段）加 3 个季节附加项
+- VE 3.5 多镜头提示格式模板与逐片段提示包生成
+- 通过 Claude in Chrome 在浏览器中驱动 VideoExpress 渲染流程
+- Artistly 图书工作流输出 Amazon KDP 纸质书/精装/Kindle EPUB 文件
 
 ## 适用场景
 
-- 从歌曲或故事生成分镜头视频提示词包并在 VideoExpress 出片
-- 为单条视频提示词逐步打磨画面、对白、声音与镜头
-- 把故事脚本做成插画童书并生成 KDP 纸质书与 Kindle 电子书文件
+- 从歌曲、故事或脚本生成多片段视频的逐片段提示词
+- 为单条视频提示词做逐步向导式打磨
+- 把故事或手稿做成带插图的绘本并打包 KDP 出版文件
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Three Agent Skills that teach your AI assistant to plan, script and prompt in **VideoExpress 3.5 and later** and **A
 > L10: |**VideoExpress Scripting**|Plans, scripts and produces multi-clip videos in VideoExpress from an idea, a script or
-> L14: All three share one set of tested style sheets: **75 Creative mode styles plus 3 seasonal add-ons** (style catalogu
+> L100: In VideoExpress Scripting, `SKILL.md` is a short router: the two driving facts, the workflow, the rules that apply
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c060dd032f39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c6676181740e` · [字段定义](../../DATASET.md)*

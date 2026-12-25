@@ -2,9 +2,9 @@
 
 ⭐ 22 · Groovy · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yazgx97/MLSecOps-DevSecOps-Awesome) · 个人维护
 
-**MLSecOps 与 DevSecOps 资源与工具清单**
+**面向安全从业者的 MLSecOps/DevSecOps 资源与工具策展清单**
 
-面向 ML 安全运维与开发安全运维交叉领域的聚合清单，收录文章、论文、教程、课程、案例与开源安全工具，并按两条流水线（MLSecOps Pipeline / DevSecOps Pipeline）从预提交扫描到监控的 10-12 个阶段组织工具条目。内容定位给安全专业人员、研究者与爱好者，作为集中检索入口；仓库本身不提供可安装的软件，仅包含资源链接与工具目录。
+策展 MLSecOps 与 DevSecOps 交叉领域的文章、论文、教程、课程与开源工具的资源清单，面向集成安全于 ML 系统开发部署的专业人员与研究者。内容按 DevSecOps 与 MLSecOps 各自的 10 阶段流水线组织，覆盖预提交钩子扫描、密钥检测、依赖漏洞检查、模型序列化攻击防护、LLM 提示注入扫描（Vigil/Garak/promptfoo）到制品签名等环节；附两条流水线的图示及相关文章解析链接。仓库本身不包含代码，仅为资源索引。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 按 MLSecOps 与 DevSecOps 两条流水线分阶段组织工具清单
-- 收录论文、文章、教程、课程与案例研究等资源分类
-- 覆盖从代码扫描、秘密检测到模型安全与监控的多个阶段
+- MLSecOps 与 DevSecOps 各 10 阶段流水线的工具分类索引
+- 收录 LLM 安全扫描工具：Vigil、Garak、promptfoo
+- 文章、论文、教程、课程等多类学习资源汇总
+- 含 MITRE ATLAS 映射的 MLOps 攻击综述等论文条目
 
 ## 适用场景
 
-- 为 ML 系统构建安全流水线时查找对应阶段的工具
-- 检索 MLSecOps / DevSecOps 领域的论文与教程
-- 了解 CI/CD 与 ML 生命周期各环节的安全实践入口
+- 为 ML 流水线挑选各阶段的安全扫描工具
+- 查找 MLSecOps/DevSecOps 的入门教程与课程
+- 调研 MLOps 安全风险与最佳实践的论文
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `教程课程` `MLOps` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `dea57f92cd9b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1b4edf5684f0` · [字段定义](../../DATASET.md)*

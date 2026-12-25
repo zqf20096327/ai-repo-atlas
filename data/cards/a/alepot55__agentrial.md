@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alepot55/agentrial) · 个人维护
 
-**AI agent 统计评测框架：多次运行给出置信区间与失败归因**
+**AI agent 的统计评测框架：多次试验报告通过率与置信区间**
 
-面向 AI agent 开发者的统计评测框架（自称 'pytest for AI agents'）：将 agent 运行 N 次而非单次，用 Wilson 置信区间、Bootstrap 重采样、Fisher 精确检验等方法输出通过率区间、成本与延迟统计、步骤级失败归因（定位行为分叉的具体步骤）。提供 LangGraph/CrewAI/AutoGen 等 6 种适配器与 OTel 支持，附 CLI、CI/CD 集成（回归时退出码 1 阻断 PR）、本地 FastAPI 仪表盘与 VS Code 扩展。另有 LLM-as-Judge、MCP 配置安全扫描、生产漂移监测等功能。MIT 协议，Python 3.11+，pip 安装。
+对 AI agent 的每个测试重复运行多次，用 Wilson 区间报告通过率及 95% 置信区间，并通过 Fisher 精确检验（含 Benjamini-Hochberg 校正）定位导致通过/失败的步骤差异。提供 YAML 套件与 pytest 插件两种测试写法，内置 LangGraph、OpenAI Agents、CrewAI、AutoGen、smolagents、Pydantic AI 的适配器，支持快照基线回归检查、GitHub Actions 集成、成本/延迟统计、漂移监测与 MCP 工具安全扫描。Python 3.11+，alpha 阶段（0.2.0）。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- N 次试运行的 Wilson 置信区间与 Bootstrap 成本/延迟统计
-- 步骤级失败归因：Fisher 精确检验定位通过/失败运行的行为分叉步骤
-- 6 种框架适配器（LangGraph/CrewAI/AutoGen/Pydantic AI 等）+ OTel 自动捕获
-- CI/CD 集成与版本间回归检测（Fisher 精确检验、Mann-Whitney U）
+- 多次试验输出通过率与 95% Wilson 置信区间
+- Fisher 精确检验定位通过与失败运行的步骤差异
+- 快照基线回归检查与 GitHub Action（PR 评论表格）
+- 适配 LangGraph、OpenAI Agents、CrewAI、AutoGen、smolagents、Pydantic AI
 
 ## 适用场景
 
-- 在 CI 中对 agent 做多次运行评测并用退出码阻断回归 PR
-- 定位 agent 多步任务中导致失败的具体步骤
-- 跨版本对比通过率、成本与延迟的统计显著性差异
+- 把 agent 测试纳入 CI，在通过率下降时使构建失败
+- 量化非确定性 agent 的真实通过率区间
+- 对比不同模型在成本与通过率上的取舍
+- 扫描 MCP 工具配置中的提示注入等风险
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  The pytest for AI agents. Run your agent 100 times, get confidence intervals instead of anecdotes.
-> L42: **Step-level failure attribution.** When tests fail, agentrial compares trajectories from passing and failing runs.
-> L87: |**LangGraph**|`wrap_langgraph_agent`|Callbacks, trajectory, tokens, cost|
+> L3: agentrial runs each test of an AI agent many times and reports the pass rate with its 95 percent confidence interval
+> L93:  LangGraph, CrewAI, OpenAI Agents and other frameworks
+> L151:  In GitHub Actions
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `990b43b8ef10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9632ce3324dc` · [字段定义](../../DATASET.md)*

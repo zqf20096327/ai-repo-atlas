@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/skkut/ComfyUI-skkut-utils) · 个人维护
 
-**为 ComfyUI 用户提供一批一体化安装的实用自定义节点**
+**ComfyUI 实用节点合集：样式选择、深色模式、任务计时等**
 
-单仓库集合的 ComfyUI 自定义节点包，一次 git clone 或经 ComfyUI Manager 安装即可获得全部工具，无需构建步骤与配置文件。包含跟随系统深浅色的自动主题切换、任务执行计时器、带 prompt/工作流元数据的压缩 WebP 导出（拖回图片可还原工作流）、分辨率计算器（20 种宽高比预设+兆像素目标）、可选图像输入的缩放节点、可随工作流 JSON 保存文本的预览节点，以及内置 2000+ 风格库的可视化风格选择器。兼容浏览器版与桌面版 ComfyUI。
+将多个小型 ComfyUI 自定义节点收进单仓库，一次安装全部可用。包含自动深色模式（跟随 OS 主题）、任务执行计时浮窗、带工作流元数据的压缩 WebP 保存、多来源图片加载、分辨率/长宽比计算器、可空输入的缩放节点、随工作流持久化的文本预览，以及覆盖 2000+ 风格库的可视化风格选择器。支持浏览器版与 ComfyUI Desktop（Windows/macOS/Linux），MIT 许可，无需构建步骤。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 一次安装获得全部节点，无构建步骤，零配置启动
-- Save Compressed Weppy 将 prompt 与工作流嵌入 WebP 元数据，可拖图还原
-- 风格选择器内置 2000+ 风格，支持多选合并或按风格批量出图
-- 分辨率计算器提供 20 种宽高比预设与可自定义兆像素目标
+- 2000+ 风格的可视化 Style Selector，支持多选、批量与自定义风格
+- 保存压缩 WebP 并嵌入 prompt/workflow 元数据，拖回图片可恢复工作流
+- Auto Dark Mode 自动跟随操作系统明暗主题
+- 提供 20 组长宽比预设与兆像素目标的分辨率计算节点
 
 ## 适用场景
 
-- 让 ComfyUI 界面自动跟随系统深浅色主题
-- 导出的图片保存完整工作流元数据以便日后还原
-- 按预设宽高比与兆像素精确生成分辨率参数
-- 从风格库挑选并组合风格快速构建正负提示词
+- 为 ComfyUI 工作流快速挑选并组合提示词风格
+- 保存生成图片时同时保留可恢复的工作流信息
+- 让 ComfyUI 界面主题随系统自动切换
+- 按目标兆像素精确设定 Empty Latent Image 尺寸
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`提示工程` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **ComfyUI-skkut-utils** is a single-repo collection of small, practical utilities for ComfyUI. Instead of maintainin
-> L20: - **Install once, get everything** — one `git clone` or install from the Comfy Registry, restart, done. No build st
-> L24: Compatible with ComfyUI in the browser and the ComfyUI Desktop app, on Windows, macOS and Linux. MIT-licensed.
+> L25: Compatible with ComfyUI in the browser and the ComfyUI Desktop app, on Windows, macOS and Linux. MIT-licensed.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a64f7f207aec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `0be151607b64` · [字段定义](../../DATASET.md)*

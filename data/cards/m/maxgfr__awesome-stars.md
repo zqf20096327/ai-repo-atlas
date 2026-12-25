@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/maxgfr/awesome-stars) · [官网](https://awesome-stars.maxgfr.fr/) · 个人维护
 
-**AI 分类并每日重建的个人 GitHub 星标精选清单（4,621 仓库）**
+**个人 GitHub 星标清单：按 AI 等主题自动分类并可搜索**
 
-由 starsmith 通过 GitHub Action 每日自动重建的个人星标清单，共收录 4,621 个仓库、79 种语言，按 AI 与机器学习、音视频处理、后端框架、数据库等主题分类展示，每个类别列出名称、描述、作者与星数，并提供全量搜索入口与 llms.txt 文件。内容为清单本身，附最近星标日期流与语言/年度统计图表。使用者可通过一条 GitHub Action 配置为自己的星标生成同样的清单。
+作者个人 GitHub 星标的自动重建清单，收录 4,627 个仓库、79 种语言，每日由 starsmith 通过 GitHub Action 自动排序重建；支持全量搜索并提供 llms.txt。内容按 AI and Machine Learning、音视频处理、后端框架、云与 Kubernetes、区块链、数据库等类别组织，每类给出 Top 条目及全量链接，另含星标趋势统计图表。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 4,621 个仓库按主题分类，含 217 个 AI/ML 类条目
-- 由 starsmith 通过 GitHub Action 每日自动重建
-- 提供全量搜索与 llms.txt 输出
-- 含语言分布与年度星标统计图表
+- 每日由 starsmith 通过 GitHub Action 自动重建
+- 4,627 个仓库按主题分类，提供全量搜索与 llms.txt
+- 含 214 个 AI/ML 类仓库等分类子清单
+- 提供语言分布与历年星标数量统计
 
 ## 适用场景
 
-- 按主题浏览与检索自己星标过的高星开源仓库
-- 为 GitHub 星标生成同样自动分类的精选清单
-- 查找各领域常用的开源工具与学习资源
+- 发现和检索各领域热门开源仓库
+- 了解 AI/ML、后端、数据库等类目的代表性项目
+- 为自己的 GitHub 星标建立同样的自动清单
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: > My GitHub stars, sorted and rebuilt every day by starsmith. Want the same for your stars? It takes one GitHub Acti
-> L7: **🔎 Search all 4,621 stars** · llms.txt
-> L44: **4621** repositories · **79** languages · **56** archived · starred since 2017-02-02
+> L62: ## AI and Machine Learning
+> L44: **4627** repositories · **79** languages · **59** archived · starred since 2017-02-02
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c93b20d4f0d8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `617703dfd78a` · [字段定义](../../DATASET.md)*

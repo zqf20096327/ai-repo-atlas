@@ -1,10 +1,10 @@
 # stufently/gpt-web-gateway
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/stufently/gpt-web-gateway) · [官网](https://stufently.github.io/gpt-web-gateway/) · 个人维护
 
-**将 ChatGPT 网页会话封装为 OpenAI 兼容 API 的自托管网关**
+**把 ChatGPT 网页会话封装成 OpenAI 兼容 API 的自托管网关**
 
-以 patchright 驱动的真实 Chrome 浏览器操作 ChatGPT.com 网页界面，并将其暴露为 OpenAI 兼容 REST 端点：chat completions（含 instant/standard/extended/pro 思考模式）、图像生成与编辑、SSE 流式输出、conversation_id 多轮会话。运行机制包括请求队列、类型化错误、Prometheus 指标、存活检测与浏览器自愈重置、层级配额自动降级。限制：自动化 ChatGPT UI 违反 OpenAI 使用条款可能导致账号封禁；需 Plus/Pro 订阅账号；部署必须设置 API_KEY 否则浏览器可被远程操控。Docker 与 docker-compose 部署，Node.js 实现。
+用 patchright（Playwright 的补丁分支）驱动真实 Chrome 浏览器操作 ChatGPT.com 网页，对外暴露 OpenAI 兼容的 REST 端点：chat completions、Responses 风格端点、图像生成与编辑、SSE 流式输出、多轮 conversation_id。提供 Docker 部署、远程登录 UI（支持 SSO/2FA）、Prometheus 指标、存活探针与自我修复。README 明确声明自动化 ChatGPT 网页违反 OpenAI 服务条款、可能导致账号封禁，需专用 Plus/Pro 账号；端点依赖非官方内部接口，随 ChatGPT 更新可能漂移。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- patchright + 真实 Chrome 驱动 ChatGPT 网页会话，暴露 OpenAI 兼容端点
-- 图像生成与编辑（multipart 上传、参考图、批量至 10、宽高比）
-- 思考模式 applied 回显块与 Pro→Extra High 配额自动降级
-- Prometheus 指标、存活端点、卡死检测与浏览器自愈重置
+- 以真实浏览器驱动 ChatGPT 网页，暴露 /v1/chat/completions、/v1/responses、图像生成/编辑端点
+- thinking_mode 分级（instant/standard/extended/extra_high/pro）与 applied 回显、配额降级机制
+- 远程登录 UI 流式截图，支持 SSO/2FA 完成无头服务器登录
+- Prometheus 指标、请求队列 Retry-After、stuck 检测与浏览器自愈
 
 ## 适用场景
 
-- 为已有 OpenAI SDK 的客户端接入 ChatGPT 订阅账号的能力
-- 自托管环境中以 REST 方式调用 ChatGPT 的文本与图像功能
-- 需要多轮会话与流式输出的应用集成
+- 给已有 OpenAI SDK 的应用接入 ChatGPT 网页订阅会话
+- 自托管环境生成与编辑图像并批量控制数量、比例、质量参数
+- 需要 SSE 流式与多轮会话延续的客户端对接
 
 ## 场景标签
 
-`模型网关` `图像生成` · 领域:Agent 开发
+`模型网关` `浏览器自动化` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: OpenAI-compatible API gateway backed by the **ChatGPT.com web UI**. A headless
-> L93: |POST|`/v1/chat/completions`|Chat Completions-compatible text chat; `thinking_mode`: `instant` / `standard` / `exte
+> L5: it as familiar REST endpoints: chat completions (with thinking modes), image
+> L27: - **Operational hardening** — request queue with `Retry-After`, typed errors
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b2d17ffb4659` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4482074714bc` · [字段定义](../../DATASET.md)*

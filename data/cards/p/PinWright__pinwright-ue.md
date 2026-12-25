@@ -2,9 +2,9 @@
 
 ⭐ 21 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PinWright/pinwright-ue) · [官网](https://pinwright.com) · 组织维护
 
-**MCP 服务器让 AI 助手操作 Unreal Editor**
+**让 AI 编码助手通过 MCP 直接操作 Unreal 编辑器的插件**
 
-作为 Unreal Editor 插件运行本地 MCP 服务器的工具，把 Claude Code、Cursor、Gemini CLI 等既有 AI 编码助手接入编辑器。提供 68 个命名空间、约 1319 项编辑器操作，覆盖项目检查与导出、Blueprint/UMG 创作、关卡生成、材质与 Niagara 编辑、Play-In-Editor 会话录制与查询等。按 README 描述支持 Windows 与 Linux，需 C++ 编译器完成插件构建；MIT 许可，通过克隆 release 标签到项目 Plugins 目录安装。
+运行在 Unreal 编辑器内的插件，本地开启 MCP loopback 服务，把 Claude Code、Codex、Cursor 等已有 AI 编码助手接入编辑器，读取项目后执行蓝图/UMG/材质/Niagara 的创建与修改、关卡生成、资产检索转储、Play-In-Editor 复现与修复 bug、编译重建等。共 69 个命名空间、1,327 条操作，插件自身不要求订阅或 API key，借助用户已有的 AI 订阅工作。安装需克隆 release 到 Plugins 目录并经 C++ 编译器编译模块，仅支持 Windows/Linux。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 以编辑器插件形式运行本地 MCP 服务器，接入既有 AI 编码助手
-- 68 个命名空间、约 1319 项操作，含 6093 项自动化测试
-- 支持关卡生成、网格/骨架/动画文本配方生成与 PIE 会话录制查询
-- Setup 界面一键写入各助手的 MCP 配置
+- 编辑器内本地 MCP server，一键写入各 agent 的项目级 MCP 配置
+- 69 个命名空间、1,327 条编辑器操作，附带 6,104 项自动化测试
+- 文本配方生成网格、骨骼、动画与关卡（地形/植被/天空/精确摆放）
+- Play-In-Editor 会话录制与查询，支持 agent 复现并验证 bug 修复
 
 ## 适用场景
 
-- 用自然语言在 Unreal Editor 中生成关卡与 UMG 界面
-- 让 agent 复现并修复编辑器内 bug
-- 批量检查与导出项目资产供 agent 阅读
+- 用自然语言让 agent 从 mockup 搭建 UMG 界面或生成整个关卡
+- 让 agent 检索全项目蓝图、批量修改变量引用并编译
+- 通过 agent 自动复现 bug、修改蓝图或 C++ 并重跑验证
 
 ## 场景标签
 
- · 领域:游戏开发工具
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **Describe what you want in plain language and your AI coding assistant does it in the Unreal Editor:** builds Bluep
+> L47: An editor-only Unreal Engine plugin that speaks MCP (Model Context Protocol) on a loopback port. The assistant read
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d63bcb9fdade` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `deec091f0bc7` · [字段定义](../../DATASET.md)*

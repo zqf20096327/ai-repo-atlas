@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hieudvu/beomap-lab) · [官网](https://www.youtube.com/@beomaplab) · 个人维护
 
-**为 Claude 用户提供 AI 动画短视频制作技能与实验笔记**
+**AI 视频/动画实验的 Claude Code 技能与脚本集**
 
-个人频道 beomap lab 的技能、脚本与笔记仓库，记录用 AI 制作动画与视频的实验方法。包含两个技能：`zelva-animated` 按 Zelva Studio 镜头语法生成竖版真事/冷知识短视频（9:16、60–100 秒、旁白与逐词字幕）的故事板与提示词；`h3-colab` 提供一条命令在 Google Colab GPU 上于 ComfyUI 中运行开源权重模型 MiniMax-H3 并在结束后释放虚拟机。技能通过 git clone 复制到 ~/.claude/skills 安装，也可被 Codex、Gemini 等其他 agent 直接读取 SKILL.md。
+来自 beomap 频道的一组 Claude Code 技能（SKILL.md）、脚本与实验记录，围绕 AI 动画与视频制作流程：竖屏短片的分镜与提示词写作、在 Google Colab GPU 上通过 ComfyUI 运行开源权重模型 MiniMax-H3 并自动启停虚拟机、把 Blender 预演相机导出给多个 AI 视频模型跟随。通过 git clone 复制到 ~/.claude/skills 安装，也可被 Codex、Gemini 等其他 agent 直接读取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- `zelva-animated`：生成竖版短视频的故事板、提示词与逐帧测量方法
-- `h3-colab`：一键在 Colab GPU 上运行 ComfyUI + MiniMax-H3 并自动停机
-- SKILL.md 格式，可被 Codex、Antigravity、Gemini 等其他 agent 直接读取
-- 附 Zelva Studio 镜头语法研究笔记（镜头规则与提示词顺序）
+- zelva-animated 技能生成 9:16 竖屏叙事短片的分镜与逐词字幕提示词
+- h3-colab 一条命令分配 Colab GPU、安装模型、运行剪辑并停止虚拟机
+- blender-camera-to-ai-video 提供 Blender 预演相机脚本与逐秒提示词，对接多个 AI 视频模型
+- SKILL.md 格式可被 Codex、Antigravity、Gemini 等其他 agent 直接读取
 
 ## 适用场景
 
-- 用 AI 制作竖版 60–100 秒的动画真事短视频
-- 在 Google Colab 上免本地 GPU 运行 MiniMax-H3 生成视频片段
-- 为其他 agent 框架复用这两份 SKILL.md 技能说明
+- 用 Claude Code 工作流制作动画风格竖屏短片
+- 在 Colab GPU 上低成本运行 MiniMax-H3 生成视频
+- 让 AI 视频模型遵循 Blender 中规划的相机运动
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Skills, scripts and notes from the beomap lab channel: one software engineer
 > L7: ## Skills
-> L11: |`zelva-animated`|Writes, storyboards and prompts an animated true-story / strange-fact vertical Short (9:16, 60–10
+> L29: Other agents (Codex, Antigravity, Gemini) can read `SKILL.md` directly as instructions.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 mid · 依据 README sha `88d24c6dc256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b7578f0a77f9` · [字段定义](../../DATASET.md)*

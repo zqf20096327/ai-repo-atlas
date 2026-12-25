@@ -2,9 +2,9 @@
 
 ⭐ 20 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/computablefacts/cywise) · [官网](https://cywise.io) · 组织维护
 
-**面向中小企业/团队的自托管开源网络安全平台（漏洞扫描、加固、AI 助手）**
+**面向中小企业与 TPE/PME 的自托管网络安全扫描与监控平台**
 
-Cywise 的自托管开源版本，为中小企业提供漏洞扫描（5 万+漏洞库）、Linux/Windows 服务器加固与实时可疑活动检测（基于 OSSEC 规则与 Osquery 事件采集）、系统指标采集，以及可接入内部文档库的 SSO。AI 部分包括 CyberBuddy 自然语言编排助手（规划工具调用、RAG 知识库、JSON-RPC 控制 Cywise 功能与第三方系统）与 SOC Operator 事件分析 agent（输出 NORMAL/SUSPECT/ABNORMAL 判定与置信度）。自托管版的 AI 功能需自备 DeepInfra API key；数据泄露监测与蜜罐功能仅限 SaaS 版。安装方式为 Linux + Docker + git clone 仓库运行。
+Cywise 提供自托管与 SaaS 两种形态的网络安全平台：持续扫描基础设施检测 5 万余种漏洞并给出修复建议、基于 OSSEC 规则的 Linux/Windows 加固审计、通过 Osquery 采集安全事件、CPU/存储等指标监控，以及 SSO 接入（OAuth 2.0/SAML/OpenID Connect）。AI 部分：CyberBuddy 通过 Telegram/WhatsApp 以自然语言操作平台并结合 RAG 知识库回答问题，SOC Operator 自主分析安全事件并输出 NORMAL/SUSPECT/ANORMAL 判定。自托管部署需 Docker、git 与 Linux 主机，AI 功能需自备 DeepInfra API key；数据泄露监控为 SaaS 独有。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Cywise 的自托管开源版本，为中小企业提供漏洞扫描（5 万+漏�
 
 ## 能力要点
 
-- 漏洞扫描：持续监测 5 万+ 漏洞并给出分级修复建议与修复确认
-- CyberBuddy 自然语言编排：RAG 知识库 + JSON-RPC 调用平台与第三方（Jira、AWS 等）功能
-- SOC Operator 自主分析安全事件，输出判定/置信度/处置建议
-- 服务器加固与可疑行为检测基于 OSSEC 规则和 Osquery 采集
+- 持续漏洞扫描：检测 50,000+ 漏洞，按严重性分级并给出修复动作
+- 基于 OSSEC 规则的主机加固审计与 Osquery 安全事件采集
+- CyberBuddy：自然语言通过 Telegram/WhatsApp 操作平台，RAG 检索内部文档
+- SOC Operator 自主分析事件，输出判定、置信度与修复建议
 
 ## 适用场景
 
-- 扫描并修复暴露在互联网上的网站与基础设施漏洞
-- 加固内网 Linux/Windows 服务器并实时检测异常行为
-- 通过 Telegram/WhatsApp 用自然语言操作安全平台
-- 让 AI 按内部规程自主分析安全事件并给出处置建议
+- 扫描互联网暴露的网站与内网服务器并跟进漏洞修复
+- 对 Linux/Windows 服务器执行安全基线加固审计
+- 让 AI 通过聊天工具回答安全操作问题并执行监控指令
+- 用 AI 自动分级安全事件并获取初步处置建议
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L152: CyberBuddy est au coeur de l'expérience Cywise. Il agit comme un orchestrateur intelligent capable de comprendre v
-> L191: L'Opérateur SOC est un agent spécialisé dans l'analyse d'événements de sécurité. Il agit comme un analyste de nive
-> L121: > Pour activer cette fonctionnalité dans la version auto-hébergée, vous devrez fournir votre propre clé d'API Deep
+> L106: **Votre expert en cybersécurité, disponible 24/7.** Avec Cywise, posez toutes vos questions sur la cybersécurité o
+> L181: L'Opérateur SOC est un agent spécialisé dans l'analyse d'événements de sécurité. Il agit comme un analyste de nive
+> L48: :white_check_mark: auto-hébergé :white_check_mark: SaaS
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `305070b05303` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5aa4fadafdbe` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/govinargo-labs/cheesedb) · [官网](https://cheesedb.dev) · 组织维护
 
-**面向 AI agent 记忆的可溯源数据库引擎，支持按来源级联遗忘**
+**为 AI agent 记忆设计的可溯源、可撤销嵌入式数据库**
 
-用 Go 标准库编写的嵌入式数据库引擎，为 AI agent 记忆设计：每条记忆必须记录来源，删除来源时可沿依赖链递归清除其派生的全部记忆（Fair/Strict 两种模式），并提供磁盘级擦除与哈希链防篡改历史。可作为 Go 库嵌入、通过 cheesedb 命令行、MCP 服务器（供 Claude Code/Cursor 等使用）、HTTP 服务器或 Python 客户端使用；语义检索需自配 OpenAI 兼容嵌入模型，无模型时其余功能照常。当前为 preview 状态，未经独立安全审查，API 与磁盘格式在 v1.0 前可能变更。
+Go 编写的嵌入式数据库引擎，面向 AI agent 记忆场景：每条记忆必须记录来源，一次 recall 调用可沿依赖链删除某来源衍生的全部结论，并从磁盘物理擦除文本与向量；记录经哈希链防篡改，agent 间按 token 隔离。可选配 embedding 模型实现语义搜索与自然语言提问。提供 Go 库、cheesedb 命令行、MCP 服务器、HTTP 服务器（Docker/Helm）与 Python 客户端。当前为 preview 状态，未经独立安全审计，API 与磁盘格式在 v1.0 前可能变动。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按来源递归遗忘：一次调用清除该来源及其派生的深层记忆链
-- 磁盘级擦除并可 cheesedb find 逐字节验证
-- 记录哈希链防篡改，打开时自动校验
-- agent 间通过 token 隔离，防止被注入的工具越权访问
+- 一次 recall 沿记忆依赖链撤销到最后一层结论，毫秒级完成
+- Erase 从磁盘字节层面擦除文本与搜索向量，附 find 命令验证
+- 记录经哈希链串联，打开时自动校验篡改
+- 每个 agent 通过独立 token 隔离，防提示注入横向访问
 
 ## 适用场景
 
-- 为 agent 记忆系统提供可追溯、可撤销的存储层
-- 来源被证实错误时连带清除 agent 基于它形成的结论
-- 需要满足用户数据删除请求并证明已物理擦除
-- 多 agent 场景下隔离各 agent 的私有记忆
+- agent 从网页学到错误信息后，一键撤销该来源及其衍生结论
+- 用户要求删除数据时，证明记忆已被物理擦除
+- 多 agent 共享存储时保证相互隔离
+- 为 agent 记忆提供可审计的来源追溯（Trace）
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L6:  A database engine purpose-built for AI memory.
 > L36: Written in Go with the standard library only. Use it as an embedded Go library, from the `cheesedb` command, from C
-> L55: - **Every memory records its sources.** A memory is stored with the sources (or other memories) it was learned from
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `126202e540c9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `41821ee12d7c` · [字段定义](../../DATASET.md)*

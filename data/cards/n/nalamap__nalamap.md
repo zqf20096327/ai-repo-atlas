@@ -1,10 +1,10 @@
 # nalamap/nalamap
 
-⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 个人维护
 
-**用自然语言创建网络地图并分析地理空间数据的开源平台**
+**用自然语言创建 Web 地图并分析地理空间数据的开源平台**
 
-NaLaMap 是开源 Web GIS 平台：前端 Next.js/Leaflet，后端 Python FastAPI，基于 LangChain/LangGraph 构建 AI agent，支持上传矢量数据、OSM/GeoNames 地理编码、自然语言驱动的自动地理处理（缓冲区、质心、相交等）、AI 辅助地图样式，并可为无地理数据专业知识的用户创建可分享的 GIS-AI 应用。支持 8 家 LLM 提供商（单次仅可激活一家），嵌入支持离线 hashing（默认）、OpenAI 或 Azure。需 PostgreSQL/PostGIS 数据库，可用 Docker 部署。项目处于活跃开发阶段，首个稳定版尚未发布（v1.0.0 未 tag）。
+NaLaMap 是一个开源 Web 平台，用户通过自然语言与 AI agent 交互来完成地理空间任务：上传并展示矢量数据、基于 OSM/GeoNames 的地名编码、从开放数据门户或自有数据库检索并集成数据、以自然语言执行地理处理（缓冲区、质心、交集等）、AI 辅助地图与图层样式设置。后端为 Python FastAPI + LangChain/LangGraph，前端为 Next.js + Leaflet，需 PostgreSQL/PostGIS 数据库。每次消息限制 25 次 agent 模型调用，实验性支持 MCP 扩展 agent 工具。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NaLaMap 是开源 Web GIS 平台：前端 Next.js/Leaflet，后端 Python FastAP
 
 ## 能力要点
 
-- 自然语言驱动的自动地理处理（buffer/centroids/intersections）
-- 多提供商 LLM 支持：OpenAI/Azure/Google/Mistral/DeepSeek/Anthropic/Moonshot/xAI（单次一家）
-- 可选嵌入增强的 OSM 语义地理编码（默认离线 hashing）
+- 多 LLM 提供商接入：OpenAI、Azure OpenAI、Google Gemini、Mistral、DeepSeek、Anthropic、Moonshot、xAI
+- 自然语言驱动的自动地理处理（buffer、centroids、intersections）
 - 实验性 MCP 集成扩展 AI agent 外部工具
-- 为无地理数据专业知识的用户创建并分享 GIS-AI 应用
+- 可为无地理数据专长的用户创建并分享 GIS-AI 应用
 
 ## 适用场景
 
-- 通过对话式 AI 查询和分析地理空间数据
-- 从开放数据门户或自有数据库查找并整合数据
-- 为不懂 GIS 的业务用户搭建定制的地图分析应用
-- 用自然语言执行缓冲区、质心等地理处理操作
+- 上传矢量数据后用自然语言让 AI 生成地图与图层样式
+- 通过对话从开放数据门户查找并集成地理数据
+- 用自然语言执行缓冲区、交集等地理处理操作
+- 为没有地理数据背景的同事搭建定制化地图应用
 
 ## 场景标签
 
-`数据分析` `语义搜索` · 领域:效率与自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: NaLaMap is an open-source platform that helps users find and analyze geospatial data in a natural way. It combines m
+> L10: * Chat with AI-agent to retrieve information on data content and quality.
 > L15: * Automated Geoprocessing using natural language (e.g buffer, centroids, intersections).
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 mid · 依据 README sha `008fd9ac6ad9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `becb4012fb6b` · [字段定义](../../DATASET.md)*

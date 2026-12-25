@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-10-30 · [GitHub](https://github.com/cyberdeliaAI/comfyui-cyberdelia-z-engineer) · 组织维护
 
-**ComfyUI 的 LLM 提示词工程节点：自动生成/改写图像提示词**
+**ComfyUI 节点：用 LLM 为图像工作流生成提示词**
 
-Cyberdelia AI Lab 开发的 ComfyUI 自定义节点包，通过 LM Studio、Ollama 等 OpenAI 兼容服务端用 LLM 生成图像提示词。提供 Text、Conditioning（直接 CLIP 编码）、Chain（多系统提示链）、Danbooru Prompt（自然语言转验证过的 booru 标签，含 14 万标签本地词表）与 Wildcard Prompts（模板随机/顺序填充，用于 LoRA 测试）等节点；支持图像转提示词的视觉输入、LM Studio 模型自动发现、Bearer 鉴权与重试。需在 ComfyUI 环境内运行。
+为 ComfyUI 提供提示词工程节点集：将文本或可选图像加指令发送到 LM Studio、Ollama 或其他 OpenAI 兼容端点，输出可复用提示词字符串、填充后的模板、经校验的 Danbooru 标签或 CLIP 编码的 conditioning。含文本、conditioning、链式、Danbooru、通配符五类节点，支持通配符关闭直通、顺序提示、keep terms 与输出清洗。需较新 ComfyUI 版本与运行中的 OpenAI 兼容端点；Danbooru 词表为静态快照且含 NSFW 标签。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Cyberdelia AI Lab 开发的 ComfyUI 自定义节点包，通过 LM Studio、Olla
 
 ## 能力要点
 
-- LLM 生成文本/视觉提示词，兼容任意 OpenAI 兼容服务端
-- Danbooru 节点含 14 万标签本地词表并验证排序
-- Wildcard 模板支持随机选择、顺序执行与每提示完整工作流
-- 输出清洗、错误处理与瞬时失败重试
+- 五类提示节点共享同一生成管线，支持 passthrough 绕过 LLM
+- Danbooru 节点配 14 万标签本地词表，做别名与子短语校验
+- 通配符模板支持可编辑标签、随机/顺序抽取与 prompt_seed 控制
+- 图像转提示需视觉模型，支持 LM Studio 已加载模型自动发现
 
 ## 适用场景
 
-- 在 ComfyUI 工作流中用 LLM 自动改写或扩展图像提示词
-- 为 booru 标签训练的动漫模型生成规范 Danbooru 标签
-- LoRA 测试时批量生成随机/顺序提示词
+- 为 Krea2、Flux 等工作流批量生成图像提示词
+- LoRA 测试时用通配符模板批量出提示
+- 将自然语言场景描述转成动画模型可用的 Danbooru 标签
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Cyberdelia AI Lab 开发的 ComfyUI 自定义节点包，通过 LM Studio、Olla
 
 ## 证据(README 行号)
 
-> L8: Model-independent text, vision, wildcard, and Danbooru prompt engineering for ComfyUI. Generate a reusable prompt st
 > L18: Cyberdelia Prompt Engineer sends text, or an optional image plus instructions, to LM Studio, Ollama, or another Ope
+> L103: Via ComfyUI Manager, search for **Cyberdelia** and install the node.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `ebddacc0adea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `879021245406` · [字段定义](../../DATASET.md)*

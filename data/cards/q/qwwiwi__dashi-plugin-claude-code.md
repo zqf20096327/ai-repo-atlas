@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/qwwiwi/dashi-plugin-claude-code) · 个人维护
 
-**把正在运行的 Claude Code 会话接入 Telegram 的通道插件**
+**把 Claude Code 会话接入 Telegram 的插件，手机远程操控**
 
-一个 Claude Code 通道插件（Bun + TypeScript，grammY 处理 Telegram）：让机器人监听一个或多个聊天，把消息推入同一个常驻 Claude Code 会话并由其回复，用量计入 Max 订阅而非按消息单独 SDK 计费；支持多聊天路由到按聊天划分的 tmux 会话、媒体转发、语音转写、终端面板镜像，回包经密文脱敏、HTML 校验、分段与限速。需先安装 claude CLI、Bun、tmux 与 Git，通过安装脚本部署 systemd/LaunchAgent 服务。
+该插件将一个持续运行的 Claude Code 终端会话连接到 Telegram bot：用户从手机发消息、照片或语音，会话在同一聊天中执行并回复。保持单一交互会话而非每条消息新建 claude -p 进程，会话记住历史；提供实时进度消息、终端镜像、置顶状态卡、权限按钮、/stop /compact 等命令与多群聊支持。语音需外接识别服务（Loore/Groq key）。运行依赖 Claude Code v2.1.80+、Bun 1.3.9+ 与 tmux，仅支持 Linux/macOS，安装器默认 bypassPermissions，需用非 root 账户。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `None` |  |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单常驻会话桥接 Telegram，替代逐消息的 claude -p 网关模式
-- 多聊天模式下按聊天路由到独立 tmux 会话，persona 覆盖注入
-- 三类进度面板：状态气泡、活动滚动消息、任务里程碑镜像
-- allowlist 门控、防伪造回复校验、密文脱敏与令牌桶限速
+- 单一持续会话接入 Telegram，免每条消息新建进程
+- 实时进度消息与 tmux 终端镜像
+- 权限按钮、会话对话框、按键面板等远程操控
+- 语音消息转文本（Loore 或 Groq key）
 
 ## 适用场景
 
-- 在 Telegram 里远程操作主机上的 Claude Code 会话
-- 一个机器人同时服务个人 DM、工作群与沙箱聊天
-- 迁移旧的 claude -p 网关部署并做只读诊断
+- 离开电脑时用手机继续指挥 Claude Code 干活
+- 在 Telegram 里远程查看终端输出与任务进度
+- 一个 bot 服务多个聊天，各自独立会话与规则
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L67: **A Telegram → Claude Code channel plugin.** It turns an ordinary, live Claude Code session into a Telegram agent: 
-> L93: It is a Claude Code **channel plugin** (Bun + TypeScript, grammY for Telegram, Zod for validation). The message flo
-> L148: `MultichatRouter` (`src/router/multichat-router.ts`, default **OFF**) routes incoming messages across several **pe
+> L16: **This plugin connects a running Claude Code session to a Telegram bot.** Claude Code is Anthropic's AI agent that 
+> L112: **What it does not do.** It is a connection, not an agent framework: it does not split work between agents and doe
+> L108: **A session instead of one-off runs.** A common way to connect Claude to Telegram is to start a separate `claude -
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `a436b4e5fbea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3bac9556a1df` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Doxahq/doxa) · [官网](https://doxa.so) · 组织维护
 
-**面向 AI agent 的文档平台：从代码生成并持续同步文档**
+**面向 AI agent 的文档平台：Doxabot 从代码生成并同步文档**
 
-Doxa 是一个文档托管与生成平台：Doxabot 从代码仓库生成文档初稿，并在每次 merge 后读取 diff 更新受影响页面；外部 agent（Claude Code、Cursor、Codex、VS Code）通过 MCP 服务器以 OAuth 方式读写、分支、预览和发布文档，发布前需人工批准。文档为纯 MDX 文件可随时导出。提供 doxa.so 云服务和从本仓库自托管两种运行方式，许可证为 Apache 2.0。
+文档托管平台：Doxabot 从代码仓库生成文档，每次合并后读取 diff 重写受影响页面，保持文档与代码同步。AI agent 通过 MCP 服务器（Streamable HTTP + OAuth）读取、编辑、分支、预览和发布文档，agent 在 agent-* 分支上工作，发布需人工批准。文档以纯 MDX 文件存储，可随时导出。提供 doxa.so 云服务和从本仓库自托管两种运行方式，Apache 2.0 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Doxa 是一个文档托管与生成平台：Doxabot 从代码仓库生成文档�
 
 ## 能力要点
 
-- Doxabot 从代码仓库生成文档并按 merge diff 增量更新
-- MCP 服务器（mcp.doxa.so）支持 agent 读取、编辑、分支、预览与发布
-- agent 在分支上工作，发布/恢复/删除需人工批准
-- 文档为纯 MDX，可随时导出；支持云服务或 Apache 2.0 自托管
+- Doxabot 从代码仓库生成首版文档，合并后按 diff 增量重写
+- agent 经 MCP 获得读、写、分支、预览、发布权限，发布需人工批准
+- agent 自助注册流程：无需在聊天中粘贴 token，用户确认 6 位码即可
+- 文档为纯 MDX 文件，可随时导出；支持云服务或自托管
 
 ## 适用场景
 
-- 为代码仓库自动生成并维护文档站点
-- 让 Claude Code/Cursor 等 agent 通过 MCP 协作编辑文档
-- 自托管一套完整文档平台并保留内容所有权
+- 为代码仓库自动生成并持续同步文档站点
+- 让 Claude Code/Cursor 等 agent 直接编辑文档并走分支审批流程
+- 自托管一套完整的文档平台
 
 ## 场景标签
 
- · 领域:开发者工具/文档
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5:  The agent-native documentation platform.
-> L22: - **What it is:** a documentation platform that writes, hosts and updates the docs for a code repository.
 > L23: - **What is new:** agents are first-class users. Doxabot writes the docs. Your own agent (Claude Code, Cursor, Code
+> L37: Most docs platforms started as editors for people and added AI later: a writing assistant, a chat box, an MCP serve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `73cb70796df7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `fd1de9047647` · [字段定义](../../DATASET.md)*

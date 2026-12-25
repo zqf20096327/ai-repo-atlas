@@ -2,9 +2,9 @@
 
 ⭐ 24 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Octen-Team/octen-mcp) · [官网](https://docs.octen.ai/integrations/octen-mcp-server) · 组织维护
 
-**给 MCP 客户端提供实时网页搜索与内容提取的服务器**
+**给 Claude/Cursor 等 MCP 客户端接入实时网页搜索与抽取的服务**
 
-面向 Claude Code、Cursor 等任意 MCP 客户端的 MCP server，提供十一个搜索/读取工具（search、premier_search、news_search、broad_search、extract、image/video/place/business/design 搜索）与十个监控管理工具。支持托管端点与本地 npx 两种连接方式，凭 API key 或 OAuth 登录，可用查询参数裁剪加载的工具集与输出格式。按调用计费，另有包月 Search Plan，新账户附赠初始额度。
+为 Octen 搜索 API 提供的 MCP server，可接入 Claude Code、Cursor、VS Code、Windsurf 等任意 MCP 客户端。提供 search、premier_search、news_search、broad_search、extract、image_search、video_search 等 11 个搜索/读取工具和 10 个监控管理工具；extract 除正文外返回 category、page_structure、highlights 字段，供 agent 在读取全文前过滤页面。支持托管端点（OAuth 或 API key）与本地 npx 运行两种方式，按调用计费并有月度订阅计划。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 11 个搜索/读取工具：网页、新闻、图片、视频、地点、企业/人物、多角度拆解搜索
-- extract 返回 category/page_structure/highlights，供 agent 过滤无关页面
-- 托管端点与本地 npx 两种连接方式，支持 OAuth 登录
-- ?tools/?toolsets 参数可裁剪加载的工具以节省上下文
+- 11 个搜索/读取工具 + 10 个监控工具，经 MCP 协议暴露
+- extract 返回 category/page_structure/highlights，减少无效页面消耗 token
+- 支持托管端点 OAuth 登录与本地 npx 两种接入方式
+- ?tools/?toolsets/?read_only 参数可限制加载的工具集以节省上下文
 
 ## 适用场景
 
-- 让 Claude Code 或 Cursor 中的 agent 实时检索网页并提取内容
-- 按域名、语言、时间过滤的联网搜索与研究
-- 监控网页或主题变化并按计划运行任务
+- 让 Claude Code/Cursor 里的 agent 搜索实时网页并抽取干净内容
+- 对特定页面或主题设置监控并按变更计费运行
+- 为多来源研究流程组合搜索、新闻与图片/视频检索工具
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L7: octen-mcp MCP server
 > L9: MCP server for **Octen**. Plug it into Claude, Cursor, VS Code, Windsurf, or any MCP client to give your agent live 
 > L85: |**Hosted (recommended)**|`https://mcp.octen.ai/mcp`|Nothing to install or update. Works with any client that speak
-> L86: |**Local**|`npx -y octen-mcp`|Clients without remote support, air-gapped setups, or when you want the process on yo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `703d043e8173` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `42a1eb648c54` · [字段定义](../../DATASET.md)*

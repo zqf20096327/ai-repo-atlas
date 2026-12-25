@@ -2,15 +2,15 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/RoboBuilder) · [官网](https://ghadinehme.com/robobuilder.github.io/) · 组织维护
 
-**让编码 agent 联合设计机器人硬件与程序的基准**
+**科研机器人软硬件协同设计基准：编码 agent 设计机器人并经真机验证**
 
-MIT 出品的机器人共设计基准：编码 agent 用标准积木零件、电机与自定义 3D 打印件设计机器人本体及其开环电机程序，在从真实测量与视频学习得到的 MuJoCo 模拟器中通过障碍赛后，实物搭建并在真实赛道测试；真实失败视频回传给 agent 触发再设计。含 10 种障碍×3 难度的任务集、评分工具（robobuilder score）、面向任意编码 agent CLI 的适配器、四个参考 agent 的结果，以及数据集（Hugging Face，CC BY 4.0）。运行限于 Linux、Python 3.12，并需 bwrap 与 agent CLI。
+MIT 发布的 RoboBuilder 基准仓库：编码 agent 从积木兼容零件、电机和自定义 3D 打印件中协同设计机器人硬件与开环电机程序，通过课程障碍关卡。包含 10 种障碍×3 难度的任务集、基于 MuJoCo 的可学习仿真器、面向任意编码 agent CLI 的适配器、`robobuilder score` 评分命令、四个参考 agent 的结果与设计，以及真机构建与拍摄测试所需的全部物料。安装要求 Linux、Python 3.12、bubblewrap 与 agent CLI。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ MIT 出品的机器人共设计基准：编码 agent 用标准积木零件、电
 
 ## 能力要点
 
-- 10 种障碍×3 难度基准与统一排行榜评分命令
-- 从真实测量与视频学习的 MuJoCo 模拟器（可断榫、轴承柔性、齿轮/链条打滑）
-- 真实赛道闭环：失败视频回传驱动 agent 再设计
-- 支持 Claude Code、Codex、Gemini CLI 及通用 headless CLI 适配器
+- 10 种障碍×3 难度、每级 4 类任务及 All-in-one 任务的基准体系
+- 带可断开凸点关节、柔性轴承与扭矩-转速电机模型的 MuJoCo 学习仿真器
+- 真机闭环：每次仿真通过均实物搭建测试，失败视频回传给 agent 重新设计
+- 提供 Claude Code、Codex、Gemini CLI 适配器及通用无头 CLI 适配器
 
 ## 适用场景
 
-- 评测编码 agent 在物理约束设计任务上的能力
-- 研究 sim-to-real 差异对 agent 设计的影响
-- 用评分命令复现论文主表结果
+- 评测编码 agent 在机器人软硬件协同设计任务上的表现
+- 在仿真与真机回路中研究 sim-to-real 差距的修正
+- 复现论文排行榜并添加自己的 agent 模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ MIT 出品的机器人共设计基准：编码 agent 用标准积木零件、电
 
 > L15: **RoboBuilder** is a benchmark in which coding agents co-design a robot's hardware and its motor program from stand
 > L36: This repository holds the benchmark, the learned simulator, the harness and adapters for any coding-agent CLI, the
+> L57: - **Any coding agent.** Adapters for Claude Code, Codex and Gemini CLI, and a generic adapter for any headless CLI;
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-04 · 置信度 high · 依据 README sha `5220dbb9038a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a4916b020400` · [字段定义](../../DATASET.md)*

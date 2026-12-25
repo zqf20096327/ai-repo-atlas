@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Poushali-02/seedreach) · [官网](https://seedreach.space) · 个人维护
 
-**帮求职者的 CLI：找初创、生成个性化冷邮件存入 Gmail 草稿**
+**帮求职者发现初创公司并起草个性化冷邮件的 CLI**
 
-一个面向实习/初级岗位求职者的命令行工具：从 YC、Hacker News、Product Hunt、融资新闻等来源抓取正在招聘的早期初创公司，用 LLM 读取其网站并提取信息，查找创始人邮箱（含 Apollo、Hunter 等多个可选查找服务），基于用户 profile.json 生成个性化纯文本冷邮件并写入 Gmail 草稿。核心限制：工具自身永不发送邮件，只调用 drafts().create，且有测试防止加入 send 调用；附带回信跟踪、自动跟进草稿与公司简报生成。
+命令行工具：从 YC、Hacker News、Product Hunt、融资新闻等来源抓取正在招聘的早期初创公司，用 LLM 读取其网站内容，查找创始人邮箱（支持 Apollo、Hunter、Tomba 等多个可选查询服务与地址验证），根据用户在 profile.json 中一次性填写的自我描述生成匹配公司领域的个性化冷邮件草稿，保存到 Gmail Drafts 供用户审阅发送；工具自身不发送任何邮件，并有测试保证不加入 send 调用。附带跟进邮件起草与投递状态追踪（drafted/sent/replied/bounced 等阶段）及 CSV 导出。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多来源线索抓取 + LLM 网站提取 + 邮箱查找的流水线，SQLite 去重与状态管理
-- 只写 Gmail 草稿不发送，测试保障不加入 send 调用
-- 回信跟踪（sent/replied/bounced 等阶段）、每周自动跟进草稿、回复时生成公司简报推送 Telegram/Discord/GitHub issue
-- 支持 Gemini（默认）与 Anthropic 双 LLM 后端
+- 多来源抓取招聘中的初创公司，LLM 提取网站信息并生成个性化邮件草稿
+- 邮件只写入 Gmail Drafts，发送权完全保留给用户（有测试防止 send 调用）
+- 多个可选邮箱查找/验证服务（Apollo、Hunter、Tomba、Prospeo 等）按序尝试
+- SQLite 去重、投递状态追踪与同会话跟进草稿
 
 ## 适用场景
 
-- 找实习或初创公司早期职位时批量准备个性化冷邮件
-- 跟踪已发送求职邮件的回复与退信状态
-- 收到创始人回复后快速生成面谈准备简报
+- 为初创公司实习或初级岗位搜索批量准备个性化冷邮件
+- 在 Gmail 中审阅、编辑并自行发送 AI 起草的求职邮件
+- 追踪每家公司投递后的回复与反弹状态并安排跟进
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L19: A CLI that finds early-stage startups, reads their website with an LLM, finds a founder's email, and
-> L25: **It never sends email.** The Gmail client only calls `drafts().create`, and a test fails if a `send`
 > L29: sources (YC / HN / Product Hunt / funding news / manual) -> scraper -> LLM extractor -> email finder
+> L30:         -> email generator -> Gmail draft -> SQLite (dedupe + status)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `71a5041f77df` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `824b910a1d62` · [字段定义](../../DATASET.md)*

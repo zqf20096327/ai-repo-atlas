@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Piyusinha/open-skydive-alternative) · 个人维护
 
-**macOS 边说边执行的语音电脑操作 agent，开源替代 Skydive**
+**macOS 边说边做的语音 computer-use 代理，开源 Skydive 替代**
 
-Tandem 是一个 macOS 语音 computer-use agent：按下快捷键说话，它把当前窗口的可访问性树转成控件列表，连同语音一起发给用户选择的模型，并在语音未结束时即开始执行点击与输入。语音识别支持 Apple 本机识别（macOS 26+）或 Soniox。内置安全机制：发送/支付/删除前 10 秒倒计时，说话或移动鼠标即暂停，可随时接管。项目自述处于早期，尚无下载包，需从源码构建，仅在 Apple silicon 与 macOS 27 上实测过。
+Tandem 是 macOS 上的语音 computer-use 代理：按快捷键说话，语音边识别边执行，在用户自己的应用中点击与输入。机制上把前台窗口解析为按钮/字段/文本列表，连同用户指令发给所选 AI，逐步执行返回的步骤；读屏依赖 accessibility 树与截图，流式视觉模型仍在开发中。通过 accessibility tree 读取应用界面。用户可自选 AI：ChatGPT 登录、Anthropic/Claude Code、OpenAI、OpenRouter 或任意 OpenAI 兼容服务器；语音识别可选 Apple 本机识别或 Soniox。安全机制包括高风险操作前 10 秒倒计时、语音/鼠标动作即暂停、随时接管。需 Apple silicon Mac，尚无下载包，需从源码构建。项目自称发布数日，仅一人一台 Mac 使用。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Tandem 是一个 macOS 语音 computer-use agent：按下快捷键说话，它�
 
 ## 能力要点
 
-- 语音未说完即开始执行的分步执行机制
-- 接入方式覆盖 ChatGPT 登录、Claude/OpenAI/OpenRouter API key、Claude Code 经 MCP 驱动及任意 OpenAI 兼容服务
-- 高风险操作前 10 秒倒计时，语音或鼠标动作即暂停
-- 通过 macOS accessibility 树读取屏幕控件，指针实时标注操作目标
+- 语音边说边执行：说话未结束即开始操作，菜单栏 overlay 显示识别与执行状态
+- 自选 AI 后端：ChatGPT 登录、Claude API、Claude Code over MCP、OpenRouter、OpenAI 兼容服务器
+- 安全设计：发送/支付/删除前 10 秒倒计时，语音或鼠标移动即暂停，Escape 双击终止
+- 本机语音识别可选 Apple（macOS 26+）或 Soniox 流式转写
 
 ## 适用场景
 
-- 在 Mac 上用语音完成跨应用的窗口、文件与文档操作
-- 发送邮件或删除文件前需要可见的倒计时确认
-- 想自己选择接入模型并阅读源码的电脑操作 agent 用户
+- 用语音在 macOS 应用中完成打开、输入、文件整理等操作
+- 无障碍场景下替代鼠标键盘操作 Mac
+- 想自选模型并审阅代码的 Skydive 类语音代理用户
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`语音 Agent` `GUI 自动化` `语音识别` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: Tandem is an open-source Skydive alternative for Mac: a voice computer-use agent that
-> L6: acts while you are still speaking, with the AI you choose. Press a shortcut, say what you want, and
-> L65: text, sends that with your words to the AI you chose, and runs each step the AI writes the moment it
-> L112: |**Claude**|An Anthropic API key, kept in your Mac's keychain|What Tandem is built and measured with (Sonnet 5.5; 
+> L9: Tandem is an open-source Skydive alternative for Mac: a voice computer-use agent that
+> L68: **How it works.** Tandem turns the window in front into a short text list of its buttons, fields and
+> L69: text, sends that with your words to the AI you chose, and runs each step the AI writes the moment it
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `7e2a3243b673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b97a40e8d8d8` · [字段定义](../../DATASET.md)*

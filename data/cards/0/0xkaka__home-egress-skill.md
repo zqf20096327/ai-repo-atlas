@@ -2,15 +2,15 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xkaka/home-egress-skill) · [官网](https://vpsding.com/ip/) · 个人维护 · 中文 README
 
-**验证住宅出口 IP、审计 OpenVPN 配置的 Agent 技能与 CLI**
+**住宅出口 IP 核验 CLI 与 Agent 技能：验证出口 IP、审计 VPN 配置并导出代理路由**
 
-提供 SKILL.md 格式的 agent 技能与零运行时依赖的 Python CLI（Python 3.9+），功能包括：3 次 curl 探针的出口 IP 验证（HTTPS 查询 api.ipquery.io 加本地反向 DNS，输出延迟统计与布尔检查项）、跨会话 JSONL 台账汇总与 IP 漂移检测、OpenVPN 配置白名单审计并输出过滤副本、URnetwork API 客户端与 Clash/Mihomo、sing-box、Shadowrocket、curl、代理 URI 格式导出，以及 VPN Gate 4 模式部署建议。凭据与导出文件使用 0600 私有权限。可通过 npx skills add 安装到多个 agent 宿主，或用 pipx/uv 安装 CLI。
+由一个便携 SKILL.md agent 技能与零依赖 Python CLI 组成：通过 3 次 curl 探针结合 HTTPS IPQuery 与本地反查 DNS 验证住宅出口 IP，输出延迟统计与布尔检查项；支持跨会话 JSONL 账本记录 IP 漂移；对不可信 .ovpn 配置做白名单审计并生成过滤副本；提供 URnetwork API 客户端与 VPN Gate 部署模式判定，可导出 Clash/sing-box/Shadowrocket/curl/proxy URI 格式。面向 AI agent 与人类用户，安装到 Claude Code、Codex、Cursor 等 agent 环境，或经 pipx/uv 作为独立 CLI 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 3 探针出口 IP 验证，输出延迟统计与布尔检查项，--strict 失败返回退出码 3
-- OpenVPN 配置白名单审计，拦截危险指令并生成 0600 过滤副本
-- URnetwork 代理导出为 Clash/Mihomo、sing-box、Shadowrocket、curl 与标准代理 URI
-- 零第三方运行时依赖，可安装为 Claude Code、Codex、Cursor 等宿主的 agent 技能
+- 3 探针证据式出口 IP 检查，支持 --strict 与 JSONL 账本漂移追踪
+- 白名单方式审计不可信 .ovpn 配置并输出 0600 过滤副本
+- URnetwork 客户端：登录、定位供应商、自动筛选并导出多种代理配置格式
+- 零运行时第三方依赖，Python 3.9+ 即可运行
 
 ## 适用场景
 
-- 验证本地 Clash/Mihomo/sing-box 代理监听的实际出口 IP 是否为住宅宽带
-- 在不可信的 .ovpn 或 VPN Gate Base64 配置使用前做安全审计
-- 跨会话记录出口 IP 并在漂移时触发告警
-- 从确认的资产条件出发选择 vpngate-auto-sub 部署模式
+- 验证家庭宽带出口代理的真实出口 IP 并留审计账本
+- 在导入前审计来自 VPN Gate 等来源的 .ovpn 配置安全性
+- 为 Clash/sing-box 等客户端导出 URnetwork 托管代理路由
+- 让 AI agent 以结构化 JSON 输出执行出口 IP 检查任务
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: `home-egress-skill` packages a portable `SKILL.md` agent skill and a zero-dependency Python 3.9+ CLI (`skills/home-
+> L15: - **Evidence-based exit checks (`check-ip`)**: Runs 3 full `curl` probes (no ambient proxy leakage, no argv credent
 > L25: Install into Antigravity, Claude Code, Codex, Cursor, Hermes, Grok, OpenClaw, or `~/.agents/skills`:
-> L28: npx skills add 0xkaka/home-egress-skill
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `5e04e2e3a73d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `59559b1b8bc1` · [字段定义](../../DATASET.md)*

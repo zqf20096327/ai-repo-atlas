@@ -1,10 +1,10 @@
 # liufeng2317/OpenSWI
 
-⭐ 20 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/liufeng2317/OpenSWI) · [官网](https://liufeng2317.github.io/OpenSWI/) · 组织维护 · 中文 README
+⭐ 20 · Jupyter Notebook · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/liufeng2317/OpenSWI) · [官网](https://liufeng2317.github.io/OpenSWI/) · 组织维护
 
-**面波频散曲线反演的大规模基准数据集（超2300万样本对）**
+**面波频散曲线反演的基准数据集与建模工具链**
 
-面向地球物理勘探与深部构造研究的基准数据集，含三个子集：OpenSWI-shallow（源自 OpenFWI 二维模型，超 2200 万条一维速度剖面与频散曲线对）、OpenSWI-deep（基于 14 个全球/区域三维模型约 126 万对）、OpenSWI-real（Long Beach 与中国地震参考模型项目的实测数据，用于泛化评估）。同时发布数据构建流水线 SWIDP 工具箱（含基于 Disba 的并行正演求解器）与 Transformer/CNN 结构的深度学习反演模型及训练示例。数据托管于 Hugging Face，采用 CC BY 4.0 许可。
+OpenSWI 是面向面波频散曲线反演的基准数据集项目，包含三个数据集：OpenSWI-shallow（源自 OpenFWI 的约 2200 万条 1-D 速度剖面及频散曲线）、OpenSWI-deep（14 个全球与区域 3-D 地质模型生成的约 126 万条数据对）、OpenSWI-real（实测频散曲线与参考模型）。配套 SWIDP 流水线用于构建同类数据集：地质模型标准化、1-D 速度模型构建、扰动与生成式数据增广、基于优化 Disba 求解器的正演计算。项目另提供基于 CNN+Transformer 的端到端反演模型 DispFormer 及训练示例。数据托管于 Hugging Face，提供示例 notebook。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- OpenSWI-shallow 超过 2200 万对速度剖面-频散曲线样本
-- OpenSWI-deep 基于 14 个全球/区域 3D 地质模型约 126 万对
-- SWIDP 模块化数据构建流水线（含优化并行 Disba 求解器）
+- 三个数据集：shallow 约 2200 万、deep 约 126 万数据对、real 实测基准
+- SWIDP 模块化数据集构建流水线（含基于 Disba 的并行正演）
+- v2.0 提供 Rayleigh/Love 模式 0-3 的相速度与群速度标签
 - 提供 CNN+Transformer 端到端反演网络 DispFormer 与训练示例
 
 ## 适用场景
 
-- 训练与评测面波频散曲线反演的深度学习模型
-- 用实测数据（Long Beach、CSRM）评估模型泛化能力
-- 复用 SWIDP 流水线构建自己的频散曲线数据集
+- 训练和评估面波频散曲线反演的深度学习模型
+- 构建大规模面波频散数据集
+- 评估反演模型对实测数据的泛化能力
 
 ## 场景标签
 
- · 领域:地球物理/地震学
+`微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L9: > **OpenSWI: A Massive-Scale Benchmark Dataset for Surface Wave Dispersion Curve Inversion**
 > L13: >> **Abstract:** Surface wave dispersion curve inversion plays a critical role in both shallow resource exploration
-> L16: **More Details of the OpenSWI Datasets can be found at huggingface** (OpenSWI Huggingface)
+> L242: This method leverages deep learning to directly invert surface wave dispersion curves (including period, phase vel
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `701d439bc49f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `af6b7e646858` · [字段定义](../../DATASET.md)*

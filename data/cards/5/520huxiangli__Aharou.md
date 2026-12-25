@@ -2,9 +2,9 @@
 
 ⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/520huxiangli/Aharou) · 个人维护 · 中文 README
 
-**手机上的 AI 助手与 Coding Agent，内置 Linux 环境**
+**把 AI 助手与 Coding Agent 装进 Android 手机的 Linux 开发环境**
 
-Android 平台的 AI 助手与 Coding Agent 应用，以 Kotlin/Jetpack Compose 编写。内置 Alpine（PRoot）容器与多标签终端，Agent 可读写文件、执行命令、跑构建，执行后端可切换到远程 SSH；另有浏览器面板、影子屏（无头虚拟显示屏）、Shizuku 系统层执行、MCP 与技能等能力。不内置模型，密钥与端点由用户自行配置，支持 Android 8.0+ 且无需 root，通过 Releases 页面下载 APK 安装。项目基于 AiCode 改造，GPL-3.0 开源。
+Aharou 是 Android 平台的 AI 助手与编码 Agent 应用，Kotlin + Jetpack Compose 实现。Agent 可读写代码、执行命令、使用 Git 与内置浏览器；内置 Alpine（PRoot）Linux 环境与多标签终端，也可通过 SSH/SFTP 连接远程服务器作为执行环境。支持 MCP、技能与子代理扩展，配置写入需用户确认并提供审计与回滚。项目基于 AiCode 改造，GPL-3.0 许可，通过 GitHub Releases 分发 APK。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Android 平台的 AI 助手与 Coding Agent 应用，以 Kotlin/Jetpack Compose 
 
 ## 能力要点
 
-- 内置 Alpine（PRoot）Linux 容器与多标签终端，Agent 可执行命令与构建
-- 影子屏：无头虚拟显示屏中运行、截图、操作 App
-- 多供应商/多模型接入，不内置模型、不绑定供应商
-- Shizuku 系统层命令执行与配置写入确认/审计/回滚机制
+- Coding Agent 可搜索代码、读写文件、执行命令
+- 内置 Alpine（PRoot）Linux 环境与多标签终端，支持自定义 rootfs
+- SSH/SFTP 远程执行环境与 Git 仓库操作
+- MCP、技能与子代理扩展工作流
 
 ## 适用场景
 
-- 在手机上使用 AI 助手与 Coding Agent 完成编码任务
-- 通过内置 Linux 终端在移动端执行命令与构建
-- 让 Agent 在不打扰前台的情况下于影子屏操作应用
+- 在手机上让 Agent 帮我改代码、跑命令
+- 连接远程 SSH 服务器在手机上操作项目
+- 给 AI 配置人格文件定制聊天体验
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  手机上的 AI 助手 · Coding Agent · 内置 Linux 环境
-> L23: Aharou 把一套完整的 AI 助手与 Linux 环境装进手机：内置 Alpine 容器与多标签终端，Agent 能读写文件、执行命令、跑构建；也可以把执行后端切到远程 SSH。所有能力在本机完成，不用电脑，也不用自己搭环境。
-> L27: - 🗨️ **AI 对话** — 多供应商 / 多模型，Markdown、图片、思考过程展示
+> L15: Aharou 把 AI 助手和完整 Linux 开发环境装进手机。Agent 可以查看和修改代码、执行命令、使用 Git 与内置浏览器；你也可以连接远程 SSH 服务器，在手机上继续操作远程项目。
+> L31: - **AI 对话与 Coding Agent**：连接多种模型服务，查看 Markdown、图片和思考过程；让 Agent 搜索代码、读写文件和执行命令。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `f0f6db13cdbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a30988bb65e2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
 
-**把 PR 与代码 diff 转成可交互 HTML 讲解页的 agent 技能**
+**给开发者把 PR/diff 变成可交互 HTML 讲解页的 agent 技能**
 
-以 agent 技能形式分发（SKILL.md 格式），面向开发者在 Claude Code、Codex、Cursor 等多类编码 agent 中使用：输入 PR、分支或 commit 范围，读取 diff、周边代码、调用关系与文档，生成单文件 HTML 讲解页，含背景、直觉、按代码逻辑流排序的走读和五道选择题测验；带 file:line 锚点校验与 Mermaid 图验证。产物为自包含页面，除 Mermaid CDN 外无需网络。限制：只解释变更、不做评审结论，页面是单次快照不随新提交更新。
+以 SKILL.md 格式分发的 agent 技能：指向 PR、分支或 commit 区间后，读取 diff、周边代码、调用方、相关定义、提交与文档，生成单个自包含 HTML 页面，含背景、直觉、按代码逻辑流排序的走读、五道测验题四个部分。输出双击即可打开，深浅色自适应，Mermaid 图需 CDN 网络。要求 git、gh（需认证）、node≥22.18，命令为 POSIX shell，Linux/macOS 直接运行，Windows 需 WSL 或 Git Bash。明确不做代码评审、不评判改动正确性，页面为单次快照不随后续提交更新。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 按请求/逻辑流而非文件名顺序组织代码走读
-- 生成自包含单文件 HTML，双击打开、支持深浅色主题、离线可用（Mermaid 除外）
-- 带 file:line 锚点与 Mermaid 来源的构建期校验流程
-- 一个 npx 命令安装到检测到的多类 agent（79 个）
+- 生成单个自包含 HTML 页面，四段结构（背景/直觉/代码走读/五题测验）
+- 按请求流而非文件路径排序讲解，锚点在目标 ref 上经只读校验
+- 安装器 skills 可达 79 个 agent（Claude Code、Codex、Cursor、Gemini CLI 等）
+- Mermaid 图校验与来源标注（provenance line）
 
 ## 适用场景
 
-- 评审 PR 前先读一份逻辑流讲解页
-- 新员工从基础性历史 PR 快速上手代码库
-- 结合事故报告/RCA 理解 bug 与修复的对应关系
-- 理解 AI 生成的大体量变更
+- 评审前让 AI 帮我按逻辑流读懂一个大 PR
+- 给新同事生成介绍某基础功能来源的历史 PR 讲解页
+- 把事故报告/RCA 与 diff 一起喂给它，看故障与修复的关联
+- 理解 agent 生成的大体量机器代码改动
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: An agent skill that turns a code change into one self-contained HTML page that
-> L4: teaches a reader what changed and why. It runs in Claude Code, Codex, Cursor,
 > L107: Point it at a pull request, a branch, or a commit range. It reads the diff, then
+> L204: npx skills add malav2110/explain-diff-html
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `6e3075b6130b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `93b57878f94e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/eipm/bridge2ai-redcap) · [官网](https://protocols.b2ai-voice.org/) · 组织维护
 
-**Bridge2AI-Voice 语音健康研究协议与 REDCap 数据采集资源库**
+**Bridge2AI-Voice 项目的 REDCap 协议与数据字典资源库**
 
-面向语音作为健康生物标志物研究的数据采集资源库：收录 Bridge2AI-Voice 项目的成人（通用对照、嗓音障碍、情绪精神、呼吸、神经退行性 5 类）与儿童（2-4/4-6/6-10/10+ 四个年龄段）协议，配套问卷、声学任务、录音条目、电子知情同意与多语言 PDF 清单。REDCap 部分以可导入工件形式发布：Project XML 一步导入、Data Dictionary CSV、Code Book、66 个按表单的 ZIP 及西班牙语 MLM 翻译包。研究由 Weill Cornell Medicine CTSC 支持，附 Zenodo 数据集与多篇论文引用条目。
+为 Bridge2AI-Voice（声音作为健康生物标志物）研究项目提供 REDCap 资源：成人（通用对照、嗓音障碍、情绪精神、呼吸、神经退行性疾病）与儿科（2-4/4-6/6-10/10+ 岁分段）采集协议，含声学任务、问卷、诊断、电子知情同意与录音清单。REDCap 工件以 Project XML（内置英/西双语 MLM 覆盖层）、Data Dictionary CSV、Code Book、逐量表 ZIP 等形式提供，并给出三种导入路径与 Zenodo 引用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 成人 5 类与儿童 4 个年龄段的语音采集协议（问卷/声学任务/录音条目结构化）
-- REDCap 工件含 Project XML、Data Dictionary CSV、Code Book 与 66 个按表单 ZIP
-- 内嵌英语+西班牙语（es-419）多语言管理（MLM）翻译覆盖
-- 提供新建项目、并入现有项目、按表单选配三种 REDCap 导入路径
+- 成人 5 类与儿科 4 个年龄段的完整采集协议文档
+- REDCap 一键导入的 Project XML，内嵌英+西（es-419）多语言覆盖层
+- 变量重命名 crosswalk 与字段历史支持跨版本数据对齐
+- 66 个逐量表 ZIP 支持选择性导入
 
 ## 适用场景
 
-- 在 REDCap 中搭建语音健康研究的标准化数据采集项目
-- 按需选用个别问卷或声学任务表单并入自有研究项目
-- 引用或复用 Bridge2AI-Voice 成人/儿童协议开展语音生物标志物研究
+- 在 REDCap 中一键建立 Bridge2AI-Voice 采集项目
+- 只挑选部分量表 ZIP 导入到已有研究项目
+- 跨版本比对导出数据时用变量 crosswalk 对齐字段
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L7: Bridge2AI-Voice Protocols and REDCap resources for the Bridge2AI-Voice project.
 > L163: The Bridge2AI-Voice REDCap project ships as a set of importable artifacts — a full Project XML for one-step import
+> L143: > Sigaras, A., Zisimopoulos, P., Tang, J., Salvi Cruz, S., Ramos, J. M., Rameau, A., Ghosh, S. S., Elemento, O., B
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 high · 依据 README sha `6e6c4b75f9c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6432716cce33` · [字段定义](../../DATASET.md)*

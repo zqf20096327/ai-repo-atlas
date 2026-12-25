@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AnySwarm/anyswarm) · [官网](https://anyswarm.github.io/anyswarm/) · 组织维护 · 中文 README
 
-**给开发者构建多智能体 Harness 的 TypeScript SDK 与 CLI**
+**多智能体协作 TypeScript SDK 与 CLI：隔离运行并可审查**
 
-AnySwarm 将智能体协作方式（Harness）与隔离运行时分离：用户用 TypeScript 编写 Harness，定义宿主治理的 Services、Agent Profile 与权限、编排与事件及独立验收检查；Runtime 负责 OpenSandbox 隔离执行、模型凭证的宿主侧管控、Service 桥接与 Stop→Export→Delete 清理。CLI 支持 spawn/send/inspect/close 等 run 操作，内置零依赖浏览器 Trace Viewer 查看时间线与模型交互，提供 Subagents/TaskPool/Substrate/AutoResearch 等编排模式，文档含中文版。
+AnySwarm 提供 CLI 与 TypeScript SDK，将「智能体协作方式（Harness）」与「隔离/监督/观测（Runtime）」分离：本地可运行 Codex 或 Pi peers 执行任务，SDK 侧提供带认证的 Service 调用、Agent Profiles 权限、编排事件与独立验收检查，执行在 OpenSandbox 中隔离进行，模型凭证保留在宿主。内置 Trace Viewer 可在浏览器中查看运行时间线、Service 交接与导出工件。需 Node.js 22.19+；隔离路径需 Docker 与已安装的 Pi 或 Codex。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ AnySwarm 将智能体协作方式（Harness）与隔离运行时分离：用户�
 
 ## 能力要点
 
-- Host-governed Services：JSON Schema 校验、per-profile ACL 与 caller 身份
-- OpenSandbox 隔离执行，模型 API key 保留在宿主不注入容器
-- 内置浏览器 Trace Viewer（anyswarm trace），分区归档+可回放 Service 状态
-- 同一 Runtime 可切换 Subagents/TaskPool/Substrate/AutoResearch 编排契约
+- CLI 启动多智能体任务并提供 list/send/spawn/inspect/close 控制
+- 内置 Trace Viewer 浏览器查看每次运行的执行记录
+- 三种协作模式文档：Subagents、TaskPool、Substrate
+- 宿主网关管理模型访问，凭证不进入沙箱
 
 ## 适用场景
 
-- 让本地编码智能体以 swarm 方式并行审查、修复或对比同一 diff
-- 用 SDK 编写两智能体协作的 Harness 并做字节级验收
-- 在浏览器 Trace Viewer 中回放与诊断多智能体运行的停滞
+- 在本地对同一任务运行多个 coding agent 并审查各自改动
+- 用 TypeScript 编写自定义的多智能体协作 Harness
+- 在浏览器中回放与检查多智能体运行记录
 
 ## 场景标签
 
-`多智能体` `Agent 框架` `编码 Agent` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  Give your coding agent a swarm.
-> L48: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
-> L55: - **OpenSandbox isolation, host-only keys** — Run `anyswarm setup` to prepare local Docker OpenSandbox (and scale t
+> L43: AnySwarm separates **how Agents collaborate (the Harness)** from **how Agents are isolated, supervised, and observe
+> L48: - **Isolated SDK execution** — Run `anyswarm setup` to prepare local OpenSandbox, or configure a trusted Sandbox Pr
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f14e02b15692` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4350dda83a74` · [字段定义](../../DATASET.md)*

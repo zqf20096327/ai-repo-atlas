@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mahmoud-emad/notabit) · [官网](https://mahmoud-emad.github.io/notabit/) · 个人维护
 
-**自托管的开源 NotebookLM 替代：把资料变成带引用的解说课件与音视频概览**
+**自托管开源 NotebookLM 替代品：把资料转成课程与笔记**
 
-自托管学习工作室：将 PDF、网页、YouTube 视频、录音等来源汇入集合，生成带旁白幻灯片、视频/音频概览、思维导图、学习笔记和带引用的问答。每条内容链接回原文以便核查。技术栈为 FastAPI + Postgres/pgvector + React，Docker Compose 部署，支持接入多家 LLM 供应商或本地模型，并可完全离线运行。同时以 MCP server 形式暴露集合读取与引用问答能力，供外部 agent 调用。MIT 许可。
+自托管的 学习室：把 PDF、Office 文件、网页、YouTube 视频、音视频录音、粘贴笔记等汇入集合，生成旁白幻灯片、视频/音频概述、思维导图、学习笔记与带引用的问答，每条论断链接回原文片段。通过 Docker Compose 在本机或服务器运行，数据存自有 Postgres；接入多家 LLM 提供商或本地 Ollama/LM Studio，可按任务混用模型。另作为 MCP server 暴露工具供外部 agent 读写集合与提问。MIT 许可，无遥测。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从多类来源生成旁白课件、视频/音频概览、思维导图与笔记
-- 每条回答与生成内容均链接回原文引用
-- BYOK 多供应商接入，支持 Ollama/LM Studio 全离线运行
-- 内置 MCP server，agent 可列出集合、添加来源并提出引用问答
+- 源材料生成旁白幻灯片、视频/音频概述、思维导图与笔记
+- 每条回答带原文引用，可逐条溯源
+- 支持多家云 LLM 与本地 Ollama/LM Studio，按任务混用模型
+- 内置 MCP server（HTTP 与 stdio），供外部 agent 调用
 
 ## 适用场景
 
-- 把论文或教材 PDF 转成可提问的带引用学习资料
-- 生成音频/视频概览用于复习
-- 在本地离线环境下处理私人资料
-- 让自有 agent 通过 MCP 读取资料集并提问
+- 把课程 PDF 与录播视频整理成带旁白的复习材料
+- 基于自有文档做带引用的问答并把回答存为笔记
+- 全离线环境下处理敏感资料生成学习内容
+- 通过 MCP 让自己的 agent 读取集合并提引用问题
 
 ## 场景标签
 
-`语音合成` `文档问答` · 领域:内容生成
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: **The open-source, self-hosted NotebookLM alternative.**
-> L24: Put your sources into a collection: PDFs, Office files, web links, YouTube videos, audio and video recordings (tran
-> L42: - **Any model.** Bring your own key for OpenRouter, OpenAI, Anthropic, Gemini, Azure OpenAI, Mistral, Groq, DeepSee
+> L4: Turn PDFs, web pages, YouTube videos and recordings into narrated slide decks, video and audio overviews, mind maps 
+> L44: - **Any model.** Bring your own key for OpenRouter, OpenAI, Anthropic, Gemini, Azure OpenAI, Mistral, Groq, DeepSee
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `db05a51656ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a6caf254fedb` · [字段定义](../../DATASET.md)*

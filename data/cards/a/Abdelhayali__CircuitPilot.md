@@ -2,15 +2,15 @@
 
 ⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
 
-**AI 辅助的电路原理图、PCB 布线与芯片设计编辑器**
+**AI 辅助的原理图/PCB/芯片设计工具，面向电子工程师**
 
-CircuitPilot 是一个 AI 辅助的原理图与 PCB 编辑器：可用自然语言描述电路或手动设计，提供多页原理图与 ERC、基于规则的自动布线与 DRC、3D 外壳设计与 Gerber/BOM/贴片等制造导出，并可导入导出 EasyEDA/KiCad 格式。内置 SimPilot/PowerPilot/CostPilot 等工具，ChipPilot（beta）从提示生成模拟模块与 Verilog 逻辑直至完整芯片 GDS。支持云端模型、本地 GGUF 模型与 MCP 外部客户端；Windows 安装包、网页版、Android APK 与源码运行四种方式，项目本地存储并可经 GitHub 同步。源码以 PolyForm Strict 许可发布，商业使用需另行联系。
+CircuitPilot 是一个 AI 辅助的原理图与 PCB 编辑器：可用自然语言或手工方式描述电路，选真实元器件，运行 ERC/DRC，布线布局，导出 Gerber、BOM、贴片数据与 3D 打印外壳。附带的 ChipPilot（beta）支持从提示词生成模拟电路块与 Verilog 逻辑，经 ngspice 仿真、LibreLane（Yosys/OpenROAD）布局布线，输出含 pad ring 的整芯片 GDS。支持云端模型、本地 GGUF 模型及经 MCP 接入外部 AI 客户端；提供在线站点、Windows 安装包、Android APK 与源码运行方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@ CircuitPilot 是一个 AI 辅助的原理图与 PCB 编辑器：可用自然语�
 
 ## 能力要点
 
-- AI Copilot 提供 Agent/Ask/Plan 三种模式，支持云模型、本地模型与 MCP 客户端接入
-- ChipPilot（beta）从提示到含 pad ring 的完整芯片 GDS（IHP SG13G2 130nm）
-- 自带微调的本地模型 CircuitPilot-4B 及 14 任务 PCB Bench 评测结果
-- Windows 安装包内置 llama.cpp 运行时；网页版、Android APK、源码运行均可
+- 自然语言驱动原理图、PCB 布局布线到制造文件导出
+- ChipPilot（beta）支持模拟块与 Verilog 到整芯片 GDS，覆盖三个开放工艺
+- 内置 SimPilot 电路仿真、SensorPilot 前端设计、PanelPilot 拼板等工具集
+- Windows 包内置 llama.cpp 运行时支持本地 GGUF 模型，并提供模型微调工具 Trainer
 
 ## 适用场景
 
-- 用自然语言生成原理图并完成 PCB 自动布线
-- 设计可 3D 打印外壳并导出 Gerber/BOM 制造文件
-- 用 ChipPilot 从提示生成模拟模块与 Verilog 到芯片版图
-- 在受 NDA 保护的工艺下使用本地模型做芯片设计
+- 从提示词快速生成并检查一块可投产的 PCB
+- 设计模拟前端电路并仿真验证增益、噪声等指标
+- 在开放工艺上完成小芯片从 Verilog 到 GDS 的流程
 
 ## 场景标签
 
- · 领域:电子设计自动化/芯片设计
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: CircuitPilot is an AI-assisted schematic and PCB editor. Describe a circuit in plain language or design it by hand, 
-> L15: |AI Copilot|Use **Agent** to edit, **Ask** to review, or **Plan** to draft a design before applying it. Connect a c
-> L67: Open **pcbgo.site**, then choose **Connect AI** to use a supported provider or the shared AI where available. You c
+> L63: Set up is one click: on Windows the app installs the tools into a private WSL instance (no Docker needed); on Mac a
+> L87: 2. Run **CircuitPilot.exe** on 64-bit Windows 10 or 11. The package includes the app, Node.js for MCP, and a llama.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `84b8ee29bc3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3dcd667e2620` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · C · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gahingwoo/charsiu) · 个人维护
 
-**RK356x/RK3576/RK3588 NPU 上的开源 LLM 推理运行时**
+**在瑞芯微 RK 系列 NPU 上运行 LLM 的开源推理运行时**
 
-面向三代 Rockchip NPU 的开源 LLM 运行时，在主线 Linux 的 rocket 驱动上运行，执行路径不含厂商闭源库。提供对话 CLI、图片问答、Whisper 语音转录、CLIP 图文匹配、MobileNet 图像分类，并可启动 OpenAI/Anthropic 兼容端点。加载 llama/qwen/gemma/phi 等 gguf 文件，支持投机解码、int4/int8 权重与 CPU 回退开关。安装依赖 Armbian edge 内核的 rocket 支持，安装器会自检 NPU 可用性并给出修复命令。
+面向 RK3566/RK3568、RK3576、RK3588 SoC 的本地 LLM 运行时，通过主线内核的 rocket 驱动使用 NPU，执行路径不含厂商库；读取 llama.cpp 的 gguf 文件。除文本对话外，还支持图片问答（视觉模型）、Whisper 语音转录、CLIP 图文匹配、MobileNet 图像分类，并提供 OpenAI/Anthropic 兼容端点（charsiu serve）。安装途径包括 apt 包、curl 安装脚本（从源码构建）与 releases 页的 .deb。限制：RK3576 上 int4 权重相比 CPU 有质量损失；无内核 NPU 支持时退回 CPU 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单一运行时覆盖 RK3566/RK3568、RK3576、RK3588 三代 NPU，运行于主线 rocket 驱动
-- charsiu serve 提供监听 11434 端口的 OpenAI/Anthropic 兼容端点
-- 支持 gguf 文本模型、whisper.cpp 语音文件与 llama.cpp mmproj 视觉文件
-- 带 bench/doctor 等管理命令与逐项 NPU/CPU 回退环境变量开关
+- 通过 rocket 驱动在 RK3566/RK3568、RK3576、RK3588 NPU 上运行语言模型
+- 读取 llama.cpp 使用的 gguf 文件，加载 llama/qwen2/qwen3/gemma3/gemma4/phi3/smollm3
+- 提供 OpenAI 和 Anthropic 兼容端点（charsiu serve）
+- 附带 Whisper 转录、CLIP 图文匹配与 MobileNet 图像分类工具
 
 ## 适用场景
 
-- 在 RK3588 开发板上离线运行 Qwen3 等小模型对话
-- 通过兼容端点把板子当本地推理服务接入现有工具链
-- 用 NPU 跑 Whisper 转录和 MobileNet 图像分类
+- 在 RK3576/RK3588 开发板上本地离线跑小模型对话
+- 通过 OpenAI 兼容端点给板上应用提供推理服务
+- 在 NPU 上做语音转录、图片问答或图像分类
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`语音识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: One open LLM runtime for three generations of Rockchip NPU (RK3566/RK3568,
-> L4: RK3576, RK3588), on the mainline Linux `rocket` driver. No vendor library is
-> L125: |`charsiu serve [--port N]`|an OpenAI and Anthropic compatible endpoint|
+> L3: charsiu runs language models on the NPU of Rockchip SoCs: RK3566/RK3568, RK3576
+> L115: |`charsiu serve [--port N]`|the OpenAI and Anthropic compatible endpoint|
+> L146: `charsiu serve` listens on port 11434 (ollama's) on every network interface,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fe40e8d11a9a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c79fea4c1823` · [字段定义](../../DATASET.md)*

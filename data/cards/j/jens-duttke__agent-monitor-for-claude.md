@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jens-duttke/agent-monitor-for-claude) · 个人维护 · 中文 README
 
-**给 Claude Code 用户本地查看所有运行中 agent 状态与成本的桌面监视器**
+**本地桌面监控窗口：实时查看 Claude Code 智能体状态与成本**
 
-本地 Windows/Linux 桌面窗口，读取 Claude Code 写入 ~/.claude/ 的会话文件与系统进程列表，按项目分组展示每个 agent 的实时状态（working/waiting/blocked/finished）、估算成本、模型、主机与上下文，支持一键聚焦会话窗口。附加功能包括连接图（subagent/工具调用/进程）、CPU/内存/GPU 负载曲线、全文搜索、compact 置顶条与 13 种语言界面。只读、完全离线，除可选更新检查外无网络连接。Windows 提供单个可执行文件免安装，Linux 从源码运行。
+面向在本地并行运行多个 Claude Code 会话的开发者：以桌面窗口按项目分组展示各会话的实时状态（工作中、等待用户、阻塞、已完成）、估算美元成本、模型、主机与负载曲线，并支持一键聚焦到对应窗口、查看计划步骤、工具调用、未提交改动与会话连接图。工作方式为只读解析 Claude Code 写入 ~/.claude/ 的本地会话文件与进程列表，除可选的更新检查外无网络连接。提供 Windows 免安装可执行文件；Linux 无预编译版本，需从源码运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 读取本地会话文件与进程列表，只读且默认无网络连接
-- 按 Needs you/Stopped/Running 分组展示 agent 状态、成本与 prompt cache 倒计时
-- 连接图展示 subagent、工作流、进程与工具调用关系
-- 负载视图显示每个会话进程树的 CPU/内存/GPU/IO 曲线
+- 按 Needs you / Stopped / Running 分组的会话列表与项目分组视图
+- 每会话估算成本、prompt cache 倒计时与 80% 预算信号
+- 连接图展示 subagent、工作流、后台进程与会话间消息
+- 只读运行、离线可用、无遥测，读取 ~/.claude/ 会话数据
 
 ## 适用场景
 
-- 同时跑多个 Claude Code agent 时统一查看哪些会话在等我处理
-- 跟踪各会话的估算成本与预算消耗
-- 查看某个 agent 的工具调用、改动文件与运行负载
+- 同时跑多个 Claude Code 会话时快速看出哪些在等我处理
+- 跟踪各会话的token成本与预算消耗
+- 查看某个 agent 的子任务、后台命令与机器负载
+- 双击直接跳转到目标会话窗口处理权限请求
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L3: A local desktop window that shows every running Claude Code agent at a glance - grouped by project, with each agent'
 > L121: Agent Monitor reads the session files Claude Code writes locally and the process list. See docs/how-it-works.md.
-> L125: No network connections unless you turn on the update check, no credentials, no telemetry. Apart from a session del
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `829658afbe84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `15280545a54a` · [字段定义](../../DATASET.md)*

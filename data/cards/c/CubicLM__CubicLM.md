@@ -2,9 +2,9 @@
 
 ⭐ 23 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
 
-**跨平台 AI 聊天应用：Android/Windows 本地与云端推理**
+**跨平台 AI 聊天客户端：本地 GPU 推理 + 25 个云服务商接入**
 
-基于 Flutter 单代码库的跨平台 AI 聊天应用，发布为 Android 原生应用与 Windows 桌面应用。本地通过 GPU 加速的 llama.cpp 与 Google LiteRT-LM 运行 18+ 款模型，支持设备端 Stable Diffusion 1.5 图像生成与视觉模型；同时可接入 24 家云服务商或任意 OpenAI 兼容端点。内置本地记忆、Skills/MCP 扩展、端口 8080 的 OpenAI 兼容 API 服务器，以及 15 种语言界面。Windows 本地能力部分依赖捆绑的 llama-server sidecar，LiteRT 与图像生成仅 Android 端可用，Web 版尚未发布。
+基于单一 Flutter 代码库构建的 AI 聊天应用，发布为 Android 原生应用与 Windows 桌面应用（Web 版规划中）。本地侧通过 llama.cpp（GGUF，Vulkan/OpenCL）与 Google LiteRT-LM 在设备上运行 18+ 模型，支持 Stable Diffusion 1.5 本地图像生成与视觉模型；云侧内置 25 个服务商及任意 OpenAI 兼容端点，并提供本地 OpenAI 兼容 API 服务器（端口 8080）。扩展机制包括 Skills 与 MCP，支持 15 种语言界面。Windows 版引擎能力受限：LiteRT-LM 与本地图像生成仅 Android 优先。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 本地推理：llama.cpp（Vulkan/OpenCL GPU 加速）与 LiteRT-LM（NPU 优化）
-- 设备端 Stable Diffusion 1.5 图像生成（safetensors，isolate 处理）
-- 接入 24 家云服务商及任意 OpenAI 兼容端点，内置端口 8080 的 API 服务器
-- RAM Guard 与设备 RAM 分级自动配置上下文大小
+- Android 上经 llama.cpp（Vulkan/OpenCL）与 LiteRT-LM 实现本地 GPU 推理
+- 25 个内置云服务商及任意 OpenAI 兼容端点接入
+- 内置 OpenAI 兼容 API 服务器（端口 8080）与 Skills/MCP 扩展
+- 设备自动配置：按 RAM 分层调整上下文与 max tokens，含 RAM Guard
 
 ## 适用场景
 
 - 在 Android 手机上离线运行 GGUF/LiteRT 模型聊天
-- 将手机变为局域网内的 OpenAI 兼容 API 端点
-- 多模型多轮辩论投票生成共识回答
-- 通过 MCP 与 Skills 扩展实时工具调用
+- 一个客户端切换多家云模型与 OpenAI 兼容端点
+- 把手机作为 OpenAI 兼容端点供局域网内其他程序调用
+- 在设备端生成 Stable Diffusion 1.5 图像
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L49: > 📱⚡ A cross-platform AI chat application with local on-device inference and multi-provider cloud AI support. Runs 
-> L57: **CubicLM** is a *single Flutter codebase* that ships as a **native Android app**, a **Windows desktop app**, and (
 > L63: - 🔒 **Full offline capability** — download a model once, chat forever without internet
+> L241: ### 🦙 llama.cpp Engine
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `21022728cad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ae9cc42b7885` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
 
-**将乐谱图片/PDF 离线转成 MusicXML、MIDI、MP3 的 OMR 工具**
+**面向乐谱使用者的离线光学乐谱识别工具，图片/PDF 转 MusicXML/MIDI**
 
-Score Reader 提供离线光学乐谱识别：输入乐谱图片与扫描 PDF，输出 MusicXML、MIDI、JSON、MP3 与雕版 PDF。提供 PyPI 包、命令行工具、Python API 与 Java 解码器，并附可下载模型权重。支持钢琴、小提琴、合奏印刷谱与六/七弦吉他谱（含节奏估计与演奏技法符号）。捆绑 v4 模型来自自研合成训练谱系；要求 Python 3.10/3.11 与 Java 17+，另有基准数据与 Android 演示应用。
+提供 Python API、命令行工具（PyPI 包 score-reader）与 Java 解码器，将印刷乐谱图像和扫描 PDF 离线识别为 MusicXML、MIDI、JSON、MP3 及重排版 PDF。支持钢琴、小提琴与合奏谱的声部/小节解析，六弦与七弦吉他指弹谱（含装饰音、滑弦、推弦等技法），并遵循速度与踏板标记生成播放预览。附带可下载模型权重与基准测试数据。运行需 Python 3.10/3.11 与 Java 17+，识别可漏读音符或误读节奏，README 建议导出前核对。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Score Reader 提供离线光学乐谱识别：输入乐谱图片与扫描 PDF，
 
 ## 能力要点
 
-- 离线本地处理，支持图片与扫描 PDF 输入
-- 导出 MusicXML、MIDI、JSON、MP3 与 LilyPond 雕版 PDF
-- 支持六/七弦吉他谱及滑音、击勾弦、揉弦等技法，节奏缺失时自动估计
-- 提供 Python/Java API、独立 JAR 与可选 ONNX 管线
+- 离线识别印刷乐谱与扫描 PDF，导出 MusicXML/MIDI/JSON/MP3/重排版 PDF
+- 支持 6/7 弦吉他指弹谱的技法识别（hammer-on、slide、bend 等）
+- 附带 Apache-2.0 许可的模型权重与基准数据
+- 自动处理倾斜、倒置页面与跨页扫描布局
 
 ## 适用场景
 
-- 把扫描乐谱转成可编辑的 MusicXML
-- 为乐谱生成可播放的 MIDI/MP3 预览
-- 识别吉他谱并自动补全节奏
+- 把扫描的钢琴谱或合奏谱转成可在记谱软件中编辑的 MusicXML
+- 为乐谱扫描件生成 MIDI/MP3 跟奏音轨
+- 将吉他指弹谱转为可播放的 MIDI 文件
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:音乐/文档识别
 
 ## 证据(README 行号)
 
 > L3: Convert sheet-music images and scanned PDFs to **MusicXML, MIDI, JSON, MP3 and engraved PDF**
-> L31: Requires **Python 3.10 or 3.11** and **Java 17+** on your PATH (or via `JAVA_HOME`).
-> L89: The Python reader runs bundled-model OCR automatically on images and scanned PDFs.
+> L4: with offline optical music recognition (OMR). Score Reader includes downloadable
+> L64: python -m pip install "score-reader[pdf,audio]"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `59b3ab8e6b4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1a2fe9017de0` · [字段定义](../../DATASET.md)*

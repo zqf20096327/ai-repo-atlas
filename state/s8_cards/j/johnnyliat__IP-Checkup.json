@@ -1,1 +1,83 @@
-{"fn": "johnnyliat/IP-Checkup", "sha": "2a9a8813ad79", "source": "readme", "identity": {"one_liner": "给普通用户的 IP 情报调查指令集：让联网 AI 出具可复核的 IP 验货报告", "review": "本项目是一套 Markdown 形式的提示词与知识资产，核心是 AUDIT.md 工作方法、SOURCES.md 情报工具库和 KNOWLEDGE.md 专业知识，配合在线指令生成页面使用。用户生成指令后粘贴给任意能联网的 AI，由 AI 自主查询公开 IP 情报、交叉核实，按统一模板输出包含 IP 类型、历史信誉、网络画像、共享情况和同段环境的中文报告与评分。本体无代码运行时，零安装零密钥；仅支持单个公网 IPv4，公开情报的覆盖与时效有限。", "highlights": ["AUDIT.md 定义工作方法、证据标准、评分原则与报告模板", "在线指令生成器一键生成并复制验货指令", "AI 联网自主调查、交叉核实，结论附查询出处", "支持 Fork 定制自己的验货标准与报告模板"], "use_cases": ["买 VPS 或换 IP 前查一下这个 IP 的底细", "辨别手里的 IP 是真家宽还是伪家宽或机房", "查询 IP 有没有滥用举报和黑名单记录", "定制针对特定平台风控场景的 IP 验货标准"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "消费者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["IP情报/OSINT", "提示词工程", "网络工具", "AI指令模板"], "domain": "网络/IP 情报工具", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": true, "zh_origin_signals": ["全中文 README", "社区渠道 LINUX DO/NodeSeek/NodeLoc", "关联 v2rayN、Shadowrocket 等国内网络生态项目"]}, "trust": {"confidence": "high", "evidence": ["L6:  给 AI 一个 IP，让它自己查、自己判断、把底细讲明白。", "L104: |AUDIT.md|核心工作方法、证据标准、评分原则和报告模板|", "L113: - 目前只检查单个公网 IPv4，仅查询公开情报，不主动扫描目标。"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-25", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "johnnyliat/IP-Checkup",
+ "sha": "2a9a8813ad79",
+ "source": "readme",
+ "identity": {
+  "one_liner": "给普通用户的 IP 情报调查指令集：让联网 AI 出具可复核的 IP 验货报告",
+  "review": "本项目是一套 Markdown 形式的提示词与知识资产，核心是 AUDIT.md 工作方法、SOURCES.md 情报工具库和 KNOWLEDGE.md 专业知识，配合在线指令生成页面使用。用户生成指令后粘贴给任意能联网的 AI，由 AI 自主查询公开 IP 情报、交叉核实，按统一模板输出包含 IP 类型、历史信誉、网络画像、共享情况和同段环境的中文报告与评分。本体无代码运行时，零安装零密钥；仅支持单个公网 IPv4，公开情报的覆盖与时效有限。",
+  "highlights": [
+   "AUDIT.md 定义工作方法、证据标准、评分原则与报告模板",
+   "在线指令生成器一键生成并复制验货指令",
+   "AI 联网自主调查、交叉核实，结论附查询出处",
+   "支持 Fork 定制自己的验货标准与报告模板"
+  ],
+  "use_cases": [
+   "买 VPS 或换 IP 前查一下这个 IP 的底细",
+   "辨别手里的 IP 是真家宽还是伪家宽或机房",
+   "查询 IP 有没有滥用举报和黑名单记录",
+   "定制针对特定平台风控场景的 IP 验货标准"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "消费者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "IP情报/OSINT",
+   "提示词工程",
+   "网络工具",
+   "AI指令模板"
+  ],
+  "domain": "Agent 开发",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "prompt-engineering",
+   "cybersecurity"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": true,
+  "zh_origin_signals": [
+   "全中文 README",
+   "社区渠道 LINUX DO/NodeSeek/NodeLoc",
+   "关联 v2rayN、Shadowrocket 等国内网络生态项目"
+  ]
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L6:  给 AI 一个 IP，让它自己查、自己判断、把底细讲明白。",
+   "L104: |AUDIT.md|核心工作方法、证据标准、评分原则和报告模板|",
+   "L113: - 目前只检查单个公网 IPv4，仅查询公开情报，不主动扫描目标。"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-25",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

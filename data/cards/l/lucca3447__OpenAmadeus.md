@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
-**给《命运石之门0》粉丝的本地多模态 AI 伴生桌面应用**
+**本地优先的桌面 AI 伴生应用，复刻牧濑红莉栖多模态语音/视觉助手**
 
-以 Amadeus System 为灵感的开源桌面伴生应用：Electron 外壳 + Python FastAPI sidecar，提供三个记忆隔离的人格切换、双时态混合 RAG 记忆（SQLite WAL + FTS5 + ChromaDB）、PAD 情感状态、三语 TTS 级联与离线 STT、屏幕/摄像头视觉感知，以及需人工审批的 MCP 工具。默认带程序化全息形象，不内置版权素材，支持云 LLM 或本地离线模拟器，CPU 笔记本可开箱运行，Windows x64 提供打包，其他平台可从源码运行。
+开源、非商业的《命运石之门0》同人项目，将 Amadeus 系统以桌面应用形式运行：三个隔离人格（记忆、会话、情感连续性独立），支持 Character Cards V2/V3 导入导出。核心机制包括基于 sqlite-vec 的单文件 ACID 记忆（WAL+FTS5+384 维嵌入）、PAD+Rapport 连续情感状态、四层 60FPS 行为化 Avatar Studio（Living 2.5D/Live2D/3D VRM）、88 种格式文档摄入、4 段语音级联（Qwen3-TTS/Kokoro/Edge-TTS）与审批门控的 MCP 工具。仓库与安装包不含版权素材与专有 Live2D 二进制，默认使用程序化全息形象，角色资产需自行导入。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 3 个记忆/会话/情感状态隔离的 Astro 范围人格
-- 双时态混合 RAG 与 PAD+Rapport 连续情感状态
-- 4 级 TTS 级联（Qwen3-TTS / Kokoro ONNX / Edge-TTS / Web Speech）自动故障转移
-- Silero VAD 唤醒词、免提语音与离线 faster-whisper STT
+- 单文件 sqlite-vec ACID 记忆：WAL+FTS5+384 维 ONNXMiniLM_L6_V2 嵌入，支持热备份恢复
+- 三个隔离人格与 Character Cards V2/V3（.png/.charx）无损往返导入导出
+- 四层 60FPS 行为引擎：PAD+Rapport 混合、生理眼球控制（扫视/VOR/眨眼）、Speech-to-Face 口型级联
+- 4 段语音级联自动故障转移：Qwen3-TTS 1.7B / Kokoro ONNX / Edge-TTS / Web Speech API，配 Silero VAD 与 faster-whisper STT
 
 ## 适用场景
 
-- 在桌面本地运行一个带持久记忆的三语语音 AI 伴生角色
-- 探索多模态 agent、混合记忆与低延迟语音管线的开发者参考
-- 隐私敏感场景下用本地模型替代云端伴生服务
+- 在本地桌面运行一个有持续记忆和情感状态的语音/视觉 AI 伴生角色
+- 导入自备 Live2D 模型或 .vrm 虚拟形象驱动 2.5D/3D 舞台
+- 通过屏幕/摄像头/文档感知让助手读取本地内容并用 MCP 工具执行操作
+- 低配笔记本（无独显）用免费云端 LLM 或离线模拟器开箱即用
 
 ## 场景标签
 
-`语音合成` `RAG` `语音识别` `多模态` · 领域:内容生成
+`AI 助手` `RAG` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: > **An open-source, non-commercial *Steins;Gate 0* fan tribute** that brings the **Amadeus System** to your desktop
-> L42: **Who it is for:** *Steins;Gate* fans who want an interactive, privacy-respecting Amadeus companion on their deskto
-> L74: - **Cognitive Core, Bitemporal Hybrid RAG & 3D PAD Affect**: 4-block RAM Core Memory, sleep-time consolidation work
+> L19: > **An open-source, non-commercial *Steins;Gate 0* fan tribute** that brings the **Amadeus System** to your desktop
+> L106: - **Unified LLM Connection Registry:** Official `openai` + `google-genai` 2-codec adapter, priority-ordered connec
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b94c83ef63ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `414534fcbf6b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/StevenLiu-95/MayaAgent) · 个人维护 · 中文 README
 
-**面向 Maya 游戏开发管线的自然语言 AI Agent 助手**
+**面向 Maya 游戏开发管线的 AI Agent，用自然语言驱动建模到导出全流程**
 
-以 Maya 插件形式运行的 AI Agent，通过自然语言驱动建模、UV、绑骨蒙皮、动画、材质、灯光与导出等流程。内置 258 个工具（21 类），LLM 负责规划并调用工具、流式回写结果；支持 Agent/Ask/Plan 三种模式、分层工具暴露、检查点回退与整轮 Undo 等安全机制，并兼容 SKILL.md 技能包。需在 Autodesk Maya 2020–2026 内使用，Windows 提供图形安装器，也支持脚本与拖入式安装；多会话随场景文件保存。
+嵌入 Autodesk Maya 的 AI Agent 插件，覆盖场景、建模、UV、绑骨蒙皮、动画、材质、灯光与 FBX/OBJ/USD/ABC 导出，内置 258 个工具分 21 类。LLM 负责规划、执行器调用 Maya 工具并流式回写，支持 Agent/Ask/Plan 三种模式、检查点回退、整轮 Undo 与危险操作确认。支持 15 家模型服务商与 Meshy/Tripo/腾讯混元3D 云端生 3D，并可通过 MCP 在 Cursor/VS Code/Claude Desktop 中调用同一套工具。版本要求 Maya 2020–2026、Python 3.7+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 258 个内置工具覆盖场景/建模/UV/绑骨/动画/材质/灯光/导出
-- 15 种模板骨架一键自动绑骨，不依赖 AdvancedSkeleton
-- 接入 Meshy/Tripo/腾讯混元3D 云端生成并导入 Maya
-- MCP 可在 Cursor/VS Code/Claude Desktop 中调用同一套工具
+- 258 个内置工具覆盖 21 个类别，LLM 规划→执行→流式回写
+- 15 种模板骨架自动绑骨 + SkinCage 蒙皮 + FK/IK 控制器
+- Agent/Ask/Plan 模式切换与检查点回退、分支
+- MCP 桥接 Cursor/VS Code/Claude Desktop 调用同一套工具
 
 ## 适用场景
 
-- 用自然语言完成游戏资产的建模、UV 与绑骨流程
-- 用云端文生图/文生 3D 生成资产并自动对齐导入 Maya
-- 在 IDE 中通过 MCP 远程驱动当前 Maya 会话
-- 检查点回退，AI 误操作后恢复场景
+- 在 Maya 里用对话完成游戏资产建模、UV 与绑骨
+- 用 Meshy/Tripo/混元3D 生成模型并导入 Maya 对齐绑骨
+- 在 Cursor/VS Code 中通过 MCP 远程驱动 Maya 会话
+- 按 UE5 模板一键生成角色骨架并自动蒙皮
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: **v2.0.0** — 面向 **Autodesk Maya 游戏开发管线** 的 AI Agent：用自然语言驱动建模、UV、绑骨蒙皮、动画、材质、灯光与导出。内置 **258 个工具 / 21 个类别**，支持 **15 家*
+> L3: **v2.0.2** — 面向 **Autodesk Maya 游戏开发管线** 的 AI Agent：用自然语言驱动建模、UV、绑骨蒙皮、动画、材质、灯光与导出。内置 **258 个工具 / 21 个类别**，支持 **15 家*
 > L9: |**工具调用 Agent**|258 个内置工具（21 个类别）；LLM 规划 → 执行 → 流式回写；单轮可多步工具（默认最多 30 轮，设置里可调至 100）|
-> L28: |**MCP**|Cursor / VS Code / Claude Desktop 经 MCP 调用**同一套** Maya 工具，或远程驱动 `mayaagent_chat` 完整 Agent 循环；本地 HTTP 桥仅监听 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `c194c6509edd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `eb12a9ca94b9` · [字段定义](../../DATASET.md)*

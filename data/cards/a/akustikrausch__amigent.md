@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/akustikrausch/amigent) · 个人维护
 
-**为 Amiga 提供远程桌面与 MCP 服务器，供 AI 代管操作**
+**MCP 服务器+远程桌面：让 AI 代理或人工远程操控真实 Amiga**
 
-Amigent 通过家庭网络连接 PC/Mac 与真实 Amiga 机器，提供两种访问方式：一是作为 MCP 服务器向 AI agent（如 Claude Code、Codex）提供工具，让 agent 安装软件、复制文件、修改设置、点击程序；二是作为类似 TeamViewer/VNC 的远程桌面，包含实时画面、键鼠控制、文件传输与共享剪贴板。针对低速 Amiga 与慢网络优化，支持 AmigaOS 2.04 起的任意 68000 CPU，PC 端支持 Windows/macOS/Linux。
+由 PC 端 Python 程序（pipx 安装）与 Amiga 端 amigentd 守护进程组成的双端工具：远程桌面部分将 Amiga 屏幕实时呈现于窗口，支持键鼠、文件拖放、剪贴板与多机列表；MCP 服务器部分（amigent-server）向 Claude Code、Codex 等 MCP 客户端提供工具，代理可运行命令、装软件、拷贝文件并点击程序，安装变更可撤销，AMIGENT_READ_ONLY=1 提供只读工具集。针对慢速 Amiga 与慢网络优化：仅传输屏幕变化区域。需 AmigaOS 2.04+ 与 PC 端 Python 3.10+。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ Amigent 通过家庭网络连接 PC/Mac 与真实 Amiga 机器，提供两种访
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,26 @@ Amigent 通过家庭网络连接 PC/Mac 与真实 Amiga 机器，提供两种访
 
 ## 能力要点
 
-- MCP 服务器向 AI agent 提供 Amiga 操作工具
-- 类似 TeamViewer 的远程桌面（画面、键鼠、文件传输、共享剪贴板）
-- 针对慢机器与慢网络的传输优化（bitplane/差分 tile、按需截图、自适应压缩）
-- 多机管理与多 agent 排队机制，用户可随时接管
+- amigent-server 以 MCP 服务器形式向任意 MCP 客户端提供 Amiga 控制工具
+- 远程桌面仅发送屏幕变化区域，68000/7MHz 下未变化屏幕 80-95ms 刷新
+- 代理安装软件可记录变更并撤销，支持只读模式 AMIGENT_READ_ONLY=1
+- 磁盘备份输出 WinUAE 可打开的镜像，增量备份且不写入 Amiga 磁盘
 
 ## 适用场景
 
-- 让 AI agent 帮我给 Amiga 装软件、改设置、拷文件
-- 在 PC 上用窗口直接操作真实 Amiga 的桌面
-- 用 agent 排查 Amiga 死机、卡顿、性能问题并做基准测试
-- 备份 Amiga 磁盘镜像到 PC 并增量更新
+- 用自然语言让 AI 代理在真实 Amiga 上安装软件、跑程序、看调试输出
+- 在 PC 窗口里远程操作家里的 Amiga 并传文件
+- Amiga 崩溃后让代理读取最近运行记录并解释 guru 报错
+- 在 Amiga 上开发程序，代理协助构建与查找内存泄漏
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L63:         agent["AI agent<br/>(Claude Code, Codex, ...)"] -- MCP --> server["amigent-server"]
-> L69: `amigent-server` gives an AI agent its tools, and the remote desktop shows the
+> L34: copies files and clicks through programs. Amigent is an MCP server, so any AI app
+> L13:  on your computer, like TeamViewer or VNC.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dbdb4352bc7e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e8606890febc` · [字段定义](../../DATASET.md)*

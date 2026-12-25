@@ -1,10 +1,10 @@
 # labtether/labtether
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 个人维护
+⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 组织维护
 
-**自托管 homelab 统一管理中枢，聚合 Proxmox/TrueNAS/Docker 等**
+**自托管 homelab 统一管理中枢：聚合 Proxmox/TrueNAS/Docker**
 
-以 Rust 编写的自托管枢纽：将 Proxmox、TrueNAS、Docker、Home Assistant 与主机指标汇聚到同一界面，支持浏览器（WASM）与 GPUI 原生桌面客户端访问，另提供 CLI、跨平台 agent 与 iOS 配套应用。Hub 含 PostgreSQL 19 后端、REST API、WebSocket 实时流、内建 MCP server、连接器、告警、计划任务与备份恢复；所有连接使用 TLS 1.3 混合后量子密钥交换与 AES-256-GCM 静态加密。部署需一台带 Docker 与 Compose 插件的 Linux 机器。
+用 Rust 编写的自托管基础设施管理中枢，将 Proxmox、TrueNAS、Docker 与主机指标聚合到统一界面，支持浏览器（WebAssembly）与 GPUI 原生桌面端访问，附 CLI、跨平台 agent、iOS 伴侣应用与 Home Assistant 集成。Hub 端基于 PostgreSQL 19，提供 REST API、WebSocket 实时推送、内置 MCP server、告警与备份恢复。连接采用 TLS 1.3 混合后量子密钥交换，静态数据用 AES-256-GCM 加密。
 
 ## 筛选速览
 
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 内建 MCP server 与 REST API、WebSocket 实时流
-- 桌面端（GPUI）、浏览器（WASM）、CLI、iOS 四种访问形态
-- 跨平台 agent（Linux/macOS/Windows）经后量子 WSS 连接
-- TLS 1.3 混合后量子密钥交换（X25519MLKEM768）与 AES-256-GCM 加密
+- 统一聚合 Proxmox、TrueNAS、Docker 与主机指标
+- 内置 MCP server，供 AI agent 访问基础设施
+- 桌面（GPUI）、Web（WASM）、CLI、iOS 多端接入
+- TLS 1.3 混合后量子密钥交换与 AES-256-GCM 静态加密
 
 ## 适用场景
 
-- 用一个界面管理 homelab 中所有机器、虚拟机与容器
-- 自托管环境下集中查看日志、告警与设备拓扑
-- 远程访问与终端操作内网服务
+- 在单一界面管理 homelab 中的虚拟机、NAS 与容器
+- 通过 MCP 让 AI agent 查询和操作家庭基础设施
+- 远程查看设备拓扑、日志并接收告警推送
 
 ## 场景标签
 
- · 领域:基础设施管理/DevOps
+ · 领域:自托管基础设施/运维监控
 
 ## 证据(README 行号)
 
-> L13: LabTether brings Proxmox, TrueNAS, Docker, Home Assistant, and host metrics into
+> L13: LabTether brings Proxmox, TrueNAS, Docker, and host metrics into one self-hosted
 > L21:  WebSocket realtime feed, built-in MCP server, connectors, alerting, schedules,
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7c51e5d93cfd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `89766c5c7547` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cheenulabs/pi-agent-python-sdk) · [官网](https://pypi.org/project/pi-agent-python-sdk/) · 组织维护
 
-**把已安装的 Pi 编码代理作为 Python API 调用的非官方 SDK**
+**把已安装的 Pi 编码 Agent 封装为 Python API 的 SDK**
 
-围绕上游 Pi 编码代理的 TypeScript/Node.js 实现提供 Python 封装（非 Python 移植），通过 `pi --mode rpc` 的 JSONL 协议以子进程方式驱动 Pi CLI。提供同步/异步客户端，支持运行提示、流式获取文本/思考/工具事件、续接与会话 fork/clone、切换模型与思考级别；另有实验性 Durable 后端支持崩溃后经幂等键恢复任务，需调用方提供 Node host，仅限 Linux/macOS。复用用户已有的 Pi 配置、凭据、工具与扩展。
+围绕上游 Pi 编码 Agent（TypeScript/Node.js 实现）提供的非官方社区 Python SDK，提供带类型的同步与异步客户端：从 Python 脚本、应用和机器人中提交 prompt、流式接收文本/思考/工具事件、续接或分叉会话、切换模型与思考级别。通信走 Pi CLI 的 `pi --mode rpc` JSONL 协议子进程，复用用户已有的 Pi 配置、凭证、工具与扩展；另含实验性 Pi Durable 后端（幂等提交、崩溃恢复，仅 Linux/macOS）。前置要求 Python 3.11+、Node.js 22.19+、Pi CLI 0.85.1+，模型与凭证需先在 Pi CLI 中配置。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 同步与异步双客户端，经 stdin/stdout JSONL RPC 驱动已安装的 Pi CLI
-- 流式输出文本、思考与工具事件，支持会话续接、fork 与 clone
-- FakePi 测试工具可在无模型、无凭据、无 Node.js 下做脚本化测试
-- 实验性 Durable 后端支持崩溃恢复与幂等提交（Linux/macOS）
+- 同步 PiClient 与异步 AsyncPiClient，支持 run/stream/prompt 多种接口
+- 复用 Pi CLI 已有配置、凭证、工具、扩展与会话，非 Python 移植
+- AgentConfig+headless_args 支持无头/无人值守运行与临时配置隔离
+- FakePi 测试工具可脱离模型、凭证、Node.js 与网络做脚本化测试
 
 ## 适用场景
 
-- 从 Python 脚本、应用或机器人中调用本地 Pi 编码代理完成任务
-- 在已有事件循环的应用中以异步方式流式消费代理事件
-- 在 CI 或无人值守服务中以受控配置运行代理
-- 为封装 Pi 的 Python 代码编写无需真实模型的单元测试
+- 在 Python 脚本、服务或 CI 中调用已安装的 Pi 编码 Agent
+- 为基于 Pi 的对话构建机器人并流式接收工具事件
+- 需要崩溃恢复与幂等提交的长时 Agent 任务（实验性 Durable）
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L17: - **Coding agent — Run Pi from scripts, apps and bots.** Prompt, stream text and
-> L279:         pi --mode rpc
 > L24: This unofficial community SDK reuses your Pi configuration for models and
+> L279:         pi --mode rpc
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `63952f727b98` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1cae33321ddc` · [字段定义](../../DATASET.md)*

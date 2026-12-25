@@ -2,9 +2,9 @@
 
 ⭐ 23 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Rullst/Rullst) · [官网](https://rullst.win) · 个人维护
 
-**为 Rust 开发者提供安全默认的全栈 Web 框架**
+**为人类与 AI 协作编程设计的 Rust 全栈 Web 框架**
 
-基于 Axum、Tokio 和 SQLx 的 batteries-included Rust Web 框架，内置服务端渲染（html! 宏）、ORM（SQLite/PostgreSQL/MySQL）、登录（Argon2id/passkeys/OAuth2）、后台任务、邮件、Stripe 计费与管理面板；安全头、CSRF 与 WAF 默认开启（开发环境 WAF 仅记录日志）。通过 cargo-rullst CLI 生成项目，自带冒烟测试、安全测试与 CI 工作流；面向 AI 编码提供 llms.txt、AGENTS.md 与 --json 输出，并内置 OpenAI/Claude/Gemini/DeepSeek/Ollama 集成（含提示注入过滤与 PII 掩码）。当前 13.1 为 release candidate。
+基于 Axum、Tokio、SQLx 的 batteries-included Web 框架：CLI 生成项目即可获得安全头、CSRF、生产环境 WAF、Argon2id 会话、ORM 与迁移、后台任务、邮件、Stripe 计费、Nexus 管理面板和含 Clippy/cargo audit 的 CI 工作流。页面用编译期 html! 宏服务端渲染（HTMX），无 Node.js 构建步骤。面向想用 Rust 快速构建安全 Web 应用、且使用 AI 辅助编程的开发者；版本 13.1.0-rc.2 仍为候选版本。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一个 CLI 生成含安全层、测试与 CI 的项目（Blank/API/SaaS 三种 starter）
-- 默认开启 secure headers、CSRF 与 WAF，WAF 在生产/staging 拒绝可疑请求
-- html! 宏编译期检查页面，HTMX-ready，无 Node.js/npm 构建
-- 内置 OpenAI、Claude、Gemini、DeepSeek、Ollama 集成与提示注入过滤、PII 掩码
+- cargo rullst new 一条命令生成含安全层、测试与 CI 的项目
+- 编译期 html! 宏：模板错误在构建期报错，XSS 转义内置
+- 内置 AI 集成：OpenAI、Claude、Gemini、DeepSeek、Ollama，附 prompt 注入过滤与 PII 掩码
+- 为 AI 辅助编程发布 llms.txt，每个新项目生成 AGENTS.md 与上下文映射
 
 ## 适用场景
 
-- 生成带登录、计费、管理面板的 SaaS 项目骨架
-- 构建服务端渲染网页或 JSON REST API
-- 在 Rust 项目中接入多家 LLM 提供商
+- 快速生成带认证、计费、管理面板的 SaaS 应用骨架
+- 在 Rust 中开发无需 JavaScript 打包的服务端渲染页面
+- 在 AI 编码助手中使用框架提供的项目上下文文件
 
 ## 场景标签
 
- · 领域:软件开发/Web 框架
+ · 领域:Web 开发框架
 
 ## 证据(README 行号)
 
 > L8:  A batteries-included web framework for Rust: server-rendered pages, an ORM, sign-in, jobs, mail, billing and an adm
-> L36: One CLI generates a project whose security layers, tests and CI are already in
 > L145:  One framework, the whole product. Security built in: secure headers, CSRF and a WAF on every server; Argon2id ses
+> L165: - 🤖 **For AI assistants:** the site publishes `llms.txt`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c663f4cb7a5d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `74ebe0113a80` · [字段定义](../../DATASET.md)*

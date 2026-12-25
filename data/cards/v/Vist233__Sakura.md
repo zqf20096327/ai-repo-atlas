@@ -1,10 +1,10 @@
 # Vist233/Sakura
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
 
-**TypeScript 可嵌入编码 agent 框架：组装专属编码代理**
+**给开发者的可嵌入 TypeScript 编码 agent 框架**
 
-面向 TypeScript 开发者的可组合、可嵌入编码 agent harness：提供完整 agent 循环、会话日志、上下文压缩、崩溃恢复等公共机制，开发者按需替换工具、环境与执行策略。核心模块分为 kernel/llm/env/session 与插件（review、redaction、limits、sub-agents、MCP 客户端等），通过 createAgent/compose 组装，构建时检查依赖边界。本地、SSH、Docker 是执行环境而非沙箱；不支持调度 agent 与资源配额。另附基于此 SDK 的终端 agent sakuracode。
+Sakura 是一个可组合、可嵌入的 TypeScript 编码 agent harness：提供完整的 agent 循环、会话历史、上下文压缩、错误恢复与工具执行机制，开发者可替换或扩展工具、环境、执行策略来构建专属编码 agent。支持本地/SSH/Docker 执行环境、子 agent 继承插件、MCP stdio 客户端、review 与 redaction 策略插件。附带的终端产品 Sakura Code 通过 npm 全局安装。运行需 Node.js 22.18+，通过任意 OpenAI 风格 Chat Completions 端点接入模型，不读取 provider 环境变量或配置文件。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 可组合插件体系：review/redaction/limits/agents 等 11 个插件，经八个 hook 接入
-- append-only 会话文件支持崩溃恢复、rewindTo 分支与 fork
-- 本地/SSH/Docker 三种执行环境，子代理继承父级插件
-- 兼容任何 OpenAI 风格 Chat Completions（流式+tool calls）端点，附 MCP stdio 客户端
+- 可组合插件架构：context/memory/limits/review/redaction/agents 等 11 个插件经八种钩子组装
+- 本地、SSH、Docker 三种执行环境，子 agent 在运行时继承父级插件
+- 会话文件追加写入，支持崩溃后从同一日志恢复与分支/分叉
+- 作为 MCP stdio 客户端，工具可经 BM25 搜索或 code mode 调用
 
 ## 适用场景
 
-- 在实验平台里同时运行多个编码 agent
-- 为应用内嵌一个只读代码审查 agent
-- 让 agent 通过 SSH 在远程机器上执行工具
+- 在应用中嵌入专属编码 agent，只定义与默认行为的差异
+- 搭建只读代码审查 agent 或远程服务器上运行的 agent
 - 构建只有测试全部通过才算完成的自动修复 agent
+- 需要会话持久化、崩溃恢复与子 agent 委派的开发工具链
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` `代码审查` · 领域:Agent 开发
+`Agent 框架` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Sakura is a composable, embeddable coding agent harness for TypeScript. Start with a complete agent, then define th
-> L108: Assembly   createAgent · corePlugins · compose
+> L111: Products   Sakura Code · Infinity · evaluations
+> L118: The kernel runs the agent loop: it reads the log, asks the model, runs tools and appends what happened, so a crash
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `a4447aff3aa0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7bb40ab5123d` · [字段定义](../../DATASET.md)*

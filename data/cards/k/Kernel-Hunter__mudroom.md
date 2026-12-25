@@ -1,10 +1,10 @@
 # Kernel-Hunter/mudroom
 
-⭐ 26 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护 · 中文 README
+⭐ 26 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护
 
-**在本地 VM 沙箱中运行编码 agent 并按 PR 方式审查其改动**
+**在沙盒克隆中运行编码 agent，并按 PR 方式审查其改动**
 
-在项目克隆（copy-on-write）上运行 Claude Code、Codex、Gemini CLI、opencode、Aider 等编码 agent，置于 Linux micro-VM 中，网络默认锁定、仅放行允许的主机并记录每条连接。agent 完成后以类似 pull request 的界面逐文件、逐 hunk 勾选采纳改动，支持一键撤销与每 5 分钟快照回溯。默认排除 .env、SSH 密钥等敏感文件。macOS 提供图形应用与 CLI（Apple silicon、macOS 26+），Linux/Windows/Intel Mac 为 CLI，依赖 Docker 或 Podman。状态为早期原型。
+Mudroom 将 Claude Code、Codex、Gemini CLI、opencode、Aider 等编码 agent 运行在项目副本上：macOS 用 Apple container 启动的 Linux micro-VM，每会话一个 VM；Linux/Windows/Intel Mac 的 CLI 用 Docker 或 Podman。网络默认锁定，仅经本机代理放行 agent 的 API 主机与自加主机，并记录每条连接；.env、SSH 密钥等默认排除在副本外。agent 结束后按文件或 hunk 勾选应用改动，可撤销，并提供每 5 分钟快照的时间线回看。自述为早期原型，可能存在破坏性变更。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每会话一个 VM（Apple container，或 Docker/Podman 配合 gVisor/Kata），项目目录永不挂载
-- 网络 allowlist 默认全锁，代理仅放行 agent API 主机，并记录每条连接日志
-- 按文件/按 hunk 的 diff 审查与采纳，支持撤销与应用中途被杀的恢复
-- 快照时间线回放：拖动滑块查看任意时点之后的改动
+- agent 在 copy-on-write 克隆中工作，项目目录不挂载，应用前不动原文件
+- 每会话独立 VM，网络默认锁定并提供连接日志与逐主机放行
+- 按文件/hunk 勾选式审查，支持一步撤销与 5 分钟间隔快照回看
+- 五个预设 agent 加任意命令，支持 Claude/ChatGPT/Google 登录、API key 或本地模型
 
 ## 适用场景
 
-- 让编码 agent 在隔离沙箱里改代码，避免误删文件或访问任意主机
-- 审查并选择性采纳 agent 的改动，像处理 PR 一样
-- 在沙箱中观察 agent 尝试访问的所有网络主机并按需放行
-- 避免敏感密钥文件进入 agent 的工作副本
+- 让编码 agent 在隔离沙盒里改代码，避免直接动我的项目目录
+- 限制 agent 的网络出口，只放行它需要的 API 主机
+- 像审 PR 一样逐文件、逐 hunk 挑选采纳 agent 的改动
+- 在本地运行 agent 沙盒而不是用云服务
 
 ## 场景标签
 
-`代码审查` `编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L14: **Mudroom** runs coding agents like Claude Code, Codex, Gemini CLI, opencode
-> L19: alternative to cloud agent sandboxes, and your real folder is never mounted.
-> L229: Coding agents work best with permission prompts turned off, and that means
+> L15: and Aider (or any command) on a clone of your project, inside a Linux
+> L18: files, some hunks or none, and undo any apply later. It's a free, local
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `8c61df526f05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7928ee2ac8c8` · [字段定义](../../DATASET.md)*

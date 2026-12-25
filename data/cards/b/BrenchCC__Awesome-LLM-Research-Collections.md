@@ -4,7 +4,7 @@
 
 **LLM/VLM 研究论文与仓库的每日收录清单**
 
-记录作者日常看到的论文与代码仓库的聚合清单，按主题分类组织：注意力架构（线性注意力、稀疏注意力、KV 缓存压缩、位置编码）、检索头、基础模型（DeepSeek、Kimi、GLM、MiniMax 等）等。每条条目附年份、一句话描述及 Paper/Code/Hugging Face 链接。面向需要跟踪大模型架构研究进展的读者，内容为索引型导航，README 顶部另推荐了一个论文翻译工具。
+按主题分类组织的研究资料聚合清单：每日记录作者阅读到的研究论文与代码仓库，当前内容按 Attention（架构、Retrieval Heads）与 LLMs（基础模型）等章节组织，每条条目附年份、概述文字及论文/代码/项目/Hugging Face 链接。收录对象覆盖注意力机制变体（线性注意力、稀疏注意力、位置编码）与多个基础模型技术报告。面向需要跟踪 LLM 研究进展的读者提供索引入口，本身不提供安装或运行机制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 Attention Architecture、Retrieval Heads、Foundation Models 等类别组织条目
-- 每条条目附 Paper/Code/Hugging Face 项目链接
-- 覆盖从 2019 年 RoFormer 到最新稀疏注意力与 MoE 架构的论文
+- 按 Attention、LLMs 等章节组织的论文/仓库索引
+- 每条条目含年份、概述及 Paper/Code/Hugging Face 链接
+- 提供中文双语入口与配套论文阅读工具链接
 
 ## 适用场景
 
-- 跟踪注意力机制与 KV 缓存方向的新论文
-- 查找开源基础模型的技术报告与代码入口
-- 按类别浏览 LLM 架构研究文献
+- 跟踪注意力机制与基础模型的研究进展
+- 查找某篇论文的代码或模型发布链接
+- 按主题浏览 LLM 领域近期技术报告
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # Awesome-LLM-Research-Collections
+> L7: # Contents
 > L13: - **Muir: Linear Attention with Sensitivity-Allocated Gating and Matched-Filter Readout** (2026.11) \
-> L71: # LLMs
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c027bf13d4d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c8010830d1f9` · [字段定义](../../DATASET.md)*

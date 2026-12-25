@@ -2,9 +2,9 @@
 
 ⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
-**并行运行多个 AI 编码 agent 的自托管会话管理器**
+**自托管 Web 界面，并行管理多个 AI 编码 agent 的工单会话**
 
-Crow 是自托管 daemon 加 Web UI：以 git worktree 隔离各 agent 会话，从 GitHub/GitLab/Jira 工单板领取任务后自动创建 worktree、以工单为上下文启动编码 agent、移动工单状态并跟踪 PR 直至合并，还可自动审查 PR、回应评审意见与 rebase。管理端提供技能插件（诊断、分诊、PR 评审等），另有 Tauri 桌面外壳、只读 MCP 服务器与 Agent SDK 运行时。需 Unix 主机、Swift 6 工具链、tmux 与已安装的 agent CLI，暂无稳定版，源码构建为受支持的安装方式。
+由 daemon（crowd）加 Web UI 构成的自托管工具：在各自独立的 git worktree 中并行运行 Claude Code、Codex、Cursor、OpenCode 等编码 agent，以 GitHub/GitLab/Jira 工单驱动——选取工单后自动创建 worktree、以工单内容为上下文启动 agent、更新看板状态并跟踪 PR 至合并，还能回复评审意见、对过期分支 rebase。需用户自行安装并登录 git、gh/glab 与 agent CLI，需 Swift 6 工具链从源码构建，暂无稳定版发布，仅支持 macOS/Linux。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Crow 是自托管 daemon 加 Web UI：以 git worktree 隔离各 agent 会话，
 
 ## 能力要点
 
-- 每个 agent 会话运行在独立 git worktree，绑定工单与 PR
-- 支持 Claude Code、Codex、Cursor、OpenCode、Grok Build 等多个编码 agent，按会话选择
-- 驱动 gh/glab/acli CLI，从 GitHub/GitLab/Jira 工单板取任务并更新状态
-- 技能以 Claude Code 插件（corveil-stack）形式分发，另有只读 MCP 服务器
+- 每个会话对应独立 git worktree，多 agent 并行互不干扰
+- 从工单到 PR 合并的全流程跟踪，含评审回复与自动 rebase
+- 技能以 Claude Code 插件（corveil-stack）形式提供
+- 提供浏览器 Web UI 与可选 Tauri 桌面窗口，多客户端同连一个 daemon
 
 ## 适用场景
 
-- 同时推进多个工单而不丢失各 agent 会话的上下文
-- 让 agent 自动跟进 PR 评审意见、失败检查与分支 rebase
-- 在自托管环境通过浏览器或桌面窗口统一管理编码会话
+- 同时推进多张工单而不丢失各会话状态
+- 让 agent 自主处理 PR 评审意见与分支落后
+- 在自有机器上集中管理编码 agent 会话与看板
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Crow 是自托管 daemon 加 Web UI：以 git worktree 隔离各 agent 会话，
 ## 证据(README 行号)
 
 > L3: Crow is a self-hosted daemon and web UI for running AI coding agents — Claude Code, Codex, Cursor, OpenCode and othe
-> L72: `crowd` is the only process you run, and it drives `git`, `tmux`, and the coding agents on the host — so it needs a
-> L97: > Install commands above are macOS/Homebrew; on Linux use your distribution's package manager (e.g. `apt install gi
+> L5: **Why.** One coding agent in one terminal is easy. Five at once is not: each needs its own branch and checkout so th
+> L7: **Who it's for.** Developers who already work with a coding agent and want to run several tickets at once without lo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `53ed77add1fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d91f82dcb736` · [字段定义](../../DATASET.md)*
