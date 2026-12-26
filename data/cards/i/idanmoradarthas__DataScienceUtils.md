@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/idanmoradarthas/DataScienceUtils) · [官网](https://datascienceutils.readthedocs.io/en/latest/) · 个人维护
 
-**给数据科学项目提供常用指标计算与可视化方法**
+**为数据科学项目提供 scikit-learn 扩展方法与可视化工具的 Python 包**
 
-一个扩展 Scikit-Learn API 与 Matplotlib API 的 Python 包，提供指标计算与可视化方法：混淆矩阵、ROC 与 Precision-Recall 曲线、REC 曲线、学习曲线、概率校准分析、时序方向性指标、错误分析图表与分组错误报告，以及特征可视化、相关特征提取、相关性热图与树状图、特征交互图、PCA 解释方差图等预处理工具。文档站点为 readthedocs，通过 PyPI 与 conda 分发。
+以 Python 包形式发布（PyPI/Anaconda），扩展 Scikit-Learn 与 Matplotlib API，提供度量与预处理两类方法。度量模块覆盖混淆矩阵绘制、ROC/PR 曲线阈值标注、REC 曲线与回归 AUC、时间序列方向性指标、学习曲线与错误分析报告；预处理模块提供特征可视化、相关性提取与树状图、特征交互图、PCA 解释方差图及按标签的统计表。文档托管于 readthedocs。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 扩展 Scikit-Learn API 与 Matplotlib API 提供指标与可视化方法
-- 支持多分类器的 ROC/Precision-Recall 曲线阈值标注（plotly 后端）
-- 按特征值分组生成表格式错误分析报告
-- 特征可视化按数据类型自动选择图表形式
+- 混淆矩阵、ROC/PR 阈值标注曲线、REC 曲线等度量可视化方法
+- 时间序列方向准确率/方向偏差指标
+- 相关性特征提取、相关性热图与树状图
+- 错误分析图表与按特征分组的错误率报告
 
 ## 适用场景
 
-- 评估分类模型时绘制混淆矩阵与各类曲线
-- 数据预处理阶段检查特征分布与特征间相关性
+- 快速绘制分类模型的混淆矩阵与 ROC/PR 曲线
+- 预处理阶段检查特征相关性与缺失值分布
 - 分析模型在哪些特征区间表现不佳
+- 确定 PCA 需保留的主成分数量
 
 ## 场景标签
 
- · 领域:数据科学/机器学习工具
+ · 领域:数据科学/机器学习工具库
 
 ## 证据(README 行号)
 
-> L18: Data Science Utils extends the Scikit-Learn API and Matplotlib API to provide simple methods that simplify tasks an
-> L26: The API of the package is built to work with the Scikit-Learn API and Matplotlib API.
+> L19: Data Science Utils extends the Scikit-Learn API and Matplotlib API to provide simple methods that simplify tasks an
+> L27: The API of the package is built to work with the Scikit-Learn API and Matplotlib API.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `5b48f64833ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1aa54db54588` · [字段定义](../../DATASET.md)*

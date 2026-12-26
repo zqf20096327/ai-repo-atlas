@@ -2,9 +2,9 @@
 
 ⭐ 34 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
 
-**iPhone 端远程查看、对话与停止 Mac 上 coding agent 的工具**
+**从 iPhone 观看、对话和停止 Mac 上编码 agent 的远程控制**
 
-Moonlid 提供 Mac 与 iPhone 之间的远程控制通道：iPhone 上可镜像 Mac 桌面、触控与键盘操作，按住 Talk 通过 AirPods 与 Mac 上的 Skydive agent 对话，并接收 Claude Code 等需要人工介入时的提醒。源码 alpha 形式发布，需 Apple silicon Mac、iOS 16.4+ iPhone、Xcode 与 XcodeGen 从源码编译安装；免费开发者签名七天过期需续签。是 MeowDisplay 的 GPL-3.0 fork。
+Moonlid 由 Mac 端与 iPhone 端应用组成，通过屏幕镜像与远程输入让用户在 iPhone 上查看并控制 Mac，提供触控、键盘、按住说话（经 AirPods 与 BlackHole 音频路由）与 agent 提醒等功能。仅以源码形式分发，需 Apple silicon Mac（macOS 14+）、iOS 16.4+ iPhone、Xcode 与 XcodeGen 从源码构建；免费签名证书下的 iPhone 应用每七天需重新签名。远离 Wi-Fi 时需自备 Tailscale 或自建 relay，项目本身不托管。为 MeowDisplay 的 GPL-3.0 fork。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Moonlid 提供 Mac 与 iPhone 之间的远程控制通道：iPhone 上可镜像 
 
 ## 能力要点
 
-- iPhone 端镜像与控制 Mac 桌面（触控、键盘）
-- 按住 Talk 通过 AirPods 与 Mac 上的 agent 语音对话
-- Claude Code 需要介入或完成时向 iPhone 推送提醒
-- 配合 Ollama 本地模型可预览 agent 动作而不执行
+- iPhone 镜像与远程控制 Mac 桌面（触控、键盘、按住说话）
+- agent 提醒：Claude Code 需要确认或完成时在 iPhone 上发出提示
+- 通过 Skydive/ChatGPT 或本地 Ollama 模型预览 agent 操作
+- 支持合盖运行（Availability/Extend）与 Tailscale 远程访问
 
 ## 适用场景
 
-- 离开 Mac 时从 iPhone 监看并操作 coding agent
-- 通过语音向 Mac 上的 agent 下达任务或打断
-- 合盖状态下保持 agent 运行并在 iPhone 上查看窗口
+- 离开电脑时用 iPhone 查看并干预 Mac 上运行的编码 agent
+- 通过语音经 AirPods 向 Mac 上的 agent 下达指令
+- Mac 合盖运行 agent 任务时在 iPhone 上监控窗口
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Moonlid 提供 Mac 与 iPhone 之间的远程控制通道：iPhone 上可镜像 
 
 ## 证据(README 行号)
 
-> L4:  See and control your Mac from your iPhone.
-> L18: Moonlid is a source-only alpha. You’ll need a Mac with Apple silicon (macOS 14+), an iPhone (iOS 16.4+), a USB cabl
-> L51: 3. Open the agent tray. **Manual desktop** gives you direct control. Choose **Skydive** if it's set up in ChatGPT o
+> L4:  See your Mac on your iPhone. Hold Talk and use your AirPods to control it.
+> L12:  Touch and the keyboard work on their own. Talk needs OpenAI's Skydive and a one-time microphone setup on your Mac.
+> L73: In Moonlid on the Mac, open **Settings → System**, turn on **Alert my iPhone when an agent needs me**, and choose *
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ed3ccfaa2524` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b6ec951270d9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Pedal-Intelligence/saypi-userscript) · [官网](https://www.saypi.ai/) · 组织维护
 
-**为 Pi/Claude/ChatGPT 提供免手语音交互的浏览器扩展**
+**为 Pi/Claude/ChatGPT 网页端添加免手语音交互的浏览器扩展**
 
-Say, Pi 是一款浏览器扩展，为 Pi.ai、Claude.ai 与 ChatGPT 添加多语言语音交互：用 Silero VAD（ONNX 模型）做实时语音活动检测，通过 OpenAI Whisper 做多语言语音转写（自动检测语言），并经 ElevenLabs 合成语音朗读回复。技术上采用 TypeScript、XState 状态机与事件驱动架构，构建产物小于 2MB，支持 Chrome/Edge/Firefox/Safari 的分级兼容。用户从浏览器扩展商店安装；源码公开可见，但为专有软件，未授权修改与分发。
+三层架构中的客户端组件：在 Pi.ai、Claude.ai、ChatGPT 网页上注入语音能力。语音检测用 Silero VAD（ONNX Runtime Web 运行），语音识别经 OpenAI Whisper 转写并自动检测语言，TTS 提供多语音选项并按浏览器适配播放方式（Chrome Offscreen Documents 等）。针对不同聊天平台有可插拔实现与渐进式 DOM 观察。用户可从 Chrome Web Store/Firefox Add-ons 安装；开发者需 Node.js ≥22 与 Python 3.11 从源码构建。注意：声明为专有软件，源码公开但未授权修改与分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Say, Pi 是一款浏览器扩展，为 Pi.ai、Claude.ai 与 ChatGPT 添加多�
 
 ## 能力要点
 
-- Silero VAD 实时语音检测与自然分段（ONNX 模型）
-- OpenAI Whisper 多语言转写，自动检测语言
-- 支持 Pi.ai、Claude.ai、ChatGPT 三个平台的语音输入与 TTS
-- 30+ 界面语言，提供翻译工作流工具
+- Silero VAD 实时语音活动检测（ONNX 模型，WASM 加速）
+- OpenAI Whisper 转写，支持多语言与自动语言检测
+- 针对 Pi.ai/Claude.ai/ChatGPT 的可插拔聊天平台适配层
+- Chrome/Edge/Firefox 完整支持，Safari 部分支持并有兼容矩阵
 
 ## 适用场景
 
-- 在浏览器里免打字与 Pi/Claude/ChatGPT 对话
-- 多语言环境下用语音与 AI 聊天并听读回复
--  hands-free 场景（边做其他事边与 AI 交谈）
+- 在网页上与 AI 聊天机器人免手打字对话
+- 用语音对 Claude.ai 或 ChatGPT 进行多语言听写
+- 在 Chrome 与 Firefox 桌面端获得一致的语音输入输出体验
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Say, Pi 是一款浏览器扩展，为 Pi.ai、Claude.ai 与 ChatGPT 添加多�
 
 > L7: Say, Pi is a browser extension that brings multilingual voice capabilities to AI chatbots. Built with enterprise-gra
 > L43: - **OpenAI Whisper integration** for high-quality transcription
-> L262: **What gets translated:**
+> L272: **This is proprietary software.** The source code is publicly visible for transparency and security review, but is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `172f0a67eb5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9b852643eddb` · [字段定义](../../DATASET.md)*

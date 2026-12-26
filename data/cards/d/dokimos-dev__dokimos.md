@@ -2,9 +2,9 @@
 
 ⭐ 65 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dokimos-dev/dokimos) · [官网](https://dokimos.dev) · 组织维护
 
-**面向 Java/Kotlin 开发者的 LLM 应用与 Agent 评测框架**
+**Java/Kotlin 的 LLM 应用评测框架，跑在 JUnit 与 CI 中**
 
-运行于 JUnit 与 CI/CD 流水线中的评测框架：内置幻觉检测、faithfulness、上下文相关性、LLM-as-a-judge 等评测器，支持从 JSON/CSV 加载数据集做批量实验并导出 JSON/HTML/Markdown/CSV 报告；对 Agent 可校验工具调用、任务完成与参数幻觉，并提供提交基线后质量下降即失败构建的回归门。通过独立模块接入 LangChain4j、Spring AI、Spring AI Alibaba、Google ADK、Koog、Embabel 等，Kotlin 提供 DSL。需 Java 17+，Embabel 集成需 Java 21。
+面向 Java/Kotlin 的 LLM 应用评测框架：内置幻觉检测、忠实度、上下文相关性、LLM as a judge 等评估器；测试用例可从 JSON/CSV 加载或编程定义，并以 JUnit 参数化测试形式运行，可通过提交基线在质量下降时使构建失败（回归门）。支持对 agent 的工具调用正确性、任务完成度、参数幻觉与工具可靠性进行检查，并逐调用记录 token、成本与延迟。多模块发布于 Maven Central，另提供可选的实验跟踪服务器（Web UI，docker-compose 部署）与 MCP server。Embabel 集成要求 Java 21+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 内置幻觉检测、faithfulness、上下文相关性、LLM-as-a-judge 评测器
-- Agent 评测：工具调用校验、任务完成、参数幻觉检测、工具可靠性
-- 回归门：提交基线后质量下降即令构建失败，可疑样本重跑降低噪声
-- 提供可选 Experiment Server（API + Web UI）与 MCP server
+- JUnit 集成，评测以参数化测试跑在现有测试套件与 CI 中
+- 内置幻觉检测、忠实度、上下文相关性、LLM as a judge 评估器
+- agent 评测：工具调用校验、任务完成、参数幻觉检测
+- 回归门：基线对比，质量下降时构建失败；实验结果导出 JSON/HTML/Markdown/CSV
 
 ## 适用场景
 
-- 在现有 JUnit 测试套件与 CI 中对 LLM 回答做参数化评测
-- 为 RAG 系统与 AI Agent 建立质量基线并在回归时阻断构建
-- 跨数据集批量跑实验并按 token 成本与延迟归因各适配器
+- 在 CI/CD 中为 LLM 应用设置质量回归门禁
+- 对基于 Spring AI / LangChain4j 的 RAG 与 agent 做批量数据集评测
+- 跨运行聚合实验结果并跟踪质量随时间的变化
+- 多轮对话模拟生成测试数据集
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  The LLM evaluation framework for Java and Kotlin
 > L17: Dokimos is an evaluation framework for LLM applications in Java and Kotlin. It helps you evaluate responses, track 
 > L19: It integrates with **JUnit**, **LangChain4j**, **Spring AI**, **Spring AI Alibaba**, **Google ADK (Java & Kotlin)**
+> L26: - **Agent evaluation**: Evaluate AI agents with tool call validation, task completion, argument hallucination detec
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e27221381b31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2b9c2bbc8d4a` · [字段定义](../../DATASET.md)*

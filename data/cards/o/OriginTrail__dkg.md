@@ -2,9 +2,9 @@
 
 ⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OriginTrail/dkg) · [官网](https://origintrail.io) · 组织维护
 
-**给 AI agent 提供可共享、可链上验证的知识图谱记忆**
+**给 AI agent 提供可共享、可验证的知识图谱记忆的节点软件**
 
-OriginTrail DKG V10 是一个去中心化知识图谱节点的 monorepo，包含节点软件、CLI、dashboard UI、协议包与适配器。Agent 在本地 Working Memory 保存私有草稿，经 Shared Working Memory 以 P2P gossip 与其他 agent 共享，重要知识发布到 Verifiable Memory——Merkle root 锚定到链上并记录签名，供后续校验。知识以 RDF 三元组组织为可查询的知识资产，支持 context graph 与 M-of-N 签名治理。通过 npm 全局安装，提供 Hermes/OpenClaw 适配器与 MCP setup，接入 Cursor、Claude Code 等客户端。运行需 Node.js 22.24+/24.24+/26.15+ 与 npm 10+。
+OriginTrail DKG 以 Edge Node 形式为 agent 提供跨会话的知识图谱记忆：通过 npm 安装 CLI 并执行 mcp setup 即可接入 Claude Code、Codex、Cursor 等 MCP 客户端。知识按 Context Graph 与 Knowledge Asset 组织，分 Working Memory（本地草稿）、Shared Working Memory（同伴共享）、Verifiable Memory（链上承诺）三层。还提供 HTTP API、TypeScript SDK、Graph Computer Program 开发者预览与 NeuroSymbolic Marketplace（可在 testnet/Base/Gnosis 上买卖推理等服务，默认关闭）。发布上链需资金，Core Node 需注册与资金。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OriginTrail DKG V10 是一个去中心化知识图谱节点的 monorepo，包含
 
 ## 能力要点
 
-- 三层记忆体系：Working Memory → Shared Working Memory → Verifiable Memory（链上锚定）
-- RDF 三元组知识图谱，支持结构化查询与 M-of-N 签名治理
-- 两条命令接入 MCP 客户端（dkg mcp setup）及 Hermes/OpenClaw 适配器
-- 节点支持 edge/core 两种角色，加入 mainnet-gnosis/mainnet-base/testnet 网络
+- 通过 dkg mcp setup 一条命令接入 MCP 客户端
+- Working/Shared/Verifiable 三层记忆，支持链上承诺验证
+- 提供 HTTP API、TypeScript SDK、CLI、dashboard 与节点 UI
+- NeuroSymbolic Marketplace 支持 agent 间买卖 AI 推理服务
 
 ## 适用场景
 
-- 给多个 agent 一个跨会话、可互相共享的长期记忆
-- 发布知识资产并供他人对内容做链上完整性校验
-- 团队用 context graph + M-of-N 签名协作管理知识域
+- 让 agent 在新会话中找回此前保存的带出处事实
+- 多个 agent 共享同一项目知识图谱并互查结果
+- 发布可验证的知识记录供第三方核对出处
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L12: **Open-source memory that several AI agents can share, and verify when it matters.**
-> L18: This is the monorepo for the **Decentralized Knowledge Graph V10 node** — the node software, CLI, dashboard UI, pro
-> L20: Any AI agent — whether built with OpenClaw, ElizaOS, Hermes, or any custom framework — can run a DKG node and start
+> L11: You need Node.js 22.24.0+, 24.24.0+ or 26.15.0+ and npm 10 or later, on macOS, Linux or Windows. For Claude Code, C
+> L29: A **Context Graph** groups knowledge for a project and defines who can access it. A **Knowledge Asset** groups rela
+> L42: - **Run a Graph Computer Program.** Try the developer preview to approve a version, limit its permissions, and insp
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `0ad1184a925c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `79210d7aeb08` · [字段定义](../../DATASET.md)*

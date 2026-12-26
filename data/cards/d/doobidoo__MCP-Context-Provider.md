@@ -2,9 +2,9 @@
 
 ⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/doobidoo/MCP-Context-Provider) · 个人维护
 
-**为 Claude 提供跨会话持久上下文与规则的 MCP 服务器**
+**为 Claude 提供跨会话持久化工具上下文与习得规则的 MCP 服务器**
 
-TypeScript 编写的 MCP 服务器（stdio + HTTP），向 Claude Desktop 与 Claude Code 注入两类内容：手工编写的静态 Context（工具规则、语法偏好、自动修正）与从会话中提炼、带置信度评分的 Instinct。提供 mcp-cp CLI 管理 instinct 审批生命周期，13 个 MCP 工具覆盖读取、合并、审批、同步；可选 Memory Bridge 与 mcp-memory-service 同步实现跨机器迁移。需从源码 npm 构建运行，候选 instinct 须人工批准后生效。
+TypeScript 编写的 MCP 服务器，为 Claude Desktop 与 Claude Code 提供两类持久化内容：人工编写的 Context（静态工具规则，按 glob 匹配工具类别注入）与从会话中蒸馏出的 Instinct（带置信度评分，须经人工批准后生效）。提供 stdio 与 HTTP 两种传输、13 个 MCP 工具、mcp-cp CLI 管理生命周期，并可通过 Memory Bridge 同步到 mcp-memory-service 跨机器使用。支持 .mcpb 包与插件市场安装，存储路径解析不依赖启动目录。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ TypeScript 编写的 MCP 服务器（stdio + HTTP），向 Claude Desktop 与 Cl
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Context（静态规则）与 Instinct（置信度评分的学习规则）双层注入机制
-- 13 个 MCP 工具 + mcp-cp CLI 管理 instinct 审批与合并
-- /instill 技能从会话中提炼候选规则，须人工批准后激活
-- 可选 Memory Bridge 与 mcp-memory-service 跨机器同步
+- Context 与 Instinct 双机制：静态规则与带置信度的习得规则分离管理
+- Instinct 须人工批准才注入，CLI 提供 approve/reject/import 生命周期管理
+- 支持 stdio 与 HTTP 传输，HTTP 默认仅绑定本机并要求 Bearer key
+- 可选 Memory Bridge 与 mcp-memory-service 同步，支持跨机器迁移
 
 ## 适用场景
 
-- 避免每次新对话重新向 Claude 说明工具使用规范
-- 把会话中纠正过的错误模式固化为可复用规则
-- 多台机器之间同步上下文规则库
+- 避免每次新对话都重新向 Claude 交代工具使用规则
+- 把多个会话中总结出的经验规则沉淀为可复用配置
+- 在多台机器间同步同一套工具上下文
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `50fb02bdde67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a81d16a88b2e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 1,833 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/undertheseanlp/underthesea) · [官网](http://undertheseanlp.com) · 组织维护
 
-**内置越南语 NLP 能力的开源 Agentic AI 工具包**
+**面向开发者的越南语 NLP 与多供应商 AI Agent 工具包**
 
-Underthesea 自 v9.3.0 起定位为开源 Agentic AI Toolkit：提供多 Provider 的 AI Agent（零外部依赖，仅用 Python stdlib 与 LLM API 通信），支持流式输出、工具调用（12 个内置工具）、多会话管理、自动追踪（本地 trace 及 Langfuse），并可将 Agent 通过 A2A 协议（JSON-RPC over HTTP+SSE）以 ASGI 应用形式对外服务。同时保留越南语 NLP 模块套件，涵盖分句、分词、词性标注、命名实体识别、情感分析、翻译、TTS、ASR 等流水线。面向越南语 NLP 使用者与 Agent 开发者，以 pip 包分发。
+开源 Python 工具包，v9.3.0 起定位为带越南语 NLP 能力的 Agentic AI 工具集。Agent 模块零外部依赖（仅 Python stdlib 的 urllib+json），提供 OpenAI/Azure/Anthropic/Gemini 多供应商接入、流式输出、工具调用（12 个内置工具）、多会话上下文交接与自动本地追踪（可选 Langfuse），并支持经 A2A 协议以 ASGI 应用形式对外服务。NLP 模块提供分句、分词、词性标注、NER、关键词抽取、情感分析、翻译、TTS、ASR 等流水线。通过 pip 安装。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Underthesea 自 v9.3.0 起定位为开源 Agentic AI Toolkit：提供多 Provide
 
 ## 能力要点
 
-- 多 Provider Agent：OpenAI/Azure OpenAI/Anthropic Claude/Google Gemini，零外部依赖实现
-- 12 个内置工具（计算器、网络搜索、Wikipedia、文件 I/O、shell、Python 执行）
-- A2A 协议服务化：AgentCard 发现、工具调用实时流式返回
-- 越南语 NLP 流水线：分词、NER、情感分析、ASR、TTS 等 15 项功能
+- 多供应商 Agent 支持：OpenAI、Azure OpenAI、Anthropic Claude、Google Gemini，零外部依赖
+- 12 个内置工具与自定义工具调用
+- 自动本地追踪与可选 Langfuse 集成
+- 16 项越南语 NLP 流水线（分词/NER/情感分析/ASR/TTS 等）
 
 ## 适用场景
 
-- 构建可调用工具并支持多会话的 AI Agent 应用
-- 将 Agent 以 A2A 协议暴露为可发现的服务端点
-- 对越南语文本做分词、NER、情感分析等 NLP 处理
+- 构建接入多家 LLM 供应商的 Python Agent 应用
+- 对越南语文本做分词、NER、情感分析等处理
+- 通过 A2A 协议将 Agent 暴露为 HTTP 服务
 
 ## 场景标签
 
-`Agent 框架` `语音合成` `语音识别` · 领域:Agent 开发
+`语音合成` `语音识别` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7edfe2f101bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `43067dfe51ac` · [字段定义](../../DATASET.md)*

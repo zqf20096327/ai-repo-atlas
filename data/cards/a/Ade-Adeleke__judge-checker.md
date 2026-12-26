@@ -2,9 +2,9 @@
 
 ⭐ 72 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
-**检验 LLM 评分是否可信并校正其评分的评测校验工具**
+**校验 LLM judge 是否可信并修正其评分的评测工具**
 
-面向已有 LLM-as-judge 评测流程的校验库：以人类标注为基准，计算 judge 与人的一致性（Cohen/加权 kappa、Krippendorff's alpha）与跨次运行一致性（flip rate、Fleiss kappa），支持 pass/fail、序数、名义与 pairwise 四种量表及多标注者共识；按 judge 误差率校正测试集通过率，并输出含置信区间的 judge card（JSON/Markdown/HTML/badge）。提供 validate/estimate/probe/report 等 CLI 子命令与 Python API，可经 --fail-under-kappa 接入 CI 门禁；带 [llm]/[html] 可选扩展。
+以 Python 库与 CLI 形式提供的 judge 校验工具：将已有 judge 判定与人工标注对比，计算 kappa、Krippendorff's alpha 等一致性指标与置信区间，支持 binary/ordinal/nominal/pairwise 四种量表及多标注者共识比较；可经 YAML 描述 judge 并统计跨运行一致性与修正后通过率，探测位置/长度/自偏好偏差。每次运行生成 judge card（JSON/Markdown），可转 HTML 报告或 shields.io 徽章，并提供 GitHub Actions 门禁工作流。正确率修正仅限二值标签。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- validate 命令对四种量表与多标注者场景计算一致性统计与置信区间
-- 按灵敏度/特异度校正 judge 的原始通过率并给出区间与样本量建议
-- probe 子命令检查 judge 的位置/长度/自偏好偏差
-- adapters 读取 Promptfoo、Inspect、DeepEval、MLflow 中的既有 judge 结果
+- 与人工标注的一致性校验（kappa/alpha，含 95% CI），支持四种量表与多标注者
+- 基于灵敏度/特异度修正 judge 的原始通过率，含 Youden's J 护栏
+- judge card 输出 JSON/Markdown/HTML/README badge，同输入同种子产出逐字节一致
+- 适配 Promptfoo、Inspect、DeepEval、MLflow 中已有 judge，提供 pass@k/pass^k 与 GitHub Actions 门禁
 
 ## 适用场景
 
-- 把 judge 卡片与 kappa 门禁接入 CI，防止评分质量回退
-- 校准 LLM judge 后修正测试集上的通过率偏差
-- 检查 judge 在重复运行下的判分稳定性
+- 上线前用人工标注校验 LLM judge 是否可信
+- 在 CI 中按 kappa 阈值门禁拉取请求
+- 修正 judge 评估得到的偏置通过率
+- 检测 judge 的跨运行一致性与位置/长度偏差
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: Every eval tool asks an LLM for a score. judge-checker tells you whether to believe it.
-> L11: > a YAML file and get agreement, consistency across runs and a pass rate corrected for the
+> L15: > (`pip install "judge-checker[html]"`). Adapters read the judges you already run in Promptfoo,
 > L16: > Inspect, DeepEval and MLflow (`judge_checker.adapters`). For agents, `judge-checker reliability`
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0bc21250f5af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca451683aba2` · [字段定义](../../DATASET.md)*

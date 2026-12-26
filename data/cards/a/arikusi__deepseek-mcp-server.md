@@ -2,9 +2,9 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arikusi/deepseek-mcp-server) · [官网](https://mcp.tahirl.com) · 个人维护
 
-**给 MCP 客户端接入 DeepSeek 模型的 MCP 服务器**
+**让 MCP 客户端接入 DeepSeek 模型的服务器**
 
-以 TypeScript 编写的 MCP 服务器，向 Claude Code、Gemini CLI、Cursor 等 MCP 兼容客户端暴露 deepseek_chat、deepseek_fim、deepseek_sessions 三个工具与 3 个资源。支持多轮会话（内存 session 存储）、思考模式、函数调用（最多 128 个工具定义）、JSON Schema 校验输出（带修复重试与 ReDoS 防护）、模型回退与熔断、峰谷费率成本追踪。提供托管端点（BYOK 免安装）与本地 npx/stdio、HTTP、Docker 多种运行方式，需 DeepSeek API key。
+将 DeepSeek V4.1（deepseek-flash 与 deepseek-v4-pro，1M 上下文）封装为 MCP 服务器，向 Claude Code、Gemini CLI、Cursor 等 MCP 兼容客户端暴露 deepseek_chat、deepseek_fim、deepseek_sessions 工具与 3 个资源。支持多轮会话、思考模式、最多 128 个工具定义的 function calling、JSON Schema 校验输出、峰值/低谷费率成本追踪。可通过托管端点免安装使用（BYOK），也可经 npm 全局安装或源码构建，提供 Dockerfile 与 HTTP 传输自托管。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- deepseek_chat/deepseek_fim/deepseek_sessions 三个 MCP 工具与 models/config/usage 三个资源
-- JSON Schema 校验输出，带修复重试与正则 ReDoS 防护
-- 峰谷费率缓存命中/未命中成本追踪与模型回退熔断
-- 托管端点 BYOK 免安装，本地支持 stdio/HTTP/Docker
+- 以 MCP 工具形式暴露 DeepSeek 聊天、FIM 补全与会话管理
+- function calling 支持最多 128 个工具定义与多轮工具结果回传
+- JSON Schema 输出校验，带有限修复重试与 ReDoS 时间上限
+- 按峰值/低谷费率与缓存命中拆分计算成本
 
 ## 适用场景
 
-- 在 Claude Code 或 Gemini CLI 中通过 MCP 调用 DeepSeek 对话与思考模式
-- 用 FIM 工具做代码补全
-- 需要结构化 JSON 输出并按 schema 校验的模型集成
-- 按峰谷费率追踪团队 DeepSeek API 用量成本
+- 在 Claude Code 或 Gemini CLI 中直接调用 DeepSeek 模型
+- 让 MCP 客户端获得结构化 JSON 输出能力
+- 为代码编辑器客户端配置 FIM 代码补全
+- 追踪团队调用 DeepSeek 的 token 与费用明细
 
 ## 场景标签
 
-`代码生成` · 领域:编码与开发
+`代码生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  MCP server for DeepSeek (deepseek-flash and deepseek-v4-pro, 1M context) with multi-turn sessions, function calling
 > L15:  Compatible with Claude Code, Gemini CLI, Cursor, Windsurf, and any MCP-compatible client.
-> L76: - **Function Calling**: OpenAI-compatible tool use with up to 128 tool definitions
+> L91: * **MCP Compatible**: Works with any MCP-compatible CLI (Claude Code, Gemini CLI, etc.)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `bad32e37e811` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `dd889b302046` · [字段定义](../../DATASET.md)*

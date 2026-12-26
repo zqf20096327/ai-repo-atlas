@@ -2,15 +2,15 @@
 
 ⭐ 39 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vincenzo-afk/ReconGPT) · [官网](https://recon-gpt.vercel.app) · 个人维护
 
-**给安全分析师的证据优先被动 OSINT 案卷工具，含 AI 助手**
+**面向安全分析师的被动 OSINT 侦察案卷系统，带 AI 分析助手**
 
-面向授权范围内的攻击面调查：接受域名、IP、URL、邮箱、用户名、组织、电话或 ASN 作为目标，按目标类型选择适用的被动采集器（共 40 个模块，如证书透明、DNS、WHOIS、Shodan、VirusTotal 等），通过 SSE 实时流式展示采集进度。产出带证据质量标签（direct/corroborated/context/lead）、来源计数、时效与限制的发现，配实体图谱与 JSON/Markdown/HTML 报告导出。含 AI 聊天助手，需自建 MySQL 数据库与 OAuth 配置。
+面向授权渗透测试前期的侦察工作：接受域名、IP、URL、邮箱、用户名、组织、电话或 ASN，运行 52 个被动收集模块（证书透明、DNS、WHOIS、威胁情报等），通过 SSE 实时流式返回发现，按 direct/corroborated/context/lead 四级标注证据质量，并提供实体关系图与 Markdown/CSV/STIX 2.1 等导出格式。交叉分析规则为确定性实现，不依赖 AI 提供商；AI 分析师基于本次运行的存量证据回答，可指向本地 OpenAI 兼容端点。需 Node 22、pnpm 与 MySQL 兼容数据库；CLI 模式可脱离数据库与 AI 运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 40 个被动采集模块，按目标类型自动选择
-- 发现携带证据质量标签（direct/corroborated/context/lead）与来源出处
-- SSE 实时流式呈现长时间采集运行进度
-- 实体图谱、历史差量对比与 JSON/Markdown/HTML 案卷报告导出
+- 52 个被动收集模块 + 1 个默认关闭的直接检查，按目标类型选择模块
+- 证据质量分级（direct/corroborated/context/lead）与来源健康追踪
+- AI 分析师仅基于本 run 存量证据回答，引用不存在或编造的 CVE/主机名会被标记
+- 导出支持 Markdown、CSV、GEXF、STIX 2.1 等，CLI 可配合 CI 做变更监控
 
 ## 适用场景
 
-- 对授权目标做被动侦察并保留证据与缺口记录
-- 梳理域名/IP/用户名等公开信息之间的实体关联
-- 生成带证据账本与限制说明的可交付调查报告
+- 授权渗透测试前收集目标攻击面的公开证据
+- 按预设（攻击面/Web 应用/漏洞/邮件品牌）做被动侦察
+- 定时任务中监控目标资产的公开信息变化
+- 在实体图谱中从已有发现出发做关联调查
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+`网络安全` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L18: ReconGPT is built for the first practical question in an investigation: **what can be corroborated from public info
-> L22: ReconGPT does not present a source snippet as proof. Findings carry evidence-quality and lead-status labels, source
-> L120: The registry contains **40 passive modules**. Selectors are target-aware: a phone module will not run for a domain
+> L46: After collection, `server/recon/deep/correlation.ts` joins findings that mean more together than alone. For example
+> L122: - Without an AI provider, or when one fails, the analyst answers from the evidence by fixed rules and says so.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `a9f273eef0b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8cab89812025` · [字段定义](../../DATASET.md)*

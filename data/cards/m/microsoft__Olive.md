@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Olive) · [官网](https://microsoft.github.io/Olive/) · 组织维护
 
-**微软的 ONNX 模型优化工具链：量化/转换/微调适配多硬件**
+**微软的 ONNX Runtime 模型优化工具：微调/量化/压缩模型**
 
-面向 ONNX Runtime 的模型优化工具包：给定模型与目标硬件（CPU/GPU/NPU），自动组合量化、图优化等技术，在精度与延迟约束下产出用于云端或边缘推理的 ONNX 模型。提供 olive-ai pip 包与 Olive CLI，自动优化器可从 Hugging Face 拉取模型（如 Qwen2.5-0.5B）执行 GPTQ int4 量化并优化 ONNX 图；Llama、Phi、Qwen、Gemma 等主流架构开箱支持，其他架构可通过 io_config 接入。含遥测数据收集。
+面向 ONNX Runtime 的模型优化工具包：输入模型与目标硬件，在精度、延迟等约束下自动组合量化（如 GPTQ）、图捕获与图优化等技术，输出适用于云端或边缘推理的 ONNX 模型。支持微调、转换、量化与优化流程，提供 CLI 与 Notebook 用法，内置对 Llama、Phi、Qwen、Gemma 等常见架构的开箱优化，其他架构可通过 io_config 配置。示例演示从 Hugging Face 获取模型并量化为 int4，随后在 ONNX Runtime 上推理。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 自动优化器：拉取 HF 模型→GPTQ int4 量化→ONNX 图捕获与优化
-- Olive CLI 命令行工作流，支持 PowerShell
-- 面向 CPU/GPU/NPU 多硬件的优化技术组合
-- Llama/Phi/Qwen/Gemma 等架构开箱支持，可扩展 io_config
+- olive optimize 自动完成模型获取、GPTQ int4 量化、ONNX 图捕获与优化
+- 支持 CPU、GPU 与 NPU 目标硬件
+- 开箱支持 Llama、Phi、Qwen、Gemma 等架构，其他架构可经 io_config 配置
+- 提供 CLI 与 Jupyter Notebook 两种使用方式
 
 ## 适用场景
 
-- 把 Hugging Face 上的 LLM 量化为 int4 ONNX 模型部署
-- 针对特定硬件在精度/延迟约束下做模型优化
-- 通过 CLI 批量优化模型用于边缘设备推理
+- 把 Hugging Face 模型量化为 int4 后部署到边缘设备
+- 在 NPU/GPU 上优化模型以满足延迟与精度约束
+- 微调并优化小语言模型（如 DeepSeek R1）
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `微调` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L8: Given a model and targeted hardware, Olive (abbreviation of **O**nnx **LIVE**) composes the best suitable optimizati
-> L95: Olive can automatically optimize popular model *architectures* like Llama, Phi, Qwen, Gemma, etc out-of-the-box - s
+> L6: ## AI Model Optimization Toolkit for the ONNX Runtime
+> L10: Given a model and targeted hardware, Olive (abbreviation of **O**nnx **LIVE**) composes the best suitable optimizat
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `e3f213e648eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3ef84f949619` · [字段定义](../../DATASET.md)*

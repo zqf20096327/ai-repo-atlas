@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/cobriensr/Options-Strike-Calculator) · [官网](https://theta-options.com/) · 个人维护
 
-**给 0DTE SPX 期权交易者提供定价计算与市场数据分析的平台**
+**面向 0DTE SPX 期权交易者的分析与 AI 图表解读平台**
 
-面向 SPX/SPY 0DTE 期权交易的单人使用平台：基于 Black-Scholes 生成 delta 目标行权价表、铁鹰/BWB 盈亏与 PoP 计算，结合 9,102 天历史 VIX-SPX 区间数据给出 delta 上限建议；并接入 Schwab、Unusual Whales、GEXBot 实时数据展示 dealer gamma、资金流、日内异动提醒与持仓跟踪。AI 部分通过 Claude Opus 4.7 读取 Periscope 截图与结构化数据生成交易结构/入场/对冲建议，另带梯度提升模型的 Take-It 概率与 Python ML 研究管线。前端 React 19 + Vite，后端 Vercel Serverless，数据存 Neon Postgres 与 Upstash Redis。
+单所有者使用的 0DTE SPX 期权分析平台：提供 Black-Scholes 定价、delta 目标行权价表、iron condor/BWB 盈亏与 PoP 计算、dealer gamma/敞口仪表盘、盘中异动期权提醒与持仓跟踪；接入 Schwab、Unusual Whales、GEXBot 实时行情，并含 AI 图表解读端点（Claude）与 Python ML 研究管线。前端 React 19 + TypeScript 部署于 Vercel，Python 服务运行于 Railway，数据层为 Neon Postgres 与 Upstash Redis，附 2.5 万+ Vitest 测试。支持访客只读访问。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Black-Scholes 行权价表与铁鹰/BWB P&L、PoP 计算
-- Claude Opus 4.7 图表分析：输出结构/delta/入场/对冲建议
-- 实时 dealer gamma 与异动期权数据流（Schwab/Unusual Whales/GEXBot）
-- 约 25,600 个 Vitest 测试与 43 个 Playwright E2E 用例
+- delta 目标行权价表与 iron condor/BWB 盈亏计算（基于 9,102 天历史 VIX-SPX 数据）
+- dealer gamma/敞口、资金流与 0DTE 希腊字母热图仪表盘
+- Claude Opus 4.7 图表解读端点，注入每周自改进 lessons 管线
+- 梯度提升模型产出 Take-It 概率，sidecar 提供 SHAP 标记
 
 ## 适用场景
 
-- 为当日到期的 SPX/SPY 期权选择行权价与对冲方案
-- 跟踪 dealer gamma 暴露与日内异动资金流
-- 用 AI 读取 Periscope 截图生成入场与管理规则建议
+- 为当日到期的 SPX 期权交易计算行权价与组合盈亏
+- 查看 dealer gamma 定位与盘中异动期权流
+- 上传 Periscope 截图获取 AI 结构/入场/对冲建议
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: # 0DTE Options Strike Calculator
-> L46: Given a SPY/SPX price, VIX, and time, the calculator produces delta-targeted strike tables, full iron condor / BWB 
-> L50: An owner-only AI analyze endpoint reads up to 2 Periscope screenshots (gamma and charm) plus structured flow, GEX, 
+> L3: Production-grade 0DTE SPX options analysis platform: Black-Scholes pricing, AI-powered chart analysis (Claude Opus 4
+> L37: - **AI** — Anthropic Claude Opus 4.7 (chart analysis, weekly lesson curation) with Sonnet 4.6 as its fallback and f
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `37388c5a32a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3acba46dfc35` · [字段定义](../../DATASET.md)*

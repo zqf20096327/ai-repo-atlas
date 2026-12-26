@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · 推送 2026-12-24 · [GitHub](https://github.com/virtuehearts/ceti-node) · [官网](ceti.darknet.ca) · 个人维护
 
-**本地运行的 P2P AI 节点：检索式回答、agent 与签名账本**
+**本地 P2P 问答节点：用本地模型与向量记忆回答并组网共享**
 
-以 Python 发布（约 81 MB zip）的本地节点软件，回答由本地事实库、AIML、向量记忆等多层存储编译而成，目标是服务期零 token 消耗；节点之间通过对等网络与 Tor 选举发现共享签名事实，每次写入记录哈希链签名账本。内置 Mya agent（终端/文件/编辑器/路由架）、PocketTTS 语音、代码工作区与 QEMU 沙箱编码 agent。主测试环境为 Windows + 6 GB 显存的 RTX 3060，支持 Linux/macOS/Windows，标准库实现，无构建步骤。
+一个以 Python（标准库为主）分发的本地节点软件：聊天默认走本地 GGUF 模型，回答由事实库、AIML、向量记忆（EmbeddingGemma 嵌入）等多层本地存储与模型组合生成，并附记忆溯源与签名账目；节点之间经 Tor onion 地址组成 P2P 网络，互传签名事实。内置 Mya 工具 agent、VM 沙箱编码控制台、TTS 语音（PocketTTS）与 Hugging Face 模型下载页。测试以 Windows + 6 GB RTX 显卡为主。面向希望在自有设备上运行、且不带账号体系的个人用户。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多层本地存储（事实库/AIML/向量记忆/签名数据集）编译回答，EmbeddingGemma 768 维向量检索
-- 每次写入生成签名哈希链账本事件，回答附来源 trace
-- Mya agent 支持 OpenAI 兼容端点的路由架，API key 默认 unset、本地 0600 保存
-- 节点经 Tor .onion 地址做 P2P 发现，社区链运行在 Bitcoin 与 regula_core 上
+- 本地多层存储（事实/AIML/向量记忆）与模型组合生成回答，附记忆溯源
+- 节点间经 Tor onion 地址 P2P 发现与签名事实共享
+- 支持从 Hugging Face 下载 GGUF 模型到 models/ 目录
+- 内置 Mya 工具 agent 与 VM 沙箱编码控制台
 
 ## 适用场景
 
-- 在本地硬件上运行不依赖云端的对话与知识节点
-- 让 agent 在 VM 沙箱内执行编码任务并经独立验证器确认
-- 在节点之间点对点共享经签名验证的知识
+- 在自己的电脑上跑本地模型聊天并让回答带知识溯源
+- 把自有节点接入 P2P 网络与他人交换签名事实
+- 用内置 agent 在沙箱里执行编码任务
 
 ## 场景标签
 
-`RAG` `聊天机器人` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `RAG` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L19: CETI is a local brain that answers from what it knows, instead of a model guessing in the moment. The model is the 
-> L86: **Peer to peer is built in.** The Node tab is the network: Lobby, Peers, Private chat, Files, Jobs, Transfers, Serv
-> L95: - **Every tier answers at once.** Facts, AIML cassettes, vector memory, your library, signed datasets — the ladder 
+> L99: |**Models tab**|The model hub. Browse Hugging Face collections (default: `chwoo/uncensored-models`) and download GG
+> L125: **Peer to peer is built in.** The Node tab is the network: Lobby, Peers, Private chat, Files, Jobs, Transfers, Ser
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `bc16a454a5bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `59b1152c89e2` · [字段定义](../../DATASET.md)*

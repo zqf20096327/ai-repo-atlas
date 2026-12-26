@@ -1,10 +1,10 @@
 # mobiledevloperlab/nimotecode
 
-⭐ 24 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护
+⭐ 24 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/mobiledevloperlab/nimotecode) · [官网](https://nimotecode.com/) · 组织维护 · 中文 README
 
-**Android/iOS 移动 IDE：SSH 工作区、编辑器、终端、Git 与 AI Agent**
+**面向 Android/iOS 的移动 IDE：SSH、编辑器、终端、Git 与 AI Agent**
 
-面向本地与 SSH 项目的移动开发工作区，提供四种模式：IDE（文件浏览、拆分编辑器、搜索）、AI（Chat、内置 Agent、MCP 工具、外部 ACP Agent）、终端（构建与交互式 CLI）、Host（断连后恢复远程会话）。AI 部分为可选项，需用户自备 provider 与凭据；免费版含基础 Git、LSP、每日 10 次内置 Agent 任务，Host 会话与高级调试等需 Pro。支持 Android 本地无 root Linux（Ubuntu/Debian/Alpine/Kali），iOS 无本地 Linux。
+运行在 Android、iPhone 和 iPad 上的移动开发工作区，整合 SSH/SFTP 远程文件、代码编辑器、终端、Git 差异查看与 AI Agent 协作，提供 IDE、AI、终端、Host 四种模式；支持本地文件、SSH 主机、Android 无 root 本地 Linux（Ubuntu/Debian/Alpine/Kali）等工作区。AI 功能为可选：自配 provider 的 AI Chat、内置 Agent、MCP 工具与外部 ACP agent。基础功能免费，Host 会话、部分 Git/调试功能需 Pro 订阅，通过应用商店分发。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 四种工作区模式：IDE、AI、终端、Host 远程恢复
-- 内置 Agent 支持 MCP 工具接入与调用审批
-- 通过 SSH 在主机终端运行 Claude Code、Codex 等 Agent CLI
-- Android 无 root 本地 Linux（Ubuntu/Debian/Alpine/Kali）
+- 四种工作模式：IDE 工作台、AI Agent 协作、终端、Host 远程续接
+- SSH/SFTP 远程项目编辑与 Git diff 审查
+- Android 无 root 本地 Linux 环境（Ubuntu/Debian/Alpine/Kali）
+- AI Chat、内置 Agent、MCP 工具与外部 ACP agent 接入，用户自配 provider
 
 ## 适用场景
 
-- 在手机或平板上通过 SSH 继续开发电脑上的项目
-- 委派 AI Agent 修改代码后在移动端审查 diff 并审批
-- 在支持的 Android 设备上本地运行 Linux 开发环境
+- 在手机或平板上通过 SSH 继续电脑上的开发项目
+- 让 AI Agent 在项目上下文中执行修改并审批工具调用
+- 在 Android 设备上运行本地 Linux 环境进行开发命令
+- 断开连接后通过 Host 服务恢复远程终端与 Agent 会话
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L27: NimoteCode is a **mobile IDE for local and SSH projects**. Browse source files, make an edit, run project commands 
-> L44: |**Work with AI in context**|AI Chat, the built-in Agent, MCP tools and compatible external ACP agents.|
-> L146: Connect your own provider and credentials. **Model credits and provider subscriptions are separate from NimoteCode
+> L31: NimoteCode is a **mobile IDE for local and SSH projects**. Browse source files, make an edit, run project commands 
+> L48: |**Work with AI in context**|AI Chat, the built-in Agent, MCP tools and compatible external ACP agents.|
+> L109: 2. **Open a project.** Choose a local folder, connect to a configured SSH host, or explore the Demo workspace. No 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d1f4bbd62cc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9cd24761125b` · [字段定义](../../DATASET.md)*

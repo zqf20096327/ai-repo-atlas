@@ -2,9 +2,9 @@
 
 ⭐ 642 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Indras-Mirror/Xolotl) · [官网](https://indrasmirror.au/blog-xolotl-frontier-models-one-gaming-pc) · 个人维护
 
-**在单台游戏 PC 上运行前沿 MoE 大模型的本地推理引擎与服务器**
+**单张游戏显卡本地运行前沿 MoE 大模型的推理引擎与服务器**
 
-面向 Linux/NVIDIA 消费级显卡的本地 LLM 推理项目：自带多个模型引擎（DeepSeek-V4.1、Qwen4、GLM、ERNIE 等），支持原生 EXL3 与 GGUF 格式及自有 XQ 量化、Kintsugi 修复、专家分层、运行时 LoRA 与投机解码，统一通过 OpenAI/Anthropic 兼容服务器提供。一行脚本安装并按硬件自调优；第二条显卡放置专家层而非切分。限制：XQ/XQ-EXL3 文件需用其自研引擎，不能由上游 llama.cpp/Ollama/LM Studio 读取。
+面向消费级 NVIDIA 显卡的本地 MoE 模型推理引擎与服务器：为 DeepSeek-V4.1、Qwen4-35B-A3B、GLM-5.3 等模型提供专用引擎，支持自研 XQ/XQ-EXL3 量化格式与 GGUF，以 OpenAI/Anthropic 兼容 API 对外服务。附带运行时 LoRA 加载、专家分层到第二张卡、xol-release 任务换卡机制。安装脚本自动下载模型、编译引擎并生成启动器。仅支持 Linux/Windows x86_64 + NVIDIA，MIT 许可。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单张 RTX 4090 上以 1M 上下文运行 Qwen4-35B-A3B（214-264 tok/s）
-- 4090+3060 双卡运行 552B 参数的 DeepSeek-V4.1-Flash（约 60 tok/s、512K 上下文）
-- 一个 OpenAI 与 Anthropic 兼容服务器统一提供多款模型
-- xol-release 机制：模型让出 GPU 给图像生成/训练等任务，完成后带会话上下文返回
+- 单卡 4090 运行 Qwen4-35B-A3B 并支持 1M 上下文
+- 自研 XQ/XQ-EXL3 量化格式与 GGUF 并存
+- OpenAI 与 Anthropic 兼容服务器
+- xol-release：模型让出 GPU 执行外部任务后热恢复会话
 
 ## 适用场景
 
-- 在一张游戏显卡上本地运行超大规模 MoE 模型
-- 用 OpenAI 兼容 API 在本地接入多款模型
-- 让本地大模型在推理间隙调度 GPU 执行绘图、训练等作业
+- 在游戏 PC 上本地运行 552B 参数的 MoE 大模型
+- 通过 OpenAI 兼容 API 在本机提供多个前沿模型服务
+- 让本地大模型在对话中调度 GPU 任务（渲染/训练/构建）
 
 ## 场景标签
 
-`推理引擎` `模型量化` · 领域:训练与推理
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5:  DeepSeek-V4.1-Flash 1214, all 552 billion parameters, on one gaming PC at about 60 tok/s (RTX 4090 + 3060, DSpark; 
 > L22: > - **XQ, XQT and XQ-EXL3 files need Xolotl's engines**, not upstream llama.cpp, Ollama or LM Studio: they use trel
+> L41: It sets up the `xolotl` command, walks you through picking a model for your PC, downloads it from Hugging Face, bui
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `80de4cf65243` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `86a7f8ae96da` · [字段定义](../../DATASET.md)*

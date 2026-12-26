@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · [官网](https://github.com/Kame696/kame-api-rotation-for-agent-zero) · 个人维护
 
-**给 Agent Zero 用户的 API key 轮换插件，避免限流中断**
+**Agent Zero 的免费 API 密钥轮换插件：一密受限自动切换**
 
-以 Agent Zero 插件形式提供的 API key 轮换与故障转移工具：把同一提供商的多个 API key 合成一个池，遇到 429、配额耗尽或无响应时按提供商指定的重试延迟切换到下一个健康 key，并支持在候选模型间竞速取最快回复。健康状态按 provider:model 维度记录，重启后可从磁盘恢复；通过设置界面、聊天命令（/kame 系列）与 API Rotation 页面管理，日志中只出现匿名化的 key 指纹。依赖 Agent Zero v1.14+，无需额外安装包。
+以 Agent Zero 插件形式提供的 API 密钥轮换工具：将多个提供商的多个 API 密钥合并为一个密钥池，当某个密钥达到限额或某个模型响应慢/中断时，自动切换到下一个健康密钥或备用模型，并按提供商声明的 retryDelay/Retry-After 安排休眠。提供竞速机制（先返回者胜）、Agent 状态行与只读查询工具、API Rotation 管理界面及 /kame 系列命令。依赖 Agent Zero v1.14+ 或 V2 线，无需额外安装包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多 key 合一池，429 后按提供商 Retry-After 精确休眠并切换
-- 60 秒窗口选择负载最低的健康 key，并发调用分散到不同 key
-- 延迟/中断的请求同时发给下一个模型或 key，先答先出
-- 提供 /kame 命令、事件时间线与匿名 key 指纹日志
+- 多密钥合并为一个密钥池，按提供商声明的退避时间休眠被拒密钥
+- 竞速机制：回复迟滞/中断时同时请求下一模型，先答者胜
+- 面向 Agent 的状态行（约 100 tokens）与只读工具 kame_state
+- API Rotation 页面、/kame 命令集与 refusal 记录器
 
 ## 适用场景
 
-- 用多个免费额度 key 时避免限流打断 agent 运行
-- 单个 key 偶发超时或卡顿需要自动重试与换 key
-- 多个提供商配置 fallback 模型列表自动接管
+- 用多个免费密钥（如 Gemini 多项目配额）扩展 Agent Zero 的可用额度
+- 某模型经常响应慢或中断时让备用模型自动接管
+- 为团队代理配置多提供商密钥并查看每次回答由哪个模型给出
 
 ## 场景标签
 
- · 领域:LLM 基础设施/插件
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L1: KAME: API key rotation for Agent Zero
 > L3: # 🐢⚡ KAME: free API key rotation for Agent Zero. When one key hits its limit, another answers
-> L86: |**Needs**|Agent Zero v1.14+ or the V2 line — nothing else, no extra package|
-> L119: All your keys, projects and accounts become **one pool** (on Gemini each project brings its own free quota). A `42
+> L189: |🤝 **Delegated execution**|Agent Zero makes the call; KAME picks the key and binds to A0's model layer by shape, s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c21409d3d206` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1e31cc6a9d12` · [字段定义](../../DATASET.md)*

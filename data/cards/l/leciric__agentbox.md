@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leciric/agentbox) · [官网](https://agentbox.linting.dev) · 个人维护
 
-**在本地电脑编排一组 AI 编码 agent 的桌面应用**
+**在本机运行并管理一组 AI 编码 agent 的桌面应用**
 
-在用户自己的电脑上通过 VM 运行多个 AI 编码 agent：每个 agent 获得独立的 Linux 容器（独立网络、Docker、端口、数据库）、独立分支与 worktree，并配有可观看、可接管的桌面与浏览器。一个 lead 聊天负责创建与调度 agent、转交提问、维护项目记忆。agent 在真实应用中测试并保留截图与录屏作为证明。支持 Claude Code、Codex、OpenCode、Cursor、Gemini CLI、GitHub Copilot CLI 六种工具，使用用户自己的账号。Linux 正式支持，macOS/Windows 为 alpha，需 8 GB 内存与 /dev/kvm。
+Electron 桌面应用，在本地 VM 中为每个编码 agent 分配独立的 Linux 容器、git 分支/worktree、端口与数据库，并配一个可远程观看和接管的桌面浏览器环境；一个 lead 聊天负责创建、简报和调度 agent，agent 的工作附带截图、录像、测试运行等证明材料供人工审查合并。支持 Claude Code、Codex、OpenCode、Cursor、Gemini CLI、GitHub Copilot CLI 六种 AI 工具，使用用户自己的账号。Linux x86_64 正式支持，macOS/Windows 为 alpha。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个 agent 独立 Linux 容器：独立网络、Docker 与全部端口
-- lead 聊天调度 agent 并维护跨 agent 的项目记忆
-- agent 以截图/录屏/测试运行/diff 作为工作证明供审查后合并
-- 手机扫码配对，可实时跟进并合并
+- 每个 agent 独立 Linux 容器（网络、Docker、端口隔离），可快照/分叉/暂停
+- 每 agent 配可观看、可接管的桌面与浏览器
+- lead 聊天统一调度 agent，项目记忆跨 agent 共享
+- 工作附带录像、截图、测试运行等证明，一页审查后合并
 
 ## 适用场景
 
-- 在自己的电脑上并行运行多个编码 agent 开发同一项目
-- 通过 lead 对话统一指挥多个 agent 而非开多个终端
-- 审查 agent 附带的录屏与测试证明后再合并代码
+- 在本地并行运行多个编码 agent 而互不冲突
+- 通过单一聊天窗口指挥多个 agent 完成开发任务
+- 审查 agent 的录像/截图/diff 证明后再合并代码
+- 用手机二维码配对远程跟进并回答 agent 提问
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  An open-source app that runs a team of AI coding agents on your own computer, each with a Linux machine of its own,
-> L18: Tell a project's **lead** what you want. It starts the agents the work needs, each one Claude
-> L68: ||AgentBox|T3 Code|Conductor|Claude Squad|Vibe Kanban|Codex cloud|
+> L45: - **Six AI tools, your own accounts.** Claude Code, Codex, OpenCode, Cursor, Gemini CLI and GitHub Copilot CLI in t
+> L48: - **Local and open.** Agents run in a VM on your own computer, with the CPUs and memory you give it,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0ac8c6028bdd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c8f450affef0` · [字段定义](../../DATASET.md)*

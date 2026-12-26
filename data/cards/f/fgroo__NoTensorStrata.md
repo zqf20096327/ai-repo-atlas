@@ -2,9 +2,9 @@
 
 ⭐ 31 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fgroo/NoTensorStrata) · 个人维护
 
-**面向 AMD RDNA2 消费级显卡的本地 LLM 推理运行时**
+**面向消费级 AMD RDNA2 GPU 的 LLM 本地推理工具**
 
-Strata 的一个 fork，为消费级 AMD RDNA2（gfx1030 等）显卡调优的 LLM 推理引擎：内置 RDNA2 内核、NVFP4 KV cache、RAM KV streaming、DFlash2 推测解码与 256K 默认上下文，默认开启视频/图像输入。通过 CLI 完成交互式模型下载（Hugging Face 固定提交、SHA-256 校验）与配置，以 OpenAI 兼容 API 在本地端口提供服务；自带基准门禁协议与自适应调参工具。支持三款模型，其余需克隆上游。
+Strata 的 fork，针对消费级 AMD RDNA2/RDNA1 显卡（如 RX 6800 16 GB）提供 llama.cpp 系推理配置与优化内核，支持 5 个指定模型家族（Qwen4-35B-A3B、Qwen3.8-Flash-Next、Muse Glimmer 1.5、NemoChonk、Inkling-2-Mini），内置 TheRock 10.4.0 自包含 HIP 运行时、rocBLAS 调优表、DFlash2 投机解码、NVFP4 KV cache、视频/图像输入，并给出 Linux 与 Windows 的基准数据与 setup 脚本。其他模型需克隆上游，本 fork 不携带。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@ Strata 的一个 fork，为消费级 AMD RDNA2（gfx1030 等）显卡调优的 L
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- RDNA2 内核（EXPDEC expert kernels、Wave32 DFlash2 Q4 GEMM）
-- NVFP4 KV cache 与 RAM KV streaming 降低显存占用
-- DFlash2 无损推测解码，q40 默认 256K 上下文
-- OpenAI 兼容 API 服务（http://127.0.0.1:23420/v1），视频/图像输入默认开启
+- 支持 5 个模型家族，单张 16 GB RDNA2 显卡运行，附基准数据
+- 自包含 TheRock 10.4.0 运行时，无需 /opt/rocm
+- DFlash2 投机解码、NVFP4 KV cache、默认 256K 上下文与视频/图像输入
+- 提供 notstrata 交互式安装、调优与 doctor 检查命令
 
 ## 适用场景
 
-- 在单张 RX 6800 16GB 等 RDNA2 显卡上本地运行 35B MoE 模型
-- 本地启动 OpenAI 兼容接口供客户端接入
-- 需要多模态输入（视频/图像）的本地推理场景
+- 在 RX 6800 等 RDNA2 显卡上本地运行 MoE 模型
+- Windows/Linux 下免编译部署预构建推理包
+- 需要 200K 级长上下文与视觉/视频输入的本地推理
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Strata 的一个 fork，为消费级 AMD RDNA2（gfx1030 等）显卡调优的 L
 ## 证据(README 行号)
 
 > L3:  Strata tuned for consumer AMD RDNA2 — very fast and fun, but still not very simple.
-> L57: notstrata q40             # serve on http://127.0.0.1:23420/v1 (OpenAI-compatible) - video and images on
+> L44: ./setup.sh --check        # ROCm/HIP packages - names what is missing, with install hints
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `b9cdbba1494d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `269ec055bf75` · [字段定义](../../DATASET.md)*

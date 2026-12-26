@@ -1,16 +1,16 @@
 # reacher-z/vidground
 
-⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护 · 中文 README
 
-**视频问答数据集的纯文本探针过滤库：剔除无需看视频即可作答的样本**
+**视频问答训练数据的视觉必要性过滤器：剔除无需看视频即可作答的样本**
 
-VidGround 是论文《Watch Before You Answer: Learning from Visually Grounded Post-Training》配套的数据筛选组件。其机制：用户自行运行纯文本模型（仅输入问题与选项、不提供视频帧）并将预测保存为探针日志，本包对探针日志与原数据集做规范化字符串匹配，剔除无需视觉证据即可回答的样本，保留需要看视频的样本，并为每次筛选生成机器可读的审计摘要。包含 CLI（vidground-filter）与 Python 库接口；不包含模型下载、训练启动器或论文评测复现。
+VidGround 是与论文配套发布的数据清洗组件：针对视频后训练数据集中“不看视频也能答对”的问题，用文本探针（text-only probe）的预测日志进行比对筛选，仅保留需要视觉证据的样本，并为每次清洗输出机器可读的审计摘要。它本身不运行模型、不调用 API、不处理视频，用户需自行运行文本模型并保存结构化探针日志；训练启动器与论文评测脚本不包含在内。以 Python 包与 CLI 提供，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ VidGround 是论文《Watch Before You Answer: Learning from Visually Grounded P
 
 ## 能力要点
 
-- 确定性 JSONL 过滤器：按纯文本探针日志剔除无需视觉证据的样本
-- 每次筛选生成机器可读审计摘要，含探针覆盖率检查
-- 精确的 Unicode 感知答案匹配，拒绝畸形记录、重复 ID 与缺失覆盖
-- 提供 vidground-filter CLI 与 Python 库（curate_dataset）两种使用方式
+- 基于文本探针日志的 JSONL 数据过滤，精确 Unicode 感知答案匹配
+- 每次清洗生成机器可读审计摘要，含探针覆盖率检查
+- 原子写入输出文件，失败运行不覆盖已有结果
+- 提供 vidground-filter CLI 与 Python 库两种用法
 
 ## 适用场景
 
-- 清洗视频问答后训练数据集，去掉可盲答的问题
-- 对筛选结果留档审计，检查探针覆盖完整性
-- 为多选题数据准备需要视觉证据的训练子集
+- 清洗视频 QA/后训练数据集，移除文本可答样本
+- 为数据清洗流程留存可审计的过滤记录
+- 按论文口径筛选视频多模态训练语料
 
 ## 场景标签
 
- · 领域:多模态/数据集策展
+ · 领域:机器学习/数据集构建
 
 ## 证据(README 行号)
 
 > L16: The released package is a deterministic curation component. It does not
 > L23: - A validated JSONL filter for audited text-only probe outputs.
-> L150: The repository does not redistribute the datasets used in the paper or claim
+> L91: Run the probe with the question and options only. It must not receive video
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `499d98f1cc57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e21980473340` · [字段定义](../../DATASET.md)*

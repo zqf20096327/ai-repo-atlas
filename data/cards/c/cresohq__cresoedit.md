@@ -2,15 +2,15 @@
 
 ⭐ 57 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/cresohq/cresoedit) · [官网](https://edit.creso.dev) · 组织维护
 
-**内嵌多家 AI 编码 Agent 的原生跨平台代码编辑器**
+**内置多个 AI agent CLI 的原生跨平台代码编辑器**
 
-用 Rust/GPUI 编写、GPU 渲染的代码编辑器，覆盖 Linux/macOS/Windows，无 Electron、非 VS Code fork。核心机制是在统一聊天 UI 中运行九个 Agent CLI（Codex、Claude Code、Cursor Agent、Copilot、OpenCode、Pi、Qwen Code、Grok Build、Antigravity），可在对话中途切换 provider 或账号；Creso Pilot 按 `agent:ready` 标签逐个处理 GitHub issue，在独立 Git worktree 中运行并以 PR 收尾，支持 provider 降级重试、PR 审查与冲突修复。编辑器提供 Quick Open、SSH 远程项目、Git 集成、终端、19 个主题等；Agent 功能需用户已有对应 CLI 订阅或账号，Pi 运行需 Node.js 22.19+。
+以 Rust/GPUI 编写、GPU 渲染的代码编辑器，提供 Linux/macOS/Windows 安装包，不基于 Electron，也非 VS Code 分支。核心机制是把九个 agent CLI（Codex、Claude Code、Cursor、Copilot、OpenCode、Pi 等）整合进同一聊天界面，可中途切换 provider 或账号；Creso Pilot 按 agent:ready 标签逐个处理 GitHub issue 并产出 PR，支持 provider 顺序回退。编辑器部分提供多光标、Git 集成、SSH 远程项目、终端任务等常规功能，Claude Code/Pi 适配器需 Node.js。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 九个 Agent CLI 统一聊天 UI，可在对话中途切换 provider/账号
-- Creso Pilot 按 agent:ready 标签自动处理 issue 并产出 PR，带 provider 降级链
-- 自带本地 Whisper 离线语音输入与词汇表
-- Remote Companion 通过 QR 配对手机，默认关闭、端口不开放
+- 九个 agent CLI 集成于统一聊天 UI，支持中途切换 provider/账号
+- Creso Pilot 按 agent:ready 标签自动跑 issue 并产出 PR，含 provider 回退
+- 自定模型服务器：LM Studio/llama.cpp/Anthropic Messages API/Responses API，Ollama 本地模型
+- Whisper 离线语音输入与 Remote Companion 手机端远程控制
 
 ## 适用场景
 
-- 在同一个编辑器里搭配使用已订阅的多家编码 Agent
-- 把打好标签的 issue 队列交给 Agent 批量转成 PR 并审查合并
-- 在手机上远程查看和批准 Agent 的回复与工具权限
-- 在本地模型服务器上运行 Claude Code/Codex 等 Agent
+- 在同一编辑器里对比使用多个编程 agent 并审查各自改动
+- 把带 agent:ready 标签的 GitHub issue 批量转成 PR
+- 用本地模型服务器（LM Studio/llama.cpp/Ollama）驱动 agent
+- 通过手机远程查看/批准 agent 的对话与工具权限
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L44: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
-> L86: ### Supported agents
-> L90: |Provider|CLI|Multiple accounts|Notes|
+> L7:  One editor. Multiple AI agents.
+> L45: - **Truly native.** Written in Rust on GPUI and rendered on the GPU. No Electron, no WebView, and not a VS Code for
+> L46: - **Bring your own agent.** Nine agent CLIs in one chat UI. Turn on the ones you use, switch provider or account mi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e9cb0c5ed3ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fd58e8c26c87` · [字段定义](../../DATASET.md)*

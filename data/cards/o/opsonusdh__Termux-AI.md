@@ -2,16 +2,16 @@
 
 ⭐ 30 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/opsonusdh/Termux-AI) · 个人维护
 
-**在 Termux 上运行的开源自主 AI Agent 终端助手**
+**在 Termux 上运行的模块化自主 AI agent，提供终端聊天与工具执行**
 
-Orion 是一个面向 Termux 环境的模块化自主 AI Agent，完全在设备端运行，通过免费云 LLM API 做推理。提供终端聊天循环与浏览器界面，包含工具调用、持久会话记忆、语音输入输出、Supervisor→Worker→Critic 多步执行循环、插件系统与 MCP 服务器管理。通过 config/api.keys 配置多 provider 密钥并轮换，支持权限门控（ask/semi/full）。依赖 Python 3.10+ 及一系列 pip/pkg 组件，可选语音、WhatsApp、Google 插件各有额外依赖。
+面向 Android Termux 环境的 Python 编写的 agent，完全在本机运行，推理依赖免费云端 LLM API。终端聊天循环支持 /agent 直连模式与 Supervisor→Worker→Critic 项目任务循环，提供工具调用、持久会话记忆、Flask 浏览器界面（SSE 流式与 WebSocket）、语音输入输出（Termux-STT/edge-tts）、WhatsApp 与 Google 插件、MCP 服务器管理、权限门与错误自动切换模型等机制。语音与浏览器等部分依赖为可选安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,27 +20,26 @@ Orion 是一个面向 Termux 环境的模块化自主 AI Agent，完全在设备
 
 ## 能力要点
 
-- 终端聊天循环 + Flask 浏览器界面（SSE 流式响应、WebSocket），无前端构建步骤
-- /agent 直接代理模式与 /agent auto 的 Supervisor→Worker→Critic 项目任务循环
-- 语音输入（Termux-STT）与输出（云语音 + Edge TTS 回退）独立开关
-- 插件系统（WhatsApp、Gmail、Google Calendar/Drive）与 MCP 服务器管理
+- 终端聊天与 /agent 模式（含 Supervisor→Worker→Critic 自动循环）
+- Flask 浏览器界面：SSE 流式回复、会话库、附件与沙盒 HTML 实时预览
+- 语音输入（Termux-STT）与语音输出（云语音轮换 + edge-tts 回退）
+- 插件与 MCP 服务器管理、权限门（off/semi/full/full-trust）
 
 ## 适用场景
 
-- 在手机 Termux 里通过终端或浏览器与 Agent 对话完成编码、调试、研究等多步任务
-- 用语音免手操作：自动听写发送并朗读回复
-- 通过插件让 Agent 操作 WhatsApp、Gmail、Google 日历/网盘
-- 配置 MCP 服务器扩展 Agent 可用工具
+- 在 Android 手机 Termux 里运行可执行 shell 命令的编码/调试 agent
+- 通过浏览器界面在局域网内远程使用手机上的 agent 会话
+- 用语音免手操作完成多步骤任务
+- 接入 WhatsApp 或 Google 邮件/日历/云端盘作为 agent 触发渠道
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`聊天机器人` `AI 助手` `语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: A modular, self-correcting autonomous AI agent for Termux. Orion runs entirely on-device, uses free cloud LLM APIs f
 > L54: `python core` starts the chat loop. `/agent` enables a persistent direct-agent conversation for coding, debugging, 
-> L107: |`/mcp list · status · tools · add · remove · enable · disable · connect · disconnect · refresh`|Manage MCP server
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `853f63163dd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3227bc2e6b05` · [字段定义](../../DATASET.md)*

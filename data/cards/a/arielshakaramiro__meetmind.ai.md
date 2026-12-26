@@ -2,9 +2,9 @@
 
 ⭐ 65 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/arielshakaramiro/meetmind.ai) · [官网](https://meetmind-ai-ivory.vercel.app) · 个人维护
 
-**将会议录音/转写稿转为摘要、决议与行动项的 AI 助手**
+**把会议录音或转写文本整理成摘要、决定与行动项的助手**
 
-FastAPI + React 的 Web 应用：用户在浏览器录音或上传音频文件，经语音转写（带说话人标签）后由 LLM 生成结构化结果——摘要、主题、决议、会议氛围及含负责人/截止时间/优先级的行动项，并支持针对会议内容流式问答与导出到 Slack、CSV、日历。采用 Gemini→Groq→OpenRouter 的多供应商降级调用链，模型输出经 Pydantic 校验，长转写分段分析后合并。无 API key 时以固定样例的 demo 模式运行。
+FastAPI + React 的会议分析应用：粘贴转写文本、浏览器录音或上传音频，生成摘要、主题、决定、行动项（含负责人/期限/优先级）与发言人发言时长统计，可导出 Slack、CSV、.ics、Google Calendar，并支持对会议内容提问的流式回答。AI 输出经 Pydantic 模式校验（一次重试），长转写分段分析后合并；Gemini、Groq、OpenRouter 依次回退。无 AI key 时运行演示模式，仅输出固定样例。界面与 AI 输出支持英文与印尼语。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ FastAPI + React 的 Web 应用：用户在浏览器录音或上传音频文件�
 
 ## 能力要点
 
-- Gemini→Groq→OpenRouter 三级 provider 降级调用链
-- 浏览器录音或上传音频，转写带说话人标签并统计发言时长
-- 行动项可导出到 Slack、CSV、.ics、Google Calendar
-- 内置 24 条合成印尼语转写稿的评估集，报告 precision/recall/F1
+- 摘要、决定、行动项（负责人/期限/优先级）与发言人发言时长统计
+- Gemini→Groq→OpenRouter 的回退链与 Pydantic 输出校验
+- 导出 Slack、CSV、.ics、Google Calendar；分析历史可搜索
+- 无 AI key 时自动进入演示模式，界面明确标注样例数据
 
 ## 适用场景
 
-- 开会后上传录音，自动生成摘要与行动项清单
-- 把行动项同步到 Slack 或 Google Calendar 跟进
-- 向 AI 提问回溯会议中的具体决定
+- 会后从录音或转写快速得到摘要与行动项
+- 把行动项导出到 Slack 或日历跟踪执行
+- 核对每位发言人的发言时长
 
 ## 场景标签
 
-`语音识别` `AI 写作` · 领域:内容生成
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L3: **Turn a meeting transcript or recording into a summary, decisions, and action items.**
-> L24: - **Provider fallback**: Gemini, then Groq, then OpenRouter
-> L40:     UI[React + Vite] -- /api --> API[FastAPI]
+> L34: Paste a transcript, record in the browser or upload audio. You can also ask questions about the meeting and get a s
+> L49: Model output is validated against Pydantic schemas, with one retry. Long transcripts are split, analyzed in parts, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f89c15ece5c1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db8c70f49f46` · [字段定义](../../DATASET.md)*

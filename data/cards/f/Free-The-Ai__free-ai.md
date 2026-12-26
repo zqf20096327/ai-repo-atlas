@@ -2,9 +2,9 @@
 
 ⭐ 38 · Astro · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Free-The-Ai/free-ai) · [官网](https://freetheai.org) · 个人维护
 
-**一个 API key 接入多供应商模型的 API 网关市场**
+**开发者用单个 OpenAI 兼容密钥访问多家模型并按 token 付费的 API 网关**
 
-FreeTheAI 提供 OpenAI 兼容的统一 API 端点，单个账户与密钥可访问 GPT、Claude、Gemini、Grok、GLM、Kimi、MiniMax 等多家供应商的模型，按 token 从单一钱包计费。支持 Chat Completions、Responses、Anthropic Messages 接口及流式、工具调用、联网搜索。提供 Python/JS/Go 官方 SDK 与示例代码，兼容 SillyTavern、Open WebUI 等应用。免费层已于 2026 年 11 月 10 日对多数账户关闭，现按用量付费。
+FreeTheAI 提供 OpenAI 兼容的 API 网关：一个账户一个密钥即可访问 GPT、Claude、Gemini、Grok、GLM、Kimi、MiniMax 等多家提供商的模型，按各提供商标价从统一钱包按 token 计费，无订阅。支持流式输出、工具调用、带来源引用的联网搜索；同时兼容 Chat Completions、Responses 与 Anthropic Messages 三种接口。免费层已于 2026 年 11 月 10 日对多数账户关闭，现为付费使用；需在 freetheai.org 注册充值后使用新域名 base URL。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ FreeTheAI 提供 OpenAI 兼容的统一 API 端点，单个账户与密钥可访
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 API key 与钱包访问多家供应商模型，按各供应商标价计费
-- 支持 Chat Completions、Responses、Anthropic Messages 接口，含流式与工具调用
-- 提供 Python、JavaScript/TypeScript、Go 官方 SDK 及 cookbook 示例
-- 兼容任意 OpenAI API 应用（SillyTavern、Open WebUI、Cline 等）
+- OpenAI 兼容 base URL，一个密钥接入多家模型提供商
+- 统一钱包按 token 计费，默认路由到所关注提供商中最低价者
+- 支持 Chat Completions、Responses、Anthropic Messages 接口及流式与工具调用
+- 提供 Python/JS/Go 官方 SDK、examples 示例与面向编码 agent 的 SKILL.md
 
 ## 适用场景
 
-- 用一个 key 在多个 LLM 供应商间按需调用并统一计费
-- 为 SillyTavern、Open WebUI 等应用配置多模型接入
-- 在代码中通过官方 SDK 调用多供应商模型
+- 用一个 API 密钥在多个模型提供商之间按价格路由请求
+- 把 SillyTavern、Open WebUI、Cline 等现有应用接到统一网关
+- 让编码 agent 通过 SKILL.md 为用户的工具配置模型访问
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ FreeTheAI 提供 OpenAI 兼容的统一 API 端点，单个账户与密钥可访
 ## 证据(README 行号)
 
 > L18: FreeTheAI is an AI model marketplace with one OpenAI-compatible API. One account and one API key reach models from 
-> L53: Chat Completions, Responses, and Anthropic Messages are supported, with streaming and tool calls. Claude Code and t
+> L55: Chat Completions, Responses, and Anthropic Messages are supported, with streaming and tool calls. Claude Code and t
+> L61: |Python|`pip install freetheai`|freetheai-python|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `a5df8e425d2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c582ea3ac8b` · [字段定义](../../DATASET.md)*

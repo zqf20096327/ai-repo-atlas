@@ -2,15 +2,15 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Transilent/Better-Vocaloid-Workflow-Assistant) · 个人维护 · 中文 README
 
-**Windows 歌声合成工作台，附带本地 MCP 服务器供 AI agent 调用**
+**给歌声合成用户的 Windows 工作台，兼作 AI agent 的 MCP 服务器**
 
-面向歌声合成翻唱与人声项目的 Windows 桌面工具，将前期准备（人声/伴奏分离、音符转录、参考人声注入）到后期（渲染 QA、人声修复、16 轨混音、PV 输出、16+ 格式工程互转）整合进单一工作区，导出默认写新文件不覆盖源工程。本身不捆绑商业歌声库与合成引擎，最终渲染仍在 Synthesizer V、VOCALOID、OpenUtau、ACE Studio、TuneLab 等编辑器中完成。另以 PyPI 包 vwa-mcp 与 Agent Skill 形式暴露 10 个 MCP 工具、23 个 song_ops 动作供 agent 调用。
+面向歌声合成翻唱/人声项目的 Windows 桌面工作台，将前后期常见步骤整合到一个工作区：人声/伴奏分离、音符转写与参考注入、审校与快速调音、渲染 QA、人声修复、16 轨混音、PV 视频交付及 16+ 种项目格式互转。不捆绑商业声库与合成引擎，最终渲染仍在 Synthesizer V、VOCALOID、OpenUtau、TuneLab、ACE Studio 等编辑器中完成。同时提供 vwa-mcp Python 包与本地 MCP 服务器（10 个工具、25 个 song_ops 操作），供 AI agent 调用短语检视、格式转换等能力。默认导出写新文件，不覆盖源音频与工程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 16+ 歌声合成工程格式读取与互转（SVP/USTX/VPR/ACEP/VSQX 等）
-- vwa-mcp 提供 10 个 MCP 工具与 23 个 song_ops 动作供 AI agent 使用
-- 分离/转录/参考注入支持中粤日英歌词识别与对齐
-- 自动检测 NVIDIA CUDA/DirectML/WebGPU/CPU 并提供组件与模型管理器
+- 16+ 种歌声合成项目格式读取与互转（SVP/USTX/VPR/ACEP/UST 等）
+- 本地 MCP 服务器：10 个稳定工具、25 个 song_ops 操作供 AI agent 调用
+- 分离/转写支持 NVIDIA CUDA、DirectML、WebGPU 或 CPU，自动检测
+- 内置 16 轨实时混音器与 REAPER .rpp 导出
 
 ## 适用场景
 
-- 为翻唱项目批量做音频分离与音符转录
-- 在多个歌声合成编辑器格式之间转换工程文件
-- 让本地 AI agent 通过 MCP 检查乐句、附加汉字拼音或批量风格编译
-- 混音、渲染对比与 PV 视频交付
+- 从音频或 B 站视频自动转写并注入参考人声到既有乐谱
+- 在多个歌声合成编辑器格式间转换工程文件
+- 对人声干声做调音修复、混音与 PV 交付
+- 让本地 AI agent 通过 MCP 检视与调校合成工程
 
 ## 场景标签
 
- · 领域:音乐制作/歌声合成工具
+`语音识别` `语音合成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L5:  Open-source desktop companion workbench for singing-voice synthesis on Windows
 > L33: VWA (Vocaloid Workflow Assistant) is a song-centric Windows desktop tool that groups common pre- and post-productio
 > L86: VWA ships both a cross-platform pure-Python package **`vwa-mcp`** on PyPI and the Official MCP Registry (`io.github
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b0578cfac0ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55a487e291c7` · [字段定义](../../DATASET.md)*

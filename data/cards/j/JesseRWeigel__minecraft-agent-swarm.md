@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JesseRWeigel/minecraft-agent-swarm) · 个人维护
 
-**五个本地 LLM 代理组队协作玩 Minecraft 的开源项目**
+**五个本地 LLM agent 协作玩 Minecraft：挖矿、耕种、建造、战斗**
 
-基于 mineflayer 与 Ollama 构建的五代理群体：Atlas 侦察、Flora 种田、Forge 采矿冶炼、Mason 建造、Blade 战斗，通过共享箱子与状态板协作，目标是取得 Minecraft Java 1.21.4 的全部进度成就。每个代理有独立决策循环与记忆，行为由编写的技能与游戏规则控制，生成代码默认关闭且需操作者批准后才能进入隔离候选。运行需 Node.js 22.13+、本地 Ollama 模型与 Minecraft Java 1.21.4 服务器，从源码安装。
+基于 mineflayer 与 Ollama 的项目：五个 AI agent 在 Minecraft Java 1.21.4 生存世界中分工协作（探索、耕种、挖矿冶炼、建造、战斗），通过共享箱子和状态板交换物资与信息。每个 bot 有独立的决策循环与记忆，无单独协调者；行为由编写好的技能库与策略规则约束，生成的 JavaScript 默认关闭且需操作者批准。要求 Node.js 22.x、本地 Ollama 模型和 Minecraft 服务器，git clone 后 npm 启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 五个分工代理共享箱子补给与团队状态板协作
-- 通过本地 Ollama 模型运行，默认模型 qwen3.6:35b-a3b
-- 提供本地 viewer（3000 端口）与 Mission Control（3010 端口）
-- 进度账本记录 42/122 项成就，无物品发放或传送救援
+- 五个分工 agent（Atlas/Flora/Forge/Mason/Blade）无中央协调者协作
+- 通过 Ollama 使用本地模型，默认 qwen3.6:35b-a3b
+- 共享箱子传送物资、团队公告板同步状态、各 bot 独立记忆
+- 编写技能与策略规则控制行为，生成代码默认隔离待审
 
 ## 适用场景
 
-- 在本地 Minecraft 世界运行多代理协作采集、建造与战斗
-- 观察本地 LLM 代理在游戏任务中的群体行为
-- 基于 mineflayer 技能机制编写自定义代理技能
+- 在本地 Minecraft 服务器上运行多 agent 协作生存实验
+- 研究 LLM agent 的分工协作与记忆机制
+- 基于技能库扩展新的 bot 行为
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `542dae5f2af0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `902dc5cedb65` · [字段定义](../../DATASET.md)*

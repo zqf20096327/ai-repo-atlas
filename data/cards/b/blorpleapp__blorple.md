@@ -2,9 +2,9 @@
 
 ⭐ 62 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/blorpleapp/blorple) · [官网](https://www.blorple.app) · 个人维护
 
-**Android 离线 AI 聊天应用：手机本地运行 GGUF 模型并连接自有服务器**
+**Android 离线本地 LLM 聊天应用：手机上运行 GGUF 模型**
 
-面向 Android 的本地优先聊天应用与本地 LLM 运行器：用 llama.cpp 在设备上运行量化 .gguf 模型，用 LiteRT-LM 运行 .litertlm 包，也可连接 Ollama、LM Studio、vLLM 及 OpenAI 兼容端点。内置 Model Store（带 SHA-256 与 fit check 内存匹配）、PDF 问答与来源引用、离线 59 语言翻译、Stable Diffusion 文生图、语音转写、工具调用与 MCP 服务器接入，并提供本地 OpenAI 兼容服务器。通过 GitHub 发布 APK 安装，需 Android 7.0+；聊天、文档与记忆留在应用沙箱内，无账号、无订阅、无分析 SDK。
+面向 Android 的本地优先 AI 聊天应用与本地 LLM 运行器：通过 llama.cpp 在手机上运行量化 GGUF 模型、通过 LiteRT-LM 运行 .litertlm 包，也可连接 Ollama、LM Studio、vLLM 等自控的 OpenAI 兼容服务器。功能覆盖 PDF 文档问答（带来源引用）、59 种语言离线翻译、语音转写、Stable Diffusion 文生图、MCP 工具服务器、SKILL.md 技能导入等。提供 Strict Offline 模式阻断非回环流量；无账号、无广告、无分析 SDK，回滚测试会阻止分析 SDK 进入构建。以 APK 分发，需 Android 7.0+，MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- llama.cpp 设备端 GGUF 推理与 LiteRT-LM 包运行
-- GGUF 头读取尺寸/架构并与手机 RAM 比对的 fit check
-- 关键词/语义/混合检索的本地 PDF 问答与来源引用
-- Strict Offline 模式经策略网关阻断非环回流量
+- llama.cpp 在设备端运行 GGUF 模型，LiteRT-LM 运行 .litertlm 包
+- 文档问答支持 BM25+向量混合检索与来源引用
+- Strict Offline 模式阻断所有非回环流量，网络连接经统一策略网关与审计日志
+- 内置本地 OpenAI 兼容服务器（/v1/models、/v1/chat/completions、/v1/embeddings）
 
 ## 适用场景
 
-- 在手机上离线运行本地模型聊天
-- 对本地 PDF 文档提问并获得出处引用
-- 连接自建 Ollama/vLLM 服务器管理多模型
-- 离线翻译与设备端文生图
+- 在手机上离线运行本地 LLM 聊天
+- 对本地 PDF/文档做带出处的问答
+- 通过 MCP 服务器扩展手机上的工具能力
+- 在局域网内连接自建的 Ollama/vLLM 服务
 
 ## 场景标签
 
-`聊天机器人` `文档问答` `图像生成` `语音识别` · 领域:对话与助手
+`图像生成` `文档问答` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L33: Blorple is a private, local-first offline AI chat app and local LLM runner for
 > L35: `.gguf` models on-device with `llama.cpp` or `.litertlm` bundles with LiteRT-LM,
-> L210: Download the APK for your phone from the
+> L212: verify it against `SHA256SUMS.txt`. Requires Android 7.0 (API 24) or newer.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0d07bee30f33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0902cd8e607e` · [字段定义](../../DATASET.md)*

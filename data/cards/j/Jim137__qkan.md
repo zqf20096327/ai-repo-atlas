@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
 
-**为研究者提供量子启发 KAN 网络的 PyTorch 实现库**
+**研究者用的量子启发 KAN 的 GPU 优化 PyTorch 实现**
 
-论文《Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks》的官方实现库，提供 QKAN 模型层、数据集生成工具与多种量子线路求解器：默认 exact 基 CPU/通用 GPU 路径，另有 flash/cute/cutile/cutn（NVIDIA GPU）、flydsl（AMD ROCm）、mlx（Apple silicon）与 qml（PennyLane 演示）等求解器。支持 BF16/FP8 混合精度、专用优化器、激活检查点、CUDA graph 训练与推理加速，示例覆盖函数拟合、分类与生成建模。pip 安装，GPU 求解器需按平台安装对应 extra。
+论文《Quantum Variational Activation Functions Empower Kolmogorov-Arnold Networks》的官方 PyTorch 实现库，支持前/后激活处理、分组 QVAF、节点可视化与剪枝、层扩展。提供多套量子线路求解器（exact/flash/cute/cutile/flydsl/cutn/mlx/qiskit/cudaq/qml），覆盖 NVIDIA、AMD 与 Apple 芯片 GPU，并支持 BF16/FP8 混合精度、专用优化器、激活检查点与 CUDA graph 推理加速。安装方式为 pip，文档与示例齐全；AMD 路径需系统预装 ROCm 7.x。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多种硬件求解器：CUDA/Triton、ROCm FlyDSL、Apple MLX、PennyLane 演示
-- BF16/FP8 混合精度与 FP8 预缩放状态检查点
-- QKAN 专用优化器、激活检查点、Triton 融合 epilogue 与 CUDA graph 训练步
-- 支持节点可视化、剪枝与层扩展
+- 多求解器架构覆盖 NVIDIA/AMD/Apple GPU 及 CPU
+- BF16/FP8 混合精度与 QKAN 专用优化器
+- 激活检查点、Triton 融合 epilogue、CUDA graph 推理加速
+- 提供函数拟合、分类、生成建模等示例
 
 ## 适用场景
 
-- 用 QKAN 做函数拟合、分类或生成建模实验
-- 在 NVIDIA/AMD/Apple GPU 上加速量子启发激活函数的训练与推理
-- 复现论文中的 KAN 变体基准并对比不同求解器
+- 在 GPU 上训练量子启发 KAN 做函数拟合或分类
+- 在 Apple silicon 上用 MLX 求解器加速 KAN 训练
+- 研究不同 QVAF ansatz 与求解器的精度/性能取舍
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:机器学习/科研
 
 ## 证据(README 行号)
 
-> L18: This is the official repository for the paper:
 > L23: We provide a PyTorch implementation of QKAN with:
-> L87: Here's a minimal working example for function fitting using QKAN:
+> L100: |Case|Device|Recommended solver|Why|Notes|
+> L107: |Apple silicon Macs|Apple GPU|`mlx`|MLX fused Metal kernels; zero-copy buffer sharing with `mps`|`pip install qkan
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `6190f3199b87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1e67b094766` · [字段定义](../../DATASET.md)*

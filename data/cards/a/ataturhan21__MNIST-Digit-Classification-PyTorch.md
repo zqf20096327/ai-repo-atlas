@@ -2,9 +2,9 @@
 
 ⭐ 23 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/MNIST-Digit-Classification-PyTorch) · [官网](https://ataturhan21.github.io/MNIST-Digit-Classification-PyTorch/) · 个人维护
 
-**PyTorch 全连接网络训练 notebook：跑 Kaggle Digit Recognizer 并导出提交**
+**Kaggle 手写数字识别教程 notebook：训练全连接 PyTorch 分类器**
 
-面向 Kaggle Digit Recognizer 竞赛的 Jupyter notebook：读取带标签与不带标签的像素 CSV，将 784 维像素归一化后按 80/20 切分训练/验证集，训练 784→128→64→10 的全连接网络（ReLU、交叉熵、Adam、批 64、10 epoch），生成 submission.csv。README 说明代码仅在 CPU 上运行、未使用 GPU，权重与数据集不随仓库提供，仓库未附带开源许可。
+面向 Kaggle Digit Recognizer 比赛的 Jupyter notebook：读取带标签与无标签的像素 CSV，训练 784→128→64→10 的全连接 PyTorch 网络（ReLU、交叉熵、Adam），导出 submission.csv 提交文件。提供 start.sh 一键运行（仅需 uv，使用 scikit-learn 自带 1,797 张小图，无需 Kaggle 账号），也可在 Kaggle 或本地 venv 中运行。当前代码仅在 CPU 上运行；仓库未附带开源许可，代码不可复制修改再分发。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 全连接网络 784→128→64→10，批 64、10 epoch 训练
-- 按样本数加权计算训练/验证损失，含部分批次处理
-- 固定随机种子与验证切分以支持复现
-- 提供基于 NumPy 的 unittest 指标校验与 GitHub Actions 工作流
+- 一键脚本 start.sh，仅需 uv 即可运行 notebook 全部单元格
+- 训练流程固定种子（NumPy 与 PyTorch）并使用固定验证集划分
+- 带 NumPy 单元测试验证指标计算，GitHub Actions 在 Ubuntu/Windows 上运行
+- 当前代码仅在 CPU 上运行，不使用 GPU
 
 ## 适用场景
 
-- 参加 Kaggle Digit Recognizer 竞赛并生成提交文件
-- 在 Kaggle 或本地 Jupyter 环境运行一个基线分类 notebook
-- 学习 PyTorch 训练循环与指标计算的实现方式
+- 作为 PyTorch 图像分类入门教程学习
+- 为 Kaggle Digit Recognizer 生成提交文件
+- 在本地或 Kaggle 上复现完整的训练流程
 
 ## 场景标签
 
-`目标检测` · 领域:感知与多模态
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3: A notebook for Kaggle's Digit Recognizer competition. It reads labeled and unlabeled pixel CSV files, trains a fully
-> L11: - Train a 784 → 128 → 64 → 10 network with ReLU activations, cross-entropy loss, and Adam at a learning rate of 0.0
+> L7: A notebook for Kaggle's Digit Recognizer competition. It reads labeled and unlabeled pixel CSV files, trains a fully
+> L25: - Train a 784 → 128 → 64 → 10 network with ReLU activations, cross-entropy loss, and Adam at a learning rate of 0.0
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f773b7a6eb73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e844fb6e2bc2` · [字段定义](../../DATASET.md)*

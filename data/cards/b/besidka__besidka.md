@@ -1,10 +1,10 @@
 # besidka/besidka
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 组织维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/besidka/besidka) · [官网](https://besidka.com) · 个人维护
 
-**BYOK 自托管 AI 聊天应用：自带 API key 多模型聊天**
+**BYOK 开源自托管 AI 聊天应用：自带 API key 按量付费**
 
-开源的 BYOK（自带密钥）AI 聊天应用：用户在各 LLM 提供商控制台创建 API key 后接入，按用量付费，每条消息显示价格，可在同一聊天中切换多个模型，无订阅与加价。功能含联网搜索、推理模式、图像生成、深度研究 agent、文件附件、聊天分支与分享链接、Projects 组织等。面向每天使用 AI 做搜索、翻译、PDF、图片或代码且愿意管理 API key 的用户。设计为运行在 Cloudflare Workers 上，本地仅支持开发预览。
+开源的 BYOK（bring your own key）聊天应用：用户在多个 LLM 提供商创建自己的 API key 并接入，单聊窗口内切换使用各提供商模型，每条消息显示价格，无订阅与加价。功能包括推理模式、网页搜索、Deep Research（读取最多 200 个来源生成带链接报告）、语音对话、图像生成、Mermaid 图渲染、文件附件、聊天分支与分享链接。产品形态为托管站点 besidka.com，同时提供源码在 Cloudflare Workers 上自托管部署。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- BYOK：接入 Anthropic、Google、OpenAI、xAI、DeepSeek、Moonshot AI、Qwen 的 API key，可经 Vercel/Cloudflare/OpenRouter 网关路由
-- 同一聊天中切换多个模型，每条消息显示价格
-- 深度研究 agent 异步产出带引用报告，联网搜索支持 Brave/Exa 与各提供商原生搜索
-- 聊天分支、分享链接（可设过期与索引控制）、Projects 共享指令与记忆
+- BYOK 接入 Anthropic/Google/OpenAI/xAI/DeepSeek/Moonshot/Qwen 等提供商并经网关路由
+- Deep Research 后台运行，最多读取 200 个来源生成带链接报告
+- 语音对话（GPT-Live/Gemini Live/Grok Voice）与每消息计价显示
+- 聊天分支、分享链接、Projects 组织与记忆功能
 
 ## 适用场景
 
-- 用自己各家的 API key 在一个界面里使用多个模型
-- 按消息价格控制 AI 使用成本，替代订阅制聊天应用
-- 部署到 Cloudflare Workers 自托管私有聊天服务
+- 每天用 AI 做搜索、翻译、读 PDF，不想再付订阅费
+- 把多家提供商的模型放在同一个聊天界面里切换
+- 自托管一套私有聊天服务并使用自己的 API key
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ef7d8897a3d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2e4c51dfb74c` · [字段定义](../../DATASET.md)*

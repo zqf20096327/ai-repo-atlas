@@ -2,9 +2,9 @@
 
 ⭐ 251 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuhp/opencode-models-discovery) · 个人维护
 
-**OpenCode 插件：从 OpenAI 兼容 provider 自动发现并注入模型**
+**为 OpenCode 动态发现 OpenAI 兼容服务商模型的插件**
 
-面向 OpenCode 用户的插件，查询 provider 的模型列表端点（默认 /v1/models），应用可选过滤器后将发现的模型自动注入 OpenCode。支持 provider 级启用、端点覆盖、超时与模型过滤，可选人类友好模型名与元数据富化（限额、推理、工具、结构化输出等）。以 OpenCode v2 为主集成，保留 v1 适配器；凭据经 /connect 内存中解析、不写入配置与日志；缓存默认关闭。安装方式为 npm 包，本地开发需 npm run compile。
+OpenCode 插件：查询服务商的 /v1/models 端点，应用可选过滤器后把发现的模型自动注入 OpenCode。支持 OpenCode v2（推荐，提供 /connect 凭据、主机托管缓存、刷新与模型控制台命令）并保留 v1 适配器。可选元数据增强支持多种服务商格式；缓存默认关闭；要求至少一个本地或远程 OpenAI 兼容服务商。项目声明非 OpenCode 官方构建。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,19 +21,19 @@
 ## 能力要点
 
 - 从 /v1/models 或自定义端点动态发现模型并注入 OpenCode
-- 支持 v2 /connect 凭据管理与模型控制台、刷新命令
-- 可选元数据富化支持 17 种格式（litellm、ollama、vllm、openrouter 等）
-- provider 级过滤（includeBy/excludeBy）与可选缓存
+- 支持 OpenCode v2 与 v1 两套配置路径
+- 可选元数据增强，支持 aiproxy/litellm/ollama/vllm 等 17 种格式
+- 提供刷新/控制台命令与 agent 工具，凭据不落盘
 
 ## 适用场景
 
-- 在 OpenCode 中自动接入自托管 OpenAI 兼容 provider 的模型列表
-- 管理多个 provider 时统一发现并刷新可用模型
-- 为发现的模型补充上下文长度、工具支持等元数据
+- 让 OpenCode 自动列出本地 LLM 服务商的可用模型
+- 管理多个 OpenAI 兼容端点的模型清单与过滤
+- 为发现的模型补充限额、工具调用等元数据
 
 ## 场景标签
 
- · 领域:LLM 基础设施/插件
+ · 领域:LLM 基础设施/工具集成
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0c75aec0416b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3584fb5effa3` · [字段定义](../../DATASET.md)*

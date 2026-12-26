@@ -1,10 +1,10 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护
+⭐ 45 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
-**DSH 插件：零公网 IP 手机远程操控与多机加密组网**
+**DeepSeek Harness 的手机 PWA 远程操控与多机加密互联插件**
 
-DeepSeek Harness（DSH）的开源插件，提供三种角色：手机扫码打开 PWA 远程控制桌面会话并推送锁屏 Web Push、多台电脑组建成端到端加密 P2P 虚拟 mesh（X25519+AES-GCM，UDP 打洞+加密中继）、桌面客户端挂载最多 8 台主机的会话。Plugin Bridge 跨机同步 dsh-better-sidebar 等插件面板。可用 DSH 插件页 UI 安装或 npx CLI 安装；中继网关可选官方托管（zen-remote.com，OAuth 登录）或仓库内自部署 Docker 镜像，host/client 模式可无网关独立配对。
+面向 DeepSeek Harness (DSH) 的单包插件：手机扫码在 Safari/Chrome 打开独立 PWA，提供锁屏 Web Push 审批与提问通知、会话列表、文件上传等移动端界面；支持在另一台 DSH 桌面端侧边栏挂载远程工作区（默认最多 8 主机，可配 64），并保留远程终端、文件树、Git 面板等完整功能。连接优先直连（LAN/UDP 打洞），失败 1 秒内回退到端到端加密中继（X25519+AES-256-GCM），无需公网 IP；支持官方网关、开源 gateway-server 自托管或 Tailscale/Cloudflare Tunnel 直连。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DeepSeek Harness（DSH）的开源插件，提供三种角色：手机扫码打�
 
 ## 能力要点
 
-- 扫码即开的 iOS/Android PWA 远程控制，无需装 App 与公网 IP
-- peer/host/client 三角色：双向 mesh、1→N 分享、N→1 挂载（≤8 主机）
-- E2EE X25519+AES-GCM，网关与中继节点不持有会话密钥
-- 官方托管网关（OAuth+多边缘择优）或自部署 gateway-server Docker 可选
+- 锁屏 Web Push：工具审批超 5 秒未通过即推送，ask_user_question 即时推送
+- 端到端加密中继，网关不持有会话解密密钥，本地 TOFU 身份钉扎
+- 多机工作区挂载与会话级共享边界，48 小时空闲自动关闭远程访问
+- 官方托管网关、单容器自托管网关、免网关直连三种部署方式
 
 ## 适用场景
 
-- 用手机远程查看和操控家里的 DSH 桌面会话
-- 把多台电脑的会话挂载到一个侧边栏统一管理
-- 团队自建中继网关，成员经 zr-net:// 邀请链接入网
+- 外出时用手机批准或答复电脑上运行的 DSH agent 会话
+- 办公室电脑与 Linux 服务器工作区在 DSH 侧边栏互挂管理
+- 内网/无公网环境下远程访问家中的 DSH 机器
 
 ## 场景标签
 
- · 领域:开发工具/远程访问与组网
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3:  One DeepSeek Harness plugin, three roles — mobile remote control &amp; multi-machine end-to-end encrypted mesh.
-> L20: **What is dsh-zen-remote?** `dsh-zen-remote` is an open-source DeepSeek Harness (DSH) plugin for mobile remote cont
+> L18: `dsh-zen-remote` is an MIT-licensed, single-package plugin for DeepSeek Harness (DSH) that provides mobile remote c
+> L92: - **Full official DSH surface.** Supports streaming chat, queues, subagents, `/side` sidechat, workspace file trees
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `51ec5fc479fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cfd64a1dc739` · [字段定义](../../DATASET.md)*

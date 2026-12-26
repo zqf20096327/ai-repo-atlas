@@ -1,10 +1,10 @@
 # voidmatcha/e2e-skills
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/voidmatcha/e2e-skills) · [官网](https://voidmatcha.art/talks/react-day-berlin-2026-en) · 个人维护
 
-**为编码 Agent 提供检测假绿灯 E2E 测试的技能与扫描器**
+**给开发者用 agent 技能找出通过但失效的 E2E 测试**
 
-面向 Playwright 与 Cypress 端到端测试的三项 Agent 技能（e2e-reviewer、e2e-debugger、playwright-test-generator）及一个免安装的只读 CLI 扫描器，用于找出在功能损坏时仍通过的 false-green 测试（如对 Locator 的 truthiness 断言等 24 种模式）。技能经 skills CLI 安装进 Claude Code、Codex 等 50+ 编码 Agent，也可作为插件安装；每条发现附严重级别、file:line、证据与修复建议。测试生成依赖 Playwright 官方 agent 与 MCP 服务器的一次性项目配置；仅支持 macOS/Linux（Windows 需 WSL）。
+提供三个 Claude Code / Codex 技能（e2e-reviewer、e2e-debugger、playwright-test-generator）和一个无需 AI 的命令行扫描器，用于发现 Playwright 和 Cypress 测试中在功能损坏时仍然通过的假绿测试（false-green）。每个发现附带严重级别、file:line、证据与修复建议；reviewer 默认只读，debugger 只改测试文件，扫描器可在本地或 CI 运行。通过 skills CLI 可安装到 50+ 个编码 agent，另提供 24 种模式目录与 ESLint 规则。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 三个技能：测试评审（P0/P1/P2 分级+证据+修复）、失败测试修复、Playwright 测试生成
-- 免安装只读扫描器：npx 运行，读出确认问题与候选问题，退出码 1 表示存在 P0
-- 经 skills CLI 或插件方式安装到 Claude Code、Codex 等 50+ 编码 Agent
-- 评审器检查 24 种 false-green 断言模式
+- e2e-reviewer/e2e-debugger/playwright-test-generator 三个 agent 技能
+- e2e-skills scan 扫描器不使用模型，可在本地或 CI 运行
+- 通过 skills CLI 安装到 50+ 个编码 agent
+- 24 种假绿测试模式目录，发现按 P0/P1/P2 分级
 
 ## 适用场景
 
-- 开 PR 前让 Agent 评审 Playwright/Cypress 测试中的空断言
-- CI 中测试失败时让 Agent 定位原因并给出仅限测试的修复
-- 新功能需要 E2E 覆盖时让 Agent 生成并扫描测试
+- 合并 AI 生成的 Playwright/Cypress 测试前审查是否存在假绿
+- CI 中测试通过但线上功能损坏时定位无效断言
+- 修复红掉的 E2E 测试且不让 agent 改动产品代码
+- 为新功能生成 Playwright 测试覆盖
 
 ## 场景标签
 
-`代码审查` `代码生成` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5:  Claude Code and Codex skills that find the Playwright and Cypress tests that pass while your app is broken.
-> L19: A **false-green test** is an end-to-end test that passes even when the behavior it names is broken (also called an 
-> L39: ## Install the skills
+> L28: A **false-green test** is an end-to-end test that passes even when the behavior it names is broken (also called an 
+> L54: npx --yes skills@1.5.21 add voidmatcha/e2e-skills#v3.12.1 --skill '*' -g -a claude-code   # Claude Code
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4192a58cb041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cb03964a0073` · [字段定义](../../DATASET.md)*

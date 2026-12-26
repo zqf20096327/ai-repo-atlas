@@ -2,9 +2,9 @@
 
 ⭐ 32 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DandongExpress/RadarHPE-Toolbox) · [官网](https://dandongexpress.github.io/RadarHPE-Toolbox/) · 个人维护
 
-**给新手与研究者的毫米波雷达人体姿态估计工具箱**
+**毫米波雷达 3D 人体姿态估计的一体化教程工具箱**
 
-统一入口的毫米波 FMCW 雷达 3D 人体姿态估计工具箱：覆盖雷达信号→热图→点云→姿态预测的完整信号链，提供分步教程、mmRadPose 等数据集加载器、统一指标（MPJPE/PA-MPJPE/MPJVE/AKV）与已发布模型（PULSE、Agile），并开放插件 API 供社区贡献模型构成共享模型库。附 Colab 笔记本可免安装运行，本机仅需 Python 3.9+、无 GPU 要求。面向雷达人体感知的新手与需要公平比较方法的研究者。
+将毫米波 FMCW 雷达原始信号到 3D 人体姿态的完整流程封装为单个 Python 包：包含信号处理基础（距离/速度图、CFAR 点云）、数据集准备（mmRadPose 及 HuPR/XRF55/MMVR 转换加载器）、统一接口的模型库（PULSE、Agile、simple_cnn，权重发布于 Hugging Face）、MPJPE/PA-MPJPE 等评测指标与插件 API。新手可按教程分步学习，研究者可公平对比方法；Colab 可免安装运行，本地仅需 Python 3.9+，无需 GPU。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 从原始雷达信号到 3D 人体姿态的完整教程路径（含真实数据）
-- 统一接口下发布 PULSE 与 Agile 预训练权重（Hugging Face 提供）
-- 内置 mmRadPose 样例及 HuPR/XRF55/MMVR 数据加载器
-- 插件 API 支持社区向模型库贡献论文方法
+- 统一接口加载已发布权重的 PULSE/Agile 模型并直接预测姿态
+- 内置真实录制样本数据，三个示例命令逐步生成热图/点云/姿态动画
+- mmRadPose 完整数据集一条命令准备，另含 HuPR/XRF55/MMVR 加载器
+- VideoRadarSim 可从视频生成模拟雷达数据，无需真实雷达设备
 
 ## 适用场景
 
-- 零基础学习毫米波雷达人体感知的信号处理与建模流程
-- 在自己的数据上训练并评估雷达姿态估计模型
-- 在同一测试集上公平比较不同论文的雷达 HPE 方法
-- 研究隐私保护、穿墙、无光照依赖的人体感知方案
+- 从零学习毫米波雷达信号处理到姿态估计的完整链路
+- 在自己的数据上训练并与其他雷达姿态估计方法公平对比
+- 无雷达硬件时用视频模拟数据开发人体感知算法
 
 ## 场景标签
 
-`教程课程` `模型训练` · 领域:学习与行业
+`教程课程` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L7: RadarHPE-Toolbox takes you from the raw signal of a **millimetre-wave (mmWave) radar** to a **3D human pose**. Newco
 > L63: poses = radarhpe.predict(model, sample)                     # (predicted, true) for every recording
-> L105: **RadarHPE-Toolbox exists to close that gap:** one package for fundamentals → datasets → models → metrics, with a 
+> L107: **RadarHPE-Toolbox exists to close that gap:** one package for fundamentals → datasets → models → metrics, with a 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9593758d5f52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5787f7a0e9d5` · [字段定义](../../DATASET.md)*

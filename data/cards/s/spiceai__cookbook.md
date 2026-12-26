@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/spiceai/cookbook) · 组织维护
 
-**Spice.ai OSS 示例配方集：教开发者上手数据与 AI 应用**
+**Spice.ai OSS 的示例配方集，演示数据与 AI 应用构建**
 
-Spice.ai OSS 官方 Cookbook，收录按场景组织的自包含示例配方：联邦 SQL 查询（S3+PostgreSQL）、数据加速器、混合检索（BM25+向量）、在 SQL 中调用 LLM 的 ai() 函数、本地运行 Llama/Qwen/DeepSeek/GLM/Kimi 等模型、约 30 种数据连接器与目录连接器、Superset/Grafana 可视化客户端、Rust/Python/Go/JS/Java SDK 查询示例，以及 Kubernetes/Docker/微服务等部署配方。面向使用 Spice.ai 构建数据与 AI 应用的开发者，每条配方独立演示一个用例或集成。
+面向 Spice.ai OSS 用户的示例配方合集，每个配方为自包含示例，覆盖联邦 SQL 查询、数据加速器、混合检索、数据连接器与目录连接器、客户端 SDK（Rust/Python/Go/JavaScript/Java）、本地与托管模型接入、部署方式（Kubernetes/Docker/微服务）及性能与安全主题。内容以目录形式组织并附各主题的简要说明；部分配方标注仅适用于 Spice v1.x（评估子系统已在 v2.0 移除）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Spice.ai OSS 官方 Cookbook，收录按场景组织的自包含示例配方：�
 
 ## 能力要点
 
-- SQL 内直接调用 LLM 的 ai() 函数与 Text-to-SQL 配方
-- 本地运行 Llama/Qwen/DeepSeek/GLM/Kimi 多个模型的配方
-- 约 30 种数据连接器（S3/Postgres/Kafka/Delta Lake 等）
-- 五种语言客户端 SDK 查询示例与部署架构配方
+- 覆盖 38 种数据连接器与 6 种目录连接器的示例配方
+- 本地运行 Llama/Qwen/GLM/DeepSeek/Kimi 等模型的配方条目
+- 五种语言客户端 SDK（Rust/Python/Go/JS/Java）示例
+- 包含 SQL 内调用 LLM 的 ai() 函数与 MCP 工具连接配方
 
 ## 适用场景
 
-- 学习用 Spice 做联邦 SQL 查询与数据加速
-- 参照配方在 MacBook 本地跑大模型
-- 把 Spice 接入 Superset/Grafana 做可视化
-- 用 SDK 从 Rust/Python/Go 等查询 Spice
+- 快速查找 Spice.ai 接入 S3/Postgres/Snowflake 等数据源的示例
+- 参考配方在本地 Mac 上用 llama.cpp 运行开源模型
+- 搭建 Superset/Grafana 对 Spice 数据的可视化
+- 了解 Spice 在 Kubernetes/Docker 上的部署方式
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4cb4c22e9679` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae6f454eb768` · [字段定义](../../DATASET.md)*

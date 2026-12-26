@@ -2,9 +2,9 @@
 
 ⭐ 68 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
 
-**多前端编排控制台：并行管理 Claude Code、Codex 与本地模型等编码 agent**
+**通过网页/ Discord/Teams 控制台并行运行多个编码 Agent 的中继**
 
-一个 relay 进程统一驱动多个编码 agent CLI（以子进程方式运行官方 CLI，使用用户已有登录，不经手 API key），提供专用 Web 控制台、Discord 与 Microsoft Teams 三种前端，可同时服务。每个会话在独立 git worktree 中运行以避免并行冲突；支持会话中途切换后端并交接对话记录；支持 manager/child 多 agent 委派，manager 用高配模型拆解任务并分派给低成本模型。控制台提供目标管理、Focus 视图、决策卡片、配额与上下文用量显示，支持 passkeys 与 Entra ID 等登录方式。控制台为可选组件，未设置端口时不监听。
+Ebi Agent Chat Relay 是一个 Python 编写的多前端、多后端 Agent 中继：用 Web 控制台、Discord 或 Microsoft Teams 与 Claude Code、OpenAI Codex、本地模型、pi 及 AG-UI Agent 对话。每个会话在独立 git worktree 中运行以避免冲突；支持按会话切换 Agent CLI 并交接对话记录；提供 manager/child 的成本分层委派与配额仪表。控制台默认要求认证（passkeys、Entra ID/OIDC）。Agent 以官方 CLI 子进程方式驱动，中继不经手 API key。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多前端：Web 控制台、Discord、Microsoft Teams 可同时由一个 relay 进程服务
-- 多后端：驱动 Claude Code、Codex、本地模型（Ollama 等）、pi 与 AG-UI agent 官方 CLI
-- manager/child 成本感知委派：高配模型拆解任务分派给低成本模型
-- 每会话独立 git worktree，多 agent 并行同一仓库互不覆盖
+- 一个中继进程同时服务 Console、Discord、Teams 多个前端
+- 驱动官方 Agent CLI 子进程，切换后端时交接对话而非重启
+- 每会话独立 git worktree，多 Agent 并行不冲突
+- 成本感知的 manager/child 委派与配额仪表
 
 ## 适用场景
 
-- 在手机或聊天应用里随时查看和回复多个编码 agent 的提问
-- 让一个强模型管理多个低成本 agent 分担编码工作
-- 团队在 Microsoft 365 租户内通过 Teams 使用编码 agent
-- 多个 agent 并行操作同一仓库时避免工作互相冲突
+- 在同一界面集中监督多个编码 Agent 的会话
+- 用高价模型做管理、低价模型干活的分层委派
+- 把 Agent 接入团队已有的 Discord 或 Microsoft 365 租户
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: **One cockpit for all your coding agents.** Run Claude Code, OpenAI Codex, local models, pi and
-> L165: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
-> L141: Where you talk and which agent works are two independent choices. Any frontend works with any
+> L169: The relay drives the **official CLIs** as subprocesses, so every agent keeps its own tools, skills,
+> L149: |Frontend × backend|Claude Code|OpenAI Codex|Local (Ollama etc.)|pi|AG-UI|Antigravity|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d26a6c21c3bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `124139cd465e` · [字段定义](../../DATASET.md)*

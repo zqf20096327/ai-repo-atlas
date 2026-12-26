@@ -2,45 +2,45 @@
 
 ⭐ 3,804 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/0xsline/OpenChatCut) · [官网](https://openchatcut.com) · 个人维护 · 中文 README
 
-**本地优先的对话式 AI 视频编辑器：Agent 写入多轨时间线**
+**对话式 AI 视频编辑器：Agent 与多轨时间线协同的本地项目编辑**
 
-开源（AGPL）的本地优先视频编辑器，将对话 Agent 与专业多轨时间线编辑放在同一工作区：Agent 读取项目、生成可审阅的剪辑提案，写入真实的轨道、片段、转场、字幕与效果，可继续手动编辑、撤销或交由其他 Agent 处理。支持词级转录驱动的剪辑、WebGL 特效、LUT、Motion Graphics、图像/视频/语音/音乐生成任务，以及 MP4/音频/SRT/FCFPXML 导出。内置 Agent 与通过 MCP 接入的 Codex、Claude Code 等外部客户端共享同一套编辑工具。项目与媒体默认留在本地，API 密钥留在服务端；提供 macOS/Windows/Linux 安装包、源码运行与 Docker 方式。
+开源的 ChatCut 替代品（AGPL），将对话 Agent 与专业多轨时间线编辑放在同一工作区。Agent（内置或通过 MCP 接入的 Claude Code、Codex 等外部客户端）读取项目上下文并调用编辑工具，把修改以提案形式写入真实轨道、片段、转场、字幕与效果，可手动继续编辑、撤销或交接给其他 Agent。支持词级转录驱动剪辑、图像/视频/语音/音乐生成、WebGL 特效、导出 MP4/FCXML。另有付费 Pro 桌面版（本地模型、硬件加速导出、7 天试用）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 内置 Agent 与外部 MCP Agent 共享同一套编辑工具，剪辑以提案形式写入真实时间线
-- 词级转录驱动剪辑：文本删减、停顿处理、说话人识别与联动字幕
-- 多轨时间线、WebGL 特效、LUT、Motion Graphics 模板与关键帧
-- 导出 MP4、音频、字幕、FCPXML 与完整项目数据，支持硬件加速 H.264
+- Agent 与外部 MCP 客户端共享同一套编辑工具，修改写入真实时间线
+- 词级转录驱动剪辑、自动字幕与说话人识别
+- WebGL 视觉特效、LUT、运动图形模板与人像分割避让字幕
+- 提供 macOS/Windows/Linux 桌面安装包与 Docker 部署
 
 ## 适用场景
 
-- 口播/访谈视频转写后用文本删除口误与停顿并自动生成字幕
-- 导入素材后让 Agent 生成粗剪、转场与配乐
-- 通过 MCP 让 Codex/Claude Code 检查和修改真实视频项目
-- 批量生成短视频的标题、字幕、配音与画面包装
+- 通过文字让 Agent 完成粗剪、转场、配乐与节奏调整
+- 口播/访谈视频按文本删除停顿与口误并自动生成字幕
+- 用 MCP 让 Codex/Claude Code 检查和修改真实项目文件
+- 多格式快速产出短视频并发布到社交平台
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`图像视频处理` `视频生成` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L52: OpenChatCut is an **open-source ChatCut alternative**: a video editor that brings **conversational agents** and **p
+> L9:  Let Codex, Claude Code, and the built-in agent read, edit, and export real video projects that remain fully editabl
 > L64: - 🤖 **Agent-native**: the built-in agent and external MCP agents share the same editing tools.
-> L71: - 🖥️ **Local-first**: projects and media stay on your machine by default, while API keys remain server-side.
+> L124: |Timeline|Multitrack editing, move, trim, split, ripple edits, snapping, keyframes, markers, undo, and redo|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c092696e57b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8b5966ab40b7` · [字段定义](../../DATASET.md)*

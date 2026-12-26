@@ -2,9 +2,9 @@
 
 ⭐ 58 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/QuoteMem/QuoteMem) · [官网](https://quotemem.github.io/QuoteMem/) · 个人维护
 
-**为 AI agent 提供可溯源引用的本地长期记忆 MCP 服务器**
+**为 AI agent 提供可溯源本地长期记忆的 MCP 服务器**
 
-以本地 MCP 服务器形式为 Claude Code、Cursor 等多个 AI 工具提供共享长期记忆：每条记忆保留来源原文的字节区间引用，事实更新保留旧版本历史，遗忘采用墓碑机制并可预览删除计划。默认预设使用 DeepSeek 与 Qwen 模型，也支持任意 OpenAI 兼容服务，嵌入可本地运行。需 Node.js 20.3+ 与 uv；另提供 Windows/macOS 桌面应用与 Python HTTP 服务方式。
+以本地 MCP 服务器形式为 AI 编码工具和 agent 提供共享的长期记忆：每条记忆保存其来源的原文引用（byte-range quote），事实更新时保留旧版本并建立链接，遗忘操作以墓碑机制执行并可显示该事实仍被哪些记忆提及。数据存储在本机单一数据文件夹；默认预设接入 DeepSeek 与 Qwen（阿里云 Model Studio），也支持任何 OpenAI 兼容服务。提供 npm 安装的 CLI、Python HTTP 服务（quotemem serve）与 Windows/macOS 桌面应用，附带记忆可视化控制台。已知限制：遗忘并不完善，有时会反问或保留记忆。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每条记忆保留来源原话的精确引用（byte-range quote）
-- 记忆带版本历史，更新后旧记忆保留并关联新条目
-- 遗忘操作先展示计划，可跨工具同步
-- 数据本地存储，默认掩码密钥、邮箱、电话后再发送
+- 每条记忆指向原文精确字节，可自行核对来源
+- 事实变更保留旧版本并以链接标记历史
+- 遗忘先展示计划，并报告该事实仍被提及的位置
+- 多工具共享同一记忆存储，跨 agent 可回忆
 
 ## 适用场景
 
-- 让多个 AI 编码工具共享同一份个人长期记忆
-- 要求 AI 记忆每条事实可回查原始出处
-- 需要对被记住的内容执行可控遗忘
+- 让 Claude Code、Cursor 等多个工具共享同一份长期记忆
+- 需要核验记忆来自自己原话的场景
+- 按人名或细节执行定向遗忘并查看影响范围
+- 在手机上通过私有网络查看和管理记忆
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L14:  One local, long-term memory for Claude Code, Codex, Cursor and your other AI tools.
-> L84:  Conversation, extraction with a byte-range quote, review against the nearby memories, memory with versions, then r
-> L116: Claude Code · Codex CLI · Cursor · Gemini CLI · Cline · goose · OpenCode ·
+> L117: Claude Code · Codex CLI · Cursor · Gemini CLI · Cline · goose · OpenCode ·
+> L119: Cherry Studio · any MCP client
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `de41a5d1d922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `46bb2ff50fea` · [字段定义](../../DATASET.md)*

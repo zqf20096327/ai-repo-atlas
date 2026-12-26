@@ -2,9 +2,9 @@
 
 ⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-local-ai) · [官网](https://www.npmjs.com/package/dsh-local-ai) · 个人维护 · 中文 README
 
-**让 DeepSeek Harness 路由到本地 Ollama 模型的插件**
+**为 DeepSeek Harness 插件：把本地 Ollama 模型接入并按规则分流**
 
-面向 DeepSeek Harness 的社区插件（与官方无关），通过 ctx.llm.registerAdapter 将本机 Ollama 及 OpenAI 兼容本地后端注册为一等模型提供方。提供 ollama_list/show/pull/remove/health 五个管理工具与 /ollama 状态命令，支持按 purpose、关键词或 always 规则将请求分流到本地模型，本地在首个 token 前失败时自动回退云端。依赖 DSH >=0.3.0-rc.4 与 Node >=24.9.0，拉取/删除模型默认需用户审批。
+面向 DeepSeek Harness 的纯 host 服务插件，通过 ctx.llm.registerAdapter 把本机 Ollama 及 OpenAI 兼容本地后端注册为一等模型提供方。内置 5 个模型管理工具（list/show/pull/remove/health）与 /ollama 状态总览命令；支持按 purpose、关键词或 always 规则将请求路由到本地，本地在首个 token 前失败自动回退云端。提供并发队列、超时预算、fail-closed 变更审批与输出脱敏；route 默认为空，不静默改写请求。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 5 个本地模型管理工具：发现、详情、拉取、删除与健康检查
-- 按任务类型或关键词路由到本地模型，失败自动回退云端
-- 支持接入 LM Studio、vLLM、llama.cpp 等 OpenAI 兼容本地后端
-- IMAGE_OFFLOAD_REQUIRED 错误直接抛出以防止图片外发云端
+- 5 个 ollama_ 前缀工具覆盖本地模型发现、详情、拉取、删除与健康检查
+- 按 purpose/关键词/always 规则分流，首个 token 前失败自动回退云端
+- 独立区分推理与压缩超时，maxConcurrentRequests 防并发打爆显存
+- modelChangeApproval 默认开启，pull/remove 须用户审批
 
 ## 适用场景
 
-- 把会话压缩等固定任务分流到本地模型以离线运行
-- 让包含敏感关键词的请求固定走本地模型
-- 用 /ollama 命令查看本机模型列表与运行状态
+- 把会话压缩等长文本任务卸载到本地模型执行
+- 含敏感关键词的请求固定走本地，避免数据外发
+- 本地服务离线时不打断正常对话，自动回退云端
+- 通过 /ollama 一键查看本机模型与运行状态
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `33bfa2d66d01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b4f44f9f182` · [字段定义](../../DATASET.md)*

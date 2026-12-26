@@ -2,9 +2,9 @@
 
 ⭐ 72 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/A79-ai/ampup-memory) · [官网](https://www.ampup.ai/) · 组织维护
 
-**给 AI agent 提供跨会话长期记忆的开源服务**
+**为 AI agent 提供可自托管长期记忆的存储与检索服务**
 
-面向 AI agent 与应用的开源长期记忆系统：跨会话记住每个用户、检索团队知识，并从成功的过往运行中学习出建议（advice），在下次同类任务前注入。事实性记忆引用来源并执行来源级读权限；数据以 Apache Iceberg 表存于用户自己的桶或本地。提供 Python/TypeScript 客户端、HTTP API、MCP 接口与 Claude Code 插件，附 Web UI（Studio）。无模型时仅按关键词排序，语义检索与建议学习需配置模型。
+面向 agent 与应用的开源长期记忆组件：按用户保存跨会话记忆，从历史运行结果中学习建议笔记（advice），在任务开始前提供给 agent；事实条目引用来源并按来源执行读取权限。数据以 Apache Iceberg 表形式存放在用户自己的 S3、Snowflake、Databricks、Google Cloud 或本地磁盘。提供 Python、TypeScript 客户端、HTTP API 与 MCP 接口，附带 Web UI（Studio）。无模型时按关键词排序，不做语义检索也不学习建议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 从过往成功运行中学习 advice，任务开始前通过 get_advice 提供给 agent
-- 每条事实引用来源并强制来源级读权限
-- 存储为用户自有的 Apache Iceberg 表，支持 serve --local 本地运行
-- 提供 LlamaIndex、LangChain/LangGraph、OpenAI Agents SDK、Claude Agent SDK 等适配器
+- 从过去运行结果学习建议笔记，无需人工标注（可发送 reward 信号加权）
+- 记忆以 Apache Iceberg 表存储在用户自有的 S3/Snowflake/Databricks/Google Cloud 或本地
+- 每个事实引用来源并执行来源级读取权限
+- 提供 Python/TypeScript/HTTP API/MCP 接入，适配 LlamaIndex、LangGraph、Claude Code 等
 
 ## 适用场景
 
-- 让编码 agent（如 Claude Code）从过往会话学习、避免重复走错路
-- 为聊天应用增加按用户隔离的跨会话记忆
-- 需要答案引用出处并按权限控制的团队知识检索
-- 在自有 Iceberg 桶中保存 agent 记忆数据
+- 为聊天应用或 agent 添加按用户隔离的跨会话记忆
+- 让编码 agent（Claude Code/Codex）从过往会话中积累经验避免重复错误
+- 在团队自有云存储上保存带权限控制的 agent 记忆
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: AmpUp Memory is open-source long-term memory for AI agents and apps. It remembers each user across sessions, search
-> L138: **Agent frameworks.** An adapter recalls before the agent answers, gives it `search_memory` and `remember_memory`
-> L69: - **Storage you own.** Everything is kept as Apache Iceberg tables, in a catalog and bucket you run, or on your
+> L64: - **Advice learned from outcomes.** Before each task, the agent asks for advice and gets one skill for that kind of
+> L141: **Agent frameworks.** An adapter recalls before the agent answers, gives it `search_memory` and `remember_memory`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `89a55572e0d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c146e4b568b8` · [字段定义](../../DATASET.md)*

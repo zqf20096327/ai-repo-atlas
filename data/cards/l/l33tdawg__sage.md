@@ -2,9 +2,9 @@
 
 ⭐ 272 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/l33tdawg/sage) · [官网](https://orcid.org/0009-0001-7248-2411) · 个人维护
 
-**给 AI 代理提供带治理与审计的持久记忆层**
+**给 AI Agent 提供可治理、可审计记忆层的本地节点**
 
-SAGE 是面向 AI 代理的受治理记忆与消息层：每条记忆由代理签名写入、经可审查的准入流程（个人节点单验证者投票，多验证者需 BFT 法定人数）、按权限与分级限定访问，并保留可审计历史。通过 MCP 供 Claude Code/Codex/Cursor 等客户端接入，另提供 Python SDK 与签名 REST API；本地运行节点，CEREBRUM 仪表盘可检视记忆、共识健康与任务收件箱。存储用 BadgerDB（共识态）与 SQLite/PostgreSQL+pgvector（记忆向量）。
+SAGE 是面向 AI Agent 的记忆与消息层：每条记忆由 Agent 签名写入，经可审查的准入生命周期后提交，按域权限与分类控制读取，并保留审计记录。个人版运行单个 CometBFT 验证者，多验证者网络需 BFT 法定人数。存储上 BadgerDB 保存共识状态，SQLite（个人）或 PostgreSQL+pgvector（集群）投影记忆与向量。通过 MCP、Python SDK 或签名 REST API 接入，附带 CEREBRUM 本地仪表盘管理准入、权限、联邦与召回。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SAGE 是面向 AI 代理的受治理记忆与消息层：每条记忆由代理�
 
 ## 能力要点
 
-- 代理签名写入 + 准入生命周期 + 审计留痕的记忆管理
-- MCP / Python SDK / 签名 REST 三种集成方式
-- 基于 CometBFT 的验证者共识与可选联邦部署
-- CEREBRUM 本地仪表盘：3D 记忆脑图、任务收件箱、召回调优
+- Agent 签名写入 + 审查准入生命周期 + 审计轨迹的治理记忆
+- 基于 CometBFT 的共识验证，个人版单验证者、多验证者需 BFT 法定人数
+- MCP / Python SDK / 签名 REST API 三种接入方式
+- CEREBRUM 仪表盘提供 3D 记忆视图、权限、联邦与召回调优
 
 ## 适用场景
 
-- 让代理跨会话记住设计决策与失败教训并按权限取用
-- 团队对代理写入的记忆做准入审查与分级管控
-- 多验证者部署下审计代理记忆的提交链路
+- 让 Agent 在多次会话间记录并召回工作上下文
+- 对 Agent 写入的记忆做权限与准入管控
+- 多 Agent 环境下追踪记忆归属与审计
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ SAGE 是面向 AI 代理的受治理记忆与消息层：每条记忆由代理�
 ## 证据(README 行号)
 
 > L7: SAGE is a governed memory and messaging layer for AI agents. Every memory is
+> L15: Works with Claude Code, Codex, Cursor and other MCP-capable clients. Developers
 > L161: |MCP|Giving an existing AI client memory and coordination tools|Connection guide · MCP reference|
-> L206: **Agents are not validators.** Personal mode runs one real CometBFT validator
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `dd2a69b6b4a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cb447df4d389` · [字段定义](../../DATASET.md)*

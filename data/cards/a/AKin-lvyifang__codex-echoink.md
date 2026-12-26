@@ -2,9 +2,9 @@
 
 ⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
 
-**Obsidian 笔记 AI 代理插件：与笔记对话并维护长期记忆**
+**Obsidian 笔记 AI 代理插件：对话笔记、组织知识、可编辑长期记忆**
 
-作为 Obsidian 插件运行：对 vault 内笔记做问答并给出引用出处，把新资料整理进知识库并提供健康检查与预览修复，维护可浏览、可更正、可遗忘的长期记忆，另含日志、待办、记账模块与多 Agent 协作流程。模型接入方式为自带 API key 或登录账号使用内置模型与 AI 点数；笔记默认留在本地 vault，云端同步为可选。提供 Free/PRO/Max 分层，移动端为 Beta。
+作为 Obsidian 插件运行的 AI 代理：对 vault 内笔记问答并引用实际使用的来源，将新资料组织为知识库并提供体检与预览修复，维护可浏览、可纠正、可固定、可遗忘的长期记忆，另含日志、待办、财务、多代理团队（主助手分派任务给雇员）、从来源生成笔记/Canvas/绘图、本地 MCP 服务器共享知识给其他助手。笔记默认留在本地 vault，可自带 API key 或用内置模型积分。免费版与 PRO/Max 订阅分层，移动端为 Beta。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 笔记问答附带实际引用的来源出处
-- 可读可编辑的长期记忆（浏览/更正/置顶/遗忘）
-- 多 Agent 分工协作，用户确认后执行
-- 知识库健康检查与预览修复
+- 笔记问答引用实际使用的来源
+- 长期记忆可浏览、纠正、固定、导出与遗忘
+- 多代理团队：主助手将任务分派给雇员并需用户确认
+- 本地 MCP 服务器将授权知识与记忆共享给本地其他助手
 
 ## 适用场景
 
-- 在 Obsidian 里直接向自己的笔记提问并核对引用
-- 把 PDF、网页等资料整理成结构化知识库
-- 用一行文字记录任务与开销并在日历中查看
-- 让 Agent 团队按角色代为完成整理与写作任务
+- 在 Obsidian 中直接向自己的笔记提问并获得带出处的回答
+- 把零散资料增量整理成结构化知识库并做一致性体检
+- 让代理从日志中提取待办与开支并记录长期记忆
+- 把个人偏好与笔记作为上下文共享给其他本地 AI 助手
 
 ## 场景标签
 
-`知识库管理` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  An AI agent plugin for Obsidian. Chat with your notes, get answers with sources, keep your knowledge base organized
 > L26: |💬 **Chat with your notes**|Ask anything about your vault. Answers cite the notes they actually used.|
-> L34: Your notes stay in your vault. Bring your own model API key, or use the built-in models with AI credits.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b0b10d6816e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3aaff536a25b` · [字段定义](../../DATASET.md)*

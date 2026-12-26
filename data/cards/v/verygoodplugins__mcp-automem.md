@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/verygoodplugins/mcp-automem) · [官网](https://automem.ai/) · 组织维护
 
-**给 Claude/Cursor 等 MCP 工具接入 AutoMem 持久记忆的客户端**
+**给 Claude/Cursor 等 MCP 工具接入持久图+向量记忆**
 
-MCP 客户端，连接各 AI 平台与 AutoMem 图+向量记忆后端，使对话间的决策、偏好与上下文可持久存储和检索。提供记忆的存储、召回（ID/标签/混合排序检索）、关联、更新与删除等工具，并带各平台的配置向导：Claude Desktop 的 .mcpb 扩展、Claude Code 插件、Cursor 规则与会话钩子等。默认通过引导安装器部署本地 Docker 版 AutoMem 服务，也可用 Railway 托管。
+该仓库是 AutoMem 记忆服务的 MCP 客户端与配置工具集：通过 store/recall/associate/update/delete 等记忆操作，把 AI 会话中的决策、偏好与上下文写入由 FalkorDB（图）+ Qdrant（向量）构成的 AutoMem 后端，支持混合排序检索、多跳扩展与批量写入。提供 npx 引导安装器、Claude Desktop .mcpb 扩展、Claude Code 插件、Cursor 规则与 hook 等平台集成，并可经 Railway/Docker sidecar 暴露远程 HTTP MCP 端点。需先运行 AutoMem 服务方可使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ MCP 客户端，连接各 AI 平台与 AutoMem 图+向量记忆后端，使对�
 
 ## 能力要点
 
-- store/recall/associate/update/delete 等记忆操作工具，混合检索含向量、关键词、标签与图扩展
-- 11 种可编辑的记忆关系类型与多跳召回（expand_entities）
-- 面向 Claude Desktop/Claude Code/Cursor/Copilot 等的分平台配置向导与钩子
-- 批量写入（≤500 条）与按标签批量删除、分页枚举
+- 图+向量混合检索，支持多跳推理与标签/时间/分数过滤
+- 11 种可编写的记忆关系类型，支持批量关联（≤500）
+- npx 引导安装器生成各平台配置，写前预览与 .bak 备份
+- 可选 HTTP sidecar 为无法运行本地进程的客户端提供远程 MCP
 
 ## 适用场景
 
-- 让编码助手跨会话记住项目决策与代码风格偏好
-- 在多个 MCP 平台间共享同一份记忆
-- 为本地或云端的 AutoMem 服务快速配置客户端
+- 让 Claude Code/Cursor 跨会话记住我的编码风格与项目决策
+- 在多个设备和 MCP 平台间共享同一份记忆
+- 为不能跑本地进程的 Web 端客户端部署远程记忆端点
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ MCP 客户端，连接各 AI 平台与 AutoMem 图+向量记忆后端，使对�
 
 ## 证据(README 行号)
 
-> L30: AutoMem MCP connects your AI to persistent memory powered by **AutoMem** - a graph-vector memory service.
 > L191: - MCP client that connects AI platforms to AutoMem
-> L197: - Backend memory service with graph + vector storage
+> L198: - Deployment guides (local, Railway, Docker, production)
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2372ea1510f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9a41b95fe3a8` · [字段定义](../../DATASET.md)*

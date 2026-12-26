@@ -2,9 +2,9 @@
 
 ⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/pavel-logachev/dsh-mobile) · [官网](https://logachev.net/journal/deepseek-harness-s-telefona-android/) · 个人维护
 
-**用 Android 手机远程控制桌面 DeepSeek Harness agent 的客户端**
+**Android 手机端远程操控桌面 DeepSeek Harness agent 的客户端**
 
-非官方 Android 客户端，配套桌面插件（Node.js）将本机 DeepSeek Harness agent 暴露为受控 API：手机端可按项目查看会话、以文本或离线语音下达任务、上传照片与文件、实时阅读带语法高亮的回复、在 agent 运行中插入消息（steer）、回答 agent 提问并接收任务结果通知。模型与订阅留在电脑侧，应用本身无云服务器；连接走 Wi-Fi、Tailscale 或自建 relay。支持 Android 8.0+，通过 RuStore 或签名 APK 安装，需与插件同版本升级。
+非官方 Android 应用，配合安装在电脑上的 DeepSeek Harness 插件使用：通过 HTTPS over Wi-Fi 或 Tailscale 从手机派发任务、附带照片与文件（最多 20 个附件/200 MiB）、实时阅读带语法高亮的 Markdown 回复、中途追加消息或 steer、回答 agent 提问并接收完成通知。内置 tinyasr 离线语音识别（en-ru-uk）与 Silero VAD，音频不上传云端；应用本身无云服务器，历史记录保存在电脑端。电脑端要求 Windows、Node.js 24、OpenSSL 3。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 tinyasr 离线语音输入（en-ru-uk）与 Silero VAD，全程本地运行
-- 支持 steer：agent 运行中在下一步插入消息而无需中断当前轮
-- 二维码配对，经 Wi-Fi/Tailscale 或自建 relay 连接，无云端服务
-- agent 提问卡片、任务结果通知与队列管理
+- 离线语音输入：tinyasr 引擎与 Silero VAD 打包进 APK，完全在手机 CPU 运行
+- QR 码配对，经 Wi-Fi 或 Tailscale 连接，不暴露 DSH web 界面
+- 支持 steer（下一步插入指令）、agent 问题卡片、任务完成/失败本地通知
+- 一键离线交互演示模式，无需配对即可体验功能
 
 ## 适用场景
 
-- 在手机上给家里/工位的编程 agent 派任务并跟踪进度
-- 无网络上传环境下用离线语音口述任务
-- agent 运行中通过 steer 临时纠偏或补充指令
+- 离开电脑时用手机给桌面 coding agent 派任务并跟进结果
+- 通过语音口述任务，无需打字
+- 在手机上审阅并回答 agent 运行中的提问或审批请求
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`编码 Agent` `语音识别` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: **Your DeepSeek Harness agent runs on your computer. From your Android phone you assign tasks by text or offline vo
-> L103: The phone is only a client: the agent keeps working after you close the app. The main conversation history is stor
-> L105: The Android client is written in Kotlin and Jetpack Compose; the plugin runs on Node.js. Your own relay is an opti
+> L19: Models, tools and subscriptions stay on the computer. DSH Mobile has no cloud server.
+> L94: A companion plugin is installed on the computer. It opens a narrow API to the paired phone over a secure connection
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `692aacbf314b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a02ec97b7306` · [字段定义](../../DATASET.md)*

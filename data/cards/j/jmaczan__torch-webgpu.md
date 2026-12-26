@@ -2,9 +2,9 @@
 
 ⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
 
-**给 PyTorch 提供 WebGPU 设备后端，在 GPU 上跑 LLM**
+**给开发者在 WebGPU 上运行 PyTorch 模型与 LLM 的编译后端**
 
-PyTorch 的 out-of-tree 后端，通过 import 注册 "webgpu" 设备，提供 WGSL 原生算子、Autograd、autocast、save/load 与 torch.compile（Inductor 生成融合 WGSL kernel，含静态 KV cache 的 LLM 生成路径）。README 列出贪心生成与 CPU 逐 token 一致的多个模型家族，以及内核级 profiler 与环境变量配置。限制：无 float64/complex、部分算子回退 CPU、项目自述性能尚未作为优先事项，发布于 PyPI，Linux/macOS/Windows x86_64 可用。
+通过 PrivateUse1 机制为 PyTorch 注册 "webgpu" 设备的编译器与运行时：提供原生 WGSL 算子核、torch.compile 集成（Inductor 生成融合 WGSL 核）、稀疏张量、autograd 与 CPU 回退。支持 transformers、Lightning、diffusers 等生态库，可运行 Llama 3.2 等模型。限制包括无 float64/complex128 计算、单设备不支持 torch.distributed。经 pip 安装，提供 Linux/macOS/Windows 预编译包。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ PyTorch 的 out-of-tree 后端，通过 import 注册 "webgpu" 设备，提供 W
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 注册 torch.device("webgpu")，提供 synchronize、memory stats、streams、profiler 等类似 torch.cuda 的模块接口
-- torch.compile 经 Inductor 生成融合 WGSL kernel，支持静态 KV cache 的 LLM 生成
-- README 列出 GPT-2、Llama 3.2、Qwen、Phi-1.5 等模型的贪心生成与 CPU 逐 token 一致
-- 后端基于 Google Dawn，可经环境变量选择 vulkan/metal/d3d12/opengl 等原生 GPU API
+- 为 PyTorch 注册 webgpu 设备，接口类似 torch.cuda
+- torch.compile 经 Inductor 生成融合 WGSL 核，支持 GEMV 与分组查询注意力
+- OpInfo 数据库全部算子与 CPU 对照测试（前向与反向）
+- GPU kernel 级时间戳查询 profiler
 
 ## 适用场景
 
-- 在无 CUDA 的桌面 GPU 上通过 WebGPU 运行 PyTorch 模型推理
-- 为 PyTorch 算子开发与测试 WGSL kernel 后端
-- 对 LLM 解码路径做 GPU kernel 级 profiling
+- 在没有 CUDA 的设备（Apple Silicon 等）上用 GPU 跑 PyTorch 模型
+- 通过 Hugging Face transformers 在 WebGPU 上运行 LLM 推理
+- 对生成的 WGSL shader 与逐核 GPU 耗时做调试分析
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ PyTorch 的 out-of-tree 后端，通过 import 注册 "webgpu" 设备，提供 W
 ## 证据(README 行号)
 
 > L3: **PyTorch compiler and WebGPU runtime, capable of running LLMs like LLama 3.2 3B**
+> L41: `torch.compile` uses PyTorch's default compiler (Inductor) with a WebGPU code generator: pointwise
 > L64: - **Device**: `torch.device("webgpu")`, `.to("webgpu")`, `Tensor.webgpu()`, `Module.webgpu()`, and the
-> L134: WebGPU promises to run everywhere - on almost every hardware - and becomes well supported in web browser. This pro
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dc364942b4e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b0ad33df7cad` · [字段定义](../../DATASET.md)*

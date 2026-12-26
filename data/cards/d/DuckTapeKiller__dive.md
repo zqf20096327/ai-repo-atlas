@@ -2,15 +2,15 @@
 
 ⭐ 34 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DuckTapeKiller/dive) · 个人维护
 
-**本地优先的多后端桌面聊天与 Agent 客户端，带离线 RAG 书库检索**
+**连接本地与云端 LLM 后端的桌面聊天与 Agent 客户端**
 
-以 Electron/Web 形式运行的本地优先客户端，可在 LM Studio、Ollama、Pi CLI、llama.cpp 与自有云 API key 五种模式间切换，各模式的会话、工具与配置相互隔离。内置书签式工具集（图书检索、维基/大英百科抓取、网页搜索、shell 命令等），支持 OpenAI schema 的原生工具调用与 MCP 服务器接入，可加载 SKILL.md 格式的技能文件夹。本地库功能基于捆绑的 SQLite CLI 与 sqlite-vec 扩展，对 Calibre EPUB 与 TXT/Markdown 建立向量+关键词混合索引，回答附引文出处。macOS 应用未签名，首次启动需手动放行。
+本地优先的桌面应用与 Web UI，支持五种聊天模式：LM Studio、Ollama、Pi coding-agent、llama.cpp 与自有 API key 的云端模型。提供离线 RAG 库（对 Calibre EPUB 与笔记建 SQLite+向量索引、混合检索、跨语言提问）、MCP 服务器接入、SKILL.md 格式的自定义技能、内置工具（书籍搜索、网页抓取、shell 命令等）与 macOS LaunchAgent 常驻服务。需要 Node.js 20+ 及至少一个后端。安装方式为 npm 源码运行或构建桌面应用。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 五种后端模式切换，模式级配置隔离
-- 捆绑 SQLite 3.53.3 CLI 与 sqlite-vec v0.1.9，向量检索开箱即用
-- 支持 MCP 服务器与 SKILL.md 格式 Agent Skills
-- 内置 llama-server 启停与后台服务化配置教程
+- 五种模式切换：LM Studio / Ollama / Pi / Cloud / llama.cpp，各模式设置隔离
+- 内置 SQLite 3 与 sqlite-vec 的离线 RAG：本地嵌入模型混合检索，零额外安装
+- 支持 MCP 服务器、SKILL.md 技能文件夹与自定义 shell/JS 工具
+- Pi 模式镜像终端体验：子 agent 实时面板与权限审计对话框
 
 ## 适用场景
 
-- 本地离线环境下与多种模型后端对话和执行 Agent 任务
-- 对 Calibre 电子书库建立私有索引并带引文提问
-- 接入 MCP 服务器与自定义工具扩展模型能力
-- 将 llama-server 配置为随登录启动的后台推理服务
+- 离线管理并对话本地大模型，构建私有书库问答
+- 用一套界面统一接入 LM Studio、Ollama、llama.cpp 等多种后端
+- 把 llama.cpp 配置为开机自启的后台模型服务
+- 给 coding agent 配置技能与 MCP 工具并逐条审批命令执行
 
 ## 场景标签
 
-`聊天机器人` `RAG` `文档问答` · 领域:对话与助手
+`聊天机器人` `RAG` `文档问答` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
+> L5: ## A Local-First Chat & Agent Interface for LM Studio, Ollama, Pi, llama.cpp, and Cloud Models
 > L9: Dive is a local-first desktop app (and web UI) with a flat, brutalist interface for working with local AI backends, 
-> L34: - **Chat**: streaming responses; reasoning models get a collapsible **Thinking** box; agent runs show a **step time
-> L73: Build a private SQLite index over Calibre EPUB folders and TXT/Markdown notes, then let any mode answer from your o
+> L84: 2. **At least one backend**: Ollama, LM Studio, `llama-server`, the `pi` CLI, or a cloud API key (OpenAI / Anthropi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `ec2c5ceaedd8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `055106506a4a` · [字段定义](../../DATASET.md)*

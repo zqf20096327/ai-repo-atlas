@@ -2,15 +2,15 @@
 
 ⭐ 29 · Nix · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Kihara777/NixKits) · 个人维护 · 中文 README
 
-**为 Nix/NixOS 用户提供软件包、补丁与 AI 编码助手技能的合集仓库**
+**面向 Nix/NixOS 用户的软件、补丁与 AI 编码助手技能合集**
 
-以 Nix flake 形式组织的合集：收录 B 站 CLI、MCP Server、终端编码代理等软件包，提供 asusctl 与 ComfyUI ROCm 等 overlay 补丁、DSH 插件与 NixOS/狐莉/新闻三要素三种 Agent 预设模式，以及 16 个面向 AI 编码助手的中文 SKILL.md 技能（含 flake 更新检查、上游贡献审计、NixOS 运维等）。提供 nix develop 即用开发环境与二进制缓存声明。技能主要面向中文用户和中国开源模型；补丁为 overlay 形式、不进入二进制缓存。
+以 Nix flake 形式组织的合集，包含四类内容：软件包（B 站 CLI、MCP Server、编码代理、格式化器等）、DSH 插件（NixOS 场景执行器、API 余额展示、Gemini 委派）、Agent 预设模式（NixOS/狐莉/新闻三要素），以及 18 个面向 AI 编码助手的中文 SKILL.md 技能（打包、上游贡献、更新检查、文档撰写等）。通过 flake input 引入，含二进制缓存与 nix develop 开发环境。作者声明技能主要面向中文用户和中国开源模型；Claude Code 安装目标已被移除。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 以 flake input 一行声明接入，含自动声明的二进制缓存
-- 提供 DSH 插件（NixOS shell 整合、API 余额、Gemini 多模态委派）与三种 Agent 预设模式
-- 16 个中文编写的 AI 编码助手技能，覆盖 Nix 打包、上游贡献、NixOS 运维
-- overlay 补丁集：ComfyUI ROCm 集成、asusd 供电档位与温度看门狗
+- 以 Nix flake 提供软件包、overlay 补丁、DSH 插件与 Agent 预设
+- 18 个面向 AI 编码助手的中文 SKILL.md 技能（nix 打包/上游贡献/更新检查等）
+- DSH 插件经 format 1 索引接入 DSH 发现页，可作 bundle 安装
+- 提供 nix develop 即用开发环境与 cachix 二进制缓存
 
 ## 适用场景
 
-- 在 NixOS 上声明式安装 AI 编码工具与 MCP Server
-- 让 AI 编码助手按技能完成 flake 升级与 nixpkgs 上游贡献
-- 为华硕 Linux 设备套用供电档位与散热补丁
-- 维护者按技能规范撰写文档与维护日志
+- 在 NixOS 上声明式安装 MCP Server、编码代理等工具
+- 为 AI 编码助手添加 Nix 打包与上游贡献相关技能
+- 为 DSH 配置 NixOS 场景的 Agent 预设与插件
 
 ## 场景标签
 
-`编码 Agent` `图像生成` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: NixKits — 软件、补丁、NixOS 模块与 AI 编码助手的技能合集。
+> L90: ## 技能
 > L92: 供 AI 编码助手使用的技能：
-> L94: > 本项目的技能主要面向中文用户和中国开源模型，所有 SKILL.md 均使用中文编写。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `fce3a9a0d430` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6486c8d3506a` · [字段定义](../../DATASET.md)*

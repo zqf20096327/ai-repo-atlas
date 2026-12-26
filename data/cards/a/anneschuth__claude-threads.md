@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/anneschuth/claude-threads) · [官网](https://claude-threads.run) · 个人维护
 
-**让团队在 Slack/Mattermost 聊天中协作运行 Claude Code 的机器人**
+**把 Claude Code 接入 Slack/Mattermost 频道的团队协作机器人**
 
-将 Claude Code 会话接入团队聊天平台：@机器人提问即在本地机器上启动真实 Claude Code 会话，输出、diff、任务列表、权限确认实时流入聊天线程，团队成员通过回复和 emoji 反应共同引导会话。支持多工作区并发会话、git worktree 隔离、频道共享记忆、定时例程与消息触发器，提供 9 个 MCP 工具让 Claude 读写聊天平台。会话运行在用户自己的机器与本地 checkout 上，依赖已有的 Claude Pro/Max 订阅或 API key。
+一个自托管的开源聊天机器人：在 Slack 或 Mattermost 频道 @ 提及 Claude 后，它在本机项目文件夹启动 Claude Code 会话并以线程形式流式展示过程，团队成员可回复引导、批准工具调用与计划。提供会话命令（权限/预算/worktree）、定时例程、事件触发、频道共享记忆、多账号轮换、多 workspace 服务，以及与 Claude Code 插件、MCP 服务器的兼容。安装依赖 Bun 1.2.21+ 或 Node 22+ 及已登录的 Claude Code。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Claude Code 会话实时流式输出到 Slack/Mattermost 线程
-- emoji 反应式权限审批（default/auto/bypass 三档）
-- !invite 邀请协作，commit 自动加 Co-Authored-By 署名
-- 定时例程 !routine 与消息触发器 !watch
+- 在 Slack/Mattermost 线程中运行并展示 Claude Code 会话，支持多人共同参与
+- 自然语言定时例程与事件触发（!routine / !watch）
+- 频道共享记忆与按仓库的会话记忆（!remember / !memory）
+- GitHub PR 跟踪、git worktree 隔离、会话预算与花费上限
 
 ## 适用场景
 
-- 团队协作引导 AI 结对编程会话
-- 自托管 Mattermost 环境下接入 Claude Code
-- 代码不能出内网时在本地运行聊天驱动的 agent
+- 团队在既有聊天频道里协作驱动 Claude 修改代码
+- 夜间定时让 Claude 持续跟进迁移或检查任务
+- 多名成员共同监督并批准 AI 的工具调用与计划
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `聊天机器人` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: **Run Claude Code from your team's chat.** The bot lives on your machine, next to your checkout and your local tool
-> L30: 2. It spawns a real Claude Code session in a working directory on your machine.
+> L15: **Work on code with Claude, together, in your team chat.** Mention Claude in a Slack or Mattermost channel and it g
+> L17: claude-threads is free and open source. It runs on your own machine and uses the Claude subscription or API key you
+> L117: - **Claude Code**, signed in with a subscription or an API key - check with `claude --version`
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7b124f916b5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `32d7386a92fc` · [字段定义](../../DATASET.md)*

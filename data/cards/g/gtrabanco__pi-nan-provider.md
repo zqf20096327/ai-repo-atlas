@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gtrabanco/pi-nan-provider) · [官网](https://cloud.nan.builders/r/7GK06FX8) · 个人维护
 
-**为 pi 注册 NaN.builders 模型 provider 与原生媒体工具的插件**
+**为 pi agent 接入 NaN.builders API 的模型提供方插件**
 
-该插件面向 pi（≥1.4.0）平台，通过 pi.registerProvider() 注册 NaN.builders 的 OpenAI 兼容 API 作为模型 provider，并注册五个媒体工具（TTS、STT、embed、rerank、voices）与一个延迟加载的 feedback 工具。机制上包含双层模型目录（构建时回退目录合并线上 /v1/models）、严格载荷清洗器、上下文溢出重试、截断流重试、推理强度控制与熔断器、mid-conversation system 消息、模型事实导出与 credits 用量报表。需获取 NaN API key 并通过环境变量或 /login 认证。
+pi 的 provider 插件：通过 pi.registerProvider() 注册 nan 提供方（OpenAI 兼容 API），并注册 TTS/STT/嵌入/重排/语音五个媒体工具与十二个 GPU 工具。内置双层模型目录（构建时回退+在线 /v1/models 合并）、载荷净化器、上下文溢出重试、截断流重试、准入限流（shadow/enforce）等机制。要求 pi ≥ 1.4.0，认证通过 NAN_API_KEY 或 /login 存储凭据。面向 pi agent 用户接入 NaNBuilders 的模型与工具。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 注册 nan provider 接入 NaN.builders 的 OpenAI 兼容 API，并注册 5 个原生媒体工具
-- 双层模型目录：构建时回退目录与线上 /v1/models 合并，按 key 过滤可调用模型
-- 严格载荷清洗器将 /chat/completions 请求体重写为 NaN 发布的 schema
-- 上下文溢出与截断流的重试机制、推理-only 熔断器（阈值可配置）
+- 经 pi.registerProvider() 注册 OpenAI 兼容的 NaN API 提供方
+- 五个媒体工具（nan_tts/nan_stt/nan_embed/nan_rerank/nan_voices）与十二个 nan_gpu_* 工具
+- 双层模型目录：构建时回退合并在线 GET /v1/models，含能力标注
+- 准入层（shadow/enforce）滑动窗口限流与上下文溢出/截断流重试
 
 ## 适用场景
 
-- 在 pi 中通过 NaN.builders API 调用聊天与图像生成模型
-- 在会话内直接调用 TTS/STT/embed/rerank 媒体工具
-- 查看 credits 余额与逐模型用量明细
+- 在 pi agent 中通过 NaN API key 使用 NaN 提供的模型
+- 调用 NaN 的 TTS/STT/嵌入/重排等媒体工具
+- 管理 GPU 工具与每模型 compat 覆盖配置
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/接入层
 
 ## 证据(README 行号)
 
-> L7: NaN Builders model provider + native media tools for pi.
-> L9: Registers the `nan` provider via `pi.registerProvider()` using NaN's OpenAI-compatible API (`https://api.nan.builder
+> L6: NaN Builders model provider + native media tools for pi.
+> L8: Registers the `nan` provider via `pi.registerProvider()` using NaN's OpenAI-compatible API (`https://api.nan.builder
+> L11: > **Requirements:** pi **≥ 1.4.0** (peer range `^1.4.0`). The package is verified against **pi 1.11.0 / pi-ai 1.11.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `821648a40fb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `72385be05ae3` · [字段定义](../../DATASET.md)*

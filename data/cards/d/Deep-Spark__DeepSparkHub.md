@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Deep-Spark/DeepSparkHub) · [官网](https://gitee.com/deep-spark/deepsparkhub) · 组织维护 · 中文 README
 
-**面向智算场景的模型库：收录上百个 AI 与通用计算训练脚本**
+**面向智能计算场景的模型训练示例库，覆盖 LLM/CV/NLP 等领域**
 
-甄选上百个应用算法和模型，按大语言模型、计算机视觉（分类、检测、分割、OCR、点云、姿态估计等）、图神经网络等类别组织，每个条目给出所用框架（PyTorch/PaddlePaddle/TensorFlow/MindSpore/DeepSpeed 等）、数据集/权重及对应 IXUCA SDK 版本。本仓库为 Gitee 镜像，README 以目录表格形式呈现，未包含各条目的安装与运行说明。
+天数智芯开源的示例库，收录数百个算法与模型的训练脚本，覆盖大语言模型（预训练、SFT、DPO/KTO/PPO 等强化学习）、计算机视觉（分类、检测、分割、OCR、点云、姿态估计等）、图神经网络与推荐系统等方向。每个条目标注所用框架（PyTorch/TensorFlow/PaddlePaddle/MindSpore、Megatron-LM、DeepSpeed、LLaMA-Factory、verl 等）与 SDK 版本。该仓库为 Gitee 仓库的镜像。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 LLM、CV、GNN 等类别的上百个模型条目
-- 每个条目标注框架、数据集/权重与 IXUCA SDK 版本
-- LLM 条目覆盖 SFT/DPO/KTO/RLHF/GRPO 等训练方式
-- 面向智慧城市、医疗、教育、通信、能源等场景
+- 数百个模型条目按 LLM/CV/GNN 等类别组织，标注框架与 SDK 版本
+- 兼容 PyTorch、TensorFlow、PaddlePaddle、MindSpore 等多种框架
+- LLM 部分覆盖预训练、SFT、DPO、KTO、PPO、GRPO 等训练范式
+- 提供开箱即用的训练实践与工具支持
 
 ## 适用场景
 
-- 按类别查找某模型在指定框架下的训练配置与所需 SDK 版本
-- 在智算平台上复现 LLM 微调或 CV 模型训练
-- 浏览模型库以确定覆盖哪些智能计算场景
+- 在智能计算硬件上复现 LLaMA、Qwen、ChatGLM 等模型的训练与微调
+- 查找 ResNet、YOLO、DeepLabV3 等视觉模型的训练脚本
+- 按框架与 SDK 版本检索匹配的训练示例
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`模型训练` `微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L10: `DeepSparkHub`甄选上百个应用算法和模型，覆盖 AI 和通用计算各领域，支持主流市场智能计算场景，包括智慧城市、数字个人、医疗、教育、通信、能源等多个领域。
+> L10: `DeepSparkHub` 是天数智芯开源的小模型训练，大模型预训练、微调及强化学习示例库，精选数百个主流算法与模型，覆盖大语言模型（LLM）、计算机视觉（CV）、多模态、自然语言处理（NLP）、语音、强化学习及推荐系统等领域，
 > L12: ## 模型库
+> L16: |Model|Framework|SDK|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9ccaa4862747` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d08c4d32724f` · [字段定义](../../DATASET.md)*

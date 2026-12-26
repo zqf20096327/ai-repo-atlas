@@ -2,9 +2,9 @@
 
 ⭐ 38 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chetto1983/Aura) · [官网](https://chetto1983.github.io/Aura/) · 个人维护
 
-**自托管多用户 AI 代理平台：工具、记忆、定时任务与多渠道接入**
+**自托管办公 AI 助手：读邮件、管文档、带图记忆与定时任务**
 
-Go 编写的自托管多用户 AI 代理，单一二进制内含运行时、工具、CLI、Telegram 网关与嵌入式 Web 驾驶舱，每个用户拥有独立的记忆数据库、工作区与沙箱。核心机制包括 ArcadeDB 图式时序记忆（事实、来源与有效期）、文档检索与引用、延迟工具加载与 MCP 服务器接入、at/every/cron 调度与自唤醒、按身份隔离的 runc 沙箱。默认经 OpenRouter 路由到云端模型，也可使用内置 llama.cpp 服务器或 Ollama 本地推理；默认栈无本地 LLM。
+用 Go 编写的多用户自托管 AI 助手，单个二进制包含 agent、工具、CLI、Telegram 通道与 Web 应用（cockpit）。功能覆盖邮件/日历/联系人聚合（Gmail、Microsoft 365、IMAP/JMAP）、带来源引用的文档索引、ArcadeDB 图记忆、CRM 与看板更新、办公室文件与媒体编辑、语音模式与 Telegram/WhatsApp 通道。不可逆操作（发送、永久删除）需确认卡片批准。以 Docker Compose appliance 分发，默认 OpenRouter 路由，也可用本地 llama.cpp 或 Ollama。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Go 编写的自托管多用户 AI 代理，单一二进制内含运行时、工�
 
 ## 能力要点
 
-- ArcadeDB 图记忆：事实、来源与有效期窗口，时序路径返回支持证据
-- 延迟工具与 tool_search 按需加载模式，含挂载的 MCP 服务器工具
-- 单一 task 工具（at/every/cron）实现提醒与 agent_job 自唤醒
-- 多渠道：CLI REPL、Telegram（语音/照片/文档/HITL）、Web 驾驶舱（AG-UI/SSE）
+- ArcadeDB 图记忆：事实带来源与有效期，可浏览、可口头更正
+- 延迟工具加载（tool_search）保持工具清单精简，MCP 服务器按身份挂载
+- 每身份独立沙箱：无宿主挂载、无 Docker socket、有出网底线
+- 发送/永久删除前强制确认卡片，支持中途停止并说明后果
 
 ## 适用场景
 
-- 在自己掌控的基础设施上运行个人 AI 代理并保留本地记忆数据
-- 通过 Telegram 或 WhatsApp 与代理交互并接收任务结果
-- 让代理定时执行任务、写日程、收发邮件与管理文档
+- 自托管一个能读邮件、起草回复并定时提醒的办公助手
+- 让文档问答给出文件与段落出处的引用
+- 团队用 CRM 和看板并由助手在对话中更新
+- 本地模型部署，数据不出机器
 
 ## 场景标签
 
-`Agent 记忆` `AI 助手` `RAG` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `文档问答` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: Aura is a self-hosted, multi-user AI agent. Its Go binary hosts the runtime, tools,
-> L51: - **Graph-native memory** — facts, sources and validity windows in ArcadeDB; temporal paths return supporting evide
+> L5: **A self-hosted AI assistant for office work, written in Go.**
+> L24: Aura is a multi-user AI assistant you host yourself. One Go binary holds the agent,
+> L30: You pick the model in the web app's settings: OpenRouter (the default), a ChatGPT
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a2c44a28d6fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2389de3314ce` · [字段定义](../../DATASET.md)*

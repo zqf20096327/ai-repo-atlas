@@ -2,9 +2,9 @@
 
 ⭐ 41 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
 
-**SGLang 框架面向 Intel XPU 的官方 kernel 库**
+**SGLang 框架在 Intel XPU 上的官方算子内核库**
 
-SGLang 框架的官方 kernel 库，为 Intel XPU 平台提供计算原语，覆盖 MoE grouped-GEMM、Flash Attention、MLA、Gated DeltaNet 等内核组，可在构建时通过环境变量选择性启停。默认 AOT 编译，可选运行时 JIT 路径按需编译内核并缓存，支持 ccache 与 Ninja 并行构建加速。仅支持从源码构建，使用前需安装 Intel GPU 驱动，主要供 SGLang 用户与内核开发者使用。
+sglang-kernel-xpu 是 SGLang 框架面向 Intel XPU 平台的官方内核库，提供 MoE grouped-GEMM、Flash attention（FMHA）、Gated DeltaNet、MLA decode/prefill/sparse 等计算原语。默认从源码构建，支持按功能组开关内核（USE_MOE/USE_FMHA 等环境变量），可选 SYCL 运行时 JIT 编译路径（首次调用时用 icpx 编译并缓存为 .so）以缩短构建时间、缩小 wheel 体积。使用前需安装 Intel GPU 驱动并 source oneAPI 环境，建议配合 Ninja/ccache 并行构建。README 还包含新增内核的开发步骤、torch binding 数据类型转换工具 make_pytorch_shim 及测试基准流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ SGLang 框架的官方 kernel 库，为 Intel XPU 平台提供计算原语，覆
 
 ## 能力要点
 
-- 提供 MoE/Flash Attention/MLA/GDN 等 Intel XPU 计算内核
-- 构建开关可选择性禁用内核组（USE_MOE/USE_FMHA 等）
-- 支持运行时 JIT 编译路径并缓存为 .so
-- 提供内核开发流程与 pytest/基准测试规范
+- 提供 MoE、FMHA、MLA、GDN、QSA 等注意力与 MoE 内核
+- 环境变量按功能组选择性编译（USE_MOE/USE_FMHA/USE_GDN/USE_MLA 等）
+- USE_SYCL_JIT 运行时按需编译内核并缓存为 .so
+- 提供 make_pytorch_shim 处理 C++ 接口与 PyTorch 绑定的数据类型转换
 
 ## 适用场景
 
-- 在 Intel GPU 上运行 SGLang 时安装配套内核
-- 为 SGLang 添加新的 XPU 内核
-- 按硬件场景裁剪构建以缩短编译时间
+- 在 Intel GPU 上运行 SGLang 推理框架时提供底层内核
+- 为 Intel XPU 平台开发新的推理计算内核
+- 按模型需求裁剪内核编译范围（如仅启用 MLA）
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `b87533f9173c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9e4a82c3a251` · [字段定义](../../DATASET.md)*

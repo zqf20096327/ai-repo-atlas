@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/will-rice/denoisers) · [官网](https://huggingface.co/spaces/wrice/denoisers) · 个人维护
 
-**面向波形音频的 PyTorch 深度学习降噪库**
+**音频波形去噪的 PyTorch 库：推理与训练一站式**
 
-基于 PyTorch Lightning 的音频降噪 Python 库，提供 WaveUNet 与 UNet1D 两种网络架构，直接对 wav/flac/mp3/ogg 等波形文件执行去噪推理，并在 Hugging Face Hub 发布了 6 个预训练模型（覆盖语音与鸟鸣，24/48kHz 等采样率）。同时提供训练自定义模型的 CLI（支持多 GPU、EMA、混合精度、audiomentations 数据增强）、PESQ/STOI/DNS-MOS 等评估指标、Weights & Biases 实验跟踪与一键发布到 Hugging Face Hub。要求 Python 3.9+，Apache 2.0 许可。
+基于 PyTorch/PyTorch Lightning 的音频去噪库，提供 WaveUNet 与 UNet1D 两种网络架构，支持从 Hugging Face Hub 加载预训练模型直接对音频文件去噪，也可用自有数据（wav/flac/mp3/ogg）训练，内置多种损失函数（L1、多分辨率 STFT）与评测指标（PESQ、STOI、DNS-MOS、SNR 系列），并提供 gradio 演示、数据增强、EMA、混合精度训练与模型发布到 Hugging Face Hub 的命令。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- WaveUNet 与 UNet1D 两种降噪架构，UNet1D 面向实时处理场景
-- Hugging Face Hub 提供 6 个预训练模型（含多采样率与鸟鸣降噪）
-- CLI 训练自定义模型，支持多 GPU、EMA、混合精度与数据增强
-- 内置 PESQ/STOI/DNS-MOS 等音频质量评估指标
+- WaveUNet 与 UNet1D 两种架构，覆盖高保真与实时场景
+- Hugging Face Hub 提供 6 个预训练模型（含鸟类鸣声去噪）
+- CLI 支持 train/publish 命令，可一键推送模型到 Hub
+- 内置 PESQ/STOI/DNS-MOS 等音频质量指标与多分辨率 STFT 损失
 
 ## 适用场景
 
-- 用预训练模型对语音录音做降噪处理
-- 用自己的音频数据训练定制降噪模型并发布到 Hugging Face
-- 为语音增强或鸟鸣分析任务评估模型质量
+- 对语音录音文件做去噪处理
+- 用自建干净/噪声音频数据训练自定义去噪模型
+- 对野生动物录音（如鸟鸣）做降噪预处理
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L8: Denoisers is a comprehensive deep learning library for audio denoising with a focus on simplicity, flexibility, and 
-> L39: ```python
+> L17: - **Pre-trained Models**: Ready-to-use models available on Hugging Face Hub
+> L43: …（4 行代码略）
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `c9637d14fd39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0663ce38f505` · [字段定义](../../DATASET.md)*

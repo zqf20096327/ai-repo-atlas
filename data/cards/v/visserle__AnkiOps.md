@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
-**让 Anki 牌组变成 Markdown 文件并双向同步的工具**
+**将 Anki 卡组镜像为 Markdown 文件并双向同步的工具**
 
-AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个牌组对应一个 Markdown 文件，可在任意文本编辑器中编写，用 Git 做版本控制，通过 anki-to-files / files-to-anki 两条命令双向同步笔记、模板、媒体文件。内置 7 种默认笔记类型并支持自定义模板与字段标签，自动推断笔记类型；支持通过 GitHub 仓库发布牌组并以 pull request 协作。LLM 任务以 JSON 批量方式对笔记做可编程编辑（审校、语法、翻译），仅支持 OpenAI response API。需 Anki 配合 AnkiConnect 或随附 add-on 运行。
+AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个卡组对应一个 Markdown 文件，笔记以分隔符切分，标签自动推断笔记类型（问答/填空/选择/图片遮挡等），可自定义笔记类型。同步命令支持 Anki→文件与文件→Anki 双向操作，每次同步前自动创建 Git 快照；通过 GitHub 仓库与 pull request 实现卡组协作共享。内置可编程 LLM 任务模块，以 JSON 批量方式对笔记执行审校、翻译等编辑，仅支持 OpenAI response API。经 uv 从 PyPI 安装，运行需本机 Anki 与 Anki(Ops)Connect。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ AnkiOps 在 Anki 与文件系统之间建立双向桥接：每个牌组对应一
 
 ## 能力要点
 
-- Markdown 文件与 Anki 牌组双向同步，含笔记类型与媒体文件
-- note_key 稳定标识符跨同步追踪笔记，同步前自动 Git 快照
-- 可编程 LLM 任务批量编辑笔记（审校/语法/翻译）
-- GitHub 牌组发布与 pull request 协作流程
+- 每个卡组对应一个 Markdown 文件，支持 Git 版本管理与双向同步
+- 标签自动推断笔记类型，6 种默认类型且完全可自定义
+- 基于 GitHub 仓库与 pull request 的卡组协作流程（publish/subscribe/submit）
+- 可编程 LLM 任务以 JSON 批量编辑笔记，同步前自动 Git 快照
 
 ## 适用场景
 
-- 在 VS Code 等编辑器里用 Markdown 管理记忆卡片
-- 用 Git 跟踪牌组变更并与他人协作维护共享牌组
-- 批量用 LLM 任务修正或翻译现有卡片内容
+- 在文本编辑器里管理 Anki 卡组并用 Git 追踪改动
+- 通过 GitHub 与他人协作维护共享卡组
+- 用 LLM 任务批量校对或翻译现有笔记
+- 把已有 Anki 笔记导出为 Markdown 迁移到文件系统工作流
 
 ## 场景标签
 
- · 领域:知识管理/学习工具
+`知识库管理` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: AnkiOps is a bidirectional bridge between Anki and the filesystem, where each deck becomes a Markdown file. This let
-> L13: - ✨ Improve content with programmable LLM tasks
-> L101: For basic usage, you can use AnkiOps without the add-on. The add-on enables AnkiOpsConnect, which AnkiOps needs fo
+> L96: LLM tasks apply programmable edits to existing notes, from content review and grammar fixes to translation. In cont
+> L102: For basic usage, you can use AnkiOps without the add-on. The add-on enables AnkiOpsConnect, which AnkiOps needs fo
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `24d634004d96` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9e5e482d1c91` · [字段定义](../../DATASET.md)*

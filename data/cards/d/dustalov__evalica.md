@@ -2,9 +2,9 @@
 
 ⭐ 69 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dustalov/evalica) · [官网](https://evalica.readthedocs.io/latest/) · 个人维护
 
-**为模型评测者提供成对比较排序与排行榜计算的库**
+**面向开发者的成对比较排行榜评估工具库**
 
-Evalica 是一个模型评测工具库：从成对比较或逐项分数计算模型排名（Bradley-Terry、Elo、特征向量、PageRank 等），输出带置信区间与排名区间的排行榜，并支持标注者一致性（Krippendorff's alpha）与 LLM 评判者对人类标注的校验。核心以 Rust 实现，提供 Python、Rust、JavaScript 三语言绑定及命令行界面，文档含 WebDev Arena、SWE-bench 等案例教程，另有网页演示。作者提供论文及复现实验代码目录。
+从成对比较或逐项分数对模型排序的评估工具库：提供 Bradley-Terry、Elo、PageRank 等成对排序方法，rank_intervals 判定哪些名次已稳定，alpha 系数度量标注者一致性，judge_check 校验 LLM judge 与人工标注的可信度，并含数据检查与命令行界面。核心以 Rust 编写，同时提供 Python、Rust、JavaScript 三种绑定；附论文、教程与网络演示。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Evalica 是一个模型评测工具库：从成对比较或逐项分数计算模
 
 ## 能力要点
 
-- 核心以 Rust 编写，提供 Python/Rust/JavaScript 三语言接口
-- 计算 Bradley-Terry、Elo、PageRank 等评分与带置信区间的排行榜
-- 支持 Krippendorff's alpha 与 LLM 评判者对人类标注的校验
-- 提供 CLI、网页演示与论文复现代码目录 coling2025
+- 核心以 Rust 编写，提供 Python/Rust/JavaScript 三种语言绑定
+- 成对比较排序（Bradley-Terry、Elo、PageRank）与不确定性度量（covariance）
+- rank_intervals 判定已稳定名次，alpha 度量标注者一致性
+- judge_check 校验 LLM judge 输出是否可信
 
 ## 适用场景
 
-- 从模型成对对战记录生成带置信区间的排行榜
-- 检验 LLM 评判结果与人类标注的一致性
-- 计算标注者间一致性指标
+- 由投票或对战数据生成带不确定性的模型排行榜
+- 评估多名标注者对同一批条目的一致性
+- 检验 LLM judge 与人工标注是否一致并得到修正分数
+- 复现公开数据上已发表的排行榜实验结果
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ Evalica 是一个模型评测工具库：从成对比较或逐项分数计算模
 ## 证据(README 行号)
 
 > L15: **Evalica** [&#x025b;&#x02c8;&#x028b;alit&#x0361;sa] (eh-vah-lee-tsah) ranks models from pairwise comparisons or pe
-> L34: Evalica also computes Elo, eigenvector, PageRank and other ratings; leaderboards with confidence and rank intervals
+> L43: |an LLM judge and some human labels|whether to trust the judge, or corrected scores|`judge_check`, and `leaderboard
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7d5e3d1a6559` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `222a6f55cb13` · [字段定义](../../DATASET.md)*

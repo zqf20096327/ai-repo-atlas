@@ -2,9 +2,9 @@
 
 ⭐ 26 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
 
-**让 Strata MoE 推理引擎与官方 Web UI 跑在 AMD RX 580 等 Polaris 老显卡上**
+**在 AMD RX 580 等 Polaris 显卡上运行 Strata MoE 推理引擎的补丁与脚本集**
 
-该项目提供补丁、预编译二进制与脚本，使 Strata MoE 推理引擎及其官方 0.2.37 Web UI 能在 ROCm 不再支持的 AMD Polaris（gfx803）RX 470–590 显卡上运行，附全流程复现脚本与三台机型上的实测基准数据（各版本的吞吐、上下文长度、token 一致性校验）。提供 297 MB 一体化 Linux bundle（含 UI、Node、ROCm 10.1 运行时与多个引擎），无需系统级 ROCm/Node/Python。限制：不支持的 wave32 模型被显式门控；长上下文全速需 32 GB+ 内存。
+针对 Ubuntu ROCm 不支持的 AMD Polaris gfx803 显卡（RX 470/480/570/580/590），提供 Strata MoE 推理引擎的补丁文件、预编译二进制与启动脚本，使其可在 RX 580 8 GB 上运行 Qwen 4 35B-A3B、Inkling 2 Mini、Qwen 3.8 Flash-Next 等模型，并附带官方 0.2.37 Web UI。发布内容为一体化 Linux 压缩包（内含 Node 与 ROCm 10.1 运行时），README 给出基准测试方法、原始日志目录、社区验证配置，以及未在 gfx803 上可用的模型清单限制。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 个引擎补丁文件适配 gfx803，其中 4 个已被上游合并
-- 一体化 Linux bundle 免依赖运行（hermetic env -i 启动，零宿主 Node/Python/ROCm）
-- 附各版本 CLI 与 UI 实测基准原始日志（results/ 目录）
-- 实时 amdgpu 硬件监控（VRAM、功耗、温度、PCIe 遥测）
+- 提供预编译 gfx803 二进制与补丁（patches/ 目录，多版本 patch 文件）
+- 三命令快速启动：一体化 Linux 压缩包内含 UI、Node 与 ROCm 10.1 运行时，无需宿主机 Python/Node/ROCm
+- 附官方 Web UI（App 0.2.37 + Control 0.1.89）与 amdgpu 硬件监控
+- 给出基准数据、原始日志目录与 512K 上下文社区配置（32 GB+ 内存）
 
 ## 适用场景
 
-- 在 RX 580 8 GB 等旧卡上本地运行 35B-A3B 级 MoE 模型
-- 复现或核对 gfx803 上的推理基准结果
-- 通过局域网在无头模式下使用 Web UI 对话模型
+- 在 RX 580 等 Polaris 显卡上本地运行 Qwen 4 35B-A3B 等 MoE 模型
+- 通过浏览器 Web UI 在局域网其他设备上访问本地推理服务
+- 在旧款 AMD GPU 上复现基准测试结果
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: Run Strata, the hot-expert MoE inference engine **and its official `0.2.37` web UI**, on an **AMD Radeon RX 580 8 GB
 > L55: # 1. Download and extract the all-in-one 297 MB Linux bundle (UI + Control 0.1.89 + Node + ROCm 10.1 + Polaris engi
-> L63: No terminal commands, no Docker, no system ROCm, and no host Node.js or Python install required. Release `v0.4.0` p
+> L82:  - **Hermetic `env -i` boot:** zero host Node/Python/ROCm libraries needed; detects `AMD Radeon RX 470 / 480 / 570 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d89b1fd64dab` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5c33d1b85e7b` · [字段定义](../../DATASET.md)*

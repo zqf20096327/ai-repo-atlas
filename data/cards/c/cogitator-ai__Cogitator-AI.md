@@ -2,9 +2,9 @@
 
 ⭐ 45 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
-**自托管 TypeScript Agent 运行时：多模型、工具审批、持久化工作流**
+**自托管的 TypeScript LLM Agent 运行时框架**
 
-面向工程团队的 LLM Agent 运行时，以 `@cogitator-ai/core` npm 包提供，运行在用户自有基础设施上。核心机制包括：Zod 类型化工具、8 种多 Agent 协作策略、基于 Redis/Postgres 的检查点与断点恢复、macOS Seatbelt/Linux bubblewrap/OS 级沙箱、Docker/WASM 沙箱、6 种存储后端的混合检索记忆、MCP 与 A2A 双向协议支持。配套 Studio 调试面板展示轨迹、成本与审批。兼容 Claude Code 的权限规则、子代理、hooks 与插件格式。
+一个运行在自有基础设施上的 TypeScript Agent 运行时：从单 Agent 与工具起步，可扩展到多 Agent 集群、持久化工作流、经 HTTP/MCP/A2A 提供服务。提供 Zod 类型化工具、权限引擎、OS/Docker/WASM 沙箱、带来源的记忆与 RAG、检查点恢复的持久运行，以及可视化调试的 Cogitator Studio。面向工程师，npm 包 `@cogitator-ai/core` 仅 7 个依赖，兼容 Claude Code 的规则、hooks、插件格式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 8 种 swarm 策略（层级、共识、辩论、拍卖等）与 DAG 工作流
-- 检查点持久化到 Redis/Postgres，崩溃后从上一步恢复且不重复执行工具
-- MCP 客户端/服务端与 Google A2A 双向支持，OpenAI 兼容 API
-- 兼容 Claude Code 的权限规则、子代理、hooks 与插件格式
+- 12 个模型提供商接入，改模型字符串即可切换
+- 检查点与恢复机制：工作流重启或换机器后从上一步继续
+- 兼容 Claude Code 的权限规则、hooks、子代理与插件格式
+- MCP 双向、A2A 双向及 OpenAI 兼容 API 协议支持
 
 ## 适用场景
 
-- 搭建带记忆与工具调用的自托管聊天机器人与研究助手
-- 构建多 Agent 团队协作与 map-reduce 数据处理流水线
-- 为代码库部署带权限审批与沙箱的编码 Agent
-- 实现崩溃后可恢复、可回滚文件编辑的持久化 Agent 任务
+- 在自己的服务器上构建和运行带审批机制的 Agent 应用
+- 构建可中断恢复的长时间运行数据处理工作流
+- 给现有 Express/Next.js 项目添加带记忆与 RAG 的 Agent
+- 用多 Agent 集群搭建流水线式内容生成或任务协作系统
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `编码 Agent` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22: Cogitator is a TypeScript runtime for LLM agents that runs on your own infrastructure. Start with one agent and a c
 > L24: It works with 12 providers, from OpenAI, Anthropic and Google to local models through Ollama, and `@cogitator-ai/co
-> L45: - **16 presets**: agent, personal assistant, memory, Express, Hono or Tetsu API, Next.js chat, messaging bot, RAG, 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `08aa4da2be00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `310925cd7cfd` · [字段定义](../../DATASET.md)*

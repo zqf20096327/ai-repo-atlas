@@ -2,9 +2,9 @@
 
 ⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zephyr7030/DroidBridge) · 个人维护 · 中文 README
 
-**安卓上的 MCP 服务器，让 AI 代理查看和操作手机**
+**Android 上的 MCP 服务器：让 AI agent 看见并操作手机**
 
-运行于 Android 13–17 手机的设备端 MCP 服务器，向 ChatGPT、Gemini、Claude 等 AI 代理暴露屏幕查看、点击输入、文件、命令、通知、网络诊断与自动化等工具。提供普通版 APK（无 root，配合 Shizuku/Accessibility）与 root 版 Magisk/KernelSU/APatch 模块两种形态；远程连接经内置 Tailscale、Cloudflare Tunnel 或自定义隧道，也可走 ChatGPT 官方隧道或本地 MCP。自动化保存在手机上按时或按通知触发，无需代理在场。
+运行在 Android 13–17 设备上的 MCP 服务器，向 ChatGPT、Gemini、Claude 等 agent 提供屏幕视觉操作、应用管理、文件系统、命令执行、网络诊断与自动化管理等工具，无需 PC 或 ADB。提供普通版（Accessibility/Shizuku）与 root 版（Magisk/KernelSU/APatch）两种发行形式，APK 与 Magisk 模块 ZIP 安装。连接方式含内置 Tailscale、root 版内置 Cloudflare Tunnel、ChatGPT 官方隧道与本地 MCP；agent 需 6 位配对码配对，可随时撤销。无自有服务器、不收集使用数据。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 设备端 MCP 服务器，无需 PC 与 ADB，提供 8 类工具（visual/android/filesystem/command/network/automation/task_control/context）
-- 第二屏机制：代理在独立屏幕工作，用户可随时停止、接管或代为完成一步
-- 自动化保存在手机本地按时/按通知触发，root 版重启后延续
-- 远程代理逐个配对审批，6 位配对码一次性、10 分钟有效，可随时撤销
+- 8 类 MCP 工具：visual/android/filesystem/command/network/automation/task_control/context，并标注只读或可变更
+- agent 在第二屏工作，用户可随时接管；音量键三连按可停止
+- Automations 保存于手机，按时间/通知/网络变化触发，无需 agent 在场
+- 三种远程通道：内置 Tailscale、Cloudflare Tunnel（root 版）、ChatGPT 官方隧道
 
 ## 适用场景
 
-- 用自然语言让 AI 代理设置闹钟、回复短信、整理下载文件
-- 在第二屏让代理自动操作应用，自己继续用手机
-- 把常用操作保存为定时或通知触发的自动化任务
-- 通过 Tailscale/Cloudflare Tunnel 从网络上的代理远程控制手机
+- 让手机上的 Gemini/Claude 帮我回短信、设闹钟、整理文件
+- 在外面远程让 agent 操作家里的手机完成操作
+- 把一次性的操作存成定时自动化，不需要 agent 一直在线
 
 ## 场景标签
 
@@ -39,8 +38,7 @@
 ## 证据(README 行号)
 
 > L7:  An MCP server that runs on your Android phone, so ChatGPT, Gemini, Claude and other agents can use it.
-> L44: - **Ask once, keep it running.** Automations are saved on the phone and run on time, or when a notification arrives
-> L203: |`visual`|See the screen, tap, multi-tap, swipe, drag, pinch, rotate, type and press keys, up to 30 steps at once;
+> L7:  An MCP server that runs on your Android phone, so ChatGPT, Gemini, Claude and other agents can use it.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `19e9b0fc16d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1500d6fbccf5` · [字段定义](../../DATASET.md)*

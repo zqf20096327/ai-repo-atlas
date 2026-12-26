@@ -2,9 +2,9 @@
 
 ⭐ 59 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tteon/seocho) · [官网](https://seocho.blog/) · 个人维护
 
-**给多 agent 共享图谱记忆的中间件：核验事实与定义的时效**
+**为多智能体提供可验证图谱记忆的 Python 中间件**
 
-SEOCHO 是一个独立的 Python SDK 与运行时，用于 agent 间共享经过核验的图谱记忆：用户定义关系模式、审批人与证据来源，agent 在回答前检查图是否同步到所需版本，可回溯某次修订所支持的答案，审批撤回后答案失效。内置本体模块组合（sosa/qudt）、CLI、离线示例与可复现的索引/查询评估流程。状态为 Alpha，基线运行时为 DozerDB 与 OpenAI Agents SDK，Rust 组件可选。
+SEOCHO 是一个独立的 Python SDK 与运行时，用于让多个 agent 共享经过审核的图谱事实与定义：开发者定义关系模式、审批人与证据来源，另一个 agent 在回答前检查图谱是否已同步到所需修订版本，并可重建早期修订支持的答案。提供库内示例（内存态、无需 API key）、CLI、本体模块组合与可复现的索引/查询评测流程；alpha 阶段以 DozerDB 和 OpenAI Agents SDK 为基线运行时，实时运行需配置 provider 与专用图数据库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ SEOCHO 是一个独立的 Python SDK 与运行时，用于 agent 间共享经过
 
 ## 能力要点
 
-- agent 回答前按修订版本检查图同步状态，过期时拒绝作答
-- 本体模块组合与校验 CLI（manufacturing/sosa/qudt 等模块）
-- 离线示例无需 API key 或数据库即可运行
-- 索引/查询实验的保存对比与仪表盘评估
+- 回答前校验图谱同步状态，滞后时暂扣答案
+- 可重建某历史修订版本所支持的答案
+- 本体模块组合与校验 CLI（manufacturing/sosa/qudt 等）
+- 支持已审核 SQL 报告的复用与批准撤销
 
 ## 适用场景
 
-- 多个 agent 需要基于同一份经审批的知识图谱一致作答
-- 记录被更正后，阻止其他 agent 复用旧答案
-- 评估索引或模型变更对图谱问答的影响
+- 多个 agent 需要基于同一份已审核事实一致作答
+- 知识图谱更新后防止 agent 使用过期信息
+- 对比不同索引或模型选择的评测实验
 
 ## 场景标签
 
-`多智能体` `知识图谱` `模型评测` · 领域:Agent 开发
+`多智能体` `知识图谱` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **Graph memory for agents that share verified facts and definitions.**
 > L15: SEOCHO is a standalone Python SDK. You define the relationships that matter
-> L17: A second agent can check whether its graph has caught up before answering.
-> L207: |Embed the engine in an agent|Local Python SDK|Ontology, database, model and workspace|
+> L213: |Embed the engine in an agent|Local Python SDK|Ontology, database, model and workspace|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `401f5c7c25cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d5b072a6410e` · [字段定义](../../DATASET.md)*

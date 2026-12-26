@@ -2,9 +2,9 @@
 
 ⭐ 72 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
-**LLM 无损 BF16 权重压缩编解码器与多后端推理运行时**
+**BF16 LLM 无损权重压缩与多后端推理运行时**
 
-用纯 Rust 编写的 BF16 无损压缩编解码器与推理运行时：按指数实际位数重编码权重并以 Huffman 存于显存、在 GEMV 内核寄存器中即时解码，输出与 BF16 位级一致（SHA-256 校验），权重压缩至约 67%，无需校准数据。支持 CUDA（sm_75+）、Vulkan 1.2、Metal 3 与 CPU 后端，提供终端聊天、OpenAI/Ollama/Anthropic 兼容 API 服务器、投机解码、无损 KV 缓存与 MoE 专家缓存，并以 mistral.rs `--isq amaf` 形式集成。CUDA 大内核路径需从源码 cargo 编译。
+以纯 Rust/CUDA/Vulkan/Metal 实现的 BF16 无损压缩编解码器与多后端推理运行时：按指数实际位数压缩权重至约 67%，Huffman 编码驻留显存并在 GEMV 内核中即时解码，SHA-256 位级一致、无校准数据、无量化误差。支持 CUDA（sm_75+）、Vulkan 1.2、Metal（未实测）、CPU 后端，含投机解码、无损 KV 缓存与 MoE 专家缓存；提供 pip 安装的 CLI 聊天、OpenAI/Ollama/Anthropic 兼容 API 服务器及 mistral.rs 集成。Metal 后端声明未在硬件上运行。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- .amaf 格式将 BF16 权重压缩至 67.0–67.7%，SHA-256 位级一致往返，零困惑度损失
-- 多后端：CUDA sm_75+ 常驻大内核、Vulkan 1.2、Metal 3、CPU
-- 投机解码（--spec/--mtp）、无损 KV 缓存（--kvz）与 MoE 专家缓存（--expert-cache）
-- pip 安装即含 Vulkan 引擎，无需 Rust 编译器或 CUDA toolkit
+- BF16 权重无损压缩至 67.0–67.7%，SHA-256 位级一致往返
+- CUDA/Vulkan/Metal/CPU 多后端推理，pip wheel 免编译免 CUDA toolkit
+- 投机解码（--spec/--mtp）、无损 KV 缓存（--kvz）、MoE 专家缓存（--expert-cache）
+- amafloat serve 提供 OpenAI/Ollama/Anthropic 兼容 API
 
 ## 适用场景
 
-- 在 4 GB 显卡上无损运行原本放不下的 8B 级模型
-- 为自建客户端提供 OpenAI/Ollama/Anthropic 兼容的本地推理服务
-- 将 .safetensors 权重离线压缩以减少磁盘与显存占用
+- 在 4–16 GB 显存 GPU 上以全精度运行原本放不下的 BF16 模型
+- 为本地模型启动 OpenAI/Ollama/Anthropic 兼容 API 服务器
+- 对 .safetensors 权重做可校验的无损磁盘压缩
+- 在 ComfyUI/diffusers 中做位级一致的扩散模型推理
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1fc3fcdc563d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4626ec4fdbb8` · [字段定义](../../DATASET.md)*

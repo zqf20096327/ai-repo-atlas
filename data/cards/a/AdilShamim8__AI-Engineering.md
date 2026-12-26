@@ -2,9 +2,9 @@
 
 ⭐ 30 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdilShamim8/AI-Engineering) · [官网](https://adilshamim8.github.io/AI-Engineering/) · 个人维护
 
-**面向转岗者的 AI 工程师自学课程与面试准备资料库**
+**AI 工程师自学教程库：课程、路线图与面试题**
 
-自称免费自学库，含三层内容：101–106 六个编号课程章节（LLM 素养、应用开发、Agentic AI、LLMOps、评估、安全）、两套路线图（16 级 286 课的完整版与 100 天加速版）、面试与职业材料（426 道带答案问题、六类题库、薪酬谈判、简历指南）。附职业角色分析、12 个作品集项目规格、资源精选列表，以及基于 8,051 条职位数据的可复现分析，并声明部分旧声明尚未逐源核实。
+面向零基础转行者的免费自学库，分三层：101–106 技术课程（LLM 原理、应用开发、Agent、LLMOps、评测、安全）、按天规划的学习路线图（100 天加速版与 16 级完整版）、面试与职业材料（425 道带答案的问题、系统设计、薪酬谈判）。附 12 个作品集项目规格、8,051 条职位观测数据及证据审计文档，提供 Python 脚本生成可搜索的站点索引并校验计数一致。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 101–106 六章节课程：从 LLM 原理到安全与评估
-- 两套路线图：16 级 286 课完整版与 100 天加速版
-- 426 道带专家答案的面试题，覆盖六类题库
-- 8,051 条职位观测数据与复现命令
+- 六段技术课程 101–106，覆盖 LLM、RAG、Agent、LLMOps、评测与安全
+- 两条路线图：100 天加速版与 16 级 286 节完整版
+- 六个题库共 425 道带专家答案的面试题
+- 8,051 条职位观测数据与证据政策、仓库审计文档
 
 ## 适用场景
 
-- 从零开始系统学习成为 AI 工程师所需知识
-- 按 100 天计划准备求职
-- 面试前刷题和练习 AI 系统设计
-- 从数据/后端/前端工程师转岗 AI 工程
+- 我想从零开始系统学习成为 AI 工程师
+- 我需要一个按天执行的学习计划
+- 我近期有 AI 工程面试，想刷带答案的题库
+- 我从前端/后端/数据岗位转向 AI 工程，需要过渡指南
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: A curriculum and field guide for building, evaluating and operating AI systems.
 > L9: **What this repository is:** a free, self-study library for becoming an AI engineer. It has three layers — a **techn
-> L22: |"I have an interview coming up"|Interview Preparation|The process, 426 answered questions across six banks, system
+> L22: |"I have an interview coming up"|Interview Preparation|The process, 425 answered questions across six banks, system
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e5781a088488` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `563691900325` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LexCraft-IT/mcp-legal-it) · [官网](https://lexcraft-it.github.io/mcp-legal-it/) · 组织维护
 
-**面向意大利法律从业者的 MCP 服务器，提供 233 个法律工具接入 Claude**
+**面向意大利法律场景的 MCP 服务器与 Claude 插件**
 
-一个 Model Context Protocol 服务器与 Claude 插件，为使用 Claude 的意大利律师提供 233 个工具，覆盖法律计算（利息、ISTAN 重估、IRPEF、诉讼期限）、法规查询（Normattiva/EUR-Lex）、最高法院判例检索（Italgiure）、税务与行政判例、GDPR 合规文档生成等 37 个模块。数据源为官方数据库，注明地区性法律未覆盖。本地 stdio 运行，需 uv 作为唯一前置条件；支持 Claude Desktop（.mcpb）、Claude Code 插件、Docker HTTP 及任意 MCP 客户端，并提供面向 Codex CLI/ChatGPT 的 42 个技能 bundle。
+提供 233 个工具供 MCP 客户端中的 LLM 调用：读取 Normattiva 与 EUR-Lex 的现行法规文本、查询最高法院/宪法法院/欧盟法院判例、执行利息与重估等法定计算、生成 100 类文书模板与 GDPR 文档。以本地 stdio 服务器运行，通过 uv 自动管理 Python 3.12 与依赖；Claude Code 插件额外提供 30 个引导流程、9 个命令与 6 个 agent，并含未核实引用拦截机制。不覆盖大区法律，TAR 与国务委员会在线查询被停用。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MPL-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 233 个工具覆盖 37 个模块：法规查询、判例检索、法律计算、GDPR 合规
-- 数据取自官方来源（Normattiva、Italgiure、CeRDEF、CONSOB、ANAC 等）
-- Legal Grounding Protocol：hook 验证引用的法条均有 cite_law() 支持
-- 支持 Claude Desktop (.mcpb)、Claude Code 插件、Docker HTTP 端点及任意 MCP 客户端
+- 233 个工具覆盖法规检索、判例查询、法定计算、文书与 GDPR 文档生成
+- 作为 MCP 服务器与 Claude 插件提供，支持 .mcpb 本地安装与 Docker 部署（HTTP 端口 8000）
+- Claude Code 插件含 30 个引导流程、9 个命令、6 个 agent 与未核实引用拦截
+- 发布 OpenAI bundle（42 个 skill）供 Codex CLI 与 ChatGPT 使用
 
 ## 适用场景
 
-- 在 Claude 中查询意大利现行法规与最高法院判例全文
-- 计算法定利息、诉讼期限、重估金额等法律数值
-- 生成 GDPR 隐私声明、DPIA、数据泄露评估等合规文档
-- 在 Codex CLI/ChatGPT 中通过技能 bundle 使用法律工作流
+- 计算法定利息、重估与诉讼费用
+- 检索 Cassazione 与欧盟法院最新判例
+- 生成法律文书模板与 GDPR 合规文档
+- 在本地服务器上向 LLM 提供意大利法律一手来源
 
 ## 场景标签
 
-`文档问答` `科研工具` · 领域:知识与检索
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L15: Un avvocato che usa Claude non dovrebbe cercare manualmente testi di legge, ricalcolare interessi o compilare infor
-> L43: > **Claude Desktop "Cowork" (l'agente cloud) non è supportato.** Da giugno 2026 Cowork esegue i plugin in una VM cl
-> L145: Il server MCP funziona anche fuori da Claude — ma Codex CLI e ChatGPT non
+> L21: Un’IA che cita a memoria una norma può sbagliare. Con Legal IT va a leggerla alla fonte: il testo vigente da Normat
+> L25: Mette a disposizione **233 strumenti**, che l’IA sceglie da sola quando le fai una domanda.
+> L50: > **Prima volta?** La guida passo passo porta da zero a Legal IT funzionante in Claude Code, nel terminale o nella 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `d76f531173b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6ac0429f95a9` · [字段定义](../../DATASET.md)*

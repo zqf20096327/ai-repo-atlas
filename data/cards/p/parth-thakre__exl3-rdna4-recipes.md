@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
-**在 AMD RDNA4 GPU 上本地运行 Qwen4 等模型的配方集**
+**在 AMD RDNA4 GPU 上本地运行多个 LLM 的配方集**
 
-为 AMD RX 9070 XT（16 GB，gfx1201）提供的一组 ExLlamaV3/TabbyAPI 部署配方：通过打过 30 个 RDNA4/Zen 5 补丁的 ExLlamaV3 与 TabbyAPI，在本地运行 Qwen4、Muse-Glimmer-1.5、NemoChonk-Nano-95B、Inkling 2 Mini 等模型，支持 DFlash2 与自适应 MTP 投机解码、视觉、工具调用与原生 1M 上下文。提供 Docker/Podman 容器、Windows 11 WSL2、宿主机源码三种安装路径，并给出面向编码代理的复制的提示词。README 附带基准测试表与排障文档。
+面向 AMD RX 9070 XT（16 GB）等 RDNA4 显卡的本地 LLM 运行配方仓库：基于打过补丁的 ExLlamaV3 与 TabbyAPI，提供 Docker/Podman 容器、Windows 11 WSL2、Linux 主机源码构建三条安装路径，以脚本一键部署并启动 OpenAI 兼容 API 与网页聊天。预置 Qwen4、Muse-Glimmer-1.5、NemoChonk-Nano-95B、Inkling 等模型的量化与上下文预设，附带各模型在指定硬件上的吞吐测量表与调优文档。
 
 ## 筛选速览
 
@@ -20,23 +20,25 @@
 
 ## 能力要点
 
-- 提供容器（Docker/Podman）、WSL2、宿主机源码三种安装路径
-- 启动 OpenAI 兼容 API（127.0.0.1:8096）与网页聊天界面
-- 基于打补丁的 ExLlamaV3 与未修改的 TabbyAPI，含 DFlash2/MTP 投机解码与 1M 上下文
-- README 附各模型吞吐/预填充基准表与 GPU/内存配置配方
+- 三种部署路径：Docker/Podman 容器、Windows WSL2、Linux 主机源码构建
+- 启动 OpenAI 兼容 API（127.0.0.1:8096/v1）并附网页聊天界面
+- 基于 30 提交的 RDNA4 与 Zen 5 补丁栈（WMMA GEMV、AVX-512 CPU MoE、DFlash2）
+- 提供逐模型的上下文/量化预设与吞吐、RAM 需求对照表
 
 ## 适用场景
 
-- 在 RX 9070 XT 上本地运行 Qwen4 等模型并暴露 OpenAI 兼容 API
-- 通过 WSL2 在 Windows 11 上部署本地模型服务
-- 让编码代理按 README 提示词自动完成部署
+- 在 RX 9070 XT 等 RDNA4 显卡上本地跑 Qwen4、Muse-Glimmer 等模型
+- 通过 OpenAI 兼容 API 把本地模型接入自己的应用
+- 在 Windows 11 上经 WSL2 调用 AMD GPU 推理
+- 为 16 GB/32 GB 内存环境选择合适的模型与量化预设
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
+> L3: **The fastest way to run NemoChonk-Nano-95B, Qwen4, Muse-Glimmer-1.5, Qwen3.8, and Inkling locally on a 16 GB AMD RX
 > L14: Linux with Docker or Podman — no host ROCm or Python needed. Starts an OpenAI-compatible API at `http://127.0.0.1:8
 > L95: Built on patched ExLlamaV3 (`dev` `62258151`, `v1.7.5` + 53 commits) and unmodified TabbyAPI (`e0a192d8`). The tabl
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4806927adbc9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3b62b4b704a8` · [字段定义](../../DATASET.md)*

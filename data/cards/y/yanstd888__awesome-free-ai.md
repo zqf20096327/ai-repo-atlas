@@ -2,9 +2,9 @@
 
 ⭐ 77 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
 
-**免费 AI 服务目录：汇总免费 LLM API、生成工具与算力额度**
+**免费 AI 服务聚合清单：LLM API、生成工具、GPU 额度一站检索**
 
-将免费 AI 服务汇总为单一目录，覆盖 LLM API、聊天应用、编程 Agent、图像/视频/音频生成、GPU 与赠送额度等类别，每个条目标注免费内容、限制条件、来源链接与最近核查日期。维护机制包括每日机器人可用性检查、至少每 60 天人工复核条款，失效条目标记为 down。提供网站检索、JSON 数据、llms.txt 导出，以及 npx CLI 与 stdio MCP server 供 AI 客户端查询。
+收录约 300 个免费 AI 服务的策展清单，分为 LLM API、聊天应用、编程 agent、图像/视频/音频生成、GPU 与额度计划等类别；每条条目记录免费内容、限制条款、来源链接与最近核查日期。维护机制包括每日机器人可用性检查（连续三次失败标记为 down）、每 60 天人工复核条款，并提供网站搜索、JSON 数据、CLI 与 MCP server（npx awesome-free-ai）供终端或 agent 客户端检索。另推荐同团队的 9RouterX 网关将 30 个免费 API 聚合为 OpenAI 兼容端点。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 299 个服务，含 96 个免费 LLM API 条目
-- 每日机器人核查服务可用性，连续三次失败标记 down 并开 issue
-- 每个条目引用提供商定价页并记录最后核查日期
-- 提供 npx CLI 与 MCP server，可在终端或 Claude Desktop/Cursor 中检索目录
+- 约 300 个免费 AI 服务，每条附限制条款、来源与核查日期
+- 每日机器人检查服务可用性，每 60 天人工复核条款
+- CLI 与 stdio MCP server 支持从 Claude Desktop/Cursor 检索目录
+- 提供 JSON 数据、llms.txt 与 9RouterX 导入文件
 
 ## 适用场景
 
-- 找有免费额度的 LLM API 做原型开发
-- 比较各家免费套餐的速率限制与是否需要信用卡
-- 给自己的 AI agent 接一个可检索免费 AI 目录的工具
+- 为项目寻找有免费额度的 LLM API 并核对其限制
+- 查找免费的图像、视频、音频生成服务
+- 为 agent 配置 MCP 检索免费 AI 服务目录
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Every free AI service in one list: free LLM APIs, AI chat apps, coding agents, image, video and audio generators, fr
-> L30: The website has all 299 services on one page. Search by name, model or task, and filter to no credit card, no signu
-> L52: 1. **We link the source.** Every number comes from the provider's own pricing or limits page, quoted and dated. If 
+> L36: The `awesome-free-ai` CLI and MCP server search this catalog from a terminal or an MCP client. Run `npx awesome-fre
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `498329c0955f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9e7d300a9b8e` · [字段定义](../../DATASET.md)*

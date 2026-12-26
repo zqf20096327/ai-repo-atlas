@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
 
-**Berkeley SuperMimic 论文的 PyTorch 非官方实现：人形全身控制**
+**机器人科研者：训练可微世界模型人形全身控制策略**
 
-SuperMimic（基于单一可微世界模型的人形全身控制）的非官方 PyTorch 实现，提供 pip 安装与多个实验训练脚本：HalfCheetah 世界模型跟踪、RUKA-v2 灵巧手力矩控制与视频重定向（经 WiLoR 提取手部关键点）、Unitree Go2 四足运动跟踪、MicroDuck 双足行走/站立/地形/躲避/自对弈足球等任务，以及 Asimov-1 人形步态。面向机器人学习研究者复现论文实验，依赖 MuJoCo 物理仿真，训练入口以 uv run 脚本提供。
+lucidrains 维护的 SuperMimic 非官方 PyTorch 实现（Qiayuan Liao 等，Berkeley）。提供可微世界模型（WM-BPTT）用于训练人形/双足/四足/灵巧手的全身控制策略。README 给出 pip 安装与多个 uv 运行的实验脚本：HalfCheetah 专家训练、RUKA-v2 手部动作追踪与视频重定向（WiLoR 提取 3D 关键点）、Unitree Go2 动作捕捉追踪、MicroDuck 步态/崎岖地形/站起/躲避球/技能系列、Asimov-1 步态/深蹲/球平衡、Wonik Allegro 手内转方块。结果以图表与动画展示。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ SuperMimic（基于单一可微世界模型的人形全身控制）的非官方 
 
 ## 能力要点
 
-- 基于可微世界模型（WM-BPTT）训练人形/双足/四足全身控制策略
-- 支持从原始 RGB 视频经 WiLoR 提取 3D 手部关键点做策略训练
-- 提供步态、站立、崎岖地形、视觉躲避、自对弈足球等实验脚本
-- 可在 MuJoCo 下跟踪真实动捕数据（Go2、RUKA 手）
+- pip 安装的库 + uv 运行的 10+ 个实验训练脚本
+- 视频到 RUKA-v2 手部重定向：WiLoR 从 RGB 视频提取 3D 手部关键点
+- MicroDuck 立体视觉演员（对极代价体 + 高度图重建）与接触预测辅助
+- Asimov-1/Allegro 使用 PPO + PCGrad(WM-BPTT) 联合训练与视觉蒸馏
 
 ## 适用场景
 
-- 复现 SuperMimic 论文中的人形全身控制实验
-- 训练双足/四足机器人步态与技能策略
-- 从视频动捕数据重定向训练灵巧手策略
+- 训练人形/双足机器人全身控制策略
+- 从动作捕捉或 RGB 视频追踪并重定向手部运动
+- 在 MuJoCo 中复现四足与人形步态实验
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+`强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L5: Unofficial implementation of Supermimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model, fr
-> L26: Toy `HalfCheetah-v5` experiment - trains an `x-ppo` expert, then tracks an 8-dim pose subset (no velocities or task
+> L9: ## Install
+> L29: $ uv run train_cheetah.py
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4bb491ae6947` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6b2ad3833e59` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # GeekLuffy/ZeroDrag
 
-⭐ 42 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护 · 中文 README
+⭐ 42 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GeekLuffy/ZeroDrag) · [官网](https://zerodrag.pro) · 个人维护
 
-**Windows/Linux 语音+屏幕桌面 computer-use agent，Rust 单文件**
+**Windows/Linux 语音+屏幕桌面自动化 agent，可本地离线运行**
 
-用纯 Rust 编译为单个可执行文件的桌面语音与屏幕操作 agent：按住 Right Ctrl 语音输入或持续监听，常规指令走本地 <50ms 快速路径（0 API 调用），复杂步骤经 2-slot Fast/Smart 模型路由调用 LLM。通过 IUIAutomation/SendInput 驱动 Windows UI，Linux 走 X11/Wayland 后端。内置 DPAPI 密钥加密、截图前密码涂黑、4 级风险确认门、双 Esc 急停，以及 9 个 stdio 工具的内置 MCP 服务器。提供 Windows/Linux 二进制下载与源码编译。
+纯 Rust 编译的单一可执行文件桌面 agent：通过语音或文本指令驱动 Windows 11 与 Linux x86_64 桌面，执行打开应用、控制媒体、搜索、截屏、UI 自动化点击等操作。内置本地快速路径（常见命令 0 API 调用）、Fast/Smart 双槽模型路由、BYOK 与离线本地模型支持、截图前密码涂黑、四级风险确认门与双 Esc 紧急停止，并提供 --mcp 模式的 9 个 stdio 工具供外部 agent 客户端调用。提供 Windows/Linux 预编译二进制，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地快速路径执行日常指令，不经云端往返
-- BYOK 云端密钥 + 离线 Ollama/LM Studio/vLLM 本地端点
-- 截图编码前密码涂黑与 4 级风险确认门、双 Esc 急停
-- 内置 MCP 服务器（--mcp，9 个 stdio 工具）
+- 单一原生二进制（Windows ~5.6 MB / Linux ~7.1 MB），常见命令本地 <50 ms 执行
+- BYOK 接入 Gemini/OpenAI/Anthropic/OpenRouter 等，或离线使用 Ollama/LM Studio/vLLM
+- 密码字段在截图编码前涂黑，API key 存于 OS keyring
+- Drive/Dry-Run/Guide 三种模式与四级风险确认门
 
 ## 适用场景
 
-- 语音口令直接操控 Windows/Linux 桌面完成应用、媒体、窗口操作
-- 本地离线环境下运行不依赖云端的桌面 agent
-- 需要截图脱敏与操作确认的自动化任务
+- 用语音或文字指令让 agent 代为操作 Windows/Linux 桌面应用
+- 离线环境下用本地模型驱动桌面自动化
+- 通过 MCP 把桌面控制能力接入 Claude Code、Cursor 等 agent 客户端
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L13:  A fast, open-source Windows 11 &amp; Linux x86_64 alternative to OpenAI Skydive — a voice-and-screen desktop compu
-> L87: |**Cloud BYOK (Gemini / OpenAI / Anthropic / OpenRouter)**|Password-redacted frames + prompt text|Your configured A
+> L13:  A fast, open-source Windows 11 &amp; Linux x86_64 (X11/Wayland) alternative to OpenAI Skydive — a voice-and-screen
+> L57: - **Three Modes & Local Permissions**
+> L90: ## Providers
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `de362ce69b47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3fcdb59b84af` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ReSerendipity/SeedVR2-Turbo) · [官网](https://reserendipity.github.io/SeedVR2-Turbo/) · 组织维护 · 中文 README
 
-**本地视频与图像超分工具：上传素材即完成修复，数据不出本机**
+**本地视频图像超分 Web/桌面应用：上传即可修复且数据不出机**
 
-将字节跳动 Seed 团队与南洋理工大学 S-Lab 开源的 SeedVR2 单步扩散修复模型包装为独立本地应用：Web UI 或 Tauri v2 Windows 桌面壳 + FastAPI 后端 + 扩散推理引擎，上传图片/视频完成超分与细节增强，全程本地推理。提供 3B/7B/7B-Sharp 三档模型及 FP8 等量化变体，GPU Block Swap 使 3B FP8 可在 8 GB 显存运行；支持批量扫描与断点续跑，首次启动需在应用内下载推理环境与模型，视频修复需另装 FFmpeg。
+将字节跳动 Seed 团队与南洋理工大学 S-Lab 开源的 SeedVR2 单步扩散修复模型封装为独立本地 Web 应用与 Tauri v2 Windows 桌面程序，无需 ComfyUI 或外部推理服务。上传图片或视频即完成超分辨率与细节增强，推理在本机进行。提供 3B/7B/7B-Sharp 三档模型及 FP16/FP8 等量化变体，GPU Block Swap 使 3B FP8 可在 8 GB 显存运行。安装包不含推理环境与模型权重，首次使用需在应用内「下载管理」安装 Python+PyTorch 环境并下载模型；视频修复需另行安装 FFmpeg。架构为 FastAPI 后端加扩散推理引擎。
 
 ## 筛选速览
 
@@ -16,31 +16,29 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 三档模型（3B/7B/7B-Sharp）与 FP16/FP8、MXFP8/NVFP4/INT8 量化变体
-- GPU Block Swap 动态换入换出 Transformer 块，3B FP8 最低 8 GB 显存
-- 文件夹批量扫描与 data/checkpoints 断点续跑
-- 桌面版 Agent CLI（seedvr2 status/check/models）输出 JSON 与语义退出码
+- 三档模型（3B/7B/7B-Sharp），支持 FP16/FP8 及 MXFP8/NVFP4/INT8 量化变体
+- GPU Block Swap 动态换入换出 Transformer 块，3B FP8 可在 8 GB 显存起步
+- 单文件修复加文件夹批量扫描，进度持久化、中断可续跑
+- 桌面版提供 seedvr2 status/check/models CLI，JSON 输出适合脚本与 AI agent 调用
 
 ## 适用场景
 
-- 把本地老照片或模糊视频超分修复，且不想把素材上传云端
-- 批量处理一个文件夹的图片修复任务并支持中断续跑
-- 低显存显卡（8 GB）上以量化模型运行视频超分
-- 用脚本或 AI agent 查询应用状态与可用模型
+- 在本地把模糊图片和低清视频放大并增强细节
+- 对整个文件夹的媒体批量跑超分任务并断点续跑
+- 不能把数据传到云端的媒体修复场景
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+`图像视频处理` `推理引擎` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L23: SeedVR2-Turbo 把字节跳动 Seed 团队与南洋理工大学 S-Lab 联合开源的 SeedVR2 单步扩散修复模型，包装成一个**独立运行的本地 Web 应用**：上传一张图片或一段视频，即可完成超分辨率与细节增强，数
-> L29: - **视频与图像修复**：基于单步扩散模型的超分辨率与细节增强，本地推理、数据不出机器。
-> L61: **整体架构** —— 浏览器/桌面壳 → FastAPI 后端 → 扩散推理引擎（DiT + Video VAE + Block Swap），本地存储模型、历史与输出。
+> L178: SeedVR2-Turbo packages the SeedVR2 one-step diffusion restoration model (jointly open-sourced by ByteDance's Seed 
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `ce7158db238c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d8561264483e` · [字段定义](../../DATASET.md)*

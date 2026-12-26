@@ -2,9 +2,9 @@
 
 ⭐ 30 · 推送 2026-12-25 · [GitHub](https://github.com/benjaminzwhite/reasoning-models) · 个人维护
 
-**推理模型论文阅读清单： RL 训练技术评注集**
+**推理模型论文阅读清单：整理 RL 训练与测试时扩展文献**
 
-围绕推理模型与训练技术的论文阅读清单，附作者简短评注：覆盖 RLVR、GRPO/DPO/DAPO 等策略、测试时扩展、CoT 可解释性与批判性分析等主题，条目多附论文/项目页/技术博客链接，并列出与 Zotero/Obsidian 集成、标签系统等待办。纯阅读资料型仓库，不含代码或安装步骤。
+个人维护的阅读清单与短评合集，围绕推理模型及其训练技术组织论文条目：按优先级排列，每条附一句话评注或原文摘录，主题覆盖 RLVR、DPO/GRPO 等训练方法、测试时扩展、智能体推理与可解释性等。TODO 中计划构建 DPO/GRPO 等策略标签体系并与 Zotero/Obsidian 集成。仓库本身不含代码或模型，仅为文献策展。
 
 ## 筛选速览
 
@@ -20,24 +20,23 @@
 
 ## 能力要点
 
-- 数十篇推理/RL 训练论文，附短评与链接
-- 覆盖 GRPO/DPO/DAPO/RLVR 等训练方法条目
-- 含批判性分析与综述类文献（数据污染、CoT 质疑等）
+- 按优先级组织的推理模型论文清单，附个人短评
+- 覆盖 RLVR、DPO、GRPO、测试时扩展等训练技术主题
+- 计划构建标签体系并集成 Zotero/Obsidian
 
 ## 适用场景
 
-- 跟踪推理模型训练技术的最新论文
-- 从阅读清单入手了解 RLVR 与测试时扩展领域
+- 查找推理模型与强化学习训练方向的相关论文
+- 了解该领域近期研究进展与综述资源
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: Reading list and comments/short reviews around reasoning models, training techniques, and related papers
 > L10: ## Papers
-> L14: - **s1: Simple test-time scaling**
 
 ## 星数曲线
 
@@ -53,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bcb670307c74` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d6f7730cd844` · [字段定义](../../DATASET.md)*

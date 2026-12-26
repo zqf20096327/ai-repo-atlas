@@ -2,9 +2,9 @@
 
 ⭐ 48 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leeguooooo/mail-use) · 个人维护 · 中文 README
 
-**给 AI agent 用的邮件 CLI/MCP：跨账户读写管理邮箱**
+**给 AI agent 用的邮件 CLI/MCP：读取、搜索、发送与整理邮箱**
 
-面向 AI agent 与开发者的邮件操作命令行工具，支持 Gmail、QQ、163/126、Outlook 及任意 IMAP/SMTP 账户。所有命令返回固定结构的 JSON（含 success 与 error_code）；删除/移动/标记/发送默认返回 dry-run 预览，需 --confirm 才生效。内置常驻 daemon 池化 IMAP 连接并同步到本地 SQLite，自称可把连续调用从 25 秒降到 0.83 秒。提供 MCP server（16 个工具）与 Claude Code/Cursor 等技能安装方式。Gmail 走服务端搜索，QQ/163/Outlook 的 TEXT 搜索降级为主题+发件人匹配。
+命令行与 MCP 服务器工具，让 agent 通过统一 JSON 接口操作 Gmail、QQ、163、Outlook 及任意 IMAP/SMTP 邮箱。写操作（发送/移动/标记/删除）默认 dry-run 预览，需 `--confirm` 才生效；响应带固定错误码契约与缓存新鲜度字段。常驻 daemon 池化 IMAP 连接并同步到本地 SQLite，将连续列表调用从 25s 降至 0.83s。通过 GitHub Release 预编译二进制分发（sha256 校验），无 npm 包。README 注明分类逻辑由调用方 AI 承担，本工具不做分类决策。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 所有破坏性操作默认 dry-run 预览，--confirm 后才执行
-- 固定 JSON 契约：success 字段与固定 error_code 集合
-- 常驻 daemon 池化连接 + SQLite 后台同步，多会话共享一个进程
-- MCP server 暴露 16 个工具，另有 Apple Mail 双向导入导出
+- 写操作默认 dry-run 预览，`--confirm` 才执行
+- MCP server 暴露 16 个工具，`mail-use mcp config --json` 输出即贴即用配置
+- 常驻 daemon 连接池 + 本地 SQLite 缓存，5 次连续 `email list` 从 25s 到 0.83s
+- compact 格式将每封邮件投影为 10 个字段以节省 token
 
 ## 适用场景
 
-- 让 agent 代替用户搜索、分类和清理收件箱
-- 多邮箱账户统一从命令行读取与发送邮件
-- 在 Claude Code / Cursor 中以 MCP 或技能形式接入邮件能力
+- 让 agent 跨多个邮箱搜索、阅读并按指令整理邮件
+- 在 agent 工作流中安全执行邮件发送/删除（先预览再确认）
+- 通过 Claude Desktop / Cursor 等 MCP 客户端接入邮箱操作
+- 从 Apple Mail 导入/导出邮箱配置，双端共用一套账户
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:开发者工具/agent 工具链
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7b6bf004f810` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e1d195511048` · [字段定义](../../DATASET.md)*

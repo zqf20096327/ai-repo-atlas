@@ -1,10 +1,10 @@
 # dokyit/Trek
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 个人维护
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dokyit/Trek) · [官网](https://trekdesktop.com) · 组织维护
 
-**在统一收件箱运行多个编码 agent 的开源桌面端**
+**开发者桌面端收件箱：并行运行多个编码 agent**
 
-Trek ADE 是用 Rust + GPUI 构建的原生桌面应用，把 Claude Code、Codex、OpenCode、Cursor、Copilot 及任何 ACP agent 集中在一个收件箱里运行，支持分阶段线程审批、撤销回合、git worktree、内置终端/浏览器/编辑器、iOS 配套 App 与 Android 网页遥控。API key 与本地模型走系统钥匙串；订阅 CLI 直接调用用户已有登录，README 声明不复制或发送凭据。提供 macOS/Windows/Linux 安装包及源码构建路径。
+开源原生桌面应用（Rust + GPUI），把多个编码 agent 集中在一个收件箱里并行运行：支持 Claude Code、Codex、OpenCode 等 ACP agent，以及 API 密钥与本地模型作为后端。提供 git worktree 隔离、审批门控、线程分屏、内置终端/浏览器/iOS 模拟器工具，以及 iPhone 配套应用与 Android 浏览器遥控。提供 macOS/Windows 安装包、Linux AppImage/.deb（预览）及 iOS 应用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Trek ADE 是用 Rust + GPUI 构建的原生桌面应用，把 Claude Code、Code
 
 ## 能力要点
 
-- 一个收件箱集中运行 Claude Code、Codex 等 15+ CLI agent 及任意 ACP agent
-- 分阶段线程：agent 请求执行命令时在 Inbox 等待用户批准
-- 按回合查看、审查或撤销改动，线程可用独立 git worktree
-- iPhone/iPad 配套 App 与 Android 浏览器远程，远程审批与督导线程
+- 单收件箱并行运行多个编码 agent，线程可各用独立 git worktree
+- 支持各厂商 CLI（沿用已有登录）与 API/本地模型两类后端
+- 审批门控、逐回合撤销/重试/分叉与内置终端、浏览器等工具
+- iPhone/iPad 配套应用与 Android 浏览器遥控，支持离席审批
 
 ## 适用场景
 
-- 同时开多个编码 agent 线程并统一处理审批
-- 把本地跑着的 agent 任务通过手机继续跟进
-- 用 API key 或本地模型接入 agent 并纳入同一审批流程
+- 在同一台电脑上并行管理多个编码 agent 的任务线程
+- 通过手机审批 agent 的执行请求
+- 用本地模型配合 Trek 自带工具跑 agent 任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Trek ADE 是用 Rust + GPUI 构建的原生桌面应用，把 Claude Code、Code
 
 ## 证据(README 行号)
 
-> L7:  Trek ADE is a free, open-source native desktop app that runs your coding agents from one inbox.
-> L141: Trek drives each vendor's own CLI, so your subscriptions work as they do in the terminal. Trek never copies or sen
-> L172:  Ollama
+> L10:  Trek ADE is a free native desktop app that runs your coding agents from one inbox: Claude Code, Codex, OpenCode, C
+> L143: Trek drives each vendor's own CLI, so your subscriptions work as they do in the terminal. Trek never copies or sen
+> L179:  API and local models get Trek's own tools (read, edit, write, run) behind the same approval gates. A gateway, Lit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8aa82dbad985` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7aca106a343a` · [字段定义](../../DATASET.md)*

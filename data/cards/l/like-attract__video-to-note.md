@@ -2,9 +2,9 @@
 
 ⭐ 239 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/like-attract/video-to-note) · 个人维护 · 中文 README
 
-**本地视频转结构化笔记服务：B站/抖音/本地视频生成带时间轴笔记**
+**本地优先的视频→结构化笔记服务：B站/抖音/本地视频生成带时间轴笔记**
 
-将「视频→结构化笔记」做成 Windows 本地优先服务：输入 B 站、抖音、YouTube 或本地媒体，优先读取平台字幕（含 B 站 AI 字幕），无字幕时用本机离线转写（paraformer 或 whisper 系），再由用户配置的 LLM 生成带时间轴的 Markdown 笔记，可导出 HTML/JSON/PNG/Word。提供三种接入：便携版 exe 桌面应用、内置 MCP 服务（Streamable HTTP 与 SSE 双端点）、Agent Skill 目录。仅转录模式全程不调用大模型、不需要 API Key。项目主要面向 Windows + Python 3.11。
+VideoToNo 把「视频→结构化笔记」链路做成 Windows 本地服务：输入 B 站、抖音、YouTube 链接或本地音视频，优先读取平台字幕（含 B 站 AI 字幕），无字幕时用本机模型离线转写（中文首选 paraformer，可选 whisper 系），再由用户配置的大模型生成带时间轴的 Markdown 笔记。提供桌面便携版、内置 MCP 服务与 Agent Skill 三种接入；「仅转录字幕」模式全程不调大模型、不需要 API Key。服务默认只监听 127.0.0.1，API Key 在 Windows 上经系统 DPAPI 加密落盘。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 平台字幕优先 + 本地离线转写（paraformer/whisper）双路径
-- MCP 与 Agent Skill 双接入，Agent 可只取转录自行成稿
-- B 站深度适配：AI 字幕读取、扫码登录、412 风控自动回退
-- 本地优先：媒体下载、转录与文件生成在本机完成，默认只监听 127.0.0.1
+- 平台字幕优先、无字幕时本机离线转写（paraformer/whisper 系）
+- 内置 MCP 服务，提供 summarize_video/transcribe_video 等工具供 AI 客户端调用
+- Agent Skill 目录可复制到 WorkBuddy/Claude Code/pi 的技能目录使用
+- 多格式导出：Markdown、HTML、JSON、纯文本、PNG，Word 支持 GB/T 9704 公文样式
 
 ## 适用场景
 
-- 把 B 站课程视频整理成带时间轴的复习笔记
-- 无字幕视频离线转写成文字稿
-- 在 Claude Code/WorkBuddy 等客户端里一句话生成视频笔记
-- 批量导出视频转录为 srt/Word 文档
+- 把 B 站课程或长视频整理成带时间轴的复习笔记
+- 只要一份带时间戳的字幕稿，交给自己的 AI 客户端整理
+- 在 Cherry Studio/WorkBuddy 里一句话让 AI 取视频转录并成稿
 
 ## 场景标签
 
-`语音识别` `知识库管理` · 领域:知识与检索
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L15: VideoToNo 把「视频 → 结构化笔记」这条链路做成了一个**本地优先**的服务：输入 B 站、抖音、YouTube 链接或本地视频，优先读取平台字幕、B 站 AI 字幕，无字幕时用本机模型离线转写（中文首选 parafor
-> L82: - 🎥 **多种输入**：B 站、抖音、YouTube、其他可被 `yt-dlp` 解析的视频链接，以及本地音视频文件。
-> L138: VideoToNo 内置 MCP（Model Context Protocol）服务，可以在 WorkBuddy、Cherry Studio、Codex 等 AI 客户端里直接输入视频链接取字幕稿或生成笔记。**使用前请先启动 
+> L87: - 🧠 **长内容整理**：短转录直接生成，长转录自动分块、归并并控制上下文压力；生成后会核对是否写到材料结尾，小缺口自动补写。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `145604aed063` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c6a24d3d206d` · [字段定义](../../DATASET.md)*

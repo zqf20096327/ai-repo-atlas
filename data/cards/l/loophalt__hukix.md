@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/loophalt/hukix) · [官网](https://hukix.dev) · 组织维护
 
-**终端编码 agent：一个提示生成完整 SEO 就绪的网站与应用**
+**终端编码 Agent：一条提示生成可部署网站与应用并内置安全扫描**
 
-以 Python 3.10+ 标准库实现的零依赖终端编码 agent：接收单个提示后规划项目、选择脚手架、写入文件、运行构建并自行修复错误，再用内置的 Loophalt 安全扫描器扫描结果；支持读取任意 URL 对目标站点做技术栈/SEO 画像。面向希望在终端中从提示直达可用网站或应用的开发者。模型接入覆盖 Anthropic、OpenAI 兼容端点及 Ollama/LM Studio/llama.cpp/vLLM 本地运行时，并提供 --offline 模式阻止任何数据离开本机；支持从 Claude Code、Codex、Cursor 等其他编码 agent 导入现有配置。
+以 Python 3.10+ 标准库实现的终端编码 Agent，流程为：接收单条提示后规划项目、选择脚手架、写文件、执行构建、自修复错误，并调用内置的 Loophalt 安全扫描器后才结束。支持读取任意 URL 先做站点画像（技术栈、SEO、站点地图、联系人）再生成代码。零第三方依赖，通过 API key 接入托管模型，或经 Ollama/LM Studio/llama.cpp/vLLM 预设运行本地模型；--offline 模式阻断外联、仅接受环回地址端点。支持从 Claude Code、Cursor 等其他编码 Agent 导入既有配置。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 单提示流水线：规划 → 脚手架 → 构建 → 自修复 → 安全扫描
-- 支持 Ollama/LM Studio/llama.cpp/vLLM 四个本地预设与 --offline 离线模式
-- hukix import 可从 Claude Code/Codex/Cursor/Copilot/Gemini CLI 等导入配置
-- 内置 skills、子 agent 角色、插件包与分层项目记忆机制
+- 单提示全流程：规划→脚手架→构建→自修复→安全扫描
+- 零依赖，仅用 Python 3.10+ 标准库实现
+- 四种本地模型预设与 --offline 离线模式（阻断外联与托管供应商）
+- hukix import 从 Claude Code/Codex/Cursor 等迁移配置
 
 ## 适用场景
 
-- 用一个提示生成 SEO 就绪的落地页或 Web 应用
-- 在无网络环境下用本地模型进行离线编码任务
-- 把其他编码 agent 的既有配置一键迁移过来
-- 生成代码后立即执行安全扫描
+- 从一条提示生成 SEO 就绪的落地页或完整网站
+- 离线环境下用本地模型做代码生成与安全扫描
+- 把已有的 Claude Code/Cursor 配置迁到 Hukix
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: Hukix is a terminal coding agent (Claude Code-style) built around one
-> L17: Zero dependencies. Python 3.10+ standard library only. Bring your own
-> L131: hukix "build a landing page for a bakery"   # one-shot: plan → scaffold → build → scan
+> L13: zero-dependency security scanner — and only then calls the job done.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `02381ea3ac3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ceba8d704edc` · [字段定义](../../DATASET.md)*

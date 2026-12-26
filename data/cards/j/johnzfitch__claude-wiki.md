@@ -2,9 +2,9 @@
 
 ⭐ 27 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/johnzfitch/claude-wiki) · [官网](https://www.platform.claude.com) · 个人维护
 
-**Anthropic Claude 官方文档的非官方 Markdown 镜像，供检索与模型上下文使用**
+**面向开发者与 agent 的 Anthropic Claude 文档 Markdown 镜像**
 
-将 Claude API 平台、Claude Code、Agent SDK、MCP、帮助中心、新闻与研究等页面对应为每页一个 .md 文件的镜像库，带 YAML frontmatter（source_url/fetched_at 等），按 22 个编号主题目录组织。每目录含 INDEX.md 与 llms.txt（拼接全文，可直接放入模型上下文），顶层提供 TAGS.md、7/90 天变更日志及 tags/crossrefs/manifest/changelog 四个 JSON 文件。上游每日定时同步，内容归 Anthropic 条款所有，非官方、无 Anthropic 背书。通过 git clone 获取，适合 grep、diff、RAG 索引或直接投喂模型。
+非官方的 Anthropic Claude 文档 Markdown 镜像，每日对照上游检查，每篇上游页面对应一个 .md 文件，可离线阅读、grep、diff 或交给模型。内容覆盖 Claude Code、Agent SDK、API 指南与参考、MCP 规范、Help Center、发布说明、博客、研究文章与论文 PDF 等，按主题分目录组织，附 YAML frontmatter、索引、index.jsonl 与面向 agent 的 llms.txt。声明与 Anthropic 无隶属关系，内容仍归 Anthropic 条款约束。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 每上游页面一个 .md 文件，含 source_url/fetched_at frontmatter
-- 每类目录提供 llms.txt 单文件拼接版，可直接放入模型上下文
-- TAGS.md 与 tags/crossrefs/manifest/changelog 四个机器可读 JSON 索引
-- 定时任务每日检查上游并以 Sync commits 发布变更
+- 每个上游页面对应一个 .md 文件，每日对照上游更新
+- 提供 index.jsonl 与 llms.txt，便于程序化检索与 agent 使用
+- 路径映射表可从上游 URL 推断本地文件路径
+- 对疑似关闭 agent 安全控制的语句改写并标注 [reworded in this mirror]
 
 ## 适用场景
 
-- 离线阅读与 grep 检索 Claude 全部官方文档
-- 为 RAG 系统提供带来源引用的文档语料（按标题分块、保留 source_url 元数据）
-- 快速为单主题查询组装 LLM 上下文（llms.txt）
+- 离线阅读或 grep/diff 检索 Claude 文档
+- 把文档作为语料提供给模型或 agent
+- 通过 index.jsonl 查找已被上游重定向的旧地址页面
 
 ## 场景标签
 
- · 领域:AI 文档/知识聚合
+ · 领域:文档/知识聚合
 
 ## 证据(README 行号)
 
-> L1: # Claude Wiki
-> L3: An unofficial Markdown mirror of Anthropic's Claude documentation: the Claude API platform docs, Claude Code docs, t
+> L3: An unofficial Markdown mirror of Anthropic's Claude documentation, checked against upstream every day. One plain `.m
+> L82: `index.jsonl` has one line per page with its `path`, `url`, `title` and `description`, and where known `published`,
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `8a23c8a6e146` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6340b96e2e3c` · [字段定义](../../DATASET.md)*

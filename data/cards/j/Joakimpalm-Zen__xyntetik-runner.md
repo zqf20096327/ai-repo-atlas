@@ -2,9 +2,9 @@
 
 ⭐ 35 · C · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
-**单二进制本地 GGUF 推理引擎：先验适配、可签名回放**
+**单二进制 C 语言本地 GGUF 推理引擎：本地运行、量化与训练 LoRA**
 
-用纯 C 从零实现的单一程序，读取标准 GGUF 模型文件并在本机 CPU、NVIDIA GPU 与 Apple Silicon 上运行，提供 OpenAI/Anthropic 兼容 API 与各模型家族的工具调用格式。关键机制：下载前用文件头 16 MB 预测模型能否装下；一条命令量化并测量保真度、经 4-bit 文件训练 LoRA 适配器且字节可复现；运行可签名并由他人回放。无 Python 依赖，Apache 2.0 许可，提示词不出本机。
+Xyntetik Runner 是一个用纯 C 编写的单文件本地推理引擎，加载标准 GGUF 模型文件，在 CPU、NVIDIA GPU 与 Apple Silicon 上运行，支持 Linux/macOS/Windows。除推理外还提供下载前显存适配预测（--info fit）、量化派生（runner derive）、4-bit GGUF 上的 LoRA 训练、视觉多模态、截断工具调用自动补全 JSON，以及可加密签名并重放的运行回执。以 Apache 2.0 发布，无需 Python 运行时、CUDA toolkit 或后台守护进程。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- --info fit 仅读取模型前几 MB 即判断能否装下当前机器并给出层分配
-- 单二进制无 Python、无安装器，支持 Linux/macOS/Windows 与 CPU/CUDA/Metal
-- runner derive 一条命令量化模型文件并写入保真度测量卡
-- 运行结果可签名回放，工具调用在 token 耗尽时仍可解析
+- 单二进制纯 C 实现，无 Python 运行时、无 CUDA toolkit、无后台守护进程
+- 下载前读取 GGUF 头部 16 MB 预测 GPU/CPU 层放置与剩余内存
+- 同一可执行文件支持量化派生、4-bit LoRA 训练与视觉多模态
+- 工具调用在 max_tokens 截断后仍可解析为合法 JSON，运行可签名记录并重放
 
 ## 适用场景
 
-- 本地部署 GGUF 模型并给编码 agent 提供 OpenAI/Anthropic 兼容端点
-- 下载 20 GB 模型前先判断它能否装进我的显卡和内存
-- 量化压缩模型文件并测量与原模型的偏差
-- 在本机训练 LoRA 适配器且要求字节级可复现
+- 在自有硬件上以 OpenAI/Anthropic 兼容接口本地运行 GGUF 模型
+- 下载大模型前预测其能否放进本机显存与内存
+- 为编码 agent 提供不被截断破坏的工具调用后端
+- 对自己部署的量化文件做评分与 LoRA 微调
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L22: Runner is one program, written from scratch in plain C, that runs AI models
-> L25: speaks the OpenAI and Anthropic APIs, so your apps and coding agents connect
-> L122: Chat Completions, Responses, Completions, Embeddings and Anthropic Messages,
+> L25: Runner is one self-contained program, written from scratch in plain C, for
+> L27: standard GGUF model files, speaks the OpenAI and Anthropic HTTP APIs out of
+> L118: **4. Connect your coding agent or app.** The
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `01d568694855` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c72beaf0efed` · [字段定义](../../DATASET.md)*

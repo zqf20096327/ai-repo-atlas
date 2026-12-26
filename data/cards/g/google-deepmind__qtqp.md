@@ -2,15 +2,15 @@
 
 ⭐ 39 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google-deepmind/qtqp) · 组织维护
 
-**纯 Python 实现的凸二次规划原始-对偶内点求解器**
+**纯 Python 实现的凸二次规划内点法求解器库**
 
-Google DeepMind 维护的 QP 求解库：以原始-对偶内点法求解带等式与不等式约束的凸二次规划，存在解时返回原始-对偶解，否则返回原始或对偶不可行证书。支持多种可选线性求解后端（MKL Pardiso、QDLDL、CUDA 上 CUDSS/CUPY、CHOLMOD、UMFPACK、MUMPS、EIGEN 等），提供 Ruiz 平衡、GMRES 迭代精化、Gondzio 中心校正与经验性 warm start 筛选。通过 pip 安装，面向 Python 开发者。
+qtqp 是用纯 Python 实现的原始-对偶内点法求解器，用于求解凸二次规划（P 为零矩阵时退化为线性规划），在存在解时返回原始-对偶解，否则返回不可行性证书。提供 pip 安装与 qtqp.QTQP 类接口，支持多种线性求解后端（MKL Pardiso、QDLDL、CUDSS、CHOLMOD、UMFPACK、MUMPS 等）、Ruiz/AUGMENTED 平衡策略、GMRES/Richardson 精化、Gondzio 中心校正与热启动。仓库顶部声明已废弃，建议改用 cpo3。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,24 @@ Google DeepMind 维护的 QP 求解库：以原始-对偶内点法求解带等�
 
 ## 能力要点
 
-- 纯 Python 原始-对偶内点法，返回解或不可行性证书
-- 多种可选 KKT 线性求解后端，含 CPU 稀疏与 CUDA GPU（cu12/cu13 extras）
-- Clarabel 式初始化、GMRES/Richardson 迭代精化、Gondzio 中心校正
-- warm start 经验筛选：四次候选打分后决定是否接受，无需额外分解
+- 原始-对偶内点法求解凸 QP/LP，返回解或不可行性证书
+- 多种可选 KKT 线性求解后端（MKL Pardiso、QDLDL、CUDSS、CHOLMOD、UMFPACK、MUMPS 等）
+- 支持 Ruiz/AUGMENTED 平衡、GMRES/Richardson 精化、热启动与自适应步长
 
 ## 适用场景
 
-- 在 Python 中求解带等式/不等式约束的凸二次规划
-- 需要不可行性证书而非仅报错的优化流程
-- 利用 GPU 后端加速大规模稀疏 QP 的 KKT 求解
+- 为优化或控制问题求解凸二次规划
+- 需要 LP 求解时将 P 置零使用
+- 在平台允许的条件下选择 GPU 后端加速 KKT 求解
 
 ## 场景标签
 
- · 领域:数值优化/科学计算
+ · 领域:科学计算/数值优化
 
 ## 证据(README 行号)
 
-> L5: The cutie QP solver is a primal-dual interior point method for solving
-> L6: convex quadratic programs (QPs), implemented in pure python. It solves the
+> L15: The cutie QP solver is a primal-dual interior point method for solving
+> L16: convex quadratic programs (QPs), implemented in pure python. It solves the
 
 ## 星数曲线
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 low · 依据 README sha `e5a83b01ef80` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4b18ea6cc7be` · [字段定义](../../DATASET.md)*

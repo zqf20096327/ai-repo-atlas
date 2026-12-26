@@ -2,9 +2,9 @@
 
 ⭐ 61 · Clojure · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/miniforge-ai/miniforge) · 组织维护
 
-**约束 AI 编码 agent 行为的开源治理运行时**
+**治理 AI 编码 agent 的开源运行时：控制权限、校验与合并部署**
 
-Miniforge 是一个治理 AI 编码 agent 的运行时：按 agent 角色限定可用工具清单，改动需通过语法、lint、密钥、测试与策略检查，合并与部署需短时效的签名授权（merge 15 分钟、deploy 30 分钟）。主流程将书面 spec 经 Explore→Plan→Implement→Verify→Review→Release→Observe 各阶段推进到 pull request，任务各自在独立 git worktree 中运行并写事件记录，密钥在写入前脱敏。需 Babashka、agent CLI 与 gh CLI，governed 模式需 OCI 容器运行时且尚未完成。
+Miniforge 是一个治理 AI 编码 agent 的运行时：为每个 agent 角色限定可用工具，变更须通过语法、lint、密钥、测试与策略检查，合并与部署需签名授权。核心流程将规格（EDN 或 Markdown）经 Explore/Plan/Implement/Verify/Review/Release 等阶段推进到 pull request，由用户审查合并。依赖 Babashka、gh CLI 与 OpenCode/Claude Code/Codex CLI 后端；容器化 governed 模式尚未完成，Windows 原生为 beta。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Miniforge 是一个治理 AI 编码 agent 的运行时：按 agent 角色限定�
 
 ## 能力要点
 
-- 按角色限定 agent 可用工具，未列入清单的工具被拒绝
-- 合并/部署需一次性签名授权，merge 15 分钟、deploy 30 分钟有效
-- spec 经八阶段流水线推进至 pull request，失败检查回流 implement
-- 每个任务独立 git worktree 运行，事件记录自动脱敏密钥
+- 按 agent 角色限制可用工具，未列出的工具被拒绝
+- 变更通过语法/lint/密钥/测试/策略检查，合并与部署需限时签名授权
+- 每个任务在独立 git worktree 运行，事件记录本地落盘并脱敏密钥
+- 支持 Canonical SDLC 与 Quick Fix 两种工作流，失败检查回退到 implement
 
 ## 适用场景
 
-- 让 AI agent 从书面 spec 自动生成待审 pull request
-- 限制 agent 在仓库中可执行的命令与可访问范围
-- 为 agent 的合并与部署操作引入签名授权门禁
+- 让 AI agent 从书面规格生成 pull request，人工审查后合并
+- 约束 agent 可触达的文件与工具范围
+- 为团队建立 AI 变更的检查门禁与授权流程
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Miniforge 是一个治理 AI 编码 agent 的运行时：按 agent 角色限定�
 ## 证据(README 行号)
 
 > L5: Miniforge is an open source runtime that governs AI coding agents.
-> L7: It limits what each agent can reach, checks every change before it moves on,
-> L133: - An LLM backend: OpenCode CLI, Claude Code
+> L138: - An LLM backend: OpenCode CLI, Claude Code
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7208fd11577a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `037408979717` · [字段定义](../../DATASET.md)*

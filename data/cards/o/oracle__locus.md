@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · UPL-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
-**生产级多 Agent 编排 SDK：为关键动作前置准入门控**
+**多智能体编排 SDK：每个关键动作前置准入门**
 
-Oracle 开源的 Python 多 Agent 编排 SDK（UPL-1.0），以单一 Agent 类提供八种组合形态（管道、编排器、群集、交接、状态图、辩论、A2A、DeepAgent）。核心机制是在每个关键动作前设置 admit() 准入门，基于哈希链审计轨迹，支持人工审批；附带沙箱化编码工具、MCP 客户端/服务端、检查点、护栏、OpenTelemetry 可观测与回归测试。另提供终端编码代理 Locus Code，可读取代码库并生成基于该 SDK 的 Agent。Python 3.11–3.14。
+Oracle 出品的 Python SDK（Python 3.11–3.14），围绕单一 Agent 类提供八种多智能体组合形态（管道、编排器、群集、交接、状态图、辩论、A2A、DeepAgent），并配套 agentic harness：工具、记忆、RAG、OpenTelemetry 可观测性、守护栏与 admit() 准入门及哈希链审计日志。一等支持 OCI Generative AI 与 Oracle Database 26ai（向量、线程、记忆、沙箱），其他模型通过 openai:/anthropic:/ollama: 等前缀切换。附带终端编码代理 Locus Code，用脚本安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Oracle 开源的 Python 多 Agent 编排 SDK（UPL-1.0），以单一 Agent 类�
 
 ## 能力要点
 
-- admit() 准入门：允许、留人审批或拒绝，哈希链审计轨迹
-- 八种多 Agent 形态复用同一 Agent 类与事件流
-- OCI Generative AI 与 Oracle Database 26ai 原生集成（向量、线程、记忆）
-- 支持 MCP 工具接入与 A2A 协议
+- admit() 准入门：允许/人工审批/拒绝，配哈希链审计
+- 同一 Agent 类支持八种多智能体形态
+- OCI GenAI 沙箱运行编码 harness，命令与文件编辑不落宿主机
+- 12 个向量库与 Oracle Database 26ai 原生向量/记忆集成
 
 ## 适用场景
 
-- 退款、部署、权限授予等需人工审批的 Agent 流程
-- 用本地模型（无 API key）运行多 Agent 工作流
-- 基于自有文档在 Oracle Database 26ai 上做 RAG
-- 为编码 Agent 提供沙箱并拦截高危命令
+- 退款、部署等关键操作需人工审批后再执行
+- 在本地模型（Ollama/vLLM/llama.cpp）上跑无 API key 的多智能体工作流
+- 基于自有文档在 Oracle Database 26ai 上构建 RAG 代理
+- 为代理的每次模型与工具调用接入 OpenTelemetry 追踪
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0f642dfe94b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a2e494a1f2b8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/assistant-ui/skills) · [官网](https://assistant-ui.com) · 组织维护
 
-**教编码 Agent 用 assistant-ui 构建 AI 聊天界面的技能包**
+**教编码 agent 用 assistant-ui 构建 AI 聊天界面的技能集**
 
-assistant-ui 官方提供的 Agent 技能集，供 Claude Code、Codex、Cursor 等编码 Agent 读取后构建 AI 聊天界面。按主题拆分为 22 个 SKILL.md 技能，覆盖运行时选择、后端接入、组件目录、工具调用与 MCP、流式协议、可观测性、多框架（Vue/Solid/Svelte/React Native/Ink）等；通过 npx skills add 安装，Agent 依描述自动加载或按名称调用。附校验脚本对代码块做编译与解析检查。面向 assistant-ui 0.16 版本线。
+为 Claude Code、Codex、Cursor 等编码 agent 提供 assistant-ui 技能包，每个技能为 SKILL.md 并附 references/ 细节，覆盖从 CLI 安装、后端接入（AI SDK、LangGraph、LangChain 等）、样式组件与原语、Markdown/语音/工具调用/MCP、到 Vue/Svelte/React Native 等多框架与可观测性内容。通过 npx skills add 安装，可整体或按 --skill 单装；另提供 check-skills 脚本校验技能中的代码块可编译、链接与 API 有效。技能仅描述 0.16 版本线，旧版本内容归入 /update。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ assistant-ui 官方提供的 Agent 技能集，供 Claude Code、Codex、Cursor 
 
 ## 能力要点
 
-- 22 个 SKILL.md 技能，覆盖后端接入、组件、MCP、流式、可观测性等主题
-- npx skills add 安装，支持 --skill 单独安装
-- npx assistant-ui agent 可启动 Claude Code 并加载技能
-- 校验脚本编译 ts/tsx/vue/svelte 代码块并拒绝已废弃 API
+- 16+ 个技能覆盖安装、后端接入、组件、运行时、MCP、多框架
+- npx skills add 支持整体安装或 --skill 单装
+- check-skills 脚本编译 ts/tsx/vue/svelte 代码块并拒绝已退役 API
+- assistant-ui 仓库以 commit 固定引用本技能集用于文档与 agent
 
 ## 适用场景
 
-- 用编码 Agent 快速搭建基于 assistant-ui 的聊天界面
-- 为已有应用添加聊天侧边栏等 AI 交互功能
-- 维护 assistant-ui 技能文档并校验代码示例
+- 让编码 agent 在新项目中正确使用 assistant-ui 搭建聊天界面
+- 按需加载单个技能处理 Markdown 渲染、MCP 集成或语音附件
+- 维护 assistant-ui 技能文档并自动化校验代码示例
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: Agent skills that teach Claude Code, Codex, Cursor, and other coding agents to build AI chat interfaces with assista
-> L25: |`/assistant-ui`|Overview: how the parts fit together, choosing a runtime and packages, and which skill to use|
-> L26: |`/setup`|Installing with the CLI and connecting a backend: AI SDK, LangGraph, LangChain, Google ADK, A2A, AG-UI, E
+> L31: |`/assistant-ui`|Overview: how the parts fit together, choosing a runtime and packages, and which skill to use|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `981fbacdc52d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ba73c3687783` · [字段定义](../../DATASET.md)*

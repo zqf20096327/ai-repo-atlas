@@ -1,35 +1,34 @@
 # jalberty2018/awesome-comfyui
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护 · 中文 README
+⭐ 58 · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护
 
-**ComfyUI 自定义节点策展清单，每日从官方注册表同步更新**
+**ComfyUI 自定义节点的每日更新目录，取自官方注册表**
 
-面向 ComfyUI 用户的自定义节点聚合目录，数据每日从官方 Comfy Registry 与 ComfyUI-Manager 拉取更新。条目以列表形式组织，附星标数与最近推送时间，覆盖节点管理、模型下载、显存卸载、性能监控、采样器扩展、TTS/视频生成接入、MCP/LLM 协作等用途；部分条目为中文项目。README 本身不含安装命令，节点安装需回到各仓库或经 ComfyUI-Manager 进行。
+由 Comfy Registry 与 ComfyUI-Manager 抓取数据汇总的 ComfyUI 自定义节点目录，数据每日更新，按“今日新增 / 今日热门 / 今日推送”三个板块列出条目，每条含星标数、最近推送时间与功能描述。覆盖图像生成与编辑、视频生成与修复、TTS、3D 网格与动作捕捉、二维码扫描、工作流管理、账号管理等类别的节点。面向 AI 研究者、爱好者及生成模型使用者，用于查找与发现 ComfyUI 生态中的节点扩展。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 数据每日更新，来源为官方 Comfy Registry 与 ComfyUI-Manager
-- 条目附星标数与最近推送时间
-- 收录节点覆盖监控、采样、模型管理、TTS/视频、MCP 集成等类别
-- 含中英文双语节点条目
+- 数据来源为官方 Comfy Registry 与 ComfyUI-Manager，每日更新
+- 按今日新增、今日热门、今日推送三板块组织条目
+- 每条记录含星标数与最近推送时间
 
 ## 适用场景
 
-- 为 ComfyUI 工作流寻找特定功能的自定义节点
-- 跟踪 ComfyUI 节点生态的每日新增项目
-- 按星标与更新时间筛选活跃的节点包
+- 查找某类功能（视频生成、TTS、抠图等）对应的 ComfyUI 节点
+- 跟踪 ComfyUI 节点生态的每日新增与热门项目
+- 为生成式 AI 工作流挑选节点扩展
 
 ## 场景标签
 
@@ -54,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `9f360f9067bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8d2ee611366d` · [字段定义](../../DATASET.md)*

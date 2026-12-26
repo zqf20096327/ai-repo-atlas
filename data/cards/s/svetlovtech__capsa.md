@@ -2,9 +2,9 @@
 
 ⭐ 49 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
-**自托管 PostgreSQL 上的 AI agent 个人记忆与知识库，经 MCP 提供检索**
+**自托管 AI agent 记忆与知识库：PostgreSQL 存储，经 MCP 提供语义与词检索**
 
-面向单人或小团队及其 agent 的个人记忆与知识库，数据以 OKF Markdown 形式存于用户自运行的 PostgreSQL 数据库，经 Model Context Protocol（HTTP /mcp 或 stdio）供 agent 按语义与关键词检索、整读概念、在版本检查下写入。检索仅一次 embeddings 调用加排序，无 LLM 参与；概念内容由 agent 自行生成写入。支持 Obsidian vault 整体导入、字节级导出、62 条规则的 linter 与写入审计。提供单二进制、Docker Compose、go install、deb/rpm/apk 及安装脚本多种途径。
+面向个人或小团队的自托管知识存储，以 OKF Markdown 概念形式存于单一 PostgreSQL 实例（含 pgvector），通过 MCP（Streamable HTTP 或 stdio）供 agent 检索与写入。检索仅含一次 embeddings 调用与 BM25 词检索，无模型参与读写；文件按原样存储，读取文本由指定 reader 完成，OCR 交给操作者。提供 63 规则 linter、写审计 feed、结果字节预算、skills 目录（setup/resume/checkpoint/curate）及导入导出（Obsidian vault 作为目录导入，byte-for-byte 导出）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 语义与关键词双检索，检索路径无模型参与
-- OKF Markdown 捆绑可整体导入导出，字节级一致
-- 内置 Text Embeddings Inference 本地 embeddings profile（BAAI/bge-m3）
-- capsa init 可直接向 Claude Code/opencode/codex 写入客户端配置
+- 语义检索（embeddings）与 BM25 词检索，检索环节无模型参与
+- OKF Markdown bundle 导入导出，文件 byte-for-byte 还原，Obsidian vault 可导入
+- 经 MCP 服务的 agent 记忆：概念读取、版本检查写入、审计 feed（memory_changes）
+- 单二进制 + Docker Compose 部署，支持本地 embeddings profile（BAAI/bge-m3，数据不出本机）
 
 ## 适用场景
 
-- 让 coding agent 跨会话保存并找回项目决策
-- 把 Obsidian vault 导入为 agent 可检索的知识库
-- 自托管环境下为小团队 agent 提供共享记忆
+- 跨会话保存项目决策，换一个 agent 也能找回并追溯到原文笔记
+- 把 Obsidian vault 作为知识库导入，供 coding agent 按语义检索
+- 小团队自托管共享项目记忆，数据留在自己的 PostgreSQL 里
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `知识库管理` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL database you run yourself: not
+> L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL instance you run yourself: not
 > L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
+> L40: capsa beside mem0, Zep and Basic Memory — each as its own documents state it, every fact with its link and the day 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `de990fefa564` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c8ce5f57f4a1` · [字段定义](../../DATASET.md)*

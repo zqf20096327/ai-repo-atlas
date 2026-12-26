@@ -4,7 +4,7 @@
 
 **从 LC-MS/MS 数据预测糖链结构的 Python 包与桌面应用**
 
-CandyCrunch 是从 LC-MS/MS 数据预测糖链结构的工具包，包含深度学习模型、推理管线与谱图处理工具，配套论文发表于 Nature Methods（Urban et al., 2024）。提供三种使用方式：免安装 Python 的 Windows/macOS 桌面应用（支持右键打开多种质谱原始文件）、Python API（pip 安装），以及 candycrunch_predict 命令行。输出含 SNFG 结构图、标注的 MS² 谱图、候选结构、组间差异分析与 CSV/Excel 导出；支持自定义糖链数据库与多种衍生化模式。要求 Python 3.11+。
+CandyCrunch 是一个从 LC-MS/MS 数据预测糖链结构的软件包，包含模型、推理流程与下游谱图处理工具，对应论文发表于 Nature Methods。提供三种使用方式：免 Python 的 Windows/macOS 桌面应用（右键打开 Thermo .raw、SCIEX .wiff、mzML 等格式）、pip 安装的 GUI（candycrunch_gui）与命令行 candycrunch_predict。输出带 SNFG 图示的结果表、片段表与候选结构，支持多样本特征表整合、组间比较分析、自定义糖链数据库与 MIRAGE 报告导出。要求 Python 3.11+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ CandyCrunch 是从 LC-MS/MS 数据预测糖链结构的工具包，包含深度�
 
 ## 能力要点
 
-- 从 Thermo/Waters/SCIEX/Bruker/Agilent 等多种质谱原始文件预测糖链结构
-- 桌面应用无需 Python，支持右键菜单打开文件与增量更新
-- 输出 SNFG 结构图、标注谱图、候选结构及组间差异分析（火山图、ANOVA）
-- 支持自定义糖链数据库（IUPAC-condensed/WURCS/GlycoCT/GlyTouCan ID）
+- 从 LC-MS/MS 谱图预测糖链结构，含模型与完整推理流程
+- 桌面应用免代码运行，支持 Thermo/Waters/SCIEX/Bruker/Agilent 等多种原始与开放格式
+- 多样本特征表整合与组间差异分析（差异表达/ANOVA+Tukey）
+- 支持自定义糖链数据库与 Skyline transition list 补充定量
 
 ## 适用场景
 
 - 对 LC-MS/MS 糖组学数据批量注释糖链结构
-- 无编程背景的实验人员在桌面端分析质谱数据
-- 比较不同样本组之间糖链或 motif 的差异表达
-- 用 Skyline transition list 定量已知但未被预测到的糖链
+- 比较不同样品组之间糖链或基序的差异
+- 无编程背景通过桌面应用分析质谱糖链数据
+- 用 transition list 对已知糖链做补充定量
 
 ## 场景标签
 
-`科研工具` `数据分析` · 领域:效率与自动化
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L9: **CandyCrunch** is a package for predicting glycan structure from LC-MS/MS data. It contains the CandyCrunch model, 
+> L12: No Python or command line needed: download `CandyCrunch-Windows-Setup.exe` (Windows) or `CandyCrunch-macOS.dmg` (ma
 > L16: pip install "candycrunch[gui]"
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7a2666676c3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3982c92b9f3c` · [字段定义](../../DATASET.md)*

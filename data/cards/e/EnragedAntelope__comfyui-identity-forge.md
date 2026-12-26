@@ -2,15 +2,15 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · [官网](https://enragedantelope.github.io/comfyui-identity-forge/gallery/cosplay/) · 个人维护
 
-**为 ComfyUI 用户从下拉菜单生成连贯可复现角色提示词**
+**ComfyUI 角色设定节点：下拉选择生成可复现的角色提示词**
 
-一组 ComfyUI 自定义节点：通过可锁定/随机化的下拉选项（人口属性、面部、发型、体型、服装、情绪等）生成自然语言角色描述，输出 prompt_text/prompt_json 供图像模型渲染，内置约束引擎避免特征矛盾，seed 驱动可复现。包含 Cosplayer（带手写角色服装描述）、Creature、Archetype、Turnaround/Expression/Outfit/Scene/Age Progression 参考图生成、Vault 存取等节点，可经 upstream 输入链式组合。安装仅需 git clone 到 custom_nodes 并重启，无 Python 依赖；seed 跨版本可能漂移，需 Vault 保存固定角色。
+作为 ComfyUI 自定义节点包，将下拉框选择转换为自然语言角色描述文本与 JSON，供图像模型渲染使用。字段可为 Random（随机）、锁定值或 None（省略），由约束引擎避免特征冲突；seed 驱动保证可复现。节点含人物、Archetype、Cosplayer（含手写服装描述）、Creature、Modifier、Vault 存取、Turnaround/表情/服装/场景/年龄表等，可通过 upstream 输入串联。安装为克隆到 custom_nodes 目录，无 Python 依赖。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 约束引擎自动避免特征冲突，输出自然语言提示词
-- Cosplayer 节点携带手写、经校对的角色服装描述
-- Turnaround/Expression/Outfit 等 sheet 节点一次队列生成同角色的多视角/表情/服装
-- 节点经 upstream 输入链式组合，冲突时以最靠近 Identity Forge 的节点为准
+- 下拉选择 + 约束引擎生成连贯、seed 可复现的角色提示词文本与 JSON
+- Cosplayer 节点携带手写、经核对的服装描述，支持跨性别改编
+- Turnaround/Expression/Outfit/Scene/Age Progression 等参考表节点输出同角色多视角/表情/服装列表
+- Vault 保存/加载角色预设，节点可经 upstream 输入串联
 
 ## 适用场景
 
-- 不写提示词工程就生成连贯一致的角色图像
-- 生成指定动漫/游戏/影视角色的 cosplay 图像
-- 为同一角色批量生成转面、表情、换装参考图
+- 不写提示词工程即可生成连贯角色描述并批量渲染
+- 为未见过的角色生成服装细节描述供任意图像模型渲染
+- 为同一角色一次性生成多角度/多表情参考图
+- 保存喜欢的角色为预设并在后续工作流中复用
 
 ## 场景标签
 
@@ -37,6 +38,7 @@
 
 ## 证据(README 行号)
 
+> L7: Identity Forge turns menu choices into clean, natural-language character descriptions that feed directly into your i
 > L98: |**Identity Forge**|Lockable dropdowns in collapsible groups + the constraint engine → `prompt_text` (prose), `prom
 > L112: Clone into `custom_nodes` and restart ComfyUI (no Python dependencies):
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1aca59cff45f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d2a172adc31f` · [字段定义](../../DATASET.md)*

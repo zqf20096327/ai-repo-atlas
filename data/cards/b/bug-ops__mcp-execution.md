@@ -1,10 +1,10 @@
 # bug-ops/mcp-execution
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bug-ops/mcp-execution) · 个人维护
 
-**把 MCP 服务器生成为 TypeScript SDK，减少模型上下文占用**
+**把 MCP 服务器生成为 TypeScript SDK 的 CLI，降低模型上下文占用**
 
-Rust 编写的 CLI 工具：introspect 一个 MCP 服务器，为每个工具生成一个 TypeScript 文件、一个仅含签名的 catalog.ts 和运行时桥接；模型读取签名后编写脚本调用工具，仅脚本输出进入上下文，循环、join 与大结果留在代码中执行。生成文件可直接由 Node.js/Bun/Deno 运行，无需宿主特有功能。提供 generate/skill/call/run/drift/scripts 等子命令，支持 dry-run 策略与漂移检查，并明确声明 run 不是沙箱。
+Rust 编写的 CLI 与库：内省 MCP 服务器并生成每个工具的 TypeScript 文件、类型签名目录 catalog.ts 与运行时桥接，模型读取签名后编写脚本调用工具，仅脚本输出进入上下文。提供 generate/skill/call/run/stats 等子命令，支持 dry-run、policy 文件、输出预算与类型检查；脚本以当前用户权限运行，明确声明非沙箱。分发形式包括 crates.io 安装、GitHub 预编译二进制与源码构建，并以多个 crate 作为库供集成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 CLI 工具：introspect 一个 MCP 服务器，为每个工具生
 
 ## 能力要点
 
-- 从 MCP 服务器生成按工具拆分的 TypeScript 文件与类型签名 catalog
-- 分级读取机制：先读 catalog.ts，按需打开单个工具文件
-- run 子命令支持 --typecheck、--dry-run 策略文件、--restrict 与超时/输出上限
-- skill 子命令生成 SKILL.md，可保存脚本并做工具漂移检查
+- generate 内省 MCP 服务器并生成带类型的 TypeScript 工具文件与 catalog.ts
+- run 支持脚本执行，含 --dry-run、--policy、--restrict 与输出/超时预算
+- skill 子命令生成 SKILL.md，可静态嵌入或在加载时动态获取 catalog
+- stats 与场景 harness 输出各级文本的字节量与 token 估计
 
 ## 适用场景
 
-- 让 AI agent 以脚本方式批量调用 MCP 工具并只回传汇总结果
-- 为大结果需要过滤/聚合的 MCP 调用链减少上下文占用
-- 把可复用的 MCP 调用脚本随技能保存并校验工具漂移
+- 为 MCP 工具生成类型化 SDK 供 AI agent 编写脚本调用
+- 多次工具调用、跨工具 join 或大结果过滤场景下减少上下文占用
+- 为 Claude 类 host 生成工具技能目录
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Rust 编写的 CLI 工具：introspect 一个 MCP 服务器，为每个工具生
 
 > L10: Turn any MCP server into a typed TypeScript SDK that a model programs against. Loops, joins and large results stay 
 > L22: `mcp-execution-cli generate` introspects a server and writes one TypeScript file per tool, a type-only `catalog.ts`
+> L171: > Generated files are TypeScript that Node.js runs directly. This needs Node.js 24.7.0 or newer (the end-of-life 2
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `a969496bf1be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8950fb69f161` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,44 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/FSQ) · 组织维护 · 中文 README
 
-**让 AI 操作真实应用并回放验证结果的自动化测试工具**
+**AI 录制、零 LLM 重放的跨平台 UI 自动化测试工具**
 
-FSQ 提供基于证据的 AI UI 自动化测试：用户描述目标与预期，AI 在真实应用（Web、Android、Windows、macOS）上执行操作并核验结果，生成含截图、动作时间线与报告的可回放证据。提供 Coding Agent（Skill 接入）与 FSQ UI 两种等价使用路径，Cases 保存为项目内 fsq-tests/ 文件，支持 fsq case test 重放。需要 Python 3.11+、已配置的 Provider 与显式选定模型。当前为 Alpha 状态，证据留存本地且可能包含隐私数据。
+微软出品的证据优先 UI 测试工具：先用自然语言描述目标，由配置的模型操作真实应用并录制生成可审查的 .fsq.yaml 用例；CI 中按严格模式逐步重放，默认零 LLM 调用，并产出含截图、UI 状态与事件的离线 HTML/JSON/JUnit 报告。覆盖 Web、Android、iOS、Windows（含托管 Sandbox）与 macOS，AndroidWorld 基准为 95.69%。要求 Python 3.11+，各平台另有 Node.js/JDK/Xcode 等前置，当前为 Alpha 状态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- AI 操作真实应用并以截图、动作与报告形式留存证据
-- Coding Agent 与 FSQ UI 两条等价使用路径
-- Case 以文件形式保存，可用 fsq case test 对文件或目录重放
-- AndroidWorld 基准测试 95.69%（111/116, pass@1）
+- 自然语言录制生成可版本管理的 YAML 用例
+- 严格重放零 LLM 调用，导出 JUnit XML 与离线证据报告
+- 覆盖 Web/Android/iOS/Windows/macOS 五个平台
+- 内置 Windows 托管 Sandbox 隔离重测
 
 ## 适用场景
 
-- 对 Web、Android 或桌面应用编写自然语言描述的自动化验收测试
-- 重放已保存的 Case 并检查截图与报告证据
-- 在 CI 或本地工作流中验证应用行为是否符合预期
+- 把 AI 录制的 UI 用例纳入 CI 做确定性回归测试
+- 对 Web 与移动端应用做跨应用流程验证
+- 在 Windows Sandbox 中隔离重复执行 UI 测试
 
 ## 场景标签
 
-`GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L3:  Describe a goal. Test the real app.
-> L5:  Describe what to do and what should happen. Let AI operate the real app and verify the outcome. Inspect screenshots
-> L50: Choose **Coding Agent** or **FSQ UI**—equal paths to one test and evidence review. You need **Python 3.11+**,
+> L3:  Describe a goal. Record once with AI. Replay strictly with zero LLM in CI.
+> L74: - **Explore and record once (`fsq case create`):** Describe a test goal in natural language, let AI operate the rea
+> L146: |**Web**|Linux, macOS, Windows|Playwright|Chromium-family browser (`chromium`, Chrome/Edge stable/beta/dev/canary)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bb1211e0c068` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e7caec5c43e1` · [字段定义](../../DATASET.md)*

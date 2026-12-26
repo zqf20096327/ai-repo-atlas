@@ -2,9 +2,9 @@
 
 ⭐ 29 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bxybfy-hash/kurolace-memory-models) · [官网](https://huggingface.co/kurolace) · 个人维护 · 中文 README
 
-**为陪伴式 AI 长期记忆微调的中文端侧 embedding 与精排 ONNX 模型**
+**为陪伴式 AI 长期记忆微调的中文端侧 embedding 与 reranker 模型套件**
 
-提供一组中文嵌入（22.9 MB 小型双编码器、98–194 MB 主力双编码器，含 V1.5 陪伴增强版）与 23 MB 交叉编码器精排模型，均为 ONNX INT8/FP16 格式，面向手机 CPU 离线推理场景，用于陪伴式 AI 的长期记忆检索与多轮对话联想。附 20,000+ 样本的基准数据、SQ8 向量压缩与 Margin-Gated Skip 等配套工程方案。V1.x 为 Apache-2.0，V1.5 起改为个人非商用许可并提供商业授权入口；升级 V1.5 需重建向量索引。
+提供一组 ONNX 格式的中文向量模型（bi-encoder 粗排，22.9–112.4 MiB INT8 / 195.8 MiB FP16）与 4 层交叉编码器迷你精排模型（23–26 MiB），针对陪伴式 AI 的长期记忆检索与多轮对话回忆场景微调，支持手机 CPU 离线推理。模型从 GitHub Releases、魔搭 ModelScope 与 HuggingFace 下载，附带基准报告 JSON、示例脚本 quickstart_v16.py 与三模式门控方案。v1.5.0 起改为个人非商用许可，商业授权另行提供，升级 v1.6 需重建向量索引。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- ONNX INT8/FP16 格式，零 PyTorch 依赖，CPU 离线推理
-- 粗排（bi-encoder）+ 精排（cross-encoder）两阶段记忆检索架构
-- 针对表情/语气词串台的对抗式训练数据构造
-- SQ8 向量压缩与 Margin-Gated Skip 跳过精排的工程方案
+- ONNX INT8/FP16 双精度模型包，附 SHA-256 校验
+- 粗排+精排双阶段管线，端到端约 57.9 ms（桌面 4 线程 CPU）
+- v1.6 单次前向同时输出 query_embedding 与 doc_embedding，保持 1× 向量索引
+- 发布 20,000+ 样本跑分表与原始 JSON 报告
 
 ## 适用场景
 
-- 给本地陪伴 AI 搭建手机端离线长期记忆库
-- 私人日记/聊天助手的历史对话语义检索
-- 无网环境下的中文向量召回与候选精排
+- 给本地陪伴 AI 或聊天机器人搭离线记忆检索
+- 手机端离线跑中文向量召回与精排
+- 个人日记/聊天记录的语义搜索
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`Agent 记忆` `语义搜索` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: > **彻底摆脱云端向量库依赖，直接转为手机 CPU 本地硬跑**——这是一套专为**陪伴式 AI 长期记忆与历史对话联想**微调的中文端侧轻量模型系列（`22.9 MB` 极速/强化双小粗排 + `98–111.5 MB` INT
-> L87: - **精排模型（交叉编码器：`reranker-tiny`）=「火眼金睛终审官」**
-> L101: |**`kurolace-embed-base-zh-v1.5` (INT8)**|**🆕 v1.5.0 · 陪伴聊天专项强化**（768d，需重建索引）|`111.5 MB INT8` `96.5 MB ZIP`|**`9.5
+> L5: > **彻底摆脱云端向量库依赖，直接转为手机 CPU 本地硬跑**——这是一套专为**陪伴式 AI 长期记忆与历史对话联想**微调的中文端侧轻量模型系列（`22.9 MB` 极速/强化双小粗排 + `98–112.4 MiB` IN
+> L7: *English TL;DR: Offline Chinese Bi-Encoder (`22.9 MB` small-v1/v1.1 · `98–112.4 MiB` INT8 / `194–196 MiB` FP16 base 
+> L120: |模型名称|版本 / 角色定位|体积（ONNX / ZIP）|4 线程单句耗时|下载直链（GitHub Releases / 魔搭 / HuggingFace）|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `ff95bf52eed1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c2252b7d7f92` · [字段定义](../../DATASET.md)*

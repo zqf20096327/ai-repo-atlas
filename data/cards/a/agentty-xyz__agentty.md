@@ -2,9 +2,9 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agentty-xyz/agentty) · [官网](https://agentty.xyz) · 组织维护
 
-**终端里的 AI 编码 agent 运行环境（ADE）**
+**终端中的 ADE：在会话中运行 AI 编码 agent 并审查其改动**
 
-用 Rust 编写的开源工具集：核心产品 Agentty ADE 在终端中以会话方式运行 AI 编码 agent，每个会话运行在独立的 Git worktree 分支上，合并前可查看输出与 diff。配套组件包括：Harness（终端模型对话与 serve 协议）、Sync（MCP 任务记录自托管服务器）、Remote（端到端加密的远程操控）、Vision（GitHub Actions 中的 PR 只读模型评审）、Usage（Claude Code 用量统计）等，另提供 ag-router/ag-harness 等 Rust 库供嵌入自有应用。需 Git 与已登录的 agent CLI。0.y 阶段可能引入破坏性变更。
+一套 Rust 编写的开源 agentic development 工具集，包含终端 ADE（在独立 Git worktree 分支上按会话运行 AI 编码 agent，合并前展示各会话输出与 diff）、带 serve 协议的模型聊天 harness、基于 MCP 记录任务完成情况的自托管 Sync 服务器、经 GitHub Actions 执行的只读 PR 审查工具 Vision、PTY 端到端测试框架 Testty，以及若干可嵌入应用的 Rust 库（ag-harness/ag-router/ag-sync/ag-vision）。ADE 需要本机 Git 和已登录的 agent CLI。项目处于 0.y.z 阶段，可能引入破坏性变更。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 每个 agent 会话运行在独立 Git worktree 分支，合并前可审查 diff
-- ag-router 提供跨模型提供商的统一 Rust API（对话/工具调用/嵌入）
-- Sync 通过 MCP 记录 agent 任务与里程碑，可本地或 Fly.io 自托管
-- Vision 在 GitHub Actions 中以任意模型做只读 PR 评审
+- 终端 ADE：每个 AI agent 会话运行在独立 Git worktree 分支，合并前审查输出与 diff
+- 内置 harness：对仓库的终端聊天，带 deny-by-default 工具与持久会话（库形式）
+- ag-router 提供跨模型提供商的结构化聊天、工具调用与 embeddings 的单一 Rust API
+- Sync 通过 MCP 记录 agent 承接、备注与完成的任务，支持本地或 Fly.io 部署
 
 ## 适用场景
 
-- 在终端并行运行多个 AI 编码 agent 并逐个审查合并
-- 自托管记录 agent 在项目中完成任务的工作日志
-- 在 CI 中对 pull request 做模型自动评审
-- 在自己的 Rust 应用中嵌入 agent/harness 能力
+- 在终端并行运行多个 AI 编码 agent 会话并逐个审查合并
+- 用 Sync 服务器以任务/里程碑形式记录项目中 agent 的工作
+- 在 CI 中让模型对 pull request 做只读审查
+- 在自己应用中嵌入 agent harness、router 或任务记录库
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Agentty is a set of open-source tools for agentic development, built with Rust: a
-> L26:  terminal ADE (Agentic Development Environment). It runs AI coding agents in sessions,
-> L60: - **`ag-router`**: one Rust API for structured chat, tool
+> L25:  terminal ADE (Agentic Development Environment). It runs AI coding agents in sessions,
+> L28:  CLI (Codex, Claude, or Antigravity) or a model for its built-in harness agent.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6ed8bee991a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `06dc318e47b9` · [字段定义](../../DATASET.md)*

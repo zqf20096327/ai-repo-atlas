@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ninadphalak/LLM-Shield-Proxy) · [官网](https://llmshieldproxy.com) · 个人维护
 
-**自托管代理：在 LLM 请求中替换个人数据与密钥，回复中还原**
+**自托管代理：请求发给 LLM 提供商前替换个人数据与密钥，回复中原样还原**
 
-自托管的 Apache 2.0 HTTP 代理：请求离开本机网络前，将检测到的卡号、邮箱、电话、SSN、API key 等替换为替身值，回复（含流式）返回前还原真实值；应用保留 OpenAI 或 Anthropic SDK，仅改 base_url 与 key。提供者 key 留在代理侧，客户端只持虚拟 key；无法脱敏的请求默认不发送（FAIL_CLOSED）。人名需另配本地 ONNX 模型或自建人名检测服务才替换；README 明确说明检测不完备，并列出多条已知限制。
+自托管的 Apache 2.0 HTTP 代理，部署在本机网络内：对发往 OpenAI/Anthropic 或任意 OpenAI 兼容上游的请求检测卡号、邮箱、电话、SSN、API 密钥等并以替身值替换，回复（含流式）返回前把真实值还原。应用只需改 SDK 的 base_url 与 key。提供 Docker 镜像、pip 包、LiteLLM guardrail、Open WebUI compose、Kubernetes Helm、MCP 网关与 Envoy ext_proc 等接入路径，会话金库支持 Redis 共享，默认 FAIL_CLOSED：无法脱敏的请求不发出。README 明确检测不完整，人名需额外配置 ONNX 模型或内部服务才会替换。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 请求出网前可逆脱敏，回复前还原（支持流式）
-- LiteLLM guardrail、Open WebUI、Kubernetes Helm、MCP 网关、Envoy ext_proc 等多种接入路径
+- 请求出网前对 16 类个人数据与密钥做可逆掩码，回复中原值还原
 - 默认 FAIL_CLOSED：无法脱敏的请求不发送
-- 附带 pii-leak-benchmark 泄漏检测工具与延迟基准脚本
+- 多种接入路径：Docker/pip、LiteLLM guardrail、Open WebUI、Helm、MCP、Envoy ext_proc
+- 内置 pii-leak-benchmark 泄漏自检工具与延迟测量脚本
 
 ## 适用场景
 
-- 让应用在调用 LLM 时不把客户邮箱、卡号、API key 送出本机网络
-- 为已有 LiteLLM / Open WebUI / n8n 部署加一层出站脱敏
-- 面向 SOC 2、HIPAA、GDPR 等合规要求整理技术控制证据
-- 多副本部署时用 Redis 共享会话 vault 保证还原一致
+- 让现有 OpenAI/Anthropic SDK 应用在不改代码逻辑的情况下脱敏出网请求
+- 在 LiteLLM 或 Open WebUI 等已有网关前加一层 PII 防护
+- 合规场景下避免个人数据与密钥离开自有网络
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/安全代理
 
 ## 证据(README 行号)
 
 > L21: LLM-Shield-Proxy is a self-hosted, Apache 2.0 HTTP proxy. It replaces the card numbers, emails,
-> L139: |LiteLLM guardrail (LiteLLM 1.106.0 or later)|Tested with the real client in CI|
+> L149: recipes for LiteLLM, Open WebUI, n8n, OpenRouter, the Vercel AI SDK, LangChain and coding agents.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `87d3cfd91538` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e59656a01217` · [字段定义](../../DATASET.md)*

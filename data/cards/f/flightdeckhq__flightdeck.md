@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/flightdeckhq/flightdeck) · [官网](https://flightdeck-hq.com) · 组织维护
 
-**自托管二进制的 AI agent 可观测与控制平台**
+**自托管单二进制的 AI agent 可观测与控制面板**
 
-以单个自托管二进制运行的 AI agent 观测与控制平面：将 agent 的每次 LLM 调用、工具调用与 MCP 调用实时汇总到一个仪表盘，并支持按 agent 设置 token 预算、MCP 服务器准入策略和 kill switch。接入方式包括 Claude Code 插件、Python sensor（pip 安装，patch Anthropic/OpenAI/litellm SDK）与 OpenTelemetry 上报；数据存 SQLite（可选 Postgres），提供集群视图、运行检查、成本估算与按 flavor 分组的分析。
+一个自托管的 AI agent 可观测性与控制平面：通过 Claude Code 插件或 Python sensor（patch Anthropic/OpenAI/litellm 调用）把 LLM 调用、工具与 MCP 调用实时汇聚到一个 fleet 时间线面板，支持按 agent 设 token 预算、放行/阻断 MCP 服务器、仪表盘上直接停止单个或全部 agent。数据存 SQLite，支持 Postgres。面向运行多个 coding 与生产 agent 的开发者与团队。覆盖 LangChain、LangGraph、CrewAI、LlamaIndex 等框架的 LLM 调用与子 agent 会话。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单二进制自托管，仪表盘默认 http://localhost:4000，数据存 SQLite
-- Python sensor 两行代码接入，拦截 Anthropic/OpenAI/google-genai/litellm 调用
-- token 预算与 MCP 服务器准入/拦截策略在 agent 内执行
-- kill switch 与自定义 directives，可停止单个或一类 agent
+- 单二进制自托管，Linux/macOS/Windows amd64/arm64 多渠道安装
+- fleet 时间线实时展示 LLM/工具/MCP 调用与策略事件
+- token 预算、MCP 服务器策略与 kill switch 在 agent 内强制执行
+- 按 agent/模型/框架/主机的用量与成本分析
 
 ## 适用场景
 
-- 在同一仪表盘实时查看团队所有 coding agent 与生产 agent 的调用
-- 为各 agent 设置 token 预算并在超限时降级或拦截
-- 统一允许或封锁某些 MCP 服务器
-- 按 agent、模型、框架统计 token、延迟与估算成本
+- 在仪表盘上集中查看团队所有 agent 的调用、token 与成本
+- 为 agent 设置 token 预算并在超限时降级或阻断
+- 按策略放行或阻断全队或单类 agent 的 MCP 服务器
+- 紧急停止失控或异常的 agent 运行
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L4:  An observability and control plane for AI agents: every LLM, tool and MCP call as it happens, with token budgets, M
+> L3:  See and control every AI agent you run, from one self-hosted binary.
 > L118: Flightdeck is an observability and control plane for AI agents that you host yourself. Every LLM call, tool call a
+> L145: The sensor meters every LLM call a framework makes through the Anthropic, OpenAI or google-genai SDK or litellm, l
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `f3f51140b44d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6fa356f066f1` · [字段定义](../../DATASET.md)*

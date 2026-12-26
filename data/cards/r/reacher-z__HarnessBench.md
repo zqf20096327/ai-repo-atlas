@@ -1,10 +1,10 @@
 # reacher-z/HarnessBench
 
-⭐ 69 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/HarnessBench) · [官网](https://pypi.org/project/harness-bench/) · 组织维护 · 中文 README
+⭐ 69 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/HarnessBench) · [官网](https://pypi.org/project/harness-bench/) · 个人维护
 
-**固定基础模型、对比 agent harness 的在线任务基准**
+**固定基座模型、对比 agent harness 的在线任务基准工具**
 
-与 ClawBench 共享同一评测管线的姊妹项目：固定基础模型、变换 agent harness，在同一套 153 个日常在线任务池（15 类）上运行 6 个具名 harness（覆盖 Python/Node/Rust/Web 四种运行时），每个 harness 运行在独立容器中，输出统一的五层记录（录屏、截图、actions/requests/agent-messages），用与 ClawBench 相同的 DOM-match + LLM judge 评分并渲染排行榜。需 Python 3.11+、uv 和 Docker 或 Podman；云端 harness 需凭据、缺凭据时自动跳过；提供 20 任务的 Lite 子集降低运行成本。
+与 ClawBench 共享 153 个日常在线任务池、容器基础镜像、5 层记录栈与评测管线的姊妹项目：固定基座模型这一变量，在不同 agent harness（Python/Node/Rust/Web 四种运行时共 6 个）之间运行同一任务并比较结果。每个 harness 在独立容器中运行，云端 harness 需环境变量凭据、缺凭据自动跳过；输出统一格式记录并用 DOM-match + LLM judge 评分，可本地渲染 leaderboard。以 uv 安装的 CLI 提供，依赖 Python 3.11+、uv 与 Docker/Podman。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 6 个 harness × 153 共享任务，每 harness 独立容器（Python/Node/Rust/Web）
-- 复用 ClawBench 的五层记录与 DOM-match + LLM judge 评分管线
-- 通过 clawbench.harnesses entry-point 插件机制可自行注册新 harness
-- fixtures/lite.txt 提供 20 任务子集（约 80-120 triples）
+- 6 个 harness、4 种运行时、153 个共享任务、15 个类别
+- 每 harness 一个独立容器，共享 clawbench/base 镜像保证栈一致
+- 5 层记录（MP4/截图/actions.jsonl/requests.jsonl/agent-messages.jsonl）+ CDP 拦截
+- 三文件（Dockerfile+setup.sh+run.sh）插件入口点即可注册自定义 harness
 
 ## 适用场景
 
-- 固定模型后对比不同 agent harness 在订餐/订票/求职等任务上的表现
-- 为社区贡献新 harness 并纳入统一排行榜
-- 通过逐对观看录屏观察不同 harness 行为差异
+- 在同一模型下比较不同 agent harness 完成日常在线任务的表现
+- 用 20 任务 Lite 子集低成本获得 harness 间对比信号
+- 为自研 agent harness 注册进统一评测管线生成 leaderboard
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L7:  The Benchmark for Comparing Agent Harnesses on Everyday Online Tasks
-> L34:  Install &rarr; List &rarr; Run. &nbsp; Reuses ClawBench's pipeline. &nbsp; Cloud harnesses opt-in via env vars.
+> L65: Point your coding agent (Claude Code, Cursor, Copilot, etc.) at `AGENTS.md` and prompt away. HarnessBench shares Cl
 > L222: Evaluation is inherited verbatim from ClawBench -- post-session judge comparing agent trajectories against human r
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `4c802dba651c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9c4618fb9561` · [字段定义](../../DATASET.md)*

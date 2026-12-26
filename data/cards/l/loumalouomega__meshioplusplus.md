@@ -2,9 +2,9 @@
 
 ⭐ 26 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
 
-**面向仿真/CAD 工作流的 C++ 网格文件多格式读写转换库**
+**为工程师提供多格式网格文件读写与转换的 C++ 库**
 
-C++ 编写的非结构化网格 I/O 库，支持读取与写入 Abaqus、ANSYS、Gmsh、VTK/VTU、XDMF、 Exodus、LS-DYNA、glTF 等大量网格格式并相互转换。提供 Python、C、Fortran、Julia、R、Octave、Rust、WASM、TypeScript 等多语言绑定，含 CLI convert 工具、管道 schema、结构化 JSON 报告，并暴露 MCP server 工具供外部调用。通过 PyPI 与 npm 分发，Spack 安装可选；厂商私有格式经 contrib/ 脚本在厂商 Python 运行时中转换。
+C++ 网格 I/O 库，支持读取和写入大量非结构网格格式并在它们之间转换，覆盖有限元求解器（Abaqus、CalculiX、Code_Aster）、CFD（OpenFOAM、LS-DYNA、Fluent）、CAD（STEP、IGES、glTF）与点云（LAS、PCD、XYZ）等文件。通过 PyPI 与 npm 分发，提供 Python、C、Fortran、Julia、R、WASM 等多语言绑定和命令行 convert 工具，并内置 MCP server 暴露网格操作工具；厂商专属格式提供 contrib/ 脚本经厂商 Python 运行时转换。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ C++ 编写的非结构化网格 I/O 库，支持读取与写入 Abaqus、ANSYS�
 
 ## 能力要点
 
-- 支持读写数十种网格格式并相互转换
-- 提供 C/Fortran/Julia/R/WASM 等多语言绑定与 CLI
-- 暴露 MCP server 工具与 sets/data 转换接口
-- Exodus/XDMF 时间序列写入与管道 Merge/Interpolate/Partition 操作
+- 读取/写入上百种网格格式并互相转换（Abaqus、Gmsh、VTK、Exodus、XDMF 等）
+- 提供 Python、C、Fortran、Julia、R、WASM 等多语言绑定与 CLI
+- 内置 MCP server 暴露 sets_data 等网格操作工具
+- Exodus/XDMF 时间序列写入与 pipeline v2（Merge/Interpolate/Split/Partition）
 
 ## 适用场景
 
-- 有限元与 CFD 仿真前后的网格格式转换
-- 将 CAD/点云数据转为仿真求解器可读格式
-- 在多语言工程中统一网格数据处理管道
-- 通过 MCP 工具将网格转换接入外部工作流
+- 在有限元与 CFD 软件之间转换网格文件
+- 批处理仿真结果文件的时间序列数据
+- 通过 MCP 让 AI 代理调用网格转换工具
+- 点云数据的读取与格式转换
 
 ## 场景标签
 
- · 领域:科学计算/工程仿真工具
+ · 领域:工程仿真/科学计算工具
 
 ## 证据(README 行号)
 
-> L6: [![C++][c++-image]][c++standard] Python C Fortran Julia R Octave Rust WebAssembly TypeScript Spack Blender
 > L13: There are various mesh formats available for representing unstructured meshes. meshio++ can read and write all of t
 > L17: Region-backed point/cell sets now convert to and from scalar integer data in the native core, C/Fortran/Julia/R/WAS
+> L6: [![C++][c++-image]][c++standard] Python C Fortran Julia R Octave Rust WebAssembly TypeScript Spack Blender
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5769fa6210ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fa6a8a144d56` · [字段定义](../../DATASET.md)*

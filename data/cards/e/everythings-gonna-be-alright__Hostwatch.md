@@ -2,34 +2,34 @@
 
 ⭐ 30 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/everythings-gonna-be-alright/Hostwatch) · [官网](https://hostwatch.tech) · 个人维护
 
-**面向 macOS 用户的行为式入侵检测工具，学习本机常态并提示异常**
+**macOS 行为式入侵检测工具，学习基线并提示异常**
 
-Hostwatch 是一款 macOS 上的基于行为的入侵检测工具（HIDS），处于原型阶段。它采集本机运行进程、文件访问与网络连接等行为数据，先经过学习期建立基线，之后将异常聚合为带时间回溯的活动记录和网络地图向用户提示；提供包管理器守卫、启动项与文件保护、可选防火墙，以及由 Claude 或 Apple 端侧模型驱动的行为解释功能。所有防护均有 Watch/Ask/Strict 三档模式。安装方式为下载 zip 并授予完全磁盘访问权限。
+面向 macOS 的主机入侵检测应用：root 级 collector 通过 Endpoint Security、DNS 与网络统计监视进程、文件和连接，app 端学习设备行为基线，之后只提示异常；将零散信号关联为故事并绘制网络地图。防护模块含 package guard、启动与文件保护、防火墙，各提供 Watch/Ask/Strict 三档。内置 AI 解释（Claude 或 Apple 端上模型），数据本地加密存储。以 Releases zip 安装包分发，需 Full Disk Access，状态为 prototype。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 学习期基线建模后只提示异常行为，附时间回溯与网络地图
-- 提供包守卫、启动项与文件保护、防火墙等多类防护
-- Claude 或 Apple 端侧模型解释行为，用户决定是否采取动作
-- 数据本地加密存储，密码与令牌在记录前脱敏
+- 行为学习：先学习一天基线，之后仅提示异常
+- root collector 与 app 经 Unix socket 通信，仅接受自身代码
+- 防护模块 Watch/Ask/Strict 三档模式
+- 数据本地加密，密码与令牌记录前脱敏
 
 ## 适用场景
 
-- 监控 Mac 上进程与网络连接的可疑行为
-- 防护 npm 等包管理器供应链投毒
-- 配置防火墙并限制程序的开机自启与文件访问
+- 监视 Mac 上运行进程、文件访问与网络连接的可疑行为
+- 发现被投毒的编辑器扩展或 npm 包等供应链攻击迹象
+- 为应用启用包守护、启动保护与防火墙
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Hostwatch 是一款 macOS 上的基于行为的入侵检测工具（HIDS），�
 
 ## 证据(README 行号)
 
-> L35: - 🧠 **Learn** – a learning day, then only the unusual reaches you.
-> L38: - ✨ **Ask AI** – Claude or Apple's on-device model explains anything. You decide.
+> L16:  Hostwatch: intrusion detection that understands your Mac. Learns what
+> L34: - 🛡️ **Stop** – package guard, launch and file protection, firewall, Claude Code guard. Each has *Watch*, *Ask* and
+> L35: - ✨ **Ask AI** – Claude or Apple's on-device model explains anything. You decide.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c532915e89a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db58f655a8d2` · [字段定义](../../DATASET.md)*

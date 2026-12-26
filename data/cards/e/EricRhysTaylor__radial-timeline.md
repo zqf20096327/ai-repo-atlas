@@ -2,9 +2,9 @@
 
 ⭐ 58 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/EricRhysTaylor/radial-timeline) · [官网](http://www.radialtimeline.com) · 个人维护
 
-**给小说作者的 Obsidian 插件：以放射状时间线组织全书场景**
+**Obsidian 小说插件：把书稿排成放射状时间线，配 AI 问答**
 
-一款 Obsidian 桌面端插件，把书稿场景按幕、副线、叙事或时序排成放射状圆环视图，提供叙事时间、时序时间、写作进度、修订阶段四种视图模式，并配 Obsidian Bases 表格视图、Canvas 副线泳道、连续阅读的写作室界面。可选功能包括向 AI 询问全书问题的 Inquiry、导出 Word/PDF（依赖外部 Pandoc）以及面向社区的章节分享。AI 默认关闭，需在设置中启用并配置云端 API key 或本地 AI 服务器；安装方式为 Obsidian 社区插件市场或从 Releases 手动下载三个文件。
+一个面向小说作者的 Obsidian 桌面插件：按幕、子情节、叙事或时序把场景排布在放射状圆环视图中，提供 Progress/Narrative/Chronologue/Gossamer 四种视图模式、Timetable 大纲、Canvas 子情节泳道、写作进度追踪、手稿标记与 Pandoc 导出 Word/PDF。AI 部分（默认关闭，需手动启用并配置云端 API key 或本地 AI 服务器）为 Inquiry 整书问答，把发现钉到对应场景。桌面专用，从 Obsidian 社区插件市场或手动安装。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按幕、副线、叙事/时序组织的放射状场景视图，含四种视图模式
-- Inquiry 功能对全书分三区提问并把发现固定到对应场景
-- 导出 Word/PDF，支持自定义 Pandoc LaTeX 模板
-- AI 功能默认关闭，支持云端 API key 或本地 AI 服务器
+- 按幕、子情节、叙事/时序组织的放射状时间线，四种视图模式
+- Inquiry 整书 AI 问答，发现钉到场景并存为简报
+- Pandoc 导出 Word/PDF，支持自定义 LaTeX 模板
+- 9 种界面语言目录，含简体中文
 
 ## 适用场景
 
-- 在 Obsidian 中以可视化方式梳理长篇小说的场景与副线结构
-- 跟踪各场景的写作进度与修订阶段
-- 把书稿导出为 Word 或 PDF 成稿
-- 将时间线分享给读者并收集逐条反馈
+- 把长篇小说的场景结构可视化，检查子情节交织
+- 追踪各场景写作进度与修订阶段
+- 向 AI 提问全书结构与情节压力点
+- 导出排版后的 Word/PDF 手稿
 
 ## 场景标签
 
- · 领域:写作/创意工具
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L26: Radial Timeline® arranges your scenes by act, subplot, narrative or chronological order in a striking radial layout
+> L53: **Inquiry** asks AI questions about your whole book, in three zones: Setup, Pressure and Payoff. Ask one question, 
 > L135: - AI ships **off by default** — new installs make no AI connection and transfer no data until you enable **Setting
-> L121: Radial Timeline is a **desktop-only** Obsidian plugin.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0c5ebcdbfa31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8e23030a74cd` · [字段定义](../../DATASET.md)*

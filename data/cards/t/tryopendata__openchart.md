@@ -2,9 +2,9 @@
 
 ⭐ 68 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tryopendata/openchart) · [官网](https://openchart.steamfield.io) · 组织维护
 
-**从 JSON spec 生成出版级图表的无头引擎**
+**JSON 规格驱动的出版级图表引擎，支持 LLM 生成图表**
 
-以纯 JSON 对象描述图表的无头渲染引擎，引擎负责比例尺、标签排布、无障碍与响应式布局，同一 spec 可在 React、Vue、Svelte 或 vanilla JS 中渲染且无需改代码。图表类型覆盖柱/线/面/点/饼/蜂群/直方/华夫/日历等，另含表格、力导向网络、地图与桑基图。JSON spec 格式使人类与 LLM 均可编写，validateSpec 返回字段级错误供模型修正，并附带 server 端 renderStaticSVG 与 Apache 2.0 许可。
+基于 JSON 规格的无头图表引擎：用户描述图表要传达的内容，引擎负责比例尺、标签布局、无障碍与响应式排版，输出出版级信息图。同一规格可在 React、Vue、Svelte、vanilla JS 中渲染，无需改动代码；支持 SVG/PNG/CSV 等导出、服务端静态渲染与深合并主题配置。因规格为纯 JSON，README 将其定位为 AI agent 的渲染目标：模型写规格，validateSpec 返回字段级错误供其修复，并配套 Claude Code skill 提供规格语法知识。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- JSON spec 描述图表，人类与 LLM 均可编写
-- 无头引擎：同一 spec 跨 React/Vue/Svelte/vanilla JS 渲染
-- 内置无障碍能力：自动 alt 文本、ARIA 标签、键盘导航
-- 提供 Claude Code skill，使模型按 spec 语法生成图表
+- JSON 规格驱动：人工与 LLM 均可编写，validateSpec 返回字段级错误
+- 无头引擎，同一规格在 React/Vue/Svelte/vanilla JS 渲染
+- 14+ 图表类型、表格、力导向网络、地图与 Sankey 流程图
+- 服务端 renderStaticSVG 静态渲染，无需浏览器或 DOM shim
 
 ## 适用场景
 
-- 在多前端框架项目中用同一 spec 统一渲染图表
-- 让 AI agent 通过写 JSON spec 产出并迭代修正图表
-- 服务端静态渲染 SVG/PNG 导出用于出版排版
+- 在数据报告或出版物中生成排版一致的图表
+- 让 AI agent 生成 JSON 规格并自动修复校验错误
+- 服务端批量渲染静态 SVG 图表
+- 构建带主题化图表与仪表盘的产品界面
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+ · 领域:数据可视化/前端工具
 
 ## 证据(README 行号)
 
-> L9: The spec is a plain JSON object that both humans and LLMs can author. The headless engine means the same spec render
+> L7: Publication-quality data graphics from a JSON spec. You describe what the chart should communicate, and the engine h
 > L11: Because a chart is a JSON document, OpenChart works well as a render target for AI agents: the model writes the spe
+> L147: OpenChart is the visualization layer for OpenData, an open source platform for discovering, exploring, and visuali
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `31c95e952f86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9cc3a5a4784d` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
 
-**人与 AI agent 共用的看板：收集证据并整理成上下文**
+**人机共用画布：与 AI 代理共同收集证据、策展上下文**
 
-一个本地优先的无限画布应用，用户与一个或多个 agent 在同一块板子上实时添加、编辑材料（笔记、文件、网页、图表、代码 diff、图示）。关键机制：钉选卡片选定 agent 可用的材料、结论与来源互相链接、显示 agent 读过什么与改了什么；agent 的产出可作为新卡片放回板子。板子默认存在项目文件夹的 SQLite 文件中，支持快照、备份、导出自包含 HTML；另提供自托管路径实现多人实时共享与登录控制。安装方式为 npx 技能引导、Bun 全局安装或源码构建，通过 MCP 或 Agent Plugins 1.0 插件接入 agent。
+一个本地优先的共享画布应用：用户与 AI 代理在同一个无限画布上放置笔记、文件、网页、图表、代码 diff 等材料，通过固定（pin）卡片向代理提供上下文，代理把结果以新卡片写回画布，并可见代理读取与修改记录。通过技能（skill）、Agent Plugins 1.0 插件或 MCP 三种方式接入 Claude Code、Codex、GitHub Copilot、Amp 等代理客户端。看板存于项目文件夹的 SQLite 数据库，支持离线 HTML 导出、自托管实时共享（Docker/Bun、HTTPS 登录、邀请与权限）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,24 @@
 
 ## 能力要点
 
-- 钉选卡片、结论-来源链接、agent 阅读状态可视化
-- 通过 MCP 服务器或 Agent Plugins 1.0 标准插件接入 agent
-- 板子本地存储于项目文件夹，可导出自包含 HTML 离线分享
-- 自托管支持 HTTPS、登录与 viewer/commenter/editor 角色邀请
+- 人机在同一画布实时共同编辑，代理改动可见
+- 固定卡片策展代理上下文，结论链接到来源
+- 三种代理接入方式：skill、Agent Plugins 1.0 插件、MCP 服务器
+- 本地离线使用无账号；支持自托管共享与离线 HTML 导出
 
 ## 适用场景
 
-- 把散落在对话和文件里的研究材料汇到一块板子上供 agent 使用
-- 让 agent 把调研结果放回板子并核对来源
-- 团队通过自托管看板实时协作并追踪 agent 的修改
+- 为代理整理项目背景材料并固定为上下文
+- 让代理把研究结果和图表写回看板供审阅
+- 团队通过自托管看板实时协作并邀请代理接入
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: PMX Canvas is a shared board where you and your AI agents collect and present
+> L4: the data and evidence behind your work. Curate that material into context for
 > L46: - **Work with agents.** Ask one or several agents to add material, track
 > L101: first board. Otherwise, install a plugin or configure MCP, the protocol agents
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `43c74aaec280` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `75419e694705` · [字段定义](../../DATASET.md)*

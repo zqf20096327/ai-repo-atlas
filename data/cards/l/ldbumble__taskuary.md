@@ -1,16 +1,16 @@
 # ldbumble/taskuary
 
-⭐ 159 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 个人维护 · 中文 README
+⭐ 159 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ldbumble/taskuary) · [官网](https://taskuary.com) · 组织维护 · 中文 README
 
-**本地运行的 AI 任务收件箱：邮件聊天工单归一并由人审批**
+**本地运行的 AI 工作台：邮件聊天工单合并任务列表，代理草稿需人工批准**
 
-Taskuary 将邮件、聊天与工单汇入统一任务列表，按来源、发件人、会话上下文与用户规则排序分流；AI agent 可调查请求、收集文件、起草回复（含 GitHub issue 修复、LinkedIn 草稿），所有外发消息需用户审批。提供引导式演示（虚构数据、模拟 agent 会话、无需 AI key）、Game view 虚拟办公视图。收件箱与报告支持 Windows/macOS/Linux，运行 agent 需 Windows 或 macOS，当前版本 v0.5.0.86，1.0 前可能存在破坏性变更。
+Taskuary 将邮件、聊天和工单汇入一个任务列表，按来源、发件人、会话上下文和用户规则路由；AI 代理可调查请求、收集文件并起草回复（邮件、WhatsApp、LinkedIn、GitHub issue 等），所有外发内容保持草稿直到用户批准发送，未知发件人或含可疑指令的消息会等待人工审核。提供交互式演示（无需账号或 AI key），支持 Game view 可视化视图。收件箱与报表可在 Windows/macOS/Linux 运行，代理功能要求 Windows 或 macOS。当前版本 v0.5.1.1，1.0 前可能存在破坏性变更。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ Taskuary 将邮件、聊天与工单汇入统一任务列表，按来源、发�
 
 ## 能力要点
 
-- 邮件/聊天/工单按来源与规则合并排序为统一任务列表
-- agent 执行结果全部经用户审批后才外发（human-in-the-loop）
-- 引导式演示使用虚构数据与模拟 agent 会话，无需账号或 AI key
-- 未知发件人或含可疑指令的消息会等待用户审查再启动 agent
+- 多来源消息合并为任务列表并自动路由（合并跟进/FYI/待人工）
+- 代理草稿外发前须经用户批准，可保存权限或设置每日 AI 调用上限
+- 支持选择 Claude Code、Codex、Gemini、API provider 或本地模型作为代理
+- 代理可定时回访任务并起草跟进回复
 
 ## 适用场景
 
-- 把供应商邮件自动整理成任务并让 agent 起草议价回复
-- 用编码 agent 复现并修复 GitHub issue 后再决定是否开 PR
-- 审计场景下多封邮件合并为一个任务并追查账目差异
+- 将供应商邮件整理成成本分析并起草议价回复
+- 合并多封审计邮件为一个任务并追踪账目差异
+- 让编码代理复现 bug、修复并跑测试后再决定是否开 PR
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ Taskuary 将邮件、聊天与工单汇入统一任务列表，按来源、发�
 ## 证据(README 行号)
 
 > L10: **Taskuary brings email, chats and tickets into one task list.** AI agents can investigate requests, gather files a
-> L20: The demo uses fictional data and simulated agent sessions. You don’t need an account or an AI key.
-> L51: |An agent can handle the request|Choose **Send to agent** or let eligible tasks start automatically. You can set th
+> L101: 1. Choose **Claude Code**, **Codex**, **Gemini**, an API provider or a local model. Your provider may charge for u
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `84998fcbaa3b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4df3fcc095cd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Scala · MIT · 推送 2026-12-25 · [GitHub](https://github.com/com-vitthalmirji/toon4s) · [官网](https://toonformat.dev) · 个人维护
 
-**面向 JVM/Scala 的 TOON 格式库，压缩 LLM 提示 token**
+**JVM 上的 TOON 数据格式库，降低 LLM 提示词 token 开销**
 
-TOON（Token-Oriented Object Notation）的 Scala 实现：一种缩进+表头式的紧凑数据格式，与 JSON 双向兼容，用于降低 LLM 提示中的 token 消耗（README 声称节省 30-60%）。提供纯函数式核心库（Scala 3/2.13，含 Java/Kotlin API）、sbt/Maven/Gradle/Mill/scala-cli 安装方式与 CLI（编码/解码、token 统计、分隔符优化）。目标 TOON v3.3 规范，核心零依赖，含 Strict/Lenient 两种解析模式与流式 visitor。
+Scala 实现的 Token-Oriented Object Notation（TOON）库，一种兼顾 JSON 兼容性、以缩进+表头表达结构的紧凑数据格式，声称可降低 LLM token 成本。提供 Encoder/Decoder（Scala 3 derivation 与 Scala 2.13 typeclass）、Java 入口 JToon4s、内置 CLI（编码/解码、--stats token 统计、--optimize 分隔符选择、strict/lenient 两种校验模式），并给出在 LLM 提示词中嵌入 TOON 载荷与校验模型回输出的用法说明。通过 Maven Central 分发，支持 sbt/Maven/Gradle/Mill/scala-cli。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@ TOON（Token-Oriented Object Notation）的 Scala 实现：一种缩进+表头�
 
 ## 能力要点
 
-- JSON 与 TOON 双向编解码，保持完全 JSON 兼容
-- CLI 提供 --stats token 统计与 --optimize 分隔符优化（基于 jtokkit）
-- Scala 3 case class 派生 Encoder/Decoder，含 JToon4s Java API
-- Strict/Lenient 严格度模式与流式 visitor 处理大规模表格数据
+- JSON 与 TOON 双向编码/解码，Scala/Java API 均可用
+- CLI 提供 --stats token 计数与 --optimize 分隔符优化
+- Strict/Lenient 两种校验模式用于 LLM 输出的容错解码
+- 零依赖核心 JAR，兼容 Java 21 虚拟线程
 
 ## 适用场景
 
-- 在发给 LLM 的提示中用 TOON 载荷替代 JSON 以减少 token
-- 解码并校验 LLM 返回的 TOON 数据（表头行数校验）
-- 在 JVM 项目中序列化/反序列化结构化数据
-- CI/CD 中度量 token 节省效果
+- 把大量结构化数据以更少 token 塞进 LLM 提示词
+- 在 JVM 项目中序列化/反序列化 LLM 输入输出数据
+- 用表头校验模型返回的数组行数是否一致
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+ · 领域:开发者工具/LLM 数据格式
 
 ## 证据(README 行号)
 
 > L11: `toon4s` is the idiomatic Scala implementation
-> L12: of Token-Oriented Object Notation (TOON),
 > L13: a compact, LLM-friendly data format that blends YAML-style indentation with CSV-like tabular efficiency.
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c1e31b5880e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c2265d964744` · [字段定义](../../DATASET.md)*

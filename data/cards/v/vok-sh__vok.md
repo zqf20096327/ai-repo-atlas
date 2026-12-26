@@ -2,15 +2,15 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
 
-**零 Python 依赖的本地 LLM 与多模态推理引擎及 LLVM 编译器**
+**面向开发者的零 Python 本地 LLM/多模态推理引擎与 LLVM 编译语言**
 
-one_liner 里补充：面向需要本地推理与原生开发环境的开发者
+用自研 LLVM 语言（TypeScript 语法）编写的本地推理引擎：单个原生二进制提供 OpenAI/Anthropic/MCP 兼容的 LLM 服务、图像/视频/音频/3D 多模态推理（25+ 模型族）、VokDB 数据库与活动网页应用运行时。安装为约 984 KiB 静态二进制，无需 Python 与云账号；CUDA/ROCm/Metal/CPU 均可运行。处于 Developer Preview 0.y.z，语法与 ABI 在 1.0 前仍会变化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@ one_liner 里补充：面向需要本地推理与原生开发环境的开发者
 
 ## 能力要点
 
-- 单原生二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 监控面板
-- 零 Python/PyTorch 的 25+ 多模态模型家族：图像生成、视频、TTS/ASR、3D GLB
-- CUDA/ROCm/Metal/CPU 多后端，从 8 GB 笔记本到 H100
-- 自举 LLVM 编译器，生成约 984 KiB 静态原生二进制
+- 单二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 面板
+- 25+ 原生多模态模型族：图像生成、视频、3D、TTS/ASR、OCR
+- 984 KiB 静态 ELF，零 glibc、零 Python、零 PyTorch
+- VokDB 兼容 PostgreSQL 16 wire protocol
 
 ## 适用场景
 
-- 在本地 GPU/CPU 上运行 LLM 并通过 OpenAI 兼容 API 接入
-- 本地生成图像、视频、语音与 3D 资产
-- 构建编译为原生二进制的实时 Web 应用
+- 在本地 GPU/CPU 上运行 LLM 与图像/视频/语音推理
+- 用 TypeScript 语法语言编译生成原生二进制程序
+- 自托管数据库与活动网页应用
 
 ## 场景标签
 
-`推理引擎` `多模态` `图像生成` `视频生成` · 领域:内容生成
+`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Zero-Python local LLM & multimodal (image, video, audio, 3D) inference engine — built in a self-hosted LLVM langua
-> L32: One native binary serves OpenAI, Anthropic, and MCP APIs plus a live `/monitor` dashboard on NVIDIA from 8 GB lapto
-> L141: |AI inference|`ai`|Local LLM serving (`vok serve`, OpenAI/Anthropic/MCP APIs), diffusion image/video/audio/3D infe
-> L98: ## Maturity (Developer Preview `0.y.z`)
+> L24: ### Track 1 — Local LLM Serving (CUDA / ROCm / Metal / CPU)
+> L136: |AI inference|`ai`|Local LLM serving (`vok serve`, OpenAI/Anthropic/MCP APIs), diffusion image/video/audio/3D infe
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e83d20930115` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `90b4f0a7e5ca` · [字段定义](../../DATASET.md)*

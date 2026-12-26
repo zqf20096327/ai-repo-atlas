@@ -1,10 +1,10 @@
 # Leading-AI-IO/the-silence-of-intelligence
 
-⭐ 26 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护 · 中文 README
+⭐ 26 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Leading-AI-IO/the-silence-of-intelligence) · [官网](https://www.leading-ai.io/) · 个人维护
 
-**梳理 Anthropic CEO Dario Amodei 思想的开源书籍**
+**系统梳理 Anthropic CEO Dario Amodei 思想的开源书籍**
 
-由 Satoshi Yamauchi（山内怜史）撰写的开源书籍项目，以 Markdown 文档形式提供日文与英文两个版本（各约 15 分钟阅读时长），内容为追踪 Dario Amodei 思想的纪实作品：覆盖 2016 年 AI 安全论文、Scaling Laws 的发现、从 OpenAI 离职、Constitutional AI、机制可解释性，以及书中提出的「Cowork Shock」设想。书末附参考文献与引用来源清单，采用 CC BY 4.0 许可，欢迎通过 Issue/PR 补充一手资料与修订翻译。
+一本以 Markdown 形式发布的 OSS 书籍/纪录片，由 AI Strategist Satoshi Yamauchi 撰写，基于一手资料梳理 Dario Amodei 从 2016 年 AI 安全论文、Scaling Laws、离开 OpenAI、Constitutional AI、机制可解释性到 2026 年"Cowork Shock"（AI Agent 直接操作软件终结 SaaS）的思想脉络。提供日文与英文版本，预计阅读时间各 15 分钟，附章节目录与参考文献清单，并以 CC BY 4.0 许可发布。面向对 AI 安全、Scaling Laws 与 Anthropic 战略感兴趣的研究者、从业者和读者。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 提供日文与英文双语文本，各约 15 分钟阅读时长
-- 以一手资料追溯 Scaling Laws、Constitutional AI、机制可解释性等主题
-- 附参考文献与引用来源清单
-- 采用 CC BY 4.0 许可并接受 Issue/PR 投稿
+- 以一手资料为基础梳理 Dario Amodei 思想脉络的 OSS 书籍
+- 提供日文与英文两个版本（各约 15 分钟阅读）
+- 附参考文献与引用来源清单（思想/科学/技术/治理四类）
+- CC BY 4.0 许可发布
 
 ## 适用场景
 
-- 想了解 Dario Amodei 的思想脉络与 AI 安全观
-- 需要一份关于 Anthropic 发展历程的阅读材料
-- 参与该书翻译或补充一手引用资料
+- 了解 Dario Amodei 关于 AI 安全与 Scaling Laws 的核心观点
+- 研究 Anthropic 的 Constitutional AI 与机制可解释性脉络
+- 探讨 AI Agent 对 SaaS 行业结构影响的观点素材
 
 ## 场景标签
 
- · 领域:AI 领域出版/知识内容
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L14: > **本書とは**、山内怜史（Satoshi Yamauchi）による、Anthropic CEO ダリオ・
-> L50: |the_silence_of_intelligence.md|🇯🇵 日本語|本文（日本語版）／想定読了時間 15分|
+> L22: > **This book** is a documentary by Satoshi Yamauchi (山内怜史), AI
+> L44: **安全性は、かつて開発速度を落とすブレーキだと嘲笑されていた。** だがアモディは証明した。ブレーキの性能が良いからこそ、F1カーは最高速でコーナーを曲がれるのだと。本書は、スケーリング則の発見、OpenAIからの集団離脱、公益
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `67795346f253` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d9d6a512c6dc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
 
-**Mac 上本地运行 Qwen/Glimmer/Inkling 模型的推理引擎**
+**Apple Silicon 本地运行 Qwen/Muse Glimmer 的推理引擎**
 
-面向 Apple Silicon（M3 及更新）的本地 LLM 推理引擎，Splash 的分支并加入更快的 Metal GPU 内核。以预编译 tar.gz 分发，一条命令启动 OpenAI/Anthropic 兼容 API 服务器，内置五个开源模型的 DFlash2 投机解码草稿，并附带一键接入 OpenCode/Claude Code/Codex 的编码代理入口。限制：仅限 macOS、24 GB 以上内存、源码构建需完整 Xcode，Muse Glimmer 暂为纯文本。
+面向 Apple Silicon Mac 的本地 LLM 推理引擎，支持启动 Qwen4-35B-A3B、Muse Glimmer 1.5、Qwen3.8-27B、Qwen3.6-35B-A3B 与 Inkling 2 Mini 等模型并提供 Web 聊天界面。机制上采用小模型猜测、大模型一步验证的推测解码，GPU 代码针对 Apple 芯片编写。同时暴露 OpenAI 与 Anthropic 格式的本地 API 端点，可接入 OpenCode、Claude Code、Codex 等编码代理。要求 M3 或更新芯片、macOS 26.4+、Python 3.12–3.14，按模型需 16–36 GB 以上内存。以 Releases 的 macOS arm64 压缩包分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 以 OpenAI 与 Anthropic 兼容 API 提供本地推理服务
-- 五个模型各一条 serve 命令，自动下载模型与 DFlash2 草稿
-- 一键启动 OpenCode/Claude Code/Codex 编码代理连接
-- 附 .claude/skills 安装/启停 Pulsar 的 agent skill
+- 本地推理服务：启动后经 http://127.0.0.1:8000 提供聊天
+- 推测解码机制：小模型猜测、大模型单步验证
+- 暴露 OpenAI (/v1) 与 Anthropic 两种 API 端点供外部应用接入
+- README 附多并发请求下的吞吐基准表
 
 ## 适用场景
 
-- 在 MacBook 上本地跑 Qwen/Muse Glimmer 模型并暴露 API 给应用
-- 用本地模型驱动 OpenCode/Claude Code 等编码代理
-- 对比不同引擎在同一硬件上的吞吐表现
+- 在 MacBook 本地跑编码代理可用的开源模型
+- 为已装的 OpenCode/Claude Code/Codex 提供本地模型后端
+- 无网络环境下本地聊天与代码编辑
 
 ## 场景标签
 
@@ -37,9 +37,10 @@
 
 ## 证据(README 行号)
 
-> L3:  The fastest way to run Qwen, Inkling and Muse Glimmer on a Mac.
-> L42: Open <http://127.0.0.1:8000> to chat. The server speaks the OpenAI and Anthropic APIs, so most apps can use it as i
-> L147: A model writes one token (a word or part of one) at a time. Pulsar pairs it with a small draft model that guesses 
+> L3:  Run Qwen and Muse Glimmer on your Mac, fast.
+> L43: Any other app: use `http://127.0.0.1:8000/v1` (OpenAI) or `http://127.0.0.1:8000` (Anthropic).
+> L76: A small model guesses the next few words. The big model checks the guesses in one step and keeps only the ones it a
+> L81: - A Mac with an M3 chip or newer, on macOS 26.4 or later
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `1d6655536ef0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aea5aa0f0dff` · [字段定义](../../DATASET.md)*

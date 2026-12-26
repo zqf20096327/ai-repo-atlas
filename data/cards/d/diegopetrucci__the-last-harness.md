@@ -2,9 +2,9 @@
 
 ⭐ 40 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/diegopetrucci/the-last-harness) · 个人维护
 
-**基于 Pi 的终端 coding-agent 编排工具（tlh）**
+**面向软件工程师的终端 coding-agent 编排工具**
 
-`tlh` 是构建在 Pi 之上的终端工具，为软件工程师提供 agent 编排工作流：用户只与 architect 角色交互讨论与规划，规划通过后由 developer/reviewer 等子 agent 自动完成实现与预审查，内置 architect/rush/product/bug-hunter 四种主要工作流角色与 librarian、oracle、contrarian 等子 agent。支持自定义 skills、prompts、extensions 与项目级 per-agent 指令追加，通过 shell 安装脚本分发，官方发布版校验 SHA-256。README 声明其默认偏慢且 token 消耗较高，定位为长时间运行工具。
+构建在 Pi 之上的 terminal harness（tlh），通过 architect-first 编排工作流组织 coding agent：用户与 architect 讨论调查并制定计划，计划编码为工单后由 developer 子代理实现、reviewer 自动审查、oracle/contrarian 提供独立第二意见。提供 architect/rush/product/bug-hunter 四类主代理、子代理运行预算与隔离子会话、Git/GitHub 状态 footer、自定义 skills/prompts/extensions 与按角色的 prompt 追加机制。安装通过官方脚本并做 SHA-256 校验；作者声明其默认较慢且 token 消耗相对较高。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- architect-first 工作流：规划讨论后由子 agent 自动接管实现与预审查
-- 四种主要角色（architect/rush/product/bug-hunter）与 oracle/contrarian 独立第二意见子 agent
-- 直接接入 Anthropic、OpenAI Codex、xAI 作为一等模型提供方
-- 支持用户级与项目级自定义 skills/prompts/extensions/子 agent
+- architect-first 编排：规划、工单分派、自动审查一条流程完成
+- oracle/contrarian/reviewer 尝试运行在不同 provider 上以获得独立第二意见
+- 四类主代理（architect/rush/product/bug-hunter）配合子代理隔离子会话与运行预算
+- 支持自定义 skills/prompts/extensions，并发现 Claude Code 用户与项目技能目录
 
 ## 适用场景
 
-- 把规划好的开发任务交给子 agent 编排实现，减少手动调工具与跑命令
-- 在写代码前用 architect 角色 investigation、找问题、拆分工单
-- 通过 oracle/contrarian 子 agent 获取独立的第二意见
+- 把调查、规划、实现、审查交给编排好的 agent 流程，自己专注讨论方案
+- 小修小补时用 rush 代理走轻量流程
+- 修 bug 前先用只读的 bug-hunter 找根因
+- 为团队项目追加按角色的项目级提示指令
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6178f59c4528` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `53f27326a2d5` · [字段定义](../../DATASET.md)*

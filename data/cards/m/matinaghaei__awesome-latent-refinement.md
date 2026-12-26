@@ -2,9 +2,9 @@
 
 ⭐ 49 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
-**为研究者收录迭代潜空间推理与规划研究的论文清单**
+**潜空间迭代推理与规划研究论文策展清单**
 
-一份按主题组织的 awesome 类学术清单，收录通过迭代潜状态更新进行推理与规划的模型与 agent 研究。条目分为专门推理架构、循环语言模型、视觉-语言-动作模型与无模型规划等类别，按年份组织，每条附论文、代码、HuggingFace 链接等工件。收录范围明确排除纯文本自精炼与仅输出层搜索的方法。面向跟踪该方向进展的研究者。
+该仓库按模型与 agent 类型组织潜空间迭代计算相关研究文献：收录通过反复更新隐状态求解任务的推理模型（含 dedicated reasoners、looped language models 等分类），以及使用迭代潜计算决策的交互 agent（vision-language-action 模型、model-free planning）。条目按年份倒序排列，并附 arXiv 链接与代码、checkpoint、HuggingFace 模型等工件链接。仓库明确列出排除标准，如纯文本自细化、无迭代计算的标准前馈 transformer 等不收录。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按年份与类别组织推理模型、循环语言模型、VLA、RL 规划等条目
-- 条目附 arXiv、OpenReview、代码、HuggingFace 等链接
-- 明确声明收录与排除标准（如排除纯文本自精炼）
+- 按 dedicated reasoners / looped language models / VLA / model-free planning 分类组织文献
+- 条目按年份倒序排列并附论文与代码链接
+- 明确列出收录排除标准（排除纯文本自细化等方法）
 
 ## 适用场景
 
-- 查找循环/潜空间推理方向的相关论文与开源实现
-- 了解该研究领域的分类脉络与代表工作
-- 为综述或课题调研收集代码与模型链接
+- 查找潜空间推理（latent reasoning）方向的论文与开源实现
+- 调研 test-time compute / recurrent-depth 相关研究进展
+- 了解 looped transformer 架构研究的整体脉络
 
 ## 场景标签
 
@@ -36,8 +36,9 @@
 
 ## 证据(README 行号)
 
+> L21: （目录 12 行略）
 > L29: The repository organizes this work by the kinds of models and agents it studies and links to code, checkpoints, and
-> L207: - **Coconut**: "Training Large Language Models to Reason in a Continuous Latent Space". arXiv OpenReview Code
+> L31: ## 🧬 Reasoning Models
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b3655b4e5b61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `22cc1c0fab11` · [字段定义](../../DATASET.md)*

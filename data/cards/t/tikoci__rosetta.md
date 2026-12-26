@@ -2,9 +2,9 @@
 
 ⭐ 62 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tikoci/rosetta) · [官网](https://tikoci.github.io/p/rosetta) · 个人维护
 
-**让 AI 助手可搜索 MikroTik RouterOS 文档的 MCP 服务器**
+**为 AI 助手提供 MikroTik RouterOS 文档检索的 MCP 服务器**
 
-以 MCP 服务器形式向 AI 助手提供 MikroTik RouterOS 资料：约 400 页官方手册、CLI Reference 属性定义、70+ 版本（7.9 起）的命令树、changelog、约 150 台在售设备与约 250 台含 legacy 设备的硬件规格、约 3,000 条性能测试数据、约 750 条 YouTube 视频转录。检索层不用向量嵌入，而用 SQLite FTS5 全文检索（BM25 排序），无需 API key 或向量数据库，数据为单个 SQLite 文件。部署方式两种：RouterOS 7.22+ 的 /app 容器装在路由器上供网络内任意 AI 助手使用，或本地用 Bun 运行 stdio；另含无需 AI 的终端浏览器可直接查询数据库。文档仅覆盖 RouterOS v7。
+以 MCP 服务器形式提供 RouterOS 文档（约 400 页）、CLI Reference 属性定义、70+ 版本的命令树、变更日志、约 150 台在售设备与约 250 台含 EOL 设备的硬件资料、约 3,000 条性能测试数据及约 750 条 YouTube 视频转录。检索层不使用向量嵌入，而以 SQLite FTS5 全文检索加 BM25 排序实现（SQL-as-RAG），无需 API key。可部署为路由器 /app 容器供网络上任意 MCP 客户端访问，或经 Bun 在本地以 stdio 运行；亦内置无需 AI 的终端浏览界面。文档仅覆盖 RouterOS v7。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- SQLite FTS5 全文检索替代向量嵌入，无需 API key
-- 70+ 个 RouterOS 7 版本的命令树与 changelog 索引
-- 可安装为 RouterOS /app 容器，网络内任意 MCP 客户端可用
-- 内置终端 TUI 浏览器，无 AI 也可查询数据库
+- SQLite FTS5 + BM25 检索层，无需向量库与 API key
+- 数据源覆盖文档、命令树（约 5,000 命令）、70+ 版本历史、硬件规格与基准测试
+- 支持部署在 RouterOS 7.22+ /app 容器，网络内任意 MCP 客户端可用
+- 内置无需 AI 的终端卡片目录浏览界面
 
 ## 适用场景
 
-- 配置 MikroTik 防火墙或网络时让 AI 助手查询官方文档
-- 按版本查找 RouterOS 命令、参数与变更记录
-- 查设备规格、价格与性能基准测试数据
-- 在终端直接检索 RouterOS 文档而不调用 AI
+- 让 Claude/Copilot/Cursor 等 MCP 客户端查询 RouterOS 命令与文档
+- 在路由器上部署一次，全网 AI 助手共享访问
+- 按版本查阅 RouterOS 7 命令树与变更日志
+- 不依赖 AI 直接在终端检索 MikroTik 资料
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`RAG` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `cdf49c3fc0b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0a01657da0fe` · [字段定义](../../DATASET.md)*

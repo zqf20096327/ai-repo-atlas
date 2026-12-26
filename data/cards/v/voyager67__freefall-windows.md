@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
 
-**Windows 桌面语音+屏幕 AI 代理：口述任务自动执行**
+**Windows 语音+屏幕 AI 桌面代理：说话即可操作电脑**
 
-Rust + Tauri v2 构建的 Windows 10/11 原生桌面应用，基于上游 macOS 版 freefall 的 v0.3.0 Python brain 与客户端核心移植。通过 push-to-talk 语音或文字下达任务，使用 Windows Graphics Capture 截屏（约 16ms）、UI Automation 读取界面树、SendInput 控制鼠标键盘执行操作。提供 Dry-run/Guide/Background/Drive 四种执行模式、Esc×2 立即中止、风险操作确认横幅，API key 存于 Windows Credential Manager，本地回环通信带 HMAC-SHA256 认证。支持 Gemini Live 全双工语音，需自备 API key 或本地 Ollama。
+基于 Rust、Tauri v2 与 Win32 API 的开源 Windows 10/11 桌面代理，是 walidboulanouar/freefall 的非官方 Windows 版。通过免手 VAD 语音循环与屏幕捕获驱动多步任务执行：浏览器与系统操作、38 条零 AI 即时命令、任务队列与步骤追踪。四档执行模式（Dry-run/Guide/Background/Drive）、鼠标键盘即时接管、Esc×2 终止、密钥存于 Windows Credential Manager。采用 BYOK 或本地 Ollama，需 Python 3.11+，源码构建需 Rust 与 MSVC 工具链。当前为 beta 版本。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Rust + Tauri v2 构建的 Windows 10/11 原生桌面应用，基于上游 macOS 
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 语音+屏幕驱动的桌面自动化代理（WGC 截屏、UIA、SendInput）
-- 四种执行模式与 Esc×2 kill-switch、风险操作 Allow/Deny 确认
-- BYOK 或本地 Ollama 100% 离线运行，密钥存 Windows Credential Manager
-- 实现 macOS 上游 v0.3.0 的功能对齐表
+- 免手 VAD 语音循环，支持说话中打断与边说边执行
+- 四档执行模式与鼠标/键盘即时物理接管、Esc×2 急停
+- 128 条 LIFO ActionJournal 支持零 LLM 撤销
+- 支持 Gemini/OpenAI/Anthropic/DeepSeek/OpenRouter/本地 Ollama
 
 ## 适用场景
 
-- 口述"打开 Chrome 搜索天气"等任务让代理代为操作
-- 在 Dry-run/Guide 模式下只看计划或高亮提示不实际执行
-- 用本地 Ollama 在离线环境运行桌面代理
+- 语音免手操控 Windows 完成多应用串联任务
+- 离线场景下用本地 Ollama 驱动桌面自动化
+- 需要随时物理接管与急停的自动化操作
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ Rust + Tauri v2 构建的 Windows 10/11 原生桌面应用，基于上游 macOS 
 
 ## 证据(README 行号)
 
-> L7: *Voice + screen AI desktop agent built with Rust, Tauri v2, and native Win32 APIs. Zero Electron bloat. Works with G
-> L37: > *"Open Chrome and search for weather in Mumbai"* — Freefall captures your Windows 11 screen in **\~16 ms**, plans
-> L125: |**4 Execution Modes**|Start in **`Dry-run`** (plan only) or **`Guide`** (draw highlights only), or step up to **`
+> L5: ### **Hands-free open-source alternative to OpenAI Skydive — native on Windows 10 & 11.**
+> L8: *Voice + screen AI desktop agent built with Rust, Tauri v2, and native Win32 APIs. Zero Electron bloat. Works with G
+> L52: - 🎙️ **Hands-Free Voice Control (`Wake` + Auto-STT)** — Native WebAudio Voice Activity Detection (VAD) mic loop wit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0a78863a16ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dbd39a97d4fc` · [字段定义](../../DATASET.md)*

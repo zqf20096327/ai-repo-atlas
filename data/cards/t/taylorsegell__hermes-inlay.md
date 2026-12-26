@@ -2,9 +2,9 @@
 
 ⭐ 57 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
 
-**Hermes Desktop 插件：在聊天回复中内嵌图表、表格与表单**
+**Hermes Desktop 插件：在聊天回复内绘制图表、表格与表单**
 
-面向 Hermes Desktop 的 generative-ui 插件：当 agent 回复用可视化更易读时，直接在聊天中渲染一块面板，含指标、可排序表格、折线/柱状图、可点击的按钮/选项/表单等 12 类 block（1-12 块，容器嵌套最多三层）。用户正常提问即可触发，无需点名插件；CLI/Telegram 等纯文本场景回退为文字。点击仅以用户名义发送一条聊天消息，面板本地构建，不做额外网络调用，支持 13 套主题与自定义强调色。依赖 Hermes 1.0.4+ 与 jsonschema 包。
+面向 Hermes Desktop 的插件，让 agent 在聊天中以画板形式呈现回复：支持指标、表格、折线/柱状图、文本、容器与三类可交互块（按钮、选项、表单），单板最多 12 个块并提供各块的数量限制。点击交互只以用户名义发送一条聊天消息，不运行工具或更改设置。提供 13 套主题与强调色配置，画板与答案以 JSON 存储在本地。安装依赖 Hermes 1.0.4+ 与 jsonschema 包；作者声明仅在 macOS Apple silicon 上手动验证，版本 0.1.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 聊天内渲染指标/表格/图表/表单等 12 类 block 面板
-- 点击交互仅发送一条聊天消息，不能执行工具或改设置
-- 13 套主题（明/暗）+ 自定义强调色，一次设置全局生效
-- 面板本地构建，仅与本地 Hermes 通信
+- 在聊天中渲染含图表、表格、指标的画板（1-12 个块）
+- 三类可交互块：按钮、多选、表单（点击仅发送一条聊天消息）
+- 13 套主题与强调色、间距、数字格式设置
+- 数据不外发，画板以 JSON 存于本地目录
 
 ## 适用场景
 
-- 把一周订单数据一句话生成仪表盘
-- 让 agent 用表格对比套餐选项而非长文
-- 在聊天里用按钮/表单收集用户选择
+- 让 agent 用仪表盘代替长文本汇报一周数据
+- 在聊天中用表格对比多个方案
+- 通过点击按钮或填写表单向 agent 回复
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L11: Hermes Inlay is a plugin for Hermes Desktop that lets the agent answer with a small board, drawn right in the chat,
-> L96: - The plugin sends nothing anywhere. The desktop half only talks to your local Hermes, and the build fails if the b
+> L15: You need Hermes 1.0.4 or later.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `45636282afe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4a7f7125444b` · [字段定义](../../DATASET.md)*

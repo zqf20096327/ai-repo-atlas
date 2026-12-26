@@ -2,9 +2,9 @@
 
 ⭐ 69 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jakemanger/whatmodel) · [官网](https://whatmodel.sh) · 个人维护
 
-**AI 模型排行榜：按硬件/预算筛选可运行的模型**
+**帮用户按硬件与预算筛选可运行 AI 模型的排行榜**
 
-一个公开的 AI 模型排行榜：将 578 个基准的 48,129 条已发布评测结果合成单一分数，对 991 个模型排序，同时列出 API 价格、本地运行所需内存与运行方式，覆盖 llm、图像、视频、tts、stt 等类别。用户可通过 curl 命令按本机 RAM/VRAM 或预算过滤（支持 macOS/Linux/Windows），也有网页交互版本；支持按评测子集（如 LMArena）切换计分口径，未共享分数尺度的模型标注为未校准。
+whatmodel.sh 是一个 AI 模型排行榜站点：汇总 48,190 条已发表基准结果，为 998 个模型计算单一分数，并附 API 价格、运行所需内存与获取入口。覆盖文本、图像、视频、语音合成、语音识别等类别。用户可通过 curl 命令传入本机内存/显存参数（macOS/Linux/Windows 提供对应命令），在终端或网站上按硬件与预算筛选模型，站点还提供分数-价格、分数-内存图表及可选基准集合切换。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 578 个基准、48,129 条评测合成单一排名分数
-- curl 命令按本机内存/GPU 显存过滤可运行模型
-- 每个模型附带 API 价格、所需内存与运行命令
-- 覆盖 llm/图像/视频/tts/stt 多类模型
+- 998 个模型按 578 个基准合并的单分数排名
+- curl 命令传入本机 RAM/VRAM 即可筛选可运行模型
+- 覆盖 llm/image/video/tts/stt/decision 六类模型
+- 提供分数-价格与分数-内存图表及多基准集合过滤
 
 ## 适用场景
 
-- 查看我的 Mac 或显卡内存能跑哪些本地模型
-- 按每百万 token 价格挑选性价比模型
-- 在终端里快速查询当前模型排名
+- 查我的 16GB Mac 能跑哪些模型
+- 按 API 价格与分数比较选模型
+- 找某模型本地运行所需内存与下载入口
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3:  The open AI model leaderboard. Every model is ranked by one score built from 48,129 published benchmark results, wi
-> L7: updated 2026-12-23 22:08 UTC · 991 models · scores combine 578 benchmarks · how it works · benchmark your machine · 
+> L3:  The open AI model leaderboard. Every model is ranked by one score built from 48,190 published benchmark results, wi
+> L7: updated 2026-12-24 22:13 UTC · 998 models · scores combine 578 benchmarks · how it works · benchmark your machine · 
+> L13: Filtering keeps overall scores. On the site, choose **within selected set** to use only that set’s evaluations. Mod
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `40d820881816` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d27155922b12` · [字段定义](../../DATASET.md)*

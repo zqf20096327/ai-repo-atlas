@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/raspoli/mlx-serve) · 个人维护
 
-**Apple Silicon 本地推理服务器：热切换 MLX 模型并提供 OpenAI 兼容 API**
+**Apple Silicon 本地推理服务器：按需热切换 MLX 模型**
 
-面向 Apple Silicon Mac（M1+，macOS 13+）的本地推理服务器：以 OpenAI 兼容 API 暴露 MLX 模型，覆盖文本、视觉、嵌入、TTS、STT 与 Laya 决策六类模型，同一时刻仅加载一个模型以适应统一内存；按模型名热切换、子进程隔离、空闲自动卸载（默认 10 分钟，可按请求 keep_alive 覆盖），提供模型管理 API、请求指标观测、YAML 配置与 CLI。设计上可置于 Docker-on-Mac 栈中 LiteLLM 之后，供已有 OpenAI SDK/LiteLLM 客户端直接调用。
+运行于 Apple Silicon Mac 的本地推理服务器，通过 OpenAI 兼容 API 提供六类 MLX 模型：文本、视觉、嵌入、TTS、STT 与决策（Laya）。按需加载且同一时刻只加载一个模型以适配统一内存，文本/视觉模型以子进程隔离运行，空闲超时自动卸载，支持 KV 缓存、模型管理 API（预载/卸载/删除/从 HuggingFace 拉取）、请求指标与可选 API key 鉴权，通过 models.yaml 增配模型。限制：仅支持 M1+ Mac 与 macOS 13+，不支持 Docker 部署（无 Metal 访问）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 六类 MLX 模型（text/vision/embeddings/TTS/STT/decision）经 OpenAI 兼容 API 提供
-- 按模型名热切换，同一时刻仅加载一个模型，子进程隔离与自动卸载
-- 模型管理 API：预载、强制卸载、删除、从 HuggingFace 拉取
-- 请求指标（TTFT/TPS/延迟）、内存监控与 dashboard 端点
+- 热切换六类 MLX 模型，同一时刻仅加载一个以适配统一内存
+- OpenAI 兼容 API，可对接 LiteLLM / OpenAI SDK / 直接 HTTP
+- 文本/视觉模型子进程隔离，空闲 10 分钟自动卸载释放内存
+- 提供 TTFT/TPS/延迟指标、内存监控与模型管理 API
 
 ## 适用场景
 
-- 在 Mac 上以 OpenAI SDK 直接调用本地 MLX 模型
-- 统一内存有限的设备上按需切换加载不同模态模型
-- 与 LiteLLM 组合，为 Docker 服务提供 Mac 宿主机上的本地推理后端
+- 在 Mac 本地通过 OpenAI 兼容 API 运行 MLX 文本与视觉模型
+- 本地托管嵌入、TTS、STT 服务供应用调用
+- 配合 LiteLLM 与 Docker 无状态服务组成 Mac 主机推理栈
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: Local inference server for Apple Silicon that hot-swaps MLX models on demand — text, vision, embeddings, TTS, STT, a
 > L59: - **OpenAI-compatible API** — drop-in with LiteLLM, any OpenAI SDK, or direct HTTP
-> L75: |`text`|`mlx_lm.server` subprocess|`/v1/chat/completions`|`["completion"]`|
+> L66: - **Observability** — request metrics (TTFT, TPS, latency), memory monitoring, lifecycle event log, dashboard endpo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-27 · 置信度 high · 依据 README sha `a7b4732a1f29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2aea800a541a` · [字段定义](../../DATASET.md)*

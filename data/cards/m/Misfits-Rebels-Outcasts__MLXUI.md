@@ -2,15 +2,15 @@
 
 ⭐ 25 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Misfits-Rebels-Outcasts/MLXUI) · [官网](https://connectcode.net/mlxui_local_llm_ai_browser.html) · 组织维护
 
-**在 Apple Silicon Mac 上可视化浏览、安装与运行 MLX 本地模型的桌面应用**
+**给 Mac 用户的 MLX 本地模型图形浏览器与工作流运行器**
 
-基于 SwiftUI 与 mlx-swift 的原生 macOS 应用，为 MLX 模型提供图形化界面：从 Hugging Face mlx-community 精选目录一键下载模型，并按模型类型提供专属运行界面（聊天、ASR 转写、TTS、OCR 等）。内置 mlx-workflow 文本化 AI 工作流，以编号列表描述 DAG 管道并由 Pipeline Runner 执行，全部在本地运行。无模型时聊天页提供下载指引；面向不想使用终端的 Mac 用户。
+基于 SwiftUI 与 mlx-swift 的原生 macOS 应用，面向不想使用终端/Python 的用户：从 Hugging Face mlx-community 目录浏览、一键下载并按模型类型（聊天、视觉、OCR、语音转文字、TTS、嵌入等）以专属界面运行本地模型。内置 mlx-workflow 管道运行器，可用编号列表把本地模型串成有向无环工作流；聊天可把已安装的专家模型作为工具调用。限制：仅限 Apple Silicon，需 macOS 15+，源码构建需 Swift 6.3+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 浏览/按硬件筛选/一键下载 mlx-community 模型目录，每类模型有专属 Run UI
-- mlx-workflow：编号列表形式描述本地模型 DAG 管道，可用 git diff
-- 聊天模型可调用已安装的专用模型作为工具（转写、OCR、生图、深度估计等）
-- 支持 Redact 隐私脱敏、Align 强制对齐出字幕（CSV/SRT/WebVTT）等模型行
+- 以 SwiftUI 图形界面浏览、一键下载并运行 MLX 社区模型
+- mlx-workflow：以编号列表描述的本地 AI 工作流（DAG），经 Pipeline Runner 运行
+- 聊天模型可调用已安装专家模型作工具（转录/OCR/TTS/翻译/深度等）
+- 支持 3D 网格重建、时序预测、强制对齐、脱敏等模型类型的专属 Run 界面
 
 ## 适用场景
 
-- 不打开终端即可在 Mac 上试用本地 MLX 模型
-- 把每周重复的本地任务（转写→摘要→保存）固化为一键工作流
-- 为音频生成字幕或对转录做词级对齐
-- 本地文本脱敏后再交给其他工具处理
+- 在 Mac 上免终端地浏览、安装并试用本地 MLX 模型
+- 把音频转写、摘要、导出等重复流程固化为本地工作流按钮
+- 为 OCR、TTS、翻译、脱敏等任务准备专属运行界面
 
 ## 场景标签
 
-`工作流自动化` `语音识别` `语音合成` `OCR` · 领域:效率与自动化
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L14: MLXUI is the **SwiftUI user interface layer for MLX models** — a native macOS app built on
-> L32: MLXUI replaces all of that with a single app. Browse by category (Chat & Text, Vision,
+> L17: from Hugging Face's `mlx-community`, downloads
 > L76: MLXUI runs these readable `.cat` workflows through its **Pipeline Runner**, so the models you
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `d0fe81334547` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3cab8d6f644f` · [字段定义](../../DATASET.md)*

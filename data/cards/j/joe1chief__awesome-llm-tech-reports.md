@@ -2,9 +2,9 @@
 
 ⭐ 36 · Python · 推送 2026-12-25 · [GitHub](https://github.com/joe1chief/awesome-llm-tech-reports) · [官网](https://joe1chief.github.io/awesome-llm-tech-reports/) · 个人维护
 
-**LLM 与多模态模型技术报告的自动更新档案库**
+**LLM 与多模态模型技术报告档案：时间线与词云导航**
 
-以清单+站点形式维护的语言与生成式多模态模型技术报告、系统卡与模型卡归档：截至编目时收录 427 条模型发布记录、111 份 PDF 存档，按发布时间线、出版方索引与年份折叠的模型索引组织，并从源文档生成技术词云。Fast Track 定时（每八小时）拉取出版方 feed 与 Hugging Face 组织数据重建目录；Deep Track 对全文报告做证据核查，未经复核的抽取不作为确认结论。运行方式为 make phase5-preview 离线预览。
+持续更新的技术报告档案库：收录语言与生成式多模态模型的公开技术报告、系统卡、模型卡与官方技术页面，截至收录时含 428 条模型发布、111 份存档 PDF。通过 Fast Track 定时（每 8 小时）抓取出版商 feed 与 Hugging Face 组织重建目录，Deep Track 对部分报告做证据核查；提供发布时间线、按文档频率统计的技术词云、按公司/年份浏览的 PDF 存档与按年份折叠的模型索引，并支持 `make phase5-preview` 离线预览。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 427 条模型发布记录与 111 份 PDF 存档，附发布时间线与公司快链
-- Fast Track 每 8 小时自动抓取出版方 feed 与 HF 组织并重建目录
-- 从 331 份文档源文本生成的技术词云
-- Deep Track 对全文报告进行证据核查，区分已确认与未复核抽取
+- 428 条模型发布条目，422 条附来源文档，111 份存档 PDF
+- Fast Track 每 8 小时重建目录与时间线，GitHub Actions 记录运行与来源覆盖
+- 2026 年 332 份文档生成的技术词云（按文档频率统计）
+- 支持 make phase5-preview 离线预览
 
 ## 适用场景
 
-- 查找某模型发布对应的官方技术报告或模型卡
-- 按时间线浏览 LLM 发布动态
-- 按公司/年份检索已存档的 PDF 报告
+- 按时间线追踪各家模型发布事件与文档来源
+- 按公司/年份浏览存档的技术报告 PDF
+- 了解模型卡与系统卡中高频出现的技术术语
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L16: Find public technical reports, system cards, model cards, and official technical pages for language and generative 
 > L20: **Fast Track** checks configured publisher feeds and Hugging Face organizations, then rebuilds the catalog, timelin
-> L30: **427 model releases** · **421 with a source document** · **6 awaiting documentation** · **111 archived PDFs**
+> L30: **428 model releases** · **422 with a source document** · **6 awaiting documentation** · **111 archived PDFs**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bde82c60a457` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3fc9d38ed5e9` · [字段定义](../../DATASET.md)*

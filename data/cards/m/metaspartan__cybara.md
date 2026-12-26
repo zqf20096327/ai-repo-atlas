@@ -1,16 +1,16 @@
 # metaspartan/cybara
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 个人维护
 
-**自托管的持久 AI agent 工作区：编码、研究、自动化一体化运行时**
+**自托管的 agent 运行时与工作台：统一管理编码/研究/自动化智能体**
 
-基于 Bun 网关的自托管 agent 工作区：通过单一网关运行持久化、可调用工具的 agent，会话、计划、产物与控制在 Web/Tauri、原生 macOS、CLI/TUI、移动端、ACP 与消息渠道间保持一致。支持托管、OAuth 与本地模型接入，提供使用量感知的账号池路由；内置 IDE/LSP/终端/浏览器预览/桌面控制与 iOS/Android 模拟器。可扩展插件、技能与 MCP 服务器，Lab 支持将真实运行转为可回放评测或训练数据。桌面端提供 macOS/Windows/Linux 安装包，另有 Docker 部署方式。
+基于 Bun 网关的自托管 agent 工作区，运行持久化、可使用工具的 agent，会话、活动、计划与工件在 Web/Tauri、macOS 原生、CLI/TUI、移动端与消息渠道间保持一致。支持托管/OAuth/本地模型接入、按用量感知的账号池路由、插件/skills/MCP 扩展，提供审批、沙箱、钱包与网关策略等运维控制，并可在 Lab 中将运行轨迹转为可回放的评测与训练数据。面向需要运维级控制的 agent 使用者与团队。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 单一 Bun 网关统一 Web/Tauri、macOS、CLI/TUI、移动端与消息渠道
-- 托管/OAuth/本地模型接入，使用量感知账号池与可配置路由
-- 插件、技能、MCP 服务器扩展与动态工具发现
-- Lab 将真实运行转为可回放评测、基准与训练数据导出
+- 单 Bun 网关统一多端（Web/Tauri、macOS 原生、CLI/TUI、移动端、消息渠道）会话
+- 7 类 agent 类型与子 agent 生成、工具配置、MCP host/client 支持
+- 文件/进程/浏览器/内存/LSP/媒体/编排等工具类别与 tool profile 权限边界
+- 可回放轨迹、基准评测与训练数据导出（Lab）；加密钱包支持 ETH/BTC/SOL
 
 ## 适用场景
 
-- 在桌面、终端和手机上持续运行编码与研究型 agent
-- 通过消息渠道（Telegram/Slack 等）远程操控 agent 执行任务
-- 将 agent 真实运行转为可回放的评测与训练数据
+- 自托管运行编码与研究 agent，统一管理会话与工具权限
+- 通过 Telegram/Discord 等消息渠道接入 agent
+- 将实际 agent 运行轨迹导出为评测基准或训练数据
 
 ## 场景标签
 
-`编码 Agent` `GUI 自动化` `浏览器自动化` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` `模型评测` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `747bb44fd13e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cb1b3b7249bd` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
 
-**让 Hermes Agent 通过 ACP 接入官方 Antigravity 服务器的模型提供插件**
+**让 Hermes Agent 通过官方 ACP 接入 Antigravity 模型的插件**
 
-将 Google 官方 Antigravity ACP 服务器作为 Hermes Agent 的模型提供者接入，通过标准 ACP v1 JSON-RPC over stdio 通信，无需修改 Hermes Core 或 TUI 抓取。默认 Parked-MCP 引擎在 Hermes 内执行工具调用，Replay 引擎可选；模型发现读取服务器通告的 ID。要求 Hermes >=0.21.6、Python 3 与 Git，通过 git clone 加安装脚本或 Hermes 插件目录安装。README 声明本版本无已发布的端到端认证或推理验证结果，且第三方使用个人 Antigravity OAuth 受 Google 条款限制。
+一个 Hermes Agent 模型提供者插件，通过标准 ACP v1 JSON-RPC over stdio 连接 Google 官方 Antigravity ACP 服务器，无需补丁 Hermes Core 或重写私有传输。默认 Parked-MCP 引擎将工具执行保留在 Hermes 侧，Replay 引擎可显式选择；提供会话延续、服务端播报的实时模型发现、跨平台安装器与 SHA-256 校验下载。要求 Hermes >=0.21.6、Python 3 与 Git；README 明确本项目与 Google 无隶属关系，且本版本无已发布的端到端认证/推理验证结果。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过标准 ACP v1 JSON-RPC over stdio 接入官方 Antigravity 服务器
-- Parked-MCP 默认引擎在 Hermes 内执行工具，Replay 引擎显式可选
-- 模型列表来自服务器实时通告，无内置猜测清单
-- 跨平台安装器对下载做发布者 SHA-256 校验，不支持自更新
+- 通过标准 ACP v1 JSON-RPC over stdio 接入官方 Antigravity ACP 服务器
+- 双引擎设计：Parked-MCP 默认，Replay 显式选择，支持别名解析
+- 服务端播报的实时模型发现与按会话的作用域延续
+- 插件设置含 20+ 可配置项及环境变量覆盖，含 effort 模型折叠
 
 ## 适用场景
 
-- 让 Hermes Agent 使用 Antigravity 服务器作为模型后端
-- 在会话中切换模型并按思考力度分组选择
-- 为多会话场景管理隔离的 ACP 会话
+- 在 Hermes Agent 的提供者选择器中切换使用 Antigravity 模型
+- 在会话与委托子会话中保持 ACP 会话连续性
+- 对插件行为做超时、重试、预热等运维参数调优
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L7: Use Google's **official Antigravity ACP server** as a model provider for
-> L12: The default **Parked-MCP** engine keeps tool execution in Hermes while
-> L14: selectable. This is an independent project, not affiliated with Google.
+> L8: Hermes Agent, through standard
+> L42: Requires Hermes `>=0.21.6`, Python 3, Git and a supported target.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3febdabbd2fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7423fbaddf7` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mubai0122/baicodex) · [官网](https://agent.ai.baiccb.cn) · 个人维护 · 中文 README
 
-**Android 端 Agent 应用：拆解任务自动调工具执行**
+**Android 全能 Agent：本机执行命令、操作屏幕、本地推理**
 
-面向 Android 用户的开源 Agent 应用，通过自然语言任务驱动设备自动拆步执行：屏幕操作（无障碍服务直连）、内置 proot + Ubuntu 24.04 沙箱运行命令与编译、文件读写、SSH/GitHub 工具、3D 建模与图表渲染等。支持 OpenAI 兼容接口的多模型配置与 llama.cpp 本地推理，凭据经 Android Keystore 包裹加密。提供普通身份/Shizuku/Root 三档运行模式，AGPL-3.0 协议，需从源码构建。
+面向 Android 用户的 Agent 应用：接收自然语言任务后调用工具执行，包括屏幕自动化（无障碍服务）、内置 proot Linux 沙箱内编译运行代码、3D 建模、SSH/GitHub 操作、米家智能家居与网易云音乐控制等。支持 OpenAI 兼容接口的多模型配置、llama.cpp 本地推理、MCP 桥接、多角色卡与长期记忆。普通/Shizuku/Root 三档运行权限；凭据 AES-256-GCM 加密存储。需自行从源码构建（JDK 17 + Android SDK 37），AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 内置 proot + Ubuntu 24.04 Linux 沙箱，支持 apt 装依赖与多语言编译
-- 无障碍服务直连实现屏幕点击、滑动、输入等操作，无需 Root
-- 原生 llama.cpp 本地推理，支持 gguf 导入与八核并发
-- MCP 双向桥接、米家互联、局域网多设备协作
+- 普通/Shizuku/Root 三档权限通道，免电脑执行 Agent 任务
+- 内置 proot Ubuntu 沙箱，支持 apt/gcc/node 编译运行 C/C++/Rust/Go
+- llama.cpp 本地推理，支持 gguf 导入与 GPU 加速
+- 标准 MCP 桥接，可连外部 MCP 服务也可被当 MCP 使用
 
 ## 适用场景
 
-- 在手机上让 AI 自动定位报错、写脚本并执行
-- 语音或文字控制米家智能家居设备
-- 无 Root 环境下自动操作手机屏幕完成多步任务
-- 本地导入 gguf 模型离线使用 AI 功能
+- 在手机上让 AI 自动完成写代码、编译构建、定位报错
+- 无障碍服务自动化操作其他 App 的屏幕界面
+- 局域网多台设备组队协作与互传文件
+- 语音控制米家智能家居与音乐播放
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` `推理引擎` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: **一个 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
-> L140: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
+> L15: **一个全能的 Android Agent 智能体。** 它不只是聊天：你说「帮我做个软件并构建」「这个报错帮我定位」「写个脚本跑一下」，它会自己看屏幕、拆步骤、调工具、写代码、建模、编译构建，做完再把结果交回来。
 > L75:  - 原生`llama.cpp`本地推理模型，无需联网即可使用AI
+> L140: - 多模型配置切换：提供商 + BaseURL + Key + 模型 + 能力标记，OpenAI接口均兼容。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4ba14deadce9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a3b57c20fc56` · [字段定义](../../DATASET.md)*

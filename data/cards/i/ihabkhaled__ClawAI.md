@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ihabkhaled/ClawAI) · [官网](https://claw-ai.co) · 个人维护
 
-**本地优先的多模型 AI 工作台：接入、路由与编排 LLM 服务**
+**本地优先的多模型 AI 工作区：路由、编排与团队管理**
 
-本地优先的 AI 编排平台，通过安装脚本部署 Docker 微服务栈（前端、Chat、Connector、Routing、Memory、Auth 等 20+ 服务），将提示路由到 OpenAI、Anthropic、Gemini、DeepSeek、Ollama、llama.cpp 等 22 个提供方，含模态感知的 AUTO 路由与熔断器。面向个人（按量计费）与团队（用户/角色/用量管理），支持本地硬件运行、文件解析与生成、网页研究、模型对比实验室与可观测性。SSO 与团队共享计费尚未实现。
+自托管的 AI 控制平面，以微服务架构（约 26 个服务）运行，支持多模态聊天、文件生成、网页研究、模型比较与公共文章发布。接入 22 个模型提供方（OpenAI、Anthropic、Gemini、DeepSeek、xAI、Ollama、llama.cpp 及 OpenAI 兼容预设），按模态与上下文自动路由，内置熔断器与价格同步。提供团队管理、按量计费、可观测性与 13 种界面语言。安装依赖 Docker 与 Node.js 22+，本地模型为可选启用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 22 个模型提供方接入，含模态与上下文感知的 AUTO 路由与共享熔断器
-- 通过 Ollama、llama.cpp 与本地图像模型在自有硬件上运行整栈
-- Orchestration labs：2–5 模型对比评分及 9 种编排实验室
-- 微服务架构：服务间 HTTP/RabbitMQ 通信，每服务独立数据库
+- 22 个模型提供方接入与 AUTO 智能路由及共享熔断器
+- 编排实验室：比较 2–5 个模型并含 9 种编排模式
+- 本地优先：Ollama、llama.cpp 与本地图像模型可在自有硬件运行
+- 多模态：语音、视频、转录、图像生成与 Typst 排版文件生成
 
 ## 适用场景
 
-- 自托管一个统一入口，在多个 LLM 提供方间自动路由请求
-- 在自有硬件上以 Ollama/llama.cpp 本地运行 AI 工作台
-- 团队场景下管理用户角色、额度与按用户的用量统计
+- 团队统一接入多家 LLM 并按用量计费管理
+- 在自有硬件上私有化部署本地模型工作区
+- 比较多个模型回答并由裁判排序
+- 把对话转化为带引用的公开研究文章
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` · 领域:Agent 开发
+`LLM 可观测性` `图像生成` `多模态` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L64: 10. **22 usable providers** — OpenAI, Anthropic, Gemini, DeepSeek, xAI, Ollama,
-> L156: - **RabbitMQ** (topic exchange `claw.events`) for everything asynchronous. Examples:
-> L185: claw/
+> L67:  context-aware AUTO routing, and a shared provider circuit breaker.
+> L126: stack — it stitches the split compose files and picks the right GPU overlay.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3b2de786eefc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `747132bae759` · [字段定义](../../DATASET.md)*

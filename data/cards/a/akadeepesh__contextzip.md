@@ -1,10 +1,10 @@
 # akadeepesh/contextzip
 
-⭐ 39 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护
+⭐ 39 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护 · 中文 README
 
-**打包代码库供免费网页 AI 聊天使用并回写改动**
+**打包代码库供免费网页版 AI 聊天使用并回写改动的 CLI**
 
-一个 CLI 工具（含 VS Code 扩展、MCP server、浏览器版），将代码库中相关文件打包为 ZIP 供用户粘贴到 ChatGPT、Claude、Gemini 等网页聊天，AI 返回 ZIP 后用 `cz apply` 做三方合并写回项目，保留用户自身修改并标记冲突。按 62 种语言/框架的规则排除依赖、构建产物与密钥文件（含 .env 值脱敏）。打包与应用阶段无网络请求，无需 API key 或付费计划。
+面向使用网页版 ChatGPT、Claude、Gemini 做编码的开发者：cz 按检测到的技术栈规则打包相关文件为 ZIP（排除依赖、构建产物、密钥并做脱敏），复制到剪贴板供粘贴；AI 返回 ZIP 后 cz apply 基于本地快照做三方合并写回项目，冲突和截断文件等待用户决定。提供 pip/npm/brew 安装、VS Code 扩展、MCP server 和浏览器版，打包与回写不发起网络请求。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 双向流程：cz 打包 ZIP 到剪贴板，cz apply 三方合并回写
-- 62 种语言/框架栈识别与 monorepo 规则，排除 .gitignore 及构建产物
-- 密钥排除与 .env 值 [REDACTED] 脱敏，回写时保留真实值
-- 提供 pip/npm/brew 安装、VS Code 扩展、MCP server 与浏览器打包
+- 识别 62 种语言/框架的排除规则，支持 monorepo 多套规则
+- cz apply 三方合并回写，含 New/Merged/Conflict 等状态判定
+- 密钥排除与 [REDACTED] 脱敏，回写时保留真实值
+- 打包与 apply 均在本地运行，无遥测、无网络请求
 
 ## 适用场景
 
-- 把代码库发给网页版 ChatGPT/Claude 做修改而不用手动复制文件
-- AI 回复的文件改动自动三方合并进项目并处理冲突
-- 分享代码给 AI 前自动剔除密钥与敏感文件
+- 在免费网页版 AI 聊天里针对整个代码库提问
+- 把 AI 给出的多文件改动一次性合并回项目
+- 分享代码给 AI 前自动排除并脱敏密钥文件
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `2c19aaaabef1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f0798e309951` · [字段定义](../../DATASET.md)*

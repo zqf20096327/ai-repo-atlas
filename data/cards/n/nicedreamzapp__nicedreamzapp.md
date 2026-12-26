@@ -2,15 +2,15 @@
 
 ⭐ 32 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**个人开发者主页：本地/端侧 AI 工具与 App 作品集**
+**个人本地 AI 项目集：Apple Silicon 上离线运行 AI 的开源工具与应用**
 
-Matt Macosko 的 GitHub 个人主页 README，汇总其开源项目与移动应用：以鸡舍看护为起点的本地视觉模型，扩展到 Claude Code 本地回退工具、浏览器 Agent、Apple Silicon 上的 MLX 模型运行时、RealTime AI Cam 等多款 iOS/Android 应用，并附下载量统计表。无统一产品本体与安装说明，各项目独立成仓库；作者声明开放求职（on-device/local AI 方向）。
+开发者 Matt Macosko 的个人主页 README，汇集其开源项目：本地运行 AI 编码工具（Claude Code Local、claude-failover、Moonstone 等）、Apple Silicon 模型运行时（nemotron-omni-mlx、lfm-tool-calls）、iPhone/Android 离线视觉应用 RealTime AI Cam（识别 601 类物体、OCR、LiDAR 测距、场景描述），以及游戏与教育类 App。附自动更新的下载统计，作者声明开放工作机会。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,25 @@ Matt Macosko 的 GitHub 个人主页 README，汇总其开源项目与移动应�
 
 ## 能力要点
 
-- Claude Code Local：达 Claude 用量上限后回退到本地模型继续编码
-- nemotron-omni-mlx：为 NVIDIA Nemotron Omni 编写的 Mac 运行时
-- RealTime AI Cam：离线识别 601 类物体、OCR、LiDAR 测距
-- 含 5 款上架 App 的下载量与评分数据表
+- Claude Code Local：达到云端限额后切换到本地模型继续编码，3,700+ stars
+- nemotron-omni-mlx：为 NVIDIA Nemotron Omni 编写的 Mac 运行时，23/23 parity 测试
+- RealTime AI Cam 离线识别 601 类物体并读文本、测深度
+- 5 款 App 上架 App Store 与 Google Play，累计 3,629 次下载
 
 ## 适用场景
 
-- 浏览该作者的本地 AI 编码与端侧视觉工具清单
-- 了解 Apple Silicon 上 MLX 模型移植项目
-- 联系作者洽谈 on-device/local AI 相关工作
+- 在本地 Mac 上运行 AI 编码助手而不依赖云端
+- iPhone 上离线使用摄像头实时识别与翻译
+- 在无网络环境下让机器人或 App 运行本地模型
 
 ## 场景标签
 
- · 领域:个人开发者作品集/本地 AI 工具
+`编码 Agent` `目标检测` `OCR` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: Matt Macosko. Something was eating my chickens. That is the whole origin story. Local AI on Apple Silicon. Humboldt 
-> L19:  02. The toolbox. Click anything, it&#x27;s all open source
-> L23: 🧠 **Claude Code Local** · ⭐ ** 3,700+ stars, 661 forks **. Hit your Claude limit? Type exit and keep coding on a mo
+> L21: **Run AI on your own machine**
+> L36: **Models on Apple Silicon**
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dda429f38d00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6210c4514940` · [字段定义](../../DATASET.md)*

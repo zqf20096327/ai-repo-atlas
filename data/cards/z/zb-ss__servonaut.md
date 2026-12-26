@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zb-ss/servonaut) · [官网](https://servonaut.dev) · 个人维护
 
-**给运维/开发者的服务器管理 TUI，内置 AI 助手与 MCP 服务器**
+**运维人员的统一服务器管理 TUI，内置 AI 助手与 MCP 服务器**
 
-一个终端 UI 和 CLI，用于在统一列表中管理 AWS EC2、OVHcloud、Hetzner Cloud 及任意自定义 SSH 主机，支持 SSH 连接、双窗格文件传输、命令执行、日志跟踪与实时资源监控。通过内置 AI 助手和本地 MCP 服务器把同一套工具暴露给 AI agent，提供 standard/readonly/dangerous 三级 guard 控制与 JSONL 审计日志。MIT 协议开源，无需账号即可使用；可选 Servonaut Cloud 账号增加同步、托管 AI 与监控功能，部分功能按 Solo/Teams 计划提供。
+面向 AWS EC2、Hetzner、OVHcloud 与任意 SSH 主机的终端 UI 与 CLI：单一列表汇总服务器，支持 SSH 连接、双栏文件传输、控制台命令、日志跟踪、资源监控、SSH 密钥库与 IP 封禁等运维操作。AI 部分：内置聊天面板用于查询与日志分析，可配置 OpenAI/Anthropic/Gemini/Ollama 作为后端；并提供本地 MCP 服务器，将同一套工具暴露给编码代理，配三档 guard 级别与 jsonl 审计日志。通过 pipx/安装脚本分发，另有桌面预览版。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置本地 MCP 服务器，支持 Claude、Cursor 等编码 agent 一键接入（stdio 与 Streamable HTTP）
-- guard 三级权限控制（standard/readonly/dangerous）与全部调用审计日志
-- 自选模型后端：OpenAI、Anthropic、Gemini 或本地 Ollama，本地无需 API key
-- 支持本地语音输入与语音回复（可选 extras）
+- 单列表管理 AWS/Hetzner/OVH/自定义服务器，支持每供应商多账户
+- 内置 MCP 服务器，标准/只读/dangerous 三档 guard 级别与审计日志
+- AI 后端可选 OpenAI、Anthropic、Gemini 或本地 Ollama
+- 双栏文件传输、SSH 跳板、密钥库与 Bitwarden/密钥管理
 
 ## 适用场景
 
-- 在一个终端里统一查看和连接多家云厂商的服务器
-- 让 AI agent 在权限控制下执行服务器诊断与运维操作
-- 审计 agent 对服务器做过的每一次调用
-- 在 CI 机器上用无 TUI 的 CLI 与 MCP 服务器管理服务器
+- 在一个终端里集中管理多云与自有服务器
+- 让 Claude Code/Cursor 等代理通过 MCP 执行服务器运维
+- 查看日志并让 AI 分析报错
+- 为团队共享服务器记忆与代理权限规则
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: A terminal UI and CLI for AWS, Hetzner, OVHcloud and any SSH host. List every server in one place; connect, move fil
-> L154: - **Servonaut AI** *(Solo+)*: a hosted assistant for your fleet with no local API key. Commands need your confirma
-> L185: Servonaut includes a local MCP server for inventory, diagnostics and server
+> L155: - **Servonaut AI** *(Solo+)*: a hosted assistant for your fleet with no local API key. Commands need your confirma
+> L186: Servonaut includes a local MCP server for inventory, diagnostics and server
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `afbd79cec8e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9507d55fa048` · [字段定义](../../DATASET.md)*

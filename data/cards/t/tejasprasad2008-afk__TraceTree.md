@@ -2,9 +2,9 @@
 
 ⭐ 46 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
-**在 Docker 沙箱中审计不可信 MCP 服务器/PyPI/npm 包的运行时行为分析工具**
+**在 Docker 沙箱中审计不可信包/MCP 服务器的运行时行为检测工具**
 
-TraceTree（命令 cascade-analyze）在隔离的 Docker 容器中运行待审计目标，通过 strace 或实验性 eBPF 环形缓冲区追踪系统调用，构建进程/文件/网络图（NetworkX + YARA + 时序规则），输出 CLEAN/NEEDS_REVIEW/MALICIOUS 三态判定与 JSON/SARIF 行为回执。面向在信任前审计供应链攻击的开发者与安全团队。README 明确声明判定规则与 Random Forest 评分为实验性，良性脚本误报率约 35%，strace 可被目标检测到，eBPF 仅在 Linux aarch64 验证。许可证为 BSL 1.1，2029 年 9 月 16 日自动转为 Apache 2.0。
+TraceTree（命令名 cascade-analyze）将 PyPI/npm 包、MCP 服务器或二进制放入隔离的 Docker 容器执行，通过 strace 或实验性 eBPF 环形缓冲区追踪 syscall，用 NetworkX 构建进程/文件/网络图并结合 YARA 与时序规则，输出 CLEAN/NEEDS_REVIEW/MALICIOUS 三态判定及 JSON/SARIF 行为回执。面向需要在安装或执行前审计供应链风险的开发者。作者自述判定规则与 Random Forest 评分为实验性，良性脚本约 35% 被判 NEEDS_REVIEW。许可为 BSL 1.1，非生产用途免费，2029 年 9 月转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TraceTree（命令 cascade-analyze）在隔离的 Docker 容器中运行待审�
 
 ## 能力要点
 
-- 沙箱内 syscall 追踪（strace / 实验 eBPF）并构建进程、文件、网络图
-- 检测安装/运行期的凭证读取、持久化写入与 C2 外连
+- Docker 沙箱 + strace/eBPF 追踪 syscall 并构建进程/文件/网络图
+- 捕获安装期凭据读取、持久化写入与 C2 外联行为
 - MCP 服务器审计：stdio/HTTP-SSE 连接并用合成与对抗输入探测工具
-- 输出 JSON/SARIF 行为回执，不泄露原始 syscall 日志
+- 导出不泄露原始日志的 JSON/SARIF 行为回执
 
 ## 适用场景
 
-- 安装新 PyPI/npm 包前检测凭证窃取与 C2 行为
+- 安装陌生 PyPI/npm 包前先在沙箱里跑一遍看行为
 - 接入第三方 MCP 服务器前审计其工具行为
-- 对可疑二进制做沙箱内运行时取证并导出回执
+- 给仓库配置安装钩子做持续行为监控
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `f6f9a99825d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1edc4250cfe0` · [字段定义](../../DATASET.md)*

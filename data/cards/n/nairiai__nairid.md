@@ -2,9 +2,9 @@
 
 ⭐ 26 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 个人维护
 
-**把 AI 编码代理接入 Slack/Discord 的守护进程**
+**连接 AI 编码助手与 Slack/Discord 的守护进程**
 
-nairid 是 nairi.ai 平台的守护进程，运行 AI 编码代理（默认 Claude Code，另支持 Codex 与 OpenCode）并将其桥接到 Slack、Discord 等协作平台：从平台接收任务，代理在本地仓库中自主建分支、改代码、通过 GitHub CLI 创建 PR。提供会话超时、日志轮转与清理、优雅停机等守护进程机制，并区分 acceptEdits 与 bypassPermissions 两种权限模式。需 Nairi API key、Git 与 GitHub CLI；提供 Homebrew 安装与 Go 源码构建，覆盖 macOS/Linux/Windows 的 Intel 与 ARM 原生二进制。
+nairid 是 Nairi 平台的守护进程，运行 AI 编码代理并将其接入 Slack、Discord 等团队协作平台。支持三种编码助手：Claude Code（默认）、Codex、OpenCode，可自主创建分支、修改代码并提交 PR。运行依赖 Git、GitHub CLI 与 Nairi 平台 API key，提供会话超时控制、日志管理、优雅关停（SIGTERM 排空）等运维配置。README 警告 bypass 权限模式下协作者可在宿主机执行任意命令，建议容器或隔离环境运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ nairid 是 nairi.ai 平台的守护进程，运行 AI 编码代理（默认 Clau
 
 ## 能力要点
 
-- 支持 Claude Code（默认）、Codex、OpenCode 三种编码代理
-- 桥接 Slack 与 Discord 接收任务并自动创建 PR
-- 提供会话超时、日志管理、SIGTERM 排水等守护进程机制
-- 区分 acceptEdits 与 bypassPermissions 权限模式
+- 支持 Claude Code、Codex、OpenCode 三种编码代理，可通过 --agent 切换
+- 在 Slack/Discord 中触发代理，自主创建分支、修改代码并生成 PR
+- 提供单次会话超时、日志保留 7 天、SIGTERM 优雅关停等守护进程配置
+- 提供 macOS/Linux/Windows 的 Intel 与 ARM 原生二进制
 
 ## 适用场景
 
-- 在 Slack/Discord 里给编码代理派发代码修改任务
-- 团队用专属 bot 账号让代理批量处理 PR
-- 在隔离服务器或容器中运行代理处理长任务
+- 在 Slack 里让 AI 编码代理处理仓库任务并提交 PR
+- 团队为 AI 代理配置独立 GitHub 账号做自动化协作
+- 在容器或隔离服务器上以 bypass 模式运行编码代理
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ nairid 是 nairi.ai 平台的守护进程，运行 AI 编码代理（默认 Clau
 
 > L3: The Nairi daemon - runs your AI coding agents and connects them to the Nairi platform. nairid bridges AI assistants 
 > L5: ### Supported AI Assistants
-> L104: By default, nairid uses Claude Code as the AI assistant with `acceptEdits` permission mode.
+> L9: - **OpenCode**: Open-source AI coding agent with multi-provider model support
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5ae3685801bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3469702243c7` · [字段定义](../../DATASET.md)*

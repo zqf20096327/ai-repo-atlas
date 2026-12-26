@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/atrislabs/atris) · [官网](https://atris.ai) · 组织维护
 
-**为编码 agent 提供跨会话项目记忆与工作区管理的 CLI**
+**为编码 agent 团队提供跨会话共享记忆、任务与工作区的 CLI**
 
-atris 将任意代码仓库转化为 agent 可操作的工作区：以仓库内纯文本文件（MAP.md、wiki/、logs/）实现跨会话共享记忆，多个 agent 与人读取同一份文件并经 git 审查。提供 plan→do→review 循环、任务跟踪与验证机制，agent 完成的任务必须通过命令检查并由另一引擎复核。以 npm 全局 CLI 安装，需 Node.js 18+，`atris task` 需 Node.js 22+；云端工作区、自着陆合并等功能需额外设置或显式开启。
+atris 是一个 npm 全局安装的 CLI，在仓库中生成 atris/ 文件夹（MAP.md 导航、任务清单、每日日志、wiki），供 Claude Code、Codex、Cursor 等编码 agent 在每次会话前读取，实现跨会话、跨 agent 的项目记忆共享。提供任务认领/验收流程（task accept）、autopilot 连续执行、member run 多 helper 协作、aeo scan 检查答案引擎可读性、静态站点发布与 Element 业务流程。部分功能（ax 聊天、云运行、集成）需 atris 登录，风险性工作等待人工确认。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ atris 将任意代码仓库转化为 agent 可操作的工作区：以仓库内�
 
 ## 能力要点
 
-- 仓库内纯文本共享记忆：MAP.md 索引、wiki 页面、每日日志
-- plan→do→review 循环，任务须附带可执行验证命令
-- 第二引擎复核机制：审查引擎从不与执行引擎相同
-- 连续失败三次的任务自动停止并等待人工介入
+- 以仓库内纯文件（MAP.md/wiki/logs/task）作为编码 agent 的持久共享记忆
+- 任务带验证命令与验收流程，git 中可审查
+- autopilot 与 member run 支持多 agent/多 helper 分工
+- aeo scan 评估 ChatGPT/Claude/Perplexity 对站点的可读性并生成 llms.txt 草稿
 
 ## 适用场景
 
-- 让多个编码 agent 在同一仓库共享上下文协作
-- 追踪 AI 在项目里实际改动了什么并要求证明
-- 让 agent 自主领取带测试的修复任务并持续工作
+- 让多个编码 agent 会话之间接续同一份项目记忆与任务清单
+- 用带验证命令的任务驱动 agent 完成并证明工作
+- 检查自家网站在答案引擎中的可读性
 
 ## 场景标签
 
-`Agent 记忆` `编码 Agent` `多智能体` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Under the hood it is an operating system for AI work. It turns any repo into a workspace an agent can actually opera
-> L19: Atris gives Claude Code, Codex, Cursor and any other agent a memory that lasts across sessions. The memory is plain
-> L60: - A strict `plan -> do -> review` loop
+> L3: **atris**: you say what you want in plain words. atris builds it, checks it and shows you proof.
+> L5: It adds an `atris/` folder to your repo that every coding agent reads before it works: a map of the code, a task lis
+> L117: Atris gives Claude Code, Codex, Cursor and any other agent a memory that lasts across sessions. The memory is plai
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `5a266e1563bc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `76b6bd49d276` · [字段定义](../../DATASET.md)*

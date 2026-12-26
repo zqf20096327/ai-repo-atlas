@@ -1,10 +1,10 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
+⭐ 30 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护 · 中文 README
 
-**用 LLM 作评审，按自定义标准给任意列表打分排序**
+**用 LLM 作评委按自定义标准对任意列表进行量化排序的 CLI 工具**
 
-以 LLM 为评审的通用排序引擎：用户给出评判标准与任意长度的条目列表，工具将任务拆为大量两两对决的小 prompt，自适应选取相近强度条目对比，按 Bradley-Terry 统计合并胜负得到带 95% 置信区间的排名，并测量校正位置偏差。支持任意 OpenAI 兼容端点、多评审面板按权重分派、判定 JSONL 保存与复用、endpoint 首次使用前自动探测。Rust 编写，提供预编译二进制与 cargo 源码安装，core crate 无 IO 可作 Rust 库使用；另有托管版 nanojudge.ai。
+以 CLI 与 Rust 库形式提供的通用排序引擎：用户给出评判标准与条目列表，工具将任务拆解为大量两两比较的小请求交由 LLM 评委完成，用自适应配对决定下一步比较对象，并以 Bradley-Terry 统计合并胜负结果，输出带 95% 置信区间的得分排名。支持位置偏差测量与自动校正、多评委面板按权重分配、logprobs 置信读取、判定结果 JSONL 保存与复用、top-heavy 集中策略与早停。面向需要在主观标准下批量排序条目的开发者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- Bradley-Terry 统计合并两两对决结果，输出带置信区间的得分排名
-- 自适应选择对决组合，自动测量并校正 LLM 位置偏差
-- 多评审面板按权重分派判定，首次使用前自动探测端点
-- 支持判定 JSONL 保存/加载与机器可读 JSON 输出
+- 两两比较 + Bradley-Terry 统计生成带 95% CI 的量化排名
+- 自适应配对与 top-heavy 集中策略，支持 stop_confidence 早停
+- 位置偏差测量与自动校正，支持 2-9 个条目的 lineup 评判
+- 判定结果可保存为 JSONL 并复用/重算（score 命令无需调用端点）
 
 ## 适用场景
 
-- 按自定义标准（如哪个更健康）对任意长度的条目列表排名
-- 作为嵌入/关键词检索之后的第二阶段重排
-- agent 系统中让小模型在大量候选间做主观排序选择
+- 按主观标准（如更健康/更值得重看）给任意列表排序
+- 作为搜索引擎第二阶段对初筛候选做重排
+- 在 agent 系统中替代大上下文窗口的选项挑选
+- 用 benchmark 命令测量端点吞吐、延迟与可靠性
 
 ## 场景标签
 
- · 领域:LLM 基础设施/排序与评测
+ · 领域:LLM 应用/排序与评测
 
 ## 证据(README 行号)
 
 > L3: NanoJudge quantifies the relative strengths of arbitrary items under a criterion you define, using LLMs as judges. P
-> L5: Instead of overwhelming an LLM with one massive prompt, NanoJudge breaks the task down into a large number of small 
 > L7: Works with any OpenAI-compatible API endpoint.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `45dcfddac9f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e97d1fa2ce96` · [字段定义](../../DATASET.md)*

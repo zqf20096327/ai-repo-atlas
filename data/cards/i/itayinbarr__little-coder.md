@@ -2,9 +2,9 @@
 
 ⭐ 2,782 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
 
-**面向小型本地模型的终端编程代理（基于 pi 构建）**
+**面向小参数本地模型的终端编码 agent（基于 pi）**
 
-little-coder 是构建在 pi 之上的命令行编程代理，针对小型本地模型调优：默认配置为本地 llama.cpp 服务器承载 Qwen3.6-35B-A3B，也支持 Ollama、LM Studio 及 Anthropic/OpenAI 云端模型。本体为 pi + 约 30 个扩展 + 30 个技能 markdown 文件 + Python 基准测试 harness，通过启动器以 --no-extensions 方式加载固定扩展集，保持约 7k token 的冷启动上下文。提供计划模式、深度研究、只读子代理 fan-out、后台任务、按阶段选模型等交互功能。需 Node.js 22.19+。
+基于 pi 构建的终端编码 agent，针对小型本地模型调优：pi 提供 agent 循环、多 provider API、TUI 与会话树，little-coder 在其上叠加约 30 个扩展、30 个技能文件与 Python 基准 harness，冷启动上下文约 7k token。提供 Plan Mode（sub-coder 调研+澄清提问+计划落盘）、Deep Research、子会话派发、后台任务、分阶段模型切换与缓存命中率状态栏。默认对接本地 llama.cpp 上的 Qwen4-35B-A3B，也支持 Ollama、LM Studio 与 Anthropic/OpenAI 云模型。需 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -20,24 +20,27 @@ little-coder 是构建在 pi 之上的命令行编程代理，针对小型本地
 
 ## 能力要点
 
-- 针对小模型调优，默认本地 llama.cpp + Qwen，也支持 Ollama/LM Studio/云端模型
-- 固定扩展集加载，冷启动上下文约 7k token
-- 计划模式（/implement 分离研究与实施上下文）、深度研究、只读子代理 dispatch
-- 后台长任务与基于事件唤醒、按阶段选择计划/执行模型
+- 默认模型为本地 llama.cpp 上的 Qwen4-35B-A3B，启动时自动探测服务端上下文窗口
+- Plan Mode 与 /implement 分离调研与执行，计划以独立会话实施
+- 子会话 sub-coder 默认只读派发，支持后台任务与按阶段切换模型
+- 状态栏显示缓存命中率、上下文用量与自动压缩状态
 
 ## 适用场景
 
-- 在笔记本上用小型本地模型做代码编辑与生成
-- 让代理先制定计划再实施大型改动
-- 对课题做外部在线研究并产出带引用的报告
+- 在笔记本上用本地小模型对项目代码进行读写编辑
+- 让 agent 先生成计划再切模型实施，节省上下文
+- 用后台任务跑训练/构建并在事件触发时唤醒模型
+- 对比不同 provider（本地/云端）模型的编码表现
 
 ## 场景标签
 
-`编码 Agent` `科研工具` · 领域:编码与开发
+`编码 Agent` `模型评测` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **A coding agent tuned for small local models, built on top of pi.**
+> L13: little-coder is **pi + 30-odd extensions + 30 skill markdown files + a Python benchmark harness**. It doesn't fork 
+> L53: This is the canonical setup little-coder is tuned for: a local llama.cpp server hosting Qwen4-35B-A3B (Qwen3.6-35B-
 
 ## 星数曲线
 
@@ -53,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `de650884c4af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e67f7a0547b9` · [字段定义](../../DATASET.md)*

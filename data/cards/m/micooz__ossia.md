@@ -2,15 +2,15 @@
 
 ⭐ 57 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/micooz/ossia) · [官网](https://ossia.apporz.com) · 个人维护 · 中文 README
 
-**通过 AI agent 创建和编辑乐谱的开源乐谱编辑器**
+**面向音乐工作者的 AI 乐谱编辑器：经 MCP 由 agent 创建编配乐谱**
 
-面向 macOS 与 Windows 的开源乐谱编辑器（GPL-3.0-or-later），支持独奏/合奏谱与简谱编写、乐谱与音频导入、PDF/PNG/SVG/MusicXML/MIDI/WAV 导出、播放练习（循环、节拍器、变速）、批注与局域网分享。核心机制是通过 MCP 与本机 AI agent 集成：可自动检测并连接多款 agent，也可按指南手动配置；乐谱识别（OMR）与音频转录依赖可选的本地或在线模型服务，转录结果需人工校对。
+开源（GPL-3.0+）乐谱编辑器，提供 macOS（Apple Silicon/Intel）与 Windows x64 安装包。核心机制是通过 MCP 与本地 agent 连接，用户在对话中以 $ossia / /ossia 指令驱动乐谱创建、编配、转谱与导出；软件本体支持五线谱/简谱编辑、MusicXML/MIDI/PDF/图片导入、PDF/PNG/SVG/MusicXML/MIDI/WAV 导出、循环播放练习与批注。音频转谱与图像 OMR 依赖可选的本地或在线模型服务，多数图像/音频模型不支持 Intel Mac。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 通过 MCP 一键检测并连接本机 agent，支持手动配置其他 agent
-- 导入 MusicXML/MIDI/PDF/乐谱图像，可选本地或在线 OMR 识别
-- 实验性音频转录：多乐器/钢琴音频转 MIDI 并生成可读乐谱
-- 支持循环播放、节拍器、变速练习与乐谱版本历史
+- 通过 MCP 一键检测并连接 10 种 agent，其他 agent 可按配置手动接入
+- 支持从音频转录生成草稿乐谱，及 PDF/图片的 OMR 识别导入
+- 导出 MusicXML、MIDI、PDF、PNG、SVG、WAV
+- 乐谱库、导入原件与版本历史本地存储于 ~/.ossia
 
 ## 适用场景
 
-- 让 agent 帮我创建、编配乐谱或转成吉他谱/简谱
-- 把乐谱图片或 PDF 导入并让 agent 校对修正
-- 把录音转成草稿乐谱再调整速度与排版
-- 在乐谱上循环选段、开节拍器做练习
+- 让 agent 帮我创建或编配乐谱并导出 MusicXML
+- 把录音转成草稿乐谱再逐段核对修改
+- 导入 PDF/图片乐谱并让 agent 检查纠错
+- 循环选段、调节速度配合节拍器练习演奏
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L11: Ossia is open-source AI music notation software. Create, arrange, and practice music with the AI agent you already 
-> L116: ### 2. Connect an agent
+> L25: - Turn any recording into a draft score with an audio transcription model enabled.
 > L136: Other agents can also connect manually using the MCP configuration and Skill provided in the connection guide, acc
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3751a1d59f5c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b55c4ea328cd` · [字段定义](../../DATASET.md)*

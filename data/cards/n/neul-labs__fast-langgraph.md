@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/neul-labs/fast-langgraph) · [官网](https://fast-langgraph.neullabs.com) · 组织维护
 
-**为 LangGraph 提供 Rust 加速组件的 Python 库**
+**给 LangGraph 用户的 Rust 加速组件库**
 
-用 Rust 重新实现 LangGraph 的热点路径，提供三类加速：Rust 后端的 SQLite checkpoint 持久化、高频 state 合并更新，以及 LLM 响应缓存装饰器与 executor 复用。支持两种接入方式：通过环境变量或 patch_langgraph() 自动透明加速（无需改代码），或直接导入组件手动替换（需少量改动）。另提供 GraphProfiler 性能分析工具与示例目录。以 pip/uv 安装的 Python 包分发，MIT 许可，要求 Python 3.10+，CI 针对锁定的 LangGraph 1.1.10 与最新 1.3.x 跑测试。
+为 LangGraph 提供的 Rust 加速组件集：将检查点持久化、状态合并、执行器复用与 LLM 响应缓存四类热路径移入 Rust 实现，保持 API 兼容。支持通过环境变量或 patch 函数对现有 LangGraph 应用透明加速，也提供 RustSQLiteCheckpointer、@cached 装饰器、langgraph_state_update 等显式组件，并附带性能分析器 GraphProfiler。安装走 pip/uv，MIT 许可，由 Neul Labs 维护。性能数据部分标注正在重新测量（#13）。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
+- 通过环境变量或 patch_langgraph() 对现有应用透明加速，无需改代码
 - RustSQLiteCheckpointer 作为 LangGraph SQLite checkpointer 的 drop-in 替换
-- @cached 装饰器缓存 LLM 响应（README 给出模拟调用 90% 命中率下 ~10x 数据）
-- 环境变量 FAST_LANGGRAPH_AUTO_PATCH=1 启用自动透明加速，无需改代码
-- GraphProfiler 以最小开销定位图执行瓶颈
+- @cached 装饰器缓存 LLM 响应（README 标注约 10x，模拟调用、90% 命中率）
+- GraphProfiler 对图执行进行性能分析
 
 ## 适用场景
 
-- 现有 LangGraph 应用不改代码启用透明加速
-- agent 状态持久化需要 Rust 后端的 SQLite checkpoint
-- 重复 prompt 场景缓存 LLM 响应以减少 API 调用
-- 高频状态更新场景做性能剖析与优化
+- 生产环境 LangGraph 应用检查点持久化成为瓶颈时替换 checkpointer
+- 重复提示词场景下缓存 LLM 响应以减少 API 调用
+- 高频状态更新的 agent 图执行性能优化
+- 定位 LangGraph 图执行中的性能瓶颈
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+ · 领域:LLM 基础设施/agent 框架加速
 
 ## 证据(README 行号)
 
 > L7: **Rust accelerators for LangGraph — Rust-backed checkpointing, state updates and caching.** Drop-in components that 
 > L20: Fast-LangGraph solves these by reimplementing critical paths in Rust while maintaining full API compatibility.
-> L163: - Python 3.10+
+> L172: - Python 3.10+
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2adede1d00f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9fceac59e451` · [字段定义](../../DATASET.md)*

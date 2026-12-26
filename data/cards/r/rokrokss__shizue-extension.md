@@ -2,9 +2,9 @@
 
 ⭐ 27 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rokrokss/shizue-extension) · [官网](https://shizue.net) · 个人维护
 
-**浏览器侧栏 AI 助手：页面摘要、双语翻译、YouTube 双语字幕**
+**Chrome 侧边栏 AI 助手扩展：聊天、摘要与双语翻译**
 
-开源的 Chrome 侧栏扩展，将 LLM 集成进日常浏览流程：提供 AI 聊天侧栏、网页双语对照翻译、选中文本工具栏、YouTube/Twitch/Netflix 等平台的双语字幕、浏览器自动化控制、页面摘要与 OCR 等。接入方式为 BYOK：可登录 ChatGPT 使用订阅额度、填入各家 API key、使用 OpenRouter，或连接本地模型。无自建服务器，密钥与聊天记录仅存浏览器本地；从 Chrome Web Store 安装，源码以 MIT 许可开放。
+以 Chrome 侧边栏形式将 LLM 集成到浏览流程的开源扩展（MIT）。功能包括：AI 聊天侧栏（可附加页面/标签页/PDF/Office/EPUB 文件并显示答案出处）、网页双语对照翻译、划词工具栏（翻译/改写/语法修正/起草回复）、YouTube/Twitch/Netflix 等平台的字幕翻译、浏览器自动操作（每步确认、不触碰密码字段）、页面摘要、图片 OCR 与漫画气泡翻译、备忘录。支持登录 ChatGPT 套餐使用或自带 API key，数据仅存于浏览器本地，无自有服务器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Sign in with ChatGPT 可直接使用订阅额度，无需 API key
-- 支持 OpenAI/Gemini/Claude/DeepSeek/OpenRouter 及 Ollama、LM Studio、llama.cpp 本地模型
-- YouTube、Twitch、Netflix 等平台的双语字幕，Twitch 默认走 Chrome 内置翻译不上传
-- 浏览器控制可逐步点击、填写表单，敏感操作前弹出确认
+- 支持登录 ChatGPT 套餐使用，无需 API key；也支持自带 OpenAI/Gemini/Anthropic/OpenRouter key
+- 本地模型路径：可接 Ollama、LM Studio、llama.cpp，无需 API key
+- YouTube/Twitch/Netflix 等平台双语字幕，Twitch 默认走 Chrome 本地翻译不上传内容
+- 浏览器自动操作带逐步确认与危险动作拦截，CAPTCHA 留给用户
 
 ## 适用场景
 
-- 阅读外文网页时对照双语翻译辅助理解
-- 看 YouTube/Netflix 视频时显示原语与译语双行字幕
-- 在侧栏直接向 LLM 提问、总结当前页面
-- 选中文本即时翻译、改写语气或润色语法
+- 阅读外文网页时获得双语对照翻译
+- 在侧边栏对当前页面提问、总结与检索历史浏览
+- 观看带字幕视频时显示母语双语字幕
+- 让 AI 代理代为填写表单等页面操作
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` `AI 写作` · 领域:效率与自动化
+`AI 助手` `浏览器自动化` `OCR` `文档解析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L16: Shizue is a Chrome extension designed for integrating Large Language Models (LLMs) into the daily Browse workflow. 
-> L18: Shizue provides a free, open-source alternative to commercial services (e.g., Sider) that **restricts access to new
+> L96: ### 🤖 Multiple AI Model Support:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d9aa55ebdc59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `94e2816b2cc8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sattyamjjain/agent-airlock) · [官网](https://airlock.sattyamjjain.in) · 个人维护
 
-**AI agent 工具调用的进程内校验与安全门控库**
+**AI Agent 工具调用的进程内校验与安全防护层**
 
-以一个装饰器在工具执行前拦截 AI agent 的调用：Pydantic V2 严格模式校验参数、剥离签名外的幽灵参数、返回带 fix_hints 的结构化错误供模型重试。内置授权（RBAC/限额/Cedar/Rego/CEL）、文件路径与网络出口检查、E2B/Docker/Modal 沙箱执行、PII 与密钥脱敏、审计日志及 MCP 按 CVE 的守卫。以 pip 包分发，Python 3.11+，Apache 2.0，另有覆盖 19 个框架的 23 个适配器模块。
+以 Python 装饰器形式在工具调用执行前插入校验层：Pydantic V2 严格模式参数校验、幽灵参数剥离、携带 fix_hints 的结构化错误以便模型重试；另有 RBAC、速率限制、路径与网络出口检查、PII 脱敏、JSONL 审计日志、审批台账与幂等执行守卫等分层机制。进程内运行，非代理/网关；为 19 个框架提供 23 个适配模块。要求 Python 3.11+，Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 装饰器集成：Pydantic 严格校验 + 幽灵参数剥离 + fix_hints 自愈重试
-- 授权层支持 RBAC、速率限制、按模型档位的成本预算及 Cedar/Rego/CEL 策略
-- 沙箱执行支持 E2B（sandbox=True）与 Docker、Modal、本地后端
-- 23 个框架适配器，含 LangChain/LangGraph/OpenAI Agents/Anthropic Messages API
+- 一个装饰器即可接入，严格模式校验并剥离签名外参数
+- 拦截返回结构化错误与 fix_hints，供模型自愈重试
+- 23 个适配模块覆盖 LangChain、OpenAI Agents SDK 等 19 个框架
+- 内置针对 MCP stdio 注入、DNS rebinding、SSRF 等 CVE 的守卫
 
 ## 适用场景
 
-- 给 LLM 可调用的 Python 工具函数加参数契约与安全门
-- MCP server 在执行工具前拦截注入类 CVE 攻击载荷
-- 对不可逆操作要求人工审批并防止重复执行
-- 对工具输出做 PII/密钥脱敏并留审计日志
+- 给 LLM Agent 的工具函数加参数与权限校验
+- 为 MCP 服务器增加工具调用前安全检查
+- 对敏感工具接入人工审批与幂等执行控制
+- 脱敏模型可见的工具输出中的 PII 与密钥
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `dfdcddad04ba` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a7c177ebe193` · [字段定义](../../DATASET.md)*

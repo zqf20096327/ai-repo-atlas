@@ -2,9 +2,9 @@
 
 ⭐ 33 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/27painter/dsh-sw-cad) · 个人维护 · 中文 README
 
-**让 AI agent 驱动 AutoCAD/SolidWorks 出图并做交付校验的 MCP 插件**
+**让 AI agent 驱动 AutoCAD/SolidWorks 并可验证交付结果的插件**
 
-面向 dsh、Codex 与 Antigravity 的插件包，通过两个 MCP server（AutoCAD 260 工具、SolidWorks 72 工具）和两个 skill，使 agent 能在 ISO 图纸上绘图、建模零件并导出 STEP。核心机制是 `deliver` 命令：离线读取磁盘上的 DXF/DWG/PDF/STEP 与审查报告，输出可核查的 pass/fail 判定；另有半交付模式将公差、材料、表面处理对照标准表校验。上游 MCP server 以 PyPI 包和固定 commit 克隆方式获取，本仓库不自带上游代码。仅支持 Windows 与 COM。
+面向 dsh/Codex/Antigravity 三种 agent 宿主的插件：内含两个 MCP server（AutoCAD 260 个工具、SolidWorks 72 个工具，均经搜索入口调用）与两个技能，agent 可据此在 ISO 图纸上绘图、建模零件并导出 STEP。核心命令 dsh-sw-cad deliver 在离线状态下读回 DXF/DWG/PDF/STEP 交付物并给出通过/失败判定；半交付模式将配合公差、材料牌号、表面处理等值对照标准表校验。仅支持 Windows 10/11，经 COM 连接 CAD，安装时按固定版本拉取上游 PyPI 包。
 
 ## 筛选速览
 
@@ -12,24 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 两个 MCP server + 两个 skill + `deliver` 交付校验命令的组合
-- deliver 离线读取文件核验，不启动 CAD，凭证据而非报告 status 出判定
-- 提供 Codex、Antigravity、dsh 插件、npm 全局、源码五种安装路线
-- 自建 autocad-mcp-pro skill：图层纪律、ISO 7200 标题栏、真实尺寸实体
+- 两个 MCP server：AutoCAD 260 工具、SolidWorks 72 工具，stdio 协议可被任意 MCP 客户端调用
+- deliver 命令离线读回交付文件并输出可核查的判定结果
+- 半交付模式按标准值表（公差/材料/热处理/Ra 系列）拒绝越界数值
+- 五种安装途径：Codex 插件、Antigravity 插件、dsh 插件、npm 全局、源码 checkout
 
 ## 适用场景
 
-- 让 AI agent 在 AutoCAD 中按描述绘图并导出 PDF
-- 让 agent 在 SolidWorks 中建模法兰并导出 STEP
-- 交付前离线核查图纸/模型文件是否符合标准表数值
+- 用自然语言描述零件，让 agent 在 AutoCAD 出图并导出 PDF
+- 让 agent 在 SolidWorks 建模法兰并导出 STEP
+- 对 agent 生成的 CAD 交付物做标准表校验与通过/失败判定
+- 只有单套 CAD 或无 CAD 的机器上按需启用对应功能
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L13: A dsh / Codex / Antigravity plugin that lets an agent drive **AutoCAD and SolidWorks** for real: draw on an ISO she
-> L152: dsh, Codex, and Antigravity are not required. Both are ordinary stdio MCP servers, so any client that takes an
-> L35: |`deliver` checker & value table|Offline verification for DXF/DWG/PDF/STEP/review reports and the half-delivery val
+> L28: |`autocad` MCP server|260 tools (255 enabled in `full`) behind a search entry, COM or headless ezdxf|upstream U-C4N
+> L128: **Prerequisites:** Windows 10/11 with AutoCAD and/or SolidWorks, Python ≥ 3.11, and dsh, Codex, or Antigravity.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `49405f2e2a49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `559fa4c82f1c` · [字段定义](../../DATASET.md)*

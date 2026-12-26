@@ -2,9 +2,9 @@
 
 ⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Celaris-dev1/Argo) · [官网](https://argoai.top) · 组织维护 · 中文 README
 
-**开源自托管 AI 数字同事平台：每个 bot 拥有独立电脑执行真实任务**
+**自托管/托管的持久 AI 队友平台：浏览器、终端与桌面即机器人电脑**
 
-Argo 提供持久化的 AI bot，每个 bot 配备独立电脑（浏览器、终端、文件与图形桌面）、记忆、例程与历史，可在网页与应用中执行操作，配合按应用的 Allow/Ask/Block 审批和操作回执。提供免费托管版（含每日 token 额度）与 Docker Compose 一键自托管路径，另有 Electron 桌面与 Expo 移动客户端可连接自有服务器。项目处于 beta，Apache-2.0 许可。
+开源的持久化 AI 队友平台：每个机器人拥有独立的电脑环境（浏览器、终端、文件与图形桌面）、记忆、例程与历史，可执行网页与应用内的实际操作，配合按应用的 Allow/Ask/Block 审批与操作回执。提供三种使用方式：argoai.top 托管版（含每日 token 额度与模型）、Docker 一键自托管完整栈、桌面/移动应用连接自有服务器。以 Apache-2.0 许可发布，目前处于 beta。面向需要机器人长期驻留执行任务的终端用户与自托管者。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Argo 提供持久化的 AI bot，每个 bot 配备独立电脑（浏览器、终
 
 ## 能力要点
 
-- 每个 bot 拥有独立电脑：浏览器、终端、文件与图形桌面访问
+- 持久化机器人：独立电脑环境、记忆、例程与历史
 - 按应用 Allow/Ask/Block 审批与操作回执机制
-- Docker Compose 一键自托管（约 3.7 GB Lite 版支持 8 GB Linux）
-- 支持 Docker/E2B/Daytona/CreateOS/Railway 等多种电脑提供方
+- Docker 一键自托管（含 Lite 8 GB 安装）与托管版两种获取方式
+- 语音模式、机器人互相委派子任务、远程 MCP/OpenAPI 工具源
 
 ## 适用场景
 
-- 让 bot 在托管电脑上自动化执行网页与应用任务
-- 自托管完整 AI 助手栈并接入自己的模型
-- 团队共享电脑与隔离私人电脑协作
-- VPS 上长期运行 bot 并通过桌面/移动端连接
+- 让机器人代替我在网页和应用里执行日常任务并留下操作记录
+- 在自己服务器上自托管一套带模型的 AI 队友服务
+- 团队共享电脑环境协作，或隔离的私有电脑跑任务
 
 ## 场景标签
 
@@ -40,7 +39,6 @@ Argo 提供持久化的 AI bot，每个 bot 配备独立电脑（浏览器、终
 
 > L15: Argo bots are persistent teammates, not one-off chats. Each bot has its own computer
 > L54: Argo is an open-source, self-hostable alternative to Grok Bot and the Grok Bot clones.
-> L18: receipts showing every action it took. Use the hosted version, self-host the full stack,
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `ce2dbe4ee892` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ead8493247db` · [字段定义](../../DATASET.md)*

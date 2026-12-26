@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
 
-**把编码 Agent 当代码声明并并行运行的任务编排工具**
+**为开发者以代码方式声明并并行运行多个编码代理**
 
-Wisp Agents 是一个编码 Agent 编排与管理工具：将 Claude Code、Codex、Cursor CLI、opencode 等已有 Agent 以 .wisp/ 文件形式声明在仓库中，通过 wisp plan/apply 部署；每个任务在独立 git worktree 中运行，支持本机、其他计算机或云端并行执行；提供 wisp blame 追踪每行代码由哪个任务写出、wisp workflows why 调试运行记录。以 Rust 单二进制为核心，提供桌面应用、手机应用、TUI 和 CLI 四种入口，需用户自备已登录的编码 Agent。当前处于 alpha 阶段。
+Wisp Agents 将开发者已有的编码代理（Claude Code、Codex、Cursor CLI、opencode、Copilot CLI 等）统一编排：代理、技能、MCP 服务器与工作流以文件形式声明在仓库的 .wisp/ 目录，任务各自运行在独立 git worktree 中，并通过 wisp blame/resume 将每行代码归属到写入它的任务。提供桌面应用、手机应用、TUI 与 CLI 四种入口，支持团队 hub、SSO/SCIM 与自托管 Grid。当前为 alpha 阶段；要求至少安装并登录一个编码代理。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Wisp Agents 是一个编码 Agent 编排与管理工具：将 Claude Code、Code
 
 ## 能力要点
 
-- 将 Agent 团队、MCP 服务器、工作流以 .wisp/ 文件声明在仓库并通过 PR 审查
-- 每任务独立 git worktree，多 Agent 并行运行，wisp blame 溯源每行代码归属
-- 桌面/手机/TUI/CLI 四种入口，另提供 Chrome 扩展从网页发起任务
-- wisp Cloud 与团队 hub：SSO/SAML/SCIM 登录与审计日志
+- 代理与工作流以 .wisp/ 文件声明，plan/apply 类基础设施式管理
+- 每任务独立 git worktree，wisp blame 追溯每行代码由哪个任务写入
+- 桌面/手机/TUI/CLI 四种入口，并可经 MCP 由自有代理驱动
+- Rust 单二进制运行服务器、CLI、TUI 与内置插件
 
 ## 适用场景
 
-- 在同一仓库并行运行多个编码 Agent 处理不同任务
-- 声明式管理团队共享的 Agent、触发器与工作流
-- 溯源某行代码由哪个 Agent 任务写出以及当时的指令
+- 在仓库中并行运行多个编码代理处理任务
+- 追溯代码库中某行由哪个代理任务写入及其指令
+- 为团队搭建共享代理与触发器的 hub，接入 SSO/SCIM
 
 ## 场景标签
 
-`多智能体` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: Declare them. Run them anywhere, many at once. Track every line they write, right next to your code. From the deskto
 > L20: Wisp Agents (trywisp.dev) runs the coding agents you already use, **Claude Code, Codex, Cursor CLI, opencode, GitHu
 > L24: - **Declare.** Your agents, crew, machines, skills, MCP servers, rules and workflows as files in your repo's `.wisp
-> L41: You need at least one coding agent installed and signed in (`claude`, `codex`, `cursor-agent`, `opencode`, `copilot
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `28277db305cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `49375e46715a` · [字段定义](../../DATASET.md)*

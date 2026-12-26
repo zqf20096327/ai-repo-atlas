@@ -2,9 +2,9 @@
 
 ⭐ 44 · TeX · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
-**用神经网络求解2D闭合多边形中曲线的研究项目**
+**用神经网络求 2D 闭合多边形中曲线的科研项目**
 
-研究型项目，针对2D闭合多边形的中曲线（midcurve）计算问题，提供三条并行技术路线：图像（UNet/pix2pix等编码-解码网络）、图（set/graph transformer、Voronoi等）与文本/LLM（few-shot、QLoRA微调Qwen/Nemotron、CodeT5、Ludwig）。README 公开披露历史指标存在训练/测试泄漏，旧数据需以新划分重测；图路线已作为 MS/PhD 研究课题开放。运行依赖 conda 环境，需逐条轨道执行 run.py。
+MidcurveNN 是一个研究项目，用三条并行技术路线（图像编码-解码、图/几何深度学习、文本/LLM）求解 2D 闭合多边形的中曲线变换。README 详述各 track 状态与已知限制：旧版结果存在训练/测试泄漏，已发表损失表被声明无效；各 track 独立 run.py，数据与结果记录在共享数据目录和 RESULTS 文件。面向几何/深度学习研究者与 MS/PhD 学生，安装走 git clone 加 conda 环境创建。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 图像、图、文本/LLM 三条独立技术路线，各有 run.py 与结果文件
-- 文本路线支持 few-shot 提示、QLoRA 微调、CodeT5、Ludwig 等多种方法
-- 公开说明旧指标存在数据泄漏，新划分采用 leave-one-shape-out
-- 图路线作为 MS/PhD 研究课题开放招募学生与共同指导者
+- 三条并行技术路线：图像（7 种方法）、几何图（含 EquiCollapse）、文本/LLM
+- README 明示旧版精度数字存在训练/测试泄漏并更正已发表损失表
+- 各 track 独立 run.py 与结果文件，共享 .dat/.mid 数据集
+- 作为 MS/PhD 研究课题提供提案，欢迎学生与合作者
 
 ## 适用场景
 
-- 复现或扩展多边形中曲线的神经网络学习方法
-- 比较图像、图、文本三种几何表示方式在同一几何问题上的表现
-- 作为几何深度学习方向的研究生课题基础
+- 研究 2D 闭合形状的中曲线/中轴线学习化提取
+- 复现或扩展图像、图、LLM 三类中曲线方法
+- 以此为基础开展几何深度学习方向的学位课题
 
 ## 场景标签
 
- · 领域:科研/计算几何与深度学习
+ · 领域:计算几何/深度学习科研
 
 ## 证据(README 行号)
 
-> L7: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using 
-> L17: > **Status (November 2026): work has resumed as three independent tracks, each with its own `run.py`.**
-> L21: > | Image | `src/image_based/` | New code, dataset and tests done; experiments partial | RESULTS_image.md |
+> L12: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using
+> L26: > **Status (December 2026): three independent tracks, each with its own `run.py`; geometry comes first.**
+> L30: > | Geometry | `src/geometry_based/` | Set transformer: one criterion narrowly missed. EquiCollapse: first results,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `d469add7bfe5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `32253452948d` · [字段定义](../../DATASET.md)*

@@ -1,16 +1,16 @@
 # liusida/ica-lens-paper
 
-⭐ 62 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liusida/ica-lens-paper) · [官网](https://liusida.github.io/ica-lens-paper/) · 组织维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liusida/ica-lens-paper) · [官网](https://liusida.github.io/ica-lens-paper/) · 个人维护 · 中文 README
 
-**基于 ICA 的 LLM 激活可解释性分析工具库**
+**面向研究者的 ICA 语言模型激活可解释性分析工具**
 
-用独立成分分析（ICA）解释语言模型激活值的 Python 库，附带 CLI。支持分析单句与对话（自动应用 chat template），在 Jupyter/Colab 中显示 token 级交互式结果，可导出为独立 HTML；提供 steering 功能（加性偏移与 clamp 干预）与 PyTorch FastICA 实现（不依赖 SciPy/scikit-learn），支持分块拟合以控制内存。可自行拟合 Lens 并将组件画像发布到 Hugging Face。相关论文以 arXiv 预印本形式给出引用信息。
+用独立成分分析（ICA）在语言模型残差流中寻找可解释方向：可查看哪些 token 激活某方向、沿该方向引导生成，也可在自己的数据上拟合 lens，而无需训练稀疏自编码器。以 PyPI 包发布，提供 Python API 与 fit/profile/publish CLI，支持拟合结果发布至 Hugging Face，并在 Neuronpedia 提供浏览器端浏览与在线推理。适配文本与对话模型，输出 HTML 交互视图。论文被 ICLR 2027 接收，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 用 ICA 拟合 LLM 激活，比 SAE 字典计算开销更低的自我声明
-- token 级交互式分析视图，可保存为独立 HTML
-- steering：加性偏移与 clamp 坐标干预，作用于生成或全 prompt
-- 自带 PyTorch FastICA 实现，分块拟合约束内存；支持发布到 Hugging Face
+- FastICA（PyTorch 实现）拟合残差流激活，无需 SciPy/scikit-learn
+- 支持 steer/clamp 引导干预与对话模板分析
+- fit/profile/publish CLI，lens 可发布至 Hugging Face
+- Neuronpedia 提供 6 个模型的浏览器端浏览与部分在线推理
 
 ## 适用场景
 
-- 查看语言模型在具体输入上的 token 级激活成分
-- 对指令模型做激活方向层面的 steering 实验
-- 拟合自己的 Lens 并发布为 Hugging Face 模型仓库供他人复用
+- 分析指定 token（如 bank）在不同语境下激活的可解释方向
+- 对比基线与引导后的模型生成结果
+- 在自己选的模型与数据集上拟合并共享 lens
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: ICA Lens interprets language-model activations with Independent Component
-> L105: ICA Lens includes a PyTorch FastICA implementation and does not depend on
+> L21: **ICA Lens** uses independent component analysis (ICA) to find interpretable
+> L75: pip install icalens
+> L143: ICA Lens runs FastICA in PyTorch. It can capture one layer at a time and fit
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `3e565ef77bca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f5aa4e3ba4ce` · [字段定义](../../DATASET.md)*

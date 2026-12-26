@@ -2,9 +2,9 @@
 
 ⭐ 76 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/akatz-ai/h3-relay) · 个人维护
 
-**ComfyUI 的 MiniMax H3 视频分镜生成工作流节点包**
+**ComfyUI 节点包：MiniMax H3 可控、可续跑的镜头级视频生成工作流**
 
-以 ComfyUI 自定义节点包形式提供 MiniMax H3 分镜生成能力，将源素材准备、窗口规划、历史管理、掩码转换、组装与人工审核拆为独立节点；生成（480p H3 原生）与增强（H3 Ultimate/LTX 2×）和插帧相互分离，用户可在为后期付费前审核每个分镜。提供 Run staged · bounded RAM 分阶段执行，各阶段以磁盘清单保存、按依赖顺序排队，内存需求以单个分镜为界。要求 ComfyUI 0.37.0+，验证环境为 Linux + RTX 4090（24GB）；FastH3/H3 Ultimate 路径为实验性，Windows GPU 推理未经验证。
+面向 ComfyUI 的自定义节点包，将 MiniMax H3 镜头生成拆分为源素材准备、窗口规划、历史管理、掩码转换、组装与审阅等独立节点，模型加载、采样、VAE 编解码与视频保存仍由 ComfyUI 原生节点完成。生成与后期（H3 Ultimate/LTX 2× 增强、RIFE 插帧）分离，用户可先审阅 480p 原始镜头再执行付费的增强步骤。采用分阶段有界内存执行、磁盘内容寻址缓存与完整性校验清单；Ultimate 增强需外部 Comfyui-MMH3-UltimateUpscale 节点包，FastH3 路径为实验性且仅在 Linux/RTX 4090 上验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 生成与增强/插帧分离，支持分镜审核后再做后期
-- staged 模式内存以单分镜为界，失败阶段停止后续排队
-- 磁盘内容寻址缓存，重跑相同输入直接返回已接受产物
-- Character Swap / Person Removal 等基于 LoRA 与 SAM 跟踪的预设工作流
+- 分阶段执行（Run staged · bounded RAM）：按镜头排队任务，内存占用有界且失败即停止序列
+- 生成与增强分离：原始 480p H3 镜头可审阅、重掷后再加载 LTX/插帧
+- 磁盘内容寻址缓存与完整性校验，未变更输入直接返回已接受产物
+- 提供 Character Swap 与 Person Removal 专用工作流（含 LoRA 与 SAM 跟踪）
 
 ## 适用场景
 
-- 用 ComfyUI 生成多分镜连续 H3 视频
-- 先生成 480p 草稿分镜，审核后再做 2× 增强与插帧
-- 长序列生成时控制内存占用分段执行
+- 在 ComfyUI 中生成多镜头长序列视频并逐镜头审阅
+- 对已生成镜头做 2× 超分增强与 RIFE 插帧精修
+- 角色替换或移除画面人物的镜头级视频编辑
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: H3 Relay provides steerable, resumable MiniMax H3 shot generation for ComfyUI.
-> L23: These graphs require ComfyUI 0.37.0 or later. The qualified target is commit
+> L11: mask conversion, assembly and durable review as separate nodes. ComfyUI's
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `fc546568fa79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `02d511647ede` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/lifeidle/qwen4-35b-a3b-benchmarks) · [官网](https://models.specul.com/benchmark/matrix4d.html) · 个人维护 · 中文 README
 
-**面向本地部署者的 Qwen4-35B-A3B 量化×硬件×引擎基准矩阵**
+**Qwen4-35B-A3B 量化×硬件×引擎的一手实测数据集**
 
-围绕 Qwen4-35B-A3B 汇集的量化性能基准数据集：收录 150 条运行记录（含社区与官方/机构来源），每条标注硬件/显存、量化格式、推理引擎三层维度，报告单流解码速度与质量条件；按 ≤12GB 到服务器多 GPU 的显存档位组织速查表，区分单流与聚合口径、标注衍生权重等特殊条件。提供 data.json 方法说明、离线矩阵图与在线 4D 选择器，图表支持中英双语与明暗主题。
+收录 164 条（134 条社区/作者一手、30 条官方/机构）针对 Qwen4-35B-A3B 的推理基准数据，每条按硬件/显存档位、量化方案、推理引擎三层标签组织，覆盖 llama.cpp、Strata、Basalt、vLLM、SGLang 等 9 类引擎与 15 个量化家族。提供量化后估分图、显存档位查找表、单流解码速度矩阵，图表支持明暗主题与中英双语，附 data.json 方法说明与在线 4D 选择器。数据以表格与图表形式发布，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 150 条带三层标签（硬件/显存 × 量化 × 引擎）的运行记录
-- 按 8GB 到多 GPU 的显存档位给出首选路线速查表
-- 在线 4D 选择器与离线矩阵图，中英双语、明暗主题
-- 区分单流/聚合口径并标注衍生权重、短提示峰值等条件
+- 164 条带三层标签（硬件×量化×引擎）的实测数据
+- 按 8GB–服务器/多 GPU 显存档位组织的速查表
+- 单流解码与聚合吞吐分开标注，不混计
+- 在线 4D 选择器与 data.json 方法说明
 
 ## 适用场景
 
-- 按我的显存档位查找合适的量化等级与引擎组合
-- 对比 llama.cpp/Strata/vLLM 等引擎在不同 GPU 上的解码速度
-- 评估低比特量化后的模型尺寸、得分与保真度
-- 为我手头的 GPU 选取本地部署配置参考
+- 选显卡前查我的显存档位该跑哪个量化方案
+- 对比 llama.cpp、Strata、vLLM 在同一张卡上的解码速度
+- 查某条社区实测的完整配置与测试条件
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `模型量化` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Qwen4-35B-A3B Benchmark Matrix: Quantization × Hardware × Engine
-> L21: > 150 runs (120 community/author first-hand, 30 official/institutional); each carries three tags L1 hardware/VRAM x
+> L21: > 164 runs (134 community/author first-hand, 30 official/institutional); each carries three tags L1 hardware/VRAM x
 > L23: **Keywords:** Qwen4-35B-A3B benchmark, quantization matrix, speed and quality comparison, GGUF, Unsloth, llama.cpp,
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e00c741c42c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `11cab5f3f22f` · [字段定义](../../DATASET.md)*

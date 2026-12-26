@@ -2,9 +2,9 @@
 
 ⭐ 48,598 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LibreChat-AI/LibreChat) · [官网](https://librechat.ai/) · 组织维护 · 中文 README
 
-**自托管多模型 AI 聊天平台：统一接入多家模型与 Agent 工具**
+**自托管 AI 聊天平台：统一接入多家模型与本地模型**
 
-LibreChat 是开源、自托管的 AI 聊天平台，在单一界面统一接入 Anthropic、OpenAI、Google、AWS Bedrock、DeepSeek 及任意 OpenAI 兼容端点和本地模型（Ollama 等）。功能覆盖无代码 Agent 构建器与市场、Subagents、MCP 工具、Skills、代码解释器（沙箱执行多种语言）、网页搜索、图像/语音生成、多模态文件对话、多用户认证（OAuth2/LDAP）、管理面板、OpenTelemetry 可观测性及 Docker 部署方案，面向需要控制 AI 基础设施的个人与团队。
+LibreChat 是自托管的开源 AI 聊天平台，在单一界面统一接入多家 AI 服务商及本地模型。功能覆盖多用户认证（OAuth2/LDAP/邮箱）、Agent 构建（无代码构建器、市场、子代理、SKILL.md 技能）、MCP 工具、Code Interpreter 沙箱执行、网络搜索、图像与语音生成、对话导入导出、管理面板等。部署支持 Docker、Railway、Sealos 等，配置经 librechat.yaml 管理，UI 支持 30+ 种语言。
 
 ## 筛选速览
 
@@ -26,27 +26,26 @@ LibreChat 是开源、自托管的 AI 聊天平台，在单一界面统一接入
 
 ## 能力要点
 
-- 统一接入多家云端与本地模型，支持任意 OpenAI 兼容 API 端点
-- 无代码 Agent 构建器、Agent 市场、Subagents 与 MCP 工具支持
-- 沙箱化代码解释器支持 Python/Node.js/Go/C++/Java 等语言
-- 多用户安全认证（OAuth2/LDAP）与浏览器管理面板，可 Docker 一键部署
+- 统一接入多家服务商与 OpenAI 兼容自定义端点及本地运行时（Ollama、koboldcpp 等）
+- Agent 体系：无代码构建器、市场、子代理、Skills、MCP 工具
+- Code Interpreter 沙箱执行支持 Python/Node.js/Go 等 9 种语言
+- 多用户安全认证（OAuth2、LDAP、Email）与管理面板
 
 ## 适用场景
 
-- 自托管一个统一入口来使用多家 AI 模型而不依赖单一厂商
-- 为团队部署带多用户与权限管理的内部 AI 对话平台
-- 构建并分享带工具与文件检索能力的定制 Agent
-- 通过 Ollama 等本地模型实现完全本地的 AI 对话环境
+- 自托管统一管理个人或团队的多模型对话
+- 为企业内部搭建带权限与审计的多用户 AI 网关
+- 用无代码方式构建并共享专用 Agent
+- 配合本地模型实现私有化 AI 部署
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `多智能体` `多模态` · 领域:Agent 开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L171: LibreChat is a self-hosted AI chat platform that unifies all major AI providers in a single, privacy-focused inter
-> L173: Beyond chat, LibreChat provides AI Agents, Model Context Protocol (MCP) support, Artifacts, Code Interpreter, cust
-> L62:  - Anthropic (Claude), AWS Bedrock, OpenAI, Azure OpenAI, Google, Vertex AI, OpenAI Responses API (incl. Azure)
+> L170: LibreChat is a self-hosted AI chat platform that unifies all major AI providers in a single, privacy-focused inter
+> L172: Beyond chat, LibreChat provides AI Agents, Model Context Protocol (MCP) support, Artifacts, Code Interpreter, cust
 
 ## 星数曲线
 
@@ -62,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `012f68c8ac70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca2dab33c63b` · [字段定义](../../DATASET.md)*

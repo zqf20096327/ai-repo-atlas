@@ -2,44 +2,44 @@
 
 ⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/WanGP-Kaggle) · 个人维护
 
-**在 Kaggle 免费 T4 上运行 WanGP 视频生成模型的 notebook**
+**在 Kaggle 免费 T4 上运行 WanGP 生成视频/图片/语音/音乐的笔记本**
 
-面向希望在 Kaggle 免费 T4 GPU 上运行 WanGP 的用户的原始 notebook：上传后启用 T4 x2 与 Internet，依次运行安装单元并重启内核，最后启动 WanGP 并通过 Gradio URL 访问界面。包含依赖安装、symlink 到 /kaggle/tmp 的约 73GB 存储方案、mmgp 内存管理配置（--profile 4）、SageAttention 与 4-step Lightning LoRAs 预配置。作者注明这是原始版本，更简短的设置在 Wangp-new-kaggle；当前上游兼容性需重新检查。
+一个 Kaggle 笔记本：在免费的 T4 GPU 上安装并运行 WanGP（一个用开源模型生成视频、图片、语音与音乐的网页界面），针对 T4 内存做了配置，运行后提供带密码的访问链接。支持通过 START_MODEL 选择适合 T4 的模型（如 Kandinsky 6 Lite、Z-Image Turbo），通过 JOBS 列表后台批量执行任务。限制包括：仅适配 T4 的模型子集、Kaggle 每周 30 GPU 小时、模型磁盘每会话清空需重新下载。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 针对 Kaggle T4 x2 配置的完整 notebook（依赖安装、内核重启、启动流程）
-- ckpts 目录 symlink 到 /kaggle/tmp，利用约 73GB 临时存储
-- 预配置 mmgp（--profile 4）、SageAttention 与 4-step Lightning LoRAs
-- 支持 Text2Video / Image2Video 等多种任务类型与模型切换
+- 适配 T4 的模型选择：k6_lite_distill、ti2v_2_2_fastwan、z_image 等 5 个 START_MODEL
+- JOBS 列表后台批量生成，支持 Save & Run All 关闭浏览器运行
+- 密码保护的网页界面，结果保存于 /kaggle/working/outputs
+- 常见问题排查：attention 模式覆盖、内存不足处理、HF_TOKEN 许可接受流程
 
 ## 适用场景
 
-- 在 Kaggle 免费 GPU 上生成文生视频/图生视频
-- 无需本地 GPU 试用 WanGP 的多种视频模型
-- 参考 T4 上的存储与显存优化配置
+- 没有本地 GPU 时在 Kaggle 免费额度上生成视频和图片
+- 用 JOBS 后台批量跑一批提示词任务
+- 体验 WanGP 的 39 个菜单模型中的 T4 兼容子集
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L1: # WanGP on Kaggle — original notebook
-> L3: This is my first notebook for running upstream WanGP on a Kaggle T4. It keeps the earlier package and symlink troubl
-> L24: 2. Enable GPU: **Settings → Accelerator → GPU T4 x2**
+> L5: This notebook runs WanGP on Kaggle's free T4 GPU. WanGP is a web page for making videos, pictures, speech and music 
+> L29: **WanGP 24.01 has 39 entries in its menu, with 197 models behind them:** 91 for video, 48 for pictures, 26 for musi
+> L58: Put jobs into `JOBS` in the first cell, and the notebook makes them one after the other, shows the results and stop
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f64402839f67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f730c0042a4e` · [字段定义](../../DATASET.md)*

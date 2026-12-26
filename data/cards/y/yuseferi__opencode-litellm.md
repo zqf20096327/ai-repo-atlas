@@ -2,9 +2,9 @@
 
 ⭐ 121 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuseferi/opencode-litellm) · [官网](https://www.npmjs.com/package/opencode-plugin-litellm) · 个人维护
 
-**OpenCode CLI/桌面版插件：自动发现 LiteLLM 代理上的模型并注册**
+**为 OpenCode CLI/Desktop 接入 LiteLLM 代理并自动发现模型的插件**
 
-面向 OpenCode（CLI v1/v2 与 Desktop）用户的 LiteLLM 提供方插件：启动时探测本地常见端口的 LiteLLM 代理，读取 /v1/models 与 /v1/model/info，将发现的模型注册进 OpenCode 的 provider registry，无需手工维护 models 配置块。机制包括磁盘缓存（stale-while-revalidate、7 天过期）、按 model_info 过滤嵌入/图像/音频模型、映射真实计费字段、推理强度变体展开、/v1/responses 路由、SSO/凭据管理与 glob 模式的模型目录拆分。支持 OpenCode 2 的 Plugin.define 与 1.18.29+ 的 legacy server() 入口。
+TypeScript 编写的 OpenCode 插件（npm 包 opencode-plugin-litellm），自动探测运行中的 LiteLLM 代理，查询 /v1/models 拉取全部模型并注册进 OpenCode 的 provider 注册表，免去手动维护 models 配置与重启。提供磁盘缓存（stale-while-revalidate）、模型名格式化、能力标志与 token 限额补充、实际价格映射、SSO/API key 多种认证、健康过滤、/litellm-status 等命令。2.x 仅支持 OpenCode 2，OpenCode 1 需固定 1.x 版本。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 自动探测 LiteLLM 代理并从 /v1/models 动态发现注册模型
-- stale-while-revalidate 磁盘缓存，条目 7 天过期
-- 映射 token 单价与缓存读写成本到 OpenCode cost 字段
-- 支持 /v1/responses 路由、推理强度变体与 LiteLLM SSO/OpenID Connect 登录
+- 自动探测 localhost:4000/:8000/:8080 的 LiteLLM 代理并动态发现模型
+- 磁盘缓存 + 后台刷新，缓存 7 天过期，/litellm-refresh 可手动刷新
+- 从 /v1/model/info 补充模态、token 限额、能力标志与实际计费价格
+- 支持 include/excludeModels glob 将一个代理拆分为多个 provider
 
 ## 适用场景
 
-- 统一通过 LiteLLM 代理接入多个上游模型而免维护模型清单
-- 代理端新增模型后 OpenCode 选择器自动同步
-- 按命名前缀将一个代理目录拆成多个 OpenCode provider
-- 团队经网关（如 Cloudflare Access）访问模型并配置自定义请求头
+- 让 OpenCode 的模型选择器自动跟随 LiteLLM model_list 变化
+- 通过 LiteLLM 代理统一管理团队的多模型接入与预算
+- 在 OpenCode 2 中按成本路由子代理任务到低价模型
 
 ## 场景标签
 
- · 领域:LLM 基础设施/开发工具插件
+ · 领域:LLM 基础设施/接入工具
 
 ## 证据(README 行号)
 
+> L5: **OpenCode 2 CLI and Desktop + LiteLLM provider with zero configuration.**
 > L19: Auto-detect a running LiteLLM proxy, pull every model from `/v1/models`, and register them in OpenCode.
-> L40: `opencode-litellm` removes that loop entirely. It queries your LiteLLM proxy during plugin setup and registers disc
-> L85: |🔌 **OpenCode V1 + V2**|Supports OpenCode 2's native `Plugin.define`, provider transforms, event subscription, and 
+> L46: `opencode-litellm` removes that loop entirely. It queries your LiteLLM proxy during plugin setup and registers disc
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `b52c4bdec78f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `68cf1ac7d500` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SelinLee/ai-moe-atlas) · [官网](https://selinlee.github.io/ai-moe-atlas/) · 个人维护 · 中文 README
 
-**AI 角色二创图鉴与素材库：收录出处并规范化素材**
+**AI 拟人化角色图鉴与素材库：收录出处与规范化素材**
 
-面向 AI 拟人化角色（如 GPT、DeepSeek、Kimi 等的社区形象）的三语图鉴与素材库：收录 175 个角色词条、144 张原图、44 个素材包，覆盖角色、视频、提示词、歌曲、表情包、漫画、模型、桌宠等分类，并维护 B 站点赞榜与 GitHub 桌宠项目榜。核心机制是保留出处：原图不可覆盖、GitHub 素材固定到具体提交、派生文件以 SHA-256 指向父原图，素材按作品分别标注署名与许可。基于 Node.js/Astro 构建并通过 GitHub Pages 发布。
+以在线图鉴与静态站点形式收录 AI 拟人化角色资料：175 个角色词条、144 张收录原图、素材包与三语角色数据，逐件保留署名链、来源证据与许可状态，派生文件以 SHA-256 指向父原图。提供基于 Node.js 的本地运行方式与浏览器测试脚本，并包含 B 站投稿采集脚本（依赖本机 Chrome 与 Playwright）。定位为资料与素材目录，不包含 AI 生成模型本身。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 175 角色词条、144 收录原图、44 素材包的三语资料库（content/characters.json）
-- 出处保全机制：原图不可覆盖、素材固定到提交、SHA-256 指向父原图
-- B 站二创视频/歌曲点赞榜与桌宠项目 GitHub Star 榜，附观测证据
-- Playwright 驱动本机 Chrome 的 B 站采集流程（npm run discover）
+- 三语角色资料（content/characters.json）与素材下载包
+- 原图不可覆盖，派生文件以 SHA-256 指向父原图
+- GitHub Actions 验证资料与来源关系并发布 Pages
+- B 站采集脚本支持按平台与关键词检索投稿
 
 ## 适用场景
 
-- 查找某个 AI 角色的原作、设定图和二创作品
+- 查找某 AI 角色的原作、设定图与二创作品链接
 - 下载带署名与许可信息的角色素材包
-- 投稿或核验新的 AI 角色二创条目
-- 查阅 B 站 AI 角色相关内容的热门榜单
+- 投稿或补充收录新的 AI 角色资料
 
 ## 场景标签
 
- · 领域:内容图鉴/素材聚合
+ · 领域:内容聚合/知识库
 
 ## 证据(README 行号)
 
 > L5: 看不同作者笔下的 AI 角色，找原作、设定图和二创作品。
 > L24: 175 角色词条 · 144 收录原图 · 44 素材包 · 可下载代表形象的 AI 家族 33/61
-> L223: 来源条目并不等于可下载素材。B 站九款 AI 的视频系列已建立索引；其中 GPT、Gemini、Claude、Kimi、千问、GLM、Grok、豆包、Llama、MiniMax 已找到并采集作者独立高清原图。桌宠动画适配、视频提
+> L192: `content/characters.json` 是三语角色资料；`public/collected/` 保存原图、来源证据和规范化结果；`public/packs/` 保存下载包。原图不可覆盖，GitHub 素材固定到具体提
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fc0be414c256` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c2e7d4749d6e` · [字段定义](../../DATASET.md)*

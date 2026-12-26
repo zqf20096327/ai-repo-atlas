@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
-**浏览器中可视化运行的 4×4 脉动阵列 TPU 硬件教学工具**
+**在浏览器中实时可视化运行的 4×4 TPU 脉动阵列教学工具**
 
-TinyTPU 是一个可综合的 SystemVerilog 4×4 权重驻留脉动阵列，经 Verilator 与 Emscripten 编译为 WebAssembly，在浏览器中逐周期可视化执行 int8 矩阵乘法（14 个时钟周期完成，int32 累加）。前端 Astro + React 从编译后的硬件二进制读取信号，不做 JS 重实现；cocotb 测试对 numpy 参考模型做位精确校验。RTL 工具链在 WSL2 Ubuntu 中构建，前端随处运行。定位为理解脉动阵列与 TPU 数据流的交互式教学演示，支持单 MAC、4×4 网格与分块三个展示层级。
+TinyTPU 将一个可综合的 SystemVerilog 4×4 权重固定脉动阵列经 Verilator 与 Emscripten 编译为 WebAssembly，在浏览器中逐周期执行并动画展示每个 PE 的权重、激活与部分和，信号直接来自编译后的硬件二进制而非 JavaScript 重实现；cocotb 测试套件将 RTL 输出与 numpy 参考模型做位精确校验。面向学习 TPU 工作原理的人，支持单 MAC、完整阵列与大于 4×4 矩阵分块三级视图，构建 RTL 部分依赖 WSL2 Ubuntu 工具链。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TinyTPU 是一个可综合的 SystemVerilog 4×4 权重驻留脉动阵列，经 
 
 ## 能力要点
 
-- 真实可综合 SystemVerilog RTL 编译为 WASM，浏览器逐周期运行
-- 可视化信号全部来自硬件调试总线，无 JS 重实现
-- cocotb 对 numpy 做位精确校验（20+ 随机矩阵对）
-- L1/L2/L3 渐进展示：单 MAC、完整 4×4 网格、大矩阵分块
+- 可综合 SystemVerilog RTL 编译为 WASM 在浏览器逐周期运行
+- cocotb + numpy 位精确验证（20+ 随机矩阵对）
+- L1/L2/L3 渐进展示：单 MAC、4×4 阵列、矩阵分块
+- int8 输入、int32 累加，15 周期完成 4×4 矩阵乘
 
 ## 适用场景
 
-- 交互式学习脉动阵列与权重驻留数据流如何执行矩阵乘法
-- 查看 TPU 的 RTL 到 Verilator 到 WASM 到浏览器的完整编译管线
-- 教学中逐步/逐周期观察 PE 权重、激活与部分和的流动
+- 学习脉动阵列与权重固定数据流的逐周期行为
+- 查看真实 RTL 硬件信号驱动的可视化而非动画演示
+- 作为 RTL→Verilator→WASM→浏览器流水线的参考实现
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ TinyTPU 是一个可综合的 SystemVerilog 4×4 权重驻留脉动阵列，经 
 ## 证据(README 行号)
 
 > L7:  A real, synthesizable 4×4 systolic array in SystemVerilog,
+> L61: Enter two int8 matrices. The browser executes the actual Verilog RTL (compiled to WebAssembly) cycle-by-cycle and a
 > L67: The core insight: Verilator and Emscripten, chained together, turn synthesizable SystemVerilog into a WebAssembly m
-> L109: |✔️ **Bit-exact golden verification**|The cocotb test suite asserts bit-exact equality between RTL output and a nu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4f86c60b15f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d3c0d17272a3` · [字段定义](../../DATASET.md)*

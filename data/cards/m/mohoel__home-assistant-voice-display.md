@@ -2,9 +2,9 @@
 
 ⭐ 34 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mohoel/home-assistant-voice-display) · [官网](https://mohoel.github.io/home-assistant-voice-display/) · 个人维护
 
-**为 Waveshare AMOLED 圆屏制作 Home Assistant 语音卫星固件**
+**Home Assistant 语音卫星固件：ESP32 圆形 AMOLED 屏显示语音状态**
 
-面向 Waveshare ESP32-S3-Touch-AMOLED-1.75 开发板的 ESPHome 固件，将设备变成 Home Assistant 语音卫星：圆屏实时显示监听/思考/回复状态，可选动画表情脸，另有 LED 环与雷达存在传感器的无屏变体。设备完全由 Home Assistant 控制，无自带 Web UI；语音请求由 HA 的 Assist pipeline 决定处理方式（本地 Whisper/Piper 或 Claude 等 LLM 对话代理），固件无需改动。通过浏览器 ESP Web Tools 刷写，后续更新在 HA 内一键完成。
+为 Waveshare ESP32-S3-Touch-AMOLED-1.75 开发的 ESPHome 固件，把 Home Assistant 语音卫星的听/处理/回复状态以图标和可选动画表情显示在 466×466 圆形触摸屏上。完全通过 Home Assistant 控制，无自带 Web UI；唤醒词本地识别（micro_wake_word）或由 HA 处理，语音处理管线（本地 Whisper/Piper 或 Claude 等对话代理）由 HA Assist pipeline 决定，固件无需调整。另提供无屏 LED 环和带雷达存在传感器的变体，浏览器内即可刷写固件。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 圆屏按阶段显示状态：呼吸麦克风、波点、均衡器，可选动画表情脸
-- 提供三种硬件变体：圆屏版、DevKit+LED 环版、加 LD2410C 雷达版
-- 唤醒词、亮度、方向等均为 Home Assistant 实体，无需自建自动化
-- 浏览器内 ESP Web Tools 刷写，Improv Wi-Fi 配网，更新走 HA Updates
+- 固件内置德语唤醒词 "Hey Lumi"，并支持 Okay Nabu/Hey Jarvis/Hey Mycroft
+- 听/处理/回复各阶段以颜色编码元素与可选动画表情显示
+- 三种硬件变体：AMOLED 屏版、LED 环版、带 LD2410C 雷达存在传感器版
+- 固件更新通过 Home Assistant 设备更新页面一键安装
 
 ## 适用场景
 
-- 给 Home Assistant 智能家居添一块带显示屏的语音控制终端
-- 想在语音助手上看到倾听/思考/回复状态而不只是灯环
-- 自己焊接 DevKit + INMP441 + MAX98357A 组装语音卫星
-- 需要雷达存在检测的语音入口设备
+- 给 Home Assistant 语音助手加一块能显示听/答状态的桌面设备
+- 用语音控制灯光、查询测量值并设置可见倒计时的计时器
+- 自制 3D 打印外壳的语音卫星摆件
 
 ## 场景标签
 
@@ -39,9 +38,7 @@
 ## 证据(README 行号)
 
 > L46: How a request is processed — fully local (Whisper, Piper) or via a
-> L47: language model like Claude as the conversation agent — is decided entirely
-> L48: by the Assist pipeline in
-> L49: Home Assistant and needs no adjustment to the firmware.
+> L36: Lumi is controlled entirely through Home Assistant — no web UI of its own,
 
 ## 星数曲线
 
@@ -57,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `38b287afb364` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8311eaf36ed1` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 53 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-session-sync) · [官网](https://www.npmjs.com/package/dsh-session-sync) · 个人维护 · 中文 README
 
-**面向 DeepSeek Harness 用户的跨设备会话 git 同步插件**
+**DeepSeek Harness 会话跨设备 git 同步插件，冲突两边保留**
 
-dsh-session-sync 是 DeepSeek Harness 的主机端插件，将本地会话目录按字节镜像到用户自有的私有 git 远端，实现跨设备同步；冲突采用 append-only 三方合并，本地保留原路径、远端版本另存为 fork 文件，不执行 force-push。提供 /sync 命令与 sync_* 模型可调用工具，所有写入操作经确认门；支持可选 age 远端加密与跨平台 cwdMap 路径投影。要求 DSH 0.3.0-rc.4 至 0.4.0 与 Node 24.9+，声明为社区插件、与 DeepSeek 官方无关。
+面向 DeepSeek Harness 的纯主机端插件：将 `$DSH_HOME/sessions` 按不透明字节镜像到专用 git 工作树并推送至用户自有的私有 git 远端，不解析会话内容、不调用模型。分歧采用 append-only 三方合并，远端版本存为 fork 文件并触发通知，不执行 force-push/reset/rebase；支持可选 age 端到端加密与跨平台 cwdMap 路径投影。所有写操作经确认门，凭据与远端 URL 脱敏输出。通过 dsh plugin 命令安装，兼容 DSH 0.4.x 与 Node 24。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ dsh-session-sync 是 DeepSeek Harness 的主机端插件，将本地会话目录
 
 ## 能力要点
 
-- 会话目录按不透明字节镜像到自有 git 远端，不解析内容、无模型调用开销
-- append-only 三方合并保留分歧双方版本（fork 文件），绝不静默覆盖
-- 可选 age 端到端远端加密，密钥缺失时显式告警并降级为明文
-- cwdMap 跨平台路径投影与每轮结束自动推送、定时拉取
+- 会话按物理字节镜像，不解析 JSONL/zstd，零模型调用开销
+- append-only 三方合并：分歧保留双方版本为 fork 文件
+- 可选 age 加密后端，缺密钥时显式告警并降级为明文 git
+- 提供 /sync 命令与 sync_* 模型可调用工具，含确认门机制
 
 ## 适用场景
 
-- 在多台设备间同步我的 DSH agent 会话记录
-- 避免双端同时改动同一会话时丢失历史轮次
-- 用私有 git 仓库加 age 加密托管会话数据，不依赖第三方云服务
+- 多台设备上使用 DeepSeek Harness 并同步会话历史
+- 用自己的私有 git 远端备份会话，不经第三方云服务
+- Windows 与 Linux 间恢复会话时投影路径前缀
 
 ## 场景标签
 
- · 领域:开发者工具/会话数据同步
+ · 领域:开发者工具/会话同步
 
 ## 证据(README 行号)
 
 > L23: `dsh-session-sync` 是面向 DeepSeek Harness 的纯主机端跨设备会话同步插件。它将 `$DSH_HOME/sessions` 按不透明字节镜像到专用 git 工作树并同步至你自己控制的私有 git 
-> L64: |`sync_status`|是|否|模型可调用的镜像状态查询工具|
-> L91: DSH `>=0.3.0-rc.4 <0.4.0-0` · Node `>=24.9.0 <25` · 协议 `harness-profile` · 许可证 `Apache-2.0`
+> L91: DSH `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 协议 `harness-profile` · 许可证 `Apache-2.0`
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `6a2c7d618967` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f2e10512538f` · [字段定义](../../DATASET.md)*

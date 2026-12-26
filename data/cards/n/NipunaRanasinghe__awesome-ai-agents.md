@@ -2,9 +2,9 @@
 
 ⭐ 72 · HTML · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/NipunaRanasinghe/awesome-ai-agents) · [官网](https://nipunaranasinghe.github.io/awesome-ai-agents) · 组织维护
 
-**AI agent 构建与部署框架资源的策展清单**
+**面向构建与部署 AI agent 的框架、工具与资源策展清单**
 
-以 CC0-1.0 许可发布的 awesome 类清单，收录用于构建和部署 AI agent 的框架、工具与资源。正文按类别组织：核心框架（AutoGen、CrewAI、LangChain、smolagents 等）、专用 agent（编码、研究、创意、网页与计算机操作）等分支，每条以表格列出名称与功能描述。含网站入口、新增条目提交通道、贡献者与 star 数徽章，由社区贡献者共同维护更新。
+以 awesome list 形式维护的 AI agent 资源索引：核心框架（AutoGen、LangChain、CrewAI 等）、专用 agent（编码、研究、创意、Web/计算机使用）等类别收录条目，每条附简介。内容由社区贡献者协作维护，仓库提供网站入口与新增项目通道，许可证为 CC0-1.0。本体为清单，不包含可直接运行的软件，也未提供本清单自身的安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 核心框架、编码、研究、创意、网页与计算机操作等多个分类组织条目
-- 收录数十个 agent 框架与工具并附一句功能描述
-- 提供提交新项目入口与社区贡献者机制
-- CC0-1.0 许可发布
+- 按核心框架、编码/研究/创意/Web 使用 agent 等类别组织条目
+- 收录 AutoGen、LangChain、CrewAI 等框架及 Browser Use、GPT Researcher 等专用 agent
+- 社区贡献者协作维护，许可证 CC0-1.0
 
 ## 适用场景
 
-- 为 agent 项目选型时查找可用的框架与工具
-- 按任务类型（编码/研究/浏览自动化）寻找对应 agent
-- 了解 AI agent 生态中各类工具的分布
+- 为构建 AI agent 应用选型时查找框架与工具
+- 按任务类型浏览特定领域的现成 agent 项目
+- 跟踪 agent 生态新增项目
 
 ## 场景标签
 
@@ -38,8 +37,7 @@
 ## 证据(README 行号)
 
 > L5: A curated list of frameworks, tools, and resources for building and deploying AI agents.
-> L22: Frameworks for building and managing AI agents.
-> L80: |Name|Stars|Description|
+> L20: ## 🌟 Core Frameworks
 
 ## 星数曲线
 
@@ -55,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `be6937babff0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae9aa864b287` · [字段定义](../../DATASET.md)*

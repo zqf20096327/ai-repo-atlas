@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gotonote/awesome-agent-boom) · [官网](https://gotonote.github.io/awesome-agent-boom/) · 个人维护 · 中文 README
 
-**AI Agent 开源书籍与课程精选清单，Star 每日更新**
+**给 AI Agent 学习者的开源书单/课程精选清单**
 
-以 awesome list 形式组织的 AI Agent / LLM Agent 学习资源合集，分为中文开源图书、英文图书/课程、商业图书配套代码、论文清单、Agent 规则书、Agent 写书实验、Agent Harness 生态与 Agent 框架工具库八个板块；每条收录 GitHub 仓库名、Star 数与难度标记（入门/进阶/深度），Star 数据由 GitHub Actions 每日抓取自动更新并按热度排序，附推荐阅读路线；社区通过 Issue/PR 共建。
+收录 AI Agent / LLM Agent 方向的开源书籍、课程与配套代码仓库，按中文图书、英文课程、商业图书配套代码、论文清单、Agent 规则书、Harness 生态与框架工具库八个板块组织，标注难度（入门/进阶/深度）与 Star 数。Star 数由 GitHub Actions 每日自动更新并按热度排序，提供推荐阅读路线，接受 Issue/PR 共建。内容为资源目录本身，不含运行时功能。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 收录书单、课程、论文清单与配套代码仓库，按难度分级（入门/进阶/深度）
-- Star 数由 GitHub Actions 每日自动更新，按热门度排序
-- 提供中文与英文双语版本及推荐阅读路线
+- 分八个板块收录书籍、课程、论文清单与框架仓库
+- 条目标注入门/进阶/深度难度分级
+- Star 数由 GitHub Actions 每日自动更新
+- 提供入门、进阶、面试、实践四条推荐阅读路线
 
 ## 适用场景
 
-- 想系统学习 AI Agent 开发时挑选入门课程与书籍
-- 准备 Agent 方向面试时查找论文与面试资源
-- 了解 Agent Harness 与 Agent 框架生态有哪些活跃项目
+- 系统入门 AI Agent 开发时挑选学习材料
+- 按难度分级规划 Agent 方向的学习路线
+- 查找 Agent Harness 与主流框架的开源仓库
 
 ## 场景标签
 
@@ -37,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: **🚀 AI Agent 学习宝典** · GitHub 上最热门的 AI Agent / LLM Agent 开源书籍、课程与配套代码仓库精选，Star 数每日自动更新。
-> L16: ## 📑 目录
+> L19: - 📖 一、开源图书（中文）
 
 ## 星数曲线
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d48169fae7cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `51ed28a9e2df` · [字段定义](../../DATASET.md)*

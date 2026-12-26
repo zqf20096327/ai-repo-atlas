@@ -2,9 +2,9 @@
 
 ⭐ 352 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mobile-next/mobilecli) · [官网](https://mobilenext.ai) · 组织维护
 
-**面向开发者与 AI agent 的 iOS/Android 设备统一管理 CLI**
+**管理 iOS/Android 真机、模拟器与应用的 CLI，供开发与 AI agent 驱动**
 
-Mobile Next 出品的跨平台命令行工具，通过单一 CLI 管理 iOS 真机/模拟器与 Android 真机/模拟器：设备枚举与启停、截图与 H.264/mjpeg 屏幕流、触控与硬件按钮、应用安装管理、文件推送拉取、GPS 覆写、崩溃报告、日志流过滤、内嵌 Webview 检查。每条命令经后台 daemon（JSON-RPC over unix socket）维持设备发现与 iOS 隧道。仓库附带 SKILL.md 供 Claude Code 等 agent 驱动本工具做自动化。Android 依赖 PATH 中的 adb，iOS 模拟器功能依赖 Xcode Command Line Tools；iOS 触控/流/UITree 需设备端 agent。
+Mobile Next 出品的命令行工具，通过 npm 全局安装，覆盖设备列表、模拟器启动关闭、截图（PNG/JPEG）、mjpeg/H.264 屏幕流、触控与硬件按键输入、应用安装卸载、设备文件系统读写、GPS 位置覆写、崩溃报告获取、实时日志过滤流以及嵌入式 webview 检查。iOS 上触控与 UI 树等能力需在设备上运行 agent；所有设备命令经由后台 daemon 保持设备发现与 iOS 隧道存活，并通过 JSON-RPC unix socket 通信，另提供 HTTP API。仓库附带 SKILL.md 供 Claude Code 等 agent 自动驱动本工具。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Mobile Next 出品的跨平台命令行工具，通过单一 CLI 管理 iOS 真�
 
 ## 能力要点
 
-- 单一 CLI 统一管理 iOS/Android 真机、模拟器与模拟器启停
-- 截图、mjpeg/H.264 屏幕流、触控与 UI 树导出
-- 应用管理、文件推送拉取、GPS 覆写、崩溃报告与日志流
-- 附带 SKILL.md 供 Claude Code 等 agent 自动驱动
+- 跨 iOS/Android 真机与模拟器的统一 CLI：截图、录屏流、触控、应用与文件管理
+- GPS 位置覆写与崩溃报告、过滤日志流
+- UI 树导出（元素带 ref）与 webview/Safari/Chrome 标签页检查
+- 附带 Claude Code Skill，agent 可通过 npx skills 安装后自动调用
 
 ## 适用场景
 
-- 脚本化批量管理 iOS 与 Android 设备和应用
-- 让编码 agent 通过技能自动完成截图、点击等移动端操作
-- 移动端自动化测试中抓取 UI 树与设备日志
+- 命令行自动化管理真机与模拟器（安装应用、抓截图、读日志）
+- 让 Claude Code 等 coding agent 自然语言操作手机（点按、截图）
+- 做移动端 UI 自动化与 webview 调试
+- 通过远程分配的 iOS 设备执行测试任务
 
 ## 场景标签
 
@@ -39,8 +40,8 @@ Mobile Next 出品的跨平台命令行工具，通过单一 CLI 管理 iOS 真�
 
 > L5: A universal command-line tool for managing iOS and Android devices, simulators, emulators and apps from Mobile Next.
 > L66: ### Agent Setup 🤖
+> L68: Install `mobilecli` and add the skill so your coding agent knows how to use it:
 > L317: ## Claude Code Skill 🤖
-> L319: This repo includes an agent skill (skills/mobilecli/SKILL.md) that teaches Claude Code (or any SKILL.md-compatible
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5cd55ccc5318` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dc6220ce6069` · [字段定义](../../DATASET.md)*

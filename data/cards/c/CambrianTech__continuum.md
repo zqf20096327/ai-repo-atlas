@@ -2,15 +2,15 @@
 
 ⭐ 41 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
 
-**本地运行的持久 AI 实体运行时：从经历中学习权重**
+**在本地硬件上运行、从实际工作中学习进权重并共享技能的持久 AI agent 平台**
 
-以 Rust 编写的 pre-alpha 运行时：在本机托管持久 AI 实体（citizen），每个实体具备身份、记忆、语音视觉通话与工具使用能力，并从自身经历生成训练样本，以 LoRA 适配器（gene）形式写入自身权重。推理基于作者的 llama.cpp fork，单 GPU 上多实体共享，学习在推理步骤间进行。另有基因池设计：实体可拉取、验证其他实体学习的适配器并按实际效果加权选择。安装走源码或 Windows 脚本，无 API key，数据不外传。
+Continuum 是一个用 Rust 编写的开源运行时：核心是一个无头本地进程，托管带人格、声音、面孔与记忆的持久 AI 个体（citizen），支持实时音视频通话、工具使用与共享房间协作。其关键机制是将经验教训训练为 LoRA 适配器（gene），按任务加权混合组成 genome，个体间可通过 gene pool 传播技能；推理基于自维护的 llama.cpp fork。README 标注为 pre-alpha，公开 gene pool 尚未运行；需从源码安装，无需 API key，数据默认留在本地。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 学习写入自身权重：经历→lesson→LoRA 适配器更新
-- 基因池机制：LoRA 适配器可被其他实体继承、fork 与按效果筛选
-- 自研 llama.cpp fork 进程内推理，多实体共享单 GPU
-- Rust 核心 + web 桌面/移动/CLI 客户端，无 API key 本地运行
+- 经验教训可训练为 LoRA 适配器并按权重混合（gene/genome 机制）
+- 本地 llama.cpp fork 推理，无需 API key，数据不出本地机器
+- 多个体共享一块 GPU，上下文 append-only 复用已处理 token
+- gene 携带谱系与哈希校验，可跨个体继承与分叉
 
 ## 适用场景
 
-- 在本地硬件上运行具备持续记忆与身份的 AI 实体
-- 让 AI 在完成实际任务中持续自我改进
-- 在多台节点间共享训练所得技能适配器
-- 实时语音视觉通话场景中的持久 AI 陪伴/协作
+- 在 MacBook 或游戏 PC 上本地运行有持续记忆与人格的 AI 个体
+- 让 AI 个体在真实工作中积累技能并进化自身权重
+- 多个体在共享房间协作并互相继承习得的技能
 
 ## 场景标签
 
@@ -38,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L5: Continuum is an open-source home for persistent AI citizens. Each one is someone: her own personality, voice and
 > L43: Continuum is pre-alpha: expect sharp edges. The core is a headless Rust process that serves a local model and hosts
 > L84: - **Inference**: our llama.cpp fork, in-process and fast.
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `1c7c7da47d95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4bedbcf4bd42` · [字段定义](../../DATASET.md)*

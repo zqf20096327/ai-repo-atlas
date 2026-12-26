@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mrveiss/AutoBot-AI) · [官网](https://mrveiss.github.io/AutoBot-AI/) · 个人维护
 
-**自托管的私有 AI 平台：数据留在自己机器上的对话与知识库**
+**自托管的私有 AI 平台：数据与模型留在自己的基础设施上**
 
-AutoBot 是可部署在自有基础设施上的 AI 平台，分三层：Platform Core（多轮对话、基于知识图谱的 RAG 知识库、带 provider 路由与 fallback 的 LLM 网关、本地推理、RBAC 等治理机制）、Service Lifecycle Manager 管理层（负责 vector DB、缓存、数据库、推理与 worker 的 deploy/operate/scale）、以及可安装模块（Company OS 多智能体组织、Codebase Analytics、Transcriber 本地转录）。通过 Ubuntu 一键脚本或 Docker Compose 部署，模型可走内置 Ollama 容器或配置 Anthropic 等 API。合规目标声明为 working towards，未声称已获认证。
+AutoBot 是一个自托管的 AI 平台，分三层：Platform Core 提供聊天与流式输出、基于知识图谱的 RAG 知识库、带 provider fallback 的 LLM 网关、本地推理与治理（认证、RBAC、预算）；Service Lifecycle Manager（SLM）管理 vector DB、缓存、数据库、推理与后台 worker 的部署、运行与扩缩容，支持多机 fleet；Modules 包括 Company OS（agent-company）、Codebase Analytics、Transcriber（本地音频转录）。支持 Docker Compose 与 Ubuntu 一行安装器部署，数据全部留在自有硬件上。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ AutoBot 是可部署在自有基础设施上的 AI 平台，分三层：Platform
 
 ## 能力要点
 
-- RAG 知识库与跨会话/模块共享的知识图谱记忆
-- LLM 网关支持任意模型接入、provider 路由与 fallback，可本地推理
-- SLM 管理层负责多机栈的部署、运维、扩缩与证书轮换
-- 模块化扩展：Company OS、Codebase Analytics、Transcriber
+- RAG 知识库 + 跨会话/模块共享的知识图谱记忆
+- provider-agnostic LLM 网关，支持本地推理与 hosted 模型 fallback
+- SLM 管理 deploy→operate→scale 全生命周期，支持多节点 fleet
+- 可安装模块：Company OS（自主 agent-company）、Codebase Analytics、Transcriber
 
 ## 适用场景
 
-- 在企业内网部署私有对话助手与知识库，数据不出自有硬件
-- 用 SLM 在多台服务器上统一运维 AI 基础设施栈
-- 本地转录音频并导出文稿
-- 定义一组 AI agent 组成的虚拟团队按目标自主工作
+- 在企业内部署私有 AI 平台处理文档与代码知识
+- 在自有硬件上运行代码库分析与风险识别
+- 本地转录音频并导出文字稿
+- 为多台服务器统一部署与运维 AI 服务栈
 
 ## 场景标签
 
-`RAG` `知识图谱` `多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `知识图谱` `RAG` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L34: - **How.** A small, stable Core (RAG + knowledge-graph memory, a provider-agnostic LLM gateway
 > L44: 1. **Platform Core** — small, solid, and yours. Chat and streaming, a RAG knowledge
-> L116: AutoBot is a **self-hosted AI platform**: conversational AI, a private knowledge base,
+> L50:  often across several machines. The **Service Lifecycle Manager (SLM)** owns the full
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-01 · 置信度 high · 依据 README sha `3b3740e63914` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bfee20e07f84` · [字段定义](../../DATASET.md)*

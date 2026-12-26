@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Somnius/shadowrealms-ai) · 个人维护
 
-**自托管 AI 讲述人 Web 应用，运行 World of Darkness 跑团编年史**
+**自托管的 World of Darkness AI 讲述人：本地 LLM 跑团**
 
-自托管的 Web 应用，用于在 Classic（oWoD Revised）与 V5 两种规则下运行 World of Darkness 编年史：服务端掷骰并从角色卡计算骰池，Discord 风格聊天，AI 讲述人用本地模型（llama-swap 或 LM Studio）按玩家语言回答，用 bge-m3 嵌入在 ChromaDB 中做长期记忆与规则书检索；语音部分提供朗读、录音转录（Piper/Pocket TTS、tinyasr 与 Whisper）；支持 Docker 或无 root 原生安装，界面与讲述人支持英语和希腊语。
+以 Flask/Web 应用形式自托管的跑团平台，用 AI Storyteller 主持 World of Darkness 编年史（Classic oWoD Revised 与 V5 两种规则）。骰池由服务器从角色卡计算并在聊天中投掷；角色卡、血奴卡、PDF 导出、邀请码与权限管理齐备。语言模型经 llama-swap 或 LM Studio 在本机运行，按角色分派（英语/希腊语讲述人、翻译、分类器），ChromaDB + bge-m3 做长期记忆与规则书检索；语音含 Piper/TTS 朗读与 Whisper/tinyasr 转录，支持英语与希腊语。需 Linux 与 NVIDIA GPU，Docker 或原生两种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Classic（Revised）与 V5 双规则集的服务端骰池计算与骰卡
-- 本地 LLM 按角色分工（英语/希腊语讲述人、翻译、分类器），支持 ChromaDB + bge-m3 的 RAG 记忆
-- 语音朗读与转录：Piper/Pocket TTS、GPU Whisper、CPU tinyasr 回退
-- 可选接入 Anthropic 或 OpenAI 云端 API key，默认关闭
+- 本地 LLM 驱动的 AI Storyteller，按角色分派多模型（英语/希腊语/翻译/分类器）
+- ChromaDB + bge-m3 嵌入实现长期记忆与规则书 RAG 检索
+- 服务器执行骰子投掷并实现 Classic/V5 规则细节（Hunger 骰、botch 判定等）
+- 语音闭环：TTS 朗读、录音转录（Whisper/GPU 或 tinyasr/CPU）与希腊语纠错
 
 ## 适用场景
 
-- 自托管跑团平台，用 AI 讲述人运行 oWoD/V5 编年史
-- 玩家用语音朗读、录音转录参与文字跑团
-- 英语/希腊语混合交流的团内实时翻译
+- 和朋友自托管跑一次 Vampire: The Masquerade 线上团
+- 在本地 GPU 上跑 LLM 讲述人，让剧情数据留在自己机器上
+- 希腊语/英语混开的国际团，需要实时翻译与语音
 
 ## 场景标签
 
-`RAG` `语音合成` `语音识别` · 领域:内容生成
+`聊天机器人` `RAG` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L44: ShadowRealms AI is a web app for running World of Darkness chronicles with an AI Storyteller. You host it yourself,
-> L88: - Roles instead of one model: English Storyteller, Greek Storyteller, chronicler, translator, utility and classifie
 > L89: - English with Strata Qwen4-35B-A3B (about 155 tokens/s, a reply in about 2.7 s once loaded), Greek with `llama-kri
+> L91: - Long-term memory and rule-book search with multilingual `bge-m3` embeddings in ChromaDB.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `630705c3f3c2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a2c1116a7296` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 63 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/SpeedHQ/RaceIQ) · [官网](https://getraceiq.com) · 个人维护
 
-**开源模拟赛车遥测与圈速分析桌面应用，含 AI 教练**
+**模拟赛车遥测与圈速分析桌面应用，含可选 AI 教练**
 
-面向模拟赛车玩家的遥测采集与分析工具：驾驶时提供实时仪表盘与游戏/OBS 覆盖层，会话后自动记录每圈数据到本地 SQLite 数据库，支持圈速对比、弯角检测、3D 回放、调校目录与驾驶历史追踪。AI 教练与对话为可选功能，需在设置中填入 API key（支持多提供商），也可配置本地 AI；核心录制分析不依赖 AI。提供 Windows/macOS/Linux 安装包，数据全部留在本地，无账号或订阅。目前为 Alpha 阶段软件。
+面向模拟赛车玩家的开源遥测与圈速分析应用：实时仪表盘、OBS/桌面 overlay、自动记录每圈并支持 3D 回放、圈速对比、弯角分析与 MoTeC 日志导入，数据存于本地 SQLite，无需账号或订阅。支持 iRacing、LMU、ACC、AC Evo、AMS2、F1 25、Forza 等七款游戏，界面提供 16 种语言。AI 教练与对话为可选功能，需自行填入 API key 或按指南配置本地 AI。当前为 Alpha 阶段软件。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 实时遥测仪表盘与 OBS/Streamlabs 浏览器源覆盖层
-- 圈速自动记录、并排对比与弯角级分析、3D 回放
-- 可选 AI 教练：驾驶技巧与调校反馈，支持 API 或本地运行
-- 支持 7 款赛车游戏（iRacing、ACC、AC Evo、LMU、AMS2、F1 25、Forza）
+- 实时遥测仪表盘与 OBS/Streamlabs 浏览器源 overlay
+- 自动记录圈速，支持 3D 回放、圈速对比与弯角级分析
+- 数据全部保存在本地 SQLite，无云账号依赖
+- AI 教练为可选功能，支持多家 API 提供方与本地 AI
 
 ## 适用场景
 
-- 记录并逐弯分析模拟赛车的圈速与驾驶表现
-- 驾驶时获取实时语音领航与进站策略提示
-- 社区调校数据的浏览与对比
-- 直播时叠加计时与排名覆盖层
+- 录制并逐弯分析练习圈，找出损失时间的位置
+- 两圈并排对比查看分段时间差
+- 直播时在游戏画面上叠加遥测信息
+- 浏览社区调校目录并比较调校数据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L5:  The complete sim racing companion. Free, open-source sim racing telemetry, lap analysis, live dashboards, overlays,
+> L21: - **After the session** — every lap recorded automatically, then replayed in 3D, compared side by side and broken d
 > L34: - **AI coaching and chats** — get feedback on driving technique, setups, tires, and long-term improvement, with sav
-> L118: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
+> L133: AI analysis is optional. Add your API key in the RaceIQ settings panel — multiple providers are supported. Analysi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `196b6285773c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `39a9d7375981` · [字段定义](../../DATASET.md)*

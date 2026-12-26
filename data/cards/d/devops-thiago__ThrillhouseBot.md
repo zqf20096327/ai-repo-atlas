@@ -2,9 +2,9 @@
 
 ⭐ 41 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/devops-thiago/ThrillhouseBot) · 个人维护
 
-**自托管 GitHub App：AI 审查 PR 差异并给出内联建议**
+**自托管 GitHub App：用本地或云端 LLM 审查 PR 并给行内建议**
 
-以 Quarkus 构建并以 GraalVM 原生二进制分发的 GitHub App，向 OpenAI 兼容聊天 API 发送 PR 差异进行审查，产出带严重级别标签的发现与可一键应用的内联建议。机制包括大差异分批并行审查、二次核对发现与差异一致性、跟进审查追踪修复状态、评论命令（/review、/improve、/generate-tests 等）与 @ 提及对话。支持 DeepSeek、OpenRouter、Ollama 本地模型等任意 OpenAI 兼容端点，附带 Next.js 实时仪表盘与 OpenTelemetry 指标。
+以 Quarkus 构建并分发为 GraalVM 原生二进制的 GitHub App，将 PR diff 发送到任意 OpenAI 兼容 chat API（含本地 Ollama）进行审查。审查发现按严重度打标并附可一键应用的行内建议；对大 diff 按 token 预算分批并行审查，二道校验复核发现是否与 diff 相符；支持评论命令（/review、/improve、/generate-tests 等）、每轮就地更新的汇总评论、后续审查跟踪发现处置状态、可选凭据泄漏确定性扫描，以及带 WebSocket 活动流与成本图表的 Next.js 仪表盘，并可经 OTLP 导出 OpenTelemetry 指标。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 将 PR 差异分批并行审查并按 token 预算打包，列出超预算文件
-- 二次核对发现与描述句是否与差异一致，跟进审查追踪修复/拒绝状态
-- 兼容任意 OpenAI chat-completions 端点，含 Ollama 本地模型
-- Next.js 实时仪表盘与 OpenTelemetry/Prometheus 指标导出
+- 支持任意 OpenAI 兼容端点，包括本地 Ollama，模型可配置
+- 大 diff 按 token 预算分批并行审查，二道校验复核发现与 diff 一致性
+- 评论命令驱动：/review、/improve、/generate-tests、/fix、/remember 等，且校验命令发起者权限
+- Next.js 实时仪表盘与 OpenTelemetry 指标导出（OTLP/Prometheus）
 
 ## 适用场景
 
-- 为自托管仓库接入自动化 PR 代码审查
-- 用本地 Ollama 模型在离线环境审查代码差异
-- 按仓库约定配置审查规则并追踪发现的修复情况
+- 在自托管环境用本地模型审查团队的 pull request
+- 按严重度分级获取 PR 的安全与回归问题及行内修复建议
+- 用命令自动生成 PR 描述、CHANGELOG 草稿和单元测试
+- 跟踪历史发现是否被修复或被维护者合理拒绝
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L15: ThrillhouseBot is a GitHub App that reviews pull requests. It is built with
+> L17: OpenAI-compatible chat API, including local models served by Ollama. The model
 > L33: - Reviews diffs for correctness, security, regressions, stale comments and code quality, and tags every finding `cr
-> L53: ThrillhouseBot works with any endpoint that implements the OpenAI
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3242ddb5c86b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ae59fceb88b6` · [字段定义](../../DATASET.md)*

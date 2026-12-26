@@ -2,9 +2,9 @@
 
 ⭐ 76 · C# · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ooples/AiDotNet) · [官网](https://www.aidotnet.dev) · 个人维护
 
-**.NET/C# 机器学习库：提供训练、推理与多类模型实现**
+**.NET 平台的 C# AI/ML 库，覆盖模型训练与推理**
 
-以 NuGet 包分发的 .NET AI/ML 框架，覆盖神经网络、经典机器学习（分类/回归/聚类）、计算机视觉、音频、视频、强化学习、扩散模型、LoRA 与 RAG 组件等模型族；README 声明计数来自编译程序集。通过 AiModelBuilder 配置模型与预处理，支持分布式训练与多 GPU，提供 GPU 后端可选加速包，托管 .NET 张量引擎下无需原生依赖即可运行。要求 .NET 8.0+ 或 .NET Framework 4.7.1+。
+以 NuGet 包分发的 C# AI/ML 框架，README 声称从编译程序集统计出 2,100+ 模型、1,400+ 神经网络架构、390+ 经典 ML 算法，覆盖分类、回归、聚类、计算机视觉、音频、扩散模型、RL、RAG 与 LoRA 微调等任务，按任务提供 Quick Start 入口。运行时为托管 .NET 张量引擎，可通过可选 NuGet 包接入 CLBlast、oneDNN 及多种 GPU 后端加速；支持 .NET 8.0+/.NET Framework 4.7.1+。含入门示例、文档与预训练模型入口。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 提供神经网络、经典 ML、视觉、音频、视频、RL 等多模型族实现
-- dotnet add package AiDotNet 安装，附可选原生加速包（CLBlast/oneDNN）
-- 支持 CUDA、HIP、Metal、OpenCL、Vulkan、WebGPU 后端与多 GPU 分布式训练
-- README 自述模型计数来自编译程序集统计
+- 2,100+ 模型与 10,700+ 公共类型（自编译程序集统计，L41 说明计数口径）
+- 任务导向快速上手表：分类/回归/检测/音频/RAG/微调/RL/时序/分布式
+- 可选原生加速包：CLBlast（OpenCL）、oneDNN，缺失时退回托管内核
+- GPU 后端覆盖 CUDA、HIP、Metal、OpenCL、Vulkan、WebGPU
 
 ## 适用场景
 
-- 在 .NET 应用中做分类、回归、聚类预测
-- 在 C# 中运行目标检测、语音识别等模型
-- 用 LoRA 微调或训练强化学习智能体
+- 在 C#/.NET 项目中做分类、回归、聚类建模
+- 用 YOLO、SAM 等模型做图像检测与分割
+- 接入 Whisper 做语音识别、VITS 做语音合成
+- 用 LoRA/QLoRA 微调 LLM 或搭建 RAG 应用
 
 ## 场景标签
 
-`RAG` `语音识别` `目标检测` `微调` · 领域:知识与检索
+`模型训练` `微调` `RAG` `目标检测` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: ### The Most Comprehensive AI/ML Framework for .NET
+> L81: ## Installation
 > L84: dotnet add package AiDotNet
-> L97: **Requirements:** .NET 10.0 / .NET 8.0+ (or .NET Framework 4.7.1+)
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2a50c10f98d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d3d258960c6a` · [字段定义](../../DATASET.md)*

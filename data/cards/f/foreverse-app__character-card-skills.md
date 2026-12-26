@@ -2,9 +2,9 @@
 
 ⭐ 51 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/foreverse-app/character-card-skills) · [官网](https://foreverse.app) · 组织维护 · 中文 README
 
-**为角色卡作者提供 SKILL.md 技能、18 张角色卡与 AI 味检测工具**
+**为角色卡作者提供 agent 技能、18 张原创角色卡与 AI 味检测工具**
 
-面向角色扮演卡作者的资源库：包含中英两套角色卡写作技能（SKILL.md 约定，可在 Claude Code/Cursor/Codex/Gemini CLI 中运行）、47 个类型创作手册、12 张中文与 6 张英文原创角色卡（card.md 源文件 + v2 JSON + PNG 嵌入格式），以及 Python 编写的 8 维评分器与 AI 味检测脚本（Python 3.9+，无第三方依赖）。卡片可导入 SillyTavern 与 Foreverse。README 记录了 LLM 评审盲测实验（判定一致率 86%、正确率 12%）作为规则化方法论的依据，并声明技能基于中英文社区数据分别校准。
+面向角色扮演卡（character card）作者的技能与内容仓库：包含四个 SKILL.md 技能（中文原生与英文原生写卡技能、聊天质量诊断、语料风格融合），47 个题材 playbook、封面风格指南与标注示例卡；18 张原创卡（12 中 6 英）以 card.md 源文件、v2 JSON 与 PNG 内嵌三种格式发布，可导入 SillyTavern、Foreverse 及任何 chara_card_v2/v3 前端。附带 Python 3.9+ 零第三方依赖的打分、AI 味扫描与格式转换工具，CI 在每次 push 时回归测试。技能经 git clone 后在 Claude Code/Cursor/Codex/Gemini CLI 中运行，Foreverse 应用内建同一套技能。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 中英两套独立校准的写作技能与 47 个类型创作手册
-- 18 张原创角色卡同时提供 card.md、v2 JSON 与 PNG 嵌入格式
-- 8 维评分器（中/英各自校准）与独立的 AI 味检测脚本
-- 工具无第三方依赖（Python 3.9+），CI 在每次推送时自动评分与往返转换
+- 四个自包含 SKILL.md 技能，遵循开放 SKILL.md 约定，可在 Claude Code/Cursor/Codex/Gemini CLI 运行
+- 18 张原创角色卡同时提供 v2 JSON 与 PNG 内嵌格式，含 lorebook 与备选问候
+- 8 维打分器（中/英各自校准）与确定性 AI 味检测器，Python 3.9+ 零第三方依赖
+- 基于盲评实验建立规则化写卡纪律与反抄袭滑窗检查工具
 
 ## 适用场景
 
-- 在 Claude Code 等 agent 环境中按方法论撰写角色卡
-- 用评分器给角色卡打分并检查红线项
-- 把现成 PNG 卡导入 SillyTavern 或手机端前端
-- 检测文本中的 AI 味模式
+- 用 agent 技能辅助撰写符合社区规范的角色卡
+- 把现成 PNG/JSON 角色卡导入 SillyTavern 或手机端使用
+- 诊断'聊起来感觉不对'的角色卡并按症状表修改
+- 用检测器扫描文本中的 AI 味模式
 
 ## 场景标签
 
-`提示工程` `AI 写作` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: Agent skills, 18 original character cards, and calibrated AI-flavor detectors for roleplay card authors — including,
-> L16: |`skills/character-card-author/`|The Chinese-native authoring skill: four-axis positioning → 47 genre playbooks → f
-> L21: |`tools/`|`score_card.py` (8-dimension scorer, zh calibration) · `score_card_en.py` (8-dimension scorer, English ca
+> L19: |`skills/character-card-author/`|The Chinese-native authoring skill: four-axis positioning → 47 genre playbooks → f
+> L24: |`tools/`|`score_card.py` (8-dimension scorer, zh calibration) · `score_card_en.py` (8-dimension scorer, English ca
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `7b6345aee6f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `657ff12ad0fc` · [字段定义](../../DATASET.md)*

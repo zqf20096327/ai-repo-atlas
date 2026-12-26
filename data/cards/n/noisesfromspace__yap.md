@@ -2,15 +2,15 @@
 
 ⭐ 34 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
 
-**把 LLM agent 会话放进可编辑 Neovim 缓冲区的编码助手**
+**让 LLM agent 对话成为可编辑 Neovim 缓冲区的编码代理插件**
 
-一个以 Neovim 缓冲区为交互界面的 LLM agent：整个对话是一个可编辑的 Markdown 会话文件，用户可以删除消息、修改回复、撤销后用 :YapFork 分叉出新的会话方向。agent 内置读写文件、运行 bash、抓取 URL 与委派子 agent 的工具，支持 MCP 扩展、运行中转向（steer/queue）、中途切换模型、模板与技能、Run/Deny 审批与 Linux bubblewrap 沙箱。前端为 Lua、后端为 Go（yap serve），需 Neovim 0.13+、Go 与 ripgrep，凭据通过环境变量引用。
+以 Neovim 插件形式提供的 LLM agent：对话即 Markdown 缓冲区，用户可直接编辑、删除消息或撤销来改变 agent 走向，并可用 :YapFork 分叉会话。Agent 内置读写文件、运行 bash、抓取 URL、委派子 agent 等工具，支持 MCP 扩展、流式回复、运行中转向（steer/queue）与会话内切换模型。架构为 Lua 前端加 Go 后端（yap serve）。需要 Neovim 0.13+、Go 编译后端与 ripgrep；Linux 上可选 bubblewrap 沙箱，无沙箱时 bash 不受隔离运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 会话即 Markdown 文件：编辑/删除/撤销直接决定后续对话内容，:YapFork 分叉会话
-- 内置工具：读写文件、运行 bash、抓取 URL、委派带独立会话文件的子 agent，只读调用可并发
-- 运行中转向：# @steer / # @queue 消息、运行中切换模型、winbar 显示任务/模型/花费/上下文用量
-- Run/Deny 审批、密钥路径拦截，Linux 上 bubblewrap 沙箱与可选会话 jail
+- 对话即可编辑 Markdown 缓冲区，编辑/撤销/分叉会话均生效
+- 内置文件读写、bash、URL 抓取与子 agent 委派工具，只读调用可并发
+- 支持 steer/queue 运行中转向与会话内切换模型，winbar 显示任务、花费与上下文用量
+- 原生接入 OpenAI、Anthropic、Gemini、DeepSeek，兼容 OpenAI 兼容端点与 MCP
 
 ## 适用场景
 
-- 在 Neovim 中以对话方式让 agent 修改代码与执行命令
-- 以编辑文本的方式回溯、修改并分叉 agent 对话方向
-- 通过 MCP 服务器扩展网页搜索、GitHub、浏览器控制等工具
-- 在 Linux 沙箱/jail 中受限运行 agent 会话
+- 在 Neovim 里用对话驱动 agent 修改代码文件与执行命令
+- 通过编辑对话内容回溯或改变 agent 的工作方向
+- 用 MCP 扩展网页搜索、GitHub 操作等工具能力
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: An LLM agent whose conversation is an editable Neovim buffer. Yap can edit
-> L100: 2. Configure a provider in `${XDG_CONFIG_HOME:-$HOME/.config}/yap/settings.json`:
-> L128: Native providers include OpenAI, Anthropic, Gemini, and DeepSeek. Other
+> L63: Built-in tools read and edit files, run bash, fetch URLs, and delegate work
+> L90: You need Neovim 0.13 or newer, Go to build the backend, and `rg` (ripgrep) on
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f6bf8cae3edb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ea43e849fb13` · [字段定义](../../DATASET.md)*

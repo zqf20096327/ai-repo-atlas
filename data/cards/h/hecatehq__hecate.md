@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
-**面向个人操作者的 AI 工作区与运行时：统一管理模型、代理与审批**
+**面向操作者的本地 AI 工作区与运行时：统一管理模型、代理与审批**
 
-用 Go 编写的开源 AI 工作区与运行时，以本地控制平面形式运行：提供模型网关（OpenAI 兼容 Chat Completions 与 Anthropic 形状 Messages、故障转移、用量统计）、React 操作台、原生任务 agent_loop、外部编码代理 CLI 的 ACP 监督会话、审批与 Git diff 审查、OpenTelemetry 可观测性。可通过桌面应用、源码或 Docker 运行，状态默认存本地、网关绑定回环地址。声明处于 pre-1.0，尚非生产稳定基础设施。
+用 Go 编写的开源 AI 工作区与运行时，可在桌面应用、源码或 Docker 中运行，作为个人代理工作的控制平面。核心子系统包括：模型网关（OpenAI 兼容 Chat Completions 与 Anthropic 形态 Messages、故障转移、限速、用量可见性）、React 操作台 UI、原生任务运行时（agent_loop、审批、沙箱策略、工件）、外部代理 CLI 的 ACP 会话监督（含 Git diff 审查），以及 OpenTelemetry 可观测性。状态默认本地存储、网关绑定 loopback。README 声明为 pre-1.0，尚非生产级稳定基础设施。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 本地模型网关：OpenAI 兼容与 Anthropic 形状 API、故障转移、限流与用量可见性
-- 外部代理监督：Codex、Claude Code、Cursor Agent、Grok Build 的本地 ACP 会话与审批
-- 原生任务运行时：agent_loop、Work policy、定时调度、审批与重试/恢复
-- OpenTelemetry 追踪/指标/日志与本地 trace 视图
+- 模型网关：OpenAI 兼容与 Anthropic 形态接口、failover、限速、provider 健康检查
+- 外部代理监督：通过 ACP 会话管理 Codex/Claude Code/Cursor Agent/Grok Build 等本地 CLI，含审批与 Git diff 审查
+- 原生任务运行时：agent_loop、Work 策略、阻断式审批、重试/恢复、MCP 工具集成
+- OpenTelemetry 轨迹/指标/日志与路由报告
 
 ## 适用场景
 
-- 在一台机器上统一路由多个模型提供商并查看用量
-- 监督本地编码代理 CLI 的执行并审批风险操作
-- 为 ACP 兼容编辑器提供带策略与证据链的任务运行时
-- 以项目为单位组织代理工作并留存 diff 与 trace 证据
+- 在本机集中管理多个模型 provider 与 API 路由
+- 监督外部编码代理 CLI 的运行并审批高风险操作
+- 为项目建立代理任务队列、策略与证据追踪
 
 ## 场景标签
 
-`模型网关` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
+`模型网关` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L41: Hecate is an AI workspace and runtime for people who want one place for
+> L22:  AI workspace and runtime for projects, chats, providers, and supervised agents.
 > L58: - **Gateway:** one local API for OpenAI-compatible Chat Completions,
-> L95: |**Is Hecate a model gateway?**|Yes, but the gateway is one subsystem. It exists so chats, tasks, external tools, a
+> L65: - **External Agent supervision:** long-lived local ACP sessions for coding-agent
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `c08301430c84` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1f958fdfa13a` · [字段定义](../../DATASET.md)*

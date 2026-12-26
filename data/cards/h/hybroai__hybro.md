@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
 
-**面向开发者的多 Agent 互操作平台：连接、协调与审查 AI agent**
+**开源 AI 代理互操作平台：连接本地与远程代理协作**
 
-开源的 agent 互操作性基础设施：基于 A2A 协议实现本地与远程 agent 间协议无关的消息路由，开发者可部署、协调并检查自主 agent 集群。技术栈为异步 FastAPI 后端加 Next.js 仪表盘，提供实时 SSE 消息流、多 agent 回合时间线、A2A Agent Inspector、执行房间管理与检查规则（Allow/Deny/Ask）。单镜像容器内含 UI、API、MCP 网关、MongoDB 及五个内置 agent；模型提供方需在浏览器中配置，未配置时仅 Echo Agent 与 MCP 可用。
+Hybro AI 是面向开发者与团队的开源代理互操作基础设施：基于异步 FastAPI 后端与 Next.js 仪表盘，围绕 Agent2Agent（A2A）协议实现独立构建的本地与远程代理间的消息路由、协作执行与实时检查。单个容器镜像包含 UI、API、MCP 网关、MongoDB 与五个内置代理，浏览器中完成模型提供方配置；支持执行房间编组、SSE 流式消息、检查规则（Allow/Deny/Ask）与客户端 token 鉴权，可自托管并经反向代理部署到服务器。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 基于 Agent2Agent (A2A) 开放协议的标准化 agent 间通信
-- 单镜像运行 UI、API、MCP 网关、MongoDB 与内置 agent
-- 实时 SSE 流式消息与交互式 A2A Agent Inspector
-- 检查规则与 Inbox 人工审批：客户端会话步骤需 owner 批准
+- 基于 Agent2Agent（A2A）协议的标准化代理间通信与消息路由
+- 单镜像容器运行 UI、API、MCP 网关、MongoDB 与五个内置代理
+- MCP 网关提供 Claude Code、Cursor、Codex、VS Code 等客户端接入片段
+- 检查规则与 Inbox 人工审批控制代理调用
 
 ## 适用场景
 
-- 让独立构建的多个 agent 组队协作完成多步任务
-- 通过 MCP 客户端（Claude Code/Cursor 等）接入 agent 网络
-- 将 Hybro 部署到服务器并经反向代理统一管理 agent 访问
+- 把本地设备代理与云端代理服务接入同一网络协同完成多步任务
+- 通过 MCP 从 Claude Code/Cursor 等客户端向代理发送工作
+- 团队内按子网（子网）分组注册与管理自有 A2A 代理
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`多智能体` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L16: Hybro AI is open-source interoperability infrastructure for AI agents. It lets independently built local and remote
 > L23: Hybro AI allows developers and teams to deploy, coordinate, and inspect clusters of autonomous AI agents. Powered b
+> L27: - **Native Agent Interoperability**: Built around the open Agent2Agent (A2A) protocol for standardized inter-agent 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e5c5dacd9cb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9a2ff89ccd85` · [字段定义](../../DATASET.md)*

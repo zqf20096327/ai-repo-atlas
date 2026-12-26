@@ -2,9 +2,9 @@
 
 ⭐ 77 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
 
-**通过 OData 把 1C 数据库接入 MCP 客户端的只读优先连接器**
+**通过 OData 将 1C:Enterprise 数据库连接到 MCP 客户端的 MCP 服务器**
 
-运行在本机的 MCP 服务器，通过 1C:Enterprise 标准的已发布 OData 接口让 Claude Desktop、ChatGPT(Codex)、Cursor、VS Code、LM Studio/Ollama 等客户端查询 1C 会计、贸易、零售与综合自动化等配置的数据。提供 102 个工具（48 读取 + 54 写入），默认只读，写入需 READ_ONLY=false 与库级 ODATA_WRITABLE 两个独立开关，且写入前强制预览并按 operationId 确认。1C 侧无需安装扩展或修改配置，仅需发布 OData；数字由 1C 计算，模型负责转述。依赖 Node.js 22+，以 npx 一行配置接入，另提供 HTTP+token 方式。
+这是一个 MCP 服务器，运行在用户本地计算机上，通过 1C:Enterprise 中已发布的 OData 接口，为 Claude、ChatGPT (Codex)、Cursor、VS Code、LM Studio 等 MCP 客户端提供对 1C 数据库的访问。提供 111 个工具（51 个读取/分析 + 60 个写入），自动识别数据库配置（会计 3.0、贸易管理 11、零售 3.0、综合自动化 2.6、ERP 2 等）。默认只读，写入需要两个独立的标志，并在创建文档之前进行预览。通过 `npx -y 1c-odata-mcp` 一行命令安装；在 1C 本身中无需安装任何组件，只需要已发布的 OData。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 102 个 MCP 工具，按 read/write 前缀命名，全部声明 outputSchema
-- 默认只读，写入需两个独立开关且默认先预览、按 operationId 确认
-- 自动识别 1C 配置类型，按配置提供适配工具
-- 内置 4 个只读 MCP prompts 场景（晨报/月结/销售分析/对账单）
+- 111 个 MCP 工具（51 个读取/分析，60 个写入），具有 outputSchema
+- 默认只读，写入需要两个独立的标志，并带有 confirm=true 的预览
+- 自动识别数据库配置；支持 Accounting 3.0, UT 11, Retail 3.0, KA 2.6, ERP 2
+- 通过 Ollama/LM Studio 支持本地模型，且数据不会离开本地网络
 
 ## 适用场景
 
-- 在 Claude Desktop 里用自然语言查询应收款、门店库存等 1C 数据
-- 让 AI 助手检查月结前的未过账凭证与红字余额
-- 通过预览确认方式由 AI 创建仓库、销售、采购单据
-- 用 Ollama 本地模型查询 1C，数据不出内网
+- 通过在对话中向 AI 提问来获取应付账款、门店库存余额、月度结账状态
+- 在 Claude Desktop 中使用现成的场景（早间汇报、销售分析、对账单）
+- 通过本地模型处理 1C 数据而不将其传输到云端
 
 ## 场景标签
 
@@ -39,7 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Подключите ИИ к своей 1С без изменения конфигурации.** Это MCP-сервер: он запускается у вас на компьютере и даёт
-> L116: MCP-клиент (Claude, Codex, Cursor…) ⇄ stdio ⇄ 1c-odata-mcp на вашем компьютере ⇄ HTTPS, OData ⇄ ваша база 1С
+> L118: MCP-клиент (Claude, Codex, Cursor…) ⇄ stdio ⇄ 1c-odata-mcp на вашем компьютере ⇄ HTTPS, OData ⇄ ваша база 1С
+> L162: 111 инструментов (51 чтение/аналитика + 60 записей): обзор по конфигурациям — **docs/TOOLS.md**, все
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `80e2f6d64208` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1727827ebd91` · [字段定义](../../DATASET.md)*

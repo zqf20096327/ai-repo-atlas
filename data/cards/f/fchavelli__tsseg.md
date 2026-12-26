@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
 
-**时间序列分割 Python 库：统一 API 提供 50 种检测器**
+**给数据科学家的时间序列分段工具库：变点/状态/在线检测**
 
-面向时间序列分割任务的 Python 库，围绕三个问题组织：变点检测（输出分段起始索引）、状态检测（输出逐点状态标签）、在线检测（逐点到达时的告警事件）。50 个检测器从经典统计方法到神经网络统一在 scikit-learn 风格 API 之下，支持 NumPy 数组、pandas Series/DataFrame 输入，提供 F1、Covering、ARI、SMS 等评估指标与 TSB-SEG 基准。核心轻量安装，部分检测器需 Numba、PyTorch、Prophet 等可选扩展；许可证为 AGPL-3.0，且多个内嵌组件的再分发许可未经验证。
+提供 scikit-learn 风格 API 的 Python 时间序列分段库，覆盖 50 个检测器，回答三类问题：变点在何处、每点属于哪个可复现状态、在线何时告警。输入 NumPy 数组、pandas Series 或 DataFrame，检测器统一接口、统一指标（F1、Covering、ARI、SMS）评估，含引导/非引导两种模式；部分神经网络或重型检测器需安装可选依赖（PyTorch、Prophet 等）。基于 AGPL-3.0 发布，部分内置算法再分发许可状态未核实。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 50 个检测器统一 scikit-learn 风格 API，覆盖变点、状态、在线三类任务
-- 支持 guided/non-guided 两种模式（已知或未知分段数）
-- 内置 F1、Covering、ARI、SMS 等指标与 TSB-SEG 基准（26 检测器、592 序列）
-- 浏览器交互式 demo 与 Colab/Binder notebook
+- 50 个检测器（28 离线变点、12 在线、10 状态）统一在同一 API 下
+- scikit-learn 风格 fit_predict 接口，支持 NumPy/pandas 输入
+- 附带评估指标集（Covering、ARI、SMS 等）与 TSB-SEG 基准（592 条序列）
+- 浏览器内交互式 demo 与 Colab/Binder notebook，无需本地安装
 
 ## 适用场景
 
-- 对传感器或生理信号记录做变点与状态分割
-- 按统一指标横向评估多种分割算法
-- 对流式数据在线检测行为变化并告警
+- 对人体活动、生理等多元传感器记录做分段与状态标注
+- 工业/能源监测中在线检测工况变化并触发告警
+- 比较和评估不同变点检测方法的表现
 
 ## 场景标签
 
- · 领域:机器学习/时间序列分析
+ · 领域:时序分析/机器学习工具库
 
 ## 证据(README 行号)
 
 > L5:  Change points, recurring states and online alarms: 50 detectors behind one scikit-learn-style API
+> L22:  Published at ECML-PKDD 2026 (Demo Track, Naples): tsseg: An Interactive Toolkit for Time Series Segmentation, Lect
 > L38: The detectors, from classic methods to neural networks, are used in the same way
-> L45: pip install "tsseg[accelerators]"
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1f15af6b09d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3b33c7b13345` · [字段定义](../../DATASET.md)*

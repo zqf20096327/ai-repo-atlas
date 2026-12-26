@@ -2,9 +2,9 @@
 
 ⭐ 70 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chryzxc/herm) · [官网](https://herm-desktop.vercel.app) · 个人维护
 
-**为 Hermes Agent 提供的 macOS 原生工作台客户端**
+**为 Hermes Agent 提供的原生 macOS 工作区客户端**
 
-Herm 是 macOS 14+ 的原生 Swift 应用，作为 Hermes Agent 的本地工作区：通过刘海/灵动岛查看需审批或已完成的运行，最多三列分栏聊天，检查器展示每步工具调用、子代理、令牌与耗时；内置 Chromium 浏览器共享、iOS/Android 模拟器标注、GitHub PR/Issue 审查与分栏 diff、看板任务、日历定时运行与用量统计。连接本地、远程、SSH 或 Cloud 网关，应用本身无遥测；非官方社区项目。
+Herm 是 Hermes Agent 的非官方原生 macOS 桌面工作区（Swift 6，MIT）：从刘海屏区域追踪 agent 运行状态并处理审批，支持多列聊天、bot 群组、语音模式、共享 Chromium 浏览器、iOS/Android 模拟器标注、GitHub PR/Issue 审查与分屏 diff、Kanban 任务、日历排程与自动化记录。本体不运行模型，由 Hermes Agent 经 gateway 执行 agent；提供 DMG 安装包与源码构建，需 macOS 14+。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ Herm 是 macOS 14+ 的原生 Swift 应用，作为 Hermes Agent 的本地工作�
 
 ## 能力要点
 
-- 刘海/灵动岛显示会话审批、运行状态与 provider 配额
-- 分栏聊天加检查器：Timeline 工具调用、子代理、令牌与费用统计
-- 与 agent 共享 Chromium 浏览器，支持 iOS/Android 模拟器截图标注
-- GitHub PR/Issue 审查、看板任务与定时自动化
+- 刘海/顶部岛显示会话状态、provider 配额与重置时间
+- 多列聊天与 Timeline 检视工具调用、子 agent 的 token 与耗时
+- 共享 Chromium 浏览器与 iOS Simulator/Android Emulator 标注回传
+- GitHub PR/Issue 审查、分屏 diff、Kanban 与定时自动化
 
 ## 适用场景
 
-- 在一个桌面工作区同时监控和审批多个 agent 运行
-- 通过 split diff 审查 agent 产生的 GitHub 变更
-- 把任务分配给不同网关上的 bot 并用看板和日历跟踪
+- 在 Mac 上集中管理多个 Hermes agent 会话与审批
+- 通过分屏 diff 审查 agent 产生的 GitHub 改动
+- 用日历与自动化按计划调度 agent 运行并追踪用量成本
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L9: **Herm is a native macOS workspace for Hermes Agent.** Start a conversation from the screen edge, return to your wor
-> L130: Hermes Agent runs the agents and owns sessions, profiles, memory and schedules. Herm keeps local preferences, queu
+> L134: Hermes Agent runs the agents and owns sessions, profiles, memory and schedules. Herm keeps local preferences, queu
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ce3d4955affa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `535bc2835e17` · [字段定义](../../DATASET.md)*

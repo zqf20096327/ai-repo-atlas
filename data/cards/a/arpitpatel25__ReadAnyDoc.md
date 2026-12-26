@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护 · 中文 README
 
-**开源文档解析与 IDP 库：带引用的 Reducto 替代**
+**面向 LLM 的开源文档解析与智能文档处理库，附引用标注**
 
-ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件，返回 Markdown、表格、typed blocks 或按用户 schema 提取的字段，每个值附页面上位置的词级引用。围绕模型的引擎补充版面、表单字段、页眉页脚与表格校验；不打印成单词的是非题标记低置信。以 Python 库、CLI、Reducto 兼容 HTTP 服务器（改动一个 URL 即接入现有 Reducto 集成）及 MCP 服务器形式提供。默认用自有 Claude API key 运行；速度为每页 20-50 秒，且尚不读取条形码与图表。
+ReadAnyDoc 以视觉模型逐页读取 PDF、扫描件、照片和 Office 文件，返回带词级引用的类型化块、表格、Markdown 或按用户 schema 抽取的字段。模型外围有引擎层，补充块类型与位置、表单字段、页眉页脚、表格校验与引用框。以 Python 库、CLI、Reducto 兼容 HTTP 服务器及 MCP 服务器形式提供；默认用 Claude Haiku，也支持 OpenAI 或经 Ollama/vLLM 的本地模型。引擎模式需在本地 CPU 跑布局与 OCR 模型；速度约 20-50 秒/页。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件
 
 ## 能力要点
 
-- 每个提取值附页面上 bounding box 的词级引用
-- Reducto 兼容 API 服务器，现有集成改一个 URL 即可用
-- MCP 服务器接入 Claude Code/Claude Desktop，提供 parse_document 与 extract_fields 工具
-- 支持 Claude、OpenAI 或 Ollama/vLLM 本地视觉模型作为解析模型
+- 每个抽取值附带页面上位置的引用框
+- 兼容 Reducto HTTP API，改动 URL 即可接入既有集成
+- 支持 Claude/OpenAI/Ollama/vLLM 等多种模型后端
+- 以 Python 库、CLI、服务器与 MCP 服务器多种形态提供
 
 ## 适用场景
 
-- 发票、银行流水、保险理赔表单转 JSON/CSV 并保留引用
-- 为 RAG 流水线把 PDF 转成带页码的分块
-- 把 LangChain/LlamaIndex 文档加载换成本地解析
-- 在 Claude/Cursor 等助手内解析本地文件
+- 把发票、银行对账单、理赔表单抽取为带引用的 JSON
+- 为 RAG 流水线生成带页码的文档分块
+- 在 Claude Code/Claude Desktop 中以 MCP 解析本地文档
+- 以自托管服务器替代 Reducto API 端点
 
 ## 场景标签
 
-`文档解析` `RAG` `OCR` · 领域:知识与检索
+`文档解析` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L7: **Reducto, but open source.** ReadAnyDoc is open-source document parsing for LLMs, a Reducto alternative:
 > L35: ReadAnyDoc reads every page of a PDF, scan, photo or Office file with a vision model (Claude Haiku 5.5 by default;
-> L39: form fields, headers and footers, table checks, word-level citations. It runs as a Python library or as a server
+> L37: models; the benchmark numbers are for the default) and returns typed blocks, tables, Markdown, or the fields of you
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `01c36b2d260d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4590b370d16` · [字段定义](../../DATASET.md)*

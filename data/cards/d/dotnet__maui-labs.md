@@ -2,9 +2,9 @@
 
 ⭐ 253 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dotnet/maui-labs) · [官网](https://dot.net/maui) · 组织维护
 
-**.NET MAUI 实验性工具与扩展包集合，服务跨平台应用开发者**
+**.NET MAUI 实验性工具与扩展包集合，供开发者构建跨平台应用**
 
-微软维护的 .NET MAUI 实验性预发布项目仓库，托管多个独立交付的组件：`maui` CLI（环境诊断、Android/iOS 模拟器与 SDK 管理、应用自动化）、Comet MVU UI 框架、DevFlow 测试调试自动化工具包、Linux GTK4/macOS AppKit/WPF 等平台后端、AI 扩展、浏览器端 Essentials 与测试生命周期支持。AI 相关部分包括：`Microsoft.Extensions.AI` 的源生成工具绑定、设备端聊天/嵌入 API（走 Apple Intelligence、Windows AI、Gem Nano 等系统能力）、面向 AI agent 的 MCP server 与 Copilot 技能安装。所有包均声明为实验性质，不适用 MAUI 官方支持政策，API 可能在版本间变动。
+微软维护的 .NET MAUI 实验性预发布项目仓库，托管多个可独立发布的产品：maui CLI（环境诊断、Android SDK/JDK 管理、模拟器管理、应用自动化）、Comet MVU UI 框架、DevFlow 测试调试与自动化工具集（含 MCP server）、Linux GTK4/macOS AppKit/WPF 等平台后端、浏览器 Essentials 实现、设备端 AI API（Essentials.AI）与测试生命周期支持。所有包均为实验性质，API 可能随版本变更，不在 .NET MAUI 支持政策覆盖范围内。
 
 ## 筛选速览
 
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- `maui` CLI 提供环境诊断、SDK/模拟器管理与 DevFlow 自动化
-- DevFlow 含视觉树检查、截图、网络监控与面向 AI agent 的 MCP server
-- AI Attributes 通过 [ExportAIFunction] 源生成 AI 可调用工具
-- Essentials.AI 提供设备端聊天完成、嵌入与工具调用 API
+- maui CLI 提供环境诊断、Android SDK/JDK 管理、模拟器与设备管理
+- DevFlow 提供应用自动化、视觉树检查、截图、网络监控与 MCP server
+- Essentials.AI 提供设备端聊天补全、嵌入与工具调用 API（Apple Intelligence/Windows AI/Gemini Nano）
+- 提供 Linux GTK4、macOS AppKit、WPF 等替代平台后端
 
 ## 适用场景
 
-- 为 MAUI 应用接入设备端聊天/嵌入能力
-- 用 DevFlow 对 Android/iOS/macOS 应用做自动化检查与调试
-- 在 Linux 或 WPF 桌面上以原生后端运行 MAUI 应用
-- 搭建单项目结构的设备端测试流程
+- 为 MAUI 项目配置开发环境并管理 Android 模拟器与设备
+- 对 MAUI 及原生 .NET 移动应用做自动化测试与运行时调试
+- 让 MAUI 应用运行在 Linux、原生 macOS AppKit 或 WPF 桌面
+- 在 MAUI 应用中接入设备端 AI 聊天与嵌入能力
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:软件开发工具/跨平台框架
 
 ## 证据(README 行号)
 
 > L3: Experimental packages and tooling for .NET MAUI. This repository hosts pre-release projects that are in active devel
-> L17: |AI Extensions|Source-generated `Microsoft.Extensions.AI` tool bindings for MAUI and .NET apps.|
+> L13: |Cli|`maui` global tool for environment diagnostics, device management, Apple/Android setup, app automation, and ra
 > L22: |Essentials.AI|On-device AI APIs for chat completion, embeddings, and tool calling in MAUI apps.|
+> L79: - **MCP server** for AI agent integration (via `maui devflow mcp`)
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `e930b0531b38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `78c52f9caab8` · [字段定义](../../DATASET.md)*

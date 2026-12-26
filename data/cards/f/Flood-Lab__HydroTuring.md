@@ -1,16 +1,16 @@
 # Flood-Lab/HydroTuring
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护 · 中文 README
 
-**检验 AI 水文模型是否守恒质量/能量/动量的基准**
+**检验 AI 水文模型是否守恒质量、能量与动量的基准**
 
-HydroTuring 是一个面向 AI 水文模型的物理守恒基准：任何模型经 /io 契约接入后，接受 40 个探针（质量 27、能量 7、动量 6）的检验，全部通过才判定 PASS。仓库内置多个故意违反守恒的模型用于验证探针的捕获能力，每个探针需通过精确守恒参考模型并捕获对应坏模型后才能合并。贡献者合并一个探针或提交五个被接受的模型提案可获论文共同署名，通过 CLI（ht 命令）运行评测。
+面向 AI 水文模型的物理守恒基准套件：模型经由 /io 契约接入，被 41 个探针（28 个质量、7 个能量、6 个动量）检验水量、能量收支是否闭合、汇流是否守恒动量，全部探针通过才判定 PASS。仓库内置多个故意不守恒的 broken 模型，探针须通过精确守恒参考模型并捕获对应的 broken 模型才能合并。社区可通过 Discord 提交探针或模型，合并的探针与获采纳的模型提案可获得论文署名。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@ HydroTuring 是一个面向 AI 水文模型的物理守恒基准：任何模型�
 
 ## 能力要点
 
-- 40 个守恒探针：质量 27、能量 7、动量 6
-- 通过 /io 契约接入任意 AI 水文模型并输出判定与理由
-- 内置 reference_cheater 等故意违约模型验证探针有效性
-- 合并探针或五个被接受模型提案可获论文署名
+- 41 个探针覆盖质量、能量、动量三类守恒检验
+- 内置 reference_cheater 等故意破缺模型用于反作弊验证
+- 模型经由 /io 契约接入，要求报告绝对存储状态而非趋势
+- 提供 ht run / ht list 命令行工具
 
 ## 适用场景
 
-- 评测我的 AI 水文模型是否满足水量/能量/动量守恒
-- 为基准提交新的守恒检验探针
-- 提交待评测的水文模型加入论文
+- 评估我的水文 AI 模型水量与能量收支是否闭合
+- 为新提出的物理守恒探针贡献并署名论文
+- 检验模型在极端降雨、干旱等反事实情景下的物理一致性
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ HydroTuring 是一个面向 AI 水文模型的物理守恒基准：任何模型�
 
 > L12: A benchmark that asks one question of any AI hydrologic model: **does it
 > L41:  Any AI hydrologic model enters through the /io contract, HydroTuring probes it against mass, energy and momentum, 
-> L35: $ ht run --model reference_bucket --probe mass/catchment-closure
+> L59: Forty-one: twenty-eight under mass, seven under energy and six under momentum.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `eb2484f08113` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e533de88dbda` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 252 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DingoOz/llm-visuals) · 个人维护
 
-**终端仪表盘：实时监控本机运行的 LLM 推理服务器**
+**本地 LLM 终端实时仪表盘：展示 tok/s、TTFT、GPU 与 MoE 路由**
 
-以 Rust 编写的 truecolor 终端 TUI 仪表盘，自动探测本机已运行的推理服务器（llama-server、ollama、vLLM、SGLang、TGI 等十余种），读取其计数器与 NVIDIA/AMD/Intel GPU 遥测，实时显示 tok/s、TTFT、GPU 负载与显存、上下文填充、投机解码接受率、各层在 GPU 上的分布，配合小型服务端补丁还可显示 MoE 模型的专家路由。支持 Linux/macOS/Windows，x86-64 与 ARM64，提供预编译二进制，含无需服务器的演示模式。
+Rust 编写的 TUI 仪表盘，自动探测本机已运行的推理服务器（llama.cpp、ollama、vLLM、SGLang 等），读取其计数器与 NVIDIA/AMD/Intel GPU 遥测，展示 tok/s、TTFT、GPU 负载与显存、上下文填充、投机解码接受率、各层所在 GPU；加服务器补丁后可显示 MoE 专家路由。需 Rust 工具链编译，或使用 release 预编译二进制；支持 Linux/macOS/Windows，另有无服务器依赖的演示模式。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 自动探测本地推理服务器并解析 GGUF 头读取架构
-- 显示 tok/s、TTFT、上下文填充与投机解码接受率
-- 配合服务端补丁可查看 MoE 专家路由
-- 支持 NVIDIA/AMD/Intel/Apple silicon GPU 遥测面板
+- 自动探测推理服务器：扫描进程、解析命令行与 GGUF 头获取模型路径、端口、上下文
+- 展示 tok/s、TTFT、GPU 负载/显存、上下文填充、投机解码接受率、层级分布
+- 补丁后可显示 MoE 模型逐 token 专家路由
+- 提供 --demo 合成模式，无服务器也能运行
 
 ## 适用场景
 
-- 本地跑 llama.cpp/Ollama/vLLM 时实时观察吞吐与首 token 延迟
-- 排查模型推理时的 GPU 负载与显存占用
-- 观察 MoE 模型每个 token 的专家路由分布
+- 本地运行 llama-server 时监控推理吞吐与首 token 延迟
+- 观察 GPU 利用率、显存与 PCIe 流量随请求变化
+- 查看 MoE 模型每 token 的专家路由分布
+- 多 GPU 机器上查看各层分布情况
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **A live terminal dashboard for the LLM running on your machine.**
-> L5: It finds the inference servers you already have up (llama.cpp `llama-server`,
-> L10: acceptance, which layers are busy on which GPU, and, with a small server patch,
+> L26: Requirements: a Rust toolchain (1.75+), `nvidia-smi` for NVIDIA GPU panels,
+> L52: The dashboard auto-detects the server: it lists GPU compute processes, scans
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e34af828f205` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ce334b1344ce` · [字段定义](../../DATASET.md)*

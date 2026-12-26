@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
-**为 Claude Code 提供跨终端的 agent 实时树状监控侧边栏**
+**给 Claude Code 用的终端侧栏：跨终端树状管理 agent**
 
-以 Claude Code 插件形式安装的终端侧边栏，将当前会话及最多 64 个 agent 展示为实时树，跨所有打开终端汇总；支持停止/重定向子 agent、切换模型与 effort、查看 token 限额、prompt cache 倒计时与一键 compact。提供 reports、files、log、cost、terminals 五个标签页。可选将简单任务交给本地模型（Ollama、LM Studio）。安装依赖 Claude Code 2.1.326+，每日自检更新。
+以 Claude Code 插件形式安装的终端侧栏，将当前会话及所有打开终端中的 agent 以实时树显示，最多可同时展示 64 个。提供停止/转向运行中的子 agent、切换模型与 effort、单 agent 成本上限、上下文剩余 token 显示与手动 compact、prompt cache 过期倒计时；对完成的 agent 校验文件变更与测试结果，未通过者标 ⚠ 并可一键 Follow up。可选将简单任务交给本地模型（Ollama/LM Studio）以节省 token。依赖 Claude Code 2.1.326+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 跨终端实时 agent 树，最多同时显示 64 个 agent
-- prompt cache 倒计时与一键 compact
-- 停止/重定向子 agent、切换模型与 effort
-- 可选将简单任务交给本地模型（Ollama/LM Studio）
+- 跨终端实时树状展示最多 64 个 agent 的状态
+- 校验完成 agent 的文件变更与测试结果，失败可 Follow up
+- 卡住的 agent 在第 4 次重试或触及成本上限时先询问用户
+- 本地模型探测（127.0.0.1:11434/1234）与 local_model 工具接入
 
 ## 适用场景
 
-- 并行运行多个 Claude Code 子 agent 时统一监控与干预
-- 在 prompt cache 过期前发送消息或 compact 以省 token
-- 查看各会话的成本与日志
-- 将简单任务分配给本地模型节省 token
+- 同时跑多个 Claude Code 子 agent 时集中监控与干预
+- 核查 agent 声称完成的任务是否真的改了文件、过了测试
+- 关注 token/成本消耗并在 cache 过期前及时行动
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`多智能体` `编码 Agent` `LLM 可观测性` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  A side pane for Claude Code that shows a session's agents as a live tree.
-> L39: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
-> L57: Needs Claude Code 2.1.326+ (prompt cache and waiting mark: 2.1.333+), tested with 2.1.355.
+> L30: Stop and correct running sub-agents, switch model and effort for them and the main session, change the look, watch 
+> L46: Optional: Claude Code hands simple tasks to your local model (Ollama, LM Studio) and saves tokens.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9d128ac49999` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8b3f76d2ca14` · [字段定义](../../DATASET.md)*

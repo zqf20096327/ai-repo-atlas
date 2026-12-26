@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
-**为 Claude Code/OpenCode 压缩重复上下文以降低 token 消耗的 CLI**
+**为 Claude Code/OpenCode 压缩重复上下文、降低 token 消耗的本地代理 CLI**
 
-TokenDefrag 是一个本地运行的 CLI 工具：通过回环代理（ANTHROPIC_BASE_URL）接入 Claude Code、通过 context hook 插件接入 OpenCode，在模型读取前缩短冗长的工具输出，并可将旧对话轮折叠为摘要；重写结果被冻结并逐字节重放以保持 prompt cache 前缀命中。默认 shadow 模式仅估算不重写，live 模式需显式开启；不带遥测，凭据原样转发不记录。另支持对 Codex CLI 与 Pi 会话做只读的离线成本估算。旧轮摘要目前仅支持 Claude Code。
+以本地代理与 CLI 形式运行的工具：在请求发送给模型前压缩冗长的工具输出、合并重复内容、按需将较旧对话轮次折叠为摘要，并保留原始输出用于恢复；API 校验失败时用原始请求重试。默认 shadow 模式只估算不改写，live 模式需显式开启。支持 Claude Code 与 OpenCode 的在线改写，另可对 Codex CLI 与 Pi 做离线只读成本估算；凭据原样转发、不记录不存储，无遥测。旧轮摘要目前仅 Claude Code 支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenDefrag 是一个本地运行的 CLI 工具：通过回环代理（ANTHROPIC
 
 ## 能力要点
 
-- Claude Code 经回环代理、OpenCode 经插件接入，重写均在本地进行
-- 重写冻结并逐字节重放以保持 prompt cache 命中
-- shadow/live 双模式，live 为 opt-in，no telemetry
-- 对 Codex CLI 与 Pi 会话提供只读离线成本估算
+- 本地代理压缩工具输出与旧轮次，凭据不记录、无遥测
+- tokendefrag estimate 对 Claude Code/OpenCode/Codex/Pi 历史做只读成本估算
+- stats 报告缓存读写分解与跳过原因，金额按列表价估算
+- shadow 模式为默认，live 改写需 opt-in
 
 ## 适用场景
 
-- 长时间调试或重构会话中减少重复上下文的 token 开销
-- 统计与估算各 agent 会话的输入与缓存成本分布
-- 在 OpenCode 中缩短大体积构建日志后再交给模型
+- 长调试或重构会话中减少重复上下文发送
+- 统计并比较不同 agent 会话的输入与缓存成本
+- 用合成基准与 mock 评测复现改写机制的效果
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ TokenDefrag 是一个本地运行的 CLI 工具：通过回环代理（ANTHROPIC
 
 ## 证据(README 行号)
 
-> L3: **Send less repeated context from Claude Code and OpenCode.**
-> L242: |How TokenDefrag sees requests|A loopback proxy via `ANTHROPIC_BASE_URL`, started by `tokendefrag claude`|A plugin
+> L6: **The Claude Code proxy runs on your machine.** Requests go to your configured provider or gateway, not to a TokenDe
+> L50: tokendefrag claude --live         # run Claude Code with rewriting enabled for this session
+> L191: Run `tokendefrag estimate` to see the breakdown for your own history. It reads the last 30 days of
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3957be389d53` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `590b475b86ea` · [字段定义](../../DATASET.md)*

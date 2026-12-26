@@ -2,9 +2,9 @@
 
 ⭐ 45 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/0xPD33/commonplace) · [官网](https://askcommonplace.app/) · 个人维护
 
-**Android 离线 AI 研究助手：从本地参考资料生成带引文回答**
+**Android 离线 AI 研究助手：本地模型从手机内资料包作答并附引用**
 
-面向 Android 的离线研究助手，从手机上存储的 Wikipedia、Wikidata、Wikivoyage 等参考包查找并撰写带引文的答案，无 INTERNET 权限、无 Google Play Services。桌面端预先切分文本并建立索引（BM25+语义检索+重排），手机一次性下载后本地检索生成。Pixel 10 的 Gemma 4 E2B 跑在 Tensor G5 NPU，其他机型经 llama.cpp 在 CPU 运行 Ling-3.0-tiny 或 MiniCPM5-2B。安装 APK 后从浏览器下载资料包导入，首次导入需约两倍文件大小的空闲存储。
+面向 Android 的离线研究助手：从手机本地存储的 Wikipedia、Wikidata、Wikivoyage 等参考资料包中检索并生成带引用的回答，应用不含 INTERNET 权限，由系统层面阻断网络。桌面端预先切分文本并构建索引，手机一次性下载导入（SHA-256 校验）。Pixel 10 上 Gemma 4 E2B 经 Tensor G5 NPU 生成（首字约 0.9 秒，约 40 tokens/s），其他手机经 llama.cpp 在 CPU 运行 Ling-3.0-tiny 或 MiniCPM5-2B。要求 64 位 ARM、Android 12+、8 GB RAM，APK 96.5 MB，资料总量上限 50 GB。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 答案逐句附引文，可点开引文查看出处与许可
-- 无 INTERNET 权限，Android 层面阻断网络
-- Pixel 10 上 Gemma 4 E2B 运行于 Tensor G5 NPU（首字约 1.3 s）
-- 混合检索：tantivy BM25 + 二值码 IVF 语义检索 + 重排
+- 无 INTERNET 权限，Android 系统层面阻断网络，完全离线运行
+- 每个回答附引用，可打开引用查看原文、署名与许可
+- Pixel 10 上 Gemma 4 E2B 在 Tensor G5 NPU 生成，其他手机经 llama.cpp 用 CPU
+- 可按资料包开关来源，含诊断页测速与本地语音输入/朗读包
 
 ## 适用场景
 
-- 在无网络环境下（飞行模式/离网设备）查询参考资料
-- 比较两个事物并获得逐句可核验的答案
-- 在 GrapheneOS 等去谷歌化系统上使用本地 AI 助手
+- 无网络环境下在手机上查询旅行、医疗、常识类问题并获得带引用的回答
+- 在 GrapheneOS 等无 Google Play Services 的设备上使用本地 AI 问答
+- 离线比对两个事物并读取 Wikidata 事实
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: Commonplace is an offline research assistant for Android. You ask a question, and it answers from Wikipedia and othe
-> L5: On a Pixel 10, Gemma 4 E2B writes the answer on the Tensor G5 NPU: the first word comes after about 1.3 seconds and 
-> L93: |Explanation, comparison, synthesis and reasoning|A comparison runs one search for each item and computes ratios fr
+> L5: On a Pixel 10, Gemma 4 E2B writes the answer on the Tensor G5 NPU: the first word comes in about 0.9 seconds and the
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `c1e0fbd6cb8a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `88adbb1c9658` · [字段定义](../../DATASET.md)*

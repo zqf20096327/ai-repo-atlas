@@ -1,10 +1,10 @@
 # HaoyueQin/dsh-better-reasoning-effort
 
-⭐ 75 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护
+⭐ 75 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HaoyueQin/dsh-better-reasoning-effort) · [官网](https://awesome-dsh-plugin.com/p/HaoyueQin/dsh-better-reasoning-effort) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 第三方模型补回推理力度与输入模态编辑的插件**
+**为 DeepSeek Harness 第三方模型配置推理等级与输入类型**
 
-DeepSeek Harness 的 web 插件：官方 Models 页编辑器对第三方模型隐藏 reasoningEfforts 与 input 声明，本插件在该页模型卡片内注入编辑块，并内置 65 条/15 厂商知识库、线协议推断与同源 /models 探测做一键 Auto-adapt，建议带置信度标签。另在 composer 模型菜单替换为 effort 滑杆、提供每模型默认力度。注入依赖官方页 DOM，官方升级会暂停注入；headers 凭据在设置文档中不脱敏。
+DeepSeek Harness 的插件：第三方模型默认缺少思考等级选择器，且手写声明需逐条查厂商文档。本插件内置覆盖 15 家厂商 108 条目的模型知识库，结合线协议推断与同源 /models 探测，通过官方 Models 页控件一键写入各模型的推理等级与输入类型（Auto-adapt），并在官方模型菜单内提供 effort 滑杆与按模型默认等级。依赖官方页面 DOM 注入，官方升级可能导致注入暂停。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ DeepSeek Harness 的 web 插件：官方 Models 页编辑器对第三方模型�
 
 ## 能力要点
 
-- 官方 Models 页卡片内编辑 reasoning effort / 输入模态，Save 提交、Cancel 回滚
-- 知识库（65 条/15 厂商）+ 协议推断 + /models 探测的一键 Auto-adapt，按置信度标注
-- composer 模型菜单内的 effort 滑杆与每模型默认力度
-- bilingual 界面，防御式注入不破坏官方页
+- 内置 108 条目 / 15 厂商知识库 + 协议推断，建议值标注置信度
+- Auto-adapt 通过官方 Models 页控件写入，随卡片 Save 提交
+- Composer 内 reasoning-effort 滑杆与按模型默认等级
+- 中英双语界面
 
 ## 适用场景
 
-- 给接入的第三方模型补上思考等级选择器
-- 让手动声明的模型开启图像输入而非默认 text-only
-- 免去手写 settings.yaml 配置块
+- 为接入 DeepSeek Harness 的第三方模型补全思考等级声明
+- 为支持视觉的模型勾选 Image 输入类型
+- 在模型菜单里快速切换各会话的推理强度
 
 ## 场景标签
 
- · 领域:LLM 基础设施/模型配置工具
+ · 领域:LLM 基础设施/工具插件
 
 ## 证据(README 行号)
 
-> L13: Reasoning-effort **and input-modality** editing for **third-party models** in DeepSeek Harness, edited right inside
-> L21: The `llm-pi-ai` adapter natively supports per-model `reasoningEfforts` and `input` declarations, but the official M
+> L13: Reasoning levels **and input types** for **third-party models** in DeepSeek Harness, entered into the official Mode
+> L21: The `llm-pi-ai` adapter takes per-model `reasoningEfforts` and `input` declarations, but nothing tells you what a t
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `24bbf24867f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `750360787417` · [字段定义](../../DATASET.md)*

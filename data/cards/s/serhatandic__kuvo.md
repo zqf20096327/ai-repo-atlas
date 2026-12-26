@@ -2,43 +2,44 @@
 
 ⭐ 77 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
 
-**给开发者一个运行多 AI 编码 bot 的桌面 harness**
+**给开发者的多模型编码代理桌面 harness，管理 bot 与多机运行**
 
-Kuvo Code 是一个用 Rust/GPUI 构建的原生桌面应用，作为编码 agent 的 harness，兼容 macOS、Linux 与 Windows。核心机制：本地后台运行的 box 进程托管编码 agent（opencode 以未修改形式作为其中一个），bot 具备命名、定时唤醒、群聊与记忆能力，可部署到自有服务器独立运行；通过订阅登录、API key 或免费模型接入多种模型；支持 Git 变更审查、agent 使用的浏览器、SSH 添加多台机器。不接受外部 PR。
+Kuvo Code 是一个原生桌面应用（GPUI/Rust 构建），作为编码代理的 harness：opencode 未修改地作为其中一个编码代理，Claude Code、Codex、Grok Build、Antigravity 也可并行运行。按项目组织会话，提供 Git 变更检查、文件/终端/浏览器侧栏，代理可操作页面。接入方式包括已有订阅登录、API key 或免费模型。后台 box 在桌面关闭时继续运行会话、定时唤醒与群聊；多台计算机通过配对中继互联。不接受外部 PR，许可为 PolyForm Noncommercial。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- opencode 以未修改形式作为其编码 agent，另可并列运行 Claude Code、Codex 等
-- bot 具备定时唤醒、群聊与记忆，可自托管在用户服务器上运行
-- 支持订阅登录、API key 或免费模型，接入 OpenRouter 等多种模型来源
-- 侧面板提供文件、终端、浏览器（含 agent 可操作的 Chrome for Testing）
+- 兼容多个编码代理：opencode 内置，Claude Code/Codex/Grok Build/Antigravity 并行运行
+- 任意模型接入：订阅登录、API key 或免费模型
+- bot 支持定时自唤醒、群聊与记忆，可部署在自有服务器
+- 代理可使用浏览器页面交互，每步可见
 
 ## 适用场景
 
-- 让多个具名 bot 分担构建守护、晨会汇报等固定任务
-- 在一台桌面应用里管理多台机器上的编码 agent 会话
-- 审查 agent 产生的 Git 变更并逐条提交或丢弃
+- 在自己的 Mac 或服务器上运行常驻编码 bot
+- 按项目管理多个代理会话并检查 Git 变更
+- 在多台计算机间切换代理会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Kuvo Code is a native harness for coding agents that works with any
 > L27: - **Bots.** AI teammates with a name, a look and one job each, like keeping
+> L74: - **opencode is one coding agent**, unmodified: the computer's own install,
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7df67595629e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c40ec4a43d22` · [字段定义](../../DATASET.md)*

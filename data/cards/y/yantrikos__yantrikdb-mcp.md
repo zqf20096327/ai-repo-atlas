@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yantrikos/yantrikdb-mcp) · [官网](https://yantrikdb.com) · 个人维护
 
-**给 AI agent 提供跨会话持久认知记忆的 MCP 服务器**
+**给 AI agent 提供跨会话持久记忆的 MCP 服务器**
 
-基于 YantrikDB Rust 引擎的 MCP 服务器，为兼容 MCP 的客户端提供持久化、结构化、可查询的记忆：语义召回、知识图谱、矛盾检测与自动整合，提供 21 个工具（remember/recall/think/graph 等）。默认本地 SQLite 存储，全部数据留在本机、无遥测；亦支持 HTTP 集群模式用于团队/多机。提供三种部署形态：登录自启的本地共享服务器、Claude Code 插件/Cursor 导入的 stdio 单客户端、远程 HTTP 服务器，并用 connect 命令自动写入各客户端配置与全局指令。
+基于 YantrikDB Rust 引擎的 MCP 服务器，为 MCP 兼容客户端提供跨会话的持久化结构化记忆，包含语义召回、知识图谱、矛盾检测、时间衰减与自主整理机制，共 21 个工具。数据默认存于本地 SQLite，全部留在本机、无遥测。提供共享本地服务器、单客户端 stdio、远程集群三种运行模式，安装时可用 connect 命令自动写入 Claude Code、Cursor、Codex 等客户端配置并注入全局指令块。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21 个 MCP 工具：记忆存取、时间衰减、矛盾检测、知识图谱、过程学习
-- connect 命令自动向 Claude/Codex/Cursor 等客户端注册服务器并写入指令块
-- 三种部署形态：本地共享服务器、stdio 单客户端插件、HTTP 集群
+- 21 个 MCP 工具：remember/recall/think/graph/conflict 等
+- 矛盾检测：recall 返回 open_conflicts 标记
+- connect 命令自动注册多客户端配置并注入指令块
 - 本地 SQLite 存储，无遥测、无外部服务
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 agent 在多个会话间共享并持久保存记忆
-- 团队通过 HTTP 集群集中管理 agent 记忆
-- 检测 agent 存储信念之间的矛盾并标记冲突
+- 让 Claude Code / Cursor 在多个会话间共享持久记忆
+- 团队通过 HTTP 集群共享一份 agent 记忆库
+- 给 agent 加装知识图谱与矛盾检测的记忆层
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **YantrikDB — Cognitive memory for AI agents. Persistent semantic recall, knowledge graph, contradiction detection, 
 > L23: |**What it is**|An MCP server that gives any MCP-compatible AI agent persistent, structured, queryable memory acros
 > L28: |**Tools**|21 — remember, recall, forget, correct, think, memory, graph, conflict, trigger, session, temporal, proc
+> L5: Works with Claude Code, Cursor, Windsurf, Hermes Agent, Prime Agent, and any MCP-compatible client. Ships a portable
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5379ed7fe10f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bdec1e3bd88c` · [字段定义](../../DATASET.md)*

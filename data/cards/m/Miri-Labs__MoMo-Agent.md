@@ -2,9 +2,9 @@
 
 ⭐ 57 · Swift · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Miri-Labs/MoMo-Agent) · [官网](https://momoagent.im) · 组织维护 · 中文 README
 
-**运行在 Mac 上的自托管个人 agent，录音转写并跟进承诺**
+**运行在 Mac 上的个人 Agent，从手表录音生成跟进邮件与任务**
 
-开源个人 agent，运行于 Apple silicon Mac，通过 Apple Watch 或蓝牙耳机录制对话，在本地用 Core ML 做语音转写与说话人区分，将决定与承诺记入 Markdown 形式的记忆库，支持在聊天中回询并附音频出处。可接入 Codex、Claude 或兼容 API 的模型执行任务（如起草 PR，推送需用户批准）。需 macOS 15+、iOS 18+、watchOS 10+；提供 .dmg 下载与 TestFlight 手机端，源码构建需 Xcode、uv、Go。
+开源个人 Agent，主体运行在 Mac 上：用 Apple Watch 或蓝牙耳机录对话，Mac 端用 Core ML 本地转写并区分说话人，将决定与承诺整理为 Markdown 记忆笔记，并主动弹出跟进邮件、日历邀请或 GitHub 草稿 PR 卡片，发送前需用户明确批准。iPhone 提供配对与查看界面。云端模型接入 Codex、Claude 或兼容 API，费用由服务商决定。限制：需 Apple silicon Mac（macOS 15+）、iOS 18+，初始语音模型下载约 1.41 GB，语音匹配可能出错需对照音频核对。
 
 ## 筛选速览
 
@@ -21,15 +21,16 @@
 ## 能力要点
 
 - Core ML 本地转写与说话人区分，无按分钟计费
-- 记忆库以 Markdown 笔记组织，引用可回溯原始音频
-- 支持 Tailscale 或加密中继在设备间同步录音
-- 附 MoMo Personal Agent Benchmark，可贡献合成用例
+- Apple Watch/蓝牙耳机录音，iPhone 本地网络/Tailscale 同步到 Mac
+- 主动弹出跟进卡片：邮件、日历邀请、草稿 PR，发送前需批准
+- Memories 中按项目/人浏览 Markdown 笔记，引用可回放原始音频
 
 ## 适用场景
 
-- 录下讨论后回询当时的决定与待办事项
-- 把会议结论转化为 GitHub PR 草稿供审阅
-- 在本地保留转录与记忆、数据不出本机的场景
+- 会后自动生成承诺事项的跟进邮件与日历邀请
+- 把与同事的 lunch chat 决定整理成草稿 PR
+- 按项目或人物回查过往对话与决定
+- 每日简报查看欠团队的待办事项并写入 Apple Reminders
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: MoMo is an open-source personal agent that runs on your Mac. Record a conversation with your Apple Watch or Bluetoot
-> L48: |Local transcription|Your Mac uses Core ML to transcribe audio and distinguish speakers. There is no per-minute fee
-> L49: |Chat, briefings, and memory|Your Mac runs the agent. If you use a cloud model, its provider receives relevant cont
+> L64: |Local transcription|Your Mac uses Core ML to transcribe audio and distinguish speakers. There is no per-minute fee
+> L65: |Chat, briefings, and memory|Your Mac runs the agent. If you use a cloud model, its provider receives relevant cont
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `619dc32edcc0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6c0966a06329` · [字段定义](../../DATASET.md)*

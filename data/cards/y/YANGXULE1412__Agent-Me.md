@@ -2,15 +2,15 @@
 
 ⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/YANGXULE1412/Agent-Me) · [官网](https://github.com/YANGXULE1412/Agent-Me) · 个人维护 · 中文 README
 
-**给重度 AI 平台用户的多账号隔离与多智能体协同桌面工作台**
+**给多 AI 平台重度用户的多账号隔离工作台与协同工具**
 
-基于 Tauri 2 的跨平台（macOS/Windows/Android/iOS）工作台，为多个 AI 平台（Muse、Hark、Hey Momo、Cue、小豆、ChatGPT Dot 及自定义站点）提供账号级会话隔离、Cookie 加密保管、页面常驻保活与额度同步。内置多 AI 群聊（并行广播、串行评审、A2A 接力）、代理池路由与 Clash/Mihomo 节点绑定、定时任务与故障转移、全局笔记本、微信/QQ 远程操控，以及自建零知识同步服务端的 Docker/Cloudflare Workers 部署。应用未做 Apple 公证，需手动解除 quarantine。
+基于 Tauri 2 的跨平台（macOS/Windows/Android/iOS）应用，为 Muse、Hark、豆包、ChatGPT 等多个 AI 平台提供账号隔离会话、额度同步、保活与故障转移。核心机制包括 WebView 会话隔离、AES-256-GCM 加密 Cookie 保险库、内置 Mihomo/Xray 代理池路由，以及多 AI 群聊（并行广播/接力协同）。未公证签名需 macOS 手动解除 quarantine；移动端 iOS 需自签安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多平台账号隔离与 AES-256-GCM 加密 Cookie 保险库
-- 多 AI 群聊：并行广播、串行交叉评审、A2A 接力与指挥模式
-- 内置 Mihomo/Xray 代理池路由、测速与智能优选
-- 低额告警与同平台备用号自动故障转移
+- 多平台多账号隔离接入，含额度同步与低额自动故障转移
+- 内置 Mihomo/Xray 代理池，支持订阅导入、测速与智能优选
+- 多 AI 群聊：并行广播、串行交叉评审、接力协同（A2A）与指挥模式
+- 桌面端保活架构：页面常驻钩子、账号预热与定时巡检
 
 ## 适用场景
 
-- 在同一台电脑上隔离使用多个 AI 平台账号并查看剩余额度
-- 让多个 AI 账号进入群聊协同完成一项任务
-- 账号限额时自动切换备用号并定时巡检执行任务
-- 通过微信或 QQ 远程操控家中的 AI 账号群聊
+- 同时管理多个 AI 平台账号并监控剩余额度
+- 让多个 AI 账号在群聊中协同完成任务
+- 在受限网络环境下为不同账号绑定不同代理节点
+- 通过微信/QQ 远程操控 AI 群聊与单聊
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L7: 基于 Tauri 2 构建的跨平台（macOS / Windows / Android / iOS）多 AI 账号隔离工作台、实时无感保活与多智能体协同平台。安装后应用名称为 **AgentMe**（仓库：**YANGXULE141
-> L43: - 群聊支持**并行广播**、**串行交叉评审**、**接力协同 (A2A)** 和**指挥**，支持 `@` 点名、多模态文件互传与防循环保护。
+> L17: - **左侧平台收纳器**：支持在左侧导航栏点击 **「平台」** 弹出勾选面板，自由决定哪些 AI 平台（Muse、Hark、Hey Momo、Cue、小豆、ChatGPT Dot 及自定义站点）固定在左侧栏，未固定的平台也可在
+> L26:  - **外部 API / CLI / 自定义网页站点**：支持 OpenAI 兼容 API、本地 CLI（Claude Code / Codex 等）及任意隔离网页站点。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0aa61dc5df79` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d984017af2e6` · [字段定义](../../DATASET.md)*

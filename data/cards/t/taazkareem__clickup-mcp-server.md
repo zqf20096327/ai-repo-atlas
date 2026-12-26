@@ -2,9 +2,9 @@
 
 ⭐ 58 · Dockerfile · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
 
-**将 ClickUp 项目管理接入 AI agent 的 MCP 服务器**
+**将 ClickUp 项目管理接入 AI 代理的 MCP 服务器**
 
-基于 Model Context Protocol 的服务器，让 AI agent 通过自然语言管理 ClickUp 工作区，覆盖任务、清单、冲刺、评论、标签、空间、列表、文件夹、文件、文档、聊天与时间追踪。提供多账户支持、OAuth 2.1 与 API Key 兼容认证、分层模糊搜索与自动名称解析。项目已从开源转为付费模式，需购买许可证；支持远程 HTTPS 端点与本地 stdio（npx）两种接入方式，README 逐一给出各 MCP 宿主（Grok Bot、Meta Muse、ChatGPT Dots、Claude Duet 等）的配置步骤。
+基于 Model Context Protocol 的 ClickUp 集成服务器，通过自然语言管理任务、清单、迭代、评论、标签、文档、聊天和工时。提供 OAuth 2.1 混合认证（兼容 API Key/Team ID）、全局模糊搜索与名称自动解析、多账户工作区切换。功能覆盖任务 CRUD 与依赖、时间跟踪、文档与评论管理、目标/OKR、视图与任务模板、工作区级空间/文件夹/列表与 ACL 控制。需许可证密钥，提供月付/年付/买断三种许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 任务/文档/聊天/目标/视图等全维度 CRUD 工具集
-- MCP OAuth 2.1 认证，兼容 API Key/Team ID
-- 支持多工作账户与对话中切换工作区
-- 远程 Streamable HTTP 与本地 npx stdio 两种接入方式
+- MCP 服务器通过自然语言操作 ClickUp 的任务、文档、评论、工时与工作区
+- MCP OAuth 2.1 混合认证，支持多账户工作区单会话管理
+- 分层模糊搜索与自动名称解析，无需输入 ID
+- 通过远程 HTTPS 端点接入多种云端 AI 代理
 
 ## 适用场景
 
-- 用自然语言在 AI 客户端中管理 ClickUp 任务与冲刺
-- 让常驻 agent（如 Claude Duet）跟踪与更新项目状态
-- 多工作区用户在单一会话中切换管理不同空间
+- 在对话中让 AI 代理查询和更新 ClickUp 任务与迭代
+- 让常驻代理在晨报中纳入高优先级任务并在阻塞解除时提醒
+- 通过 AI 管理工时记录、评论与文档
 
 ## 场景标签
 
- · 领域:项目管理/LLM工具集成
+`工作流自动化` `AI 助手` `知识库管理` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L12: **Properly Connect ClickUp to AI Agents and Agentic Workflows**
 > L14: _A high-performance Model Context Protocol (MCP) server for managing tasks, checklists, sprints, comments, tags, sp
-> L88: ### 2. Choose your MCP Host & Transport
-> L96: **Remote MCP Endpoint:** `https://clickup-mcp.taazkareem.com/mcp` (Streamable HTTP)
+> L63: This project transitioned from open-source to a paid model for sustainable full-time development and priority suppo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `98d8fa500027` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `26f90e81870b` · [字段定义](../../DATASET.md)*

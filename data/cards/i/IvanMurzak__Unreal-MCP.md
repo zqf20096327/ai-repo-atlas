@@ -1,10 +1,10 @@
 # IvanMurzak/Unreal-MCP
 
-⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 73 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanMurzak/Unreal-MCP) · [官网](https://ai-game.dev) · 个人维护
 
-**把 Unreal 编辑器接入 MCP AI 代理的游戏开发工具**
+**将 Unreal Editor 接入 MCP AI agent 的 C++ 插件与 CLI 工具**
 
-由 C++ 编辑器插件、.NET sidecar（unreal-mcp-bridge）与 unreal-mcp-cli 组成，通过 MCP 协议把 Unreal Editor 连接给 AI 代理：代理可用自然语言生成/编译 C++、编辑 Blueprint、用 RQL 查询修改 actor 与资产、截屏自查、运行编辑器 Python、操作 Fab。支持云中继（ai-game.dev）或本地自托管 gamedev-mcp-server 两种模式，本地模式可离线运行并支持 token 认证。要求 Unreal Engine 5.5–5.9 Preview 与 C++ 项目，插件随项目编译；CLI 需 Node.js 22.14+。
+由 C++ 编辑器插件、.NET sidecar（unreal-mcp-bridge）和 npm CLI（unreal-mcp-cli）组成，通过 MCP 协议把 Unreal Editor 连接到 AI agent。agent 可生成/编译 C++ 与 Blueprint、用 RQL 语言查询和修改 actor/资产/关卡、截取视口截图自检、运行编辑器 Python、搜索并添加 Fab 内容。支持云（ai-game.dev）或本地（gamedev-mcp-server）两种连接模式。要求 UE 5.5–5.9 与 C++ 项目，支持 Windows/macOS/Linux x64，CLI 需 Node.js 22.14+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- C++ 与 Blueprint 的生成、编辑、编译闭环，编译诊断带 file/line/severity 回传给代理
-- RQL 数据层统一查询与修改 actor/资产/关卡，自有评测显示工具调用与 token 消耗更少
-- 云（ai-game.dev）与本地自托管 gamedev-mcp-server 双模式，本地可离线与 air-gapped 运行
-- 插件可从任意 plugin 扩展工具、prompts 与 resources，另支持运行时驱动游戏
+- C++/Blueprint 的编写、编译与结构化错误回传，供 agent 自动修复
+- RQL 数据层：一种语言查询和修改 actor、资产与关卡
+- 视口/游戏视图/相机截图作为 agent 的视觉反馈
+- 云（ai-game.dev）与本地自托管 MCP server 双模式
 
 ## 适用场景
 
-- 让 AI 代理在 Unreal 项目中生成类、修编译错误、搭关卡
-- 用自然语言批量查询/修改场景资产并截屏验证
-- 离线或内网环境下本地运行 MCP 服务器驱动编辑器
+- 用自然语言让 agent 在 Unreal 项目中生成类、编译并修错
+- 批量查询和修改关卡中的 actor 与资产
+- 离线/内网环境下本地运行 MCP server 驱动编辑器
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L20: **Unreal MCP** (AI Game Developer for Unreal) connects any MCP-aware AI agent to the **Unreal Editor**. Ask in plai
 > L22:  An AI agent talks MCP to the server; the server relays over SignalR to the unreal-mcp-bridge sidecar, which reache
-> L26: **Status:** latest release (plugin, sidecar and CLI share one version) · Unreal Engine 5.5–5.9 Preview · sidecar bu
+> L39: ✅ **Cloud or local** — `ai-game.dev` out of the box, or a self-hosted `gamedev-mcp-server`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `2932ce7bb5b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e7dbaa0b6a2d` · [字段定义](../../DATASET.md)*

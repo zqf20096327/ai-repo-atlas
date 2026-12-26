@@ -2,9 +2,9 @@
 
 ⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
 
-**Node.js 后端优先的 LLM 编排 SDK，统一多供应商 API**
+**面向 Node.js 后端开发者的多供应商 LLM 统一接入运行时**
 
-面向 Node.js 的 LLM 基础设施层：将 OpenAI、Anthropic、Gemini、DeepSeek、Bedrock、Ollama 等多供应商 1,000+ 模型接入统一 API，通过配置切换供应商而无需重写代码。提供统一聊天、流式输出、工具调用自动执行、MCP 接入、Zod 结构化输出、图像生成与音频转录接口；后端侧含中间件、ORM 持久化、VCR 式确定性测试、熔断与日志脱敏等可靠性机制。以 npm 包形式分发，附带 create-nodellm-app 脚手架与可运行 demo。
+NodeLLM 定位为 Node.js 后端的 LLM 编排层，将 OpenAI、Anthropic、Gemini、DeepSeek、Bedrock、Ollama 等多家供应商的 1,000+ 模型整合为单一 API，供应商切换通过配置完成。提供工具调用自动执行、结构化输出（Zod）、流式处理、MCP 连接、会话持久化（@node-llm/orm）、VCR 式回放测试、熔断与日志脱敏等机制。通过 npm 安装，MIT 许可，TypeScript 实现。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 统一 API 覆盖 1,000+ 模型，配置切换供应商
-- 工具定义一次、自动递归执行循环
-- VCR 式录制回放的确定性测试与 ORM 持久化
-- 支持 MCP 协议接入外部数据源与工具
+- 统一 API 接入 1,000+ 模型，供应商切换仅改配置
+- 工具一次定义，自动管理递归执行循环
+- VCR 式录制回放测试与会话/指标持久化 ORM
+- 支持 MCP 协议连接外部数据源与工具
 
 ## 适用场景
 
-- 为 Node.js 后端服务、worker、定时任务接入多家 LLM
-- 构建带工具调用与结构化输出的 Agent 应用
-- 在生产环境中做供应商无关的会话持久化与审计
+- 在 Node.js 后端服务中统一接入多家 LLM 供应商
+- 构建需要工具调用与 RAG 的 Agent 应用
+- 对 LLM 交互做录制回放的确定性测试
+- 需要会话持久化、审计日志与熔断的生产系统
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **NodeLLM is a backend orchestration layer designed for building reliable, testable, and provider-agnostic AI system
 > L45: - ✅ **A Backend Runtime**: Designed for workers, cron jobs, agents, and API servers.
-> L11: Integrating multiple LLM providers often means juggling different SDKs, API styles, and update cycles. NodeLLM give
+> L297: ## 📋 Supported Providers
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5e3ce1a68e8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `15d102f8a104` · [字段定义](../../DATASET.md)*

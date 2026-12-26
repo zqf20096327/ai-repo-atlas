@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
-**模型可编程的图记忆聊天应用：一个对话入口持久记住你的信息**
+**模型可编程的图结构记忆聊天系统，提供浏览器对话界面**
 
-以 Rust 单程序 cliffvm 运行的本地聊天 seat：记忆以图中实体形式存储于单个 SQLite 文件，模型通过实体读写工具与 c1f 语言访问和修改自身记忆，banner 机制跨轮次保留要点而无需重放历史。默认后端为本地 Ollama，也支持任意 OpenAI 兼容端点，claude CLI 为开发者模式。提供浏览器聊天页、Home Assistant 组件与图共享（peers/graphlink）。仅支持 macOS/Linux，API 仍可能变动。
+以 Rust 程序 cliffvm 为核心的本地聊天应用：模型通过四个实体工具读写图结构记忆，记忆存于单个 SQLite 文件，用 c1f 语言编写的包构成界面与数据。默认后端为本地 Ollama，也支持任意 OpenAI 兼容端点；仅监听 127.0.0.1，路由需签名 token。提供 pip、安装脚本、Docker、二进制与源码五种安装方式。不支持 Windows；0.7 Python 版本已退役。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 模型以四类实体工具读写图状记忆，记忆可由模型自身编程与重放
-- 默认本地 Ollama 后端，页内下拉选模型，兼容任意 OpenAI 端点
-- 单 SQLite 文件、监听 127.0.0.1、令牌签名的本地严格模式
-- 多 seat/程序可共享图（peers、graphlink-bridge，TLS+token）
+- 模型通过 entity_query/write/create 等工具读写图记忆
+- 默认本地 Ollama 后端，兼容任意 OpenAI 端点
+- 单个 SQLite 文件存储全部记忆，监听 127.0.0.1 且需签名 token
+- pip/installer/Docker/二进制/源码五种安装途径
 
 ## 适用场景
 
-- 本地运行一个能长期记住我的对话与文件的聊天助手
-- 让模型自己组织和管理它对我的记忆结构
-- 多个程序或设备共享同一份图记忆
+- 本地运行一个带持久图记忆的聊天助手
+- 让模型通过工具管理文件、HTTP、SQL 等实体
+- 多座位/多程序通过共享图或 graphlink-bridge 互联
 
 ## 场景标签
 
-`聊天机器人` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a7bfc1fd9171` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `81037076be89` · [字段定义](../../DATASET.md)*

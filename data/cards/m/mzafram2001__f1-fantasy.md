@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mzafram2001/f1-fantasy) · 个人维护
 
-**面向分析师与开发者的 F1 Fantasy 历史数据自动化数据集**
+**F1 Fantasy 历史统计数据集：每站赛后自动更新**
 
-该仓库在每站大奖赛周末后自动抓取、清洗并结构化官方 F1 Fantasy 数据，按赛季与轮次以 JSON 文件形式发布，每轮文件遵循统一的 Meta/Drivers/Teams 模式，包含积分明细（排位/冲刺/正赛）、价格波动、选手选择率与车队统计。数据经 GitHub Actions 自动更新，README 给出直接从 GitHub 用 pandas 加载数据的示例。数据来自公开来源，仅供教育与科研用途。
+开源自动化数据集，每场 F1 大奖赛周末后自动抓取、清洗并结构化官方 Fantasy 数据，按标准化 JSON 模式（Meta/Drivers/Teams）存储每轮文件，含积分明细、价格波动、选取率与车队统计。README 提供 2023–2026 各赛季最终积分榜样例、完整字段说明及 pandas 直接读取的快速上手代码。数据来自公开来源，声明仅供教育与研究用途，更新依赖 GitHub Actions 与第三方库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每站比赛后自动抓取、清洗并结构化官方 F1 Fantasy 数据
-- 标准化 JSON 模式：Meta/Drivers/Teams，含积分明细、价格与选择率
-- 覆盖 2023–2026 多赛季的历史数据
-- 通过 GitHub Actions 自动更新
+- 每站赛后通过 GitHub Actions 自动抓取并清洗官方 F1 Fantasy 数据
+- 标准化 JSON 模式：积分明细、选取率、价格与车队统计
+- 覆盖 2023–2026 多个赛季的历史数据，JSON 格式开放下载
+- 快速上手：pandas 直接从 GitHub 读取轮次文件
 
 ## 适用场景
 
-- 分析 F1 车手与车队的 Fantasy 积分走势
-- 为机器学习模型构建 F1 Fantasy 历史训练数据
-- 做数据可视化与赛前选人趋势研究
+- 想做 F1 Fantasy 分数预测或选手机制分析的机器学习实验
+- 对车手价格波动和玩家选取趋势做数据可视化
+- 搭建 F1 数据分析或仪表盘时需要结构化历史数据
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `20c9a3e59e1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `093051fdefa3` · [字段定义](../../DATASET.md)*

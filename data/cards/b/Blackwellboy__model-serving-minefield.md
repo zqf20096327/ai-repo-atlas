@@ -1,10 +1,10 @@
 # Blackwellboy/model-serving-minefield
 
-⭐ 183 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 个人维护
+⭐ 183 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Blackwellboy/model-serving-minefield) · 组织维护
 
-**LLM 推理链路陷阱注册表与症状诊断 CLI，共 168 条**
+**LLM 部署链路陷阱登记库：按症状定位产生错误测量的 serving bug**
 
-收集 LLM 推理/评测链路上导致错误测量结果的陷阱（chat 模板、tool 解析、reasoning 字段、量化内核路径、CUDA 工具链、KV 分配、评测框架、版本漂移），每条按症状、机理、影响栈、检查方法与修复组织，并标注复现状态。提供 msmf CLI：症状匹配、对配置文件与端点的离线扫描、只读 doctor 检查（覆盖 70 条陷阱），以及供 agent 使用的 MCP server 与 llms.txt 路由文件。面向部署与评测 LLM 的工程师。
+收录 172 条 LLM serving 路径上的陷阱条目（chat template、tool parser、reasoning 字段、量化 kernel 路径、容器工具链、KV 分配、评测框架、版本漂移等），每条按症状先行组织：观察到的现象、机制、受影响的栈与构建、用于捕获的检查项与修复方法，并带五级证据状态（reproduced here / contributor-measured / reported by others 等）。配套 pipx 可安装的 CLI（msmf），提供症状匹配、配置文件离线扫描、有界只读 live doctor、MCP server 与 agent 引导文件，172 条中 131 条有自动检查。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 168 条陷阱条目，每条带复现状态标签与可运行的检查
-- minefield scan 可离线读取 docker-compose、启动脚本、config.json 与日志
-- 只读 doctor 端点检查，覆盖 168 条中的 70 条并打印覆盖率
-- 提供 MCP server 与 AGENT_START_HERE.md 供 AI agent 接入
+- 172 条症状先行的陷阱条目，五级证据状态标签区分可复现与仅报告
+- CLI 支持症状匹配、本地配置/日志/模型文件离线扫描与只读端点 doctor
+- 提供 MCP server、agent 引导文件与 Hermes 插件接入 AI agent 工作流
+- 负面证据公开：未复现、被阻塞的候选单独归档并标注
 
 ## 适用场景
 
-- 发现模型行为异常但请求与响应都看似正确时，按症状定位服务端陷阱
-- 发布 A/B 基准结果前，用 playbook 清单核对推理与评测配置
-- 让 agent 读取日志与配置，区分已确认与疑似的服务端问题
-- 在不同推理栈（vLLM/llama.cpp/Ollama 等）之间移植评测框架前做预检
+- 发布 A/B 基准前按 playbook 逐项检查 serving 配置
+- 端点行为异常（空回复、thinking 单轮失效）时按症状快速定位陷阱
+- 让 AI agent 读取日志后按登记库做分诊与确认检查
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L11: Every entry here produced a **confidently wrong measurement** on a real
-> L61: 131 of the 168 traps have at least one automatic check
+> L61: 131 of the 172 traps have at least one automatic check
 > L121: **MCP user:** run `minefield-mcp` over stdio. It exposes search,
+> L156:  vLLM, llama.cpp and GGUF,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 mid · 依据 README sha `8a0a03c781b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4499e7ddeb82` · [字段定义](../../DATASET.md)*

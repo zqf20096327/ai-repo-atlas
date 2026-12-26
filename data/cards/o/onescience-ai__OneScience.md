@@ -2,9 +2,9 @@
 
 ⭐ 54 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onescience-ai/OneScience) · 组织维护 · 中文 README
 
-**面向科学计算的深度学习模型工具包，覆盖气象、CFD、生信、材料等领域**
+**面向科研人员的 AI4Science 深度学习模型工具包**
 
-基于深度学习框架的科学计算 Python 工具包，提供数据集、基础模型、预训练模型与前后处理工具，覆盖地球科学（气象/海洋）、计算流体、结构力学、生物信息与材料化学。收录 FourCastNet、GraphCast、AlphaFold3、Protenix、MACE、UMA 等模型及 ERA5、TJWeather、PDEBench 等配套数据集。模型在 GPU 与海光 DCU 平台完成测试验证，DCU 用户需在运行前加载 DTK（25.04.2～26.04）。通过 pip 按领域选项安装，也支持克隆仓库本地安装。
+OneScience 是一个 Python 科学计算工具包，聚合地球科学（气象、海洋）、计算流体、生物信息、材料化学、结构力学等领域的深度学习模型，附数据集、预训练模型与前后处理组件。模型覆盖天气预报、蛋白质结构预测、PDE 求解、原子间势拟合等任务类型。全部模型在 GPU 与海光 DCU 平台完成测试验证；DCU 用户运行前需加载 DTK。支持通过 pip 从镜像源按领域选项安装，或克隆仓库后用 install.sh 本地安装，也可在超算互联网平台在线试用。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 五大领域模型集合：地球科学/流体/结构力学/生物信息/材料化学
-- 收录 FourCastNet、GraphCast、AlphaFold3、Protenix、MACE、UMA 等模型
-- 提供 ERA5、TJWeather、PDEBench、OC20 等领域数据集
-- GPU 与海光 DCU 平台完成测试验证
+- 覆盖地球科学、CFD、生物信息、材料化学、结构力学五大领域的模型集合
+- 模型均在 GPU 与海光 DCU 平台完成测试验证
+- pip 安装支持 earth/cfd/matchem/bio/all 等按领域依赖选项
+- 提供 AlphaFold3、GraphCast、FourCastNet、ESM、MACE 等预训练模型及配套数据集
 
 ## 适用场景
 
-- 用预训练模型做气象/海洋预报或降尺度任务
-- 翼型设计、圆柱绕流等 CFD 仿真与 PDE 求解
-- 蛋白质结构预测与设计、基因组建模
-- 材料化学的原子尺度模拟与性质预测
+- 训练或推理气象与海洋预报模型
+- 做蛋白质结构预测与蛋白质设计研究
+- 用深度学习模型求解 PDE 与流场仿真
+- 拟合原子间势做材料模拟
 
 ## 场景标签
 
- · 领域:AI for Science/科学计算
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `ca2caece5d6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `72ef7eec223f` · [字段定义](../../DATASET.md)*

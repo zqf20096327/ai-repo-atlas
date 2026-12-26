@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation) · [官网](https://zhengshuntian.github.io/) · 组织维护
 
-**毫米波雷达 3D 人体姿态估计模型 PULSE 的论文代码与权重**
+**ICML 2026 论文代码库：毫米波雷达人体姿态估计模型 PULSE**
 
-ICML 2026 论文 PULSE 的官方代码库：从毫米波雷达的 range–angle–Doppler 张量回归 3D 人体关节坐标，机制上把 Doppler 作为带置信度门控的局部运动提示，经 tokenization、门控局部交叉注意力与姿态回归四阶段输出结果。提供单帧（1F）与多帧（KF，K=9）两个模型，权重随 git clone 附带，run.py 一条命令完成数据准备、加载与测试，另支持作为 mmDiff/milliMamba 的前端即插组件。数据集 mmRadPose 需从 Zenodo 下载约 71 GB。
+PULSE 是 mmWave 雷达人体姿态估计模型的官方实现，随 ICML 2026 论文发布。模型将多普勒频谱作为运动提示，经置信门控与局部交叉注意力后回归 3D 关节坐标，提供单帧（1F）与多帧（KF）两个版本，各 12.4M 参数，支持作为插件替换 mmDiff/milliMamba 的前端融合。提供一键测试脚本、预处理/训练分步脚本、Python 推理接口与预训练权重，在 HuPR、XRF55、mmRadPose 三个数据集上评测；附新手教程与 Colab 环境。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@ ICML 2026 论文 PULSE 的官方代码库：从毫米波雷达的 range–angle�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单帧/多帧两个模型，权重半精度随仓库附带，一条命令复现测试
-- 置信度门控 + 局部交叉注意力过滤不可靠 Doppler 响应
-- 可作为前端 plug-in 替换 mmDiff/milliMamba 的融合模块
-- 12.4M 参数模型，测试可在 CPU 上运行
+- 从雷达 RAD 张量到 3D 关节坐标的完整推理与训练管线（run.py 一键运行）
+- 预训练权重随 git clone 附带，也在 Hugging Face 上提供，两行加载无需准备数据
+- 可作为插件嵌入 mmDiff/milliMamba 等骨干网络的前端融合
+- 提供面向 mmWave 新手的逐步教程与 Colab 运行环境
 
 ## 适用场景
 
-- 复现论文在 HuPR/XRF55/mmRadPose 上的姿态估计指标
-- 在自己的雷达数据上运行或微调 3D 姿态估计模型
-- 为现有 mmWave 姿态估计框架替换前端融合模块
-- 按教程从原始雷达信号学习到 3D 姿态的完整流程
+- 复现论文中 mmWave 人体姿态估计的评测结果
+- 在自己的雷达数据上训练或微调 PULSE 模型
+- 在自己的代码中加载模型进行 3D 姿态预测
+- 为雷达感知新手学习从原始信号到 3D 姿态的流程
 
 ## 场景标签
 
- · 领域:无线感知/计算机视觉
+`教程课程` `微调` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L19: **PULSE** (Prompting Using Local Spectral Estimates) reconceptualises Doppler as a *screened motion prompt* rather 
-> L40: 4. **Pose regression** — motion-conditioned spatial tokens are processed by stacked transformer layers and a lightw
-> L107:  This prepares the data (once, about 15 minutes), builds the models, loads the pre-trained checkpoints and tests t
+> L104:    python run.py --data data/mmRadPose_rawdata
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a0fbd6b43985` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `080122abeed8` · [字段定义](../../DATASET.md)*

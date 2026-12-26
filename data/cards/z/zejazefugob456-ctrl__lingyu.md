@@ -2,9 +2,9 @@
 
 ⭐ 72 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/zejazefugob456-ctrl/lingyu) · [官网](https://github.com/zejazefugob456-ctrl/lingyu/releases/latest) · 个人维护 · 中文 README
 
-**面向普通用户的 Windows/macOS 中文语音桌面控制助手**
+**中英文语音+视觉控制 Windows/macOS 桌面的 AI 助手**
 
-基于 Electron 的桌面语音与视觉控制助手，中英文语音指令控制应用、浏览器与游戏；本地运行 SenseVoiceSmall 语音识别，屏幕控制通过 UIA 自动化、WinRT/Apple Vision OCR 与云端 LLM 视觉模型协同完成。提供 Windows/macOS 一键安装包与 OTA 多镜像更新，含本地声纹校验、打断改道与语音宏录制。核心模型能力依赖云端 LLM API，本地仅覆盖识别与 UI 定位环节。
+基于 Electron 的开源桌面 AI 助手，用户以中文或英文语音指挥其操作桌面应用、浏览器与游戏：本地 SenseVoiceSmall 零配额语音识别、声纹校验、语音打断与改道，云端 LLM 负责视觉理解与点击决策，配合 UIA 活动 DOM 预扫描与磁吸坐标修正执行点击。Windows/macOS 提供安装包与一键脚本，OTA 自动更新；基于 Opensky (MIT) 项目，本仓库以 GPL-3.0 发布。README 含大量竞品能力对比表格与挂机小游戏等附加功能。
 
 ## 筛选速览
 
@@ -20,23 +20,24 @@
 
 ## 能力要点
 
-- 本地 SenseVoiceSmall 中文语音识别，零云端音频配额
-- UIA 语义锚点记忆与磁吸坐标修正的屏幕点击定位
-- 流式语音打断与任务中途改道
-- 语音录制/回放多步工作流与 .lingyu-skill.json 技能包导入导出
+- 本地 SenseVoiceSmall 中文语音识别与 MFCC 声纹校验，音频不出本机
+- 云端 LLM 视觉决策 + UIA 语义锚点记忆与磁吸点击修正
+- 语音打断/改道、零 token 本地 OCR 点击与屏幕文字监听
+- 内置 MCP 客户端，可语音调用任意 MCP server 工具
 
 ## 适用场景
 
-- 用中文语音打开应用、点击屏幕文字按钮
-- 口述多步桌面操作并保存为可回放工作流
-- 监听屏幕出现指定文字后自动提醒或点击
+- 动口不动手地操作电脑应用、浏览器和游戏
+- 看广告/等待场景下让 AI 监听屏幕文字自动点击
+- 用语音录制、保存并回放多步骤工作流
 
 ## 场景标签
 
-`GUI 自动化` `语音识别` `工作流自动化` `多模态` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音识别` `多模态` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L5:  Ultra-low-latency Windows &amp; macOS AI desktop voice &amp; vision controller (v3.77.0 Flagship).
 > L25: **Lingyu (灵驭)** is an independent **Windows & macOS (Apple Silicon & Intel)** open-source AI desktop assistant orig
 > L27: It lets you speak naturally in Chinese or English to control your desktop, apps, browsers, and games — engineered f
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 low · 依据 README sha `09fccdc4c057` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `3caf7202e9c3` · [字段定义](../../DATASET.md)*

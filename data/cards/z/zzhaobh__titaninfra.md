@@ -1,10 +1,10 @@
 # zzhaobh/titaninfra
 
-⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/zzhaobh/titaninfra) · 个人维护 · 中文 README
+⭐ 28 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/zzhaobh/titaninfra) · 组织维护 · 中文 README
 
-**基于 TorchTitan 的大模型全流程训练框架：预训练到 RL**
+**基于 torchtitan 的 LLM 全流程训练框架：预训练/SFT/CPT/RL 一体**
 
-TitanInfra 是一个构建在 TorchTitan 之上的语言模型开发流水线，覆盖预训练、继续预训练、监督微调与强化学习四类任务。核心机制是通过 `titaninfra.config` 暴露约 103 个配置类型，按任务组织：模型与 MoE、数据流（Grain streaming/full_preload）、优化器与调度器、RL 环境/奖励/rollout；提供 CPU 上的 preflight 检查与 `plan.explain` 启动前校验，支持 FSDP、序列并行、流水线并行、DeepEP 等后端。要求 Python 3.12 与 PyTorch，BSD 3-Clause 许可。
+TitanInfra 使用 TorchTitan 在文本、对话与 rollout 数据上训练语言模型，覆盖预训练、监督微调、继续预训练与强化学习四类任务。通过 `titaninfra.config` 提供 104 个公开配置类型，按任务组织：模型架构与 MoE、数据流与打包、优化器（AdamW/Muon/DistMuon）、调度器、GRPO/PPO 等强化学习目标、GPU 布局与检查点。支持在 CPU 上用 `preflight` 检查配置后再启动 GPU 任务，README 含配置参考、数据加载模式与性能设置说明。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TitanInfra 是一个构建在 TorchTitan 之上的语言模型开发流水线，
 
 ## 能力要点
 
-- 统一框架覆盖预训练、CPT、SFT 与强化学习（GRPO/PPO 等目标）
-- 103 个公开配置类型，支持 CPU 上 preflight 检查 GPU 分配
-- RL 支持协同/分离 GPU 布局、多轮上下文压缩与外部 LLM 评分
-- 可选 DeepEP v2、序列并行、流水线并行与 CPU offload
+- 覆盖 pretrain、CPT、SFT、RL（GRPO/PPO 及多个变体）的训练流水线
+- 104 个类型化配置项，可在 CPU 上预检配置再启动 GPU 任务
+- 流式（Grain）与全量预加载两种数据加载模式，RL 由 rollout 直接供批
+- 支持 DeepEP v2、序列并行、流水线并行与 CPU offload 等性能选项
 
 ## 适用场景
 
-- 在多节点 GPU 集群上训练或微调大模型
-- 为 RL 训练配置环境、奖励与 rollout 策略
-- 提交作业前在 CPU 上验证节点数与显存规划
+- 对自研大模型执行预训练或继续预训练
+- 在多节点 GPU 集群上运行 GRPO/PPO 强化学习训练
+- 为 Mini/Inkling 2 等布局配置 MoE 与分布式 Muon 优化器
+- 在提交作业前用 preflight 验证 GPU 分配与并行度
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ TitanInfra 是一个构建在 TorchTitan 之上的语言模型开发流水线，
 
 > L7: **One framework for pretraining, supervised fine-tuning, continued pretraining and reinforcement learning.**
 > L9: TitanInfra uses TorchTitan to train language models on text, conversations and
-> L13: **Start with the configuration reference.** Import every configuration type from `titaninfra.config`. Type `from ti
+> L13: **Start with the configuration reference.** Import every configuration type from `titaninfra.config`. Use completio
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `34c154a34e6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `655c773a58b6` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 55 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Qredence/fleet-rlm) · [官网](https://docs.qredence.ai/fleet-rlm/overview) · 组织维护
 
-**在隔离沙箱中对文件运行递归语言模型的开源工作台**
+**在沙箱中对文件运行递归语言模型的 Agent 工作区**
 
-面向需要在自有文件、研究与代码上运行递归语言模型（RLM）的用户：Agent 在 Daytona 隔离沙箱中编写并执行 Python，将任务分派给子代理，并流式回传每一步。构建于 Recursive Language Models 与 DSPy 的 dspy.RLM 之上，支持上传最大 100 MiB 的表格、PDF、Office 文档与代码，跨线程共享项目资源，捆绑技能（如 @xlsx、@report-writing），并可用 DSPy 调优记忆与提示。部署需 Python 3.13/3.14、Node.js/pnpm、Neon Postgres 及 Daytona 与 LLM API key；0.16.0 之后版本可从 PyPI 安装。
+开源自托管工作区，用于对用户文件、研究与代码运行递归语言模型（RLM）。Agent 在隔离的 Daytona 沙箱中编写并执行 Python，可将任务分派给子代理并流式回传每步过程；基于 DSPy 的 dspy.RLM 构建。支持上传最大 100 MiB 的表格、PDF、Office 文档与代码，提供跨线程共享的项目上下文、斜杠命令技能（如 /xlsx）、记忆管理，并可用 DSPy 调优提示词。安装依赖 uv、Neon Postgres 18 与对象存储，需 Daytona 与 LLM 提供商的 API key；也提供 web 应用打包。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 在 Daytona 沙箱中编写并执行 Python，子代理分工，全程流式可见
-- 支持上传 100 MiB 以内的表格/PDF/Office/代码文件并下载产物
-- 项目跨线程共享源、结果与知识，可安装自定义技能
-- 通过 DSPy 的 dspy.RLM 实现记忆管理、提示优化与评测
+- 在 Daytona 隔离沙箱中编写并运行 Python，实时流式回传
+- 任务可分派给子代理，基于 DSPy dspy.RLM 递归调用
+- 支持上传 100 MiB 内表格/PDF/Office/代码，导出图表与报告
+- 提供可安装的技能系统与 DSPy 提示词调优
 
 ## 适用场景
 
-- 上传销售表格让 Agent 清洗缺失数据、绘制趋势并导出结果
-- 让模型处理超出其上下文窗口的超大文件集
-- 在隔离沙箱中让 Agent 对自己的代码做分析
-- 跨多个线程沉淀共享的项目知识与记忆
+- 上传表格让 agent 清洗数据并生成趋势图表
+- 对超出模型上下文窗口的大规模文件运行递归分解任务
+- 在隔离沙箱中让 agent 分析代码与文档
 
 ## 场景标签
 
-`文档解析` `数据分析` `编码 Agent` · 领域:效率与自动化
+`Agent 框架` `编码 Agent` `数据分析` `文档问答` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: The agent writes and runs Python in an isolated Daytona sandbox, hands parts of a task to subagents, and streams ev
-> L82: A React workspace talks to a FastAPI backend, which runs `dspy.RLM` against a Daytona sandbox. Postgres and object 
+> L3:  An open-source workspace for running recursive language models on your files, research, and code.
+> L19: The agent writes and runs Python in an isolated Daytona sandbox, hands parts of a task to subagents, and streams ev
+> L93: A React workspace talks to a FastAPI backend, which runs `dspy.RLM` against a Daytona sandbox. Postgres and object 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `3bbe277b6d57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c484648737d7` · [字段定义](../../DATASET.md)*

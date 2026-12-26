@@ -2,15 +2,15 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ViniCortez/VibeTextureDesigner) · 个人维护
 
-**给 AI 编码代理用的 3D PBR 纹理生成 CLI 工具**
+**为 3D 模型一句话生成游戏可用 PBR 贴图的工具**
 
-由一位有十余年游戏纹理经验的艺术师开发的 PBR 纹理工具：从一句话简报、一张照片或已有贴图出发，经 Blender 烘焙网格映射（位置/曲率/遮挡等）、简报转配方、图层合成，输出 4K basecolor/roughness/metallic/normal/ORM 贴图，全程 headless。核心机制是把纹理师经验写成 skills/ 下可被 AI 代理读取的规则文件，并用 38 项检查与对比打分工具验证结果；也可脱离 AI 手写配方。依赖 Python 3.11+ 与 Blender 4.2+，Rust 仅用于图像小工具，MIT 许可。
+由资深贴图/材质艺术家开发的 PBR 贴图工具：读取一句简报（对象、材质、颜色、磨损）或一张照片，结合网格自身的几何信息（边缘、折痕、遮挡、朝天面）合成分层贴图，输出 basecolor/roughness/metallic/height/normal/ORM 等 4K 贴图与转台渲染。核心管线为 Blender 无头烘焙加 Python 合成，内置 48 个 CC0 表面扫描、22 种程序材质、19 个遮罩预设与 grunge。AI coding agent 通过 skills/ 目录的 SKILL.md 驱动整个流程，也可人工手写 recipe 图层；含 42 条规则的自动检查与对 Poly Haven 原件的量化对比工具。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- skills/ 目录提供 SKILL.md 格式的纹理规则供 AI 代理执行
-- 简报→配方→合成→渲染对比的 headless 全流程，输出 4K PBR 贴图
-- 48 个 CC0 表面扫描 + 17 种程序化材质 + 19 个磨损/污渍遮罩预设
-- vtd_look.py / vtd_check.py 等工具对结果做量化对比与规则检查
+- 一句话简报或照片生成 4K PBR 贴图全套贴图（basecolor/roughness/metallic/height/normal/ORM）
+- skills/ 提供 SKILL.md 格式的 agent 技能供 AI coding agent 调用
+- 42 条编号规则检查（vtd_check.py）与对原件的量化对比评分工具
+- 库内置 48 个 CC0 扫描、22 种程序材质、19 组磨损/污渍遮罩预设
 
 ## 适用场景
 
-- 让 Claude Code 等编码代理为游戏资产生成做旧 PBR 纹理
-- 从单张照片为道具生成成套贴图
-- 手写配方精确控制大型资产的材质分区与贴花
+- 为游戏资产快速生成带使用痕迹的 PBR 贴图
+- 用 AI coding agent 按一句描述完成整套贴图流程
+- 从单张照片复刻资产的材质与磨损分布
+- 手工编写 recipe 图层做精细贴图控制
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`编码 Agent` `图像生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `2123b011e056` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `055d84408734` · [字段定义](../../DATASET.md)*

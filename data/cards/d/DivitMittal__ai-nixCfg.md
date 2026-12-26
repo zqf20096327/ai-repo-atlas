@@ -2,9 +2,9 @@
 
 ⭐ 23 · Nix · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/DivitMittal/ai-nixCfg) · 个人维护
 
-**为 AI 编码助手提供 Nix home-manager 声明式配置模块**
+**用 Home Manager 模块为多种 AI 编码助手统一生成配置**
 
-提供可复用的 Nix home-manager 模块与个人配置，声明式管理一套 AI 开发工具链：agentic 编码助手、LLM CLI、MCP 服务器集成、Talon 语音输入、面向 agent 的终端多路复用器与 token 压缩代理等。通过 flake 提供 nix run/shell/develop 三种临时使用方式，也可作为 flake input 导入单个模块；共享的命令/技能/agent/规则放在纯数据库中，由各工具的生成器渲染为其原生格式。支持 Linux 与 macOS（x86_64/aarch64），部分工具包仅限 aarch64-darwin。
+面向 Linux 与 macOS 的 Nix Home Manager 模块库：将 commands、skills、subagents 与 MCP servers 写入单一内容库，渲染为 Claude Code、Codex、OpenCode 等多个交互式 harness 的原生配置。覆盖 MCP registry 投影、推理网关（CLIProxyAPI 客户端）、凭据管理（agenix）、telemetry 关闭、36 个第一方 Nix derivation 打包，并提供 eval-time 测试与 CI。可复用模块与个人配置分层导出，网关本身由另一仓库 infra-nixCfg 部署。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- home-manager 模块导出（codex/crush/herdr/n8n/talon 等），可按需导入
-- 纯数据 _common 库一次编辑，由各工具生成器渲染为原生配置格式
-- nix run/shell 提供含完整 AI 工具链的临时 shell，不写入用户主目录
-- Claude Code PreToolUse 钩子拦截危险路径与 .env 访问，PostToolUse 自动 nix fmt
+- 单一内容库渲染为多种 harness 原生配置（frontmatter/prompts/skills/context files）
+- MCP registry 按 harness 投影，覆盖文档、代码研究、语义搜索等用途
+- LAN 推理网关集中管理 OAuth 会话与 provider key，支持 OpenAI/Anthropic 兼容接口
+- 36 个第一方 Nix derivation，由 nvfetcher 与 CI 自动刷新
 
 ## 适用场景
 
-- 用 Nix 声明式管理多款 AI 编码助手的安装与配置
-- 临时试用整套 AI 工具链而不改动本地环境
-- 在 Linux 与 macOS 间复现一致的 AI 开发环境
-- 为多个编码助手统一分发共享的命令、技能与规则
+- 在 Nix 配置中统一管理多个 AI 编码助手的 skills 与 MCP servers
+- 为编码 agent 集中管理 provider 凭据并关闭遥测
+- 跨 Linux/macOS 声明式复用同一套 agent 内容配置
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:开发者工具/LLM 基础设施
 
 ## 证据(README 行号)
 
 > L2:  Nix home-manager modules and personal configurations for AI coding assistants, LLM tools, MCP integrations, voice i
-> L15: This repository provides reusable Nix home-manager modules and personal configurations for a complete AI developmen
-> L48: |`modules/`|Reusable home-manager modules exported via `flake.homeManagerModules.*`|`import-tree` in `modules/defau
+> L24: |Shared semantics|Commands, skills, subagents and rules from one content library|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `fb544b042253` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6b089e03f633` · [字段定义](../../DATASET.md)*

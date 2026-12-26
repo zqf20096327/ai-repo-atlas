@@ -2,9 +2,9 @@
 
 ⭐ 64 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sljeff/anycast) · [官网](https://anycast.website) · 个人维护
 
-**AI 播客应用：RSS 订阅与 AI 转录翻译**
+**iPhone/iPad 播客应用：双语实时字幕与单集 AI 问答**
 
-跨平台播客应用，提供 RSS 订阅、全球内容发现、AI 转录与翻译功能，已上架 App Store。当前交付形态为 native/ 目录下的 iOS 原生客户端，使用 Swift、UIKit 与 GRDB 构建；此前的 Flutter 应用与 Android 目标已于 2026-11-15 移除，相关代码与迁移记录保留在 git 历史及 docs/migration/ 归档中。构建、测试与本地配置说明位于 native/README.md，CI 与候选发布流程由 GitHub workflows 定义。
+Anycast 是一款 iOS 原生播客应用（iOS 18+，Swift/UIKit/GRDB），在播放时逐句显示双语字幕并可内嵌翻译，支持基于单集字幕的 AI 问答与摘要，引用时间戳可跳转到对应音频位置。播放器功能含时间线收件箱、分类榜单、播放列表、离线下载、章节、倍速与睡眠定时；支持订阅任意 RSS 源并通过 OPML 导入导出。无广告、无推荐流，无需登录即可收听；AI 功能有免费额度，Anycast Plus 订阅提供更高的字幕额度、双语字幕与导出。
 
 ## 筛选速览
 
@@ -20,23 +20,27 @@
 
 ## 能力要点
 
-- RSS 订阅与全球内容发现
-- AI 转录与翻译（主题标签含 asr、whisper）
-- iOS 原生客户端（Swift、UIKit、GRDB），已上架 App Store
+- 逐句双语实时字幕，可切换双语/原文/仅译文视图并导出字幕
+- 基于单集字幕的 AI 问答与摘要，引用时间戳跳转音频位置
+- 开放 RSS 订阅与 OPML 导入导出，支持 iOS 分享扩展添加订阅
+- 长按字幕行保存引文与音频片段（Moments）
 
 ## 适用场景
 
-- 订阅播客 RSS 源并发现全球内容
-- 为播客节目生成转录与翻译文本
+- 收听外语播客时逐句对照翻译字幕
+- 对单集内容提问或生成摘要并跳转到原音频
+- 从其他播客应用通过 OPML 迁移订阅
+- 下载单集离线播放并管理播放列表
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3: An AI-powered podcast app — cross-platform RSS subscription, global content
-> L4: discovery, AI transcription and translation. Available on the
+> L5: **A podcast player for iPhone and iPad with live bilingual transcripts, episode AI Q&A, and audio highlights.**
+> L18: - **Episode AI Q&A & Summaries** — Ask questions about the current episode or generate a summary grounded in its tr
+> L38: Anycast is a native iOS app (iOS 18+, Swift, UIKit, GRDB) located in `native/`. A bare clone builds and runs withou
 
 ## 星数曲线
 
@@ -52,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `b1ab94ecbb58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `43f35e8c2ddb` · [字段定义](../../DATASET.md)*

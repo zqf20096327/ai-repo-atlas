@@ -2,9 +2,9 @@
 
 ⭐ 36 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gunnarguy/OpenIntelligence) · [官网](https://apps.apple.com/app/apple-store/id6756559175?pt=127101782&ct=GitHub_Repo&mt=8) · 个人维护
 
-**iOS/macOS 本地文档问答应用：对自有 PDF 生成带引用的回答**
+**iPhone/iPad/Mac 本地文档问答应用，答案附出处引用**
 
-一款 Apple 原生的 iOS/iPadOS/macOS 应用，面向个人文档问答场景：导入 PDF、Office 文件、扫描件、录音或文本后建立可检索库，回答附来源段落引用，无证据时声明无法回答。检索用 Granite embedding 与 SQLite FTS5 (BM25) 混合再加 Granite reranker，均经 Core ML 在设备上运行；回答由 Apple Foundation Models 的端侧模型生成，Private Cloud Compute 需用户批准且仅限 macOS 27 路径。需能运行 Apple Intelligence 的设备。App Store 分发，MIT 开源，另有付费计划。
+面向个人文档的端侧 RAG 应用：导入 PDF、扫描件、Office 文件、录音与代码后建立可检索库，回答问题时给出对应原文段落引用，证据不足时声明无法回答。读取、索引、检索、排序与核验均在设备上运行，支持飞行模式；答案由 Apple Foundation Models 端侧模型生成，iOS/iPadOS/macOS 27 上可经用户批准改用 Private Cloud Compute。检索采用 Granite 嵌入与 SQLite FTS5 (BM25) 混合搜索加 Granite 重排器。免费下载含付费计划，MIT 开源，单人开发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 答案附来源段落引用，无证据时声明未支持（Unverified 标签）
-- 端侧混合检索：Granite embedding + BM25 + Granite reranker（Core ML）
-- 三种回答模式：Standard、Deep Think、Maximum
-- README 附逐版本基准测量数据与运行记录
+- 端侧运行完整 RAG 流水线，支持离线使用，无第三方 AI 服务
+- Granite 嵌入 + BM25 混合检索与 Granite 重排，经 Core ML 在设备运行
+- 三种回答模式：Standard、Deep Think（最多 8 轮推理）、Maximum（最多 50 轮推理）
+- 答案附来源段落、页码与分数，未经核验的答案标注 Unverified
 
 ## 适用场景
 
-- 在 iPhone/Mac 上离线查询自己导入的合同、论文、手册
-- 对 PDF 中的表格数值做定位提取
-- 不希望文档上传第三方服务的本地问答
+- 在手机上离线检索和提问自己的医疗、法律、财务类文件
+- 对扫描件和 Office 文档提问并要求给出原文出处
+- 跨多份文档做多步推理问答（Deep Think/Maximum 模式）
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L17: OpenIntelligence is a research librarian for the documents you own. You import PDFs, Office files, scans, code,
 > L23: Everything that makes it work runs on your iPhone, iPad or Mac: reading the files, indexing them, searching them,
 > L51: |**Writes answers with**|Apple's Foundation Models: the on-device model, or Private Cloud Compute when you approve 
+> L52: |**Searches with**|IBM's Granite embedding small English R2 for meaning and SQLite FTS5 (BM25) for exact words, the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c90a29cc417d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2cf91afd90f8` · [字段定义](../../DATASET.md)*

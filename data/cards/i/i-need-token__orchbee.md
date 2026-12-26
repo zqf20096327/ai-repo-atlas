@@ -2,9 +2,9 @@
 
 ⭐ 64 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/i-need-token/orchbee) · [官网](https://orchbee.com) · 个人维护 · 中文 README
 
-**多 agent CLI 终端复用器：一个空间统一运行并编排各编码 agent**
+**在单一空间编排多个 AI 编码 agent 的终端多路复用器**
 
-Orchbee 是一个面向人与 AI agent 协作的共享终端环境：核心机制是 Session 多路复用，同一会话可从桌面应用、终端界面与命令行三端实时接入。它识别 30 多种 agent CLI（Claude Code、Codex、Antigravity CLI 等），每个 agent 在基于 Ghostty 的独立终端中保持原样运行，并支持 agent 相互启动子 agent 分派工作。提供 Windows/macOS/Linux 安装包、SSH 远程终端、源码变更 diff 审查与全局搜索；无遥测，npm 安装需 Node.js 22+。
+基于 Ghostty 内核的终端多路复用器与桌面应用：让 Claude Code、Codex、Antigravity CLI 等 30 多个 agent CLI 在各自终端中按原样运行，并在后台持久化 Session，可从终端、桌面应用与命令行多端接入同一 Session。核心机制是复用与编排：识别各 agent 状态（如等待输入以黄色标记）、支持一个 agent 通过命令行启动另一个 agent 并读取其输出、按 Git worktree 隔离各任务分支。提供 Git 分支图、变更审阅、服务器端口管理与 SSH 远程机器接入。不替代已有 agent，沿用用户自己的账号与设置。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ Orchbee 是一个面向人与 AI agent 协作的共享终端环境：核心机�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 识别 30+ agent CLI，各 agent 在原终端中不变运行
-- Session 后台常驻，桌面/终端/CLI 三端接入同一会话
-- agent 可相互启动子 agent 并分派任务（human-on-the-loop 监督）
-- 支持 SSH 远程机器上的 Workspace 与终端
+- 识别 30+ 个 agent CLI 并汇总展示各自状态
+- Session 后台持久化，可从终端/桌面/CLI 多端实时接入
+- agent 可通过 orchbee CLI 启动并编排其他 agent
+- Git worktree 隔离、分支图与变更逐文件审阅
 
 ## 适用场景
 
-- 同时运行多个编码 agent 并在一个界面监督它们
-- 让 agent 相互协作拆分与完成任务
-- 从桌面、终端和命令行接入同一批后台 agent
+- 同时运行多个编码 agent 并在统一界面监督它们的状态
+- 让一个 agent 分派子任务给多个子 agent 并随时介入
+- 为不同任务开独立 worktree 分支，合并前逐文件审阅变更
+- 通过 SSH 把多台机器上的 agent 汇总到同一列表
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `5781e64bc891` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `90423fead232` · [字段定义](../../DATASET.md)*

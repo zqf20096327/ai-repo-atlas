@@ -1,10 +1,10 @@
 # catex-lab/opc-agent
 
-⭐ 72 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/catex-lab/opc-agent) · 组织维护 · 中文 README
+⭐ 72 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/catex-lab/opc-agent) · 个人维护 · 中文 README
 
-**把本机多个 AI Agent CLI 收进 IM 界面的桌面编排器**
+**把本机已装的 Agent CLI 收进 IM 界面，单聊拉群分派任务**
 
-Electron + TypeScript 桌面应用，将本机已安装的 Agent CLI（Claude Code、Codex、Cursor 等 17 条内置白名单）映射为 IM 好友，支持单聊、群聊与按人分派任务。提供统一事件协议、执行轨迹、四层记忆、权限审批门与断线续传；应用本身不含模型，仅接入用户自装的 Agent，通过 CLI 探测、厂商 SDK 直连与 ACP 三类通道接入。提供 GitHub Releases 预编译包与源码构建两条获取路径，安装包未做代码签名。
+Electron + TypeScript 桌面应用，把本机安装的多个 Agent CLI 收进即时通讯界面：每个 Agent 是好友列表中的一位，可单聊或拉群按人分派任务。接入以写死的白名单为准，当前支持 21 条内置 Agent，通过厂商 SDK 直连（3 家）、自有 CLI 探测与 ACP 原生会话（8 家）三条通道实现；自身不含任何模型。提供执行轨迹、权限审批门、四层记忆、跨 Agent 知识库检索与应用内更新。源码运行需 Node.js 22+ 且本机至少装一个 Agent CLI，另提供预编译完整包。安装包未做代码签名。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Electron + TypeScript 桌面应用，将本机已安装的 Agent CLI（Claude Co
 
 ## 能力要点
 
-- 17 条内置 Agent 白名单，支持单聊与群聊分派
-- 三类接入通道：CLI 探测、官方 SDK 直连、ACP
-- 权限门：全局审批中心，越权操作须人工放行
-- 跨 Agent 知识库检索历史会话，来源卡可回溯原对话
+- 21 条内置 Agent 白名单接入：SDK 直连、CLI 探测、ACP 原生会话三条通道
+- 群聊分派任务，执行轨迹折叠展示，工具调用与文件改动行级 diff
+- 全局审批中心的权限门，越权操作必须人工放行
+- 四层记忆与会话/工作区/项目范围的历史检索知识库
 
 ## 适用场景
 
-- 在同一个界面里统一操作本机多个 Agent CLI
-- 把几个 Agent 拉群分派任务并查看各自执行轨迹
-- 对 Agent 的危险命令做人工审批管控
+- 把本机多个 Agent CLI 统一收进一个 IM 界面管理
+- 让多个 Agent 在同一个群里按人分工协作
+- 需要人工审批越权操作的 Agent 任务执行
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L17: 本机多 Agent 团队协作桌面应用 —— 把本机安装的各类 Agent 添加为好友，可以单聊，也可以拉群分派任务。
-> L64: 接入以**写死的白名单**为准，不做自由发现：CLI 探测只认定义里写死的命令名，在 `PATH` 与各自约定目录里查找；另有官方 SDK 直连（WorkBuddy / Claude Code / Codex）与 ACP（Herm
-> L75: 2. **本机至少装一个 Agent CLI**。这个应用本身不含任何模型，它只是把你自己装好的 Agent 收进一个界面。一个 CLI 都没装的话，打开会是空通讯录。
+> L18: 本机多 Agent 团队协作桌面应用 —— 把本机安装的各类 Agent 添加为好友，可以单聊，也可以拉群分派任务。
+> L80: 2. **本机至少装一个 Agent CLI**。这个应用本身不含任何模型，它只是把你自己装好的 Agent 收进一个界面。一个 CLI 都没装的话，打开会是空通讯录。
+> L111: |Agent 接入|厂商 SDK（`@tencent-ai/agent-sdk` / `@anthropic-ai/claude-agent-sdk` / `@openai/codex-sdk`）、各 Agent 自有 CLI 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `447fabc9835c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `244eab81d52a` · [字段定义](../../DATASET.md)*

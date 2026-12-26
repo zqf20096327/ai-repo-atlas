@@ -2,9 +2,9 @@
 
 ⭐ 24 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
-**心理测量学 AI 在线书籍的配套代码库**
+**为心理学家提供 LLM 心理测量应用的教学书配套代码库**
 
-心理学研究者编写的免费在线书籍 psychometrics.ai 的配套代码，按书籍六部分组织：从零重建 MiniLM/GPT-2 架构、手推前向与反向传播、自研 Seedling 系列小型语言模型（GPT-2/Llama/Mamba/MoE 等架构，同等数据与种子训练）、LLM 项目生成与自动评分、嵌入相似度的伪因子分析、以及 IRT 综述材料。书籍内容采用 CC BY-NC 4.0 许可，代码采用 MIT 许可。
+免费在线书 psychometrics.ai 的配套代码，按书六部分组织：从零重构 MiniLM/GPT-2 架构并手推前向与反向传播；从零用 PyTorch 训练 Seedling 系列 1.24 亿参数小模型（GPT-2/Llama/Mamba/MoE 五种架构，统一数据与种子，权重发布在 Hugging Face）；提供 Ollama 本地模型生成测验题目、RAG 出题、零样本作文评分、嵌入伪因子分析等章节代码。面向心理测量研究者与学习者，代码 MIT 许可，书内容为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Seedling 系列 5 种架构的 124M 级模型，统一数据/种子/分词器训练，权重发布于 Hugging Face
-- 手推 GPT-2 前向传播与反向传播并对照 PyTorch autograd 校验
-- 覆盖 LLM 自动评分、项目生成、嵌入伪因子分析等心理测量方法代码
-- 书籍内容 CC BY-NC 4.0、代码 MIT 的双许可结构
+- Seedling 系列：5 种架构（GPT-2/Llama/Llama-deep/MoE/Mamba）统一数据与种子的对照训练
+- 手推 GPT-2 前向与反向传播并对照 PyTorch autograd 验证
+- Ollama 本地模型生成测验题目与 RAG 出题流程
+- 嵌入驱动的伪信度/伪因子分析/测量不变性检验
 
 ## 适用场景
 
-- 学习 transformer 内部机制并将其用于心理测量研究
-- 按书籍章节运行项目生成与自动评分示例
-- 比较不同架构小模型在相同训练条件下的表现
+- 学习 transformer 内部机制并应用于心理测量
+- 用本地 LLM 生成心理测验题目
+- 对量表条目做嵌入语义分析
+- 复现作文自动评分研究（NPCR、ArTS、QLoRA）
 
 ## 场景标签
 
-`模型训练` `教程课程` · 领域:学习与行业
+`RAG` `教程课程` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: I am a psychologist interested in how artificial intelligence can improve psychometric assessment. This repository h
 > L9: The folders follow the six parts of the book. Each one links to the chapter it belongs to.
-> L27: **Seedling** is a suite of language models written from scratch in PyTorch to show that psychologists can build and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `76e1eb319994` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3ebf9a0cba4a` · [字段定义](../../DATASET.md)*

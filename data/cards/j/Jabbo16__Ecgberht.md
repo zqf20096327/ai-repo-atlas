@@ -2,9 +2,9 @@
 
 ⭐ 27 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
 
-**Java 编写的星际争霸：母巢之战游戏 AI bot**
+**Java 编写的 StarCraft: Brood War 游戏 AI bot**
 
-基于 BWAPI4J 框架的星际争霸：母巢之战 AI，使用 Java 编写，参与 SSCAIT 与 BASIL 天梯。功能上只完善支持 Terran 种族，可执行多种以生化单位（机枪兵+医疗兵）为主的策略；通过 UCB-1 算法根据对手历史对局学习策略选择，用高斯均值漂移聚类做模拟，并支持 config.json 配置调试选项与音效。需 32 位 JDK8，通过自带 Gradle wrapper 构建出 jar 后以 32 位 java.exe 运行。
+基于 BWAPI4J/BWAPI 4.4.0 框架的 StarCraft: Brood War AI，用 Java 编写，参与 SSCAIT 与 BASIL 天梯。仅完整支持 Terran 种族，可执行多种以机枪兵+医疗兵为核心的 Bio 打法策略；使用 UCB-1 算法根据对手对局历史学习选策略，并用高斯均值漂移聚类做模拟。通过 config.json 配置调试项与音效；经 Gradle wrapper 构建 fatjar，需 JDK 8 运行，CherryVis 追踪在 Windows 上需 32 位 Java 8。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- UCB-1 算法根据对手历史学习策略选择
-- GMS 聚类用于模拟
-- config.json 可配置调试选项与声音开关
-- 通过 Gradle wrapper 构建 fatjar，无需额外依赖
+- UCB-1 算法依据对手历史学习策略选择
+- 高斯均值漂移聚类（GMS）用于模拟
+- 仅完整支持 Terran，主打 Bio 打法并可混编机械单位
+- config.json 可配置调试选项与音效开关
 
 ## 适用场景
 
-- 在 SSCAIT/BASIL 天梯上运行 bot 对战
-- 作为 BWAPI4J 项目的参考实现阅读源码
-- 调试和扩展 Terran 策略逻辑
+- 参加 SSCAIT / BASIL 星际争霸 bot 天梯
+- 研究 bot 策略学习与对战模拟机制
+- 作为 BWAPI Java 生态的构建运行参考
 
 ## 场景标签
 
- · 领域:游戏 AI
+ · 领域:游戏 AI/bot
 
 ## 证据(README 行号)
 
 > L7: Ecgberht is a `Starcraft: Brood War` AI written in Java.
 > L25: * Implements UCB-1 algorithm for learning best strategy to pick depending of opponent game history.
+> L34: * JDK 8 (Java Development Kit)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `84b29e1dc55f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4a6df955386e` · [字段定义](../../DATASET.md)*

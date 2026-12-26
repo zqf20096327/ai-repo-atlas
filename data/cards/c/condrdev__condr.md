@@ -1,10 +1,10 @@
 # condrdev/condr
 
-⭐ 65 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护 · 中文 README
+⭐ 65 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 组织维护 · 中文 README
 
-**多编码代理的统一工作区：断线不中断，随时接续**
+**多编码 agent 的统一终端工作区：本地远程一个窗口管理**
 
-由 Server（后台托管终端进程与 agent 状态）和 Client（原生桌面端）两部分组成，可在同一窗口并排运行 Claude Code、Codex 及任意命令行程序，覆盖本机与远程服务器。提供 SSH、P2P（NAT 穿洞/加密中继）、Direct（Noise_IKpsk2 端到端加密）三种远程连接方式，支持 git worktree 隔离、agent 完成通知、agent 自主创建窗格与互相协作，基于 Ghostty 终端内核与 Rust 编写，另有 iOS/Android 移动端（早期预览）可远程读取与回复。
+Condr 是用于同时运行多个编码 agent 并管理其终端的工作区应用。Server 后台进程承载终端与 agent 状态，断开窗口或网络后任务继续运行，可随时重连恢复；Client 为 Rust 编写的原生桌面端，一个窗口连接并管理多台 Server。支持 SSH、P2P NAT 穿透、直连三种远程方式，内嵌 git worktree 管理、agent 间任务分发与状态栏通知，并提供 iOS/Android 移动端管理应用。桌面版支持 macOS/Windows/Linux，另有 Headless Server 命令行安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Server 持续托管 agent 状态与终端进程，关闭窗口或断网后任务继续
-- 内置 SSH、零配置 P2P（NAT 穿透）与 Direct 直连三种远程接入
-- agent 可自主创建窗格、分配任务、跨厂商调用其他 agent 组成 Team
-- 为每个 agent 提供独立 git worktree，含文件复制、启动脚本与清理
+- Server/Client 分离：后台常驻，断线后任务继续并可重连恢复
+- 内置 SSH、零配置 P2P NAT 穿透与直连三种远程接入方式
+- 每个 agent 独立 git worktree，自动复制忽略文件并运行 setup
+- 移动端 App 可远程查看和回复任意终端面板
 
 ## 适用场景
 
-- 在同一窗口同时管理多个本地与远程编码代理
-- 在远程服务器上运行长任务，关机断网后回来接着用
-- 用手机随时随地查看和回复正在运行的 agent
+- 在远程服务器上运行长时间编码任务，本地断开不中断
+- 一个窗口同时管理本地和远程的多个 agent 终端
+- 让多个 agent 分工协作并互相传递任务
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `18f623ca6942` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8da7e1a96121` · [字段定义](../../DATASET.md)*

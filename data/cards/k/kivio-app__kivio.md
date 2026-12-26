@@ -1,10 +1,10 @@
 # kivio-app/kivio
 
-⭐ 695 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 个人维护 · 中文 README
+⭐ 695 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kivio-app/kivio) · [官网](https://kivio-desktop.xyz) · 组织维护 · 中文 README
 
-**为本地编码 CLI（Claude Code/Codex 等）提供统一编排的桌面工作台**
+**为已有编码 CLI 提供统一桌面工作台的本地编排应用**
 
-Kivio Desktop 是一个原生桌面应用（~33 MiB，Tauri/Rust），把本机已装的 10+ 款编码 CLI 收进同一工作区：顶栏切换调用、跨 CLI 派工审查、Git Worktree 隔离与行级 Diff Dock，且不改写各 CLI 原生配置文件。另内置纯 Rust 引擎 kivio-agent-sdk（支持 API Key、中转或 Ollama/vLLM/LM Studio 本地模型）、数字员工 Bot 与 13 平台 IM 消息渠道、可视化自动化画布，以及可选的翻译、截图 OCR 与 Lens 视觉问答工具。数据保存在本机，无需注册账号。
+基于 Tauri/Rust 的本地桌面应用，把本机已装的多个编码 CLI（Claude Code、Codex、OpenCode 等 10 款）收进同一工作台，提供切换调用、代码差异审查、跨代理派工与 Git Worktree 隔离；另含自研纯 Rust Agent 引擎（支持 API Key、中转或本地模型，最高 32 路并发子代理）、数字员工（Bots）与 13 平台消息渠道接入、类 n8n 可视化自动化画布，以及翻译/截图 OCR/Lens 视觉问答等可选辅助工具。数据保存在本机，无需注册账号；提供 macOS/Windows 安装包与无头服务端模式。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Kivio Desktop 是一个原生桌面应用（~33 MiB，Tauri/Rust），把本机�
 
 ## 能力要点
 
-- 自动探测并接入 10 款本地编码 CLI，支持导入原生会话续聊
-- 内置纯 Rust Agent 引擎，最高 32 路并发子代理
-- 数字员工 Bot 挂载飞书/微信/QQ/Telegram 等 13 平台消息渠道
-- 翻译/截图 OCR/Lens 视觉问答等桌面辅助工具（含离线 RapidOCR）
+- 自动探测并统一调度本机 10 款编码 CLI，支持导入原生会话续聊
+- 独立环境接入第三方供应商，不修改 ~/.claude、~/.codex 等原生配置
+- 内置纯 Rust Agent 引擎，支持 Ollama/vLLM/LM Studio 本地模型与 32 路并发子代理
+- 数字员工挂载 13 个消息平台，附可视化自动化画布与定时任务
 
 ## 适用场景
 
-- 把已装的多个编码 CLI 统一到一个桌面工作区管理和切换
-- 让不同 AI 编码代理互相派工、交叉审查代码改动
-- 给专项任务配置带长期记忆的数字员工并接入 IM 渠道
-- 划词、截图翻译或对屏幕内容做多轮视觉问答
+- 在同一个界面切换和审查多个编码 CLI 的工作结果
+- 让不同 CLI 代理互相派工协作并隔离各自的代码改动
+- 把带记忆的数字员工接入飞书、微信、Telegram 等消息渠道
+- 用截图翻译和 Lens 视觉问答处理屏幕上的内容
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `编码 Agent` `OCR` · 领域:Agent 开发
+`编码 Agent` `多智能体` `工作流自动化` `OCR` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `a81391628c7d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7f5efc7efd9a` · [字段定义](../../DATASET.md)*

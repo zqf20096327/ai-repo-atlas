@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · 推送 2026-12-25 · [GitHub](https://github.com/AI-Hub-Admin/Craftsman-Agent) · [官网](https://craftsman-agent.aiagenta2z.com) · 组织维护
 
-**把创意转为3D拼装图纸与按需制造商品的 Agent 平台**
+**把创意变成 3D 建造图纸并下单实制定制产品的 Agent 平台**
 
-面向用户与 Agent 的创意转化平台：从文本提示或参考图生成乐高/Minecraft 分步拼装图纸、拼豆图案、Tesla 车贴、首饰/服装/包/鞋设计、海报与社交媒体图片等 20+ 技能输出；3D 生成调用 Tripo/Meshy 等外部 API（经 OneKey Agent Gateway 路由）。数字资产可发布到 Gallery 与 Marketplace，并对接按需制造/按需印刷平台生产实体商品。两个核心技能提供 TypeScript 与 Python 版本，支持 API、Skills、CLI、MCP 四种调用方式，可用 agtm 或 vercel skills 安装。
+面向 Agent 与用户的 Etsy 风格设计与制造平台：通过 20+ 个 Agent 技能从文本提示与参考图生成数字资产，包括 Lego/Minecraft 3D 建造图纸、拼豆像素图案、Tesla 车贴、珠宝、服装、鞋包设计与社交媒体图帖，底层调用 Tripo/Meshy 等 3D 生成 API 与 Nano Banana/Imagen 等图像模型。内置画廊发布与市场功能，并通过 MCP 接入 ChatGPT/Claude 等客户端，连接 1000+ 工匠实现按需制造（MOQ 1）下单。README 未包含本地部署说明。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 20+ Agent 技能：3D/玩具/首饰/服装/海报/社交帖等生成器
-- 乐高与 Minecraft 文本/图像转分步拼装图纸
-- 数字资产发布到 Gallery 与 Etsy 式 Marketplace，对接 MOD/POD 制造平台
-- generate_lego_build_plan 等技能提供 API、Skills、CLI、MCP 四种调用方式
+- 20+ 生成技能覆盖玩具、3D 打印、珠宝、服饰与社媒图帖
+- Lego/Minecraft 文本与图片生成 3D 建造分步图纸
+- 通过 MCP 端点接入 ChatGPT/Claude/Agent 请求报价与下单
+- 连接 1000+ 认证工匠的按需制造市场（MOQ 1）
 
 ## 适用场景
 
-- 把一个创意提示生成乐高/Minecraft 分步拼装说明
-- 设计首饰、服装、鞋包等并下单按需制造实体产品
-- 为 Agent 接入 MCP 调用生成技能
-- 生成海报、社交媒体帖等营销图片素材
+- 从一句话描述生成 Lego/Minecraft 拼搭图纸
+- 把 AI 生成的 2D/3D 设计变成实体产品并下单
+- 生成社交媒体帖图、海报、知识卡片等内容
+- 发布 Agent 生成的数字资产到画廊或市场
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`Agent 框架` `图像生成` `多模态` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7: 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Desi
-> L17: |3d-generator|AI Generated 3D Models using SOTA APIs such as Tripo/Meshy/TripoSR/etc served on OneKey Agent Gateway
-> L104: |generate_lego_build_plan|API, Skills, CLI, MCP|Call Craftsman Agent API OneKey Router to generate a LEGO 3D step-
+> L17: 20+ active Agents and Skills are release: Image Generator, 3D Generator, Toy Generator, Perler Beads Pindou Art Des
+> L27: |3d-generator|AI Generated 3D Models using SOTA APIs such as Tripo/Meshy/TripoSR/etc served on OneKey Agent Gateway
+> L47: |marketplace-publisher|Etsy Style Marketplace Build for AI Agents. Publish your AI Agent-generated digital assets t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `4b216040565e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fc06094c6607` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
 
-**ESP32-S3 电子宠物机，兼作 WiFi 安全审计工具**
+**ESP32-S3 电子宠物兼 WiFi 安全审计工具，含浏览器模拟器**
 
-基于 ESP32-S3 的双用途设备固件项目：完整电子宠物玩法（喂食/清洁/睡眠/BLE 邻居社交与亲密度系统）叠加 WiFi 审计功能，包括 AP 扫描、监听、deauth、WPA 四次握手捕获与 PMKID 提取，导出 hc22000 供 hashcat 离线破解。提供 Arduino 与 ESP-IDF 两套固件变体及浏览器模拟器；IDF 版内置 llama2.c 驱动的 TinyStories 260K 离线 LLM 生成角色化想法，ReAct 循环中工具选择由确定性优先级选择器完成。另含 Telegram 机器人远程控制，可接入 OpenAI 兼容 API。仅限授权渗透测试用途。
+基于 ESP32-S3 的双用途设备固件：完整 Tamagotchi 养成玩法，叠加受 Pwnagotchi 启发的 WiFi 审计功能（扫描、混杂模式监听、deauth、WPA 握手捕获、PMKID 提取，导出 hc22000 格式供 hashcat 离线破解）。IDF 变体在设备端运行自训练的 3M 参数 LLM 与 ReAct agent 循环（9 个工具），BLE 支持设备间社交记忆与好感度系统，Telegram 机器人通过 OpenAI 兼容端点远程控制与聊天。提供三个固件变体及全功能浏览器模拟器。README 强调仅限授权渗透测试与教育用途。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- WiFi 审计五模式（SCAN/MONITOR/DEAUTH/HANDSHAKE/PMKID），导出 hc22000 供 hashcat 使用
-- 设备端 TinyStories 260K 离线 LLM 生成角色想法，无 WiFi/云端依赖
-- BLE 设备间社交记忆与亲密度系统，NVS 持久化
-- Telegram 内联键盘远程控制，支持 Ollama/OpenAI/Groq 等多种 OpenAI 兼容后端
+- WiFi 审计：扫描/监听/DEAUTH/握手捕获/PMKID 五种模式，导出 hc22000 格式
+- 设备端 3M LLM 推理（llama2.c 移植）驱动的 ReAct agent 循环，无云依赖
+- BLE 设备间交互：自动打招呼、送礼、好感度等级与 NVS 持久化社交记忆
+- Telegram 机器人远程控制 + AI WiFi Advisor（2 分钟限速）
 
 ## 适用场景
 
-- 在钥匙链大小的设备上养电子宠物并进行授权 WiFi 渗透测试
-- 无需硬件时用浏览器模拟器体验全部功能
-- 通过 Telegram 远程照看宠物并获取 AI WiFi 目标建议
-- 两台设备 BLE 靠近时自动聊天并积累亲密度
+- 在授权网络下进行 802.11 安全审计与握手捕获
+- 养成像素宠物并让其自动执行 WiFi 扫描任务
+- 两台设备靠近时通过 BLE 自动社交互动
+- 不烧录硬件时在浏览器模拟器中体验全部功能
 
 ## 场景标签
 
@@ -39,6 +39,8 @@
 ## 证据(README 行号)
 
 > L75: Sablina is a dual-purpose ESP32-S3 device: a fully-featured virtual pet **and** a WiFi security auditing tool inspi
+> L195: The ESP-IDF branch (`SablinaTamagotchi_2.0_idf/`) runs a full **Observe → Think → Decide → Act** agent loop entire
+> L295: Control and chat with Sablina remotely from your phone using **Telegram inline keyboards**,no slash commands neede
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `02d0f55c724f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0f5501406e47` · [字段定义](../../DATASET.md)*

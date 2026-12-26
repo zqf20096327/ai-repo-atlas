@@ -2,9 +2,9 @@
 
 ⭐ 52 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/AtlasCloudAI/atlas-cloud-skills) · [官网](https://www.atlascloud.ai) · 组织维护 · 中文 README
 
-**让 Claude Code/Codex/Gemini CLI 调用 Atlas Cloud 300+ 模型的技能包**
+**让 AI 编码 agent 调用 300+ 图像/视频/LLM 模型的技能包**
 
-为 AI 编码代理（Claude Code、Codex、Gemini CLI 等）提供接入 Atlas Cloud API 的技能集：包含图像/视频/3D/音频生成与 LLM 对话的 API 参考、MCP 工具文档、Python/Node/cURL 模板与定价信息；附带 Seedance 视频分镜子技能与跨模型通用的视频提示词 spec 技能，支持中英双语参考。需注册获取 API key，计费生成前返回报价，另可安装官方 MCP Server 供 20+ MCP 客户端使用。
+Atlas Cloud 提供的 agent 技能集合，安装到 Claude Code、Codex、Gemini CLI 等编码 agent 后，可通过其 API 调用 597 个在线模型，生成图像、视频、音频并执行 LLM 对话。包含覆盖 API 参考与 MCP 工具文档的 atlas-cloud 主技能、Seedance 分镜子技能，以及将 prompt 规范与模型方言分离的跨模型通用技能；通过 npx 一行命令或 shell 脚本安装，需配置 Atlas Cloud API key，接口 OpenAI 兼容。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一个 API key 调用 300+ 模型，OpenAI 兼容接口
-- 通过 npx skills add 一行命令安装到编码代理
-- 含 25 个工作流配方（商品渲染转广告、多镜头短剧、竖屏改剪等）
-- 提供 MCP Server 支持 Cursor、VS Code、JetBrains 等客户端
+- atlas-cloud 技能内嵌图像/视频/LLM/上传/资产生成的 API 参考与 MCP 工具文档
+- 25 个预置工作流 recipe（商品广告、角色多镜头剧、竖屏剪辑等）
+- universal-video-prompt-skill 将 prompt 规范与模型方言分离，支持跨模型复用与降级报告
+- 中英双语参考文档，中文请求走专用工作流
 
 ## 适用场景
 
-- 在编码代理里直接生成产品图和宣传视频
-- 用分镜参考管理人物/产品一致性的多镜头视频
-- 在终端或 IDE 中通过 MCP 调用图像/音频/LLM 模型
-- 按 25 个配方快速产出社媒短视频
+- 在 Claude Code 里直接生成产品图或短视频
+- 让编码 agent 调用 LLM 完成对话与转写任务
+- 为多模型对比构建只差方言的 prompt 规范
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L15: Use Atlas Cloud's 300+ image / video / LLM models inside Claude Code, Codex, Gemini CLI, and other AI coding agents
 > L48: - Every Atlas MCP tool documented, with which clients get which: model discovery (`atlas_list_models`, including re
-> L130: ## MCP Server
+> L82: npx skills add AtlasCloudAI/atlas-cloud-skills
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dd228be246c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8bb6c397e158` · [字段定义](../../DATASET.md)*

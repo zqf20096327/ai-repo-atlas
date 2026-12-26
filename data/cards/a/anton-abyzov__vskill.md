@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anton-abyzov/vskill) · [官网](https://verified-skill.com) · 个人维护
 
-**AI 技能的包管理器：安装前扫描、评测、跨 53 个 agent 平台分发**
+**跨 53 个 agent 平台的 AI skill 包管理器，安装前安全扫描**
 
-以 npm 分发的 AI 技能（SKILL.md）包管理器与本地工作台：安装前对技能文件夹逐文件运行三级扫描（68 个模式 + 隐藏内容检查 → blocklist → LLM 意图判定），输出 SARIF 供 CI 使用；用 bundle SHA 记录在 lock 文件中防止部分更新。Skill Studio 提供技能编写、A/B 评测、跨模型对比与一键发布到 verified-skill.com 注册表。支持 53 个 agent 平台安装；macOS/Windows/Linux 提供签名桌面版（Tauri 封装同一 runtime）。
+以 npm CLI 与本地 Skill Studio 形式提供的 AI skill 包管理器：安装每个 skill 前强制运行三级扫描（68 模式与隐藏内容检查→blocklist→LLM 意图分析），不支持跳过扫描；提供 vskill.lock 记录 bundle SHA，update/outdated 据此校验。Skill Studio 支持 AI 辅助编写 SKILL.md、跨模型 A/B 评测（含本地 Ollama/LM Studio）、从注册表查找与一键发布。另提供 macOS/Windows/Linux 桌面应用（Tauri 2 封装同一 studio 运行时），macOS Apple Silicon 版已签名公证。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每次安装强制三级安全扫描，无 --skip-scan，高危发现默认拒绝安装
-- Skill Studio 支持 A/B 盲评（LLM judge 给出 EFFECTIVE/…/DEGRADING 分级）与跨模型 sweep
-- 一个技能安装到 53 个 agent 平台（Claude Code、Cursor、Copilot、Windsurf 等）
-- vskill.lock 记录 bundleSha（SHA-256）追踪技能文件夹任意文件变更
+- 每次安装强制三级安全扫描（68 模式+隐藏内容→blocklist→LLM 意图），无 --skip-scan
+- Skill Studio 支持跨模型 A/B 评测与盲评 LLM judge（EFFECTIVE/INEFFECTIVE 等）
+- 一个 skill 可安装到 53 个 agent 平台（Claude Code、Cursor、Copilot 等）
+- vskill.lock 记录 bundleSha，更新时全文件夹重扫描校验
 
 ## 适用场景
 
-- 安装第三方 AI 技能前先扫描恶意内容与安全缺陷
-- 用 A/B 评测验证某个技能是否真的改善模型输出
-- 把同一技能批量分发到团队使用的多个 agent 平台
+- 为 Claude Code 等多个 agent 平台统一安装和管理 skill
+- 安装第三方 skill 前扫描其安全风险
+- 评测某个 skill 是否真的改善模型输出
+- 编写并发布自己的 skill 到注册表
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a426b555a89c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ffbea39e8dc0` · [字段定义](../../DATASET.md)*

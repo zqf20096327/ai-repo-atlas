@@ -2,9 +2,9 @@
 
 ⭐ 22 · Zig · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/leverage-computer/zector) · 组织维护
 
-**给需要向量检索的开发者提供零依赖的 Zig 嵌入式向量搜索引擎**
+**零第三方依赖的 Zig 嵌入式向量检索库**
 
-用 Zig 编写的嵌入式向量搜索引擎，无第三方依赖，核心为内联 4-bit PQ4 FastScan 量化图索引，配合 FWHT 旋转、自适应提前终止与两阶段重排，支持 AVX-512/AVX2/NEON 指令路径。提供 f32/f16/sq8 三种存储模式与单文件 .zector 格式的 mmap 零拷贝持久化，附带 Python 绑定。README 给出基于 ANN Benchmarks 数据集（nytimes-256、glove-100）的第三方引擎对比基准与复现脚本。路线图中 SIFT-128 支持与过滤搜索尚未完成。
+用 Zig 实现的嵌入式向量搜索引擎，无第三方依赖，提供 FastScan 检索与 Python 绑定。检索路径为 4-bit PQ4 量化图加自适应提前终止与两阶段重排，支持 AVX-512/AVX2/NEON。支持 f32/f16/sq8 存储模式、过滤检索（标签、数值范围、复合谓词）与增量更新/删除，单文件 .zector 格式的 mmap 零拷贝保存/加载。通过 zig build 构建运行与测试。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 内联 4-bit PQ4 FastScan 量化图索引，支持 AVX-512BW/AVX2/NEON 指令路径
-- f32/f16/sq8 三种存储模式，sq8 内存占用最低
-- 单文件 .zector 格式的 mmap 零拷贝 save/load
-- 提供 Python 绑定与可复现的 ANN Benchmarks 基准套件
+- 4-bit PQ4 FastScan 量化图检索，AVX-512/AVX2/NEON 指令路径
+- 过滤检索（元数据标签、数值范围、复合谓词）与增量更新/删除
+- f32/f16/sq8 三种存储模式，单文件 mmap 零拷贝 save/load
+- Python 绑定，通过 zig build 生成 libzector
 
 ## 适用场景
 
-- 在应用内嵌入向量搜索而无需部署独立向量数据库服务
-- 对 ANN 引擎吞吐与召回做自建机器上的基准复现
-- 用 Python 绑定在数据处理流程中直接构建和查询向量索引
+- 在应用内嵌入向量相似度检索，不引入外部依赖
+- 对带元数据标签或数值范围的向量做过滤检索
+- 复现或对比 ann-benchmarks 数据集上的检索吞吐
 
 ## 场景标签
 
-`向量数据库` · 领域:知识与检索
+`向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f9b0bb535d68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8df8abac118b` · [字段定义](../../DATASET.md)*

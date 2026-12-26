@@ -2,15 +2,15 @@
 
 ⭐ 46 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
 
-**面向研究者的数据科学 agent 基准评测集**
+**面向开发者的 LLM 数据智能体评测基准（344 任务）**
 
-用于评测基于 LLM 的数据 agent 的基准：覆盖 15 个领域的真实任务，提供细粒度 ground-truth 标签，围绕可复用的数据科学技能组织（skill_cluster），并含任务生成器（generator）。用户在本地运行官方 evaluator（v1.2.3）评测自己的 agent，可提交 DevSet（246 公开任务）结果或 TestSet（98 私有任务）代码归档上榜；排行榜已含 Qwen3.5-397B-A17B、Kimi-K2.5、Claude Sonnet 4.6 在 Smolagents、DA-Agent、Claude Code、CodeX 框架上的初始结果。
+用于评估基于 LLM 的数据智能体的基准，任务覆盖 15 个领域（含 B2B 金融科技场景），以可复用的数据科学技能组织细粒度标注。提供 246 个公开 DevSet 任务与官方评测器供本地运行，另保留 98 个私有测试集任务用于托管沙箱执行；社区可通过 GitHub Issue 表单或邮件提交结果上排行榜。安装通过 pip 依赖清单完成，模型调用需配置 DashScope 等 API key。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 15 个领域任务，含细粒度技能级（skill-level）评测指标
-- DevSet 246 个公开任务本地评测 + TestSet 98 个私有任务沙箱评测双通道提交
-- 技能聚类（skill_cluster）与任务生成器（generator）可独立探索
-- 数据集通过 HuggingFace 分发
+- 246 个公开任务 + 98 个私有测试集任务的评测划分
+- 15 个领域、按数据科学技能簇组织的细粒度标注
+- 官方评测器输出 overall 与逐任务两种平均分
+- 提供任务生成器与技能构建工具（generator/skill_cluster）
 
 ## 适用场景
 
-- 为我的数据科学 agent 争取排行榜排名
-- 按技能维度分析 agent 在数据工作流各环节的表现
+- 在本地用官方评测器跑自己的数据智能体并提交排行榜
+- 按技能维度分析数据智能体的能力短板
+- 用 generator 生成更多数据科学评测任务
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: AgenticDataBench is a comprehensive benchmark for evaluating LLM-based data agents that automate real-world data sci
-> L25: - **DevSet Evaluation (246 public tasks)**: Run your agent locally with the official evaluator (`v1.2.3`) and submi
-> L39: - **Datasets**: Download from HuggingFace → `testbed/datasets/`
+> L25: - **DevSet Evaluation (246 public tasks)**: Run your agent locally with the official evaluator (`v1.2.4`) and submi
+> L60: pip install -r testbed/requirements.txt
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `f9a13b84a5e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1c400a387e92` · [字段定义](../../DATASET.md)*

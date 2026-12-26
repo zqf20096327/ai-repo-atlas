@@ -2,9 +2,9 @@
 
 ⭐ 29 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
 
-**自托管的多 agent 运行时：多渠道接入、记忆与身份管理**
+**自托管的多 agent 运行时：多模型接入、记忆与多渠道触达**
 
-以单个 Rust 二进制/桌面应用运行多个 AI agent，每个 agent 可配置独立的 provider、工具、记忆与身份，通过 Discord、Telegram、REST/WebSocket API 与内置 WebUI 访问。存储采用嵌入式 SQLite，无需外部服务；提供 Markdown 记忆库（语义检索、版本历史）、SKILL.md 技能包、cron/webhook 触发任务、多用户 JWT/API key 权限管理，以及 Helm chart 用于 Kubernetes 部署。
+以单个 Rust 二进制/桌面应用形式分发的自托管多 agent 平台：可同时运行多个 AI agent，每个 agent 配置独立 provider、工具、记忆与身份，通过 Discord、Telegram、REST/WebSocket API 与内置 WebUI 访问；存储采用内嵌 SQLite，无需外部服务。工具经沙箱 Python 解释器调用，记忆为带链接图与语义检索的 markdown 文档束，另有定时反思（Dream cycle）、cron/webhook 触发任务、多用户 JWT/API key 权限体系。提供 Docker、Helm 部署路径。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 单 Rust 二进制运行，嵌入式 SQLite 无需外部服务
-- 每个 agent 拥有独立 provider、工具、记忆与身份
-- 通过 Discord/Telegram/REST/WebSocket/WebUI 多渠道接入
-- Markdown 记忆库带链接图、语义检索与版本历史
+- 每个 agent 独立 provider、工具、记忆与身份，可并行运行多个
+- 接入 models.dev 目录全部 provider，另支持 Ollama、llama.cpp、AWS Bedrock 及 OpenAI/Anthropic 兼容端点
+- markdown 记忆束：链接图、语义搜索、版本历史、导入导出
+- 沙箱 Python 解释器调用工具，含 MCP、子 agent、agent 互询
 
 ## 适用场景
 
-- 在一台自己的服务器上托管多个带记忆的 AI agent
-- 让 agent 通过 Discord/Telegram 与多人交互
+- 在自己服务器上托管带长期记忆的多个 AI agent
+- 通过 Discord/Telegram/WebUI 与 agent 交互并管理会话与检查点
 - 用 cron/webhook 触发定时或事件驱动的 agent 任务
+- 多用户环境下按角色权限共享与管理 agent
 
 ## 场景标签
 
-`多智能体` `AI 助手` `模型评测` · 领域:Agent 开发
+`多智能体` `Agent 记忆` `AI 助手` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Vizier runs many AI agents at once, each with its own provider, tools, memory and identity, and lets you reach them 
 > L15: - **Providers**: every provider in the models.dev catalogue, plus Ollama, llama.cpp, ChatGPT and GitHub Copilot sig
+> L17: - **Tools**: the agent works through a sandboxed Python interpreter that calls its tools as functions (shell, web, 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `da25d48b1460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `600cab3a5215` · [字段定义](../../DATASET.md)*

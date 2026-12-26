@@ -2,9 +2,9 @@
 
 ⭐ 49 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zkeq/vibe-cook) · [官网](https://cook.corerevive.cn) · 个人维护 · 中文 README
 
-**面向下厨用户，把 HowToCook 菜谱做成一步步引导的烹饪 App**
+**把 HowToCook 菜谱做成一步步跟做的烹饪 App**
 
-基于 HowToCook 社区菜谱的沉浸式烹饪应用：菜谱经 LLM 结构化为 JSON 分步数据并生成配图，前端以全屏单步引导、计时器、完成打勾的方式带领用户完成一道菜。功能含食谱墙浏览搜索、全解图、购物清单份量缩放、基于 sherpa-onnx WASM 的本机离线语音指令控制。AI 部分为可选的选菜与厨师 Agent，走 DeepSeek 官方 API，未配置 Key 时其余功能不受影响。应用代码为 BSL-1.1，生产使用需商业授权，2030 年起转 GPL；菜谱数据集以 The Unlicense 开放。
+基于 HowToCook 社区菜谱的烹饪应用：食谱墙浏览、全屏单步烹饪引导、计时器、购物清单与份量缩放。语音控制用 sherpa-onnx 关键词识别在浏览器本机（WASM）离线运行。AI 功能为可选模块：选菜 Agent 根据冰箱食材推荐菜谱，厨师 Agent 在烹饪中答疑，二者通过 EdgeOne Makers 运行、调用 DeepSeek 官方 API，未配 Key 时其余功能不受影响。应用代码为 BUSL-1.1，2030 年起转 GPL；菜谱数据集以 The Unlicense 开放。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- HowToCook Markdown 经 LLM 结构化为 JSON 分步菜谱并生成配图
-- sherpa-onnx 关键词语音控制，WASM 本机运行、离线可用
-- AI 选菜与带上下文的 AI 厨师 Agent（可选，DeepSeek API）
-- PWA 及 macOS/Windows（MyGo）、Android/iOS（Capacitor）客户端
+- 全屏单步烹饪模式，含计时器、打勾与屏幕常亮
+- sherpa-onnx 关键词识别（WASM）本机离线语音控制
+- 选菜 Agent 与带上下文的厨师 Agent（可选，走 DeepSeek API）
+- 结构化菜谱 JSON 与配图数据集以 The Unlicense 开放
 
 ## 适用场景
 
-- 做饭时全屏单步引导跟做菜谱，手上沾油用语音翻步骤
-- 告诉 AI 冰箱里有什么，让它帮忙决定今晚吃什么
-- 做菜过程中随时问火候、配料替代等疑问
-- 按用餐人数自动缩放份量并生成购物清单
+- 做饭时全屏单步跟做，不碰屏幕用语音翻步骤
+- 告诉 AI 冰箱里有什么食材，让它推荐今晚的菜
+- 按人数生成购物清单并自动缩放份量
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:生活工具/烹饪
 
 ## 证据(README 行号)
 
-> L40: |🥗|**AI 选菜**|告诉它冰箱里有什么，帮你配今晚吃什么|
-> L89: |Agent|EdgeOne Makers（选菜 / 厨师），模型走 DeepSeek 官方 API|
-> L152: 3. 重新部署或重启 `makers dev` 生效。没有配 Key 时 Agent 接口会返回 503，前端其余功能不受影响。
+> L130: ## 🤖 AI Agent（可选）
+> L154: 3. 重新部署或重启 `makers dev` 生效。没有配 Key 时 Agent 接口会返回 503，前端其余功能不受影响。
+> L40: |🎙️|**语音控制**|手上有油不用碰屏幕：说「下一步」翻步骤，说「配料表」全屏看用量，默认本机识别|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `95b3e5cbf2b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `92ccd3114b73` · [字段定义](../../DATASET.md)*

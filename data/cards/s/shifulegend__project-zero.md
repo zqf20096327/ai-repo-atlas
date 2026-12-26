@@ -2,9 +2,9 @@
 
 ⭐ 63 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shifulegend/project-zero) · [官网](https://github.com/shifulegend/project-zero/discussions) · 个人维护
 
-**纯 C 编写的 CPU 端 LLM 推理引擎，单二进制免 GPU**
+**纯 C 编写的 CPU 端 LLM 推理引擎，无 GPU 无依赖**
 
-用 C99 从零实现的 CPU LLM 推理引擎：单二进制 pz，无 Python、无第三方库。支持三元权重模型（BitNet b1.58、Falcon3-1.58bit、Ternary-Bonsai）、MoE 模型（DeepSeek-V2、Qwen3-MoE）与普通 GGUF 模型，提供 OpenAI 兼容 API、内置 Web 聊天、投机解码、LoRA、图像输入、RAG 记忆与工具调用 agent。启动时自动选择 SIMD 路径（AVX-512 VNNI 到 ARM NEON）。GGUF 模型需 x86 AVX2 以上 CPU。
+用 C99 从零实现的 CPU 推理引擎，产出单一二进制 pz，无 Python、无第三方库。支持三元权重模型（BitNet b1.58、Falcon3-1.58bit、Ternary-Bonsai）、MoE 模型（DeepSeek-V2、Qwen3-MoE）及普通 GGUF 模型，内置模型目录（按 RAM 推荐、SHA-256 校验）与下载器，提供 OpenAI 兼容 API 与内置网页聊天。限制：GGUF 需 x86 AVX2，Qwen3-MoE 已加载但未测试，Qwen3-8B Q4_K_M 速度慢于 llama.cpp 并作为开放问题列出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制、零第三方依赖的 C99 实现，含 OpenAI 兼容 API 与 Web 聊天
-- 运行三元模型（BitNet b1.58）、MoE（DeepSeek-V2、Qwen3-MoE）与 GGUF 模型
-- 启动时自动选择 SIMD 内核路径：AVX-512 VNNI/AVX2/ARM NEON/标量
-- 投机解码、best-of-N、树搜索、LoRA、量化 KV cache 与跨机分层切分
+- 单二进制分发，零第三方依赖，安装脚本校验 release checksum
+- 启动时自动选择 SIMD 路径（AVX-512 VNNI/AVX2/ARM NEON 等）并带首运行校准
+- 支持 LoRA、视觉输入、投机解码、KV 缓存量化与跨机分层（--remote-layers）
+- 自检探针：量化输出层困惑度超容差自动回退 BF16
 
 ## 适用场景
 
-- 无 GPU 的服务器或个人电脑上运行本地 LLM 并提供 API 服务
-- 在低端 CPU（4 vCPU Xeon）上跑 BitNet 类三元模型
-- 对推理引擎内核实现与性能调优感兴趣的开发者阅读源码
+- 在没有 GPU 的 CPU 服务器上运行 GGUF 与 BitNet 三元模型
+- 通过 OpenAI 兼容 API 向本地应用提供推理服务
+- 在低配 x86 设备上按 RAM 选择并下载合适模型文件
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: An LLM inference engine for CPUs, written from scratch in C. One binary (`pz`), no GPU, no Python,
-> L9: mixture-of-experts models (DeepSeek-V2, Qwen3-MoE) and ordinary GGUF models, and serves them over an
-> L106: - The fastest SIMD path picked at startup: AVX-512 VNNI, AVX-512, AVX-VNNI, AVX2, ARM NEON/dotprod
+> L6: An LLM inference engine for CPUs, written from scratch in C. One binary (`pz`), no GPU, no Python,
+> L8: mixture-of-experts models (DeepSeek-V2, Qwen3-MoE) and ordinary GGUF models, and serves them over an
+> L111: - Web chat and an OpenAI-compatible `/v1/chat/completions`, `/v1/completions`
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8307ec75b3d7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0fa90562e6ba` · [字段定义](../../DATASET.md)*

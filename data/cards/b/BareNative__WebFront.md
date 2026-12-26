@@ -1,10 +1,10 @@
 # BareNative/WebFront
 
-⭐ 56 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护
+⭐ 56 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
-**面向 C++23 的 header-only UI 框架，支持 agent 经 MCP 构建 UI**
+**给 C++ 开发者的 header-only 响应式 UI 框架，可由 LLM agent 构建**
 
-一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 等浏览器兼容包编写，编译为单一可执行文件；桌面显示原生窗口（WebView2/WKWebView/WebKitGTK，可选 CEF），无 GPU 引擎或嵌入式场景可经浏览器运行。不用 Node.js/npm，依赖版本锁定并嵌入。开发环境提供 wf 工具、类型检查、Jasmine 测试，并通过 MCP 暴露给编码 agent，使其可创建、预览、测试并嵌入界面。
+WebFront 是一个 header-only 的 C++23 UI 框架：应用逻辑留在 C++，界面用 TypeScript/React 构建，最终嵌入为单个可执行文件，可运行于桌面原生窗口（WebView2/WKWebView/WebKitGTK）或浏览器，覆盖 Windows、macOS、Linux、iOS、Android 与 Jetson。不依赖 Node.js/npm，通过 wf 工具编译并锁定 UI 依赖版本；提供 MCP 工作流，允许编码 agent 创建、预览、测试并嵌入界面；C++ 与页面间走二进制 WebSocket 桥，可流式传输原生 GPU 场景。Android 尚非受支持级别。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- header-only C++23 库，无需 Node.js/npm，产物为单个可执行文件
-- 通过 MCP 让编码 agent 创建、预览、测试并嵌入 UI
-- Vulkan/Metal 场景与网页界面同窗口共存，像素不经桥传输
-- 二进制 WebSocket 桥直接传输类型化数据，无需 JSON/base64
+- header-only C++23，无 Node.js/npm 依赖，产物为单可执行文件
+- 通过 MCP 向编码 agent 开放创建/预览/类型检查/测试/嵌入工作流
+- C++↔页面二进制 WebSocket 桥，无需 JSON/base64 转换，支持取消与超时
+- 桌面原生窗口叠加透明 React 界面，可呈现 Vulkan/Metal 场景
 
 ## 适用场景
 
-- 给现有 C++ 软件加现代响应式界面
-- 让编码 agent 通过一句话描述生成并预览 UI
-- 为嵌入式和无头设备经浏览器提供界面
-- 在应用窗口内原生渲染 Vulkan/Metal 场景
+- 给现有 C++/CUDA 软件加现代响应式界面
+- 在 Jetson 或无头嵌入式设备上用浏览器提供 UI
+- 让编码 agent 按自然语言描述生成并测试界面
 
 ## 场景标签
 
-`编码 Agent` `代码生成` · 领域:编码与开发
+ · 领域:开发者工具/C++ UI 框架
 
 ## 证据(README 行号)
 
+> L43: - **Header-only.** Include `<webfront/WebFront.hpp>`, link `WebFront::WebFront`, and embed the finished interface i
 > L49: Coding agents already know TypeScript, CSS and React. WebFront gives them the rest of the loop through MCP: create,
 > L61: WebFront is a C++ UI framework that produces modern, reactive interfaces. It is a header-only C++23 library: your a
-> L63: Your application can open its own development environment with `app.bootstrap("developer")`. In that window, `wf` b
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `33a8c02ded12` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3aad25379176` · [字段定义](../../DATASET.md)*

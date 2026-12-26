@@ -2,9 +2,9 @@
 
 ⭐ 25 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/heyvaldemar/ollama-traefik-letsencrypt-docker-compose) · [官网](https://www.heyvaldemar.com) · 个人维护
 
-**用 Docker Compose 部署带 TLS 的 Ollama 与 Open WebUI 私有部署模板**
+**一条命令部署带 HTTPS 的自托管 Ollama 聊天与 API 服务**
 
-一个部署模板仓库而非自定义镜像：通过 Docker Compose 编排 Traefik、Ollama、Open WebUI 三个上游镜像，提供 Let's Encrypt TLS 证书自动签发、HTTP→HTTPS 重定向、首次启动自动下载配置列表中的模型、镜像按 sha256 摘要锁定，以及带健康检查的服务编排。Ollama API 默认不暴露主机端口，外部访问需启用基础认证路由。另提供 update.sh 更新脚本与 Sigstore/SLSA 签名验证的发布产物。要求 Linux 服务器、公网 IP、域名 A 记录及 Docker Engine 24+。
+部署模板仓库（非自定义镜像），编排 Traefik、Ollama、Open WebUI 三个上游镜像：Traefik 自动完成 Let's Encrypt TLS 签发与续期，Open WebUI 提供多用户聊天界面，模型按 .env 可配置列表在首次启动时自动下载。镜像按 sha256 digest 锁定，CI 每次推送验证部署、每周检查 pin 新鲜度，发布资产附 Sigstore 签名与 SLSA 溯源。Ollama API 默认不暴露主机端口，2.0 起外部访问需 opt-in 并经 basic auth 保护。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Traefik 自动签发并续期 Let's Encrypt TLS-ALPN 证书
-- 三个上游镜像均按 tag@sha256 摘要锁定，CI 每日检查 pin 新鲜度
-- Ollama API 默认不占主机端口，外部路由需基础认证保护
-- 发布产物带 Sigstore 无密钥签名与 SLSA 构建溯源，可用 cosign 验证
+- Traefik 自动签发并续期 Let's Encrypt 证书，HTTP→HTTPS 重定向
+- 三个上游镜像按 sha256 digest 锁定，CI 验证部署与 pin 新鲜度
+- Ollama API 默认不在主机端口，外部路由 opt-in 且 basic auth 保护
+- 发布提供 keyless Sigstore 签名与 SLSA 构建溯源文件
 
 ## 适用场景
 
-- 在自己的服务器上搭建私有化本地模型对话服务
-- 为开发团队提供带基础认证的 LLM API 后端
-- 用一台 GPU 服务器给多名团队成员提供推理账号
-- 拉取并对比多个本地模型做评估
+- 在自己服务器上搭建提示词与历史不出网的私有聊天服务
+- 开启带 basic auth 的 HTTPS LLM API 后端供开发调用
+- 团队共用一台 GPU 服务器通过 Open WebUI 账号访问模型
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c38623d306cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0aebce30ce6f` · [字段定义](../../DATASET.md)*

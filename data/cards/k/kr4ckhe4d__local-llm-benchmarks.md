@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kr4ckhe4d/local-llm-benchmarks) · [官网](https://covfefe.au/) · 个人维护
 
-**AMD RDNA4 GPU 上 llama.cpp 本地模型实测基准集**
+**AMD RDNA4 GPU 上 llama.cpp 本地大模型实测基准数据集**
 
-记录在 RX 9070 XT 与 Radeon AI PRO R9700 双卡、ROCm 环境下的本地 LLM 实测数据：吞吐、显存占用、GGUF 量化质量（对 BF16 的 KL 散度）、MTP 投机解码、128K+ 长上下文保持率，以及将 Claude Code/aider/Cline 等编码 agent 接到本地模型的运行记录。所有数据来自同一台机器，脚本与原始日志存于 benchmarks/ 目录，配套网站以图表形式展示同一结果。
+记录作者在 RX 9070 XT 与 Radeon AI PRO R9700（RDNA4/gfx1201）双卡、Linux + ROCm 环境下对 llama.cpp 与 Radiance 运行时的实测数据：吞吐量、VRAM 占用、GGUF 量化质量（KLD 对比 BF16）、MTP/DFlash2 投机解码、128K-256K 长上下文衰减，以及 Claude Code、aider、Cline、Pi 等编码 agent 接本地模型的运行结果。脚本与原始日志存于 benchmarks/ 目录，另有同名网站以图表展示并链接原始日志。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 双 RDNA4 卡（合计 48.9 GB VRAM）上逐模型实测吞吐与长上下文衰减数据
-- GGUF 各量化档的 KLD 质量评估与投机解码（MTP/DFlash2）加速对比
-- llama-server 路由同时服务 llama.cpp 与 Radiance 两类引擎的预设配置
-- Claude Code/aider/Cline 对接本地模型的实测写文与无人值守循环模板
+- 双卡 RDNA4（48.9 GB VRAM）环境下的实测吞吐与 prefill 数据
+- GGUF 量化质量用 KL divergence 对比 BF16 度量
+- MTP/DFlash2 投机解码与 MoE 双卡分配的实测结果
+- Claude Code/aider/Cline/Pi 接本地模型的 agent 评测任务记录
 
 ## 适用场景
 
-- 选购 AMD 显卡跑本地 LLM 前查阅实测吞吐与显存数据
-- 为本地模型选择合适的 GGUF 量化档并评估质量损失
-- 参考如何把 Claude Code 等 agent 接到本地模型上运行
+- 查询特定 AMD GPU 上特定量化模型的解码速度与显存占用
+- 评估 GGUF 量化等级对模型质量的影响
+- 了解编码 agent 配本地模型时的表现与常见问题
 
 ## 场景标签
 
-`模型评测` `模型量化` · 领域:评测与运维
+`模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # llama.cpp on AMD Radeon RDNA4 with ROCm: measured local LLM benchmarks
+> L5: ROCm 7.2 under Linux. Throughput, VRAM fit, GGUF quantization quality (KL
 > L8: local models. Every figure here was measured on this machine; scripts and raw
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `392436966f16` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7cb0cb6bb388` · [字段定义](../../DATASET.md)*

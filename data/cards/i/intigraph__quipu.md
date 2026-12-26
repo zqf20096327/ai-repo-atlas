@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/intigraph/quipu) · [官网](https://intigraph.github.io/quipu/) · 组织维护
 
-**为 AI agent 提供受治理、带历史版本的知识图存储**
+**为 AI agent 提供受治理的双时态知识图谱存储**
 
-面向 AI agent 及其运营者的双时态知识存储：以 RDF 图形式追加记录事实、决策与工作历史，写入时可用 SHACL 形状校验，支持 SPARQL 1.1 查询、OWL 推理、来源溯源（episode 摄入与实体解析）、信任标签命名图、导入隔离验证与 SSE/WebSocket 变更流。可通过 CLI、REST、MCP、Python、Rust 库与 WebAssembly 使用，可离线运行。语义搜索需配置嵌入模型，关键词搜索无需模型。
+Quipu 是面向 AI agent 与运维者的受治理双时态知识存储，把事实、决策与工作历史保存在同一图中。核心机制包括追加式事实历史与任意事务时点回查、SPARQL 1.1 查询、shacl 特性下的写入校验与拒绝/建议规则、OWL 推理层（可返回 unknown 而非猜测）、来源记录与实体解析、带信任标签的命名图、ed25519 签名写入与访问控制，以及导入隔离区的经验证分享。以安装脚本部署，要求 Python 3.9+ 与 curl；可通过 CLI、HTTP 服务器、MCP、Rust 库、Python 客户端和 WebAssembly 使用，支持离线运行。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 双时态事实历史：按事务时间点查询图的历史状态
-- SHACL 写入校验与 OWL 推理层（可回答 unknown）
-- 来源溯源与实体解析的 episode 摄入
-- 经隔离验证的分享/合并机制与有序变更流
+- 双时态事实历史：追加写入、不覆盖，可按任意事务时点查询
+- 治理写入：SHACL 形状校验、拒绝/建议规则、OWL 推理可回答 unknown
+- 多入口运行：CLI、HTTP 服务器与图浏览器、MCP、Rust 库、Python、WASM，可离线
+- 经验证分享：导入隔离、冲突时退出并保持 ROOT 不变
 
 ## 适用场景
 
-- 让多个 agent 共享带出处的项目事实与决策记录
-- 按 SHACL 规则治理 agent 写入的知识
-- 查询知识在任一历史时间点的状态
-- 通过 MCP 将知识图接入 Claude Code 等 agent 客户端
+- 为多个 agent 共享带出处的项目事实与决策，避免重复粘贴上下文
+- 通过 SHACL 形状治理 agent 对知识库的写入
+- 回查知识在任一历史时点的状态以做审计
+- 通过 MCP 把知识图谱接入 Claude Code 等 agent 客户端
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16: **Quipu is a governed, bitemporal knowledge store for AI agents and the
-> L19: earlier point. Use it from the command line, REST, MCP, Python or a Rust application.
-> L38: |**Runs where you are**|One store behind a CLI, an HTTP server with a graph explorer, an MCP server, a Rust library
+> L17: **Quipu is a governed, bitemporal knowledge store for AI agents and the
+> L40: |**Runs where you are**|One store behind a CLI, an HTTP server with a graph explorer, an MCP server, a Rust library
+> L124: For Claude Code, connect the local MCP server to your database:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `f9af256ddfee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `010c62f8caff` · [字段定义](../../DATASET.md)*

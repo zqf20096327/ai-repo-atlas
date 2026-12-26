@@ -2,9 +2,9 @@
 
 ⭐ 70 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dspv/caprock) · [官网](https://caprock.dev) · 个人维护
 
-**开发者在单应用中并行运行和追踪多个编码 Agent 及成本**
+**开发者在同一窗口并排运行和管理多个编码 Agent 的桌面应用**
 
-本地优先的桌面应用（macOS/Windows/Linux），把 Claude Code、Codex、OpenCode、Gemini CLI 等编码 Agent 的会话集中到一个界面：每个 Agent 占一个终端标签，支持按 git worktree 分屏；显示哪些会话在等待批准，可从应用、通知、菜单栏或手机答复；按 API 牌价估算每个仓库的花费并提示计划额度；Pipeline 视图跟踪每个 PR 的检查结果与 Agent 花费。含 MCP 服务器、Claude Code 插件、会话历史搜索（绕过 30 天清理）、Telegram 集成与 Teams 版（5 人内免费）。Apache-2.0，无账号无遥测。
+Caprock 是 Apache-2.0 许可的开源桌面应用（macOS/Windows/Linux），将 Claude Code、Codex、OpenCode、Gemini CLI、Cursor 等编码 Agent 的会话集中到一个窗口：每个 Agent 占一个终端标签页，支持 git worktree 隔离、权限提示的跨设备审批（菜单栏/手机）、会话间任务移交、2nd Brain 决策记录、PR 检查与 Agent 花费追踪、按 API 牌价估算的仓库成本与套餐限额提醒，并提供 MCP 接口与 Claude Code 插件。会话数据默认留在本机，无账号与遥测；面向同时运行多个编码 Agent 的开发者。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多编码 Agent 并行运行：终端标签、分屏、git worktree、多账号切换
-- 成本与额度追踪：按 API 牌价估算每仓库花费，接近 Claude/Codex 计划上限前预警
-- PR 级流水线视图：检查失败可一键 Fix CI with agent
-- caprock mcp 只读 MCP 服务器与 Claude Code 插件；会话数据本地存储
+- 同一窗口并排运行多个编码 Agent，含本机终端会话与跨计算机链接
+- 权限提示可在应用、通知、菜单栏或手机端审批
+- PR 从 Agent 到发布的追踪：CI 检查、Agent 花费、Fix CI with agent
+- 成本按 API 牌价逐回合估算，含套餐限额预警与循环调用告警
 
 ## 适用场景
 
-- 同时跑多个编码 Agent，集中查看哪些会话在等我批准
-- 按仓库统计 Agent 花费，避免超出订阅计划额度
-- 跟踪每个 PR 从 Agent 到发布的检查与花费
-- 从手机或 Telegram 远程答复 Agent 的权限请求
+- 同时开多个编码 Agent 会话并统一查看谁在等待我审批
+- 从手机或另一台电脑继续和监控本机/服务器上的 Agent 会话
+- 按仓库和 PR 统计 Agent 花费并在套餐到期前收到提醒
+- 把一个会话的任务移交给另一个 Agent 并保留决策记录
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L154: > **TL;DR:** Caprock is a free, open-source desktop app that brings Claude Code, Codex, OpenCode and Gemini CLI se
-> L159: Caprock is a free, open-source (Apache-2.0) desktop app for macOS, Windows and Linux that runs and tracks
-> L245: - **Your agents can ask it.** `caprock mcp` lets Claude Code, Codex or any MCP
+> L3: ### All your coding agents in one window.
+> L9: Works with **Claude Code, Codex, OpenCode, Gemini CLI, Cursor** and more.
+> L187: > **TL;DR:** Caprock is a free, open-source desktop app that puts your Claude Code, Codex, OpenCode, Gemini CLI an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `992f4c701b6f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8e453754110e` · [字段定义](../../DATASET.md)*

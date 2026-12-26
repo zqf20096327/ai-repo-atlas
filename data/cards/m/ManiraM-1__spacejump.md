@@ -2,16 +2,16 @@
 
 ⭐ 36 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
 
-**语音操控 Android 手机的 AI agent：一句话自动点击输入**
+**语音操控 Android 手机的开源 GUI 代理应用**
 
-面向 Android 11+ 手机的语音驱动 agent 应用：用户说出需求后，应用通过 Accessibility 权限读取屏幕并执行点击、输入、滚动等操作，覆盖跨应用任务。模型经由 OpenRouter 接入，默认配置 deepseek 主模型与 OpenAI 备份模型，按用量向 OpenRouter 付费。支持英语与泰卢固语自动切换、即时命令（不经 AI 直接执行）、可打断与纠错；安装方式为 Releases 页下载 APK，密钥用 Android Keystore 加密存储。
+SpaceJump 是一个 Android 应用：用户说一句话，它读取屏幕并代替用户点击、输入、滚动，跨应用完成任务，无需电脑与数据线。AI 模型通过 OpenRouter 调用（默认主模型 deepseek/deepseek-v4.1-flash-1214，备用 openai 模型），用户自行注册 OpenRouter 账户并付费。依赖 Accessibility 与麦克风权限；支持英语与泰卢固语自动切换、即时指令绕过 AI、用户可随时语音打断。限制：默认模型为付费模型，需网络与 OpenRouter 额度。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语音驱动跨应用操作：读屏后自动点击、输入、滚动
-- 模型经 OpenRouter 接入，可自选任意支持图像的模型 ID
-- 即时命令跳过 AI 直接执行，支持英语/泰卢固语自动切换
-- 支持打断、纠错与离线语音包的本地即时命令
+- 语音驱动：读屏、决策并代为点击/输入/滚动，跨应用执行
+- 通过 OpenRouter 接入模型，支持自定义模型 ID 与主备双模型
+- 即时命令（home/back/scroll 等）不经 AI 直接执行
+- 英语与泰卢固语自动切换，离线可执行部分语音指令
 
 ## 适用场景
 
-- 一句话让手机代发消息、开启导航或分屏
-- 在不方便用手时语音控制手机完成操作
-- 以泰卢固语等母语语音操控应用
+- 语音让手机代发消息、导航、分屏等跨应用操作
+- 边看视频边用语音滚动/控制手机
+- 只用一句话打开应用并完成搜索
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L14: SpaceJump is a voice-driven AI agent that operates your Android phone in real time. Tap
-> L66: OpenRouter, a service that gives one account access to many models.
+> L65: **What it is:** SpaceJump doesn't run its own AI servers. It uses AI models through
 > L99: SpaceJump uses Android's **Accessibility** permission to read what's on the screen and to tap
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `493f53e42aff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c3c81a37ec03` · [字段定义](../../DATASET.md)*

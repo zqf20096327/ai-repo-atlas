@@ -1,10 +1,10 @@
 # Hive-Academy/PtahCode
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Hive-Academy/PtahCode) · [官网](https://ptah.live) · 组织维护 · 中文 README
 
-**给用编码 CLI 的开发者的 Electron 桌面端：多智能体编排与本地项目记忆**
+**给开发者编排多个编程 CLI/模型会话的 Electron 桌面控制台**
 
-一个 Electron 桌面应用（Windows/macOS/Linux，Angular 界面），把已安装的编码 CLI（claude、codex 等）纳入统一会话管理：每个工作区一条会话栏（最多 20 个会话瓦片、9 个并行运行），主聊天可跑在 Claude agent runtime 或 Codex app-server 协议上，后台工作交给 CLI 通道。编排机制包括任务分类与深度标注、3 秒超时的快速决策模型调用、本地 90 天通过/失败矩阵与硬规则（review 不得用与 implement 同家族的模型），通道通过 ptah_outcome_report 回报形成闭环。本地项目记忆用 BM25+向量 RRF 融合检索，tree-sitter 索引覆盖 12 种语言。MIT 许可。
+PtahCode 是一个面向开发者的 Electron 桌面应用（含 Windows/macOS/Linux 下载），把本机已安装的编程 CLI（claude、codex、copilot 等）与 API 提供方接入统一的会话面板。核心机制包括：仓库索引与本地项目记忆（BM25+向量检索融合）、基于任务分类与 90 天历史评分的多厂商路由、子会话/CLI lane 编排、成本与计划窗口门控、以及通过 Telegram/Discord/Slack 网关的远程控制。主聊天运行时依赖 Claude 或 Codex，语音需另行配置 STT/TTS。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多厂商编排：主聊天 Claude runtime 或 Codex app-server，后台 CLI 通道（claude/codex/copilot/cursor 等）
-- 本地证据路由：90 天结果矩阵 + 任务分类 + review 不得同模型家族的硬规则
-- 本地项目记忆：BM25+向量 RRF 融合检索，语义召回在 sqlite-vec 缺失时回退 BM25
-- 语音指挥台、Apps 组件目录、注意力铃、Git review dock 与 Telegram/Discord/Slack 网关
+- 多厂商编排：任务分类+决策模型+90 天本地评分矩阵决定路由
+- 每工作区会话面板，最多 20 个会话块、9 个并发运行
+- 本地项目记忆：BM25 与向量检索融合，数据留在本机
+- 支持 Telegram/Discord/Slack 网关与本地定时任务
 
 ## 适用场景
 
-- 在一个桌面端统一管理多个编码 CLI 会话与子代理并行工作
-- 根据历史通过率自动决定哪个模型/通道执行哪类任务
-- 在本地索引仓库后做自然语言符号检索与依赖图分析
-- 通过 Telegram/Discord/Slack 远程接管或审批代理工作
+- 在桌面上统一管理多个编程 agent 会话并分派后台任务
+- 按任务类型自动路由到不同模型/CLI 执行代码工作
+- 通过手机消息网关远程接管或审批 agent 操作
+- 追踪各会话、模型、agent 的 token 与成本
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L41: PtahCode indexes the repository, keeps decisions after the chat ends, and runs specialized agents against that map.
-> L47: Main chat can sit on Claude’s agent runtime or on Codex’s app-server. Installed CLIs can run in the background. A l
+> L36: - **Two main-chat runtimes.** Claude’s agent runtime, or Codex through the app-server protocol. Background work can
 > L67: - **CLI lanes.** Supervised processes include `claude`, `codex`, `copilot`, `cursor`, `antigravity`, `opencode`, `g
+> L41: PtahCode indexes the repository, keeps decisions after the chat ends, and runs specialized agents against that map.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `88efec9b2e21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `13a9b140f292` · [字段定义](../../DATASET.md)*

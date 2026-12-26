@@ -2,9 +2,9 @@
 
 ⭐ 35 · Ruby · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hlangdev/h-lang) · [官网](https://h-lang.dev) · 个人维护
 
-**面向系统开发者的混合高级/低级编程语言 H**
+**面向系统程序员的混合高低级编程语言 H**
 
-H 是一种可在高级与低级风格间伸缩的编程语言（.hln），通过 LLVM 或 C 后端预编译为 Linux/Windows/macOS/FreeBSD 的可执行文件。提供静态类型与 nil 安全、默认 GC 加上 nogc/arena/freestanding 等内存选项、C/C++/V 互操作绑定生成器，以及 hlc/hlpkg/hl-lsp 等一体化工具链。内置 MCP 服务器（hlc mcp）供 agent 调用诊断、符号/ABI 检查、构建与测试。当前 pre-1.0，安装脚本与源码构建路径均已提供。
+H 是面向 x86_64、ARM 与 freestanding WebAssembly 的静态类型编程语言，提供 nil 安全、AOT 编译（LLVM 或 C 后端）、GC 与 nogc/arena/no-gc 等多种内存策略、C/C++/V 互操作，并集成 hlc、hlpkg、hl-lsp 等工具链。内置 MCP 服务器（hlc --mcp）供 AI 工具做诊断、符号检查与构建测试。提供各平台安装脚本、PPA、Homebrew、FreeBSD Ports 与源码构建；项目处于 pre-1.0，语法已冻结。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ H 是一种可在高级与低级风格间伸缩的编程语言（.hln），通�
 
 ## 能力要点
 
-- LLVM 或 C 后端原生编译，支持四大平台
-- 静态类型、非空类型默认与编译期 nil 检查
-- 内置 MCP 服务器（hlc mcp）暴露诊断、构建、测试能力
-- 纯 H 实现的 GC，另含 @[nogc]、arena、--freestanding 等选项
+- 通过 LLVM 或 C 后端 AOT 编译为可执行文件，支持 Linux/Windows/macOS/FreeBSD 与 wasm32
+- 非空类型默认、编译期 nil 检查，GC 之外提供 nogc/arena/--no-gc 选项
+- 内置 MCP 服务器（hlc --mcp）提供诊断、符号/ABI 检查、IR 与 C 头文件生成、构建与测试
+- 工具链含 hlc、hlpkg、hlfmt、hl-lsp 等，并支持 11 种编辑器插件
 
 ## 适用场景
 
-- 编写可编译为原生可执行文件的系统级程序
-- 通过 MCP 让 AI agent 调用编译器做诊断与构建
-- 通过 C/C++ 绑定生成器复用既有本地库
+- 编写跨 Windows/macOS/Linux/FreeBSD 的系统级程序
+- 通过 MCP 让 AI 编码工具检查与构建 H 项目
+- 需要 GC 与手动内存管理切换的场景
 
 ## 场景标签
 
- · 领域:系统编程/开发工具
+ · 领域:编程语言/开发工具
 
 ## 证据(README 行号)
 
-> L22: > **H** is pre-1.0. It is in a relatively stable spot and used in my own projects, and its syntax, grammar, and fea
-> L32: - **Built-in MCP server:** `hlc mcp` (stdio) for diagnostics, symbol and ABI inspection, IR and C-header emission, 
+> L19: `h-lang` is the repository for the **H** programming language (`.hln`).
+> L32: - **Built-in MCP server:** `hlc --mcp` (stdio) for diagnostics, symbol and ABI inspection, IR and C-header emission
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2b461ca7f84f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2dd8e25708dd` · [字段定义](../../DATASET.md)*

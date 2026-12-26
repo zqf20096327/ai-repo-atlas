@@ -2,9 +2,9 @@
 
 ⭐ 4,374 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/algorithmicsuperintelligence/optillm) · [官网](https://huggingface.co/spaces/algorithmicsuperintelligence/OptiLLM) · 组织维护
 
-**LLM 推理优化代理：无需训练即可提升模型推理准确性**
+**LLM 推理优化代理：免训练提升推理准确率**
 
-OpenAI API 兼容的推理优化代理服务器，通过代理现有 API 调用实现 20 多种推理时优化技术（best-of-N、MCTS、CoT 反思、自洽性等），不要求模型训练或微调。支持技术用 & 串联、| 并行组合，内置本地推理服务器可直接加载 HuggingFace 模型（含 LoRA 适配器），并提供 proxy 插件实现带负载均衡、故障转移与健康检查的自托管 LLM 网关。提供 pip、Docker 与源码三种安装方式。
+OpenAI API 兼容的推理代理服务器，将客户端请求经 20+ 种推理时优化技术（如 MCTS、Best-of-N、CoT Reflection、多智能体等）处理后再发给后端模型，通过增加推理时计算提升数学、代码与逻辑推理任务表现，无需训练或微调。支持任意 OpenAI 兼容端点作为后端，经 LiteLLM 接入 100+ 模型，内置本地推理服务器，可作自托管 LLM 网关使用（负载均衡、故障转移）。提供 pip、Docker 与源码三种运行方式。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ OpenAI API 兼容的推理优化代理服务器，通过代理现有 API 调用�
 
 ## 能力要点
 
-- 20+ 推理时优化技术，模型名前缀即可选择，支持管道与并行组合
-- 兼容任何 OpenAI API 端点，通过 LiteLLM 接入 100+ 模型
-- 内置本地推理服务器，支持 logprobs 检查与 cot_decoding/entropy_decoding 等解码技术
-- proxy 插件可作自托管 LLM 网关（负载均衡、failover、健康检查），并带 MCP 客户端插件
+- OpenAI API 兼容的 drop-in 代理，模型名前缀即可选择优化技术
+- 20+ 推理时优化技术，支持 & 流水线与 | 并行组合
+- 经 LiteLLM 支持 OpenAI、Cerebras 等 100+ 模型
+- proxy 插件可作自托管 LLM 网关，含负载均衡与健康检查
 
 ## 适用场景
 
-- 为现有 OpenAI 客户端应用透明地提升数学、代码与逻辑推理准确性
-- 在多家模型提供商之间做自托管路由与负载均衡
-- 对无 OpenAI 兼容端点的本地模型（llama.cpp/ollama）应用优化技术
-- 通过 MCP 插件让模型调用外部工具与资源
+- 为已有 OpenAI 客户端的应用提升数学/代码推理准确率
+- 接入多个模型后端并统一代理管理
+- 自托管 LLM 网关实现负载均衡与故障转移
+- 本地 HuggingFace 模型上运行 CoT Decoding 等解码技术
 
 ## 场景标签
 
-`推理引擎` `模型网关` · 领域:Agent 开发
+`模型网关` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L15: **OptiLLM** is an OpenAI API-compatible optimizing inference proxy that implements 20+ state-of-the-art techniques 
-> L22: - **Drop-in replacement**: Works with any OpenAI-compatible API endpoint
-> L201: The `proxy` plugin turns OptiLLM into a self-hosted gateway with load balancing, failover, and health checks acros
+> L16: **OptiLLM** is an OpenAI API-compatible optimizing inference proxy that implements 20+ state-of-the-art techniques 
+> L226: ## Use as an LLM gateway
+> L228: The `proxy` plugin turns OptiLLM into a self-hosted gateway with load balancing, failover, and health checks acros
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `2420597ccb49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b12a1dca6a9f` · [字段定义](../../DATASET.md)*

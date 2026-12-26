@@ -2,15 +2,15 @@
 
 ⭐ 41 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
 
-**中文优先的 Agent Skill：从一条反馈学习并留存偏好**
+**让 AI 助手从反馈中持续学习的 agent 技能**
 
-GrowMe 是一个无需运行脚本、外部依赖或后台进程的轻量 Agent Skill，以 skills/growme 文件夹分发到宿主（如 Claude Code、Codex 类 agent）技能目录。收到一条反馈时区分一次性要求、长期偏好、执行失误与待学习能力，先取最简单补救方式，再用新例子检验是否沿用；仅授权后才写入项目级 GrowMe-notes 记录，跨会话依赖宿主加载技能与访问记录，不修改模型参数。
+一个轻量级 agent 技能：帮助助手区分一次性请求与长期偏好、补记遗漏指令、在新示例上练习技能，并把有效经验存档以便后续会话使用。不改动模型权重，仅以带权限的记录文件承载学习结果；无脚本、无后台服务、无额外依赖，依赖宿主 agent 提供文件访问、搜索与编辑能力。默认英文，可会话内切换中文。安装方式为将 growme 文件夹复制进 agent 的 skills 目录。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@ GrowMe 是一个无需运行脚本、外部依赖或后台进程的轻量 Agent 
 
 ## 能力要点
 
-- 单条反馈即可启动，区分一次性要求与长期偏好
-- 换新例子验证方法是否值得沿用，可留对照评估
-- 记录写入需授权，默认存于项目 GrowMe-notes
-- 纯技能包：无运行脚本、外部依赖或后台进程
+- 区分一次性指令与长期偏好，需授权才保存经验
+- 不修改模型权重，以记录文件承载学习结果
+- 无脚本、无后台服务、无额外依赖
+- 支持英文/中文会话内切换
 
 ## 适用场景
 
-- 让 AI 助手记住反复出现的改稿偏好，减少重复退稿
-- 训练助手掌握如百分点与相对增幅的区分这类易错规则
-- 把学到的经验限定在特定项目内，避免跨项目误套用
+- 让助手记住我的固定写作/排版规则，避免每次重复纠正
+- 在报告修改任务上练习并验证规则是否会失效
+- 把已保存的规则限定到特定场景并撤销不再适用的记录
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L5: GrowMe 是一个中文优先的轻量 Agent Skill。一条反馈就能开始。它会区分一次性要求、长期偏好、执行失误和需要学习的能力，先尝试最简单的补救方法，再拿新例子检查值不值得沿用。
-> L21: 复制整个 skills/growme 文件夹到宿主的技能目录。保留 references 子目录。技能包没有运行脚本、外部依赖或后台进程。宿主负责读写、检索和制作作品，能做的事取决于宿主实际提供的工具。
+> L7: GrowMe is a lightweight agent skill for learning from feedback. It helps an assistant tell a one-off request from a 
+> L11: Copy the entire growme folder into your agent’s skills directory, including its references. Alternatively, ask an a
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `89519f4422c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fdfff36ae41f` · [字段定义](../../DATASET.md)*

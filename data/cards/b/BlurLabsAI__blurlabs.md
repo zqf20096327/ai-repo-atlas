@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/BlurLabsAI/blurlabs) · [官网](https://www.blurlabs.ai/ram2) · 组织维护
 
-**面向成像研究者的通用图像重建基础模型（RAM 2）**
+**面向计算成像的通用图像重建基础模型库**
 
-Blur Labs 开源的计算成像重建模型仓库。RAM 2（359M 参数）输入测量数据、采集物理算子与噪声水平，输出重建图像，覆盖去噪、去模糊、超分辨率、PET、超声、多线圈 MRI、CT 等 2D 成像任务，无需按任务重训练。权重经 Hugging Face 门控下载，依赖 DeepInverse 提供的成像算子。RAM 2 权重采用 GPL-3.0，商业许可需联系厂商；内置训练条件外输入的调试提示机制。
+Blur Labs 开源的 Reconstruct Anything Models（RAM）：单一神经网络根据测量数据、成像物理算子与噪声水平重建图像，无需按任务重训练。覆盖去噪、去模糊、超分辨、CT、多线圈 MRI、稀疏视角断层等 2D 成像问题，前向算子基于 DeepInverse 定义。通过 PyPI 安装或源码安装，RAM 2 权重托管在 Hugging Face 且为 gated，需先申请访问并登录后首次使用时下载。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Blur Labs 开源的计算成像重建模型仓库。RAM 2（359M 参数）输入
 
 ## 能力要点
 
-- 单一网络处理多种 2D 成像重建任务，无需逐任务重训练
-- 支持去噪、去模糊、超分辨率、CT、多线圈 MRI、PET 等算子
-- 可报告算子范数、噪声水平并标记训练条件外的输入
-- 可用作 DeepInverse 示例的直接替换模型
+- 单一模型支持任意 2D 成像重建任务，无需按任务重训练
+- RAM 2 报告算子范数、噪声水平与输入范围，可标记超出训练条件的输入
+- 提供运动去模糊、卫星去噪、稀疏视角断层、多线圈 MRI 等示例
+- max_iter 参数控制构建网络输入的最小二乘迭代次数
 
 ## 适用场景
 
-- 对运动模糊的摄影或显微图像做重建
-- 做稀疏视角断层或卫星图像去噪实验
-- 做多线圈 MRI 重建研究
+- 对医学影像（MRI、CT）数据做图像重建
+- 摄影/显微图像的去噪与去模糊
+- 用 DeepInverse 自定义前向算子处理新的成像问题
 
 ## 场景标签
 
@@ -38,7 +38,8 @@ Blur Labs 开源的计算成像重建模型仓库。RAM 2（359M 参数）输入
 ## 证据(README 行号)
 
 > L3: > Foundation models for computational imaging from Blur Labs: one network that reconstructs images from the measurem
-> L10: the reconstructed image.
+> L9: inputs i) the measurements `y`, ii) the acquisition physics `A` and iii) the noise level(s), and returns
+> L33: python3 -m pip install blurlabs
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `3ea512e3ea46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f36f622ccc5e` · [字段定义](../../DATASET.md)*

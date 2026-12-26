@@ -2,9 +2,9 @@
 
 ⭐ 25 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
 
-**离线扫描 AI agent 工具与 MCP 服务器的安全风险**
+**离线扫描 AI agent 工具与 MCP 服务器的 Rust 安全扫描器**
 
-以 Rust 编写的离线安全扫描器，面向交付可调用工具的 AI agent 的团队。将 MCP、CrewAI、LangChain/LangGraph、GPT Actions、Cursor Rules 等 11 类框架/客户端配置归一化为统一 IR，用调用图污点分析检测命令注入、凭据外泄、SSRF、不安全文件访问与运行时装包等问题；含 37 条内置规则与 YAML 自定义规则、自动修复、MCP stdio/HTTP 代理形式的运行时防护。以 CLI、GitHub Action、VS Code 扩展、Python SDK、Rust 库形式提供，输出 JSON/SARIF/HTML。
+面向发布工具型 AI agent 的团队：将 11 类框架/客户端（MCP、CrewAI、LangChain/LangGraph、GPT Actions、Cursor Rules 等）归一化为统一 IR，用 37 条内置规则加 YAML 自定义规则做跨函数污点分析，检出命令注入、凭据外泄、SSRF、不安全文件访问等问题；提供自动修复、MCP 代理运行时守卫，以 CLI、GitHub Action、VS Code 扩展、Rust 库形式分发，100% 离线运行，输出 JSON/SARIF/HTML 报告。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 11 类框架/客户端归一化为统一 IR，跨函数调用图污点分析（Python/TypeScript）
-- 37 条内置规则加声明式 YAML 自定义规则引擎，支持 agentshield fix 自动修复
-- MCP stdio 与 HTTP/SSE 流的反向代理运行时防护，可脱敏泄露的密钥
-- 100% 离线运行，输出 SARIF/JSON/HTML，可集成 GitHub Code Scanning
+- 11 类框架归一化为统一 IR 的静态扫描，典型 MCP 服务器扫描 <50ms
+- Python/TypeScript 跨函数调用图污点分析，37 条内置规则 + YAML 自定义规则
+- MCP stdio/HTTP-SSE 反向代理运行时守卫，检查工具调用并脱敏
+- 提供 `agentshield fix` 自动修复与 VS Code 快速修复
 
 ## 适用场景
 
-- 发布或安装 MCP 服务器前扫描其工具代码风险
-- 在 CI 中拦截命令注入、凭据外泄等 agent 工具问题
-- 为 Claude/Cursor 等 agent 配置仓库做上线前安全检查
+- 把 MCP 服务器加入 Claude 配置前先做安全扫描
+- CI 中拦截会执行命令或外泄凭据的 agent 工具代码
+- 配合 CodeQL/Gitleaks/Semgrep 组成 agent 专项安全流水线
+- 发布 MCP server 前检查依赖与 provenance
 
 ## 场景标签
 
-`网络安全` `代码审查` · 领域:编码与开发
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `856a5ed64385` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cc92e1fa085c` · [字段定义](../../DATASET.md)*

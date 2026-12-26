@@ -2,9 +2,9 @@
 
 ⭐ 33 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ChrisW09/Python-for-AI-Driven-Automation) · [官网](https://chrisw09.github.io/Python-for-AI-Driven-Automation/) · 组织维护
 
-**从零基础 Python 到落地 AI 自动化的自学课程（134 个笔记本）**
+**从零基础 Python 到交付 AI 自动化的自 paced 课程（136 个 notebook）**
 
-一套覆盖 Python 基础、数据科学、机器学习、深度学习、AI 工程与 Agent/MCP 的 20 模块自学或课堂教学课程，包含 134 个可运行笔记本、300+ 练习与 394 个课内检查点，全部经内核执行验证。核心机制是每个笔记本 100% 离线运行：通过内置 MockLLM 与替代库，使 LLM/RAG/Agent 课程无需 API key 或付费服务。可通过 Google Colab 一键运行或本地 Jupyter（Python 3.11+）安装，另附两套带 LaTeX 演讲备注的课件 PDF 与快车道（约 26.5 小时）路径。面向自学者与商科课堂教学者。
+一套覆盖 Python 基础、数据科学、机器学习、深度学习、AI 工程与 Agent/MCP 的教学课程，含 136 个可运行 notebook、20 个模块、300+ 练习与 404 个课堂检查点，全部经内核执行验证。所有 notebook 100% 离线运行，LLM/RAG/Agent 课程通过内置 MockLLM 替身实现，无需 API key；可经 Google Colab 一键运行或本地 Jupyter 部署，另附 HSBI 授课用的 LaTeX 讲义源码与 17 个模块测验。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 134 个可运行笔记本、20 模块、300+ 练习、394 个内核验证检查点
-- 全部笔记本 100% 离线运行，内置 MockLLM，无需 API key
-- Colab 一键运行或本地 venv + pip + Jupyter Lab 两种路径
-- 附两套带演讲备注的课件 PDF（AI 辅助编码、LLM/RAG/Agent）
+- 136 个 runnable notebook、20 模块、404 个内核验证过的检查点
+- 100% 离线：内置 MockLLM 与库替身，无需 API key
+- 覆盖 PyTorch、RAG、Agent harness（AGENTS.md、权限、压缩、记忆）与 Docker/CI-CD 实验
+- 提供 fast track（22 个 notebook，约 26.5 小时）与完整课程（约 129 小时）两条路径
 
 ## 适用场景
 
-- 想从零开始系统学习 Python 并最终构建 AI 自动化项目
-- 需要在无 API key、无付费服务的离线环境下学习 LLM/RAG/Agent
-- 把课程作为一学期的课堂教学材料（快车道适配 12 讲×180 分钟）
-- 学习 PyTorch 深度学习、RAG、Agent harness 与复合 AI 评估
+- 自学从 Python 入门到部署 AI 自动化的完整路径
+- 高校/培训机构将其作为一学期课程（12 讲 × 180 分钟方案）
+- 在无网络、无付费服务的环境下练习 LLM/RAG/Agent 课程内容
 
 ## 场景标签
 
@@ -38,10 +37,9 @@
 
 ## 证据(README 行号)
 
-> L4:  From your first line of Python to shipping a real AI-driven automation —
 > L5:  a hands-on curriculum (self-paced or instructor-led) across Python fluency, business data science,
-> L16:  134 runnable notebooks · 20 modules · 300+ end-of-lesson exercises · 394 in-lesson checkpoints · 100% offline
-> L70: - **🔌 100% offline, end to end.** Every notebook — including the LLM, RAG, agent, and scraping lessons — runs with 
+> L16:  136 runnable notebooks · 20 modules · 300+ end-of-lesson exercises · 404 in-lesson checkpoints · 100% offline
+> L71: - **🔌 100% offline, end to end.** Every notebook — including the LLM, RAG, agent, and scraping lessons — runs with 
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c924b96faa78` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `39a077046e1e` · [字段定义](../../DATASET.md)*

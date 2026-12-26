@@ -2,9 +2,9 @@
 
 ⭐ 75 · 推送 2026-12-22 · [GitHub](https://github.com/Manevoappraise/TanStack-AI-SDK) · 组织维护
 
-**TypeScript 开发者构建流式聊天、Agent 与多模态应用的 SDK**
+**给 TypeScript 开发者的类型安全、可切换供应商的流式 AI 应用 SDK**
 
-面向 TypeScript 开发者的类型安全、provider 无关的 AI SDK：以 provider 适配器与 activity 的组合方式提供流式聊天、类型安全工具调用、结构化输出、多模态内容与生成、实时语音、隔离沙箱中执行 TypeScript 的 Code Mode，以及消息/用量/OpenTelemetry 的可观测性。按框架提供 React/Solid/Vue/Svelte/Preact 客户端与 headless 聊天 UI 组件，适配器按 activity tree-shake 并支持运行时切换，附带面向 Claude Code/Cursor 等 agent 的技能安装命令。
+面向前端/全栈开发者的 TypeScript SDK，核心机制是按活动（activity）树摇的供应商适配器体系：聊天、图像、语音、视频等活动可单独引入，并支持运行时切换供应商。提供流式聊天（SSE）、类型安全工具定义与审批流、结构化输出（JSON Schema/Zod/ArkType/Valibot）、多模态内容处理、实时语音会话、沙箱内执行 TypeScript 的 Code Mode，以及基于 OpenTelemetry 的可观测性。附带 React/Solid/Vue/Svelte/Preact 客户端包与 headless UI 组件。安装通过 pnpm/npm 完成，核心包与所用适配器分别引入。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- provider 适配器按 activity tree-shake，支持运行时切换
-- 共享工具定义：输入输出类型声明一次，服务端/客户端分别实现
+- 供应商适配器按活动 tree-shakeable，支持运行时切换
+- 类型安全工具定义共享输入/输出 schema，含审批流与惰性工具发现
 - 结构化输出支持 JSON Schema、Zod、ArkType、Valibot
-- 覆盖 React/Solid/Vue/Svelte/Preact 的客户端包与 headless 聊天组件
+- 提供 React/Solid/Vue/Svelte/Preact 客户端与 headless 聊天 UI 组件
 
 ## 适用场景
 
-- 在 React/Vue/Svelte 应用中接入多 provider 的流式聊天
-- 构建带工具调用与审批流的 agent
-- 生成图像、音频、视频等多模态内容
-- 让模型在沙箱中写并执行 TypeScript 来编排工具
+- 在 React/Vue/Svelte 应用中搭建流式聊天与 agent 界面
+- 通过统一适配器接入 OpenAI/Claude/Gemini/Ollama 等多家模型
+- 用类型安全工具与结构化输出构建 tool-calling agent
+- 接入实时语音对话与图像/音频/视频生成能力
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: TanStack AI is a type-safe, provider-agnostic TypeScript SDK for developers building streaming chat, tool-calling ag
-> L84: ## Providers
+> L86: Adapters are tree-shakeable by activity: import the activities your application uses, such as `openaiText`, `openai
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `9e2f4bb88fe3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b3b2b0b1122f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 31 · C++ · LGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/helios-base/librcsc) · 组织维护
 
-**给 RoboCup 2D 仿真足球队开发者提供的基础 C++ 库**
+**面向 RoboCup 足球仿真开发仿真球队的基础库**
 
-面向 RoboCup Soccer Simulation 的基础开发库，用于构建仿真足球队及相关工具（如 rcg2txt），兼容 rcssserver-18。提供客户端与服务器通信、比赛日志读写等基础能力，以 C++20 编写，通过 CMake 或 Autotools 从源码构建安装，默认装入 ~/.local；依赖 Boost（仅头文件）、zlib/libdeflate 为可选。LGPL v3 许可，附两篇相关论文引用。
+librcsc 是为 RoboCup 2D 足球仿真开发仿真球队及相关工具的基础库，兼容 rcssserver-18。要求 C++20 编译器、CMake 3.16+、Boost 1.70+（仅头文件），zlib/libdeflate/CppUnit 为可选依赖。通过 cmake-helper.sh 脚本构建安装，默认装入 ~/.local，并提供 rcg2txt 等工具；CMake 项目经 find_package 链接使用。附带 HELIOS Base 相关论文引用。
 
 ## 筛选速览
 
@@ -20,19 +20,20 @@
 
 ## 能力要点
 
-- 与 rcssserver-18 配合的仿真足球队基础库
-- 附带工具（如 rcg2txt）与 gzipped 比赛日志读写
-- CMake 项目可经 find_package 直接链接 librcsc::rcsc
+- 支持 rcssserver-18 的仿真球队开发基础库
+- cmake-helper.sh 一键构建/安装/卸载/测试
+- 提供 rcg2txt 等游戏日志处理工具
+- zlib/libdeflate 支持 gzip 游戏日志读写
 
 ## 适用场景
 
-- 为 RoboCup 2D 仿真比赛开发自己的球队程序
-- 解析和转换 RoboCup 仿真比赛日志文件
-- 基于 HELIOS Base 源码进行多智能体研究实验
+- 开发 RoboCup 2D 仿真足球比赛的球队程序
+- 构建多智能体系统的仿真实验平台
+- 解析与查看比赛日志文件
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -53,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `07cd5ef3af66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1e0d35ea2e30` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 41 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pennyzhaozhao/AI-interview-Assistant) · [官网](https://pennyzhaozhao.github.io/AI-interview-Assistant/) · 个人维护 · 中文 README
 
-**给求职者的桌面端 AI 面试准备与实时辅助工具**
+**用自己简历练面试的 macOS/Windows 桌面 AI 应用**
 
-InterviewAssistant（应用内显示为 Jomi）是一款本地优先的开源桌面应用，提供 macOS（SwiftUI）与 Windows（WPF/.NET 10）两版。功能覆盖面试前整理岗位 JD 与公司资料、构建多个个人知识库、悬浮提示板识别语音并生成回答建议、截图问答、模拟面试逐题评分与 PDF 评估导出，以及本地历史复盘。AI 请求由应用直接发送到用户选择的服务商，支持 Ollama 本地模型与多种外部模型；语音识别可选系统本地方案或豆包流式 ASR。
+InterviewAssistant（应用内名 Jomi）是一款 macOS（SwiftUI）与 Windows（WPF/.NET 10）桌面应用，围绕求职面试流程提供功能：整理岗位 JD 与公司资料、建立多个本地知识库、悬浮提示板实时识别语音与截图并生成回答建议、截图代码题的本地 WebAssembly 沙箱验证（含随机数据对比的深度验证）、模拟面试评分与 PDF 导出。AI 请求由应用直接发往用户自选服务商，支持 Ollama 本地模型以减少数据离开设备；提示板隐藏功能不能保证在所有录屏方式下不可见。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ InterviewAssistant（应用内显示为 Jomi）是一款本地优先的开源桌
 
 ## 能力要点
 
-- 悬浮提示板支持麦克风/系统音频输入与截图分析，回答以 Markdown 渲染
-- 多知识库管理，按场面试启用不同资料，支持 PDF/网页/GitHub 导入与本地 OCR
-- 模拟面试生成 3–10 题，逐题录音评分并导出评估 PDF
-- 支持 Ollama 本地模型与系统本地语音识别，减少数据离开设备
+- 实时提示板：语音转写、截图分析与 Markdown 回答流式输出
+- 代码题三种验证模式，本地 WebAssembly 沙箱运行用例
+- 本地知识库支持 OCR 扫描 PDF、网页/GitHub 链接导入
+- 支持 Ollama 本地模型与系统本地语音识别（Apple/Windows）
 
 ## 适用场景
 
-- 面试前整理岗位 JD、公司资料并生成公司调研摘要
-- 正式面试中获得实时语音转写与回答提示
-- 通过模拟面试逐题获得评分、反馈和建议答案
-- 在无网或注重隐私场景下搭配 Ollama 本地模型使用
+- 面试前用自己简历和 JD 做模拟面试并获取逐题反馈
+- 练习算法题时截图题目并本地验证候选代码
+- 把公司资料、岗位要求整理成本场面试可用的知识库
 
 ## 场景标签
 
-`语音识别` `OCR` · 领域:感知与多模态
+`AI 助手` `知识库管理` `科研工具` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7:  **本地优先、开源的桌面端（macOS / Windows）AI 面试准备与辅助工具**
-> L24: - 通过悬浮提示板识别语音、分析截图并生成回答建议；
-> L28: AI 请求由应用直接发送到用户自己选择的模型服务商。
+> L47: InterviewAssistant（应用内显示为 **Jomi**）是一款桌面端应用，提供 **macOS** 与 **Windows** 两个版本：macOS 版使用 SwiftUI 构建，Windows 版使用 WPF（.N
+> L51: - 通过悬浮提示板识别语音、分析截图并生成回答建议；
+> L55: AI 请求由应用直接发送到用户自己选择的模型服务商。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `174ec6b17e76` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c15a2d7f0146` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Danielz-z/LGF-EEG-Emotion) · 组织维护 · 中文 README
 
-**跨被试 EEG 情绪识别的局部-全局特征融合 PyTorch 实现**
+**面向科研的跨被试 EEG 情绪识别 PyTorch 实现**
 
-面向科研用户的 EEG 情绪识别研究代码：以 Transformer 架构融合通道级局部特征、图连接性全局特征与多重分形辅助特征，在 LOSO（留一被试）协议下训练与评估跨被试泛化性能。提供特征提取、训练、评估的完整 PyTorch 流水线及基线模型对比脚本。仓库不含原始 EEG 数据、特征、标签或预训练模型，用户需自行获取（如 SEED-VII 等数据集）并预处理。配套论文已被 IEEE EMBC 接收为口头报告，预印本在 arXiv。
+基于 PyTorch 的局部-全局特征融合框架，用于跨被试（subject-independent）EEG 情绪识别，严格遵循 LOSO 评估协议。融合三类特征：通道级 EEG 局部表征（如差分熵）、基于图的连接性全局特征、多重分形辅助特征，采用 transformer 架构进行异构模态融合。提供从特征提取、模型训练到评估的完整流水线，含 LOSO 基线模型对比与混淆矩阵指标计算。仓库不含原始数据、特征、标签或预训练模型，需自行获取并预处理数据集（如 SEED-VII）。论文发表于 IEEE EMBC 2026（oral）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Transformer 融合通道级 EEG、图连接性与多重分形三类特征
-- 严格遵循 LOSO 被试无关评估协议
-- 含基线模型训练与混淆矩阵/指标聚合评估脚本
-- 仓库不含数据与预训练模型，需自行获取预处理
+- 局部-全局特征融合：通道级 EEG、图连接性、多重分形三类特征
+- 严格遵循 LOSO 协议的跨被试评估
+- transformer 架构融合异构模态
+- 完整 PyTorch 流水线：特征提取→训练→评估，含基线对比
 
 ## 适用场景
 
-- 在 SEED-VII 等多被试 EEG 数据集上复现跨被试情绪识别实验
-- 对比局部-全局融合方法与基线模型的 LOSO 性能
-- 研究 EEG 跨被试泛化与特征融合方法
+- 复现跨被试 EEG 情绪识别的 LOSO 实验结果
+- 在 SEED-VII 等多被试 EEG 数据集上训练对比基线模型
+- 作为局部-全局特征融合架构的科研参考实现
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **LGF-EEG-Emotion** is a PyTorch implementation of a **local–global feature fusion framework**
-> L35: - **Local–global feature fusion**: combines channel-wise EEG, graph-based connectivity, and multifractal features.
+> L6: for **subject-independent EEG emotion recognition** under the **Leave-One-Subject-Out (LOSO)**
+> L19: A transformer-based architecture is adopted to effectively fuse heterogeneous modalities
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `20472ecf7b37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf3deff9b702` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hajdu-patrik/trirouter) · [官网](https://trirouter.vercel.app) · 个人维护
 
-**为 Claude Code/Codex/Antigravity 提供提示词路由与代理编排的 Python 工具**
+**为 Claude Code/Codex/Antigravity 做每条提示的路由决策**
 
-trirouter 以 hook/MCP 方式嵌入 Claude Code、OpenAI Codex 与 Google Antigravity 三个工具，在每条提示词发送前决定所用模型与推理档位、并行代理数量（严格令牌预算）、匹配的共享技能（~/.skills）、是否需确认不可逆操作及回答语言；保护进行中的工作不被后续提示打断。路由决策来自 JEV（TypeSafe）云服务，无 key 时回退到内置本地分类器。因 hook 无法切换运行中模型，工具为每个（模型，档位）组合生成 worker 代理并由路由器分派。仅依赖 Python 标准库，需 Python 3.10+。
+trirouter 以 hook/MCP 形式挂在 Claude Code、OpenAI Codex、Google Antigravity 三个工具之前，对每条提示决定使用哪个模型与推理档位、是否并行生成 worker agent（有硬性预算上限）、匹配哪个共享技能、是否属于需确认的不可逆操作以及回答语言。决策可由配置 JEV/TypeSafe 或 OpenRouter key 完成，无 key 时使用内置本地分类器开箱即用。安装需要 Python 3.10+ 与至少一个所支持的 CLI；README 还记录了 hooks 无法切换运行中模型等限制。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ trirouter 以 hook/MCP 方式嵌入 Claude Code、OpenAI Codex 与 Google Antigr
 
 ## 能力要点
 
-- 在三个工具（CLI/桌面/远程）中统一拦截并路由每条提示词
-- JEV 云路由或内置本地分类器双后端，开箱即用
-- 为每个（模型，档位）生成 worker 代理以强制执行模型选择
-- SkillSpector 扫描第三方技能并支持隔离区管理
+- 为三条工具链的每条提示做模型/推理档位路由，并通过生成的 worker agent 强制执行
+- ~/.skills 共享技能目录，跨工具链接，第三方技能可经 SkillSpector 扫描后进入隔离区
+- 无 JEV key 时内置本地分类器决策，可训练本地模型以跳过网络调用
+- 提供 trirouter doctor/models/route/quarantine 等 CLI 命令与守护进程模式
 
 ## 适用场景
 
-- 在 Claude Code、Codex、Antigravity 间统一管理模型选择与成本
-- 限制每条提示词的并行代理数量以控制令牌预算
-- 在多个工具间共享同一技能文件夹
-- 通过手机远程控制本机的编码会话
+- 在同一台机器上用 Claude Code、Codex、Antigravity 时统一提示路由与成本控制
+- 限制每个提示可并行启动的 agent 数量
+- 跨三个工具共享同一份 agent 技能目录并对第三方技能做安装审查
+- 从手机远程访问开发机、在任意应用中离线语音输入
 
 ## 场景标签
 
-`编码 Agent` `模型网关` · 领域:Agent 开发
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: **trirouter** runs before every prompt you send to Claude Code, OpenAI Codex or Google Antigravity –
-> L78: **Model and effort are enforced, not suggested.** No tool lets a hook switch the running model, so trirouter
-> L96: **Skills.** `~/.skills` is the one skill folder: Claude Code and Codex see it through per-skill links, Antigravity
+> L21: TypeSafe token or an OpenRouter key; without one a built-in local classifier decides, so everything works out
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `4f360a549207` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4d799376806a` · [字段定义](../../DATASET.md)*

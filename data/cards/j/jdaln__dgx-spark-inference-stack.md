@@ -2,9 +2,9 @@
 
 ⭐ 51 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jdaln/dgx-spark-inference-stack) · 个人维护
 
-**DGX Spark 单机的本地 LLM 推理栈：OpenAI 兼容 API 按需起停模型**
+**在单台 DGX Spark 上以 OpenAI 兼容 API 按需起停 LLM 的推理栈**
 
-面向单台 NVIDIA DGX Spark（GB10）的 LLM 推理部署栈，基于 vLLM 镜像与 docker compose 组成 nginx 网关、请求校验、waker 三个服务；首个请求触发对应模型容器启动并独占 GPU，空闲 20 分钟后停止，另可保留一个小型常驻辅助模型。网关仅监听本机 8009 端口，带 API key 校验、模型占用时返回 HTTP 429 及释放时间，收录 37 个模型的权重下载与镜像构建流程。作者声明为个人爱好项目，每月更新，双节点配置未测试。
+面向单台 NVIDIA DGX Spark（GB10）的本地 LLM 服务栈：nginx 网关在 8009 端口接收请求，经 API key 校验与请求规范化后由 waker 按需启动模型容器，首个请求触发加载，闲置 20 分钟自动停止；主模型独占 GPU，冲突时返回 429 并附带释放时间，另可常驻一个小型工具模型处理轻任务。基于 vLLM 的多套镜像构建，含权重下载脚本、测试脚本与 49 个模型目录。作者声明为 hobby 项目，双节点未测试，每月更新一次。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 兼容 API 网关，模型按请求懒启动、空闲 20 分钟自动停止
-- GPU 被占用时返回 HTTP 429 并附带释放模型与时间
-- 收录 37 个模型的权重下载脚本与 6 个运行时镜像构建
-- 通过 seccomp 配置容器加固与 SSH 端口转发远程访问
+- OpenAI 兼容 API 网关，首个请求按需加载模型，闲置 20 分钟自动卸载
+- GPU 独占调度：模型冲突时返回 429 并告知释放时间
+- 提供 9 套 vLLM 运行时镜像与权重下载/测试工具脚本
+- 模型目录含 49 个模型及各自上下文、吞吐与限制
 
 ## 适用场景
 
-- 在桌面 DGX Spark 上通过统一 API 服务多个本地模型
-- 按需运行大模型并自动释放显存给其他负载
-- 与 ComfyUI 共享 GPU 的本地推理环境
+- 家庭/桌面环境下通过一个端口按需服务多个本地大模型
+- 为 Cline、OpenCode、Goose 等编码工具提供本地模型后端
+- 在 DGX Spark 上与 ComfyUI 共享 GPU 运行生成任务
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L6: Serves LLMs from one NVIDIA DGX Spark over an OpenAI-compatible API. A model starts on the
 > L14: An nginx gateway on port `8009` takes every request. A request validator checks the API
-> L153: - **local-inference-lab**: the vLLM and FlashInfer forks
+> L22: - NVIDIA DGX Spark (GB10). Tested on DGX OS 7 (Ubuntu 24.04).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-07 · 置信度 high · 依据 README sha `0c879e64c5ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3e81ce9af365` · [字段定义](../../DATASET.md)*

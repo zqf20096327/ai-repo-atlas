@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DC-ET/mao) · [官网](https://mao.etarch.cn/welcome) · 个人维护 · 中文 README
 
-**团队自托管 AI Agent 平台，统一管理角色化智能体**
+**团队自托管 AI Agent 平台：集中管理角色型 Agent 与审计成本**
 
-面向团队的自托管 AI Agent 基础设施：在自有服务器上集中配置模型 API key、工具与角色化 Agent，成员通过浏览器、手机、终端、飞书/钉钉/微信或嵌入 SDK 使用，无需本地安装。关键机制包括后台子 Agent 委派、版本化系统提示词、按用户容器隔离、会话与成本审计日志、月度预算告警与拦截，以及按 Agent 归档的经验库。README 注明产品界面当前仅中文，国际化尚未落地。
+自托管的团队级 Agent 平台：模型密钥、工具、RBAC 权限在自有服务器集中配置，成员通过 Web、桌面（Electron）、Android、CLI、飞书/钉钉/微信及可嵌入 chat widget 使用同一批角色 Agent。核心为 Think-Act-Observe 执行框架，含后台子 Agent、经验库归档、会话与逐调用 LLM 账单审计、按全局/用户/Agent 的月度预算告警与拦截，可选 Docker 每用户容器隔离及 CLOUD/LOCAL 双执行边界。部署依赖 MySQL 8 与 Node.js 22+，产品 UI 当前仅中文。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 一套部署服务 Web、桌面、移动、CLI、飞书/钉钉/微信多端
-- 容器级隔离（Docker runtime）与分级权限、危险操作审批
-- 完整审计链路：会话轨迹、LLM 调用账本、多维成本分析与预算拦截
-- CLOUD/LOCAL 双执行边界与后台子 Agent 并发执行
+- 多客户端共用：Web/桌面/Android/CLI/飞书/钉钉/微信/Embed SDK
+- 完整审计链路：会话轨迹、逐调用 LLM 账单、多维成本分析与预算拦截
+- 可选 Docker 容器隔离与 CLOUD/LOCAL 双执行边界
+- 后台子 Agent 与按 Agent 归档的经验库
 
 ## 适用场景
 
-- 团队集中管理模型 API key 与 RBAC 权限
-- 在飞书/钉钉群聊中 @ Agent 分派任务
-- 为工程、运维、客服等角色分别搭建专属 Agent
-- 对 Agent 用量与成本做预算管控和审计
+- 团队集中管理模型 API key 与 Agent 权限，成员零安装使用
+- 在 IM 群聊中 @ Agent 处理任务并查看进度
+- 对 Agent 会话与成本做审计与月度预算管控
+- 将 Agent 以 chat widget 嵌入内部系统
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `聊天机器人` · 领域:Agent 开发
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5:  Self-hosted AI agent platform for teams
+> L28: **Mao treats agents as team infrastructure.** Models, tools and role-based agents are configured centrally on your 
 > L36: - **Role-based agents** — build separate agents for engineering, ops, support and data analysis, each with its own 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `4d5b3aef2b19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `768918761f71` · [字段定义](../../DATASET.md)*

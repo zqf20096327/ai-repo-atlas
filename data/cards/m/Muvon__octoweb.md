@@ -2,9 +2,9 @@
 
 ⭐ 137 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Muvon/octoweb) · [官网](https://octoweb.xyz) · 个人维护
 
-**macOS 键盘优先 AI 浏览器：内置侧栏助手并经 MCP 驱动**
+**macOS 键盘优先浏览器：内置 AI 侧栏与供外部 Agent 驱动的 MCP 服务器**
 
-基于 WebKit 与 Rust 的 macOS 浏览器，不使用 Electron/Chrome。核心交互为键盘：命令面板模糊搜索标签与历史、10 个快速访问槽、隔离工作区、私有标签。AI 部分依赖本地 octomind agent 服务器：侧栏对话、选中文本解释与改写、后台浏览学习（默认关闭）；浏览器内运行 MCP 服务器（localhost:3434）暴露数十个工具供 Claude Desktop 等 MCP 客户端控制浏览器。另含邮件/日历/笔记/任务/终端面板与 Chrome 扩展支持。
+基于 WebKit 和 Rust（无 Electron/Chromium）的 macOS 浏览器，需 macOS 13+。核心交互围绕快捷键：命令面板模糊搜索标签页与历史、页面全文记忆搜索、快速槽位固定、隔离工作区（独立 WebKit 数据存储）、私有标签页、内置广告拦截、标签页休眠、邮件/日历/笔记/任务/终端面板，并支持安装 Chrome Web Store 扩展。AI 部分：侧栏助手通过本地 octomind 代理服务器（WebSocket）运行，回答当前页面问题、内联改写文本、可选后台学习；浏览器内置 MCP 服务器（localhost:3434/mcp，47 个工具）供 Claude Code 等 MCP 客户端控制浏览器。助手需先配置模型来源（Octomind hub、自备 API key 或本地模型服务器）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 键盘优先导航：每个操作有快捷键，命令面板模糊搜索标签与历史
-- 内置 AI 侧栏助手与选中文本 AI 改写，经本地 octomind 服务器运行
-- 内嵌 MCP 服务器暴露 47 个工具，供外部 AI 客户端控制浏览器
-- 隔离工作区、私有标签、历史导入与内置广告拦截
+- 键盘优先导航：命令面板、页面内链接跟随、可自定义快捷键
+- 内置 MCP 服务器（47 个工具）让外部 AI 客户端控制浏览器
+- 隔离工作区：独立 WebKit 数据存储，cookie/localStorage 不互通
+- 模型来源可选 Octomind hub、自备 API key 或本地模型服务器
 
 ## 适用场景
 
-- 全程键盘操作完成浏览、标签与历史检索
-- 在侧栏向 AI 询问当前页面内容并改写选中文本
-- 让 Claude Desktop 等 MCP 客户端代为导航和操作网页
-- 用工作区隔离不同场景的 Cookie 与浏览数据
+- 全程用键盘操作标签页、历史与页面链接跳转
+- 在侧栏向 AI 询问、总结或翻译当前页面内容
+- 让 Claude Code 等 MCP 客户端自动化操作浏览器
+- 按工作区隔离不同场景的登录状态与浏览历史
 
 ## 场景标签
 
-`浏览器自动化` `AI 助手` · 领域:效率与自动化
+`浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9: Built on WebKit and Rust. No Electron. No Chrome. No mouse required.
-> L23: 2. **AI assistant built in** — Not an extension, not a tab. A sidebar overlay powered by a local octomind agent ser
-> L25: 3. **MCP server inside the browser** — Your AI tools can actually *drive* the browser. Octoweb runs an MCP server o
+> L7: **A macOS browser you drive from the keyboard, with an AI assistant in a sidebar and an MCP server your own AI tools
+> L23: 2. **AI assistant built in** — A sidebar, not an extension and not a tab. It runs on octomind, an agent server on y
+> L25: 3. **MCP server inside the browser** — Your AI tools can *drive* the browser. Octoweb runs an MCP server on `localh
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `72c95dd91516` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1862332d4c79` · [字段定义](../../DATASET.md)*

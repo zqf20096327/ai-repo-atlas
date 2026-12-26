@@ -2,9 +2,9 @@
 
 ⭐ 34 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/contour-terminal/endo) · [官网](https://contour-terminal.github.io/endo/) · 组织维护
 
-**受 F# 启发的跨平台函数式 shell 编程语言**
+**跨平台函数式 shell：脚本先经证明再运行**
 
-Endo 是一个交互式 shell 与脚本语言，将命令行惯例（重定向、glob、&&/||）与函数式编程思想结合：结构化管道以类型化值传递数据、模式匹配与代数类型、类型推断、Result/Option 显式错误处理。原生运行于 Linux、macOS 与 Windows，无需兼容层。项目处于早期开发阶段，语言、内建命令与 API 可能变化；WebAssembly 编译与表格输出等功能尚缺。实验性 AI agent 功能默认关闭，需构建时开启。
+Endo 是一个交互式 shell 和脚本语言，将命令行惯例与 F# 风格的函数式编程结合：脚本运行前由 Z3 定理证明器进行形式化验证，检测除零、越界、无终止循环等问题；管道传递类型化值而非纯文本，支持模式匹配、代数类型与类型推断。运行于 Linux/macOS/Windows，无需兼容层。当前处于早期开发阶段，语言、内建命令与 API 可能变动；AI agent 功能为实验性，默认关闭。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Endo 是一个交互式 shell 与脚本语言，将命令行惯例（重定向�
 
 ## 能力要点
 
-- 结构化管道：数据以类型化值而非纯文本流动
-- F# 风格的模式匹配、Option/Result 类型和类型推断
-- 跨平台原生运行（Linux/macOS/Windows）无需兼容层
-- 基于类型系统的上下文感知 Tab 补全
+- 脚本运行前经 Z3 定理证明器形式化验证
+- 结构化管道以类型化值传递数据
+- F# 风格：模式匹配、Option/Result 类型、类型推断
+- 跨平台原生运行（Linux/macOS/Windows）
 
 ## 适用场景
 
-- 用类型化管道做结构化数据处理脚本
-- 在多个操作系统间复用同一份 shell 脚本
-- 在交互式提示符中执行常规命令行操作
+- 需要脚本在执行前排除除零、越界等运行时错误
+- 用类型化管道替代纯文本 shell 管道做数据处理
+- 在 Linux/macOS/Windows 间复用同一套脚本
 
 ## 场景标签
 
- · 领域:开发工具/shell
+ · 领域:开发工具/命令行
 
 ## 证据(README 行号)
 
-> L22: Endo is an interactive shell and scripting language that combines familiar command-line
-> L130: The experimental AI agent features are off by default, also in the packages below; build from
-> L23: conventions with ideas from functional programming — primarily F#. It runs natively on
+> L5: **A cross-platform shell whose scripts are proven safe before they run.**
+> L50: That is formal verification, a proof for every input, done by Endo itself with the theorem prover Z3. A script also
+> L153: The experimental AI agent features are off by default, also in the packages below; build from
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8e33cf9c40fd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `30604453bc17` · [字段定义](../../DATASET.md)*

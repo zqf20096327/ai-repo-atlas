@@ -2,9 +2,9 @@
 
 ⭐ 75 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/contrastive-rl) · 个人维护
 
-**对比强化学习研究实现的 PyTorch 训练库**
+**研究者复现对比强化学习方法的 PyTorch 训练库**
 
-lucidrains 维护的对比强化学习（Contrastive RL）PyTorch 实现，跟进 Eysenbach 等人 2022 年起的研究路线，RL 与自监督学习在同一算法中结合。提供 multi-horizon 折扣条件化、C-Slerp 正交转移 critic、双曲路标规划（H-Bisect）、时间距离正则化与 Safe-CRL 生存预测等扩展模块。通过 pip 安装，附 cartpole、lunar、迷宫、机器人导航等多个训练脚本，含立体视觉导航与人形机器人在公寓场景导航的实验配置。
+lucidrains 维护的 PyTorch 库，跟进 Eysenbach 等人 2022 年起开启的对比强化学习研究方向。除基础 ContrastiveRLTrainer 外，还实现折扣条件化（多时间尺度）、正交转移 critic（C-Slerp）、双曲路标规划（H-Bisect）、时间距离正则与安全 CRL（生存预测器）等扩展，附带 CartPole、Lunar、迷宫、公寓导航、人形机器人导航及 phone-SLAM real2sim2real 等训练脚本与实验。通过 pip 安装，训练脚本用 uv 运行，依赖 torch。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ lucidrains 维护的对比强化学习（Contrastive RL）PyTorch 实现，跟�
 
 ## 能力要点
 
-- 多时域折扣条件化（Geometric Horizon Models）支持
-- C-Slerp 正交转移与 H-Bisect 双曲路标规划
-- Safe-CRL：基于 Gymnasium 成功信号的生存预测器与 hazard 屏障
-- 附 phone-SLAM real2sim2real 机器人导航流程
+- 提供 ContrastiveRLTrainer 及多时间尺度折扣条件化（Geometric Horizon Models）
+- 支持 C-Slerp 正交转移、H-Bisect 双曲路标规划等表示学习扩展
+- 安全 CRL：基于 Gymnasium success/truncated 信号训练生存预测器
+- 附带 stereo 视觉导航、人形机器人导航与 phone-SLAM real2sim2real 实验脚本
 
 ## 适用场景
 
-- 复现或研究对比强化学习论文方法
-- 训练目标条件导航策略（迷宫、公寓场景）
-- 在 Gymnasium 环境测试自监督 RL 表征学习
+- 复现或跟进对比强化学习相关论文方法
+- 训练目标导向 RL 策略做导航与控制任务
+- 在 Gymnasium 环境中试验安全 RL 与多时间尺度目标采样
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ lucidrains 维护的对比强化学习（Contrastive RL）PyTorch 实现，跟�
 ## 证据(README 行号)
 
 > L5: For following a new line of research that started in 2022 from Eysenbach et al.
-> L7: This is important not because of contrastive learning, but because it happens to be a special case where the RL and 
 > L14: $ pip install contrastive-rl-pytorch
+> L21: from contrastive_rl_pytorch import ContrastiveRLTrainer
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c796055e2373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `88e5ddb54718` · [字段定义](../../DATASET.md)*

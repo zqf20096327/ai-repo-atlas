@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 个人维护 · 中文 README
 
-**给游戏开发者的生成式视频转 3D 动作捕捉管线**
+**游戏开发者的本地 AI 视频转 3D 动捕管线：8 GB GPU 可跑**
 
-无动捕服/摄影棚的动捕替代管线：用虚拟演员 Jet 生成关键帧锚定的 AI 视频（I2V 单段或 FLF2V 两段拼接），经 SPAN 超分辨率与可插拔 3D HMR 后端（商用友好的 GEM-SOMA 或研究默认的 FlowHMR+WiLoR）恢复 3D 动作，再经无头 Blender Coupled IK 重定向到 glTF 2.0 游戏角色并做 Motion Quality Gate 校验；另提供 Mixamo/光学动捕 FBX 重定向路径，与 AI 视频路径共享 rig_profile.json 与导出契约。编排上支持 ComfyUI Custom Nodes 端到端与独立 CLI 两种模式，可在 Colab T4/L4 上运行。
+开源动作捕捉管线：从生成式视频（虚拟演员 Jet 的关键帧 I2V/FLF2V，或真人视频运动迁移 Ref2VA）经 3D HMR 提取（GEM-SOMA 或 FlowHMR+WiLoR）到 Blender glTF 2.0 游戏动画导出，含 FBX/Mixamo 重定向与动作质量门校验。双模式编排：ComfyUI 节点图或声明式 CLI。MIT 许可，README 称可在 8 GB 消费级 CUDA GPU 上分钟级端到端运行，另支持 Colab。
 
 ## 筛选速览
 
@@ -14,32 +14,31 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 虚拟演员 Jet 规范化生成视频，消除遮挡、相机漂移与道具形变
-- 双模式编排：ComfyUI 端到端 Custom Nodes 或独立模块化 CLI
-- 可插拔 3D HMR 后端（GEM-SOMA / FlowHMR+WiLoR），--plugin 可扩展
-- Mixamo/光学动捕 FBX 重定向含武器锁定与质量门校验
+- 虚拟演员 Jet（35° 固定机位、关节色带、刚体道具）用于工程化生成可提取的视频
+- 双模式编排：ComfyUI 可视化节点图与声明式 CLI 共享同一套契约
+- 可插拔后端：视频引擎（tela/ComfyUI）与 3D HMR 提取器（GEM-SOMA / FlowHMR+WiLoR）可热替换
+- 双源运动输入：AI 视频（Source A）与 Mixamo/光学动捕 FBX（Source B），统一重定向到同一 rig
 
 ## 适用场景
 
-- 为游戏角色制作签名技能的 3D 动作动画
-- 无动捕设备条件下自制游戏动效素材
-- 用 Mixamo FBX 补充基础移动动作并统一重定向到自有角色
+- 不用动捕服与摄影棚，为游戏角色生成本地 3D 动作动画
+- 把真人参考视频的动作迁移到自己的游戏角色上
+- 将 Mixamo FBX 素材批量重定向到自定义 rig 并通过质量校验
 
 ## 场景标签
 
-`视频生成` · 领域:内容生成
+`视频生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3:  AI Mocap Pipeline: From Generative Video to Game-Ready 3D Motion
-> L21: Stop buying canned animation packs or renting studios: direct **Jet** using **your own** choice of AI video model (
-> L116:  - **Mode A — Full ComfyUI E2E Pipeline (Steps 2–7)**: `git clone` this repo directly into `ComfyUI/custom_nodes/B
+> L3:  Open-Source AI Mocap Pipeline: From Generative Video to Game-Ready 3D Motion — Runs End-to-End on 8 GB Consumer GPU
+> L35: - **Tier 1 · Dual-Mode Orchestration**: Run **Mode A (ComfyUI visual node graph)** or **Mode B (declarative modular
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0092a4e43f70` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c5d8bc1339d3` · [字段定义](../../DATASET.md)*

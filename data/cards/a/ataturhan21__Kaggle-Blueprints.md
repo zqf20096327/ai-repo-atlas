@@ -2,9 +2,9 @@
 
 ⭐ 25 · Jupyter Notebook · 推送 2026-12-22 · [GitHub](https://github.com/ataturhan21/Kaggle-Blueprints) · [官网](https://ataturhan21.github.io/Kaggle-Blueprints/) · 个人维护
 
-**Kaggle 表格分类笔记本蓝图：EDA 到集成一键流程**
+**表格数据分类的实验性 notebook 蓝图与示例**
 
-以 Jupyter 笔记本为核心的研究蓝图，覆盖 EDA、预处理（类别映射/中位数填充/缩放）、LightGBM/XGBoost/CatBoost 提升树训练、Optuna 超参搜索、TPOT 管线导出、对抗验证、SHAP 特征分析与集成。示例数据为 Titanic。非打包训练管线，实验性单元需按序手动执行；requirements.txt 为历史环境导出，非可移植安装配方。
+一个以 Jupyter notebook 为主的表格数据分类实验蓝图，覆盖数据探索、预处理（中位数插补、类别映射、缩放）、提升树模型（LightGBM/XGBoost/CatBoost/HistGradientBoosting）、Optuna/TPOT 超参搜索、SHAP 特征分析与模型集成，示例数据为 Titanic。通过 start.sh 一键运行准备与模型单元并输出准确率；README 声明这是实验性蓝图而非打包的训练流水线，且仓库无开源许可、代码不可复制修改再分发。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- EDA、预处理、提升树、超参搜索、特征分析、集成的完整笔记本流程
-- TPOT 导出示例与 Optuna 调参单元
-- 对抗验证与 SHAP 特征分析
-- 附带单元测试检查代码解析与预处理行为
+- start.sh 一键运行准备单元与 4 个提升树模型单元并打印准确率
+- 覆盖 EDA、预处理、超参搜索、SHAP 特征分析与集成
+- 内置回归测试检查单元解析、提交 schema 与预处理行为
+- 记录了各模型的 5 折与验证集准确率结果
 
 ## 适用场景
 
-- Kaggle 表格比赛快速搭建分类基线
-- 学习表格分类的预处理与调参流程
-- 对 Titanic 类数据做特征分析与提交文件生成
+- 作为表格分类任务的 notebook 起手模板
+- 学习预处理与插补在训练/验证/测试间的正确应用顺序
+- 复现 Titanic 数据上的提升树基线实验
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: An experimental tabular-classification notebook with data exploration, preprocessing, boosted-tree models, hyperpara
-> L33: This is a research blueprint with experiment-specific cells, not a packaged command-line training pipeline. The TPO
+> L5: An experimental tabular-classification notebook with data exploration, preprocessing, boosted-tree models, hyperpara
+> L43: This is a research blueprint with experiment-specific cells, not a packaged command-line training pipeline. The TPO
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `1d59639a9df5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `e9c1cbb36ade` · [字段定义](../../DATASET.md)*

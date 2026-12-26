@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/denfry/mcpfabric) · [官网](https://modrinth.com/mod/mcpfabric) · 个人维护
 
-**让 AI agent 通过 MCP 观察与操作 Minecraft 的 mod+MCP 服务器**
+**让 AI agent 经 MCP 观察与操作 Minecraft 的模组+服务器**
 
-由两部分组成：一个 Fabric/NeoForge mod 在 Minecraft 内嵌本地 HTTP 桥接（仅回环地址、bearer 认证、能力开关），以及一个 TypeScript MCP 服务器把桥接暴露为 70+ 可发现工具。AI agent 借此以自然语言移动、挖矿、建造、战斗、管理背包，读取方块/实体/聊天/截图等结构化观察，或以管理员身份执行命令与编辑世界。支持 Minecraft 1.21.1–1.21.11 与 26.1–26.3，mod 需放入 mods/ 目录，MCP 服务器经 npm 分发，多实例与 supervised 等受限模式可配置。
+由两部分组成：嵌入 Minecraft 的 Fabric/NeoForge 模组在本机暴露仅回环的 HTTP 桥（bearer 认证、能力开关），以及一个 TypeScript MCP 服务器把桥封装为 70+ 可发现工具。AI 客户端由此实现自然语言移动、挖掘、建造、战斗、读取方块/实体/截图、执行命令与管理服务器，支持单机多实例与多客户端统一驱动。支持 Minecraft 1.21.1–1.21.11 与 26.x，模组从 Modrinth 下载 jar 安装，MCP 服务器经 npm 分发。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 70+ 工具覆盖游玩、观察与服务器管理，支持按工具集（play/admin/build）裁剪上下文
-- 本地优先：仅回环 HTTP 桥接、bearer 认证、按能力组开关危险操作
-- 单源码树经 Stonecutter 产出 14 个 Fabric 与 13 个 NeoForge 版本 jar
-- 多游戏实例支持：每实例独立发现文件，可经 list_clients 一服务器驱动多客户端
+- 70+ 工具覆盖玩家控制、世界读写、服务器管理与 UI 操作
+- loopback HTTP 桥 + bearer token + enable* 能力开关与监督模式
+- 单源码树经 Stonecutter 产出 16 个 Fabric 与 15 个 NeoForge 版本 jar
+- MCPFABRIC_TOOLSETS 工具集按 play/admin/build 等场景裁剪
 
 ## 适用场景
 
-- 让 Claude 等 MCP 客户端代替玩家在 Minecraft 中游玩探索
-- 以 AI 管理员身份运维专用服务器（命令、实体、玩家管理）
-- 自动化测试 mod 界面与游戏功能
+- 让 Claude Desktop/Claude Code 等 MCP 客户端代玩 Minecraft
+- 把 AI 接入专用服务器做管理与世界编辑
+- 开发者在无人值守下测试模组 UI 与世界行为
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+ · 领域:游戏/AI Agent 工具
 
 ## 证据(README 行号)
 
 > L28: MCP Fabric is a local-first Minecraft mod and Model Context Protocol server that gives AI agents
 > L57: `mcpfabric` has two parts: a Fabric / NeoForge mod that embeds a local HTTP bridge in Minecraft, and a small
-> L58: TypeScript MCP server that exposes the bridge as discoverable tools.
+> L35: - **Bring your own AI:** works with Claude Desktop, Claude Code, and other MCP-compatible hosts.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fa2c3bfb8758` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c44f8b483eb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 634 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
-**面向开发者的开源 Agent 运行框架：Agent 即 Python 程序**
+**开源 Agent Harness：让 Agent 以 Python 程序形式运行与自编程**
 
-开源 agent harness，将 agent 表达为 Python 程序：分支、重试、校验是普通代码，self(...) 是模型调用；agent 可向自身类写入新方法并在下一轮作为工具调用。执行过程以图（节点）形式可检查、分支与重放，子 agent 在独立分支上运行。提供桌面 App（聊天/文件/终端/内置浏览器/computer use）、Web UI、TUI 与 CLI 四种形态，支持定时任务、跨重启目标与 Telegram/Discord/Slack/WeChat 接入。AGPL-3.0 许可，附论文引用。
+提供桌面应用与 CLI 两种形态的工作区，将 Agent 表示为 Python 程序：模型调用通过 self(...) 完成，分支、重试与校验以普通代码组织，每次模型/函数调用记录为可检查、可分支、可重放的图节点。Agent 可向自身类写入新方法作为后续可调用工具。支持接入外部 Agent（Claude Code、Codex、Gemini CLI 等）、驱动桌面应用与浏览器、定时任务常驻运行，并通过 Telegram/Discord/Slack/WeChat 收发消息。许可为 AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Agent 即 Python 程序：分支/重试/校验为普通代码，self(...) 为模型调用
-- agent 可将新方法写入自身类，下一轮成为可调用工具
-- 每次运行以图为节点结构，可检查、分支与重放
-- 桌面 App/CLI/Web/TUI 多形态，支持 300+ 模型提供方与本地模型
+- Agent 即 Python 程序：self(...) 为模型调用，分支与重试是普通代码
+- Agent 可向自身类写入新方法，下一轮成为可调用工具
+- 每次调用为图节点，可检查、分支、重放；子 Agent 在独立分支工作
+- 支持 300+ 提供商与本地模型，同一密钥可配多个并自动切换
 
 ## 适用场景
 
-- 用 Python 代码编写带分支与校验的 agent 工作流
-- 在桌面工作区中让 agent 操作文件、终端与浏览器
-- 通过 Telegram/Discord/Slack/WeChat 与常驻 agent 对话
+- 用 Python 代码编排带校验的 LLM 工作流
+- 在一个工作区同时接入与管理 Claude Code、Codex 等多个外部 Agent
+- 通过 Telegram/Slack 等聊天工具远程操作本机 Agent 与定时任务
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Agents program anything. Workflows, apps with AI inside, and the agents themselves. An open-source agent harness wh
 > L57:  Agents are Python programs Branches, retries and checks are ordinary code; <code>self(...)</code> is a model call.
+> L62:  Your other agents, too Claude Code, Codex, Gemini CLI, OpenCode, Goose and others answer in the same chats, on thi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f95955989f1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5cdacdff2576` · [字段定义](../../DATASET.md)*

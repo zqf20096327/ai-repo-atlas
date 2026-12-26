@@ -2,9 +2,9 @@
 
 ⭐ 57 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jmrplens/gitlab-mcp-server) · [官网](https://docs.jmrp.io/gitlab-mcp-server/) · 个人维护
 
-**让 AI 助手通过 MCP 执行 GitLab 操作的服务器**
+**让 AI 助手通过 MCP 执行 850+ GitLab 操作的服务器**
 
-以 Go 编写的 GitLab MCP 服务器，把 850+（企业版 1,000+，README 称最高 1,655）个 GitLab REST/GraphQL 动作收敛为默认两个工具（find/execute），支持 Free/CE 到 Ultimate 各版本及自管实例与 GitLab.com。提供 stdio（桌面客户端）与 HTTP（含 OAuth、多凭证隔离）两种传输方式，带只读模式、安全模式（写操作先预览）、按名称排除工具与破坏性操作确认。默认启动上下文约 11,425 tokens，可用环境变量切到 minimal。分发覆盖 npm/PyPI/NuGet/Homebrew/winget/Docker 及 .mcpb 扩展。
+以 Go 编写的自包含二进制 MCP 服务器，将 GitLab REST 与 GraphQL API 的 1,655 个操作封装为 2 个动态发现/执行工具，覆盖 Free 至 Ultimate 各版本及自管/GitLab.com 实例。默认启动上下文 11,425 tokens（minimal 模式 1,994）。提供只读模式、safe 预览模式、按名排除工具与破坏性操作确认；支持 stdio/HTTP 传输与 OAuth，发布物带签名校验和 SBOM。MIT 许可，由个人维护。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 两个动态工具覆盖 850+ GitLab 动作（README 称最高 1,655）
-- 只读模式、安全模式预览与破坏性操作确认等防护
-- stdio 与 HTTP/OAuth 两种传输，HTTP 模式凭证隔离
-- 提供签名校验和、SBOM 与构建来源证明
+- 2 个工具动态覆盖 850+ GitLab 操作（企业版 1,000+）
+- 只读/safe 模式与破坏性操作确认等防护机制
+- 多渠道分发：npm、PyPI、NuGet、Homebrew、winget、Docker
+- 支持 stdio 与 HTTP 传输，含 OAuth 与托管公共实例
 
 ## 适用场景
 
-- 让 Claude/Cursor 等 MCP 客户端用自然语言完成 MR 评审、流水线排查
-- 批量查询与生成跨版本 release notes
-- 自托管部署为团队共享的 GitLab AI 网关
+- 在 Claude/Cursor/VS Code 中用自然语言审查 MR、排查流水线失败
+- 让 AI 助手批量管理 issue、生成版本发布说明
+- 自托管 GitLab 实例的 AI 化运维操作
 
 ## 场景标签
 
- · 领域:开发工具/DevOps 集成
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `75d775b5cb00` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `91784d1d4f9c` · [字段定义](../../DATASET.md)*

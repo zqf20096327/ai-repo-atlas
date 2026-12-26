@@ -2,9 +2,9 @@
 
 ⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
 
-**记录编码 Agent 会话并链接文件变更来源的本地工具**
+**为编码 agent 的会话建立本地记录并链接到文件变更**
 
-Wisdom 通过 hooks/扩展接收 Claude Code、Codex CLI 和 Pi 的会话事件，存入本地 .wisdom/ 目录（SQLite、diff、转录副本），并在 .git 中将每次提交链接到产生它的请求与命令。提供 Usage 本地查看器逐轮浏览会话、跨工具搜索、会话导出为 Markdown、团队模式下通过 git remote 共享会话、CI 校验 agent 提交是否带 guide，可用模型为提交撰写 guide。需 Node 24+，Apache 2.0 许可。
+Wisdom 通过 hooks 或扩展记录 Claude Code、Codex CLI 与 Pi 的会话事件到本地守护进程，存入项目 .wisdom/（SQLite、diff、转录副本），并在每次 commit 时于 .git 中将文件变更链接到产生它的请求、推理与命令。用户可在本地 Usage 查看器浏览会话，agent 通过内置 skill 查询记录实现跨工具交接。支持团队模式经由自身 git remote 共享会话，支持搜索、导出 Markdown、CI 检查。数据全部留在本地，仅在用户开启时调用模型写 commit guide。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Wisdom 通过 hooks/扩展接收 Claude Code、Codex CLI 和 Pi 的会话事件�
 
 ## 能力要点
 
-- 将文件 diff 链接到产生它的请求、工具调用与命令
-- 统一浏览 Claude Code、Codex 与 Pi 会话，支持跨 agent 读取
-- 从 git blame 追溯到写入该行的会话轮次
-- 团队模式经自有 git remote 共享会话，推送前做敏感信息脱敏
+- 将每个文件变更链接到产生它的请求、推理与命令
+- 本地 Usage 查看器逐回合浏览 Claude Code、Codex、Pi 会话
+- 通过 skill 让任一 agent 读取另一 agent 的会话记录
+- commit 在 .git 内保留记录与可选的模型生成 guide
 
 ## 适用场景
 
-- 回顾 agent 会话上下文以辅助代码评审与后续工作
-- 让下一个 agent 从上一个 agent 的实际操作记录接续
-- 团队内查看彼此提交背后的会话记录
-- CI 中校验 agent 提交是否附带 guide 与会话推送
+- 代码评审时回溯某次变更背后的请求与尝试过程
+- 让接手的 agent 从上一个 agent 的实际会话记录继续工作
+- 团队模式下队友查看彼此 commit 背后的会话
 
 ## 场景标签
 
-`LLM 可观测性` · 领域:评测与运维
+`代码审查` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L10: Wisdom records Claude Code, Codex and Pi sessions on your machine and links every file change to the request, the r
 > L25:  Claude Code, Codex CLI and Pi send events through hooks or an extension to a local daemon on 127.0.0.1, which save
-> L64: |Agent|Tested with|Records through|Notes|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `255145bd7922` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bc56a590c8f5` · [字段定义](../../DATASET.md)*

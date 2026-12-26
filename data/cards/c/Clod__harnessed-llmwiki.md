@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Clod/harnessed-llmwiki) · [官网](https://youtu.be/8OdnzZdUU-U) · 个人维护
 
-**把文档转成本地可问答 wiki 的 RAG 应用与测试台**
+**本地运行的 LLM 生成 Wiki 与 RAG 护栏试验台**
 
-将文档摄入为互链的 Markdown wiki 页面，并可在聊天中以引用回答问题；同时作为 RAG 测试台，可在自有文档样本上试验模型、检索方式与护栏。内置输入/输出护栏（黑名单拒绝、无依据句子/数字标记）、每回答审计页与 token 统计，聊天/摄入/视觉模型均可指向任意 OpenAI 兼容端点且无需重启切换。运行于本机 localhost、无鉴权，面向单机单用户；PDF 与 office 文件摄入需 Java 运行时（office 另需 LibreOffice）。
+将 Karpathy 的 LLM Wiki 实现为本地应用：LLM 把用户文档转写为互相链接的 Markdown wiki 页，FastAPI + SQLite（FTS5、sqlite-vec）支持关键词、向量与混合检索，每句回答附引用并经护栏与验证检查。面向两类使用者：想在本地读 wiki 并提问的个人，以及构建前先在自己文档样本上试模型、护栏与 token 成本的 RAG 开发者。内置 agent 无需外部依赖，另提供可选 MCP server 供 Claude Desktop 等客户端查询。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- LLM 自动把文档生成互链 wiki 并随新增文档更新
-- 输入/输出护栏：黑名单拒绝、无来源句子与数字标红、支持概率阈值标记
-- 内置 16 项 lint 自维护检查与自动修复，wiki 每次变更即 git 提交
-- 任意 OpenAI 兼容端点可配置，含关键词/向量/混合三种检索对比
+- 摄入与查询两阶段：LLM 写 wiki 页并建检索库，查询时混合检索后作答
+- 输入/输出护栏与逐句验证，每条回答附审计页显示检索片段与流程路径
+- 十六项 lint 检查发现矛盾、过期与无来源句子并自动修复安全项
+- 模型切换仅是设置项，兼容任何 OpenAI 端点，附 token 计量与评测脚本
 
 ## 适用场景
 
-- 把自有文档变成带引用、可问答的本地知识库
-- 构建 RAG 系统前在样本文档上试选模型与护栏
-- 通过 MCP 客户端（如 Claude Desktop）查询 wiki 内容
+- 把本地文档转成可提问、带引用的 wiki 知识库
+- 在正式开发前用自家文档原型测试不同模型与护栏
+- 通过 MCP 客户端（如 Claude Desktop）查询自己的 wiki
+- 对比关键词、向量与混合检索在同一批文档上的效果
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`RAG` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: **Karpathy's LLM Wiki as a local application, and a test bench for RAG systems with guardrails and verification.**
-> L30: - **An implementation of Karpathy's LLM Wiki.** An LLM turns your documents into a wiki of interlinked Markdown pag
-> L39: You give the application your documents. The LLM reads each document and writes a wiki. The wiki is a set of interl
+> L30: Harnessed LLM Wiki, called LLM Wiki in the rest of this page, is a wiki written by an LLM that runs inside a harnes
+> L39: - **An implementation of Karpathy's LLM Wiki.** An LLM turns your documents into a wiki of interlinked Markdown pag
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `68854458c5f3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `82cec1ca0e06` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/lukacf/meerkat) · 个人维护
 
-**面向开发者的多供应商 agent 运行时平台（Rust）**
+**为开发者提供的 Rust 多 agent 运行与编排平台**
 
-以 Rust workspace 组织的 agent 平台，包含四个产品：Core（agent 运行时，含 rkat CLI、REST/JSON-RPC/MCP 服务器与 Rust/Python/TypeScript/Web SDK）、Meta（身份、记忆、路由、审批与控制台）、Connect（集成发现安装）与 Forge（对话式打包 agent 应用，developer alpha）。运行时统一管理执行、事件、供应商、工具、持久化与多 agent 编排；内置 SQLite/JSONL 持久化，支持 realm 状态隔离、调度、WorkGraph 与 Ed25519 签名的 Mobpack。
+Meerkat 是一个开源、provider 无关的 AI agent 平台，以 Cargo workspace 组织为四个产品：Core（agent 运行时，含 rkat CLI、REST/JSON-RPC/MCP 服务器和 Rust/Python/TypeScript/Web SDK）、Meta（身份、记忆、路由、审批与控制台）、Connect（agent 主导的集成安装配置）、Forge（对话式打包 agent 应用，开发者 alpha）。运行时统一管理 agent 执行、工具、持久化与多 agent 编排（mobs），内置 SQLite/JSONL/内存三种存储，支持调度、WorkGraph、审批记录与自托管 OpenAI 兼容模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 一个运行时统一 agent 执行、工具、持久化与多 agent 编排
-- CLI、REST、JSON-RPC、MCP 及 Python/TypeScript/Web 多种接入面
-- 通过 OpenAI 兼容服务器注册自托管模型别名
-- 内置 SQLite 持久化、持久调度与审批审计记录
+- 单一代码库提供 CLI、REST、JSON-RPC、MCP 服务器与 Rust/Python/TypeScript/Web 四种 SDK
+- 支持 Anthropic/OpenAI/Gemini/Azure 与 OpenAI 兼容自托管模型的统一模型目录与回退
+- mobs 多 agent 团队编排：角色、预算、签名通信与可移植 Mobpack
+- durable 调度、WorkGraph、审批审计记录与 Ed25519 签名
 
 ## 适用场景
 
-- 在终端或 CI 中用 CLI 运行单个 agent 任务
-- 在应用中通过 SDK 嵌入 agent 能力
-- 编排多个共享状态与通信的协作 agent
-- 接入自托管 OpenAI 兼容模型服务
+- 在终端或 CI 中通过 rkat CLI 运行 agent 任务
+- 在自己的 Rust/Python/Node 应用中嵌入 agent 运行时
+- 运行一组协作的多 agent 系统并做调度与审批管理
+- 接入自托管的 OpenAI 兼容模型服务器
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3e5f6424c3d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d7c09aabfb2f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/nanxfu/aigc-studio) · [官网](https://aigc-studio-8rj.pages.dev/) · 个人维护 · 中文 README
 
-**本地桌面 AIGC 工作台：出图/视频/3D 与游戏素材加工**
+**本地 AIGC 桌面工作台：出图/视频/3D 到游戏素材交付**
 
-基于 Electron 的桌面 AIGC 创作客户端，覆盖灵感墙找图、文生图、局部重绘/扩图/放大、图生视频与图生 3D，并提供 8 项本地资产工坊（像素对齐、序列帧切片、PBR 拆解、SVG 转换等）。推理算力可在本机 GPU、Kaggle/Colab 免费额度、Vast.ai/SaladCloud 按秒云卡、私有 Worker 与商业 API 之间切换，作品与参数存本地。内置 MCP Server 暴露 14 个工具供 Cursor/Claude 等客户端调用。Windows 提供安装包，macOS/Linux 走源码。
+Electron 桌面客户端，免配 Python/PyTorch，安装包打开即用。覆盖灵感墙选图、提示词组词（内置 30,199 条双语标签）、局部重绘/扩图/放大、图生视频与图生 3D，以及像素对齐、序列帧切片、PBR 拆解等 8 项本地资产工坊。算力可插拔：本机 GPU（Vulkan/CUDA）、Kaggle/Colab 免费额度、按秒云卡、私有 Worker 或商业 API。限制：macOS/Linux 仅源码运行，Windows 未购代码签名证书，部分接入模型为非商用许可。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 项本地资产工坊：像素对齐、序列帧切片、PBR 材质拆解、SVG 矢量转换等
-- 算力按任务插拔：本机 GPU / Kaggle、Colab 免费额度 / 按秒云卡 / 商业 API
-- 内置 MCP Server（14 工具、4 工作流模板），支持配置写入 Cursor、Claude Desktop 等
-- 队列空闲自动关停云卡、云端实例退出前核验清零等费用护栏
+- 内置 MCP Server（14 工具 + 4 工作流模板），可写入 Cursor/Claude 等客户端配置
+- 按需切换算力：本机显卡 / Kaggle·Colab / Vast.ai·SaladCloud / 私有 Worker / 商业 API
+- 资产工坊 8 项工具本机离线运行，支持批量跑流水线并打包 ZIP
+- 作品、meta.json 与 API Key 全部留在本地，密钥经系统密钥库加密
 
 ## 适用场景
 
-- 零独显时用 Kaggle 免费额度试玩开源生图模型
-- 给独立游戏批量产出像素图、序列帧与 PBR 贴图
-- 在 Cursor / Claude 里通过 MCP 直接生成配图落到项目目录
+- 零独显电脑借助 Kaggle 免费额度试玩开源生图模型
+- 给独立游戏批量产出像素画、序列帧与 PBR 贴图
+- 在 Cursor 里通过 MCP 直接生图并落盘到项目目录
+- 一张图从生成、重绘到转视频/3D 在同一工作区完成
 
 ## 场景标签
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5985976b9399` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41d1fd158c38` · [字段定义](../../DATASET.md)*

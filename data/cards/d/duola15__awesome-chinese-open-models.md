@@ -2,9 +2,9 @@
 
 ⭐ 26 · 推送 2026-12-25 · [GitHub](https://github.com/duola15/awesome-chinese-open-models) · 组织维护 · 中文 README
 
-**中文开源 AI 模型策展索引：基准、硬件需求、部署与许可一表可查**
+**中文开源 AI 模型自动更新索引：含基准、硬件与许可信息**
 
-由 OpenModelMap 维护、每日自动更新的中文开源 AI 模型索引，宣称背后追踪约 2,800 个开源模型。README 以四张表组织 187 个模型：文本生成、视觉/多模态、图像生成、语音，每行给出组织、参数量、许可证、任务与下载量，并链接到经验证的基准、GPU 要求与部署命令数据。数据从 HuggingFace、ModelScope 等自动同步，经质量门控过滤变体与低质条目；网站 openmodelmap.com 生产运行，仓库数据可自由获取。README 未给出本地安装方式，主要交付物为清单与配套网站。
+由 OpenModelMap 维护的中文开源 AI 模型清单，以表格形式编目 187 个模型，按文本生成、视觉/多模态、图像生成、语音四类组织，每条记录组织、参数量、许可证、任务与下载量。数据每日从 HuggingFace、ModelScope 等来源自动生成并做质量过滤，与 openmodelmap.com 决策引擎配套，帮助开发者按硬件条件与基准数据选型。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 187 个模型按 4 类（文本/多模态/图像/语音）组织成表
-- 每条含组织、参数量、许可证、任务、下载量字段
-- 从 HuggingFace、ModelScope 自动每日更新并做质量门控
-- 链接基准数据、GPU 要求与部署命令
+- 187 个模型按文本生成、多模态、图像生成、语音四类组织
+- 每条含参数量、许可证、任务与下载量字段
+- 每日从 HuggingFace、ModelScope 自动更新并做质量过滤
+- 与 openmodelmap.com 网站配套，提供基准与硬件匹配数据链接
 
 ## 适用场景
 
-- 选型时查中文开源模型的许可证与参数规模
-- 按手头硬件筛选可运行的模型
-- 浏览语音识别/合成、图像生成领域的开源模型清单
+- 为中文开源模型选型查找参数、许可与下载量信息
+- 按硬件条件筛选可运行的模型
+- 了解开源语音识别、TTS 等各领域模型生态
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > A curated, auto-updated index of Chinese open-source AI models —
 > L13: This is the open-source index behind **OpenModelMap** (openmodelmap.com), an AI model decision engine for the Chine
-> L17: - **Auto-updated daily** from HuggingFace, ModelScope and more — quality-gated to filter out variants and garbage
+> L25: - 📝 Text Generation (50 models)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1535d51b39c0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9417d8e4f2fd` · [字段定义](../../DATASET.md)*

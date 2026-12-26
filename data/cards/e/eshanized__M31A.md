@@ -1,10 +1,10 @@
 # eshanized/M31A
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 个人维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 组织维护
 
-**给开发者的终端编码 agent：理解仓库、改代码并复核**
+**终端里的开源 AI 编码代理：读代码、改代码并复核结果**
 
-运行在终端的开源编码 agent，在打开的仓库中解释代码、追踪依赖、规划变更、编辑文件、执行命令并审查结果。执行受工作区信任、审批模式、策略与可选沙箱约束。内置静态依赖影响分析（M31A Impact，覆盖 TS/JS、JSON、Python），支持多 provider 路由（NVIDIA NIM 默认，另有 Groq、OpenRouter 等 8 种内置及自定义 OpenAI 兼容端点）、MCP 工具、LSP 客户端、子代理、Telegram 远程控制与无头 JSON 输出。MIT 许可，TypeScript 编写。
+以终端为主要界面的 TypeScript 编码代理，在打开的仓库中提供代码解释、依赖追踪、变更规划、文件编辑、命令执行与结果复核。通过工作区信任、审批模式、策略与可选沙箱控制工具执行。内置静态依赖影响分析（M31A Impact，覆盖 TypeScript/JavaScript/JSON/Python），支持多模型提供商路由与自定义 OpenAI 兼容端点、MCP 工具、专用子代理、会话恢复、Telegram 远程控制与 headless JSON 输出。MIT 许可，经 npm、平台二进制包或源码分发。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 静态依赖影响分析 /impact：确定性引擎加模型解读，输出 JSON 报告
-- 多 provider 路由：NVIDIA NIM 默认，Groq/OpenRouter/Cloudflare Workers AI 等 8 个内置及自定义 OpenAI 兼容端点
-- 会话恢复、检查点回退，可发现并延续 OpenCode 会话
-- MCP、Agent Skills、hooks、ACP 客户端接入与 Telegram 远程审批
+- 静态依赖影响分析：本地依赖图 + 确定性引擎 + 模型解读（--json 输出原始报告）
+- 多提供商路由：NVIDIA NIM（默认）、Groq、OpenRouter、TokenRouter、OrcaRouter、Cloudflare Workers AI 及自定义 OpenAI 兼容端点
+- 工作区信任、审批模式、策略与容器/OS 级沙箱控制工具执行
+- MCP 服务器、原生 LSP 客户端、子代理/实验性代理团队、Telegram 远程控制
 
 ## 适用场景
 
-- 让 agent 解释陌生代码库并追踪请求路径
-- 在共享模块或导出符号变更前评估影响范围
-- 审批模式下让 agent 做最小修改并运行相关测试
-- 通过 Telegram 远程处理权限请求与后台任务
+- 在陌生仓库中让 AI 解释认证流程并追踪请求路径
+- 修改共享模块前评估变更对依赖方的影响
+- 通过 Telegram 远程批准代理的权限请求
+- 用 headless JSON 输出把代理嵌入脚本与后台任务
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L31: M31A is an open-source coding agent that runs in your terminal and works in the
-> L37: M31A is written in TypeScript and released under the MIT License. It works with
-> L67: - **A model provider account:** M31A uses NVIDIA NIM by default. You can use
+> L6:  A terminal-based coding agent for understanding repositories, making changes, and checking the work.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `701c6fb290eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `82762cef927c` · [字段定义](../../DATASET.md)*

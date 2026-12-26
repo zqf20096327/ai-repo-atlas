@@ -2,9 +2,9 @@
 
 ⭐ 112 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alexvilelabah/bah-browser) · 个人维护
 
-**自然语言驱动网页操作的 Electron 浏览器 agent，支持云端与本地模型**
+**开源 AI 浏览器：自然语言指令让 AI 代为操作网页**
 
-基于 Electron/Chromium 的浏览器应用：用户输入自然语言命令后，agent 通过 ReAct 循环读取页面（DOM 编号元素与 OCR）、调用结构化工具（click_ref/fill_ref/navigate 等）直至任务完成，点击经由 Chromium sendInputEvent 产生真实鼠标事件。图像生成免 key 开箱即用；聊天与自主 agent 需 DeepSeek/Mistral/NVIDIA NIM 的 key，或本地 Ollama 离线运行。敏感操作（支付/删除/输卡号）前强制请求用户确认，单命令上限 25 步。Windows/macOS 提供安装包，macOS 版未签名且暂无自动更新。
+基于 Electron + Chromium 的完整浏览器，侧边 AGENT 面板接受自然语言命令，AI 通过 ReAct 循环逐步执行：读取页面 DOM、编号交互元素与 OCR，调用 click_ref/fill_ref/navigate 等结构化工具，点击经由 Chromium sendInputEvent 触发真实鼠标事件。支持逐标签页独立对话、零 token 的一次性技能（批量开视频、按台词跳转、用字幕聊 YouTube）、广告拦截与每日更新的 Safe Browsing。AI 侧图像生成免 key，对话与 agent 需 DeepSeek/Mistral/NVIDIA NIM key 或本地 Ollama。敏感操作前强制请求确认，单命令 25 步上限。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- ReAct 循环 agent：DOM 优先点击，文本/坐标回退，支持 iframe 内元素
-- 云端（DeepSeek/Mistral/NVIDIA NIM）与本地离线（Ollama）双路径
-- 每标签页独立会话记忆，另有一批零 token 的一次性技能
-- 敏感操作确认闸门、立即停止、被验证的填写结果检查
+- ReAct 循环 agent，DOM 优先 + 文本 + 坐标三级点击回退
+- 图像生成开箱即用免 key；对话/agent 支持 DeepSeek、Mistral、NVIDIA NIM 云端或 Ollama 本地离线
+- 真实 Chromium 鼠标事件（sendInputEvent），兼容 React/Vue/反爬站点，支持 iframe 内元素
+- 敏感操作（支付/购买/删除/卡号）在所有路径上先暂停请求用户确认
 
 ## 适用场景
 
-- 用一句自然语言让 AI 替我完成网页上的多步操作
-- 离线环境下用本地 Ollama 模型驱动浏览器自动化
-- 每个标签页与 AI 单独对话讨论当前页面内容
-- 在真实登录会话中让 agent 执行浏览任务并保留敏感操作确认权
+- 用一句话让 AI 代我打开邮箱清理垃圾邮件这类网页操作
+- 不想给 key 时用本地 Ollama 离线跑浏览器 agent
+- 同时开多个视频、跳到多视频里某句台词出现的位置
+- 带广告拦截与恶意域名提示的日常浏览器使用
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L5:  AI browser — type in plain language, and the AI autonomously operates the web for you.
 > L13: > You give natural-language commands ("open gmail and delete the spam") and the AI operates the browser in your pla
-> L55: - **AGENT panel** on the side: type a command → the AI decides step by step until it's done
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `387a557260f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `90b9a45d8065` · [字段定义](../../DATASET.md)*

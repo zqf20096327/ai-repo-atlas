@@ -1,10 +1,10 @@
 # tchivs/gsd-omp
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tchivs/gsd-omp) · [官网](https://github.com/tchivs/gsd-omp#readme) · 个人维护 · 中文 README
+⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tchivs/gsd-omp) · [官网](https://github.com/tchivs/gsd-omp#readme) · 个人维护
 
-**把 GSD 编排系统接入 Oh My Pi 的第三方宿主插件**
+**面向 GSD 编排系统的 Oh My Pi 宿主插件，提供斜杠命令与代理投影**
 
-独立维护的 Oh My Pi（OMP）宿主插件，将 OMP 的扩展、命令、事件、任务与文件系统接口通过公开 Host-Integration SDK（协议版本 1）绑定到 GSD 可嵌入编排系统：注册 39 个核心斜杠命令与 gsd_invoke 工具，覆盖项目生命周期、阶段规划、执行验证、质量审计、发布等流程；在支持 Goal Mode 的宿主上映射可选目标状态。模型路由声明为 passive，OMP 为模型权威，插件不做按 agent 桥接。需 Node.js 24+ 与支持 ExtensionAPI 的 OMP，通过 npm 全局安装 tarball。
+独立维护的第三方 Oh My Pi 宿主插件，通过 Host-Integration SDK 协议版本 1 将 OMP 的扩展、命令、事件、任务和文件系统接口绑定到 GSD Embeddable Orchestration System。安装后向 OMP 投影托管的扩展、代理与技能，注册 39 个核心斜杠命令和 gsd_invoke 工具，覆盖项目初始化、阶段规划、执行验证、质量审计到发布回滚的全生命周期。在支持 Goal Mode 的宿主上可选镜像目标状态；模型路由声明为 passive，以 OMP 为模型权威。要求 Node.js 24+ 与 GSD Core 1.25.0+。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 注册 39 个核心斜杠命令与 gsd_invoke 结构化工具
-- 通过 Host-Integration SDK 协议版本 1 绑定 OMP 原生接口
-- 支持 Goal Mode 状态映射（宿主不支持时其余功能仍可用）
-- 提供 install/uninstall/doctor/descriptor/update CLI 与多级 locale 解析
+- 注册 39 个斜杠命令与 gsd_invoke 工具，覆盖项目全生命周期
+- 通过 SDK 协议 v1 绑定 OMP 原生扩展、命令、事件、任务与文件系统接口
+- 可选 Goal Mode 状态镜像（目标、状态、token 预算）
+- 模型路由为 passive 模式，OMP 是模型权威
 
 ## 适用场景
 
-- 在 Oh My Pi 中使用 GSD 的阶段规划与验证工作流
-- 通过斜杠命令管理项目生命周期与质量审计
-- 让 GSD 与 OMP 的会话、任务、上下文压缩机制协同运行
+- 在 Oh My Pi 中使用斜杠命令驱动 GSD 的阶段规划与执行工作流
+- 自动化执行 AI 编码代理的项目阶段推进与验证
+- 用 gsd-omp doctor 校验插件安装与协议版本
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`工作流自动化` `编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: `gsd-omp` is an independently maintained Oh My Pi host plugin for the GSD Embeddable Orchestration System. It binds
-> L65: The plugin also registers the `gsd_invoke` tool for structured access to the public `gsd-tools` CLI.
+> L69: The plugin registers 39 core slash commands and the `gsd_invoke` tool. OMP also receives any additional `gsd-*` ski
+> L225: The plugin declares `modelMode: 'passive'`, meaning **OMP is the model authority and GSD defers**. This is intenti
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `b4772f571bd3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `316173eaba14` · [字段定义](../../DATASET.md)*
