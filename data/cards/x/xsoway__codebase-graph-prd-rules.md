@@ -1,6 +1,6 @@
 # xsoway/codebase-graph-prd-rules
 
-⭐ 64 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xsoway/codebase-graph-prd-rules) · [官网](https://xsoway.github.io/codebase-graph-prd-rules/) · 个人维护 · 中文 README
+⭐ 63 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/xsoway/codebase-graph-prd-rules) · [官网](https://xsoway.github.io/codebase-graph-prd-rules/) · 个人维护 · 中文 README
 
 **给 AI agent 用的技能包：把代码库转成可溯源的业务规则文档**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xsoway/codebase-graph-prd-rules 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26"]
     y-axis "stars" 57 --> 65
-    line [58, 59, 58, 61, 62, 64, 64]
+    line [58, 59, 58, 61, 62, 64, 63]
 ```
 
-2026-11-26 58 → 2026-12-25 64（+6）
+2026-11-27 58 → 2026-12-26 63（+5）
 
 
 ---

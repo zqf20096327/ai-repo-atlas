@@ -1,6 +1,6 @@
 # davidedadde/apprendimy
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidedadde/apprendimy) · [官网](https://apprendimy.vercel.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/davidedadde/apprendimy) · [官网](https://apprendimy.vercel.app) · 个人维护
 
 **开源 AI 学习平台：把一个提示词变成带视频、测验和 AI 导师的课程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidedadde/apprendimy 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "davidedadde/apprendimy 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 10]
 ```
 
-2026-12-24 10 → 2026-12-25 11（+1）
+2026-12-24 10 → 2026-12-26 10（+0）
 
 
 ---

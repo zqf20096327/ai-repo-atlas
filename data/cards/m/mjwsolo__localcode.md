@@ -1,6 +1,6 @@
 # mjwsolo/localcode
 
-⭐ 220 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
+⭐ 220 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mjwsolo/localcode) · [官网](https://mjwsolo.github.io/localcode/) · 个人维护
 
 **在 Mac 上用本地模型执行 agentic 编码任务的 CLI**
 
@@ -46,13 +46,13 @@ LocalCode 是一个运行在 Apple Silicon Mac 上的 agentic 编码 CLI：读�
 
 ```mermaid
 xychart-beta
-    title "mjwsolo/localcode 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    title "mjwsolo/localcode 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 218 --> 221
-    line [219, 220]
+    line [219, 220, 220]
 ```
 
-2026-12-23 219 → 2026-12-25 220（+1）
+2026-12-23 219 → 2026-12-26 220（+1）
 
 
 ---

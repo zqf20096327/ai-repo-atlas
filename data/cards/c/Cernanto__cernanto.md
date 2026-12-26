@@ -42,6 +42,18 @@ Cernanto 是一种面向 AI agent 与工作流的编程语言：用户以纯英�
 > L29: In a **compiled agent**, code decides when to act. In a **loop agent**, a model can choose the next tool as new evi
 > L147: 1. **Edit the English.** The compiler reads the program and its dependencies. For a change, it can update the Type
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Cernanto/cernanto 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 47 --> 49
+    line [48, 48]
+```
+
+2026-12-25 48 → 2026-12-26 48（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d34c5c32955e` · [字段定义](../../DATASET.md)*

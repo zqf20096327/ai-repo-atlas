@@ -1,6 +1,6 @@
 # PerforatedAI/PerforatedAI
 
-⭐ 241 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerforatedAI/PerforatedAI) · 组织维护
+⭐ 241 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerforatedAI/PerforatedAI) · 组织维护
 
 **给 PyTorch 训练加人工树突的训练增强库**
 
@@ -46,12 +46,12 @@ Apache 2.0 开源的 Python 库 perforatedai：在已有 PyTorch 网络中自动
 ```mermaid
 xychart-beta
     title "PerforatedAI/PerforatedAI 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-12", "2026-12-26"]
     y-axis "stars" 240 --> 243
     line [241, 242, 241, 241]
 ```
 
-2026-11-26 241 → 2026-12-25 241（+0）
+2026-11-27 241 → 2026-12-26 241（+0）
 
 
 ---

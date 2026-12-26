@@ -1,6 +1,6 @@
 # imphillip/SoulTavern
 
-⭐ 24 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/imphillip/SoulTavern) · [官网](https://soul.tavern.host/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-05-11 · [GitHub](https://github.com/imphillip/SoulTavern) · [官网](https://soul.tavern.host/) · 个人维护 · 中文 README
 
 **把 SillyTavern V2 角色卡转换为 SOUL.md 人格文件的 agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "imphillip/SoulTavern 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 21 --> 25
-    line [22, 24, 24]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 24, 25]
 ```
 
-2026-11-26 22 → 2026-12-25 24（+2）
+2026-11-27 22 → 2026-12-26 25（+3）
 
 
 ---

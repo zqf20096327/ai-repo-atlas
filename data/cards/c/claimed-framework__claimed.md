@@ -46,12 +46,12 @@ CLAIMED 框架的核心项目 C3：以 Jupyter notebook、Python 或 R 脚本为
 ```mermaid
 xychart-beta
     title "claimed-framework/claimed 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 2301 --> 2303
     line [2302, 2302]
 ```
 
-2026-11-26 2,302 → 2026-12-25 2,302（+0）
+2026-11-27 2,302 → 2026-12-26 2,302（+0）
 
 
 ---

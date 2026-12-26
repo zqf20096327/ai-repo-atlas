@@ -1,6 +1,6 @@
 # ethanplusai/tempu
 
-⭐ 185 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
+⭐ 190 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
 
 **macOS 开源 DAW：用编程 Agent 编曲的多轨编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ethanplusai/tempu 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 107 --> 192
-    line [114, 128, 150, 166, 185]
+    title "ethanplusai/tempu 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 107 --> 197
+    line [114, 128, 150, 166, 185, 190]
 ```
 
-2026-12-21 114 → 2026-12-25 185（+71）
+2026-12-21 114 → 2026-12-26 190（+76）
 
 
 ---

@@ -1,6 +1,6 @@
 # apimarthu2fpeug/ollama-alternatives
 
-⭐ 81 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/apimarthu2fpeug/ollama-alternatives) · [官网](https://go.apimart.ai/k-b317c6) · 组织维护
+⭐ 81 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/apimarthu2fpeug/ollama-alternatives) · [官网](https://go.apimart.ai/k-b317c6) · 组织维护
 
 **开发者通过一个 OpenAI 兼容密钥调用 APIMart 上的图像生成模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "apimarthu2fpeug/ollama-alternatives 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 80 --> 82
     line [81, 81]
 ```
 
-2026-11-26 81 → 2026-12-25 81（+0）
+2026-11-27 81 → 2026-12-26 81（+0）
 
 
 ---

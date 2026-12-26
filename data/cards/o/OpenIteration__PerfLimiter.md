@@ -1,6 +1,6 @@
 # OpenIteration/PerfLimiter
 
-⭐ 5 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/OpenIteration/PerfLimiter) · [官网](https://openiteration.github.io/PerfLimiter/) · 个人维护
+⭐ 5 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OpenIteration/PerfLimiter) · [官网](https://openiteration.github.io/PerfLimiter/) · 个人维护
 
 **给 Apple Silicon Mac 用户的菜单栏 CPU/GPU 性能限制与监控工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OpenIteration/PerfLimiter 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-21 3 → 2026-12-25 5（+2）
+2026-12-21 3 → 2026-12-26 5（+2）
 
 
 ---

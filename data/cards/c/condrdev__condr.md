@@ -1,6 +1,6 @@
 # condrdev/condr
 
-⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护 · 中文 README
+⭐ 65 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/condrdev/condr) · [官网](https://condr.dev) · 个人维护 · 中文 README
 
 **多编码代理的统一工作区：断线不中断，随时接续**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "condrdev/condr 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 65
-    line [13, 17, 18, 19, 27, 61]
+    title "condrdev/condr 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 8 --> 70
+    line [13, 17, 18, 19, 27, 61, 65]
 ```
 
-2026-11-26 13 → 2026-12-25 61（+48）
+2026-11-27 13 → 2026-12-26 65（+52）
 
 
 ---

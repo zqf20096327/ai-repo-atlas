@@ -41,6 +41,18 @@
 > L23: **Web scraping MCP server and API: any public URL to clean Markdown. No API key needed to start.**
 > L46: - **Web data inside your agent.** Connect Claude Code, Cursor, OpenCode or Codex through MCP, or build with REST, T
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "77777R7/Octocrawl 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-25 10 → 2026-12-26 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e0fec84e16cd` · [字段定义](../../DATASET.md)*

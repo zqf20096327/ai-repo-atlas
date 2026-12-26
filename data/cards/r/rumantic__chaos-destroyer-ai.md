@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "rumantic/chaos-destroyer-ai 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    title "rumantic/chaos-destroyer-ai 星数(近 3 点)"
+    x-axis ["2026-12-19", "2026-12-25", "2026-12-26"]
     y-axis "stars" 98 --> 101
-    line [100, 99]
+    line [100, 99, 99]
 ```
 
-2026-12-19 100 → 2026-12-25 99（-1）
+2026-12-19 100 → 2026-12-26 99（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tisfeng/Easydict
 
-⭐ 15,732 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
+⭐ 15,750 · Swift · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
 
 **给 macOS 用户的免费词典翻译应用，集成 20+ 查询翻译服务**
 
@@ -46,13 +46,13 @@ Easydict 是一款面向 macOS 的免费开源词典与翻译应用。用户可�
 
 ```mermaid
 xychart-beta
-    title "tisfeng/Easydict 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 15695 --> 15735
-    line [15698, 15708, 15721, 15732]
+    title "tisfeng/Easydict 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15693 --> 15755
+    line [15698, 15708, 15721, 15732, 15750]
 ```
 
-2026-12-21 15,698 → 2026-12-25 15,732（+34）
+2026-12-21 15,698 → 2026-12-26 15,750（+52）
 
 
 ---

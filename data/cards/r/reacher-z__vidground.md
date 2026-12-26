@@ -1,6 +1,6 @@
 # reacher-z/vidground
 
-⭐ 51 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/reacher-z/vidground) · [官网](https://arxiv.org/abs/2604.05117) · 个人维护
 
 **视频问答数据集的纯文本探针过滤库：剔除无需看视频即可作答的样本**
 
@@ -46,12 +46,12 @@ VidGround 是论文《Watch Before You Answer: Learning from Visually Grounded P
 ```mermaid
 xychart-beta
     title "reacher-z/vidground 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 50 --> 59
     line [58, 54, 51, 51]
 ```
 
-2026-11-26 58 → 2026-12-25 51（-7）
+2026-11-27 58 → 2026-12-26 51（-7）
 
 
 ---

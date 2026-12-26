@@ -1,6 +1,6 @@
 # OmkarSolat-17/OmkarSolat-17
 
-⭐ 3 · 推送 2026-12-24 · [GitHub](https://github.com/OmkarSolat-17/OmkarSolat-17) · 个人维护
+⭐ 3 · 推送 2026-12-25 · [GitHub](https://github.com/OmkarSolat-17/OmkarSolat-17) · 个人维护
 
 **AI/ML 学生的个人 GitHub 主页：项目与贡献索引**
 
@@ -39,6 +39,18 @@ Omkar Solat 的个人资料页，汇总其公开仓库与项目：MovieLens 100K
 
 > L12: ### About Me
 > L36: ### 🚀 Featured Projects
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "OmkarSolat-17/OmkarSolat-17 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

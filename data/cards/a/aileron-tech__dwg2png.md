@@ -1,6 +1,6 @@
 # aileron-tech/dwg2png
 
-⭐ 17 · Rust · 推送 2026-11-24 · [GitHub](https://github.com/aileron-tech/dwg2png) · 组织维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/aileron-tech/dwg2png) · 组织维护
 
 **把 DWG/DXF/SVG 图纸转成供 RAG 与视觉模型使用的可检索文件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aileron-tech/dwg2png 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

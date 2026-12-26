@@ -41,6 +41,18 @@
 > L9: ## Benchmarks (391)
 > L11: - Agent Memory (83) — Recall past chats.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "H20Zhang/Awesome-Agent-Benchmarks 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-25 25 → 2026-12-26 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ac5fe0aa0940` · [字段定义](../../DATASET.md)*

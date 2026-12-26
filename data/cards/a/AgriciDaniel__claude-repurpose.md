@@ -1,6 +1,6 @@
 # AgriciDaniel/claude-repurpose
 
-⭐ 186 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-repurpose) · [官网](https://agricidaniel.com/blog/ai-marketing-automation-stack) · 个人维护
+⭐ 187 · Python · MIT · 推送 2026-04-10 · [GitHub](https://github.com/AgriciDaniel/claude-repurpose) · [官网](https://agricidaniel.com/blog/ai-marketing-automation-stack) · 个人维护
 
 **Claude Code 技能：把一份内容改写为 10+ 平台的原生帖子**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/claude-repurpose 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 179 --> 187
-    line [180, 181, 182, 183, 184, 185, 186, 186]
+    title "AgriciDaniel/claude-repurpose 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 180 --> 188
+    line [181, 182, 183, 184, 185, 186, 187]
 ```
 
-2026-11-26 180 → 2026-12-25 186（+6）
+2026-11-27 181 → 2026-12-26 187（+6）
 
 
 ---

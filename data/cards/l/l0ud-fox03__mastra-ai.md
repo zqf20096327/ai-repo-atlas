@@ -1,6 +1,6 @@
 # l0ud-fox03/mastra-ai
 
-⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/l0ud-fox03/mastra-ai) · [官网](https://l0ud-fox03.github.io/mastra-ai/) · 个人维护
+⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/l0ud-fox03/mastra-ai) · [官网](https://l0ud-fox03.github.io/mastra-ai/) · 个人维护
 
 **TypeScript 框架：开发者构建 AI agent、工作流与 RAG**
 
@@ -44,13 +44,13 @@ Mastra AI 是一个开源 TypeScript 框架，用于构建 AI agent、编排工�
 
 ```mermaid
 xychart-beta
-    title "l0ud-fox03/mastra-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 193
-    line [45, 180]
+    title "l0ud-fox03/mastra-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 278
+    line [45, 180, 257]
 ```
 
-2026-12-24 45 → 2026-12-25 180（+135）
+2026-12-24 45 → 2026-12-26 257（+212）
 
 
 ---

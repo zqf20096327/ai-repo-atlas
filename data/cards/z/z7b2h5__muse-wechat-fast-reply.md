@@ -41,6 +41,18 @@
 > L37: 基于上游项目 DONGH4O/wechat-ilink-bridge（MIT，见 LICENSE；上游原 README 附于文末）。本仓库在上游 0.2.0 基础上加了本地适配层与一组速度/可靠性优化。
 > L97: WeChat-iLink Bridge（`wxb`）是一个面向 AI Agent 的微信 iLink 本地桥接 CLI。当前源码版本为 `0.2.0`：`wxb send` 支持文本、文件、图片和可选 typing 状态，`wxb
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "z7b2h5/muse-wechat-fast-reply 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-25 12 → 2026-12-26 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `58857e5ea343` · [字段定义](../../DATASET.md)*

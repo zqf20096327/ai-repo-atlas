@@ -1,6 +1,6 @@
 # LamantinAI/kaeru
 
-⭐ 101 · Rust · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/LamantinAI/kaeru) · 组织维护
+⭐ 101 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/LamantinAI/kaeru) · 组织维护
 
 **面向 LLM agent 的跨 agent 认知记忆引擎，本地优先可云共享**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LamantinAI/kaeru 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 91 --> 102
-    line [92, 93, 94, 97, 98, 99, 101, 101]
+    title "LamantinAI/kaeru 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 92 --> 102
+    line [93, 94, 97, 98, 99, 101, 101]
 ```
 
-2026-11-26 92 → 2026-12-25 101（+9）
+2026-11-27 93 → 2026-12-26 101（+8）
 
 
 ---

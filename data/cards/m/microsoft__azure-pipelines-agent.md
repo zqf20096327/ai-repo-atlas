@@ -1,6 +1,6 @@
 # microsoft/azure-pipelines-agent
 
-⭐ 1,927 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/azure-pipelines-agent) · 组织维护
+⭐ 1,927 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/azure-pipelines-agent) · 组织维护
 
 **为 Azure Pipelines 提供跨平台构建与发布的运行代理**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/azure-pipelines-agent 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-25"]
+    title "microsoft/azure-pipelines-agent 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-18", "2026-12-25", "2026-12-26"]
     y-axis "stars" 1926 --> 1933
-    line [1930, 1931, 1932, 1931, 1930, 1929, 1928, 1927]
+    line [1930, 1931, 1932, 1931, 1930, 1929, 1928, 1927, 1927]
 ```
 
-2026-11-26 1,930 → 2026-12-25 1,927（-3）
+2026-11-27 1,930 → 2026-12-26 1,927（-3）
 
 
 ---

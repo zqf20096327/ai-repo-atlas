@@ -1,6 +1,6 @@
 # JS-banana/deals
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JS-banana/deals) · [官网](https://deals.laifuyou.com) · 个人维护 · 中文 README
 
 **中英双语软件优惠目录：比价格、优惠码与截止日期**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JS-banana/deals 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

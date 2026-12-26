@@ -1,6 +1,6 @@
 # JPeetz/Hermes-Studio
 
-⭐ 437 · TypeScript · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/JPeetz/Hermes-Studio) · [官网](https://github.com/JPeetz/Hermes-Studio) · 个人维护
+⭐ 438 · TypeScript · NOASSERTION · 推送 2026-07-03 · [GitHub](https://github.com/JPeetz/Hermes-Studio) · [官网](https://github.com/JPeetz/Hermes-Studio) · 个人维护
 
 **本地 Hermes Agent 的自托管 Web 管理面板与多代理编排工作台**
 
@@ -46,12 +46,12 @@ Hermes Studio 是面向 NousResearch Hermes Agent 的开源自托管 Web UI 与�
 ```mermaid
 xychart-beta
     title "JPeetz/Hermes-Studio 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 426 --> 438
-    line [428, 429, 427, 428, 431, 432, 433, 434, 435, 436, 437, 437]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-17", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 426 --> 439
+    line [428, 429, 427, 428, 431, 432, 433, 434, 435, 436, 437, 438]
 ```
 
-2026-11-26 428 → 2026-12-25 437（+9）
+2026-11-27 428 → 2026-12-26 438（+10）
 
 
 ---

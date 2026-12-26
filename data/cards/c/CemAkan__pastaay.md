@@ -1,6 +1,6 @@
 # CemAkan/pastaay
 
-⭐ 58 · Go · MIT · 推送 2026-05-29 · [GitHub](https://github.com/CemAkan/pastaay) · 个人维护
+⭐ 58 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CemAkan/pastaay) · 个人维护
 
 **Go 混沌工程工具包：多协议故障注入 + AI SRE 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CemAkan/pastaay 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 57 --> 60
     line [59, 58, 58]
 ```
 
-2026-11-26 59 → 2026-12-25 58（-1）
+2026-11-27 59 → 2026-12-26 58（-1）
 
 
 ---

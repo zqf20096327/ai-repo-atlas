@@ -40,6 +40,18 @@
 > L11: A clean, modular, beginner-to-intermediate PyTorch implementation of **Efficient Neural Architecture Search (ENAS)*
 > L145:  - `run_rnn_enas_demo` & `run_micro_cnn_enas_demo`: Self-contained CPU-friendly demos running full search, archite
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hoangquan-ai/Efficient-Neural-Architecture-Search 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `64a1eca91720` · [字段定义](../../DATASET.md)*

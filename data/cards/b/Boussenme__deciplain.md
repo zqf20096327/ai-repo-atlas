@@ -1,6 +1,6 @@
 # Boussenme/deciplain
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Boussenme/deciplain) · [官网](https://deciplain.boussen.me) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Boussenme/deciplain) · [官网](https://deciplain.boussen.me) · 个人维护
 
 **桌面应用：Guide 与 Architect 两个角色协作处理你的软件项目**
 
@@ -46,12 +46,12 @@ Deciplain 是开源桌面应用，提供 Guide（对话伙伴）与 Architect（
 ```mermaid
 xychart-beta
     title "Boussenme/deciplain 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # txp666/PageBridge
 
-⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/txp666/PageBridge) · [官网](https://pagebridge.modusignal.cn/) · 个人维护 · 中文 README
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/txp666/PageBridge) · [官网](https://pagebridge.modusignal.cn/) · 个人维护 · 中文 README
 
 **Mac/Win 原生 PDF 翻译阅读与 AI 问答工作区**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "txp666/PageBridge 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 15 --> 22
-    line [16, 17, 18, 20, 21, 21]
+    title "txp666/PageBridge 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 16 --> 22
+    line [17, 18, 20, 21, 21]
 ```
 
-2026-11-26 16 → 2026-12-25 21（+5）
+2026-11-27 17 → 2026-12-26 21（+4）
 
 
 ---

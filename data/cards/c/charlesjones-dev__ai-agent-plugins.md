@@ -1,6 +1,6 @@
 # charlesjones-dev/ai-agent-plugins
 
-⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
 
 **面向开发者的 Claude Code 插件集：git 工作流与代码审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "charlesjones-dev/ai-agent-plugins 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-26 37 → 2026-12-25 37（+0）
+2026-11-27 37 → 2026-12-26 37（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # parlance-zz/dualdiffusion
 
-⭐ 97 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/parlance-zz/dualdiffusion) · [官网](https://www.g-diffuser.com/dualdiffusion/) · 个人维护
+⭐ 97 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/parlance-zz/dualdiffusion) · [官网](https://www.g-diffuser.com/dualdiffusion/) · 个人维护
 
 **基于扩散模型的电子游戏配乐音乐生成模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "parlance-zz/dualdiffusion 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-26"]
     y-axis "stars" 93 --> 98
     line [94, 95, 96, 97, 97]
 ```
 
-2026-11-26 94 → 2026-12-25 97（+3）
+2026-11-27 94 → 2026-12-26 97（+3）
 
 
 ---

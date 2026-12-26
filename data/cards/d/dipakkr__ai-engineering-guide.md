@@ -1,6 +1,6 @@
 # dipakkr/ai-engineering-guide
 
-⭐ 37 · Python · 推送 2026-08-10 · [GitHub](https://github.com/dipakkr/ai-engineering-guide) · [官网](https://dipakkr.github.io/ai-engineering-guide/) · 个人维护
+⭐ 38 · Python · 推送 2026-08-10 · [GitHub](https://github.com/dipakkr/ai-engineering-guide) · [官网](https://dipakkr.github.io/ai-engineering-guide/) · 个人维护
 
 **面向工程师的 AI 工程实践指南：LLM/RAG/Agent/Evals/生产运维**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dipakkr/ai-engineering-guide 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 29 --> 38
-    line [30, 31, 32, 33, 34, 35, 36, 37, 37]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 29 --> 39
+    line [30, 31, 32, 33, 34, 35, 36, 37, 38]
 ```
 
-2026-11-26 30 → 2026-12-25 37（+7）
+2026-11-27 30 → 2026-12-26 38（+8）
 
 
 ---

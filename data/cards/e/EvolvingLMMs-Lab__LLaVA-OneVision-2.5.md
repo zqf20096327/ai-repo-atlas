@@ -1,10 +1,10 @@
 # EvolvingLMMs-Lab/LLaVA-OneVision-2.5
 
-⭐ 1,304 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5) · 组织维护 · 中文 README
+⭐ 1,319 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5) · 组织维护 · 中文 README
 
-**面向研究者的全开源多模态模型训练框架与模型/数据发布**
+**开源多模态模型家族：数据、代码、权重全量发布**
 
-LLaVA-OneVision 系列的官方训练仓库：发布 4B/9B 等多模态模型权重、5 个配套数据集、视觉编码器与完整训练代码，支持单图、多图、视频输入及最高 30 fps 的流式视频理解（fork-and-commit 双工推理、APC 编码流 token 化）。训练侧提供 Megatron-Core 单节点/多节点启动脚本、HF↔Megatron 权重转换和可选训练加速 preset，通过 Docker 容器运行。适合需要复现或继续训练多模态模型的团队。
+LLaVA-OneVision 系列的最新版本，提供 4B/9B 指令模型，支持单图、多图与视频输入，可在同一权重与聊天模板下运行离线与流式（最高 30 fps）视频模式。核心机制包括基于编解码码流的 APC 视觉 token 化、fork-and-commit 双工流式推理，以及离线/在线统一训练方案。仓库同时发布 5 个数据集、视觉编码器权重、Megatron-Core 训练脚本与 HF↔Megatron 权重转换工具，训练脚本为单节点 demo，多节点通过环境变量配置。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ LLaVA-OneVision 系列的官方训练仓库：发布 4B/9B 等多模态模型权
 
 ## 能力要点
 
-- 发布 4B/9B 等模型权重、5 个训练数据集与完整训练代码
-- 支持单图、多图、视频与全帧率流式视频理解（同权重同模板）
-- 提供 Megatron-Core 单节点 demo 训练脚本与 HF 权重互转脚本
-- 提供可选的训练加速 preset（Blackwell/Hopper 架构）
+- 4B/9B 模型支持图像、离线视频与流式视频（最高 30 fps）的统一输入
+- APC 编解码流 token 化：按码流位成本做时间分配与峰值帧选择
+- fork-and-commit 推理：父进程持续感知，子进程生成完整答案
+- 发布 5 个数据集、编码器权重、训练代码与权重转换脚本
 
 ## 适用场景
 
-- 复现或微调 LLaVA-OneVision 系列多模态模型
-- 使用 released 数据集做视频/图像理解相关的训练研究
-- 基于流式视频能力构建实时视频问答实验
+- 训练或复现支持流式视频理解的多模态模型
+- 对长视频、文档 OCR、3D 空间推理做基准评测
+- 基于发布的指令数据集做继续训练
 
 ## 场景标签
 
-`多模态` `模型训练` `微调` · 领域:感知与多模态
+`多模态` `模型训练` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: **A Unified Vision Multimodal Model — Fully Open: Data, Code, and Weights**
 > L23: **LLaVA-OneVision-2.5** is the latest release of the family. LLaVA-OneVision-2.5-4B-Instruct and LLaVA-OneVision-2.
-> L104: All training launch scripts in this repository are **single-node demo scripts** (multi-node training is supported 
+> L39: ### 🚀 Fully Open, Reproducible from Day One
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "EvolvingLMMs-Lab/LLaVA-OneVision-2.5 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1248 --> 1309
-    line [1253, 1255, 1256, 1258, 1259, 1260, 1261, 1262, 1263, 1266, 1270, 1274, 1277, 1278, 1279, 1281, 1294, 1304]
+    title "EvolvingLMMs-Lab/LLaVA-OneVision-2.5 星数(近 19 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1247 --> 1325
+    line [1253, 1255, 1256, 1258, 1259, 1260, 1261, 1262, 1263, 1266, 1270, 1274, 1277, 1278, 1279, 1281, 1294, 1304, 1319]
 ```
 
-2026-11-26 1,253 → 2026-12-25 1,304（+51）
+2026-11-27 1,253 → 2026-12-26 1,319（+66）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `5b54cb3380cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f9f73fec799e` · [字段定义](../../DATASET.md)*

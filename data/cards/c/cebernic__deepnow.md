@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cebernic/deepnow 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 52 --> 55
-    line [54, 53, 53]
+    title "cebernic/deepnow 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 52 --> 54
+    line [53, 53]
 ```
 
-2026-11-26 54 → 2026-12-25 53（-1）
+2026-11-27 53 → 2026-12-26 53（+0）
 
 
 ---

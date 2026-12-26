@@ -1,6 +1,6 @@
 # JKHeadley/instar
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
 
 **给已有 Claude Code/Codex 订阅的用户：带记忆与调度的持久 agent**
 
@@ -47,12 +47,12 @@ Instar 将对话式 AI 转为可长期协作的 agent：每个会话运行为真
 ```mermaid
 xychart-beta
     title "JKHeadley/instar 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
     y-axis "stars" 85 --> 88
     line [86, 87, 87]
 ```
 
-2026-11-26 86 → 2026-12-25 87（+1）
+2026-11-27 86 → 2026-12-26 87（+1）
 
 
 ---

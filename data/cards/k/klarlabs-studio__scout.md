@@ -1,6 +1,6 @@
 # klarlabs-studio/scout
 
-⭐ 14 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/klarlabs-studio/scout) · [官网](https://klarlabs-studio.github.io/scout/) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/klarlabs-studio/scout) · [官网](https://klarlabs-studio.github.io/scout/) · 组织维护
 
 **单二进制浏览器自动化工具：CLI/MCP 服务器/聊天 UI/Go 库四合一**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "klarlabs-studio/scout 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-26 14 → 2026-12-25 14（+0）
+2026-11-27 14 → 2026-12-26 14（+0）
 
 
 ---

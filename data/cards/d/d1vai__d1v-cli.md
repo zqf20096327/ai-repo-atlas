@@ -1,6 +1,6 @@
 # d1vai/d1v-cli
 
-⭐ 25 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 组织维护 · 中文 README
+⭐ 25 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d1vai/d1v-cli) · [官网](https://www.d1v.ai) · 组织维护 · 中文 README
 
 **Rust 编写的本地 coding-agent 守护进程：关窗后会话仍持续运行**
 
@@ -46,13 +46,13 @@ d1vd 是以 Rust 实现的开源 coding-agent 守护进程，会话与后台任�
 
 ```mermaid
 xychart-beta
-    title "d1vai/d1v-cli 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    title "d1vai/d1v-cli 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 24 --> 27
-    line [25, 26, 25]
+    line [25, 26, 25, 25]
 ```
 
-2026-12-23 25 → 2026-12-25 25（+0）
+2026-12-23 25 → 2026-12-26 25（+0）
 
 
 ---

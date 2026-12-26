@@ -1,6 +1,6 @@
 # avilabss/bitty.cool
 
-⭐ 40 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
 
 **戴在手腕上的自托管语音助手：LED 表盘 + 代理审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "avilabss/bitty.cool 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 27 --> 41
-    line [28, 29, 34, 37, 40, 40]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 27 --> 43
+    line [28, 29, 34, 37, 40, 42]
 ```
 
-2026-12-20 28 → 2026-12-25 40（+12）
+2026-12-20 28 → 2026-12-26 42（+14）
 
 
 ---

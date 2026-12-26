@@ -1,6 +1,6 @@
 # Hazrat-Ali9/AI-Native-Engineering
 
-⭐ 60 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/AI-Native-Engineering) · [官网](https://github.com/Hazrat-Ali9/AI-Native-Engineering) · 个人维护
+⭐ 65 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/AI-Native-Engineering) · [官网](https://github.com/Hazrat-Ali9/AI-Native-Engineering) · 个人维护
 
 **AI 原生软件工程的理念阐述与学习路线图仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/AI-Native-Engineering 星数(近 8 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 47 --> 61
-    line [48, 54, 56, 57, 58, 59, 60, 60]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 47 --> 66
+    line [48, 54, 56, 57, 58, 59, 60, 65]
 ```
 
-2026-12-10 48 → 2026-12-25 60（+12）
+2026-12-10 48 → 2026-12-26 65（+17）
 
 
 ---

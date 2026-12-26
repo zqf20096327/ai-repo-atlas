@@ -1,6 +1,6 @@
 # defai-digital/ax-engine
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/defai-digital/ax-engine) · [官网](https://ax-engine.app) · 组织维护
+⭐ 39 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/defai-digital/ax-engine) · [官网](https://ax-engine.app) · 组织维护
 
 **在 Apple Silicon 上本地运行语言/嵌入/视觉/语音模型的推理引擎**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "defai-digital/ax-engine 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 33 --> 39
-    line [34, 35, 36, 37, 38, 38]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 33 --> 40
+    line [34, 35, 36, 37, 38, 39]
 ```
 
-2026-11-26 34 → 2026-12-25 38（+4）
+2026-11-27 34 → 2026-12-26 39（+5）
 
 
 ---

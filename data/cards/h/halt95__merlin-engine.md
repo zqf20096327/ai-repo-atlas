@@ -1,6 +1,6 @@
 # halt95/merlin-engine
 
-⭐ 80 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
+⭐ 80 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/halt95/merlin-engine) · [官网](https://huggingface.co/halt95) · 个人维护
 
 **在消费级 Ampere/Ada GPU 上以长上下文服务开源模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "halt95/merlin-engine 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 74 --> 81
     line [75, 76, 77, 79, 80, 80]
 ```
 
-2026-12-14 75 → 2026-12-25 80（+5）
+2026-12-14 75 → 2026-12-26 80（+5）
 
 
 ---

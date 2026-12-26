@@ -1,6 +1,6 @@
 # tryingsomestuff/Minic
 
-⭐ 138 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/tryingsomestuff/Minic) · 个人维护
+⭐ 139 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/tryingsomestuff/Minic) · 个人维护
 
 **学习型国际象棋引擎：无 GUI，支持 UCI/CECP 协议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tryingsomestuff/Minic 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 137 --> 140
-    line [139, 138, 138]
+    line [139, 138, 139]
 ```
 
-2026-11-26 139 → 2026-12-25 138（-1）
+2026-11-27 139 → 2026-12-26 139（+0）
 
 
 ---

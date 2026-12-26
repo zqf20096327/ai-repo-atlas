@@ -1,6 +1,6 @@
 # sourangshupal/graph-rag
 
-⭐ 11 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/sourangshupal/graph-rag) · 个人维护
+⭐ 12 · Jupyter Notebook · 推送 2026-12-13 · [GitHub](https://github.com/sourangshupal/graph-rag) · 个人维护
 
 **基于 LangChain/LlamaIndex 的 GraphRAG 教学课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sourangshupal/graph-rag 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-14", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-14 11 → 2026-12-25 11（+0）
+2026-12-14 11 → 2026-12-26 12（+1）
 
 
 ---

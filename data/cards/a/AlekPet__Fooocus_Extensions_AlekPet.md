@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AlekPet/Fooocus_Extensions_AlekPet 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-03 15 → 2026-12-25 15（+0）
+2026-12-03 15 → 2026-12-26 15（+0）
 
 
 ---

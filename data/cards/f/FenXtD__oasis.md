@@ -1,6 +1,6 @@
 # FenXtD/oasis
 
-⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/FenXtD/oasis) · 个人维护
+⭐ 12 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/FenXtD/oasis) · 个人维护
 
 **模型无关的开源 agent 平台与运行时，覆盖软件/研究/自动化**
 
@@ -41,6 +41,18 @@ OASIS 是一个开源 agent 平台与运行时，可接入托管或本地模型�
 > L8:  OASIS is an open-source agent platform and runtime.
 > L9:  Connect any model, hosted or local, and OASIS gives it the planning, tools, collaborating agents and checks
 > L52:  OASIS in numbers: more than 4,500 tests in the suite, 48 built-in app connectors, 8 chat app gateways, and 0 hoste
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FenXtD/oasis 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-25 12 → 2026-12-26 12（+0）
 
 
 ---

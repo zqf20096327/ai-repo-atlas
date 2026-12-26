@@ -1,6 +1,6 @@
 # layer8labs8/beebit
 
-⭐ 32 · Rust · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
+⭐ 34 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/layer8labs8/beebit) · 个人维护
 
 **单文件零依赖的 Rust GGUF 本地 LLM 推理引擎**
 
@@ -45,13 +45,13 @@ BeeBit 是一个纯 Rust 编写的单文件（约 2.6 MB、0 外部 crate）GGUF
 
 ```mermaid
 xychart-beta
-    title "layer8labs8/beebit 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 34
-    line [6, 13, 26, 28, 29, 31, 32]
+    title "layer8labs8/beebit 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 36
+    line [6, 13, 26, 28, 29, 31, 32, 34]
 ```
 
-2026-12-18 6 → 2026-12-25 32（+26）
+2026-12-18 6 → 2026-12-26 34（+28）
 
 
 ---

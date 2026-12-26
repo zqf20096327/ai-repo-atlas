@@ -1,6 +1,6 @@
 # yyexee/fanzhongli-pojia
 
-⭐ 122 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
+⭐ 218 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
 
 **Antigravity 提示词补丁与规则技能管理工具，供开发者切换预设**
 
@@ -41,6 +41,18 @@
 > L26: - IDE 等长补丁 + 模型后端改道
 > L74: - 需要频繁切换提示词预设的开发者
 > L75: - 想统一管理破甲/预设/技能的团队
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yyexee/fanzhongli-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 113 --> 227
+    line [122, 218]
+```
+
+2026-12-25 122 → 2026-12-26 218（+96）
 
 
 ---

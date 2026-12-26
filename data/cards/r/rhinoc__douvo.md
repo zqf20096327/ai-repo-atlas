@@ -1,6 +1,6 @@
 # rhinoc/douvo
 
-⭐ 15 · Swift · MIT · 推送 2026-12-18 · [GitHub](https://github.com/rhinoc/douvo) · 个人维护 · 中文 README
+⭐ 15 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rhinoc/douvo) · 个人维护 · 中文 README
 
 **Apple Silicon macOS 菜单栏语音输入应用：ASR 转写加可选 AI 后处理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rhinoc/douvo 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-26"]
     y-axis "stars" 12 --> 16
     line [14, 13, 14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

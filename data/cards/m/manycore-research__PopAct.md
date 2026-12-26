@@ -1,6 +1,6 @@
 # manycore-research/PopAct
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manycore-research/PopAct) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/manycore-research/PopAct) · 组织维护 · 中文 README
 
 **面向 AI agent 的开源 3D 产品视频工作室：AI 打初剪，人工精调**
 
@@ -47,12 +47,12 @@ PopAct 是开源的 3D 产品视频工作室：导入 .glb 模型后，可连接
 ```mermaid
 xychart-beta
     title "manycore-research/PopAct 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 4 --> 22
     line [5, 16, 17, 18, 21, 21]
 ```
 
-2026-12-18 5 → 2026-12-25 21（+16）
+2026-12-18 5 → 2026-12-26 21（+16）
 
 
 ---

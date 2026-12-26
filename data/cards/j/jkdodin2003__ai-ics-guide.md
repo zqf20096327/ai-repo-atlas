@@ -1,6 +1,6 @@
 # jkdodin2003/ai-ics-guide
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
 
 **给 PLC/HMI/EPLAN 工程师的 AI 工具选型与部署提示词引导工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jkdodin2003/ai-ics-guide 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 6 --> 12
-    line [7, 9, 10, 11, 11]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 6 --> 13
+    line [7, 9, 10, 11, 12]
 ```
 
-2026-12-21 7 → 2026-12-25 11（+4）
+2026-12-21 7 → 2026-12-26 12（+5）
 
 
 ---

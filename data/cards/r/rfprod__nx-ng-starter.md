@@ -1,6 +1,6 @@
 # rfprod/nx-ng-starter
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rfprod/nx-ng-starter) · [官网](https://nx-ng-starter.web.app/) · 个人维护
 
 **面向全栈开发者的 Angular/NestJS 单仓库启动模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rfprod/nx-ng-starter 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 134 --> 136
     line [135, 135]
 ```
 
-2026-12-20 135 → 2026-12-25 135（+0）
+2026-12-20 135 → 2026-12-26 135（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # syrokomskyi/forge
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
+⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/syrokomskyi/forge) · [官网](https://warpgogol.com) · 个人维护
 
 **为 AI 辅助开发提供仓库内治理机制与 CLI 的平台**
 
@@ -44,13 +44,13 @@ Forge 是面向 AI 辅助软件开发的治理平台，以 monorepo 形式组织
 
 ```mermaid
 xychart-beta
-    title "syrokomskyi/forge 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    title "syrokomskyi/forge 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 12 --> 17
-    line [13, 15, 16]
+    line [13, 15, 16, 15]
 ```
 
-2026-12-23 13 → 2026-12-25 16（+3）
+2026-12-23 13 → 2026-12-26 15（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Someblueman/hydra
 
-⭐ 30 · C · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Someblueman/hydra) · 个人维护
+⭐ 30 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Someblueman/hydra) · 个人维护
 
 **为开发者在本地与远程主机并行编排 AI 编码代理会话**
 
@@ -46,12 +46,12 @@ Hydra 是一个 POSIX shell 编写的 CLI 工具，配合原生 C TUI，通过�
 ```mermaid
 xychart-beta
     title "Someblueman/hydra 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-26"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 28 → 2026-12-26 30（+2）
 
 
 ---

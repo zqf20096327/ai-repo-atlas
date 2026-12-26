@@ -1,6 +1,6 @@
 # PatchSenator/capri-ai-desktop
 
-⭐ 312 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
+⭐ 313 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
 
 **给 Windows 用户的桌面 AI 宠物：语音+桌面自动化+游戏伴侣**
 
@@ -41,6 +41,18 @@
 > L3: **Capri AI Desktop** turns your Windows 10/11 screen into an interactive cyberpunk workspace. Instead of staring at 
 > L112: 1. **You describe the goal** in plain language.
 > L117: ### Supported engines
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PatchSenator/capri-ai-desktop 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 311 --> 314
+    line [312, 313]
+```
+
+2026-12-25 312 → 2026-12-26 313（+1）
 
 
 ---

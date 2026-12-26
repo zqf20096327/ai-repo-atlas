@@ -1,6 +1,6 @@
 # openwaka/openwaka
 
-⭐ 294 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护
+⭐ 298 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/openwaka/openwaka) · [官网](https://go.openwaka.com/github) · 组织维护
 
 **开源自托管 AI 员工：在 Slack/WhatsApp/Telegram 中接任务并交付结果**
 
@@ -46,13 +46,13 @@ OpenWaka 定位为团队共享的 AI 员工（自称 Viktor 的开源替代）�
 
 ```mermaid
 xychart-beta
-    title "openwaka/openwaka 星数(近 10 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 56 --> 315
-    line [77, 144, 235, 258, 266, 271, 282, 289, 292, 294]
+    title "openwaka/openwaka 星数(近 11 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 55 --> 320
+    line [77, 144, 235, 258, 266, 271, 282, 289, 292, 294, 298]
 ```
 
-2026-12-16 77 → 2026-12-25 294（+217）
+2026-12-16 77 → 2026-12-26 298（+221）
 
 
 ---

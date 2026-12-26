@@ -1,6 +1,6 @@
 # haiodo/oaitt
 
-⭐ 18 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/haiodo/oaitt) · 个人维护 · 中文 README
+⭐ 17 · Python · MIT · 推送 2026-11-01 · [GitHub](https://github.com/haiodo/oaitt) · 个人维护 · 中文 README
 
 **OpenAI 兼容的本地语音转录服务，支持多 ASR 引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "haiodo/oaitt 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 17（-1）
 
 
 ---

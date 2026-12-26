@@ -1,6 +1,6 @@
 # protocorn/clippy-vision
 
-⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
+⭐ 63 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/protocorn/clippy-vision) · [官网](https://github.com/protocorn/clippy-vision/releases/latest) · 个人维护
 
 **本地屏幕活动记忆助手：记录并供 MCP 客户端提问**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "protocorn/clippy-vision 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-24", "2026-12-26"]
     y-axis "stars" 47 --> 64
     line [48, 50, 58, 60, 62, 63, 63]
 ```
 
-2026-11-26 48 → 2026-12-25 63（+15）
+2026-11-27 48 → 2026-12-26 63（+15）
 
 
 ---

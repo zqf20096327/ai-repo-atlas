@@ -1,6 +1,6 @@
 # levzb/psst
 
-⭐ 16 · Python · Unlicense · 推送 2026-10-30 · [GitHub](https://github.com/levzb/psst) · 个人维护
+⭐ 15 · Python · Unlicense · 推送 2026-10-30 · [GitHub](https://github.com/levzb/psst) · 个人维护
 
 **终端里用自然语言换出一条适配本机的 shell 命令**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "levzb/psst 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 14 --> 17
+    line [16, 15]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 15（-1）
 
 
 ---

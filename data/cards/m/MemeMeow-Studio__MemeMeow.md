@@ -1,6 +1,6 @@
 # MemeMeow-Studio/MemeMeow
 
-⭐ 1,269 · Python · AGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/MemeMeow-Studio/MemeMeow) · [官网](https://mememeow.cc/home) · 组织维护 · 中文 README
+⭐ 1,270 · Python · AGPL-3.0 · 推送 2026-10-12 · [GitHub](https://github.com/MemeMeow-Studio/MemeMeow) · [官网](https://mememeow.cc/home) · 组织维护 · 中文 README
 
 **给普通用户的自然语言表情包检索工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MemeMeow-Studio/MemeMeow 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 1264 --> 1270
-    line [1266, 1265, 1266, 1267, 1266, 1267, 1269, 1269]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 1264 --> 1271
+    line [1266, 1265, 1266, 1267, 1266, 1267, 1269, 1270]
 ```
 
-2026-11-26 1,266 → 2026-12-25 1,269（+3）
+2026-11-27 1,266 → 2026-12-26 1,270（+4）
 
 
 ---

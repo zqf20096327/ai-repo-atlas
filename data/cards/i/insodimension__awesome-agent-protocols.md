@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "insodimension/awesome-agent-protocols 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-14", "2026-12-25"]
+    title "insodimension/awesome-agent-protocols 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [11, 10, 11, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

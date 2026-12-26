@@ -1,6 +1,6 @@
 # hope1026/weppy-roblox-mcp
 
-⭐ 99 · PowerShell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
+⭐ 100 · PowerShell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hope1026/weppy-roblox-mcp) · [官网](https://weppyai.com) · 个人维护
 
 **把 AI 编码助手接入 Roblox Studio 的 MCP 服务器与插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "hope1026/weppy-roblox-mcp 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 85 --> 100
-    line [86, 89, 90, 91, 95, 96, 98, 99]
+    title "hope1026/weppy-roblox-mcp 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 85 --> 101
+    line [86, 89, 90, 91, 95, 96, 98, 99, 100]
 ```
 
-2026-11-26 86 → 2026-12-25 99（+13）
+2026-11-27 86 → 2026-12-26 100（+14）
 
 
 ---

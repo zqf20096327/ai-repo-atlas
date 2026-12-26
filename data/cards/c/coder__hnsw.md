@@ -1,6 +1,6 @@
 # coder/hnsw
 
-⭐ 243 · Go · CC0-1.0 · 推送 2026-06-22 · [GitHub](https://github.com/coder/hnsw) · 组织维护
+⭐ 242 · Go · CC0-1.0 · 推送 2026-06-22 · [GitHub](https://github.com/coder/hnsw) · 组织维护
 
 **Go 语言的内存态 HNSW 向量索引库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "coder/hnsw 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 242 --> 244
-    line [243, 243]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 241 --> 244
+    line [243, 242]
 ```
 
-2026-11-26 243 → 2026-12-25 243（+0）
+2026-11-27 243 → 2026-12-26 242（-1）
 
 
 ---

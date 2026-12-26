@@ -1,6 +1,6 @@
 # molbal/ComfyUI-PixelGridHelpers
 
-⭐ 11 · Python · 推送 2026-10-05 · [GitHub](https://github.com/molbal/ComfyUI-PixelGridHelpers) · [官网](https://registry.comfy.org/publishers/molbal/nodes/comfyui-pixelgrid-helpers) · 个人维护
+⭐ 11 · Python · 推送 2026-12-24 · [GitHub](https://github.com/molbal/ComfyUI-PixelGridHelpers) · [官网](https://registry.comfy.org/publishers/molbal/nodes/comfyui-pixelgrid-helpers) · 个人维护
 
 **ComfyUI 像素画生成与处理的自定义节点套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "molbal/ComfyUI-PixelGridHelpers 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

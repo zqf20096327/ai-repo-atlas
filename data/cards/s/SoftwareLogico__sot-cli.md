@@ -1,6 +1,6 @@
 # SoftwareLogico/sot-cli
 
-⭐ 40 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SoftwareLogico/sot-cli) · [官网](https://www.linkedin.com/in/ramsesisaid) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SoftwareLogico/sot-cli) · [官网](https://www.linkedin.com/in/ramsesisaid) · 个人维护
 
 **面向开发者的本地终端 AI agent CLI，含 SoT 记忆架构与多 agent 编排**
 
@@ -47,12 +47,12 @@ Python 编写的终端 AI 助手/agent 工具，围绕 Source of Truth（SoT）�
 ```mermaid
 xychart-beta
     title "SoftwareLogico/sot-cli 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 39 --> 41
     line [40, 40]
 ```
 
-2026-11-26 40 → 2026-12-25 40（+0）
+2026-11-27 40 → 2026-12-26 40（+0）
 
 
 ---

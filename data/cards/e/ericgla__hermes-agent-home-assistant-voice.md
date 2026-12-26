@@ -1,6 +1,6 @@
 # ericgla/hermes-agent-home-assistant-voice
 
-⭐ 14 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ericgla/hermes-agent-home-assistant-voice) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/ericgla/hermes-agent-home-assistant-voice) · 个人维护
 
 **把 Hermes Agent 接入 Home Assistant 语音设备的自定义集成**
 
@@ -46,12 +46,12 @@ Home Assistant 的 HACS 自定义集成，将用户自己的 Hermes Agent 注册
 ```mermaid
 xychart-beta
     title "ericgla/hermes-agent-home-assistant-voice 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 15
-    line [10, 11, 12, 13, 14, 14]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 9 --> 16
+    line [10, 11, 12, 13, 14, 15]
 ```
 
-2026-11-26 10 → 2026-12-25 14（+4）
+2026-11-27 10 → 2026-12-26 15（+5）
 
 
 ---

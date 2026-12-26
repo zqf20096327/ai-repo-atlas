@@ -1,6 +1,6 @@
 # cxcscmu/IdeaTaste
 
-⭐ 35 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
+⭐ 36 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/cxcscmu/IdeaTaste) · [官网](https://cxcscmu.github.io/IdeaTaste) · 组织维护
 
 **评估 LLM 研究品味：让 agent 提案并与 2026 实际论文对照**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cxcscmu/IdeaTaste 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 34 → 2026-12-26 36（+2）
 
 
 ---

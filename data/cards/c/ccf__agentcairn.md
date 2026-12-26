@@ -1,6 +1,6 @@
 # ccf/agentcairn
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ccf/agentcairn) · [官网](https://agentcairn.dev) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ccf/agentcairn) · [官网](https://agentcairn.dev) · 组织维护
 
 **给 AI 编程 agent 的跨项目长期记忆层，Markdown 为唯一事实源**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ccf/agentcairn 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-25"]
+    title "ccf/agentcairn 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-26"]
     y-axis "stars" 78 --> 84
-    line [79, 80, 79, 80, 81, 82, 83, 83]
+    line [80, 79, 80, 81, 82, 83, 83]
 ```
 
-2026-11-26 79 → 2026-12-25 83（+4）
+2026-11-27 80 → 2026-12-26 83（+3）
 
 
 ---

@@ -46,12 +46,12 @@ EPFL 团队发布的 LLM 预训练优化器评测代码库，基于 nanoGPT 扩�
 ```mermaid
 xychart-beta
     title "epfml/llm-optimizer-benchmark 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 62 --> 64
     line [63, 63]
 ```
 
-2026-11-26 63 → 2026-12-25 63（+0）
+2026-11-27 63 → 2026-12-26 63（+0）
 
 
 ---

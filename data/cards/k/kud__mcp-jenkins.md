@@ -1,6 +1,6 @@
 # kud/mcp-jenkins
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kud/mcp-jenkins) · [官网](https://kud.io/projects/mcp-jenkins) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kud/mcp-jenkins) · [官网](https://kud.io/projects/mcp-jenkins) · 个人维护
 
 **让 AI 客户端经 MCP 操作 Jenkins 的服务器**
 
@@ -46,12 +46,12 @@ TypeScript 编写的 Jenkins MCP 服务器，提供 39 个工具，覆盖约 95%
 ```mermaid
 xychart-beta
     title "kud/mcp-jenkins 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-16", "2026-12-26"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-11-26 19 → 2026-12-25 21（+2）
+2026-11-27 19 → 2026-12-26 21（+2）
 
 
 ---

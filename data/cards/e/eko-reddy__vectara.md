@@ -1,6 +1,6 @@
 # eko-reddy/vectara
 
-⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/eko-reddy/vectara) · [官网](https://eko-reddy.github.io/vectara/) · 个人维护
+⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/eko-reddy/vectara) · [官网](https://eko-reddy.github.io/vectara/) · 个人维护
 
 **面向 RAG 开发者的 Vectara 平台独立参考文档**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "eko-reddy/vectara 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 43 --> 202
-    line [56, 189]
+    title "eko-reddy/vectara 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 35 --> 288
+    line [56, 189, 267]
 ```
 
-2026-12-24 56 → 2026-12-25 189（+133）
+2026-12-24 56 → 2026-12-26 267（+211）
 
 
 ---

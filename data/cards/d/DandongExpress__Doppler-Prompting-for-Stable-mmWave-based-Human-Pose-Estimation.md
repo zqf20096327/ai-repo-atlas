@@ -1,6 +1,6 @@
 # DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation
 
-⭐ 40 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation) · [官网](https://zhengshuntian.github.io/) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation) · [官网](https://zhengshuntian.github.io/) · 组织维护
 
 **毫米波雷达 3D 人体姿态估计模型 PULSE 的论文代码与权重**
 
@@ -46,13 +46,13 @@ ICML 2026 论文 PULSE 的官方代码库：从毫米波雷达的 range–angle�
 
 ```mermaid
 xychart-beta
-    title "DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "DandongExpress/Doppler-Prompting-for-Stable-mmWave-based-Human-Pose-Estimation 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 37 --> 41
-    line [38, 40]
+    line [38, 40, 40]
 ```
 
-2026-12-24 38 → 2026-12-25 40（+2）
+2026-12-24 38 → 2026-12-26 40（+2）
 
 
 ---

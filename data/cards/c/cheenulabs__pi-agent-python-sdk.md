@@ -1,6 +1,6 @@
 # cheenulabs/pi-agent-python-sdk
 
-⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cheenulabs/pi-agent-python-sdk) · [官网](https://pypi.org/project/pi-agent-python-sdk/) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cheenulabs/pi-agent-python-sdk) · [官网](https://pypi.org/project/pi-agent-python-sdk/) · 组织维护
 
 **把已安装的 Pi 编码 Agent 封装为 Python API 的 SDK**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cheenulabs/pi-agent-python-sdk 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 24, 25, 25]
+    title "cheenulabs/pi-agent-python-sdk 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 24, 25, 25]
 ```
 
-2026-11-26 21 → 2026-12-25 25（+4）
+2026-11-27 22 → 2026-12-26 25（+3）
 
 
 ---

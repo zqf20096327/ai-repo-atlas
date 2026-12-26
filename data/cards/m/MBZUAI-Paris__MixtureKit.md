@@ -1,6 +1,6 @@
 # MBZUAI-Paris/MixtureKit
 
-⭐ 42 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/MBZUAI-Paris/MixtureKit) · [官网](https://mbzuai-paris.github.io/MixtureKit/) · 组织维护
+⭐ 43 · Python · BSD-3-Clause · 推送 2026-10-15 · [GitHub](https://github.com/MBZUAI-Paris/MixtureKit) · [官网](https://mbzuai-paris.github.io/MixtureKit/) · 组织维护
 
 **把多个微调模型组合成 MoE 模型并训练路由的框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MBZUAI-Paris/MixtureKit 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 39 --> 43
-    line [40, 41, 42, 42]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 39 --> 44
+    line [40, 41, 42, 43]
 ```
 
-2026-11-26 40 → 2026-12-25 42（+2）
+2026-11-27 40 → 2026-12-26 43（+3）
 
 
 ---

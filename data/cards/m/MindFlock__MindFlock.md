@@ -1,6 +1,6 @@
 # MindFlock/MindFlock
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 组织维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MindFlock/MindFlock) · [官网](https://mindflock.ai) · 组织维护
 
 **本地编排多个 AI 编码 agent 的桌面工作台，由工单队列驱动**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MindFlock/MindFlock 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-13", "2026-12-14", "2026-12-24", "2026-12-26"]
     y-axis "stars" 14 --> 19
     line [15, 16, 17, 18, 17, 17]
 ```
 
-2026-11-26 15 → 2026-12-25 17（+2）
+2026-11-27 15 → 2026-12-26 17（+2）
 
 
 ---

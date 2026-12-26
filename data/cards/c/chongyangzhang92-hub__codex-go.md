@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 152 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 157 · Kotlin · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **在 Android 手机上运行 Codex CLI 与虚拟屏自动化的 AI 客户端**
 
@@ -47,12 +47,12 @@ codex go 是一个开源（Apache-2.0）移动端应用，在 Android 10–17 �
 ```mermaid
 xychart-beta
     title "chongyangzhang92-hub/codex-go 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 135 --> 153
-    line [136, 137, 141, 150, 151, 152, 152]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 134 --> 159
+    line [136, 137, 141, 150, 151, 152, 157]
 ```
 
-2026-12-18 136 → 2026-12-25 152（+16）
+2026-12-18 136 → 2026-12-26 157（+21）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rezkymaulanaidh/rezky-agent-skill
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Rezkymaulanaidh/rezky-agent-skill) · [官网](https://rezkymaulanaidh.github.io/rezky-agent-skill/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Rezkymaulanaidh/rezky-agent-skill) · [官网](https://rezkymaulanaidh.github.io/rezky-agent-skill/) · 个人维护 · 中文 README
 
 **给 AI agent 产出的论文/幻灯/代码等交付物加质检门禁的技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Rezkymaulanaidh/rezky-agent-skill 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-25 4（+1）
+2026-12-14 3 → 2026-12-26 4（+1）
 
 
 ---

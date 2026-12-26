@@ -1,6 +1,6 @@
 # kuaifan/dootask
 
-⭐ 5,652 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kuaifan/dootask) · [官网](https://www.dootask.com) · 组织维护
+⭐ 5,654 · PHP · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/kuaifan/dootask) · [官网](https://www.dootask.com) · 组织维护
 
 **开源自托管团队协作与 AI 员工工作台**
 
@@ -45,13 +45,13 @@ DooTask 是一个基于 Laravel 13（Swoole/PHP 8.4）、Vue 3 与 Electron 构�
 
 ```mermaid
 xychart-beta
-    title "kuaifan/dootask 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 5646 --> 5653
-    line [5647, 5652]
+    title "kuaifan/dootask 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 5646 --> 5655
+    line [5647, 5652, 5654]
 ```
 
-2026-12-24 5,647 → 2026-12-25 5,652（+5）
+2026-12-24 5,647 → 2026-12-26 5,654（+7）
 
 
 ---

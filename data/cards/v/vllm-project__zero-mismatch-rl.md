@@ -1,6 +1,6 @@
 # vllm-project/zero-mismatch-rl
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
 
 **让 RL 训练与 vLLM rollout 逐位一致 token 概率的配方与代码库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vllm-project/zero-mismatch-rl 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 60 --> 75
-    line [61, 63, 64, 65, 69, 71, 72, 74]
+    title "vllm-project/zero-mismatch-rl 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 60 --> 77
+    line [61, 63, 64, 65, 69, 71, 72, 74, 76]
 ```
 
-2026-12-16 61 → 2026-12-25 74（+13）
+2026-12-16 61 → 2026-12-26 76（+15）
 
 
 ---

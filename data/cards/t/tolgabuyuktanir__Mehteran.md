@@ -1,6 +1,6 @@
 # tolgabuyuktanir/Mehteran
 
-⭐ 9 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tolgabuyuktanir/Mehteran) · [官网](https://tolgabuyuktanir.github.io/Mehteran/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在本地编排已有 AI 订阅工具执行文档处理工作流的应用**
 
@@ -11,7 +11,7 @@ Mehteran 把重复的 AI 作业固化为可复用的工作流：读取 PDF/Word/
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # watchmesink/berlin_ai_startups
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · [官网](https://watchmesink.github.io/berlin_ai_startups/) · 个人维护
+⭐ 14 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/watchmesink/berlin_ai_startups) · [官网](https://watchmesink.github.io/berlin_ai_startups/) · 个人维护
 
 **柏林活跃 AI/ML 公司目录：245 家，按行业组织含融资与招聘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "watchmesink/berlin_ai_startups 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-26 13 → 2026-12-25 14（+1）
+2026-11-27 13 → 2026-12-26 14（+1）
 
 
 ---

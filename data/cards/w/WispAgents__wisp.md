@@ -1,6 +1,6 @@
 # WispAgents/wisp
 
-⭐ 22 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
+⭐ 22 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/WispAgents/wisp) · [官网](https://trywisp.dev/) · 个人维护
 
 **把编码 Agent 当代码声明并并行运行的任务编排工具**
 
@@ -45,13 +45,13 @@ Wisp Agents 是一个编码 Agent 编排与管理工具：将 Claude Code、Code
 
 ```mermaid
 xychart-beta
-    title "WispAgents/wisp 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 17, 18, 19, 20, 21, 22, 22]
+    title "WispAgents/wisp 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 19, 20, 21, 22, 22]
 ```
 
-2026-11-26 15 → 2026-12-25 22（+7）
+2026-11-27 16 → 2026-12-26 22（+6）
 
 
 ---

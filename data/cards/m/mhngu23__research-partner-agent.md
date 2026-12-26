@@ -1,6 +1,6 @@
 # mhngu23/research-partner-agent
 
-⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mhngu23/research-partner-agent) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mhngu23/research-partner-agent) · 个人维护
 
 **自托管 AI 论文审阅机器人，接 Discord/Slack/Teams/CLI**
 
@@ -41,6 +41,18 @@
 > L5:  Built on the Claude Agent SDK
 > L62: |**Review**|Major and minor issues, writing, figures, references and questions, each with its location in the paper
 > L83: You need Python 3.12 or newer and Claude Code logged in on the PC.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mhngu23/research-partner-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 22
+    line [19, 21]
+```
+
+2026-12-25 19 → 2026-12-26 21（+2）
 
 
 ---

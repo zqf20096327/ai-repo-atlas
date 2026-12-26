@@ -1,6 +1,6 @@
 # XNCORP/XENIDE-HARNESS
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/XNCORP/XENIDE-HARNESS) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/XNCORP/XENIDE-HARNESS) · 个人维护
 
 **Windows 本地优先的 AI 编码桌面客户端：执行命令前先征得确认**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "XNCORP/XENIDE-HARNESS 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-26"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-19 4 → 2026-12-25 5（+1）
+2026-12-19 4 → 2026-12-26 5（+1）
 
 
 ---

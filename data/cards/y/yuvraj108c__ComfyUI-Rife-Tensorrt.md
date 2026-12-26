@@ -45,12 +45,12 @@ ComfyUI 自定义节点，以 TensorRT 引擎运行 RIFE 模型做视频帧插�
 ```mermaid
 xychart-beta
     title "yuvraj108c/ComfyUI-Rife-Tensorrt 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 120 --> 122
     line [121, 121]
 ```
 
-2026-11-26 121 → 2026-12-25 121（+0）
+2026-11-27 121 → 2026-12-26 121（+0）
 
 
 ---

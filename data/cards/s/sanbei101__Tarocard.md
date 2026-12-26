@@ -1,6 +1,6 @@
 # sanbei101/Tarocard
 
-⭐ 53 · Vue · 推送 2026-12-24 · [GitHub](https://github.com/sanbei101/Tarocard) · [官网](https://tarocard.pages.dev) · 个人维护 · 中文 README
+⭐ 53 · Vue · 推送 2026-12-25 · [GitHub](https://github.com/sanbei101/Tarocard) · [官网](https://tarocard.pages.dev) · 个人维护 · 中文 README
 
 **给塔罗牌爱好者的 Vue 3 塔罗牌 AI 预测趣味应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sanbei101/Tarocard 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 51 --> 54
     line [52, 53, 53]
 ```
 
-2026-11-26 52 → 2026-12-25 53（+1）
+2026-11-27 52 → 2026-12-26 53（+1）
 
 
 ---

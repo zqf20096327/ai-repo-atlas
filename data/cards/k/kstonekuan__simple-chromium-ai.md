@@ -1,6 +1,6 @@
 # kstonekuan/simple-chromium-ai
 
-⭐ 269 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/kstonekuan/simple-chromium-ai) · [官网](https://www.npmjs.com/package/simple-chromium-ai) · 个人维护
+⭐ 270 · TypeScript · MIT · 推送 2026-08-11 · [GitHub](https://github.com/kstonekuan/simple-chromium-ai) · [官网](https://www.npmjs.com/package/simple-chromium-ai) · 个人维护
 
 **封装 Chrome 内置 AI API 的 TypeScript 轻量库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kstonekuan/simple-chromium-ai 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-26"]
     y-axis "stars" 268 --> 271
-    line [269, 270, 269, 269]
+    line [269, 270, 269, 270]
 ```
 
-2026-11-26 269 → 2026-12-25 269（+0）
+2026-11-27 269 → 2026-12-26 270（+1）
 
 
 ---

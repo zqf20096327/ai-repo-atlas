@@ -1,6 +1,6 @@
 # dceoy/mt5api
 
-⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dceoy/mt5api) · [官网](https://dceoy.github.io/mt5api/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dceoy/mt5api) · [官网](https://dceoy.github.io/mt5api/) · 个人维护
 
 **给 AI agent 提供的 MetaTrader 5 REST API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dceoy/mt5api 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-25 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

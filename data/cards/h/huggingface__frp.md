@@ -46,12 +46,12 @@ FRP（Fast Reverse Proxy）的分支仓库，运行在 Gradio 的 Share Server �
 ```mermaid
 xychart-beta
     title "huggingface/frp 星数(近 2 点)"
-    x-axis ["2026-12-04", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-26"]
     y-axis "stars" 182 --> 184
     line [183, 183]
 ```
 
-2026-12-04 183 → 2026-12-25 183（+0）
+2026-12-04 183 → 2026-12-26 183（+0）
 
 
 ---

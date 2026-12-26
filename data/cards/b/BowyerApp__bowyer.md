@@ -46,12 +46,12 @@ BOWYER 是运行在 Robinhood Chain 上的 AI agent 商业市场：每个业务�
 ```mermaid
 xychart-beta
     title "BowyerApp/bowyer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

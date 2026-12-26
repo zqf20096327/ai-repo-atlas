@@ -1,6 +1,6 @@
 # Zhengyuuuui/doubao2api
 
-⭐ 4 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Zhengyuuuui/doubao2api) · 个人维护 · 中文 README
+⭐ 4 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Zhengyuuuui/doubao2api) · 个人维护 · 中文 README
 
 **开发者可本地部署的豆包网页协议 API 网关，兼容 OpenAI/Anthropic 协议**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Zhengyuuuui/doubao2api 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    title "Zhengyuuuui/doubao2api 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 4（+1）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

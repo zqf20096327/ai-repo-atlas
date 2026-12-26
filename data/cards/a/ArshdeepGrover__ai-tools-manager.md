@@ -1,6 +1,6 @@
 # ArshdeepGrover/ai-tools-manager
 
-⭐ 43 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ArshdeepGrover/ai-tools-manager) · [官网](https://ai-tool-collection.vercel.app/) · 个人维护
+⭐ 44 · JavaScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/ArshdeepGrover/ai-tools-manager) · [官网](https://ai-tool-collection.vercel.app/) · 个人维护
 
 **社区维护的免费 AI 工具目录网站，按分类收录检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ArshdeepGrover/ai-tools-manager 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-26 42 → 2026-12-25 43（+1）
+2026-11-27 42 → 2026-12-26 44（+2）
 
 
 ---

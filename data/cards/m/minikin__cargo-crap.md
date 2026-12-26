@@ -1,6 +1,6 @@
 # minikin/cargo-crap
 
-⭐ 445 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/minikin/cargo-crap) · [官网](https://crates.io/crates/cargo-crap) · 个人维护
+⭐ 446 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/minikin/cargo-crap) · [官网](https://crates.io/crates/cargo-crap) · 个人维护
 
 **为 Rust/TS/JS 代码计算 CRAP 分数并拦截未测复杂函数**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "minikin/cargo-crap 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 436 --> 446
-    line [437, 438, 439, 440, 442, 444, 445]
+    title "minikin/cargo-crap 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 436 --> 447
+    line [437, 438, 439, 440, 442, 444, 445, 446]
 ```
 
-2026-11-26 437 → 2026-12-25 445（+8）
+2026-11-27 437 → 2026-12-26 446（+9）
 
 
 ---

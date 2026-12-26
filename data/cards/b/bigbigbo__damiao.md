@@ -1,6 +1,6 @@
 # bigbigbo/damiao
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigbigbo/damiao) · 个人维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigbigbo/damiao) · 个人维护 · 中文 README
 
 **macOS 本地优先的个人 AI 助手与多编码 agent 工作台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bigbigbo/damiao 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 3 --> 9
-    line [4, 5, 6, 7, 8]
+    title "bigbigbo/damiao 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 10
+    line [4, 5, 6, 7, 8, 9]
 ```
 
-2026-12-16 4 → 2026-12-25 8（+4）
+2026-12-16 4 → 2026-12-26 9（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # zhaoming9955/FushiProj2027
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zhaoming9955/FushiProj2027) · 组织维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zhaoming9955/FushiProj2027) · 组织维护 · 中文 README
 
 **面向408考研复试生的LLM从零实战教学仓库**
 
@@ -40,6 +40,18 @@
 > L1: # 2027 计算机 408 考研复试 · 大模型从零实战开源项目（FushiProj2027）
 > L78: 课程共 **40 天、150 小时**，平均每天 **3 小时 45 分钟**。你将从 Python 和 PyTorch 入门，先用 **2 个热身项目** 练习建模和训练，再完成 **3 个核心项目**，最后整理作品集并练习复试
 > L89: |**proj2-minigpt**|Day 11–19（34 小时）|从零手写 **17.6M 参数 miniGPT**：`tiktoken` BPE、`np.memmap` 零拷贝数据流、手撕 `CausalSelfAtten
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zhaoming9955/FushiProj2027 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

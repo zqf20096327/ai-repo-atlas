@@ -1,6 +1,6 @@
 # LavX/ai-subtitle-translator
 
-⭐ 15 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LavX/ai-subtitle-translator) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LavX/ai-subtitle-translator) · 个人维护
 
 **为 Bazarr 打造的 SRT 字幕 LLM 翻译 API 服务**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LavX/ai-subtitle-translator 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

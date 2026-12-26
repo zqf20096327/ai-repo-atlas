@@ -1,6 +1,6 @@
 # Armandpl/furuta
 
-⭐ 42 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Armandpl/furuta) · 组织维护
+⭐ 43 · Python · 推送 2026-12-01 · [GitHub](https://github.com/Armandpl/furuta) · 组织维护
 
 **旋转倒立摆机器人的构建与强化学习训练项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Armandpl/furuta 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 41 --> 44
-    line [43, 42, 42]
+    line [43, 42, 43]
 ```
 
-2026-11-26 43 → 2026-12-25 42（-1）
+2026-11-27 43 → 2026-12-26 43（+0）
 
 
 ---

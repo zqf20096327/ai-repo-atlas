@@ -1,6 +1,6 @@
 # dean0x/skim
 
-⭐ 32 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
+⭐ 32 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dean0x/skim) · [官网](https://dean0x.github.io/x/skim/) · 个人维护
 
 **面向编码 agent 的上下文压缩 CLI：削减代码与命令输出 token**
 
@@ -46,12 +46,12 @@ Rust 编写的 CLI 工具，面向使用 Claude Code、Cursor、Copilot 等编�
 ```mermaid
 xychart-beta
     title "dean0x/skim 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-26 31 → 2026-12-25 32（+1）
+2026-11-27 31 → 2026-12-26 32（+1）
 
 
 ---

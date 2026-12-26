@@ -45,12 +45,12 @@ Merantix Momentum 开发的 ACIP（Adaptive Compression by Iterative Pruning）�
 ```mermaid
 xychart-beta
     title "merantix-momentum/acip 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

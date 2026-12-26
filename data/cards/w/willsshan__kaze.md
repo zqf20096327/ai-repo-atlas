@@ -1,6 +1,6 @@
 # willsshan/kaze
 
-⭐ 73 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/willsshan/kaze) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/willsshan/kaze) · 个人维护 · 中文 README
 
 **个人桌面 AI 代理：记忆存为你自己的 Markdown 文件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "willsshan/kaze 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "willsshan/kaze 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 66 --> 87
-    line [84, 86, 67, 72, 73]
+    line [84, 86, 67, 72, 73, 73]
 ```
 
-2026-12-19 84 → 2026-12-25 73（-11）
+2026-12-19 84 → 2026-12-26 73（-11）
 
 
 ---

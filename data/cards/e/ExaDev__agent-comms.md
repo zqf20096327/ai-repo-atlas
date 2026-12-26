@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 43 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 组织维护
+⭐ 44 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 组织维护
 
 **为多 harness 的 LLM agent 提供跨工具通信网格**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ExaDev/agent-comms 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43, 43]
+    title "ExaDev/agent-comms 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 40 --> 45
+    line [41, 42, 43, 44]
 ```
 
-2026-11-26 40 → 2026-12-25 43（+3）
+2026-11-27 41 → 2026-12-26 44（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # moely-ai/claude-fable-5-prompt
 
-⭐ 64 · 推送 2026-06-15 · [GitHub](https://github.com/moely-ai/claude-fable-5-prompt) · [官网](https://moely.ai) · 组织维护 · 中文 README
+⭐ 63 · 推送 2026-06-15 · [GitHub](https://github.com/moely-ai/claude-fable-5-prompt) · [官网](https://moely.ai) · 组织维护 · 中文 README
 
 **Claude Fable 5 系统提示词参考集与通用化改写**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "moely-ai/claude-fable-5-prompt 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 63 --> 65
-    line [64, 64]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 62 --> 65
+    line [64, 63]
 ```
 
-2026-11-26 64 → 2026-12-25 64（+0）
+2026-11-27 64 → 2026-12-26 63（-1）
 
 
 ---

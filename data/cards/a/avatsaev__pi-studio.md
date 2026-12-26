@@ -1,6 +1,6 @@
 # avatsaev/pi-studio
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
 
 **在任意机器后台运行 Pi 编码 agent 并随处接入的客户端**
 
@@ -45,13 +45,13 @@ Pi Studio 是 Pi 终端编码 agent 的客户端/管理工具，采用 tmux 式�
 
 ```mermaid
 xychart-beta
-    title "avatsaev/pi-studio 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "avatsaev/pi-studio 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 15 --> 22
-    line [18, 17, 16, 18, 19, 21]
+    line [18, 17, 16, 18, 19, 21, 21]
 ```
 
-2026-12-17 18 → 2026-12-25 21（+3）
+2026-12-17 18 → 2026-12-26 21（+3）
 
 
 ---

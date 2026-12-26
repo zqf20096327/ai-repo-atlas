@@ -1,6 +1,6 @@
 # XXm222/ecommerce-batch-listing
 
-⭐ 51 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
+⭐ 53 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/XXm222/ecommerce-batch-listing) · 个人维护 · 中文 README
 
 **电商卖家多店批量保存商品草稿的桌面工具，含 AI 生图**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "XXm222/ecommerce-batch-listing 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 41 --> 52
-    line [42, 44, 45, 46, 47, 51]
+    title "XXm222/ecommerce-batch-listing 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 41 --> 54
+    line [42, 44, 45, 46, 47, 51, 53]
 ```
 
-2026-12-16 42 → 2026-12-25 51（+9）
+2026-12-16 42 → 2026-12-26 53（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # CMU-HKN/CMU-ECE-CS-Guide
 
-⭐ 690 · TypeScript · 推送 2025-12-30 · [GitHub](https://github.com/CMU-HKN/CMU-ECE-CS-Guide) · [官网](https://cmu-hkn.github.io/CMU-ECE-CS-Guide/) · 组织维护
+⭐ 691 · TypeScript · 推送 2025-12-30 · [GitHub](https://github.com/CMU-HKN/CMU-ECE-CS-Guide) · [官网](https://cmu-hkn.github.io/CMU-ECE-CS-Guide/) · 组织维护
 
 **面向 CMU ECE/CS 学生的核心课程与选修课指南清单**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "CMU-HKN/CMU-ECE-CS-Guide 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 684 --> 691
-    line [685, 686, 687, 688, 689, 690]
+    title "CMU-HKN/CMU-ECE-CS-Guide 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 684 --> 692
+    line [685, 686, 687, 688, 689, 690, 691]
 ```
 
-2026-11-26 685 → 2026-12-25 690（+5）
+2026-11-27 685 → 2026-12-26 691（+6）
 
 
 ---

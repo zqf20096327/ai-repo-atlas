@@ -1,6 +1,6 @@
 # coolriversync/mirascope
 
-⭐ 169 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/coolriversync/mirascope) · [官网](https://coolriversync.github.io/mirascope/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/coolriversync/mirascope) · [官网](https://coolriversync.github.io/mirascope/) · 个人维护
 
 **Mirascope LLM 开发工具链的 Windows 参考页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "coolriversync/mirascope 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 33 --> 181
-    line [45, 169]
+    title "coolriversync/mirascope 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 280
+    line [45, 169, 259]
 ```
 
-2026-12-24 45 → 2026-12-25 169（+124）
+2026-12-24 45 → 2026-12-26 259（+214）
 
 
 ---

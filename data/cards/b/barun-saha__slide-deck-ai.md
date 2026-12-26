@@ -1,6 +1,6 @@
 # barun-saha/slide-deck-ai
 
-⭐ 380 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
+⭐ 380 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
 
 **面向演示文稿创作者，用 LLM 生成并迭代 PowerPoint 幻灯片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "barun-saha/slide-deck-ai 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-26"]
     y-axis "stars" 378 --> 381
     line [379, 380, 379, 380, 380]
 ```
 
-2026-11-26 379 → 2026-12-25 380（+1）
+2026-11-27 379 → 2026-12-26 380（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # BaronCyrus/dsh-packycode-api
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BaronCyrus/dsh-packycode-api) · 个人维护 · 中文 README
 
 **让 PackyCode API Key 接入 DSH 的插件：选模型、轮换 Key、查余额**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的插件，安装后自带 PackyCode 模型分组，�
 ```mermaid
 xychart-beta
     title "BaronCyrus/dsh-packycode-api 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 25 --> 32
     line [26, 27, 28, 29, 30, 31, 31]
 ```
 
-2026-11-26 26 → 2026-12-25 31（+5）
+2026-11-27 26 → 2026-12-26 31（+5）
 
 
 ---

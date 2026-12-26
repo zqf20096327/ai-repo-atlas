@@ -1,6 +1,6 @@
 # guoqingbao/attention.rs
 
-⭐ 32 · Cuda · MIT · 推送 2026-12-24 · [GitHub](https://github.com/guoqingbao/attention.rs) · 个人维护 · 中文 README
+⭐ 32 · Cuda · MIT · 推送 2026-12-25 · [GitHub](https://github.com/guoqingbao/attention.rs) · 个人维护 · 中文 README
 
 **Rust 的 LLM 注意力与算子 CUDA/Metal 内核库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "guoqingbao/attention.rs 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

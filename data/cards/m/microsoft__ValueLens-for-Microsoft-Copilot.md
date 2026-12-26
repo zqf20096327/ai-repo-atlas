@@ -1,6 +1,6 @@
 # microsoft/ValueLens-for-Microsoft-Copilot
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/ValueLens-for-Microsoft-Copilot) · 组织维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/ValueLens-for-Microsoft-Copilot) · 组织维护
 
 **度量 Microsoft 365 Copilot 与 agent 商业价值的 Power BI 模板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/ValueLens-for-Microsoft-Copilot 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-15", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 22 --> 27
-    line [23, 24, 25, 26, 26]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-15", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 22 --> 28
+    line [23, 24, 25, 26, 27]
 ```
 
-2026-11-26 23 → 2026-12-25 26（+3）
+2026-11-27 23 → 2026-12-26 27（+4）
 
 
 ---

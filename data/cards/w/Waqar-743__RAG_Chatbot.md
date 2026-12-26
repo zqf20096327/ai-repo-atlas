@@ -1,6 +1,6 @@
 # Waqar-743/RAG_Chatbot
 
-⭐ 10 · Python · 推送 2026-07-16 · [GitHub](https://github.com/Waqar-743/RAG_Chatbot) · [官网](https://rag-chatbot-waqar.onrender.com) · 个人维护
+⭐ 11 · Python · 推送 2026-07-16 · [GitHub](https://github.com/Waqar-743/RAG_Chatbot) · [官网](https://rag-chatbot-waqar.onrender.com) · 个人维护
 
 **面向开发者的带引用溯源的 RAG 文档问答应用**
 
@@ -46,12 +46,12 @@ Ragnarok 是一个生产部署形态的文档问答系统：将用户上传的 P
 ```mermaid
 xychart-beta
     title "Waqar-743/RAG_Chatbot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

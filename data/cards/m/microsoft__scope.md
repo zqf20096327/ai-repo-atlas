@@ -1,6 +1,6 @@
 # microsoft/scope
 
-⭐ 99 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/scope) · [官网](https://microsoft.github.io/scope/) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/scope) · [官网](https://microsoft.github.io/scope/) · 组织维护
 
 **微软开源的 AI agent 体验评估平台（研究预览）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/scope 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 92 --> 100
     line [93, 94, 95, 96, 97, 98, 99, 99]
 ```
 
-2026-11-26 93 → 2026-12-25 99（+6）
+2026-11-27 93 → 2026-12-26 99（+6）
 
 
 ---

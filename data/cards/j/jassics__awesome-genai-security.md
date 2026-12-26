@@ -1,6 +1,6 @@
 # jassics/awesome-genai-security
 
-⭐ 97 · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
+⭐ 99 · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/jassics/awesome-genai-security) · 个人维护
 
 **GenAI/LLM/Agent 安全资源清单：链接、事件、课程与实践**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jassics/awesome-genai-security 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 90 --> 98
-    line [91, 92, 93, 94, 95, 96, 97, 97]
+    title "jassics/awesome-genai-security 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 91 --> 100
+    line [92, 93, 94, 95, 96, 97, 99]
 ```
 
-2026-11-26 91 → 2026-12-25 97（+6）
+2026-11-27 92 → 2026-12-26 99（+7）
 
 
 ---

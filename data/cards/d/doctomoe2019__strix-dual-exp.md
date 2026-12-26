@@ -1,6 +1,6 @@
 # doctomoe2019/strix-dual-exp
 
-⭐ 17 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/doctomoe2019/strix-dual-exp) · 个人维护
+⭐ 17 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/doctomoe2019/strix-dual-exp) · 个人维护
 
 **双 AMD Strix Halo 主机经 USB4v2 做张量并行 LLM 推理的实验仓库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "doctomoe2019/strix-dual-exp 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-19", "2026-12-26"]
     y-axis "stars" 16 --> 19
     line [17, 18, 17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

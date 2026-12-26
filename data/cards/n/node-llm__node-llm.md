@@ -1,6 +1,6 @@
 # node-llm/node-llm
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
 
 **Node.js 后端优先的 LLM 编排 SDK，统一多供应商 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "node-llm/node-llm 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 41 → 2026-12-26 42（+1）
 
 
 ---

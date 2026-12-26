@@ -1,6 +1,6 @@
 # yakkshit/TypeHuman
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yakkshit/TypeHuman) · [官网](https://typehuman.cedzlabs.com/) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yakkshit/TypeHuman) · [官网](https://typehuman.cedzlabs.com/) · 组织维护
 
 **面向开发者：编排人类意图、AI 生成与 OS 执行的确定性多语言语言**
 
@@ -41,6 +41,18 @@
 > L3: **A deterministic, high-level polyglot orchestration language built on top of TypeScript — designed as a safe, predi
 > L14: - **Polyglot without glue code:** One `.th` file orchestrates **Rust** (speed/OS), **Python** (ML via Apache Arrow)
 > L83:  Install TypeHuman's compact `< 4 KB` skill file into any project so AI coding agents follow `.th` rules without co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yakkshit/TypeHuman 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

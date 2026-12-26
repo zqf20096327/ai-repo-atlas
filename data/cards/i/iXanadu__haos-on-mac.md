@@ -1,6 +1,6 @@
 # iXanadu/haos-on-mac
 
-⭐ 14 · MIT · 推送 2026-07-20 · [GitHub](https://github.com/iXanadu/haos-on-mac) · 个人维护
+⭐ 15 · MIT · 推送 2026-07-20 · [GitHub](https://github.com/iXanadu/haos-on-mac) · 个人维护
 
 **在 Mac Mini 上部署 HAOS 与本地 Ollama 语音助手教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iXanadu/haos-on-mac 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 14（+0）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

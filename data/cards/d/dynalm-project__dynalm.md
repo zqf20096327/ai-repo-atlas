@@ -1,6 +1,6 @@
 # dynalm-project/dynalm
 
-⭐ 21 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
+⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
 
 **在 Mac/Linux/Windows 本地运行 LLM 的引擎，内置 OpenAI 兼容服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dynalm-project/dynalm 星数(近 8 点)"
-    x-axis ["2026-10-23", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 22
-    line [3, 4, 13, 15, 18, 20, 21, 21]
+    x-axis ["2026-10-24", "2026-11-11", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 23
+    line [3, 4, 13, 15, 18, 20, 21, 22]
 ```
 
-2026-10-23 3 → 2026-12-25 21（+18）
+2026-10-24 3 → 2026-12-26 22（+19）
 
 
 ---

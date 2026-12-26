@@ -41,6 +41,18 @@
 > L9: A reference image gives the identity and a driving video gives the motion and expression. Long videos are processed 
 > L22: Restart ComfyUI. The nodes are in the **FlashPortrait** category. Run `pip` in the Python environment ComfyUI uses.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/ComfyUI-FlashPortrait 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 26
+    line [25, 25]
+```
+
+2026-12-25 25 → 2026-12-26 25（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `04c0770eb0b2` · [字段定义](../../DATASET.md)*

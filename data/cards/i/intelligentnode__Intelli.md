@@ -46,13 +46,13 @@ Python 框架，用于创建聊天机器人与 AI agent 工作流：通过统一
 
 ```mermaid
 xychart-beta
-    title "intelligentnode/Intelli 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    title "intelligentnode/Intelli 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 54 --> 56
+    line [55, 55]
 ```
 
-2026-11-26 54 → 2026-12-25 55（+1）
+2026-11-27 55 → 2026-12-26 55（+0）
 
 
 ---

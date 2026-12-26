@@ -1,6 +1,6 @@
 # heyshoo/benny
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/heyshoo/benny) · [官网](https://benny.heyshoo.in) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/heyshoo/benny) · [官网](https://benny.heyshoo.in) · 个人维护
 
 **自托管的 GitHub AI 软件工程师：在 issue 里指派研究、写码、开 PR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "heyshoo/benny 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

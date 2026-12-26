@@ -1,6 +1,6 @@
 # lisresearchgroup/math-rsi
 
-⭐ 82 · Lean · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
+⭐ 84 · Lean · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lisresearchgroup/math-rsi) · [官网](https://lisresearchgroup.github.io/math-rsi/) · 组织维护 · 中文 README
 
 **给数学研究者提供自改进 agent 工作流：从选题到可验证证明**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lisresearchgroup/math-rsi 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 65 --> 83
-    line [66, 69, 71, 72, 74, 75, 76, 77, 78, 79, 80, 82]
+    title "lisresearchgroup/math-rsi 星数(近 13 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 65 --> 85
+    line [66, 69, 71, 72, 74, 75, 76, 77, 78, 79, 80, 82, 84]
 ```
 
-2026-11-26 66 → 2026-12-25 82（+16）
+2026-11-27 66 → 2026-12-26 84（+18）
 
 
 ---

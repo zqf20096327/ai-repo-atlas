@@ -1,6 +1,6 @@
 # avivsinai/jenkins-cli
 
-⭐ 107 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
+⭐ 107 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/avivsinai/jenkins-cli) · [官网](https://github.com/avivsinai/jenkins-cli) · 个人维护
 
 **给 Jenkins 运维者的 gh 风格终端 CLI：管理任务、运行、日志与凭证**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "avivsinai/jenkins-cli 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-26"]
     y-axis "stars" 101 --> 108
     line [102, 103, 107, 107]
 ```
 
-2026-11-26 102 → 2026-12-25 107（+5）
+2026-11-27 102 → 2026-12-26 107（+5）
 
 
 ---

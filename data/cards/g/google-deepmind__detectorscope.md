@@ -1,6 +1,6 @@
 # google-deepmind/detectorscope
 
-⭐ 504 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/google-deepmind/detectorscope) · [官网](https://aclanthology.org/2026.emnlp-main.762/) · 组织维护
+⭐ 505 · Python · Apache-2.0 · 推送 2026-10-24 · [GitHub](https://github.com/google-deepmind/detectorscope) · [官网](https://aclanthology.org/2026.emnlp-main.762/) · 组织维护
 
 **可解释 AI 文本检测器：每条预测分解为可读特征**
 
@@ -47,12 +47,12 @@ Google DeepMind 与 Penn NLP 发布的 AI 文本检测库（EMNLP 2026 论文配
 ```mermaid
 xychart-beta
     title "google-deepmind/detectorscope 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 500 --> 508
-    line [501, 502, 503, 505, 506, 507, 506, 507, 506, 505, 504, 504]
+    line [501, 502, 503, 505, 506, 507, 506, 507, 506, 505, 504, 505]
 ```
 
-2026-11-26 501 → 2026-12-25 504（+3）
+2026-11-27 501 → 2026-12-26 505（+4）
 
 
 ---

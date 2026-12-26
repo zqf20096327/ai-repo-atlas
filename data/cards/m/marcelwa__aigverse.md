@@ -1,6 +1,6 @@
 # marcelwa/aigverse
 
-⭐ 96 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
+⭐ 96 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marcelwa/aigverse) · [官网](https://aigverse.readthedocs.io/) · 组织维护
 
 **面向 EDA/ML 研究者的 Python 逻辑综合与 AIG 处理库**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "marcelwa/aigverse 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-25"]
+    title "marcelwa/aigverse 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 92 --> 97
-    line [93, 94, 95, 96]
+    line [93, 94, 95, 96, 96]
 ```
 
-2026-11-26 93 → 2026-12-25 96（+3）
+2026-11-27 93 → 2026-12-26 96（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Fablestarexpanse/Prompt2Panel-Studio
 
-⭐ 7 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Fablestarexpanse/Prompt2Panel-Studio) · [官网](https://github.com/Fablestarexpanse/Prompt2Panel-Studio/wiki) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Fablestarexpanse/Prompt2Panel-Studio) · [官网](https://github.com/Fablestarexpanse/Prompt2Panel-Studio/wiki) · 个人维护
 
 **连接自有 ComfyUI 的 Windows 漫画制作桌面应用**
 
@@ -46,12 +46,12 @@ Rust（Dioxus）编写的 Windows 桌面应用，将剧本转为分镜页并向�
 ```mermaid
 xychart-beta
     title "Fablestarexpanse/Prompt2Panel-Studio 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-24", "2026-12-26"]
     y-axis "stars" 5 --> 8
     line [6, 7, 7]
 ```
 
-2026-12-18 6 → 2026-12-25 7（+1）
+2026-12-18 6 → 2026-12-26 7（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeeStiz/quench
 
-⭐ 5 · C · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
+⭐ 6 · C · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DeeStiz/quench) · 个人维护
 
 **Mac 上运行开源语言模型的本地推理引擎，提供 OpenAI/Anthropic 兼容 API**
 
@@ -41,6 +41,18 @@
 > L3: Quench runs open language models on your Mac: Qwen, Gemma, Nemotron, LFM and others. Ask a question in the terminal,
 > L42: Then point any app for the OpenAI API at `http://127.0.0.1:8090/v1`, with the model name `Qwen3.5-4B-4bit`. Apps fo
 > L79: Quench is written in C23, Metal 4 and Objective-C.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "DeeStiz/quench 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-25 5 → 2026-12-26 6（+1）
 
 
 ---

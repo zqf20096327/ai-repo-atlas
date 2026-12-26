@@ -1,6 +1,6 @@
 # brunoamaral/gregory-ai
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/brunoamaral/gregory-ai) · [官网](https://gregory-ai.com/) · 个人维护
 
 **面向科研人员的论文追踪与 ML 相关性筛选系统**
 
@@ -47,12 +47,12 @@ GregoryAI 是一个基于 Django 的系统，用机器学习与自然语言处�
 ```mermaid
 xychart-beta
     title "brunoamaral/gregory-ai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-26 58 → 2026-12-25 59（+1）
+2026-11-27 58 → 2026-12-26 59（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # azzazrachid/statflow-studio
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/azzazrachid/statflow-studio) · [官网](https://azzazrachid.github.io/statflow-studio/) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/azzazrachid/statflow-studio) · [官网](https://azzazrachid.github.io/statflow-studio/) · 个人维护
 
 **给非技术用户的 AI 引导式可视化统计分析桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "azzazrachid/statflow-studio 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-20 3 → 2026-12-25 4（+1）
+2026-12-20 3 → 2026-12-26 4（+1）
 
 
 ---

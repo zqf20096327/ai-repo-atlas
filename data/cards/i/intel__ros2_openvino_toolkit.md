@@ -1,6 +1,6 @@
 # intel/ros2_openvino_toolkit
 
-⭐ 191 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
+⭐ 192 · C++ · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/intel/ros2_openvino_toolkit) · [官网](https://developer.robotics.intel.com) · 组织维护
 
 **机器人开发者：在 ROS 2 中用 OpenVINO 在 Intel 硬件上部署视觉推理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "intel/ros2_openvino_toolkit 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 188 --> 192
-    line [189, 190, 191, 191]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 188 --> 193
+    line [189, 190, 191, 192]
 ```
 
-2026-11-26 189 → 2026-12-25 191（+2）
+2026-11-27 189 → 2026-12-26 192（+3）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "flxrnc/unsubscribe 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    title "flxrnc/unsubscribe 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-12-21 11 → 2026-12-25 10（-1）
+2026-12-21 11 → 2026-12-26 10（-1）
 
 
 ---

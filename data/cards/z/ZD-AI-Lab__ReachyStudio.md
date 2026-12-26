@@ -1,6 +1,6 @@
 # ZD-AI-Lab/ReachyStudio
 
-⭐ 3 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ZD-AI-Lab/ReachyStudio) · [官网](https://icon.zhiding.cn/special/ai/robot/index.html) · 组织维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ZD-AI-Lab/ReachyStudio) · [官网](https://icon.zhiding.cn/special/ai/robot/index.html) · 组织维护 · 中文 README
 
 **面向 Reachy Mini Wireless 机器人的本地优先中文语音对话 Web 控制台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZD-AI-Lab/ReachyStudio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-18", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-18 3 → 2026-12-25 3（+0）
+2026-12-18 3 → 2026-12-26 4（+1）
 
 
 ---

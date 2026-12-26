@@ -1,6 +1,6 @@
 # voyager67/freefall-windows
 
-⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/voyager67/freefall-windows) · [官网](https://voyager67.github.io/freefall-windows/) · 个人维护
 
 **Windows 桌面语音+屏幕 AI 代理：口述任务自动执行**
 
@@ -45,13 +45,13 @@ Rust + Tauri v2 构建的 Windows 10/11 原生桌面应用，基于上游 macOS 
 
 ```mermaid
 xychart-beta
-    title "voyager67/freefall-windows 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 18
-    line [10, 17]
+    title "voyager67/freefall-windows 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 29
+    line [10, 17, 28]
 ```
 
-2026-12-24 10 → 2026-12-25 17（+7）
+2026-12-24 10 → 2026-12-26 28（+18）
 
 
 ---

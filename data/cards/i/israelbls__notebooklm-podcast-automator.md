@@ -1,6 +1,6 @@
 # israelbls/notebooklm-podcast-automator
 
-⭐ 118 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/israelbls/notebooklm-podcast-automator) · 个人维护
+⭐ 117 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/israelbls/notebooklm-podcast-automator) · 个人维护
 
 **用 API 自动化操作 Google NotebookLM 生成播客音频**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "israelbls/notebooklm-podcast-automator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 117 --> 119
-    line [118, 118]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 116 --> 119
+    line [118, 117]
 ```
 
-2026-11-26 118 → 2026-12-25 118（+0）
+2026-11-27 118 → 2026-12-26 117（-1）
 
 
 ---

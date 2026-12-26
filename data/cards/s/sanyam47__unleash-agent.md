@@ -1,6 +1,6 @@
 # sanyam47/unleash-agent
 
-⭐ 34 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
 
 **本地优先的语音控制 AI 工作室与自主编码代理平台**
 
@@ -46,12 +46,12 @@ Windows 桌面端运行的应用：通过 Ollama 运行 1.5B–14B+ 本地模型
 ```mermaid
 xychart-beta
     title "sanyam47/unleash-agent 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-12", "2026-12-26"]
     y-axis "stars" 28 --> 35
     line [29, 31, 32, 33, 34, 34]
 ```
 
-2026-11-29 29 → 2026-12-25 34（+5）
+2026-11-29 29 → 2026-12-26 34（+5）
 
 
 ---

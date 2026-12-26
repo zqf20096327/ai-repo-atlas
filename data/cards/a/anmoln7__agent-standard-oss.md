@@ -1,6 +1,6 @@
 # anmoln7/agent-standard-oss
 
-⭐ 19 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
+⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
 
 **让 AI 编码 agent 指令文件保持单一来源与准确的规范和工具**
 
@@ -46,12 +46,12 @@ agent-standard 是一套约束 AI 编码 agent 指令文件（AGENTS.md/CLAUDE.m
 ```mermaid
 xychart-beta
     title "anmoln7/agent-standard-oss 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 19（+0）
 
 
 ---

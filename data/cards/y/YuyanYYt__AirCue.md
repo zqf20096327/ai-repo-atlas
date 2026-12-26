@@ -1,6 +1,6 @@
 # YuyanYYt/AirCue
 
-⭐ 27 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
+⭐ 33 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/YuyanYYt/AirCue) · 个人维护 · 中文 README
 
 **macOS 菜单栏实时语音视觉桌面操作助手，用户说出目标即可执行**
 
@@ -41,6 +41,18 @@
 > L5:  面向 macOS 14+ 的纯原生菜单栏实时语音 + 视觉自主桌面助手
 > L43: **AirCue**（`com.aircue.mac`）是一款纯菜单栏常驻（`LSUIElement` / `.accessory`）的 macOS 原生多模态桌面操作与引导助手。你只需说出目标或愿望，AirCue 就能通过实时音
 > L45: 与闭源绑定的桌面 Agent 不同，AirCue **完全开放模型接入层**：支持 WebRTC 全双工实时音视频模型、独立高清视觉模型、流式 ASR + 任意 OpenAI 兼容 HTTP 视觉模型自由组合；所有 API Key
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YuyanYYt/AirCue 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 34
+    line [27, 33]
+```
+
+2026-12-25 27 → 2026-12-26 33（+6）
 
 
 ---

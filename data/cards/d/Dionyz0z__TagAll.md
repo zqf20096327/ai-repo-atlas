@@ -1,6 +1,6 @@
 # Dionyz0z/TagAll
 
-⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Dionyz0z/TagAll) · 个人维护
+⭐ 10 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Dionyz0z/TagAll) · 个人维护
 
 **本地 AI 图片打标与混合搜索的 Windows 桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Dionyz0z/TagAll 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "Dionyz0z/TagAll 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-12-24 9 → 2026-12-25 10（+1）
+2026-12-24 9 → 2026-12-26 10（+1）
 
 
 ---

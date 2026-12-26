@@ -45,12 +45,12 @@ Python 包，把 .avi/.mp4 等 RGB 视频转写为 TensorFlow 的 TFRecord 文�
 ```mermaid
 xychart-beta
     title "ferreirafabio/video2tfrecord 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 153 --> 155
     line [154, 154]
 ```
 
-2026-11-26 154 → 2026-12-25 154（+0）
+2026-11-27 154 → 2026-12-26 154（+0）
 
 
 ---

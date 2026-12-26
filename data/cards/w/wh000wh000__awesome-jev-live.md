@@ -1,6 +1,6 @@
 # wh000wh000/awesome-jev-live
 
-⭐ 347 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护
+⭐ 347 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/wh000wh000/awesome-jev-live) · [官网](https://wh000wh000.github.io/awesome-jev-live/) · 个人维护
 
 **面向开发者的 Jev 生态证据分级索引：801 条目，每 2 小时自动重建**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wh000wh000/awesome-jev-live 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25"]
+    title "wh000wh000/awesome-jev-live 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-26"]
     y-axis "stars" 343 --> 384
-    line [380, 379, 380, 381, 360, 359, 346, 347, 347]
+    line [379, 380, 381, 360, 359, 346, 347, 347]
 ```
 
-2026-11-26 380 → 2026-12-25 347（-33）
+2026-11-27 379 → 2026-12-26 347（-32）
 
 
 ---

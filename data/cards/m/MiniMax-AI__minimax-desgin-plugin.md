@@ -44,13 +44,13 @@ MiniMax 官方开源的 ComfyUI 插件，为 MiniMax Design 创作产品提供�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/minimax-desgin-plugin 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "MiniMax-AI/minimax-desgin-plugin 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 10 --> 13
-    line [11, 12]
+    line [11, 12, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

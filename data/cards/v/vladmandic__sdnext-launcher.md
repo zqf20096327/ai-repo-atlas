@@ -1,6 +1,6 @@
 # vladmandic/sdnext-launcher
 
-⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/vladmandic/sdnext-launcher) · [官网](https://vladmandic.github.io/sdnext-docs/) · 个人维护
+⭐ 16 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vladmandic/sdnext-launcher) · [官网](https://vladmandic.github.io/sdnext-docs/) · 个人维护
 
 **Windows 一体化安装启动器：免配置安装运行 SD.Next**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vladmandic/sdnext-launcher 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 16（+1）
 
 
 ---

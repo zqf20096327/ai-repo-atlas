@@ -1,6 +1,6 @@
 # duyu09/MKTY-System
 
-⭐ 20 · Vue · MIT · 推送 2026-12-19 · [GitHub](https://github.com/duyu09/MKTY-System) · [官网](https://doi.org/10.5281/zenodo.17444889) · 个人维护 · 中文 README
+⭐ 19 · Vue · MIT · 推送 2026-12-19 · [GitHub](https://github.com/duyu09/MKTY-System) · [官网](https://doi.org/10.5281/zenodo.17444889) · 个人维护 · 中文 README
 
 **面向医患的 LLM 多模态健康管理及诊断辅助系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "duyu09/MKTY-System 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 19 --> 22
-    line [21, 20, 20]
+    x-axis ["2026-10-18", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 18 --> 22
+    line [21, 20, 19]
 ```
 
-2026-10-18 21 → 2026-12-25 20（-1）
+2026-10-18 21 → 2026-12-26 19（-2）
 
 
 ---

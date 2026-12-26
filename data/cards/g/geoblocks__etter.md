@@ -46,12 +46,12 @@ etter 是 Camptocamp 赞助开发的 Python 库，职责单一：从多语言查
 ```mermaid
 xychart-beta
     title "geoblocks/etter 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 19（+0）
 
 
 ---

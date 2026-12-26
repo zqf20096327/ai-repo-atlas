@@ -1,6 +1,6 @@
 # melih-unsal/nightskill
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
+⭐ 86 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/melih-unsal/nightskill) · [官网](https://melih-unsal.github.io/nightskill/) · 个人维护
 
 **把任意应用一次性学成 MCP 工具和技能的命令行工具**
 
@@ -44,13 +44,13 @@ nightskill 由 agent 探索 Web 或桌面应用（含无 API 的应用），为�
 
 ```mermaid
 xychart-beta
-    title "melih-unsal/nightskill 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 89
-    line [36, 43, 49, 56, 62, 71, 79, 85]
+    title "melih-unsal/nightskill 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 91
+    line [36, 43, 49, 56, 62, 71, 79, 85, 86]
 ```
 
-2026-12-18 36 → 2026-12-25 85（+49）
+2026-12-18 36 → 2026-12-26 86（+50）
 
 
 ---

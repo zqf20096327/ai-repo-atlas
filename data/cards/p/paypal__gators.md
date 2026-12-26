@@ -1,6 +1,6 @@
 # paypal/gators
 
-⭐ 31 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/paypal/gators) · [官网](https://paypal.github.io/gators/) · 组织维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/paypal/gators) · [官网](https://paypal.github.io/gators/) · 组织维护
 
 **基于 Polars 的 Python 数据预处理与特征工程库（131 个 sklearn 风格转换器）**
 
@@ -47,12 +47,12 @@ PayPal PSP 数据团队构建在 Polars 之上的预处理与特征工程库，�
 ```mermaid
 xychart-beta
     title "paypal/gators 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-26 31 → 2026-12-25 31（+0）
+2026-11-27 31 → 2026-12-26 31（+0）
 
 
 ---

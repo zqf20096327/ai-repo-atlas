@@ -1,6 +1,6 @@
 # nadilk/ai-photo-manager
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/nadilk/ai-photo-manager) · 个人维护
+⭐ 7 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nadilk/ai-photo-manager) · 个人维护
 
 **Windows 本地照片/视频管理应用，用设备端 AI 整理与检索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nadilk/ai-photo-manager 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-23 7 → 2026-12-25 7（+0）
+2026-12-23 7 → 2026-12-26 7（+0）
 
 
 ---

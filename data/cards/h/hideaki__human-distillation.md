@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hideaki/human-distillation 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    title "hideaki/human-distillation 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-25 5（+2）
+2026-11-27 4 → 2026-12-26 5（+1）
 
 
 ---

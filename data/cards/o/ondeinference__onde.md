@@ -1,6 +1,6 @@
 # ondeinference/onde
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ondeinference/onde) · [官网](https://ondeinference.com/sdk) · 个人维护
 
 **给移动/桌面开发者在端侧运行 LLM 与图像模型的推理库**
 
@@ -46,12 +46,12 @@ Rust 编写的端侧推理库，通过 GGUF 与 UQFF 格式运行 LLM（聊天�
 ```mermaid
 xychart-beta
     title "ondeinference/onde 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-26 31 → 2026-12-25 31（+0）
+2026-11-27 31 → 2026-12-26 31（+0）
 
 
 ---

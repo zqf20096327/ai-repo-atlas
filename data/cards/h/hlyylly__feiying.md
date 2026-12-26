@@ -1,6 +1,6 @@
 # hlyylly/feiying
 
-⭐ 65 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hlyylly/feiying) · 个人维护 · 中文 README
+⭐ 66 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/hlyylly/feiying) · 个人维护 · 中文 README
 
 **发片名即从 Telegram 自动搜片入库并流播的自托管工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "hlyylly/feiying 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 60 --> 66
-    line [61, 62, 63, 64, 65, 65]
+    title "hlyylly/feiying 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 61 --> 67
+    line [62, 63, 64, 65, 66]
 ```
 
-2026-11-26 61 → 2026-12-25 65（+4）
+2026-11-27 62 → 2026-12-26 66（+4）
 
 
 ---

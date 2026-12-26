@@ -1,6 +1,6 @@
 # theopenbee/openbee
 
-⭐ 57 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 个人维护 · 中文 README
+⭐ 56 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/theopenbee/openbee) · [官网](https://www.theopenbee.com/) · 个人维护 · 中文 README
 
 **把 agent CLI 编排为常驻多智能体团队的自托管协调器**
 
@@ -45,12 +45,12 @@ OpenBee 将已安装的 agent CLI（Claude Code、Codex、pi、OpenCode）编排
 ```mermaid
 xychart-beta
     title "theopenbee/openbee 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 55 --> 58
-    line [56, 57, 56, 57, 56, 57, 57]
+    line [56, 57, 56, 57, 56, 57, 56]
 ```
 
-2026-11-26 56 → 2026-12-25 57（+1）
+2026-11-27 56 → 2026-12-26 56（+0）
 
 
 ---

@@ -45,13 +45,13 @@ GhostClaw 是 NanoClaw 的分支，去除 Docker 容器，agent 以 Node.js 子�
 
 ```mermaid
 xychart-beta
-    title "b1rdmania/ghostclaw 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-25"]
-    y-axis "stars" 63 --> 68
-    line [67, 65, 64, 64]
+    title "b1rdmania/ghostclaw 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
+    y-axis "stars" 63 --> 66
+    line [65, 64, 64]
 ```
 
-2026-11-26 67 → 2026-12-25 64（-3）
+2026-11-27 65 → 2026-12-26 64（-1）
 
 
 ---

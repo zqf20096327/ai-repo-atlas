@@ -1,6 +1,6 @@
 # onzag/dreamengine
 
-⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/onzag/dreamengine) · [官网](https://WildReality.org) · 个人维护
+⭐ 13 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/onzag/dreamengine) · [官网](https://WildReality.org) · 个人维护
 
 **面向角色扮演玩家与创作者的 LLM 驱动网络模拟引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onzag/dreamengine 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

@@ -44,13 +44,13 @@ Go 编写的 CLI/TUI 应用，将 Claude、Gemini、Qwen、Codex、Copilot 等 A
 
 ```mermaid
 xychart-beta
-    title "kevinelliott/agentpipe 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 155 --> 160
-    line [156, 157, 158, 159, 159]
+    title "kevinelliott/agentpipe 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 156 --> 160
+    line [157, 158, 159, 159]
 ```
 
-2026-11-26 156 → 2026-12-25 159（+3）
+2026-11-27 157 → 2026-12-26 159（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Limbo0x01/osm
 
-⭐ 109 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
+⭐ 117 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
 **终端里的开源漏洞赏金 AI agent：做侦察并取证证明漏洞**
 
@@ -46,13 +46,13 @@ Go 编写的终端 AI agent，面向 bug bounty、渗透测试与 CTF 场景：�
 
 ```mermaid
 xychart-beta
-    title "Limbo0x01/osm 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 34 --> 115
-    line [40, 80, 96, 109]
+    title "Limbo0x01/osm 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 33 --> 124
+    line [40, 80, 96, 109, 117]
 ```
 
-2026-12-21 40 → 2026-12-25 109（+69）
+2026-12-21 40 → 2026-12-26 117（+77）
 
 
 ---

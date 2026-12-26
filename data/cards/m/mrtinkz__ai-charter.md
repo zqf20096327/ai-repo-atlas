@@ -1,6 +1,6 @@
 # mrtinkz/ai-charter
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mrtinkz/ai-charter) · [官网](https://mrtinkz.github.io/ai-charter/) · 个人维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mrtinkz/ai-charter) · [官网](https://mrtinkz.github.io/ai-charter/) · 个人维护
 
 **通用 AI 治理章程与模型认证公开登记站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mrtinkz/ai-charter 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-11-26 48 → 2026-12-25 47（-1）
+2026-11-27 48 → 2026-12-26 47（-1）
 
 
 ---

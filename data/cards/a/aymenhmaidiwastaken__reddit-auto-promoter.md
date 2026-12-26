@@ -44,13 +44,13 @@ Python 编写的 Reddit 推广自动化工具：通过 undetected-chromedriver �
 
 ```mermaid
 xychart-beta
-    title "aymenhmaidiwastaken/reddit-auto-promoter 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "aymenhmaidiwastaken/reddit-auto-promoter 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 14 --> 17
-    line [15, 16]
+    line [15, 16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 16（+1）
 
 
 ---

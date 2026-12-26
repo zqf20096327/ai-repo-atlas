@@ -1,6 +1,6 @@
 # mgifford/accessibility-skills
 
-⭐ 70 · JavaScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/mgifford/accessibility-skills) · [官网](https://mgifford.github.io/accessibility-skills/) · 个人维护
+⭐ 70 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mgifford/accessibility-skills) · [官网](https://mgifford.github.io/accessibility-skills/) · 个人维护
 
 **面向 AI agent 的无障碍开发技能合集：30+ 主题规则**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mgifford/accessibility-skills 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25"]
+    title "mgifford/accessibility-skills 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 61 --> 71
-    line [62, 63, 64, 65, 66, 68, 69, 70]
+    line [62, 63, 64, 65, 66, 68, 69, 70, 70]
 ```
 
-2026-11-26 62 → 2026-12-25 70（+8）
+2026-11-27 62 → 2026-12-26 70（+8）
 
 
 ---

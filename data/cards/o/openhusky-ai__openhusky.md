@@ -1,6 +1,6 @@
 # openhusky-ai/openhusky
 
-⭐ 4 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/openhusky-ai/openhusky) · [官网](https://openhusky.dev) · 组织维护 · 中文 README
+⭐ 4 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openhusky-ai/openhusky) · [官网](https://openhusky.dev) · 组织维护 · 中文 README
 
 **Java 高并发应用的嵌入式 Agent 运行时框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "openhusky-ai/openhusky 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-25 4（+1）
+2026-12-14 3 → 2026-12-26 4（+1）
 
 
 ---

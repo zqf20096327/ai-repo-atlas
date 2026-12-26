@@ -1,6 +1,6 @@
 # Gloriagroup/prometheus-prompts
 
-⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gloriagroup/prometheus-prompts) · [官网](https://gloriagroup.github.io/prometheus-prompts/) · 组织维护
+⭐ 269 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gloriagroup/prometheus-prompts) · [官网](https://gloriagroup.github.io/prometheus-prompts/) · 组织维护
 
 **面向后端工程师与提示词工程师的结构化提示词模板库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Gloriagroup/prometheus-prompts 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 43 --> 203
-    line [56, 190]
+    title "Gloriagroup/prometheus-prompts 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 35 --> 290
+    line [56, 190, 269]
 ```
 
-2026-12-24 56 → 2026-12-25 190（+134）
+2026-12-24 56 → 2026-12-26 269（+213）
 
 
 ---

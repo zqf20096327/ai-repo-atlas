@@ -1,6 +1,6 @@
 # nshkrdotcom/trinity_coordinator
 
-⭐ 79 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/trinity_coordinator) · [官网](https://github.com/nshkrdotcom/trinity_coordinator) · 个人维护
+⭐ 80 · Elixir · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nshkrdotcom/trinity_coordinator) · [官网](https://github.com/nshkrdotcom/trinity_coordinator) · 个人维护
 
 **Elixir 实现的本地小模型 LLM 路由协调器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nshkrdotcom/trinity_coordinator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 78 --> 80
-    line [79, 79]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 78 --> 81
+    line [79, 80]
 ```
 
-2026-11-26 79 → 2026-12-25 79（+0）
+2026-11-27 79 → 2026-12-26 80（+1）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jihoonkr/Deep-Reinforcement-Learning-with-Double-Q-learning 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 61 --> 63
     line [62, 62]
 ```
 
-2026-12-18 62 → 2026-12-25 62（+0）
+2026-12-18 62 → 2026-12-26 62（+0）
 
 
 ---

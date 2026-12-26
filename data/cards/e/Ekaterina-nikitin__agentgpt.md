@@ -1,6 +1,6 @@
 # Ekaterina-nikitin/agentgpt
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ekaterina-nikitin/agentgpt) · [官网](https://ekaterina-nikitin.github.io/agentgpt/) · 个人维护
+⭐ 266 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ekaterina-nikitin/agentgpt) · [官网](https://ekaterina-nikitin.github.io/agentgpt/) · 个人维护
 
 **面向 Windows 开发者的自然语言浏览器自动化 agent 框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ekaterina-nikitin/agentgpt 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 196
-    line [42, 182]
+    title "Ekaterina-nikitin/agentgpt 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 288
+    line [42, 182, 266]
 ```
 
-2026-12-24 42 → 2026-12-25 182（+140）
+2026-12-24 42 → 2026-12-26 266（+224）
 
 
 ---

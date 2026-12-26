@@ -1,6 +1,6 @@
 # hibuka-labs/phimint
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hibuka-labs/phimint) · [官网](https://hibuka-labs.github.io/phimint/) · 组织维护 · 中文 README
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hibuka-labs/phimint) · [官网](https://hibuka-labs.github.io/phimint/) · 组织维护 · 中文 README
 
 **终端 AI 编码 agent：读码改码编译测试的全流程循环**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hibuka-labs/phimint 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 15, 16, 16]
+    title "hibuka-labs/phimint 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 13 --> 18
+    line [14, 15, 16, 17]
 ```
 
-2026-11-26 13 → 2026-12-25 16（+3）
+2026-11-27 14 → 2026-12-26 17（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Luckolite/Score-Reader
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Luckolite/Score-Reader) · [官网](https://github.com/Luckolite/Sheet-Music-Recognition/blob/main/docs/README.md) · 个人维护
 
 **面向乐谱使用者的离线光学乐谱识别工具，图片/PDF 转 MusicXML/MIDI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Luckolite/Score-Reader 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 14 --> 21
     line [15, 16, 17, 20, 20]
 ```
 
-2026-12-14 15 → 2026-12-25 20（+5）
+2026-12-14 15 → 2026-12-26 20（+5）
 
 
 ---

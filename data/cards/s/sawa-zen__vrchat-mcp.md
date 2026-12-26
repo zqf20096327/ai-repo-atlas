@@ -1,6 +1,6 @@
 # sawa-zen/vrchat-mcp
 
-⭐ 72 · TypeScript · MIT · 推送 2026-02-03 · [GitHub](https://github.com/sawa-zen/vrchat-mcp) · 个人维护
+⭐ 71 · TypeScript · MIT · 推送 2026-02-03 · [GitHub](https://github.com/sawa-zen/vrchat-mcp) · 个人维护
 
 **让 AI 客户端通过 MCP 访问 VRChat API 的服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sawa-zen/vrchat-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 72]
+    line [71, 72, 71]
 ```
 
-2026-11-26 71 → 2026-12-25 72（+1）
+2026-11-27 71 → 2026-12-26 71（+0）
 
 
 ---

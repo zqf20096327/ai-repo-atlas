@@ -1,6 +1,6 @@
 # yylo-dev/yylo
 
-⭐ 69 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yylo-dev/yylo) · [官网](https://yylo.dev) · 组织维护
+⭐ 69 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yylo-dev/yylo) · [官网](https://yylo.dev) · 组织维护
 
 **面向开发者的编码 Agent 编排 CLI，统一接入多个官方后端**
 
@@ -46,12 +46,12 @@ YYLO 是一个终端/浏览器双入口的 coding-agent 编排 CLI（npm 包 @yy
 ```mermaid
 xychart-beta
     title "yylo-dev/yylo 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 68 --> 70
     line [69, 69]
 ```
 
-2026-11-26 69 → 2026-12-25 69（+0）
+2026-11-27 69 → 2026-12-26 69（+0）
 
 
 ---

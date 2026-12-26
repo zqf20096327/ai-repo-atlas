@@ -1,10 +1,10 @@
 # postgres-ai/database-lab-engine
 
-⭐ 2,827 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/postgres-ai/database-lab-engine) · [官网](https://postgres.ai/products/dblab_engine) · 组织维护
+⭐ 2,829 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/postgres-ai/database-lab-engine) · [官网](https://postgres.ai/products/dblab_engine) · 组织维护
 
-**为 Postgres 提供秒级瘦克隆与分支，加速开发测试**
+**给开发者提供 Postgres 数据库秒级分支与瘦克隆的环境引擎**
 
-DBLab Engine 基于 CoW（ZFS/LVM）为任意 PostgreSQL 提供数据库分支与瘦克隆，可在单机上并行运行数十个独立克隆（1 TiB 库约 10 秒克隆），用于搭建 dev/QA/staging 环境、SQL 优化分析（配套 Joe 机器人）与 CI/CD 中的迁移测试。支持物理（pg_basebackup/WAL-G/pgBackRest）与逻辑（dump/restore）两种数据获取，提供 PITR、克隆大版本原地升级、资源配额、Prometheus 监控等；提供 SE（付费，$62/月起）与 CE（免费）两个版本，组件以 Docker 容器打包。
+基于 Copy-on-Write（ZFS 默认，LVM 可选）的 Postgres 数据库分支与瘦克隆引擎：对数据目录做快照管理，可在约 10 秒内克隆 TiB 级数据库，并在单机并行运行数十个独立克隆。支持物理（pg_basebackup/WAL-G/pgBackRest）与逻辑（dump/restore）数据获取、PITR、保留策略、克隆级大版本原地升级，提供 UI、API、CLI 三种操作方式，全部组件以 Docker 容器打包。分社区版（免费）与标准版（付费，起步 $62/月）。
 
 ## 筛选速览
 
@@ -20,40 +20,39 @@ DBLab Engine 基于 CoW（ZFS/LVM）为任意 PostgreSQL 提供数据库分支�
 
 ## 能力要点
 
-- 基于 ZFS/LVM 的瘦克隆，1 TiB 库约 10 秒出克隆
-- 支持 PostgreSQL 10–18，物理与逻辑两种数据获取方式
-- 克隆大版本原地升级（pg_upgrade --link），提供 UI/API/CLI 三种操作面
-- CI/CD 中自动测试数据库变更，覆盖迁移测试
+- 基于 ZFS/LVM CoW 的秒级瘦克隆与数据库分支
+- 支持 PG 10–18，兼容自管与 AWS RDS、GCP Cloud SQL、Supabase 等托管服务
+- 物理/逻辑两种数据供给方式及 PITR、克隆大版本原地升级
+- 提供 UI、API、CLI，全部组件以 Docker 容器分发
 
 ## 适用场景
 
-- 用全尺寸生产级数据搭建开发/QA/staging 环境
-- 为 SQL 查询分析与优化提供临时全量数据库克隆
-- 在 CI 流水线中自动验证数据库迁移变更
-- 快速验证 ChatGPT/LLM 方案是否产生幻觉
+- 用生产级全量数据库搭建 dev/QA/staging 环境
+- 在 CI/CD 中自动测试全部数据库迁移变更
+- 为 SQL 查询分析优化提供临时全尺寸克隆
+- 快速验证 ChatGPT 等 LLM 概念以核查幻觉
 
 ## 场景标签
 
- · 领域:数据库工具/DevOps
+ · 领域:数据库工具/开发测试基础设施
 
 ## 证据(README 行号)
 
 > L9:  ⚡ Blazing-fast PostgreSQL cloning and branching 🐘
 > L38: - Rapidly validate ChatGPT or other LLM concepts, check for hallucinations, and iterate towards effective solutions
-> L77:  - Packaged in Docker containers for all components
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "postgres-ai/database-lab-engine 星数(近 16 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2808 --> 2828
-    line [2809, 2810, 2811, 2810, 2812, 2813, 2815, 2817, 2819, 2818, 2820, 2822, 2824, 2825, 2826, 2827]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2809 --> 2830
+    line [2810, 2811, 2810, 2812, 2813, 2815, 2817, 2819, 2818, 2820, 2822, 2824, 2825, 2826, 2827, 2829]
 ```
 
-2026-11-26 2,809 → 2026-12-25 2,827（+18）
+2026-11-27 2,810 → 2026-12-26 2,829（+19）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `939835d5f7fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc83b5af82b3` · [字段定义](../../DATASET.md)*

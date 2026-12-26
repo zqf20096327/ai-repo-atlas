@@ -41,6 +41,18 @@
 > L4: `http://127.0.0.1:6868/mcp` (JSON-RPC 2.0 + MCP) и отдаёт **50 инструментов**,
 > L5: через которые AI-агент (Claude Code, Cursor, Cline, любой MCP-клиент) видит то
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SeKam68/edt-companion-mcp 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-25 10 → 2026-12-26 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `789165feb059` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # brooks-fedor61/letta-memgpt
 
-⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/brooks-fedor61/letta-memgpt) · [官网](https://brooks-fedor61.github.io/letta-memgpt/) · 个人维护
+⭐ 255 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/brooks-fedor61/letta-memgpt) · [官网](https://brooks-fedor61.github.io/letta-memgpt/) · 个人维护
 
 **面向 Windows 用户的 Letta MemGPT 有状态 Agent 框架参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "brooks-fedor61/letta-memgpt 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 24 --> 204
-    line [39, 189]
+    title "brooks-fedor61/letta-memgpt 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 276
+    line [39, 189, 255]
 ```
 
-2026-12-24 39 → 2026-12-25 189（+150）
+2026-12-24 39 → 2026-12-26 255（+216）
 
 
 ---

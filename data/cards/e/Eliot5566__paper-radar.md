@@ -1,6 +1,6 @@
 # Eliot5566/paper-radar
 
-⭐ 51 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Eliot5566/paper-radar) · [官网](https://eliot5566.github.io/paper-radar/public/) · 个人维护
 
 **为编码 agent 每日筛读 arXiv 新论文的文献雷达**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Eliot5566/paper-radar 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-22", "2026-12-25"]
+    title "Eliot5566/paper-radar 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 48 --> 52
-    line [49, 50, 51]
+    line [49, 50, 51, 51]
 ```
 
-2026-12-18 49 → 2026-12-25 51（+2）
+2026-12-18 49 → 2026-12-26 51（+2）
 
 
 ---

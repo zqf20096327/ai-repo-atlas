@@ -1,6 +1,6 @@
 # the-kaitchup/kaiLLM
 
-⭐ 33 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 组织维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/the-kaitchup/kaiLLM) · [官网](https://kaitchup.substack.com) · 组织维护 · 中文 README
 
 **面向 NVIDIA GPU 的低位量化 GGUF/kaiPTQ 模型推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "the-kaitchup/kaiLLM 星数(近 9 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 22 --> 34
-    line [23, 24, 27, 28, 29, 30, 31, 33, 33]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 22 --> 35
+    line [23, 24, 27, 28, 29, 30, 31, 33, 34]
 ```
 
-2026-12-05 23 → 2026-12-25 33（+10）
+2026-12-05 23 → 2026-12-26 34（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # mdozmorov/MachineLearning_notes
 
-⭐ 574 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mdozmorov/MachineLearning_notes) · 个人维护
+⭐ 574 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mdozmorov/MachineLearning_notes) · 个人维护
 
 **面向学习者的机器/深度学习资源笔记合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mdozmorov/MachineLearning_notes 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
     y-axis "stars" 573 --> 576
     line [575, 574, 574]
 ```
 
-2026-11-26 575 → 2026-12-25 574（-1）
+2026-11-27 575 → 2026-12-26 574（-1）
 
 
 ---

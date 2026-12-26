@@ -1,6 +1,6 @@
 # Sudhendra/pretrain-index
 
-⭐ 1,794 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
+⭐ 1,808 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Sudhendra/pretrain-index) · [官网](https://pretrainindex.org) · 个人维护
 
 **面向 agent 的预训练技术知识库与轻量图（360 条规格）**
 
@@ -46,13 +46,13 @@ Markdown 优先的基础模型预训练技术索引与轻量图：收录 360 条
 
 ```mermaid
 xychart-beta
-    title "Sudhendra/pretrain-index 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 339 --> 1926
-    line [471, 1623, 1729, 1767, 1794]
+    title "Sudhendra/pretrain-index 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 338 --> 1941
+    line [471, 1623, 1729, 1767, 1794, 1808]
 ```
 
-2026-12-21 471 → 2026-12-25 1,794（+1,323）
+2026-12-21 471 → 2026-12-26 1,808（+1,337）
 
 
 ---

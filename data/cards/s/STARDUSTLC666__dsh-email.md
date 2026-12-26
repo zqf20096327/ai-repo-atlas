@@ -1,6 +1,6 @@
 # STARDUSTLC666/dsh-email
 
-⭐ 67 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
+⭐ 69 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/STARDUSTLC666/dsh-email) · [官网](https://github.com/STARDUSTLC666/dsh-suite) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的多邮箱邮件插件：收信、起草与定时发送**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "STARDUSTLC666/dsh-email 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 51 --> 68
-    line [52, 53, 55, 56, 57, 58, 60, 62, 63, 64, 65, 67]
+    title "STARDUSTLC666/dsh-email 星数(近 13 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 51 --> 70
+    line [52, 53, 55, 56, 57, 58, 60, 62, 63, 64, 65, 67, 69]
 ```
 
-2026-11-26 52 → 2026-12-25 67（+15）
+2026-11-27 52 → 2026-12-26 69（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # mistr3ated/ai-psychometrics
 
-⭐ 24 · HTML · MIT · 推送 2026-12-20 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
+⭐ 24 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mistr3ated/ai-psychometrics) · [官网](https://psychometrics.ai) · 个人维护
 
 **心理测量学 AI 在线书籍的配套代码库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mistr3ated/ai-psychometrics 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-26"]
     y-axis "stars" 11 --> 25
     line [12, 21, 23, 24, 24]
 ```
 
-2026-12-07 12 → 2026-12-25 24（+12）
+2026-12-07 12 → 2026-12-26 24（+12）
 
 
 ---

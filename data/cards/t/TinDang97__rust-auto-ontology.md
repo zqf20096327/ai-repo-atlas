@@ -1,6 +1,6 @@
 # TinDang97/rust-auto-ontology
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-11-09 · [GitHub](https://github.com/TinDang97/rust-auto-ontology) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **用自然语言查询 Postgres 数据库的 Rust 工具，输出只读 SQL 与结果**
 
@@ -11,7 +11,7 @@ NVIDIA Auto Ontology 的 Rust 重写版：先只读摄取数据库结构（表�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

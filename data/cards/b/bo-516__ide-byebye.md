@@ -1,6 +1,6 @@
 # bo-516/ide-byebye
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/bo-516/ide-byebye) · [官网](https://www.npmjs.com/package/ide-byebye) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bo-516/ide-byebye) · [官网](https://www.npmjs.com/package/ide-byebye) · 个人维护 · 中文 README
 
 **前端开发者在运行中的应用里圈选元素，让 AI agent 精准定位文件与行号修改**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bo-516/ide-byebye 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-26 31 → 2026-12-25 31（+0）
+2026-11-27 31 → 2026-12-26 31（+0）
 
 
 ---

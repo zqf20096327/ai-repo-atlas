@@ -1,6 +1,6 @@
 # Reider85/OryaAgent
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Reider85/OryaAgent) · [官网](https://reider85.github.io/OryaAgent/) · 组织维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Reider85/OryaAgent) · [官网](https://reider85.github.io/OryaAgent/) · 组织维护
 
 **自托管 Python 编码 agent：带长期记忆与 Web UI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Reider85/OryaAgent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-23 13 → 2026-12-25 13（+0）
+2026-12-23 13 → 2026-12-26 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Aaaaq-as/GrowMe
 
-⭐ 41 · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
+⭐ 41 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Aaaaq-as/GrowMe) · 个人维护 · 中文 README
 
 **中文优先的 Agent Skill：从一条反馈学习并留存偏好**
 
@@ -39,6 +39,18 @@ GrowMe 是一个无需运行脚本、外部依赖或后台进程的轻量 Agent 
 
 > L5: GrowMe 是一个中文优先的轻量 Agent Skill。一条反馈就能开始。它会区分一次性要求、长期偏好、执行失误和需要学习的能力，先尝试最简单的补救方法，再拿新例子检查值不值得沿用。
 > L21: 复制整个 skills/growme 文件夹到宿主的技能目录。保留 references 子目录。技能包没有运行脚本、外部依赖或后台进程。宿主负责读写、检索和制作作品，能做的事取决于宿主实际提供的工具。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Aaaaq-as/GrowMe 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-25 41 → 2026-12-26 41（+0）
 
 
 ---

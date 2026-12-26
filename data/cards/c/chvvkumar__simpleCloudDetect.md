@@ -1,6 +1,6 @@
 # chvvkumar/simpleCloudDetect
 
-⭐ 35 · Python · 推送 2026-10-12 · [GitHub](https://github.com/chvvkumar/simpleCloudDetect) · 个人维护
+⭐ 36 · Python · 推送 2026-10-12 · [GitHub](https://github.com/chvvkumar/simpleCloudDetect) · 个人维护
 
 **给天文摄影者的全天候相机云量 ML 检测服务（MQTT/ASCOM）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chvvkumar/simpleCloudDetect 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-26 35 → 2026-12-25 35（+0）
+2026-11-27 35 → 2026-12-26 36（+1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenlaoer288/dsh-intent-tree 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-25"]
+    title "chenlaoer288/dsh-intent-tree 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 6
-    line [5, 4]
+    line [5, 4, 4]
 ```
 
-2026-12-05 5 → 2026-12-25 4（-1）
+2026-12-05 5 → 2026-12-26 4（-1）
 
 
 ---

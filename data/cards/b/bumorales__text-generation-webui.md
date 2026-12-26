@@ -1,6 +1,6 @@
 # bumorales/text-generation-webui
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bumorales/text-generation-webui) · [官网](https://bumorales.github.io/text-generation-webui/) · 个人维护
+⭐ 265 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bumorales/text-generation-webui) · [官网](https://bumorales.github.io/text-generation-webui/) · 个人维护
 
 **Windows 本地 LLM 聊天界面：加载 GGUF 等模型并提供 OpenAI 兼容 API**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bumorales/text-generation-webui 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 199
-    line [51, 186]
+    title "bumorales/text-generation-webui 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 286
+    line [51, 186, 265]
 ```
 
-2026-12-24 51 → 2026-12-25 186（+135）
+2026-12-24 51 → 2026-12-26 265（+214）
 
 
 ---

@@ -1,6 +1,6 @@
 # badhope/badseed
 
-⭐ 37 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
 
 **自托管的个人 AI 工作台：对话、智能体、自动化与批改合一**
 
@@ -41,6 +41,18 @@ Go 单二进制 + React SPA + SQLite 的自托管 AI 助手平台，将流式多
 > L4:  把想法种下的个人 AI 工作台 一个 Go 单二进制 + React SPA 的自托管 AI 助手，把对话、智能体、工作区、自动化与教学内容装进同一套轻量界面。
 > L41: |💬 对话|多模型流式对话、附件与图片、联网搜索、资料库检索、助手、语音输入 / 语音对话、消息分支 / 回退 / 分享 / 导出、对话内润色|
 > L120: 2. 进入 **设置 → 模型与能力**，添加你的模型服务（OpenAI 兼容 `/v1` 地址、API Key、模型名）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "badhope/badseed 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 36 --> 38
+    line [37, 37]
+```
+
+2026-12-25 37 → 2026-12-26 37（+0）
 
 
 ---

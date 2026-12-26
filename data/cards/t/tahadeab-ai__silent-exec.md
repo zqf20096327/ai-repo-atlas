@@ -1,6 +1,6 @@
 # tahadeab-ai/silent-exec
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tahadeab-ai/silent-exec) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tahadeab-ai/silent-exec) · 个人维护
 
 **离线优先的 Android 端侧 AI 助手，支持聊天与设备任务自动化**
 
@@ -40,6 +40,18 @@
 > L12: SilentExec is a bilingual Android AI assistant for chat, supported documents, and user-authorized device tasks. It 
 > L39:  - **Local GGUF (`llama.cpp` JNI)** with lazy on-demand loading (`"Loading model..."` pill).
 > L41:  - **Cloud / LAN API** (OpenAI-compatible Gemini, Groq, OpenRouter, Ollama).
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tahadeab-ai/silent-exec 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

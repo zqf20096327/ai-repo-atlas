@@ -1,6 +1,6 @@
 # yassinsolim/caldera
 
-⭐ 43 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
+⭐ 48 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yassinsolim/caldera) · 个人维护
 
 **面向 AMD Radeon GPU 的本地 LLM 推理引擎与 OpenAI 兼容服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yassinsolim/caldera 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 46
-    line [7, 13, 17, 32, 36, 40, 43]
+    title "yassinsolim/caldera 星数(近 8 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 52
+    line [7, 13, 17, 32, 36, 40, 43, 48]
 ```
 
-2026-12-19 7 → 2026-12-25 43（+36）
+2026-12-19 7 → 2026-12-26 48（+41）
 
 
 ---

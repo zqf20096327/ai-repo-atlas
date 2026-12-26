@@ -1,6 +1,6 @@
 # freesdn/freesdn
 
-⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/freesdn/freesdn) · [官网](https://freesdn.org) · 个人维护
+⭐ 11 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/freesdn/freesdn) · [官网](https://freesdn.org) · 个人维护
 
 **自托管多厂商网络设备统一管理平台，一个 UI 管所有基础设施**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "freesdn/freesdn 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-18 10 → 2026-12-25 11（+1）
+2026-12-18 10 → 2026-12-26 11（+1）
 
 
 ---

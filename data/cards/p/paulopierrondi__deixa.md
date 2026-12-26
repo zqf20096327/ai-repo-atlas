@@ -1,6 +1,6 @@
 # paulopierrondi/deixa
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/paulopierrondi/deixa) · [官网](https://pierrondi.dev/downloads/deixa) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/paulopierrondi/deixa) · [官网](https://pierrondi.dev/downloads/deixa) · 个人维护
 
 **本机优先的 macOS 会议 copilot：本地转录与引用式回答**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "paulopierrondi/deixa 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 3（+0）
 
 
 ---

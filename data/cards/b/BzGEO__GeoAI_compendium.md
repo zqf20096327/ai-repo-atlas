@@ -1,6 +1,6 @@
 # BzGEO/GeoAI_compendium
 
-⭐ 20 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/BzGEO/GeoAI_compendium) · 个人维护
+⭐ 20 · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BzGEO/GeoAI_compendium) · 个人维护
 
 **GeoAI/GeoML 参考资源汇编：聚焦土地覆盖监测的机器学习教程清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BzGEO/GeoAI_compendium 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

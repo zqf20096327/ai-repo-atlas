@@ -1,6 +1,6 @@
 # daneb/ai-system-design-primer
 
-⭐ 16 · Python · CC-BY-4.0 · 推送 2026-12-11 · [GitHub](https://github.com/daneb/ai-system-design-primer) · [官网](https://daneb.github.io/ai-system-design-primer/) · 个人维护
+⭐ 16 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/daneb/ai-system-design-primer) · [官网](https://daneb.github.io/ai-system-design-primer/) · 个人维护
 
 **面向工程师的 LLM 系统设计学习指南，附 Anki 卡片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "daneb/ai-system-design-primer 星数(近 5 点)"
-    x-axis ["2026-12-07", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-12-07 13 → 2026-12-25 16（+3）
+2026-12-07 13 → 2026-12-26 16（+3）
 
 
 ---

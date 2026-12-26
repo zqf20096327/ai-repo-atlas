@@ -1,6 +1,6 @@
 # SearchSavior/OpenArc
 
-⭐ 555 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/SearchSavior/OpenArc) · [官网](https://searchsavior.github.io/OpenArc/) · 组织维护
+⭐ 555 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/SearchSavior/OpenArc) · [官网](https://searchsavior.github.io/OpenArc/) · 组织维护
 
 **面向 Intel 设备的推理引擎，OpenAI 端点托管多类模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "SearchSavior/OpenArc 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 551 --> 557
-    line [552, 553, 554, 555, 556, 555, 556, 555, 555]
+    title "SearchSavior/OpenArc 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 552 --> 557
+    line [553, 554, 555, 556, 555, 556, 555, 555]
 ```
 
-2026-11-26 552 → 2026-12-25 555（+3）
+2026-11-27 553 → 2026-12-26 555（+2）
 
 
 ---

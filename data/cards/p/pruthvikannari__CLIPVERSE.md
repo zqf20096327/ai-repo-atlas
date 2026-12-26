@@ -1,6 +1,6 @@
 # pruthvikannari/CLIPVERSE
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pruthvikannari/CLIPVERSE) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pruthvikannari/CLIPVERSE) · 组织维护
 
 **给内容创作者把长视频自动切成适合短视频平台发布的片段**
 
@@ -46,12 +46,12 @@ AI 短视频剪辑与自动化平台：读取长视频（播客/访谈/直播/Yo
 ```mermaid
 xychart-beta
     title "pruthvikannari/CLIPVERSE 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-25 3（+0）
+2026-12-14 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # krishnaghosh502/refact-ai
 
-⭐ 179 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krishnaghosh502/refact-ai) · [官网](https://krishnaghosh502.github.io/refact-ai/) · 个人维护
+⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krishnaghosh502/refact-ai) · [官网](https://krishnaghosh502.github.io/refact-ai/) · 个人维护
 
 **面向 Windows 代码工程师的 Refact AI 独立参考文档页**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "krishnaghosh502/refact-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 41 --> 191
-    line [53, 179]
+    title "krishnaghosh502/refact-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 288
+    line [53, 179, 267]
 ```
 
-2026-12-24 53 → 2026-12-25 179（+126）
+2026-12-24 53 → 2026-12-26 267（+214）
 
 
 ---

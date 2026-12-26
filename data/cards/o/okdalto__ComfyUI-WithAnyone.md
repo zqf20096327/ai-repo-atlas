@@ -40,6 +40,18 @@
 > L3: ComfyUI nodes for WithAnyone: FLUX.1-dev image generation that keeps the identity of one to four reference faces (no
 > L20: Restart ComfyUI. The nodes are in the **WithAnyone** category. Run `pip` in the Python environment ComfyUI uses. A 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/ComfyUI-WithAnyone 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-25 26 → 2026-12-26 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f1371e199df0` · [字段定义](../../DATASET.md)*

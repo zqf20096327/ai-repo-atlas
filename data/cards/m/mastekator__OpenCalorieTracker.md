@@ -1,6 +1,6 @@
 # mastekator/OpenCalorieTracker
 
-⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/mastekator/OpenCalorieTracker) · [官网](https://mastekator.github.io/OpenCalorieTracker/) · 个人维护
+⭐ 5 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mastekator/OpenCalorieTracker) · [官网](https://mastekator.github.io/OpenCalorieTracker/) · 个人维护
 
 **自托管 PWA 卡路里追踪：拍照识别菜品并记录饮食日记**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mastekator/OpenCalorieTracker 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-26"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 5]
 ```
 
-2026-11-26 3 → 2026-12-25 5（+2）
+2026-11-27 3 → 2026-12-26 5（+2）
 
 
 ---

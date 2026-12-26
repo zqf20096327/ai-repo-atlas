@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "copywriting-software/ai-assistant-for-writing 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-25"]
+    title "copywriting-software/ai-assistant-for-writing 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-26"]
     y-axis "stars" 7 --> 13
-    line [11, 12, 11, 10, 8, 8]
+    line [12, 11, 10, 8, 8]
 ```
 
-2026-11-26 11 → 2026-12-25 8（-3）
+2026-11-27 12 → 2026-12-26 8（-4）
 
 
 ---

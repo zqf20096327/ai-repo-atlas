@@ -41,6 +41,18 @@
 > L3: Qwen4-35B-A3B sometimes puts Chinese characters or English words into an answer written in another language
 > L29: 1. Download `Qwen4-35B-A3B-langleak-fix-LoRA-v1.0-F16.gguf` (44 MB), the adapter made here:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "baguvics/qwen4-langleak-fix 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `943df95c86c3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-dev-tools
 
-⭐ 92 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
+⭐ 95 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-dev-tools) · 个人维护
 
 **面向开发者的 AI 开发工具清单：194 个工具每周核验链接**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NHTanvir/awesome-ai-dev-tools 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 55 --> 95
-    line [58, 82, 84, 85, 88, 90, 92]
+    title "NHTanvir/awesome-ai-dev-tools 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 55 --> 98
+    line [58, 82, 84, 85, 88, 90, 92, 95]
 ```
 
-2026-12-18 58 → 2026-12-25 92（+34）
+2026-12-18 58 → 2026-12-26 95（+37）
 
 
 ---

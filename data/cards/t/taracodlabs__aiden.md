@@ -1,6 +1,6 @@
 # taracodlabs/aiden
 
-⭐ 921 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/taracodlabs/aiden) · [官网](https://aiden.taracod.com) · 个人维护
+⭐ 923 · TypeScript · AGPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/taracodlabs/aiden) · [官网](https://aiden.taracod.com) · 个人维护
 
 **自主 AI Agent 工作引擎：跨文件/终端/浏览器执行多步任务**
 
@@ -46,13 +46,13 @@ Aiden 是一个本地优先的自主 Agent 运行时（npm 包，Windows x64，N
 
 ```mermaid
 xychart-beta
-    title "taracodlabs/aiden 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 909 --> 922
-    line [910, 912, 913, 915, 916, 915, 917, 919, 921, 921]
+    title "taracodlabs/aiden 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 911 --> 924
+    line [912, 913, 915, 916, 915, 917, 919, 921, 923]
 ```
 
-2026-11-26 910 → 2026-12-25 921（+11）
+2026-11-27 912 → 2026-12-26 923（+11）
 
 
 ---

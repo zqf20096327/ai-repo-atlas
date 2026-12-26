@@ -1,6 +1,6 @@
 # facebookresearch/LayerSkip
 
-⭐ 383 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/facebookresearch/LayerSkip) · 组织维护
+⭐ 384 · Python · NOASSERTION · 推送 2026-07-20 · [GitHub](https://github.com/facebookresearch/LayerSkip) · 组织维护
 
 **LLM 早退推理与自投机解码的研究实现及模型检查点**
 
@@ -46,12 +46,12 @@ ACL 2024 论文 LayerSkip 的官方代码库：通过训练配方使 LLM 支持�
 ```mermaid
 xychart-beta
     title "facebookresearch/LayerSkip 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-19", "2026-12-26"]
     y-axis "stars" 382 --> 385
-    line [383, 384, 383, 383]
+    line [383, 384, 383, 384]
 ```
 
-2026-11-26 383 → 2026-12-25 383（+0）
+2026-11-27 383 → 2026-12-26 384（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # PerryLink/dsh-auto-review
 
-⭐ 262 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
+⭐ 262 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-auto-review) · [官网](https://www.npmjs.com/package/dsh-auto-review) · 个人维护 · 中文 README
 
 **DeepSeek Harness 审批链上的第二模型只读复核插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-auto-review 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-26"]
     y-axis "stars" 254 --> 263
     line [255, 256, 257, 259, 260, 261, 262, 262]
 ```
 
-2026-11-26 255 → 2026-12-25 262（+7）
+2026-11-27 255 → 2026-12-26 262（+7）
 
 
 ---

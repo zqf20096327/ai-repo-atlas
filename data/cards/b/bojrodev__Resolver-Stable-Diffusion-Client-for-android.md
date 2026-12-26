@@ -1,6 +1,6 @@
 # bojrodev/Resolver-Stable-Diffusion-Client-for-android
 
-⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
+⭐ 17 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/bojrodev/Resolver-Stable-Diffusion-Client-for-android) · [官网](https://bojrodev.github.io/Resolver-Stable-Diffusion-Client-for-android/) · 个人维护
 
 **安卓端 Stable Diffusion 生成客户端，连接 Forge/ComfyUI 后台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bojrodev/Resolver-Stable-Diffusion-Client-for-android 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-26 16 → 2026-12-25 17（+1）
+2026-11-27 16 → 2026-12-26 17（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # octavia-23/locode
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
 
 **面向 <16GB 显存的本地 AI 编码代理，Windows 桌面与 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "octavia-23/locode 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 14 --> 18
-    line [15, 17]
+    title "octavia-23/locode 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 20
+    line [15, 17, 19]
 ```
 
-2026-12-24 15 → 2026-12-25 17（+2）
+2026-12-24 15 → 2026-12-26 19（+4）
 
 
 ---

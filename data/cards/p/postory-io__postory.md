@@ -1,6 +1,6 @@
 # postory-io/postory
 
-⭐ 101 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
+⭐ 102 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/postory-io/postory) · [官网](https://postory.io) · 组织维护
 
 **自托管 AI 社媒排期与内容创作工具，多平台发布**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "postory-io/postory 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 34 --> 107
-    line [40, 58, 77, 90, 101]
+    title "postory-io/postory 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 34 --> 108
+    line [40, 58, 77, 90, 101, 102]
 ```
 
-2026-12-21 40 → 2026-12-25 101（+61）
+2026-12-21 40 → 2026-12-26 102（+62）
 
 
 ---

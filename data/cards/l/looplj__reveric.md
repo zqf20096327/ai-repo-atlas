@@ -1,6 +1,6 @@
 # looplj/reveric
 
-⭐ 1,243 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/looplj/reveric) · [官网](https://reveric.app/) · 组织维护 · 中文 README
+⭐ 1,250 · Dart · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/looplj/reveric) · [官网](https://reveric.app/) · 组织维护 · 中文 README
 
 **给小说与短剧创作者的本地优先 AI 桌面创作工作台**
 
@@ -45,13 +45,13 @@ Reveric（幻界）是一个本地优先、以智能体为核心的桌面创作�
 
 ```mermaid
 xychart-beta
-    title "looplj/reveric 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1217 --> 1245
-    line [1219, 1224, 1227, 1243]
+    title "looplj/reveric 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1216 --> 1253
+    line [1219, 1224, 1227, 1243, 1250]
 ```
 
-2026-12-21 1,219 → 2026-12-25 1,243（+24）
+2026-12-21 1,219 → 2026-12-26 1,250（+31）
 
 
 ---

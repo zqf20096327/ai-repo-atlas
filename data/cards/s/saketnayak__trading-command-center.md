@@ -1,6 +1,6 @@
 # saketnayak/trading-command-center
 
-⭐ 13 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/saketnayak/trading-command-center) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/saketnayak/trading-command-center) · 个人维护
 
 **自托管 AI 投研团队 Web UI：多智能体分析持仓并生成简报**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saketnayak/trading-command-center 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

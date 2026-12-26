@@ -1,6 +1,6 @@
 # FerrumVir/arc-chain
 
-⭐ 29 · Rust · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/FerrumVir/arc-chain) · [官网](https://arc.ai) · 个人维护
+⭐ 29 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FerrumVir/arc-chain) · [官网](https://arc.ai) · 个人维护
 
 **让 AI 推理结果可复现验证的 Rust Layer 1 测试网**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FerrumVir/arc-chain 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-15", "2026-12-26"]
     y-axis "stars" 25 --> 30
     line [26, 27, 29, 29]
 ```
 
-2026-11-26 26 → 2026-12-25 29（+3）
+2026-11-27 26 → 2026-12-26 29（+3）
 
 
 ---

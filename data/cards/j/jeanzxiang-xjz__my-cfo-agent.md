@@ -1,6 +1,6 @@
 # jeanzxiang-xjz/my-cfo-agent
 
-⭐ 110 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jeanzxiang-xjz/my-cfo-agent) · [官网](https://www.jeanzcfo.cn/) · 个人维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jeanzxiang-xjz/my-cfo-agent) · [官网](https://www.jeanzcfo.cn/) · 个人维护 · 中文 README
 
 **自托管私人财务 Agent：截图自动入账并对话分析现金流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jeanzxiang-xjz/my-cfo-agent 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-26"]
     y-axis "stars" 108 --> 120
     line [119, 111, 109, 110, 110]
 ```
 
-2026-11-26 119 → 2026-12-25 110（-9）
+2026-11-27 119 → 2026-12-26 110（-9）
 
 
 ---

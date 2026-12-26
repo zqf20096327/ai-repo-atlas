@@ -1,6 +1,6 @@
 # rinke-zk/muse-doctor
 
-⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rinke-zk/muse-doctor) · 个人维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/rinke-zk/muse-doctor) · 个人维护 · 中文 README
 
 **为 AI agent 工作区做安全与结构体检的扫描工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rinke-zk/muse-doctor 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 4 --> 14
-    line [5, 10, 13, 13]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 4 --> 16
+    line [5, 10, 13, 15]
 ```
 
-2026-12-21 5 → 2026-12-25 13（+8）
+2026-12-21 5 → 2026-12-26 15（+10）
 
 
 ---

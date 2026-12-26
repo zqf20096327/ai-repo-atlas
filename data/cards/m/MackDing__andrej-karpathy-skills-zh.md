@@ -1,6 +1,6 @@
 # MackDing/andrej-karpathy-skills-zh
 
-⭐ 36 · 推送 2026-05-21 · [GitHub](https://github.com/MackDing/andrej-karpathy-skills-zh) · 个人维护 · 中文 README
+⭐ 37 · 推送 2026-05-21 · [GitHub](https://github.com/MackDing/andrej-karpathy-skills-zh) · 个人维护 · 中文 README
 
 **Karpathy 编码准则中文版：AI 编程助手的规则模板**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MackDing/andrej-karpathy-skills-zh 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36, 36]
+    title "MackDing/andrej-karpathy-skills-zh 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 33 --> 38
+    line [34, 35, 36, 37]
 ```
 
-2026-11-26 33 → 2026-12-25 36（+3）
+2026-11-27 34 → 2026-12-26 37（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # Apageoflove/vernier
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Apageoflove/vernier) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Apageoflove/vernier) · 个人维护 · 中文 README
 
 **面向 Windows 的本地编程工作台，按轮次审查 agent 运行**
 
@@ -40,6 +40,18 @@ VERNIER 是一款面向 Windows 的本地桌面编程工作台（Electron/Svelte
 > L3: VERNIER 是一款面向 Windows 的本地编程工作台。在同一个窗口里，你可以按对话轮次查看命令输出和文件差异，重新打开项目后继续上次的工作。
 > L22: 可以接入 OpenAI 兼容接口、Anthropic、DeepSeek 和本机 Ollama。使用 Magpie 时，VERNIER 会从 `http://127.0.0.1:3425` 自动读取模型列表。
 > L32: |运行记录|在 Console 中查看工具调用、执行结果和模型用量。配置单价后可估算缺少报价的请求。|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Apageoflove/vernier 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

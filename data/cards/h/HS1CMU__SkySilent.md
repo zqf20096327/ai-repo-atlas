@@ -1,6 +1,6 @@
 # HS1CMU/SkySilent
 
-⭐ 16 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HS1CMU/SkySilent) · [官网](https://www.skysilent.app/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HS1CMU/SkySilent) · [官网](https://www.skysilent.app/) · 个人维护
 
 **给 Mac 用户的无声语音接口：读唇替代麦克风向 Skydive 发指令**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HS1CMU/SkySilent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 10 --> 17
-    line [11, 16]
+    title "HS1CMU/SkySilent 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 18
+    line [11, 16, 17]
 ```
 
-2026-12-21 11 → 2026-12-25 16（+5）
+2026-12-21 11 → 2026-12-26 17（+6）
 
 
 ---

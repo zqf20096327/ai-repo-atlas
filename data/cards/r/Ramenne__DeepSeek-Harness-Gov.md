@@ -1,6 +1,6 @@
 # Ramenne/DeepSeek-Harness-Gov
 
-⭐ 14 · JavaScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Ramenne/DeepSeek-Harness-Gov) · [官网](http://ff.urmpgo.cn) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-08-28 · [GitHub](https://github.com/Ramenne/DeepSeek-Harness-Gov) · [官网](http://ff.urmpgo.cn) · 个人维护 · 中文 README
 
 **政务办公 WebUI 与红头公文插件包，挂载于 DeepSeek Harness**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ramenne/DeepSeek-Harness-Gov 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 14（+0）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

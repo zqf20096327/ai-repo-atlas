@@ -1,6 +1,6 @@
 # hybroai/hybro
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hybroai/hybro) · [官网](https://hybro.ai) · 组织维护
 
 **面向开发者的多 Agent 互操作平台：连接、协调与审查 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "hybroai/hybro 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-26"]
     y-axis "stars" 19 --> 27
     line [20, 23, 25, 26, 26]
 ```
 
-2026-11-26 20 → 2026-12-25 26（+6）
+2026-11-27 20 → 2026-12-26 26（+6）
 
 
 ---

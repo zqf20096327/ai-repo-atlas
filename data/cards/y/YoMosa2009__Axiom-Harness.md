@@ -42,6 +42,18 @@
 > L48: An agent for work that takes more than one step. It plans, uses tools, checks its own result, and
 > L20: - **Native, not a web wrapper.** C# and WPF on .NET 10, with no Electron.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "YoMosa2009/Axiom-Harness 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 29
+    line [28, 28]
+```
+
+2026-12-25 28 → 2026-12-26 28（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `000abb073c34` · [字段定义](../../DATASET.md)*

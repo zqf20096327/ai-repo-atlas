@@ -43,12 +43,12 @@ Hugging Face 维护的 Prettier 插件，用于 JavaScript/TypeScript 代码格�
 ```mermaid
 xychart-beta
     title "huggingface/prettier-plugin-vertical-align 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

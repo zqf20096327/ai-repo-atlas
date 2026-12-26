@@ -1,6 +1,6 @@
 # JuliaML/MLDatasets.jl
 
-⭐ 238 · Julia · MIT · 推送 2026-10-21 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable) · 组织维护
+⭐ 238 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable) · 组织维护
 
 **Julia 机器学习基准数据集的下载与访问通用接口包**
 
@@ -44,12 +44,12 @@ JuliaML 生态的社区项目，为 Julia 提供访问常用机器学习数据�
 ```mermaid
 xychart-beta
     title "JuliaML/MLDatasets.jl 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 237 --> 240
     line [239, 238, 238]
 ```
 
-2026-11-26 239 → 2026-12-25 238（-1）
+2026-11-27 239 → 2026-12-26 238（-1）
 
 
 ---

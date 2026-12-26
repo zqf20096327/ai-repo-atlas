@@ -1,6 +1,6 @@
 # kaifaty/GothicAI
 
-⭐ 28 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 个人维护
+⭐ 29 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kaifaty/GothicAI) · [官网](https://kaifaty.github.io/GothicAI/) · 个人维护
 
 **为《哥特王朝2》模组添加自由对话 AI NPC 与语音**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kaifaty/GothicAI 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 16 --> 29
-    line [17, 18, 21, 23, 25, 26, 27, 28]
+    title "kaifaty/GothicAI 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 30
+    line [17, 18, 21, 23, 25, 26, 27, 28, 29]
 ```
 
-2026-11-26 17 → 2026-12-25 28（+11）
+2026-11-27 17 → 2026-12-26 29（+12）
 
 
 ---

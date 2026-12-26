@@ -1,6 +1,6 @@
 # DarkBytee/DuckAi
 
-⭐ 35 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/DarkBytee/DuckAi) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/DarkBytee/DuckAi) · 个人维护
 
 **非官方免费 CLI：在终端使用 duck.ai 的聊天/图像/语音功能**
 
@@ -45,12 +45,12 @@ Python 命令行工具，通过逆向 duck.ai 浏览器握手（本地用 Node.j
 ```mermaid
 xychart-beta
     title "DarkBytee/DuckAi 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 29 --> 36
-    line [30, 31, 32, 34, 35, 35]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 29 --> 37
+    line [30, 31, 32, 34, 35, 36]
 ```
 
-2026-11-26 30 → 2026-12-25 35（+5）
+2026-11-27 30 → 2026-12-26 36（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # guigulaoshi/catbox
 
-⭐ 68 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
+⭐ 77 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/guigulaoshi/catbox) · 个人维护 · 中文 README
 
 **本地优先的 AI 工作台：同一聊天中切换多个 CLI agent**
 
@@ -44,13 +44,13 @@ CatBox 是一个 MIT 许可的开源桌面应用（macOS/Windows，Linux 走浏�
 
 ```mermaid
 xychart-beta
-    title "guigulaoshi/catbox 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 21 --> 72
-    line [25, 59, 68]
+    title "guigulaoshi/catbox 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 82
+    line [25, 59, 68, 77]
 ```
 
-2026-12-23 25 → 2026-12-25 68（+43）
+2026-12-23 25 → 2026-12-26 77（+52）
 
 
 ---

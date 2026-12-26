@@ -1,6 +1,6 @@
 # CavemanMakeDo/tdeck-agents
 
-⭐ 3 · C++ · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/CavemanMakeDo/tdeck-agents) · [官网](https://cavemanmakedo.github.io/tdeck-agents/) · 个人维护
+⭐ 3 · C++ · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/CavemanMakeDo/tdeck-agents) · [官网](https://cavemanmakedo.github.io/tdeck-agents/) · 个人维护
 
 **把 LilyGO T-Deck 变成局域网内 AI Agent 口袋终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CavemanMakeDo/tdeck-agents 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

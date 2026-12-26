@@ -1,6 +1,6 @@
 # WeAreTheArtMakers/modAI-local
 
-⭐ 33 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/WeAreTheArtMakers/modAI-local) · [官网](https://wearetheartmakers.github.io/modAI-local/) · 组织维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/WeAreTheArtMakers/modAI-local) · [官网](https://wearetheartmakers.github.io/modAI-local/) · 组织维护 · 中文 README
 
 **Mac 本地 AI 编码助手：本地模型写码并测试，支持超内存大模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "WeAreTheArtMakers/modAI-local 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-12-24 33 → 2026-12-25 33（+0）
+2026-12-24 33 → 2026-12-26 33（+0）
 
 
 ---

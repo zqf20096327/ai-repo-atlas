@@ -45,12 +45,12 @@ Windows 365 for Agents 的开发者文档仓库：提供 Entra ID 加入、Intun
 ```mermaid
 xychart-beta
     title "microsoft/windows-365-for-agents 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 16（+1）
 
 
 ---

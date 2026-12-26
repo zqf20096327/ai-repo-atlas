@@ -1,6 +1,6 @@
 # QWED-AI/qwed-verification
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://qwedai.tech) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://qwedai.tech) · 组织维护
 
 **面向 LLM/AI-Agent 输出的确定性校验层：验证数学、逻辑、SQL、代码**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QWED-AI/qwed-verification 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 79 --> 84
-    line [80, 81, 82, 83, 83]
+    title "QWED-AI/qwed-verification 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 80 --> 84
+    line [81, 82, 83, 83]
 ```
 
-2026-11-26 80 → 2026-12-25 83（+3）
+2026-11-27 81 → 2026-12-26 83（+2）
 
 
 ---

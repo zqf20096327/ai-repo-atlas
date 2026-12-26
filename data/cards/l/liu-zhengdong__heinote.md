@@ -1,6 +1,6 @@
 # liu-zhengdong/heinote
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liu-zhengdong/heinote) · [官网](https://heinote.shrc.babelgo.cn/s/home) · 个人维护 · 中文 README
+⭐ 52 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liu-zhengdong/heinote) · [官网](https://heinote.shrc.babelgo.cn/s/home) · 个人维护 · 中文 README
 
 **自托管个人与团队知识库：文档、数据库、共编与 AI Agent 协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "liu-zhengdong/heinote 星数(近 9 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 23 --> 53
-    line [25, 30, 36, 38, 39, 40, 41, 51, 51]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 23 --> 54
+    line [25, 30, 36, 38, 39, 40, 41, 51, 52]
 ```
 
-2026-12-12 25 → 2026-12-25 51（+26）
+2026-12-12 25 → 2026-12-26 52（+27）
 
 
 ---

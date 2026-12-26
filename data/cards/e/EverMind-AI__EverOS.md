@@ -1,10 +1,10 @@
 # EverMind-AI/EverOS
 
-⭐ 14,165 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
+⭐ 14,198 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/EverMind-AI/EverOS) · [官网](https://evermind.ai/everos) · 组织维护 · 中文 README
 
-**给 AI agent 提供共享、本地优先的 Markdown 长期记忆**
+**为 AI Agent 提供共享本地 Markdown 长期记忆的运行时**
 
-EverOS 是一个供多个 AI agent 共享的本地长期记忆运行时：将持久化记忆以真实 .md 文件存放在 ~/.everos/，可用 VS Code/Obsidian/Git 直接查看编辑，无 Postgres/MongoDB/Redis 等外部数据库服务器；记忆按 user_id/app_id/project_id 分层，区分用户偏好、SKILL.md 技能与共享知识，内置 SQLite 与 LanceDB 做检索。通过插件或 MCP 服务器接入 Claude Code、Codex、OpenClaw 等 31 个本地 host，也提供零安装的 Cloud MCP 端点。自托管需 Python 3.12+ 和一个 LLM API key。README 列出 LoCoMo/LongMemEval 等基准数值。
+以本地 ~/.everos/ 下的真实 .md 文件为存储的 Agent 共享长期记忆运行时，通过插件或 MCP 服务器接入 Claude Code、Codex、OpenClaw 等 31 个客户端，使不同 Agent 间可共享用户偏好、技能与知识；支持多模态输入（图片/PDF/音频/Office），检索依赖可选的 embedding 与 rerank 配置，零外部数据库服务器（内嵌 SQLite 与 LanceDB），Apache-2.0 许可，Python 3.12+ 运行，亦可连接云托管版。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@ EverOS 是一个供多个 AI agent 共享的本地长期记忆运行时：将持
 
 ## 能力要点
 
-- 记忆以真实 .md 文件存储于 ~/.everos/，可用 Git/Obsidian 管理并可重建派生索引
-- 提供 MCP 服务器（uvx everos-mcp）及 11 个 host 插件，覆盖 31 个本地 agent
-- 支持多模态输入（图像、PDF、音频、Office 文档）与边缘硬件共享场景
-- 本地模式零外部基础设施（文件 + 内嵌 SQLite 与 LanceDB）
+- 记忆以本地 Markdown 文件存储，可用 VS Code/Obsidian/Git 查看与版本管理
+- 通过插件/MCP 接入 31 个 Agent 宿主，跨 Agent 共享记忆
+- 支持多模态输入：图片、PDF、音频、Office 文档
+- 内嵌 SQLite 与 LanceDB，无外部数据库服务器依赖
 
 ## 适用场景
 
-- 让多个 agent（如 Claude Code 与 Codex）共享同一份长期记忆
-- 给智能座舱、声纹会议室、机器人等共享设备加跨会话记忆
-- 本地自托管一套可审计、可版本化的 agent 记忆存储
+- 让多个编码 Agent 共享项目决策与上下文记忆
+- 为声纹会议室、智能座舱、智能眼镜等共享设备提供跨会话记忆
+- 本地自托管构建 Agent 记忆后端
 
 ## 场景标签
 
@@ -45,21 +45,22 @@ EverOS 是一个供多个 AI agent 共享的本地长期记忆运行时：将持
 ## 证据(README 行号)
 
 > L1: EverOS: shared, local-first Markdown memory for every AI agent
-> L54: Most memory tools trap what your agents know inside a vector store, a Postgres database, or a virtual filesystem be
+> L13:  Real Markdown files on your disk — not a database black box, not a virtual filesystem.
 > L114: Self-host locally with **Python 3.12+** and one LLM API key (defaults to OpenRouter; supports any OpenAI-compatibl
+> L207:  EverOS (this repo) Local-first, Markdown-native long-term memory runtime for agents and devices.
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "EverMind-AI/EverOS 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 13987 --> 14181
-    line [14003, 14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119, 14126, 14133, 14152, 14165]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 13994 --> 14216
+    line [14012, 14015, 14019, 14027, 14033, 14038, 14045, 14049, 14054, 14059, 14064, 14081, 14087, 14085, 14091, 14097, 14088, 14102, 14109, 14111, 14114, 14119, 14126, 14133, 14152, 14165, 14198]
 ```
 
-2026-11-26 14,003 → 2026-12-25 14,165（+162）
+2026-11-27 14,012 → 2026-12-26 14,198（+186）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4b80f0c1b041` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `acfe41304925` · [字段定义](../../DATASET.md)*

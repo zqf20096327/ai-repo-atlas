@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Water_Potability_Check_ML
 
-⭐ 73 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Hazrat-Ali9/Water_Potability_Check_ML) · [官网](https://huggingface.co/spaces/Hazrat-Ali9/Water_Potability_Check_ML) · 个人维护
+⭐ 77 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Hazrat-Ali9/Water_Potability_Check_ML) · [官网](https://huggingface.co/spaces/Hazrat-Ali9/Water_Potability_Check_ML) · 个人维护
 
 **基于水质理化指标预测饮用水是否安全的机器学习项目**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Water_Potability_Check_ML 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 38 --> 76
-    line [41, 44, 45, 46, 47, 48, 57, 59, 64, 65, 67, 68, 69, 70, 71, 72, 73, 73]
+    title "Hazrat-Ali9/Water_Potability_Check_ML 星数(近 17 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 41 --> 80
+    line [44, 45, 46, 47, 48, 57, 59, 64, 65, 67, 68, 69, 70, 71, 72, 73, 77]
 ```
 
-2026-11-26 41 → 2026-12-25 73（+32）
+2026-11-27 44 → 2026-12-26 77（+33）
 
 
 ---

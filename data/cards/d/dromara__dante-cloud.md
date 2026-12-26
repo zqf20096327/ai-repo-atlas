@@ -1,59 +1,59 @@
 # dromara/dante-cloud
 
-⭐ 972 · Java · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 组织维护 · 中文 README
+⭐ 973 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dromara/dante-cloud) · [官网](https://www.herodotus.cn) · 个人维护 · 中文 README
 
-**企业级云原生微服务基座，一套代码切换微服务与单体**
+**支持微服务/单体切换的企业级云原生微服务基座**
 
-基于 Spring Boot / Spring Cloud / Spring Cloud Alibaba 生态的微服务基座，采用 DDD 设计，核心特色是同一套代码可按需以微服务或单体模式运行。覆盖 OAuth2 认证、Passkey 无密码登录、方法级动态权限、接口国密数字信封加解密、IoT 设备认证、多租户等能力，集成 Nacos、Sentinel、Skywalking 等组件，并通过第三方等保三级测试。自 v3.3.6.0 起采用 Apache 2.0 协议，禁止二次开源。面向传统项目、数字化转型、初创团队等企业用户。
+基于 Spring Boot/Spring Cloud 生态的领域驱动设计（DDD）企业级微服务基座，主打「一套代码、两种架构」，可在单体与微服务模式间切换运行。覆盖 OAuth2 认证、Passkey 无密码登录、方法级动态权限、IoT 设备认证、国密接口加解密、多租户等能力，集成 Nacos、Sentinel、Skywalking 等组件的监控与日志链路方案。含 Dante Engine 组件库与两套 UI 前端工程，另附基于此的 ThingsBrain 物联网平台及 Spring AI 面向 AI Agent 开发的定位。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一套代码可灵活切换微服务与单体两种架构
-- 支持阻塞式与响应式服务并行
-- Passkey 无密码登录与接口国密数字信封加解密
-- 支持 IoT 设备认证与国家三级等保要求
+- 一套代码支持单体与微服务两种架构运行切换
+- 覆盖等保三级、国密数字信封、Passkey 等多层次安全体系
+- 高度模块化组件库（Dante Engine）可拆分复用
+- 提供多租户方案与 IoT 设备认证支持
 
 ## 适用场景
 
-- 企业从单体架构平滑迁移到微服务架构
-- 搭建满足等保三级要求的金融或政企系统
-- 构建支持多租户的企业级中台
-- 基于 Spring AI 开发 AI Agent 应用
+- 企业项目从单体架构平滑迁移到微服务架构
+- 搭建满足国家三级等保要求的企业级应用基座
+- 构建支持多租户与 IoT 设备认证的后端平台
+- 深入学习 Spring 生态组件的标准用法与工程实践
 
 ## 场景标签
 
- · 领域:企业级应用开发/云原生基座
+ · 领域:企业应用/云原生微服务框架
 
 ## 证据(README 行号)
 
-> L9:  Spring AI 2.1.0
 > L36: **Dante Cloud** 国内首个支持阻塞式和响应式服务并行的、开箱即用的企业级云原生微服务基座和面向 AI Agent 开发的智能基座。是采用**领域驱动模型(DDD)**设计思想，以「**高质量代码、低安全漏洞**」为核
-> L84: 自 **v3.3.6.0** 版本起，Dante Cloud 以及 Dante Engine 子项目开源协议 **【永久】** 变更为为 Apache License Version 2.0。可用于个人学习、毕设，允许商业使用，禁
+> L46: **Dante Cloud** 优秀的模块化能力，为系统提供了高度灵活的配置能力、**功能的“可插拔”能力** 以及不同需求场景的适配能力。正因为优秀的模块化体系，使得 **Dante Cloud** 不仅是一套完整的微服务架构，
+> L9:  Spring AI 2.1.1
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "dromara/dante-cloud 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-25"]
+    title "dromara/dante-cloud 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 970 --> 974
-    line [972, 973, 972, 971, 972]
+    line [972, 973, 972, 971, 972, 973]
 ```
 
-2026-11-26 972 → 2026-12-25 972（+0）
+2026-11-27 972 → 2026-12-26 973（+1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `b2a50b5b55fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `741c39f01161` · [字段定义](../../DATASET.md)*

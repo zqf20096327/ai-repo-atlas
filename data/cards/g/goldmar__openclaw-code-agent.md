@@ -46,12 +46,12 @@ OpenClaw 的有状态编码 agent 插件，将 Claude Code、Codex、OpenCode �
 ```mermaid
 xychart-beta
     title "goldmar/openclaw-code-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 49 --> 51
     line [50, 50]
 ```
 
-2026-11-26 50 → 2026-12-25 50（+0）
+2026-11-27 50 → 2026-12-26 50（+0）
 
 
 ---

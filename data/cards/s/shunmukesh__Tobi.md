@@ -1,6 +1,6 @@
 # shunmukesh/Tobi
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shunmukesh/Tobi) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shunmukesh/Tobi) · 个人维护
 
 **语音/文本控制电脑桌面的开源 AI agent**
 
@@ -41,6 +41,18 @@
 > L6:  A free AI desktop agent you control by voice or text. It clicks, types and scrolls in your own apps,
 > L46: - **Any AI you like.** Sign in with ChatGPT, paste an API key (OpenAI, Google, OpenRouter, Vercel, DeepSeek), point
 > L89: You need Windows 10 or 11, Node.js 22.13 or newer and Git.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shunmukesh/Tobi 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

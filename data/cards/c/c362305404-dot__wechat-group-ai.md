@@ -1,6 +1,6 @@
 # c362305404-dot/wechat-group-ai
 
-⭐ 4 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/c362305404-dot/wechat-group-ai) · 个人维护 · 中文 README
 
 **给 Windows 微信群用户：后台只读监听群消息并生成台账的本地 AI 助手**
 
@@ -40,6 +40,18 @@
 > L19:  把你的 Windows 微信群变成「后台静默监听 · 深度思考 · 定时制表」的私有 AI 台账引擎。
 > L48: ### 2. 多步深度思考 Agent · 像助理一样主动核对
 > L74: - 内置 **DeepSeek、智谱清言（免费额度）、通义千问、Kimi、豆包（火山方舟）** 与 **自定义接口（OpenAI 兼容 / Google Gemini 原生）**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "c362305404-dot/wechat-group-ai 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
+```
+
+2026-12-25 4 → 2026-12-26 7（+3）
 
 
 ---

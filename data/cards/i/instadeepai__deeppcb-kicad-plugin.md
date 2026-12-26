@@ -44,13 +44,13 @@ KiCad PCB 编辑器的外部插件：将当前 PCB 上传至 DeepPCB 云端布�
 
 ```mermaid
 xychart-beta
-    title "instadeepai/deeppcb-kicad-plugin 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-12", "2026-12-25"]
+    title "instadeepai/deeppcb-kicad-plugin 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-12", "2026-12-25", "2026-12-26"]
     y-axis "stars" 70 --> 75
-    line [71, 72, 73, 74]
+    line [71, 72, 73, 74, 74]
 ```
 
-2026-11-26 71 → 2026-12-25 74（+3）
+2026-11-27 71 → 2026-12-26 74（+3）
 
 
 ---

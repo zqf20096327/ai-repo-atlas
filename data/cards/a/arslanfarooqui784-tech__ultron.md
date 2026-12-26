@@ -1,6 +1,6 @@
 # arslanfarooqui784-tech/ultron
 
-⭐ 4 · Java · 推送 2026-11-26 · [GitHub](https://github.com/arslanfarooqui784-tech/ultron) · 个人维护
+⭐ 5 · Java · 推送 2026-11-26 · [GitHub](https://github.com/arslanfarooqui784-tech/ultron) · 个人维护
 
 **个人自用的安卓+Windows 语音控制 AI 助手，带人工审批**
 
@@ -39,6 +39,18 @@
 
 > L5: ULTRON is a voice-controlled personal AI assistant that I designed and built for my own daily use. It runs as a **na
 > L15: |**Multi-model AI brain**|Routes each request across Gemini, Claude, ChatGPT, Grok (via OpenRouter) and Groq. Every
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arslanfarooqui784-tech/ultron 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-25 4 → 2026-12-26 5（+1）
 
 
 ---

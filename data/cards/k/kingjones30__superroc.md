@@ -1,6 +1,6 @@
 # kingjones30/superroc
 
-⭐ 29 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
+⭐ 32 · C++ · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kingjones30/superroc) · [官网](https://kingjones30.github.io/superroc/) · 个人维护
 
 **面向 AMD Strix Halo 的 LLM 推理引擎，提供 OpenAI/Anthropic 兼容服务**
 
@@ -45,13 +45,13 @@ Super Roc 是针对 AMD Strix Halo（Ryzen AI Max+ 395，gfx1151 GPU，最高 12
 
 ```mermaid
 xychart-beta
-    title "kingjones30/superroc 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 3 --> 31
-    line [5, 6, 7, 10, 11, 26, 28, 29]
+    title "kingjones30/superroc 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 34
+    line [5, 6, 7, 10, 11, 26, 28, 29, 32]
 ```
 
-2026-11-26 5 → 2026-12-25 29（+24）
+2026-11-27 5 → 2026-12-26 32（+27）
 
 
 ---

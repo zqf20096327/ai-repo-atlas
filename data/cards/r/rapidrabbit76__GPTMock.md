@@ -1,6 +1,6 @@
 # rapidrabbit76/GPTMock
 
-⭐ 34 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rapidrabbit76/GPTMock) · 个人维护
+⭐ 35 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/rapidrabbit76/GPTMock) · 个人维护
 
 **用 ChatGPT 账号提供 OpenAI/Ollama 兼容本地 API 代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rapidrabbit76/GPTMock 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-12-17", "2026-12-26"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-12-17 34 → 2026-12-25 34（+0）
+2026-12-17 34 → 2026-12-26 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AbuZar-Ansarii/Android-GPU
 
-⭐ 39 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/AbuZar-Ansarii/Android-GPU) · 个人维护
+⭐ 40 · HTML · MIT · 推送 2026-11-03 · [GitHub](https://github.com/AbuZar-Ansarii/Android-GPU) · 个人维护
 
 **把 Android 手机变成 PC 的离线本地 LLM 推理加速器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbuZar-Ansarii/Android-GPU 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 32 --> 40
-    line [33, 34, 35, 36, 37, 38, 39]
+    title "AbuZar-Ansarii/Android-GPU 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 41
+    line [33, 34, 35, 36, 37, 38, 39, 40]
 ```
 
-2026-11-26 33 → 2026-12-25 39（+6）
+2026-11-27 33 → 2026-12-26 40（+7）
 
 
 ---

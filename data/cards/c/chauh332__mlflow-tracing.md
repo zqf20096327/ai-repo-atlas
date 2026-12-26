@@ -1,6 +1,6 @@
 # chauh332/mlflow-tracing
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chauh332/mlflow-tracing) · [官网](https://chauh332.github.io/mlflow-tracing/) · 个人维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chauh332/mlflow-tracing) · [官网](https://chauh332.github.io/mlflow-tracing/) · 个人维护
 
 **Windows 用户的 MLflow Tracing 参考页：记录与调试 LLM/Agent 运行**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chauh332/mlflow-tracing 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 24 --> 199
-    line [38, 185]
+    title "chauh332/mlflow-tracing 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 283
+    line [38, 185, 261]
 ```
 
-2026-12-24 38 → 2026-12-25 185（+147）
+2026-12-24 38 → 2026-12-26 261（+223）
 
 
 ---

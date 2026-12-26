@@ -1,6 +1,6 @@
 # ktruby-oss/DDLSim-Lab
 
-⭐ 21 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ktruby-oss/DDLSim-Lab) · [官网](https://ktruby-oss.github.io/DDLSIM/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ktruby-oss/DDLSim-Lab) · [官网](https://ktruby-oss.github.io/DDLSIM/) · 个人维护
 
 **分布式深度学习训练仿真环境：在裸金属节点上做系统研究**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ktruby-oss/DDLSim-Lab 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 13 --> 22
-    line [14, 17, 19, 20, 21, 20, 21, 20, 21, 21]
+    title "ktruby-oss/DDLSim-Lab 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-05", "2026-12-06", "2026-12-13", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 16 --> 22
+    line [17, 19, 20, 21, 20, 21, 20, 21, 20]
 ```
 
-2026-11-26 14 → 2026-12-25 21（+7）
+2026-11-27 17 → 2026-12-26 20（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # shengyanlin/claude-overlay
 
-⭐ 112 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
+⭐ 112 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shengyanlin/claude-overlay) · 个人维护
 
 **悬浮屏幕感知桌面聊天窗，复用你已有的 Claude/Codex/AGY 订阅**
 
@@ -46,12 +46,12 @@ Windows/macOS 上的置顶悬浮聊天窗：每条消息自动附带各显示器
 ```mermaid
 xychart-beta
     title "shengyanlin/claude-overlay 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26"]
     y-axis "stars" 103 --> 113
     line [104, 105, 106, 108, 109, 111, 112, 112]
 ```
 
-2026-11-26 104 → 2026-12-25 112（+8）
+2026-11-27 104 → 2026-12-26 112（+8）
 
 
 ---

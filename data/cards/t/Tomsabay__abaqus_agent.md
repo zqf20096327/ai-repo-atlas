@@ -1,6 +1,6 @@
 # Tomsabay/abaqus_agent
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Tomsabay/abaqus_agent) · [官网](https://tomsabay.github.io/abaqus_agent/) · 个人维护 · 中文 README
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/Tomsabay/abaqus_agent) · [官网](https://tomsabay.github.io/abaqus_agent/) · 个人维护 · 中文 README
 
 **面向 Abaqus 工程师的 AI 有限元仿真工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Tomsabay/abaqus_agent 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 28 --> 33
-    line [29, 31, 32, 32]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 28 --> 34
+    line [29, 31, 32, 33]
 ```
 
-2026-11-26 29 → 2026-12-25 32（+3）
+2026-11-27 29 → 2026-12-26 33（+4）
 
 
 ---

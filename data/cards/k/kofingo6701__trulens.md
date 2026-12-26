@@ -1,6 +1,6 @@
 # kofingo6701/trulens
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kofingo6701/trulens) · [官网](https://kofingo6701.github.io/trulens/) · 组织维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kofingo6701/trulens) · [官网](https://kofingo6701.github.io/trulens/) · 组织维护
 
 **Python LLM 应用的可观测与评估库：追踪调用并用反馈函数评分**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "kofingo6701/trulens 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 23 --> 199
-    line [37, 185]
+    title "kofingo6701/trulens 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 283
+    line [37, 185, 261]
 ```
 
-2026-12-24 37 → 2026-12-25 185（+148）
+2026-12-24 37 → 2026-12-26 261（+224）
 
 
 ---

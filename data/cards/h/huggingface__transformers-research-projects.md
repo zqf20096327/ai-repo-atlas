@@ -1,6 +1,6 @@
 # huggingface/transformers-research-projects
 
-⭐ 134 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/huggingface/transformers-research-projects) · 组织维护
+⭐ 135 · Python · Apache-2.0 · 推送 2026-04-15 · [GitHub](https://github.com/huggingface/transformers-research-projects) · 组织维护
 
 **基于 Transformers 的研究项目合集，按文件夹各自安装**
 
@@ -43,12 +43,12 @@ Hugging Face 维护的仓库，汇集多个使用 Transformers 库构建的研�
 ```mermaid
 xychart-beta
     title "huggingface/transformers-research-projects 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 133 --> 135
-    line [134, 134]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 133 --> 136
+    line [134, 135]
 ```
 
-2026-11-26 134 → 2026-12-25 134（+0）
+2026-11-27 134 → 2026-12-26 135（+1）
 
 
 ---

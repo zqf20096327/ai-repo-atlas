@@ -1,6 +1,6 @@
 # Josia-doit/JeekVision-H3-Tela
 
-⭐ 11 · HTML · 推送 2026-12-19 · [GitHub](https://github.com/Josia-doit/JeekVision-H3-Tela) · [官网](https://space.bilibili.com/3706973113551694) · 个人维护 · 中文 README
+⭐ 11 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/Josia-doit/JeekVision-H3-Tela) · [官网](https://space.bilibili.com/3706973113551694) · 个人维护 · 中文 README
 
 **基于 tela 引擎的本地 AI 视频生成工作台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Josia-doit/JeekVision-H3-Tela 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
+    title "Josia-doit/JeekVision-H3-Tela 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 12
-    line [3, 5, 6, 7, 9, 10, 11]
+    line [3, 5, 6, 7, 9, 10, 11, 11]
 ```
 
-2026-12-18 3 → 2026-12-25 11（+8）
+2026-12-18 3 → 2026-12-26 11（+8）
 
 
 ---

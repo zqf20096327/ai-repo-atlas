@@ -1,6 +1,6 @@
 # noir4y/comment-translate.nvim
 
-⭐ 20 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
+⭐ 20 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
 
 **Neovim 插件：用在线或本地 LLM 翻译代码注释与字符串**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "noir4y/comment-translate.nvim 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
     y-axis "stars" 19 --> 22
     line [21, 20, 20]
 ```
 
-2026-11-26 21 → 2026-12-25 20（-1）
+2026-11-27 21 → 2026-12-26 20（-1）
 
 
 ---

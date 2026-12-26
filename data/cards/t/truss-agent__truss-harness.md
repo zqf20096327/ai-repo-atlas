@@ -1,6 +1,6 @@
 # truss-agent/truss-harness
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/truss-agent/truss-harness) · [官网](https://truss-agent.com) · 组织维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/truss-agent/truss-harness) · [官网](https://truss-agent.com) · 组织维护
 
 **本地优先的编码 Agent 平台，跨 CLI/TUI/编辑器/桌面端运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "truss-agent/truss-harness 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

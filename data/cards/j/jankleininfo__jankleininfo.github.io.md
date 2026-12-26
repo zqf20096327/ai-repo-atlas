@@ -45,12 +45,12 @@ p7os 是由 Jan Klein 维护的开源个人数字计划本，以纯前端方式�
 ```mermaid
 xychart-beta
     title "jankleininfo/jankleininfo.github.io 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-25 3（+0）
+2026-12-20 3 → 2026-12-26 3（+0）
 
 
 ---

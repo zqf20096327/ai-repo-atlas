@@ -1,6 +1,6 @@
 # browser-use/chat-ui-example
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/browser-use/chat-ui-example) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/browser-use/chat-ui-example) · 组织维护
 
 **浏览器操作 AI agent 的聊天界面示例应用**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "browser-use/chat-ui-example 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 25（+0）
 
 
 ---

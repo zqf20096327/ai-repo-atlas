@@ -1,6 +1,6 @@
 # The-Bazzar/SubFlow-Parakeet
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/The-Bazzar/SubFlow-Parakeet) · 个人维护 · 中文 README
 
 **视频字幕自动化流水线与桌面工作台：识别、翻译、对轴、审校**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "The-Bazzar/SubFlow-Parakeet 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # inkeep/openknowledge
 
-⭐ 5,055 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.com) · 组织维护
+⭐ 5,057 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/inkeep/openknowledge) · [官网](https://openknowledge.com) · 组织维护
 
 **面向知识库与 wiki 的 Markdown IDE，内置 AI 代理协同编辑**
 
@@ -44,13 +44,13 @@ OpenKnowledge 是一个 Markdown 编辑器/IDE，用于知识库、wiki、规格
 
 ```mermaid
 xychart-beta
-    title "inkeep/openknowledge 星数(近 10 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 5000 --> 5060
-    line [5005, 5012, 5028, 5031, 5036, 5041, 5045, 5047, 5051, 5055]
+    title "inkeep/openknowledge 星数(近 11 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 5000 --> 5062
+    line [5005, 5012, 5028, 5031, 5036, 5041, 5045, 5047, 5051, 5055, 5057]
 ```
 
-2026-12-16 5,005 → 2026-12-25 5,055（+50）
+2026-12-16 5,005 → 2026-12-26 5,057（+52）
 
 
 ---

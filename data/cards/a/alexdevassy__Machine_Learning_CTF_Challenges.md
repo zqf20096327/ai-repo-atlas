@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "alexdevassy/Machine_Learning_CTF_Challenges 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-25"]
+    title "alexdevassy/Machine_Learning_CTF_Challenges 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-25", "2026-12-26"]
     y-axis "stars" 278 --> 283
-    line [279, 280, 281, 282]
+    line [279, 280, 281, 282, 282]
 ```
 
-2026-11-26 279 → 2026-12-25 282（+3）
+2026-11-27 279 → 2026-12-26 282（+3）
 
 
 ---

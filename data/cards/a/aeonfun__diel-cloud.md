@@ -1,6 +1,6 @@
 # aeonfun/diel-cloud
 
-⭐ 808 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aeonfun/diel-cloud) · [官网](https://www.aeon.fun/products#diel-cloud) · 个人维护
+⭐ 808 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aeonfun/diel-cloud) · [官网](https://www.aeon.fun/products#diel-cloud) · 个人维护
 
 **在 GitHub Actions 上 24/7 运行定时 agent 技能的框架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aeonfun/diel-cloud 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-22", "2026-12-26"]
     y-axis "stars" 806 --> 809
     line [807, 808, 808]
 ```
 
-2026-12-16 807 → 2026-12-25 808（+1）
+2026-12-16 807 → 2026-12-26 808（+1）
 
 
 ---

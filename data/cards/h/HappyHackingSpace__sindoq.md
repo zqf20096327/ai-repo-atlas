@@ -1,6 +1,6 @@
 # HappyHackingSpace/sindoq
 
-⭐ 11 · Go · MIT · 推送 2026-12-20 · [GitHub](https://github.com/HappyHackingSpace/sindoq) · [官网](https://happyhacking.space) · 组织维护
+⭐ 11 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HappyHackingSpace/sindoq) · [官网](https://happyhacking.space) · 组织维护
 
 **给开发者提供的 AI 代码沙箱执行库：一套 API 多后端隔离运行代码**
 
@@ -46,12 +46,12 @@ Go 语言沙箱库，为 AI 应用中的代码执行提供统一接口：支持 
 ```mermaid
 xychart-beta
     title "HappyHackingSpace/sindoq 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-22", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-13 10 → 2026-12-25 11（+1）
+2026-12-13 10 → 2026-12-26 11（+1）
 
 
 ---

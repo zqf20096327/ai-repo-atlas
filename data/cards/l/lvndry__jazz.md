@@ -1,6 +1,6 @@
 # lvndry/jazz
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lvndry/jazz) · [官网](https://lvndry.github.io/jazz/) · 个人维护
 
 **单文件定义 agent 的运行框架：终端/脚本/聊天多端运行**
 
@@ -47,12 +47,12 @@ TypeScript 编写的 agent harness：在一个 JSON 文件中定义主模型、�
 ```mermaid
 xychart-beta
     title "lvndry/jazz 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-20", "2026-12-26"]
     y-axis "stars" 54 --> 58
     line [55, 56, 57, 57]
 ```
 
-2026-11-26 55 → 2026-12-25 57（+2）
+2026-11-27 55 → 2026-12-26 57（+2）
 
 
 ---

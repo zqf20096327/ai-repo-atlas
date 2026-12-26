@@ -1,6 +1,6 @@
 # sarkar-dipankar/fragaria
 
-⭐ 20 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/sarkar-dipankar/fragaria) · [官网](https://pypi.org/project/fragaria/) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sarkar-dipankar/fragaria) · [官网](https://pypi.org/project/fragaria/) · 组织维护
 
 **开发者可用的 CoT 推理 API 库：多 LLM 提供商+RL 路径选择**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sarkar-dipankar/fragaria 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-12-23 20 → 2026-12-25 20（+0）
+2026-12-23 20 → 2026-12-26 20（+0）
 
 
 ---

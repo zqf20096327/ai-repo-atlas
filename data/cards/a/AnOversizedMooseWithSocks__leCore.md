@@ -46,13 +46,13 @@ leOS 抽出的核心引擎，用超向量（高维空间中的点）表示记忆
 
 ```mermaid
 xychart-beta
-    title "AnOversizedMooseWithSocks/leCore 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    title "AnOversizedMooseWithSocks/leCore 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

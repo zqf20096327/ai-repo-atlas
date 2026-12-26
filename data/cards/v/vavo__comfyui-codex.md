@@ -41,6 +41,18 @@
 > L77: - **One Codex skill**: `comfyui`, with concise routing and operational rules.
 > L78: - **Local Knowledge Pack**: compact references for install paths, Manager/custom nodes, endpoints, canvas/interface
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vavo/comfyui-codex 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-25 17 → 2026-12-26 17（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `77e6772b5c46` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # OskarsEzerins/llm-benchmarks
 
-⭐ 78 · Ruby · MIT · 推送 2026-11-16 · [GitHub](https://github.com/OskarsEzerins/llm-benchmarks) · [官网](https://benchmarks.oskarsezerins.site/) · 个人维护
+⭐ 78 · Ruby · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OskarsEzerins/llm-benchmarks) · [官网](https://benchmarks.oskarsezerins.site/) · 个人维护
 
 **面向 Ruby 代码生成的 LLM 基准测试套件与结果网站**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "OskarsEzerins/llm-benchmarks 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 76 --> 79
     line [77, 78, 78]
 ```
 
-2026-11-26 77 → 2026-12-25 78（+1）
+2026-11-27 77 → 2026-12-26 78（+1）
 
 
 ---

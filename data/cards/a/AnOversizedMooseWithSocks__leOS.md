@@ -45,13 +45,13 @@ leOS 是一个本地运行的 agent 基础设施：将知识、工具、路由�
 
 ```mermaid
 xychart-beta
-    title "AnOversizedMooseWithSocks/leOS 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "AnOversizedMooseWithSocks/leOS 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

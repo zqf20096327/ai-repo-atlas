@@ -1,6 +1,6 @@
 # zejazefugob456-ctrl/lingyu
 
-⭐ 70 · JavaScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/zejazefugob456-ctrl/lingyu) · [官网](https://github.com/zejazefugob456-ctrl/lingyu/releases/latest) · 个人维护 · 中文 README
+⭐ 72 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/zejazefugob456-ctrl/lingyu) · [官网](https://github.com/zejazefugob456-ctrl/lingyu/releases/latest) · 个人维护 · 中文 README
 
 **面向普通用户的 Windows/macOS 中文语音桌面控制助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "zejazefugob456-ctrl/lingyu 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 64 --> 71
-    line [65, 68, 70]
+    title "zejazefugob456-ctrl/lingyu 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 64 --> 73
+    line [65, 68, 70, 72]
 ```
 
-2026-12-23 65 → 2026-12-25 70（+5）
+2026-12-23 65 → 2026-12-26 72（+7）
 
 
 ---

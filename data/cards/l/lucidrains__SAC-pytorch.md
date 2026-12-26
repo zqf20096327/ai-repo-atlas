@@ -1,6 +1,6 @@
 # lucidrains/SAC-pytorch
 
-⭐ 73 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
+⭐ 72 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/lucidrains/SAC-pytorch) · 个人维护
 
 **PyTorch 实现的 Soft Actor-Critic 及多种改进算法库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/SAC-pytorch 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 72 --> 74
-    line [73, 73]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 71 --> 74
+    line [73, 72]
 ```
 
-2026-11-26 73 → 2026-12-25 73（+0）
+2026-11-27 73 → 2026-12-26 72（-1）
 
 
 ---

@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Azure-Analytics-and-AI-Engagement 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 178 --> 180
     line [179, 179]
 ```
 
-2026-11-26 179 → 2026-12-25 179（+0）
+2026-11-27 179 → 2026-12-26 179（+0）
 
 
 ---

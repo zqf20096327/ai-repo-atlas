@@ -1,6 +1,6 @@
 # ChensirJ/FaceFusionMac
 
-⭐ 6 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ChensirJ/FaceFusionMac) · 个人维护 · 中文 README
+⭐ 8 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ChensirJ/FaceFusionMac) · 个人维护 · 中文 README
 
 **给 Mac 用户的开箱即用本地离线换脸/换头工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChensirJ/FaceFusionMac 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 5, 6, 6]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 9
+    line [3, 4, 5, 6, 8]
 ```
 
-2026-12-13 3 → 2026-12-25 6（+3）
+2026-12-13 3 → 2026-12-26 8（+5）
 
 
 ---

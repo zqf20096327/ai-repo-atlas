@@ -1,6 +1,6 @@
 # pollinations/pollinations
 
-⭐ 5,399 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,406 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
 **开源生成式 AI 平台：一个 API 提供图像/文本/视频/音频/3D 模型**
 
@@ -45,13 +45,13 @@ Pollinations.ai 是开源生成式 AI 平台，仓库包含其运行代码：提
 
 ```mermaid
 xychart-beta
-    title "pollinations/pollinations 星数(近 9 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 5372 --> 5401
-    line [5374, 5376, 5382, 5384, 5386, 5390, 5396, 5397, 5399]
+    title "pollinations/pollinations 星数(近 10 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 5371 --> 5409
+    line [5374, 5376, 5382, 5384, 5386, 5390, 5396, 5397, 5399, 5406]
 ```
 
-2026-12-16 5,374 → 2026-12-25 5,399（+25）
+2026-12-16 5,374 → 2026-12-26 5,406（+32）
 
 
 ---

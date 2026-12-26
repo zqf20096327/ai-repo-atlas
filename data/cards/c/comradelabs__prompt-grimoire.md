@@ -1,6 +1,6 @@
 # comradelabs/prompt-grimoire
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/comradelabs/prompt-grimoire) · 组织维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/comradelabs/prompt-grimoire) · 组织维护
 
 **让开发者把 YAML 提示词模板编译成类型安全 ES 模块的构建工具**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "comradelabs/prompt-grimoire 星数(近 2 点)"
-    x-axis ["2026-12-05", "2026-12-25"]
+    title "comradelabs/prompt-grimoire 星数(近 3 点)"
+    x-axis ["2026-12-05", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-05 5 → 2026-12-25 6（+1）
+2026-12-05 5 → 2026-12-26 6（+1）
 
 
 ---

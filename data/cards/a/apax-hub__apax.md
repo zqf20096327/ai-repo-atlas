@@ -1,6 +1,6 @@
 # apax-hub/apax
 
-⭐ 39 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/apax-hub/apax) · [官网](https://apax.readthedocs.io) · 组织维护
+⭐ 40 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/apax-hub/apax) · [官网](https://apax.readthedocs.io) · 组织维护
 
 **基于 JAX 的原子机器学习势训练与推断框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "apax-hub/apax 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-26 39 → 2026-12-25 39（+0）
+2026-11-27 39 → 2026-12-26 40（+1）
 
 
 ---

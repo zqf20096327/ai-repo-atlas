@@ -1,6 +1,6 @@
 # mthines/lorekit
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mthines/lorekit) · [官网](https://lorekit.io) · 个人维护
 
 **为 AI 编码 agent 提供本地/远程持久化记忆的 MCP 工具**
 
@@ -47,12 +47,12 @@ LoreKit 是面向编码 agent 的持久化记忆层：通过生命周期钩子�
 ```mermaid
 xychart-beta
     title "mthines/lorekit 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

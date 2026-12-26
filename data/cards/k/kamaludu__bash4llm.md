@@ -1,6 +1,6 @@
 # kamaludu/bash4llm
 
-⭐ 68 · Shell · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kamaludu/bash4llm) · [官网](https://kamaludu.github.io/bash4llm/) · 个人维护
+⭐ 68 · Shell · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/kamaludu/bash4llm) · [官网](https://kamaludu.github.io/bash4llm/) · 个人维护
 
 **纯 Bash 实现的 LLM API 命令行调用工具，供开发者在终端直接使用模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kamaludu/bash4llm 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-26 67 → 2026-12-25 68（+1）
+2026-11-27 67 → 2026-12-26 68（+1）
 
 
 ---

@@ -45,13 +45,13 @@ Hermes Agent（NousResearch，MIT 许可）的非官方便携移植版，面向�
 
 ```mermaid
 xychart-beta
-    title "gordonfu/hermes-win7 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    title "gordonfu/hermes-win7 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-10 5 → 2026-12-25 6（+1）
+2026-12-10 5 → 2026-12-26 6（+1）
 
 
 ---

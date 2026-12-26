@@ -46,12 +46,12 @@ Adapt 是用 Rust 实现的 agent 执行运行时：让语言模型通过小型 
 ```mermaid
 xychart-beta
     title "charlesericwilson-portfolio/Echo_Adapt_v5 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

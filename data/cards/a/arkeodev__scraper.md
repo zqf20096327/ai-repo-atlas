@@ -39,6 +39,18 @@ mole 是一个 Streamlit 应用，用 Playwright 抓取指定网页的文本内�
 > L8: mole is a Streamlit app designed to facilitate web scraping, data storage, and question answering using LLMs for nat
 > L13: - **Intelligent Q&A**: Employs a RAG architecture, integrating scraping with question-answering capabilities using 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arkeodev/scraper 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-25 14 → 2026-12-26 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f5136504dec5` · [字段定义](../../DATASET.md)*

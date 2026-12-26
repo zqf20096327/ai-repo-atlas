@@ -1,6 +1,6 @@
 # blwfish/freecad-mcp
 
-⭐ 74 · Python · LGPL-2.1 · 推送 2026-12-21 · [GitHub](https://github.com/blwfish/freecad-mcp) · 个人维护
+⭐ 75 · Python · LGPL-2.1 · 推送 2026-12-21 · [GitHub](https://github.com/blwfish/freecad-mcp) · 个人维护
 
 **连接 AI agent 与 FreeCAD 的 MCP 服务器，含 32 个 CAD 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "blwfish/freecad-mcp 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 68 --> 75
-    line [69, 70, 72, 73, 74, 74]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 68 --> 76
+    line [69, 70, 72, 73, 74, 75]
 ```
 
-2026-11-26 69 → 2026-12-25 74（+5）
+2026-11-27 69 → 2026-12-26 75（+6）
 
 
 ---

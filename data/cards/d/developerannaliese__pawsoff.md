@@ -1,6 +1,6 @@
 # developerannaliese/pawsoff
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/developerannaliese/pawsoff) · [官网](https://pawsoff.mdkt.dev) · 个人维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/developerannaliese/pawsoff) · [官网](https://pawsoff.mdkt.dev) · 个人维护
 
 **本地 PII 脱敏网关：控制 AI 编码工具能读什么数据**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "developerannaliese/pawsoff 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-25 4（+0）
+2026-12-21 4 → 2026-12-26 4（+0）
 
 
 ---

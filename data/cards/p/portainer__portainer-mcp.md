@@ -1,6 +1,6 @@
 # portainer/portainer-mcp
 
-⭐ 242 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/portainer/portainer-mcp) · [官网](https://portainer.io) · 组织维护
+⭐ 244 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/portainer/portainer-mcp) · [官网](https://portainer.io) · 组织维护
 
 **将 Portainer REST API 暴露为 MCP 工具的官方服务器（已停止支持）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "portainer/portainer-mcp 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 240 --> 244
-    line [242, 243, 242, 241, 242, 242]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 240 --> 245
+    line [242, 243, 242, 241, 242, 244]
 ```
 
-2026-11-26 242 → 2026-12-25 242（+0）
+2026-11-27 242 → 2026-12-26 244（+2）
 
 
 ---

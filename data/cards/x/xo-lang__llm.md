@@ -1,6 +1,6 @@
 # xo-lang/llm
 
-⭐ 3 · Metal · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xo-lang/llm) · [官网](https://xolang.dev/docs/llm/) · 组织维护
+⭐ 3 · Metal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xo-lang/llm) · [官网](https://xolang.dev/docs/llm/) · 组织维护
 
 **纯 Xo 语言的端到端 LLM 推理与训练栈，零 Python 依赖**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xo-lang/llm 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

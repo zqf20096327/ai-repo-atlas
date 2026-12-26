@@ -1,6 +1,6 @@
 # lemomo-ai/codex-radar
 
-⭐ 41 · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/lemomo-ai/codex-radar) · [官网](https://lemomo-ai.github.io/codex-radar/) · 组织维护 · 中文 README
+⭐ 39 · NOASSERTION · 推送 2026-09-20 · [GitHub](https://github.com/lemomo-ai/codex-radar) · [官网](https://lemomo-ai.github.io/codex-radar/) · 组织维护 · 中文 README
 
 **Codex CLI 插件：分析本地会话史，生成 9 维协作评分报告**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lemomo-ai/codex-radar 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 39 --> 42
-    line [40, 41, 41]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 38 --> 42
+    line [40, 41, 39]
 ```
 
-2026-11-26 40 → 2026-12-25 41（+1）
+2026-11-27 40 → 2026-12-26 39（-1）
 
 
 ---

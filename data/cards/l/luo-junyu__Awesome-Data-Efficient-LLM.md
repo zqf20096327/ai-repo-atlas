@@ -1,6 +1,6 @@
 # luo-junyu/Awesome-Data-Efficient-LLM
 
-⭐ 65 · 推送 2026-11-12 · [GitHub](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM) · 个人维护
+⭐ 66 · 推送 2026-11-12 · [GitHub](https://github.com/luo-junyu/Awesome-Data-Efficient-LLM) · 个人维护
 
 **面向 LLM 研究者的数据高效训练论文清单**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "luo-junyu/Awesome-Data-Efficient-LLM 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    x-axis ["2026-11-30", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 63 --> 67
+    line [64, 65, 66]
 ```
 
-2026-11-30 64 → 2026-12-25 65（+1）
+2026-11-30 64 → 2026-12-26 66（+2）
 
 
 ---

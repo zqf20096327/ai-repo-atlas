@@ -1,6 +1,6 @@
 # Onion99/KMP-MineStableDiffusion
 
-⭐ 135 · Kotlin · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Onion99/KMP-MineStableDiffusion) · 个人维护 · 中文 README
+⭐ 136 · Kotlin · GPL-3.0 · 推送 2026-11-03 · [GitHub](https://github.com/Onion99/KMP-MineStableDiffusion) · 个人维护 · 中文 README
 
 **安卓/iOS/桌面本地离线运行 Stable Diffusion 生图应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Onion99/KMP-MineStableDiffusion 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 131 --> 136
-    line [132, 133, 134, 135, 135]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-10", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 131 --> 137
+    line [132, 133, 134, 135, 136]
 ```
 
-2026-11-26 132 → 2026-12-25 135（+3）
+2026-11-27 132 → 2026-12-26 136（+4）
 
 
 ---

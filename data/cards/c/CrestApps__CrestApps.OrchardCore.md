@@ -1,6 +1,6 @@
 # CrestApps/CrestApps.OrchardCore
 
-⭐ 32 · C# · 推送 2026-12-24 · [GitHub](https://github.com/CrestApps/CrestApps.OrchardCore) · [官网](https://orchardcore.crestapps.com/) · 组织维护
+⭐ 32 · C# · 推送 2026-12-25 · [GitHub](https://github.com/CrestApps/CrestApps.OrchardCore) · [官网](https://orchardcore.crestapps.com/) · 组织维护
 
 **为 Orchard Core 框架提供 AI 与企业级功能的模块套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CrestApps/CrestApps.OrchardCore 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

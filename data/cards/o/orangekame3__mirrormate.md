@@ -1,6 +1,6 @@
 # orangekame3/mirrormate
 
-⭐ 497 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/orangekame3/mirrormate) · [官网](https://orangekame3.dev/mirrormate/) · 个人维护
+⭐ 496 · TypeScript · MIT · 推送 2026-01-07 · [GitHub](https://github.com/orangekame3/mirrormate) · [官网](https://orangekame3.dev/mirrormate/) · 个人维护
 
 **自托管的语音优先智能镜 AI 助手，可全本地运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "orangekame3/mirrormate 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 495 --> 498
-    line [496, 497, 497]
+    line [496, 497, 496]
 ```
 
-2026-11-26 496 → 2026-12-25 497（+1）
+2026-11-27 496 → 2026-12-26 496（+0）
 
 
 ---

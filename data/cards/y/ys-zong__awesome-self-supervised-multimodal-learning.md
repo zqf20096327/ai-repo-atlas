@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "ys-zong/awesome-self-supervised-multimodal-learning 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "ys-zong/awesome-self-supervised-multimodal-learning 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 279 --> 282
-    line [280, 281]
+    line [280, 281, 281]
 ```
 
-2026-11-26 280 → 2026-12-25 281（+1）
+2026-11-27 280 → 2026-12-26 281（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kyin-code/KDock
 
-⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
+⭐ 21 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Kyin-code/KDock) · 组织维护 · 中文 README
 
 **面向嵌入式开发的 Windows AI Agent 工作台，内置全套调试工具**
 
@@ -46,12 +46,12 @@ KDock 是运行于 Windows x64 的嵌入式开发工作台，以 Tauri 2 + Rust 
 ```mermaid
 xychart-beta
     title "Kyin-code/KDock 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 21（+1）
+2026-11-27 20 → 2026-12-26 21（+1）
 
 
 ---

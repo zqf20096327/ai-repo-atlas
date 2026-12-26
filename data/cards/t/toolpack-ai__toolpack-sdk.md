@@ -1,6 +1,6 @@
 # toolpack-ai/toolpack-sdk
 
-⭐ 15 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toolpack-ai/toolpack-sdk) · [官网](https://toolpacksdk.com/) · 组织维护
+⭐ 14 · TypeScript · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/toolpack-ai/toolpack-sdk) · [官网](https://toolpacksdk.com/) · 组织维护
 
 **TypeScript 统一 SDK：一个 API 接多家 AI 提供商构建 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "toolpack-ai/toolpack-sdk 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-12", "2026-12-13", "2026-12-20", "2026-12-26"]
     y-axis "stars" 13 --> 18
-    line [17, 16, 15, 14, 15, 15]
+    line [17, 16, 15, 14, 15, 14]
 ```
 
-2026-11-26 17 → 2026-12-25 15（-2）
+2026-11-27 17 → 2026-12-26 14（-3）
 
 
 ---

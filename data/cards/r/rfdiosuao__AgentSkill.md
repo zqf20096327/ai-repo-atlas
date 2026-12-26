@@ -1,6 +1,6 @@
 # rfdiosuao/AgentSkill
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/rfdiosuao/AgentSkill) · [官网](https://clawhub.ai/rfdiosuao) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rfdiosuao/AgentSkill) · [官网](https://clawhub.ai/rfdiosuao) · 个人维护 · 中文 README
 
 **面向 OpenClaw/Codex 的中文 Agent Skill 仓库与分发目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "rfdiosuao/AgentSkill 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

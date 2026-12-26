@@ -46,12 +46,12 @@ Karpathy LLM Wiki 模式的参考实现：以 GitHub 模板形式提供脚手架
 ```mermaid
 xychart-beta
     title "cobusgreyling/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-26 47 → 2026-12-25 47（+0）
+2026-11-27 47 → 2026-12-26 47（+0）
 
 
 ---

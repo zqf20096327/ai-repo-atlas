@@ -1,6 +1,6 @@
 # FlineDev/TandemKit
 
-⭐ 45 · Shell · MIT · 推送 2026-05-02 · [GitHub](https://github.com/FlineDev/TandemKit) · 个人维护
+⭐ 44 · Shell · MIT · 推送 2026-05-02 · [GitHub](https://github.com/FlineDev/TandemKit) · 个人维护
 
 **Claude Code 插件：Planner/Generator/Evaluator 三会话协作开发**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FlineDev/TandemKit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 44 --> 46
-    line [45, 45]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 43 --> 46
+    line [45, 44]
 ```
 
-2026-11-26 45 → 2026-12-25 45（+0）
+2026-11-27 45 → 2026-12-26 44（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # STEAM-DROPS/finetune-lab-notes
 
-⭐ 54 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/STEAM-DROPS/finetune-lab-notes) · 组织维护
+⭐ 54 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/STEAM-DROPS/finetune-lab-notes) · 组织维护
 
 **Transformer 微调实验笔记本合集：面向学习者的动手教程库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "STEAM-DROPS/finetune-lab-notes 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-26 54 → 2026-12-25 54（+0）
+2026-11-27 54 → 2026-12-26 54（+0）
 
 
 ---

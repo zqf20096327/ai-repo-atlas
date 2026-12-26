@@ -1,6 +1,6 @@
 # hank0316/AdaSearch
 
-⭐ 10 · MIT · 推送 2025-12-29 · [GitHub](https://github.com/hank0316/AdaSearch) · [官网](https://arxiv.org/abs/2512.16883) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **LLM 搜索 Agent 的两阶段推理与强化学习框架（论文实现）**
 
@@ -11,7 +11,7 @@ AdaSearch 论文的原始实现：面向基于 LLM 的搜索 Agent，将搜索�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

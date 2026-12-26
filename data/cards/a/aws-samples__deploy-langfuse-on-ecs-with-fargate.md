@@ -42,12 +42,12 @@ aws-samples 仓库，提供 AWS CDK Python 代码，将开源 LLM 工程平台 L
 ```mermaid
 xychart-beta
     title "aws-samples/deploy-langfuse-on-ecs-with-fargate 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-26 79 → 2026-12-25 79（+0）
+2026-11-27 79 → 2026-12-26 79（+0）
 
 
 ---

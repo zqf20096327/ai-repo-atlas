@@ -1,6 +1,6 @@
 # smshahbaj/RIFA-Text-Series
 
-⭐ 10 · MIT · 推送 2026-09-19 · [GitHub](https://github.com/smshahbaj/RIFA-Text-Series) · [官网](https://huggingface.co/collections/smshahbaj/rifa-text-series) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向边缘与低配设备的 0.5B–3B 开放权重小型语言模型系列**
 
@@ -11,7 +11,7 @@ RIFA Text Series 是一个小型语言模型家族，权重发布在 Hugging Fac
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

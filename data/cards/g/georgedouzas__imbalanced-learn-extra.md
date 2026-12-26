@@ -47,12 +47,12 @@ Python 包，扩展 imbalanced-learn，收录因新颖或引用量低而未进�
 ```mermaid
 xychart-beta
     title "georgedouzas/imbalanced-learn-extra 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-10 34 → 2026-12-25 34（+0）
+2026-12-10 34 → 2026-12-26 34（+0）
 
 
 ---

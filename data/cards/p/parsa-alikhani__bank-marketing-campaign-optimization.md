@@ -1,6 +1,6 @@
 # parsa-alikhani/bank-marketing-campaign-optimization
 
-⭐ 7 · Jupyter Notebook · 推送 2026-11-09 · [GitHub](https://github.com/parsa-alikhani/bank-marketing-campaign-optimization) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **银行定期存款营销的成本敏感建模与阈值调优分析笔记本**
 

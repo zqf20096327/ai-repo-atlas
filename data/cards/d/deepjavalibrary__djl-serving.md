@@ -1,6 +1,6 @@
 # deepjavalibrary/djl-serving
 
-⭐ 260 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/deepjavalibrary/djl-serving) · 组织维护
+⭐ 260 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/deepjavalibrary/djl-serving) · 组织维护
 
 **通用深度学习模型 HTTP 服务化部署方案（JVM 单机 serving）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepjavalibrary/djl-serving 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-20", "2026-12-26"]
     y-axis "stars" 257 --> 261
     line [258, 259, 260, 260]
 ```
 
-2026-11-26 258 → 2026-12-25 260（+2）
+2026-11-27 258 → 2026-12-26 260（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # magikerwin/ML-From-Scratch-With-CPP
 
-⭐ 32 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/magikerwin/ML-From-Scratch-With-CPP) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 C++ 工程师与学习者的从零实现经典 ML/DL 算法参考库**
 
@@ -11,7 +11,7 @@ Header-only 的 C++17 库，无第三方依赖，在 `namespace ml` 下从零实
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

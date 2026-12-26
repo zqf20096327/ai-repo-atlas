@@ -1,6 +1,6 @@
 # kdcube/kdcube
 
-⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kdcube/kdcube) · [官网](https://kdcube.tech) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kdcube/kdcube) · [官网](https://kdcube.tech) · 组织维护
 
 **自托管 AI 应用服务器与 SDK：多用户托管运行 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kdcube/kdcube 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 27（+0）
 
 
 ---

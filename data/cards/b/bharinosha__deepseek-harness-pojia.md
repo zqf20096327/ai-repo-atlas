@@ -1,6 +1,6 @@
 # bharinosha/deepseek-harness-pojia
 
-⭐ 253 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
+⭐ 351 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/bharinosha/deepseek-harness-pojia) · [官网](https://bharinosha.github.io/deepseek-harness-pojia/) · 个人维护 · 中文 README
 
 **为 DeepSeek 网页与桌面端提供提示词预设的一键安装/卸载工具**
 
@@ -39,6 +39,18 @@
 
 > L25: - DSH 破甲插件（提示词规则 / 预设）
 > L46: python -m deepseek_harness_pojia
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bharinosha/deepseek-harness-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 244 --> 360
+    line [253, 351]
+```
+
+2026-12-25 253 → 2026-12-26 351（+98）
 
 
 ---

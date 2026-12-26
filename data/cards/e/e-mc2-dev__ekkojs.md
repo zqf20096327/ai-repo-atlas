@@ -1,6 +1,6 @@
 # e-mc2-dev/ekkojs
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-27 · [GitHub](https://github.com/e-mc2-dev/ekkojs) · [官网](https://ekkojs.com) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-06-27 · [GitHub](https://github.com/e-mc2-dev/ekkojs) · [官网](https://ekkojs.com) · 组织维护
 
 **面向 AI 编码时代的 JavaScript/TypeScript 运行时**
 
@@ -46,12 +46,12 @@ EkkoJS 是一个 ESM 优先的 JavaScript/TypeScript 运行时，由 Rust 宿主
 ```mermaid
 xychart-beta
     title "e-mc2-dev/ekkojs 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

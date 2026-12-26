@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "formanova-ai/awesome-jewelry-ai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
+    title "formanova-ai/awesome-jewelry-ai 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-25", "2026-12-26"]
     y-axis "stars" 30 --> 34
-    line [31, 32, 33]
+    line [31, 32, 33, 33]
 ```
 
-2026-11-26 31 → 2026-12-25 33（+2）
+2026-11-27 31 → 2026-12-26 33（+2）
 
 
 ---

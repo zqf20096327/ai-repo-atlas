@@ -1,6 +1,6 @@
 # Danilqa/kombinat
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Danilqa/kombinat) · [官网](https://kombinat.tech) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Danilqa/kombinat) · [官网](https://kombinat.tech) · 个人维护
 
 **在自有机器上按计划/Webhook 用 markdown 文件定时运行 AI 编码代理**
 
@@ -46,13 +46,13 @@ Kombinat 是一个常驻 daemon：从仓库中的 markdown 例程文件读取调
 
 ```mermaid
 xychart-beta
-    title "Danilqa/kombinat 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-25"]
-    y-axis "stars" 18 --> 24
-    line [19, 20, 21, 22, 23, 23]
+    title "Danilqa/kombinat 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-26"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-26 19 → 2026-12-25 23（+4）
+2026-11-27 20 → 2026-12-26 24（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # Synaptic-Graph/Synaptic
 
-⭐ 32 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Synaptic-Graph/Synaptic) · 个人维护
+⭐ 33 · Rust · AGPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/Synaptic-Graph/Synaptic) · 个人维护
 
 **给编程助手用的代码库知识图谱工具：依赖映射与变更影响分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Synaptic-Graph/Synaptic 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 33（+1）
 
 
 ---

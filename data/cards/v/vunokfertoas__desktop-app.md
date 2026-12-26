@@ -1,6 +1,6 @@
 # vunokfertoas/desktop-app
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vunokfertoas/desktop-app) · [官网](https://vunokfertoas.github.io/desktop-app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向开发者与 agent 的无头电商平台配置**
 
@@ -11,7 +11,7 @@ Medusa 是一个可自托管的无头电商平台，提供商品、变体、定�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

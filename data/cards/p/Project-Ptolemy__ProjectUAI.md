@@ -1,6 +1,6 @@
 # Project-Ptolemy/ProjectUAI
 
-⭐ 50 · Lua · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
+⭐ 51 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Project-Ptolemy/ProjectUAI) · [官网](https://project-ptolemy.github.io/ProjectUAI/) · 个人维护
 
 **在 Roblox 客户端内运行的通用 AI agent 工作区**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Project-Ptolemy/ProjectUAI 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 39 --> 51
-    line [41, 40, 41, 42, 44, 43, 44, 48, 50]
+    title "Project-Ptolemy/ProjectUAI 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 39 --> 52
+    line [41, 40, 41, 42, 44, 43, 44, 48, 50, 51]
 ```
 
-2026-11-26 41 → 2026-12-25 50（+9）
+2026-11-27 41 → 2026-12-26 51（+10）
 
 
 ---

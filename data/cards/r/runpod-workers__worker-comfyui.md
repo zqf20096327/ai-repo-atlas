@@ -1,6 +1,6 @@
 # runpod-workers/worker-comfyui
 
-⭐ 752 · Python · AGPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/runpod-workers/worker-comfyui) · 组织维护
+⭐ 753 · Python · AGPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/runpod-workers/worker-comfyui) · 组织维护
 
 **把 ComfyUI 工作流封装为 RunPod Serverless API 的 worker**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "runpod-workers/worker-comfyui 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 748 --> 753
-    line [750, 749, 750, 751, 752, 752]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 748 --> 754
+    line [750, 749, 750, 751, 752, 753]
 ```
 
-2026-11-26 750 → 2026-12-25 752（+2）
+2026-11-27 750 → 2026-12-26 753（+3）
 
 
 ---

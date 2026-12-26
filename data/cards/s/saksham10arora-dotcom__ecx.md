@@ -1,6 +1,6 @@
 # saksham10arora-dotcom/ecx
 
-⭐ 156 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
+⭐ 172 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saksham10arora-dotcom/ecx) · [官网](https://claude.ai/plugins/id/2c8401dd-9c00-44a9-a6ad-5a3643bd47d3%40anthropic-plugin-directory?via=directory) · 个人维护
 
 **给 Claude Code、Codex 等编码代理提供共享记忆的本地库**
 
@@ -46,12 +46,12 @@ ECX 让多个编码代理（Claude Code、Codex、Cursor、OpenCode 等）读写
 ```mermaid
 xychart-beta
     title "saksham10arora-dotcom/ecx 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 152 --> 157
-    line [153, 155, 156, 156]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 152 --> 173
+    line [153, 155, 156, 172]
 ```
 
-2026-12-21 153 → 2026-12-25 156（+3）
+2026-12-21 153 → 2026-12-26 172（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # masadcv/FastGeodis
 
-⭐ 110 · C++ · BSD-3-Clause · 推送 2026-03-12 · [GitHub](https://github.com/masadcv/FastGeodis) · [官网](https://fastgeodis.readthedocs.io) · 个人维护
+⭐ 111 · C++ · BSD-3-Clause · 推送 2026-03-12 · [GitHub](https://github.com/masadcv/FastGeodis) · [官网](https://fastgeodis.readthedocs.io) · 个人维护
 
 **面向开发者的通用测地距离变换 PyTorch 库（CPU/GPU）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "masadcv/FastGeodis 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 109 --> 111
-    line [110, 110]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 109 --> 112
+    line [110, 111]
 ```
 
-2026-11-26 110 → 2026-12-25 110（+0）
+2026-11-27 110 → 2026-12-26 111（+1）
 
 
 ---

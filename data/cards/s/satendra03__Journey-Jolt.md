@@ -1,6 +1,6 @@
 # satendra03/Journey-Jolt
 
-⭐ 81 · JavaScript · MIT · 推送 2026-01-10 · [GitHub](https://github.com/satendra03/Journey-Jolt) · [官网](https://journeyjolt.vercel.app/) · 个人维护
+⭐ 80 · JavaScript · MIT · 推送 2026-01-10 · [GitHub](https://github.com/satendra03/Journey-Jolt) · [官网](https://journeyjolt.vercel.app/) · 个人维护
 
 **面向旅行者的 AI 行程规划 Web 应用（已暂停维护）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "satendra03/Journey-Jolt 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 80 --> 82
-    line [81, 81]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 79 --> 82
+    line [81, 80]
 ```
 
-2026-11-26 81 → 2026-12-25 81（+0）
+2026-11-27 81 → 2026-12-26 80（-1）
 
 
 ---

@@ -42,6 +42,18 @@
 > L27: A language model on its own answers one prompt at a time. MIRA is the **harness** around it: it plans, runs code, c
 > L31: |**Two engines**|**NAE** plans work, runs up to four sub-agents and reflects on each step. **RLM** writes Python, r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "satyendra2013/mira-app 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f46379b848b9` · [字段定义](../../DATASET.md)*

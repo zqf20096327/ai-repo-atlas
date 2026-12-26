@@ -1,6 +1,6 @@
 # ChaoTeam861/bentoml
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoTeam861/bentoml) · [官网](https://chaoteam861.github.io/bentoml/) · 组织维护
+⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoTeam861/bentoml) · [官网](https://chaoteam861.github.io/bentoml/) · 组织维护
 
 **面向后端工程师的 Python 模型服务与部署框架参考页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChaoTeam861/bentoml 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 49 --> 198
-    line [61, 186]
+    title "ChaoTeam861/bentoml 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 42 --> 276
+    line [61, 186, 257]
 ```
 
-2026-12-24 61 → 2026-12-25 186（+125）
+2026-12-24 61 → 2026-12-26 257（+196）
 
 
 ---

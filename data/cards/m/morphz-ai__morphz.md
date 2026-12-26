@@ -1,6 +1,6 @@
 # morphz-ai/morphz
 
-⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/morphz-ai/morphz) · [官网](https://morphz.dev) · 组织维护 · 中文 README
 
 **为持久化 agent 提供结构化上下文事务与沙箱执行的 Rust 运行时**
 
@@ -45,12 +45,12 @@ Morphz 是一个纯 Rust 编写的开源 agent 运行时，用事务化的结构
 ```mermaid
 xychart-beta
     title "morphz-ai/morphz 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-24", "2026-12-26"]
     y-axis "stars" 37 --> 41
     line [38, 39, 40, 40]
 ```
 
-2026-11-26 38 → 2026-12-25 40（+2）
+2026-11-27 38 → 2026-12-26 40（+2）
 
 
 ---

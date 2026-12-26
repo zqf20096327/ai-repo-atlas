@@ -1,6 +1,6 @@
 # ashvardanian/DejaLens
 
-⭐ 163 · Swift · 推送 2026-12-24 · [GitHub](https://github.com/ashvardanian/DejaLens) · [官网](https://github.com/unum-cloud/uform) · 个人维护
+⭐ 163 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/ashvardanian/DejaLens) · [官网](https://github.com/unum-cloud/uform) · 个人维护
 
 **iOS 端实时设备上多模态语义搜索演示应用**
 
@@ -40,6 +40,18 @@
 > L5: This Swift demo app shows you how to build real-time native AI-powered apps for Apple devices using Unum's Swift lib
 > L6: Under the hood, it uses UForm to understand and "embed" multimodal data, like multilingual texts and images, process
 > L7: Once the vector embeddings are computed, it uses USearch to provide a real-time search over the semantic space.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashvardanian/DejaLens 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 162 --> 164
+    line [163, 163]
+```
+
+2026-12-25 163 → 2026-12-26 163（+0）
 
 
 ---

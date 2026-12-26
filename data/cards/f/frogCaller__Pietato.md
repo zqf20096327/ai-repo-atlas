@@ -1,6 +1,6 @@
 # frogCaller/Pietato
 
-⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/frogCaller/Pietato) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/frogCaller/Pietato) · 个人维护
 
 **把树莓派变成集成 AI 机器人的媒体中心系统**
 
@@ -46,12 +46,12 @@ Pietato 将树莓派和游戏手柄组成一体化的媒体中心，提供电视
 ```mermaid
 xychart-beta
     title "frogCaller/Pietato 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-20", "2026-12-26"]
     y-axis "stars" 3 --> 12
     line [4, 9, 10, 11, 11]
 ```
 
-2026-11-26 4 → 2026-12-25 11（+7）
+2026-11-27 4 → 2026-12-26 11（+7）
 
 
 ---

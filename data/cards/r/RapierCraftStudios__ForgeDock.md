@@ -45,13 +45,13 @@ ForgeDock 是一个编排层：每条 GitHub issue 进入一个 lane，由 build
 
 ```mermaid
 xychart-beta
-    title "RapierCraftStudios/ForgeDock 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 115 --> 119
-    line [118, 117, 116, 117, 117]
+    title "RapierCraftStudios/ForgeDock 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 115 --> 118
+    line [117, 116, 117, 117]
 ```
 
-2026-11-26 118 → 2026-12-25 117（-1）
+2026-11-27 117 → 2026-12-26 117（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chenshaorong0118/apple-hid-agent
 
-⭐ 81 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
+⭐ 84 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
 
 **让 AI 通过 BLE HID 与 AirPlay 操控真实 iPhone/iPad**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenshaorong0118/apple-hid-agent 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 14 --> 87
-    line [20, 62, 64, 65, 68, 69, 73, 81]
+    title "chenshaorong0118/apple-hid-agent 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 90
+    line [20, 62, 64, 65, 68, 69, 73, 81, 84]
 ```
 
-2026-12-18 20 → 2026-12-25 81（+61）
+2026-12-18 20 → 2026-12-26 84（+64）
 
 
 ---

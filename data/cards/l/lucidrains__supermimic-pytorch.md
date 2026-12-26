@@ -1,6 +1,6 @@
 # lucidrains/supermimic-pytorch
 
-⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
 
 **Berkeley SuperMimic 论文的 PyTorch 非官方实现：人形全身控制**
 
@@ -44,13 +44,13 @@ SuperMimic（基于单一可微世界模型的人形全身控制）的非官方 
 
 ```mermaid
 xychart-beta
-    title "lucidrains/supermimic-pytorch 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 14 --> 23
-    line [15, 16, 17, 18, 20, 21, 22, 22]
+    title "lucidrains/supermimic-pytorch 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 15 --> 23
+    line [16, 17, 18, 20, 21, 22, 22]
 ```
 
-2026-11-26 15 → 2026-12-25 22（+7）
+2026-11-27 16 → 2026-12-26 22（+6）
 
 
 ---

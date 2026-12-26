@@ -1,6 +1,6 @@
 # alokemajumder/pfsense-mcp-server
 
-⭐ 132 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alokemajumder/pfsense-mcp-server) · [官网](https://pfsensemcp.alokemajumder.com) · 个人维护
+⭐ 134 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alokemajumder/pfsense-mcp-server) · [官网](https://pfsensemcp.alokemajumder.com) · 个人维护
 
 **用自然语言经 MCP 管理 pfSense 防火墙的服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alokemajumder/pfsense-mcp-server 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 129 --> 133
-    line [130, 131, 130, 131, 132]
+    title "alokemajumder/pfsense-mcp-server 星数(近 6 点)"
+    x-axis ["2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 129 --> 135
+    line [130, 131, 130, 131, 132, 134]
 ```
 
-2026-12-20 130 → 2026-12-25 132（+2）
+2026-12-20 130 → 2026-12-26 134（+4）
 
 
 ---

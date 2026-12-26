@@ -1,6 +1,6 @@
 # liao96312/teleagent-proxy
 
-⭐ 10 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liao96312/teleagent-proxy) · 个人维护 · 中文 README
+⭐ 11 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/liao96312/teleagent-proxy) · 个人维护 · 中文 README
 
 **把 TeleAgent 桌面 App 模型转成本地 OpenAI 兼容接口的反代**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liao96312/teleagent-proxy 星数(近 3 点)"
-    x-axis ["2026-10-28", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 11
-    line [3, 10, 10]
+    x-axis ["2026-10-28", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 12
+    line [3, 10, 11]
 ```
 
-2026-10-28 3 → 2026-12-25 10（+7）
+2026-10-28 3 → 2026-12-26 11（+8）
 
 
 ---

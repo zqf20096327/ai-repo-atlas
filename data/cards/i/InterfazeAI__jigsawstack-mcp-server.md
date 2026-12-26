@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "InterfazeAI/jigsawstack-mcp-server 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-12-18 23 → 2026-12-25 23（+0）
+2026-12-18 23 → 2026-12-26 23（+0）
 
 
 ---

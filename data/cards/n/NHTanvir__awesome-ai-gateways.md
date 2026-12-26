@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-gateways
 
-⭐ 3 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-gateways) · 组织维护
+⭐ 4 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-gateways) · 组织维护
 
 **AI 网关/LLM 路由/代理的开源清单，含周检与 CI 校验**
 
@@ -39,6 +39,18 @@
 
 > L3: > A curated list of AI gateways, LLM routers and API relays, checked weekly. Every entry has a named operator or an 
 > L5: Gateways, routers and relays that put many model providers behind one API. Each entry says what it does, when to pic
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NHTanvir/awesome-ai-gateways 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

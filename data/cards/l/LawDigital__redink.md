@@ -1,6 +1,6 @@
 # LawDigital/redink
 
-⭐ 106 · Visual Basic .NET · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LawDigital/redink) · [官网](https://vischer.com/redink) · 组织维护
+⭐ 106 · Visual Basic .NET · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/LawDigital/redink) · [官网](https://vischer.com/redink) · 组织维护
 
 **Windows Office 加载项：在 Word/Excel/Outlook 内接入自选 LLM API**
 
@@ -46,13 +46,13 @@ Red Ink 是运行于 Windows 版 Microsoft Office 的加载项（Word/Excel/Outl
 
 ```mermaid
 xychart-beta
-    title "LawDigital/redink 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 103 --> 107
-    line [104, 105, 106, 106]
+    title "LawDigital/redink 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 104 --> 107
+    line [105, 106, 106]
 ```
 
-2026-11-26 104 → 2026-12-25 106（+2）
+2026-11-27 105 → 2026-12-26 106（+1）
 
 
 ---

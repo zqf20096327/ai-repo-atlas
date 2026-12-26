@@ -1,6 +1,6 @@
 # KazmaAI/kazma
 
-⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/KazmaAI/kazma) · [官网](https://kazma.ai/) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KazmaAI/kazma) · [官网](https://kazma.ai/) · 组织维护
 
 **自托管个人 AI 助手：可记忆、行动前先请求批准**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "KazmaAI/kazma 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-14 11 → 2026-12-25 11（+0）
+2026-12-14 11 → 2026-12-26 11（+0）
 
 
 ---

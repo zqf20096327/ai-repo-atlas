@@ -1,6 +1,6 @@
 # DEEPX-AI/dx-tutorials
 
-⭐ 32 · Jupyter Notebook · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/DEEPX-AI/dx-tutorials) · [官网](https://developer.deepx.ai/) · 组织维护
+⭐ 33 · Jupyter Notebook · NOASSERTION · 推送 2026-11-09 · [GitHub](https://github.com/DEEPX-AI/dx-tutorials) · [官网](https://developer.deepx.ai/) · 组织维护
 
 **DEEPX NPU 上的 SDK 上手教程集：装 SDK、编译 ONNX、跑推理与边缘 AI 应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DEEPX-AI/dx-tutorials 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 31 --> 33
-    line [32, 32]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 31 --> 34
+    line [32, 33]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 33（+1）
 
 
 ---

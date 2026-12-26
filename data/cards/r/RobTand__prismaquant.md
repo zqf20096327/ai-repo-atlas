@@ -1,6 +1,6 @@
 # RobTand/prismaquant
 
-⭐ 108 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
+⭐ 108 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/RobTand/prismaquant) · 个人维护
 
 **混合精度 LLM 量化工具链：为模型分配 FP4/FP8/BF16**
 
@@ -46,12 +46,12 @@ PrismaQuant 提供 LLM 混合精度量化流程，用 PACT v2 速率-失真分�
 ```mermaid
 xychart-beta
     title "RobTand/prismaquant 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-17", "2026-12-22", "2026-12-26"]
     y-axis "stars" 104 --> 109
     line [105, 106, 107, 108, 108]
 ```
 
-2026-12-10 105 → 2026-12-25 108（+3）
+2026-12-10 105 → 2026-12-26 108（+3）
 
 
 ---

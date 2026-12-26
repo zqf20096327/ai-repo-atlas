@@ -1,6 +1,6 @@
 # polza-ai/dsh-plugin-polza
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/polza-ai/dsh-plugin-polza) · [官网](https://polza.ai) · 组织维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/polza-ai/dsh-plugin-polza) · [官网](https://polza.ai) · 组织维护
 
 **DeepSeek Harness 插件：接入 Polza 290+ 模型、卢布计费**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "polza-ai/dsh-plugin-polza 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-25 3（+0）
+2026-12-16 3 → 2026-12-26 3（+0）
 
 
 ---

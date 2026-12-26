@@ -1,6 +1,6 @@
 # ZimoLiao/scholaraio
 
-⭐ 592 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ZimoLiao/scholaraio) · [官网](https://zimoliao.github.io/scholaraio/) · 个人维护 · 中文 README
+⭐ 593 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/ZimoLiao/scholaraio) · [官网](https://zimoliao.github.io/scholaraio/) · 个人维护 · 中文 README
 
 **为 AI 编程 agent 提供学术研究全流程的文献管理基座**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZimoLiao/scholaraio 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 588 --> 593
-    line [589, 590, 591, 592, 592]
+    title "ZimoLiao/scholaraio 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 589 --> 594
+    line [590, 591, 592, 593]
 ```
 
-2026-11-26 589 → 2026-12-25 592（+3）
+2026-11-27 590 → 2026-12-26 593（+3）
 
 
 ---

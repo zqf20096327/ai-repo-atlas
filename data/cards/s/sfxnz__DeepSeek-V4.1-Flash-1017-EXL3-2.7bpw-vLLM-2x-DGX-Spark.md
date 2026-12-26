@@ -41,6 +41,18 @@
 > L24: 1. Builds `dsv41-flash-exl3-sm121:e22-perf7` on the head node (or layers `Dockerfile.e22` if `e21-perf6` is already
 > L27: 4. Launches TP=2 vLLM (on `127.0.0.1:8001`) + the DeepSeek API gateway (on `0.0.0.0:8000`), audits every patch, and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfxnz/DeepSeek-V4.1-Flash-1017-EXL3-2.7bpw-vLLM-2x-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-25 18 → 2026-12-26 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `fd1c8b1b13e4` · [字段定义](../../DATASET.md)*

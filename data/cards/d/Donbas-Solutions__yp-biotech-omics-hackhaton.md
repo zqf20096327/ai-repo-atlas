@@ -46,12 +46,12 @@ KSE Winter Omics Hackathon 2026 YP Biotech 赛道的参赛项目，对 300–1,0
 ```mermaid
 xychart-beta
     title "Donbas-Solutions/yp-biotech-omics-hackhaton 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

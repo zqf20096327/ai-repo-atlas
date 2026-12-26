@@ -1,6 +1,6 @@
 # FairyFali/SLMs-Survey
 
-⭐ 262 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FairyFali/SLMs-Survey) · 组织维护
+⭐ 263 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FairyFali/SLMs-Survey) · 组织维护
 
 **宾州州立团队的小语言模型综述论文配套文献清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FairyFali/SLMs-Survey 星数(近 4 点)"
-    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-12-25"]
-    y-axis "stars" 260 --> 263
-    line [261, 262, 261, 262]
+    title "FairyFali/SLMs-Survey 星数(近 5 点)"
+    x-axis ["2026-10-18", "2026-10-27", "2026-11-06", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 260 --> 264
+    line [261, 262, 261, 262, 263]
 ```
 
-2026-10-18 261 → 2026-12-25 262（+1）
+2026-10-18 261 → 2026-12-26 263（+2）
 
 
 ---

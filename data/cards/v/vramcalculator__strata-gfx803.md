@@ -1,6 +1,6 @@
 # vramcalculator/strata-gfx803
 
-⭐ 24 · Shell · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
+⭐ 26 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
 
 **让 Strata MoE 推理引擎与官方 Web UI 跑在 AMD RX 580 等 Polaris 老显卡上**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vramcalculator/strata-gfx803 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 26
-    line [3, 9, 10, 14, 15, 19, 21, 24]
+    title "vramcalculator/strata-gfx803 星数(近 9 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 28
+    line [3, 9, 10, 14, 15, 19, 21, 24, 26]
 ```
 
-2026-12-14 3 → 2026-12-25 24（+21）
+2026-12-14 3 → 2026-12-26 26（+23）
 
 
 ---

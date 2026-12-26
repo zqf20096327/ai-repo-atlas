@@ -1,6 +1,6 @@
 # Leonardo1387/tlamati
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/Leonardo1387/tlamati) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Leonardo1387/tlamati) · 个人维护 · 中文 README
 
 **面向终端的本地优先 agent 运行框架：以更低 token 成本跑代理任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Leonardo1387/tlamati 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-19 3 → 2026-12-25 4（+1）
+2026-12-19 3 → 2026-12-26 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # neo4j-labs/text2cypher
 
-⭐ 246 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-09 · [GitHub](https://github.com/neo4j-labs/text2cypher) · [官网](https://huggingface.co/tomasonjo) · 组织维护
+⭐ 245 · Jupyter Notebook · CC0-1.0 · 推送 2026-10-09 · [GitHub](https://github.com/neo4j-labs/text2cypher) · [官网](https://huggingface.co/tomasonjo) · 组织维护
 
 **自然语言转 Cypher 的数据集、评测与微调资源集合**
 
@@ -44,12 +44,12 @@ Neo4j Labs 的实验性仓库，汇集自然语言到 Cypher 查询翻译的相�
 ```mermaid
 xychart-beta
     title "neo4j-labs/text2cypher 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-26"]
     y-axis "stars" 244 --> 247
-    line [246, 245, 246, 246]
+    line [246, 245, 246, 245]
 ```
 
-2026-11-26 246 → 2026-12-25 246（+0）
+2026-11-27 246 → 2026-12-26 245（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wpgaurav/generateblocks-skills
 
-⭐ 144 · PHP · 推送 2026-11-28 · [GitHub](https://github.com/wpgaurav/generateblocks-skills) · [官网](https://gauravtiwari.org/tools/html-to-generateblocks-converter/) · 个人维护
+⭐ 146 · PHP · 推送 2026-11-28 · [GitHub](https://github.com/wpgaurav/generateblocks-skills) · [官网](https://gauravtiwari.org/tools/html-to-generateblocks-converter/) · 个人维护
 
 **为 AI 编码助手提供 GenerateBlocks 区块编写的技能文档与转换工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wpgaurav/generateblocks-skills 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 143 --> 146
-    line [144, 145, 144, 144]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 143 --> 147
+    line [144, 145, 144, 146]
 ```
 
-2026-11-26 144 → 2026-12-25 144（+0）
+2026-11-27 144 → 2026-12-26 146（+2）
 
 
 ---

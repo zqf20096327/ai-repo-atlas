@@ -1,6 +1,6 @@
 # Jane-xiaoer/skill-vision-control
 
-⭐ 67 · TypeScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Jane-xiaoer/skill-vision-control) · 个人维护 · 中文 README
+⭐ 66 · TypeScript · MIT · 推送 2026-04-21 · [GitHub](https://github.com/Jane-xiaoer/skill-vision-control) · 个人维护 · 中文 README
 
 **MCP Skill 版本管理器：检测更新、安全扫描与智能合并**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Jane-xiaoer/skill-vision-control 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 66 --> 68
-    line [67, 67]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 65 --> 68
+    line [67, 66]
 ```
 
-2026-11-26 67 → 2026-12-25 67（+0）
+2026-11-27 67 → 2026-12-26 66（-1）
 
 
 ---

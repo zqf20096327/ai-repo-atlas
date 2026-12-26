@@ -1,6 +1,6 @@
 # abysschaos/kaggle-moss-lora-pipeline
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/abysschaos/kaggle-moss-lora-pipeline) · [官网](https://github.com/abysschaos/kaggle-moss-lora-pipeline/releases/latest) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **消费级显卡与 Kaggle 双轨训练 MOSS-Image LoRA 的管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

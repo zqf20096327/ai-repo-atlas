@@ -1,6 +1,6 @@
 # lierda-iot/CAT1.bis_OpenCPU
 
-⭐ 10 · C · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/lierda-iot/CAT1.bis_OpenCPU) · [官网](https://opendocs.lierda.com) · 组织维护 · 中文 README
+⭐ 10 · C · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/lierda-iot/CAT1.bis_OpenCPU) · [官网](https://opendocs.lierda.com) · 组织维护 · 中文 README
 
 **Cat.1 模组 OpenCPU SDK：开发者直接在模组上开发应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lierda-iot/CAT1.bis_OpenCPU 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-25"]
+    x-axis ["2026-12-09", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-09 10 → 2026-12-25 10（+0）
+2026-12-09 10 → 2026-12-26 10（+0）
 
 
 ---

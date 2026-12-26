@@ -1,6 +1,6 @@
 # san-digital/tokspur
 
-⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
+⭐ 30 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/san-digital/tokspur) · [官网](https://tokspur.com) · 组织维护
 
 **在 Apple silicon Mac 本地运行 Qwen 的推理服务器与工具**
 
@@ -46,12 +46,12 @@ tokspur 是 macOS 上本地运行 Qwen4 与 Flash-Next 模型的服务器程序�
 ```mermaid
 xychart-beta
     title "san-digital/tokspur 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-26 29 → 2026-12-25 30（+1）
+2026-11-27 29 → 2026-12-26 30（+1）
 
 
 ---

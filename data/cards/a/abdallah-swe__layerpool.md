@@ -1,6 +1,6 @@
 # abdallah-swe/layerpool
 
-⭐ 24 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abdallah-swe/layerpool) · [官网](https://pypi.org/project/layerpool/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abdallah-swe/layerpool) · [官网](https://pypi.org/project/layerpool/) · 个人维护
 
 **把多台设备的内存池化，按层切分来训练大模型**
 
@@ -45,13 +45,13 @@ layerpool 将单个模型按层切分到多台机器上联合训练：本机保�
 
 ```mermaid
 xychart-beta
-    title "abdallah-swe/layerpool 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 13 --> 25
-    line [14, 15, 17, 19, 21, 22, 23, 24, 24]
+    title "abdallah-swe/layerpool 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 14 --> 26
+    line [15, 17, 19, 21, 22, 23, 24, 25]
 ```
 
-2026-11-26 14 → 2026-12-25 24（+10）
+2026-11-27 15 → 2026-12-26 25（+10）
 
 
 ---

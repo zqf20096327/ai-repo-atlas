@@ -1,6 +1,6 @@
 # YusufStar/awesome-ai
 
-⭐ 9 · TypeScript · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/YusufStar/awesome-ai) · [官网](https://awesome-ai.yusufstar.com) · 个人维护
+⭐ 9 · TypeScript · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/YusufStar/awesome-ai) · [官网](https://awesome-ai.yusufstar.com) · 个人维护
 
 **每周更新两次的 AI 工具/MCP/技能/开源模型人工核验目录，本身也是 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "YusufStar/awesome-ai 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-26"]
     y-axis "stars" 5 --> 10
     line [6, 7, 8, 9, 9]
 ```
 
-2026-12-14 6 → 2026-12-25 9（+3）
+2026-12-14 6 → 2026-12-26 9（+3）
 
 
 ---

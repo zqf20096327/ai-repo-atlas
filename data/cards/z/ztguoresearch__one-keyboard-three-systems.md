@@ -1,6 +1,6 @@
 # ztguoresearch/one-keyboard-three-systems
 
-⭐ 3 · HTML · MIT · 推送 2026-11-09 · [GitHub](https://github.com/ztguoresearch/one-keyboard-three-systems) · [官网](https://ztguoresearch.github.io/one-keyboard-three-systems/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **用 Deskflow 在三系统间共享键鼠的实战教程与排障笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

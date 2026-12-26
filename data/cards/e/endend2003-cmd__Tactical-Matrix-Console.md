@@ -1,6 +1,6 @@
 # endend2003-cmd/Tactical-Matrix-Console
 
-⭐ 119 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/endend2003-cmd/Tactical-Matrix-Console) · 组织维护
+⭐ 119 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/endend2003-cmd/Tactical-Matrix-Console) · 组织维护
 
 **战术仿真与 AI 指挥控制台，供多方推演与智能体训练**
 
@@ -45,12 +45,12 @@ Sovereign Core 是分布式决策仿真的指挥控制平台：提供后端仿�
 ```mermaid
 xychart-beta
     title "endend2003-cmd/Tactical-Matrix-Console 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 117 --> 120
     line [118, 119, 119]
 ```
 
-2026-11-26 118 → 2026-12-25 119（+1）
+2026-11-27 118 → 2026-12-26 119（+1）
 
 
 ---

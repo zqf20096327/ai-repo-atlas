@@ -1,6 +1,6 @@
 # littleshell112/MemDock
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
 **给 Claude Code/Cursor/Codex 提供本地 Markdown 记忆的 MCP 服务器**
 
@@ -40,6 +40,18 @@
 > L50: - **Exactly 3 MCP tools** (`mem_index`, `mem_read`, `mem_write`) with standard MCP `ToolAnnotations` and handshake 
 > L51: - **Single runtime dependency**: `mcp>=2.4.0,<3` (everything else is pure Python standard library).
 > L90: ### Claude Code & Cursor
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "littleshell112/MemDock 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 8
+    line [5, 7]
+```
+
+2026-12-25 5 → 2026-12-26 7（+2）
 
 
 ---

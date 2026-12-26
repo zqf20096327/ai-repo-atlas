@@ -40,6 +40,18 @@
 > L15: You draw a digit in one window. The other window plays the network's inference on it, one layer after another: filt
 > L66: - **Inference from scratch.** Matrix multiplication, convolution, ReLU and softmax are written in Processing (`Tens
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/Conv-Visualizer 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 492 --> 494
+    line [493, 493]
+```
+
+2026-12-25 493 → 2026-12-26 493（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `315961562bf0` · [字段定义](../../DATASET.md)*

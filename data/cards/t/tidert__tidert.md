@@ -1,6 +1,6 @@
 # tidert/tidert
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tidert/tidert) · [官网](https://tidert.com) · 组织维护
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tidert/tidert) · [官网](https://tidert.com) · 组织维护
 
 **团队自托管的多 agent 运行时：含模型网关与仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tidert/tidert 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 11
-    line [4, 3, 7, 8, 10, 10]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 12
+    line [4, 3, 7, 8, 10, 11]
 ```
 
-2026-12-16 4 → 2026-12-25 10（+6）
+2026-12-16 4 → 2026-12-26 11（+7）
 
 
 ---

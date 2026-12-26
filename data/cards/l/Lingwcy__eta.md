@@ -1,6 +1,6 @@
 # Lingwcy/eta
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Lingwcy/eta) · [官网](https://eta-olive-six.vercel.app/) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Lingwcy/eta) · [官网](https://eta-olive-six.vercel.app/) · 个人维护 · 中文 README
 
 **桌面与自托管云端的开源个人 agent，支持持久会话与定时任务**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Lingwcy/eta 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-26 26 → 2026-12-25 26（+0）
+2026-11-27 26 → 2026-12-26 26（+0）
 
 
 ---

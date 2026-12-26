@@ -41,6 +41,18 @@
 > L5: Answers your phone, website chat, SMS and WhatsApp.
 > L69: AIVA works with Claude and with any API that speaks the OpenAI chat format and supports tool calling.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "7XLabs/Aiva 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-25 18 → 2026-12-26 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d4ba31b7eebf` · [字段定义](../../DATASET.md)*

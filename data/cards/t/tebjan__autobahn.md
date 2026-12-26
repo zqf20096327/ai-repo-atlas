@@ -1,6 +1,6 @@
 # tebjan/autobahn
 
-⭐ 22 · Python · 推送 2026-12-24 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://tebjan.github.io/autobahn) · 组织维护
+⭐ 22 · Python · 推送 2026-12-25 · [GitHub](https://github.com/tebjan/autobahn) · [官网](https://tebjan.github.io/autobahn) · 组织维护
 
 **本地 AI 工作站与个人助手：扫描硬件并下载适配模型**
 
@@ -43,13 +43,13 @@ Autobahn 将本机配置为本地 AI 工作站：安装后扫描机器硬件，�
 
 ```mermaid
 xychart-beta
-    title "tebjan/autobahn 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "tebjan/autobahn 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 20 --> 23
-    line [21, 22]
+    line [21, 22, 22]
 ```
 
-2026-12-24 21 → 2026-12-25 22（+1）
+2026-12-24 21 → 2026-12-26 22（+1）
 
 
 ---

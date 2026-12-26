@@ -41,6 +41,18 @@
 > L29: - Ball-by-ball analysis of **260,920 IPL deliveries** across 13 seasons (2008–2020)
 > L244: ## Tech Stack
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ImmortalShubham/IPL-Intelligence-Engine 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-25 18 → 2026-12-26 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a45ea3e576d5` · [字段定义](../../DATASET.md)*

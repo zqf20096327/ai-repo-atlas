@@ -1,6 +1,6 @@
 # jtmckay/existential
 
-⭐ 10 · Shell · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jtmckay/existential) · [官网](https://existential.company) · 个人维护
+⭐ 10 · Shell · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jtmckay/existential) · [官网](https://existential.company) · 个人维护
 
 **自托管便携工作区：笔记与自动化持久运行，附离线 AI 助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jtmckay/existential 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-25 10（+0）
+2026-12-16 10 → 2026-12-26 10（+0）
 
 
 ---

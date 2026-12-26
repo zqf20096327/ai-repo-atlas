@@ -1,6 +1,6 @@
 # whutlichao/orchestra-auto
 
-⭐ 16 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whutlichao/orchestra-auto) · 个人维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/whutlichao/orchestra-auto) · 个人维护 · 中文 README
 
 **把 Matt Pocock 工程技能链编排到 Orca 上的 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "whutlichao/orchestra-auto 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 12 --> 17
     line [13, 14, 15, 16, 16]
 ```
 
-2026-11-26 13 → 2026-12-25 16（+3）
+2026-11-27 13 → 2026-12-26 16（+3）
 
 
 ---

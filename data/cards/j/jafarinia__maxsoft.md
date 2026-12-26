@@ -44,12 +44,12 @@ NeurIPS 2025 论文 Navigating the MIL Trade-Off: Flexible Pooling for Whole Sli
 ```mermaid
 xychart-beta
     title "jafarinia/maxsoft 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

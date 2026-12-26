@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "oyedelemartins480-lab/spam-classifier 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-18 4 → 2026-12-25 4（+0）
+2026-12-18 4 → 2026-12-26 4（+0）
 
 
 ---

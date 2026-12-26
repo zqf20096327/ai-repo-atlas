@@ -1,6 +1,6 @@
 # nirholas/xspace-AI
 
-⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nirholas/xspace-AI) · [官网](https://nirholas.github.io/xspace-AI/) · 个人维护
 
 **让 AI agent 加入 X Spaces 收听并发言的 SDK 与 CLI**
 
@@ -47,12 +47,12 @@ TypeScript 编写的 SDK（npm 包 xspace-agent）与 CLI，用于构建可加�
 ```mermaid
 xychart-beta
     title "nirholas/xspace-AI 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

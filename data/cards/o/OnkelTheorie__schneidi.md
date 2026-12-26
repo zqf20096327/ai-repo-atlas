@@ -1,6 +1,6 @@
 # OnkelTheorie/schneidi
 
-⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/OnkelTheorie/schneidi) · [官网](https://github.com/OnkelTheorie/schneidi/releases/latest) · 个人维护
+⭐ 12 · C++ · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/OnkelTheorie/schneidi) · [官网](https://github.com/OnkelTheorie/schneidi/releases/latest) · 个人维护
 
 **可与 AI 助手对话协作剪辑的开源 Linux 视频编辑器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OnkelTheorie/schneidi 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-26"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 10 → 2026-12-26 12（+2）
 
 
 ---

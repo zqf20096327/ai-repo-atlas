@@ -1,6 +1,6 @@
 # ElodineOfficial/GobboNet
 
-⭐ 198 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
+⭐ 199 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ElodineOfficial/GobboNet) · [官网](https://goblincorps.com/gobbonet) · 个人维护
 
 **本地私有 AI 聊天前端：一键安装，全程离线运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ElodineOfficial/GobboNet 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 190 --> 199
-    line [191, 193, 194, 196, 197, 198]
+    title "ElodineOfficial/GobboNet 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 190 --> 200
+    line [191, 193, 194, 196, 197, 198, 199]
 ```
 
-2026-11-26 191 → 2026-12-25 198（+7）
+2026-11-27 191 → 2026-12-26 199（+8）
 
 
 ---

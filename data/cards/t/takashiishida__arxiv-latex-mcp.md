@@ -1,6 +1,6 @@
 # takashiishida/arxiv-latex-mcp
 
-⭐ 152 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/takashiishida/arxiv-latex-mcp) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/takashiishida/arxiv-latex-mcp) · 个人维护
 
 **让 MCP 客户端读取 arXiv 论文 LaTeX 源码的 MCP server**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "takashiishida/arxiv-latex-mcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 151 --> 153
-    line [152, 152]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 151 --> 154
+    line [152, 153]
 ```
 
-2026-11-26 152 → 2026-12-25 152（+0）
+2026-11-27 152 → 2026-12-26 153（+1）
 
 
 ---

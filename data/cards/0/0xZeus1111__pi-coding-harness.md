@@ -1,6 +1,6 @@
 # 0xZeus1111/pi-coding-harness
 
-⭐ 6 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/0xZeus1111/pi-coding-harness) · [官网](https://www.npmjs.com/package/pi-coding-harness) · 个人维护 · 中文 README
+⭐ 6 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/0xZeus1111/pi-coding-harness) · [官网](https://www.npmjs.com/package/pi-coding-harness) · 个人维护 · 中文 README
 
 **给 pi 等 coding agent 的质量闸门模板**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "0xZeus1111/pi-coding-harness 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-26"]
     y-axis "stars" 3 --> 7
     line [4, 6, 6]
 ```
 
-2026-12-18 4 → 2026-12-25 6（+2）
+2026-12-18 4 → 2026-12-26 6（+2）
 
 
 ---

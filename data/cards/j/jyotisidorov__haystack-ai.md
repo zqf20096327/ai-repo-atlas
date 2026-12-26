@@ -1,6 +1,6 @@
 # jyotisidorov/haystack-ai
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jyotisidorov/haystack-ai) · [官网](https://jyotisidorov.github.io/haystack-ai/) · 个人维护
+⭐ 260 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jyotisidorov/haystack-ai) · [官网](https://jyotisidorov.github.io/haystack-ai/) · 个人维护
 
 **本地文档与邮件桌面搜索工具，支持自然语言查询**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jyotisidorov/haystack-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 200
-    line [45, 186]
+    title "jyotisidorov/haystack-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 281
+    line [45, 186, 260]
 ```
 
-2026-12-24 45 → 2026-12-25 186（+141）
+2026-12-24 45 → 2026-12-26 260（+215）
 
 
 ---

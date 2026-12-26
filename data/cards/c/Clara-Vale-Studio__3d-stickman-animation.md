@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/3d-stickman-animation
 
-⭐ 8 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
 
 **供 Agent 使用的 3D 火柴人短片生成技能包**
 
@@ -40,6 +40,18 @@ Clara Vale Studio 发布的开源 Agent Skill：将短故事转换为竖版动�
 > L3: An open-source Agent Skill by Clara Vale Studio. Turn a short story into a vertical film with hand-coded character a
 > L11: Use Codex, Claude Code or Google Antigravity to turn a prompt or script into an editable short. Choose the output y
 > L23: The assistant can write the story and shot list in chat. With Python it can also create an editable project and an 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Clara-Vale-Studio/3d-stickman-animation 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 11
+    line [8, 10]
+```
+
+2026-12-25 8 → 2026-12-26 10（+2）
 
 
 ---

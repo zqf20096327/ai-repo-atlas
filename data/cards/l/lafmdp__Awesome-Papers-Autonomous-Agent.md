@@ -1,6 +1,6 @@
 # lafmdp/Awesome-Papers-Autonomous-Agent
 
-⭐ 757 · 推送 2026-04-23 · [GitHub](https://github.com/lafmdp/Awesome-Papers-Autonomous-Agent) · 个人维护
+⭐ 758 · 推送 2026-04-23 · [GitHub](https://github.com/lafmdp/Awesome-Papers-Autonomous-Agent) · 个人维护
 
 **自主智能体（RL/LLM 两类）研究论文策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lafmdp/Awesome-Papers-Autonomous-Agent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 756 --> 759
-    line [758, 757, 757]
+    line [758, 757, 758]
 ```
 
-2026-11-26 758 → 2026-12-25 757（-1）
+2026-11-27 758 → 2026-12-26 758（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # HeWhenJay/better-quiet-computer-use
 
-⭐ 4 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/HeWhenJay/better-quiet-computer-use) · 个人维护 · 中文 README
+⭐ 4 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HeWhenJay/better-quiet-computer-use) · 个人维护 · 中文 README
 
 **面向 MCP AI agent 的无打扰静默桌面与浏览器自动化工具套件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HeWhenJay/better-quiet-computer-use 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-25 4（+1）
+2026-12-14 3 → 2026-12-26 4（+1）
 
 
 ---

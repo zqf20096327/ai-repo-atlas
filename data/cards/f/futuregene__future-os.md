@@ -1,6 +1,6 @@
 # futuregene/future-os
 
-⭐ 124 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 组织维护 · 中文 README
+⭐ 124 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/futuregene/future-os) · [官网](https://future-os.cn) · 组织维护 · 中文 README
 
 **跨终端/桌面/手机/IM 的统一个人 AI agent（Rust）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "futuregene/future-os 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 118 --> 125
     line [119, 120, 121, 122, 123, 124, 124]
 ```
 
-2026-11-26 119 → 2026-12-25 124（+5）
+2026-11-27 119 → 2026-12-26 124（+5）
 
 
 ---

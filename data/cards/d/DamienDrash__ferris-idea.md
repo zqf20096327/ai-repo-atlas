@@ -1,6 +1,6 @@
 # DamienDrash/ferris-idea
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DamienDrash/ferris-idea) · [官网](https://damiendrash.github.io/ferris-idea/) · 个人维护
 
 **Rust 原生开源 IDE：500+ 操作以 MCP 工具供 AI agent 调用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DamienDrash/ferris-idea 星数(近 12 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 28
-    line [3, 5, 6, 7, 8, 9, 12, 14, 16, 17, 24, 26]
+    title "DamienDrash/ferris-idea 星数(近 13 点)"
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 47
+    line [3, 5, 6, 7, 8, 9, 12, 14, 16, 17, 24, 26, 43]
 ```
 
-2026-12-04 3 → 2026-12-25 26（+23）
+2026-12-04 3 → 2026-12-26 43（+40）
 
 
 ---

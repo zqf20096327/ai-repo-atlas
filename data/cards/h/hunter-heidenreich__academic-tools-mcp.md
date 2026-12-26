@@ -1,6 +1,6 @@
 # hunter-heidenreich/academic-tools-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hunter-heidenreich/academic-tools-mcp) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hunter-heidenreich/academic-tools-mcp) · 个人维护
 
 **为 LLM agent 提供学术文献查询/阅读/交叉引用的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hunter-heidenreich/academic-tools-mcp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-25 10（+0）
+2026-12-21 10 → 2026-12-26 10（+0）
 
 
 ---

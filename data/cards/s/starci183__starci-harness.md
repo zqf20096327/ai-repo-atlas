@@ -1,6 +1,6 @@
 # starci183/starci-harness
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护
 
 **为 AI 编码 agent 提供隔离 worktree 编辑与质量门禁的 CLI 脚手架**
 
@@ -46,12 +46,12 @@ StarCi harness 是一个 npm 分发的 TypeScript CLI，用于在隔离的 Git w
 ```mermaid
 xychart-beta
     title "starci183/starci-harness 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 16 --> 20
     line [17, 19, 19]
 ```
 
-2026-11-26 17 → 2026-12-25 19（+2）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

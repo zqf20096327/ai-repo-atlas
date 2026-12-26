@@ -1,6 +1,6 @@
 # SoupCola/Agent_Project
 
-⭐ 33 · Python · 推送 2025-12-29 · [GitHub](https://github.com/SoupCola/Agent_Project) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **集成 RAG、网络搜索与任务规划的中文 Agent 项目**
 

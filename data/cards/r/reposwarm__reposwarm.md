@@ -1,6 +1,6 @@
 # reposwarm/reposwarm
 
-⭐ 325 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/reposwarm/reposwarm) · 组织维护
+⭐ 325 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/reposwarm/reposwarm) · 组织维护
 
 **为 AI 编码代理生成多仓库架构文档的 CLI 平台**
 
@@ -46,12 +46,12 @@ RepoSwarm 对多个代码仓库进行分析，生成标准化的 .arch.md 架构
 ```mermaid
 xychart-beta
     title "reposwarm/reposwarm 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-09", "2026-12-12", "2026-12-17", "2026-12-26"]
     y-axis "stars" 320 --> 326
     line [322, 321, 322, 323, 324, 325, 325]
 ```
 
-2026-11-26 322 → 2026-12-25 325（+3）
+2026-11-27 322 → 2026-12-26 325（+3）
 
 
 ---

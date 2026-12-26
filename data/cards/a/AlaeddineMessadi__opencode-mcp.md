@@ -1,6 +1,6 @@
 # AlaeddineMessadi/opencode-mcp
 
-⭐ 179 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AlaeddineMessadi/opencode-mcp) · [官网](https://www.npmjs.com/package/opencode-mcp) · 个人维护
+⭐ 183 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/AlaeddineMessadi/opencode-mcp) · [官网](https://www.npmjs.com/package/opencode-mcp) · 个人维护
 
 **让 MCP 客户端通过 70 个工具调用 OpenCode 执行编码任务**
 
@@ -46,12 +46,12 @@ opencode-mcp 是一个 MCP 服务器，将 Claude、Cursor、VS Code 等 MCP 客
 ```mermaid
 xychart-beta
     title "AlaeddineMessadi/opencode-mcp 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 165 --> 180
-    line [166, 167, 168, 169, 171, 172, 176, 177, 178, 179, 179]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 165 --> 184
+    line [166, 167, 168, 169, 171, 172, 176, 177, 178, 179, 183]
 ```
 
-2026-11-26 166 → 2026-12-25 179（+13）
+2026-11-27 166 → 2026-12-26 183（+17）
 
 
 ---

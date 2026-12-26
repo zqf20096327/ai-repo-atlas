@@ -1,6 +1,6 @@
 # OskarGroth/ZeroKit
 
-⭐ 270 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
+⭐ 290 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OskarGroth/ZeroKit) · [官网](https://oskargroth.com/blog/zerokit-metal-ui) · 个人维护
 
 **给 Apple 平台开发者的直连 Metal 渲染 UI 组件库**
 
@@ -45,13 +45,13 @@ ZeroKit 是一组 Swift + Metal 代码，将 macOS/iOS 界面直接渲染到 Met
 
 ```mermaid
 xychart-beta
-    title "OskarGroth/ZeroKit 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 79 --> 287
-    line [96, 194, 211, 223, 270]
+    title "OskarGroth/ZeroKit 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 77 --> 309
+    line [96, 194, 211, 223, 270, 290]
 ```
 
-2026-12-21 96 → 2026-12-25 270（+174）
+2026-12-21 96 → 2026-12-26 290（+194）
 
 
 ---

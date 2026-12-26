@@ -1,6 +1,6 @@
 # openai/ten-proofs
 
-⭐ 223 · Lean · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/openai/ten-proofs) · 组织维护
+⭐ 224 · Lean · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/openai/ten-proofs) · 组织维护
 
 **十项数学与理论计算机科学结果的 Lean 4 形式化证明仓库**
 
@@ -44,13 +44,13 @@ OpenAI 发布的论文《Ten advances in mathematics and theoretical computer sc
 
 ```mermaid
 xychart-beta
-    title "openai/ten-proofs 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 218 --> 225
-    line [219, 220, 221, 223, 224, 223, 224, 223, 223]
+    title "openai/ten-proofs 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 219 --> 225
+    line [220, 221, 223, 224, 223, 224, 223, 224]
 ```
 
-2026-11-26 219 → 2026-12-25 223（+4）
+2026-11-27 220 → 2026-12-26 224（+4）
 
 
 ---

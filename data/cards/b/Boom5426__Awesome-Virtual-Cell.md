@@ -1,6 +1,6 @@
 # Boom5426/Awesome-Virtual-Cell
 
-⭐ 349 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Virtual-Cell) · [官网](https://boom5426.github.io/Awesome-Virtual-Cell/) · 个人维护 · 中文 README
+⭐ 350 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Virtual-Cell) · [官网](https://boom5426.github.io/Awesome-Virtual-Cell/) · 个人维护 · 中文 README
 
 **虚拟细胞 AI 研究资源双语清单：1000+ 论文/数据集/基准**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Boom5426/Awesome-Virtual-Cell 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "Boom5426/Awesome-Virtual-Cell 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 348 --> 351
-    line [350, 349]
+    line [350, 349, 350]
 ```
 
-2026-12-24 350 → 2026-12-25 349（-1）
+2026-12-24 350 → 2026-12-26 350（+0）
 
 
 ---

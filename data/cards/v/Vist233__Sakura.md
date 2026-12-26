@@ -1,6 +1,6 @@
 # Vist233/Sakura
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
+⭐ 23 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vist233/Sakura) · [官网](https://sakura.zhangyvjing.com) · 个人维护 · 中文 README
 
 **给开发者的可嵌入 TypeScript 编码 agent 框架**
 
@@ -47,12 +47,12 @@ Sakura 是一个可组合、可嵌入的 TypeScript 编码 agent harness：提�
 ```mermaid
 xychart-beta
     title "Vist233/Sakura 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

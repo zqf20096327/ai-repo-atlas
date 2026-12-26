@@ -46,12 +46,12 @@ InterSpeech 2023 论文 AudioToken 的官方 PyTorch 实现：将文本条件潜
 ```mermaid
 xychart-beta
     title "guyyariv/AudioToken 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-26 89 → 2026-12-25 89（+0）
+2026-11-27 89 → 2026-12-26 89（+0）
 
 
 ---

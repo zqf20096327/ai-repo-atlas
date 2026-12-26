@@ -1,6 +1,6 @@
 # luqni/akal-starter
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
+⭐ 4 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/luqni/akal-starter) · [官网](https://huggingface.co/akal-lm) · 个人维护
 
 **在笔记本/手机上 100% 离线运行 Akal 印尼语小模型的入门包**
 
@@ -40,6 +40,18 @@
 > L25: ### Cara 2: 1-Baris Perintah via Ollama (Cepat & Otomatis)
 > L44: ### Cara 3: Web UI Lokal + Tanya-Jawab Dokumen (RAG Offline)
 > L42: Installer akan otomatis mengecek Ollama, mengunduh model Akal pilihan Anda, memasang template percakapan yang tepat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luqni/akal-starter 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
 
 
 ---

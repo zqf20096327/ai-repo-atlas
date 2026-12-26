@@ -1,6 +1,6 @@
 # aquemy/HCBR
 
-⭐ 11 · TeX · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aquemy/HCBR) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aquemy/HCBR) · 个人维护
 
 **面向非结构化特征空间的超图案例推理二分类库**
 
@@ -40,6 +40,18 @@
 > L3: A binary classifier for unstructured feature spaces. Each training case is a hyperedge over the
 > L35: `HCBRClassifier` is a scikit-learn estimator: it works with pipelines, cross-validation and
 > L42: >>> model = HCBRClassifier(random_state=0).fit(X, y)
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "aquemy/HCBR 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-25 11 → 2026-12-26 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # AdamBoulton/dacia-api
 
-⭐ 17 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBoulton/dacia-api) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/AdamBoulton/dacia-api) · 个人维护
 
 **给车主读取 Dacia 电动车实时数据的零依赖 Python CLI**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AdamBoulton/dacia-api 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 15 --> 18
-    line [16, 17]
+    title "AdamBoulton/dacia-api 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-12-24 16 → 2026-12-25 17（+1）
+2026-12-24 16 → 2026-12-26 18（+2）
 
 
 ---

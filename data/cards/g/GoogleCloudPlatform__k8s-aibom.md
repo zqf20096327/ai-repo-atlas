@@ -1,6 +1,6 @@
 # GoogleCloudPlatform/k8s-aibom
 
-⭐ 77 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
+⭐ 77 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/GoogleCloudPlatform/k8s-aibom) · [官网](https://googlecloudplatform.github.io/k8s-aibom/) · 组织维护
 
 **从 Kubernetes 工作负载推导 AI 身份并生成 ML-BOM 的控制器**
 
@@ -47,12 +47,12 @@ k8s-aibom 是一个运行在 Kubernetes 集群中的非特权只读控制器：�
 ```mermaid
 xychart-beta
     title "GoogleCloudPlatform/k8s-aibom 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-26"]
     y-axis "stars" 76 --> 79
     line [77, 78, 77, 77]
 ```
 
-2026-11-26 77 → 2026-12-25 77（+0）
+2026-11-27 77 → 2026-12-26 77（+0）
 
 
 ---

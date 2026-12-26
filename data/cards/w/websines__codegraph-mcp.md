@@ -1,6 +1,6 @@
 # websines/codegraph-mcp
 
-⭐ 23 · Rust · 推送 2026-02-14 · [GitHub](https://github.com/websines/codegraph-mcp) · [官网](https://www.subh.work/projects/codegraph-mcp) · 个人维护
+⭐ 24 · Rust · 推送 2026-02-14 · [GitHub](https://github.com/websines/codegraph-mcp) · [官网](https://www.subh.work/projects/codegraph-mcp) · 个人维护
 
 **给 AI 编码 agent 提供代码图谱与持久记忆的 Rust MCP 服务器**
 
@@ -45,12 +45,12 @@ Rust 编写的 MCP 服务器（stdio/JSON-RPC 2.0），向 AI 编码 agent 暴�
 ```mermaid
 xychart-beta
     title "websines/codegraph-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 21 --> 25
+    line [22, 23, 24]
 ```
 
-2026-11-26 22 → 2026-12-25 23（+1）
+2026-11-27 22 → 2026-12-26 24（+2）
 
 
 ---

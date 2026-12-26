@@ -1,6 +1,6 @@
 # introfini/ZotSeek
 
-⭐ 253 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
+⭐ 254 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/introfini/ZotSeek) · 个人维护 · 中文 README
 
 **Zotero 本地语义搜索插件，供研究者按含义查找文献**
 
@@ -46,13 +46,13 @@ Zotero 插件，将文献库索引进 768 维本地嵌入向量，支持按语�
 
 ```mermaid
 xychart-beta
-    title "introfini/ZotSeek 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 244 --> 254
-    line [245, 247, 248, 250, 252, 253]
+    title "introfini/ZotSeek 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 244 --> 255
+    line [245, 247, 248, 250, 252, 253, 254]
 ```
 
-2026-11-26 245 → 2026-12-25 253（+8）
+2026-11-27 245 → 2026-12-26 254（+9）
 
 
 ---

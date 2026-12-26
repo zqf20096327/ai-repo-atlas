@@ -1,6 +1,6 @@
 # xingbofeng/HearthPilot-Client
 
-⭐ 73 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xingbofeng/HearthPilot-Client) · 个人维护 · 中文 README
+⭐ 74 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/xingbofeng/HearthPilot-Client) · 个人维护 · 中文 README
 
 **炉石 AI 模型训练与同种子配对评测的 Electron 研究客户端**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xingbofeng/HearthPilot-Client 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 69 --> 74
-    line [70, 73]
+    title "xingbofeng/HearthPilot-Client 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 69 --> 75
+    line [70, 73, 74]
 ```
 
-2026-12-24 70 → 2026-12-25 73（+3）
+2026-12-24 70 → 2026-12-26 74（+4）
 
 
 ---

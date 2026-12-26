@@ -1,6 +1,6 @@
 # krivera44/portkey-ai
 
-⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krivera44/portkey-ai) · [官网](https://krivera44.github.io/portkey-ai/) · 个人维护
+⭐ 250 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/krivera44/portkey-ai) · [官网](https://krivera44.github.io/portkey-ai/) · 个人维护
 
 **面向后端工程师的 LLM 网关：路由、回退与缓存**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krivera44/portkey-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 39 --> 187
-    line [51, 175]
+    title "krivera44/portkey-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 269
+    line [51, 175, 250]
 ```
 
-2026-12-24 51 → 2026-12-25 175（+124）
+2026-12-24 51 → 2026-12-26 250（+199）
 
 
 ---

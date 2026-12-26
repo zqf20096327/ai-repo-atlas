@@ -41,6 +41,18 @@ Enigma LABZ 发布的单卡（RX 7900 XTX 24GB，Linux）本地 LLM 运行配置
 > L3: Our best setup for each model on one stock **RX 7900 XTX · 24 GB · Linux**. No overclock, no power tuning. Each fold
 > L25: Custom inference setups by **Enigma LABZ**, built on Citri by Kazuho Oku (Qwen4, Glimmer), llama.cpp (Qwen3.8) and 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jarojarojaro-jaro/enigma-labz 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-25 18 → 2026-12-26 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `359fe94d84c5` · [字段定义](../../DATASET.md)*

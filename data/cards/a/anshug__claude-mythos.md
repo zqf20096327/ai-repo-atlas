@@ -1,6 +1,6 @@
 # anshug/claude-mythos
 
-⭐ 61 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshug/claude-mythos) · [官网](https://www.tejascybernetwork.com/) · 个人维护
+⭐ 62 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshug/claude-mythos) · [官网](https://www.tejascybernetwork.com/) · 个人维护
 
 **把 LLM 变成协调红队的安全提示词框架**
 
@@ -41,6 +41,18 @@
 > L11: **Claude Mythos Red Teaming Framework** is a production-grade prompt + methodology that transforms LLMs into a **co
 > L39: RECON → HUNTER → ADVERSARIAL → EXPLOIT → TRIAGE → AI SECURITY
 > L106: Paste it into:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anshug/claude-mythos 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 60 --> 63
+    line [61, 62]
+```
+
+2026-12-25 61 → 2026-12-26 62（+1）
 
 
 ---

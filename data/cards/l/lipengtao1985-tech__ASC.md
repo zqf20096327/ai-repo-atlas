@@ -1,6 +1,6 @@
 # lipengtao1985-tech/ASC
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/lipengtao1985-tech/ASC) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/lipengtao1985-tech/ASC) · 个人维护 · 中文 README
 
 **材料科研人员用本地 LLM 自然语言构建原子结构模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lipengtao1985-tech/ASC 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-25 3（+0）
+2026-12-18 3 → 2026-12-26 3（+0）
 
 
 ---

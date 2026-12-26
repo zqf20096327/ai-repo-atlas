@@ -1,6 +1,6 @@
 # tuanductran/hr-skills
 
-⭐ 103 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tuanductran/hr-skills) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tuanductran/hr-skills) · 个人维护
 
 **面向 HR 团队的 Claude Agent Skills 领域知识库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tuanductran/hr-skills 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 91 --> 104
-    line [92, 93, 94, 95, 98, 100, 102, 103, 103]
+    title "tuanductran/hr-skills 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 92 --> 105
+    line [93, 94, 95, 98, 100, 102, 103, 104]
 ```
 
-2026-11-26 92 → 2026-12-25 103（+11）
+2026-11-27 93 → 2026-12-26 104（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # karlarso/easy-ui-canvas
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/karlarso/easy-ui-canvas) · 个人维护 · 中文 README
+⭐ 13 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/karlarso/easy-ui-canvas) · 个人维护 · 中文 README
 
 **本地多帧 UI 设计画布：评论元素、点击走流程，AI 编码代理接单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "karlarso/easy-ui-canvas 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

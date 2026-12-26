@@ -1,6 +1,6 @@
 # Alexl-git/Delphi-RAG-Lint
 
-⭐ 24 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
+⭐ 24 · Pascal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
 
 **Delphi 代码索引+静态检查工具，供 IDE 与 AI 助手查询**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Alexl-git/Delphi-RAG-Lint 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-26 23 → 2026-12-25 24（+1）
+2026-11-27 23 → 2026-12-26 24（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # divyansh-shandilya/deepseek-openai-proxy
 
-⭐ 16 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/divyansh-shandilya/deepseek-openai-proxy) · [官网](https://deepseek-setup.antigravity-cloudflare-worker.workers.dev/) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/divyansh-shandilya/deepseek-openai-proxy) · [官网](https://deepseek-setup.antigravity-cloudflare-worker.workers.dev/) · 个人维护
 
 **本地代理：把 DeepSeek 网页会话转成 OpenAI 兼容接口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "divyansh-shandilya/deepseek-openai-proxy 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 15 --> 19
+    line [16, 18]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 18（+2）
 
 
 ---

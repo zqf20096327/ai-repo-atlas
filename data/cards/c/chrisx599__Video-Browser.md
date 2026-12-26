@@ -45,12 +45,12 @@ Video-Browser 是论文 Video-Browser: Towards Agentic Open-web Video Browsing �
 ```mermaid
 xychart-beta
     title "chrisx599/Video-Browser 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-25 29（+0）
+2026-11-27 29 → 2026-12-26 29（+0）
 
 
 ---

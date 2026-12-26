@@ -1,6 +1,6 @@
 # muyang520/MuProbe-Agent
 
-⭐ 9 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
+⭐ 164 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/muyang520/MuProbe-Agent) · [官网](https://muprobe.com) · 个人维护 · 中文 README
 
 **移动逆向安全审计的 AI 同屏工作台，集成投屏抓包与 AI 客户端管理**
 
@@ -41,6 +41,18 @@
 > L5:  AI 真机同屏移动逆向工作台 · Android / iOS 60FPS 多机同屏 × 全协议抓包改包 × 18 款 AI Agent 协同中枢 × 三栏编解码与可运行 cURL 沙箱 × 10 大防幻觉移动逆向 Skills
 > L33: |**1. 双平台 60FPS 原生同屏群控**|支持越狱 iOS（Rootless / RootHide / Rootful 免 Token Wi-Fi & USB 即连，配套 `muprobe_agent v1.0.0`）、未
 > L35: |**3. 18 款 AI 客户端配置中枢与双模工作台**|统一管理 `Claude Code`、`Codex`、`Antigravity`、`Gemini CLI`、`OpenCode`、`Kimi Code`、`Qoder`、
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "muyang520/MuProbe-Agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 179
+    line [9, 164]
+```
+
+2026-12-25 9 → 2026-12-26 164（+155）
 
 
 ---

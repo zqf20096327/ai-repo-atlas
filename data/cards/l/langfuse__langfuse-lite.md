@@ -46,12 +46,12 @@ langfuse-lite 是 Langfuse 公共 API 的本地模拟器，面向代码 agent �
 ```mermaid
 xychart-beta
     title "langfuse/langfuse-lite 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-23 10 → 2026-12-25 11（+1）
+2026-12-23 10 → 2026-12-26 11（+1）
 
 
 ---

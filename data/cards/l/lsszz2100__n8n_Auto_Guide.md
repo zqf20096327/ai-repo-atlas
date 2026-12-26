@@ -1,6 +1,6 @@
 # lsszz2100/n8n_Auto_Guide
 
-⭐ 17 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsszz2100/n8n_Auto_Guide) · 个人维护
+⭐ 17 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lsszz2100/n8n_Auto_Guide) · 个人维护
 
 **面向自动化入门者的韩文 n8n AI 实战教程书（101页）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/n8n_Auto_Guide 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-18 17 → 2026-12-25 17（+0）
+2026-12-18 17 → 2026-12-26 17（+0）
 
 
 ---

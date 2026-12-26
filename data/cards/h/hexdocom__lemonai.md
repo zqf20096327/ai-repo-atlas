@@ -1,6 +1,6 @@
 # hexdocom/lemonai
 
-⭐ 1,576 · JavaScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/hexdocom/lemonai) · [官网](https://lemonai.cc) · 组织维护 · 中文 README
+⭐ 1,577 · JavaScript · NOASSERTION · 推送 2026-02-03 · [GitHub](https://github.com/hexdocom/lemonai) · [官网](https://lemonai.cc) · 组织维护 · 中文 README
 
 **本地全栈通用 AI Agent，可替代 Manus/Genspark 类平台**
 
@@ -45,12 +45,12 @@ Lemon AI 是开源全栈通用 AI Agent 平台，面向需要在本地硬件运�
 ```mermaid
 xychart-beta
     title "hexdocom/lemonai 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1570 --> 1577
-    line [1571, 1572, 1573, 1574, 1575, 1576, 1575, 1576, 1576]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1570 --> 1578
+    line [1571, 1572, 1573, 1574, 1575, 1576, 1575, 1576, 1577]
 ```
 
-2026-11-26 1,571 → 2026-12-25 1,576（+5）
+2026-11-27 1,571 → 2026-12-26 1,577（+6）
 
 
 ---

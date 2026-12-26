@@ -1,6 +1,6 @@
 # woctezuma/steam-image-search
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/woctezuma/steam-image-search) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/woctezuma/steam-image-search) · 个人维护
 
 **用自然语言在 Steam 游戏图片中做语义搜索**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "woctezuma/steam-image-search 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-21 12 → 2026-12-25 12（+0）
+2026-12-21 12 → 2026-12-26 12（+0）
 
 
 ---

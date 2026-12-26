@@ -41,6 +41,18 @@
 > L13: All layers are on screen at once and update while you draw. The network has four convolutional layers and two fully
 > L53: I trained the network in PyTorch and saved the weights and biases as text files, which are in `conv/data`. The sket
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/CNN-Visualizer 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 173 --> 175
+    line [174, 174]
+```
+
+2026-12-25 174 → 2026-12-26 174（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `124455ce1f3d` · [字段定义](../../DATASET.md)*

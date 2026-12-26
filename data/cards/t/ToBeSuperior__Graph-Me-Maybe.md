@@ -1,6 +1,6 @@
 # ToBeSuperior/Graph-Me-Maybe
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ToBeSuperior/Graph-Me-Maybe) · [官网](https://graphme.io) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/ToBeSuperior/Graph-Me-Maybe) · [官网](https://graphme.io) · 个人维护
 
 **把文档和邮件建成知识图谱的桌面 RAG 应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ToBeSuperior/Graph-Me-Maybe 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 2 --> 19
-    line [3, 12, 13, 14, 15, 16, 17, 18, 18]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 2 --> 20
+    line [3, 12, 13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-12-03 3 → 2026-12-25 18（+15）
+2026-12-03 3 → 2026-12-26 19（+16）
 
 
 ---

@@ -45,12 +45,12 @@ GDG UAM ML Contest 2026 的个人参赛提交：将四通道 256 步长时间序
 ```mermaid
 xychart-beta
     title "DavidTorro/gdg-uam-ml-contest-2026 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-26 7 → 2026-12-25 7（+0）
+2026-11-27 7 → 2026-12-26 7（+0）
 
 
 ---

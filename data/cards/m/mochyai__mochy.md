@@ -1,6 +1,6 @@
 # mochyai/mochy
 
-⭐ 3 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mochyai/mochy) · [官网](https://app.mochyai.com) · 组织维护 · 中文 README
+⭐ 11 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mochyai/mochy) · [官网](https://app.mochyai.com) · 组织维护 · 中文 README
 
 **纯 Go 云原生 Agent Harness：会话云端托管、多设备接力**
 
@@ -40,6 +40,18 @@ Mochy 是一个开源、可自托管的云原生 Agent Harness，核心由纯 Go
 > L12: Mochy 是一个开源、可自托管的云原生 Agent Harness。
 > L14: 你可以选择像常规单机 Harness 一样在本地开箱即用；也可以将它部署上云，享受 Agent 7×24 小时持续在线、轻松触及你的每一台设备——哪怕随时合上笔记本出门，掏出手机依然无缝接力控场。
 > L47: - **各家皆原生，拒绝低人一等。** Mochy 拒绝用兼容格式或是内部转换阉割模型。无论是 Anthropic Messages、OpenAI Responses 还是 Google Gemini，全部以各自最新一代的原生协议
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mochyai/mochy 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 12
+    line [3, 11]
+```
+
+2026-12-25 3 → 2026-12-26 11（+8）
 
 
 ---

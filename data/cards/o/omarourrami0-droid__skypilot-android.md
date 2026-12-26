@@ -1,6 +1,6 @@
 # omarourrami0-droid/skypilot-android
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omarourrami0-droid/skypilot-android) · [官网](https://omarourrami0-droid.github.io/skypilot-android/) · 个人维护
 
 **语音操控安卓手机的无障碍 AI Agent，免 PC 免 root**
 
@@ -41,6 +41,18 @@
 > L11: **Talk to your Android phone and it does the tapping.** SkyPilot hears you, looks at your screen, and works inside 
 > L33: |**Works in real apps**|It taps, types, scrolls and searches in the apps on your phone, and it sees the same screen
 > L76: SkyPilot has an MCP server on the phone. It is off until you switch it on under **Settings → Use from a computer**.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "omarourrami0-droid/skypilot-android 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

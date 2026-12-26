@@ -1,6 +1,6 @@
 # cleanlab/cleanvision
 
-⭐ 1,219 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/cleanlab/cleanvision) · [官网](https://cleanvision.readthedocs.io/) · 组织维护
+⭐ 1,220 · Python · Apache-2.0 · 推送 2026-01-08 · [GitHub](https://github.com/cleanlab/cleanvision) · [官网](https://cleanvision.readthedocs.io/) · 组织维护
 
 **自动检测图像数据集质量问题的 Python 库，供 CV 项目先审数据**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cleanlab/cleanvision 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 1211 --> 1220
-    line [1212, 1214, 1215, 1214, 1215, 1216, 1217, 1218, 1219, 1219]
+    title "cleanlab/cleanvision 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 1213 --> 1221
+    line [1214, 1215, 1214, 1215, 1216, 1217, 1218, 1219, 1220]
 ```
 
-2026-11-26 1,212 → 2026-12-25 1,219（+7）
+2026-11-27 1,214 → 2026-12-26 1,220（+6）
 
 
 ---

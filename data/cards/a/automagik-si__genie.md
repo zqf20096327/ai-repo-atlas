@@ -1,6 +1,6 @@
 # automagik-si/genie
 
-⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.si/t/genie) · 组织维护
+⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.si/t/genie) · 组织维护
 
 **给开发者的 CLI 编码 agent 工作流：从任务到 PR 的门控流水线**
 
@@ -45,12 +45,12 @@ Genie 是一个 CLI 工具与技能集合：用户给出一个已决任务（wis
 ```mermaid
 xychart-beta
     title "automagik-si/genie 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-19", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-19", "2026-12-23", "2026-12-26"]
     y-axis "stars" 351 --> 354
     line [353, 352, 353, 352, 352]
 ```
 
-2026-11-26 353 → 2026-12-25 352（-1）
+2026-11-27 353 → 2026-12-26 352（-1）
 
 
 ---

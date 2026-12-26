@@ -1,6 +1,6 @@
 # PentagonHunterSpike/GPT-Crawler-Knowledge
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 75 · 推送 2026-12-22 · [GitHub](https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge) · 组织维护
 
 **为构建自定义 GPT 抓取网站生成知识文件的爬虫**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PentagonHunterSpike/GPT-Crawler-Knowledge 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-15"]
-    y-axis "stars" 115 --> 117
-    line [116, 116]
+    x-axis ["2026-12-10", "2026-12-26"]
+    y-axis "stars" 71 --> 120
+    line [116, 75]
 ```
 
-2026-12-10 116 → 2026-12-15 116（+0）
+2026-12-10 116 → 2026-12-26 75（-41）
 
 
 ---

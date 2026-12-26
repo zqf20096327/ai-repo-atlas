@@ -1,6 +1,6 @@
 # ml-rust/boostr
 
-⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
+⭐ 21 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ml-rust/boostr) · 组织维护
 
 **Rust 生态的 ML 框架：构建 LLM 应用、推理与训练**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ml-rust/boostr 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 21（+1）
+2026-11-27 20 → 2026-12-26 21（+1）
 
 
 ---

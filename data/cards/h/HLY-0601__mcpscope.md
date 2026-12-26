@@ -1,6 +1,6 @@
 # HLY-0601/mcpscope
 
-⭐ 3 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HLY-0601/mcpscope) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HLY-0601/mcpscope) · 个人维护
 
 **一条命令巡检与管控 AI 客户端所连 MCP 服务器的 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HLY-0601/mcpscope 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-14", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-14 3 → 2026-12-25 3（+0）
+2026-12-14 3 → 2026-12-26 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # AIPMAndy/LivePPT
 
-⭐ 83 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/AIPMAndy/LivePPT) · [官网](https://aipmandy.github.io/LivePPT/) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AIPMAndy/LivePPT) · [官网](https://aipmandy.github.io/LivePPT/) · 个人维护 · 中文 README
 
 **给开发者把 Markdown/README 一键生成可翻页分享的 HTML 演示页**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AIPMAndy/LivePPT 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
     y-axis "stars" 82 --> 85
     line [84, 83, 83]
 ```
 
-2026-11-26 84 → 2026-12-25 83（-1）
+2026-11-27 84 → 2026-12-26 83（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CIRISAI/CIRISAgent
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 个人维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/CIRISAI/CIRISAgent) · [官网](https://ciris.ai) · 个人维护
 
 **给普通用户可核查推理过程的 AI 聊天助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CIRISAI/CIRISAgent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-26 58 → 2026-12-25 59（+1）
+2026-11-27 58 → 2026-12-26 59（+1）
 
 
 ---

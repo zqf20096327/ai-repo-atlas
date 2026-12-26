@@ -1,6 +1,6 @@
 # EthanAlgoX/AIStock
 
-⭐ 367 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/EthanAlgoX/AIStock) · 个人维护 · 中文 README
+⭐ 367 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EthanAlgoX/AIStock) · 个人维护 · 中文 README
 
 **面向个人投资者的 AI 股票研究工作台：研究、筛选与模拟交易**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "EthanAlgoX/AIStock 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-26"]
     y-axis "stars" 362 --> 368
     line [363, 365, 366, 367, 367]
 ```
 
-2026-11-26 363 → 2026-12-25 367（+4）
+2026-11-27 363 → 2026-12-26 367（+4）
 
 
 ---

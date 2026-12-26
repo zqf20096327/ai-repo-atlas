@@ -1,6 +1,6 @@
 # ailenshen/apple-notes-mcp
 
-⭐ 19 · Swift · MIT · 推送 2026-11-22 · [GitHub](https://github.com/ailenshen/apple-notes-mcp) · 个人维护 · 中文 README
+⭐ 19 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ailenshen/apple-notes-mcp) · 个人维护 · 中文 README
 
 **让 Claude 直接读写 Apple Notes 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ailenshen/apple-notes-mcp 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-24", "2026-12-26"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-26 17 → 2026-12-25 19（+2）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

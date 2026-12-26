@@ -1,6 +1,6 @@
 # Onion-L/holt
 
-⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Onion-L/holt) · [官网](http://holt.onionl.dev) · 个人维护
+⭐ 23 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Onion-L/holt) · [官网](http://holt.onionl.dev) · 个人维护
 
 **本地桌面编程 Agent：崩溃可恢复、消息可回滚**
 
@@ -46,12 +46,12 @@ Rust 与 GPUI 构建的原生桌面编程 Agent。核心机制包括：进程被
 ```mermaid
 xychart-beta
     title "Onion-L/holt 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-26 22 → 2026-12-25 23（+1）
+2026-11-27 22 → 2026-12-26 23（+1）
 
 
 ---

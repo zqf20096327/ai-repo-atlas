@@ -1,6 +1,6 @@
 # holysoles/bot-wrangler-traefik-plugin
 
-⭐ 24 · Go · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/holysoles/bot-wrangler-traefik-plugin) · 个人维护
+⭐ 25 · Go · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/holysoles/bot-wrangler-traefik-plugin) · 个人维护
 
 **管理 LLM 爬虫流量的 Traefik 中间件插件：统一 robots.txt 并处置恶意 bot**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "holysoles/bot-wrangler-traefik-plugin 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 20 --> 25
-    line [21, 22, 23, 24, 24]
+    title "holysoles/bot-wrangler-traefik-plugin 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-26 21 → 2026-12-25 24（+3）
+2026-11-27 22 → 2026-12-26 25（+3）
 
 
 ---

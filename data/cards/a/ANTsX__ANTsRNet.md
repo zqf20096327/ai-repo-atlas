@@ -1,6 +1,6 @@
 # ANTsX/ANTsRNet
 
-⭐ 70 · R · Apache-2.0 · 推送 2026-05-23 · [GitHub](https://github.com/ANTsX/ANTsRNet) · 组织维护
+⭐ 69 · R · Apache-2.0 · 推送 2026-05-23 · [GitHub](https://github.com/ANTsX/ANTsRNet) · 组织维护
 
 **给 R 用户的医学影像深度学习架构与预训练模型库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ANTsX/ANTsRNet 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 69 --> 71
-    line [70, 70]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 68 --> 71
+    line [70, 69]
 ```
 
-2026-11-26 70 → 2026-12-25 70（+0）
+2026-11-27 70 → 2026-12-26 69（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # forger-labs-hq/researchforge
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 个人维护
+⭐ 17 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/forger-labs-hq/researchforge) · [官网](https://www.researchforgehq.com/) · 个人维护
 
 **让 coding agent 隔夜跑实验的协议：冻结基线只留改进**
 
@@ -45,13 +45,13 @@ ResearchForge 是一个驱动 Claude Code、Cursor 或 API 模型做自动实验
 
 ```mermaid
 xychart-beta
-    title "forger-labs-hq/researchforge 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 16]
+    title "forger-labs-hq/researchforge 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 16, 17]
 ```
 
-2026-11-26 12 → 2026-12-25 16（+4）
+2026-11-27 12 → 2026-12-26 17（+5）
 
 
 ---

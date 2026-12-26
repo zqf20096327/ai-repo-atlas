@@ -1,6 +1,6 @@
 # salem-m87/mpv-live-subtrans
 
-⭐ 3 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/salem-m87/mpv-live-subtrans) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/salem-m87/mpv-live-subtrans) · 个人维护
 
 **为 mpv 用户提供实时 AI 字幕翻译（默认 Gemini）**
 
@@ -45,12 +45,12 @@ mpv 播放器的独立插件：观看时通过 Ctrl+t 实时流式翻译内嵌�
 ```mermaid
 xychart-beta
     title "salem-m87/mpv-live-subtrans 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-25 3（+0）
+2026-12-20 3 → 2026-12-26 3（+0）
 
 
 ---

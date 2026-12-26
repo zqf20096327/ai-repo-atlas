@@ -1,6 +1,6 @@
 # constructorfabric/gears-rust
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/constructorfabric/gears-rust) · [官网](https://www.constructorfabric.org) · 组织维护
+⭐ 49 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/constructorfabric/gears-rust) · [官网](https://www.constructorfabric.org) · 组织维护
 
 **面向 XaaS 供应商的多租户 Rust 框架与中间件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "constructorfabric/gears-rust 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-21", "2026-12-22", "2026-12-25"]
+    title "constructorfabric/gears-rust 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 46 --> 50
-    line [48, 47, 48, 49, 49]
+    line [47, 48, 49, 49]
 ```
 
-2026-11-26 48 → 2026-12-25 49（+1）
+2026-11-27 47 → 2026-12-26 49（+2）
 
 
 ---

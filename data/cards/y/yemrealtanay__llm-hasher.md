@@ -1,6 +1,6 @@
 # yemrealtanay/llm-hasher
 
-⭐ 24 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
+⭐ 25 · Go · MIT · 推送 2026-12-14 · [GitHub](https://github.com/yemrealtanay/llm-hasher) · 个人维护
 
 **LLM 调用前的本地 PII 脱敏/还原创中间件**
 
@@ -46,12 +46,12 @@ Go 编写的 HTTP 服务与库：在应用调用 LLM 前检测文本中的敏感
 ```mermaid
 xychart-beta
     title "yemrealtanay/llm-hasher 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-26 23 → 2026-12-25 24（+1）
+2026-11-27 23 → 2026-12-26 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Deen-Media/dgx-monarch
 
-⭐ 66 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Deen-Media/dgx-monarch) · 组织维护
+⭐ 66 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Deen-Media/dgx-monarch) · 组织维护
 
 **在两台 DGX Spark 上分布式运行 ComfyUI 图像/视频生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Deen-Media/dgx-monarch 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 59 --> 67
-    line [60, 61, 62, 63, 64, 65, 66, 66]
+    title "Deen-Media/dgx-monarch 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 60 --> 67
+    line [61, 62, 63, 64, 65, 66, 66]
 ```
 
-2026-11-26 60 → 2026-12-25 66（+6）
+2026-11-27 61 → 2026-12-26 66（+5）
 
 
 ---

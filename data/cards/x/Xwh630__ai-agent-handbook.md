@@ -1,6 +1,6 @@
 # Xwh630/ai-agent-handbook
 
-⭐ 87 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
+⭐ 87 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Xwh630/ai-agent-handbook) · [官网](https://xwh630.github.io/ai-agent-handbook/) · 个人维护 · 中文 README
 
 **中文 AI Agent 可靠性手册 + 给 Agent 项目打分的静态评估 CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xwh630/ai-agent-handbook 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-16", "2026-12-26"]
     y-axis "stars" 81 --> 88
     line [82, 83, 84, 85, 86, 87, 87]
 ```
 
-2026-11-26 82 → 2026-12-25 87（+5）
+2026-11-27 82 → 2026-12-26 87（+5）
 
 
 ---

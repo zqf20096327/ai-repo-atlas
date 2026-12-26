@@ -1,6 +1,6 @@
 # hherb/bmlibrarian
 
-⭐ 14 · Python · 推送 2026-12-22 · [GitHub](https://github.com/hherb/bmlibrarian) · [官网](https://bmlibrarian.org/) · 个人维护
+⭐ 14 · Python · 推送 2026-12-25 · [GitHub](https://github.com/hherb/bmlibrarian) · [官网](https://bmlibrarian.org/) · 个人维护
 
 **面向生物医学研究者的本地 AI 文献研究工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hherb/bmlibrarian 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-26"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 14（+2）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

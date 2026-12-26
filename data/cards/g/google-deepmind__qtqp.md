@@ -1,6 +1,6 @@
 # google-deepmind/qtqp
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-10-29 · [GitHub](https://github.com/google-deepmind/qtqp) · 组织维护
+⭐ 39 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google-deepmind/qtqp) · 组织维护
 
 **纯 Python 实现的凸二次规划原始-对偶内点求解器**
 
@@ -45,12 +45,12 @@ Google DeepMind 维护的 QP 求解库：以原始-对偶内点法求解带等�
 ```mermaid
 xychart-beta
     title "google-deepmind/qtqp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-26 39 → 2026-12-25 39（+0）
+2026-11-27 39 → 2026-12-26 39（+0）
 
 
 ---

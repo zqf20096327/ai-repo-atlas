@@ -1,6 +1,6 @@
 # bonigarcia/context-engineering
 
-⭐ 207 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bonigarcia/context-engineering) · [官网](https://hubs.la/Q04ksQ8J0) · 个人维护
+⭐ 208 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bonigarcia/context-engineering) · [官网](https://hubs.la/Q04ksQ8J0) · 个人维护
 
 **面向从业者的上下文工程书籍配套资源与示例集**
 
@@ -49,13 +49,13 @@ Manning 出版的《Context Engineering》一书的配套仓库，按 12 章组�
 
 ```mermaid
 xychart-beta
-    title "bonigarcia/context-engineering 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 192 --> 208
-    line [193, 194, 195, 196, 197, 198, 199, 201, 204, 205, 206, 207, 207]
+    title "bonigarcia/context-engineering 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 193 --> 209
+    line [194, 195, 196, 197, 198, 199, 201, 204, 205, 206, 207, 208]
 ```
 
-2026-11-26 193 → 2026-12-25 207（+14）
+2026-11-27 194 → 2026-12-26 208（+14）
 
 
 ---

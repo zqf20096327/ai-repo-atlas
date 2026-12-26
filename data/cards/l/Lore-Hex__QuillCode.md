@@ -1,6 +1,6 @@
 # Lore-Hex/QuillCode
 
-⭐ 23 · Swift · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/Lore-Hex/QuillCode) · [官网](https://github.com/Lore-Hex/QuillCode/releases/tag/tester-latest) · 组织维护
+⭐ 23 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Lore-Hex/QuillCode) · [官网](https://github.com/Lore-Hex/QuillCode/releases/tag/tester-latest) · 组织维护
 
 **原生 macOS Swift 编码代理与 AI 协作桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lore-Hex/QuillCode 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

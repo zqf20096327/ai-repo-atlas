@@ -1,6 +1,6 @@
 # lorenzomp7/OpenVitals.io
 
-⭐ 5 · TypeScript · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/lorenzomp7/OpenVitals.io) · [官网](https://openvitals.io) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人健康数据自托管平台：AI 导入化验单并追踪指标**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

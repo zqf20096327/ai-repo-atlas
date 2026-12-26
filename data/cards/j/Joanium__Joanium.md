@@ -1,6 +1,6 @@
 # Joanium/Joanium
 
-⭐ 165 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Joanium/Joanium) · [官网](https://www.joanium.com) · 组织维护
+⭐ 166 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Joanium/Joanium) · [官网](https://www.joanium.com) · 组织维护
 
 **本地优先的 AI 桌面助手：多模型对话与定时后台 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Joanium/Joanium 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-23", "2026-12-26"]
     y-axis "stars" 164 --> 171
-    line [170, 167, 165, 166, 165, 165]
+    line [170, 167, 165, 166, 165, 166]
 ```
 
-2026-11-26 170 → 2026-12-25 165（-5）
+2026-11-27 170 → 2026-12-26 166（-4）
 
 
 ---

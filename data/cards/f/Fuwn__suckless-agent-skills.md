@@ -1,6 +1,6 @@
 # Fuwn/suckless-agent-skills
 
-⭐ 20 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Fuwn/suckless-agent-skills) · [官网](https://suckless.org) · 个人维护
+⭐ 21 · MIT · 推送 2026-04-06 · [GitHub](https://github.com/Fuwn/suckless-agent-skills) · [官网](https://suckless.org) · 个人维护
 
 **遵循 suckless 哲学的极简 agent 技能集合**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "Fuwn/suckless-agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 19 --> 22
+    line [20, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 21（+1）
 
 
 ---

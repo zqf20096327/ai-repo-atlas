@@ -1,10 +1,10 @@
 # knowsuchagency/mcp2cli
 
-⭐ 2,463 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
+⭐ 2,471 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
 
-**给开发者的工具：运行时把 MCP/OpenAPI/GraphQL 服务转成 CLI**
+**把 MCP/OpenAPI/GraphQL 服务在运行时转成 CLI 的工具**
 
-以 Go 编写的命令行工具，在运行时将 MCP server、OpenAPI 规范或 GraphQL 端点内省为可执行的 CLI 命令，无需代码生成。支持 HTTP/SSE/stdio 三种 MCP 传输、OAuth 认证（token 获取/缓存/刷新、无浏览器环境的 manual callback）、会话守护进程复用连接、bake 模式保存命名配置并按 glob/HTTP 方法过滤工具。同时附带可安装到 Claude Code、Cursor、Codex 等 AI 编码 agent 的 skill。分发方式包括 Go install、pip/uv wheel（内嵌原生二进制）与源码构建。
+用 Go 编写的命令行工具：在运行时将 MCP 服务器（HTTP/SSE/stdio）、OpenAPI 规范或 GraphQL 端点转换为可直接调用的 CLI 子命令，无需代码生成。提供工具列表与原始 schema 查看、OAuth 认证（含 PKCE、无头回调、客户端凭据流）、会话守护进程复用连接、bake 模式保存连接配置并按 glob/HTTP 方法过滤工具。通过 Go 安装、pip/uv 分发预编译二进制，并附带可安装的 AI agent 技能供 Claude Code、Cursor、Codex 使用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 运行时将 MCP/OpenAPI/GraphQL 服务转为 CLI，零代码生成
-- OAuth 开箱即用：token 缓存刷新、PKCE、无浏览器主机 manual callback
-- 命名会话守护进程复用 MCP 连接（Unix socket / loopback TCP）
-- 内置可安装的 AI agent skill（npx skills add）
+- 运行时将 MCP/OpenAPI/GraphQL 端点转为 CLI 子命令，零代码生成
+- OAuth 开箱即用：令牌获取/缓存/刷新、无头环境手动回调
+- 会话守护进程复用单一 MCP 连接（Unix socket / loopback TCP）
+- 附带可安装技能，供 AI 编码 agent 发现并调用 MCP/OpenAPI 端点
 
 ## 适用场景
 
-- 在终端和 CI 脚本中直接调用 MCP 服务器工具
-- 让 AI 编码 agent 自动发现并调用 MCP 或 OpenAPI 接口
-- 把常用 API 连接（含认证）固化为命名 CLI 工具
+- 为 MCP 服务器的工具生成可直接在终端和 CI 中调用的命令
+- 让 AI 编码 agent 学会并调用任意 MCP 或 OpenAPI 端点
+- 在脚本和 CI 中以非交互方式完成 OAuth 登录并调用 API
+- 把常用 API 连接配置 bake 成命名工具供团队复用
 
 ## 场景标签
 
@@ -39,20 +40,19 @@
 
 > L3: Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime, without code generation.
 > L41: mcp2cli ships with an installable skill that teaches AI coding agents (Claude Code, Cursor, Codex) how to use it. O
-> L62: `--search` implies `--list` and works across all modes (`--mcp`, `--spec`, `--graphql`, `--mcp-stdio`).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "knowsuchagency/mcp2cli 星数(近 19 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2442 --> 2467
-    line [2444, 2445, 2446, 2445, 2447, 2449, 2450, 2449, 2450, 2452, 2453, 2454, 2455, 2458, 2460, 2462, 2463, 2465, 2463]
+    title "knowsuchagency/mcp2cli 星数(近 20 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2442 --> 2473
+    line [2444, 2445, 2446, 2445, 2447, 2449, 2450, 2449, 2450, 2452, 2453, 2454, 2455, 2458, 2460, 2462, 2463, 2465, 2463, 2471]
 ```
 
-2026-11-26 2,444 → 2026-12-25 2,463（+19）
+2026-11-27 2,444 → 2026-12-26 2,471（+27）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `82f090158b8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `278c381f8c18` · [字段定义](../../DATASET.md)*

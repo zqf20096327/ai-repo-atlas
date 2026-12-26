@@ -45,12 +45,12 @@ Devinterview.io 维护的面试准备知识仓库：收录 50 道机器学习与
 ```mermaid
 xychart-beta
     title "Devinterview-io/optimization-interview-questions 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-25 29（+0）
+2026-11-27 29 → 2026-12-26 29（+0）
 
 
 ---

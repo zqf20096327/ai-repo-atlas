@@ -1,6 +1,6 @@
 # ayse1847/cherry-audio-six-voice-poly
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ayse1847/cherry-audio-six-voice-poly) · [官网](https://ayse1847.github.io/cherry-audio-six-voice-poly/) · 个人维护
+⭐ 266 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ayse1847/cherry-audio-six-voice-poly) · [官网](https://ayse1847.github.io/cherry-audio-six-voice-poly/) · 个人维护
 
 **面向 Windows 音乐人的模拟复音合成器插件参考页**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "ayse1847/cherry-audio-six-voice-poly 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 195
-    line [48, 182]
+    title "ayse1847/cherry-audio-six-voice-poly 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 287
+    line [48, 182, 266]
 ```
 
-2026-12-24 48 → 2026-12-25 182（+134）
+2026-12-24 48 → 2026-12-26 266（+218）
 
 
 ---

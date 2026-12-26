@@ -41,6 +41,18 @@ vast-serve 是一组脚本与指南，用于配置在 vast.ai 租用的 GPU 实�
 > L31: - **OpenAI and Anthropic APIs, plus a web UI**, on your own machine through SSH. The model server isn't open to the
 > L37: - **Two engines.** Project Maya for GLM-5.3-Flash (EXL3 with DFlash2 drafting)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nemke82/vast-serve 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c67b54d9b45f` · [字段定义](../../DATASET.md)*

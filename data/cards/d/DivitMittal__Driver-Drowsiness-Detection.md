@@ -1,6 +1,6 @@
 # DivitMittal/Driver-Drowsiness-Detection
 
-⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/Driver-Drowsiness-Detection) · [官网](https://deepwiki.com/DivitMittal/Driver-Drowsiness-Detection) · 个人维护
+⭐ 19 · Jupyter Notebook · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/Driver-Drowsiness-Detection) · 个人维护
 
 **基于孪生神经网络的实时驾驶员疲劳检测系统**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DivitMittal/Driver-Drowsiness-Detection 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-20", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-20", "2026-12-22", "2026-12-26"]
     y-axis "stars" 15 --> 20
     line [16, 17, 18, 19, 19]
 ```
 
-2026-11-26 16 → 2026-12-25 19（+3）
+2026-11-27 16 → 2026-12-26 19（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # sontoriyama/mcp-code-mode
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sontoriyama/mcp-code-mode) · [官网](https://www.npmjs.com/package/@sontoriyama/mcp-code-mode) · 个人维护
 
 **把 N 个 MCP/CLI 调用合并为一轮的零依赖代码桥，削减上下文 token**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "sontoriyama/mcp-code-mode 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-25 3（+0）
+2026-12-20 3 → 2026-12-26 3（+0）
 
 
 ---

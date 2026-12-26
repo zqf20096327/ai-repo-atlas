@@ -1,6 +1,6 @@
 # linxi27667/agent-motion-video
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/linxi27667/agent-motion-video) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linxi27667/agent-motion-video) · 个人维护 · 中文 README
 
 **AI 编写的旁白与镜头脚本编译成 MP4 的视频引擎**
 
@@ -40,6 +40,18 @@
 > L3: 把逐句旁白和自己写的镜头编译成 MP4。Python 负责时间轴、配音与合成，Chromium 或 Edge 按帧调用 HTML/Canvas，FFmpeg 输出 H.264 / AAC。Agent 负责理解主题、写剧本、选择媒介和
 > L102: `author` 创建原创工作室（自带双层 `WebGL2 + 2D Canvas` 舞台与零依赖美术引擎 `amv_craft.js`）。可用 `--aspect 16:9` 输出 1920×1080 横屏，或用 `--asp
 > L146: |命令|用途|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "linxi27667/agent-motion-video 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

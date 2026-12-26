@@ -47,12 +47,12 @@ Gwenflow 由 Gwenlake 开发，是用于构建基于 Agent 与 LLM 的生产级�
 ```mermaid
 xychart-beta
     title "gwenlake/gwenflow 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 19（+0）
 
 
 ---

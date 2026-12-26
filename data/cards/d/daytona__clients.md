@@ -1,6 +1,6 @@
 # daytona/clients
 
-⭐ 18 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/daytona/clients) · [官网](https://daytona.io) · 组织维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/daytona/clients) · [官网](https://daytona.io) · 组织维护
 
 **Daytona 沙箱基础设施的官方 SDK 与 CLI 客户端库**
 
@@ -46,12 +46,12 @@ Daytona 平台的官方客户端仓库，包含 Python/TypeScript/Go 三套 SDK 
 ```mermaid
 xychart-beta
     title "daytona/clients 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

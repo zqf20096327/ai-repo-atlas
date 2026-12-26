@@ -1,6 +1,6 @@
 # Moloch-AI/uncensored-ai
 
-⭐ 19 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Moloch-AI/uncensored-ai) · [官网](https://molochai.dev/uncensored-ai?utm_source=github&utm_medium=oss&utm_campaign=uncensored-ai) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Moloch-AI/uncensored-ai) · [官网](https://molochai.dev/uncensored-ai?utm_source=github&utm_medium=oss&utm_campaign=uncensored-ai) · 组织维护
 
 **低拒绝（uncensored）语言模型的开发者参考指南与模型比较工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Moloch-AI/uncensored-ai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

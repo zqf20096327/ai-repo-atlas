@@ -1,6 +1,6 @@
 # HoangTheQuyen/think-better
 
-⭐ 126 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HoangTheQuyen/think-better) · [官网](https://thinkbetter.dev) · 个人维护
+⭐ 127 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HoangTheQuyen/think-better) · [官网](https://thinkbetter.dev) · 个人维护
 
 **给 AI 编码助手装结构化思维技能的 CLI（3 技能 20 命令）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HoangTheQuyen/think-better 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 125 --> 127
-    line [126, 126]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 125 --> 128
+    line [126, 127]
 ```
 
-2026-11-26 126 → 2026-12-25 126（+0）
+2026-11-27 126 → 2026-12-26 127（+1）
 
 
 ---

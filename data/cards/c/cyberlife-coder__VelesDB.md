@@ -1,6 +1,6 @@
 # cyberlife-coder/VelesDB
 
-⭐ 107 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 组织维护
+⭐ 107 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/cyberlife-coder/VelesDB) · [官网](https://velesdb.com) · 组织维护
 
 **AI agent 的本地优先可解释记忆引擎，向量+图+列存合一**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyberlife-coder/VelesDB 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25"]
+    title "cyberlife-coder/VelesDB 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 104 --> 108
-    line [105, 106, 105, 106, 107]
+    line [105, 106, 105, 106, 107, 107]
 ```
 
-2026-11-26 105 → 2026-12-25 107（+2）
+2026-11-27 105 → 2026-12-26 107（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # khalilgihub/android-black-screen-rescue
 
-⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/khalilgihub/android-black-screen-rescue) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/khalilgihub/android-black-screen-rescue) · 个人维护
 
 **黑屏安卓手机救回工具：AI 视觉代理辅助开启 USB 调试与数据备份**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "khalilgihub/android-black-screen-rescue 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 31
-    line [4, 12, 15, 25, 26, 28, 29]
+    title "khalilgihub/android-black-screen-rescue 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 32
+    line [4, 12, 15, 25, 26, 28, 29, 30]
 ```
 
-2026-12-18 4 → 2026-12-25 29（+25）
+2026-12-18 4 → 2026-12-26 30（+26）
 
 
 ---

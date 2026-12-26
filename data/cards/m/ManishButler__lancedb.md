@@ -1,6 +1,6 @@
 # ManishButler/lancedb
 
-⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ManishButler/lancedb) · [官网](https://manishbutler.github.io/lancedb/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ManishButler/lancedb) · [官网](https://manishbutler.github.io/lancedb/) · 个人维护
 
 **LanceDB 在 Windows 10/11 上的参考页：本地向量检索工作流访谈**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ManishButler/lancedb 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 196
-    line [45, 183]
+    title "ManishButler/lancedb 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 280
+    line [45, 183, 259]
 ```
 
-2026-12-24 45 → 2026-12-25 183（+138）
+2026-12-24 45 → 2026-12-26 259（+214）
 
 
 ---

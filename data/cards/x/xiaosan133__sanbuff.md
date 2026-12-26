@@ -1,6 +1,6 @@
 # xiaosan133/sanbuff
 
-⭐ 31 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/xiaosan133/sanbuff) · [官网](https://www.sanbuff.cn) · 个人维护 · 中文 README
+⭐ 32 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/xiaosan133/sanbuff) · [官网](https://www.sanbuff.cn) · 个人维护 · 中文 README
 
 **免 root 安卓多开沙盒 SDK 与手机端 AI Agent 运行环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "xiaosan133/sanbuff 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 24 --> 32
-    line [25, 27, 28, 29, 31, 31]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 24 --> 33
+    line [25, 27, 28, 29, 31, 32]
 ```
 
-2026-12-18 25 → 2026-12-25 31（+6）
+2026-12-18 25 → 2026-12-26 32（+7）
 
 
 ---

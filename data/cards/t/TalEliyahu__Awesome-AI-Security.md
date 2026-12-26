@@ -1,6 +1,6 @@
 # TalEliyahu/Awesome-AI-Security
 
-⭐ 931 · MIT · 推送 2026-07-18 · [GitHub](https://github.com/TalEliyahu/Awesome-AI-Security) · [官网](https://www.awesomeaisecurity.com/) · 组织维护
+⭐ 932 · MIT · 推送 2026-07-18 · [GitHub](https://github.com/TalEliyahu/Awesome-AI-Security) · [官网](https://www.awesomeaisecurity.com/) · 组织维护
 
 **AI 安全资源策展清单：框架、指南与工具的聚合目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TalEliyahu/Awesome-AI-Security 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 922 --> 932
-    line [923, 924, 925, 926, 927, 929, 930, 931]
+    title "TalEliyahu/Awesome-AI-Security 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 922 --> 933
+    line [923, 924, 925, 926, 927, 929, 930, 931, 932]
 ```
 
-2026-11-26 923 → 2026-12-25 931（+8）
+2026-11-27 923 → 2026-12-26 932（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # nairiai/nairid
 
-⭐ 26 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 个人维护
+⭐ 26 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nairiai/nairid) · [官网](https://nairi.ai) · 个人维护
 
 **把 AI 编码代理接入 Slack/Discord 的守护进程**
 
@@ -46,12 +46,12 @@ nairid 是 nairi.ai 平台的守护进程，运行 AI 编码代理（默认 Clau
 ```mermaid
 xychart-beta
     title "nairiai/nairid 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

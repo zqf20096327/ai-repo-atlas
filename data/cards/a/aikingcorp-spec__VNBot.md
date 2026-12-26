@@ -1,6 +1,6 @@
 # aikingcorp-spec/VNBot
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/aikingcorp-spec/VNBot) · [官网](https://vnbot.run) · 组织维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/aikingcorp-spec/VNBot) · [官网](https://vnbot.run) · 组织维护
 
 **越南语优先的自托管 AI 助手：代答客户、读邮件、按计划执行任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aikingcorp-spec/VNBot 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26"]
     y-axis "stars" 1 --> 25
     line [3, 9, 12, 22, 23, 23]
 ```
 
-2026-12-13 3 → 2026-12-25 23（+20）
+2026-12-13 3 → 2026-12-26 23（+20）
 
 
 ---

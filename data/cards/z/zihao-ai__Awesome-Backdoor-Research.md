@@ -1,6 +1,6 @@
 # zihao-ai/Awesome-Backdoor-Research
 
-⭐ 253 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/zihao-ai/Awesome-Backdoor-Research) · 个人维护
+⭐ 252 · Python · GPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/zihao-ai/Awesome-Backdoor-Research) · 个人维护
 
 **AI 后门攻击与防御研究论文策展清单（928 篇，12 类）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zihao-ai/Awesome-Backdoor-Research 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-26"]
     y-axis "stars" 249 --> 254
-    line [250, 251, 253, 252, 253, 253]
+    line [250, 251, 253, 252, 253, 252]
 ```
 
-2026-11-26 250 → 2026-12-25 253（+3）
+2026-11-27 250 → 2026-12-26 252（+2）
 
 
 ---

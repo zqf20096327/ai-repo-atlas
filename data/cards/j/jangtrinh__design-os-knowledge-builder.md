@@ -1,6 +1,6 @@
 # jangtrinh/design-os-knowledge-builder
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/jangtrinh/design-os-knowledge-builder) · [官网](https://jangtrinh.github.io/design-os-knowledge-builder/) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jangtrinh/design-os-knowledge-builder) · [官网](https://jangtrinh.github.io/design-os-knowledge-builder/) · 个人维护
 
 **为 AI 编码代理提供可溯源知识包构建与证据停止门控的本地 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jangtrinh/design-os-knowledge-builder 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

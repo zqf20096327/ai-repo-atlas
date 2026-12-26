@@ -1,6 +1,6 @@
 # liuxjerry/awesome-frontier-models-as-robot-policies
 
-⭐ 9 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · 个人维护
+⭐ 9 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/liuxjerry/awesome-frontier-models-as-robot-policies) · 个人维护
 
 **前沿 LLM/VLM 作为机器人策略的论文与基准清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liuxjerry/awesome-frontier-models-as-robot-policies 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 5 --> 10
-    line [6, 7, 8, 9, 9]
+    title "liuxjerry/awesome-frontier-models-as-robot-policies 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 6 --> 10
+    line [7, 8, 9, 9]
 ```
 
-2026-11-26 6 → 2026-12-25 9（+3）
+2026-11-27 7 → 2026-12-26 9（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # johnsonhk88/qwen3-tts-hk-cantonese-finetune
 
-⭐ 38 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/johnsonhk88/qwen3-tts-hk-cantonese-finetune) · 个人维护 · 中文 README
+⭐ 39 · Jupyter Notebook · 推送 2026-11-19 · [GitHub](https://github.com/johnsonhk88/qwen3-tts-hk-cantonese-finetune) · 个人维护 · 中文 README
 
 **为香港粤语微调 Qwen3-TTS 的训练与语音克隆流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "johnsonhk88/qwen3-tts-hk-cantonese-finetune 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 36 --> 39
-    line [37, 38, 37, 38, 38]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 36 --> 40
+    line [37, 38, 37, 38, 39]
 ```
 
-2026-11-26 37 → 2026-12-25 38（+1）
+2026-11-27 37 → 2026-12-26 39（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # BobRandomNumber/ComfyUI-Crystools-MonitorOnly
 
-⭐ 27 · TypeScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-Crystools-MonitorOnly) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-Crystools-MonitorOnly) · 个人维护
 
 **ComfyUI 内 Nvidia 资源监控扩展：实时显示 CPU/GPU/显存等**
 
@@ -43,12 +43,12 @@ ComfyUI-Crystools 的轻量 fork，仅保留实时系统资源监控功能（CPU
 ```mermaid
 xychart-beta
     title "BobRandomNumber/ComfyUI-Crystools-MonitorOnly 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 26 --> 28
-    line [27, 27]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 26 --> 29
+    line [27, 28]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 28（+1）
 
 
 ---

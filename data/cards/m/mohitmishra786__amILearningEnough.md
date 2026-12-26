@@ -1,6 +1,6 @@
 # mohitmishra786/amILearningEnough
 
-⭐ 1,379 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/mohitmishra786/amILearningEnough) · [官网](https://mohitmishra786.github.io/amILearningEnough/) · 个人维护
+⭐ 1,380 · MIT · 推送 2026-03-26 · [GitHub](https://github.com/mohitmishra786/amILearningEnough) · [官网](https://mohitmishra786.github.io/amILearningEnough/) · 个人维护
 
 **低级与系统编程（C/汇编）学习路线图与资源清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mohitmishra786/amILearningEnough 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 1369 --> 1380
-    line [1370, 1371, 1372, 1373, 1375, 1374, 1375, 1377, 1379, 1379]
+    title "mohitmishra786/amILearningEnough 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 1370 --> 1381
+    line [1371, 1372, 1373, 1375, 1374, 1375, 1377, 1379, 1380]
 ```
 
-2026-11-26 1,370 → 2026-12-25 1,379（+9）
+2026-11-27 1,371 → 2026-12-26 1,380（+9）
 
 
 ---

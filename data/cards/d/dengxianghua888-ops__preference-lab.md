@@ -1,6 +1,6 @@
 # dengxianghua888-ops/preference-lab
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dengxianghua888-ops/preference-lab) · 个人维护 · 中文 README
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dengxianghua888-ops/preference-lab) · 个人维护 · 中文 README
 
 **把内容审核规则转成可溯源偏好数据的工具，供 ML/数据团队用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dengxianghua888-ops/preference-lab 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 31 --> 52
     line [50, 51, 34, 33, 32, 32]
 ```
 
-2026-11-26 50 → 2026-12-25 32（-18）
+2026-11-27 50 → 2026-12-26 32（-18）
 
 
 ---

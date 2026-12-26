@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JimmyWangJimmy/claude-code-source-analysis 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-12-21 17 → 2026-12-25 17（+0）
+2026-12-21 17 → 2026-12-26 17（+0）
 
 
 ---

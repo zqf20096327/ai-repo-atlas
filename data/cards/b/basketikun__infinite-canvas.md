@@ -1,6 +1,6 @@
 # basketikun/infinite-canvas
 
-⭐ 11,442 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
+⭐ 11,463 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/basketikun/infinite-canvas) · [官网](https://canvas.best) · 个人维护 · 中文 README
 
 **AI 图片创作的开源无限画布工作台：生图、改图、视频生成与节点编排一体**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "basketikun/infinite-canvas 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11310 --> 11454
-    line [11322, 11345, 11361, 11391, 11416, 11442]
+    title "basketikun/infinite-canvas 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11308 --> 11477
+    line [11322, 11345, 11361, 11391, 11416, 11442, 11463]
 ```
 
-2026-12-20 11,322 → 2026-12-25 11,442（+120）
+2026-12-20 11,322 → 2026-12-26 11,463（+141）
 
 
 ---

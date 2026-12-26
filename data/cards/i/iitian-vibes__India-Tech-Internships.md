@@ -1,6 +1,6 @@
 # iitian-vibes/India-Tech-Internships
 
-⭐ 15 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 组织维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iitian-vibes/India-Tech-Internships) · [官网](https://iitianvibes.com/blog/deadline-desk/) · 组织维护
 
 **面向印度工科学生的科技实习与竞赛每日更新清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iitian-vibes/India-Tech-Internships 星数(近 9 点)"
-    x-axis ["2026-11-16", "2026-11-25", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-16", "2026-11-25", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 16
     line [4, 5, 10, 11, 12, 13, 14, 15, 15]
 ```
 
-2026-11-16 4 → 2026-12-25 15（+11）
+2026-11-16 4 → 2026-12-26 15（+11）
 
 
 ---

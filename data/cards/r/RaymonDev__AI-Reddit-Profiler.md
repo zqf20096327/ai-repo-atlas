@@ -45,12 +45,12 @@ Python 命令行工具：给定 Reddit 用户名，通过 Reddit API（praw）�
 ```mermaid
 xychart-beta
     title "RaymonDev/AI-Reddit-Profiler 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-12-21 13 → 2026-12-25 13（+0）
+2026-12-21 13 → 2026-12-26 13（+0）
 
 
 ---

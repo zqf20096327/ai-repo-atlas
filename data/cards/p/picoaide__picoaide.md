@@ -44,13 +44,13 @@ Go + Gin 实现的私有化 AI 代理管理平台，通过 overlayfs + network n
 
 ```mermaid
 xychart-beta
-    title "picoaide/picoaide 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-25"]
-    y-axis "stars" 45 --> 49
-    line [48, 47, 46, 46]
+    title "picoaide/picoaide 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
+    y-axis "stars" 45 --> 48
+    line [47, 46, 46]
 ```
 
-2026-11-26 48 → 2026-12-25 46（-2）
+2026-11-27 47 → 2026-12-26 46（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Phoeky/dsh-llm-detector
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Phoeky/dsh-llm-detector) · 个人维护 · 中文 README
 
 **DSH 插件：检测渠道背后实际是哪个模型**
 
@@ -45,13 +45,13 @@ DeepSeek Harness（DSH）的插件，通过让被测模型凭第一反应写约 
 
 ```mermaid
 xychart-beta
-    title "Phoeky/dsh-llm-detector 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "Phoeky/dsh-llm-detector 星数(近 8 点)"
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 13
-    line [3, 5, 6, 7, 8, 11, 12]
+    line [3, 5, 6, 7, 8, 11, 12, 12]
 ```
 
-2026-12-13 3 → 2026-12-25 12（+9）
+2026-12-13 3 → 2026-12-26 12（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # anugrhaswi/Coc-Auto-Farm
 
-⭐ 46 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/anugrhaswi/Coc-Auto-Farm) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/anugrhaswi/Coc-Auto-Farm) · 个人维护
 
 **部落冲突自动刷资源机器人：YOLO+OCR 识别，ADB 后台挂机**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anugrhaswi/Coc-Auto-Farm 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 41 --> 47
-    line [42, 43, 44, 45, 46]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 42 --> 49
+    line [43, 44, 45, 46, 48]
 ```
 
-2026-11-26 42 → 2026-12-25 46（+4）
+2026-11-27 43 → 2026-12-26 48（+5）
 
 
 ---

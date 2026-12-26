@@ -1,6 +1,6 @@
 # Nitjsefnie/claudit
 
-⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Nitjsefnie/claudit) · 个人维护
 
 **自托管 Claude Code 用量仪表盘：成本与项目归因统计**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nitjsefnie/claudit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

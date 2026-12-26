@@ -1,6 +1,6 @@
 # MoonlightClarity/BLACKICE
 
-⭐ 18 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MoonlightClarity/BLACKICE) · [官网](https://moonlightclarity.github.io/BLACKICE/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 桌面 AI agent：浏览器+文件+shell 工具与双向 MCP**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

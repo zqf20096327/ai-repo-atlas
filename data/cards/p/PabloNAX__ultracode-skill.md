@@ -1,6 +1,6 @@
 # PabloNAX/ultracode-skill
 
-⭐ 201 · MIT · 推送 2026-06-15 · [GitHub](https://github.com/PabloNAX/ultracode-skill) · 个人维护
+⭐ 202 · MIT · 推送 2026-06-15 · [GitHub](https://github.com/PabloNAX/ultracode-skill) · 个人维护
 
 **给 Codex 等 AI 编码代理增加动态工作流层的技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PabloNAX/ultracode-skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 197 --> 202
-    line [198, 199, 198, 199, 200, 201]
+    title "PabloNAX/ultracode-skill 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 197 --> 203
+    line [198, 199, 198, 199, 200, 201, 202]
 ```
 
-2026-11-26 198 → 2026-12-25 201（+3）
+2026-11-27 198 → 2026-12-26 202（+4）
 
 
 ---

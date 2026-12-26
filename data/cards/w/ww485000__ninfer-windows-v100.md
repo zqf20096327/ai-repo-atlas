@@ -1,6 +1,6 @@
 # ww485000/ninfer-windows-v100
 
-⭐ 13 · C++ · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ww485000/ninfer-windows-v100) · 个人维护 · 中文 README
+⭐ 14 · C++ · Apache-2.0 · 推送 2026-09-26 · [GitHub](https://github.com/ww485000/ninfer-windows-v100) · 个人维护 · 中文 README
 
 **面向单卡 Tesla V100 32GB 的 Windows 推理运行时移植**
 
@@ -46,12 +46,12 @@ NInfer 的 Windows 专用移植，目标平台锁定为一块 NVIDIA Tesla V100 
 ```mermaid
 xychart-beta
     title "ww485000/ninfer-windows-v100 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 14（+1）
 
 
 ---

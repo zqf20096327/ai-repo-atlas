@@ -44,12 +44,12 @@ Next.js + TypeScript 构建的 ChatGPT 克隆应用：通过 OpenAI API 生成�
 ```mermaid
 xychart-beta
     title "Jauharmuhammed/beyondgpt-ai-saas 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-11-26 52 → 2026-12-25 52（+0）
+2026-11-27 52 → 2026-12-26 52（+0）
 
 
 ---

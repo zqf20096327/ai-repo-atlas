@@ -1,6 +1,6 @@
 # scverse/scvi-tools
 
-⭐ 1,743 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/scverse/scvi-tools) · [官网](http://scvi-tools.org/) · 组织维护
+⭐ 1,744 · Python · BSD-3-Clause · 推送 2026-12-22 · [GitHub](https://github.com/scverse/scvi-tools) · [官网](http://scvi-tools.org/) · 组织维护
 
 **单细胞与空间组学数据的深度概率建模分析库**
 
@@ -46,13 +46,13 @@ scvi-tools（single-cell variational inference tools）是基于 PyTorch 与 Ann
 
 ```mermaid
 xychart-beta
-    title "scverse/scvi-tools 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1736 --> 1745
-    line [1737, 1738, 1739, 1740, 1741, 1743, 1744, 1743, 1742, 1743, 1743]
+    title "scverse/scvi-tools 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1737 --> 1745
+    line [1738, 1739, 1740, 1741, 1743, 1744, 1743, 1742, 1743, 1744]
 ```
 
-2026-11-26 1,737 → 2026-12-25 1,743（+6）
+2026-11-27 1,738 → 2026-12-26 1,744（+6）
 
 
 ---

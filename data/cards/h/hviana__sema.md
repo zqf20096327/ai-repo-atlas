@@ -1,6 +1,6 @@
 # hviana/sema
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hviana/sema) · [官网](https://hviana.github.io/sema/) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hviana/sema) · [官网](https://hviana.github.io/sema/) · 个人维护
 
 **非参数符号推理引擎：以知识沉积替代训练的CPU推理系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hviana/sema 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-25 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

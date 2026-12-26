@@ -1,6 +1,6 @@
 # mobius-os/mobius
 
-⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mobius-os/mobius) · [官网](https://www.mobius.you) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mobius-os/mobius) · [官网](https://www.mobius.you) · 组织维护
 
 **自托管的个人 AI agent 工作台：运行 agent 并生成应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mobius-os/mobius 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-21", "2026-12-23", "2026-12-25"]
+    title "mobius-os/mobius 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 42 --> 48
-    line [43, 44, 45, 46, 47]
+    line [43, 44, 45, 46, 47, 47]
 ```
 
-2026-11-26 43 → 2026-12-25 47（+4）
+2026-11-27 43 → 2026-12-26 47（+4）
 
 
 ---

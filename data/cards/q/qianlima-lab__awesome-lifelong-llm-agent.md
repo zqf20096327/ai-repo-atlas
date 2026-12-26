@@ -46,12 +46,12 @@ qianlima-lab 团队为 TPAMI 2026 综述《Lifelong Learning of Large Language M
 ```mermaid
 xychart-beta
     title "qianlima-lab/awesome-lifelong-llm-agent 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-26"]
     y-axis "stars" 337 --> 341
     line [339, 338, 339, 340, 340]
 ```
 
-2026-11-26 339 → 2026-12-25 340（+1）
+2026-11-27 339 → 2026-12-26 340（+1）
 
 
 ---

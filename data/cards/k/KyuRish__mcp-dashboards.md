@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KyuRish/mcp-dashboards 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "KyuRish/mcp-dashboards 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 53 --> 56
-    line [54, 55]
+    line [54, 55, 55]
 ```
 
-2026-11-26 54 → 2026-12-25 55（+1）
+2026-11-27 54 → 2026-12-26 55（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dvarahq/dvara-ai-gateway
 
-⭐ 10 · Java · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/dvarahq/dvara-ai-gateway) · [官网](https://dvarahq.com) · 组织维护
+⭐ 10 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dvarahq/dvara-ai-gateway) · [官网](https://dvarahq.com) · 组织维护
 
 **开源 LLM 网关：策略、PII 脱敏、护栏与审计日志**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dvarahq/dvara-ai-gateway 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-16 10 → 2026-12-25 10（+0）
+2026-12-16 10 → 2026-12-26 10（+0）
 
 
 ---

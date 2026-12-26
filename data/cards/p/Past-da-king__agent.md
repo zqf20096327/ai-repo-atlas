@@ -1,6 +1,6 @@
 # Past-da-king/agent
 
-⭐ 70 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Past-da-king/agent) · [官网](https://past-da-king.github.io/agent/) · 个人维护
+⭐ 71 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Past-da-king/agent) · [官网](https://past-da-king.github.io/agent/) · 个人维护
 
 **运行在安卓手机上的常驻自主 Agent 应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Past-da-king/agent 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 61 --> 71
-    line [62, 63, 64, 65, 66, 67, 68, 69, 70, 70]
+    title "Past-da-king/agent 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-13", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 62 --> 72
+    line [63, 64, 65, 66, 67, 68, 69, 70, 71]
 ```
 
-2026-11-26 62 → 2026-12-25 70（+8）
+2026-11-27 63 → 2026-12-26 71（+8）
 
 
 ---

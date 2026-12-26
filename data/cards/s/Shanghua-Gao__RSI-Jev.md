@@ -1,6 +1,6 @@
 # Shanghua-Gao/RSI-Jev
 
-⭐ 153 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Shanghua-Gao/RSI-Jev) · [官网](https://shgao.site) · 个人维护
+⭐ 154 · HTML · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Shanghua-Gao/RSI-Jev) · [官网](https://shgao.site) · 个人维护
 
 **AI agent 自改进循环训练的 System One 决策模型与推理服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Shanghua-Gao/RSI-Jev 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 146 --> 155
-    line [147, 149, 150, 151, 152, 153, 154, 153, 153]
+    title "Shanghua-Gao/RSI-Jev 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 148 --> 155
+    line [149, 150, 151, 152, 153, 154, 153, 154]
 ```
 
-2026-11-26 147 → 2026-12-25 153（+6）
+2026-11-27 149 → 2026-12-26 154（+5）
 
 
 ---

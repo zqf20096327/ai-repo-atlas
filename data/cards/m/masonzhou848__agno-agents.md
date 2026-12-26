@@ -1,6 +1,6 @@
 # masonzhou848/agno-agents
 
-⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/masonzhou848/agno-agents) · [官网](https://masonzhou848.github.io/agno-agents/) · 个人维护
+⭐ 269 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/masonzhou848/agno-agents) · [官网](https://masonzhou848.github.io/agno-agents/) · 个人维护
 
 **多 Agent 团队构建与运行框架，Windows 开发者 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "masonzhou848/agno-agents 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 40 --> 197
-    line [53, 184]
+    title "masonzhou848/agno-agents 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 290
+    line [53, 184, 269]
 ```
 
-2026-12-24 53 → 2026-12-25 184（+131）
+2026-12-24 53 → 2026-12-26 269（+216）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "keyshadougherty70-dev/coregold-usdt-vcc-beginner-guide-cross-border-shopping-travel-global-subscriptions 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 18 --> 61
     line [21, 27, 36, 42, 58, 58]
 ```
 
-2026-12-18 21 → 2026-12-25 58（+37）
+2026-12-18 21 → 2026-12-26 58（+37）
 
 
 ---

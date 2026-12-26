@@ -1,6 +1,6 @@
 # glidermcp/glidermcp
 
-⭐ 19 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
+⭐ 19 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/glidermcp/glidermcp) · [官网](https://glidermcp.com) · 组织维护
 
 **为编码 agent 提供本地代码分析的 MCP 工具集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "glidermcp/glidermcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

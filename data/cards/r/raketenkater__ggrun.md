@@ -1,6 +1,6 @@
 # raketenkater/ggrun
 
-⭐ 288 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
+⭐ 288 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/raketenkater/ggrun) · 个人维护
 
 **llama.cpp/ik_llama.cpp 启动器：跨多 GPU 精确分配大 MoE 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raketenkater/ggrun 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-20", "2026-12-26"]
     y-axis "stars" 283 --> 289
     line [284, 285, 286, 287, 288, 288]
 ```
 
-2026-11-26 284 → 2026-12-25 288（+4）
+2026-11-27 284 → 2026-12-26 288（+4）
 
 
 ---

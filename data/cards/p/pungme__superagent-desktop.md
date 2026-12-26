@@ -1,6 +1,6 @@
 # pungme/superagent-desktop
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pungme/superagent-desktop) · [官网](https://superagent.computer) · 组织维护
 
 **给开发者运行的 Claude Code/Codex/Antigravity 桌面客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "pungme/superagent-desktop 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 40, 41, 41]
+    title "pungme/superagent-desktop 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 38 --> 42
+    line [39, 40, 41, 41]
 ```
 
-2026-11-26 38 → 2026-12-25 41（+3）
+2026-11-27 39 → 2026-12-26 41（+2）
 
 
 ---

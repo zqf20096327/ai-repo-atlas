@@ -46,12 +46,12 @@ ACM MM 2023 论文《Enhancing Visibility in Nighttime Haze Images Using Guided 
 ```mermaid
 xychart-beta
     title "YeyingLab/nighttime_dehaze 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 185 --> 187
     line [186, 186]
 ```
 
-2026-12-23 186 → 2026-12-25 186（+0）
+2026-12-23 186 → 2026-12-26 186（+0）
 
 
 ---

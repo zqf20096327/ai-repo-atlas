@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 263 --> 268
-    line [264, 265, 266, 267, 267]
+    title "Tom-roujiang/Awesome-LLM-Quantitative-Trading-Papers 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 264 --> 268
+    line [265, 266, 267, 267]
 ```
 
-2026-11-26 264 → 2026-12-25 267（+3）
+2026-11-27 265 → 2026-12-26 267（+2）
 
 
 ---

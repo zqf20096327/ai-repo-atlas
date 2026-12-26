@@ -1,6 +1,6 @@
 # AjayBelyaev7/air-music-tech-mini-grand
 
-⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/AjayBelyaev7/air-music-tech-mini-grand) · [官网](https://ajaybelyaev7.github.io/air-music-tech-mini-grand/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Air Music Tech Mini Grand 钢琴插件的 Windows 参考与使用访谈页**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

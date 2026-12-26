@@ -46,12 +46,12 @@ CrewClaw 是一个本地优先的 AI Employee OS（Beta 0.8 prerelease），面�
 ```mermaid
 xychart-beta
     title "staruhub/CrewClaw 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vllm-project/vllm-dashboard
 
-⭐ 22 · Python · 推送 2026-12-23 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
+⭐ 22 · Python · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
 
 **面向 AI Agent 与维护者的 vLLM CI 观测仪表盘**
 
@@ -46,12 +46,12 @@ Next.js 构建的仪表盘，读取 vLLM 项目 Buildkite CI 数据，展示构�
 ```mermaid
 xychart-beta
     title "vllm-project/vllm-dashboard 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 22（+1）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

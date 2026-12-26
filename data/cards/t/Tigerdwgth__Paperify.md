@@ -46,12 +46,12 @@ Paperify（Paper2Video App）是论文转讲解视频的自动化工具：输入
 ```mermaid
 xychart-beta
     title "Tigerdwgth/Paperify 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

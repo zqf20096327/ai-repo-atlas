@@ -1,6 +1,6 @@
 # goodspb/pdlib
 
-⭐ 84 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
+⭐ 88 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
 
 **给 PHP 开发者提供 dlib 人脸检测/关键点/识别/聚类能力的扩展**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "goodspb/pdlib 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 76 --> 85
-    line [77, 84]
+    title "goodspb/pdlib 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 76 --> 89
+    line [77, 84, 88]
 ```
 
-2026-12-24 77 → 2026-12-25 84（+7）
+2026-12-24 77 → 2026-12-26 88（+11）
 
 
 ---

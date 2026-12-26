@@ -40,6 +40,18 @@
 > L6:  Every shot, every move and every sound is made with code, without video or image models.
 > L37: 2. Open Opus 5.6 in Claude Code in an empty folder.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "anstapnever/snow-globe 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `cb3340567696` · [字段定义](../../DATASET.md)*

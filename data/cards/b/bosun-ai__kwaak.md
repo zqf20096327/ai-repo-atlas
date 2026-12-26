@@ -1,6 +1,6 @@
 # bosun-ai/kwaak
 
-⭐ 338 · Rust · MIT · 推送 2026-01-27 · [GitHub](https://github.com/bosun-ai/kwaak) · [官网](https://bosun.ai) · 组织维护
+⭐ 337 · Rust · MIT · 推送 2026-01-27 · [GitHub](https://github.com/bosun-ai/kwaak) · [官网](https://bosun.ai) · 组织维护
 
 **终端中并行运行多 AI 编码 agent 的 Rust 工具（已停止维护）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bosun-ai/kwaak 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 337 --> 340
-    line [338, 339, 338, 338]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 336 --> 340
+    line [338, 339, 338, 337]
 ```
 
-2026-11-26 338 → 2026-12-25 338（+0）
+2026-11-27 338 → 2026-12-26 337（-1）
 
 
 ---

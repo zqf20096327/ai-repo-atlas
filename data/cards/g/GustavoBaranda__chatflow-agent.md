@@ -1,6 +1,6 @@
 # GustavoBaranda/chatflow-agent
 
-⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
 
 **Python 异步多 Agent 编排框架：接入 WhatsApp/Telegram 等消息渠道**
 
@@ -47,12 +47,12 @@ async-first 的 Python 多 Agent 会话编排框架，提供 Agent/Runner 抽象
 ```mermaid
 xychart-beta
     title "GustavoBaranda/chatflow-agent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

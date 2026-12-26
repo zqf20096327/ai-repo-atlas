@@ -46,12 +46,12 @@ Laravel+Vue 的 Web 应用，配套 Chrome 扩展从 ChatGPT、Claude、Gemini�
 ```mermaid
 xychart-beta
     title "memoriqme/memoriq 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # serhatandic/kuvo
 
-⭐ 77 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
+⭐ 77 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://kuvo.run/code) · 个人维护
 
 **给开发者一个运行多 AI 编码 bot 的桌面 harness**
 
@@ -45,12 +45,12 @@ Kuvo Code 是一个用 Rust/GPUI 构建的原生桌面应用，作为编码 agen
 ```mermaid
 xychart-beta
     title "serhatandic/kuvo 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
     y-axis "stars" 75 --> 78
     line [76, 77, 77]
 ```
 
-2026-11-26 76 → 2026-12-25 77（+1）
+2026-11-27 76 → 2026-12-26 77（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mikamikasuki/StreamingRUA
 
-⭐ 59 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mikamikasuki/StreamingRUA) · [官网](https://arxiv.org/abs/2612.37232) · 个人维护
+⭐ 65 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mikamikasuki/StreamingRUA) · [官网](https://arxiv.org/abs/2612.37232) · 个人维护
 
 **让机器人手臂在 LLM 思考/说话时仍可实时受控的控制器**
 
@@ -11,7 +11,7 @@ StreamingRUA 提供一套理论与控制器：机器人在 LLM 仍在思考、�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -39,6 +39,18 @@ StreamingRUA 提供一套理论与控制器：机器人在 LLM 仍在思考、�
 
 > L16: **StreamingRUA** is a theory and a controller for **streaming robot-use agents**: robots that move while an LLM is 
 > L101: **What is a streaming robot-use agent?** A robot-use agent (RUA) is an LLM that operates a robot. It is streaming 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mikamikasuki/StreamingRUA 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 58 --> 66
+    line [59, 65]
+```
+
+2026-12-25 59 → 2026-12-26 65（+6）
 
 
 ---

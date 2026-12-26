@@ -1,6 +1,6 @@
 # casoukmilert/ponytail
 
-⭐ 220 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
+⭐ 315 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/ponytail) · [官网](https://casoukmilert.github.io/ponytail/) · 个人维护
 
 **让 AI 编码代理以“最懒资深开发者”思维写代码的提示词/技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "casoukmilert/ponytail 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 218 --> 221
-    line [219, 220]
+    title "casoukmilert/ponytail 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 210 --> 324
+    line [219, 220, 315]
 ```
 
-2026-12-23 219 → 2026-12-25 220（+1）
+2026-12-23 219 → 2026-12-26 315（+96）
 
 
 ---

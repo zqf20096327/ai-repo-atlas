@@ -1,6 +1,6 @@
 # KongFangXun/sofagent
 
-⭐ 57 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KongFangXun/sofagent) · [官网](https://www.npmjs.com/package/@sofagent/audit) · 个人维护 · 中文 README
+⭐ 58 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/KongFangXun/sofagent) · [官网](https://www.npmjs.com/package/@sofagent/audit) · 个人维护 · 中文 README
 
 **给 AI coding agent 加治理与审计的 FDE Harness 层**
 
@@ -45,12 +45,12 @@ sofagent 定位为嵌入既有 Agent（DSH/OpenClaw 等）与模型层之间的�
 ```mermaid
 xychart-beta
     title "KongFangXun/sofagent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 55 --> 58
-    line [56, 57, 57]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 55 --> 59
+    line [56, 57, 58]
 ```
 
-2026-11-26 56 → 2026-12-25 57（+1）
+2026-11-27 56 → 2026-12-26 58（+2）
 
 
 ---

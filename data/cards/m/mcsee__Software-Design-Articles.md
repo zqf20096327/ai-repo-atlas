@@ -1,6 +1,6 @@
 # mcsee/Software-Design-Articles
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/mcsee/Software-Design-Articles) · [官网](https://maximilianocontieri.com/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mcsee/Software-Design-Articles) · [官网](https://maximilianocontieri.com/) · 个人维护
 
 **面向开发者的软件设计文章集：代码坏味道与重构**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mcsee/Software-Design-Articles 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

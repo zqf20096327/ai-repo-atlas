@@ -1,6 +1,6 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
+⭐ 30 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护
 
 **用 LLM 作评审，按自定义标准给任意列表打分排序**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nanojudge/nanojudge 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-26 30 → 2026-12-25 30（+0）
+2026-11-27 30 → 2026-12-26 30（+0）
 
 
 ---

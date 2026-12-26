@@ -1,6 +1,6 @@
 # ritchieng/ritchieng.github.io
 
-⭐ 70 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/ritchieng/ritchieng.github.io) · 个人维护
+⭐ 70 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/ritchieng/ritchieng.github.io) · 个人维护
 
 **个人博客网站的静态源码仓库，含 llms.txt 索引**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ritchieng/ritchieng.github.io 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 69 --> 71
     line [70, 70]
 ```
 
-2026-11-26 70 → 2026-12-25 70（+0）
+2026-11-27 70 → 2026-12-26 70（+0）
 
 
 ---

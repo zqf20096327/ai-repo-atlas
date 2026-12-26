@@ -1,6 +1,6 @@
 # dashscope/dashscope-sdk-java
 
-⭐ 86 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dashscope/dashscope-sdk-java) · [官网](https://dashscope.github.io/dashscope-sdk-java/) · 组织维护
+⭐ 87 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dashscope/dashscope-sdk-java) · [官网](https://dashscope.github.io/dashscope-sdk-java/) · 组织维护
 
 **阿里云 Model Studio (DashScope) 的 Java SDK，接入其模型与应用 API**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dashscope/dashscope-sdk-java 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 83 --> 87
-    line [84, 85, 86, 86]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 83 --> 88
+    line [84, 85, 86, 87]
 ```
 
-2026-11-26 84 → 2026-12-25 86（+2）
+2026-11-27 84 → 2026-12-26 87（+3）
 
 
 ---

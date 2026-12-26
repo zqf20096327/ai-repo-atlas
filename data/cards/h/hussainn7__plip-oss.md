@@ -1,6 +1,6 @@
 # hussainn7/plip-oss
 
-⭐ 46 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hussainn7/plip-oss) · 个人维护
+⭐ 47 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/hussainn7/plip-oss) · 个人维护
 
 **驻留 Mac 刘海区的屏幕感知 AI 助手，代你点击操作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hussainn7/plip-oss 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-09", "2026-12-26"]
     y-axis "stars" 45 --> 48
-    line [46, 47, 46, 46]
+    line [46, 47, 46, 47]
 ```
 
-2026-11-26 46 → 2026-12-25 46（+0）
+2026-11-27 46 → 2026-12-26 47（+1）
 
 
 ---

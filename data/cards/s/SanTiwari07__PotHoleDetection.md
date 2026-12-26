@@ -1,6 +1,6 @@
 # SanTiwari07/PotHoleDetection
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SanTiwari07/PotHoleDetection) · [官网](https://santiwari07.github.io/PotHoleDetection/) · 组织维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SanTiwari07/PotHoleDetection) · [官网](https://santiwari07.github.io/PotHoleDetection/) · 组织维护
 
 **低成本坑洞检测系统：摄像头+加速度计双确认并记录位置与严重度**
 
@@ -45,12 +45,12 @@ IPDS 用两块 ESP32 组成传感器系统：ESP32-CAM 串流视频到笔记本�
 ```mermaid
 xychart-beta
     title "SanTiwari07/PotHoleDetection 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

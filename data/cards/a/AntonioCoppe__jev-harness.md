@@ -1,6 +1,6 @@
 # AntonioCoppe/jev-harness
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AntonioCoppe/jev-harness) · [官网](https://github.com/AntonioCoppe/jev-harness) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AntonioCoppe/jev-harness) · [官网](https://github.com/AntonioCoppe/jev-harness) · 个人维护
 
 **把 TypeSafe Jev 决策输出转为可上线动作的 TypeScript 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AntonioCoppe/jev-harness 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # khoraVIE/Hand-pose-detection-benchmark
 
-⭐ 8 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/khoraVIE/Hand-pose-detection-benchmark) · 组织维护
+⭐ 8 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/khoraVIE/Hand-pose-detection-benchmark) · 组织维护
 
 **第一人称视频 3D 手部与相机跟踪的统一基准测试**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L4:  Six published methods, run on the same 400 egocentric clips and scored the same way.
 > L22: - **Scores hands and camera**: hand shape, hand orientation, camera rotation, drift, coverage and GPU cost.
 > L100: Each dataset has a fixed set of 200 episodes, listed in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khoraVIE/Hand-pose-detection-benchmark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 9
+    line [8, 8]
+```
+
+2026-12-25 8 → 2026-12-26 8（+0）
 
 
 ---

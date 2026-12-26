@@ -1,6 +1,6 @@
 # codecoradev/cora-code
 
-⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
+⭐ 32 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/codecoradev/cora-code) · [官网](https://codecora.dev) · 组织维护
 
 **BYOK 的 CLI AI 代码审查与代码索引工具**
 
@@ -46,12 +46,12 @@ Cora 是一个 Rust 编写的本地 CLI，提供 AI 代码审查与代码智能�
 ```mermaid
 xychart-beta
     title "codecoradev/cora-code 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-26 31 → 2026-12-25 32（+1）
+2026-11-27 31 → 2026-12-26 32（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Saganaki22/GNM-Studio
 
-⭐ 73 · JavaScript · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/Saganaki22/GNM-Studio) · [官网](http://drbaph.is-a.dev/GNM-Studio/) · 个人维护 · 中文 README
+⭐ 74 · JavaScript · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/Saganaki22/GNM-Studio) · [官网](http://drbaph.is-a.dev/GNM-Studio/) · 个人维护 · 中文 README
 
 **本地优先的 Google GNM 头部创建与摄像头面捕动画桌面/网页工作室**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Saganaki22/GNM-Studio 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-07", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 63 --> 74
-    line [64, 65, 66, 67, 69, 70, 71, 73, 73]
+    title "Saganaki22/GNM-Studio 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-09", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 64 --> 75
+    line [65, 66, 67, 69, 70, 71, 73, 74]
 ```
 
-2026-11-26 64 → 2026-12-25 73（+9）
+2026-11-27 65 → 2026-12-26 74（+9）
 
 
 ---

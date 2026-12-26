@@ -1,6 +1,6 @@
 # DaniyalMughal1/moonlid
 
-⭐ 33 · Swift · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
+⭐ 34 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DaniyalMughal1/moonlid) · 个人维护
 
 **iPhone 端远程查看、对话与停止 Mac 上 coding agent 的工具**
 
@@ -45,13 +45,13 @@ Moonlid 提供 Mac 与 iPhone 之间的远程控制通道：iPhone 上可镜像 
 
 ```mermaid
 xychart-beta
-    title "DaniyalMughal1/moonlid 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
+    title "DaniyalMughal1/moonlid 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 27 --> 35
-    line [28, 31, 33, 34, 33]
+    line [28, 31, 33, 34, 33, 34]
 ```
 
-2026-12-18 28 → 2026-12-25 33（+5）
+2026-12-18 28 → 2026-12-26 34（+6）
 
 
 ---

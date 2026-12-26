@@ -1,6 +1,6 @@
 # Boom5426/Awesome-Weight-Space-Programming
 
-⭐ 49 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Weight-Space-Programming) · [官网](https://boom5426.github.io/Awesome-Weight-Space-Programming/) · 个人维护 · 中文 README
+⭐ 51 · HTML · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Boom5426/Awesome-Weight-Space-Programming) · [官网](https://boom5426.github.io/Awesome-Weight-Space-Programming/) · 个人维护 · 中文 README
 
 **面向研究者的权重空间编程论文精选清单（350+ 条，双语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Boom5426/Awesome-Weight-Space-Programming 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 48 --> 50
-    line [49, 49]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 48 --> 52
+    line [49, 51]
 ```
 
-2026-12-24 49 → 2026-12-25 49（+0）
+2026-12-24 49 → 2026-12-26 51（+2）
 
 
 ---

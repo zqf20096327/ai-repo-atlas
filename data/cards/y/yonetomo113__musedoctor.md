@@ -47,12 +47,12 @@ musedoctor 是一个仅依赖 Python 3 标准库的 CLI 工具，用于检查、
 ```mermaid
 xychart-beta
     title "yonetomo113/musedoctor 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

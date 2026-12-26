@@ -1,6 +1,6 @@
 # kunwarVivek/mcp-github-project-manager
 
-⭐ 107 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/kunwarVivek/mcp-github-project-manager) · [官网](https://github.com/kunwarVivek/mcp-github-project-manager#readme) · 个人维护
+⭐ 107 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kunwarVivek/mcp-github-project-manager) · [官网](https://github.com/kunwarVivek/mcp-github-project-manager#readme) · 个人维护
 
 **让 AI agent 在 GitHub Projects 上协作管理任务的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kunwarVivek/mcp-github-project-manager 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-26"]
     y-axis "stars" 104 --> 108
     line [105, 106, 107, 107]
 ```
 
-2026-11-26 105 → 2026-12-25 107（+2）
+2026-11-27 105 → 2026-12-26 107（+2）
 
 
 ---

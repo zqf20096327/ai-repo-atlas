@@ -1,6 +1,6 @@
 # johnnyliat/IP-Checkup
 
-⭐ 41 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/johnnyliat/IP-Checkup) · [官网](https://johnnyliat.github.io/IP-Checkup/) · 个人维护 · 中文 README
+⭐ 46 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/johnnyliat/IP-Checkup) · [官网](https://johnnyliat.github.io/IP-Checkup/) · 个人维护 · 中文 README
 
 **给普通用户的 IP 情报调查指令集：让联网 AI 出具可复核的 IP 验货报告**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "johnnyliat/IP-Checkup 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 24 --> 42
-    line [25, 41]
+    title "johnnyliat/IP-Checkup 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 48
+    line [25, 41, 46]
 ```
 
-2026-12-24 25 → 2026-12-25 41（+16）
+2026-12-24 25 → 2026-12-26 46（+21）
 
 
 ---

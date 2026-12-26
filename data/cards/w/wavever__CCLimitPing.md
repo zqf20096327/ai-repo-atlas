@@ -1,6 +1,6 @@
 # wavever/CCLimitPing
 
-⭐ 61 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wavever/CCLimitPing) · 个人维护 · 中文 README
+⭐ 62 · Go · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wavever/CCLimitPing) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 用户在限额窗口重置瞬间自动触发新窗口的 CLI 工具**
 
@@ -46,12 +46,12 @@ CCLimitPing 是一个 Go 编写的单二进制 CLI 工具：由于订阅的 5 �
 ```mermaid
 xychart-beta
     title "wavever/CCLimitPing 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 59 --> 62
-    line [60, 61, 61]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 59 --> 63
+    line [60, 61, 62]
 ```
 
-2026-11-26 60 → 2026-12-25 61（+1）
+2026-11-27 60 → 2026-12-26 62（+2）
 
 
 ---

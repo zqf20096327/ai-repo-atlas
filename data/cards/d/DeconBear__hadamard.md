@@ -1,6 +1,6 @@
 # DeconBear/hadamard
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DeconBear/hadamard) · [官网](https://deconbear.github.io/hadamard/) · 个人维护 · 中文 README
+⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DeconBear/hadamard) · [官网](https://deconbear.github.io/hadamard/) · 个人维护 · 中文 README
 
 **多智能体 TypeScript SDK/运行时：多会话协作与 CLI 桥接**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DeconBear/hadamard 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

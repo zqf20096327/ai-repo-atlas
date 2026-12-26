@@ -1,6 +1,6 @@
 # skywain/trip-planner-skill
 
-⭐ 55 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/skywain/trip-planner-skill) · 个人维护 · 中文 README
+⭐ 56 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/skywain/trip-planner-skill) · 个人维护 · 中文 README
 
 **给 coding agent 加载的旅行规划技能：产出可预订的逐小时行程页**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "skywain/trip-planner-skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 50 --> 56
-    line [51, 52, 51, 52, 53, 55]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-15", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 50 --> 57
+    line [52, 51, 52, 53, 55, 56]
 ```
 
-2026-11-26 51 → 2026-12-25 55（+4）
+2026-11-27 52 → 2026-12-26 56（+4）
 
 
 ---

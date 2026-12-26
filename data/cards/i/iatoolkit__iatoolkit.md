@@ -1,6 +1,6 @@
 # iatoolkit/iatoolkit
 
-⭐ 12 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/iatoolkit/iatoolkit) · [官网](https://www.iatoolkit.com) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iatoolkit/iatoolkit) · [官网](https://www.iatoolkit.com) · 组织维护
 
 **在企业私有环境构建多租户 AI 助手的开源框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iatoolkit/iatoolkit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

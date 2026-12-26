@@ -1,6 +1,6 @@
 # Mohammad-Hasan-Kaman/kaman-ai-translator
 
-⭐ 87 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
+⭐ 88 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Mohammad-Hasan-Kaman/kaman-ai-translator) · [官网](https://mhkaman.com) · 个人维护
 
 **面向波斯语等用户的整本 PDF/EPUB 书籍 AI 翻译桌面应用**
 
@@ -45,13 +45,13 @@ Windows 桌面应用，将整本或指定页范围的 PDF/EPUB 书籍在波斯�
 
 ```mermaid
 xychart-beta
-    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 71 --> 88
-    line [72, 73, 74, 75, 76, 77, 80, 82, 83, 86, 87]
+    title "Mohammad-Hasan-Kaman/kaman-ai-translator 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 71 --> 89
+    line [72, 73, 74, 75, 76, 77, 80, 82, 83, 86, 87, 88]
 ```
 
-2026-11-26 72 → 2026-12-25 87（+15）
+2026-11-27 72 → 2026-12-26 88（+16）
 
 
 ---

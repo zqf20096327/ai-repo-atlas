@@ -1,6 +1,6 @@
 # jiripolasek/RegistryEditor
 
-⭐ 34 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
+⭐ 33 · C# · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jiripolasek/RegistryEditor) · [官网](http://registryeditor.jiripolasek.com/) · 个人维护
 
 **现代 Windows 注册表编辑器：标签页浏览、撤销编辑、实时监控**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jiripolasek/RegistryEditor 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-26"]
     y-axis "stars" 28 --> 35
-    line [29, 31, 32, 33, 34, 34]
+    line [29, 31, 32, 33, 34, 33]
 ```
 
-2026-12-14 29 → 2026-12-25 34（+5）
+2026-12-14 29 → 2026-12-26 33（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # ZSeven-W/zode
 
-⭐ 27 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZSeven-W/zode) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZSeven-W/zode) · 个人维护 · 中文 README
 
 **终端 AI 编程助手 CLI：多模型接入、插件与沙箱执行**
 
@@ -46,12 +46,12 @@ Rust 编写的全屏 TUI 终端编程助手，读取代码、执行命令、搜�
 ```mermaid
 xychart-beta
     title "ZSeven-W/zode 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 25 --> 28
-    line [26, 27, 27]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 25 --> 29
+    line [26, 27, 28]
 ```
 
-2026-11-26 26 → 2026-12-25 27（+1）
+2026-11-27 26 → 2026-12-26 28（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Chleba/breadgin
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
 
 **Rust+CUDA 推理引擎，在 Ampere/Blackwell GPU 上服务三个模型家族**
 
@@ -40,6 +40,18 @@
 
 > L3: **Native Rust + CUDA inference engine for Ampere (`sm_80`) & Blackwell (`sm_120`).**
 > L16: - **Zero Python runtime:** A single compiled `breadgin` binary with native `sm_80` / `sm_120` SASS cubins (`cuobjdu
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Chleba/breadgin 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-25 7 → 2026-12-26 8（+1）
 
 
 ---

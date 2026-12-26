@@ -1,6 +1,6 @@
 # FudanDISC/J1Bench
 
-⭐ 18 · Python · 推送 2026-04-07 · [GitHub](https://github.com/FudanDISC/J1Bench) · [官网](https://j1bench.github.io/) · 组织维护 · 中文 README
+⭐ 19 · Python · 推送 2026-04-07 · [GitHub](https://github.com/FudanDISC/J1Bench) · [官网](https://j1bench.github.io/) · 组织维护 · 中文 README
 
 **法律 LLM 智能体交互式评测基准（环境+数据+评测）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FudanDISC/J1Bench 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

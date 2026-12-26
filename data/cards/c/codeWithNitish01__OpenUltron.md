@@ -1,10 +1,10 @@
 # codeWithNitish01/OpenUltron
 
-⭐ 3,810 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
+⭐ 4,345 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/codeWithNitish01/OpenUltron) · 个人维护
 
-**Windows/Android 语音 AI 助手：对话并代操作设备**
+**Windows/Android 语音 AI 助手：对话并代为操作设备**
 
-开源语音助手，覆盖 Windows 10/11 与 Android。通过唤醒词对话，提供语音识别、提醒、日历邮件读取、屏幕问答、摄像头视觉等；Pilot 模式用 AI 光标代点按、滚动和输入，发布/发送等风险操作前请求确认。模型来源支持免费 API key（NVIDIA/OpenRouter/Google）、Ollama 本地离线或手机端 Gemma；PC 与手机可经 Tailscale 二维码联动共享会话。安装依赖 uv 与 Node.js，Android 提供 APK 测试版。
+面向 Windows 10/11 与 Android 的开源语音助手，支持语音问答、提醒、日历/Gmail 读取、摄像头识物，以及 Pilot 模式——用 AI 光标代用户点击、滚动、输入；发帖、发送、购买、删除等风险操作前先询问确认。模型来源可选本地 Ollama/Gemma、OpenRouter/NVIDIA/Google 免费 key 或付费 key。PC 端需 uv、Node.js 源码安装；Android 提供 APK。作者标注为测试版本，无 Play Store/iOS 版。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- Pilot 模式代操作 Windows 应用与手机界面，风险操作前确认
-- Ollama 本地模型实现语音助手完全离线，本地视觉模型处理屏幕截图
-- PC 与手机 QR 码联动，经 Tailscale 共享 AI 与会话历史
-- Wake word 唤醒与 Voice ID 声纹识别，仅响应机主语音
+- Pilot 模式由 AI 读取屏幕控件并代为点击、滚动、输入，风险操作前需确认
+- PC 端离线唤醒词与语音识别，Voice ID 只响应机主声音
+- 三种模型方式：本机 Ollama/Gemma、OpenRouter/NVIDIA/Google 免费 key、自有付费 key
+- 手机与 PC 经 QR 码/Tailscale 连接，共享聊天历史
 
 ## 适用场景
 
-- 语音指挥 PC 完成打开应用、查邮件、写帖等日常操作
-- 让 AI 代为操作手机界面（滑动、点赞、发评论）
-- 无网络环境下用本地模型保持语音助手可用
-- 通过手机远程调用家中 PC 的 AI 能力
+- 语音向 PC/手机提问并让其代做操作
+- 让 Pilot 代为发帖、填表等屏幕操作
+- 隐私敏感场景下用本地模型全离线运行
+- 手机与 PC 共享同一助手会话
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `AI 助手` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: ### One free, open-source assistant for Windows and Android. Ask it anything out loud, or switch on **Pilot** and it
-> L116: |Works without internet|Not stated|**The voice assistant does** (local model). Pilot needs a model to plan clicks.
-> L183:                                    └──▶ Ollama (127.0.0.1:11434) ── local fallback + vision
+> L3: # Talk to your PC or your phone. It answers. Then it does the work.
+> L55: |**Pilot**: clicks or taps, scrolls and types in your apps|✅|✅ Android 11+|
+> L95: - **Three ways to think.** Your PC's brain, free keys from OpenRouter, NVIDIA or Google, or Google's Gemma on the p
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "codeWithNitish01/OpenUltron 星数(近 20 点)"
-    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 4190
-    line [4, 8, 10, 12, 13, 18, 47, 83, 159, 232, 367, 645, 1157, 1478, 1866, 2249, 2683, 3064, 3462, 3810]
+    title "codeWithNitish01/OpenUltron 星数(近 21 点)"
+    x-axis ["2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 4779
+    line [4, 8, 10, 12, 13, 18, 47, 83, 159, 232, 367, 645, 1157, 1478, 1866, 2249, 2683, 3064, 3462, 3810, 4345]
 ```
 
-2026-12-02 4 → 2026-12-25 3,810（+3,806）
+2026-12-02 4 → 2026-12-26 4,345（+4,341）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `bdd092c28237` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `44582058ca0c` · [字段定义](../../DATASET.md)*

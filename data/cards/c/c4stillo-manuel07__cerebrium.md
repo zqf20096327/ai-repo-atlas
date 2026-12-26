@@ -1,6 +1,6 @@
 # c4stillo-manuel07/cerebrium
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/c4stillo-manuel07/cerebrium) · [官网](https://c4stillo-manuel07.github.io/cerebrium/) · 个人维护
+⭐ 253 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/c4stillo-manuel07/cerebrium) · [官网](https://c4stillo-manuel07.github.io/cerebrium/) · 个人维护
 
 **面向 ML 工程师的 Cerebrium serverless GPU 推理平台参考页**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "c4stillo-manuel07/cerebrium 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 40 --> 199
-    line [53, 186]
+    title "c4stillo-manuel07/cerebrium 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 33 --> 273
+    line [53, 186, 253]
 ```
 
-2026-12-24 53 → 2026-12-25 186（+133）
+2026-12-24 53 → 2026-12-26 253（+200）
 
 
 ---

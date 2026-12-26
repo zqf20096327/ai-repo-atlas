@@ -43,12 +43,12 @@ README 内容为一篇图文教程：解释 2026-12-18 发布的 Gemini Helium �
 ```mermaid
 xychart-beta
     title "blatterjils-sketch/coregold-usdt-vcc-google-gemini-helium-1-dollar-charge-explained 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 8 --> 25
     line [9, 24, 24]
 ```
 
-2026-12-23 9 → 2026-12-25 24（+15）
+2026-12-23 9 → 2026-12-26 24（+15）
 
 
 ---

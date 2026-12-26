@@ -1,6 +1,6 @@
 # genkit-ai/skills
 
-⭐ 43 · Python · 推送 2026-12-17 · [GitHub](https://github.com/genkit-ai/skills) · 组织维护
+⭐ 44 · Python · 推送 2026-12-17 · [GitHub](https://github.com/genkit-ai/skills) · 组织维护
 
 **教 AI 编码 agent 用 Genkit 框架开发应用的技能包**
 
@@ -43,12 +43,12 @@ Genkit 官方维护的 Agent Skills 集合：为 AI 编码 agent 提供指令性
 ```mermaid
 xychart-beta
     title "genkit-ai/skills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 41 --> 44
-    line [42, 43, 43]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 41 --> 45
+    line [42, 43, 44]
 ```
 
-2026-11-26 42 → 2026-12-25 43（+1）
+2026-11-27 42 → 2026-12-26 44（+2）
 
 
 ---

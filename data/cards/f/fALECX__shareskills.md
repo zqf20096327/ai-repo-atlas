@@ -45,12 +45,12 @@ npm 全局安装的命令行工具，将 Cursor、Windsurf、Antigravity、Claud
 ```mermaid
 xychart-beta
     title "fALECX/shareskills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-26 23 → 2026-12-25 24（+1）
+2026-11-27 23 → 2026-12-26 24（+1）
 
 
 ---

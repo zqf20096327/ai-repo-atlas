@@ -1,6 +1,6 @@
 # AgenticDataBench/AgenticDataBench
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AgenticDataBench/AgenticDataBench) · [官网](https://agenticdatabench.github.io) · 组织维护 · 中文 README
 
 **面向研究者的数据科学 agent 基准评测集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "AgenticDataBench/AgenticDataBench 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-12-16 46 → 2026-12-25 46（+0）
+2026-12-16 46 → 2026-12-26 46（+0）
 
 
 ---

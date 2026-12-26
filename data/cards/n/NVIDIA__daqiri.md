@@ -1,6 +1,6 @@
 # NVIDIA/daqiri
 
-⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/daqiri) · [官网](https://www.holoscan.org/daqiri/) · 组织维护
+⭐ 59 · C++ · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/NVIDIA/daqiri) · [官网](https://www.holoscan.org/daqiri/) · 组织维护
 
 **面向开发者的实时传感器数据采集库，直连 NVIDIA GPU 处理**
 
@@ -45,13 +45,13 @@ DAQIRI（Data Acquisition for Integrated Real-time Instruments）提供用户态
 
 ```mermaid
 xychart-beta
-    title "NVIDIA/daqiri 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 53 --> 59
-    line [54, 55, 56, 57, 58, 58]
+    title "NVIDIA/daqiri 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 54 --> 60
+    line [55, 56, 57, 58, 59]
 ```
 
-2026-11-26 54 → 2026-12-25 58（+4）
+2026-11-27 55 → 2026-12-26 59（+4）
 
 
 ---

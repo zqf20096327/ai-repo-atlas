@@ -1,6 +1,6 @@
 # Morrowmake/dsv41-flash-cmp170hx-recipe
 
-⭐ 41 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Morrowmake/dsv41-flash-cmp170hx-recipe) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Morrowmake/dsv41-flash-cmp170hx-recipe) · 个人维护
 
 **在 4 张 CMP 170HX 上运行 DeepSeek 模型的部署方案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Morrowmake/dsv41-flash-cmp170hx-recipe 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 37 --> 42
-    line [38, 39, 41, 41]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 37 --> 43
+    line [38, 39, 41, 42]
 ```
 
-2026-11-26 38 → 2026-12-25 41（+3）
+2026-11-27 38 → 2026-12-26 42（+4）
 
 
 ---

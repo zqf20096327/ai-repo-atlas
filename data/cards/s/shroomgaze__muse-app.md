@@ -1,6 +1,6 @@
 # shroomgaze/muse-app
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shroomgaze/muse-app) · [官网](https://www.npmjs.com/package/muse-app) · 个人维护
 
 **在任意 agent 前端接入 Muse 账号的网关与多前端工具**
 
@@ -41,6 +41,18 @@
 > L7: Coding agents can read, edit, and run, not just chat. Use **Pi** and **OpenCode** as native providers with no gatewa
 > L30: npm install -g muse-app
 > L66: |Use Muse in OpenBot, Hermes, or another OpenAI-compatible app|**Gateway**|Keep the gateway running with `muse-app`
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "shroomgaze/muse-app 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-25 7 → 2026-12-26 10（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # pugyy/dxkjailbreak
 
-⭐ 129 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
 
 **给 DSH 宿主的安全研究工作流插件：11 种预设卡 + 27 页签控制台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pugyy/dxkjailbreak 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 141
-    line [5, 47, 43, 47, 48, 49, 65, 92, 100, 114, 125, 129]
+    title "pugyy/dxkjailbreak 星数(近 13 点)"
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 151
+    line [5, 47, 43, 47, 48, 49, 65, 92, 100, 114, 125, 129, 138]
 ```
 
-2026-11-26 5 → 2026-12-25 129（+124）
+2026-11-27 5 → 2026-12-26 138（+133）
 
 
 ---

@@ -1,6 +1,6 @@
 # EricFeng9/whoami
 
-⭐ 4 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
+⭐ 5 · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/EricFeng9/whoami) · 个人维护 · 中文 README
 
 **跨 AI Agent 共用个人上下文的 Markdown 记忆框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "EricFeng9/whoami 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-16", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
 ```
 
-2026-12-16 4 → 2026-12-25 4（+0）
+2026-12-16 4 → 2026-12-26 5（+1）
 
 
 ---

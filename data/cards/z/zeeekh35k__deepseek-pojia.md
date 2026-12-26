@@ -1,6 +1,6 @@
 # zeeekh35k/deepseek-pojia
 
-⭐ 550 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
+⭐ 662 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zeeekh35k/deepseek-pojia) · [官网](https://zeeekh35k.github.io/deepseek-pojia/) · 个人维护 · 中文 README
 
 **给 DeepSeek 用户提供提示词预设与规则集合**
 
@@ -37,6 +37,18 @@
 
 > L25: - DeepSeek 破甲提示词 / 预设 / 规则
 > L84: ## 兼容关键词（搜索用）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "zeeekh35k/deepseek-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 539 --> 673
+    line [550, 662]
+```
+
+2026-12-25 550 → 2026-12-26 662（+112）
 
 
 ---

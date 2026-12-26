@@ -1,6 +1,6 @@
 # caxue1987/cherry-audio-voltage-modular-core
 
-⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/caxue1987/cherry-audio-voltage-modular-core) · [官网](https://caxue1987.github.io/cherry-audio-voltage-modular-core/) · 个人维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/caxue1987/cherry-audio-voltage-modular-core) · [官网](https://caxue1987.github.io/cherry-audio-voltage-modular-core/) · 个人维护
 
 **Voltage Modular Core 的 Windows 用户经验参考页，服务声音设计者**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "caxue1987/cherry-audio-voltage-modular-core 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 29 --> 188
-    line [42, 175]
+    title "caxue1987/cherry-audio-voltage-modular-core 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 282
+    line [42, 175, 261]
 ```
 
-2026-12-24 42 → 2026-12-25 175（+133）
+2026-12-24 42 → 2026-12-26 261（+219）
 
 
 ---

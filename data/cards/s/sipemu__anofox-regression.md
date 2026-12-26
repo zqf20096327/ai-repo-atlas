@@ -1,6 +1,6 @@
 # sipemu/anofox-regression
 
-⭐ 10 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sipemu/anofox-regression) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-16 · [GitHub](https://github.com/sipemu/anofox-regression) · 个人维护
 
 **Rust 回归分析统计库：带完整统计推断的 sklearn 风格估计器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sipemu/anofox-regression 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

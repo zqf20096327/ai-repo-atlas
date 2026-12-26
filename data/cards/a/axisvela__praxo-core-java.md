@@ -46,12 +46,12 @@ PRAXO-CORE 契约的 Java 实现，以 Maven 包（com.axisvela:praxo-core）发
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-java 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-24", "2026-12-26"]
     y-axis "stars" 3 --> 10
     line [4, 6, 9, 9]
 ```
 
-2026-11-26 4 → 2026-12-25 9（+5）
+2026-11-27 4 → 2026-12-26 9（+5）
 
 
 ---

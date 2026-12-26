@@ -40,6 +40,18 @@
 > L3: A ComfyUI node that resizes any image to fit your model's resolution rules: a minimum size, a maximum size, and dime
 > L74: - Built on the ComfyUI v3 node API (`comfy_api.latest`).
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "EnragedAntelope/ComfyUI-ConstrainResolution 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-25 13 → 2026-12-26 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b498cfb70345` · [字段定义](../../DATASET.md)*

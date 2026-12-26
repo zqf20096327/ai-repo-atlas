@@ -1,6 +1,6 @@
 # congyuemao/sumi
 
-⭐ 3 · Rust · MIT · 推送 2026-12-18 · [GitHub](https://github.com/congyuemao/sumi) · [官网](https://congyuemao.github.io/sumi/) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/congyuemao/sumi) · [官网](https://congyuemao.github.io/sumi/) · 个人维护 · 中文 README
 
 **带 SAI 2 风格工作流的 Windows 绘画软件，AI 可通过 MCP 持笔作画**
 
@@ -39,6 +39,18 @@
 
 > L29: A built-in MCP server with 77 tools lets AI assistants make canvases, paint strokes, manage layers and read and wri
 > L12: MCP built in
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "congyuemao/sumi 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

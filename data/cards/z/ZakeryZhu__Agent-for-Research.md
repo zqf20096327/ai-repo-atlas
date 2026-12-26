@@ -1,6 +1,6 @@
 # ZakeryZhu/Agent-for-Research
 
-⭐ 98 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
+⭐ 110 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZakeryZhu/Agent-for-Research) · 个人维护 · 中文 README
 
 **面向 Zotero 用户的 AI 科研助手插件：查文献、读 PDF、核来源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZakeryZhu/Agent-for-Research 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 73 --> 100
-    line [75, 84, 98]
+    title "ZakeryZhu/Agent-for-Research 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 72 --> 113
+    line [75, 84, 98, 110]
 ```
 
-2026-12-23 75 → 2026-12-25 98（+23）
+2026-12-23 75 → 2026-12-26 110（+35）
 
 
 ---

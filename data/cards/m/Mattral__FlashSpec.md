@@ -1,6 +1,6 @@
 # Mattral/FlashSpec
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
+⭐ 27 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mattral/FlashSpec) · [官网](https://pypi.org/project/flashspec/) · 个人维护
 
 **为 HuggingFace 因果语言模型提供无损投机解码推理库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Mattral/FlashSpec 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-26"]
     y-axis "stars" 16 --> 30
     line [17, 22, 26, 28, 29, 28, 27, 28, 27, 27]
 ```
 
-2026-11-26 17 → 2026-12-25 27（+10）
+2026-11-27 17 → 2026-12-26 27（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # HUNT-001/ai-chip-design-platform
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 组织维护
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/HUNT-001/ai-chip-design-platform) · 组织维护
 
 **RISC-V RTL 多智能体验证平台，附验证结论可信度研究轨道**
 
@@ -45,12 +45,12 @@ AVA 读取 RTL 后运行语义分析、生成 testbench、将设计与 Spike ISS
 ```mermaid
 xychart-beta
     title "HUNT-001/ai-chip-design-platform 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-24", "2026-12-26"]
     y-axis "stars" 11 --> 16
     line [12, 13, 15, 15]
 ```
 
-2026-11-26 12 → 2026-12-25 15（+3）
+2026-11-27 12 → 2026-12-26 15（+3）
 
 
 ---

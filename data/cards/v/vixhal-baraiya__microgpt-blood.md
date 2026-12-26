@@ -1,6 +1,6 @@
 # vixhal-baraiya/microgpt-blood
 
-⭐ 29 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
+⭐ 97 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
 
 **纯 Blood 语言零依赖实现的字符级 GPT 训练与生成**
 
@@ -39,6 +39,18 @@
 
 > L6: A character-level transformer with forward pass, backprop, Adam and
 > L8: names in under a second and generates new ones.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vixhal-baraiya/microgpt-blood 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 103
+    line [29, 97]
+```
+
+2026-12-25 29 → 2026-12-26 97（+68）
 
 
 ---

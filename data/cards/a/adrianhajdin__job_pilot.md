@@ -1,6 +1,6 @@
 # adrianhajdin/job_pilot
 
-⭐ 143 · TypeScript · 推送 2026-06-06 · [GitHub](https://github.com/adrianhajdin/job_pilot) · [官网](https://jsmastery.com) · 组织维护
+⭐ 144 · TypeScript · 推送 2026-06-06 · [GitHub](https://github.com/adrianhajdin/job_pilot) · [官网](https://jsmastery.com) · 组织维护
 
 **求职者用的 AI Agent：自动找工作、打分匹配并定制简历**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adrianhajdin/job_pilot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 142 --> 144
-    line [143, 143]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 142 --> 145
+    line [143, 144]
 ```
 
-2026-11-26 143 → 2026-12-25 143（+0）
+2026-11-27 143 → 2026-12-26 144（+1）
 
 
 ---

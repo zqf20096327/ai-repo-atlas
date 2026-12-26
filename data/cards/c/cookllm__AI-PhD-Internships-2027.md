@@ -1,6 +1,6 @@
 # cookllm/AI-PhD-Internships-2027
 
-⭐ 17 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
+⭐ 17 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cookllm/AI-PhD-Internships-2027) · [官网](https://cookllm.com/en/jobs/board?utm_source=github&utm_medium=readme&utm_campaign=phd-internships&utm_content=about) · 个人维护
 
 **面向 PhD 求职者的 2027 AI/ML 研究实习岗位清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cookllm/AI-PhD-Internships-2027 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 6 --> 18
     line [7, 9, 10, 12, 11, 13, 14, 16, 17, 17]
 ```
 
-2026-11-26 7 → 2026-12-25 17（+10）
+2026-11-27 7 → 2026-12-26 17（+10）
 
 
 ---

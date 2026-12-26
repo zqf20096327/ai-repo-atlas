@@ -45,12 +45,12 @@ Retab 提供文档处理平台及 Python/Node/Go SDK：基于 LLM 读取文档�
 ```mermaid
 xychart-beta
     title "retab-dev/retab 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 45 --> 47
     line [46, 46]
 ```
 
-2026-11-26 46 → 2026-12-25 46（+0）
+2026-11-27 46 → 2026-12-26 46（+0）
 
 
 ---

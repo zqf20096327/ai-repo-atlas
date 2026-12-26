@@ -1,6 +1,6 @@
 # wrab12/awesome-spatial-transcriptomics
 
-⭐ 64 · CC0-1.0 · 推送 2026-10-19 · [GitHub](https://github.com/wrab12/awesome-spatial-transcriptomics) · 个人维护
+⭐ 65 · CC0-1.0 · 推送 2026-10-19 · [GitHub](https://github.com/wrab12/awesome-spatial-transcriptomics) · 个人维护
 
 **空间转录组学与单细胞分析的资源策展清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wrab12/awesome-spatial-transcriptomics 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-12", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 60 --> 65
-    line [61, 62, 63, 64, 64]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-12", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 60 --> 66
+    line [61, 62, 63, 64, 65]
 ```
 
-2026-11-26 61 → 2026-12-25 64（+3）
+2026-11-27 61 → 2026-12-26 65（+4）
 
 
 ---

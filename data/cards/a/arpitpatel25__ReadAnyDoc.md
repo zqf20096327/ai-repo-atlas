@@ -1,6 +1,6 @@
 # arpitpatel25/ReadAnyDoc
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护 · 中文 README
+⭐ 28 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/arpitpatel25/ReadAnyDoc) · [官网](https://readanydoc.com) · 个人维护 · 中文 README
 
 **开源文档解析与 IDP 库：带引用的 Reducto 替代**
 
@@ -46,12 +46,12 @@ ReadAnyDoc 用视觉模型逐页读取 PDF、扫描件、照片或 Office 文件
 ```mermaid
 xychart-beta
     title "arpitpatel25/ReadAnyDoc 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 10 --> 29
     line [11, 12, 13, 26, 27, 28, 28]
 ```
 
-2026-11-26 11 → 2026-12-25 28（+17）
+2026-11-27 11 → 2026-12-26 28（+17）
 
 
 ---

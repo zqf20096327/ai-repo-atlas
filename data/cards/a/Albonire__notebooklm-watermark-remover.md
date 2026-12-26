@@ -1,6 +1,6 @@
 # Albonire/notebooklm-watermark-remover
 
-⭐ 84 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Albonire/notebooklm-watermark-remover) · 个人维护 · 中文 README
+⭐ 85 · Python · MIT · 推送 2026-09-15 · [GitHub](https://github.com/Albonire/notebooklm-watermark-remover) · 个人维护 · 中文 README
 
 **去除 NotebookLM 导出文件中水印的 Python 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Albonire/notebooklm-watermark-remover 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 82 --> 85
-    line [83, 84]
+    title "Albonire/notebooklm-watermark-remover 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 82 --> 86
+    line [83, 84, 85]
 ```
 
-2026-11-26 83 → 2026-12-25 84（+1）
+2026-11-27 83 → 2026-12-26 85（+2）
 
 
 ---

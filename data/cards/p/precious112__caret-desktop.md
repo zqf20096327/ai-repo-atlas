@@ -1,6 +1,6 @@
 # precious112/caret-desktop
 
-⭐ 56 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/precious112/caret-desktop) · [官网](https://caretai.cloud) · 个人维护
+⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-10-18 · [GitHub](https://github.com/precious112/caret-desktop) · [官网](https://caretai.cloud) · 个人维护
 
 **本地运行的桌面设计画布：在代码渲染的页面上直接改设计并写回源文件**
 
@@ -47,13 +47,13 @@ Electron 桌面应用，把仓库中的页面渲染为可交互画布：右键�
 
 ```mermaid
 xychart-beta
-    title "precious112/caret-desktop 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 52 --> 57
-    line [53, 54, 55, 56, 56]
+    title "precious112/caret-desktop 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 53 --> 58
+    line [54, 55, 56, 57]
 ```
 
-2026-11-26 53 → 2026-12-25 56（+3）
+2026-11-27 54 → 2026-12-26 57（+3）
 
 
 ---

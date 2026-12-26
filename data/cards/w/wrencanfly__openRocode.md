@@ -1,6 +1,6 @@
 # wrencanfly/openRocode
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/wrencanfly/openRocode) · 个人维护
+⭐ 13 · Python · Apache-2.0 · 推送 2026-11-19 · [GitHub](https://github.com/wrencanfly/openRocode) · 个人维护
 
 **让多模态模型以像素点击和代码驱动机器人的 agent harness**
 
@@ -47,12 +47,12 @@ openRocode 是一个开源 agent harness，把机器人控制转化为'3D comput
 ```mermaid
 xychart-beta
     title "wrencanfly/openRocode 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

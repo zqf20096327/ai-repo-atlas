@@ -1,6 +1,6 @@
 # JerryXiong/agy-bot
 
-⭐ 75 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
+⭐ 76 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
 
 **面向 Google AI 订阅者的 macOS/iPhone/Web 多 Agent 消息客户端**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JerryXiong/agy-bot 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 48 --> 77
-    line [50, 69, 75, 75]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 48 --> 78
+    line [50, 69, 75, 76]
 ```
 
-2026-12-21 50 → 2026-12-25 75（+25）
+2026-12-21 50 → 2026-12-26 76（+26）
 
 
 ---

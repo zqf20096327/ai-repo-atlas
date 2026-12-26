@@ -1,6 +1,6 @@
 # wuwangzhang1216/ora
 
-⭐ 68 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
+⭐ 69 · Swift · MIT · 推送 2026-12-20 · [GitHub](https://github.com/wuwangzhang1216/ora) · [官网](https://main.d1cdtuylr567og.amplifyapp.com/) · 个人维护
 
 **给 macOS 用户的菜单栏实时语音翻译应用**
 
@@ -45,12 +45,12 @@ Ora 是运行于 Apple Silicon Mac 的菜单栏应用，对会议、视频与对
 ```mermaid
 xychart-beta
     title "wuwangzhang1216/ora 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-25"]
-    y-axis "stars" 64 --> 69
-    line [65, 66, 67, 68]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 65 --> 70
+    line [66, 67, 68, 69]
 ```
 
-2026-11-26 65 → 2026-12-25 68（+3）
+2026-11-27 66 → 2026-12-26 69（+3）
 
 
 ---

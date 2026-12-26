@@ -1,6 +1,6 @@
 # Nano-Collective/nanotune
 
-⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Nano-Collective/nanotune) · [官网](https://nanocollective.org) · 组织维护
+⭐ 42 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Nano-Collective/nanotune) · [官网](https://nanocollective.org) · 组织维护
 
 **面向开发者的 Apple Silicon 小模型交互式微调 CLI**
 
@@ -45,12 +45,12 @@ Nano Collective 开发的命令行工具，用于在 Apple Silicon 上微调小�
 ```mermaid
 xychart-beta
     title "Nano-Collective/nanotune 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 41 --> 43
     line [42, 42]
 ```
 
-2026-11-26 42 → 2026-12-25 42（+0）
+2026-11-27 42 → 2026-12-26 42（+0）
 
 
 ---

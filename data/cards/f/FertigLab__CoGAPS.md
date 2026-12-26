@@ -46,12 +46,12 @@ CoGAPS（Coordinated Gene Activity in Pattern Sets）实现贝叶斯 MCMC 矩阵
 ```mermaid
 xychart-beta
     title "FertigLab/CoGAPS 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 73 --> 75
     line [74, 74]
 ```
 
-2026-11-26 74 → 2026-12-25 74（+0）
+2026-11-27 74 → 2026-12-26 74（+0）
 
 
 ---

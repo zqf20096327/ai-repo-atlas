@@ -41,6 +41,18 @@
 > L31: ### 兼容 Image 接口
 > L43: curl http://127.0.0.1:8080/v1/chat/completions \
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "k8scat/flux-api 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 25
+    line [24, 24]
+```
+
+2026-12-25 24 → 2026-12-26 24（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1e04d454c7c5` · [字段定义](../../DATASET.md)*

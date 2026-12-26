@@ -1,6 +1,6 @@
 # traceopt-ai/traceml
 
-⭐ 191 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/traceopt-ai/traceml) · [官网](https://traceopt.ai/) · 组织维护
+⭐ 191 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/traceopt-ai/traceml) · [官网](https://traceopt.ai/) · 组织维护
 
 **诊断 PyTorch 训练缓慢原因、对比运行并拦截性能回退的观测工具**
 
@@ -46,13 +46,13 @@ TraceML 拆解训练步耗时，识别瓶颈类型（输入受限、H2D 传输�
 
 ```mermaid
 xychart-beta
-    title "traceopt-ai/traceml 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-11-27", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 188 --> 192
-    line [189, 190, 191, 191]
+    title "traceopt-ai/traceml 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 189 --> 192
+    line [190, 191, 191]
 ```
 
-2026-11-25 189 → 2026-12-25 191（+2）
+2026-11-27 190 → 2026-12-26 191（+1）
 
 
 ---

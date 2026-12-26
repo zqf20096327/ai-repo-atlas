@@ -1,6 +1,6 @@
 # liyaoxin0324/ai-hot-desk
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liyaoxin0324/ai-hot-desk) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liyaoxin0324/ai-hot-desk) · 个人维护 · 中文 README
 
 **Windows 本地桌面 AI 资讯聚合助手：采集 RSS 与公众号并生成精选日报**
 
@@ -39,6 +39,18 @@
 
 > L3: 一款开箱即用的 **Windows 本地桌面软件**：自动聚合 **124 个 AI 资讯 RSS 源** 和你关注的 **微信公众号**，调用 **DeepSeek API** 进行相关性打分、精选和中文摘要，并支持一键生成每日 
 > L5: 纯本地运行、数据存本地 SQLite，不依赖服务器、Docker 或虚拟机；运行仅依赖 Python 标准库（tkinter 界面），不装 Python 也能直接下载 exe 使用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liyaoxin0324/ai-hot-desk 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

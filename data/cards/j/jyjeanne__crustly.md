@@ -1,6 +1,6 @@
 # jyjeanne/crustly
 
-⭐ 30 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
+⭐ 30 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
 
 **Rust 编写的终端 AI 编码助手，支持本地 LLM 保隐私**
 
@@ -47,12 +47,12 @@ Rust 编写的终端 AI 编码助手：读取代码、编辑文件、执行命�
 ```mermaid
 xychart-beta
     title "jyjeanne/crustly 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 28 → 2026-12-26 30（+2）
 
 
 ---

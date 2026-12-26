@@ -1,6 +1,6 @@
 # ZSeven-W/op-studio
 
-⭐ 7,999 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
+⭐ 8,052 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
 
 **给设计师与开发者的开源 AI 编辑器：界面设计、原型与可编辑 3D**
 
@@ -46,13 +46,13 @@ Rust 编写、支持原生桌面与 WebAssembly 的矢量设计编辑器（前�
 
 ```mermaid
 xychart-beta
-    title "ZSeven-W/op-studio 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 7668 --> 8029
-    line [7698, 7815, 7861, 7913, 7999]
+    title "ZSeven-W/op-studio 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7663 --> 8087
+    line [7698, 7815, 7861, 7913, 7999, 8052]
 ```
 
-2026-12-21 7,698 → 2026-12-25 7,999（+301）
+2026-12-21 7,698 → 2026-12-26 8,052（+354）
 
 
 ---

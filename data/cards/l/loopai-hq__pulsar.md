@@ -1,6 +1,6 @@
 # loopai-hq/pulsar
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
+⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
 
 **Mac 上本地运行 Qwen/Glimmer/Inkling 模型的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "loopai-hq/pulsar 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-14", "2026-12-26"]
     y-axis "stars" 13 --> 23
     line [14, 15, 16, 21, 22, 22]
 ```
 
-2026-11-26 14 → 2026-12-25 22（+8）
+2026-11-27 14 → 2026-12-26 22（+8）
 
 
 ---

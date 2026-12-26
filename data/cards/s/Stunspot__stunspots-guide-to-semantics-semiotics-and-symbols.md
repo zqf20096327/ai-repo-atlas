@@ -1,6 +1,6 @@
 # Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols
 
-⭐ 10 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) · [官网](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) · [官网](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) · 个人维护
 
 **面向模型与 RAG 系统的语义学-符号学知识手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols 星数(近 2 点)"
-    x-axis ["2026-11-28", "2026-12-25"]
+    x-axis ["2026-11-28", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-28 10 → 2026-12-25 10（+0）
+2026-11-28 10 → 2026-12-26 10（+0）
 
 
 ---

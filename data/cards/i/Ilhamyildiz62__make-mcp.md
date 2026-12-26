@@ -1,6 +1,6 @@
 # Ilhamyildiz62/make-mcp
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ilhamyildiz62/make-mcp) · [官网](https://ilhamyildiz62.github.io/make-mcp/) · 个人维护
+⭐ 264 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Ilhamyildiz62/make-mcp) · [官网](https://ilhamyildiz62.github.io/make-mcp/) · 个人维护
 
 **面向 Windows 开发者的 MCP 服务器构建工具集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Ilhamyildiz62/make-mcp 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 196
-    line [42, 182]
+    title "Ilhamyildiz62/make-mcp 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 286
+    line [42, 182, 264]
 ```
 
-2026-12-24 42 → 2026-12-25 182（+140）
+2026-12-24 42 → 2026-12-26 264（+222）
 
 
 ---

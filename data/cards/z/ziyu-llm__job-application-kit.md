@@ -1,6 +1,6 @@
 # ziyu-llm/job-application-kit
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ziyu-llm/job-application-kit) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ziyu-llm/job-application-kit) · 个人维护 · 中文 README
 
 **帮应届生投递 AI 岗位的 Chrome 插件：收岗位、改简历、填网申、练面试**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ziyu-llm/job-application-kit 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

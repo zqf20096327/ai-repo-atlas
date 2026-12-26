@@ -1,6 +1,6 @@
 # dtkmn/mcp-zap-server
 
-⭐ 72 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
+⭐ 72 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dtkmn/mcp-zap-server) · [官网](https://danieltse.org/mcp-zap-server/) · 个人维护
 
 **给 AI 客户端自托管 ZAP 网络安全扫描的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dtkmn/mcp-zap-server 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 70 --> 73
     line [71, 72, 71, 72, 72]
 ```
 
-2026-11-26 71 → 2026-12-25 72（+1）
+2026-11-27 71 → 2026-12-26 72（+1）
 
 
 ---

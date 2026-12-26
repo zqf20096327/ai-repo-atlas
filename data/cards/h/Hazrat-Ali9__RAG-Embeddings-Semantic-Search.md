@@ -1,6 +1,6 @@
 # Hazrat-Ali9/RAG-Embeddings-Semantic-Search
 
-⭐ 59 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · [官网](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · 个人维护
+⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · [官网](https://github.com/Hazrat-Ali9/RAG-Embeddings-Semantic-Search) · 个人维护
 
 **面向工程师的 RAG/嵌入/语义检索知识库与学习路线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/RAG-Embeddings-Semantic-Search 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 54 --> 60
-    line [55, 56, 57, 58, 59, 59]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 54 --> 65
+    line [55, 56, 57, 58, 59, 64]
 ```
 
-2026-12-13 55 → 2026-12-25 59（+4）
+2026-12-13 55 → 2026-12-26 64（+9）
 
 
 ---

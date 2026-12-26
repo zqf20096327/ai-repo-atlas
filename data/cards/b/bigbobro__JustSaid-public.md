@@ -1,6 +1,6 @@
 # bigbobro/JustSaid-public
 
-⭐ 15 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigbobro/JustSaid-public) · 个人维护 · 中文 README
+⭐ 16 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigbobro/JustSaid-public) · 个人维护 · 中文 README
 
 **给 macOS 用户本机实时转写并整理会议记录的工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "bigbobro/JustSaid-public 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 12 --> 16
-    line [13, 14, 15, 15]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 12 --> 17
+    line [13, 14, 15, 16]
 ```
 
-2026-11-26 13 → 2026-12-25 15（+2）
+2026-11-27 13 → 2026-12-26 16（+3）
 
 
 ---

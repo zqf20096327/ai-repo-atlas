@@ -1,6 +1,6 @@
 # yyexee/dsh-go
 
-⭐ 485 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
+⭐ 551 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yyexee/dsh-go) · [官网](https://yyexee.github.io/dsh-go/) · 个人维护
 
 **在手机上运行或远程控制电脑端 DSH 会话的客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "yyexee/dsh-go 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 461 --> 487
-    line [463, 481, 485]
+    title "yyexee/dsh-go 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 455 --> 559
+    line [463, 481, 485, 551]
 ```
 
-2026-12-23 463 → 2026-12-25 485（+22）
+2026-12-23 463 → 2026-12-26 551（+88）
 
 
 ---

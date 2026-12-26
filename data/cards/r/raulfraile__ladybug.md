@@ -40,6 +40,18 @@
 > L3: Simple PHP variable dumper: a readable replacement for `var_dump()` and `print_r()`.
 > L7: - Token-efficient exports (TOON and a compact notation) to paste dumps into AI tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "raulfraile/ladybug 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 435 --> 437
+    line [436, 436]
+```
+
+2026-12-25 436 → 2026-12-26 436（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ed1df0d1ae75` · [字段定义](../../DATASET.md)*

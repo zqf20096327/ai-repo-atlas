@@ -1,10 +1,10 @@
 # web-casa/divemakeup
 
-⭐ 1,431 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
+⭐ 1,472 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/web-casa/divemakeup) · [官网](https://dive.makeup) · 组织维护 · 中文 README
 
-**跨平台开源桌面 AI Computer Use 伴生工具，语音指令操控桌面**
+**开源跨平台桌面视觉 AI 代理：语音指令操控并讲解电脑操作**
 
-纯 Go 编写的跨平台桌面 AI 伴生工具，支持 macOS 14+/Windows 10-11/Linux（Wayland 与 X11），通过语音与屏幕标注让 AI 观察并执行桌面操作。采用 BYOK 模式接入多家模型与 5 种本地推理后端，内置 4 级安全模式、隔离审批进程、0-LLM 确定性撤销，并提供 13 个 Ed25519 签名的桌面技能与 MCP 2.0 接口。内存占用约 30 MB，默认只读，经 7 个隔离进程拆分架构。
+以纯 Go 编写的桌面 Computer Use 伴侣应用，约 30 MB 内存、无 Electron。用户通过实时语音下达指令，应用经截图感知桌面并执行或演示操作，默认只读，提供 4 档安全模式、独立审批进程与 0-LLM 撤销。模型采用 BYOK：支持 Qwen、Gemini Live、OpenAI 等云 API 及 5 种本地引擎（内置 llama-server、Ollama、LM Studio、Lemonade、oMLX），并通过 MCP 2.0 供外部客户端接入。支持 13 个 Ed25519 签名的可视化技能与原生回放审计。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- 纯 Go + 原生 GPU 渲染，约 30 MB 内存，无 Electron
-- BYOK 多模型接入（Qwen Omni、Gemini Live、OpenAI 等）与 5 后端本地引擎
-- 4 级安全模式、独立审批进程与 0-LLM LIFO 撤销
-- 13 个签名桌面技能与 MCP 2.0（stdio + HTTP/SSE）
+- 跨平台（macOS 14+/Windows 10/11/Linux Wayland & X11）安装包，纯 Go 约 30 MB 内存
+- BYOK 多模型：云端 API 与 5 后端本地引擎
+- 4 模式安全控制、隔离审批进程与 0-LLM 确定性撤销
+- 13 个官方签名桌面技能与 MCP 2.0（stdio + HTTP/SSE）
 
 ## 适用场景
 
-- 用语音让 AI 代为执行桌面操作并逐步确认
-- 以只读模式让 AI 讲解屏幕上的操作步骤
-- 通过 MCP 把桌面控制能力接入其他 agent 客户端
+- 用语音让 AI 代理替我操作桌面应用
+- 需要本地模型离线驱动桌面自动化
+- 通过 MCP 把桌面控制能力接入 Claude/Cursor 等客户端
+- 希望每步操作可审计回放并随时撤销
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -45,14 +46,14 @@
 
 ```mermaid
 xychart-beta
-    title "web-casa/divemakeup 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 44 --> 1557
-    line [170, 674, 987, 1167, 1295, 1335, 1386, 1431]
+    title "web-casa/divemakeup 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 40 --> 1602
+    line [170, 674, 987, 1167, 1295, 1335, 1386, 1431, 1472]
 ```
 
-2026-12-18 170 → 2026-12-25 1,431（+1,261）
+2026-12-18 170 → 2026-12-26 1,472（+1,302）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6c1e5fff9044` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9a56ee0da5e3` · [字段定义](../../DATASET.md)*

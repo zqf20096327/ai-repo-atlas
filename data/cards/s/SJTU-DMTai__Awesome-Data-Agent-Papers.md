@@ -1,6 +1,6 @@
 # SJTU-DMTai/Awesome-Data-Agent-Papers
 
-⭐ 67 · Python · 推送 2026-07-31 · [GitHub](https://github.com/SJTU-DMTai/Awesome-Data-Agent-Papers) · 组织维护 · 中文 README
+⭐ 68 · Python · 推送 2026-07-31 · [GitHub](https://github.com/SJTU-DMTai/Awesome-Data-Agent-Papers) · 组织维护 · 中文 README
 
 **LLM 数据 agent 论文策展清单：306 篇，覆盖数据全生命周期**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SJTU-DMTai/Awesome-Data-Agent-Papers 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 65 --> 69
+    line [66, 67, 68]
 ```
 
-2026-11-26 66 → 2026-12-25 67（+1）
+2026-11-27 66 → 2026-12-26 68（+2）
 
 
 ---

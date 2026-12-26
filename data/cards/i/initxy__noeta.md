@@ -1,6 +1,6 @@
 # initxy/noeta
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/initxy/noeta) · [官网](https://initxy.github.io/noeta/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **自托管的 Claude Code 兼容编码 agent，多 worker 运行**
 
@@ -11,7 +11,7 @@ noeta 是一个可自托管的编码 agent：对模型呈现 Claude Code 的工�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

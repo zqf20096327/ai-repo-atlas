@@ -1,6 +1,6 @@
 # morethanrealio/brambit
 
-⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/morethanrealio/brambit) · 组织维护
+⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/morethanrealio/brambit) · 组织维护
 
 **自托管多用户个人 AI 助手引擎，支持网页与多渠道聊天**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "morethanrealio/brambit 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-24", "2026-11-29", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-23 24 → 2026-12-25 25（+1）
+2026-11-24 24 → 2026-12-26 25（+1）
 
 
 ---

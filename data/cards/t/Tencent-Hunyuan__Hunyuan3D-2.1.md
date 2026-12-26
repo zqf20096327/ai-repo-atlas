@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hunyuan3D-2.1
 
-⭐ 4,872 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) · [官网](https://3d.hunyuan.tencent.com/) · 组织维护 · 中文 README
+⭐ 4,895 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) · [官网](https://3d.hunyuan.tencent.com/) · 组织维护 · 中文 README
 
 **腾讯开源的图像生成 3D 资产模型，产出带 PBR 材质的网格**
 
@@ -45,13 +45,13 @@ Hunyuan3D-2.1 是腾讯混元团队发布的图像到 3D 资产生成系统，�
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/Hunyuan3D-2.1 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 4847 --> 4874
-    line [4849, 4872]
+    title "Tencent-Hunyuan/Hunyuan3D-2.1 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4845 --> 4899
+    line [4849, 4872, 4895]
 ```
 
-2026-12-24 4,849 → 2026-12-25 4,872（+23）
+2026-12-24 4,849 → 2026-12-26 4,895（+46）
 
 
 ---

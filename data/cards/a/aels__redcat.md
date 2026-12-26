@@ -1,6 +1,6 @@
 # aels/redcat
 
-⭐ 377 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
+⭐ 383 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/aels/redcat) · 个人维护
 
 **给 AI Agent 用的假设驱动渗透测试技能库与流程插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "aels/redcat 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 358 --> 378
-    line [359, 370, 377]
+    title "aels/redcat 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 357 --> 385
+    line [359, 370, 377, 383]
 ```
 
-2026-12-23 359 → 2026-12-25 377（+18）
+2026-12-23 359 → 2026-12-26 383（+24）
 
 
 ---

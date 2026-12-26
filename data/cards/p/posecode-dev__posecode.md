@@ -1,6 +1,6 @@
 # posecode-dev/posecode
 
-⭐ 141 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
+⭐ 143 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/posecode-dev/posecode) · [官网](https://www.posecode.org/) · 个人维护
 
 **面向动画工具、LLM 与网页产品的可检视 3D 人体动作文本格式**
 
@@ -45,13 +45,13 @@ Posecode 提供一种 .posecode 文本 DSL，将人体动作表示为带关节�
 
 ```mermaid
 xychart-beta
-    title "posecode-dev/posecode 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 134 --> 142
-    line [135, 136, 137, 138, 139, 141]
+    title "posecode-dev/posecode 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-04", "2026-12-09", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 134 --> 144
+    line [135, 136, 137, 138, 139, 141, 143]
 ```
 
-2026-11-26 135 → 2026-12-25 141（+6）
+2026-11-27 135 → 2026-12-26 143（+8）
 
 
 ---

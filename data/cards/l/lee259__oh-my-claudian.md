@@ -1,6 +1,6 @@
 # lee259/oh-my-claudian
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
 
 **在 Obsidian 中统一运行 10 个本地 CLI 编码代理的插件**
 
@@ -47,12 +47,12 @@ Obsidian 插件，将 Claude Code、Codex 等 10 个本地 CLI 编码代理接�
 ```mermaid
 xychart-beta
     title "lee259/oh-my-claudian 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    line [20, 21, 22, 23, 22]
 ```
 
-2026-11-26 20 → 2026-12-25 23（+3）
+2026-11-27 20 → 2026-12-26 22（+2）
 
 
 ---

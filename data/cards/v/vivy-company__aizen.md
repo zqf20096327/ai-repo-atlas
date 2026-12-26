@@ -1,6 +1,6 @@
 # vivy-company/aizen
 
-⭐ 314 · Swift · GPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/vivy-company/aizen) · [官网](https://aizen.win) · 组织维护 · 中文 README
+⭐ 315 · Swift · GPL-3.0 · 推送 2026-08-01 · [GitHub](https://github.com/vivy-company/aizen) · [官网](https://aizen.win) · 组织维护 · 中文 README
 
 **macOS 并行开发工作区：聚合终端、Git 与 AI agent 会话**
 
@@ -46,12 +46,12 @@ Swift 编写的 macOS 原生开发者工作区，按项目或 Git 分支创建�
 ```mermaid
 xychart-beta
     title "vivy-company/aizen 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 310 --> 315
-    line [311, 312, 313, 314, 314]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 310 --> 316
+    line [311, 312, 313, 314, 315]
 ```
 
-2026-11-26 311 → 2026-12-25 314（+3）
+2026-11-27 311 → 2026-12-26 315（+4）
 
 
 ---

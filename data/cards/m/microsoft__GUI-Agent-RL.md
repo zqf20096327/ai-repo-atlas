@@ -45,12 +45,12 @@ VEM（Value Environment Model）研究框架：通过离线数据预训练价值
 ```mermaid
 xychart-beta
     title "microsoft/GUI-Agent-RL 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-26 44 → 2026-12-25 44（+0）
+2026-11-27 44 → 2026-12-26 44（+0）
 
 
 ---

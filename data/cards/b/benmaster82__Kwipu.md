@@ -1,6 +1,6 @@
 # benmaster82/Kwipu
 
-⭐ 617 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护 · 中文 README
+⭐ 618 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护 · 中文 README
 
 **本地 Graph RAG 引擎：让 Markdown 笔记可被自然语言提问**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "benmaster82/Kwipu 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 615 --> 618
-    line [616, 617, 617]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 615 --> 619
+    line [616, 617, 618]
 ```
 
-2026-11-26 616 → 2026-12-25 617（+1）
+2026-11-27 616 → 2026-12-26 618（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hoopoes/FastStart 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 33 --> 36
-    line [34, 35, 35]
+    title "Hoopoes/FastStart 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 34 --> 36
+    line [35, 35]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 35 → 2026-12-26 35（+0）
 
 
 ---

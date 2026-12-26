@@ -1,6 +1,6 @@
 # toxy4ny/kevlar-benchmark
 
-⭐ 42 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/toxy4ny/kevlar-benchmark) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-01-20 · [GitHub](https://github.com/toxy4ny/kevlar-benchmark) · 个人维护
 
 **面向 AI Agent 安全的红队测试框架，覆盖 OWASP ASI 十大风险**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "toxy4ny/kevlar-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 42, 42]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 42, 43]
 ```
 
-2026-11-26 39 → 2026-12-25 42（+3）
+2026-11-27 39 → 2026-12-26 43（+4）
 
 
 ---

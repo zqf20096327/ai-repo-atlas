@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "brucetoo/visual-agentic-dev 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 102 --> 105
-    line [103, 104, 104]
+    title "brucetoo/visual-agentic-dev 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 103 --> 105
+    line [104, 104]
 ```
 
-2026-11-26 103 → 2026-12-25 104（+1）
+2026-11-27 104 → 2026-12-26 104（+0）
 
 
 ---

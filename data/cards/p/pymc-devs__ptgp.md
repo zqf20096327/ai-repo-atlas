@@ -45,13 +45,13 @@ PTGP 是构建在 PyTensor 符号图之上的高斯过程（GP）Python 库，�
 
 ```mermaid
 xychart-beta
-    title "pymc-devs/ptgp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    title "pymc-devs/ptgp 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

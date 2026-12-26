@@ -1,6 +1,6 @@
 # cfgranda/ps4ds
 
-⭐ 636 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/cfgranda/ps4ds) · [官网](https://www.ps4ds.net/) · 个人维护
+⭐ 637 · Jupyter Notebook · 推送 2026-12-05 · [GitHub](https://github.com/cfgranda/ps4ds) · [官网](https://www.ps4ds.net/) · 个人维护
 
 **数据科学概率统计教材的代码仓库与配套资源**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cfgranda/ps4ds 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 633 --> 637
-    line [634, 635, 636, 636]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 633 --> 638
+    line [634, 635, 636, 637]
 ```
 
-2026-11-26 634 → 2026-12-25 636（+2）
+2026-11-27 634 → 2026-12-26 637（+3）
 
 
 ---

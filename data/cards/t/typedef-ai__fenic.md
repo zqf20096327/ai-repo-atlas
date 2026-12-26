@@ -1,6 +1,6 @@
 # typedef-ai/fenic
 
-⭐ 683 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/typedef-ai/fenic) · [官网](https://fenic.ai) · 组织维护
+⭐ 684 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/typedef-ai/fenic) · [官网](https://fenic.ai) · 组织维护
 
 **带 AI 算子的语义 DataFrame 引擎，供人与 agent 共用**
 
@@ -46,12 +46,12 @@ fenic 是一个 Python 语义 DataFrame 查询引擎：在 PySpark/SQL 风格操
 ```mermaid
 xychart-beta
     title "typedef-ai/fenic 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 680 --> 684
-    line [681, 682, 683, 683]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 680 --> 685
+    line [681, 682, 683, 684]
 ```
 
-2026-11-26 681 → 2026-12-25 683（+2）
+2026-11-27 681 → 2026-12-26 684（+3）
 
 
 ---

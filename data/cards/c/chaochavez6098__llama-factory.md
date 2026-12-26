@@ -1,6 +1,6 @@
 # chaochavez6098/llama-factory
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chaochavez6098/llama-factory) · [官网](https://chaochavez6098.github.io/llama-factory/) · 个人维护
+⭐ 263 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chaochavez6098/llama-factory) · [官网](https://chaochavez6098.github.io/llama-factory/) · 个人维护
 
 **面向 ML 工程师的 Llama Factory Windows 微调参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "chaochavez6098/llama-factory 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 198
-    line [49, 185]
+    title "chaochavez6098/llama-factory 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 284
+    line [49, 185, 263]
 ```
 
-2026-12-24 49 → 2026-12-25 185（+136）
+2026-12-24 49 → 2026-12-26 263（+214）
 
 
 ---

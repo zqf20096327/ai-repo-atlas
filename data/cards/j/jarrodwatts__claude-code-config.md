@@ -1,6 +1,6 @@
 # jarrodwatts/claude-code-config
 
-⭐ 1,070 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/jarrodwatts/claude-code-config) · 个人维护
+⭐ 1,072 · JavaScript · 推送 2026-01-21 · [GitHub](https://github.com/jarrodwatts/claude-code-config) · 个人维护
 
 **Claude Code 个人配置集：规则、技能、子代理、命令与钩子**
 
@@ -45,13 +45,13 @@ Jarrod Watts 维护的个人 Claude Code 配置仓库，内容多取自社区：
 
 ```mermaid
 xychart-beta
-    title "jarrodwatts/claude-code-config 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 1062 --> 1071
-    line [1064, 1063, 1064, 1065, 1064, 1067, 1068, 1069, 1070, 1070]
+    title "jarrodwatts/claude-code-config 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 1062 --> 1073
+    line [1063, 1064, 1065, 1064, 1067, 1068, 1069, 1070, 1072]
 ```
 
-2026-11-26 1,064 → 2026-12-25 1,070（+6）
+2026-11-27 1,063 → 2026-12-26 1,072（+9）
 
 
 ---

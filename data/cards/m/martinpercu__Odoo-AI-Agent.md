@@ -1,6 +1,6 @@
 # martinpercu/Odoo-AI-Agent
 
-⭐ 12 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/martinpercu/Odoo-AI-Agent) · [官网](https://theodooagent.com) · 个人维护
+⭐ 12 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/martinpercu/Odoo-AI-Agent) · [官网](https://theodooagent.com) · 个人维护
 
 **用自然语言查询和管理 Odoo ERP 的 AI 对话前端**
 
@@ -46,12 +46,12 @@ The Odoo Agent 的前端仓库：基于 Next.js 16/React 19/TypeScript/Supabase 
 ```mermaid
 xychart-beta
     title "martinpercu/Odoo-AI-Agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

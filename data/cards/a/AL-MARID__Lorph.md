@@ -41,6 +41,18 @@ React 19 + Node.js/Express 全栈应用，将三种会话模式整合于单一�
 > L7: Lorph is a full-stack, local-first AI platform combining **high-speed multi-provider chat**, **iterative Deep Web Re
 > L23: |**Autonomous Agent**|Agent Mode|Full local-first engineering runtime with task planning (`TaskGraph`), **32 regist
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AL-MARID/Lorph 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 33 --> 35
+    line [34, 34]
+```
+
+2026-12-25 34 → 2026-12-26 34（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `02b1518eecd0` · [字段定义](../../DATASET.md)*

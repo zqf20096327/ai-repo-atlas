@@ -44,13 +44,13 @@ PsyChat 是面向终端用户的心理咨询 AI 对话应用：知识库基于 P
 
 ```mermaid
 xychart-beta
-    title "wink-wink-wink555/PsyChat 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 37 --> 40
-    line [38, 39, 39]
+    title "wink-wink-wink555/PsyChat 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 38 --> 40
+    line [39, 39]
 ```
 
-2026-11-26 38 → 2026-12-25 39（+1）
+2026-11-27 39 → 2026-12-26 39（+0）
 
 
 ---

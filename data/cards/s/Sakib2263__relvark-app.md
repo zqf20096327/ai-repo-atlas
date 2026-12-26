@@ -1,6 +1,6 @@
 # Sakib2263/relvark-app
 
-⭐ 5 · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Sakib2263/relvark-app) · [官网](https://thesakibhasan.com) · 个人维护
+⭐ 5 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Sakib2263/relvark-app) · [官网](https://thesakibhasan.com) · 个人维护
 
 **一个桌面应用把多个 AI 编码模型组成团队分工跑任务**
 
@@ -41,6 +41,18 @@ Relvark 是一个桌面编排应用（前身为 Hivemind）：一个主模型把
 > L6: One lead AI plans. Free and low-cost AIs do the typing. Tests check every result. You stay in charge.
 > L19: Relvark turns the AI accounts you have, free ones included, into a team. A strong model makes the plan. Other model
 > L126: ||One AI app (Claude Code, Codex)|Parallel agent apps (Conductor, Claude Squad, Vibe Kanban)|Model routers (OpenRo
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sakib2263/relvark-app 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-25 5 → 2026-12-26 5（+0）
 
 
 ---

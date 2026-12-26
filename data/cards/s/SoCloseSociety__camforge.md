@@ -1,6 +1,6 @@
 # SoCloseSociety/camforge
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-07-07 · [GitHub](https://github.com/SoCloseSociety/camforge) · 组织维护
 
 **自托管公共摄像头地图平台，本地 AI 视觉分析画面**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "SoCloseSociety/camforge 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-15"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-15 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AnkitNayak-dev/EpsteinFiles-RAG 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 386 --> 390
-    line [387, 388, 389, 389]
+    title "AnkitNayak-dev/EpsteinFiles-RAG 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 387 --> 390
+    line [388, 389, 389]
 ```
 
-2026-11-26 387 → 2026-12-25 389（+2）
+2026-11-27 388 → 2026-12-26 389（+1）
 
 
 ---

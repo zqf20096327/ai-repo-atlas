@@ -1,6 +1,6 @@
 # AVADSA25/codec
 
-⭐ 107 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
+⭐ 107 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AVADSA25/codec) · [官网](https://opencodec.org/) · 组织维护
 
 **macOS 本地语音控制 AI 工作站：说话看屏点按并运行 agent**
 
@@ -47,12 +47,12 @@ CODEC 是一个开源（MIT）的语音命令层，把 Mac 变成完全本地运
 ```mermaid
 xychart-beta
     title "AVADSA25/codec 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 106 --> 108
     line [107, 107]
 ```
 
-2026-11-26 107 → 2026-12-25 107（+0）
+2026-11-27 107 → 2026-12-26 107（+0）
 
 
 ---

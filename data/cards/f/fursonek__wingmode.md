@@ -1,6 +1,6 @@
 # fursonek/wingmode
 
-⭐ 11 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
+⭐ 33 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fursonek/wingmode) · [官网](https://fursonek.github.io/wingmode/) · 个人维护
 
 **Windows 桌面语音/视觉 computer-use agent，本地优先**
 
@@ -40,6 +40,18 @@
 > L3:  Say what to do, and Wingmode does it on your PC.
 > L14: Wingmode is a free, open-source agent for the Windows desktop, and an open alternative to OpenAI
 > L144: Wingmode can lend its eyes and hands to an agent you already use, behind the same rules. You let
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fursonek/wingmode 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 35
+    line [11, 33]
+```
+
+2026-12-25 11 → 2026-12-26 33（+22）
 
 
 ---

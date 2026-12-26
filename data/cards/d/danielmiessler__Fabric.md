@@ -1,10 +1,10 @@
 # danielmiessler/Fabric
 
-⭐ 45,017 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 45,025 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**组织众包 AI 提示词并以命令行调用的框架**
+**面向命令行用户的 AI 提示词（Patterns）组织与调用框架**
 
-以命令行为主要界面的提示词组织框架：将按真实任务分类的提示词（Patterns）集中收集、版本化管理，用户可在任意工具中调用，也可直接用 fabric 命令对输入执行摘要、转录、评分等任务。支持多种 AI 服务商的原生与 OpenAI 兼容接入，提供 REST API 服务器、Docker 镜像、多语言界面，并通过 Go 源码或安装包分发。使用前需运行 --setup 配置各服务商的密钥。
+Fabric 将 AI 提示词按真实任务组织为可复用的 Patterns（如提取视频要点、总结论文、生成社媒帖子等），用户可通过 CLI、REST API 或在自有工具中调用，并支持为单个 Pattern 映射指定模型（FABRIC_MODEL_PATTERN_NAME）。原生接入多家主流服务商，另支持大量 OpenAI 兼容后端；提供一键安装脚本、Homebrew/Winget/Scoop/AUR 包管理器、二进制下载、Go 源码安装与 Docker 镜像，配置经 fabric --setup 完成，界面文案含中文等多语言。
 
 ## 筛选速览
 
@@ -27,40 +27,40 @@
 
 ## 能力要点
 
-- 按真实任务组织的 Patterns 提示词库，可作为命令直接调用
-- 支持 OpenAI/Anthropic/Gemini 等原生接入与大量 OpenAI 兼容服务商
-- 提供 REST API 服务器、Swagger 文档与 Docker 镜像
-- 支持按 Pattern 配置模型映射与多语言设置提示
+- 按任务组织的众包 Patterns 提示词库，可自定义 Pattern
+- 原生接入 OpenAI/Anthropic/Gemini/Ollama/Bedrock 等多家服务商，另支持百余个 OpenAI 兼容后端
+- 提供 CLI 与 REST API（Swagger 文档）两种使用方式
+- 多渠道安装：脚本、包管理器、二进制、Go 源码、Docker
 
 ## 适用场景
 
-- 提取 YouTube 视频和播客中最有价值的部分
-- 把艰深的学术论文生成摘要
-- 在命令行中对任意内容执行总结/评分/改写任务
-- 集中管理自己常用的提示词并在不同工具间复用
+- 在命令行中对 YouTube 视频/播客提取要点与摘要
+- 总结学术论文或生成长文档的内容摘要
+- 把提示词 Patterns 集成到自己的工作流和工具中
+- 在多个 AI 服务商之间切换并按 Pattern 指定模型
 
 ## 场景标签
 
-`提示工程` `AI 助手` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
 > L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
-> L251: ### Supported AI Providers
+> L253: Fabric supports a wide range of AI providers:
+> L354: Run `fabric --setup` to configure your preferred provider(s), or use `fabric --listvendors` to see all available v
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "danielmiessler/Fabric 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 44745 --> 45041
-    line [44769, 44778, 44788, 44798, 44807, 44816, 44825, 44841, 44856, 44861, 44870, 44876, 44892, 44898, 44905, 44915, 44931, 44941, 44945, 44964, 44968, 44972, 44991, 45000, 45009, 45013, 45017]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 44754 --> 45049
+    line [44778, 44788, 44798, 44807, 44816, 44825, 44841, 44856, 44861, 44870, 44876, 44892, 44898, 44905, 44915, 44931, 44941, 44945, 44964, 44968, 44972, 44991, 45000, 45009, 45013, 45017, 45025]
 ```
 
-2026-11-26 44,769 → 2026-12-25 45,017（+248）
+2026-11-27 44,778 → 2026-12-26 45,025（+247）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c654d2d56b95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5b3ff7c7f17f` · [字段定义](../../DATASET.md)*

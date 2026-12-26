@@ -1,6 +1,6 @@
 # xieyulai/steer
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/xieyulai/steer) · [官网](https://github.com/xieyulai/steer) · 个人维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-11-18 · [GitHub](https://github.com/xieyulai/steer) · [官网](https://github.com/xieyulai/steer) · 个人维护 · 中文 README
 
 **给研究者用 agent 自主改代码跑实验的证据治理框架**
 
@@ -46,12 +46,12 @@ AI4R 实验框架：接入已有训练项目，冻结任务、评分器与证据
 ```mermaid
 xychart-beta
     title "xieyulai/steer 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 28 --> 31
-    line [29, 30, 30]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 28 --> 32
+    line [29, 30, 31]
 ```
 
-2026-11-26 29 → 2026-12-25 30（+1）
+2026-11-27 29 → 2026-12-26 31（+2）
 
 
 ---

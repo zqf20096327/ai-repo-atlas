@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "wookoinc/residential-egress 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
+    title "wookoinc/residential-egress 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 13 --> 18
-    line [14, 16, 17]
+    line [14, 16, 17, 17]
 ```
 
-2026-12-21 14 → 2026-12-25 17（+3）
+2026-12-21 14 → 2026-12-26 17（+3）
 
 
 ---

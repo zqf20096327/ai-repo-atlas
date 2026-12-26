@@ -1,6 +1,6 @@
 # Shaivpidadi/refrag
 
-⭐ 31 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/Shaivpidadi/refrag) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **RAG 检索优化库：微块切分+查询时压缩降低上下文 token**
 
@@ -11,7 +11,7 @@ REFRAG 论文（arXiv:2509.01092）的独立开源实现，以 Python 库形式�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

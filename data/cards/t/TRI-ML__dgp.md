@@ -45,12 +45,12 @@ Toyota Research Institute 开发的数据集治理策略（DGP），用 Protobuf
 ```mermaid
 xychart-beta
     title "TRI-ML/dgp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 109 --> 111
     line [110, 110]
 ```
 
-2026-11-26 110 → 2026-12-25 110（+0）
+2026-11-27 110 → 2026-12-26 110（+0）
 
 
 ---

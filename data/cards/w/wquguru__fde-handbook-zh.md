@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wquguru/fde-handbook-zh 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    title "wquguru/fde-handbook-zh 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 6
-    line [4, 5]
+    line [4, 5, 5]
 ```
 
-2026-12-16 4 → 2026-12-25 5（+1）
+2026-12-16 4 → 2026-12-26 5（+1）
 
 
 ---

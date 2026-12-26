@@ -41,6 +41,18 @@
 > L134: 3. **Başlat**'a basın. Aşamalar sırayla çalışır:
 > L137:  3. **Ölçüm:** reddetme (hakem), GSM8K ve MMLU ölçülür; sonuç `rapor.md`'ye yazılır.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "helgurt574-cpu/abliteration-lab 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e3a42076fee` · [字段定义](../../DATASET.md)*

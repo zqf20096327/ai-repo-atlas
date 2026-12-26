@@ -44,13 +44,13 @@ LibreOffice Writer 的 .oxt 扩展，提供两个命令：Extend Selection（Ctr
 
 ```mermaid
 xychart-beta
-    title "balisujohn/localwriter 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 185 --> 190
-    line [186, 187, 188, 189, 189]
+    title "balisujohn/localwriter 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 186 --> 190
+    line [187, 188, 189, 189]
 ```
 
-2026-11-26 186 → 2026-12-25 189（+3）
+2026-11-27 187 → 2026-12-26 189（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # Feihei/PReferZ
 
-⭐ 12 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Feihei/PReferZ) · 个人维护 · 中文 README
+⭐ 12 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Feihei/PReferZ) · 个人维护 · 中文 README
 
 **给设计/构思者的轻量参考图画板，AI agent 可经 MCP 操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Feihei/PReferZ 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-15", "2026-12-26"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 10 → 2026-12-26 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # kevinbadi/firedive
 
-⭐ 9 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kevinbadi/firedive) · 个人维护
+⭐ 13 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kevinbadi/firedive) · 个人维护
 
 **语音操控 iPhone 自动点击的助手实验项目**
 
@@ -39,6 +39,18 @@ Firedive 在 iPhone 上部署名为 Jarvis 的语音助手：Apple 语音识别�
 > L10: Firedive puts an assistant called **Jarvis** on your iPhone. Jarvis opens the app, finds the search bar, types and 
 > L98: 1. Apple's speech recognition turns your voice into text.
 > L100: 3. Gemma 4 (31B, on Ollama) answers with steps such as `tap 12` or `type "Jensen Huang"`. MiniMax, also on Ollama,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kevinbadi/firedive 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 8 --> 14
+    line [9, 13]
+```
+
+2026-12-25 9 → 2026-12-26 13（+4）
 
 
 ---

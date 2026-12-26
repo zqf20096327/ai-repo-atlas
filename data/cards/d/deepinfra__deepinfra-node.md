@@ -46,12 +46,12 @@ DeepInfra 官方 TypeScript/JavaScript 客户端库，通过 npm 安装后可调
 ```mermaid
 xychart-beta
     title "deepinfra/deepinfra-node 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 21（+0）
 
 
 ---

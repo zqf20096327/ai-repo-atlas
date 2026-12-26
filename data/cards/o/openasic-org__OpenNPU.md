@@ -1,6 +1,6 @@
 # openasic-org/OpenNPU
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openasic-org/OpenNPU) · [官网](https://openasic-org.github.io/OpenNPU/) · 组织维护 · 中文 README
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/openasic-org/OpenNPU) · [官网](https://openasic-org.github.io/OpenNPU/) · 组织维护 · 中文 README
 
 **给开发者在 FPGA 上部署运行 PyTorch/ONNX 模型的开源 NPU 栈**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "openasic-org/OpenNPU 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 29
-    line [10, 13, 14, 28]
+    title "openasic-org/OpenNPU 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 49
+    line [10, 13, 14, 28, 46]
 ```
 
-2026-12-21 10 → 2026-12-25 28（+18）
+2026-12-21 10 → 2026-12-26 46（+36）
 
 
 ---

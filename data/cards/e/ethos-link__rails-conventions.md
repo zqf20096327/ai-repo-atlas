@@ -44,12 +44,12 @@ EthosLink 维护的 Rails 技能包，以 Agent Skills 规范格式提供 Rails 
 ```mermaid
 xychart-beta
     title "ethos-link/rails-conventions 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-11-26 20 → 2026-12-25 19（-1）
+2026-11-27 20 → 2026-12-26 19（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Sweet-Papa-Technologies/StepForge
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Sweet-Papa-Technologies/StepForge) · [官网](https://step.fofo.dev) · 组织维护
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Sweet-Papa-Technologies/StepForge) · [官网](https://step.fofo.dev) · 组织维护
 
 **本地神经网络为任意歌曲生成 StepMania/ITGmania 舞谱**
 
@@ -40,6 +40,18 @@
 > L11: **Turn any song into playable StepMania / ITGmania dance charts, on your own computer.**
 > L14: a few seconds, then installs them straight into ITGmania. The charting is done by
 > L149: 2. **Place.** *RhythmNet* (9.6M parameters) reads the music on a musical grid of
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Sweet-Papa-Technologies/StepForge 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

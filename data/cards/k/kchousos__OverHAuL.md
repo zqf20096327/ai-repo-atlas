@@ -1,6 +1,6 @@
 # kchousos/OverHAuL
 
-⭐ 16 · Python · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/kchousos/OverHAuL) · [官网](https://kchousos.com/BSc-Thesis/) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/kchousos/OverHAuL) · [官网](https://kchousos.com/BSc-Thesis/) · 个人维护
 
 **用 ReAct 式 LLM agent 为 C 项目自动生成 libFuzzer harness**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "kchousos/OverHAuL 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 17（+2）
 
 
 ---

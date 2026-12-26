@@ -1,6 +1,6 @@
 # 2aronS/Duel-Agents
 
-⭐ 681 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/2aronS/Duel-Agents) · [官网](https://duelagents.com) · 个人维护
+⭐ 682 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/2aronS/Duel-Agents) · [官网](https://duelagents.com) · 个人维护
 
 **多模型路由代理的官方集成包：CLI/SDK/IDE 插件接入 Duel API**
 
@@ -45,12 +45,12 @@ duelagents.com 的官方集成仓库，提供将多个 IDE/CLI 工具（Claude C
 ```mermaid
 xychart-beta
     title "2aronS/Duel-Agents 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-07", "2026-12-12", "2026-12-20", "2026-12-24", "2026-12-26"]
     y-axis "stars" 679 --> 684
-    line [683, 682, 680, 681, 680, 681, 681]
+    line [683, 682, 680, 681, 680, 681, 682]
 ```
 
-2026-11-26 683 → 2026-12-25 681（-2）
+2026-11-27 683 → 2026-12-26 682（-1）
 
 
 ---

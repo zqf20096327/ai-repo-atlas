@@ -1,6 +1,6 @@
 # Townrain/FloatyAnswer
 
-⭐ 18 · Kotlin · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
+⭐ 20 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Townrain/FloatyAnswer) · 个人维护 · 中文 README
 
 **安卓截图识题助手：OCR/视觉模型识别题目并生成答案解析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Townrain/FloatyAnswer 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 18, 18]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-21", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 15 --> 21
+    line [16, 17, 18, 19, 18, 20]
 ```
 
-2026-11-26 16 → 2026-12-25 18（+2）
+2026-11-27 16 → 2026-12-26 20（+4）
 
 
 ---

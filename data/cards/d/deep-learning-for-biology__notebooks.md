@@ -1,6 +1,6 @@
 # deep-learning-for-biology/notebooks
 
-⭐ 150 · Jupyter Notebook · 推送 2026-03-19 · [GitHub](https://github.com/deep-learning-for-biology/notebooks) · [官网](https://deep-learning-for-biology.com) · 组织维护
+⭐ 149 · Jupyter Notebook · 推送 2026-03-19 · [GitHub](https://github.com/deep-learning-for-biology/notebooks) · [官网](https://deep-learning-for-biology.com) · 组织维护
 
 **《Deep Learning for Biology》配套可执行代码笔记本（第2-6章）**
 
@@ -43,13 +43,13 @@ O'Reilly 图书《Deep Learning for Biology》的伴随仓库，提供第 2-6 �
 
 ```mermaid
 xychart-beta
-    title "deep-learning-for-biology/notebooks 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
+    title "deep-learning-for-biology/notebooks 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 148 --> 151
-    line [149, 150, 150]
+    line [150, 149]
 ```
 
-2026-11-26 149 → 2026-12-25 150（+1）
+2026-11-27 150 → 2026-12-26 149（-1）
 
 
 ---

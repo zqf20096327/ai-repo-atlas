@@ -46,12 +46,12 @@ Vibe Science 是构建在 Claude Code 之上的研究运行时插件系统，分
 ```mermaid
 xychart-beta
     title "th3vib3coder/vibe-science 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

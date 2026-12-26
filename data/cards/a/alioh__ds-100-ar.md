@@ -1,6 +1,6 @@
 # alioh/ds-100-ar
 
-⭐ 10 · HTML · 推送 2026-11-11 · [GitHub](https://github.com/alioh/ds-100-ar) · [官网](https://alioh.github.io/ds-100-ar) · 个人维护
+⭐ 10 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/alioh/ds-100-ar) · [官网](https://alioh.github.io/ds-100-ar) · 个人维护
 
 **加州大学伯克利 Data 100 教科书阿拉伯语译本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alioh/ds-100-ar 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

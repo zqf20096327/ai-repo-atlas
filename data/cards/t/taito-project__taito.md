@@ -1,6 +1,6 @@
 # taito-project/taito
 
-⭐ 13 · Go · MIT · 推送 2026-12-11 · [GitHub](https://github.com/taito-project/taito) · [官网](https://taito-project.eu) · 组织维护
+⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taito-project/taito) · [官网](https://taito-project.eu) · 组织维护
 
 **AI 技能/Agent 的 OCI 制品包管理器，面向企业环境分发**
 
@@ -46,12 +46,12 @@ taito 是用 Go 编写的 AI skills/agents 打包与分发 CLI 工具：将多�
 ```mermaid
 xychart-beta
     title "taito-project/taito 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # BjornMelin/grammarly-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-01-14 · [GitHub](https://github.com/BjornMelin/grammarly-mcp) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-01-14 · [GitHub](https://github.com/BjornMelin/grammarly-mcp) · 个人维护
 
 **MCP server：经浏览器自动化获取 Grammarly AI 检测与抄袭评分并用 Claude 改写文本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BjornMelin/grammarly-mcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

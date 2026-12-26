@@ -1,6 +1,6 @@
 # polatmelissa81/synapse-audio-the-legend-hz
 
-⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/polatmelissa81/synapse-audio-the-legend-hz) · [官网](https://polatmelissa81.github.io/synapse-audio-the-legend-hz/) · 个人维护
+⭐ 258 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/polatmelissa81/synapse-audio-the-legend-hz) · [官网](https://polatmelissa81.github.io/synapse-audio-the-legend-hz/) · 个人维护
 
 **面向声音设计师的 Windows 复古模拟合成器插件参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "polatmelissa81/synapse-audio-the-legend-hz 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 34 --> 193
-    line [47, 180]
+    title "polatmelissa81/synapse-audio-the-legend-hz 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 279
+    line [47, 180, 258]
 ```
 
-2026-12-24 47 → 2026-12-25 180（+133）
+2026-12-24 47 → 2026-12-26 258（+211）
 
 
 ---

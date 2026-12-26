@@ -1,6 +1,6 @@
 # gobii-ai/gobii-platform
 
-⭐ 501 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/gobii-ai/gobii-platform) · [官网](https://gobii.ai) · 组织维护
+⭐ 502 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/gobii-ai/gobii-platform) · [官网](https://gobii.ai) · 组织维护
 
 **面向团队的自托管持久自主 agent（AI 员工）运行平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "gobii-ai/gobii-platform 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 498 --> 502
-    line [499, 500, 501, 501]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 498 --> 503
+    line [499, 500, 501, 502]
 ```
 
-2026-11-26 499 → 2026-12-25 501（+2）
+2026-11-27 499 → 2026-12-26 502（+3）
 
 
 ---

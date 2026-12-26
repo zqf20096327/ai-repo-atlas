@@ -1,6 +1,6 @@
 # CGCL-codes/AsymANN
 
-⭐ 7 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/CGCL-codes/AsymANN) · 组织维护
+⭐ 7 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CGCL-codes/AsymANN) · 组织维护
 
 **面向科研的十亿级 SSD 向量图索引并发搜索与在线更新系统**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CGCL-codes/AsymANN 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25"]
+    title "CGCL-codes/AsymANN 星数(近 6 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 8
-    line [3, 4, 5, 6, 7]
+    line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-12-18 3 → 2026-12-25 7（+4）
+2026-12-18 3 → 2026-12-26 7（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # cogitator-ai/Cogitator-AI
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cogitator-ai/Cogitator-AI) · [官网](https://cogitator.app) · 组织维护
 
 **自托管 TypeScript Agent 运行时：多模型、工具审批、持久化工作流**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cogitator-ai/Cogitator-AI 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-20", "2026-12-26"]
     y-axis "stars" 42 --> 46
     line [43, 44, 45, 45]
 ```
 
-2026-11-26 43 → 2026-12-25 45（+2）
+2026-11-27 43 → 2026-12-26 45（+2）
 
 
 ---

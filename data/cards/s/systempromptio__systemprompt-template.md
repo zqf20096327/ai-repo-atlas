@@ -1,6 +1,6 @@
 # systempromptio/systemprompt-template
 
-⭐ 29 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/systempromptio/systemprompt-template) · [官网](https://systemprompt.io) · 组织维护
+⭐ 30 · Rust · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/systempromptio/systemprompt-template) · [官网](https://systemprompt.io) · 组织维护
 
 **自托管 AI 治理控制面：认证、鉴权、限流、审计与成本核算**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "systempromptio/systemprompt-template 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 28 --> 31
-    line [30, 29, 29]
+    line [30, 29, 30]
 ```
 
-2026-11-26 30 → 2026-12-25 29（-1）
+2026-11-27 30 → 2026-12-26 30（+0）
 
 
 ---

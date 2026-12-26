@@ -1,6 +1,6 @@
 # alchaincyf/karpathy-skill
 
-⭐ 347 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护
+⭐ 349 · MIT · 推送 2026-12-08 · [GitHub](https://github.com/alchaincyf/karpathy-skill) · [官网](https://www.huasheng.ai/skills/karpathy-skill/) · 个人维护
 
 **给 AI agent 安装 Karpathy 视角的可运行思维框架 skill**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alchaincyf/karpathy-skill 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 332 --> 348
-    line [333, 334, 335, 336, 334, 337, 341, 342, 343, 345, 346, 347, 347]
+    title "alchaincyf/karpathy-skill 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 333 --> 350
+    line [334, 335, 336, 334, 337, 341, 342, 343, 345, 346, 347, 349]
 ```
 
-2026-11-26 333 → 2026-12-25 347（+14）
+2026-11-27 334 → 2026-12-26 349（+15）
 
 
 ---

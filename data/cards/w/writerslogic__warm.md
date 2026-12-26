@@ -1,6 +1,6 @@
 # writerslogic/warm
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/writerslogic/warm) · [官网](https://writerslogic.com/warm) · 组织维护
 
 **面向 AI agent 的本地优先联想记忆与向量检索引擎**
 
@@ -45,12 +45,12 @@ WARM 是 Rust 编写的本地记忆引擎，将文本、向量与事实存储在
 ```mermaid
 xychart-beta
     title "writerslogic/warm 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 28 → 2026-12-26 30（+2）
 
 
 ---

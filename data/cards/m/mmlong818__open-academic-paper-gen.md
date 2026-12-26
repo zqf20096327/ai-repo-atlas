@@ -1,6 +1,6 @@
 # mmlong818/open-academic-paper-gen
 
-⭐ 78 · Python · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/mmlong818/open-academic-paper-gen) · 个人维护 · 中文 README
+⭐ 79 · Python · AGPL-3.0 · 推送 2026-10-07 · [GitHub](https://github.com/mmlong818/open-academic-paper-gen) · 个人维护 · 中文 README
 
 **从研究题目生成引文可核验的学术论文草稿的多 agent 流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mmlong818/open-academic-paper-gen 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-11-26 76 → 2026-12-25 78（+2）
+2026-11-27 76 → 2026-12-26 79（+3）
 
 
 ---

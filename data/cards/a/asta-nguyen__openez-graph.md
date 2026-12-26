@@ -1,6 +1,6 @@
 # asta-nguyen/openez-graph
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/asta-nguyen/openez-graph) · [官网](https://openez.astalife.co) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/asta-nguyen/openez-graph) · [官网](https://openez.astalife.co) · 个人维护
 
 **为编码 agent 提供本地代码索引与检索的 MCP 运行时**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asta-nguyen/openez-graph 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-25 10（+0）
+2026-12-18 10 → 2026-12-26 10（+0）
 
 
 ---

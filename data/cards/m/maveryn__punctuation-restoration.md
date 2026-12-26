@@ -45,12 +45,12 @@ W-NUT 2020 (EMNLP workshop) 论文的官方实现：微调 BERT/RoBERTa/XLM-RoBE
 ```mermaid
 xychart-beta
     title "maveryn/punctuation-restoration 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 226 --> 228
     line [227, 227]
 ```
 
-2026-12-21 227 → 2026-12-25 227（+0）
+2026-12-21 227 → 2026-12-26 227（+0）
 
 
 ---

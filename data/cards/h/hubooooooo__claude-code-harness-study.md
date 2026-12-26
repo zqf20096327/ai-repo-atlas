@@ -1,6 +1,6 @@
 # hubooooooo/claude-code-harness-study
 
-⭐ 36 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/hubooooooo/claude-code-harness-study) · 个人维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-11-05 · [GitHub](https://github.com/hubooooooo/claude-code-harness-study) · 个人维护 · 中文 README
 
 **面向 AI 零基础者的 Agent Harness 逐组件自建教程**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hubooooooo/claude-code-harness-study 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 37
-    line [33, 34, 35, 36]
+    title "hubooooooo/claude-code-harness-study 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 40
+    line [33, 34, 35, 36, 39]
 ```
 
-2026-11-26 33 → 2026-12-25 36（+3）
+2026-11-27 33 → 2026-12-26 39（+6）
 
 
 ---

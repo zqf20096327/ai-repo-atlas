@@ -41,6 +41,18 @@
 > L5: Glass Ripple combines a real-time wave simulation, refraction, halftone texture, and a CRT display treatment in one 
 > L201: Glass Ripple requires WebGL2, `Intl.Segmenter`, modern SVG image decoding, and ES modules. The browser suite cover
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ZenAlexa/glass-ripple 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-25 13 → 2026-12-26 13（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b725f25f2355` · [字段定义](../../DATASET.md)*

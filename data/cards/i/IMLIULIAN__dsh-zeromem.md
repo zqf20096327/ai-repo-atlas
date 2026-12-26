@@ -1,6 +1,6 @@
 # IMLIULIAN/dsh-zeromem
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/IMLIULIAN/dsh-zeromem) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IMLIULIAN/dsh-zeromem) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地记忆插件：证据绑定的 SQLite 记忆存取**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IMLIULIAN/dsh-zeromem 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-25"]
+    x-axis ["2026-12-06", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-25 3（+0）
+2026-12-06 3 → 2026-12-26 3（+0）
 
 
 ---

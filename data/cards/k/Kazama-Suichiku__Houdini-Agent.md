@@ -1,6 +1,6 @@
 # Kazama-Suichiku/Houdini-Agent
 
-⭐ 387 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
+⭐ 389 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kazama-Suichiku/Houdini-Agent) · [官网](https://houdini-agent.com/) · 个人维护 · 中文 README
 
 **在 Houdini/UE 内按自然语言搭建节点网络的 AI agent**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Kazama-Suichiku/Houdini-Agent 星数(近 9 点)"
-    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 375 --> 388
-    line [376, 377, 378, 379, 381, 382, 383, 386, 387]
+    title "Kazama-Suichiku/Houdini-Agent 星数(近 10 点)"
+    x-axis ["2026-12-09", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 375 --> 390
+    line [376, 377, 378, 379, 381, 382, 383, 386, 387, 389]
 ```
 
-2026-12-09 376 → 2026-12-25 387（+11）
+2026-12-09 376 → 2026-12-26 389（+13）
 
 
 ---

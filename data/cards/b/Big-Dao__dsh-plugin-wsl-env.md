@@ -1,6 +1,6 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 组织维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 组织维护 · 中文 README
 
 **让 Windows 端 DeepSeek Harness 桌面应用在 WSL 发行版内执行命令与文件操作**
 
@@ -45,12 +45,12 @@ DSH 桌面应用的 WSL 环境插件：UI 与模型调用留在 Windows，命令
 ```mermaid
 xychart-beta
     title "Big-Dao/dsh-plugin-wsl-env 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 12 --> 27
-    line [13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 26]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 12 --> 28
+    line [13, 14, 15, 16, 18, 20, 21, 22, 23, 24, 25, 26, 27]
 ```
 
-2026-11-26 13 → 2026-12-25 26（+13）
+2026-11-27 13 → 2026-12-26 27（+14）
 
 
 ---

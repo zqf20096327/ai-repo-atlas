@@ -1,6 +1,6 @@
 # fullread/DeepADB
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/fullread/DeepADB) · 个人维护
+⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fullread/DeepADB) · 个人维护
 
 **给 AI Agent 提供通过 ADB 检查、控制与诊断 Android 设备的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fullread/DeepADB 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-26 24 → 2026-12-25 26（+2）
+2026-11-27 24 → 2026-12-26 27（+3）
 
 
 ---

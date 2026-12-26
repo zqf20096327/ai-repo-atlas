@@ -1,6 +1,6 @@
 # NEXTINDIE/DeepSeek-Harness-for-VS-Code
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/NEXTINDIE/DeepSeek-Harness-for-VS-Code) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-11-14 · [GitHub](https://github.com/NEXTINDIE/DeepSeek-Harness-for-VS-Code) · 个人维护 · 中文 README
 
 **在 VS Code 中接入 DeepSeek Harness（dsh）的扩展客户端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NEXTINDIE/DeepSeek-Harness-for-VS-Code 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
     y-axis "stars" 13 --> 16
-    line [15, 14, 14]
+    line [15, 14, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 14（-1）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

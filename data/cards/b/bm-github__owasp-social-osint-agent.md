@@ -1,6 +1,6 @@
 # bm-github/owasp-social-osint-agent
 
-⭐ 114 · Python · MIT · 推送 2026-04-25 · [GitHub](https://github.com/bm-github/owasp-social-osint-agent) · 组织维护
+⭐ 115 · Python · MIT · 推送 2026-04-25 · [GitHub](https://github.com/bm-github/owasp-social-osint-agent) · 组织维护
 
 **面向社交媒体开源情报调查的自主 OSINT 分析代理**
 
@@ -45,12 +45,12 @@ OWASP Social OSINT Agent 是一个自主代理，通过任意 OpenAI 兼容 API 
 ```mermaid
 xychart-beta
     title "bm-github/owasp-social-osint-agent 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 107 --> 115
-    line [108, 109, 110, 111, 112, 113, 114, 114]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 107 --> 116
+    line [108, 109, 110, 111, 112, 113, 114, 115]
 ```
 
-2026-11-26 108 → 2026-12-25 114（+6）
+2026-11-27 108 → 2026-12-26 115（+7）
 
 
 ---

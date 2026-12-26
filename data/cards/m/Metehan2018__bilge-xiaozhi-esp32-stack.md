@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Metehan2018/bilge-xiaozhi-esp32-stack 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    title "Metehan2018/bilge-xiaozhi-esp32-stack 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 7
-    line [5, 6]
+    line [5, 6, 6]
 ```
 
-2026-12-21 5 → 2026-12-25 6（+1）
+2026-12-21 5 → 2026-12-26 6（+1）
 
 
 ---

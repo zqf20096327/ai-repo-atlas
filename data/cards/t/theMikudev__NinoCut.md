@@ -1,6 +1,6 @@
 # theMikudev/NinoCut
 
-⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/theMikudev/NinoCut) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/theMikudev/NinoCut) · 个人维护
 
 **为 AI agent 设计的无界面确定性视频编辑器 CLI**
 
@@ -40,6 +40,18 @@
 > L13:  Headless, deterministic, AI-native video editor in Rust — JSON CLI, GPU renderer, native codecs, sandboxed WASM pl
 > L23: > **Built for AI agents, not for clicks.** There is no GUI and no interactive timeline. Every capability is a deter
 > L58: |**Agent skills**|Exactly eight bundled skills (`editor-cli`, `video-creation`, `rendering`, `html-scenes`, `motion
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "theMikudev/NinoCut 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

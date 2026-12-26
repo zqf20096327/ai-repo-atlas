@@ -1,6 +1,6 @@
 # youpi0214/local-llm-lab
 
-⭐ 81 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/youpi0214/local-llm-lab) · 个人维护
 
 **本地 LLM 基础设施工具包：检查硬件、选型部署与基准**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "youpi0214/local-llm-lab 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 85
-    line [39, 59, 81]
+    title "youpi0214/local-llm-lab 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 35 --> 92
+    line [39, 59, 81, 88]
 ```
 
-2026-12-23 39 → 2026-12-25 81（+42）
+2026-12-23 39 → 2026-12-26 88（+49）
 
 
 ---

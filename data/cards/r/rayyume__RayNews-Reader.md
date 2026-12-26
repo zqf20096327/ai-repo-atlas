@@ -41,6 +41,18 @@
 > L7: 自托管的新闻聚合AI阅读器：从 Telegram 公开频道抓取新闻，用浏览器或手机 PWA 阅读。可选接入AI API，支持AI摘要、AI翻译、AI每日总结、TTS语音朗读和播客生成。
 > L36: 由管理员统一配置服务端 API，按用户逐项授权，用户自行决定是否开启显示。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rayyume/RayNews-Reader 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
+```
+
+2026-12-25 23 → 2026-12-26 23（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1bbfeb561989` · [字段定义](../../DATASET.md)*

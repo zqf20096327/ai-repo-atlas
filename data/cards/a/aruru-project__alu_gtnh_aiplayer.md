@@ -1,6 +1,6 @@
 # aruru-project/alu_gtnh_aiplayer
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aruru-project/alu_gtnh_aiplayer) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aruru-project/alu_gtnh_aiplayer) · 个人维护 · 中文 README
 
 **GTNH 服务器里的 AI 玩家：LLM 驱动的 Forge mod + Node 大脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aruru-project/alu_gtnh_aiplayer 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 8 --> 13
-    line [9, 11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 8 --> 14
+    line [9, 11, 12, 13]
 ```
 
-2026-11-26 9 → 2026-12-25 12（+3）
+2026-11-27 9 → 2026-12-26 13（+4）
 
 
 ---

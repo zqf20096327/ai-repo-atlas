@@ -1,6 +1,6 @@
 # clipy-recorder/clipy-cli
 
-⭐ 847 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/clipy-recorder/clipy-cli) · [官网](https://clipy.online/docs/cli) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Clipy 屏幕录制器的终端客户端：读取/搜索录制转录与摘要**
 
@@ -11,7 +11,7 @@ Clipy（自称 AI-native 屏幕录制器，覆盖 Mac/Windows/Chrome/iOS/Android
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

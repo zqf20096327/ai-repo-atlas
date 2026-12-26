@@ -1,6 +1,6 @@
 # inter-science/codeevolve
 
-⭐ 163 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/inter-science/codeevolve) · [官网](https://arxiv.org/abs/2510.14150) · 组织维护
+⭐ 164 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/inter-science/codeevolve) · [官网](https://arxiv.org/abs/2510.14150) · 组织维护
 
 **开源演化编码 agent：用 LLM+进化算法发现与优化算法**
 
@@ -46,12 +46,12 @@ CodeEvolve 是一个将大语言模型与进化算法结合的开源框架，用
 ```mermaid
 xychart-beta
     title "inter-science/codeevolve 星数(近 6 点)"
-    x-axis ["2026-11-28", "2026-12-02", "2026-12-04", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 158 --> 164
-    line [159, 160, 161, 162, 163, 163]
+    x-axis ["2026-11-28", "2026-12-02", "2026-12-04", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 158 --> 165
+    line [159, 160, 161, 162, 163, 164]
 ```
 
-2026-11-28 159 → 2026-12-25 163（+4）
+2026-11-28 159 → 2026-12-26 164（+5）
 
 
 ---

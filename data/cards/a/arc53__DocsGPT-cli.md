@@ -1,6 +1,6 @@
 # arc53/DocsGPT-cli
 
-⭐ 12 · Go · MIT · 推送 2026-11-24 · [GitHub](https://github.com/arc53/DocsGPT-cli) · [官网](https://www.docsgpt.cloud/) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/arc53/DocsGPT-cli) · [官网](https://www.docsgpt.cloud/) · 组织维护
 
 **终端用户：在终端与 DocsGPT 代理对话与管理的 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "arc53/DocsGPT-cli 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

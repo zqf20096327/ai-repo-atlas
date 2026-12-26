@@ -43,13 +43,13 @@ TMLR 2025 综述论文《A Comprehensive Survey on Knowledge Distillation》的�
 
 ```mermaid
 xychart-beta
-    title "IPL-sharif/KD_Survey 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 82 --> 86
-    line [83, 84, 85, 85]
+    title "IPL-sharif/KD_Survey 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 83 --> 86
+    line [84, 85, 85]
 ```
 
-2026-11-26 83 → 2026-12-25 85（+2）
+2026-11-27 84 → 2026-12-26 85（+1）
 
 
 ---

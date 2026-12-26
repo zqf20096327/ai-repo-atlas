@@ -45,12 +45,12 @@ O'Reilly 2020 年出版的 Python 文本分析书籍的官方代码仓库：按 
 ```mermaid
 xychart-beta
     title "blueprints-for-text-analytics-python/blueprints-text 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 273 --> 276
     line [274, 275, 275]
 ```
 
-2026-11-26 274 → 2026-12-25 275（+1）
+2026-11-27 274 → 2026-12-26 275（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DivitMittal/ai-nixCfg
 
-⭐ 23 · Nix · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/ai-nixCfg) · [官网](https://deepwiki.com/DivitMittal/ai-nixCfg) · 个人维护
+⭐ 23 · Nix · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/DivitMittal/ai-nixCfg) · 个人维护
 
 **为 AI 编码助手提供 Nix home-manager 声明式配置模块**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DivitMittal/ai-nixCfg 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-05", "2026-12-22", "2026-12-26"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-11-26 20 → 2026-12-25 23（+3）
+2026-11-27 20 → 2026-12-26 23（+3）
 
 
 ---

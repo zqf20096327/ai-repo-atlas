@@ -1,6 +1,6 @@
 # Jim137/qkan
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Jim137/qkan) · [官网](https://qkan.jimq.cc) · 个人维护
 
 **为研究者提供量子启发 KAN 网络的 PyTorch 实现库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Jim137/qkan 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-26"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-26 32 → 2026-12-25 34（+2）
+2026-11-27 32 → 2026-12-26 34（+2）
 
 
 ---

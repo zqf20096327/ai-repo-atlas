@@ -1,6 +1,6 @@
 # zjunlp/DataMind
 
-⭐ 158 · Python · 推送 2026-09-29 · [GitHub](https://github.com/zjunlp/DataMind) · [官网](https://zjunlp.github.io/DataMind/) · 组织维护 · 中文 README
+⭐ 159 · Python · 推送 2026-09-29 · [GitHub](https://github.com/zjunlp/DataMind) · [官网](https://zjunlp.github.io/DataMind/) · 组织维护 · 中文 README
 
 **面向研究者：开源 LLM 数据分析 agent 的多项目研究合集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zjunlp/DataMind 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 154 --> 159
-    line [155, 156, 157, 156, 157, 158, 158]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 154 --> 160
+    line [155, 156, 157, 156, 157, 158, 159]
 ```
 
-2026-11-26 155 → 2026-12-25 158（+3）
+2026-11-27 155 → 2026-12-26 159（+4）
 
 
 ---

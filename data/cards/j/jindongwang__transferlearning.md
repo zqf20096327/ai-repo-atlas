@@ -1,6 +1,6 @@
 # jindongwang/transferlearning
 
-⭐ 14,382 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jindongwang/transferlearning) · [官网](http://transferlearning.xyz/) · 个人维护 · 中文 README
+⭐ 14,383 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jindongwang/transferlearning) · [官网](http://transferlearning.xyz/) · 个人维护 · 中文 README
 
 **机器学习研究者的迁移学习资料聚合清单**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jindongwang/transferlearning 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "jindongwang/transferlearning 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 14379 --> 14385
-    line [14383, 14384, 14383, 14384, 14382, 14380, 14382]
+    line [14383, 14384, 14383, 14384, 14382, 14380, 14382, 14383]
 ```
 
-2026-12-16 14,383 → 2026-12-25 14,382（-1）
+2026-12-16 14,383 → 2026-12-26 14,383（+0）
 
 
 ---

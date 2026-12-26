@@ -1,6 +1,6 @@
 # OSU-NLP-Group/UGround
 
-⭐ 322 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/OSU-NLP-Group/UGround) · [官网](https://osu-nlp-group.github.io/UGround/) · 组织维护
+⭐ 323 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/OSU-NLP-Group/UGround) · [官网](https://osu-nlp-group.github.io/UGround/) · 组织维护
 
 **GUI 智能体的通用视觉定位模型（ICLR'25 Oral）**
 
@@ -45,12 +45,12 @@ OSU NLP Group 与 Orby AI 合作的学术研究成果：训练 GUI 视觉定位�
 ```mermaid
 xychart-beta
     title "OSU-NLP-Group/UGround 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 319 --> 323
-    line [320, 321, 322, 322]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 319 --> 324
+    line [320, 321, 322, 323]
 ```
 
-2026-11-26 320 → 2026-12-25 322（+2）
+2026-11-27 320 → 2026-12-26 323（+3）
 
 
 ---

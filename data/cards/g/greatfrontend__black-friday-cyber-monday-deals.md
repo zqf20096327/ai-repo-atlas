@@ -1,6 +1,6 @@
 # greatfrontend/black-friday-cyber-monday-deals
 
-⭐ 260 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) · [官网](https://ctrlfriday.com) · 组织维护
+⭐ 261 · TypeScript · 推送 2026-12-15 · [GitHub](https://github.com/greatfrontend/black-friday-cyber-monday-deals) · [官网](https://ctrlfriday.com) · 组织维护
 
 **面向开发者与设计师的 2026 黑五优惠清单网站**
 
@@ -46,12 +46,12 @@ Ctrl Friday 维护的 Black Friday / Cyber Monday 2026 优惠信息汇编，按�
 ```mermaid
 xychart-beta
     title "greatfrontend/black-friday-cyber-monday-deals 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 204 --> 266
-    line [209, 218, 231, 244, 249, 253, 255, 256, 257, 258, 260, 261, 260]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 214 --> 265
+    line [218, 231, 244, 249, 253, 255, 256, 257, 258, 260, 261, 260, 261]
 ```
 
-2026-11-26 209 → 2026-12-25 260（+51）
+2026-11-27 218 → 2026-12-26 261（+43）
 
 
 ---

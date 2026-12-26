@@ -1,6 +1,6 @@
 # Joel-Todd-Swarm-Mechanics/RustMesh
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
 
 **把多台 Windows/Linux/macOS 机器 GPU 汇聚为加密本地 LLM 集群**
 
@@ -40,6 +40,18 @@
 
 > L5: Turn mixed desktops, homelab servers, laptops, and Apple Silicon Macs into one encrypted compute pool behind a singl
 > L61: |**8**|**Multi-Engine Supervision, App Updates & Signed Multi-OS OTA**|Orchestrates `llama.cpp`, `Betelgeuse`, `Str
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Joel-Todd-Swarm-Mechanics/RustMesh 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-25 4 → 2026-12-26 5（+1）
 
 
 ---

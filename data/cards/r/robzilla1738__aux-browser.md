@@ -1,6 +1,6 @@
 # robzilla1738/aux-browser
 
-⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/robzilla1738/aux-browser) · [官网](https://withaux.com) · 个人维护
+⭐ 9 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/robzilla1738/aux-browser) · [官网](https://withaux.com) · 个人维护
 
 **面向 Apple silicon Mac 的 Chromium 浏览器，内置侧栏 AI agent**
 
@@ -45,13 +45,13 @@ Aux 是一个面向 Apple silicon Mac 的 Chromium 浏览器，提供标签页�
 
 ```mermaid
 xychart-beta
-    title "robzilla1738/aux-browser 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    title "robzilla1738/aux-browser 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 7 --> 10
-    line [8, 9]
+    line [8, 9, 9]
 ```
 
-2026-12-21 8 → 2026-12-25 9（+1）
+2026-12-21 8 → 2026-12-26 9（+1）
 
 
 ---

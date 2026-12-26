@@ -46,12 +46,12 @@ DeepMind AlphaStar 的 mini-scale 复现研究项目，将超参数调整为可�
 ```mermaid
 xychart-beta
     title "liuruoze/mini-AlphaStar 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 370 --> 372
     line [371, 371]
 ```
 
-2026-11-26 371 → 2026-12-25 371（+0）
+2026-11-27 371 → 2026-12-26 371（+0）
 
 
 ---

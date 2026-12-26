@@ -1,6 +1,6 @@
 # valentijnh/livebridge-ableton-mcp
 
-⭐ 20 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/valentijnh/livebridge-ableton-mcp) · [官网](https://valentijnh.github.io/livebridge-ableton-mcp/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-09-23 · [GitHub](https://github.com/valentijnh/livebridge-ableton-mcp) · [官网](https://valentijnh.github.io/livebridge-ableton-mcp/) · 个人维护
 
 **连接 Claude 与 Ableton Live 12 的 MCP 服务器，用对话做音乐**
 
@@ -45,12 +45,12 @@ Model Context Protocol 服务器，把 Claude（Claude Code、Claude Desktop 或
 ```mermaid
 xychart-beta
     title "valentijnh/livebridge-ableton-mcp 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-15", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 15 --> 21
-    line [16, 17, 18, 20, 20]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-15", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 15 --> 22
+    line [16, 17, 18, 20, 21]
 ```
 
-2026-11-26 16 → 2026-12-25 20（+4）
+2026-11-27 16 → 2026-12-26 21（+5）
 
 
 ---

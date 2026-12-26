@@ -1,6 +1,6 @@
 # ryckakas/swarmed
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ryckakas/swarmed) · [官网](https://swarmed.kauneckas.dev) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ryckakas/swarmed) · [官网](https://swarmed.kauneckas.dev) · 个人维护
 
 **并行运行多个编码 agent 的 Rust 桌面应用与 CLI**
 
@@ -46,12 +46,12 @@ Swarmed 接收一个 git 仓库与任务描述，为每个任务创建独立分�
 ```mermaid
 xychart-beta
     title "ryckakas/swarmed 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-12", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-04 3 → 2026-12-25 4（+1）
+2026-12-04 3 → 2026-12-26 4（+1）
 
 
 ---

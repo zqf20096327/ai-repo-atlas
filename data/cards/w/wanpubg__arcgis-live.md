@@ -41,6 +41,18 @@
 > L14: - **主流 AI Agent 全兼容**：无论你习惯使用国产的 **豆包、DeepSeek**，还是 **Codex** 等主流 AI 智能体 / MCP 客户端，均可直接调用 GIS Live 协同制图。
 > L59: |**申请激活码**|本软件需凭设备码激活使用。打开「设置 → 授权与更新」复制设备码，联系作者 GitHub 账号或发送邮件至 `wan0pubg@outlook.com` 申请激活码。|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wanpubg/arcgis-live 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `63dddba60136` · [字段定义](../../DATASET.md)*

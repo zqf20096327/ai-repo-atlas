@@ -46,12 +46,12 @@ SimpleAtom 是 MACE（Message Passing Atomic Cluster Expansion）机器学习原
 ```mermaid
 xychart-beta
     title "Jamessfks/simpleatom 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

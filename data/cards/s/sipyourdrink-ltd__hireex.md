@@ -1,6 +1,6 @@
 # sipyourdrink-ltd/hireex
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sipyourdrink-ltd/hireex) · [官网](https://hireex.ai) · 组织维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sipyourdrink-ltd/hireex) · [官网](https://hireex.ai) · 组织维护
 
 **求职者本地工作区：收集职位、与简历比对、跟踪申请**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sipyourdrink-ltd/hireex 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 8
+    line [3, 4, 5, 7]
 ```
 
-2026-12-19 3 → 2026-12-25 5（+2）
+2026-12-19 3 → 2026-12-26 7（+4）
 
 
 ---

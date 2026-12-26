@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pyg-team/pytorch-frame 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 800 --> 803
-    line [802, 801, 801]
+    title "pyg-team/pytorch-frame 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 800 --> 802
+    line [801, 801]
 ```
 
-2026-11-26 802 → 2026-12-25 801（-1）
+2026-11-27 801 → 2026-12-26 801（+0）
 
 
 ---

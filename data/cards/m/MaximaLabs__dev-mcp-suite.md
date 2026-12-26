@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "MaximaLabs/dev-mcp-suite 星数(近 2 点)"
-    x-axis ["2026-11-24", "2026-12-25"]
+    title "MaximaLabs/dev-mcp-suite 星数(近 3 点)"
+    x-axis ["2026-11-25", "2026-12-25", "2026-12-26"]
     y-axis "stars" 95 --> 98
-    line [96, 97]
+    line [96, 97, 97]
 ```
 
-2026-11-24 96 → 2026-12-25 97（+1）
+2026-11-25 96 → 2026-12-26 97（+1）
 
 
 ---

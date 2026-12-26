@@ -1,6 +1,6 @@
 # umutkeltek/healthsave-observatory
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
+⭐ 117 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
 
 **自托管健康数据观测台：同步 Apple Health 到自有服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "umutkeltek/healthsave-observatory 星数(近 14 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 105 --> 118
     line [106, 107, 108, 109, 111, 112, 111, 112, 113, 114, 115, 116, 117, 117]
 ```
 
-2026-11-26 106 → 2026-12-25 117（+11）
+2026-11-27 106 → 2026-12-26 117（+11）
 
 
 ---

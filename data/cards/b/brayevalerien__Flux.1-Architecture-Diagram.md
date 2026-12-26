@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "brayevalerien/Flux.1-Architecture-Diagram 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 87 --> 89
     line [88, 88]
 ```
 
-2026-11-26 88 → 2026-12-25 88（+0）
+2026-11-27 88 → 2026-12-26 88（+0）
 
 
 ---

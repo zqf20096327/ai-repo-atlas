@@ -1,6 +1,6 @@
 # Ly-Systems-Lab/bit-agent
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Ly-Systems-Lab/bit-agent) · 组织维护 · 中文 README
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Ly-Systems-Lab/bit-agent) · 组织维护 · 中文 README
 
 **本地优先的个人 AI 伙伴：聊天、记忆、控制端侧设备**
 
@@ -46,12 +46,12 @@ bit-agent 是一个本地优先的聊天与工具调用 Agent，核心在 app/co
 ```mermaid
 xychart-beta
     title "Ly-Systems-Lab/bit-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # OnlyTerp/openclaw-optimization-guide
 
-⭐ 396 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/OnlyTerp/openclaw-optimization-guide) · [官网](https://x.com/OnlyTerp) · 个人维护
+⭐ 397 · JavaScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/OnlyTerp/openclaw-optimization-guide) · [官网](https://x.com/OnlyTerp) · 个人维护
 
 **OpenClaw AI agent 的生产优化指南（33 部分）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OnlyTerp/openclaw-optimization-guide 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 393 --> 397
-    line [394, 396, 395, 396, 396]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-20", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 393 --> 398
+    line [394, 396, 395, 396, 397]
 ```
 
-2026-11-26 394 → 2026-12-25 396（+2）
+2026-11-27 394 → 2026-12-26 397（+3）
 
 
 ---

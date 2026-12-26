@@ -1,6 +1,6 @@
 # mlverse/torch
 
-⭐ 567 · C++ · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/mlverse/torch) · [官网](https://torch.mlverse.org) · 组织维护
+⭐ 567 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mlverse/torch) · [官网](https://torch.mlverse.org) · 组织维护
 
 **R 语言的 Torch 深度学习接口：张量运算与自动微分**
 
@@ -45,12 +45,12 @@ mlverse 维护的 R 包，封装 libtorch 提供 R 语言版本的张量创建�
 ```mermaid
 xychart-beta
     title "mlverse/torch 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-10", "2026-12-26"]
     y-axis "stars" 566 --> 570
     line [569, 568, 567, 567]
 ```
 
-2026-11-26 569 → 2026-12-25 567（-2）
+2026-11-27 569 → 2026-12-26 567（-2）
 
 
 ---

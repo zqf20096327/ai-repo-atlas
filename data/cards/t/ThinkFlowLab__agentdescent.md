@@ -1,6 +1,6 @@
 # ThinkFlowLab/agentdescent
 
-⭐ 217 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
+⭐ 218 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ThinkFlowLab/agentdescent) · [官网](https://thinkflowlab.github.io/agentdescent/) · 组织维护
 
 **自进化 agent 优化框架：并行演化 prompts、skills 与 agent 代码**
 
@@ -46,12 +46,12 @@ AgentDescent 将梯度下降式的迭代用于 agent 自身参数：N 个 worker
 ```mermaid
 xychart-beta
     title "ThinkFlowLab/agentdescent 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-26"]
     y-axis "stars" 216 --> 222
-    line [221, 219, 218, 219, 218, 217, 218, 217, 217]
+    line [221, 219, 218, 219, 218, 217, 218, 217, 218]
 ```
 
-2026-11-26 221 → 2026-12-25 217（-4）
+2026-11-27 221 → 2026-12-26 218（-3）
 
 
 ---

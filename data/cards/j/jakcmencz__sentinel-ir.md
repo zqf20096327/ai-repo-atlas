@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
+⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir) · [官网](https://www.npmjs.com/package/sentinel-ir) · 个人维护
 
 **把源码压缩为可验证的结构化 IR 供 LLM 推理的 npm 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jakcmencz/sentinel-ir 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 18 --> 26
-    line [19, 23, 25]
+    title "jakcmencz/sentinel-ir 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 29
+    line [19, 23, 25, 28]
 ```
 
-2026-12-23 19 → 2026-12-25 25（+6）
+2026-12-23 19 → 2026-12-26 28（+9）
 
 
 ---

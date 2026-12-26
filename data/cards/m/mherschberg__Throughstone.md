@@ -1,6 +1,6 @@
 # mherschberg/Throughstone
 
-⭐ 18 · Shell · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/mherschberg/Throughstone) · [官网](https://throughstone.org) · 个人维护
+⭐ 18 · Shell · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/mherschberg/Throughstone) · [官网](https://throughstone.org) · 个人维护
 
 **架构优先的脚手架：带 AI 编码代理从想法到蓝图到实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mherschberg/Throughstone 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-17", "2026-12-26"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-26 16 → 2026-12-25 18（+2）
+2026-11-27 16 → 2026-12-26 18（+2）
 
 
 ---

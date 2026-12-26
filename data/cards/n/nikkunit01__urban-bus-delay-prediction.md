@@ -40,6 +40,18 @@
 > L19: - Predict stop-level bus delays using operational, temporal, spatial and meteorological features.
 > L298: - The implementation is a research prototype rather than a production-ready real-time prediction system.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nikkunit01/urban-bus-delay-prediction 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `56d3b8a3e763` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PythonnotJava/RemindAI
 
-⭐ 203 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
+⭐ 204 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PythonnotJava/RemindAI) · [官网](https://www.robot-shadow.cn/extend/remindai/) · 个人维护 · 中文 README
 
 **基于 Tauri2+Rust 的 Windows 桌面 AI Agent 应用**
 
@@ -45,13 +45,13 @@ RemindAI V2 使用 Rust 与 Tauri 2.0 实现的桌面端 Agent 软件，README �
 
 ```mermaid
 xychart-beta
-    title "PythonnotJava/RemindAI 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-07", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 198 --> 204
-    line [199, 201, 202, 203, 203]
+    title "PythonnotJava/RemindAI 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 200 --> 205
+    line [201, 202, 203, 204]
 ```
 
-2026-11-26 199 → 2026-12-25 203（+4）
+2026-11-27 201 → 2026-12-26 204（+3）
 
 
 ---

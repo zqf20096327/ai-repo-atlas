@@ -1,6 +1,6 @@
 # nagi-studio/nagi-bench
 
-⭐ 95 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
+⭐ 97 · HTML · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nagi-studio/nagi-bench) · [官网](http://bench.nagi.fun/) · 组织维护 · 中文 README
 
 **LLM 测评案例集：同提示词并排对比模型×Harness 的产出**
 
@@ -45,13 +45,13 @@ NAGI STUDIO 维护的 LLM 测评案例数据仓库，定义六道固定提示词
 
 ```mermaid
 xychart-beta
-    title "nagi-studio/nagi-bench 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 80 --> 96
-    line [81, 83, 84, 85, 86, 88, 92, 93, 94, 95]
+    title "nagi-studio/nagi-bench 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 80 --> 98
+    line [81, 83, 84, 85, 86, 88, 92, 93, 94, 95, 97]
 ```
 
-2026-11-26 81 → 2026-12-25 95（+14）
+2026-11-27 81 → 2026-12-26 97（+16）
 
 
 ---

@@ -1,6 +1,6 @@
 # Camalzadeh/Avaaz
 
-⭐ 3 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/Camalzadeh/Avaaz) · [官网](https://ai-academy.jamalzadeh.me/avaaz/) · 组织维护
+⭐ 4 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/Camalzadeh/Avaaz) · [官网](https://ai-academy.jamalzadeh.me/avaaz/) · 组织维护
 
 **阿塞拜疆手语手指字母识别模型训练与评测项目**
 
@@ -46,12 +46,12 @@ AI Academy 深度学习课程结业项目：用 MediaPipe 手部关键点训练 
 ```mermaid
 xychart-beta
     title "Camalzadeh/Avaaz 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

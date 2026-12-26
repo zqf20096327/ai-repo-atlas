@@ -1,6 +1,6 @@
 # dkyazzentwatwa/apple-flow
 
-⭐ 106 · Python · MIT · 推送 2026-03-30 · [GitHub](https://github.com/dkyazzentwatwa/apple-flow) · [官网](https://apple-flow-site.vercel.app/) · 个人维护 · 中文 README
+⭐ 107 · Python · MIT · 推送 2026-03-30 · [GitHub](https://github.com/dkyazzentwatwa/apple-flow) · [官网](https://apple-flow-site.vercel.app/) · 个人维护 · 中文 README
 
 **通过 iMessage/Mail 等 Apple 应用驱动 AI CLI 的 macOS 守护进程**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dkyazzentwatwa/apple-flow 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 105 --> 107
-    line [106, 106]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 105 --> 108
+    line [106, 107]
 ```
 
-2026-11-26 106 → 2026-12-25 106（+0）
+2026-11-27 106 → 2026-12-26 107（+1）
 
 
 ---

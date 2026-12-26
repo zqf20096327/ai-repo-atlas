@@ -1,6 +1,6 @@
 # kaist-ina/BWA-MEME
 
-⭐ 140 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaist-ina/BWA-MEME) · [官网](https://ina.kaist.ac.kr/projects/bwa-meme/) · 组织维护
+⭐ 141 · C++ · MIT · 推送 2026-12-17 · [GitHub](https://github.com/kaist-ina/BWA-MEME) · [官网](https://ina.kaist.ac.kr/projects/bwa-meme/) · 组织维护
 
 **面向 NGS 测序用户的 CPU 端 DNA 短读比对加速工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kaist-ina/BWA-MEME 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
-    y-axis "stars" 138 --> 141
-    line [139, 140, 140]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
+    y-axis "stars" 138 --> 142
+    line [139, 140, 141]
 ```
 
-2026-11-26 139 → 2026-12-25 140（+1）
+2026-11-27 139 → 2026-12-26 141（+2）
 
 
 ---

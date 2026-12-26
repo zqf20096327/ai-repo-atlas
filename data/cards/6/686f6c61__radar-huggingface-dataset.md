@@ -1,6 +1,6 @@
 # 686f6c61/radar-huggingface-dataset
 
-⭐ 28 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护
+⭐ 28 · CC-BY-4.0 · 推送 2026-12-25 · [GitHub](https://github.com/686f6c61/radar-huggingface-dataset) · [官网](https://radar-huggingface.686f6c61.dev) · 个人维护
 
 **Hugging Face 模型的开源数据集：规范化元数据与西语档案**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "686f6c61/radar-huggingface-dataset 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 22 --> 29
     line [23, 24, 23, 24, 25, 26, 27, 28, 28]
 ```
 
-2026-11-26 23 → 2026-12-25 28（+5）
+2026-11-27 23 → 2026-12-26 28（+5）
 
 
 ---

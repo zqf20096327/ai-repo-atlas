@@ -1,6 +1,6 @@
 # LeanEntropy/make-it-a-game
 
-⭐ 12 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LeanEntropy/make-it-a-game) · 个人维护
+⭐ 14 · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LeanEntropy/make-it-a-game) · 个人维护
 
 **给编码 agent 的游戏开发指令文档：让图片+想法生成可玩小游戏**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeanEntropy/make-it-a-game 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 8 --> 13
-    line [9, 10, 11, 12]
+    title "LeanEntropy/make-it-a-game 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 8 --> 15
+    line [9, 10, 11, 12, 14]
 ```
 
-2026-12-21 9 → 2026-12-25 12（+3）
+2026-12-21 9 → 2026-12-26 14（+5）
 
 
 ---

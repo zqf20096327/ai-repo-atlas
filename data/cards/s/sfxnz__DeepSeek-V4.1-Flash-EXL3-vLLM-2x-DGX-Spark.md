@@ -41,6 +41,18 @@
 > L89: Stock `vllm/vllm-openai` wheels do not load `DeepseekV41ForCausalLM`. The image starts from the pinned `deepseekv41
 > L109: The API is `http://127.0.0.1:8000/v1`. The served model is `deepseek-ai/DeepSeek-V4.1-Flash`. Cap is `MAX_NUM_SEQS
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfxnz/DeepSeek-V4.1-Flash-EXL3-vLLM-2x-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 30
+    line [29, 29]
+```
+
+2026-12-25 29 → 2026-12-26 29（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5cab69cf0393` · [字段定义](../../DATASET.md)*

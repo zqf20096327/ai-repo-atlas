@@ -1,6 +1,6 @@
 # plmbr/notebook-intelligence
 
-⭐ 364 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/plmbr/notebook-intelligence) · [官网](https://nbi.plmbr.dev) · 组织维护
+⭐ 364 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/plmbr/notebook-intelligence) · [官网](https://nbi.plmbr.dev) · 组织维护
 
 **为 JupyterLab 提供聊天、内联编辑、自动补全与驱动 notebook 的 AI 编码助手**
 
@@ -44,13 +44,13 @@ JupyterLab 扩展，为 notebook 环境添加聊天面板、内联编辑、自�
 
 ```mermaid
 xychart-beta
-    title "plmbr/notebook-intelligence 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-25"]
+    title "plmbr/notebook-intelligence 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 356 --> 365
-    line [357, 358, 359, 360, 362, 363, 364]
+    line [357, 358, 359, 360, 362, 363, 364, 364]
 ```
 
-2026-11-26 357 → 2026-12-25 364（+7）
+2026-11-27 357 → 2026-12-26 364（+7）
 
 
 ---

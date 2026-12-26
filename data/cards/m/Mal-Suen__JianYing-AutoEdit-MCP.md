@@ -1,6 +1,6 @@
 # Mal-Suen/JianYing-AutoEdit-MCP
 
-⭐ 21 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/Mal-Suen/JianYing-AutoEdit-MCP) · 个人维护 · 中文 README
+⭐ 23 · Python · GPL-3.0 · 推送 2026-10-30 · [GitHub](https://github.com/Mal-Suen/JianYing-AutoEdit-MCP) · 个人维护 · 中文 README
 
 **让 AI 通过 MCP 协议组装剪映草稿的服务器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mal-Suen/JianYing-AutoEdit-MCP 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11 --> 22
-    line [13, 12, 13, 14, 15, 16, 17, 18, 19, 21]
+    title "Mal-Suen/JianYing-AutoEdit-MCP 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 24
+    line [13, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23]
 ```
 
-2026-11-26 13 → 2026-12-25 21（+8）
+2026-11-27 13 → 2026-12-26 23（+10）
 
 
 ---

@@ -1,6 +1,6 @@
 # replikativ/dvergr
 
-⭐ 41 · Clojure · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/replikativ/dvergr) · [官网](https://simm.is) · 个人维护
+⭐ 41 · Clojure · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/replikativ/dvergr) · [官网](https://simm.is) · 个人维护
 
 **面向开发者的 Clojure LLM agent 框架，带类 git 记忆模型**
 
@@ -45,12 +45,12 @@ dvergr 是一个 Clojure 库与开发者守护进程：以基于消息的 room �
 ```mermaid
 xychart-beta
     title "replikativ/dvergr 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-26"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-12-19 40 → 2026-12-25 41（+1）
+2026-12-19 40 → 2026-12-26 41（+1）
 
 
 ---

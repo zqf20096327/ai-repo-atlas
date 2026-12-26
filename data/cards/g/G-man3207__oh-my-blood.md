@@ -1,6 +1,6 @@
 # G-man3207/oh-my-blood
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
 
 **终端里的极简 AI 编码 agent，用 Blood 语言写的单二进制 omb**
 
@@ -40,6 +40,18 @@
 > L3: A minimal coding agent for the terminal, written in Blood. The command is `omb`.
 > L72: omb starts Claude Code to reach the model and does the rest itself, with its own tools; your Claude Code settings, 
 > L160: The model can read, write, edit and search files, run commands in the foreground or background, run Python and Jav
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "G-man3207/oh-my-blood 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

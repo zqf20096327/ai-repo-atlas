@@ -1,10 +1,10 @@
 # rociiu/talorys
 
-⭐ 1,507 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
+⭐ 1,509 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
 
-**部署在用户自有 Cloudflare 账户中的个人 AI 助手**
+**部署在你自己 Cloudflare 账户里的单用户个人 AI 助手**
 
-开源个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内：聊天（SSE 流式输出、工具调用审批卡）、持久记忆（可检索编辑）、任务/笔记/项目管理、基于 Durable Object 定时器的提醒与自动化。单用户设计，无注册、无遥测，数据存于单个 SQLite Durable Object。聊天模型用 Workers AI 的 GLM-4.7-flash，适配 Cloudflare 免费套餐的每日配额；AI 不可用时任务、笔记等核心功能仍可运行。Web 搜索、语义召回、远程 MCP 为可选功能，默认关闭。
+开源个人 AI 助手，完全运行在用户自己的 Cloudflare 账户内：提供流式聊天、可查看/编辑/删除的持久记忆、任务/笔记/项目管理、基于 Durable Object 闹钟的定时提醒与自动化，以及可选的 R2 私人文件库、远程 MCP 服务器接入和网络搜索。通过 npx create-talorys 一条命令完成引导式部署到 Workers 免费套餐，默认使用 Workers AI 的 glm-4.7-flash 模型，单用户设计、无遥测，且在 AI 配额用尽时核心功能仍可运行。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 一条命令部署到自有 Cloudflare 账户（npx create-talorys@latest）
-- 可检视、可编辑的持久记忆与记忆历史追踪
-- 事件 webhook + Trigger→Conditions→Actions 规则引擎，无需 AI 也能运行
-- 免费套餐友好：每日 AI 配额耗尽后其余功能照常工作
+- 一条命令部署到自己的 Cloudflare 账户（Workers 免费套餐可运行）
+- 可检查、搜索、编辑、删除的持久记忆，仅发送最相关记忆给模型
+- 对话中交互式任务规划：先出可编辑计划卡，确认后一次性创建
+- 聊天与提醒之外支持 webhooks、MCP 工具、Web Push 加密通知
 
 ## 适用场景
 
-- 在自有云账户中搭建不依赖第三方服务商的个人 AI 助手
-- 通过聊天管理任务、笔记并设定提醒与例行自动化
-- 接收 GitHub / Home Assistant / iOS 快捷指令的 webhook 触发自动化
+- 在自有云账户里搭建不留数据给第三方的私人 AI 聊天与记事助手
+- 用自然语言让 AI 帮我规划任务并把计划一次性建成
+- 接收 GitHub / Home Assistant / iOS 快捷指令的 webhook 自动创建任务和提醒
+- 在免费套餐额度内运行个人 AI agent，不依赖厂商托管账号
 
 ## 场景标签
 
-`AI 助手` `知识库管理` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L20:  Talorys is a free, open-source personal AI assistant that runs entirely inside
-> L41: - **Private chat** — streaming SSE responses, Markdown rendering, clickable tool activity chips, and explicit appro
-> L101: |**Workers AI**|Chat model (`@cf/zai-org/glm-4.7-flash`)|Yes, daily allocation|
+> L22:  Talorys is a free, open-source personal AI assistant that runs entirely inside
+> L44: - **Today** — a calm daily overview with your focus tasks, overdue and upcoming work, project activity, reminders, 
+> L106: |**Workers AI**|Chat model (`@cf/zai-org/glm-4.7-flash`)|Yes, daily allocation|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "rociiu/talorys 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 1484 --> 1509
-    line [1486, 1493, 1497, 1498, 1500, 1501, 1502, 1503, 1502, 1503, 1505, 1504, 1505, 1506, 1507]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1492 --> 1510
+    line [1493, 1497, 1498, 1500, 1501, 1502, 1503, 1502, 1503, 1505, 1504, 1505, 1506, 1507, 1509]
 ```
 
-2026-11-26 1,486 → 2026-12-25 1,507（+21）
+2026-11-27 1,493 → 2026-12-26 1,509（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `e76af4b7d974` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3264d62d6ede` · [字段定义](../../DATASET.md)*

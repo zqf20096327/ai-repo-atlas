@@ -1,6 +1,6 @@
 # voyager67/Neural-Networks-Playground
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/voyager67/Neural-Networks-Playground) · [官网](https://voyager67.github.io/Neural-Networks-Playground/) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/voyager67/Neural-Networks-Playground) · [官网](https://voyager67.github.io/Neural-Networks-Playground/) · 个人维护
 
 **浏览器中训练并可视化小型 MLP 的交互式学习实验室**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "voyager67/Neural-Networks-Playground 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 4 --> 20
-    line [5, 6, 7, 9, 17, 18, 19]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 26
+    line [6, 7, 9, 17, 18, 19, 25]
 ```
 
-2026-11-26 5 → 2026-12-25 19（+14）
+2026-11-27 6 → 2026-12-26 25（+19）
 
 
 ---

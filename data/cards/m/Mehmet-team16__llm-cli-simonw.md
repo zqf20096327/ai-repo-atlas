@@ -1,6 +1,6 @@
 # Mehmet-team16/llm-cli-simonw
 
-⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Mehmet-team16/llm-cli-simonw) · [官网](https://mehmet-team16.github.io/llm-cli-simonw/) · 组织维护
+⭐ 262 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Mehmet-team16/llm-cli-simonw) · [官网](https://mehmet-team16.github.io/llm-cli-simonw/) · 组织维护
 
 **给脚本开发者的 LLM 命令行工具：发提示、流式回复、打印 token 用量**
 
@@ -45,13 +45,13 @@ Windows 10/11 下的命令行工具，面向在定时任务和 CI 步骤中调�
 
 ```mermaid
 xychart-beta
-    title "Mehmet-team16/llm-cli-simonw 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 201
-    line [49, 188]
+    title "Mehmet-team16/llm-cli-simonw 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 283
+    line [49, 188, 262]
 ```
 
-2026-12-24 49 → 2026-12-25 188（+139）
+2026-12-24 49 → 2026-12-26 262（+213）
 
 
 ---

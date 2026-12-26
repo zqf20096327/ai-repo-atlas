@@ -1,6 +1,6 @@
 # wiseria-ai-labs/pie-ai-agent
 
-⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
+⭐ 101 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wiseria-ai-labs/pie-ai-agent) · [官网](https://pie.chat) · 组织维护 · 中文 README
 
 **开源 Chrome 侧边栏浏览器 AI 代理：代你操作网页完成任务**
 
@@ -46,12 +46,12 @@ Pie 是 Chrome/Chromium 浏览器的 Manifest V3 扩展，以侧边栏形式运�
 ```mermaid
 xychart-beta
     title "wiseria-ai-labs/pie-ai-agent 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-16", "2026-12-26"]
     y-axis "stars" 96 --> 102
     line [97, 98, 99, 101, 101]
 ```
 
-2026-11-26 97 → 2026-12-25 101（+4）
+2026-11-27 97 → 2026-12-26 101（+4）
 
 
 ---

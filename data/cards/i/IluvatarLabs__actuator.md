@@ -47,12 +47,12 @@ Actuator 面向需要在本地 GPU/Apple Silicon 上后训练开源模型的用�
 ```mermaid
 xychart-beta
     title "IluvatarLabs/actuator 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-21 5 → 2026-12-25 5（+0）
+2026-12-21 5 → 2026-12-26 5（+0）
 
 
 ---

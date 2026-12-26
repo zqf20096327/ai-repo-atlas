@@ -1,6 +1,6 @@
 # wice2261-ux/atelier-board
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wice2261-ux/atelier-board) · [官网](https://wice2261-ux.github.io/atelier-board/) · 个人维护 · 中文 README
+⭐ 14 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/wice2261-ux/atelier-board) · [官网](https://wice2261-ux.github.io/atelier-board/) · 个人维护 · 中文 README
 
 **面向 AI 图像创作者的可视化构图与批改画布，生成结构化提示词**
 
@@ -45,13 +45,13 @@ Atelier Board 是一个运行在浏览器中的实时交互画布，把构图、
 
 ```mermaid
 xychart-beta
-    title "wice2261-ux/atelier-board 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 7 --> 14
-    line [8, 9, 10, 11, 12, 13]
+    title "wice2261-ux/atelier-board 星数(近 7 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 15
+    line [8, 9, 10, 11, 12, 13, 14]
 ```
 
-2026-12-06 8 → 2026-12-25 13（+5）
+2026-12-06 8 → 2026-12-26 14（+6）
 
 
 ---

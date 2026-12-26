@@ -1,6 +1,6 @@
 # Hugues-DTANKOUO/olga
 
-⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Hugues-DTANKOUO/olga) · [官网](https://hugues-dtankouo.github.io/olga/) · 个人维护
+⭐ 10 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Hugues-DTANKOUO/olga) · [官网](https://hugues-dtankouo.github.io/olga/) · 个人维护
 
 **为 LLM/RAG 流水线解析 PDF/DOCX/XLSX/HTML 为 Markdown 与类型化 JSON**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Hugues-DTANKOUO/olga 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

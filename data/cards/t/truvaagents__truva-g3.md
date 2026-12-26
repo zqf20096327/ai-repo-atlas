@@ -47,12 +47,12 @@ TruvaG3 是 microagents 架构的开源参考实现：专用 agent 与工具作�
 ```mermaid
 xychart-beta
     title "truvaagents/truva-g3 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

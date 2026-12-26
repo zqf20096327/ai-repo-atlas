@@ -1,6 +1,6 @@
 # oskar26/hain
 
-⭐ 13 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
+⭐ 14 · Kotlin · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/oskar26/hain) · 个人维护
 
 **Android 端完全本地运行的隐私 AI 聊天助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oskar26/hain 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 13]
+    title "oskar26/hain 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 13, 14]
 ```
 
-2026-12-21 10 → 2026-12-25 13（+3）
+2026-12-21 10 → 2026-12-26 14（+4）
 
 
 ---

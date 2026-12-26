@@ -1,6 +1,6 @@
 # gnt-ai/gnt
 
-⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gnt-ai/gnt) · [官网](https://docs.gntai.dev) · 组织维护
+⭐ 31 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/gnt-ai/gnt) · [官网](https://docs.gntai.dev) · 组织维护
 
 **让 AI agent 执行动作前先检查公司规则的 MCP 守门服务**
 
@@ -40,6 +40,18 @@ gnt 在本地以 Docker 部署一套 MCP 服务，agent 在执行退款、删除
 > L9: Run the setup below once and every agent your team runs has a **git-native rulebook** it has to check over **MCP** b
 > L92: |`check_action`|Checks a described action against your approved rules before an agent takes it. Returns `allowed`, 
 > L179: gnt is Apache-2.0. Run it locally with your own keys. There's no hosted version and nothing to sign up for.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "gnt-ai/gnt 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-25 31 → 2026-12-26 31（+0）
 
 
 ---

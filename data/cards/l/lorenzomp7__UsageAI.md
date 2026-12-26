@@ -1,6 +1,6 @@
 # lorenzomp7/UsageAI
 
-⭐ 5 · Kotlin · 推送 2026-12-24 · [GitHub](https://github.com/lorenzomp7/UsageAI) · [官网](https://github.com/lorenzomp7/UsageAI/releases/latest) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 AI 订阅用户提供用量阈值预警的 Android/Windows 应用**
 

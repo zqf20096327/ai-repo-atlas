@@ -1,6 +1,6 @@
 # iusztinpaul/ai-research-os-workshop
 
-⭐ 190 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/iusztinpaul/ai-research-os-workshop) · [官网](https://academy.towardsai.net/courses/agent-engineering?utm_source=github&utm_medium=aieng&utm_campaign=2026_aieng_sf_online) · 个人维护
+⭐ 191 · Python · MIT · 推送 2026-06-27 · [GitHub](https://github.com/iusztinpaul/ai-research-os-workshop) · [官网](https://academy.towardsai.net/courses/agent-engineering?utm_source=github&utm_medium=aieng&utm_campaign=2026_aieng_sf_online) · 个人维护
 
 **给研究者的 Claude Code/Codex 技能包：把第二大脑变成可复用研究记忆**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "iusztinpaul/ai-research-os-workshop 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 185 --> 191
-    line [186, 187, 188, 190, 190]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 185 --> 192
+    line [186, 187, 188, 190, 191]
 ```
 
-2026-11-26 186 → 2026-12-25 190（+4）
+2026-11-27 186 → 2026-12-26 191（+5）
 
 
 ---

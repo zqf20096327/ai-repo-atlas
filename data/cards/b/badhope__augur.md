@@ -1,6 +1,6 @@
 # badhope/augur
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/badhope/augur) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/badhope/augur) · 个人维护 · 中文 README
 
 **面向传统文化研究者的八字/紫微/梅花排盘与问事会诊 Web 平台**
 
@@ -40,6 +40,18 @@
 
 > L15: - 用确定性程序排 **子平八字、紫微斗数、梅花易数**，盘面事实由本地内核计算；
 > L19: - AI 会诊（Mastra）只是**可替换模块**（`apps/agent`），未配置模型密钥时全站使用本地规则照常运行。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "badhope/augur 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-25 12 → 2026-12-26 12（+0）
 
 
 ---

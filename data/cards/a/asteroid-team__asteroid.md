@@ -1,6 +1,6 @@
 # asteroid-team/asteroid
 
-⭐ 2,609 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/asteroid-team/asteroid) · [官网](https://asteroid-team.github.io/) · 组织维护
+⭐ 2,608 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/asteroid-team/asteroid) · [官网](https://asteroid-team.github.io/) · 组织维护
 
 **面向研究者的 PyTorch 音频源分离工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "asteroid-team/asteroid 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-04", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 2603 --> 2610
-    line [2605, 2606, 2605, 2604, 2605, 2608, 2609, 2609]
+    line [2605, 2606, 2605, 2604, 2605, 2608, 2609, 2608]
 ```
 
-2026-11-26 2,605 → 2026-12-25 2,609（+4）
+2026-11-27 2,605 → 2026-12-26 2,608（+3）
 
 
 ---

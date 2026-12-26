@@ -46,12 +46,12 @@ Acuity model zoo 收录由 Acuity 工具链创建或从 Caffe/TensorFlow/PyTorch
 ```mermaid
 xychart-beta
     title "VeriSilicon/acuity-models 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 162 --> 165
     line [163, 164, 164]
 ```
 
-2026-11-26 163 → 2026-12-25 164（+1）
+2026-11-27 163 → 2026-12-26 164（+1）
 
 
 ---

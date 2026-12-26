@@ -1,6 +1,6 @@
 # ZenSystemAI/Zengram
 
-⭐ 64 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZenSystemAI/Zengram) · [官网](https://zensystem.ai) · 组织维护
+⭐ 64 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZenSystemAI/Zengram) · [官网](https://zensystem.ai) · 组织维护
 
 **为多 AI Agent 提供跨机器共享记忆的 MCP 服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZenSystemAI/Zengram 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 63 --> 65
     line [64, 64]
 ```
 
-2026-11-26 64 → 2026-12-25 64（+0）
+2026-11-27 64 → 2026-12-26 64（+0）
 
 
 ---

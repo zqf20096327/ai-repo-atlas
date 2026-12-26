@@ -1,6 +1,6 @@
 # deepvariance/touchdown
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/deepvariance/touchdown) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/deepvariance/touchdown) · 组织维护
 
 **终端里的开源编码代理：写代码、跑测试、修到通过**
 
@@ -40,6 +40,18 @@
 
 > L5: Touchdown is a coding agent that lives in your terminal. Tell it what you want in plain words. It reads your project
 > L42: - **Use any model.** TensorFactory, your ChatGPT plan, OpenAI, Anthropic, Google, OpenRouter, Ollama and more. You 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "deepvariance/touchdown 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-25 7 → 2026-12-26 7（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # IamBlum/pm-copilot
 
-⭐ 55 · Shell · MIT · 推送 2026-09-20 · [GitHub](https://github.com/IamBlum/pm-copilot) · [官网](https://imdanielblum.com) · 个人维护
+⭐ 56 · Shell · MIT · 推送 2026-09-20 · [GitHub](https://github.com/IamBlum/pm-copilot) · [官网](https://imdanielblum.com) · 个人维护
 
 **面向产品经理的 Claude 插件：代跑周会准备、晨报等例行动作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "IamBlum/pm-copilot 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 51 --> 56
-    line [52, 53, 54, 55, 55]
+    title "IamBlum/pm-copilot 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 52 --> 57
+    line [53, 54, 55, 56]
 ```
 
-2026-11-26 52 → 2026-12-25 55（+3）
+2026-11-27 53 → 2026-12-26 56（+3）
 
 
 ---

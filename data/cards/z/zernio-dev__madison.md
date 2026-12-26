@@ -1,6 +1,6 @@
 # zernio-dev/madison
 
-⭐ 168 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
+⭐ 183 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zernio-dev/madison) · [官网](https://www.madison.sh) · 组织维护
 
 **自托管 AI agent，监控并管理 Google 与 Meta 广告账户**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "zernio-dev/madison 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 62 --> 177
-    line [71, 168]
+    title "zernio-dev/madison 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 60 --> 194
+    line [71, 168, 183]
 ```
 
-2026-12-24 71 → 2026-12-25 168（+97）
+2026-12-24 71 → 2026-12-26 183（+112）
 
 
 ---

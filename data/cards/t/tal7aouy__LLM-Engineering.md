@@ -1,6 +1,6 @@
 # tal7aouy/LLM-Engineering
 
-⭐ 71 · Jupyter Notebook · MIT · 推送 2026-09-05 · [GitHub](https://github.com/tal7aouy/LLM-Engineering) · 个人维护
+⭐ 72 · Jupyter Notebook · MIT · 推送 2026-09-05 · [GitHub](https://github.com/tal7aouy/LLM-Engineering) · 个人维护
 
 **24 周 LLM 工程师学习路线图：从基础到生产级**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tal7aouy/LLM-Engineering 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 61 --> 72
-    line [62, 63, 64, 65, 69, 70, 71]
+    title "tal7aouy/LLM-Engineering 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 61 --> 73
+    line [62, 63, 64, 65, 69, 70, 71, 72]
 ```
 
-2026-11-26 62 → 2026-12-25 71（+9）
+2026-11-27 62 → 2026-12-26 72（+10）
 
 
 ---

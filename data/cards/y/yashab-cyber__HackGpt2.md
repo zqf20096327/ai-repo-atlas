@@ -1,6 +1,6 @@
 # yashab-cyber/HackGpt2
 
-⭐ 110 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yashab-cyber/HackGpt2) · [官网](https://yashab-cyber.github.io/HackGpt2/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **授权场景下的 AI 安全评估与漏洞管理平台**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

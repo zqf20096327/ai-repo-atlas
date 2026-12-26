@@ -1,6 +1,6 @@
 # Jimmo910/naparnik-agent
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jimmo910/naparnik-agent) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Jimmo910/naparnik-agent) · 个人维护
 
 **跨平台终端 AI 编码代理，1С:Напарник 服务的独立 CLI 客户端**
 
@@ -40,6 +40,18 @@
 > L3: Агент в терминале для Windows, Linux и macOS. Rust.
 > L5: Программа работает через публичный API сервиса 1С:Напарник (code.1c.ai) с вашим собственным ключом. Это
 > L88: **4. Работа.** В каталоге проекта (не в домашнем каталоге) выполните `naparnik`, напишите задачу,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jimmo910/naparnik-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
 
 
 ---

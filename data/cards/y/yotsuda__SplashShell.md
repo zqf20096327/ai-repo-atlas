@@ -1,6 +1,6 @@
 # yotsuda/SplashShell
 
-⭐ 30 · C# · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/splashshell) · 个人维护
+⭐ 30 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yotsuda/SplashShell) · [官网](https://www.npmjs.com/package/splashshell) · 个人维护
 
 **共享终端 MCP 服务器：让 AI 与用户在同一 shell 会话协作**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yotsuda/SplashShell 星数(近 5 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-12", "2026-12-16", "2026-12-26"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 30, 30]
 ```
 
-2026-12-04 27 → 2026-12-25 30（+3）
+2026-12-04 27 → 2026-12-26 30（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # virtualramblas/Domain-Specific-Small-Language-Models
 
-⭐ 114 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/virtualramblas/Domain-Specific-Small-Language-Models) · 个人维护
+⭐ 115 · Jupyter Notebook · Apache-2.0 · 推送 2026-08-27 · [GitHub](https://github.com/virtualramblas/Domain-Specific-Small-Language-Models) · 个人维护
 
 **《Domain-Specific Small Language Models》一书配套 Colab 笔记本仓库**
 
@@ -44,12 +44,12 @@ Manning Publications《Domain-Specific Small Language Models》书籍的配套�
 ```mermaid
 xychart-beta
     title "virtualramblas/Domain-Specific-Small-Language-Models 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 107 --> 115
-    line [108, 109, 111, 112, 113, 114]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 108 --> 116
+    line [109, 111, 112, 113, 114, 115]
 ```
 
-2026-11-26 108 → 2026-12-25 114（+6）
+2026-11-27 109 → 2026-12-26 115（+6）
 
 
 ---

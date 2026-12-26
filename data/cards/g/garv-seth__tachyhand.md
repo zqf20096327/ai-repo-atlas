@@ -1,6 +1,6 @@
 # garv-seth/tachyhand
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/garv-seth/tachyhand) · [官网](https://garv-seth.github.io/tachyhand/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/garv-seth/tachyhand) · [官网](https://garv-seth.github.io/tachyhand/) · 个人维护
 
 **macOS 全本地语音操控电脑的开源代理（OpenAI Skydive 替代）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "garv-seth/tachyhand 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 5（+2）
 
 
 ---

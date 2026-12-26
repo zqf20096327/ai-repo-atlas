@@ -1,6 +1,6 @@
 # Shaitrish/rupok
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Shaitrish/rupok) · [官网](https://rupok.app) · 个人维护 · 中文 README
 
 **面向教师的开源智能白板，内置自有 AI 与 MCP 桥接**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shaitrish/rupok 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-20 3 → 2026-12-25 4（+1）
+2026-12-20 3 → 2026-12-26 4（+1）
 
 
 ---

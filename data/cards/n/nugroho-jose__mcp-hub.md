@@ -1,6 +1,6 @@
 # nugroho-jose/mcp-hub
 
-⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nugroho-jose/mcp-hub) · [官网](https://nugroho-jose.github.io/mcp-hub/) · 个人维护
+⭐ 264 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nugroho-jose/mcp-hub) · [官网](https://nugroho-jose.github.io/mcp-hub/) · 个人维护
 
 **给 AI 客户端用户集中管理本地 MCP 服务器与工具权限的桌面应用**
 
@@ -44,13 +44,13 @@ Mcp Hub 是一款 Windows 10/11 本地桌面应用，用于管理 Model Context 
 
 ```mermaid
 xychart-beta
-    title "nugroho-jose/mcp-hub 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 204
-    line [42, 190]
+    title "nugroho-jose/mcp-hub 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 286
+    line [42, 190, 264]
 ```
 
-2026-12-24 42 → 2026-12-25 190（+148）
+2026-12-24 42 → 2026-12-26 264（+222）
 
 
 ---

@@ -1,6 +1,6 @@
 # mustafaromanov847/groq-sdk
 
-⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mustafaromanov847/groq-sdk) · [官网](https://mustafaromanov847.github.io/groq-sdk/) · 个人维护
+⭐ 264 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mustafaromanov847/groq-sdk) · [官网](https://mustafaromanov847.github.io/groq-sdk/) · 个人维护
 
 **面向开发者的 Groq 低延迟推理客户端（Python/TypeScript）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mustafaromanov847/groq-sdk 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 194
-    line [45, 181]
+    title "mustafaromanov847/groq-sdk 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 285
+    line [45, 181, 264]
 ```
 
-2026-12-24 45 → 2026-12-25 181（+136）
+2026-12-24 45 → 2026-12-26 264（+219）
 
 
 ---

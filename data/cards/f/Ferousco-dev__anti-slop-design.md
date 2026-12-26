@@ -1,6 +1,6 @@
 # Ferousco-dev/anti-slop-design
 
-⭐ 24 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Ferousco-dev/anti-slop-design) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-10-02 · [GitHub](https://github.com/Ferousco-dev/anti-slop-design) · 个人维护
 
 **给 Claude 的设计规范 Skill：阻止 AI 生成千篇一律的界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ferousco-dev/anti-slop-design 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 21 --> 25
-    line [22, 23, 24, 24]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25]
 ```
 
-2026-11-26 22 → 2026-12-25 24（+2）
+2026-11-27 22 → 2026-12-26 25（+3）
 
 
 ---

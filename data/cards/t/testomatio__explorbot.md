@@ -1,6 +1,6 @@
 # testomatio/explorbot
 
-⭐ 123 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
+⭐ 125 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
 
 **面向 QA 的探索式浏览器测试 AI Agent**
 
@@ -46,13 +46,13 @@ Explorbot 是面向 Web 应用的探索式测试 Agent：给定目标与 URL 后
 
 ```mermaid
 xychart-beta
-    title "testomatio/explorbot 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 110 --> 124
-    line [111, 112, 113, 115, 116, 117, 119, 121, 122, 123]
+    title "testomatio/explorbot 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 110 --> 126
+    line [111, 112, 113, 115, 116, 117, 119, 121, 122, 123, 125]
 ```
 
-2026-11-26 111 → 2026-12-25 123（+12）
+2026-11-27 111 → 2026-12-26 125（+14）
 
 
 ---

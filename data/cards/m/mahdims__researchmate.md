@@ -1,6 +1,6 @@
 # mahdims/researchmate
 
-⭐ 11 · Python · 推送 2026-12-22 · [GitHub](https://github.com/mahdims/researchmate) · [官网](researchmate.app) · 个人维护
+⭐ 11 · Python · 推送 2026-12-24 · [GitHub](https://github.com/mahdims/researchmate) · [官网](researchmate.app) · 个人维护
 
 **运筹优化×AI 交叉领域论文策展清单（研究代理筛选评分）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mahdims/researchmate 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 11（+0）
 
 
 ---

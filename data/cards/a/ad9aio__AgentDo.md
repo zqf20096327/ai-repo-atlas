@@ -1,6 +1,6 @@
 # ad9aio/AgentDo
 
-⭐ 3 · PowerShell · 推送 2026-12-24 · [GitHub](https://github.com/ad9aio/AgentDo) · [官网](https://ad9.ai) · 组织维护 · 中文 README
+⭐ 3 · PowerShell · 推送 2026-12-25 · [GitHub](https://github.com/ad9aio/AgentDo) · [官网](https://ad9.ai) · 组织维护 · 中文 README
 
 **桌面工具：一键安装与修复 Claude Code 等 22 个 AI 工具**
 
@@ -40,6 +40,18 @@
 > L3:  Claude Code or Codex won’t install or connect? AgentDo helps you fix it.
 > L60: AgentDo works with 22 AI tools.
 > L39: The check looks at the settings Claude Code and Codex use now: a key that is rejected, a wrong address, a proxy tha
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ad9aio/AgentDo 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

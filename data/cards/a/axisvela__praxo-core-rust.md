@@ -1,6 +1,6 @@
 # axisvela/praxo-core-rust
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-rust) · [官网](https://axisvela.github.io/praxo-core/languages/rust/) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/axisvela/praxo-core-rust) · [官网](https://axisvela.github.io/praxo-core/languages/rust/) · 组织维护
 
 **可嵌入的 Rust AI agent 框架：提供 agent 循环、工具调用与策略控制**
 
@@ -46,12 +46,12 @@ PRAXO-CORE 的原生 Rust 实现，以 crate 形式发布于 crates.io，进程�
 ```mermaid
 xychart-beta
     title "axisvela/praxo-core-rust 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-25 4（+0）
+2026-11-27 4 → 2026-12-26 4（+0）
 
 
 ---

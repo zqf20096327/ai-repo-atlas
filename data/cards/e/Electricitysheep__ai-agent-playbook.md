@@ -1,6 +1,6 @@
 # Electricitysheep/ai-agent-playbook
 
-⭐ 34 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/Electricitysheep/ai-agent-playbook) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-08-13 · [GitHub](https://github.com/Electricitysheep/ai-agent-playbook) · 个人维护 · 中文 README
 
 **AI Agent 工程×量化金融的原创调研知识库（106 篇+16 实验）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Electricitysheep/ai-agent-playbook 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 33 --> 35
-    line [34, 34]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 33 --> 36
+    line [34, 35]
 ```
 
-2026-11-26 34 → 2026-12-25 34（+0）
+2026-11-27 34 → 2026-12-26 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # anna-st-40/memoryvault
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anna-st-40/memoryvault) · 个人维护
 
 **自托管视频归档：自动转录与语义搜索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anna-st-40/memoryvault 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-14", "2026-12-26"]
     y-axis "stars" 17 --> 21
     line [18, 19, 20, 20]
 ```
 
-2026-11-26 18 → 2026-12-25 20（+2）
+2026-11-27 18 → 2026-12-26 20（+2）
 
 
 ---

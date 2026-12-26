@@ -1,10 +1,10 @@
 # xtekky/gpt4free
 
-⭐ 67,245 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
+⭐ 67,251 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/xtekky/gpt4free) · [官网](https://t.me/g4f_channel) · 组织维护
 
-**聚合多 Provider 免费接入 LLM 的客户端与 API 服务**
+**为开发者聚合多提供商 LLM 接入的客户端与 OpenAI 兼容 API**
 
-社区驱动的多 Provider 聚合项目：将多个可访问的 LLM 与媒体生成 Provider 收拢为统一入口，提供 Python/JavaScript 客户端库、OpenAI 兼容的 FastAPI 推理 API、可选本地 Web GUI、CLI（含本地模型驱动的命令生成）与 MCP Server（web_search/web_scrape/image_generation 工具，可接入 Claude Desktop）。安装走 PyPI、Docker（full/slim/sandbox-desktop 镜像）或源码；部分 Provider 需 Chrome/Chromium 浏览器自动化并登录获取 cookies/HAR。另含 Rust 重写版（server/CLI/桌面应用）。
+GPT4Free (g4f) 是社区驱动的项目，聚合多个可访问的提供商与接口，提供多提供商适配器、本地 Web GUI、FastAPI 实现的 OpenAI 兼容推理 API、Python/JavaScript 客户端库，以及图像/音频/视频生成工具。安装方式包括 Docker（full/slim 镜像）、pip（含可选 extras 分组）与源码；部分提供商适配器需要 Chrome/Chromium 浏览器自动化。另含 CLI 命令助手（默认使用 GPT4All GGUF 本地模型栈）、MCP 服务器（stdio/HTTP 模式，提供 web_search、web_scrape、image_generation 等工具）与沙箱桌面镜像。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@
 
 ## 能力要点
 
-- OpenAI 兼容 REST 推理 API 与 Python/JS 客户端库
-- MCP Server 提供联网搜索、网页抓取与图像生成工具
-- Docker 沙箱桌面镜像内置 100+ AI 工具并带出站防火墙
-- g4f cmd 支持本地模型（GPT4All GGUF/Ollama/LlamaCpp）生成并执行命令
+- 多提供商适配器 + OpenAI 兼容 FastAPI 推理 API
+- Python/JS 客户端、本地 Web GUI、full/slim Docker 镜像
+- 内置 MCP 服务器（stdio/HTTP），供 Claude 等助手调用搜索/抓取/图像生成
+- CLI 命令助手默认使用本地 GPT4All GGUF 模型栈（Llama 3.2 3B）
 
 ## 适用场景
 
-- 用一个 OpenAI 兼容 API 接入多个模型 Provider
-- 给 Claude 等 AI 助手挂载搜索/抓取/图像生成工具
-- 本地起一个带 Web GUI 的聊天与媒体生成服务
+- 在本地搭建 OpenAI 兼容 API 供自有程序调用多提供商模型
+- 用本地 GUI 或客户端库直接发起文本与图像生成
+- 通过 MCP 服务器给桌面 AI 助手接入网页搜索与抓取能力
+- 在沙箱桌面环境中运行 100+ 预装 AI 工具
 
 ## 场景标签
 
-`聊天机器人` `模型网关` · 领域:Agent 开发
+`聊天机器人` `模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L23: GPT4Free (g4f) is a community-driven project that aggregates multiple accessible providers and interfaces to make w
-> L33: - FastAPI-based OpenAI-compatible API (Inference API).
-> L246: ### MCP Server
+> L17: GPT4Free (g4f) is a community-driven project that aggregates multiple accessible providers and interfaces to make w
+> L27: - FastAPI-based OpenAI-compatible API (Inference API).
+> L30: - Multi-provider adapters (LLMs, media providers, local inference backends).
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "xtekky/gpt4free 星数(近 26 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 67097 --> 67261
-    line [67110, 67114, 67119, 67127, 67131, 67146, 67147, 67150, 67154, 67153, 67157, 67170, 67179, 67187, 67189, 67200, 67213, 67211, 67223, 67225, 67234, 67236, 67244, 67247, 67248, 67245]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 67101 --> 67264
+    line [67114, 67119, 67127, 67131, 67146, 67147, 67150, 67154, 67153, 67157, 67170, 67179, 67187, 67189, 67200, 67213, 67211, 67223, 67225, 67234, 67236, 67244, 67247, 67248, 67245, 67251]
 ```
 
-2026-11-26 67,110 → 2026-12-25 67,245（+135）
+2026-11-27 67,114 → 2026-12-26 67,251（+137）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `93fc51cfe77a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `99735aaea5a7` · [字段定义](../../DATASET.md)*

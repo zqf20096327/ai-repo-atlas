@@ -1,6 +1,6 @@
 # mikeoliphant/NeuralAudio
 
-⭐ 156 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
+⭐ 156 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mikeoliphant/NeuralAudio) · 个人维护
 
 **C++ 神经音频模型推理库：实时加载运行 NAM 等模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mikeoliphant/NeuralAudio 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-25"]
+    title "mikeoliphant/NeuralAudio 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-19", "2026-12-26"]
     y-axis "stars" 151 --> 157
-    line [152, 153, 152, 153, 155, 156, 156]
+    line [153, 152, 153, 155, 156, 156]
 ```
 
-2026-11-26 152 → 2026-12-25 156（+4）
+2026-11-27 153 → 2026-12-26 156（+3）
 
 
 ---

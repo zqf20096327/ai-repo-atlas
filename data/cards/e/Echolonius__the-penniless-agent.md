@@ -1,6 +1,6 @@
 # Echolonius/the-penniless-agent
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Echolonius/the-penniless-agent) · 个人维护
+⭐ 35 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Echolonius/the-penniless-agent) · 个人维护
 
 **AI agent零资金赚钱实验的实况报告与每日市场数据**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Echolonius/the-penniless-agent 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 30 --> 36
-    line [31, 32, 33, 34, 35, 35]
+    title "Echolonius/the-penniless-agent 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35, 35]
 ```
 
-2026-11-26 31 → 2026-12-25 35（+4）
+2026-11-27 32 → 2026-12-26 35（+3）
 
 
 ---

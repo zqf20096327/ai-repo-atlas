@@ -1,6 +1,6 @@
 # binkljinokef/claude-pojia
 
-⭐ 117 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/binkljinokef/claude-pojia) · [官网](https://binkljinokef.github.io/claude-pojia/) · 个人维护 · 中文 README
+⭐ 217 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/binkljinokef/claude-pojia) · [官网](https://binkljinokef.github.io/claude-pojia/) · 个人维护 · 中文 README
 
 **面向开发者的 Claude 提示词包管理与一键切换 CLI 工具**
 
@@ -40,6 +40,18 @@
 > L25: - Claude 破甲提示词包（多版本）
 > L27: - CLI 一键切换
 > L73: - 需要频繁切换提示词预设的开发者
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "binkljinokef/claude-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 107 --> 227
+    line [117, 217]
+```
+
+2026-12-25 117 → 2026-12-26 217（+100）
 
 
 ---

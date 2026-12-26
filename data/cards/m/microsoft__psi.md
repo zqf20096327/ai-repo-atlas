@@ -1,6 +1,6 @@
 # microsoft/psi
 
-⭐ 577 · C# · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/psi) · [官网](https://github.com/microsoft/psi/wiki) · 组织维护
+⭐ 578 · C# · NOASSERTION · 推送 2026-10-19 · [GitHub](https://github.com/microsoft/psi) · [官网](https://github.com/microsoft/psi/wiki) · 组织维护
 
 **面向多模态流式交互 AI 系统的开发与研究框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/psi 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 576 --> 578
-    line [577, 577]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 576 --> 579
+    line [577, 578]
 ```
 
-2026-11-26 577 → 2026-12-25 577（+0）
+2026-11-27 577 → 2026-12-26 578（+1）
 
 
 ---

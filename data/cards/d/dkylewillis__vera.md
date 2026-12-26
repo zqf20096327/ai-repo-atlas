@@ -1,6 +1,6 @@
 # dkylewillis/vera
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/dkylewillis/vera) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dkylewillis/vera) · 个人维护
 
 **把文档转成可离线搜索的 .vera 档案并供 AI agent 调用的检索工具**
 
@@ -46,12 +46,12 @@ VERA 将 PDF、Office、Markdown 等文档转换为单个 SQLite 格式的 .vera
 ```mermaid
 xychart-beta
     title "dkylewillis/vera 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

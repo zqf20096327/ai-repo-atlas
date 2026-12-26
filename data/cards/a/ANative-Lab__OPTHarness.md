@@ -1,6 +1,6 @@
 # ANative-Lab/OPTHarness
 
-⭐ 16 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ANative-Lab/OPTHarness) · 组织维护
 
 **构建、评测与优化任务专用 LLM agent harness 的模块化框架**
 
@@ -41,6 +41,18 @@
 > L15: **OPTHarness is a modular framework for building, running, and improving task-specific LLM harnesses.**
 > L26: - ⚙️ **Model Configuration**. Configure Composer and target models separately through an OpenAI-compatible Chat Com
 > L78: In YAML, `model: openai_chat` selects the communication protocol. The `execution` field selects a harness execution
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ANative-Lab/OPTHarness 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 22
+    line [16, 21]
+```
+
+2026-12-25 16 → 2026-12-26 21（+5）
 
 
 ---

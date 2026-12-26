@@ -1,6 +1,6 @@
 # biomedical-signal-processing/sleepyland
 
-⭐ 55 · AMPL · MIT · 推送 2026-11-25 · [GitHub](https://github.com/biomedical-signal-processing/sleepyland) · [官网](https://youtube.com/playlist?list=PLl7J6NiydmVKJ2SAh7fTKaSK-JoPTgvG-&si=Tw0bxR_4i7JQwbzw) · 组织维护
+⭐ 56 · AMPL · MIT · 推送 2026-11-25 · [GitHub](https://github.com/biomedical-signal-processing/sleepyland) · [官网](https://youtube.com/playlist?list=PLl7J6NiydmVKJ2SAh7fTKaSK-JoPTgvG-&si=Tw0bxR_4i7JQwbzw) · 组织维护
 
 **给研究人员/临床医生做睡眠分期自动分析的评测工具箱**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "biomedical-signal-processing/sleepyland 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 53 --> 56
-    line [54, 55, 55]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 53 --> 57
+    line [54, 55, 56]
 ```
 
-2026-11-26 54 → 2026-12-25 55（+1）
+2026-11-27 54 → 2026-12-26 56（+2）
 
 
 ---

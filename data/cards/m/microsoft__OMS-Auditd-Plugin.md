@@ -43,12 +43,12 @@ Auditd 插件，读取 Linux 审计事件并转发给 OMS Agent for Linux，用�
 ```mermaid
 xychart-beta
     title "microsoft/OMS-Auditd-Plugin 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-25 29（+0）
+2026-11-27 29 → 2026-12-26 29（+0）
 
 
 ---

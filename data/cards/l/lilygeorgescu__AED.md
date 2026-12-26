@@ -46,12 +46,12 @@ TPAMI 2022 论文《A Background-Agnostic Framework with Adversarial Training fo
 ```mermaid
 xychart-beta
     title "lilygeorgescu/AED 星数(近 2 点)"
-    x-axis ["2026-12-02", "2026-12-25"]
+    x-axis ["2026-12-02", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-12-02 34 → 2026-12-25 34（+0）
+2026-12-02 34 → 2026-12-26 34（+0）
 
 
 ---

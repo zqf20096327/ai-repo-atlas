@@ -1,6 +1,6 @@
 # Bomx/qwoted-seo-backlinks-skill
 
-⭐ 171 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Bomx/qwoted-seo-backlinks-skill) · [官网](https://distribb.io) · 组织维护
+⭐ 172 · Python · 推送 2026-05-02 · [GitHub](https://github.com/Bomx/qwoted-seo-backlinks-skill) · [官网](https://distribb.io) · 组织维护
 
 **让 Claude Code 代理在 Qwoted 上找 PR 机会并投放引用链接的技能**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Bomx/qwoted-seo-backlinks-skill 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 161 --> 172
-    line [162, 163, 166, 167, 168, 170, 171, 171]
+    title "Bomx/qwoted-seo-backlinks-skill 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-14", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 162 --> 173
+    line [163, 166, 167, 168, 170, 171, 172]
 ```
 
-2026-11-26 162 → 2026-12-25 171（+9）
+2026-11-27 163 → 2026-12-26 172（+9）
 
 
 ---

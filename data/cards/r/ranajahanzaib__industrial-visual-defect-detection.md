@@ -1,6 +1,6 @@
 # ranajahanzaib/industrial-visual-defect-detection
 
-⭐ 4 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ranajahanzaib/industrial-visual-defect-detection) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ranajahanzaib/industrial-visual-defect-detection) · 个人维护
 
 **面向工业 QA/QC 的无监督视觉缺陷检测工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ranajahanzaib/industrial-visual-defect-detection 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-26 3 → 2026-12-25 4（+1）
+2026-11-27 3 → 2026-12-26 4（+1）
 
 
 ---

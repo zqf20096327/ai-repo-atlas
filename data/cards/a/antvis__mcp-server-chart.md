@@ -1,10 +1,10 @@
 # antvis/mcp-server-chart
 
-⭐ 4,451 · TypeScript · MIT · 推送 2026-08-27 · [GitHub](https://github.com/antvis/mcp-server-chart) · [官网](https://github.com/antvis/mcp-server-chart) · 组织维护 · 中文 README
+⭐ 4,450 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antvis/mcp-server-chart) · [官网](https://github.com/antvis/mcp-server-chart) · 组织维护 · 中文 README
 
-**给 LLM/MCP 客户端的图表生成服务器：26+ 种可视化**
+**基于 AntV 的 MCP 服务器：让 AI 客户端生成 26+ 种图表**
 
-AntV 团队维护的 TypeScript MCP 服务器，通过 MCP 工具提供 26+ 种图表生成能力（柱状图、饼图、桑基图、思维导图、行政区划地图等），供 Claude、VSCode、Cursor、Cline、Cherry Studio 等桌面 AI 客户端及 Dify 平台使用。默认调用 AntV 免费图表渲染服务，也支持通过 VIS_REQUEST_SERVER 指向 GPT-Vis-SSR 私有部署服务；地理图表依赖高德地图且仅支持中国境内，私有部署不支持 3 个地理工具。另提供 chart-visualization 技能供 Claude Code 等 AI IDE 自动选型出图。
+TypeScript 实现的 MCP 服务器，提供 26+ 个图表生成工具（折线、柱状、桑基、思维导图、词云、地理地图等），供 Claude、VSCode、Cline、Cursor 等 MCP 客户端调用完成图表生成与数据分析。支持 SSE 与 Streamable 两种传输方式本地运行，也可通过 HTTP/SSE 部署到 aliyun、modelscope 等平台；默认使用官方免费图表生成服务，可通过环境变量指向 GPT-Vis-SSR 私有部署；支持禁用指定工具与生成记录服务，地理图工具仅支持中国地图。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AntV 团队维护的 TypeScript MCP 服务器，通过 MCP 工具提供 26+ 种�
 
 ## 能力要点
 
-- 26+ 种图表 MCP 工具（含思维导图、流程图、地图、透视表）
-- 支持 SSE 与 Streamable 传输，可 HTTP 部署到 aliyun/modelscope 等
-- VIS_REQUEST_SERVER 支持 GPT-Vis-SSR 私有化部署
-- DISABLED_TOOLS 环境变量可禁用指定工具
+- 提供 26+ 种图表生成 MCP 工具，覆盖统计图、关系图与地图
+- 支持 SSE 与 Streamable 传输，npm 全局安装或 docker-compose 部署
+- 通过 VIS_REQUEST_SERVER 环境变量可切换私有部署的 GPT-Vis-SSR 服务
+- 提供 chart-visualization 技能，自动选择图表类型
 
 ## 适用场景
 
-- 在 Claude/Cursor 等 AI 客户端中直接生成数据可视化图表
-- 数据分析对话中自动产出图表结果
-- 企业内通过私有部署服务生成图表
+- 在 Claude/Cursor 等 AI 客户端中对话式生成数据可视化图表
+- 为 AI IDE 配置技能后自动选择合适图表类型并出图
+- 私有环境下用 GPT-Vis-SSR 自建图表渲染服务
 
 ## 场景标签
 
@@ -38,20 +38,21 @@ AntV 团队维护的 TypeScript MCP 服务器，通过 MCP 工具提供 26+ 种�
 ## 证据(README 行号)
 
 > L3: A Model Context Protocol server for generating charts using AntV. We can use this mcp server for _chart generation_ 
-> L9: This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various t
+> L13: This is a TypeScript-based MCP server that provides chart generation capabilities. It allows you to create various 
+> L57: To use with `Desktop APP`, such as Claude, VSCode, Cline, Cherry Studio, Cursor, and so on, add the MCP server conf
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "antvis/mcp-server-chart 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4421 --> 4453
-    line [4423, 4424, 4423, 4424, 4423, 4425, 4428, 4430, 4433, 4434, 4438, 4442, 4444, 4445, 4446, 4447, 4449, 4451]
+    line [4424, 4423, 4424, 4423, 4425, 4428, 4430, 4433, 4434, 4438, 4442, 4444, 4445, 4446, 4447, 4449, 4451, 4450]
 ```
 
-2026-11-26 4,423 → 2026-12-25 4,451（+28）
+2026-11-27 4,424 → 2026-12-26 4,450（+26）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `e91ed7857164` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59ff549a67e4` · [字段定义](../../DATASET.md)*

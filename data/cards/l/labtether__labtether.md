@@ -1,6 +1,6 @@
 # labtether/labtether
 
-⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 组织维护
+⭐ 119 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/labtether/labtether) · [官网](https://labtether.com) · 组织维护
 
 **自托管 homelab 统一管理中枢：聚合 Proxmox/TrueNAS/Docker**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "labtether/labtether 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-26"]
     y-axis "stars" 114 --> 121
     line [115, 117, 118, 119, 120, 119, 119]
 ```
 
-2026-11-26 115 → 2026-12-25 119（+4）
+2026-11-27 115 → 2026-12-26 119（+4）
 
 
 ---

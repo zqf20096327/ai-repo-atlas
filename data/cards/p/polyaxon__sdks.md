@@ -1,6 +1,6 @@
 # polyaxon/sdks
 
-⭐ 15 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/polyaxon/sdks) · [官网](https://polyaxon.com) · 组织维护
+⭐ 15 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/polyaxon/sdks) · [官网](https://polyaxon.com) · 组织维护
 
 **Polyaxon 多语言客户端 SDK 集合，接入其 ML 平台 API**
 
@@ -43,12 +43,12 @@ Polyaxon 官方的语言 SDK 仓库，提供 Python、GoLang、TypeScript、Node
 ```mermaid
 xychart-beta
     title "polyaxon/sdks 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

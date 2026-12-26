@@ -1,6 +1,6 @@
 # devel0mer/text-chipper
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/devel0mer/text-chipper) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/devel0mer/text-chipper) · 个人维护
 
 **面向 RAG/LLM 管道的 Markdown 感知文本分块库（Rust+Python）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "devel0mer/text-chipper 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-11-26 4 → 2026-12-25 4（+0）
+2026-11-27 4 → 2026-12-26 4（+0）
 
 
 ---

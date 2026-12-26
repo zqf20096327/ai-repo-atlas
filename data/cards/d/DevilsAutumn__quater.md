@@ -1,6 +1,6 @@
 # DevilsAutumn/quater
 
-⭐ 20 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/DevilsAutumn/quater) · [官网](https://quater.devilsautumn.com) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-09-11 · [GitHub](https://github.com/DevilsAutumn/quater) · [官网](https://quater.devilsautumn.com) · 个人维护
 
 **给后端开发者：一个 handler 同时暴露为 HTTP、MCP 工具与 CLI 的 Python 框架**
 
@@ -46,12 +46,12 @@ Python 3.11+ 后端 Web 框架。核心机制：路由只需注解一次，同�
 ```mermaid
 xychart-beta
     title "DevilsAutumn/quater 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 19 --> 21
-    line [20, 20]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 18 --> 21
+    line [20, 19]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 19（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # corpdock-ai/tencent-fde-tccp-prep
 
-⭐ 111 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/corpdock-ai/tencent-fde-tccp-prep) · 组织维护 · 中文 README
+⭐ 149 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/corpdock-ai/tencent-fde-tccp-prep) · 组织维护 · 中文 README
 
 **腾讯云 FDE/TCCP 认证备考者的开源刷题与模拟考试系统**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "corpdock-ai/tencent-fde-tccp-prep 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 45 --> 117
-    line [51, 52, 51, 111]
+    title "corpdock-ai/tencent-fde-tccp-prep 星数(近 5 点)"
+    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 42 --> 158
+    line [51, 52, 51, 111, 149]
 ```
 
-2026-12-17 51 → 2026-12-25 111（+60）
+2026-12-17 51 → 2026-12-26 149（+98）
 
 
 ---

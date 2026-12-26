@@ -1,6 +1,6 @@
 # arielshakaramiro/meetmind.ai
 
-⭐ 65 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arielshakaramiro/meetmind.ai) · [官网](https://meetmind-ai-ivory.vercel.app) · 个人维护
+⭐ 65 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/arielshakaramiro/meetmind.ai) · [官网](https://meetmind-ai-ivory.vercel.app) · 个人维护
 
 **将会议录音/转写稿转为摘要、决议与行动项的 AI 助手**
 
@@ -40,6 +40,18 @@ FastAPI + React 的 Web 应用：用户在浏览器录音或上传音频文件�
 > L3: **Turn a meeting transcript or recording into a summary, decisions, and action items.**
 > L24: - **Provider fallback**: Gemini, then Groq, then OpenRouter
 > L40:     UI[React + Vite] -- /api --> API[FastAPI]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "arielshakaramiro/meetmind.ai 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
+```
+
+2026-12-25 65 → 2026-12-26 65（+0）
 
 
 ---

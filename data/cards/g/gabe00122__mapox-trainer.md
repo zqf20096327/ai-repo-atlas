@@ -1,6 +1,6 @@
 # gabe00122/mapox-trainer
 
-⭐ 17 · Python · 推送 2026-12-24 · [GitHub](https://github.com/gabe00122/mapox-trainer) · 个人维护
+⭐ 17 · Python · 推送 2026-12-25 · [GitHub](https://github.com/gabe00122/mapox-trainer) · 个人维护
 
 **JAX 多智能体强化学习训练框架：Transformer 智能体+PPO**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gabe00122/mapox-trainer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

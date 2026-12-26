@@ -1,10 +1,10 @@
 # StarTrail-org/PixelRAG
 
-⭐ 11,479 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
+⭐ 11,481 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
 
-**像素级截图检索的 RAG 工具：按页面外观检索文档**
+**把网页/PDF渲染成截图做视觉检索的 RAG 工具库**
 
-PixelRAG 将网页、PDF、图片渲染为截图瓦片，直接在图像上做检索，保留 HTML 解析会丢失的表格、图表与版式。核心包括 pixelshot 渲染 CLI 与 LoRA 微调的 Qwen3-VL-Embedding 嵌入模型；以 Python 包发布，含 chunk/embed/build-index/serve 等分阶段命令，向量索引默认 FAISS、可选 Qdrant 后端，并提供托管索引 API（8.28M Wikipedia 页面）。另作为 Claude Code 插件让 agent 截图阅读网页。训练为独立的 uv 子项目，Linux（CUDA）与 macOS（Apple Silicon）可用。
+将网页、PDF、图像渲染为截图分片，用经 LoRA 微调的 Qwen3-VL-Embedding 模型对图像直接嵌入与检索，保留 HTML 解析会丢失的表格、图表与版面结构。提供 pixelshot 渲染 CLI 与 pixelrag 分阶段流水线（chunk/embed/build-index/serve），默认 FAISS 索引并可选 Qdrant 后端，FastAPI 提供 CPU/GPU 搜索 API，另托管 828 万维基百科页面的预建索引。亦可作为 Claude Code 插件让 agent 截图读页面。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ PixelRAG 将网页、PDF、图片渲染为截图瓦片，直接在图像上做�
 
 ## 能力要点
 
-- 渲染文档为截图瓦片并在图像上直接检索，保留表格/图表/版式
-- pixelshot CLI 可作为 Claude Code 插件让 agent 截图阅读网页
-- 分阶段流水线（chunk/embed/build-index/serve），FAISS 默认、Qdrant 可选
-- 提供 8.28M Wikipedia 页面的预建托管索引与 Hugging Face 索引下载
+- 截图分片直接做视觉检索，保留表格/图表/版面
+- 分阶段流水线可按 extra 拆分安装（pixelrag[embed]/[index]/[serve]）
+- 提供 8.28M 维基百科页面的托管索引与预建 FAISS 索引下载
+- Claude Code 插件 pixelbrowse 与 opencode 插件形式发布
 
 ## 适用场景
 
-- 对含复杂表格图表的网页/PDF 建立可检索索引
-- 让 Claude 等 agent 截图并阅读网页内容
-- 本地或托管 API 提供视觉搜索服务
+- 让 agent 截图并读取网页中的图表与表格
+- 对自己文档（PDF/网页）建立视觉索引并本地检索
+- 直接调用托管 API 对维基百科做含图像查询的搜索
 
 ## 场景标签
 
-`RAG` `多模态` `向量数据库` · 领域:知识与检索
+`RAG` `多模态` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L53: PixelRAG renders documents — web pages, PDFs, images — as screenshots and retrieves over the
 > L105: (2) a `Qwen3-VL-Embedding` model, LoRA-fine-tuned on screenshot data, that embeds page images into
+> L116: |`pixelrag chunk` · `embed` · `build-index`|Tiles → vectors → FAISS index|`pip install 'pixelrag[embed]'`|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "StarTrail-org/PixelRAG 星数(近 25 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 10928 --> 11530
-    line [10978, 11071, 11147, 11156, 11159, 11204, 11292, 11331, 11387, 11431, 11441, 11446, 11461, 11463, 11464, 11468, 11469, 11470, 11473, 11475, 11476, 11477, 11480, 11479, 11479]
+    title "StarTrail-org/PixelRAG 星数(近 24 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 11030 --> 11522
+    line [11071, 11147, 11156, 11159, 11204, 11292, 11331, 11387, 11431, 11441, 11446, 11461, 11463, 11464, 11468, 11469, 11470, 11473, 11475, 11476, 11477, 11480, 11479, 11481]
 ```
 
-2026-11-26 10,978 → 2026-12-25 11,479（+501）
+2026-11-27 11,071 → 2026-12-26 11,481（+410）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `240633ce83e5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dbedacf97e5e` · [字段定义](../../DATASET.md)*

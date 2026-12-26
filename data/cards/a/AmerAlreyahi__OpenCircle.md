@@ -1,6 +1,6 @@
 # AmerAlreyahi/OpenCircle
 
-⭐ 83 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
+⭐ 84 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
 **Windows/Linux 屏幕圈选搜索翻译工具，可问 AI、截屏标注**
 
@@ -47,12 +47,12 @@ Rust 编写的桌面工具：圈选屏幕任意区域后可选浏览器搜索、
 ```mermaid
 xychart-beta
     title "AmerAlreyahi/OpenCircle 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 60 --> 85
-    line [62, 64, 65, 66, 68, 69, 77, 79, 80, 82, 83, 83]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 60 --> 86
+    line [62, 64, 65, 66, 68, 69, 77, 79, 80, 82, 83, 84]
 ```
 
-2026-11-26 62 → 2026-12-25 83（+21）
+2026-11-27 62 → 2026-12-26 84（+22）
 
 
 ---

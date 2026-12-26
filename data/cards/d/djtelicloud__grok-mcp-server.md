@@ -1,6 +1,6 @@
 # djtelicloud/grok-mcp-server
 
-⭐ 25 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/djtelicloud/grok-mcp-server) · [官网](https://grokmcp.org/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/djtelicloud/grok-mcp-server) · [官网](https://grokmcp.org/) · 个人维护
 
 **本地 Grok MCP 服务器/网关：让各 IDE 共用一个 Grok 智能体**
 
@@ -46,12 +46,12 @@ UniGrok 是以 Docker Compose 运行的本地 MCP 服务与网关，在 4765 端
 ```mermaid
 xychart-beta
     title "djtelicloud/grok-mcp-server 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

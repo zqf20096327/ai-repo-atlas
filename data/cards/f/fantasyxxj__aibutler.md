@@ -1,6 +1,6 @@
 # fantasyxxj/aibutler
 
-⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
+⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fantasyxxj/aibutler) · [官网](https://fantasyxxj.github.io/aibutler/site/) · 个人维护 · 中文 README
 
 **让 AI 人格跨会话保有持久记忆与身份的桌面运行时**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "fantasyxxj/aibutler 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "fantasyxxj/aibutler 星数(近 5 点)"
+    x-axis ["2026-12-05", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 23
-    line [10, 18, 20, 22]
+    line [10, 18, 20, 22, 22]
 ```
 
-2026-12-05 10 → 2026-12-25 22（+12）
+2026-12-05 10 → 2026-12-26 22（+12）
 
 
 ---

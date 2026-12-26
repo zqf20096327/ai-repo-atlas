@@ -45,12 +45,12 @@ EPFL 团队论文 MiCRo 的官方代码库：将预训练语言模型的层划�
 ```mermaid
 xychart-beta
     title "BKHMSI/mixture-of-cognitive-reasoners 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-26 48 → 2026-12-25 48（+0）
+2026-11-27 48 → 2026-12-26 48（+0）
 
 
 ---

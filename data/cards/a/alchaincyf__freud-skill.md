@@ -1,6 +1,6 @@
 # alchaincyf/freud-skill
 
-⭐ 67 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/alchaincyf/freud-skill) · 个人维护 · 中文 README
+⭐ 68 · MIT · 推送 2026-10-13 · [GitHub](https://github.com/alchaincyf/freud-skill) · 个人维护 · 中文 README
 
 **给 AI Agent 的心理分析式认知调优技能（SKILL）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "alchaincyf/freud-skill 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 63 --> 69
-    line [64, 65, 66, 67, 68, 67, 67]
+    line [64, 65, 66, 67, 68, 67, 68]
 ```
 
-2026-11-26 64 → 2026-12-25 67（+3）
+2026-11-27 64 → 2026-12-26 68（+4）
 
 
 ---

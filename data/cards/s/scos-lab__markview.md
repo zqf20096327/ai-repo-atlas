@@ -45,12 +45,12 @@ Windows/Linux 桌面端 Markdown 阅读器，定位只读不编辑：渲染 Merm
 ```mermaid
 xychart-beta
     title "scos-lab/markview 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

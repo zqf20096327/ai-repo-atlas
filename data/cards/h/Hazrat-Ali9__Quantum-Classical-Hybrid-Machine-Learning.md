@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning
 
-⭐ 66 · 推送 2026-08-27 · [GitHub](https://github.com/Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning) · 个人维护
+⭐ 70 · 推送 2026-08-27 · [GitHub](https://github.com/Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning) · 个人维护
 
 **量子-经典混合机器学习的研究探索项目（提案型）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 21 --> 70
-    line [25, 29, 30, 31, 32, 33, 48, 50, 56, 57, 59, 61, 62, 63, 64, 65, 66, 66]
+    title "Hazrat-Ali9/Quantum-Classical-Hybrid-Machine-Learning 星数(近 17 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 25 --> 74
+    line [29, 30, 31, 32, 33, 48, 50, 56, 57, 59, 61, 62, 63, 64, 65, 66, 70]
 ```
 
-2026-11-26 25 → 2026-12-25 66（+41）
+2026-11-27 29 → 2026-12-26 70（+41）
 
 
 ---

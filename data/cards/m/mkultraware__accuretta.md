@@ -1,6 +1,6 @@
 # mkultraware/accuretta
 
-⭐ 98 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
+⭐ 99 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
 
 **围绕本地 GPU 构建的零信任本地 AI agent 与微 IDE**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mkultraware/accuretta 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 88 --> 99
-    line [89, 90, 92, 94, 96, 97, 98, 98]
+    title "mkultraware/accuretta 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 89 --> 100
+    line [90, 92, 94, 96, 97, 98, 99]
 ```
 
-2026-11-26 89 → 2026-12-25 98（+9）
+2026-11-27 90 → 2026-12-26 99（+9）
 
 
 ---

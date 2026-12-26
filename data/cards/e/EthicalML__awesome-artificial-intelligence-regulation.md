@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "EthicalML/awesome-artificial-intelligence-regulation 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1483 --> 1488
-    line [1487, 1486, 1485, 1484, 1485, 1485]
+    title "EthicalML/awesome-artificial-intelligence-regulation 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-09", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1483 --> 1487
+    line [1486, 1485, 1484, 1485, 1485]
 ```
 
-2026-11-26 1,487 → 2026-12-25 1,485（-2）
+2026-11-27 1,486 → 2026-12-26 1,485（-1）
 
 
 ---

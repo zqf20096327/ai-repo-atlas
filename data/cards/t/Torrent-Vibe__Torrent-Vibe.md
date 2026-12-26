@@ -1,6 +1,6 @@
 # Torrent-Vibe/Torrent-Vibe
 
-⭐ 158 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Torrent-Vibe/Torrent-Vibe) · [官网](https://qb-webui-site-inneis-projects.vercel.app) · 组织维护
+⭐ 157 · TypeScript · 推送 2026-09-25 · [GitHub](https://github.com/Torrent-Vibe/Torrent-Vibe) · [官网](https://qb-webui-site-inneis-projects.vercel.app) · 组织维护
 
 **qBittorrent 的现代化替代 Web 界面，含 AI 元数据增强**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Torrent-Vibe/Torrent-Vibe 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-10", "2026-12-26"]
     y-axis "stars" 156 --> 159
-    line [158, 157, 158, 158]
+    line [158, 157, 158, 157]
 ```
 
-2026-11-26 158 → 2026-12-25 158（+0）
+2026-11-27 158 → 2026-12-26 157（-1）
 
 
 ---

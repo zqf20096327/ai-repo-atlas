@@ -1,6 +1,6 @@
 # HEEKDragonOne/play-way-blog
 
-⭐ 3 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/HEEKDragonOne/play-way-blog) · [官网](https://tothefor.com/) · 个人维护 · 中文 README
+⭐ 3 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HEEKDragonOne/play-way-blog) · [官网](https://tothefor.com/) · 个人维护 · 中文 README
 
 **个人博客系统，内置本地模型做评论三态审核**
 
@@ -11,7 +11,7 @@ Material Design 风格的个人博客系统，前台博客与管理后台为两�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -46,12 +46,12 @@ Material Design 风格的个人博客系统，前台博客与管理后台为两�
 ```mermaid
 xychart-beta
     title "HEEKDragonOne/play-way-blog 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 3（+0）
 
 
 ---

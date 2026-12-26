@@ -1,6 +1,6 @@
 # frtiwari/replicate-cli
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/frtiwari/replicate-cli) · [官网](https://frtiwari.github.io/replicate-cli/) · 个人维护
+⭐ 268 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/frtiwari/replicate-cli) · [官网](https://frtiwari.github.io/replicate-cli/) · 个人维护
 
 **在终端运行 Replicate 模型预测并流式输出的 CLI 客户端**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "frtiwari/replicate-cli 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 33 --> 198
-    line [46, 185]
+    title "frtiwari/replicate-cli 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 290
+    line [46, 185, 268]
 ```
 
-2026-12-24 46 → 2026-12-25 185（+139）
+2026-12-24 46 → 2026-12-26 268（+222）
 
 
 ---

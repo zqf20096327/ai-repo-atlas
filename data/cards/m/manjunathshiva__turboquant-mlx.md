@@ -45,13 +45,13 @@ Google TurboQuant 论文的 MLX 实现，通过 Hadamard 旋转 + Lloyd-Max 码�
 
 ```mermaid
 xychart-beta
-    title "manjunathshiva/turboquant-mlx 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 93 --> 96
-    line [94, 95, 95]
+    title "manjunathshiva/turboquant-mlx 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 94 --> 96
+    line [95, 95]
 ```
 
-2026-11-26 94 → 2026-12-25 95（+1）
+2026-11-27 95 → 2026-12-26 95（+0）
 
 
 ---

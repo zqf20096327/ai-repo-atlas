@@ -1,6 +1,6 @@
 # cloudycotton/whiz
 
-⭐ 276 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/cloudycotton/whiz) · 个人维护
+⭐ 275 · TypeScript · MIT · 推送 2026-06-14 · [GitHub](https://github.com/cloudycotton/whiz) · 个人维护
 
 **终端自然语言助手：把英文请求转为可执行命令**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cloudycotton/whiz 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
     y-axis "stars" 274 --> 277
-    line [276, 275, 276, 276]
+    line [276, 275, 276, 275]
 ```
 
-2026-11-26 276 → 2026-12-25 276（+0）
+2026-11-27 276 → 2026-12-26 275（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # ziui1008/agent-edge-bridge
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ziui1008/agent-edge-bridge) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ziui1008/agent-edge-bridge) · 个人维护 · 中文 README
 
 **让多个 AI Agent 共用本地已登录 Edge/Chrome 的 MCP 桥**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ziui1008/agent-edge-bridge 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 6 --> 12
     line [7, 9, 10, 11, 11]
 ```
 
-2026-12-13 7 → 2026-12-25 11（+4）
+2026-12-13 7 → 2026-12-26 11（+4）
 
 
 ---

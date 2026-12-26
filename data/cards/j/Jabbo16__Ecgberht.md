@@ -1,6 +1,6 @@
 # Jabbo16/Ecgberht
 
-⭐ 27 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
+⭐ 27 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Jabbo16/Ecgberht) · 个人维护
 
 **Java 编写的星际争霸：母巢之战游戏 AI bot**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Jabbo16/Ecgberht 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 27（+0）
 
 
 ---

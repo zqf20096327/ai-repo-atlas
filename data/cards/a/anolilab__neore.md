@@ -1,6 +1,6 @@
 # anolilab/neore
 
-⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/anolilab/neore) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/anolilab/neore) · 个人维护
 
 **多模型 AI 聊天应用：网页端+浏览器扩展，自托管部署**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anolilab/neore 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

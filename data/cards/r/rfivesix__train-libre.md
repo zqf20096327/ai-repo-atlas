@@ -1,6 +1,6 @@
 # rfivesix/train-libre
 
-⭐ 22 · Dart · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/rfivesix/train-libre) · [官网](https://trainlibre.com/) · 个人维护
+⭐ 22 · Dart · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rfivesix/train-libre) · [官网](https://trainlibre.com/) · 个人维护
 
 **开源离线优先健身与营养追踪 App（Android/iOS），带 AI 餐食识别**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rfivesix/train-libre 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-26"]
     y-axis "stars" 18 --> 23
     line [19, 20, 21, 22, 22]
 ```
 
-2026-11-26 19 → 2026-12-25 22（+3）
+2026-11-27 19 → 2026-12-26 22（+3）
 
 
 ---

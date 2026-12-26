@@ -1,6 +1,6 @@
 # dkedar7/langstage
 
-⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/dkedar7/langstage) · [官网](https://dkedar7.github.io/langstage-docs/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dkedar7/langstage) · [官网](https://dkedar7.github.io/langstage-docs/) · 个人维护
 
 **为 LangGraph agent 提供自托管聊天工作台的 Web 界面**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dkedar7/langstage 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-25 10（+0）
+2026-12-03 10 → 2026-12-26 10（+0）
 
 
 ---

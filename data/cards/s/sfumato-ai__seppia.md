@@ -1,6 +1,6 @@
 # sfumato-ai/seppia
 
-⭐ 1,115 · C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
+⭐ 1,167 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
 
 **单二进制 C++20/CUDA LLM 推理引擎，单卡 24GB 本地运行**
 
@@ -40,6 +40,18 @@
 
 > L1: sfumato seppia: bare-metal C++20 and CUDA LLM inference engine
 > L129: Single binary serving OpenAI `/v1/chat/completions` and `/v1/responses`, Anthropic `/v1/messages`, `/metrics`, and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfumato-ai/seppia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 1110 --> 1172
+    line [1115, 1167]
+```
+
+2026-12-25 1,115 → 2026-12-26 1,167（+52）
 
 
 ---

@@ -1,6 +1,6 @@
 # tejasprasad2008-afk/TraceTree
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
 **在 Docker 沙箱中审计不可信 MCP 服务器/PyPI/npm 包的运行时行为分析工具**
 
@@ -45,12 +45,12 @@ TraceTree（命令 cascade-analyze）在隔离的 Docker 容器中运行待审�
 ```mermaid
 xychart-beta
     title "tejasprasad2008-afk/TraceTree 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-24", "2026-12-26"]
     y-axis "stars" 42 --> 47
     line [43, 44, 45, 44, 45, 46, 46]
 ```
 
-2026-11-26 43 → 2026-12-25 46（+3）
+2026-11-27 43 → 2026-12-26 46（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # DivitMittal/ZestaAds
 
-⭐ 21 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DivitMittal/ZestaAds) · [官网](https://deepwiki.com/DivitMittal/ZestaAds) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **概念阶段的生成式 AI 广告网络：个性化、UI 融合的广告 API**
 
@@ -11,7 +11,7 @@ README 描述一个面向广告主、发布者与消费者的广告网络平台�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # synthesisengineering/ragbot
 
-⭐ 34 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/synthesisengineering/ragbot) · [官网](https://rajiv.com/blog/2023/05/08/introducing-rbot-a-personalized-ai-assistant-written-by-rbot/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/synthesisengineering/ragbot) · [官网](https://rajiv.com/blog/2023/05/08/introducing-rbot-a-personalized-ai-assistant-written-by-rbot/) · 个人维护
 
 **面向开发者的对话式 AI 协作运行时：RAG、agent 循环、记忆与 MCP**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "synthesisengineering/ragbot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-26 34 → 2026-12-25 34（+0）
+2026-11-27 34 → 2026-12-26 34（+0）
 
 
 ---

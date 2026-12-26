@@ -1,6 +1,6 @@
 # Tech-Side-Quest/phantom
 
-⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Tech-Side-Quest/phantom) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Tech-Side-Quest/phantom) · 个人维护
 
 **本地音视频目标说话人提取系统：按人脸分离重叠语音**
 
@@ -40,6 +40,18 @@ PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：�
 > L7: PROJECT PHANTOM is an experimental, local **audio-visual target-speaker extraction** system. Give it a
 > L12: It combines computer vision (face detection, landmarks and tracking), visual speech features (mouth crops
 > L14: Everything runs on your own machine: no cloud, no accounts, no telemetry.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tech-Side-Quest/phantom 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 21
+    line [17, 20]
+```
+
+2026-12-25 17 → 2026-12-26 20（+3）
 
 
 ---

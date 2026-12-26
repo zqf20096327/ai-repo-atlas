@@ -1,6 +1,6 @@
 # vakovalskii/NeuralDeskApp
 
-⭐ 332 · TypeScript · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/vakovalskii/NeuralDeskApp) · [官网](https://t.me/neuraldeep) · 个人维护
+⭐ 332 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vakovalskii/NeuralDeskApp) · [官网](https://t.me/neuraldeep) · 个人维护
 
 **跨平台桌面 AI 助手，支持本地模型与工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vakovalskii/NeuralDeskApp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 331 --> 333
     line [332, 332]
 ```
 
-2026-11-26 332 → 2026-12-25 332（+0）
+2026-11-27 332 → 2026-12-26 332（+0）
 
 
 ---

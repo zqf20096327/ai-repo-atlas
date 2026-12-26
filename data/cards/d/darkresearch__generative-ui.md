@@ -1,6 +1,6 @@
 # darkresearch/generative-ui
 
-⭐ 172 · TypeScript · 推送 2026-01-06 · [GitHub](https://github.com/darkresearch/generative-ui) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Expo/React Native 生成式 UI 工具与模板：流式 Markdown 渲染**
 

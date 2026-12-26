@@ -1,6 +1,6 @@
 # qufei1993/ai-agent-guide
 
-⭐ 48 · JavaScript · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/qufei1993/ai-agent-guide) · [官网](https://qufei1993.github.io/ai-agent-guide/) · 个人维护 · 中文 README
+⭐ 47 · JavaScript · CC-BY-4.0 · 推送 2026-11-28 · [GitHub](https://github.com/qufei1993/ai-agent-guide) · [官网](https://qufei1993.github.io/ai-agent-guide/) · 个人维护 · 中文 README
 
 **面向开发者的 LLM/Agent/RAG 双语交互式工程教程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qufei1993/ai-agent-guide 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-04", "2026-12-15", "2026-12-24", "2026-12-26"]
     y-axis "stars" 42 --> 49
-    line [43, 44, 45, 46, 47, 48, 48]
+    line [43, 44, 45, 46, 47, 48, 47]
 ```
 
-2026-11-26 43 → 2026-12-25 48（+5）
+2026-11-27 43 → 2026-12-26 47（+4）
 
 
 ---

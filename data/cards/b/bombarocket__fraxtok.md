@@ -1,6 +1,6 @@
 # bombarocket/fraxtok
 
-⭐ 3 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bombarocket/fraxtok) · [官网](https://www.tiktok.com/@fraspix1) · 个人维护
+⭐ 3 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bombarocket/fraxtok) · [官网](https://www.tiktok.com/@fraspix1) · 个人维护
 
 **跳过 TikTok 视频内嵌广告的修改版 APK**
 
@@ -39,6 +39,18 @@
 
 > L5: FraxTok — сборка TikTok 47.9.3 на основе мода TikTok You 5.2 с модулем `dev.aiskip`. Находит рекламные вставки внутр
 > L35: **Без ключа** — работает сразу после установки. Мод берёт субтитры TikTok, а где их нет, распознаёт речь (Vosk) и ч
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "bombarocket/fraxtok 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # vahapogut/free-antigravity-cli
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/vahapogut/free-antigravity-cli) · [官网](https://www.npmjs.com/package/free-antigravity-cli) · 个人维护
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/vahapogut/free-antigravity-cli) · [官网](https://www.npmjs.com/package/free-antigravity-cli) · 个人维护
 
 **为官方 agy CLI 注入自定义模型的本地代理包装器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vahapogut/free-antigravity-cli 星数(近 14 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 17 --> 33
     line [18, 20, 21, 22, 23, 24, 26, 27, 28, 29, 30, 31, 32, 32]
 ```
 
-2026-11-26 18 → 2026-12-25 32（+14）
+2026-11-27 18 → 2026-12-26 32（+14）
 
 
 ---

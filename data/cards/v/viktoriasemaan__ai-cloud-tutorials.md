@@ -1,6 +1,6 @@
 # viktoriasemaan/ai-cloud-tutorials
 
-⭐ 4 · Python · 推送 2026-11-27 · [GitHub](https://github.com/viktoriasemaan/ai-cloud-tutorials) · 个人维护
+⭐ 5 · Python · 推送 2026-11-27 · [GitHub](https://github.com/viktoriasemaan/ai-cloud-tutorials) · 个人维护
 
 **在 CoreWeave 上运行、观测、微调与评估 AI agent 的实战教程集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "viktoriasemaan/ai-cloud-tutorials 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "viktoriasemaan/ai-cloud-tutorials 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-24 3 → 2026-12-25 4（+1）
+2026-12-24 3 → 2026-12-26 5（+2）
 
 
 ---

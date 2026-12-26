@@ -46,12 +46,12 @@ README 以 Google Gemini Decision 2 上线新闻为引子，实际内容是一�
 ```mermaid
 xychart-beta
     title "mdm309348-dotcom/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-rpa-api-billing-guide 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 26 --> 69
     line [29, 35, 44, 49, 66, 66]
 ```
 
-2026-12-18 29 → 2026-12-25 66（+37）
+2026-12-18 29 → 2026-12-26 66（+37）
 
 
 ---

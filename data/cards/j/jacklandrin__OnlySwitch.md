@@ -1,10 +1,10 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,125 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
+⭐ 6,126 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
 
-**macOS 菜单栏一体化控制工具，含桌面宠物与 AI 皮肤**
+**macOS 菜单栏一体化工具：开关控制、监控、Shortcuts 与 AI 助手**
 
-面向 macOS 用户的菜单栏工具箱：将隐藏桌面图标、暗色模式、保持唤醒、刘海管理、番茄钟等约 40 个开关集成到一个可自定义的菜单栏应用，支持排序、快捷键、桌面小组件与 OnlyRemote 远程控制。可选功能包括按应用混音与均衡器、外接显示器亮度调节（DDC/CI）、截图录制管理、定时任务、Shortcuts 画廊、Xcode 清理与应用卸载。桌面宠物可观察 Codex/Claude Code 任务并在完成时提示，皮肤可由用户选择模型经 AI 生成。安装提供 Homebrew 与 DMG。
+将日常 macOS 控制（隐藏桌面图标、切换外观、保持唤醒、刘海管理等）集中到一个可自定义的菜单栏应用，支持增删排序开关、绑定快捷键、桌面小组件与 Only Control 面板。AI 部分：Skywalk 通过语音或文字回答屏幕内容并可跨应用执行任务（每步确认、识别风险步骤即停）；桌面宠物支持 AI 生成皮肤并在 Codex/Claude Code 工作时动画；另有 Schedules 定时任务、Sound Mixer 每应用均衡器、DDC/CI 外接显示器亮度控制、iOS 远程控制（OnlyRemote）。通过 Homebrew 或 DMG 安装。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 约 40 个内建开关，可添加/移除/排序并绑定快捷键
-- OnlyRemote 可从 iPhone/iPad 控制本机
-- 桌面宠物可观察 Codex/Claude Code 任务进度并生成 AI 皮肤
-- Sound Mixer 支持按应用音量、10 段均衡器与多输出路由
+- Skywalk 屏幕问答与跨应用任务执行，风险步骤确认机制
+- 桌面宠物 AI 生成皮肤，并随 Codex/Claude Code 任务状态动画
+- Sound Mixer 每应用音量、10 段均衡器与多输出路由
+- OnlyRemote 从 iPhone/iPad 远程控制 Mac
 
 ## 适用场景
 
-- 在菜单栏集中管理暗色模式、Keep Awake、清倒垃圾等日常开关
-- 用 iPad 远程控制 Mac 的菜单栏功能
-- 定时自动开关屏幕变暗等重复性任务
-- 在开发任务完成时通过桌面宠物获得提示
+- 把散落的系统开关集中到一个菜单栏入口统一管理
+- 定时自动化重复的 Mac 操作（如定时清空废纸篓）
+- 语音或文字让 AI 代为执行跨应用任务
+- 按应用分别调节音量并使用均衡器
 
 ## 场景标签
 
- · 领域:桌面工具/效率
+`AI 助手` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: OnlySwitch puts everyday macOS controls—such as hiding desktop icons, changing appearance, keeping the Mac awake, a
-> L60: - Customize the optional Desktop Pet with AI-generated skins, feeding and petting, agent activity, and your choice 
+> L55: - Ask Skywalk about what is on your screen by voice or text, get step-by-step guidance, or let it carry out tasks a
+> L73: Skywalk answers questions about what is on your screen. It requires macOS 26 or later, Screen Recording permission,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "jacklandrin/OnlySwitch 星数(近 24 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 6083 --> 6128
-    line [6087, 6089, 6086, 6087, 6090, 6095, 6094, 6097, 6098, 6099, 6103, 6106, 6107, 6112, 6113, 6115, 6116, 6121, 6122, 6121, 6122, 6123, 6125, 6125]
+    title "jacklandrin/OnlySwitch 星数(近 23 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 6082 --> 6130
+    line [6089, 6086, 6087, 6090, 6095, 6094, 6097, 6098, 6099, 6103, 6106, 6107, 6112, 6113, 6115, 6116, 6121, 6122, 6121, 6122, 6123, 6125, 6126]
 ```
 
-2026-11-26 6,087 → 2026-12-25 6,125（+38）
+2026-11-27 6,089 → 2026-12-26 6,126（+37）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dce1590f81a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `16162dd9690f` · [字段定义](../../DATASET.md)*

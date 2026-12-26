@@ -1,6 +1,6 @@
 # shreyvaughn/osmodive
 
-⭐ 104 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
+⭐ 108 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shreyvaughn/osmodive) · [官网](https://dive.osmosync.com) · 个人维护
 
 **macOS 语音操控电脑代理：说话即可代替点击输入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "shreyvaughn/osmodive 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 12 --> 112
-    line [20, 46, 73, 95, 98, 104]
+    title "shreyvaughn/osmodive 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 116
+    line [20, 46, 73, 95, 98, 104, 108]
 ```
 
-2026-12-20 20 → 2026-12-25 104（+84）
+2026-12-20 20 → 2026-12-26 108（+88）
 
 
 ---

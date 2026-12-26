@@ -1,6 +1,6 @@
 # Arbhh/XCcv_Multi-functional-Platform
 
-⭐ 5 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Arbhh/XCcv_Multi-functional-Platform) · 个人维护 · 中文 README
+⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Arbhh/XCcv_Multi-functional-Platform) · 个人维护 · 中文 README
 
 **给工业视觉从业者的离线标注训练部署一体化桌面平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arbhh/XCcv_Multi-functional-Platform 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5, 5]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-26 3 → 2026-12-25 5（+2）
+2026-11-27 3 → 2026-12-26 6（+3）
 
 
 ---

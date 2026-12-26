@@ -1,6 +1,6 @@
 # growupanand/ConvoForm
 
-⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
+⭐ 102 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/growupanand/ConvoForm) · [官网](https://convoform.com) · 个人维护
 
 **将传统表单转换为 AI 对话式数据收集体验的工具**
 
@@ -46,12 +46,12 @@ ConvoForm 是一个表单类 Web 应用，把静态表单转换为聊天式交�
 ```mermaid
 xychart-beta
     title "growupanand/ConvoForm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 101 --> 103
     line [102, 102]
 ```
 
-2026-11-26 102 → 2026-12-25 102（+0）
+2026-11-27 102 → 2026-12-26 102（+0）
 
 
 ---

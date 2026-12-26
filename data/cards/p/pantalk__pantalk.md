@@ -44,13 +44,13 @@ Pantalk 是一个本地守护进程 pantalkd，把用户已有的编码 Agent（
 
 ```mermaid
 xychart-beta
-    title "pantalk/pantalk 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 212 --> 215
-    line [213, 214, 214]
+    title "pantalk/pantalk 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 213 --> 215
+    line [214, 214]
 ```
 
-2026-11-26 213 → 2026-12-25 214（+1）
+2026-11-27 214 → 2026-12-26 214（+0）
 
 
 ---

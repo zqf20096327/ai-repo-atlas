@@ -1,6 +1,6 @@
 # flufy3d/MemKernel
 
-⭐ 240 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
+⭐ 257 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/flufy3d/MemKernel) · [官网](https://youtu.be/o7AsRiQhuhg) · 个人维护 · 中文 README
 
 **给 AI Agent 的 128 KB 固定大小记忆库，大幅降低输入 Token**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "flufy3d/MemKernel 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 258
-    line [54, 207, 240]
+    title "flufy3d/MemKernel 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 34 --> 277
+    line [54, 207, 240, 257]
 ```
 
-2026-12-23 54 → 2026-12-25 240（+186）
+2026-12-23 54 → 2026-12-26 257（+203）
 
 
 ---

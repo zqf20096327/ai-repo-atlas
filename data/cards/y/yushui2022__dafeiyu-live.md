@@ -1,6 +1,6 @@
 # yushui2022/dafeiyu-live
 
-⭐ 6 · Python · MIT · 推送 2026-11-10 · [GitHub](https://github.com/yushui2022/dafeiyu-live) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **个人主播的 Q 版 AI 虚拟主播：弹幕对话、本机 TTS、OBS 推流**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

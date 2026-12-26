@@ -46,12 +46,12 @@ Directed Games 发布的一组 ComfyUI 工作流，覆盖三类任务：Ideogram
 ```mermaid
 xychart-beta
     title "directed-games/comfy-ui-ai-video-3d-workflows 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

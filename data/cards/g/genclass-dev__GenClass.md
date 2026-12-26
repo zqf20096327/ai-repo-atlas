@@ -1,6 +1,6 @@
 # genclass-dev/GenClass
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/genclass-dev/GenClass) · [官网](https://genclass.dev) · 组织维护
 
 **浏览器内 10MB 模型：检测 Web 应用竞态与陈旧响应**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "genclass-dev/GenClass 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-23", "2026-12-26"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-26 11 → 2026-12-25 13（+2）
+2026-11-27 11 → 2026-12-26 13（+2）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "BrowserOperator/browser-operator-core 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 512 --> 516
-    line [513, 514, 515, 514, 514]
+    title "BrowserOperator/browser-operator-core 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 513 --> 516
+    line [514, 515, 514, 514]
 ```
 
-2026-11-26 513 → 2026-12-25 514（+1）
+2026-11-27 514 → 2026-12-26 514（+0）
 
 
 ---

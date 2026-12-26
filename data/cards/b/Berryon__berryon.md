@@ -1,6 +1,6 @@
 # Berryon/berryon
 
-⭐ 3 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
+⭐ 9 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Berryon/berryon) · [官网](https://berryon.ai) · 组织维护 · 中文 README
 
 **自托管 AI 设计工具：无限画布设计 Agent 与节点式视频创作**
 
@@ -40,6 +40,18 @@
 > L3: **An open-source alternative to Lovart + TapNow**
 > L20: Start with a single photo of a pair of headphones. Ask the **Design Agent** for three lighting setups. Compare them
 > L28: Hold on the batter’s gaze for **1.25 seconds**. Cut wide for the **3.75-second** swing. Connect the brief, keyframe
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Berryon/berryon 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 10
+    line [3, 9]
+```
+
+2026-12-25 3 → 2026-12-26 9（+6）
 
 
 ---

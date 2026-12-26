@@ -1,6 +1,6 @@
 # black-roland/homeassistant-yandexgpt
 
-⭐ 47 · Python · MPL-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/black-roland/homeassistant-yandexgpt) · 个人维护
+⭐ 47 · Python · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/black-roland/homeassistant-yandexgpt) · 个人维护
 
 **将 YandexGPT 接入 Home Assistant 的社区集成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "black-roland/homeassistant-yandexgpt 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 46 --> 49
     line [48, 47, 47]
 ```
 
-2026-11-26 48 → 2026-12-25 47（-1）
+2026-11-27 48 → 2026-12-26 47（-1）
 
 
 ---

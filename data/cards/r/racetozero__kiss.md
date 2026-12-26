@@ -1,6 +1,6 @@
 # racetozero/kiss
 
-⭐ 24 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
 
 **极简终端编码 agent 工具，可接多模型并自动化任务**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "racetozero/kiss 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 22 --> 25
-    line [23, 24, 24]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 22 --> 26
+    line [23, 24, 25]
 ```
 
-2026-11-26 23 → 2026-12-25 24（+1）
+2026-11-27 23 → 2026-12-26 25（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # param087/agent-ml-skills
 
-⭐ 14 · JavaScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/param087/agent-ml-skills) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-06-06 · [GitHub](https://github.com/param087/agent-ml-skills) · 个人维护
 
 **给 AI 编程 agent 的 15 条 ML/MLOps 技能包，一条 npx 命令安装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "param087/agent-ml-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 13 --> 15
-    line [14, 14]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 13 --> 16
+    line [14, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 14（+0）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

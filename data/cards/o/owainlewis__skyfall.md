@@ -1,6 +1,6 @@
 # owainlewis/skyfall
 
-⭐ 4 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/owainlewis/skyfall) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/owainlewis/skyfall) · 个人维护
 
 **macOS 语音控制工具：本地命令加可选 Codex 屏幕操作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "owainlewis/skyfall 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-25 4（+1）
+2026-12-18 3 → 2026-12-26 4（+1）
 
 
 ---

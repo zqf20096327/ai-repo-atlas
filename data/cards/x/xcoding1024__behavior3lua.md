@@ -1,6 +1,6 @@
 # xcoding1024/behavior3lua
 
-⭐ 145 · Lua · MIT · 推送 2026-08-20 · [GitHub](https://github.com/xcoding1024/behavior3lua) · 个人维护 · 中文 README
+⭐ 144 · Lua · MIT · 推送 2026-08-20 · [GitHub](https://github.com/xcoding1024/behavior3lua) · 个人维护 · 中文 README
 
 **面向游戏策划的 Lua 行为树框架**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "xcoding1024/behavior3lua 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 144 --> 146
-    line [145, 145]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 143 --> 146
+    line [145, 144]
 ```
 
-2026-11-26 145 → 2026-12-25 145（+0）
+2026-11-27 145 → 2026-12-26 144（-1）
 
 
 ---

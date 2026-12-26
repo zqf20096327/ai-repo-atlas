@@ -1,6 +1,6 @@
 # astroautomata/SymbolicRegression.jl
 
-⭐ 823 · Julia · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/astroautomata/SymbolicRegression.jl) · [官网](https://julia.pysr.ai) · 组织维护
+⭐ 824 · Julia · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/astroautomata/SymbolicRegression.jl) · [官网](https://julia.pysr.ai) · 组织维护
 
 **Julia 符号回归库：从数据搜索优化目标的符号表达式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "astroautomata/SymbolicRegression.jl 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 819 --> 824
-    line [820, 821, 823, 823]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 819 --> 825
+    line [820, 821, 823, 824]
 ```
 
-2026-11-26 820 → 2026-12-25 823（+3）
+2026-11-27 820 → 2026-12-26 824（+4）
 
 
 ---

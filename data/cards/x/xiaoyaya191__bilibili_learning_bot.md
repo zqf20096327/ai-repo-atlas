@@ -1,6 +1,6 @@
 # xiaoyaya191/bilibili_learning_bot
 
-⭐ 146 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/xiaoyaya191/bilibili_learning_bot) · [官网](https://bxya.app) · 个人维护 · 中文 README
+⭐ 147 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/xiaoyaya191/bilibili_learning_bot) · [官网](https://bxya.app) · 个人维护 · 中文 README
 
 **B站 AI 学习机器人：自动刷视频、评论私信、构建知识库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoyaya191/bilibili_learning_bot 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-26"]
     y-axis "stars" 143 --> 148
-    line [144, 145, 146, 147, 146, 146]
+    line [144, 145, 146, 147, 146, 147]
 ```
 
-2026-11-26 144 → 2026-12-25 146（+2）
+2026-11-27 144 → 2026-12-26 147（+3）
 
 
 ---

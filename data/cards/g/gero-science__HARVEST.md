@@ -46,12 +46,12 @@ HARVEST 提供两部分：一是用多 agent LLM 管线从 164,877 份 USPTO 专
 ```mermaid
 xychart-beta
     title "gero-science/HARVEST 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-18 11 → 2026-12-25 11（+0）
+2026-12-18 11 → 2026-12-26 11（+0）
 
 
 ---

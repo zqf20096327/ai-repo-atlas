@@ -1,6 +1,6 @@
 # ebibibi/ebi-agent-chat-relay
 
-⭐ 68 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
+⭐ 68 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ebibibi/ebi-agent-chat-relay) · 个人维护 · 中文 README
 
 **多前端编排控制台：并行管理 Claude Code、Codex 与本地模型等编码 agent**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ebibibi/ebi-agent-chat-relay 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 66 --> 69
-    line [67, 68, 68]
+    title "ebibibi/ebi-agent-chat-relay 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 67 --> 69
+    line [68, 68]
 ```
 
-2026-11-26 67 → 2026-12-25 68（+1）
+2026-11-27 68 → 2026-12-26 68（+0）
 
 
 ---

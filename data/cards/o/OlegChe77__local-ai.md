@@ -1,6 +1,6 @@
 # OlegChe77/local-ai
 
-⭐ 13 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/OlegChe77/local-ai) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-11-03 · [GitHub](https://github.com/OlegChe77/local-ai) · 个人维护
 
 **Windows 一键安装本地 AI 聊天：按硬件选模型并装 Ollama**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OlegChe77/local-ai 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 10 --> 14
-    line [11, 12, 13, 13]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 10 --> 15
+    line [11, 12, 13, 14]
 ```
 
-2026-11-26 11 → 2026-12-25 13（+2）
+2026-11-27 11 → 2026-12-26 14（+3）
 
 
 ---

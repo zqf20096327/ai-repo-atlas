@@ -1,6 +1,6 @@
 # imlewc/video-to-subtitle-summary-skill
 
-⭐ 286 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/imlewc/video-to-subtitle-summary-skill) · [官网](https://top9.cc) · 个人维护 · 中文 README
+⭐ 287 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/imlewc/video-to-subtitle-summary-skill) · [官网](https://top9.cc) · 个人维护 · 中文 README
 
 **让 Codex/Claude Code 一句话完成视频转字幕与 AI 摘要的 Skill**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "imlewc/video-to-subtitle-summary-skill 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 268 --> 287
-    line [269, 270, 271, 272, 273, 277, 280, 281, 284, 283, 285, 286]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 269 --> 288
+    line [270, 271, 272, 273, 277, 280, 281, 284, 283, 285, 286, 287]
 ```
 
-2026-11-26 269 → 2026-12-25 286（+17）
+2026-11-27 270 → 2026-12-26 287（+17）
 
 
 ---

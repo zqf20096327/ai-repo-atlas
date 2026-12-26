@@ -1,6 +1,6 @@
 # surpaimb/deepseek-harness-ios
 
-⭐ 7 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/surpaimb/deepseek-harness-ios) · [官网](https://www.npmjs.com/package/dsh-ios-runtime) · 个人维护 · 中文 README
+⭐ 8 · Swift · MIT · 推送 2026-12-23 · [GitHub](https://github.com/surpaimb/deepseek-harness-ios) · [官网](https://www.npmjs.com/package/dsh-ios-runtime) · 个人维护 · 中文 README
 
 **在 iPhone/iPad 应用中嵌入 DeepSeek Harness 的 Swift SDK**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "surpaimb/deepseek-harness-ios 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 3 --> 8
-    line [4, 6, 7]
+    title "surpaimb/deepseek-harness-ios 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 9
+    line [4, 6, 7, 8]
 ```
 
-2026-12-21 4 → 2026-12-25 7（+3）
+2026-12-21 4 → 2026-12-26 8（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # The-Swarm-Corporation/swarms.cpp
 
-⭐ 5 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-Swarm-Corporation/swarms.cpp) · [官网](https://swarms.ai) · 组织维护
+⭐ 6 · C++ · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/The-Swarm-Corporation/swarms.cpp) · [官网](https://swarms.ai) · 组织维护
 
 **C++20 多智能体框架 Swarms 的精简实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "The-Swarm-Corporation/swarms.cpp 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-17 3 → 2026-12-25 5（+2）
+2026-12-17 3 → 2026-12-26 6（+3）
 
 
 ---

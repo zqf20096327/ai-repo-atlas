@@ -1,6 +1,6 @@
 # merill/msgraph
 
-⭐ 125 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/merill/msgraph) · [官网](https://graph.pm) · 个人维护
+⭐ 125 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/merill/msgraph) · [官网](https://graph.pm) · 个人维护
 
 **给 AI agent 的 Microsoft Graph API 知识技能包，含本地索引与直连调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "merill/msgraph 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-23", "2026-12-26"]
     y-axis "stars" 122 --> 126
     line [123, 124, 125, 125]
 ```
 
-2026-11-26 123 → 2026-12-25 125（+2）
+2026-11-27 123 → 2026-12-26 125（+2）
 
 
 ---

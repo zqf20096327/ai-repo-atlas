@@ -1,6 +1,6 @@
 # jianshuo/claude-skills
 
-⭐ 151 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/jianshuo/claude-skills) · 个人维护 · 中文 README
+⭐ 151 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jianshuo/claude-skills) · 个人维护 · 中文 README
 
 **王建硕日常使用的 Claude Code 视频创作与公众号写作 skills 集**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jianshuo/claude-skills 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 143 --> 152
-    line [144, 146, 147, 148, 149, 148, 149, 150, 151, 151]
+    title "jianshuo/claude-skills 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 145 --> 152
+    line [146, 147, 148, 149, 148, 149, 150, 151, 151]
 ```
 
-2026-11-26 144 → 2026-12-25 151（+7）
+2026-11-27 146 → 2026-12-26 151（+5）
 
 
 ---

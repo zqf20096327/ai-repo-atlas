@@ -1,6 +1,6 @@
 # nocodework/ai-context-kit
 
-⭐ 37 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nocodework/ai-context-kit) · [官网](https://nocodework.io) · 组织维护
+⭐ 38 · Shell · MIT · 推送 2026-12-16 · [GitHub](https://github.com/nocodework/ai-context-kit) · [官网](https://nocodework.io) · 组织维护
 
 **为个人与公司生成可复用 AI 上下文文件的模板与 Claude Code 技能包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nocodework/ai-context-kit 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 36 --> 38
-    line [37, 37]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 36 --> 39
+    line [37, 38]
 ```
 
-2026-11-26 37 → 2026-12-25 37（+0）
+2026-11-27 37 → 2026-12-26 38（+1）
 
 
 ---

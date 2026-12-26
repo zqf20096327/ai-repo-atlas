@@ -1,6 +1,6 @@
 # Popovricardo2005/audio-ease-360-pan-suite
 
-⭐ 176 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Popovricardo2005/audio-ease-360-pan-suite) · [官网](https://popovricardo2005.github.io/audio-ease-360-pan-suite/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Popovricardo2005/audio-ease-360-pan-suite) · [官网](https://popovricardo2005.github.io/audio-ease-360-pan-suite/) · 个人维护
 
 **Audio Ease 360 Pan Suite 环绕声混音的 Windows 参考页**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Popovricardo2005/audio-ease-360-pan-suite 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 37 --> 188
-    line [49, 176]
+    title "Popovricardo2005/audio-ease-360-pan-suite 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 280
+    line [49, 176, 259]
 ```
 
-2026-12-24 49 → 2026-12-25 176（+127）
+2026-12-24 49 → 2026-12-26 259（+210）
 
 
 ---

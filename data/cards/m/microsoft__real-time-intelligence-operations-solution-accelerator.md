@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/real-time-intelligence-operations-solution-accelerator 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-10", "2026-12-25"]
+    title "microsoft/real-time-intelligence-operations-solution-accelerator 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39]
+    line [36, 37, 38, 39, 39]
 ```
 
-2026-11-26 36 → 2026-12-25 39（+3）
+2026-11-27 36 → 2026-12-26 39（+3）
 
 
 ---

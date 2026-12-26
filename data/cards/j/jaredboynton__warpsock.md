@@ -1,6 +1,6 @@
 # jaredboynton/warpsock
 
-⭐ 16 · Rust · 推送 2026-10-27 · [GitHub](https://github.com/jaredboynton/warpsock) · [官网](https://crates.io/crates/warpsock) · 个人维护
+⭐ 17 · Rust · 推送 2026-10-27 · [GitHub](https://github.com/jaredboynton/warpsock) · [官网](https://crates.io/crates/warpsock) · 个人维护
 
 **Rust HTTP 客户端：以浏览器级指纹模拟访问，含 Node/Python 绑定**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jaredboynton/warpsock 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 15 --> 17
-    line [16, 16]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 15 --> 18
+    line [16, 17]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 17（+1）
 
 
 ---

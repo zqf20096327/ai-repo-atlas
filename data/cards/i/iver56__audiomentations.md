@@ -1,6 +1,6 @@
 # iver56/audiomentations
 
-⭐ 2,342 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iver56/audiomentations) · [官网](https://iver56.github.io/audiomentations/) · 个人维护
+⭐ 2,346 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/iver56/audiomentations) · [官网](https://iver56.github.io/audiomentations/) · 个人维护
 
 **Python 音频数据增强库：为音频 ML 训练提供变换**
 
@@ -44,13 +44,13 @@ Audiomentations 是一个 Python 音频数据增强库，API 设计参考 albume
 
 ```mermaid
 xychart-beta
-    title "iver56/audiomentations 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2329 --> 2343
-    line [2330, 2331, 2332, 2333, 2334, 2336, 2335, 2336, 2342]
+    title "iver56/audiomentations 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2329 --> 2347
+    line [2330, 2331, 2332, 2333, 2334, 2336, 2335, 2336, 2342, 2346]
 ```
 
-2026-11-26 2,330 → 2026-12-25 2,342（+12）
+2026-11-27 2,330 → 2026-12-26 2,346（+16）
 
 
 ---

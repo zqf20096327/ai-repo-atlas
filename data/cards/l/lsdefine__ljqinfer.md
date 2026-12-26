@@ -1,6 +1,6 @@
 # lsdefine/ljqinfer
 
-⭐ 10 · C++ · MIT · 推送 2026-12-18 · [GitHub](https://github.com/lsdefine/ljqinfer) · 个人维护 · 中文 README
+⭐ 11 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lsdefine/ljqinfer) · 个人维护 · 中文 README
 
 **在昇腾910B/A100等硬件上部署DeepSeek等模型的推理引擎**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lsdefine/ljqinfer 星数(近 2 点)"
-    x-axis ["2026-10-31", "2026-12-25"]
-    y-axis "stars" 3 --> 11
-    line [4, 10]
+    title "lsdefine/ljqinfer 星数(近 3 点)"
+    x-axis ["2026-10-31", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 12
+    line [4, 10, 11]
 ```
 
-2026-10-31 4 → 2026-12-25 10（+6）
+2026-10-31 4 → 2026-12-26 11（+7）
 
 
 ---

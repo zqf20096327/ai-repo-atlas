@@ -1,6 +1,6 @@
 # doITmagic/rag-code-mcp
 
-⭐ 56 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
+⭐ 56 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/doITmagic/rag-code-mcp) · [官网](https://doitmagic.github.io/rag-code-mcp/) · 个人维护
 
 **本地语义代码导航 MCP 服务器：为 AI 编码助手提供检索与调用链**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "doITmagic/rag-code-mcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 55 --> 57
     line [56, 56]
 ```
 
-2026-11-26 56 → 2026-12-25 56（+0）
+2026-11-27 56 → 2026-12-26 56（+0）
 
 
 ---

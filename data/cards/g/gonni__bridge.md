@@ -1,6 +1,6 @@
 # gonni/bridge
 
-⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gonni/bridge) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gonni/bridge) · 个人维护 · 中文 README
 
 **浏览器工作台：远程管理 Claude Code 会话与本地 GPU 模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "gonni/bridge 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 5 --> 7
     line [6, 6]
 ```
 
-2026-12-23 6 → 2026-12-25 6（+0）
+2026-12-23 6 → 2026-12-26 6（+0）
 
 
 ---

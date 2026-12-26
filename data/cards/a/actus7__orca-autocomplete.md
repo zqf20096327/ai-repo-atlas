@@ -1,6 +1,6 @@
 # actus7/orca-autocomplete
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/actus7/orca-autocomplete) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Orca IDE 提供内联 AI 代码补全（灰字建议）的插件**
 
@@ -11,7 +11,7 @@ Orca IDE 的插件，在用户输入时以灰色文字显示 AI 生成的代码�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

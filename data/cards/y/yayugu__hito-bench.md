@@ -1,6 +1,6 @@
 # yayugu/hito-bench
 
-⭐ 15 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/yayugu/hito-bench) · [官网](https://yayugu.github.io/hito-bench/) · 个人维护
+⭐ 16 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/yayugu/hito-bench) · [官网](https://yayugu.github.io/hito-bench/) · 个人维护
 
 **对 LLM 日语表达自然度进行人工盲评的基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yayugu/hito-bench 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 11 --> 16
-    line [12, 15]
+    title "yayugu/hito-bench 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 17
+    line [12, 15, 16]
 ```
 
-2026-12-24 12 → 2026-12-25 15（+3）
+2026-12-24 12 → 2026-12-26 16（+4）
 
 
 ---

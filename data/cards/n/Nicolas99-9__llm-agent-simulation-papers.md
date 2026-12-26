@@ -1,6 +1,6 @@
 # Nicolas99-9/llm-agent-simulation-papers
 
-⭐ 26 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Nicolas99-9/llm-agent-simulation-papers) · 个人维护
+⭐ 26 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Nicolas99-9/llm-agent-simulation-papers) · 个人维护
 
 **LLM 智能体仿真方向的 arXiv 论文每日精选清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nicolas99-9/llm-agent-simulation-papers 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 18 --> 27
     line [19, 20, 22, 23, 24, 26, 26]
 ```
 
-2026-11-26 19 → 2026-12-25 26（+7）
+2026-11-27 19 → 2026-12-26 26（+7）
 
 
 ---

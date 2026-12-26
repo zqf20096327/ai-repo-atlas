@@ -46,12 +46,12 @@ Manning 出版书籍《Grokking Artificial Intelligence Algorithms》（作者 R
 ```mermaid
 xychart-beta
     title "rishal-hurbans/Grokking-Artificial-Intelligence-Algorithms 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-18", "2026-12-26"]
     y-axis "stars" 441 --> 444
     line [442, 443, 442, 442]
 ```
 
-2026-11-26 442 → 2026-12-25 442（+0）
+2026-11-27 442 → 2026-12-26 442（+0）
 
 
 ---

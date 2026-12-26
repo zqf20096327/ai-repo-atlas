@@ -45,12 +45,12 @@ Knack 是一个用 Rust 编写的命令行工具，用于对 agent 技能（SKIL
 ```mermaid
 xychart-beta
     title "jordan-gibbs/knack-cli 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

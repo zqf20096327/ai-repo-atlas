@@ -1,6 +1,6 @@
 # 4paradigm/OpenMLDB
 
-⭐ 1,719 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/4paradigm/OpenMLDB) · [官网](https://openmldb.ai) · 组织维护 · 中文 README
+⭐ 1,719 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/4paradigm/OpenMLDB) · [官网](https://openmldb.ai) · 组织维护 · 中文 README
 
 **面向 ML 团队的开源特征计算数据库，统一训练与推理特征**
 
@@ -45,13 +45,13 @@ OpenMLDB 是开源机器学习数据库，定位为 ML 应用的特征平台：�
 
 ```mermaid
 xychart-beta
-    title "4paradigm/OpenMLDB 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1716 --> 1720
-    line [1717, 1718, 1719, 1718, 1719, 1719]
+    title "4paradigm/OpenMLDB 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-16", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1717 --> 1720
+    line [1718, 1719, 1718, 1719, 1719]
 ```
 
-2026-11-26 1,717 → 2026-12-25 1,719（+2）
+2026-11-27 1,718 → 2026-12-26 1,719（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # outshift-open/insight-module-for-agentic-systems
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/outshift-open/insight-module-for-agentic-systems) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/outshift-open/insight-module-for-agentic-systems) · 组织维护
 
 **为 OpenClaw 提供 OpenTelemetry 追踪与指标的观测插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "outshift-open/insight-module-for-agentic-systems 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 11 --> 14
+    line [13, 12]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 12（-1）
 
 
 ---

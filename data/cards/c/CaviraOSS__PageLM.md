@@ -1,10 +1,10 @@
 # CaviraOSS/PageLM
 
-⭐ 2,090 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
+⭐ 2,092 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
 
-**开源 AI 教育平台：把学习材料变成测验、卡片、笔记与播客**
+**学生/教育者用 AI 把学习资料转成测验、闪卡、笔记与播客**
 
-受 NotebookLM 启发的开源教育平台，将上传的学习材料（PDF/DOCX/Markdown/TXT）转换为测验、间隔重复闪卡、Cornell 笔记、AI 播客、语音转写、作业规划、考试模拟与 AI 辩论陪练等交互资源，面向学生、教师和研究者。后端 Node.js/TypeScript + LangChain，前端 React，WebSocket 流式输出生成内容。支持多 LLM 提供商与多种 TTS 引擎。许可为 CaviraOSS Community License：个人与教育用途免费，商用需事先书面许可；需要 Node.js v21.18+ 与 ffmpeg。
+开源 AI 教育平台，将上传的学习材料（PDF、DOCX、Markdown、TXT）转换为测验、闪卡、Cornell 笔记与播客等交互资源，另提供语音转录、作业规划、考试模拟、AI 辩论与个性化学习伴侣功能。后端 Node.js + LangChain/Langraph，前端 React；支持多家 LLM 提供商（含本地 Ollama）与多种 TTS 引擎，嵌入检索可用 JSON 或向量数据库，WebSocket 流式输出，支持 Docker 或源码部署。许可为 Community License，商用需事先书面许可。
 
 ## 筛选速览
 
@@ -20,41 +20,40 @@
 
 ## 能力要点
 
-- 测验/闪卡/结构化笔记/AI 播客/语音转写/考试模拟/AI 辩论等学习工具
-- 支持多 LLM 提供商（Gemini/GPT/Claude/Grok/Ollama 本地等）与多 TTS 引擎
-- WebSocket 流式生成，JSON 或向量数据库存储嵌入
-- Docker Compose 一键开发/生产部署
+- 学习资料一键生成测验、闪卡、Cornell 笔记与 AI 播客
+- 支持多 LLM 提供商与本地 Ollama，TTS 引擎可配置
+- WebSocket 流式生成，嵌入支持 JSON 或向量数据库
+- 语音转录可将课堂录音转为结构化学习材料
 
 ## 适用场景
 
-- 把课程讲义和 PDF 自动整理成复习笔记与闪卡
-- 为考试生成模拟测验并获得反馈
-- 把学习笔记转换成可收听的 AI 播客
-- 将讲座录音转写成可检索的学习材料
+- 把课件 PDF 转成复习测验和间隔重复闪卡
+- 将笔记或主题生成学习播客在通勤时收听
+- 用考试模拟和 AI 辩论备考或练习表达能力
+- 自托管为学生/研究者搭建学习工具站
 
 ## 场景标签
 
-`知识库管理` `RAG` · 领域:知识与检索
+`知识库管理` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: **An open source AI powered education platform that transforms study materials into interactive learning experiences
-> L50: PageLM converts study material into **interactive resources** including quizzes, flashcards, structured notes, and 
-> L86: |**Backend**|Node.js, TypeScript, LangChain, Langraph|
-> L187: Licensed under the **CaviraOSS Community License**.
+> L52: PageLM converts study material into **interactive resources** including quizzes, flashcards, structured notes, and 
+> L53: The platform provides a modern interface for students, educators, and researchers to **enhance learning efficiency*
+> L61: - **AI Podcast** – Convert notes and topics into engaging audio content for learning on the go
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "CaviraOSS/PageLM 星数(近 22 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2073 --> 2092
-    line [2074, 2076, 2077, 2078, 2080, 2078, 2082, 2083, 2082, 2084, 2086, 2085, 2087, 2088, 2086, 2088, 2089, 2090, 2091, 2090, 2089, 2090]
+    title "CaviraOSS/PageLM 星数(近 23 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2073 --> 2093
+    line [2074, 2076, 2077, 2078, 2080, 2078, 2082, 2083, 2082, 2084, 2086, 2085, 2087, 2088, 2086, 2088, 2089, 2090, 2091, 2090, 2089, 2090, 2092]
 ```
 
-2026-11-26 2,074 → 2026-12-25 2,090（+16）
+2026-11-27 2,074 → 2026-12-26 2,092（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1ec5e57c7483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5c786a16f400` · [字段定义](../../DATASET.md)*

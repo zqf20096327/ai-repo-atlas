@@ -1,6 +1,6 @@
 # epics-lab/BrainFMBench
 
-⭐ 39 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护 · 中文 README
+⭐ 39 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/epics-lab/BrainFMBench) · [官网](http://www.epics-lab.ca/BrainFMBench/) · 组织维护 · 中文 README
 
 **冻结结构脑 MRI 基础模型的开放持续评测基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "epics-lab/BrainFMBench 星数(近 11 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25"]
+    title "epics-lab/BrainFMBench 星数(近 12 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 21 --> 40
-    line [22, 23, 25, 31, 32, 33, 34, 35, 36, 37, 39]
+    line [22, 23, 25, 31, 32, 33, 34, 35, 36, 37, 39, 39]
 ```
 
-2026-12-10 22 → 2026-12-25 39（+17）
+2026-12-10 22 → 2026-12-26 39（+17）
 
 
 ---

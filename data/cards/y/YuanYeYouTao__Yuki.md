@@ -1,6 +1,6 @@
 # YuanYeYouTao/Yuki
 
-⭐ 30 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
+⭐ 30 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/YuanYeYouTao/Yuki) · 个人维护 · 中文 README
 
 **自部署的跨平台社交 AI agent：持久身份、长期记忆、可派活**
 
@@ -46,12 +46,12 @@ Yuki 是一个开源（AGPL-3.0）、自行部署的 agent，通过 QQ、Telegra
 ```mermaid
 xychart-beta
     title "YuanYeYouTao/Yuki 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-22", "2026-12-26"]
     y-axis "stars" 27 --> 31
     line [28, 29, 30, 30]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 28 → 2026-12-26 30（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # epfl-lara/lean-world-model
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/epfl-lara/lean-world-model) · [官网](https://huggingface.co/collections/EPFL-LARA/formal-theorem-proving-with-lean-world-models) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/epfl-lara/lean-world-model) · [官网](https://huggingface.co/collections/EPFL-LARA/formal-theorem-proving-with-lean-world-models) · 组织维护
 
 **预测证明状态并修复失败证明的 Lean 4 神经证明器**
 
@@ -39,6 +39,18 @@
 
 > L3: Code for *Formal Theorem Proving with Lean World Models* (ICLR 2027): Lean 4 provers that predict Lean's goal states
 > L7: Available in the Hugging Face collection EPFL-LARA/formal-theorem-proving-with-lean-world-models. Model IDs follow t
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "epfl-lara/lean-world-model 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

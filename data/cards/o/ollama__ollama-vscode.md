@@ -1,6 +1,6 @@
 # ollama/ollama-vscode
 
-⭐ 88 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ollama/ollama-vscode) · 组织维护
+⭐ 89 · JavaScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/ollama/ollama-vscode) · 组织维护
 
 **把运行中的 Ollama 模型接入 VS Code Chat 的官方扩展**
 
@@ -46,12 +46,12 @@ Ollama 官方维护的 VS Code 扩展：将本地 Ollama 服务器的模型添�
 ```mermaid
 xychart-beta
     title "ollama/ollama-vscode 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 80 --> 89
-    line [81, 82, 83, 84, 85, 87, 88, 88]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 80 --> 90
+    line [81, 82, 83, 84, 85, 87, 88, 89]
 ```
 
-2026-11-26 81 → 2026-12-25 88（+7）
+2026-11-27 81 → 2026-12-26 89（+8）
 
 
 ---

@@ -1,6 +1,6 @@
 # rekanara/nara-clipper
 
-⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/rekanara/nara-clipper) · [官网](https://clipper.rekanara.id) · 组织维护
+⭐ 4 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rekanara/nara-clipper) · [官网](https://clipper.rekanara.id) · 组织维护
 
 **自托管视频切片引擎：长视频一键生成竖屏字幕短片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "rekanara/nara-clipper 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-18 3 → 2026-12-25 4（+1）
+2026-12-18 3 → 2026-12-26 4（+1）
 
 
 ---

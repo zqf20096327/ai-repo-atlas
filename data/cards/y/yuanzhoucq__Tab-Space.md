@@ -1,6 +1,6 @@
 # yuanzhoucq/Tab-Space
 
-⭐ 113 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yuanzhoucq/Tab-Space) · [官网](https://mytab.space) · 个人维护 · 中文 README
+⭐ 113 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/yuanzhoucq/Tab-Space) · [官网](https://mytab.space) · 个人维护 · 中文 README
 
 **Mac 原生的浏览器标签页保存与恢复应用（开源 web 侧代码）**
 
@@ -45,12 +45,12 @@ Tab Space 是一款保存、组织与恢复浏览器标签页的 macOS 应用，
 ```mermaid
 xychart-beta
     title "yuanzhoucq/Tab-Space 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 112 --> 114
     line [113, 113]
 ```
 
-2026-11-26 113 → 2026-12-25 113（+0）
+2026-11-27 113 → 2026-12-26 113（+0）
 
 
 ---

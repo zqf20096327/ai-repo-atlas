@@ -1,6 +1,6 @@
 # microsoft/sarathi-serve
 
-⭐ 544 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/sarathi-serve) · 组织维护
+⭐ 545 · Python · Apache-2.0 · 推送 2026-11-17 · [GitHub](https://github.com/microsoft/sarathi-serve) · 组织维护
 
 **面向低延迟高吞吐的 LLM 推理服务引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/sarathi-serve 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 538 --> 545
-    line [539, 540, 541, 542, 543, 544, 544]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-18", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 538 --> 546
+    line [539, 540, 541, 542, 543, 544, 545]
 ```
 
-2026-11-26 539 → 2026-12-25 544（+5）
+2026-11-27 539 → 2026-12-26 545（+6）
 
 
 ---

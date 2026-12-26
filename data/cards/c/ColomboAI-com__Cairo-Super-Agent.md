@@ -47,12 +47,12 @@ Cairo Super Agent 是一个软件优先的 AI 操作系统：用户输入目标�
 ```mermaid
 xychart-beta
     title "ColomboAI-com/Cairo-Super-Agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

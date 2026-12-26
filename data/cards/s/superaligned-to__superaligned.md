@@ -1,6 +1,6 @@
 # superaligned-to/superaligned
 
-⭐ — · [GitHub]() · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/superaligned-to/superaligned) · [官网](https://superaligned.to) · 组织维护
 
 **为人类与 AI agent 提供确定性记忆的 Rust 知识图谱引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "superaligned-to/superaligned 星数(近 4 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22"]
-    y-axis "stars" 2 --> 7
-    line [3, 4, 6, 6]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 6, 10]
 ```
 
-2026-12-13 3 → 2026-12-22 6（+3）
+2026-12-13 3 → 2026-12-26 10（+7）
 
 
 ---

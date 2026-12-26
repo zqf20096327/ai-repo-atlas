@@ -1,6 +1,6 @@
 # kujolang/kujo
 
-⭐ 27 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kujolang/kujo) · [官网](https://kujolang.ai) · 组织维护
+⭐ 35 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kujolang/kujo) · [官网](https://kujolang.ai) · 组织维护
 
 **面向本地优先自动化与 AI 原生软件的编程语言及运行时**
 
@@ -44,13 +44,13 @@ Kujo 是一门由 Rust 实现运行时的编程语言，面向本地优先自动
 
 ```mermaid
 xychart-beta
-    title "kujolang/kujo 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 15 --> 28
-    line [16, 27]
+    title "kujolang/kujo 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 36
+    line [16, 27, 35]
 ```
 
-2026-12-24 16 → 2026-12-25 27（+11）
+2026-12-24 16 → 2026-12-26 35（+19）
 
 
 ---

@@ -1,6 +1,6 @@
 # ChaoKapoor750/giskard-ai
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoKapoor750/giskard-ai) · [官网](https://chaokapoor750.github.io/giskard-ai/) · 个人维护
+⭐ 256 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoKapoor750/giskard-ai) · [官网](https://chaokapoor750.github.io/giskard-ai/) · 个人维护
 
 **Giskard AI 的 Windows 参考页：ML 模型偏见与安全测试平台介绍**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChaoKapoor750/giskard-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 195
-    line [44, 182]
+    title "ChaoKapoor750/giskard-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 277
+    line [44, 182, 256]
 ```
 
-2026-12-24 44 → 2026-12-25 182（+138）
+2026-12-24 44 → 2026-12-26 256（+212）
 
 
 ---

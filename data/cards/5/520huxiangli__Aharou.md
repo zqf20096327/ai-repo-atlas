@@ -1,6 +1,6 @@
 # 520huxiangli/Aharou
 
-⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/520huxiangli/Aharou) · 个人维护 · 中文 README
+⭐ 41 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/520huxiangli/Aharou) · 个人维护 · 中文 README
 
 **把 AI 助手与 Coding Agent 装进 Android 手机的 Linux 开发环境**
 
@@ -44,13 +44,13 @@ Aharou 是 Android 平台的 AI 助手与编码 Agent 应用，Kotlin + Jetpack 
 
 ```mermaid
 xychart-beta
-    title "520huxiangli/Aharou 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-09", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 40, 41, 41]
+    title "520huxiangli/Aharou 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-09", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 37 --> 42
+    line [38, 39, 40, 41, 41]
 ```
 
-2026-11-26 37 → 2026-12-25 41（+4）
+2026-11-27 38 → 2026-12-26 41（+3）
 
 
 ---

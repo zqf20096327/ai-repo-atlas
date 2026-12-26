@@ -1,6 +1,6 @@
 # joranemla/dsh-pojia
 
-⭐ 61 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
+⭐ 161 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的提示词管理 CLI 插件**
 
@@ -40,6 +40,18 @@
 > L5: # DSH 破甲｜DeepSeek Harness 破甲插件与提示词管理
 > L25: - DSH 破甲提示词管理
 > L46: python -m dsh_pojia
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "joranemla/dsh-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 51 --> 171
+    line [61, 161]
+```
+
+2026-12-25 61 → 2026-12-26 161（+100）
 
 
 ---

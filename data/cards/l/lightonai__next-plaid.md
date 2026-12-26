@@ -1,6 +1,6 @@
 # lightonai/next-plaid
 
-⭐ 634 · Rust · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/lightonai/next-plaid) · [官网](https://lightonai.github.io/next-plaid/) · 组织维护
+⭐ 635 · Rust · Apache-2.0 · 推送 2026-10-10 · [GitHub](https://github.com/lightonai/next-plaid) · [官网](https://lightonai.github.io/next-plaid/) · 组织维护
 
 **本地多向量搜索引擎 NextPlaid 及其上的语义代码搜索工具 ColGREP**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lightonai/next-plaid 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 623 --> 635
-    line [624, 625, 626, 627, 628, 629, 632, 633, 634, 634]
+    title "lightonai/next-plaid 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 624 --> 636
+    line [625, 626, 627, 628, 629, 632, 633, 634, 635]
 ```
 
-2026-11-26 624 → 2026-12-25 634（+10）
+2026-11-27 625 → 2026-12-26 635（+10）
 
 
 ---

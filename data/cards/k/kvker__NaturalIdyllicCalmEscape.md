@@ -42,6 +42,18 @@
 > L17: - AI-powered content moderation for positive content
 > L26: - LLM Service (Content Moderation)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kvker/NaturalIdyllicCalmEscape 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 32
+    line [31, 31]
+```
+
+2026-12-25 31 → 2026-12-26 31（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `51b2c77795ad` · [字段定义](../../DATASET.md)*

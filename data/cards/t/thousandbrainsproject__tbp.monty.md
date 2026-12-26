@@ -1,6 +1,6 @@
 # thousandbrainsproject/tbp.monty
 
-⭐ 619 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thousandbrainsproject/tbp.monty) · [官网](https://thousandbrainsproject.readme.io) · 组织维护
+⭐ 620 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/thousandbrainsproject/tbp.monty) · [官网](https://thousandbrainsproject.readme.io) · 组织维护
 
 **面向研究者的感觉运动学习框架 Monty（千脑理论实现）**
 
@@ -44,13 +44,13 @@ Thousand Brains Project 的首个感觉运动学习系统实现，以 Python 包
 
 ```mermaid
 xychart-beta
-    title "thousandbrainsproject/tbp.monty 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 613 --> 620
-    line [614, 615, 617, 618, 619]
+    title "thousandbrainsproject/tbp.monty 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 613 --> 621
+    line [614, 615, 617, 618, 619, 620]
 ```
 
-2026-11-26 614 → 2026-12-25 619（+5）
+2026-11-27 614 → 2026-12-26 620（+6）
 
 
 ---

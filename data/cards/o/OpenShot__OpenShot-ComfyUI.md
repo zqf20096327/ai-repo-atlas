@@ -1,6 +1,6 @@
 # OpenShot/OpenShot-ComfyUI
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-04-16 · [GitHub](https://github.com/OpenShot/OpenShot-ComfyUI) · 组织维护
+⭐ 21 · Python · GPL-3.0 · 推送 2026-04-16 · [GitHub](https://github.com/OpenShot/OpenShot-ComfyUI) · 组织维护
 
 **面向 OpenShot 的 ComfyUI 节点集：分割/检测/音频增强**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OpenShot/OpenShot-ComfyUI 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 18 --> 21
-    line [19, 20, 20]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 18 --> 22
+    line [19, 20, 21]
 ```
 
-2026-11-26 19 → 2026-12-25 20（+1）
+2026-11-27 19 → 2026-12-26 21（+2）
 
 
 ---

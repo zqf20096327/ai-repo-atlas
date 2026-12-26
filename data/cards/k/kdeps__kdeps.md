@@ -1,6 +1,6 @@
 # kdeps/kdeps
 
-⭐ 39 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
+⭐ 39 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kdeps/kdeps) · [官网](https://kdeps.com) · 组织维护
 
 **为开发者提供 YAML 声明式 AI agent 工作流编排框架**
 
@@ -47,12 +47,12 @@ kdeps 将单个 workflow.yaml 文件转为可自托管的 AI agent：调度器�
 ```mermaid
 xychart-beta
     title "kdeps/kdeps 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 37 --> 40
     line [38, 39, 39]
 ```
 
-2026-11-26 38 → 2026-12-25 39（+1）
+2026-11-27 38 → 2026-12-26 39（+1）
 
 
 ---

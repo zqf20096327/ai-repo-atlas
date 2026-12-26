@@ -1,6 +1,6 @@
 # mabdullahb/Locus
 
-⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-11-27 · [GitHub](https://github.com/mabdullahb/Locus) · [官网](https://cloudzcomputing.com/software-products) · 个人维护
+⭐ 14 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mabdullahb/Locus) · [官网](https://cloudzcomputing.com/software-products) · 个人维护
 
 **自托管 Google Maps 商户线索抓取与 AI 邮件富集工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mabdullahb/Locus 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-18", "2026-12-21", "2026-12-26"]
     y-axis "stars" 10 --> 15
     line [11, 12, 13, 14, 14]
 ```
 
-2026-11-26 11 → 2026-12-25 14（+3）
+2026-11-27 11 → 2026-12-26 14（+3）
 
 
 ---

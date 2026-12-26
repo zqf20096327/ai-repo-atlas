@@ -1,6 +1,6 @@
 # bryan-pakulski/munet-releases
 
-⭐ 25 · Rust · NOASSERTION · 推送 2026-12-09 · [GitHub](https://github.com/bryan-pakulski/munet-releases) · [官网](https://bryan-pakulski.github.io/munet-releases/) · 个人维护
+⭐ 25 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bryan-pakulski/munet-releases) · [官网](https://bryan-pakulski.github.io/munet-releases/) · 个人维护
 
 **面向多厂商 GPU 的 Vulkan 神经网络训练与推理运行时**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "bryan-pakulski/munet-releases 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "bryan-pakulski/munet-releases 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 23 --> 26
-    line [24, 25]
+    line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

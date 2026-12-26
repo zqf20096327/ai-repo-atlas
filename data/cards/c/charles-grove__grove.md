@@ -1,6 +1,6 @@
 # charles-grove/grove
 
-⭐ 111 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/charles-grove/grove) · [官网](https://grovely.xyz) · 个人维护
+⭐ 112 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/charles-grove/grove) · [官网](https://grovely.xyz) · 个人维护
 
 **日常 AI 工作区工具：从纠正中学习并把结果凭证上链**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "charles-grove/grove 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 109 --> 112
-    line [110, 111]
+    title "charles-grove/grove 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 109 --> 113
+    line [110, 111, 112]
 ```
 
-2026-12-24 110 → 2026-12-25 111（+1）
+2026-12-24 110 → 2026-12-26 112（+2）
 
 
 ---

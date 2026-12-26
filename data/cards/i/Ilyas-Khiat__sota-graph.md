@@ -1,6 +1,6 @@
 # Ilyas-Khiat/sota-graph
 
-⭐ 3 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/Ilyas-Khiat/sota-graph) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把论文表格抽取为可溯源知识图谱的科研工具**
 
@@ -11,7 +11,7 @@ sota-graph 从 arXiv 论文抽取结果表格，构建记录 SOTA 排行榜与�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

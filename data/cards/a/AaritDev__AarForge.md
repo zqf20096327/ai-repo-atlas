@@ -1,6 +1,6 @@
 # AaritDev/AarForge
 
-⭐ 3 · Shell · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/AaritDev/AarForge) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **本地 LLM 微调流水线：对话 JSONL 训出可跑 Ollama 的 GGUF**
 
@@ -11,7 +11,7 @@ AarForge 是一条本地 LLM 微调与部署流水线，输入 OpenAI 风格的�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # yantrikos/yantrik-os
 
-⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/yantrikos/yantrik-os) · [官网](https://www.yantrikos.com) · 组织维护
+⭐ 11 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/yantrikos/yantrik-os) · [官网](https://www.yantrikos.com) · 组织维护
 
 **面向 AI agent 的 Debian Linux 桌面：agent 经类型化接口操作应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yantrikos/yantrik-os 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 11（+0）
 
 
 ---

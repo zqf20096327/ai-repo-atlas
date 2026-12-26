@@ -1,6 +1,6 @@
 # Frank-ZY-Dou/awesome-ai-3d-modeling-robotics
 
-⭐ 114 · 推送 2026-12-23 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护
+⭐ 114 · 推送 2026-12-24 · [GitHub](https://github.com/Frank-ZY-Dou/awesome-ai-3d-modeling-robotics) · [官网](https://frank-zy-dou.github.io/awesome-ai-3d-modeling-robotics/) · 组织维护
 
 **前沿模型在 3D 建模、CAD 与机器人控制的案例档案清单**
 
@@ -44,13 +44,13 @@ MIT CSAIL 计算设计与制造组的活体调研配套档案：按 3D 建模、
 
 ```mermaid
 xychart-beta
-    title "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25"]
+    title "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 97 --> 115
-    line [98, 99, 100, 101, 102, 105, 106, 110, 111, 112, 114]
+    line [98, 99, 100, 101, 102, 105, 106, 110, 111, 112, 114, 114]
 ```
 
-2026-11-26 98 → 2026-12-25 114（+16）
+2026-11-27 98 → 2026-12-26 114（+16）
 
 
 ---

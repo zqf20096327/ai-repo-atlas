@@ -1,6 +1,6 @@
 # Seeed-Projects/reComputer-RK-LLM
 
-⭐ 10 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Seeed-Projects/reComputer-RK-LLM) · 组织维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Seeed-Projects/reComputer-RK-LLM) · 组织维护 · 中文 README
 
 **在 Rockchip 边缘开发板上以 Docker 部署 LLM/VLM 并提供 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Seeed-Projects/reComputer-RK-LLM 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-25 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # L123121/Vue3_WUT_RAG
 
-⭐ 61 · JavaScript · 推送 2026-12-19 · [GitHub](https://github.com/L123121/Vue3_WUT_RAG) · 个人维护 · 中文 README
+⭐ 61 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/L123121/Vue3_WUT_RAG) · 个人维护 · 中文 README
 
 **面向武理工校园场景的自托管 RAG 问答 agent 全栈应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "L123121/Vue3_WUT_RAG 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-24", "2026-12-26"]
     y-axis "stars" 59 --> 62
     line [60, 61, 61]
 ```
 
-2026-12-19 60 → 2026-12-25 61（+1）
+2026-12-19 60 → 2026-12-26 61（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Bajahaw/ai-ui
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Bajahaw/ai-ui) · [官网](https://bajahaw.com/blogs/better-ai-chat.html) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Bajahaw/ai-ui) · [官网](https://bajahaw.com/blogs/better-ai-chat.html) · 个人维护
 
 **自托管的轻量多用户 AI 聊天界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Bajahaw/ai-ui 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 26 --> 29
     line [27, 28, 28]
 ```
 
-2026-11-26 27 → 2026-12-25 28（+1）
+2026-11-27 27 → 2026-12-26 28（+1）
 
 
 ---

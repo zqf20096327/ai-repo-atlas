@@ -1,6 +1,6 @@
 # hpoenixf/fundlix
 
-⭐ 59 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hpoenixf/fundlix) · [官网](https://hpoenixf.com/fundlix/) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hpoenixf/fundlix) · [官网](https://hpoenixf.com/fundlix/) · 个人维护 · 中文 README
 
 **自托管个人理财研究工作台：报告结论可回查原始证据**
 
@@ -46,13 +46,13 @@ Fundlix 是一个自托管的财富管理与投资研究工作台，核心机制
 
 ```mermaid
 xychart-beta
-    title "hpoenixf/fundlix 星数(近 4 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25"]
+    title "hpoenixf/fundlix 星数(近 5 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 53 --> 60
-    line [54, 57, 58, 59]
+    line [54, 57, 58, 59, 59]
 ```
 
-2026-12-18 54 → 2026-12-25 59（+5）
+2026-12-18 54 → 2026-12-26 59（+5）
 
 
 ---

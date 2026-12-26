@@ -1,6 +1,6 @@
 # HackerChi-Hub/localbrain-releases
 
-⭐ 18 · JavaScript · 推送 2026-12-20 · [GitHub](https://github.com/HackerChi-Hub/localbrain-releases) · [官网](https://hyphentech.top/localbrain-local-ai-box/) · 组织维护 · 中文 README
+⭐ 19 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/HackerChi-Hub/localbrain-releases) · [官网](https://hyphentech.top/localbrain-local-ai-box/) · 组织维护 · 中文 README
 
 **本地大模型与文件、语音/图片/视频任务的桌面工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HackerChi-Hub/localbrain-releases 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 18]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 15 --> 20
+    line [16, 17, 18, 19]
 ```
 
-2026-11-26 16 → 2026-12-25 18（+2）
+2026-11-27 16 → 2026-12-26 19（+3）
 
 
 ---

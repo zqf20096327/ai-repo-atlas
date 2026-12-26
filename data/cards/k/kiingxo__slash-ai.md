@@ -1,6 +1,6 @@
 # kiingxo/slash-ai
 
-⭐ 20 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kiingxo/slash-ai) · [官网](https://useslash.dev/) · 个人维护
+⭐ 20 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kiingxo/slash-ai) · [官网](https://useslash.dev/) · 个人维护
 
 **从手机监控 Linux 服务器的 SSH 客户端，带需确认的 AI 运维代理**
 
@@ -45,12 +45,12 @@ Flutter + Rust 构建的移动端 Linux 服务器运维应用：通过 SSH 添�
 ```mermaid
 xychart-beta
     title "kiingxo/slash-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

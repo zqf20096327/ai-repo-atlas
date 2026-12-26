@@ -1,6 +1,6 @@
 # swcstudiospace/PumpDesk
 
-⭐ 333 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
+⭐ 336 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
 
 **给交易者的 Solana memecoin 多 agent 精算对冲交易台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "swcstudiospace/PumpDesk 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 285 --> 337
-    line [289, 316, 324, 333]
+    title "swcstudiospace/PumpDesk 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 285 --> 340
+    line [289, 316, 324, 333, 336]
 ```
 
-2026-12-21 289 → 2026-12-25 333（+44）
+2026-12-21 289 → 2026-12-26 336（+47）
 
 
 ---

@@ -1,6 +1,6 @@
 # google-deepmind/alphagenome_research
 
-⭐ 944 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/alphagenome_research) · 组织维护
+⭐ 945 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/google-deepmind/alphagenome_research) · 组织维护
 
 **AlphaGenome 基因组模型的研究代码，供科研人员预测变异效应**
 
@@ -46,12 +46,12 @@ DeepMind 发布的 AlphaGenome DNA 序列模型研究代码：包含 JAX 实现�
 ```mermaid
 xychart-beta
     title "google-deepmind/alphagenome_research 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 938 --> 945
-    line [939, 941, 942, 943, 944, 944]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 938 --> 946
+    line [939, 941, 942, 943, 944, 945]
 ```
 
-2026-11-26 939 → 2026-12-25 944（+5）
+2026-11-27 939 → 2026-12-26 945（+6）
 
 
 ---

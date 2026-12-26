@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ThreeMoonsLab/agents-shipgate 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    title "ThreeMoonsLab/agents-shipgate 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 79 --> 88
-    line [87, 80, 81]
+    line [87, 80, 81, 81]
 ```
 
-2026-11-26 87 → 2026-12-25 81（-6）
+2026-11-27 87 → 2026-12-26 81（-6）
 
 
 ---

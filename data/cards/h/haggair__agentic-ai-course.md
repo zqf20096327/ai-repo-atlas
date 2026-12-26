@@ -1,6 +1,6 @@
 # haggair/agentic-ai-course
 
-⭐ 35 · HTML · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/haggair/agentic-ai-course) · [官网](https://haggair.github.io/agentic-ai-course/) · 个人维护
+⭐ 40 · HTML · CC-BY-SA-4.0 · 推送 2026-12-23 · [GitHub](https://github.com/haggair/agentic-ai-course) · [官网](https://haggair.github.io/agentic-ai-course/) · 个人维护
 
 **35 讲的 Agentic AI 课程幻灯片，从 transformer 到生产部署**
 
@@ -44,13 +44,13 @@ Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同�
 
 ```mermaid
 xychart-beta
-    title "haggair/agentic-ai-course 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 17 --> 36
-    line [18, 35]
+    title "haggair/agentic-ai-course 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 42
+    line [18, 35, 40]
 ```
 
-2026-12-24 18 → 2026-12-25 35（+17）
+2026-12-24 18 → 2026-12-26 40（+22）
 
 
 ---

@@ -1,6 +1,6 @@
 # microsoft/EvalsforAgentsInterop
 
-⭐ 40 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/microsoft/EvalsforAgentsInterop) · 组织维护
+⭐ 41 · TypeScript · MIT · 推送 2026-11-01 · [GitHub](https://github.com/microsoft/EvalsforAgentsInterop) · 组织维护
 
 **微软的 AI agent 评测平台：测试与评估企业智能体**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/EvalsforAgentsInterop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-26 40 → 2026-12-25 40（+0）
+2026-11-27 40 → 2026-12-26 41（+1）
 
 
 ---

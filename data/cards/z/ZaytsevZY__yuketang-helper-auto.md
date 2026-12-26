@@ -1,6 +1,6 @@
 # ZaytsevZY/yuketang-helper-auto
 
-⭐ 139 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ZaytsevZY/yuketang-helper-auto) · 个人维护 · 中文 README
+⭐ 139 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ZaytsevZY/yuketang-helper-auto) · 个人维护 · 中文 README
 
 **面向雨课堂学生的开源 AI 学习助手，提供课件问答与提醒**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ZaytsevZY/yuketang-helper-auto 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 125 --> 140
-    line [126, 127, 128, 129, 131, 132, 133, 134, 135, 136, 139, 139]
+    title "ZaytsevZY/yuketang-helper-auto 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 126 --> 140
+    line [127, 128, 129, 131, 132, 133, 134, 135, 136, 139, 139]
 ```
 
-2026-11-26 126 → 2026-12-25 139（+13）
+2026-11-27 127 → 2026-12-26 139（+12）
 
 
 ---

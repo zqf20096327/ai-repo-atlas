@@ -1,6 +1,6 @@
 # langchain-ai/langchain-elastic
 
-⭐ 79 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/langchain-ai/langchain-elastic) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langchain-ai/langchain-elastic) · 组织维护
 
 **LangChain 的 Elasticsearch 集成包：检索、向量存储、缓存等**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-elastic 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
     y-axis "stars" 77 --> 80
     line [78, 79, 79]
 ```
 
-2026-11-26 78 → 2026-12-25 79（+1）
+2026-11-27 78 → 2026-12-26 79（+1）
 
 
 ---

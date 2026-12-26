@@ -45,12 +45,12 @@ Home Assistant 的 HACS 插件（add-on），让用户用自然语言对话方�
 ```mermaid
 xychart-beta
     title "yinzara/ha-config-ai-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

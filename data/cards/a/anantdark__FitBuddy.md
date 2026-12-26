@@ -1,6 +1,6 @@
 # anantdark/FitBuddy
 
-⭐ 43 · Kotlin · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/anantdark/FitBuddy) · [官网](https://anantdark.github.io/FitBuddy/) · 个人维护
+⭐ 43 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/anantdark/FitBuddy) · [官网](https://anantdark.github.io/FitBuddy/) · 个人维护
 
 **Android 端 AI 健康追踪应用：记录饮食、拍照/条码录入热量**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anantdark/FitBuddy 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-25"]
+    title "anantdark/FitBuddy 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-25", "2026-12-26"]
     y-axis "stars" 39 --> 44
-    line [40, 41, 42, 43]
+    line [40, 41, 42, 43, 43]
 ```
 
-2026-11-26 40 → 2026-12-25 43（+3）
+2026-11-27 40 → 2026-12-26 43（+3）
 
 
 ---

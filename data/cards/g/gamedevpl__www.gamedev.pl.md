@@ -1,6 +1,6 @@
 # gamedevpl/www.gamedev.pl
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
+⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/gamedevpl/www.gamedev.pl) · [官网](https://www.gamedev.pl) · 组织维护
 
 **MCP 接入的浏览器游戏众创平台：描述即由 agent 构建可玩游戏**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gamedevpl/www.gamedev.pl 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-13", "2026-12-26"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-26 17 → 2026-12-25 19（+2）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

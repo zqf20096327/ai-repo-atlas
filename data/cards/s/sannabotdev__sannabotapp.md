@@ -1,6 +1,6 @@
 # sannabotdev/sannabotapp
 
-⭐ 63 · TypeScript · 推送 2026-03-27 · [GitHub](https://github.com/sannabotdev/sannabotapp) · 组织维护
+⭐ 65 · TypeScript · 推送 2026-03-27 · [GitHub](https://github.com/sannabotdev/sannabotapp) · 组织维护
 
 **Android 语音 AI 助手：通过 LLM agent 循环直接操控手机**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sannabotdev/sannabotapp 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 53 --> 64
-    line [54, 55, 56, 57, 58, 59, 58, 59, 61, 63, 63]
+    title "sannabotdev/sannabotapp 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 54 --> 66
+    line [55, 56, 57, 58, 59, 58, 59, 61, 63, 65]
 ```
 
-2026-11-26 54 → 2026-12-25 63（+9）
+2026-11-27 55 → 2026-12-26 65（+10）
 
 
 ---

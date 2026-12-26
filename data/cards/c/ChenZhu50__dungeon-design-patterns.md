@@ -1,6 +1,6 @@
 # ChenZhu50/dungeon-design-patterns
 
-⭐ 139 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ChenZhu50/dungeon-design-patterns) · [官网](https://chenzhu50.github.io/dungeon-design-patterns/) · 个人维护 · 中文 README
+⭐ 159 · JavaScript · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/ChenZhu50/dungeon-design-patterns) · [官网](https://chenzhu50.github.io/dungeon-design-patterns/) · 个人维护 · 中文 README
 
 **AI 导师驱动的 Kotlin 设计模式实战课程：借 3D 地牢吃透 16 种模式**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChenZhu50/dungeon-design-patterns 星数(近 8 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 16 --> 150
-    line [27, 29, 38, 39, 65, 78, 101, 139]
+    title "ChenZhu50/dungeon-design-patterns 星数(近 9 点)"
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 172
+    line [27, 29, 38, 39, 65, 78, 101, 139, 159]
 ```
 
-2026-12-12 27 → 2026-12-25 139（+112）
+2026-12-12 27 → 2026-12-26 159（+132）
 
 
 ---

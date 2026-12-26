@@ -1,6 +1,6 @@
 # mirabarukaso/ComfyUI_Mira
 
-⭐ 218 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/mirabarukaso/ComfyUI_Mira) · 个人维护
+⭐ 219 · Python · MIT · 推送 2026-10-21 · [GitHub](https://github.com/mirabarukaso/ComfyUI_Mira) · 个人维护
 
 **ComfyUI 自定义节点集：切分画布生成区域条件遮罩**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mirabarukaso/ComfyUI_Mira 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 216 --> 219
-    line [217, 218, 218]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 216 --> 220
+    line [217, 218, 219]
 ```
 
-2026-11-26 217 → 2026-12-25 218（+1）
+2026-11-27 217 → 2026-12-26 219（+2）
 
 
 ---

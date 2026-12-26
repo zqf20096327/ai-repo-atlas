@@ -1,6 +1,6 @@
 # JoasASantos/ShortsCreator
 
-⭐ 10 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/JoasASantos/ShortsCreator) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/JoasASantos/ShortsCreator) · 个人维护 · 中文 README
 
 **为创作者把链接/主题/长视频转成竖屏短视频并自动发布**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JoasASantos/ShortsCreator 星数(近 3 点)"
-    x-axis ["2026-10-18", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 4 --> 11
-    line [5, 10, 10]
+    x-axis ["2026-10-18", "2026-12-09", "2026-12-26"]
+    y-axis "stars" 4 --> 12
+    line [5, 10, 11]
 ```
 
-2026-10-18 5 → 2026-12-25 10（+5）
+2026-10-18 5 → 2026-12-26 11（+6）
 
 
 ---

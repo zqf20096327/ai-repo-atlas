@@ -1,6 +1,6 @@
 # Experimental-Microscopy-Lab/ScopeOne
 
-⭐ 10 · C++ · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/Experimental-Microscopy-Lab/ScopeOne) · 组织维护
+⭐ 10 · C++ · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/Experimental-Microscopy-Lab/ScopeOne) · 组织维护
 
 **面向显微成像社区的 C++/Qt 显微镜控制平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Experimental-Microscopy-Lab/ScopeOne 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-19 10 → 2026-12-25 10（+0）
+2026-12-19 10 → 2026-12-26 10（+0）
 
 
 ---

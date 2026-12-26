@@ -1,6 +1,6 @@
 # jordanlyall/wc26-mcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jordanlyall/wc26-mcp) · [官网](https://wc26.ai) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jordanlyall/wc26-mcp) · [官网](https://wc26.ai) · 个人维护
 
 **2026 世界杯数据的 MCP 服务器：18 个查询工具供 AI 客户端调用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jordanlyall/wc26-mcp 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-24", "2026-12-26"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    line [33, 32, 33, 32]
 ```
 
-2026-11-26 33 → 2026-12-25 33（+0）
+2026-11-27 33 → 2026-12-26 32（-1）
 
 
 ---

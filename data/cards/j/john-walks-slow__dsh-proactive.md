@@ -44,13 +44,13 @@ DeepSeek Harness（DSH）的插件，为模型注册 6 个 host 级工具，可�
 
 ```mermaid
 xychart-beta
-    title "john-walks-slow/dsh-proactive 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "john-walks-slow/dsh-proactive 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

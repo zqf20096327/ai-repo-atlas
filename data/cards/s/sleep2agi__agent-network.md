@@ -1,6 +1,6 @@
 # sleep2agi/agent-network
 
-⭐ 134 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
+⭐ 136 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
 
 **多机协作的多智能体编排：Hub 统一调度 Claude Code/Codex 等编码代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "sleep2agi/agent-network 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 125 --> 135
-    line [126, 127, 126, 127, 128, 129, 130, 131, 133, 134, 134]
+    title "sleep2agi/agent-network 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 125 --> 137
+    line [127, 126, 127, 128, 129, 130, 131, 133, 134, 136]
 ```
 
-2026-11-26 126 → 2026-12-25 134（+8）
+2026-11-27 127 → 2026-12-26 136（+9）
 
 
 ---

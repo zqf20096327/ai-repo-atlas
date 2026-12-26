@@ -47,12 +47,12 @@ OpenCode Desktop 的 Mac (arm64) 独立 fork，在同一窗口运行多个 AI �
 ```mermaid
 xychart-beta
     title "therealacaii/codeberth 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-18 3 → 2026-12-25 3（+0）
+2026-12-18 3 → 2026-12-26 3（+0）
 
 
 ---

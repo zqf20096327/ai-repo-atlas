@@ -46,12 +46,12 @@ Bridgic Agent 是面向终端用户的本地优先桌面应用，含 Python 后�
 ```mermaid
 xychart-beta
     title "bitsky-tech/bridgic-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 50 --> 52
     line [51, 51]
 ```
 
-2026-11-26 51 → 2026-12-25 51（+0）
+2026-11-27 51 → 2026-12-26 51（+0）
 
 
 ---

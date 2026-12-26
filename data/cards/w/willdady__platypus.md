@@ -1,6 +1,6 @@
 # willdady/platypus
 
-⭐ 135 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
+⭐ 135 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/willdady/platypus) · [官网](https://platypus.chat) · 组织维护
 
 **自托管 AI Agent 平台：团队在自有设施运行全天候 Agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "willdady/platypus 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-22", "2026-12-26"]
     y-axis "stars" 132 --> 136
     line [133, 134, 135, 135]
 ```
 
-2026-11-26 133 → 2026-12-25 135（+2）
+2026-11-27 133 → 2026-12-26 135（+2）
 
 
 ---

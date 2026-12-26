@@ -1,6 +1,6 @@
 # raunakpatil/ronie-pocket-offline-mobile-ai
 
-⭐ 4 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/raunakpatil/ronie-pocket-offline-mobile-ai) · 个人维护
+⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/raunakpatil/ronie-pocket-offline-mobile-ai) · 个人维护
 
 **手机端 100% 离线运行的无审查 AI 助手与图像生成应用**
 
@@ -46,12 +46,12 @@ Android 应用，将 Gemma 4 等本地大模型与 SD-Turbo 图像生成模型�
 ```mermaid
 xychart-beta
     title "raunakpatil/ronie-pocket-offline-mobile-ai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-11-26 3 → 2026-12-25 4（+1）
+2026-11-27 3 → 2026-12-26 5（+2）
 
 
 ---

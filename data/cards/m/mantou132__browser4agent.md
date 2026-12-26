@@ -1,6 +1,6 @@
 # mantou132/browser4agent
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护 · 中文 README
+⭐ 59 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mantou132/browser4agent) · [官网](https://browser4agent.xianqiao.wang/) · 个人维护 · 中文 README
 
 **让 AI agent 通过 MCP/CLI 操控你真实登录的浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mantou132/browser4agent 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 43 --> 58
-    line [44, 54, 57, 57]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 43 --> 60
+    line [44, 54, 57, 59]
 ```
 
-2026-12-21 44 → 2026-12-25 57（+13）
+2026-12-21 44 → 2026-12-26 59（+15）
 
 
 ---

@@ -1,6 +1,6 @@
 # bxljoy/permitnav
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/bxljoy/permitnav) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/bxljoy/permitnav) · 个人维护
 
 **瑞典工作许可规则的 RAG 问答助手，逐条引用出处**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "bxljoy/permitnav 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    title "bxljoy/permitnav 星数(近 3 点)"
+    x-axis ["2026-12-14", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-14 3 → 2026-12-25 4（+1）
+2026-12-14 3 → 2026-12-26 4（+1）
 
 
 ---

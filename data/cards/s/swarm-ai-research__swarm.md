@@ -1,6 +1,6 @@
 # swarm-ai-research/swarm
 
-⭐ 55 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/swarm-ai-research/swarm) · [官网](https://www.swarm-ai.org/) · 组织维护
+⭐ 55 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/swarm-ai-research/swarm) · [官网](https://www.swarm-ai.org/) · 组织维护
 
 **多智能体系统涌现风险评测框架：测量交互层面的安全性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "swarm-ai-research/swarm 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-05", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-17", "2026-12-26"]
     y-axis "stars" 51 --> 56
     line [52, 53, 54, 55, 55]
 ```
 
-2026-11-26 52 → 2026-12-25 55（+3）
+2026-11-27 52 → 2026-12-26 55（+3）
 
 
 ---

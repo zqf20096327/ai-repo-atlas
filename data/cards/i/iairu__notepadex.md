@@ -1,6 +1,6 @@
 # iairu/notepadex
 
-⭐ 13 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
+⭐ 13 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/iairu/notepadex) · [官网](https://www.notepadex.com) · 个人维护
 
 **Rust 编写的开源代码编辑器与 Notepad++ 替代品，跨四平台**
 
@@ -40,6 +40,18 @@
 
 > L48: - **AI on your terms:** an agent panel and completions on your own Ollama models, and an MCP server for Claude and 
 > L5:  A fast, native source code editor with familiar menus, dialogs and shortcuts.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "iairu/notepadex 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 14
+    line [13, 13]
+```
+
+2026-12-25 13 → 2026-12-26 13（+0）
 
 
 ---

@@ -45,13 +45,13 @@ Android 端 GUI Agent 应用：AI 通过编写 JavaScript 调用 ui 对象（tap
 
 ```mermaid
 xychart-beta
-    title "xjyzs/Operator-on-Android 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-14", "2026-12-25"]
+    title "xjyzs/Operator-on-Android 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-14", "2026-12-25", "2026-12-26"]
     y-axis "stars" 34 --> 38
-    line [36, 35, 36, 37]
+    line [36, 35, 36, 37, 37]
 ```
 
-2026-11-26 36 → 2026-12-25 37（+1）
+2026-11-27 36 → 2026-12-26 37（+1）
 
 
 ---

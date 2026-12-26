@@ -1,6 +1,6 @@
 # opral/lix
 
-⭐ 780 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/opral/lix) · [官网](https://lix.dev) · 组织维护
+⭐ 781 · Rust · MIT · 推送 2026-10-14 · [GitHub](https://github.com/opral/lix) · [官网](https://lix.dev) · 组织维护
 
 **可嵌入的文件与 SQL 表版本控制系统，支持人与 agent 协作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "opral/lix 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 776 --> 781
-    line [777, 778, 779, 780, 780]
+    title "opral/lix 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 777 --> 782
+    line [778, 779, 780, 781]
 ```
 
-2026-11-26 777 → 2026-12-25 780（+3）
+2026-11-27 778 → 2026-12-26 781（+3）
 
 
 ---

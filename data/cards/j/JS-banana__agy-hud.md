@@ -46,12 +46,12 @@ AGY HUD 以 Node.js 22+ 零运行时依赖实现，作为 Antigravity CLI（agy�
 ```mermaid
 xychart-beta
     title "JS-banana/agy-hud 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 8 --> 10
     line [9, 9]
 ```
 
-2026-12-16 9 → 2026-12-25 9（+0）
+2026-12-16 9 → 2026-12-26 9（+0）
 
 
 ---

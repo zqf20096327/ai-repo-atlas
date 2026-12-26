@@ -1,6 +1,6 @@
 # HadronML/Vtrino-Engine
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/HadronML/Vtrino-Engine) · [官网](https://huggingface.co/HadronML/Vtrino-V1-Flash) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **在消费级 GPU 与 Apple Silicon 本地运行 Vtrino-V1-Flash 模型的推理引擎**
 
@@ -11,7 +11,7 @@ vtrino-engine 是专为 HadronML/Vtrino-V1-Flash（48 层、512 专家 NVFP4 MoE
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

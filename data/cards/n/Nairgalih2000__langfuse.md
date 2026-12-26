@@ -1,6 +1,6 @@
 # Nairgalih2000/langfuse
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Nairgalih2000/langfuse) · [官网](https://nairgalih2000.github.io/langfuse/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Nairgalih2000/langfuse) · [官网](https://nairgalih2000.github.io/langfuse/) · 个人维护
 
 **面向工程团队的 LLM 可观测性平台：追踪提示词与评估模型输出**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Nairgalih2000/langfuse 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 200
-    line [42, 186]
+    title "Nairgalih2000/langfuse 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 280
+    line [42, 186, 259]
 ```
 
-2026-12-24 42 → 2026-12-25 186（+144）
+2026-12-24 42 → 2026-12-26 259（+217）
 
 
 ---

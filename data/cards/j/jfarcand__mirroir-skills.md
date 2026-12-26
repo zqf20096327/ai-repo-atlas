@@ -46,12 +46,12 @@ mirroir-mcp 的社区技能与模式集合：Skills 以 SKILL.md 描述多步 iO
 ```mermaid
 xychart-beta
     title "jfarcand/mirroir-skills 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-19 10 → 2026-12-25 10（+0）
+2026-12-19 10 → 2026-12-26 10（+0）
 
 
 ---

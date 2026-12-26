@@ -1,6 +1,6 @@
 # als-apg/osprey
 
-⭐ 88 · Python · BSD-3-Clause · 推送 2026-12-24 · [GitHub](https://github.com/als-apg/osprey) · [官网](https://als-apg.github.io/osprey/) · 组织维护
+⭐ 88 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/als-apg/osprey) · [官网](https://als-apg.github.io/osprey/) · 组织维护
 
 **科研控制系统的代理接口与安全护栏框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "als-apg/osprey 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-26"]
     y-axis "stars" 83 --> 89
     line [84, 85, 86, 87, 88, 88]
 ```
 
-2026-11-26 84 → 2026-12-25 88（+4）
+2026-11-27 84 → 2026-12-26 88（+4）
 
 
 ---

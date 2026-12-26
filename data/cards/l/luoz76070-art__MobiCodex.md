@@ -1,6 +1,6 @@
 # luoz76070-art/MobiCodex
 
-⭐ 17 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/luoz76070-art/MobiCodex) · [官网](https://github.com/luoz76070-art/MobiCodex/releases/latest) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/luoz76070-art/MobiCodex) · [官网](https://github.com/luoz76070-art/MobiCodex/releases/latest) · 个人维护 · 中文 README
 
 **Android 应用：在手机上跟进并操控电脑上的编码 Agent 会话**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "luoz76070-art/MobiCodex 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 14 --> 18
     line [15, 16, 17, 17]
 ```
 
-2026-11-26 15 → 2026-12-25 17（+2）
+2026-11-27 15 → 2026-12-26 17（+2）
 
 
 ---

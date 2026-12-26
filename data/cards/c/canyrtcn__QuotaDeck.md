@@ -1,6 +1,6 @@
 # canyrtcn/QuotaDeck
 
-⭐ 5 · Rust · MIT · 推送 2026-12-06 · [GitHub](https://github.com/canyrtcn/QuotaDeck) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/canyrtcn/QuotaDeck) · 个人维护
 
 **跨平台桌面应用：统一监控 14 个 AI 平台的订阅与 API 配额**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "canyrtcn/QuotaDeck 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-20", "2026-12-25"]
+    title "canyrtcn/QuotaDeck 星数(近 4 点)"
+    x-axis ["2026-12-17", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-12-17 3 → 2026-12-25 5（+2）
+2026-12-17 3 → 2026-12-26 5（+2）
 
 
 ---

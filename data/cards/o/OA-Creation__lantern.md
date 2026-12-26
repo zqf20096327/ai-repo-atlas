@@ -1,6 +1,6 @@
 # OA-Creation/lantern
 
-⭐ 14 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 组织维护 · 中文 README
+⭐ 14 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OA-Creation/lantern) · [官网](https://github.com/KlaraGraff/lantern/releases) · 组织维护 · 中文 README
 
 **给中文读者的英语原著 AI 阅读器：按水平预标注与讲解**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OA-Creation/lantern 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-21", "2026-12-26"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-12-07 13 → 2026-12-25 14（+1）
+2026-12-07 13 → 2026-12-26 14（+1）
 
 
 ---

@@ -42,13 +42,13 @@ ProjectDiscovery Research Team 发布的实验性工具：读取 Nuclei 扫描�
 
 ```mermaid
 xychart-beta
-    title "projectdiscovery/openrisk 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 178 --> 182
-    line [179, 180, 181, 181]
+    title "projectdiscovery/openrisk 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 179 --> 182
+    line [180, 181, 181]
 ```
 
-2026-11-26 179 → 2026-12-25 181（+2）
+2026-11-27 180 → 2026-12-26 181（+1）
 
 
 ---

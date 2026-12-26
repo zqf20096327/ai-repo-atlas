@@ -1,10 +1,10 @@
 # onnxsim/onnxsim
 
-⭐ 4,424 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onnxsim/onnxsim) · [官网](https://onnxsim.github.io/onnxsim/) · 个人维护
+⭐ 4,423 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/onnxsim/onnxsim) · [官网](https://onnxsim.github.io/onnxsim/) · 个人维护
 
-**简化 ONNX 模型的工具：常量折叠与图优化**
+**面向部署者的 ONNX 模型简化工具：常量折叠与图优化**
 
-ONNX Simplifier 对 ONNX 模型执行形状推断、图优化和常量折叠的定点迭代，用常量输出替换冗余算子，输出更简单的模型。提供 Web 版（浏览器本地运行）、Python 包与 onnxsim CLI、C API、Rust 封装和 npm 包，共用同一 C++ 核心。支持固定/动态输入形状、自定义算子保留、opset 转换、子图简化，并可导出为 safetensors/GGUF/Core ML/TFLite/MLIR 等格式；onnx 是唯一必需依赖，其余组件均为可选安装。
+ONNX Simplifier 读取 ONNX 模型，通过形状推断、图优化与常量折叠的不动点迭代消除冗余算子，输出简化后的等价模型。提供命令行、Python API、零安装网页版、npm 包、C API 与 Rust 封装等多种运行方式。支持固定/动态输入形状、子图简化、自定义算子保留、opset 转换，并可选导出 TFLite/Core ML/MLIR/GGUF/Safetensors 格式；z3 求解器可用时可默认运行等价性证明。
 
 ## 筛选速览
 
@@ -20,39 +20,39 @@ ONNX Simplifier 对 ONNX 模型执行形状推断、图优化和常量折叠的�
 
 ## 能力要点
 
-- 常量折叠、形状推断与图优化（onnx-optimizer pass）的定点迭代
-- 正确性检查：随机输入对比原模型，z3 求解器等价性证明
-- 多种绑定与导出：Python/CLI/C/Rust/npm，及 Core ML/TFLite/MLIR/GGUF
-- 保留 TensorRT 插件等自定义算子并自动拾取已注册 schema
+- 形状推断 + 图优化 + 常量折叠的固定点简化流程
+- 可选在 N 个随机输入上校验简化前后模型一致性
+- 支持 If/Loop/Scan 子图与 TensorRT 插件等自定义算子
+- CLI、Python、Web、npm、C API、Rust 多形态分发
 
 ## 适用场景
 
-- 导出 PyTorch/Detectron2 模型到 ONNX 后做部署前简化
-- 把动态形状模型固定为静态形状以便推理部署
-- 将简化后的模型转换为 Core ML 或 TFLite 格式
-- 量化后用 QAT 微调恢复精度
+- 导出 PyTorch 模型后清理冗余算子再部署
+- 把动态 shape 模型固定为静态 shape
+- 将 ONNX 模型转换为 TFLite/Core ML 用于端侧部署
 
 ## 场景标签
 
- · 领域:深度学习/模型部署工具链
+ · 领域:深度学习模型部署工具链
 
 ## 证据(README 行号)
 
 > L31: ONNX Simplifier is presented to simplify the ONNX model. It infers the whole computation graph
-> L136: - **Many ways to run it.** A zero-install web version, a Python
+> L139: - **Many ways to run it.** A zero-install web version, a Python
+> L141:  C++ core. onnxruntime is optional; onnxsim falls back to the onnx reference
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "onnxsim/onnxsim 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-25"]
+    title "onnxsim/onnxsim 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-22", "2026-12-26"]
     y-axis "stars" 4420 --> 4425
-    line [4422, 4423, 4422, 4421, 4422, 4421, 4422, 4423, 4422, 4423, 4424, 4424]
+    line [4423, 4422, 4421, 4422, 4421, 4422, 4423, 4422, 4423, 4424, 4423]
 ```
 
-2026-11-26 4,422 → 2026-12-25 4,424（+2）
+2026-11-27 4,423 → 2026-12-26 4,423（+0）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `344c75086767` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b2a4a494225a` · [字段定义](../../DATASET.md)*

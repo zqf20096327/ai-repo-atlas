@@ -42,12 +42,12 @@ bengubler.com 的个人网站源码，使用 TanStack Start + React 19、Tailwin
 ```mermaid
 xychart-beta
     title "bgub/bengubler.com 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 12 --> 15
     line [13, 14, 14]
 ```
 
-2026-11-26 13 → 2026-12-25 14（+1）
+2026-11-27 13 → 2026-12-26 14（+1）
 
 
 ---

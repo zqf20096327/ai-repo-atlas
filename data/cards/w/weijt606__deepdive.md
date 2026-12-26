@@ -1,6 +1,6 @@
 # weijt606/deepdive
 
-⭐ 3 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
+⭐ 3 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/weijt606/deepdive) · 个人维护 · 中文 README
 
 **让 DeepSeek 模型按自然语言指令操作 Mac 的开源桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "weijt606/deepdive 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

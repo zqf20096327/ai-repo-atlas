@@ -1,6 +1,6 @@
 # suonian/vidknot
 
-⭐ 35 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/suonian/vidknot) · 个人维护 · 中文 README
+⭐ 37 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/suonian/vidknot) · 个人维护 · 中文 README
 
 **从 11+ 自媒体平台视频生成结构化笔记并同步知识库的工具**
 
@@ -47,12 +47,12 @@ VidkNot 是视频知识提取工具：输入视频 URL 后下载音频，用 Sil
 ```mermaid
 xychart-beta
     title "suonian/vidknot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 32 --> 36
-    line [34, 33, 34, 35]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32 --> 38
+    line [33, 34, 35, 37]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 33 → 2026-12-26 37（+4）
 
 
 ---

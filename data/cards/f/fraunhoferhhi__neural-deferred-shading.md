@@ -45,12 +45,12 @@ Fraunhofer HHI 发布的 CVPR 2022 论文官方 PyTorch 实现：基于可微网
 ```mermaid
 xychart-beta
     title "fraunhoferhhi/neural-deferred-shading 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 276 --> 278
     line [277, 277]
 ```
 
-2026-11-26 277 → 2026-12-25 277（+0）
+2026-11-27 277 → 2026-12-26 277（+0）
 
 
 ---

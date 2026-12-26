@@ -1,6 +1,6 @@
 # sickboydroid/quick-draw
 
-⭐ 14 · Python · 推送 2026-12-20 · [GitHub](https://github.com/sickboydroid/quick-draw) · [官网](https://sickboydroid.github.io/quick-draw/) · 个人维护
+⭐ 14 · Python · 推送 2026-12-25 · [GitHub](https://github.com/sickboydroid/quick-draw) · [官网](https://sickboydroid.github.io/quick-draw/) · 个人维护
 
 **浏览器实时涂鸦识别演示：手绘草图在线分类**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sickboydroid/quick-draw 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 15
     line [4, 13, 14, 14]
 ```
 
-2026-12-20 4 → 2026-12-25 14（+10）
+2026-12-20 4 → 2026-12-26 14（+10）
 
 
 ---

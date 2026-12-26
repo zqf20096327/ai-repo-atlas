@@ -1,6 +1,6 @@
 # harishdigital/lavague
 
-⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/harishdigital/lavague) · [官网](https://harishdigital.github.io/lavague/) · 组织维护
+⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/harishdigital/lavague) · [官网](https://harishdigital.github.io/lavague/) · 组织维护
 
 **面向开发者的浏览器自然语言 Agent 自动化框架**
 
@@ -45,13 +45,13 @@ Lavague 是一个开源框架，供开发者构建能在浏览器中导航并完
 
 ```mermaid
 xychart-beta
-    title "harishdigital/lavague 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 190
-    line [44, 177]
+    title "harishdigital/lavague 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 278
+    line [44, 177, 257]
 ```
 
-2026-12-24 44 → 2026-12-25 177（+133）
+2026-12-24 44 → 2026-12-26 257（+213）
 
 
 ---

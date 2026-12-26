@@ -1,6 +1,6 @@
 # dimthink/awesome-ai-podcast-notes
 
-⭐ 21 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/dimthink/awesome-ai-podcast-notes) · 个人维护 · 中文 README
+⭐ 21 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/dimthink/awesome-ai-podcast-notes) · 个人维护 · 中文 README
 
 **面向 AI 从业者的长播客/YouTube AI 笔记开放资料库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dimthink/awesome-ai-podcast-notes 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-21", "2026-12-26"]
     y-axis "stars" 14 --> 22
     line [15, 17, 18, 19, 20, 21, 21]
 ```
 
-2026-11-26 15 → 2026-12-25 21（+6）
+2026-11-27 15 → 2026-12-26 21（+6）
 
 
 ---

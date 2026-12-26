@@ -1,6 +1,6 @@
 # plastic-labs/openclaw-honcho
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/plastic-labs/openclaw-honcho) · [官网](https://honcho.dev) · 组织维护
 
 **OpenClaw 的记忆插件：为用户与 agent 各建独立记忆模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "plastic-labs/openclaw-honcho 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 94 --> 98
-    line [95, 96, 97, 97]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 94 --> 99
+    line [95, 96, 97, 98]
 ```
 
-2026-11-26 95 → 2026-12-25 97（+2）
+2026-11-27 95 → 2026-12-26 98（+3）
 
 
 ---

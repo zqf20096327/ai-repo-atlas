@@ -41,6 +41,18 @@
 > L31: The installer checks the driver, GPU, AVX2, CUDA and Rust (installing Rust for your user if missing), builds ada fo
 > L81: Point an OpenAI-compatible client at `http://127.0.0.1:8096/v1`. Use `qwen4-ada-mtp` when advertised by `/v1/models
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jrush-vj/ada-rust-8g 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `df8eea8879f3` · [字段定义](../../DATASET.md)*

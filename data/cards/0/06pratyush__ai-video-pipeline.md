@@ -1,6 +1,6 @@
 # 06pratyush/ai-video-pipeline
 
-⭐ 20 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/06pratyush/ai-video-pipeline) · [官网](https://06pratyush.github.io/ai-video-pipeline/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/06pratyush/ai-video-pipeline) · [官网](https://06pratyush.github.io/ai-video-pipeline/) · 个人维护
 
 **本地 GPU 文字脚本生成配乐配字幕成片 MP4 的视频生成器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "06pratyush/ai-video-pipeline 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 10 --> 21
     line [11, 12, 13, 14, 15, 16, 18, 19, 20, 20]
 ```
 
-2026-11-26 11 → 2026-12-25 20（+9）
+2026-11-27 11 → 2026-12-26 20（+9）
 
 
 ---

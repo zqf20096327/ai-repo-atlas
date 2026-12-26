@@ -1,6 +1,6 @@
 # gaixianggeng/mimi-remote
 
-⭐ 121 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
+⭐ 121 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/gaixianggeng/mimi-remote) · [官网](https://remote.code89757.com/) · 个人维护 · 中文 README
 
 **在 iPhone/iPad 上远程控制 Codex、Claude Code 等 agent 会话**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gaixianggeng/mimi-remote 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 112 --> 122
-    line [113, 114, 116, 117, 118, 119, 120, 121, 121]
+    title "gaixianggeng/mimi-remote 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-16", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 113 --> 122
+    line [114, 116, 117, 118, 119, 120, 121, 121]
 ```
 
-2026-11-26 113 → 2026-12-25 121（+8）
+2026-11-27 114 → 2026-12-26 121（+7）
 
 
 ---

@@ -1,6 +1,6 @@
 # DubheTony/ai-writing-workflow-methods
 
-⭐ 4 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DubheTony/ai-writing-workflow-methods) · 个人维护 · 中文 README
+⭐ 3 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/DubheTony/ai-writing-workflow-methods) · 个人维护 · 中文 README
 
 **给写作者的 AI 辅助写作方法文档集：多 Skill 组合产出个人文风**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DubheTony/ai-writing-workflow-methods 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-12", "2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    line [3, 4, 3]
 ```
 
-2026-12-12 3 → 2026-12-25 4（+1）
+2026-12-12 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # freewhiterain/Waypoint
 
-⭐ 24 · Python · 推送 2026-12-16 · [GitHub](https://github.com/freewhiterain/Waypoint) · 个人维护 · 中文 README
+⭐ 24 · Python · 推送 2026-12-25 · [GitHub](https://github.com/freewhiterain/Waypoint) · 个人维护 · 中文 README
 
 **多 Agent 旅行规划系统：生成按真实路程排定的逐日行程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "freewhiterain/Waypoint 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 23 --> 25
     line [24, 24]
 ```
 
-2026-12-10 24 → 2026-12-25 24（+0）
+2026-12-10 24 → 2026-12-26 24（+0）
 
 
 ---

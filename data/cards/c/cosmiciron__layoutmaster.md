@@ -1,6 +1,6 @@
 # cosmiciron/layoutmaster
 
-⭐ 44 · TypeScript · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/cosmiciron/layoutmaster) · [官网](https://layoutmaster.dev) · 个人维护
+⭐ 45 · TypeScript · NOASSERTION · 推送 2026-06-20 · [GitHub](https://github.com/cosmiciron/layoutmaster) · [官网](https://layoutmaster.dev) · 个人维护
 
 **浏览器内离线文本排版引擎：不依赖 DOM 直接计算布局**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cosmiciron/layoutmaster 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-11-26 43 → 2026-12-25 44（+1）
+2026-11-27 43 → 2026-12-26 45（+2）
 
 
 ---

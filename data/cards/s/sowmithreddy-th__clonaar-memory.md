@@ -1,6 +1,6 @@
 # sowmithreddy-th/clonaar-memory
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sowmithreddy-th/clonaar-memory) · [官网](https://sowmithreddy-th.github.io/clonaar-memory/) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sowmithreddy-th/clonaar-memory) · [官网](https://sowmithreddy-th.github.io/clonaar-memory/) · 个人维护
 
 **为 AI 记忆提供逐条隐私分级过滤：shared/private/never_store**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sowmithreddy-th/clonaar-memory 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-21 4 → 2026-12-25 5（+1）
+2026-12-21 4 → 2026-12-26 5（+1）
 
 
 ---

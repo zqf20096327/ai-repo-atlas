@@ -1,6 +1,6 @@
 # Foxsnowstudio/ag2-agents
 
-⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Foxsnowstudio/ag2-agents) · [官网](https://foxsnowstudio.github.io/ag2-agents/) · 个人维护
+⭐ 258 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Foxsnowstudio/ag2-agents) · [官网](https://foxsnowstudio.github.io/ag2-agents/) · 个人维护
 
 **面向开发者的 Windows 多智能体编排框架，把对话与工具调用组成可运行工作流**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Foxsnowstudio/ag2-agents 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 187
-    line [47, 175]
+    title "Foxsnowstudio/ag2-agents 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 279
+    line [47, 175, 258]
 ```
 
-2026-12-24 47 → 2026-12-25 175（+128）
+2026-12-24 47 → 2026-12-26 258（+211）
 
 
 ---

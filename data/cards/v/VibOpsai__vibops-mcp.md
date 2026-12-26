@@ -47,12 +47,12 @@ VibOps 的 MCP 服务器：通过 Model Context Protocol 把 AI 客户端（Clau
 ```mermaid
 xychart-beta
     title "VibOpsai/vibops-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 18 --> 21
     line [20, 19, 19]
 ```
 
-2026-11-26 20 → 2026-12-25 19（-1）
+2026-11-27 20 → 2026-12-26 19（-1）
 
 
 ---

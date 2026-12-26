@@ -1,6 +1,6 @@
 # PerryLink/dsh-claude-move
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
 
 **将四个 AI 代理的历史会话批量迁移进 DeepSeek Harness 的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-claude-move 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-26"]
     y-axis "stars" 35 --> 39
     line [36, 38, 37, 37]
 ```
 
-2026-11-26 36 → 2026-12-25 37（+1）
+2026-11-27 36 → 2026-12-26 37（+1）
 
 
 ---

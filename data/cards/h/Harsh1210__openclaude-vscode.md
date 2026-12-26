@@ -45,12 +45,12 @@ VS Code 扩展，作为开源 OpenClaude CLI 的编辑器界面：流式聊天�
 ```mermaid
 xychart-beta
     title "Harsh1210/openclaude-vscode 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

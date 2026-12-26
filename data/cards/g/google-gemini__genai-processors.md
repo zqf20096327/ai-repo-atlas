@@ -1,6 +1,6 @@
 # google-gemini/genai-processors
 
-⭐ 2,142 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-gemini/genai-processors) · [官网](https://google-gemini.github.io/genai-processors/) · 组织维护
+⭐ 2,143 · Python · Apache-2.0 · 推送 2026-12-07 · [GitHub](https://github.com/google-gemini/genai-processors) · [官网](https://google-gemini.github.io/genai-processors/) · 组织维护
 
 **开发者用 Python 库：构建模块化异步多模态 LLM 处理管线**
 
@@ -45,13 +45,13 @@ Google Gemini 团队维护的轻量 Python 库，用于构建模块化、异步�
 
 ```mermaid
 xychart-beta
-    title "google-gemini/genai-processors 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2124 --> 2143
-    line [2125, 2126, 2130, 2134, 2136, 2137, 2138, 2139, 2140, 2141, 2142, 2140, 2142]
+    title "google-gemini/genai-processors 星数(近 14 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2124 --> 2144
+    line [2125, 2126, 2130, 2134, 2136, 2137, 2138, 2139, 2140, 2141, 2142, 2140, 2142, 2143]
 ```
 
-2026-11-26 2,125 → 2026-12-25 2,142（+17）
+2026-11-27 2,125 → 2026-12-26 2,143（+18）
 
 
 ---

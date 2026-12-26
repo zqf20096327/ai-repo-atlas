@@ -1,6 +1,6 @@
 # captainzero93/sd-webui-forge-classic-neo-extensions
 
-⭐ 19 · Python · 推送 2026-06-05 · [GitHub](https://github.com/captainzero93/sd-webui-forge-classic-neo-extensions) · 个人维护
+⭐ 20 · Python · 推送 2026-06-05 · [GitHub](https://github.com/captainzero93/sd-webui-forge-classic-neo-extensions) · 个人维护
 
 **为 Forge Neo 更新的缺失 SD WebUI 扩展集合（FreeU/PAG/SAG 等）**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "captainzero93/sd-webui-forge-classic-neo-extensions 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 20（+1）
 
 
 ---

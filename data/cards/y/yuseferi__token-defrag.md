@@ -1,6 +1,6 @@
 # yuseferi/token-defrag
 
-⭐ 23 · Go · MIT · 推送 2026-12-10 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
+⭐ 24 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yuseferi/token-defrag) · [官网](https://github.com/yuseferi/token-defrag) · 个人维护
 
 **为 Claude Code/OpenCode 压缩重复上下文以降低 token 消耗的 CLI**
 
@@ -45,12 +45,12 @@ TokenDefrag 是一个本地运行的 CLI 工具：通过回环代理（ANTHROPIC
 ```mermaid
 xychart-beta
     title "yuseferi/token-defrag 星数(近 6 点)"
-    x-axis ["2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 8 --> 24
-    line [9, 21, 20, 22, 23, 23]
+    x-axis ["2026-11-29", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 8 --> 25
+    line [9, 21, 20, 22, 23, 24]
 ```
 
-2026-11-29 9 → 2026-12-25 23（+14）
+2026-11-29 9 → 2026-12-26 24（+15）
 
 
 ---

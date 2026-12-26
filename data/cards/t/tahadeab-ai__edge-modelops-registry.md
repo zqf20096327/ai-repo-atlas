@@ -1,6 +1,6 @@
 # tahadeab-ai/edge-modelops-registry
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/tahadeab-ai/edge-modelops-registry) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tahadeab-ai/edge-modelops-registry) · 个人维护
 
 **面向边缘/端侧 AI 应用的模型注册与 OTA 分发仓库**
 
@@ -40,6 +40,18 @@
 > L7: Centralized, multi-project ModelOps & OTA Model Delivery Registry serving Taha's edge and on-device AI applications 
 > L13:     HF["Hugging Face Hub<br/>(LFS SHA-256 & Sizes)"] -->|"sync_manifest.py<br/>verify_links.py"| GHA["GitHub Action
 > L14:     GHA -->|"Schema-validated"| REG["registry/manifest.json<br/>& registry/feeds/*.json"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "tahadeab-ai/edge-modelops-registry 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # ASEpochs/ai-digital-teacher
 
-⭐ 15 · Python · 推送 2026-12-24 · [GitHub](https://github.com/ASEpochs/ai-digital-teacher) · [官网](https://asepochs.github.io/ai-digital-teacher/) · 个人维护 · 中文 README
+⭐ 15 · Python · 推送 2026-12-25 · [GitHub](https://github.com/ASEpochs/ai-digital-teacher) · [官网](https://asepochs.github.io/ai-digital-teacher/) · 个人维护 · 中文 README
 
 **多模态课堂观察 Agent：摄像头识别学生行为并提醒、生成报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ASEpochs/ai-digital-teacher 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

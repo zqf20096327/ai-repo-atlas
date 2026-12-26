@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MohamedMostafa010/ExeRay 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 63 --> 66
-    line [64, 65, 65]
+    title "MohamedMostafa010/ExeRay 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 64 --> 66
+    line [65, 65]
 ```
 
-2026-11-26 64 → 2026-12-25 65（+1）
+2026-11-27 65 → 2026-12-26 65（+0）
 
 
 ---

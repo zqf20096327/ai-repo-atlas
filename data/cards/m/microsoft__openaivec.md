@@ -42,6 +42,18 @@ openaivec 是一个 Python 库，把 OpenAI Responses API 调用应用到 DataFr
 > L58: Vectorized OpenAI batch processing so you handle many inputs per call instead of one-by-one. Batching proxies dedup
 > L124: ### pandas integration (recommended)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "microsoft/openaivec 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-25 26 → 2026-12-26 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `70c6d7b5a0a9` · [字段定义](../../DATASET.md)*

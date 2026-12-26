@@ -40,6 +40,18 @@
 > L3: Check whether a ComfyUI model or saved workflow is likely to run on your GPU. Pick a model or drop a workflow JSON o
 > L22: **Benchmarks** searches 4,231 records offline. Try `4060 laptop`, `5060 wan` or `3050 OutOfMemoryError`. Select a r
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kanishk0901/RendersOnMine 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-25 5 → 2026-12-26 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5beca8a03fd0` · [字段定义](../../DATASET.md)*

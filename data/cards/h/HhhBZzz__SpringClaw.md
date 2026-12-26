@@ -1,6 +1,6 @@
 # HhhBZzz/SpringClaw
 
-⭐ 16 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HhhBZzz/SpringClaw) · [官网](https://spring-claw.vercel.app) · 个人维护 · 中文 README
+⭐ 16 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HhhBZzz/SpringClaw) · [官网](https://spring-claw.vercel.app) · 个人维护 · 中文 README
 
 **可视化 Java Agent 运行时：7 种范式可切换，执行全程可观测**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HhhBZzz/SpringClaw 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 15 --> 19
     line [18, 16, 16]
 ```
 
-2026-11-26 18 → 2026-12-25 16（-2）
+2026-11-27 18 → 2026-12-26 16（-2）
 
 
 ---

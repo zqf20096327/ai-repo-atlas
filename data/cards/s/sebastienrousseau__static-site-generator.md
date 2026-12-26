@@ -1,6 +1,6 @@
 # sebastienrousseau/static-site-generator
 
-⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
+⭐ 61 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sebastienrousseau/static-site-generator) · [官网](https://docs.static-site-generator.com/) · 个人维护
 
 **给站点开发者提供内置可访问性校验与本地 LLM 内容管线的 Rust 静态站点生成器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sebastienrousseau/static-site-generator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 60 --> 62
     line [61, 61]
 ```
 
-2026-11-26 61 → 2026-12-25 61（+0）
+2026-11-27 61 → 2026-12-26 61（+0）
 
 
 ---

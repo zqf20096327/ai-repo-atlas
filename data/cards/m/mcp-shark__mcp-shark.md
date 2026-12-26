@@ -1,6 +1,6 @@
 # mcp-shark/mcp-shark
 
-⭐ 179 · JavaScript · NOASSERTION · 推送 2026-04-26 · [GitHub](https://github.com/mcp-shark/mcp-shark) · [官网](https://mcpshark.sh/) · 组织维护
+⭐ 182 · JavaScript · NOASSERTION · 推送 2026-04-26 · [GitHub](https://github.com/mcp-shark/mcp-shark) · [官网](https://mcpshark.sh/) · 组织维护
 
 **面向安全工程师的 MCP 配置与流量取证扫描器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mcp-shark/mcp-shark 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 178 --> 180
-    line [179, 179]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 178 --> 183
+    line [179, 182]
 ```
 
-2026-11-26 179 → 2026-12-25 179（+0）
+2026-11-27 179 → 2026-12-26 182（+3）
 
 
 ---

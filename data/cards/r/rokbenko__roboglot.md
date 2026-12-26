@@ -1,6 +1,6 @@
 # rokbenko/roboglot
 
-⭐ 304 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://pypi.org/project/roboglot/) · 个人维护
+⭐ 304 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/rokbenko/roboglot) · [官网](https://pypi.org/project/roboglot/) · 个人维护
 
 **用自然语言经 LLM 驱动并协调多台机器人**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rokbenko/roboglot 星数(近 7 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 300 --> 307
     line [301, 302, 305, 306, 305, 304, 304]
 ```
 
-2026-12-04 301 → 2026-12-25 304（+3）
+2026-12-04 301 → 2026-12-26 304（+3）
 
 
 ---

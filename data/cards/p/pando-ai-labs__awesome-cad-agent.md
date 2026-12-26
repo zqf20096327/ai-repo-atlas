@@ -1,6 +1,6 @@
 # pando-ai-labs/awesome-cad-agent
 
-⭐ 10 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/pando-ai-labs/awesome-cad-agent) · 组织维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/pando-ai-labs/awesome-cad-agent) · 组织维护
 
 **硬件设计自动化（ECAD/PCB/MCAD）AI 代理与工具策展清单**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pando-ai-labs/awesome-cad-agent 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10]
+    title "pando-ai-labs/awesome-cad-agent 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-12-18 8 → 2026-12-25 10（+2）
+2026-12-18 8 → 2026-12-26 11（+3）
 
 
 ---

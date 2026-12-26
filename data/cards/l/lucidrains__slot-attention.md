@@ -45,12 +45,12 @@ GoogleAI 论文《Object-Centric Learning with Slot Attention》的 PyTorch 实�
 ```mermaid
 xychart-beta
     title "lucidrains/slot-attention 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 500 --> 504
     line [503, 501, 502, 502]
 ```
 
-2026-11-26 503 → 2026-12-25 502（-1）
+2026-11-27 503 → 2026-12-26 502（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # nethangabrielb/pi-vctx
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nethangabrielb/pi-vctx) · [官网](https://www.npmjs.com/package/pi-vctx) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nethangabrielb/pi-vctx) · [官网](https://www.npmjs.com/package/pi-vctx) · 个人维护
 
 **为 Pi/OMP 编码 agent 会话提供缓存安全的上下文折叠扩展**
 
@@ -39,6 +39,18 @@
 
 > L7: Cache-safe Virtual Context Engine for `@earendil-works/pi-coding-agent` with a standalone, Pi-agnostic TypeScript co
 > L9: `pi-vctx` treats the LLM context window like an OS virtual memory hierarchy governed by KV-prefix-cache economics:
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nethangabrielb/pi-vctx 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 35 --> 38
+    line [36, 37]
+```
+
+2026-12-25 36 → 2026-12-26 37（+1）
 
 
 ---

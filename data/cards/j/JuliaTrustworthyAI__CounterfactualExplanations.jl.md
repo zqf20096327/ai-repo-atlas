@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JuliaTrustworthyAI/CounterfactualExplanations.jl 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 130 --> 132
     line [131, 131]
 ```
 
-2026-11-26 131 → 2026-12-25 131（+0）
+2026-11-27 131 → 2026-12-26 131（+0）
 
 
 ---

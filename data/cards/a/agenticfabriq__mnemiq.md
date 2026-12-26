@@ -1,6 +1,6 @@
 # agenticfabriq/mnemiq
 
-⭐ 86 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
+⭐ 87 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agenticfabriq/mnemiq) · [官网](https://www.agenticfabriq.com/mnemiq) · 组织维护
 
 **可调优的文本转 SQL 引擎：在自有数据库上问答与评测**
 
@@ -45,13 +45,13 @@ Apache-2.0 的 text-to-SQL 引擎，模型仅提出 SQL，确定性层强制只�
 
 ```mermaid
 xychart-beta
-    title "agenticfabriq/mnemiq 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 79 --> 87
-    line [80, 81, 82, 83, 82, 83, 84, 85, 86, 86]
+    title "agenticfabriq/mnemiq 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-15", "2026-12-17", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 80 --> 88
+    line [81, 82, 83, 82, 83, 84, 85, 86, 87]
 ```
 
-2026-11-26 80 → 2026-12-25 86（+6）
+2026-11-27 81 → 2026-12-26 87（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # mustafabushra/WINDOLIVE
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mustafabushra/WINDOLIVE) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mustafabushra/WINDOLIVE) · 个人维护
 
 **Windows 语音+屏幕的 computer-use agent，可换任意模型**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mustafabushra/WINDOLIVE 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "mustafabushra/WINDOLIVE 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-24 3 → 2026-12-25 4（+1）
+2026-12-24 3 → 2026-12-26 5（+2）
 
 
 ---

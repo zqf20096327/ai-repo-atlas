@@ -1,6 +1,6 @@
 # Musheer360/SwiftSlate-Desktop
 
-⭐ 40 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Musheer360/SwiftSlate-Desktop) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/Musheer360/SwiftSlate-Desktop) · 个人维护
 
 **Windows 系统级 AI 文本变换工具：任意输入框触发即时改写**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Musheer360/SwiftSlate-Desktop 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 34 --> 41
-    line [35, 36, 37, 38, 39, 40, 40]
+    title "Musheer360/SwiftSlate-Desktop 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 35 --> 42
+    line [36, 37, 38, 39, 40, 41]
 ```
 
-2026-11-26 35 → 2026-12-25 40（+5）
+2026-11-27 36 → 2026-12-26 41（+5）
 
 
 ---

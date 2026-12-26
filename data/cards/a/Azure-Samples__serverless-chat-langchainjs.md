@@ -1,6 +1,6 @@
 # Azure-Samples/serverless-chat-langchainjs
 
-⭐ 870 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
+⭐ 871 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/Azure-Samples/serverless-chat-langchainjs) · 组织维护
 
 **开发者示例：用 LangChain.js 在 Azure 上搭建 RAG 聊天应用**
 
@@ -47,12 +47,12 @@ Azure 官方示例模板，演示如何构建无服务器 RAG 聊天应用：前
 ```mermaid
 xychart-beta
     title "Azure-Samples/serverless-chat-langchainjs 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-25"]
-    y-axis "stars" 868 --> 871
-    line [869, 870, 870]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-26"]
+    y-axis "stars" 868 --> 872
+    line [869, 870, 871]
 ```
 
-2026-11-26 869 → 2026-12-25 870（+1）
+2026-11-27 869 → 2026-12-26 871（+2）
 
 
 ---

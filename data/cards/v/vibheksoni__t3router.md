@@ -1,6 +1,6 @@
 # vibheksoni/t3router
 
-⭐ 79 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vibheksoni/t3router) · 个人维护
+⭐ 79 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vibheksoni/t3router) · 个人维护
 
 **终端使用 t3.chat 的 Rust 客户端：接入 51+ 模型并跟踪用量**
 
@@ -46,12 +46,12 @@ Rust 库与终端 CLI，通过浏览器 Cookie 认证访问付费 t3.chat 订阅
 ```mermaid
 xychart-beta
     title "vibheksoni/t3router 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 77 --> 80
     line [78, 79, 79]
 ```
 
-2026-11-26 78 → 2026-12-25 79（+1）
+2026-11-27 78 → 2026-12-26 79（+1）
 
 
 ---

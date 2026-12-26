@@ -1,6 +1,6 @@
 # triwifarma-commits/sitaka-academic-research-suite
 
-⭐ 108 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
+⭐ 136 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
 
 **面向研究者与 AI agent 的零幻觉学术检索与论文写作套件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 77 --> 110
-    line [79, 102, 108]
+    title "triwifarma-commits/sitaka-academic-research-suite 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 74 --> 141
+    line [79, 102, 108, 136]
 ```
 
-2026-12-23 79 → 2026-12-25 108（+29）
+2026-12-23 79 → 2026-12-26 136（+57）
 
 
 ---

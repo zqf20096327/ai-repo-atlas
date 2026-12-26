@@ -1,6 +1,6 @@
 # langchain-ai/lca-langchainV1-essentials
 
-⭐ 78 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-langchainV1-essentials) · 组织维护
+⭐ 79 · Jupyter Notebook · MIT · 推送 2026-11-24 · [GitHub](https://github.com/langchain-ai/lca-langchainV1-essentials) · 组织维护
 
 **LangChain V1 课程示例仓库：配置模型访问并运行教程练习**
 
@@ -45,12 +45,12 @@ langchain-ai 组织下的 LangChain V1 基础课程配套仓库，包含 python�
 ```mermaid
 xychart-beta
     title "langchain-ai/lca-langchainV1-essentials 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 75 --> 79
-    line [76, 77, 78, 78]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 75 --> 80
+    line [76, 77, 78, 79]
 ```
 
-2026-11-26 76 → 2026-12-25 78（+2）
+2026-11-27 76 → 2026-12-26 79（+3）
 
 
 ---

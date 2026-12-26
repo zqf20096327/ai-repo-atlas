@@ -47,12 +47,12 @@ IEEE TWC 论文 "MIMO Channel Estimation using Score-Based Generative Models" �
 ```mermaid
 xychart-beta
     title "utcsilab/score-based-channels 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-18", "2026-12-26"]
     y-axis "stars" 143 --> 147
     line [144, 145, 146, 146]
 ```
 
-2026-11-26 144 → 2026-12-25 146（+2）
+2026-11-27 144 → 2026-12-26 146（+2）
 
 
 ---

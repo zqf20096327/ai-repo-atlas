@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "christiangrey922/multi-agent-workflow-lab 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 83 --> 88
-    line [87, 86, 85, 84, 84]
+    title "christiangrey922/multi-agent-workflow-lab 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 83 --> 87
+    line [86, 85, 84, 84]
 ```
 
-2026-11-26 87 → 2026-12-25 84（-3）
+2026-11-27 86 → 2026-12-26 84（-2）
 
 
 ---

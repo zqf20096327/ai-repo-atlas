@@ -1,6 +1,6 @@
 # LinhNet1992/runpod-cli
 
-⭐ 183 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LinhNet1992/runpod-cli) · [官网](https://linhnet1992.github.io/runpod-cli/) · 个人维护
+⭐ 260 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/LinhNet1992/runpod-cli) · [官网](https://linhnet1992.github.io/runpod-cli/) · 个人维护
 
 **面向 ML 工程师的 Runpod GPU 云命令行管理工具**
 
@@ -46,13 +46,13 @@ Runpod 平台的 Windows 10/11 命令行工具，覆盖 pod 管理（list/create
 
 ```mermaid
 xychart-beta
-    title "LinhNet1992/runpod-cli 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 44 --> 195
-    line [56, 183]
+    title "LinhNet1992/runpod-cli 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 36 --> 280
+    line [56, 183, 260]
 ```
 
-2026-12-24 56 → 2026-12-25 183（+127）
+2026-12-24 56 → 2026-12-26 260（+204）
 
 
 ---

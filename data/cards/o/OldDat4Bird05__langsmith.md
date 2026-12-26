@@ -1,6 +1,6 @@
 # OldDat4Bird05/langsmith
 
-⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OldDat4Bird05/langsmith) · [官网](https://olddat4bird05.github.io/langsmith/) · 个人维护
+⭐ 258 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OldDat4Bird05/langsmith) · [官网](https://olddat4bird05.github.io/langsmith/) · 个人维护
 
 **面向平台工程师的 Langsmith 追踪与评测参考文档页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "OldDat4Bird05/langsmith 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 33 --> 197
-    line [46, 184]
+    title "OldDat4Bird05/langsmith 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 279
+    line [46, 184, 258]
 ```
 
-2026-12-24 46 → 2026-12-25 184（+138）
+2026-12-24 46 → 2026-12-26 258（+212）
 
 
 ---

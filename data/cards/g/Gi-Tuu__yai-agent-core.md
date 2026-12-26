@@ -1,6 +1,6 @@
 # Gi-Tuu/yai-agent-core
 
-⭐ 13 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gi-Tuu/yai-agent-core) · [官网](https://pypi.org/project/yai-agent-core/) · 个人维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gi-Tuu/yai-agent-core) · [官网](https://pypi.org/project/yai-agent-core/) · 个人维护 · 中文 README
 
 **可嵌入 Python 宿主的自适应 Agent 内核，函数即工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Gi-Tuu/yai-agent-core 星数(近 7 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-10-18", "2026-10-24", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 14
     line [3, 8, 10, 11, 12, 13, 13]
 ```
 
-2026-10-18 3 → 2026-12-25 13（+10）
+2026-10-18 3 → 2026-12-26 13（+10）
 
 
 ---

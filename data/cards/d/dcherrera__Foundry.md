@@ -1,6 +1,6 @@
 # dcherrera/Foundry
 
-⭐ 7 · C · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/dcherrera/Foundry) · [官网](https://teamide.dev/research/) · 个人维护
+⭐ 7 · C · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/dcherrera/Foundry) · [官网](https://teamide.dev/research/) · 个人维护
 
 **用纯 C 重写 11 个核心 Python ML 工具，零依赖可嵌入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dcherrera/Foundry 星数(近 5 点)"
-    x-axis ["2026-12-02", "2026-12-04", "2026-12-17", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-02", "2026-12-04", "2026-12-17", "2026-12-19", "2026-12-26"]
     y-axis "stars" 3 --> 8
     line [4, 5, 6, 7, 7]
 ```
 
-2026-12-02 4 → 2026-12-25 7（+3）
+2026-12-02 4 → 2026-12-26 7（+3）
 
 
 ---

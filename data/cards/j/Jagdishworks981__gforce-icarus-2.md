@@ -1,6 +1,6 @@
 # Jagdishworks981/gforce-icarus-2
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Jagdishworks981/gforce-icarus-2) · [官网](https://jagdishworks981.github.io/gforce-icarus-2/) · 个人维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Jagdishworks981/gforce-icarus-2) · [官网](https://jagdishworks981.github.io/gforce-icarus-2/) · 个人维护
 
 **面向声音设计师的 Windows 复音合成器插件参考页**
 
@@ -43,13 +43,13 @@ Gforce Icarus 2 是 Windows 10/11 上的复音合成器 VST 插件，包含双�
 
 ```mermaid
 xychart-beta
-    title "Jagdishworks981/gforce-icarus-2 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 195
-    line [44, 182]
+    title "Jagdishworks981/gforce-icarus-2 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 282
+    line [44, 182, 261]
 ```
 
-2026-12-24 44 → 2026-12-25 182（+138）
+2026-12-24 44 → 2026-12-26 261（+217）
 
 
 ---

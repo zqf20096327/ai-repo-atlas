@@ -1,6 +1,6 @@
 # ChaoyiHuang/sandswap
 
-⭐ 27 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
+⭐ 29 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ChaoyiHuang/sandswap) · [官网](https://chaoyihuang.github.io/sandswap/) · 个人维护
 
 **为 AI agent 提供毫秒级复用 microVM 沙箱的基础设施**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ChaoyiHuang/sandswap 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 7 --> 28
-    line [8, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27]
+    title "ChaoyiHuang/sandswap 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 31
+    line [8, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 29]
 ```
 
-2026-11-26 8 → 2026-12-25 27（+19）
+2026-11-27 8 → 2026-12-26 29（+21）
 
 
 ---

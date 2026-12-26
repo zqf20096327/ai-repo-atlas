@@ -1,6 +1,6 @@
 # xrobin/pROC
 
-⭐ 138 · R · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xrobin/pROC) · [官网](https://xrobin.github.io/pROC/) · 个人维护
+⭐ 138 · R · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/xrobin/pROC) · [官网](https://xrobin.github.io/pROC/) · 个人维护
 
 **R 语言 ROC 曲线分析与可视化统计包**
 
@@ -45,12 +45,12 @@ pROC 是一个 R 包，用于展示和分析 ROC 曲线：计算 AUC 与置信�
 ```mermaid
 xychart-beta
     title "xrobin/pROC 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-26"]
     y-axis "stars" 136 --> 139
     line [138, 137, 138, 138]
 ```
 
-2026-11-26 138 → 2026-12-25 138（+0）
+2026-11-27 138 → 2026-12-26 138（+0）
 
 
 ---

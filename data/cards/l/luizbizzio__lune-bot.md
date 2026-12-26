@@ -41,6 +41,18 @@
 > L5: Operating in three languages (English, Spanish, and Portuguese), Lune Bot reached over 250,000 users across multiple
 > L169: |`.facegen`|Uses A.I. to generate a non-existent face.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "luizbizzio/lune-bot 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 22
+    line [21, 21]
+```
+
+2026-12-25 21 → 2026-12-26 21（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `065a85282056` · [字段定义](../../DATASET.md)*

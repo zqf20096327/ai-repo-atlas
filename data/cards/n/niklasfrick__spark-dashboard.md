@@ -1,6 +1,6 @@
 # niklasfrick/spark-dashboard
 
-⭐ 151 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
+⭐ 151 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/niklasfrick/spark-dashboard) · 个人维护
 
 **监控 NVIDIA GPU 硬件与 LLM 推理引擎指标的实时仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "niklasfrick/spark-dashboard 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 143 --> 152
     line [144, 145, 146, 147, 149, 150, 151, 151]
 ```
 
-2026-11-26 144 → 2026-12-25 151（+7）
+2026-11-27 144 → 2026-12-26 151（+7）
 
 
 ---

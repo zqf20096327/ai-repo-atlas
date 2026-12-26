@@ -1,6 +1,6 @@
 # Anbeeld/PUI
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
 
 **给 Pi 编码 agent harness 加装桌面/浏览器 UI 的一键组装层**
 
@@ -41,6 +41,18 @@ PUI 是一个安装与组装脚本层，将 Pi coding agent harness 与其生态
 > L5: PUI turns the vanilla Pi harness into a modern AI workspace for Windows, macOS or your browser, similar to Claude Co
 > L7: Pi is a great harness, one of the most efficient on the market. But it's minimalistic by nature, so you don't get a 
 > L114: PUI is a setup and composition layer built on the work of other open-source projects. Its runtime capabilities com
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Anbeeld/PUI 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 13 --> 19
+    line [14, 18]
+```
+
+2026-12-25 14 → 2026-12-26 18（+4）
 
 
 ---

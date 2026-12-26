@@ -1,6 +1,6 @@
 # ExplosiveCoderflome/ani-book-skill
 
-⭐ 140 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://github.com/ExplosiveCoderflome/ani-book-skill/releases/latest) · 个人维护 · 中文 README
+⭐ 139 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/ExplosiveCoderflome/ani-book-skill) · [官网](https://github.com/ExplosiveCoderflome/ani-book-skill/releases/latest) · 个人维护 · 中文 README
 
 **面向 AI 助手的中英文长篇小说创作 Agent Skill**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ExplosiveCoderflome/ani-book-skill 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25"]
+    title "ExplosiveCoderflome/ani-book-skill 星数(近 11 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 124 --> 141
-    line [125, 126, 127, 128, 130, 131, 135, 137, 138, 140]
+    line [125, 126, 127, 128, 130, 131, 135, 137, 138, 140, 139]
 ```
 
-2026-12-04 125 → 2026-12-25 140（+15）
+2026-12-04 125 → 2026-12-26 139（+14）
 
 
 ---

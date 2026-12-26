@@ -1,6 +1,6 @@
 # QuocHuannn/some-uiux
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/QuocHuannn/some-uiux) · [官网](https://someuiux.ventrarocket.vn) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/QuocHuannn/some-uiux) · [官网](https://someuiux.ventrarocket.vn) · 个人维护
 
 **面向 AI 产品的开源 React UI 组件套件，经 shadcn CLI 复制到项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QuocHuannn/some-uiux 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-17 4 → 2026-12-25 4（+0）
+2026-12-17 4 → 2026-12-26 4（+0）
 
 
 ---

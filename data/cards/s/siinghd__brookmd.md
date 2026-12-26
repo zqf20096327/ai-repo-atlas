@@ -1,6 +1,6 @@
 # siinghd/brookmd
 
-⭐ 10 · Rust · MIT · 推送 2026-09-15 · [GitHub](https://github.com/siinghd/brookmd) · [官网](https://md.hsingh.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/siinghd/brookmd) · [官网](https://md.hsingh.app) · 个人维护
 
 **浏览器端流式 Markdown 渲染库，面向 LLM 流式输出场景**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "siinghd/brookmd 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

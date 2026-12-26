@@ -46,12 +46,12 @@ Flutter + Python 后端的 Windows 快捷启动器，把浏览器收藏、文件
 ```mermaid
 xychart-beta
     title "hsq2004815-oss/resource-hub-desktop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

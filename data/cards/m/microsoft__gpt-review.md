@@ -45,13 +45,13 @@ Microsoft 维护的 Python CLI 与 GitHub Action，调用 OpenAI 或 Azure OpenA
 
 ```mermaid
 xychart-beta
-    title "microsoft/gpt-review 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-12", "2026-12-25"]
+    title "microsoft/gpt-review 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-12", "2026-12-25", "2026-12-26"]
     y-axis "stars" 304 --> 309
-    line [305, 306, 307, 308]
+    line [305, 306, 307, 308, 308]
 ```
 
-2026-11-26 305 → 2026-12-25 308（+3）
+2026-11-27 305 → 2026-12-26 308（+3）
 
 
 ---

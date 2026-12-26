@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Applied-AI-Engineering-Integrations
 
-⭐ 60 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations) · [官网](https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations) · 个人维护
+⭐ 65 · 推送 2026-12-09 · [GitHub](https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations) · [官网](https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations) · 个人维护
 
 **面向工程师的应用 AI 工程知识体系与学习路线整理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/Applied-AI-Engineering-Integrations 星数(近 7 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 53 --> 61
-    line [54, 56, 57, 58, 59, 60, 60]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 53 --> 66
+    line [54, 56, 57, 58, 59, 60, 65]
 ```
 
-2026-12-12 54 → 2026-12-25 60（+6）
+2026-12-12 54 → 2026-12-26 65（+11）
 
 
 ---

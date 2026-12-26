@@ -1,6 +1,6 @@
 # omesser/fidget
 
-⭐ 14 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
+⭐ 14 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/omesser/fidget) · [官网](https://omesser.github.io/fidget/) · 个人维护
 
 **桌面宠物应用：可挂接已有 AI harness 协助工作**
 
@@ -47,12 +47,12 @@ Fidget 是一个屏幕桌面宠物（desktop pet），角色在桌面上行走�
 ```mermaid
 xychart-beta
     title "omesser/fidget 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-22", "2026-12-26"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 14（+2）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

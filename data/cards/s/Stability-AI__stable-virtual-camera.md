@@ -1,6 +1,6 @@
 # Stability-AI/stable-virtual-camera
 
-⭐ 1,695 · Python · NOASSERTION · 推送 2026-03-03 · [GitHub](https://github.com/Stability-AI/stable-virtual-camera) · [官网](https://stable-virtual-camera.github.io) · 组织维护
+⭐ 1,697 · Python · NOASSERTION · 推送 2026-03-03 · [GitHub](https://github.com/Stability-AI/stable-virtual-camera) · [官网](https://stable-virtual-camera.github.io) · 组织维护
 
 **扩散模型新视角合成：输入任意视角图像生成 3D 一致新视角**
 
@@ -43,13 +43,13 @@ Stability AI 与牛津、UC Berkeley 合作发布的通用扩散模型 Stable Vi
 
 ```mermaid
 xychart-beta
-    title "Stability-AI/stable-virtual-camera 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1684 --> 1696
-    line [1687, 1686, 1685, 1686, 1687, 1688, 1689, 1688, 1689, 1690, 1691, 1692, 1694, 1695, 1695]
+    title "Stability-AI/stable-virtual-camera 星数(近 14 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1684 --> 1698
+    line [1686, 1685, 1686, 1687, 1688, 1689, 1688, 1689, 1690, 1691, 1692, 1694, 1695, 1697]
 ```
 
-2026-11-26 1,687 → 2026-12-25 1,695（+8）
+2026-11-27 1,686 → 2026-12-26 1,697（+11）
 
 
 ---

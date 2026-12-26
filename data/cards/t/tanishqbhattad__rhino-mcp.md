@@ -1,6 +1,6 @@
 # tanishqbhattad/rhino-mcp
 
-⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
 
 **让 Claude/ChatGPT/Ollama 控制 Rhino 8 做建筑建模的 MCP server**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tanishqbhattad/rhino-mcp 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 37 --> 43
-    line [38, 40, 41, 42, 42]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 37 --> 44
+    line [38, 40, 41, 42, 43]
 ```
 
-2026-11-26 38 → 2026-12-25 42（+4）
+2026-11-27 38 → 2026-12-26 43（+5）
 
 
 ---

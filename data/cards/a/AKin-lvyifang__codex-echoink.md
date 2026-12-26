@@ -1,6 +1,6 @@
 # AKin-lvyifang/codex-echoink
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
+⭐ 55 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AKin-lvyifang/codex-echoink) · [官网](https://echoink.cn) · 组织维护 · 中文 README
 
 **Obsidian 笔记 AI 代理插件：与笔记对话并维护长期记忆**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AKin-lvyifang/codex-echoink 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-26"]
     y-axis "stars" 48 --> 58
-    line [49, 50, 51, 52, 53, 54, 55, 56, 57, 56, 56]
+    line [49, 50, 51, 52, 53, 54, 55, 56, 57, 56, 55]
 ```
 
-2026-11-26 49 → 2026-12-25 56（+7）
+2026-11-27 49 → 2026-12-26 55（+6）
 
 
 ---

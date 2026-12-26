@@ -1,6 +1,6 @@
 # leverage-computer/zector
 
-⭐ 12 · Zig · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/leverage-computer/zector) · 组织维护
+⭐ 22 · Zig · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/leverage-computer/zector) · 组织维护
 
 **给需要向量检索的开发者提供零依赖的 Zig 嵌入式向量搜索引擎**
 
@@ -39,6 +39,18 @@
 
 > L3:  Embedded vector search in Zig with zero third-party dependencies.
 > L9:  Python bindings
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "leverage-computer/zector 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 23
+    line [12, 22]
+```
+
+2026-12-25 12 → 2026-12-26 22（+10）
 
 
 ---

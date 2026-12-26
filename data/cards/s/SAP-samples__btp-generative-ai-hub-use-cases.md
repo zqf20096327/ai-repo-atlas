@@ -44,12 +44,12 @@ SAP 官方示例仓库，收录 BTP AI Foundation 系列sessions的示例代码�
 ```mermaid
 xychart-beta
     title "SAP-samples/btp-generative-ai-hub-use-cases 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 78 --> 80
     line [79, 79]
 ```
 
-2026-11-26 79 → 2026-12-25 79（+0）
+2026-11-27 79 → 2026-12-26 79（+0）
 
 
 ---

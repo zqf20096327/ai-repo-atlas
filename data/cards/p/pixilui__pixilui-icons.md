@@ -1,6 +1,6 @@
 # pixilui/pixilui-icons
 
-⭐ 24 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
+⭐ 30 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pixilui/pixilui-icons) · [官网](https://icons.pixilui.com) · 组织维护
 
 **面向 AI 产品的 1,490 个开源动画图标库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixilui/pixilui-icons 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 25
-    line [10, 24]
+    title "pixilui/pixilui-icons 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 8 --> 32
+    line [10, 24, 30]
 ```
 
-2026-12-24 10 → 2026-12-25 24（+14）
+2026-12-24 10 → 2026-12-26 30（+20）
 
 
 ---

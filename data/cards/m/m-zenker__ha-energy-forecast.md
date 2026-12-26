@@ -1,6 +1,6 @@
 # m-zenker/ha-energy-forecast
 
-⭐ 22 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
 
 **Home Assistant 电耗预测应用：基于自家用电数据预测 48 小时用电**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "m-zenker/ha-energy-forecast 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 22（+1）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

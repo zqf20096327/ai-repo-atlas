@@ -1,6 +1,6 @@
 # kunickiaj/codemem
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
 **为 AI 编码代理提供跨会话持久化记忆的插件工具**
 
@@ -46,12 +46,12 @@ codemem 为 OpenCode、Claude Code、Codex、Pi 等编码代理提供跨会话�
 ```mermaid
 xychart-beta
     title "kunickiaj/codemem 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 82 --> 89
     line [83, 84, 85, 86, 87, 88, 87, 87]
 ```
 
-2026-11-26 83 → 2026-12-25 87（+4）
+2026-11-27 83 → 2026-12-26 87（+4）
 
 
 ---

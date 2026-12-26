@@ -47,12 +47,12 @@ TensorStream 是面向 Ruby 的开源机器学习框架，基于与 TensorFlow �
 ```mermaid
 xychart-beta
     title "jedld/tensor_stream 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-26"]
     y-axis "stars" 501 --> 503
     line [502, 502]
 ```
 
-2026-12-07 502 → 2026-12-25 502（+0）
+2026-12-07 502 → 2026-12-26 502（+0）
 
 
 ---

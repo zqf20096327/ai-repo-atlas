@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FrancoEscob/toolkit-video-ia 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "FrancoEscob/toolkit-video-ia 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 9
-    line [3, 8]
+    line [3, 8, 8]
 ```
 
-2026-12-24 3 → 2026-12-25 8（+5）
+2026-12-24 3 → 2026-12-26 8（+5）
 
 
 ---

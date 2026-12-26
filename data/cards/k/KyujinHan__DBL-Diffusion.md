@@ -1,6 +1,6 @@
 # KyujinHan/DBL-Diffusion
 
-⭐ 14 · Python · 推送 2026-12-23 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
+⭐ 15 · Python · 推送 2026-12-23 · [GitHub](https://github.com/KyujinHan/DBL-Diffusion) · 组织维护
 
 **视频物体插入与图层分解的双分支扩散模型（附 TriLayer 数据集）**
 
@@ -45,12 +45,12 @@ POSTECH 计算机图形学实验室的 arXiv 论文项目：提出 TriLayer 视�
 ```mermaid
 xychart-beta
     title "KyujinHan/DBL-Diffusion 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-26 13 → 2026-12-25 14（+1）
+2026-11-27 13 → 2026-12-26 15（+2）
 
 
 ---

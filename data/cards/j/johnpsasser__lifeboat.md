@@ -1,6 +1,6 @@
 # johnpsasser/lifeboat
 
-⭐ 51 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/johnpsasser/lifeboat) · 个人维护
+⭐ 52 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/johnpsasser/lifeboat) · 个人维护
 
 **断网应急问答助手：本地 LLM + 200GB 离线资料库，附引用来源**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "johnpsasser/lifeboat 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 46 --> 52
-    line [48, 47, 48, 50, 51, 51]
+    title "johnpsasser/lifeboat 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 46 --> 53
+    line [47, 48, 50, 51, 52]
 ```
 
-2026-11-26 48 → 2026-12-25 51（+3）
+2026-11-27 47 → 2026-12-26 52（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # landedjobs/ai-agent-interview-questions
 
-⭐ 5 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-agent-interview-questions) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-agent-interview-questions&utm_content=repo-about) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/landedjobs/ai-agent-interview-questions) · [官网](https://www.landed.jobs/?utm_source=github&utm_medium=referral&utm_campaign=github-ai-agent-interview-questions&utm_content=repo-about) · 组织维护
 
 **AI agent 工程师面试题库：114 题含答案、5 个系统设计**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "landedjobs/ai-agent-interview-questions 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "landedjobs/ai-agent-interview-questions 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-11-26 3 → 2026-12-25 5（+2）
+2026-11-27 3 → 2026-12-26 6（+3）
 
 
 ---

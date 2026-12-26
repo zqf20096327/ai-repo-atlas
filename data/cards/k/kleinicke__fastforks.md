@@ -1,6 +1,6 @@
 # kleinicke/fastforks
 
-⭐ 85 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kleinicke/fastforks) · [官网](https://fastforks.dev) · 个人维护
 
 **为开发者提供统一 API 加速运行的视觉模型推理库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "kleinicke/fastforks 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 65 --> 86
-    line [66, 67, 68, 69, 70, 80, 83, 85]
+    title "kleinicke/fastforks 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 64 --> 90
+    line [66, 67, 68, 69, 70, 80, 83, 85, 88]
 ```
 
-2026-12-16 66 → 2026-12-25 85（+19）
+2026-12-16 66 → 2026-12-26 88（+22）
 
 
 ---

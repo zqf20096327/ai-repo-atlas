@@ -1,6 +1,6 @@
 # Dinesh210805/aura-android-use
 
-⭐ 32 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Dinesh210805/aura-android-use) · [官网](https://aura-android-use.vercel.app) · 个人维护
+⭐ 33 · Kotlin · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Dinesh210805/aura-android-use) · [官网](https://aura-android-use.vercel.app) · 个人维护
 
 **让 AI 像人一样操作 Android 手机的端侧 agent + 手机内 MCP 服务器**
 
@@ -46,12 +46,12 @@ AURA 是一个运行在 Android 手机上的 agent：读取屏幕内容后在真
 ```mermaid
 xychart-beta
     title "Dinesh210805/aura-android-use 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 28, 30, 31, 32, 32]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 27 --> 34
+    line [28, 29, 28, 30, 31, 32, 33]
 ```
 
-2026-11-26 28 → 2026-12-25 32（+4）
+2026-11-27 28 → 2026-12-26 33（+5）
 
 
 ---

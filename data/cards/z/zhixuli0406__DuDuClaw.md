@@ -1,6 +1,6 @@
 # zhixuli0406/DuDuClaw
 
-⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zhixuli0406/DuDuClaw) · [官网](https://duduclaw.dudustudio.monster/) · 组织维护 · 中文 README
 
 **把 AI 编码 CLI 变成 11 个聊天应用里的 AI 员工**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhixuli0406/DuDuClaw 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-06", "2026-12-19", "2026-12-26"]
     y-axis "stars" 50 --> 54
     line [51, 52, 53, 52, 52]
 ```
 
-2026-11-26 51 → 2026-12-25 52（+1）
+2026-11-27 51 → 2026-12-26 52（+1）
 
 
 ---

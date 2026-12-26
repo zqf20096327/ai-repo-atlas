@@ -46,13 +46,13 @@ Isaac ROS 下的 DNN 双目立体深度估计包，包含 ESS 与 FoundationSter
 
 ```mermaid
 xychart-beta
-    title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    title "NVIDIA-ISAAC-ROS/isaac_ros_dnn_stereo_depth 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 159 --> 163
-    line [160, 161, 162]
+    line [160, 161, 162, 162]
 ```
 
-2026-11-26 160 → 2026-12-25 162（+2）
+2026-11-27 160 → 2026-12-26 162（+2）
 
 
 ---

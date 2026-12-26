@@ -1,6 +1,6 @@
 # last9/last9-mcp-server
 
-⭐ 65 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/last9/last9-mcp-server) · [官网](https://last9.io/mcp) · 组织维护
+⭐ 64 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/last9/last9-mcp-server) · [官网](https://last9.io/mcp) · 组织维护
 
 **把 Claude/Cursor 等 AI 助手接入 Last9 可观测性数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@ MCP 服务器，将生产环境的日志、指标、追踪、异常、数据库�
 ```mermaid
 xychart-beta
     title "last9/last9-mcp-server 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 61 --> 66
-    line [62, 63, 64, 65, 65]
+    line [62, 63, 64, 65, 64]
 ```
 
-2026-11-26 62 → 2026-12-25 65（+3）
+2026-11-27 62 → 2026-12-26 64（+2）
 
 
 ---

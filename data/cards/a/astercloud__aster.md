@@ -1,6 +1,6 @@
 # astercloud/aster
 
-⭐ 63 · Go · MIT · 推送 2025-12-29 · [GitHub](https://github.com/astercloud/aster) · [官网](https://astercloud.github.io/aster/) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **Go 构建的生产级 AI Agent 框架，面向企业级应用**
 
@@ -11,7 +11,7 @@ Aster（星尘云枢）是用 Go 语言构建的 AI Agent 框架，面向生产�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

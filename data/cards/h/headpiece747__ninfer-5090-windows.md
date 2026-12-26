@@ -1,6 +1,6 @@
 # headpiece747/ninfer-5090-windows
 
-⭐ 95 · C++ · Apache-2.0 · 推送 2026-12-08 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
+⭐ 95 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/headpiece747/ninfer-5090-windows) · 个人维护
 
 **面向 RTX 5090 的本地 LLM 推理引擎 Windows 原生移植**
 
@@ -45,13 +45,13 @@ NInfer 引擎（C++/CUDA）的 Windows 原生移植版，在 Windows 11 x64 上�
 
 ```mermaid
 xychart-beta
-    title "headpiece747/ninfer-5090-windows 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-25"]
+    title "headpiece747/ninfer-5090-windows 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-18", "2026-12-26"]
     y-axis "stars" 94 --> 97
-    line [95, 96, 95, 96, 95, 95]
+    line [96, 95, 96, 95, 95]
 ```
 
-2026-11-26 95 → 2026-12-25 95（+0）
+2026-11-27 96 → 2026-12-26 95（-1）
 
 
 ---

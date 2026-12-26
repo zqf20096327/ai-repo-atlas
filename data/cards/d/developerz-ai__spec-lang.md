@@ -1,6 +1,6 @@
 # developerz-ai/spec-lang
 
-⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/developerz-ai/spec-lang) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/developerz-ai/spec-lang) · [官网](https://developerz-ai.github.io/spec-lang/) · 个人维护
 
 **面向编程 Agent 的可执行伪代码语言：写逻辑与测试即验证**
 
@@ -46,12 +46,12 @@ spec-lang 是一种设计中的 DSL：AI（或人）只写逻辑、规则与测�
 ```mermaid
 xychart-beta
     title "developerz-ai/spec-lang 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-25 3（+0）
+2026-12-10 3 → 2026-12-26 3（+0）
 
 
 ---

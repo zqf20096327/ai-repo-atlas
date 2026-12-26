@@ -1,6 +1,6 @@
 # coding-by-feng/ai-agent-session-center
 
-⭐ 98 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/coding-by-feng/ai-agent-session-center) · [官网](https://aasc.work) · 个人维护
+⭐ 98 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/coding-by-feng/ai-agent-session-center) · [官网](https://aasc.work) · 个人维护
 
 **为 Claude Code/Codex 用户提供统一监控会话的仪表盘**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "coding-by-feng/ai-agent-session-center 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-09", "2026-12-26"]
     y-axis "stars" 95 --> 99
     line [96, 97, 98, 98]
 ```
 
-2026-11-26 96 → 2026-12-25 98（+2）
+2026-11-27 96 → 2026-12-26 98（+2）
 
 
 ---

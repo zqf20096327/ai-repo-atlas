@@ -1,6 +1,6 @@
 # ShaddockNH3/MediMeowtAgent
 
-⭐ 31 · Python · MIT · 推送 2026-04-20 · [GitHub](https://github.com/ShaddockNH3/MediMeowtAgent) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ShaddockNH3/MediMeowtAgent) · 个人维护 · 中文 README
 
 **面向医院的 LLM 智能体预诊与病历生成系统（课程项目）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ShaddockNH3/MediMeowtAgent 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-26"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-12-17 31 → 2026-12-25 31（+0）
+2026-12-17 31 → 2026-12-26 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Kohulan/DECIMER-Image_Transformer
 
-⭐ 423 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
+⭐ 424 · Python · MIT · 推送 2026-10-25 · [GitHub](https://github.com/Kohulan/DECIMER-Image_Transformer) · 组织维护
 
 **化学结构图像转 SMILES 的深度学习识别工具**
 
@@ -45,12 +45,12 @@ DECIMER 2.2 是面向 OCSR（光学化学结构识别）任务的开源深度学
 ```mermaid
 xychart-beta
     title "Kohulan/DECIMER-Image_Transformer 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-18", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 419 --> 424
-    line [420, 421, 422, 423, 423]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 419 --> 425
+    line [420, 421, 422, 423, 424]
 ```
 
-2026-11-26 420 → 2026-12-25 423（+3）
+2026-11-27 420 → 2026-12-26 424（+4）
 
 
 ---

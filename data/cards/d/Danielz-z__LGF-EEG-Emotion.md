@@ -1,6 +1,6 @@
 # Danielz-z/LGF-EEG-Emotion
 
-⭐ 25 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/Danielz-z/LGF-EEG-Emotion) · 组织维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Danielz-z/LGF-EEG-Emotion) · 组织维护 · 中文 README
 
 **跨被试 EEG 情绪识别的局部-全局特征融合 PyTorch 实现**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Danielz-z/LGF-EEG-Emotion 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 24 --> 28
     line [27, 25, 25]
 ```
 
-2026-11-26 27 → 2026-12-25 25（-2）
+2026-11-27 27 → 2026-12-26 25（-2）
 
 
 ---

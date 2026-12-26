@@ -1,6 +1,6 @@
 # saqrianoo/Pagelore
 
-⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/saqrianoo/Pagelore) · [官网](https://saqrianoo.github.io/Pagelore/) · 个人维护
 
 **给 AI 应用接入文件/网页/S3 检索并返回带引用片段的 RAG 后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saqrianoo/Pagelore 星数(近 6 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-26"]
     y-axis "stars" 4 --> 11
     line [5, 7, 8, 9, 10, 10]
 ```
 
-2026-12-06 5 → 2026-12-25 10（+5）
+2026-12-06 5 → 2026-12-26 10（+5）
 
 
 ---

@@ -46,12 +46,12 @@ Open Autonomy 是用于创建链下自主 AI agent 的框架：agent 以多智�
 ```mermaid
 xychart-beta
     title "valory-xyz/open-autonomy 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 134 --> 136
     line [135, 135]
 ```
 
-2026-11-26 135 → 2026-12-25 135（+0）
+2026-11-27 135 → 2026-12-26 135（+0）
 
 
 ---

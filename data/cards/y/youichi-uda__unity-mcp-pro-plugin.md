@@ -47,12 +47,12 @@ Unity 编辑器插件，通过 WebSocket 将 Claude、Cursor 等 MCP 兼容客�
 ```mermaid
 xychart-beta
     title "youichi-uda/unity-mcp-pro-plugin 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
     y-axis "stars" 80 --> 83
     line [82, 81, 81]
 ```
 
-2026-11-26 82 → 2026-12-25 81（-1）
+2026-11-27 82 → 2026-12-26 81（-1）
 
 
 ---

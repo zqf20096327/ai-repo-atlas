@@ -1,6 +1,6 @@
 # mindsdb/anton
 
-⭐ 755 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
+⭐ 756 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mindsdb/anton) · [官网](https://mindsdb.github.io/anton/) · 组织维护
 
 **开源自改进 agent，终端独立运行或作为 Cowork 默认 agent**
 
@@ -45,13 +45,13 @@ Anton 是驱动 MindsHub Cowork 的开源 agentic harness，也可在终端独�
 
 ```mermaid
 xychart-beta
-    title "mindsdb/anton 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-18", "2026-12-23", "2026-12-25"]
+    title "mindsdb/anton 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-07", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 752 --> 757
-    line [756, 755, 753, 754, 755, 754, 755]
+    line [756, 755, 753, 754, 755, 754, 755, 756]
 ```
 
-2026-11-26 756 → 2026-12-25 755（-1）
+2026-11-27 756 → 2026-12-26 756（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Hazrat-Ali9/AI-Coding-Agent-Fundamentals
 
-⭐ 59 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals) · [官网](https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals) · 个人维护
+⭐ 64 · 推送 2026-12-11 · [GitHub](https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals) · [官网](https://github.com/Hazrat-Ali9/AI-Coding-Agent-Fundamentals) · 个人维护
 
 **面向开发者的 AI 编码 Agent 基础原理教学仓库**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Hazrat-Ali9/AI-Coding-Agent-Fundamentals 星数(近 5 点)"
-    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59, 59]
+    x-axis ["2026-12-14", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 55 --> 65
+    line [56, 57, 58, 59, 64]
 ```
 
-2026-12-14 56 → 2026-12-25 59（+3）
+2026-12-14 56 → 2026-12-26 64（+8）
 
 
 ---

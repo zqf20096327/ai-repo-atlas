@@ -1,6 +1,6 @@
 # Geramy/LemonSeed-Studio
 
-⭐ 61 · C · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Geramy/LemonSeed-Studio) · 个人维护
+⭐ 60 · C · NOASSERTION · 推送 2026-10-09 · [GitHub](https://github.com/Geramy/LemonSeed-Studio) · 个人维护
 
 **在 iPad 上通过雷雷电外接 AMD GPU 运行本地 LLM 推理的 IDE**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Geramy/LemonSeed-Studio 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 60 --> 62
-    line [61, 61]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 59 --> 62
+    line [61, 60]
 ```
 
-2026-11-26 61 → 2026-12-25 61（+0）
+2026-11-27 61 → 2026-12-26 60（-1）
 
 
 ---

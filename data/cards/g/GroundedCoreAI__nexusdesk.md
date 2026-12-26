@@ -1,6 +1,6 @@
 # GroundedCoreAI/nexusdesk
 
-⭐ 180 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
+⭐ 180 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/GroundedCoreAI/nexusdesk) · [官网](https://groundedcoreai.github.io/nexusdesk/) · 组织维护 · 中文 README
 
 **自托管企业 AI 员工运行平台，首个应用为 AI 客服**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GroundedCoreAI/nexusdesk 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 177 --> 202
-    line [200, 199, 200, 186, 179, 180]
+    line [199, 200, 186, 179, 180, 180]
 ```
 
-2026-11-26 200 → 2026-12-25 180（-20）
+2026-11-27 199 → 2026-12-26 180（-19）
 
 
 ---

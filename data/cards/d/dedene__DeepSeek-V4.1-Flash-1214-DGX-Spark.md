@@ -41,6 +41,18 @@
 > L3: Serve DeepSeek-V4.1-Flash-1214-VQ-GGUF on one NVIDIA DGX Spark with ds4-dfm-rs, the engine it was built for. One com
 > L9: **Hardware:** DGX Spark (GB10, sm_121, aarch64), driver 580, CUDA 13, Docker with the NVIDIA Container Toolkit and C
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "dedene/DeepSeek-V4.1-Flash-1214-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b3946da49ca3` · [字段定义](../../DATASET.md)*

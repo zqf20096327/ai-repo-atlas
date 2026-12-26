@@ -1,6 +1,6 @@
 # ShunL12324/comfy-portal
 
-⭐ 95 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ShunL12324/comfy-portal) · [官网](https://shunl12324.github.io/comfy-portal) · 个人维护
+⭐ 95 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ShunL12324/comfy-portal) · [官网](https://comfyportal.com) · 个人维护
 
 **ComfyUI 的 iOS/Android 原生客户端，手机上运行 AI 图像生成工作流**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ShunL12324/comfy-portal 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 89 --> 96
     line [90, 91, 92, 93, 94, 95, 95]
 ```
 
-2026-11-26 90 → 2026-12-25 95（+5）
+2026-11-27 90 → 2026-12-26 95（+5）
 
 
 ---

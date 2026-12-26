@@ -1,6 +1,6 @@
 # xialing114514/mioha-prompt-station
 
-⭐ 37 · 推送 2026-12-12 · [GitHub](https://github.com/xialing114514/mioha-prompt-station) · [官网](https://github.com/xialing114514/mioha-prompt-station/releases/latest) · 个人维护 · 中文 README
+⭐ 37 · 推送 2026-12-25 · [GitHub](https://github.com/xialing114514/mioha-prompt-station) · [官网](https://github.com/xialing114514/mioha-prompt-station/releases/latest) · 个人维护 · 中文 README
 
 **Windows 本地绘图提示词工作台：AI 选词、模型与 LoRA 管理、多引擎生图**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xialing114514/mioha-prompt-station 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-26"]
     y-axis "stars" 18 --> 38
     line [19, 22, 23, 24, 26, 27, 28, 29, 31, 34, 35, 37, 37]
 ```
 
-2026-11-26 19 → 2026-12-25 37（+18）
+2026-11-27 19 → 2026-12-26 37（+18）
 
 
 ---

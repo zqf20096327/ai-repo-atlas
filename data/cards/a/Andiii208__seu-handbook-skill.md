@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andiii208/seu-handbook-skill 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 53 --> 56
-    line [55, 54, 54]
+    title "Andiii208/seu-handbook-skill 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 53 --> 55
+    line [54, 54]
 ```
 
-2026-11-26 55 → 2026-12-25 54（-1）
+2026-11-27 54 → 2026-12-26 54（+0）
 
 
 ---

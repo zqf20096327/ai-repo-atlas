@@ -1,6 +1,6 @@
 # adrienm7/ergopti
 
-⭐ 14 · Lua · MIT · 推送 2026-12-24 · [GitHub](https://github.com/adrienm7/ergopti) · [官网](https://ergopti.fr/) · 个人维护
+⭐ 14 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/adrienm7/ergopti) · [官网](https://ergopti.fr/) · 个人维护
 
 **面向法语/英语/代码的人体工学键盘布局及配套本地打字自动化套件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "adrienm7/ergopti 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-12-24 14 → 2026-12-25 14（+0）
+2026-12-24 14 → 2026-12-26 14（+0）
 
 
 ---

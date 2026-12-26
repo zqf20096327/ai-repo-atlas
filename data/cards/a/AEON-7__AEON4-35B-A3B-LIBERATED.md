@@ -1,6 +1,6 @@
 # AEON-7/AEON4-35B-A3B-LIBERATED
 
-⭐ 3 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AEON-7/AEON4-35B-A3B-LIBERATED) · [官网](https://huggingface.co/collections/AEON-7/qwen4) · 个人维护
+⭐ 4 · Shell · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AEON-7/AEON4-35B-A3B-LIBERATED) · [官网](https://huggingface.co/collections/AEON-7/qwen4) · 个人维护
 
 **去除拒答的 Qwen4-35B-A3B 微调模型权重及 DGX Spark 部署配方**
 
@@ -40,6 +40,18 @@
 > L9: **AEON4 is Qwen4-35B-A3B with its refusals removed.** Qwen4-35B-A3B is the Qwen team's (Alibaba) open-weight mixture
 > L22: Three builds: **BF16** (full precision, the reference), **FP8** (near-lossless, 70% of the size) and **NVFP4** (4-b
 > L108:  Expect: GPU line contains `NVIDIA GB10`; next line `aarch64`; `mem_total_gib` about 119 and `mem_avail_gib` at le
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AEON-7/AEON4-35B-A3B-LIBERATED 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

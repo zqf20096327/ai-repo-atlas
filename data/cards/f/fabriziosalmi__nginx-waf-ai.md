@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fabriziosalmi/nginx-waf-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "fabriziosalmi/nginx-waf-ai 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 11 --> 14
-    line [12, 13]
+    line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

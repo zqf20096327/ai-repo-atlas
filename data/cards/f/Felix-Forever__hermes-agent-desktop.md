@@ -1,6 +1,6 @@
 # Felix-Forever/hermes-agent-desktop
 
-⭐ 68 · HTML · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Felix-Forever/hermes-agent-desktop) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护 · 中文 README
+⭐ 69 · HTML · MIT · 推送 2026-04-12 · [GitHub](https://github.com/Felix-Forever/hermes-agent-desktop) · [官网](https://github.com/NousResearch/hermes-agent) · 个人维护 · 中文 README
 
 **多智能体桌面客户端：20 个 AI 专家自动协作完成任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Felix-Forever/hermes-agent-desktop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 67 --> 69
-    line [68, 68]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 67 --> 70
+    line [68, 69]
 ```
 
-2026-11-26 68 → 2026-12-25 68（+0）
+2026-11-27 68 → 2026-12-26 69（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # UNLINEARITY/dsh-code
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/UNLINEARITY/dsh-code) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/UNLINEARITY/dsh-code) · 个人维护 · 中文 README
 
 **为开发者提供 DeepSeek Harness 的终端编码交互界面**
 
@@ -45,12 +45,12 @@ DSH-Code 是构建在官方 @deepseek-ai/dsh-base 之上的 out-of-tree 终端�
 ```mermaid
 xychart-beta
     title "UNLINEARITY/dsh-code 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 48 --> 52
-    line [50, 51, 50, 49, 49]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 47 --> 52
+    line [50, 51, 50, 49, 48]
 ```
 
-2026-11-26 50 → 2026-12-25 49（-1）
+2026-11-27 50 → 2026-12-26 48（-2）
 
 
 ---

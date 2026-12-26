@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LiteObject/Local-AI 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 67 --> 70
-    line [68, 69, 69]
+    title "LiteObject/Local-AI 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 68 --> 70
+    line [69, 69]
 ```
 
-2026-11-26 68 → 2026-12-25 69（+1）
+2026-11-27 69 → 2026-12-26 69（+0）
 
 
 ---

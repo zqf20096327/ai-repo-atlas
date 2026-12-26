@@ -1,6 +1,6 @@
 # GML-MMGroup/Everything-Agent
 
-⭐ 12 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GML-MMGroup/Everything-Agent) · [官网](https://gml-mmgroup.github.io/Everything-Agent/) · 组织维护 · 中文 README
+⭐ 12 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/GML-MMGroup/Everything-Agent) · [官网](https://gml-mmgroup.github.io/Everything-Agent/) · 组织维护 · 中文 README
 
 **AI 驱动的本地素材管理平台：检索、整理并生成内容**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GML-MMGroup/Everything-Agent 星数(近 4 点)"
-    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-25"]
+    title "GML-MMGroup/Everything-Agent 星数(近 5 点)"
+    x-axis ["2026-12-02", "2026-12-10", "2026-12-12", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 13
-    line [4, 10, 11, 12]
+    line [4, 10, 11, 12, 12]
 ```
 
-2026-12-02 4 → 2026-12-25 12（+8）
+2026-12-02 4 → 2026-12-26 12（+8）
 
 
 ---

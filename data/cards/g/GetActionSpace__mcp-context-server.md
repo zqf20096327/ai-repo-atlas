@@ -1,6 +1,6 @@
 # GetActionSpace/mcp-context-server
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/GetActionSpace/mcp-context-server) · [官网](https://www.alexfeel.info/promo/mcp-context-server/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **为 LLM agent 提供持久化多模态上下文存储的 MCP 服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # raulgomis/semversioner
 
-⭐ 49 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/raulgomis/semversioner) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/raulgomis/semversioner) · 个人维护
 
 **面向 AI 原生项目的语义化版本与 CHANGELOG 自动化 CLI**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raulgomis/semversioner 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 47 --> 50
     line [48, 49, 49]
 ```
 
-2026-11-26 48 → 2026-12-25 49（+1）
+2026-11-27 48 → 2026-12-26 49（+1）
 
 
 ---

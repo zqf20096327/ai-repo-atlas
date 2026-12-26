@@ -1,6 +1,6 @@
 # Keksuccino/Claude-Prompt-Tweaker
 
-⭐ 3 · TypeScript · Unlicense · 推送 2026-12-06 · [GitHub](https://github.com/Keksuccino/Claude-Prompt-Tweaker) · 个人维护
+⭐ 4 · TypeScript · Unlicense · 推送 2026-12-06 · [GitHub](https://github.com/Keksuccino/Claude-Prompt-Tweaker) · 个人维护
 
 **查看并编辑 Claude Code 注入的系统指令与上下文的 mod**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Keksuccino/Claude-Prompt-Tweaker 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-16", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-16 3 → 2026-12-25 3（+0）
+2026-12-16 3 → 2026-12-26 4（+1）
 
 
 ---

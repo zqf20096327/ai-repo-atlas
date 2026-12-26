@@ -1,6 +1,6 @@
 # mfwarren/entrepreneur-claude-skills
 
-⭐ 102 · HTML · MIT · 推送 2026-02-08 · [GitHub](https://github.com/mfwarren/entrepreneur-claude-skills) · [官网](https://mattwarren.co) · 个人维护
+⭐ 103 · HTML · MIT · 推送 2026-02-08 · [GitHub](https://github.com/mfwarren/entrepreneur-claude-skills) · [官网](https://mattwarren.co) · 个人维护
 
 **面向创始人的 Claude Code 创业技能包（24 个技能，6 类）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "mfwarren/entrepreneur-claude-skills 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 93 --> 103
-    line [94, 95, 96, 98, 99, 100, 101, 102, 102]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 93 --> 104
+    line [94, 95, 96, 98, 99, 100, 101, 102, 103]
 ```
 
-2026-11-26 94 → 2026-12-25 102（+8）
+2026-11-27 94 → 2026-12-26 103（+9）
 
 
 ---

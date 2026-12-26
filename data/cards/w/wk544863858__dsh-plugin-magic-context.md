@@ -1,6 +1,6 @@
 # wk544863858/dsh-plugin-magic-context
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/wk544863858/dsh-plugin-magic-context) · 个人维护 · 中文 README
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wk544863858/dsh-plugin-magic-context) · 个人维护 · 中文 README
 
 **为 DSH 会话提供持久记忆与上下文回收的插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）桌面端的插件：将项目知识沉淀到插件自�
 ```mermaid
 xychart-beta
     title "wk544863858/dsh-plugin-magic-context 星数(近 3 点)"
-    x-axis ["2026-11-23", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-24", "2026-12-09", "2026-12-26"]
     y-axis "stars" 8 --> 11
     line [9, 10, 10]
 ```
 
-2026-11-23 9 → 2026-12-25 10（+1）
+2026-11-24 9 → 2026-12-26 10（+1）
 
 
 ---

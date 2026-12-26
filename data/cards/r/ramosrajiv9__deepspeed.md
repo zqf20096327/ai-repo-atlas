@@ -1,6 +1,6 @@
 # ramosrajiv9/deepspeed
 
-⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ramosrajiv9/deepspeed) · [官网](https://ramosrajiv9.github.io/deepspeed/) · 个人维护
+⭐ 266 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ramosrajiv9/deepspeed) · [官网](https://ramosrajiv9.github.io/deepspeed/) · 个人维护
 
 **DeepSpeed 在 Windows 10/11 上分布式训练的独立参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ramosrajiv9/deepspeed 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 24 --> 192
-    line [38, 178]
+    title "ramosrajiv9/deepspeed 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 288
+    line [38, 178, 266]
 ```
 
-2026-12-24 38 → 2026-12-25 178（+140）
+2026-12-24 38 → 2026-12-26 266（+228）
 
 
 ---

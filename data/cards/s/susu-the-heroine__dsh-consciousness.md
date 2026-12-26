@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "susu-the-heroine/dsh-consciousness 星数(近 4 点)"
-    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-25"]
+    title "susu-the-heroine/dsh-consciousness 星数(近 5 点)"
+    x-axis ["2026-11-30", "2026-12-06", "2026-12-12", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8]
+    line [5, 6, 7, 8, 8]
 ```
 
-2026-11-30 5 → 2026-12-25 8（+3）
+2026-11-30 5 → 2026-12-26 8（+3）
 
 
 ---

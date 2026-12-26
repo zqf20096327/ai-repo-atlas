@@ -1,6 +1,6 @@
 # hyeonsangjeon/gdpval-realworks
 
-⭐ 30 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hyeonsangjeon/gdpval-realworks) · [官网](https://hyeonsangjeon.github.io/gdpval-realworks/) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hyeonsangjeon/gdpval-realworks) · [官网](https://hyeonsangjeon.github.io/gdpval-realworks/) · 个人维护
 
 **在220个真实职业任务上评测LLM的可复现基准流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hyeonsangjeon/gdpval-realworks 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 28 --> 31
     line [29, 30, 30]
 ```
 
-2026-11-26 29 → 2026-12-25 30（+1）
+2026-11-27 29 → 2026-12-26 30（+1）
 
 
 ---

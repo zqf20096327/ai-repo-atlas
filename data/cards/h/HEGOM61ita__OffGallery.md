@@ -1,6 +1,6 @@
 # HEGOM61ita/OffGallery
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-11-13 · [GitHub](https://github.com/HEGOM61ita/OffGallery) · [官网](https://offgallery.app) · 个人维护 · 中文 README
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/HEGOM61ita/OffGallery) · [官网](https://offgallery.app) · 个人维护 · 中文 README
 
 **摄影师的本地 AI 照片编目工具：离线打标、元数据与语义检索**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "HEGOM61ita/OffGallery 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # leaveWhite9088/xiaonuo-notes
 
-⭐ 19 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/leaveWhite9088/xiaonuo-notes) · [官网](https://space.bilibili.com/150452545) · 个人维护 · 中文 README
+⭐ 20 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/leaveWhite9088/xiaonuo-notes) · [官网](https://space.bilibili.com/150452545) · 个人维护 · 中文 README
 
 **面向 AI 学习者的视频测评与工程教程开源归档库**
 
@@ -44,13 +44,13 @@ B 站「圣徒城的小诺」29 期技术视频的资料归档仓库，按「多
 
 ```mermaid
 xychart-beta
-    title "leaveWhite9088/xiaonuo-notes 星数(近 6 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 10 --> 20
-    line [11, 12, 14, 16, 17, 19]
+    title "leaveWhite9088/xiaonuo-notes 星数(近 7 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 21
+    line [11, 12, 14, 16, 17, 19, 20]
 ```
 
-2026-12-16 11 → 2026-12-25 19（+8）
+2026-12-16 11 → 2026-12-26 20（+9）
 
 
 ---

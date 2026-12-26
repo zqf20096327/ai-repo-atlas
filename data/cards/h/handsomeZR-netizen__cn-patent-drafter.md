@@ -1,6 +1,6 @@
 # handsomeZR-netizen/cn-patent-drafter
 
-⭐ 65 · TeX · MIT · 推送 2026-05-06 · [GitHub](https://github.com/handsomeZR-netizen/cn-patent-drafter) · 个人维护 · 中文 README
+⭐ 66 · TeX · MIT · 推送 2026-05-06 · [GitHub](https://github.com/handsomeZR-netizen/cn-patent-drafter) · 个人维护 · 中文 README
 
 **面向 Claude Code 的中国发明专利起草 Skill：按 CNIPA 规范出 PDF**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "handsomeZR-netizen/cn-patent-drafter 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 63 --> 66
-    line [65, 64, 65, 65]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 63 --> 67
+    line [65, 64, 65, 66]
 ```
 
-2026-11-26 65 → 2026-12-25 65（+0）
+2026-11-27 65 → 2026-12-26 66（+1）
 
 
 ---

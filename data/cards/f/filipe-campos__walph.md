@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "filipe-campos/walph 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "filipe-campos/walph 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 8 --> 11
-    line [9, 10]
+    line [9, 10, 10]
 ```
 
-2026-11-26 9 → 2026-12-25 10（+1）
+2026-11-27 9 → 2026-12-26 10（+1）
 
 
 ---

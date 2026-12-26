@@ -1,6 +1,6 @@
 # Orenda-Project/rumi-platform
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
+⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Orenda-Project/rumi-platform) · [官网](https://hellorumi.ai) · 组织维护
 
 **基于 WhatsApp 的开源 AI 教学助手：面向教师提供课程教练与阅读测评**
 
@@ -47,12 +47,12 @@ Rumi 运行在 WhatsApp 上，为缺乏培训资源的教师提供课堂教练�
 ```mermaid
 xychart-beta
     title "Orenda-Project/rumi-platform 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

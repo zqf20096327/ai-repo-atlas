@@ -45,13 +45,13 @@ Windows 桌面应用：通过 WASAPI 捕获系统输出、指定进程或麦克�
 
 ```mermaid
 xychart-beta
-    title "MuzeAnisichael/LinguaRelay 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    title "MuzeAnisichael/LinguaRelay 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
+    y-axis "stars" 28 --> 31
+    line [29, 30, 30]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 29 → 2026-12-26 30（+1）
 
 
 ---

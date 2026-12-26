@@ -1,6 +1,6 @@
 # happyyboxx/free-llm-atlas
 
-⭐ 10 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/happyyboxx/free-llm-atlas) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/happyyboxx/free-llm-atlas) · 个人维护
 
 **免费 LLM API 平台的策展清单：每日自动探测额度与可用性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "happyyboxx/free-llm-atlas 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-25 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

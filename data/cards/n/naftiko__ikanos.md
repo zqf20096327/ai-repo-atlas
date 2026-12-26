@@ -1,6 +1,6 @@
 # naftiko/ikanos
 
-⭐ 38 · Java · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
+⭐ 38 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/naftiko/ikanos) · [官网](https://ikanos.io) · 组织维护
 
 **给 AI Agent 提供治理化能力引擎：用 YAML 声明并运行集成**
 
@@ -46,12 +46,12 @@ Ikanos 是一个面向 AI Agent 的集成引擎：用户以 YAML 声明"能力"�
 ```mermaid
 xychart-beta
     title "naftiko/ikanos 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 37 --> 39
     line [38, 38]
 ```
 
-2026-11-26 38 → 2026-12-25 38（+0）
+2026-11-27 38 → 2026-12-26 38（+0）
 
 
 ---

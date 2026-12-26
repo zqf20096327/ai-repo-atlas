@@ -1,6 +1,6 @@
 # GrahamPrecious2002/openai-evals
 
-⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GrahamPrecious2002/openai-evals) · [官网](https://grahamprecious2002.github.io/openai-evals/) · 个人维护
+⭐ 256 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GrahamPrecious2002/openai-evals) · [官网](https://grahamprecious2002.github.io/openai-evals/) · 个人维护
 
 **Windows 10/11 上的 LLM 评测框架 OpenAI Evals 参考页面**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GrahamPrecious2002/openai-evals 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 197
-    line [51, 184]
+    title "GrahamPrecious2002/openai-evals 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 276
+    line [51, 184, 256]
 ```
 
-2026-12-24 51 → 2026-12-25 184（+133）
+2026-12-24 51 → 2026-12-26 256（+205）
 
 
 ---

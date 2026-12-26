@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/AutoCodeBenchmark
 
-⭐ 438 · Python · NOASSERTION · 推送 2026-02-17 · [GitHub](https://github.com/Tencent-Hunyuan/AutoCodeBenchmark) · 组织维护 · 中文 README
+⭐ 439 · Python · NOASSERTION · 推送 2026-02-17 · [GitHub](https://github.com/Tencent-Hunyuan/AutoCodeBenchmark) · 组织维护 · 中文 README
 
 **多语言代码生成基准与评测数据集生成管线，含代码沙箱服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/AutoCodeBenchmark 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-17", "2026-12-26"]
     y-axis "stars" 436 --> 440
-    line [439, 437, 438, 438]
+    line [439, 437, 438, 439]
 ```
 
-2026-11-26 439 → 2026-12-25 438（-1）
+2026-11-27 439 → 2026-12-26 439（+0）
 
 
 ---

@@ -46,12 +46,12 @@ OpenClaw 的飞书多 Bot 协作插件，解决飞书机器人彼此看不到对
 ```mermaid
 xychart-beta
     title "xiaomochn/openclaw-feishu-swarm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 35 --> 37
     line [36, 36]
 ```
 
-2026-11-26 36 → 2026-12-25 36（+0）
+2026-11-27 36 → 2026-12-26 36（+0）
 
 
 ---

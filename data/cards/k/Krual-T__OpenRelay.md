@@ -1,6 +1,6 @@
 # Krual-T/OpenRelay
 
-⭐ 20 · Python · 推送 2026-05-08 · [GitHub](https://github.com/Krual-T/OpenRelay) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把本地 Codex coding agent 接进飞书远程操控的工具**
 

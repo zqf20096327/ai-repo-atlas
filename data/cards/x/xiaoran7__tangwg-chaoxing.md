@@ -1,6 +1,6 @@
 # xiaoran7/tangwg-chaoxing
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-26 · [GitHub](https://github.com/xiaoran7/tangwg-chaoxing) · [官网](https://github.com/xiaoran7/tangwg-chaoxing#readme) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xiaoran7/tangwg-chaoxing) · [官网](https://github.com/xiaoran7/tangwg-chaoxing#readme) · 个人维护 · 中文 README
 
 **给超星/智慧树网课用户的 AI 答题与听力转写油猴脚本**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoran7/tangwg-chaoxing 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-25"]
+    x-axis ["2026-12-12", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-12 3 → 2026-12-25 3（+0）
+2026-12-12 3 → 2026-12-26 3（+0）
 
 
 ---

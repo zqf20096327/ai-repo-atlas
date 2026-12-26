@@ -1,6 +1,6 @@
 # lufox-digital/agent-harness-skill
 
-⭐ 10 · Shell · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lufox-digital/agent-harness-skill) · [官网](https://github.com/netresearch/claude-code-marketplace) · 组织维护
+⭐ 10 · Shell · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/lufox-digital/agent-harness-skill) · [官网](https://github.com/netresearch/claude-code-marketplace) · 组织维护
 
 **给仓库搭建并验证 agent 就绪基础设施的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/agent-harness-skill 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-14 10 → 2026-12-25 10（+0）
+2026-12-14 10 → 2026-12-26 10（+0）
 
 
 ---

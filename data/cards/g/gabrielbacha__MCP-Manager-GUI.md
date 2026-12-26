@@ -45,12 +45,12 @@ MCP Toggle 是一款桌面应用，用于管理 MCP server 定义及受支持的
 ```mermaid
 xychart-beta
     title "gabrielbacha/MCP-Manager-GUI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

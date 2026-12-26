@@ -46,12 +46,12 @@ Windows 桌面工具：通过 DXcam 捕获屏幕区域，用 GPU OCR（PaddleOCR
 ```mermaid
 xychart-beta
     title "hasyur/RefraTranslator 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-18 18 → 2026-12-25 18（+0）
+2026-12-18 18 → 2026-12-26 18（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mcourtyard/m-courtyard
 
-⭐ 186 · TypeScript · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/Mcourtyard/m-courtyard) · 个人维护 · 中文 README
+⭐ 185 · TypeScript · NOASSERTION · 推送 2026-07-11 · [GitHub](https://github.com/Mcourtyard/m-courtyard) · 个人维护 · 中文 README
 
 **Apple Silicon 零代码本地 LLM 微调桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mcourtyard/m-courtyard 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-21", "2026-12-26"]
     y-axis "stars" 182 --> 187
-    line [183, 185, 186, 186]
+    line [183, 185, 186, 185]
 ```
 
-2026-11-26 183 → 2026-12-25 186（+3）
+2026-11-27 183 → 2026-12-26 185（+2）
 
 
 ---

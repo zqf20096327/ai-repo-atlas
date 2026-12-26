@@ -1,6 +1,6 @@
 # moeru-ai/velin
 
-⭐ 78 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/moeru-ai/velin) · [官网](https://velin.dev) · 组织维护
+⭐ 78 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/moeru-ai/velin) · [官网](https://velin.dev) · 组织维护
 
 **用 Vue/React 组件开发与编排 LLM 提示词的库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "moeru-ai/velin 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 77 --> 80
     line [79, 78, 78]
 ```
 
-2026-11-26 79 → 2026-12-25 78（-1）
+2026-11-27 79 → 2026-12-26 78（-1）
 
 
 ---

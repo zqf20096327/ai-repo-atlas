@@ -1,6 +1,6 @@
 # JuliaAI/DearDiary.jl
 
-⭐ 26 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JuliaAI/DearDiary.jl) · [官网](https://juliaai.github.io/DearDiary.jl/) · 组织维护
+⭐ 26 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaAI/DearDiary.jl) · [官网](https://juliaai.github.io/DearDiary.jl/) · 组织维护
 
 **Julia 的机器学习实验追踪库，记录训练参数、指标与环境**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "JuliaAI/DearDiary.jl 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # OksanaSolutions35/xinference
 
-⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OksanaSolutions35/xinference) · [官网](https://oksanasolutions35.github.io/xinference/) · 组织维护
+⭐ 265 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OksanaSolutions35/xinference) · [官网](https://oksanasolutions35.github.io/xinference/) · 组织维护
 
 **为工程师提供语言/图像/语音模型的统一推理服务平台**
 
@@ -44,13 +44,13 @@ Xinference 是一个模型推理平台，通过统一 API 提供开源的语言�
 
 ```mermaid
 xychart-beta
-    title "OksanaSolutions35/xinference 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 197
-    line [48, 184]
+    title "OksanaSolutions35/xinference 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 286
+    line [48, 184, 265]
 ```
 
-2026-12-24 48 → 2026-12-25 184（+136）
+2026-12-24 48 → 2026-12-26 265（+217）
 
 
 ---

@@ -41,6 +41,18 @@
 > L104: `Profile` 定义基线、耦合、半衰期、习惯和动作。`roles` 把内置语义映射到你自己的维度名，未映射且不存在的角色跳过。`Action` 按顺序给出动机来源、成功后保留比例、冷却拍数和动作类型。全换算法时，给 `Com
 > L124: See the five contracts. Each example runs independently. Use one writer and one persistent directory per profile. 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "chaodeng060-source/Desire-System-2.0 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 17
+    line [16, 16]
+```
+
+2026-12-25 16 → 2026-12-26 16（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `35a2e01599b5` · [字段定义](../../DATASET.md)*

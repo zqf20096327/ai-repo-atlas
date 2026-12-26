@@ -1,6 +1,6 @@
 # sweetheart-dev/secondphone
 
-⭐ 20 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 个人维护
+⭐ 22 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 个人维护
 
 **让 AI agent 通过 MCP 查看并控制真实 Android 手机**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sweetheart-dev/secondphone 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 14 --> 21
-    line [15, 20, 20]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 14 --> 23
+    line [15, 20, 22]
 ```
 
-2026-12-23 15 → 2026-12-25 20（+5）
+2026-12-23 15 → 2026-12-26 22（+7）
 
 
 ---

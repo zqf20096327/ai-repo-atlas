@@ -1,6 +1,6 @@
 # megamen32/bezhands
 
-⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
+⭐ 15 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/megamen32/bezhands) · [官网](https://became.bezrabotnyi.com) · 个人维护
 
 **自托管 MCP 枢纽：让 AI 客户端控制已授权机器**
 
@@ -39,6 +39,18 @@ BezHands 提供 Server、Client 和 Full 三种组件：AI 客户端经 Server �
 
 > L5: Run a command on an approved machine from your AI client. BezHands Server checks access and routes the request to Be
 > L7: AI client connects through BezHands Server to a Client on an approved machine
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "megamen32/bezhands 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 16
+    line [15, 15]
+```
+
+2026-12-25 15 → 2026-12-26 15（+0）
 
 
 ---

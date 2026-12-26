@@ -1,6 +1,6 @@
 # SciML/ComponentArrays.jl
 
-⭐ 379 · Julia · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
+⭐ 379 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SciML/ComponentArrays.jl) · [官网](https://docs.sciml.ai/ComponentArrays/stable/) · 组织维护
 
 **给科学与动力学建模者的嵌套命名分量数组 Julia 库**
 
@@ -46,12 +46,12 @@ Julia 包，核心导出 ComponentArray 类型：以命名索引访问数组分�
 ```mermaid
 xychart-beta
     title "SciML/ComponentArrays.jl 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
     y-axis "stars" 377 --> 380
     line [378, 379, 379]
 ```
 
-2026-11-26 378 → 2026-12-25 379（+1）
+2026-11-27 378 → 2026-12-26 379（+1）
 
 
 ---

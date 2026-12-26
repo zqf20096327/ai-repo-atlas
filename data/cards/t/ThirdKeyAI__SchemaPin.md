@@ -44,13 +44,13 @@ SchemaPin 是一套防止 MCP/AI agent 工具供应链攻击（如 MCP Rug Pull�
 
 ```mermaid
 xychart-beta
-    title "ThirdKeyAI/SchemaPin 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 15 --> 19
-    line [16, 17, 18, 17, 17]
+    title "ThirdKeyAI/SchemaPin 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 16 --> 19
+    line [17, 18, 17, 17]
 ```
 
-2026-11-26 16 → 2026-12-25 17（+1）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

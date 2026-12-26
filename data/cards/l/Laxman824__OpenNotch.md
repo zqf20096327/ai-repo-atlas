@@ -1,6 +1,6 @@
 # Laxman824/OpenNotch
 
-⭐ 14 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Laxman824/OpenNotch) · [官网](https://laxman824.github.io/opennotch/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-11-22 · [GitHub](https://github.com/Laxman824/OpenNotch) · [官网](https://laxman824.github.io/opennotch/) · 个人维护
 
 **驻留 MacBook 刘海的本地优先 AI 助手，附桌面伴侣**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Laxman824/OpenNotch 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 10 --> 15
-    line [11, 12, 13, 14, 14]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 10 --> 16
+    line [11, 12, 13, 14, 15]
 ```
 
-2026-11-26 11 → 2026-12-25 14（+3）
+2026-11-27 11 → 2026-12-26 15（+4）
 
 
 ---

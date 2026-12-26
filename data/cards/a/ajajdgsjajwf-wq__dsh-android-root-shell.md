@@ -1,6 +1,6 @@
 # ajajdgsjajwf-wq/dsh-android-root-shell
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/ajajdgsjajwf-wq/dsh-android-root-shell) · 个人维护 · 中文 README
 
 **给 AI 提供经审查的 Android root 命令通道的 Cordis 插件**
 
@@ -39,6 +39,18 @@ DSH（Cordis）插件，为 AI 提供_uid 0_的 Android 命令通道，由 Cordi
 
 > L7: 给模型一个 UID 0 的 Android 命令通道：Cordis 插件 + root 守护进程 + 本地审查服务。**守护进程在执行任何命令前都会向插件审查服务请求审查**——`android_root` 工具、token 直连、
 > L13: - 需要 **DSH 0.3.0-rc.1 及以上**（`engines.dsh: ^0.3.0-rc.1`），对应 **DSH Go 1.9 及以上 / 2.0**。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ajajdgsjajwf-wq/dsh-android-root-shell 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

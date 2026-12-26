@@ -1,6 +1,6 @@
 # hungga1711/workaio
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hungga1711/workaio) · [官网](https://workaio.hungga1711.dev/live-demo) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hungga1711/workaio) · [官网](https://workaio.hungga1711.dev/live-demo) · 个人维护 · 中文 README
 
 **自托管的一体化任务/聊天/文档/项目管理应用，AI 功能可选**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hungga1711/workaio 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-18 7 → 2026-12-25 7（+0）
+2026-12-18 7 → 2026-12-26 7（+0）
 
 
 ---

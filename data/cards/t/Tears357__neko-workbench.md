@@ -1,6 +1,6 @@
 # Tears357/neko-workbench
 
-⭐ 133 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
+⭐ 135 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tears357/neko-workbench) · 个人维护 · 中文 README
 
 **给 ComfyUI 创作者的零显存 Windows 桌面工作台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tears357/neko-workbench 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 114 --> 134
-    line [115, 118, 121, 126, 131, 133]
+    title "Tears357/neko-workbench 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 113 --> 137
+    line [115, 118, 121, 126, 131, 133, 135]
 ```
 
-2026-12-20 115 → 2026-12-25 133（+18）
+2026-12-20 115 → 2026-12-26 135（+20）
 
 
 ---

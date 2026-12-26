@@ -1,6 +1,6 @@
 # venkatasaichadalavada/asku-pilot
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
 
 **macOS/Windows 桌面电脑使用助手：说话或打字，AI 代你操作电脑**
 
@@ -41,6 +41,18 @@
 > L2:  Say it or type it, and Asku does it on your computer. A free, open source assistant that uses your computer for you
 > L24: * **Your model.** Use your own API key, or a model that runs on your computer and needs no internet.
 > L99: **On your computer.** Open Settings, Model and press Download. Asku Pilot runs open source models by itself: nothin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "venkatasaichadalavada/asku-pilot 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 24
+    line [16, 23]
+```
+
+2026-12-25 16 → 2026-12-26 23（+7）
 
 
 ---

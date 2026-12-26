@@ -1,6 +1,6 @@
 # abra5umente/youtube-transcript-api
 
-⭐ 21 · Python · MIT · 推送 2025-12-29 · [GitHub](https://github.com/abra5umente/youtube-transcript-api) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **家庭宽带 IP 代理的 YouTube 字幕获取 API，供 Claude 调用**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

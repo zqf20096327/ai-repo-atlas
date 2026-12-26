@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AgriciDaniel/reinforcement-learning-second-brain 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 12 --> 17
-    line [13, 14, 16, 16]
+    title "AgriciDaniel/reinforcement-learning-second-brain 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 13 --> 17
+    line [14, 16, 16]
 ```
 
-2026-11-26 13 → 2026-12-25 16（+3）
+2026-11-27 14 → 2026-12-26 16（+2）
 
 
 ---

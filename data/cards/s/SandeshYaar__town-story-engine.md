@@ -1,6 +1,6 @@
 # SandeshYaar/town-story-engine
 
-⭐ 7 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/town-story-engine) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/town-story-engine) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
 
 **给无编码用户生成 Roblox 风格故事短视频的自动化引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SandeshYaar/town-story-engine 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-23", "2026-12-26"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-23 7 → 2026-12-25 7（+0）
+2026-12-23 7 → 2026-12-26 8（+1）
 
 
 ---

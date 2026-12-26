@@ -1,6 +1,6 @@
 # openai/openai-voice-agent-sdk-sample
 
-⭐ 262 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-voice-agent-sdk-sample) · 组织维护
+⭐ 262 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openai/openai-voice-agent-sdk-sample) · 组织维护
 
 **为开发者演示如何基于 Agents SDK 构建语音 Agent 的示例应用**
 
@@ -45,12 +45,12 @@ OpenAI 官方示例仓库，展示如何用 Agents SDK 与 Python 构建语音 A
 ```mermaid
 xychart-beta
     title "openai/openai-voice-agent-sdk-sample 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 261 --> 263
     line [262, 262]
 ```
 
-2026-12-24 262 → 2026-12-25 262（+0）
+2026-12-24 262 → 2026-12-26 262（+0）
 
 
 ---

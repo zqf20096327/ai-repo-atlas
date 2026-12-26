@@ -1,6 +1,6 @@
 # aktor-lab/Qwen4-Basalt-NVFP4
 
-⭐ 78 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 组织维护
+⭐ 79 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/aktor-lab/Qwen4-Basalt-NVFP4) · [官网](https://aktorlab.com) · 组织维护
 
 **在 NVIDIA Blackwell 上本地运行 Qwen4-35B-A3B NVFP4 的推理配方与配置**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 11 点)"
-    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 30 --> 82
-    line [34, 45, 48, 55, 60, 66, 71, 74, 76, 77, 78]
+    title "aktor-lab/Qwen4-Basalt-NVFP4 星数(近 12 点)"
+    x-axis ["2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 83
+    line [34, 45, 48, 55, 60, 66, 71, 74, 76, 77, 78, 79]
 ```
 
-2026-12-06 34 → 2026-12-25 78（+44）
+2026-12-06 34 → 2026-12-26 79（+45）
 
 
 ---

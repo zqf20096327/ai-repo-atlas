@@ -1,6 +1,6 @@
 # liusida/ica-lens-paper
 
-⭐ 62 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/liusida/ica-lens-paper) · [官网](https://liusida.github.io/ica-lens-paper/) · 组织维护 · 中文 README
+⭐ 62 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liusida/ica-lens-paper) · [官网](https://liusida.github.io/ica-lens-paper/) · 组织维护 · 中文 README
 
 **基于 ICA 的 LLM 激活可解释性分析工具库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liusida/ica-lens-paper 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 60 --> 63
     line [61, 62, 62]
 ```
 
-2026-11-26 61 → 2026-12-25 62（+1）
+2026-11-27 61 → 2026-12-26 62（+1）
 
 
 ---

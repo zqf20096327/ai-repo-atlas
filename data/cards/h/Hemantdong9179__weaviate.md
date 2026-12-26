@@ -1,6 +1,6 @@
 # Hemantdong9179/weaviate
 
-⭐ 180 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Hemantdong9179/weaviate) · [官网](https://hemantdong9179.github.io/weaviate/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Hemantdong9179/weaviate) · [官网](https://hemantdong9179.github.io/weaviate/) · 个人维护
 
 **Weaviate 向量数据库在 Windows 上自托管的参考文档页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hemantdong9179/weaviate 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 33 --> 193
-    line [46, 180]
+    title "Hemantdong9179/weaviate 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 280
+    line [46, 180, 259]
 ```
 
-2026-12-24 46 → 2026-12-25 180（+134）
+2026-12-24 46 → 2026-12-26 259（+213）
 
 
 ---

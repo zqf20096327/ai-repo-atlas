@@ -1,6 +1,6 @@
 # DrejT/alineo
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DrejT/alineo) · [官网](https://alineo.tech) · 个人维护
+⭐ 49 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DrejT/alineo) · [官网](https://alineo.tech) · 个人维护
 
 **沙箱化 AI agent 集群的控制平面：运行/分叉/暂停/检查点**
 
@@ -45,13 +45,13 @@ alineo 提供一个管理多沙箱 agent 的控制平面，包含 TypeScript SDK
 
 ```mermaid
 xychart-beta
-    title "DrejT/alineo 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 44 --> 48
-    line [45, 46, 47]
+    title "DrejT/alineo 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 47, 49]
 ```
 
-2026-11-26 45 → 2026-12-25 47（+2）
+2026-11-27 45 → 2026-12-26 49（+4）
 
 
 ---

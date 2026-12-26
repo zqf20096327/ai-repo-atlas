@@ -1,6 +1,6 @@
 # onetwothird/CommitGen
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 11 · Go · MIT · 推送 2026-11-28 · [GitHub](https://github.com/onetwothird/CommitGen) · 个人维护
 
 **开发者 CLI：从暂存 diff 生成 Conventional Commit 消息**
 
@@ -11,7 +11,7 @@ Go 编写的命令行工具，读取 git 暂存变更生成 Conventional Commit 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@ Go 编写的命令行工具，读取 git 暂存变更生成 Conventional Commit 
 ```mermaid
 xychart-beta
     title "onetwothird/CommitGen 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-16", "2026-12-17"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-09", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 2 --> 12
+    line [3, 4, 11]
 ```
 
-2026-12-09 3 → 2026-12-17 4（+1）
+2026-12-09 3 → 2026-12-26 11（+8）
 
 
 ---

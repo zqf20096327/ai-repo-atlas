@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/iFSQ
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/Tencent-Hunyuan/iFSQ) · 组织维护 · 中文 README
+⭐ 108 · Python · NOASSERTION · 推送 2026-01-27 · [GitHub](https://github.com/Tencent-Hunyuan/iFSQ) · 组织维护 · 中文 README
 
 **改进图像生成量化器 FSQ 的官方 PyTorch 实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/iFSQ 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-26"]
     y-axis "stars" 106 --> 110
-    line [108, 109, 108, 107, 107]
+    line [108, 109, 108, 107, 108]
 ```
 
-2026-11-26 108 → 2026-12-25 107（-1）
+2026-11-27 108 → 2026-12-26 108（+0）
 
 
 ---

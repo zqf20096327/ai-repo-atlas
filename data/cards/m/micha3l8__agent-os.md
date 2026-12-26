@@ -1,6 +1,6 @@
 # micha3l8/agent-os
 
-⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/micha3l8/agent-os) · [官网](https://micha3l8.github.io/agent-os/) · 个人维护
+⭐ 269 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/micha3l8/agent-os) · [官网](https://micha3l8.github.io/agent-os/) · 个人维护
 
 **Windows 开发者的类操作系统工作区：本地文件索引加插件任务运行器**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "micha3l8/agent-os 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 34 --> 202
-    line [48, 188]
+    title "micha3l8/agent-os 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 291
+    line [48, 188, 269]
 ```
 
-2026-12-24 48 → 2026-12-25 188（+140）
+2026-12-24 48 → 2026-12-26 269（+221）
 
 
 ---

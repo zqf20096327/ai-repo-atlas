@@ -1,6 +1,6 @@
 # imagine-art/cli
 
-⭐ 63 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
+⭐ 71 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/imagine-art/cli) · [官网](https://www.imagine.art/mcp/cli) · 组织维护
 
 **面向开发者的终端 AI 图像/视频/音乐生成 CLI 及 MCP 接入工具**
 
@@ -44,13 +44,13 @@ ImagineArt 官方命令行工具，提供两个功能：从终端直接调用图
 
 ```mermaid
 xychart-beta
-    title "imagine-art/cli 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 10 --> 67
-    line [14, 21, 22, 29, 35, 63]
+    title "imagine-art/cli 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 76
+    line [14, 21, 22, 29, 35, 63, 71]
 ```
 
-2026-12-09 14 → 2026-12-25 63（+49）
+2026-12-09 14 → 2026-12-26 71（+57）
 
 
 ---

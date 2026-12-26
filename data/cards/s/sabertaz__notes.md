@@ -1,6 +1,6 @@
 # sabertaz/notes
 
-⭐ 49 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sabertaz/notes) · [官网](https://notes.tazimi.dev) · 个人维护
+⭐ 49 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sabertaz/notes) · [官网](https://notes.tazimi.dev) · 个人维护
 
 **个人学习笔记仓库：记录每日所学（TIL）**
 
@@ -42,12 +42,12 @@
 ```mermaid
 xychart-beta
     title "sabertaz/notes 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 48 --> 50
     line [49, 49]
 ```
 
-2026-11-26 49 → 2026-12-25 49（+0）
+2026-11-27 49 → 2026-12-26 49（+0）
 
 
 ---

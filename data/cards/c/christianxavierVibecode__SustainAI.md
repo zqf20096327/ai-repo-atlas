@@ -41,6 +41,18 @@
 > L60: Backend menggunakan instruksi khusus (_hardcoded prompt_) sesuai modul untuk mengarahkan Gemini API menghasilkan re
 > L166: |Gemini API|Mesin AI multimodal untuk analisis gambar.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "christianxavierVibecode/SustainAI 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
+```
+
+2026-12-25 18 → 2026-12-26 18（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f32be05b0551` · [字段定义](../../DATASET.md)*

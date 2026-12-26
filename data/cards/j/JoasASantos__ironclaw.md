@@ -1,6 +1,6 @@
 # JoasASantos/ironclaw
 
-⭐ 88 · Rust · 推送 2026-02-18 · [GitHub](https://github.com/JoasASantos/ironclaw) · 个人维护
+⭐ 89 · Rust · 推送 2026-02-18 · [GitHub](https://github.com/JoasASantos/ironclaw) · 个人维护
 
 **安全优先的 Rust AI Agent 框架，支持 25+ 提供商**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "JoasASantos/ironclaw 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 85 --> 89
-    line [86, 87, 88]
+    title "JoasASantos/ironclaw 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 85 --> 90
+    line [86, 87, 88, 89]
 ```
 
-2026-11-26 86 → 2026-12-25 88（+2）
+2026-11-27 86 → 2026-12-26 89（+3）
 
 
 ---

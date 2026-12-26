@@ -1,6 +1,6 @@
 # memrohq/memro
 
-⭐ 34 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
+⭐ 35 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
 **给多个编码 agent 提供跨会话记忆与文件协调**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "memrohq/memro 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 24 --> 35
-    line [25, 26, 28, 29, 30, 33, 34, 34]
+    title "memrohq/memro 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-12", "2026-12-14", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 25 --> 36
+    line [26, 28, 29, 30, 33, 34, 35]
 ```
 
-2026-11-26 25 → 2026-12-25 34（+9）
+2026-11-27 26 → 2026-12-26 35（+9）
 
 
 ---

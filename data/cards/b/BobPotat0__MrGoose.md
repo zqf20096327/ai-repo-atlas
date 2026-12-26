@@ -1,6 +1,6 @@
 # BobPotat0/MrGoose
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BobPotat0/MrGoose) · 个人维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/BobPotat0/MrGoose) · 个人维护
 
 **Gray Swan Arena 越狱红队桌面辅助工具：AI 代写代填尝试**
 
@@ -39,6 +39,18 @@
 
 > L9: Mr Goose is a desktop app for red-teaming on Gray Swan Arena. It sits between you, an AI agent (your own **Claude Co
 > L29: - Never presses Launch or Submit. Pages, payloads and imported files are treated as data, not instructions.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "BobPotat0/MrGoose 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
+```
+
+2026-12-25 21 → 2026-12-26 22（+1）
 
 
 ---

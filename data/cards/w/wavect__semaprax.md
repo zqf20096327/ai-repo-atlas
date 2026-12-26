@@ -1,6 +1,6 @@
 # wavect/semaprax
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
 
 **面向 LLM 与编码 agent 的开源编程语言及编译器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wavect/semaprax 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 24 --> 27
     line [25, 26, 26]
 ```
 
-2026-12-21 25 → 2026-12-25 26（+1）
+2026-12-21 25 → 2026-12-26 26（+1）
 
 
 ---

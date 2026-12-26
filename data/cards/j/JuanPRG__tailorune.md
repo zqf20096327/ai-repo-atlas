@@ -1,6 +1,6 @@
 # JuanPRG/tailorune
 
-⭐ 19 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/JuanPRG/tailorune) · [官网](https://chromewebstore.google.com/detail/tailorune/chnibpoikgjckekkgpoeejdnmempllkh) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/JuanPRG/tailorune) · [官网](https://chromewebstore.google.com/detail/tailorune/chnibpoikgjckekkgpoeejdnmempllkh) · 个人维护
 
 **Chrome 浏览器扩展：用自带 AI key 定制简历与求职信**
 
@@ -45,12 +45,12 @@ Manifest V3 Chrome 扩展，面向求职者：从当前职位页面读取职位�
 ```mermaid
 xychart-beta
     title "JuanPRG/tailorune 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 20（+2）
 
 
 ---

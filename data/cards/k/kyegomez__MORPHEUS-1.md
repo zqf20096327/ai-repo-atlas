@@ -1,6 +1,6 @@
 # kyegomez/MORPHEUS-1
 
-⭐ 134 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MORPHEUS-1) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
+⭐ 135 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/kyegomez/MORPHEUS-1) · [官网](https://discord.gg/GYbXvDGevY) · 个人维护
 
 **MORPHEUS-1 论文复现：从 fMRI/EEG 生成超声调控的 Transformer**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "kyegomez/MORPHEUS-1 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 132 --> 135
-    line [133, 134, 134]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 132 --> 136
+    line [133, 134, 135]
 ```
 
-2026-11-26 133 → 2026-12-25 134（+1）
+2026-11-27 133 → 2026-12-26 135（+2）
 
 
 ---

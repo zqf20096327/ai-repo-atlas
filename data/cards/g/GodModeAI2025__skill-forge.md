@@ -46,12 +46,12 @@ Skill Forge 运行一个实验循环：AI agent 修改 SKILL.md 或任意目标�
 ```mermaid
 xychart-beta
     title "GodModeAI2025/skill-forge 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

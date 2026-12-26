@@ -1,6 +1,6 @@
 # AKKO-p/akko-mcp-trino
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AKKO-p/akko-mcp-trino) · [官网](https://akko-ai.com) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AKKO-p/akko-mcp-trino) · [官网](https://akko-ai.com) · 组织维护
 
 **给 AI agent 提供只读、按用户身份受控访问 Trino 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AKKO-p/akko-mcp-trino 星数(近 6 点)"
-    x-axis ["2026-10-24", "2026-11-08", "2026-11-10", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-10-25", "2026-11-08", "2026-11-10", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 3 --> 12
     line [4, 6, 7, 10, 11, 11]
 ```
 
-2026-10-24 4 → 2026-12-25 11（+7）
+2026-10-25 4 → 2026-12-26 11（+7）
 
 
 ---

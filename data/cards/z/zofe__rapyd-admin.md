@@ -1,6 +1,6 @@
 # zofe/rapyd-admin
 
-⭐ 862 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/zofe/rapyd-admin) · 个人维护
+⭐ 863 · PHP · MIT · 推送 2026-11-06 · [GitHub](https://github.com/zofe/rapyd-admin) · 个人维护
 
 **面向 Laravel/SaaS 团队的开源后台管理面板**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zofe/rapyd-admin 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 861 --> 863
-    line [862, 862]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 861 --> 864
+    line [862, 863]
 ```
 
-2026-11-26 862 → 2026-12-25 862（+0）
+2026-11-27 862 → 2026-12-26 863（+1）
 
 
 ---

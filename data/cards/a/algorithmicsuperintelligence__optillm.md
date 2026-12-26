@@ -1,6 +1,6 @@
 # algorithmicsuperintelligence/optillm
 
-⭐ 4,370 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/algorithmicsuperintelligence/optillm) · 组织维护
+⭐ 4,374 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/algorithmicsuperintelligence/optillm) · [官网](https://huggingface.co/spaces/algorithmicsuperintelligence/OptiLLM) · 组织维护
 
 **LLM 推理优化代理：无需训练即可提升模型推理准确性**
 
@@ -46,13 +46,13 @@ OpenAI API 兼容的推理优化代理服务器，通过代理现有 API 调用�
 
 ```mermaid
 xychart-beta
-    title "algorithmicsuperintelligence/optillm 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 4342 --> 4372
-    line [4344, 4345, 4346, 4347, 4350, 4351, 4352, 4354, 4357, 4361, 4363, 4367, 4368, 4370, 4370]
+    title "algorithmicsuperintelligence/optillm 星数(近 14 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 4343 --> 4376
+    line [4345, 4346, 4347, 4350, 4351, 4352, 4354, 4357, 4361, 4363, 4367, 4368, 4370, 4374]
 ```
 
-2026-11-26 4,344 → 2026-12-25 4,370（+26）
+2026-11-27 4,345 → 2026-12-26 4,374（+29）
 
 
 ---

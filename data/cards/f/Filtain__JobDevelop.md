@@ -1,6 +1,6 @@
 # Filtain/JobDevelop
 
-⭐ 5 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Filtain/JobDevelop) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/Filtain/JobDevelop) · 个人维护 · 中文 README
 
 **求职者的本地 AI Agent 技能：四平台扫描去重并直投**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Filtain/JobDevelop 星数(近 3 点)"
-    x-axis ["2026-12-04", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 3 --> 6
-    line [4, 5, 5]
+    x-axis ["2026-12-04", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 3 --> 7
+    line [4, 5, 6]
 ```
 
-2026-12-04 4 → 2026-12-25 5（+1）
+2026-12-04 4 → 2026-12-26 6（+2）
 
 
 ---

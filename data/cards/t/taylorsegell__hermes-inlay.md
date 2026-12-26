@@ -1,6 +1,6 @@
 # taylorsegell/hermes-inlay
 
-⭐ 39 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
+⭐ 57 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
 
 **Hermes Desktop 插件：在聊天回复中内嵌图表、表格与表单**
 
@@ -39,6 +39,18 @@
 
 > L11: Hermes Inlay is a plugin for Hermes Desktop that lets the agent answer with a small board, drawn right in the chat,
 > L96: - The plugin sends nothing anywhere. The desktop half only talks to your local Hermes, and the build fails if the b
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "taylorsegell/hermes-inlay 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 38 --> 58
+    line [39, 57]
+```
+
+2026-12-25 39 → 2026-12-26 57（+18）
 
 
 ---

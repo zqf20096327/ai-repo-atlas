@@ -1,6 +1,6 @@
 # krokozyab/ofrag
 
-⭐ 18 · 推送 2026-04-05 · [GitHub](https://github.com/krokozyab/ofrag) · 个人维护
+⭐ 19 · 推送 2026-12-25 · [GitHub](https://github.com/krokozyab/ofrag) · [官网](https://oraclefusionsql.com) · 个人维护
 
 **面向 Oracle Fusion ERP 的 MCP 服务器，让 AI agent 自然语言查数据**
 
@@ -47,12 +47,12 @@ MCP 服务器，为 Claude、OpenAI、Gemini 等 MCP 兼容 agent 提供对 Orac
 ```mermaid
 xychart-beta
     title "krokozyab/ofrag 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

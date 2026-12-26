@@ -1,6 +1,6 @@
 # TheStreamCode/hermes-muse-code
 
-⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TheStreamCode/hermes-muse-code) · [官网](https://github.com/TheStreamCode/hermes-muse-code/releases/latest) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TheStreamCode/hermes-muse-code) · [官网](https://github.com/TheStreamCode/hermes-muse-code/releases/latest) · 个人维护
 
 **让 Hermes Agent 用 Muse Code 订阅调用 Meta 模型的 provider 插件**
 
@@ -45,13 +45,13 @@ Hermes Agent 的 provider 插件，通过 Meta 设备码登录（RFC 8628）绑�
 
 ```mermaid
 xychart-beta
-    title "TheStreamCode/hermes-muse-code 星数(近 5 点)"
-    x-axis ["2026-10-23", "2026-10-30", "2026-11-06", "2026-12-10", "2026-12-25"]
+    title "TheStreamCode/hermes-muse-code 星数(近 6 点)"
+    x-axis ["2026-10-23", "2026-10-30", "2026-11-06", "2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 12
-    line [5, 6, 5, 10, 11]
+    line [5, 6, 5, 10, 11, 11]
 ```
 
-2026-10-23 5 → 2026-12-25 11（+6）
+2026-10-23 5 → 2026-12-26 11（+6）
 
 
 ---

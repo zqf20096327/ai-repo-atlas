@@ -1,6 +1,6 @@
 # ccygod/evolving-profile
 
-⭐ 25 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ccygod/evolving-profile) · [官网](https://ccygod.github.io/evolving-profile/) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ccygod/evolving-profile) · [官网](https://ccygod.github.io/evolving-profile/) · 个人维护 · 中文 README
 
 **本地优先的 AI Agent 记忆层：跨 6+ 宿主共享记忆与偏好**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ccygod/evolving-profile 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-30", "2026-12-02", "2026-12-07", "2026-12-16", "2026-12-26"]
     y-axis "stars" 22 --> 58
     line [49, 54, 55, 25, 25]
 ```
 
-2026-11-30 49 → 2026-12-25 25（-24）
+2026-11-30 49 → 2026-12-26 25（-24）
 
 
 ---

@@ -1,6 +1,6 @@
 # AKin-lvyifang/vibeboss
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AKin-lvyifang/vibeboss) · [官网](https://vibeboss.io) · 个人维护 · 中文 README
+⭐ 69 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AKin-lvyifang/vibeboss) · [官网](https://vibeboss.io) · 个人维护 · 中文 README
 
 **个人办公的多智能体工作台：主控调度多家 AI 干完活**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AKin-lvyifang/vibeboss 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 44 --> 65
-    line [45, 48, 51, 55, 57, 58, 61, 64]
+    title "AKin-lvyifang/vibeboss 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 43 --> 71
+    line [45, 48, 51, 55, 57, 58, 61, 64, 69]
 ```
 
-2026-12-18 45 → 2026-12-25 64（+19）
+2026-12-18 45 → 2026-12-26 69（+24）
 
 
 ---

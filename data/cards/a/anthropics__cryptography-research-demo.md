@@ -1,6 +1,6 @@
 # anthropics/cryptography-research-demo
 
-⭐ 77 · C · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/anthropics/cryptography-research-demo) · 组织维护
+⭐ 79 · C · Apache-2.0 · 推送 2026-07-29 · [GitHub](https://github.com/anthropics/cryptography-research-demo) · 组织维护
 
 **伴随论文的密码分析研究代码（AES/HAWK/LEA 三组件）**
 
@@ -43,12 +43,12 @@ Anthropic 发布的密码分析研究产物，包含三个独立组件：AES、H
 ```mermaid
 xychart-beta
     title "anthropics/cryptography-research-demo 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-17", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 73 --> 78
-    line [74, 75, 76, 77, 77]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-17", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 73 --> 80
+    line [74, 75, 76, 77, 79]
 ```
 
-2026-11-26 74 → 2026-12-25 77（+3）
+2026-11-27 74 → 2026-12-26 79（+5）
 
 
 ---

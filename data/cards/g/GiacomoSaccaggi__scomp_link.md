@@ -1,6 +1,6 @@
 # GiacomoSaccaggi/scomp_link
 
-⭐ 17 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GiacomoSaccaggi/scomp_link) · [官网](https://giacomosaccaggi.github.io/scomp_link/) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GiacomoSaccaggi/scomp_link) · [官网](https://giacomosaccaggi.github.io/scomp_link/) · 个人维护
 
 **端到端 ML 工具包：零代码完成训练、评估、解释与监控**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "GiacomoSaccaggi/scomp_link 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-26 16 → 2026-12-25 17（+1）
+2026-11-27 16 → 2026-12-26 17（+1）
 
 
 ---

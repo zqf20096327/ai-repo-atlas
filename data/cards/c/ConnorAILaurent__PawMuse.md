@@ -1,6 +1,6 @@
 # ConnorAILaurent/PawMuse
 
-⭐ 300 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 个人维护 · 中文 README
+⭐ 688 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ConnorAILaurent/PawMuse) · [官网](https://pawmuse.feixucoffee.xyz) · 个人维护 · 中文 README
 
 **给桌面用户的 3D 活体 AI 伴宠应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ConnorAILaurent/PawMuse 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 129 --> 315
-    line [144, 300]
+    title "ConnorAILaurent/PawMuse 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 90 --> 742
+    line [144, 300, 688]
 ```
 
-2026-12-24 144 → 2026-12-25 300（+156）
+2026-12-24 144 → 2026-12-26 688（+544）
 
 
 ---

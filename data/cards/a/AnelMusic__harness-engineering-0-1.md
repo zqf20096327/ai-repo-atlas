@@ -1,6 +1,6 @@
 # AnelMusic/harness-engineering-0-1
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
 
 **从单次 LLM 调用到编码 agent 的渐进式教程脚本集**
 
@@ -39,6 +39,18 @@
 
 > L21: The guide is a chain of small Python scripts, fourteen so far. Each script is the previous one plus a single new ab
 > L62: All scripts need Python 3.10 or newer, the OpenAI client and `python-dotenv`. By default they talk to Qwen4 running
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AnelMusic/harness-engineering-0-1 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-25 3 → 2026-12-26 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # scverse/acumen
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/scverse/acumen) · [官网](https://acumen-skills.readthedocs.io/) · 组织维护
 
 **为 Python 包构建与优化 agent 技能的训练工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "scverse/acumen 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 19 --> 32
-    line [20, 22, 23, 31]
+    title "scverse/acumen 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 19 --> 37
+    line [20, 22, 23, 31, 36]
 ```
 
-2026-11-26 20 → 2026-12-25 31（+11）
+2026-11-27 20 → 2026-12-26 36（+16）
 
 
 ---

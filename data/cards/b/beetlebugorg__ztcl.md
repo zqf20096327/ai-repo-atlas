@@ -1,6 +1,6 @@
 # beetlebugorg/ztcl
 
-⭐ 10 · Zig · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
+⭐ 10 · Zig · BSD-2-Clause · 推送 2026-12-25 · [GitHub](https://github.com/beetlebugorg/ztcl) · [官网](https://beetlebug.org/ztcl/) · 个人维护
 
 **沙箱化 Tcl 解释器，面向 AI 时代的脚本语言运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "beetlebugorg/ztcl 星数(近 8 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-22", "2026-12-26"]
     y-axis "stars" 3 --> 11
     line [4, 5, 6, 7, 8, 9, 10, 10]
 ```
 
-2026-12-05 4 → 2026-12-25 10（+6）
+2026-12-05 4 → 2026-12-26 10（+6）
 
 
 ---

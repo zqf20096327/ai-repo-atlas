@@ -1,6 +1,6 @@
 # jvrck/openrouterlist
 
-⭐ 13 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jvrck/openrouterlist) · [官网](https://openrouterlist.jvrck.com) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jvrck/openrouterlist) · [官网](https://openrouterlist.jvrck.com) · 个人维护
 
 **OpenRouter 模型价格与能力对比的静态站点（468 模型）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jvrck/openrouterlist 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

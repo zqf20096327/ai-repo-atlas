@@ -45,13 +45,13 @@ Contextrie 是面向长期运行 agent 工作流的上下文工程工具包：�
 
 ```mermaid
 xychart-beta
-    title "feuersteiner/contextrie 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "feuersteiner/contextrie 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 61 --> 64
-    line [62, 63]
+    line [62, 63, 63]
 ```
 
-2026-11-26 62 → 2026-12-25 63（+1）
+2026-11-27 62 → 2026-12-26 63（+1）
 
 
 ---

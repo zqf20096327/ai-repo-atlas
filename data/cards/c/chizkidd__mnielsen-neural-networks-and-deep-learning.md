@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "chizkidd/mnielsen-neural-networks-and-deep-learning 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-25"]
+    x-axis ["2026-12-12", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-12 10 → 2026-12-25 10（+0）
+2026-12-12 10 → 2026-12-26 10（+0）
 
 
 ---

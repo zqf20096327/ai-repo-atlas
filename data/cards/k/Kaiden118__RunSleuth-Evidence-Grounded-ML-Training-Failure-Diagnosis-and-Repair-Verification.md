@@ -1,6 +1,6 @@
 # Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification
 
-⭐ 29 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification) · 个人维护
 
 **对 LLM agent 的 ML 训练声明做证据核验与修复验证的基准工具**
 
@@ -46,12 +46,12 @@ RunSleuth 提供两个研究任务：其一审计 agent 构建的医学图像分
 ```mermaid
 xychart-beta
     title "Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
     y-axis "stars" 27 --> 30
     line [28, 29, 29]
 ```
 
-2026-11-26 28 → 2026-12-25 29（+1）
+2026-11-27 28 → 2026-12-26 29（+1）
 
 
 ---

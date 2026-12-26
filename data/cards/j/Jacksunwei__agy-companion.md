@@ -1,6 +1,6 @@
 # Jacksunwei/agy-companion
 
-⭐ 62 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
+⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Jacksunwei/agy-companion) · [官网](https://jacksunwei.github.io/agy-companion/) · 个人维护 · 中文 README
 
 **把第三方模型订阅接入 Antigravity 模型选择器的本地插件**
 
@@ -44,13 +44,13 @@ Rust 编写的 Google Antigravity 插件（sidecar），将 ChatGPT (Codex)、Ol
 
 ```mermaid
 xychart-beta
-    title "Jacksunwei/agy-companion 星数(近 15 点)"
-    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 67
-    line [6, 10, 11, 15, 17, 22, 30, 31, 33, 34, 35, 40, 44, 47, 62]
+    title "Jacksunwei/agy-companion 星数(近 16 点)"
+    x-axis ["2026-12-04", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 72
+    line [6, 10, 11, 15, 17, 22, 30, 31, 33, 34, 35, 40, 44, 47, 62, 66]
 ```
 
-2026-12-04 6 → 2026-12-25 62（+56）
+2026-12-04 6 → 2026-12-26 66（+60）
 
 
 ---

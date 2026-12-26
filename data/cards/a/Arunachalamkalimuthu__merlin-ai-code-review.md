@@ -1,6 +1,6 @@
 # Arunachalamkalimuthu/merlin-ai-code-review
 
-⭐ 19 · Rust · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Arunachalamkalimuthu/merlin-ai-code-review) · [官网](https://merlin-review.com/) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-08-07 · [GitHub](https://github.com/Arunachalamkalimuthu/merlin-ai-code-review) · [官网](https://merlin-review.com/) · 个人维护
 
 **自托管的 AI 代码审查工具：在 CI 中审查 PR 并内联评论**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Arunachalamkalimuthu/merlin-ai-code-review 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 18 --> 21
+    line [19, 20]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 20（+1）
 
 
 ---

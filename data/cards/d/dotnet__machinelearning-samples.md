@@ -1,6 +1,6 @@
 # dotnet/machinelearning-samples
 
-⭐ 4,689 · PowerShell · MIT · 推送 2026-09-03 · [GitHub](https://github.com/dotnet/machinelearning-samples) · [官网](https://dot.net/ml) · 组织维护 · 中文 README
+⭐ 4,688 · PowerShell · MIT · 推送 2026-09-03 · [GitHub](https://github.com/dotnet/machinelearning-samples) · [官网](https://dot.net/ml) · 组织维护 · 中文 README
 
 **ML.NET 官方示例库：面向 .NET 开发者的机器学习入门样例集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "dotnet/machinelearning-samples 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
+    title "dotnet/machinelearning-samples 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4680 --> 4691
-    line [4681, 4682, 4683, 4684, 4685, 4686, 4687, 4688, 4689, 4690, 4689]
+    line [4681, 4682, 4683, 4684, 4685, 4686, 4687, 4688, 4689, 4690, 4689, 4688]
 ```
 
-2026-11-26 4,681 → 2026-12-25 4,689（+8）
+2026-11-27 4,681 → 2026-12-26 4,688（+7）
 
 
 ---

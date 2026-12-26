@@ -1,6 +1,6 @@
 # modelplan/modelplan
 
-⭐ 42 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
+⭐ 42 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/modelplan/modelplan) · [官网](https://modelplan.ai) · 组织维护 · 中文 README
 
 **macOS 菜单栏 AI 编码配额仪表盘：查看余量、重置与模型档位建议**
 
@@ -46,12 +46,12 @@ ModelPlan 提供 macOS 菜单栏应用（beta）、网站、CLI、Skill 及 Clau
 ```mermaid
 xychart-beta
     title "modelplan/modelplan 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 41 → 2026-12-26 42（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wzdnzd/harvester
 
-⭐ 610 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/wzdnzd/harvester) · [官网](https://github.com/wzdnzd/harvester) · 个人维护 · 中文 README
+⭐ 610 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/wzdnzd/harvester) · [官网](https://github.com/wzdnzd/harvester) · 个人维护 · 中文 README
 
 **面向 GitHub 与网络空间数据源的通用采集框架，以 AI 服务密钥发现为例**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wzdnzd/harvester 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-07", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-07", "2026-12-26"]
     y-axis "stars" 608 --> 611
     line [610, 609, 610, 610]
 ```
 
-2026-11-26 610 → 2026-12-25 610（+0）
+2026-11-27 610 → 2026-12-26 610（+0）
 
 
 ---

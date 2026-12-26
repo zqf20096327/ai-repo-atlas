@@ -1,6 +1,6 @@
 # kiteretsu903/schemashift
 
-⭐ 46 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kiteretsu903/schemashift) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/kiteretsu903/schemashift) · 个人维护
 
 **多轮工具调用 Agent 的确定性模拟评测框架与 4B 后训练案例**
 
@@ -45,13 +45,13 @@ SchemaShift 提供一个可扩展的模拟器与评测框架，用于多轮 tool
 
 ```mermaid
 xychart-beta
-    title "kiteretsu903/schemashift 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11 --> 49
-    line [14, 15, 20, 27, 33, 36, 39, 46]
+    title "kiteretsu903/schemashift 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 53
+    line [14, 15, 20, 27, 33, 36, 39, 46, 50]
 ```
 
-2026-12-18 14 → 2026-12-25 46（+32）
+2026-12-18 14 → 2026-12-26 50（+36）
 
 
 ---

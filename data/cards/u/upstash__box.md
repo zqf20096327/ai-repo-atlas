@@ -1,6 +1,6 @@
 # upstash/box
 
-⭐ 47 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/upstash/box) · [官网](https://upstash.com/docs/box) · 组织维护
+⭐ 47 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/upstash/box) · [官网](https://upstash.com/docs/box) · 组织维护
 
 **Upstash Box 的 TypeScript/Python SDK 与 CLI：沙箱化 AI 编程 agent**
 
@@ -45,12 +45,12 @@ Upstash 官方为 Box 服务（沙箱化 AI 编程 agent，支持流式输出、
 ```mermaid
 xychart-beta
     title "upstash/box 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-20", "2026-12-26"]
     y-axis "stars" 44 --> 48
     line [45, 46, 47, 47]
 ```
 
-2026-11-26 45 → 2026-12-25 47（+2）
+2026-11-27 45 → 2026-12-26 47（+2）
 
 
 ---

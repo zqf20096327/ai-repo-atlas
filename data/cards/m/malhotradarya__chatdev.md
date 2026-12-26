@@ -1,6 +1,6 @@
 # malhotradarya/chatdev
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/malhotradarya/chatdev) · [官网](https://malhotradarya.github.io/chatdev/) · 个人维护
+⭐ 275 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/malhotradarya/chatdev) · [官网](https://malhotradarya.github.io/chatdev/) · 个人维护
 
 **给 Python 开发者用多智能体角色团队生成应用的开发框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "malhotradarya/chatdev 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 200
-    line [45, 186]
+    title "malhotradarya/chatdev 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 22 --> 298
+    line [45, 186, 275]
 ```
 
-2026-12-24 45 → 2026-12-25 186（+141）
+2026-12-24 45 → 2026-12-26 275（+230）
 
 
 ---

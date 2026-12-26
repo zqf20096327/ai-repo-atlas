@@ -45,12 +45,12 @@ aws-samples 出品的演示型全栈 Web 应用：用户订阅 RSS 源，文章�
 ```mermaid
 xychart-beta
     title "aws-samples/rss-aggregator-using-cohere-embeddings-bedrock 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

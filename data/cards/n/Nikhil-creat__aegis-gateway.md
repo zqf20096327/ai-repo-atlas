@@ -1,6 +1,6 @@
 # Nikhil-creat/aegis-gateway
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Nikhil-creat/aegis-gateway) · [官网](https://aegis-gateway-web.vercel.app) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Nikhil-creat/aegis-gateway) · [官网](https://aegis-gateway-web.vercel.app) · 个人维护
 
 **LLM 网关：按请求自动路由到最便宜的可用模型并记录成本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Nikhil-creat/aegis-gateway 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-13 4 → 2026-12-25 4（+0）
+2026-12-13 4 → 2026-12-26 4（+0）
 
 
 ---

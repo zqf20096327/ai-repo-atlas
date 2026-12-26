@@ -1,6 +1,6 @@
 # xndrpr/arclight
 
-⭐ 3 · Swift · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/xndrpr/arclight) · [官网](https://xndrpr.github.io/arclight-web/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **macOS 原生 AI 创意编辑器：动画、动效、3D 场景制作与 AI 代理协作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

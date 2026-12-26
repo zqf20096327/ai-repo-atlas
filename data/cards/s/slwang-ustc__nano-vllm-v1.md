@@ -1,6 +1,6 @@
 # slwang-ustc/nano-vllm-v1
 
-⭐ 108 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/slwang-ustc/nano-vllm-v1) · 个人维护
+⭐ 108 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/slwang-ustc/nano-vllm-v1) · 个人维护
 
 **学习 LLM 推理调度的轻量引擎，实现 vLLM V1 风格调度**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "slwang-ustc/nano-vllm-v1 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 104 --> 109
-    line [105, 106, 107, 108, 108]
+    title "slwang-ustc/nano-vllm-v1 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 105 --> 109
+    line [106, 107, 108, 108]
 ```
 
-2026-11-26 105 → 2026-12-25 108（+3）
+2026-11-27 106 → 2026-12-26 108（+2）
 
 
 ---

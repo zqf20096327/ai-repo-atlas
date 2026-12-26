@@ -1,6 +1,6 @@
 # kunci115/tasklane
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/kunci115/tasklane) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 GitHub issue→经审查 PR 的 AI agent 编排管线**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

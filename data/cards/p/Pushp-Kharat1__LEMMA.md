@@ -1,6 +1,6 @@
 # Pushp-Kharat1/LEMMA
 
-⭐ 28 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Pushp-Kharat1/LEMMA) · 个人维护
+⭐ 29 · Rust · MPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Pushp-Kharat1/LEMMA) · 个人维护
 
 **神经引导的符号数学推理研究原型（Rust）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Pushp-Kharat1/LEMMA 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 29（+1）
 
 
 ---

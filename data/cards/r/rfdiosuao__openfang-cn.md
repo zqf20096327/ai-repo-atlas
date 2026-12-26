@@ -1,6 +1,6 @@
 # rfdiosuao/openfang-cn
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/openfang-cn) · 个人维护 · 中文 README
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-07-22 · [GitHub](https://github.com/rfdiosuao/openfang-cn) · 个人维护 · 中文 README
 
 **开源 Agent OS OpenFang 的中文本地化社区维护版**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "rfdiosuao/openfang-cn 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-26"]
     y-axis "stars" 27 --> 31
-    line [30, 29, 28, 28]
+    line [30, 29, 28, 29]
 ```
 
-2026-11-26 30 → 2026-12-25 28（-2）
+2026-11-27 30 → 2026-12-26 29（-1）
 
 
 ---

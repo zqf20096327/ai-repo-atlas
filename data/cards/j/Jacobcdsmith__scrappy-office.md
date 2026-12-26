@@ -41,6 +41,18 @@
 > L159: - `Mcp.java` — native MCP endpoint: 48 `office_*` tools, bearer identity.
 > L22: illustrates it. The office is a real 24×13 room simulated on the Stick:
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Jacobcdsmith/scrappy-office 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `c753c3a446f0` · [字段定义](../../DATASET.md)*

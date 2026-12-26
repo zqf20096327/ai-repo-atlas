@@ -1,6 +1,6 @@
 # cachekernel2/openai-agents-sdk
 
-⭐ 191 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cachekernel2/openai-agents-sdk) · [官网](https://cachekernel2.github.io/openai-agents-sdk/) · 个人维护
+⭐ 268 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cachekernel2/openai-agents-sdk) · [官网](https://cachekernel2.github.io/openai-agents-sdk/) · 个人维护
 
 **Windows 下 OpenAI Agents SDK 的参考页与安装入口**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cachekernel2/openai-agents-sdk 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 37 --> 205
-    line [51, 191]
+    title "cachekernel2/openai-agents-sdk 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 289
+    line [51, 191, 268]
 ```
 
-2026-12-24 51 → 2026-12-25 191（+140）
+2026-12-24 51 → 2026-12-26 268（+217）
 
 
 ---

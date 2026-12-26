@@ -1,6 +1,6 @@
 # TTDiang2/TT_AutoManga
 
-⭐ 100 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TTDiang2/TT_AutoManga) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/TTDiang2/TT_AutoManga) · 个人维护 · 中文 README
 
 **从创意到漫画成页的自动化流水线：分镜→生图→排版→竖排CJK→PDF/ZIP**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "TTDiang2/TT_AutoManga 星数(近 6 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 1 --> 109
-    line [10, 13, 97, 98, 99, 100]
+    title "TTDiang2/TT_AutoManga 星数(近 7 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 111
+    line [10, 13, 97, 98, 99, 100, 102]
 ```
 
-2026-12-17 10 → 2026-12-25 100（+90）
+2026-12-17 10 → 2026-12-26 102（+92）
 
 
 ---

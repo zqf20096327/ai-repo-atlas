@@ -1,6 +1,6 @@
 # pwittchen/aictl
 
-⭐ 12 · Rust · NOASSERTION · 推送 2026-12-11 · [GitHub](https://github.com/pwittchen/aictl) · [官网](https://aictl.app) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/pwittchen/aictl) · [官网](https://aictl.app) · 个人维护
 
 **运行云端与本地模型的终端/macOS AI agent 运行时**
 
@@ -46,12 +46,12 @@ Rust 编写的 AI agent 工具集，含三部分：CLI（交互式 REPL，支持
 ```mermaid
 xychart-beta
     title "pwittchen/aictl 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [13, 12, 12]
 ```
 
-2026-11-26 13 → 2026-12-25 12（-1）
+2026-11-27 13 → 2026-12-26 12（-1）
 
 
 ---

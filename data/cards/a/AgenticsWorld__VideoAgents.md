@@ -1,6 +1,6 @@
 # AgenticsWorld/VideoAgents
 
-⭐ 13 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
+⭐ 14 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/AgenticsWorld/VideoAgents) · [官网](https://videoagents.cc) · 组织维护 · 中文 README
 
 **多智能体 AI 制片工作室：把小说/剧本改编为分集视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AgenticsWorld/VideoAgents 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-12-13 10 → 2026-12-25 13（+3）
+2026-12-13 10 → 2026-12-26 14（+4）
 
 
 ---

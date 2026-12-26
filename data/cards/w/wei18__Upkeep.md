@@ -1,6 +1,6 @@
 # wei18/Upkeep
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/wei18/Upkeep) · [官网](https://github.com/wei18/Upkeep/releases/latest) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wei18/Upkeep) · [官网](https://github.com/wei18/Upkeep/releases/latest) · 个人维护 · 中文 README
 
 **以技能形式安装的仓库漂移 AI 审计工具，仅输出报告**
 
@@ -46,12 +46,12 @@ Upkeep 以 Claude Code 插件/技能形式安装，向仓库并行派出多组�
 ```mermaid
 xychart-beta
     title "wei18/Upkeep 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

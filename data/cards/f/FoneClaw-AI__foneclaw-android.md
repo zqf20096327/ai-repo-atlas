@@ -1,6 +1,6 @@
 # FoneClaw-AI/foneclaw-android
 
-⭐ 33 · Kotlin · MIT · 推送 2026-12-23 · [GitHub](https://github.com/FoneClaw-AI/foneclaw-android) · [官网](https://www.foneclaw.ai) · 组织维护
+⭐ 33 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FoneClaw-AI/foneclaw-android) · [官网](https://www.foneclaw.ai) · 组织维护
 
 **Android 手机 AI 语音代理：一句话执行 120+ 设备操作**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "FoneClaw-AI/foneclaw-android 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-12", "2026-12-22", "2026-12-26"]
     y-axis "stars" 25 --> 34
     line [26, 27, 28, 29, 30, 31, 32, 33, 32, 33, 33]
 ```
 
-2026-11-26 26 → 2026-12-25 33（+7）
+2026-11-27 26 → 2026-12-26 33（+7）
 
 
 ---

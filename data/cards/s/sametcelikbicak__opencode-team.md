@@ -1,6 +1,6 @@
 # sametcelikbicak/opencode-team
 
-⭐ 76 · PowerShell · MIT · 推送 2026-12-11 · [GitHub](https://github.com/sametcelikbicak/opencode-team) · [官网](https://sametcelikbicak.github.io/opencode-team/) · 个人维护
+⭐ 76 · PowerShell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sametcelikbicak/opencode-team) · [官网](https://sametcelikbicak.github.io/opencode-team/) · 个人维护
 
 **基于 opencode 的 14 角色 AI 软件团队流水线（构思到发布）**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sametcelikbicak/opencode-team 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-25"]
+    title "sametcelikbicak/opencode-team 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 71 --> 77
-    line [72, 73, 74, 73, 74, 75, 76]
+    line [72, 73, 74, 73, 74, 75, 76, 76]
 ```
 
-2026-11-26 72 → 2026-12-25 76（+4）
+2026-11-27 72 → 2026-12-26 76（+4）
 
 
 ---

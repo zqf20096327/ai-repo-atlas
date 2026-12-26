@@ -1,6 +1,6 @@
 # yzhao062/SUOD
 
-⭐ 396 · Python · BSD-2-Clause · 推送 2026-09-08 · [GitHub](https://github.com/yzhao062/SUOD) · [官网](https://www.andrew.cmu.edu/user/yuezhao2/papers/20-preprint-suod.pdf) · 个人维护
+⭐ 397 · Python · BSD-2-Clause · 推送 2026-09-08 · [GitHub](https://github.com/yzhao062/SUOD) · [官网](https://www.andrew.cmu.edu/user/yuezhao2/papers/20-preprint-suod.pdf) · 个人维护
 
 **大规模无监督异构异常检测加速框架（MLSys'21）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yzhao062/SUOD 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 393 --> 397
-    line [394, 395, 396, 396]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 393 --> 398
+    line [394, 395, 396, 397]
 ```
 
-2026-11-26 394 → 2026-12-25 396（+2）
+2026-11-27 394 → 2026-12-26 397（+3）
 
 
 ---

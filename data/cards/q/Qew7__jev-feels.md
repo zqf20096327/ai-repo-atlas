@@ -1,6 +1,6 @@
 # Qew7/jev-feels
 
-⭐ 21 · Ruby · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Qew7/jev-feels) · 个人维护
+⭐ 22 · Ruby · MIT · 推送 2026-10-12 · [GitHub](https://github.com/Qew7/jev-feels) · 个人维护
 
 **Ruby gem：用 #feels?/#decide/#score 做语义判定与 Rails 校验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Qew7/jev-feels 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

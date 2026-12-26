@@ -1,6 +1,6 @@
 # MakiLoop/hello-agent-memory
 
-⭐ 105 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/MakiLoop/hello-agent-memory) · [官网](https://makiloop.github.io/hello-agent-memory/) · 个人维护 · 中文 README
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/MakiLoop/hello-agent-memory) · [官网](https://makiloop.github.io/hello-agent-memory/) · 个人维护 · 中文 README
 
 **面向 Agent 开发者的开源记忆系统图解电子书，配实验**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MakiLoop/hello-agent-memory 星数(近 11 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 16 --> 113
-    line [24, 58, 86, 87, 93, 96, 98, 99, 103, 105, 105]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 16 --> 115
+    line [24, 58, 86, 87, 93, 96, 98, 99, 103, 105, 107]
 ```
 
-2026-12-13 24 → 2026-12-25 105（+81）
+2026-12-13 24 → 2026-12-26 107（+83）
 
 
 ---

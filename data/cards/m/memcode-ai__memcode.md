@@ -1,6 +1,6 @@
 # memcode-ai/memcode
 
-⭐ 23 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/memcode-ai/memcode) · [官网](https://memcode.ai/docs) · 组织维护
+⭐ 23 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/memcode-ai/memcode) · [官网](https://memcode.ai/docs) · 组织维护
 
 **给开发者的带持久仓库记忆的编码 Agent CLI**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "memcode-ai/memcode 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-17", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-17", "2026-12-20", "2026-12-26"]
     y-axis "stars" 19 --> 24
     line [20, 21, 22, 23, 23]
 ```
 
-2026-11-26 20 → 2026-12-25 23（+3）
+2026-11-27 20 → 2026-12-26 23（+3）
 
 
 ---

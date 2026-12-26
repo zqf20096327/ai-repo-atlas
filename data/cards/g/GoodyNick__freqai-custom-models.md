@@ -1,6 +1,6 @@
 # GoodyNick/freqai-custom-models
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
+⭐ 10 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/GoodyNick/freqai-custom-models) · [官网](https://www.freqtrade.io/en/stable/) · 个人维护
 
 **为 Freqtrade FreqAI 提供即拷即用的 LSTM/TCN 自定义模型文件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "GoodyNick/freqai-custom-models 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-03 10 → 2026-12-25 10（+0）
+2026-12-03 10 → 2026-12-26 10（+0）
 
 
 ---

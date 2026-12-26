@@ -1,6 +1,6 @@
 # ndrco/silero_openai_tts
 
-⭐ 12 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/ndrco/silero_openai_tts) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-02-25 · [GitHub](https://github.com/ndrco/silero_openai_tts) · 个人维护
 
 **为 OpenClaw 提供本地自托管、兼容 OpenAI/ElevenLabs API 的 TTS 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ndrco/silero_openai_tts 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [12, 11]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 11（-1）
 
 
 ---

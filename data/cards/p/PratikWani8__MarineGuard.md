@@ -1,6 +1,6 @@
 # PratikWani8/MarineGuard
 
-⭐ 18 · JavaScript · 推送 2026-11-09 · [GitHub](https://github.com/PratikWani8/MarineGuard) · 个人维护
+⭐ 17 · JavaScript · 推送 2026-11-09 · [GitHub](https://github.com/PratikWani8/MarineGuard) · 个人维护
 
 **面向海洋勘测清理团队的声呐图像水下垃圾与异常检测平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "PratikWani8/MarineGuard 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 16 --> 19
+    line [18, 17]
 ```
 
-2026-12-24 18 → 2026-12-25 18（+0）
+2026-12-24 18 → 2026-12-26 17（-1）
 
 
 ---

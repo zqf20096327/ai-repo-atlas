@@ -1,6 +1,6 @@
 # Extraltodeus/Skimmed_CFG
 
-⭐ 235 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/Extraltodeus/Skimmed_CFG) · 个人维护
+⭐ 236 · Python · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/Extraltodeus/Skimmed_CFG) · 个人维护
 
 **ComfyUI 节点集：抑制高 CFG 下的图像烧灼伪影**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Extraltodeus/Skimmed_CFG 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 234 --> 236
-    line [235, 235]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 234 --> 237
+    line [235, 236]
 ```
 
-2026-11-26 235 → 2026-12-25 235（+0）
+2026-11-27 235 → 2026-12-26 236（+1）
 
 
 ---

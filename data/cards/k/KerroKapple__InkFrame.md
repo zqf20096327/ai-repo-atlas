@@ -1,6 +1,6 @@
 # KerroKapple/InkFrame
 
-⭐ 31 · Dart · MIT · 推送 2026-12-22 · [GitHub](https://github.com/KerroKapple/InkFrame) · 个人维护 · 中文 README
+⭐ 31 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KerroKapple/InkFrame) · 个人维护 · 中文 README
 
 **本地优先的 AI 影视创作工作站，节点画布串联图像视频生成**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KerroKapple/InkFrame 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "KerroKapple/InkFrame 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 29 --> 32
-    line [30, 31]
+    line [30, 31, 31]
 ```
 
-2026-11-26 30 → 2026-12-25 31（+1）
+2026-11-27 30 → 2026-12-26 31（+1）
 
 
 ---

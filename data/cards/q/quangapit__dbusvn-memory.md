@@ -1,6 +1,6 @@
 # quangapit/dbusvn-memory
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/quangapit/dbusvn-memory) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/quangapit/dbusvn-memory) · 个人维护
 
 **给编程 Agent 提供跨会话长期记忆的插件与协议**
 
@@ -45,12 +45,12 @@ DBUSVN Memory 让编程 Agent 把决策、规则、偏好、已完成任务与�
 ```mermaid
 xychart-beta
     title "quangapit/dbusvn-memory 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 3（+0）
 
 
 ---

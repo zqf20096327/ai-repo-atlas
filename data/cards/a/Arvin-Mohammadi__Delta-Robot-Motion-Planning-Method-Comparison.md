@@ -1,6 +1,6 @@
 # Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison
 
-⭐ 15 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison) · 个人维护
+⭐ 16 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison) · [官网](https://arxiv.org/html/2612.33169v1) · 个人维护
 
 **Delta 并联机器人轨迹规划方法的实验对比研究**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-23", "2026-12-26"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-23 15 → 2026-12-25 15（+0）
+2026-12-23 15 → 2026-12-26 16（+1）
 
 
 ---

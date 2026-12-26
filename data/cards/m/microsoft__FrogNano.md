@@ -1,6 +1,6 @@
 # microsoft/FrogNano
 
-⭐ 36 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/FrogNano) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/FrogNano) · 组织维护
 
 **4B 编码智能体的运行框架与评测工具，跑在 Kubernetes 沙箱**
 
@@ -44,13 +44,13 @@ FrogNano 是基于 Qwen3.5-4B 的紧凑编码智能体，本仓库提供其 Leaf
 
 ```mermaid
 xychart-beta
-    title "microsoft/FrogNano 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 31 --> 37
-    line [32, 33, 35, 36]
+    title "microsoft/FrogNano 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 38
+    line [32, 33, 35, 36, 37]
 ```
 
-2026-11-26 32 → 2026-12-25 36（+4）
+2026-11-27 32 → 2026-12-26 37（+5）
 
 
 ---

@@ -41,6 +41,18 @@ Embercast 持续读取 Bluesky firehose 与 Wikipedia 编辑流，将帖子嵌�
 > L84:  **rising**, and a local LLM (`qwen3:8b`) gives it a title, summary, kind
 > L90: 6. **Publish.** The web server lays out the open events as a newspaper
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jrniemiec/embercast 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-25 5 → 2026-12-26 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b0d27ded72e4` · [字段定义](../../DATASET.md)*

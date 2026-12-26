@@ -41,6 +41,18 @@
 > L3: 用 iSlide 模板或公司自有模板，把大纲和资料做成可编辑的 PowerPoint。
 > L19: 指南提供 `npx` 安装和 GitHub Releases ZIP 安装两种方式。你的 Agent 需要能运行 Node.js 22 LTS 或更新的兼容版本、访问 iSlide 并创建 PowerPoint 文件。安装后的 S
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "islide-team/skills 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b96512b334b9` · [字段定义](../../DATASET.md)*

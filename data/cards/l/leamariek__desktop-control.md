@@ -1,6 +1,6 @@
 # leamariek/desktop-control
 
-⭐ 13 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/leamariek/desktop-control) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leamariek/desktop-control) · 个人维护
 
 **用 Claude/Codex/Grok 操控 Windows/Linux 桌面应用的开源工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "leamariek/desktop-control 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-12-18 12 → 2026-12-25 13（+1）
+2026-12-18 12 → 2026-12-26 13（+1）
 
 
 ---

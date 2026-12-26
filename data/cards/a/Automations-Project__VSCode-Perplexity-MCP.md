@@ -45,13 +45,13 @@ Monorepo 形态提供两种交付：VS Code 原生扩展（内嵌 MCP 守护进�
 
 ```mermaid
 xychart-beta
-    title "Automations-Project/VSCode-Perplexity-MCP 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 78 --> 82
-    line [79, 80, 81, 81]
+    title "Automations-Project/VSCode-Perplexity-MCP 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 79 --> 82
+    line [80, 81, 81]
 ```
 
-2026-11-26 79 → 2026-12-25 81（+2）
+2026-11-27 80 → 2026-12-26 81（+1）
 
 
 ---

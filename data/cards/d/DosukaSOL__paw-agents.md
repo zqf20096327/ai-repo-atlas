@@ -44,13 +44,13 @@ TypeScript 编写的自主 AI agent 运行框架：将自然语言经 INTENT→P
 
 ```mermaid
 xychart-beta
-    title "DosukaSOL/paw-agents 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "DosukaSOL/paw-agents 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 21 --> 24
-    line [23, 22]
+    line [23, 22, 22]
 ```
 
-2026-11-26 23 → 2026-12-25 22（-1）
+2026-11-27 23 → 2026-12-26 22（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mogurt/ComfyDownloader
 
-⭐ 33 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mogurt/ComfyDownloader) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-09-30 · [GitHub](https://github.com/mogurt/ComfyDownloader) · 个人维护 · 中文 README
 
 **为 ComfyUI 用户下载与管理 AI 模型的跨平台桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mogurt/ComfyDownloader 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 32 --> 37
-    line [36, 33, 33]
+    line [36, 33, 34]
 ```
 
-2026-11-26 36 → 2026-12-25 33（-3）
+2026-11-27 36 → 2026-12-26 34（-2）
 
 
 ---

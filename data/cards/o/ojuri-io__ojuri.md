@@ -1,6 +1,6 @@
 # ojuri-io/ojuri
 
-⭐ 13 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ojuri-io/ojuri) · [官网](https://ojuri.io) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-09-29 · [GitHub](https://github.com/ojuri-io/ojuri) · [官网](https://ojuri.io) · 个人维护
 
 **自托管多智能体欺诈检测：实时交易判定与 LLM 调查**
 
@@ -47,12 +47,12 @@ Ojuri 是可完全自托管的开源支付欺诈检测系统：调用 /v1/predic
 ```mermaid
 xychart-beta
     title "ojuri-io/ojuri 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

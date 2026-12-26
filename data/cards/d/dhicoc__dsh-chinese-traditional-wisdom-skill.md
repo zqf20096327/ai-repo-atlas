@@ -1,6 +1,6 @@
 # dhicoc/dsh-chinese-traditional-wisdom-skill
 
-⭐ 74 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill) · 个人维护 · 中文 README
+⭐ 75 · TypeScript · 推送 2026-12-16 · [GitHub](https://github.com/dhicoc/dsh-chinese-traditional-wisdom-skill) · 个人维护 · 中文 README
 
 **给 dsh 用户的中华传统智慧咨询插件：八字/紫微/六爻等本地排盘**
 
@@ -44,13 +44,13 @@ DeepSeek Harness（dsh）的 Cordis 插件，将「玄枢」中华传统智慧 S
 
 ```mermaid
 xychart-beta
-    title "dhicoc/dsh-chinese-traditional-wisdom-skill 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 66 --> 75
-    line [67, 69, 70, 71, 72, 73, 74]
+    title "dhicoc/dsh-chinese-traditional-wisdom-skill 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-17", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 66 --> 76
+    line [67, 69, 70, 71, 72, 73, 74, 75]
 ```
 
-2026-11-26 67 → 2026-12-25 74（+7）
+2026-11-27 67 → 2026-12-26 75（+8）
 
 
 ---

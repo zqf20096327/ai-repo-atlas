@@ -1,6 +1,6 @@
 # valvo2999/chatgpt-jailbreak
 
-⭐ 39 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/valvo2999/chatgpt-jailbreak) · [官网](https://gpt-jailbreak.online) · 个人维护
+⭐ 38 · MIT · 推送 2026-12-11 · [GitHub](https://github.com/valvo2999/chatgpt-jailbreak) · [官网](https://gpt-jailbreak.online) · 个人维护
 
 **面向大众的 ChatGPT 越狱与提示注入科普教育指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "valvo2999/chatgpt-jailbreak 星数(近 3 点)"
-    x-axis ["2026-12-13", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 38 --> 41
-    line [40, 39, 39]
+    x-axis ["2026-12-13", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 37 --> 41
+    line [40, 39, 38]
 ```
 
-2026-12-13 40 → 2026-12-25 39（-1）
+2026-12-13 40 → 2026-12-26 38（-2）
 
 
 ---

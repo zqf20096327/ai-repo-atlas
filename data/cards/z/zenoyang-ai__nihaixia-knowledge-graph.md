@@ -1,6 +1,6 @@
 # zenoyang-ai/nihaixia-knowledge-graph
 
-⭐ 108 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) · [官网](https://www.nihaixia-knowledge.xyz) · 个人维护 · 中文 README
+⭐ 109 · JavaScript · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/zenoyang-ai/nihaixia-knowledge-graph) · [官网](https://www.nihaixia-knowledge.xyz) · 个人维护 · 中文 README
 
 **给中医学习者与 AI 用户的倪海厦人纪/天纪知识图谱资料库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zenoyang-ai/nihaixia-knowledge-graph 星数(近 8 点)"
-    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 101 --> 109
-    line [102, 103, 104, 105, 106, 107, 108, 108]
+    x-axis ["2026-11-22", "2026-11-23", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-19", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 101 --> 110
+    line [102, 103, 104, 105, 106, 107, 108, 109]
 ```
 
-2026-11-22 102 → 2026-12-25 108（+6）
+2026-11-22 102 → 2026-12-26 109（+7）
 
 
 ---

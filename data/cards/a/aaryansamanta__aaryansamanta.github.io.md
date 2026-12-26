@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aaryansamanta/aaryansamanta.github.io 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "aaryansamanta/aaryansamanta.github.io 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 317 --> 320
-    line [319, 318]
+    line [319, 318, 318]
 ```
 
-2026-11-26 319 → 2026-12-25 318（-1）
+2026-11-27 319 → 2026-12-26 318（-1）
 
 
 ---

@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vcache-project/vCache 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 84 --> 87
-    line [85, 86, 86]
+    title "vcache-project/vCache 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 85 --> 87
+    line [86, 86]
 ```
 
-2026-11-26 85 → 2026-12-25 86（+1）
+2026-11-27 86 → 2026-12-26 86（+0）
 
 
 ---

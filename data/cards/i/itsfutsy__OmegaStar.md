@@ -1,6 +1,6 @@
 # itsfutsy/OmegaStar
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
+⭐ 22 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/itsfutsy/OmegaStar) · [官网](https://abramindustries.com/#omega-star) · 个人维护
 
 **围绕 Claude Code 组织 AI 员工与流程的个人公司桌面应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "itsfutsy/OmegaStar 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
-    y-axis "stars" 18 --> 22
-    line [19, 21, 21]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
+    y-axis "stars" 18 --> 23
+    line [19, 21, 22]
 ```
 
-2026-11-26 19 → 2026-12-25 21（+2）
+2026-11-27 19 → 2026-12-26 22（+3）
 
 
 ---

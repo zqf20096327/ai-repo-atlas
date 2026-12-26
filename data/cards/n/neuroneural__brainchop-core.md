@@ -1,6 +1,6 @@
 # neuroneural/brainchop-core
 
-⭐ 18 · C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
+⭐ 18 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/neuroneural/brainchop-core) · [官网](https://brainchop.org) · 组织维护
 
 **神经影像脑分割与颅骨剥离工具，供桌面/集群/浏览器使用**
 
@@ -46,13 +46,13 @@ brainchop-core 提供 3D 脑部分割与颅骨剥离能力，内嵌五个编译�
 
 ```mermaid
 xychart-beta
-    title "neuroneural/brainchop-core 星数(近 9 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "neuroneural/brainchop-core 星数(近 10 点)"
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 19
-    line [4, 7, 10, 11, 12, 13, 16, 17, 18]
+    line [4, 7, 10, 11, 12, 13, 16, 17, 18, 18]
 ```
 
-2026-12-03 4 → 2026-12-25 18（+14）
+2026-12-03 4 → 2026-12-26 18（+14）
 
 
 ---

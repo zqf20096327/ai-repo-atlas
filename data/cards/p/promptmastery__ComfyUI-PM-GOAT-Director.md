@@ -1,6 +1,6 @@
 # promptmastery/ComfyUI-PM-GOAT-Director
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
+⭐ 41 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
 
 **ComfyUI 分镜面板：逐段生成无限长 MiniMax H3 一镜到底视频**
 
@@ -40,6 +40,18 @@
 > L3: A storyboard desk for endless one-take MiniMax H3 videos (30 s, 60 s and longer), built on
 > L54: - **▶ Make** makes the selected segment and waits for you. **🎲 Re-roll** remakes it with a new seed (the old
 > L66: **🐐 PM GOAT Director** builds the current segment's Reference to Video conditioning and AV latent itself (so the
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "promptmastery/ComfyUI-PM-GOAT-Director 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 43
+    line [18, 41]
+```
+
+2026-12-25 18 → 2026-12-26 41（+23）
 
 
 ---

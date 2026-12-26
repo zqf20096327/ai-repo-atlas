@@ -1,6 +1,6 @@
 # OpenDataBox/OpenCook
 
-⭐ 33 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/OpenDataBox/OpenCook) · [官网](https://code4db.github.io/hi-opencook/) · 组织维护
 
 **为编码 agent 提供项目级个性化层：技能、记忆与自纠流程**
 
@@ -46,12 +46,12 @@ OpenCook 是包裹现有编码 agent 的个性化层，提供三个项目本地�
 ```mermaid
 xychart-beta
     title "OpenDataBox/OpenCook 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 29 --> 34
-    line [31, 30, 33, 33]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 29 --> 35
+    line [31, 30, 33, 34]
 ```
 
-2026-11-26 31 → 2026-12-25 33（+2）
+2026-11-27 31 → 2026-12-26 34（+3）
 
 
 ---

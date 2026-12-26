@@ -45,12 +45,12 @@ ALEA 研究所维护的 KL3M 训练数据工程：提供从 PACER/RECAP、SEC ED
 ```mermaid
 xychart-beta
     title "alea-institute/kl3m-data 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-26 22 → 2026-12-25 22（+0）
+2026-11-27 22 → 2026-12-26 22（+0）
 
 
 ---

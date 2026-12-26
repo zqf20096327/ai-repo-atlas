@@ -1,6 +1,6 @@
 # IvenKooLab/minimax-h3-turing
 
-⭐ 34 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
+⭐ 35 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/IvenKooLab/minimax-h3-turing) · 个人维护 · 中文 README
 
 **在 2080Ti 22G 上本地运行 MiniMax H3 视频生成的实测手册**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "IvenKooLab/minimax-h3-turing 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 26 --> 35
-    line [27, 28, 29, 31, 32, 33, 34, 34]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 26 --> 36
+    line [27, 28, 29, 31, 32, 33, 34, 35]
 ```
 
-2026-11-26 27 → 2026-12-25 34（+7）
+2026-11-27 27 → 2026-12-26 35（+8）
 
 
 ---

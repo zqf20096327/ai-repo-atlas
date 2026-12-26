@@ -42,13 +42,13 @@ Machine Learning for Humans 一书的中文翻译项目，由飞龙等译者完�
 
 ```mermaid
 xychart-beta
-    title "Kivy-CN/ml-for-humans-zh 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    title "Kivy-CN/ml-for-humans-zh 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 254 --> 257
-    line [255, 256]
+    line [255, 256, 256]
 ```
 
-2026-12-23 255 → 2026-12-25 256（+1）
+2026-12-23 255 → 2026-12-26 256（+1）
 
 
 ---

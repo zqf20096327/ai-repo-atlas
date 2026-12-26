@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-skills
 
-⭐ 166 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langsmith-skills) · 组织维护
+⭐ 167 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/langchain-ai/langsmith-skills) · 组织维护
 
 **已弃置的 LangSmith agent 技能集，迁移指引指向 langchain-skills**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "langchain-ai/langsmith-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 165 --> 167
-    line [166, 166]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 165 --> 168
+    line [166, 167]
 ```
 
-2026-11-26 166 → 2026-12-25 166（+0）
+2026-11-27 166 → 2026-12-26 167（+1）
 
 
 ---

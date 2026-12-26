@@ -40,6 +40,18 @@
 > L3: Serve sfxnz/GLM-5.3-Flash-EXL3-4bpw across two NVIDIA DGX Spark (GB10, `sm_121`) nodes at tensor parallel 2 over the
 > L10: ./run.sh     # http://<head>:8000/v1, model glm-5.3-flash
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfxnz/GLM-5.3-Flash-EXL3-4bpw-TensorFold-2x-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-25 10 → 2026-12-26 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `17ee77c004af` · [字段定义](../../DATASET.md)*

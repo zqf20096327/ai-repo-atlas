@@ -1,6 +1,6 @@
 # ammaarkhosa/AeroGuard_AI
 
-⭐ 3 · Python · 推送 2026-12-11 · [GitHub](https://github.com/ammaarkhosa/AeroGuard_AI) · 个人维护
+⭐ 4 · Python · 推送 2026-12-11 · [GitHub](https://github.com/ammaarkhosa/AeroGuard_AI) · 个人维护
 
 **航空发动机剩余寿命预测研究原型：RUL 估计与健康分类仪表盘**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ammaarkhosa/AeroGuard_AI 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-13", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-13 3 → 2026-12-25 3（+0）
+2026-12-13 3 → 2026-12-26 4（+1）
 
 
 ---

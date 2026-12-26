@@ -1,6 +1,6 @@
 # NeelM0906/Mference
 
-⭐ 133 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
+⭐ 133 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NeelM0906/Mference) · [官网](https://neelm0906.github.io/Mference/) · 个人维护
 
 **在 Mac 本地运行的私人 AI 助手：对话、文件检索、邮件、日历与笔记**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NeelM0906/Mference 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-25"]
+    title "NeelM0906/Mference 星数(近 6 点)"
+    x-axis ["2026-12-05", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-25", "2026-12-26"]
     y-axis "stars" 129 --> 135
-    line [130, 131, 133, 134, 133]
+    line [130, 131, 133, 134, 133, 133]
 ```
 
-2026-12-05 130 → 2026-12-25 133（+3）
+2026-12-05 130 → 2026-12-26 133（+3）
 
 
 ---

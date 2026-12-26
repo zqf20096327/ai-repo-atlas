@@ -1,6 +1,6 @@
 # Koloyaaa/academic-translation-toolkit
 
-⭐ 183 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Koloyaaa/academic-translation-toolkit) · 个人维护 · 中文 README
+⭐ 183 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Koloyaaa/academic-translation-toolkit) · 个人维护 · 中文 README
 
 **面向留学生的外文讲义翻译 Skill 工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Koloyaaa/academic-translation-toolkit 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "Koloyaaa/academic-translation-toolkit 星数(近 9 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 166 --> 184
-    line [167, 168, 169, 172, 174, 177, 179, 183]
+    line [167, 168, 169, 172, 174, 177, 179, 183, 183]
 ```
 
-2026-12-16 167 → 2026-12-25 183（+16）
+2026-12-16 167 → 2026-12-26 183（+16）
 
 
 ---

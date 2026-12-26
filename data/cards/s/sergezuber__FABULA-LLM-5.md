@@ -1,6 +1,6 @@
 # sergezuber/FABULA-LLM-5
 
-⭐ 82 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/sergezuber/FABULA-LLM-5) · [官网](https://github.com/sergezuber/FABULA-LLM-5/blob/main/docs/spec/verified-autonomy-receipt-v0.2.md) · 个人维护 · 中文 README
+⭐ 83 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/sergezuber/FABULA-LLM-5) · [官网](https://github.com/sergezuber/FABULA-LLM-5/blob/main/docs/spec/verified-autonomy-receipt-v0.2.md) · 个人维护 · 中文 README
 
 **本地优先编码 agent：测试全绿才结束并生成可回放收据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sergezuber/FABULA-LLM-5 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 81 --> 83
-    line [82, 82]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 81 --> 84
+    line [82, 83]
 ```
 
-2026-11-26 82 → 2026-12-25 82（+0）
+2026-11-27 82 → 2026-12-26 83（+1）
 
 
 ---

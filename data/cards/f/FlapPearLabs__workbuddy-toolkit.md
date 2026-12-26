@@ -1,6 +1,6 @@
 # FlapPearLabs/workbuddy-toolkit
 
-⭐ 57 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/FlapPearLabs/workbuddy-toolkit) · 组织维护 · 中文 README
+⭐ 58 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/FlapPearLabs/workbuddy-toolkit) · 组织维护 · 中文 README
 
 **WorkBuddy 多账号管理与自动签到工具集（本地旁路 CLI）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "FlapPearLabs/workbuddy-toolkit 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 50 --> 58
-    line [51, 52, 53, 54, 55, 54, 55, 56, 57]
+    title "FlapPearLabs/workbuddy-toolkit 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 50 --> 59
+    line [51, 52, 53, 54, 55, 54, 55, 56, 57, 58]
 ```
 
-2026-11-26 51 → 2026-12-25 57（+6）
+2026-11-27 51 → 2026-12-26 58（+7）
 
 
 ---

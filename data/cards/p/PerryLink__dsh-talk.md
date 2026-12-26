@@ -1,6 +1,6 @@
 # PerryLink/dsh-talk
 
-⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-talk) · [官网](https://www.npmjs.com/package/dsh-talk) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 加语音闭环的插件：说话转文字、回复朗读、开口打断**
 
@@ -45,12 +45,12 @@ dsh-talk 是 DSH Web UI 的社区插件，通过 `dsh plugin` 命令安装，为
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-talk 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-26 23 → 2026-12-25 22（-1）
+2026-11-27 23 → 2026-12-26 22（-1）
 
 
 ---

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "daimonionnn/amd-vega-rocm-vulkan-llm-toolkit 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 24, 25, 25]
+    title "daimonionnn/amd-vega-rocm-vulkan-llm-toolkit 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25, 25]
 ```
 
-2026-11-26 21 → 2026-12-25 25（+4）
+2026-11-27 22 → 2026-12-26 25（+3）
 
 
 ---

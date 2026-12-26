@@ -1,6 +1,6 @@
 # francemazzi/worldsim
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/francemazzi/worldsim) · [官网](https://francemazzi.github.io/worldsim/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/francemazzi/worldsim) · [官网](https://francemazzi.github.io/worldsim/) · 个人维护
 
 **给开发者在 Node.js 中运行多智能体社会模拟的引擎**
 
@@ -45,12 +45,12 @@ WorldSim 是面向 Node.js/TypeScript 的可嵌入多智能体模拟引擎，无
 ```mermaid
 xychart-beta
     title "francemazzi/worldsim 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

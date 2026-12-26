@@ -1,6 +1,6 @@
 # databrickslabs/dbx
 
-⭐ 468 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/databrickslabs/dbx) · [官网](https://dbx.readthedocs.io) · 组织维护
+⭐ 467 · Python · NOASSERTION · 推送 2026-03-27 · [GitHub](https://github.com/databrickslabs/dbx) · [官网](https://dbx.readthedocs.io) · 组织维护
 
 **Databricks 工作流开发与部署的 CLI 工具（已停止维护）**
 
@@ -44,12 +44,12 @@ dbx 是 Databricks Labs 推出的命令行工具，用于在多环境间简化 D
 ```mermaid
 xychart-beta
     title "databrickslabs/dbx 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-24", "2026-12-26"]
     y-axis "stars" 466 --> 469
-    line [468, 467, 468, 468]
+    line [468, 467, 468, 467]
 ```
 
-2026-11-26 468 → 2026-12-25 468（+0）
+2026-11-27 468 → 2026-12-26 467（-1）
 
 
 ---

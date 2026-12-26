@@ -1,6 +1,6 @@
 # Oathbreaker-AI/oathbreaker-mcp
 
-⭐ 9 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Oathbreaker-AI/oathbreaker-mcp) · [官网](https://oathbreaker.ai/agents/mcp) · 组织维护
+⭐ 9 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Oathbreaker-AI/oathbreaker-mcp) · [官网](https://oathbreaker.ai/agents/mcp) · 组织维护
 
 **让 MCP 客户端调用 Oathbreaker 无审查模型的安全研究 MCP server**
 
@@ -46,12 +46,12 @@ Oathbreaker 的 MCP server，提供 ask、list_models、get_balance 三个工具
 ```mermaid
 xychart-beta
     title "Oathbreaker-AI/oathbreaker-mcp 星数(近 5 点)"
-    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-30", "2026-12-03", "2026-12-15", "2026-12-16", "2026-12-26"]
     y-axis "stars" 2 --> 10
     line [3, 4, 6, 9, 9]
 ```
 
-2026-11-30 3 → 2026-12-25 9（+6）
+2026-11-30 3 → 2026-12-26 9（+6）
 
 
 ---

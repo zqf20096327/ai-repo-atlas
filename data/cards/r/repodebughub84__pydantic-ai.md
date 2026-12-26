@@ -1,6 +1,6 @@
 # repodebughub84/pydantic-ai
 
-⭐ 184 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/repodebughub84/pydantic-ai) · [官网](https://repodebughub84.github.io/pydantic-ai/) · 组织维护
+⭐ 263 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/repodebughub84/pydantic-ai) · [官网](https://repodebughub84.github.io/pydantic-ai/) · 组织维护
 
 **为开发者构建类型安全结构化输出的 Python agent 框架**
 
@@ -44,13 +44,13 @@ Pydantic AI 是一个 Python agent 框架，用于构建由 LLM 驱动的应用�
 
 ```mermaid
 xychart-beta
-    title "repodebughub84/pydantic-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 197
-    line [49, 184]
+    title "repodebughub84/pydantic-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 284
+    line [49, 184, 263]
 ```
 
-2026-12-24 49 → 2026-12-25 184（+135）
+2026-12-24 49 → 2026-12-26 263（+214）
 
 
 ---

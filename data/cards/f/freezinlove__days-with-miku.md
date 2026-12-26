@@ -1,6 +1,6 @@
 # freezinlove/days-with-miku
 
-⭐ 64 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/freezinlove/days-with-miku) · 个人维护 · 中文 README
+⭐ 77 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/freezinlove/days-with-miku) · 个人维护 · 中文 README
 
 **Windows 桌面上的初音未来 AI 伙伴：聊天、专注、代办开发任务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "freezinlove/days-with-miku 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 69
-    line [7, 27, 39, 45, 56, 64]
+    title "freezinlove/days-with-miku 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 84
+    line [7, 27, 39, 45, 56, 64, 77]
 ```
 
-2026-12-20 7 → 2026-12-25 64（+57）
+2026-12-20 7 → 2026-12-26 77（+70）
 
 
 ---

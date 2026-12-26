@@ -1,6 +1,6 @@
 # ZhiningLiu1998/imbalanced-ensemble
 
-⭐ 428 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
+⭐ 428 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZhiningLiu1998/imbalanced-ensemble) · [官网](https://imbalanced-ensemble.readthedocs.io) · 个人维护 · 中文 README
 
 **类别不平衡/长尾分类的集成学习 Python 工具库**
 
@@ -45,12 +45,12 @@ IMBENS（导入名 imbens）是面向类别不平衡学习的 Python 库，支�
 ```mermaid
 xychart-beta
     title "ZhiningLiu1998/imbalanced-ensemble 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-17", "2026-12-26"]
     y-axis "stars" 426 --> 429
     line [428, 427, 428, 428]
 ```
 
-2026-11-26 428 → 2026-12-25 428（+0）
+2026-11-27 428 → 2026-12-26 428（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # redstardeploy137/turbopuffer
 
-⭐ 175 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/redstardeploy137/turbopuffer) · [官网](https://redstardeploy137.github.io/turbopuffer/) · 个人维护
+⭐ 265 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/redstardeploy137/turbopuffer) · [官网](https://redstardeploy137.github.io/turbopuffer/) · 个人维护
 
 **面向 Turbopuffer 用户的访谈式参考页面（Windows 版）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "redstardeploy137/turbopuffer 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 27 --> 188
-    line [40, 175]
+    title "redstardeploy137/turbopuffer 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 287
+    line [40, 175, 265]
 ```
 
-2026-12-24 40 → 2026-12-25 175（+135）
+2026-12-24 40 → 2026-12-26 265（+225）
 
 
 ---

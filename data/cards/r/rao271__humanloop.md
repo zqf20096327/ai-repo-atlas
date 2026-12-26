@@ -1,6 +1,6 @@
 # rao271/humanloop
 
-⭐ 179 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rao271/humanloop) · [官网](https://rao271.github.io/humanloop/) · 个人维护
+⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rao271/humanloop) · [官网](https://rao271.github.io/humanloop/) · 个人维护
 
 **面向 ML 工程师的 Humanloop 提示词版本管理与 LLM 评估参考页面**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rao271/humanloop 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 44 --> 191
-    line [56, 179]
+    title "rao271/humanloop 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 36 --> 281
+    line [56, 179, 261]
 ```
 
-2026-12-24 56 → 2026-12-25 179（+123）
+2026-12-24 56 → 2026-12-26 261（+205）
 
 
 ---

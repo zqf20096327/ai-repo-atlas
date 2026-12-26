@@ -1,6 +1,6 @@
 # wyc-dev/MATS
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-09-20 · [GitHub](https://github.com/wyc-dev/MATS) · [官网](https://mats.trading/) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wyc-dev/MATS) · [官网](https://mats.trading/) · 个人维护 · 中文 README
 
 **自进化加密量化交易系统：9 个 AI agent 辩论并执行每笔交易**
 
@@ -46,12 +46,12 @@ TypeScript 编写的自动化量化交易系统，面向 Hyperliquid 交易：LL
 ```mermaid
 xychart-beta
     title "wyc-dev/MATS 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 19 --> 22
+    line [21, 20]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 20（-1）
 
 
 ---

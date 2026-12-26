@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lvchuandong/Awesome-Multi-Camera-3D-Occupancy-Prediction 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
     y-axis "stars" 252 --> 255
     line [253, 254, 254]
 ```
 
-2026-11-26 253 → 2026-12-25 254（+1）
+2026-11-27 253 → 2026-12-26 254（+1）
 
 
 ---

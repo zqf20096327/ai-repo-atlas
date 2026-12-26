@@ -1,6 +1,6 @@
 # robotgamedevelopers/inky
 
-⭐ 25 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
+⭐ 25 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/robotgamedevelopers/inky) · 组织维护
 
 **面向 Apple M5 的 Inkling 2 Mini 本地推理工具**
 
@@ -44,12 +44,12 @@ inky 是针对 Apple M5 Mac 优化的 Inkling 2 Mini 本地推理程序，通过
 ```mermaid
 xychart-beta
     title "robotgamedevelopers/inky 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-26"]
     y-axis "stars" 7 --> 26
     line [8, 10, 13, 14, 19, 20, 21, 24, 25, 25]
 ```
 
-2026-11-26 8 → 2026-12-25 25（+17）
+2026-11-26 8 → 2026-12-26 25（+17）
 
 
 ---

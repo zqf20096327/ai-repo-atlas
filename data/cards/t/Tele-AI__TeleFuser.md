@@ -1,6 +1,6 @@
 # Tele-AI/TeleFuser
 
-⭐ 39 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tele-AI/TeleFuser) · [官网](https://tele-ai.github.io/TeleFuser/) · 组织维护 · 中文 README
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Tele-AI/TeleFuser) · [官网](https://tele-ai.github.io/TeleFuser/) · 组织维护 · 中文 README
 
 **面向世界模型与多模态生成的流式推理服务框架**
 
@@ -46,13 +46,13 @@ TeleFuser 是面向实时世界模型与多模态生成的开源流式推理与�
 
 ```mermaid
 xychart-beta
-    title "Tele-AI/TeleFuser 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-25"]
-    y-axis "stars" 35 --> 40
-    line [36, 37, 38, 39]
+    title "Tele-AI/TeleFuser 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 35 --> 41
+    line [36, 37, 38, 39, 40]
 ```
 
-2026-11-26 36 → 2026-12-25 39（+3）
+2026-11-27 36 → 2026-12-26 40（+4）
 
 
 ---

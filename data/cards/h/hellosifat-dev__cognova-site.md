@@ -1,6 +1,6 @@
 # hellosifat-dev/cognova-site
 
-⭐ 3 · HTML · MIT · 推送 2026-11-23 · [GitHub](https://github.com/hellosifat-dev/cognova-site) · [官网](https://cognova.sifat.codes) · 个人维护
+⭐ 3 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hellosifat-dev/cognova-site) · [官网](https://cognova.sifat.codes) · 个人维护
 
 **Bangla 优先语言模型家族 CogNova 的展示网站**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "hellosifat-dev/cognova-site 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-25 3（+0）
+2026-12-14 3 → 2026-12-26 3（+0）
 
 
 ---

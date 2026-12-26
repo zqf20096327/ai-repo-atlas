@@ -1,6 +1,6 @@
 # phibrowser/phibrowser-win
 
-⭐ 80 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/phibrowser/phibrowser-win) · [官网](https://phibrowser.com) · 组织维护
+⭐ 81 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/phibrowser/phibrowser-win) · [官网](https://phibrowser.com) · 组织维护
 
 **面向 Windows 用户的本地优先原生 Chromium 浏览器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "phibrowser/phibrowser-win 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 72 --> 81
-    line [73, 74, 75, 79, 80]
+    title "phibrowser/phibrowser-win 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 72 --> 82
+    line [73, 74, 75, 79, 80, 81]
 ```
 
-2026-12-16 73 → 2026-12-25 80（+7）
+2026-12-16 73 → 2026-12-26 81（+8）
 
 
 ---

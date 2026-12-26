@@ -46,12 +46,12 @@ Keeper Secrets Manager 的 MCP 服务器实现，在 AI 语言模型（如 Claud
 ```mermaid
 xychart-beta
     title "Keeper-Security/keeper-mcp-golang-docker 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

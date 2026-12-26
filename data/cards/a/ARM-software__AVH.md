@@ -45,12 +45,12 @@ Arm 官方仓库，提供 Fixed Virtual Platform（FVP）仿真的开发者资�
 ```mermaid
 xychart-beta
     title "ARM-software/AVH 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-26 57 → 2026-12-25 57（+0）
+2026-11-27 57 → 2026-12-26 57（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # wikieden/EmbodiedRT
 
-⭐ 197 · Rust · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
+⭐ 198 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
 
 **面向具身智能的 Rust 推理框架与确定性运行时**
 
@@ -40,6 +40,18 @@
 > L10: - **What `EmbodiedRT` IS**: A general-purpose, model-agnostic **embodied inference framework, deterministic runtime
 > L13: `EmbodiedRT` bridges the gap between cloud LLM serving engines (`vLLM` / `SGLang`), static single-graph compilers (
 > L27: 5. **Pure-Rust Default, Pluggable Hardware Backends**
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wikieden/EmbodiedRT 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 196 --> 199
+    line [197, 198]
+```
+
+2026-12-25 197 → 2026-12-26 198（+1）
 
 
 ---

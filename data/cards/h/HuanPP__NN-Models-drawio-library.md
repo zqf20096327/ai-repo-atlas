@@ -1,6 +1,6 @@
 # HuanPP/NN-Models-drawio-library
 
-⭐ 65 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/HuanPP/NN-Models-drawio-library) · 个人维护
+⭐ 66 · Python · MIT · 推送 2026-11-04 · [GitHub](https://github.com/HuanPP/NN-Models-drawio-library) · 个人维护
 
 **159 个 draw.io 神经网络架构模板，供论文绘图使用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "HuanPP/NN-Models-drawio-library 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 54 --> 66
-    line [55, 58, 59, 60, 61, 63, 65]
+    title "HuanPP/NN-Models-drawio-library 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 54 --> 67
+    line [55, 58, 59, 60, 61, 63, 65, 66]
 ```
 
-2026-11-26 55 → 2026-12-25 65（+10）
+2026-11-27 55 → 2026-12-26 66（+11）
 
 
 ---

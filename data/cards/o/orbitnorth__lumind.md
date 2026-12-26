@@ -41,6 +41,18 @@ TypeScript 编写的本地优先 agent 记忆控制层：以 append-only SQLite 
 > L4:  An append-only ledger, a context compiler with a manifest for every read, and an MCP server.
 > L66: |Interfaces|TypeScript SDK (`get`, `history`, `redact`, `health`, ledger `export`), MCP server over stdio (10 tools
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "orbitnorth/lumind 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-25 11 → 2026-12-26 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `e3242c9c00eb` · [字段定义](../../DATASET.md)*

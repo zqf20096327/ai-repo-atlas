@@ -1,6 +1,6 @@
 # launchapp-dev/awesome-ai-coding-tools
 
-⭐ 13 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/launchapp-dev/awesome-ai-coding-tools) · [官网](https://launchapp.dev) · 组织维护
+⭐ 13 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/launchapp-dev/awesome-ai-coding-tools) · [官网](https://launchapp.dev) · 组织维护
 
 **AI 编程工具策展清单：编辑器、Agent、代码审查、测试等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "launchapp-dev/awesome-ai-coding-tools 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-15", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [13, 12, 13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

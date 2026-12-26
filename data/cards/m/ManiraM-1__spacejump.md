@@ -1,6 +1,6 @@
 # ManiraM-1/spacejump
 
-⭐ 34 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
+⭐ 36 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
 
 **语音操控 Android 手机的 AI agent：一句话自动点击输入**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ManiraM-1/spacejump 星数(近 4 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 18 --> 35
-    line [19, 25, 32, 34]
+    title "ManiraM-1/spacejump 星数(近 5 点)"
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 37
+    line [19, 25, 32, 34, 36]
 ```
 
-2026-12-21 19 → 2026-12-25 34（+15）
+2026-12-21 19 → 2026-12-26 36（+17）
 
 
 ---

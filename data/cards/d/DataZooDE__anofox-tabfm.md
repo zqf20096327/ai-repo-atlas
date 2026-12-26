@@ -1,6 +1,6 @@
 # DataZooDE/anofox-tabfm
 
-⭐ 11 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/DataZooDE/anofox-tabfm) · 组织维护
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DataZooDE/anofox-tabfm) · 组织维护
 
 **在 DuckDB 中用 SQL 调用表格基础模型做零样本分类与回归**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DataZooDE/anofox-tabfm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # mattoddie/unifi-mcp
 
-⭐ 10 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mattoddie/unifi-mcp) · [官网](https://mcp.mattoddie.dev/unifi/) · 个人维护
+⭐ 10 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mattoddie/unifi-mcp) · [官网](https://mcp.mattoddie.dev/unifi/) · 个人维护
 
 **MCP server：让 Claude 等 AI 助手监控管理 UniFi 网络**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mattoddie/unifi-mcp 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-21 10 → 2026-12-25 10（+0）
+2026-12-21 10 → 2026-12-26 10（+0）
 
 
 ---

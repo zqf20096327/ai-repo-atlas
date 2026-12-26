@@ -1,6 +1,6 @@
 # Topurrra/vkllm
 
-⭐ 4 · C · 推送 2026-12-21 · [GitHub](https://github.com/Topurrra/vkllm) · 个人维护
+⭐ 4 · C · 推送 2026-12-25 · [GitHub](https://github.com/Topurrra/vkllm) · 个人维护
 
 **零依赖 C11 Vulkan 本地 LLM 推理引擎，面向普通 PC**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Topurrra/vkllm 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-19", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-25 4（+1）
+2026-12-17 3 → 2026-12-26 4（+1）
 
 
 ---

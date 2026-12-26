@@ -1,6 +1,6 @@
 # ashlrai/phantom
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ashlrai/phantom) · [官网](https://phm.dev) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ashlrai/phantom) · [官网](https://phm.dev) · 个人维护
 
 **给开发者的编码 agent 舰队协调工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ashlrai/phantom 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-10 10 → 2026-12-25 10（+0）
+2026-12-10 10 → 2026-12-26 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Mithlesh04/kavach
 
-⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Mithlesh04/kavach) · [官网](https://kavachlang.com/) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mithlesh04/kavach) · [官网](https://kavachlang.com/) · 个人维护
 
 **面向 AI 编程与 agent 的能力安全编程语言**
 
@@ -46,12 +46,12 @@ Kavach 是一门处于 pre-alpha 阶段的编程语言：函数与 agent 在签�
 ```mermaid
 xychart-beta
     title "Mithlesh04/kavach 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-19", "2026-12-26"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-26 11 → 2026-12-25 13（+2）
+2026-11-27 11 → 2026-12-26 13（+2）
 
 
 ---

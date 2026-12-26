@@ -1,6 +1,6 @@
 # saivishnu2299/LocalMacLLM
 
-⭐ 11 · Python · 推送 2026-01-06 · [GitHub](https://github.com/saivishnu2299/LocalMacLLM) · 个人维护
+⭐ 12 · Python · 推送 2026-01-06 · [GitHub](https://github.com/saivishnu2299/LocalMacLLM) · 个人维护
 
 **在 MacBook 上用 MLX 从零训练 1.5M 参数 GPT 模型的教学项目**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saivishnu2299/LocalMacLLM 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

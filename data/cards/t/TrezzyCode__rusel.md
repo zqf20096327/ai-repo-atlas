@@ -40,6 +40,18 @@
 > L14: Rusel is written in Rust and runs the official, unmodified Claude Code in the background. It draws its own window, 
 > L48: OpenAI, DeepSeek, Kimi, Gemini, OpenRouter or a model on your own computer. Claude is the default. Anthropic doesn'
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TrezzyCode/rusel 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6f6c54e2fbcb` · [字段定义](../../DATASET.md)*

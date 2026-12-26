@@ -1,6 +1,6 @@
 # Qulacs-Osaka/scikit-qulacs
 
-⭐ 24 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Qulacs-Osaka/scikit-qulacs) · [官网](https://qulacs-osaka.github.io/scikit-qulacs/index.html) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Qulacs-Osaka/scikit-qulacs) · [官网](https://qulacs-osaka.github.io/scikit-qulacs/index.html) · 组织维护
 
 **基于 qulacs 的量子神经网络 Python 库**
 
@@ -45,12 +45,12 @@ scikit-qulacs 是用于量子神经网络的 Python 库，基于量子电路模�
 ```mermaid
 xychart-beta
     title "Qulacs-Osaka/scikit-qulacs 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [25, 24, 24]
 ```
 
-2026-11-26 25 → 2026-12-25 24（-1）
+2026-11-27 25 → 2026-12-26 24（-1）
 
 
 ---

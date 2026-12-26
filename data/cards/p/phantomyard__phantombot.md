@@ -1,6 +1,6 @@
 # phantomyard/phantombot
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/phantomyard/phantombot) · [官网](https://phantombot.bot/) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/phantomyard/phantombot) · [官网](https://phantombot.bot/) · 组织维护
 
 **终端/聊天/编辑器共享的本地持久化 AI 人格运行时**
 
@@ -47,12 +47,12 @@ Phantombot 为 AI 代理提供持久身份、可本地检索的长期记忆、AE
 ```mermaid
 xychart-beta
     title "phantomyard/phantombot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

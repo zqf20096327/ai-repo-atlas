@@ -1,6 +1,6 @@
 # MultiMolecule/multimolecule
 
-⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/MultiMolecule/multimolecule) · [官网](https://multimolecule.danling.org/) · 组织维护
+⭐ 59 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/MultiMolecule/multimolecule) · [官网](https://multimolecule.danling.org/) · 组织维护
 
 **分子机器学习一站式生态库：RNA/DNA/蛋白预测与训练**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MultiMolecule/multimolecule 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 58 --> 60
     line [59, 59]
 ```
 
-2026-11-26 59 → 2026-12-25 59（+0）
+2026-11-27 59 → 2026-12-26 59（+0）
 
 
 ---

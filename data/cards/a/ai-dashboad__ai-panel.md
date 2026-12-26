@@ -1,6 +1,6 @@
 # ai-dashboad/ai-panel
 
-⭐ 63 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/ai-panel) · [官网](https://ai.dtok.io) · 个人维护 · 中文 README
+⭐ 65 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ai-dashboad/ai-panel) · [官网](https://ai.dtok.io) · 个人维护 · 中文 README
 
 **给需要转售/分发 AI API 的团队提供自托管计费网关**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-dashboad/ai-panel 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 7 --> 68
-    line [12, 29, 54, 59, 60, 61, 63]
+    title "ai-dashboad/ai-panel 星数(近 8 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 70
+    line [12, 29, 54, 59, 60, 61, 63, 65]
 ```
 
-2026-12-19 12 → 2026-12-25 63（+51）
+2026-12-19 12 → 2026-12-26 65（+53）
 
 
 ---

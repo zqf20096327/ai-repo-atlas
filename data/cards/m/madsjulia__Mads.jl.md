@@ -1,6 +1,6 @@
 # madsjulia/Mads.jl
 
-⭐ 105 · HTML · GPL-3.0 · 推送 2026-10-18 · [GitHub](https://github.com/madsjulia/Mads.jl) · [官网](https://madsjulia.github.io/Mads.jl/stable/) · 组织维护
+⭐ 105 · HTML · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/madsjulia/Mads.jl) · [官网](https://madsjulia.github.io/Mads.jl/stable/) · 组织维护
 
 **Julia 编写的模型分析与决策支持计算框架，面向数据/模型/决策分析**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "madsjulia/Mads.jl 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 104 --> 106
     line [105, 105]
 ```
 
-2026-11-26 105 → 2026-12-25 105（+0）
+2026-11-27 105 → 2026-12-26 105（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alokemajumder/Wazuh-MCP-Server
 
-⭐ 310 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
+⭐ 310 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
 
 **把 Wazuh SIEM 接入 MCP 客户端的服务器：61 个安全运营工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "alokemajumder/Wazuh-MCP-Server 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
+    title "alokemajumder/Wazuh-MCP-Server 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 304 --> 311
-    line [305, 306, 308, 310]
+    line [305, 306, 308, 310, 310]
 ```
 
-2026-12-20 305 → 2026-12-25 310（+5）
+2026-12-20 305 → 2026-12-26 310（+5）
 
 
 ---

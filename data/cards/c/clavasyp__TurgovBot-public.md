@@ -1,6 +1,6 @@
 # clavasyp/TurgovBot-public
 
-⭐ 3 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/clavasyp/TurgovBot-public) · [官网](https://t.me/turgovovka) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向俄语 GTA5 角色扮演服务器的 Telegram 法律助手与 API**
 
@@ -11,7 +11,7 @@ Telegram 机器人与后端 API，为 Majestic RP、GTA5RP 等俄语 GTA5 角色
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

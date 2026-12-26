@@ -47,12 +47,12 @@ Chorus 将 Enformer、Borzoi、ChromBPNet、AlphaGenome 等八个基因组深度
 ```mermaid
 xychart-beta
     title "pinellolab/chorus 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 71 --> 73
     line [72, 72]
 ```
 
-2026-11-26 72 → 2026-12-25 72（+0）
+2026-11-27 72 → 2026-12-26 72（+0）
 
 
 ---

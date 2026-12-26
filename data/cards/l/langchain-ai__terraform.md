@@ -46,12 +46,12 @@ langchain-ai 官方仓库，将 LangSmith（LangChain 的可观测性、评估�
 ```mermaid
 xychart-beta
     title "langchain-ai/terraform 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

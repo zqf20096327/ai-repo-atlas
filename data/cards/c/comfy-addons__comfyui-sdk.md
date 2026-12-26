@@ -45,12 +45,12 @@ TypeScript 编写的 ComfyUI API 交互 SDK：提供 ComfyApi 客户端、流式
 ```mermaid
 xychart-beta
     title "comfy-addons/comfyui-sdk 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
     y-axis "stars" 267 --> 270
     line [268, 269, 269]
 ```
 
-2026-11-26 268 → 2026-12-25 269（+1）
+2026-11-27 268 → 2026-12-26 269（+1）
 
 
 ---

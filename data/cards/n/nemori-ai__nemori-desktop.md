@@ -1,6 +1,6 @@
 # nemori-ai/nemori-desktop
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/nemori-ai/nemori-desktop) · 组织维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/nemori-ai/nemori-desktop) · 组织维护 · 中文 README
 
 **本地优先的桌面个人记忆助手：记录屏幕活动并可对话回忆**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，持续观察屏幕活动并自动生成结构化记忆�
 ```mermaid
 xychart-beta
     title "nemori-ai/nemori-desktop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 12 --> 14
-    line [13, 13]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 12 --> 15
+    line [13, 14]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 14（+1）
 
 
 ---

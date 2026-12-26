@@ -1,6 +1,6 @@
 # chappyasel/meta-kb
 
-⭐ 25 · TypeScript · NOASSERTION · 推送 2026-04-09 · [GitHub](https://github.com/chappyasel/meta-kb) · 个人维护
+⭐ 26 · TypeScript · NOASSERTION · 推送 2026-04-09 · [GitHub](https://github.com/chappyasel/meta-kb) · 个人维护
 
 **自我改进的 LLM agent 基础设施知识库/wiki 编译器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "chappyasel/meta-kb 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

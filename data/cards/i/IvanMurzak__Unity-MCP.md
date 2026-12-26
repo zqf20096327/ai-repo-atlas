@@ -1,10 +1,10 @@
 # IvanMurzak/Unity-MCP
 
-⭐ 4,892 · C# · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护 · 中文 README
+⭐ 4,894 · C# · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/IvanMurzak/Unity-MCP) · [官网](https://ai-game.dev) · 个人维护
 
-**把 AI agent 接入 Unity 编辑器与运行中游戏的 MCP 插件与 CLI**
+**将 AI agent 接入 Unity 编辑器与运行游戏的 MCP 插件和 CLI**
 
-Unity-MCP 提供一个 Unity 包、一个 CLI（unity-mcp-cli）和可选扩展，使 Claude Code、Cursor、Copilot、Gemini 等 MCP 客户端能读取和修改 Unity 场景、prefab、资产与 C# 代码，运行 EditMode/PlayMode 测试并截图。核心机制包括 RQL 查询语言（按声明减少 token 与工具调用次数）、[AiTool] 属性将任意 C# 方法注册为工具、可一键生成的 Skills，以及本地（127.0.0.1，免账号）或云端（ai-game.dev 中继）两种服务器模式。要求 Unity 2022.3 或更新版本，支持 Windows/macOS/Linux。
+Unity-MCP 通过 MCP 协议把 Claude Code、Codex、Cursor 等客户端连接到 Unity 编辑器与已构建的游戏：agent 可读写场景、prefab、资产与 C# 代码，运行 EditMode/PlayMode 测试并截图。工具经 MCP server 注册（默认 ai-game.dev Cloud 中继，或本地 gamedev-mcp-server）；提供 RQL 查询语言以减少调用与 token 用量；任意 C# 方法加 [AiTool] 特性即可成为工具；也可一键生成 Skills 代替 MCP。要求 Unity 2022.3+，支持 Windows/macOS/Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Unity-MCP 提供一个 Unity 包、一个 CLI（unity-mcp-cli）和可选扩展�
 
 ## 能力要点
 
-- 任意 C# 方法经 [AiTool] 属性一行注册为工具
-- RQL 查询语言读写场景、对象、资产与设置
-- 本地（127.0.0.1 免账号）与云端中继两种服务器模式
-- 生成的 Skills 与 MCP 两种接入方式可选
+- 任意 C# 方法加一个 [AiTool] 特性即成为 agent 可调用工具
+- RQL 查询语言读写场景、对象、资产与设置（README 称可减少约 5× prompt token）
+- 本地（127.0.0.1，无需账号）与 Cloud（ai-game.dev 中继）两种 server 部署方式
+- 内置游戏运行时工具（opt-in：UNITY_MCP_RUNTIME）与可选 Unity 功能扩展包
 
 ## 适用场景
 
-- 让 AI agent 在 Unity 编辑器中创建/修改场景与 prefab
-- 通过对话运行并修复 EditMode/PlayMode 测试
-- 在编译后的游戏内调用自定义运行时工具做调试
-- 在 CI 中用 CLI 安装插件、编译并运行测试
+- 用自然语言让 agent 修改 Unity 场景、材质与 prefab
+- 从终端或 CI 用 unity-mcp-cli 编译、运行测试、查询对象
+- 在已构建的游戏内调试 NPC 逻辑与运行时状态
+- 为团队项目配置 agent 与 Unity 的安全连接（token 鉴权）
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ Unity-MCP 提供一个 Unity 包、一个 CLI（unity-mcp-cli）和可选扩展�
 ## 证据(README 行号)
 
 > L21: **AI Game Developer** (Unity-MCP) connects your AI agent to Unity. Claude Code, Codex, Cursor, GitHub Copilot, Gemi
+> L27:  An AI agent or unity-mcp-cli talks MCP to a server, ai-game.dev Cloud by default or a local gamedev-mcp-server, wh
 > L29: The plugin registers its tools with an MCP server; your agent calls them through that server. Instead of MCP tools,
 
 ## 星数曲线
@@ -46,13 +47,13 @@ Unity-MCP 提供一个 Unity 包、一个 CLI（unity-mcp-cli）和可选扩展�
 ```mermaid
 xychart-beta
     title "IvanMurzak/Unity-MCP 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4679 --> 4911
-    line [4698, 4704, 4710, 4716, 4725, 4746, 4760, 4775, 4786, 4790, 4798, 4802, 4821, 4826, 4832, 4838, 4843, 4848, 4855, 4865, 4869, 4872, 4876, 4882, 4886, 4887, 4892]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4685 --> 4913
+    line [4704, 4710, 4716, 4725, 4746, 4760, 4775, 4786, 4790, 4798, 4802, 4821, 4826, 4832, 4838, 4843, 4848, 4855, 4865, 4869, 4872, 4876, 4882, 4886, 4887, 4892, 4894]
 ```
 
-2026-11-26 4,698 → 2026-12-25 4,892（+194）
+2026-11-27 4,704 → 2026-12-26 4,894（+190）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6e4ff121e00b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `00c6a7ae075e` · [字段定义](../../DATASET.md)*

@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "capstone-insper/drone-swarm-search 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-15", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 86 --> 91
-    line [87, 88, 89, 90, 90]
+    title "capstone-insper/drone-swarm-search 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 87 --> 91
+    line [88, 89, 90, 90]
 ```
 
-2026-11-26 87 → 2026-12-25 90（+3）
+2026-11-27 88 → 2026-12-26 90（+2）
 
 
 ---

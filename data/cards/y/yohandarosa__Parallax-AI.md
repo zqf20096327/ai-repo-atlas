@@ -1,6 +1,6 @@
 # yohandarosa/Parallax-AI
 
-⭐ 3 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yohandarosa/Parallax-AI) · 个人维护
+⭐ 4 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yohandarosa/Parallax-AI) · 个人维护
 
 **iOS 端 AI 引导的 3D 星空漫游应用：端上模型决定看哪颗星**
 
@@ -40,6 +40,18 @@
 > L8:  An on-device AI agent that decides what to show, where to go and how to present it.
 > L37: I framed exploration as a ranking problem. Swift searches **331,312 Gaia sources** and proposes up to **11 destinat
 > L39: I trained a rank-8 LoRA adapter on the last MLP projection of FunctionGemma 270M IT. Caching frozen activations let
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "yohandarosa/Parallax-AI 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

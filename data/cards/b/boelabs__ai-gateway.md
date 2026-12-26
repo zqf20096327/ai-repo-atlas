@@ -1,6 +1,6 @@
 # boelabs/ai-gateway
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/boelabs/ai-gateway) · [官网](https://boelabs.com/ai-gateway) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给产品团队的多供应商 AI 网关：统一 API、路由与密钥管理**
 
@@ -11,7 +11,7 @@ Boelabs 构建的开源 AI 网关，作为部署在模型供应商之前的统�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

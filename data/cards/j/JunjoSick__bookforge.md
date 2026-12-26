@@ -1,6 +1,6 @@
 # JunjoSick/bookforge
 
-⭐ 19 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JunjoSick/bookforge) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JunjoSick/bookforge) · 个人维护
 
 **保留 EPUB 结构的 AI 整本书翻译工具，附浏览器界面**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JunjoSick/bookforge 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 20（+2）
 
 
 ---

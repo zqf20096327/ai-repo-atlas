@@ -1,6 +1,6 @@
 # OpenVulcan/vulcan-code
 
-⭐ 128 · Rust · MIT · 推送 2026-12-17 · [GitHub](https://github.com/OpenVulcan/vulcan-code) · [官网](https://openvulcan.com) · 组织维护 · 中文 README
+⭐ 128 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OpenVulcan/vulcan-code) · [官网](https://openvulcan.com) · 组织维护 · 中文 README
 
 **开源 AI 编程工作台：桌面 GUI 与终端 TUI 双客户端**
 
@@ -44,13 +44,13 @@ Rust 编写、MIT 许可的 AI Coding 应用，含 Electron 桌面应用与 rata
 
 ```mermaid
 xychart-beta
-    title "OpenVulcan/vulcan-code 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25"]
+    title "OpenVulcan/vulcan-code 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-05", "2026-12-09", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26"]
     y-axis "stars" 126 --> 137
-    line [130, 133, 134, 135, 134, 135, 136, 132, 133, 127, 128, 128]
+    line [133, 134, 135, 134, 135, 136, 132, 133, 127, 128, 128]
 ```
 
-2026-11-26 130 → 2026-12-25 128（-2）
+2026-11-27 133 → 2026-12-26 128（-5）
 
 
 ---

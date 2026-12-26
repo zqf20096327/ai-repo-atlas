@@ -1,6 +1,6 @@
 # kenz1117/dsh-ui-usage-billing
 
-⭐ 116 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
+⭐ 117 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kenz1117/dsh-ui-usage-billing) · [官网](https://www.npmjs.com/package/@kenz1117/dsh-ui-usage-billing) · 个人维护 · 中文 README
 
 **DeepSeek Harness 用量计费仪表盘插件：真实账本、峰谷计价**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kenz1117/dsh-ui-usage-billing 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 109 --> 117
-    line [110, 111, 112, 111, 114, 115, 116, 116]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 109 --> 118
+    line [110, 111, 112, 111, 114, 115, 116, 117]
 ```
 
-2026-11-26 110 → 2026-12-25 116（+6）
+2026-11-27 110 → 2026-12-26 117（+7）
 
 
 ---

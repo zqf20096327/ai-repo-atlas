@@ -1,6 +1,6 @@
 # Nisyro/Nisyro-Harness
 
-⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Nisyro/Nisyro-Harness) · [官网](https://github.com/Inexplicable-YL/nisyro#readme) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Nisyro/Nisyro-Harness) · [官网](https://github.com/Inexplicable-YL/nisyro#readme) · 个人维护 · 中文 README
 
 **本地优先的桌面 Agent 工作区：编辑文件、审查代码、定时任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Nisyro/Nisyro-Harness 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

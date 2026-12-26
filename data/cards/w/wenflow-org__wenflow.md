@@ -1,6 +1,6 @@
 # wenflow-org/wenflow
 
-⭐ 85 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
+⭐ 86 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wenflow-org/wenflow) · [官网](https://wenflow.org/) · 个人维护 · 中文 README
 
 **面向学习者的可自托管 AI 原生学习平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wenflow-org/wenflow 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 71 --> 86
-    line [72, 73, 74, 75, 83, 85]
+    title "wenflow-org/wenflow 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 71 --> 87
+    line [72, 73, 74, 75, 83, 85, 86]
 ```
 
-2026-11-26 72 → 2026-12-25 85（+13）
+2026-11-27 72 → 2026-12-26 86（+14）
 
 
 ---

@@ -1,6 +1,6 @@
 # hedeqiang/crewbase
 
-⭐ 8 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hedeqiang/crewbase) · 个人维护 · 中文 README
+⭐ 8 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hedeqiang/crewbase) · 个人维护 · 中文 README
 
 **本地优先的多 Agent 工作台：可审计地协作完成任务**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hedeqiang/crewbase 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-26"]
     y-axis "stars" 7 --> 9
     line [8, 8]
 ```
 
-2026-12-17 8 → 2026-12-25 8（+0）
+2026-12-17 8 → 2026-12-26 8（+0）
 
 
 ---

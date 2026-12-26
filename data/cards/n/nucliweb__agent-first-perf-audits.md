@@ -1,6 +1,6 @@
 # nucliweb/agent-first-perf-audits
 
-⭐ 3 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/nucliweb/agent-first-perf-audits) · [官网](https://agent-first-perf-audits.vercel.app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Web 性能工程师的教学实验库：用 agent 与本地 LLM 做 PR 性能门禁**
 
@@ -11,7 +11,7 @@ PerfReviews 的 workshop 仓库，构建一个针对 pull request 的性能门�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

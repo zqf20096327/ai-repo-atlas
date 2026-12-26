@@ -1,6 +1,6 @@
 # AugmentedValueAcceleration/ava-supernova
 
-⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AugmentedValueAcceleration/ava-supernova) · [官网](https://avasupernova.com) · 组织维护
 
 **开源 AI 编码 agent（VS Code 扩展），BYOK 或本地模型，带持久记忆**
 
@@ -46,12 +46,12 @@ Ava Supernova 是一个开源 AI 编码 agent，以 VS Code 扩展为主要形�
 ```mermaid
 xychart-beta
     title "AugmentedValueAcceleration/ava-supernova 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-23 12 → 2026-12-25 12（+0）
+2026-12-23 12 → 2026-12-26 12（+0）
 
 
 ---

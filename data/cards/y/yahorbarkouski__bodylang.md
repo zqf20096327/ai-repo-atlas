@@ -1,6 +1,6 @@
 # yahorbarkouski/bodylang
 
-⭐ 274 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yahorbarkouski/bodylang) · [官网](https://bodylang.vercel.app) · 个人维护
+⭐ 301 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/yahorbarkouski/bodylang) · [官网](https://bodylang.vercel.app) · 个人维护
 
 **本地运行的 3D 人体生理可视化应用：用 LLM 解读日常事件**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "yahorbarkouski/bodylang 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 299
-    line [24, 25, 56, 104, 131, 153, 165, 188, 216, 246, 274]
+    title "yahorbarkouski/bodylang 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 328
+    line [24, 25, 56, 104, 131, 153, 165, 188, 216, 246, 274, 301]
 ```
 
-2026-11-26 24 → 2026-12-25 274（+250）
+2026-11-27 24 → 2026-12-26 301（+277）
 
 
 ---

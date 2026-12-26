@@ -1,6 +1,6 @@
 # mattiamalonni/chat-for-opencode
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mattiamalonni/chat-for-opencode) · [官网](https://marketplace.visualstudio.com/items?itemName=mattiamalonni.chat-for-opencode) · 个人维护
 
 **VS Code 侧边栏聊天扩展：接入开源 OpenCode 编码 agent**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mattiamalonni/chat-for-opencode 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-03 10 → 2026-12-25 11（+1）
+2026-12-03 10 → 2026-12-26 11（+1）
 
 
 ---

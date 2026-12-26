@@ -45,12 +45,12 @@ MLup 将 Python 对象或已序列化的机器学习模型（pickle/joblib/PyTor
 ```mermaid
 xychart-beta
     title "nxexox/pymlup 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-26 22 → 2026-12-25 22（+0）
+2026-11-27 22 → 2026-12-26 22（+0）
 
 
 ---

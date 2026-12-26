@@ -1,6 +1,6 @@
 # Guitariz/Guitariz
 
-⭐ 45 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Guitariz/Guitariz) · [官网](https://guitariz.studio) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-10-27 · [GitHub](https://github.com/Guitariz/Guitariz) · [官网](https://guitariz.studio) · 个人维护
 
 **面向音乐人的全栈音乐学习平台：AI 和弦识别与分轨 + 交互乐理工具**
 
@@ -45,13 +45,13 @@ React/Vite 前端 + FastAPI/PyTorch 后端的全栈 Web 应用（PWA），面向
 
 ```mermaid
 xychart-beta
-    title "Guitariz/Guitariz 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 38 --> 46
-    line [39, 40, 42, 43, 44, 45, 45]
+    title "Guitariz/Guitariz 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 39 --> 47
+    line [40, 42, 43, 44, 45, 46]
 ```
 
-2026-11-26 39 → 2026-12-25 45（+6）
+2026-11-27 40 → 2026-12-26 46（+6）
 
 
 ---

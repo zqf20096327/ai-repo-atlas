@@ -1,6 +1,6 @@
 # linyshdhhcb/PigHealthSmartMedicine
 
-⭐ 201 · Vue · MIT · 推送 2026-12-24 · [GitHub](https://github.com/linyshdhhcb/PigHealthSmartMedicine) · 个人维护 · 中文 README
+⭐ 201 · Vue · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linyshdhhcb/PigHealthSmartMedicine) · 个人维护 · 中文 README
 
 **面向养殖户/兽医的生猪健康管理智慧医药系统（AI 问诊+RAG）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "linyshdhhcb/PigHealthSmartMedicine 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 200 --> 202
     line [201, 201]
 ```
 
-2026-11-26 201 → 2026-12-25 201（+0）
+2026-11-27 201 → 2026-12-26 201（+0）
 
 
 ---

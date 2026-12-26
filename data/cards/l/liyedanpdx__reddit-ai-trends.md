@@ -1,6 +1,6 @@
 # liyedanpdx/reddit-ai-trends
 
-⭐ 881 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
+⭐ 882 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liyedanpdx/reddit-ai-trends) · 个人维护 · 中文 README
 
 **面向 AI 从业者的 Reddit AI 趋势自动监测报告工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "liyedanpdx/reddit-ai-trends 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 876 --> 882
-    line [878, 879, 880, 877, 879, 880, 881, 881]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 876 --> 883
+    line [878, 879, 880, 877, 879, 880, 881, 882]
 ```
 
-2026-11-26 878 → 2026-12-25 881（+3）
+2026-11-27 878 → 2026-12-26 882（+4）
 
 
 ---

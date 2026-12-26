@@ -1,6 +1,6 @@
 # packative/open-dieline-language
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/packative/open-dieline-language) · [官网](https://opendieline.com) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/packative/open-dieline-language) · [官网](https://opendieline.com) · 个人维护
 
 **用文本描述包装刀线的 DSL，供人/程序/AI 写刀线并导出 DXF**
 
@@ -47,12 +47,12 @@ ODL 将包装（折叠纸盒等）刀线定义为文本程序：命名面板、�
 ```mermaid
 xychart-beta
     title "packative/open-dieline-language 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-16 7 → 2026-12-25 7（+0）
+2026-12-16 7 → 2026-12-26 7（+0）
 
 
 ---

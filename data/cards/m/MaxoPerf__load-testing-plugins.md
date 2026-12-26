@@ -47,12 +47,12 @@ MaxoPerf 发布的一组 Apache-2.0 负载测试插件，覆盖 JMeter、k6、Ga
 ```mermaid
 xychart-beta
     title "MaxoPerf/load-testing-plugins 星数(近 2 点)"
-    x-axis ["2026-12-03", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-26"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-12-03 22 → 2026-12-25 22（+0）
+2026-12-03 22 → 2026-12-26 22（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # luongnv89/asm
 
-⭐ 981 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
+⭐ 981 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/luongnv89/asm) · [官网](https://luongnv.com/asm) · 个人维护
 
-**给 AI 编码 agent 管理技能的 CLI：跨工具安装/搜索/审计技能**
+**为 AI coding agent 统一安装与管理技能的 CLI**
 
-面向 AI agents 与自动化脚本的 CLI 工具（agent-skill-manager），在 Claude Code、Codex、Cursor 等 21 个 provider 间统一安装、搜索、审计与组织 SKILL.md 技能；目录含 7,298 个技能、88 个仓库。所有命令支持 --json 与 --yes 实现非交互使用；提供常驻上下文 token 统计、重复与语义重叠审计、安装前安全扫描（shell 执行/网络访问/凭据暴露）、参考层 asm get 不安装即读取技能正文。MIT 许可，无账号与遥测。
+面向 AI agent 与自动化的命令行技能管理器，跨 Claude Code、Codex、Cursor 等 21 个 provider 安装、搜索、审计与组织 skill。所有命令支持 --json 与 --yes 供非交互调用；提供驻留上下文 token 统计、重复与语义重叠审计、安装前安全扫描、暂存参考（asm get 不落地安装）及降级处置建议。依赖 Node.js 22+ 与 git 2.20+，经 npm 或 curl 脚本安装，可选 TUI 浏览。
 
 ## 筛选速览
 
@@ -20,40 +20,40 @@
 
 ## 能力要点
 
-- 跨 21 个 provider 的统一技能清单与重复审计
-- 常驻上下文 token 统计与 residency 审计降级阶梯
-- 安装前安全扫描（shell exec、网络访问、凭据暴露）
-- asm get 参考层：读取技能正文且零常驻成本
+- 跨 21 个 provider 的统一技能清单（asm list --json）
+- 驻留上下文 token 统计与 residency 审计降级建议
+- 安装前安全扫描（shell 执行、网络访问、凭据暴露）
+- asm get 无驻留读取技能正文，支持四层解析阶梯
 
 ## 适用场景
 
-- 让 agent 通过 JSON 输出自主决定安装或移除技能
-- 排查多个 agent 工具里重复、过期的已装技能
-- 统计各工具技能占用的上下文 token 成本
-- 安装前扫描第三方技能的安全风险
+- 管理散落在多个 agent 工具中的已装技能与版本重复
+- 统计并降低技能对 agent 上下文窗口的常驻占用
+- 让 agent 通过 --json/--yes 非交互调用完成技能安装与审计
+- 安装前扫描技能的安全风险
 
 ## 场景标签
 
- · 领域:开发者工具/AI agent 生态
+ · 领域:AI 开发工具/agent 生态
 
 ## 证据(README 行号)
 
 > L10: # CLI to install and manage agent skills
 > L12: **agent-skill-manager** (`asm`) is a scriptable CLI built for AI agents and automation — install, search, audit, an
-> L33: |**Providers**|21 providers (Agents, Claude Code, Pi, OpenCode, Codex, …)|
+> L34: |**Agent-ready CLI**|`--json`, `--yes`, `--machine` on list, search, install, audit, eval|
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "luongnv89/asm 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 975 --> 982
     line [976, 977, 978, 979, 980, 981, 981]
 ```
 
-2026-11-26 976 → 2026-12-25 981（+5）
+2026-11-27 976 → 2026-12-26 981（+5）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `85b6cc38a108` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `75fe6ae41969` · [字段定义](../../DATASET.md)*

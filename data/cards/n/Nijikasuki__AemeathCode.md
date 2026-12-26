@@ -1,6 +1,6 @@
 # Nijikasuki/AemeathCode
 
-⭐ 34 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Nijikasuki/AemeathCode) · [官网](https://nijikasuki.github.io/AemeathCode/) · 个人维护 · 中文 README
+⭐ 33 · Python · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Nijikasuki/AemeathCode) · [官网](https://nijikasuki.github.io/AemeathCode/) · 个人维护 · 中文 README
 
 **终端 Coding Agent：给定目标后自主规划、读写文件、执行命令直至完成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nijikasuki/AemeathCode 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
     y-axis "stars" 32 --> 35
-    line [33, 34, 34]
+    line [33, 34, 33]
 ```
 
-2026-11-26 33 → 2026-12-25 34（+1）
+2026-11-27 33 → 2026-12-26 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # lukacf/meerkat
 
-⭐ 25 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lukacf/meerkat) · 个人维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/lukacf/meerkat) · 个人维护
 
 **面向开发者的多供应商 agent 运行时平台（Rust）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lukacf/meerkat 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 24 --> 26
-    line [25, 25]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 24 --> 27
+    line [25, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

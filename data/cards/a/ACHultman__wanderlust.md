@@ -41,6 +41,18 @@
 > L97: - **Responses API.** `app/api/chat/route.ts` streams the reply, runs the model's tool calls as they arrive, sends t
 > L104: You need Node 22.12 or newer and a Mapbox access token. An OpenAI API key is optional: without one the app runs in
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ACHultman/wanderlust 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 59 --> 61
+    line [60, 60]
+```
+
+2026-12-25 60 → 2026-12-26 60（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f10fdd2e8a66` · [字段定义](../../DATASET.md)*

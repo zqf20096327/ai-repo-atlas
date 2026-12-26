@@ -1,6 +1,6 @@
 # HAN102300/dsh-bot
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HAN102300/dsh-bot) · [官网](https://www.npmjs.com/package/@zifeng1023/dsh-bot) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HAN102300/dsh-bot) · [官网](https://www.npmjs.com/package/@zifeng1023/dsh-bot) · 个人维护 · 中文 README
 
 **DSH 插件：常驻定时 AI 队友，带演习与回滚**
 
@@ -47,12 +47,12 @@ DeepSeek Harness 的插件，把定时/常驻任务交给 AI Bot 执行：按每
 ```mermaid
 xychart-beta
     title "HAN102300/dsh-bot 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-24 11 → 2026-12-25 11（+0）
+2026-12-24 11 → 2026-12-26 11（+0）
 
 
 ---

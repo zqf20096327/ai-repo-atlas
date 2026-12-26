@@ -45,12 +45,12 @@ lucidrains 对字节跳动 Hyper-Connections 论文的 PyTorch 实现：提供 i
 ```mermaid
 xychart-beta
     title "lucidrains/hyper-connections 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
     y-axis "stars" 187 --> 190
     line [189, 188, 188]
 ```
 
-2026-11-26 189 → 2026-12-25 188（-1）
+2026-11-27 189 → 2026-12-26 188（-1）
 
 
 ---

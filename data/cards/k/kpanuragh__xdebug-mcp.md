@@ -1,6 +1,6 @@
 # kpanuragh/xdebug-mcp
 
-⭐ 31 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kpanuragh/xdebug-mcp) · [官网](https://www.npmjs.com/package/xdebug-mcp) · 个人维护
+⭐ 30 · TypeScript · MIT · 推送 2026-10-16 · [GitHub](https://github.com/kpanuragh/xdebug-mcp) · [官网](https://www.npmjs.com/package/xdebug-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 协议直接调试 PHP 的 Xdebug 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "kpanuragh/xdebug-mcp 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-09", "2026-12-26"]
     y-axis "stars" 28 --> 32
-    line [29, 30, 31, 31]
+    line [29, 30, 31, 30]
 ```
 
-2026-11-26 29 → 2026-12-25 31（+2）
+2026-11-27 29 → 2026-12-26 30（+1）
 
 
 ---

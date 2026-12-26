@@ -1,6 +1,6 @@
 # HugoLopes45/lmsk
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/HugoLopes45/lmsk) · [官网](https://hugolopes45.github.io/lmsk/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给 AI 编码代理发送内容前遮蔽密钥/密码/邮箱的本地代理**
 
@@ -11,7 +11,7 @@ lmsk 以本地代理（Claude Code 前）或 pi 扩展形式运行，在请求�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

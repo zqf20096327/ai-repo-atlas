@@ -1,6 +1,6 @@
 # yegor256/prompt
 
-⭐ 169 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/yegor256/prompt) · 个人维护
+⭐ 169 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yegor256/prompt) · 个人维护
 
 **给 Claude 编码代理使用的高质量编码规范纯文本提示词**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "yegor256/prompt 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 167 --> 170
-    line [168, 169, 169]
+    title "yegor256/prompt 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 168 --> 170
+    line [169, 169]
 ```
 
-2026-11-26 168 → 2026-12-25 169（+1）
+2026-11-27 169 → 2026-12-26 169（+0）
 
 
 ---

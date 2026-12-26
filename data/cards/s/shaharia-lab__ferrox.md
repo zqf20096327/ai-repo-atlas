@@ -1,6 +1,6 @@
 # shaharia-lab/ferrox
 
-⭐ 10 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/shaharia-lab/ferrox) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shaharia-lab/ferrox) · 组织维护
 
 **Rust 编写的无状态 LLM API 网关，统一接入多家模型服务商**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shaharia-lab/ferrox 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-25 10（+0）
+2026-12-20 10 → 2026-12-26 10（+0）
 
 
 ---

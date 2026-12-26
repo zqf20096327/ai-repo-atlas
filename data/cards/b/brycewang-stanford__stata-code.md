@@ -1,6 +1,6 @@
 # brycewang-stanford/stata-code
 
-⭐ 68 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护
+⭐ 68 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/brycewang-stanford/stata-code) · [官网](https://pypi.org/project/stata-code/) · 组织维护
 
 **面向实证经济学研究者的 Stata 智能体桥接工具**
 
@@ -47,12 +47,12 @@ stata-code 提供一个 Python 核心和多种前端（MCP server、Jupyter kern
 ```mermaid
 xychart-beta
     title "brycewang-stanford/stata-code 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-12", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-26"]
     y-axis "stars" 55 --> 69
     line [56, 57, 62, 65, 66, 67, 68, 67, 68, 68]
 ```
 
-2026-11-26 56 → 2026-12-25 68（+12）
+2026-11-27 56 → 2026-12-26 68（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # dcaoyuan/vibetrader
 
-⭐ 57 · TypeScript · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/dcaoyuan/vibetrader) · [官网](https://dcaoyuan.github.io/vibetrader/) · 个人维护
+⭐ 59 · TypeScript · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/dcaoyuan/vibetrader) · [官网](https://dcaoyuan.github.io/vibetrader/) · 个人维护
 
 **面向 AI 的开源交易平台：图表查看与指标截图输出**
 
@@ -46,12 +46,12 @@ VibeTrader 是一个开源交易平台，提供 API 指定股票代码、时间�
 ```mermaid
 xychart-beta
     title "dcaoyuan/vibetrader 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 56 --> 60
+    line [57, 59]
 ```
 
-2026-11-26 57 → 2026-12-25 57（+0）
+2026-11-27 57 → 2026-12-26 59（+2）
 
 
 ---

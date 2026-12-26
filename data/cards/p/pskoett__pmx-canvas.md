@@ -1,6 +1,6 @@
 # pskoett/pmx-canvas
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
 
 **人与 AI agent 共用的看板：收集证据并整理成上下文**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "pskoett/pmx-canvas 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-23", "2026-12-26"]
     y-axis "stars" 31 --> 36
     line [32, 33, 34, 35, 35]
 ```
 
-2026-11-26 32 → 2026-12-25 35（+3）
+2026-11-27 32 → 2026-12-26 35（+3）
 
 
 ---

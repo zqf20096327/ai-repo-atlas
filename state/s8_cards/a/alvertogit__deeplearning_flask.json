@@ -1,1 +1,75 @@
-{"fn": "alvertogit/deeplearning_flask", "sha": "7e1002792a13", "source": "readme", "identity": {"one_liner": "演示用 MNIST 手写数字识别模型以 Flask 微服务部署的示例工程", "review": "一个技能演示型仓库：在 Jupyter Notebook 中定义并训练 MNIST 手写数字识别的 Keras/TensorFlow 模型，随后以 Flask 微服务形式部署，通过 REST API 接收图片并返回预测结果。部署采用 Docker Compose 编排两个容器（NGINX 反向代理 + Flask/Gunicorn），并使用 GitHub Actions 在每次 push 与 pull request 时自动运行 pytest 测试实现 CI/CD。开发环境基于 uv 管理虚拟环境，包含 Ruff 代码检查与 pre-commit 配置。适合作为深度学习模型工程化部署的参考实现。", "highlights": ["Jupyter Notebook 训练的 MNIST Keras 模型经 REST API 提供预测服务", "Docker Compose 编排 NGINX 与 Flask/Gunicorn 双容器架构", "GitHub Actions 实现自动化 CI/CD 测试工作流", "uv 管理虚拟环境，含 Ruff lint 与 pre-commit 配置"], "use_cases": ["学习如何将训练好的深度学习模型部署为 Flask 微服务", "搭建带 NGINX 反向代理的 REST API 预测服务", "参考 Docker Compose 多容器项目的 CI/CD 实践"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "none", "deploy": "self-host", "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "开发者", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["深度学习部署", "Flask", "MNIST", "微服务", "CI/CD"], "domain": "机器学习工程/部署示例", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "individual", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L3: This repository stores a test to demonstrate skills mainly with [Python], [Keras], [Flask], [Docker], [Jupyter Notebook]", "L9: The goal is to deploy on [Flask] a [Deep Learning] model as a microservice. The model is used to predict handwritten dig"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-25", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "alvertogit/deeplearning_flask",
+ "sha": "7e1002792a13",
+ "source": "readme",
+ "identity": {
+  "one_liner": "演示用 MNIST 手写数字识别模型以 Flask 微服务部署的示例工程",
+  "review": "一个技能演示型仓库：在 Jupyter Notebook 中定义并训练 MNIST 手写数字识别的 Keras/TensorFlow 模型，随后以 Flask 微服务形式部署，通过 REST API 接收图片并返回预测结果。部署采用 Docker Compose 编排两个容器（NGINX 反向代理 + Flask/Gunicorn），并使用 GitHub Actions 在每次 push 与 pull request 时自动运行 pytest 测试实现 CI/CD。开发环境基于 uv 管理虚拟环境，包含 Ruff 代码检查与 pre-commit 配置。适合作为深度学习模型工程化部署的参考实现。",
+  "highlights": [
+   "Jupyter Notebook 训练的 MNIST Keras 模型经 REST API 提供预测服务",
+   "Docker Compose 编排 NGINX 与 Flask/Gunicorn 双容器架构",
+   "GitHub Actions 实现自动化 CI/CD 测试工作流",
+   "uv 管理虚拟环境，含 Ruff lint 与 pre-commit 配置"
+  ],
+  "use_cases": [
+   "学习如何将训练好的深度学习模型部署为 Flask 微服务",
+   "搭建带 NGINX 反向代理的 REST API 预测服务",
+   "参考 Docker Compose 多容器项目的 CI/CD 实践"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "none",
+  "deploy": "self-host",
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "开发者",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "深度学习部署",
+   "Flask",
+   "MNIST",
+   "微服务",
+   "CI/CD"
+  ],
+  "domain": "机器学习工程/部署示例",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": []
+ },
+ "intel": {
+  "maintainer_type": "individual",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3: This repository stores a test to demonstrate skills mainly with [Python], [Keras], [Flask], [Docker], [Jupyter Notebook]",
+   "L9: The goal is to deploy on [Flask] a [Deep Learning] model as a microservice. The model is used to predict handwritten dig"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-25",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

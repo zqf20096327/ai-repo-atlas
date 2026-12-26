@@ -1,6 +1,6 @@
 # Zhengyuuuui/workbuddy2api
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Zhengyuuuui/workbuddy2api) · 个人维护 · 中文 README
+⭐ 35 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Zhengyuuuui/workbuddy2api) · 个人维护 · 中文 README
 
 **将 CodeBuddy/WorkBuddy 接口转为 OpenAI/Anthropic/Responses 协议的本地网关**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zhengyuuuui/workbuddy2api 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 29 --> 34
-    line [30, 31, 32, 33, 33]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 29 --> 36
+    line [30, 31, 32, 33, 35]
 ```
 
-2026-11-26 30 → 2026-12-25 33（+3）
+2026-11-27 30 → 2026-12-26 35（+5）
 
 
 ---

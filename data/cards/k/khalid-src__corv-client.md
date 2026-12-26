@@ -1,6 +1,6 @@
 # khalid-src/corv-client
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/khalid-src/corv-client) · 个人维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/khalid-src/corv-client) · [官网](https://corvlayer.com) · 个人维护
 
 **供 AI agent 与人使用的 SSH 执行层，按名连接远程执行命令**
 
@@ -40,6 +40,18 @@ Go 编写的单二进制 SSH 客户端，面向 agent 驱动的基础设施操�
 > L5: **The SSH execution layer for AI agents and humans.** A foundation for AI that manages infrastructure natively. Like
 > L21: Corv is built for agent-driven infrastructure. It lets agents connect by name,
 > L267: Corv is built for AI coding agents (Claude, Codex, and others). Ready-to-use
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khalid-src/corv-client 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-25 10 → 2026-12-26 10（+0）
 
 
 ---

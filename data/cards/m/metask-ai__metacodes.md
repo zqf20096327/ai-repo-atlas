@@ -1,6 +1,6 @@
 # metask-ai/metacodes
 
-⭐ 17 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护
+⭐ 17 · Zig · MIT · 推送 2026-12-25 · [GitHub](https://github.com/metask-ai/metacodes) · [官网](https://app.metask-ai.com) · 组织维护
 
 **可嵌入任意宿主的 Zig 编码 agent 运行框架与 CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "metask-ai/metacodes 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 13 --> 18
-    line [14, 15, 16, 17, 17]
+    title "metask-ai/metacodes 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 14 --> 18
+    line [15, 16, 17, 17]
 ```
 
-2026-11-26 14 → 2026-12-25 17（+3）
+2026-11-27 15 → 2026-12-26 17（+2）
 
 
 ---

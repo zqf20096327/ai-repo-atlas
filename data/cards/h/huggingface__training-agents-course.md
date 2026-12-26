@@ -1,6 +1,6 @@
 # huggingface/training-agents-course
 
-⭐ 81 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
+⭐ 83 · MDX · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/huggingface/training-agents-course) · [官网](https://huggingface.co/learn/training-agents-course) · 组织维护
 
 **免费的语言模型后训练智能体课程：教 SFT/蒸馏/RL 训练 Agent**
 
@@ -45,13 +45,13 @@ Hugging Face 出品的免费课程，以编程 agent 为贯穿案例，讲解语
 
 ```mermaid
 xychart-beta
-    title "huggingface/training-agents-course 星数(近 14 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 85
-    line [32, 47, 48, 49, 54, 58, 61, 63, 66, 68, 72, 75, 80, 81]
+    title "huggingface/training-agents-course 星数(近 15 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 88
+    line [32, 47, 48, 49, 54, 58, 61, 63, 66, 68, 72, 75, 80, 81, 83]
 ```
 
-2026-12-10 32 → 2026-12-25 81（+49）
+2026-12-10 32 → 2026-12-26 83（+51）
 
 
 ---

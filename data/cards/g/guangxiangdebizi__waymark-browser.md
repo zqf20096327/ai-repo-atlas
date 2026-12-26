@@ -1,6 +1,6 @@
 # guangxiangdebizi/waymark-browser
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guangxiangdebizi/waymark-browser) · [官网](https://pypi.org/project/waymark-browser/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/guangxiangdebizi/waymark-browser) · [官网](https://pypi.org/project/waymark-browser/) · 个人维护 · 中文 README
 
 **供编码 agent 驱动、人可随时接管的桌面浏览器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "guangxiangdebizi/waymark-browser 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 4（+1）
 
 
 ---

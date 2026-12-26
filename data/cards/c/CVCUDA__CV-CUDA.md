@@ -1,6 +1,6 @@
 # CVCUDA/CV-CUDA
 
-⭐ 2,739 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/CVCUDA/CV-CUDA) · [官网](https://cvcuda.github.io) · 组织维护 · 中文 README
+⭐ 2,740 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/CVCUDA/CV-CUDA) · [官网](https://cvcuda.github.io) · 组织维护 · 中文 README
 
 **GPU 加速的云规模图像处理库，服务 AI 视觉管线**
 
@@ -45,12 +45,12 @@ NVIDIA 与字节跳动合作起源的开源 GPU 加速计算机视觉算法库�
 ```mermaid
 xychart-beta
     title "CVCUDA/CV-CUDA 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 2736 --> 2740
-    line [2737, 2738, 2739, 2738, 2739, 2739]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 2736 --> 2741
+    line [2737, 2738, 2739, 2738, 2739, 2740]
 ```
 
-2026-11-26 2,737 → 2026-12-25 2,739（+2）
+2026-11-27 2,737 → 2026-12-26 2,740（+3）
 
 
 ---

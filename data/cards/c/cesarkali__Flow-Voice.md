@@ -1,6 +1,6 @@
 # cesarkali/Flow-Voice
 
-⭐ 10 · HTML · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/cesarkali/Flow-Voice) · [官网](https://flowvoice.caliberda.com.br) · 个人维护
+⭐ 11 · HTML · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/cesarkali/Flow-Voice) · [官网](https://flowvoice.caliberda.com.br) · 个人维护
 
 **Windows 全局语音听写工具：按快捷键说话，文本落到光标处**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cesarkali/Flow-Voice 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-19", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-19 10 → 2026-12-25 10（+0）
+2026-12-19 10 → 2026-12-26 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # tonywu71/colpali-cookbooks
 
-⭐ 355 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/tonywu71/colpali-cookbooks) · [官网](https://huggingface.co/vidore) · 个人维护
+⭐ 356 · MIT · 推送 2026-09-03 · [GitHub](https://github.com/tonywu71/colpali-cookbooks) · [官网](https://huggingface.co/vidore) · 个人维护
 
 **ColPali 视觉检索模型的教学与微调 notebook 合集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "tonywu71/colpali-cookbooks 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
+    title "tonywu71/colpali-cookbooks 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 354 --> 357
-    line [356, 355, 355]
+    line [355, 356]
 ```
 
-2026-11-26 356 → 2026-12-25 355（-1）
+2026-11-27 355 → 2026-12-26 356（+1）
 
 
 ---

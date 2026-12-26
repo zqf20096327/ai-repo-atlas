@@ -1,6 +1,6 @@
 # getosmo/osmo-ai-plugins
 
-⭐ 14 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/getosmo/osmo-ai-plugins) · [官网](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) · 组织维护
+⭐ 15 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getosmo/osmo-ai-plugins) · [官网](https://getosmo.app/ai-calls/mcp-phone-calls-for-agents) · 组织维护
 
 **让 ChatGPT/Claude 等 AI 客户代打电话并接听的 MCP 服务**
 
@@ -45,13 +45,13 @@ OsmO 是托管式 MCP 服务器（URL api.getosmo.app/mcp），让用户的 AI �
 
 ```mermaid
 xychart-beta
-    title "getosmo/osmo-ai-plugins 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 15
-    line [11, 14]
+    title "getosmo/osmo-ai-plugins 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 16
+    line [11, 14, 15]
 ```
 
-2026-11-26 11 → 2026-12-25 14（+3）
+2026-11-27 11 → 2026-12-26 15（+4）
 
 
 ---

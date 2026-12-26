@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "iflytek/astron-harness-tutorial 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    title "iflytek/astron-harness-tutorial 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-25", "2026-12-26"]
     y-axis "stars" 363 --> 366
-    line [365, 364, 365]
+    line [365, 364, 365, 365]
 ```
 
-2026-11-26 365 → 2026-12-25 365（+0）
+2026-11-27 365 → 2026-12-26 365（+0）
 
 
 ---

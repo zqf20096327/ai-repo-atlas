@@ -46,12 +46,12 @@ Apache-2.0のGitHubテンプレートrepoで、Claude Code契約者が公式公�
 ```mermaid
 xychart-beta
     title "saita-kun/saita-kun-planner 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-18 10 → 2026-12-25 10（+0）
+2026-12-18 10 → 2026-12-26 10（+0）
 
 
 ---

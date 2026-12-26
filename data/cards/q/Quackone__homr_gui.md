@@ -1,6 +1,6 @@
 # Quackone/homr_gui
 
-⭐ 139 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/Quackone/homr_gui) · 个人维护 · 中文 README
+⭐ 140 · Jupyter Notebook · AGPL-3.0 · 推送 2026-09-05 · [GitHub](https://github.com/Quackone/homr_gui) · 个人维护 · 中文 README
 
 **光学乐谱识别桌面 GUI：截图/拖图一键转 MusicXML 与 MIDI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Quackone/homr_gui 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 133 --> 140
-    line [134, 135, 137, 138, 139, 139]
+    title "Quackone/homr_gui 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 134 --> 141
+    line [135, 137, 138, 139, 140]
 ```
 
-2026-11-26 134 → 2026-12-25 139（+5）
+2026-11-27 135 → 2026-12-26 140（+5）
 
 
 ---

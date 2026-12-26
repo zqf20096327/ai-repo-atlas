@@ -1,6 +1,6 @@
 # robbin/grokbot-local-agent
 
-⭐ 104 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/grokbot-local-agent) · 个人维护 · 中文 README
+⭐ 105 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/robbin/grokbot-local-agent) · 个人维护 · 中文 README
 
 **让 Grok Bot 把繁重任务委托给本地 Pi 代理并在完成时唤醒 Bot**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "robbin/grokbot-local-agent 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 103 --> 105
-    line [104, 104]
+    x-axis ["2026-12-23", "2026-12-26"]
+    y-axis "stars" 103 --> 106
+    line [104, 105]
 ```
 
-2026-12-23 104 → 2026-12-25 104（+0）
+2026-12-23 104 → 2026-12-26 105（+1）
 
 
 ---

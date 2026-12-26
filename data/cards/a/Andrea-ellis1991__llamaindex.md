@@ -1,6 +1,6 @@
 # Andrea-ellis1991/llamaindex
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Andrea-ellis1991/llamaindex) · [官网](https://andrea-ellis1991.github.io/llamaindex/) · 个人维护
+⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Andrea-ellis1991/llamaindex) · [官网](https://andrea-ellis1991.github.io/llamaindex/) · 个人维护
 
 **面向 RAG 开发者的 LlamaIndex 日常实践独立参考页面**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Andrea-ellis1991/llamaindex 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 32 --> 200
-    line [46, 186]
+    title "Andrea-ellis1991/llamaindex 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 24 --> 289
+    line [46, 186, 267]
 ```
 
-2026-12-24 46 → 2026-12-25 186（+140）
+2026-12-24 46 → 2026-12-26 267（+221）
 
 
 ---

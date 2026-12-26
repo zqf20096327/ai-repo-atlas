@@ -1,6 +1,6 @@
 # hawerjamon/gpt-pojia
 
-⭐ 186 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
+⭐ 283 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
 **GPT/Codex CLI 破甲提示词包与回归测试工具**
 
@@ -40,6 +40,18 @@
 > L25: - GPT 系破甲提示词包（多版本）
 > L26: - 测试包 + 回归集
 > L88: **支持哪些平台？** — GPT 系列 · Codex CLI
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hawerjamon/gpt-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 177 --> 292
+    line [186, 283]
+```
+
+2026-12-25 186 → 2026-12-26 283（+97）
 
 
 ---

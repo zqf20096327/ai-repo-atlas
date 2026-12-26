@@ -45,12 +45,12 @@ Streamlit 网页应用：粘贴 YouTube 链接后抓取视频字幕（含自动�
 ```mermaid
 xychart-beta
     title "AbdulRehman393/youtube-qa-assistant 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 19（+0）
 
 
 ---

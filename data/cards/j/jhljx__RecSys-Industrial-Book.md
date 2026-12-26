@@ -1,6 +1,6 @@
 # jhljx/RecSys-Industrial-Book
 
-⭐ 512 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
+⭐ 512 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jhljx/RecSys-Industrial-Book) · [官网](https://jhljx.github.io/RecSys-Industrial-Book/) · 个人维护 · 中文 README
 
 **工业推荐系统开源书稿，附本地 AI 学习 Agent 工具**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jhljx/RecSys-Industrial-Book 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 505 --> 513
-    line [506, 507, 508, 509, 510, 512, 510, 511, 512, 511, 512, 512]
+    title "jhljx/RecSys-Industrial-Book 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 506 --> 513
+    line [507, 508, 509, 510, 512, 510, 511, 512, 511, 512, 512]
 ```
 
-2026-11-26 506 → 2026-12-25 512（+6）
+2026-11-27 507 → 2026-12-26 512（+5）
 
 
 ---

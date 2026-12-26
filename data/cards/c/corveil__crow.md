@@ -1,6 +1,6 @@
 # corveil/crow
 
-⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/corveil/crow) · 个人维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
 **自托管 Web 界面，并行管理多个 AI 编码 agent 的工单会话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "corveil/crow 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
     y-axis "stars" 20 --> 23
     line [21, 22, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 22（+1）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

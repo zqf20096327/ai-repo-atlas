@@ -1,6 +1,6 @@
 # wahidmukhtar76/stable-diffusion-guide
 
-⭐ 118 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
+⭐ 118 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wahidmukhtar76/stable-diffusion-guide) · 个人维护
 
 **面向学习者的 Stable Diffusion 图像生成结构化教程与参考指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "wahidmukhtar76/stable-diffusion-guide 星数(近 3 点)"
-    x-axis ["2026-12-05", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-12-05", "2026-12-06", "2026-12-26"]
     y-axis "stars" 57 --> 123
     line [62, 118, 118]
 ```
 
-2026-12-05 62 → 2026-12-25 118（+56）
+2026-12-05 62 → 2026-12-26 118（+56）
 
 
 ---

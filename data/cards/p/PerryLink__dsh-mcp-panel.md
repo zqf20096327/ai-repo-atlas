@@ -1,6 +1,6 @@
 # PerryLink/dsh-mcp-panel
 
-⭐ 102 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 个人维护 · 中文 README
+⭐ 102 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-mcp-panel) · [官网](https://www.npmjs.com/package/dsh-mcp-panel) · 个人维护 · 中文 README
 
 **DSH 宿主的 MCP 服务器管理与诊断控制台插件**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "PerryLink/dsh-mcp-panel 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 98 --> 103
-    line [99, 100, 101, 100, 101, 100, 101, 100, 102, 102]
+    title "PerryLink/dsh-mcp-panel 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 99 --> 103
+    line [100, 101, 100, 101, 100, 101, 100, 102, 102]
 ```
 
-2026-11-26 99 → 2026-12-25 102（+3）
+2026-11-27 100 → 2026-12-26 102（+2）
 
 
 ---

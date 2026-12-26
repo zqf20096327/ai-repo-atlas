@@ -44,13 +44,13 @@ ICLR 2018 论文《Go for a Walk and Arrive at the Answer》的官方代码与�
 
 ```mermaid
 xychart-beta
-    title "shehzaadzd/MINERVA 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 321 --> 324
-    line [323, 322, 322]
+    title "shehzaadzd/MINERVA 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 321 --> 323
+    line [322, 322]
 ```
 
-2026-11-26 323 → 2026-12-25 322（-1）
+2026-11-27 322 → 2026-12-26 322（+0）
 
 
 ---

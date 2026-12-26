@@ -1,6 +1,6 @@
 # steveopen1/ALKAID
 
-⭐ 6 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/steveopen1/ALKAID) · 个人维护 · 中文 README
+⭐ 8 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/steveopen1/ALKAID) · 个人维护 · 中文 README
 
 **给授权渗透测试人员的 AI 自主渗透测试平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "steveopen1/ALKAID 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25"]
+    title "steveopen1/ALKAID 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-18", "2026-12-25", "2026-12-26"]
     y-axis "stars" 1 --> 26
-    line [22, 24, 3, 6]
+    line [22, 24, 3, 6, 8]
 ```
 
-2026-12-10 22 → 2026-12-25 6（-16）
+2026-12-10 22 → 2026-12-26 8（-14）
 
 
 ---

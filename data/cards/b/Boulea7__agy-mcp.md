@@ -1,6 +1,6 @@
 # Boulea7/agy-mcp
 
-⭐ 28 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
 
 **让 MCP 客户端调用 Google Antigravity CLI 的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Boulea7/agy-mcp 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-26 25 → 2026-12-25 28（+3）
+2026-11-27 25 → 2026-12-26 28（+3）
 
 
 ---

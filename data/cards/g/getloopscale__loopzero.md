@@ -1,6 +1,6 @@
 # getloopscale/loopzero
 
-⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/getloopscale/loopzero) · [官网](https://getloopscale.com) · 组织维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/getloopscale/loopzero) · [官网](https://getloopscale.com) · 组织维护
 
 **构建 agent 产品的 TypeScript 全栈框架，含两个成品**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "getloopscale/loopzero 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 9
     line [4, 8, 8]
 ```
 
-2026-12-21 4 → 2026-12-25 8（+4）
+2026-12-21 4 → 2026-12-26 8（+4）
 
 
 ---

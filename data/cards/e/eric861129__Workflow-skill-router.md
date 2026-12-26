@@ -1,6 +1,6 @@
 # eric861129/Workflow-skill-router
 
-⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eric861129/Workflow-skill-router) · [官网](https://huangchiyu.com/Workflow-skill-router/) · 个人维护 · 中文 README
 
 **给 Claude Code/Codex 按 phase 路由 Skill 的工作流插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eric861129/Workflow-skill-router 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

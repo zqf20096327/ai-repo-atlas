@@ -41,13 +41,13 @@ Unstructured-IO 维护的摄取（ingest）工具，用于从各类数据源读�
 
 ```mermaid
 xychart-beta
-    title "Unstructured-IO/unstructured-ingest 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-25"]
-    y-axis "stars" 110 --> 114
-    line [111, 112, 113, 113]
+    title "Unstructured-IO/unstructured-ingest 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
+    y-axis "stars" 111 --> 114
+    line [112, 113, 113]
 ```
 
-2026-11-26 111 → 2026-12-25 113（+2）
+2026-11-27 112 → 2026-12-26 113（+1）
 
 
 ---

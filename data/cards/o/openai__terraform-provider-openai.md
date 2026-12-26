@@ -1,6 +1,6 @@
 # openai/terraform-provider-openai
 
-⭐ 48 · Go Template · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/openai/terraform-provider-openai) · 组织维护
+⭐ 49 · Go Template · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openai/terraform-provider-openai) · 组织维护
 
 **用 Terraform 管理组织级 OpenAI 资源的官方 provider**
 
@@ -46,12 +46,12 @@ OpenAI 官方维护的 Terraform provider，覆盖四类 API 受众：管理 API
 ```mermaid
 xychart-beta
     title "openai/terraform-provider-openai 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 44 --> 49
-    line [45, 46, 45, 46, 48, 47, 48, 48]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 44 --> 50
+    line [45, 46, 45, 46, 48, 47, 48, 49]
 ```
 
-2026-11-26 45 → 2026-12-25 48（+3）
+2026-11-27 45 → 2026-12-26 49（+4）
 
 
 ---

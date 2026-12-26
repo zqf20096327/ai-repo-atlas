@@ -1,6 +1,6 @@
 # loumalouomega/meshioplusplus
 
-⭐ 26 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
+⭐ 26 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/loumalouomega/meshioplusplus) · [官网](https://loumalouomega.github.io/meshioplusplus/) · 个人维护
 
 **面向仿真/CAD 工作流的 C++ 网格文件多格式读写转换库**
 
@@ -47,12 +47,12 @@ C++ 编写的非结构化网格 I/O 库，支持读取与写入 Abaqus、ANSYS�
 ```mermaid
 xychart-beta
     title "loumalouomega/meshioplusplus 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-17", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-17", "2026-12-24", "2026-12-26"]
     y-axis "stars" 22 --> 27
     line [23, 24, 25, 26, 26]
 ```
 
-2026-11-26 23 → 2026-12-25 26（+3）
+2026-11-27 23 → 2026-12-26 26（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # rudrankriyam/Foundation-Models-Framework-Lab
 
-⭐ 1,194 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护 · 中文 README
+⭐ 1,195 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rudrankriyam/Foundation-Models-Framework-Lab) · 个人维护 · 中文 README
 
 **iOS/macOS 工作台：学习和测试 Apple Foundation Models 框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "rudrankriyam/Foundation-Models-Framework-Lab 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-26"]
     y-axis "stars" 1192 --> 1196
-    line [1193, 1194, 1193, 1194, 1195, 1194, 1193, 1194, 1194]
+    line [1193, 1194, 1193, 1194, 1195, 1194, 1193, 1194, 1195]
 ```
 
-2026-11-26 1,193 → 2026-12-25 1,194（+1）
+2026-11-27 1,193 → 2026-12-26 1,195（+2）
 
 
 ---

@@ -45,12 +45,12 @@ SAP SE 与 Eurecom 合作的 Python 项目，实现 kNNSampler 填补算法：�
 ```mermaid
 xychart-beta
     title "SAP/knn-sampler 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

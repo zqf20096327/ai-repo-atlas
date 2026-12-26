@@ -1,6 +1,6 @@
 # linzm1007/nano-vllm-ascend
 
-⭐ 101 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/linzm1007/nano-vllm-ascend) · 个人维护 · 中文 README
+⭐ 102 · Python · MIT · 推送 2026-05-04 · [GitHub](https://github.com/linzm1007/nano-vllm-ascend) · 个人维护 · 中文 README
 
 **面向昇腾 NPU 的轻量 LLM 推理引擎学习项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "linzm1007/nano-vllm-ascend 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 96 --> 102
-    line [97, 98, 99, 100, 101, 101]
+    title "linzm1007/nano-vllm-ascend 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-13", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 97 --> 103
+    line [98, 99, 100, 101, 102]
 ```
 
-2026-11-26 97 → 2026-12-25 101（+4）
+2026-11-27 98 → 2026-12-26 102（+4）
 
 
 ---

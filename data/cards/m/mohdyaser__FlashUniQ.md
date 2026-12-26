@@ -41,6 +41,18 @@ FlashUniQ 提供零校准的通用 2D 码本量化方法（VQ2D_K256 + H₁₆�
 > L67: * macOS on Apple Silicon (M1–M5), Xcode Command Line Tools (`clang`), `cmake`, Python 3.10+
 > L76: # Patches a local copy of llama.cpp (leaves your original install untouched)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mohdyaser/FlashUniQ 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `113bdf2bdf0a` · [字段定义](../../DATASET.md)*

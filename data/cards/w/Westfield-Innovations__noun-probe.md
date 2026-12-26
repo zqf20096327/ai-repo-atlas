@@ -1,6 +1,6 @@
 # Westfield-Innovations/noun-probe
 
-⭐ 3 · Python · 推送 2026-12-09 · [GitHub](https://github.com/Westfield-Innovations/noun-probe) · [官网](https://azus.ai/tools/noun-probe/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **从远程读取 Noun Probe 词表的 Python 读取器，供文档分析用**
 

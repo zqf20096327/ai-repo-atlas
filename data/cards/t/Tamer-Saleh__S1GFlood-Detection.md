@@ -1,6 +1,6 @@
 # Tamer-Saleh/S1GFlood-Detection
 
-⭐ 58 · Python · CC0-1.0 · 推送 2026-05-23 · [GitHub](https://github.com/Tamer-Saleh/S1GFlood-Detection) · [官网](https://github.com/Tamer-Saleh/S1GFloods) · 组织维护 · 中文 README
+⭐ 59 · Python · CC0-1.0 · 推送 2026-05-23 · [GitHub](https://github.com/Tamer-Saleh/S1GFlood-Detection) · [官网](https://github.com/Tamer-Saleh/S1GFloods) · 组织维护 · 中文 README
 
 **SAR 影像洪水检测模型 DAM-Net 与 S1GFloods 基准数据集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Tamer-Saleh/S1GFlood-Detection 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 56 --> 59
-    line [57, 58, 58]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59]
 ```
 
-2026-11-26 57 → 2026-12-25 58（+1）
+2026-11-27 57 → 2026-12-26 59（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # everworld-games/EverWorld-Omni
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/everworld-games/EverWorld-Omni) · [官网](https://everworld.games/omni/) · 组织维护 · 中文 README
 
 **33B 统一多模态视频生成模型：四种输入模式一次生成音画同步视频**
 
@@ -41,6 +41,18 @@
 > L5: Start with text, a first frame, a pair of keyframes or multimodal references. One 33B model generates the visuals, d
 > L57: EverWorld-Omni-1.0 is an all-in-one open multimodal video foundation model. A single 33B transformer, fine-tuned fr
 > L71: |**EverWorld-Omni-1.0** 50-step Base · unified backbone|33B dense 15 shards · 61.73 GiB|Text / first frame / keyfra
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "everworld-games/EverWorld-Omni 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 25
+    line [12, 24]
+```
+
+2026-12-25 12 → 2026-12-26 24（+12）
 
 
 ---

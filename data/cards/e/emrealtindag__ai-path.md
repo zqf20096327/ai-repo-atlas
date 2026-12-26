@@ -1,6 +1,6 @@
 # emrealtindag/ai-path
 
-⭐ 563 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
+⭐ 612 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/emrealtindag/ai-path) · 个人维护
 
 **从零到自主飞行的机器人/AI 自学课程路径**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "emrealtindag/ai-path 星数(近 6 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 162 --> 599
-    line [198, 249, 292, 389, 485, 563]
+    title "emrealtindag/ai-path 星数(近 7 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 157 --> 653
+    line [198, 249, 292, 389, 485, 563, 612]
 ```
 
-2026-12-20 198 → 2026-12-25 563（+365）
+2026-12-20 198 → 2026-12-26 612（+414）
 
 
 ---

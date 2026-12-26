@@ -1,17 +1,17 @@
 # FurkanGozukara/Stable-Diffusion
 
-⭐ 2,801 · Jupyter Notebook · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
+⭐ 2,801 · Jupyter Notebook · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FurkanGozukara/Stable-Diffusion) · [官网](https://www.youtube.com/SECourses) · 个人维护
 
-**生成式 AI 教学视频清单：覆盖 SD/FLUX 训练与部署教程**
+**生成式 AI 图像/视频教程集合：面向学习者的教学与指南**
 
-由一位计算机工程博士、高校教师兼生成式 AI 研究者维护的教程视频索引仓库，收录 SECourses 频道的系列视频列表（含编号、标题与链接），内容涉及 Stable Diffusion/SDXL/FLUX 的安装、DreamBooth、LoRA/Kohya 训练、ControlNet、TensorRT 加速、DeepFake、虚拟试衣等，并说明提供人工校正字幕与视频章节。仓库本体不含可安装软件，仅组织视频与配套平台链接（YouTube、Patreon、Discord、Udemy）。
+SECourses 频道的教程索引仓库，覆盖 ComfyUI、SwarmUI、FLUX、Stable Diffusion、LoRA 训练、TTS、换脸、视频生成与超分等主题的教程、书面指南与实测对比。作者为高校助理教授兼生成式 AI 研究者。配套的一键安装器、预设与应用发布在其 Patreon 平台，仓库本身不直接分发软件，仅提供教程视频、章节笔记与文字指南的链接组织。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,38 +20,39 @@
 
 ## 能力要点
 
-- 70+ 编号教程视频清单，覆盖安装、训练、推理加速与云端平台使用
-- 视频附人工校正字幕与章节目录
-- 教程平台覆盖本地 PC、Google Colab、RunPod、Kaggle、Massed Compute
+- 按最新教程/应用/指南组织的教程索引
+- 书面指南含 RTX 5090 等环境下的实测数据与决策表
+- 配套应用与一键安装器通过 Patreon 分发
+- 覆盖图像、视频、音频（TTS/克隆）、3D 多模态教程
 
 ## 适用场景
 
-- 想按步骤学会安装与使用 Stable Diffusion/ComfyUI 等 WebUI
-- 查找 LoRA/DreamBooth 训练的教学视频
-- 了解在 Colab/RunPod/Kaggle 上免费或云端跑 SD 的方法
+- 学习在 Windows 上安装运行 ComfyUI/SwarmUI
+- 按显存规模选择合适的 LoRA 训练方案
+- 查找视频超分与语音克隆工具的入门教程
 
 ## 场景标签
 
-`教程课程` `图像生成` `微调` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `教程课程` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: # Expert-Level Tutorials on Generative AI
-> L26: #### Our 2,500+ Stars GitHub Stable Diffusion and other tutorials repo ⤵️
-> L40: ## Tutorial Videos
+> L3: # Stable Diffusion, ComfyUI and SwarmUI: Expert-Level Tutorials on Generative AI
+> L5: ### SECourses is a dedicated YouTube channel for the following topics : Tech, AI, News, Science, Robotics, Singulari
+> L62: ## Apps and 1-Click Installers
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "FurkanGozukara/Stable-Diffusion 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-23", "2026-12-26"]
     y-axis "stars" 2785 --> 2802
     line [2786, 2787, 2788, 2790, 2791, 2793, 2795, 2797, 2798, 2799, 2800, 2801, 2801]
 ```
 
-2026-11-26 2,786 → 2026-12-25 2,801（+15）
+2026-11-27 2,786 → 2026-12-26 2,801（+15）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `838b2c547b73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7517954bd88` · [字段定义](../../DATASET.md)*

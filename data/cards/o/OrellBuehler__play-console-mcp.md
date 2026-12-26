@@ -1,6 +1,6 @@
 # OrellBuehler/play-console-mcp
 
-⭐ 11 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OrellBuehler/play-console-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/play-console-mcp) · 个人维护
+⭐ 11 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OrellBuehler/play-console-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/play-console-mcp) · 个人维护
 
 **给 AI agent 接入 Google Play Console 的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrellBuehler/play-console-mcp 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-16 11 → 2026-12-25 11（+0）
+2026-12-16 11 → 2026-12-26 11（+0）
 
 
 ---

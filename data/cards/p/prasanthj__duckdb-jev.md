@@ -1,6 +1,6 @@
 # prasanthj/duckdb-jev
 
-⭐ 16 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/prasanthj/duckdb-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
+⭐ 15 · C++ · Apache-2.0 · 推送 2026-10-21 · [GitHub](https://github.com/prasanthj/duckdb-jev) · [官网](https://docs.typesafe.ai/) · 个人维护
 
 **DuckDB 原生扩展：从 SQL 调用 TypeSafe/Jev 做分类与语义判定**
 
@@ -45,12 +45,12 @@ C++ 编写的 DuckDB 扩展，通过 SQL 标量函数（jev/jev_choice/jev_score
 ```mermaid
 xychart-beta
     title "prasanthj/duckdb-jev 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 14 --> 17
-    line [15, 16, 16]
+    line [15, 16, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

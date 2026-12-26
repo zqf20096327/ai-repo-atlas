@@ -1,6 +1,6 @@
 # LLMQuant/skills
 
-⭐ 256 · Shell · MIT · 推送 2026-05-30 · [GitHub](https://github.com/LLMQuant/skills) · [官网](https://llmquantdata.com/agent) · 组织维护 · 中文 README
+⭐ 257 · Shell · MIT · 推送 2026-05-30 · [GitHub](https://github.com/LLMQuant/skills) · [官网](https://llmquantdata.com/agent) · 组织维护 · 中文 README
 
 **面向金融 Agent 的技能目录：18 类工作流接入 LLMQuant Data**
 
@@ -45,12 +45,12 @@ LLMQuant 维护的金融 agent 技能目录仓库：以类别文件夹为安装�
 ```mermaid
 xychart-beta
     title "LLMQuant/skills 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 249 --> 257
-    line [250, 251, 252, 253, 254, 255, 256, 256]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-04", "2026-12-05", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 249 --> 258
+    line [250, 251, 252, 253, 254, 255, 256, 257]
 ```
 
-2026-11-26 250 → 2026-12-25 256（+6）
+2026-11-27 250 → 2026-12-26 257（+7）
 
 
 ---

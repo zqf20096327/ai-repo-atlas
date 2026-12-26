@@ -1,6 +1,6 @@
 # Silbercue/SilbercueSwift
 
-⭐ 10 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Silbercue/SilbercueSwift) · [官网](https://second-truth.com/) · 个人维护
+⭐ 10 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Silbercue/SilbercueSwift) · [官网](https://second-truth.com/) · 个人维护
 
 **iOS 开发 MCP 服务器：为 AI agent 提供构建、测试与 UI 自动化工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Silbercue/SilbercueSwift 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

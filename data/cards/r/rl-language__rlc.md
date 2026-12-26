@@ -1,6 +1,6 @@
 # rl-language/rlc
 
-⭐ 63 · Ragel · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
+⭐ 63 · Ragel · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/rl-language/rlc) · 个人维护
 
 **面向程序员描述回合制交互系统并训练 RL 智能体的编译型语言**
 
@@ -44,12 +44,12 @@ Rulebook（RLC）是一种面向交互系统的编译型语言：按顺序书写
 ```mermaid
 xychart-beta
     title "rl-language/rlc 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-16", "2026-12-26"]
     y-axis "stars" 61 --> 65
     line [64, 62, 63, 63]
 ```
 
-2026-11-26 64 → 2026-12-25 63（-1）
+2026-11-27 64 → 2026-12-26 63（-1）
 
 
 ---

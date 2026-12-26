@@ -1,6 +1,6 @@
 # Alaa-Eldeen-Essam/hibr
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Alaa-Eldeen-Essam/hibr) · [官网](https://alaa-eldeen-essam.github.io/hibr/) · 个人维护
 
 **本地拉取、运行并对比 25+ OCR 引擎的多语言 OCR 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Alaa-Eldeen-Essam/hibr 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 2 --> 6
     line [3, 5, 5]
 ```
 
-2026-12-21 3 → 2026-12-25 5（+2）
+2026-12-21 3 → 2026-12-26 5（+2）
 
 
 ---

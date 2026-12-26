@@ -47,12 +47,12 @@ Kubic 是 Konic Labs 开源的编程 Agent，在终端或编辑器（通过 Agen
 ```mermaid
 xychart-beta
     title "konic-labs/kubic 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-26 34 → 2026-12-25 34（+0）
+2026-11-27 34 → 2026-12-26 34（+0）
 
 
 ---

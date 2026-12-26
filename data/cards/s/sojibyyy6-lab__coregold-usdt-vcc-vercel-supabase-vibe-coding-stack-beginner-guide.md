@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "sojibyyy6-lab/coregold-usdt-vcc-vercel-supabase-vibe-coding-stack-beginner-guide 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 5 --> 43
     line [8, 18, 24, 40, 40]
 ```
 
-2026-12-19 8 → 2026-12-25 40（+32）
+2026-12-19 8 → 2026-12-26 40（+32）
 
 
 ---

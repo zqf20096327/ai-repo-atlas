@@ -1,6 +1,6 @@
 # isjinghao/OralGPT
 
-⭐ 115 · Python · 推送 2026-12-14 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护
+⭐ 116 · Python · 推送 2026-12-14 · [GitHub](https://github.com/isjinghao/OralGPT) · [官网](https://arxiv.org/abs/2509.09254) · 组织维护
 
 **牙科 AI 模型与基准系列：口腔影像分析与临床评估**
 
@@ -45,12 +45,12 @@ OralGPT Family 汇总面向数字牙科的模型与基准：全景 X 光分析 M
 ```mermaid
 xychart-beta
     title "isjinghao/OralGPT 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 112 --> 116
-    line [113, 114, 115, 115]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 112 --> 117
+    line [113, 114, 115, 116]
 ```
 
-2026-11-26 113 → 2026-12-25 115（+2）
+2026-11-27 113 → 2026-12-26 116（+3）
 
 
 ---

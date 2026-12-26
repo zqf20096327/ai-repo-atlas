@@ -1,6 +1,6 @@
 # lobehub/lobe-vidol
 
-⭐ 1,004 · TypeScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-vidol) · [官网](https://vidol.lobehub.com) · 组织维护 · 中文 README
+⭐ 1,005 · TypeScript · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/lobehub/lobe-vidol) · [官网](https://vidol.lobehub.com) · 组织维护 · 中文 README
 
 **面向用户的虚拟偶像创作与对话平台**
 
@@ -46,12 +46,12 @@ LobeHub 团队开发的 Web 应用：用户可创建虚拟偶像角色、上传 
 ```mermaid
 xychart-beta
     title "lobehub/lobe-vidol 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 997 --> 1005
-    line [998, 999, 1000, 1001, 1003, 1004, 1004]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-16", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 997 --> 1006
+    line [998, 999, 1000, 1001, 1003, 1004, 1005]
 ```
 
-2026-11-26 998 → 2026-12-25 1,004（+6）
+2026-11-27 998 → 2026-12-26 1,005（+7）
 
 
 ---

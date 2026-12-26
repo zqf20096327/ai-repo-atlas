@@ -1,6 +1,6 @@
 # CodeSoul-co/Plasmod
 
-⭐ 32 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CodeSoul-co/Plasmod) · [官网](https://plasmod.code-soul.com/) · 组织维护
+⭐ 34 · Go · MIT · 推送 2026-12-15 · [GitHub](https://github.com/CodeSoul-co/Plasmod) · [官网](https://plasmod.code-soul.com/) · 组织维护
 
 **面向 AI Agent 的原生数据库：记忆、状态与结构化证据检索**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "CodeSoul-co/Plasmod 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 25 --> 33
-    line [26, 27, 28, 29, 31, 32]
+    title "CodeSoul-co/Plasmod 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-15", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 35
+    line [26, 27, 28, 29, 31, 32, 34]
 ```
 
-2026-11-26 26 → 2026-12-25 32（+6）
+2026-11-27 26 → 2026-12-26 34（+8）
 
 
 ---

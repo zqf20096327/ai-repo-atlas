@@ -1,6 +1,6 @@
 # cola-runner/awesome-tui-design
 
-⭐ 52 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/cola-runner/awesome-tui-design) · 个人维护
+⭐ 53 · Python · MIT · 推送 2026-04-05 · [GitHub](https://github.com/cola-runner/awesome-tui-design) · 个人维护
 
 **面向 AI 编码 agent 的终端 UI 设计系统清单（DESIGN.md 合集）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "cola-runner/awesome-tui-design 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 45 --> 53
-    line [47, 46, 47, 48, 49, 51, 52, 52]
+    title "cola-runner/awesome-tui-design 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-07", "2026-12-10", "2026-12-14", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 45 --> 54
+    line [46, 47, 48, 49, 51, 52, 53]
 ```
 
-2026-11-26 47 → 2026-12-25 52（+5）
+2026-11-27 46 → 2026-12-26 53（+7）
 
 
 ---

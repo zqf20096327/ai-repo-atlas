@@ -1,6 +1,6 @@
 # Mas-inx/lumen-ai-video-editor
 
-⭐ 27 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mas-inx/lumen-ai-video-editor) · [官网](https://github.com/Mas-inx/lumen-ai-video-editor/releases/latest) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/Mas-inx/lumen-ai-video-editor) · [官网](https://github.com/Mas-inx/lumen-ai-video-editor/releases/latest) · 个人维护
 
 **开源 Windows AI 视频编辑器：Copilot 可看可听并直接剪辑时间线**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Mas-inx/lumen-ai-video-editor 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25"]
+    title "Mas-inx/lumen-ai-video-editor 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-05", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 20 --> 29
-    line [21, 22, 23, 24, 25, 26, 27, 28, 27]
+    line [21, 22, 23, 24, 25, 26, 27, 28, 27, 28]
 ```
 
-2026-11-26 21 → 2026-12-25 27（+6）
+2026-11-27 21 → 2026-12-26 28（+7）
 
 
 ---

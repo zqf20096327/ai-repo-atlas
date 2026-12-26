@@ -1,6 +1,6 @@
 # elon-lo/omitless
 
-⭐ 3 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elon-lo/omitless) · [官网](https://omitless.elonlo.top) · 个人维护 · 中文 README
+⭐ 4 · Java · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elon-lo/omitless) · [官网](https://omitless.elonlo.top) · 个人维护 · 中文 README
 
 **为国内出行生成行李清单，附可溯源的官方安检规则提醒**
 
@@ -39,6 +39,18 @@
 
 > L3: 为国内出行生成可逐项勾选的行李清单，飞机和火车行程附带官方运输规则提醒。
 > L74: 一次生成的流程：浏览器 → Java（校验、限流）→ Agent（天气和规则选择并行 → 生成 → 核对，不通过最多修复一次 → 硬规则）→ Java 落库 → 推送结果。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "elon-lo/omitless 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

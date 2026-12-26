@@ -1,6 +1,6 @@
 # jhuus/HawkEars
 
-⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jhuus/HawkEars) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jhuus/HawkEars) · 个人维护
 
 **检测音频录音中鸟类与两栖动物声音的桌面应用**
 
@@ -45,12 +45,12 @@ HawkEars 是一个声学检测桌面应用，训练模型可识别加拿大及�
 ```mermaid
 xychart-beta
     title "jhuus/HawkEars 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

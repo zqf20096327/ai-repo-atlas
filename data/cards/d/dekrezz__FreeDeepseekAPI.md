@@ -1,6 +1,6 @@
 # dekrezz/FreeDeepseekAPI
 
-⭐ 58 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护
+⭐ 59 · JavaScript · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/dekrezz/FreeDeepseekAPI) · 个人维护
 
 **把免费 DeepSeek 网页账号转成本地 OpenAI 兼容 API 的代理工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "dekrezz/FreeDeepseekAPI 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 51 --> 59
-    line [52, 53, 54, 55, 56, 55, 57, 58, 58]
+    title "dekrezz/FreeDeepseekAPI 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 52 --> 60
+    line [53, 54, 55, 56, 55, 57, 58, 59]
 ```
 
-2026-11-26 52 → 2026-12-25 58（+6）
+2026-11-27 53 → 2026-12-26 59（+6）
 
 
 ---

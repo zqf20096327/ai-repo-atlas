@@ -45,12 +45,12 @@ Google DeepMind Robotics 发布的 Python 包，定义强化学习环境与策�
 ```mermaid
 xychart-beta
     title "google-deepmind/gdm_robotics 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-12", "2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-12 10 → 2026-12-25 11（+1）
+2026-12-12 10 → 2026-12-26 11（+1）
 
 
 ---

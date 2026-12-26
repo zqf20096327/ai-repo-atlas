@@ -1,6 +1,6 @@
 # SubashSK777/SkillMatch-AI_Resume_Analyzer
 
-⭐ 12 · Jupyter Notebook · 推送 2026-03-21 · [GitHub](https://github.com/SubashSK777/SkillMatch-AI_Resume_Analyzer) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **解析简历 PDF 并生成评价与改进建议的 AI 应用**
 

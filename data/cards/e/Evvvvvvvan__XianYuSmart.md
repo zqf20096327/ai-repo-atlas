@@ -1,6 +1,6 @@
 # Evvvvvvvan/XianYuSmart
 
-⭐ 126 · Java · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Evvvvvvvan/XianYuSmart) · 个人维护 · 中文 README
+⭐ 127 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Evvvvvvvan/XianYuSmart) · 个人维护 · 中文 README
 
 **给闲鱼虚拟商品商家的自动发货与 AI 客服运营系统**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Evvvvvvvan/XianYuSmart 星数(近 10 点)"
-    x-axis ["2026-11-18", "2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 107 --> 127
-    line [108, 109, 110, 113, 115, 122, 123, 125, 126, 126]
+    title "Evvvvvvvan/XianYuSmart 星数(近 9 点)"
+    x-axis ["2026-11-19", "2026-11-23", "2026-11-26", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 108 --> 128
+    line [109, 110, 113, 115, 122, 123, 125, 126, 127]
 ```
 
-2026-11-18 108 → 2026-12-25 126（+18）
+2026-11-19 109 → 2026-12-26 127（+18）
 
 
 ---

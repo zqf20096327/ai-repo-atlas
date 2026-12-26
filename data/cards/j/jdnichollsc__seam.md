@@ -1,6 +1,6 @@
 # jdnichollsc/seam
 
-⭐ 29 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jdnichollsc/seam) · [官网](https://jdnichollsc.github.io/seam/) · 个人维护
 
 **在本地 GPU 上用 LTX 模型生成首尾帧间 AI 视频转场**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jdnichollsc/seam 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-09", "2026-12-26"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-26 27 → 2026-12-25 29（+2）
+2026-11-27 27 → 2026-12-26 29（+2）
 
 
 ---

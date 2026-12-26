@@ -1,6 +1,6 @@
 # chnjames/AIGEOTOOLS
 
-⭐ 196 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/chnjames/AIGEOTOOLS) · 个人维护 · 中文 README
+⭐ 197 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/chnjames/AIGEOTOOLS) · 个人维护 · 中文 README
 
 **帮企业在 AI 搜索回答中被优先引用的 GEO 内容优化平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chnjames/AIGEOTOOLS 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 189 --> 197
-    line [190, 191, 193, 194, 195, 196]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 190 --> 198
+    line [191, 193, 194, 195, 196, 197]
 ```
 
-2026-11-26 190 → 2026-12-25 196（+6）
+2026-11-27 191 → 2026-12-26 197（+6）
 
 
 ---

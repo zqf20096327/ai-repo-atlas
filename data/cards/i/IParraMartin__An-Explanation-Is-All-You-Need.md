@@ -1,6 +1,6 @@
 # IParraMartin/An-Explanation-Is-All-You-Need
 
-⭐ 43 · Python · 推送 2026-04-16 · [GitHub](https://github.com/IParraMartin/An-Explanation-Is-All-You-Need) · 个人维护
+⭐ 42 · Python · 推送 2026-04-16 · [GitHub](https://github.com/IParraMartin/An-Explanation-Is-All-You-Need) · 个人维护
 
 **给深度学习初学者：带逐块注释的 Transformer 从零实现**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "IParraMartin/An-Explanation-Is-All-You-Need 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 42 --> 44
-    line [43, 43]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 41 --> 44
+    line [43, 42]
 ```
 
-2026-11-26 43 → 2026-12-25 43（+0）
+2026-11-27 43 → 2026-12-26 42（-1）
 
 
 ---

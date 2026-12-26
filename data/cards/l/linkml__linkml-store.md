@@ -46,13 +46,13 @@ LinkML 维护的数据管理抽象层，封装 DuckDB、MongoDB、Neo4j、Solr�
 
 ```mermaid
 xychart-beta
-    title "linkml/linkml-store 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    title "linkml/linkml-store 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-25", "2026-12-26"]
     y-axis "stars" 26 --> 30
-    line [27, 28, 29]
+    line [27, 28, 29, 29]
 ```
 
-2026-11-26 27 → 2026-12-25 29（+2）
+2026-11-27 27 → 2026-12-26 29（+2）
 
 
 ---

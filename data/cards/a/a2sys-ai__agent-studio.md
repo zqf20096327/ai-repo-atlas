@@ -1,6 +1,6 @@
 # a2sys-ai/agent-studio
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/a2sys-ai/agent-studio) · [官网](https://a2sys.ai) · 组织维护
+⭐ 35 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/a2sys-ai/agent-studio) · [官网](https://a2sys.ai) · 组织维护
 
 **给开发者评测与调试 AI agent 的自托管平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "a2sys-ai/agent-studio 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 6 --> 36
-    line [8, 20, 27, 29, 32, 33, 34]
+    title "a2sys-ai/agent-studio 星数(近 8 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 37
+    line [8, 20, 27, 29, 32, 33, 34, 35]
 ```
 
-2026-12-19 8 → 2026-12-25 34（+26）
+2026-12-19 8 → 2026-12-26 35（+27）
 
 
 ---

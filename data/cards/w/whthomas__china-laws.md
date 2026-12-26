@@ -1,6 +1,6 @@
 # whthomas/china-laws
 
-⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/whthomas/china-laws) · 个人维护 · 中文 README
 
 **为 Agent/RAG 提供每日同步的中国法律法规全文数据集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "whthomas/china-laws 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25]
+    title "whthomas/china-laws 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 22 --> 27
+    line [23, 24, 25, 26]
 ```
 
-2026-12-21 23 → 2026-12-25 25（+2）
+2026-12-21 23 → 2026-12-26 26（+3）
 
 
 ---

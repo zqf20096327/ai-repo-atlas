@@ -1,6 +1,6 @@
 # KeithZ117/Comfyui-anima-sampler
 
-⭐ 61 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/KeithZ117/Comfyui-anima-sampler) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-06-10 · [GitHub](https://github.com/KeithZ117/Comfyui-anima-sampler) · 个人维护
 
 **面向 Anima 模型的 ComfyUI 自定义采样器节点集**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "KeithZ117/Comfyui-anima-sampler 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-25"]
+    title "KeithZ117/Comfyui-anima-sampler 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
     y-axis "stars" 60 --> 63
-    line [61, 62, 61, 61]
+    line [62, 61, 62]
 ```
 
-2026-11-26 61 → 2026-12-25 61（+0）
+2026-11-27 62 → 2026-12-26 62（+0）
 
 
 ---

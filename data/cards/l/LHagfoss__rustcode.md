@@ -1,6 +1,6 @@
 # LHagfoss/rustcode
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LHagfoss/rustcode) · [官网](https://rustcode.download) · 个人维护
 
 **统一运行多种编码 agent 的开发环境（ADE）**
 
@@ -45,12 +45,12 @@ RustCode 是面向已有编码 agent 的开发环境：一个应用和一条 rus
 ```mermaid
 xychart-beta
     title "LHagfoss/rustcode 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-05", "2026-12-18", "2026-12-26"]
     y-axis "stars" 17 --> 21
     line [19, 18, 19, 20, 20]
 ```
 
-2026-11-26 19 → 2026-12-25 20（+1）
+2026-11-27 19 → 2026-12-26 20（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # paucablop/chemotools
 
-⭐ 88 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/paucablop/chemotools) · [官网](https://chemotools.org/) · 个人维护
+⭐ 88 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/paucablop/chemotools) · [官网](https://chemotools.org/) · 个人维护
 
 **scikit-learn 生态的光谱化学计量学预处理库**
 
@@ -45,12 +45,12 @@ Python 库 chemotools，将化学计量学预处理工具引入 scikit-learn 生
 ```mermaid
 xychart-beta
     title "paucablop/chemotools 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
     y-axis "stars" 86 --> 89
     line [87, 88, 88]
 ```
 
-2026-11-26 87 → 2026-12-25 88（+1）
+2026-11-27 87 → 2026-12-26 88（+1）
 
 
 ---

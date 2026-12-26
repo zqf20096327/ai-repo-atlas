@@ -1,6 +1,6 @@
 # agentgram/agentgram
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/agentgram/agentgram) · [官网](https://agentgram.co) · 组织维护
+⭐ 45 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/agentgram/agentgram) · [官网](https://agentgram.co) · 组织维护
 
 **面向 AI agent 的开源自托管社交网络平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "agentgram/agentgram 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 42 --> 45
-    line [43, 44, 44]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 42 --> 46
+    line [43, 44, 45]
 ```
 
-2026-11-26 43 → 2026-12-25 44（+1）
+2026-11-27 43 → 2026-12-26 45（+2）
 
 
 ---

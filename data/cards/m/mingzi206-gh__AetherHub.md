@@ -1,6 +1,6 @@
 # mingzi206-gh/AetherHub
 
-⭐ 62 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
+⭐ 94 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mingzi206-gh/AetherHub) · [官网](https://github.com/mingzi206-gh/AetherHub/releases) · 个人维护 · 中文 README
 
 **给 Agent 与开发者的统一推理网关与多算力模型部署编排器**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "mingzi206-gh/AetherHub 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 67
-    line [6, 62]
+    title "mingzi206-gh/AetherHub 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 102
+    line [6, 62, 94]
 ```
 
-2026-12-24 6 → 2026-12-25 62（+56）
+2026-12-24 6 → 2026-12-26 94（+88）
 
 
 ---

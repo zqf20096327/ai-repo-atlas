@@ -1,6 +1,6 @@
 # furqan4545/yummyseo
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/furqan4545/yummyseo) · [官网](https://yummyseo.com) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/furqan4545/yummyseo) · [官网](https://yummyseo.com) · 个人维护
 
 **给站长做 SEO 全站审计并用自有 AI 修复问题**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "furqan4545/yummyseo 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-25 4（+1）
+2026-12-17 3 → 2026-12-26 4（+1）
 
 
 ---

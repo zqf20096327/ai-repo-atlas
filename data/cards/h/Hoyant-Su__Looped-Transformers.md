@@ -1,6 +1,6 @@
 # Hoyant-Su/Looped-Transformers
 
-⭐ 4 · TeX · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [官网](https://hoyant-su.github.io/Looped-Transformers/) · 组织维护
+⭐ 4 · TeX · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Hoyant-Su/Looped-Transformers) · [官网](https://hoyant-su.github.io/Looped-Transformers/) · 组织维护
 
 **循环 Transformer 领域的论文/代码/模型策展综述清单**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Hoyant-Su/Looped-Transformers 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-24 4 → 2026-12-25 4（+0）
+2026-12-24 4 → 2026-12-26 4（+0）
 
 
 ---

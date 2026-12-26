@@ -1,6 +1,6 @@
 # namanwtf/atom
 
-⭐ 8 · Kotlin · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/namanwtf/atom) · [官网](https://namanwtf.github.io/atom/) · 个人维护
+⭐ 8 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/namanwtf/atom) · [官网](https://namanwtf.github.io/atom/) · 个人维护
 
 **安卓设备上的开源 AI agent：替你操作应用并本地跑 Linux**
 
@@ -45,13 +45,13 @@ ATOM 是一款 Android 端的开源 AI agent 应用（GPL-3.0，APK 约 7MB）�
 
 ```mermaid
 xychart-beta
-    title "namanwtf/atom 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
+    title "namanwtf/atom 星数(近 7 点)"
+    x-axis ["2026-12-10", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 9
-    line [3, 4, 5, 6, 7, 8]
+    line [3, 4, 5, 6, 7, 8, 8]
 ```
 
-2026-12-10 3 → 2026-12-25 8（+5）
+2026-12-10 3 → 2026-12-26 8（+5）
 
 
 ---

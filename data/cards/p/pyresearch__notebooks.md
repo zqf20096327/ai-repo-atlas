@@ -46,12 +46,12 @@ PyResearch 维护的计算机视觉教程仓库，收录 14 个免费 Google Col
 ```mermaid
 xychart-beta
     title "pyresearch/notebooks 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-26 54 → 2026-12-25 54（+0）
+2026-11-27 54 → 2026-12-26 54（+0）
 
 
 ---

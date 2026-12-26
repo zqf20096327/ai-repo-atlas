@@ -1,6 +1,6 @@
 # bhavik-mangla/MDKeyChunker
 
-⭐ 11 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/bhavik-mangla/MDKeyChunker) · [官网](https://pypi.org/project/mdkeychunker/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-10-26 · [GitHub](https://github.com/bhavik-mangla/MDKeyChunker) · [官网](https://pypi.org/project/mdkeychunker/) · 个人维护
 
 **面向 RAG 的标题感知分块库与检索栈诊断工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "bhavik-mangla/MDKeyChunker 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 10（-1）
 
 
 ---

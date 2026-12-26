@@ -1,6 +1,6 @@
 # leafsphp/leaf
 
-⭐ 1,345 · PHP · MIT · 推送 2026-12-16 · [GitHub](https://github.com/leafsphp/leaf) · [官网](https://leafphp.dev) · 组织维护
+⭐ 1,345 · PHP · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leafsphp/leaf) · [官网](https://leafphp.dev) · 组织维护
 
 **轻量级 PHP 框架，可手动或借助 AI 构建应用**
 
@@ -45,12 +45,12 @@ Leaf 是一个精简的 PHP Web 框架，面向开发者体验与高性能，用
 ```mermaid
 xychart-beta
     title "leafsphp/leaf 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 1344 --> 1346
     line [1345, 1345]
 ```
 
-2026-12-24 1,345 → 2026-12-25 1,345（+0）
+2026-12-24 1,345 → 2026-12-26 1,345（+0）
 
 
 ---

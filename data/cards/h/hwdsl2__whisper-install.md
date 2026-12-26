@@ -1,6 +1,6 @@
 # hwdsl2/whisper-install
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/whisper-install) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-13 · [GitHub](https://github.com/hwdsl2/whisper-install) · 个人维护
 
 **Linux 一键安装 Whisper 语音转写 API 服务器脚本**
 
@@ -47,12 +47,12 @@ Bash 安装脚本，在 Ubuntu/Debian/AlmaLinux/Rocky/CentOS/RHEL/Fedora 上自�
 ```mermaid
 xychart-beta
     title "hwdsl2/whisper-install 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 13（+2）
 
 
 ---

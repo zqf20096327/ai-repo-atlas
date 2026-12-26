@@ -1,6 +1,6 @@
 # GreenCoreFast/gpt-researcher
 
-⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GreenCoreFast/gpt-researcher) · [官网](https://greencorefast.github.io/gpt-researcher/) · 组织维护
+⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GreenCoreFast/gpt-researcher) · [官网](https://greencorefast.github.io/gpt-researcher/) · 组织维护
 
 **面向分析人员的 Windows 桌面工具：多步网页检索并生成带引证报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "GreenCoreFast/gpt-researcher 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 204
-    line [49, 190]
+    title "GreenCoreFast/gpt-researcher 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 288
+    line [49, 190, 267]
 ```
 
-2026-12-24 49 → 2026-12-25 190（+141）
+2026-12-24 49 → 2026-12-26 267（+218）
 
 
 ---

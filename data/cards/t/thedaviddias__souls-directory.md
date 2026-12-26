@@ -1,6 +1,6 @@
 # thedaviddias/souls-directory
 
-⭐ 170 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/thedaviddias/souls-directory) · [官网](https://souls.directory) · 个人维护
+⭐ 171 · TypeScript · MIT · 推送 2026-12-13 · [GitHub](https://github.com/thedaviddias/souls-directory) · [官网](https://souls.directory) · 个人维护
 
 **OpenClaw 智能体 SOUL.md 人格模板策展目录**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "thedaviddias/souls-directory 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 166 --> 171
-    line [168, 167, 168, 169, 170, 170]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-12", "2026-12-14", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 166 --> 172
+    line [168, 167, 168, 169, 170, 171]
 ```
 
-2026-11-26 168 → 2026-12-25 170（+2）
+2026-11-27 168 → 2026-12-26 171（+3）
 
 
 ---

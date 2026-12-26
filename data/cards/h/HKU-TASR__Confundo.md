@@ -1,6 +1,6 @@
 # HKU-TASR/Confundo
 
-⭐ 10 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/HKU-TASR/Confundo) · 组织维护
+⭐ 11 · Python · MIT · 推送 2026-06-06 · [GitHub](https://github.com/HKU-TASR/Confundo) · 组织维护
 
 **面向 RAG 系统的投毒攻击研究框架，微调 LLM 生成鲁棒毒文**
 
@@ -46,12 +46,12 @@ USENIX Security 2026 论文配套代码：微调大语言模型作为毒文生�
 ```mermaid
 xychart-beta
     title "HKU-TASR/Confundo 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

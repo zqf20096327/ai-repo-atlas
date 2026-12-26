@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 636 --> 642
-    line [637, 638, 639, 640, 641, 641]
+    title "johnsonhk88/AI-Bank-Statement-Document-Automation-By-LLM-And-Personal-Finanical-Analysis-Prediction 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-18", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 637 --> 642
+    line [638, 639, 640, 641, 641]
 ```
 
-2026-11-26 637 → 2026-12-25 641（+4）
+2026-11-27 638 → 2026-12-26 641（+3）
 
 
 ---

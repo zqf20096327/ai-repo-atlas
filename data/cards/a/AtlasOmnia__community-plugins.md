@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "AtlasOmnia/community-plugins 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 59 --> 63
-    line [60, 61, 62, 62]
+    title "AtlasOmnia/community-plugins 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 60 --> 63
+    line [61, 62, 62]
 ```
 
-2026-11-26 60 → 2026-12-25 62（+2）
+2026-11-27 61 → 2026-12-26 62（+1）
 
 
 ---

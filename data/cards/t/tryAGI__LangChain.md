@@ -1,6 +1,6 @@
 # tryAGI/LangChain
 
-⭐ 1,084 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tryAGI/LangChain) · [官网](https://tryagi.github.io/LangChain/) · 组织维护
+⭐ 1,085 · C# · MIT · 推送 2026-12-12 · [GitHub](https://github.com/tryAGI/LangChain) · [官网](https://tryagi.github.io/LangChain/) · 组织维护
 
 **LangChain 的 C#/.NET 实现：可组合构建 LLM 应用**
 
@@ -43,13 +43,13 @@ LangChain 抽象的 C# 移植实现，目标是在抽象层面尽量贴近原版
 
 ```mermaid
 xychart-beta
-    title "tryAGI/LangChain 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-07", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 1079 --> 1085
-    line [1080, 1081, 1082, 1083, 1084, 1084]
+    title "tryAGI/LangChain 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-07", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 1080 --> 1086
+    line [1081, 1082, 1083, 1084, 1085]
 ```
 
-2026-11-26 1,080 → 2026-12-25 1,084（+4）
+2026-11-27 1,081 → 2026-12-26 1,085（+4）
 
 
 ---

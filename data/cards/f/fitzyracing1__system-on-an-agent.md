@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "fitzyracing1/system-on-an-agent 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-25"]
+    title "fitzyracing1/system-on-an-agent 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
     y-axis "stars" 31 --> 34
-    line [33, 32, 33, 33]
+    line [32, 33, 33]
 ```
 
-2026-11-26 33 → 2026-12-25 33（+0）
+2026-11-27 32 → 2026-12-26 33（+1）
 
 
 ---

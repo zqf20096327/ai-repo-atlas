@@ -1,6 +1,6 @@
 # felipelobomotta-blip/book-genesis-studio
 
-⭐ 190 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
+⭐ 191 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/felipelobomotta-blip/book-genesis-studio) · [官网](https://felipelobomotta-blip.github.io/book-genesis-studio/) · 个人维护
 
 **本地书籍创作工作室：一句话点子经8阶段流程产出EPUB**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "felipelobomotta-blip/book-genesis-studio 星数(近 16 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 167 --> 192
-    line [169, 170, 172, 173, 174, 175, 176, 177, 179, 180, 181, 183, 184, 188, 189, 190]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 168 --> 193
+    line [170, 172, 173, 174, 175, 176, 177, 179, 180, 181, 183, 184, 188, 189, 190, 191]
 ```
 
-2026-11-26 169 → 2026-12-25 190（+21）
+2026-11-27 170 → 2026-12-26 191（+21）
 
 
 ---

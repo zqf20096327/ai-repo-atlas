@@ -1,6 +1,6 @@
 # jncraton/languagemodels
 
-⭐ 1,185 · HTML · MIT · 推送 2026-11-30 · [GitHub](https://github.com/jncraton/languagemodels) · [官网](https://jncraton.github.io/languagemodels/) · 个人维护
+⭐ 1,185 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jncraton/languagemodels) · [官网](https://jncraton.github.io/languagemodels/) · 个人维护
 
 **在 512MB 内存内本地运行大语言模型的 Python 库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jncraton/languagemodels 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-14", "2026-12-26"]
     y-axis "stars" 1184 --> 1187
     line [1185, 1186, 1185, 1185]
 ```
 
-2026-11-26 1,185 → 2026-12-25 1,185（+0）
+2026-11-27 1,185 → 2026-12-26 1,185（+0）
 
 
 ---

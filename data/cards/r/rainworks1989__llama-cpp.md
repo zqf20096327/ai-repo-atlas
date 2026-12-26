@@ -1,6 +1,6 @@
 # rainworks1989/llama-cpp
 
-⭐ 174 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rainworks1989/llama-cpp) · [官网](https://rainworks1989.github.io/llama-cpp/) · 个人维护
+⭐ 255 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rainworks1989/llama-cpp) · [官网](https://rainworks1989.github.io/llama-cpp/) · 个人维护
 
 **本地运行 LLM 的 C/C++ 推理引擎 Windows 参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rainworks1989/llama-cpp 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 186
-    line [47, 174]
+    title "rainworks1989/llama-cpp 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 275
+    line [47, 174, 255]
 ```
 
-2026-12-24 47 → 2026-12-25 174（+127）
+2026-12-24 47 → 2026-12-26 255（+208）
 
 
 ---

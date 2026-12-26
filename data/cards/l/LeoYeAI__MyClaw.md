@@ -1,6 +1,6 @@
 # LeoYeAI/MyClaw
 
-⭐ 142 · 推送 2026-04-02 · [GitHub](https://github.com/LeoYeAI/MyClaw) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
+⭐ 143 · 推送 2026-04-02 · [GitHub](https://github.com/LeoYeAI/MyClaw) · [官网](https://myclaw.ai) · 组织维护 · 中文 README
 
 **托管个人 AI 服务器服务：按月付费运行 OpenClaw 平台**
 
@@ -45,12 +45,12 @@ MyClaw.ai 是一项付费托管服务：注册账号后获得一个完整运行�
 ```mermaid
 xychart-beta
     title "LeoYeAI/MyClaw 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 140 --> 143
-    line [141, 142, 141, 142, 142]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 140 --> 144
+    line [141, 142, 141, 142, 143]
 ```
 
-2026-11-26 141 → 2026-12-25 142（+1）
+2026-11-27 141 → 2026-12-26 143（+2）
 
 
 ---

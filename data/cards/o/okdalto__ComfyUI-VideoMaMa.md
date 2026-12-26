@@ -40,6 +40,18 @@
 > L3: ComfyUI nodes for VideoMaMa: mask-guided video matting, with a SAM2 node and a point selector for making the input m
 > L69: Turns a rough mask into a matte for every frame.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/ComfyUI-VideoMaMa 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
+```
+
+2026-12-25 67 → 2026-12-26 67（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `446f1b7bc81f` · [字段定义](../../DATASET.md)*

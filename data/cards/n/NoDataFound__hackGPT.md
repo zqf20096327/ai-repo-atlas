@@ -1,6 +1,6 @@
 # NoDataFound/hackGPT
 
-⭐ 1,227 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/NoDataFound/hackGPT) · [官网](http://hackGPT.com) · 个人维护
+⭐ 1,228 · Jupyter Notebook · 推送 2026-08-12 · [GitHub](https://github.com/NoDataFound/hackGPT) · [官网](http://hackGPT.com) · 个人维护
 
 **用 ChatGPT 做安全攻防实验的 Python/Jupyter 工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "NoDataFound/hackGPT 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 1218 --> 1228
-    line [1219, 1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1227]
+    title "NoDataFound/hackGPT 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 1219 --> 1229
+    line [1220, 1221, 1222, 1223, 1224, 1225, 1226, 1227, 1228]
 ```
 
-2026-11-26 1,219 → 2026-12-25 1,227（+8）
+2026-11-27 1,220 → 2026-12-26 1,228（+8）
 
 
 ---

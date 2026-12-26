@@ -40,6 +40,18 @@
 > L11: - **Know what fits.** It checks your computer and shows which AIs run great, before you download.
 > L26: Why LocalHeart. Picks what fits: checks your computer and shows which AIs run great. Any AI, one search: all of Hug
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Git-Ganesh123/LocalHeart 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0c7a411b0675` · [字段定义](../../DATASET.md)*

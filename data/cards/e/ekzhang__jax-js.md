@@ -1,6 +1,6 @@
 # ekzhang/jax-js
 
-⭐ 959 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ekzhang/jax-js) · [官网](https://jax-js.com) · 个人维护
+⭐ 959 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ekzhang/jax-js) · [官网](https://jax-js.com) · 个人维护
 
 **浏览器端 JAX 风格 ML 库，运行于 WebGPU 与 Wasm**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "ekzhang/jax-js 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 953 --> 960
-    line [954, 955, 956, 957, 958, 959, 959]
+    title "ekzhang/jax-js 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-07", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 954 --> 960
+    line [955, 956, 957, 958, 959, 959]
 ```
 
-2026-11-26 954 → 2026-12-25 959（+5）
+2026-11-27 955 → 2026-12-26 959（+4）
 
 
 ---

@@ -1,6 +1,6 @@
 # postmanlabs/postman-mcp-server
 
-⭐ 337 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/postmanlabs/postman-mcp-server) · [官网](https://www.postman.com/product/mcp-server/) · 组织维护
+⭐ 339 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/postmanlabs/postman-mcp-server) · [官网](https://www.postman.com/product/mcp-server/) · 组织维护
 
 **将 AI 编码代理接入 Postman 集合与 API 规范的 MCP 服务器**
 
@@ -44,12 +44,12 @@ Postman 官方维护的 Model Context Protocol (MCP) 服务器，把 Claude Code
 ```mermaid
 xychart-beta
     title "postmanlabs/postman-mcp-server 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-06", "2026-12-10", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 333 --> 340
-    line [334, 335, 336, 337, 338, 339, 338, 337, 337]
+    line [334, 335, 336, 337, 338, 339, 338, 337, 339]
 ```
 
-2026-11-26 334 → 2026-12-25 337（+3）
+2026-11-27 334 → 2026-12-26 339（+5）
 
 
 ---

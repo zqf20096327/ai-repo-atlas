@@ -1,6 +1,6 @@
 # samliew/local-mcp
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/samliew/local-mcp) · [官网](https://samliew.github.io/local-mcp/) · 个人维护
+⭐ 6 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/samliew/local-mcp) · [官网](https://samliew.github.io/local-mcp/) · 个人维护
 
 **经认证的本地 MCP 网关：把本地能力安全暴露给 AI 客户端**
 
@@ -40,6 +40,18 @@
 
 > L11: Expose private local capabilities — **browser**, **files**, **terminal**, **desktop**, **downloads**, **authenticat
 > L124: Task-agent tools (🤖 above) use an LLM to plan and act. Each service owns its own **Task Agent** settings (enable, 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "samliew/local-mcp 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-25 6 → 2026-12-26 6（+0）
 
 
 ---

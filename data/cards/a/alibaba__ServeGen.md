@@ -1,6 +1,6 @@
 # alibaba/ServeGen
 
-⭐ 202 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/alibaba/ServeGen) · 组织维护 · 中文 README
+⭐ 203 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/alibaba/ServeGen) · 组织维护 · 中文 README
 
 **面向 LLM 服务系统的真实负载生成框架**
 
@@ -46,12 +46,12 @@ ServeGen 基于 Alibaba Cloud Model Studio（百炼）对 12 个生产模型数�
 ```mermaid
 xychart-beta
     title "alibaba/ServeGen 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 196 --> 203
-    line [197, 198, 199, 200, 201, 202, 202]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 196 --> 204
+    line [197, 198, 199, 200, 201, 202, 203]
 ```
 
-2026-11-26 197 → 2026-12-25 202（+5）
+2026-11-27 197 → 2026-12-26 203（+6）
 
 
 ---

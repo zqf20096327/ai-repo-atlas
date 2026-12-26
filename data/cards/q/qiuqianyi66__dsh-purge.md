@@ -1,6 +1,6 @@
 # qiuqianyi66/dsh-purge
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qiuqianyi66/dsh-purge) · [官网](https://github.com/qiuqianyi66/dsh-purge#readme) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · Apache-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/qiuqianyi66/dsh-purge) · [官网](https://github.com/qiuqianyi66/dsh-purge#readme) · 个人维护 · 中文 README
 
 **DeepSeek Harness 本机红队评测插件：分离宿主拦截与模型拒答观测**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "qiuqianyi66/dsh-purge 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 19 --> 28
-    line [20, 21, 22, 23, 24, 25, 26, 25, 27, 27]
+    title "qiuqianyi66/dsh-purge 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 20 --> 29
+    line [21, 22, 23, 24, 25, 26, 25, 27, 28]
 ```
 
-2026-11-26 20 → 2026-12-25 27（+7）
+2026-11-27 21 → 2026-12-26 28（+7）
 
 
 ---

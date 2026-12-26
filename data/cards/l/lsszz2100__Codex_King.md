@@ -1,6 +1,6 @@
 # lsszz2100/Codex_King
 
-⭐ 52 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
+⭐ 52 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lsszz2100/Codex_King) · 组织维护
 
 **面向韩语读者的 GPT 与 Codex CLI 100 节 Vibe Coding 教程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "lsszz2100/Codex_King 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-26"]
     y-axis "stars" 51 --> 53
     line [52, 52]
 ```
 
-2026-12-18 52 → 2026-12-25 52（+0）
+2026-12-18 52 → 2026-12-26 52（+0）
 
 
 ---

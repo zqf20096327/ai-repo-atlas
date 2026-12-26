@@ -1,6 +1,6 @@
 # buttercannfly/awesome-mcp-servers
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/buttercannfly/awesome-mcp-servers) · [官网](https://buttercannfly.github.io/awesome/mcp-servers/) · 个人维护
+⭐ 5 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/buttercannfly/awesome-mcp-servers) · [官网](https://buttercannfly.github.io/awesome/mcp-servers/) · 个人维护
 
 **MCP 服务器/客户端/网关/SDK 的 AI-first 策展目录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "buttercannfly/awesome-mcp-servers 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-21 4 → 2026-12-25 5（+1）
+2026-12-21 4 → 2026-12-26 5（+1）
 
 
 ---

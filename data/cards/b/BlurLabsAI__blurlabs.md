@@ -1,6 +1,6 @@
 # BlurLabsAI/blurlabs
 
-⭐ 73 · Python · GPL-3.0 · 推送 2026-11-04 · [GitHub](https://github.com/BlurLabsAI/blurlabs) · [官网](https://www.blurlabs.ai/ram2) · 组织维护
+⭐ 73 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/BlurLabsAI/blurlabs) · [官网](https://www.blurlabs.ai/ram2) · 组织维护
 
 **面向成像研究者的通用图像重建基础模型（RAM 2）**
 
@@ -44,13 +44,13 @@ Blur Labs 开源的计算成像重建模型仓库。RAM 2（359M 参数）输入
 
 ```mermaid
 xychart-beta
-    title "BlurLabsAI/blurlabs 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25"]
+    title "BlurLabsAI/blurlabs 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25", "2026-12-26"]
     y-axis "stars" 65 --> 74
-    line [66, 68, 69, 70, 71, 72, 73]
+    line [66, 68, 69, 70, 71, 72, 73, 73]
 ```
 
-2026-11-26 66 → 2026-12-25 73（+7）
+2026-11-27 66 → 2026-12-26 73（+7）
 
 
 ---

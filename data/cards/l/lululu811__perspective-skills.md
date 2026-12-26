@@ -40,6 +40,18 @@
 > L26: > 本仓库是**聚合分发层**：10 个独立仓库的历史已完整并入 `skills/<slug>/`，各子目录保留原始 LICENSE 与文档。旗舰项目 zettaranc-skill（534★，可回测的完整工具链）不在本仓库，单独
 > L67: 不用 npx 也行：把 `skills/<slug>/` 整个复制到 agent 的 skills 目录即可，`SKILL.md` 是唯一入口。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lululu811/perspective-skills 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8f60c6245108` · [字段定义](../../DATASET.md)*

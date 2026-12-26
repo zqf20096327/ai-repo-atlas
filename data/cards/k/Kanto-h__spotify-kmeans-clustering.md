@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Kanto-h/spotify-kmeans-clustering 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-12-14 7 → 2026-12-25 7（+0）
+2026-12-14 7 → 2026-12-26 7（+0）
 
 
 ---

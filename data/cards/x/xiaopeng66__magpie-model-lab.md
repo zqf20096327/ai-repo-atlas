@@ -1,6 +1,6 @@
 # xiaopeng66/magpie-model-lab
 
-⭐ 5 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaopeng66/magpie-model-lab) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xiaopeng66/magpie-model-lab) · 个人维护 · 中文 README
 
 **Magpie 插件：多维度评测与对比已配置的 LLM 模型**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaopeng66/magpie-model-lab 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    title "xiaopeng66/magpie-model-lab 星数(近 4 点)"
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 5, 6]
 ```
 
-2026-12-16 3 → 2026-12-25 5（+2）
+2026-12-16 3 → 2026-12-26 6（+3）
 
 
 ---

@@ -1,10 +1,10 @@
 # emonney/QuickApp
 
-⭐ 1,352 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
+⭐ 1,352 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/emonney/QuickApp) · [官网](https://www.ebenmonney.com/quickapp) · 个人维护
 
-**面向 AI 扩展的 Angular/ASP.NET Core 全栈参考架构模板**
+**给用 AI 工具开发的 Angular/.NET 项目提供安全的全栈脚手架**
 
-Angular 21 + ASP.NET Core 10 的模板项目，预先实现认证授权（OpenIddict/OAuth2、JWT、刷新令牌）、用户与角色管理、权限策略、错误处理与集中验证等基础功能，并以 BaseEntity/BaseApiController/EndpointBase 等固定模式和 ai-rules/AI_RULES.md 规则文件，供 ChatGPT、Copilot、Claude、Cursor 等 AI 编码工具在其模式内扩展业务功能。提供 git 克隆与 Visual Studio 模板两种获取方式，需 dotnet restore、npm install、EF Core 迁移后运行；README 同时介绍其继任项目 NetForge。
+Angular 22 + ASP.NET Core 10 的项目模板，预置 JWT 认证（OpenIddict/OAuth2）、用户与角色管理、权限授权、错误处理与日志等基础功能，并提供 ai-rules/AI_RULES.md 规则文件与示例代码供 AI 工具在提示词中引用。README 定位的使用方式是：先克隆模板，再由 ChatGPT、Copilot、Claude、Cursor 等 AI 工具按既有模式补全功能。运行需 .NET 10 SDK、Node.js 与 SQL Server；另有 Visual Studio 模板安装方式，并宣布后继项目 NetForge。
 
 ## 筛选速览
 
@@ -20,38 +20,38 @@ Angular 21 + ASP.NET Core 10 的模板项目，预先实现认证授权（OpenId
 
 ## 能力要点
 
-- 内置 OpenIddict/OAuth2 认证、角色权限与自定义授权处理器的完整实现
-- 提供 ai-rules/AI_RULES.md 开发规则文件与提示词指南供 AI 工具遵循
-- Angular 21 + ASP.NET Core 10 全栈：Bootstrap 5、国际化、Swagger、审计追踪
-- 可作为 Visual Studio Marketplace 模板安装
+- 预置 OpenIddict/OAuth2 JWT 认证、刷新令牌与角色权限管理
+- 提供 ai-rules/AI_RULES.md 规则文件供 AI 提示词引用
+- BaseEntity/BaseApiController 等固定模式与目录约定
+- 提供 Visual Studio Marketplace 模板（VSIX）安装方式
 
 ## 适用场景
 
-- 以已实现认证与用户管理的全栈基座启动项目，再让 AI 编码工具扩展 CRUD 与业务功能
-- 团队以固定模式约束 AI 生成代码的架构一致性
-- 个人或企业项目获得可预测、带权限体系的前后端起点
+- 用 AI 工具开发全栈项目时复用现成的认证与授权实现
+- 团队需要统一的项目结构与授权策略模式
+- 让 AI 按既有 CRUD 模式新增实体与界面
 
 ## 场景标签
 
- · 领域:Web 开发/模板项目
+ · 领域:Web 开发/项目模板
 
 ## 证据(README 行号)
 
-> L10: QuickApp is an opinionated Angular 21 + ASP.NET Core 10 starter that solves the *boring, fragile, and security-sens
-> L38: **QuickApp provides a known-good foundation** where those hard problems are already solved. You start with QuickApp
+> L10: QuickApp is an opinionated Angular 22 + ASP.NET Core 10 starter that solves the *boring, fragile, and security-sens
+> L153: ## Installation
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "emonney/QuickApp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 1351 --> 1354
     line [1353, 1352, 1352]
 ```
 
-2026-11-26 1,353 → 2026-12-25 1,352（-1）
+2026-11-27 1,353 → 2026-12-26 1,352（-1）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `4109757b58d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0abc918498dc` · [字段定义](../../DATASET.md)*

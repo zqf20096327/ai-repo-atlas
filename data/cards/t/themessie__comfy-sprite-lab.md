@@ -1,6 +1,6 @@
 # themessie/comfy-sprite-lab
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/themessie/comfy-sprite-lab) · 个人维护
+⭐ 29 · Python · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/themessie/comfy-sprite-lab) · 个人维护
 
 **游戏开发者用 ComfyUI 流水线生成 48×64 四方向像素画行走表**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "themessie/comfy-sprite-lab 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 30
-    line [3, 24, 28]
+    title "themessie/comfy-sprite-lab 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 31
+    line [3, 24, 28, 29]
 ```
 
-2026-12-12 3 → 2026-12-25 28（+25）
+2026-12-12 3 → 2026-12-26 29（+26）
 
 
 ---

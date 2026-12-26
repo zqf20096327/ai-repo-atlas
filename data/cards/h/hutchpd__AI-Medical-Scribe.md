@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hutchpd/AI-Medical-Scribe 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "hutchpd/AI-Medical-Scribe 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

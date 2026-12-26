@@ -1,6 +1,6 @@
 # Nuo27/Potplayer-Ollama-Translate
 
-⭐ 54 · AngelScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Nuo27/Potplayer-Ollama-Translate) · 个人维护 · 中文 README
+⭐ 55 · AngelScript · MIT · 推送 2026-09-16 · [GitHub](https://github.com/Nuo27/Potplayer-Ollama-Translate) · 个人维护 · 中文 README
 
 **PotPlayer 字幕实时翻译插件，接 Ollama/自定义 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Nuo27/Potplayer-Ollama-Translate 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 51 --> 55
-    line [53, 52, 53, 54, 54]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 51 --> 56
+    line [53, 52, 53, 54, 55]
 ```
 
-2026-11-26 53 → 2026-12-25 54（+1）
+2026-11-27 53 → 2026-12-26 55（+2）
 
 
 ---

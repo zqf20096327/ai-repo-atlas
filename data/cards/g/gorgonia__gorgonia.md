@@ -1,6 +1,6 @@
 # gorgonia/gorgonia
 
-⭐ 5,927 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gorgonia/gorgonia) · [官网](https://gorgonia.org/) · 组织维护
+⭐ 5,926 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gorgonia/gorgonia) · [官网](https://gorgonia.org/) · 组织维护
 
 **Go 语言的机器学习库：计算图+自动微分**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "gorgonia/gorgonia 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "gorgonia/gorgonia 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 5925 --> 5928
-    line [5926, 5927]
+    line [5926, 5927, 5926]
 ```
 
-2026-12-24 5,926 → 2026-12-25 5,927（+1）
+2026-12-24 5,926 → 2026-12-26 5,926（+0）
 
 
 ---

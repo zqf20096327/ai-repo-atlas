@@ -41,6 +41,18 @@
 > L49: > **运行环境**：DSH Desktop 或 Web profile（需要 `webServer` 能力）；已在 DSH `0.2.2-rc.5` 上完成七类交付物回归。
 > L73: 不是一堆截图，而是一条人能读、agent 能逐条执行的消息：
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "PengheLiu/DshContextFlow 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5fc3bfb5d3b4` · [字段定义](../../DATASET.md)*

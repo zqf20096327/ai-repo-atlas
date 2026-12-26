@@ -46,12 +46,12 @@ pilotfish 是浏览器自动化 MCP 服务器与 SDK 集合：本地版在本机
 ```mermaid
 xychart-beta
     title "gAI-ventures/pilotfish-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-26 7 → 2026-12-25 7（+0）
+2026-11-27 7 → 2026-12-26 7（+0）
 
 
 ---

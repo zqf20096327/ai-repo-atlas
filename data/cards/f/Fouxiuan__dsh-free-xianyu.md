@@ -1,6 +1,6 @@
 # Fouxiuan/dsh-free-xianyu
 
-⭐ 10 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fouxiuan/dsh-free-xianyu) · 个人维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-11-14 · [GitHub](https://github.com/Fouxiuan/dsh-free-xianyu) · 个人维护 · 中文 README
 
 **把闲鱼二手商品监控装进 DeepSeek Harness 的免费模型插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Fouxiuan/dsh-free-xianyu 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 7 --> 11
-    line [8, 9, 10, 10]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 7 --> 12
+    line [8, 9, 10, 11]
 ```
 
-2026-11-26 8 → 2026-12-25 10（+2）
+2026-11-27 8 → 2026-12-26 11（+3）
 
 
 ---

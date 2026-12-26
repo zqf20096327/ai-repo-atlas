@@ -1,6 +1,6 @@
 # mostafaMaghool/bidiflow
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mostafaMaghool/bidiflow) · [官网](https://bidiflow-one.vercel.app) · 个人维护
+⭐ 6 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mostafaMaghool/bidiflow) · [官网](https://bidiflow-one.vercel.app) · 个人维护
 
 **为流式 AI 界面提供 RTL/BiDi 文本处理的前端工具库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mostafaMaghool/bidiflow 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "mostafaMaghool/bidiflow 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 7
-    line [4, 6]
+    line [4, 6, 6]
 ```
 
-2026-12-24 4 → 2026-12-25 6（+2）
+2026-12-24 4 → 2026-12-26 6（+2）
 
 
 ---

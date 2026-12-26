@@ -1,6 +1,6 @@
 # fangxiaobaiqaq1/naruto-substitute-timer
 
-⭐ 41 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
+⭐ 42 · Go · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/fangxiaobaiqaq1/naruto-substitute-timer) · [官网](https://hy.312166.xyz) · 个人维护 · 中文 README
 
 **火影忍者手游玩家的端侧 AI 替身技能 CD 悬浮计时器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "fangxiaobaiqaq1/naruto-substitute-timer 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 40, 41, 41]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 36 --> 43
+    line [37, 38, 40, 41, 42]
 ```
 
-2026-12-19 37 → 2026-12-25 41（+4）
+2026-12-19 37 → 2026-12-26 42（+5）
 
 
 ---

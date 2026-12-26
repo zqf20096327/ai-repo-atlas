@@ -1,6 +1,6 @@
 # Nevern1y/Basalt-Ampere-Next
 
-⭐ 15 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
+⭐ 20 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
 
 **RTX 30 系显卡本地运行超显存 MoE 模型的推理引擎**
 
@@ -44,13 +44,13 @@ Basalt 的独立分支，面向 Windows/Linux 的本地推理引擎，支持 .ba
 
 ```mermaid
 xychart-beta
-    title "Nevern1y/Basalt-Ampere-Next 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 7 --> 16
-    line [8, 15]
+    title "Nevern1y/Basalt-Ampere-Next 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 7 --> 21
+    line [8, 15, 20]
 ```
 
-2026-12-24 8 → 2026-12-25 15（+7）
+2026-12-24 8 → 2026-12-26 20（+12）
 
 
 ---

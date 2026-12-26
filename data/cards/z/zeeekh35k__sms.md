@@ -1,6 +1,6 @@
 # zeeekh35k/sms
 
-⭐ 59 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeeekh35k/sms) · [官网](https://zeeekh35k.github.io/sms/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Zig 从零编写的无头浏览器，面向自动化场景**
 
@@ -11,7 +11,7 @@ README 主体介绍 Lightpanda：一个用 Zig 从零编写、非 Chromium 分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

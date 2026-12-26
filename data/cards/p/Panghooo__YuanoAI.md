@@ -1,6 +1,6 @@
 # Panghooo/YuanoAI
 
-⭐ 3 · PowerShell · 推送 2026-12-24 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
+⭐ 3 · PowerShell · 推送 2026-12-25 · [GitHub](https://github.com/Panghooo/YuanoAI) · 个人维护 · 中文 README
 
 **给 PS 用户的即梦/ChatGPT 图片处理插件：改图、扩图、抠图免切软件**
 
@@ -41,6 +41,18 @@
 > L5: 在 Photoshop 面板里直接用即梦（Seedream）和 ChatGPT 出图、扩图、抠图、切图、找图标、瘦身文件，不用来回切软件复制粘贴。Windows / macOS 通用（UXP 插件）。
 > L26: |智能改图|框选就只改那一块，不框就改整张；可带最多 5 张参考图|
 > L159: 面板自己不算图，真正干活的是一个本地助手（Node 后台进程），它去调即梦和 Codex 的 CLI。两者靠一个文件夹对接 —— 这个文件夹就是「工作目录」。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Panghooo/YuanoAI 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

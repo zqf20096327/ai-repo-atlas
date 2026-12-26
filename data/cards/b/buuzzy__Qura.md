@@ -1,6 +1,6 @@
 # buuzzy/Qura
 
-⭐ 4 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/buuzzy/Qura) · 个人维护 · 中文 README
+⭐ 5 · Swift · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/buuzzy/Qura) · 个人维护 · 中文 README
 
 **macOS 实时视听桌面助手：看屏幕听语音直接操作电脑**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "buuzzy/Qura 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "buuzzy/Qura 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-21 3 → 2026-12-25 4（+1）
+2026-12-21 3 → 2026-12-26 5（+2）
 
 
 ---

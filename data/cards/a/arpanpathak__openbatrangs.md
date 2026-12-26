@@ -1,6 +1,6 @@
 # arpanpathak/openbatrangs
 
-⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/arpanpathak/openbatrangs) · 个人维护
+⭐ 12 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/arpanpathak/openbatrangs) · 个人维护
 
 **终端编码 agent：接本地模型在自有硬件上写代码**
 
@@ -46,12 +46,12 @@ Rust 编写的终端编码 agent，通过 OpenAI 兼容 API 或专属 Ollama 通
 ```mermaid
 xychart-beta
     title "arpanpathak/openbatrangs 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 10 → 2026-12-26 12（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # artcc/openclient-llm
 
-⭐ 47 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
+⭐ 48 · Swift · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/artcc/openclient-llm) · [官网](https://www.arturocarreterocalvo.com/openclient-llm) · 个人维护
 
 **苹果平台原生 AI 聊天客户端：本地离线或自建服务器运行 LLM**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "artcc/openclient-llm 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 36 --> 48
-    line [37, 39, 41, 42, 43, 44, 45, 46, 47]
+    title "artcc/openclient-llm 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 36 --> 49
+    line [37, 39, 41, 42, 43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-26 37 → 2026-12-25 47（+10）
+2026-11-27 37 → 2026-12-26 48（+11）
 
 
 ---

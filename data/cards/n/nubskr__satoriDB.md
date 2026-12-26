@@ -1,6 +1,6 @@
 # nubskr/satoriDB
 
-⭐ 247 · Rust · MIT · 推送 2026-01-24 · [GitHub](https://github.com/nubskr/satoriDB) · 个人维护
+⭐ 246 · Rust · MIT · 推送 2026-01-24 · [GitHub](https://github.com/nubskr/satoriDB) · 个人维护
 
 **Rust 嵌入式向量数据库：处理超内存的十亿级 ANN 检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nubskr/satoriDB 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-14", "2026-12-26"]
     y-axis "stars" 245 --> 248
-    line [247, 246, 247, 247]
+    line [247, 246, 247, 246]
 ```
 
-2026-11-26 247 → 2026-12-25 247（+0）
+2026-11-27 247 → 2026-12-26 246（-1）
 
 
 ---

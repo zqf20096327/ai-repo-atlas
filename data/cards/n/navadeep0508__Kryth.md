@@ -1,6 +1,6 @@
 # navadeep0508/Kryth
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/navadeep0508/Kryth) · [官网](https://kryth.vercel.app) · 个人维护
+⭐ 121 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/navadeep0508/Kryth) · [官网](https://kryth.vercel.app) · 个人维护
 
 **Windows 桌面 AI agent：编码、终端、浏览器自动化一站式**
 
@@ -39,6 +39,18 @@
 
 > L3:  A native Windows desktop AI agent for coding, terminal execution, internal WebView2 browser automation, planning, a
 > L22: KRYTH is a native Windows desktop AI agent that connects a Tauri 2 + React 19 interface directly to a supervised Py
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "navadeep0508/Kryth 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 120 --> 122
+    line [121, 121]
+```
+
+2026-12-25 121 → 2026-12-26 121（+0）
 
 
 ---

@@ -45,12 +45,12 @@ askright 是一个本地运行的 CLI 工具，读取 Claude Code、Copilot CLI�
 ```mermaid
 xychart-beta
     title "santoshyadavdev/askright 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-21 10 → 2026-12-25 11（+1）
+2026-12-21 10 → 2026-12-26 11（+1）
 
 
 ---

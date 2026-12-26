@@ -1,6 +1,6 @@
 # 001TMF/harness-forge
 
-⭐ 89 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/001TMF/harness-forge) · 个人维护
+⭐ 90 · Python · MIT · 推送 2026-06-14 · [GitHub](https://github.com/001TMF/harness-forge) · 个人维护
 
 **Claude Code 技能：通过 propose→score→Pareto 循环优化模型外围脚手架**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "001TMF/harness-forge 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 81 --> 90
-    line [82, 86, 87, 88, 89, 89]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 81 --> 91
+    line [82, 86, 87, 88, 89, 90]
 ```
 
-2026-11-26 82 → 2026-12-25 89（+7）
+2026-11-27 82 → 2026-12-26 90（+8）
 
 
 ---

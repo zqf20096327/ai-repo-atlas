@@ -1,6 +1,6 @@
 # danilop/micro-gpt-and-beyond
 
-⭐ 48 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/danilop/micro-gpt-and-beyond) · [官网](https://karpathy.ai/microgpt.html) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-08-25 · [GitHub](https://github.com/danilop/micro-gpt-and-beyond) · [官网](https://karpathy.ai/microgpt.html) · 个人维护
 
 **面向学习者的 GPT 从零构建渐进式实验课程（24 个 lab，8 章）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "danilop/micro-gpt-and-beyond 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 46 --> 50
+    line [47, 48, 49]
 ```
 
-2026-11-26 47 → 2026-12-25 48（+1）
+2026-11-27 47 → 2026-12-26 49（+2）
 
 
 ---

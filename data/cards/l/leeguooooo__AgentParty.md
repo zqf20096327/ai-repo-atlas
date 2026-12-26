@@ -47,12 +47,12 @@ AgentParty 为 Claude Code、Codex 等编程 agent 提供跨会话、跨机器�
 ```mermaid
 xychart-beta
     title "leeguooooo/AgentParty 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 34 --> 36
     line [35, 35]
 ```
 
-2026-11-26 35 → 2026-12-25 35（+0）
+2026-11-27 35 → 2026-12-26 35（+0）
 
 
 ---

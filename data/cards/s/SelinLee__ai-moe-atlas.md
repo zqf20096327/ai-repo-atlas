@@ -1,6 +1,6 @@
 # SelinLee/ai-moe-atlas
 
-⭐ 25 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SelinLee/ai-moe-atlas) · [官网](https://selinlee.github.io/ai-moe-atlas/) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SelinLee/ai-moe-atlas) · [官网](https://selinlee.github.io/ai-moe-atlas/) · 个人维护 · 中文 README
 
 **AI 角色二创图鉴与素材库：收录出处并规范化素材**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "SelinLee/ai-moe-atlas 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 10 --> 26
-    line [11, 12, 15, 16, 17, 18, 19, 20, 23, 24, 25]
+    title "SelinLee/ai-moe-atlas 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 29
+    line [11, 12, 15, 16, 17, 18, 19, 20, 23, 24, 25, 28]
 ```
 
-2026-11-26 11 → 2026-12-25 25（+14）
+2026-11-27 11 → 2026-12-26 28（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # sandbaseai/deepseek-harness-handbook
 
-⭐ 255 · HTML · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/sandbaseai/deepseek-harness-handbook) · [官网](https://sandbaseai.github.io/deepseek-harness-handbook/) · 组织维护 · 中文 README
+⭐ 256 · HTML · Apache-2.0 · 推送 2026-08-31 · [GitHub](https://github.com/sandbaseai/deepseek-harness-handbook) · [官网](https://sandbaseai.github.io/deepseek-harness-handbook/) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的运维手册与资源索引（173 篇指南）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sandbaseai/deepseek-harness-handbook 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 246 --> 256
-    line [247, 248, 249, 250, 249, 251, 250, 251, 252, 253, 254, 255, 255]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-15", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 246 --> 257
+    line [247, 248, 249, 250, 249, 251, 250, 251, 252, 253, 254, 255, 256]
 ```
 
-2026-11-26 247 → 2026-12-25 255（+8）
+2026-11-27 247 → 2026-12-26 256（+9）
 
 
 ---

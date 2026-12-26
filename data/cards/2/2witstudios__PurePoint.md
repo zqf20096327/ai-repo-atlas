@@ -1,6 +1,6 @@
 # 2witstudios/PurePoint
 
-⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
+⭐ 28 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/2witstudios/PurePoint) · [官网](https://PurePoint.dev) · 组织维护
 
 **给开发者的编码 agent 多路复用器：集中编排 Claude Code/Codex 等**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "2witstudios/PurePoint 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "2witstudios/PurePoint 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 26 --> 29
-    line [27, 28]
+    line [27, 28, 28]
 ```
 
-2026-11-26 27 → 2026-12-25 28（+1）
+2026-11-27 27 → 2026-12-26 28（+1）
 
 
 ---

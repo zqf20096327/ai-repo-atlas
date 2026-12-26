@@ -1,6 +1,6 @@
 # uwuclxdy/ollama-lmstudio-proxy
 
-⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/uwuclxdy/ollama-lmstudio-proxy) · 个人维护
+⭐ 35 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/uwuclxdy/ollama-lmstudio-proxy) · 个人维护
 
 **让 Ollama API 客户端直接使用 LM Studio 模型的 Rust 代理服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "uwuclxdy/ollama-lmstudio-proxy 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 34 → 2026-12-26 35（+1）
 
 
 ---

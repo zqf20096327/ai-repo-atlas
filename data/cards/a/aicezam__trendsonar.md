@@ -1,6 +1,6 @@
 # aicezam/trendsonar
 
-⭐ 50 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aicezam/trendsonar) · [官网](https://ainews.izam.cn) · 个人维护 · 中文 README
+⭐ 51 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/aicezam/trendsonar) · [官网](https://ainews.izam.cn) · 个人维护 · 中文 README
 
 **新闻舆情与热点趋势洞察系统，自动聚类、分析并生成报告**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aicezam/trendsonar 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 47 --> 51
-    line [48, 49, 50]
+    title "aicezam/trendsonar 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 47 --> 52
+    line [48, 49, 50, 51]
 ```
 
-2026-11-26 48 → 2026-12-25 50（+2）
+2026-11-27 48 → 2026-12-26 51（+3）
 
 
 ---

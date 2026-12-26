@@ -1,6 +1,6 @@
 # SystemOrlando/genesis-app
 
-⭐ 3 · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/SystemOrlando/genesis-app) · [官网](https://systemorlando.github.io/genesis-app/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给个人用户的桌面执行 Agent：替你操作电脑与服务并保留跨引擎记忆**
 
@@ -11,7 +11,7 @@ Rust 开发的桌面 Agent 应用（Windows/Linux，Beta）：用户以自然语
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

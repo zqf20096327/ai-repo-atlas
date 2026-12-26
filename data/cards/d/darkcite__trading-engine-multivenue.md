@@ -1,6 +1,6 @@
 # darkcite/trading-engine-multivenue
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/darkcite/trading-engine-multivenue) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/darkcite/trading-engine-multivenue) · 个人维护
 
 **面向量化交易者的多交易所 Rust HFT 回测与执行引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "darkcite/trading-engine-multivenue 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 11 --> 13
-    line [12, 12]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 11 --> 14
+    line [12, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

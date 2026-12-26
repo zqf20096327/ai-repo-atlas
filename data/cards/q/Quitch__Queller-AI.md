@@ -1,6 +1,6 @@
 # Quitch/Queller-AI
 
-⭐ 18 · JavaScript · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/Quitch/Queller-AI) · [官网](https://forums.planetaryannihilation.com/threads/rel-server-queller-ai.65795/) · 个人维护
+⭐ 18 · JavaScript · CC-BY-4.0 · 推送 2026-12-25 · [GitHub](https://github.com/Quitch/Queller-AI) · [官网](https://forums.planetaryannihilation.com/threads/rel-server-queller-ai.65795/) · 个人维护
 
 **Planetary Annihilation: TITANS 的游戏 AI 全面重制模组**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Quitch/Queller-AI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

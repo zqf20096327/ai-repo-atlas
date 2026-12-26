@@ -1,6 +1,6 @@
 # Fazmin/cellgemma-workbench
 
-⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Fazmin/cellgemma-workbench) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Fazmin/cellgemma-workbench) · 个人维护
 
 **本地 GPU 桌面应用：预测人体细胞对药物与基因扰动的响应**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Fazmin/cellgemma-workbench 星数(近 3 点)"
-    x-axis ["2026-12-07", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-07", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-07 3 → 2026-12-25 4（+1）
+2026-12-07 3 → 2026-12-26 5（+2）
 
 
 ---

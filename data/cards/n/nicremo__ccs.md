@@ -44,13 +44,13 @@ TypeScript/Node.js 编写的命令行工具，用于在 MiniMax、Kimi、Z.AI GL
 
 ```mermaid
 xychart-beta
-    title "nicremo/ccs 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "nicremo/ccs 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [11, 10]
+    line [11, 10, 10]
 ```
 
-2026-11-26 11 → 2026-12-25 10（-1）
+2026-11-27 11 → 2026-12-26 10（-1）
 
 
 ---

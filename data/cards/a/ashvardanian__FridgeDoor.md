@@ -1,6 +1,6 @@
 # ashvardanian/FridgeDoor
 
-⭐ 58 · Python · 推送 2026-12-24 · [GitHub](https://github.com/ashvardanian/FridgeDoor) · [官网](https://usearch-images.com) · 组织维护
+⭐ 58 · Rust · 推送 2026-12-25 · [GitHub](https://github.com/ashvardanian/FridgeDoor) · [官网](https://usearch-images.com) · 组织维护
 
 **面向开发者的图文多模态语义检索演示应用**
 
@@ -39,6 +39,18 @@
 
 > L5: ## Semantic Search Demo with [UForm][uform], [USearch][usearch], and [UCall][ucall]
 > L9: - [x] Supports text-to-image and image-to-image search
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ashvardanian/FridgeDoor 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 57 --> 59
+    line [58, 58]
+```
+
+2026-12-25 58 → 2026-12-26 58（+0）
 
 
 ---

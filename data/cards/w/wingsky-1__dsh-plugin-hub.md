@@ -1,6 +1,6 @@
 # wingsky-1/dsh-plugin-hub
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wingsky-1/dsh-plugin-hub) · 个人维护 · 中文 README
+⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wingsky-1/dsh-plugin-hub) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness (DSH) web GUI 提供插件集合：通知、用量、MCP 管理等**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wingsky-1/dsh-plugin-hub 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-26"]
     y-axis "stars" 31 --> 34
     line [32, 33, 32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

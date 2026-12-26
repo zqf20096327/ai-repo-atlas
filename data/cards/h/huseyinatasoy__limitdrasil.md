@@ -1,6 +1,6 @@
 # huseyinatasoy/limitdrasil
 
-⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huseyinatasoy/limitdrasil) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huseyinatasoy/limitdrasil) · 个人维护
 
 **桌面小部件：显示各 AI 编程工具的用量限额与重置时间**
 
@@ -39,6 +39,18 @@
 
 > L7: A small desktop widget that shows how much of your AI usage limits you have used, and when they reset.
 > L33: |Claude|Your installed Claude Code: `claude -p "/usage"`|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "huseyinatasoy/limitdrasil 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 9
+    line [6, 8]
+```
+
+2026-12-25 6 → 2026-12-26 8（+2）
 
 
 ---

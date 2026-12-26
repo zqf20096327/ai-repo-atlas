@@ -1,6 +1,6 @@
 # mah-claude/anti-slop-website-prompts
 
-⭐ 17 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/mah-claude/anti-slop-website-prompts) · [官网](https://meez.design) · 组织维护
+⭐ 18 · MIT · 推送 2026-08-03 · [GitHub](https://github.com/mah-claude/anti-slop-website-prompts) · [官网](https://meez.design) · 组织维护
 
 **为 AI 建站工具提供的 15 条网站构建提示词与反模板化设计技能**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mah-claude/anti-slop-website-prompts 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 10 --> 18
-    line [11, 12, 13, 14, 15, 16, 17]
+    title "mah-claude/anti-slop-website-prompts 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 19
+    line [11, 12, 13, 14, 15, 16, 17, 18]
 ```
 
-2026-11-26 11 → 2026-12-25 17（+6）
+2026-11-27 11 → 2026-12-26 18（+7）
 
 
 ---

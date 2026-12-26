@@ -1,6 +1,6 @@
 # lordmathis/llamactl
 
-⭐ 165 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lordmathis/llamactl) · [官网](http://llamactl.org/) · 个人维护
+⭐ 165 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lordmathis/llamactl) · [官网](http://llamactl.org/) · 个人维护
 
 **统一管理与路由 llama.cpp/MLX/vLLM 模型的 Web 仪表盘工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lordmathis/llamactl 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-07", "2026-12-14", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-07", "2026-12-14", "2026-12-22", "2026-12-26"]
     y-axis "stars" 160 --> 166
     line [161, 162, 163, 164, 165, 165]
 ```
 
-2026-11-26 161 → 2026-12-25 165（+4）
+2026-11-27 161 → 2026-12-26 165（+4）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Abdulrahman-S-Asiri/Data_Science_Basics 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 54 --> 56
     line [55, 55]
 ```
 
-2026-11-26 55 → 2026-12-25 55（+0）
+2026-11-27 55 → 2026-12-26 55（+0）
 
 
 ---

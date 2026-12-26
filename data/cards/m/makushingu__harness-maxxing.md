@@ -1,6 +1,6 @@
 # makushingu/harness-maxxing
 
-⭐ 481 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/makushingu/harness-maxxing) · [官网](https://harness-maxxing.com) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管的 Claude Code 等 AI 编码代理控制室**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

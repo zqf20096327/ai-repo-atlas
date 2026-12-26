@@ -1,6 +1,6 @@
 # adaline/gateway
 
-⭐ 609 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adaline/gateway) · [官网](https://www.adaline.ai/docs) · 组织维护
+⭐ 610 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adaline/gateway) · [官网](https://www.adaline.ai/docs) · 组织维护
 
 **统一接口调用 300+ LLM 的本地 TypeScript SDK**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adaline/gateway 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 606 --> 610
-    line [608, 607, 608, 609, 609]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 606 --> 611
+    line [608, 607, 608, 609, 610]
 ```
 
-2026-11-26 608 → 2026-12-25 609（+1）
+2026-11-27 608 → 2026-12-26 610（+2）
 
 
 ---

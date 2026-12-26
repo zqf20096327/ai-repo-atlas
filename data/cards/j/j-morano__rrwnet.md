@@ -1,6 +1,6 @@
 # j-morano/rrwnet
 
-⭐ 53 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/j-morano/rrwnet) · [官网](https://doi.org/10.1016/j.eswa.2024.124970) · 个人维护
+⭐ 54 · Python · MIT · 推送 2026-08-05 · [GitHub](https://github.com/j-morano/rrwnet) · [官网](https://doi.org/10.1016/j.eswa.2024.124970) · 个人维护
 
 **视网膜动静脉分割与分类的深度学习模型（论文官方实现）**
 
@@ -46,12 +46,12 @@ RRWNet 论文（Expert Systems with Applications, 2024）的官方 PyTorch 实�
 ```mermaid
 xychart-beta
     title "j-morano/rrwnet 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
     y-axis "stars" 52 --> 55
-    line [54, 53, 53]
+    line [54, 53, 54]
 ```
 
-2026-11-26 54 → 2026-12-25 53（-1）
+2026-11-27 54 → 2026-12-26 54（+0）
 
 
 ---

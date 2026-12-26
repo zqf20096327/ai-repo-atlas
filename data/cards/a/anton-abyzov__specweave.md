@@ -1,6 +1,6 @@
 # anton-abyzov/specweave
 
-⭐ 179 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
+⭐ 179 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anton-abyzov/specweave) · [官网](https://spec-weave.com) · 个人维护
 
 **AI 编码 agent 的规格驱动开发 CLI：规格与交接存于 git**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anton-abyzov/specweave 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 172 --> 181
-    line [173, 175, 176, 177, 178, 179, 180, 179, 180, 179, 179]
+    title "anton-abyzov/specweave 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 174 --> 181
+    line [175, 176, 177, 178, 179, 180, 179, 180, 179, 179]
 ```
 
-2026-11-26 173 → 2026-12-25 179（+6）
+2026-11-27 175 → 2026-12-26 179（+4）
 
 
 ---

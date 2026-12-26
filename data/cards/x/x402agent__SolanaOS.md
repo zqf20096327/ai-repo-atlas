@@ -1,6 +1,6 @@
 # x402agent/SolanaOS
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/x402agent/SolanaOS) · [官网](https://solanaos.net) · 组织维护
 
 **面向交易者与开发者的 Solana 本地自治代理运行时**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "x402agent/SolanaOS 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # secwexen/aapp-mart
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/secwexen/aapp-mart) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/secwexen/aapp-mart) · 组织维护
 
 **授权安全评估用的攻击路径预测与多智能体红队模拟引擎**
 
@@ -47,12 +47,12 @@ AAPP-MART 是一个网络安全引擎，面向渗透评估场景做 breach and a
 ```mermaid
 xychart-beta
     title "secwexen/aapp-mart 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-23 10 → 2026-12-25 10（+0）
+2026-12-23 10 → 2026-12-26 10（+0）
 
 
 ---

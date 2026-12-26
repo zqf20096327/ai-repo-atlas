@@ -1,6 +1,6 @@
 # tamtree-ai/tamtree
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tamtree-ai/tamtree) · [官网](https://www.tamtree.io) · 组织维护
 
 **面向 AI agent 的自托管工作流编排：持久运行+人工审批**
 
@@ -47,12 +47,12 @@ Tamtree 是一个 agent-first 的工作流编排器：在可视化编辑器中�
 ```mermaid
 xychart-beta
     title "tamtree-ai/tamtree 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-21 4 → 2026-12-25 4（+0）
+2026-12-21 4 → 2026-12-26 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # bicardinal/brinicle
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/bicardinal/brinicle) · [官网](https://brinicle.bicardinal.com) · 个人维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bicardinal/brinicle) · [官网](https://brinicle.bicardinal.com) · 个人维护
 
 **低内存生产环境的磁盘优先 C++ HNSW 向量检索引擎**
 
@@ -46,12 +46,12 @@ brinicle 是一个磁盘优先的 HNSW 检索引擎，提供 Python API 与 C++ 
 ```mermaid
 xychart-beta
     title "bicardinal/brinicle 星数(近 4 点)"
-    x-axis ["2026-11-18", "2026-11-26", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-19", "2026-11-26", "2026-11-29", "2026-12-26"]
     y-axis "stars" 100 --> 104
     line [101, 102, 103, 103]
 ```
 
-2026-11-18 101 → 2026-12-25 103（+2）
+2026-11-19 101 → 2026-12-26 103（+2）
 
 
 ---

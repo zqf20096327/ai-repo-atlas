@@ -1,6 +1,6 @@
 # logisky/LogiSheets
 
-⭐ 267 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/logisky/LogiSheets) · [官网](https://www.logisheets.com/) · 个人维护 · 中文 README
+⭐ 268 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/logisky/LogiSheets) · [官网](https://www.logisheets.com/) · 个人维护 · 中文 README
 
 **面向人与 AI 协作的 Excel 兼容电子表格引擎与应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "logisky/LogiSheets 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 266 --> 276
-    line [275, 274, 270, 267, 267]
+    line [275, 274, 270, 267, 268]
 ```
 
-2026-11-26 275 → 2026-12-25 267（-8）
+2026-11-27 275 → 2026-12-26 268（-7）
 
 
 ---

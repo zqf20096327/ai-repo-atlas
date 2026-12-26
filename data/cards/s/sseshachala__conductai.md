@@ -1,6 +1,6 @@
 # sseshachala/conductai
 
-⭐ 32 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/sseshachala/conductai) · [官网](https://conductai.ai) · 个人维护
+⭐ 32 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sseshachala/conductai) · [官网](https://conductai.ai) · 个人维护
 
 **AI Agent 运行时治理控制面：调用前拦截并审计每条模型/工具调用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sseshachala/conductai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

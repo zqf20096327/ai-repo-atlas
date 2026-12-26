@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "langchain-ai/langsmith-claude-code-plugins 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 72 --> 75
-    line [73, 74, 74]
+    title "langchain-ai/langsmith-claude-code-plugins 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 73 --> 75
+    line [74, 74]
 ```
 
-2026-11-26 73 → 2026-12-25 74（+1）
+2026-11-27 74 → 2026-12-26 74（+0）
 
 
 ---

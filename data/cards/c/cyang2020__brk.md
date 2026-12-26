@@ -1,6 +1,6 @@
 # cyang2020/brk
 
-⭐ 25 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cyang2020/brk) · [官网](https://cyang2020.github.io/brk/) · 个人维护
+⭐ 25 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cyang2020/brk) · [官网](https://cyang2020.github.io/brk/) · 个人维护
 
 **用 Swift 重建的 macOS 原生 Arc 浏览器，带本地 AI 功能**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "cyang2020/brk 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 22 --> 26
-    line [23, 24, 25, 24, 25, 25]
+    title "cyang2020/brk 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-10", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 23 --> 26
+    line [24, 25, 24, 25, 25]
 ```
 
-2026-11-26 23 → 2026-12-25 25（+2）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

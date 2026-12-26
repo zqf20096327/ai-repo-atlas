@@ -1,6 +1,6 @@
 # StanislavV01/pdfctx
 
-⭐ 1,225 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
+⭐ 1,224 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/StanislavV01/pdfctx) · [官网](https://stanislavv01.github.io/pdfctx/) · 个人维护
 
 **供 AI agent 检索 PDF/Word/PPT 文档的本地 MCP 服务器**
 
@@ -45,13 +45,13 @@ pdfctx 将 PDF、Word、PowerPoint、HTML 与 Markdown 文档解析为带页码�
 
 ```mermaid
 xychart-beta
-    title "StanislavV01/pdfctx 星数(近 11 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "StanislavV01/pdfctx 星数(近 12 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 99 --> 1327
-    line [201, 211, 530, 729, 730, 858, 967, 1051, 1104, 1185, 1225]
+    line [201, 211, 530, 729, 730, 858, 967, 1051, 1104, 1185, 1225, 1224]
 ```
 
-2026-12-14 201 → 2026-12-25 1,225（+1,024）
+2026-12-14 201 → 2026-12-26 1,224（+1,023）
 
 
 ---

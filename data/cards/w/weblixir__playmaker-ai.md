@@ -41,6 +41,18 @@
 > L18: - **Configurable inference endpoint**: Pluggable backend — works with any OpenAI-compatible API (e.g., llama.cpp, v
 > L37: - A running OpenAI-compatible inference server (llama.cpp, vLLM, Apple MLX, Ollama, etc.)
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "weblixir/playmaker-ai 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-25 6 → 2026-12-26 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `0037cc9ada64` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # pixelgood8656/devika
 
-⭐ 179 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pixelgood8656/devika) · [官网](https://pixelgood8656.github.io/devika/) · 个人维护
+⭐ 260 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pixelgood8656/devika) · [官网](https://pixelgood8656.github.io/devika/) · 个人维护
 
 **给 Windows 开发者的本地 AI 编码代理：规划并执行代码任务**
 
@@ -44,13 +44,13 @@ Devika 是运行于 Windows 10/11 的本地 AI 编码代理：用户以自然语
 
 ```mermaid
 xychart-beta
-    title "pixelgood8656/devika 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 29 --> 192
-    line [42, 179]
+    title "pixelgood8656/devika 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 281
+    line [42, 179, 260]
 ```
 
-2026-12-24 42 → 2026-12-25 179（+137）
+2026-12-24 42 → 2026-12-26 260（+218）
 
 
 ---

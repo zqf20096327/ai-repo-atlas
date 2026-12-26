@@ -1,6 +1,6 @@
 # microsoft/TwinX
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/TwinX) · [官网](https://microsoft.github.io/TwinX/) · 组织维护 · 中文 README
+⭐ 9 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/TwinX) · [官网](https://microsoft.github.io/TwinX/) · 组织维护 · 中文 README
 
 **在 Microsoft Teams 中让员工与个人 AI twin 协作的企业自托管平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "microsoft/TwinX 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 3 --> 9
-    line [4, 6, 8]
+    title "microsoft/TwinX 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 10
+    line [4, 6, 8, 9]
 ```
 
-2026-12-21 4 → 2026-12-25 8（+4）
+2026-12-21 4 → 2026-12-26 9（+5）
 
 
 ---

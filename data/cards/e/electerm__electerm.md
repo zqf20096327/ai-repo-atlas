@@ -1,10 +1,10 @@
 # electerm/electerm
 
-⭐ 15,934 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
+⭐ 15,938 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/electerm/electerm) · [官网](https://electerm.org) · 个人维护 · 中文 README
 
-**面向开发者的跨平台终端/SSH/SFTP 客户端，含 AI 助手**
+**开源终端/SSH/SFTP/RDP/VNC 客户端，内置 AI 助手**
 
-基于 Electron 的开源终端应用，作为 terminal/文件管理器及 ssh/sftp/ftp/telnet/serialport/RDP/VNC/Spice 客户端运行，覆盖 Linux、Mac、Windows、Android、HarmonyOS、iOS。功能包括多种认证方式、Zmodem/Trzsz、隧道与连接跳转、代理、书签同步（GitHub/Gitee gist/WebDAV 等）、快捷命令。AI 部分：集成多格式 LLM API（OpenAI Chat Completions/Responses、Anthropic Messages）提供命令建议、脚本编写、终端内容解释与直接执行终端操作的 agent 模式，另有 MCP widget。提供 brew/snap/winget/npm 等多种安装途径。
+基于 Electron 的跨平台终端客户端，支持 SSH、SFTP、FTP、Telnet、串口、RDP、VNC、Spice 连接，覆盖 Linux/macOS/Windows/Android/HarmonyOS/iOS。核心功能包括书签同步（GitHub/Gitee gist/WebDAV）、Zmodem/Trzsz 传输、SSH 隧道与跳板、代理、多语言界面与主题定制。AI 部分：集成多格式 LLM API（OpenAI Chat Completions/Responses、Anthropic Messages）提供命令建议、脚本编写、终端内容解释及可直接执行终端操作的 Agent 模式，另有 MCP widget 供外部工具接入。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 终端/SSH/SFTP 等多协议客户端，六平台分发
-- AI 助手支持 OpenAI/Anthropic 多种 API 格式，含直接操作终端的 agent 模式
-- MCP widget 供 AI 助手与外部工具接入
-- 书签同步至 gist/WebDAV/自定义服务器/electerm 云
+- 支持 SSH/SFTP/FTP/Telnet/串口/RDP/VNC/Spice 多协议客户端
+- AI 助手支持 OpenAI 与 Anthropic 多种 API 格式，含直接执行终端操作的 Agent 模式
+- MCP（Model Context Protocol）widget 供 AI 助手与外部工具集成
+- 书签与数据可同步到 GitHub/Gitee gist、WebDAV 或 electerm cloud
 
 ## 适用场景
 
-- 管理多台服务器的 SSH/SFTP 连接与会话
-- 在终端内用 AI 生成命令、解释报错并代为执行操作
-- 通过 RDP/VNC/串口等协议连接远程或硬件设备
-- 在 Android/HarmonyOS 等移动平台使用终端
+- 在多平台上统一管理 SSH/SFTP 远程连接与文件传输
+- 让 AI 助手建议命令、解释终端输出或代为执行终端操作
+- 通过 MCP 将终端能力接入外部 AI 工具
+- 多设备间同步服务器书签与配置
 
 ## 场景标签
 
@@ -54,13 +54,13 @@
 ```mermaid
 xychart-beta
     title "electerm/electerm 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 15690 --> 15956
-    line [15712, 15725, 15732, 15733, 15740, 15749, 15760, 15770, 15781, 15784, 15790, 15805, 15826, 15834, 15838, 15847, 15851, 15864, 15869, 15880, 15885, 15891, 15898, 15907, 15917, 15928, 15934]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15704 --> 15959
+    line [15725, 15732, 15733, 15740, 15749, 15760, 15770, 15781, 15784, 15790, 15805, 15826, 15834, 15838, 15847, 15851, 15864, 15869, 15880, 15885, 15891, 15898, 15907, 15917, 15928, 15934, 15938]
 ```
 
-2026-11-26 15,712 → 2026-12-25 15,934（+222）
+2026-11-27 15,725 → 2026-12-26 15,938（+213）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c157719f891d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `412104cc150c` · [字段定义](../../DATASET.md)*

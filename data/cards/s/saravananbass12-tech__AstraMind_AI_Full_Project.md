@@ -41,6 +41,18 @@
 > L22: **AstraMind AI** is an AI-powered autonomous research assistant developed using Python, Google Gemini API, LangChai
 > L48: |🔍 RAG-Based Q&A|Retrieves relevant document information for contextual answers.|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "saravananbass12-tech/AstraMind_AI_Full_Project 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `602fddbcdf36` · [字段定义](../../DATASET.md)*

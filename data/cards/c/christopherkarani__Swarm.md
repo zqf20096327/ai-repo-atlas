@@ -1,6 +1,6 @@
 # christopherkarani/Swarm
 
-⭐ 590 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
+⭐ 590 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/christopherkarani/Swarm) · [官网](https://christopherkarani.github.io/Swarm/) · 个人维护
 
 **给 iOS/macOS 开发者的 Swift 原生 AI agent 运行时**
 
@@ -47,12 +47,12 @@ Swift 原生的 agent 运行时库，通过 Swift Package Manager 分发。核�
 ```mermaid
 xychart-beta
     title "christopherkarani/Swarm 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-10", "2026-12-26"]
     y-axis "stars" 587 --> 591
     line [588, 589, 590, 590]
 ```
 
-2026-11-26 588 → 2026-12-25 590（+2）
+2026-11-27 588 → 2026-12-26 590（+2）
 
 
 ---

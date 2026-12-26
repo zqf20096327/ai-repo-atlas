@@ -1,6 +1,6 @@
 # RebonAI/Rebon-Code
 
-⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RebonAI/Rebon-Code) · [官网](https://reboncode.ai) · 组织维护 · 中文 README
+⭐ 18 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/RebonAI/Rebon-Code) · [官网](https://reboncode.ai) · 组织维护 · 中文 README
 
 **终端里的 LLM 编码 agent CLI：工具循环、会话与权限管理**
 
@@ -45,12 +45,12 @@ Rust 编写的命令行 agent 客户端，通过 agent 循环驱动 LLM 在终�
 ```mermaid
 xychart-beta
     title "RebonAI/Rebon-Code 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 17 --> 20
     line [19, 18, 18]
 ```
 
-2026-11-26 19 → 2026-12-25 18（-1）
+2026-11-27 19 → 2026-12-26 18（-1）
 
 
 ---

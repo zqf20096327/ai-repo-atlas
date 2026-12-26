@@ -1,6 +1,6 @@
 # rainer-sharp/Ai-Swarms.net
 
-⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
+⭐ 17 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rainer-sharp/Ai-Swarms.net) · 个人维护
 
 **把多台机器上的本地模型组成 OpenAI 兼容的 P2P 模型群**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rainer-sharp/Ai-Swarms.net 星数(近 5 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
+    title "rainer-sharp/Ai-Swarms.net 星数(近 6 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 18
-    line [3, 11, 15, 16, 17]
+    line [3, 11, 15, 16, 17, 17]
 ```
 
-2026-12-20 3 → 2026-12-25 17（+14）
+2026-12-20 3 → 2026-12-26 17（+14）
 
 
 ---

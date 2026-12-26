@@ -1,6 +1,6 @@
 # yw0nam/YUI
 
-⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
+⭐ 30 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yw0nam/YUI) · [官网](https://yw0nam.github.io/YUI/) · 个人维护
 
 **把你已运行的 AI agent 变成桌面 VRM 形象的伴侣应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yw0nam/YUI 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 23 --> 31
-    line [24, 25, 26, 27, 28, 29, 30, 30]
+    title "yw0nam/YUI 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-12", "2026-12-13", "2026-12-16", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 24 --> 31
+    line [25, 26, 27, 28, 29, 30, 30]
 ```
 
-2026-11-26 24 → 2026-12-25 30（+6）
+2026-11-27 25 → 2026-12-26 30（+5）
 
 
 ---

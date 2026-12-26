@@ -1,6 +1,6 @@
 # facebookincubator/nimble
 
-⭐ 752 · C++ · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/facebookincubator/nimble) · 组织维护
+⭐ 753 · C++ · Apache-2.0 · 推送 2026-09-21 · [GitHub](https://github.com/facebookincubator/nimble) · 组织维护
 
 **面向宽表/机器学习训练数据的大规模列式文件格式**
 
@@ -45,12 +45,12 @@ Meta（原 Alpha 项目）开发的列式文件格式，定位为 Apache Parquet
 ```mermaid
 xychart-beta
     title "facebookincubator/nimble 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 745 --> 753
-    line [746, 747, 748, 750, 751, 752, 752]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 745 --> 754
+    line [746, 747, 748, 750, 751, 752, 753]
 ```
 
-2026-11-26 746 → 2026-12-25 752（+6）
+2026-11-27 746 → 2026-12-26 753（+7）
 
 
 ---

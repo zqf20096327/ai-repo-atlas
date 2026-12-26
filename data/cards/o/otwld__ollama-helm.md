@@ -1,6 +1,6 @@
 # otwld/ollama-helm
 
-⭐ 596 · Go Template · MIT · 推送 2026-12-20 · [GitHub](https://github.com/otwld/ollama-helm) · [官网](https://artifacthub.io/packages/helm/ollama-helm/ollama) · 组织维护
+⭐ 596 · Go Template · MIT · 推送 2026-12-25 · [GitHub](https://github.com/otwld/ollama-helm) · [官网](https://artifacthub.io/packages/helm/ollama-helm/ollama) · 组织维护
 
 **在 Kubernetes 上部署 Ollama 的社区 Helm chart**
 
@@ -45,12 +45,12 @@ OTWLD 维护的社区 Helm chart，用于在 Kubernetes 集群中部署 Ollama �
 ```mermaid
 xychart-beta
     title "otwld/ollama-helm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 595 --> 597
     line [596, 596]
 ```
 
-2026-11-26 596 → 2026-12-25 596（+0）
+2026-11-27 596 → 2026-12-26 596（+0）
 
 
 ---

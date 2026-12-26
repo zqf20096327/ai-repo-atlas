@@ -1,6 +1,6 @@
 # awakenworks/awaken
 
-⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护 · 中文 README
+⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/awakenworks/awaken) · [官网](https://awakenworks.com) · 组织维护 · 中文 README
 
 **自托管持久化 AI agent 运行时，多协议接入共享会话**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "awakenworks/awaken 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 100 --> 105
-    line [101, 102, 103, 104, 104]
+    title "awakenworks/awaken 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 101 --> 105
+    line [102, 103, 104, 104]
 ```
 
-2026-11-26 101 → 2026-12-25 104（+3）
+2026-11-27 102 → 2026-12-26 104（+2）
 
 
 ---

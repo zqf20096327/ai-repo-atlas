@@ -44,13 +44,13 @@ Agentlang 是构建在 TypeScript 之上的声明式 DSL，用于定义、版本
 
 ```mermaid
 xychart-beta
-    title "agentlang-ai/agentlang 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    title "agentlang-ai/agentlang 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 57 --> 60
-    line [59, 58, 59]
+    line [59, 58, 59, 59]
 ```
 
-2026-11-26 59 → 2026-12-25 59（+0）
+2026-11-27 59 → 2026-12-26 59（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # hankunpeng/skills
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hankunpeng/skills) · 个人维护 · 中文 README
+⭐ 26 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hankunpeng/skills) · 个人维护 · 中文 README
 
 **面向 AI agent 的日常工作技能合集（16 个，npx 安装）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hankunpeng/skills 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 25 --> 28
     line [26, 27, 26, 26]
 ```
 
-2026-11-26 26 → 2026-12-25 26（+0）
+2026-11-27 26 → 2026-12-26 26（+0）
 
 
 ---

@@ -1,10 +1,10 @@
 # HarleyCoops/Math-To-Manim
 
-⭐ 3,411 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
+⭐ 3,417 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HarleyCoops/Math-To-Manim) · 个人维护
 
-**把数学/物理论文文本转成 3D Manim 动画影片的 agent 流水线**
+**用 LLM 将数学论文与研究问题生成 3D 数学动画的流水线**
 
-Math-To-Manim 将数学论文、Lean 4 声明或研究问题交给六阶段规划 agent，再由每个幕的 coder agent 编写 Manim 代码、渲染帧并自查修正，最终在本地合成 MP4 影片，可选附带 LaTeX 论文与 Lean 4 文件。运行依赖 Git、Python 3.11+、Node.js 18+、FFmpeg/LaTeX，通过 Claude 订阅登录（无需 API key）。中断的 run 可按 ID 恢复。另附 Prime Intellect RL 环境：376 个定理族配合确定性 verifier 与微 VM 渲染奖励，用于训练开源编码模型。
+将前沿数学论文、Lean 4 陈述和研究问题作为输入，通过多阶段规划（六阶段场景规格）再由按幕分工的编码代理编写 Manim 代码、渲染草稿帧并自我修正，最终在本机渲染并拼接出最长约四分钟的 3D 数学和物理影片，可选附带 LaTeX 论文与 Lean 4 文件。运行依赖本机 Git、Python 3.11+、Node.js 18+、FFmpeg 与 LaTeX 环境，通过 Claude 订阅登录驱动，无需 API key。另含 Prime Intellect RL 环境，用确定性校验与 microVM 渲染奖励训练开源编码模型。渲染整片耗时约 70-90 分钟。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Math-To-Manim 将数学论文、Lean 4 声明或研究问题交给六阶段规�
 
 ## 能力要点
 
-- 六阶段规划 + 逐幕 coder agent 编写并自查 Manim 代码的 Mythos 流水线
-- 输出 MP4 影片及 planning JSON、逐幕代码、manifest 等运行记录，可 --resume 恢复
-- Prime Intellect RL 环境以 AST/数学/Lean 检查与微 VM 内真实渲染 MP4 作为奖励
-- 支持 Manim 与 Blender EEVEE 两种渲染路径
+- 六阶段规划 + 每幕独立编码代理的 Mythos 流水线，支持断点续跑（--resume）
+- 输出 1080p MP4 影片及规划文件、分幕代码与合并 Manim 源码
+- 可选 --companions paper,lean 同时生成 LaTeX 论文与 Lean 4 文件
+- Prime Intellect 闭环 RL 环境：376 定理族 + microVM 内真实 MP4 渲染校验作奖励
 
 ## 适用场景
 
-- 把一篇数学论文摘要讲成几分钟的 3D 科普影片
-- 为数学/物理教学生成可视化动画与配套笔记
-- 训练能端到端渲染数学影片的开源编码模型
+- 把一篇数学/物理论文变成可讲解的 3D 动画影片
+- 为教学或科普制作 Manim 数学分镜
+- 研究用闭环 RL 训练能写 Manim 代码的模型
 
 ## 场景标签
 
@@ -39,19 +39,20 @@ Math-To-Manim 将数学论文、Lean 4 声明或研究问题交给六阶段规�
 
 > L29: Turn a new `openai/math` result into a 3D film of up to four minutes. This is the Mythos pipeline on Claude Fable 5
 > L92: **Math-To-Manim** turns frontier mathematical papers, Lean 4 statements, and research questions into verified 3D **
+> L33: Use Terminal on a Mac or Git Bash on a PC, which comes with Git for Windows. Sign in with a Claude subscription tha
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "HarleyCoops/Math-To-Manim 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 3330 --> 3418
-    line [3337, 3354, 3380, 3402, 3411]
+    title "HarleyCoops/Math-To-Manim 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 3329 --> 3425
+    line [3337, 3354, 3380, 3402, 3411, 3417]
 ```
 
-2026-12-21 3,337 → 2026-12-25 3,411（+74）
+2026-12-21 3,337 → 2026-12-26 3,417（+80）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `01a508c7acc2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `78a3e8d8d443` · [字段定义](../../DATASET.md)*

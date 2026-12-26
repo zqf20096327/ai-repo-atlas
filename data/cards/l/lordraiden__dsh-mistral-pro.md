@@ -46,12 +46,12 @@ DeepSeek Harness（DSH）的模型提供方插件，注册 `mistral-pro` 路由�
 ```mermaid
 xychart-beta
     title "lordraiden/dsh-mistral-pro 星数(近 3 点)"
-    x-axis ["2026-11-30", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-30", "2026-12-13", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-11-30 3 → 2026-12-25 4（+1）
+2026-11-30 3 → 2026-12-26 4（+1）
 
 
 ---

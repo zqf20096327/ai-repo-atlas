@@ -1,6 +1,6 @@
 # dungna13/wav2video
 
-⭐ 3 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/dungna13/wav2video) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给内容创作者的纯 Python AI 纪录片/B-Roll 视频生成工作室（9:16 与 16:9）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

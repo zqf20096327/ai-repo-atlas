@@ -1,6 +1,6 @@
 # slmonker/ComfyUI-MOSS-Merge-Presets
 
-⭐ 88 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/slmonker/ComfyUI-MOSS-Merge-Presets) · 个人维护 · 中文 README
+⭐ 89 · Python · MIT · 推送 2026-11-09 · [GitHub](https://github.com/slmonker/ComfyUI-MOSS-Merge-Presets) · 个人维护 · 中文 README
 
 **ComfyUI 中合并 MOSS-Image Base+SFT 模型的自定义节点**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "slmonker/ComfyUI-MOSS-Merge-Presets 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 79 --> 91
-    line [80, 81, 82, 83, 84, 85, 86, 88, 89, 90, 88, 88]
+    title "slmonker/ComfyUI-MOSS-Merge-Presets 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 80 --> 91
+    line [81, 82, 83, 84, 85, 86, 88, 89, 90, 88, 89]
 ```
 
-2026-11-26 80 → 2026-12-25 88（+8）
+2026-11-27 81 → 2026-12-26 89（+8）
 
 
 ---

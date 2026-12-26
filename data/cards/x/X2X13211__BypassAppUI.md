@@ -1,6 +1,6 @@
 # X2X13211/BypassAppUI
 
-⭐ 46 · C# · 推送 2026-12-20 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
+⭐ 43 · C# · 推送 2026-12-20 · [GitHub](https://github.com/X2X13211/BypassAppUI) · 个人维护
 
 **Windows 图形界面，自动更新并统一管理 Zapret 与 Antigravity Bypass**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "X2X13211/BypassAppUI 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "X2X13211/BypassAppUI 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 34 --> 47
-    line [35, 41, 42, 45, 46]
+    line [35, 41, 42, 45, 46, 43]
 ```
 
-2026-12-21 35 → 2026-12-25 46（+11）
+2026-12-21 35 → 2026-12-26 43（+8）
 
 
 ---

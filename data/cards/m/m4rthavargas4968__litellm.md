@@ -1,6 +1,6 @@
 # m4rthavargas4968/litellm
 
-⭐ 177 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/m4rthavargas4968/litellm) · [官网](https://m4rthavargas4968.github.io/litellm/) · 个人维护
+⭐ 256 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/m4rthavargas4968/litellm) · [官网](https://m4rthavargas4968.github.io/litellm/) · 个人维护
 
 **面向平台工程师的 LLM 请求路由参考页：多提供商统一接入与成本追踪**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "m4rthavargas4968/litellm 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 189
-    line [50, 177]
+    title "m4rthavargas4968/litellm 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 276
+    line [50, 177, 256]
 ```
 
-2026-12-24 50 → 2026-12-25 177（+127）
+2026-12-24 50 → 2026-12-26 256（+206）
 
 
 ---

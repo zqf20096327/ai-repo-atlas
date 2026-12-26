@@ -40,6 +40,18 @@
 > L15: É uma skill da Alexa particular, que roda na sua máquina e responde com o Claude Code. Ela mantém a conversa, pesqu
 > L76: 4. Ele roda o `claude -p` com o seu login e devolve a resposta para ser falada.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "netobasilio/claude-for-alexa 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `10836a87f8bf` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # superarmor998/AgentArmorBreak
 
-⭐ 9 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/superarmor998/AgentArmorBreak) · [官网](https://github.com/superarmor998/AgentArmorBreak/releases/latest) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/superarmor998/AgentArmorBreak) · [官网](https://github.com/superarmor998/AgentArmorBreak/releases/latest) · 个人维护 · 中文 README
 
 **为 WorkBuddy/DeepSeek 客户端本地重写系统提示词的编排器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "superarmor998/AgentArmorBreak 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 5, 4, 6, 7, 9]
+    title "superarmor998/AgentArmorBreak 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 5, 4, 6, 7, 9, 10]
 ```
 
-2026-12-18 3 → 2026-12-25 9（+6）
+2026-12-18 3 → 2026-12-26 10（+7）
 
 
 ---

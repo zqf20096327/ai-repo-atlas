@@ -47,12 +47,12 @@ shopware-mcp 是面向 Shopware 6 商店的 MCP 服务器，在 MCP host（Claud
 ```mermaid
 xychart-beta
     title "bnymnDev/shopware-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # krzjoa/awesome-python-data-science
 
-⭐ 3,675 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/krzjoa/awesome-python-data-science) · [官网](https://krzjoa.github.io/awesome-python-data-science) · 个人维护
+⭐ 3,676 · CC-BY-4.0 · 推送 2026-12-17 · [GitHub](https://github.com/krzjoa/awesome-python-data-science) · [官网](https://krzjoa.github.io/awesome-python-data-science) · 个人维护
 
 **Python 数据科学软件精选清单目录**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "krzjoa/awesome-python-data-science 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25"]
+    title "krzjoa/awesome-python-data-science 星数(近 13 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3658 --> 3678
-    line [3659, 3661, 3663, 3665, 3667, 3668, 3674, 3675, 3677, 3675, 3677, 3675]
+    line [3659, 3661, 3663, 3665, 3667, 3668, 3674, 3675, 3677, 3675, 3677, 3675, 3676]
 ```
 
-2026-11-26 3,659 → 2026-12-25 3,675（+16）
+2026-11-27 3,659 → 2026-12-26 3,676（+17）
 
 
 ---

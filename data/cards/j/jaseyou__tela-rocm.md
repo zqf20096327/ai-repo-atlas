@@ -1,6 +1,6 @@
 # jaseyou/tela-rocm
 
-⭐ 20 · C++ · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
+⭐ 22 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jaseyou/tela-rocm) · 个人维护 · 中文 README
 
 **面向 AMD RDNA3/4 GPU 的 MiniMax-H3 等模型 C++/HIP 推理引擎社区移植**
 
@@ -45,13 +45,13 @@ sfumato-ai/tela v0.5.23 的非官方 AMD ROCm/HIP 社区移植，提供零 Pytho
 
 ```mermaid
 xychart-beta
-    title "jaseyou/tela-rocm 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 21
-    line [5, 7, 11, 14, 16, 17, 18, 20]
+    title "jaseyou/tela-rocm 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 23
+    line [5, 7, 11, 14, 16, 17, 18, 20, 22]
 ```
 
-2026-12-18 5 → 2026-12-25 20（+15）
+2026-12-18 5 → 2026-12-26 22（+17）
 
 
 ---

@@ -1,6 +1,6 @@
 # opsmill/infrahub-mcp
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/opsmill/infrahub-mcp) · [官网](https://docs.infrahub.app) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/opsmill/infrahub-mcp) · [官网](https://docs.infrahub.app) · 组织维护
 
 **把 AI 助手/Agent 接入 Infrahub 管理基础设施数据的 MCP 服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "opsmill/infrahub-mcp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # MandalorianBatman/openui-solid
 
-⭐ 6 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MandalorianBatman/openui-solid) · [官网](https://openui-solid.blundertech.com) · 个人维护
+⭐ 7 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/MandalorianBatman/openui-solid) · [官网](https://openui-solid.blundertech.com) · 个人维护
 
 **为 Solid 应用渲染 LLM 生成的 OpenUI Lang 界面**
 
@@ -46,12 +46,12 @@ OpenUI 的 Solid 2 渲染器：模型以 OpenUI Lang 语句流式回答，`<Rend
 ```mermaid
 xychart-beta
     title "MandalorianBatman/openui-solid 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 4 --> 7
-    line [5, 6, 6]
+    x-axis ["2026-12-14", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 4 --> 8
+    line [5, 6, 7]
 ```
 
-2026-12-14 5 → 2026-12-25 6（+1）
+2026-12-14 5 → 2026-12-26 7（+2）
 
 
 ---

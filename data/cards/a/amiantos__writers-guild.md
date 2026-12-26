@@ -1,6 +1,6 @@
 # amiantos/writers-guild
 
-⭐ 15 · JavaScript · MPL-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/amiantos/writers-guild) · 个人维护
+⭐ 15 · JavaScript · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/amiantos/writers-guild) · 个人维护
 
 **面向短篇小说写作的自托管 AI 应用，兼容 Tavern 角色卡**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "amiantos/writers-guild 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

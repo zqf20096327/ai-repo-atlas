@@ -1,6 +1,6 @@
 # Lling0000/OpenCMO
 
-⭐ 130 · Python · 推送 2026-12-23 · [GitHub](https://github.com/Lling0000/OpenCMO) · [官网](https://www.aidcmo.com/) · 个人维护 · 中文 README
+⭐ 130 · Python · 推送 2026-12-25 · [GitHub](https://github.com/Lling0000/OpenCMO) · [官网](https://www.aidcmo.com/) · 个人维护 · 中文 README
 
 **自托管多 agent AI 首席营销官：搜索可见性与增长分析工作台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lling0000/OpenCMO 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-10", "2026-12-23", "2026-12-26"]
     y-axis "stars" 124 --> 131
     line [127, 125, 127, 128, 130, 130]
 ```
 
-2026-11-26 127 → 2026-12-25 130（+3）
+2026-11-27 127 → 2026-12-26 130（+3）
 
 
 ---

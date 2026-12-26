@@ -46,12 +46,12 @@ local-first 的开源阅读工具：贴上 YouTube 影片或网页文章，整�
 ```mermaid
 xychart-beta
     title "chang416/youtube-card-reader 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

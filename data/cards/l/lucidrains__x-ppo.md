@@ -1,6 +1,6 @@
 # lucidrains/x-ppo
 
-⭐ 134 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
+⭐ 133 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lucidrains/x-ppo) · 个人维护
 
 **研究者在 PyTorch 中实现并组合多种 PPO 变体的强化学习库**
 
@@ -45,12 +45,12 @@ lucidrains 维护的 PyTorch 强化学习实现库，围绕 PPO 提供多种 act
 ```mermaid
 xychart-beta
     title "lucidrains/x-ppo 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-26"]
     y-axis "stars" 131 --> 135
-    line [132, 133, 134, 134]
+    line [132, 133, 134, 133]
 ```
 
-2026-11-26 132 → 2026-12-25 134（+2）
+2026-11-27 132 → 2026-12-26 133（+1）
 
 
 ---

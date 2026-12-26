@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "noahgift/Python-MLOps-Cookbook 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 438 --> 441
-    line [439, 440, 440]
+    title "noahgift/Python-MLOps-Cookbook 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 439 --> 441
+    line [440, 440]
 ```
 
-2026-11-26 439 → 2026-12-25 440（+1）
+2026-11-27 440 → 2026-12-26 440（+0）
 
 
 ---

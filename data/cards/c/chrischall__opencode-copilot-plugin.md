@@ -1,6 +1,6 @@
 # chrischall/opencode-copilot-plugin
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/chrischall/opencode-copilot-plugin) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chrischall/opencode-copilot-plugin) · 个人维护
 
 **让 opencode 以组织 M365 Copilot 作为模型后端的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chrischall/opencode-copilot-plugin 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-13", "2026-12-19", "2026-12-20", "2026-12-26"]
     y-axis "stars" 11 --> 17
     line [12, 13, 14, 15, 16, 16]
 ```
 
-2026-11-26 12 → 2026-12-25 16（+4）
+2026-11-27 12 → 2026-12-26 16（+4）
 
 
 ---

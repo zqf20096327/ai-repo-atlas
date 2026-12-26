@@ -1,6 +1,6 @@
 # DataTalksClub/datatalksclub.github.io
 
-⭐ 435 · Python · 推送 2026-12-11 · [GitHub](https://github.com/DataTalksClub/datatalksclub.github.io) · [官网](https://datatalks.club) · 组织维护
+⭐ 436 · Python · 推送 2026-12-11 · [GitHub](https://github.com/DataTalksClub/datatalksclub.github.io) · [官网](https://datatalks.club) · 组织维护
 
 **数据从业者的全球在线社区 DataTalks.Club 的静态网站源码**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DataTalksClub/datatalksclub.github.io 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 419 --> 436
-    line [420, 421, 422, 425, 426, 427, 428, 429, 430, 431, 435]
+    title "DataTalksClub/datatalksclub.github.io 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 419 --> 437
+    line [420, 421, 422, 425, 426, 427, 428, 429, 430, 431, 435, 436]
 ```
 
-2026-11-26 420 → 2026-12-25 435（+15）
+2026-11-27 420 → 2026-12-26 436（+16）
 
 
 ---

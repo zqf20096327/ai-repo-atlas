@@ -1,6 +1,6 @@
 # DigitalCrateStudio/DigitalCrate
 
-⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/DigitalCrateStudio/DigitalCrate) · 个人维护
+⭐ 4 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/DigitalCrateStudio/DigitalCrate) · 个人维护
 
 **把个人音乐收藏挖成可演奏采样库的本地桌面应用**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DigitalCrateStudio/DigitalCrate 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-19 4 → 2026-12-25 4（+0）
+2026-12-19 4 → 2026-12-26 4（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NovaSearch-Team/RAG-Retrieval
 
-⭐ 1,137 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/NovaSearch-Team/RAG-Retrieval) · 组织维护 · 中文 README
+⭐ 1,138 · Python · MIT · 推送 2026-08-28 · [GitHub](https://github.com/NovaSearch-Team/RAG-Retrieval) · 组织维护 · 中文 README
 
 **RAG 检索模型训练/推理/蒸馏代码库，含 reranker 轻量推理库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NovaSearch-Team/RAG-Retrieval 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 1136 --> 1139
-    line [1138, 1137, 1137]
+    line [1138, 1137, 1138]
 ```
 
-2026-11-26 1,138 → 2026-12-25 1,137（-1）
+2026-11-27 1,138 → 2026-12-26 1,138（+0）
 
 
 ---

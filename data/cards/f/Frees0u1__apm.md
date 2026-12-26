@@ -1,6 +1,6 @@
 # Frees0u1/apm
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Frees0u1/apm) · 个人维护 · 中文 README
 
 **AI 编码 agent 编排器：把 GitHub issue 推到已合并 PR**
 
@@ -39,6 +39,18 @@ APM（Agent Program Manager）是一个面向 AI 编码 agent 的开源编排器
 
 > L7: **One person, one AI engineering team.** APM (Agent Program Manager) is an open-source orchestrator for AI coding ag
 > L12: > **APM runs inside Paseo today.** The APM engine and board run in Paseo.[^paseo]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Frees0u1/apm 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

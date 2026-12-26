@@ -1,6 +1,6 @@
 # IstiN/flutter_agent_harness
 
-⭐ 96 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/IstiN/flutter_agent_harness) · [官网](https://fa1.dev) · 个人维护
+⭐ 96 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/IstiN/flutter_agent_harness) · [官网](https://fa1.dev) · 个人维护
 
 **为 Dart/Flutter 开发者提供跨平台 AI agent 框架与终端编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "IstiN/flutter_agent_harness 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 89 --> 97
-    line [90, 91, 92, 94, 95, 96]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-12", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 90 --> 97
+    line [91, 92, 94, 95, 96, 96]
 ```
 
-2026-11-26 90 → 2026-12-25 96（+6）
+2026-11-27 91 → 2026-12-26 96（+5）
 
 
 ---

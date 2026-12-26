@@ -1,6 +1,6 @@
 # akshinmrv/Voxa
 
-⭐ 27 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/akshinmrv/Voxa) · [官网](https://voxa.servoogle.com) · 组织维护
 
 **本地视频配音工具：翻译并保持台词与说话者同步**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "akshinmrv/Voxa 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-07", "2026-12-26"]
     y-axis "stars" 22 --> 28
     line [23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-26 23 → 2026-12-25 27（+4）
+2026-11-27 23 → 2026-12-26 27（+4）
 
 
 ---

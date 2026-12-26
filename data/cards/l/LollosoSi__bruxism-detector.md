@@ -1,6 +1,6 @@
 # LollosoSi/bruxism-detector
 
-⭐ 46 · C++ · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/LollosoSi/bruxism-detector) · [官网](https://lollososi.github.io/bruxism-detector/) · 个人维护
+⭐ 47 · C++ · GPL-3.0 · 推送 2026-09-25 · [GitHub](https://github.com/LollosoSi/bruxism-detector) · [官网](https://lollososi.github.io/bruxism-detector/) · 个人维护
 
 **自制 Arduino EMG 设备：监测磨牙并给出生物反馈**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LollosoSi/bruxism-detector 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 45 --> 47
-    line [46, 46]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 45 --> 48
+    line [46, 47]
 ```
 
-2026-11-26 46 → 2026-12-25 46（+0）
+2026-11-27 46 → 2026-12-26 47（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # DeployNet552/privategpt
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DeployNet552/privategpt) · [官网](https://deploynet552.github.io/privategpt/) · 组织维护
+⭐ 256 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/DeployNet552/privategpt) · [官网](https://deploynet552.github.io/privategpt/) · 组织维护
 
 **Windows 本地文档问答工具，数据不出本机**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "DeployNet552/privategpt 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 198
-    line [51, 185]
+    title "DeployNet552/privategpt 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 276
+    line [51, 185, 256]
 ```
 
-2026-12-24 51 → 2026-12-25 185（+134）
+2026-12-24 51 → 2026-12-26 256（+205）
 
 
 ---

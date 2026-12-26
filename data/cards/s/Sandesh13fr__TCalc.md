@@ -1,6 +1,6 @@
 # Sandesh13fr/TCalc
 
-⭐ 45 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Sandesh13fr/TCalc) · [官网](https://tcalc.younix.xyz/) · 个人维护
+⭐ 46 · TypeScript · MIT · 推送 2026-11-13 · [GitHub](https://github.com/Sandesh13fr/TCalc) · [官网](https://tcalc.younix.xyz/) · 个人维护
 
 **为 coding agent 本地估算工作区 token 并推荐模型**
 
@@ -45,12 +45,12 @@ TCalc 扫描本地代码工作区，按文件、目录与语言估算 token，�
 ```mermaid
 xychart-beta
     title "Sandesh13fr/TCalc 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-21", "2026-12-26"]
     y-axis "stars" 44 --> 47
-    line [46, 45, 46, 45, 45]
+    line [46, 45, 46, 45, 46]
 ```
 
-2026-11-26 46 → 2026-12-25 45（-1）
+2026-11-27 46 → 2026-12-26 46（+0）
 
 
 ---

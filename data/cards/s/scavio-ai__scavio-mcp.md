@@ -1,6 +1,6 @@
 # scavio-ai/scavio-mcp
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/scavio-ai/scavio-mcp) · [官网](https://scavio.dev) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/scavio-ai/scavio-mcp) · [官网](https://scavio.dev) · 组织维护
 
 **给 AI agent 提供网络搜索与页面提取的 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "scavio-ai/scavio-mcp 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-19", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-25 11（+1）
+2026-12-16 10 → 2026-12-26 11（+1）
 
 
 ---

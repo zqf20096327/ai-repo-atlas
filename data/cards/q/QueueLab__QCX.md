@@ -1,6 +1,6 @@
 # QueueLab/QCX
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/QueueLab/QCX) · [官网](https://www.core.queue.cx) · 组织维护 · 中文 README
 
 **面向情报分析人员的对话式地理空间智能平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "QueueLab/QCX 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 20 --> 24
+    line [21, 23]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 23（+2）
 
 
 ---

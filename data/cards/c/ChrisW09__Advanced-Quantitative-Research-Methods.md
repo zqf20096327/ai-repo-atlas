@@ -1,6 +1,6 @@
 # ChrisW09/Advanced-Quantitative-Research-Methods
 
-⭐ 19 · Jupyter Notebook · 推送 2026-12-23 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 组织维护
+⭐ 19 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 组织维护
 
 **面向大学教学的统计学习完整课程材料（基于 ISLP 教材）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ChrisW09/Advanced-Quantitative-Research-Methods 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-18", "2026-12-26"]
     y-axis "stars" 16 --> 20
     line [17, 18, 19, 19]
 ```
 
-2026-11-26 17 → 2026-12-25 19（+2）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

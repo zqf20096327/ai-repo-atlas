@@ -1,10 +1,10 @@
 # DayuanJiang/next-ai-draw-io
 
-⭐ 37,698 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/DayuanJiang/next-ai-draw-io) · [官网](https://next-ai-drawio.jiang.jp/) · 个人维护 · 中文 README
+⭐ 37,710 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DayuanJiang/next-ai-draw-io) · [官网](https://next-ai-drawio.jiang.jp/) · 个人维护 · 中文 README
 
-**用对话生成和编辑 draw.io 图表的工具，支持 Web/桌面/MCP**
+**通过对话生成与编辑 draw.io 图表的工具，含 MCP 服务器**
 
-基于 draw.io 画布的 AI 绘图应用：用户用一句话描述即可生成架构图、流程图、时序图等，AI 修改流式呈现于画布并以版本卡片形式可比较、恢复、撤销，可导出 .drawio/.png/.svg。支持上传截图、草图、PDF、Markdown 等由 AI 重绘。提供 Web 应用、Windows/macOS/Linux 桌面应用，以及 MCP server 供 Claude Code、Cursor、VS Code 等 agent 客户端调用。支持 25 家模型服务商，API key 存于用户浏览器或本地环境变量。可自托管（npm 源码运行、Docker、Vercel 等）。
+用户用一句话描述图表，AI 在真实 draw.io 画布上绘制，可手动编辑或选中形状让 AI 局部修改；每次 AI 修改生成版本卡，可对比、恢复、撤销，导出为 .drawio/.png/.svg。支持上传截图、草图、PDF、Markdown 等文件生成图表。提供 Web 应用、Windows/macOS/Linux 桌面应用，以及供 Claude Code、Cursor、VS Code 等 agent 调用的 MCP 服务器。支持 24 家模型提供商，API key 由用户在浏览器端输入、留在本机。
 
 ## 筛选速览
 
@@ -27,39 +27,40 @@
 
 ## 能力要点
 
-- AI 修改以版本卡片呈现，可比较、恢复，Ctrl+Z 一键撤销
-- 内置 AWS/Azure/GCP/Kubernetes 图标库，支持流式动画连接线
-- 提供 MCP server，AI agent 可在浏览器中实时绘制图表
-- 支持 25 家模型服务商及 OpenAI 兼容自定义接入点，含管理面板
+- 一句话描述生成架构图/流程图/时序图，内置 AWS/Azure/GCP/Kubernetes 图标库
+- 每次 AI 修改为版本卡，可对比、恢复，画布 Ctrl+Z 可撤销 AI 修改
+- MCP 服务器使 Claude Desktop/Cursor/VS Code 等 agent 直接绘图，可读取 Terraform/CDK/CloudFormation 文件
+- 支持 24 家模型提供商，含 OpenAI 兼容预设与本地模型
 
 ## 适用场景
 
-- 用一句话描述生成 AWS 架构图并手动继续编辑
-- 让 Claude Code/Cursor 等 agent 通过 MCP 直接画出流程图
-- 上传草图或截图让 AI 重绘成可编辑的 draw.io 文件
-- 内网离线环境下自托管部署给团队使用
+- 用自然语言快速生成 AWS 或 Kubernetes 架构图
+- 上传截图或 PDF 让 AI 重绘为可编辑图表
+- 在 Claude Code/Cursor 中通过 MCP 让 agent 画图
+- 本地部署或离线内网环境自托管绘图服务
 
 ## 场景标签
 
- · 领域:开发工具/图表绘制
+ · 领域:开发者工具/图表生成
 
 ## 证据(README 行号)
 
 > L16: Describe a diagram in a sentence and the AI draws it on a real draw.io canvas. Edit it by hand like any draw.io fil
-> L37: - 25 model providers, including an OpenAI-compatible preset for any other URL; enter your own API key in the browse
+> L18: Available as a web app, a desktop app for Windows, macOS and Linux, and an MCP server for AI agents such as Claude 
+> L166: 24 providers are supported: AWS Bedrock (default), OpenAI, Anthropic, Google AI, Google Vertex AI, Azure OpenAI, O
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "DayuanJiang/next-ai-draw-io 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 37132 --> 37749
-    line [37183, 37197, 37216, 37223, 37241, 37266, 37304, 37339, 37360, 37370, 37386, 37430, 37476, 37508, 37517, 37525, 37541, 37567, 37583, 37614, 37623, 37630, 37639, 37652, 37669, 37684, 37698]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 37146 --> 37761
+    line [37197, 37216, 37223, 37241, 37266, 37304, 37339, 37360, 37370, 37386, 37430, 37476, 37508, 37517, 37525, 37541, 37567, 37583, 37614, 37623, 37630, 37639, 37652, 37669, 37684, 37698, 37710]
 ```
 
-2026-11-26 37,183 → 2026-12-25 37,698（+515）
+2026-11-27 37,197 → 2026-12-26 37,710（+513）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `671c6dc67ca6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4f7d0fc7ccfc` · [字段定义](../../DATASET.md)*

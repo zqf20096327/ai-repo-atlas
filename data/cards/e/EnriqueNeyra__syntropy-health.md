@@ -1,6 +1,6 @@
 # EnriqueNeyra/syntropy-health
 
-⭐ 18 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/EnriqueNeyra/syntropy-health) · [官网](https://health.syntropylabs.io/) · 个人维护
+⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/EnriqueNeyra/syntropy-health) · [官网](https://health.syntropylabs.io/) · 个人维护
 
 **自托管个人健康记录库，聚合医疗与穿戴数据并可用自选 AI 提问**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnriqueNeyra/syntropy-health 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 12 --> 19
-    line [13, 14, 15, 16, 17, 18]
+    title "EnriqueNeyra/syntropy-health 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 20
+    line [13, 14, 15, 16, 17, 18, 19]
 ```
 
-2026-12-14 13 → 2026-12-25 18（+5）
+2026-12-14 13 → 2026-12-26 19（+6）
 
 
 ---

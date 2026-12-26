@@ -46,12 +46,12 @@ Foundation29 维护的 DxGPT 评测仓库：用合成与真实数据集评估多
 ```mermaid
 xychart-beta
     title "foundation29org/dxgpt_testing 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-12-21 12 → 2026-12-25 12（+0）
+2026-12-21 12 → 2026-12-26 12（+0）
 
 
 ---

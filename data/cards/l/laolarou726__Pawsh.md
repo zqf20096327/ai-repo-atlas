@@ -1,6 +1,6 @@
 # laolarou726/Pawsh
 
-⭐ 52 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
+⭐ 61 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/laolarou726/Pawsh) · [官网](https://pawsh.larou.io) · 个人维护 · 中文 README
 
 **跨平台 GPU 加速终端与 SSH 远程工作台，开发者运维一站连接**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "laolarou726/Pawsh 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 18 --> 55
-    line [21, 41, 52]
+    title "laolarou726/Pawsh 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 65
+    line [21, 41, 52, 61]
 ```
 
-2026-12-23 21 → 2026-12-25 52（+31）
+2026-12-23 21 → 2026-12-26 61（+40）
 
 
 ---

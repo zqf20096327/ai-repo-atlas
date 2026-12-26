@@ -1,6 +1,6 @@
 # JonathanRiche/verde
 
-⭐ 39 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
+⭐ 39 · Zig · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JonathanRiche/verde) · [官网](https://verdeai.dev) · 个人维护
 
 **AI 编程 agent 的本地桌面平铺工作区：多 agent 并排运行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JonathanRiche/verde 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
     y-axis "stars" 36 --> 40
     line [37, 39, 39]
 ```
 
-2026-11-26 37 → 2026-12-25 39（+2）
+2026-11-27 37 → 2026-12-26 39（+2）
 
 
 ---

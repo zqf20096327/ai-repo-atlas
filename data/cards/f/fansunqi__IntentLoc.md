@@ -1,6 +1,6 @@
 # fansunqi/IntentLoc
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/fansunqi/IntentLoc) · [官网](https://intentloc.vercel.app/) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/fansunqi/IntentLoc) · [官网](https://intentloc.vercel.app/) · 个人维护
 
 **GUI 截图定位检测模型：把意图指令定位到点击坐标**
 
@@ -40,6 +40,18 @@ ICLR'27 论文 IntentLoc 的官方实现：将 GUI grounding 从坐标生成重�
 > L32: understanding. We therefore propose **IntentLoc**, an intent-level object detection model that uses
 > L39: into an agentic framework with a VLM planner, our approach improves success on end-to-end GUI tasks.
 > L72: (DCAR) to produce the output patch distribution. At inference, patches above `0.3 × max` are grouped
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fansunqi/IntentLoc 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

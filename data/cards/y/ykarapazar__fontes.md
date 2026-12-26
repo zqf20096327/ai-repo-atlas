@@ -1,6 +1,6 @@
 # ykarapazar/fontes
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ykarapazar/fontes) · [官网](https://ykarapazar.github.io/fontes/) · 个人维护
 
 **给 AI 应用接入 130 个辖区法院与政府网站的 MCP 服务器**
 
@@ -46,12 +46,12 @@ Fontes 是一个开源 MCP 服务器，让 AI 应用实时检索 130 个辖区�
 ```mermaid
 xychart-beta
     title "ykarapazar/fontes 星数(近 10 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-23", "2026-12-26"]
     y-axis "stars" 22 --> 46
     line [24, 30, 33, 38, 39, 40, 42, 43, 44, 44]
 ```
 
-2026-11-28 24 → 2026-12-25 44（+20）
+2026-11-28 24 → 2026-12-26 44（+20）
 
 
 ---

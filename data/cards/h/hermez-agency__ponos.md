@@ -1,6 +1,6 @@
 # hermez-agency/ponos
 
-⭐ 100 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
+⭐ 99 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hermez-agency/ponos) · [官网](https://the-ponos.app) · 组织维护
 
 **在本地看板上用 Claude Code 跑工单，产出 PR、文稿或发布**
 
@@ -46,13 +46,13 @@ Ponos 是围绕 Claude Code 的任务执行层：用户在本地看板写工单�
 
 ```mermaid
 xychart-beta
-    title "hermez-agency/ponos 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 99 --> 105
-    line [104, 101, 100]
+    title "hermez-agency/ponos 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 98 --> 105
+    line [104, 101, 100, 99]
 ```
 
-2026-12-23 104 → 2026-12-25 100（-4）
+2026-12-23 104 → 2026-12-26 99（-5）
 
 
 ---

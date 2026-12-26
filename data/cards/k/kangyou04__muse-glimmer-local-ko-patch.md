@@ -1,6 +1,6 @@
 # kangyou04/muse-glimmer-local-ko-patch
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
+⭐ 16 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kangyou04/muse-glimmer-local-ko-patch) · 个人维护 · 中文 README
 
 **Windows 一键安装 Muse-Glimmer-1.5-30B 本地模型并韩文化 UI 的启动器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kangyou04/muse-glimmer-local-ko-patch 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 10 --> 15
-    line [11, 14, 14]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 10 --> 17
+    line [11, 14, 16]
 ```
 
-2026-12-23 11 → 2026-12-25 14（+3）
+2026-12-23 11 → 2026-12-26 16（+5）
 
 
 ---

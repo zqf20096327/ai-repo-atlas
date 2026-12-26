@@ -1,6 +1,6 @@
 # johnzfitch/claude-wiki
 
-⭐ 27 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/johnzfitch/claude-wiki) · [官网](https://www.platform.claude.com) · 个人维护
+⭐ 27 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/johnzfitch/claude-wiki) · [官网](https://www.platform.claude.com) · 个人维护
 
 **Anthropic Claude 官方文档的非官方 Markdown 镜像，供检索与模型上下文使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johnzfitch/claude-wiki 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
     y-axis "stars" 25 --> 28
     line [26, 27, 27]
 ```
 
-2026-11-26 26 → 2026-12-25 27（+1）
+2026-11-27 26 → 2026-12-26 27（+1）
 
 
 ---

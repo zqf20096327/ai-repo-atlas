@@ -1,6 +1,6 @@
 # treeleaves30760/all-code
 
-⭐ 13 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
+⭐ 13 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/treeleaves30760/all-code) · [官网](https://treeleaves30760.github.io/all-code/) · 个人维护 · 中文 README
 
 **一次配置多家 LLM 提供方，启动 Claude Code/Codex CLI 等编码代理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "treeleaves30760/all-code 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-06", "2026-12-26"]
     y-axis "stars" 10 --> 14
     line [11, 12, 13, 13]
 ```
 
-2026-11-26 11 → 2026-12-25 13（+2）
+2026-11-27 11 → 2026-12-26 13（+2）
 
 
 ---

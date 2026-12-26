@@ -1,6 +1,6 @@
 # bitnautlabs/jucee
 
-⭐ 13 · C · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bitnautlabs/jucee) · [官网](https://jucee.ai) · 组织维护
+⭐ 58 · C · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/bitnautlabs/jucee) · [官网](https://jucee.ai) · 组织维护
 
 **在单台或多台 Apple Silicon Mac 上运行大型本地开源模型的应用**
 
@@ -45,13 +45,13 @@ Jucee 是一款免费开源的 macOS 应用，把大型开源模型（GLM-5.3 Fl
 
 ```mermaid
 xychart-beta
-    title "bitnautlabs/jucee 星数(近 6 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 14
-    line [5, 7, 10, 11, 12, 13]
+    title "bitnautlabs/jucee 星数(近 7 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 63
+    line [5, 7, 10, 11, 12, 13, 58]
 ```
 
-2026-12-04 5 → 2026-12-25 13（+8）
+2026-12-04 5 → 2026-12-26 58（+53）
 
 
 ---

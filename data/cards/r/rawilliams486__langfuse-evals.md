@@ -1,6 +1,6 @@
 # rawilliams486/langfuse-evals
 
-⭐ 172 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rawilliams486/langfuse-evals) · [官网](https://rawilliams486.github.io/langfuse-evals/) · 个人维护
+⭐ 254 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/rawilliams486/langfuse-evals) · [官网](https://rawilliams486.github.io/langfuse-evals/) · 个人维护
 
 **面向 ML 平台工程师的 Langfuse Evals 评测工作流参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rawilliams486/langfuse-evals 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 25 --> 185
-    line [38, 172]
+    title "rawilliams486/langfuse-evals 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 275
+    line [38, 172, 254]
 ```
 
-2026-12-24 38 → 2026-12-25 172（+134）
+2026-12-24 38 → 2026-12-26 254（+216）
 
 
 ---

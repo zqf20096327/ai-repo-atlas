@@ -1,6 +1,6 @@
 # goodspb/piji
 
-⭐ 31 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 个人维护
+⭐ 37 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 个人维护
 
 **Java 21 编写的终端编程 Agent，提供可复用的 Agent 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "goodspb/piji 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 6 --> 33
-    line [8, 23, 31]
+    title "goodspb/piji 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 39
+    line [8, 23, 31, 37]
 ```
 
-2026-12-23 8 → 2026-12-25 31（+23）
+2026-12-23 8 → 2026-12-26 37（+29）
 
 
 ---

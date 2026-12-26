@@ -1,6 +1,6 @@
 # Gunesmonica86/milvus
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gunesmonica86/milvus) · [官网](https://gunesmonica86.github.io/milvus/) · 组织维护
+⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Gunesmonica86/milvus) · [官网](https://gunesmonica86.github.io/milvus/) · 组织维护
 
 **为 ML 工程师提供 Windows 上的开源向量数据库，存储嵌入做相似度检索**
 
@@ -44,13 +44,13 @@ Milvus 的 Windows 10/11 参考页面与分发入口，本体是开源向量数�
 
 ```mermaid
 xychart-beta
-    title "Gunesmonica86/milvus 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 30 --> 200
-    line [44, 186]
+    title "Gunesmonica86/milvus 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 22 --> 289
+    line [44, 186, 267]
 ```
 
-2026-12-24 44 → 2026-12-25 186（+142）
+2026-12-24 44 → 2026-12-26 267（+223）
 
 
 ---

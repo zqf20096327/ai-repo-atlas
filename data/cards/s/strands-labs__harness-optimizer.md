@@ -1,6 +1,6 @@
 # strands-labs/harness-optimizer
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/strands-labs/harness-optimizer) · [官网](https://strandsagents.com) · 组织维护
+⭐ 77 · Python · Apache-2.0 · 推送 2026-10-19 · [GitHub](https://github.com/strands-labs/harness-optimizer) · [官网](https://strandsagents.com) · 组织维护
 
 **面向 LLM agent 的 harness 优化框架，用可调 Formula 与轨迹驱动优化器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "strands-labs/harness-optimizer 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 69 --> 77
-    line [70, 71, 72, 73, 76, 76]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 69 --> 78
+    line [70, 71, 72, 73, 76, 77]
 ```
 
-2026-11-26 70 → 2026-12-25 76（+6）
+2026-11-27 70 → 2026-12-26 77（+7）
 
 
 ---

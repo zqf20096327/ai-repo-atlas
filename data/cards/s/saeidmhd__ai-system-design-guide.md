@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "saeidmhd/ai-system-design-guide 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

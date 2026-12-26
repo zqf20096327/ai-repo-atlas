@@ -1,6 +1,6 @@
 # Gerard-Devlin/TechMind
 
-⭐ 12 · CSS · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Gerard-Devlin/TechMind) · [官网](https://gerard-devlin.github.io/TechMind/) · 个人维护
+⭐ 12 · CSS · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gerard-Devlin/TechMind) · [官网](https://gerard-devlin.github.io/TechMind/) · 个人维护
 
 **面向 CS 初学者的技术学习笔记与资源博客，附 Ask AI 问答**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Gerard-Devlin/TechMind 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

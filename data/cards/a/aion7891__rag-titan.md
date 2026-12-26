@@ -1,6 +1,6 @@
 # aion7891/rag-titan
 
-⭐ 5 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/aion7891/rag-titan) · [官网](https://aion7891.github.io/rag-titan/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **统一 Python API 的多类型 RAG 库，可本地运行**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

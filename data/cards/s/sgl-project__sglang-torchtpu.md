@@ -1,6 +1,6 @@
 # sgl-project/sglang-torchtpu
 
-⭐ 103 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
+⭐ 103 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sgl-project/sglang-torchtpu) · 组织维护
 
 **在 Google TPU 上运行 SGLang 推理服务的后端插件**
 
@@ -44,13 +44,13 @@ SGLang 的 TPU 插件，通过 torch_tpu 与 Pallas 内核将 SGLang 推理引�
 
 ```mermaid
 xychart-beta
-    title "sgl-project/sglang-torchtpu 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 87 --> 104
-    line [88, 89, 90, 94, 97, 98, 99, 100, 101, 102, 103, 103]
+    title "sgl-project/sglang-torchtpu 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 88 --> 104
+    line [89, 90, 94, 97, 98, 99, 100, 101, 102, 103, 103]
 ```
 
-2026-11-26 88 → 2026-12-25 103（+15）
+2026-11-27 89 → 2026-12-26 103（+14）
 
 
 ---

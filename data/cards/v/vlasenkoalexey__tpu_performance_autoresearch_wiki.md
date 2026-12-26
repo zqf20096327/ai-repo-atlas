@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "vlasenkoalexey/tpu_performance_autoresearch_wiki 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-23", "2026-12-25"]
+    title "vlasenkoalexey/tpu_performance_autoresearch_wiki 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 58 --> 63
-    line [59, 60, 61, 62]
+    line [59, 60, 61, 62, 62]
 ```
 
-2026-11-26 59 → 2026-12-25 62（+3）
+2026-11-27 59 → 2026-12-26 62（+3）
 
 
 ---

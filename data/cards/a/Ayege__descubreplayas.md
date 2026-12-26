@@ -1,6 +1,6 @@
 # Ayege/descubreplayas
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Ayege/descubreplayas) · [官网](https://descubreplayas.com.do/) · 个人维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Ayege/descubreplayas) · [官网](https://descubreplayas.com.do/) · 个人维护
 
 **多米加海藻预警系统：卫星检测马尾藻并预测到岸时间**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ayege/descubreplayas 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

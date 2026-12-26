@@ -1,6 +1,6 @@
 # codejawk/promptCut
 
-⭐ 4 · Kotlin · 推送 2026-11-16 · [GitHub](https://github.com/codejawk/promptCut) · 个人维护
+⭐ 5 · Kotlin · 推送 2026-11-16 · [GitHub](https://github.com/codejawk/promptCut) · 个人维护
 
 **安卓上的自然语言视频剪辑应用：AI 出剪辑方案，手机本地渲染**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "codejawk/promptCut 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "codejawk/promptCut 星数(近 3 点)"
+    x-axis ["2026-12-20", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-20 3 → 2026-12-25 4（+1）
+2026-12-20 3 → 2026-12-26 5（+2）
 
 
 ---

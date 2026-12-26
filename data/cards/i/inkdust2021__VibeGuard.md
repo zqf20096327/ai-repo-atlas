@@ -1,6 +1,6 @@
 # inkdust2021/VibeGuard
 
-⭐ 238 · Go · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/inkdust2021/VibeGuard) · [官网](https://vibeguard.top/) · 个人维护 · 中文 README
+⭐ 238 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inkdust2021/VibeGuard) · [官网](https://vibeguard.top/) · 个人维护 · 中文 README
 
 **面向 vibecoding 的本地 MITM 代理：拦截并脱敏发往 AI API 的敏感数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "inkdust2021/VibeGuard 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-19", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-19", "2026-12-24", "2026-12-26"]
     y-axis "stars" 234 --> 239
     line [235, 236, 237, 238, 238]
 ```
 
-2026-11-26 235 → 2026-12-25 238（+3）
+2026-11-27 235 → 2026-12-26 238（+3）
 
 
 ---

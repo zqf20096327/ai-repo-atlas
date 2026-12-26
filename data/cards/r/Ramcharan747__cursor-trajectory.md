@@ -1,6 +1,6 @@
 # Ramcharan747/cursor-trajectory
 
-⭐ 11 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Ramcharan747/cursor-trajectory) · [官网](https://github.com/Ramcharan747/UltraSearch) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Ramcharan747/cursor-trajectory) · [官网](https://github.com/Ramcharan747/UltraSearch) · 个人维护
 
 **生成拟人鼠标轨迹的深度学习引擎，用于绕过行为反机器人检测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ramcharan747/cursor-trajectory 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 10（-1）
 
 
 ---

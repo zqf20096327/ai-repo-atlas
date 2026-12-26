@@ -1,6 +1,6 @@
 # aiagenta2z/ai-agent-marketplace
 
-⭐ 59 · Python · 推送 2026-12-22 · [GitHub](https://github.com/aiagenta2z/ai-agent-marketplace) · [官网](https://www.deepnlp.org/store/ai-agent) · 组织维护 · 中文 README
+⭐ 59 · Python · 推送 2026-12-25 · [GitHub](https://github.com/aiagenta2z/ai-agent-marketplace) · [官网](https://www.deepnlp.org/store/ai-agent) · 组织维护 · 中文 README
 
 **面向开发者的 AI Agent 目录与注册平台：收录、部署与变现**
 
@@ -45,12 +45,12 @@ DeepNLP 运营的 AI Agent 市场与索引服务：从 GitHub/HuggingFace/Produc
 ```mermaid
 xychart-beta
     title "aiagenta2z/ai-agent-marketplace 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 57 --> 60
     line [58, 59, 59]
 ```
 
-2026-11-26 58 → 2026-12-25 59（+1）
+2026-11-27 58 → 2026-12-26 59（+1）
 
 
 ---

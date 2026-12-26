@@ -1,6 +1,6 @@
 # smartcomputer-ai/lightspeed
 
-⭐ 290 · Rust · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/smartcomputer-ai/lightspeed) · [官网](https://ls.bot/) · 组织维护
+⭐ 290 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/smartcomputer-ai/lightspeed) · [官网](https://ls.bot/) · 组织维护
 
 **在 Temporal 上运行大规模持久化 agent 舰队的基础设施**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "smartcomputer-ai/lightspeed 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 277 --> 291
-    line [278, 279, 280, 282, 283, 287, 288, 289, 290, 290]
+    title "smartcomputer-ai/lightspeed 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 278 --> 291
+    line [279, 280, 282, 283, 287, 288, 289, 290, 290]
 ```
 
-2026-11-26 278 → 2026-12-25 290（+12）
+2026-11-27 279 → 2026-12-26 290（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # milvus-io/milvus-storage
 
-⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护
+⭐ 58 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/milvus-io/milvus-storage) · 组织维护
 
 **面向向量数据库的列式存储引擎（基于 Apache Arrow）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "milvus-io/milvus-storage 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-16", "2026-12-26"]
     y-axis "stars" 55 --> 59
     line [56, 57, 58, 58]
 ```
 
-2026-11-26 56 → 2026-12-25 58（+2）
+2026-11-27 56 → 2026-12-26 58（+2）
 
 
 ---

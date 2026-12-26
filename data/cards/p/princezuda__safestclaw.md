@@ -1,6 +1,6 @@
 # princezuda/safestclaw
 
-⭐ 287 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/princezuda/safestclaw) · 个人维护
+⭐ 288 · Python · MIT · 推送 2026-09-22 · [GitHub](https://github.com/princezuda/safestclaw) · 个人维护
 
 **个人 AI 助手：可全程不用 LLM，本地离线运行**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "princezuda/safestclaw 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 284 --> 288
-    line [285, 286, 287, 287]
+    title "princezuda/safestclaw 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 285 --> 289
+    line [286, 287, 288]
 ```
 
-2026-11-26 285 → 2026-12-25 287（+2）
+2026-11-27 286 → 2026-12-26 288（+2）
 
 
 ---

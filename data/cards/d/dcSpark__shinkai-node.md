@@ -44,12 +44,12 @@ Shinkai 的 Rust 后端节点：支持不写代码地创建 AI agent、定义任
 ```mermaid
 xychart-beta
     title "dcSpark/shinkai-node 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 64 --> 66
     line [65, 65]
 ```
 
-2026-11-26 65 → 2026-12-25 65（+0）
+2026-11-27 65 → 2026-12-26 65（+0）
 
 
 ---

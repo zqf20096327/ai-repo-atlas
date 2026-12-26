@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aitradingbotspro/crypto-liquidity-ai-trading-bot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 70 --> 74
-    line [71, 72, 73, 73]
+    title "aitradingbotspro/crypto-liquidity-ai-trading-bot 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 71 --> 74
+    line [72, 73, 73]
 ```
 
-2026-11-26 71 → 2026-12-25 73（+2）
+2026-11-27 72 → 2026-12-26 73（+1）
 
 
 ---

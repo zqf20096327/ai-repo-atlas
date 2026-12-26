@@ -1,6 +1,6 @@
 # SantanderAI/gen-fraud-graph
 
-⭐ 297 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/gen-fraud-graph) · [官网](https://pypi.org/project/gen-fraud-graph/) · 组织维护
+⭐ 298 · Python · Apache-2.0 · 推送 2026-10-01 · [GitHub](https://github.com/SantanderAI/gen-fraud-graph) · [官网](https://pypi.org/project/gen-fraud-graph/) · 组织维护
 
 **面向金融反欺诈的合成交易图生成器，用于训练与基准测试**
 
@@ -45,12 +45,12 @@ Santander AI Lab 开源的 Python 工具，生成大规模合成金融交易图�
 ```mermaid
 xychart-beta
     title "SantanderAI/gen-fraud-graph 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-26"]
     y-axis "stars" 295 --> 299
-    line [296, 297, 298, 297, 297]
+    line [296, 297, 298, 297, 298]
 ```
 
-2026-11-26 296 → 2026-12-25 297（+1）
+2026-11-27 296 → 2026-12-26 298（+2）
 
 
 ---

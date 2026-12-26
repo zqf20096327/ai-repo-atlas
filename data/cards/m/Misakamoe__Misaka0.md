@@ -1,6 +1,6 @@
 # Misakamoe/Misaka0
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Misakamoe/Misaka0) · [官网](https://t.me/Misaka0_bot) · 组织维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Misakamoe/Misaka0) · [官网](https://t.me/Misaka0_bot) · 组织维护 · 中文 README
 
 **自带 AI Agent 与 WebUI 管理后台的轻量 Telegram 机器人**
 
@@ -41,6 +41,18 @@
 > L3: 轻量、单进程的 Telegram Bot 与内置 AI Agent，自带同源 Web 管理后台（支持 Telegram Mini App 与浏览器 OIDC 登录）。
 > L17: - **原生模块与扩展**：内置 13 个模块（RSS、天气、汇率、贴纸转换、订阅转换、替身联系、群管理、GitHub 说说、命令别名、定时提醒、Emby、以图搜图、自建域收件箱）；支持 Fly Sprites / InstaBo
 > L126: ### 13 个原生模块
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Misakamoe/Misaka0 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 25
+    line [22, 24]
+```
+
+2026-12-25 22 → 2026-12-26 24（+2）
 
 
 ---

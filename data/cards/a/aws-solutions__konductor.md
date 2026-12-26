@@ -1,6 +1,6 @@
 # aws-solutions/konductor
 
-⭐ 16 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/aws-solutions/konductor) · [官网](https://aws-solutions.github.io/konductor/) · 组织维护
+⭐ 17 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/aws-solutions/konductor) · [官网](https://aws-solutions.github.io/konductor/) · 组织维护
 
 **为开发者提供覆盖 SDLC 的多 AI agent 团队编排**
 
@@ -46,12 +46,12 @@ Konductor 以配置（提示词、技能、SOP）形式安装到 Kiro CLI 或 Cl
 ```mermaid
 xychart-beta
     title "aws-solutions/konductor 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-26 12 → 2026-12-25 16（+4）
+2026-11-27 12 → 2026-12-26 17（+5）
 
 
 ---

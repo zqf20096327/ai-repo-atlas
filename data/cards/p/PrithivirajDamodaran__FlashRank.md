@@ -1,6 +1,6 @@
 # PrithivirajDamodaran/FlashRank
 
-⭐ 1,017 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/PrithivirajDamodaran/FlashRank) · 个人维护
+⭐ 1,018 · Python · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/PrithivirajDamodaran/FlashRank) · 个人维护
 
 **为检索管线添加轻量重排序的 Python 库**
 
@@ -45,12 +45,12 @@ Python 库，在既有搜索与检索管线中对候选段落做重排序，再�
 ```mermaid
 xychart-beta
     title "PrithivirajDamodaran/FlashRank 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-13", "2026-12-16", "2026-12-26"]
     y-axis "stars" 1014 --> 1019
-    line [1015, 1016, 1017, 1018, 1017, 1017]
+    line [1015, 1016, 1017, 1018, 1017, 1018]
 ```
 
-2026-11-26 1,015 → 2026-12-25 1,017（+2）
+2026-11-27 1,015 → 2026-12-26 1,018（+3）
 
 
 ---

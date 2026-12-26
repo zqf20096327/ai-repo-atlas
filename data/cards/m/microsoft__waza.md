@@ -1,10 +1,10 @@
 # microsoft/waza
 
-⭐ 1,564 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
+⭐ 1,564 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/waza) · [官网](https://microsoft.github.io/waza/) · 组织维护
 
-**给开发者评测 AI agent 工作流与技能的分级试验 CLI**
+**微软出品的 Agent 工作流评测 CLI：可复现场景、评分、证据与 CI 集成**
 
-Go 编写的命令行工具，用于对技能、提示词、agent 工作流和自定义 agent 做可复现评测：编写仓库/CLI/MCP 场景，运行带评分器的分级试验，检视证据，并接入 CI 回归门禁。支持 mock 模式验证 harness 本身、 authenticated 工作流评测、checkpoint 恢复与 OpenTelemetry 遥测导出。提供预编译二进制安装、源码构建和 azd 扩展三种分发形态；mock 检查不反映 agent 真实质量，原生 sandbox provider 未包含在当前版本。
+Go 编写的命令行工具，用于评测 skills、prompts、agent 工作流与自定义 agent：编写仓库/CLI/MCP 场景，运行带评分器的分级试验并检查证据。提供离线 harness、认证工作流评测、CI 回归门禁、durable execution（尝试/lineage/checkpoint）、OpenTelemetry 遥测导出，并可作为 azd 扩展或独立 CLI 安装。需注意版本边界：多个特性按版本逐步引入，且部分修复仅在源码中、未包含在已发布产物中。
 
 ## 筛选速览
 
@@ -20,38 +20,39 @@ Go 编写的命令行工具，用于对技能、提示词、agent 工作流和�
 
 ## 能力要点
 
-- 带评分器与证据的分级试验，可作 CI 回归门禁
-- durable execution：checkpoint 创建/恢复与执行 lineage 记录
-- 导出 OTLP/JSON 或推送 OTLP/HTTP 收集器的执行遥测
-- 生成 llms.txt/llms-full.txt 供 AI agent 直接消费文档
+- 场景化分级试验：graders、证据记录与 CI 回归门禁
+- durable execution：逻辑尝试、lineage、checkpoint 创建与恢复
+- runner telemetry 可导出 OTLP/JSON 或发送到 OTLP/HTTP collector
+- 三种安装途径：预编译二进制脚本、源码构建、azd 扩展
 
 ## 适用场景
 
-- 为 agent 工作流建立可复现的评测场景与证据留档
-- 在 CI 中做评测回归门禁防止能力退化
-- 用 mock 场景验证 harness 与流程配置是否正确
+- 为 agent 工作流建立可复现的评测与回归门禁
+- 在 CI 中对 agent/skill 变更做自动化验证
+- 审计 agent 运行的证据与遥测数据
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: A Go CLI for evaluating skills, prompts, agent workflows, and custom agents — author repository, CLI, and MCP scenar
-> L16: → CI regression gates.
+> L126: ## Installation
+> L150: Prerequisites depend on the revision: current source/HEAD requires Go 1.27.5+, while the `v0.42.9` tag checked out
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "microsoft/waza 星数(近 21 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "microsoft/waza 星数(近 22 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 1517 --> 1568
-    line [1521, 1522, 1525, 1529, 1530, 1531, 1534, 1533, 1534, 1536, 1537, 1540, 1542, 1546, 1554, 1555, 1556, 1557, 1558, 1562, 1564]
+    line [1521, 1522, 1525, 1529, 1530, 1531, 1534, 1533, 1534, 1536, 1537, 1540, 1542, 1546, 1554, 1555, 1556, 1557, 1558, 1562, 1564, 1564]
 ```
 
-2026-11-26 1,521 → 2026-12-25 1,564（+43）
+2026-11-27 1,521 → 2026-12-26 1,564（+43）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `7fd1b9c9ff1d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f3e54e24ad6f` · [字段定义](../../DATASET.md)*

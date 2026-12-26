@@ -1,6 +1,6 @@
 # vercel-labs/2txt
 
-⭐ 556 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/vercel-labs/2txt) · [官网](https://2txt.vercel.app) · 组织维护
+⭐ 557 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/vercel-labs/2txt) · [官网](https://2txt.vercel.app) · 组织维护
 
 **开发者快速图像转文字的 Web 应用示例**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "vercel-labs/2txt 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 554 --> 557
-    line [555, 556, 556]
+    x-axis ["2026-12-10", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 554 --> 558
+    line [555, 556, 557]
 ```
 
-2026-12-10 555 → 2026-12-25 556（+1）
+2026-12-10 555 → 2026-12-26 557（+2）
 
 
 ---

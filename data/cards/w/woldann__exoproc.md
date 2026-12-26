@@ -1,6 +1,6 @@
 # woldann/exoproc
 
-⭐ 104 · TypeScript · MIT · 推送 2026-10-31 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
+⭐ 104 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
 
 **让 AI agent 经 MCP 检查与插桩 Windows x64 进程的 CLI 工具箱**
 
@@ -47,12 +47,12 @@ Exoproc 提供 21 个工具的 MCP 服务器与独立终端 CLI，面向 Windows
 ```mermaid
 xychart-beta
     title "woldann/exoproc 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
     y-axis "stars" 102 --> 105
     line [103, 104, 104]
 ```
 
-2026-11-26 103 → 2026-12-25 104（+1）
+2026-11-27 103 → 2026-12-26 104（+1）
 
 
 ---

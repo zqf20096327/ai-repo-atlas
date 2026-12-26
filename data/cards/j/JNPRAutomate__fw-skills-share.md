@@ -1,6 +1,6 @@
 # JNPRAutomate/fw-skills-share
 
-⭐ 13 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JNPRAutomate/fw-skills-share) · 组织维护
 
 **为防火墙工程师提供 34 个 agent 技能：解析、审计、转换配置与合规映射**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "JNPRAutomate/fw-skills-share 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-26"]
     y-axis "stars" 9 --> 14
     line [10, 13, 13]
 ```
 
-2026-12-09 10 → 2026-12-25 13（+3）
+2026-12-09 10 → 2026-12-26 13（+3）
 
 
 ---

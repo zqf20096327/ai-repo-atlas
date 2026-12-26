@@ -44,13 +44,13 @@ MiniMax-AI 官方维护的 Model Context Protocol JavaScript/TypeScript 实现�
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-MCP-JS 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-19", "2026-12-25"]
+    title "MiniMax-AI/MiniMax-MCP-JS 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-26"]
     y-axis "stars" 131 --> 136
-    line [132, 133, 134, 135]
+    line [132, 133, 134, 135, 135]
 ```
 
-2026-11-26 132 → 2026-12-25 135（+3）
+2026-11-27 132 → 2026-12-26 135（+3）
 
 
 ---

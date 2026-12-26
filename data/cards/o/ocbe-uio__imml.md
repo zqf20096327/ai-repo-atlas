@@ -1,6 +1,6 @@
 # ocbe-uio/imml
 
-⭐ 41 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
+⭐ 42 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/ocbe-uio/imml) · [官网](https://imml.readthedocs.io) · 组织维护
 
 **面向研究者的不完整多模态数据机器学习 Python 库**
 
@@ -46,12 +46,12 @@ iMML 是一个 Python 包，用于整合、处理和分析不完整的多模态�
 ```mermaid
 xychart-beta
     title "ocbe-uio/imml 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 36 --> 42
-    line [37, 38, 39, 40, 41, 41]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 36 --> 43
+    line [37, 38, 39, 40, 41, 42]
 ```
 
-2026-11-26 37 → 2026-12-25 41（+4）
+2026-11-27 37 → 2026-12-26 42（+5）
 
 
 ---

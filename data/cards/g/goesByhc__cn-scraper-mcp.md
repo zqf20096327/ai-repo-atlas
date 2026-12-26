@@ -1,6 +1,6 @@
 # goesByhc/cn-scraper-mcp
 
-⭐ 94 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/goesByhc/cn-scraper-mcp) · [官网](https://github.com/goesByhc/cn-scraper-mcp) · 个人维护 · 中文 README
+⭐ 95 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/goesByhc/cn-scraper-mcp) · [官网](https://github.com/goesByhc/cn-scraper-mcp) · 个人维护 · 中文 README
 
 **让 AI Agent 搜索中文互联网的 MCP 服务器（淘宝/知乎/B站等10平台）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "goesByhc/cn-scraper-mcp 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 83 --> 95
-    line [84, 85, 87, 89, 90, 91, 92, 93, 94]
+    title "goesByhc/cn-scraper-mcp 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 83 --> 96
+    line [84, 85, 87, 89, 90, 91, 92, 93, 94, 95]
 ```
 
-2026-11-26 84 → 2026-12-25 94（+10）
+2026-11-27 84 → 2026-12-26 95（+11）
 
 
 ---

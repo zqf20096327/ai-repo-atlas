@@ -1,6 +1,6 @@
 # yakovlev-i-a/dsh-openfoam-workbench
 
-⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/yakovlev-i-a/dsh-openfoam-workbench) · 个人维护
+⭐ 3 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/yakovlev-i-a/dsh-openfoam-workbench) · 个人维护
 
 **给 DeepSeek Harness 接入 OpenFOAM CFD 能力的插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yakovlev-i-a/dsh-openfoam-workbench 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-25"]
+    x-axis ["2026-12-06", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-25 3（+0）
+2026-12-06 3 → 2026-12-26 3（+0）
 
 
 ---

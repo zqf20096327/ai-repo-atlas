@@ -1,6 +1,6 @@
 # Rover1218/nova-1b
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Rover1218/nova-1b) · [官网](https://huggingface.co/Anindya121/Llama-Nova-1B-Chat) · 个人维护
 
 **个人从零训练的 1B 代码+对话模型，附全部训练代码与过程记录**
 
@@ -40,6 +40,18 @@ Nova 是一个 0.97B 参数的 Llama 风格代码与英文对话模型，从 tok
 > L3: Nova is a 0.97-billion-parameter language model for code and English chat. Everything was built for it from zero: th
 > L30: |2. Model and pretraining|A Llama-style model written in pure JAX, trained for 65,000 steps of 524,288 tokens on a 
 > L31: |3. Qwen distillation|Qwen3.5-9B wrote 168,500 answers on Kaggle's free 2 × T4. Every code answer was compiled and 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Rover1218/nova-1b 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
+```
+
+2026-12-25 3 → 2026-12-26 5（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # yee-yore/DorkAgent
 
-⭐ 343 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/yee-yore/DorkAgent) · 个人维护
+⭐ 344 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/yee-yore/DorkAgent) · 个人维护
 
 **LLM 驱动的自动化 Google Dorking 代理，用于渗透测试与赏金狩猎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yee-yore/DorkAgent 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 340 --> 344
-    line [341, 342, 341, 342, 343, 343]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 340 --> 345
+    line [341, 342, 341, 342, 343, 344]
 ```
 
-2026-11-26 341 → 2026-12-25 343（+2）
+2026-11-27 341 → 2026-12-26 344（+3）
 
 
 ---

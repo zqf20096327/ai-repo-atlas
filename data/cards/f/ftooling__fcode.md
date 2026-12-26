@@ -1,6 +1,6 @@
 # ftooling/fcode
 
-⭐ 353 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
+⭐ 355 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ftooling/fcode) · [官网](https://ftooling.dev/fcode/) · 个人维护
 
 **给开发者的本地优先 Rust 编码 agent 工具：CLI/TUI/桌面三形态**
 
@@ -45,13 +45,13 @@ fcode 是以原生 Rust 编写的编码 agent 工具集，单一 daemon 持有 a
 
 ```mermaid
 xychart-beta
-    title "ftooling/fcode 星数(近 7 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 159 --> 370
-    line [176, 179, 189, 204, 348, 349, 353]
+    title "ftooling/fcode 星数(近 8 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 159 --> 372
+    line [176, 179, 189, 204, 348, 349, 353, 355]
 ```
 
-2026-12-19 176 → 2026-12-25 353（+177）
+2026-12-19 176 → 2026-12-26 355（+179）
 
 
 ---

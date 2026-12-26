@@ -1,6 +1,6 @@
 # zum1nok41513-dotcom/korean-feynman-tutor-skill
 
-⭐ 19 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/korean-feynman-tutor-skill) · 个人维护 · 中文 README
+⭐ 20 · HTML · MIT · 推送 2026-12-18 · [GitHub](https://github.com/zum1nok41513-dotcom/korean-feynman-tutor-skill) · 个人维护 · 中文 README
 
 **给韩语零基础学习者的费曼五步教学 Agent Skill**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zum1nok41513-dotcom/korean-feynman-tutor-skill 星数(近 4 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 14 --> 20
-    line [15, 17, 19, 19]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 14 --> 21
+    line [15, 17, 19, 20]
 ```
 
-2026-12-19 15 → 2026-12-25 19（+4）
+2026-12-19 15 → 2026-12-26 20（+5）
 
 
 ---

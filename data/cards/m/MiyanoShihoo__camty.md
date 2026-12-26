@@ -1,6 +1,6 @@
 # MiyanoShihoo/camty
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MiyanoShihoo/camty) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MiyanoShihoo/camty) · 个人维护 · 中文 README
 
 **给红队/安全测试者的全链渗透测试自动化工作台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MiyanoShihoo/camty 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 7 --> 12
-    line [9, 8, 9, 10, 11, 11]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 7 --> 13
+    line [9, 8, 9, 10, 11, 12]
 ```
 
-2026-11-26 9 → 2026-12-25 11（+2）
+2026-11-27 9 → 2026-12-26 12（+3）
 
 
 ---

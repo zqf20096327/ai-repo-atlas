@@ -1,6 +1,6 @@
 # zhixiangli/gomoku-battle
 
-⭐ 21 · Java · 推送 2026-12-24 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护
 
 **跨语言五子棋 AI 对战平台：运行并比较不同 agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhixiangli/gomoku-battle 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

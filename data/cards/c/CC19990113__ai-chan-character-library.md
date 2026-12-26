@@ -1,6 +1,6 @@
 # CC19990113/ai-chan-character-library
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/CC19990113/ai-chan-character-library) · 个人维护 · 中文 README
+⭐ 6 · Python · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/CC19990113/ai-chan-character-library) · 个人维护 · 中文 README
 
 **面向创作者的 AI 娘角色设定图资产库与复现脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "CC19990113/ai-chan-character-library 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-10 3 → 2026-12-25 4（+1）
+2026-12-10 3 → 2026-12-26 6（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # podo/design-agent-skills
 
-⭐ 47 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/podo/design-agent-skills) · [官网](https://www.npmjs.com/package/design-agent-skills) · 组织维护
+⭐ 49 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/podo/design-agent-skills) · [官网](https://www.npmjs.com/package/design-agent-skills) · 组织维护
 
 **面向 AI 编码 agent 的设计类技能策展目录（168 项）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "podo/design-agent-skills 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 35 --> 48
-    line [36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 47]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-03", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 35 --> 50
+    line [36, 37, 38, 39, 40, 41, 42, 44, 45, 46, 47, 49]
 ```
 
-2026-11-26 36 → 2026-12-25 47（+11）
+2026-11-27 36 → 2026-12-26 49（+13）
 
 
 ---

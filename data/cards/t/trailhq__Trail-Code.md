@@ -1,10 +1,10 @@
 # trailhq/Trail-Code
 
-⭐ 11,876 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
+⭐ 11,883 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/trailhq/Trail-Code) · [官网](https://trailhq.com/trail-code) · 组织维护
 
-**给团队所有编码 Agent 提供共享代码图谱与决策记忆的 CLI**
+**为团队编码 Agent 提供共享记忆的决策收件箱与会话共享工具**
 
-npm 分发的 CLI 工具，为编码 Agent 提供两层共享上下文：一是用 tree-sitter 解析仓库生成的 graft map（文件/函数/调用关系图谱，无模型、无 API key、确定性构建并随代码变更刷新）；二是从会话中自动保存的 learnings（团队决策与经验），按个人/仓库/团队三处存放，仓库级随代码提交。通过 hooks 注入 prompt、经 MCP 提供工具，并在 PR 前用 trail check 比对变更与已有决策。README 自述基准数据：SWE-bench Verified 33/50 对 27/50、162 次运行节省 32% 成本与 60% 时间（自报数字）。需 Node 22.3+（20.16 亦可）。
+Trail-code 是一个 Claude Code 插件（npm 安装的 CLI），把多个并行会话中等待用户决策的事项汇总到 `/inbox` 决策收件箱，每条显示问题、已探索内容和等待时长；通过 `/share-session` 生成链接让队友在浏览器中查看同一会话、提问并回复，答案回流到原聊天。访客消息不会触发工具执行，由会话所有者承担用量。`trail init` 可从已连接的 Slack 和邮件读取近两周内容生成待办，数据在本机加密，遥测可关闭。MIT 许可。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ npm 分发的 CLI 工具，为编码 Agent 提供两层共享上下文：一是�
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,39 +20,38 @@ npm 分发的 CLI 工具，为编码 Agent 提供两层共享上下文：一是�
 
 ## 能力要点
 
-- tree-sitter 解析的 graft map：24 种语言的符号与调用关系图谱，无需模型与网络
-- learnings 机制：从会话自动保存决策，随代码提交，新人克隆即得
-- hooks/MCP 双通道接入 Claude Code、Codex、Cursor 等 Agent
-- trail check 在 PR 前标记与团队既有决策冲突的变更
+- 决策收件箱 /inbox 汇总各会话等待用户的事项与等待时长
+- /share-session 生成链接，队友可只读、旁观并向会话提问，访客消息不执行工具
+- trail init 从 Slack 与邮件近两周内容生成至多五条待办，列表留在本机
+- npm 全局安装，以 Claude Code 插件形式运行，无独立应用
 
 ## 适用场景
 
-- 让编码 Agent 跳过重复探索，直接定位相关文件与函数
-- 把团队的实现决策沉淀下来，避免队友的 Agent 走回头路
-- 多 Agent（Claude Code/Cursor/Codex）共用一份代码上下文
+- 同时运行多个 Claude Code 会话时集中处理各会话的等待决策
+- 需要队友协助判断某个会话中的问题时分享会话上下文
+- 把会话结论保存下来，让后续会话在同一代码上接着进行
 
 ## 场景标签
 
-`知识图谱` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: Trail-code gives Claude Code, Cursor, Codex and other coding agents a map of your code, and what your team has learn
-> L56: 1. **The graft map: your code.** `trail init` parses your repo with tree-sitter into a map of every file, function 
-> L110: - **The right code with every prompt.** In Claude Code, hooks add the matching files and functions to each prompt,
+> L65: Trail-code is a Claude Code plugin, so there's no new app to learn. The inbox opens beside your chat.
+> L5: Trail-code puts every decision your Claude Code sessions need from you in one inbox. When you need help with one, yo
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trailhq/Trail-Code 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11449 --> 11914
-    line [11487, 11506, 11525, 11539, 11550, 11565, 11577, 11586, 11626, 11644, 11669, 11684, 11745, 11760, 11771, 11780, 11786, 11799, 11804, 11822, 11836, 11840, 11850, 11858, 11864, 11868, 11876]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11469 --> 11920
+    line [11506, 11525, 11539, 11550, 11565, 11577, 11586, 11626, 11644, 11669, 11684, 11745, 11760, 11771, 11780, 11786, 11799, 11804, 11822, 11836, 11840, 11850, 11858, 11864, 11868, 11876, 11883]
 ```
 
-2026-11-26 11,487 → 2026-12-25 11,876（+389）
+2026-11-27 11,506 → 2026-12-26 11,883（+377）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `44345744aafb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c1b8d6565c26` · [字段定义](../../DATASET.md)*

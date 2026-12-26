@@ -1,6 +1,6 @@
 # expiol/pwnterm
 
-⭐ 73 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
+⭐ 73 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/expiol/pwnterm) · [官网](https://pwnterm.sh) · 个人维护 · 中文 README
 
 **终端内红队与安全评估 agent：持久化攻击记忆与证据验证**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "expiol/pwnterm 星数(近 5 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 68 --> 74
     line [69, 70, 72, 73, 73]
 ```
 
-2026-12-18 69 → 2026-12-25 73（+4）
+2026-12-18 69 → 2026-12-26 73（+4）
 
 
 ---

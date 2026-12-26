@@ -1,6 +1,6 @@
 # Open-Quant/openquant
 
-⭐ 59 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Open-Quant/openquant) · [官网](https://open-quant.github.io/openquant/) · 组织维护
+⭐ 59 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Open-Quant/openquant) · [官网](https://open-quant.github.io/openquant/) · 组织维护
 
 **金融机器学习方法 AFML 的 Rust 实现，带 Python 绑定**
 
@@ -45,12 +45,12 @@ OpenQuant 用 Rust 实现《Advances in Financial Machine Learning》书中的�
 ```mermaid
 xychart-beta
     title "Open-Quant/openquant 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 55 --> 60
-    line [56, 57, 58, 59]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 56 --> 60
+    line [57, 58, 59, 59]
 ```
 
-2026-11-26 56 → 2026-12-25 59（+3）
+2026-11-27 57 → 2026-12-26 59（+2）
 
 
 ---

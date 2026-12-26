@@ -1,6 +1,6 @@
 # EnzoGitHub27/datapizza-streamlit-interface
 
-⭐ 42 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
+⭐ 41 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/EnzoGitHub27/datapizza-streamlit-interface) · [官网](https://deepaiug.vercel.app) · 组织维护
 
 **面向非技术用户的本地/云端 LLM Streamlit 聊天界面，支持 RAG 与隐私保护**
 
@@ -47,12 +47,12 @@ DeepAiUG 社区的开源项目：基于 Datapizza AI 的 Streamlit 界面，用�
 ```mermaid
 xychart-beta
     title "EnzoGitHub27/datapizza-streamlit-interface 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 41 --> 43
-    line [42, 42]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 40 --> 43
+    line [42, 41]
 ```
 
-2026-11-26 42 → 2026-12-25 42（+0）
+2026-11-27 42 → 2026-12-26 41（-1）
 
 
 ---

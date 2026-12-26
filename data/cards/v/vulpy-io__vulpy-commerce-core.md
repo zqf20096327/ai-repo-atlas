@@ -46,12 +46,12 @@ Medusa v2 后端、Next.js 店面、Payload CMS 与自托管 Matomo 分析组成
 ```mermaid
 xychart-beta
     title "vulpy-io/vulpy-commerce-core 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 125 --> 127
     line [126, 126]
 ```
 
-2026-11-26 126 → 2026-12-25 126（+0）
+2026-11-27 126 → 2026-12-26 126（+0）
 
 
 ---

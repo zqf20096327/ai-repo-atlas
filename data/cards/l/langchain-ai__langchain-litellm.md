@@ -1,6 +1,6 @@
 # langchain-ai/langchain-litellm
 
-⭐ 63 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langchain-ai/langchain-litellm) · [官网](https://docs.langchain.com/oss/python/integrations/providers/litellm) · 个人维护
 
 **让 LangChain 通过 LiteLLM 调用多家模型提供商的集成包**
 
@@ -42,12 +42,12 @@ langchain-litellm 是 LangChain 官方生态中的集成包，为 LiteLLM 提供
 ```mermaid
 xychart-beta
     title "langchain-ai/langchain-litellm 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 61 --> 64
-    line [62, 63, 63]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 61 --> 65
+    line [62, 63, 64]
 ```
 
-2026-11-26 62 → 2026-12-25 63（+1）
+2026-11-27 62 → 2026-12-26 64（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # oomol-lab/epub-translator
 
-⭐ 897 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oomol-lab/epub-translator) · [官网](https://pdfcraft.ai/epub-translator/?utm_source=epub_translator_github&utm_medium=referral&utm_campaign=pdfcraft_online&utm_content=repo_about) · 组织维护 · 中文 README
+⭐ 899 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/oomol-lab/epub-translator) · [官网](https://pdfcraft.ai/epub-translator/?utm_source=epub_translator_github&utm_medium=referral&utm_campaign=pdfcraft_online&utm_content=repo_about) · 组织维护 · 中文 README
 
 **面向外语阅读者的 EPUB 双语翻译工具：LLM 翻译并保留原文**
 
@@ -47,12 +47,12 @@ Python 库，用 LLM 翻译 EPUB 电子书并保留原文，输出双语或纯�
 ```mermaid
 xychart-beta
     title "oomol-lab/epub-translator 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 886 --> 898
-    line [887, 888, 889, 891, 893, 894, 896, 897]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-07", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 887 --> 900
+    line [888, 889, 891, 893, 894, 896, 897, 899]
 ```
 
-2026-11-26 887 → 2026-12-25 897（+10）
+2026-11-27 888 → 2026-12-26 899（+11）
 
 
 ---

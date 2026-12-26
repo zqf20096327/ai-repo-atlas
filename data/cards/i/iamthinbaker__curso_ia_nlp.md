@@ -1,6 +1,6 @@
 # iamthinbaker/curso_ia_nlp
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/iamthinbaker/curso_ia_nlp) · [官网](http://thinbaker.com/curso_ia_nlp/) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iamthinbaker/curso_ia_nlp) · [官网](http://thinbaker.com/curso_ia_nlp/) · 个人维护
 
 **面向非技术背景的 AI 与 NLP 实践教程（西语）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "iamthinbaker/curso_ia_nlp 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

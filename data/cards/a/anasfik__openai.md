@@ -1,6 +1,6 @@
 # anasfik/openai
 
-⭐ 666 · Dart · MIT · 推送 2026-12-21 · [GitHub](https://github.com/anasfik/openai) · [官网](https://pub.dev/packages/dart_openai) · 个人维护
+⭐ 666 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anasfik/openai) · [官网](https://pub.dev/packages/dart_openai) · 个人维护
 
 **给 Dart/Flutter 开发者接入 OpenAI API 的类型化 SDK**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "anasfik/openai 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 663 --> 668
-    line [664, 665, 666, 665, 666, 667, 666, 666]
+    title "anasfik/openai 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 664 --> 668
+    line [665, 666, 665, 666, 667, 666, 666]
 ```
 
-2026-11-26 664 → 2026-12-25 666（+2）
+2026-11-27 665 → 2026-12-26 666（+1）
 
 
 ---

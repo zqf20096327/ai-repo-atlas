@@ -1,6 +1,6 @@
 # psweens/ml-forecast-lab
 
-⭐ 16 · Python · MIT · 推送 2026-11-11 · [GitHub](https://github.com/psweens/ml-forecast-lab) · [官网](https://www.buymeacoffee.com/psweens) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/psweens/ml-forecast-lab) · [官网](https://www.buymeacoffee.com/psweens) · 个人维护
 
 **Home Assistant 多模型时序预测应用：训练、评测并发布校准预测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "psweens/ml-forecast-lab 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

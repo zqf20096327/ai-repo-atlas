@@ -1,6 +1,6 @@
 # Lemongrassis/LemongrassisLora
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/Lemongrassis/LemongrassisLora) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Lemongrassis/LemongrassisLora) · 个人维护
 
 **本地 Web 工作室：一站式训练 LoRA/LoKr/LoHa 适配器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Lemongrassis/LemongrassisLora 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-25 3（+0）
+2026-11-27 3 → 2026-12-26 3（+0）
 
 
 ---

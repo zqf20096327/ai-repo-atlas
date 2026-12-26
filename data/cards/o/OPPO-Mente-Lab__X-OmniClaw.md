@@ -1,6 +1,6 @@
 # OPPO-Mente-Lab/X-OmniClaw
 
-⭐ 268 · Kotlin · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/OPPO-Mente-Lab/X-OmniClaw) · [官网](https://eggplant95.github.io/X-OmniClaw-Page/) · 组织维护 · 中文 README
+⭐ 269 · Kotlin · Apache-2.0 · 推送 2026-05-22 · [GitHub](https://github.com/OPPO-Mente-Lab/X-OmniClaw) · [官网](https://eggplant95.github.io/X-OmniClaw-Page/) · 组织维护 · 中文 README
 
 **在 Android 手机上本地运行的多模态设备 Agent，感知-记忆-执行一体**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "OPPO-Mente-Lab/X-OmniClaw 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 266 --> 269
-    line [268, 267, 268, 268]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 266 --> 270
+    line [268, 267, 268, 269]
 ```
 
-2026-11-26 268 → 2026-12-25 268（+0）
+2026-11-27 268 → 2026-12-26 269（+1）
 
 
 ---

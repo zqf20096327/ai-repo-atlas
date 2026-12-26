@@ -1,6 +1,6 @@
 # cybaea/obsidian-vault-intelligence
 
-⭐ 83 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/cybaea/obsidian-vault-intelligence) · [官网](https://cybaea.github.io/obsidian-vault-intelligence/) · 组织维护
+⭐ 83 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cybaea/obsidian-vault-intelligence) · [官网](https://cybaea.github.io/obsidian-vault-intelligence/) · 组织维护
 
 **Obsidian 知识库维护插件：用 AI agent 检索、更新与整理笔记**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cybaea/obsidian-vault-intelligence 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 81 --> 84
     line [82, 83, 83]
 ```
 
-2026-11-26 82 → 2026-12-25 83（+1）
+2026-11-27 82 → 2026-12-26 83（+1）
 
 
 ---

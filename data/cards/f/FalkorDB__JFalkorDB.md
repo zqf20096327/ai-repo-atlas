@@ -1,6 +1,6 @@
 # FalkorDB/JFalkorDB
 
-⭐ 23 · Java · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/FalkorDB/JFalkorDB) · [官网](https://www.falkordb.com/) · 组织维护
+⭐ 23 · Java · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/FalkorDB/JFalkorDB) · [官网](https://www.falkordb.com/) · 组织维护
 
 **FalkorDB 图数据库的官方 Java 客户端库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FalkorDB/JFalkorDB 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 22 --> 24
     line [23, 23]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

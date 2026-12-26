@@ -1,6 +1,6 @@
 # 777genius/review-router-ai
 
-⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/777genius/review-router-ai) · [官网](https://reviewrouter.org) · 组织维护
+⭐ 13 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/777genius/review-router-ai) · [官网](https://reviewrouter.org) · 组织维护
 
 **在自家 CI/CD 里用自有 AI 账号运行 GitHub PR 代码评审**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "777genius/review-router-ai 星数(近 5 点)"
-    x-axis ["2026-11-27", "2026-12-02", "2026-12-14", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-14", "2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 14
     line [10, 11, 12, 13, 13]
 ```
 
-2026-11-27 10 → 2026-12-25 13（+3）
+2026-11-27 10 → 2026-12-26 13（+3）
 
 
 ---

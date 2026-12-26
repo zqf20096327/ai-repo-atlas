@@ -1,6 +1,6 @@
 # tensorflow/agents
 
-⭐ 3,034 · Python · Apache-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/tensorflow/agents) · 组织维护
+⭐ 3,033 · Python · Apache-2.0 · 推送 2026-01-16 · [GitHub](https://github.com/tensorflow/agents) · 组织维护
 
 **面向开发者的 TensorFlow 强化学习与 Contextual Bandits 库**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "tensorflow/agents 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-25"]
+    title "tensorflow/agents 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3031 --> 3035
-    line [3033, 3032, 3033, 3034, 3033, 3034]
+    line [3033, 3032, 3033, 3034, 3033, 3034, 3033]
 ```
 
-2026-11-26 3,033 → 2026-12-25 3,034（+1）
+2026-11-27 3,033 → 2026-12-26 3,033（+0）
 
 
 ---

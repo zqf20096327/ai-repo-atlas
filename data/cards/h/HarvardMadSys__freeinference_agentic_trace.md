@@ -1,6 +1,6 @@
 # HarvardMadSys/freeinference_agentic_trace
 
-⭐ 26 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HarvardMadSys/freeinference_agentic_trace) · [官网](https://agent-traces.freeinference.org/) · 组织维护
+⭐ 27 · Python · 推送 2026-12-10 · [GitHub](https://github.com/HarvardMadSys/freeinference_agentic_trace) · [官网](https://agent-traces.freeinference.org/) · 组织维护
 
 **面向研究者的 Agent 工作负载追踪数据集与论文复现工件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "HarvardMadSys/freeinference_agentic_trace 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 19 --> 27
-    line [20, 21, 22, 24, 26, 26]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 19 --> 28
+    line [20, 21, 22, 24, 26, 27]
 ```
 
-2026-11-26 20 → 2026-12-25 26（+6）
+2026-11-27 20 → 2026-12-26 27（+7）
 
 
 ---

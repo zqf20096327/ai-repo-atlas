@@ -1,6 +1,6 @@
 # csells/awesome-jarvis
 
-⭐ 14 · Python · CC0-1.0 · 推送 2026-11-20 · [GitHub](https://github.com/csells/awesome-jarvis) · [官网](https://awesome-jarvis.com) · 个人维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/csells/awesome-jarvis) · [官网](https://awesome-jarvis.com) · 个人维护
 
 **构建语音优先个人 AI 助理（J.A.R.V.I.S.）的开源项目策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "csells/awesome-jarvis 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-22", "2026-12-26"]
     y-axis "stars" 10 --> 15
     line [11, 13, 14, 14]
 ```
 
-2026-11-26 11 → 2026-12-25 14（+3）
+2026-11-27 11 → 2026-12-26 14（+3）
 
 
 ---

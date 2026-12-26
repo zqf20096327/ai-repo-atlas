@@ -1,6 +1,6 @@
 # Anil-matcha/uncensored-ai-video-generator-comfyui
 
-⭐ 12 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-video-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-video-generator) · 组织维护
+⭐ 13 · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Anil-matcha/uncensored-ai-video-generator-comfyui) · [官网](https://muapi.ai/ai-spicy-video-generator) · 组织维护
 
 **在 ComfyUI 中无 GPU 运行低过滤视频模型的 Muapi 节点使用指南**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/uncensored-ai-video-generator-comfyui 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 10 → 2026-12-26 13（+3）
 
 
 ---

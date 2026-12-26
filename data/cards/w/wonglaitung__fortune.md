@@ -1,6 +1,6 @@
 # wonglaitung/fortune
 
-⭐ 93 · Python · 推送 2026-12-24 · [GitHub](https://github.com/wonglaitung/fortune) · [官网](https://youtu.be/HYgRkucZPcw?si=fc1y8OnoLWW4edOF) · 个人维护 · 中文 README
+⭐ 93 · Python · 推送 2026-12-25 · [GitHub](https://github.com/wonglaitung/fortune) · [官网](https://youtu.be/HYgRkucZPcw?si=fc1y8OnoLWW4edOF) · 个人维护 · 中文 README
 
 **面向港股/A股量化研究者的大模型+机器学习分析框架**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wonglaitung/fortune 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-19", "2026-12-26"]
     y-axis "stars" 92 --> 95
     line [93, 94, 93, 93]
 ```
 
-2026-11-26 93 → 2026-12-25 93（+0）
+2026-11-27 93 → 2026-12-26 93（+0）
 
 
 ---

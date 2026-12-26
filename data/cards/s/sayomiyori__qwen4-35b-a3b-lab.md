@@ -1,6 +1,6 @@
 # sayomiyori/qwen4-35b-a3b-lab
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
+⭐ 12 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sayomiyori/qwen4-35b-a3b-lab) · 个人维护
 
 **Qwen4-35B-A3B 在 1/3 张 RTX 3090 上的推理基准实测记录**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "sayomiyori/qwen4-35b-a3b-lab 星数(近 6 点)"
-    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-26"]
     y-axis "stars" 2 --> 13
     line [3, 5, 7, 10, 12, 12]
 ```
 
-2026-12-13 3 → 2026-12-25 12（+9）
+2026-12-13 3 → 2026-12-26 12（+9）
 
 
 ---

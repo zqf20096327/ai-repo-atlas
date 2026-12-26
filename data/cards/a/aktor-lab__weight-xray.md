@@ -1,6 +1,6 @@
 # aktor-lab/weight-xray
 
-⭐ 93 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aktor-lab/weight-xray) · [官网](https://aktorlab.com) · 组织维护
+⭐ 94 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aktor-lab/weight-xray) · [官网](https://aktorlab.com) · 组织维护
 
 **开源权重 LLM 的死神经元扫描与无损剪枝工具，无需下载完整分片**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aktor-lab/weight-xray 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 90 --> 94
-    line [91, 93]
+    title "aktor-lab/weight-xray 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 90 --> 95
+    line [91, 93, 94]
 ```
 
-2026-12-24 91 → 2026-12-25 93（+2）
+2026-12-24 91 → 2026-12-26 94（+3）
 
 
 ---

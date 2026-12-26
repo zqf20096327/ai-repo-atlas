@@ -1,6 +1,6 @@
 # airesearch-official/Z-Image-Turbo-Windows
 
-⭐ 128 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/airesearch-official/Z-Image-Turbo-Windows) · 组织维护
+⭐ 129 · Python · MIT · 推送 2026-06-11 · [GitHub](https://github.com/airesearch-official/Z-Image-Turbo-Windows) · 组织维护
 
 **给 Windows 低显存用户的 Z-Image Turbo 本地文生图一键安装包**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "airesearch-official/Z-Image-Turbo-Windows 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 126 --> 129
-    line [128, 127, 128, 128]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 126 --> 130
+    line [128, 127, 128, 129]
 ```
 
-2026-11-26 128 → 2026-12-25 128（+0）
+2026-11-27 128 → 2026-12-26 129（+1）
 
 
 ---

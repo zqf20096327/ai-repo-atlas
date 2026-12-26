@@ -1,6 +1,6 @@
 # four-corner-circle/centered
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/four-corner-circle/centered) · [官网](https://fourcornercircle.com/how/centered) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/four-corner-circle/centered) · [官网](https://fourcornercircle.com/how/four-corner-circle-centered) · 个人维护
 
 **为神经多样人群提供的 AI 助手执行功能支持系统**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "four-corner-circle/centered 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-24 4 → 2026-12-25 4（+0）
+2026-12-24 4 → 2026-12-26 4（+0）
 
 
 ---

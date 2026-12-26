@@ -1,6 +1,6 @@
 # sailab-ai/claws
 
-⭐ 3 · Python · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sailab-ai/claws) · [官网](https://sailab.ai/cloning-atari-worlds/) · 组织维护
+⭐ 4 · Python · GPL-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/sailab-ai/claws) · [官网](https://sailab.ai/cloning-atari-worlds/) · 组织维护
 
 **用神经网络克隆 16 款 Atari 游戏的世界模型库**
 
@@ -40,6 +40,18 @@ Claws 提供 16 款 Atari 游戏的学习型世界模型：Transformer 逐帧读
 > L3:  Cloning Atari Worlds. Sixteen Atari games, each running in a neural world model
 > L15: exact.** A Transformer watches a game's memory change, frame by frame, and learns to run it. No game code, no rules
 > L30: Ten million steps of PPO inside the network, then straight into the real game, with no fine-tuning. Across 25 games
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sailab-ai/claws 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

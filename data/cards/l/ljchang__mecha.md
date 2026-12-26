@@ -1,6 +1,6 @@
 # ljchang/mecha
 
-⭐ 12 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ljchang/mecha) · [官网](https://docs.mecha-factory.ai) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ljchang/mecha) · [官网](https://docs.mecha-factory.ai) · 个人维护
 
 **面向本地开源模型的个人助理 agent 运行框架**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "ljchang/mecha 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-25"]
+    title "ljchang/mecha 星数(近 4 点)"
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 12]
 ```
 
-2026-12-18 10 → 2026-12-25 12（+2）
+2026-12-18 10 → 2026-12-26 12（+2）
 
 
 ---

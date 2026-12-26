@@ -1,6 +1,6 @@
 # Panoplos/pixi-mask
 
-⭐ 10 · Rust · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Panoplos/pixi-mask) · 个人维护
+⭐ 10 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Panoplos/pixi-mask) · 个人维护
 
 **在文本进入模型上下文前掩蔽密钥的 CLI 与 Rust 库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Panoplos/pixi-mask 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 6 --> 11
-    line [7, 8, 9, 10, 10]
+    title "Panoplos/pixi-mask 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-26"]
+    y-axis "stars" 7 --> 11
+    line [8, 9, 10, 10]
 ```
 
-2026-11-26 7 → 2026-12-25 10（+3）
+2026-11-27 8 → 2026-12-26 10（+2）
 
 
 ---

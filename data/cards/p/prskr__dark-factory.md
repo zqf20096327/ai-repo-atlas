@@ -1,6 +1,6 @@
 # prskr/dark-factory
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/prskr/dark-factory) · [官网](https://www.dark-factory.eu/) · 个人维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/prskr/dark-factory) · [官网](https://www.dark-factory.eu/) · 个人维护
 
 **Kubernetes 原生控制平面：在自有集群运行 AI 编码 agent**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prskr/dark-factory 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-16", "2026-12-26"]
     y-axis "stars" 8 --> 12
     line [9, 10, 11, 11]
 ```
 
-2026-11-26 9 → 2026-12-25 11（+2）
+2026-11-27 9 → 2026-12-26 11（+2）
 
 
 ---

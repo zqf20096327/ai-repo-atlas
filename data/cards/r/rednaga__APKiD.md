@@ -1,10 +1,10 @@
 # rednaga/APKiD
 
-⭐ 2,661 · YARA · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/rednaga/APKiD) · 组织维护
+⭐ 2,661 · YARA · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/rednaga/APKiD) · 组织维护
 
-**面向 Android 安全分析者的 APK 构建方式识别工具**
+**识别 APK 构建来源的检测工具：判断打包器/混淆器**
 
-APKiD 分析 APK/DEX 文件，识别其编译器、打包器、混淆器及反调试/反虚拟机等特征，定位为 Android 版 PEiD。以 pip 包与 Docker 镜像提供，命令行支持扫描深度、超时、JSON 输出等参数。识别基于规则库，开发者可通过 GitHub issue 提交新特征并以 pull request 贡献规则；规则更新后需用 prep-release.py 重新编译，开发依赖 yara-python 与 yara-python-dex。许可证为商业许可与 GPL 双许可。
+APKiD 分析 Android APK/DEX 文件，识别其编译器、打包器、混淆器及反调试等特征，README 将其定位为 Android 版 PEiD。规则基于 yara-x（Rust）引擎运行，依赖其打过 DEX 补丁的 PyPI 构建 yarax-python-dex，规则编译产物与引擎版本绑定。通过 pip 安装或 Docker 构建运行，提供 CLI 参数控制扫描深度、超时、JSON 输出等。许可证为商业许可与 GPL 双许可。维护者接受通过 GitHub issue 提交新的检测规则。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ APKiD 分析 APK/DEX 文件，识别其编译器、打包器、混淆器及反�
 
 ## 能力要点
 
-- 识别 APK/DEX 的编译器、打包器、混淆器等构建特征
-- 支持检测 AppShielding 产品与移动 RASP SDK
-- pip 安装与 Docker 两种运行方式
-- 支持社区通过 issue/PR 提交新检测规则
+- 识别 APK 的编译器、打包器、混淆器等构建特征
+- 基于 yara-x（Rust）引擎及 DEX 补丁构建运行规则
+- 支持 pip 安装与 Docker 构建两种运行方式
+- 接受社区提交新检测规则与文件哈希
 
 ## 适用场景
 
-- 恶意 Android 应用分析中识别加壳与混淆手段
-- 检测盗版应用使用的构建/保护工具
-- 快速识别应用集成的 AppShielding 与 RASP SDK
+- 恶意 APK 分析中识别其使用的打包或混淆手段
+- 检测 Android 应用是否使用了 AppShielding 或 RASP SDK
+- 对未知 APK/DEX 提交新特征规则以扩充检测范围
 
 ## 场景标签
 
@@ -38,6 +38,7 @@ APKiD 分析 APK/DEX 文件，识别其编译器、打包器、混淆器及反�
 ## 证据(README 行号)
 
 > L9: APKiD gives you information about how an APK was made. It identifies many compilers, packers, obfuscators, and other
+> L84: APKiD uses yara-x (Rust). Stock yara-x
 > L43: usage: apkid [-h] [-v] [-t TIMEOUT] [-r] [--scan-depth SCAN_DEPTH]
 
 ## 星数曲线
@@ -45,13 +46,13 @@ APKiD 分析 APK/DEX 文件，识别其编译器、打包器、混淆器及反�
 ```mermaid
 xychart-beta
     title "rednaga/APKiD 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2639 --> 2663
-    line [2641, 2643, 2646, 2647, 2648, 2655, 2654, 2656, 2658, 2656, 2659, 2658, 2659, 2660, 2661]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2642 --> 2662
+    line [2643, 2646, 2647, 2648, 2655, 2654, 2656, 2658, 2656, 2659, 2658, 2659, 2660, 2661, 2661]
 ```
 
-2026-11-26 2,641 → 2026-12-25 2,661（+20）
+2026-11-27 2,643 → 2026-12-26 2,661（+18）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-23 · 置信度 mid · 依据 README sha `b3d0f9678cad` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d2a02bac977d` · [字段定义](../../DATASET.md)*

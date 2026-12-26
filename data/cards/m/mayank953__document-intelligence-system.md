@@ -1,6 +1,6 @@
 # mayank953/document-intelligence-system
 
-⭐ 26 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mayank953/document-intelligence-system) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mayank953/document-intelligence-system) · 个人维护
 
 **文档问答系统设计教学仓库：五个分支从 naive RAG 构建到 AWS 部署**
 
@@ -42,6 +42,18 @@
 > L21: Companies like Adobe, Teradata, American Express and Google have asked this in interviews (sources), and companies 
 > L64: Every guide has the same parts: the question, how it works, try it, **move it to the cloud**, and **in the intervie
 > L98: |If you want to|Read|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mayank953/document-intelligence-system 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 32
+    line [26, 31]
+```
+
+2026-12-25 26 → 2026-12-26 31（+5）
 
 
 ---

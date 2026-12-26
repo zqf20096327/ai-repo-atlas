@@ -1,6 +1,6 @@
 # tskovlund/mcp-score
 
-⭐ 38 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tskovlund/mcp-score) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tskovlund/mcp-score) · 个人维护
 
 **让 AI 助手生成与编辑乐谱的 MCP server（MusicXML+MuseScore）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tskovlund/mcp-score 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-23", "2026-12-26"]
     y-axis "stars" 31 --> 39
     line [32, 33, 34, 36, 37, 38, 38]
 ```
 
-2026-11-26 32 → 2026-12-25 38（+6）
+2026-11-27 32 → 2026-12-26 38（+6）
 
 
 ---

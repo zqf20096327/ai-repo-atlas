@@ -1,6 +1,6 @@
 # chenshi723/hachineo
 
-⭐ 23 · JavaScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chenshi723/hachineo) · [官网](https://github.com/chenshi723/hachineo/releases/latest) · 个人维护 · 中文 README
 
 **把 Android 手机变成本地 AI 编码工作站的非 root 客户端**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "chenshi723/hachineo 星数(近 9 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1 --> 25
-    line [3, 10, 14, 19, 17, 18, 20, 21, 23]
+    title "chenshi723/hachineo 星数(近 10 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 27
+    line [3, 10, 14, 19, 17, 18, 20, 21, 23, 25]
 ```
 
-2026-12-14 3 → 2026-12-25 23（+20）
+2026-12-14 3 → 2026-12-26 25（+22）
 
 
 ---

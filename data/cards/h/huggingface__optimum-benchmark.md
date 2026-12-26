@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "huggingface/optimum-benchmark 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-25"]
-    y-axis "stars" 339 --> 343
-    line [342, 341, 340, 340]
+    title "huggingface/optimum-benchmark 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
+    y-axis "stars" 339 --> 342
+    line [341, 340, 340]
 ```
 
-2026-11-26 342 → 2026-12-25 340（-2）
+2026-11-27 341 → 2026-12-26 340（-1）
 
 
 ---

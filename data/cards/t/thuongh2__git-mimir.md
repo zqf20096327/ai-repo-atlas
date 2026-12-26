@@ -1,6 +1,6 @@
 # thuongh2/git-mimir
 
-⭐ 21 · Go · 推送 2026-04-13 · [GitHub](https://github.com/thuongh2/git-mimir) · [官网](https://github.com/thuongh2/git-mimir) · 个人维护
+⭐ 22 · Go · 推送 2026-04-13 · [GitHub](https://github.com/thuongh2/git-mimir) · [官网](https://github.com/thuongh2/git-mimir) · 个人维护
 
 **Go 编写的代码知识图谱引擎，经 MCP/API 供 AI 检索代码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "thuongh2/git-mimir 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 20 --> 23
+    line [21, 22]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 22（+1）
 
 
 ---

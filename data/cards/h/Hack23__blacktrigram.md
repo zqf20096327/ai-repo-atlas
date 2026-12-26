@@ -1,6 +1,6 @@
 # Hack23/blacktrigram
 
-⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Hack23/blacktrigram) · [官网](https://blacktrigram.com/) · 组织维护
+⭐ 10 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Hack23/blacktrigram) · [官网](https://blacktrigram.com/) · 组织维护
 
 **韩国武道 3D 格斗模拟游戏：70 个要害点解剖定位**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Hack23/blacktrigram 星数(近 2 点)"
-    x-axis ["2026-10-23", "2026-12-25"]
+    x-axis ["2026-10-23", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-10-23 10 → 2026-12-25 10（+0）
+2026-10-23 10 → 2026-12-26 10（+0）
 
 
 ---

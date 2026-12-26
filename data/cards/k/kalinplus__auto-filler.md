@@ -1,6 +1,6 @@
 # kalinplus/auto-filler
 
-⭐ 42 · TypeScript · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/kalinplus/auto-filler) · [官网](https://github.com/kalinplus/auto-filler/releases/latest) · 个人维护 · 中文 README
+⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-09-22 · [GitHub](https://github.com/kalinplus/auto-filler) · [官网](https://github.com/kalinplus/auto-filler/releases/latest) · 个人维护 · 中文 README
 
 **基于 LLM 语义匹配的 Chrome 表单自动填充扩展**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "kalinplus/auto-filler 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    line [41, 42, 41]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 41 → 2026-12-26 41（+0）
 
 
 ---

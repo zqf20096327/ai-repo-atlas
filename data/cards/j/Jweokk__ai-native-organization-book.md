@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jweokk/ai-native-organization-book 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 32, 32]
+    title "Jweokk/ai-native-organization-book 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 28 --> 33
+    line [29, 30, 32, 32]
 ```
 
-2026-11-26 28 → 2026-12-25 32（+4）
+2026-11-27 29 → 2026-12-26 32（+3）
 
 
 ---

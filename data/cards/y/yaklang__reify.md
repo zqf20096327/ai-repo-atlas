@@ -1,6 +1,6 @@
 # yaklang/reify
 
-⭐ 3 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yaklang/reify) · [官网](https://reify.yaklang.com/) · 组织维护 · 中文 README
+⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yaklang/reify) · [官网](https://reify.yaklang.com/) · 组织维护 · 中文 README
 
 **面向 agent 的本地二进制与字节码逆向分析入口**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "yaklang/reify 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

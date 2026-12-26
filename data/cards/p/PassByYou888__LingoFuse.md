@@ -1,6 +1,6 @@
 # PassByYou888/LingoFuse
 
-⭐ 21 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net/platform.html) · 个人维护 · 中文 README
+⭐ 21 · Pascal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PassByYou888/LingoFuse) · [官网](https://zpascal.net/platform.html) · 个人维护 · 中文 README
 
 **面向分布式/多语言团队的零 IDL 跨语言 RPC 与 IPC 地基**
 
@@ -47,12 +47,12 @@ LingoFuse 是一个分布式通讯底座：不写 IDL、不生成桩代码、不
 ```mermaid
 xychart-beta
     title "PassByYou888/LingoFuse 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 21（+1）
+2026-11-27 20 → 2026-12-26 21（+1）
 
 
 ---

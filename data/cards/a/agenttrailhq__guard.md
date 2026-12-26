@@ -1,6 +1,6 @@
 # agenttrailhq/guard
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
+⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agenttrailhq/guard) · [官网](https://www.agenttrail.sh) · 组织维护
 
 **为 Claude Code/Cursor/Codex CLI 工具调用提供本地护栏检查的 CLI**
 
@@ -47,12 +47,12 @@ AgentTrail Guard 是一个开源 CLI，接入编码代理的 hooks，在每次�
 ```mermaid
 xychart-beta
     title "agenttrailhq/guard 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 14 --> 24
-    line [15, 18, 20, 21, 22, 23, 23]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 14 --> 25
+    line [15, 18, 20, 21, 22, 23, 24]
 ```
 
-2026-11-26 15 → 2026-12-25 23（+8）
+2026-11-27 15 → 2026-12-26 24（+9）
 
 
 ---

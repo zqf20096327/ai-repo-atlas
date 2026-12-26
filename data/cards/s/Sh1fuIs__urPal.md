@@ -1,6 +1,6 @@
 # Sh1fuIs/urPal
 
-⭐ 19 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
+⭐ 20 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
 **Windows 桌面 AI 代理：语音指挥两个代理并行操作应用与浏览器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Sh1fuIs/urPal 星数(近 8 点)"
-    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 5 --> 20
-    line [6, 8, 12, 13, 15, 18, 19, 19]
+    x-axis ["2026-12-14", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 5 --> 21
+    line [6, 8, 12, 13, 15, 18, 19, 20]
 ```
 
-2026-12-14 6 → 2026-12-25 19（+13）
+2026-12-14 6 → 2026-12-26 20（+14）
 
 
 ---

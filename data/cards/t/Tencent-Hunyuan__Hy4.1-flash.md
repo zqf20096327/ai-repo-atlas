@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy4.1-flash
 
-⭐ 45 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash) · 组织维护 · 中文 README
+⭐ 63 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash) · 组织维护 · 中文 README
 
 **腾讯开源多模态大模型：文本/图像输入、文本生成的本地与 API 推理**
 
@@ -41,6 +41,18 @@
 > L21: **Hy4.1 flash** is our most cost-effective Hy model to date, featuring 220B total parameters (including 64B Engram 
 > L148: * We release **Hy4.1 flash** and **Hy4.1 flash-INT4** as open-weight models on Hugging Face, ModelScope, and AtomG
 > L161: Use Transformers to load the model for local inference, or deploy a server and access it through the OpenAI-compat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Tencent-Hunyuan/Hy4.1-flash 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 44 --> 64
+    line [45, 63]
+```
+
+2026-12-25 45 → 2026-12-26 63（+18）
 
 
 ---

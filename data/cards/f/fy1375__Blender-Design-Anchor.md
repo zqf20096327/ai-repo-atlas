@@ -1,6 +1,6 @@
 # fy1375/Blender-Design-Anchor
 
-⭐ 15 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/fy1375/Blender-Design-Anchor) · 个人维护 · 中文 README
+⭐ 16 · Python · GPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/fy1375/Blender-Design-Anchor) · 个人维护 · 中文 README
 
 **Blender 内直接标注 3D 锚点并交由本地 AI Agent 执行修改的插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fy1375/Blender-Design-Anchor 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-12-14", "2026-12-26"]
+    y-axis "stars" 14 --> 17
+    line [15, 16]
 ```
 
-2026-12-14 15 → 2026-12-25 15（+0）
+2026-12-14 15 → 2026-12-26 16（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wenod/openui-lang
 
-⭐ 7 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wenod/openui-lang) · [官网](https://docs.rs/openui-lang) · 个人维护
+⭐ 8 · Rust · MIT · 推送 2026-12-13 · [GitHub](https://github.com/wenod/openui-lang) · [官网](https://docs.rs/openui-lang) · 个人维护
 
 **解析并运行 LLM 生成的 OpenUI Lang 界面描述的 Rust 库**
 
@@ -46,12 +46,12 @@ OpenUI Lang 语言（模型用来描述用户界面的紧凑语言）的 Rust �
 ```mermaid
 xychart-beta
     title "wenod/openui-lang 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
-    y-axis "stars" 6 --> 8
-    line [7, 7]
+    x-axis ["2026-12-14", "2026-12-26"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
 ```
 
-2026-12-14 7 → 2026-12-25 7（+0）
+2026-12-14 7 → 2026-12-26 8（+1）
 
 
 ---

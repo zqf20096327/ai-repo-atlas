@@ -1,6 +1,6 @@
 # michikora/ComfyUI-Autocomplete-Plus-Plus
 
-⭐ 18 · JavaScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/michikora/ComfyUI-Autocomplete-Plus-Plus) · 个人维护 · 中文 README
 
 **ComfyUI 提示词输入的自动补全与动态扩展扩展**
 
@@ -45,12 +45,12 @@ ComfyUI 自定义节点扩展：为文本输入框提供 Danbooru/e621 标签补
 ```mermaid
 xychart-beta
     title "michikora/ComfyUI-Autocomplete-Plus-Plus 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 16 --> 19
     line [17, 18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

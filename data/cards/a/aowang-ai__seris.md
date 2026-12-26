@@ -1,6 +1,6 @@
 # aowang-ai/seris
 
-⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/aowang-ai/seris) · [官网](https://seris.im) · 组织维护 · 中文 README
+⭐ 29 · TypeScript · Apache-2.0 · 推送 2026-10-08 · [GitHub](https://github.com/aowang-ai/seris) · [官网](https://seris.im) · 组织维护 · 中文 README
 
 **桌面端 AI 交易研究助手：图表旁对话、回测与自选模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aowang-ai/seris 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 29（+1）
 
 
 ---

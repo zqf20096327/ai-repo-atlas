@@ -1,6 +1,6 @@
 # instavm/clickclickclick
 
-⭐ 719 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/instavm/clickclickclick) · [官网](https://instavm.io) · 组织维护
+⭐ 720 · Python · MIT · 推送 2026-03-17 · [GitHub](https://github.com/instavm/clickclickclick) · [官网](https://instavm.io) · 组织维护
 
 **用任意 LLM 驱动 Android 与计算机自主操作的开源框架**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "instavm/clickclickclick 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 716 --> 720
-    line [717, 718, 717, 718, 719, 719]
+    title "instavm/clickclickclick 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 716 --> 721
+    line [718, 717, 718, 719, 720]
 ```
 
-2026-11-26 717 → 2026-12-25 719（+2）
+2026-11-27 718 → 2026-12-26 720（+2）
 
 
 ---

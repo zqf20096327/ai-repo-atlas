@@ -1,6 +1,6 @@
 # ahkarami/Great-Deep-Learning-Tutorials
 
-⭐ 425 · MIT · 推送 2026-06-21 · [GitHub](https://github.com/ahkarami/Great-Deep-Learning-Tutorials) · 个人维护
+⭐ 426 · MIT · 推送 2026-06-21 · [GitHub](https://github.com/ahkarami/Great-Deep-Learning-Tutorials) · 个人维护
 
 **深度学习教程与仓库的策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ahkarami/Great-Deep-Learning-Tutorials 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 423 --> 426
-    line [424, 425, 425]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 423 --> 427
+    line [424, 425, 426]
 ```
 
-2026-11-26 424 → 2026-12-25 425（+1）
+2026-11-27 424 → 2026-12-26 426（+2）
 
 
 ---

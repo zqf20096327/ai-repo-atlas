@@ -1,6 +1,6 @@
 # foxminchan/BookWorm
 
-⭐ 509 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
+⭐ 509 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/foxminchan/BookWorm) · [官网](https://foxminchan.github.io/BookWorm/) · 个人维护
 
 **面向架构师与 AI 工程师的 Agentic 微服务参考架构**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "foxminchan/BookWorm 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-07", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-07", "2026-12-24", "2026-12-26"]
     y-axis "stars" 505 --> 510
     line [506, 507, 508, 509, 509]
 ```
 
-2026-11-26 506 → 2026-12-25 509（+3）
+2026-11-27 506 → 2026-12-26 509（+3）
 
 
 ---

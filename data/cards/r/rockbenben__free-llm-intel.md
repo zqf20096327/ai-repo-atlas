@@ -1,6 +1,6 @@
 # rockbenben/free-llm-intel
 
-⭐ 82 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rockbenben/free-llm-intel) · [官网](https://free-llm-intel.aishort.top/) · 个人维护 · 中文 README
+⭐ 83 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rockbenben/free-llm-intel) · [官网](https://free-llm-intel.aishort.top/) · 个人维护 · 中文 README
 
 **为开发者汇总 LLM 免费 API 额度、限速与厂商政策情报**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "rockbenben/free-llm-intel 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 66 --> 83
-    line [67, 68, 69, 70, 71, 72, 74, 76, 79, 80, 81, 82, 82]
+    title "rockbenben/free-llm-intel 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-07", "2026-12-12", "2026-12-14", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 67 --> 84
+    line [68, 69, 70, 71, 72, 74, 76, 79, 80, 81, 82, 83]
 ```
 
-2026-11-26 67 → 2026-12-25 82（+15）
+2026-11-27 68 → 2026-12-26 83（+15）
 
 
 ---

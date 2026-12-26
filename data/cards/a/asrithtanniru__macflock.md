@@ -1,6 +1,6 @@
 # asrithtanniru/macflock
 
-⭐ 4 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/asrithtanniru/macflock) · [官网](https://macflock.asrithtanniru.dev) · 个人维护
+⭐ 4 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/asrithtanniru/macflock) · [官网](https://macflock.asrithtanniru.dev) · 个人维护
 
 **把闲置 Mac 组成分布式推理集群的菜单栏批处理队列**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "asrithtanniru/macflock 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-16 4 → 2026-12-25 4（+0）
+2026-12-16 4 → 2026-12-26 4（+0）
 
 
 ---

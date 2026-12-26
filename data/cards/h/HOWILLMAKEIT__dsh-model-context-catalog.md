@@ -1,6 +1,6 @@
 # HOWILLMAKEIT/dsh-model-context-catalog
 
-⭐ 28 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
+⭐ 28 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HOWILLMAKEIT/dsh-model-context-catalog) · [官网](https://www.npmjs.com/package/dsh-model-context-catalog) · 个人维护 · 中文 README
 
 **给 DSH 用户一键补齐模型上下文窗口与输入模态配置**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HOWILLMAKEIT/dsh-model-context-catalog 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 27 --> 31
     line [30, 29, 28, 28]
 ```
 
-2026-11-26 30 → 2026-12-25 28（-2）
+2026-11-27 30 → 2026-12-26 28（-2）
 
 
 ---

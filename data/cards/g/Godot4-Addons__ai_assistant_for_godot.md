@@ -1,6 +1,6 @@
 # Godot4-Addons/ai_assistant_for_godot
 
-⭐ 37 · GDScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Godot4-Addons/ai_assistant_for_godot) · 个人维护
+⭐ 38 · GDScript · MIT · 推送 2026-07-01 · [GitHub](https://github.com/Godot4-Addons/ai_assistant_for_godot) · 个人维护
 
 **Godot 4 编辑器内的 AI 编程助手插件**
 
@@ -46,12 +46,12 @@ Godot 4 编辑器插件，在编辑器 dock 中提供多工具 Agent 系统：�
 ```mermaid
 xychart-beta
     title "Godot4-Addons/ai_assistant_for_godot 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
-    y-axis "stars" 35 --> 38
-    line [36, 37, 37]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
+    y-axis "stars" 35 --> 39
+    line [36, 37, 38]
 ```
 
-2026-11-26 36 → 2026-12-25 37（+1）
+2026-11-27 36 → 2026-12-26 38（+2）
 
 
 ---

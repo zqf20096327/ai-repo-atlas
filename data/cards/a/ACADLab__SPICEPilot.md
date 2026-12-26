@@ -45,13 +45,13 @@ SPICEPilot 是用 LLM 生成 Python 风格 SPICE 代码并驱动电路仿真的�
 
 ```mermaid
 xychart-beta
-    title "ACADLab/SPICEPilot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-13", "2026-12-25"]
+    title "ACADLab/SPICEPilot 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 49, 49]
+    line [50, 49, 49]
 ```
 
-2026-11-26 49 → 2026-12-25 49（+0）
+2026-11-27 50 → 2026-12-26 49（-1）
 
 
 ---

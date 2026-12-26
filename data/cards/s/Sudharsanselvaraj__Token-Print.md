@@ -1,6 +1,6 @@
 # Sudharsanselvaraj/Token-Print
 
-⭐ 234 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Sudharsanselvaraj/Token-Print) · [官网](https://tokenprint.in/) · 个人维护
+⭐ 234 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Sudharsanselvaraj/Token-Print) · [官网](https://tokenprint.in/) · 个人维护
 
 **开发者的 Transformer 3D 可视化调试器：实时检查注意力与推理过程**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Sudharsanselvaraj/Token-Print 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 229 --> 235
     line [230, 231, 232, 233, 234, 234]
 ```
 
-2026-11-26 230 → 2026-12-25 234（+4）
+2026-11-27 230 → 2026-12-26 234（+4）
 
 
 ---

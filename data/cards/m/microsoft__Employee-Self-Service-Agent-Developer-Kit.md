@@ -1,6 +1,6 @@
 # microsoft/Employee-Self-Service-Agent-Developer-Kit
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/Employee-Self-Service-Agent-Developer-Kit) · 组织维护
 
 **定制 Microsoft ESS 员工自助 agent 的开发者工具包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Employee-Self-Service-Agent-Developer-Kit 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-26"]
     y-axis "stars" 31 --> 35
     line [32, 33, 34, 34]
 ```
 
-2026-11-26 32 → 2026-12-25 34（+2）
+2026-11-27 32 → 2026-12-26 34（+2）
 
 
 ---

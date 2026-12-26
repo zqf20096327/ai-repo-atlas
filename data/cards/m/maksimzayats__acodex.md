@@ -1,6 +1,6 @@
 # maksimzayats/acodex
 
-⭐ 59 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/maksimzayats/acodex) · [官网](http://docs.acodex.dev/) · 个人维护
+⭐ 59 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maksimzayats/acodex) · [官网](http://docs.acodex.dev/) · 个人维护
 
 **macOS 上连接 Codex 桌面应用的本地 MCP 自动化桥接工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "maksimzayats/acodex 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-19", "2026-12-26"]
     y-axis "stars" 58 --> 61
     line [59, 60, 59, 59]
 ```
 
-2026-11-26 59 → 2026-12-25 59（+0）
+2026-11-27 59 → 2026-12-26 59（+0）
 
 
 ---

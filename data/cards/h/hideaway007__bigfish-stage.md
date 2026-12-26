@@ -1,6 +1,6 @@
 # hideaway007/bigfish-stage
 
-⭐ 6 · JavaScript · 推送 2026-11-13 · [GitHub](https://github.com/hideaway007/bigfish-stage) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 AI 编程 Agent 界面换成波普漫画角色舞台的 DSH 插件与桌面端**
 

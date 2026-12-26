@@ -1,6 +1,6 @@
 # bulutarkan/mac-mcp
 
-⭐ 106 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bulutarkan/mac-mcp) · [官网](https://bulutarkan.github.io/mac-mcp/) · 个人维护
 
 **让 AI 应用操作 Mac 的本地 MCP 服务器与菜单栏应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bulutarkan/mac-mcp 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-18", "2026-12-26"]
     y-axis "stars" 98 --> 107
     line [99, 100, 101, 102, 103, 104, 106, 106]
 ```
 
-2026-11-26 99 → 2026-12-25 106（+7）
+2026-11-27 99 → 2026-12-26 106（+7）
 
 
 ---

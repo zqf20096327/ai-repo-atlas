@@ -1,6 +1,6 @@
 # songth1ef/awesome-100x-prompts
 
-⭐ 9 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/songth1ef/awesome-100x-prompts) · 个人维护 · 中文 README
+⭐ 13 · Python · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/songth1ef/awesome-100x-prompts) · 个人维护 · 中文 README
 
 **面向编码 agent 的 100x 提示词策展清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "songth1ef/awesome-100x-prompts 星数(近 6 点)"
-    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 10
-    line [3, 4, 6, 7, 8, 9]
+    title "songth1ef/awesome-100x-prompts 星数(近 7 点)"
+    x-axis ["2026-12-14", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 14
+    line [3, 4, 6, 7, 8, 9, 13]
 ```
 
-2026-12-14 3 → 2026-12-25 9（+6）
+2026-12-14 3 → 2026-12-26 13（+10）
 
 
 ---

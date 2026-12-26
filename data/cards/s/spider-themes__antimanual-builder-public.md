@@ -45,12 +45,12 @@ WordPress 插件，作为主 Antimanual 插件的附加组件运行：提供全�
 ```mermaid
 xychart-beta
     title "spider-themes/antimanual-builder-public 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-26 22 → 2026-12-25 22（+0）
+2026-11-27 22 → 2026-12-26 22（+0）
 
 
 ---

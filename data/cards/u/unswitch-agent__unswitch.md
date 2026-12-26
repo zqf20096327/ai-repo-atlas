@@ -1,6 +1,6 @@
 # unswitch-agent/unswitch
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
 
 **本地优先的个人 AI 助手，带沙箱安全与人工审批**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "unswitch-agent/unswitch 星数(近 7 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 3 --> 17
-    line [4, 6, 8, 12, 15, 16, 16]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 3 --> 18
+    line [4, 6, 8, 12, 15, 16, 17]
 ```
 
-2026-12-13 4 → 2026-12-25 16（+12）
+2026-12-13 4 → 2026-12-26 17（+13）
 
 
 ---

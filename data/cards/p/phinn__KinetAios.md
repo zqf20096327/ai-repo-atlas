@@ -1,6 +1,6 @@
 # phinn/KinetAios
 
-⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/phinn/KinetAios) · [官网](https://phinn.github.io/KinetAios/) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/phinn/KinetAios) · [官网](https://phinn.github.io/KinetAios/) · 个人维护 · 中文 README
 
 **本地优先的多引擎 AI agent 桌面仪表盘**
 
@@ -47,12 +47,12 @@ Electron 桌面应用，在一个窗口中并行运行七个 agent 引擎：五�
 ```mermaid
 xychart-beta
     title "phinn/KinetAios 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-23", "2026-12-26"]
     y-axis "stars" 15 --> 19
     line [16, 17, 18, 18]
 ```
 
-2026-11-26 16 → 2026-12-25 18（+2）
+2026-11-27 16 → 2026-12-26 18（+2）
 
 
 ---

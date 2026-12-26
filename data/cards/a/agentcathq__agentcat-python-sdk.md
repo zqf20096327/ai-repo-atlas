@@ -45,12 +45,12 @@ AgentCat 为 MCP server 拥有者提供分析平台，通过一行代码接入�
 ```mermaid
 xychart-beta
     title "agentcathq/agentcat-python-sdk 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-26 53 → 2026-12-25 53（+0）
+2026-11-27 53 → 2026-12-26 53（+0）
 
 
 ---

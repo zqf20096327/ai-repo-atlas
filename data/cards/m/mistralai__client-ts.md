@@ -46,12 +46,12 @@ Mistral AI 平台的官方 TypeScript SDK，覆盖 Chat Completion 与 Embedding
 ```mermaid
 xychart-beta
     title "mistralai/client-ts 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-26"]
     y-axis "stars" 161 --> 165
     line [162, 164, 163, 163]
 ```
 
-2026-11-26 162 → 2026-12-25 163（+1）
+2026-11-27 162 → 2026-12-26 163（+1）
 
 
 ---

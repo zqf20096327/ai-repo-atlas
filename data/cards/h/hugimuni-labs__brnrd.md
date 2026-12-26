@@ -1,6 +1,6 @@
 # hugimuni-labs/brnrd
 
-⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hugimuni-labs/brnrd) · [官网](https://brnrd.dev) · 组织维护
+⭐ 17 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hugimuni-labs/brnrd) · [官网](https://brnrd.dev) · 组织维护
 
 **让 CLI 编码 agent 常驻本机并从聊天工具远程驱动的守护进程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hugimuni-labs/brnrd 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-22", "2026-12-26"]
     y-axis "stars" 13 --> 18
     line [14, 15, 16, 17, 17]
 ```
 
-2026-11-26 14 → 2026-12-25 17（+3）
+2026-11-27 14 → 2026-12-26 17（+3）
 
 
 ---

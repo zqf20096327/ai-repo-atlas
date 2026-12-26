@@ -1,6 +1,6 @@
 # nalamap/nalamap
 
-⭐ 20 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 个人维护
 
 **用自然语言创建 Web 地图并分析地理空间数据的开源平台**
 
@@ -47,12 +47,12 @@ NaLaMap 是一个开源 Web 平台，用户通过自然语言与 AI agent 交互
 ```mermaid
 xychart-beta
     title "nalamap/nalamap 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

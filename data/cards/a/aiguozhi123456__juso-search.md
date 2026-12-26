@@ -1,6 +1,6 @@
 # aiguozhi123456/juso-search
 
-⭐ 33 · TypeScript · MPL-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/aiguozhi123456/juso-search) · [官网](https://aiguozhi123456.github.io/juso-search/) · 个人维护 · 中文 README
+⭐ 33 · TypeScript · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/aiguozhi123456/juso-search) · [官网](https://aiguozhi123456.github.io/juso-search/) · 个人维护 · 中文 README
 
 **给人与本地 AI 智能体共用的双面搜索聚合浏览器扩展**
 
@@ -47,12 +47,12 @@ Juso（双面搜）是一个 Manifest V3 浏览器扩展，将传统搜索引擎
 ```mermaid
 xychart-beta
     title "aiguozhi123456/juso-search 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 30 --> 34
     line [31, 32, 33, 33]
 ```
 
-2026-11-26 31 → 2026-12-25 33（+2）
+2026-11-27 31 → 2026-12-26 33（+2）
 
 
 ---

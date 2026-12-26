@@ -1,6 +1,6 @@
 # ThomasLangbroek/frugal
 
-⭐ 41 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/ThomasLangbroek/frugal) · [官网](https://thomaslangbroek.github.io/frugal/) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ThomasLangbroek/frugal) · [官网](https://thomaslangbroek.github.io/frugal/) · 个人维护
 
 **Claude Code 的成本优化路由插件：子任务分级派给更便宜的模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ThomasLangbroek/frugal 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 40 --> 42
     line [41, 41]
 ```
 
-2026-11-26 41 → 2026-12-25 41（+0）
+2026-11-27 41 → 2026-12-26 41（+0）
 
 
 ---

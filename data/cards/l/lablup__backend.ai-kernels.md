@@ -1,6 +1,6 @@
 # lablup/backend.ai-kernels
 
-⭐ 34 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-08 · [GitHub](https://github.com/lablup/backend.ai-kernels) · [官网](https://www.backend.ai) · 组织维护
+⭐ 34 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/lablup/backend.ai-kernels) · [官网](https://www.backend.ai) · 组织维护
 
 **Backend.AI 容器内核配方仓库：多语言与深度学习镜像清单**
 
@@ -45,12 +45,12 @@ Lablup 维护的 Backend.AI agent 内核容器配方仓库，列出官方支持�
 ```mermaid
 xychart-beta
     title "lablup/backend.ai-kernels 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-26 34 → 2026-12-25 34（+0）
+2026-11-27 34 → 2026-12-26 34（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # kyopark2014/llm-wiki
 
-⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kyopark2014/llm-wiki) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kyopark2014/llm-wiki) · 个人维护
 
 **以 Web Agent 与知识图谱替代 RAG/向量库查询本地语料的应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kyopark2014/llm-wiki 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-14 15 → 2026-12-25 15（+0）
+2026-12-14 15 → 2026-12-26 15（+0）
 
 
 ---

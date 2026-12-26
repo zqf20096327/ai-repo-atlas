@@ -1,6 +1,6 @@
 # ankit1063/HandDive
 
-⭐ 5 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ankit1063/HandDive) · 个人维护
 
 **手势+语音全本地方案：用摄像头手势和本地模型操控 Windows 电脑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ankit1063/HandDive 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-21 4 → 2026-12-25 5（+1）
+2026-12-21 4 → 2026-12-26 5（+1）
 
 
 ---

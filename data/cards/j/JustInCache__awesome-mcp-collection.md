@@ -1,6 +1,6 @@
 # JustInCache/awesome-mcp-collection
 
-⭐ 27 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 组织维护
 
 **面向 AI 工具用户的 MCP 服务器精选清单与配置集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JustInCache/awesome-mcp-collection 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26"]
     y-axis "stars" 18 --> 28
     line [19, 21, 22, 23, 24, 25, 26, 27, 27]
 ```
 
-2026-11-26 19 → 2026-12-25 27（+8）
+2026-11-27 19 → 2026-12-26 27（+8）
 
 
 ---

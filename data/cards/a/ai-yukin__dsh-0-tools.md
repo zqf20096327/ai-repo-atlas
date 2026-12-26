@@ -1,6 +1,6 @@
 # ai-yukin/dsh-0-tools
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ai-yukin/dsh-0-tools) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-yukin/dsh-0-tools) · 个人维护 · 中文 README
 
 **零基础用户的 DSH 插件：一键接入免费大模型并自动切换**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-yukin/dsh-0-tools 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

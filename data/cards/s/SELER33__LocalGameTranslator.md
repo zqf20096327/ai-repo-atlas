@@ -1,6 +1,6 @@
 # SELER33/LocalGameTranslator
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SELER33/LocalGameTranslator) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SELER33/LocalGameTranslator) · 个人维护 · 中文 README
 
 **单文件本地离线游戏翻译工具，双击即展开整套装机**
 
@@ -40,6 +40,18 @@
 
 > L7: > **一个 23 MB 的独立 EXE，放进任意空文件夹双击即可“像基地车一样就地展开”整套本地翻译工作站。**
 > L15:  默认内置专用翻译模型 `HY-MT1.5-1.8B`，100% 运行在本机硬件上：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SELER33/LocalGameTranslator 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

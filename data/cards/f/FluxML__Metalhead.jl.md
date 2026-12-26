@@ -1,6 +1,6 @@
 # FluxML/Metalhead.jl
 
-⭐ 356 · Julia · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/FluxML/Metalhead.jl) · [官网](https://fluxml.ai/Metalhead.jl) · 组织维护
+⭐ 356 · Julia · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FluxML/Metalhead.jl) · [官网](https://fluxml.ai/Metalhead.jl) · 组织维护
 
 **Julia 语言的预训练模型库：经 Flux.jl 直接做视觉/文本/图像任务**
 
@@ -46,12 +46,12 @@ Metalhead.jl 将 Hugging Face Hub 上的预训练模型移植到 Flux.jl，覆�
 ```mermaid
 xychart-beta
     title "FluxML/Metalhead.jl 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 354 --> 357
     line [355, 356, 356]
 ```
 
-2026-11-26 355 → 2026-12-25 356（+1）
+2026-11-27 355 → 2026-12-26 356（+1）
 
 
 ---

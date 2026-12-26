@@ -1,6 +1,6 @@
 # tianyurx/agent-canvas
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tianyurx/agent-canvas) · [官网](https://canvas.playrill.app/) · 组织维护 · 中文 README
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tianyurx/agent-canvas) · [官网](https://canvas.playrill.app/) · 组织维护 · 中文 README
 
 **在一张画布上跟踪与编排多个 coding agent 的桌面工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "tianyurx/agent-canvas 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-20 3 → 2026-12-25 3（+0）
+2026-12-20 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Surya-Hariharan/Velune-CLI
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Surya-Hariharan/Velune-CLI) · [官网](https://velune-cli.vercel.app/) · 个人维护
 
 **本地优先的终端 AI 编程助手：多智能体协作改代码**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Surya-Hariharan/Velune-CLI 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 16 --> 19
-    line [17, 18, 18]
+    title "Surya-Hariharan/Velune-CLI 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 19
+    line [18, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 18（+1）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

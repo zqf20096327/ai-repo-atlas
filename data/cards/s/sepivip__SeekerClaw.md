@@ -1,6 +1,6 @@
 # sepivip/SeekerClaw
 
-⭐ 322 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 个人维护
+⭐ 322 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sepivip/SeekerClaw) · [官网](https://seekerclaw.xyz) · 个人维护
 
 **把 Android 手机变成 24/7 个人 AI agent 的应用**
 
@@ -47,12 +47,12 @@ Android 端的常驻 AI agent 应用：在手机上运行一个 on-device agent 
 ```mermaid
 xychart-beta
     title "sepivip/SeekerClaw 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-05", "2026-12-26"]
     y-axis "stars" 321 --> 325
     line [324, 322, 323, 322, 322]
 ```
 
-2026-11-26 324 → 2026-12-25 322（-2）
+2026-11-27 324 → 2026-12-26 322（-2）
 
 
 ---

@@ -1,10 +1,10 @@
 # fengshao1227/ccg-workflow
 
-⭐ 6,007 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
+⭐ 6,008 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
 
-**Claude Code 多模型协作工作流引擎：自动编排 Codex/Gemini 等执行**
+**面向 Claude Code 用户的多模型协作工作流引擎**
 
-以 npm 包分发的 Claude Code 工作流引擎：用户输入 /ccg:go 一条命令后，Claude Code 作为主编排器分析意图、从 10 个内置策略中自动选择（如 full-collaborate、debug-investigate、review-audit），通过 Go 编译的 codeagent-wrapper 把任务分派给 Codex、Grok、Kimi Code 等外部模型做并行分析与评审。机制上依赖 4 个 Hook 脚本在每轮回注状态以防上下文压缩丢失，配合持久化任务目录、质量门禁与领域知识文件自动注入。支持独立技能安装、OpenCode worker、DeepSeek Harness 内嵌运行；运行需 Node.js 与 Claude Code。
+CCG 是构建在 Claude Code 之上的工作流引擎：Claude 作为主编排器分析意图、按任务类型从 10 个内置策略中自动选择执行路径，并通过 Go 编写的 codeagent-wrapper 桥接 Codex、Grok、Kimi Code 等外部模型做并行分析与交叉评审。Hook 机制在每轮注入任务状态以在上下文压缩后保持不丢失；中高复杂度任务生成持久任务目录，内置质量门（安全/质量/文档同步检查）与 10 个领域、51 个知识文件按关键词自动注入。安装方式为 npx 一条命令，需 Node 环境。
 
 ## 筛选速览
 
@@ -20,39 +20,40 @@
 
 ## 能力要点
 
-- 10 个内置策略按任务类型与复杂度自动选择
-- Hook Engine 每轮回注入状态，上下文在压缩后保留
-- 通过 Go 二进制桥接 Codex/Grok/Kimi Code 等外部模型
-- 质量门禁：安全/质量/变更/模块校验与文档自动生成
+- 10 个内置策略按任务复杂度自动选择，复杂任务启用外部模型双并行/交叉评审
+- 4 个 Hook 脚本每轮注入任务状态，上下文压缩后不丢失
+- 质量门命令：安全检查、>30 行变更质量检查、文档同步与模块结构检查
+- 可独立安装技能目录（npx ccg-workflow skills …），并提供 dsh-ccg 在 DeepSeek Harness 内原生运行
 
 ## 适用场景
 
-- 在 Claude Code 中让多模型并行分析与交叉评审复杂功能开发
-- 复杂 bug 的多模型联合诊断
-- 代码重构与代码审查的自动化流程编排
-- 技术调研任务的多路探索
+- 在 Claude Code 里一句话发起多模型协作的复杂功能开发
+- 代码重构与安全审查时让多个模型交叉评审
+- 长任务跨会话保持任务状态与项目上下文
+- 按领域关键词自动注入架构/DevOps/前端等知识文件
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L104: **CCG is a workflow engine for Claude Code.** It turns Claude into a multi-model orchestrator — Claude stays in co
-> L116: **Claude Code** is the lead orchestrator. It analyzes your intent, selects a strategy, and manages the entire work
+> L110: **CCG is a workflow engine for Claude Code.** It turns Claude into a multi-model orchestrator — Claude stays in co
+> L122: **Claude Code** is the lead orchestrator. It analyzes your intent, selects a strategy, and manages the entire work
+> L156: 4 JavaScript hooks inject state into every Claude Code session:
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "fengshao1227/ccg-workflow 星数(近 25 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 5985 --> 6009
-    line [5987, 5992, 5994, 5990, 5991, 5993, 5995, 5997, 5999, 5998, 6001, 6002, 6003, 6007, 6006, 6005, 6004, 6005, 6006, 6004, 6005, 6006, 6007, 6006, 6007]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 5989 --> 6009
+    line [5992, 5994, 5990, 5991, 5993, 5995, 5997, 5999, 5998, 6001, 6002, 6003, 6007, 6006, 6005, 6004, 6005, 6006, 6004, 6005, 6006, 6007, 6006, 6007, 6008]
 ```
 
-2026-11-26 5,987 → 2026-12-25 6,007（+20）
+2026-11-27 5,992 → 2026-12-26 6,008（+16）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `a90dbcffafed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da99875f8a04` · [字段定义](../../DATASET.md)*

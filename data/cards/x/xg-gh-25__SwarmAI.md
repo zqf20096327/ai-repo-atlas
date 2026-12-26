@@ -1,6 +1,6 @@
 # xg-gh-25/SwarmAI
 
-⭐ 67 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xg-gh-25/SwarmAI) · [官网](https://github.com/xg-gh-25) · 个人维护 · 中文 README
+⭐ 67 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xg-gh-25/SwarmAI) · [官网](https://github.com/xg-gh-25) · 个人维护 · 中文 README
 
 **自主运行并自我进化的 Agent 操作系统：领域知识驱动并行任务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "xg-gh-25/SwarmAI 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 64 --> 68
-    line [65, 66, 67, 67]
+    title "xg-gh-25/SwarmAI 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 65 --> 68
+    line [66, 67, 67]
 ```
 
-2026-11-26 65 → 2026-12-25 67（+2）
+2026-11-27 66 → 2026-12-26 67（+1）
 
 
 ---

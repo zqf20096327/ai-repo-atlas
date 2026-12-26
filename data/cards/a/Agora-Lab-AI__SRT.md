@@ -1,6 +1,6 @@
 # Agora-Lab-AI/SRT
 
-⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Agora-Lab-AI/SRT) · [官网](https://agoralab.xyz) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Agora-Lab-AI/SRT) · [官网](https://agoralab.xyz) · 组织维护
 
 **SRT 手术机器人模仿学习模型的社区开源实现**
 
@@ -45,12 +45,12 @@ Surgical Robot Transformer (SRT) 论文的非官方社区 PyTorch 实现：SRT �
 ```mermaid
 xychart-beta
     title "Agora-Lab-AI/SRT 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 13 --> 15
     line [14, 14]
 ```
 
-2026-11-26 14 → 2026-12-25 14（+0）
+2026-11-27 14 → 2026-12-26 14（+0）
 
 
 ---

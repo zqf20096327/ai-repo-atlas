@@ -1,6 +1,6 @@
 # dohuyduc2002/Credit-scoring-system-with-Kubeflow
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-03-05 · [GitHub](https://github.com/dohuyduc2002/Credit-scoring-system-with-Kubeflow) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/dohuyduc2002/Credit-scoring-system-with-Kubeflow) · 个人维护
 
 **基于 Kubeflow 的信贷评分端到端 MLOps 平台（GCP/Azure）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dohuyduc2002/Credit-scoring-system-with-Kubeflow 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 28（+0）
 
 
 ---

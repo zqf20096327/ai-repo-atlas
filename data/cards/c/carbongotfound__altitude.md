@@ -1,6 +1,6 @@
 # carbongotfound/altitude
 
-⭐ 86 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/carbongotfound/altitude) · 个人维护
+⭐ 87 · Swift · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/carbongotfound/altitude) · 个人维护
 
 **macOS 本地优先的电脑操作助手：看屏代点代打**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "carbongotfound/altitude 星数(近 8 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 0 --> 94
-    line [3, 65, 69, 74, 78, 80, 83, 86]
+    title "carbongotfound/altitude 星数(近 9 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 95
+    line [3, 65, 69, 74, 78, 80, 83, 86, 87]
 ```
 
-2026-12-17 3 → 2026-12-25 86（+83）
+2026-12-17 3 → 2026-12-26 87（+84）
 
 
 ---

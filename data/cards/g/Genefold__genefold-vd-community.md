@@ -46,12 +46,12 @@ GeneFold-VD 是一个开源谱向量数据库（Community 版），从嵌入向�
 ```mermaid
 xychart-beta
     title "Genefold/genefold-vd-community 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-19 3 → 2026-12-25 3（+0）
+2026-12-19 3 → 2026-12-26 3（+0）
 
 
 ---

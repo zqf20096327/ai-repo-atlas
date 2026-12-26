@@ -1,6 +1,6 @@
 # shanraisshan/claude-code-hooks
 
-⭐ 582 · HTML · MIT · 推送 2026-06-04 · [GitHub](https://github.com/shanraisshan/claude-code-hooks) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
+⭐ 583 · HTML · MIT · 推送 2026-06-04 · [GitHub](https://github.com/shanraisshan/claude-code-hooks) · [官网](https://www.linkedin.com/in/shanraisshan/) · 个人维护
 
 **为 Claude Code 各钩子事件添加提示音的 hooks 集合**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "shanraisshan/claude-code-hooks 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 573 --> 583
-    line [575, 574, 575, 576, 577, 576, 577, 578, 579, 581, 582, 582]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 573 --> 584
+    line [575, 574, 575, 576, 577, 576, 577, 578, 579, 581, 582, 583]
 ```
 
-2026-11-26 575 → 2026-12-25 582（+7）
+2026-11-27 575 → 2026-12-26 583（+8）
 
 
 ---

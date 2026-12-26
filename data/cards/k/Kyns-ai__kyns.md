@@ -1,6 +1,6 @@
 # Kyns-ai/kyns
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kyns-ai/kyns) · [官网](https://kyns.ai) · 组织维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Kyns-ai/kyns) · [官网](https://kyns.ai) · 组织维护
 
 **无审查自托管 AI 聊天平台：对话、角色扮演与图像生成**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Kyns-ai/kyns 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 31 --> 35
-    line [32, 33, 34, 34]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 31 --> 36
+    line [32, 33, 34, 35]
 ```
 
-2026-11-26 32 → 2026-12-25 34（+2）
+2026-11-27 32 → 2026-12-26 35（+3）
 
 
 ---

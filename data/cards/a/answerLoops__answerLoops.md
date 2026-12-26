@@ -1,6 +1,6 @@
 # answerLoops/answerLoops
 
-⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
+⭐ 34 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/answerLoops/answerLoops) · [官网](https://answerloops.com) · 组织维护
 
 **用自有文档为社区自动起草回复并跟踪工单的 AI 客服系统**
 
@@ -47,12 +47,12 @@ answerLoops 将社区问题转化为有文档依据的回复：一个 AI agent �
 ```mermaid
 xychart-beta
     title "answerLoops/answerLoops 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-19", "2026-12-24", "2026-12-26"]
     y-axis "stars" 30 --> 35
     line [31, 32, 33, 34, 34]
 ```
 
-2026-11-26 31 → 2026-12-25 34（+3）
+2026-11-27 31 → 2026-12-26 34（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # galfrevn/airflow
 
-⭐ 27 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
 
 **语音驱动的 macOS 操控代理：边说边执行电脑操作**
 
@@ -39,6 +39,18 @@
 
 > L13: Airflow is an open-source, multilingual voice agent that drives a Mac. It can start working while
 > L53: - **Everyday commands**, with no model: open an app or a site, tabs, windows, scroll, zoom, copy and
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "galfrevn/airflow 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 31
+    line [27, 30]
+```
+
+2026-12-25 27 → 2026-12-26 30（+3）
 
 
 ---

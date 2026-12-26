@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aiqualitylab/ai-natural-language-tests 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 29 --> 33
-    line [30, 32, 32]
+    title "aiqualitylab/ai-natural-language-tests 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 31 --> 33
+    line [32, 32]
 ```
 
-2026-11-26 30 → 2026-12-25 32（+2）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

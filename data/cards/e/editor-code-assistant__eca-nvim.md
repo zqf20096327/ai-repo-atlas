@@ -1,6 +1,6 @@
 # editor-code-assistant/eca-nvim
 
-⭐ 69 · Lua · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/editor-code-assistant/eca-nvim) · [官网](https://eca.dev) · 组织维护
+⭐ 70 · Lua · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/editor-code-assistant/eca-nvim) · [官网](https://eca.dev) · 组织维护
 
 **在 Neovim 中嵌入 ECA 代码助手的插件**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "editor-code-assistant/eca-nvim 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 68 --> 70
-    line [69, 69]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 68 --> 71
+    line [69, 70]
 ```
 
-2026-11-26 69 → 2026-12-25 69（+0）
+2026-11-27 69 → 2026-12-26 70（+1）
 
 
 ---

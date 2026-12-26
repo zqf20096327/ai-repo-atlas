@@ -1,6 +1,6 @@
 # LiangOptics/agent-awake
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-01 · [GitHub](https://github.com/LiangOptics/agent-awake) · 个人维护 · 中文 README
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/LiangOptics/agent-awake) · 个人维护 · 中文 README
 
 **AI agent 运行时防止 Windows 误休眠的工具**
 
@@ -46,12 +46,12 @@ Rust 编写的 Windows 原生工具，通过多种信号检测 OpenAI Codex 与 
 ```mermaid
 xychart-beta
     title "LiangOptics/agent-awake 星数(近 2 点)"
-    x-axis ["2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-30", "2026-12-26"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-11-30 5 → 2026-12-25 5（+0）
+2026-11-30 5 → 2026-12-26 5（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # apoorwa-induwara/code-and-carousel
 
-⭐ 57 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/apoorwa-induwara/code-and-carousel) · 个人维护
+⭐ 57 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/apoorwa-induwara/code-and-carousel) · 个人维护
 
 **面向 IT 从业者的实践技能学习平台，含 AI 虚拟学员陪练**
 
@@ -45,12 +45,12 @@ CogniForge 是一个 Web 端技能训练平台，面向 IT 从业者、自学者
 ```mermaid
 xychart-beta
     title "apoorwa-induwara/code-and-carousel 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 55 --> 58
     line [56, 57, 57]
 ```
 
-2026-11-26 56 → 2026-12-25 57（+1）
+2026-11-27 56 → 2026-12-26 57（+1）
 
 
 ---

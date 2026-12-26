@@ -1,6 +1,6 @@
 # raiyanyahya/llmaker
 
-⭐ 107 · Go · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/raiyanyahya/llmaker) · [官网](https://llmaker.raiyanyahya.workers.dev/) · 个人维护
+⭐ 108 · Go · NOASSERTION · 推送 2026-07-18 · [GitHub](https://github.com/raiyanyahya/llmaker) · [官网](https://llmaker.raiyanyahya.workers.dev/) · 个人维护
 
 **自托管完整 LLM 技术栈的 CLI 供给与运维平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "raiyanyahya/llmaker 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 104 --> 108
-    line [105, 106, 107, 107]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 104 --> 109
+    line [105, 106, 107, 108]
 ```
 
-2026-11-26 105 → 2026-12-25 107（+2）
+2026-11-27 105 → 2026-12-26 108（+3）
 
 
 ---

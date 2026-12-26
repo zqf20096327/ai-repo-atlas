@@ -1,6 +1,6 @@
 # jesdga95/basalt-desktop
 
-⭐ 13 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jesdga95/basalt-desktop) · [官网](https://basaltllm.com) · 个人维护
 
 **一键安装配置运行 Basalt 引擎的桌面客户端，本地或远程 GPU 跑 LLM**
 
@@ -40,6 +40,18 @@
 > L3: Basalt Desktop installs, configures and runs the Basalt engine, either on this
 > L46: - **The computer that runs the models:** Linux or Windows on x64, with an NVIDIA Blackwell GPU (RTX 50 series or a
 > L50: ## Install
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "jesdga95/basalt-desktop 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 27
+    line [13, 26]
+```
+
+2026-12-25 13 → 2026-12-26 26（+13）
 
 
 ---

@@ -41,6 +41,18 @@
 > L10: **SafeSemantics** is an open-source set of 139 security rules for AI apps and agents. Each rule names an attack or 
 > L21: SafeSemantics maps **14 AI security domains** and **139 attack-defense rules** into a topological memory graph usin
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "FastBuilderAI/safesemantics 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 25 --> 27
+    line [26, 26]
+```
+
+2026-12-25 26 → 2026-12-26 26（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `72e5088123b0` · [字段定义](../../DATASET.md)*

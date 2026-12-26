@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Darthflute/social-calendar-skill 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    title "Darthflute/social-calendar-skill 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 39 --> 43
+    line [40, 41, 42, 42]
 ```
 
-2026-11-26 39 → 2026-12-25 42（+3）
+2026-11-27 40 → 2026-12-26 42（+2）
 
 
 ---

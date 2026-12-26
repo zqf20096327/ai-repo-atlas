@@ -1,6 +1,6 @@
 # dragneel2074/Llama-Flutter
 
-⭐ 26 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/dragneel2074/Llama-Flutter) · [官网](https://pub.dev/packages/llama_flutter_android) · 个人维护
+⭐ 27 · C++ · MIT · 推送 2026-07-21 · [GitHub](https://github.com/dragneel2074/Llama-Flutter) · [官网](https://pub.dev/packages/llama_flutter_android) · 个人维护
 
 **在 Android 上运行 GGUF 模型的 Flutter 插件（基于 llama.cpp）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "dragneel2074/Llama-Flutter 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 25 --> 27
-    line [26, 26]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 25 --> 28
+    line [26, 27]
 ```
 
-2026-11-26 26 → 2026-12-25 26（+0）
+2026-11-27 26 → 2026-12-26 27（+1）
 
 
 ---

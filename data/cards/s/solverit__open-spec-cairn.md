@@ -41,6 +41,18 @@
 > L45: ## Install with your coding agent
 > L47: Open your project in Codex, Claude Code or OpenCode and send your agent this message.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "solverit/open-spec-cairn 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cd16060df6b3` · [字段定义](../../DATASET.md)*

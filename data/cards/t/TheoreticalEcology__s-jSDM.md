@@ -45,13 +45,13 @@ sjSDM 是一个用于估计联合物种分布模型（jSDM）的 R 包，jSDM �
 
 ```mermaid
 xychart-beta
-    title "TheoreticalEcology/s-jSDM 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 79 --> 83
-    line [80, 81, 82, 82]
+    title "TheoreticalEcology/s-jSDM 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 80 --> 83
+    line [81, 82, 82]
 ```
 
-2026-11-26 80 → 2026-12-25 82（+2）
+2026-11-27 81 → 2026-12-26 82（+1）
 
 
 ---

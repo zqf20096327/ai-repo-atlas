@@ -1,6 +1,6 @@
 # itsmeadarsh2008/opencode-senses
 
-⭐ 97 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/itsmeadarsh2008/opencode-senses) · [官网](https://www.npmjs.com/package/opencode-senses) · 个人维护
+⭐ 97 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/itsmeadarsh2008/opencode-senses) · [官网](https://www.npmjs.com/package/opencode-senses) · 个人维护
 
 **为 OpenCode 纯文本模型加本地视觉层的插件：OCR/检测/定位**
 
@@ -45,12 +45,12 @@ OpenCode 编辑器的视觉插件（TypeScript）加自动配置的 Python 运�
 ```mermaid
 xychart-beta
     title "itsmeadarsh2008/opencode-senses 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 93 --> 98
     line [94, 95, 96, 97, 97]
 ```
 
-2026-11-26 94 → 2026-12-25 97（+3）
+2026-11-27 94 → 2026-12-26 97（+3）
 
 
 ---

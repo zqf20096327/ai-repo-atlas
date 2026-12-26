@@ -1,6 +1,6 @@
 # IanuaIDP/ianua
 
-⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
+⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/IanuaIDP/ianua) · [官网](https://ianuaidp.github.io/ianua/) · 个人维护
 
 **自托管身份提供者与零信任网关，统一治理人员与 AI 代理访问**
 
@@ -47,12 +47,12 @@ Rust 后端与 Next.js 仪表盘组成的自托管 IAM 平台：提供密码/通
 ```mermaid
 xychart-beta
     title "IanuaIDP/ianua 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-03", "2026-12-16", "2026-12-18", "2026-12-26"]
     y-axis "stars" 20 --> 29
     line [21, 23, 24, 26, 27, 28, 28]
 ```
 
-2026-11-26 21 → 2026-12-25 28（+7）
+2026-11-27 21 → 2026-12-26 28（+7）
 
 
 ---

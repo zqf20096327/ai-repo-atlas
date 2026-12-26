@@ -1,6 +1,6 @@
 # eternalyouthy/serum-finder
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://buymeacoffee.com/serumfinder) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/eternalyouthy/serum-finder) · [官网](https://buymeacoffee.com/serumfinder) · 个人维护
 
 **给音乐制作者：拖入音频样本，离线匹配本地 Serum 预设**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "eternalyouthy/serum-finder 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 10 --> 16
     line [11, 12, 13, 14, 15, 15]
 ```
 
-2026-12-10 11 → 2026-12-25 15（+4）
+2026-12-10 11 → 2026-12-26 15（+4）
 
 
 ---

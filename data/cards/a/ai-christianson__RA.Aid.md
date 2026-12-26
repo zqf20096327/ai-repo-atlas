@@ -1,6 +1,6 @@
 # ai-christianson/RA.Aid
 
-⭐ 2,223 · Python · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/ai-christianson/RA.Aid) · [官网](https://ra-aid.ai/) · 个人维护
+⭐ 2,225 · Python · Apache-2.0 · 推送 2026-01-30 · [GitHub](https://github.com/ai-christianson/RA.Aid) · [官网](https://ra-aid.ai/) · 个人维护
 
 **自主软件开发编程 Agent：研究-规划-实现三阶段执行任务**
 
@@ -47,13 +47,13 @@
 
 ```mermaid
 xychart-beta
-    title "ai-christianson/RA.Aid 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 2220 --> 2224
-    line [2222, 2223, 2222, 2221, 2222, 2223, 2223]
+    title "ai-christianson/RA.Aid 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-17", "2026-12-18", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 2220 --> 2226
+    line [2223, 2222, 2221, 2222, 2223, 2225]
 ```
 
-2026-11-26 2,222 → 2026-12-25 2,223（+1）
+2026-11-27 2,223 → 2026-12-26 2,225（+2）
 
 
 ---

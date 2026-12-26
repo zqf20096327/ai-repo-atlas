@@ -1,6 +1,6 @@
 # Xenios91/Glyph
 
-⭐ 17 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Xenios91/Glyph) · 个人维护
+⭐ 18 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Xenios91/Glyph) · 个人维护
 
 **跨架构二进制函数指纹识别与危险函数扫描平台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Xenios91/Glyph 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 16 --> 18
-    line [17, 17]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 16 --> 19
+    line [17, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

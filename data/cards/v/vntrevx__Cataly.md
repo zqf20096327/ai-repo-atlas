@@ -1,6 +1,6 @@
 # vntrevx/Cataly
 
-⭐ 45 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
+⭐ 45 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
 
 **把本机 OMP 编码代理接入 Discord/Telegram/Slack 的桥接程序**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vntrevx/Cataly 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    title "vntrevx/Cataly 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 42 --> 46
-    line [43, 45]
+    line [43, 45, 45]
 ```
 
-2026-12-23 43 → 2026-12-25 45（+2）
+2026-12-23 43 → 2026-12-26 45（+2）
 
 
 ---

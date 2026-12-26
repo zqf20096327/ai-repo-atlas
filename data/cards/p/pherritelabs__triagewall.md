@@ -1,6 +1,6 @@
 # pherritelabs/triagewall
 
-⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/pherritelabs/triagewall) · [官网](https://triagewall.io) · 个人维护
+⭐ 15 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/pherritelabs/triagewall) · [官网](https://triagewall.io) · 个人维护
 
 **为自托管 SOC 用本地 LLM 分诊安全告警**
 
@@ -46,12 +46,12 @@ TriageWall 面向自托管安全团队与 homelab 运维者，为 Suricata 和 W
 ```mermaid
 xychart-beta
     title "pherritelabs/triagewall 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-12-16 15 → 2026-12-25 15（+0）
+2026-12-16 15 → 2026-12-26 15（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CloudLLM-ai/mentisdb
 
-⭐ 94 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
+⭐ 94 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
 
 **给 AI agent 提供持久记忆与版本化技能注册表**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "CloudLLM-ai/mentisdb 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-23", "2026-12-26"]
     y-axis "stars" 91 --> 95
     line [92, 93, 94, 94]
 ```
 
-2026-11-26 92 → 2026-12-25 94（+2）
+2026-11-27 92 → 2026-12-26 94（+2）
 
 
 ---

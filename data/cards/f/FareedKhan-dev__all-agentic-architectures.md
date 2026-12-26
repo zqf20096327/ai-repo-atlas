@@ -1,6 +1,6 @@
 # FareedKhan-dev/all-agentic-architectures
 
-⭐ 4,807 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-agentic-architectures) · [官网](https://fareedkhan-dev.github.io/all-agentic-architectures/) · 个人维护
+⭐ 4,810 · Jupyter Notebook · MIT · 推送 2026-11-16 · [GitHub](https://github.com/FareedKhan-dev/all-agentic-architectures) · [官网](https://fareedkhan-dev.github.io/all-agentic-architectures/) · 个人维护
 
 **面向开发者的 36 种 agentic AI 架构可运行库与教材**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FareedKhan-dev/all-agentic-architectures 星数(近 17 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 4769 --> 4810
-    line [4772, 4774, 4775, 4779, 4782, 4781, 4784, 4788, 4789, 4791, 4790, 4792, 4798, 4800, 4804, 4806, 4807]
+    title "FareedKhan-dev/all-agentic-architectures 星数(近 18 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4769 --> 4813
+    line [4772, 4774, 4775, 4779, 4782, 4781, 4784, 4788, 4789, 4791, 4790, 4792, 4798, 4800, 4804, 4806, 4807, 4810]
 ```
 
-2026-11-26 4,772 → 2026-12-25 4,807（+35）
+2026-11-27 4,772 → 2026-12-26 4,810（+38）
 
 
 ---

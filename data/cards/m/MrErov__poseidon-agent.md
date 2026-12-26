@@ -1,6 +1,6 @@
 # MrErov/poseidon-agent
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MrErov/poseidon-agent) · [官网](https://poseidon-agent.apposters.com/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MrErov/poseidon-agent) · [官网](https://poseidon-agent.apposters.com/) · 个人维护
 
 **本地 CLI 元框架：给编码 Agent 加六阶段流程与审计门**
 
@@ -40,6 +40,18 @@
 > L21: **Status: Alpha (v4.7.0), under active development.** Poseidon Agent is an early-stage, self-hosted CLI for develop
 > L60: - **Agent orchestrators and LLM frameworks** are for running or building multi-agent systems. Poseidon is a local C
 > L80: - **Six executor backends with different prerequisites.** `claude-code` uses the local `claude` CLI; `codex` uses `
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrErov/poseidon-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

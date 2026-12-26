@@ -1,6 +1,6 @@
 # NiuTrans/RL-without-Tears
 
-⭐ 59 · HTML · 推送 2026-09-28 · [GitHub](https://github.com/NiuTrans/RL-without-Tears) · [官网](https://niutrans.github.io/RL-without-Tears/) · 组织维护
+⭐ 60 · HTML · 推送 2026-09-28 · [GitHub](https://github.com/NiuTrans/RL-without-Tears) · [官网](https://niutrans.github.io/RL-without-Tears/) · 组织维护
 
 **面向 LLM 研究者的强化学习入门教程论文（含分章 PDF 与网站）**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "NiuTrans/RL-without-Tears 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 54 --> 60
-    line [55, 59, 59]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 54 --> 61
+    line [55, 59, 60]
 ```
 
-2026-11-26 55 → 2026-12-25 59（+4）
+2026-11-27 55 → 2026-12-26 60（+5）
 
 
 ---

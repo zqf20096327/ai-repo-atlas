@@ -1,6 +1,6 @@
 # VishalRaut2106/mitra
 
-⭐ 14 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/VishalRaut2106/mitra) · [官网](https://bolomitra.vercel.app/) · 个人维护
+⭐ 15 · JavaScript · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/VishalRaut2106/mitra) · [官网](https://bolomitra.vercel.app/) · 个人维护
 
 **语音控制 Windows/macOS/Linux 桌面的开源助手，支持印地语/英语**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "VishalRaut2106/mitra 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 8 --> 15
-    line [9, 11, 13, 14, 14]
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 8 --> 16
+    line [9, 11, 13, 14, 15]
 ```
 
-2026-12-19 9 → 2026-12-25 14（+5）
+2026-12-19 9 → 2026-12-26 15（+6）
 
 
 ---

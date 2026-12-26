@@ -1,6 +1,6 @@
 # lanlan0811/FlowTask
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lanlan0811/FlowTask) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lanlan0811/FlowTask) · 个人维护 · 中文 README
 
 **给 AI 编程开发者：本地优先的多 Agent 任务调度与验收交付中心**
 
@@ -40,6 +40,18 @@
 > L25: 简程 FlowTask 是一款本地优先的 Windows 桌面任务调度中心。它把「想法 → 需求 → 任务树 → 外部 AI 执行 → 双层验收 → 问题闭环 → 交付门禁」串成一条可审计、可回滚、可追溯的链路：你负责目标、决策与
 > L123: FlowTask 提供本地 REST 与 MCP（`stdio` / Streamable HTTP）。MCP 固定为 8 个工具：
 > L138: 在桌面端「MCP 配置」页可生成 `stdio` 与 Streamable HTTP 两种配置，并一键接入 Trae CN、DSH、Codex（ChatGPT）及其 `flowtask` Skill：
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lanlan0811/FlowTask 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-25 7 → 2026-12-26 7（+0）
 
 
 ---

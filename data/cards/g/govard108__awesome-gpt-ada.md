@@ -1,6 +1,6 @@
 # govard108/awesome-gpt-ada
 
-⭐ 4 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
+⭐ 4 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
 
 **GPT-Ada 相关公告、访问渠道、基准与讨论的清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "govard108/awesome-gpt-ada 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

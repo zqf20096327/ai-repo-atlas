@@ -45,12 +45,12 @@ AAAI 2023 论文《Estimating Reflectance Layer from A Single Image: Integrating
 ```mermaid
 xychart-beta
     title "YeyingLab/S-Aware-network 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 89 --> 91
     line [90, 90]
 ```
 
-2026-12-23 90 → 2026-12-25 90（+0）
+2026-12-23 90 → 2026-12-26 90（+0）
 
 
 ---

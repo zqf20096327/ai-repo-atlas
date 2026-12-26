@@ -1,6 +1,6 @@
 # Joanium/Joanium-Classic
 
-⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Joanium/Joanium-Classic) · [官网](https://www.joanium.com) · 组织维护
+⭐ 33 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Joanium/Joanium-Classic) · [官网](https://www.joanium.com) · 组织维护
 
 **本地优先的 AI 桌面助手：多模型聊天、定时自动化与后台 agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Joanium/Joanium-Classic 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-26 33 → 2026-12-25 33（+0）
+2026-11-27 33 → 2026-12-26 33（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # NVIDIA/cdf-anomalygen
 
-⭐ 23 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/cdf-anomalygen) · 组织维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/NVIDIA/cdf-anomalygen) · 组织维护
 
 **工业检测的少样本合成缺陷图像生成管线（基于扩散模型）**
 
@@ -46,12 +46,12 @@ NVIDIA Cosmos Data Factory 下的合成数据生成管线：给定洁净产品�
 ```mermaid
 xychart-beta
     title "NVIDIA/cdf-anomalygen 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-16", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 19 --> 24
-    line [20, 21, 22, 23, 23]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-16", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 19 --> 25
+    line [20, 21, 22, 23, 24]
 ```
 
-2026-11-26 20 → 2026-12-25 23（+3）
+2026-11-27 20 → 2026-12-26 24（+4）
 
 
 ---

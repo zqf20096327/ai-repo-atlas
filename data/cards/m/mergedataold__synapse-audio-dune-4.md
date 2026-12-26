@@ -1,6 +1,6 @@
 # mergedataold/synapse-audio-dune-4
 
-⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mergedataold/synapse-audio-dune-4) · [官网](https://mergedataold.github.io/synapse-audio-dune-4/) · 个人维护
+⭐ 270 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mergedataold/synapse-audio-dune-4) · [官网](https://mergedataold.github.io/synapse-audio-dune-4/) · 个人维护
 
 **面向声音设计师的 Synapse Audio Dune 4 使用参考页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mergedataold/synapse-audio-dune-4 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 35 --> 203
-    line [49, 189]
+    title "mergedataold/synapse-audio-dune-4 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 27 --> 292
+    line [49, 189, 270]
 ```
 
-2026-12-24 49 → 2026-12-25 189（+140）
+2026-12-24 49 → 2026-12-26 270（+221）
 
 
 ---

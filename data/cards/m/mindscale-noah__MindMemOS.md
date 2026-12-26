@@ -1,6 +1,6 @@
 # mindscale-noah/MindMemOS
 
-⭐ 906 · Python · 推送 2026-12-16 · [GitHub](https://github.com/mindscale-noah/MindMemOS) · [官网](https://mindmemos.cn) · 组织维护 · 中文 README
+⭐ 905 · Python · 推送 2026-12-16 · [GitHub](https://github.com/mindscale-noah/MindMemOS) · [官网](https://mindmemos.cn) · 组织维护 · 中文 README
 
 **为 AI agent 提供跨 agent 长期记忆存取的记忆操作系统层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "mindscale-noah/MindMemOS 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 903 --> 944
-    line [937, 938, 939, 941, 939, 911, 910, 911, 907, 906, 906]
+    title "mindscale-noah/MindMemOS 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 902 --> 944
+    line [938, 939, 941, 939, 911, 910, 911, 907, 906, 905]
 ```
 
-2026-11-26 937 → 2026-12-25 906（-31）
+2026-11-27 938 → 2026-12-26 905（-33）
 
 
 ---

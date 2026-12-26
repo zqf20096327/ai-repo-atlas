@@ -1,6 +1,6 @@
 # gutierrezje/diffowl
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gutierrezje/diffowl) · [官网](https://gutierrezje.github.io/diffowl/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gutierrezje/diffowl) · [官网](https://gutierrezje.github.io/diffowl/) · 个人维护
 
 **开发者终端里的本地 AI 代码评审 CLI：审查变更并跟踪发现**
 
@@ -45,12 +45,12 @@ DiffOwl 是一个命令行工具，针对 agent 或人编写的 Git 变更执行
 ```mermaid
 xychart-beta
     title "gutierrezje/diffowl 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

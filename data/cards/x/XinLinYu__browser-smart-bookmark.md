@@ -41,6 +41,18 @@
 > L42: - **All-in-one bookmark care** — Clean exact duplicates offline for free, optionally connect your own AI key (or lo
 > L104: - **AI Semantic Dedup (Optional)**: Connect your own AI provider to find different URLs that point to the same too
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XinLinYu/browser-smart-bookmark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-25 6 → 2026-12-26 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `25f309a2c3e3` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mowangniu340-eng/guanxing-agent
 
-⭐ 4 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mowangniu340-eng/guanxing-agent) · [官网](https://guanxing.damengmeng.us.ci) · 个人维护 · 中文 README
+⭐ 7 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mowangniu340-eng/guanxing-agent) · [官网](https://guanxing.damengmeng.us.ci) · 个人维护 · 中文 README
 
 **紫微斗数 AI 命理 Agent：确定性排盘+知识图谱溯源解读**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mowangniu340-eng/guanxing-agent 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 3 --> 5
-    line [4, 4]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 3 --> 8
+    line [4, 7]
 ```
 
-2026-12-21 4 → 2026-12-25 4（+0）
+2026-12-21 4 → 2026-12-26 7（+3）
 
 
 ---

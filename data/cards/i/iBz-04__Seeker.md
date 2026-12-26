@@ -1,6 +1,6 @@
 # iBz-04/Seeker
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/iBz-04/Seeker) · [官网](https://viralway.co) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/iBz-04/Seeker) · [官网](https://viralway.co) · 个人维护
 
 **深度研究助手：把粗略提问转为结构化答案或长报告**
 
@@ -45,12 +45,12 @@ Seeker 通过迭代式网络搜索、追问澄清与 LLM 综合生成研究产�
 ```mermaid
 xychart-beta
     title "iBz-04/Seeker 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 27 --> 29
-    line [28, 28]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 27 --> 30
+    line [28, 29]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 29（+1）
 
 
 ---

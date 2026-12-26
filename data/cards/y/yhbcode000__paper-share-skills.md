@@ -1,6 +1,6 @@
 # yhbcode000/paper-share-skills
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/yhbcode000/paper-share-skills) · [官网](https://blog.yhbcode000.tech/paper-share-skills/) · 个人维护 · 中文 README
+⭐ 57 · Python · Apache-2.0 · 推送 2026-08-12 · [GitHub](https://github.com/yhbcode000/paper-share-skills) · [官网](https://blog.yhbcode000.tech/paper-share-skills/) · 个人维护 · 中文 README
 
 **论文转 B 站讲解视频的 agent 技能套件（Claude Code/Codex/OMP）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yhbcode000/paper-share-skills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 53 --> 57
-    line [54, 56, 56]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 53 --> 58
+    line [54, 56, 57]
 ```
 
-2026-11-26 54 → 2026-12-25 56（+2）
+2026-11-27 54 → 2026-12-26 57（+3）
 
 
 ---

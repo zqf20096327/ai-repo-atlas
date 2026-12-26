@@ -1,6 +1,6 @@
 # kingsznhone/tonemap
 
-⭐ 4 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/kingsznhone/tonemap) · [官网](https://apps.microsoft.com/detail/9NBNGCPGL5B7) · 个人维护 · 中文 README
+⭐ 4 · C++ · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/kingsznhone/tonemap) · [官网](https://apps.microsoft.com/detail/9NBNGCPGL5B7) · 个人维护 · 中文 README
 
 **为音频工作者提供 GPU 频谱与母带分析的桌面工具及 CLI**
 
@@ -40,6 +40,18 @@
 > L6:  High-Performance GPU Audio Spectrogram, Mastering Analyzer &amp; AI-Ready Acoustic CLI
 > L72: Tonemap includes a native command-line engine sharing the exact same C++20 DSP core — giving multimodal AI agents, 
 > L88: |**GitHub Releases**|Windows Portable EXEs (GUI & CLI) · Linux x64 CLI Tarball|**100% free**, ~23 MB standalone sin
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "kingsznhone/tonemap 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
 
 
 ---

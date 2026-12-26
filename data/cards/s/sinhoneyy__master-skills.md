@@ -1,6 +1,6 @@
 # sinhoneyy/master-skills
 
-⭐ 19 · Python · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/sinhoneyy/master-skills) · [官网](https://master-skills-website.vercel.app) · 个人维护
+⭐ 19 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sinhoneyy/master-skills) · [官网](https://master-skills-website.vercel.app) · 个人维护
 
 **面向 Claude/Codex/Cursor 等 agent 的统一技能目录（2,658 条，15 域）**
 
@@ -44,13 +44,13 @@ AI agent 技能（SKILL.md 格式）聚合目录：收录 2,658 个去重技能�
 
 ```mermaid
 xychart-beta
-    title "sinhoneyy/master-skills 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-25"]
-    y-axis "stars" 15 --> 20
-    line [16, 17, 18, 19, 19]
+    title "sinhoneyy/master-skills 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-26"]
+    y-axis "stars" 16 --> 20
+    line [17, 18, 19, 19]
 ```
 
-2026-11-26 16 → 2026-12-25 19（+3）
+2026-11-27 17 → 2026-12-26 19（+2）
 
 
 ---

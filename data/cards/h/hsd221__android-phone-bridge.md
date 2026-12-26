@@ -1,6 +1,6 @@
 # hsd221/android-phone-bridge
 
-⭐ 52 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护 · 中文 README
+⭐ 53 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/hsd221/android-phone-bridge) · 个人维护 · 中文 README
 
 **给 AI Agent 提供低 Token、免 Root 的安卓手机 MCP 控制桥**
 
@@ -40,6 +40,18 @@
 > L5: **Let Claude Code, Cursor, or your own LLM see and control Android 11+ over Wi-Fi or 4G/5G — no root, no cloud relay
 > L109: > Streamable HTTP works directly in clients such as Cursor, Claude Code, and VS Code; replace the URL with `http:/
 > L143:     Agent["AI Agent / Harness"] -- "MCP (Streamable HTTP / stdio)" --> Bridge["Bridge Service (Node.js 22+)"]
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hsd221/android-phone-bridge 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 51 --> 54
+    line [52, 53]
+```
+
+2026-12-25 52 → 2026-12-26 53（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Niruthiya04/echomind-voice-assistant
 
-⭐ 163 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
+⭐ 164 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/Niruthiya04/echomind-voice-assistant) · 个人维护
 
 **本地优先的语音转录与 RAG 记忆问答桌面助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Niruthiya04/echomind-voice-assistant 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-25"]
+    x-axis ["2026-11-28", "2026-11-29", "2026-12-03", "2026-12-26"]
     y-axis "stars" 0 --> 229
-    line [16, 210, 163, 163]
+    line [16, 210, 163, 164]
 ```
 
-2026-11-28 16 → 2026-12-25 163（+147）
+2026-11-28 16 → 2026-12-26 164（+148）
 
 
 ---

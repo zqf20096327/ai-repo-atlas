@@ -1,6 +1,6 @@
 # fugue-project/fugue
 
-⭐ 2,170 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/fugue-project/fugue) · [官网](https://fugue-tutorials.readthedocs.io/) · 组织维护
+⭐ 2,171 · Python · Apache-2.0 · 推送 2026-11-12 · [GitHub](https://github.com/fugue-project/fugue) · [官网](https://fugue-tutorials.readthedocs.io/) · 组织维护
 
 **分布式计算统一接口：Python/Pandas/SQL 代码在 Spark/Dask/Ray 上运行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fugue-project/fugue 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 2167 --> 2171
-    line [2168, 2169, 2168, 2169, 2170, 2170]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-07", "2026-12-18", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 2167 --> 2172
+    line [2168, 2169, 2168, 2169, 2170, 2171]
 ```
 
-2026-11-26 2,168 → 2026-12-25 2,170（+2）
+2026-11-27 2,168 → 2026-12-26 2,171（+3）
 
 
 ---

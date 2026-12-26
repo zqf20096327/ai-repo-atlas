@@ -1,6 +1,6 @@
 # matthiasnordwig/pdf-struct-chunker
 
-⭐ 25 · Rust · MIT · 推送 2026-06-29 · [GitHub](https://github.com/matthiasnordwig/pdf-struct-chunker) · [官网](https://programmiere.de) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-06-29 · [GitHub](https://github.com/matthiasnordwig/pdf-struct-chunker) · [官网](https://programmiere.de) · 个人维护
 
 **纯 Rust 的无 LLM 版面感知 PDF 分块库，服务 RAG**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "matthiasnordwig/pdf-struct-chunker 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 23 --> 26
-    line [24, 25, 25]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 23 --> 27
+    line [24, 25, 26]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 26（+2）
 
 
 ---

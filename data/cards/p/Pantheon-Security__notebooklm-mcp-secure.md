@@ -45,12 +45,12 @@ NotebookLM MCP 服务器（PleasePrompto/notebooklm-mcp 的安全加固分支，
 ```mermaid
 xychart-beta
     title "Pantheon-Security/notebooklm-mcp-secure 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
     y-axis "stars" 86 --> 89
     line [88, 87, 87]
 ```
 
-2026-11-26 88 → 2026-12-25 87（-1）
+2026-11-27 88 → 2026-12-26 87（-1）
 
 
 ---

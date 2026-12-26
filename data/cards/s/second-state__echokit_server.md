@@ -45,13 +45,13 @@ EchoKit Server 是 EchoKit 设备与 AI 服务之间的中心组件，通过 Web
 
 ```mermaid
 xychart-beta
-    title "second-state/echokit_server 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 588 --> 592
-    line [591, 590, 589, 590, 590]
+    title "second-state/echokit_server 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 588 --> 591
+    line [590, 589, 590, 590]
 ```
 
-2026-11-26 591 → 2026-12-25 590（-1）
+2026-11-27 590 → 2026-12-26 590（+0）
 
 
 ---

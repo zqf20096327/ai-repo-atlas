@@ -1,6 +1,6 @@
 # huggingface/evaluate
 
-⭐ 2,500 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/evaluate) · [官网](https://huggingface.co/docs/evaluate) · 组织维护
+⭐ 2,501 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/huggingface/evaluate) · [官网](https://huggingface.co/docs/evaluate) · 组织维护
 
 **机器学习模型与数据集的评测指标库**
 
@@ -44,13 +44,13 @@ Hugging Face 维护的评测库：提供数十种现成指标实现（覆盖 NLP
 
 ```mermaid
 xychart-beta
-    title "huggingface/evaluate 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 2496 --> 2501
-    line [2498, 2497, 2499, 2497, 2498, 2500]
+    title "huggingface/evaluate 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2496 --> 2502
+    line [2498, 2497, 2499, 2497, 2498, 2500, 2501]
 ```
 
-2026-11-26 2,498 → 2026-12-25 2,500（+2）
+2026-11-27 2,498 → 2026-12-26 2,501（+3）
 
 
 ---

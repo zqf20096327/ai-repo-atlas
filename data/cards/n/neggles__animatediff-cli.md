@@ -1,6 +1,6 @@
 # neggles/animatediff-cli
 
-⭐ 272 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/neggles/animatediff-cli) · 个人维护
+⭐ 273 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/neggles/animatediff-cli) · 个人维护
 
 **AnimateDiff 视频/动画生成的命令行工具，降低显存占用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "neggles/animatediff-cli 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 271 --> 273
-    line [272, 272]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 271 --> 274
+    line [272, 273]
 ```
 
-2026-11-26 272 → 2026-12-25 272（+0）
+2026-11-27 272 → 2026-12-26 273（+1）
 
 
 ---

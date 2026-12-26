@@ -1,6 +1,6 @@
 # janosh/diagrams
 
-⭐ 723 · Typst · MIT · 推送 2026-12-22 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
+⭐ 724 · Typst · MIT · 推送 2026-12-25 · [GitHub](https://github.com/janosh/diagrams) · [官网](https://janosh.github.io/diagrams) · 个人维护
 
 **物理/化学/机器学习概念的 TikZ/CeTZ 科学插图集**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "janosh/diagrams 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 715 --> 724
-    line [716, 717, 718, 719, 721, 722, 723, 723]
+    title "janosh/diagrams 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 716 --> 725
+    line [717, 718, 719, 721, 722, 723, 724]
 ```
 
-2026-11-26 716 → 2026-12-25 723（+7）
+2026-11-27 717 → 2026-12-26 724（+7）
 
 
 ---

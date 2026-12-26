@@ -1,6 +1,6 @@
 # quantbelt/jupyter-quant
 
-⭐ 247 · Shell · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/quantbelt/jupyter-quant) · 个人维护
+⭐ 247 · Shell · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/quantbelt/jupyter-quant) · 个人维护
 
 **Docker 化的 Jupyter 量化研究环境，预装量化与统计包**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "quantbelt/jupyter-quant 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 246 --> 248
     line [247, 247]
 ```
 
-2026-11-26 247 → 2026-12-25 247（+0）
+2026-11-27 247 → 2026-12-26 247（+0）
 
 
 ---

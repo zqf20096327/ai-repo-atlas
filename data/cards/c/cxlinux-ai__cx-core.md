@@ -1,6 +1,6 @@
 # cxlinux-ai/cx-core
 
-⭐ 86 · Makefile · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
+⭐ 86 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/cxlinux-ai/cx-core) · [官网](https://cxlinux.ai/) · 组织维护
 
 **AI-native Linux 终端：自然语言完成 Ubuntu/Debian 系统管理**
 
@@ -45,13 +45,13 @@ CX Linux 提供 cx-terminal 智能终端与 CLI，让 Ubuntu/Debian 用户以自
 
 ```mermaid
 xychart-beta
-    title "cxlinux-ai/cx-core 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 81 --> 87
-    line [82, 83, 84, 85, 86, 86]
+    title "cxlinux-ai/cx-core 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 82 --> 87
+    line [83, 84, 85, 86, 86]
 ```
 
-2026-11-26 82 → 2026-12-25 86（+4）
+2026-11-27 83 → 2026-12-26 86（+3）
 
 
 ---

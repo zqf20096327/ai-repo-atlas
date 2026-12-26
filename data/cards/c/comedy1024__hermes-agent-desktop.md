@@ -1,6 +1,6 @@
 # comedy1024/hermes-agent-desktop
 
-⭐ 13 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/comedy1024/hermes-agent-desktop) · 个人维护 · 中文 README
+⭐ 13 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/comedy1024/hermes-agent-desktop) · 个人维护 · 中文 README
 
 **将 Hermes Agent 与 WebUI 打包进浏览器可访问的 Linux KDE 桌面 Docker 镜像**
 
@@ -50,12 +50,12 @@
 ```mermaid
 xychart-beta
     title "comedy1024/hermes-agent-desktop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 12 --> 14
     line [13, 13]
 ```
 
-2026-11-26 13 → 2026-12-25 13（+0）
+2026-11-27 13 → 2026-12-26 13（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # plll4zzx/Awesome-LLM-Watermark
 
-⭐ 72 · 推送 2026-03-30 · [GitHub](https://github.com/plll4zzx/Awesome-LLM-Watermark) · 个人维护
+⭐ 71 · 推送 2026-03-30 · [GitHub](https://github.com/plll4zzx/Awesome-LLM-Watermark) · 个人维护
 
 **LLM 水印论文清单：覆盖水印、攻击与检测研究**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "plll4zzx/Awesome-LLM-Watermark 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 71 --> 73
-    line [72, 72]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 70 --> 73
+    line [72, 71]
 ```
 
-2026-11-26 72 → 2026-12-25 72（+0）
+2026-11-27 72 → 2026-12-26 71（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # CarlosCaPe/octorato
 
-⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/CarlosCaPe/octorato) · [官网](https://www.dataqbs.com/octorato) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CarlosCaPe/octorato) · [官网](https://www.dataqbs.com/octorato) · 个人维护
 
 **给 AI 编程助手提供持久记忆与规则约束的纯文本 Agent OS**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "CarlosCaPe/octorato 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-19", "2026-12-26"]
     y-axis "stars" 17 --> 22
     line [18, 19, 20, 21, 21]
 ```
 
-2026-11-26 18 → 2026-12-25 21（+3）
+2026-11-27 18 → 2026-12-26 21（+3）
 
 
 ---

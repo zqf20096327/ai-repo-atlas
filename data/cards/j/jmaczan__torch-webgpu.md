@@ -1,6 +1,6 @@
 # jmaczan/torch-webgpu
 
-⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
+⭐ 29 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jmaczan/torch-webgpu) · [官网](https://torch-webgpu.maczan.pl) · 个人维护
 
 **给 PyTorch 提供 WebGPU 设备后端，在 GPU 上跑 LLM**
 
@@ -46,12 +46,12 @@ PyTorch 的 out-of-tree 后端，通过 import 注册 "webgpu" 设备，提供 W
 ```mermaid
 xychart-beta
     title "jmaczan/torch-webgpu 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-18", "2026-12-26"]
     y-axis "stars" 26 --> 30
     line [27, 28, 29, 29]
 ```
 
-2026-11-26 27 → 2026-12-25 29（+2）
+2026-11-27 27 → 2026-12-26 29（+2）
 
 
 ---

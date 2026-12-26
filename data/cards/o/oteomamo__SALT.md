@@ -1,6 +1,6 @@
 # oteomamo/SALT
 
-⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/oteomamo/SALT) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oteomamo/SALT) · 个人维护
 
 **给开发者提供长上下文压缩的显著性感知词汇树库**
 
@@ -46,12 +46,12 @@ SALT 在文档送入语言模型前将其压缩为固定规模的纯文本提示
 ```mermaid
 xychart-beta
     title "oteomamo/SALT 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

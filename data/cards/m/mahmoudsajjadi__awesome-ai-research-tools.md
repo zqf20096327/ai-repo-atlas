@@ -1,6 +1,6 @@
 # mahmoudsajjadi/awesome-ai-research-tools
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 10 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-research-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-research-tools/) · 个人维护
 
 **科研人员的 AI 科研工具策展清单：文献、写作、复现**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mahmoudsajjadi/awesome-ai-research-tools 星数(近 5 点)"
-    x-axis ["2026-10-22", "2026-10-30", "2026-11-06", "2026-11-08", "2026-11-24"]
-    y-axis "stars" 2 --> 6
-    line [3, 4, 3, 5, 5]
+    x-axis ["2026-10-23", "2026-10-30", "2026-11-06", "2026-11-08", "2026-12-26"]
+    y-axis "stars" 2 --> 11
+    line [3, 4, 3, 5, 10]
 ```
 
-2026-10-22 3 → 2026-11-24 5（+2）
+2026-10-23 3 → 2026-12-26 10（+7）
 
 
 ---

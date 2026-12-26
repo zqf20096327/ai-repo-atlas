@@ -1,6 +1,6 @@
 # AqwamCreates/DataPredict
 
-⭐ 27 · Lua · 推送 2026-12-21 · [GitHub](https://github.com/AqwamCreates/DataPredict) · [官网](https://aqwamcreates.github.io/DataPredict/) · 个人维护
+⭐ 27 · Lua · 推送 2026-12-25 · [GitHub](https://github.com/AqwamCreates/DataPredict) · [官网](https://aqwamcreates.github.io/DataPredict/) · 个人维护
 
 **面向 Roblox/Lua 开发者的机器学习与强化学习模型库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AqwamCreates/DataPredict 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 27（+0）
 
 
 ---

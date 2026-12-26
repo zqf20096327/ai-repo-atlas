@@ -1,6 +1,6 @@
 # OshekharO/GPT-AI
 
-⭐ 46 · JavaScript · GPL-3.0 · 推送 2026-09-19 · [GitHub](https://github.com/OshekharO/GPT-AI) · [官网](https://gpt-ai-olive.vercel.app/) · 个人维护
+⭐ 47 · JavaScript · GPL-3.0 · 推送 2026-09-19 · [GitHub](https://github.com/OshekharO/GPT-AI) · [官网](https://gpt-ai-lovat.vercel.app/) · 个人维护
 
 **聚合 15 个免费聊天 API 的 Node.js 统一网关服务器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "OshekharO/GPT-AI 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 44 --> 47
-    line [45, 46, 46]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 44 --> 48
+    line [45, 46, 47]
 ```
 
-2026-11-26 45 → 2026-12-25 46（+1）
+2026-11-27 45 → 2026-12-26 47（+2）
 
 
 ---

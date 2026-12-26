@@ -1,6 +1,6 @@
 # p4inz-code/TextRepairo
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/p4inz-code/TextRepairo) · [官网](https://atharvapatil.tech) · 个人维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/p4inz-code/TextRepairo) · [官网](https://atharvapatil.tech) · 个人维护
 
 **本地离线文本修复工具：混乱多语言文本转清晰英文**
 
@@ -46,12 +46,12 @@ TextRepairo 是面向普通用户的桌面文本修复应用：将拼写错误�
 ```mermaid
 xychart-beta
     title "p4inz-code/TextRepairo 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-10 3 → 2026-12-25 3（+0）
+2026-12-10 3 → 2026-12-26 3（+0）
 
 
 ---

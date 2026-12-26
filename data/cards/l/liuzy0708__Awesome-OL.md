@@ -40,6 +40,18 @@
 > L11: Welcome to **Awesome-OL**, your comprehensive toolkit for **online learning strategies and classifiers**. This repo
 > L145: - In the project root directory, locate the file `classify.ipynb`, `regression.ipynb`, `drift_detection`. Within t
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "liuzy0708/Awesome-OL 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 28
+    line [27, 27]
+```
+
+2026-12-25 27 → 2026-12-26 27（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8013245e112a` · [字段定义](../../DATASET.md)*

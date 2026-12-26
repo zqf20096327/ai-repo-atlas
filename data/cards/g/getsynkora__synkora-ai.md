@@ -1,6 +1,6 @@
 # getsynkora/synkora-ai
 
-⭐ 65 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/getsynkora/synkora-ai) · [官网](https://synkora.ai) · 组织维护
+⭐ 65 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getsynkora/synkora-ai) · [官网](https://synkora.ai) · 组织维护
 
 **自托管 AI agent 平台：构建、部署并管理多渠道 AI 队友**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "getsynkora/synkora-ai 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 60 --> 66
-    line [61, 63, 64, 65, 65]
+    title "getsynkora/synkora-ai 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 62 --> 66
+    line [63, 64, 65, 65]
 ```
 
-2026-11-26 61 → 2026-12-25 65（+4）
+2026-11-27 63 → 2026-12-26 65（+2）
 
 
 ---

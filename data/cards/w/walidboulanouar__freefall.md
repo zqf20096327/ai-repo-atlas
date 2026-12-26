@@ -1,10 +1,10 @@
 # walidboulanouar/freefall
 
-⭐ 42,601 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
+⭐ 43,557 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/walidboulanouar/freefall) · [官网](freefall.run) · 个人维护
 
-**面向 Mac/Win/Linux 用户的语音+屏幕桌面自动化 agent**
+**macOS 语音+屏幕 agent：说话即让 AI 操作桌面**
 
-Freefall 是一款语音与屏幕 agent 桌面应用：把屏幕流与语音流交给规划模型，逐行生成命令（click/type/scroll 等）并在本机执行，快决策模型处理即时判断，每条命令经安全门控；常用指令（如 scroll down）走本地命令语法，无模型调用。模型可用 OpenAI、Anthropic、Gemini、OpenRouter 或本地 Ollama/LM Studio/vLLM。macOS 14+ Apple silicon 原生支持，Windows/Linux 处于 preview，未签名的 DMG 首次打开需手动放行。
+面向 Mac/Windows/Linux（后两者为 preview）的语音与屏幕 agent：把屏幕流与语音喂给规划模型逐条生成命令，快速决策模型处理简单判断，每条命令经安全闸门后在本地执行。以 vendor:model 字符串接入 OpenAI、Anthropic、Gemini、OpenRouter、Ollama、LM Studio、vLLM 等任意 OpenAI 兼容服务，适配层为薄 HTTP 客户端。提供菜单栏应用与 Python CLI；支持本地 Whisper 转写与 Dry-run/Guide 等输入模式。
 
 ## 筛选速览
 
@@ -20,39 +20,38 @@ Freefall 是一款语音与屏幕 agent 桌面应用：把屏幕流与语音流�
 
 ## 能力要点
 
-- 边说话边执行：屏幕流+语音流驱动规划模型逐行输出命令
-- 任意模型接入：vendor:model 字符串选择 OpenAI/Anthropic/Gemini/OpenRouter/Ollama/vLLM 等
-- 本地语音转写 whisper-local，多语言语音指令（zh/fr/de 等）
-- Esc 两次全停、dry-run 默认、安全门控与本地 JSONL 六项计时日志
+- 语音+屏幕双输入，边说话边执行，Esc 两下停止、触碰键鼠即暂停
+- 一个 vendor:model 字符串切换规划模型，无厂商 SDK、均为 HTTP 适配
+- 本地能力：本地 Whisper 语音转写、Ollama/LM Studio 本地模型、离线 Demo 模式
+- 发布产物附 SHA256SUMS、SBOM 与签名构建证明，安装前校验
 
 ## 适用场景
 
-- 说一句话让 agent 在屏幕上完成点击、输入、滚动操作
-- 本地 Ollama/Whisper 模型离线跑语音桌面助手
-- 通过 MCP 让 Claude Code/Cursor 等 agent 操作屏幕任务
+- 用语音让 agent 在桌面应用里完成点击、查找等操作
+- 全程使用本地模型与本地转写、数据不出本机的场景
+- 以 Dry-run/Guide 模式让 AI 只演示或讲解而不实际操作
 
 ## 场景标签
 
-`GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L9:  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.
-> L11:  Freefall in motion: you say what you want, and the Freefall companion flies to the right spot on screen and does i
-> L13: Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any 
+> L15: Freefall is a voice and screen agent for Mac, Windows and Linux (Windows and Linux in preview) that works with any 
+> L151: - **Any model.** One `vendor:model` string picks the planner: OpenAI, Anthropic, Gemini, OpenRouter, Ollama, LM St
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
-    title "walidboulanouar/freefall 星数(近 10 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 46703
-    line [1577, 10540, 24865, 29952, 33274, 35725, 38434, 40056, 41480, 42601]
+    title "walidboulanouar/freefall 星数(近 11 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 47755
+    line [1577, 10540, 24865, 29952, 33274, 35725, 38434, 40056, 41480, 42601, 43557]
 ```
 
-2026-12-16 1,577 → 2026-12-25 42,601（+41,024）
+2026-12-16 1,577 → 2026-12-26 43,557（+41,980）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `226a99887214` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `64554c6f6b3e` · [字段定义](../../DATASET.md)*

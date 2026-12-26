@@ -1,6 +1,6 @@
 # NHTanvir/awesome-ai-agents
 
-⭐ 4 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-agents) · 个人维护
+⭐ 6 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/NHTanvir/awesome-ai-agents) · 个人维护
 
 **自治 AI agent 与框架的策展清单：每周健康检查**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "NHTanvir/awesome-ai-agents 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "NHTanvir/awesome-ai-agents 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 4, 6]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 6（+3）
 
 
 ---

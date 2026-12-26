@@ -1,6 +1,6 @@
 # ai-glimpse/toyllm
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/ai-glimpse/toyllm) · [官网](https://ai-glimpse.github.io/toyllm/) · 个人维护
+⭐ 26 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ai-glimpse/toyllm) · [官网](https://ai-glimpse.github.io/toyllm/) · 个人维护
 
 **从零实现 GPT-2 的教学库：训练、生成与解码优化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ai-glimpse/toyllm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 25 --> 27
     line [26, 26]
 ```
 
-2026-11-26 26 → 2026-12-25 26（+0）
+2026-11-27 26 → 2026-12-26 26（+0）
 
 
 ---

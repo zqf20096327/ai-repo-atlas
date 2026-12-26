@@ -46,12 +46,12 @@ ACM CAIS '26 论文 'AgentStop: Terminating Local AI Agents Early to Save Energy
 ```mermaid
 xychart-beta
     title "brave-experiments/AgentStop 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
     y-axis "stars" 16 --> 19
     line [18, 17, 17]
 ```
 
-2026-11-26 18 → 2026-12-25 17（-1）
+2026-11-27 18 → 2026-12-26 17（-1）
 
 
 ---

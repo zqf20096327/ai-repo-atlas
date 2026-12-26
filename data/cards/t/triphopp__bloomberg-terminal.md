@@ -1,6 +1,6 @@
 # triphopp/bloomberg-terminal
 
-⭐ 10 · Python · 推送 2026-12-24 · [GitHub](https://github.com/triphopp/bloomberg-terminal) · 个人维护
+⭐ 11 · Python · 推送 2026-12-24 · [GitHub](https://github.com/triphopp/bloomberg-terminal) · 个人维护
 
 **本地自托管个人金融终端，多资产行情与研究一体化**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "triphopp/bloomberg-terminal 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-21 10 → 2026-12-25 10（+0）
+2026-12-21 10 → 2026-12-26 11（+1）
 
 
 ---

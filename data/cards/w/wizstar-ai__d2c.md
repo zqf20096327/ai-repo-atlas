@@ -1,6 +1,6 @@
 # wizstar-ai/d2c
 
-⭐ 9 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
+⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wizstar-ai/d2c) · [官网](https://d2c.baidu.com/) · 组织维护 · 中文 README
 
 **给 AI 编程助手用的 Figma 设计稿还原 React/Vue 组件的 Skill**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wizstar-ai/d2c 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "wizstar-ai/d2c 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 16
+    line [5, 9, 15]
 ```
 
-2026-12-23 5 → 2026-12-25 9（+4）
+2026-12-23 5 → 2026-12-26 15（+10）
 
 
 ---

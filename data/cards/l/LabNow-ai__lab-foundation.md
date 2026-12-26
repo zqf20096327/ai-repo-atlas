@@ -1,6 +1,6 @@
 # LabNow-ai/lab-foundation
 
-⭐ 42 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护
+⭐ 40 · Shell · BSD-3-Clause · 推送 2026-11-26 · [GitHub](https://github.com/LabNow-ai/lab-foundation) · [官网](https://labnow.ai) · 组织维护
 
 **为 Agent 运行时提供可复用容器镜像栈的底层项目**
 
@@ -47,12 +47,12 @@ LabNow 背后的容器镜像基础仓库，将操作系统依赖、语言运行�
 ```mermaid
 xychart-beta
     title "LabNow-ai/lab-foundation 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 39 --> 43
+    line [41, 42, 40]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 41 → 2026-12-26 40（-1）
 
 
 ---

@@ -1,6 +1,6 @@
 # dimivelev/droiddive-android
 
-⭐ 5 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dimivelev/droiddive-android) · 个人维护
+⭐ 6 · Kotlin · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dimivelev/droiddive-android) · 个人维护
 
 **Android 无障碍语音+屏幕 AI agent，说话即可操控手机**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dimivelev/droiddive-android 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 6
-    line [3, 5, 5]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 5, 6]
 ```
 
-2026-12-23 3 → 2026-12-25 5（+2）
+2026-12-23 3 → 2026-12-26 6（+3）
 
 
 ---

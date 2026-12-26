@@ -46,12 +46,12 @@ Alex 是构建在 Hermes Agent 执行内核之上的外贸销售 Agent profile�
 ```mermaid
 xychart-beta
     title "Xuxchloris/Alex 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 36 --> 38
     line [37, 37]
 ```
 
-2026-11-26 37 → 2026-12-25 37（+0）
+2026-11-27 37 → 2026-12-26 37（+0）
 
 
 ---

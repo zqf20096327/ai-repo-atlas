@@ -1,6 +1,6 @@
 # JackZhu001/Agentic-RAG-DocMind
 
-⭐ 18 · Python · 推送 2025-12-29 · [GitHub](https://github.com/JackZhu001/Agentic-RAG-DocMind) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向企业的 RAG 智能问答系统：混合检索+BGE重排+置信度过滤**
 

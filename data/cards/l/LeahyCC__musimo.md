@@ -1,6 +1,6 @@
 # LeahyCC/musimo
 
-⭐ 194 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
+⭐ 193 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LeahyCC/musimo) · [官网](https://musimo.app) · 个人维护
 
 **自托管音乐库：管理自有曲库并下载、播放**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LeahyCC/musimo 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 193 --> 201
-    line [196, 200, 199, 197, 195, 194]
+    title "LeahyCC/musimo 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 192 --> 201
+    line [196, 200, 199, 197, 195, 194, 193]
 ```
 
-2026-12-09 196 → 2026-12-25 194（-2）
+2026-12-09 196 → 2026-12-26 193（-3）
 
 
 ---

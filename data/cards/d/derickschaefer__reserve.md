@@ -1,6 +1,6 @@
 # derickschaefer/reserve
 
-⭐ 12 · Go · NOASSERTION · 推送 2026-10-08 · [GitHub](https://github.com/derickschaefer/reserve) · [官网](https://reservecli.dev) · 个人维护
+⭐ 12 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/derickschaefer/reserve) · [官网](https://reservecli.dev) · 个人维护
 
 **访问 FRED 经济数据的跨平台 CLI，输出可接入 LLM 流水线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "derickschaefer/reserve 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-23", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-21 11 → 2026-12-25 12（+1）
+2026-12-21 11 → 2026-12-26 12（+1）
 
 
 ---

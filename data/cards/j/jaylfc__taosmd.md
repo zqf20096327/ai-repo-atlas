@@ -1,6 +1,6 @@
 # jaylfc/taosmd
 
-⭐ 88 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
+⭐ 89 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jaylfc/taosmd) · 个人维护
 
 **本地离线运行的 AI agent 长期记忆系统：零损失归档+知识图谱检索**
 
@@ -47,12 +47,12 @@ Framework-agnostic 的本地记忆层，为各类 agent 提供持久记忆：所
 ```mermaid
 xychart-beta
     title "jaylfc/taosmd 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 84 --> 89
-    line [85, 86, 87, 88, 88]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-06", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 84 --> 90
+    line [85, 86, 87, 88, 89]
 ```
 
-2026-11-26 85 → 2026-12-25 88（+3）
+2026-11-27 85 → 2026-12-26 89（+4）
 
 
 ---

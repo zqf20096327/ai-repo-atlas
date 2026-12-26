@@ -1,6 +1,6 @@
 # Phineas1500/Onhand
 
-⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Phineas1500/Onhand) · [官网](https://useonhand.com) · 个人维护
+⭐ 38 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Phineas1500/Onhand) · [官网](https://useonhand.com) · 个人维护
 
 **浏览器 AI 阅读助手：在当前网页/PDF 上就地高亮答案**
 
@@ -46,12 +46,12 @@ Chrome/Firefox/Edge 浏览器扩展形式的上下文学习助手：用户在侧
 ```mermaid
 xychart-beta
     title "Phineas1500/Onhand 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-03", "2026-12-12", "2026-12-26"]
     y-axis "stars" 33 --> 39
     line [34, 35, 36, 37, 38, 38]
 ```
 
-2026-11-26 34 → 2026-12-25 38（+4）
+2026-11-27 34 → 2026-12-26 38（+4）
 
 
 ---

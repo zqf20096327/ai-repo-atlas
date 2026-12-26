@@ -1,6 +1,6 @@
 # Tony405-spec/Tony405-spec
 
-⭐ 25 · 推送 2026-12-24 · [GitHub](https://github.com/Tony405-spec/Tony405-spec) · 个人维护
+⭐ 25 · 推送 2026-12-25 · [GitHub](https://github.com/Tony405-spec/Tony405-spec) · 个人维护
 
 **数据科学学生的个人作品集主页：展示 ML 项目与竞赛成果**
 
@@ -44,12 +44,12 @@ Tony Kenga（内罗毕，数据科学应届本科生）的个人主页仓库，�
 ```mermaid
 xychart-beta
     title "Tony405-spec/Tony405-spec 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 25（+0）
 
 
 ---

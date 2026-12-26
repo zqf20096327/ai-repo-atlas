@@ -1,6 +1,6 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
+⭐ 48 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
 **给主播本地生成可直接发布的短视频切片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "utkualsir/sharkyclips 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-13", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 36 --> 49
     line [37, 38, 40, 41, 42, 43, 44, 45, 46, 47, 48, 48]
 ```
 
-2026-11-26 37 → 2026-12-25 48（+11）
+2026-11-27 37 → 2026-12-26 48（+11）
 
 
 ---

@@ -1,6 +1,6 @@
 # vibheksoni/UniClaudeProxy
 
-⭐ 64 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vibheksoni/UniClaudeProxy) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vibheksoni/UniClaudeProxy) · 个人维护
 
 **让 Claude Code 接入任意 LLM 后端的 API 转换代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "vibheksoni/UniClaudeProxy 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
     y-axis "stars" 62 --> 65
     line [63, 64, 64]
 ```
 
-2026-11-26 63 → 2026-12-25 64（+1）
+2026-11-27 63 → 2026-12-26 64（+1）
 
 
 ---

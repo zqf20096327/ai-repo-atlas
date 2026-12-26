@@ -1,6 +1,6 @@
 # raspoli/mlx-serve
 
-⭐ 24 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/raspoli/mlx-serve) · 个人维护
+⭐ 24 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/raspoli/mlx-serve) · 个人维护
 
 **Apple Silicon 本地推理服务器：热切换 MLX 模型并提供 OpenAI 兼容 API**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raspoli/mlx-serve 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
     y-axis "stars" 22 --> 25
     line [23, 24, 24]
 ```
 
-2026-11-26 23 → 2026-12-25 24（+1）
+2026-11-27 23 → 2026-12-26 24（+1）
 
 
 ---

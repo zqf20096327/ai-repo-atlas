@@ -1,6 +1,6 @@
 # MattiaIppoliti/ciele
 
-⭐ 234 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/MattiaIppoliti/ciele) · [官网](https://ciele.app) · 组织维护
+⭐ 234 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MattiaIppoliti/ciele) · [官网](https://ciele.app) · 组织维护
 
 **自托管的知识问答 AI 助手构建与运营平台**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "MattiaIppoliti/ciele 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-25"]
+    title "MattiaIppoliti/ciele 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-25", "2026-12-26"]
     y-axis "stars" 233 --> 248
-    line [237, 236, 246, 245, 247, 246, 237, 235, 234]
+    line [237, 236, 246, 245, 247, 246, 237, 235, 234, 234]
 ```
 
-2026-11-26 237 → 2026-12-25 234（-3）
+2026-11-27 237 → 2026-12-26 234（-3）
 
 
 ---

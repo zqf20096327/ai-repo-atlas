@@ -1,6 +1,6 @@
 # aakashg/pm-claude-skills
 
-⭐ 126 · MIT · 推送 2026-08-08 · [GitHub](https://github.com/aakashg/pm-claude-skills) · [官网](https://www.news.aakashg.com/p/steal-6-of-my-claude-skills) · 个人维护
+⭐ 127 · MIT · 推送 2026-08-08 · [GitHub](https://github.com/aakashg/pm-claude-skills) · [官网](https://www.news.aakashg.com/p/steal-6-of-my-claude-skills) · 个人维护
 
 **给产品经理的 5 个 Claude Code 技能包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aakashg/pm-claude-skills 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 116 --> 127
-    line [117, 118, 119, 120, 123, 124, 125, 126, 126]
+    title "aakashg/pm-claude-skills 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 117 --> 128
+    line [118, 119, 120, 123, 124, 125, 126, 127]
 ```
 
-2026-11-26 117 → 2026-12-25 126（+9）
+2026-11-27 118 → 2026-12-26 127（+9）
 
 
 ---

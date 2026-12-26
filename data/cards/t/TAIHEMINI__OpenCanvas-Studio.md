@@ -1,6 +1,6 @@
 # TAIHEMINI/OpenCanvas-Studio
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/TAIHEMINI/OpenCanvas-Studio) · 个人维护 · 中文 README
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-16 · [GitHub](https://github.com/TAIHEMINI/OpenCanvas-Studio) · 个人维护 · 中文 README
 
 **给设计师的全格式互转+AI 本地桌面设计工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TAIHEMINI/OpenCanvas-Studio 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-17", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-17 3 → 2026-12-25 3（+0）
+2026-12-17 3 → 2026-12-26 4（+1）
 
 
 ---

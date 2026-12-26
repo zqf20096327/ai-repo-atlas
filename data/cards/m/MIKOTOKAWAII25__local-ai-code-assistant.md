@@ -1,6 +1,6 @@
 # MIKOTOKAWAII25/local-ai-code-assistant
 
-⭐ 125 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/MIKOTOKAWAII25/local-ai-code-assistant) · 个人维护
+⭐ 125 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/MIKOTOKAWAII25/local-ai-code-assistant) · 个人维护
 
 **离线多模型桌面编程助手：本地编排多个开源模型辅助编码**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "MIKOTOKAWAII25/local-ai-code-assistant 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-22", "2026-12-26"]
     y-axis "stars" 124 --> 127
     line [126, 125, 125]
 ```
 
-2026-11-26 126 → 2026-12-25 125（-1）
+2026-11-27 126 → 2026-12-26 125（-1）
 
 
 ---

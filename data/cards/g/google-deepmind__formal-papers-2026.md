@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-2026
 
-⭐ 54 · Lean · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/formal-papers-2026) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ 55 · Lean · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google-deepmind/formal-papers-2026) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **DeepMind 2026 年数学与计算机论文的 Lean 4 形式化合集**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "google-deepmind/formal-papers-2026 星数(近 10 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 18 --> 57
-    line [21, 35, 43, 44, 49, 50, 51, 52, 53, 54]
+    title "google-deepmind/formal-papers-2026 星数(近 11 点)"
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16", "2026-12-19", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 58
+    line [21, 35, 43, 44, 49, 50, 51, 52, 53, 54, 55]
 ```
 
-2026-12-07 21 → 2026-12-25 54（+33）
+2026-12-07 21 → 2026-12-26 55（+34）
 
 
 ---

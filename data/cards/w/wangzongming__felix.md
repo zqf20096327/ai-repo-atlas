@@ -41,6 +41,18 @@
 > L32: After an alert lands in the group, Felix uses the **Cursor SDK on your machine** to read a local git worktree, anal
 > L45: - **Local analysis, reported results** — the Cursor SDK reads code in a local `main` worktree; Feishu only gets str
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "wangzongming/felix 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1507d0747071` · [字段定义](../../DATASET.md)*

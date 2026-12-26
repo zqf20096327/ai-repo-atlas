@@ -1,6 +1,6 @@
 # Straull/ChonkStream
 
-⭐ 3 · C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Straull/ChonkStream) · 个人维护
+⭐ 3 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Straull/ChonkStream) · 个人维护
 
 **让消费级 PC 在内存受限下本地运行 Mistral 5 Nano 的推理引擎**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Straull/ChonkStream 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

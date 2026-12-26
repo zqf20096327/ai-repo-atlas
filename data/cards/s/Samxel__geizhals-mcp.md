@@ -1,6 +1,6 @@
 # Samxel/geizhals-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Samxel/geizhals-mcp) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Samxel/geizhals-mcp) · 个人维护
 
 **让 AI 查询 Geizhals 价格数据的 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Samxel/geizhals-mcp 星数(近 4 点)"
-    x-axis ["2026-11-28", "2026-12-19", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-28", "2026-12-19", "2026-12-23", "2026-12-26"]
     y-axis "stars" 9 --> 13
     line [10, 11, 12, 12]
 ```
 
-2026-11-28 10 → 2026-12-25 12（+2）
+2026-11-28 10 → 2026-12-26 12（+2）
 
 
 ---

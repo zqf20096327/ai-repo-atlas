@@ -1,6 +1,6 @@
 # raiyan-mahmud-git/dhaka-pm25-forecaster
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/raiyan-mahmud-git/dhaka-pm25-forecaster) · [官网](https://dhaka-air-forecast.streamlit.app/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/raiyan-mahmud-git/dhaka-pm25-forecaster) · [官网](https://dhaka-air-forecast.streamlit.app/) · 个人维护
 
 **为达卡居民提供未来24/48小时PM2.5逐时预报的机器学习应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "raiyan-mahmud-git/dhaka-pm25-forecaster 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 3（+0）
 
 
 ---

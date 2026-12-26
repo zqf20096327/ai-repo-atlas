@@ -1,6 +1,6 @@
 # Aegis-plus/SillyTavern-Android
 
-⭐ 57 · Java · ISC · 推送 2026-02-03 · [GitHub](https://github.com/Aegis-plus/SillyTavern-Android) · 个人维护
+⭐ 58 · Java · ISC · 推送 2026-02-03 · [GitHub](https://github.com/Aegis-plus/SillyTavern-Android) · 个人维护
 
 **自托管 SillyTavern 的 Android WebView 启动器**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "Aegis-plus/SillyTavern-Android 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 56 --> 58
-    line [57, 57]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 56 --> 59
+    line [57, 58]
 ```
 
-2026-11-26 57 → 2026-12-25 57（+0）
+2026-11-27 57 → 2026-12-26 58（+1）
 
 
 ---

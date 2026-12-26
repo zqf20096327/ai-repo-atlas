@@ -1,6 +1,6 @@
 # fathomise/MailFathom
 
-⭐ 23 · C# · AGPL-3.0 · 推送 2026-11-25 · [GitHub](https://github.com/fathomise/MailFathom) · [官网](https://fathomise.github.io/MailFathom/) · 组织维护
+⭐ 23 · C# · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/fathomise/MailFathom) · [官网](https://fathomise.github.io/MailFathom/) · 组织维护
 
 **自托管 IMAP 邮件库：同步到自有 PostgreSQL 并经 MCP 服务 AI agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fathomise/MailFathom 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
     y-axis "stars" 21 --> 24
     line [22, 23, 23]
 ```
 
-2026-11-26 22 → 2026-12-25 23（+1）
+2026-11-27 22 → 2026-12-26 23（+1）
 
 
 ---

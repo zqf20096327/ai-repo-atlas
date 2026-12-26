@@ -1,6 +1,6 @@
 # hanlulong/overleaf-sync-now
 
-⭐ 21 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/overleaf-sync-now) · [官网](https://openecon.ai/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hanlulong/overleaf-sync-now) · [官网](https://openecon.ai/) · 个人维护
 
 **防止 Claude Code/Codex CLI 用过期本地副本覆盖 Overleaf 网页编辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hanlulong/overleaf-sync-now 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # emarco177/langgraph-course
 
-⭐ 769 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
+⭐ 770 · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/emarco177/langgraph-course) · [官网](https://www.udemy.com/course/langchain/) · 个人维护
 
 **面向开发者的 LangGraph 实战课程，动手构建生产级 LLM Agent**
 
@@ -44,13 +44,13 @@ Udemy 课程配套的实战代码仓库：每个分支是一个项目、每个 c
 
 ```mermaid
 xychart-beta
-    title "emarco177/langgraph-course 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 758 --> 770
-    line [759, 760, 762, 763, 764, 765, 766, 767, 768, 769, 769]
+    title "emarco177/langgraph-course 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 759 --> 771
+    line [760, 762, 763, 764, 765, 766, 767, 768, 769, 770]
 ```
 
-2026-11-26 759 → 2026-12-25 769（+10）
+2026-11-27 760 → 2026-12-26 770（+10）
 
 
 ---

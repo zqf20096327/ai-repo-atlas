@@ -40,6 +40,18 @@
 > L3: **AI can write a 3D animation, but it can't see it. Kinoform watches the result and tells the AI what went wrong, wh
 > L44: The agent gets five tools: `lint_scene`, `lint_page`, `fix_camera`, `storyboard` (the PNG contact sheet above, bad 
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nurikw3/kinoform 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-25 7 → 2026-12-26 7（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5edb05699984` · [字段定义](../../DATASET.md)*

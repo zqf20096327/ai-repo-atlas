@@ -1,6 +1,6 @@
 # MrLesk/codex-agents-composer
 
-⭐ 29 · TypeScript · MIT · 推送 2026-03-17 · [GitHub](https://github.com/MrLesk/codex-agents-composer) · 个人维护
+⭐ 29 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MrLesk/codex-agents-composer) · 个人维护
 
 **桌面应用：可视化管理 Codex agents 及其技能**
 
@@ -45,12 +45,12 @@ ElectroBun 桌面应用，为使用 OpenAI Codex CLI 的用户提供 agents 的�
 ```mermaid
 xychart-beta
     title "MrLesk/codex-agents-composer 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-25 29（+0）
+2026-11-27 29 → 2026-12-26 29（+0）
 
 
 ---

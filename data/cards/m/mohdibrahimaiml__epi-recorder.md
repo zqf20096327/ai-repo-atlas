@@ -1,6 +1,6 @@
 # mohdibrahimaiml/epi-recorder
 
-⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 个人维护
+⭐ 29 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mohdibrahimaiml/epi-recorder) · [官网](https://epilabs.org/) · 个人维护
 
 **为 AI agent 决策生成可离线验证的签名决策记录文件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mohdibrahimaiml/epi-recorder 星数(近 2 点)"
-    x-axis ["2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-29", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-29 29 → 2026-12-25 29（+0）
+2026-11-29 29 → 2026-12-26 29（+0）
 
 
 ---

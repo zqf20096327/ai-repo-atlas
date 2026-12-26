@@ -41,6 +41,18 @@ Ragmoss 是一个面向本地运行 LLM 的自托管 RAG 服务，通过 MCP 协
 > L15: `Ragmoss` is a small RAG service that AI agents (pi, Claude Code,
 > L20: It is built for people who run their own LLM locally and do not
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ragmoss/ragmoss 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9314197808a7` · [字段定义](../../DATASET.md)*

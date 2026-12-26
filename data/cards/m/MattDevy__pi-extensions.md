@@ -1,6 +1,6 @@
 # MattDevy/pi-extensions
 
-⭐ 170 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MattDevy/pi-extensions) · [官网](https://mattdevy.github.io/home) · 个人维护
+⭐ 171 · TypeScript · MIT · 推送 2026-10-18 · [GitHub](https://github.com/MattDevy/pi-extensions) · [官网](https://mattdevy.github.io/home) · 个人维护
 
 **Pi 编码代理扩展合集：持续学习、TDD、代码评审等**
 
@@ -44,13 +44,13 @@ TypeScript monorepo，收录 6 个面向 Pi 编码代理的扩展包，独立发
 
 ```mermaid
 xychart-beta
-    title "MattDevy/pi-extensions 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 159 --> 173
-    line [160, 161, 162, 167, 171, 170, 171, 172, 171, 170, 170]
+    title "MattDevy/pi-extensions 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-16", "2026-12-17", "2026-12-21", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 160 --> 173
+    line [161, 162, 167, 171, 170, 171, 172, 171, 170, 171]
 ```
 
-2026-11-26 160 → 2026-12-25 170（+10）
+2026-11-27 161 → 2026-12-26 171（+10）
 
 
 ---

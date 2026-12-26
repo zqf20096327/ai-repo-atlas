@@ -1,6 +1,6 @@
 # danvoronov/CodeWithLLM-Updates
 
-⭐ 36 · JavaScript · 推送 2026-12-22 · [GitHub](https://github.com/danvoronov/CodeWithLLM-Updates) · [官网](https://aicode.danvoronov.com) · 个人维护
+⭐ 36 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/danvoronov/CodeWithLLM-Updates) · [官网](https://aicode.danvoronov.com) · 个人维护
 
 **用 LLM 辅助编程的技巧与教程资源库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "danvoronov/CodeWithLLM-Updates 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-12", "2026-12-26"]
     y-axis "stars" 34 --> 38
     line [35, 36, 37, 36, 36]
 ```
 
-2026-11-26 35 → 2026-12-25 36（+1）
+2026-11-27 35 → 2026-12-26 36（+1）
 
 
 ---

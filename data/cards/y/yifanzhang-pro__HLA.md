@@ -44,12 +44,12 @@ HLA（Higher-order Linear Attention）的研究项目页面，介绍一种因果
 ```mermaid
 xychart-beta
     title "yifanzhang-pro/HLA 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 103 --> 105
     line [104, 104]
 ```
 
-2026-11-26 104 → 2026-12-25 104（+0）
+2026-11-27 104 → 2026-12-26 104（+0）
 
 
 ---

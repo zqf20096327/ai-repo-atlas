@@ -1,6 +1,6 @@
 # Google-Cloud-AI/agent-platform
 
-⭐ 349 · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/Google-Cloud-AI/agent-platform) · [官网](https://docs.cloud.google.com/gemini-enterprise-agent-platform) · 组织维护
+⭐ 350 · Apache-2.0 · 推送 2026-05-27 · [GitHub](https://github.com/Google-Cloud-AI/agent-platform) · [官网](https://docs.cloud.google.com/gemini-enterprise-agent-platform) · 组织维护
 
 **Gemini Enterprise Agent Platform 的代码示例与教程策展清单**
 
@@ -43,13 +43,13 @@ Google Cloud AI 组织维护的策展仓库，汇集在 Gemini Enterprise Agent 
 
 ```mermaid
 xychart-beta
-    title "Google-Cloud-AI/agent-platform 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 342 --> 350
-    line [343, 345, 346, 347, 348, 349, 349]
+    title "Google-Cloud-AI/agent-platform 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-06", "2026-12-10", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 344 --> 351
+    line [345, 346, 347, 348, 349, 350]
 ```
 
-2026-11-26 343 → 2026-12-25 349（+6）
+2026-11-27 345 → 2026-12-26 350（+5）
 
 
 ---

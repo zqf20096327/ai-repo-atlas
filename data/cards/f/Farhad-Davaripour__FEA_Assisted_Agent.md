@@ -1,6 +1,6 @@
 # Farhad-Davaripour/FEA_Assisted_Agent
 
-⭐ 30 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Farhad-Davaripour/FEA_Assisted_Agent) · [官网](https://farhad-davaripour.dev/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/Farhad-Davaripour/FEA_Assisted_Agent) · [官网](https://farhad-davaripour.dev/) · 个人维护
 
 **用 LLM agent 自动化 Abaqus 有限元仿真与参数化分析**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Farhad-Davaripour/FEA_Assisted_Agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-11-26 30 → 2026-12-25 30（+0）
+2026-11-27 30 → 2026-12-26 31（+1）
 
 
 ---

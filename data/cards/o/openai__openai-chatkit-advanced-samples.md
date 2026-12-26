@@ -1,6 +1,6 @@
 # openai/openai-chatkit-advanced-samples
 
-⭐ 679 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-chatkit-advanced-samples) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
+⭐ 680 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/openai/openai-chatkit-advanced-samples) · [官网](https://platform.openai.com/docs/guides/chatkit) · 组织维护
 
 **用 ChatKit SDK 构建对话式应用的开发者示例集**
 
@@ -45,12 +45,12 @@ OpenAI 提供的 ChatKit 进阶示例集合，每个示例由 React+Vite 前端�
 ```mermaid
 xychart-beta
     title "openai/openai-chatkit-advanced-samples 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 670 --> 680
-    line [671, 672, 673, 674, 675, 676, 678, 679, 677, 679]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 671 --> 681
+    line [672, 673, 674, 675, 676, 678, 679, 677, 679, 680]
 ```
 
-2026-11-26 671 → 2026-12-25 679（+8）
+2026-11-27 672 → 2026-12-26 680（+8）
 
 
 ---

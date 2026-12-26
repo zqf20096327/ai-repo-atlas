@@ -1,6 +1,6 @@
 # dongsheng123132/u-claw-linux
 
-⭐ 15 · PowerShell · MIT · 推送 2026-12-14 · [GitHub](https://github.com/dongsheng123132/u-claw-linux) · [官网](https://www.hequbing.com/projects/u-claw-linux) · 个人维护 · 中文 README
+⭐ 15 · PowerShell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dongsheng123132/u-claw-linux) · [官网](https://www.hequbing.com/projects/u-claw-linux) · 个人维护 · 中文 README
 
 **可启动 Linux AI 工作站 U 盘：插盘开机即用 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dongsheng123132/u-claw-linux 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 13 --> 16
     line [14, 15, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

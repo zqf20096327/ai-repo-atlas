@@ -1,6 +1,6 @@
 # 3h0ll7/scriptforge-ai
 
-⭐ 12 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/3h0ll7/scriptforge-ai) · [官网](https://scriptforgeaii.lovable.app) · 个人维护
+⭐ 13 · TypeScript · 推送 2026-11-16 · [GitHub](https://github.com/3h0ll7/scriptforge-ai) · [官网](https://scriptforgeaii.lovable.app) · 个人维护
 
 **为视频创作者把一个想法生成可拍摄脚本的网络应用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "3h0ll7/scriptforge-ai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 10 --> 13
-    line [11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 10 --> 14
+    line [11, 12, 13]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 13（+2）
 
 
 ---

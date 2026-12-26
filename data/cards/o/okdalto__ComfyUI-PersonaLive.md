@@ -40,6 +40,18 @@
 > L3: ComfyUI nodes for PersonaLive: portrait animation driven by an image or a video.
 > L64: Output: `generated_image` (IMAGE), one image or a batch of frames.
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/ComfyUI-PersonaLive 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 143 --> 145
+    line [144, 144]
+```
+
+2026-12-25 144 → 2026-12-26 144（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `23b460bf8547` · [字段定义](../../DATASET.md)*

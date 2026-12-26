@@ -41,6 +41,18 @@
 > L13: The left half of the window shows every layer as a grid of boxes, brighter for larger values. The right half is whe
 > L47: I trained the network on the MNIST dataset in Python and exported the weights as text files, which are in `Visualiz
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "okdalto/VisualizeMNIST 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 598 --> 600
+    line [599, 599]
+```
+
+2026-12-25 599 → 2026-12-26 599（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a3d9d44103b1` · [字段定义](../../DATASET.md)*

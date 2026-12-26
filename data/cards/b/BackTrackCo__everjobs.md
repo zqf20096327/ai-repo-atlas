@@ -1,6 +1,6 @@
 # BackTrackCo/everjobs
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
 
 **在 Claude Code 内运行的求职 agent：找职位、写申请、经你确认投递**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BackTrackCo/everjobs 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-23 4 → 2026-12-25 4（+0）
+2026-12-23 4 → 2026-12-26 4（+0）
 
 
 ---

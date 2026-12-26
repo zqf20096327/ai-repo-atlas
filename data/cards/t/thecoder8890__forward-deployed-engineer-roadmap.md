@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "thecoder8890/forward-deployed-engineer-roadmap 星数(近 4 点)"
-    x-axis ["2026-12-10", "2026-12-14", "2026-12-20", "2026-12-25"]
+    title "thecoder8890/forward-deployed-engineer-roadmap 星数(近 5 点)"
+    x-axis ["2026-12-10", "2026-12-14", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 96 --> 103
-    line [97, 100, 101, 102]
+    line [97, 100, 101, 102, 102]
 ```
 
-2026-12-10 97 → 2026-12-25 102（+5）
+2026-12-10 97 → 2026-12-26 102（+5）
 
 
 ---

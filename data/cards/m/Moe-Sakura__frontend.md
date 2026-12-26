@@ -1,6 +1,6 @@
 # Moe-Sakura/frontend
 
-⭐ 30 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Moe-Sakura/frontend) · [官网](https://www.searchgal.top) · 个人维护 · 中文 README
 
 **面向 Galgame 玩家的多站资源聚合搜索前端**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Moe-Sakura/frontend 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 27 --> 31
-    line [28, 29, 30, 30]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-06", "2026-12-26"]
+    y-axis "stars" 27 --> 32
+    line [28, 29, 30, 31]
 ```
 
-2026-11-26 28 → 2026-12-25 30（+2）
+2026-11-27 28 → 2026-12-26 31（+3）
 
 
 ---

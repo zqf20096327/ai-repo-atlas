@@ -1,6 +1,6 @@
 # cyanide-burnout/TurboJedi
 
-⭐ 50 · C++ · MIT · 推送 2026-12-12 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
+⭐ 50 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cyanide-burnout/TurboJedi) · 个人维护
 
 **给 Linux 运维的 journald TUI 日志查看器，内置 LLM 解释日志**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "cyanide-burnout/TurboJedi 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-17", "2026-12-26"]
     y-axis "stars" 47 --> 51
     line [48, 49, 50, 50]
 ```
 
-2026-11-26 48 → 2026-12-25 50（+2）
+2026-11-27 48 → 2026-12-26 50（+2）
 
 
 ---

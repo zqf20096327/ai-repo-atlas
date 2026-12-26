@@ -1,6 +1,6 @@
 # devloperdevesh/EnterpriseRAG-AI
 
-⭐ 18 · Python · Apache-2.0 · 推送 2026-09-15 · [GitHub](https://github.com/devloperdevesh/EnterpriseRAG-AI) · [官网](https://enterpriserag-ai.vercel.app) · 个人维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/devloperdevesh/EnterpriseRAG-AI) · [官网](https://enterpriserag-ai.vercel.app) · 个人维护
 
 **面向企业生产环境的 RAG 与 AI 负载安全治理基础设施平台**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "devloperdevesh/EnterpriseRAG-AI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AbdurrehmanSubhani/whatsapp-agents-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-10 4 → 2026-12-25 4（+0）
+2026-12-10 4 → 2026-12-26 4（+0）
 
 
 ---

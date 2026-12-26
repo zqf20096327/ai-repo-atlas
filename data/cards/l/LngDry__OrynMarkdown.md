@@ -1,6 +1,6 @@
 # LngDry/OrynMarkdown
 
-⭐ 3 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LngDry/OrynMarkdown) · 个人维护
+⭐ 3 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LngDry/OrynMarkdown) · 个人维护
 
 **SwiftUI 流式 Markdown/LaTeX 渲染库，为 LLM 聊天界面服务**
 
@@ -40,6 +40,18 @@
 > L6: A SwiftUI Markdown renderer for answers that are still being written. Feed it
 > L13: It was built for, and is used in, the Oryn app.
 > L207: OrynMarkdown draws the answers in Oryn, an iPhone app for chatting with
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LngDry/OrynMarkdown 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

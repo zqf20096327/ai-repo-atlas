@@ -1,6 +1,6 @@
 # AshwinUgale/muteval
 
-⭐ 15 · Python · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/AshwinUgale/muteval) · [官网](https://ashwinugale.github.io/muteval/) · 个人维护
+⭐ 16 · Python · Apache-2.0 · 推送 2026-10-04 · [GitHub](https://github.com/AshwinUgale/muteval) · [官网](https://ashwinugale.github.io/muteval/) · 个人维护
 
 **LLM 评测套件的变异测试工具：检验评测能否发现回归**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AshwinUgale/muteval 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 13 --> 16
-    line [14, 15, 15]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 13 --> 17
+    line [14, 15, 16]
 ```
 
-2026-11-26 14 → 2026-12-25 15（+1）
+2026-11-27 14 → 2026-12-26 16（+2）
 
 
 ---

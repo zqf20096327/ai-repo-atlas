@@ -1,6 +1,6 @@
 # vaibhavarora14/job-application-agent
 
-⭐ 192 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vaibhavarora14/job-application-agent) · [官网](https://jobappagent.com) · 个人维护
+⭐ 193 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vaibhavarora14/job-application-agent) · [官网](https://jobappagent.com) · 个人维护
 
 **AI 求职申请 agent：搜索职位并按你的规则代投与追踪**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "vaibhavarora14/job-application-agent 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 178 --> 193
-    line [179, 180, 181, 183, 185, 186, 187, 189, 191, 192, 192]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 178 --> 194
+    line [179, 180, 181, 183, 185, 186, 187, 189, 191, 192, 193]
 ```
 
-2026-11-26 179 → 2026-12-25 192（+13）
+2026-11-27 179 → 2026-12-26 193（+14）
 
 
 ---

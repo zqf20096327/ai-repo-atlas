@@ -43,12 +43,12 @@ learnbyexample 维护的 Python 学习资源合集，以 mdBook 生成的网页�
 ```mermaid
 xychart-beta
     title "learnbyexample/py_resources 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 180 --> 183
     line [181, 182, 182]
 ```
 
-2026-11-26 181 → 2026-12-25 182（+1）
+2026-11-27 181 → 2026-12-26 182（+1）
 
 
 ---

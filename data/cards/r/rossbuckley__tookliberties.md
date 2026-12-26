@@ -1,6 +1,6 @@
 # rossbuckley/tookliberties
 
-⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
 
 **审查 AI agent 提交的代码改动，捕捉未经请求的测试改写与 CI 关闭**
 
@@ -40,6 +40,18 @@
 > L5: **Finds the things an AI-written pull request changed that nobody asked for: rewritten test expectations, dropped ch
 > L11: One file. No dependencies. No account, no API key, and no model reading your code.
 > L89: It installs the agent skill, and hooks for Git and for the agents it finds on your machine. When the agent finishes
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rossbuckley/tookliberties 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 11
+    line [6, 10]
+```
+
+2026-12-25 6 → 2026-12-26 10（+4）
 
 
 ---

@@ -46,12 +46,12 @@ HazyResearch Next-Concept Modeling 方法的独立 MLX 实现：以整层并行�
 ```mermaid
 xychart-beta
     title "janmus1c/ncm-mlx 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

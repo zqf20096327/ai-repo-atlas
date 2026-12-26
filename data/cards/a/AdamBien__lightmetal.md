@@ -1,6 +1,6 @@
 # AdamBien/lightmetal
 
-⭐ 56 · Java · MIT · 推送 2026-12-13 · [GitHub](https://github.com/AdamBien/lightmetal) · 个人维护
+⭐ 56 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdamBien/lightmetal) · 个人维护
 
 **零依赖单 JAR 在 Apple Silicon 上跑 Metal LLM 推理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AdamBien/lightmetal 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 54 --> 57
     line [55, 56, 56]
 ```
 
-2026-11-26 55 → 2026-12-25 56（+1）
+2026-11-27 55 → 2026-12-26 56（+1）
 
 
 ---

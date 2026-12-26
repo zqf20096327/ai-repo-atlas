@@ -1,6 +1,6 @@
 # phuetz/code-buddy
 
-⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/phuetz/code-buddy) · [官网](https://phuetz.github.io/code-buddy/) · 个人维护
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/phuetz/code-buddy) · [官网](https://phuetz.github.io/code-buddy/) · 个人维护
 
 **终端本地优先的 AI 编码 agent，支持 64 个 LLM 提供方**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "phuetz/code-buddy 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 52 --> 55
     line [53, 54, 54]
 ```
 
-2026-11-26 53 → 2026-12-25 54（+1）
+2026-11-27 53 → 2026-12-26 54（+1）
 
 
 ---

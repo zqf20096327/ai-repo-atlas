@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "atcXiGua/ai-frontier-forge 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
+    title "atcXiGua/ai-frontier-forge 星数(近 3 点)"
+    x-axis ["2026-12-17", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-17 3 → 2026-12-25 4（+1）
+2026-12-17 3 → 2026-12-26 4（+1）
 
 
 ---

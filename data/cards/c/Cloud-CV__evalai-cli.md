@@ -1,6 +1,6 @@
 # Cloud-CV/evalai-cli
 
-⭐ 57 · Python · BSD-3-Clause · 推送 2026-06-14 · [GitHub](https://github.com/Cloud-CV/evalai-cli) · [官网](https://cli.eval.ai) · 组织维护
+⭐ 57 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/Cloud-CV/evalai-cli) · [官网](https://cli.eval.ai) · 组织维护
 
 **EvalAI 平台官方命令行工具：在终端使用评测平台**
 
@@ -44,12 +44,12 @@ EvalAI-CLI 是 EvalAI（AI 挑战赛/评测平台）的官方命令行工具，�
 ```mermaid
 xychart-beta
     title "Cloud-CV/evalai-cli 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 56 --> 58
     line [57, 57]
 ```
 
-2026-11-26 57 → 2026-12-25 57（+0）
+2026-11-27 57 → 2026-12-26 57（+0）
 
 
 ---

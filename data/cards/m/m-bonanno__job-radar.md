@@ -1,6 +1,6 @@
 # m-bonanno/job-radar
 
-⭐ 8 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/m-bonanno/job-radar) · [官网](https://m-bonanno.github.io/job-radar/) · 个人维护
+⭐ 8 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m-bonanno/job-radar) · [官网](https://m-bonanno.github.io/job-radar/) · 个人维护
 
 **意大利求职者的本地 AI 职位筛选推送工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "m-bonanno/job-radar 星数(近 5 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-17", "2026-12-26"]
     y-axis "stars" 2 --> 9
     line [3, 4, 7, 8, 8]
 ```
 
-2026-12-05 3 → 2026-12-25 8（+5）
+2026-12-05 3 → 2026-12-26 8（+5）
 
 
 ---

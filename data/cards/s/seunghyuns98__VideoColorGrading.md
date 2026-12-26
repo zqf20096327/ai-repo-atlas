@@ -1,6 +1,6 @@
 # seunghyuns98/VideoColorGrading
 
-⭐ 110 · Python · Apache-2.0 · 推送 2025-12-29 · [GitHub](https://github.com/seunghyuns98/VideoColorGrading) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **基于扩散模型的参考引导视频调色框架（ICCV 2025）**
 
@@ -11,7 +11,7 @@ ICCV 2025 论文的官方实现：给定参考图像与输入视频，通过扩�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

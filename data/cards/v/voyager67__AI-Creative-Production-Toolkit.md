@@ -1,6 +1,6 @@
 # voyager67/AI-Creative-Production-Toolkit
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/voyager67/AI-Creative-Production-Toolkit) · [官网](https://voyager67.github.io/AI-Creative-Production-Toolkit/) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-11-22 · [GitHub](https://github.com/voyager67/AI-Creative-Production-Toolkit) · [官网](https://voyager67.github.io/AI-Creative-Production-Toolkit/) · 个人维护
 
 **给创作者的 219 个 AI agent 技能与本地媒体工具包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "voyager67/AI-Creative-Production-Toolkit 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 17
-    line [3, 4, 5, 7, 15, 16, 16]
+    title "voyager67/AI-Creative-Production-Toolkit 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-13", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 3 --> 23
+    line [4, 5, 7, 15, 16, 22]
 ```
 
-2026-11-26 3 → 2026-12-25 16（+13）
+2026-11-27 4 → 2026-12-26 22（+18）
 
 
 ---

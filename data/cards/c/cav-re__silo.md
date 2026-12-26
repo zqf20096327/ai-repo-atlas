@@ -1,6 +1,6 @@
 # cav-re/silo
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cav-re/silo) · [官网](https://cav.re) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cav-re/silo) · [官网](https://cav.re) · 个人维护
 
 **在自有硬件上为零信任运行不可信代码提供 microVM 沙箱**
 
@@ -45,12 +45,12 @@ Cav Silo 是面向自有硬件的零信任 microVM 沙箱产品，用于隔离�
 ```mermaid
 xychart-beta
     title "cav-re/silo 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-26"]
     y-axis "stars" 18 --> 20
     line [19, 19]
 ```
 
-2026-12-19 19 → 2026-12-25 19（+0）
+2026-12-19 19 → 2026-12-26 19（+0）
 
 
 ---

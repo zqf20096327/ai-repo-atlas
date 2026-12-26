@@ -1,6 +1,6 @@
 # AkiKurisu/Next-Gen-Dialogue
 
-⭐ 117 · C# · 推送 2026-03-28 · [GitHub](https://github.com/AkiKurisu/Next-Gen-Dialogue) · [官网](https://deepwiki.com/AkiKurisu/Next-Gen-Dialogue/) · 个人维护 · 中文 README
+⭐ 116 · C# · 推送 2026-03-28 · [GitHub](https://github.com/AkiKurisu/Next-Gen-Dialogue) · [官网](https://deepwiki.com/AkiKurisu/Next-Gen-Dialogue/) · 个人维护 · 中文 README
 
 **面向 Unity 的 AI 辅助对话系统可视化设计器**
 
@@ -46,12 +46,12 @@ Unity 对话插件，提供节点式可视化编辑器构建对话树（Dialogue
 ```mermaid
 xychart-beta
     title "AkiKurisu/Next-Gen-Dialogue 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 116 --> 119
-    line [118, 117, 117]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 115 --> 119
+    line [118, 117, 116]
 ```
 
-2026-11-26 118 → 2026-12-25 117（-1）
+2026-11-27 118 → 2026-12-26 116（-2）
 
 
 ---

@@ -1,6 +1,6 @@
 # jangviktor-web/ye-tianshi-skill
 
-⭐ 13 · Python · CC-BY-SA-4.0 · 推送 2026-10-08 · [GitHub](https://github.com/jangviktor-web/ye-tianshi-skill) · [官网](https://jangviktor-web.github.io/ye-tianshi-skill/) · 个人维护 · 中文 README
+⭐ 14 · Python · CC-BY-SA-4.0 · 推送 2026-10-08 · [GitHub](https://github.com/jangviktor-web/ye-tianshi-skill) · [官网](https://jangviktor-web.github.io/ye-tianshi-skill/) · 个人维护 · 中文 README
 
 **中医学习者与 agent 用户：叶天士温病辨证知识技能包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "jangviktor-web/ye-tianshi-skill 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 9 --> 14
-    line [10, 11, 12, 13, 13]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 9 --> 15
+    line [10, 11, 12, 13, 14]
 ```
 
-2026-11-26 10 → 2026-12-25 13（+3）
+2026-11-27 10 → 2026-12-26 14（+4）
 
 
 ---

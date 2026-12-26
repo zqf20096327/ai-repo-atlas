@@ -1,6 +1,6 @@
 # Open-Ultron/OpenUltron
 
-⭐ 13 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Open-Ultron/OpenUltron) · [官网](https://github.com/Open-Ultron/OpenUltron/releases/download/ultron-v1.1.0/OpenUltron-v1.1.0.zip) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/Open-Ultron/OpenUltron) · [官网](https://github.com/Open-Ultron/OpenUltron/releases/download/ultron-v1.1.0/OpenUltron-v1.1.0.zip) · 个人维护
 
 **本地优先的声纹锁定桌面语音 AI 助手，带 WebGL2 HUD**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Open-Ultron/OpenUltron 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 15
-    line [3, 5, 6, 7, 8, 14, 13]
+    title "Open-Ultron/OpenUltron 星数(近 8 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 18
+    line [3, 5, 6, 7, 8, 14, 13, 17]
 ```
 
-2026-12-18 3 → 2026-12-25 13（+10）
+2026-12-18 3 → 2026-12-26 17（+14）
 
 
 ---

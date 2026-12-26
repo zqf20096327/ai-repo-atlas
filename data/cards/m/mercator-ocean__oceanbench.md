@@ -1,6 +1,6 @@
 # mercator-ocean/oceanbench
 
-⭐ 59 · Python · 推送 2026-12-24 · [GitHub](https://github.com/mercator-ocean/oceanbench) · 组织维护
+⭐ 59 · Python · 推送 2026-12-25 · [GitHub](https://github.com/mercator-ocean/oceanbench) · 组织维护
 
 **面向海洋预报系统的基准评测工具，对比参考数据与观测**
 
@@ -46,12 +46,12 @@ OceanBench 是 Mercator Ocean International 开发的基准评测库：将海洋
 ```mermaid
 xychart-beta
     title "mercator-ocean/oceanbench 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-13", "2026-12-26"]
     y-axis "stars" 56 --> 60
     line [57, 58, 59, 59]
 ```
 
-2026-11-26 57 → 2026-12-25 59（+2）
+2026-11-27 57 → 2026-12-26 59（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # AleksandarDamnjanovic/Forge-Node
 
-⭐ 11 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/AleksandarDamnjanovic/Forge-Node) · 个人维护
+⭐ 11 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AleksandarDamnjanovic/Forge-Node) · 个人维护
 
 **脚本化 AI 辅助的隐私优先智能家居自动化系统**
 
@@ -40,6 +40,18 @@
 
 > L15: Forge-Node is built for people who want their smart home — or factory, greenhouse, lab, or any other automated syst
 > L35: - AI `.fn` Script Guide (`fn_ai_guide.md`) — Compact specification you can feed to Gemini, Grok, ChatGPT, or any ot
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "AleksandarDamnjanovic/Forge-Node 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-25 11 → 2026-12-26 11（+0）
 
 
 ---

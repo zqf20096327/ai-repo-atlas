@@ -1,6 +1,6 @@
 # Mohamedelrefaie/CarCrashNet
 
-⭐ 41 · 推送 2026-08-03 · [GitHub](https://github.com/Mohamedelrefaie/CarCrashNet) · [官网](https://arxiv.org/abs/2605.07098) · 组织维护
+⭐ 43 · 推送 2026-08-03 · [GitHub](https://github.com/Mohamedelrefaie/CarCrashNet) · [官网](https://arxiv.org/abs/2605.07098) · 组织维护
 
 **结构碰撞仿真的大规模数据集与层级神经求解器基准**
 
@@ -46,12 +46,12 @@ MIT 与丰田研究院发布的汽车碰撞仿真基准项目：包含 15,567 �
 ```mermaid
 xychart-beta
     title "Mohamedelrefaie/CarCrashNet 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-09", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 38 --> 42
-    line [39, 40, 39, 41, 41]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-09", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 38 --> 44
+    line [39, 40, 39, 41, 43]
 ```
 
-2026-11-26 39 → 2026-12-25 41（+2）
+2026-11-27 39 → 2026-12-26 43（+4）
 
 
 ---

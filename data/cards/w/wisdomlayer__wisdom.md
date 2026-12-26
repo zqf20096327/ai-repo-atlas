@@ -1,6 +1,6 @@
 # wisdomlayer/wisdom
 
-⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
+⭐ 36 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wisdomlayer/wisdom) · [官网](https://wisdom.oqura.xyz) · 组织维护
 
 **记录编码 Agent 会话并链接文件变更来源的本地工具**
 
@@ -47,12 +47,12 @@ Wisdom 通过 hooks/扩展接收 Claude Code、Codex CLI 和 Pi 的会话事件�
 ```mermaid
 xychart-beta
     title "wisdomlayer/wisdom 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-05", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-05", "2026-12-26"]
     y-axis "stars" 34 --> 37
     line [35, 36, 36]
 ```
 
-2026-12-03 35 → 2026-12-25 36（+1）
+2026-12-03 35 → 2026-12-26 36（+1）
 
 
 ---

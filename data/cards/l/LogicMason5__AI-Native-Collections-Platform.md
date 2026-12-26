@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "LogicMason5/AI-Native-Collections-Platform 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 21 --> 24
-    line [22, 23, 23]
+    title "LogicMason5/AI-Native-Collections-Platform 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 22 --> 24
+    line [23, 23]
 ```
 
-2026-11-26 22 → 2026-12-25 23（+1）
+2026-11-27 23 → 2026-12-26 23（+0）
 
 
 ---

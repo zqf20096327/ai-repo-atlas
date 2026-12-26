@@ -1,6 +1,6 @@
 # microsoft/Tokenizer
 
-⭐ 218 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Tokenizer) · [官网](https://github.com/microsoft/Tokenizer/) · 组织维护
+⭐ 219 · C# · MIT · 推送 2026-12-09 · [GitHub](https://github.com/microsoft/Tokenizer) · [官网](https://github.com/microsoft/Tokenizer/) · 组织维护
 
 **面向 OpenAI LLM 的 BPE 分词器 TypeScript/.NET 实现**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Tokenizer 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 216 --> 219
-    line [217, 218, 217, 218, 218]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-18", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 216 --> 220
+    line [217, 218, 217, 218, 219]
 ```
 
-2026-11-26 217 → 2026-12-25 218（+1）
+2026-11-27 217 → 2026-12-26 219（+2）
 
 
 ---

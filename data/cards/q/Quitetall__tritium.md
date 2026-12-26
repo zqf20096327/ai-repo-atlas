@@ -1,6 +1,6 @@
 # Quitetall/tritium
 
-⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Quitetall/tritium) · [官网](https://docs.rs/tritium-core) · 个人维护
+⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Quitetall/tritium) · [官网](https://docs.rs/tritium-core) · 个人维护
 
 **三元权重模型推理与训练库，供开发者量化与本地运行 LLM**
 
@@ -46,12 +46,12 @@ Rust 编写的推理与训练基础设施：将稠密神经网络转换为 {-1,0
 ```mermaid
 xychart-beta
     title "Quitetall/tritium 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 28（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # aiinfra-store/aiinfra-store
 
-⭐ 3 · Shell · 推送 2026-12-21 · [GitHub](https://github.com/aiinfra-store/aiinfra-store) · [官网](https://github.com/aiinfra-store) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向大模型 Infra 工程师的 10 门课 350 讲付费课程体系**
 

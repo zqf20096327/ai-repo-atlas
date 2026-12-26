@@ -40,6 +40,18 @@
 > L10: `exordos/elementizer.json`. The repository contains the Exordos wrapping;
 > L18: exordos build -i ~/.ssh/id_rsa.pub -f
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "exordos/exordos_hermes-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `2a18557b51b6` · [字段定义](../../DATASET.md)*

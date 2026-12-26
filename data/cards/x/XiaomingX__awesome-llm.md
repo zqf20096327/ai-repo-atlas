@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "XiaomingX/awesome-llm 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 65 --> 68
-    line [66, 67, 67]
+    title "XiaomingX/awesome-llm 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 66 --> 68
+    line [67, 67]
 ```
 
-2026-11-26 66 → 2026-12-25 67（+1）
+2026-11-27 67 → 2026-12-26 67（+0）
 
 
 ---

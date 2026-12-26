@@ -1,6 +1,6 @@
 # Stepuuu/portfolio-daily-tracker
 
-⭐ 48 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Stepuuu/portfolio-daily-tracker) · 个人维护 · 中文 README
+⭐ 48 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Stepuuu/portfolio-daily-tracker) · 个人维护 · 中文 README
 
 **自托管投资交易记录与复盘工具，覆盖 A股/港股/美股**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Stepuuu/portfolio-daily-tracker 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 47 --> 49
     line [48, 48]
 ```
 
-2026-11-26 48 → 2026-12-25 48（+0）
+2026-11-27 48 → 2026-12-26 48（+0）
 
 
 ---

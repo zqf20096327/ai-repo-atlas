@@ -1,6 +1,6 @@
 # Huang-lab/figure-extractor
 
-⭐ 18 · Python · 推送 2025-12-29 · [GitHub](https://github.com/Huang-lab/figure-extractor) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **包装 PDFFigures 2.0 的图表提取服务：面向 RAG 流水线**
 

@@ -1,6 +1,6 @@
 # ngtiendong/Deskcheck
 
-⭐ 7 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ngtiendong/Deskcheck) · [官网](https://ngtiendong.github.io/Deskcheck/) · 个人维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ngtiendong/Deskcheck) · [官网](https://ngtiendong.github.io/Deskcheck/) · 个人维护 · 中文 README
 
 **投稿前 LaTeX 论文桌拒问题检查的命令行工具**
 
@@ -40,6 +40,18 @@
 
 > L3: **deskcheck is a command-line checker for LaTeX papers. It finds desk-reject problems before you submit to
 > L32: |`hidden`|White / tiny / transparent text and prompt injection aimed at LLM reviewers, in the LaTeX source|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "ngtiendong/Deskcheck 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 11
+    line [7, 10]
+```
+
+2026-12-25 7 → 2026-12-26 10（+3）
 
 
 ---

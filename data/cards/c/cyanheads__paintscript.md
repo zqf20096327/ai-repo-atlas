@@ -1,6 +1,6 @@
 # cyanheads/paintscript
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-13 · [GitHub](https://github.com/cyanheads/paintscript) · [官网](https://www.npmjs.com/package/paintscript) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cyanheads/paintscript) · [官网](https://www.npmjs.com/package/paintscript) · 个人维护
 
 **让 AI 模型用 JavaScript 脚本模拟真实颜料作画的引擎**
 
@@ -45,13 +45,13 @@ Paintscript 提供一个模拟画布，以 passage 为单位的 JavaScript 脚�
 
 ```mermaid
 xychart-beta
-    title "cyanheads/paintscript 星数(近 3 点)"
-    x-axis ["2026-11-27", "2026-12-20", "2026-12-25"]
+    title "cyanheads/paintscript 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 6
-    line [3, 4, 5]
+    line [3, 4, 5, 5]
 ```
 
-2026-11-27 3 → 2026-12-25 5（+2）
+2026-11-27 3 → 2026-12-26 5（+2）
 
 
 ---

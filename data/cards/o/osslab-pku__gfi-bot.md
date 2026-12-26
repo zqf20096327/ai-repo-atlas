@@ -1,6 +1,6 @@
 # osslab-pku/gfi-bot
 
-⭐ 58 · Python · GPL-3.0 · 推送 2026-04-21 · [GitHub](https://github.com/osslab-pku/gfi-bot) · [官网](https://gfibot.osslab-pku.org) · 组织维护 · 中文 README
+⭐ 59 · Python · GPL-3.0 · 推送 2026-04-21 · [GitHub](https://github.com/osslab-pku/gfi-bot) · [官网](https://gfibot.osslab-pku.org) · 组织维护 · 中文 README
 
 **给 GitHub 项目自动发现并标注 good first issue 的 ML 机器人**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "osslab-pku/gfi-bot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 57 --> 59
-    line [58, 58]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 57 --> 60
+    line [58, 59]
 ```
 
-2026-11-26 58 → 2026-12-25 58（+0）
+2026-11-27 58 → 2026-12-26 59（+1）
 
 
 ---

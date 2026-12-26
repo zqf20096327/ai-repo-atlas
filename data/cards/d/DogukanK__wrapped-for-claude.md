@@ -1,6 +1,6 @@
 # DogukanK/wrapped-for-claude
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/DogukanK/wrapped-for-claude) · [官网](https://wrapped.kurnaz.dev/) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DogukanK/wrapped-for-claude) · [官网](https://wrapped.kurnaz.dev/) · 个人维护
 
 **为 Claude 用户生成本年度使用数据回顾故事（Wrapped 风格）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "DogukanK/wrapped-for-claude 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-16 3 → 2026-12-25 3（+0）
+2026-12-16 3 → 2026-12-26 3（+0）
 
 
 ---

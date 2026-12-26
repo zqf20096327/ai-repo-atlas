@@ -1,6 +1,6 @@
 # google-deepmind/formal-papers-1500s
 
-⭐ 12 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-1500s) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
+⭐ 13 · Lean · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/google-deepmind/formal-papers-1500s) · [官网](https://google-deepmind.github.io/formal-papers/) · 组织维护
 
 **1500年代数学与计算机科学著作的 Lean 4 形式化库**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "google-deepmind/formal-papers-1500s 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 9 --> 13
-    line [10, 12, 12]
+    x-axis ["2026-12-14", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 9 --> 14
+    line [10, 12, 13]
 ```
 
-2026-12-14 10 → 2026-12-25 12（+2）
+2026-12-14 10 → 2026-12-26 13（+3）
 
 
 ---

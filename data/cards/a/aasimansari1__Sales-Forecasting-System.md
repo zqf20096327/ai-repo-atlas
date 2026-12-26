@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "aasimansari1/Sales-Forecasting-System 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 78 --> 83
-    line [79, 80, 81, 82, 82]
+    title "aasimansari1/Sales-Forecasting-System 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 79 --> 83
+    line [80, 81, 82, 82]
 ```
 
-2026-11-26 79 → 2026-12-25 82（+3）
+2026-11-27 80 → 2026-12-26 82（+2）
 
 
 ---

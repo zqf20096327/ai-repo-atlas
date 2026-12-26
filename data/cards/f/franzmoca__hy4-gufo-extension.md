@@ -1,6 +1,6 @@
 # franzmoca/hy4-gufo-extension
 
-⭐ 7 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/franzmoca/hy4-gufo-extension) · 个人维护
+⭐ 8 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/franzmoca/hy4-gufo-extension) · 个人维护
 
 **在 AMD Strix Halo 上本地运行腾讯 Hy4 Flash 模型的 Gufo 扩展**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "franzmoca/hy4-gufo-extension 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 5 --> 8
-    line [6, 7, 6, 7, 7]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 5 --> 9
+    line [6, 7, 6, 7, 8]
 ```
 
-2026-11-26 6 → 2026-12-25 7（+1）
+2026-11-27 6 → 2026-12-26 8（+2）
 
 
 ---

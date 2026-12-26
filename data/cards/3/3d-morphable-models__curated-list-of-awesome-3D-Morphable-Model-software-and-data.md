@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "3d-morphable-models/curated-list-of-awesome-3D-Morphable-Model-software-and-data 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 979 --> 981
     line [980, 980]
 ```
 
-2026-12-21 980 → 2026-12-25 980（+0）
+2026-12-21 980 → 2026-12-26 980（+0）
 
 
 ---

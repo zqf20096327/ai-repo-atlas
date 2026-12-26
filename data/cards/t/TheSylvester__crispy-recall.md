@@ -1,6 +1,6 @@
 # TheSylvester/crispy-recall
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/TheSylvester/crispy-recall) · [官网](https://recall.thesylvester.ca) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TheSylvester/crispy-recall) · [官网](https://recall.thesylvester.ca) · 个人维护
 
 **为 Claude Code/Codex 提供本地会话记录检索记忆**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "TheSylvester/crispy-recall 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

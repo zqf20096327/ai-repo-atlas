@@ -1,6 +1,6 @@
 # lufox-digital/claude-code-marketplace
 
-⭐ 100 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lufox-digital/claude-code-marketplace) · [官网](https://lufox-digital.github.io/claude-code-marketplace/) · 组织维护
+⭐ 101 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lufox-digital/claude-code-marketplace) · [官网](https://lufox-digital.github.io/claude-code-marketplace/) · 组织维护
 
 **面向 AI 编码 agent 的技能目录市场（40 条条目）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "lufox-digital/claude-code-marketplace 星数(近 4 点)"
-    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 97 --> 101
-    line [98, 99, 100, 100]
+    x-axis ["2026-12-05", "2026-12-09", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 97 --> 102
+    line [98, 99, 100, 101]
 ```
 
-2026-12-05 98 → 2026-12-25 100（+2）
+2026-12-05 98 → 2026-12-26 101（+3）
 
 
 ---

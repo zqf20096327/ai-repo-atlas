@@ -1,6 +1,6 @@
 # fancydirty/subtitle-scout
 
-⭐ 153 · TypeScript · AGPL-3.0 · 推送 2026-09-04 · [GitHub](https://github.com/fancydirty/subtitle-scout) · [官网](https://subtitlescout.com) · 个人维护 · 中文 README
+⭐ 152 · TypeScript · AGPL-3.0 · 推送 2026-09-04 · [GitHub](https://github.com/fancydirty/subtitle-scout) · [官网](https://subtitlescout.com) · 个人维护 · 中文 README
 
 **自托管字幕自动化系统：LLM agent 为媒体库匹配并安装字幕**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "fancydirty/subtitle-scout 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-22", "2026-12-26"]
     y-axis "stars" 149 --> 155
-    line [150, 151, 152, 153, 154, 153, 154, 153, 153]
+    line [150, 151, 152, 153, 154, 153, 154, 153, 152]
 ```
 
-2026-11-26 150 → 2026-12-25 153（+3）
+2026-11-27 150 → 2026-12-26 152（+2）
 
 
 ---

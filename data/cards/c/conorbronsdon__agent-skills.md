@@ -1,6 +1,6 @@
 # conorbronsdon/agent-skills
 
-⭐ 10 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conorbronsdon/agent-skills) · [官网](https://conorbronsdon.com/go/claude-code-skills) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/conorbronsdon/agent-skills) · [官网](https://conorbronsdon.com/go/claude-code-skills) · 个人维护
 
 **给编码 agent 安装即用的工作流技能文件集合**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "conorbronsdon/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # XTmingyue/wenfeng-skill
 
-⭐ 32 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/XTmingyue/wenfeng-skill) · 个人维护 · 中文 README
+⭐ 33 · MIT · 推送 2026-05-26 · [GitHub](https://github.com/XTmingyue/wenfeng-skill) · 个人维护 · 中文 README
 
 **从单本小说提炼叙事与文风规则、生成可复用写作 Skill 的蒸馏器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "XTmingyue/wenfeng-skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-15", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 27 --> 33
-    line [28, 29, 30, 31, 32, 32]
+    title "XTmingyue/wenfeng-skill 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-15", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 28 --> 34
+    line [29, 30, 31, 32, 33]
 ```
 
-2026-11-26 28 → 2026-12-25 32（+4）
+2026-11-27 29 → 2026-12-26 33（+4）
 
 
 ---

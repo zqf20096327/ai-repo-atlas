@@ -1,6 +1,6 @@
 # joker124zx/minimax-h3-qwen-comfyui-colab
 
-⭐ 28 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/joker124zx/minimax-h3-qwen-comfyui-colab) · 个人维护 · 中文 README
+⭐ 30 · Jupyter Notebook · 推送 2026-11-15 · [GitHub](https://github.com/joker124zx/minimax-h3-qwen-comfyui-colab) · 个人维护 · 中文 README
 
 **给内容创作者的单文件 Colab：一键云端部署 ComfyUI 跑视频/图像生成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "joker124zx/minimax-h3-qwen-comfyui-colab 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 9 --> 29
-    line [10, 21, 23, 24, 25, 26, 27, 28, 28]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 8 --> 32
+    line [10, 21, 23, 24, 25, 26, 27, 28, 30]
 ```
 
-2026-11-26 10 → 2026-12-25 28（+18）
+2026-11-27 10 → 2026-12-26 30（+20）
 
 
 ---

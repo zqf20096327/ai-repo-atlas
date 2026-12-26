@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tako-Research/TakoVM 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 89 --> 92
-    line [90, 91, 91]
+    title "Tako-Research/TakoVM 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 90 --> 92
+    line [91, 91]
 ```
 
-2026-11-26 90 → 2026-12-25 91（+1）
+2026-11-27 91 → 2026-12-26 91（+0）
 
 
 ---

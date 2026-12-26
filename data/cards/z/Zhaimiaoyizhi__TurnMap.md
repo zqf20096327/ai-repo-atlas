@@ -45,13 +45,13 @@ Chromium Manifest V3 浏览器扩展（Chrome/Edge），把当前 AI 网站会�
 
 ```mermaid
 xychart-beta
-    title "Zhaimiaoyizhi/TurnMap 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "Zhaimiaoyizhi/TurnMap 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 41 --> 44
-    line [43, 42]
+    line [43, 42, 42]
 ```
 
-2026-11-26 43 → 2026-12-25 42（-1）
+2026-11-27 43 → 2026-12-26 42（-1）
 
 
 ---

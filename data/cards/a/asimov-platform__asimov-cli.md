@@ -45,12 +45,12 @@ ASIMOV 平台的官方 CLI，用 Rust 编写。提供从 URL 抓取数据（自�
 ```mermaid
 xychart-beta
     title "asimov-platform/asimov-cli 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 27（+0）
 
 
 ---

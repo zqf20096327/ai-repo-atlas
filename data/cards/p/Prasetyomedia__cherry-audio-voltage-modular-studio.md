@@ -1,6 +1,6 @@
 # Prasetyomedia/cherry-audio-voltage-modular-studio
 
-⭐ 189 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio) · [官网](https://prasetyomedia.github.io/cherry-audio-voltage-modular-studio/) · 个人维护
+⭐ 268 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Prasetyomedia/cherry-audio-voltage-modular-studio) · [官网](https://prasetyomedia.github.io/cherry-audio-voltage-modular-studio/) · 个人维护
 
 **Windows 上的虚拟模块合成机架参考页与独立介绍**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "Prasetyomedia/cherry-audio-voltage-modular-studio 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 34 --> 203
-    line [48, 189]
+    title "Prasetyomedia/cherry-audio-voltage-modular-studio 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 26 --> 290
+    line [48, 189, 268]
 ```
 
-2026-12-24 48 → 2026-12-25 189（+141）
+2026-12-24 48 → 2026-12-26 268（+220）
 
 
 ---

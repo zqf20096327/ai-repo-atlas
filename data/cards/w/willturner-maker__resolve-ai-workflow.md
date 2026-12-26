@@ -1,6 +1,6 @@
 # willturner-maker/resolve-ai-workflow
 
-⭐ 47 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
 **把本地 LLM 接入 DaVinci Resolve 的脚本化后期工作站安装方案**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "willturner-maker/resolve-ai-workflow 星数(近 6 点)"
-    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 37 --> 48
-    line [38, 40, 45, 46, 47, 47]
+    x-axis ["2026-12-10", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 37 --> 49
+    line [38, 40, 45, 46, 47, 48]
 ```
 
-2026-12-10 38 → 2026-12-25 47（+9）
+2026-12-10 38 → 2026-12-26 48（+10）
 
 
 ---

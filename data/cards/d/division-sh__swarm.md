@@ -1,6 +1,6 @@
 # division-sh/swarm
 
-⭐ 26 · Go · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
+⭐ 26 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/division-sh/swarm) · [官网](https://www.division.sh) · 组织维护
 
 **为开发者运行自治多智能体系统的持久化状态机平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "division-sh/swarm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "division-sh/swarm 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 24 --> 27
-    line [25, 26]
+    line [25, 26, 26]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 26（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zernie/testbud
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zernie/testbud) · [官网](https://testbud.dev) · 个人维护
 
 **为 Claude Code 配置做 lint 与测试的 CLI 工具**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zernie/testbud 星数(近 5 点)"
-    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-13", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26"]
     y-axis "stars" 17 --> 23
     line [18, 20, 21, 22, 22]
 ```
 
-2026-12-13 18 → 2026-12-25 22（+4）
+2026-12-13 18 → 2026-12-26 22（+4）
 
 
 ---

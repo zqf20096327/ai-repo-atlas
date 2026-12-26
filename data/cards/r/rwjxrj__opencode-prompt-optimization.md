@@ -40,6 +40,18 @@
 > L23: **opencode-prompt-optimization** is a lightweight OpenCode Desktop GUI plugin. It adds an expand button to the comp
 > L25: - **Designed for:** OpenCode Desktop users who write natural-language prompts and want a structured first draft wit
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rwjxrj/opencode-prompt-optimization 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `900156059393` · [字段定义](../../DATASET.md)*

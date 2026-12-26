@@ -1,6 +1,6 @@
 # ragleap/ragleap-core
 
-⭐ 33 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
+⭐ 33 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ragleap/ragleap-core) · [官网](https://ragleap.com) · 个人维护
 
 **自托管 AI 员工平台：先经人工批准再执行动作**
 
@@ -46,12 +46,12 @@ RagLeap Core 是自托管 AI 员工平台 RagLeap 的开源引擎（MIT），AI 
 ```mermaid
 xychart-beta
     title "ragleap/ragleap-core 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 25 --> 34
     line [26, 27, 28, 32, 31, 32, 33, 33]
 ```
 
-2026-11-26 26 → 2026-12-25 33（+7）
+2026-11-27 26 → 2026-12-26 33（+7）
 
 
 ---

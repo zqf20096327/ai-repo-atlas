@@ -1,6 +1,6 @@
 # zhixiangli/alphazero-board-games
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-08-05 · [GitHub](https://github.com/zhixiangli/alphazero-board-games) · 个人维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zhixiangli/alphazero-board-games) · 个人维护
 
 **终端可玩的 AlphaZero 五子棋/Connect4 训练与对弈实现**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhixiangli/alphazero-board-games 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

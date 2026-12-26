@@ -1,6 +1,6 @@
 # Attest-Tag/attesttag
 
-⭐ 21 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Attest-Tag/attesttag) · [官网](https://attesttag.com) · 组织维护
+⭐ 21 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Attest-Tag/attesttag) · [官网](https://attesttag.com) · 组织维护
 
 **面向 Slack/Teams 的可自托管 AI 队友，跑开源权重模型**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Attest-Tag/attesttag 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 21（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # alibaba/qz-browser-agent
 
-⭐ 245 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
+⭐ 246 · HTML · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/alibaba/qz-browser-agent) · [官网](https://alibaba.github.io/qz-browser-agent/) · 组织维护 · 中文 README
 
 **本地优先的 Chrome 浏览器 AI 代理：自动化、研究与数据提取**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "alibaba/qz-browser-agent 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 229 --> 246
-    line [230, 232, 236, 237, 238, 239, 241, 242, 243, 244, 245]
+    title "alibaba/qz-browser-agent 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 229 --> 247
+    line [230, 232, 236, 237, 238, 239, 241, 242, 243, 244, 245, 246]
 ```
 
-2026-11-26 230 → 2026-12-25 245（+15）
+2026-11-27 230 → 2026-12-26 246（+16）
 
 
 ---

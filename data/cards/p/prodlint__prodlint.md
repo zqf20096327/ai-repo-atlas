@@ -1,6 +1,6 @@
 # prodlint/prodlint
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/prodlint/prodlint) · [官网](https://prodlint.com) · 组织维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/prodlint/prodlint) · [官网](https://prodlint.com) · 组织维护
 
 **面向 AI 生成代码的静态分析器：52 规则检测上线前问题**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "prodlint/prodlint 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

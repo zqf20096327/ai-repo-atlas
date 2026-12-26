@@ -1,6 +1,6 @@
 # anyin-ai/aperture
 
-⭐ 32 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anyin-ai/aperture) · 个人维护
 
 **给品牌方监测自身在 AI 系统中的可见性**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "anyin-ai/aperture 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 31 --> 33
     line [32, 32]
 ```
 
-2026-11-26 32 → 2026-12-25 32（+0）
+2026-11-27 32 → 2026-12-26 32（+0）
 
 
 ---

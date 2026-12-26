@@ -1,6 +1,6 @@
 # XXm222/shop-pulse
 
-⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/XXm222/shop-pulse) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/XXm222/shop-pulse) · 个人维护 · 中文 README
 
 **给多平台电商团队做多店经营监控与客服聊天质检**
 
@@ -40,6 +40,18 @@
 
 > L12: **ShopPulse** 是一套面向多平台电商团队的自托管**多店经营监控 + 客服聊天质检 + 本地指纹浏览器采集器**系统，已适配 **拼多多、淘宝 / 天猫、抖店、京东**。服务端仅依赖 **SQLite**，一条 Doc
 > L31: - **原生 AI / MCP 通道**：内置 Streamable HTTP 只读 MCP 服务，可接入 Cursor、Dify、Claude 等外部 AI Agent 直接问经营日报、查异常店铺和明细。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "XXm222/shop-pulse 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-25 5 → 2026-12-26 6（+1）
 
 
 ---

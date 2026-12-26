@@ -1,6 +1,6 @@
 # Kaiz3n-M/hippo
 
-⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kaiz3n-M/hippo) · 个人维护
 
 **为 AI 编码代理提供本地长期记忆的 MCP 服务**
 
@@ -46,12 +46,12 @@ hippo 是一个运行在本机的长期记忆层，通过 MCP 为 Claude Code、
 ```mermaid
 xychart-beta
     title "Kaiz3n-M/hippo 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

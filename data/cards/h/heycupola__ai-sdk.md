@@ -38,6 +38,18 @@
 > L3: A modular and composable AI SDK built in Rust.
 > L11: ai-sdk = "0.0.1"
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "heycupola/ai-sdk 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 40 --> 42
+    line [41, 41]
+```
+
+2026-12-25 41 → 2026-12-26 41（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ed036debafd3` · [字段定义](../../DATASET.md)*

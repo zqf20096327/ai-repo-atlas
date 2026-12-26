@@ -1,6 +1,6 @@
 # Kimberly-iyer/traceloop
 
-⭐ 178 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Kimberly-iyer/traceloop) · [官网](https://kimberly-iyer.github.io/traceloop/) · 个人维护
+⭐ 258 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Kimberly-iyer/traceloop) · [官网](https://kimberly-iyer.github.io/traceloop/) · 个人维护
 
 **面向 LLM 应用开发者的提示词/令牌/延迟追踪与 agent 调试工具**
 
@@ -44,13 +44,13 @@ Traceloop 是面向 LLM 应用开发者的可观测性工具，追踪跨模型�
 
 ```mermaid
 xychart-beta
-    title "Kimberly-iyer/traceloop 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 190
-    line [50, 178]
+    title "Kimberly-iyer/traceloop 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 278
+    line [50, 178, 258]
 ```
 
-2026-12-24 50 → 2026-12-25 178（+128）
+2026-12-24 50 → 2026-12-26 258（+208）
 
 
 ---

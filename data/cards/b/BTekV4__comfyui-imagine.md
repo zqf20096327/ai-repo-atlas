@@ -1,6 +1,6 @@
 # BTekV4/comfyui-imagine
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BTekV4/comfyui-imagine) · [官网](https://github.com/BTekV4/comfyui-imagine#readme) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BTekV4/comfyui-imagine) · [官网](https://github.com/BTekV4/comfyui-imagine#readme) · 个人维护
 
 **本地运行的 ComfyUI 工作室：一句话生成图像与视频**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "BTekV4/comfyui-imagine 星数(近 2 点)"
-    x-axis ["2026-12-17", "2026-12-25"]
+    x-axis ["2026-12-17", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-17 3 → 2026-12-25 3（+0）
+2026-12-17 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # crngo/mcp-cli
 
-⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/crngo/mcp-cli) · [官网](https://crngo.github.io/mcp-cli/) · 个人维护
+⭐ 263 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/crngo/mcp-cli) · [官网](https://crngo.github.io/mcp-cli/) · 个人维护
 
 **Windows 下的 MCP 服务器命令行客户端，带检查器与配置编辑器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "crngo/mcp-cli 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 39 --> 201
-    line [52, 188]
+    title "crngo/mcp-cli 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 284
+    line [52, 188, 263]
 ```
 
-2026-12-24 52 → 2026-12-25 188（+136）
+2026-12-24 52 → 2026-12-26 263（+211）
 
 
 ---

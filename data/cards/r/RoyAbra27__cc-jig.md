@@ -1,6 +1,6 @@
 # RoyAbra27/cc-jig
 
-⭐ 3 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/RoyAbra27/cc-jig) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **把对 Claude Code 的纠正固化为强制规则的 harness**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

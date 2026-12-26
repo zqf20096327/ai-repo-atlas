@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "universal-tool-calling-protocol/utcp-specification 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 338 --> 345
-    line [339, 341, 342, 343, 344, 344]
+    title "universal-tool-calling-protocol/utcp-specification 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 340 --> 345
+    line [341, 342, 343, 344, 344]
 ```
 
-2026-11-26 339 → 2026-12-25 344（+5）
+2026-11-27 341 → 2026-12-26 344（+3）
 
 
 ---

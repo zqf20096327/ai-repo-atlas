@@ -1,6 +1,6 @@
 # frgfm/holocron
 
-⭐ 327 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/frgfm/holocron) · [官网](https://frgfm.github.io/holocron) · 个人维护
+⭐ 327 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/frgfm/holocron) · [官网](https://frgfm.github.io/holocron) · 个人维护
 
 **为 PyTorch 开发者提供近期 CV 论文的层/损失/优化器/紧凑模型实现**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "frgfm/holocron 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 326 --> 328
     line [327, 327]
 ```
 
-2026-11-26 327 → 2026-12-25 327（+0）
+2026-11-27 327 → 2026-12-26 327（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Intelligent-Internet/opencode-a2a
 
-⭐ 46 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/Intelligent-Internet/opencode-a2a) · 组织维护
+⭐ 46 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Intelligent-Internet/opencode-a2a) · 组织维护
 
 **将 OpenCode 接入 A2A 协议的适配服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Intelligent-Internet/opencode-a2a 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-24", "2026-12-26"]
     y-axis "stars" 41 --> 47
     line [42, 44, 46, 46]
 ```
 
-2026-11-26 42 → 2026-12-25 46（+4）
+2026-11-27 42 → 2026-12-26 46（+4）
 
 
 ---

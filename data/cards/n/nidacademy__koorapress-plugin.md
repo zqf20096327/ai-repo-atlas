@@ -1,6 +1,6 @@
 # nidacademy/koorapress-plugin
 
-⭐ 3 · PHP · GPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nidacademy/koorapress-plugin) · [官网](https://www.kooraupdates.com) · 组织维护
+⭐ 4 · PHP · GPL-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/nidacademy/koorapress-plugin) · [官网](https://www.kooraupdates.com) · 组织维护
 
 **WordPress 插件：把足球 RSS 源用 AI 改写成原创新闻文章**
 
@@ -39,6 +39,18 @@
 
 > L21: **KooraPress Plugin** (formerly Koora AutoWriter) is a free WordPress plugin that watches football RSS feeds, group
 > L45: |✍️ **Original articles**|Written from the full source text with fact-only rules and an anti-copying check, in a pl
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "nidacademy/koorapress-plugin 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

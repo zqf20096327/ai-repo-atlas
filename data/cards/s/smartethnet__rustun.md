@@ -1,6 +1,6 @@
 # smartethnet/rustun
 
-⭐ 50 · Rust · 推送 2026-05-01 · [GitHub](https://github.com/smartethnet/rustun) · [官网](https://smartethnet.github.io) · 组织维护 · 中文 README
+⭐ 49 · Rust · 推送 2026-05-01 · [GitHub](https://github.com/smartethnet/rustun) · [官网](https://smartethnet.github.io) · 组织维护 · 中文 README
 
 **Rust 编写的 AI 驱动 VPN 隧道：智能选路 P2P 组网**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "smartethnet/rustun 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 48 --> 51
-    line [49, 50, 50]
+    line [49, 50, 49]
 ```
 
-2026-11-26 49 → 2026-12-25 50（+1）
+2026-11-27 49 → 2026-12-26 49（+0）
 
 
 ---

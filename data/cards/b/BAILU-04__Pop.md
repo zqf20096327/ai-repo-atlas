@@ -1,6 +1,6 @@
 # BAILU-04/Pop
 
-⭐ 23 · Swift · MIT · 推送 2026-12-21 · [GitHub](https://github.com/BAILU-04/Pop) · [官网](https://bailu-04.github.io/Pop/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **macOS 划词翻译与截图 OCR 工具，支持本地词典与自定义 AI 服务**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

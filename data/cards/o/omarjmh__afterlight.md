@@ -1,6 +1,6 @@
 # omarjmh/afterlight
 
-⭐ 6 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarjmh/afterlight) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/omarjmh/afterlight) · 个人维护
 
 **把 AI agent 的工具调用渲染为可交互答案的场景引擎**
 
@@ -46,13 +46,13 @@ Afterlight 将一次小体量 JSON 工具调用转换为交互式答案：模型
 
 ```mermaid
 xychart-beta
-    title "omarjmh/afterlight 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 7
-    line [3, 6]
+    title "omarjmh/afterlight 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 9
+    line [3, 6, 8]
 ```
 
-2026-12-24 3 → 2026-12-25 6（+3）
+2026-12-24 3 → 2026-12-26 8（+5）
 
 
 ---

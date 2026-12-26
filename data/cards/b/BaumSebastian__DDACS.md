@@ -1,6 +1,6 @@
 # BaumSebastian/DDACS
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/BaumSebastian/DDACS) · [官网](https://doi.org/10.18419/DARUS-4801) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BaumSebastian/DDACS) · [官网](https://doi.org/10.18419/DARUS-4801) · 个人维护
 
 **面向 ML 研究者的 3.2 万例钣金拉深 FEM 仿真数据集接口**
 
@@ -46,12 +46,12 @@ DDACS 数据集的 Python 访问包：数据集含 32,466 例两工序（拉深+
 ```mermaid
 xychart-beta
     title "BaumSebastian/DDACS 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 12（+1）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

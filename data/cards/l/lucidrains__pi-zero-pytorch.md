@@ -1,6 +1,6 @@
 # lucidrains/pi-zero-pytorch
 
-⭐ 589 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
+⭐ 588 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/lucidrains/pi-zero-pytorch) · 个人维护
 
 **π₀ 机器人基础模型架构的 PyTorch 复现，供研究训练使用**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "lucidrains/pi-zero-pytorch 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 587 --> 590
-    line [588, 589, 589]
+    line [588, 589, 588]
 ```
 
-2026-11-26 588 → 2026-12-25 589（+1）
+2026-11-27 588 → 2026-12-26 588（+0）
 
 
 ---

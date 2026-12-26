@@ -1,6 +1,6 @@
 # LumenJSN/Aris
 
-⭐ 125 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/LumenJSN/Aris) · [官网](https://arismac.app) · 个人维护
+⭐ 125 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LumenJSN/Aris) · [官网](https://arismac.app) · 个人维护
 
 **Mac 刘海栏 AI 桌面代理：说/打字即操作应用**
 
@@ -40,6 +40,18 @@
 > L12: **Aris is a free AI desktop agent that lives in your MacBook's notch.** Hold a key and talk, or type, and it clicks
 > L30:  You talk, type or circle something. Aris sends it to the AI you chose. Every step the AI wants to take goes throug
 > L139: - **Your choice of brain**: Claude Code (recommended), Codex, Antigravity, an API key or a local model. Every feat
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "LumenJSN/Aris 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 124 --> 126
+    line [125, 125]
+```
+
+2026-12-25 125 → 2026-12-26 125（+0）
 
 
 ---

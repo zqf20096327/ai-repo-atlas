@@ -1,6 +1,6 @@
 # Heron4gf/FastAI
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Heron4gf/FastAI) · 个人维护
+⭐ 6 · TypeScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/Heron4gf/FastAI) · 个人维护
 
 **Windows 笔记本一键安装的本地离线 AI 聊天助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Heron4gf/FastAI 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-21 5 → 2026-12-25 5（+0）
+2026-12-21 5 → 2026-12-26 6（+1）
 
 
 ---

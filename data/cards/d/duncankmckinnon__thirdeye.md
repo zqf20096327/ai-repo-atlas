@@ -1,6 +1,6 @@
 # duncankmckinnon/thirdeye
 
-⭐ 15 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/duncankmckinnon/thirdeye) · [官网](https://third3y3.com/) · 个人维护
+⭐ 15 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/duncankmckinnon/thirdeye) · [官网](https://third3y3.com/) · 个人维护
 
 **将本机编码 agent 会话追踪为持久历史并导出 Logfire**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "duncankmckinnon/thirdeye 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 12 --> 16
     line [13, 14, 15, 15]
 ```
 
-2026-11-26 13 → 2026-12-25 15（+2）
+2026-11-27 13 → 2026-12-26 15（+2）
 
 
 ---

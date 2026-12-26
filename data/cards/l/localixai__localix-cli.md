@@ -1,6 +1,6 @@
 # localixai/localix-cli
 
-⭐ 443 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://localix.ai/cli) · 组织维护 · 中文 README
+⭐ 455 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://localix.ai/cli) · 组织维护 · 中文 README
 
 **终端/编辑器/CI 用的单二进制编码 agent，跑任意模型**
 
@@ -46,13 +46,13 @@ Localix CLI（llx）是一个以单个 Rust 二进制发行的编码 agent，覆
 
 ```mermaid
 xychart-beta
-    title "localixai/localix-cli 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 362 --> 450
-    line [369, 370, 371, 372, 373, 427, 432, 434, 443]
+    title "localixai/localix-cli 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 361 --> 463
+    line [369, 370, 371, 372, 373, 427, 432, 434, 443, 455]
 ```
 
-2026-11-26 369 → 2026-12-25 443（+74）
+2026-11-27 369 → 2026-12-26 455（+86）
 
 
 ---

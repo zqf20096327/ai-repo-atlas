@@ -1,6 +1,6 @@
 # MantakaMahir/gotiq-harness
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/MantakaMahir/gotiq-harness) · [官网](https://gotiq.co) · 个人维护
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MantakaMahir/gotiq-harness) · [官网](https://gotiq.co) · 个人维护
 
 **给安全工程师的 AI agent 安全测试工具链：带门禁与沙盒**
 
@@ -40,6 +40,18 @@
 
 > L7: **The open security harness for any AI agent.** One shared case, from scope to a verified fix.
 > L11: Gotiq puts the working method of a careful security engineer into stages, gates and tools. It runs inside Claude Co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MantakaMahir/gotiq-harness 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 9
+    line [7, 8]
+```
+
+2026-12-25 7 → 2026-12-26 8（+1）
 
 
 ---

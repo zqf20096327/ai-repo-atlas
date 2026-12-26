@@ -1,6 +1,6 @@
 # ron3899/aftercode
 
-⭐ 21 · Rust · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/ron3899/aftercode) · 个人维护
+⭐ 23 · Rust · NOASSERTION · 推送 2026-09-09 · [GitHub](https://github.com/ron3899/aftercode) · 个人维护
 
 **把 AI 编程会话转成双语播客的自托管工具**
 
@@ -45,12 +45,12 @@ Rust CLI + API 后端 + React Web UI 的自托管应用：自动检测 Claude Co
 ```mermaid
 xychart-beta
     title "ron3899/aftercode 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 20 --> 22
-    line [21, 21]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 20 --> 24
+    line [21, 23]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 23（+2）
 
 
 ---

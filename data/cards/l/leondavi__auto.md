@@ -1,6 +1,6 @@
 # leondavi/auto
 
-⭐ 7 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/leondavi/auto) · [官网](https://leondavi.github.io/auto/) · 个人维护
 
 **把重复交给 AI agent 的工作流固化为一条命令的 Rust CLI 运行器**
 
@@ -47,12 +47,12 @@ auto 让用户把反复向 AI agent 描述的任务（整理笔记、润色文�
 ```mermaid
 xychart-beta
     title "leondavi/auto 星数(近 6 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-07", "2026-12-15", "2026-12-22", "2026-12-26"]
     y-axis "stars" 2 --> 8
     line [3, 4, 5, 6, 7, 7]
 ```
 
-2026-12-03 3 → 2026-12-25 7（+4）
+2026-12-03 3 → 2026-12-26 7（+4）
 
 
 ---

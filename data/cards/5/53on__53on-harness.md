@@ -1,6 +1,6 @@
 # 53on/53on-harness
 
-⭐ 4 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/53on/53on-harness) · [官网](https://53on.com/harness/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给桌面 AI 提供本地持久记忆与操控 PC 能力的开源外壳**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

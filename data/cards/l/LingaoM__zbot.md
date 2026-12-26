@@ -1,6 +1,6 @@
 # LingaoM/zbot
 
-⭐ 35 · C · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LingaoM/zbot) · 个人维护
+⭐ 36 · C · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LingaoM/zbot) · 个人维护
 
 **运行在 Zephyr RTOS 上的嵌入式 AI agent，用 LLM 控制硬件**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "LingaoM/zbot 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 34 --> 36
-    line [35, 35]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 34 --> 37
+    line [35, 36]
 ```
 
-2026-11-26 35 → 2026-12-25 35（+0）
+2026-11-27 35 → 2026-12-26 36（+1）
 
 
 ---

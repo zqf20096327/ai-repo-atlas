@@ -1,6 +1,6 @@
 # rookiestar28/ComfyUI-Doctor
 
-⭐ 79 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/rookiestar28/ComfyUI-Doctor) · 个人维护
+⭐ 79 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rookiestar28/ComfyUI-Doctor) · 个人维护
 
 **ComfyUI 实时诊断调试扩展：捕获报错、定位节点、给出修复建议**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "rookiestar28/ComfyUI-Doctor 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 76 --> 80
-    line [77, 78, 79, 79]
+    title "rookiestar28/ComfyUI-Doctor 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 77 --> 80
+    line [78, 79, 79]
 ```
 
-2026-11-26 77 → 2026-12-25 79（+2）
+2026-11-27 78 → 2026-12-26 79（+1）
 
 
 ---

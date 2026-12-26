@@ -1,6 +1,6 @@
 # timoncool/prompt-warrior
 
-⭐ 28 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/timoncool/prompt-warrior) · [官网](https://t.me/nerual_dreming) · 个人维护
 
 **将 AI 编码会话日志转化为游戏化角色卡的 Claude Code 技能**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "timoncool/prompt-warrior 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-12", "2026-12-26"]
     y-axis "stars" 25 --> 29
     line [26, 27, 28, 28]
 ```
 
-2026-11-26 26 → 2026-12-25 28（+2）
+2026-11-27 26 → 2026-12-26 28（+2）
 
 
 ---

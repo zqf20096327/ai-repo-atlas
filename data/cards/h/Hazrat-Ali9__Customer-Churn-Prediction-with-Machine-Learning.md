@@ -1,6 +1,6 @@
 # Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning
 
-⭐ 70 · 推送 2026-03-11 · [GitHub](https://github.com/Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning) · 个人维护
+⭐ 74 · 推送 2026-03-11 · [GitHub](https://github.com/Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning) · [官网](https://github.com/Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning) · 个人维护
 
 **用机器学习预测客户流失的 Jupyter 数据科学项目**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning 星数(近 18 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 34 --> 73
-    line [37, 41, 42, 43, 44, 45, 54, 56, 61, 62, 64, 65, 66, 67, 68, 69, 70, 70]
+    title "Hazrat-Ali9/Customer-Churn-Prediction-with-Machine-Learning 星数(近 17 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 38 --> 77
+    line [41, 42, 43, 44, 45, 54, 56, 61, 62, 64, 65, 66, 67, 68, 69, 70, 74]
 ```
 
-2026-11-26 37 → 2026-12-25 70（+33）
+2026-11-27 41 → 2026-12-26 74（+33）
 
 
 ---

@@ -45,12 +45,12 @@ Aaryan Samanta 的个人课程与顶点项目作品集，汇集五个荣誉项�
 ```mermaid
 xychart-beta
     title "aaryansamanta/advanced-ai-curriculum 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 329 --> 331
     line [330, 330]
 ```
 
-2026-11-26 330 → 2026-12-25 330（+0）
+2026-11-27 330 → 2026-12-26 330（+0）
 
 
 ---

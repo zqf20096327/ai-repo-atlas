@@ -1,6 +1,6 @@
 # jeremieLouvaert/ComfyUI-Darkroom
 
-⭐ 144 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) · 个人维护
+⭐ 146 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/jeremieLouvaert/ComfyUI-Darkroom) · 个人维护
 
 **ComfyUI 的胶片模拟与调色节点套件，面向摄影师/调色师**
 
@@ -44,13 +44,13 @@ ComfyUI 自定义节点集，提供 59 个节点：161 种胶片模拟（含来�
 
 ```mermaid
 xychart-beta
-    title "jeremieLouvaert/ComfyUI-Darkroom 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 137 --> 145
-    line [138, 139, 140, 141, 143, 144]
+    title "jeremieLouvaert/ComfyUI-Darkroom 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-10", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 137 --> 147
+    line [138, 139, 140, 141, 143, 144, 146]
 ```
 
-2026-11-26 138 → 2026-12-25 144（+6）
+2026-11-27 138 → 2026-12-26 146（+8）
 
 
 ---

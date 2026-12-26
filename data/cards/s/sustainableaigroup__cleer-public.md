@@ -45,12 +45,12 @@ Sustainable AI Group 维护的 CLEER Dashboard 公开仓库，提供代码与数
 ```mermaid
 xychart-beta
     title "sustainableaigroup/cleer-public 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-20", "2026-12-26"]
     y-axis "stars" 19 --> 22
     line [20, 21, 21]
 ```
 
-2026-12-10 20 → 2026-12-25 21（+1）
+2026-12-10 20 → 2026-12-26 21（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # Ardha-Eco-System/synapse
 
-⭐ 80 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Ardha-Eco-System/synapse) · 组织维护
+⭐ 81 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/Ardha-Eco-System/synapse) · 组织维护
 
 **AI agent 的自托管时序知识图谱记忆插件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Ardha-Eco-System/synapse 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 79 --> 81
-    line [80, 80]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 79 --> 82
+    line [80, 81]
 ```
 
-2026-11-26 80 → 2026-12-25 80（+0）
+2026-11-27 80 → 2026-12-26 81（+1）
 
 
 ---

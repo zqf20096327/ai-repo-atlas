@@ -1,6 +1,6 @@
 # Docker-Hunterpedia/Helpdock
 
-⭐ 47 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
+⭐ 48 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Docker-Hunterpedia/Helpdock) · [官网](https://helpdock.oday-bakkour.com) · 组织维护
 
 **自托管客服平台：工单、帮助中心、聊天组件与知识库 AI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Docker-Hunterpedia/Helpdock 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 38 --> 48
-    line [39, 41, 43, 44, 45, 46, 47, 47]
+    title "Docker-Hunterpedia/Helpdock 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-09", "2026-12-14", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 40 --> 49
+    line [41, 43, 44, 45, 46, 47, 48]
 ```
 
-2026-11-26 39 → 2026-12-25 47（+8）
+2026-11-27 41 → 2026-12-26 48（+7）
 
 
 ---

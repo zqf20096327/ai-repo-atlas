@@ -1,6 +1,6 @@
 # AnirudhDabas/shelf
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AnirudhDabas/shelf) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/AnirudhDabas/shelf) · 个人维护
 
 **为 Shopify 店铺自动优化商品目录以进入 AI 搜索引用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AnirudhDabas/shelf 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

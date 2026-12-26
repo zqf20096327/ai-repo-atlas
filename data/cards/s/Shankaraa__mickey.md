@@ -1,6 +1,6 @@
 # Shankaraa/mickey
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/Shankaraa/mickey) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Shankaraa/mickey) · 个人维护
 
 **语音/文字指挥的开源电脑操作 Agent（Alpha）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Shankaraa/mickey 星数(近 5 点)"
-    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-26"]
     y-axis "stars" 6 --> 12
     line [7, 8, 10, 11, 11]
 ```
 
-2026-12-10 7 → 2026-12-25 11（+4）
+2026-12-10 7 → 2026-12-26 11（+4）
 
 
 ---

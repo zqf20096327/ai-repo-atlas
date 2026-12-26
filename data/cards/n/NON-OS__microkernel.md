@@ -1,6 +1,6 @@
 # NON-OS/microkernel
 
-⭐ 219 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
+⭐ 220 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/NON-OS/microkernel) · [官网](https://nonos.software) · 组织维护
 
 **面向 AI 场景的隐私操作系统：Rust 能力微内核 + 本地 LLM 运行**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "NON-OS/microkernel 星数(近 5 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
+    title "NON-OS/microkernel 星数(近 6 点)"
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 218 --> 222
-    line [221, 220, 221, 220, 219]
+    line [221, 220, 221, 220, 219, 220]
 ```
 
-2026-12-16 221 → 2026-12-25 219（-2）
+2026-12-16 221 → 2026-12-26 220（-1）
 
 
 ---

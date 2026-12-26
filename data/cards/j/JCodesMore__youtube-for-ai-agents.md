@@ -1,6 +1,6 @@
 # JCodesMore/youtube-for-ai-agents
 
-⭐ 85 · TypeScript · Apache-2.0 · 推送 2026-11-27 · [GitHub](https://github.com/JCodesMore/youtube-for-ai-agents) · [官网](https://dsc.gg/jcodesmore) · 个人维护
+⭐ 86 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/JCodesMore/youtube-for-ai-agents) · [官网](https://dsc.gg/jcodesmore) · 个人维护
 
 **让 AI agent 搜索、观看、剪辑 YouTube 视频的 MCP 工具服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "JCodesMore/youtube-for-ai-agents 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 70 --> 86
-    line [71, 73, 75, 77, 78, 79, 80, 83, 84, 85]
+    title "JCodesMore/youtube-for-ai-agents 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-10", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 70 --> 87
+    line [71, 73, 75, 77, 78, 79, 80, 83, 84, 85, 86]
 ```
 
-2026-11-26 71 → 2026-12-25 85（+14）
+2026-11-27 71 → 2026-12-26 86（+15）
 
 
 ---

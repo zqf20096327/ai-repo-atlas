@@ -1,6 +1,6 @@
 # melbinjp/jules-prompts
 
-⭐ 11 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/melbinjp/jules-prompts) · [官网](https://jules-prompts.wecanuseai.com/) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/melbinjp/jules-prompts) · [官网](https://jules-prompts.wecanuseai.com/) · 个人维护
 
 **为 Jules 等编码 Agent 提供机器可读任务提示词库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "melbinjp/jules-prompts 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 11（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # chen-aigc/manju-pipeline
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chen-aigc/manju-pipeline) · [官网](https://juejin.cn/post/7710262870713499691) · 个人维护 · 中文 README
 
 **给内容团队用的 AI 漫剧自动化生产管线**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chen-aigc/manju-pipeline 星数(近 5 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-26"]
     y-axis "stars" 2 --> 6
     line [3, 4, 5, 4, 4]
 ```
 
-2026-12-09 3 → 2026-12-25 4（+1）
+2026-12-09 3 → 2026-12-26 4（+1）
 
 
 ---

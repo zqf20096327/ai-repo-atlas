@@ -1,10 +1,10 @@
 # MemPalace/mempalace
 
-⭐ 61,132 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,145 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
-**本地优先的 AI 对话记忆库：逐字存储并用语义检索召回**
+**本地优先的 AI 记忆库：为 agent 存取对话历史**
 
-MemPalace 将对话历史按原文逐字存储并语义检索，不做摘要或改写；索引按项目/主题结构化为 wings/rooms/drawers，可范围化查询。检索后端可插拔（默认 ChromaDB，另有 sqlite/milvus/qdrant/pgvector 等），默认路径零 API 调用、数据不出本机。以 Python CLI、MCP stdio 服务器和 Docker 镜像分发，附 LongMemEval/LoCoMo 等基准命令与结果文件。面向需要为 AI 编码代理接入持久记忆的开发者；Android 原生安装暂不支持。
+以逐字文本存储对话历史并通过语义检索取回的本地记忆系统，不做摘要或改写；索引按 people/projects（wings）、topics（rooms）分层可限定范围检索。默认后端 ChromaDB，另有 sqlite_exact、rust_exact、milvus、qdrant、pgvector 可插拔后端。以 CLI、MCP stdio 服务器与 Docker 镜像分发，可接入 Claude Code 等 MCP 客户端；提供四个 agent skills 引导安装。README 报告 LongMemEval R@5 原始检索 96.6%（无 LLM），并提供 LLM rerank 流水线。
 
 ## 筛选速览
 
@@ -27,17 +27,17 @@ MemPalace 将对话历史按原文逐字存储并语义检索，不做摘要或�
 
 ## 能力要点
 
-- 原文逐字存储 + 结构化索引（wings/rooms/drawers）而非摘要压缩
-- 可插拔检索后端：ChromaDB 默认，支持 milvus/qdrant/pgvector/sqlite/rust 原生引擎
-- MCP stdio/HTTP 服务器接入 Claude Code 等 MCP 客户端，Docker 镜像多架构（amd64+arm64）
-- LongMemEval R@5 96.6%（无 LLM、无 API key），基准命令与结果随仓库可复现
+- 逐字存储+语义检索，原始模式无需 API key、云端或 LLM
+- 可插拔检索后端：chroma/sqlite_exact/rust_exact/milvus/qdrant/pgvector
+- MCP stdio 服务器与 Docker 多架构镜像（amd64+arm64），数据持久化于 /data
+- 提供四个 agent skills（安装、recall、task、logstream 协调）
 
 ## 适用场景
 
-- 给 Claude Code/Gemini CLI 等编码代理接入本地长期记忆
-- 在离线或隐私要求环境下存储和检索团队/个人会话记录
-- 用共享 hub 让多个客户端连接同一记忆库
-- 按项目范围化检索历史对话而非全库平铺搜索
+- 为 Claude Code 等 agent 提供可持久化的长期记忆
+- 本地化存储对话历史，数据不出机器
+- 团队通过共享 hub 集中管理 agent 记忆
+- 对检索结果用任意 LLM 做 rerank 提升召回
 
 ## 场景标签
 
@@ -46,21 +46,21 @@ MemPalace 将对话历史按原文逐字存储并语义检索，不做摘要或�
 ## 证据(README 行号)
 
 > L22: MemPalace stores your conversation history as verbatim text and retrieves
-> L28: The retrieval layer is pluggable. The current default is ChromaDB; the
 > L127: Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
+> L246: For Claude Code, Gemini CLI, Antigravity,
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "MemPalace/mempalace 星数(近 26 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 60655 --> 61175
-    line [60698, 60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036, 61049, 61065, 61085, 61119, 61132]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 60689 --> 61186
+    line [60730, 60743, 60756, 60766, 60793, 60802, 60813, 60831, 60849, 60870, 60892, 60904, 60915, 60927, 60931, 60945, 60953, 60982, 61013, 61036, 61049, 61065, 61085, 61119, 61132, 61145]
 ```
 
-2026-11-26 60,698 → 2026-12-25 61,132（+434）
+2026-11-27 60,730 → 2026-12-26 61,145（+415）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c3a03ab1964` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1df59db16bc4` · [字段定义](../../DATASET.md)*

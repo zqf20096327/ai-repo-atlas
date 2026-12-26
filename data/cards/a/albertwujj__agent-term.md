@@ -1,6 +1,6 @@
 # albertwujj/agent-term
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/albertwujj/agent-term) · 个人维护
 
 **把 AI CLI 会话变成可视化工作区的 Electron 终端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "albertwujj/agent-term 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-18", "2026-12-26"]
     y-axis "stars" 11 --> 15
     line [12, 13, 14, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 14（+2）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

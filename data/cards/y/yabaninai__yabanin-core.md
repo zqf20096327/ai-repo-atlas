@@ -1,6 +1,6 @@
 # yabaninai/yabanin-core
 
-⭐ 19 · Go · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/yabaninai/yabanin-core) · [官网](https://yabanin.ai) · 组织维护
+⭐ 19 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/yabaninai/yabanin-core) · [官网](https://yabanin.ai) · 组织维护
 
 **自托管 AI 网关与控制平面：路由请求、管控访问与预算**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yabaninai/yabanin-core 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 10 --> 20
-    line [11, 12, 18, 19]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 20
+    line [12, 18, 19, 19]
 ```
 
-2026-11-26 11 → 2026-12-25 19（+8）
+2026-11-27 12 → 2026-12-26 19（+7）
 
 
 ---

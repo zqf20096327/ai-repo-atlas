@@ -1,6 +1,6 @@
 # FrankEmiro/rebel-company-open
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
+⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
 
 **本地运行 AI 员工公司的编排桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "FrankEmiro/rebel-company-open 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

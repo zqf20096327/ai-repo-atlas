@@ -1,6 +1,6 @@
 # gianpaj/sexyvoice
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/gianpaj/sexyvoice) · [官网](https://sexyvoice.ai) · 个人维护
 
 **面向创作者的语音生成、克隆与 AI 实时通话平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "gianpaj/sexyvoice 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-26"]
     y-axis "stars" 26 --> 33
     line [27, 28, 29, 31, 32, 32]
 ```
 
-2026-11-26 27 → 2026-12-25 32（+5）
+2026-11-27 27 → 2026-12-26 32（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # TabanAziz/ToTheEdge
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/TabanAziz/ToTheEdge) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TabanAziz/ToTheEdge) · 个人维护
 
 **让编程 agent 生成非常规创意的技能，适用于 Claude Code/Codex 等**
 
@@ -39,6 +39,18 @@
 
 > L5:  A skill for coding agents that gets you past the predictable answer.
 > L63: The skill loads when you want an idea, a story, a song, a design, a game, a product or an event. It stays out of co
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "TabanAziz/ToTheEdge 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

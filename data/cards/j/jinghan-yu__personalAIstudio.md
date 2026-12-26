@@ -1,6 +1,6 @@
 # jinghan-yu/personalAIstudio
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jinghan-yu/personalAIstudio) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/jinghan-yu/personalAIstudio) · 个人维护 · 中文 README
 
 **自托管三引擎 CLI 工作台：手机端监控与调度科研 AI 任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jinghan-yu/personalAIstudio 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-07", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-07 3 → 2026-12-25 3（+0）
+2026-12-07 3 → 2026-12-26 4（+1）
 
 
 ---

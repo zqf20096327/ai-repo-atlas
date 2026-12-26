@@ -1,6 +1,6 @@
 # Kernel-Hunter/mudroom
 
-⭐ 26 · Swift · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护
+⭐ 26 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kernel-Hunter/mudroom) · [官网](https://kernel-hunter.github.io/mudroom/) · 个人维护
 
 **在沙盒克隆中运行编码 agent，并按 PR 方式审查其改动**
 
@@ -47,12 +47,12 @@ Mudroom 将 Claude Code、Codex、Gemini CLI、opencode、Aider 等编码 agent 
 ```mermaid
 xychart-beta
     title "Kernel-Hunter/mudroom 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-14", "2026-12-16", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 20 --> 27
-    line [21, 22, 23, 24, 25, 26]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 27
+    line [22, 23, 24, 25, 26, 26]
 ```
 
-2026-11-26 21 → 2026-12-25 26（+5）
+2026-11-27 22 → 2026-12-26 26（+4）
 
 
 ---

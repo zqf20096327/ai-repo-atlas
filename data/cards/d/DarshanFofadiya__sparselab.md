@@ -1,6 +1,6 @@
 # DarshanFofadiya/sparselab
 
-⭐ 15 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/DarshanFofadiya/sparselab) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-05-19 · [GitHub](https://github.com/DarshanFofadiya/sparselab) · 个人维护
 
 **面向 PyTorch 的真稀疏动态训练库，CPU 原生、Apple Silicon 优先**
 
@@ -46,12 +46,12 @@ SparseLab 是一个 PyTorch 库，用于在消费级 CPU 上从头训练真稀�
 ```mermaid
 xychart-beta
     title "DarshanFofadiya/sparselab 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 14 --> 16
-    line [15, 15]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 13 --> 16
+    line [15, 14]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 14（-1）
 
 
 ---

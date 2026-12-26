@@ -1,6 +1,6 @@
 # drl990114/open-music
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/drl990114/open-music) · [官网](https://www.open-music.art/) · 个人维护
+⭐ 8 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/drl990114/open-music) · [官网](https://www.open-music.art/) · 个人维护
 
 **本地优先多轨乐谱与吉他谱创作应用，支持 AI 作曲**
 
@@ -40,6 +40,18 @@
 
 > L11: - **Play and practice.** Mix individual tracks, slow down playback, and loop selected bars with a metronome and cou
 > L13: - **Turn lyrics into songs.** Connect your own YuE2-Turbo service to generate vocals and accompaniment. Takes with 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "drl990114/open-music 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 9
+    line [4, 8]
+```
+
+2026-12-25 4 → 2026-12-26 8（+4）
 
 
 ---

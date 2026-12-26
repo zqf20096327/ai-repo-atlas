@@ -1,6 +1,6 @@
 # komarov-brian52/helicone
 
-⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/komarov-brian52/helicone) · [官网](https://komarov-brian52.github.io/helicone/) · 个人维护
+⭐ 254 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/komarov-brian52/helicone) · [官网](https://komarov-brian52.github.io/helicone/) · 个人维护
 
 **给工程团队的 LLM 应用可观测层：请求日志与提示词追踪**
 
@@ -45,13 +45,13 @@ README 将 Helicone 描述为面向 LLM 应用的可观测性层，提供请求�
 
 ```mermaid
 xychart-beta
-    title "komarov-brian52/helicone 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 38 --> 201
-    line [51, 188]
+    title "komarov-brian52/helicone 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 31 --> 274
+    line [51, 188, 254]
 ```
 
-2026-12-24 51 → 2026-12-25 188（+137）
+2026-12-24 51 → 2026-12-26 254（+203）
 
 
 ---

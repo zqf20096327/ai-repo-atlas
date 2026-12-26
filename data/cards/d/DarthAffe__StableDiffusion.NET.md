@@ -1,6 +1,6 @@
 # DarthAffe/StableDiffusion.NET
 
-⭐ 119 · C# · MIT · 推送 2026-06-11 · [GitHub](https://github.com/DarthAffe/StableDiffusion.NET) · 个人维护
+⭐ 119 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DarthAffe/StableDiffusion.NET) · 个人维护
 
 **stable-diffusion.cpp 的 C#/.NET 封装库，供 .NET 应用生成图像**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "DarthAffe/StableDiffusion.NET 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 118 --> 121
     line [120, 119, 119]
 ```
 
-2026-11-26 120 → 2026-12-25 119（-1）
+2026-11-27 120 → 2026-12-26 119（-1）
 
 
 ---

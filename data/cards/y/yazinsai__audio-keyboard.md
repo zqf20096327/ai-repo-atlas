@@ -1,6 +1,6 @@
 # yazinsai/audio-keyboard
 
-⭐ 7 · Kotlin · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/yazinsai/audio-keyboard) · 个人维护
+⭐ 7 · Kotlin · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yazinsai/audio-keyboard) · 个人维护
 
 **面向 Android 用户的 AI 键盘：仿 Gboard 手感并生成回复与听写**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "yazinsai/audio-keyboard 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 6 --> 8
     line [7, 7]
 ```
 
-2026-11-26 7 → 2026-12-25 7（+0）
+2026-11-27 7 → 2026-12-26 7（+0）
 
 
 ---

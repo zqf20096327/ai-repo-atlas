@@ -47,12 +47,12 @@ Electron + FastAPI 构建的本地桌面应用，通过 API Key/Secret 连接一
 ```mermaid
 xychart-beta
     title "ahmad18189/ERPNext-AI-Assistant 星数(近 3 点)"
-    x-axis ["2026-12-16", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-16", "2026-12-24", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-16 10 → 2026-12-25 11（+1）
+2026-12-16 10 → 2026-12-26 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # julianromli/shadcn-vega-faiz
 
-⭐ 3 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/julianromli/shadcn-vega-faiz) · 个人维护
+⭐ 4 · TypeScript · 推送 2026-12-24 · [GitHub](https://github.com/julianromli/shadcn-vega-faiz) · 个人维护
 
 **shadcn/ui vega 风格组件目录：68 组件可视化文档，附 AI agent 文件**
 
@@ -40,6 +40,18 @@
 > L3: A component catalog for the shadcn/ui "vega" style, laid out like a design
 > L13: **Building with an AI agent?** Give it this repository or
 > L158: ### Files for AI agents
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "julianromli/shadcn-vega-faiz 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

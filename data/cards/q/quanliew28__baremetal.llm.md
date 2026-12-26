@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 231 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **用 Rust 内核让手机脱离操作系统直接运行 LLM 的研究项目**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "quanliew28/baremetal.llm 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 9 --> 251
-    line [29, 182, 231]
+    title "quanliew28/baremetal.llm 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 8 --> 267
+    line [29, 182, 231, 246]
 ```
 
-2026-12-23 29 → 2026-12-25 231（+202）
+2026-12-23 29 → 2026-12-26 246（+217）
 
 
 ---

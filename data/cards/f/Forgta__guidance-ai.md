@@ -1,6 +1,6 @@
 # Forgta/guidance-ai
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Forgta/guidance-ai) · [官网](https://forgta.github.io/guidance-ai/) · 个人维护
+⭐ 266 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Forgta/guidance-ai) · [官网](https://forgta.github.io/guidance-ai/) · 个人维护
 
 **制造业运营团队的 Windows SOP 编写与维护桌面应用**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Forgta/guidance-ai 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 31 --> 200
-    line [45, 186]
+    title "Forgta/guidance-ai 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 288
+    line [45, 186, 266]
 ```
 
-2026-12-24 45 → 2026-12-25 186（+141）
+2026-12-24 45 → 2026-12-26 266（+221）
 
 
 ---

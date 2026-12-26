@@ -1,6 +1,6 @@
 # kanfu-panda/pdlc-skills
 
-⭐ 19 · Shell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
+⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kanfu-panda/pdlc-skills) · [官网](https://kanfu-panda.github.io/pdlc/) · 个人维护 · 中文 README
 
 **为 AI 编码代理提供 PDLC 工作流的 39 命令插件**
 
@@ -46,12 +46,12 @@ pdlc-skills 是面向 AI 编码代理的开发流程插件，将产品开发生�
 ```mermaid
 xychart-beta
     title "kanfu-panda/pdlc-skills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-26"]
     y-axis "stars" 17 --> 20
     line [18, 19, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

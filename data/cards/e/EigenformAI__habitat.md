@@ -1,6 +1,6 @@
 # EigenformAI/habitat
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
+⭐ 18 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/EigenformAI/habitat) · [官网](https://www.eigenform.ai/habitat) · 组织维护
 
 **让 agent 操控自身激活并自我微调的本地实验环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EigenformAI/habitat 星数(近 9 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 6 --> 18
-    line [7, 9, 10, 12, 13, 14, 15, 17, 17]
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 6 --> 19
+    line [7, 9, 10, 12, 13, 14, 15, 17, 18]
 ```
 
-2026-12-13 7 → 2026-12-25 17（+10）
+2026-12-13 7 → 2026-12-26 18（+11）
 
 
 ---

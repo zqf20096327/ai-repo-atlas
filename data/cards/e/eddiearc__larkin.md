@@ -46,12 +46,12 @@ Larkin 是运行在本机的 Runtime Host：将 Codex、Claude Code、Pi、Curso
 ```mermaid
 xychart-beta
     title "eddiearc/larkin 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 100 --> 114
     line [113, 101, 101]
 ```
 
-2026-11-26 113 → 2026-12-25 101（-12）
+2026-11-27 113 → 2026-12-26 101（-12）
 
 
 ---

@@ -1,6 +1,6 @@
 # juninmd/tokenix
 
-⭐ 16 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/juninmd/tokenix) · 个人维护
+⭐ 16 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/juninmd/tokenix) · 个人维护
 
 **AI 编码代理的本地代码索引与输出过滤器 CLI，降低 token 消耗**
 
@@ -47,12 +47,12 @@ Rust 编写的 CLI 工具，运行在 AI 编码代理与代码仓库之间：在
 ```mermaid
 xychart-beta
     title "juninmd/tokenix 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 14 --> 17
     line [15, 16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 16（+1）
 
 
 ---

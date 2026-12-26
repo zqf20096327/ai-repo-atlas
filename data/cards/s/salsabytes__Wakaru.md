@@ -1,6 +1,6 @@
 # salsabytes/Wakaru
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/salsabytes/Wakaru) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/salsabytes/Wakaru) · 个人维护
 
 **基于 Baileys 的 WhatsApp 多功能机器人，含 AI 对话模式**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "salsabytes/Wakaru 星数(近 3 点)"
-    x-axis ["2026-12-06", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-06", "2026-12-22", "2026-12-26"]
     y-axis "stars" 10 --> 13
     line [11, 12, 12]
 ```
 
-2026-12-06 11 → 2026-12-25 12（+1）
+2026-12-06 11 → 2026-12-26 12（+1）
 
 
 ---

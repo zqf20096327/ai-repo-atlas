@@ -1,6 +1,6 @@
 # jhammant/ilya-top-30
 
-⭐ 30 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jhammant/ilya-top-30) · [官网](https://ilya-top-30.hammant.io/) · 个人维护
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/jhammant/ilya-top-30) · [官网](https://ilya-top-30.hammant.io/) · 个人维护
 
 **面向学习者的 Ilya 论文清单互动学习平台，带 RAG 问答**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jhammant/ilya-top-30 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 29 --> 31
-    line [30, 30]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 29 --> 32
+    line [30, 31]
 ```
 
-2026-12-24 30 → 2026-12-25 30（+0）
+2026-12-24 30 → 2026-12-26 31（+1）
 
 
 ---

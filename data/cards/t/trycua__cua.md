@@ -1,10 +1,10 @@
 # trycua/cua
 
-⭐ 37,017 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
+⭐ 37,093 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/trycua/cua) · [官网](https://cua.ai) · 组织维护
 
-**为 AI agent 提供跨平台桌面 GUI 自动化与沙箱的工具集**
+**给 AI agent 提供桌面 GUI 与浏览器自动化工具及沙箱环境**
 
-包含多个组件：Cua Driver 提供 MIT 许可的 macOS/Windows/Linux 原生 GUI 与浏览器自动化工具，通过 CLI、MCP 或类型化 SDK 供 agent 调用；Lume 基于 Apple Virtualization.Framework 管理本地 macOS/Linux 虚拟机；Cua SDK/CLI 提供 Python/TypeScript/Rust 的沙箱 API；Cua Bench 用于构建任务、评估 agent 并导出轨迹；另有 CUA-S1 专项小模型研究发布与 Cua Cloud 托管环境。Cua Spaces 桌面应用处于维护模式，源码为 FSL-1.1-MIT。
+Cua 是一组面向 agent 的桌面自动化基础设施：Cua Driver 以 MIT 许可提供 macOS/Windows/Linux 上的原生 GUI 与浏览器自动化，经 CLI、MCP 或类型化 SDK 交付；Cua Cloud 在专用 Apple Silicon 上提供隔离 macOS 环境用于并行运行；Lume 基于 Apple Virtualization.Framework 管理本地 VM；Cua SDK/CLI 提供 Python/TypeScript/Rust 沙箱 API；Cua Bench 用于构建任务、评测 agent 并导出轨迹；另含处于维护模式的 Cua Spaces 桌面应用与 CUA-S1 小型模型研究代码。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- Cua Driver 通过 CLI/MCP/SDK 提供 macOS、Windows、Linux 桌面自动化工具
-- Lume 在 Apple Silicon 上管理本地 macOS/Linux 虚拟机
-- Python/TypeScript/Rust 三语言 SDK 与 `cua` CLI
-- Cua Bench 构建 computer-use 任务、评估 agent 并导出训练轨迹
+- Cua Driver 提供 macOS/Windows/Linux 原生 GUI 与浏览器自动化（CLI/MCP/SDK）
+- Python、TypeScript、Rust 三种语言的沙箱 SDK，支持 gVisor 容器与本地 VM
+- Cua Bench 构建计算机使用任务、评测 agent 并导出训练轨迹
+- CUA-S1 小型专用模型的训练与评测源码（MIT，权重托管于 Hugging Face）
 
 ## 适用场景
 
-- 让编码 agent 通过 MCP 操作桌面应用和浏览器
-- 为 agent 并行运行创建隔离的 macOS/Linux 沙箱
-- 构建 computer-use 任务并评估 agent 表现
+- 让编码 agent 或 MCP 客户端操作桌面应用完成 GUI 任务
+- 批量创建隔离桌面环境并行运行 agent 评测
+- 构建并评估 computer-use 任务、导出轨迹用于训练
 
 ## 场景标签
 
@@ -46,20 +46,20 @@
 
 > L7:  Automate any desktop with Cua Driver. Scale to Dedicated macOS environments on Cua Cloud. Cua Driver gives any agen
 > L59: Open-source (MIT) native GUI and browser automation for any agent. Give your agent tools to inspect and operate nat
-> L197: ## Cua Bench
+> L77: Using a coding agent, MCP client, or custom harness? Find your integration. Cua Driver is standalone: it needs no C
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "trycua/cua 星数(近 27 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 32515 --> 37426
-    line [32924, 33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289, 35430, 35529, 35587, 35670, 35852, 35975, 36208, 36329, 36420, 36526, 36693, 36804, 36922, 37017]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 32593 --> 37502
+    line [33002, 33148, 33209, 33264, 33479, 33756, 33975, 34227, 34334, 34563, 34963, 35289, 35430, 35529, 35587, 35670, 35852, 35975, 36208, 36329, 36420, 36526, 36693, 36804, 36922, 37017, 37093]
 ```
 
-2026-11-26 32,924 → 2026-12-25 37,017（+4,093）
+2026-11-27 33,002 → 2026-12-26 37,093（+4,091）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dcc9d24f384f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ea039eb7336d` · [字段定义](../../DATASET.md)*

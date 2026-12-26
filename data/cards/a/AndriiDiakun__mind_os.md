@@ -1,6 +1,6 @@
 # AndriiDiakun/mind_os
 
-⭐ 5 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/AndriiDiakun/mind_os) · [官网](https://revelint.io/en/products/mind-os) · 个人维护
+⭐ 6 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AndriiDiakun/mind_os) · [官网](https://revelint.io/en/products/mind-os) · 个人维护
 
 **Rust 从零编写的实验性 64 位 AI 原生操作系统，裸机运行 LLM**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "AndriiDiakun/mind_os 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
-    y-axis "stars" 4 --> 6
-    line [5, 5]
+    x-axis ["2026-12-18", "2026-12-26"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
 ```
 
-2026-12-18 5 → 2026-12-25 5（+0）
+2026-12-18 5 → 2026-12-26 6（+1）
 
 
 ---

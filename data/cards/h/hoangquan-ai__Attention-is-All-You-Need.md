@@ -1,6 +1,6 @@
 # hoangquan-ai/Attention-is-All-You-Need
 
-⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-21 · [GitHub](https://github.com/hoangquan-ai/Attention-is-All-You-Need) · [官网](https://arxiv.org/abs/1706.03762) · 个人维护 · 中文 README
+⭐ 7 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hoangquan-ai/Attention-is-All-You-Need) · [官网](https://arxiv.org/abs/1706.03762) · 个人维护 · 中文 README
 
 **从零用 PyTorch 实现 Transformer 的 10 讲教学库**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "hoangquan-ai/Attention-is-All-You-Need 星数(近 2 点)"
-    x-axis ["2026-12-16", "2026-12-25"]
+    title "hoangquan-ai/Attention-is-All-You-Need 星数(近 3 点)"
+    x-axis ["2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 4 --> 8
-    line [5, 7]
+    line [5, 7, 7]
 ```
 
-2026-12-16 5 → 2026-12-25 7（+2）
+2026-12-16 5 → 2026-12-26 7（+2）
 
 
 ---

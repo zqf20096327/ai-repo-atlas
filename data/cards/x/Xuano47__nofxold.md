@@ -1,6 +1,6 @@
 # Xuano47/nofxold
 
-⭐ 10 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Xuano47/nofxold) · 个人维护 · 中文 README
+⭐ 12 · Go · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Xuano47/nofxold) · 个人维护 · 中文 README
 
 **自托管本地运行的 AI 加密货币合约量化交易系统**
 
@@ -39,6 +39,18 @@
 
 > L5: Self-hosted AI quantitative trading system: runs 100% locally · zero cloud lock-in · bring your own LLM API · code-e
 > L112: - **Bring Your Own LLM + ~75% Token Savings**: 8 model slots supporting DeepSeek, OpenAI, Claude, Qwen, local Olla
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Xuano47/nofxold 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 13
+    line [10, 12]
+```
+
+2026-12-25 10 → 2026-12-26 12（+2）
 
 
 ---

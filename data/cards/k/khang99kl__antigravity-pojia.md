@@ -1,6 +1,6 @@
 # khang99kl/antigravity-pojia
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
+⭐ 219 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
 **为 Antigravity 用户一键管理越狱提示词预设与钩子配置**
 
@@ -40,6 +40,18 @@
 > L25: - Antigravity 破甲提示词预设（system prompt / rules / hooks）
 > L27: - 一键启用 / 一键还原
 > L48: python -m antigravity_pojia
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "khang99kl/antigravity-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 111 --> 228
+    line [120, 219]
+```
+
+2026-12-25 120 → 2026-12-26 219（+99）
 
 
 ---

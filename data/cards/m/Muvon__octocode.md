@@ -1,6 +1,6 @@
 # Muvon/octocode
 
-⭐ 534 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Muvon/octocode) · [官网](https://octomind.run/product/octocode) · 组织维护
+⭐ 534 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Muvon/octocode) · [官网](https://octomind.run/product/octocode) · 组织维护
 
 **面向 AI 编码助手的本地代码语义检索与依赖图 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Muvon/octocode 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-10", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 529 --> 535
     line [530, 531, 532, 531, 532, 534, 534]
 ```
 
-2026-11-26 530 → 2026-12-25 534（+4）
+2026-11-27 530 → 2026-12-26 534（+4）
 
 
 ---

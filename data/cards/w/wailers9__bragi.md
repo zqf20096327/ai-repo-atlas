@@ -1,6 +1,6 @@
 # wailers9/bragi
 
-⭐ 35 · Python · 推送 2026-12-23 · [GitHub](https://github.com/wailers9/bragi) · 个人维护 · 中文 README
+⭐ 36 · Python · 推送 2026-12-23 · [GitHub](https://github.com/wailers9/bragi) · 个人维护 · 中文 README
 
 **面向中文架空故事创作者的本地互动故事与世界生成引擎**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "wailers9/bragi 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 33 --> 36
-    line [34, 35]
+    title "wailers9/bragi 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 33 --> 37
+    line [34, 35, 36]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 34 → 2026-12-26 36（+2）
 
 
 ---

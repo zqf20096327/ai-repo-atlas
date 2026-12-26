@@ -1,6 +1,6 @@
 # deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop) · [官网](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop/releases/download/1214/deepseek-v4-1-flash-1214-desktop.zip) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-14 · [GitHub](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop) · [官网](https://github.com/deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop/releases/download/1214/deepseek-v4-1-flash-1214-desktop.zip) · 个人维护
 
 **本地运行 DeepSeek V4.1 Flash 的桌面工作台与 API 分发器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "deepseek-v4-1-flash-1214/deepseek-v4-1-flash-1214-free-desktop 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 3（+0）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # hercyna/hercyna
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
+⭐ 50 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
 
 **以代理后续动作计分的 agent 记忆产品基准**
 
@@ -40,6 +40,18 @@ Hercyna 是一个实验性研究基准，用于对 agent 记忆产品评分：�
 > L5: Hercyna scores agent memory products by the decisions an agent makes from what they return. Each case is a dated his
 > L7: Every metric is shown side by side: **wrong action**, **withheld action** and **right action**, paired with the deci
 > L24: ## Install
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "hercyna/hercyna 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 49 --> 52
+    line [51, 50]
+```
+
+2026-12-25 51 → 2026-12-26 50（-1）
 
 
 ---

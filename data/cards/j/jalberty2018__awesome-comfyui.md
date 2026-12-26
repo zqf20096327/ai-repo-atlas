@@ -1,6 +1,6 @@
 # jalberty2018/awesome-comfyui
 
-⭐ 58 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护 · 中文 README
+⭐ 58 · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jalberty2018/awesome-comfyui) · 个人维护 · 中文 README
 
 **ComfyUI 自定义节点策展清单，每日从官方注册表同步更新**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jalberty2018/awesome-comfyui 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-26"]
     y-axis "stars" 56 --> 59
     line [57, 58, 58]
 ```
 
-2026-11-26 57 → 2026-12-25 58（+1）
+2026-11-27 57 → 2026-12-26 58（+1）
 
 
 ---

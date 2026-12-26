@@ -46,12 +46,12 @@ LangChain 官方示例项目：用 LangGraph 构建的虚构健身房客服智�
 ```mermaid
 xychart-beta
     title "langchain-ai/pipecat-langgraph-example 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

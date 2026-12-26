@@ -1,6 +1,6 @@
 # HSGunes/gemini-baton-for-claude-code
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HSGunes/gemini-baton-for-claude-code) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HSGunes/gemini-baton-for-claude-code) · 个人维护
 
 **Claude Code 插件：把编码任务委派给 Gemini 子代理执行，Claude 负责规划与验证**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HSGunes/gemini-baton-for-claude-code 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-11-26 3 → 2026-12-25 3（+0）
+2026-11-27 3 → 2026-12-26 3（+0）
 
 
 ---

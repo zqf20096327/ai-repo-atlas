@@ -1,6 +1,6 @@
 # ghadinehme/CADFit
 
-⭐ 127 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/CADFit) · [官网](https://ghadinehme.github.io/cadfit.github.io/) · 组织维护
+⭐ 128 · Python · NOASSERTION · 推送 2026-12-04 · [GitHub](https://github.com/ghadinehme/CADFit) · [官网](https://ghadinehme.github.io/cadfit.github.io/) · 组织维护
 
 **从网格重建可编辑 CAD 程序的优化框架（科研代码）**
 
@@ -49,13 +49,13 @@ ICML 2026 论文的官方代码库：CADFit 将网格到 CAD 的重建表述为�
 
 ```mermaid
 xychart-beta
-    title "ghadinehme/CADFit 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 103 --> 129
-    line [105, 106, 107, 108, 109, 110, 111, 112, 113, 123, 127]
+    title "ghadinehme/CADFit 星数(近 12 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 103 --> 130
+    line [105, 106, 107, 108, 109, 110, 111, 112, 113, 123, 127, 128]
 ```
 
-2026-11-26 105 → 2026-12-25 127（+22）
+2026-11-27 105 → 2026-12-26 128（+23）
 
 
 ---

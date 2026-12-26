@@ -46,12 +46,12 @@ ECCV 2022 论文《Unsupervised Night Image Enhancement: When Layer Decompositio
 ```mermaid
 xychart-beta
     title "YeyingLab/night-enhancement 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 467 --> 469
     line [468, 468]
 ```
 
-2026-12-23 468 → 2026-12-25 468（+0）
+2026-12-23 468 → 2026-12-26 468（+0）
 
 
 ---

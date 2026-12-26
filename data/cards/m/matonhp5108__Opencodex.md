@@ -1,6 +1,6 @@
 # matonhp5108/Opencodex
 
-⭐ 71 · TypeScript · MIT · 推送 2026-08-29 · [GitHub](https://github.com/matonhp5108/Opencodex) · [官网](https://marketplace.visualstudio.com/items?itemName=EvaanChowdhry.opencodex-agent) · 个人维护
+⭐ 72 · TypeScript · MIT · 推送 2026-08-29 · [GitHub](https://github.com/matonhp5108/Opencodex) · [官网](https://marketplace.visualstudio.com/items?itemName=EvaanChowdhry.opencodex-agent) · 个人维护
 
 **VS Code 内的开源免费编码 agent 扩展**
 
@@ -46,12 +46,12 @@ VS Code 扩展，在编辑器内提供编码 agent 循环：读取工作区、�
 ```mermaid
 xychart-beta
     title "matonhp5108/Opencodex 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 69 --> 72
-    line [70, 71, 71]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 69 --> 73
+    line [70, 71, 72]
 ```
 
-2026-11-26 70 → 2026-12-25 71（+1）
+2026-11-27 70 → 2026-12-26 72（+2）
 
 
 ---

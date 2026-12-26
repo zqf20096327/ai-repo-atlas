@@ -46,13 +46,13 @@ Cloud-Barista 项目的多云基础设施管理系统，用 Go 编写，提供�
 
 ```mermaid
 xychart-beta
-    title "cloud-barista/cb-tumblebug 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "cloud-barista/cb-tumblebug 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 81 --> 84
-    line [82, 83]
+    line [82, 83, 83]
 ```
 
-2026-11-26 82 → 2026-12-25 83（+1）
+2026-11-27 82 → 2026-12-26 83（+1）
 
 
 ---

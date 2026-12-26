@@ -1,6 +1,6 @@
 # nikoteressi/alpaka-desktop
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nikoteressi/alpaka-desktop) · [官网](https://nikoteressi.github.io/alpaka-desktop/) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/nikoteressi/alpaka-desktop) · [官网](https://nikoteressi.github.io/alpaka-desktop/) · 个人维护
 
 **Linux 原生 Ollama 桌面客户端（Tauri 构建）**
 
@@ -48,12 +48,12 @@
 ```mermaid
 xychart-beta
     title "nikoteressi/alpaka-desktop 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-11-26 11 → 2026-12-25 11（+0）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

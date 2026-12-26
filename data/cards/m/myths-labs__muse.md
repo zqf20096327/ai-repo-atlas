@@ -1,6 +1,6 @@
 # myths-labs/muse
 
-⭐ 42 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/myths-labs/muse) · [官网](https://github.com/myths-labs/muse) · 组织维护 · 中文 README
+⭐ 44 · Python · MIT · 推送 2026-12-15 · [GitHub](https://github.com/myths-labs/muse) · [官网](https://github.com/myths-labs/muse) · 组织维护 · 中文 README
 
 **面向 AI 结对编程的 Markdown 治理系统：跨会话记忆与角色管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "myths-labs/muse 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 38 --> 43
-    line [39, 40, 41, 42, 42]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-16", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 38 --> 45
+    line [39, 40, 41, 42, 44]
 ```
 
-2026-11-26 39 → 2026-12-25 42（+3）
+2026-11-27 39 → 2026-12-26 44（+5）
 
 
 ---

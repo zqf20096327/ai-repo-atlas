@@ -1,6 +1,6 @@
 # advenimus/conduit-desktop
 
-⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
+⭐ 26 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/advenimus/conduit-desktop) · [官网](https://conduitdesktop.com) · 组织维护
 
 **给运维/开发者的跨平台远程连接管理器，内置 MCP 供 agent 操作基础设施**
 
@@ -46,12 +46,12 @@ Conduit 是一个桌面端连接管理器，将 SSH、RDP、VNC 和 web 会话�
 ```mermaid
 xychart-beta
     title "advenimus/conduit-desktop 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 20 --> 27
     line [21, 22, 23, 24, 26, 26]
 ```
 
-2026-11-26 21 → 2026-12-25 26（+5）
+2026-11-27 21 → 2026-12-26 26（+5）
 
 
 ---

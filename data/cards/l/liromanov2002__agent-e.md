@@ -1,6 +1,6 @@
 # liromanov2002/agent-e
 
-⭐ 190 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/liromanov2002/agent-e) · [官网](https://liromanov2002.github.io/agent-e/) · 个人维护
+⭐ 259 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/liromanov2002/agent-e) · [官网](https://liromanov2002.github.io/agent-e/) · 个人维护
 
 **Windows 桌面自动化工具：任务调度、脚本工作流与应用控制**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "liromanov2002/agent-e 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 204
-    line [42, 190]
+    title "liromanov2002/agent-e 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 21 --> 280
+    line [42, 190, 259]
 ```
 
-2026-12-24 42 → 2026-12-25 190（+148）
+2026-12-24 42 → 2026-12-26 259（+217）
 
 
 ---

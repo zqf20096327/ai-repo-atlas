@@ -44,13 +44,13 @@ LinkedIn 反滥用 AI 团队维护的 Scala/Spark 实现，提供标准孤立森
 
 ```mermaid
 xychart-beta
-    title "linkedin/isolation-forest 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 265 --> 269
-    line [266, 267, 268, 268]
+    title "linkedin/isolation-forest 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
+    y-axis "stars" 266 --> 269
+    line [267, 268, 268]
 ```
 
-2026-11-26 266 → 2026-12-25 268（+2）
+2026-11-27 267 → 2026-12-26 268（+1）
 
 
 ---

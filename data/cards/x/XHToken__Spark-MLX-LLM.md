@@ -1,6 +1,6 @@
 # XHToken/Spark-MLX-LLM
 
-⭐ 17 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/XHToken/Spark-MLX-LLM) · 个人维护 · 中文 README
+⭐ 18 · Python · Apache-2.0 · 推送 2026-11-02 · [GitHub](https://github.com/XHToken/Spark-MLX-LLM) · 个人维护 · 中文 README
 
 **在 Apple Silicon 上本地推理部署 Spark 模型的 MLX 适配运行时**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "XHToken/Spark-MLX-LLM 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 15 --> 18
-    line [17, 16, 17, 16, 17, 17]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-06", "2026-12-13", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 15 --> 19
+    line [17, 16, 17, 16, 17, 18]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 18（+1）
 
 
 ---

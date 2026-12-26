@@ -1,6 +1,6 @@
 # izam-mohammed/ragrank
 
-⭐ 47 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/izam-mohammed/ragrank) · [官网](https://ragrank.readthedocs.io/) · 个人维护
+⭐ 47 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/izam-mohammed/ragrank) · [官网](https://ragrank.readthedocs.io/) · 个人维护
 
 **RAG 流水线评测工具库：给问答质量打分并可接入 CI**
 
@@ -47,12 +47,12 @@ Python 库，读取问题、检索上下文与回答，输出 faithfulness、rel
 ```mermaid
 xychart-beta
     title "izam-mohammed/ragrank 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 46 --> 48
     line [47, 47]
 ```
 
-2026-11-26 47 → 2026-12-25 47（+0）
+2026-11-27 47 → 2026-12-26 47（+0）
 
 
 ---

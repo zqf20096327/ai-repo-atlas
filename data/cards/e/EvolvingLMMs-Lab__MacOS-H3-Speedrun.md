@@ -1,6 +1,6 @@
 # EvolvingLMMs-Lab/MacOS-H3-Speedrun
 
-⭐ 35 · Python · 推送 2026-08-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/MacOS-H3-Speedrun) · 组织维护 · 中文 README
+⭐ 36 · Python · 推送 2026-08-21 · [GitHub](https://github.com/EvolvingLMMs-Lab/MacOS-H3-Speedrun) · 组织维护 · 中文 README
 
 **Apple Silicon 上运行 MiniMax-H3 音画同步视频生成的 ComfyUI 工作流套装**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "EvolvingLMMs-Lab/MacOS-H3-Speedrun 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 31 --> 36
-    line [32, 34, 35, 34, 35, 35]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-15", "2026-12-16", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 31 --> 37
+    line [32, 34, 35, 34, 35, 36]
 ```
 
-2026-11-26 32 → 2026-12-25 35（+3）
+2026-11-27 32 → 2026-12-26 36（+4）
 
 
 ---

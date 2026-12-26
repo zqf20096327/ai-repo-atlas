@@ -1,6 +1,6 @@
 # Under-Research-Labs/CONTINUUM
 
-⭐ 34 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
+⭐ 34 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Under-Research-Labs/CONTINUUM) · [官网](https://continuum-nu-six.vercel.app) · 组织维护 · 中文 README
 
 **为长时运行 AI Agent 提供语义检查点与崩溃恢复的基础设施**
 
@@ -45,13 +45,13 @@ CONTINUUM 将 Agent 的持久任务状态与临时 LLM 上下文分离，用语�
 
 ```mermaid
 xychart-beta
-    title "Under-Research-Labs/CONTINUUM 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "Under-Research-Labs/CONTINUUM 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-19", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 25 --> 35
-    line [26, 27, 28, 31, 33, 34]
+    line [26, 27, 28, 31, 33, 34, 34]
 ```
 
-2026-11-26 26 → 2026-12-25 34（+8）
+2026-11-27 26 → 2026-12-26 34（+8）
 
 
 ---

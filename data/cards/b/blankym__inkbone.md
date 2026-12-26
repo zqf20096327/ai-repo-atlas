@@ -1,6 +1,6 @@
 # blankym/inkbone
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/blankym/inkbone) · [官网](https://blankym.github.io/inkbone/) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/blankym/inkbone) · [官网](https://blankym.github.io/inkbone/) · 个人维护 · 中文 README
 
 **中文长篇小说写作的 AI 配套质检与账本工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "blankym/inkbone 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 5 --> 8
-    line [6, 7, 7]
+    line [6, 7, 6]
 ```
 
-2026-11-26 6 → 2026-12-25 7（+1）
+2026-11-27 6 → 2026-12-26 6（+0）
 
 
 ---

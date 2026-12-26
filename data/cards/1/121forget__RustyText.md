@@ -1,6 +1,6 @@
 # 121forget/RustyText
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/121forget/RustyText) · 个人维护 · 中文 README
 
 **Windows 原生划词工具栏：划选文字即翻译、搜索、处理与 AI 问答**
 
@@ -41,6 +41,18 @@
 > L16: RustyText 是在 **TextGO** 基础上重写和扩展的 Windows 原生划词工具栏。划选文字后，可以快速翻译、搜索、转换文本或执行自定义动作。
 > L55: ## AI 功能
 > L71: - **识别**：内置规则、正则表达式、分类模型、语言识别以及扩展提供的识别方式，按快捷方式启用。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "121forget/RustyText 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

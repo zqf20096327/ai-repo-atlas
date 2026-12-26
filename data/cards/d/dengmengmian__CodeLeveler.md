@@ -1,6 +1,6 @@
 # dengmengmian/CodeLeveler
 
-⭐ 141 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
+⭐ 141 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dengmengmian/CodeLeveler) · 个人维护 · 中文 README
 
 **在本地仓库工作的终端编码 Agent，产出可审查的代码变更**
 
@@ -45,13 +45,13 @@ CodeLeveler 是一个在用户本地仓库内读取代码、编辑文件并运�
 
 ```mermaid
 xychart-beta
-    title "dengmengmian/CodeLeveler 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 139 --> 165
-    line [163, 162, 150, 141, 141]
+    title "dengmengmian/CodeLeveler 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 139 --> 164
+    line [162, 150, 141, 141]
 ```
 
-2026-11-26 163 → 2026-12-25 141（-22）
+2026-11-27 162 → 2026-12-26 141（-21）
 
 
 ---

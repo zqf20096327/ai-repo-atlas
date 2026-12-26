@@ -46,12 +46,12 @@ AgentLoom 用 YAML 定义 Supervisor/Worker 多 Agent 工作流，每个 Agent �
 ```mermaid
 xychart-beta
     title "linora-u/AgentLoom 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 166 --> 169
     line [168, 167, 167]
 ```
 
-2026-11-26 168 → 2026-12-25 167（-1）
+2026-11-27 168 → 2026-12-26 167（-1）
 
 
 ---

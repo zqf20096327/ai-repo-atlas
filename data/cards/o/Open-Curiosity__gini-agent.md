@@ -1,6 +1,6 @@
 # Open-Curiosity/gini-agent
 
-⭐ 2,268 · TypeScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Open-Curiosity/gini-agent) · 组织维护
+⭐ 2,270 · TypeScript · MIT · 推送 2026-07-18 · [GitHub](https://github.com/Open-Curiosity/gini-agent) · 组织维护
 
 **个人 AI agent 运行时：带记忆与技能学习的本地网关**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Open-Curiosity/gini-agent 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25"]
+    title "Open-Curiosity/gini-agent 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2253 --> 2435
-    line [2419, 2420, 2376, 2268, 2269, 2268]
+    line [2419, 2420, 2376, 2268, 2269, 2268, 2270]
 ```
 
-2026-11-26 2,419 → 2026-12-25 2,268（-151）
+2026-11-27 2,419 → 2026-12-26 2,270（-149）
 
 
 ---

@@ -1,6 +1,6 @@
 # stacklok/toolhive-studio
 
-⭐ 174 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/stacklok/toolhive-studio) · [官网](https://stacklok.com/download/) · 组织维护
+⭐ 175 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/stacklok/toolhive-studio) · [官网](https://stacklok.com/download/) · 组织维护
 
 **桌面应用：安全容器化安装、运行与管理 MCP 服务器**
 
@@ -45,12 +45,12 @@ ToolHive 的桌面 UI，面向需要部署 MCP 服务器的用户：以图形化
 ```mermaid
 xychart-beta
     title "stacklok/toolhive-studio 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 172 --> 175
-    line [173, 174, 174]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 172 --> 176
+    line [173, 174, 175]
 ```
 
-2026-11-26 173 → 2026-12-25 174（+1）
+2026-11-27 173 → 2026-12-26 175（+2）
 
 
 ---

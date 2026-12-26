@@ -47,12 +47,12 @@ macOS 原生 Swift/SwiftUI 应用，内置 MLX 与 llama.cpp 双引擎，无需�
 ```mermaid
 xychart-beta
     title "abgitdev/LLMmini 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

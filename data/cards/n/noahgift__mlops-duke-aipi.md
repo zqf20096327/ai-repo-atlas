@@ -46,12 +46,12 @@ Duke 工程硕士 AIPI 561《Operationalizing AI (MLOps)》课程的大纲仓库
 ```mermaid
 xychart-beta
     title "noahgift/mlops-duke-aipi 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
     y-axis "stars" 32 --> 35
     line [33, 34, 34]
 ```
 
-2026-11-26 33 → 2026-12-25 34（+1）
+2026-11-27 33 → 2026-12-26 34（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # wangzhe04/ruyi-workbench-oss
 
-⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/wangzhe04/ruyi-workbench-oss) · [官网](https://github.com/wangzhe04/ruyi-workbench-oss/releases) · 个人维护 · 中文 README
+⭐ 54 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wangzhe04/ruyi-workbench-oss) · [官网](https://github.com/wangzhe04/ruyi-workbench-oss/releases) · 个人维护 · 中文 README
 
 **面向非程序员与知识工作者的 Windows 本地 AI 办事工作台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wangzhe04/ruyi-workbench-oss 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-12", "2026-12-26"]
     y-axis "stars" 51 --> 55
     line [52, 53, 54, 54]
 ```
 
-2026-11-26 52 → 2026-12-25 54（+2）
+2026-11-27 52 → 2026-12-26 54（+2）
 
 
 ---

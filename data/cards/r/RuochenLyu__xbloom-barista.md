@@ -40,6 +40,18 @@
 > L8: 给 xBloom Studio 用的 AI 咖啡师。拍一张豆袋，说说今天想喝什么，它来挑方案，再通过蓝牙发到咖啡机。
 > L86: 不用安装，也不用接 AI。仓库内置 60 套涵盖经典流派、冠军思路、产区与冰手冲的起点方案（按豆子和场景挑 · 完整目录），也支持用 `xbar community` 联网检索和导入 xBloom 官方与社区的 2,000+ 公开
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RuochenLyu/xbloom-barista 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `05cc81be5006` · [字段定义](../../DATASET.md)*

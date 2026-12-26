@@ -1,6 +1,6 @@
 # inhabitants/sint-models
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
+⭐ 6 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/inhabitants/sint-models) · [官网](https://huggingface.co/Sapiensinteticos) · 组织维护
 
 **面向 ComfyUI 用户的开源 LoRA/模型目录，一键下载安装**
 
@@ -40,6 +40,18 @@ Sint.fyi 的模型目录仓库：收录运行于 Krea 2、MiniMax H3、Z-Image T
 > L5: Open models for Krea 2, MiniMax H3, Z-Image Turbo, MOSS Image, FLUX.3 Klein and MiniMax Music 3. Each one does one j
 > L7: The files live on Hugging Face, Civitai and ModelScope. This repo is the map, and `models.json` is the same map for 
 > L18: Python 3.8 or newer, nothing to install. LoRAs, the checkpoint and the workflows each go where ComfyUI looks for th
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inhabitants/sint-models 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 7
+    line [5, 6]
+```
+
+2026-12-25 5 → 2026-12-26 6（+1）
 
 
 ---

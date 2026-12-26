@@ -1,6 +1,6 @@
 # confluentinc/agent-skills
 
-⭐ 68 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/confluentinc/agent-skills) · 组织维护
+⭐ 68 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/confluentinc/agent-skills) · 组织维护
 
 **为开发者编码助手提供 Kafka/Flink 流处理开发技能集**
 
@@ -47,12 +47,12 @@ Confluent 维护的 AI agent 技能仓库，供编码助手（如 Claude、Curso
 ```mermaid
 xychart-beta
     title "confluentinc/agent-skills 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 66 --> 69
     line [67, 68, 68]
 ```
 
-2026-11-26 67 → 2026-12-25 68（+1）
+2026-11-27 67 → 2026-12-26 68（+1）
 
 
 ---

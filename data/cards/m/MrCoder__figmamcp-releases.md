@@ -1,6 +1,6 @@
 # MrCoder/figmamcp-releases
 
-⭐ 3 · 推送 2026-12-22 · [GitHub](https://github.com/MrCoder/figmamcp-releases) · [官网](https://figmamcp.dev) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Mac 本地 MCP 服务器+Figma 插件，让 AI 读写打开的 Figma 文件**
 

@@ -1,6 +1,6 @@
 # lijunzh/koda
 
-⭐ 17 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
 
 **Rust 编写的终端 AI 编码代理：读写项目并沙箱执行命令**
 
@@ -41,6 +41,18 @@
 > L10: **Koda is an AI coding agent for macOS and Linux.** It reads and edits your
 > L22: - **Your choice of model:** [15
 > L77: |koda-core|The engine: the agent loop, tools, approval and compaction|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lijunzh/koda 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 18
+    line [17, 17]
+```
+
+2026-12-25 17 → 2026-12-26 17（+0）
 
 
 ---

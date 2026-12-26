@@ -1,6 +1,6 @@
 # dcdpr/jp
 
-⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dcdpr/jp) · 组织维护
+⭐ 15 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dcdpr/jp) · 组织维护
 
 **面向开发者的 LLM 无关结对编程命令行工具**
 
@@ -46,12 +46,12 @@ Jean-Pierre (jp) 是 Rust 编写的单文件静态二进制 CLI 编程助手，�
 ```mermaid
 xychart-beta
     title "dcdpr/jp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 14 --> 17
     line [16, 15, 15]
 ```
 
-2026-11-26 16 → 2026-12-25 15（-1）
+2026-11-27 16 → 2026-12-26 15（-1）
 
 
 ---

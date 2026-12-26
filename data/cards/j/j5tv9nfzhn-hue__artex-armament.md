@@ -1,6 +1,6 @@
 # j5tv9nfzhn-hue/artex-armament
 
-⭐ 9 · PLpgSQL · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/j5tv9nfzhn-hue/artex-armament) · 个人维护 · 中文 README
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/j5tv9nfzhn-hue/artex-armament) · 个人维护 · 中文 README
 
 **给 ARTEX agent 加装的红队渗透技能武装包**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "j5tv9nfzhn-hue/artex-armament 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "j5tv9nfzhn-hue/artex-armament 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 5 --> 10
-    line [6, 9]
+    line [6, 9, 9]
 ```
 
-2026-12-24 6 → 2026-12-25 9（+3）
+2026-12-24 6 → 2026-12-26 9（+3）
 
 
 ---

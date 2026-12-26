@@ -1,6 +1,6 @@
 # safety-quotient-lab/psychology-agent
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/safety-quotient-lab/psychology-agent) · [官网](https://unratified.org) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-05-01 · [GitHub](https://github.com/safety-quotient-lab/psychology-agent) · [官网](https://unratified.org) · 组织维护
 
 **基于 Claude Code 的多智能体心理学分析与咨询系统**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "safety-quotient-lab/psychology-agent 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 23 --> 25
-    line [24, 24]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 23 --> 26
+    line [24, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 24（+0）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

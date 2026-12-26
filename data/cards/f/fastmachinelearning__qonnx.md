@@ -45,12 +45,12 @@ QONNX 定义 IntQuant、FloatQuant、BipolarQuant、Trunc 等自定义算子，�
 ```mermaid
 xychart-beta
     title "fastmachinelearning/qonnx 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-24", "2026-12-26"]
     y-axis "stars" 196 --> 200
     line [197, 198, 199, 199]
 ```
 
-2026-11-26 197 → 2026-12-25 199（+2）
+2026-11-27 197 → 2026-12-26 199（+2）
 
 
 ---

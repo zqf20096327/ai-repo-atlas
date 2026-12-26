@@ -1,6 +1,6 @@
 # Jerrie425/xiaohui
 
-⭐ 7 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jerrie425/xiaohui) · 个人维护 · 中文 README
+⭐ 8 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Jerrie425/xiaohui) · 个人维护 · 中文 README
 
 **Apple 芯片 Mac 上的微信 AI 自动回复助手**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Jerrie425/xiaohui 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 8
-    line [5, 6, 7]
+    title "Jerrie425/xiaohui 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 9
+    line [5, 6, 7, 8]
 ```
 
-2026-12-23 5 → 2026-12-25 7（+2）
+2026-12-23 5 → 2026-12-26 8（+3）
 
 
 ---

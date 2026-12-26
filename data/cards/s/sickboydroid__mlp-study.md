@@ -1,6 +1,6 @@
 # sickboydroid/mlp-study
 
-⭐ 6 · Python · 推送 2026-12-22 · [GitHub](https://github.com/sickboydroid/mlp-study) · 个人维护
+⭐ 7 · Python · 推送 2026-12-25 · [GitHub](https://github.com/sickboydroid/mlp-study) · 个人维护
 
 **本地离线学习应用：跟进机器学习课程进度与实验**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "sickboydroid/mlp-study 星数(近 4 点)"
-    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 7
-    line [3, 5, 6, 6]
+    x-axis ["2026-12-17", "2026-12-22", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 8
+    line [3, 5, 6, 7]
 ```
 
-2026-12-17 3 → 2026-12-25 6（+3）
+2026-12-17 3 → 2026-12-26 7（+4）
 
 
 ---

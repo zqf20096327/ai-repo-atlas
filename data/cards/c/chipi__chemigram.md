@@ -1,6 +1,6 @@
 # chipi/chemigram
 
-⭐ 10 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/chipi/chemigram) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-05-24 · [GitHub](https://github.com/chipi/chemigram) · 个人维护
 
 **面向摄影师：通过 Agent 与 MCP 驱动 darktable 编辑照片**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "chipi/chemigram 星数(近 2 点)"
-    x-axis ["2026-12-13", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-13", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-13 10 → 2026-12-25 10（+0）
+2026-12-13 10 → 2026-12-26 11（+1）
 
 
 ---

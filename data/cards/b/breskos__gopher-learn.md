@@ -1,6 +1,6 @@
 # breskos/gopher-learn
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/breskos/gopher-learn) · 个人维护
+⭐ 15 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/breskos/gopher-learn) · 个人维护
 
 **纯 Go 无依赖的神经网络库：CSV 到分类回归预测**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "breskos/gopher-learn 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 11 --> 15
-    line [12, 13, 14, 14]
+    title "breskos/gopher-learn 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-26 12 → 2026-12-25 14（+2）
+2026-11-27 13 → 2026-12-26 15（+2）
 
 
 ---

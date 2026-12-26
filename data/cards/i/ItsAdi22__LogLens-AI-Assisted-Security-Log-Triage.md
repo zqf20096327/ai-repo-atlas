@@ -1,6 +1,6 @@
 # ItsAdi22/LogLens-AI-Assisted-Security-Log-Triage
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-11-10 · [GitHub](https://github.com/ItsAdi22/LogLens-AI-Assisted-Security-Log-Triage) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向自托管运维的本地 AI 安全日志分诊工具**
 
@@ -11,7 +11,7 @@ LogLens 读取系统与 Web 日志，先用 Drain3 将日志压缩为签名模�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

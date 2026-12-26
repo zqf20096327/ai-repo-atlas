@@ -1,6 +1,6 @@
 # anthropics/agent-sdk-workshop
 
-⭐ 145 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/anthropics/agent-sdk-workshop) · 组织维护
+⭐ 146 · Python · Apache-2.0 · 推送 2026-03-05 · [GitHub](https://github.com/anthropics/agent-sdk-workshop) · 组织维护
 
 **Claude Agent SDK 实操工作坊：配置拼装生产级 Agent**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "anthropics/agent-sdk-workshop 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 142 --> 146
-    line [143, 144, 143, 144, 145, 145]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 142 --> 147
+    line [143, 144, 143, 144, 145, 146]
 ```
 
-2026-11-26 143 → 2026-12-25 145（+2）
+2026-11-27 143 → 2026-12-26 146（+3）
 
 
 ---

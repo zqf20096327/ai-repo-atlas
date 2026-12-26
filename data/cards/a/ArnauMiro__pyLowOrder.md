@@ -1,6 +1,6 @@
 # ArnauMiro/pyLowOrder
 
-⭐ 37 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
+⭐ 37 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ArnauMiro/pyLowOrder) · [官网](https://arnaumiro.github.io/pyLowOrder/) · 组织维护
 
 **面向 CFD 研究者的并行降阶建模库（POD/DMD/自编码器）**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "ArnauMiro/pyLowOrder 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
     y-axis "stars" 35 --> 38
     line [36, 37, 37]
 ```
 
-2026-11-26 36 → 2026-12-25 37（+1）
+2026-11-27 36 → 2026-12-26 37（+1）
 
 
 ---

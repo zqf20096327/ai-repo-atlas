@@ -1,6 +1,6 @@
 # Lbunc/dsh-local-llm-controller
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/Lbunc/dsh-local-llm-controller) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Lbunc/dsh-local-llm-controller) · 个人维护 · 中文 README
 
 **DSH 插件：设置页一键启停本地 llama.cpp 模型**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Lbunc/dsh-local-llm-controller 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

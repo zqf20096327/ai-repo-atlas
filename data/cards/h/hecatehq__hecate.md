@@ -1,6 +1,6 @@
 # hecatehq/hecate
 
-⭐ 25 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
+⭐ 25 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
 **面向个人操作者的 AI 工作区与运行时：统一管理模型、代理与审批**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "hecatehq/hecate 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-17", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

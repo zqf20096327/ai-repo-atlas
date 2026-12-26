@@ -1,6 +1,6 @@
 # adenaufal/anti-slop-writing
 
-⭐ 156 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adenaufal/anti-slop-writing) · 个人维护
+⭐ 157 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adenaufal/anti-slop-writing) · 个人维护
 
 **供写作者使用的可复用提示词指南，消除 AI 写作痕迹**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "adenaufal/anti-slop-writing 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 150 --> 157
-    line [151, 153, 154, 155, 156, 156]
+    x-axis ["2026-10-18", "2026-12-10", "2026-12-14", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 150 --> 158
+    line [151, 153, 154, 155, 156, 157]
 ```
 
-2026-10-18 151 → 2026-12-25 156（+5）
+2026-10-18 151 → 2026-12-26 157（+6）
 
 
 ---

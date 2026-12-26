@@ -1,6 +1,6 @@
 # hhblaze/DBreeze
 
-⭐ 581 · C# · BSD-2-Clause · 推送 2026-12-23 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
+⭐ 582 · C# · BSD-2-Clause · 推送 2026-12-25 · [GitHub](https://github.com/hhblaze/DBreeze) · 个人维护
 
 **面向 .NET 开发者的嵌入式多范式 NoSQL 数据库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "hhblaze/DBreeze 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-04", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-04", "2026-12-24", "2026-12-26"]
     y-axis "stars" 580 --> 584
-    line [582, 583, 582, 581, 581]
+    line [582, 583, 582, 581, 582]
 ```
 
-2026-11-26 582 → 2026-12-25 581（-1）
+2026-11-27 582 → 2026-12-26 582（+0）
 
 
 ---

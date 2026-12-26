@@ -1,6 +1,6 @@
 # zszazi/Deep-learning-in-cloud
 
-⭐ 829 · MIT · 推送 2026-12-10 · [GitHub](https://github.com/zszazi/Deep-learning-in-cloud) · 个人维护
+⭐ 829 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zszazi/Deep-learning-in-cloud) · 个人维护
 
 **深度学习云服务商与免费 GPU 资源清单**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zszazi/Deep-learning-in-cloud 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
     y-axis "stars" 827 --> 830
     line [828, 829, 829]
 ```
 
-2026-11-26 828 → 2026-12-25 829（+1）
+2026-11-27 828 → 2026-12-26 829（+1）
 
 
 ---

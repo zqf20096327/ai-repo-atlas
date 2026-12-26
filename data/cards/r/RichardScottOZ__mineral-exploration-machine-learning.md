@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "RichardScottOZ/mineral-exploration-machine-learning 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 361 --> 364
     line [362, 363, 363]
 ```
 
-2026-11-26 362 → 2026-12-25 363（+1）
+2026-11-27 362 → 2026-12-26 363（+1）
 
 
 ---

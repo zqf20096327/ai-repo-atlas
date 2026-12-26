@@ -1,6 +1,6 @@
 # Netflix/metaflow-service
 
-⭐ 231 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Netflix/metaflow-service) · [官网](http://www.metaflow.org) · 组织维护
+⭐ 232 · Python · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/Netflix/metaflow-service) · [官网](http://www.metaflow.org) · 组织维护
 
 **Metaflow 的元数据追踪与 UI 服务，记录 Flow/Run/Task 元数据**
 
@@ -44,13 +44,13 @@ Netflix 维护的 Metaflow 元数据服务：对数据库的薄封装，记录�
 
 ```mermaid
 xychart-beta
-    title "Netflix/metaflow-service 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 227 --> 232
-    line [228, 229, 230, 229, 230, 229, 230, 231, 231]
+    title "Netflix/metaflow-service 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 228 --> 233
+    line [229, 230, 229, 230, 229, 230, 231, 232]
 ```
 
-2026-11-26 228 → 2026-12-25 231（+3）
+2026-11-27 229 → 2026-12-26 232（+3）
 
 
 ---

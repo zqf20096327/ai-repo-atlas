@@ -1,6 +1,6 @@
 # adamnursetyawan3/amrender-skill
 
-⭐ 21 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/adamnursetyawan3/amrender-skill) · [官网](https://am.zervida.my.id/) · 个人维护
+⭐ 24 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/adamnursetyawan3/amrender-skill) · [官网](https://am.zervida.my.id/) · 个人维护
 
 **供 AI agent 与终端使用的 Alight Motion 预设检查与渲染 CLI skill**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "adamnursetyawan3/amrender-skill 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 22
-    line [3, 17, 21]
+    title "adamnursetyawan3/amrender-skill 星数(近 4 点)"
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 26
+    line [3, 17, 21, 24]
 ```
 
-2026-12-21 3 → 2026-12-25 21（+18）
+2026-12-21 3 → 2026-12-26 24（+21）
 
 
 ---

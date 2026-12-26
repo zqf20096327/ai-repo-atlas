@@ -45,12 +45,12 @@ Istat 团队为欧洲统计局 2021 Big Data Hackathon 开发的开源仪表盘�
 ```mermaid
 xychart-beta
     title "istat-methodology/cosmopolitics 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 14 --> 16
     line [15, 15]
 ```
 
-2026-11-26 15 → 2026-12-25 15（+0）
+2026-11-27 15 → 2026-12-26 15（+0）
 
 
 ---

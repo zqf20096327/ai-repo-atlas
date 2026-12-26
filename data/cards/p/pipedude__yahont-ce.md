@@ -1,6 +1,6 @@
 # pipedude/yahont-ce
 
-⭐ 58 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
+⭐ 59 · Python · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/pipedude/yahont-ce) · [官网](https://www.yahont.ai) · 组织维护 · 中文 README
 
 **自托管企业知识平台：连接公司数据源，为团队与AI代理提供带出处的RAG检索与代理能力**
 
@@ -47,12 +47,12 @@ Yahont CE 是基于开源项目 Onyx（MIT）派生的自托管平台，定位�
 ```mermaid
 xychart-beta
     title "pipedude/yahont-ce 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-04", "2026-12-09", "2026-12-26"]
     y-axis "stars" 57 --> 60
-    line [58, 59, 58, 59, 58, 58]
+    line [58, 59, 58, 59, 58, 59]
 ```
 
-2026-11-26 58 → 2026-12-25 58（+0）
+2026-11-27 58 → 2026-12-26 59（+1）
 
 
 ---

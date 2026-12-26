@@ -45,13 +45,13 @@ RAPID 是一个面向 AI 辅助开发的方法论与配套 CLI 工具，按需�
 
 ```mermaid
 xychart-beta
-    title "rapid-method/rapid-method 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "rapid-method/rapid-method 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

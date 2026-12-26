@@ -40,6 +40,18 @@
 > L3: **AI builder for Minecraft.** Describe a build to Claude — a cottage, a fantasy castle on a floating
 > L58: Requirements: macOS, Windows 10/11 or Linux, and Claude Code (terminal or desktop app) or the Claude
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "SimoneRecchia/minecraft-schematic-lab 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-25 11 → 2026-12-26 11（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `1aadf617454f` · [字段定义](../../DATASET.md)*

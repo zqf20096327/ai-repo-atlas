@@ -44,12 +44,12 @@ Depthcharge 是用于质谱数据深度学习的工具箱，以 PyTorch 模块�
 ```mermaid
 xychart-beta
     title "wfondrie/depthcharge 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 95 --> 97
     line [96, 96]
 ```
 
-2026-11-26 96 → 2026-12-25 96（+0）
+2026-11-27 96 → 2026-12-26 96（+0）
 
 
 ---

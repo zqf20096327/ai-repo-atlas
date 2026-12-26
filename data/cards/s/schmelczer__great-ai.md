@@ -1,6 +1,6 @@
 # schmelczer/great-ai
 
-⭐ 17 · Python · GPL-3.0 · 推送 2026-12-12 · [GitHub](https://github.com/schmelczer/great-ai) · [官网](https://great-ai.schmelczer.dev/) · 个人维护
+⭐ 17 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/schmelczer/great-ai) · [官网](https://great-ai.schmelczer.dev/) · 个人维护
 
 **把原型 AI 代码自动配置为可部署服务的 Python 框架**
 
@@ -45,12 +45,12 @@ Python 框架，定位在 AI 开发生命周期的原型与部署阶段之间：
 ```mermaid
 xychart-beta
     title "schmelczer/great-ai 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

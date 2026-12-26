@@ -1,6 +1,6 @@
 # optionxi/optionxi-flutter-community
 
-⭐ 10 · Dart · MIT · 推送 2026-10-27 · [GitHub](https://github.com/optionxi/optionxi-flutter-community) · [官网](https://play.google.com/store/apps/details?id=com.optionxi.app) · 个人维护
+⭐ 10 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/optionxi/optionxi-flutter-community) · [官网](https://play.google.com/store/apps/details?id=com.optionxi.app) · 个人维护
 
 **面向学习者的印度股市虚拟交易模拟 App（Flutter 开源前端）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "optionxi/optionxi-flutter-community 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

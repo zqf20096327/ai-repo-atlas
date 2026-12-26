@@ -1,6 +1,6 @@
 # Oolab-labs/patchwork-os
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Oolab-labs/patchwork-os) · [官网](https://patchworkos.com) · 个人维护
 
 **本地优先的 agent 决策层：风险动作先经审批再执行**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Oolab-labs/patchwork-os 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-26 33 → 2026-12-25 33（+0）
+2026-11-27 33 → 2026-12-26 33（+0）
 
 
 ---

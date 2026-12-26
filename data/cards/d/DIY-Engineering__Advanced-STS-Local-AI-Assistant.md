@@ -46,12 +46,12 @@ Windows 桌面应用，面向注重隐私的个人用户，实现端到端语音
 ```mermaid
 xychart-beta
     title "DIY-Engineering/Advanced-STS-Local-AI-Assistant 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nikhilunni/demucs-rs
 
-⭐ 176 · Rust · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/nikhilunni/demucs-rs) · [官网](https://nikhilunni.github.io/demucs-rs/) · 个人维护
+⭐ 177 · Rust · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/nikhilunni/demucs-rs) · [官网](https://nikhilunni.github.io/demucs-rs/) · 个人维护
 
 **Rust 实现的本地音乐源分离工具：歌曲拆分为鼓/贝斯/人声等音轨**
 
@@ -44,13 +44,13 @@ HTDemucs v4 的原生 Rust 实现，通过 Burn 框架做 GPU 加速推理，把
 
 ```mermaid
 xychart-beta
-    title "nikhilunni/demucs-rs 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 164 --> 177
-    line [165, 167, 168, 169, 170, 171, 173, 174, 176, 176]
+    title "nikhilunni/demucs-rs 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-04", "2026-12-07", "2026-12-10", "2026-12-15", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 166 --> 178
+    line [167, 168, 169, 170, 171, 173, 174, 176, 177]
 ```
 
-2026-11-26 165 → 2026-12-25 176（+11）
+2026-11-27 167 → 2026-12-26 177（+10）
 
 
 ---

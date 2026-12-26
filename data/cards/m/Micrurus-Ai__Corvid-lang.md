@@ -1,6 +1,6 @@
 # Micrurus-Ai/Corvid-lang
 
-⭐ 258 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · [官网](https://demo.corvid-lang.org/) · 组织维护
+⭐ 258 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Micrurus-Ai/Corvid-lang) · [官网](https://demo.corvid-lang.org/) · 组织维护
 
 **统一前后端、数据库与 AI 的全栈编程语言与编译器**
 
@@ -45,13 +45,13 @@ Corvid 是一门全栈编程语言及其编译器：应用类型、数据表、a
 
 ```mermaid
 xychart-beta
-    title "Micrurus-Ai/Corvid-lang 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-25"]
+    title "Micrurus-Ai/Corvid-lang 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
     y-axis "stars" 256 --> 259
-    line [258, 257, 258, 258]
+    line [257, 258, 258]
 ```
 
-2026-11-26 258 → 2026-12-25 258（+0）
+2026-11-27 257 → 2026-12-26 258（+1）
 
 
 ---

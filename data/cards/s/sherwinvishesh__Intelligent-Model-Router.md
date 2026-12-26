@@ -1,6 +1,6 @@
 # sherwinvishesh/Intelligent-Model-Router
 
-⭐ 1,102 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
+⭐ 1,103 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/sherwinvishesh/Intelligent-Model-Router) · [官网](https://sherwinvishesh.github.io/Intelligent-Model-Router/) · 个人维护
 
 **本地为每个 prompt 打分的 LLM 路由器，帮 Claude 用户省钱**
 
@@ -45,13 +45,13 @@ imr 是在用户机器上运行的提示词路由器：内置的小模型（IMR-
 
 ```mermaid
 xychart-beta
-    title "sherwinvishesh/Intelligent-Model-Router 星数(近 12 点)"
-    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
+    title "sherwinvishesh/Intelligent-Model-Router 星数(近 13 点)"
+    x-axis ["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 135 --> 1199
-    line [223, 559, 682, 813, 831, 836, 940, 1027, 1111, 1110, 1107, 1102]
+    line [223, 559, 682, 813, 831, 836, 940, 1027, 1111, 1110, 1107, 1102, 1103]
 ```
 
-2026-12-13 223 → 2026-12-25 1,102（+879）
+2026-12-13 223 → 2026-12-26 1,103（+880）
 
 
 ---

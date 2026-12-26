@@ -1,6 +1,6 @@
 # danielbusnz/Peeky
 
-⭐ 41 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/danielbusnz/Peeky) · [官网](https://getpeeky.ai) · 个人维护
+⭐ 41 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/danielbusnz/Peeky) · [官网](https://getpeeky.ai) · 个人维护
 
 **语音控制的 AI 光标助手：看屏幕、点击、打字、执行多步任务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "danielbusnz/Peeky 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 39 --> 42
     line [40, 41, 41]
 ```
 
-2026-11-26 40 → 2026-12-25 41（+1）
+2026-11-27 40 → 2026-12-26 41（+1）
 
 
 ---

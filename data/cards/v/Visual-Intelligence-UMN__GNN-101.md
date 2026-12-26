@@ -1,6 +1,6 @@
 # Visual-Intelligence-UMN/GNN-101
 
-⭐ 47 · TypeScript · 推送 2026-03-10 · [GitHub](https://github.com/Visual-Intelligence-UMN/GNN-101) · [官网](https://visual-intelligence-umn.github.io/GNN-101/) · 组织维护
+⭐ 48 · TypeScript · 推送 2026-03-10 · [GitHub](https://github.com/Visual-Intelligence-UMN/GNN-101) · [官网](https://visual-intelligence-umn.github.io/GNN-101/) · 组织维护
 
 **在浏览器中交互式学习图神经网络的可视化教育工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Visual-Intelligence-UMN/GNN-101 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 46 --> 48
-    line [47, 47]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 46 --> 49
+    line [47, 48]
 ```
 
-2026-11-26 47 → 2026-12-25 47（+0）
+2026-11-27 47 → 2026-12-26 48（+1）
 
 
 ---

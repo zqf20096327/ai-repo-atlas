@@ -1,6 +1,6 @@
 # philexohf/gleamlm
 
-⭐ 67 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
+⭐ 67 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/philexohf/gleamlm) · 个人维护 · 中文 README
 
 **给 LLM 工程师的全栈训练平台：手写轨与工业轨逐层对照**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "philexohf/gleamlm 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-16", "2026-12-26"]
     y-axis "stars" 65 --> 68
     line [67, 66, 67, 67]
 ```
 
-2026-11-26 67 → 2026-12-25 67（+0）
+2026-11-27 67 → 2026-12-26 67（+0）
 
 
 ---

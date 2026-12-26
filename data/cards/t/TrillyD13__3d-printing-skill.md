@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "TrillyD13/3d-printing-skill 星数(近 2 点)"
-    x-axis ["2026-12-12", "2026-12-25"]
+    title "TrillyD13/3d-printing-skill 星数(近 3 点)"
+    x-axis ["2026-12-12", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 12
-    line [10, 11]
+    line [10, 11, 11]
 ```
 
-2026-12-12 10 → 2026-12-25 11（+1）
+2026-12-12 10 → 2026-12-26 11（+1）
 
 
 ---

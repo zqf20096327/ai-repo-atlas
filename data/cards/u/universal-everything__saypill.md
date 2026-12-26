@@ -1,6 +1,6 @@
 # universal-everything/saypill
 
-⭐ 16 · Swift · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.universaleverything.io/) · 组织维护
+⭐ 19 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.com) · 组织维护
 
 **Mac 本地听写工具：按键说话，语音在设备上转文字**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "universal-everything/saypill 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 13 --> 17
-    line [14, 16, 16]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 13 --> 20
+    line [14, 16, 19]
 ```
 
-2026-12-23 14 → 2026-12-25 16（+2）
+2026-12-23 14 → 2026-12-26 19（+5）
 
 
 ---

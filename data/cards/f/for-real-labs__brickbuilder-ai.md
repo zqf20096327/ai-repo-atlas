@@ -1,6 +1,6 @@
 # for-real-labs/brickbuilder-ai
 
-⭐ 47 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
+⭐ 47 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/for-real-labs/brickbuilder-ai) · [官网](https://brickbuilder.ai) · 组织维护
 
 **面向乐高爱好者的文/图生成可搭建乐高模型的 AI Agent 应用**
 
@@ -45,12 +45,12 @@ BrickBuilder AI 是一个 Web 应用，其 Agent「Pip」接收文本与图像�
 ```mermaid
 xychart-beta
     title "for-real-labs/brickbuilder-ai 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-17", "2026-12-21", "2026-12-24", "2026-12-26"]
     y-axis "stars" 35 --> 48
     line [36, 40, 41, 42, 44, 45, 44, 45, 47, 47]
 ```
 
-2026-11-26 36 → 2026-12-25 47（+11）
+2026-11-27 36 → 2026-12-26 47（+11）
 
 
 ---

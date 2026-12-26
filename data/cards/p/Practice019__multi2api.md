@@ -1,6 +1,6 @@
 # Practice019/multi2api
 
-⭐ 40 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Practice019/multi2api) · 个人维护 · 中文 README
+⭐ 39 · Go · MIT · 推送 2026-11-16 · [GitHub](https://github.com/Practice019/multi2api) · 个人维护 · 中文 README
 
 **把 15 个 AI 上游聚合为 OpenAI 兼容 API 的多账号网关**
 
@@ -45,12 +45,12 @@ Go 编写的反向代理网关，将多个上游账号聚合成一个 OpenAI 兼
 ```mermaid
 xychart-beta
     title "Practice019/multi2api 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-16", "2026-12-20", "2026-12-26"]
     y-axis "stars" 35 --> 41
-    line [36, 37, 38, 40, 40]
+    line [36, 37, 38, 40, 39]
 ```
 
-2026-11-26 36 → 2026-12-25 40（+4）
+2026-11-27 36 → 2026-12-26 39（+3）
 
 
 ---

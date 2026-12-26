@@ -1,6 +1,6 @@
 # morrisalp/ConlangCrafter
 
-⭐ 52 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/morrisalp/ConlangCrafter) · [官网](https://conlangcrafter.github.io) · 组织维护
+⭐ 54 · Python · MIT · 推送 2026-07-25 · [GitHub](https://github.com/morrisalp/ConlangCrafter) · [官网](https://conlangcrafter.github.io) · 组织维护
 
 **多阶段 LLM 流水线自动构造人造语言（语音/语法/词汇/翻译）**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "morrisalp/ConlangCrafter 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 49 --> 53
-    line [50, 51, 52, 52]
+    title "morrisalp/ConlangCrafter 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
+    y-axis "stars" 50 --> 55
+    line [51, 52, 54]
 ```
 
-2026-11-26 50 → 2026-12-25 52（+2）
+2026-11-27 51 → 2026-12-26 54（+3）
 
 
 ---

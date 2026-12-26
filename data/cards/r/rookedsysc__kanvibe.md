@@ -1,6 +1,6 @@
 # rookedsysc/kanvibe
 
-⭐ 158 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/rookedsysc/kanvibe) · [官网](https://kanvibe.rookedsysc.com) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rookedsysc/kanvibe) · [官网](https://kanvibe.rookedsysc.com) · 个人维护 · 中文 README
 
 **面向 AI 编程 agent 的键盘优先桌面看板工作区**
 
@@ -45,12 +45,12 @@ macOS 桌面看板应用，将 Claude Code、Codex、Gemini CLI、OpenCode 等 A
 ```mermaid
 xychart-beta
     title "rookedsysc/kanvibe 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 151 --> 159
-    line [152, 156, 157, 158, 158]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-14", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 151 --> 160
+    line [152, 156, 157, 158, 159]
 ```
 
-2026-11-26 152 → 2026-12-25 158（+6）
+2026-11-27 152 → 2026-12-26 159（+7）
 
 
 ---

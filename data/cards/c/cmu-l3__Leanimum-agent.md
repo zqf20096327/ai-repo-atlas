@@ -1,6 +1,6 @@
 # cmu-l3/Leanimum-agent
 
-⭐ 14 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/cmu-l3/Leanimum-agent) · [官网](https://cmu-l3.github.io/Leanimum-agent/) · 组织维护
+⭐ 15 · Python · NOASSERTION · 推送 2026-10-25 · [GitHub](https://github.com/cmu-l3/Leanimum-agent) · [官网](https://cmu-l3.github.io/Leanimum-agent/) · 组织维护
 
 **约百行的极简 bash 代理，用于 Lean 定理证明与编程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "cmu-l3/Leanimum-agent 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-25"]
-    y-axis "stars" 12 --> 15
-    line [13, 14, 14]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-26"]
+    y-axis "stars" 12 --> 16
+    line [13, 14, 15]
 ```
 
-2026-11-26 13 → 2026-12-25 14（+1）
+2026-11-27 13 → 2026-12-26 15（+2）
 
 
 ---

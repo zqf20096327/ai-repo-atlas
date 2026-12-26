@@ -1,6 +1,6 @@
 # znlgis/znlgis.github.io
 
-⭐ 26 · JavaScript · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/znlgis/znlgis.github.io) · [官网](https://znlgis.github.io/) · 个人维护 · 中文 README
+⭐ 27 · JavaScript · LGPL-2.1 · 推送 2026-12-08 · [GitHub](https://github.com/znlgis/znlgis.github.io) · [官网](https://znlgis.github.io/) · 个人维护 · 中文 README
 
 **GIS/CAD/C# 开发者的中文技术教程博客（1615 篇）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "znlgis/znlgis.github.io 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 23 --> 27
-    line [24, 25, 26, 26]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 23 --> 28
+    line [24, 25, 26, 27]
 ```
 
-2026-11-26 24 → 2026-12-25 26（+2）
+2026-11-27 24 → 2026-12-26 27（+3）
 
 
 ---

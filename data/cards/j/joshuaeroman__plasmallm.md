@@ -1,6 +1,6 @@
 # joshuaeroman/plasmallm
 
-⭐ 31 · QML · GPL-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/joshuaeroman/plasmallm) · 个人维护
+⭐ 31 · QML · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/joshuaeroman/plasmallm) · 个人维护
 
 **KDE Plasma 6 桌面的 LLM 聊天小组件**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joshuaeroman/plasmallm 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 30 --> 32
     line [31, 31]
 ```
 
-2026-11-26 31 → 2026-12-25 31（+0）
+2026-11-27 31 → 2026-12-26 31（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # CacheTrueRain02/pinecone-cli
 
-⭐ 181 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/CacheTrueRain02/pinecone-cli) · [官网](https://cachetruerain02.github.io/pinecone-cli/) · 个人维护
+⭐ 264 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/CacheTrueRain02/pinecone-cli) · [官网](https://cachetruerain02.github.io/pinecone-cli/) · 个人维护
 
 **在终端管理 Pinecone 向量数据库索引与记录的 CLI**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "CacheTrueRain02/pinecone-cli 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 194
-    line [49, 181]
+    title "CacheTrueRain02/pinecone-cli 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 28 --> 285
+    line [49, 181, 264]
 ```
 
-2026-12-24 49 → 2026-12-25 181（+132）
+2026-12-24 49 → 2026-12-26 264（+215）
 
 
 ---

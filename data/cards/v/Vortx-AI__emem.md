@@ -42,6 +42,18 @@ emem 是面向物理世界数据的只读记忆层：以地点（cell64）与时
 > L7:  An MCP server, a REST API and clients for Python and TypeScript. Your agent asks about a real place and gets a date
 > L103: **Earth memory** is addressed by place, band and time: weather, air, water, land, crops, forests, terrain and buil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Vortx-AI/emem 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 91 --> 93
+    line [92, 92]
+```
+
+2026-12-25 92 → 2026-12-26 92（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b4d4e3562666` · [字段定义](../../DATASET.md)*

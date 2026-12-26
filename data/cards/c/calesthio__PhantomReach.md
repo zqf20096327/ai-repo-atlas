@@ -1,6 +1,6 @@
 # calesthio/PhantomReach
 
-⭐ 77 · TypeScript · AGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/calesthio/PhantomReach) · [官网](https://github.com/calesthio/PhantomReach) · 个人维护
+⭐ 78 · TypeScript · AGPL-3.0 · 推送 2026-06-27 · [GitHub](https://github.com/calesthio/PhantomReach) · [官网](https://github.com/calesthio/PhantomReach) · 个人维护
 
 **给营销人员的本地商家情报审计工具，AI 生成顾问式报告**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "calesthio/PhantomReach 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 75 --> 78
-    line [77, 76, 77, 77]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 75 --> 79
+    line [77, 76, 77, 78]
 ```
 
-2026-11-26 77 → 2026-12-25 77（+0）
+2026-11-27 77 → 2026-12-26 78（+1）
 
 
 ---

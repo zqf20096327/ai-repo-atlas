@@ -1,6 +1,6 @@
 # trekhleb/trekhleb.github.io
 
-⭐ 241 · TypeScript · 0BSD · 推送 2026-12-24 · [GitHub](https://github.com/trekhleb/trekhleb.github.io) · [官网](https://trekhleb.dev) · 个人维护
+⭐ 241 · TypeScript · 0BSD · 推送 2026-12-25 · [GitHub](https://github.com/trekhleb/trekhleb.github.io) · [官网](https://trekhleb.dev) · 个人维护
 
 **工程师个人网站源码：项目集与 ML/Web 博客**
 
@@ -45,12 +45,12 @@ trekhleb.dev 个人网站的源码仓库，基于 Gatsby 构建，收集作者�
 ```mermaid
 xychart-beta
     title "trekhleb/trekhleb.github.io 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 240 --> 242
     line [241, 241]
 ```
 
-2026-11-26 241 → 2026-12-25 241（+0）
+2026-11-27 241 → 2026-12-26 241（+0）
 
 
 ---

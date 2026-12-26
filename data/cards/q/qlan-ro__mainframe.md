@@ -1,6 +1,6 @@
 # qlan-ro/mainframe
 
-⭐ 45 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qlan-ro/mainframe) · [官网](https://github.com/qlan-ro/mainframe) · 个人维护
+⭐ 45 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/qlan-ro/mainframe) · [官网](https://github.com/qlan-ro/mainframe) · 个人维护
 
 **统一管理多个 AI 编码 agent 的桌面开发环境**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "qlan-ro/mainframe 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 43 --> 46
     line [44, 45, 45]
 ```
 
-2026-11-26 44 → 2026-12-25 45（+1）
+2026-11-27 44 → 2026-12-26 45（+1）
 
 
 ---

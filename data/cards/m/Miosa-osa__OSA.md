@@ -1,6 +1,6 @@
 # Miosa-osa/OSA
 
-⭐ 83 · Elixir · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Miosa-osa/OSA) · 组织维护
+⭐ 84 · Elixir · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Miosa-osa/OSA) · 组织维护
 
 **终端 AI 代理：分类任务、过滤噪声并路由到多模型执行**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Miosa-osa/OSA 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 80 --> 84
-    line [81, 82, 83, 83]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 80 --> 85
+    line [81, 82, 83, 84]
 ```
 
-2026-11-26 81 → 2026-12-25 83（+2）
+2026-11-27 81 → 2026-12-26 84（+3）
 
 
 ---

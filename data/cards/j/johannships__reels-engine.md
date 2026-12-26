@@ -1,6 +1,6 @@
 # johannships/reels-engine
 
-⭐ 17 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/johannships/reels-engine) · [官网](https://johann.fyi) · 个人维护
+⭐ 18 · TypeScript · MIT · 推送 2026-10-19 · [GitHub](https://github.com/johannships/reels-engine) · [官网](https://johann.fyi) · 个人维护
 
 **用 AI agent 把真人原始素材自动剪辑成短视频的引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "johannships/reels-engine 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 15 --> 18
-    line [16, 17, 17]
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 15 --> 19
+    line [16, 17, 18]
 ```
 
-2026-11-26 16 → 2026-12-25 17（+1）
+2026-11-27 16 → 2026-12-26 18（+2）
 
 
 ---

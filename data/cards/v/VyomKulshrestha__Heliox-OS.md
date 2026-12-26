@@ -1,6 +1,6 @@
 # VyomKulshrestha/Heliox-OS
 
-⭐ 70 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
+⭐ 70 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/VyomKulshrestha/Heliox-OS) · [官网](https://www.helioxos.dev/) · 个人维护
 
 **自然语言控制桌面操作的开源 agent，带计划审批与撤销**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "VyomKulshrestha/Heliox-OS 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 69 --> 72
     line [71, 70, 70]
 ```
 
-2026-11-26 71 → 2026-12-25 70（-1）
+2026-11-27 71 → 2026-12-26 70（-1）
 
 
 ---

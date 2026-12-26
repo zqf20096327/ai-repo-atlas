@@ -1,6 +1,6 @@
 # identArk/identark
 
-⭐ 20 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
+⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/identArk/identark) · [官网](https://identark.io) · 组织维护
 
 **给 AI Agent 的凭据隔离网关 SDK：能力按需授予并留审计**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "identArk/identark 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-22", "2026-12-26"]
     y-axis "stars" 15 --> 21
     line [16, 17, 18, 20, 20]
 ```
 
-2026-11-26 16 → 2026-12-25 20（+4）
+2026-11-27 16 → 2026-12-26 20（+4）
 
 
 ---

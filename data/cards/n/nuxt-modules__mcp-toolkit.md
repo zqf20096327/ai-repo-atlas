@@ -1,6 +1,6 @@
 # nuxt-modules/mcp-toolkit
 
-⭐ 188 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nuxt-modules/mcp-toolkit) · [官网](https://mcp-toolkit.nuxt.dev) · 组织维护
+⭐ 189 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/nuxt-modules/mcp-toolkit) · [官网](https://mcp-toolkit.nuxt.dev) · 组织维护
 
 **在 Nuxt 应用内零配置构建 MCP 服务器的模块**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "nuxt-modules/mcp-toolkit 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 181 --> 189
-    line [182, 183, 184, 183, 184, 186, 187, 188, 188]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-13", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 181 --> 190
+    line [182, 183, 184, 183, 184, 186, 187, 188, 189]
 ```
 
-2026-11-26 182 → 2026-12-25 188（+6）
+2026-11-27 182 → 2026-12-26 189（+7）
 
 
 ---

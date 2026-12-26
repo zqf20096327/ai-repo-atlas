@@ -1,6 +1,6 @@
 # xxinjie21/Smart-Quiz-Tutor
 
-⭐ 10 · TypeScript · 0BSD · 推送 2026-09-22 · [GitHub](https://github.com/xxinjie21/Smart-Quiz-Tutor) · [官网](https://github.com/xxinjie21/Smart-Quiz-Tutor/releases) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **Obsidian 笔记 AI 出题与 SM-2 间隔复习插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | 0BSD |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

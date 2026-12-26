@@ -1,6 +1,6 @@
 # jjiantong/Awesome-KV-Cache-Optimization
 
-⭐ 434 · Python · 推送 2026-12-24 · [GitHub](https://github.com/jjiantong/Awesome-KV-Cache-Optimization) · [官网](https://jjiantong.github.io/Awesome-KV-Cache-Optimization/) · 组织维护 · 中文 README
+⭐ 435 · Python · 推送 2026-12-24 · [GitHub](https://github.com/jjiantong/Awesome-KV-Cache-Optimization) · [官网](https://jjiantong.github.io/Awesome-KV-Cache-Optimization/) · 组织维护 · 中文 README
 
 **LLM 服务中 KV Cache 优化方法的论文策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jjiantong/Awesome-KV-Cache-Optimization 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 427 --> 435
-    line [428, 429, 432, 433, 434, 434]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-16", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 427 --> 436
+    line [428, 429, 432, 433, 434, 435]
 ```
 
-2026-11-26 428 → 2026-12-25 434（+6）
+2026-11-27 428 → 2026-12-26 435（+7）
 
 
 ---

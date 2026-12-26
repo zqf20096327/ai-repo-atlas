@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/roblox-animation
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/roblox-animation) · [官网](https://claravale.studio/skills/roblox-animation) · 组织维护
 
 **指导 AI Agent 用代码生成 Roblox 风格竖版 3D 短片的技能**
 
@@ -40,6 +40,18 @@
 > L5: Turn a story idea or a script into a vertical, narrated 3D short. The **Roblox Animation Skill** guides Codex, Claud
 > L17: ## Install with a prompt
 > L83: - **Edge TTS** sends script text to Microsoft. Defaults are `en-US-ChristopherNeural` and `+20%`.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Clara-Vale-Studio/roblox-animation 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 18
+    line [4, 17]
+```
+
+2026-12-25 4 → 2026-12-26 17（+13）
 
 
 ---

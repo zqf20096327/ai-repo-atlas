@@ -1,6 +1,6 @@
 # PerryLink/dsh-score
 
-⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 个人维护 · 中文 README
+⭐ 17 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-score) · [官网](https://www.npmjs.com/package/dsh-score) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 插件做多维质量评分的 DSH 插件**
 
@@ -46,12 +46,12 @@ DeepSeek Harness 平台的插件，面向 DSH 插件生态做质量评分：对 
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-score 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 15 --> 18
     line [16, 17, 17]
 ```
 
-2026-11-26 16 → 2026-12-25 17（+1）
+2026-11-27 16 → 2026-12-26 17（+1）
 
 
 ---

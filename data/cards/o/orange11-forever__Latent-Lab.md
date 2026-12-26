@@ -42,6 +42,18 @@
 > L89: |**模型与实验引擎**|**PyTorch 2.x（CUDA / CPU）**、**Ollama 原生接口**、**OpenAI 兼容接口**|外部推理服务负责生成与原生用量报告。PyTorch 执行训练、探针与快照回放|
 > L116: - **操作系统**：Windows 10 / 11（自带 Edge WebView2 运行时即可打开原生桌面窗口）
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "orange11-forever/Latent-Lab 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b0e6dde890f6` · [字段定义](../../DATASET.md)*

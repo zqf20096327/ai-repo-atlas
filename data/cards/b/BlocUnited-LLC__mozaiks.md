@@ -1,6 +1,6 @@
 # BlocUnited-LLC/mozaiks
 
-⭐ 25 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/BlocUnited-LLC/mozaiks) · 组织维护
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BlocUnited-LLC/mozaiks) · 组织维护
 
 **自托管运行时：以 YAML+轻量代码定义并运行多租户 AI 应用**
 
@@ -46,12 +46,12 @@ Mozaiks 是一个自托管的 AI 应用工厂运行时，将 Studio（应用创�
 ```mermaid
 xychart-beta
     title "BlocUnited-LLC/mozaiks 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-26"]
     y-axis "stars" 23 --> 26
     line [24, 25, 25]
 ```
 
-2026-11-26 24 → 2026-12-25 25（+1）
+2026-11-27 24 → 2026-12-26 25（+1）
 
 
 ---

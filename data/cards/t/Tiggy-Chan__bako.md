@@ -1,6 +1,6 @@
 # Tiggy-Chan/bako
 
-⭐ 89 · Kotlin · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/Tiggy-Chan/bako) · [官网](https://bako.run) · 组织维护 · 中文 README
+⭐ 92 · Kotlin · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tiggy-Chan/bako) · [官网](https://bako.run) · 组织维护 · 中文 README
 
 **Android 离线多模态 AI 工作台：本地 Agent 编排 8 类模态**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "Tiggy-Chan/bako 星数(近 6 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 79 --> 90
-    line [80, 83, 84, 85, 88, 89]
+    title "Tiggy-Chan/bako 星数(近 7 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 79 --> 93
+    line [80, 83, 84, 85, 88, 89, 92]
 ```
 
-2026-12-18 80 → 2026-12-25 89（+9）
+2026-12-18 80 → 2026-12-26 92（+12）
 
 
 ---

@@ -1,6 +1,6 @@
 # NeelParekh17/TuxDive
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NeelParekh17/TuxDive) · [官网](https://neelparekh17.github.io/TuxDive/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NeelParekh17/TuxDive) · [官网](https://neelparekh17.github.io/TuxDive/) · 个人维护
 
 **Ubuntu 桌面语音控制 AI agent，OpenAI Skydive 的开源替代**
 
@@ -41,6 +41,18 @@
 > L7: **Talk to your Ubuntu desktop and it does the work.** TuxDive is a free, open-source alternative to OpenAI Skydive f
 > L27: Inspired by Freefall (MIT — see THIRD_PARTY_NOTICES.md) and OpenAI Skydive, **TuxDive** pairs a native Ubuntu deskt
 > L40: |**Models**|Antigravity and ChatGPT through their signed-in command line tools, OpenRouter, Gemini, Claude, OpenAI,
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "NeelParekh17/TuxDive 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

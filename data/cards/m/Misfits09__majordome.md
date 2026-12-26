@@ -1,6 +1,6 @@
 # Misfits09/majordome
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Misfits09/majordome) · [官网](https://majordome.mintlify.site) · 组织维护
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Misfits09/majordome) · [官网](https://majordome.mintlify.site) · 组织维护
 
 **团队自托管编码 agent 平台：沙箱执行任务并开 PR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Misfits09/majordome 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Rudd-O/beanhand
 
-⭐ 10 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Rudd-O/beanhand) · 个人维护
+⭐ 11 · Python · GPL-3.0 · 推送 2026-10-23 · [GitHub](https://github.com/Rudd-O/beanhand) · 个人维护
 
 **面向 Beancount 记账用户的收据处理 CLI，用 LLM 自动录入与整理交易**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Rudd-O/beanhand 星数(近 2 点)"
-    x-axis ["2026-12-18", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-12-18", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-12-18 10 → 2026-12-25 10（+0）
+2026-12-18 10 → 2026-12-26 11（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # elbruno/ElBruno.QwenTTS
 
-⭐ 45 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/ElBruno.QwenTTS) · 个人维护
+⭐ 46 · C# · MIT · 推送 2026-11-18 · [GitHub](https://github.com/elbruno/ElBruno.QwenTTS) · 个人维护
 
 **在 C#/.NET 中本地运行 Qwen3-TTS 语音合成的 ONNX 管线库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "elbruno/ElBruno.QwenTTS 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 42 --> 46
-    line [43, 44, 45, 45]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 42 --> 47
+    line [43, 44, 45, 46]
 ```
 
-2026-11-26 43 → 2026-12-25 45（+2）
+2026-11-27 43 → 2026-12-26 46（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # MiniMax-AI/MiniMax-M2.5
 
-⭐ 589 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.5) · 组织维护
+⭐ 590 · NOASSERTION · 推送 2026-10-26 · [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.5) · 组织维护
 
 **MiniMax 面向编码与 Agent 任务的旗舰大模型发布说明**
 
@@ -44,13 +44,13 @@ MiniMax 发布的 M2.5 系列基础模型（含更快吞吐的 M2.5-Lightning �
 
 ```mermaid
 xychart-beta
-    title "MiniMax-AI/MiniMax-M2.5 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 586 --> 590
-    line [588, 587, 588, 587, 588, 589]
+    title "MiniMax-AI/MiniMax-M2.5 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-19", "2026-12-20", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 586 --> 591
+    line [588, 587, 588, 587, 588, 589, 590]
 ```
 
-2026-11-26 588 → 2026-12-25 589（+1）
+2026-11-27 588 → 2026-12-26 590（+2）
 
 
 ---

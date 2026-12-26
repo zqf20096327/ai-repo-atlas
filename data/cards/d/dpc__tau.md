@@ -1,6 +1,6 @@
 # dpc/tau
 
-⭐ 105 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dpc/tau) · [官网](https://tau-agent.dev/) · 个人维护
+⭐ 105 · Rust · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dpc/tau) · [官网](https://tau-agent.dev/) · 个人维护
 
 **面向 Unix 命令行用户的极简本地 coding agent**
 
@@ -43,12 +43,12 @@ Tau 是一个 Unix 风格的命令行 coding agent，面向希望在本地获得
 ```mermaid
 xychart-beta
     title "dpc/tau 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 104 --> 107
     line [105, 106, 105, 105]
 ```
 
-2026-11-26 105 → 2026-12-25 105（+0）
+2026-11-27 105 → 2026-12-26 105（+0）
 
 
 ---

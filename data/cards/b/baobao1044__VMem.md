@@ -1,6 +1,6 @@
 # baobao1044/VMem
 
-⭐ 5 · Rust · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/baobao1044/VMem) · 个人维护
+⭐ 5 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/baobao1044/VMem) · 个人维护
 
 **为 LLM 推理提供压缩内存/双 GPU VRAM/SSD 分层虚拟内存的 Rust 库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "baobao1044/VMem 星数(近 3 点)"
-    x-axis ["2026-12-18", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-18", "2026-12-21", "2026-12-26"]
     y-axis "stars" 3 --> 6
     line [4, 5, 5]
 ```
 
-2026-12-18 4 → 2026-12-25 5（+1）
+2026-12-18 4 → 2026-12-26 5（+1）
 
 
 ---

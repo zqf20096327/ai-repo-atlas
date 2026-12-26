@@ -1,6 +1,6 @@
 # loong64/ollama
 
-⭐ 13 · Dockerfile · MIT · 推送 2026-12-19 · [GitHub](https://github.com/loong64/ollama) · [官网](https://github.com/ollama/ollama) · 组织维护
+⭐ 13 · Dockerfile · MIT · 推送 2026-12-25 · [GitHub](https://github.com/loong64/ollama) · [官网](https://github.com/ollama/ollama) · 组织维护
 
 **本地大模型运行时：下载、运行与管理 LLM 及其 API**
 
@@ -45,12 +45,12 @@ Ollama 是在 macOS、Windows、Linux 与 Docker 上本地运行大语言模型�
 ```mermaid
 xychart-beta
     title "loong64/ollama 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-21", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

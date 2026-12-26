@@ -1,6 +1,6 @@
 # tony-sha/opendive
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tony-sha/opendive) · [官网](https://tony-sha.github.io/opendive/) · 个人维护 · 中文 README
+⭐ 5 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/tony-sha/opendive) · [官网](https://tony-sha.github.io/opendive/) · 个人维护 · 中文 README
 
 **开源 macOS 桌面 AI Agent，替代 OpenAI Skydive**
 
@@ -47,12 +47,12 @@ OpenDive 是面向 macOS（14+，Apple Silicon）的原生菜单栏桌面 Agent 
 ```mermaid
 xychart-beta
     title "tony-sha/opendive 星数(近 2 点)"
-    x-axis ["2026-12-19", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-19", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 5]
 ```
 
-2026-12-19 3 → 2026-12-25 3（+0）
+2026-12-19 3 → 2026-12-26 5（+2）
 
 
 ---

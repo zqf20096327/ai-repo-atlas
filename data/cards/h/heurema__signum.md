@@ -1,6 +1,6 @@
 # heurema/signum
 
-⭐ 18 · Shell · MIT · 推送 2026-11-26 · [GitHub](https://github.com/heurema/signum) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/heurema/signum) · 个人维护
 
 **Codex 插件：跨会话保留项目决策并转化为可验证契约**
 
@@ -45,12 +45,12 @@ Signum 是 OpenAI Codex 的插件，将对话中达成一致的决策记录到�
 ```mermaid
 xychart-beta
     title "heurema/signum 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

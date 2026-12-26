@@ -1,6 +1,6 @@
 # kantan-kanto/ComfyUI-LLM-Session
 
-⭐ 39 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/kantan-kanto/ComfyUI-LLM-Session) · 个人维护 · 中文 README
+⭐ 40 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/kantan-kanto/ComfyUI-LLM-Session) · 个人维护 · 中文 README
 
 **在 ComfyUI 内运行本地 GGUF 模型的会话节点集**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kantan-kanto/ComfyUI-LLM-Session 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-12-21 39 → 2026-12-25 39（+0）
+2026-12-21 39 → 2026-12-26 40（+1）
 
 
 ---

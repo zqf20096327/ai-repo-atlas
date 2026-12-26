@@ -1,6 +1,6 @@
 # Audrey-cn/agent-dispatch
 
-⭐ 371 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
+⭐ 393 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
 
 **面向编码 Agent 的本地 AI 模型网关与协议兼容层**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Audrey-cn/agent-dispatch 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 22 --> 402
-    line [53, 99, 137, 158, 220, 276, 311, 371]
+    title "Audrey-cn/agent-dispatch 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 19 --> 427
+    line [53, 99, 137, 158, 220, 276, 311, 371, 393]
 ```
 
-2026-12-18 53 → 2026-12-25 371（+318）
+2026-12-18 53 → 2026-12-26 393（+340）
 
 
 ---

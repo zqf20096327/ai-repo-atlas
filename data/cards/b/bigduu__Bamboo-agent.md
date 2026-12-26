@@ -1,6 +1,6 @@
 # bigduu/Bamboo-agent
 
-⭐ 28 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigduu/Bamboo-agent) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **面向开发者并集成到应用的本地优先 Rust agent 运行时**
 
@@ -47,12 +47,12 @@ Bamboo 是一个以 Rust 编写的本地 agent 运行时与 CLI 工具：启动�
 ```mermaid
 xychart-beta
     title "bigduu/Bamboo-agent 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-13", "2026-12-26"]
     y-axis "stars" 24 --> 29
     line [25, 26, 27, 28, 28]
 ```
 
-2026-11-26 25 → 2026-12-25 28（+3）
+2026-11-27 25 → 2026-12-26 28（+3）
 
 
 ---

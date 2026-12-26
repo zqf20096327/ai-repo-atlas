@@ -1,6 +1,6 @@
 # ZsTs119/openclaw-launcher
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-04-10 · [GitHub](https://github.com/ZsTs119/openclaw-launcher) · [官网](https://github.com/ZsTs119/openclaw-launcher/releases) · 个人维护 · 中文 README
+⭐ 18 · TypeScript · GPL-3.0 · 推送 2026-04-10 · [GitHub](https://github.com/ZsTs119/openclaw-launcher) · [官网](https://github.com/ZsTs119/openclaw-launcher/releases) · 个人维护 · 中文 README
 
 **零基础用户一键安装运行 OpenClaw AI 编程助手的桌面启动器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ZsTs119/openclaw-launcher 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 18 --> 20
-    line [19, 19]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 20
+    line [19, 18]
 ```
 
-2026-11-26 19 → 2026-12-25 19（+0）
+2026-11-27 19 → 2026-12-26 18（-1）
 
 
 ---

@@ -46,12 +46,12 @@ NeurIPS 2021 与 T-PAMI 2024 论文的官方 PyTorch 实现：将矢量图形的
 ```mermaid
 xychart-beta
     title "microsoft/YOLaT-VectorGraphicsRecognition 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 108 --> 110
     line [109, 109]
 ```
 
-2026-11-26 109 → 2026-12-25 109（+0）
+2026-11-27 109 → 2026-12-26 109（+0）
 
 
 ---

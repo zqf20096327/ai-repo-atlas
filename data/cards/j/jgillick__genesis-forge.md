@@ -1,6 +1,6 @@
 # jgillick/genesis-forge
 
-⭐ 56 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/jgillick/genesis-forge) · [官网](https://genesisforge.io) · 个人维护
+⭐ 57 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jgillick/genesis-forge) · [官网](https://genesisforge.io) · 个人维护
 
 **基于 Genesis 仿真器的机器人强化学习训练与部署框架**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "jgillick/genesis-forge 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 14 --> 59
-    line [17, 18, 19, 41, 50, 53, 54, 56]
+    title "jgillick/genesis-forge 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 13 --> 61
+    line [17, 18, 19, 41, 50, 53, 54, 56, 57]
 ```
 
-2026-11-26 17 → 2026-12-25 56（+39）
+2026-11-27 17 → 2026-12-26 57（+40）
 
 
 ---

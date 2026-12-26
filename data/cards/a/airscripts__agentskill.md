@@ -1,6 +1,6 @@
 # airscripts/agentskill
 
-⭐ 42 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/airscripts/agentskill) · [官网](https://github.com/airscripts/agentskill/releases) · 个人维护
+⭐ 42 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/airscripts/agentskill) · [官网](https://github.com/airscripts/agentskill/releases) · 个人维护
 
 **把代码库提取为结构化证据，供 AI agent 生成 AGENTS.md**
 
@@ -46,12 +46,12 @@ Rust 编写的命令行工具与 LLM 技能包的组合：CLI 以只读、确定
 ```mermaid
 xychart-beta
     title "airscripts/agentskill 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 40 --> 43
     line [41, 42, 42]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 41 → 2026-12-26 42（+1）
 
 
 ---

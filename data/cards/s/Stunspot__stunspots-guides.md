@@ -1,6 +1,6 @@
 # Stunspot/stunspots-guides
 
-⭐ 25 · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/Stunspot/stunspots-guides) · [官网](https://stunspot.github.io/stunspots-guides/) · 个人维护
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Stunspot/stunspots-guides) · [官网](https://stunspot.github.io/stunspots-guides/) · 个人维护
 
 **面向 AI/RAG 系统的 11 部领域知识指南索引门户**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Stunspot/stunspots-guides 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-12-24 25 → 2026-12-25 25（+0）
+2026-12-24 25 → 2026-12-26 25（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # radcrew/radcrew-unveiled
 
-⭐ 18 · TypeScript · MIT · 推送 2026-08-08 · [GitHub](https://github.com/radcrew/radcrew-unveiled) · [官网](https://radcrew.org) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/radcrew/radcrew-unveiled) · [官网](https://radcrew.org) · 组织维护
 
 **RadCrew.org 官网与 LLM 驱动的 FAQ 聊天机器人**
 
@@ -44,12 +44,12 @@ Monorepo 项目：前端为 Vite React 静态站点，后端为 FastAPI + Uvicor
 ```mermaid
 xychart-beta
     title "radcrew/radcrew-unveiled 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

@@ -44,12 +44,12 @@ README 以新闻事件（Grok 4.8 预告、Microsoft 365 Copilot 计划默认启
 ```mermaid
 xychart-beta
     title "EmmittPajerski7779/coregold-usdt-vcc-grok-4-8-microsoft-copilot-auto-renewal-guide 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-12-24 18 → 2026-12-25 18（+0）
+2026-12-24 18 → 2026-12-26 18（+0）
 
 
 ---

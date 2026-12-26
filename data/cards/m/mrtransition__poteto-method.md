@@ -40,6 +40,18 @@
 > L3: > 「土豆姐」Lauren Tan 的 AI 协作方法包 —— 一个可直接安装的 DeepSeek Harness (DSH) Skill。
 > L9: 一份按真实工作顺序组织的方法包：**开口 → 派活 → 验收 → 沉淀**。跳过任何一段，都会在后面以返工的形式补回来。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mrtransition/poteto-method 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `41432acadb11` · [字段定义](../../DATASET.md)*

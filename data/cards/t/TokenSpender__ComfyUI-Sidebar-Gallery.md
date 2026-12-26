@@ -44,13 +44,13 @@ ComfyUI 扩展，在侧边栏添加媒体浏览器：索引 output 及自选文�
 
 ```mermaid
 xychart-beta
-    title "TokenSpender/ComfyUI-Sidebar-Gallery 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-15", "2026-12-25"]
+    title "TokenSpender/ComfyUI-Sidebar-Gallery 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-15", "2026-12-25", "2026-12-26"]
     y-axis "stars" 48 --> 53
-    line [49, 50, 51, 52]
+    line [49, 50, 51, 52, 52]
 ```
 
-2026-11-26 49 → 2026-12-25 52（+3）
+2026-11-27 49 → 2026-12-26 52（+3）
 
 
 ---

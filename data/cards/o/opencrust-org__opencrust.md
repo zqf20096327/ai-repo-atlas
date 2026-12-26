@@ -1,6 +1,6 @@
 # opencrust-org/opencrust
 
-⭐ 151 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护 · 中文 README
+⭐ 150 · Rust · MIT · 推送 2026-11-08 · [GitHub](https://github.com/opencrust-org/opencrust) · 组织维护 · 中文 README
 
 **单二进制的个人多 agent 助手平台，接入 9 个聊天渠道**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "opencrust-org/opencrust 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 147 --> 152
-    line [148, 149, 150, 151, 151]
+    line [148, 149, 150, 151, 150]
 ```
 
-2026-11-26 148 → 2026-12-25 151（+3）
+2026-11-27 148 → 2026-12-26 150（+2）
 
 
 ---

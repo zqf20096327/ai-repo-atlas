@@ -1,6 +1,6 @@
 # hulibuld/dsh-get-it-for-free
 
-⭐ 41 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
+⭐ 42 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
 
 **把免费/签到型大模型账号渠道接入 DeepSeek Harness 的插件**
 
@@ -45,12 +45,12 @@ DeepSeek Harness（DSH）插件，将华为云 CodeArts、腾讯 WorkBuddy/CodeB
 ```mermaid
 xychart-beta
     title "hulibuld/dsh-get-it-for-free 星数(近 17 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 16 --> 43
-    line [18, 19, 21, 23, 24, 25, 26, 27, 30, 31, 33, 35, 36, 37, 38, 39, 41]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 44
+    line [19, 21, 23, 24, 25, 26, 27, 30, 31, 33, 35, 36, 37, 38, 39, 41, 42]
 ```
 
-2026-11-26 18 → 2026-12-25 41（+23）
+2026-11-27 19 → 2026-12-26 42（+23）
 
 
 ---

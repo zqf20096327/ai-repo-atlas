@@ -1,6 +1,6 @@
 # MrAryavart/atlas-memory
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MrAryavart/atlas-memory) · [官网](https://github.com/MrAryavart/atlas-memory#readme) · 个人维护
 
 **给 AI agent 提供本地化记忆：原子化事实存储与混合检索**
 
@@ -40,6 +40,18 @@
 
 > L3: **Local-first memory for agents and the people they work for.**
 > L13: is hybrid BM25 + local embeddings, fused with RRF. Nothing calls a network at query time.
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrAryavart/atlas-memory 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

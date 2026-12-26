@@ -1,6 +1,6 @@
 # voygr-tech/placecall
 
-⭐ 125 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
+⭐ 126 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
 **让 AI agent 拨打美国商家电话完成预订、咨询、报价的服务**
 
@@ -45,12 +45,12 @@ PlaceCall 提供电话呼叫 API 与技能插件：给定美国号码（或地�
 ```mermaid
 xychart-beta
     title "voygr-tech/placecall 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 121 --> 126
-    line [122, 123, 122, 123, 124, 125, 125]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 121 --> 127
+    line [122, 123, 122, 123, 124, 125, 126]
 ```
 
-2026-11-26 122 → 2026-12-25 125（+3）
+2026-11-27 122 → 2026-12-26 126（+4）
 
 
 ---

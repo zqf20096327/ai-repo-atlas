@@ -1,6 +1,6 @@
 # CaptainLand/AporiaX
 
-⭐ 11 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/CaptainLand/AporiaX) · [官网](https://captainland.github.io/AporiaX_web/) · 个人维护 · 中文 README
+⭐ 10 · JavaScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/CaptainLand/AporiaX) · [官网](https://captainland.github.io/AporiaX_web/) · 个人维护 · 中文 README
 
 **Windows 本地桌面 Agent：在本机工作区执行代码与文档任务**
 
@@ -45,12 +45,12 @@ Electron 桌面应用，在自己的工作区读取代码、修改文件、运�
 ```mermaid
 xychart-beta
     title "CaptainLand/AporiaX 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-20", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [11, 10]
 ```
 
-2026-12-20 11 → 2026-12-25 11（+0）
+2026-12-20 11 → 2026-12-26 10（-1）
 
 
 ---

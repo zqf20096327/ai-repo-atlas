@@ -1,6 +1,6 @@
 # fulvian/engraft-ngram
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/fulvian/engraft-ngram) · [官网](https://engraft-engram.dev) · 个人维护
+⭐ 71 · Python · Apache-2.0 · 推送 2026-09-30 · [GitHub](https://github.com/fulvian/engraft-ngram) · [官网](https://engraft-engram.dev) · 个人维护
 
 **向 LLM 的 n-gram 记忆表写入事实的研究方法，不改权重**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "fulvian/engraft-ngram 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 61 --> 71
-    line [62, 63, 67, 68, 69, 70, 70]
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-10", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 61 --> 72
+    line [62, 63, 67, 68, 69, 70, 71]
 ```
 
-2026-11-26 62 → 2026-12-25 70（+8）
+2026-11-27 62 → 2026-12-26 71（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # yunhaoli24/codex-gateway
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
+⭐ 40 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yunhaoli24/codex-gateway) · 个人维护 · 中文 README
 
 **自托管 Web 前端与 SSH 网关，浏览器管理远程 Codex 会话**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "yunhaoli24/codex-gateway 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-22", "2026-12-26"]
     y-axis "stars" 38 --> 42
-    line [39, 40, 41, 41]
+    line [39, 40, 41, 40]
 ```
 
-2026-11-26 39 → 2026-12-25 41（+2）
+2026-11-27 39 → 2026-12-26 40（+1）
 
 
 ---

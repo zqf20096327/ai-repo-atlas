@@ -1,6 +1,6 @@
 # shukur-alom/leaf-diseases-detect
 
-⭐ 154 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shukur-alom/leaf-diseases-detect) · [官网](https://leaf-diseases-detect5.streamlit.app) · 个人维护
+⭐ 153 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/shukur-alom/leaf-diseases-detect) · [官网](https://leaf-diseases-detect5.streamlit.app) · 个人维护
 
 **面向农业场景的叶片病害识别系统，输出病害、严重度与治疗建议**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "shukur-alom/leaf-diseases-detect 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 153 --> 155
-    line [154, 154]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 152 --> 155
+    line [154, 153]
 ```
 
-2026-11-26 154 → 2026-12-25 154（+0）
+2026-11-27 154 → 2026-12-26 153（-1）
 
 
 ---

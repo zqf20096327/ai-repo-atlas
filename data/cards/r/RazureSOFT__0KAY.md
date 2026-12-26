@@ -1,6 +1,6 @@
 # RazureSOFT/0KAY
 
-⭐ 15 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RazureSOFT/0KAY) · 组织维护 · 中文 README
+⭐ 16 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/RazureSOFT/0KAY) · 组织维护 · 中文 README
 
 **自托管、可记事带情绪的本地 AI 伙伴平台**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "RazureSOFT/0KAY 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 12 --> 16
-    line [13, 15, 15]
+    x-axis ["2026-11-27", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 12 --> 17
+    line [13, 15, 16]
 ```
 
-2026-11-26 13 → 2026-12-25 15（+2）
+2026-11-27 13 → 2026-12-26 16（+3）
 
 
 ---

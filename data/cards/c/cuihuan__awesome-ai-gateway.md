@@ -1,6 +1,6 @@
 # cuihuan/awesome-ai-gateway
 
-⭐ 172 · Python · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
+⭐ 173 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/cuihuan/awesome-ai-gateway) · [官网](https://cuihuan.github.io/awesome-ai-gateway/) · 个人维护 · 中文 README
 
 **开发者的 AI 网关选型清单：280+ 网关决策树与基准**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cuihuan/awesome-ai-gateway 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 159 --> 173
-    line [160, 161, 162, 163, 164, 165, 168, 169, 170, 171, 172, 172]
+    title "cuihuan/awesome-ai-gateway 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 160 --> 174
+    line [161, 162, 163, 164, 165, 168, 169, 170, 171, 172, 173]
 ```
 
-2026-11-26 160 → 2026-12-25 172（+12）
+2026-11-27 161 → 2026-12-26 173（+12）
 
 
 ---

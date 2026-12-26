@@ -1,6 +1,6 @@
 # PeterkoCZ91/esphome-wifi-csi
 
-⭐ 20 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PeterkoCZ91/esphome-wifi-csi) · 个人维护
+⭐ 21 · C++ · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PeterkoCZ91/esphome-wifi-csi) · 个人维护
 
 **基于 WiFi CSI 的 ESP32 人体存在/呼吸检测 ESPHome 组件**
 
@@ -45,13 +45,13 @@ ESPectre 的 ESPHome 外部组件分支，在 ESP32（C3/C5/C6/S3/经典款）�
 
 ```mermaid
 xychart-beta
-    title "PeterkoCZ91/esphome-wifi-csi 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 14 --> 21
-    line [15, 16, 17, 18, 19, 18, 19, 20]
+    title "PeterkoCZ91/esphome-wifi-csi 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 22
+    line [15, 16, 17, 18, 19, 18, 19, 20, 21]
 ```
 
-2026-11-26 15 → 2026-12-25 20（+5）
+2026-11-27 15 → 2026-12-26 21（+6）
 
 
 ---

@@ -45,12 +45,12 @@ FlexFringe（原 DFASAT）是 C++ 编写的灵活状态合并框架，用于从�
 ```mermaid
 xychart-beta
     title "tudelft-cda-lab/FlexFringe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 27 --> 29
     line [28, 28]
 ```
 
-2026-11-26 28 → 2026-12-25 28（+0）
+2026-11-27 28 → 2026-12-26 28（+0）
 
 
 ---

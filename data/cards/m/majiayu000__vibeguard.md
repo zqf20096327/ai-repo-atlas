@@ -1,6 +1,6 @@
 # majiayu000/vibeguard
 
-⭐ 42 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
+⭐ 42 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/majiayu000/vibeguard) · [官网](https://majiayu000.github.io/vibeguard/) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex/Grok 等编码 agent 安装本地防护钩子的 Rust CLI**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "majiayu000/vibeguard 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "majiayu000/vibeguard 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 41 --> 44
-    line [43, 42]
+    line [43, 42, 42]
 ```
 
-2026-11-26 43 → 2026-12-25 42（-1）
+2026-11-27 43 → 2026-12-26 42（-1）
 
 
 ---

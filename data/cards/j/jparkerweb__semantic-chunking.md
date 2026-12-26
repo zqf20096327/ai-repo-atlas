@@ -45,12 +45,12 @@ eQuill Labs 维护的 Node.js 分块库：将文本拆分为句子，用本地 O
 ```mermaid
 xychart-beta
     title "jparkerweb/semantic-chunking 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 143 --> 145
     line [144, 144]
 ```
 
-2026-11-26 144 → 2026-12-25 144（+0）
+2026-11-27 144 → 2026-12-26 144（+0）
 
 
 ---

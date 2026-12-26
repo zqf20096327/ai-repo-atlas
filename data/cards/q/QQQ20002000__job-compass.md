@@ -1,6 +1,6 @@
 # QQQ20002000/job-compass
 
-⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/QQQ20002000/job-compass) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/QQQ20002000/job-compass) · 个人维护 · 中文 README
 
 **给在校生的本地 AI 实习岗位检索与日报工作区**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "QQQ20002000/job-compass 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 12 --> 22
-    line [13, 21]
+    title "QQQ20002000/job-compass 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 12 --> 26
+    line [13, 21, 25]
 ```
 
-2026-12-24 13 → 2026-12-25 21（+8）
+2026-12-24 13 → 2026-12-26 25（+12）
 
 
 ---

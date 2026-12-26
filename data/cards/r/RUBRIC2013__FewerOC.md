@@ -41,6 +41,18 @@
 > L66: On every model request, a deterministic local router proposes smaller views of
 > L84: - **Two models, one provider (DeepInfra), one OS (Windows 11), OpenCode v2.5.1.** Other providers, operating system
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "RUBRIC2013/FewerOC 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 11 --> 13
+    line [12, 12]
+```
+
+2026-12-25 12 → 2026-12-26 12（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `39438bb2a0bb` · [字段定义](../../DATASET.md)*

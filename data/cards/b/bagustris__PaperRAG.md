@@ -1,6 +1,6 @@
 # bagustris/PaperRAG
 
-⭐ 11 · Python · MIT · 推送 2026-08-03 · [GitHub](https://github.com/bagustris/PaperRAG) · [官网](https://paperrag.readthedocs.org) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bagustris/PaperRAG) · [官网](https://paperrag.readthedocs.org) · 个人维护
 
 **对学术 PDF 集做本地 RAG 问答的离线 CLI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "bagustris/PaperRAG 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-19", "2026-12-22", "2026-12-26"]
     y-axis "stars" 9 --> 12
     line [10, 11, 11]
 ```
 
-2026-12-19 10 → 2026-12-25 11（+1）
+2026-12-19 10 → 2026-12-26 11（+1）
 
 
 ---

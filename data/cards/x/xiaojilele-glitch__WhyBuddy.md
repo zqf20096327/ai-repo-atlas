@@ -1,6 +1,6 @@
 # xiaojilele-glitch/WhyBuddy
 
-⭐ 383 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/xiaojilele-glitch/WhyBuddy) · [官网](http://www.miantuan.ai/) · 个人维护 · 中文 README
+⭐ 384 · TypeScript · MIT · 推送 2026-09-22 · [GitHub](https://github.com/xiaojilele-glitch/WhyBuddy) · [官网](http://www.miantuan.ai/) · 个人维护 · 中文 README
 
 **一句话需求推演出可运行产品的门控推演引擎**
 
@@ -45,13 +45,13 @@ SlideRule（中文名面团 AI）是一个产品推演引擎：输入一句话�
 
 ```mermaid
 xychart-beta
-    title "xiaojilele-glitch/WhyBuddy 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 380 --> 384
-    line [381, 382, 383]
+    title "xiaojilele-glitch/WhyBuddy 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 380 --> 385
+    line [381, 382, 383, 384]
 ```
 
-2026-11-26 381 → 2026-12-25 383（+2）
+2026-11-27 381 → 2026-12-26 384（+3）
 
 
 ---

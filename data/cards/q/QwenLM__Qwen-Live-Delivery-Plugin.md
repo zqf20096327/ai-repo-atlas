@@ -1,6 +1,6 @@
 # QwenLM/Qwen-Live-Delivery-Plugin
 
-⭐ 61 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/QwenLM/Qwen-Live-Delivery-Plugin) · 组织维护 · 中文 README
+⭐ 62 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/QwenLM/Qwen-Live-Delivery-Plugin) · 组织维护 · 中文 README
 
 **面向 Codex/Qwen/Claude 等 CLI Agent 的边交付边纠偏插件**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "QwenLM/Qwen-Live-Delivery-Plugin 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 50 --> 62
-    line [51, 52, 53, 54, 56, 58, 59, 60, 61, 61]
+    title "QwenLM/Qwen-Live-Delivery-Plugin 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-12", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 51 --> 63
+    line [52, 53, 54, 56, 58, 59, 60, 61, 62]
 ```
 
-2026-11-26 51 → 2026-12-25 61（+10）
+2026-11-27 52 → 2026-12-26 62（+10）
 
 
 ---

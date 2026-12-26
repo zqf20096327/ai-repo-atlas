@@ -1,6 +1,6 @@
 # scubamount/agent-inflight
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/scubamount/agent-inflight) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/scubamount/agent-inflight) · [官网](https://scubamount.github.io/agent-inflight/) · 个人维护
 
 **为 AI 编码代理提供跨会话交接文件，追踪未完成工作**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "scubamount/agent-inflight 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "scubamount/agent-inflight 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 11 → 2026-12-26 11（+0）
 
 
 ---

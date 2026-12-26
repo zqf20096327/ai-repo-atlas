@@ -1,6 +1,6 @@
 # doobidoo/MCP-Context-Provider
 
-⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/doobidoo/MCP-Context-Provider) · 个人维护
+⭐ 32 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/doobidoo/MCP-Context-Provider) · 个人维护
 
 **为 Claude 提供跨会话持久上下文与规则的 MCP 服务器**
 
@@ -45,12 +45,12 @@ TypeScript 编写的 MCP 服务器（stdio + HTTP），向 Claude Desktop 与 Cl
 ```mermaid
 xychart-beta
     title "doobidoo/MCP-Context-Provider 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
     y-axis "stars" 30 --> 33
     line [31, 32, 32]
 ```
 
-2026-11-26 31 → 2026-12-25 32（+1）
+2026-11-27 31 → 2026-12-26 32（+1）
 
 
 ---

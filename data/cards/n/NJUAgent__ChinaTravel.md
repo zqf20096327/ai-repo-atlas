@@ -1,6 +1,6 @@
 # NJUAgent/ChinaTravel
 
-⭐ 142 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/NJUAgent/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
+⭐ 142 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NJUAgent/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
 
 **面向语言模型的中文旅行规划基准测试集**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "NJUAgent/ChinaTravel 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 141 --> 143
     line [142, 142]
 ```
 
-2026-12-14 142 → 2026-12-25 142（+0）
+2026-12-14 142 → 2026-12-26 142（+0）
 
 
 ---

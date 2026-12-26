@@ -1,6 +1,6 @@
 # jedarden/NEEDLE
 
-⭐ 33 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jedarden/NEEDLE) · [官网](https://jedarden.com/projects/needle/) · 个人维护
+⭐ 33 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jedarden/NEEDLE) · [官网](https://jedarden.com/projects/needle/) · 个人维护
 
 **headless 编码 agent 的任务队列编排器**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "jedarden/NEEDLE 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 32 --> 34
     line [33, 33]
 ```
 
-2026-11-26 33 → 2026-12-25 33（+0）
+2026-11-27 33 → 2026-12-26 33（+0）
 
 
 ---

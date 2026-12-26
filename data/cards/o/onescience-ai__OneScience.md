@@ -1,6 +1,6 @@
 # onescience-ai/OneScience
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-11-16 · [GitHub](https://github.com/onescience-ai/OneScience) · 组织维护 · 中文 README
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/onescience-ai/OneScience) · 组织维护 · 中文 README
 
 **面向科学计算的深度学习模型工具包，覆盖气象、CFD、生信、材料等领域**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "onescience-ai/OneScience 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-12", "2026-12-17", "2026-12-26"]
     y-axis "stars" 49 --> 55
     line [50, 51, 52, 53, 54, 54]
 ```
 
-2026-11-26 50 → 2026-12-25 54（+4）
+2026-11-27 50 → 2026-12-26 54（+4）
 
 
 ---

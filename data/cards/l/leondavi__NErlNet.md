@@ -1,6 +1,6 @@
 # leondavi/NErlNet
 
-⭐ 54 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/leondavi/NErlNet) · [官网](https://leondavi.github.io/NErlNet/) · 个人维护
+⭐ 54 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/leondavi/NErlNet) · [官网](https://leondavi.github.io/NErlNet/) · 个人维护
 
 **在 IoT/边缘设备上研究部署分布式与联邦学习的框架**
 
@@ -47,12 +47,12 @@ Nerlnet 是面向 IoT 与边缘设备的分布式机器学习开源框架：用�
 ```mermaid
 xychart-beta
     title "leondavi/NErlNet 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 53 --> 55
     line [54, 54]
 ```
 
-2026-11-26 54 → 2026-12-25 54（+0）
+2026-11-27 54 → 2026-12-26 54（+0）
 
 
 ---

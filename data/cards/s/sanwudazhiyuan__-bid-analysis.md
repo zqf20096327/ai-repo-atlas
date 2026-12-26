@@ -1,6 +1,6 @@
 # sanwudazhiyuan/-bid-analysis
 
-⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/sanwudazhiyuan/-bid-analysis) · 个人维护 · 中文 README
+⭐ 48 · TypeScript · Apache-2.0 · 推送 2026-04-23 · [GitHub](https://github.com/sanwudazhiyuan/-bid-analysis) · 个人维护 · 中文 README
 
 **招标文件 AI 解析与投标文件审查系统：解读、合规审查、暗标审核**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "sanwudazhiyuan/-bid-analysis 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-16", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 42 --> 48
-    line [43, 44, 45, 46, 47, 47]
+    title "sanwudazhiyuan/-bid-analysis 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-16", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 43 --> 49
+    line [44, 45, 46, 47, 48]
 ```
 
-2026-11-26 43 → 2026-12-25 47（+4）
+2026-11-27 44 → 2026-12-26 48（+4）
 
 
 ---

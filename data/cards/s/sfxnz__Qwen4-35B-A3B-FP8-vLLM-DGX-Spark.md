@@ -40,6 +40,18 @@
 > L3: High-speed, 100% Apache-2.0 / MIT serving recipe for `Qwen/Qwen4-35B-A3B-FP8` on a single **NVIDIA DGX Spark (GB10, 
 > L15: That's it. On first launch, `./run.sh` automatically builds the pinned Docker image (`qwen4-35b-a3b-fp8-vllm-1x-spa
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "sfxnz/Qwen4-35B-A3B-FP8-vLLM-DGX-Spark 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-25 5 → 2026-12-26 5（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5ae6df57a802` · [字段定义](../../DATASET.md)*

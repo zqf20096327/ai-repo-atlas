@@ -41,6 +41,18 @@
 > L14: ## Data
 > L42: |# Records|28,619|3,000|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rishabhmisra/News-Headlines-Dataset-For-Sarcasm-Detection 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 95 --> 97
+    line [96, 96]
+```
+
+2026-12-25 96 → 2026-12-26 96（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a19efff1088a` · [字段定义](../../DATASET.md)*

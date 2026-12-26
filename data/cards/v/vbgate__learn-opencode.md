@@ -1,6 +1,6 @@
 # vbgate/learn-opencode
 
-⭐ 1,781 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
+⭐ 1,779 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vbgate/learn-opencode) · [官网](https://learnopencode.com/) · 个人维护 · 中文 README
 
 **OpenCode 中文实战教程：零基础学 AI 编程工具**
 
@@ -41,6 +41,18 @@
 > L1: OpenCode 中文实战课
 > L50: ```
 > L92: ## 🤖 AI / Agent 友好（GEO & LLMs.txt）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "vbgate/learn-opencode 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 1778 --> 1782
+    line [1781, 1779]
+```
+
+2026-12-25 1,781 → 2026-12-26 1,779（-2）
 
 
 ---

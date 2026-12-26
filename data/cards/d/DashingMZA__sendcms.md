@@ -1,6 +1,6 @@
 # DashingMZA/sendcms
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DashingMZA/sendcms) · [官网](https://sendcms.bond) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DashingMZA/sendcms) · [官网](https://sendcms.bond) · 个人维护
 
 **为任意网站提供托管联系表单后端的服务**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "DashingMZA/sendcms 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 2 --> 16
-    line [3, 6, 7, 15]
+    title "DashingMZA/sendcms 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-06", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 23
+    line [3, 6, 7, 15, 22]
 ```
 
-2026-11-26 3 → 2026-12-25 15（+12）
+2026-11-27 3 → 2026-12-26 22（+19）
 
 
 ---

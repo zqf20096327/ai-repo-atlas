@@ -1,6 +1,6 @@
 # Innei/haklex
 
-⭐ 52 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Innei/haklex) · [官网](https://haklex.innei.dev) · 个人维护 · 中文 README
+⭐ 52 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Innei/haklex) · [官网](https://haklex.innei.dev) · 个人维护 · 中文 README
 
 **面向开发者的 AI 原生 Lexical 富文本编辑器生态**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Innei/haklex 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-25"]
-    y-axis "stars" 47 --> 53
-    line [48, 49, 50, 51, 52, 52]
+    title "Innei/haklex 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-13", "2026-12-14", "2026-12-26"]
+    y-axis "stars" 48 --> 53
+    line [49, 50, 51, 52, 52]
 ```
 
-2026-11-26 48 → 2026-12-25 52（+4）
+2026-11-27 49 → 2026-12-26 52（+3）
 
 
 ---

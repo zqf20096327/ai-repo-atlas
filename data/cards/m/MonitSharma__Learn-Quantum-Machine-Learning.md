@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "MonitSharma/Learn-Quantum-Machine-Learning 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 89 --> 92
-    line [91, 90, 90]
+    title "MonitSharma/Learn-Quantum-Machine-Learning 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 89 --> 91
+    line [90, 90]
 ```
 
-2026-11-26 91 → 2026-12-25 90（-1）
+2026-11-27 90 → 2026-12-26 90（+0）
 
 
 ---

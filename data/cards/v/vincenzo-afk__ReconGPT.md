@@ -1,6 +1,6 @@
 # vincenzo-afk/ReconGPT
 
-⭐ 39 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/vincenzo-afk/ReconGPT) · [官网](https://recon-gpt.vercel.app) · 个人维护
+⭐ 39 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vincenzo-afk/ReconGPT) · [官网](https://recon-gpt.vercel.app) · 个人维护
 
 **给安全分析师的证据优先被动 OSINT 案卷工具，含 AI 助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "vincenzo-afk/ReconGPT 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 38 --> 40
     line [39, 39]
 ```
 
-2026-11-26 39 → 2026-12-25 39（+0）
+2026-11-27 39 → 2026-12-26 39（+0）
 
 
 ---

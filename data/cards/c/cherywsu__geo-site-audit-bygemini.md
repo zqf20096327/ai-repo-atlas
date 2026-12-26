@@ -1,6 +1,6 @@
 # cherywsu/geo-site-audit-bygemini
 
-⭐ 9 · 推送 2026-12-23 · [GitHub](https://github.com/cherywsu/geo-site-audit-bygemini) · 个人维护 · 中文 README
+⭐ 10 · 推送 2026-12-23 · [GitHub](https://github.com/cherywsu/geo-site-audit-bygemini) · 个人维护 · 中文 README
 
 **面向 Gemini 的 GEO 网站审计技能：评估站点在 AI 搜索中的表现**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "cherywsu/geo-site-audit-bygemini 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 10
-    line [5, 9]
+    title "cherywsu/geo-site-audit-bygemini 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 11
+    line [5, 9, 10]
 ```
 
-2026-12-24 5 → 2026-12-25 9（+4）
+2026-12-24 5 → 2026-12-26 10（+5）
 
 
 ---

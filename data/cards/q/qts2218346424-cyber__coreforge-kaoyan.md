@@ -1,6 +1,6 @@
 # qts2218346424-cyber/coreforge-kaoyan
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-kaoyan) · [官网](https://claudexxb.online) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-kaoyan) · [官网](https://claudexxb.online) · 个人维护 · 中文 README
 
 **开源免费考研 408/高数/英语/政治错题本与本地 AI 伴学工作台**
 
@@ -40,6 +40,18 @@
 
 > L96: 完全可以。默认支持纯离线零 AI 模式，课堂、仿真实验、刷题、错题排期与笔记读写 100% 可用；如需 AI 伴学，也可直接桥接本机已安装的 CLI（Claude Code / Codex / Antigravity）或本地 Ol
 > L130:  原生兼容本地 Obsidian Vault ：直接读写磁盘 <code>.md</code> 文件与 SQLite 数据库，<code>chokidar</code> 毫秒级双向同步。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "qts2218346424-cyber/coreforge-kaoyan 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
+```
+
+2026-12-25 11 → 2026-12-26 12（+1）
 
 
 ---

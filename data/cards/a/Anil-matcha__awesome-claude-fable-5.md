@@ -1,6 +1,6 @@
 # Anil-matcha/awesome-claude-fable-5
 
-⭐ 10 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5) · [官网](https://muapi.ai/playground/claude-fable-5?utm_source=github&utm_medium=about&utm_campaign=awesome-claude-fable-5) · 组织维护
+⭐ 11 · MIT · 推送 2026-10-28 · [GitHub](https://github.com/Anil-matcha/awesome-claude-fable-5) · [官网](https://muapi.ai/playground/claude-fable-5?utm_source=github&utm_medium=about&utm_campaign=awesome-claude-fable-5) · 组织维护
 
 **Claude Fable 5 用例/教程/评测的资源策展清单**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anil-matcha/awesome-claude-fable-5 星数(近 6 点)"
-    x-axis ["2026-10-18", "2026-10-24", "2026-10-30", "2026-11-06", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 3 --> 11
-    line [4, 5, 6, 5, 10, 10]
+    x-axis ["2026-10-18", "2026-10-24", "2026-10-30", "2026-11-06", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 3 --> 12
+    line [4, 5, 6, 5, 10, 11]
 ```
 
-2026-10-18 4 → 2026-12-25 10（+6）
+2026-10-18 4 → 2026-12-26 11（+7）
 
 
 ---

@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "wwweiwei/awesome-self-supervised-learning-for-tabular-data 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 213 --> 215
     line [214, 214]
 ```
 
-2026-11-26 214 → 2026-12-25 214（+0）
+2026-11-27 214 → 2026-12-26 214（+0）
 
 
 ---

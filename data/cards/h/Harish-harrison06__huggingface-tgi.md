@@ -1,6 +1,6 @@
 # Harish-harrison06/huggingface-tgi
 
-⭐ 188 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Harish-harrison06/huggingface-tgi) · [官网](https://harish-harrison06.github.io/huggingface-tgi/) · 个人维护
+⭐ 260 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Harish-harrison06/huggingface-tgi) · [官网](https://harish-harrison06.github.io/huggingface-tgi/) · 个人维护
 
 **面向 Windows 后端工程师的 HuggingFace TGI 使用参考页**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "Harish-harrison06/huggingface-tgi 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 25 --> 202
-    line [39, 188]
+    title "Harish-harrison06/huggingface-tgi 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 282
+    line [39, 188, 260]
 ```
 
-2026-12-24 39 → 2026-12-25 188（+149）
+2026-12-24 39 → 2026-12-26 260（+221）
 
 
 ---

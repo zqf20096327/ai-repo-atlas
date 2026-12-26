@@ -1,6 +1,6 @@
 # aquelity/AirBrowse
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/aquelity/AirBrowse) · [官网](https://aquelity.com) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/aquelity/AirBrowse) · [官网](https://aquelity.com) · 个人维护 · 中文 README
 
 **为 AI Agent 提供低 Token 浏览器自动化 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aquelity/AirBrowse 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 3（+0）
 
 
 ---

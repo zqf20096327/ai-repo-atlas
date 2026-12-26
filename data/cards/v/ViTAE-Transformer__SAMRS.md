@@ -46,12 +46,12 @@ NeurIPS 2023 Datasets and Benchmarks Track 论文的官方仓库：利用 SAM �
 ```mermaid
 xychart-beta
     title "ViTAE-Transformer/SAMRS 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 382 --> 384
     line [383, 383]
 ```
 
-2026-12-23 383 → 2026-12-25 383（+0）
+2026-12-23 383 → 2026-12-26 383（+0）
 
 
 ---

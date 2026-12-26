@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "AbhisumatK/Epstein_Files_RAG 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-20", "2026-12-25"]
+    title "AbhisumatK/Epstein_Files_RAG 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-20", "2026-12-25", "2026-12-26"]
     y-axis "stars" 50 --> 53
-    line [51, 52, 51]
+    line [51, 52, 51, 51]
 ```
 
-2026-11-26 51 → 2026-12-25 51（+0）
+2026-11-27 51 → 2026-12-26 51（+0）
 
 
 ---

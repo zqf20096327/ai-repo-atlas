@@ -1,10 +1,10 @@
 # xianshang33/llm-paper-daily
 
-⭐ 1,347 · Python · 推送 2026-12-24 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
+⭐ 1,348 · Python · 推送 2026-12-25 · [GitHub](https://github.com/xianshang33/llm-paper-daily) · 个人维护 · 中文 README
 
-**每日更新的 LLM/Agent 论文聚合清单，附摘要与链接**
+**LLM/Agent 论文每日更新清单，附 arXiv 链接与中文总结**
 
-自动维护的每日论文精选仓库：每天收录 LLM、Agent 相关研究，条目含 arXiv 链接、相关 GitHub 仓库和中文总结，按日期组织成表格。订阅方式为让本地 Agent（OpenClaw/Codex/Claude Code）读取仓库 SUBSCRIBE.md 并使用 paper-subscribe skill，仅读取公开的 feed-papers.json 生成 digest 与定时推送，不在本地运行抓取流程。README 未提供自行部署抓取与总结流程的完整说明。
+每日更新 LLM 与 Agent 相关研究论文的聚合仓库：每条目附 arXiv 地址、相关 GitHub 仓库链接和中文摘要总结，按日期组织为表格。订阅方式为将提示词发送给本地 Agent（OpenClaw/Codex/Claude Code），由其使用仓库的 paper-subscribe skill 读取公开的 feed-papers.json 并配置定时任务与 digest 预览；本地订阅不运行抓取或总结生产流程。内容面向追踪 LLM/Agent 研究进展的读者。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 每日更新 LLM、Agent 论文，附 arXiv 地址与相关 GitHub 仓库链接
-- 每条论文附中文总结
-- 通过 paper-subscribe skill 让本地 Agent 完成订阅配置
-- 订阅只读取公开 feed-papers.json，本地不运行抓取与总结流程
+- 每日更新 LLM、Agent 论文并附 arXiv 地址与 GitHub 仓库链接
+- 每篇论文提供中文摘要总结，按日期表格组织
+- 通过 paper-subscribe skill 支持本地 Agent 配置订阅，仅读取公开 feed-papers.json
 
 ## 适用场景
 
-- 每天跟踪 LLM/Agent 领域最新 arXiv 论文
-- 配置定时推送获取每日论文 digest
-- 查找某篇论文的原始出处与配套代码仓库
+- 我想每天追踪 LLM 与 Agent 领域的最新论文
+- 我想用本地 Agent 配置定时推送论文摘要
+- 我想快速了解某篇论文是否值得精读
 
 ## 场景标签
 
@@ -45,14 +44,14 @@
 
 ```mermaid
 xychart-beta
-    title "xianshang33/llm-paper-daily 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 1344 --> 1348
-    line [1345, 1346, 1345, 1346, 1347]
+    title "xianshang33/llm-paper-daily 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1344 --> 1349
+    line [1345, 1346, 1345, 1346, 1347, 1348]
 ```
 
-2026-11-26 1,345 → 2026-12-25 1,347（+2）
+2026-11-27 1,345 → 2026-12-26 1,348（+3）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b10c9a454c8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `51bf198863d5` · [字段定义](../../DATASET.md)*

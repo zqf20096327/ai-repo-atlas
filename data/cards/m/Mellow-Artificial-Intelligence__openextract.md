@@ -1,6 +1,6 @@
 # Mellow-Artificial-Intelligence/openextract
 
-⭐ 18 · Rust · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Mellow-Artificial-Intelligence/openextract) · [官网](https://mellow-artificial-intelligence.github.io/openextract/) · 组织维护
+⭐ 18 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Mellow-Artificial-Intelligence/openextract) · [官网](https://mellow-artificial-intelligence.github.io/openextract/) · 组织维护
 
 **Python 库：用 LLM 从文档/图像/音视频中抽取结构化数据**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Mellow-Artificial-Intelligence/openextract 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

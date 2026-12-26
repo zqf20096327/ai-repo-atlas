@@ -1,6 +1,6 @@
 # fjl-gj/meshdesk
 
-⭐ 3 · Dart · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
+⭐ 3 · Dart · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/fjl-gj/meshdesk) · [官网](https://meshdeskai.com) · 组织维护 · 中文 README
 
 **在手机上控制多台电脑的 AI 编程代理会话**
 
@@ -41,6 +41,18 @@ MeshDesk 由运行在电脑端的 Bridge 与 Android/Web 客户端组成：Bridg
 > L5: Control **Codex, Claude Code, Antigravity, DeepSeek Harness, OpenCode** and **WorkBuddy** from Android. Your agents 
 > L71: The **Bridge** runs on your computer. It starts agents, reads supported session histories and streams events to pai
 > L89: The Bridge also serves an OpenAI-compatible API at `http://127.0.0.1:7890/local/v1` by default. It uses a local key
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "fjl-gj/meshdesk 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

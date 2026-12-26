@@ -1,6 +1,6 @@
 # embedded-society/altium-designer-mcp
 
-⭐ 113 · Rust · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/embedded-society/altium-designer-mcp) · [官网](https://github.com/embedded-society/altium-designer-mcp) · 组织维护
+⭐ 113 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/embedded-society/altium-designer-mcp) · [官网](https://github.com/embedded-society/altium-designer-mcp) · 组织维护
 
 **让 AI 助手读写 Altium Designer 元件库的 MCP server**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "embedded-society/altium-designer-mcp 星数(近 13 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-13", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-22", "2026-12-23", "2026-12-26"]
     y-axis "stars" 98 --> 114
     line [99, 101, 102, 103, 104, 103, 104, 105, 106, 111, 112, 113, 113]
 ```
 
-2026-11-26 99 → 2026-12-25 113（+14）
+2026-11-27 99 → 2026-12-26 113（+14）
 
 
 ---

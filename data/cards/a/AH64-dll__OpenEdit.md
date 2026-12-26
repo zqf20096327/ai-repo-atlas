@@ -1,6 +1,6 @@
 # AH64-dll/OpenEdit
 
-⭐ 64 · Python · MIT · 推送 2026-10-17 · [GitHub](https://github.com/AH64-dll/OpenEdit) · [官网](https://ah64-dll.github.io/OpenEdit/) · 个人维护
+⭐ 64 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AH64-dll/OpenEdit) · [官网](https://ah64-dll.github.io/OpenEdit/) · 个人维护
 
 **AI 原生本地视频编辑器，通过 MCP 供 agent 驱动剪辑**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AH64-dll/OpenEdit 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-17", "2026-12-26"]
     y-axis "stars" 61 --> 65
     line [62, 63, 64, 64]
 ```
 
-2026-11-26 62 → 2026-12-25 64（+2）
+2026-11-27 62 → 2026-12-26 64（+2）
 
 
 ---

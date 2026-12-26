@@ -1,6 +1,6 @@
 # zhangheqing11/PsyHOT
 
-⭐ 13 · TypeScript · MIT · 推送 2026-11-19 · [GitHub](https://github.com/zhangheqing11/PsyHOT) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhangheqing11/PsyHOT) · 个人维护 · 中文 README
 
 **心理学/精神医学研究日报站：模型筛选94信源出中文精选**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "zhangheqing11/PsyHOT 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

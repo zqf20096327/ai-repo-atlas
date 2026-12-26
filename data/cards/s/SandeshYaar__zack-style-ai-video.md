@@ -1,6 +1,6 @@
 # SandeshYaar/zack-style-ai-video
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/SandeshYaar/zack-style-ai-video) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护 · 中文 README
 
 **把一个问题变成 3D 科普短视频的 agent 制作流水线**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "SandeshYaar/zack-style-ai-video 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 28 --> 32
-    line [29, 31, 31]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 28 --> 33
+    line [29, 31, 32]
 ```
 
-2026-12-23 29 → 2026-12-25 31（+2）
+2026-12-23 29 → 2026-12-26 32（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # TencentCloudBase/CloudBase-AI-Toolkit
 
-⭐ 1,181 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
+⭐ 1,182 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TencentCloudBase/CloudBase-AI-Toolkit) · [官网](https://docs.cloudbase.net/ai/cloudbase-ai-toolkit/) · 组织维护 · 中文 README
 
 **让 AI 编码工具接入 CloudBase 后端的 MCP/插件工具包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "TencentCloudBase/CloudBase-AI-Toolkit 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 1166 --> 1182
-    line [1169, 1167, 1170, 1169, 1170, 1171, 1174, 1176, 1177, 1176, 1177, 1178, 1179, 1180, 1181]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-06", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-16", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 1166 --> 1183
+    line [1167, 1170, 1169, 1170, 1171, 1174, 1176, 1177, 1176, 1177, 1178, 1179, 1180, 1181, 1182]
 ```
 
-2026-11-26 1,169 → 2026-12-25 1,181（+12）
+2026-11-27 1,167 → 2026-12-26 1,182（+15）
 
 
 ---

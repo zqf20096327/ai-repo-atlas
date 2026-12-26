@@ -1,6 +1,6 @@
 # svetlovtech/capsa
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
 **自托管 PostgreSQL 上的 AI agent 个人记忆与知识库，经 MCP 提供检索**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "svetlovtech/capsa 星数(近 10 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-16", "2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 43 --> 51
     line [44, 45, 46, 45, 46, 47, 49, 50, 49, 49]
 ```
 
-2026-12-04 44 → 2026-12-25 49（+5）
+2026-12-04 44 → 2026-12-26 49（+5）
 
 
 ---

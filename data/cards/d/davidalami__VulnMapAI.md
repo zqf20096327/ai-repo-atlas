@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "davidalami/VulnMapAI 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "davidalami/VulnMapAI 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 32 --> 35
-    line [34, 33]
+    line [34, 33, 33]
 ```
 
-2026-11-26 34 → 2026-12-25 33（-1）
+2026-11-27 34 → 2026-12-26 33（-1）
 
 
 ---

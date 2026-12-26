@@ -1,6 +1,6 @@
 # AryaBandhu/jiwa
 
-⭐ 480 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
+⭐ 493 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AryaBandhu/jiwa) · [官网](https://www.instagram.com/aru_code/) · 个人维护
 
 **开源语音桌面代理：用印地/英语/混语声控 Windows 与 Mac**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AryaBandhu/jiwa 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 527
-    line [10, 139, 231, 350, 400, 433, 459, 480]
+    title "AryaBandhu/jiwa 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 541
+    line [10, 139, 231, 350, 400, 433, 459, 480, 493]
 ```
 
-2026-12-18 10 → 2026-12-25 480（+470）
+2026-12-18 10 → 2026-12-26 493（+483）
 
 
 ---

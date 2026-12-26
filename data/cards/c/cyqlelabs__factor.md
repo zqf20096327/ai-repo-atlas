@@ -1,6 +1,6 @@
 # cyqlelabs/factor
 
-⭐ 13 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
+⭐ 12 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cyqlelabs/factor) · [官网](https://fctr.app) · 组织维护
 
 **运行在本机、可接电话的 AI 智能体（记忆+桌面+语音）**
 
@@ -46,12 +46,12 @@ Factor 是单个静态 Go 二进制的本地 AI agent：通过终端、Telegram�
 ```mermaid
 xychart-beta
     title "cyqlelabs/factor 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 12 --> 17
-    line [16, 13, 13]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 11 --> 17
+    line [16, 13, 12]
 ```
 
-2026-11-26 16 → 2026-12-25 13（-3）
+2026-11-27 16 → 2026-12-26 12（-4）
 
 
 ---

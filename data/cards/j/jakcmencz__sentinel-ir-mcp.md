@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir-mcp
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
 
 **供 AI 编程助手读取代码结构摘要的 MCP 服务器**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jakcmencz/sentinel-ir-mcp 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 16 --> 23
-    line [17, 21, 22]
+    title "jakcmencz/sentinel-ir-mcp 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 16 --> 26
+    line [17, 21, 22, 25]
 ```
 
-2026-12-23 17 → 2026-12-25 22（+5）
+2026-12-23 17 → 2026-12-26 25（+8）
 
 
 ---

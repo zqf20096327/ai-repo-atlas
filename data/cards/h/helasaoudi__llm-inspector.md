@@ -45,13 +45,13 @@ Python 编写的 htop 风格 CLI 工具，检视运行中的推理进程，展�
 
 ```mermaid
 xychart-beta
-    title "helasaoudi/llm-inspector 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "helasaoudi/llm-inspector 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 75 --> 78
-    line [76, 77]
+    line [76, 77, 77]
 ```
 
-2026-11-26 76 → 2026-12-25 77（+1）
+2026-11-27 76 → 2026-12-26 77（+1）
 
 
 ---

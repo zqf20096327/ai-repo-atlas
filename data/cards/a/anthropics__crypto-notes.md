@@ -1,6 +1,6 @@
 # anthropics/crypto-notes
 
-⭐ 2,314 · Lean · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/crypto-notes) · 组织维护
+⭐ 2,641 · Lean · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/crypto-notes) · 组织维护
 
 **Anthropic 发布的密码学研究笔记与工作想法仓库**
 
@@ -41,13 +41,13 @@
 
 ```mermaid
 xychart-beta
-    title "anthropics/crypto-notes 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 0 --> 2533
-    line [115, 1749, 2314]
+    title "anthropics/crypto-notes 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 0 --> 2893
+    line [115, 1749, 2314, 2641]
 ```
 
-2026-12-23 115 → 2026-12-25 2,314（+2,199）
+2026-12-23 115 → 2026-12-26 2,641（+2,526）
 
 
 ---

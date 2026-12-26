@@ -1,16 +1,16 @@
 # pipeshub-ai/pipeshub-ai
 
-⭐ 4,224 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
+⭐ 4,226 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/pipeshub-ai/pipeshub-ai) · [官网](https://pipeshub.com) · 组织维护
 
-**面向企业与 agent 的开源企业搜索与上下文层：跨 50+ 数据源检索并带引用**
+**企业 AI 搜索与 agent 上下文层：30+ 来源的权限感知检索**
 
-PipesHub 连接 Slack、Google Drive、Jira、GitHub、Microsoft 365 等 50+ 企业系统，同步数据及其权限后建立索引并构建知识图谱，形成统一上下文层。检索采用混合搜索、模式匹配、知识图谱导航与文档阅读的 agent 循环，每次工具调用按请求用户权限过滤，答案带块级引用。可通过 MCP、Python/Node.js/Go SDK 供自有 agent 调用，也可自建 no-code agent。部署用 Docker Compose 交互式安装脚本或源码构建；社区版开源，Business/Enterprise 付费版提供权限同步、SSO、审计等。
+开源的企业上下文层平台：通过 50+ 连接器同步 Slack、Google Drive、Jira、GitHub、Microsoft 365 等业务系统内容及其权限，经索引管线分块嵌入并构建知识图谱。回答由 agent 循环产出——混合检索、grep 模式匹配、图谱导航与全文阅读循环调用，每次工具调用按请求者权限过滤，答案带块级引用。面向员工提供搜索问答，面向 agent 通过 MCP 与 Node.js/Python/Go SDK 开放同一上下文，支持自托管或云版本。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,41 +20,40 @@ PipesHub 连接 Slack、Google Drive、Jira、GitHub、Microsoft 365 等 50+ 企
 
 ## 能力要点
 
-- 50+ 企业系统连接器，权限感知搜索与块级引用答案
-- agent 循环检索：混合搜索、grep、知识图谱导航、全文阅读
-- 通过 MCP 与 Python/Node.js/Go SDK 将上下文提供给外部 agent
-- 自托管 Docker Compose 部署，支持自选 LLM 提供商
+- 50+ 企业系统连接器，实时与定时索引
+- agent 循环回答：混合检索、grep、知识图谱导航、全文阅读
+- 每次工具调用按源系统权限校验，块级引用并去除编造引用
+- Node.js/Python/Go SDK 与 MCP 接入，自托管或云
 
 ## 适用场景
 
-- 给 Claude Code/Cursor 等编码助手接入公司内部知识
-- 团队统一搜索 Slack、Drive、Jira、GitHub 等分散数据
-- 在自有应用中通过 SDK/MCP 嵌入权限过滤的企业检索
-- 自托管场景下构建企业 RAG 问答与 no-code agent
+- 企业内部跨 Slack、Drive、Jira、GitHub 统一搜索与问答
+- 让 Claude Code 或 Cursor 安全访问公司知识库并带引用回答
+- 自建 agent 通过 MCP/SDK 接入带权限过滤的企业检索
+- 自托管部署并自带模型（BYOM）保持数据不出内网
 
 ## 场景标签
 
-`RAG` `语义搜索` `知识图谱` · 领域:知识与检索
+`RAG` `知识图谱` `语义搜索` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L3:  An open-source context layer for AI agents and an enterprise search platform
 > L43: Connect Slack, Google Drive, GitHub, Microsoft 365, Notion and 50+ other systems. Search across them and get answer
 > L66: Questions are answered by an **agent loop**, not a single retrieve-then-generate pass. The agent plans, calls tools
-> L125: - 🧠 **Bring Your Own Model, Fully Self-Hostable:** Any LLM provider, deployed in your VPC — data never leaves your
+> L236: over MCP for any compatible client, or through the SDKs when you are calling it
 
 ## 星数曲线
 
 ```mermaid
 xychart-beta
     title "pipeshub-ai/pipeshub-ai 星数(近 24 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4154 --> 4230
-    line [4160, 4164, 4165, 4168, 4169, 4173, 4177, 4182, 4185, 4187, 4189, 4191, 4196, 4199, 4205, 4208, 4209, 4213, 4214, 4215, 4217, 4221, 4222, 4224]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-11-30", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 4158 --> 4232
+    line [4164, 4165, 4168, 4169, 4173, 4177, 4182, 4185, 4187, 4189, 4191, 4196, 4199, 4205, 4208, 4209, 4213, 4214, 4215, 4217, 4221, 4222, 4224, 4226]
 ```
 
-2026-11-26 4,160 → 2026-12-25 4,224（+64）
+2026-11-27 4,164 → 2026-12-26 4,226（+62）
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `0dca4610332a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `69dea7fa528f` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing
 
-⭐ 734 · Jupyter Notebook · MIT · 推送 2026-03-13 · [GitHub](https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing) · 个人维护
+⭐ 735 · Jupyter Notebook · MIT · 推送 2026-03-13 · [GitHub](https://github.com/ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing) · 个人维护
 
 **LLM 训练与推理的策展教程清单：含代码示例与数据集**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "ghimiresunil/LLM-PowerHouse-A-Curated-Guide-for-Large-Language-Models-with-Custom-Training-and-Inferencing 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-13", "2026-12-17", "2026-12-18", "2026-12-26"]
     y-axis "stars" 732 --> 736
-    line [734, 735, 734, 733, 734, 734]
+    line [734, 735, 734, 733, 734, 735]
 ```
 
-2026-11-26 734 → 2026-12-25 734（+0）
+2026-11-27 734 → 2026-12-26 735（+1）
 
 
 ---

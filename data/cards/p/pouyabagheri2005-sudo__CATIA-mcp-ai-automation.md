@@ -1,6 +1,6 @@
 # pouyabagheri2005-sudo/CATIA-mcp-ai-automation
 
-⭐ 16 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/pouyabagheri2005-sudo/CATIA-mcp-ai-automation) · [官网](https://github.com/pouyabagheri2005-sudo/CATIClaude) · 个人维护
+⭐ 17 · Python · MIT · 推送 2026-07-02 · [GitHub](https://github.com/pouyabagheri2005-sudo/CATIA-mcp-ai-automation) · [官网](https://github.com/pouyabagheri2005-sudo/CATIClaude) · 个人维护
 
 **让工程师用自然语言驱动 CATIA V5 生成 3D 模型的 MCP 服务器**
 
@@ -46,12 +46,12 @@ CATIClaude 是一个连接 Claude Desktop 与 CATIA V5 的 MCP 服务器，通�
 ```mermaid
 xychart-beta
     title "pouyabagheri2005-sudo/CATIA-mcp-ai-automation 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 11 --> 17
-    line [12, 13, 14, 15, 16, 16]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 11 --> 18
+    line [12, 13, 14, 15, 16, 17]
 ```
 
-2026-11-26 12 → 2026-12-25 16（+4）
+2026-11-27 12 → 2026-12-26 17（+5）
 
 
 ---

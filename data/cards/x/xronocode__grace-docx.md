@@ -1,6 +1,6 @@
 # xronocode/grace-docx
 
-⭐ 40 · MIT · 推送 2026-10-25 · [GitHub](https://github.com/xronocode/grace-docx) · 个人维护
+⭐ 41 · MIT · 推送 2026-10-25 · [GitHub](https://github.com/xronocode/grace-docx) · 个人维护
 
 **让 AI agent 安全编辑 Office 文档的引导提示协议**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xronocode/grace-docx 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 39 --> 41
-    line [40, 40]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 39 --> 42
+    line [40, 41]
 ```
 
-2026-11-26 40 → 2026-12-25 40（+0）
+2026-11-27 40 → 2026-12-26 41（+1）
 
 
 ---

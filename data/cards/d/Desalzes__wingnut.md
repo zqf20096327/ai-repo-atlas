@@ -40,6 +40,18 @@ Wingnut 是一个开源硬件研究项目，将三方向（可重构 LUT/DSP 结
 > L15: Instead of asking contributors to write speculative design docs, Wingnut packages concrete hardware and systems bot
 > L72: - **Asymmetric Search vs. Formal Proof (`NP`-Style Discovery)**: Your highest-value role is **exploratory structura
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Desalzes/wingnut 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `28c647e5a8fc` · [字段定义](../../DATASET.md)*

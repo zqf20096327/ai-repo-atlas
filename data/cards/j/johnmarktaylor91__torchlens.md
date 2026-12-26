@@ -1,6 +1,6 @@
 # johnmarktaylor91/torchlens
 
-⭐ 721 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/johnmarktaylor91/torchlens) · 个人维护
+⭐ 722 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/johnmarktaylor91/torchlens) · 个人维护
 
 **给研究者/开发者检查与干预任意神经网络每步运算的工具库**
 
@@ -46,13 +46,13 @@ Python 库，核心函数 tl.trace 可对任意 PyTorch 模型记录前向传播
 
 ```mermaid
 xychart-beta
-    title "johnmarktaylor91/torchlens 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-25"]
-    y-axis "stars" 712 --> 722
-    line [713, 714, 715, 716, 718, 719, 720, 721, 721]
+    title "johnmarktaylor91/torchlens 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-06", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-17", "2026-12-26"]
+    y-axis "stars" 713 --> 723
+    line [714, 715, 716, 718, 719, 720, 721, 722]
 ```
 
-2026-11-26 713 → 2026-12-25 721（+8）
+2026-11-27 714 → 2026-12-26 722（+8）
 
 
 ---

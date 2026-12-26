@@ -1,6 +1,6 @@
 # lawrencesystems/llamacpp-top
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 个人维护
 
 **llama.cpp 服务器的终端 top 式监控仪表盘**
 
@@ -40,6 +40,18 @@
 > L3: A `top`-style terminal dashboard for **llama.cpp** servers — single-model and
 > L71: - A `llama-server` started with **`--metrics`** (see Troubleshooting)
 > L174: |`/v1/models`|loaded/unloaded state, per-model `context_length`, tags, **input modalities**, and each model's **ef
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "lawrencesystems/llamacpp-top 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 7
+    line [3, 6]
+```
+
+2026-12-25 3 → 2026-12-26 6（+3）
 
 
 ---

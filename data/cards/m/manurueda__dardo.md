@@ -1,6 +1,6 @@
 # manurueda/dardo
 
-⭐ 158 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/manurueda/dardo) · 个人维护
+⭐ 172 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
 **用语音指挥 Mac 操作的开源屏幕与语音代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "manurueda/dardo 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 20 --> 170
-    line [32, 158]
+    title "manurueda/dardo 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 186
+    line [32, 158, 172]
 ```
 
-2026-12-24 32 → 2026-12-25 158（+126）
+2026-12-24 32 → 2026-12-26 172（+140）
 
 
 ---

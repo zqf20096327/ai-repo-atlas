@@ -1,6 +1,6 @@
 # dongwoosuk/rhino-grasshopper-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/dongwoosuk/rhino-grasshopper-mcp) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-11-03 · [GitHub](https://github.com/dongwoosuk/rhino-grasshopper-mcp) · 个人维护
 
 **让 AI 接入 Rhino/Grasshopper 的 MCP 服务器，含 ML 自动布局**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "dongwoosuk/rhino-grasshopper-mcp 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 17 --> 20
-    line [18, 19, 19]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 17 --> 21
+    line [18, 19, 20]
 ```
 
-2026-11-26 18 → 2026-12-25 19（+1）
+2026-11-27 18 → 2026-12-26 20（+2）
 
 
 ---

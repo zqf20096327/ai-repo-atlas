@@ -41,6 +41,18 @@
 > L29: > FreeLLMAPI aggregates free tiers from dozens of providers behind one
 > L31: > providers** and **1,313 free model endpoints**, with smart routing and
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "rawatriya7514-lab/freellmapi-android 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8181ace14253` · [字段定义](../../DATASET.md)*

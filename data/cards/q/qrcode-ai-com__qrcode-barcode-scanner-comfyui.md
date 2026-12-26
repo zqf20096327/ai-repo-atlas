@@ -1,6 +1,6 @@
 # qrcode-ai-com/qrcode-barcode-scanner-comfyui
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui) · [官网](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/comfyui) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui) · [官网](https://qrcode-ai.com/en-US/qr-code-scanner/integrations/comfyui) · 组织维护
 
 **ComfyUI 节点：本地批量读取图像中的二维码与条形码**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "qrcode-ai-com/qrcode-barcode-scanner-comfyui 星数(近 2 点)"
-    x-axis ["2026-12-06", "2026-12-25"]
+    x-axis ["2026-12-06", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-06 3 → 2026-12-25 3（+0）
+2026-12-06 3 → 2026-12-26 3（+0）
 
 
 ---

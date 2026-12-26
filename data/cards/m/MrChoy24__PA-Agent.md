@@ -1,6 +1,6 @@
 # MrChoy24/PA-Agent
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/MrChoy24/PA-Agent) · 个人维护 · 中文 README
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/MrChoy24/PA-Agent) · 个人维护 · 中文 README
 
 **主观交易者的价格行为 AI 两阶段分析与辅助交易桌面工具**
 
@@ -40,6 +40,18 @@
 
 > L5: 面向主观交易者的 **价格行为（Price Action）** AI 辅助决策工具。从 **Binance / OKX**（REST 公开接口，无需 MT5 终端）读取 K 线，将结构化 K 线数据与预计算特征送入大模型做**两阶段
 > L12: - 🧠 **两阶段 AI 分析**：市场诊断 → 策略路由 → 交易决策（限价/突破/市价或不下单）
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MrChoy24/PA-Agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
+```
+
+2026-12-25 3 → 2026-12-26 4（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # aaen-studios/loom
 
-⭐ 11 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aaen-studios/loom) · [官网](https://loom.rip) · 组织维护
+⭐ 12 · Rust · MIT · 推送 2026-12-15 · [GitHub](https://github.com/aaen-studios/loom) · [官网](https://loom.rip) · 组织维护
 
 **自托管应用：在电脑与手机上与自己的 AI agents 对话**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aaen-studios/loom 星数(近 3 点)"
-    x-axis ["2026-12-14", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-12-14", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-12-14 10 → 2026-12-25 11（+1）
+2026-12-14 10 → 2026-12-26 12（+2）
 
 
 ---

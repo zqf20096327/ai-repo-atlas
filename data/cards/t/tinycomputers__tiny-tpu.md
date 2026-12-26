@@ -1,6 +1,6 @@
 # tinycomputers/tiny-tpu
 
-⭐ 24 · TypeScript · MIT · 推送 2026-11-08 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
+⭐ 24 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
 **浏览器中可视化运行的 4×4 脉动阵列 TPU 硬件教学工具**
 
@@ -45,13 +45,13 @@ TinyTPU 是一个可综合的 SystemVerilog 4×4 权重驻留脉动阵列，经 
 
 ```mermaid
 xychart-beta
-    title "tinycomputers/tiny-tpu 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-02", "2026-12-18", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 20 --> 26
-    line [21, 22, 23, 24, 25, 24, 24]
+    title "tinycomputers/tiny-tpu 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-02", "2026-12-18", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 21 --> 26
+    line [22, 23, 24, 25, 24, 24]
 ```
 
-2026-11-26 21 → 2026-12-25 24（+3）
+2026-11-27 22 → 2026-12-26 24（+2）
 
 
 ---

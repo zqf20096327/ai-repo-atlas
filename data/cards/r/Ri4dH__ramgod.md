@@ -1,6 +1,6 @@
 # Ri4dH/ramgod
 
-⭐ 8 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Ri4dH/ramgod) · 个人维护
+⭐ 9 · C++ · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/Ri4dH/ramgod) · 个人维护
 
 **在 Mac 上以 SSD 流式加载跑超内存的 MoE LLM**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Ri4dH/ramgod 星数(近 5 点)"
-    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-25"]
-    y-axis "stars" 4 --> 9
-    line [5, 6, 7, 8, 8]
+    x-axis ["2026-11-29", "2026-11-30", "2026-12-02", "2026-12-06", "2026-12-26"]
+    y-axis "stars" 4 --> 10
+    line [5, 6, 7, 8, 9]
 ```
 
-2026-11-29 5 → 2026-12-25 8（+3）
+2026-11-29 5 → 2026-12-26 9（+4）
 
 
 ---

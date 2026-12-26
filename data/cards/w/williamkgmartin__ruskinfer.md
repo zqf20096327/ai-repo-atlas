@@ -41,6 +41,18 @@
 > L5: **RuskInfer** (`ruskinfer`) is a fork of FreeToken built as the companion serving runtime for **Ruskin** (`ruskin`):
 > L20: Requires **Linux** (or **WSL2**), **Python 3.11+**, and an **NVIDIA GPU (Turing `sm_75` through Blackwell `sm_120`,
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "williamkgmartin/ruskinfer 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 5
+    line [4, 4]
+```
+
+2026-12-25 4 → 2026-12-26 4（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d239411ae106` · [字段定义](../../DATASET.md)*

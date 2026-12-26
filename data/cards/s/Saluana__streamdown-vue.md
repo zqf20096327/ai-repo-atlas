@@ -1,6 +1,6 @@
 # Saluana/streamdown-vue
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-11-15 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
+⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
 
 **Vue 3/Nuxt 3 的流式 Markdown 渲染组件，适配 LLM 逐 token 输出**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "Saluana/streamdown-vue 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 52 --> 54
     line [53, 53]
 ```
 
-2026-11-26 53 → 2026-12-25 53（+0）
+2026-11-27 53 → 2026-12-26 53（+0）
 
 
 ---

@@ -45,12 +45,12 @@ Oracle 官方维护的 OCI Data Science 与 AI 服务示例仓库，按主题组
 ```mermaid
 xychart-beta
     title "oracle-samples/oci-data-science-ai-samples 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
     y-axis "stars" 304 --> 307
     line [305, 306, 306]
 ```
 
-2026-11-26 305 → 2026-12-25 306（+1）
+2026-11-27 305 → 2026-12-26 306（+1）
 
 
 ---

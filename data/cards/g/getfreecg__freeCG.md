@@ -1,6 +1,6 @@
 # getfreecg/freeCG
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/getfreecg/freeCG) · [官网](https://getfreecg.github.io/) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getfreecg/freeCG) · [官网](https://getfreecg.github.io/) · 个人维护
 
 **为编码 Agent 提供本地代码图的索引工具（MCP server+CLI）**
 
@@ -45,13 +45,13 @@ freeCG 用 Rust 实现的单一原生程序，把 Git checkout 索引为函数�
 
 ```mermaid
 xychart-beta
-    title "getfreecg/freeCG 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "getfreecg/freeCG 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-24 3 → 2026-12-25 4（+1）
+2026-12-24 3 → 2026-12-26 4（+1）
 
 
 ---

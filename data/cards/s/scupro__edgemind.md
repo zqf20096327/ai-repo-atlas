@@ -1,6 +1,6 @@
 # scupro/edgemind
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
 
 **自托管单用户 serverless AI agent 工作台：聊天/RAG/记忆/技能一体化**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "scupro/edgemind 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
-    y-axis "stars" 10 --> 12
-    line [11, 11]
+    x-axis ["2026-12-20", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12]
 ```
 
-2026-12-20 11 → 2026-12-25 11（+0）
+2026-12-20 11 → 2026-12-26 12（+1）
 
 
 ---

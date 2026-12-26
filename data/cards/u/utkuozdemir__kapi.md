@@ -1,6 +1,6 @@
 # utkuozdemir/kapi
 
-⭐ 4 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/utkuozdemir/kapi) · [官网](https://utkuozdemir.org/kapi) · 个人维护
+⭐ 5 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/utkuozdemir/kapi) · [官网](https://utkuozdemir.org/kapi) · 个人维护
 
 **为共享本地 LLM 服务器提供多用户网关与排队管理**
 
@@ -39,6 +39,18 @@ kapi 是面向 homelab 和自托管环境的多用户 LLM 网关：部署在一�
 
 > L10: Multi-user gateway for local LLMs, with a queue, access levels and usage limits.
 > L12: `kapi` (*kapı*, Turkish for door) is made for homelabs and other self-hosted setups, where one machine runs the mod
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "utkuozdemir/kapi 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-25 4 → 2026-12-26 5（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # zenolab124/monet
 
-⭐ 286 · Rust · MIT · 推送 2026-11-16 · [GitHub](https://github.com/zenolab124/monet) · [官网](https://github.com/zenolab124/monet/releases) · 个人维护 · 中文 README
+⭐ 287 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zenolab124/monet) · [官网](https://github.com/zenolab124/monet/releases) · 个人维护 · 中文 README
 
 **管理 Claude Code/Codex 等编码代理会话的桌面指挥台**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zenolab124/monet 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-24", "2026-12-26"]
     y-axis "stars" 284 --> 289
-    line [287, 288, 287, 286, 285, 286, 286]
+    line [287, 288, 287, 286, 285, 286, 287]
 ```
 
-2026-11-26 287 → 2026-12-25 286（-1）
+2026-11-27 287 → 2026-12-26 287（+0）
 
 
 ---

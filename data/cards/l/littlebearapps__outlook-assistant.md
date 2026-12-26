@@ -1,6 +1,6 @@
 # littlebearapps/outlook-assistant
 
-⭐ 42 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 组织维护
+⭐ 42 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/littlebearapps/outlook-assistant) · [官网](https://littlebearapps.com/builds/outlook-assistant) · 组织维护
 
 **Outlook 邮件/日历/联系人的 MCP 服务器，让 AI 助手直接管理邮箱**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "littlebearapps/outlook-assistant 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 40 --> 43
-    line [41, 42, 42]
+    title "littlebearapps/outlook-assistant 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 41 --> 43
+    line [42, 42]
 ```
 
-2026-11-26 41 → 2026-12-25 42（+1）
+2026-11-27 42 → 2026-12-26 42（+0）
 
 
 ---

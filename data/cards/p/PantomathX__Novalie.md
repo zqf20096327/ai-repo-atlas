@@ -1,6 +1,6 @@
 # PantomathX/Novalie
 
-⭐ 13 · Python · 推送 2026-11-03 · [GitHub](https://github.com/PantomathX/Novalie) · 个人维护
+⭐ 12 · Python · 推送 2026-11-03 · [GitHub](https://github.com/PantomathX/Novalie) · 个人维护
 
 **不被告知任何规则的通用自学习器：从符号与交互中自行发现世界规律**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "PantomathX/Novalie 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 12 --> 17
-    line [16, 15, 14, 13, 13]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 11 --> 17
+    line [16, 15, 14, 13, 12]
 ```
 
-2026-11-26 16 → 2026-12-25 13（-3）
+2026-11-27 16 → 2026-12-26 12（-4）
 
 
 ---

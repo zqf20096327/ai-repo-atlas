@@ -1,6 +1,6 @@
 # alopatenko/LLMEvaluation
 
-⭐ 212 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/alopatenko/LLMEvaluation) · [官网](https://alopatenko.github.io/LLMEvaluation/) · 个人维护
+⭐ 213 · HTML · 推送 2026-12-16 · [GitHub](https://github.com/alopatenko/LLMEvaluation) · [官网](https://alopatenko.github.io/LLMEvaluation/) · 个人维护
 
 **LLM 评测方法汇编：帮研究者与从业者选评测技术**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "alopatenko/LLMEvaluation 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-10", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 207 --> 213
-    line [208, 210, 211, 212, 212]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-10", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 207 --> 214
+    line [208, 210, 211, 212, 213]
 ```
 
-2026-11-26 208 → 2026-12-25 212（+4）
+2026-11-27 208 → 2026-12-26 213（+5）
 
 
 ---

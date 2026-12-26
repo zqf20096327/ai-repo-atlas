@@ -1,6 +1,6 @@
 # TaoLiveAIGC/TaoMate-RefVSR
 
-⭐ 127 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
+⭐ 136 · Python · 推送 2026-12-17 · [GitHub](https://github.com/TaoLiveAIGC/TaoMate-RefVSR) · [官网](https://taoliveaigc.github.io/TaoMate-RefVSR/) · 组织维护 · 中文 README
 
 **用参考照片把 480p 视频两步超分到 2K 的开源工具**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "TaoLiveAIGC/TaoMate-RefVSR 星数(近 9 点)"
-    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 23 --> 136
-    line [32, 52, 65, 73, 85, 98, 108, 116, 127]
+    title "TaoLiveAIGC/TaoMate-RefVSR 星数(近 10 点)"
+    x-axis ["2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 22 --> 146
+    line [32, 52, 65, 73, 85, 98, 108, 116, 127, 136]
 ```
 
-2026-12-17 32 → 2026-12-25 127（+95）
+2026-12-17 32 → 2026-12-26 136（+104）
 
 
 ---

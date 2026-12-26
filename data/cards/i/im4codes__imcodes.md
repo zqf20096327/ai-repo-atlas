@@ -1,6 +1,6 @@
 # im4codes/imcodes
 
-⭐ 901 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
+⭐ 904 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/im4codes/imcodes) · [官网](https://im.codes) · 个人维护 · 中文 README
 
 **自托管 AI Agent IM 工作台：统一指挥多机多模型编码代理**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "im4codes/imcodes 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25"]
+    title "im4codes/imcodes 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-10", "2026-12-16", "2026-12-18", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 889 --> 973
-    line [965, 966, 965, 897, 896, 898, 901]
+    line [965, 966, 965, 897, 896, 898, 901, 904]
 ```
 
-2026-11-26 965 → 2026-12-25 901（-64）
+2026-11-27 965 → 2026-12-26 904（-61）
 
 
 ---

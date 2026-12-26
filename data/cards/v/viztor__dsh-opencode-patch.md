@@ -1,6 +1,6 @@
 # viztor/dsh-opencode-patch
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/viztor/dsh-opencode-patch) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/viztor/dsh-opencode-patch) · 个人维护
 
 **DSH 插件：让 OpenCode Zen/Go 模型在 DeepSeek Harness 中正常工作**
 
@@ -46,12 +46,12 @@ dsh-opencode-patch 是 DeepSeek Harness（DSH）的宿主插件，修复 DSH 直
 ```mermaid
 xychart-beta
     title "viztor/dsh-opencode-patch 星数(近 4 点)"
-    x-axis ["2026-11-25", "2026-12-13", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-24", "2026-12-26"]
     y-axis "stars" 9 --> 13
     line [10, 12, 11, 11]
 ```
 
-2026-11-25 10 → 2026-12-25 11（+1）
+2026-11-27 10 → 2026-12-26 11（+1）
 
 
 ---

@@ -41,6 +41,18 @@ MindTheArgs 是一项关于可靠工具调用的研究实现，包含两个方�
 > L185: 使用 Python 3.13 和标准库即可离线复算公开结果。重建输入或运行实验可通过 `uv sync --locked` 安装依赖，参见数据构建、策略训练、CAD 训练、评测与绘图源码。
 > L213: 感谢 System 1 Agents 提供跨领域请求，以及 Gorilla / BFCL 团队公开工具调用基准与检查器。代码采用 Apache-2.0 许可，上游代码修改、数据版本及字体授权见 NOTICE。
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CY-999/MindTheArgs 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `830851625a80` · [字段定义](../../DATASET.md)*

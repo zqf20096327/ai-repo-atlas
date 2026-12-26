@@ -1,6 +1,6 @@
 # midagedev/tongs
 
-⭐ 7 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
+⭐ 7 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/midagedev/tongs) · 个人维护
 
 **Rust 编写的终端编码 agent 框架：对接本地模型服务器**
 
@@ -40,6 +40,18 @@
 > L5: tongs is a small agent harness for the terminal, written in Rust: a chat and a headless runner that let a model read
 > L7: server (`llama-server`, `bloomery-serve`, Strata), and it works with any OpenAI-compatible endpoint, local or hosted
 > L67: - Four modes, `ask` (the default), `edits`, `plan` and `all` (Shift-Tab cycles the first three), and allow and deny
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "midagedev/tongs 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 6 --> 8
+    line [7, 7]
+```
+
+2026-12-25 7 → 2026-12-26 7（+0）
 
 
 ---

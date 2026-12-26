@@ -1,6 +1,6 @@
 # aaqilmohamedkt/claude-limit-saver
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
+⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) · [官网](https://crates.io/crates/claude-limit-saver) · 个人维护
 
 **面向 Claude 用户的本地 CLI：压缩提示词、估算 token、省用量限额**
 
@@ -46,13 +46,13 @@ Rust 编写的本地命令行工具，通过多条子命令帮助用户在 Claud
 
 ```mermaid
 xychart-beta
-    title "aaqilmohamedkt/claude-limit-saver 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    title "aaqilmohamedkt/claude-limit-saver 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 4（+1）
 
 
 ---

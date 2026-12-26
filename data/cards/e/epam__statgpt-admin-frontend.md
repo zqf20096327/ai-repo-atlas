@@ -1,6 +1,6 @@
 # epam/statgpt-admin-frontend
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/epam/statgpt-admin-frontend) · [官网](https://statgpt.dialx.ai) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/epam/statgpt-admin-frontend) · [官网](https://statgpt.dialx.ai) · 组织维护
 
 **StatGPT 平台的管理前端：管理数据源、数据集、渠道、文档与审计日志**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "epam/statgpt-admin-frontend 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

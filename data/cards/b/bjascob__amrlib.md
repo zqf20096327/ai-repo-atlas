@@ -44,13 +44,13 @@ amrlib 提供 Abstract Meaning Representation（AMR）处理的 Python 模块：
 
 ```mermaid
 xychart-beta
-    title "bjascob/amrlib 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-04", "2026-12-05", "2026-12-25"]
-    y-axis "stars" 266 --> 271
-    line [267, 268, 269, 270, 270]
+    title "bjascob/amrlib 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-05", "2026-12-26"]
+    y-axis "stars" 267 --> 271
+    line [268, 269, 270, 270]
 ```
 
-2026-11-26 267 → 2026-12-25 270（+3）
+2026-11-27 268 → 2026-12-26 270（+2）
 
 
 ---

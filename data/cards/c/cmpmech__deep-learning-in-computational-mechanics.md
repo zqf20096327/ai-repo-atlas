@@ -1,6 +1,6 @@
 # cmpmech/deep-learning-in-computational-mechanics
 
-⭐ 48 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/cmpmech/deep-learning-in-computational-mechanics) · [官网](https://doi.org/10.1007/978-3-031-89529-6) · 组织维护
+⭐ 50 · Jupyter Notebook · 推送 2026-11-01 · [GitHub](https://github.com/cmpmech/deep-learning-in-computational-mechanics) · [官网](https://doi.org/10.1007/978-3-031-89529-6) · 组织维护
 
 **《计算力学中的深度学习》教材配套习题、演示与讲义**
 
@@ -44,12 +44,12 @@
 ```mermaid
 xychart-beta
     title "cmpmech/deep-learning-in-computational-mechanics 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 46 --> 49
-    line [47, 48, 48]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 46 --> 51
+    line [47, 48, 50]
 ```
 
-2026-11-26 47 → 2026-12-25 48（+1）
+2026-11-27 47 → 2026-12-26 50（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # electron-stagewright/electron-stagewright
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/electron-stagewright/electron-stagewright) · [官网](https://electron-stagewright.github.io/electron-stagewright/) · 组织维护
+⭐ 13 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/electron-stagewright/electron-stagewright) · [官网](https://electron-stagewright.github.io/electron-stagewright/) · 组织维护
 
 **让 AI agent 通过 MCP 驱动真实 Electron 应用的测试服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "electron-stagewright/electron-stagewright 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

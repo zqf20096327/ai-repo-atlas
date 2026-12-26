@@ -1,6 +1,6 @@
 # oryx-labs/oryxos
 
-⭐ 225 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
+⭐ 226 · Java · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/oryx-labs/oryxos) · [官网](https://oryx-labs.github.io/oryxos/) · 组织维护 · 中文 README
 
 **企业级自托管 Agent OS：统一构建、运行并治理 AI Agent 应用**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "oryx-labs/oryxos 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 214 --> 226
-    line [215, 217, 218, 219, 221, 222, 223, 225]
+    title "oryx-labs/oryxos 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-04", "2026-12-16", "2026-12-18", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 214 --> 227
+    line [215, 217, 218, 219, 221, 222, 223, 225, 226]
 ```
 
-2026-11-26 215 → 2026-12-25 225（+10）
+2026-11-27 215 → 2026-12-26 226（+11）
 
 
 ---

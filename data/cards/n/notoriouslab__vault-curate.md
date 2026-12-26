@@ -1,6 +1,6 @@
 # notoriouslab/vault-curate
 
-⭐ 165 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/notoriouslab/vault-curate) · [官网](https://community.obsidian.md/plugins/vault-curate) · 个人维护 · 中文 README
+⭐ 165 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/notoriouslab/vault-curate) · [官网](https://community.obsidian.md/plugins/vault-curate) · 个人维护 · 中文 README
 
 **Obsidian 本地优先语义搜索插件：找笔记、连笔记、找回遗忘笔记**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "notoriouslab/vault-curate 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-10", "2026-12-17", "2026-12-26"]
     y-axis "stars" 162 --> 166
     line [164, 163, 164, 165, 165]
 ```
 
-2026-11-26 164 → 2026-12-25 165（+1）
+2026-11-27 164 → 2026-12-26 165（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # galihteixeira/langchain
 
-⭐ 186 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/galihteixeira/langchain) · [官网](https://galihteixeira.github.io/langchain/) · 个人维护
+⭐ 250 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/galihteixeira/langchain) · [官网](https://galihteixeira.github.io/langchain/) · 个人维护
 
 **面向开发者的 LangChain 工作流参考页（非官方）**
 
@@ -43,13 +43,13 @@
 
 ```mermaid
 xychart-beta
-    title "galihteixeira/langchain 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 48 --> 198
-    line [60, 186]
+    title "galihteixeira/langchain 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 41 --> 269
+    line [60, 186, 250]
 ```
 
-2026-12-24 60 → 2026-12-25 186（+126）
+2026-12-24 60 → 2026-12-26 250（+190）
 
 
 ---

@@ -1,6 +1,6 @@
 # AdilShamim8/AI-Engineering
 
-⭐ 30 · HTML · MIT · 推送 2026-12-17 · [GitHub](https://github.com/AdilShamim8/AI-Engineering) · [官网](https://adilshamim8.github.io/AI-Engineering/) · 个人维护
+⭐ 30 · HTML · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdilShamim8/AI-Engineering) · [官网](https://adilshamim8.github.io/AI-Engineering/) · 个人维护
 
 **面向转岗者的 AI 工程师自学课程与面试准备资料库**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AdilShamim8/AI-Engineering 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-12", "2026-12-17", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-17", "2026-12-24", "2026-12-26"]
     y-axis "stars" 26 --> 31
     line [27, 28, 29, 30, 30]
 ```
 
-2026-11-26 27 → 2026-12-25 30（+3）
+2026-11-27 27 → 2026-12-26 30（+3）
 
 
 ---

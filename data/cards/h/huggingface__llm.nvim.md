@@ -1,6 +1,6 @@
 # huggingface/llm.nvim
 
-⭐ 1,196 · Lua · Apache-2.0 · 推送 2026-11-06 · [GitHub](https://github.com/huggingface/llm.nvim) · 组织维护
+⭐ 1,197 · Lua · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/huggingface/llm.nvim) · 组织维护
 
 **Neovim 的 LLM 代码补全插件，支持多种推理后端**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "huggingface/llm.nvim 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-09", "2026-12-15", "2026-12-26"]
     y-axis "stars" 1194 --> 1199
-    line [1198, 1197, 1195, 1196, 1196]
+    line [1198, 1197, 1195, 1196, 1197]
 ```
 
-2026-11-26 1,198 → 2026-12-25 1,196（-2）
+2026-11-27 1,198 → 2026-12-26 1,197（-1）
 
 
 ---

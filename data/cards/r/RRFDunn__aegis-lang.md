@@ -45,12 +45,12 @@ Aegis 是一门 security-by-construction 的 DSL，将 .aegis 文件转译为 Py
 ```mermaid
 xychart-beta
     title "RRFDunn/aegis-lang 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-29", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-26"]
     y-axis "stars" 12 --> 15
     line [14, 13, 13]
 ```
 
-2026-11-26 14 → 2026-12-25 13（-1）
+2026-11-27 14 → 2026-12-26 13（-1）
 
 
 ---

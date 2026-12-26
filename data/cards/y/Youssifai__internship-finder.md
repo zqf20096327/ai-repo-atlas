@@ -1,6 +1,6 @@
 # Youssifai/internship-finder
 
-⭐ 11 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/Youssifai/internship-finder) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-06-26 · [GitHub](https://github.com/Youssifai/internship-finder) · 个人维护
 
 **基于 Claude Code 的求职工作台：评分职位并生成定制申请材料**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Youssifai/internship-finder 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-25"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-26"]
+    y-axis "stars" 9 --> 13
+    line [10, 11, 12]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 10 → 2026-12-26 12（+2）
 
 
 ---

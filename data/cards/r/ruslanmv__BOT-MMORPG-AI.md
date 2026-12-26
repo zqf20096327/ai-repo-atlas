@@ -1,6 +1,6 @@
 # ruslanmv/BOT-MMORPG-AI
 
-⭐ 330 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
+⭐ 330 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ruslanmv/BOT-MMORPG-AI) · [官网](https://ruslanmv.com/BOT-MMORPG-AI/) · 个人维护
 
 **观看玩家操作并学习模仿的 MMORPG 自动打怪 AI 助手**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ruslanmv/BOT-MMORPG-AI 星数(近 11 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 323 --> 331
-    line [324, 325, 326, 327, 328, 330, 329, 328, 329, 330, 330]
+    title "ruslanmv/BOT-MMORPG-AI 星数(近 10 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-04", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 324 --> 331
+    line [325, 326, 327, 328, 330, 329, 328, 329, 330, 330]
 ```
 
-2026-11-26 324 → 2026-12-25 330（+6）
+2026-11-27 325 → 2026-12-26 330（+5）
 
 
 ---

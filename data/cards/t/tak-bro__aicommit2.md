@@ -1,6 +1,6 @@
 # tak-bro/aicommit2
 
-⭐ 531 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
+⭐ 532 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/tak-bro/aicommit2) · [官网](https://tak-bro.github.io/aicommit2/) · 个人维护
 
 **多 AI 生成 Git/Jujutsu 提交信息的响应式 CLI**
 
@@ -45,12 +45,12 @@ aicommit2 是一个命令行工具，读取代码改动后调用 AI 生成提交
 ```mermaid
 xychart-beta
     title "tak-bro/aicommit2 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-18", "2026-12-19", "2026-12-26"]
     y-axis "stars" 529 --> 534
-    line [530, 531, 532, 533, 532, 531, 531]
+    line [530, 531, 532, 533, 532, 531, 532]
 ```
 
-2026-11-26 530 → 2026-12-25 531（+1）
+2026-11-27 530 → 2026-12-26 532（+2）
 
 
 ---

@@ -1,6 +1,6 @@
 # elaina-agi/dsh-plugin-update-doctor
 
-⭐ 29 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
+⭐ 25 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/elaina-agi/dsh-plugin-update-doctor) · [官网](https://www.npmjs.com/package/dsh-plugin-update-doctor) · 个人维护 · 中文 README
 
 **DSH 插件更新器：官方市场之外的批量升级与回退**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "elaina-agi/dsh-plugin-update-doctor 星数(近 9 点)"
-    x-axis ["2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25"]
+    title "elaina-agi/dsh-plugin-update-doctor 星数(近 10 点)"
+    x-axis ["2026-12-04", "2026-12-05", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 15 --> 31
-    line [16, 17, 19, 20, 24, 26, 28, 30, 29]
+    line [16, 17, 19, 20, 24, 26, 28, 30, 29, 25]
 ```
 
-2026-12-04 16 → 2026-12-25 29（+13）
+2026-12-04 16 → 2026-12-26 25（+9）
 
 
 ---

@@ -1,6 +1,6 @@
 # tokenlive/tokenlive-gateway
 
-⭐ 16 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/tokenlive/tokenlive-gateway) · [官网](https://www.tokenlive.net) · 组织维护 · 中文 README
+⭐ 16 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tokenlive/tokenlive-gateway) · [官网](https://www.tokenlive.net) · 组织维护 · 中文 README
 
 **面向企业 LLM 生态的 Go 语言 API 网关，提供流量治理与计费**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "tokenlive/tokenlive-gateway 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 15 --> 17
     line [16, 16]
 ```
 
-2026-11-26 16 → 2026-12-25 16（+0）
+2026-11-27 16 → 2026-12-26 16（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # robotgamedevelopers/nexus
 
-⭐ 3 · C++ · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/robotgamedevelopers/nexus) · 组织维护
+⭐ 3 · C++ · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/robotgamedevelopers/nexus) · 组织维护
 
 **把多个 AI 代理召集到一个键盘驱动窗口统一对话**
 
@@ -46,12 +46,12 @@ nexus 是一个跨 macOS、Linux、Windows 的统一窗口客户端，通过全�
 ```mermaid
 xychart-beta
     title "robotgamedevelopers/nexus 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

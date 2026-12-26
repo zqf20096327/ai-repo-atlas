@@ -1,6 +1,6 @@
 # jmuncor/tokentap
 
-⭐ 811 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/jmuncor/tokentap) · [官网](https://github.com/jmuncor/tokentap) · 个人维护
+⭐ 812 · Python · MIT · 推送 2026-06-21 · [GitHub](https://github.com/jmuncor/tokentap) · [官网](https://github.com/jmuncor/tokentap) · 个人维护
 
 **LLM CLI 工具的 token 用量拦截监控代理与终端仪表盘**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jmuncor/tokentap 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-25"]
+    title "jmuncor/tokentap 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-13", "2026-12-16", "2026-12-18", "2026-12-25", "2026-12-26"]
     y-axis "stars" 809 --> 813
-    line [811, 812, 811, 810, 811]
+    line [811, 812, 811, 810, 811, 812]
 ```
 
-2026-11-26 811 → 2026-12-25 811（+0）
+2026-11-27 811 → 2026-12-26 812（+1）
 
 
 ---

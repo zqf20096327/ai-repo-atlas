@@ -1,6 +1,6 @@
 # inclusionAI/Uni-merge
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护 · 中文 README
 
 **给开发者的免训练 LLM/MLLM 模型合并工具包**
 
@@ -41,6 +41,18 @@ Uni-merge 是一个开源、免训练的模型合并工具包，将多个通用�
 > L25: **Standing on the shoulders of open-source giants**, **Uni-merge** is an open-source, training-free model merging t
 > L128: - **17 merging methods** — Run CalibFlow, CADS-Flow, ModuleFit, and other methods across PMB, SMB, and EMPP from o
 > L230: |**OS & Python**|Linux (Ubuntu 20.04/22.04+), **Python 3.10–3.12** (3.12 recommended)|Standard CUDA Linux environm
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "inclusionAI/Uni-merge 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 1 --> 32
+    line [3, 30]
+```
+
+2026-12-25 3 → 2026-12-26 30（+27）
 
 
 ---

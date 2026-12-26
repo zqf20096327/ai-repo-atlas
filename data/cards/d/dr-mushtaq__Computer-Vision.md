@@ -1,6 +1,6 @@
 # dr-mushtaq/Computer-Vision
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-20 · [GitHub](https://github.com/dr-mushtaq/Computer-Vision) · [官网](https://coursesteach.com/) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dr-mushtaq/Computer-Vision) · [官网](https://coursesteach.com/) · 个人维护
 
 **用 Python 与 OpenCV 系统学习计算机视觉的教程仓库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "dr-mushtaq/Computer-Vision 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

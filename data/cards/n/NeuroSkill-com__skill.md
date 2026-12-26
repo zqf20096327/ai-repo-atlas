@@ -1,6 +1,6 @@
 # NeuroSkill-com/skill
 
-⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
+⭐ 111 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/NeuroSkill-com/skill) · [官网](https://neuroskill.com) · 组织维护
 
 **面向 BCI 研究者的本地神经反馈与 EXG 分析桌面应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "NeuroSkill-com/skill 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-18", "2026-12-22", "2026-12-26"]
     y-axis "stars" 106 --> 112
     line [107, 108, 109, 110, 111, 111]
 ```
 
-2026-11-26 107 → 2026-12-25 111（+4）
+2026-11-27 107 → 2026-12-26 111（+4）
 
 
 ---

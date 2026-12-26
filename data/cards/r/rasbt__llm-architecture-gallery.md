@@ -1,6 +1,6 @@
 # rasbt/llm-architecture-gallery
 
-⭐ 1,636 · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/rasbt/llm-architecture-gallery) · [官网](https://sebastianraschka.com/llm-architecture-gallery/) · 个人维护
+⭐ 1,637 · Apache-2.0 · 推送 2026-11-11 · [GitHub](https://github.com/rasbt/llm-architecture-gallery) · [官网](https://sebastianraschka.com/llm-architecture-gallery/) · 个人维护
 
 **LLM 架构图集的元数据公开快照库**
 
@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "rasbt/llm-architecture-gallery 星数(近 14 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 1611 --> 1638
-    line [1613, 1614, 1616, 1617, 1620, 1622, 1623, 1628, 1630, 1631, 1633, 1635, 1636, 1636]
+    title "rasbt/llm-architecture-gallery 星数(近 13 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-12", "2026-12-15", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 1612 --> 1639
+    line [1614, 1616, 1617, 1620, 1622, 1623, 1628, 1630, 1631, 1633, 1635, 1636, 1637]
 ```
 
-2026-11-26 1,613 → 2026-12-25 1,636（+23）
+2026-11-27 1,614 → 2026-12-26 1,637（+23）
 
 
 ---

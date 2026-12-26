@@ -41,6 +41,18 @@
 > L19: Rift is a ground-up Rust answer to opencode/Crush-style agents, designed around the three failure modes that plague
 > L194: |`/skills new [--global] <desc>` · `/mcp new [--global] <desc>`|the agent builds its own extensions: writes a skil
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "exYze/rift 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 13 --> 15
+    line [14, 14]
+```
+
+2026-12-25 14 → 2026-12-26 14（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `91b198381660` · [字段定义](../../DATASET.md)*

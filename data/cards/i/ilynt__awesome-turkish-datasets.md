@@ -1,6 +1,6 @@
 # ilynt/awesome-turkish-datasets
 
-⭐ 14 · JavaScript · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/ilynt/awesome-turkish-datasets) · [官网](https://awesome-turkish-datasets.ilyntlabs.com/) · 个人维护
+⭐ 15 · JavaScript · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/ilynt/awesome-turkish-datasets) · [官网](https://awesome-turkish-datasets.ilyntlabs.com/) · 个人维护
 
 **土耳其语数据集核验目录：440 条覆盖 NLP/语音/视觉/OCR**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ilynt/awesome-turkish-datasets 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 11 --> 15
-    line [12, 14, 14]
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 11 --> 16
+    line [12, 14, 15]
 ```
 
-2026-12-23 12 → 2026-12-25 14（+2）
+2026-12-23 12 → 2026-12-26 15（+3）
 
 
 ---

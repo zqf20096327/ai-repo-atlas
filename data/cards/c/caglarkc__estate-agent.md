@@ -42,6 +42,18 @@
 > L11: - **Intent-Routed Declarative Workflows**: Extracts structured JSON intent (`availability`, `pricing`, `viewing`, `
 > L17: - **Multi-Provider LLM Support**: Switches between Anthropic, OpenAI, Google Gemini, OpenRouter, and local Ollama v
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "caglarkc/estate-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 9 --> 11
+    line [10, 10]
+```
+
+2026-12-25 10 → 2026-12-26 10（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1bc6d8169f0a` · [字段定义](../../DATASET.md)*

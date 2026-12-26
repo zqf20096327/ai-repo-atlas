@@ -1,6 +1,6 @@
 # JMcrafter26/awesome-ai-tools
 
-⭐ 70 · Python · 推送 2026-12-23 · [GitHub](https://github.com/JMcrafter26/awesome-ai-tools) · 个人维护
+⭐ 71 · Python · 推送 2026-12-23 · [GitHub](https://github.com/JMcrafter26/awesome-ai-tools) · 个人维护
 
 **GitHub 上 AI 工具与仓库的精选清单（awesome list）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "JMcrafter26/awesome-ai-tools 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-25"]
-    y-axis "stars" 68 --> 71
-    line [69, 70, 70]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-26"]
+    y-axis "stars" 68 --> 72
+    line [69, 70, 71]
 ```
 
-2026-11-26 69 → 2026-12-25 70（+1）
+2026-11-27 69 → 2026-12-26 71（+2）
 
 
 ---

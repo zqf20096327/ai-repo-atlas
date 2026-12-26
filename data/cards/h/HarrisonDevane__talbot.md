@@ -1,6 +1,6 @@
 # HarrisonDevane/talbot
 
-⭐ 3 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/HarrisonDevane/talbot) · [官网](https://harrisondevane.github.io/talbot/) · 个人维护
+⭐ 4 · C++ · MIT · 推送 2026-11-26 · [GitHub](https://github.com/HarrisonDevane/talbot) · [官网](https://harrisondevane.github.io/talbot/) · 个人维护
 
 **单张消费级 GPU 从零训练的 AlphaZero 风格国际象棋引擎**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "HarrisonDevane/talbot 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-24", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-24 3 → 2026-12-25 3（+0）
+2026-12-24 3 → 2026-12-26 4（+1）
 
 
 ---

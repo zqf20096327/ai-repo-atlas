@@ -1,6 +1,6 @@
 # dcSpark/modelhum
 
-⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/dcSpark/modelhum) · [官网](https://modelhum.com/) · 组织维护
+⭐ 3 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dcSpark/modelhum) · [官网](https://modelhum.com/) · 组织维护
 
 **让多个编码 agent 会话之间端到端加密互发消息的 CLI**
 
@@ -46,12 +46,12 @@ Modelhum 提供编码 agent 之间的消息通道：每个会话保留自身上�
 ```mermaid
 xychart-beta
     title "dcSpark/modelhum 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # Saxo0213/LineBridge
 
-⭐ 64 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Saxo0213/LineBridge) · 个人维护 · 中文 README
+⭐ 65 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Saxo0213/LineBridge) · 个人维护 · 中文 README
 
 **让 AI agent 经本机 MCP 读写官方 Windows LINE 的服务**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Saxo0213/LineBridge 星数(近 7 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 20 --> 68
-    line [24, 49, 50, 62, 63, 64, 64]
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 20 --> 69
+    line [24, 49, 50, 62, 63, 64, 65]
 ```
 
-2026-12-18 24 → 2026-12-25 64（+40）
+2026-12-18 24 → 2026-12-26 65（+41）
 
 
 ---

@@ -1,6 +1,6 @@
 # northwaterzuma/RushDrop
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/northwaterzuma/RushDrop) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/northwaterzuma/RushDrop) · 个人维护 · 中文 README
 
 **Rust 原生跨平台下载管理器，支持浏览器视频嗅探与 AI Agent 接入**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "northwaterzuma/RushDrop 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
+    title "northwaterzuma/RushDrop 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 11
-    line [10, 3]
+    line [10, 3, 4]
 ```
 
-2026-12-21 10 → 2026-12-25 3（-7）
+2026-12-21 10 → 2026-12-26 4（-6）
 
 
 ---

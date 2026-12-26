@@ -1,6 +1,6 @@
 # 3R3BOS/ComfyUI-3R3BOS-Pack
 
-⭐ 10 · JavaScript · MIT · 推送 2026-07-19 · [GitHub](https://github.com/3R3BOS/ComfyUI-3R3BOS-Pack) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/3R3BOS/ComfyUI-3R3BOS-Pack) · 个人维护
 
 **ComfyUI 工作流控制与可视化自定义节点包**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "3R3BOS/ComfyUI-3R3BOS-Pack 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-20 10 → 2026-12-25 10（+0）
+2026-12-20 10 → 2026-12-26 10（+0）
 
 
 ---

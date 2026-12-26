@@ -1,6 +1,6 @@
 # xmpuspus/airgap
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xmpuspus/airgap) · [官网](https://xmpuspus.github.io/airgap/) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xmpuspus/airgap) · [官网](https://xmpuspus.github.io/airgap/) · 个人维护
 
 **React Native 离线优先客服套件：本地文档作答、显示来源、断网排队**
 
@@ -40,6 +40,18 @@
 > L5:  Offline-first customer support for React Native, with local knowledge, device AI, visible sources, and a recoverabl
 > L90: `airgap-core` is the same answer code as a package, without screens. It
 > L127: Airgap routes every model-made answer through the same provider contract. Before each
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "xmpuspus/airgap 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
+```
+
+2026-12-25 11 → 2026-12-26 11（+0）
 
 
 ---

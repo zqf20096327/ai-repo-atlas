@@ -1,6 +1,6 @@
 # ultralytics/mnist
 
-⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/mnist) · [官网](https://ultralytics.com) · 组织维护
+⭐ 81 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ultralytics/mnist) · [官网](https://ultralytics.com) · 组织维护
 
 **在 MNIST 上试验 CNN、ResNet 等架构的 PyTorch 沙盒**
 
@@ -44,12 +44,12 @@ Ultralytics 维护的 MNIST 实验沙盒仓库，提供在 MNIST 数字数据集
 ```mermaid
 xychart-beta
     title "ultralytics/mnist 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-09", "2026-12-26"]
     y-axis "stars" 74 --> 82
     line [75, 78, 79, 81, 81]
 ```
 
-2026-11-26 75 → 2026-12-25 81（+6）
+2026-11-27 75 → 2026-12-26 81（+6）
 
 
 ---

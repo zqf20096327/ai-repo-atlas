@@ -1,6 +1,6 @@
 # kitwright/unity-mcp
 
-⭐ 44 · C# · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kitwright/unity-mcp) · [官网](https://kitwright.dev/) · 个人维护
+⭐ 44 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kitwright/unity-mcp) · [官网](https://kitwright.dev/) · 个人维护
 
 **让 AI 助手直接操作 Unity Editor 的 MCP 服务器**
 
@@ -46,12 +46,12 @@ MIT 许可的 Unity Editor MCP 服务器，通过内置于编辑器窗口启动�
 ```mermaid
 xychart-beta
     title "kitwright/unity-mcp 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-05", "2026-12-09", "2026-12-26"]
     y-axis "stars" 41 --> 45
     line [42, 43, 42, 43, 44, 44]
 ```
 
-2026-11-26 42 → 2026-12-25 44（+2）
+2026-11-27 42 → 2026-12-26 44（+2）
 
 
 ---

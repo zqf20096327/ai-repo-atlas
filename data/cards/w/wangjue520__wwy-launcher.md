@@ -1,6 +1,6 @@
 # wangjue520/wwy-launcher
 
-⭐ 116 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
+⭐ 119 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wangjue520/wwy-launcher) · 个人维护 · 中文 README
 
 **给不懂 Python 的用户一键部署和启动 ComfyUI/Forge 的启动器**
 
@@ -46,13 +46,13 @@ Windows 桌面启动器，管理 ComfyUI 与 Forge WebUI（Neo/Classic）两种�
 
 ```mermaid
 xychart-beta
-    title "wangjue520/wwy-launcher 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 112 --> 117
-    line [113, 114, 116]
+    title "wangjue520/wwy-launcher 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 112 --> 120
+    line [113, 114, 116, 119]
 ```
 
-2026-12-23 113 → 2026-12-25 116（+3）
+2026-12-23 113 → 2026-12-26 119（+6）
 
 
 ---

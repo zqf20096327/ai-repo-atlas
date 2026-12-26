@@ -1,6 +1,6 @@
 # hkcanan/katmer-code
 
-⭐ 481 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/hkcanan/katmer-code) · 个人维护
+⭐ 482 · TypeScript · MIT · 推送 2026-09-15 · [GitHub](https://github.com/hkcanan/katmer-code) · 个人维护
 
 **Obsidian 多供应商 AI 侧边栏插件：四家 AI 助手同栏对话与学术研究技能**
 
@@ -46,12 +46,12 @@ Obsidian 桌面端插件，在侧边栏接入 Claude Code、Gemini、Codex、Ant
 ```mermaid
 xychart-beta
     title "hkcanan/katmer-code 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-12", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 478 --> 482
-    line [480, 479, 480, 481, 481]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-12", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 478 --> 483
+    line [480, 479, 480, 481, 482]
 ```
 
-2026-11-26 480 → 2026-12-25 481（+1）
+2026-11-27 480 → 2026-12-26 482（+2）
 
 
 ---

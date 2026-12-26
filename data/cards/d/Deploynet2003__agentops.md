@@ -1,6 +1,6 @@
 # Deploynet2003/agentops
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Deploynet2003/agentops) · [官网](https://deploynet2003.github.io/agentops/) · 个人维护
+⭐ 265 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Deploynet2003/agentops) · [官网](https://deploynet2003.github.io/agentops/) · 个人维护
 
 **面向 ML 工程师的 AI agent 观测与评测工具参考页**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Deploynet2003/agentops 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 42 --> 194
-    line [54, 182]
+    title "Deploynet2003/agentops 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 33 --> 286
+    line [54, 182, 265]
 ```
 
-2026-12-24 54 → 2026-12-25 182（+128）
+2026-12-24 54 → 2026-12-26 265（+211）
 
 
 ---

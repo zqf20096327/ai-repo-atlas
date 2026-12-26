@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "tianji-qingtian/AI-Native-Code 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-16", "2026-12-25"]
+    title "tianji-qingtian/AI-Native-Code 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 30 --> 38
-    line [37, 32, 31]
+    line [37, 32, 31, 31]
 ```
 
-2026-11-26 37 → 2026-12-25 31（-6）
+2026-11-27 37 → 2026-12-26 31（-6）
 
 
 ---

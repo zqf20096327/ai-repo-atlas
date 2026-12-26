@@ -1,6 +1,6 @@
 # aacero/strata-tui
 
-⭐ 3 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/aacero/strata-tui) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aacero/strata-tui) · 个人维护
 
 **终端实时仪表盘：监控多台 LLM 推理服务器与 GPU 遥测**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "aacero/strata-tui 星数(近 2 点)"
-    x-axis ["2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-14", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-14 3 → 2026-12-25 3（+0）
+2026-12-14 3 → 2026-12-26 3（+0）
 
 
 ---

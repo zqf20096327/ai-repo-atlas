@@ -46,13 +46,13 @@ FreeCAD 插件，把英文描述经 LLM（Gemini/OpenAI/Claude/Grok/OpenRouter �
 
 ```mermaid
 xychart-beta
-    title "revhappy/GPT4FreeCAD 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-14", "2026-12-25"]
+    title "revhappy/GPT4FreeCAD 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-14", "2026-12-26"]
     y-axis "stars" 70 --> 73
-    line [71, 72, 71, 72, 72]
+    line [72, 71, 72, 72]
 ```
 
-2026-11-26 71 → 2026-12-25 72（+1）
+2026-11-27 72 → 2026-12-26 72（+0）
 
 
 ---

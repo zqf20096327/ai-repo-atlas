@@ -1,6 +1,6 @@
 # vadympetryshyn/effort-pilot
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vadympetryshyn/effort-pilot) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vadympetryshyn/effort-pilot) · 个人维护
 
 **按轮次自动设置 Claude Code 推理强度的插件**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "vadympetryshyn/effort-pilot 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-25"]
-    y-axis "stars" 9 --> 12
-    line [10, 11, 11]
+    title "vadympetryshyn/effort-pilot 星数(近 2 点)"
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 10 --> 12
+    line [11, 11]
 ```
 
-2026-11-26 10 → 2026-12-25 11（+1）
+2026-11-27 11 → 2026-12-26 11（+0）
 
 
 ---

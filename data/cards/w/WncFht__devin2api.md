@@ -1,6 +1,6 @@
 # WncFht/devin2api
 
-⭐ 79 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/WncFht/devin2api) · [官网](https://wncfht.github.io/devin2api/) · 个人维护 · 中文 README
+⭐ 80 · Go · MIT · 推送 2026-12-12 · [GitHub](https://github.com/WncFht/devin2api) · [官网](https://wncfht.github.io/devin2api/) · 个人维护 · 中文 README
 
 **把 Devin 账号模型包装成 OpenAI/Anthropic 兼容 API 的代理**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "WncFht/devin2api 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-30", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-30", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-23", "2026-12-26"]
     y-axis "stars" 72 --> 81
-    line [73, 74, 75, 76, 78, 80, 79, 79]
+    line [73, 74, 75, 76, 78, 80, 79, 80]
 ```
 
-2026-11-26 73 → 2026-12-25 79（+6）
+2026-11-27 73 → 2026-12-26 80（+7）
 
 
 ---

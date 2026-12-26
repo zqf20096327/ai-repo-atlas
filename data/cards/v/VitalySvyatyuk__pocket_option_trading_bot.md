@@ -40,6 +40,18 @@
 > L45: From the repository root, create a virtual environment and install the base dependencies. The indicator, machine-le
 > L56: |po_bot_ml.py|Run the Random Forest bot|`scikit-learn`|
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "VitalySvyatyuk/pocket_option_trading_bot 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 152 --> 154
+    line [153, 153]
+```
+
+2026-12-25 153 → 2026-12-26 153（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5e58a60ba554` · [字段定义](../../DATASET.md)*

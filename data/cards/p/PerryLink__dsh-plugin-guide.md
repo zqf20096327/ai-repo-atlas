@@ -1,6 +1,6 @@
 # PerryLink/dsh-plugin-guide
 
-⭐ 76 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 组织维护 · 中文 README
+⭐ 77 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 组织维护 · 中文 README
 
 **DSH 插件质量的社区指南与按需 Agent 技能**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "PerryLink/dsh-plugin-guide 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-29", "2026-12-10", "2026-12-25"]
-    y-axis "stars" 71 --> 77
-    line [72, 73, 74, 75, 76]
+    x-axis ["2026-11-27", "2026-11-29", "2026-12-10", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 72 --> 78
+    line [73, 74, 75, 76, 77]
 ```
 
-2026-11-26 72 → 2026-12-25 76（+4）
+2026-11-27 73 → 2026-12-26 77（+4）
 
 
 ---

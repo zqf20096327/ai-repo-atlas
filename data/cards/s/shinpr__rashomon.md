@@ -1,6 +1,6 @@
 # shinpr/rashomon
 
-⭐ 21 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
+⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
 
 **对 skill 与 prompt 做盲评 A/B 对比的 Claude Code 插件**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "shinpr/rashomon 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 20 --> 22
     line [21, 21]
 ```
 
-2026-11-26 21 → 2026-12-25 21（+0）
+2026-11-27 21 → 2026-12-26 21（+0）
 
 
 ---

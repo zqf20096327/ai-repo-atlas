@@ -1,6 +1,6 @@
 # amiralewis774/h2ogpt
 
-⭐ 182 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/amiralewis774/h2ogpt) · [官网](https://amiralewis774.github.io/h2ogpt/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 本地 LLM 服务器：基于自有文档的私有问答**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

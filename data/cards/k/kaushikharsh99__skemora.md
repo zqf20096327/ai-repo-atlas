@@ -47,12 +47,12 @@ Skemora 将 Hugging Face 模型配置与 SafeTensors 头解析为交互式 2D �
 ```mermaid
 xychart-beta
     title "kaushikharsh99/skemora 星数(近 3 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-26"]
     y-axis "stars" 24 --> 28
     line [25, 27, 27]
 ```
 
-2026-12-20 25 → 2026-12-25 27（+2）
+2026-12-20 25 → 2026-12-26 27（+2）
 
 
 ---

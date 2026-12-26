@@ -45,13 +45,13 @@ Awesome 系列的在线机器学习（online machine learning）资源清单：�
 
 ```mermaid
 xychart-beta
-    title "online-ml/awesome-online-machine-learning 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-25"]
+    title "online-ml/awesome-online-machine-learning 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-12", "2026-12-16", "2026-12-25", "2026-12-26"]
     y-axis "stars" 634 --> 638
-    line [637, 636, 635, 636, 637]
+    line [637, 636, 635, 636, 637, 637]
 ```
 
-2026-11-26 637 → 2026-12-25 637（+0）
+2026-11-27 637 → 2026-12-26 637（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # palewire/first-llm-classifier
 
-⭐ 13 · Jupyter Notebook · MIT · 推送 2026-10-01 · [GitHub](https://github.com/palewire/first-llm-classifier) · [官网](https://palewi.re/docs/first-llm-classifier/) · 个人维护
+⭐ 13 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/palewire/first-llm-classifier) · [官网](https://palewi.re/docs/first-llm-classifier/) · 个人维护
 
 **面向记者的 LLM 分类数据集教程课程**
 
@@ -43,12 +43,12 @@
 ```mermaid
 xychart-beta
     title "palewire/first-llm-classifier 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-23", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-23", "2026-12-26"]
     y-axis "stars" 11 --> 14
     line [12, 13, 13]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 13（+1）
 
 
 ---

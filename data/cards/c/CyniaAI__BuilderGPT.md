@@ -1,6 +1,6 @@
 # CyniaAI/BuilderGPT
 
-⭐ 165 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/CyniaAI/BuilderGPT) · [官网](https://cynia.dev) · 组织维护
+⭐ 166 · JavaScript · Apache-2.0 · 推送 2026-02-22 · [GitHub](https://github.com/CyniaAI/BuilderGPT) · [官网](https://cynia.dev) · 组织维护
 
 **用自然语言生成 Minecraft 建筑结构（.schem/.mcfunction）的组件**
 
@@ -43,12 +43,12 @@ Cynia Agents 框架的组件：用户描述建筑，由配置的 LLM 生成可�
 ```mermaid
 xychart-beta
     title "CyniaAI/BuilderGPT 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-22", "2026-12-25"]
-    y-axis "stars" 162 --> 166
-    line [163, 164, 165, 165]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-22", "2026-12-26"]
+    y-axis "stars" 162 --> 167
+    line [163, 164, 165, 166]
 ```
 
-2026-11-26 163 → 2026-12-25 165（+2）
+2026-11-27 163 → 2026-12-26 166（+3）
 
 
 ---

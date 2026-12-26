@@ -1,6 +1,6 @@
 # mauroturner/local-ai-english-tutor
 
-⭐ 3 · Python · 推送 2026-11-16 · [GitHub](https://github.com/mauroturner/local-ai-english-tutor) · 个人维护
+⭐ 4 · Python · 推送 2026-11-16 · [GitHub](https://github.com/mauroturner/local-ai-english-tutor) · 个人维护
 
 **Windows 上完全离线的英语口语陪练与语法反馈应用**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mauroturner/local-ai-english-tutor 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 4
-    line [3, 3]
+    x-axis ["2026-12-21", "2026-12-26"]
+    y-axis "stars" 2 --> 5
+    line [3, 4]
 ```
 
-2026-12-21 3 → 2026-12-25 3（+0）
+2026-12-21 3 → 2026-12-26 4（+1）
 
 
 ---

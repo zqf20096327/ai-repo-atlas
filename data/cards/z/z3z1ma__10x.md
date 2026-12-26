@@ -1,6 +1,6 @@
 # z3z1ma/10x
 
-⭐ 23 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/z3z1ma/10x) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-07-10 · [GitHub](https://github.com/z3z1ma/10x) · 个人维护
 
 **面向 AI 编程代理的 Markdown 指令集：让代理澄清、记忆、验证与改进**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "z3z1ma/10x 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 22 --> 24
-    line [23, 23]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 21 --> 24
+    line [23, 22]
 ```
 
-2026-11-26 23 → 2026-12-25 23（+0）
+2026-11-27 23 → 2026-12-26 22（-1）
 
 
 ---

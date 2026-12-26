@@ -1,6 +1,6 @@
 # Lykhoyda/ask-llm
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Lykhoyda/ask-llm) · [官网](https://lykhoyda.github.io/ask-llm/) · 个人维护
 
 **让编码助手调用其他厂商模型做代码评审与方案辩论的 MCP 服务/CLI**
 
@@ -46,12 +46,12 @@ Ask LLM 是一个 MCP server 与 CLI，运行在用户已有的编码助手（ho
 ```mermaid
 xychart-beta
     title "Lykhoyda/ask-llm 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-16", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-16", "2026-12-26"]
     y-axis "stars" 19 --> 23
     line [20, 21, 22, 22]
 ```
 
-2026-11-26 20 → 2026-12-25 22（+2）
+2026-11-27 20 → 2026-12-26 22（+2）
 
 
 ---

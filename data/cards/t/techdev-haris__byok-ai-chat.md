@@ -41,6 +41,18 @@
 > L19: On Windows, BYOK AI Chat also includes a **loopback-only Local AI Proxy** (`127.0.0.1`) that exposes all your confi
 > L25: - **Multimodal Chat** — Real-time SSE token streaming, Markdown rendering with syntax-highlighted code blocks, came
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "techdev-haris/byok-ai-chat 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `28b2a8747dd8` · [字段定义](../../DATASET.md)*

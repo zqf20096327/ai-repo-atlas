@@ -1,6 +1,6 @@
 # wuxue8796-dev/Lamby
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/wuxue8796-dev/Lamby) · 个人维护 · 中文 README
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/wuxue8796-dev/Lamby) · 个人维护 · 中文 README
 
 **面向个人的本地桌宠应用，含专注计时与 AI Agent 完成提醒**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "wuxue8796-dev/Lamby 星数(近 3 点)"
-    x-axis ["2026-12-03", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-12-03", "2026-12-04", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-03 3 → 2026-12-25 4（+1）
+2026-12-03 3 → 2026-12-26 4（+1）
 
 
 ---

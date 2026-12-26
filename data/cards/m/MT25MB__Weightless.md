@@ -1,6 +1,6 @@
 # MT25MB/Weightless
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/MT25MB/Weightless) · [官网](https://mt25mb.github.io/Weightless/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MT25MB/Weightless) · [官网](https://mt25mb.github.io/Weightless/) · 个人维护
 
 **面向受限硬件蒸馏的轻量 LLM 及其数据流水线**
 
@@ -40,6 +40,18 @@
 > L3: Weightless is a compact, open-source language model distilled from a stronger local teacher and built to run on cons
 > L11: The repository ships the pipeline that builds and checks Weightless. It generates synthetic training examples from 
 > L138: Every answer is stripped of think blocks and fences, then checked: one allow-listed CLI command with no shell chai
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "MT25MB/Weightless 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 4 --> 6
+    line [5, 5]
+```
+
+2026-12-25 5 → 2026-12-26 5（+0）
 
 
 ---

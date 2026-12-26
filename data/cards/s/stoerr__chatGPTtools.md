@@ -1,6 +1,6 @@
 # stoerr/chatGPTtools
 
-⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/stoerr/chatGPTtools) · [官网](https://chatgpttools.stoerr.net/) · 个人维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/stoerr/chatGPTtools) · [官网](https://chatgpttools.stoerr.net/) · 个人维护
 
 **面向命令行的 OpenAI ChatGPT API 生产力工具集**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "stoerr/chatGPTtools 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 26 --> 28
     line [27, 27]
 ```
 
-2026-11-26 27 → 2026-12-25 27（+0）
+2026-11-27 27 → 2026-12-26 27（+0）
 
 
 ---

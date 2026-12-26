@@ -1,6 +1,6 @@
 # polyaxon/polyaxon-quick-start
 
-⭐ 29 · Python · Apache-2.0 · 推送 2026-08-22 · [GitHub](https://github.com/polyaxon/polyaxon-quick-start) · [官网](https://polyaxon.com/docs/core/quick-start/) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/polyaxon/polyaxon-quick-start) · [官网](https://polyaxon.com/docs/core/quick-start/) · 组织维护
 
 **Polyaxon 快速上手示例工程：多种 polyaxonfile 配置范例**
 
@@ -45,12 +45,12 @@ Polyaxon 平台的快速开始示例项目，配套文档 quick start 章节使�
 ```mermaid
 xychart-beta
     title "polyaxon/polyaxon-quick-start 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 28 --> 30
     line [29, 29]
 ```
 
-2026-11-26 29 → 2026-12-25 29（+0）
+2026-11-27 29 → 2026-12-26 29（+0）
 
 
 ---

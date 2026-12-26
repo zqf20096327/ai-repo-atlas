@@ -1,6 +1,6 @@
 # tale-project/tale
 
-⭐ 54 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tale-project/tale) · [官网](https://tale.dev) · 组织维护
+⭐ 55 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tale-project/tale) · [官网](https://tale.dev) · 组织维护
 
 **面向团队与 AI agent 的自托管项目工作区与任务协作平台**
 
@@ -45,13 +45,13 @@ Tale 是一个开源（MIT）的项目工作区：团队在任务板上创建任
 
 ```mermaid
 xychart-beta
-    title "tale-project/tale 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 47 --> 55
-    line [48, 49, 50, 52, 53, 54, 54]
+    title "tale-project/tale 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-13", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 48 --> 56
+    line [49, 50, 52, 53, 54, 55]
 ```
 
-2026-11-26 48 → 2026-12-25 54（+6）
+2026-11-27 49 → 2026-12-26 55（+6）
 
 
 ---

@@ -1,6 +1,6 @@
 # maruel/genai
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/maruel/genai) · 个人维护
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
 **给 Go 开发者的多提供商统一 LLM 接入库**
 
@@ -45,12 +45,12 @@ Go 语言的 LLM 接入库，通过统一的 Provider 接口接入约 25 个后�
 ```mermaid
 xychart-beta
     title "maruel/genai 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-09", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-09", "2026-12-26"]
     y-axis "stars" 33 --> 36
     line [34, 35, 35]
 ```
 
-2026-11-26 34 → 2026-12-25 35（+1）
+2026-11-27 34 → 2026-12-26 35（+1）
 
 
 ---

@@ -1,6 +1,6 @@
 # jordenyt/stable_diffusion_sketch
 
-⭐ 131 · Java · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
+⭐ 131 · Java · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
 
 **安卓绘图客户端：连接自己的 ComfyUI 生成 AI 图像**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "jordenyt/stable_diffusion_sketch 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-15", "2026-12-25"]
+    title "jordenyt/stable_diffusion_sketch 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-15", "2026-12-25", "2026-12-26"]
     y-axis "stars" 127 --> 132
-    line [128, 129, 130, 131]
+    line [128, 129, 130, 131, 131]
 ```
 
-2026-11-26 128 → 2026-12-25 131（+3）
+2026-11-27 128 → 2026-12-26 131（+3）
 
 
 ---

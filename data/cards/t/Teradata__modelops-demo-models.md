@@ -44,12 +44,12 @@ Teradata 提供的 Vantage ModelOps 演示用途模型代码仓库，示例场�
 ```mermaid
 xychart-beta
     title "Teradata/modelops-demo-models 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-11-26 10 → 2026-12-25 10（+0）
+2026-11-27 10 → 2026-12-26 10（+0）
 
 
 ---

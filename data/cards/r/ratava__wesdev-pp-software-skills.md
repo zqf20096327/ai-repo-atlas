@@ -1,6 +1,6 @@
 # ratava/wesdev-pp-software-skills
 
-⭐ 21 · HTML · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
+⭐ 21 · HTML · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ratava/wesdev-pp-software-skills) · [官网](https://wesdev.com.au/skills) · 个人维护
 
 **教 AI 助手为 VideoExpress/Artistly 规划脚本与提示词的技能集**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "ratava/wesdev-pp-software-skills 星数(近 5 点)"
-    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
+    title "ratava/wesdev-pp-software-skills 星数(近 6 点)"
+    x-axis ["2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 15 --> 22
-    line [16, 17, 19, 20, 21]
+    line [16, 17, 19, 20, 21, 21]
 ```
 
-2026-12-19 16 → 2026-12-25 21（+5）
+2026-12-19 16 → 2026-12-26 21（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # constructelligence-lab/construction-prompts
 
-⭐ 14 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/construction-prompts) · [官网](https://constructelligence.co) · 组织维护
+⭐ 15 · Python · CC-BY-4.0 · 推送 2026-12-09 · [GitHub](https://github.com/constructelligence-lab/construction-prompts) · [官网](https://constructelligence.co) · 组织维护
 
 **面向建筑工程从业者的 ChatGPT/Claude/Gemini 提示词库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "constructelligence-lab/construction-prompts 星数(近 8 点)"
-    x-axis ["2026-10-24", "2026-11-08", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 4 --> 15
-    line [5, 6, 10, 11, 12, 13, 14, 14]
+    x-axis ["2026-10-25", "2026-11-08", "2026-12-09", "2026-12-12", "2026-12-16", "2026-12-22", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 4 --> 16
+    line [5, 6, 10, 11, 12, 13, 14, 15]
 ```
 
-2026-10-24 5 → 2026-12-25 14（+9）
+2026-10-25 5 → 2026-12-26 15（+10）
 
 
 ---

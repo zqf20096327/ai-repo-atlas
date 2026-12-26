@@ -1,6 +1,6 @@
 # T3-Venture-Labs-Limited/ohmydsh
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · [官网](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · 组织维护
+⭐ 5 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · [官网](https://github.com/T3-Venture-Labs-Limited/ohmydsh) · 组织维护
 
 **DeepSeek Harness 的一站式预配置插件套装**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "T3-Venture-Labs-Limited/ohmydsh 星数(近 2 点)"
-    x-axis ["2026-12-21", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "T3-Venture-Labs-Limited/ohmydsh 星数(近 3 点)"
+    x-axis ["2026-12-21", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-21 3 → 2026-12-25 4（+1）
+2026-12-21 3 → 2026-12-26 5（+2）
 
 
 ---

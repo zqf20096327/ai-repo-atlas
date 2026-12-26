@@ -1,6 +1,6 @@
 # xiaowu-iot/vehicle-hub
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
+⭐ 20 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
 
 **给车队运营方的一站式车辆设备接入与监控平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaowu-iot/vehicle-hub 星数(近 10 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-25"]
+    title "xiaowu-iot/vehicle-hub 星数(近 11 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-20", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 5 --> 21
-    line [6, 8, 10, 11, 12, 13, 16, 17, 19, 20]
+    line [6, 8, 10, 11, 12, 13, 16, 17, 19, 20, 20]
 ```
 
-2026-12-09 6 → 2026-12-25 20（+14）
+2026-12-09 6 → 2026-12-26 20（+14）
 
 
 ---

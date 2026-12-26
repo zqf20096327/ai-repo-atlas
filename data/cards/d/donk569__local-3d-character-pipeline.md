@@ -1,6 +1,6 @@
 # donk569/local-3d-character-pipeline
 
-⭐ 18 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/donk569/local-3d-character-pipeline) · [官网](https://github.com/donk569/local-3d-character-pipeline/releases/latest) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-14 · [GitHub](https://github.com/donk569/local-3d-character-pipeline) · [官网](https://github.com/donk569/local-3d-character-pipeline/releases/latest) · 个人维护 · 中文 README
 
 **面向 Windows 用户的全本地 3D 角色生成流水线，五步出走路动画 GLB**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "donk569/local-3d-character-pipeline 星数(近 8 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 3 --> 19
-    line [4, 6, 11, 13, 16, 17, 18, 18]
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 3 --> 20
+    line [4, 6, 11, 13, 16, 17, 18, 19]
 ```
 
-2026-12-16 4 → 2026-12-25 18（+14）
+2026-12-16 4 → 2026-12-26 19（+15）
 
 
 ---

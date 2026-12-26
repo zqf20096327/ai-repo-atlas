@@ -1,6 +1,6 @@
 # Toklove/SelfEvolvingTrader
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · 个人维护
+⭐ 9 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Toklove/SelfEvolvingTrader) · [官网](https://toklove.github.io/SelfEvolvingTrader/) · 个人维护
 
 **LLM 决策的价格行为自进化交易框架，支持币安合约执行**
 
@@ -39,6 +39,18 @@
 
 > L5: **An AI Trading Analysis & Execution Framework Powered by Al Brooks Price Action × Market Microstructure × Counterfa
 > L91: Works with any OpenAI-compatible provider (OpenAI, DeepSeek, OpenRouter, Gemini, local Ollama, vLLM, etc.):
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Toklove/SelfEvolvingTrader 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 10
+    line [6, 9]
+```
+
+2026-12-25 6 → 2026-12-26 9（+3）
 
 
 ---

@@ -1,6 +1,6 @@
 # databricks/mlops-stacks
 
-⭐ 730 · Go Template · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/databricks/mlops-stacks) · [官网](https://docs.databricks.com/en/dev-tools/bundles/mlops-stacks.html) · 组织维护
+⭐ 729 · Go Template · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/databricks/mlops-stacks) · [官网](https://docs.databricks.com/en/dev-tools/bundles/mlops-stacks.html) · 组织维护
 
 **Databricks 上的 MLOps 项目模板栈：快速生成带 CI/CD 的 ML 工程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "databricks/mlops-stacks 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-24", "2026-12-26"]
     y-axis "stars" 725 --> 731
-    line [726, 727, 729, 730, 730]
+    line [726, 727, 729, 730, 729]
 ```
 
-2026-11-26 726 → 2026-12-25 730（+4）
+2026-11-27 726 → 2026-12-26 729（+3）
 
 
 ---

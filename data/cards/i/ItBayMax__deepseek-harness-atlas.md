@@ -1,6 +1,6 @@
 # ItBayMax/deepseek-harness-atlas
 
-⭐ 17 · JavaScript · MIT · 推送 2026-11-24 · [GitHub](https://github.com/ItBayMax/deepseek-harness-atlas) · 个人维护 · 中文 README
+⭐ 17 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ItBayMax/deepseek-harness-atlas) · 个人维护 · 中文 README
 
 **deepseek-harness 仓库的交互式架构学习地图与文档库站点**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ItBayMax/deepseek-harness-atlas 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

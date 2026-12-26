@@ -1,6 +1,6 @@
 # translate-tools/core
 
-⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/translate-tools/core) · [官网](https://npmjs.com/anylang) · 组织维护
+⭐ 90 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/translate-tools/core) · [官网](https://npmjs.com/anylang) · 组织维护
 
 **JavaScript 翻译工具库：聚合 Google/Bing/LLM 等多种翻译 API**
 
@@ -46,12 +46,12 @@ AnyLang 是用于构建自有翻译系统的 npm 包（anylang），提供翻译
 ```mermaid
 xychart-beta
     title "translate-tools/core 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-26"]
     y-axis "stars" 88 --> 91
     line [89, 90, 90]
 ```
 
-2026-11-26 89 → 2026-12-25 90（+1）
+2026-11-27 89 → 2026-12-26 90（+1）
 
 
 ---

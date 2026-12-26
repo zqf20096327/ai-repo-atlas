@@ -1,6 +1,6 @@
 # lifeidle/qwen4-27b-flash-air-forecast
 
-⭐ 49 · Python · 推送 2026-12-24 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
+⭐ 50 · Python · 推送 2026-12-25 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
 **追踪未发布 Qwen4 27B/Flash/Air 档位的情报与本地部署台账**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "lifeidle/qwen4-27b-flash-air-forecast 星数(近 4 点)"
-    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 45 --> 50
-    line [46, 47, 48, 49]
+    title "lifeidle/qwen4-27b-flash-air-forecast 星数(近 5 点)"
+    x-axis ["2026-12-20", "2026-12-21", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 45 --> 51
+    line [46, 47, 48, 49, 50]
 ```
 
-2026-12-20 46 → 2026-12-25 49（+3）
+2026-12-20 46 → 2026-12-26 50（+4）
 
 
 ---

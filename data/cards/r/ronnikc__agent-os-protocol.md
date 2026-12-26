@@ -1,6 +1,6 @@
 # ronnikc/agent-os-protocol
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
 
 **AI 编码 agent 编队的本地编排控制层**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ronnikc/agent-os-protocol 星数(近 2 点)"
-    x-axis ["2026-12-20", "2026-12-25"]
+    x-axis ["2026-12-20", "2026-12-26"]
     y-axis "stars" 10 --> 12
     line [11, 11]
 ```
 
-2026-12-20 11 → 2026-12-25 11（+0）
+2026-12-20 11 → 2026-12-26 11（+0）
 
 
 ---

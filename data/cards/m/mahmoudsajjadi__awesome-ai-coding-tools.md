@@ -1,6 +1,6 @@
 # mahmoudsajjadi/awesome-ai-coding-tools
 
-⭐ 21 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · 个人维护
+⭐ 21 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mahmoudsajjadi/awesome-ai-coding-tools) · [官网](https://mahmoudsajjadi.github.io/awesome-ai-coding-tools/) · 个人维护
 
 **AI 编程工具选型目录：比较 agent/编辑器、显存与成本**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mahmoudsajjadi/awesome-ai-coding-tools 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-06", "2026-12-15", "2026-12-25"]
+    title "mahmoudsajjadi/awesome-ai-coding-tools 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-06", "2026-12-15", "2026-12-26"]
     y-axis "stars" 18 --> 22
-    line [20, 19, 20, 21, 21]
+    line [19, 20, 21, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 21（+1）
+2026-11-27 19 → 2026-12-26 21（+2）
 
 
 ---

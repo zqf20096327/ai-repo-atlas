@@ -1,6 +1,6 @@
 # Raven-Scout/Scout
 
-⭐ 21 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Raven-Scout/Scout) · [官网](https://raven-scout.github.io/Scout/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Raven-Scout/Scout) · [官网](https://raven-scout.github.io/Scout/) · 组织维护
 
 **定时读取工作工具并交叉核对，给个人产出带出处的简报与知识库**
 
@@ -46,13 +46,13 @@ Scout 以定时 Claude Code 会话形式在本机运行，读取 Slack、邮件�
 
 ```mermaid
 xychart-beta
-    title "Raven-Scout/Scout 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "Raven-Scout/Scout 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 19 --> 22
-    line [20, 21]
+    line [20, 21, 21]
 ```
 
-2026-11-26 20 → 2026-12-25 21（+1）
+2026-11-27 20 → 2026-12-26 21（+1）
 
 
 ---

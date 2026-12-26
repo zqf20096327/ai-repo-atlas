@@ -1,6 +1,6 @@
 # yanstd888/awesome-free-ai
 
-⭐ 74 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
+⭐ 77 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yanstd888/awesome-free-ai) · [官网](https://awesome-free-ai.yanstd.dev/) · 组织维护 · 中文 README
 
 **免费 AI 服务目录：汇总免费 LLM API、生成工具与算力额度**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "yanstd888/awesome-free-ai 星数(近 8 点)"
-    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 45 --> 77
-    line [47, 53, 60, 66, 71, 74, 75, 74]
+    title "yanstd888/awesome-free-ai 星数(近 9 点)"
+    x-axis ["2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 44 --> 80
+    line [47, 53, 60, 66, 71, 74, 75, 74, 77]
 ```
 
-2026-12-18 47 → 2026-12-25 74（+27）
+2026-12-18 47 → 2026-12-26 77（+30）
 
 
 ---

@@ -1,6 +1,6 @@
 # natnew/Awesome-Prompt-Engineering
 
-⭐ 116 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/natnew/Awesome-Prompt-Engineering) · [官网](https://natnew.github.io/Awesome-Prompt-Engineering/) · 个人维护
+⭐ 117 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/natnew/Awesome-Prompt-Engineering) · [官网](https://natnew.github.io/Awesome-Prompt-Engineering/) · 个人维护
 
 **面向开发者的提示词/上下文工程资源聚合清单**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "natnew/Awesome-Prompt-Engineering 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-12", "2026-12-25"]
-    y-axis "stars" 114 --> 117
-    line [116, 115, 116, 116]
+    title "natnew/Awesome-Prompt-Engineering 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-12", "2026-12-26"]
+    y-axis "stars" 114 --> 118
+    line [115, 116, 117]
 ```
 
-2026-11-26 116 → 2026-12-25 116（+0）
+2026-11-27 115 → 2026-12-26 117（+2）
 
 
 ---

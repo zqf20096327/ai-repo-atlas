@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/HY3D-Bench
 
-⭐ 370 · Python · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/Tencent-Hunyuan/HY3D-Bench) · 组织维护 · 中文 README
+⭐ 371 · Python · NOASSERTION · 推送 2026-02-27 · [GitHub](https://github.com/Tencent-Hunyuan/HY3D-Bench) · 组织维护 · 中文 README
 
 **腾讯发布的高质量 3D 数据集合集，供 3D 生成模型训练评测**
 
@@ -47,12 +47,12 @@ HY3D-Bench 是腾讯混元发布的三个互补 3D 数据集合集：Full-level�
 ```mermaid
 xychart-beta
     title "Tencent-Hunyuan/HY3D-Bench 星数(近 6 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 367 --> 371
-    line [370, 369, 368, 369, 370, 370]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-05", "2026-12-10", "2026-12-18", "2026-12-26"]
+    y-axis "stars" 367 --> 372
+    line [370, 369, 368, 369, 370, 371]
 ```
 
-2026-11-26 370 → 2026-12-25 370（+0）
+2026-11-27 370 → 2026-12-26 371（+1）
 
 
 ---

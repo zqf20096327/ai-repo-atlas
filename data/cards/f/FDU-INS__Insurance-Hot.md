@@ -1,6 +1,6 @@
 # FDU-INS/Insurance-Hot
 
-⭐ 22 · 推送 2026-11-16 · [GitHub](https://github.com/FDU-INS/Insurance-Hot) · [官网](https://www.insurance-hot.com) · 组织维护 · 中文 README
+⭐ 23 · 推送 2026-11-16 · [GitHub](https://github.com/FDU-INS/Insurance-Hot) · [官网](https://www.insurance-hot.com) · 组织维护 · 中文 README
 
 **面向人与 AI 智能体的全球保险资讯聚合平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "FDU-INS/Insurance-Hot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 17 --> 23
-    line [18, 20, 21, 22]
+    title "FDU-INS/Insurance-Hot 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 24
+    line [18, 20, 21, 22, 23]
 ```
 
-2026-11-26 18 → 2026-12-25 22（+4）
+2026-11-27 18 → 2026-12-26 23（+5）
 
 
 ---

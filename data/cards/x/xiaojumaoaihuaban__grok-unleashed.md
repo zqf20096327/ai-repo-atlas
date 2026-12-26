@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "xiaojumaoaihuaban/grok-unleashed 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-16", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 74 --> 91
-    line [90, 89, 81, 75, 75]
+    title "xiaojumaoaihuaban/grok-unleashed 星数(近 4 点)"
+    x-axis ["2026-11-27", "2026-12-16", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 74 --> 90
+    line [89, 81, 75, 75]
 ```
 
-2026-11-26 90 → 2026-12-25 75（-15）
+2026-11-27 89 → 2026-12-26 75（-14）
 
 
 ---

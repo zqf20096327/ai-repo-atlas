@@ -1,6 +1,6 @@
 # compactbench/compactbench
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/compactbench/compactbench) · [官网](https://compactbench.github.io/compactbench/) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/compactbench/compactbench) · [官网](https://compactbench.github.io/compactbench/) · 组织维护
 
 **LLM 上下文压缩方法的评测基准：测量压缩后保留了什么**
 
@@ -45,13 +45,13 @@ CompactBench 是一个评测 LLM agent 上下文压缩方法的开源基准：�
 
 ```mermaid
 xychart-beta
-    title "compactbench/compactbench 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-07", "2026-12-25"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    title "compactbench/compactbench 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-26"]
+    y-axis "stars" 10 --> 13
+    line [11, 12, 12]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 11 → 2026-12-26 12（+1）
 
 
 ---

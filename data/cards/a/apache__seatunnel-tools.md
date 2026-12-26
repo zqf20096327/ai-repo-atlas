@@ -45,13 +45,13 @@ Apache 基金会维护的 SeaTunnel 辅助工具仓库，含三个工具：面�
 
 ```mermaid
 xychart-beta
-    title "apache/seatunnel-tools 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "apache/seatunnel-tools 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 44 --> 47
-    line [45, 46]
+    line [45, 46, 46]
 ```
 
-2026-11-26 45 → 2026-12-25 46（+1）
+2026-11-27 45 → 2026-12-26 46（+1）
 
 
 ---

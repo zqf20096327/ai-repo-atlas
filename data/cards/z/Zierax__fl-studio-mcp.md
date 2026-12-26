@@ -1,6 +1,6 @@
 # Zierax/fl-studio-mcp
 
-⭐ 10 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Zierax/fl-studio-mcp) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Zierax/fl-studio-mcp) · 个人维护
 
 **让 AI 助手通过 MCP 完全控制 FL Studio 音乐制作**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Zierax/fl-studio-mcp 星数(近 2 点)"
-    x-axis ["2026-11-15", "2026-12-25"]
-    y-axis "stars" 9 --> 11
-    line [10, 10]
+    x-axis ["2026-11-15", "2026-12-26"]
+    y-axis "stars" 9 --> 12
+    line [10, 11]
 ```
 
-2026-11-15 10 → 2026-12-25 10（+0）
+2026-11-15 10 → 2026-12-26 11（+1）
 
 
 ---

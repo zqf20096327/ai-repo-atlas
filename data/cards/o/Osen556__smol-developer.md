@@ -1,6 +1,6 @@
 # Osen556/smol-developer
 
-⭐ 185 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Osen556/smol-developer) · [官网](https://osen556.github.io/smol-developer/) · 个人维护
+⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Osen556/smol-developer) · [官网](https://osen556.github.io/smol-developer/) · 个人维护
 
 **面向 Windows 开发者的本地项目脚手架生成 agent**
 
@@ -44,13 +44,13 @@ Smol Developer 是一个在 Windows 10/11 本地运行的编码 agent，用于�
 
 ```mermaid
 xychart-beta
-    title "Osen556/smol-developer 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 26 --> 199
-    line [40, 185]
+    title "Osen556/smol-developer 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 19 --> 278
+    line [40, 185, 257]
 ```
 
-2026-12-24 40 → 2026-12-25 185（+145）
+2026-12-24 40 → 2026-12-26 257（+217）
 
 
 ---

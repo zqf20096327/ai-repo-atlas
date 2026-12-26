@@ -1,6 +1,6 @@
 # akshitsrivastava04/NeuroLens
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/akshitsrivastava04/NeuroLens) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/akshitsrivastava04/NeuroLens) · 个人维护
 
 **面向 HF 解码器模型的可解释性研究工具：图重写方式做观测与干预**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "akshitsrivastava04/NeuroLens 星数(近 2 点)"
-    x-axis ["2026-12-07", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-26"]
     y-axis "stars" 2 --> 4
     line [3, 3]
 ```
 
-2026-12-07 3 → 2026-12-25 3（+0）
+2026-12-07 3 → 2026-12-26 3（+0）
 
 
 ---

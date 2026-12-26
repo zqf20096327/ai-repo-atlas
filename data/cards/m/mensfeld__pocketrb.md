@@ -1,6 +1,6 @@
 # mensfeld/pocketrb
 
-⭐ 38 · Ruby · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mensfeld/pocketrb) · 个人维护
+⭐ 38 · Ruby · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mensfeld/pocketrb) · 个人维护
 
 **Ruby 轻量 AI agent 框架：多 LLM 接入与多渠道助手**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mensfeld/pocketrb 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
     y-axis "stars" 36 --> 39
     line [37, 38, 38]
 ```
 
-2026-11-26 37 → 2026-12-25 38（+1）
+2026-11-27 37 → 2026-12-26 38（+1）
 
 
 ---

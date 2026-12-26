@@ -1,6 +1,6 @@
 # microsoft/Building-AI-Agents-From-Zero-To-Production
 
-⭐ 217 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production) · 组织维护
+⭐ 217 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/Building-AI-Agents-From-Zero-To-Production) · 组织维护
 
 **面向开发者的 AI Agent 从构建到生产部署课程**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "microsoft/Building-AI-Agents-From-Zero-To-Production 星数(近 14 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-03", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-26"]
     y-axis "stars" 201 --> 218
     line [202, 203, 204, 205, 206, 208, 210, 209, 210, 211, 212, 215, 217, 217]
 ```
 
-2026-11-26 202 → 2026-12-25 217（+15）
+2026-11-27 202 → 2026-12-26 217（+15）
 
 
 ---

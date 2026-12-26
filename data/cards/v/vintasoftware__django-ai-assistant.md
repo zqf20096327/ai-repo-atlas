@@ -42,13 +42,13 @@
 
 ```mermaid
 xychart-beta
-    title "vintasoftware/django-ai-assistant 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "vintasoftware/django-ai-assistant 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 430 --> 433
-    line [431, 432]
+    line [431, 432, 432]
 ```
 
-2026-11-26 431 → 2026-12-25 432（+1）
+2026-11-27 431 → 2026-12-26 432（+1）
 
 
 ---

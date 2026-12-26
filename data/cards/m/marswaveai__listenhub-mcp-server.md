@@ -45,12 +45,12 @@ Marswave 官方维护的 MCP Server，把 ListenHub 的 AI 播客生成（1-2 �
 ```mermaid
 xychart-beta
     title "marswaveai/listenhub-mcp-server 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

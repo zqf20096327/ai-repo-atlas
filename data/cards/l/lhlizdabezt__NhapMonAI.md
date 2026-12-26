@@ -1,6 +1,6 @@
 # lhlizdabezt/NhapMonAI
 
-⭐ 36 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
+⭐ 37 · Jupyter Notebook · 推送 2026-12-15 · [GitHub](https://github.com/lhlizdabezt/NhapMonAI) · [官网](https://github.com/lhlizdabezt/NhapMonAI/releases/latest) · 个人维护
 
 **读取图像/视频中越南车牌并做本地门禁核验的桌面应用**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "lhlizdabezt/NhapMonAI 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 23 --> 37
-    line [24, 25, 26, 27, 28, 31, 33, 34, 35, 36]
+    title "lhlizdabezt/NhapMonAI 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-13", "2026-12-14", "2026-12-22", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 23 --> 38
+    line [24, 25, 26, 27, 28, 31, 33, 34, 35, 36, 37]
 ```
 
-2026-11-26 24 → 2026-12-25 36（+12）
+2026-11-27 24 → 2026-12-26 37（+13）
 
 
 ---

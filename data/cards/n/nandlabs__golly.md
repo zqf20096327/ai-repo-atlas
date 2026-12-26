@@ -1,6 +1,6 @@
 # nandlabs/golly
 
-⭐ 20 · Go · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/nandlabs/golly) · [官网](https://golly.nandlabs.io) · 组织维护
+⭐ 20 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/nandlabs/golly) · [官网](https://golly.nandlabs.io) · 组织维护
 
 **Go 语言企业级通用工具库：HTTP/编解码/密钥/GenAI 集成**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "nandlabs/golly 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 19 --> 21
     line [20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

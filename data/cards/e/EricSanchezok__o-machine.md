@@ -1,6 +1,6 @@
 # EricSanchezok/o-machine
 
-⭐ 34 · Rust · MPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/EricSanchezok/o-machine) · 组织维护 · 中文 README
+⭐ 34 · Rust · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/EricSanchezok/o-machine) · 组织维护 · 中文 README
 
 **跨设备跨机器运行的个性化个人 AI agent，Rust 内核**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "EricSanchezok/o-machine 星数(近 3 点)"
-    x-axis ["2026-12-19", "2026-12-23", "2026-12-25"]
+    title "EricSanchezok/o-machine 星数(近 4 点)"
+    x-axis ["2026-12-19", "2026-12-23", "2026-12-25", "2026-12-26"]
     y-axis "stars" 0 --> 37
-    line [3, 4, 34]
+    line [3, 4, 34, 34]
 ```
 
-2026-12-19 3 → 2026-12-25 34（+31）
+2026-12-19 3 → 2026-12-26 34（+31）
 
 
 ---

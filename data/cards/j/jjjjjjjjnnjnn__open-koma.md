@@ -1,6 +1,6 @@
 # jjjjjjjjnnjnn/open-koma
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jjjjjjjjnnjnn/open-koma) · [官网](https://huggingface.co/spaces/JiajunRong/open-koma-demo) · 个人维护 · 中文 README
 
 **8 GB 显卡本地运行的动漫视频生成导演流水线**
 
@@ -45,13 +45,13 @@ Apache-2.0 的本地文生视频导演编排工具：输入一句自然语言愿
 
 ```mermaid
 xychart-beta
-    title "jjjjjjjjnnjnn/open-koma 星数(近 3 点)"
-    x-axis ["2026-12-23", "2026-12-24", "2026-12-25"]
+    title "jjjjjjjjnnjnn/open-koma 星数(近 4 点)"
+    x-axis ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 7
-    line [3, 5, 6]
+    line [3, 5, 6, 6]
 ```
 
-2026-12-23 3 → 2026-12-25 6（+3）
+2026-12-23 3 → 2026-12-26 6（+3）
 
 
 ---

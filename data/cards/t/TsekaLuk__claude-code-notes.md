@@ -1,6 +1,6 @@
 # TsekaLuk/claude-code-notes
 
-⭐ 39 · 推送 2026-07-09 · [GitHub](https://github.com/TsekaLuk/claude-code-notes) · 个人维护 · 中文 README
+⭐ 40 · 推送 2026-07-09 · [GitHub](https://github.com/TsekaLuk/claude-code-notes) · 个人维护 · 中文 README
 
 **Claude Code v2.1.88 源码逆向分析笔记与面试题库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "TsekaLuk/claude-code-notes 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 38 --> 40
-    line [39, 39]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 38 --> 41
+    line [39, 40]
 ```
 
-2026-11-26 39 → 2026-12-25 39（+0）
+2026-11-27 39 → 2026-12-26 40（+1）
 
 
 ---

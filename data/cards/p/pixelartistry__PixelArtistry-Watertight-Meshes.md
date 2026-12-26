@@ -1,6 +1,6 @@
 # pixelartistry/PixelArtistry-Watertight-Meshes
 
-⭐ 126 · Batchfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Watertight-Meshes) · 个人维护
+⭐ 127 · Batchfile · NOASSERTION · 推送 2026-11-27 · [GitHub](https://github.com/pixelartistry/PixelArtistry-Watertight-Meshes) · 个人维护
 
 **ComfyUI 工作流集：单图生成水密 3D 模型与游戏低模**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "pixelartistry/PixelArtistry-Watertight-Meshes 星数(近 16 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 108 --> 127
-    line [109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 123, 124, 125, 126, 126]
+    title "pixelartistry/PixelArtistry-Watertight-Meshes 星数(近 15 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-21", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 109 --> 128
+    line [110, 111, 112, 113, 114, 115, 116, 117, 118, 121, 123, 124, 125, 126, 127]
 ```
 
-2026-11-26 109 → 2026-12-25 126（+17）
+2026-11-27 110 → 2026-12-26 127（+17）
 
 
 ---

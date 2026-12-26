@@ -46,12 +46,12 @@ Derivative（底层推理基座）与 Forge（软件构建流水线）两层组�
 ```mermaid
 xychart-beta
     title "Daniele-Cangi/Derivative 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 17 --> 19
     line [18, 18]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 18（+0）
 
 
 ---

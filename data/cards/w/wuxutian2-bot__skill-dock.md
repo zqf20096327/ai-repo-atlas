@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "wuxutian2-bot/skill-dock 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    title "wuxutian2-bot/skill-dock 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
     y-axis "stars" 3 --> 9
-    line [4, 8]
+    line [4, 8, 8]
 ```
 
-2026-12-24 4 → 2026-12-25 8（+4）
+2026-12-24 4 → 2026-12-26 8（+4）
 
 
 ---

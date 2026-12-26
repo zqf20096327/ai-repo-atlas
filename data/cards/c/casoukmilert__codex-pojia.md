@@ -1,6 +1,6 @@
 # casoukmilert/codex-pojia
 
-⭐ 129 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
+⭐ 225 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/casoukmilert/codex-pojia) · [官网](https://casoukmilert.github.io/codex-pojia/) · 个人维护 · 中文 README
 
 **为 Codex CLI 用户提供破甲提示词、指令与 skill 预设的集合**
 
@@ -40,6 +40,18 @@
 > L26: - skill 集合 / 预设
 > L44: git clone https://github.com/casoukmilert/codex-pojia
 > L46: python -m codex_pojia
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "casoukmilert/codex-pojia 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 120 --> 234
+    line [129, 225]
+```
+
+2026-12-25 129 → 2026-12-26 225（+96）
 
 
 ---

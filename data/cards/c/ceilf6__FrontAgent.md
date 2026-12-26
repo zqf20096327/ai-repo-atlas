@@ -1,6 +1,6 @@
 # ceilf6/FrontAgent
 
-⭐ 125 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/ceilf6/FrontAgent) · [官网](wangjinghong.com/creation/online/harness-study) · 个人维护 · 中文 README
+⭐ 126 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ceilf6/FrontAgent) · [官网](wangjinghong.com/creation/online/harness-study) · 个人维护 · 中文 README
 
 **面向前端工程的 AI 编码 Agent 平台（CLI/VS Code/桌面/MCP）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "ceilf6/FrontAgent 星数(近 2 点)"
-    x-axis ["2026-11-18", "2026-12-25"]
-    y-axis "stars" 124 --> 126
-    line [125, 125]
+    x-axis ["2026-11-19", "2026-12-26"]
+    y-axis "stars" 124 --> 127
+    line [125, 126]
 ```
 
-2026-11-18 125 → 2026-12-25 125（+0）
+2026-11-19 125 → 2026-12-26 126（+1）
 
 
 ---

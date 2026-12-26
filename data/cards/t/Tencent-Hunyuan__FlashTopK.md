@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/FlashTopK
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/FlashTopK) · [官网](https://arxiv.org/abs/2610.32057) · 组织维护 · 中文 README
+⭐ 73 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/FlashTopK) · [官网](https://arxiv.org/abs/2610.32057) · 组织维护 · 中文 README
 
 **面向学习型稀疏注意力的快速精确融合 top-k 选择 CUDA 内核库**
 
@@ -44,13 +44,13 @@ Tencent Hy 与爱丁堡大学 HyScale 团队发布的 PyTorch/CUDA 内核库，�
 
 ```mermaid
 xychart-beta
-    title "Tencent-Hunyuan/FlashTopK 星数(近 12 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-25"]
-    y-axis "stars" 60 --> 73
-    line [61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 72]
+    title "Tencent-Hunyuan/FlashTopK 星数(近 11 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-05", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-12", "2026-12-15", "2026-12-19", "2026-12-21", "2026-12-26"]
+    y-axis "stars" 61 --> 74
+    line [62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73]
 ```
 
-2026-11-26 61 → 2026-12-25 72（+11）
+2026-11-27 62 → 2026-12-26 73（+11）
 
 
 ---

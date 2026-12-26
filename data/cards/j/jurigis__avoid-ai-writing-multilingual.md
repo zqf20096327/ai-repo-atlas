@@ -1,6 +1,6 @@
 # jurigis/avoid-ai-writing-multilingual
 
-⭐ 26 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/jurigis/avoid-ai-writing-multilingual) · 个人维护
+⭐ 27 · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/jurigis/avoid-ai-writing-multilingual) · 个人维护
 
 **面向多语言的 AI 写作模式检测提示词技能集，适配主流 AI 工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "jurigis/avoid-ai-writing-multilingual 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 24 --> 27
-    line [25, 26, 26]
+    x-axis ["2026-11-27", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 24 --> 28
+    line [25, 26, 27]
 ```
 
-2026-11-26 25 → 2026-12-25 26（+1）
+2026-11-27 25 → 2026-12-26 27（+2）
 
 
 ---

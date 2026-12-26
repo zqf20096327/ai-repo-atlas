@@ -1,6 +1,6 @@
 # xiaoxiath/ai-agent-engineering
 
-⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-18 · [GitHub](https://github.com/xiaoxiath/ai-agent-engineering) · [官网](https://xiaoxiath.github.io/ai-agent-engineering/) · 个人维护 · 中文 README
+⭐ 27 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/xiaoxiath/ai-agent-engineering) · [官网](https://xiaoxiath.github.io/ai-agent-engineering/) · 个人维护 · 中文 README
 
 **给一线工程师的开源 AI Agent 生产工程书（中文为主）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "xiaoxiath/ai-agent-engineering 星数(近 8 点)"
-    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-25"]
+    x-axis ["2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-19", "2026-12-26"]
     y-axis "stars" 14 --> 28
     line [15, 17, 18, 20, 24, 26, 27, 27]
 ```
 
-2026-12-12 15 → 2026-12-25 27（+12）
+2026-12-12 15 → 2026-12-26 27（+12）
 
 
 ---

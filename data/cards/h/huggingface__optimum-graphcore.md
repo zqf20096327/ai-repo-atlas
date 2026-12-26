@@ -1,6 +1,6 @@
 # huggingface/optimum-graphcore
 
-⭐ 87 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-graphcore) · 组织维护
+⭐ 88 · Python · Apache-2.0 · 推送 2026-10-06 · [GitHub](https://github.com/huggingface/optimum-graphcore) · 组织维护
 
 **在 Graphcore IPU 上训练/微调/推理 🤗 Transformers 的接口库**
 
@@ -45,12 +45,12 @@ Hugging Face 维护的 🤗 Transformers 与 Graphcore IPU 之间的接口库：
 ```mermaid
 xychart-beta
     title "huggingface/optimum-graphcore 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 86 --> 88
-    line [87, 87]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 86 --> 89
+    line [87, 88]
 ```
 
-2026-11-26 87 → 2026-12-25 87（+0）
+2026-11-27 87 → 2026-12-26 88（+1）
 
 
 ---

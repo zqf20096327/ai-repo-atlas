@@ -1,6 +1,6 @@
 # chrisryugj/lexdiff
 
-⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/chrisryugj/lexdiff) · [官网](https://lexdiff.gomdori.app) · 个人维护
+⭐ 16 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/chrisryugj/lexdiff) · [官网](https://lexdiff.gomdori.app) · 个人维护
 
 **韩国法令自然语言问答搜索服务，附原文依据与新旧条文对比**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "chrisryugj/lexdiff 星数(近 5 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-10", "2026-12-26"]
     y-axis "stars" 14 --> 17
     line [15, 16, 15, 16, 16]
 ```
 
-2026-11-26 15 → 2026-12-25 16（+1）
+2026-11-27 15 → 2026-12-26 16（+1）
 
 
 ---

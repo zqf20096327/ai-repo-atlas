@@ -1,6 +1,6 @@
 # mengrru/Spherse
 
-⭐ 109 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
+⭐ 109 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mengrru/Spherse) · [官网](https://spherse.mengru.work) · 个人维护 · 中文 README
 
 **本地运行的个人多 Agent 运行时与 Agent Workspace 平台**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "mengrru/Spherse 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 101 --> 110
-    line [102, 103, 104, 105, 106, 108, 109, 109]
+    title "mengrru/Spherse 星数(近 7 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-07", "2026-12-09", "2026-12-10", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 102 --> 110
+    line [103, 104, 105, 106, 108, 109, 109]
 ```
 
-2026-11-26 102 → 2026-12-25 109（+7）
+2026-11-27 103 → 2026-12-26 109（+6）
 
 
 ---

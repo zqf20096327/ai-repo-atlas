@@ -1,6 +1,6 @@
 # OrlandoHVProg/whisper-buddy
 
-⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/OrlandoHVProg/whisper-buddy) · [官网](https://whisperdev.es/#whisperbuddy) · 个人维护
+⭐ 5 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OrlandoHVProg/whisper-buddy) · [官网](https://whisperdev.es/#whisperbuddy) · 个人维护
 
 **面向 macOS 用户的本地会议转录与问答助手**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "OrlandoHVProg/whisper-buddy 星数(近 2 点)"
-    x-axis ["2026-12-09", "2026-12-25"]
+    x-axis ["2026-12-09", "2026-12-26"]
     y-axis "stars" 4 --> 6
     line [5, 5]
 ```
 
-2026-12-09 5 → 2026-12-25 5（+0）
+2026-12-09 5 → 2026-12-26 5（+0）
 
 
 ---

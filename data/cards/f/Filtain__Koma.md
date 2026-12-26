@@ -1,6 +1,6 @@
 # Filtain/Koma
 
-⭐ 4 · Objective-C++ · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
+⭐ 5 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
 
 **面向摄影师的 macOS 物理胶片暗房调色软件，可由 AI Agent 操控**
 
@@ -40,6 +40,18 @@ Koma 是运行在 macOS（Apple Metal GPU）上的原生照片调色应用，通
 > L17: > **Koma** 运行在 macOS（Apple Metal）上：它通过**严格模拟物理光学胶片暗房**来重构照片色彩；把日常胶片后期所需的修图、蒙版、装裱与图库功能完整集成在一个原生应用里；并且**原生面向主流 AI Age
 > L63: Koma 原生面向主流 AI Agent（**Claude、Codex、Cursor、Antigravity** 等）开放标准化工具接口（**MCP — Model Context Protocol**、命令行 JSONL 与零依
 > L82: 前往 **GitHub Releases** 下载最新签名包 `Koma-*-macOS-arm64.zip`，解压后打开 `Koma.app` 即可使用（需要 macOS 14.0+ / Apple Silicon）。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Filtain/Koma 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 3 --> 6
+    line [4, 5]
+```
+
+2026-12-25 4 → 2026-12-26 5（+1）
 
 
 ---

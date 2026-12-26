@@ -1,6 +1,6 @@
 # alibaba/cc-stand
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/alibaba/cc-stand) · [官网](https://alibaba.github.io/cc-stand/) · 组织维护 · 中文 README
+⭐ 37 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/alibaba/cc-stand) · [官网](https://alibaba.github.io/cc-stand/) · 组织维护 · 中文 README
 
 **让本机 AI Agent 以你的口吻起草钉钉回复并待审批**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "alibaba/cc-stand 星数(近 7 点)"
-    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 17 --> 36
-    line [18, 19, 24, 27, 29, 32, 35]
+    title "alibaba/cc-stand 星数(近 8 点)"
+    x-axis ["2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 17 --> 38
+    line [18, 19, 24, 27, 29, 32, 35, 37]
 ```
 
-2026-12-16 18 → 2026-12-25 35（+17）
+2026-12-16 18 → 2026-12-26 37（+19）
 
 
 ---

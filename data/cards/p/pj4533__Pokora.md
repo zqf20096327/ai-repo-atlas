@@ -1,6 +1,6 @@
 # pj4533/Pokora
 
-⭐ 56 · Swift · MIT · 推送 2025-12-29 · [GitHub](https://github.com/pj4533/Pokora) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地 Stable Diffusion 视频 AI 创作平台（macOS SwiftUI 应用）**
 
@@ -11,7 +11,7 @@ macOS 原生 SwiftUI 视频创作应用：读取本地视频，抽取帧并用 S
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

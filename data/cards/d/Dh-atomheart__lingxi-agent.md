@@ -1,6 +1,6 @@
 # Dh-atomheart/lingxi-agent
 
-⭐ 15 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
+⭐ 30 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dh-atomheart/lingxi-agent) · 个人维护 · 中文 README
 
 **本地优先的个人 AI 助手：记忆存 SQLite，本地运行**
 
@@ -41,6 +41,18 @@
 > L5: **你自己的 AI 助手，跑在你自己的电脑上。**
 > L33: |**骨架**|终端、浏览器、语音、Telegram、Discord、微信、飞书、WhatsApp，围着同一个循环|
 > L35: |**记忆**|语义、情景、程序三层；一个闸门决定要不要记，一次整理决定留下什么|
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "Dh-atomheart/lingxi-agent 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 14 --> 31
+    line [15, 30]
+```
+
+2026-12-25 15 → 2026-12-26 30（+15）
 
 
 ---

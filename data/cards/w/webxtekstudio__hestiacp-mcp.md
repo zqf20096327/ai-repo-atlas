@@ -44,13 +44,13 @@ TypeScript 编写的 Model Context Protocol 服务器（v1.3.2），通过 stdio
 
 ```mermaid
 xychart-beta
-    title "webxtekstudio/hestiacp-mcp 星数(近 2 点)"
-    x-axis ["2026-12-10", "2026-12-25"]
+    title "webxtekstudio/hestiacp-mcp 星数(近 3 点)"
+    x-axis ["2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 2 --> 5
-    line [3, 4]
+    line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-25 4（+1）
+2026-12-10 3 → 2026-12-26 4（+1）
 
 
 ---

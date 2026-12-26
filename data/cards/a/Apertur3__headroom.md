@@ -1,6 +1,6 @@
 # Apertur3/headroom
 
-⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 组织维护
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Apertur3/headroom) · [官网](https://github.com/Apertur3/headroom#readme) · 组织维护
 
 **AI 编程代理的配额监测守护进程：读订阅限额，答 go/wait/reroute**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Apertur3/headroom 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-12", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-12", "2026-12-26"]
     y-axis "stars" 14 --> 19
     line [15, 16, 18, 18]
 ```
 
-2026-11-26 15 → 2026-12-25 18（+3）
+2026-11-27 15 → 2026-12-26 18（+3）
 
 
 ---

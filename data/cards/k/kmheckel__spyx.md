@@ -1,6 +1,6 @@
 # kmheckel/spyx
 
-⭐ 140 · Jupyter Notebook · MIT · 推送 2026-07-07 · [GitHub](https://github.com/kmheckel/spyx) · [官网](https://spyx.readthedocs.io/en/latest/) · 个人维护
+⭐ 140 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kmheckel/spyx) · [官网](https://spyx.readthedocs.io/en/latest/) · 个人维护
 
 **基于 JAX 的脉冲神经网络（SNN）构建与训练库**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kmheckel/spyx 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 139 --> 141
     line [140, 140]
 ```
 
-2026-11-26 140 → 2026-12-25 140（+0）
+2026-11-27 140 → 2026-12-26 140（+0）
 
 
 ---

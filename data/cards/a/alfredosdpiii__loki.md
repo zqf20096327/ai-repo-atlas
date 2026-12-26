@@ -1,6 +1,6 @@
 # alfredosdpiii/loki
 
-⭐ 11 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alfredosdpiii/loki) · 个人维护
+⭐ 12 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/alfredosdpiii/loki) · 个人维护
 
 **为 AI 编码代理做写入前确定性代码质量拦截的 Rust 工具**
 
@@ -46,12 +46,12 @@ Loki 以钩子形式嵌入编码代理与磁盘之间：在文件写入前并行
 ```mermaid
 xychart-beta
     title "alfredosdpiii/loki 星数(近 4 点)"
-    x-axis ["2026-10-29", "2026-12-03", "2026-12-09", "2026-12-25"]
-    y-axis "stars" 6 --> 12
-    line [7, 10, 11, 11]
+    x-axis ["2026-10-30", "2026-12-03", "2026-12-09", "2026-12-26"]
+    y-axis "stars" 6 --> 13
+    line [7, 10, 11, 12]
 ```
 
-2026-10-29 7 → 2026-12-25 11（+4）
+2026-10-30 7 → 2026-12-26 12（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # kagura-ai/memory-cloud
 
-⭐ 16 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护 · 中文 README
+⭐ 15 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kagura-ai/memory-cloud) · [官网](https://www.kagura-ai.com) · 组织维护 · 中文 README
 
 **面向 AI agent 与团队的自托管自适应记忆 MCP 服务器**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "kagura-ai/memory-cloud 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-21", "2026-12-26"]
     y-axis "stars" 13 --> 17
-    line [14, 15, 16, 16]
+    line [14, 15, 16, 15]
 ```
 
-2026-11-26 14 → 2026-12-25 16（+2）
+2026-11-27 14 → 2026-12-26 15（+1）
 
 
 ---

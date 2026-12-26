@@ -1,6 +1,6 @@
 # will-rice/denoisers
 
-⭐ 44 · Python · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/will-rice/denoisers) · [官网](https://huggingface.co/spaces/wrice/denoisers) · 个人维护
+⭐ 44 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/will-rice/denoisers) · [官网](https://huggingface.co/spaces/wrice/denoisers) · 个人维护
 
 **面向波形音频的 PyTorch 深度学习降噪库**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "will-rice/denoisers 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 43 --> 45
     line [44, 44]
 ```
 
-2026-11-26 44 → 2026-12-25 44（+0）
+2026-11-27 44 → 2026-12-26 44（+0）
 
 
 ---

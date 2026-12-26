@@ -46,12 +46,12 @@ Godot 4.x 编辑器插件，向 OpenClaw 或任意 MCP 兼容客户端（Claude 
 ```mermaid
 xychart-beta
     title "TomLeeLive/openclaw-godot-plugin 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 16 --> 18
     line [17, 17]
 ```
 
-2026-11-26 17 → 2026-12-25 17（+0）
+2026-11-27 17 → 2026-12-26 17（+0）
 
 
 ---

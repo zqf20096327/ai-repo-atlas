@@ -1,6 +1,6 @@
 # AcademiConnection/AcademiConnection
 
-⭐ 12 · Python · 推送 2026-12-10 · [GitHub](https://github.com/AcademiConnection/AcademiConnection) · 个人维护 · 中文 README
+⭐ 13 · Python · 推送 2026-12-10 · [GitHub](https://github.com/AcademiConnection/AcademiConnection) · 个人维护 · 中文 README
 
 **给 AI Agent 用的学者人脉与课题组调研工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "AcademiConnection/AcademiConnection 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-15", "2026-12-20", "2026-12-25"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-11-27", "2026-12-15", "2026-12-20", "2026-12-26"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-11-26 10 → 2026-12-25 12（+2）
+2026-11-27 10 → 2026-12-26 13（+3）
 
 
 ---

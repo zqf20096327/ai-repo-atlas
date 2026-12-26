@@ -41,6 +41,18 @@
 > L6:  Powered by Gemini Live (`gemini-4-live`) with Set-of-Marks DPI grid pointing, click-through screen overlays, Window
 > L21: Most open-source Skydive clones are either **macOS-only**, **too heavy**, or suffer from **inaccurate clicking**, *
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "00mn/my-skydive 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 5 --> 7
+    line [6, 6]
+```
+
+2026-12-25 6 → 2026-12-26 6（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `60fd999184a5` · [字段定义](../../DATASET.md)*

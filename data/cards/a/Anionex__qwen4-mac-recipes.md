@@ -1,6 +1,6 @@
 # Anionex/qwen4-mac-recipes
 
-⭐ 51 · Metal · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Anionex/qwen4-mac-recipes) · 个人维护 · 中文 README
+⭐ 52 · Metal · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/Anionex/qwen4-mac-recipes) · 个人维护 · 中文 README
 
 **在 Apple Silicon Mac 上运行与调优 Qwen4-35B-A3B 的推理配方**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anionex/qwen4-mac-recipes 星数(近 7 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-25"]
-    y-axis "stars" 16 --> 54
-    line [19, 40, 46, 48, 49, 51, 51]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-26"]
+    y-axis "stars" 16 --> 55
+    line [19, 40, 46, 48, 49, 51, 52]
 ```
 
-2026-12-07 19 → 2026-12-25 51（+32）
+2026-12-07 19 → 2026-12-26 52（+33）
 
 
 ---

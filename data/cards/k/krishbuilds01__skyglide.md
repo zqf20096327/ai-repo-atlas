@@ -1,6 +1,6 @@
 # krishbuilds01/skyglide
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
+⭐ 27 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
 
 **面向 Mac 用户的语音电脑控制助手，替代付费方案**
 
@@ -39,6 +39,18 @@ macOS 桌面应用，通过 Gemini Live 免费层驱动：用户说唤醒词后�
 
 > L3: **Free, open-source voice control for your computer. Talk and Skyglide clicks, types and opens apps on your Mac. Pow
 > L39: - Local LLM typed mode (Ollama, offline) on your Mac
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "krishbuilds01/skyglide 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 18 --> 28
+    line [19, 27]
+```
+
+2026-12-25 19 → 2026-12-26 27（+8）
 
 
 ---

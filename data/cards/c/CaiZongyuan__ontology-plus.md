@@ -41,6 +41,18 @@ ontology-plus 是一个本体驱动的软件建模与应用组装工作台：用
 > L86: Users talk to one **AI Assistant** throughout the workbench. Behind it, seven specialist `AgentSessionKind`s handle
 > L88: - **Project Steps & Technical Details**: `REQUIREMENT` (Requirements), `PROTOTYPE_CO_DESIGN` (Prototype, bound 1-to
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "CaiZongyuan/ontology-plus 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e7d393bd6392` · [字段定义](../../DATASET.md)*

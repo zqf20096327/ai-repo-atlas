@@ -1,6 +1,6 @@
 # LastLighter/Dreamifly
 
-⭐ 210 · TypeScript · 推送 2026-07-13 · [GitHub](https://github.com/LastLighter/Dreamifly) · [官网](https://imagifly.net/) · 个人维护 · 中文 README
+⭐ 211 · TypeScript · 推送 2026-07-13 · [GitHub](https://github.com/LastLighter/Dreamifly) · [官网](https://imagifly.net/) · 个人维护 · 中文 README
 
 **基于 Next.js 与 ComfyUI API 的 AI 图像生成 Web 平台**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "LastLighter/Dreamifly 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-25"]
+    title "LastLighter/Dreamifly 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
     y-axis "stars" 209 --> 212
-    line [210, 211, 210, 210]
+    line [211, 210, 211]
 ```
 
-2026-11-26 210 → 2026-12-25 210（+0）
+2026-11-27 211 → 2026-12-26 211（+0）
 
 
 ---

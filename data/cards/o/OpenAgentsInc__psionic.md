@@ -1,6 +1,6 @@
 # OpenAgentsInc/psionic
 
-⭐ 21 · Jai · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
+⭐ 21 · Jai · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/OpenAgentsInc/psionic) · 组织维护
 
 **纯 Coax 编写的 ML 推理与训练引擎（Metal 4/CUDA/CPU）**
 
@@ -45,12 +45,12 @@ Psionic 是用 Coax 语言实现的 ML 推理与训练引擎，支持 Metal 4、
 ```mermaid
 xychart-beta
     title "OpenAgentsInc/psionic 星数(近 4 点)"
-    x-axis ["2026-12-04", "2026-12-10", "2026-12-22", "2026-12-25"]
+    x-axis ["2026-12-04", "2026-12-10", "2026-12-22", "2026-12-26"]
     y-axis "stars" 18 --> 22
     line [19, 20, 21, 21]
 ```
 
-2026-12-04 19 → 2026-12-25 21（+2）
+2026-12-04 19 → 2026-12-26 21（+2）
 
 
 ---

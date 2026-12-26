@@ -1,6 +1,6 @@
 # takashiishida/arxiv-to-prompt
 
-⭐ 174 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/takashiishida/arxiv-to-prompt) · 个人维护
+⭐ 174 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/takashiishida/arxiv-to-prompt) · 个人维护
 
 **把 arXiv 论文源码展平为单一 LaTeX 提示词的 CLI 工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "takashiishida/arxiv-to-prompt 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 173 --> 175
     line [174, 174]
 ```
 
-2026-11-26 174 → 2026-12-25 174（+0）
+2026-11-27 174 → 2026-12-26 174（+0）
 
 
 ---

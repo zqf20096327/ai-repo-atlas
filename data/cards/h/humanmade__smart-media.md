@@ -44,12 +44,12 @@ Human Made 维护的 WordPress 插件，为媒体库提供增强功能：保持�
 ```mermaid
 xychart-beta
     title "humanmade/smart-media 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 88 --> 90
     line [89, 89]
 ```
 
-2026-11-26 89 → 2026-12-25 89（+0）
+2026-11-27 89 → 2026-12-26 89（+0）
 
 
 ---

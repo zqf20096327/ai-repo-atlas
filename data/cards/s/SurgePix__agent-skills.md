@@ -1,6 +1,6 @@
 # SurgePix/agent-skills
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SurgePix/agent-skills) · [官网](https://surgepix.ai/) · 组织维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SurgePix/agent-skills) · [官网](https://surgepix.ai/) · 组织维护 · 中文 README
 
 **为 AI agent 提供图像处理技能：抠图、生成海报/PPT、翻译图片**
 
@@ -47,12 +47,12 @@ SurgePix 的官方 Agent Skills 仓库，将 SurgePix 图像处理 API 封装为
 ```mermaid
 xychart-beta
     title "SurgePix/agent-skills 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 11 --> 13
     line [12, 12]
 ```
 
-2026-11-26 12 → 2026-12-25 12（+0）
+2026-11-27 12 → 2026-12-26 12（+0）
 
 
 ---

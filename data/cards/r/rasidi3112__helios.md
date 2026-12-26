@@ -1,6 +1,6 @@
 # rasidi3112/helios
 
-⭐ 12 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/rasidi3112/helios) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **基于 MCP 的可审计知识合成平台：引用可核验的答案**
 
@@ -11,7 +11,7 @@ Helios Collective 是一个构建在 Model Context Protocol 上的知识合成�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

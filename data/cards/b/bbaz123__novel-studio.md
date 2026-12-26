@@ -1,6 +1,6 @@
 # bbaz123/novel-studio
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bbaz123/novel-studio) · 个人维护 · 中文 README
+⭐ 11 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/bbaz123/novel-studio) · 个人维护 · 中文 README
 
 **长篇小说作者：本地优先的 AI 小说创作与连续性管理工坊**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "bbaz123/novel-studio 星数(近 3 点)"
-    x-axis ["2026-12-12", "2026-12-21", "2026-12-25"]
+    title "bbaz123/novel-studio 星数(近 4 点)"
+    x-axis ["2026-12-12", "2026-12-21", "2026-12-25", "2026-12-26"]
     y-axis "stars" 9 --> 13
-    line [10, 11, 12]
+    line [10, 11, 12, 11]
 ```
 
-2026-12-12 10 → 2026-12-25 12（+2）
+2026-12-12 10 → 2026-12-26 11（+1）
 
 
 ---

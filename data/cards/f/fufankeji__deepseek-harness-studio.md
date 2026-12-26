@@ -1,6 +1,6 @@
 # fufankeji/deepseek-harness-studio
 
-⭐ 744 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/fufankeji/deepseek-harness-studio) · [官网](https://www.beyondata.com/) · 组织维护 · 中文 README
+⭐ 743 · TypeScript · MIT · 推送 2026-09-01 · [GitHub](https://github.com/fufankeji/deepseek-harness-studio) · [官网](https://www.beyondata.com/) · 组织维护 · 中文 README
 
 **DeepSeek Harness 的零代码 Electron 桌面客户端，含插件/Preset/应用市场**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "fufankeji/deepseek-harness-studio 星数(近 15 点)"
-    x-axis ["2026-11-26", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25"]
+    title "fufankeji/deepseek-harness-studio 星数(近 16 点)"
+    x-axis ["2026-11-27", "2026-11-28", "2026-11-29", "2026-12-02", "2026-12-03", "2026-12-06", "2026-12-07", "2026-12-09", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-18", "2026-12-20", "2026-12-22", "2026-12-25", "2026-12-26"]
     y-axis "stars" 730 --> 745
-    line [731, 732, 733, 734, 736, 738, 740, 741, 740, 741, 742, 743, 744, 743, 744]
+    line [731, 732, 733, 734, 736, 738, 740, 741, 740, 741, 742, 743, 744, 743, 744, 743]
 ```
 
-2026-11-26 731 → 2026-12-25 744（+13）
+2026-11-27 731 → 2026-12-26 743（+12）
 
 
 ---

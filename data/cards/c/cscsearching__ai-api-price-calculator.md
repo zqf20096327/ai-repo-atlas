@@ -1,6 +1,6 @@
 # cscsearching/ai-api-price-calculator
 
-⭐ 113 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
+⭐ 233 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/cscsearching/ai-api-price-calculator) · [官网](https://getcheapai.dev/) · 个人维护 · 中文 README
 
 **帮开发者测评比价 AI API 中转站的指南与排行榜**
 
@@ -40,6 +40,18 @@
 > L1: # AI API 中转站推荐与评测｜Claude Code、Codex 选站与比价
 > L31: Get Cheap AI 中转站排行榜 按模型列出实测分组、可用率和首字延迟。打开 API 价格对比页，可查看每百万 Token 的输入和输出单价，按自己的用量估算费用。
 > L43: 下面按使用场景介绍三家赞助站点。分组名和报价摘自 Folkbench 2026 年 12 月 23 日归档（CC BY 4.0）。每组价格依次为每百万 token 的输入价和输出价。开通前请核对分组门槛、上下文限制和当前费率。
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "cscsearching/ai-api-price-calculator 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 101 --> 245
+    line [113, 233]
+```
+
+2026-12-25 113 → 2026-12-26 233（+120）
 
 
 ---

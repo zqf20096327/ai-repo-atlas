@@ -1,6 +1,6 @@
 # christopherkarani/Wax
 
-⭐ 818 · Swift · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
+⭐ 818 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
 
 **给 AI agent 提供共享本地记忆文件的 MCP 记忆层**
 
@@ -46,12 +46,12 @@ Wax 是一个本地优先的共享记忆层：把多个 agent 宿主（Claude Co
 ```mermaid
 xychart-beta
     title "christopherkarani/Wax 星数(近 8 点)"
-    x-axis ["2026-11-26", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-12", "2026-12-14", "2026-12-18", "2026-12-19", "2026-12-21", "2026-12-26"]
     y-axis "stars" 812 --> 819
     line [816, 815, 813, 814, 815, 817, 818, 818]
 ```
 
-2026-11-26 816 → 2026-12-25 818（+2）
+2026-11-27 816 → 2026-12-26 818（+2）
 
 
 ---

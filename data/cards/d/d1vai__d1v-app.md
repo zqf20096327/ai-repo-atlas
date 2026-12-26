@@ -1,6 +1,6 @@
 # d1vai/d1v-app
 
-⭐ 10 · Dart · MIT · 推送 2026-12-24 · [GitHub](https://github.com/d1vai/d1v-app) · [官网](https://www.d1v.ai) · 个人维护
+⭐ 10 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d1vai/d1v-app) · [官网](https://www.d1v.ai) · 个人维护
 
 **把多个编码 Agent 集中在一个原生桌面应用里运行管理**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "d1vai/d1v-app 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
+    x-axis ["2026-12-24", "2026-12-26"]
     y-axis "stars" 9 --> 11
     line [10, 10]
 ```
 
-2026-12-24 10 → 2026-12-25 10（+0）
+2026-12-24 10 → 2026-12-26 10（+0）
 
 
 ---

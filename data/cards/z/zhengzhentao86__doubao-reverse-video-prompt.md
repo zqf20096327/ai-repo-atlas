@@ -1,6 +1,6 @@
 # zhengzhentao86/doubao-reverse-video-prompt
 
-⭐ 4 · Python · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/doubao-reverse-video-prompt) · 个人维护 · 中文 README
+⭐ 5 · Python · 推送 2026-12-10 · [GitHub](https://github.com/zhengzhentao86/doubao-reverse-video-prompt) · 个人维护 · 中文 README
 
 **给豆包工作用的视频反推提示词技能：读片拆镜头生成提示词**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "zhengzhentao86/doubao-reverse-video-prompt 星数(近 3 点)"
-    x-axis ["2026-12-17", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4, 4]
+    x-axis ["2026-12-17", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 6
+    line [3, 4, 5]
 ```
 
-2026-12-17 3 → 2026-12-25 4（+1）
+2026-12-17 3 → 2026-12-26 5（+2）
 
 
 ---

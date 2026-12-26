@@ -1,6 +1,6 @@
 # AmChuri/codesculpt
 
-⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/AmChuri/codesculpt) · [官网](https://amchuri.github.io/codesculpt/) · 个人维护
+⭐ 4 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AmChuri/codesculpt) · [官网](https://amchuri.github.io/codesculpt/) · 个人维护
 
 **面向 LLM agent 与创客的代码式 3D 建模 CLI 与 MCP 服务器**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "AmChuri/codesculpt 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
+    x-axis ["2026-12-23", "2026-12-26"]
     y-axis "stars" 3 --> 5
     line [4, 4]
 ```
 
-2026-12-23 4 → 2026-12-25 4（+0）
+2026-12-23 4 → 2026-12-26 4（+0）
 
 
 ---

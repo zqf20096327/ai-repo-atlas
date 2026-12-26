@@ -1,6 +1,6 @@
 # joemalott/retoucan
 
-⭐ 12 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joemalott/retoucan) · [官网](https://retoucan.com) · 个人维护
+⭐ 13 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/joemalott/retoucan) · [官网](https://retoucan.com) · 个人维护
 
 **给摄影师的本地 AI 批量修图工具，接入 Lightroom Classic**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "joemalott/retoucan 星数(近 4 点)"
-    x-axis ["2026-12-16", "2026-12-20", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 9 --> 13
-    line [10, 11, 12, 12]
+    x-axis ["2026-12-16", "2026-12-20", "2026-12-23", "2026-12-26"]
+    y-axis "stars" 9 --> 14
+    line [10, 11, 12, 13]
 ```
 
-2026-12-16 10 → 2026-12-25 12（+2）
+2026-12-16 10 → 2026-12-26 13（+3）
 
 
 ---

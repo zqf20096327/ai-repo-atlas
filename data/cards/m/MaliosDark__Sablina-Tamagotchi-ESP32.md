@@ -1,6 +1,6 @@
 # MaliosDark/Sablina-Tamagotchi-ESP32
 
-⭐ 30 · C · GPL-2.0 · 推送 2026-05-04 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
+⭐ 30 · C · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
 
 **ESP32-S3 电子宠物机，兼作 WiFi 安全审计工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "MaliosDark/Sablina-Tamagotchi-ESP32 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 29 --> 31
     line [30, 30]
 ```
 
-2026-11-26 30 → 2026-12-25 30（+0）
+2026-11-27 30 → 2026-12-26 30（+0）
 
 
 ---

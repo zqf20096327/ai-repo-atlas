@@ -1,6 +1,6 @@
 # stanfordmlgroup/ngboost
 
-⭐ 1,918 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/stanfordmlgroup/ngboost) · 组织维护
+⭐ 1,917 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/stanfordmlgroup/ngboost) · 组织维护
 
 **不确定性预测的梯度提升 Python 库：输出概率分布**
 
@@ -43,13 +43,13 @@ NGBoost 是实现自然梯度提升（Natural Gradient Boosting）的 Python 库
 
 ```mermaid
 xychart-beta
-    title "stanfordmlgroup/ngboost 星数(近 10 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 1908 --> 1919
-    line [1909, 1913, 1914, 1915, 1916, 1915, 1916, 1917, 1918, 1918]
+    title "stanfordmlgroup/ngboost 星数(近 9 点)"
+    x-axis ["2026-11-27", "2026-11-30", "2026-12-03", "2026-12-09", "2026-12-16", "2026-12-18", "2026-12-23", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 1912 --> 1919
+    line [1913, 1914, 1915, 1916, 1915, 1916, 1917, 1918, 1917]
 ```
 
-2026-11-26 1,909 → 2026-12-25 1,918（+9）
+2026-11-27 1,913 → 2026-12-26 1,917（+4）
 
 
 ---

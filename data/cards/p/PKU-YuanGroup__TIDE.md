@@ -1,6 +1,6 @@
 # PKU-YuanGroup/TIDE
 
-⭐ 71 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/PKU-YuanGroup/TIDE) · [官网](https://arxiv.org/abs/2604.26951) · 组织维护 · 中文 README
+⭐ 72 · Python · NOASSERTION · 推送 2026-04-30 · [GitHub](https://github.com/PKU-YuanGroup/TIDE) · [官网](https://arxiv.org/abs/2604.26951) · 组织维护 · 中文 README
 
 **面向扩散语言模型的跨架构蒸馏训练框架（论文官方实现）**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "PKU-YuanGroup/TIDE 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-02", "2026-12-10", "2026-12-25"]
+    title "PKU-YuanGroup/TIDE 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-02", "2026-12-10", "2026-12-25", "2026-12-26"]
     y-axis "stars" 69 --> 73
-    line [72, 71, 70, 71]
+    line [72, 71, 70, 71, 72]
 ```
 
-2026-11-26 72 → 2026-12-25 71（-1）
+2026-11-27 72 → 2026-12-26 72（+0）
 
 
 ---

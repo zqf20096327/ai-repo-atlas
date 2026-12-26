@@ -1,6 +1,6 @@
 # suwubee/browserbot
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/suwubee/browserbot) · 个人维护 · 中文 README
 
 **Chrome/Edge 浏览器自动化插件：录制回放、AI 流程与 MCP 服务**
 
@@ -41,6 +41,18 @@
 > L9: - **Record and replay.** Click through a task once. Pause, undo a step, pick text to extract, turn typed values into
 > L10: - **MCP server for AI coding tools.** Works with Claude Code, Codex, Cursor, VS Code and Claude Desktop. The AI can
 > L15: - **AI flows.** Describe a task and get editable steps. Claude, OpenAI and compatible gateways, with your own API k
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "suwubee/browserbot 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
 
 
 ---

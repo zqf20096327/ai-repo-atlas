@@ -1,6 +1,6 @@
 # OxWearables/Sensori
 
-⭐ 18 · Jupyter Notebook · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OxWearables/Sensori) · [官网](https://oxwearables.github.io/Sensori/) · 组织维护
+⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OxWearables/Sensori) · [官网](https://oxwearables.github.io/Sensori/) · 组织维护
 
 **从24小时腕部加速度数据学习健康表征的自监督基础模型**
 
@@ -45,12 +45,12 @@ Sensori 是一个自监督基础模型，直接从连续 24 小时三轴腕部�
 ```mermaid
 xychart-beta
     title "OxWearables/Sensori 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
-    y-axis "stars" 17 --> 19
-    line [18, 18]
+    x-axis ["2026-11-27", "2026-12-26"]
+    y-axis "stars" 17 --> 20
+    line [18, 19]
 ```
 
-2026-11-26 18 → 2026-12-25 18（+0）
+2026-11-27 18 → 2026-12-26 19（+1）
 
 
 ---

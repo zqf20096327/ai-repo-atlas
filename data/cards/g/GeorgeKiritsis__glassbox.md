@@ -1,6 +1,6 @@
 # GeorgeKiritsis/glassbox
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/GeorgeKiritsis/glassbox) · [官网](https://georgekiritsis.github.io/glassbox/) · 个人维护
 
 **Claude Code 技能：以真实计算逐步演示算法/ML/体系结构**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -40,6 +40,18 @@
 > L3:  A Claude Code skill that explains a computer science idea by running it. Step-through figures for algorithms, machi
 > L45: 1. **Model.** Claude writes `model.mjs`: the data and the algorithm as a pure, seeded ES module that returns the wh
 > L52: The result is one standalone HTML file with three tabs (the animation, an About page, and the checks that passed), 
+
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "GeorgeKiritsis/glassbox 星数(近 2 点)"
+    x-axis ["2026-12-23", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-23 3 → 2026-12-26 3（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # iamvista/awesome-academic-map-tw
 
-⭐ 114 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
+⭐ 116 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/iamvista/awesome-academic-map-tw) · [官网](https://www.vista.tw/maps) · 个人维护 · 中文 README
 
 **给台湾研究生与研究者按研究流程整理的学术资源与 AI 使用界线路线图**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "iamvista/awesome-academic-map-tw 星数(近 6 点)"
-    x-axis ["2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25"]
-    y-axis "stars" 91 --> 116
-    line [93, 109, 110, 112, 113, 114]
+    title "iamvista/awesome-academic-map-tw 星数(近 7 点)"
+    x-axis ["2026-12-09", "2026-12-10", "2026-12-19", "2026-12-22", "2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 91 --> 118
+    line [93, 109, 110, 112, 113, 114, 116]
 ```
 
-2026-12-09 93 → 2026-12-25 114（+21）
+2026-12-09 93 → 2026-12-26 116（+23）
 
 
 ---

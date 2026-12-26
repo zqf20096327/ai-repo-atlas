@@ -1,6 +1,6 @@
 # termdock/termdock-issues
 
-⭐ 161 · Shell · 推送 2026-12-23 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
+⭐ 161 · Shell · 推送 2026-12-25 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
 
 **多 AI CLI 终端桌面应用：并行管理各 agent 并远程接入**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "termdock/termdock-issues 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-07", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-07", "2026-12-26"]
     y-axis "stars" 159 --> 162
     line [160, 161, 161]
 ```
 
-2026-11-26 160 → 2026-12-25 161（+1）
+2026-11-27 160 → 2026-12-26 161（+1）
 
 
 ---

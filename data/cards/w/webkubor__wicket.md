@@ -1,6 +1,6 @@
 # webkubor/wicket
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/webkubor/wicket) · [官网](https://wicket.webkubor.online/) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/webkubor/wicket) · [官网](https://wicket.webkubor.online/) · 个人维护 · 中文 README
 
 **人和 AI Agent 共用的 Mac 邮箱客户端，Agent 经 MCP 受控读写**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "webkubor/wicket 星数(近 3 点)"
-    x-axis ["2026-12-10", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-12-10", "2026-12-21", "2026-12-26"]
     y-axis "stars" 2 --> 5
     line [3, 4, 4]
 ```
 
-2026-12-10 3 → 2026-12-25 4（+1）
+2026-12-10 3 → 2026-12-26 4（+1）
 
 
 ---

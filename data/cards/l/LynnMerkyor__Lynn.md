@@ -1,6 +1,6 @@
 # LynnMerkyor/Lynn
 
-⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/LynnMerkyor/Lynn) · [官网](https://github.com/MerkyorLynn/Lynn) · 个人维护 · 中文 README
+⭐ 35 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/LynnMerkyor/Lynn) · [官网](https://github.com/MerkyorLynn/Lynn) · 个人维护 · 中文 README
 
 **开源桌面 AI 助手与 CLI Agent：对话、语音、本地模型与无头 worker**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "LynnMerkyor/Lynn 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-18", "2026-12-26"]
     y-axis "stars" 34 --> 37
     line [36, 35, 35]
 ```
 
-2026-11-26 36 → 2026-12-25 35（-1）
+2026-11-27 36 → 2026-12-26 35（-1）
 
 
 ---

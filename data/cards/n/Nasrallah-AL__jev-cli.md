@@ -1,6 +1,6 @@
 # Nasrallah-AL/jev-cli
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Nasrallah-AL/jev-cli) · [官网](https://jevcli.vectorz.app/) · 个人维护
+⭐ 22 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Nasrallah-AL/jev-cli) · [官网](https://jevcli.vectorz.app/) · 个人维护
 
 **调用 Jev 模型的 CLI：输出类型化判定并可作 CI/Agent 门禁**
 
@@ -47,12 +47,12 @@ Node.js 命令行工具，封装 TypeSafe 的 Jev 判定模型：给定内容与
 ```mermaid
 xychart-beta
     title "Nasrallah-AL/jev-cli 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-26"]
     y-axis "stars" 21 --> 24
     line [23, 22, 22]
 ```
 
-2026-11-26 23 → 2026-12-25 22（-1）
+2026-11-27 23 → 2026-12-26 22（-1）
 
 
 ---

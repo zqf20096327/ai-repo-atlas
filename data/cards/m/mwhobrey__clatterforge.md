@@ -41,6 +41,18 @@
 > L32: The desktop app, CLI (`clatterforge`, `clforge`, `clatter`), authenticated HTTP API and MCP server all drive the sa
 > L57: - **A supported coding CLI**, such as Codex or Cursor, installed and signed in with its own instructions. Clatterfo
 
+## 星数曲线
+
+```mermaid
+xychart-beta
+    title "mwhobrey/clatterforge 星数(近 2 点)"
+    x-axis ["2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 4
+    line [3, 3]
+```
+
+2026-12-25 3 → 2026-12-26 3（+0）
+
 
 ---
 *卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2daed29c8e97` · [字段定义](../../DATASET.md)*

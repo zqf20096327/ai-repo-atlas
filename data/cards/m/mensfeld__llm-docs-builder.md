@@ -1,6 +1,6 @@
 # mensfeld/llm-docs-builder
 
-⭐ 96 · Ruby · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mensfeld/llm-docs-builder) · 个人维护
+⭐ 96 · Ruby · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mensfeld/llm-docs-builder) · 个人维护
 
 **为 LLM/RAG 优化 markdown 文档并生成 llms.txt 的工具**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "mensfeld/llm-docs-builder 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-10", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-10", "2026-12-26"]
     y-axis "stars" 94 --> 97
     line [95, 96, 96]
 ```
 
-2026-11-26 95 → 2026-12-25 96（+1）
+2026-11-27 95 → 2026-12-26 96（+1）
 
 
 ---

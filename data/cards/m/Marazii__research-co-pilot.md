@@ -1,6 +1,6 @@
 # Marazii/research-co-pilot
 
-⭐ 17 · Shell · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Marazii/research-co-pilot) · 个人维护
+⭐ 18 · Shell · MIT · 推送 2026-06-04 · [GitHub](https://github.com/Marazii/research-co-pilot) · 个人维护
 
 **面向科研全流程的 Claude 技能集（14 个技能）**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "Marazii/research-co-pilot 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-14", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 14 --> 18
-    line [15, 16, 17, 17]
+    x-axis ["2026-11-27", "2026-12-14", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 14 --> 19
+    line [15, 16, 17, 18]
 ```
 
-2026-11-26 15 → 2026-12-25 17（+2）
+2026-11-27 15 → 2026-12-26 18（+3）
 
 
 ---

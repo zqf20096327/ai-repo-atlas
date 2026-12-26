@@ -1,6 +1,6 @@
 # ai-infra-curriculum/ai-infra-senior-engineer-learning
 
-⭐ 13 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-senior-engineer-learning) · 组织维护
+⭐ 14 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/ai-infra-curriculum/ai-infra-senior-engineer-learning) · 组织维护
 
 **面向 AI 基础设施工程师的高级进阶学习课程（400-500 小时）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "ai-infra-curriculum/ai-infra-senior-engineer-learning 星数(近 3 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-25"]
-    y-axis "stars" 11 --> 14
-    line [12, 13, 13]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-26"]
+    y-axis "stars" 11 --> 15
+    line [12, 13, 14]
 ```
 
-2026-11-26 12 → 2026-12-25 13（+1）
+2026-11-27 12 → 2026-12-26 14（+2）
 
 
 ---

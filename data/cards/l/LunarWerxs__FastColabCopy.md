@@ -1,6 +1,6 @@
 # LunarWerxs/FastColabCopy
 
-⭐ 34 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/LunarWerxs/FastColabCopy) · [官网](https://lunarwerx.com) · 组织维护
+⭐ 34 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LunarWerxs/FastColabCopy) · [官网](https://lunarwerx.com) · 组织维护
 
 **Colab 中多线程并行拷贝 Google Drive 文件的 Python 脚本**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "LunarWerxs/FastColabCopy 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 33 --> 35
     line [34, 34]
 ```
 
-2026-11-26 34 → 2026-12-25 34（+0）
+2026-11-27 34 → 2026-12-26 34（+0）
 
 
 ---

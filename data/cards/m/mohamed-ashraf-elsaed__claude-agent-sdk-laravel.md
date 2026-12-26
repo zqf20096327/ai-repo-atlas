@@ -45,12 +45,12 @@ PHP/Laravel 的 Claude Agent SDK，通过封装 Claude Code CLI 让 Laravel 应�
 ```mermaid
 xychart-beta
     title "mohamed-ashraf-elsaed/claude-agent-sdk-laravel 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-03", "2026-12-06", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-06", "2026-12-26"]
     y-axis "stars" 18 --> 21
     line [20, 19, 20, 20]
 ```
 
-2026-11-26 20 → 2026-12-25 20（+0）
+2026-11-27 20 → 2026-12-26 20（+0）
 
 
 ---

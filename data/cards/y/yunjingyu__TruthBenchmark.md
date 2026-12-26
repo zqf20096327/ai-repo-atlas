@@ -1,6 +1,6 @@
 # yunjingyu/TruthBenchmark
 
-⭐ 58 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
+⭐ 65 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yunjingyu/TruthBenchmark) · 个人维护
 
 **在 200 道题上对比本地 LLM 答案、准确率与延迟的桌面基准工具**
 
@@ -44,13 +44,13 @@ Tauri 桌面应用（Windows/Linux x64），面向在 OpenAI 兼容服务器上�
 
 ```mermaid
 xychart-beta
-    title "yunjingyu/TruthBenchmark 星数(近 5 点)"
-    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 16 --> 61
-    line [19, 28, 45, 53, 58]
+    title "yunjingyu/TruthBenchmark 星数(近 6 点)"
+    x-axis ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 15 --> 69
+    line [19, 28, 45, 53, 58, 65]
 ```
 
-2026-12-21 19 → 2026-12-25 58（+39）
+2026-12-21 19 → 2026-12-26 65（+46）
 
 
 ---

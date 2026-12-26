@@ -1,6 +1,6 @@
 # cpuguy96/StepCOVNet
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · [官网](stepcov.net) · 个人维护
 
 **把任意歌曲音频转成 StepMania 可玩谱面的深度学习工具**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "cpuguy96/StepCOVNet 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 21 --> 23
     line [22, 22]
 ```
 
-2026-11-26 22 → 2026-12-25 22（+0）
+2026-11-27 22 → 2026-12-26 22（+0）
 
 
 ---

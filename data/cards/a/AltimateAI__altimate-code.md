@@ -1,6 +1,6 @@
 # AltimateAI/altimate-code
 
-⭐ 828 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AltimateAI/altimate-code) · [官网](https://altimate.sh) · 组织维护
+⭐ 829 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AltimateAI/altimate-code) · [官网](https://altimate.sh) · 组织维护
 
 **面向数据团队的 agentic 数据工程 CLI 工具层**
 
@@ -46,13 +46,13 @@
 
 ```mermaid
 xychart-beta
-    title "AltimateAI/altimate-code 星数(近 9 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-25"]
-    y-axis "stars" 822 --> 829
-    line [823, 824, 825, 824, 825, 826, 827, 828, 828]
+    title "AltimateAI/altimate-code 星数(近 8 点)"
+    x-axis ["2026-11-27", "2026-12-03", "2026-12-10", "2026-12-15", "2026-12-16", "2026-12-18", "2026-12-19", "2026-12-26"]
+    y-axis "stars" 823 --> 830
+    line [824, 825, 824, 825, 826, 827, 828, 829]
 ```
 
-2026-11-26 823 → 2026-12-25 828（+5）
+2026-11-27 824 → 2026-12-26 829（+5）
 
 
 ---

@@ -1,6 +1,6 @@
 # DreamSoul-AI/RPipe
 
-⭐ 25 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/DreamSoul-AI/RPipe) · 个人维护 · 中文 README
+⭐ 25 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DreamSoul-AI/RPipe) · 个人维护 · 中文 README
 
 **给科研人员的可复制修改实验流水线代码起点**
 
@@ -46,12 +46,12 @@ RPipe 是研究项目的代码模板：用 study.yaml 与 experiment_config.yaml
 ```mermaid
 xychart-beta
     title "DreamSoul-AI/RPipe 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    x-axis ["2026-11-27", "2026-12-26"]
     y-axis "stars" 24 --> 26
     line [25, 25]
 ```
 
-2026-11-26 25 → 2026-12-25 25（+0）
+2026-11-27 25 → 2026-12-26 25（+0）
 
 
 ---

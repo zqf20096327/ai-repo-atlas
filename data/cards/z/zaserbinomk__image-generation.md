@@ -1,6 +1,6 @@
 # zaserbinomk/image-generation
 
-⭐ 66 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zaserbinomk/image-generation) · [官网](https://zaserbinomk.github.io/image-generation/) · 个人维护
+⭐ 164 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/zaserbinomk/image-generation) · [官网](https://zaserbinomk.github.io/image-generation/) · 个人维护
 
 **图像生成工具选型助手：挑扩散模型栈并导出参数卡**
 
@@ -45,12 +45,12 @@
 ```mermaid
 xychart-beta
     title "zaserbinomk/image-generation 星数(近 3 点)"
-    x-axis ["2026-12-21", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 13 --> 70
-    line [17, 66, 66]
+    x-axis ["2026-12-21", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 3 --> 178
+    line [17, 66, 164]
 ```
 
-2026-12-21 17 → 2026-12-25 66（+49）
+2026-12-21 17 → 2026-12-26 164（+147）
 
 
 ---

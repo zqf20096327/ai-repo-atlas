@@ -1,6 +1,6 @@
 # Anvar-Khaliulin/aru-ai
 
-⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/Anvar-Khaliulin/aru-ai) · [官网](https://chat.aru-lab.space) · 个人维护
+⭐ 10 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Anvar-Khaliulin/aru-ai) · [官网](https://chat.aru-lab.space) · 个人维护
 
 **本地优先、注重隐私的个人 AI 助手（Vanilla JS PWA）**
 
@@ -46,12 +46,12 @@
 ```mermaid
 xychart-beta
     title "Anvar-Khaliulin/aru-ai 星数(近 3 点)"
-    x-axis ["2026-10-21", "2026-12-18", "2026-12-25"]
+    x-axis ["2026-10-22", "2026-12-18", "2026-12-26"]
     y-axis "stars" 7 --> 11
     line [8, 10, 10]
 ```
 
-2026-10-21 8 → 2026-12-25 10（+2）
+2026-10-22 8 → 2026-12-26 10（+2）
 
 
 ---

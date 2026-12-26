@@ -1,6 +1,6 @@
 # KazKozDev/NovelGenerator
 
-⭐ 164 · TypeScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/KazKozDev/NovelGenerator) · 个人维护
+⭐ 165 · TypeScript · NOASSERTION · 推送 2026-11-24 · [GitHub](https://github.com/KazKozDev/NovelGenerator) · 个人维护
 
 **本地 AI 长篇小说生成器：从一段前提逐章写出全书**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "KazKozDev/NovelGenerator 星数(近 7 点)"
-    x-axis ["2026-11-26", "2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-25"]
-    y-axis "stars" 160 --> 165
-    line [161, 162, 161, 162, 163, 164, 164]
+    title "KazKozDev/NovelGenerator 星数(近 6 点)"
+    x-axis ["2026-11-27", "2026-12-05", "2026-12-10", "2026-12-12", "2026-12-24", "2026-12-26"]
+    y-axis "stars" 160 --> 166
+    line [162, 161, 162, 163, 164, 165]
 ```
 
-2026-11-26 161 → 2026-12-25 164（+3）
+2026-11-27 162 → 2026-12-26 165（+3）
 
 
 ---

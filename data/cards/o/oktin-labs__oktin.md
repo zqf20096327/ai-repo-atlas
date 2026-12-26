@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 4 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/oktin-labs/oktin) · 组织维护
+⭐ 18 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **Rust 编写的本地 LLM 推理运行时，直接加载 SafeTensors 并量化**
 
@@ -45,13 +45,13 @@
 
 ```mermaid
 xychart-beta
-    title "oktin-labs/oktin 星数(近 2 点)"
-    x-axis ["2026-12-23", "2026-12-25"]
-    y-axis "stars" 2 --> 5
-    line [3, 4]
+    title "oktin-labs/oktin 星数(近 3 点)"
+    x-axis ["2026-12-23", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 2 --> 19
+    line [3, 4, 18]
 ```
 
-2026-12-23 3 → 2026-12-25 4（+1）
+2026-12-23 3 → 2026-12-26 18（+15）
 
 
 ---

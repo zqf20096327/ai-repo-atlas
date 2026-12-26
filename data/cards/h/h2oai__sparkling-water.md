@@ -45,12 +45,12 @@ Sparkling Water 将 H2O-3 机器学习引擎与 Apache Spark 集成：提供 Spa
 ```mermaid
 xychart-beta
     title "h2oai/sparkling-water 星数(近 2 点)"
-    x-axis ["2026-10-21", "2026-12-25"]
+    x-axis ["2026-10-22", "2026-12-26"]
     y-axis "stars" 981 --> 983
     line [982, 982]
 ```
 
-2026-10-21 982 → 2026-12-25 982（+0）
+2026-10-22 982 → 2026-12-26 982（+0）
 
 
 ---

@@ -1,6 +1,6 @@
 # nxtg-ai/forge-orchestrator
 
-⭐ 169 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
+⭐ 169 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/nxtg-ai/forge-orchestrator) · [官网](https://forge.nxtg.ai) · 组织维护
 
 **为 Claude Code 等多 AI 编码工具提供任务编排与文件锁的 MCP 服务器**
 
@@ -45,13 +45,13 @@ Rust 编写的单二进制编排器，面向在同一代码库上使用多个 AI
 
 ```mermaid
 xychart-beta
-    title "nxtg-ai/forge-orchestrator 星数(近 2 点)"
-    x-axis ["2026-11-26", "2026-12-25"]
+    title "nxtg-ai/forge-orchestrator 星数(近 3 点)"
+    x-axis ["2026-11-27", "2026-12-25", "2026-12-26"]
     y-axis "stars" 167 --> 170
-    line [168, 169]
+    line [168, 169, 169]
 ```
 
-2026-11-26 168 → 2026-12-25 169（+1）
+2026-11-27 168 → 2026-12-26 169（+1）
 
 
 ---

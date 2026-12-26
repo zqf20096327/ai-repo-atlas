@@ -1,6 +1,6 @@
 # chengzhiyi/pi-webapp
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chengzhiyi/pi-webapp) · [官网](https://pi.emath.top/) · 个人维护 · 中文 README
 
 **为 Pi 编码 agent 提供对话、文件、终端与 Git 一体的工作台**
 
@@ -45,12 +45,12 @@ pi-webapp 是围绕 Pi 编码 agent 的工作台界面：在同一工作区内�
 ```mermaid
 xychart-beta
     title "chengzhiyi/pi-webapp 星数(近 7 点)"
-    x-axis ["2026-11-08", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-25"]
+    x-axis ["2026-11-08", "2026-12-04", "2026-12-10", "2026-12-12", "2026-12-14", "2026-12-21", "2026-12-26"]
     y-axis "stars" 4 --> 15
     line [5, 10, 12, 13, 14, 13, 13]
 ```
 
-2026-11-08 5 → 2026-12-25 13（+8）
+2026-11-08 5 → 2026-12-26 13（+8）
 
 
 ---

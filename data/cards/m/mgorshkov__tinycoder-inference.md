@@ -1,6 +1,6 @@
 # mgorshkov/tinycoder-inference
 
-⭐ 67 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
+⭐ 67 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mgorshkov/tinycoder-inference) · [官网](https://tinycoder.dev) · 个人维护
 
 **NVIDIA GPU 上的本地 C++/CUDA 推理引擎，从 GGUF/EXL3 运行 Qwen 等模型**
 
@@ -47,12 +47,12 @@
 ```mermaid
 xychart-beta
     title "mgorshkov/tinycoder-inference 星数(近 6 点)"
-    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-25"]
+    x-axis ["2026-12-07", "2026-12-09", "2026-12-10", "2026-12-13", "2026-12-14", "2026-12-26"]
     y-axis "stars" 60 --> 68
     line [61, 62, 64, 66, 67, 67]
 ```
 
-2026-12-07 61 → 2026-12-25 67（+6）
+2026-12-07 61 → 2026-12-26 67（+6）
 
 
 ---

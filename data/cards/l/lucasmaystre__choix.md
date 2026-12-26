@@ -1,6 +1,6 @@
 # lucasmaystre/choix
 
-⭐ 209 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucasmaystre/choix) · 个人维护
+⭐ 210 · Jupyter Notebook · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lucasmaystre/choix) · 个人维护
 
 **基于 Luce 选择公理的排序推断 Python 库**
 
@@ -43,13 +43,13 @@ choix 是一个 Python 库，提供基于 Luce 选择公理的概率模型推断
 
 ```mermaid
 xychart-beta
-    title "lucasmaystre/choix 星数(近 3 点)"
-    x-axis ["2026-12-09", "2026-12-18", "2026-12-25"]
-    y-axis "stars" 206 --> 210
-    line [207, 208, 209]
+    title "lucasmaystre/choix 星数(近 4 点)"
+    x-axis ["2026-12-09", "2026-12-18", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 206 --> 211
+    line [207, 208, 209, 210]
 ```
 
-2026-12-09 207 → 2026-12-25 209（+2）
+2026-12-09 207 → 2026-12-26 210（+3）
 
 
 ---

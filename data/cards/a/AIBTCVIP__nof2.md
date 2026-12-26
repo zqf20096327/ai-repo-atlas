@@ -1,6 +1,6 @@
 # AIBTCVIP/nof2
 
-⭐ 21 · Python · 推送 2025-12-29 · [GitHub](https://github.com/AIBTCVIP/nof2) · [官网](https://t.me/aibtcchina) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **币安加密货币交易机器人，AI 可插拔推理决策**
 

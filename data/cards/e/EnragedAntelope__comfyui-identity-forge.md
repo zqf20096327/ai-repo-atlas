@@ -1,6 +1,6 @@
 # EnragedAntelope/comfyui-identity-forge
 
-⭐ 32 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · [官网](https://enragedantelope.github.io/comfyui-identity-forge/gallery/cosplay/) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EnragedAntelope/comfyui-identity-forge) · [官网](https://enragedantelope.github.io/comfyui-identity-forge/gallery/cosplay/) · 个人维护
 
 **为 ComfyUI 用户从下拉菜单生成连贯可复现角色提示词**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "EnragedAntelope/comfyui-identity-forge 星数(近 4 点)"
-    x-axis ["2026-11-26", "2026-12-04", "2026-12-09", "2026-12-25"]
+    title "EnragedAntelope/comfyui-identity-forge 星数(近 5 点)"
+    x-axis ["2026-11-27", "2026-12-04", "2026-12-09", "2026-12-25", "2026-12-26"]
     y-axis "stars" 28 --> 33
-    line [29, 30, 31, 32]
+    line [29, 30, 31, 32, 32]
 ```
 
-2026-11-26 29 → 2026-12-25 32（+3）
+2026-11-27 29 → 2026-12-26 32（+3）
 
 
 ---

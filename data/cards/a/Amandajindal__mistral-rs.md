@@ -1,6 +1,6 @@
 # Amandajindal/mistral-rs
 
-⭐ 192 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Amandajindal/mistral-rs) · [官网](https://amandajindal.github.io/mistral-rs/) · 个人维护
+⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Amandajindal/mistral-rs) · [官网](https://amandajindal.github.io/mistral-rs/) · 个人维护
 
 **Windows 10/11 本地运行量化 Mistral 模型的推理服务**
 
@@ -44,13 +44,13 @@
 
 ```mermaid
 xychart-beta
-    title "Amandajindal/mistral-rs 星数(近 2 点)"
-    x-axis ["2026-12-24", "2026-12-25"]
-    y-axis "stars" 36 --> 206
-    line [50, 192]
+    title "Amandajindal/mistral-rs 星数(近 3 点)"
+    x-axis ["2026-12-24", "2026-12-25", "2026-12-26"]
+    y-axis "stars" 30 --> 277
+    line [50, 192, 257]
 ```
 
-2026-12-24 50 → 2026-12-25 192（+142）
+2026-12-24 50 → 2026-12-26 257（+207）
 
 
 ---
