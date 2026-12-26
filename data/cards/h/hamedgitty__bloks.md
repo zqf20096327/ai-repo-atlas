@@ -2,9 +2,9 @@
 
 ⭐ 365 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hamedgitty/bloks) · [官网](https://bloks.dev) · 个人维护
 
-**本地运行的桌面端 AI agent 团队消息式客户端**
+**本地运行的 AI agent 团队桌面客户端，类聊天界面管理多 agent**
 
-Bloks 是运行在用户自己电脑上的桌面应用，以即时消息形式组织个人 AI agent：每个 agent 是联系人，房间是群聊。底层每个 agent 对应一个真实引擎会话（Claude Code、Codex、Gemini CLI 或任意持有 key 的 API），agent 可流式回复、展示执行的命令、以可读文件保存记忆。支持多工作区隔离、邀请成员协作、用量与花费统计、月度花费上限、结构化回复（卡片/表格/图表），并提供 iPhone/Android/Watch 配套客户端作为远程窗口。需 Node 22+，FSL-1.1-MIT 许可。
+Bloks 是一款本地优先的桌面应用，把 AI agent 组织成聊天界面：每个 agent 是一个联系人，每个房间是群聊，全部在用户自己的计算机上运行。每个 agent 背后是一个真实的引擎会话（Claude Code、Codex、Gemini CLI 或用户持有密钥的任意 API），agent 流式输出回复、展示正在运行的命令、把学习内容保存在可读写的纯文本文件中。提供多工作区隔离、成员邀请与权限控制、用量统计与月度消费限额、iPhone/Android/Watch 配对客户端，以及卡片/表格/图表形式的结构化回答。无账号，无厂商服务器持有数据。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Bloks 是运行在用户自己电脑上的桌面应用，以即时消息形式�
 
 ## 能力要点
 
-- 消息式界面组织多个 agent 与房间，本地运行、无账号、数据不出本机
-- 每个 agent 是真实引擎会话：Claude Code、Codex、Gemini CLI 或自有 API key
-- 多工作区隔离（个人/团队）、邀请码/QR 加入、角色与每人限额
-- 按 agent 与引擎统计花费并设月度上限，超限可切换备用引擎
+- 每个 agent 映射到真实引擎会话：Claude Code、Codex、Gemini CLI 或自有密钥的 API
+- 多工作区隔离，各自独立的 agent、记忆、密钥与房间
+- 成员邀请（QR/码/链接）与角色、限额、私有对话控制
+- 用量按 agent 和引擎统计，可设引擎月度消费限额
 
 ## 适用场景
 
-- 在一台电脑上同时运行多个编程/个人 agent 并统一对话管理
-- 团队邀请成员共享访问 agent 并控制各自的额度和权限
-- 通过手机端远程查看与审批家中/办公室电脑上的 agent 操作
+- 在同一台电脑上以聊天方式管理多个编码/日常 agent
+- 把家人或同事邀请进工作区共同使用你的 agent
+- 按引擎控制 API 密钥的月度开销
+- 通过手机远程查看和审批电脑上 agent 的操作
 
 ## 场景标签
 
@@ -39,7 +40,7 @@ Bloks 是运行在用户自己电脑上的桌面应用，以即时消息形式�
 
 > L17: Bloks is a desktop app for personal AI agents. It looks like a messaging
 > L24: Underneath, every agent is a real engine session: Claude Code, Codex,
-> L12:  Node 22+
+> L30: and the Android app pair with the desktop app. Nothing runs on
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 mid · 依据 README sha `896f21458e47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d6749d8afd62` · [字段定义](../../DATASET.md)*

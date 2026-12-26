@@ -2,9 +2,9 @@
 
 ⭐ 88 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/goodspb/pdlib) · 个人维护
 
-**给 PHP 开发者提供 dlib 人脸检测/关键点/识别/聚类能力的扩展**
+**PHP 扩展：封装 dlib 实现人脸检测、关键点与识别聚类**
 
-封装 dlib 的 PHP 扩展（PHP 7.4+，依赖 dlib 19.13+ 共享库），提供五项功能：HOG 与 CNN 两种人脸检测、68/5 点人脸关键点检测、深度人脸识别（输出 128D 描述子）、以及对 dlib chinese_whispers 的原始聚类访问。通过 PIE 官方安装器或源码 phpize 编译安装，本机编译需编译器、pkg-config 与 PHP 开发文件；CNN 检测对 CPU/内存开销大，README 建议 GPU。
+将 dlib 的人脸能力以 PHP 扩展形式暴露：支持 HOG 与 CNN 两种人脸检测、5/68 点人脸关键点检测、128 维人脸描述符提取，并开放 dlib 的 chinese_whispers 聚类函数。模型文件从 dlib.net 获取，CNN 模型对 CPU/内存消耗高且建议配合 GPU。需 PHP 7.4+ 与 dlib 19.13+ 共享库，本机编译安装，提供 PIE 安装器、源码编译与 Dockerfile 三种途径；68 点模型的训练数据许可排除商用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- HOG 与 CNN 两种人脸检测接口，CNN 路径可用 GPU
-- 人脸关键点检测支持 5 点与 68 点模型
-- 深度人脸识别生成 128D 面部描述子
-- 暴露 dlib chinese_whispers 聚类函数
+- 提供 HOG 与 CNN 两种人脸检测接口
+- 提取 128 维人脸描述符用于识别
+- 开放 dlib 的 chinese_whispers 聚类原始访问
+- 支持 PIE 安装器、源码编译与 Dockerfile 安装
 
 ## 适用场景
 
-- 在 PHP 项目中对图片做人脸检测与关键点定位
-- 提取人脸 128D 描述子用于人脸识别
-- 结合 chinese_whispers 做人脸聚类
+- 在 PHP 项目中对图片做人脸检测与关键点标注
+- 提取人脸描述符并做人脸聚类
+- 为 Web 服务集成基于 dlib 的人脸识别流程
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L1: # PDlib - A PHP extension for Dlib
-> L163: Basically, if you just quickly want to get from your image to 128D descriptor of faces in image,
-> L250: - [x] 1.Face Detection
+> L253: ## Features
+> L167: Basically, if you just quickly want to get from your image to 128D descriptor of faces in image,
+> L10: - PHP 7.4+ and its development files (`phpize`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9b467519afd4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `53d9d0432c2f` · [字段定义](../../DATASET.md)*

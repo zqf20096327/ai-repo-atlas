@@ -1,10 +1,10 @@
 # AtlasCloudAI/awesome-seedance-2.5-prompts-skills
 
-⭐ 305 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护 · 中文 README
+⭐ 305 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills) · [官网](https://www.atlascloud.ai/prompts-hub/seedance-2-5-prompt?utm_source=github&utm_campaign=awesome-seedance-2.5-prompts-skills) · 组织维护
 
-**给视频创作者的 Seedance 2.5 提示词库与可安装 Agent Skill**
+**面向视频创作者的 Seedance 2.5 提示词库与可安装 Agent Skill**
 
-包含两部分：一是 150 条经整理的 Seedance 2.5 视频提示词库，按 33 个类别组织，附 50 个真实预览视频及来源、作者、出处链接等溯源信息；二是可安装的 Seedance 2.5 Agent Skill，将创意简报或参考素材转化为成品提示词，按需用 Seedream 5.0 Pro 生成分镜图并自动审查，再经 Atlas Cloud 通道提交视频生成并轮询结果。另附 Universal Video Prompt Skill 用于跨模型通用提示词规格。执行依赖 Atlas Cloud API key；Seedance 2.5 尚未上线，默认执行模型为 Seedance 2.0。
+收录 150 条 Seedance 视频生成提示词、33 个分类、50 个预览视频，每条保留分类、来源平台、作者与源链接；同时提供可安装的 Seedance 2.5 Skill，将创意简报或已有提示词转为可执行的生产级提示词，按需用 Seedream 5.0 Pro 生成分镜图并自动审查，再通过 Atlas Cloud 通道提交视频生成任务并轮询结果。可执行视频默认模型为 Seedance 2.0，仅当所选服务商暴露 Seedance 2.5 时切换；Skill 会实际校验模型可用性。另含跨模型的 Universal Video Prompt Skill。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 150 条提示词、33 个类别、50 个预览视频，每条保留作者与出处链接
-- 可安装的 Agent Skill：优化提示词、分镜规划与自动质量审查、提交生成并轮询任务
-- Universal Video Prompt Skill 将模型无关的提示词规格编译到实际可调用的视频模型
-- 异步任务每 2 秒按同一 prediction ID 轮询，防止重复付费提交
+- 150 条提示词、33 个分类、50 个真实预览视频，保留完整来源信息
+- 可安装 Agent Skill：提示词优化、分镜规划与自动审查、视频生成与结果检查
+- Universal Video Prompt Skill 支持一份提示词规格编译到多个视频模型
+- 异步任务按同一 prediction ID 每 2 秒轮询，防止重复付费提交
 
 ## 适用场景
 
-- 按类别浏览并复制带预览的 Seedance 视频提示词
-- 让 Skill 把我的创意简报改写成指定时长、画幅、参考图的成品提示词
-- 需要多镜头规划时自动生成分镜图并审查质量
-- 同一简报需在多个视频模型间切换或对比时使用通用规格
+- 浏览并复用带预览的 Seedance 视频提示词
+- 让 Skill 把我的创意简报改写为可执行的视频提示词
+- 在多个视频模型间复用同一份提示词规格做对比
+- 通过 API 通道批量提交与轮询视频生成任务
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: A curated library of Seedance 2.5 video prompts plus **Seedance 2.5 Skill**, an installable Agent Skill that improve
+> L44: **Seedance 2.5 Skill** is the name of the installable Agent Skill in this repository. It turns a creative brief, ex
 > L58: - **Improve prompts:** turn an idea, an existing prompt, or reference assets into a clearer production-ready Seedan
-> L138: |Total Prompts|**150**|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `717aa27de775` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c01d857aa25` · [字段定义](../../DATASET.md)*

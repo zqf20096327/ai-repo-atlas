@@ -2,9 +2,9 @@
 
 ⭐ 133 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Chleba/ollamaMQ) · 个人维护
 
-**多用户共享 Ollama/LM Studio 后端的公平排队代理与 TUI 监控**
+**LLM 后端代理：为多用户共享 Ollama 等实例做公平排队与调度**
 
-用 Rust 编写的异步消息队列调度器与负载均衡器，部署在一或多个 Ollama/LM Studio 等后端之前：按用户（X-User-ID 头）维护 FIFO 队列，用 fair-share 轮询与最少连接策略向多个后端并行分发请求；按模型名做确定性路由，仅将请求发往已列出该模型且 API 类型兼容的后端。附带实时 TUI 与 Web 仪表盘、每 10 秒健康检查、5xx 退避冷却、模型加载/卸载控制，以及合并去重的模型列表端点。以 cargo、源码构建或 Docker 镜像分发。
+用 Rust 编写的异步消息队列调度器与负载均衡器，部署在 Ollama、LM Studio 等本地 LLM API 实例之前：按用户（X-User-ID 头）各自维护 FIFO 队列，以公平份额轮转加最少连接策略将请求并行分发到多个后端，并按模型名称感知路由到已加载该模型的后端。提供每模型并发上限、后端健康检查、失败冷却重排队、VIP/Boost 优先级，以及实时 TUI 仪表盘和 /ui 网页面板。安装走 cargo、源码或 Docker 镜像。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- per-user fair-share 队列与最少连接+轮询调度
-- 模型感知路由：区分 Ollama /api/* 与 OpenAI /v1/* 后端并按已加载状态选择
-- 10 秒并发健康探测、5xx 指数冷却重排与不可满足请求的 503 快速失败
-- TUI/Web 双仪表盘，支持从界面加载/卸载后端模型
+- 按用户公平份额调度：负载评分每 5 分钟减半，单人无法垄断后端
+- 模型感知路由：优先派发给已加载该模型的后端，避免反复换载
+- 聚合 /api/tags 与 /v1/models 列表，合并去重全部兼容后端
+- TUI/网页仪表盘实时监控队列、健康与吞吐，可远程加载/卸载模型
 
 ## 适用场景
 
-- 团队多人共享少数本地 LLM 后端时避免互相抢占
-- 把 Ollama 与 LM Studio 混合后端统一到一个入口端点
-- 需要查看队列深度、后端健康与吞吐的实时监控
+- 团队多人共享几台本地 Ollama/LM Studio 服务器时不被互相挤占
+- 把多个混合后端统一暴露为一个 OpenAI 兼容端点给客户端接入
+- 需要观测各后端负载、队列深度并手动控制模型加载
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: `ollamaMQ` is a high-performance, asynchronous message queue dispatcher and load balancer designed to sit in front o
-> L11: - **Multi-Backend Load Balancing**: Distribute requests across multiple Ollama or LM Studio instances using a **Lea
+> L29: - **OpenAI Compatibility**: Supports standard OpenAI-compatible endpoints.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `ffca3503193e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c1b393099315` · [字段定义](../../DATASET.md)*

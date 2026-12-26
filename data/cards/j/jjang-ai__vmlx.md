@@ -2,9 +2,9 @@
 
 ⭐ 944 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jjang-ai/vmlx) · [官网](https://vmlx.net) · 个人维护
 
-**Apple Silicon 本地推理引擎，提供 OpenAI/Anthropic 兼容 API 与桌面端**
+**Apple Silicon 本地 LLM/VLM 推理引擎与 OpenAI 兼容服务器**
 
-面向 Apple Silicon 的自托管推理引擎与 MLX Studio 桌面应用：运行 MLX 格式的 LLM、VLM、图像生成/编辑、TTS/STT 与本地视频生成，暴露 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线无需云端 key。关键机制包括连续批处理、前缀/分页 KV 缓存、Pure-SSD 或 RAM+SSD 缓存、投机解码、多 Mac 流水线并行分布式推理，以及 JANG 混合精度量化。支持从 PyPI 安装服务端或下载 DMG 桌面应用。
+面向 Apple Silicon 的自托管推理引擎与桌面应用（MLX Studio）：运行 MLX 格式的 LLM、VLM、图像生成/编辑、TTS/STT 与本地视频生成，提供 OpenAI、Responses、Anthropic、Ollama 兼容的 HTTP API，100% 离线运行、无需云端 API key。关键机制包括连续批处理、分页 KV 缓存与量化、Pure-SSD 前缀缓存、投机解码、JANG 混合精度量化，以及跨多台 Mac 的流水线并行分布式推理。支持 PyPI 安装或 DMG 桌面应用；仅支持 Apple Silicon M1-M5，macOS 14+ 需用 uv/pipx/venv 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- OpenAI/Responses/Anthropic/Ollama 兼容 API，完全离线运行
-- 5 层缓存架构：前缀缓存、分页 KV、q4/q8 KV 量化、SSD L2、Pure-SSD 模式
-- 多 Mac 流水线并行分布式推理（Thunderbolt 5/以太网/WiFi/Tailscale）
-- 文本/视觉/全模态/图像生成/TTS/STT 多类模型支持
+- OpenAI、Responses、Anthropic、Ollama 兼容 API，100% 离线运行
+- KV 缓存量化、Pure-SSD/Linear RAM+SSD 前缀缓存与投机解码
+- 跨 2+ 台 Mac 的流水线并行分布式推理（TB5/以太网/WiFi/Tailscale）
+- 支持文本 LLM、VLM、MoE、混合 SSM、图像生成与 Kokoro TTS/Whisper STT
 
 ## 适用场景
 
-- 在 Mac 上离线自托管 LLM 推理服务并通过兼容 API 接入现有 SDK
-- 用 MLX Studio 桌面端进行聊天、模型管理与图像生成
-- 单机内存放不下的大模型拆分到多台 Mac 运行
-- 本地批量文本生成、转写与图像编辑流水线
+- 在 MacBook 上离线运行本地模型并提供 OpenAI 兼容接口
+- 单机内存放不下的模型拆分到多台 Mac 上跑推理
+- 本地生成与编辑图像、TTS/STT 而不依赖云端服务
 
 ## 场景标签
 
-`推理引擎` `图像生成` `语音合成` `语音识别` · 领域:内容生成
+`推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L3:  MLX Inference Engine &amp; Studio for Apple Silicon
+> L5:  Self-hosted inference engine for LLMs, VLMs, multi-reference image generation/editing, and local video generation o
 > L6:  OpenAI, Responses, Anthropic, and Ollama compatible HTTP APIs — 100% offline, no cloud API keys required.
 > L83: The vMLX inference server is now running at `http://0.0.0.0:8000` with an OpenAI + Anthropic compatible API. Works 
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `bc17d8de481b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `07a0a7a3db41` · [字段定义](../../DATASET.md)*

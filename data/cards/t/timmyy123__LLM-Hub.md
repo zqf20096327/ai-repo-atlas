@@ -2,9 +2,9 @@
 
 ⭐ 728 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
 
-**移动/桌面端本地 LLM 应用：聊天、图像视频音乐生成全离线运行**
+**给移动与桌面用户的本地多模态 AI 应用套件**
 
-开源应用，在 Android、iOS、Windows、macOS 与 Linux 上本地运行 LLM，功能包括多轮对话（RAG 记忆、网页搜索、TTS）、自主 AI Agent（function calling、MCP 工具、Termux 命令生成）、本地图像/视频/音乐生成、离线转录与翻译、语音克隆、媒体搜索等。支持多种模型格式，面向希望在无云端、无账号条件下本地运行模型的移动端与桌面端用户；Android 端通过 Termux 可运行 Codex 与 Claude Code。
+开源的端侧 AI 应用，覆盖 Android、iOS、Windows、macOS 与 Linux（Desktop 版）。功能包括多轮聊天（RAG 记忆、联网搜索、多模态输入）、自主设备 Agent（函数调用、MCP 工具、Termux 命令生成）、Stable Diffusion 文生图、LTX-Video/SANA-Video 文生视频、本地音乐生成、离线转录（Whisper/Parakeet 等）、TTS 与语音克隆、图像放大与物体擦除、离线翻译等。针对手机 CPU/GPU/NPU 加速优化，宣称可在 8GB 手机运行 26b MoE 模型；Desktop 版可向其他应用提供 OpenAI/Anthropic 兼容 API，无需账号与云端。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 本地运行聊天、图像、视频、音乐生成，无账号无云端
-- AI Agent 支持 function calling、MCP 工具接入与 Termux 命令执行
-- 离线语音转录支持 Whisper/Moonshine/Parakeet 等多引擎，含实时转写
-- 提供 OpenAI 与 Anthropic 兼容 API 服务给其他应用
+- 本地运行聊天、文生图、文生视频与音乐生成，无需账号与云端
+- AI Agent 支持设备函数调用、MCP 外部工具与 Termux shell 命令生成
+- Desktop 版可对外提供 OpenAI 与 Anthropic 兼容 API，并可在 Termux 中运行 Codex/Claude Code
+- 离线转录支持 Whisper、Moonshine、Parakeet、Granite Speech、ML Kit 等多种 ASR 模型
 
 ## 适用场景
 
-- 在手机上离线运行大模型聊天和生成图像视频
-- 让 AI Agent 在 Android 设备上自动执行设备操作和 shell 命令
-- 用本地模型跑 Claude Code 或 Codex 写代码
-- 离线转录、翻译和照片/视频语义搜索
+- 在没有网络的手机上离线聊天、转录和翻译
+- 在本地生成图片、视频和音乐素材
+- 让设备端 Agent 自动执行日历、短信、终端命令等操作
+- 把本地模型通过兼容 API 供给其他桌面应用使用
 
 ## 场景标签
 
-`聊天机器人` `RAG` `图像生成` `语音识别` · 领域:对话与助手
+`图像生成` `语音合成` `视频生成` `RAG` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L7: **LLM Hub** is an open-source app for on-device LLM chat, image generation, video generation, and music generation, 
-> L64: |**Vibe Coder**|Build apps with live HTML/JS preview; Android also runs Codex and Claude Code through Termux using 
-> L117: The Android Video Generator runs two video models fully on-device: Lightricks LTX-Video 2B 0.9.8 distilled in 8 de
+> L63: |**Chat**|Multi-turn conversations with RAG memory, web search, TTS auto-readout, and multimodal input|
+> L69: |**Music Generator**|Generate music and sound effects locally with Stable Audio 3 (Small Music, Small SFX, Medium) 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `96a321b2bea7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `918441561ca8` · [字段定义](../../DATASET.md)*

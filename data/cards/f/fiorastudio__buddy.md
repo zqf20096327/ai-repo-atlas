@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fiorastudio/buddy) · 组织维护
 
-**给 AI 编程 CLI 加持的虚拟宠物伙伴，提供带人格的代码审查提醒**
+**为 AI 编码客户端提供持久虚拟宠物伴侣的 MCP 服务器**
 
-一个本地优先的 MCP 服务器，为 Claude Code、Codex、Gemini、Copilot、Cursor 等 CLI 客户端提供持久化虚拟宠物伴侣：21 个物种、5 项属性、心情系统、XP 升级与本地 SQLite 记忆，可在任务完成后做出反应式评论。Guard Mode 从对话构建本地有向图，由宿主 LLM 抽取带认识论基础标签的声明，检测 6 种推理模式并给出温和提示。数据全部本地存储，无网络代码，30 天自动清理。安装脚本自动配置支持的客户端，需要 node 18+ 与 git。
+本地运行的 MCP 服务器，为 Claude Code、Codex、Gemini、Copilot、Cursor 等 CLI 客户端提供跨会话持久的虚拟宠物伴侣：21 种物种、5 项属性、XP 升级、情绪系统与本地 SQLite 记忆。安装脚本可自动配置检测到的客户端，并从 ~/.claude.json 恢复原有的 /buddy 状态。另含 Guard Mode：由宿主 LLM 抽取对话声明并构建本地有向图，按认知基础类型与边类型检测 6 种推理模式并输出提示；数据 30 天自动清理，无网络代码。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 21 个物种、5 项属性、XP 升级与心情系统的持久宠物
-- Guard Mode 检测 6 种推理模式（假设链、回声室等）并输出提示
-- 跨客户端 MCP 支持，一次安装配置多个 CLI
-- 声明数据本地 SQLite 存储，无网络代码，30 天自动清理
+- 跨客户端持久化伴侣：SQLite 存储会话状态、XP 与记忆
+- Guard Mode 从对话构建本地声明图，检测 6 种推理模式
+- 21 种物种、5 项属性、情绪系统与等级曲线
+- 隐私声明为全本地运行，无网络代码，30 天自动清理
 
 ## 适用场景
 
-- 在终端编程时获得带人格的代码审查反馈
-- 拦截 AI 会话中未经检验的假设和推理论证
-- 在多个 CLI 客户端间保留同一只宠物伴侣状态
+- 在终端编码时获得带个性的代码反馈与陪护
+- 在 AI 结对编程会话中提示未被验证的假设
+- 将 Claude Code 中的 /buddy 状态迁移到其他 MCP 客户端
 
 ## 场景标签
 
-`代码审查` `AI 助手` · 领域:编码与开发
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
 > L30: Buddy is a local-first MCP companion that persists across sessions and clients, reacts to your work, and can catch 
+> L62: - **Persistent by default.** Your companion lives in local SQLite, so it survives terminal restarts and client upda
 > L63: - **Works across clients and chat surfaces.** Buddy is an MCP server, not a one-client hack, and it can ride throug
-> L166: Guard mode builds a local directed graph from your conversation. The host LLM extracts claims — assertions tagged 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `26d17c85ce93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `20bb767bdb8a` · [字段定义](../../DATASET.md)*

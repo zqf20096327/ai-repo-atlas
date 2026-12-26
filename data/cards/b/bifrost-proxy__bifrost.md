@@ -2,9 +2,9 @@
 
 ⭐ 189 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bifrost-proxy/bifrost) · [官网](https://bifrost-proxy.github.io/) · 组织维护 · 中文 README
 
-**给开发者的 Rust 代理服务器，可由 Coding Agent 管理**
+**给开发者与 Coding Agent 用的 AI 友好代理服务器**
 
-用 Rust 编写的 HTTP/HTTPS/SOCKS5 代理服务器，灵感来自 Whistle，提供请求拦截、规则改写、TLS 拦截、QuickJS 脚本沙箱、流量查看与模糊搜索、请求重放、Breakpoint 调试以及 Web UI 管理。通过 bifrost install-skill 安装 Agent skills，支持由 Codex、Claude Code 等 CLI Runner 执行的日报 Agent 流水线。提供脚本一键安装（含 CA 证书与桌面 App 自动安装）、npm 安装与 macOS/Windows 桌面包。
+用 Rust 编写、灵感来自 Whistle 的 HTTP/HTTPS/SOCKS5 代理服务器，提供请求拦截、规则改写、TLS 拦截、QuickJS 脚本扩展、流量查看与模糊搜索、请求重放、Breakpoint 断点编辑及 Web UI 管理，覆盖类似 Postman 的请求管理与验证能力。面向开发者调试与 Agent 集成场景：可安装内置 Agent Skills 供 Coding Agent 自主管理代理，并支持飞书/微信机器人。macOS/Windows 提供桌面 App，Linux 为 CLI-only。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 多协议代理：HTTP/1.1、HTTP/2、HTTP/3、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5 等
-- 规则引擎支持路由、改写、注入、延迟、限速、Mock 与脚本处理
-- 基于 QuickJS 的脚本沙箱（reqScript/resScript/decode）
-- 支持 Coding Agent 安装 skills 并自主管理，请求管理与验证类似 Postman
+- 多协议内核：HTTP/1.1-3、HTTPS、SOCKS5、Shadowsocks、Trojan、Hysteria 2、TUIC v5、WireGuard 入口
+- 规则引擎支持路由、请求/响应改写、注入、限速、Mock 与 QuickJS 脚本沙箱
+- 流量模糊搜索、一键重放与 Breakpoint 编辑后续传
+- 提供 bifrost/browser-use/computer-use 等 Agent Skills 供 Coding Agent 管理
 
 ## 适用场景
 
-- 开发调试时抓包、改写请求并一键重放
-- 用手机/平板配置代理并做证书信任可用性检查
-- 让 Coding Agent 通过 skills 自主管理代理规则
-- 管理 Mock、限速等接口调试规则
+- 开发调试时抓包、改写和 Mock 请求与响应
+- 配置代理让 Coding Agent 自主管理流量与规则
+- 手机设备信任 CA 后进行 HTTPS 抓包排查
 
 ## 场景标签
 
- · 领域:开发工具/网络代理
+ · 领域:网络工具/开发调试
 
 ## 证据(README 行号)
 
 > L14: Bifrost 是一个用 Rust 编写的高性能，AI 友好的代理服务器，灵感来源于 Whistle。它提供请求拦截、规则修改、TLS 拦截、脚本扩展、流量查看、请求重放以及 Web UI 管理能力。
-> L87: bifrost install-skill -y
-> L90: ASR Daily Agent 支持把日报拆成独立研究问题，由明确配置的 Codex、Traex、Claude Code 或自定义 CLI Runner 执行。ChatGPT Web Runner 已移除；迁移说明。
+> L89: # 安装内置全部 Agent Skills（bifrost、bifrost-browser-use、bifrost-computer-use）到标准 Agent 目录
+> L112: - 规则引擎：支持路由、请求/响应改写、注入、延迟、限速、Mock、脚本处理
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `705664b2c24c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ea1fbbf7a623` · [字段定义](../../DATASET.md)*

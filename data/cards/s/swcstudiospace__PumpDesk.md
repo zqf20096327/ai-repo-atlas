@@ -2,9 +2,9 @@
 
 ⭐ 336 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/swcstudiospace/PumpDesk) · 组织维护
 
-**给交易者的 Solana memecoin 多 agent 精算对冲交易台**
+**面向交易者的 AI 多智能体加密货币与 memecoin 风控交易台**
 
-一个由 AI agent 驱动的 Solana memecoin 与加密货币交易台：十个专职席位（CHIEF/SCOUT/RISK 等）分工侦察、风控、进场、离场与记录，按精算方式对每个决策计价。核心机制是分级晋升——策略只能凭回测到模拟盘的可复现证据逐步晋升，实盘被九项前置条件的 live gate 锁定，本版本中该 gate 强制关闭（--mode live 以退出码 3 拒绝）。面向交易者而非程序员，可让已有 agent 宿主代为部署与驱动。许可证 AGPL-3.0。
+PumpDesk 是由十个专职 agent 席位（CHIEF、RISK、SCOUT 等）协作运行的加密货币交易台：每笔交易经侦察、风控否决、入场/出场与记录，决策对照已记录证据与硬性亏损限制定价。策略按 BACKTEST→PAPER→LIVE_ELIGIBLE 阶段依据分级证据晋升，实盘路径被九项前置条件的 live gate 锁定，当前版本下退出码 3 保持关闭。以 Python CLI（uv）与 agent 插件清单形式提供，支持多种 agent 宿主加载指令树；明确声明不提供收益承诺，实盘需人工创建带名义上限的 arm 记录。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 十个专职席位的多 agent 交易台与 35 个 SKILL.md 流程
-- BACKTEST→PAPER→LIVE_ELIGIBLE 的证据分级晋升机制与参数自动调优回滚
-- 九项前置条件的 live gate，本版本强制保持实盘关闭
-- 提供 Grok Bot/Claude Code/Cursor/Grok Build/Muse/Dot 六种宿主的加载清单
+- 十个专职 agent 席位分工执行侦察、风控否决与交易记录
+- 策略依分级证据从回测到模拟盘逐级晋升，不可跳级
+- 实盘路径受九项前置条件 gate 约束，当前版本默认关闭
+- RISK 席位持绝对否决权，交易需人工按工单 ID 批准
 
 ## 适用场景
 
-- 在模拟盘上验证自己的 memecoin 策略后再决定是否实盘
-- 通过对话式 agent 宿主驱动交易台而不用命令行
-- 以精算视角审计策略的数据质量、风控与损失上限
+- 在模拟盘上检验自己的交易策略再决定是否实盘
+- 以自然语言让已有 agent 宿主代为运行交易台
+- 按精算/风控视角审查模型的数据、验证与亏损限制
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: PumpDesk is a self-learning, self-improving trading desk for Solana memecoins and crypto, run by AI agents. Ten spe
-> L14: It is built for traders, not only for programmers. You don't need to drive a command line: ask the agent you alread
+> L14: PumpDesk is a self-learning, self-improving trading desk for Solana memecoins and crypto, run by AI agents. Ten spe
+> L34: - **Real money only through the live gate.** The live path is built (a gate-first live adapter and a segregated sig
+> L125: - Ten specialist seats: CHIEF, SCOUT, RISK, WHALE, SNIPER, RUG, EXIT, SHILL, SIGNAL, JOURNAL (`agents/`)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `9cd7f7077d0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `445ba37a4cb6` · [字段定义](../../DATASET.md)*

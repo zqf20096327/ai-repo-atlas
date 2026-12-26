@@ -2,9 +2,9 @@
 
 ⭐ 78 · Ruby · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OskarsEzerins/llm-benchmarks) · [官网](https://benchmarks.oskarsezerins.site/) · 个人维护
 
-**面向 Ruby 代码生成的 LLM 基准测试套件与结果网站**
+**对 LLM 的 Ruby 代码生成能力运行基准测试并汇总排名**
 
-用 Ruby 编写的 LLM 基准测试工具：让模型完成 CSV 大规模处理、图最短路径、LRU 缓存、游程编码等性能类任务，以及日历系统调试、停车场逻辑修复等程序修复类任务，运行模型生成代码并聚合结果到交互式结果网站展示排名与指标。CLI 通过 RubyLLM/OpenRouter 读取模型能力信息，支持自动生成 thinking 变体。要求 Ruby 3.4+，通过 git clone 源码运行。
+以 Ruby 实现的 LLM 基准测试项目，要求 Ruby 3.4+，通过 git clone 获取源码运行。包含两类基准：性能基准（大规模 CSV 处理、图最短路径、LRU 缓存、游程编码优化）与程序修复基准（日历调试、停车库逻辑修复等）。通过 bin/main 添加被测模型，CLI 从 RubyLLM/OpenRouter 读取模型能力并自动生成 thinking 变体，bin/aggregate_results 将结构化元数据汇总到结果网站。
 
 ## 筛选速览
 
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 性能与程序修复两类基准（CSV 处理、图算法、LRU 缓存、逻辑修复等）
-- CLI 从 RubyLLM/OpenRouter 读取模型能力并自动生成 thinking 变体
-- bin/aggregate_results 将结构化元数据自动带入结果网站
+- 性能与程序修复双类型基准，覆盖 CSV/图算法/LRU 等任务
+- bin/main 从 RubyLLM/OpenRouter 读取模型能力并自动生成 thinking 变体
+- bin/aggregate_results 将结构化元数据汇总到结果网站
+- 提供交互式结果网站展示排名与指标
 
 ## 适用场景
 
-- 测试不同 LLM 生成 Ruby 代码的能力并对比结果
-- 为新模型跑全套基准并提交 PR 收录
-- 在交互式网站查看各模型排名与指标
+- 我想测试某个 LLM 生成 Ruby 代码的实际性能
+- 我想对比各模型修复 Ruby 程序缺陷的表现
+- 我想为榜单贡献新模型或新基准类型
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L80: **Performance Benchmarks** ⚡️
-> L94: ### 🔬 `assert_equal(ai_promises, reality)`
+> L11: ### 🧪 Where AI Models Come to Face Their `RuntimeError`s
+> L48: > **Adding a new benchmarkable model or reasoning variant?** Run `bin/main`.
+> L49: > The CLI reads model capabilities from RubyLLM/OpenRouter, auto-generates thinking
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `e9261ee1a228` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f22489f0c0af` · [字段定义](../../DATASET.md)*

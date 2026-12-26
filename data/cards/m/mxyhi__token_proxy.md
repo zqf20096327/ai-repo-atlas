@@ -2,9 +2,9 @@
 
 ⭐ 96 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mxyhi/token_proxy) · 个人维护 · 中文 README
 
-**本地 AI API 网关：汇聚多个订阅与密钥供各 agent 共用**
+**本地 AI API 网关：让任意 agent 共用你所有订阅与 API key**
 
-运行在本机的 API 网关应用（TPX，基于 yetone/magpie 分支），把用户已付费的各模型订阅与 API key 池化，供 Claude Code、Codex 等约百个 agent 统一调用。网关监听 127.0.0.1:9208，支持 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 格式互转（含流式、工具调用、推理）。关键机制包括多账户故障转移、五种模式的路由分组、隐私脱敏掩码（默认关闭）、token 用量的 SQLite 计数，以及订阅账户读取开关（可经 MAGPIE_NO_ACCOUNTS 关闭）。提供 macOS/Windows/Linux 安装包，macOS 包未做 Apple 签名公证。
+TPX 是基于 yetone/magpie 的本地网关桌面应用（macOS/Windows/Linux 安装包），在 127.0.0.1:9208 上支持 OpenAI Chat、OpenAI Responses、Anthropic Messages 与 Gemini 四种协议并互相转换。把 Claude/ChatGPT/Copilot/Gemini/Grok 订阅、按量 key 与本地模型汇入一个池，供 Claude Code、Codex 等百余个 agent 使用；提供 smart/order/rotate/usage/pace 五种路由组模式、配额耗尽自动切换、本地隐私脱敏（默认关闭）、SQLite 记账，以及订阅发现和一键接入 Claude Code/Codex。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地网关支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议互译
-- 路由分组提供 smart/order/rotate/usage/pace 五种调度模式与多账户故障转移
-- 可选本机隐私掩码：密钥/邮箱等出站前替换、回包还原，并保留审计清单
-- 一键为 Claude Code/Codex 等改写配置；CLI 提供 token-proxy 命令
+- 本地网关统一四种 API 协议并在其间转换（含流式、工具调用、推理）
+- 路由组五种模式（smart/order/rotate/usage/pace），配额耗尽自动切换
+- 本地隐私脱敏：密钥/密码/邮箱在请求离开本机前替换占位符
+- CLI 与图形界面双入口，支持百余个 agent 的一键接入与配置改写
 
 ## 适用场景
 
-- 把一个订阅的额度开放给其他 agent 使用
-- 多账户/多供应商之间配额耗尽自动切换
-- 在本地对发送给厂商的提示词做密钥脱敏
+- 让 Claude Code 使用 ChatGPT 订阅，或让 Codex 使用 Claude 订阅
+- 多个订阅账号之间自动故障转移，agent 不再看到配额报错
+- 把密钥脱敏后再发给厂商，保护本机文件里的敏感值
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L42: Each agent keeps its model in its own file, in its own format, with its own keys and base URLs. A subscription you 
 > L92: The gateway at `127.0.0.1:9208` speaks OpenAI Chat, OpenAI Responses, Anthropic Messages and Gemini, and translates
-> L127: > **Presets include** Anthropic · OpenAI · Google Gemini · Google Vertex AI · Amazon Bedrock (runtime and Mantle) 
+> L94:  How magpie fits together: your agents send requests to the magpie gateway at 127.0.0.1:9208, which routes them thr
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c3c48c756749` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `558a076f7d9f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 336 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ClawLabsAI/free-ai-models) · [官网](https://www.zerolimitai.com/developers?utm_source=github&utm_medium=repo_about) · 组织维护
 
-**每日更新的免费 LLM API 清单，附数据文件与评分脚本**
+**每日更新的免费 LLM API 排名清单及数据接口**
 
-维护一份每日更新的免费模型（免费 LLM API）清单，按开源评分排序，并记录各托管方是否会用用户提示词做训练及留存时长。核心产出为 data/models.json 数据文件（每日重生成并保留历史快照）与 scoring/score.js 评分脚本（合并 Artificial Analysis 基准与 LM Arena 评分，可本地重跑）；列出 OpenRouter、Groq 等免费额度和调用端点；不需要 API key 即可读取，数据仅来自公开官方 API。
+该仓库每日汇总当前可用的免费 LLM API，用可读可复跑的评分脚本（scoring/score.js）按公开基准指数与 LM Arena 评分计算 0–100 分排名；每行标注实际服务方、是否可能用你的 prompt 训练及保留时长。数据以 data/models.json 提供，历史快照存于 data/history/，无需 API key 即可读取；附评分方法说明与各服务商免费额度/限制表。维护者另行提供托管路由服务 ZeroLimitAI。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 每日重生成的 models.json 数据文件与历史快照
-- 可读可改的评分脚本，基准与 Arena 按 55/45 混合
-- 每行标注托管方数据政策（是否训练、留存时长）
-- 模型 id 为 OpenRouter id，可直接用于 OpenAI SDK 与编码工具
+- 每日重新生成的 data/models.json 与历史快照
+- 可复跑的纯函数评分脚本与公开权重
+- 标注每条免费端点的数据使用政策与保留时长
+- id 兼容 OpenRouter，可直接用于 OpenAI SDK/LiteLLM 等工具
 
 ## 适用场景
 
-- 查找当前可用的免费模型 API 及其额度限制
-- 检查某个免费端点是否会用我的提示词做训练
-- 用自己的权重重算并调整模型排名
+- 挑选当前可用的免费 LLM API 并比较评分
+- 筛选不会用我的 prompt 训练的免费端点
+- 把免费模型 id 直接接入 Cline、Aider 等编码工具
 
 ## 场景标签
 
-`精选清单` `模型评测` · 领域:评测与运维
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `71412a0acda9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8fa19e250e5b` · [字段定义](../../DATASET.md)*

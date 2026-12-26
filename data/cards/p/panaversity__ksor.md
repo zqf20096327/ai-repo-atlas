@@ -2,9 +2,9 @@
 
 ⭐ 236 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/panaversity/ksor) · [官网](https://ksor.panaversity.org/) · 组织维护
 
-**企业与教育机构构建可治理权威知识库的 SDK**
+**为企业与教育机构构建 AI 代理可用的受治理知识源 SDK**
 
-KSoR 是一个用于构建受治理权威知识记录的开源 SDK，定位为企业与教育机构中 AI agent 与人类共同使用的知识源。核心机制：用 Markdown 维护知识条目，经人工审批后发布到面向人与 agent 的多种投影（网站、llms.txt、markdown、MCP/RAG 服务），未审批的 draft 文档对所有 agent 读取面不可见；支持按受众、版本、生效日期等治理规则控制可见性，并提供检索层（Postgres + embedding）。需 Node 24+，可选 Postgres 与 embedding API key。
+KSoR 是一个开源 SDK/脚手架，用于把组织的政策、规则、课程、评分标准等权威知识集中为一份受治理的记录：知识以 Markdown 编写，经审批后才发布到人类与 AI 代理可读的表面（llms.txt、markdown 等），草稿文档不会暴露给代理；后续可接 Postgres 与 embedding key 让代理直接查询并引用出处。面向企业与教育机构的代理系统建设者。运行需 Node 24+，用 npx/pnpm/bunx 初始化项目，支持与 Claude Code、Cursor、Copilot 等编码代理配合工作。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ KSoR 是一个用于构建受治理权威知识记录的开源 SDK，定位为�
 
 ## 能力要点
 
-- 知识以 Markdown 编写，发布时按审批状态控制可见性（draft 不到达 agent 读取面）
-- 通过 pnpm provision/refresh/serve 提供 agent 直接查询的 MCP/RAG 服务
-- 支持 npm/pnpm/bun 三种包管理器初始化完整项目（网站、CI、AGENTS.md）
-- 带五篇渐进教程：入门、治理实践、检索服务与拒答演示
+- 一份权威记录+一个治理边界+多个开放投射的框架结构
+- 草稿文档经人工审批后才进入代理可读表面，未批准即拒答
+- 知识以纯 Markdown 编写，附带 AGENTS.md 供编码代理协作
+- 可选 Postgres+embedding 使 AI 代理直接查询并标注出处
 
 ## 适用场景
 
-- 把企业政策、规则、标准沉淀为 agent 可引用的单一权威知识源
-- 让 AI 助教/辅导 agent 从统一课程与评分标准出题作答
-- 知识条目需审批、版本与受众控制的团队知识发布流程
+- 为企业代理提供统一、经审批的政策与流程知识源
+- 教育机构为 AI 助教/辅导代理提供统一课程与评分标准
+- 控制代理只能从批准版本的知识中检索并引用出处
 
 ## 场景标签
 
-`RAG` `知识库管理` · 领域:知识与检索
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L60: > **KSoR is an open knowledge infrastructure framework that makes governed knowledge usable by people, AI agents, a
 > L145: **Later, when you want AI agents to query your knowledge directly**, you add
-> L147: `pnpm provision` once, `pnpm refresh` to publish, and `pnpm serve`. The full
-> L71: ## Start here
+> L137: **Next, open the project in the coding agent you already use** (Claude Code,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6b108bcf1e1e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ec7da5e06864` · [字段定义](../../DATASET.md)*

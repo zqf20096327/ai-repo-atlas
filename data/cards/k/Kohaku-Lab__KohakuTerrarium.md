@@ -2,9 +2,9 @@
 
 ⭐ 572 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
-**构建与组合多 agent 团队的 Python 框架与应用**
+**构建、运行与组合 AI agent 的 Python 框架及应用**
 
-面向需要构建、运行和组合 agent 及多 agent 团队的开发者，提供 creature 抽象（controller/tools/triggers/sub-agents/记忆/I/O 六模块）、Terrarium 图运行时、会话持久化与可搜索历史、MCP 接入、包系统与组合运算符。安装器自带 Python，无需预装；提供 CLI、TUI、web dashboard 与原生桌面多种运行面；支持 Docker、systemd、反向代理与多机 Laboratory 部署。README 提示不适合 sub-50ms 延迟场景及已有 agent 产品已满足稳定需求的用户。
+定位为 agent 框架而非单一 agent 产品：将控制循环、工具分发、触发器、子代理、会话持久化等通用底座集中实现，用户通过配置与少量自定义模块生成新形态 agent。核心抽象为 creature（自带控制器/工具/触发器/子代理的独立 agent），由 Terrarium 图引擎托管多 agent 组合，Studio 层提供目录、身份与 web/桌面/API 管理面。提供 CLI/TUI/Web/桌面四种运行面、MCP 接入、包系统与市场、Python 库式嵌入。局限：README 明示不适合已被现有 agent 产品满足的稳定需求及亚 50ms 延迟场景。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- creature 六模块 agent 抽象与多 agent 图编排（Terrarium 运行时）
-- 会话持久化、resume 与可搜索历史（kt search）
-- MCP 服务器接入与包系统/marketplace（kt install）
-- CLI/TUI/web/桌面多运行面及四层可选认证
+- 六模块 creature 模型：新 agent 形态只需配置文件与少量自定义模块
+- 内置会话持久化与恢复（kt resume）、可检索的历史记录（kt search）
+- MCP 支持（stdio/streamable-HTTP），按 agent 或全局接入
+- 多运行面：CLI、TUI、web 仪表盘、原生桌面应用
 
 ## 适用场景
 
-- 用配置文件快速定制新的 agent 形态而不重写底层
-- 从自己的 Python 代码驱动 agent 做批处理任务、机器人、流水线
-- 组合多个 agent 成团队并跨机器分布式部署
-- 管理 agent 的历史会话并离线回放分析
+- 快速定制一个带工具与子代理的专用 agent
+- 在 Python 中以库形式嵌入 agent 做批处理或流水线
+- 组装多 agent 团队并通过 web 仪表盘管理会话
+- 用 Docker 或多节点 Lab 模式部署 agent 服务
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L51: KohakuTerrarium is a framework for building agents, not another agent.
 > L57: The core abstraction is the **creature**: a standalone agent with its own controller, tools, sub-agents, triggers, 
-> L68: |**Agent**|***kt-biome***, Claude Code, Codex, OpenCode, OpenClaw, Hermes Agent…|***KohakuTerrarium***, smolagents|
+> L159: Supports Codex OAuth, OpenRouter/OpenAI, native Anthropic, Google Gemini, Kimi Code, GLM Coding Plan, and any Open
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `adb54876d939` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d83dab686369` · [字段定义](../../DATASET.md)*

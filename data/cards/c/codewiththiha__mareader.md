@@ -2,9 +2,9 @@
 
 ⭐ 176 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/codewiththiha/mareader) · [官网](https://mareader.vercel.app) · 个人维护
 
-**离线优先的 PDF/EPUB 阅读器，附带词汇学习与 AI 查词**
+**面向英语学习者的 PDF/EPUB 阅读器，含词汇学习与 AI 释义**
 
-基于 Rust/egui 的桌面阅读器，支持 PDF、EPUB、纯文本、Markdown 与漫画压缩包，最多四窗格并排阅读。内置词汇分级高亮、词典与 AI 查词（每个 AI 任务可指定模型与备用模型）、主动/反应式学习卡片与判分，以及本地神经语音朗读。书籍、笔记与阅读历史保留在本机，无需账号。通过 Release 安装包分发，macOS 包未签名，也提供 Rust 源码构建路径。
+基于 Rust/egui 构建的桌面电子书阅读器，支持 PDF、EPUB、纯文本、Markdown 与漫画压缩包（CBZ/CB7/CBR/RAR），最多四窗格并排阅读。核心机制：按用户词级水平对生词着色，点击可查词典或 AI 释义；学习模式分 Proactive（预扫描生词生成卡片）与 Reactive（阅读中即时回忆作答）两种，由 AI 判分。朗读支持 Kokoro、Piper 等本地神经语音引擎。书籍、笔记与历史数据仅存本地，无需账号。macOS 安装包未签名，需手动放行；可从源码用 Rust 工具链构建。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- PDF/EPUB/文本/Markdown/CBZ 等格式同窗阅读，最多四窗格并排
-- 词汇按级别高亮，词典缺失时可调用 AI 生成释义卡
-- 主动/反应式学习模式，AI 判分按语义而非同义词
-- 本地神经语音朗读，朗读时页面跟随语音高亮
+- PDF/EPUB/漫画压缩包等多格式同窗阅读，最多四窗格并排
+- 按词级水平着色生词，点击查词典或 AI 释义
+- Proactive/Reactive 两种学习模式，AI 判分并按词缓存卡片
+- 本地神经语音朗读（Kokoro/Piper/Kitten/Phonon），逐句高亮跟随
 
 ## 适用场景
 
-- 一边读英文原版书一边积累并复习生词
-- 同屏对照多本书或做参考资料阅读
-- 离线听书并跟随语音定位当前句子
+- 边读英文书边积累生词并复习
+- 同时对照阅读多本书籍或文档
+- 离线朗读听书
+- 本地保存书籍与笔记，不依赖账号
 
 ## 场景标签
 
-`语音合成` `文档问答` · 领域:内容生成
+`语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
+> L4:  A PDF and EPUB reader with vocabulary and study tools that help new words stick.
 > L11:  Read your way. PDF, EPUB and more, in single pages, spreads or a continuous scroll. Keep up to four books open sid
-> L27: Words above your level are shaded as you read. A click opens the dictionary, or the AI when the dictionary has noth
-> L88: Choose a macOS, Windows, or Linux build from the latest release, or browse all releases. Every release carries a `S
+> L25: Words above your level are shaded as you read. Click one to open its dictionary entry, or an AI explanation when th
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `dc1142a04551` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `457c4367989a` · [字段定义](../../DATASET.md)*

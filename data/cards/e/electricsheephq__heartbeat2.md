@@ -2,9 +2,9 @@
 
 ⭐ 427 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
-**让 Hermes agent 在消息之间自主工作的定时唤醒与监视插件**
+**让 Hermes agent 在消息间隙自主工作的唤醒与监视插件**
 
-Hermes agent 的插件，为 agent 提供消息间隔期间的自主运行能力：一次性跟进提醒、周期检查、基于文件/进程/URL/只读命令/事件的确定性 watcher，以及带章程与节奏的长期角色。调度持久化在 SQLite，按墙钟时间运行；每日回合数、消息数与支出限额由用户设置；安静时段（默认 22:00–08:00）内消息被扣留。watcher 条件满足前不调用模型。安装依赖 Hermes ≥ 0.21.6 与 Python ≥ 3.11，无需额外 API key。
+Hermes 的插件，为 agent 提供消息间隙的自主运行机制：定时唤醒、确定性 watcher（文件、进程、URL、只读命令、Hermes 事件）与可长期持有的角色（含笔记本与自设节奏）。调度持久化在 SQLite，按墙钟时间运行，支持每日回合数、消息数与花费上限、免打扰时段与未应答静音。watcher 在条件满足前不产生模型调用。通过 hermes 插件命令安装，需 Hermes ≥0.21.6 与消息网关或 0.23+ 桌面/TUI 会话。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@ Hermes agent 的插件，为 agent 提供消息间隔期间的自主运行能力
 ## 能力要点
 
 - 确定性 watcher 在条件满足前不消耗模型调用
-- 调度与声明持久化在 SQLite，重启后错过的触发合并为一次
-- 每日回合/消息/支出限额与安静时段、无应答静音机制
-- 提供 /pulse 命令查看待办、角色桌面与触发历史
+- SQLite 持久化调度，重启/休眠后错过的触发合并为一次
+- 每日回合/消息/花费预算与静音时段护栏
+- 角色（charter+笔记本+节奏）与自主时间机制
 
 ## 适用场景
 
-- 让 agent 监视构建日志或进程，失败时主动在聊天中报告
-- 给 agent 分派发布说明、社交草稿等长期角色
-- 设定每日回合与支出上限控制 agent 后台运行成本
+- 让 agent 盯着测试日志，失败时主动来汇报
+- 给 agent 分派发布说明、社交草稿等长期职责
+- 设定定时提醒与沉默后回访，由 agent 主动发起消息
 
 ## 场景标签
 
-`Agent 框架` `工作流自动化` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: **Give your Hermes agent a working life between messages: wakes, watchers and roles, within daily turn and message c
+> L1: HeartBeat 2.0: wakes and watchers for Hermes agents
 > L43: - **Follow-ups and watchers.** A follow-up at a set time, a recurring check, a check-in after a long silence, or a 
-> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
+> L127: ## How it works
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d3369bdf5ebf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `91815d8d9fda` · [字段定义](../../DATASET.md)*

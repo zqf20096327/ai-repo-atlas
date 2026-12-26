@@ -2,9 +2,9 @@
 
 ⭐ 323 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fitchmultz/pi-posthorse) · 个人维护
 
-**Pi 编码代理的上下文滚动扩展：跨窗口延续长任务**
+**Pi 编码代理的上下文窗口滚动延续扩展**
 
-作为 Pi 编码代理的扩展包，当长任务填满上下文窗口时自动滚动到新窗口，保留近期消息并指向任务笔记与完整会话记录；与依赖模型摘要的方式不同，Pi 可回查原始对话（含工具结果和图片）。提供 /rollover 与 /new-context 命令，笔记为纯文本存于 .pi/notes/，检索内容会发送给模型提供方。支持官方 Pi 与 Fitch Pi 1.9.0+，需 Node.js 24.x/26.x 特定版本，macOS/Linux 经测试，Windows/Termux 为尽力支持。
+Posthorse 是 Pi 的一个扩展：当长任务填满 Pi 的上下文窗口时，它在新窗口中保留最近消息、任务笔记指针与完整会话转录，代理可按需检索原始对话（含工具结果与图片），而非依赖模型摘要。提供自动滚动、/rollover 与 /new-context 命令，滚动操作本身不调用模型。复用 Pi 的压缩设置，要求同一时刻仅启用一个压缩扩展；macOS 与 Linux 经过测试，Windows 与 Android/Termux 为尽力支持。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 自动 rollover：保留近期消息与早期输入/工具结果记录，无需手动操作
-- 可按错误、决策或截图搜索原始历史（含工具结果与图片）
-- rollover 本身不产生模型调用；可回退到 Pi 原生 compaction
-- 任务笔记纯文本存储，链接 worktree 共享、fork 获私有副本
+- 自动滚动：保留尽量多的最近消息加早期输入与工具结果的简短记录
+- 任务笔记与完整会话转录可检索（含错误、决策、截图）
+- /rollover 滚动本身不产生模型调用
+- 通过 pi install npm 安装，含 AGENTS.md 供代理查阅架构
 
 ## 适用场景
 
-- 长时间调试会话中保存已排除的假设与下一步
-- 跨多个上下文窗口延续任务而不丢失工具结果
-- 需要时回查原始对话中的错误信息或截图
+- 长调试会话中保存失败测试、已排除项与下一步计划并跨窗口继续
+- 在新上下文窗口中检索原始历史里的错误或决策记录
+- 替代摘要式压缩，保留原始对话可查
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: When a long task fills Pi’s context window, Posthorse starts a fresh window with recent messages and pointers to tas
 > L12: pi install npm:pi-posthorse
-> L34: Posthorse uses Pi’s compaction settings. Keep only one compaction extension active. With too little usable context,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `fb01d7b3bee4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3779f50950ae` · [字段定义](../../DATASET.md)*

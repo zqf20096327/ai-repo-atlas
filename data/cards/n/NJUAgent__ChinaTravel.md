@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NJUAgent/ChinaTravel) · [官网](https://sh-jj.github.io/ChinaTravel/index.html) · 组织维护 · 中文 README
 
-**面向语言模型的中文旅行规划基准测试集**
+**面向语言代理的中国旅行规划真实场景基准评测**
 
-面向语言 agent 的真实世界旅行规划基准：提供结构化沙盒数据、自然语言查询、可执行 DSL 约束、常识校验与偏好打分。核心组件包括双语（中/英）查询与沙盒数据集、约束评估器、多种 agent 基线（LLMNeSy、LLM-modulo 等），并通过 Python/CLI/HTTP/MCP 接口暴露结构化工具。曾作为 IJCAI 2025/2026 与 AIC 2025 旅行规划挑战赛的官方基准。需 Python 3.12+，数据集从 Hugging Face/ModelScope 下载，分数须注明代码与沙盒版本。
+ChinaTravel 是一个面向语言代理的旅行规划基准：结合结构化沙盒数据、自然语言查询、可执行 DSL 约束、常识校验与偏好评分，提供双语查询集与沙盒环境。评测器校验实体落地、时间顺序、交通有效性、用餐次数与硬约束，输出 schema、常识、硬约束、FPR 与偏好等指标。支持通过 OpenAI 兼容接口接入模型，提供 run/eval 入口脚本与回归测试；曾作为 IJCAI 2025/2026 与 AIC 2025 旅行规划挑战赛官方基准。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 双语查询与沙盒数据集在 Hugging Face 和 ModelScope 发布
-- 可执行 DSL 约束校验、常识验证与偏好打分的评估器
-- agent_env 提供 Python/CLI/HTTP/MCP/工具调用多接口
-- 内置 OpenAI 兼容运行时，支持 Chat Completions 与 Responses API
+- 双语查询集与沙盒数据发布于 Hugging Face 与 ModelScope 镜像
+- 评测器校验实体落地、时序、交通、用餐与硬约束多项指标
+- agent_env 提供结构化 Python、CLI、HTTP、MCP 及工具调用接口
+- 支持合成查询生成、翻译审计与固定沙盒导出工具链
 
 ## 适用场景
 
-- 为旅行规划类语言 agent 评测约束满足能力
-- 参与旅行规划挑战赛的提交前自评
-- 生成带可审计约束的合成查询数据
+- 评测语言代理在复杂约束下的旅行规划能力
+- 作为竞赛基准运行提交方案并对比得分
+- 生成带可执行约束的合成查询用于代理研究
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L5: ChinaTravel is a real-world travel-planning benchmark for language agents. It
-> L1: [ICLR'26] ChinaTravel: An Open-Ended Travel Planning Benchmark with Compositional Constraint Validation for Language
+> L6: combines structured sandbox data, natural-language requests, executable DSL
+> L7: constraints, commonsense validation, and preference-based scoring.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `752d74fb8e72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b7a06b9fbb5a` · [字段定义](../../DATASET.md)*

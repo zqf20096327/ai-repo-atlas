@@ -2,9 +2,9 @@
 
 ⭐ 380 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/barun-saha/slide-deck-ai) · [官网](https://barunsaha-slide-deck-ai.hf.space/) · 个人维护
 
-**面向演示文稿创作者，用 LLM 生成并迭代 PowerPoint 幻灯片**
+**用 LLM 生成 PowerPoint 幻灯片的应用**
 
-输入主题描述或 PDF 文件，由 LLM 生成结构化 JSON 幻灯片内容，经关键词搜索配图后用 python-pptx 组装为 PPTX，支持多轮追加指令修改并即时下载。提供 Streamlit 网页、Python API 与 CLI 三种使用方式。支持多家在线 LLM 服务（以 [前缀] 模型名格式指定）及经 Ollama 的本地离线生成；离线模式仍需联网抓取 Pexels 图片，模板文件需 git lfs 拉取。MIT 许可。
+输入主题后由 LLM 生成结构化 JSON 的幻灯片内容，按关键词检索图片，再经 python-pptx 组装为 PPTX，支持多轮指令迭代修改与即时下载；也可基于 PDF 或 JSON 文件生成演示文稿。支持 Claude/Gemini/GPT 等多个在线服务商模型，并可经 Ollama 使用本地离线 LLM（需 RUN_IN_OFFLINE_MODE 开启）。以 PyPI 包发布，提供 Python API、CLI 与 Streamlit Web 界面，模型需相应 API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 主题/PDF 输入生成结构化 JSON 内容，python-pptx 组装 PPTX
-- 多轮指令迭代修改幻灯片并保留指令历史
-- 支持 Azure/OpenAI、Google、Anthropic、Cohere、SambaNova、Together AI、OpenRouter 多家在线服务及 Ollama 离线生成
-- Streamlit 网页、Python API 与 CLI 三种使用入口
+- LLM 生成结构化 JSON 内容，python-pptx 组装 PPTX，支持多模板
+- 支持多轮指令迭代修改并保留指令历史
+- 支持 PDF 转 PPTX 与无 LLM 的 JSON 文件直生成
+- 经 Ollama 支持本地离线 LLM（离线模式仍需联网取图）
 
 ## 适用场景
 
-- 输入一个主题快速生成完整演示文稿
-- 把 PDF 文档转成幻灯片
-- 在隐私敏感环境下用本地 Ollama 模型离线生成内容
+- 输入主题快速产出一份完整 PPT 初稿
+- 把 PDF 文档转成演示文稿
+- 在内网/本地自托管 LLM 环境下生成幻灯片
+- 通过 JSON 文件不调用 LLM 直接生成 PPTX
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:办公/演示文稿生成
 
 ## 证据(README 行号)
 
-> L24: **The workflow is simple:** Describe your topic, and let SlideDeck AI generate a complete **PowerPoint slide deck**
+> L22: **SlideDeck AI is your powerful AI assistant** for presentation generation. Co-create stunning, professional slide 
 > L32: 1. **AI Content Generation:** Given a topic description, a Large Language Model (LLM) generates the *initial* slide
-> L71: SlideDeck AI stands out by supporting a wide array of LLMs from several online providers—Azure/ OpenAI, Google, Sam
+> L81: SlideDeck AI stands out by supporting a wide array of LLMs from several online providers—Azure/ OpenAI, Google, Sam
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `0a5c322bd245` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c29e5454704` · [字段定义](../../DATASET.md)*

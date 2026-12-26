@@ -2,15 +2,15 @@
 
 ⭐ 555 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ahpxex/read-aware) · [官网](https://readaware.app/) · 个人维护
 
-**面向读者的多格式电子书阅读器，内置可自演化的阅读 agent**
+**带自演化阅读 Agent 的开源电子书阅读器，跨平台离线可用**
 
-跨 macOS、Windows、Linux、Android、iOS 的开源电子书阅读器，支持 EPUB、MOBI、AZW3、PDF、CBZ/CBR 等格式，提供逐句阅读、标注、词汇收藏与阅读统计。核心是单个本地 agent：调用工具、结合上下文回答问题、跨书籍与笔记构建记忆；沙箱化插件系统可同时扩展阅读器与 agent 的工具。同步经端到端加密，可选 ReadAware relay 或自有 WebDAV。检索基于 SQLite FTS 而非向量数据库，阅读与笔记可完全离线使用。
+面向 macOS、Windows、Linux、Android、iOS 的免费开源电子书阅读器，支持 EPUB/MOBI/AZW3/FB2/PDF/DOCX/漫画等格式，逐句阅读、标注、生词收藏与阅读统计均离线可用。内置单个 Agent 负责检索、上下文组装、工具调用与记忆更新，可就页面内容对话问答；沙箱插件系统从内部扩展阅读器与 Agent 能力。同步经端到端加密，走官方 relay 或自建 WebDAV。本地数据以 SQLite 事件日志为源，检索用 SQLite FTS 而非向量库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,28 @@
 
 ## 能力要点
 
-- 单 agent 编排检索、上下文组装、工具调用与记忆更新
-- 支持 EPUB/MOBI/AZW3/FB2/PDF/DOCX/CBZ 等多格式，可导入 Calibre metadata.db 与 Kindle/KOReader/Kobo 标注
-- 沙箱化插件市场：TTS 语音、词典、主题、RSS、WebDAV 同步等
-- 端到端加密跨设备同步，本地优先、离线可用
+- 单 Agent 编排检索、上下文组装、工具使用与记忆更新
+- 支持 12+ 种图书与漫画格式，统一阅读/标注/进度模型
+- 端到端加密同步，可选 ReadAware relay 或自建 WebDAV
+- 沙箱化插件市场：TTS 语音、词典、RSS、主题、Agent 工具
 
 ## 适用场景
 
-- 在一个应用里管理多格式电子书并跨设备同步进度与标注
-- 阅读中就生词或段落向 AI 提问并积累可复习的词汇
-- 通过插件扩展 TTS 朗读、词典、RSS 订阅等能力
-- 导入现有 Calibre 书库迁移阅读数据
+- 在一个阅读器里管理 Calibre/Kindle/KOReader 的既有书库与标注
+- 阅读时针对段落向 AI 提问或查词而不离开书本
+- 多设备间端到端加密同步书籍进度、笔记与阅读记忆
+- 通过插件扩展朗读、词典、RSS 等阅读功能
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
+> L23: ReadAware is a free and open-source reader for macOS, Windows, Linux, Android,
 > L24: and iOS. At its center is a single agent that can use tools, answer questions
-> L33: - **Ask from the page.** Chat with AI about an unfamiliar passage, follow an
-> L114: ReadAware uses one agent to orchestrate retrieval, context assembly, tool use,
+> L59: Most apps bolt AI onto a sidebar. ReadAware is built the other way around: one
+> L107: ReadAware remains local-first: reading and writing notes work offline, changes
 
 ## 星数曲线
 
@@ -56,4 +57,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `e7b9a016be8d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `52349ab4d079` · [字段定义](../../DATASET.md)*

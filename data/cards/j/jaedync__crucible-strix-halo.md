@@ -2,9 +2,9 @@
 
 ⭐ 208 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jaedync/crucible-strix-halo) · 个人维护
 
-**面向 AMD Strix Halo 的本地 LLM 推理引擎**
+**面向 AMD Strix Halo 的本地 LLM 推理引擎，经 OpenAI/Anthropic API 提供服务**
 
-针对 AMD Ryzen AI Max+ 395（gfx1151）单一 GPU 架构的原生 C++/HIP 与 Rust 推理引擎，内置 Rust 服务器加载 C++20 EXL3/MXFP4 插件，以 OpenAI Chat/Responses 与 Anthropic Messages API 对外提供五个 MoE 模型家族的服务。机制上使用经目标模型验证的精确投机解码（MTP/DSpark/DFlash2）与统一动态 GPU KV 池（前缀共享、暂停恢复、SSD 溢出）。限制：仅支持 Linux x86_64 与 ROCm 10.2，默认仅监听 127.0.0.1 且无 TLS，定位为研究软件。
+针对 AMD Ryzen AI Max+ 395（gfx1151）单一 GPU 架构的推理引擎，以 C++20/ROCm HIP 插件与 Rust 服务器实现，加载 EXL3 与 MXFP4 量化模型，服务 Mistral、Qwen、GLM、DeepSeek 五个 MoE 模型家族。机制上采用目标模型校验的精确投机解码（MTP/DSpark/DFlash2）、统一动态 GPU KV 池（前缀共享、暂停恢复、SSD 溢出），暴露 OpenAI Chat/Responses 与 Anthropic Messages API，支持视觉、LoRA 与最多 16 路流。限定 Linux x86_64、ROCm 10.2、64–128 GB 内存，自述为研究软件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提供 OpenAI Chat/Responses 与 Anthropic Messages API，支持视觉、LoRA 与最多 16 路流
-- 精确投机解码（MTP、DSpark、DFlash2），由目标模型验证
-- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 溢出与 kv-pool API
-- 预编译 release 安装（SHA-256 校验）与源码构建两种途径
+- 精确投机解码（MTP、DSpark、DFlash2）经目标模型校验
+- 统一动态 GPU KV 池：前缀共享、LIFO 暂停恢复、SSD 溢出
+- 提供 OpenAI Chat/Responses 与 Anthropic Messages API，含视觉与最多 16 流
+- 预编译 release（SHA-256 校验）与源码构建两种安装路径
 
 ## 适用场景
 
-- 在 Strix Halo APU 上本地部署并服务多个 MoE 大模型
-- 用兼容 OpenAI/Anthropic API 的本地端点接入客户端
-- 测试多流并发下的解码吞吐与长上下文表现
+- 在 Strix Halo APU 上本地运行大模型并经 OpenAI 兼容 API 调用
+- 多客户端并发访问本地模型（最高 16 路流）
+- 对比各模型家族在该硬件上的吞吐与 prefill 性能
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A native C++/HIP and Rust inference engine for AMD Strix Halo (`gfx1151`), serving Mistral 5 Nano and four other MoE
+> L43: - **Hardware:** AMD Ryzen AI Max+ 395 (Radeon 8060S, `gfx1151`). Use 64 to 128 GB as shown above.
 > L76: - Rust `crucible` server loads C++20 ROCm/HIP EXL3 and native MXFP4 plugins (`libcrucible_*.so`) in-process.
-> L79: - OpenAI Chat, OpenAI Responses (including Codex `namespace` tools), and Anthropic Messages APIs with vision, `--lo
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8c7d239f5773` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69902cc7067e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 256 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · [官网](https://github.com/amardeeplakshkar/awesome-free-llm-apis) · 个人维护
 
-**面向开发者的 56 家永久免费 LLM API 编目清单**
+**面向开发者的 58 家永久免费 LLM API 策展清单**
 
-以 awesome 清单形式整理 56 个提供永久免费层的 LLM API，按第一方模型厂商与第三方推理托管平台两类组织。每个条目以表格列出免费模型、速率限制（RPM/RPD）、是否可通过替换 base_url 使用 OpenAI SDK、官方客户端库及速度分级，条目声明对照官方文档核验。注明 EU/UK/瑞士部分免费层不可用、部分平台限模型大小等限制。条目为目录性质，不含安装步骤。
+以 awesome list 形式收录 58 个宣称永久免费的 LLM API 供应商，按第一方（模型厂商自有 API）与第三方推理托管平台两类组织。每个条目以表格给出免费模型列表、RPM/RPD 速率限制、是否 OpenAI SDK 兼容（换 base_url 即用）、官方 SDK 与速度分级；条目声明依据官方文档核验并标注核验日期。采用 CC0 许可，接受 PR 更新。限制：覆盖范围为编写时点信息，部分条目速率限制标注为 Undocumented，部分免费档有地区限制（如 EU/UK）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 56 个永久免费 LLM API 条目，标注速率限制与速度分级
-- 标注各端点 OpenAI 兼容性与 base_url 替换方式
-- 区分第一方模型厂商与第三方推理托管两类
-- 声明条目对照官方 provider 文档核验
+- 收录 58 个永久免费 LLM API，按第一方与第三方推理托管分类
+- 每条目含速率限制、OpenAI 兼容性、SDK 列表与速度分级表格
+- 条目声明对照官方供应商文档核验并标注日期
+- CC0 许可，接受 PR 更新
 
 ## 适用场景
 
-- 为个人 AI 应用开发寻找免费额度的 LLM API
-- 比较各家免费层的速率限制与模型清单
-- 查找 OpenAI SDK 兼容的免费端点
+- 在免费额度上构建 AI 应用前比较各家的速率限制与 SDK 支持
+- 查找 OpenAI 兼容端点以便只换 base_url 接入现有代码
+- 为多模型切换或降级方案寻找备用 API 渠道
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: > A curated list of 56 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
-> L25: ## Contents
+> L1: # Best Free LLM APIs - awesome-free-llm-apis 🧠
+> L3: > A curated list of 58 permanently free LLM APIs - with rate limits, OpenAI SDK compatibility, available SDKs, speed
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1f70c6bd00cf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e3164086d89b` · [字段定义](../../DATASET.md)*

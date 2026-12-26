@@ -2,9 +2,9 @@
 
 ⭐ 216 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nikolai-vysotskyi/trace-mcp) · [官网](https://trace-mcp.com) · 个人维护
 
-**给 AI 编码 agent 提供代码依赖图谱的 MCP 服务器**
+**面向 AI 编程 agent 的框架感知代码索引 MCP 服务器**
 
-trace-mcp 对代码库一次性构建框架感知的跨语言依赖图（91 个框架集成、81 种语言、183 个工具），通过 MCP 协议提供给 Claude Code、Cursor 等编码 agent，使 agent 用预计算结构替代反复读取文件。附带的 get_change_impact、query_decisions、plan_turn 等工具支持影响分析、决策记忆检索与跨会话上下文。同一引擎也可索引 Obsidian/Logseq 等 markdown 知识库。提供 npm CLI 与可选 Electron 桌面应用（GPU 图谱浏览器）。README 报告审阅 PR 时输入 token 中位数降低 86.9%，并注明理解率与误报率的盲测结果。
+trace-mcp 对代码库一次性构建框架感知的依赖图（91 个框架集成、81 种语言、183 个工具），通过 MCP 协议提供给 Claude Code、Cursor、Codex 等客户端，使 agent 以预计算结构替代反复读取文件，README 称审查 PR 的输入 token 减少 86.9%（60 个 PR 中位数）。附带 one-shot runner（单次模型调用生成并校验补丁）与桌面版 GPU 图谱浏览器，另可索引 Obsidian/Logseq 等笔记库。代码留在本地，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ trace-mcp 对代码库一次性构建框架感知的跨语言依赖图（91 个�
 
 ## 能力要点
 
-- 一次性构建框架感知依赖图，经 MCP 提供给任意兼容 agent
-- 183 个工具覆盖影响分析、请求流追踪、决策记忆与跨会话检索
-- 同一引擎可索引 markdown 知识库（wikilink/标签/embed 变为图边）
-- 可选 Electron 桌面应用含 GPU 加速图谱浏览器与一键接入客户端
+- 一次性构建代码依赖图并经 MCP 提供给任意客户端，减少 agent 重复读文件
+- 框架感知边：跨 PHP/Vue/迁移/DI 追踪变更影响（get_change_impact）
+- 代码关联的决策记忆与跨会话检索（query_decisions / search_sessions / get_wake_up）
+- 提供 macOS/Windows 安装包与 npm 全局安装
 
 ## 适用场景
 
-- 让编码 agent 审阅 PR 时减少重复读文件的 token 消耗
-- 改动模型或 API 前查询跨语言影响范围
-- 在大型代码库中追踪从路由到页面的请求流
-- 让 agent 同时查询代码图与 Obsidian 笔记
+- 让 Claude Code 或 Cursor 在大型代码库中以更少 token 完成审查与修改
+- 回答'改动这个模型会影响什么'类的跨语言影响分析
+- 把 Obsidian/Logseq 笔记库纳入同一套图谱检索
+- 用 one-shot runner 以单次模型调用执行明确定义的任务
 
 ## 场景标签
 
-`编码 Agent` `知识图谱` `代码审查` · 领域:编码与开发
+`编码 Agent` `知识图谱` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: trace-mcp indexes what your agent keeps re-reading, and serves the answer instead. Context to review one pull reques
-> L81: trace-mcp builds a **cross-language dependency graph** from your source code and exposes it through the Model Conte
+> L5:  WORKS WITH &nbsp;&middot;&nbsp; Claude Code &nbsp;&middot;&nbsp; Cursor &nbsp;&middot;&nbsp; Codex &nbsp;&middot;&n
+> L70: trace-mcp builds a framework-aware graph of your codebase **once**, then serves it through MCP so the agent reasons
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `6520d6fa1874` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `35371461c947` · [字段定义](../../DATASET.md)*

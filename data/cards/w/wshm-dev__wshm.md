@@ -2,9 +2,9 @@
 
 ⭐ 99 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wshm-dev/wshm) · [官网](https://wshm.dev) · 组织维护
 
-**自托管仓库 Agent：为多平台 Git 仓库自动化 issue 分诊与 PR 分析**
+**自托管仓库 Agent：自动化 issue 分诊、PR 审查与合并队列**
 
-单个 Rust 二进制的自托管仓库 Agent，面向需要维护大量 issue 与 PR 的开发团队。通过守护进程同步 GitHub/GitLab/Gitea/Azure DevOps 仓库，事件流入管线：AI issue 分类打标、PR 风险分析、行内代码评审、从 issue 生成修复 PR、评分合并队列、PR 健康检查（重复/僵尸）、健康报告与通知导出。提供 CLI、TUI、Web 仪表盘四种界面。AI 密钥由用户自备（订阅 OAuth 或 API key），数据本地存储于 SQLite；企业版另提供 PostgreSQL 多副本、Vault 密钥与对象存储导出。
+单个 Rust 二进制的自托管仓库代理，面向使用 GitHub、GitLab、Gitea、Azure DevOps 的团队。提供 AI issue 分诊（分类+自动打标签+置信度）、PR 风险分析、逐行代码审查、从 issue 生成修复 PR、评分合并队列与自动合并、PR 健康检测、报告与变更日志生成等。接口含 CLI、TUI、daemon 与嵌入式 Svelte Web 面板；数据存本地 SQLite，数据不经 SaaS。开源版 Apache-2.0，另有企业版 wshm-pro 提供 PostgreSQL 多副本、Vault 密钥、对象存储导出等。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 单 Rust 二进制提供 issue 分诊、PR 分析、合并队列、自动修复、工作流自动化五类功能
-- 支持 14 种 AI 接入方式：Anthropic/OpenAI 等 API、Claude 订阅 OAuth、Ollama/llama.cpp 本地模型
-- 支持 GitHub、GitLab、Gitea/Forgejo、Azure DevOps 四类 Git 平台
-- CLI/TUI/守护进程/嵌入式 Web 仪表盘四种界面，数据存于本地 SQLite
+- 单二进制自托管：issue 分诊、PR 风险分析、合并队列、自动修复、工作流自动化
+- 35+ AI 提供商可插拔，含 Claude 订阅 OAuth 登录与 Ollama/llama.cpp 本地模型离线运行
+- 四种接口：CLI、TUI、常驻 daemon、嵌入式 Svelte Web 面板
+- 支持 GitHub/GitLab/Gitea/Azure DevOps 四种 Git 托管平台
 
 ## 适用场景
 
-- 自动分类打标积压的 issue 并给出置信度分数
-- PR 合并前生成风险等级与评审清单，按阈值自动合并
+- 自动给新 issue 分类打标签，减少积压分诊工作
+- 用风险评分和审查清单辅助判断 PR 能否合并
 - 从 issue 描述自动生成修复草稿 PR
-- 通过 Discord/Slack/Teams 接收仓库运行摘要通知
+- 把合并队列、健康报告和通知沉淀在自己托管的环境中
 
 ## 场景标签
 
-`工作流自动化` `代码审查` `编码 Agent` · 领域:效率与自动化
+`工作流自动化` `代码审查` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L7: **Five tools in one binary.** AI code review, merge queue, issue auto-fix, workflow automation, and triage — all in 
 > L9: Works with GitHub, GitLab, Gitea, and Azure DevOps. Plug in Claude Max, OpenAI, or a local Ollama — your call. Your 
-> L152: - **14 AI providers** — Anthropic, OpenAI, Google, Mistral, Groq, DeepSeek, xAI, Ollama (local), llama.cpp, and mo
+> L98: - **Any API provider** — Anthropic, OpenAI, Google, Mistral, Groq, DeepSeek, xAI, OpenRouter, Azure, Bedrock, Huggi
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `9d3a7b651e97` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `48a0cc9a3773` · [字段定义](../../DATASET.md)*

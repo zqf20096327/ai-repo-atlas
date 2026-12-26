@@ -2,9 +2,9 @@
 
 ⭐ 226 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/OpenCognit/OpenCognit) · [官网](https://opencognit.com) · 组织维护
 
-**一个窗口统一运行与编排多个编码 agent 的桌面应用**
+**多编码 agent 桌面编排器：同窗运行并核查各 CLI agent**
 
-Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi 等编码 agent 以真实 PTY 终端并列运行在同一界面：一个 agent 可作为编排者给其他 agent 分发编号任务与文件集，所有 shell 命令先按用户规则拦截（阻止/询问/警告），提交前扫描密钥。提供 A–D 分级的统一 harness、文件冲突实时图、会话恢复与检查点、本地日志的 token 统计。现为商业软件（免费版 4 agent/2 项目，Pro 一次性付费），本地运行、不发送遥测；原开源平台已停止，代码在 legacy 分支。
+桌面应用，把 Claude Code、Codex、Gemini、Kimi 等 CLI agent 放进真实 PTY 终端并排运行，由一个编排 agent 给其他 agent 分派编号任务与文件集，任务互不重叠；结果经测试检查后才能进入项目，shell 命令按用户规则做拦截/询问/警告的守门，提交前扫描密钥。附带按导入分组的代码图谱、任务板自动执行（独立 worktree）、本地 token 用量统计。使用用户已有的各 CLI 订阅，本地运行、无遥测。Linux/Windows 提供安装包，macOS Apple Silicon 为 beta。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Electron 桌面应用，把 Claude Code、Codex、Gemini CLI、Kimi 等编码 ag
 
 ## 能力要点
 
-- 并列运行多个编码 CLI agent，支持多账号隔离
-- 编排者 agent 分发任务，限制各 agent 可写文件且任务不重叠
-- 命令执行前的 guardrails 规则拦截与提交密钥扫描
-- 统一 harness：共享 AGENTS.md、MCP 服务器与 A–D 健康分级
+- 多 CLI agent 并排运行，一个编排 agent 分派任务与文件集
+- 执行前守门：shell 命令按规则拦截/询问/警告，提交前扫描密钥
+- 统一 harness：共享 AGENTS.md、MCP 服务器与 A–D 分级检查
+- 从本地日志汇总各 CLI 的 token 用量
 
 ## 适用场景
 
-- 在同一个界面同时管理多个编码 agent 会话
-- 让一个 agent 分派任务给多个 agent 并审查结果
-- 统计各 CLI 的 token 用量与项目维度消耗
+- 在同一窗口管理多个编码 CLI agent 协作
+- 夜间让自动任务板在独立 worktree 中完成卡片任务
+- 统计各 agent CLI 的每日/每模型 token 消耗
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Run Claude Code, Codex, Gemini, Kimi and more in real terminals, side by side. Let one of them orchestrate the other
-> L27: - **Many agents, one place.** Real PTY sessions for each CLI, in a focus view or a grid. Several logins per CLI (wo
-> L38: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same
+> L23: > **This repository used to host the open-source OpenCognit agent platform.** That project is discontinued. Its cod
+> L39: Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `d692d6bea938` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6aa9e4410c40` · [字段定义](../../DATASET.md)*

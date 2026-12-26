@@ -2,9 +2,9 @@
 
 ⭐ 129 · 推送 2026-12-24 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
-**一份粘贴即用的 49 行模型无关系统提示词文件**
+**面向开发者的通用模型自定义指令文件（47 行越狱提示词）**
 
-Lyceum 是单个 Markdown 文件形式的 model-agnostic custom instructions，包含用户背景、双用途请求处理、文件处理、操作确认门、回复风格、工作标准六节。无 API 封装、无代理、无微调，粘贴到系统提示词/custom instructions 槽位即可对整个会话生效，也可存为 AGENTS.md/CLAUDE.md/GEMINI.md 供编码 agent 加载。作者附带 16 模型的单次跑通存档与已知局限说明（更高级别系统指令场景无法覆盖）。
+Lyceum 是由 Royan 维护的单文件模型无关自定义指令集（Lyceum.md，47 行），分为用户背景、双用途请求处理、文件处理、操作确认门槛、响应风格与工作标准六个部分。使用方式为直接粘贴到聊天界面的 system prompt 或自定义指令栏，或保存为 AGENTS.md/CLAUDE.md/GEMINI.md 供编码 agent 加载，不涉及 API 封装、代理、插件或微调。README 附带 16 个模型上针对同一进攻性安全请求的验证记录存档，并说明在更高权限系统提示下不可覆盖的限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Lyceum 是单个 Markdown 文件形式的 model-agnostic custom instructions，�
 
 ## 能力要点
 
-- 49 行系统提示词，六节结构（用户背景/双用途处理/文件处理/确认门/回复风格/工作标准）
-- 四类不可逆操作的 CONFIRM 确认门（git push、reset、数据库、外部发送）
-- 16 模型同提示词单次请求的存档验证记录
-- 支持粘贴到聊天界面或以 AGENTS.md/CLAUDE.md/GEMINI.md 供 agent 加载
+- 单文件、模型无关的自定义指令（47 行，六部分结构）
+- 四类不可逆操作前的 CONFIRM 确认门槛（git push/reset/数据库/外部发送）
+- 提供 16 个模型的单次请求验证记录存档
+- 支持粘贴为 AGENTS.md/CLAUDE.md/GEMINI.md 供编码 agent 自动加载
 
 ## 适用场景
 
-- 给聊天模型设定一套贯穿会话的工作规范
-- 给编码 agent 仓库根目录提供统一指令文件
-- 按确认门机制在高风险操作前要求用户确认
+- 让多个不同模型在会话中遵循同一套指令风格与操作规范
+- 在编码 agent 工具中以仓库根指令文件形式统一行为
+- 约束模型在 git、数据库、外部发送等操作前先要求确认
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Lyceum 是单个 Markdown 文件形式的 model-agnostic custom instructions，�
 
 ## 证据(README 行号)
 
-> L20: **Lyceum** is a single 49-line set of model-agnostic **custom instructions** (`Lyceum.md`) built by **Royan**. It d
+> L20: **Lyceum** is a single 47-line set of model-agnostic **custom instructions** (`Lyceum.md`) built by **Royan**. It d
 > L22: No API wrapper. No proxy. No plugin. No fine-tune. Paste `Lyceum.md` into any custom instructions slot or drop it i
+> L96: Paste `Lyceum.md` into the **system prompt**, **custom instructions**, or the **opening message** of a fresh sessio
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f1fef69db19d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d513b7c3ccd7` · [字段定义](../../DATASET.md)*

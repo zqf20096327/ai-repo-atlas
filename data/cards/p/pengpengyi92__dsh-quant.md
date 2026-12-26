@@ -1,10 +1,10 @@
 # pengpengyi92/dsh-quant
 
-⭐ 82 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护 · 中文 README
+⭐ 82 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pengpengyi92/dsh-quant) · 个人维护
 
-**面向 AI agent 的量化研究插件工具集（59 个 quant 工具）**
+**面向 AI agent 的量化研究工具插件，59 个工具覆盖全流程**
 
-以 dsh-plugin 形式发布的量化研究工具集，运行在 dsh harness 的 Node 运行时中，向 agent 注册 59 个 quant_* 工具，覆盖数据、因子、回测、ML、风险、执行模拟与报告六个领域，形成 PDAT→PET 研究链路。设计上以模型为第一消费者：工具 schema 注入系统提示、等长 null 对齐、纯函数无共享状态可并行调用、零运行时依赖；数值方法带手工计算的基线测试。内部策略与私有研究不开源。
+以 dsh 插件形式发布的量化研究工具集，提供 59 个 quant_* 工具，按数据、alpha、ML、风险、执行、生态 6 个域组织，一条 quant_research_pipeline 贯穿 PDAT→PET 流程（取数→因子→回测→风险→模拟→报告）。设计上以模型为主要消费者：工具契约写入系统提示、等长 null 对齐输出、规范化 JSON、纯函数可并行调用。0 个 Python 文件、21 个 TypeScript 源文件、零运行时依赖；需在 DSH harness 的 Node 运行时内加载。Python 数据源（akshare/tushare/baostock）通过通道知识库由 agent 按需调用。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 59 个 quant_* 工具覆盖数据/因子/ML/风险/执行/生态六域，quant_research_pipeline 一次调用跑完整链路
-- 以 agent 为第一消费者：schema 注入系统提示、等长 null 对齐、全工具 concurrency-safe 可并行
-- 0 个 Python 文件、21 个 TypeScript 源文件、零运行时依赖，数值方法带手工计算基线
-- 附 UI workbench（dsh-quant-ui）与零依赖终端 CLI
+- 59 个 quant_* 工具覆盖数据/alpha/ML/风险/执行/生态 6 个域
+- quant_research_pipeline 一次调用完成端到端量化研究流程
+- 为 agent 设计的工具契约：null 对齐、规范化 JSON、全工具 IsConcurrencySafe
+- 零运行时依赖，纯函数配手算基线，npm test 可离线验证
 
 ## 适用场景
 
-- 让 agent 在对话中完成数据获取、因子评估、回测到风险报告的量化研究流程
-- 为自有 alpha、数据源或回测模块编写插件接入五模块框架
-- 用 CLI 浏览 FICC 机构研究档案与实时行情
+- 在 dsh agent 环境中执行行情取数、因子评估与回测
+- 运行模拟盘（paper trading）并生成 Markdown 研究报告
+- 计算期权定价、债券久期、VaR 回测等风控指标
+- 为自有策略插件选择数据源（按预算与用途给出建议）
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L17: > **AI-native & DSH-native quant toolkit for every quant aspect** — 59 tools · 6 domains
 > L47: dsh-quant's primary consumer is the **agent (the model), not the human** — a
 > L66: - dsh-quant is a **dsh plugin** running inside the harness's Node runtime: same
+> L78: **59 `quant_*` tools · 6 domains · 362 source tests · zero runtime deps**. Full positioning: pinned Issue #9.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `3530a9c0a458` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `63f736f08f7a` · [字段定义](../../DATASET.md)*

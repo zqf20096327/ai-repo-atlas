@@ -2,9 +2,9 @@
 
 ⭐ 928 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openvetta/open-vetta) · [官网](https://www.openvetta.com) · 组织维护 · 中文 README
 
-**开源桌面 AI agent 工作区：本地运行编码与文档任务**
+**本地优先的开源桌面 AI agent 工作区：在一个应用里干活**
 
-跨平台桌面 AI agent，将模型、项目文件、本地工具与可复用能力整合到一个工作区，用于编码、文档、数据、研究与自动化流程。带 BYOK 模型接入（支持 OpenAI-compatible 端点与本地推理）、工具调用权限边界与沙箱、可审查的执行轨迹。提供多 agent Swarm 协作、Git 面板与 AI commit 消息、SSH 远程开发、设计画布 Vetta Design、定时自动化与批量任务。桌面应用需下载安装，源码运行需 Bun 1.3+ 与 Node.js 20+。
+将模型、项目文件、本地工具和可复用能力整合进一个桌面工作区：agent 可检查工作区、在可见权限边界内调用工具、生成真实文件，并保留可审查的执行轨迹。支持 BYOK 接入各家服务商、OpenAI 兼容端点或本地推理；通过 skills、MCP、插件、主题、SDK、CLI 与 IM 网关扩展。提供 Swarm 多 agent 协作、Git 审查面板、SSH 远程开发、设计画布、定时自动化与批量任务。桌面端覆盖 macOS/Windows/Linux，iOS 公测中。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- BYOK 接入官方 provider、OpenAI-compatible 端点或本地推理
-- Swarm 多 agent 协作：queen 分派任务，worker 并行执行并可合并回项目
-- Git 面板：AI 生成 commit 消息、逐回合审查/回滚变更、GitHub Workbench 插件
-- SSH 远程开发、定时自动化与跨目录批量任务
+- Queen/Workers 多 agent 协作（Swarm），worker 各自副本编辑后合并
+- Git 面板：AI 提交信息、逐轮审查回滚、提交图与分支管理
+- BYOK：服务商 API、OpenAI 兼容端点或本地推理均可接入
+- 设计画布 Vetta Design：生成真实 React 页面而非图片
 
 ## 适用场景
 
-- 在一个桌面工作区里完成编码、改文档、处理数据等任务
-- 让多个 agent 并行拆解研究或多页面设计类工作
-- 通过 SSH 在远程主机上跑 agent 命令而密钥留在本机
-- 把可复用流程定时化或批量跑过数百个文件夹
+- 在桌面端完成编码、文档、数据处理与研究类任务
+- 把可复现的工作流批量跑在多个目录或定时执行
+- 通过 SSH 在远程主机上做开发，密钥与历史留在本机
+- 用画布描述界面并导出可交付的 React 源文件
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  An open-source desktop AI agent for real work — local-first, extensible, and under your control.
-> L23: Open Vetta brings models, project files, local tools, and reusable capabilities into one desktop workspace. Use it 
-> L34: |**Bring your own models**|Connect supported providers, OpenAI-compatible endpoints, or local inference through BYO
+> L24: Open Vetta brings models, project files, local tools, and reusable capabilities into one desktop workspace. Use it 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `9e9ed6562930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `274eb0101570` · [字段定义](../../DATASET.md)*

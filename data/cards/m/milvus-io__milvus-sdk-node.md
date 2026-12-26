@@ -2,9 +2,9 @@
 
 ⭐ 198 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/milvus-io/milvus-sdk-node) · [官网](https://milvus-io.github.io/milvus-sdk-node/) · 组织维护
 
-**给 Node.js 开发者提供 Milvus 向量数据库的官方 SDK 客户端**
+**Milvus 向量数据库的 Node.js 官方 SDK 客户端**
 
-Milvus 向量数据库的官方 Node.js SDK（npm 包 @zilliz/milvus2-sdk-node），提供 gRPC 与 HTTP 两类客户端。API 覆盖向量相似搜索、标量过滤、混合多向量检索与重排、集合/索引/分区/数据库/RBAC 用户与角色/别名/资源组管理，以及批量导入、flush/压实、健康检查等系统操作。支持 5 种向量类型与多种距离度量（L2/IP/余弦/Hamming/Jaccard/BM25），按 Milvus 服务端版本区分 SDK 大版本，要求 Node.js v18+。
+Milvus 向量数据库的官方 Node.js SDK，提供 gRPC 与 HTTP 两类客户端，覆盖向量相似搜索、标量过滤、集合/索引/分区/数据库/用户 RBAC/别名/资源组管理等完整操作，并支持混合搜索、稀疏向量（BM25）、批量导入、flush 与压缩等能力。面向在 Node.js 环境中操作 Milvus 的开发者；安装后需连接运行中的 Milvus 服务端（3.0.7+ 才能启用条件 upsert 等），本包本身不包含数据库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Milvus 向量数据库的官方 Node.js SDK（npm 包 @zilliz/milvus2-sdk-node�
 
 ## 能力要点
 
-- 提供 gRPC（MilvusClient）与 HTTP（HttpClient，REST v2）双客户端
-- 覆盖向量/标量搜索、聚合查询、异步迭代器分页与多向量混合检索（RRF 重排）
-- 完整管理 API：集合、索引、分区、数据库、RBAC、别名、资源组
-- 支持 Float/Binary/Float16/BFloat16/Int8/Sparse 六类向量与版本条件升级
+- gRPC 与 HTTP 双客户端，覆盖集合/索引/分区/数据库/RBAC 全套管理 API
+- 向量相似搜索、标量过滤查询、多向量混合搜索（RRF 重排）
+- 支持 Float/Binary/Float16/BFloat16/Int8/稀疏六种向量类型与 BM25 度量
+- searchIterator/queryIterator 异步分页遍历与 BulkWriter 离线导入文件生成
 
 ## 适用场景
 
-- 在 Node.js/TypeScript 服务中接入 Milvus 做向量相似搜索
-- 为 RAG 应用管理向量集合、索引与数据写入
-- 通过 HTTP-only 环境调用 Milvus REST v2 接口
-- 做多租户分区键路由与批量数据导入
+- 在 Node.js 服务中接入 Milvus 做向量相似搜索
+- 用脚本管理 Milvus 的集合、索引、分区与用户权限
+- 构建 RAG 应用的向量检索层
+- 批量导入向量数据到 Milvus
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b78fcf235f3e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b2a4d7b107b0` · [字段定义](../../DATASET.md)*

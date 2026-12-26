@@ -2,9 +2,9 @@
 
 ⭐ 307 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hasso5703/alzeo) · [官网](https://alzeo.ai) · 个人维护
 
-**一键将 DGX Spark/GB10 主机装成本地私有 AI 服务器**
+**一条命令把 DGX Spark/GB10 机器装成本地私有 AI 服务器**
 
-开源安装器：一条命令在 NVIDIA DGX Spark 或其他 GB10 机器（ASUS、Dell、HP、Lenovo 等）上部署私有 AI 服务器，安装固定版本的容器化服务、systemd 服务与 keepalive 代理，并提供浏览器 Cockpit 管理界面。内置 23 条模型 lane（文本、视觉、图像、带声视频、语音、OCR、嵌入），各 lane 在 GPU 上轮流运行，可从 Cockpit 加载切换；全部文本 lane 暴露 OpenAI 与 Anthropic 兼容 API。要求 DGX OS 上的 Docker CE 与 NVIDIA Container Toolkit，提示 GB10 统一内存陷阱；数据不出本机，除非主动选用 opencode 的托管模型。
+面向拥有 DGX Spark 或其他 GB10 机器（ASUS/Dell/HP 等）的用户，通过一条 curl 安装命令部署私有 AI 服务器：24 条实测并固定的模型通道，覆盖文本、视觉、图像、视频、语音、OCR 与嵌入，通道在 GPU 上轮流占用。经内置 keepalive 代理提供 OpenAI 与 Anthropic 兼容 API，供 agent 客户端指向本机而非云端；浏览器驾驶舱可查看实时统一内存、切换模型、本地运行编码 agent、生成图像视频与转录语音。前提为 DGX OS、Docker CE 与 NVIDIA Container Toolkit，安装前以真实生成验证通道。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 一条 curl 命令完成安装并开机自启，安装结束前以真实生成验证
-- 23 条已测速模型 lane：文本、视觉、图像、带声视频、语音、OCR、嵌入
-- OpenAI/Anthropic 兼容 API + keepalive 代理，供 opencode、Claude Code 等客户端指向本机
-- 浏览器 Cockpit：内存实时监控、lane 切换、Agent 视图与图像/视频/转录/文档功能
+- 24 条固定且逐条实测的模型通道，覆盖文本/图像/视频/语音/OCR/嵌入
+- OpenAI 与 Anthropic 兼容 API，通过 keepalive 代理服务 opencode、Claude Code、LiteLLM 等客户端
+- 浏览器驾驶舱：实时统一内存视图、Agent 视图、图像/视频生成与语音转录
+- 发布前以真实生成与真实客户端验证通道
 
 ## 适用场景
 
-- 把 DGX Spark 变成桌面上完全本地的模型服务
-- 让 opencode/Claude Code 等 agent 客户端指向本地 API 而非云端
-- 在本机生成图像与视频、转录语音、读取文档
+- 用一条命令把 DGX Spark 装成本地 AI 服务器
+- 本地运行编码 agent 而不依赖云服务
+- 在驾驶舱生成图像、视频并转录语音
+- 为开发工具接入本地 OpenAI 兼容 API
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `视频生成` `OCR` · 领域:编码与开发
+`推理引擎` `编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L42: Alzeo installs, pins and proves a private AI server on an NVIDIA DGX Spark, for whoever wants their models on their
+> L46: - **Twenty-four lanes** of text, vision, images, video with sound, speech, OCR and embeddings. The engine lanes tak
 > L48: - **OpenAI- and Anthropic-compatible APIs** for every text lane, through a keepalive proxy built for agent clients:
-> L50: - **A cockpit** in the browser, from a laptop or a phone: what holds the memory, the lanes, an Agent view, and view
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bcda6d132c87` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `86a05eae53ee` · [字段定义](../../DATASET.md)*

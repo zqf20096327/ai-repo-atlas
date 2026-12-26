@@ -2,9 +2,9 @@
 
 ⭐ 303 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hongbo-miao/lab) · 个人维护
 
-**面向研究者的 AI agents 与模型实验目录仓库**
+**AI agents 与 AI 模型方向的技术实验与学习仓库**
 
-一个以探索、实验与知识分享为定位的研发仓库，当前聚焦 AI agents 与 AI models。README 主体是一份分层技术栈清单：agent 侧涵盖沙箱运行时、机器人使用 agent、记忆层、框架与通信协议（MCP/ACP/A2A）；模型侧涵盖分词、Transformer/Mamba 架构、预训练与后训练技术（SFT/DPO/GRPO/LoRA）、推理与评测工具；另含多模态、生成模型、机器学习框架与 MLOps 条目。未提供安装或运行说明。
+作者自述聚焦 AI agents 与 AI models 的探索、实验与知识分享，README 以结构化清单形式呈现其技术栈目录：覆盖 agent 沙箱与运行时（Agent Sandbox、OpenShell、OpenSandbox）、机器人使用 agent（Fast-RUA、uni-robot-agent）、LLM 训练与推理技术（DeepSpeed、LoRA/QLoRA、vLLM、llama.cpp 等）、多模态与生成模型（OpenVLA、Diffusers、Stable Diffusion）及 ML 框架与 MLOps 工具（Kubeflow、Metaflow 等）。仓库带 CI、代码覆盖率、HTTP/3、HSTS preload 等工程元信息徽章，并附架构图链接；作者注明部分实验超出生产可用范围。
 
 ## 筛选速览
 
@@ -20,14 +20,16 @@
 
 ## 能力要点
 
-- 按 agent/模型/应用/ML/MLOps 分层的条目清单
-- 覆盖 MCP、ACP、A2A 等 agent 通信协议条目
-- 包含 SFT/DPO/GRPO/LoRA 等训练技术条目与对应库
+- 结构化技术栈目录：agent 沙箱、框架、通信协议（MCP/ACP/A2A）分类列出
+- LLM 全链路条目：预训练优化（ZeRO、3D 并行）、后训练（SFT/DPO/GRPO/LoRA）、推理与评测
+- 收录机器人使用 agent（Fast-RUA、uni-robot-agent）与视觉-语言-动作模型（OpenVLA、openpi）
+- 带 GitHub Actions、Codecov、Mozilla HTTP Observatory 等工程化配置
 
 ## 适用场景
 
-- 查找 AI agent 沙箱、框架与协议相关条目
-- 了解 LLM 训练与推理工具链的条目组织方式
+- 查阅 AI agent 沙箱与运行时工具的选型线索
+- 了解 LLM 训练与推理各环节对应的开源工具
+- 参考仓库的工程化配置（CI、覆盖率、安全头）搭建个人实验环境
 
 ## 场景标签
 
@@ -36,7 +38,8 @@
 ## 证据(README 行号)
 
 > L36: Exploring ideas, experimenting, and sharing knowledge. The current focus is AI agents and AI models.
-> L44: # 🐚 tech stack
+> L49: ## AI agents
+> L73: ### large language models (LLMs)
 
 ## 星数曲线
 
@@ -52,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `b80d73ddde56` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `60684c5c349e` · [字段定义](../../DATASET.md)*

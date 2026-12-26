@@ -2,9 +2,9 @@
 
 ⭐ 164 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TwelveTake-Studios/reaper-mcp) · [官网](https://twelvetake.com) · 组织维护
 
-**MCP 服务器：让 AI 助手控制 REAPER 完成混音、母带与 MIDI 制作**
+**让 AI 助手通过 MCP 控制 REAPER 进行混音、MIDI 与母带制作**
 
-连接 AI 助手与 REAPER 数字音频工作站的 MCP 服务器：助手可读取工程信息并调整电平与效果、编写和修改 MIDI 声部、设置录音轨、剪辑片段、按流媒体响度标准测量混音并渲染成品文件。全部改动以独立命名步骤写入 REAPER 撤销历史，可逐条回退；不发送录音本身，仅传输工程元数据，且服务器不发起任何网络连接。含文件夹白名单、工具禁用与工具分组等访问限制机制，经 ReaPack 或手工脚本安装桥接组件。
+一个 MCP 服务器，将 AI 助手接入 REAPER（DAW），使其能对打开的项目执行混音调整、MIDI 编写、录音设置、剪辑、响度测量与母带渲染。工作方式为：AI 应用运行 server，REAPER 内通过 Lua bridge 脚本（配 TwelveTake MCP Analyzer 插件）通信；不发送音频本身，只发送轨道设置、MIDI 音符与测量数据。支持 Claude Desktop/Claude Code、ChatGPT 桌面版、Cursor 等 MCP 客户端。通过 uvx 运行，bridge 可由 ReaPack 或手动安装。提供文件夹访问限制与工具禁用等权限控制。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 覆盖混音、MIDI 声部、录音设置、剪辑、母带测量与渲染的控制工具集
-- 每次改动作为 REAPER 撤销历史的独立步骤，支持 Ctrl+Z 逐条回退
-- 不传输录音，仅发送轨道名、设置、MIDI 音符与测量数据；服务器零网络连接
-- 文件夹白名单、REAPER_MCP_DISABLED_TOOLS 与工具分组限制访问范围
+- AI 助手直接操作 REAPER 项目：调音量/FX、写 MIDI、剪辑、渲染母带
+- 只发送项目元数据与测量数据，不发送录音本身，服务器不联网
+- 每次修改独立进入 REAPER 撤销历史，可逐步回退
+- 支持按文件夹限制访问范围、按名称禁用工具与工具分组
 
 ## 适用场景
 
-- 用自然语言让 AI 调整混音电平和效果
-- 让 AI 按 Spotify 响度标准检查并修正母带
-- 让 AI 编写跟随和弦的贝斯线或鼓型
-- 按 Verse/Chorus 段落标记分节自动化混音
+- 用自然语言让助手调整混音，如人声音量、低频冲突清理
+- 让助手按和弦写贝斯线或鼓点，并做量化与移调
+- 按流媒体响度标准检查并导出母带文件
 
 ## 场景标签
 
- · 领域:音乐制作/AI 工具链
+ · 领域:音乐制作/AI 工具
 
 ## 证据(README 行号)
 
 > L7: REAPER MCP brings your AI assistant into the project you have open in REAPER. Tell it what you want
-> L16: Free and open source. Windows, macOS and Linux. Works with Claude Desktop, Claude Code, the ChatGPT
-> L150: REAPER MCP has two parts: the server, which your AI app runs, and the bridge, a script that runs
+> L17: desktop app, Codex, Gemini CLI, GitHub Copilot, Cursor and other AI apps that support MCP servers.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `15fae29ffabb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d26bbce7bf43` · [字段定义](../../DATASET.md)*

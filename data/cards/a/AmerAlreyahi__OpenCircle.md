@@ -2,9 +2,9 @@
 
 ⭐ 84 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AmerAlreyahi/OpenCircle) · [官网](https://ameralreyahi.com/projects/opencircle) · 个人维护
 
-**Windows/Linux 屏幕圈选搜索翻译工具，可问 AI、截屏标注**
+**给 Windows/Linux 用户的圈选搜索、整屏翻译与 AI 问答桌面工具**
 
-Rust 编写的桌面工具：圈选屏幕任意区域后可选浏览器搜索、复制文字、整屏原地翻译（离线模型、51 个语言对、针对游戏场景）、在应用内用自有 API key 向多家模型提问，或截屏标注/录制/长图拼接/步骤导出 GIF。MIT 许可，无遥测，密钥存系统 keyring；提供安装包与脚本安装，需 Rust 从源码构建参与开发。
+用 Rust 与 iced 编写的原生桌面工具，提供圈选搜索（跳转 Google Lens）、OCR 取词复制、整屏原地翻译（离线模型、51 个直接语言对、面向游戏场景）、Ask AI 问答、截图标注、录屏与步骤导出（GIF/MP4/WebM）。无需账号，默认不上传数据；Ask AI 默认走浏览器内 Google AI Mode，也可填自己的 API key 使用十余家服务。提供 Store、安装包与 AppImage 等分发方式，支持 Windows 10/11 与 Linux。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Rust 编写的桌面工具：圈选屏幕任意区域后可选浏览器搜索、
 
 ## 能力要点
 
-- 圈选屏幕区域后选择搜索/复制/翻译/问 AI/截屏
-- 整屏原地离线翻译，针对游戏界面按原样式重绘
-- 应用内聊天接入多家服务商，可用本地 Ollama/LM Studio
-- 截屏标注、录制、长截图与步骤导出 GIF/MP4/WebM
+- 圈选屏幕任意区域后可选搜索、复制、翻译、问 AI 或截图
+- 整屏原地翻译，一次性下载模型后离线运行，含游戏词汇表机制
+- Ask AI 支持自填 key 接入 OpenRouter、Ollama、LM Studio 等多个后端
+- 原生 Rust 实现，无内嵌浏览器引擎，密钥存于系统 keyring
 
 ## 适用场景
 
-- 玩游戏时原地把外文界面翻译成中文
-- 圈选屏幕上的图片或视频文字直接复制
-- 截取区域标注步骤并导出操作指南 GIF
-- 向 AI 询问屏幕上看到的内容
+- 玩外文游戏时把整屏文字原地替换成母语
+- 从视频、图片、PDF 里圈选并复制文字
+- 圈选屏幕内容直接向 AI 提问
+- 截图标注并导出为图文教程或 GIF/MP4
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Rust 编写的桌面工具：圈选屏幕任意区域后可选浏览器搜索、
 ## 证据(README 行号)
 
 > L6:  Circle to Search for Windows and Linux. Free and open source.
-> L47: **Ask AI** (`Ctrl+Shift+E`)
-> L131: One native Rust program, no browser engine inside (iced UI). Issues and pull requests are welcome:
+> L48: **Ask AI** (`Ctrl+Shift+E`)
+> L49: - No key needed: Google AI Mode in your browser. Or chat in OpenCircle with your own key (OpenRouter, OpenAI, Anthr
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `dab92ce84b13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e20c1e48f574` · [字段定义](../../DATASET.md)*

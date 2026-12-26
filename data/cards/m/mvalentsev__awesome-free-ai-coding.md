@@ -1,10 +1,10 @@
 # mvalentsev/awesome-free-ai-coding
 
-⭐ 349 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护
+⭐ 349 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mvalentsev/awesome-free-ai-coding) · [官网](https://mvalentsev.github.io/awesome-free-ai-coding/) · 个人维护 · 中文 README
 
-**免费 LLM API 与编程 Agent 优惠清单，每周两次探测验证**
+**免费 LLM API 与编程代理优惠清单：每周两次探测验证**
 
-一份自更新的清单仓库：收录 130 个免费额度优惠（125 个无需信用卡）、143 个免费模型、89 个 OpenAI 兼容端点，覆盖编程 Agent/CLI、LLM API、试用与聚合器等类别。每条记录由自动探测流水线每周验证两次，核对厂商 API 或定价页，失效优惠移入 Archive 并附验证日期与证据链接。按类别与需求组织条目，标注是否需信用卡、数据是否用于训练等条件。
+聚合 132 条免费 LLM API 与编码代理优惠条目（127 条免信用卡、148 个免费模型、91 条 OpenAI 兼容），按编码代理/免费 API/试用/聚合器等类别组织。每条目通过探针对照厂商 API 或定价页每周验证两次，附带验证日期、证据链接、是否需信用卡与数据训练提示标注；失效条目移入归档。内容自更新，配套网站与模型指数页。维护者为个人仓库所有者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条优惠每周由探测流水线验证两次并链接证据
-- 130 个优惠中 125 个无需信用卡，89 个 OpenAI 兼容
-- 143 个免费模型索引，含能力评分对比图表
-- 按需求维度分类：免费 API、单 key 多模型、免账号等
+- 132 条优惠条目每周两次探针验证，验证日期链接证据
+- 148 个免费模型家族索引与 Artificial Analysis 评分图表
+- 按需求分类检索：免费 API、单键多模型、免注册、免卡试用
+- 提供接入 Claude Code/Codex CLI 免费通道的路由配置
 
 ## 适用场景
 
-- 为编程 Agent 找可免费用且无需绑卡的模型接入点
-- 对比各厂商免费档的模型与额度条件
-- 查询某免费模型在哪些服务商处可用
+- 找免费额度的 LLM API 接入自己的编码代理
+- 比较哪些厂商对特定模型提供免费访问
+- 了解各家免费方案是否需要信用卡、数据是否用于训练
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L1: awesome-free-ai-coding — 130 live offers, 125 need no card, 143 free models, 89 OpenAI-compatible; every offer probe
-> L66: ## 📋 The list
-> L70: ### 🤖 Coding agents & CLIs
+> L1: awesome-free-ai-coding — 132 live offers, 127 need no card, 148 free models, 91 OpenAI-compatible; every offer probe
+> L9: > Verified dates cover the offer. A listed model can still fail in your client. Live probes check every row against 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `ee3abbc2c870` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c5e89d01715c` · [字段定义](../../DATASET.md)*

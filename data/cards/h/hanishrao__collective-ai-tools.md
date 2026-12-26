@@ -2,9 +2,9 @@
 
 ⭐ 277 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hanishrao/collective-ai-tools) · [官网](https://collectiveai.tools/) · 组织维护
 
-**AI 工具与资源精选目录：帮开发者一站检索生态工具**
+**面向开发者与研究者的人工智能工具资源清单站**
 
-一个开源社区维护的 AI 工具与资源精选清单（collectiveai.tools）：按类别（3D、农业、应用构建、艺术、语音、头像、浏览器等）分节收录工具条目，每条附一句话描述与 #free/#freemium/#paid/#opensource 定价标签，可通过标签在站内检索过滤。社区通过 Pull Request 与贡献指南协作扩充条目，仓库含许可证、贡献者等元信息。内容为外部工具的链接式索引，本身不提供模型或运行时。
+collectiveai.tools 是一个开源社区维护的 AI 工具与资源聚合清单，按 3D、农业、应用构建器、艺术、音频与语音、头像等领域分类组织条目，每条附简述与定价标签（#free/#freemium/#paid/#opensource），搜索时可用这些标签过滤。条目收录外部产品与服务，社区通过 Pull Request 贡献新条目，仓库提供贡献指南并接受 Hacktoberfest 类贡献活动标注。清单条目包含部分 MCP 服务器类工具。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 按类别组织的精选 AI 工具清单，含定价标签
-- 支持 #free/#freemium/#paid/#opensource 标签过滤
-- 社区协作维护，接受 PR 补充条目
+- 按领域分类的 AI 工具清单（3D、农业、App Builder、艺术、音频等）
+- 条目带定价标签，搜索时可用 #free/#paid/#opensource 等过滤
+- 通过 Pull Request 开放贡献，附贡献指南
+- 收录部分 MCP 服务器类工具条目
 
 ## 适用场景
 
-- 按定价或开源属性筛选某领域的 AI 工具
-- 浏览 3D 生成、语音转写等类别的工具生态
-- 向社区贡献新的 AI 工具条目
+- 按领域和定价标签查找可用的 AI 工具
+- 向清单提交新的 AI 工具条目参与开源贡献
+- 寻找支持 MCP 协议的服务器类工具
 
 ## 场景标签
 
-`精选清单` `语音识别` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L5: > Explore a curated selection of AI tools and resources.
 > L6: We're thrilled to invite you to this our open-source community dedicated in creating a comprehensive collection of t
-> L33: ## 3D
+> L25: Use these hashtags in search to filter out the tools
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a458ece0301a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `20630bd2ba12` · [字段定义](../../DATASET.md)*

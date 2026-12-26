@@ -2,9 +2,9 @@
 
 ⭐ 98 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zou172866/Antigravity-agy-cmd) · 个人维护 · 中文 README
 
-**给 Google Antigravity 加守门与自动路由的插件**
+**给 Antigravity 桌面/IDE 用的护栏与自动路由插件**
 
-面向 Google Antigravity Desktop/IDE 的守护栏与自动路由插件：按任务规模路由（小改动直通、≥3 文件先出计划等批准），Stop 钩子自动重试失败的测试/构建直至通过或达上限，反捷径完整性守卫拦截假绿测试遮蔽、削弱断言、桩实现等行为，读-only Plan Mode 下阻止绕过，免费档默认屏蔽付费命令，卡壳时切换只读诊断或派发 Boost 子代理，右侧 Sidecar 面板提供实时控制与面板内更新（Ed25519/SHA-256 校验）。需 Node.js 20+ 与 Antigravity Desktop。
+面向 Google Antigravity Desktop/IDE 的插件：按任务规模路由（小改动直通、3+ 文件先出计划待批准），Stop-hook 在测试失败时阻止提前停止并自动重试，本地确定性钩子拦截假绿测试、削弱断言、占位桩和零编辑假完成，免费档屏蔽付费命令并阻止绕过 Plan Mode 写盘；对反复失败切换到只读诊断或 Boost 子代理，提供右侧 Auto-Router 面板管理重试上限、账户档位与检查命令。需 Node.js 20+，提供一键安装脚本、离线 ZIP、Git clone 与可选独立 MCP 服务。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Stop 钩子自动重试：测试失败阻止提前停止直至修绿或达上限
-- 反捷径完整性守卫：拦截 `|| true` 假绿、削弱断言、零编辑假完成
-- 按范围路由：小任务直通、3+ 文件先计划、批量/多模块任务匹配原生工作流
-- 可选独立 MCP stdio 服务器供外部 MCP 客户端使用
+- Stop-hook 自动重试：测试不过阻止提前停止，重试上限可配（1–50 或无限）
+- 零额本地完整性守卫：拦截 || true 等假绿测试与断言削弱
+- 范围感知路由：小任务直通，3+ 文件先计划待批准
+- 免费档保护：屏蔽付费命令、阻止 exit_plan_mode 绕过
 
 ## 适用场景
 
-- 防止编码 agent 在测试未过时宣布完成
-- 免费档账户避免误触付费命令消耗额度
-- 多模块大改动前强制生成计划并等待批准
-- 重复失败时自动切换只读诊断或 Boost 子代理排查
+- 让编码 agent 修完 bug 并在测试变绿前不提前收工
+- 免费档 Antigravity 用户防止误触付费命令
+- 拦截 agent 假绿测试、削弱断言等取巧行为
+- 多模块大批量改动按计划与批准后启动 swarm 工作流
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: **Guardrail & auto-router plugin for Google Antigravity Desktop / IDE: never stop on failing tests · fresh-perspecti
-> L22: Requires **Google Antigravity Desktop** and **Node.js 20+** (no Python). Run the pinned one-liner (verifies `SHA256
-> L73: Coding agents still announce "all done" on red tests, mask failures with `|| true` or weakened assertions, skip app
+> L75: - **Scope-aware routing**: small edits run straight through; ≥3 files or risky changes wait for a plan; batch and m
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `891847ea555e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a37276862d82` · [字段定义](../../DATASET.md)*

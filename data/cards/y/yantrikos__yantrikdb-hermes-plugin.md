@@ -2,9 +2,9 @@
 
 ⭐ 103 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yantrikos/yantrikdb-hermes-plugin) · [官网](https://yantrikdb.com) · 个人维护
 
-**为 Hermes Agent 提供自维护记忆的 YantrikDB 插件**
+**为 Hermes Agent 提供自维护记忆的插件**
 
-以独立插件形式发布的 YantrikDB 记忆引擎，作为 NousResearch Hermes Agent 的 memory provider：提供去重规范化、矛盾追踪、带 why_retrieved 原因的可解释召回、自调优排序与主动清理。v0.2.0 起默认进程内嵌入模式，pip 安装即可、无需独立服务端与 GPU；支持 HTTP 后端用于 HA 集群。本仓库即规范分发渠道，上游维护者建议新 memory provider 以独立插件形式存在。含 gap→task→agenda 的自导向循环与带签名的可挂载知识包。
+将 YantrikDB 引擎作为 Hermes Agent 的记忆 provider 以独立插件分发：内嵌模式默认（pip 安装即用，无独立服务器），提供记忆规范去重、矛盾追踪与解决、带 why_retrieved 解释的召回、时序上下文图与生命周期管理（提升/降级/取代）、自调优召回强化，以及 gap→task→agenda 的自导向循环。通过 on_pre_compress 钩子在压缩前注入高显著度记忆以保留长期约束。支持 owner 命名空间隔离、共享群组空间、签名知识包挂载、舰队视图与 HTTP 后端集群部署；工具面分 core/full 两档控制每轮 token 开销。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 矛盾追踪（conflicts()/resolve_conflict()）与逐条 why_retrieved 可解释召回
-- 进程内嵌入模式默认，pip 安装即用、无服务端/token/GPU
-- 自导向循环：记忆自行发现缺口、排队任务、向 agent 递交 agenda（v0.10.0 起默认开启）
-- 签名知识包（pack）挂载/卸载，以及多 agent 共享命名空间与只读 fleet view
+- 可复现召回基准（recall@k / MRR / answer-containment）由 CI 守护
+- 矛盾追踪 conflicts()/resolve_conflict() 与逐条结果的 why_retrieved 解释
+- 自导向循环：记忆自行发现知识缺口、排队任务并交付议程（可配置关闭）
+- 签名知识包挂载/卸载，嵌入空间不匹配时拒绝挂载
 
 ## 适用场景
 
-- 让长会话 agent 的约束在上下文压缩时不丢失
-- 多人共用一个 bot 时按 owner 隔离各自的记忆命名空间
-- 24/7 运行的 Telegram/Discord agent 按节奏自动执行记忆整合
-- 以只读方式观测一支 agent 舰队的活动与任务
+- 为长期运行的 Hermes 编码 agent 保留跨轮次的约束不被压缩丢弃
+- 多人共用一个 agent（群聊/家庭 bot）时按 owner 隔离记忆命名空间
+- 运行多 agent 舰队并共享显式写入的记忆
+- 以可挂载知识包为特定任务临时注入专业知识与规则
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L14: > **YantrikDB as a memory provider for Hermes Agent.** Self-maintaining memory — canonicalizes duplicates, surfaces
-> L30: Not using Hermes? The same engine ships as an MCP server (yantrikdb-mcp) for Claude Code, Cursor, and other MCP-cap
+> L16: This repository **is** the canonical distribution. Per Hermes maintainer guidance, new memory providers aren't bein
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `ccc7dfc950a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4ed626762c3b` · [字段定义](../../DATASET.md)*

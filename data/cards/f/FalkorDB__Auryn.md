@@ -2,9 +2,9 @@
 
 ⭐ 485 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FalkorDB/Auryn) · [官网](https://falkordb.com/products/codegraph-auryn) · 组织维护
 
-**把代码库变成 FalkorDB 代码图谱，供编码 agent 经 MCP 查询**
+**把代码库构建为 FalkorDB 代码图谱，供编码 agent 通过 MCP 查询**
 
-Auryn 将代码库解析为存储在 FalkorDB 中的代码图谱，节点为函数、类型、表和端点，边为 CALLS、EXTENDS、READS/WRITES、DEPENDS_ON 等关系。编码 agent 通过 MCP 工具（locate、related、path_between、run_cypher 等）遍历图谱，获得带文件与行号引用的结构性答案。支持 18 种语言加 SQL/Oracle schema 的自动检测解析，Python/C#/Rust 等 7 类语言有深度语义分析。提供增量重同步、本地语义搜索、测试影响选择（coverage/tests-for）等机制。以 pip 包和 Claude Code/Antigravity 插件分发，解析与嵌入默认在本地运行。
+Auryn 将任意代码库解析为存放在 FalkorDB 中的代码图谱，节点覆盖函数、类型、表与端点，边包含 CALLS/EXTENDS/READS/WRITES 等关系。编码 agent 通过 MCP 工具（locate、related、path_between、run_cypher 等）遍历图谱，回答带文件与行号引用；支持增量重同步、语义向量搜索与跨仓库引用，覆盖 18 种语言加 SQL。解析在本地运行，图谱数据保存在本机或用户自建的服务器。通过 pip 安装，`auryn install` 可向检测到的 agent 注册 MCP 服务器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Auryn 将代码库解析为存储在 FalkorDB 中的代码图谱，节点为函�
 
 ## 能力要点
 
-- 代码图谱存于 FalkorDB，agent 经 MCP 以只读 Cypher 查询并引用 file:line
-- 18 种语言 + SQL/Oracle schema 自动检测，跨语言路径追踪（如 TS→C#→PL/SQL）
-- 增量重同步：仅重解析变更文件及其影响代码
-- auryn tests-for 按 COVERS 边输出 diff 所需测试
+- MCP 服务器向 Claude Code、Codex、Cursor 等 agent 注册，供其查询代码图谱
+- 调用关系、变更影响、端点到表的路径查询均带文件与行号引用
+- 18 种语言统一节点/边模型，单条查询可跨语言追踪
+- 增量重同步只重解析变更文件；测试影响分析可选出 diff 所需测试
 
 ## 适用场景
 
-- 回答"谁调用这个函数""改这个签名会影响什么"类结构问题
-- 跨仓库、跨语言追踪一次请求的完整调用路径
-- 评估一次改动的影响面（blast radius）与传递闭包
-- 在 PR 上只运行改动所需的测试
+- 让编码 agent 回答'谁调用了这个函数'、'改动会影响什么'这类结构问题
+- 跨仓库、跨语言追踪一次请求从 UI 到数据库的完整路径
+- 在提交时增量更新图谱并只运行 diff 所需的测试
 
 ## 场景标签
 
-`知识图谱` `语义搜索` · 领域:知识与检索
+`知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: Auryn turns any codebase into a queryable codegraph in FalkorDB.
-> L6: Your agent traverses it over MCP and answers from real structure, with file and line citations, instead of grepping 
+> L38:     A -- MCP tools --> M[Auryn]
 > L45: 3. **Query.** Your agent traverses it through MCP and cites file and line for every claim.
+> L82: This asks for a FalkorDB backend, **local** (bundled server, starts on demand) or **remote** (host, port, credentia
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `14525ff277e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d785fb1cdc50` · [字段定义](../../DATASET.md)*

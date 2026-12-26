@@ -2,9 +2,9 @@
 
 ⭐ 172 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
-**用语音指挥 Mac 操作的开源屏幕与语音代理**
+**语音操控 Mac 的开源桌面 agent，可复用已有 Claude/ChatGPT 订阅**
 
-运行于 Apple silicon Mac 的开源桌面代理：用户以语音下达指令，本机语音模型把语音转成文本，代理读取屏幕、移动指针、点击和输入，并检查操作是否完成。思考能力复用用户已有的 Claude 或 ChatGPT 订阅（通过 Claude Code / Codex CLI），也可用 API key 或本地模型。应用约 32 MB，自动更新，提供历史记录、任务列表、快捷词、后台操作开关等功能。需要 macOS 14+、Apple silicon；语音模型约 481 MB 会在首次使用时下载。
+Rust 编写的 macOS 语音控制 agent：本地语音模型（Cohere Transcribe Nano）把语音转为文字，屏幕截图与操作交给用户已有的 Claude Code（需付费 Claude 计划）执行点击、打字、验证等任务；本地模型无需云端也可执行打开应用等简单指令。要求 Apple silicon、macOS 14+。限制：只支持语音输入、需付费 Claude 计划、任务会计入订阅额度、操作可能出错。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本机语音转写（Cohere Transcribe Nano，14 种语言），可配置 Parakeet（25 种语言）
-- 复用 Claude/ChatGPT 订阅驱动，无需另付 API 费用；也支持 ollama/lmstudio/vllm/openai-compatible 本地模型
-- 查看屏幕、点击、输入并验证执行结果；支持长任务分步列表与失败报告
-- 自定义快捷词与词汇学习（"learn Supabase"）
+- 本地语音识别，语音数据不离开 Mac
+- 通过用户自己的 Claude Code/ChatGPT 计划驱动，无额外积分计费
+- 支付等敏感操作需用户显式确认，Esc 两次可 50ms 内停止
+- 任务完成需应用界面验证（文本已填入、标签页已关闭）
 
 ## 适用场景
 
-- 动口不动手地让 Mac 回邮件、切标签页、截图
-- 把口头长请求拆成清单逐步完成
-- 用自己的订阅计划驱动桌面自动化代理
+- 语音让 Mac 打开应用、滚动、点击按钮
+- 说一句话让 agent 逐步完成多步任务（订票+写日程+发消息）
+- 需要语音数据留在本地的隐私敏感用户
+- 不想按用量付费、想复用已有订阅的 Mac 用户
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: Dardo is an open-source agent for your computer that you talk to. It hears you
-> L8: with a speech model on your own Mac, and it thinks with the Claude or ChatGPT
-> L181: There is nothing to choose. Claude Code with Sonnet 5.6 thinks and talks with
+> L21: Dardo is an open-source agent for your computer that you talk to. It hears you with a speech model on your own Mac,
+> L123: |🧠 **Thinks**|Claude Sonnet 5.6, through your own Claude Code. It writes the whole way at once, a line for each st
+> L177: You need a Mac with Apple silicon, macOS 14 or later, and a paid Claude plan: Pro or more.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9f3a2ed71a09` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e2a7ed94f569` · [字段定义](../../DATASET.md)*

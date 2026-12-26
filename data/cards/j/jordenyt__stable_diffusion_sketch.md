@@ -2,15 +2,15 @@
 
 ⭐ 131 · Java · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/jordenyt/stable_diffusion_sketch) · 个人维护
 
-**安卓绘图客户端：连接自己的 ComfyUI 生成 AI 图像**
+**Android 平板/手机上的绘图转 AI 图像客户端，连接自建 ComfyUI**
 
-一款 Android 应用，用户在手机/平板上手绘草图，通过 ComfyUI Restful API Gateway（ComfyuiGW）提交到自建 ComfyUI 服务器生成图像。应用本身不嵌入任何 Stable Diffusion 后端，仅从网关拉取已发布的工作流模式（txt2img/img2img/inpainting），填充提示词、草图、遮罩等占位参数后提交任务并轮询进度、取回结果。支持参考图引导、LoRA 选择器、批量生成、AI 提示词扩写工作流，以及设置页的网关地址与后端服务控制。前置条件为服务器上运行 ComfyUI 与 ComfyuiGW，Android 8.0 及以上；提供 APK 下载与源码构建。
+一款 Android 客户端应用：用户在画布上手绘草图，应用通过 ComfyUI Restful API Gateway（ComfyuiGW）调用已发布的 ComfyUI 工作流，支持 txt2img、img2img、inpainting、参考图生成、放大与视频等模式，以及由网关工作流驱动的 prompt 扩写/改写。应用本身不内嵌任何 Stable Diffusion 后端，仅向网关提交任务并轮询结果；参数可按 Workflow/Server/App/Override/Runtime 五级配置。提供 APK 下载，也可从源码构建；依赖服务器上运行的 ComfyUI 与 ComfyuiGW。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 手绘草图转 AI 图像：支持 txt2img、img2img、inpainting、参考图引导、放大与视频等工作流
-- 通过 ComfyuiGW 网关接入任意已发布的 ComfyUI 工作流，应用不内嵌推理后端
-- AI Prompt 功能可调用网关上的文本/视觉工作流扩写或改写提示词
-- 多层级参数覆盖：工作流 JSON、服务器默认、应用设置与逐次运行覆盖，含可搜索 LoRA 选择器
+- 通过 ComfyuiGW 网关调用已发布工作流，支持 txt2img/img2img/inpainting/参考图/放大/视频
+- 手绘画布（笔刷、橡皮、取色器、撤销重做、捏合缩放），草图经 $sketch/$mask 占位符合成进工作流
+- AI Prompt：调用网关上的 caption/prompt enhancer 工作流扩写提示词
+- 参数五级配置（Workflow/Server/App Defaults/Mode Override/Runtime Override），带可搜索 LoRA 选择器
 
 ## 适用场景
 
-- 在手机或平板上画画并用自建 ComfyUI 服务器生成图像
-- 对草图做 inpainting 修补或以参考图引导生成
-- 在同一网关下切换多种已发布的 ComfyUI 工作流和 LoRA
+- 在平板上画草图并生成 AI 图像
+- 把手机相册/相机图片作为底图做 img2img 或修补
+- 局域网或远程（端口转发/DDNS）连接自己的 ComfyUI 服务器
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `61ea4f1c5560` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `743ccf5d0d70` · [字段定义](../../DATASET.md)*

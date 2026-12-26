@@ -2,9 +2,9 @@
 
 ⭐ 96 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Mantux775/NVAI-open) · [官网](https://github.com/Mantux775/NVAI-open/releases) · 个人维护
 
-**本地运行的多模态生成工作室：图像/视频/语音/音乐/3D**
+**本地运行的工作室应用：在个人电脑上生成图像、有声视频、语音、音乐与 3D 模型**
 
-在个人电脑上本地运行的创作工作室，覆盖图像、带声音视频、旁白语音、音乐与 3D 模型生成，全部在本地显卡上执行，无云端依赖。界面仿视频编辑器（素材/预览/时间线），通过角色卡保持人物跨镜头一致。支持 FLUX、LTX-2.5、Qwen-Image、TRELLIS.2 等模型，按需自动下载模型文件；提供 MCP 接口供 Claude Code 等代理调用。提供 Windows 安装包与 macOS Apple Silicon 签名包，MIT 许可。
+MIT 许可的桌面应用（Windows 安装包与 macOS Apple Silicon 签名包），提供类视频编辑器界面（媒体库、预览、时间线），支持从场景构建整段视频、照片转动画电影、肖像说话、唱歌合成、LoRA 管理、音频分离与修复、图像转 GLB 3D 模型等功能。底层调用 FLUX 3、Qwen-Image、LTX-2.5、TRELLIS.2、MiniMax H3 等模型，全部在本地显卡上运行；另通过 MCP 暴露接口供 Claude Code、Cursor 等 agent 生成资产。README 注明无内置内容过滤，用户对产出负责。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 模型依赖 | local-ok | 支持本地模型 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 图像、带声视频、语音、音乐、3D 模型全本地生成
-- 角色卡（character sheet）保持人物跨场景一致
-- 按需下载模型，显示大小、许可与耗时
-- MCP 接口供 Claude Code/Cursor 等 agent 生成资产
+- 场景式视频构建、剪辑与显卡编码导出，角色卡保持跨镜头一致性
+- 本地生成图像（FLUX 3、Qwen-Image 等）、有声视频（LTX-2.5）、22 种语言语音与音乐
+- 支持通过 MCP 让 Claude Code、Cursor 等 agent 直接创建资产
+- 支持 LoRA 读取、图像修复、音频分离/取证与 TRELLIS.2 图像转 3D
 
 ## 适用场景
 
-- 在自己电脑上从照片制作带旁白与音乐的动画短片
-- 批量生成人物/道具/载具一致的分镜图像与视频
-- 老照片修复、上色与音频分离、降噪处理
-- 让 AI agent 通过 MCP 在项目中自动生成素材
+- 在我的 PC/Mac 上离线制作带旁白和配乐的动画短片
+- 把照片做成会说话的肖像或用我自己的声音重唱一首歌
+- 为 Unity/Blender 从图片生成带纹理的 3D 模型
+- 让 Claude Code 或 Cursor 在做项目时通过 MCP 直接生成素材
 
 ## 场景标签
 
-`图像生成` `视频生成` `多模态` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  Privacy first: a studio for films, images, voices, music and 3D models that runs on your own computer.
 > L33: - **Studio:** build a whole video from scenes, cut it and export it with your graphics card's encoder.
-> L46: - **AI agents:** Claude Code, WorkBuddy, Cursor and other agents create your assets over MCP while they work on you
+> L47: - **AI agents:** Claude Code, WorkBuddy, Cursor and other agents create your assets over MCP while they work on you
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a4db785bf23b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `df0b1c133fe0` · [字段定义](../../DATASET.md)*

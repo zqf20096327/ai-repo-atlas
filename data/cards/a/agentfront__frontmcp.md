@@ -2,9 +2,9 @@
 
 ⭐ 155 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agentfront/frontmcp) · [官网](https://frontmcp.dev) · 组织维护
 
-**TypeScript MCP 服务器框架：让开发者构建带鉴权的工具服务**
+**用 TypeScript 构建 MCP 服务器的框架**
 
-FrontMCP 是用于构建 MCP（Model Context Protocol）服务器的 TypeScript 框架：开发者以带 Zod schema 的类型化类编写 tools、resources 和 prompts，框架负责传输、依赖注入、会话、认证与执行流程，同一服务器可在本地与生产环境运行。支持 Node.js、Vercel、AWS Lambda 与 Cloudflare Workers 部署，协议支持 MCP 2026-07-28 无状态修订版及更早版本。提供 CLI（create/init/dev/build/test/inspector）、E2E 测试框架、OpenAPI 适配器及官方插件（缓存、会话记忆、人工审批门、仪表盘等）。
+FrontMCP 是面向 MCP 服务器的 TypeScript 框架：开发者以类型化类和 Zod schema 编写 tools、resources、prompts，框架通过 Model Context Protocol 提供服务，内置依赖注入、认证、测试、agents 与后台任务。支持部署到 Node.js、Vercel、AWS Lambda 与 Cloudflare Workers，实现 MCP 2026-07-28 无状态修订版及更早版本。通过 npx CLI 脚手架创建项目，包体系按 exact versions 互相同版本对齐，以 Apache-2.0 许可发布。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ FrontMCP 是用于构建 MCP（Model Context Protocol）服务器的 TypeScript 
 
 ## 能力要点
 
-- 以类型化类 + Zod schema 编写 MCP tools/resources/prompts
-- 内置 OAuth/JWKS/DCR 认证、E2E 测试框架与依赖注入
-- 同一服务器可部署到 Node、Vercel、AWS Lambda、Cloudflare Workers
-- 官方插件体系：缓存、会话记忆、人工审批门、Web 仪表盘等
+- 以类型化类与 Zod schema 编写工具，框架处理传输、DI、会话与认证
+- 支持 Node.js、Vercel、AWS Lambda、Cloudflare Workers 多目标部署
+- 提供 CLI（create/init/dev/build/test/inspector）与浏览器 Playground
+- 官方插件覆盖缓存、审批门、OpenAPI 转工具、WebMCP 等
 
 ## 适用场景
 
-- 为 LLM 客户端构建带鉴权与后台任务的 MCP 工具服务器
-- 从 OpenAPI 规范生成 MCP 工具暴露现有后端 API
-- 在 Cloudflare Workers 等边缘运行时部署无状态 MCP 服务器
-- 为 MCP 服务器编写端到端测试
+- 为 Claude 类客户端搭建带认证与后台任务的 MCP 工具服务器
+- 从 OpenAPI 规范生成 MCP 工具
+- 在边缘运行时（Cloudflare Workers）部署 MCP 服务
+- 为团队工具库统一加测试、速率限制与人工审批门
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ FrontMCP 是用于构建 MCP（Model Context Protocol）服务器的 TypeScript 
 ## 证据(README 行号)
 
 > L18: **FrontMCP is the TypeScript framework for MCP servers.** You write tools, resources and prompts as typed classes w
-> L33: ## Start
-> L60: Install `frontmcp` (CLI) and `@frontmcp/sdk`. The rest is pulled in for you, or opt-in. Keep every `@frontmcp/*` pa
+> L42: ## How it compares
+> L66: |`frontmcp`|CLI: `create`, `init`, `dev`, `build`, `test`, `inspector`|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b5e38e6d7340` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `307a0e466b81` · [字段定义](../../DATASET.md)*

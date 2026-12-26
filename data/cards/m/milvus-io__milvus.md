@@ -1,10 +1,10 @@
 # milvus-io/milvus
 
-⭐ 46,955 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护
+⭐ 46,955 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护 · 中文 README
 
-**面向 AI 应用的分布式向量数据库，支持十亿级向量检索**
+**面向开发者的分布式向量数据库：存储与检索大规模向量**
 
-以 Go/C++ 编写的开源向量数据库，为文本、图像、多模态等非结构化数据的向量近邻检索提供存储与查询。提供 Standalone 单机、分布式与 Milvus Lite（pip 内嵌）三种部署形态；支持 HNSW、IVF、DiskANN 等多种索引、稀疏向量与 BM25 全文检索、混合搜索、元数据过滤、多租户隔离、RBAC/TLS 认证。通过 pymilvus SDK 接入，与 LangChain、LlamaIndex 等工具集成；由 LF AI & Data 基金会托管，Apache 2.0 许可，Zilliz 提供托管云服务。
+用 Go 和 C++ 编写的云原生向量数据库，支持分布式与单机（Standalone）部署，另有通过 pip 安装的轻量版 Milvus Lite。核心能力是向量 ANN 检索：支持 HNSW、IVF、FLAT、SCANN、DiskANN 等索引类型、GPU 索引（CAGRA）、标量元数据过滤、BM25 全文检索与稀疏/稠密混合检索，并提供用户认证、TLS、RBAC。通过 pymilvus SDK 接入，生态集成 LangChain、LlamaIndex 等，配套 Attu 图形管理工具与 Prometheus/Grafana 监控。项目归 LF AI & Data 基金会，Apache 2.0 许可，Zilliz 为主要贡献者并提供托管云服务。
 
 ## 筛选速览
 
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 支持分布式、K8s 原生部署与 Standalone/Milvus Lite 单机形态
-- 支持 HNSW/IVF/DiskANN/CAGRA GPU 索引与 CPU/GPU 硬件加速
-- 原生支持 BM25 全文检索与 SPLADE/BGE-M3 稀疏向量的混合搜索
+- 支持 HNSW/IVF/SCANN/DiskANN 等多种向量索引与 GPU 索引（CAGRA）
+- 分布式架构支持计算存储分离、横向扩展与 K8s 部署，另有 Standalone 与 pip 安装的 Milvus Lite
+- 原生支持 BM25 全文检索与 SPLADE/BGE-M3 稀疏向量，可做混合检索与重排
 - 提供用户认证、TLS 加密与 RBAC 访问控制
 
 ## 适用场景
 
-- 为 RAG 应用搭建向量存储与语义检索后端
-- 构建文本/图像搜索与推荐系统
-- 十亿级向量规模下做高并发向量检索服务
-- 多租户场景下统一管理向量数据与访问权限
+- 为 RAG 应用搭建向量存储与检索层
+- 构建文本/图像语义搜索系统
+- 搭建推荐系统
+- 亿级向量的分布式相似度检索服务
 
 ## 场景标签
 
-`向量数据库` `语义搜索` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: 🐦 Milvus is a high-performance vector database built for scale. It powers AI applications by efficiently organizing
-> L75: Milvus is designed to handle vector search at scale. It stores vectors, which are learned representations of unstru
 > L134:  Milvus integrates with a comprehensive suite of AI development tools, such as LangChain, LlamaIndex, OpenAI and H
+> L92: Milvus is trusted by AI developers to build applications such as text and image search, Retrieval-Augmented Generat
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `49792b553423` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dd8a076b3b12` · [字段定义](../../DATASET.md)*

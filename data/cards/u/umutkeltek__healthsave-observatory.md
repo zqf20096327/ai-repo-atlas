@@ -2,9 +2,9 @@
 
 ⭐ 117 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/umutkeltek/healthsave-observatory) · [官网](https://healthsave.app/for/self-hosters/?utm_source=github-observatory) · 个人维护
 
-**自托管健康数据观测台：同步 Apple Health 到自有服务器**
+**自托管健康数据观测站：聚合穿戴数据到本地数据库并提供仪表盘**
 
-自托管健康数据聚合平台：通过 iPhone/Android 配套 App、可穿戴直连插件与 Garmin/Samsung 文件导入，把多来源健康数据写入自服务器上的 TimescaleDB 单一记录，且各设备数据不混算。以本地统计（趋势、离群值、信号关联、恢复分数）计算发现，无需 AI 模型；提供 Web 仪表盘、REST API、Grafana 与 MQTT/Home Assistant 输出，默认拒绝外发数据。AI 仅作可选层：Ollama 本地模型生成每周简报，或经 MCP 以只读方式接入 Claude 客户端。基础功能免费，App 全历史自动同步需一次性购买 Pro，另有付费托管备份计划。
+面向在自有服务器上管理个人健康数据的用户：从 HealthSave iPhone 应用、Health Connect、穿戴设备插件及 Garmin/Samsung 文件导入接收数据，写入规范的 TimescaleDB 记录；以纯统计计算趋势、离群值与信号关联，不做人群对比、不合并多设备读数。提供 Web 仪表盘、REST API、Grafana 面板与 Home Assistant MQTT 传感器，默认拒绝对外出站流量，无云端账号；核心免费，提供付费备份托管计划与可选的本地 LLM 周报。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 多来源健康数据写入 TimescaleDB，按设备分列记录
-- 发现由本地统计计算得出，不依赖 AI 模型
-- 可选 Ollama 本地模型生成周报，云模型仅在用户开启后接收派生结果
-- 经 MCP 以只读方式接入 Claude Code / Claude Desktop
+- 本地优先架构：数据存于自有 PostgreSQL/TimescaleDB，无云服务依赖
+- 多数据源接入：Apple Health、Health Connect、Whoop/Amazfit 插件、Garmin/Samsung 文件导入、血检 CSV/PDF、基因数据
+- 输出通道：Web 仪表盘、REST API、Grafana、MQTT/Home Assistant、只读 MCP 连接器
+- 发现由普通统计计算生成，无需 AI 模型
 
 ## 适用场景
 
-- 把 Apple Health 等可穿戴数据集中到自家服务器长期保存
-- 在 Home Assistant 或 Grafana 中查看健康传感器与图表
-- 用自己的本地或云端 AI 查询个人健康记录
+- 在 Home Assistant 中展示 Apple Health 传感器数据
+- 用 Grafana 对个人健康指标自建 SQL 图表
+- 把多来源健康数据合并为单一本地记录并导出 CSV/JSON
 
 ## 场景标签
 
- · 领域:个人健康数据管理/自托管
+ · 领域:个人健康数据管理/自托管服务
 
 ## 证据(README 行号)
 
 > L5:  HealthSave Observatory receives Apple Health data from the HealthSave iPhone app and stores it in PostgreSQL on you
 > L149: - **A weekly brief, if you want one.** A local model (Ollama) can summarize findings that were already computed. A
-> L155: The API stores every reading with the device it came from. The worker computes findings with plain statistics: tre
+> L153:  How it works: the HealthSave iPhone app and other wearables and files send data to the API on your server. The AP
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ba4aec7c81f2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a927006701dd` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 153,033 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Comfy-Org/ComfyUI) · [官网](https://www.comfy.org/) · 组织维护
 
-**面向视觉创作者的节点式扩散模型生成引擎与后端**
+**节点图界面的扩散模型运行引擎，本地生成图像/视频/音频/3D**
 
-以节点图界面组织的 AI 内容生成引擎，用户通过搭建工作流生成图像、视频、音频与 3D 模型，无需写代码。原生支持大量开源扩散类模型（图像、编辑、视频、音频、3D、文本生成），内置 inpainting、放大、分割、深度估计等工具，工作流可存为 JSON 并可从生成文件反向恢复。提供桌面安装包、便携版、CLI、云服务与企业版；核心可完全离线运行，自定义节点经 ComfyUI-Manager 安装。
+以图/节点界面构建 AI 生成工作流的引擎与后端：无需写代码即可搭建图像、视频、音频、3D 与文本生成流程，支持加载 checkpoint、LoRA、ControlNet 等模型格式，工作流以 JSON 保存，生成的媒体文件可反向还原完整工作流。针对本地消费级硬件做异步权重流式与显存管理，可在 4GB 显存环境运行大型开源模型；核心可完全离线运行，通过 ComfyUI-Manager 扩展自定义节点，并提供桌面安装包、CLI、云端与企业版等多种形态。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -27,17 +27,17 @@
 
 ## 能力要点
 
-- 节点图方式构建与复用图像/视频/音频/3D/文本工作流
-- 原生支持 Stable Diffusion、Flux、Wan、Hunyuan 等多类开源模型
-- 支持低至 4GB VRAM + 8GB RAM 的本地运行（异步权重流式加载）
-- 工作流可保存为 JSON，可拖入生成文件恢复完整工作流
+- 节点图构建图像/视频/音频/3D/文本生成工作流，无需代码
+- 异步权重流式与显存管理，声称可在 4GB VRAM+8GB RAM 运行大型开源模型
+- 生成的媒体文件可拖回画布还原完整工作流（含种子）
+- 可通过 --offline 完全离线运行，支持自定义节点扩展
 
 ## 适用场景
 
-- 本地用节点工作流生成与编辑图像、视频、音频
-- 把工作流通过 API 端点接入生产管线
-- 在没有本地硬件的情况下使用云端运行生成任务
-- 通过自定义节点扩展功能并复用社区工作流模板
+- 本地用开源扩散模型生成和编辑图像与视频
+- 把生成工作流部署为 API 端点接入生产流水线
+- 在低显存消费级硬件上运行大型生成模型
+- 通过 ComfyUI-Manager 安装社区自定义节点扩展功能
 
 ## 场景标签
 
@@ -46,8 +46,8 @@
 ## 证据(README 行号)
 
 > L14: ComfyUI is the AI creation engine for visual professionals who demand control over every model, every parameter, an
-> L26: - A visual node graph for building and reusing image, video, audio, 3D, and text workflows without code.
-> L28:  - Image generation: Stable Diffusion 1.5, SDXL, SD3.5, Flux.1, Flux.2, Qwen Image, Z-Image, Hunyuan Image 2.1, HiD
+> L17: - It is by far the most optimized inference engine for diffusion models in the world with a focus on local consumer
+> L37: - Efficient local execution with asynchronous queueing, partial graph re-execution, smart VRAM and RAM management, 
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ffcbe484725e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eea442e3d810` · [字段定义](../../DATASET.md)*

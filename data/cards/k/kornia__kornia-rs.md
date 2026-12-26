@@ -2,9 +2,9 @@
 
 ⭐ 784 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
 
-**Rust 底层 3D/图像处理库，带 Python 绑定与 CUDA 预处理**
+**给 Rust/Python 开发者的低层 Rust 计算机视觉与图像 I/O 库**
 
-以 Rust 编写的低层计算机视觉库，提供线程安全的图像读取（支持 JPEG/PNG/TIFF/WebP 等 15 种格式）、处理（灰度、缩放、旋转、裁剪等）、相机捕获（V4L2）、光束法平差（bundle adjustment）。同一套 Image API 按 CPU/NVIDIA GPU 自动分发，通过 DLPack 与 CUDA Array Interface 零拷贝对接 PyTorch/TensorRT。通过 PyO3/Maturin 暴露部分 API 为 Python 包 kornia-rs，发布 Linux/macOS/Windows 预编译 wheel；从 sdist 安装需 Rust 工具链、C 编译器、nasm 与 cmake。
+以 Rust 编写的低层计算机视觉库，提供图像读取/写入（15 种格式）、灰度/缩放/旋转等处理操作、V4L2 相机采集、视频写入，以及仿射光束平差等几何求解。同一套 Image API 依据数据所在位置分发到 CPU 或 NVIDIA GPU；通过 DLPack 与 CUDA Array Interface 与 PyTorch、TensorRT 零拷贝互操作，并提供将 NV12 帧融合为归一化模型输入的 CUDA 预处理内核。经 PyO3/Maturin 提供 Python 绑定，wheel 覆盖 Linux/macOS/Windows；从 sdist 构建需 Rust 工具链、C 编译器、nasm 与 cmake。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 同一 Image API 在 CPU 与 NVIDIA GPU 上按数据所在位置分发
-- DLPack / __cuda_array_interface__ 与 PyTorch 零拷贝互操作
-- Preprocessor 将 resize/normalize/HWC→CHW 融合为单 CUDA kernel
-- 支持 uint16 深度图、AprilTag 检测、FAST 特征检测与仿射光束法平差
+- 同一 API 按数据驻留位置分发 CPU/CUDA 内核，无独立 GPU 类型
+- DLPack 与 __cuda_array_interface__ 与 PyTorch 零拷贝互操作
+- Preprocessor 将 resize/normalize/HWC→CHW 融合为单个 CUDA 内核
+- libjpeg-turbo 解码与 NEON/AVX2 SIMD 内核，支持自由线程 Python 构建
 
 ## 适用场景
 
-- 为机器人/实时相机流水线做 GPU 常驻的推理前预处理
-- 在 Rust 项目中做高性能图像 I/O 与处理
-- 在 Python 中以 numpy/tensor 读写 uint16 深度图与科学图像
-- 多视角相机的仿射光束法平差求解
+- 在 Rust 或 Python 中做高性能图像读写与处理
+- 搭建 GPU 常驻的实时相机→预处理→推理管线
+- 机器人/SLAM 场景中的相机标定与光束平差求解
+- 多线程 Python 服务中并行调用图像操作
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L13: The `kornia` crate is a low-level computer vision library for Rust 🦀
 > L15: Fast, thread-safe image I/O and processing with a single API that runs on the CPU or an NVIDIA GPU — the same `Imag
-> L86: pip install kornia-rs
+> L47: - 🎥 Real-time ready: V4L2 camera capture and a fused NV12/YUYV → normalized CHW CUDA kernel for inference.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6829795bd381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `63c37f1d966f` · [字段定义](../../DATASET.md)*

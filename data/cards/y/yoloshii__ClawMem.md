@@ -2,9 +2,9 @@
 
 ⭐ 215 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/yoloshii/ClawMem) · 个人维护
 
-**给 AI Agent 提供本地记忆层的工具：混合检索的持久化记忆**
+**AI Agent 的本地设备记忆层：检索、钩子与 MCP 服务器**
 
-ClawMem 是运行在本地的 Agent 记忆层，将 markdown 笔记、项目文档与会话记录写入本地 SQLite 库，提供 BM25+向量+重排序的混合检索、意图分类、语义/时间/因果多图遍历与自我演化的记忆条目。通过 Claude Code hooks、MCP server、OpenClaw 插件或 Hermes MemoryProvider 接入，多种接入路径共享同一记忆库。本地 GGUF 模型做会话观察提取，无 API key、无云依赖；Windows 原生不推荐，建议 WSL2。
+以 TypeScript/Bun 实现的本地记忆系统，将 markdown 笔记、项目文档与会话记录转为 AI 编码 Agent 的持久记忆，通过 Claude Code hooks、MCP 服务器、OpenClaw 插件或 Hermes MemoryProvider 四种方式接入，共享同一 SQLite vault。混合检索栈组合 BM25、向量搜索、RRF 融合与 cross-encoder 重排，并包含意图分类、多图遍历、自演化记忆条目、矛盾检测与生命周期管理。全本地运行，无 API key、无云依赖；Linux/macOS/WSL2 完整支持，Windows 原生不推荐。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@ ClawMem 是运行在本地的 Agent 记忆层，将 markdown 笔记、项目文�
 
 ## 能力要点
 
-- BM25+向量+RRF融合+交叉编码器重排序的混合检索
-- 通过 hooks/MCP server/OpenClaw/Hermes 插件四种方式接入，共享同一本地 SQLite 记忆库
-- 本地 GGUF 观察模型提取决策/偏好/里程碑，全程无 API key、无云依赖
-- 支持时间线导航、pin/snooze 生命周期与策略驱动归档
+- 四条接入路径（hooks/MCP/OpenClaw 插件/Hermes 插件）共享同一本地 SQLite vault
+- 混合检索：BM25 + 向量搜索 + RRF 融合 + 查询扩展 + cross-encoder 重排
+- 本地 GGUF 观察模型从会话转录中捕获决策、偏好、里程碑
+- 可选 llama-server 提供 GPU 推理，无 GPU 时 node-llama-cpp 进程内自动下载运行
 
 ## 适用场景
 
-- 让 Claude Code 会话自动获得相关历史上下文
-- 多个 Agent（Claude Code/OpenClaw/Hermes）之间共享项目记忆
-- 导入 ChatGPT/Claude.ai/Slack 对话记录建立可检索知识库
-- 跨会话生成 handoff 文档接续工作
+- 为 Claude Code 会话自动提供相关上下文与会话交接
+- 多个 Agent（Claude Code/OpenClaw/Hermes）跨运行时共享项目记忆
+- 导入 Claude Code、ChatGPT、Slack 等对话导出并做结构化事实提取
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7bebd20ed06d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `be7a2e546582` · [字段定义](../../DATASET.md)*

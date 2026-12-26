@@ -2,9 +2,9 @@
 
 ⭐ 695 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wanshuiyin/ARIS-in-AI-Offer) · 个人维护 · 中文 README
 
-**中文AI秋招的双语面试cheatsheet合集与学术主页生成展示**
+**面向 AI 秋招人群的双语面试速查手册集合（35 篇）**
 
-ARIS-in-AI-Offer 是一个面向中国 AI 校招（秋招）的双语学习资料仓库：收录 35 篇覆盖 8 大类（基础、后训练与推理、LLM 架构与系统、生成模型、多模态、Agent、具身智能等）的一手 cheat sheets，每篇为中文长文教程，含公式推导、从零实现的 PyTorch 代码和 25 道分层面试题。内容由 ARIS 的 /interview-cheatsheet 与 /render-html 工作流生成，渲染为单文件 HTML（MathJax 公式、highlight.js 代码高亮、响应式布局），可离线阅读；另含 CV 转学术主页生成器与手写长篇技术博客。
+由 ARIS /interview-cheatsheet 与 /render-html 工作流自动生成的双语（中文+英文）面试速查手册集合，覆盖 8 类共 35 个主题（基础、后训练与推理、LLM 架构与系统、生成模型、多模态、Agent、具身与世界模型）。每篇为长中文教程，含公式推导、从零实现的 PyTorch 代码与分层级（L1/L2/L3）的 25 道高频面试题。内容渲染为单文件 HTML（MathJax 公式、highlight.js 代码高亮、响应式布局、可离线阅读），另有 CV→DBLP 事实核查的学术主页生成器与手写长篇技术博客。内容生产采用跨模型（Claude/GPT/Gemini）审校流程。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ ARIS-in-AI-Offer 是一个面向中国 AI 校招（秋招）的双语学习资�
 
 ## 能力要点
 
-- 35 篇双语 cheat sheets 覆盖 8 大 AI 主题，每篇含公式推导、从零 PyTorch 代码与 25 道 L1/L2/L3 分层面试题
-- 单文件 HTML 输出：MathJax 渲染公式、highlight.js 高亮代码、支持手机/iPad/电脑离线阅读
-- 统一的聚合站点 easyaioffer.github.io：全库搜索、中/EN 切换、深色模式、已读追踪
-- 附带 CV→经事实核查的学术主页生成器与手写长篇技术综述博客
+- 8 大类 35 篇双语速查手册，每篇含公式推导、从零 PyTorch 代码与 25 道分级面试题
+- 单文件 HTML 输出：MathJax 公式渲染、代码高亮、响应式布局、支持离线阅读
+- 配套 CV→DBLP 事实核查的学术主页生成器与长篇技术博客
+- 内容经过跨模型审校流水线（多模型交叉查错与独立复核批次）
 
 ## 适用场景
 
-- 秋招前按主题系统复习 ML/LLM/扩散模型/Agent 面试高频题
-- 想看某个主题（如世界模型、量化、tokenization）的中文推导与可运行代码
-- 下载单文件 HTML 在手机或离线环境下阅读学习资料
-- 参考将 CV 自动生成学术主页的流程
+- 秋招前按 L1/L2/L3 分级刷 AI 领域高频面试题
+- 离线阅读带公式与代码的可运行教程长文
+- 从自己的 CV 生成经事实核查的学术主页
+- 查阅 diffusion、tokenization、优化器等专题的系统教程
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ ARIS-in-AI-Offer 是一个面向中国 AI 校招（秋招）的双语学习资�
 
 > L21: A curated, **bilingual** (中文 + English) collection of ML / LLM / multimodal / diffusion / agent / generative-model 
 > L23: Each cheat sheet is a long-form Chinese tutorial with: formula derivations · from-scratch PyTorch code · 25 high-fr
-> L11: **📚 Jump to a topic** — 35 first-party cheat sheets across 8 categories, plus a community-contributed question bank
+> L51: - 💾 **Single-file HTML** — download once, read offline, no backend required
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `fdf8368cf791` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `613c16a37773` · [字段定义](../../DATASET.md)*

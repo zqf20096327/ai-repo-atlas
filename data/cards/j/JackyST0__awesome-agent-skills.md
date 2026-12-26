@@ -2,9 +2,9 @@
 
 ⭐ 684 · JavaScript · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/JackyST0/awesome-agent-skills) · [官网](https://jackyst0.github.io/awesome-agent-skills/) · 个人维护 · 中文 README
 
-**AI 编程工具 Agent Skills 的分类目录清单**
+**为 AI 编程工具用户策展的 Agent Skills 目录清单**
 
-一份按用途组织的 Agent Skills 目录，覆盖开发测试、任务效率、部署运维、数据处理、写作、设计等分类，区分单一技能与集合两类，标注兼容工具（Claude Code、GitHub Copilot、Cursor 等）与 GitHub Stars。提供在线目录支持按关键词、兼容工具、用途和类型检索；条目给出上游 SKILL.md 链接并提示查看安装说明、依赖与所需权限。接受 PR 贡献，提供英文与简体中文双语 README。
+以 awesome-list 形式收录 AI Agent Skills 及技能集合，按开发测试、任务效率、部署运维、数据处理、写作、设计等用例分类组织；每条条目标注类型（单一技能/集合）、描述、兼容工具与 Star 数，并链接上游源。README 提供在线目录可按关键词、兼容工具、用例和技能类型筛选；收录条目需阅读上游 SKILL.md 与安装说明，本仓库自身无安装步骤，仅提供浏览与链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按用途分类组织技能条目，区分单一技能与集合
-- 在线目录支持按关键词/兼容工具/用途/类型检索
-- 每条标注兼容工具与上游 SKILL.md 源链接
-- 双语 README（English | 简体中文）
+- 按用例分 6 大类组织技能条目
+- 标注每条的兼容工具（Claude Code/Copilot/Cursor 等）与上游来源
+- 提供在线目录支持关键词与用例筛选
+- 中英双语 README
 
 ## 适用场景
 
-- 为 Claude Code 或 Cursor 查找可安装的技能
-- 按具体用途（安全审计/文档处理/部署）检索技能集合
-- 收录技能前核对兼容工具与上游依赖权限
+- 为 Claude Code 查找代码审查或安全审计技能
+- 筛选支持 Cursor 或 GitHub Copilot 的技能
+- 寻找写作、文档处理类技能集合
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L10: > A directory of Agent Skills and collections for code review, data analysis, writing, and more.
 > L24: Choose a section by what you want to do. **Type** distinguishes a single skill from a collection. **Compatible tool
+> L28: |Name|Type|Description|Compatible tools|Stars|Source|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `91bfd4b59352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5f82d0a610da` · [字段定义](../../DATASET.md)*

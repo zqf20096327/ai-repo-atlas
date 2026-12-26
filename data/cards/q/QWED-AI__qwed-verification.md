@@ -2,9 +2,9 @@
 
 ⭐ 83 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://qwedai.tech) · 组织维护
 
-**面向 LLM/AI-Agent 输出的确定性校验层：验证数学、逻辑、SQL、代码**
+**给 LLM 与 AI Agent 输出做确定性验证的校验层**
 
-以 Python 库、CLI、自托管 API 和 Docker 镜像形式运行在用户自有环境中的校验层：用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎检查 LLM 生成的数学、逻辑、SQL 与 Python，policy 守卫在 Agent 工具调用执行前进行检查，设计为 fail closed（无法验证则不得视为已验证）。每个校验结果携带 SHA-256 证明引用，并提供 Verification Context 签名文档格式。面向需要核验模型输出的开发与安全团队。限制：不校验意图，不覆盖所有领域，自然语言校验依赖外部 LLM 翻译且翻译本身未被验证。
+以 Python 库、CLI、自托管 API 和 Docker 镜像形式部署在用户自有环境中的验证层：用 SymPy、Z3、SQLGlot、Python AST 等确定性引擎检查 LLM 生成的数学、逻辑、SQL 与 Python 声明，策略守卫在 Agent 工具调用执行前进行规则检查。结果区分 status 与 admission 两级判定，验证结果以带签名的 Verification Context 文档格式记录。设计为 fail closed：无法验证的声明不标记为已验证。README 明确列出不检查意图、不覆盖所有领域、自然语言翻译本身不被验证等限制。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- SymPy/Z3/SQLGlot/Python AST 确定性引擎校验 LLM 输出，结果带 SHA-256 proof_ref
-- SystemGuard/MCPPoisonGuard 在 Agent 执行前检查工具调用与 MCP 工具定义
-- status 与 admission 双字段设计，fail closed 语义
-- 提供 Python/CLI/自托管 API/Docker 及 TypeScript/Go/Rust SDK
+- SymPy/Z3/SQLGlot/Python AST 确定性引擎验证数学、逻辑、SQL、Python
+- SystemGuard 与 MCPPoisonGuard 在 Agent 工具调用与 MCP 工具定义执行前检查
+- status 与 admission 分离的判定模型，带 SHA-256 proof_ref 证据承诺
+- 提供 TypeScript/Go/Rust SDK 与 LangChain/CrewAI/LlamaIndex 集成
 
 ## 适用场景
 
-- 在执行前拦截 LLM 生成的破坏性 SQL 语句
-- 沙箱化检查 AI Agent 的 shell 命令与文件访问
-- 校验 text-to-SQL 与生成代码的安全性
+- 在 LLM 生成的 SQL 执行前检查破坏性语句与注入模式
+- 在 Agent 运行 shell 命令或访问文件路径前做策略检查
+- 扫描 MCP 工具定义中的注入模式与越界 URL
+- 自托管验证 API 对不可信输入做时间与内存限制的检查
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L14: QWED is an open-source (Apache-2.0) verification layer that checks claims in LLM and AI-agent output with determini
-> L56: QWED's proof engines decide with parsers and solvers and deny what they cannot prove, but each proves only what it 
+> L45: - **Natural-language checks use an LLM to translate.** `/verify/natural_language` and `/verify/logic` ask the model
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fa26ca1d8b7c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59bdafad336e` · [字段定义](../../DATASET.md)*

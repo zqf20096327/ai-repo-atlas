@@ -2,9 +2,9 @@
 
 ⭐ 528 · Kotlin · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
 
-**安卓手机 NPU 上的 ComfyUI 式图像/视频/音乐生成应用**
+**在安卓手机 NPU 上本地生成图像/视频/音乐的节点图应用**
 
-面向 Android 的本地生成应用：以触屏友好的节点图编排图像、视频与音乐生成，模型在骁龙 Hexagon NPU（含 INT8 模式）上运行，也可回退到 GPU/CPU。支持 50 余个图像模型（SD1.5、SDXL、FLUX.2、Qwen Image 等）、Wan 2.2 视频与 ACE-Step 等音乐模型，含 inpaint、ControlNet、LoRA、Segment Anything 抠图等工具；模型不打包在 APK 内，按需下载。需 Android 12+ 及骁龙芯片，非骁龙芯片仅支持导入的 CPU 模型。基于 Local Dream 的 fork，许可证为 CC BY-NC 4.0。
+面向安卓用户的 ComfyUI 式节点图应用，在骁龙 Hexagon NPU 上本地运行文生图、视频与音乐生成模型（FLUX.2、Z-Image、Qwen Image、SDXL、Wan 2.2、ACE-Step 等 50+ 模型），无需服务器或云服务。关键机制：对 stable-diffusion.cpp/ggml Hexagon 后端的 180+ 补丁、INT8 NPU 内核、Wan 2.2 14B 从存储流式加载、CivitAI/Hugging Face 模型站内下载且免转换导入、本地 API 兼容 A1111。限制：需 Android 12+ 与骁龙 Hexagon NPU，非骁龙芯片仅支持导入的 SDXL MNN 模型；许可为 CC BY-NC 4.0。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- ComfyUI 风格节点图，为触屏设计，提供一键 Default 视图
-- 模型在骁龙 Hexagon NPU 上运行，部分芯片支持 INT8 模式，非骁龙芯片可用 GPU/CPU 运行导入模型
-- 覆盖图像、视频（Wan 2.2）与音乐（ACE-Step/YuE2）生成，支持 inpaint、ControlNet、LoRA 等编辑工具
-- 本地 API 兼容 AUTOMATIC1111 的 /sdapi/v1/txt2img，可离线运行
+- ComfyUI 式节点图，触摸设计，含一步 Default 视图
+- 骁龙 Hexagon NPU 上运行 50+ 图像/视频模型及 INT8 模式
+- 音乐生成：ACE-Step 1.5、YuE2、ACE-Music V1 Flash
+- 离线运行，无上传；本地 API 兼容 A1111 /sdapi/v1/txt2img
 
 ## 适用场景
 
-- 在手机上离线用节点图流程生成图像、视频和音乐
-- 在无云端、不上传的环境下进行本地图像编辑（inpaint、抠图、放大）
-- 让其他应用把手机当作 AUTOMATIC1111 兼容的图像生成后端
-- 直接在应用内从 CivitAI/Hugging Face 下载 checkpoint 与 LoRA 并即插即用
+- 手机上离线本地生成图像、视频和歌曲
+- 在触屏上用节点图编排多模型生成流程
+- 把手机作为其他应用的本地图像生成后端
+- 直接在手机上运行 CivitAI 微调模型与 LoRA
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
+> L4: FLUX.2, Z-Image, Qwen Image, SDXL, Ideogram 4, Wan 2.2 video and over 50 more models, as a node graph made for
 > L27: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fc2e55b7625e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9923d24564e9` · [字段定义](../../DATASET.md)*

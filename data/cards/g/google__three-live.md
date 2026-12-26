@@ -2,9 +2,9 @@
 
 ⭐ 654 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google/three-live) · [官网](https://google.github.io/three-live/) · 组织维护
 
-**给 AI 生成 Three.js 场景的沙箱运行时与 MCP 验证导出工具**
+**给 AI 与移动端提供沙箱化 Three.js 执行与原生编译工具链**
 
-基于 Three.js（r171）的沙箱运行时与工具链：在 Worker/iframe 或 Rust Boa VM 中隔离执行不可信/AI 生成的 Three.js 代码，提供内存/顶点/超时上限；附 CLI 与 MCP 服务器（validate/render/convert 等工具）做无头渲染与几何检查，并支持导出 .glb/.usdz 及编译到 Filament、RealityKit、Jetpack XR。含 7 个参数化领域套件，面向 Web/R3F 开发者与原生移动端开发者。
+在真实 Three.js（r171）之上提供运行与验证层：Web 端以 Worker/iframe 沙箱、原生端以 Rust Boa VM 执行不受信任或 AI 生成的 Three.js 代码；提供 CLI 与 MCP 工具做无头渲染、几何边界检查及 .glb/.usdz 导出（无需 GPU）；含 7 个参数化领域套件（机械、建筑、室内等）；支持在设备上编译为 Google Filament、Jetpack XR、Apple RealityKit 与 USDZ，并提供 <three-live> Web 组件支持运行时 LLM 编辑与语音选择。面向需要安全运行/验证 AI 生成 3D 内容的开发者。
 
 ## 筛选速览
 
@@ -20,28 +20,27 @@
 
 ## 能力要点
 
-- CLI/MCP 提供 headless 渲染与空间 lint 验证，无需 Chrome 或 GPU（L60-63）
-- Worker/iframe/Rust Boa VM 沙箱执行不可信脚本并注入宿主场景（L120-125）
-- 设备端编译到 Filament、Jetpack XR、RealityKit 与 .usdz（L145-159）
-- 7 个参数化领域套件（mechanical/architecture/interior 等）
-- Web 组件内置 LLM 编辑：语音选物、Image-to-Scene（L186, L236）
+- CLI/MCP 工具链：无头渲染、空间 lint、.glb/.usdz 转换，无需 Chrome 与 GPU
+- Worker/iframe 与 Rust Boa VM 双沙箱执行不受信任 Three.js
+- 7 个参数化领域套件可在标准 Three.js 与沙箱内使用
+- 设备端编译到 Filament、Jetpack XR、RealityKit 与 USDZ，无 WebView
 
 ## 适用场景
 
-- 让 AI coding agent 生成并验证 .glb/.usdz 三维资产
-- 在 Web/R3F 应用中安全运行用户或 AI 生成的 Three.js 脚本
-- 在 Android/iOS/visionOS 原生应用中免 WebView 运行参数化 3D
-- 构建交互式参数化配置器
+- 让 AI 编码 agent 生成并验证可导出的 3D 资产
+- 在 Web/R3F 应用中安全运行用户生成的 Three.js 脚本
+- 在 Android/iOS/visionOS 原生应用中嵌入参数化 3D/XR 内容
+- 通过语音或图像在运行时编辑 3D 场景
 
 ## 场景标签
 
- · 领域:3D 图形/开发工具
+`代码生成` `多模态` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L29: **Three-Live** solves those four problems on top of real Three.js (`r171`):
 > L32: **single-binary CLI & MCP tools** for headless visual/spatial verification and
-> L63: server (`three-live-cli mcp`).
-> L176:     ai-endpoint="https://your-backend.example/chat" ai-model="gemini-2.5-flash">
+> L56: ### 1. Give AI coding agents visual & spatial verification (`three-live-cli` & MCP)
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `633e87720278` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `33afc73c11c8` · [字段定义](../../DATASET.md)*

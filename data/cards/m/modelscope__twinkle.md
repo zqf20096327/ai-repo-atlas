@@ -2,9 +2,9 @@
 
 ⭐ 279 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/modelscope/twinkle) · 组织维护 · 中文 README
 
-**给开发者提供客户端-服务端架构的大模型训练框架**
+**轻量客户端-服务器 LLM 训练框架，兼容 Tinker API**
 
-轻量级 client-server 训练框架，将训练逻辑封装为标准化 API：支持 torchrun 本地执行与 Ray 集群分布式训练，后端可选 Transformers 或 Megatron，提供 Tinker API 兼容的超集接口，可通过 Tinker client 或原生 Twinkle client 访问训练服务。训练类型覆盖 FSDP/LoRA/DPO/GRPO/PPO/GKD 等。ModelScope 上提供基于该框架的训练服务（当前 base 模型为 Qwen3.8-27B）。支持多租户共享同一 base 模型部署并行训练多个 LoRA。
+ModelScope 团队的模型训练框架，将训练逻辑封装为标准化 API，支持 torchrun 本地执行与 Ray 集群分布式训练，后端可选 Transformers 或 Megatron。提供训练与推理一体化能力，覆盖 SFT、LoRA、DPO、GRPO/PPO 强化学习、GKD 蒸馏等训练类型，并通过 Tinker 兼容 API 接入 ModelScope 上的 serverless 训练服务。支持多租户共享同一基座模型部署并行训练多个 LoRA，checkpoint 自动推送至 ModelScope 或 HuggingFace。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三种运行模式：torchrun / Ray / HTTP，后端支持 Transformers / Megatron
-- 接口为 Tinker API 的超集，向后兼容 Tinker client 接入
-- 多租户训练：共享一个 base 模型部署并行训练多个 LoRA
-- 覆盖 FSDP/DPO/GRPO/PPO/GKD 等训练类型教程
+- 三种运行模式：torchrun / Ray / HTTP，后端 Transformers / Megatron
+- 兼容 Tinker API，可经 Tinker client 或原生 client 访问训练服务
+- LoRA Pool 多租户架构：多租户共享单基座部署并行训练、完全隔离
+- 异步 RL 流水线：采样与训练并行，权重同步管线衔接
 
 ## 适用场景
 
-- 在自己的 GPU 上用 torchrun 或 Ray 微调 Qwen/DeepSeek 等开源模型
-- 通过 Tinker 兼容 API 访问 ModelScope 的 serverless 训练服务
-- 多个租户在共享 base 模型上并行训练各自的 LoRA
-- 搭建企业级 Training-as-a-Service 训练后端
+- 在自有 GPU/NPU 上微调 Qwen、DeepSeek、GLM 等开源模型
+- 通过 ModelScope serverless 端点以 API 方式发起训练
+- 为多个租户提供共享基座模型的 LoRA 训练服务
+- 运行 GRPO/PPO 等强化学习与 GKD 蒸馏训练流程
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L13: Twinkle✨ is a lightweight, client-server training framework engineered
 > L18: abstraction, Twinkle✨ serves as a robust backend and gateway to enable serverless Training-as-a-Service (TaaS).
-> L24: 🚀 Multiple Runtime Modes : torchrun / Ray / HTTP.
+> L19: It offers interfaces that constitute a _superset_ of Tinker APIs,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c83b14fd1ab8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `208423463a7f` · [字段定义](../../DATASET.md)*

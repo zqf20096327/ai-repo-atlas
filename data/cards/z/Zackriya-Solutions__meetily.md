@@ -2,9 +2,9 @@
 
 ⭐ 33,723 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Zackriya-Solutions/meetily) · [官网](https://meetily.ai) · 组织维护
 
-**本地运行的开源会议助手：录制、转写并生成会议纪要**
+**本地运行的隐私优先会议助手：录制转写并生成会议纪要**
 
-基于 Tauri 的桌面应用（Rust 后端 + Next.js 前端），在本地捕获会议音频、用 Whisper/Parakeet 模型实时转写，并以本地模型生成摘要；音频与转写结果不离开设备。提供 Windows (.exe)、macOS Apple Silicon (.dmg)、Linux (.deb/AppImage/脚本安装) 安装包及源码构建。摘要生成支持多个 AI 后端，默认推荐本地 Ollama。社区版 MIT 开源免费；PRO 版提供说话人识别、PDF/DOCX 导出、MCP/CLI/webhook 集成等付费功能。
+基于 Tauri（Rust 后端 + Next.js 前端）的桌面应用，在本地采集会议音频并实时转写，默认用本地模型生成摘要，音频与转写文本不离开设备。转写支持 Whisper 与 Parakeet 模型，可导入已有音频重新转写；摘要可接 Ollama、Claude、Groq、OpenRouter 或自定义 OpenAI 兼容端点。提供 Windows/macOS/Linux 安装包与 Linux 一行脚本安装。说话人识别、PDF/DOCX 导出、MCP/CLI 集成等属于付费 PRO 版。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 本地 Whisper/Parakeet 转写，音频与转写不离开设备
-- 实时会议转写与 AI 摘要生成
-- 多平台安装包（Windows/macOS/Linux）及源码构建
-- GPU 加速按平台自动启用（Metal/CoreML、Vulkan、OpenBLAS）
+- 本地 Whisper/Parakeet 实时转写，音频不出本机
+- 摘要后端可选 Ollama（本地）、Claude、Groq、OpenRouter 或自定义 OpenAI 兼容端点
+- 麦克风与系统音频同时采集，含压限处理
+- macOS 自动启用 Metal/CoreML，Windows 包含 Vulkan 构建的 Whisper
 
 ## 适用场景
 
-- 本地离线记录会议并生成纪要
-- 处理涉及隐私敏感讨论的会议记录
-- 导入已有音频文件重新转写或换模型转写
+- 在本地设备上为线上/线下会议生成实时转写与纪要
+- 对数据不出企业环境有要求的团队记录会议
+- 导入既有音频文件离线重新转写或换模型转写
 
 ## 场景标签
 
@@ -43,7 +43,6 @@
 
 ## 证据(README 行号)
 
-> L24: A privacy-first AI meeting assistant that captures, transcribes, and summarizes meetings entirely on your infrastru
 > L38: Meetily is a privacy-first AI meeting assistant that runs entirely on your local machine. It captures your meetings
 > L118: Transcribe meetings entirely on your device using **Whisper** or **Parakeet** models. No cloud required.
 
@@ -61,4 +60,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `8d1a991f00af` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `af3522165eaf` · [字段定义](../../DATASET.md)*

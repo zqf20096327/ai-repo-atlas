@@ -2,9 +2,9 @@
 
 ⭐ 699 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/framerslab/agentos) · [官网](https://docs.agentos.sh) · 组织维护
 
-**TypeScript AI agent 运行时框架：持久记忆+多agent协作**
+**TypeScript 开源 AI agent 运行时：持久记忆+多agent编排+护栏**
 
-面向构建持久化 AI agent 的 TypeScript 运行时，以 npm 包形式提供。核心机制包括：跨会话认知记忆（BM25+向量混合检索、RRF、Ebbinghaus 衰减、两层 Stacked GraphRAG）、SOUL.md 人格文件与 HEXACO 性格、默认开启的 PremiseContradictionGuardrail 假前提校验、agency() 七种策略的多 agent 团队与 workflow() DAG、node:vm/QuickJS 沙箱运行时工具锻造、流式 STT/TTS 与电话及 37 个消息渠道适配。要求 Node.js 22+。README 附带自建基准测试结果与月度预算配方。
+以 npm 包发布的 TypeScript AI agent 运行时，核心包括：混合记忆（BM25+稠密向量召回、RRF、重排序、GraphRAG）、SOUL.md/HEXACO 人格文件、多 agent 团队协作（agency() 提供 7 种策略）与 workflow() DAG、预提交虚假前提检查护栏、运行时工具生成（node:vm/QuickJS 沙箱执行）、STT/TTS 与电话及 37 个消息渠道适配。要求 Node.js 22+，通过环境变量配置各提供商 API key，提供按月预算档位的成本上限配置（SpendBudget/CostGuard）。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 认知记忆：混合 BM25+向量召回、RRF、交叉编码器重排与 Ebbinghaus 衰减
-- 默认开启的假前提守卫，对既往承诺类声明做历史交叉核验
-- agency() 支持 7 种团队策略并带 SpendBudget/CostGuard 支出上限
-- 运行时工具锻造（node:vm / QuickJS WASM）与 SKILL.md 技能导出
+- 混合记忆：BM25+稠密向量召回、RRF、重排序、GraphRAG 与遗忘衰减
+- createPremiseGuard() 可嵌入 Mem0/Mastra/LangGraph/pgvector 等既有栈
+- agency() 支持 7 种多 agent 协作策略与 SpendBudget/CostGuard 花费上限
+- forge_tool 在 node:vm/QuickJS 沙箱中生成并验证运行时工具
 
 ## 适用场景
 
-- 构建跨会话记住用户的客服/计费 copilot
-- 做持久陪伴角色、家教或游戏 NPC
-- 搭建带支出上限的多 agent 研究或工作流团队
-- 打通网页聊天、WhatsApp 与电话渠道的语音助手
+- 构建带持久记忆的客服、陪伴、家教类 agent
+- 为已有向量/记忆栈添加虚假前提检查护栏
+- 搭建多 agent 研究或工作流团队并控制花费
+- 打通 WhatsApp、网页与电话等多渠道语音助手
 
 ## 场景标签
 
-`Agent 框架` `Agent 记忆` `多智能体` `语音 Agent` · 领域:Agent 开发
+`Agent 框架` `Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L2:  AgentOS: Open-Source TypeScript Runtime for Persistent AI Agents
-> L41: npm install @framers/agentos
-> L127: |**15 Providers, Voice & Channels**|OpenAI, Anthropic, Gemini, Groq, Ollama, OpenRouter, Together, Mistral, xAI, a
+> L7: **Open-source TypeScript runtime (Apache-2.0) for persistent AI agents: Hybrid memory and character files, pre-commi
+> L36: `agency()` coordinates `7` team strategies (`graph`, `sequential`, `parallel`, `debate`, `review-loop`, `hierarchic
+> L141: |**Multi-Agent Teams & Workflows**|`agency()` (`7` team strategies, provider quorums, approval gates, runtime spec
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b4cb2dd7b3e8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2aa450e6f025` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 260 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agent-sh/agent-workspace-linux) · 个人维护
 
-**给 AI agent 提供隔离 Linux 桌面与浏览器，经 MCP 操作**
+**为 AI agent 提供独立隐藏 Linux 桌面与浏览器的 MCP 服务器**
 
-在 Linux 上为 AI agent 创建私有的隐藏桌面（X11/Xvfb 或原生 Wayland），支持六种后端：X11、i3、KWin、GNOME、Hyprland、COSMIC。agent 通过 MCP over stdio 在该桌面内启动应用、输入、点击、截图与浏览网页，宿主机的鼠标、键盘、焦点与浏览器不受影响；用户可通过浮动查看器观察、暂停或停止。提供 npm 包、预编译二进制与 install.sh 安装脚本；GNOME 46 运行时的准备依赖 Docker，启动依赖带 overlay 支持的 bubblewrap。不用于驱动用户真实桌面，姊妹项目 computer-use-linux 承担该功能。
+通过 MCP stdio 向 agent 提供私有 X11 或原生 Wayland 显示环境，含独立窗口管理器、应用、剪贴板与浏览器，agent 可在其中启动应用、输入、点击、截图与浏览，不占用用户真实桌面。支持 X11、i3、KWin、GNOME、Hyprland、COSMIC 六种后端，提供浮动查看器监视、暂停或停止。提供 doctor 检查依赖、`--id` 命名工作区、GNOME 46 独立运行时准备（需 Docker 与 bubblewrap）。限制：不用于驱动真实桌面（由兄弟项目 computer-use-linux 承担）。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 六种桌面后端：X11、i3、KWin、GNOME、Hyprland、COSMIC
-- MCP over stdio，可接入 Claude Code、Codex 等 MCP 宿主
-- 工作区私有 Wayland socket、会话总线与剪贴板，关闭后清理临时层
-- workspace 内自带 Chrome 并经回环 DevTools 做浏览器自动化
+- MCP stdio 协议，可与 Claude Code、Codex 等 MCP host 配合
+- 六种桌面后端可选，各自私有显示 socket 与 session bus
+- GNOME 46 prepared runtime 与宿主版本解耦，用 Docker 准备、bubblewrap 启动
+- 浮动查看器可监视、暂停或停止 agent 操作
 
 ## 适用场景
 
-- agent 在不劫持本机桌面或 Chrome 会话的前提下做 GUI/网页测试
-- 后台执行网页浏览或购物任务，用户可观察并随时停止
-- 需要一次性干净 Linux 桌面来运行、截图并检查应用后销毁
-- 长时间运行或无头 agent 需要自己的桌面
+- 让 agent 做 GUI 与网页 QA 而不劫持本地桌面和 Chrome 会话
+- 后台浏览任务运行在可观看、可停止的一次性浏览器 profile 中
+- 为无人值守的长时 agent 提供专属桌面
+- 需要随时创建、检查并销毁的干净 Linux 桌面
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L9:  A hidden Linux desktop that an AI agent controls over MCP. Your mouse, keyboard, focus and browser stay yours.
 > L30: Agents that "use a computer" usually take over *your* screen. They move your mouse, steal focus and drive your logg
-> L66: **3. Register the MCP server.** Run `command -v agent-workspace-linux` and use its absolute path as `command` in yo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `a0175ad0dfce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a236611dedbf` · [字段定义](../../DATASET.md)*

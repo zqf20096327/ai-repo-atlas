@@ -2,9 +2,9 @@
 
 ⭐ 902 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://dashob.com/agent-wall?utm_source=github&utm_medium=about&utm_campaign=system-prompt) · 个人维护
 
-**给 coding agent 用户的系统提示词，让 agent 自建自我改进 agent 系统**
+**一份让编码 agent 自建规划/验证/记忆系统的系统提示词**
 
-一份可复制粘贴的系统提示词：粘贴到 Claude Code、Codex、Cursor 等 coding agent 中，agent 会立即开始搭建一个持久化的自我改进 agent 系统。提示词给出完整架构与运行规则：任务图、验证闭环、文件式记忆（AGENTS.md/plan.md/tasks.md 等）、evals、治理与自我改进循环。README 另提供 macOS/Linux 终端复制命令，以及大量可执行的验证练习示例（CSV 清理、发布检查、SQL 报表核查等）。MIT 许可。
+单一可复制的系统提示词（约 2,950 行、23,000 tokens），粘贴为编码 agent（如 Claude Code、Codex、Cursor）的首条消息或系统提示词后，指示其检查工作区、生成能力矩阵与实现契约，并按 BUILD ORDER 逐步搭建任务图、文件记忆（AGENTS.md/plan.md/tasks.md 等）、eval harness 与自我改进循环。支持 harness-wrapper 与 native runtime 两种模式，可裁剪，可指向已有代码库。MIT 许可，无代码安装，仅为纯文本提示词。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单份系统提示词驱动 agent 搭建任务图、验证、记忆、治理与自我改进循环
-- 文件式项目操作系统（AGENTS.md、plan.md、tasks.md 等）使任意兼容 agent 可接续工作
-- 提供 macOS/Linux 终端一键复制提示词的命令
-- 附带多个带验证步骤的首个任务练习
+- 一段提示词引导 agent 自建任务规划、验证与文件式记忆系统
+- 支持 harness-wrapper 与 native runtime 两种实现模式
+- 兼容任何可读写文件并运行 shell 命令的 agent，无工具专用语法
+- 提供核心章节清单，支持裁剪与用户自定义约束块
 
 ## 适用场景
 
-- 让 coding agent 为日常计算机工作搭建可跨会话延续的 agent 系统
-- 为长周期项目建立带验证与记忆的工作流
-- 试用提示词的示例任务来验证 agent 输出
+- 为长时运行任务搭建带计划与自检的 agent 工作系统
+- 让 agent 会话之间通过项目文件延续记忆
+- 在已有代码库上以可审查的分支方式扩展 agent 系统
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: A copy-paste system prompt for people who use coding agents like Claude Code, Codex, or Cursor: paste it in, and you
-> L13: Left alone, most agent sessions forget everything between runs, call work done without checking it, and stall once 
-> L96: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
+> L5: **One prompt that turns Claude Code, Codex or Cursor into an agent that plans, checks its own work, remembers and ke
+> L18: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
+> L53: - **Harness-wrapper mode** keeps your current agent (Claude Code, Codex, and so on) as the execution engine and bui
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b2d4692bdce7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f8450bf2711a` · [字段定义](../../DATASET.md)*

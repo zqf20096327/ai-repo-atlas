@@ -1,10 +1,10 @@
 # OmniJev/Flide
 
-⭐ 635 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 组织维护
+⭐ 635 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
 
-**Jev 决策模型的高速推理引擎，提供 exact state forking 服务**
+**Jev 决策模型的快速推理引擎，服务 /v1/systemone API**
 
-面向 Jev 风格决策模型的推理基础设施：通过 exact state forking 将一个状态分叉为多个问题，每问一次前向即可作答，声称比 vLLM 和 SGLang 最高快 9.5 倍，并以 `/v1/systemone` API 对外服务。支持 NVIDIA GPU（Linux/WSL2）、AMD Instinct GPU（Linux）和 Apple silicon（经 MLX），提供 uv pip 安装与 Docker 镜像，附带 `flide verify` 校验分叉正确性、FP8/int8 量化、会话缓存与张量并行等选项。以 Apache-2.0 许可发布，附 arXiv 论文引用信息。
+Flide 为 Jev 风格决策模型提供推理基础设施，核心机制是 exact state forking：将一个状态分叉为多个问题，每个问题在一次前向传播中回答，README 称比 vLLM 与 SGLang 快至多 9.5 倍。支持文本、图像、音频输入与数十个模型家族，提供 --quantize、--session-cache-gb、--batch-invariant、张量并行等选项，通过 uv 安装或 Docker 镜像运行，依赖 NVIDIA/AMD GPU 或 Apple silicon，Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- exact state forking：一个状态分叉为多个问题，各自一次前向作答
-- 提供 `/v1/systemone` 决策推理 API，单请求最多 256 个选项
-- 支持 NVIDIA/AMD Instinct GPU 与 Apple silicon（MLX）
-- `--batch-invariant` 提供批量无关的确定性输出，`flide verify` 校验精确分叉
+- exact state forking：一个状态分叉多问，一次前向各得答案
+- 支持文本、图像、音频输入与数十个决策模型家族
+- 提供 FP8/int8 量化、会话缓存与 batch-invariant 选项
+- 服务 Jev /v1/systemone API，支持单请求体多请求
 
 ## 适用场景
 
-- 对批量数据（如 1 万封邮件）逐条回答多个决策问题
-- 为基于决策模型的 agent 会话提供低延迟推理服务
-- 将 Qwen/Gemma 等聊天模型与决策模型部署为本地 API 服务
+- 为 Jev 决策模型部署低延迟推理服务
+- 批量打标场景：28 秒内回答一万封邮件各八个问题
+- 在 NVIDIA/AMD GPU 或 Apple silicon 上运行 Qwen/Gemma 等聊天与决策模型
+- 用 flide verify 校验自有模型的精确分叉行为
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L20: Flide is fast inference infrastructure for Jev-style decision models. With exact state forking it is up to 9.5 time
-> L64: Flide runs on an NVIDIA GPU under Linux or Windows WSL2, on an AMD Instinct GPU under Linux, and on a Mac with Appl
-> L67: uv pip install flide
+> L21: Flide is fast inference infrastructure for Jev-style decision models. With exact state forking it is up to 9.5 time
+> L65: Flide runs on an NVIDIA GPU under Linux or Windows WSL2, on an AMD Instinct GPU under Linux, and on a Mac with Appl
+> L87: ## Models
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8d921908955c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `269e023a3813` · [字段定义](../../DATASET.md)*

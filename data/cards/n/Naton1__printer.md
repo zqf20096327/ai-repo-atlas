@@ -2,9 +2,9 @@
 
 ⭐ 101 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Naton1/printer) · 个人维护
 
-**自托管运行时：运行带记忆与风控的 LLM 交易 Agent**
+**自托管的自主 LLM 交易代理运行时，带风险管控与仪表盘**
 
-Printer 以 YAML 策略文件（自然语言授权+风险限额）驱动 LLM Agent 长期交易股票、期权、加密货币（经 Alpaca）与预测市场（经 Kalshi）。每个 session 持有独立虚拟账本与长期记忆，所有订单先经代码级风控管理器检查，watcher 可提前唤醒睡眠中的 session，dream agent 维护记忆，ops monitor 巡检全部 session。每次运行、工具调用与订单均记录并可在 Web 仪表盘查看。默认纸面交易，切换实盘需显式设置；作者声明为实验性研究项目，不构成投资建议。
+Printer 通过 Alpaca 与 Kalshi 运行长生命周期的 LLM 交易代理会话：策略是自然语言写的交易指令加代码强制执行的风险限额，每个会话有独立虚拟持仓账本、长期记忆与自定唤醒周期。所有运行周期、工具调用与订单均有记录，可在网页仪表盘查看；支持 paper 与实盘模式，作者声明项目处于实验阶段，配置与内部结构频繁变动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Printer 以 YAML 策略文件（自然语言授权+风险限额）驱动 LLM Age
 
 ## 能力要点
 
-- 代码级风控管理器在每笔订单前检查持仓限额，每 session 独立账本并与券商对账
-- Agent 经 Printer 的 MCP 服务器工具下单，支持自选下次唤醒时间
-- 可插拔 harness：自研循环（OpenAI Responses API）、Claude Agent SDK、Codex CLI 或脚本化 Python 类
-- 记录每次循环、工具调用与订单，Web 仪表盘展示并估算成本
+- 以代码强制执行的风险管理器拦截超限订单，每会话独立虚拟账本
+- 可插拔代理运行方式：OpenAI Responses API 自有循环、Claude Agent SDK、Codex CLI 或脚本化 Python
+- watcher 唤醒、dream 代理维护长期记忆、ops 监控巡检所有会话
+- 网页仪表盘记录并展示每个周期、工具调用与订单
 
 ## 适用场景
 
-- 用自然语言写策略让 Agent 在纸面模式下自主研究并交易
-- 同时运行多个交易 session 并在仪表盘集中监控持仓与盈亏
-- 让 Agent 交易 Kalshi 预测市场
-- 实盘前先用 dry-run 与纸面交易验证策略行为
+- 用自然语言写策略并让代理自主执行模拟盘交易
+- 在加密货币、期权、预测市场上试验 LLM 自主交易研究
+- 同时运行多个会话并集中监控盈亏、持仓与成本
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `df8812662cbb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `9a50180dcf44` · [字段定义](../../DATASET.md)*

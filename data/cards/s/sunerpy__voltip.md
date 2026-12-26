@@ -2,9 +2,9 @@
 
 ⭐ 178 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/sunerpy/voltip) · [官网](https://voltip.firlab.app/) · 个人维护 · 中文 README
 
-**给四平台用户的按键说话语音打字与听写工具**
+**跨平台按键说话听写工具，本地或云端语音转文字并粘贴到光标处**
 
-跨 Windows/Linux/macOS/Android 的按键说话听写应用：按住热键录音，经云端或本机模型识别，可用 LLM 清理文本后粘贴到焦点应用。支持个人词典、替换规则、场景化润色、语音改写、最长两小时长录音导出 SRT；Android 手机可独立工作或经端到端加密配对作为电脑的麦克风与键盘。提供一键安装脚本、安装包、无头命令行与本地 OpenAI 兼容识别服务；源码构建需 Rust、Node 22/pnpm 9 与 cmake。
+面向 Windows、Linux、macOS 和 Android 的听写应用：按键开始录音再按结束，语音经云端或本地模型识别为文本并粘贴到当前应用，可选 LLM 清理文本，支持翻译、改写选中文本的助手、个人词典、替换规则与按前台应用切换的场景配置。支持最长两小时录音并导出 SRT 字幕；Android 手机可独立工作，或经 QR 码配对、端到端加密充当电脑的麦克风和键盘。安装脚本按平台选择安装包并校验 SHA256。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 云端与本地双路径识别：Qwen3-ASR、SenseVoice、Paraformer、MedASR 本地模型
-- LLM 清理润色支持多家云服务及本地 Ollama，含词典、规则与场景机制
-- 手机经 Noise XX 端到端加密配对作电脑麦克风/键盘，或独立听写
-- 提供本地 /v1/audio/transcriptions 服务与 NVIDIA GPU vLLM 自托管部署脚本
+- 本地识别支持 Qwen3-ASR 0.6B/1.7B、MedASR、SenseVoice、Paraformer，GPU 用 Vulkan/Metal，否则 CPU
+- 云端接入十余家语音识别服务及任意 OpenAI 兼容端点，边说边识别
+- 手机端到端加密配对作电脑麦克风/键盘，或独立完成识别与 AI 清理
+- 本地开放 OpenAI 兼容 /v1/audio/transcriptions 服务，可无桌面部署到 Linux 服务器
 
 ## 适用场景
 
-- 按住热键在任何输入框口述文字
-- 会议/课程长录音转写并导出字幕
-- 医疗英语听写使用 MedASR 本地模型
-- 手机当电脑的无线麦克风和键盘
+- 在任何应用里按键说话，把语音直接转成光标处的文字
+- 离线环境下用本地 ASR 模型听写，音频不出本机
+- 录长会议音频并导出 SRT 字幕或摘要
+- 把 Android 手机当作电脑的无线麦克风和键盘
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L16: Voltip is a dictation app for Windows, Linux, macOS and Android. On the computer it records while
-> L40:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
-> L61: - Phone as microphone and keyboard: pair an Android phone by QR code or a 6-digit code. Hold to
+> L16: Voltip is a dictation app for Windows, Linux, macOS and Android. On the computer, press a key to
+> L45: - Recognition from a cloud provider or on-device. Cloud: OpenAI, Groq, xAI Grok, Mistral AI,
+> L49:  Qwen3-ASR 0.6B / 1.7B and Google's MedASR for English medical dictation through transcribe.cpp,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `0557d5775a4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `82037a7320fa` · [字段定义](../../DATASET.md)*

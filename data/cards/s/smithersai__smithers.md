@@ -2,9 +2,9 @@
 
 ⭐ 472 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/smithersai/smithers) · [官网](https://smithers.sh) · 组织维护
 
-**给开发者的持久化 TypeScript 工作流引擎，缓存编码 agent 流程步骤**
+**TypeScript 编码代理流程的持久化执行引擎，带构建式缓存**
 
-基于 Effect 4 的 TypeScript 持久化工作流引擎，把编码 agent 流程定义为带类型的 flow，通过步骤的幂等键、文件边界 SHA-256 摘要与实现版本声明来复用输入未变化的已完成步骤，崩溃重启或修改流程时避免从头重跑。提供 Plan-before-run 的步骤图预览、smthrs CLI、smithers-ci 增量 CI 工具与浏览器端 Open Smithers 应用；面向使用 Node.js 22.19+ 的 TypeScript 开发者，需为 flow 的 model 字段配置凭据。
+基于 Effect 4 的持久化工作流引擎，将编码代理流程定义为带类型的 flow：先以纯 schema 声明并构建可打印的步骤图，再运行；每个步骤可声明 idempotencyKey、fileBoundary、implementationVersion 等属性，下游键对上游输出字节做哈希，从而在修改流程或上游重跑输出不变时复用已完成步骤而非从头执行。提供 smthrs CLI、@smthrs/* SDK 与 smithers-ci 增量 CI 工具，面向在自有仓库中运行与编排编码代理（Claude Code、Codex 等）的开发者。
 
 ## 筛选速览
 
@@ -16,24 +16,24 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按输入字节哈希复用已完成步骤，修改流程不清零重跑
-- 运行前打印步骤图（--plan），不建库不耗 token
-- smithers-ci 追踪文件输入并按历史 PR 优先运行可能失败的检查
-- 生态含 VibeLang DSL、GitHub Action 分发、PTY 多路复用器等仓库
+- 以 Effect 4 类型化 flow 定义编码代理流程，运行前可打印步骤图
+- 步骤按输入/输出字节哈希判定缓存，改流程可保留已完成步骤
+- 附 smithers-ci：追踪文件输入复用未变更检查，按历史 PR 排序疑似失败项
+- Open Smithers 网页端支持浏览文件、审阅 diff 并经 BYOA MCP 接入自有代理
 
 ## 适用场景
 
-- 把 issue 转成带测试的代码变更供人工审核
-- 编码 agent 流程修改后保留未受影响的步骤结果
-- 为 TypeScript 仓库做增量式 CI 检查缓存
+- 把 issue 转为带测试的代码变更供人工审阅
+- 重构代理流程时不重跑输入未变的步骤
+- 为 TypeScript 仓库做增量 CI，先跑可能失败的检查
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7075ca1de19e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4e1f67200ab7` · [字段定义](../../DATASET.md)*

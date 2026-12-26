@@ -2,9 +2,9 @@
 
 ⭐ 349 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/minhdevtry/agy-byom) · [官网](https://minhdevtry.github.io/agy-byom/) · 个人维护
 
-**为 Google Antigravity 接入自选模型与账号的本地网关插件**
+**让用户在 Google Antigravity 中接入自有 API key 与本地模型的插件+本地网关**
 
-独立开源插件，为 Google Antigravity（App/IDE/CLI）的模型选择器、Orchestrator、Executor 和 /swarm 接入用户自己的模型来源：ChatGPT 订阅（多账号池）、Kiro、Anthropic、OpenAI 兼容端点及 Ollama/LM Studio 本地运行时。由本地网关在 127.0.0.1:24180 改写端点设置与模型列表，通过 shell hook 和官方 sidecar 插件实现，不修改 Google 二进制文件，Antigravity 升级后仍可用。提供 npx/脚本一键安装、SHA-256 校验、doctor/verify/fix 诊断链。解锁 Orchestrator 功能默认关闭。
+以本地网关（默认监听 127.0.0.1:24180）为后端的独立 Google Antigravity 插件，覆盖 App、IDE 与 CLI 三个界面。用户可将自己的 ChatGPT 订阅、Kiro、Anthropic、OpenAI 兼容 API 或 Ollama/LM Studio 等本地运行时接入 Antigravity 的模型选择器、Orchestrator、Executor 与 /swarm。通过 shell hook 与官方 sidecar 插件实现，不修改 Google 二进制文件，声称可在 Antigravity 更新后继续工作。提供 verify/fix/report 诊断命令、BYOM Studio 图形配置页与多账户 ChatGPT 池。需要已安装并登录的 Antigravity 与至少一个模型来源，端口 24180 须空闲。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地网关改写端点与模型列表，无需 patch Antigravity 二进制
-- 支持 ChatGPT 订阅多账号池、Kiro、Anthropic Messages（prompt-cache breakpoints）与 OpenAI 协议
-- 用自选模型在免费层解锁 Orchestrator 与 /swarm（默认关闭）
-- verify/fix/doctor 提供全链路诊断，PASS/WARNING/FAIL/SKIPPED/UNKNOWN 单一判定
+- 本地网关转发请求，不修补 Google 二进制文件
+- 支持 Anthropic Messages、OpenAI Chat Completions/Responses 协议与多账户 ChatGPT 池
+- 可用自有模型解锁 Orchestrator 与 /swarm（默认关闭）
+- verify/fix/report/doctor 诊断链与 SHA-256 校验更新
 
 ## 适用场景
 
-- 在 Antigravity 中使用自己的 API key 或订阅账号而非 Google 配额
-- 让 Antigravity 调用 Ollama/LM Studio 的本地模型
-- 免费账号层启用 Orchestrator 与 /swarm 工作流
+- 在 Antigravity 模型选择器中使用自己的 API key 或订阅
+- 通过 Ollama/LM Studio 让 Antigravity 调用本地模型
+- 免费账户层级下运行 Orchestrator 与 /swarm 工作流
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L59: **agy-byom is an independent Antigravity plugin backed by a local gateway for the App, IDE and CLI.** Connect local
-> L72: |**Many providers, real protocols**|Anthropic Messages (prompt-cache breakpoints), OpenAI Chat Completions and Resp
+> L6:  Use your ChatGPT subscription (Free, Plus, Pro), Kiro , Anthropic , any OpenAI- or Anthropic-compatible API , Ollam
+> L69: **agy-byom is an independent Antigravity plugin backed by a local gateway for the App, IDE and CLI.** Connect local
+> L82: |**Many providers, real protocols**|Anthropic Messages (prompt-cache breakpoints), OpenAI Chat Completions and Resp
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `778f5200aa72` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bde387894520` · [字段定义](../../DATASET.md)*

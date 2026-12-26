@@ -2,9 +2,9 @@
 
 ⭐ 170 · Python · 推送 2026-12-25 · [GitHub](https://github.com/yeasy/harness_engineering_guide) · [官网](https://baohua.ai/books/harness_engineering_guide/) · 个人维护 · 中文 README
 
-**面向工程师的 Agent Harness 工程图书，附 Python 实战项目**
+**面向工程师的智能体 Harness 工程书籍，附 MiniHarness 实战项目**
 
-一本开源书籍：讲解智能体 Harness（模型外围的运行时、工具、记忆、安全等工程系统）的设计与实现。全书 14 章，贯穿 Python 实战项目 MiniHarness，读者逐章搭建包含运行时引擎、工具层、记忆子系统、输出治理、编排引擎的可运行系统。以 Codex、Claude Code、OpenClaw 三个生产系统作为参考案例对比架构。面向有 AI Agent 基础和 Python 经验的工程师、架构师与技术决策者，采用 CC BY-NC-SA 4.0 许可，支持 mdPress 本地预览与在线阅读。
+一本开源技术书籍，讲解智能体运行时、工具层、记忆子系统、模型集成与输出治理、编排引擎等 Harness 子系统的设计与实现。全书贯穿 Python 实现的实战项目 MiniHarness，每章逐步添加子系统，读完得到一个可运行的 Harness。面向具备 AI Agent 基础与 Python 经验的工程师、架构师和技术决策者，并提供按角色选读路径。以三大生产级系统作为参考案例贯穿全书，在线阅读、GitBook 与 PDF 均可获取，采用 CC BY-NC-SA 4.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- Python 实战项目 MiniHarness：从零逐步实现五大核心子系统
-- 对比 Codex、Claude Code、OpenClaw 三种 Harness 范式
-- 覆盖安全体系、评估测试、生产可靠性等工程实践
-- 提供在线阅读、PDF 与 mdPress 本地预览
+- 全书贯穿 Python 实战项目 MiniHarness，逐步实现五大核心子系统
+- 以 Codex、Claude Code、OpenClaw 为三大参考案例做架构对比
+- 按角色（平台工程师/架构师/全栈开发/决策者）提供选读路径
+- 支持 mdPress 本地预览与在线阅读、PDF 多种形式
 
 ## 适用场景
 
-- 学习如何为智能体构建运行时、工具调用与记忆机制
-- 为团队设计生产级 Agent 系统时参考架构与安全设计
-- 工程师跟做 MiniHarness 理解 Harness 各子系统实现
+- 系统学习 Agent Harness 的架构设计与工程实现
+- 跟做 MiniHarness 在本地搭建一个最小可运行的 Harness
+- 在生产化构建、可靠性与安全设计章节中查阅工程实践
 
 ## 场景标签
 
-`教程课程` `Agent 框架` · 领域:Agent 开发
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # 智能体 Harness 工程指南
-> L21: 本书不讲“Agent 是什么”，这是 《智能体 AI 权威指南》 的主题；不讲“上下文如何管理”，这属于 《大模型上下文工程权威指南》 的范围；也不讲“AI 安全攻防”，《大模型安全权威指南》 已有深入论述。本书只回答一个问题： 
-> L49: 全书贯穿一个从零构建的实战项目 **MiniHarness**：一个最小但完整的 Agent Harness 系统，使用 **Python** 实现。
+> L3: 设计智能体的运行时、工具、记忆与安全机制，并用 Python 逐步实现 MiniHarness。
+> L25: 本书面向具备 AI Agent 基础的工程师、架构师和技术决策者。跟做 MiniHarness 需要 Python 编程经验。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `365604f1e9e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7209330e903f` · [字段定义](../../DATASET.md)*

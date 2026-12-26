@@ -2,9 +2,9 @@
 
 ⭐ 87 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Sterll/claude-terminal) · [官网](https://claudeterminal.dev) · 个人维护
 
-**给 Claude Code 开发者的桌面终端管理应用**
+**给 Claude Code 开发者的跨平台桌面客户端：集成终端与会话管理**
 
-基于 Electron 的跨平台桌面应用，用于管理 Claude Code 项目：集成终端（多标签、分屏、xterm.js 渲染）、基于 Claude Agent SDK 的聊天界面（流式输出、权限卡片、计划模式、子代理可视化）、git 工作流、插件与多账户管理。支持按项目绑定独立 Claude 账户、会话成本跟踪、文件 diff 审查，并可把会话镜像到 claude.ai 与移动端。前置条件为 Node.js 18+ 与全局安装的 Claude Code。
+基于 Electron 与 TypeScript 构建的桌面应用，用于管理 Claude Code 项目：提供由 Claude Agent SDK 驱动的聊天界面（流式响应、markdown/mermaid/KaTeX 渲染、权限卡片、计划模式、子代理可视化）、多标签终端、Git 工作流、插件管理、工单集成（Linear）与多账户隔离。支持 Windows/macOS/Linux 安装包，也可从源码构建；前置条件为 Node.js 18+ 与全局安装的 Claude Code。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 集成 Claude Agent SDK 聊天界面：流式响应、权限审批、计划模式、子代理任务追踪
-- 多标签终端环境，支持分屏、GPU 加速渲染与多种 shell 选择
-- 按项目绑定独立 Claude 账户，凭据隔离并显示用量
-- 会话可镜像到 claude.ai/code 与 Claude 移动端，桌面端保留控制权
+- Claude Agent SDK 驱动的聊天界面：流式响应、权限卡片、计划模式、子代理任务跟踪
+- 每个项目可绑定独立 Claude 账户，凭据相互隔离
+- 多标签终端：xterm.js + WebGL 渲染、分屏、捕获终端输出
+- Token 用量与美元成本状态栏跟踪，支持 1M 上下文（API 模式）
 
 ## 适用场景
 
-- 在桌面端同时管理多个 Claude Code 项目会话
-- 审查并审批 agent 对工具调用与文件修改的请求
-- 在一台机器上为不同项目使用不同的 Claude 账户
-- 从手机查看或驱动桌面上的编码会话
+- 在图形界面中同时管理多个 Claude Code 项目与会话
+- 按项目隔离 Claude 账户与凭据
+- 查看会话改动的文件 diff 并与 PR/工单联动
+- 从手机端通过 claude.ai 远程查看或驱动桌面会话
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L34:  A cross-platform desktop application for managing
-> L36:  projects with an integrated terminal environment, git workflows, plugin management,
 > L126: ### Chat UI (Claude Agent SDK)
+> L167: - Multiple Claude Code terminals per project with tabbed interface
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0f547170587a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `baf52e034b9f` · [字段定义](../../DATASET.md)*

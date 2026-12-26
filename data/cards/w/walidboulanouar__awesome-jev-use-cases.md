@@ -2,9 +2,9 @@
 
 ⭐ 538 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/walidboulanouar/awesome-jev-use-cases) · [官网](https://ayautomate.com/jev-builds) · 个人维护
 
-**TypeSafe AI Jev 模型用例策展清单：74 个 demo 与 150+ 仓库**
+**面向开发者的 Jev 决策模型用例清单：74 个演示与 150+ 仓库编目**
 
-围绕 TypeSafe AI 的 Jev 模型（输出类型化决策而非文本）的非官方 awesome list：收录 74 个 demo 帖子（按点赞排名，附作者粉丝数、转发与触达数据）、38 个主列表开源仓库（合计 53,259 星）并按内容增长、应用工具、Agent 与计算机使用、分流路由、游戏、研究、交易 7 个领域分组。FAQ 说明 Jev 的三种问题类型（Choice/Score/Noul）、API 调用方式、定价（$42/十亿输入 token）与模型限制（字面理解、数学/计数/日期弱）。CC0 许可，由 AY Automate 赞助。
+非官方的开源（CC0）用例聚合清单，编目 TypeSafe AI 的 Jev 类型化决策模型的真实演示：按领域分组收录 74 个演示帖，记录作者、点赞、转发与覆盖面数据，并汇总 150+ 相关开源仓库、模型局限（数学/计数/日期）、官方定价与 API 调用入口。每条目链接原始出处；跨 LLM 与 Jev 搭配的演示占多数。维护方为个人，由 AY Automate 赞助，与 TypeSafe 无隶属关系。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 74 个 demo 按点赞排名，附作者粉丝数与触达指标
-- 38 个开源仓库、合计 53,259 星，按 7 个领域组织
-- FAQ 覆盖 Jev 问题类型、API 调用、定价与模型限制
-- 数据快照标注刷新日期（2026-09-26）
+- 74 个演示按 7 个领域分组并按点赞排序
+- 汇总模型局限清单与 API 定价（$42/十亿输入 token，输出免费）
+- 150+ 相关开源仓库，含主列表 38 个及 CSV 长尾
+- 每条目链接原始帖子或仓库，标注点赞/转发/覆盖面指标
 
 ## 适用场景
 
-- 了解 Jev 模型能构建哪些应用及其限制
-- 查找可复用的开源 Jev 项目与实现模式
-- 评估 Jev 与 LLM 的成本和适用场景差异
+- 评估是否适合用 Jev 做路由、分类、评判类任务前查阅已有案例
+- 查找 Jev 生态中可复用的开源项目与实现模式
+- 了解该模型的已知局限以避免错误选型
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: A list of things built with Jev, TypeSafe's model for typed decisions, with the numbers behind them: who posted eac
-> L58: **What is Jev?**
-> L219: |Demo posts tracked|74|
+> L9: # Awesome Jev use cases: TypeSafe AI Jev demos, repos, limits and examples
+> L59: Jev is a model from TypeSafe AI that answers typed questions instead of writing text. Each question is a Choice, a 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `c79696c8cdf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `19a28f246ee6` · [字段定义](../../DATASET.md)*

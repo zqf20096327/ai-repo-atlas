@@ -2,9 +2,9 @@
 
 ⭐ 82 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/kydlikebtc/awesome-jev) · [官网](https://kydlikebtc.github.io/awesome-jev/) · 个人维护 · 中文 README
 
-**基于 Jev 决策模型的产品的每周发布榜与公开示例目录**
+**基于 Jev 决策模型的产品发布榜与用例目录**
 
-面向在 TypeSafe AI 的 Jev 决策模型上构建产品的开发者与 maker：仓库提供每周发布榜（提交、投票、排名）以及按决策模式组织的公开示例目录（1,661 条产品记录、1,821 条调用点引证记录）。每行记录标注来源与调用点引证，并区分人工阅读与模型阅读；仓库声明自身非 Jev 产品或 SDK，与 TypeSafe AI 无关联，排名仅是投票计数。运行时与性能未独立测试。
+本仓库不是 Jev 本身，而是一个发布板叠加目录：收录构建在 TypeSafe AI 的 Jev 决策模型之上的公开产品（1,672 条记录），由制作者每周发布、社区在 Discussions 投票排序，并按决策模式组织公开调用示例（Jev Decision Atlas）。每行记录来源、call-site 引用与核查状态（人工/模型读取），区分投票与证据、声明与实测；提供 JSON 数据、MCP 工具与可自托管的发布板。README 声明运行时与性能未经独立验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每周发布榜：周四前提交、Discussion 投票、下周一出排名
-- 按决策模式组织的公开示例目录（Jev Decision Atlas）
-- 每条记录带来源引证、日期化链接检查与调用点文本检查
-- 提供面向 agent 的 JSON 数据与 MCP 服务器工具（launch_board/top_launches）
+- 按决策模式组织的 Jev 公开用例目录，附 call-site 引用与核查状态
+- 每周发布板：提交、Discussions 投票、排名与徽章
+- 提供机器可读 JSON、MCP 服务器工具（launch_board/top_launches）与自托管发布板
+- 记录 Jev 的返回原语（Choice/Score/Noul）与输入输出限制，均附来源
 
 ## 适用场景
 
-- 我开发了基于 Jev 的产品，想参加每周发布并让社区投票
-- 我想查找在特定决策模式（选择/打分/概率）下使用 Jev 的公开示例
-- 我在评估某产品的发布排名前，想查看谁读过它的调用点代码
+- 我想发布自己构建在 Jev 上的产品并参与每周投票
+- 按决策模式查找其他项目如何调用 Jev 的真实示例
+- 在信任一个排名前查看该发布被谁核查过
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L156: - **This repo** is a launch board over a catalogue. The board above: products built on Jev, launched by their make
 > L160: > Not the product, not an SDK, not affiliated with TypeSafe AI, and not a recommendation. Inclusion is a source re
-> L3:  awesome-jev — Jev Launches: 1,661 products built on Jev by 1,459 makers, with 1,821 call-site citation records. Cou
+> L3:  awesome-jev — Jev Launches: 1,672 products built on Jev by 1,470 makers, with 1,834 call-site citation records. Cou
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7121fb53f54a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a1a8ee743d1a` · [字段定义](../../DATASET.md)*

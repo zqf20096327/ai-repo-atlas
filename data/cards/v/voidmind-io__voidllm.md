@@ -2,9 +2,9 @@
 
 ⭐ 153 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
-**自托管零知识 LLM 代理与网关：访问控制、用量追踪与隐私保护**
+**给自托管 LLM 团队的隐私优先代理网关**
 
-用 Go 编写的自托管 LLM 代理，位于应用与多个 LLM 提供商之间，提供 org/team/user/key 层级 RBAC、虚拟 API key、速率限制、token 与成本预算、模型别名路由、多部署负载均衡与自动故障转移。采用零知识架构：仅存元数据，prompt 与响应内容不落盘。内置 MCP 网关（外部 MCP 服务器代理、访问控制、会话管理）与 WASM 沙箱 Code Mode。部署方式包括二进制、Docker、Helm；提供 Pro/Enterprise/Enterprise Plus 付费版本及 30 天试用。
+自托管的 LLM 代理与 AI 网关，介于应用与多个 LLM 提供商之间，提供 org/team/key 层级 RBAC、虚拟 API key、用量与成本追踪、限流与预算控制、模型别名路由、多部署负载均衡与自动故障转移。架构上零知识：不存储任何 prompt 或响应内容，仅记录元数据。单个 Go 二进制即可运行，内置 Web 控制台、MCP 网关与 WASM 沙箱化的 Code Mode。以 BSL 1.1 许可发布，Pro/Enterprise 功能为付费项。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 零知识架构：prompt/响应内容不存储不落盘，仅记录元数据
-- 多提供商路由与多部署负载均衡（round-robin/least-latency/weighted/priority）与自动故障转移
-- MCP 网关：代理外部 MCP 服务器，Code Mode 在 WASM 沙箱中编排多工具调用
-- RBAC 层级、速率限制、token/成本预算与用量导出（CSV/JSON）
+- 零知识代理架构：不落盘存储 prompt/响应，仅记录元数据
+- 内置 PII 匿名化与 org/team/user/key 四级 RBAC、限流与预算
+- 多提供商路由：模型别名、负载均衡、自动故障转移
+- MCP 网关：代理外部 MCP 服务器，Code Mode 以 WASM 沙箱 JS 编排多工具调用
 
 ## 适用场景
 
-- 为团队自托管 LLM 基础设施建立统一控制平面与密钥管理
-- 因隐私或合规（GDPR）要求不能记录 prompt/响应的场景
-- 多提供商环境下实现模型别名、负载均衡与故障转移
-- 统一代理与管控 MCP 服务器工具调用
+- 为团队统一管理多家 LLM 提供商的接入、key 与预算
+- 因隐私或合规要求不能记录 prompt 的场景（如 GDPR）
+- 自托管 vLLM/Ollama 与托管服务混用时的统一控制面
+- 通过 MCP 网关集中管控外部 MCP 服务器访问
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2406bbfc5460` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59b1b394a8ae` · [字段定义](../../DATASET.md)*

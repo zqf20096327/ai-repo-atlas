@@ -2,9 +2,9 @@
 
 ⭐ 206 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
-**在自有基础设施上批量运行与管控 AI 编码代理的控制平面**
+**自托管控制面：在自有基础设施上批量运行编码代理**
 
-pi-dispatch 在用户自己的电脑或服务器后台运行 pi 编码代理：任务由定时、issue 标签或评论触发，在一次性密封容器中执行，受用户设定的消费限额约束，进度在本地网页控制台实时展示。支持三级参与模式（在环、近环、离环），离环模式下由第二个代理审查变更；GitHub/GitLab 项目默认止步于变更提案，合入仍由人决定。安装依赖 Docker 与 Node.js 22.19+，需自备 AI 提供商密钥或订阅。
+pi-dispatch 是一个在用户自己的电脑或服务器上后台运行 pi 编码代理的控制面。任务以一次性密封容器执行，可设置消费上限，状态在一个本地 Web 控制台（localhost:4790）实时展示；在 GitHub/GitLab 项目上默认止步于提议变更，由人决定是否合并。使用方式分 in/near/out of the loop 三档：手动跟随、停下提问、定时或事件触发并由第二个代理做 AI 审查。需要常开机器、Docker 与 Node.js 22.19+，自带浏览器控制台、doctor 检查与服务管理命令。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ pi-dispatch 在用户自己的电脑或服务器后台运行 pi 编码代理：�
 
 ## 能力要点
 
-- 后台并行运行多个编码代理，任务在一次性密封容器中执行
-- 按任务类别设置消费限额，超限即停止
-- 三级参与模式：在环观察、代理提问暂停等待、离环由第二个代理审查
-- 本地网页控制台展示队列、工作器、网络规则与触发器配置
+- 每个任务在一次性密封容器中运行并有消费上限
+- in/near/out of the loop 三档参与度控制，逐任务类别设置
+- 触发器支持定时、issue 标签与评论，第二代理可审查变更
+- Zero touch 指标统计近 7/30/90 天需人工介入比例
 
 ## 适用场景
 
-- 夜间定时批量整理代码库（如添加类型标注）
-- issue 打标签后自动触发修复任务并经人工审查合入
-- 多人或多代理并行处理仓库维护工作时控制支出与权限
+- 给仓库 issue 打标签自动触发修复任务
+- 夜间定时批量整理代码（如补类型标注）
+- 服务器上无人值守运行代理群并按预算控制开销
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ pi-dispatch 在用户自己的电脑或服务器后台运行 pi 编码代理：�
 
 > L17: work: **dark engineering**. It runs the pi coding agent for you in the background, on
 > L20: on GitHub or GitLab, the work stops by default at a proposed change, so what ships stays a person's decision.
-> L24: It is free and open source. You pay your AI provider for what the agent uses, or use a subscription you already hav
+> L35: Docker and Node.js 22.19 or newer, and a key from an AI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `47d09e00313b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ed07f05c0e10` · [字段定义](../../DATASET.md)*

@@ -2,44 +2,43 @@
 
 ⭐ 255 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rohasnagpal/legal-ai-skills) · 个人维护
 
-**法律 AI 技能插件：在 Claude Code/Codex 中组建 AI 律所团队**
+**为律师搭建 AI 律所的 Claude Code/Codex 技能包**
 
-以 Claude Code/Codex 插件形式安装的法律 AI 技能集合，组织为 1 个管理合伙人、18 名专科律师、15 名辖区法律顾问的分层团队，含 479 个法律技能与 32 个工作流，覆盖合同审查、尽调、证据分析、法律起草及 16 个司法辖区的法律检索。内置检索、公司查询、期限/利息计算、制裁名单筛查与文档生成工具；文档功能需自行安装 Node.js 18+、Pandoc、LibreOffice 或 OCRmyPDF 等本地引擎。通过 "Hello Rohas" 提示激活，另提供 Google Docs 侧边栏试点。README 明确输出需合格法律专业人士复核。
+一组面向法律从业者的 AI agent 技能与工作流集合：通过在 Claude Code 或 Codex 中粘贴一条安装指令导入，运行后组成一个虚拟律所——1 个管理合伙人、15 个辖地法律顾问、18 个专业方向律师、4 个 Pro 套件，共享 494 个法律技能与 32 个工作流，覆盖案务协调、客户拓展与律所运营。作者另售卖付费的 Certified Legal AI Specialist 课程。安装与详细说明依赖官方站点。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 1 名管理合伙人 + 18 名专科律师 + 15 名辖区法律顾问的分层协作架构
-- 479 个法律技能与 32 个工作流，覆盖 16 个司法辖区
-- 内置法律检索、SEC EDGAR/GLEIF/Companies House 公司查询、期限与利息计算器、制裁名单筛查
-- "Should I Sue" 流程读取本地文件夹文档并给出诉讼/仲裁/调解等路径建议
+- 1 个管理合伙人 agent 分派团队并审查产出
+- 15 个国家/辖地法律顾问与 18 个专业律师角色
+- 494 个法律技能与 32 个共享工作流
+- Contracts/Disputes/IP/Cyber 四个 360 Pro 套件
 
 ## 适用场景
 
-- 在 Claude Code 中进行合同审查、尽调与法律起草
-- 跨 16 个司法辖区检索官方法律来源与判例
-- 将合同、邮件等材料放入文件夹询问是否起诉
-- 为 M&A、离婚、诉讼准备等事项走预设工作流
+- 在 Claude Code 中快速搭建多角色法律 AI 团队
+- 按国家做本地法律研究与合规分析
+- 规划律所的客户获取与运营流程
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`工作流自动化` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: # Set Up an AI-Powered Full-Service Law Firm in 90 Seconds
-> L159: - **Claude Code:** run `claude plugin marketplace add rohasnagpal/legal-ai-skills`, then `claude plugin install le
+> L3: Open **Claude Code** or **Codex** (desktop app, CLI or IDE extension) and paste:
+> L19: - **Shared by everyone:** **494 Legal Skills and 32 Workflows**, plus a library, tool room and records room support
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `68ace2e0e1f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `84dbba2f884a` · [字段定义](../../DATASET.md)*

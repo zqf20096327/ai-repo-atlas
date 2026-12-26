@@ -2,9 +2,9 @@
 
 ⭐ 247 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bitrouter/bitrouter) · [官网](https://bitrouter.ai) · 组织维护
 
-**面向开发者的 OpenAI/Anthropic 兼容推理网关与路由器**
+**统一的 LLM 推理网关与路由器，供开发者接入多提供商**
 
-以 Rust 编写的独立网关服务：运行一个网关即可接入多个模型与 provider，客户端通过 OpenAI Chat Completions、Responses 或 Anthropic Messages 三种协议连接，支持跨协议路由与按优先级的 provider 回退，路由策略以文件形式保存、显式发布。通过 GitHub Releases 提供各平台独立二进制，也可用 cargo 从源码构建。提供 CLI 发起请求、模型选择器、可选 MCP 上游工具与独立的 BRO 本地 harness。托管云端凭证获取不随开源版本分发。
+用 Rust 编写的推理网关与路由器：运行一个网关服务，向现有客户端暴露 OpenAI Chat Completions、Responses 与 Anthropic Messages 三种协议端点，支持跨协议路由、按优先级的提供商回退，以及以文件形式保存、显式发布路由策略。凭 API key 或订阅登录接入提供商，自带 CLI 请求工具与模型目录；可选集成上游 MCP 服务器与独立的 BRO 本地 harness。通过 GitHub Releases 安装器或 cargo 源码构建运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- OpenAI 与 Anthropic 协议兼容，一个网关服务多种客户端 SDK
-- 跨协议路由与基于优先级的 provider 回退
-- 路由策略保存在用户自己的文件中，需显式发布生效
-- 提供 /bitrouter Agent Skill 与 npx 安装方式辅助配置
+- OpenAI 与 Anthropic 协议兼容的单一网关端点
+- 跨协议路由与基于优先级的提供商回退
+- 路由策略保存在用户文件中，需显式发布激活
+- 提供 Agent Skill 辅助安装与配置
 
 ## 适用场景
 
-- 在本地统一接入多个 provider 的 API key 并做回退路由
-- 让现有 OpenAI/Anthropic SDK 客户端通过同一网关切换模型
-- 按策略文件做可审查的模型路由与成本控制
+- 为已有 OpenAI/Anthropic SDK 客户端统一接入多个模型提供商
+- 按成本与优先级配置提供商回退策略
+- 在本地搭建带可审查路由策略的推理网关
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 mid · 依据 README sha `42d5077c5c89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e37a354d1b13` · [字段定义](../../DATASET.md)*

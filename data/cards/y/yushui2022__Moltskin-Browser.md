@@ -2,9 +2,9 @@
 
 ⭐ 396 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yushui2022/Moltskin-Browser) · [官网](https://github.com/yushui2022/Moltskin-Browser/releases) · 个人维护 · 中文 README
 
-**给多账号运营与 AI Agent 用的反检测指纹浏览器**
+**给多账号运营与 AI Agent 用的指纹隔离浏览器**
 
-基于打过 10 个 C++ 补丁的 Chromium 159 构建的开源反检测指纹浏览器，每个配置文件拥有独立硬件/Canvas/WebGL/WebRTC 指纹、独立 Cookie 与代理，可用作桌面多账号浏览器，也可作为隔离的隐形 Chromium 供 Antigravity、Claude Code、Codex、Cursor、Playwright、browser-use 通过 MCP 与 CDP 驱动。内置 71 工具 MCP 服务器、moltskin-browser CLI、本地 FastAPI 守护进程与 SQLite 存储。提供 macOS/Windows 安装包、Linux 包与源码运行方式，MIT 许可。
+基于打过 10 个 C++ 补丁的 Chromium 159 的开源反检测指纹浏览器，每个窗口运行在独立 profile 目录中，拥有独立的硬件/OS 指纹、Cookie 与代理。面向多账号人工操作与 AI Agent 场景，内置 FastAPI 本地守护进程提供 REST API、CLI 与 MCP Server（71 个工具），支持导入 API-Key 的多模型切换与带人工审批门的 Side Agent。提供 macOS/Windows/Linux 安装包与源码运行方式，MIT 许可、数据本地存储。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- Chromium 159 内核加 10 个 C++ 反检测补丁，附验证脚本 verify_moltskin.py
-- 28,927 条一致性硬件签名池，支持 567/1,000 窗口零碰撞导入
-- 内置 71 工具零 Runtime.enable MCP 服务器与 moltskin-browser CLI
-- 支持从 AdsPower/BitBrowser 及 Excel/CSV/JSON 批量迁移配置
+- 基于 Chromium 159 的 10 个 C++ 补丁实现逐窗口指纹隔离（40/40 原生能力探针）
+- moltskin-mcp MCP Server 提供 71 个工具（profile/代理/页面控制/凭据等）
+- 支持 Playwright、browser-use、Stagehand 通过 CDP 接入隔离 profile
+- 本地 FastAPI 守护进程 + SQLite WAL + OS Keychain/DPAPI 加密，无云账号
 
 ## 适用场景
 
-- 多区域店铺/品牌运营的多账号隔离管理
-- 让 Claude Code 等 AI Agent 通过 MCP 驱动隔离浏览器窗口
-- 代理机构为客户做环境隔离与本地化 QA
-- 给自动化脚本接入带指纹伪装的 Playwright CDP
+- 为 Claude Code/Codex/Cursor 等 Agent 提供带独立指纹与代理的浏览器环境
+- 电商或社媒多账号的隔离窗口管理与批量操作
+- 从 AdsPower/BitBrowser 导入数据并一键迁移
+- 通过 MCP 工具让 Agent 自动化页面操作与定时社媒发布
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3: ### Open-Source Anti-Detect Fingerprint Browser for Multi-Account & AI Agents
-> L19: **Moltskin** is an open-source **anti-detect fingerprint browser** built on 10 orthogonal C++ patches for Chromium 
-> L129: Drive isolated Moltskin windows from **Google Antigravity**, **Claude Code**, **OpenAI Codex (GPT)**, **Cursor**, 
+> L19: **Moltskin** is a local-first, MIT open-source **anti-detect fingerprint browser** built on patched Chromium `159`.
+> L29: - **Built-In & External AI Control**: Multi-provider API switcher (`Import API-Key`) and Side Agent with human-appr
+> L64: - **MCP Server (`moltskin-mcp`)**: `claude mcp add moltskin -- /path/to/Moltskin-Browser/.venv/bin/moltskin-mcp`
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8181cb1c2279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8c2bb9f52121` · [字段定义](../../DATASET.md)*

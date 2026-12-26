@@ -2,9 +2,9 @@
 
 ⭐ 275 · C · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/landpai/cwick) · [官网](https://www.landpai.cn/?lang=en) · 个人维护
 
-**在单台 Apple Silicon Mac 上完整运行未裁剪大模型的纯 C 推理引擎**
+**Apple Silicon Mac 上的纯 C 端侧大模型推理引擎**
 
-用 C11 写成的端侧推理引擎，以单一二进制、无第三方依赖、无 Python 的形式读取官方发布的 checkpoint 并通过 OpenAI 兼容 API 提供服务；支持十五个 checkpoint，覆盖文本、图像、视频、音乐与语音管线，每次仅驻留一个模型，通过 /v1/models/switch 热切换。设计点为 128 GiB 内存的 Apple Silicon 机器：权重库放在 SSD 上按需流式读取，专家量化但 top-k 与层结构不裁剪。项目本身是「由 AI agent 从零编写并自我迭代」的实验产物，引擎即该循环的输出。仅支持 Apple Silicon 与 Metal，不支持 NVIDIA/ROCm。
+单一 C 二进制、无第三方依赖的端侧推理引擎，在 Apple Silicon 上按原样读取完整 checkpoint（不剪枝、不降低 top-k、无转换步骤），通过 OpenAI 兼容 API 提供 text/多模态、图像、视频、音乐与语音等十余个模型的服务；权重主体驻留 SSD，按专家逐 token 跨总线读取。项目本身由 AI agent 在优化—编译—基准—反馈循环中从零编写。限制：仅支持 Apple Silicon 与特定 checkpoint 清单，不支持 NVIDIA/ROCm。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 C 二进制、无第三方依赖、无转换步骤，直接读取发布的 checkpoint
-- 十五个 checkpoint 端到端支持，覆盖文本/多模态/图像/视频/音乐/语音
-- SSD 流式读取专家权重，128 GiB 内存机器运行 18–475 GiB 模型
-- OpenAI 兼容 chat API 与概率决策读取两种输出方式
+- 纯 C11 单二进制，无 Python、无第三方依赖，checkpoint 按发布原样读取
+- 支持 15 个完整 checkpoint，覆盖文本、图像、视频、音乐与语音管线
+- OpenAI 兼容 API + /v1/models/switch 热切换，同一时间常驻一个模型
+- SSD 作为内存层级的 MoE 专家流式读取，Metal 为默认后端
 
 ## 适用场景
 
-- 在 128 GiB Apple Silicon Mac 上本地完整运行 MoE 大模型
-- 通过 OpenAI 兼容 API 在本地提供文本/图像/音乐/语音生成
-- 研究 SSD 流式加载与专家权重调度的实现方式
+- 在一台 Apple Silicon Mac 上本地运行完整的大模型
+- 通过 OpenAI 兼容 API 接入本地 text/图像/视频/音乐/语音生成
+- 为已有的 coding agent 或桌面聊天应用提供本地模型后端
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
+> L5: **CWICK runs a complete, never-pruned large model on a single Apple Silicon Mac.**
 > L9: checkpoint as published and serves it through an OpenAI-compatible API.
-> L21: Fifteen checkpoints are supported end to end today — not by design a closed list,
-> L122: * **Apple Silicon**, with 128 GiB as the design point. The planner reads the
-> L164: - **One binary, four subcommands**: `setup` (synthetic verification model), `run`
+> L147: * **NVIDIA and ROCm are not supported.** This is a deliberately narrow engine for
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4fe6cb877239` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `294fe03384e9` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # api7/aisix
 
-⭐ 256 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway) · 组织维护
+⭐ 256 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/api7/aisix) · [官网](https://api7.ai/ai-gateway)
 
-**面向平台团队的 Rust 开源 LLM/AI Agent 网关**
+**面向平台团队的 LLM/AI agent 流量统一网关**
 
-以单个静态二进制运行的 Rust 网关，在 OpenAI、Anthropic、Gemini、Bedrock、Azure OpenAI、DeepSeek 等上游前提供统一的 OpenAI 兼容 API，支持 Anthropic Messages 双向转换、路由与故障转移（6 种策略）、集成模型、语义路由、限流、护栏、缓存、MCP/A2A 网关、入站鉴权与 Prometheus/OTLP 可观测性。配置经 resources.yaml 声明并 SIGHUP 热重载，或接 etcd 组多副本集群；无控制平面、无数据库即可运行。预算与支出上限等功能归入其商业产品 Enterprise/Cloud。
+用 Rust 编写的 AI 网关，以单个静态二进制运行，在多个模型提供方前面提供统一的 OpenAI 兼容 API。功能包括路由与故障转移（六种策略）、速率与并发限制、输入输出内容护栏、精确匹配缓存、MCP 与 A2A 代理、入站 API key/OIDC 认证以及 Prometheus/OTLP 可观测性。配置通过 resources.yaml 声明并支持 SIGHUP 热重载，或多副本集群通过 etcd；控制平面功能（预算、仪表盘）属于商业化版本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 单一静态二进制，resources.yaml 热重载或 etcd 多副本
-- OpenAI 与 Anthropic 两种线格式入站，五种原生适配器族出站
-- MCP 网关与 A2A agent 网关、语义路由与集成 judge 模型
-- 183 个端到端场景文件（496 例）覆盖现有功能
+- OpenAI 与 Anthropic 双线格式接入，客户端指向单一 base_url 即可切换模型
+- 六种路由策略（加权轮询、一致性哈希、failover、least_cost/latency/busy）与 ensemble 模型
+- 护栏支持 Presidio、Lakera、OpenAI Moderation、Bedrock Guardrails、Azure AI Content Safety 等
+- MCP 网关（/mcp）与 A2A agent 网关（/a2a/:agent），配网关持有凭证与工具命名空间
 
 ## 适用场景
 
-- 用统一 base_url 接入多家模型供应商并切换模型不改代码
-- 为 LLM 流量集中实施限流、护栏与缓存治理
-- 在网关层聚合 MCP 服务器与 A2A agent 并管控访问
-- 多副本集群共享限流计数与配置（etcd/Redis）
+- 为平台团队提供统一入口，管理多个 LLM 提供方的流量与配额
+- 在输入输出侧执行 PII 检测与内容策略
+- 为上游 MCP 服务器与 A2A agent 提供带鉴权的代理入口
+- 多副本集群下用 etcd 共享网关配置与限流计数
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L26: gateway puts a single, OpenAI-compatible API in front of every LLM provider — OpenAI,
-> L97: - **One API, every model.** Speak the OpenAI *or* Anthropic wire format in; the gateway
-> L145: - **MCP gateway** — front registered upstream MCP servers at `/mcp` with gateway-held
+> L28: endpoint. It gives platform teams one place to route, govern, secure, and observe LLM
+> L105: - **Production controls built in.** Routing & failover, rate limits, guardrails, caching,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `30c2b7155eb7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5facdd2032cb` · [字段定义](../../DATASET.md)*

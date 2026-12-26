@@ -2,9 +2,9 @@
 
 ⭐ 531 · HTML · 推送 2026-12-24 · [GitHub](https://github.com/luohongk/Embodied-AI-Daily) · [官网](http://luohongkun.top/Embodied-AI-Daily/) · 个人维护 · 中文 README
 
-**自动抓取 arXiv 具身智能相关论文的每日更新清单**
+**面向具身 AI 研究者的 arXiv 每日论文自动聚合清单**
 
-该仓库按预定义关键词（VLN、VLA、SLAM、3D、World Model 等）自动抓取 arXiv 最新论文，每个关键词对应 README 一个分区（最多 20 篇），完整列表（每关键词最多 80 篇）存于 papers/ 目录，每日自动更新，issue 区展示最新 10 篇；每篇论文附 AI 深度总结（调用 DeepSeek API，作者称需付费）。提供网页版入口，Watch 仓库可获每日邮件通知。维护者为个人，README 另含赞助二维码与致谢来源项目。
+按预定义关键词（VLN、VLA、SLAM、3D 等）自动抓取 arXiv 最新论文的每日更新仓库，每个关键词每日收录最多 20 篇，完整列表存于 papers/ 目录，issue 区展示最新 10 篇；每篇附 AI 深度中文总结（调用 DeepSeek API，产生付费开销），并提供网页版阅读入口与 Watch 邮件订阅。项目灵感来自 cv-arxiv-daily 与 Research-Paper-Skills。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按关键词自动抓取 arXiv 论文并每日更新
-- 每篇论文附 AI 深度中文总结（调用 DeepSeek API）
-- README 分区 + papers/ 目录完整列表的两级组织
-- Watch 仓库可订阅每日邮件通知
+- 按关键词自动抓取 arXiv 论文，每日更新
+- 每篇论文附带 AI 深度中文总结（DeepSeek API）
+- README 分节 + papers/ 目录完整列表（每关键词最多 80 篇）
+- 提供 Web 阅读页面与 Watch 邮件订阅
 
 ## 适用场景
 
-- 追踪 VLN、VLA、SLAM 等具身智能方向的最新论文
-- 通过 AI 总结快速了解论文要点
-- 订阅每日论文更新邮件
+- 每天跟踪 VLN/VLA/SLAM 等方向的 arXiv 新论文
+- 通过中文 AI 总结快速了解英文论文要点
+- 订阅邮件获取具身 AI 领域每日论文通知
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: _Automatically fetches the latest arXiv papers on **VLN · VLA · SLAM · 3D · Embodied AI**_
 > L29: This project automatically fetches the latest papers from **arXiv** based on predefined keywords.
-> L20: 每篇论文的 **AI 深度总结**都会调用大量 DeepSeek API（需付费）。如果这个项目对你有帮助，欢迎请作者喝杯咖啡，支持服务器与 API 开销 🙏
+> L30: - Each section in the README corresponds to a **search keyword** (up to **20 per keyword**).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0fca8ece82cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf597162ed3a` · [字段定义](../../DATASET.md)*

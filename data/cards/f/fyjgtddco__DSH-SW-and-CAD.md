@@ -2,15 +2,15 @@
 
 ⭐ 100 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fyjgtddco/DSH-SW-and-CAD) · [官网](https://space.bilibili.com/3537104783018949?spm_id_from=333.1007.0.0) · 个人维护 · 中文 README
 
-**面向 SolidWorks 机械设计的 DeepSeek Harness 工程模式预设**
+**给机械设计者的 DeepSeek Harness 工程模式预设：建模到出图**
 
-面向 CAD / SolidWorks 机械设计的 DeepSeek Harness（0.2.x）Agent 预设，以从需求到出图交付为目标：需求访谈 → 三维建模 → 有限元校核 → 工程图输出，关键闸门以 Python 脚本强制执行。通过 win32com 驱动 SolidWorks 建模，内置纯 Python/numpy 有限元与疲劳校核，支持多子代理并行建模与 SW 进程监控排队，凭据由宿主进程 HMAC 签名防伪造。仅支持 Windows，需本地 SolidWorks 与 Python 环境。
+面向 CAD/SolidWorks 机械设计的 DeepSeek Harness 0.2.x Agent 预设与插件集，以完成工图为目标串联需求访谈、三维建模、有限元校核与出图交付。包含 7 个技能、12 个门禁/桥接脚本与 14 个物理模块；关键流程闸门以 Python 代码强制执行，凭据由宿主进程 HMAC 签名防伪造。支持多子代理并行建模与 SW 使用权外部监控排队。限 Windows、需 SolidWorks 2018~2025 与 Python 3.8+，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 通过 Python win32com 驱动 SolidWorks 2018~2025 建模与出图
-- 纯 Python + numpy 有限元（2D CST / 3D CTE）与疲劳寿命校核，可选 Gmsh/CalculiX 等后端
-- 多子代理分房间并行建模，SW 使用权由外部监控器 FIFO 排队
-- 材料/物理/领域三大防线门禁，凭据宿主 HMAC-SHA256 签名、fail-closed
+- 通过 win32com 驱动 SolidWorks 2018~2025 建模与出图
+- 内置有限元与疲劳校核（numpy CST/CTE，可选 Gmsh/CalculiX 等）
+- 材料/物理/领域三大硬门禁，凭据由宿主进程签名
+- 多子代理并行建模，SolidWorks 使用权由外部监控器 FIFO 排队
 
 ## 适用场景
 
-- 从一句需求出发生成零件或装配体的 SolidWorks 模型与工程图
-- 对设计方案进行有限元静力与疲劳寿命校核
-- 多零件装配任务的并行子代理建模与统一验证
+- 从一句需求出发完成零件三维建模与工程图交付
+- 装配体拆分多房间并行建模并自动总装
+- 对设计做有限元静力与 30 年寿命疲劳校核
+- 按 GB/T 规范出三视图并做图纸几何校验
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` · 领域:Agent 开发
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L4: > **面向 CAD / SolidWorks 机械设计的 DeepSeek Harness Agent 预设。**
-> L15: |目标平台|DeepSeek Harness **0.2.x**（Electron 桌面版 / `dsh web`）|
+> L5: > 以「完成工图」为唯一目标：需求访谈 → 三维建模 → 有限元校核 → 出图交付，
 > L55: |真的驱动 SolidWorks 建模|Python `win32com`，SW 2018 ~ 2025，单位 mm|
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 low · 依据 README sha `0af3c859b5be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1a4f5693d793` · [字段定义](../../DATASET.md)*

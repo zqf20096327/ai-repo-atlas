@@ -2,9 +2,9 @@
 
 ⭐ 86 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BradPita/Win-AI-Wheelhouse) · [官网](https://huggingface.co/BradPita/Win-AI-Wheelhouse) · 个人维护 · 中文 README
 
-**为 Windows AI 开发者聚合预编译 wheel 的目录仓库**
+**为 Windows AI 开发者聚合预编译 Python wheel 直链的清单**
 
-按版本（Python/PyTorch/CUDA/CXX11 ABI）组织表格，收录 PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、Nunchaku、NATTEN、Triton、bitsandbytes 等库的 Windows 预编译 wheel 下载直链；通过 GitHub Actions 定期自动抓取更新，聚合 Wildminder、lldacing、mjun0812、Kijai 等多来源资源，并提供 CXX11 ABI 检测脚本与选择指南。本仓库本身不发布包，用户用 pip 安装直链 wheel。
+以目录形式按库（PyTorch、Torchaudio、Flash Attention、xformers、SageAttention、NATTEN、Triton、bitsandbytes 等）和版本组合（Python/PyTorch/CUDA/CXX11 ABI）整理 Windows 平台预编译 wheel 的下载直链，用户复制链接用 pip 安装即可免编译。通过 GitHub Actions 定期自动抓取更新，聚合 Wildminder、lldacing、mjun0812 等多个社区来源，并提供 CXX11 ABI 的检测方法与选择指南。仅收录链接与元数据，不含构建流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- GitHub Actions 自动抓取并按版本/依赖分类展示 wheel 链接
-- 多来源聚合：Wildminder、lldacing、mjun0812、Kijai、BradPita 等贡献者的预编译资源
-- 提供 CXX11 ABI 检测代码与逐档选择指南
-- 收录 SageAttention、Nunchaku、NATTEN、Triton、bitsandbytes 等多库
+- 按 Python/PyTorch/CUDA/CXX11 ABI 版本组合整理 wheel 下载直链
+- GitHub Actions 定期自动抓取与更新链接
+- 提供 CXX11 ABI 检测代码与版本选择指南
+- 聚合多个社区贡献者的预编译来源并标注出处
 
 ## 适用场景
 
-- 在 Windows 上安装 Flash Attention、SageAttention 等无官方 wheel 的库
-- 为 ComfyUI / Stable Diffusion 环境匹配 PyTorch/CUDA 对应的扩展 wheel
-- 按 CXX11 ABI 标记排查扩展库与 PyTorch 的链接兼容性
+- 在 Windows 上安装 Flash Attention 等无官方 wheel 的库而不自行编译
+- 按本机 Python/PyTorch/CUDA 版本查找匹配的预编译包
+- 为 ComfyUI、Stable Diffusion 相关环境快速配齐依赖
 
 ## 场景标签
 
- · 领域:开发工具/包分发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0ae8405b4c25` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c1565ed6f489` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 162 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mbzuai-oryx/LoopedWSP) · [官网](https://mbzuai-oryx.github.io/LoopedWSP/) · 组织维护
 
-**LLM 手写权重的循环 Transformer 权重与提示词仓库**
+**发布 LLM 手写权重的循环 transformer 及算法推理实验结果**
 
-MBZUAI 团队发布的仓库，收录由 Claude 在无训练条件下手写权重的十个小型循环 Transformer（looped weight-space programming），单块权重反复迭代逐步推进求解。weights/ 目录提供权重与 run.py 运行脚本，prompts/ 目录保存实验原始提示词，覆盖 Maze-Hard、Sudoku-Extreme、Tower of Hanoi 等任务。运行仅需 Python 3 与 numpy，采用 MIT 许可。
+MBZUAI 团队的研究成果仓库：提出 looped weight-space programming，由 Claude Opus 5.5 在 Claude Code 会话中不经训练直接设定小型 transformer 的全部权重，用于求解 Maze-Hard、Sudoku-Extreme、Tower of Hanoi、GraphWalks 等十个算法推理任务。仓库内含十个 transformer 的权重文件与统一运行脚本 run.py（仅需 Python 3 与 numpy）、各实验的原始 prompt、论文与博客链接、Hugging Face 权重与在线 demo。面向算法推理与可解释性研究者。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MBZUAI 团队发布的仓库，收录由 Claude 在无训练条件下手写权�
 
 ## 能力要点
 
-- weights/ 目录含十个手写权重 Transformer 及通用运行脚本 run.py
-- 循环结构：同一权重通过更多循环求解更大规模问题
-- prompts/ 目录保存每个实验发给 Claude 的完整首条消息
-- 提供浏览器内迷宫求解演示与 Hugging Face Space
+- weights/ 目录含十个 transformer 权重及单一 run.py 运行脚本
+- 依赖仅 Python 3 与 numpy，无训练流程
+- prompts/ 目录保存各实验发送给 Claude 的原始提示词
+- 权重同时发布于 Hugging Face 并提供浏览器内 demo
 
 ## 适用场景
 
-- 复现长算法推理任务上的手写权重 Transformer 结果
-- 研究循环 Transformer 的机制与可解释性
-- 在本地用 numpy 运行权重验证迷宫/数独/汉诺塔求解
+- 复现论文中迷宫、数独、汉诺塔等任务的求解结果
+- 研究循环 transformer 在长程算法推理上的机制
+- 对比 LLM 手写权重与梯度下降训练得到的模型
 
 ## 场景标签
 
- · 领域:机器学习研究/算法推理
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L34: The weights of every transformer and the prompts Claude received are all in this repository.
-> L56: ## Run the weights
-> L58: The `weights/` folder holds ten of the transformers together with `run.py`, one short script that runs any of them.
+> L17:  arXiv paper 2612.41432
+> L36: The weights of every transformer and the prompts Claude received are all in this repository.
+> L60: The `weights/` folder holds ten of the transformers together with `run.py`, one short script that runs any of them.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `85ba26bdcab1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `24b6111c0b9c` · [字段定义](../../DATASET.md)*

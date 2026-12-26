@@ -1,17 +1,17 @@
 # hongfaqiu/rokbot
 
-⭐ 357 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 个人维护 · 中文 README
+⭐ 357 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
 
-**自托管多机器人 AI 工作区，提供六端原生客户端**
+**自托管多 Bot AI 工作空间，六端客户端接入多模型**
 
-自托管的多机器人 AI 工作区：每个 bot 可配置独立 persona、Markdown 持久记忆与模型路由（API key + OAuth 热切换、最多 12 个 fallback），并可选配沙箱化 Debian Linux 桌面容器（Xvfb + noVNC + Chromium/Playwright）。客户端覆盖 Web、macOS、Windows、Linux、iOS（SwiftUI）与 Android（Jetpack Compose），提供实时语音、Interactive Canvas、插件市场、定时任务与内置 Tailcat P2P 远程访问。四种部署模式从 1C/512MB VPS 到多机算力池，控制面与执行后端分离。
+自托管的多 Bot AI 工作空间：每个 Bot 可配置独立 persona、Markdown 持久记忆与专属模型路由（API key + OAuth 热加载 + 最多 12 个 fallback）。控制面与执行后端分离，提供四种部署模式（容器沙箱/宿主机/远程池/No-Box），沙箱内运行 Debian 桌面与 Chromium/noVNC。支持实时语音、交互画布、插件平台与 P2P 远程访问，客户端覆盖 Web、Electron 桌面、SwiftUI iOS 与 Jetpack Compose Android。AGPL-3.0 许可，另提供商业授权。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | AGPL-3.0 |
+| 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每个 bot 独立模型路由：API key + OAuth 热切换，最多 12 个有序 fallback
-- boxd 沙箱 Linux 桌面容器（noVNC 实时接管，最多 8 个 Fork 桌面）
-- 六端原生客户端共享同一类型化协议，含 38 种语言与二进制差分 OTA
-- 内置 Tailcat P2P 加密远程访问（QR 配对，无需公网 IP）
+- 每个 Bot 独立模型路由：API key + OAuth 热加载 + 最多 12 个 fallback
+- boxd 沙箱 Linux 桌面：Chromium/Playwright、最多 8 个并发 Fork、noVNC 接管
+- 四种部署模式（容器/宿主机/远程池/No-Box），核心能力在所有模式可用
+- 六端原生客户端共享同一类型化协议，支持 38 种语言与二进制差分 OTA
 
 ## 适用场景
 
-- 在自有服务器上搭建多 bot AI 团队并跨设备使用
-- 让 bot 在沙箱桌面中执行浏览器与代码任务
-- 通过 iOS/Android 原生 App 随时访问工作区
-- 低配 VPS 上仅运行聊天/记忆/语音/Canvas（No-Box 模式）
+- 在自有服务器上私有化部署多 Bot AI 团队
+- 给每个 Bot 配置不同 persona 与持久记忆协同工作
+- 让 Bot 在沙箱 Linux 桌面中操作浏览器完成任务
+- 通过 P2P 加密通道远程访问自家部署
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L20: **RokBot** isn't another thin chat wrapper. It's a cleanroom, self-hosted **multi-bot AI operating system** built f
-> L46: - **🔀 Any Model, OAuth Hot-Reload & Up to 12 Fallbacks**: Mix API keys and direct **OAuth login** (OpenAI, Claude, 
-> L53: RokBot cleanly separates its control plane (`@rokbot/host`) from its execution backend (`box`), giving you **4 flex
+> L16:  A private, always-on AI team on your own server — with real computers, flagship polish, and six true native apps.
+> L18: **RokBot** isn't another thin chat wrapper. It's a cleanroom, self-hosted **multi-bot AI operating system** built f
+> L61: RokBot cleanly separates its control plane (`@rokbot/host`) from its execution backend (`box`), scaling from a tiny
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b029b11a60fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8b600eec4f5b` · [字段定义](../../DATASET.md)*

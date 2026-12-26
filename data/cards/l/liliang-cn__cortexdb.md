@@ -1,10 +1,10 @@
 # liliang-cn/cortexdb
 
-⭐ 555 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liliang-cn/cortexdb) · [官网](https://liliang-cn.github.io/cortexdb/) · 个人维护 · 中文 README
+⭐ 555 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/liliang-cn/cortexdb) · [官网](https://liliang-cn.github.io/cortexdb/) · 个人维护
 
-**给编码 Agent 的共享本地记忆库：知识图谱+单文件存储**
+**编码 agent 的本地共享记忆库：图谱+本体，单 SQLite 文件**
 
-以 Go 编写的本地优先 Agent 记忆库，全部数据存于一个 SQLite 文件。以插件形式接入 Claude Code、Codex、Cursor 等编码 Agent，自动捕获会话中的偏好、决策与项目事实，在下次会话开始前召回；多台机器可通过一个 gRPC 服务器共享同一记忆。内置知识图谱（SPARQL/Cypher/本体/推理）、DAG 形式的 Agent 工作流记录，无需嵌入模型即可运行，可选接入嵌入模型获得语义搜索。同时提供 CLI、MCP 服务器、gRPC 服务器及 Rust/Python/Node 客户端。
+面向 Claude Code、Codex、Cursor 等编码 agent 的本地优先记忆层：以单个 SQLite 文件存储，提供知识图谱、本体约束与可追溯推理。记忆在工作过程中被捕获并在下一次提示前召回；多 agent 与多机器可指向同一 gRPC 服务器共享一个记忆库。内置词法搜索，无需模型；可选内置多语言向量模型实现语义搜索，无需 API key。另提供 CLI、MCP 服务器、gRPC 服务器、Web 实时视图及 Rust/Python/Node 客户端。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单 SQLite 文件存储，local-first 架构
-- 通过插件机制接入 Claude Code/Codex/Cursor 等多款编码 Agent，并经 gRPC 服务器实现多机共享
-- 知识图谱支持 SPARQL/Cypher/本体/推理
-- 无嵌入模型也可运行，可选添加模型用于语义搜索
+- 多 agent 共享同一记忆库（经 cortexdb-grpc 服务器）
+- 词法搜索开箱即用，内置多语言模型可加语义搜索且无需 API key
+- 知识图谱支持 SPARQL、Cypher、本体、推理与历史
+- DAG 形式的 agent 工作流及 append-only 调用记录
 
 ## 适用场景
 
-- 让多个编码 Agent 和多台机器共享同一份项目记忆
-- 在会话间保留偏好、决策与项目事实
-- 为 Agent 工作流提供可追溯的执行与决策记录
+- 让多个编码 agent 和多台机器共享项目偏好、决策与事实
+- 为 agent 工作流保留可追溯的执行与决策记录
+- 本地离线环境下为 agent 提供语义记忆检索
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` `语义搜索` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: Memory your coding agents share. Tell Claude Code something once, and Codex, your other machines and next week's ses
 > L59: - **One brain, many agents.** Point every agent and machine at one `cortexdb-grpc` server and they share it.
-> L63: - **A real knowledge graph.** SPARQL, Cypher, ontology, inference and history, if you want to go deeper.
+> L62: - **Agent workflows with a record.** Reasoning, execution, decision and validation nodes in a DAG, advanced under a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c030d77c4d6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6e1fbb62f7ef` · [字段定义](../../DATASET.md)*

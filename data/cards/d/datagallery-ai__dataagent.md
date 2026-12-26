@@ -2,9 +2,9 @@
 
 ⭐ 666 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
 
-**自托管数据分析 Agent 工作台：自然语言提问并保留结果与执行记录**
+**企业数据分析 AI agent 工作台：自然语言提问并保留执行痕迹**
 
-DataAgent（DataFoundry）是开源数据分析 AI 工作台，将数据源、知识、工具与 agent 运行时整合到一个可治理的工作区。用户以自然语言定义任务，agent 调用配置的工具分析本地输入目录或数据库（NL2SQL），生成的文件与执行轨迹保存在会话中，可恢复会话追问或取回文件。支持自托管部署、按工具单独配置模型，通过 REST/AG-UI/A2A 或 Python SDK 集成到自有应用，提供 Web 工作台与终端 TUI 两种界面。需 Git、Node.js 22.12+ 与 uv，从源码脚本部署。
+开源数据分析 AI 工作台，将数据源、知识、工具与 agent 运行时整合到一个可治理的工作区。用户以自然语言提问，agent 调用配置的工具分析输入（本地文件目录、NL2SQL 数据库、外部语义服务），生成的文件、会话结果与模型/工具调用日志和 trace 均保留在会话中，可恢复会话继续追问。支持自托管部署、服务器端按工具配置多模型。提供 Web 工作台与终端 TUI 两种界面，并可通过 REST、AG-UI、A2A 集成到自有应用。
 
 ## 筛选速览
 
@@ -16,31 +16,31 @@ DataAgent（DataFoundry）是开源数据分析 AI 工作台，将数据源、�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Web 工作台与终端 TUI 双界面，共享同一服务端会话
+- 自托管部署，服务器配置中可为默认模型与各工具分别配置模型
 - NL2SQL 数据库问答与本地文件目录分析
-- 会话可恢复，保留生成文件与模型/工具调用日志轨迹
-- REST、AG-UI、A2A、Python SDK 集成接口，支持 MCP 与插件扩展
+- 会话可恢复，保留生成文件与模型/工具调用日志 trace
+- Web 工作台、终端 TUI 双界面，REST/AG-UI/A2A 集成接口
 
 ## 适用场景
 
-- 用自然语言查询数据库并取回分析结果文件
-- 通过 SSH 在终端里运行数据分析任务
-- 把数据分析 agent 集成到自己的应用中
-- 自托管部署并按工具配置不同模型
+- 用自然语言分析本地数据文件并留存输出
+- 对数据库提问做 NL2SQL 交互式分析
+- 通过 trace 审计模型的工具与调用过程
+- 将数据分析 agent 集成进自有应用
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`数据分析` `Agent 框架` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  An enterprise-grade data agent
 > L27: - **Self-hosted deployment and multi-model support.** Run DataAgent on your own machine or server. Configure the de
-> L41: Set `LLM_MODEL`, `LLM_BASE_URL`, and `LLM_API_KEY` for your OpenAI-compatible model in the DataAgent Home `.env` (d
-> L55: Use the Web workbench for day-to-day analysis and file previews, or the TUI when working from a terminal or over SS
+> L50: 2. **Run the analysis.** The agent uses the available tools to analyze inputs and saves generated files in the sess
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `eb2e13d4d0fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5b2305444817` · [字段定义](../../DATASET.md)*

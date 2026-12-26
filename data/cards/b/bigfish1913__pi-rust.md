@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 454 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护
+⭐ 454 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**Rust 编写的 coding-agent 运行时与终端 CLI，供开发者构建/运行编程代理**
+**给开发者的 Rust 编码 agent 运行时与终端 CLI**
 
-library-first 的 Rust coding-agent 运行时，由 11 个可组合 crate 组成：provider 适配层、可崩溃恢复的持久 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI；同一实现可作为嵌入式 SDK 或独立的 rpi CLI 使用。会话以 JSONL 持久化，进程崩溃后从最后提交帧恢复。支持通过 models.json 配置 OpenAI/Anthropic 兼容网关，并提供 faux 离线 provider 用于无密钥、无网络的确定性测试。项目始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重实现。
+以库为先的 Rust 编码 agent 运行时，附带终端 agent 与 TUI/Web/桌面界面；由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可复用运行时与稳定插件 ABI，同一实现可作嵌入式 SDK 或独立 rpi 命令使用。项目始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重写，后加入自有插件 ABI。会话以 JSONL 持久化并支持崩溃后从最后提交帧恢复。安装提供预编译脚本、npm、crates.io、brew/scoop 等途径，要求 Rust 1.88+ 或 Node.js 20+ 视安装方式而定。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ library-first 的 Rust coding-agent 运行时，由 11 个可组合 crate 组成
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 11 个 crate 组成的 library-first 架构，可作嵌入式 SDK 或独立 CLI
+- 11 个 crate 组成的库优先架构，可作 SDK 嵌入或 CLI 运行
 - 会话持久化为 JSONL，崩溃后从最后提交帧恢复
-- 通过 models.json 接入 OpenAI/Anthropic 兼容网关，含 compat 兼容性配置项
-- faux 离线 provider 支持无 API key 的确定性 agent 循环测试
+- 支持 OpenAI 兼容网关与 Anthropic 兼容网关的 models.json 配置
+- 宿主模式下可在一个本地进程运行多个独立会话
 
 ## 适用场景
 
-- 在终端中以 TUI/console 方式运行 coding agent 处理项目任务
-- 在自己的 Rust 进程中嵌入 agent 循环（rpi-agent/rpi-ai/rpi-tools）
-- 以 cdylib 插件形式为所有 rpi 会话扩展工具与 provider
-- 对接自建 OpenAI 兼容网关运行自定义模型
+- 在终端里以编码 agent 读取、修改项目代码并运行工具
+- 在自己的 Rust 进程内嵌入一个可定制 agent
+- 开发插件或自定义 provider 扩展所有会话
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ library-first 的 Rust coding-agent 运行时，由 11 个可组合 crate 组成
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
-> L18: agent built on top of it. Eleven composable crates span provider adapters, a
 > L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
+> L66: |A tool/provider that extends every session|`rpi-plugin-sdk`|`examples/plugin-stub`|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `389d5b2682ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e163a0702039` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 563 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rookiestar28/ComfyUI-OpenClaw) · 个人维护
 
-**给 ComfyUI 加安全自动化 API、管理面板与 8 平台消息机器人**
+**ComfyUI 的安全自动化编排层，支持8大消息平台触发**
 
-一个面向 ComfyUI 的安全优先编排层，以自定义节点包为核心产物，同时提供内嵌操作面板、远程管理控制台、安全默认的 HTTP API（webhook、触发器、定时任务、审批、预设、模型管理器）。支持 Discord、Telegram、WhatsApp、LINE、微信、KakaoTalk、Slack、飞书/Lark 8 个消息平台的接入与定时结果投递。项目强调安全边界：路由治理、控制面拆分、密钥服务端保管、多租户隔离、供应链与依赖加固，并随版本更新维护对特定 ComfyUI/前端版本的主机兼容性验证。
+面向 ComfyUI 的扩展节点包与嵌入式运维平台：提供 LLM 辅助节点（planner/refiner/vision/batch）、内置 OpenClaw 面板、独立远程管理控制台、默认安全加固的 HTTP API（webhook、触发器、定时任务、审批、预设、模型管理），并接入 Discord、Telegram、WhatsApp、LINE、微信、KakaoTalk、Slack、飞书/Lark 共 8 个消息平台。项目以安全为设计重点，包含控制面拆分架构、信任边界、密钥服务端管理与 CI 验证流程。维护方式以 ADR 决策记录约束产品边界。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 安全默认的 HTTP 自动化 API（webhook、触发器、计划任务、审批、预设）
-- 支持 Discord/Telegram/WhatsApp/LINE/微信/KakaoTalk/Slack/飞书 8 个消息平台
-- LLM 辅助节点（planner/refiner/vision/batch 变体）
-- 控制面拆分架构与 fail-closed 安全姿态、多租户隔离
+- ComfyUI 自定义节点包 + 嵌入式运维平台双形态
+- 8 个消息平台连接器，支持审批与定时回调投递
+- 安全加固：fail-closed 默认、SSRF 校验、密钥服务端管理
+- Parameter Lab 参数实验与版本化状态目录
 
 ## 适用场景
 
-- 通过消息平台远程触发和接收 ComfyUI 生成任务结果
-- 为 ComfyUI 搭建带审批与调度能力的生产级自动化流程
-- 移动端/远程浏览器管理 ComfyUI 运行状态
+- 通过 Telegram/Slack 等聊天平台远程触发和审批 ComfyUI 工作流
+- 以 webhook 与定时任务方式将 ComfyUI 接入自动化流水线
+- 在移动端浏览器上管理 ComfyUI 部署与运行状态
 
 ## 场景标签
 
-`图像生成` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `图像生成` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: ComfyUI-OpenClaw is a **security-first orchestration layer** for ComfyUI that combines hardened automation APIs, emb
 > L7: - **LLM-assisted nodes** (planner/refiner/vision/batch variants)
-> L18: - **Primary artifact**: ComfyUI custom node pack
+> L10: - **A secure-by-default HTTP API** for automation (webhooks, triggers, schedules, approvals, presets, rewrite recip
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `ca5477e956a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cb11fc9fdca5` · [字段定义](../../DATASET.md)*

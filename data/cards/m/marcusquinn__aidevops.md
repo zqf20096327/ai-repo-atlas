@@ -2,9 +2,9 @@
 
 ⭐ 490 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marcusquinn/aidevops) · [官网](https://www.aidevops.sh) · 个人维护
 
-**AI DevOps 框架：为开发者跨多种 AI 编码工具提供统一运维层**
+**跨 AI 编码工具的 DevOps 运行层：帮开发者端到端交付任务**
 
-aidevops.sh 是一个开源 AI DevOps 框架与多工具操作层，提供 OpenCode 原生插件，并对接 Claude Code、Codex CLI、Gemini CLI 等 10 余种 AI 编码工具。包含 17 个主 agent、2,350+ 子 agent、3,150+ 辅助脚本与 110+ 斜杠命令。核心机制包括：按需加载领域指南与 MCP 服务器以节省 token、按 simple/standard/thinking 分层路由任务、Git worktree 隔离并行会话、任务与记忆存于仓库、密钥不入聊天日志。MIT 许可，需自带模型订阅、API key 或本地模型。
+aidevops.sh 是一个开源（MIT）的 AI DevOps 框架与多运行层，包含 17 个主 agent、2,350+ 子 agent、3,150+ 辅助脚本和 110+ 斜杠命令，以原生 OpenCode 插件形式交付，并为 Claude Code、Codex CLI、Gemini CLI 等 10+ 编码工具提供集成。机制上按需加载领域指南与 MCP 服务器以节省 token，按 simple/standard/thinking 分层路由任务，在隔离的 Git worktree 中运行交互与自治 worker，任务与记忆存于仓库。通过 brew、源码安装，需配合用户已有的模型订阅或 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ aidevops.sh 是一个开源 AI DevOps 框架与多工具操作层，提供 OpenC
 
 ## 能力要点
 
-- 17 个主 agent、2,350+ 子 agent、3,150+ 辅助脚本、110+ 斜杠命令
-- 按需加载指南与 MCP 服务器，simple/standard/thinking 分层路由以降低 token 成本
-- Git worktree 隔离交互会话与后台 worker，主分支保持只读镜像
-- Pulse 每 2 分钟调度，按 auto-dispatch 标签派发无头 worker
+- 17 个主 agent、2,350+ 子 agent、110+ 斜杠命令的多 harness 运行层
+- 按需加载指南与 MCP 服务器、任务分层路由以降低 token 消耗
+- Git worktree 隔离运行交互会话与自治 worker，保护主分支
+- 多 provider 账户池在触发限流时自动轮换
 
 ## 适用场景
 
-- 在多个 AI 编码工具间统一管理任务、计划与会话记忆
-- 为 AI 辅助开发配置 worktree 隔离、密钥管理与签名发布流程
-- 为仓库配置定时自动 worker 与例行任务
-- 减少 AI 编码过程中的 token 开销与工具接线时间
+- 让 AI 编码助手跨多个工具共享任务、记忆与工作流
+- 用无人值守 worker 按计划处理打标签的 issue
+- 把 AI 辅助开发延伸到基础设施、安全、SEO 等领域
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **aidevops.sh** is a free, open-source AI DevOps
-> L7: OpenCode plugin alongside first-class integrations for
-> L56: - Route work across provider-neutral `simple`, `standard`, and `thinking` tiers
+> L6: framework and multi-harness operating layer — shipping a native
+> L79: provider. aidevops is a portable operating layer you can run across harnesses,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `59341e9fcc1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d3d084f8b78a` · [字段定义](../../DATASET.md)*

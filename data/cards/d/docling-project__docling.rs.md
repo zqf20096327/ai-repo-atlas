@@ -2,9 +2,9 @@
 
 ⭐ 199 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
-**文档转换引擎 Rust 移植：把 PDF/Office/音视频转成 LLM 可读格式**
+**为 LLM/RAG 管线把 PDF 等文档转成 Markdown 的 Rust 引擎**
 
-IBM docling 的 Rust 移植，用单个静态二进制将 PDF、Office、HTML、扫描件、音频视频等转换为 Markdown、docling JSON、RAG chunks 等输出，保留标题结构、表格与 OCR 识别，无需 Python/PyTorch。提供 CLI、Rust/Python/JS 库、HTTP 服务与 wasm 浏览器版；为 MarkItDown、Marker、MinerU 提供换导入即可迁移的兼容 API 层，并内置 MCP server 与 LangChain/AutoGen/Agent Framework 集成。模型文件（layout/OCR/TableFormer/Whisper，<1GB）需单独下载；ffmpeg 仅视频抽帧时需要。
+IBM docling 的 Rust 移植，将 PDF、Office、HTML、扫描件、音视频转换为 Markdown、docling JSON、HTML、LaTeX、RAG chunks 等格式，保持标题、表格结构与 OCR 结果。以单一静态二进制分发，无 Python/PyTorch 依赖，内置布局分析、TableFormer、OCR、Whisper 等 ONNX 模型。提供 CLI、Rust/Python/Node/wasm/HTTP 多语言接口，以及与 LangChain、AutoGen、Microsoft Agent Framework、MCP 的集成和可插拔后端机制。各 crates 需严格同版本升级。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ IBM docling 的 Rust 移植，用单个静态二进制将 PDF、Office、HTML、
 
 ## 能力要点
 
-- 单一静态二进制覆盖 PDF 版面分析、表格识别（TableFormer）与 OCR
-- 兼容 MarkItDown/Marker/MinerU 的 API，换导入即可迁移
-- 多语言接入：Rust、Python、Node/Bun、wasm、C header 及 HTTP 服务
-- 内置 MCP server，可接入 Claude Desktop/Cursor/VS Code
+- 单一二进制内运行布局分析、TableFormer、OCR 与 Whisper 等 ONNX 模型
+- 兼容 MarkItDown、Marker、MinerU 的导入迁移路径与 API
+- 多形态入口：CLI、Python/Node/Rust 库、浏览器 wasm、HTTP server、MCP server
+- 提供 docling-rag 子系统：监视文件夹与 Google Drive 的索引与引用式问答
 
 ## 适用场景
 
-- 把文档库批量转成 Markdown/JSON 供 RAG 管线使用
-- 在无 Python 环境的机器上做 PDF OCR 与表格提取
-- 给 Claude Desktop 等 agent 配一个文档转换 MCP 工具
-- 浏览器本地（wasm）转换文档，数据不出设备
+- 批量把 PDF/Office 文档转成 Markdown 供 RAG 管线使用
+- 通过 MCP 让 Claude Desktop/Cursor 等 agent 读取文档
+- 在浏览器端本地完成文档转换（wasm）
+- 为 LangChain/AutoGen 的记忆或向量库填充带页码的文档 chunks
 
 ## 场景标签
 
-`文档解析` `语音识别` `OCR` · 领域:知识与检索
+`RAG` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L16: **docling.rs** converts documents — PDF, Office, HTML, scans, audio — into
 > L17: Markdown, docling JSON and the other shapes an LLM or a RAG pipeline can
-> L25: match. docling.rs runs the same models from a single binary: PDF 4.3× faster
+> L121: - **From Python docling:** `from docling_rs import DocumentConverter`;
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e591be61c75a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a3b29adf6159` · [字段定义](../../DATASET.md)*

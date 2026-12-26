@@ -2,9 +2,9 @@
 
 ⭐ 327 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
-**给 PhotoCraft 用户带来本地 AI 生图/修图的 ComfyUI 伴生应用**
+**为 PhotoCraft 提供本地 ComfyUI 生成式 AI 图像功能的伴随应用**
 
-PxC 是 PhotoCraft 图像编辑器的伴生应用，通过本机运行的 ComfyUI 调用本地模型，在编辑器文档中以新图层返回结果。提供八种生成模式：文生图、版式生图、扩图、选区填充、选区移除、五种图像编辑、精修与放大，另含 BiRefNet/RMBG/SAM 3 抠图、内置 LLM 提示词增强、三变体挑选、队列批处理与模型文件一键下载。仅支持本地模型（GPU 推理），需 PhotoCraft 0.23.1+、8 GB VRAM 及约 12-20 GB 磁盘空间；为非官方社区项目。
+PxC 是 PhotoCraft 图像编辑器的伴随应用，通过本地运行的 ComfyUI 调用 GPU 上的模型，提供文生图、布局生图、扩图、选区填充、选区移除、编辑、精修、放大八种生成模式，结果以新图层形式回到文档。支持十余个本地图像模型及自定义模型文件，内置 LLM 提示词增强与看图写提示，含抠图模型、批量队列与模型文件下载。需 PhotoCraft 0.23.1+、ComfyUI、约 8 GB 显存 GPU 与 12–20 GB 磁盘；仅测试过 NVIDIA GPU。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ PxC 是 PhotoCraft 图像编辑器的伴生应用，通过本机运行的 ComfyU
 
 ## 能力要点
 
-- 八种生成模式：文生图/扩图/填充/移除/编辑/精修/放大等，结果以新图层返回
-- 支持 Ideogram 4.6、Qwen Image 2.1、Flux 3 Klein 等本地模型及自定义 checkpoint
-- 内置 LLM 提示词增强，草图/涂鸦模式下可读图自动生成提示词
-- SAM 3/BiRefNet/RMBG 抠图与 ComfyUI 跨机网络运行
+- 八种生成模式（文生图/布局/扩图/填充/移除/编辑/精修/放大），结果以新图层交付
+- 支持十余个本地模型及 SD 1.5、SDXL、Flux 1 等自定义模型文件（实验性）
+- 内置 LLM 提示词增强，素描/涂鸦模式可读取绘图自动写提示
+- BiRefNet、RMBG、SAM 3 四个抠图模型与批量队列、共享 ComfyUI
 
 ## 适用场景
 
-- 在 PhotoCraft 中用提示词生成或局部编辑图像
-- 选区级填充、移除与换装等修图操作
-- 本地批量处理文件夹中的图片生成任务
+- 在 PhotoCraft 中做局部填充、去物、扩图等 Photoshop 式生成操作
+- 设计工作中用本地模型生成与编辑图像，不上传到云端
+- 批量对一个文件夹的图片跑生成任务
+- 用草图或涂鸦直接驱动图像生成与编辑
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `图像视频处理` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L9: **A companion app that brings Photoshop-style generative AI to PhotoCraft, running on your own PC.**
 > L10: Pick a function, type a prompt, press Generate: the result arrives as a new layer in your document.
-> L90: - **Supported models:** local only, they run in ComfyUI on your GPU.
+> L106: - **Eight generation modes** (what each does, with tips: Functions at a glance):
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `32d2ec23fd95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3c1e28cd0721` · [字段定义](../../DATASET.md)*

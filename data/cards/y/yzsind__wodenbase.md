@@ -2,45 +2,44 @@
 
 ⭐ 560 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yzsind/wodenbase) · 个人维护 · 中文 README
 
-**面向 HTAP 与 AI agent 的 MySQL 兼容数据库**
+**兼容 MySQL 的 HTAP 数据库，为 AI agent 提供原生检索**
 
-以 Rust 编写的 MySQL 兼容数据库：通过 MySQL classic 协议支持事务与分析混合负载（HTAP），同一份数据上提供原生向量检索、属性图（GQL）检索与图遍历。面向 AI agent 场景提供 SQL 内模型调用函数（AI_GENERATE/AI_EMBED）与 MCP Server、REST SQL 接口，支持 RAG、GraphRAG 与持久化 agent 记忆。安装途径包括预编译二进制包、源码构建、systemd/Windows 服务安装器与 Docker 镜像。数据库自行声明目标是替代升级 MySQL，多数应用可免改代码迁移。
+Rust 编写的 MySQL 兼容数据库：在同一引擎上运行事务、分析与向量/图检索，支持 MySQL classic protocol 与常见 SQL 使多数应用无需改代码迁移，并加入 RETURNING、序列、部分索引等 PostgreSQL 风格特性。面向 AI agent 提供 AI_GENERATE/AI_EMBED 等 SQL 内模型调用（Ollama、OpenAI 兼容、DashScope、vLLM 等适配器）、属性图存储与 GraphRAG、MCP Server 及 REST SQL API。提供多平台二进制包、Docker 镜像、systemd/Windows 服务安装器与源码构建路径；模型推理在库外运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MySQL classic 协议兼容，附带 RETURNING、序列、部分索引等 PostgreSQL 风格特性
-- SQL 内置 AI_GENERATE 文本生成与 AI_EMBED 向量嵌入函数
-- 原生向量存储与属性图（GQL）检索，支持 RAG/GraphRAG 混合查询
-- 可选 MCP Server 与 REST SQL API（NDJSON 流式）
+- MySQL classic protocol 兼容，应用可保留驱动与查询迁移
+- SQL 内模型调用：AI_GENERATE 文本生成与 AI_EMBED 原生嵌入，支持批处理
+- 原生向量与属性图存储，向量/图/关键词混合检索共享一个 SQL 事务
+- MCP Server 提供库表发现、schema 检查、SQL 执行等工具
 
 ## 适用场景
 
-- 在同一业务库上同时跑事务、分析与向量检索
-- 为 AI agent 提供带 MCP 接入的持久记忆与知识库
-- 从 MySQL 分阶段迁移并叠加向量/图检索能力
+- 为 AI agent 提供事务数据与向量/图检索的统一存储
+- 将现有 MySQL 应用零改码迁移并叠加分析能力
+- 在 SQL 中直接生成嵌入并做 RAG/GraphRAG 检索
 
 ## 场景标签
 
-`向量数据库` `Agent 记忆` · 领域:Agent 开发
+`知识图谱` `RAG` `向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: **A high-performance MySQL-compatible database for HTAP and AI agents**
 > L7: Run transactions, analytics and AI retrieval on the same business data.
-> L229: property graph storage and retrieval, and SQL access to external models for
-> L230: retrieval-augmented generation (RAG), GraphRAG, knowledge bases, and persistent
+> L227: write embeddings, store entity relationships, then join retrieval results back
+> L233: ### Model calls in SQL: generate text and embeddings
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `c66c76bb05eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4577c3c953d8` · [字段定义](../../DATASET.md)*

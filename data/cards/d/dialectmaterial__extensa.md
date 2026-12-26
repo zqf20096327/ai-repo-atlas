@@ -2,9 +2,9 @@
 
 ⭐ 354 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dialectmaterial/extensa) · 组织维护
 
-**让 8 GB 显存 GPU 本地运行 35B 模型并服务编码 agent 的推理引擎**
+**在 8GB 显卡上本地运行 35B 模型的推理服务器**
 
-C++20/CUDA 编写的本地 LLM 推理引擎，单个原生二进制、运行时零 Python，直接读取 Hugging Face safetensors 权重，通过 VRAM/主机内存/NVMe 三级存储与 CPU+GPU 并行 MoE 解码，在 8 GB VRAM GPU 上运行约 36 GB 激活权重的 Qwen4-35B-A3B。内置 serve 命令提供 OpenAI 与 Anthropic 兼容 API，并带 setup 助手为多个编码 agent 客户端写配置。支持 LoRA 合并、JSON Schema 语法约束、空闲释放显存。GPU 性能数据来自单台笔记本，无 GPU CI。
+一个 C++20/CUDA 本地 LLM 推理引擎，单个无 Python 依赖的本地二进制，直接读取 Hugging Face safetensors 权重，将 Qwen4-35B-A3B 按三层内存层级放置于显存/主机内存/NVMe 并经 io_uring 流式加载。内置 serve 子命令同时提供 OpenAI /v1 与 Anthropic Messages API，附带 setup 工具为多个编码 agent 客户端写配置；支持 DFlash2 无损投机解码、INT4/INT8 KV 按需分页、LoRA 加载合并与 JSON Schema 语法约束。v1.0.0 单请求串行处理，并发排队。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ C++20/CUDA 编写的本地 LLM 推理引擎，单个原生二进制、运行时�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 在 8 GB VRAM GPU 上运行 35B 级 MoE 模型（三级存储 + io_uring NVMe 流式读取）
-- 同一二进制提供 OpenAI /v1 与 Anthropic Messages API
-- 内置 setup 助手为 Claude Code、Codex CLI、OpenCode、Pi、Oh My Pi 写入配置
-- 支持 DFlash2 无损投机解码、LoRA 加载即合并、1M 弹性上下文
+- 单一 C++20/CUDA 二进制，运行时零 Python，直接读 HF safetensors
+- 同时提供 OpenAI /v1 与 Anthropic Messages API，内置 Pi/Claude Code/Codex CLI 等客户端配置写入
+- 三层内存层级：专家驻留主机内存、嵌入表经 io_uring 从 NVMe 流式读取
+- DFlash2 投机解码、弹性 KV 分页与空闲 100% 释放显存
 
 ## 适用场景
 
-- 低显存笔记本上本地运行大模型驱动编码 agent
-- 把本地模型接到 Claude Code 或 Codex CLI 替代云端 API
-- 需要本地 OpenAI/Anthropic 兼容接口的推理服务
-- 长时间上下文（最高 1M）的本地推理任务
+- 在 8GB 显存笔记本 GPU 上本地跑 35B MoE 模型供编码 agent 调用
+- 为 Claude Code/Codex CLI 等客户端提供本地 OpenAI/Anthropic 兼容端点
+- 长上下文（至 1M）本地推理与基准复现
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ C++20/CUDA 编写的本地 LLM 推理引擎，单个原生二进制、运行时�
 ## 证据(README 行号)
 
 > L10: **Extensa** runs **Qwen4-35B-A3B** (~36 GB of active weights) on an **8 GB laptop GPU** (200+ tok/s single-stream c
-> L56: ./extensa serve ~/.local/share/models/qwen4-35b-a3b-nvfp4 \
-> L73: Extensa ships a built-in zero-dependency setup helper for **Pi**, **Oh My Pi (`omp`)**, **Claude Code**, **Codex CL
+> L79: Extensa ships a built-in zero-dependency setup helper for **Pi**, **Oh My Pi (`omp`)**, **Claude Code**, **Codex CL
+> L88: Or connect any OpenAI (`/v1`) or Anthropic Messages client directly (these client env vars satisfy SDK key checks; 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `28b54708bfc1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `98614c9bbc4a` · [字段定义](../../DATASET.md)*

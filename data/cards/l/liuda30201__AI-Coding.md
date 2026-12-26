@@ -2,9 +2,9 @@
 
 ⭐ 634 · HTML · 推送 2026-12-25 · [GitHub](https://github.com/liuda30201/AI-Coding) · [官网](https://liuda30201.github.io/AI-Coding/) · 个人维护 · 中文 README
 
-**面向 AI 编程用户的中转站/公益站福利导航看板**
+**AI 编程中转站福利导航：汇总 Claude Code/Codex/Cursor 站点赠额与活动**
 
-汇总 Claude Code、Codex、Cursor 相关的中转站与公益站，整理各站注册福利、签到活动、邀请码与评测记录，并按推荐顺序排版。维护机制包括：GitHub Actions 每 3 小时自动探测各站在线状态、抓取公告快照，更新 JSON 数据、HTML 看板与公告摘要；Python 脚本可从本地 JSON 重新生成页面，另提供 GitHub 同步脚本。README 注明赠额信息为公开资料口径，不保证到账，并提示不要向中转站提交敏感代码。
+一个 AI 编程中转站与公益站的聚合清单：整理 10 个站点的注册福利、签到活动、邀请码与注册方式，附公告快照、探测状态和网页评测摘录；页面明确标注评分为编辑推荐指数、赠额不保证到账。仓库提供 GitHub Pages 可视化看板、JSON 持久化数据，GitHub Actions 每 3 小时自动探测更新，并附带 Python 脚本用于本地重新生成页面与同步。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 10 个站点推荐榜单，含注册福利与邀请码信息
+- 10 个中转站的注册福利、签到与邀请奖励整理
 - GitHub Actions 每 3 小时自动探测站点并更新看板
-- 站点公告快照与在线探测状态展示
-- Python 脚本从本地 JSON 重新生成页面
+- 本地 python main.py 从 JSON 重新生成页面
+- 记录各站点注册方式、接口协议与注意事项
 
 ## 适用场景
 
-- 想找 Claude Code / Codex 可用的免费额度站点
-- 注册前对比各中转站的福利和计费口径
-- 查看各站点公告与在线状态快照
+- 查找支持 Claude Code / Codex / Cursor 的中转站并比较赠额
+- 了解各站点的注册门槛与接口协议兼容情况
+- 定期查看站点在线状态与公告更新
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bad8a3845901` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `af850ddcb2aa` · [字段定义](../../DATASET.md)*

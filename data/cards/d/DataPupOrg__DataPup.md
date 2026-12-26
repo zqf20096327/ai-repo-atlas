@@ -2,9 +2,9 @@
 
 ⭐ 310 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DataPupOrg/DataPup) · 组织维护
 
-**带 AI 查询辅助的跨平台开源数据库客户端**
+**免费开源跨平台数据库客户端，内置自然语言写 SQL 的助手**
 
-基于 Electron 的开源桌面数据库客户端，面向开发者提供数据库管理界面与 AI 驱动的查询辅助功能。当前支持 ClickHouse（含优化查询执行）与 PostgreSQL；MySQL/MariaDB 与 SQLite 标注为约两周内可用。开发需 Node.js 18+ 与 npm/yarn/pnpm，提供 npm install、npm run dev/build/dist 的源码构建流程，MIT 许可并欢迎 PR。
+基于 Electron 的桌面应用，支持 macOS/Windows/Linux，连接 PostgreSQL、MySQL、MariaDB、ClickHouse 服务器及 SQLite、DuckDB 本地文件。功能包括自然语言生成 SQL 的内置助手 Biscuit、带表列感知自动补全的 SQL 编辑、表格浏览与就地编辑、查询历史/保存查询、导出 CSV/JSON/SQL、只读连接防写入、八种主题。助手可选并使用用户自己的 API key；尚无安装包，需 Git 与 Node.js 22.12+ 从源码运行。
 
 ## 筛选速览
 
@@ -16,28 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- ClickHouse 与 PostgreSQL 已支持，MySQL/MariaDB 与 SQLite 列入近期计划
-- AI 驱动的查询辅助功能
-- Electron 跨平台桌面应用，MIT 开源
+- 自然语言提问，助手查表并生成 SQL，失败时提供修复
+- SQLite/DuckDB 本地文件 + 四种服务器数据库连接
+- 只读连接拒绝写入，行数据共享默认关闭
+- API key 与密码经系统钥匙串加密
 
 ## 适用场景
 
-- 在桌面图形界面中连接并管理 ClickHouse/PostgreSQL
-- 借助 AI 辅助编写数据库查询
-- 本地开发测试时使用（SQLite 支持列入计划）
+- 用自然语言探索不熟悉的数据库表结构并生成查询
+- 日常浏览、编辑表数据并导出查询结果
+- 对只读连接做安全的临时数据排查
 
 ## 场景标签
 
-`数据分析` · 领域:效率与自动化
+`代码生成` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5: > A modern, AI-assisted, cross-platform database client.
-> L12: DataPup is an open-source database client designed to make database management intuitive and enjoyable. With AI-pow
+> L3: DataPup is a free, open source desktop app for exploring databases on macOS, Windows and Linux. Ask Biscuit, the bui
+> L42: - **Make it yours.** Eight themes, and a switch that turns Biscuit into a plain assistant.
+> L46: The assistant is optional and uses your own API key for OpenAI, Claude, Gemini or OpenRouter. When you ask a questi
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `d48cecea2f2d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6b6c199ec70a` · [字段定义](../../DATASET.md)*

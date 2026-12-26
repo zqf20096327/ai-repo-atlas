@@ -2,9 +2,9 @@
 
 ⭐ 487 · C# · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AlLHHH/ALH-Pro) · [官网](https://alhpro.cn/) · 个人维护 · 中文 README
 
-**面向消费者的本地图片/视频/音频 AI 增强工具**
+**给动画/视频创作者的本地图片视频音频增强工具**
 
-Windows 桌面工具，功能覆盖图片超分（Real-ESRGAN/Real-CUGAN/waifu2x）、AI 抠图（BiRefNet/ISNet/U²-Net）、视频超分、Real-RIFE 补帧、动画重复帧删除、基于 Demucs 的音频分离与升采样增强。全部处理在本机完成，不上传文件、断网可用。视频补帧走 ncnn-Vulkan 主路，不通时回退 ONNX DirectML，明确失败不静默 CPU 软编。提供单个完整版安装包内置全部免费引擎与模型；源码构建需 .NET 8 SDK，引擎与模型需自行获取。
+Windows 桌面应用，全部处理在本机完成，不上传文件、断网可用。功能覆盖图片超分（Real-ESRGAN/Real-CUGAN/waifu2x，1x–4x）、AI 抠图（BiRefNet/ISNet/U²-Net 内置）、视频超分与补帧（Real-RIFE）、面向动画「一拍二/一拍三」的帧级去重、基于 Demucs 的音频分离与增强。启动时检测显卡，ncnn-Vulkan 主路不通时回退 ONNX DirectML，按显存内存自动定档。提供免费完整版安装包，源码构建需自行获取引擎与模型。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Windows 桌面工具，功能覆盖图片超分（Real-ESRGAN/Real-CUGAN/waifu2x
 
 ## 能力要点
 
-- 图片超分 1x-4x 与 AI 抠图（五款模型内置安装包）
-- 视频补帧 Real-RIFE 支持 2x-16x 与指定帧率，含动画重复帧删除三模式
-- 音频分离（Demucs）、低采样率升采样至 48kHz、人声/伴奏分别优化
-- ncnn-Vulkan 主路 + ONNX DirectML 回退，无独显时图片/音频自动用 CPU
+- 图片超分与 AI 抠图（三款内置模型），批量处理
+- 视频补帧支持 Real-RIFE 多版本，2x–16x 倍率或指定帧率
+- 帧级去重还原动画真实内容帧率后再补帧
+- ncnn-Vulkan 主路 + ONNX DirectML 回退，无独显可用 CPU 处理图片/音频
 
 ## 适用场景
 
-- 本地放大动漫图片和视频且文件不出本机
-- 给动画视频补帧并清理重复帧
-- 提取人声/伴奏并增强音频
-- 离线环境批量处理图片视频
+- 把动画素材从低清放大到高清并补帧
+- 批量抠图去除图片背景
+- 从视频中分离人声与伴奏并做降噪增强
+- 处理动画的重复帧后再补帧避免画面变糊
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Windows 桌面工具，功能覆盖图片超分（Real-ESRGAN/Real-CUGAN/waifu2x
 
 > L3: 图片、视频、音频的本地增强工具。所有处理在本机完成,不上传文件、不收集数据,断网可用。
 > L13: 功能包括图片超分、AI 抠图、视频超分、视频补帧、视频去除重复帧、音频分离与增强。
-> L59: - 启动时检测显卡。主引擎不兼容时，支持备用引擎的任务会提示是否改用 DirectML。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `89780d830a21` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `95f42af0652d` · [字段定义](../../DATASET.md)*

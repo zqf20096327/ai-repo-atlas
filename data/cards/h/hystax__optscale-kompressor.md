@@ -2,9 +2,9 @@
 
 ⭐ 105 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hystax/optscale-kompressor) · 组织维护
 
-**压缩编码 agent 请求以降低 API 账单的本地代理**
+**编码 Agent 的本地确定性提示压缩代理：降低 API 账单**
 
-用 Rust 编写的本地代理，部署在编码 agent 与模型提供方之间：移除 agent 每轮重复发送的工具输出，在 Claude Code 上维持提供方的 prompt 缓存，README 称在 Terminal-Bench 2.1 上测得账单下降约 20-22.7%。以单个二进制分发，覆盖 Linux/macOS/Windows/FreeBSD 多种安装包，支持 wrap codex/claude/opencode/aider/cursor 等命令按会话启用，或用 setup 持久化配置；确定性运行、不调用模型。限制：cursor-agent 因协议不可读被拒；Claude Desktop 的 Chat 标签页不适用。
+以单个 Rust 二进制运行的代理，位于编码 Agent 与模型提供方之间，删除各轮重复发送的工具输出，并在 Claude Code 运行工具期间维持提供方的提示缓存。提供 `wrap` 命令按会话包裹 codex/claude/opencode/aider 等 CLI，`setup` 命令持久化配置；对 Claude Desktop 采用 TLS 拦截方式接入。README 给出 Terminal-Bench 2.1 上的账单对比数字，覆盖 Linux/macOS/Windows/FreeBSD 安装方式，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 Rust 二进制、本地确定性运行，无需模型调用
-- wrap 命令按会话代理 codex/claude/opencode/aider 等 agent
-- setup 持久化配置并支持 dry-run 预览与一键还原
-- 对 Claude Desktop 采用本地 CA 的 TLS 拦截方式接入
+- 单 Rust 二进制、本地运行、确定性压缩，不含模型
+- wrap 命令支持 codex/claude/opencode/aider/cursor 等多种 Agent
+- 对 Claude 流量提供提示缓存保持（cache keep-warm）与自适应 TTL
+- 作为自启动的 MCP 服务器提供 retrieve 工具，会话内解析 ref 句柄
 
 ## 适用场景
 
-- 为 Codex/Claude Code 的 API 账单做成本优化
-- 订阅额度下腾出更多可用上下文空间
-- 统一为多台机器上的多个编码 agent 配置压缩代理
+- 在使用 Codex 或 Claude Code 时压缩重复工具输出以减少 API 计费
+- 订阅额度下用省出的空间容纳更多上下文
+- 通过一条命令让多个编码 CLI 的流量都经过压缩代理
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L9: OptScale Kompressor sits between a coding agent and its model provider. It
-> L25: That starts the proxy, points Codex at it, runs Codex, and cleans up on exit.
+> L7: **Deterministic prompt compression for coding agents, in one Rust binary.**
+> L22: kompressor wrap codex
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `74207ae7984d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3f3ce4b6157d` · [字段定义](../../DATASET.md)*

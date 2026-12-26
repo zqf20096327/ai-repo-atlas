@@ -1,10 +1,10 @@
 # JuliaML/MLDatasets.jl
 
-⭐ 238 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable) · 组织维护
+⭐ 238 · Julia · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JuliaML/MLDatasets.jl) · [官网](https://juliaml.github.io/MLDatasets.jl/stable)
 
-**Julia 机器学习基准数据集的下载与访问通用接口包**
+**Julia 机器学习基准数据集的统一访问接口包**
 
-JuliaML 生态的社区项目，为 Julia 提供访问常用机器学习数据集的统一接口，专注于下载、解压和访问基准数据集，基于 DataDeps.jl 构建，不提供通用数据处理或可视化功能。数据集按图结构、杂项、文本、视觉四类组织，覆盖 MNIST、CIFAR10、Cora、Iris 等。通过 Julia 原生包管理器 Pkg.add 安装，MIT 许可，欢迎以 PR 形式贡献新数据集。
+JuliaML 生态下的社区项目，为常用机器学习基准数据集提供统一访问接口，专注数据集的下载、解压与读取；数据处理与可视化功能仅在数据集特有需求时提供。构建于 DataDeps.jl 之上，通过 Julia 原生包管理器安装，数据集按图、文本、视觉、杂项等类别组织（含 Cora、MNIST、CIFAR10 等），欢迎通过 PR 贡献新数据集。
 
 ## 筛选速览
 
@@ -20,19 +20,19 @@ JuliaML 生态的社区项目，为 Julia 提供访问常用机器学习数据�
 
 ## 能力要点
 
-- 图结构、杂项、文本、视觉四类基准数据集
-- 基于 DataDeps.jl 实现下载、解压与访问
-- Julia 原生包管理器一行安装
+- 统一接口下载、解压、访问常见 ML 基准数据集
+- 数据集按 Graphs/Misc/Text/Vision 分类组织
+- 基于 DataDeps.jl 构建数据获取机制
 
 ## 适用场景
 
-- Julia 项目中加载 MNIST、CIFAR 等常用基准数据集
-- 图机器学习任务中获取 Cora、PubMed、CiteSeer 数据集
-- 实验复现时统一获取基准数据
+- 在 Julia 中加载 MNIST、CIFAR10 等基准数据集做实验
+- 读取 Cora、PubMed 等图结构数据集
+- 为机器学习课程或基准测试获取标准数据
 
 ## 场景标签
 
- · 领域:机器学习/数据集
+ · 领域:机器学习/数据集工具
 
 ## 证据(README 行号)
 
@@ -53,4 +53,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `1e2ff366c335` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fce8de09c1a5` · [字段定义](../../DATASET.md)*

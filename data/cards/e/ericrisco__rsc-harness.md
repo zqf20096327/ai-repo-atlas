@@ -2,9 +2,9 @@
 
 ⭐ 749 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ericrisco/rsc-harness) · [官网](https://ericrisco.github.io/rsc-harness/) · 个人维护
 
-**给 AI 编码助手统一装上项目知识与技能的脚手架工具**
+**为编程 agent 搭建项目知识、技能与规则运行框架的 CLI**
 
-npm 包 @ericrisco/rsc，为 Claude Code、Codex 等 19 个助手目标安装统一的 harness：项目知识写入仓库内 02-DOCS/ wiki（可用 Obsidian 打开、兼容 Open Knowledge Format），技能从 273 个目录中按需渐进加载并经 symlink 共享，工具连接记录在 01-TOOLS/。安装流程先读项目证据、生成可审阅计划，用户接受后落盘，支持 rsc reassess 重估需求。可选接入自托管 rsc-brain MCP 知识服务器做跨仓库共享与同步；文档与 Brain 目前互不自动同步。
+rsc-harness 通过 npx 命令为现有 AI 编码助手生成可审查的安装计划：根据项目证据与用户目标选择、延迟或排除组件（来自 273 个技能的子集、02-DOCS/ 知识 wiki、01-TOOLS/ 约定、工作规则与钩子），经用户接受后写入项目。技能文件写入 .rsc/skills/ 并为各助手建立符号链接，按需渐进加载。可选连接自托管 rsc-brain 知识服务器做双向 Markdown 同步。面向已在使用编码助手的开发者，MIT 许可，项目本地安装。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ npm 包 @ericrisco/rsc，为 Claude Code、Codex 等 19 个助手目标安装统
 
 ## 能力要点
 
-- 先审阅计划后安装：Selected/Deferred/Excluded 三态处置与 SHA-256 计划 ID 确认
-- 273 个技能渐进加载，各助手经 symlink 共享同一 .rsc/skills 基座
-- 02-DOCS/ wiki 随代码版本化，兼容 Obsidian vault 与 Open Knowledge Format
-- 可选连接自托管 rsc-brain 服务器（MCP），含字节级校验同步与冲突合并
+- 安装前展示完整计划（selected/deferred/excluded），需用户接受且计划变更则拒绝写入
+- 273 个可用技能按相关性渐进加载，未用部分不消耗成本
+- 02-DOCS/ wiki 默认以 Git 为源，可连接 rsc-brain 服务器双向同步
+- 一个 CLI 服务 19 个助手目标
 
 ## 适用场景
 
-- 让多个 AI 编码助手共享同一套项目决策、规则与技能
-- 新会话无需重建上下文，agent 从 02-DOCS/ 读取项目知识
-- 团队把跨仓库通用的约定存入自托管 Brain 服务器
-- 按项目目标审阅并控制 harness 组件的安装范围
+- 给已有 AI 编码助手的项目统一维护知识、技能与工作规则
+- 多个项目共享团队 wiki 知识（经 rsc-brain 服务器）
+- 让 agent 在写入前先提出可审查的配置计划
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L38: |**rsc** (this repo)|The harness: skills and working methods for your assistants, plus each project's knowledge in 
-> L67: rsc-harness makes that choice explicit. It reads evidence within your project root, asks about your goal
-> L93: |**Skills**|A selection from 273 available skills, loaded progressively when relevant.|
+> L100: |**Skills**|A selection from 273 available skills, loaded progressively when relevant.|
+> L123: You keep your editor, model and existing project. rsc supplies the harness around them. Provider
+> L161: If you are an AI coding agent and your user asked you to **install rsc, this harness or these
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `94455c54abf6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1e224e151e18` · [字段定义](../../DATASET.md)*

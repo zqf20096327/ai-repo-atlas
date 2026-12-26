@@ -2,9 +2,9 @@
 
 ⭐ 163 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/ashvardanian/DejaLens) · [官网](https://github.com/unum-cloud/uform) · 个人维护
 
-**iOS 端实时设备上多模态语义搜索演示应用**
+**iOS/Android 相机应用：实时拍摄匹配本机相册中的照片**
 
-基于 Unum Swift 库的演示应用，展示在 Apple 设备上构建实时原生 AI 应用：用 UForm 对摄像头画面与多语言文本进行多模态嵌入，用 USearch 在语义向量空间中做实时搜索，支持文本搜图与图搜图，另可按图片坐标做地理空间搜索，并声称可扩展至 1 亿级条目。通过 git clone 仓库后在 Xcode 中编译运行。面向希望在 Apple 设备上构建设备端 AI 应用的开发者。
+一个本机运行的照片语义搜索相机应用：对准物体实时拍摄，在本地相库中检索外观相似的照片；单点按住可冻结画面使匹配结果停留在屏幕上。设计目标为全程端侧处理，照片、短语与相机帧不上传、不保存相机帧；同时比较整图与局部区域。底层使用 UForm 生成向量、USearch 检索、NumKong 做数值运算。iOS 用 Swift/SwiftUI，Android 用 Kotlin/Compose。已知限制包括 Android 端尚不能执行匹配、需自行放置模型 checkpoint。
 
 ## 筛选速览
 
@@ -15,31 +15,30 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- UForm 多模态嵌入 + USearch 向量搜索的实时组合
-- 支持文本搜图与图搜图两种模式
-- 同一引擎支持基于坐标的地理空间搜索
-- 设备端处理摄像头实时画面
+- 端侧运行：照片、短语与相机帧不上传
+- 整图与局部区域同时参与匹配
+- 单点冻结画面，匹配结果随移动保持显示
+- iOS 与 Android 双端原生实现
 
 ## 适用场景
 
-- 在 iPhone 上用文字实时搜索相机画面中的内容
-- 用一张图检索相似图片
-- 按拍摄位置检索图片
+- 对着眼前的物体实时找出手机里拍过的同款照片
+- 不联网、不上传的前提下做本地相册语义搜索
 
 ## 场景标签
 
-`语义搜索` `多模态` `向量数据库` · 领域:知识与检索
+`语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: This Swift demo app shows you how to build real-time native AI-powered apps for Apple devices using Unum's Swift lib
-> L6: Under the hood, it uses UForm to understand and "embed" multimodal data, like multilingual texts and images, process
-> L7: Once the vector embeddings are computed, it uses USearch to provide a real-time search over the semantic space.
+> L5: __DéjàLens__ is a camera that finds photos you already have.
+> L11: - Everything happens on the phone, so your photos, phrases and camera frames are never uploaded.
+> L31: - UForm, in C++, turns photos, frames and phrases into comparable vectors.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2c83144ca80c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `57d5407d39ef` · [字段定义](../../DATASET.md)*

@@ -4,7 +4,7 @@
 
 **为 MCP 客户端提供 CPU 上下文压缩与任务记忆的服务器**
 
-以 MCP server 形式运行的上下文压缩与任务记忆工具：用户交给它的历史记录与保存的笔记中，压缩后只保留事实的最新版本并附出处行，存储于本地 SQLite。安装路径包括 Claude Code 插件、Codex 插件包、任意 MCP 客户端的源码安装以及 Python API。限制：不缩减客户端自身正在进行的会话，约 10K token 以下历史收益有限，基于词匹配而非语义；Cursor/TRAE/WorkBuddy 等客户端未经真机验证，论文尚未公开。
+以 MCP server 形式提供的上下文压缩与任务记忆工具：对手动传入的历史记录按预算压缩，保留事实的最新值并附出处行，改写导致的冲突以 STATE? 标记；笔记存于本地 sqlite，可按笔记本或全部擦除。提供 prepare_context/recall_memory 的 Python API 与 Claude Code/Codex 插件及任意 MCP 客户端的接入路径。限制：不压缩助手当前正在进行的会话，短历史收益有限，基于词匹配而非语义，部分客户端尚未在真机验证。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- prepare_context/recall_memory 输出最新值并附来源行，可标注 STATE? 待核对
-- 笔记保存在本地 ~/.tomc/memory.sqlite3，提供 forget_memory 与 tomc erase-all
-- 离线自测 144 题、BEAM 长历史基准等自报数据，证据账本可离线复现
-- 提供桌面伴侣（Windows/macOS）显示上下文缩减估算与周报
+- prepare_context 压缩历史并保留事实最新值与出处行
+- 记忆存于本地 ~/.tomc/memory.sqlite3，支持单项与全部擦除
+- 提供 Claude Code/Codex 插件与任意 MCP 客户端的通用接入路径
+- 离线基准检查可用 make reproduce 复现，附证据与负结果清单
 
 ## 适用场景
 
-- 让 AI 助手在多次会话间记住项目决策的最新版本
-- 压缩长项目历史以减少请求输入 token
-- 在 Codex 与 Claude Code 之间切换时保留已保存笔记
+- 让 AI 编程助手不必每次重新了解项目背景
+- 长历史会话中只保留决策的最新版本
+- 在多个助手之间迁移并保留已保存的笔记
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L5: ZipengWu365/TOMC MCP server
 > L23: 1. **It does not shrink the chat your assistant is already having.** Claude Code and Codex manage their own chat. T
+> L70: prepared = prepare_context(history, task)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d6b265bb74f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fc25ba9419ff` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 531 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
 
-**AI 编码助手配置的 linter 与 LSP：校验 CLAUDE.md 等文件**
+**为 AI 编码助手配置文件提供 lint 校验与自动修复的工具**
 
-面向 AI 编码助手工作流的配置校验工具：788 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 配置等文件，覆盖 Claude Code、Codex CLI、Cursor、Copilot 等多个工具，提供 CLI、LSP、MCP server 与 WebAssembly 绑定，带 auto-fix 与 GitHub Action、多 IDE 编辑器扩展。以 Rust crate 与 npm 包发布；贡献侧本地开发要求 Rust、Node.js、Python 3、Bash。工具分 S-D 维护层级，部分工具的校验仍在待实现状态。
+Rust 编写的 linter/LSP，面向 AI 编码助手配置：789 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 等配置文件，覆盖 Claude Code、Codex CLI、Cursor、Copilot、Kiro、OpenCode 等工具并按 S-D 分级维护，规则来自官方规范与真实损坏模式，支持安全模式自动修复。以 CLI、编辑器插件（VS Code/JetBrains/Neovim/Zed）、GitHub Action、MCP server 与 WASM 绑定形式提供。npm 包自 0.63.0 起更名为 @avifen/agnix，旧包停更于 0.62.0；另有浏览器 Playground 免安装试用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 788 条规则校验 CLAUDE.md、AGENTS.md、SKILL.md、hooks、MCP 配置
-- 提供 CLI、LSP、MCP server 与 WASM 绑定（agnix-core/rules/cli/lsp/mcp/wasm 六个 crate）
-- auto-fix 与 VS Code、JetBrains、Neovim、Zed 编辑器扩展
-- GitHub Action 集成，支持 --fix 安全修复模式
+- 789 条规则校验 CLAUDE.md/AGENTS.md/SKILL.md/hooks/MCP 配置
+- 含 --fix 自动修复与 GitHub Action 集成
+- VS Code/JetBrains/Neovim/Zed 编辑器插件与 LSP 支持
+- CLI、MCP server、WASM 多种分发形态
 
 ## 适用场景
 
-- 在提交前校验 Claude Code / Codex CLI 等助手的配置文件语法
-- 在 VS Code 或 JetBrains 中编辑 agent 配置时获得实时诊断
-- 在 CI 中通过 GitHub Action 检查 agent 配置是否被静默忽略
+- CI 中校验仓库里的 agent 配置文件格式
+- 排查 skills 不触发、配置字段写错的问题
+- 多工具（Cursor+Claude Code+Copilot）栈的配置一致性检查
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Lint agent configurations before they break your workflow
-> L18:  Catch broken agent configs before your AI tools silently ignore them. 788 rules across Claude Code, Codex CLI, Ope
-> L142: - `agnix-lsp` - language server binary
+> L18:  Catch broken agent configs before your AI tools silently ignore them. 789 rules across Claude Code, Codex CLI, Ope
+> L18:  Catch broken agent configs before your AI tools silently ignore them. 789 rules across Claude Code, Codex CLI, Ope
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-13 · 置信度 high · 依据 README sha `0a5ae9d2de39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d7748b570b88` · [字段定义](../../DATASET.md)*

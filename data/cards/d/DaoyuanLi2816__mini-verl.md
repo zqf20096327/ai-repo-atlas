@@ -2,9 +2,9 @@
 
 ⭐ 316 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DaoyuanLi2816/mini-verl) · [官网](https://daoyuanli2816.github.io/mini-verl/) · 个人维护 · 中文 README
 
-**单 GPU 运行 verl 风格 PPO/GRPO/蒸馏训练的库**
+**单 GPU 运行 PPO/GRPO/蒸馏的 verl 兼容训练库**
 
-将 verl 风格的强化学习训练移植到单块 NVIDIA GPU 上：支持 PPO、GRPO 与 on-policy distillation，可在消费级 RTX 与数据中心 A100/H100 上运行；按阶段在同一 GPU 上串行调度 actor、critic、reference、reward 与 teacher 角色，支持恢复中断训练、导出 adapter 与合并权重，并提供 verl 配置树/Hydra override 的绑定方式。通过 PyPI 发布，CUDA 版 PyTorch 需单独安装。
+将 verl 的 RL 训练工作流适配到单张 NVIDIA GPU 上运行的独立 Apache-2.0 项目：以分时复用方式在同一 GPU 上顺序执行 actor、critic、reference、reward、teacher 各阶段，支持 PPO、GRPO、on-policy distillation，另提供 SFT、DPO、离线 KD 原生配方。可复用 verl 配置树与 Hydra overrides，支持断点精确恢复、适配器导出与多 GPU scale-out，附各 GPU 架构的实测显存数据与兼容性矩阵。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单 GPU 分阶段运行 PPO/GRPO/on-policy 蒸馏
-- 复用 verl 配置与 Hydra overrides，支持从 checkpoint 精确恢复
-- 可选 vLLM RL rollout 与分块 log-prob 以降低 VRAM 占用
-- 导出 adapter、数据集与 FP32 校验的合并 HF 权重，并提供多 GPU verl scale-out 打包
+- 单 GPU 分时复用运行 PPO/GRPO/on-policy 蒸馏
+- 直接复用 verl 配置树与 Hydra overrides
+- 断点恢复覆盖模型、优化器、数据位置与随机状态
+- 内置 vLLM RL rollout 后端与模型导出（export-merged/scale-out）
 
 ## 适用场景
 
-- 在没有多 GPU 集群时本地跑 LLM 强化学习训练实验
-- 将已有 verl 实验配置迁移到单卡环境运行
-- 在消费级 GPU 上做小模型的知识蒸馏
-- 训练完成后导出权重再迁移到多 GPU/集群环境
+- 在消费级显卡上跑通 LLM 强化学习对齐实验
+- 把已有 verl 多卡配置迁移到单卡本地环境
+- 用教师模型对学生模型做 on-policy 蒸馏
+- 中断的实验从 checkpoint 精确恢复继续训练
 
 ## 场景标签
 
-`强化学习` `微调` · 领域:训练与推理
+`微调` `强化学习` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: miniVERL — verl for a single GPU
 > L14: **verl for a single GPU.**
+> L16: Run PPO, GRPO and on-policy distillation on one NVIDIA GPU — from consumer RTX
 > L126: miniVERL is an independent Apache-2.0 project for single-GPU NVIDIA CUDA
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `93eeff294a1f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4fc5ead0e73d` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 85 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/brunocpf/spritekiln) · 个人维护
 
-**ComfyUI 节点包：本地免费生成 2D 游戏像素/HD 美术资产**
+**本地免费 2D 游戏美术生成：ComfyUI 节点包+40 工作流**
 
-面向 ComfyUI 的节点包，附带 30 个预制工作流和可选浏览器界面，本地生成 2D 游戏美术：像素与 HD 精灵、旋转、动画、spritesheet、tileset、绑定部件和法线贴图，输出带透明的逐像素 PNG。AI 工作流按需下载模型，其中 4 个工作流（像素化、导出、调色、法线贴图）不依赖 AI 模型。作者在 Apple M5 Pro 48GB 上端到端开发运行，NVIDIA 卡未测试；旋转与快动作常需换 seed 或手工修像素。
+面向 ComfyUI 的节点包，附 40 个预制工作流与可选浏览器应用，用于在本机生成像素与 HD 2D 游戏美术：文生精灵、图像编辑/重绘、4/8 方向旋转、动作动画、spritesheet、无缝瓦片与 autotile、装备分层（paper doll）、rig 部件切分和法线贴图。输出经像素级管线处理（去背景、网格对齐、调色板缩减）得到真 1:1 透明 PNG。四个工作流不需 AI 模型；AI 工作流按需用脚本下载模型。开发验证于 Apple M5 Pro 48 GB，NVIDIA 卡未测。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 30 个工作流覆盖文生精灵、编辑、inpaint、旋转、动画、tileset、绑定部件、法线贴图
-- 像素完美管线：去背景、对齐真实像素网格、调色板缩减/锁定、可选描边
-- 4 个无 AI 工作流（修复假像素、导出 GIF/Aseprite JSON、调色、法线贴图）
-- 绑定部件工作流输出 Spine/DragonBones/Godot Skeleton2D 可用的分层 PNG 与 parts.json
+- 40 个预制工作流覆盖文生精灵、旋转、动画、spritesheet、瓦片与法线贴图
+- 像素级输出管线：去背景、网格对齐、调色板缩减，产出真 1px 透明 PNG
+- 41 种风格预设（8-bit 至 HD-2D），可自定义任意画幅
+- rig 部件工作流输出对齐 PNG、parts.json 并可导入 Spine/DragonBones/Godot
 
 ## 适用场景
 
-- 为独立游戏本地批量生成像素风角色、怪物与道具
-- 从文本描述生成精灵动画与 8 方向 spritesheet
-- 为 2D 游戏角色生成 Spine/Godot 用的绑定部件图层
-- 为 Godot/Unity/Unreal 的 2D 光照生成法线贴图
+- 为独立游戏生成像素风角色、动画与瓦片集
+- 为 2D 光照系统批量生成精灵法线贴图
+- 准备可导入 Spine/Godot 的切分 rig 部件
+- 将已有像素图重上色、放大或导出为 GIF/Aseprite JSON
 
 ## 场景标签
 
@@ -39,8 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **Make 2D game art on your own computer, free, with ComfyUI.** Sprites, rotations, animations, spritesheets,
-> L12: It is a node pack plus 30 ready-made workflows, with an optional browser app on top. It covers much of what hosted
-> L96: Every AI output goes through the same **pixel-perfect pipeline**: background removal, snapping to a true pixel
+> L12: It is a node pack plus 40 ready-made workflows, with an optional browser app on top. It covers much of what hosted
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bfd598858360` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e1b4fedeaf71` · [字段定义](../../DATASET.md)*

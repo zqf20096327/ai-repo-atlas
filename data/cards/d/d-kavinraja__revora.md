@@ -2,9 +2,9 @@
 
 ⭐ 142 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/d-kavinraja/revora) · [官网](https://revora-pr.vercel.app/) · 个人维护
 
-**自托管 AI 代码审查平台：先建全仓库索引再评审 PR**
+**自托管 AI 代码审查平台：全仓库索引后审查 PR**
 
-自托管的拉取请求 AI 审查平台：每次 PR 时克隆仓库、构建包含 8 类代码图与 17 个检测器的全仓库索引，检索与 diff 相关的文件并按 token 预算压缩进提示词后调用 LLM，再由验证引擎将每条发现与实际代码核对、去幻觉、去重、按严重度排序后才发布到 GitHub。采用 bring-your-own-key 模式，支持 Docker Compose 与免 Docker 启动器两种部署路径，数据默认存于本地 SQLite/JSON，PostgreSQL 与 Redis 为可选。另含临时/持久 AI 聊天工作台与 kLLM 本地推理管理。
+自托管、自带密钥的 AI 代码审查平台。每次 PR 时克隆仓库，构建全仓库索引（8 类代码图与仓库智能分析），检索与 diff 相关文件并压缩进预算化提示，再调用用户配置的 LLM 产出发现；验证引擎对照代码复核以剔除幻觉、去重并按严重度排序后发布到 GitHub。提供临时/持久 AI 聊天工作台、kLLM 本地推理管理、kLLM Cloud 可选中继池与管理控制台。通过 Docker Compose 或无 Docker 启动器运行，数据默认存本地 SQLite/JSON，支持可选 PostgreSQL。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 全仓库索引：8 类代码图 + 17 个仓库智能检测器
-- 验证引擎在发布前逐条核对 AI 发现，不可解析的响应不产生 APPROVE
-- BYOK 经 LiteLLM 路由接入多家提供商，支持自定义 OpenAI 兼容 base_url
-- kLLM 本地推理与可选的 kLLM Cloud 中继池
+- 每次 PR 构建全仓库索引：8 类代码图与仓库智能分析
+- 验证引擎复核 AI 发现，剔除幻觉、去重并按严重度排序
+- BYOK 接入 Gemini/OpenAI/Claude/DeepSeek/Ollama 等，经 LiteLLM 路由
+- kLLM 本地推理为默认路径，kLLM Cloud 可选且非必需
 
 ## 适用场景
 
-- 为自托管仓库的每个 PR 生成带仓库上下文的审查意见
-- 本地连接代码检出、不经过 GitHub 直接发起审查
-- 通过管理控制台统一管理多家 LLM 的 API 密钥、模型与路由
+- 在自己的服务器上运行 AI 代码审查并保留数据
+- 为 PR 生成带仓库上下文且经复核的审查意见
+- 用本地推理的模型执行代码审查而不依赖托管配额
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Self-hosted AI code review that indexes your whole repo before commenting on your PR.
-> L29: Most AI review bots see only the diff. Revora is built around the idea that useful review
-> L65: - **Bring your own key** across Gemini, OpenAI, Claude, DeepSeek, Groq, NVIDIA NIM, OpenRouter, Cohere, Mistral, xA
+> L30: comments need **repository context**: on every pull request it clones the repo, builds an index
+> L66: - **Managed inference**: kLLM for local inference on your own machine (server-owned provider with model readiness/a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `0615df6b4200` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3481a98e9209` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 258 · Julia · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FluxML/NNlib.jl) · 组织维护
 
-**Julia 神经网络基础函数库，供 Flux 等使用**
+**Julia 神经网络基础函数库，为 Flux 等提供原语**
 
-NNlib.jl 是一个 Julia 库，提供神经网络常用基础函数，包括 softmax、sigmoid、批量乘法、卷积和池化等，并为这些函数定义自动微分所需的梯度规则。Flux.jl 加载此包使用这些函数，但本包也可独立使用。AD 支持分两档：Zygote.jl 与 Enzyme.jl 为第一档（有梯度测试），Mooncake.jl 为实验性第二档。GPU 支持通过包扩展提供，导入 CUDA/cuDNN 或 AMDGPU 即可加载对应后端。
+NNlib.jl 是一个 Julia 语言包，提供面向神经网络的基础函数库，包括 softmax、sigmoid、批乘法、卷积和池化等，可被 Flux.jl 加载使用，也可独立使用。为配合自动微分，包内为各函数定义了梯度：一级支持 Zygote.jl 与 Enzyme.jl（有梯度测试覆盖），二级实验性支持 Mooncake.jl。GPU 支持通过包扩展提供，需引入 CUDA/cuDNN、AMDGPU 或 Metal 等后端包加载。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ NNlib.jl 是一个 Julia 库，提供神经网络常用基础函数，包括 sof
 
 ## 能力要点
 
-- 提供 softmax、sigmoid、批量乘法、卷积、池化等神经网络基础函数
-- 为各函数定义自动微分梯度规则，支持 Zygote/Enzyme/Mooncake
-- GPU 支持通过包扩展加载 CUDA/cuDNN 与 AMDGPU 后端
-- 被 Flux.jl 使用，也可独立使用
+- 提供 softmax、sigmoid、批乘法、卷积、池化等神经网络原语函数
+- 为函数定义梯度，一级支持 Zygote.jl 与 Enzyme.jl，实验性支持 Mooncake.jl
+- GPU 支持以包扩展形式提供，覆盖 CUDA/cuDNN、AMDGPU、Metal 后端
+- 可独立于 Flux.jl 使用
 
 ## 适用场景
 
-- 在 Julia 中直接调用神经网络原语函数
-- 为 Flux.jl 模型提供底层算子与梯度规则
-- 在 CUDA 或 AMDGPU 上运行卷积/池化等运算
+- 为 Julia 深度学习代码提供卷积、池化等基础算子
+- 在 Flux.jl 之外独立使用神经网络原语函数
+- 配合 Zygote/Enzyme 等自动微分包进行可微计算
 
 ## 场景标签
 
-`模型训练` · 领域:训练与推理
+ · 领域:机器学习/深度学习库
 
 ## 证据(README 行号)
 
 > L7: This package provides a library of functions useful for neural networks, such as softmax, sigmoid, batched multiplic
-> L14: GPU support is provided as package extensions (see the `ext/` folder). In order to load the extensions, use the imp
+> L9: For use with automatic differentiation (AD), this package defines gradients for its functions. AD packages are suppo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `d388cf4cf029` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `14b918bc623c` · [字段定义](../../DATASET.md)*

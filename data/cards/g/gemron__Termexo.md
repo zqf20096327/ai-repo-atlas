@@ -2,9 +2,9 @@
 
 ⭐ 131 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gemron/Termexo) · [官网](https://www.termexo.com/) · 组织维护 · 中文 README
 
-**为编码 Agent 提供本地终端工作台，支持多 Agent 并行与手机续接**
+**给开发者本地管理多个编码 Agent 终端的工作台**
 
-基于 Tauri 2 与 Angular 22 构建的桌面终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八种编码 Agent 各分配终端，支持会话恢复、Agent 间任务交接、浮动状态 HUD、本地 MCP 服务器让 AI 操控终端，以及通过自建 relay 或局域网/VPN 从手机重连续接终端。配套 Fleet 应用做多机任务路由。MIT 许可，无需账号；Agent CLI 与模型订阅需用户自行安装配置。
+基于 Tauri 2 与 Angular 22 的本地优先终端工作台，为 Claude Code、Codex CLI、OpenCode、Pi Agent、Grok Build、Antigravity、Kimi Code CLI、Amp CLI 八种编码 Agent 各提供终端面板，支持会话恢复、终端间任务交接、浮窗状态提示、手机经自建 relay/LAN/VPN 远程接入，并通过本地 MCP 服务器让一个 Agent 操作另一个 Agent 的终端与任务。Termexo 本身不含模型订阅，需另行安装配置 Agent CLI。MIT 许可，无需账号。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 八种编码 Agent 的终端管理与原生会话恢复
-- 本地 MCP 服务器支持用自然语言让 AI 操控工作台终端与任务
-- 自建 HTTPS relay/局域网/VPN 从手机重连终端，会话帧 AES-256-GCM 加密
-- Termexo Fleet 配套应用按难度将任务路由到不同机器、账号与模型
+- 支持 8 种编码 Agent CLI 的自动连接与多终端并排工作
+- 本地 MCP 服务器支持用自然语言让 AI 操作工作台终端与任务
+- 自建 HTTPS relay 或 LAN/VPN 实现手机远程接入，AES-256-GCM 加密会话
+- Termexo Fleet 伴侣应用跨机器按难度路由任务并记录本地成本
 
 ## 适用场景
 
-- 让 Claude Code 实现改动同时用 Codex 审查 diff
-- 编辑代码时通过浮动 HUD 查看哪个 Agent 需要确认或输入
-- 离开工位后用手机回复 Agent 的审批请求
-- 把任务按难度路由到多台机器的账号与模型上执行
+- 同时运行多个编码 Agent 分别做实现、测试与代码评审
+- 在手机上回复 Agent 的审批请求或查看长任务进度
+- 把当前会话连同上下文交接给另一个 Agent 继续
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `092e7161670e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `722ed16a9d7d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 2,870 · Zig · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ashhart/TensorFold) · [官网](https://tensorfold.dev) · 个人维护
 
-**给开发者在本地 GPU 上运行语言模型服务**
+**给开发者提供本地运行 LLM 的多后端推理引擎**
 
-用 Zig 编写的本地 LLM 推理服务引擎：读取模型检查点，对请求分词，直接运行 Metal、CUDA 或 HIP 内核，在 Apple Silicon、NVIDIA 与 AMD GPU 上提供推理服务，无需安装 Python 或 MLX。支持 OpenAI 与 Anthropic 格式的 API 端点、终端聊天、MCP 工具，并可一键把本地端点写入五个主流编程代理的配置。提供 Homebrew、发布压缩包与源码构建等安装方式，权重许可由模型自身决定。
+以 Zig 编写的 LLM 推理服务引擎，在 Apple Silicon、NVIDIA 与 AMD GPU 上通过 Metal、CUDA 或 HIP 内核直接运行模型，读取 checkpoint 并处理请求分词，无需 Python 或 MLX 环境。提供持久本地服务、终端聊天、OpenAI/Anthropic 兼容 API 端点与 MCP 工具；`tensorfold setup` 可自动为 Claude Code、Codex、Cursor、OpenCode、Continue 五种编码代理写入端点与 MCP 配置。macOS 用 Homebrew 安装，Linux/Windows 提供 release 归档与源码构建路径。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 Zig 二进制在 Metal/CUDA/HIP 内核上运行模型，无需 Python 或 MLX
-- 提供 OpenAI 与 Anthropic 兼容 API 端点（/v1/chat/completions、/v1/messages 等）
-- tensorfold setup 一键为五个编程代理写入端点与 MCP 配置
-- tensorfold mcp 支持代理检查硬件、拉取模型、启停本地服务器
+- Zig 单二进制运行，无需 Python 或 MLX 安装
+- Metal/CUDA/HIP 三种 GPU 内核后端
+- 提供 OpenAI 与 Anthropic 兼容 API 端点及 MCP 工具
+- 一键为 5 种编码代理写入本地端点与 MCP 配置
 
 ## 适用场景
 
-- 在本机 GPU 上持久化运行本地模型并接入编程代理
-- 用兼容 API 端点替换云端模型调用做本地开发
-- 通过 MCP 让 Claude Code 等代理管理本地模型服务
+- 为本地编码代理接入不依赖云端的模型服务
+- 在 Apple Silicon 上本地托管并流式对话开源模型
+- 通过 MCP 让代理检查硬件、拉取模型、启停本地服务
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L8: TensorFold serves language models from a Zig binary on Apple Silicon, NVIDIA and AMD GPUs.
-> L9: The engine reads checkpoints, tokenizes requests and runs Metal, CUDA or HIP kernels directly.
-> L77: - **OpenAI & Anthropic API:** serves `/v1/chat/completions`, `/v1/completions`, `/v1/responses`, `/v1/messages`, an
+> L59: permissions, and wires both the local TensorFold endpoint and `tensorfold mcp` across all five top coding agents:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `551392e8bb65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41cb31c0bddc` · [字段定义](../../DATASET.md)*

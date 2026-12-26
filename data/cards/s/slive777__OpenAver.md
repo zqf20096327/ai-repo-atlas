@@ -2,9 +2,9 @@
 
 ⭐ 405 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/slive777/OpenAver) · [官网](https://openaver.slive.uk/about) · 个人维护 · 中文 README
 
-**给 JAV 收藏做元数据刮削与封面墙浏览的本地桌面应用**
+**本地 JAV 收藏封面墙管理器，桌面/手机/VR 浏览**
 
-桌面应用：把影片文件夹扫描成封面墙，支持女优/标签筛选、女优收藏、片库统计分析。从 8 个内置站点抓取元数据并生成 Jellyfin/Emby/Kodi 认得的 NFO 与封面，可读取 JavSP/MDCX 等工具整理过的既有收藏，可选接入 Metatube 获得 30+ 来源。AI 部分包括：调用 Ollama/Gemini/Claude/OpenAI 兼容端点做片名翻译，暴露本地 REST API 与说明文档供 function-calling AI 工具（Claude Code/Cursor 等）批量操作片库。100% 本地运行，MIT 授权。
+一个本地媒体库管理应用：把影片文件夹扫描成封面墙，支持按女优、标签、片商筛选浏览，可从 8 个内置来源（可接 Metatube 扩展 30+）刮削元数据，读取已有的 NFO 与封面，并产出 Jellyfin/Emby/Kodi 兼容的资料档。提供 REST API 供 AI 工具读取操作；内置 AI 翻译（Ollama/Gemini/Claude/OpenAI 兼容端点）与自订来源生成。提供 Windows/macOS/Linux 安装脚本，免 Docker，数据全本地处理。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 8 个内置刮削来源一次查询，可接 Metatube（30+ 来源）或由 AI 添加自定义来源
-- Ollama（本地）/Gemini/Claude/OpenAI 兼容端点做片名翻译
-- 本地 REST API + AI 可读说明，支持 function-calling AI 工具代理操作片库
-- 生成 Jellyfin/Emby/Kodi 标准的 NFO 与封面，支持 .strm 只读来源
+- 8 个内置刮削来源，可接 Metatube 扩展 30+，失效时互相补位
+- REST API 供 Claude Code、Cursor 等 AI 工具读取与操作片库
+- VR 模式：头盔浏览器打开 https 网址即可浏览，单手完成操作
+- 100% 本地运行，不删改影片文件，MIT 授权
 
 ## 适用场景
 
-- 为 Jellyfin/Emby/Kodi 片库补齐元数据与封面
-- 用封面墙和女优筛选浏览本地收藏
-- 通过 Claude Code/Cursor 等 AI 工具批量整理片库
+- 把 NAS 或本地硬盘上的收藏做成可筛选的封面墙浏览
+- 与 Jellyfin/Emby/Kodi 共用整理好的 NFO 与封面
+- 在 VR 头盔里浏览和挑选影片
+- 让 AI 助手按指令整理片库、收藏女优、加书签
 
 ## 场景标签
 
- · 领域:媒体管理工具
+ · 领域:媒体管理/家庭影院
 
 ## 证据(README 行号)
 
-> L15: 把放片的資料夾指給 OpenAver，它會做成一面封面牆：點封面看劇照和標籤，點女優看她的所有片，點標籤找同類；資料不全按一下就從網路補上。
-> L139: ### 🌐 AI 翻譯
-> L158: ### 🤖 AI agent 幫你打理片庫
+> L22: 把放片的資料夾指給 OpenAver，它會做成一面封面牆：點封面看劇照，點女優看她的所有片，點標籤找同類；資料不全，按一下從網路補。
+> L90: |**AI 翻譯**|片名、簡介翻成你的介面語言：Ollama（本地免費）/Gemini/Claude/OpenAI 相容端點|
+> L129: **AI 助理**
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `225421c4787f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b8d8985aa255` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 91 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ensignalp/kota) · 个人维护
 
-**GNOME 顶栏显示 Claude/Gemini/Copilot 等 AI 用量与限额**
+**在 GNOME 顶栏显示各 AI 服务用量限额与成本的桌面工具**
 
-Kota 是一个监控 AI 服务用量的桌面工具：通过 kota daemon（Rust）读取本地登录文件或 API 密钥，获取 Claude、Codex、Gemini、Copilot 等服务的计划限额、API 余额与本月支出，在 GNOME 顶栏、快速设置或 Windows 任务栏显示百分比、环形指示、重置时间与花费速度预估。提供 24 小时/7 天/30 天用量图表、按模型价格折算的 API 等效成本估算、多账户切换，以及正在运行的 AI agent 树（项目、内存、端口、停止）。支持 CLI JSON 输出与 Waybar 模块，不使用 GNOME 的版本可用 CLI 或托盘图标。
+面向 Linux/Windows 桌面用户，监控 Claude、Codex、Gemini、Copilot、Z.ai 及多家 API 服务商的用量与余额：在 GNOME 顶栏、Quick Settings 或系统托盘显示百分比、环形指示、重置倒计时与花费速率，并提供 token/成本图表、多账户切换、运行中 AI agent 会话树及阈值通知。架构为 Rust 编写的 kota daemon（经 D-Bus 服务于 GNOME 扩展与 CLI/Waybar），凭据存于 GNOME Keyring/Windows 凭据管理器；静态二进制安装无需编译，非 GNOME 桌面可用 CLI 与托盘模式。
 
 ## 筛选速览
 
@@ -13,23 +13,24 @@ Kota 是一个监控 AI 服务用量的桌面工具：通过 kota daemon（Rust�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取本地登录文件自动发现 Claude Code / Codex / Gemini CLI 登录（~/.claude、~/.codex）
-- 在 GNOME 顶栏、快速设置、日期窗口、Waybar 与 Windows 任务栏多处显示用量
-- 支持多账户配置切换，凭据存于 GNOME Keyring / Windows 凭据管理器
-- 按本地日志 token 与模型列表价折算 API 等效成本，支持 30+ 货币
+- 支持 Claude/Codex CLI 登录自动发现，零配置读取本地凭据文件
+- 提供 24 小时/7 天/30 天的 token 与成本 spline+面积图及 API 等价成本估算
+- 显示正在运行的 AI agent（项目、内存、端口，可停止）
+- 支持多账户配置切换与 30 余种货币的成本显示
 
 ## 适用场景
 
-- 在同一处查看各家 AI 订阅与 API 的剩余额度与重置时间
-- 按日/周/月统计 token 与成本，比较上周用量
-- 在 GNOME 非 Waybar 桌面用托盘图标监控 AI 限额
+- 在 GNOME 顶栏实时查看 Claude/Codex 订阅限额百分比与重置时间
+- 监控多家 API 服务商余额并接收额度耗尽通知
+- 查看本地 Claude Code/Codex 会话的 token 消耗与成本估算
+- 在 Waybar 或状态栏中集成 AI 用量显示
 
 ## 场景标签
 
@@ -38,8 +39,8 @@ Kota 是一个监控 AI 服务用量的桌面工具：通过 kota daemon（Rust�
 ## 证据(README 行号)
 
 > L3: AI hizmetlerinin kullanım limitlerini GNOME üst panelinde gösterir: orijinal
-> L107: ## Mimari
-> L110:  Claude API ─┐                         ┌─ GNOME eklentisi (panel + menü)
+> L114:  Claude API ─┐                         ┌─ GNOME eklentisi (panel + menü)
+> L127: - `gnome-extension/kota@ensignalp`: GNOME 48–51 eklentisi. **Binary içermez**;
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `36cb9c9c735c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3f3c90694455` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 801 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护
 
-**AI 工程师/FDE 技能的免框架 Colab 实操教程集**
+**面向转型 AI 工程师的免框架 Colab 实战笔记本集**
 
-面向转型 AI Engineer/FDE 角色的后端与全栈工程师的可运行 Colab notebook 教程：从模型 API、结构化输出、工具调用、RAG、评测（LLM-as-judge、回归评测）、agent 循环与护栏、LoRA 微调、提示注入安全、LLMOps 到推理服务，全部用原始 API 而非框架实现。默认运行在免费 Groq API 上；GPU 相关主题（LoRA、自托管服务）采用概念讲解加可选 Colab-GPU 附录的模式，每个 notebook 自包含并附练习。
+为希望转入 AI Engineer/FDE 岗位的后端或全栈工程师准备的可运行 Colab 笔记本合集，用原始模型 API（不用框架）覆盖模型 API、结构化输出、工具调用、RAG、评估、Agent 循环、微调、安全、LLMOps、推理服务与系统设计等主题。全部章节运行在免费 Groq API 上；LoRA 微调与自托管推理两个主题以概念讲解为主，附带在 Colab T4 上验证过的可选 GPU 附录。每个笔记本自包含，自行安装依赖并从 Colab secrets 读取 API key。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 免框架实现：agent 循环、RAG、评测均用原始 API 调用编写
-- 评测贯穿全程（golden sets、LLM as judge、回归评测作为 CI）
-- 免费 Groq API 端到端运行，无需信用卡
-- 四个端到端案例研究：客服助手调试、pipeline-vs-agent 成本对比、红队基准、deepfake 合规测试
+- 12 个章节按学习顺序组织，每节附练习，覆盖从提示词到推理服务的完整技能栈
+- 全部示例用原始 API 调用实现 Agent 循环、RAG 与评估，无框架依赖
+- 端到端运行在免费 Groq API 上，兼容 OpenAI 接口格式
+- 5 个端到端案例研究（客服助手、红队基准、深度伪造检测、退款 Agent 等）
 
 ## 适用场景
 
-- 后端工程师转型 AI Engineer/FDE 岗位前系统学习应用层 LLM 技能
-- 在接触 LangChain 等框架之前先理解底层 API 模式
-- 准备 AI 工程岗位面试中的系统设计与评测问题
+- 准备 AI Engineer/FDE 岗位面试的动手练习
+- 不借助框架从零实现 Agent 循环、RAG 与评估体系
+- 在免费 API 上学习 LLM 应用全栈流程
+- 补充 LoRA 微调与推理性能的概念与 GPU 容量估算知识
 
 ## 场景标签
 
@@ -38,8 +39,7 @@
 ## 证据(README 行号)
 
 > L11: Runnable Colab notebooks for the **AI Engineer / Forward Deployed Engineer (FDE)**
-> L49: Work top to bottom. Each notebook is self-contained (installs its own
-> L167: - **Raw model APIs, no frameworks.** Patterns are durable; wrappers churn.
+> L17: - **Framework-free, on purpose.** You write the agent loop, RAG, and evals from
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-30 · 置信度 high · 依据 README sha `ed85a582bdbd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e9a9c31b6f0f` · [字段定义](../../DATASET.md)*

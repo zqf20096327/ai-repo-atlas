@@ -2,9 +2,9 @@
 
 ⭐ 187 · PHP · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
-**基于 Asterisk 22 的自托管企业 IP PBX 与统一通信系统**
+**自托管企业 IP 电话系统：含 AI 语音坐席与呼叫中心**
 
-自托管企业电话系统，基于原生 Asterisk 22（PJSIP）与 PHP 8 MVC 门户构建，MIT 许可、无按席位收费。功能覆盖分机/中继/IVR/会议/传真、呼叫中心队列与报表、浏览器 WebRTC 软电话、群聊与视频会议，并提供 Android/iOS 原生应用。内置 AI 语音代理采用 Deepgram 流式 STT → LLM → TTS 级联与 Realtime 模式，支持预约冲突检查、知识库 RAG、本地 CPU TTS 与自然语言拨号计划助手。要求 Ubuntu Server 26.04 LTS+、2 GB 内存、10 GB 磁盘，通过一键脚本安装。
+基于原生 Asterisk 22 的自托管企业电话系统，MIT 许可、无按席位收费，提供 Web 管理门户（PHP 8）、浏览器内 WebRTC 软电话、团队聊天、传真、呼叫中心队列监控与报表，以及 Android/iOS 客户端。AI 部分包括 Deepgram 流式 STT→LLM→TTS 语音坐席、知识库 RAG、本地 CPU TTS、语音信箱摘要与自然语言拨号助手。面向需要在自有服务器上运行完整通信系统的企业或个人管理员，通过 Ubuntu 安装脚本部署。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 内置 AI 语音代理：Deepgram STT→LLM→TTS 级联与 Realtime 模式，含知识库 RAG 与本地 CPU TTS
-- 原生 Asterisk 22 + PJSIP，覆盖分机、中继、IVR、传真（T.38/G.711）与呼叫中心队列
-- 浏览器 WebRTC 软电话、Go WebSocket 群聊、SFU 视频会议及 Android/iOS 应用
-- Nginx 443 单端口复用 HTTPS/WebRTC/TURNS/SIP-TLS，支持可选后量子 TLS
+- 原生 Asterisk 22 + PJSIP：分机、中继、IVR、会议、T.38 传真与编解码模块自动安装
+- 内置 AI 语音坐席：Deepgram 流式 STT→LLM→TTS 与 Realtime 模式，支持知识库 RAG
+- 呼叫中心：实时队列、监听/耳语/插入、通话旅程时间线与 PDF/XLSX 导出
+- 门户支持 24 种语言，13 个官方插件，REST API v1（OpenAPI 3.1）
 
 ## 适用场景
 
-- 为中小企业自托管一套完整 IP PBX 与呼叫中心
-- 在电话系统中接入 AI 语音代理处理来电与预约
-- 统一管理桌面话机、浏览器软电话与移动端通话和聊天
-- 需要 GDPR/KVKK 等合规选项（录音提示、PII 脱敏、留存清理）的电话部署
+- 在公司自有服务器上搭建带 IVR 与队列的电话系统
+- 用 AI 语音坐席自动接听并预约（含冲突检查）
+- 浏览器与手机端统一接打电话、聊天与管理联系人
+- 按 GDPR/HIPAA 等合规预设管理通话录音与隐私
 
 ## 场景标签
 
-`语音 Agent` `RAG` · 领域:对话与助手
+`语音 Agent` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `40d014062a73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `859fba683bdc` · [字段定义](../../DATASET.md)*

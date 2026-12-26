@@ -2,9 +2,9 @@
 
 ⭐ 150 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tetsuo-ai/agenc-core) · [官网](https://get.agenc.ag) · 组织维护
 
-**终端编码 agent 框架：任意模型规划、用工具、自查工作**
+**终端编码 agent CLI：接任意模型做规划、工具调用与自查**
 
-AgenC Core 是实现 `agenc` CLI 的开源框架，定位为终端里的编码 agent，宣称可配合任意模型提供方。进程模型为 launcher → 本地 daemon → 客户端（React TUI、headless 一次性模式、后台 agent、channel gateway）。内置 Bash、文件读写、apply_patch、web fetch、LSP、MCP、浏览器自动化等工具，提供预算限额、权限模式、可选 OS 沙箱与安全审计命令。默认 provider 为 grok，需用户自备 API key 或登录，无 AgenC 账号体系。MIT 许可，当前版本 0.19.38。
+TypeScript 编写的终端编码 agent，实现 `agenc` CLI：launcher 启动本地 daemon，daemon 管理会话、权限、provider 调用与命令执行，TUI、headless 模式、后台 agent 与消息网关（Telegram/Discord/Slack/WebChat）均为其客户端。内置 Bash、文件编辑、apply_patch、浏览器自动化、MCP 等工具，支持预算约束执行、权限沙箱与安全审计。需自带 provider API key，默认 xAI Grok；独立安装自带 Node 运行时，源码/npm 方式要求特定版本 Node 与 npm。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ AgenC Core 是实现 `agenc` CLI 的开源框架，定位为终端里的编码 a
 
 ## 能力要点
 
-- 17 个内置 provider，默认 grok，支持 OpenAI/Anthropic/DeepSeek/Ollama 等
-- daemon 进程模型：TUI、headless `agenc -p`、后台 agent、gateway 均为其客户端
-- 内置工具含 Bash、文件编辑、LSP、MCP 客户端/服务端与隔离 Chromium 浏览器工具
-- 预算限额、权限模式、bubblewrap/Landlock/Seatbelt 沙箱与安全审计命令
+- 24 个内置 provider，默认 grok-4.6，可通过 Ollama/LM Studio 接本地模型
+- 交互式 TUI 与 headless（`agenc -p`）双前端，后台 agent 可附接/恢复
+- 内置工具：Bash、文件编辑、事务性 apply_patch、浏览器自动化、MCP 客户端与服务器
+- 预算约束执行、分层权限与可选 OS 沙箱（bubblewrap/Landlock/Seatbelt）
 
 ## 适用场景
 
-- 在终端里让 agent 查找并修复仓库中的回归问题并跑测试
-- 在脚本和 CI 中用 `agenc -p` 以 headless 方式执行任务
-- 通过 Telegram/Discord/Slack/WebChat 通道远程跟进后台 agent 会话
+- 在终端里让 agent 查找并修复代码回归、运行测试直到通过
+- 在脚本和 CI 中以 headless 模式执行编码任务
+- 通过 Telegram/Discord/Slack 远程跟随后台 agent 进度
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L8: Our goal is to multiply model capability per dollar of inference. AgenC is an
 > L14: AgenC Core is a coding agent for your terminal. It works with any model
-> L56: - **Daemon-backed process model** — launcher → daemon (`app-server`) → TUI /
-> L81: - **Built-in tools** — Bash, file read/write/edit, transactional `apply_patch`,
+> L38: daemon owns agent/session lifecycle, permissions, provider calls, and command
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `723bdba8a7c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `127cfbd5b655` · [字段定义](../../DATASET.md)*

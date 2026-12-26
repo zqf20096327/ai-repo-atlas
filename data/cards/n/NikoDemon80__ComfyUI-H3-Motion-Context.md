@@ -2,9 +2,9 @@
 
 ⭐ 1,576 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/NikoDemon80/ComfyUI-H3-Motion-Context) · 个人维护
 
-**ComfyUI 节点包：衔接 MiniMax H3 视频片段使运动与音频跨接续**
+**ComfyUI 节点包：让 MiniMax H3 视频片段在拼接处延续动作与声音**
 
-一组 ComfyUI 自定义节点，用于把 MiniMax H3 生成的视频片段串联起来，使运动和音频在接缝处延续。核心机制：从上一片段的 latent 直接切出尾部帧（不经像素解码-重编码），避免色彩漂移与柔化；携带音频窗口以接缝为终点向前回溯，使模型延续原音轨而非重写相似音轨。提供 Trim、Save/Load Latent、Seam Probe、Chain Upscale 等节点与 Chain 队列按钮。要求 ComfyUI 0.34.0+，启动时对 ComfyUI 代码做布局检查，假设不成立则拒绝运行。安装方式为放入 custom_nodes 目录后重启。
+面向 ComfyUI 用户的 MiniMax H3 视频生成节点扩展包，核心机制是把上一片段的末尾帧从 latent 中直接切片传入下一片段，避免像素级解码-缩放-重编码带来的色彩漂移与软化；音频侧让携带窗口在接缝处向前回溯，使配乐真正延续而非重启。提供单一全功能节点 Nexus（模型选择、提示词、剪辑链、放大、成片）与可自行组装的分立节点两种用法，另含 Seam Probe 接缝检测与插件规范。安装方式为将文件夹放入 ComfyUI/custom_nodes/，要求 ComfyUI 0.34.0 或更新版本。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 从 latent 直接切帧传递，避免像素往返导致的漂移与柔化
-- 音频以接缝为终点回溯携带，实现音轨真实延续
-- masked/pinned 两种 hold 模式与 Geiru drop 末帧剔除
-- 启动时校验 ComfyUI 代码布局，不匹配即拒绝运行并说明
+- latent 级片段衔接，携带帧保持逐位一致
+- 音频跨接缝延续机制与 sound_release 交接控制
+- Nexus 全功能节点集成提示词、链式生成、放大与成片
+- Geiru drop 丢弃末尾 17 帧以消除动作减速
 
 ## 适用场景
 
-- 用 MiniMax H3 生成长段连续运动与声音的视频
-- 在 ComfyUI 中逐段生成并保持镜头间连贯
-- 对已完成的片段链做整体放大而不重开接缝
+- 在 ComfyUI 中生成多段动作连贯的长视频
+- 为带节拍的音轨做跨片段延续配乐
+- 对完成的片段链做整体放大并成片
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Chain MiniMax H3 clips so motion and sound keep going across the cut.
-> L15: Requires ComfyUI 0.34.0 or newer, which is where H3 gained arbitrary
+> L123: - **Story:** switch the Prompt tab from Single clip to Story and an LLM writes
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 mid · 依据 README sha `0f716acdc6b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `313990fa78cc` · [字段定义](../../DATASET.md)*

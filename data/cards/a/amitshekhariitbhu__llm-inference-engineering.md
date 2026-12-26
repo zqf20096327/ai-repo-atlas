@@ -2,9 +2,9 @@
 
 ⭐ 581 · Markdown · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**LLM 推理工程系列教程清单：面向工程师讲解优化原理**
+**LLM 推理工程系列教程：讲解 KV cache、PagedAttention 等优化技术**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 LLM 推理工程博客/视频系列索引，按三部分组织：基础（自回归模型、Prefill/Decode 两阶段、Prefill-Decode 分离）、显存与注意力优化（KV Cache 及其压缩、Paged Attention、Flash Attention、GQA、MLA）、吞吐与延迟（Continuous Batching、Speculative Decoding、Medusa、EAGLE、N-gram Speculation）。每篇列出内容大纲并提供博文链接，声明系列将持续增长。
+由 Outcome School 创始人 Amit Shekhar 维护的 LLM 推理工程学习系列，以博客和视频形式按主题逐步讲解推理优化：自回归生成循环、Prefill 与 Decode 两阶段、Prefill-Decode 分离部署、KV Cache 及其压缩、GPU 显存占用计算（含 70B 模型显存估算与 Python 计算器）、Paged Attention、Flash Attention、GQA/MLA 注意力变体、Continuous Batching、Speculative Decoding 及 Medusa/EAGLE/N-gram 等推测解码方法。系列声明将持续扩充新主题。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 分三部分覆盖推理优化主线：基础、显存/注意力、吞吐/延迟
-- 每篇博文附带主题大纲目录
-- 含 70B 模型 GPU 显存计算教程与 Python 计算器
-- 覆盖多种推测解码变体（Medusa、EAGLE、N-gram）
+- 按 Part 1-3 组织：基础、显存与注意力优化、吞吐与延迟
+- 覆盖 KV Cache 压缩四种方法与显存计算公式 VRAM = weights + KV cache + overhead
+- 讲解 Paged Attention、Flash Attention、GQA/MQA/MLA 注意力机制
+- 推测解码专题含 Medusa、EAGLE、N-gram Speculation
 
 ## 适用场景
 
-- 系统学习 KV Cache、PagedAttention 等推理优化原理
-- 为 LLM 服务部署选型理解 continuous batching 等机制
-- 估算模型部署所需 GPU 显存
+- 系统学习 LLM 推理优化的核心概念与技术
+- 估算大模型部署所需的 GPU 显存
+- 理解推理服务框架背后的调度与注意力机制原理
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **Learn LLM Inference Engineering step by step - from KV cache, PagedAttention, and continuous batching to vLLM, SGL
+> L3: # LLM Inference Engineering
 > L13: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning
-> L15: # Part 1: The Basics
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cd068bcfb6bf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `14b13a2e127a` · [字段定义](../../DATASET.md)*

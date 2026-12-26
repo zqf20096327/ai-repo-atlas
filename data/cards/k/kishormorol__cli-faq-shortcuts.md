@@ -2,15 +2,15 @@
 
 ⭐ 136 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kishormorol/cli-faq-shortcuts) · [官网](https://kishormorol.github.io/cli-faq-shortcuts/) · 个人维护
 
-**把重复的编码 agent 提示词提炼成可复用斜杠命令的 Agent Skill**
+**把重复的编码 agent 提问提取为可复用斜杠命令**
 
-一个 Claude Code / Codex / Cursor 通用的 Agent Skill：本地 Python 提取脚本（仅标准库，无依赖、无网络调用、无 API key）读取三个工具的历史记录，按项目文件夹匹配并输出用户输入的提示词；意图聚类由编码 agent 完成，统计重复次数后由用户挑选，为每条生成 SKILL.md 格式的快捷命令并写入项目。默认将粘贴的密钥等敏感内容替换为 [REDACTED]。写操作类命令先做 dry run。仅支持历史仍存储在本机的记录。
+以 Agent Skill 形式分发的开发者工具：本地 Python 脚本读取 Claude Code、Codex、Cursor 的历史记录文件，列出用户重复输入的提问，由编码 agent 按语义聚类并生成 SKILL.md 格式的快捷命令。脚本仅用标准库、无网络调用、无 API key，粘贴过的密钥默认替换为 [REDACTED]。限制包括仅读取本机留存的历史、按文件夹匹配项目、默认过滤超 400 字符的提示词。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地历史提取脚本仅用 Python 标准库，无包依赖与网络调用
-- 读取 Claude Code、Codex、Cursor 三者历史并按项目文件夹匹配
-- 默认将 API key、JWT、URL 密码等模式替换为 [REDACTED]
-- 生成 SKILL.md 快捷命令，链接到三个 agent 均可加载的目录
+- 读取三类 agent 的本地历史并统计重复提问
+- 密钥自动替换为 [REDACTED]，脚本无网络调用
+- 按语义聚类生成 SKILL.md 快捷命令并提交到项目供团队使用
+- 支持 Claude Code 插件方式安装及 Windows（junction 链接）
 
 ## 适用场景
 
-- 把每天重复输入的长请求固化为 /xxx 快捷命令
-- 查看自己在某项目中反复提出过哪些请求
-- 团队通过提交快捷命令文件共享工作流
+- 把每天重复输入的长请求变成如 /sent、/project billing 的短命令
+- 查看某项目里自己提问最多的内容和频率
+- 让团队共享一套基于项目真实脚本与查询的快捷命令
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: Agent Skill reads your own history, finds the asks you keep
-> L18: - **Nothing to install but the skill.** The extractor is standard-library Python: no
-> L87: 1. **Collect.** `scripts/extract_asks.py` prints every prompt you typed in the project,
+> L107: Four steps. Collect: a local script lists every prompt you typed and hides the secrets it recognises. Group: your 
+> L116: 5. **Write.** Each chosen shortcut becomes a `SKILL.md` in `.claude/skills/`, linked into
+> L21: - **Nothing to install but the skill.** The extractor is standard-library Python: no
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `0c324bf0f2a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0b9e3b028e92` · [字段定义](../../DATASET.md)*

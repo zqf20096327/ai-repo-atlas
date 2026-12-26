@@ -2,9 +2,9 @@
 
 ⭐ 692 · HTML · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
 
-**志愿者闲置电脑协同训练语言模型的客户端**
+**志愿者出借电脑联合训练语言模型的客户端**
 
-CrowdGPT 在志愿者出借的计算机上协同训练语言模型，本仓库是其客户端：桌面应用、无头模式、浏览器模式、安装器与 Docker 镜像。客户端从协调器（CrowdGPT-Server，独立仓库）领取任务，与硬件匹配的另一名志愿者组成池，各自从 Hugging Face 下载 Crowd-v1.7 当前权重、以相同种子与步数在数据切片上训练并分块上传权重增量，由协调器合并发布。安装器提供 Full（PyTorch，约 6 GB）与 Flash（Rust Burn，<1 GB）两种模式，更新需维护者密钥签名。
+CrowdGPT 在志愿者出借的计算机上协同训练语言模型 Crowd-v1.7（约 1.01B 参数），本仓库是其客户端：桌面应用、headless 与浏览器模式、安装器及 Docker 镜像。客户端向协调器（CrowdGPT-Server）领取任务，与硬件匹配的另一志愿者组成池，双方从 Hugging Face 下载同一份权重、在相同数据切片与种子上训练，分块上传权重增量，由协调器合并并发布新权重。客户端不执行协调器下发的代码，更新经维护者密钥签名校验。提供 Flash（Rust/Burn，<1GB）与 Full（PyTorch，约 6GB）两种安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ CrowdGPT 在志愿者出借的计算机上协同训练语言模型，本仓库�
 
 ## 能力要点
 
-- 两名硬件匹配志愿者同种子同切片训练、上传权重增量由协调器合并
-- 支持 NVIDIA/AMD/Intel Arc/Apple Silicon/CPU 多后端（CUDA/ROCm/DirectML/XPU/MPS）
-- 客户端不执行协调器下发的代码，更新需维护者密钥签名与哈希校验
-- 提供 CPU/NVIDIA/AMD/Intel 多种 Docker 镜像与离线完整回合自测命令
+- 两名志愿者成对训练同一数据切片并上传权重增量，由协调器合并
+- 支持 NVIDIA/AMD/Intel Arc/Apple Silicon/CPU 多后端，多 GPU 与低显存流式加载
+- 更新仅接受维护者密钥签名的 release，客户端不执行协调器下发的代码
+- 提供离线回放（--offline-round）与 --doctor 安装修复诊断
 
 ## 适用场景
 
-- 把自己的 GPU/CPU 闲置算力贡献给协同训练
-- 在无显示器的服务器上以无头模式常驻训练
-- 本地离线跑一遍完整训练回合做开发调试
+- 把闲置的 GPU/CPU 电脑贡献给社区模型训练
+- 无显示器的机器上以 headless 模式挂机训练
+- 在浏览器中通过 SENECA Lab 运行速度与基准测试
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5e9660fece59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0bc255cb4711` · [字段定义](../../DATASET.md)*

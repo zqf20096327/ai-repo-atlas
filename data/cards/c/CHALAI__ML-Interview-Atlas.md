@@ -1,10 +1,10 @@
 # CHALAI/ML-Interview-Atlas
 
-⭐ 193 · Python · 推送 2026-12-25 · [GitHub](https://github.com/CHALAI/ML-Interview-Atlas) · [官网](https://chalai.github.io/ML-Interview-Atlas/) · 个人维护 · 中文 README
+⭐ 193 · Python · 推送 2026-12-25 · [GitHub](https://github.com/CHALAI/ML-Interview-Atlas) · [官网](https://chalai.github.io/ML-Interview-Atlas/) · 个人维护
 
-**面向 ML 工程师与科研岗面试者的双语题解与练习指南**
+**中英双语 ML 面试备考指南：73 篇笔记与练习**
 
-面向机器学习工程师和研究科学家求职者的双语面试指南，收录覆盖 Google、Apple、TikTok、Amazon 四家公司面试形式的 73 篇笔记，每篇笔记关联练习题。按编码面、ML 系统设计面、科研项目讨论面三类路线组织内容，并附带一个可运行的检索预算实验 notebook（用 Python 3 Jupyter 内核与标准库运行），供手动评分与自适应策略实验。
+面向机器学习工程师与科研岗面试者的双语备考资料库：收录 73 篇双语笔记，覆盖 Google、Apple、TikTok、Amazon 等公司的面试题，每篇笔记配有原创练习；支持按主题或公司筛选、切换语言、导出进度。附带 8 道可本地运行的 Python 练习题（含起始函数、参考答案与 71 项检查）、检索预算实验 notebook，以及在线模拟面试（带计时器、提示与草稿板）。区分已报道的面试形式与练习假设。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 73 篇双语笔记，覆盖四家公司的面试形式
-- 按编码面、系统设计面、项目讨论面三条路线组织
-- 可运行的检索预算实验 notebook，仅依赖标准库
-- 区分已报道的面试形式与练习假设
+- 73 篇中英双语笔记，按主题与公司组织
+- 8 道本地 Python 练习题与 71 项检查
+- 可运行的检索预算实验 notebook（Python 3 + 标准库）
+- 在线模拟面试：计时器、提示与私有草稿板
 
 ## 适用场景
 
-- 准备机器学习工程师岗位的编码与系统设计面试
-- 练习讲解自己论文或项目中的图表与实验设计
-- 通过手工评分检索候选来理解排序漏斗的预算权衡
+- 备考机器学习工程师/科研岗面试
+- 按公司练习对应题型并复习错题
+- 通过检索预算实验动手理解 ranker 调度
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
+> L1: # ML Interview Atlas
 > L3: **A practical field guide to machine learning engineer and research scientist interviews.** Work through 73 bilingua
-> L13: In the **retrieval budget lab**, you score the four items by hand, choose an adaptive rule on a calibration set, th
+> L15: Each of the 73 notes has an original bilingual exercise. Filter by topic or company, switch languages as you practi
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `6daca8a6faae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c50773021b00` · [字段定义](../../DATASET.md)*

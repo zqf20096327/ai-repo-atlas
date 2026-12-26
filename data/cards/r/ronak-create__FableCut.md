@@ -2,9 +2,9 @@
 
 ⭐ 870 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
 
-**浏览器内视频编辑器，AI agent 可通过 MCP/REST 驱动剪辑**
+**可被 AI agent 驱动的浏览器非线性视频编辑器**
 
-FableCut 是运行在浏览器中的非线性视频编辑器，将整个时间线表示为一个 project.json 文档，任何能写 JSON 的进程都可编辑视频，UI 通过 server-sent events 热更新。人机可同时编辑同一时间线，变更按属性合并、各自拥有独立撤销步骤，并提供 Versions 版本快照。零 npm 依赖，node server.js 即可运行。编辑功能覆盖轨道/片段管理、混音与音频效果、降噪、转场、标记、字幕、转录、媒体管理、多序列与移动端适配；agent 侧提供 fablecut_* 系列 MCP 工具。导出与降噪依赖 ffmpeg。
+在浏览器中运行的 Premiere 风格非线性视频编辑器，将整个时间线暴露为一个 JSON 文档（project.json），人可编辑、agent 可通过 MCP/REST 工具写入，UI 经服务器推送约 150 ms 热重载，人与 agent 可同时编辑同一时间线并按属性合并变更；agent 的改动是独立的一步撤销，编辑关键节点自动保存版本。零 npm 依赖，node server.js 即可运行；语音转录由浏览器内 Whisper 完成，音频不出本机。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ FableCut 是运行在浏览器中的非线性视频编辑器，将整个时间�
 
 ## 能力要点
 
-- project.json 即接口：时间线整体暴露为 JSON 文档，MCP + REST 驱动
-- 人机协同编辑：按属性合并变更，agent 变更独立成撤销步骤
-- 内置 Whisper 转录与文本化剪辑（音频不出本机）
-- 降噪、Reframe、Highlights、Clips 等 agent 可调用功能
+- 时间线即接口：project.json 描述媒体、片段、轨道、特效、关键帧与转场
+- MCP + REST 工具集（patch_project/auto_duck/denoise/clips 等），agent 与人并行编辑并按属性合并
+- 浏览器内 Whisper 转录与文本化剪辑、逐词字幕、SRT/WebVTT 导入导出
+- 多轨剪辑、混音台、LUFS 归一化、降噪、静音切除、节拍对齐、Reframe 与 Highlights
 
 ## 适用场景
 
-- 让 Claude 等 agent 代剪视频，自己在 UI 上实时查看与接管
-- 播客/访谈转文字后按文本选词删除剪辑
-- 长视频一键切成竖屏短视频用于 TikTok/Shorts/Reels
-- 浏览器中完成混音、字幕、导出的完整剪辑流程
+- 让 Claude Code / Claude Desktop 通过 MCP 帮我剪视频，同时在浏览器里看时间线实时更新
+- 把长播客/访谈一键切成竖屏短视频并加逐词字幕
+- 在浏览器里做混音、降噪、静音切除和节拍对齐
+- 手机/平板上触摸操作编辑并导出多画幅序列
 
 ## 场景标签
 
-`图像视频处理` `语音识别` · 领域:感知与多模态
+ · 领域:视频编辑/创作工具
 
 ## 证据(README 行号)
 
 > L20: FableCut is a Premiere-style non-linear video editor that runs entirely in your
 > L22: from the UI, or let an AI agent (Claude Code, Claude Desktop, or anything that
-> L26: Zero npm dependencies. One `node server.js`. That's it.
+> L33: **project file is the interface**. `project.json` describes media, clips,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `726a919d0135` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ede621a67a51` · [字段定义](../../DATASET.md)*

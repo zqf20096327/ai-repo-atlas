@@ -2,9 +2,9 @@
 
 ⭐ 103 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BerryUIKI/Omera) · [官网](https://omera.berryuiki.com) · 个人维护 · 中文 README
 
-**本地 AI 生成图的资产管理器与提示词工作室**
+**本地 AI 生图资产管理与提示词工作室，索引十万级图片**
 
-基于 Tauri 2 + Rust + Vue 3 + SQLite 的桌面应用，索引本地磁盘上 10 万+ 张 AI 生成图像，从文件内读取提示词、采样器、seed 与完整 workflow JSON，支持网格/瀑布流/表格视图、评分打标、连拍堆叠与对比。检索端内置本地 ONNX 运行的 CLIP/SigLIP 语义搜索与 WD14 自动打标；可将图像拖回 ComfyUI 画布重建节点图。默认离线运行，提供 Windows/macOS/Linux 签名安装包与源码构建路径。
+基于 Tauri 2 / Rust / Vue 3 / SQLite 的桌面应用，对本地图库中的 AI 生成图片建立索引，从文件本身读取提示词、采样器、seed 及完整工作流 JSON，支持 ComfyUI/WebUI/NovelAI/Fooocus 等输出的元数据解析。提供虚拟化画廊、评分标签、堆叠比较、本地 ONNX 的 CLIP/SigLIP 语义搜索与 WD14 自动打标、模型管理、S3/WebDAV 备份及导出。默认离线运行，Apache-2.0。1.1 版附带 omera-cli 与 stdio MCP 服务器供脚本和 agent 访问同一数据库。安装为各平台签名安装包，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 从 PNG EXIF/JSON 读取提示词与完整 workflow 元数据，支持 A1111/ComfyUI/NovelAI 等格式
-- 本地 ONNX 运行 CLIP/SigLIP 语义搜索与 WD14 自动打标，无在线服务
-- 拖拽图像到 ComfyUI 画布从元数据重建节点图
-- S3/WebDAV 快照备份与多线程批量导出（含元数据剥离）
+- 从 PNG/EXIF/JSON 等文件内嵌元数据恢复提示词与完整工作流参数
+- 拖拽图片到 ComfyUI 画布可从其元数据重建节点图
+- 本地 ONNX 嵌入的 CLIP/SigLIP 语义搜索与 WD14 自动打标，无在线服务
+- omera-cli 与 stdio MCP 服务器以最小权限开放图库给脚本与 agent
 
 ## 适用场景
 
-- 整理和管理本地大量的 Stable Diffusion / ComfyUI 生成图
-- 找回某张图当初的提示词和参数并送回 ComfyUI 复现
-- 用自然语言语义搜索本地图库、按相似构图找图
-- 给图库做评分、标签、堆叠和批量导出
+- 管理本地数万张 AI 生成图片，检索、评分、打标而不复制文件
+- 找回历史生成图的提示词与参数并回传 ComfyUI 复现
+- 用语义搜索按内容而非文件名找图
+- 通过 MCP 让 agent 访问本地图片库元数据
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`图像生成` `语义搜索` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L6: Omera indexes 100,000+ generated images on your own disk, reads the prompt and parameters out of every file, and han
+> L41: - **CLI and MCP for agents.** `omera-cli` opens `omera.db` directly for scripts (`--json`, stable exit codes) and `
 > L90: - **CLIP and SigLIP.** Semantic search through local ONNX embeddings, no service in the loop.
-> L76: - **Drag to ComfyUI.** Drop a card on the ComfyUI canvas and the node graph is rebuilt from that image's own metada
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `5644853a68cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55b0943173b4` · [字段定义](../../DATASET.md)*

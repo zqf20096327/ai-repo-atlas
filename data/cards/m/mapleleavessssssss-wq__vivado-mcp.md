@@ -2,9 +2,9 @@
 
 ⭐ 188 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mapleleavessssssss-wq/vivado-mcp) · [官网](https://pypi.org/project/vivado-mcp/) · 个人维护 · 中文 README
 
-**MCP 服务器：让 Claude Code/Codex 操作本地 Vivado 做 FPGA 开发**
+**让 Claude Code/Codex 等 AI 助手操作本地 Vivado 的 MCP server**
 
-以 MCP 服务器形式提供，让 AI 助手通过自然语言驱动本机 Vivado：运行综合、实现、生成与下载比特流，读取时序/利用率/IO 报告，检查与自动修补 XDC 约束，查询 VCD 波形。内置 32 个工具、18 种 Vivado 错误编号的修复步骤、11 个工作流 Prompt 与 doctor 环境自检，报告先转 JSON/摘要再交给 AI。需 Windows/Linux、Python 3.10+ 且 Vivado 在同一台机器，主要支持 Vivado 2019.1。
+vivado-mcp 是一个 MCP server，让支持 MCP 的 AI 助手（Claude Code、Codex 等）通过自然语言驱动本机的 Vivado：运行综合与实现、分析时序与 CDC、检查 XDC 约束、下载比特流并配合 ILA 抓波形，出错时解释原因并给出修改步骤。提供 32 个工具、11 个 Prompt 和 5 个 Skill，未覆盖的操作由 AI 自行写 Tcl 执行。需 Python 3.10+ 且 Vivado 装在同一台电脑，支持 Windows 与 Linux，主要通过 Vivado 2019.1 测试。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 32 个精选工具与 11 个工作流 Prompt，覆盖综合到烧板流程
-- 18 种 Vivado 错误编号内置原因与修复步骤，时序/严重警告中文诊断
-- gui/tcl/attach 三种连接方式，耗时综合实现可后台运行
-- doctor 环境自检，修改 Vivado 启动脚本前自动备份并可 uninstall 撤销
+- 32 个专用工具覆盖综合、实现、时序/资源/功耗报告分析与比特流下载
+- 内置 19 种 Vivado 错误编号的原因与修复步骤
+- 支持 gui/tcl/attach 三种连接方式，tcl 模式可用于批量运行或 CI
+- 附带 11 个工作流 Prompt 与 5 个 Skill 规定时序收敛等任务步骤
 
 ## 适用场景
 
-- 让 AI 解释实现失败与报错原因并给出修改办法
-- 排查时序违例：时钟偏斜、高扇出、跨时钟域等逐项分析
-- 烧板前检查布线、时序与严重警告是否通过
-- 批量或 CI 场景下用 tcl 模式无图形界面运行流程
+- 让 AI 助手分析实现失败与时序违例的原因并给出改法
+- 烧板前检查布线、时序、DRC 并下载比特流到开发板
+- 在 CI 或批量场景中以无界面方式运行 Vivado 流程
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+ · 领域:FPGA/EDA 开发工具
 
 ## 证据(README 行号)
 
 > L10: **vivado-mcp 让 AI 助手直接操作你电脑上的 Vivado。**
-> L12: 装好以后，在 Claude Code 或 Codex 里用平常说话的方式提要求就行。AI 会去跑综合和实现、分析时序、检查约束、把比特流下载到板子上。遇到报错，它会解释原因，并给出修改办法。
-> L113: |设计流程|`run_synthesis` `run_implementation` `get_run_progress` `generate_bitstream` `program_device`|
+> L14: **适合谁：** 用 Vivado 做 FPGA 开发，并且在用 Claude Code、Codex 或其他支持 MCP 的 AI 助手。Vivado 要装在同一台电脑上，支持 Windows 和 Linux。免费开源，不是 AM
+> L41: ## 安装
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e82543c26763` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7138894fe610` · [字段定义](../../DATASET.md)*

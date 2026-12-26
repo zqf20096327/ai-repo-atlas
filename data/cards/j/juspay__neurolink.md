@@ -2,9 +2,9 @@
 
 ⭐ 183 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/juspay/neurolink) · [官网](https://neurolink.ink) · 组织维护
 
-**TypeScript AI 管道层：统一接口接入多提供商与三类推理**
+**TypeScript AI 统一接口层：一个 API 接入多家模型与决策模型**
 
-从 Juspay 生产系统抽取的 TypeScript SDK 与 CLI：以统一接口连接 OpenAI、Anthropic、Google、AWS Bedrock、Azure、Mistral 及 Ollama、LM Studio、llama.cpp 等本地运行时，提供三种推理类型——generate/stream 产出文本，decide 产出经校准的 boolean/choice/score 判定，由 TypeSafe Jev、Laya、XOR 等决策模型驱动。内置 64 模型 132 别名的模型注册表，支持 MCP 四种传输（stdio/HTTP/SSE/WebSocket）、语音、RAG、内存与多提供商故障转移。决策模型约 68% 准确率，README 明确不适用于用户直接阅读的最终回答或不可逆操作。
+Juspay 从生产系统抽取的 TypeScript SDK 与 CLI，为应用提供统一的 LLM 接入层：generate/stream 产出文本，decide 产出带概率的 boolean/choice/score 校准判定（由 TypeSafe Jev、Laya、XOR 等专用决策模型驱动）。内置 64 模型注册表与路由、上下文压缩、MCP 工具接入、TTS/STT 语音、RAG 与记忆，所有 AI 优化在未配置 key 时 fail-open。企业特性含 Redis 记忆与多提供商 failover。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- generate/stream/decide 三种推理类型，decide 返回校准的概率化判定
-- 接入 3 种本地运行时（Ollama、LM Studio、llama.cpp）并支持单参数切换提供商
-- 内置 64 模型 132 别名的模型注册表，含路由与上下文窗口检查
-- MCP 支持覆盖 stdio/HTTP/SSE/WebSocket 四种传输
+- 三种推理类型：generate/stream 文本与 decide 校准判定（boolean/choice/score）
+- 统一接入多家提供商，单参数切换，含 Ollama/LM Studio/llama.cpp 本地运行时
+- MCP 支持 stdio/HTTP/SSE/WebSocket 全部 4 种传输
+- fail-open 设计：无 key 时行为与不启用该功能完全一致
 
 ## 适用场景
 
-- 在应用中用单参数切换不同 LLM 提供商并做多提供商故障转移
-- 用廉价的 decide 原语做工单分派、内容初审、队列排序等批处理门控
-- 把任意 MCP 兼容工具服务器接入现有 AI 流水线
+- 用一个统一接口接入多家 LLM 并随时切换提供商
+- 为工单分诊、内容初审、排序队列等批处理场景做低成本校准判定
+- 在调用文本模型前做模型路由/门槛决策以控制成本
+- 通过 MCP 工具服务器为应用扩展工具能力
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L26: **NeuroLink is the pipe layer of an AI nervous system.** Providers — OpenAI, Anthropic, Google, AWS, Azure, Mistral
-> L30: **Why NeuroLink?** Three genuine inference types, not one dressed up three ways — `generate` and `stream` produce t
+> L27: **NeuroLink is the pipe layer of an AI nervous system.** Providers — OpenAI, Anthropic, Google, AWS, Azure, Mistral
+> L29: Extracted from production systems at Juspay, NeuroLink provides a practical, TypeScript-first way to plug any appli
+> L31: **Why NeuroLink?** Three genuine inference types, not one dressed up three ways — `generate` and `stream` produce t
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `c84a5e91dad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c431d912721d` · [字段定义](../../DATASET.md)*

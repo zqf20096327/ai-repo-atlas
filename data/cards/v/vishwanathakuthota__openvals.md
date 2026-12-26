@@ -1,10 +1,10 @@
 # vishwanathakuthota/openvals
 
-⭐ 121 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 组织维护
+⭐ 121 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vishwanathakuthota/openvals) · [官网](https://openvalidations.com) · 个人维护
 
-**给企业用的 LLM 评测与信任基准框架**
+**面向开发者与企业的 LLM 评测与基准测试工具包**
 
-面向企业部署前的 AI 评测平台：通过 CLI 运行基准测试，从准确性、一致性、事实性、延迟等多个维度评估模型，并输出自有的 Decision Reliability Score 与 Hallucination Probability Index 指标。附带 Dataset Validation CLI，对数据集做 schema、质量与重复检测并给出数据集健康分。支持并行执行、多模型对比排名与信任报告。以 Python 包经 pip 安装，主要通过 Ollama 等本地运行时评测本地/私有模型。
+OpenVals 是一个 Python 命令行工具包，提供模型基准测试、AI 资产扫描、agent 活动监控等功能：用同一数据集对比多个模型的准确率、延迟与决策可靠性评分（DRS），中途失败的模型被排除出计分；扫描本地项目的硬件、模型文件、MCP 配置与 RAG 管道；每秒刷新被插桩 agent 的运行状态。面向开发者、FDE、ML 工程师与研究人员。社区版许可证下商业使用需另行协议。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 多维度评测引擎：accuracy、factuality、hallucination risk、latency 等
-- Decision Reliability Score（DRS）与 Hallucination Probability Index（HPI）指标
-- Dataset Validation CLI：schema/质量/重复检测与 Dataset Health Score
-- 并行执行引擎与多模型对比、信任仪表盘报告
+- 同一数据集基准测试多模型，输出准确率、延迟与 DRS 报告
+- 不完整运行的模型被排除出评分
+- 扫描本地 AI 资产：Ollama 模型、模型文件、MCP 配置、RAG 管道
+- agent 活动监控，每秒刷新
 
 ## 适用场景
 
-- 部署前对比 GPT、Claude、Llama 等模型的可信度
-- 验证运行在 Ollama/vLLM 上的私有企业 AI
-- 采购前对厂商 AI 方案做基准测试
-- 治理场景下生成 AI 就绪度报告
+- 为金融助手选型，对比多个候选模型在同一数据集上的表现
+- 盘点本机或项目中的 AI 资产与配置
+- 观察 agent 从空闲到工作状态的活动
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: OpenVals is an enterprise-grade AI evaluation and trust platform designed to help organizations measure, compare, va
-> L24: OpenVals is an AI Trust Intelligence Platform that helps enterprises evaluate, validate, benchmark, and govern AI s
-> L170: pip install openvals
+> L7: OpenVals is an enterprise-grade AI evaluation, validations and trust platform designed to help organizations measure
+> L11: OpenVals is a Python toolkit for developers, FDE, ML engineers and researchers who need to compare language models 
+> L13: Use one command-line tool to **discover AI assets, watch agents work and benchmark models on the same questions**. 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7443c8ffca13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9043e231e3c4` · [字段定义](../../DATASET.md)*

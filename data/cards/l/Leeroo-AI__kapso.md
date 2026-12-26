@@ -1,10 +1,10 @@
 # Leeroo-AI/kapso
 
-⭐ 232 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护 · 中文 README
+⭐ 232 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Leeroo-AI/kapso) · [官网](https://docs.leeroo.com/docs) · 组织维护
 
-**面向 ML/算法目标的自主实验引擎：跑实验、部署最优解并沉淀经验**
+**给开发者的实验引擎：跑实验、部署最优解、沉淀经验库**
 
-以 Python 包（PyPI: leeroo-kapso）形式提供的实验引擎：给定目标与成功标准后，在领域 harness 中运行假设驱动的实验树并逐一验证，将最优解适配部署到目标栈，再从每次运行中归纳带 credence 分数与适用边界的经验库。经验库建在 git 上，可分享与更新；推理通过编码代理 CLI（Claude Code/Codex）执行，无直接 API 回退；模型与代理均可通过配置替换。预算可按迭代数、时间与美元成本约束。
+Kapso 是 Leeroo 开源的自动化实验引擎：从领域 harness 出发，给定目标与成功标准后运行实验树（提出假设、实现并验证），将最优解部署到目标栈，并把每次运行的结果以带 credence 分数和适用边界的 lesson 形式存入经验库。推理通过 coding-agent CLI（Claude Code/Codex）执行，无直接 API 回退；以 Python 包发布于 PyPI，带 CLI 与 Claude Code/Codex 插件。依赖 Node.js 与已登录的 agent CLI，部分功能（Weaviate/Neo4j 索引、部署目标）为可选。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 假设驱动的实验树搜索，由带指纹的独立评估器验证结果
-- 经验库（bank of lessons）带 credence 分数与适用边界，基于 git 分享/更新
-- 支持 Docker/Modal/BentoCloud/LangGraph Platform 多种部署目标
-- 模型无关、编码代理无关，全部模型名集中在单一配置文件
+- 实验树机制：假设提出、分支实现、指纹化验证器核验
+- 经验库学习：每条 lesson 带可信度分数、适用边界与 A/B 重建验证
+- 部署适配：支持 docker/modal/bentoml/langgraph/local 目标
+- 以 Claude Code/Codex 插件与 CLI 两种方式接入
 
 ## 适用场景
 
-- 让引擎自主跑 MLE-Bench/RelBench 类 ML 竞赛与建模任务
-- 把实验得到的最优方案自动适配部署到本地或云端运行时
-- 在团队内积累可复用、可度量改进的领域实验经验库
+- 在 Kaggle 类 ML 竞赛任务上自动化跑实验并提交
+- 把训练好的最优方案自动部署到本地或云端运行时
+- 为团队领域积累可复用的实验经验库（harness + lessons）
 
 ## 场景标签
 
-`编码 Agent` `模型训练` · 领域:编码与开发
+`Agent 框架` `Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8712ec592d4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `05d4bd0d0ff6` · [字段定义](../../DATASET.md)*

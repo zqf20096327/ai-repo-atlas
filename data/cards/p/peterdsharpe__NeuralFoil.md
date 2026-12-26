@@ -2,9 +2,9 @@
 
 ⭐ 525 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/peterdsharpe/NeuralFoil) · [官网](https://peterdsharpe.github.io/NeuralFoil/) · 个人维护
 
-**机翼翼型气动分析的快速 Python 工具：纯 NumPy 推理直接输出气动系数**
+**给飞行器设计者的翼型气动快速分析工具（ML+物理模型）**
 
-NeuralFoil 是翼型气动特性快速分析工具，混合物理约束机器学习与分析模型，核心网络在合成 XFoil 数据集上训练、运行时以纯 NumPy 执行。提供 5 个规模递增的模型，返回升/阻/力矩系数、转捩位置及自评估的 analysis_confidence 不确定度输出，支持亚声速压缩性与向量化批量计算，保证返回结果（无不收敛）。MIT 许可，pip 安装，运行需 Python 3.11+；±40° 攻角、Mach 0.7、Re 10³–10⁸ 之外的预测可能偏差极大。
+NeuralFoil 是翼型气动分析的纯 Python+NumPy 工具，核心由在合成 XFoil 数据集上训练的物理信息机器学习模型与解析模型混合构成，运行时无需 PyTorch。提供 5 种规模（xsmall 至 xlarge）的神经网络模型，在精度与计算成本之间权衡；输出气动系数、转捩位置、边界层信息及 analysis_confidence 自评估置信度。支持亚声速压缩性修正、向量化批量计算，保证返回结果无不收敛问题。通过 pip 安装，Python 3.11+，也可在 AeroSandbox 中获得舵面偏转、跨声速等扩展功能。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NeuralFoil 是翼型气动特性快速分析工具，混合物理约束机器学
 
 ## 能力要点
 
-- 5 个模型规模（xsmall–xlarge）在精度与计算成本间取舍，默认 large
-- 输出 analysis_confidence 自评估不确定度，可作优化约束
-- 向量化批量分析与 C∞ 连续性，支持梯度优化流程
-- 纯 Python+NumPy 运行时，用户面代码 <500 行
+- 5 种规模模型在精度与计算成本间权衡，默认 large
+- 输出 analysis_confidence 自评估置信度，标记敏感或离群工况
+- 纯 NumPy 运行时，向量化支持单次 100,000 个工况的批量调用
+- 保证返回结果（无不收敛问题），C∞ 连续，适合梯度优化
 
 ## 适用场景
 
-- 翼型设计的快速气动极线分析
-- 基于梯度的气动外形优化（提供平滑可微预测）
-- 批量评估大量翼型方案的气动性能
+- 设计优化中快速评估翼型气动系数与极曲线
+- 批量分析大量翼型或工况时替代逐个收敛求解
+- 在梯度优化中约束 analysis_confidence 以获得对形状小变化稳健的设计
 
 ## 场景标签
 
- · 领域:航空航天/工程仿真
+ · 领域:航空/工程仿真
 
 ## 证据(README 行号)
 
 > L10: **NeuralFoil** is a tool for rapid aerodynamics analysis of airfoils, similar to XFoil. NeuralFoil is a hybrid of p
 > L12: NeuralFoil is available here as a pure Python+NumPy standalone (trained in PyTorch, runtime-executed in NumPy) and 
-> L19: pip install neuralfoil
+> L34: NeuralFoil comes with 5 different neural network models, with increasing levels of complexity:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `92f4c61de7bb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5912d6b4c721` · [字段定义](../../DATASET.md)*

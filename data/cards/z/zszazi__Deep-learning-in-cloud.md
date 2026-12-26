@@ -2,9 +2,9 @@
 
 ⭐ 829 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zszazi/Deep-learning-in-cloud) · 个人维护
 
-**深度学习云服务商与免费 GPU 资源清单**
+**深度学习云 GPU 与 MLOps 平台清单**
 
-以表格形式维护的深度学习云资源目录：第一部分收录数十家 GPU 云厂商，标注定价模式与免费试用/额度；第二部分列出可将模型部署为 Web 应用的平台（Heroku、Vercel、Render 等）；第三部分为 MLOps 平台清单（SageMaker、KubeFlow、MLFlow、ClearML 等）；另设学生/研究者免费额度与硬件资助项目条目。定位为面向需要租用 GPU 训练或部署模型的开发者与科研人员的选型参考目录，无安装运行环节。
+以表格形式编目提供云端 GPU 训练与部署资源的供应商，分为云 GPU 厂商、Web 应用部署平台、MLOps 平台三部分，每条列出官网、计费方式与免费额度/试用信息；条目涵盖按秒/按分钟计费、GPU 型号单价、市场集市型算力等形态，并单列 Colab、Kaggle 等免费选项及学生免费额度信息。README 为清单型文档，不含本产品的安装与运行步骤。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 收录数十家 GPU 云厂商的定价与免费额度信息
-- 包含模型 Web 应用部署平台清单
-- MLOps 全生命周期平台列表（含开源项目链接）
-- 汇总学生/研究者免费算力与硬件资助计划
+- 云 GPU 供应商表格：官网、计费、免费试用三列对照
+- 含 Web 应用部署平台与 MLOps 平台两个分类
+- 标注 Colab、Kaggle 等免费 GPU 选项
+- 部分条目列出具体 GPU 型号小时单价
 
 ## 适用场景
 
-- 本地算力不足时寻找可租用的 GPU 云进行模型训练
-- 为深度学习项目查找提供免费额度的云平台
-- 选型 MLOps 平台管理机器学习生命周期
-- 学生或研究者申请免费算力与硬件资助
+- 查找可租用 GPU 训练模型的云平台
+- 对比各厂商免费额度与计费方式
+- 寻找模型部署为 Web 服务的托管平台
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L1: # ☁️☁️Deep-learning-in-cloud☁️☁️
 > L6: * :new: List of **MLOps Platforms** for complete Machine Learning LifeCycle :recycle:
-> L10: |Cloud vendor|Website|Pricing|Free Trial / Free Credits|
+> L93: # MLOps Platforms
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `a8559aea0831` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `91934cbac964` · [字段定义](../../DATASET.md)*

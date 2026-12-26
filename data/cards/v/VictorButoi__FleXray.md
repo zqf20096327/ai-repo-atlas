@@ -2,9 +2,9 @@
 
 ⭐ 125 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/VictorButoi/FleXray) · [官网](https://flexray.csail.mit.edu/) · 组织维护
 
-**给医生和研究者：对任意X光图像做全身解剖结构分割**
+**面向医疗场景的 X 光解剖结构分割 CLI 与 Python 库**
 
-FleXray 是命令行工具与 Python 包（pip 包 flexray，导入为 fxr），对 PNG/JPEG/TIFF/BMP 及可选 DICOM 格式的 X 光图像输出解剖结构分割，每张图写入阈值掩码、逐通道概率与原始 logits 三类 .npy 数组及标签名文件。支持四级质量档推理、多模型集成平均与单标签过滤；预训练权重托管在 Hugging Face。另含训练发布：数据引擎 CLI 将图像/CT 体积打包为训练数据并渲染 DRR 样本，标签协调器将数据集原生掩码映射到统一协议，本地训练支持 CPU/CUDA。附带 MCP 服务器供 AI 客户端以自然语言调用分割。
+FleXray（PyPI 包名 flexray，导入名 fxr）是一个命令行工具和 Python 包，对 PNG/JPEG/TIFF/BMP 及 DICOM（可选扩展）格式的 X 光图像输出解剖结构分割：每个输入写入阈值化掩码、逐通道概率和原始 logits 三类 .npy 数组及标签名清单。预训练权重托管在 Hugging Face。除推理外还提供训练工具链：数据引擎 CLI 将图像/CT 体数据打包为训练数据集，标签协调器将各数据集掩码映射到统一协议，训练配置为 YAML 并支持微调与断点续训，本地训练限于单进程单 GPU。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@ FleXray 是命令行工具与 Python 包（pip 包 flexray，导入为 fxr），
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 对任意 X 光图输出阈值掩码、概率与 logits 三类 .npy 数组
-- 支持多仓库集成平均、--subfolder 单成员推理与 --revision 版本锁定
-- 提供 MCP 服务器，Claude Code/Claude Desktop 可自然语言调用分割
-- 训练发布含数据引擎 CLI、DRR 渲染与标签协议协调系统
+- CLI 与 Python API 双入口，输出掩码、概率、logits 三类 .npy 数组
+- 四个质量等级的推理模式，支持目录批量预测与多模型集成平均
+- MCP server 使 Claude Code/Claude Desktop 可通过自然语言调用分割
+- 完整训练工具链：数据打包、DRR 渲染、标签协议协调、配置化训练
 
 ## 适用场景
 
-- 批量给临床 X 光图像生成解剖结构分割掩码
-- 用自有数据集微调出适配自定义标签协议的分割模型
-- 把 CT 体积渲染为 DRR 样本扩充训练数据
-- 通过 Claude 等客户端用自然语言调用分割并查看标签协议
+- 对临床 X 光图像批量生成解剖结构分割掩码
+- 将自己的 X 光/CT 标注数据集打包并微调分割模型
+- 在 AI 客户端中通过对话方式调用 X 光分割
 
 ## 场景标签
 
-`微调` · 领域:训练与推理
+`目标检测` `微调` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L23: FleXray (pip package `flexray`, imported as `fxr`) is a command-line tool and
 > L35: FleXray is a segmentation model that outputs anatomical segmentations for
+> L121: FleXray ships an MCP server, so AI clients such as Claude Code and Claude
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 high · 依据 README sha `09bdca2cf8f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5328730bf357` · [字段定义](../../DATASET.md)*

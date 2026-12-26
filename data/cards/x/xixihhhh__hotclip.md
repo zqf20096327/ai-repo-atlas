@@ -2,9 +2,9 @@
 
 ⭐ 620 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**本地运行的 AI 切片工具：长视频/直播回放一键切竖屏短视频**
+**面向创作者的本地 AI 长视频/直播切片工具，一键产出竖屏短视频**
 
-HotClip 是一个 AGPL-3.0 开源的桌面 AI 剪辑应用（Electron，Win/macOS/Linux），把长视频、直播回放、播客切成 9:16 竖屏短片。核心机制：本地词级 ASR（SenseVoice/Paraformer/FireRedASR2/Whisper，可选 BYOK 云端）+ 10 信号多模态证据（弹幕/直播聊天、YouTube 热力图、响度、镜头检测、VLM、OCR 等）选高光，附传播分与理由；支持 12 种动效字幕模板、横转竖重构图、 Jianying/CapCut 草稿与 FCPXML/EDL 导出，全程本地处理不上传。另提供 12 工具 MCP server 供 agent 调用。
+本地运行的 Electron 桌面应用，将长视频、直播回放、播客切为 9:16 竖屏短视频。流程为导入本地文件或平台 URL、本地词级转写加 10 信号多模态证据（ASR、直播聊天、B站/抖音弹幕、YouTube 热度图）选出高光片段、一键导出竖屏剪辑、12 种动态字幕模板、封面、发布文案，并可导出剪映草稿/FCPXML/EDL。全流程本地处理不上传，AGPL-3.0 开源，另提供 12 工具 MCP server 供 agent 调用。桌面用户无需 Python、Docker 或命令行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ HotClip 是一个 AGPL-3.0 开源的桌面 AI 剪辑应用（Electron，Win/macO
 
 ## 能力要点
 
-- 10 信号多模态高光检测，含直播聊天/弹幕热度加权
-- 三档本地离线 ASR（SenseVoice/Paraformer/FireRedASR2 等，100% 离线）
-- 12 工具零克隆 MCP server + Claude Code 插件/技能清单
-- 导出剪映/CapCut 草稿、FCPXML v1.10、CMX3600 EDL 与 review.html
+- 10 信号 AI 高光检测（ASR + 直播聊天 + B站/抖音弹幕导入 + YouTube 热度图）与非连续片段拼接
+- 词级本地转写与本地 VAD 校验时间线，每条剪辑附 virality 分数与推理依据
+- 导出剪映草稿、FCPXML v1.10、CMX3600 EDL、离线 review.html 与平台发布包
+- 12 工具 MCP server 支持 Claude Code/Claude Desktop/Cursor 等 agent 本地调用
 
 ## 适用场景
 
-- 把播客和直播回放批量切成竖屏短视频直接分发
-- 素材敏感、要求全本地处理不云上传的剪辑工作流
-- 让 Claude Code/Cursor 等 agent 通过 MCP 自动批量出片
-- 导出时间线到 DaVinci/FCP/Premiere 做精修
+- 把直播回放和播客批量切成可发布的竖屏短视频
+- 素材不出本机的前提下自动加字幕并转竖屏
+- 通过 MCP 让 coding agent 自动完成切片流水线
+- 导入平台数据回流指导下一轮高光筛选
 
 ## 场景标签
 
-`语音识别` `视频生成` · 领域:内容生成
+`语音识别` `多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L5: # HotClip — Free Open-Source AI Video Clipper: Long Videos → Viral Vertical Shorts
-> L48: - **Your footage never leaves your machine**: Transcription, multimodal analysis, reframing, captions, compliance l
-> L93: Use HotClip's **12-tool local MCP server** directly from Claude Code, Claude Desktop, Cursor, or any MCP-compatible
+> L9: # HotClip — Free Open-Source AI Video Clipper: Long Videos → Viral Vertical Shorts
+> L79: - **Your footage never leaves your machine**: Transcription, multimodal analysis, reframing, captions, compliance l
+> L90: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evide
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `e12154a6c33f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d5f9af60b39` · [字段定义](../../DATASET.md)*

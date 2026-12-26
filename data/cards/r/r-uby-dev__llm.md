@@ -2,9 +2,9 @@
 
 ⭐ 142 · Ruby · MIT · 推送 2026-12-25 · [GitHub](https://github.com/r-uby-dev/llm) · 个人维护
 
-**面向系统程序员的 Ruby LLM Agent 运行时**
+**面向系统程序员的 Ruby LLM agent 运行时**
 
-用 Ruby 编写的 agentic 运行时，核心是 LLM::Agent 类管理工具循环，支持重试预算、工具调用预算、异常带内回传、中断注册表与拦截器。并发并行通过 Ractor、fork、Thread、Fiber 实现，内置按需加载的工具集（如 git），支持 MCP/A2A 工具接入、服务端工具、Files API、结构化输出（LLM::Schema）、流式回调，以及 Context/Agent 的 JSON 序列化和 ActiveRecord/Sequel 持久化。仅依赖 Ruby 标准库，可选用 opt-in 依赖扩展。安装用 gem install llm.rb，要求 Ruby4+。
+Ruby 编写的 agentic 运行时：提供 LLM::Agent 高层接口管理工具循环，含重试与工具调用预算、异常回传模型、中断注册表、工具调用拦截器与 eval 评测框架。并行执行基于 Ractor 与 fork，并发基于 Thread/Fiber 与可选 async gem。仅依赖 Ruby 标准库，可选 ActiveRecord/Sequel 集成，内置工具按需加载，支持 MCP 与 A2A 工具接入。安装为 gem install llm.rb，需 Ruby4+ 与 JSON v3。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- LLM::Agent 管理工具循环，支持重试与工具调用预算
-- 通过 Ractor/fork/Thread/Fiber 实现并行与并发工具执行
-- 内置 eval 框架对 agent 行为打分并输出文本/JSON 报告
-- 支持 MCP/A2A 工具、Intercept 拦截、JSON 序列化与数据库持久化
+- 支持 14+ provider，示例覆盖 DeepSeek、OpenAI 等
+- 并行/并发执行：Ractor、fork、Thread、Fiber、可选 async
+- 内置 eval 评测框架，输出文本与 JSON 报告
+- MCP 与 A2A 工具接入，全部 Ractor-safe
 
 ## 适用场景
 
-- 用 Ruby 构建 LLM agent 并行调用多种工具
-- 为 agent 编写 eval 并生成行为分析报告
-- 将 agent 状态序列化到文件或 ActiveRecord/Sequel 数据库
-- 接入远程 MCP 服务器扩展 agent 工具能力
+- 用 Ruby 构建带工具循环的 LLM agent 应用
+- 在 Rails/Sequel/ActiveRecord 项目中接入 agent
+- 为 agent 行为编写可评分的 eval 测试
+- 通过 MCP 连接远程工具服务器
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4f5e621817e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5cbe1956728a` · [字段定义](../../DATASET.md)*

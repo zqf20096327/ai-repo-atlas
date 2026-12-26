@@ -2,9 +2,9 @@
 
 ⭐ 104 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/woldann/exoproc) · 个人维护
 
-**让 AI agent 经 MCP 检查与插桩 Windows x64 进程的 CLI 工具箱**
+**将 AI agent 接入 Windows x64 进程做内存与逆向分析的 MCP 工具箱**
 
-Exoproc 提供 21 个工具的 MCP 服务器与独立终端 CLI，面向 Windows x64 进程的逆向与插桩：进程发现、内存读写与模式扫描、5 字节 MinHook 函数挂钩、线程上下文重定向执行远程调用、TinyCC 将 C 编译为 x86_64 shellcode、窗口枚举与截图、JAR/JVM 检查，全程零 DLL 注入且不使用 CreateRemoteThread。setup 向导自动发现并配置已安装的 AI agent，写入门 stdio MCP 配置并安装技能文件；实时插桩命令仅能在 Windows x64 上原生运行，编译/仿真等离线操作支持跨平台。
+提供单个独立可执行文件 exoproc.exe，通过 MCP 服务器把 AI agent 连接到活的 Windows x64 进程，提供内存读写、模式扫描、MinHook 钩子、线程劫持调用、TinyCC JIT 编译、Capstone 反汇编与窗口截图等 MCP 工具。setup 命令自动检测已安装的 AI agent 并注册 MCP 服务器与配置；也提供 stdio MCP 服务、环境检查等 CLI 子命令，支持从源码用 Bun 构建。仅限 Windows x64，含负责任使用免责声明。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Exoproc 提供 21 个工具的 MCP 服务器与独立终端 CLI，面向 Windows
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 21 工具 MCP 服务器（stdio）+ 统一 CLI 双形态
-- 零 DLL 注入、无 CreateRemoteThread 的线程上下文重定向执行
-- TinyCC JIT 将 C 编译为可重定位 x86_64 shellcode，含离线仿真验证
-- setup 向导自动配置 Claude Code/Cursor 等 8 类 agent 并备份配置
+- 单文件 exoproc.exe 无需 Node.js/Bun 运行时
+- setup 自动检测并配置 8 类 AI agent 的 MCP 服务器
+- 内存读写/模式扫描/MinHook/线程劫持/TinyCC JIT/Capstone 反汇编等 MCP 工具集
+- 提供窗口列举与桌面截图工具
 
 ## 适用场景
 
-- 让 AI 编码 agent 调试运行中的进程、读取内部状态、拦截 API 调用
-- 对原生 Windows 应用做实时内存修改与函数挂钩
-- 将 C 代码编译为 shellcode 并反汇编验证
-- 枚举桌面窗口控件并截图供 agent 分析
+- 让 AI agent 对我拥有或授权的 Windows 程序做动态分析
+- 在逆向工作流中用自然语言驱动内存扫描与反汇编
+- 通过 agent 自动化进程检测与钩子操作
 
 ## 场景标签
 
- · 领域:开发者工具/逆向与进程插桩
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L27: **Exoproc connects your AI coding agent directly to Windows x64 process internals.** It equips agents (Claude Code,
-> L219: Exoproc exposes **21 high-performance tools** over standard Model Context Protocol (stdio):
-> L23: > Exoproc targets native **Windows x64** process runtime. Development and offline operations (C-to-shellcode JIT co
+> L5: **One standalone executable (`exoproc.exe`) that connects AI agents directly to live Windows x64 processes — memory 
+> L22: This detects your installed AI agents, registers Exoproc's MCP server, and configures agent instructions. Restart y
+> L29: ## Supported AI Agents
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `ebd4e4be12fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e3596d72fca` · [字段定义](../../DATASET.md)*

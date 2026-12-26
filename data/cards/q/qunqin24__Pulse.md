@@ -2,9 +2,9 @@
 
 ⭐ 713 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://qunqin24.github.io/Pulse/) · 个人维护 · 中文 README
 
-**给 AI 编程工具用户在屏幕边缘显示各服务用量额度的 macOS 监视器**
+**屏幕边缘监控 86 个 AI 编码工具用量的 macOS 应用**
 
-免费开源的 macOS 原生应用（Swift/SwiftUI），以停靠屏幕边缘的浮动条环图显示 86 个 AI 编程服务的用量限额，包括 Claude Code、Codex、GitHub Copilot 等，读数来自各服务自身上报的数据。功能含限额卡片与重置时间、消耗速率预测、菜单栏显示、通知、54 个本地客户端的 token 花费统计与多币种估算、44 个服务商状态页监控。不设自有账号或服务器，凭证留在本机加密。安装为 dmg 发行包，也可用完整 Xcode 从源码构建，需 macOS 14+。
+开源的 macOS 菜单栏/屏幕边缘悬浮条，读取用户已登录的各 AI 编码服务（Claude Code、Codex、Grok Build、GitHub Copilot 等 86 个）的官方用量接口，以环形图展示额度与重置时间，全部显示服务自身报告的数字，估算项会标注。额外提供按公开 API 价率折算的本地 54 个客户端 token 消费统计、用量回顾卡片、44 个服务商状态页监测与额度告警通知。无自建账号与服务器，密钥加密存本机。安装需 macOS 14+，无 Apple 开发者证书首次启动需手动放行。
 
 ## 筛选速览
 
@@ -13,32 +13,31 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 86 个 AI 编程服务的用量环图与限额卡片
-- 消耗速率预测与限额临近通知
-- 本地客户端 token 花费统计、多币种估算与用量回顾卡片
-- 无自有账号/服务器，密钥本机加密，六种界面语言
+- 86 个服务的用量环，逐个读取各服务自己的用量端点或登录凭据
+- 燃尽率预测：按当前消耗速度提示额度何时用尽
+- 54 个本地客户端的 token 消费统计与多币种折算
+- 支持左/右/顶/底停靠、菜单栏模式、折叠与全局快捷键
 
 ## 适用场景
 
-- 同时使用多个 AI 编程订阅时集中查看剩余额度
-- 在限额触发前收到通知避免工作中断
-- 按天、按模型统计本地各 agent 的 token 花费
-- 监控所用服务商的状态页并在故障时收到提醒
+- 同时使用多个 AI 编码订阅时统一查看剩余额度
+- 在用量临近限额或重置时收到通知
+- 统计本地各 AI 编码客户端的 token 花费与趋势
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编程工具用量监控
+ · 领域:开发者工具/AI 工具用量监控
 
 ## 证据(README 行号)
 
-> L5:  Know how much Claude Code, Codex and Grok Build you have left — without opening a single usage page.
+> L6:  A free, open-source macOS monitor that sits on the edge of your screen and shows every AI coding limit at a glance.
 > L23: - **Eighty-six services at a glance** — Claude Code, Codex, Grok Build (formerly Cursor), GitHub Copilot, Antigravi
 > L96: 86 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local langu
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1717237f553f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `273e14171881` · [字段定义](../../DATASET.md)*

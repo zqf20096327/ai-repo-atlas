@@ -2,15 +2,15 @@
 
 ⭐ 157 · Kotlin · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
-**在 Android 手机上运行 Codex CLI 与虚拟屏自动化的 AI 客户端**
+**Android 语音驱动 Codex CLI 与虚拟屏自动化的移动客户端**
 
-codex go 是一个开源（Apache-2.0）移动端应用，在 Android 10–17 上提供语音对话、Codex CLI 终端（支持多轮对话、内联 shell、Bash PTY 模式）以及 1–4 个虚拟屏的手机自动化。内置 Dot 云端伴侣工作流、BYOK 多供应商配置（一个配置档案共享聊天/agent/视觉/语音等六类任务）、APK 内自编译源码循环（诊断、修补 Kotlin 源码并在设备上重建预览 APK）。iOS 与鸿蒙版本不支持虚拟屏任务，仅提供多协议编码与推理。安装方式包括 Android APK、iOS ipa sideload 或源码构建。
+在 Android 手机上运行 Codex CLI 的移动端项目：提供实时语音对话（Talk with Codex）、1–4 个后台虚拟屏的自动化操作引擎（Skydive）、交互式 Codex CLI 终端（支持 /sh 全 Bash PTY）与桌面布局下的文件浏览和 Git 操作。内置 Dot 云端伴侣（BYOK 模式），可将异步任务委派到云电脑执行。提供 Android APK、iOS .ipa 与 HarmonyOS 版本；虚拟屏任务仅支持 Android 10–17。README 声明为独立开源项目，与 OpenAI 无关联。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@ codex go 是一个开源（Apache-2.0）移动端应用，在 Android 10–17 �
 
 ## 能力要点
 
-- Android 端 Codex CLI 终端，支持多轮对话、内联 !shell 与 /sh Bash PTY 模式
-- Skydive 引擎支持 1–4 个虚拟屏的实时语音手机自动化（Android 10–17，免 Root）
-- BYOK 配置：DeepSeek、OpenAI、Claude、Gemini、OpenRouter 或自定义端点
-- APK 内置完整可编译源码与设备上自构建脚本，可在手机上自我修补并重建预览 APK
+- 实时语音对话与 Skydive 引擎驱动的 1–4 个 Android 虚拟屏自动化
+- 内置 Codex CLI 交互终端，支持多轮对话与全 Bash PTY 模式
+- BYOK 接入 DeepSeek、OpenAI、Claude、Gemini、OpenRouter 等自定义端点
+- APK 内携带完整可编译源码，支持在设备上自检、修补并重编译预览 APK
 
 ## 适用场景
 
-- 在手机上用语音与 Codex 对话并执行任务
-- 通过虚拟屏自动化操作抖音、淘宝等本地应用
-- 让 agent 在设备上修补自身 Kotlin 源码并重编译 APK
-- 在 iOS 或鸿蒙设备上进行多协议编码与推理对话
+- 通过语音在手机上打开应用并执行自动化任务
+- 在移动端运行 Codex CLI 进行多轮代码对话与 Git 操作
+- 将任务委派到云电脑，手机锁屏时后台执行
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ codex go 是一个开源（Apache-2.0）移动端应用，在 Android 10–17 �
 
 ## 证据(README 行号)
 
-> L40: - **Command panel** opens directly into an interactive **Codex CLI Terminal** supporting multi-turn Codex CLI chat,
-> L66:  • Bring Your Own Model (BYOK) : shown running on <code>deepseek-flash</code>, or switch in one tap to OpenAI, Clau
-> L95: > **Important Platform Scope**: **iOS and HarmonyOS versions do not support virtual-screen tasks yet (`iOS 和鸿蒙版本暂不支
+> L11: ### Talk to Codex and run tasks on virtual screens on Android
+> L41: - **Command panel** opens directly into an interactive **Codex CLI Terminal** supporting multi-turn Codex CLI chat,
+> L67:  • Bring Your Own Model (BYOK) : shown running on <code>deepseek-flash</code>, or switch in one tap to OpenAI, Clau
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d4452ee54c60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `623b792afe83` · [字段定义](../../DATASET.md)*

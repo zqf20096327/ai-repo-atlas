@@ -2,9 +2,9 @@
 
 ⭐ 534 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Muvon/octocode) · [官网](https://octomind.run/product/octocode) · 组织维护
 
-**面向 AI 编码助手的本地代码语义检索与依赖图 MCP 服务器**
+**面向 AI 助手的代码库语义搜索与依赖图 MCP 服务器**
 
-以单个 Rust 二进制发布的 CLI 与 MCP 服务器，用于探索代码库：Tree-sitter 抽取符号与关系构建实时图，索引侧用本地 FastEmbed 嵌入加 BM25 做混合检索与重排，提供语义搜索、结构搜索、签名查看与 GraphRAG 工具。通过 stdio 接入 Claude Code、Codex、Cursor 等客户端，也可终端直接使用；支持 16 类语言的索引，默认本地运行无需 API key，远程 provider 为可选项。
+用 Rust 编写的 CLI 与 MCP 服务器，为代码库提供语义搜索、结构化搜索与符号/依赖关系图。默认使用本地 FastEmbed 嵌入与重排模型，无需 API key；通过 Tree-sitter 从当前源码提取符号关系，无需索引即可工作。可接入 Claude Code、Codex、Cursor、Windsurf 等 MCP 客户端，也可直接在终端使用。支持 15 类语言，可选启用 LSP 工具与 GraphRAG，索引存储在仓库外的本地数据目录。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 混合向量+关键词检索，可配置重排，默认本地模型无需 API key
-- Tree-sitter 实时符号/依赖图，无需索引即可进行结构搜索与签名查看
-- 内置 MCP 服务器，提供 semantic_search/structural_search/graphrag/lsp 等工具
-- 与 OctoFS 配合时行 ID 可直接作为编辑目标，编辑前校验内容哈希
+- 混合向量+关键词搜索，默认本地模型运行，无需 API key
+- Tree-sitter 实时符号/依赖图，结构搜索与签名查看不需索引
+- 内置 MCP 服务器，支持 Claude Code/Codex/Cursor/Windsurf 等客户端
+- 可选 LSP 集成与 GraphRAG 文件语义搜索
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等客户端理解并检索我的代码库
-- 按意图而非关键词查找代码与文档
-- 追踪符号间的导入、调用、继承与实现关系
-- 本地离线环境下做代码索引与搜索，不上传源码
+- 让 AI 助手按意图查找代码而不仅是关键词匹配
+- 追踪文件与符号之间的调用、继承、导入关系
+- 在终端直接对代码库做语义搜索
+- 为 agent 提供签名级代码阅读以减少上下文占用
 
 ## 场景标签
 
-`知识图谱` `语义搜索` · 领域:知识与检索
+`语义搜索` `知识图谱` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L20: Octocode is a Rust CLI and MCP server for exploring codebases. It combines semantic search, structural search, and 
 > L83: ## MCP integration
-> L131: |Tool|Use it for|Requires an index|
+> L176: Current source → Language parsers → Live file and symbol graph → MCP tools
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `27a75e4dc17d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `47e1ad102e43` · [字段定义](../../DATASET.md)*

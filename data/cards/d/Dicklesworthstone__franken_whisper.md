@@ -2,9 +2,9 @@
 
 ⭐ 101 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Dicklesworthstone/franken_whisper) · 个人维护
 
-**为 LLM Agent 提供结构化流式输出的统一 Rust 语音转写栈**
+**给 LLM agent 的统一 Whisper 语音转写编排栈，纯 Rust 单二进制**
 
-单一 Rust 二进制，内置纯 Rust 进程内 Whisper 引擎（无 FFI、无 Python、无子进程），并通过自适应贝叶斯路由调度 whisper.cpp / insanely-fast-whisper 等后端，输出 schema v1.1.0 的 NDJSON 流式事件与 DTW 词级时间戳。每次转写持久化到 SQLite 运行历史，错误以 13 个 FW-* 代码机器可读返回；原生 Sortformer 说话人分离默认启用。主要接口为 robot 模式，面向 Agent 工作流；提供预编译二进制、浏览器 WASM 演示与一键安装脚本。
+面向 LLM agent 与脚本调用者的 ASR 编排工具：内置纯 Rust 进程内 Whisper 引擎（基于 FrankenTorch CPU 内核，无 FFI/Python/子进程），并以自适应贝叶斯路由在 whisper.cpp、insanely-fast-whisper 与 diarization 后端间选择；robot 模式输出带 schema 版本的 NDJSON 流式事件、13 个精确 FW-* 错误码，转写历史持久化到 SQLite 并支持 JSONL 导出，支持协作取消与 TTY 音频中继；另提供浏览器 WASM 转写页面与 Claude Code 等编码 agent 的配套 skill。默认路径含原生 Sortformer 说话人分离（标注为开发未认证）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 纯 Rust 进程内 Whisper 引擎，ggml 模型就地转写
-- 贝叶斯后端路由：Beta 后验 + loss matrix + 校准回退
-- NDJSON 流式事件与 13 个精确 FW-* 错误码
-- SQLite 运行历史与 JSONL 导出，崩溃后可恢复
+- 纯 Rust 进程内 Whisper 引擎 + DTW 词级时间戳，无 FFI/子进程
+- 自适应贝叶斯后端路由（损失矩阵 + Beta 后验 + 校准）
+- robot 模式全命令输出 NDJSON 事件流与 13 个结构化错误码
+- SQLite 运行历史、JSONL 导出与协作式取消
 
 ## 适用场景
 
-- 让 LLM Agent 通过结构化 JSON 流调用语音转写
-- 会议录音转写并做说话人分离
-- 多后端 ASR 部署时自动选择转写后端
+- 让 Claude Code 等编码 agent 通过 NDJSON 流式输出调用语音转写
+- 在脚本/管道中以结构化 JSON 处理会议录音与说话人分离
+- 需要在无 Python 依赖环境下本地运行转写推理
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
-> L10: **Agent-first Rust ASR stack with a real in-process pure-Rust Whisper engine (no FFI, no Python, no subprocess), ad
-> L102: `franken_whisper` is a single Rust binary that wraps every major Whisper backend behind a unified, agent-first int
-> L107: - **Real-time NDJSON streaming.** Every pipeline stage emits sequenced, timestamped events on stable schema `v1.1.
+> L3:  franken_whisper — agent-first Rust ASR orchestration stack
+> L108: `franken_whisper` is a single Rust binary that wraps every major Whisper backend behind a unified, agent-first int
+> L156: The primary interface is `robot`. Every command in robot mode emits sequenced, timestamped NDJSON on stdout with s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `5697fc148fb8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `446d854a6b63` · [字段定义](../../DATASET.md)*

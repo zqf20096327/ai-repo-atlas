@@ -2,9 +2,9 @@
 
 ⭐ 205 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/AI-WorkDeck/aiworkdeck) · [官网](https://workdeck.ai) · 组织维护 · 中文 README
 
-**面向律师的 AI 文档工作台：AI 修订以 Word 修订痕迹落地**
+**面向律师的开源 AI 文档工作台：AI 修改以 Word 修订呈现**
 
-为法律与文档密集型工作设计的桌面工作台，按案件（matter）组织文件。AI 编辑通过内嵌 LibreOffice WASM 编辑器写入真实的 w:ins/w:del 修订痕迹，需人工 Accept/Reject 才落盘；每条结论锚定来源出处，锚点失效自动标记；项目历史由 Git 支持，支持条款级文档比较与三方合并。内置仅回环地址的本地 MCP 服务器，Claude Code 等代理客户端可读取案卷并提出修订提案。桌面版提供 macOS/Windows 安装包，也可 Docker 从源码运行。
+以 Electron 桌面应用形式交付的法律/文档工作台，按 matter 组织案件文件：内嵌 LibreOffice WASM 编辑器中由 AI 写入原生 w:ins/w:del 修订标记，结论锚定来源并自动标记失效锚点，项目历史由 Git 管理、支持条款级对比与三方合并。本地运行回环 MCP 服务器，外部 agent（Claude Code 等）读取案件并提出结构化修订，经人工 Accept/Reject 后落盘为 Word 修订。插件以沙箱 Web/Java 形式经 marketplace 分发。AGPL-3.0-or-later，另有商业许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- AI 编辑写入原生 Word 修订痕迹，提案需人工 Accept/Reject 后落盘
-- 仅回环地址的本地 MCP 服务器，支持 Claude Code/Codex 等客户端接入
-- 结论来源锚定与锚点变更检测的 Review Sources 面板
-- Git 支持的版本时间线与条款级文档比较
+- AI 修改以原生 Word 修订写入，提案需人工 Accept/Reject 才生效
+- 本地回环 MCP 服务器（127.0.0.1:5269），agent 只提案不直接写文件
+- 结论来源锚定与 Git 版本历史、条款级文档对比
+- Skills/插件/MCP 服务器 marketplace，iOS 伴侣采集现场照片录音
 
 ## 适用场景
 
-- 让 Claude Code 对合同提出修订提案并逐条审阅接受
-- 将风险报告中的结论链接回案卷原文出处
-- 用版本分支与条款级差异管理合同多轮修改
-- 通过插件市场安装沙盒 Web 面板与工具扩展工作台
+- 审阅合同修订草案并逐条接受或拒绝 AI 红线
+- 在案件卷宗中检索、总结文件并核对期限与义务
+- 以 Git 管理协议版本并做条款级差异比对
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L8:  AI WorkDeck brings that infrastructure to legal and document-heavy work — organised by matter, every conclusion sou
-> L81: AI WorkDeck runs a loopback-only Model Context Protocol server (`http://127.0.0.1:5269/mcp`). Your agent reads the 
-> L98: **Authenticated local demo (no model key or manual sign-in).** With Docker running, JDK 21, Maven 3, Node 20+, and 
+> L66:  AI writes native tracked changes. Edits are made inside an embedded LibreOffice WASM editor and written as precise
+> L132: AI WorkDeck is an open-source exploration rooted in day-to-day legal work, developed outside working hours with te
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 low · 依据 README sha `803e314daf81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `df48d2b6dc6f` · [字段定义](../../DATASET.md)*

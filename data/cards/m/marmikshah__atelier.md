@@ -2,9 +2,9 @@
 
 ⭐ 116 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/marmikshah/atelier) · [官网](https://marmikshah.github.io/atelier/) · 个人维护
 
-**给游戏开发者与 AI agent 的离线像素画编辑器与动画工具**
+**供游戏开发者与编码代理使用的离线像素画编辑器**
 
-Atelier 是一款可从终端或编码 agent 操作的像素画编辑器：用纯文本 recipe 描述绘制过程，可提交到 Git 并离线逐层重放；支持图层与帧动画、调色板替换、导出 GIF 与 aseprite 格式，并为 Godot、Unity、Bevy 打包 texture atlas、生成 Tiled 地图。通过 CLI 与 MCP server 接入编辑器内的 agent，实现 agent 驱动的绘制与预览（--watch）。提供 macOS/Linux（Intel/ARM64）与 Windows 安装脚本，也支持 Docker、浏览器版与源码构建；README 注明代码由 AI 在人类指导下编写，未经逐行人审。
+基于 Rust CLI 的像素画绘制与动画工具：在终端或经 MCP 接入的编码代理中绘制精灵与动画场景，动画以纯文本 recipe 提交到 Git 并可离线逐层回放；支持导出 GIF 与 aseprite 格式、打包纹理图集、生成 Tiled 地图，面向 Godot、Unity、Bevy 等引擎工作流。提供浏览器版 Remix 与 VS Code 实时预览扩展。README 注明代码由 AI 在人类指导下编写、未经逐行人工审查。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Atelier 是一款可从终端或编码 agent 操作的像素画编辑器：用�
 
 ## 能力要点
 
-- 纯文本 recipe 提交 Git 并离线重放的绘制工作流
-- CLI 与 MCP server 接入编码 agent 进行绘制
-- 导出 aseprite 格式并打包 Godot/Unity/Bevy 的 texture atlas
-- 提供浏览器 Remix 与内置 demo（atelier demo train）
+- 纯文本 recipe 提交 Git，离线逐层回放动画
+- MCP 服务器接入编码代理，用自然语言修改精灵
+- 导出 aseprite 格式、打包纹理图集、生成 Tiled 地图
+- 提供安装包与浏览器 Remix，无需账号与联网
 
 ## 适用场景
 
-- 为游戏项目绘制与动画化 sprite 并打包 texture atlas
-- 让编码 agent 通过 MCP 修改像素画场景
-- 用文本 recipe 在 Git 中追踪和重放美术改动
+- 为 Godot/Unity/Bevy 游戏制作精灵动画与纹理图集
+- 让编码代理通过 MCP 修改像素画并实时预览
+- 用纯文本 recipe 版本化管理像素美术资产
 
 ## 场景标签
 
- · 领域:游戏开发/美术工具
+ · 领域:游戏开发/创作工具
 
 ## 证据(README 行号)
 
-> L1: Atelier
+> L4:  Draw sprites and animated scenes from your terminal or with a coding agent.
 > L56: - **Pair with an agent.** Connect your editor over MCP and run `atelier preview train --watch`. Ask the agent to tu
-> L60: Atelier’s code was written by AI under human direction and hasn’t had line-by-line human review. Work on copies of 
+> L58: - **Build for a game.** Use Atelier 0.6.0 to check builds, assemble characters, pack texture atlases and generate T
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `70d5073573fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0a8b1221e51e` · [字段定义](../../DATASET.md)*

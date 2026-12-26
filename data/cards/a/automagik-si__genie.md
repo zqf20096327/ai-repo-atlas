@@ -2,9 +2,9 @@
 
 ⭐ 352 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/automagik-si/genie) · [官网](https://docs.automagik.si/t/genie) · 组织维护
 
-**给开发者的 CLI 编码 agent 工作流：从任务到 PR 的门控流水线**
+**给开发者的 CLI 编码 agent 工作流：从需求到 PR**
 
-Genie 是一个 CLI 工具与技能集合：用户给出一个已决任务（wish），它在独立 worktree 中构建、运行仓库自身的检查、由未参与编码的 agent 审查该提交并开出 PR，合并权保留在用户手中。更大的工作走 brainstorm→wish→work→review 循环，每道门由独立 agent 把关。设计与计划以 markdown 存于仓库 git 中，任务状态存于每仓库一个 SQLite 文件，可看板查看。共 18 个技能、12 个保存的工作流。安装签名二进制（Linux/Apple Silicon macOS），Windows 不支持；作者自称不适合小型明显修改、大型计划与不信任的仓库。
+Genie 是 Automagik 旗下的 Apache-2.0 CLI 工具，围绕一个任务到 PR 的流程提供 10 个技能与 5 个保存工作流：brainstorm 产出设计文档、wish 在隔离 worktree 中执行任务并打开 PR、review 由未参与实现的 agent 按评审门控给出 SHIP/FIX-FIRST/BLOCKED、council 独立压力测试决策。设计与计划以 markdown 存入仓库 git，任务状态保存在每仓库一个 SQLite 文件中并以 kanban 展示。安装为签名单一二进制，支持 Linux 与 Apple Silicon macOS，不支持 Windows；合并决定保留在用户手中。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Genie 是一个 CLI 工具与技能集合：用户给出一个已决任务（wis
 
 ## 能力要点
 
-- wish 全流程：检查→worktree 构建→独立审查→PR，合并由用户决定
-- 设计与计划以 markdown 存于 git，任务状态存于单 SQLite 文件并支持看板
-- 18 个技能与 12 个保存的工作流，可装到检测到的多个 agent 的技能目录
-- 发布物经 cosign 签名与 SLSA 溯源，genie update 离线校验
+- 10 个技能（brainstorm/wish/review/council/fix 等）+ 5 个保存工作流
+- 每个门控由未参与实现的独立 agent 执行评审
+- 设计、计划与判定以 markdown 存入 git，任务状态存于 SQLite 并可 kanban 查看
+- cosign 签名 + SLSA 出处，genie update 离线校验发布
 
 ## 适用场景
 
-- 把一个已决定的代码任务交给 agent，拿到可审查的 PR 再合并
-- 用 brainstorm/review 技能做带评审门控的设计与计划
-- 为重复性开发流程保存工作流并按同一方式重跑
+- 把一个已决定的任务从需求推进到可合并的 PR
+- 为大任务先做设计评审与计划评审再分派并行执行
+- 对架构决策做多方视角的压力测试而不改动代码
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Genie 是一个 CLI 工具与技能集合：用户给出一个已决任务（wis
 
 ## 证据(README 行号)
 
-> L16: Claude Code runs it as `/wish`, Codex as `$wish`, and other agents by name. Docs · Skills · Discord
-> L29: Designs and plans stay in your repository as markdown, with the reviews that approved them, so the next agent you u
+> L10: Give `/wish` one decided task. It checks that the task fits, builds it in its own worktree, runs your repository's 
+> L64: A saved workflow is a Claude Code script for a procedure worth running the same way twice. `genie install` and `gen
+> L150: Genie is Apache-2.0 open source and part of Automagik — open building blocks that put your own agents to work. Use
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `12df81ac72f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d53ac6e77180` · [字段定义](../../DATASET.md)*

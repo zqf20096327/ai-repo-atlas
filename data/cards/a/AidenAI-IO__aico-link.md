@@ -2,9 +2,9 @@
 
 ⭐ 92 · C · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AidenAI-IO/aico-link) · [官网](https://aico.link/) · 组织维护 · 中文 README
 
-**连接手机的 AI Agent 硬件：截屏观察+USB HID 操控设备**
+**AI Agent 硬件固件：通过 HDMI 采集与 USB HID 操控手机/电脑**
 
-Aico Link 是一块通过 HDMI 采集观察目标设备、经 USB HID 键鼠/触摸报文控制手机或电脑的硬件板卡，仓库提供固件 overlay、C++ 采集/音频服务、Go Agent、OTA 工具与测试基准。Agent 将截屏发送给用户配置的多模态模型，由模型决定下一步动作并写入 HID 设备节点；语音模式在板上做 VAD 后调用配置的 STT/LLM/TTS。无 Aico 托管后端，数据仅发往用户自配端点；控制路径无需越狱、ADB 或目标设备装 App。固件构建为 Debian ARM 镜像并支持 A/B 分区 OTA。
+Aico Link 是一块可通过手机 USB-C 供电的口袋尺寸硬件板，配套固件、C++ 硬件服务与 Go Agent 运行时。它经 HDMI-to-CSI 桥捕获目标设备屏幕，通过复合 USB gadget（键盘/指针/HID/ECM 网络）注入输入事件，Agent 将截图发给用户配置的多模态模型来决定下一步操作，从而在无需越狱、ADB 或定制 App 的情况下操控普通移动/桌面应用。另含语音模式（硬件 VAD、STT/LLM/TTS）、持久记忆、技能更新、OTA A/B 升级；无官方托管后端，所有模型端点由用户自行配置，支持自托管。硬件未出货前可在 PC/Docker 沙箱模拟运行。
 
 ## 筛选速览
 
@@ -16,30 +16,29 @@ Aico Link 是一块通过 HDMI 采集观察目标设备、经 USB HID 键鼠/触
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- HDMI 采集 + USB HID 控制的设备操作路径，无需越狱/ADB/开发者模式
-- 模型后端可配置 OpenAI/OpenRouter/Kimi/Volcengine/DeepSeek/Ollama 等
-- 板上硬件 VAD 语音交互，流式 STT/TTS
-- 无托管后端、自托管模型，A/B 分区签名 OTA 更新
+- HDMI 观察输入 + USB HID 控制输出，不依赖应用自动化 API，无需越狱/ADB/开发者模式
+- 模型后端可配置：OpenAI、OpenRouter、Kimi、火山引擎、DeepSeek、Ollama 等，Claude/Gemini 经 OpenRouter 使用
+- 硬件 VAD 语音模式，无唤醒词、亚 100ms 延迟，流式 STT/TTS
+- A/B 分区签名 OTA、记忆/技能数据可导出迁移
 
 ## 适用场景
 
-- 让 AI Agent 代为操作手机上的普通应用
-- 在无托管后端、自配模型端点的条件下私有部署设备 Agent
-- 在 PC 上用软件模拟或经 USB/WDA 连接真机体验 Agent
+- 让 AI Agent 代替我操作手机上的普通 App
+- 在目标设备上以语音对话方式下达指令
+- 需要数据不出本机基础设施的自托管 Agent 部署
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **Aico Link** is the hardware. **Aico** is the AI Agent that runs on it.
 > L25: - the Go Agent sends screenshots to a configured multimodal model, decides the next action, and writes keyboard, po
-> L42: - **Flexible model backends** — Configure registered providers such as OpenAI, OpenRouter, Kimi, Volcengine, DeepSe
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af6a3ad8837c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9dfe0b5c31be` · [字段定义](../../DATASET.md)*

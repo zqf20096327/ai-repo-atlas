@@ -2,9 +2,9 @@
 
 ⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
-**用 Rust 内核让手机脱离操作系统直接运行 LLM 的研究项目**
+**在无操作系统的手机上直接运行 LLM 推理的 Rust 内核**
 
-一个以 no_std Rust 内核为核心的实验项目：通过 fastboot 将内核加载进 RAM，绕过 Android/Linux 直接在小米 POCO F3 的 8 核 CPU 上运行 GGUF 格式语言模型，并提供触屏、USB 串口和 USB 网页三种聊天界面，长按电源可回到 Android，不写入手机存储。同一推理内核还提供 Android 应用（JNI 调用）、命令行工具 bmllm 和 QEMU 仿真三种运行方式。README 声明为 alpha 阶段的开发者预览，裸机模式仅支持 POCO F3 一款机型；需要解锁 bootloader，GPU 加速仅覆盖 27B 三值模型，无 NPU 加速。
+用 Rust no_std 编写的裸机内核，通过 fastboot 加载进 RAM 后在 Xiaomi POCO F3 上直接运行 GGUF 格式模型，启用全部 8 个 CPU 核并在屏幕上绘制聊天界面；同一推理核心以 Android 应用（JNI）、命令行工具 bmllm 和 QEMU 三种形式复用。内核不写入手机存储，长按电源键可回到 Android。状态为 alpha，裸机路径目前仅支持 POCO F3 一款设备；GPU 仅对 27B 三值模型生效，无 NPU 加速，大混合专家模型不受支持。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 免操作系统裸机运行：fastboot boot 加载进 RAM，不写入手机存储
-- 一套推理内核四种运行方式：裸机、Android 应用、命令行 bmllm、QEMU
-- ARM NEON/dot-product 与可移植标量双后端，量化核与 llama.cpp 输出逐 token 一致（测试提示词上）
-- 内置热停机与 panic/挂起自恢复等 failsafe 机制
+- 一个推理核心，四种运行方式：裸机、Android 应用、命令行、QEMU
+- 裸机路径不写入手机存储，长按电源键可回到 Android
+- 读取标准 GGUF 文件，Llama 系模型输出与 llama.cpp 逐 token 一致
+- ARM NEON/dot-product 后端与标量参考做位级一致性测试
 
 ## 适用场景
 
-- 在无操作系统的裸机 ARM64 环境下体验本地 LLM 推理
-- 用 QEMU 或桌面命令行研究 bare-metal 推理内核的实现
-- 在 Android 应用中加载自己的 GGUF 模型做聊天与基准测试
-- 对比同一机型上裸机与 llama.cpp 的推理性能
+- 在解锁 bootloader 的 POCO F3 上体验无操作系统直接推理
+- 没有对应手机时在 QEMU 中启动同一内核
+- 作为 Android 应用或桌面 CLI 跑模型与基准测试
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6:  Just a Rust kernel that boots a phone straight into a language model.
+> L23: So we wrote a kernel in Rust that does one job: **think**. It loads into RAM
 > L66: |**Bare metal**|Xiaomi POCO F3 (`alioth`, Snapdragon 870)|A freestanding `no_std` kernel, booted into RAM over USB.
-> L71: All four share one inference core (`crates/inference-core`) with a portable
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `85775acbfa29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e0dfbdaaa2e6` · [字段定义](../../DATASET.md)*

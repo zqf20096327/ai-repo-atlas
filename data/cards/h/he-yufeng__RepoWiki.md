@@ -1,10 +1,10 @@
 # he-yufeng/RepoWiki
 
-⭐ 328 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护 · 中文 README
+⭐ 328 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/he-yufeng/RepoWiki) · [官网](https://pypi.org/project/repowiki/) · 个人维护
 
-**为任意代码库生成 wiki 文档的开源 CLI/Web 工具**
+**为任意代码库生成 wiki 文档的终端/浏览器开源工具**
 
-以 pip 安装的代码库文档生成工具，可从终端或浏览器对仓库生成结构化 wiki：项目总览、逐模块文档、自动架构检测（Mermaid 图）与基于 PageRank 的阅读路径。生成需配置 LLM API key；静态分析部分（调用图、死代码候选、循环导入、模块耦合、符号索引、测试映射）确定性执行、零 LLM 调用。结果可导出 Markdown/JSON/HTML，支持终端问答 chat 命令，仅需 Python + SQLite，本地仓库可用。
+命令行与 Web 双形态的代码库文档生成器：扫描仓库后产出结构化 wiki（项目概览、模块文档、Mermaid 架构图、PageRank 阅读路径），并附带符号索引、测试映射、死代码/死模块/未用导入/未用依赖候选、环境变量清单、循环导入视图与静态调用图等确定性分析子命令。扫描遵守 .gitignore 并默认跳过常见密钥文件。通过 pip 安装，依赖 Python 与 SQLite，生成内容时需配置 LLM API key；多数静态分析子命令零 LLM 调用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 结构化 wiki：总览、模块文档、Mermaid 架构图、PageRank 阅读路径
-- 确定性静态分析：调用图、死代码/死模块/未用依赖候选、循环导入、模块耦合
-- 导出 Markdown/JSON/HTML，支持 repowiki chat 终端问答
-- 扫描尊重 .gitignore 并默认跳过常见密钥文件
+- pip 安装后扫描本地仓库并导出 Markdown/JSON/HTML wiki
+- PageRank 引导阅读路径与跨页符号链接
+- 确定性静态分析套件：callers/callees/callpath/dataflow/cycles 等子命令
+- 各报告支持 --check 退出码以接入 CI
 
 ## 适用场景
 
-- 为自己的仓库生成可托管的 wiki 文档
-- 接入 CI 用 --check 退出码检查死代码、未用导入等
-- 离线检索符号、查询静态调用者/被调用者
+- 给新接手的仓库快速生成结构化阅读文档
+- 在 CI 中检查未用依赖、导出错误与相对导入问题
+- 用调用图查询某个符号的调用方与被调方
 
 ## 场景标签
 
- · 领域:开发者工具/文档生成
+`AI 写作` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L1: RepoWiki — generate wiki docs for any codebase
 > L10: **Open-source DeepWiki alternative** — generate comprehensive wiki documentation for any codebase from your termina
-> L30: pip install repowiki
+> L25: |Dependencies|N/A|Docker + PostgreSQL|**Python + SQLite**|
+> L32: # set your API key (DeepSeek, OpenAI, Anthropic, etc.)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `96370139388e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2e5c68d75056` · [字段定义](../../DATASET.md)*

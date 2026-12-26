@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
-**每日探测的 200+ AI API 网关/中转站编目与排行清单**
+**为开发者策展 200+ AI API 网关清单并每日探测真伪**
 
-以 awesome-list 形式收录 186 个 AI API 网关（中转站），通过每日自动探测 OpenAI 兼容的 /v1/models 端点验证 API 真实性，结合可达性、模型数、延迟与 30 天在线率生成排行榜；数据为 Git 历史追踪的结构化 JSON，含黑名单机制（两次独立举报+14 天响应期）、分类索引（市场/专长/支付）与基准测试脚本。MIT 许可、无付费排位、中英双语。供需要在多家网关间选型的开发者参考。
+一份 awesome 类清单与每日自动排行榜：通过每日定时探测各网关的 OpenAI 兼容 /v1/models 端点、引擎指纹、延迟与 30 天存活率，生成可复现的评分榜单，覆盖全球及中国市场约 187 个网关。收录对象包括中转站、自托管方案（One API/NewAPI/LiteLLM）与推理服务商，附分类索引、深度评测计划、黑名单举报机制与基准测试脚本。README 未给出本产品的安装命令，使用方式为访问榜单或克隆仓库查看 data/ 与 scripts/ 数据。评分仅反映可达性与稳定性，不担保商家偿付能力。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每日自动探测全部网关的 /v1/models 真实端点（88 个确认）
-- 得分公式开源于 scripts/generate_leaderboard.py，原始数据 Git 追踪
-- 黑名单与举报机制：两次独立举报+14 天运营方响应期
-- 中英双语覆盖中国与全球市场，含引擎指纹识别
+- 每日自动探测 /v1/models 端点，区分真实 API 与营销页
+- 187 个网关的评分榜单，公式公开于 generate_leaderboard.py
+- 双语文档，覆盖西方与中国市场，含支付宝/微信付款分类
+- 黑名单机制：两次独立举报加 14 天响应期收录
 
 ## 适用场景
 
-- 我想找一家 OpenAI 兼容、支持支付宝/微信付款的国内中转 API
-- 评估某网关是否真实可用、避免被跑路
-- 为自己的网关提交收录并查看排名
+- 为中国用户筛选支持微信/支付宝付款的 Claude/GPT 中转 API
+- 查找自托管的 One API/NewAPI 网关方案
+- 核验某个 API 网关是否真的提供 /v1/models 端点
+- 提交网关举报或新增收录条目
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: # awesome-ai-api
 > L18: We don't just list gateways — **we probe every one of them daily** for a real OpenAI-compatible `/v1/models` endpoi
-> L66: **Total: 186 gateways** · 🔌 **88 with confirmed `/v1/models` endpoint** · 🟢 120 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L66: **Total: 187 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS ·
+> L141: We combine: reachability (HTTP 2xx), confirmed `/v1/models` endpoint, real-model count, model-keyword density on t
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dc68ebcc7ca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ed651406cc4e` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 320 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kilolonion/agent-vscreen) · [官网](https://github.com/kilolonion/agent-vscreen/releases/latest) · 个人维护 · 中文 README
 
-**安卓手机后台虚拟屏：让手机/电脑/云端的 AI agent 操作应用**
+**给手机/电脑/云端 AI agent 提供安卓后台副屏的执行环境**
 
-在安卓 11+ 手机上创建一块不可见的虚拟显示屏，AI agent 可在副屏上打开应用、点击、滑动、输入并逐步校验结果，主屏使用不受影响；悬浮窗实时镜像 AI 操作，长按即可随时接管或中止。手机侧不运行任何模型，通过 vscreen CLI、MCP 或 HTTP 接入外部 agent。权限基于 Shizuku（或兼容分支）或 Root，每个 agent 有独立 token 与 6 档权限表，支付等高风险操作需生物识别/PIN 确认。远程访问经内置 Tailscale/SSH，公共 MCP 为实验性并默认关闭。
+在 Android 11+ 手机上创建一个不可见的虚拟显示器，供手机本地、电脑或云端的 AI agent 在其上打开并操作应用（点按、滑动、输入、校验步骤），主屏幕不受占用。提供悬浮窗实时显示 agent 动作并支持随时接管或停止，按 agent 分配 token 与分级权限表，支付等高风险操作需生物识别/PIN 确认。连接方式为 vscreen CLI、MCP 或 HTTP，权限来源为 Shizuku 或 Root；手机端本身不运行任何 AI 模型。分发形式为 APK，另可从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 隔离虚拟显示屏上的后台执行：打开应用、点击、滑动、输入并逐步校验
-- 悬浮窗实时镜像与长按 0.5 秒接管/停止的人工介入机制
-- 每 agent 独立 token 与 Look only/Steady/Easy/Full 权限分级，支付需生物识别/PIN 确认
-- 接入方式覆盖 vscreen CLI、MCP、HTTP，远程经 Tailscale（支持 Headscale）/SSH
+- 隔离虚拟屏上的后台应用操作与逐步校验，主屏不被占用
+- CLI / MCP / HTTP 三种接入方式，模型无关，手机端不运行 AI 模型
+- 按 agent 的 token 与 6 行分级权限表，高风险操作需生物识别/PIN 确认
+- 本地 OCR（PP-OCRv6 / ML Kit）与只读无障碍服务提供屏幕感知
 
 ## 适用场景
 
-- 让手机上的 agent 在后台屏上开应用跑任务，同时继续用主屏
-- 通过电脑或云端的 agent 远程操控手机应用
-- 为多 agent 场景分配独立的连接 token 与操作权限
-- 涉及支付或敏感操作时要求手机上人工确认
+- 让 AI agent 在手机后台设置闹钟、操作应用，同时自己继续用手机
+- 通过 Tailscale 让电脑或云端的 agent 远程操控手机应用
+- 为每个 agent 单独设置可操作范围并在悬浮窗随时接管
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **A background second screen on your Android phone, for any AI agent: on the phone, on a computer or in the cloud.*
-> L17: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
-> L48: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
+> L20: Agent-VScreen opens and drives other apps on an invisible virtual display so your main screen stays untouched. A sm
+> L32: - **Any agent, any model**: no AI model runs on the phone; anything speaking CLI, MCP, or HTTP can connect.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ad76dafe0850` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eb4f5d72c91e` · [字段定义](../../DATASET.md)*

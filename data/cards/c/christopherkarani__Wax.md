@@ -2,9 +2,9 @@
 
 ⭐ 818 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/christopherkarani/Wax) · 个人维护
 
-**给 AI agent 提供共享本地记忆文件的 MCP 记忆层**
+**为 AI agent 提供单文件本地共享记忆层**
 
-Wax 是一个本地优先的共享记忆层：把多个 agent 宿主（Claude Code、Codex、Cursor、Hermes 等）的记忆存进单个 .wax 文件，内含文档、FTS5 文本检索、CoreML 向量与 WAL。通过 MCP 服务器以 remember/recall 等工具供宿主读写同一份记忆，多个客户端可共享 127.0.0.1:3000 的 HTTP 服务器；remember 不调用 LLM 抽取事实。另提供 Swift SDK，可集成到 iOS/macOS 应用及 Apple Foundation Models 会话。限制：本地嵌入器在 Apple Silicon 上运行，Foundation Models 模式需要 Apple Intelligence。
+Wax 将 agent 的长期记忆存入单个本地 .wax 文件，内含文档、FTS5 全文检索、CoreML 向量与 WAL；通过 MCP 服务器让 Claude Code、Codex、Cursor、Hermes 等多个宿主读写同一份记忆，多客户端共享一个本地 HTTP broker。remember 不调用 LLM 抽取事实，检索采用混合（文本+向量）方式；内置 e5 端侧嵌入器，支持 Apple Foundation Models 的 Swift 工具集成与 PhotoMemory/VideoMemory 实验特性。安装依赖 npm，Swift 应用通过 SwiftPM 引入。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Wax 是一个本地优先的共享记忆层：把多个 agent 宿主（Claude Co
 
 ## 能力要点
 
-- 多个 agent 宿主读写同一份 .wax 记忆文件，经 MCP 共享
-- 混合检索：FTS5 文本搜索 + CoreML 设备端向量（e5 嵌入器）
-- remember 不调用 LLM 抽取事实，直接存储原句
-- Swift SDK 支持 Apple Foundation Models 与 PhotoMemory/VideoMemory 实验性门面
+- 单文件存储：文档、FTS5 检索、CoreML 向量与 WAL 位于同一 .wax 文件
+- 多 agent 宿主共享同一记忆，通过 MCP（stdio 或本地 HTTP）接入
+- remember 不调用 LLM 抽取事实，混合检索在毫秒级返回
+- 提供 Foundation Models 集成与 WaxUI MemoryScreen 供用户查看/修改记忆
 
 ## 适用场景
 
-- 让 Claude Code 与 Cursor 等多个宿主共享跨会话记忆
-- 为 iOS/macOS 应用内的设备端模型添加持久记忆
-- 团队多个 agent bot 统一接入同一记忆存储
+- 让 Claude Code、Cursor 等多个编码 agent 跨会话保留并共享记忆
+- 为 Apple 端侧模型应用添加持久化长期记忆
+- 在本地保存照片/视频的 OCR 与关键帧记忆（实验特性）
+- 团队多个 bot 统一接入同一记忆服务器并执行记忆策略
 
 ## 场景标签
 
@@ -37,8 +38,7 @@ Wax 是一个本地优先的共享记忆层：把多个 agent 宿主（Claude Co
 
 ## 证据(README 行号)
 
-> L2:  Wax — local-first shared memory for AI agents
-> L27: Wax is a **shared memory file** for agents and on-device models.
+> L21: That stages the MCP server, the on-device embedders (e5 for new stores), and operator skill on Apple Silicon. Wire 
 > L32: Cursor ──────┼─ MCP ─→  one HTTP writer  ─→  ~/.wax/memory.wax
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `8c8829aad4dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `51f29cf33041` · [字段定义](../../DATASET.md)*

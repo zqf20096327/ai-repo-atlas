@@ -2,15 +2,15 @@
 
 ⭐ 137 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/manor-os/manor-ai) · [官网](https://manorai.xyz) · 组织维护 · 中文 README
 
-**小型团队自托管 AI agent 工作台：任务、工具与人工审批**
+**自托管 AI 工作区：团队在自有文档与工具上运行受治理的 agent**
 
-以工作区（workspace）为核心边界的自托管 AI 工作台，将聊天、文档、目标、任务、工作流、知识库与设置集中在一个 UI 与运行时中。Agent 通过工具调用循环、技能绑定与工作区上下文执行任务，敏感动作须经人工审批门（HITL）。数据层使用 PostgreSQL+pgvector、Redis、MinIO，配 FastAPI 服务与 Celery worker。模型访问采用 BYOK：provider 密钥配置在用户自己的部署内，无托管模型代理。技术栈：React+Vite 前端、FastAPI 后端、Docker Compose 部署。
+Manor AI 是一个自托管 AI 工作区，将聊天、文档、agent、目标、任务、工作流、报告与集成整合在同一运行时中。agent 通过工作区上下文、范围化工具权限与人工审批门执行任务；敏感操作在触及外部系统前暂停等待人工确认，并留下状态、证据与审计记录。知识检索基于 PostgreSQL 16 与 pgvector，文件存储用 MinIO。采用 BYOK 模式：模型密钥配置在用户自己的部署中，运营数据留在自有基础设施内。OSS 部分面向自托管与本地评估，托管与商业云运营独立于本仓库。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- BYOK 模型接入，provider 密钥保留在用户部署内
-- 人工审批门、范围化工具与审计日志的治理机制
-- pgvector 支持的文档知识检索与 MinIO 对象存储
-- MCP 服务器目录、Webhook、OAuth/Nango 集成面
+- 人工审批门（HITL）：敏感操作先暂停再执行，附审计日志
+- BYOK 模型接入：provider 密钥保存在自有部署中，不需托管模型代理
+- pgvector 支持的工作区文档检索与 MinIO 对象存储
+- Docker Compose 一键栈：FastAPI API + Celery worker + 隔离沙箱
 
 ## 适用场景
 
-- 让 agent 基于团队知识库执行任务并留下可追溯证据
-- 在自动化触及外部系统前强制人工审批
-- 小企业把敏感数据留在自有基础设施内使用 AI
+- 团队在自有服务器上部署 AI 工作区并保留数据控制权
+- 让 agent 自动化业务流程，同时敏感动作需人工审批
+- 基于上传文档构建可检索的团队知识库
+- 通过 MCP 目录、webhook 与 OAuth 将 agent 接入现有系统
 
 ## 场景标签
 
-`Agent 框架` `AI 助手` · 领域:Agent 开发
+`多智能体` `工作流自动化` `RAG` `知识库管理` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Self-hosted AI workspace for governed agents, tasks, tools, and knowledge.
 > L100: |Agent runtime|Tool-calling loop, model routing, skills, workspace context, task execution, and evidence logs.|
-> L121: After signing in, add your model provider keys in Settings. Manor AI is BYOK in
+> L102: |Governance|Human approval gates, scoped tools, workspace permissions, runtime signals, and audit-friendly task hi
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `da5ef285312f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `04dd595a385b` · [字段定义](../../DATASET.md)*

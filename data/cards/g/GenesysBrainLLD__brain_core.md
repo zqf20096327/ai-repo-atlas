@@ -2,9 +2,9 @@
 
 ⭐ 81 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/GenesysBrainLLD/brain_core) · 组织维护
 
-**为 AI agent 与应用提供私有记忆基础设施与跨 agent 知识共享**
+**为 AI 代理和企业应用提供私有、可脱敏的共享记忆基础设施**
 
-GenesysBrain 为 agent 和人维护共享记忆：写入方将文本送入项目 Space，内置 masker 服务先遮蔽姓名与个人值为标签，核心从遮蔽后文本构建可检索片段、模型据此生成的回答以及文本陈述的类型化记录；agent 通过类型化写入与变更流共享记忆，聊天功能提供记住说话者内容的会话。访问方式包括 CLI `gb`、TypeScript 与 Python SDK 及两个 MCP 服务器，运行依赖 Postgres 与 pgvector，身份用 OpenID Connect。Mac 本地安装用于个人评估，Linux+NVIDIA GPU 部署面向组织；安装需调用 OpenAI API 或兼容网关，无模型配置时以模拟模型演示流程但拒绝生成回答。
+GenesysBrain 为智能体和用户提供记忆能力。写入方将文本发送到项目的 Space 中；masker 服务首先读取文本，隐藏每个名字和个人数值并替换为标签；核心从脱敏后的文本构建段落（供搜索）、模型基于段落编写的答案以及文本所陈述的类型化记录。智能体通过类型化写入和变更流共享记忆；聊天记录使其成为对话，模型会记住说话者的内容。可通过 CLI `gb`、TypeScript 和 Python SDKs 以及两个 MCP 服务器使用；运行在 Postgres 与 pgvector 上，并支持 OpenID Connect 进行身份验证。商业使用需要付费许可证。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GenesysBrain 为 agent 和人维护共享记忆：写入方将文本送入项目
 
 ## 能力要点
 
-- masker 服务在写入前遮蔽姓名与个人值
-- 跨 agent 共享记忆：类型化写入与变更流
-- 提供 CLI、TypeScript/Python SDK 与两个 MCP 服务器
-- 运行于 Postgres+pgvector，使用 OpenID Connect 身份
+- 智能体间的共享记忆，具备细粒度访问控制和可追溯来源
+- 内置脱敏工具在文本摄入时自动隐藏个人数据
+- 接入方式包括 CLI (`gb`)、TypeScript 和 Python SDKs，以及两个 MCP 服务器
+- 运行在 Postgres 与 pgvector 上，并支持 OpenID Connect 身份验证
 
 ## 适用场景
 
-- 多 agent 系统间共享带访问控制的知识
-- 企业内部需要来源可溯与数据脱敏的记忆存储
-- 带记忆的对话应用开发
+- 为多个智能体提供共享的项目记忆
+- 在企业场景下智能体记忆需脱敏和访问控制
+- 通过类型化记录和变更流追踪知识来源
 
 ## 场景标签
 
-`Agent 记忆` `多智能体` `知识图谱` `RAG` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L9: GenesysBrain keeps a memory for agents and people. A writer sends a text into a Space of a project: a service of its
-> L11: search finds, the answers a model writes from them, and the typed records the text states. Agents share that memory
-> L13: TypeScript and Python SDKs and two MCP servers, and runs on Postgres with pgvector, with OpenID Connect for identit
+> L12: GenesysBrain keeps a memory for agents and people. A writer sends a text into a Space of a project: a service of it
+> L15: and a feed of changes; the chat makes it a conversation whose model remembers what its speaker said. It is used fro
+> L16: TypeScript and Python SDKs and two MCP servers, and runs on Postgres with pgvector, with OpenID Connect for identit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5c5ea13d3c61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `badd989bc128` · [字段定义](../../DATASET.md)*

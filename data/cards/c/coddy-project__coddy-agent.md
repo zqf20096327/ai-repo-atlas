@@ -2,9 +2,9 @@
 
 ⭐ 230 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护
 
-**单静态 Go 二进制的通用 agent 运行时，多端接入同一会话**
+**单静态 Go 二进制的通用 agent：多端接入同一会话**
 
-以一个静态 Go 二进制提供通用 agent harness：ReAct 循环、文件系统与 shell 工具、MCP、规则、技能、子代理、hooks、后台任务、长期记忆与上下文压缩。同一 agent 核心可通过桌面应用、终端 TUI、ACP 编辑器接入、OpenAI 兼容 HTTP API 与内嵌 Web UI、Telegram/Pachca 网关、cron 调度器、swarm 中继和远程模式访问，全部共享 ~/.coddy 下的会话。运行于 scratch/distroless 镜像与只读根文件系统，无需额外运行时。MIT 许可。
+Coddy agent 以一个静态 Go 二进制承载同一 agent 核心，可从桌面应用、终端 TUI、编辑器（ACP 协议）、浏览器/HTTP、Telegram、cron 调度等多种入口访问，所有入口共享 ~/.coddy 下的会话。提供 ReAct 循环、文件系统与 shell 工具、MCP、规则、技能、子 agent、钩子、后台任务、长期记忆与上下文压缩。可运行于 scratch/distroless 只读根文件系统容器，无需额外运行时；发布渠道含安装脚本、.deb/.rpm、Homebrew cask、多平台归档与容器镜像。
 
 ## 筛选速览
 
@@ -13,28 +13,27 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单静态二进制，多种接入面（桌面/TUI/ACP/Web API/Telegram/调度器/swarm）共享同一会话
-- 支持 MCP、技能（SKILL.md 斜杠命令）、子代理与 hooks 机制
-- 会话目标模式下由第二模型与只读验证器判定目标完成
-- 上下文压缩、长期记忆子代理与跨平台会话导出
+- 一个静态 Go 二进制覆盖桌面/终端/编辑器/浏览器/Telegram/cron 六类入口，共享会话
+- 支持 SKILL.md 技能、子 agent 委派、钩子（hooks.json 形状）与 MCP 服务器
+- 上下文压缩、长期记忆子 agent、/goal 目标模式与看门狗
+- Prometheus 指标导出、swarm 中继与远程模式
 
 ## 适用场景
 
-- 在终端、编辑器和浏览器中继续同一场 agent 对话
-- 以 cron 定时任务驱动 agent 自动运行会话
-- 通过 swarm 中继管理多台节点上的 Coddy 实例
-- 让 agent 操作浏览器标签页并审批每次站点访问
+- 在终端和编辑器中运行编码 agent 并跨入口续接同一会话
+- 通过 Telegram 机器人或 cron 定时任务驱动 agent 会话
+- 在容器集群中部署多节点 agent 并用 swarm 中继管理
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `cd9a9837a89f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `00de5534fea4` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 449 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Makson179/Bello) · 个人维护
 
-**为编程 agent 提供多模型协作编排的 CLI 工具**
+**为开发者编排多模型 coding agent 团队的 CLI 工具**
 
-Bello 是一个 CLI 工具，将用户的编码任务交由一组模型组成的团队执行：coder 在项目副本中写代码、supervisor 拦截有风险的命令、reviewer 核对结果、adversary 攻击通过项。支持在 Codex、Claude Code、Antigravity、OpenCode 和 Pi 中以原生 harness 运行，混合搭配模型并并行执行 agent。附带日志蒸馏（40 KB 压至 4 KB）、Smart Execution 并行测试构建、成本节省报告与运行地图查询。安装仅需 pipx 两条命令。
+Bello 以 CLI 形式将单个编码任务交给一组模型组成的团队执行，每个模型在各自的原生 harness（Codex、Claude Code、Antigravity、OpenCode、Pi）中运行并分工：coder 在项目副本中写代码、supervisor 拦截高风险命令、reviewer 对照任务检查结果、adversary 尝试破坏通过的内容。附带日志蒸馏（40 KB 压缩至 4 KB）、并行执行测试与构建的 Smart Execution、成本对比卡片与可查询执行步骤的 run map。安装为两条命令（pipx install bello + bello doctor），功能可按需开关。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Bello 是一个 CLI 工具，将用户的编码任务交由一组模型组成的
 
 ## 能力要点
 
-- 多 agent 协作：coder/supervisor/reviewer/adversary 互相检查
-- 在 Codex、Claude Code、Antigravity、OpenCode、Pi 等原生 harness 中运行
-- 日志蒸馏与 Smart Execution 减少模型调用与等待
-- 运行地图与成本卡片显示节省金额
+- 多 agent 协作：coder/supervisor/reviewer/adversary 分工互检
+- 支持 Codex、Claude Code、Antigravity、OpenCode、Pi 多种 harness 与混合模型
+- Log distiller 压缩工具日志，Smart Execution 并行运行测试与构建
+- 运行结束后输出成本对比卡片，可开启日志蒸馏进一步节省
 
 ## 适用场景
 
-- 用同一订阅额度跑更多编程 agent 任务
-- 让多个模型并行工作并互相审查代码结果
-- 压缩 agent 日志以降低调用成本
+- 在现有 coding agent 订阅额度内跑更多任务
+- 让多模型团队互相审查并拦截高风险命令
+- 压缩冗长工具日志并减少不必要的模型调用
 
 ## 场景标签
 
-`多智能体` `编码 Agent` `网络安全` · 领域:Agent 开发
+`多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Bello. We claim you have no idea what your model can do. It suffers from an inefficient setup: it reads junk logs, w
+> L1: Bello. We claim you have no idea what your model can do. It suffers from an inefficient setup: reads junk logs, wait
 > L9:  0px)" type="video/mp4" srcset="../bello/docs/readme/img/small/feed-02-agents-light.avif"> Each model gets an effici
-> L24:  Reads less. Waits less. Log distiller: 40 KB of log in, 4 KB out, nothing rewritten, 22% cheaper. Smart Execution:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cef8577bc0fe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `bc6d93d32feb` · [字段定义](../../DATASET.md)*

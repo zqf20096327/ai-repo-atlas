@@ -2,9 +2,9 @@
 
 ⭐ 242 · CSS · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arch3rPro/1Panel-Appstore) · [官网](https://arch3rpro.github.io/appstore) · 个人维护 · 中文 README
 
-**为 1Panel 用户提供第三方应用合集的脚本化安装商店**
+**1Panel 的第三方应用商店：运维监控与 AI 应用一键部署合集**
 
-非官方的第三方 1Panel 应用商店仓库，收录约 80 个开源应用的 Docker 配置，覆盖 AI 应用、文档管理、安全网络、多媒体与运维监控等类别。用户将一段 Shell 脚本加入 1Panel 计划任务即可自动安装与更新应用。仓库另提供 Skill 配置，可在 Cursor、Windsurf、Claude Code 等 AI 客户端中自动生成 1Panel 应用所需的 data.yml、docker-compose.yml 等文件，并附带基于 1Panel 官方 API 的 1panel-devops 面板管理技能。README 声明不对镜像有效性作保证，部分逆向 API 应用已因供应链投毒下架。
+为 1Panel 面板维护的非官方第三方应用合集，收录运维监控、AI 网关、文档管理、内网穿透、多媒体等类别的开源应用。安装方式为将仓库提供的 Shell 脚本加入 1Panel 计划任务，实现自动化集成与更新；每个应用条目附带版本号、官网链接与详细介绍文档。另提供 Skill 配置，可在 Cursor、Windsurf、Claude Code 等 AI 客户端中生成应用配置（data.yml、docker-compose.yml 等文件），并含 1panel-devops 面板管理工具。仓库声明不保证原始镜像的安全性。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 通过 1Panel 计划任务脚本一键安装与更新约 80 个开源应用
-- 提供 Skill 配置，在 AI 客户端中自动生成 1Panel 应用配置文件
-- 1panel-devops 技能通过官方 API 管理多面板节点与应用升级
-- 应用按 AI、文档、安全网络、多媒体、运维监控分类组织
+- 通过 1Panel 计划任务脚本实现应用自动化安装与更新
+- 提供 Skill 配置，可在 AI 客户端中生成应用配置文件
+- 应用按 AI 应用、文档管理、安全网络、多媒体、运维监控分类，附版本与文档链接
+- 1panel-devops 工具通过官方 API 管理多个已部署面板
 
 ## 适用场景
 
-- 在 1Panel 服务器上一键部署 Dify、LobeHub 等 AI 应用
-- 自托管 NAS 环境（内网穿透、书签、笔记、下载工具）
-- 用 AI 客户端快速生成新的 1Panel 应用配置
-- 集中查看各类自托管应用的版本与文档链接
+- 在 1Panel 面板中快速部署 LobeHub、Dify 等 AI 应用
+- 用脚本自动化维护面板应用的安装与更新
+- 自建服务器时选型内网穿透、监控、下载等工具
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:运维/应用部署
 
 ## 证据(README 行号)
 
 > L10: - 本仓库包含多个适用于 1Panel 的应用，旨在为用户提供简单、快速的安装与更新体验。应用均为开源项目，支持通过 1Panel 的计划任务功能自动化安装和更新。通过仓库提供的脚本，可以轻松地将应用集成到 1Panel 系统中。
-> L36: 本仓库提供了 Skill 配置，支持在 Cursor、Windsurf、Claude Code 等 AI 客户端中快速生成 1Panel 应用配置。
+> L15: - 非官方，第三方应用商店
 > L83: 以下是当前在本仓库中提供的应用列表及其版本信息，**点击应用名称可查看应用详细介绍文档**
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bd2cbc5d6fdf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e8d0ae570f2e` · [字段定义](../../DATASET.md)*

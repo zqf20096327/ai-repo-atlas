@@ -2,9 +2,9 @@
 
 ⭐ 461 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/akandr/bc250) · 个人维护
 
-**AMD BC-250（PS5 同源 APU）本地 LLM 家用服务器搭建指南**
+**在 AMD BC-250 APU 上用 Vulkan 跑本地 LLM 的完整搭建指南**
 
-将 AMD BC-250 矿机板（Zen 2 + GFX1013、16 GB 统一内存）改造为无头 AI 服务器的完整文档：覆盖驱动与计算栈选型（Vulkan 为可用路径，ROCm 需打补丁内核）、GTT/TTM 内存调优、社区 40-CU 解锁补丁的 A/B 基准、31 个模型的推理性能与质量评测、基于 Signal 的聊天/视觉/转录机器人、stable-diffusion.cpp 图像生成及 330 个自主任务的监控生态。代码 AGPL v3，文档 CC BY-SA 4.0，附方法论论文与原始数据存档。
+一份将矿板 BC-250（Cyan Skillfish APU，Zen 2 + GFX1013，16 GB GDDR6）改造为无头 AI 服务器的完整教程：覆盖硬件规格、Vulkan 计算路径与内核 GTT/TTM 参数调优、40 CU 社区补丁解锁、Ollama/llama.cpp 安装与模型基准（31–32 模型 tok/s、TTFT、上下文扫描），另含 Signal 聊天机器人、FLUX 图像生成管线、监控与职业情报系统等附属章节。代码 AGPL v3，文档 CC BY-SA 4.0。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Vulkan 推理路径 + GTT/TTM 内存调优使 14B 模型可运行
-- 40-CU 解锁补丁带来生成中位 1.32×、预填 1.50× 提速（11 模型 A/B）
-- 31 模型基准与 64K 长上下文、5 针检索质量评估
-- Signal 聊天机器人（对话/视觉/转录）与图像生成流水线
+- 40-CU 社区内核补丁解锁及 11 模型 A/B 基准（生成中位提速 1.32×）
+- GFX1013 上 Vulkan 推理栈的完整搭建步骤与内核参数调优
+- 31–32 个模型的吞吐、TTFT、上下文扩展与质量基准数据
+- 附带 Signal 聊天机器人与 FLUX.2-klein-9B 图像生成章节
 
 ## 适用场景
 
-- 把手中的 BC-250 矿机板改造成本地 LLM 推理服务器
-- 查阅 GFX1013 硬件上各量化模型的实测性能数据
-- 搭建带聊天机器人和图像生成的家用 AI 服务器
+- 手里有 BC-250 矿板想改造成本地 LLM 服务器
+- 在 RDNA1.5 架构 GPU 上寻找可用的推理后端方案
+- 参考低成本硬件上的模型基准数据选型
 
 ## 场景标签
 
-`推理引擎` `模型评测` `聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `图像生成` `教程课程` `推理引擎` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L21: > A complete guide to running large language models on the AMD BC-250 — a crypto-mining board built around AMD's Cy
 > L23: > This document covers everything found so far: the hardware, the software stack, all benchmark data including thin
+> L98: ## ░░ Contents
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-17 · 置信度 high · 依据 README sha `ac9e9b41506c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ab9aeff37070` · [字段定义](../../DATASET.md)*

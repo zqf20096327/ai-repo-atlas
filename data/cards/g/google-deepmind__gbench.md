@@ -2,9 +2,9 @@
 
 ⭐ 359 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google-deepmind/gbench) · [官网](https://pypi.org/project/gbench/ ) · 组织维护
 
-**面向开源权重 LLM 的性能与能力评测基准工具**
+**面向开源大模型的性能与能力评测基准套件**
 
-gBench 是 DeepMind 开源的开源权重 LLM/VLM 基准与评测套件，测量所在硬件上的服务性能与模型能力。能力评测分三层：144 个内置学术/领域评测套件（9 大支柱）、49 项 Golden Set 冒烟测试（capability/api_contract 双轨）、基于 GemmaClaw QA 场景的 agentic 质量套件。通过 --remote-endpoint 对接任意 OpenAI 兼容 /v1 服务（vLLM、Ollama 已验证），或自行启动本地 vLLM 服务器；含开环压力扫描、投机解码基准、重复性检验与 GPU 分档建议。以 Python 包安装，附 Web UI、MCP server 与 Docker 部署模式。
+gBench 是针对开源 LLM 与 VLM 的基准测试与评估套件，测量本机硬件上的服务性能与模型能力，能力评估分三层：学术/领域评测套件、49 项确定性 Golden Set 冒烟检查、基于 GemmaClaw 的 agentic 质量套件。通过 OpenAI 兼容 /v1 端点连接任意服务端（vLLM、Ollama 验证过），也可自行启停本地 vLLM 服务器；支持开环压测、投机解码基准、可复现性统计与分布式分片运行，以 Python 包形式从 PyPI 安装。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ gBench 是 DeepMind 开源的开源权重 LLM/VLM 基准与评测套件，测量
 
 ## 能力要点
 
-- 144 个内置评测套件覆盖 9 大能力支柱，支持自定义 JSONL 数据集与插件
-- 开环压力扫描按 Poisson 调度递增速率，认证 P99 SLO 下的 QPS 上限
-- 投机解码/MTP 基准：接受长度 tau、逐位衰减与配对加速比
-- 提供 Web UI（gbench-web）与只读 MCP server（gbench-mcp）
+- 三层能力评估：学术评测套件（9 大支柱）、49 项 Golden Set 确定性检查、agentic 质量套件
+- 通过 --remote-endpoint 测量任意 OpenAI 兼容 /v1 端点，或自动启停本地 vLLM 服务器
+- 开环压测扫描输出经认证的速率上限（P99 SLO 探针）
+- 投机解码/MTP 基准：接受长度、吞吐、配对加速比
 
 ## 适用场景
 
-- 部署前后测量 vLLM/Ollama 服务的吞吐、延迟与压力极限
-- 用学术评测套件横向对比开源模型能力
-- 用 Golden Set 冒烟测试快速检查服务 API 契约与聊天模板
+- 部署前测量开源模型在自有 GPU 上的服务性能与压测上限
+- 用 Golden Set 冒烟测试检查服务端 API 契约与聊天模板
+- 跑学术评测套件对比模型在推理、代码、多模态等维度的得分
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ gBench 是 DeepMind 开源的开源权重 LLM/VLM 基准与评测套件，测量
 
 > L5: gBench is an open-source benchmarking and evaluation suite for open large language models (LLMs) and vision-language
 > L7: It works with any OpenAI-compatible `/v1` server through `--remote-endpoint` (validated on vLLM and Ollama; on Cloud
-> L13: - OpenAI API compatibility: measure any OpenAI-compatible `/v1` endpoint with `--remote-endpoint <URL>/v1` (validat
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0a6a237181ec` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8f6349580087` · [字段定义](../../DATASET.md)*

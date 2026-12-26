@@ -2,9 +2,9 @@
 
 ⭐ 299 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/av/awesome-llm-services) · 个人维护
 
-**自托管 LLM 服务的目录清单，面向本地部署 AI 的用户**
+**158+ 个可自托管 LLM 服务与工具的策展清单**
 
-收录 158+ 个可自托管、容器化友好的开源 LLM 服务与工具，按 Frontends/Backends 等分区组织，每个条目附相关性评分（基于星标热度与 90 天半衰期的时间衰减的复合指标）、仓库链接与一句话描述。收录标准包括开源、可自托管、与 homelab/个人 AI 场景相关、文档完善；作者会定期核查上游活跃度并移除归档项目。维护者同时维护 av/harbor 仓库。
+面向在本地运行 AI 的 homelab 与个人场景，收录 158+ 个开源、可自托管、适合容器化部署的 LLM 服务，按 Frontends、Backends 等章节组织，每个条目附仓库链接、许可、流行度、相关度评分（基于星标热度与 90 天半衰期的时效衰减）及一句话说明。收录标准要求文档完善、含部署说明；清单注明最近一次维护审查日期，移除已归档或长期无提交的项目。本仓库为清单类项目，不提供自身安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录 158+ 个可自托管的 LLM 服务、工具与基础设施
-- 按 Frontends/Backends 等分区组织并标注 RAG/API/Audio 等能力标签
-- 每条目带 0-100% 相关性评分（星标热度+时效衰减）
-- 定期核查上游活跃度，移除归档或超一年无提交的项目
+- 收录 158+ 条符合开源、自托管、容器化友好标准的条目
+- 相关度评分综合流行度（星标对数）与时效（90 天半衰期衰减）
+- 按 Frontends / Backends 等章节分类组织
+- 定期维护审查，移除归档与超过一年无提交的项目
 
 ## 适用场景
 
-- 搭建本地/家庭服务器 AI 环境时查找自托管方案
-- 对比前端聊天界面与推理后端的选型参考
-- 寻找容器化可部署的 LLM 相关工具
+- 为 homelab 挑选可自托管的 LLM 前端或推理后端
+- 了解本地 AI 服务生态各条目的活跃度与维护状态
+- 寻找支持 Docker/Podman 部署的开源 LLM 工具
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
+> L1: Awesome LLM Services
 > L9: A list of **158+** LLM services, tools, and infrastructure for running AI locally. Criteria for inclusion:
-> L12: - Friendly to containerization (Docker, Podman, etc.)
-> L16: Relevance score ( 0–100%): a composite metric of **Popularity** (logarithm of stars) and **Recency** (exponential d
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `329b69aaaa20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `19c2515e443b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 267 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/69gg/Undefined) · 个人维护 · 中文 README
 
-**QQ/微信 AI 机器人平台：认知记忆+多 Agent 技能**
+**基于认知记忆架构的 QQ/微信多 Agent 机器人平台**
 
-基于异步 Python 的 QQ/微信机器人平台，通过 OneBot V11 接入 QQ，经 WeChat ClawBot/iLink 支持微信私聊。核心为三层记忆架构（短期笔记、向量化认知记忆、置顶便签）与 Tools/Agents 分离的 Skills 系统，内置代码分析、网页搜索、B 站视频解析、arXiv 论文、表情包库、本地知识库（ChromaDB）等能力，提供 WebUI、Tauri 管理控制台与聊天客户端，支持多模型池轮换与消息/定时触发的自动化工作流。以 PyPI 包与源码方式分发。
+基于异步 Python 架构的 QQ/微信机器人平台，经 OneBot V11 连接 QQ，并支持微信 ClawBot/iLink 私聊。内置三层分级记忆架构（短期记忆、向量化认知记忆、置顶便签），提供 Tools/Agents 分离的 Skills 系统、多模型池、本地知识库、Meme 图库、自动化工作流与 MCP 接入。附带浏览器 WebUI 与 Tauri 跨平台管理/聊天客户端，可通过 pip 作为 Python 库嵌入使用。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 三层记忆架构：向量化认知记忆、时间衰减排序、MMR 去重、用户/群画像
-- Skills 系统区分原子工具与智能 Agent，支持热重载与按需工具加载
-- 本地知识库向量化文本到 ChromaDB，支持关键词/语义检索
-- WebUI 可视化工作流编辑器与多平台客户端（Windows/macOS/Linux/Android）
+- 三层分级记忆架构：向量化认知记忆支持语义检索、时间衰减排序与用户画像
+- Skills 系统分离原子工具与智能 Agent，支持热重载与按需工具加载
+- 多模型池轮询/随机/并发对比选优，支持 MCP 与 Anthropic Skills（SKILL.md）
+- WebUI 可视化工作流编辑器与跨平台 Console/Chat 客户端
 
 ## 适用场景
 
-- 给 QQ 群部署带长期记忆的多 Agent 聊天机器人
-- 让机器人自动解析群内分享的 B 站视频/arXiv 论文/GitHub 仓库
-- 搭建可远程管理的微信私聊 AI 助手
-- 用可视化工作流配置关键词/定时触发的自动化任务
+- 为 QQ 群/私聊部署带长期记忆的 AI 机器人
+- 通过微信 iLink 私聊接入同一套记忆与权限体系
+- 用可视化工作流编排关键词触发的自动化任务
+- 作为 Python 库嵌入自己的应用调用其记忆与 Skills 组件
 
 ## 场景标签
 
-`聊天机器人` `AI 助手` `Agent 记忆` `多智能体` · 领域:Agent 开发
+`聊天机器人` `Agent 记忆` `多智能体` `工作流自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L18:  Undefined is a high-performance bot platform built on an asynchronous Python architecture. It connects to QQ via O
-> L35:  - **Cognitive Memory** (`end.observations` + `cognitive.*`): The core layer. The AI actively extracts factual new 
+> L14:  Undefined is a high-performance bot platform built on an asynchronous Python architecture. It connects to QQ via O
+> L31:  - **Cognitive Memory** (`end.observations` + `cognitive.*`): The core layer. The AI actively extracts factual new 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `77bbcce9734a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f242faa6db30` · [字段定义](../../DATASET.md)*

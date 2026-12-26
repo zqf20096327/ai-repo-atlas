@@ -2,9 +2,9 @@
 
 ⭐ 170 · Swift · 推送 2026-12-25 · [GitHub](https://github.com/zxfccmm4/magpie-remote) · [官网](https://github.com/zxfccmm4/magpie-remote/releases/latest) · 个人维护 · 中文 README
 
-**为 magpie AI 网关打造的 iOS/iPadOS 原生管理客户端**
+**为 magpie AI 网关打造的原生 iOS/iPadOS 管理控制中心**
 
-面向 yetone/magpie（AI agent 网关与路由中间件）的移动端控制中心，将日常运维搬到 iPhone/iPad：管理 Provider 与多账号轮换池、策略分组与路由决策流、用量统计与消费上限、会话记录、网关凭证与配额，以及 Skills/MCP 服务器与插件管理。纯 SwiftUI 实现、零第三方依赖，密钥存于系统 Keychain；需已部署 magpie 服务器，通过 Web Key 连接实例。提供 GitHub Releases 下载 IPA 或用 Xcode 从源码构建。
+面向 yetone/magpie（开源 AI agent 网关与路由中间件）的移动端控制中心，与官方 Web 控制台对齐。提供 Provider 多账户轮询池管理、路由分组策略编辑、实时路由决策流、Token 用量与支出上限、会话转录、网关密钥配额、敏感信息脱敏、Skills/MCP 服务器管理与插件中心等模块。纯 SwiftUI 实现，零第三方依赖，凭据存于系统 Keychain。需已部署的 magpie 服务器（设 Web Key）方可连接；iOS/iPadOS 26.0+，通过 GitHub Releases 下载 ipa 侧载或从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 管理 70+ 预设 Provider、多账号轮换池与策略分组
-- 实时路由决策流与历史路由回溯
-- 用量统计、消费上限与配额签到
-- Skills/MCP 服务器与插件的安全扫描与管理
+- 管理 Provider、路由分组、用量、会话与网关密钥等 magpie 核心模块
+- 实时路由决策流（长轮询）与历史路由追溯
+- 纯 SwiftUI 实现，零第三方依赖，凭据存系统 Keychain
+- 提供 70+ 预设供应商与 served-model 探测
 
 ## 适用场景
 
-- 在手机上远程管理自托管的 magpie AI 网关
-- 查看各 Provider 路由命中与 token 用量
-- 管理 Claude Code 等 agent 的模型配置与配额
+- 在 iPhone/iPad 上管理自部署 magpie 网关的供应商与路由策略
+- 移动端查看 Token 用量、支出上限与请求账本
+- 远程管理 Skills、MCP 服务器与社区插件
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L19: magpie is a powerful, elegant open-source AI agent gateway and routing middleware. Magpie Remote brings its daily o
-> L55: |**⚡ Routing**|Historical routing trace-back; real-time routing decision stream over long polling.|Animated active 
+> L87: - **GitHub Releases (recommended)** — After a new version is published, GitHub Actions builds `MagpieRemote.ipa`. D
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `28c1d159c36c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f276067a7d5a` · [字段定义](../../DATASET.md)*

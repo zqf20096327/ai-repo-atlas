@@ -2,15 +2,15 @@
 
 ⭐ 3,408 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读写韩国公文：HWP/HWPX/PDF/Office/扫描件转 Markdown 及反向生成**
+**让 AI 读写韩国公文：HWP/HWPX/PDF 等转 Markdown**
 
-面向 AI 场景的韩国公文处理工具：将 HWP 3.x/5.x、HWPX、PDF、XLSX、DOCX、PPTX、ODT 及扫描图片解析为 Markdown、结构化 IR 与 RAG 分块；反向将 Markdown 生成 HWPX/HWP 公文，支持表格合并单元格读取、本地 OCR（含手写识别）、格式保留补丁、表单填充、新旧对照、公文 lint 检校与个人信息遮蔽。以 npm 库、CLI（npx）、HTTP API、Python/Java SDK 及 MCP 服务器（23 个工具）形式提供，支持离线内网模式与 gVisor 沙箱。
+面向韩国公文场景的文档转换工具，提供库、CLI、HTTP API 与 MCP 服务器四种形态。读取 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 各格式及扫描图片，输出 Markdown、结构化数据与 RAG 分块；并从 Markdown 生成保留格式的 HWPX/HWP 公文，支持模板填充、新旧对照、格式保留编辑、个人信息掩码与公文校对。本地 OCR 免 API key，支持离线封闭网（KORDOC_OFFLINE=1）与 gVisor 沙箱运行。作者为有 7 年公文处理经验的地方公务员。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- HWP/HWPX/PDF/Office/扫描图转 Markdown，扫描件自动启用 OCR
-- Markdown 反向生成 HWPX/HWP，支持格式保留补丁与表单填充
-- 以 MCP 服务器提供 23 个工具，可接入 Claude、Cursor 等 AI 客户端
-- 支持 KORDOC_OFFLINE=1 离线内网运行，本地 CPU OCR 无需 API key
+- HWP/HWPX/PDF/Office/扫描件转 Markdown、IR 与 RAG 分块
+- Markdown 生成格式保留的 HWPX/HWP 公文，支持模板填充与新旧对照
+- 本地 OCR（含手写识别），封闭网离线运行无需 API key
+- 以 npm 包、CLI、HTTP API、MCP 服务器及 ChatGPT/Claude 插件形态分发
 
 ## 适用场景
 
-- 为 RAG 索引批量解析韩国公文为结构化分块
-- 让 AI Agent 通过 MCP 读取和填写 HWP/HWPX 公文
-- 公文模板批量填充与新旧版本对照
-- 内网封闭环境下离线解析政府文档
+- 把韩文 HWP 公文批量转成 Markdown 供 AI 读取
+- 为 RAG 系统生成带标题路径的文档分块索引
+- 按既有公文格式自动填写申请表、生成报告模板
+- 封闭网环境下离线解析公文并做个人信息掩码
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPT·PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·
-> L53: 클라이언트를 다시 시작하면 파싱·비교·생성·검수·렌더 등 **23개 도구**를 씁니다. 등록이 안 되면 수동 MCP 등록과 설치 문제 해결을 보세요.
+> L41: ### AI 에이전트에 연결
+> L45: |별도 MCP 설치|클라이언트별 설정 안내|
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `a06dc00a2a93` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7ea9cd6ce4bd` · [字段定义](../../DATASET.md)*

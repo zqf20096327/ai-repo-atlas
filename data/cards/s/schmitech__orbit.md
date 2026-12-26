@@ -2,9 +2,9 @@
 
 ⭐ 381 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/schmitech/orbit) · [官网](https://schmitech.ai) · 组织维护
 
-**自托管 AI 网关：统一端点访问私有 RAG、数据问答与 agent**
+**自托管 AI 网关：私有 RAG、自然语言查数据、工具调用 Agent**
 
-ORBIT（Open Retrieval-Based Inference Toolkit）是自托管的 AI 网关，将 RAG、agent 与自然语言数据访问通过一个 OpenAI 兼容端点提供。通过 YAML 配置的 adapter 连接文件、SQL/NoSQL、向量库和 API，带混合检索与重排序；支持 MCP 工具调用、A2A 协调；内置 API key、用户、SSO、审计日志、配额与 PII 检测的管理界面。数据可存于 SQLite/PostgreSQL/MongoDB，可离线部署本地模型。提供 Docker 镜像与源码两种运行方式，附 CLI 与浏览器/Node 客户端。
+ORBIT（Open Retrieval-Based Inference Toolkit）是 Apache 2.0 的自托管 AI 网关，将数据库、文档、API 接入统一适配器，通过 OpenAI 兼容端点提供 RAG 问答、多模态文档对话、MCP 工具调用与 A2A Agent 协调。内置管理面板（API key、用户、SSO、审计日志、配额、PII 检测），无付费层。提供五种 Docker 镜像：Ollama 本地推理版免 API key，另支持 OpenAI/Gemini/OpenRouter/Cohere 云端模型，支持气隙部署。存储后端可选 SQLite/PostgreSQL/MongoDB。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ ORBIT（Open Retrieval-Based Inference Toolkit）是自托管的 AI 网关，将
 
 ## 能力要点
 
-- OpenAI 兼容端点统一接入本地或托管模型，支持 provider fallback 与自动模型选择
-- YAML adapter 连接文件、SQL、NoSQL、向量库与 API，含混合检索与重排序
-- MCP 工具调用（含 OAuth 登录服务器）、A2A 多 agent 协调
-- 内置 SSO、角色权限、PII 检测、审计日志与成本估算的管理 UI
+- OpenAI 兼容端点统一接入本地或托管模型，支持 provider 回退与自动选模
+- YAML 适配器接入 SQL/NoSQL/向量库/API，带混合检索与重排
+- MCP 工具调用、A2A 协调与技能路由的 Agent 托管
+- 管理面板内置 SSO、RBAC、PII 检测、配额与审计日志
 
 ## 适用场景
 
-- 在内网/离线环境用自己的数据搭私有 RAG 问答
-- 用自然语言查询 SQL 与 NoSQL 数据库
-- 统一管理多个模型 provider 并接入 MCP 工具
-- 搭建需 API key、配额与审计的团队内部 AI 服务
+- 在自己的基础设施上对私有数据库和文档做自然语言问答
+- 需要 API key 管理、SSO 与审计日志的自托管 LLM 网关
+- 通过 MCP 工具和 A2A 构建可执行操作的 Agent
+- 气隙环境用本地模型部署 AI 服务
 
 ## 场景标签
 
-`RAG` `模型网关` `数据分析` `多智能体` · 领域:Agent 开发
+`RAG` `数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10:  Self-hosted AI gateway for RAG, agents, and natural-language data access. Works with local or hosted models.
 > L245: An AI gateway, retrieval engine, and agent host in one Apache 2.0 project, with no gated features.
-> L29:  Production-ready from day one: monitoring, API keys, users, audit logs, and MCP tools in one admin UI, with no pai
+> L250: |**Your choice of models**|Use local or hosted models through one OpenAI-compatible API, with provider fallbacks. 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `e91fa2fe64a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cbca09f800d0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 895 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/hevnsnt/CVEngine) · [官网](https://cvengine.live) · 个人维护
 
-**自托管外部攻击面评估平台：持续发现资产并验证漏洞**
+**给安全团队的自托管外部攻击面评估与漏洞验证平台**
 
-cvENGINE 是一个自托管的外部攻击面与漏洞评估平台：输入域名后持续发现暴露的子域名、地址与证书，形成可搜索的 Shodan 风格资产清单，并用开源扫描器对每个主机做评估。核心机制包括：每 30 分钟至每小时读取 CISA KEV、EPSS 等 CVE 源并匹配到主机版本；Sentinel 节点用只读检查复现 CVE 匹配并保留证据；可选 AI 用于起草检测模板与分诊/复核发现，AI 功能默认关闭且可自选模型提供商。通过 Docker Compose 自托管，另提供付费托管选项。
+自托管的外部攻击面与漏洞评估平台（GPL-3.0，Docker Compose 部署）：输入域名后持续发现暴露的子域名、地址与证书，形成 Shodan 式资产清单；用内置及远程 Sentinel 上的行业扫描器评估每个主机，并全天候读取 CVE 订阅源，将新 CVE 与主机版本匹配后在 Sentinel 上以只读检查复现并留存证据。AI 部分（默认关闭）：起草 Nuclei 模板、复核误报，需自备 Anthropic/OpenAI/OpenRouter key 或本地模型；无模型时发现、扫描、匹配、验证功能仍可用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ cvENGINE 是一个自托管的外部攻击面与漏洞评估平台：输入域�
 
 ## 能力要点
 
-- 持续发现暴露资产并建立 Shodan 风格可搜索清单
-- CVE 源监测匹配主机版本，Sentinel 只读复现并提供证据
-- AI 分诊/复核默认关闭，主机名脱敏且本地模型不出网
-- 密钥清单（Kingfisher/TruffleHog）在线验证并支持 SARIF/JSON 导出
+- 持续资产发现 + Shodan 式搜索清单，变更记录到时间线
+- CVE 订阅源监控（CISA KEV、EPSS 等）与版本范围匹配
+- Sentinel 只读检查复现 CVE 匹配并保留证据
+- AI 误报复核与 AI 起草检查（默认关闭，本地模型可不出网）
 
 ## 适用场景
 
-- 管理公司域名暴露的子域名、端口与服务清单
-- 新 CVE 公布后验证哪些主机实际受影响
-- 用 AI 复核降低漏洞误报数量
-- 在私有网络中放置 Sentinel 扫描内部资产
+- 持续盘点组织暴露在互联网上的资产
+- 新 CVE 公布后核验哪些主机实际受影响
+- 减少漏洞扫描的误报并留存复现证据
 
 ## 场景标签
 
@@ -38,8 +37,8 @@ cvENGINE 是一个自托管的外部攻击面与漏洞评估平台：输入域�
 
 ## 证据(README 行号)
 
-> L49: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
 > L31: **Bring your own AI:** Anthropic, OpenAI or OpenRouter on your own key, or fully local with Ollama, LM Studio or vL
+> L49: cvENGINE is a self-hosted external attack surface and vulnerability assessment platform. Give it your domains and i
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `5d18feaeb5da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db7d19f8cfac` · [字段定义](../../DATASET.md)*

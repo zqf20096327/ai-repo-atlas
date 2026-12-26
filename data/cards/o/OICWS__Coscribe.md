@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
 
-**面向非技术用户的本地 Office 办公 AI 助手**
+**面向非技术用户的本地 Office 文档代理助手**
 
-运行在用户 PC 上的办公助手：可创建、编辑、校验 .docx/.xlsx/.pptx 与 PDF 文件，支持本地模型（Ollama/LM Studio）或托管 API 两种推理方式，并自带浏览器面板、定时工作流、审计日志与多档权限模式。内置只读校验器逐页检查生成结果，公共基准分数在 README 中列出。Windows 提供便携版桌面应用，也提供 MCP 服务器供其他 agent 调用，后端 Python + React，前端 npm 构建。
+Windows 桌面应用（可源码运行 web UI），以 agent 工作流创建、编辑并校验 .docx/.xlsx/.pptx 与 PDF：生成原生图表、公式、批注，并由只读 reviewer 子代理核对产出。支持托管 API 或本地模型推理，附带可控浏览器、可定时/事件触发的工作流、Artifacts 面板与审计日志。另提供独立 MCP 服务器供其他 agent 调用文档能力。以 MIT 许可发布，基准分数在 README 中随测量方法一并公布。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 生成原生 .docx/.xlsx/.pptx（原生图表、公式、修订与批注），并逐页渲染自检
-- MCP 独立服务器可供其他 agent 读写 PDF/PPT 并校验 Dashboard 来源
-- 支持本地模型（Ollama/LM Studio）或多家托管 API，一键测试模型
-- 工作流可按计划/文件到达/事件触发，每轮运行输出报告
+- 创建真实 .docx/.xlsx/.pptx，含图表、公式、修订与批注
+- 只读 reviewer 检查文档与脚本实际返回是否一致
+- 支持托管 API 与 Ollama/LM Studio 本地模型
+- 独立 MCP 服务器使其他 agent 可读 PDF、校验与生成 PPT
 
 ## 适用场景
 
-- 让 AI 帮我制作和修改 Word/Excel/PPT 办公文档
-- 把重复的办公室流程保存为定时自动工作流
-- 在不上传数据的前提下用本地模型处理公司文件
+- 让 AI 直接产出并自检 Word/Excel/PPT 文档
+- 把重复性办公流程保存为定时或事件触发的工作流
+- 通过浏览器面板让 AI 代为填表、整理文件并保存 CSV
+- 让 Claude Code/Codex 等其他 agent 调用文档生成与校验能力
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`工作流自动化` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5:  A local assistant for office work that checks what it makes.
-> L44: 3. The optional tour ends in **Settings › Providers**. Add a hosted provider with its API key
 > L96:  🔌 Your models
+> L69: The standalone Coscribe MCP server lets other
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `2b4baf4cc77e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ab33f650cee7` · [字段定义](../../DATASET.md)*

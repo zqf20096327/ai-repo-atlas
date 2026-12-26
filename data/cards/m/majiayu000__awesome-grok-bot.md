@@ -2,9 +2,9 @@
 
 ⭐ 230 · JavaScript · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/majiayu000/awesome-grok-bot) · [官网](https://majiayu000.github.io/awesome-grok-bot/) · 个人维护 · 中文 README
 
-**Grok Bot 公开分享页的双语可检索目录（8964 条）**
+**面向 Grok Bot 用户的公开分享页可检索目录**
 
-社区维护的非官方目录，索引 x.ai/bot 的公开 live share 页面：用户在目录中查找条目，到 x.ai 打开并 Add 到自己的 Grok Bot。share 是配方而非克隆，复制名称、技能、流程与工作记忆，不复制机器、文件、登录凭据与 API key。条目按 Coding、Inbox、Research、Content 等九类工作分组，提供 featured shelf 精选与双语指南，附真实使用案例与第三方链接；标注 verified 为维护者独立标记，且注明可达不等于安全。
+由社区维护的非官方双语目录，索引 x.ai/bot 公开的 live share 页面（快照 9002 条、0 条 verified），用户在 x.ai 上打开分享并 Add 到自己的 Grok Bot。share 被定义为 recipe：复制名称、技能、例程与工作流记忆，不含个人记忆、API key、自定义 MCP/脚本。条目按 Coding、Research、Personal admin 等 8 类工作分组，提供 catalog.json 与可过滤检索站点，另有 field cases 与每日新增记录。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 索引 8964 条公开 x.ai/bot live share（0 verified / 8964 listed）
-- 按九类工作分组的分类浏览与可检索站点（filter by category + shelf）
-- share=recipe 机制说明：不含个人凭据、文件与内部记忆
-- 附真实使用案例（field cases）与多 bot 团队配置的公开记录
+- 9,002 条公开 share 页目录，按 8 类工作分组并可在线过滤
+- 双语（英文/中文）说明与收录条目
+- share=recipe 机制说明：Add 后需自行重连插件与密钥
+- 维护每日可达性检查日志与 exclusions 清单
 
 ## 适用场景
 
-- 想给 Grok Bot 添加现成 bot 时查找合适的 share 页
-- 按工作类型（邮件/研究/内容/财务）浏览他人配置的 bot
-- 参考多 bot 协作配置的公开案例搭建自己的 bot 团队
+- 找一个现成的 Grok Bot 分享页直接 Add 到自己的账号
+- 按 Coding、记账、求职等任务类型浏览机器人模板
+- 参考他人的多 Bot 协作 roster 案例（field cases）
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L15: Catalog snapshot · 2026-12-24 · **0 verified / 8964 listed**
 > L19: Grok Bot is an always-on AI teammate on a shared cloud computer. This bilingual catalog indexes public **live share
-> L23: ## Contents
+> L21: > Unofficial, community-maintained catalog. Not affiliated with or endorsed by xAI. Grok is a trademark of xAI.
+> L74: The full list is below, grouped by job. Field cases and gotchas sit above the wall of links.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bc0bae5b55f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b0492dd704d9` · [字段定义](../../DATASET.md)*

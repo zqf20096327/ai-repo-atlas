@@ -2,9 +2,9 @@
 
 ⭐ 91 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HermeticOrmus/claude-code-game-development) · [官网](https://ormus.solutions) · 个人维护
 
-**面向 Claude Code 的游戏开发插件市场与教程仓库（87 插件+80 章手册）**
+**面向游戏开发者的 Claude Code 插件市场与教程集**
 
-为 Claude Code 提供可安装插件的游戏开发资源仓库：87 个插件中 22 个面向游戏（Godot、Unity、Unreal、渲染、AI、netcode、playtesting、shipping 等），另含 65 个通用开发插件，来自 LibreGameDev 的 20 个游戏插件与可选 hooks（会话启动引擎检测、密钥操作确认）。配套 80 章、约 18 万字的游戏开发文档与 meta-prompting 工具集。通过 Claude Code 的 /plugin 命令或 setup.sh 安装，setup.sh 需要 claude CLI 与 jq；插件也可在 Grok Build 中加载，其中 libre-gamedev-hooks 未在真实 Grok 会话中验证。
+为 Claude Code 用户提供游戏开发辅助资源的仓库：提供 88 个可安装插件（其中 23 个面向游戏开发，覆盖 Godot、Unity、Unreal、着色器、音频、多人网络等），含 169 个 agents、91 个命令和 82 个 skills，并附带 67 章约 18 万字的手册与示例 prompt。通过 Claude Code 的 plugin marketplace 命令安装，也提供 setup.sh 脚本（依赖 claude CLI 和 jq），并兼容 Grok Build 加载同一批插件文件夹。MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 87 个可安装插件，其中 22 个为游戏开发插件（Godot/Unity/Unreal/netcode 等）
-- 80 章约 18 万字游戏开发文档与 meta-prompting 框架
-- 支持 Claude Code 插件市场命令与 setup.sh 批量安装
-- 插件兼容 Grok Build 加载
+- 88 个 Claude Code 插件，其中 23 个面向游戏开发（Godot/Unity/Unreal 等）
+- 169 个 agents、91 个命令、82 个 skills
+- 67 章约 18 万字游戏开发手册与可复用 prompt 及元提示框架 tools/
+- 支持 Claude Code 与 Grok Build 两种加载方式
 
 ## 适用场景
 
-- 在 Claude Code 中获得 Godot/Unity/Unreal 等游戏开发插件能力
-- 按 80 章手册学习用自然语言提示开发完整游戏
-- 从零开始用一个提示在 10 分钟内构建 Pong 等示例游戏
+- 为 Godot/Unity/Unreal 项目安装现成的 Claude Code 插件与命令
+- 按手册学习用自然语言 prompt 进行游戏开发流程
+- 搭建多人网络、物理、寻路等游戏系统时参考生产模式文档
 
 ## 场景标签
 
-`教程课程` `提示工程` · 领域:Agent 开发
+`编码 Agent` `教程课程` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L67: 1. **Installable Claude Code Plugins**: 87 plugins, 22 of them for game development (Godot, Unity, Unreal, renderin
-> L169: /plugin marketplace add HermeticOrmus/claude-code-game-development
-> L186: ### Install in Grok Build
+> L13: 88 Claude Code plugins, 23 of them for game development (Godot, Unity, Unreal, shaders, audio, multiplayer and more
+> L84: 1. **Installable Claude Code Plugins**: 88 plugins, 23 of them for game development (Godot, Unity, Unreal, renderin
+> L186: /plugin marketplace add HermeticOrmus/claude-code-game-development
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-24 · 置信度 high · 依据 README sha `f83ae4766c3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b5b97d9dc12c` · [字段定义](../../DATASET.md)*

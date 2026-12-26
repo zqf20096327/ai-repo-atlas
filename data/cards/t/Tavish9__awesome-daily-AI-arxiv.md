@@ -2,9 +2,9 @@
 
 ⭐ 129 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tavish9/awesome-daily-AI-arxiv) · 个人维护
 
-**按日更新的 AI 研究论文摘要聚合清单（arXiv）**
+**每日 AI arXiv 论文摘要清单：按类目浏览当天论文**
 
-通过 arXiv API 定期抓取并按类别整理 AI/NLP/CV/ML/Robotics 领域论文，以 Markdown 页面按日归档，包含论文标题、作者、摘要与 arXiv 编号，并设有当日热门主题（Benchmark、LLM、3D 重建、Diffusion 等）与活跃平台板块。仓库维护累计收录取决统计（如 CV 224 篇、ML 171 篇），按 UTC 时间表自动更新。内容为已发表论文信息的汇编，不提供运行代码或安装流程。
+以 GitHub 仓库形式每日更新的 AI 研究论文摘要（digest）：通过 arXiv API 抓取论文，按 AI/NLP/CV/ML/Robotics 等类目组织归档，每日 UTC 02:00 定时更新；条目包含标题、作者、arXiv 编号与摘要全文，并提供 Hot Topic 标签（Benchmark/LLM/Diffusion 等）与 Full Archive 分类计数导航。面向需要跟踪 AI 研究动态的读者，README 中未包含安装或运行说明，仅以列表形式呈现内容。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按日定时更新的多领域论文归档（AI/NLP/CV/ML/Robotics）
-- 按 arXiv 类别组织并提供论文计数统计
-- 每条论文条目含标题、作者、摘要与 arXiv 编号
-- 维护热门主题与活跃平台导航板块
+- 每日定时更新（UTC 02:00）基于 arXiv API 抓取
+- 按 AI/NLP/CV/ML/Robotics 六类组织归档并附计数
+- 条目含标题、作者、arXiv 编号与摘要全文
+- 提供 Hot Topic 标签（LLM/Diffusion/MLLM 等）导航
 
 ## 适用场景
 
-- 每日浏览 AI 各方向新发布的论文摘要
-- 跟踪 LLM、Diffusion、具身智能等热门研究方向
-- 按类别检索已归档的 arXiv 论文线索
+- 每天快速浏览 AI 领域新发表的论文摘要
+- 按感兴趣的研究方向查看对应类目归档
+- 获取某篇论文的 arXiv 编号以便跳转阅读
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # 🚀 Daily AI arXiv Digest
 > L29: ## 📌 Full Archive
-> L40: ### Artificial Intelligence 🧠
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c6f09ae9ef6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5e0e2423f07d` · [字段定义](../../DATASET.md)*

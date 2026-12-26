@@ -2,9 +2,9 @@
 
 ⭐ 768 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/addsumtech/slides_maker) · [官网](https://slides.addsumtech.com/) · 组织维护 · 中文 README
 
-**在 AI 助手中将论文/代码/文档生成为可编辑 PPTX 的技能**
+**在 Claude Code/Codex 中生成可编辑 PPTX 的技能**
 
-slide-maker 是一个运行于支持 skills 的 AI 助手（Claude Code、Codex 等）的开源技能：输入论文、仓库、文档或主题，经访谈、内容规划、美术指导、构建、渲染与检查的多角色流水线生成可在 PowerPoint 中编辑的原生 PPTX。内置 30 套模板（各含两套配色与七种页型），支持 16:9、4:3、1:1、3:4、9:16、A4 等画幅，输出含逐页演讲者备注、点击构建动画、PDF 与浏览器预览，并提供 fast/standard/thorough/none 四档独立评审。运行消耗用户已有的 AI 订阅或 API 额度，MIT 许可。
+以 AI 助手技能形式分发：用户在 Claude Code 或 Codex 中给出论文、代码仓库、文档或主题，技能规划大纲、提供四套真实渲染的设计方向供选择，再逐页构建原生可编辑的 PPTX（文本框、形状、图表数值可改），并输出 PDF、浏览器预览与演讲者备注。内置 30 套模板与示例成品库；构建后有确定性检查（溢出、重叠、字体、对比度、数字溯源）与独立评审回合（fast/standard/thorough 三级）。运行消耗用户已有的 AI 订阅或 API 额度。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ slide-maker 是一个运行于支持 skills 的 AI 助手（Claude Code、Codex 
 
 ## 能力要点
 
-- 多 agent 流水线：内容规划、美术指导、构建与独立 critic 循环至一致同意
-- 生成原生可编辑 PPTX：真实文本框、形状与图表对象而非截图
-- 对已构建文件做确定性检查：溢出、重叠、字体、对比度与数字溯源
-- 30 套模板、6 种画幅、本地存储的记忆文件（memory.py）复用偏好
+- 生成原生可编辑 PPTX：文本、形状与图表数值可在 PowerPoint 中修改
+- 30 套模板（每套两配色、七类页面）及 30 个成品示例 deck
+- 构建后确定性检查加独立 critic 评审循环（三级 review 档位）
+- 本地记忆机制：memory.py recall/forget 管理用户偏好
 
 ## 适用场景
 
-- 把论文转成实验室组会演讲的 PPT
-- 为课堂或培训快速生成课件
-- 为融资路演准备演示文稿并通过 thorough 评审
-- 把公司品牌规范提取为可复用的设计偏好
+- 把论文转成组会或学术报告演讲稿
+- 为代码仓库生成面向新成员的架构介绍演示
+- 用公司自有 PPTX 作为模板批量产出汇报材料
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L16: slide-maker is an open-source AI skill for creating editable presentations. It runs in AI assistants that support s
-> L194: 5. View and review. See the first render, then choose the review tier. Independent reviewers check content and des
+> L12: slide-maker is an open-source skill for the AI assistant you already use. Give it a paper, a repository, a document
+> L190: |Any agent runtime|Claude Code, Codex and other agents run the same scripts; Codex runs get an extra delivery gate
+> L166: The skill is free. Running it uses your AI subscription or API credits; slide count, source length, image generati
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `fa8a844ac673` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c43132bdca51` · [字段定义](../../DATASET.md)*

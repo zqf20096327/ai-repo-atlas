@@ -2,9 +2,9 @@
 
 ⭐ 538 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**AI agent 平台：自主跑完渗透测试并生成报告**
+**授权渗透测试的自主 LLM agent 平台：跑完测试并出报告**
 
-REDCELL 以 LLM agent 团队执行渗透测试：orchestrator 制定计划并分派目标给 executor agent，后者在 Kali 容器内通过 docker exec 运行 nmap、nuclei、Metasploit 等真实工具并记录发现。操作者通过聊天控制台观看并干预全过程，包括 agent 浏览器、reverse shell 终端与活动流。模型经 LiteLLM 可插拔，每次运行有检查点可续跑，报告支持 PDF/JSON/SARIF 导出。仅限授权测试用途，部署依赖 Docker。
+REDCELL 由一组 LLM agent 执行渗透测试：orchestrator 通过 LangGraph plan/act 循环规划任务，executor agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具并记录 findings。用户通过 operator console 以聊天驱动和干预运行过程，可实时观看 agent 浏览器与 reverse shell 终端，最后导出 PDF/JSON/SARIF 报告。模型经 LiteLLM 可插拔，支持本地或远程执行服务器、代码审计会话、技术 playbook 编辑与 findings 分诊。仅供授权测试使用。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ REDCELL 以 LLM agent 团队执行渗透测试：orchestrator 制定计划并分
 
 ## 能力要点
 
-- LangGraph plan/act 循环驱动多 agent 渗透测试执行
-- 经 LiteLLM 可接入 OpenAI、Anthropic、DeepSeek、本地 Ollama 等
-- 工具级限制闸门：read-only/no exploitation 在工具层强制执行
-- 导出 PDF、JSON、SARIF 报告
+- LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 执行 shell 工具
+- 模型经 LiteLLM 可插拔，支持本地 Ollama 或多家云服务
+- 结构化工具将扫描输出直接解析进攻击面与 findings
+- 报告导出 PDF + JSON + SARIF，含执行摘要与修复优先级
 
 ## 适用场景
 
-- 对自己拥有或有书面授权的系统做自动化渗透测试
-- 对公开或本地代码库做源码安全审查
-- 用 DVWA/Juice Shop 等本地靶场练习
+- 对自己拥有或获书面授权的系统做自动化渗透测试
+- 对公开 git 仓库或本地代码做安全审计并定位到行
+- 用内置 DVWA/Juice Shop/WebGoat 练习靶场做研究学习
 
 ## 场景标签
 
-`多智能体` `网络安全` · 领域:Agent 开发
+`网络安全` `多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3:  AI agents that run a penetration test end to end and write the report.
 > L32: REDCELL runs a team of LLM agents through a pentest. An orchestrator plans the engagement and hands objectives to e
+> L38: - **Multi-agent engine.** A LangGraph plan/act loop. The orchestrator delegates objectives to executor agents that 
+> L34: Models are pluggable through LiteLLM, so you can point it at OpenAI, Anthropic, Google, GLM, DeepSeek, Kimi, a loca
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `27c0668c3a39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1bd7aa67082e` · [字段定义](../../DATASET.md)*

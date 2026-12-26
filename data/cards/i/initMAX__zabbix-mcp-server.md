@@ -2,9 +2,9 @@
 
 ⭐ 268 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/initMAX/zabbix-mcp-server) · [官网](https://www.initmax.com) · 组织维护
 
-**把 Zabbix API 暴露为 256 个 MCP 工具的服务器**
+**把 Zabbix API 全量暴露为 MCP 工具的服务器，供 AI 客户端调用**
 
-initMAX 维护的独立 HTTP 服务，通过 Model Context Protocol 将全部 Zabbix API（68 个 API 组、241 个工具）及 15 个扩展工具暴露给 AI 客户端，支持 Zabbix 5.0–8.0 与多实例连接。管理门户提供令牌、用户、服务器与审计管理，支持 OAuth 2.1/bearer 认证、只读模式、速率限制、PDF 报告、Prometheus 指标与 OpenTelemetry 导出。通过 install.sh 安装为 systemd 服务或用户模式运行，支持 Docker 部署，运行需 Linux 与 Python 3.10+。
+initMAX 维护的 MCP 服务器，将 Zabbix API（5.0–8.0）的全部 68 个 API 组封装为 241 个工具，另加 15 个扩展工具（预关联视图、PNG 图表导出、z-score 异常检测、线性回归容量预测、PDF 报告、两步写确认等）。以独立 HTTP 服务运行，支持多 Zabbix 实例、多令牌鉴权（OAuth 2.1/bearer）、只读模式、速率限制、工具过滤以控制 LLM 上下文占用，以及 9090 端口的管理门户（含为 20 个 AI 客户端生成配置的向导）。Linux 上通过安装脚本部署 systemd 服务，另有无 root 的用户级安装与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@ initMAX 维护的独立 HTTP 服务，通过 Model Context Protocol 将全部 Za
 
 ## 能力要点
 
-- 覆盖 68 个 Zabbix API 组（241 工具）加 15 个扩展工具
-- 管理门户（端口 9090）含面向 20 个 AI 客户端的 MCP 配置向导
-- 多令牌认证、作用域、IP 限制与按客户端速率限制
-- 工具过滤与紧凑输出模式以控制 LLM 上下文占用
+- 覆盖 68 个 Zabbix API 组共 241 个工具，另含 15 个扩展工具
+- 多服务器、多令牌鉴权与按 token/按服务器的只读写保护
+- 工具过滤与紧凑输出模式以降低 LLM 上下文占用
+- 管理门户含 Client MCP Wizard，为 20 个 AI 客户端生成配置片段
 
 ## 适用场景
 
-- 用 Claude/VS Code 等 AI 客户端查询主机、确认事件、管理模板
-- 运维团队将 Zabbix 监控操作接入 AI 助手工作流
-- 多套 Zabbix 环境（生产/预发）统一通过一个 MCP 服务器接入
+- 让 AI 助手查询主机状态、确认事件、管理 Zabbix 模板
+- 生产/测试多套 Zabbix 实例的统一 AI 接入网关
+- 运维场景下用自然语言生成 PDF 监控报告
+- 对写操作需二次确认与审计的场景接入 AI 工具
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+ · 领域:IT 运维/监控工具集成
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `814e2b33a467` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5e5206f7c395` · [字段定义](../../DATASET.md)*

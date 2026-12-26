@@ -2,9 +2,9 @@
 
 ⭐ 678 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mario-andreschak/FLUJO) · [官网](https://try.flujo.com.co) · 个人维护
 
-**本地优先的可视化 AI Agent 构建与自动化工作台**
+**本地优先的可视化 AI agent 工作台：连接模型与工具，编排自动化**
 
-FLUJO 是一个开源的本地优先 AI 工作区（Next.js+React，MIT 许可）：保存模型与应用连接后，以纯语言步骤或可视化图形构建可复用 agent，支持分支、循环、子流程与多 agent 交接；通过 MCP 协议接入文件、浏览器、API 等工具，内置可视化调试器、断点与工具审批；支持定时、Webhook、文件变化等触发方式的自动化运行，并提供 OpenAI 兼容 API 与 MCP 传输供外部客户端调用。工作区存储在本机，支持 Windows/macOS/Linux 桌面应用与浏览器运行方式。
+FLUJO 是一个开源、本地优先的 AI 工作空间：用户保存模型与应用（MCP 服务器）连接后，用自然语言步骤列表或可视化节点图构建可复用的 agent，支持分支、循环、子流与多 agent 交接。提供聊天调试（断点、单步执行、工具审批）、定时/事件触发的自动化、多 agent 会议（实验性）与带记忆的 agent。工作区存储在本地，通过 OpenAI 兼容 API 与 MCP 传输对外暴露流程供 Cline、Cursor 等客户端复用。提供桌面安装包与浏览器运行方式，服务器需保持运行。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ FLUJO 是一个开源的本地优先 AI 工作区（Next.js+React，MIT 许可�
 
 ## 能力要点
 
-- 可视化图形化 Agent 构建器：Easy 纯语言模式与 Expert 节点图模式
-- MCP 原生连接：工具浏览、调用前检查、本地 MCP 代理复用
-- 多种自动化触发器：定时、Webhook、文件变化、工具轮询、网页变化
-- 可视化调试器：断点、单步执行、上下文窗口计量与工具审批
+- 图形化 agent 编排：列表/地图双视图、分支、循环、子流与 handoff 工具
+- MCP 原生应用连接：GitHub 链接/地址/命令自动识别安装，带工具检查器
+- 可视化调试器：断点、单步执行、状态检查与可选工具审批
+- 多种触发方式的自动化：定时、文件变化、MCP 事件、网页变化、agent 链
 
 ## 适用场景
 
-- 以图形方式搭建多步骤、带分支与循环的 AI agent 工作流
-- 为定时报告、文件处理等任务设置自动化触发
-- 通过 MCP 让 agent 访问本地文件、浏览器与外部 API
-- 通过 OpenAI 兼容端点把 agent 暴露给 Cline、Cursor 等客户端
+- 把常用模型和工具组合成可复用的 agent，在聊天、定时任务和外部调用中复用
+- 通过 MCP 给 agent 接入文件、浏览器与 API 工具，运行前逐一试用
+- 搭建定时/事件驱动的自动化流程，例如配合 WhatsApp MCP 服务器做自动回复
+- 用可视化调试器逐步排查 agent 流程中每一步的模型输出与工具调用
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: FLUJO is an open-source, local-first AI workspace. Save your model and app connections once, build reusable agents 
 > L60: - **Choose your provider:** OpenAI, Azure OpenAI, Anthropic, Google Gemini, X.ai, OpenRouter, supported subscriptio
-> L99: - **Expert visual mode:** connect Start, AI, connected-app, Static, Subflow and Finish nodes in a graph.
+> L72: Give agents access to files, browsers, APIs and other services through the **Model Context Protocol**.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e358f4795065` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b3b77822cac6` · [字段定义](../../DATASET.md)*

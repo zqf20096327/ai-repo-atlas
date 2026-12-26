@@ -2,9 +2,9 @@
 
 ⭐ 150 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/igorls/comfyui-h3-editor) · [官网](https://igorls.github.io/comfyui-h3-editor/) · 个人维护
 
-**ComfyUI 内的 MiniMax H3 时间线视频编辑器，用分镜文案生成成片**
+**ComfyUI 内的 MiniMax H3 时间线视频编辑器**
 
-作为 ComfyUI 自定义节点运行的时间线视频编辑器：用分镜描述替代手工连线节点图，在本机 GPU 上渲染画面与同步音频，提供时间线剪辑（修剪/分割/变速/裁切）、镜头无缝接续、最高 1920px 的定稿输出与 MP4/Transparent WebM 导出。角色目录支持最多 8 张参考图与语音的复用，另有运动迁移、游戏精灵工作区、视觉 AI 写手与 Agent HTTP API。模型下载约 55 GB；要求 ComfyUI 0.43+，16–24 GB 显存可换用 GGUF 量化权重。
+作为 ComfyUI 自定义节点运行的时间线视频编辑器：用户以文字描述镜头生成视频与同步音频，在本机 GPU 渲染，并进行时间线剪辑（裁剪、拼接、变速、导出 MP4/WebM）。支持最多 8 个参考图的演员目录、30 秒动作迁移、游戏精灵图工作区、15 个内置模型配置（含 GGUF 权重与更小文本编码器）。提供 HTTP API、agent skill 与零依赖 Python 客户端供自动化。需 ComfyUI 0.43+，初始模型约 55 GB。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 分镜文案驱动的完整时间线剪辑与导出（MP4/Transparent WebM）
-- 角色目录 @Name 关联：最多 8 张参考图加语音，跨镜头复用
-- 内置 13 个 H3 checkpoint 档案，支持 GGUF 权重、LoRA 与模型补丁
-- Agent skill 加零依赖 Python 客户端，经 HTTP API 自动化整个编辑器
+- 镜头描述生成视频+同步音频，时间线剪辑并导出 MP4/Transparent WebM
+- 演员目录支持最多 8 张参考图、声音与 @Name 自动关联
+- 15 个内置 H3 模型配置，支持 GGUF 权重与 4B/8B 文本编码器适配 16-24 GB 显存
+- 提供 agent skill、零依赖 Python 客户端与完整 HTTP API
 
 ## 适用场景
 
-- 用文字分镜在本机 GPU 上生成并剪辑短片
-- 把演员表演迁移到新场景或做姿势编排
-- 制作四方向/八方向游戏精灵动画图集
-- 让 Agent 通过 HTTP API 自动批量产出视频
+- 在 ComfyUI 中通过文字描述生成并剪辑带声音的短片
+- 做角色一致的多镜头视频或动作迁移
+- 为游戏制作 4/8 方向精灵动画与图集
+- 通过 HTTP API 让 agent 自动化操作编辑器
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2e400a217b68` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2705344652fb` · [字段定义](../../DATASET.md)*

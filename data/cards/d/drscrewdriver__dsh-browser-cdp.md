@@ -2,9 +2,9 @@
 
 ⭐ 96 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/drscrewdriver/dsh-browser-cdp) · [官网](https://www.npmjs.com/package/dsh-browser-cdp) · 个人维护 · 中文 README
 
-**DSH 插件：让 Agent 通过 CDP 驱动真实浏览器并实时可见**
+**DSH 插件：让 Agent 通过 CDP 接入真实浏览器并实时可见可接管**
 
-面向 DeepSeek Harness（DSH）的浏览器插件：内置 ego 兼容 Chromium 运行时，注册 35 个 bcdp_* 结构化工具，支持接入 CDP 端点、本机 ego CLI、Tabbit CLI、Lightpanda、obscura、Moli 等连接目标。附带实时观察前端，支持 SSE 推流/截图、鼠标点击滚动回传、点选元素引用进对话输入框、登录 cookie 按域名导入与落盘持久化。工具按活动批次解锁以压缩 schema 占用。提供 GitHub 直装与本地 tarball 安装途径。
+面向 DeepSeek Harness（DSH）的插件，以 35 个结构化 bcdp_* 工具驱动 Chrome/Edge/Brave/ego-lite/Tabbit/Lightpanda 等浏览器，支持远程目标附着与激活、实时视频/截图回传（CDP JPEG / FFmpeg H.264 双后端）、监控窗鼠标直接操作、点选元素引用进对话输入框、验证码检测与下载捕获，并提供登录态按域名导入与磁盘持久化 Profile。仅常驻 bcdp_help 入口，其余工具按活动批次解锁以减少 schema token 占用。安装方式为 dsh plugin GitHub 直装或 dshx 本地 tarball/git URL；宿主 DSH 版本窗口 >=0.1.0-rc.2 <0.4.0-0，Node ≥22。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 35 个 bcdp_* 工具按活动批次解锁，常驻仅 bcdp_help
-- 实时观察窗支持直接点击/滚动/中文输入与元素点选引用
-- bcdp_login_import 按域名导入系统浏览器登录 cookie，磁盘持久化 Profile
-- 支持 CDP 端点/ego CLI/Tabbit CLI/Lightpanda/obscura/Moli 六类连接目标
+- 35 个 bcdp_* 工具驱动浏览器，仅常驻 bcdp_help（504 字符）其余按批次解锁
+- 实时观察窗：SSE 推流 + 点击/滚动/中文输入直操，点选元素以 @"picks/*.json" 引用进输入框
+- 登录态按域名导入（兼容 Chrome 127+ App-Bound Encryption）并跨重启持久化
+- 支持 CDP 端点、本机 ego CLI、Tabbit CLI、Lightpanda 四类连接目标，有序优先级
 
 ## 适用场景
 
-- 让 Agent 登录学术站点翻页抓取文献与 PDF
-- Agent 填表遇验证码时人工接管后交还
-- 用 Agent 做产品 QA / 冒烟测试并回看操作轨迹
-- 观察并接手 Agent 对 DSH 自身界面的操作
+- 让 Agent 登录知网/谷歌学术翻页抓取文献，观察窗内全程可见并随时接管
+- Agent 填表卡在验证码时，人工在监控窗接管点击后交还
+- 让 Agent 对自家产品做 QA/冒烟测试并回看历史轨迹
+- 观察 Agent 操作 DSH 自身界面（会话/设置管理）
 
 ## 场景标签
 
-`浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `科研工具` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `2ca54e71367b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `89e6f501d53a` · [字段定义](../../DATASET.md)*

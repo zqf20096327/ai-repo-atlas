@@ -2,9 +2,9 @@
 
 ⭐ 130 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/BedtimeNewsStudio/BedtimeNews-Agent) · [官网](https://bedtime.blog) · 组织维护 · 中文 README
 
-**睡前消息节目文稿知识库：RAG 问答与站内阅读网站**
+**面向睡前消息观众的节目文稿知识库与问答 Agent 网站**
 
-马前卒工作室睡前消息节目文稿的知识库应用：以 LangGraph 构建 Agentic RAG 服务，索引另一仓库维护的文稿原文，提供聊天问答与站内文稿浏览。机制包括自动查询路由、语义搜索、LLM 相关性评分、Markdown 引用与引用修复；文档索引以不可变快照发布，Agent 可在 15 秒内无重启切换，支持蓝绿部署零停机升级。整栈通过 Docker Compose 部署，需自备 OpenAI-compatible 生成与嵌入端点的 API 密钥，仅提供纯 HTTP、TLS 由外部处理。
+睡前消息视频节目文稿的检索问答站点：文稿由另一仓库维护，本仓库负责索引并向智能 RAG（检索增强生成）系统提供问答服务，具备自动查询路由、语义搜索、LLM 相关性评分与 Markdown 引用；索引文稿同时作为站内内容供浏览，引用链接跳转到应用内阅读器。技术栈为 LangGraph + 任意 OpenAI-compatible 端点 + PostgreSQL/pgvector，通过 Docker Compose 部署，支持不可变快照发布、只读角色访问与蓝绿零停机升级。不做 TLS，公网暴露需外部处理。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 基于 LangGraph 的 Agentic RAG：自动路由、语义搜索、LLM 相关性评分
-- 文稿快照不可变发布，Agent 无需重启即可切换并支持回滚
-- 蓝绿部署零停机升级，提供 /healthz 与 /readyz 端点
-- 前端 /robots.txt 声明禁止 ClaudeBot 抓取（响应 De-Claude 运动）
+- 智能 RAG：自动路由、语义搜索、相关性评分与引用修复
+- 索引以不可变快照发布，原子切换、可回滚，Agent 无需重启
+- 蓝绿部署与零停机升级，数据层与应用层分离
+- 站内聊天问答与文稿浏览/阅读器一体
 
 ## 适用场景
 
-- 向睡前消息节目文稿提问并查看引用原文
-- 在站内浏览与检索全部节目文稿
-- 自托管一个带引用溯源的 RAG 问答站点
+- 在线向睡前消息节目内容提问并获得带引用的回答
+- 站内浏览与检索全部节目文稿原文
+- 自托管一套基于节目文稿的知识库问答站点
 
 ## 场景标签
 
-`RAG` `文档问答` · 领域:知识与检索
+`文档问答` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `adef6148c343` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `278b0c3cc64b` · [字段定义](../../DATASET.md)*

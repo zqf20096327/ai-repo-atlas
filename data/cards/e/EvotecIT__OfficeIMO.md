@@ -2,9 +2,9 @@
 
 ⭐ 775 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EvotecIT/OfficeIMO) · [官网](https://officeimo.com/) · 组织维护
 
-**免 COM 的 .NET Office/PDF 文档创建、读取、转换库，供开发者与 AI agent 调用**
+**免 COM 的 .NET Office/PDF 文档创建读取转换库**
 
-一组 MIT 许可、纯托管代码的 .NET 库，用于创建、读取、编辑、转换和提取 Word、Excel、PowerPoint、PDF、Visio、OneNote、电子邮件、电子书等 102 种格式，含 379 条转换路由并输出转换损失报告。不依赖 Microsoft Office、COM 或原生依赖，可在 Windows/macOS/Linux 的应用、服务、容器中运行。提供 NuGet 包、PowerShell 模块（PSWriteOffice）、CLI 工具、MCP server、桌面应用（Windows/Linux）与浏览器端工具。文档读取器可将文件解析为文本、表格、元数据与分块，供索引或 AI 流水线使用；OCR 为可选 provider。
+MIT 许可的 .NET 库集，覆盖 Word、Excel、PowerPoint、PDF、Visio、OneNote、邮件、电子书等 102 种格式与 379 条转换路由，可创建、读取、编辑、转换并提取文档内容，无需 Microsoft Office 或 COM。按格式拆分为独立 NuGet 包，同一引擎以库、PowerShell 模块、CLI、桌面应用与浏览器（WebAssembly）形式提供，并提供 MCP server 供 AI agent 调用；转换返回损失报告，读取器输出带位置的分块文本供索引或 AI 管线使用。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 102 种格式、379 条转换路由，转换报告说明目标格式无法承载的内容
-- 无需 Microsoft Office、COM 或原生依赖，支持 NativeAOT 与 WebAssembly
-- OfficeDocumentReader 输出带来源位置的文本/表格/分块，供检索与 AI 管线使用
-- 以 MCP server 形式向 Claude Code、Codex、VS Code、Cursor 暴露读取、搜索与转换
+- 102 种格式、379 条转换路由，转换返回丢失内容报告并可 Fail 策略中止
+- 无需 Microsoft Office/COM/原生依赖，纯托管代码运行于 Windows/macOS/Linux
+- 提供 MCP server（officeimo mcp serve）供 Claude Code/Codex/VS Code/Cursor 等 agent 调用
+- OfficeDocumentReader 输出文本/表格/元数据/带位置分块，用于检索与 AI 管线，隐藏内容可先标记
 
 ## 适用场景
 
-- 在 .NET 应用中生成带主题样式的 Word/Excel/PowerPoint 报告并另存为 PDF
-- 批量转换文件夹中的文档并检查转换损失
-- 为检索或 AI 流水线把各类文档解析为分块文本
-- 通过 MCP 让编码代理调用文档读取与转换能力
+- 在 .NET 服务或容器里批量生成和转换 Word/Excel/PPT/PDF 文档
+- 为 RAG 或搜索索引批量读取各格式文档并分块
+- 通过 MCP 让 AI agent 读写转换本地文档
+- 在不安装 Office 的 CI 环境中做文档转换与校验
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L9: OfficeIMO creates, edits, reads and converts Word, Excel, PowerPoint and PDF files, plus Visio, Project, Access, Ope
 > L18: |An AI agent|The same tool as an MCP server, with the Document Tools plugin for Claude Code, Codex, VS Code and Cur
-> L79: `OfficeDocumentReader` from OfficeIMO.Reader.All reads any supported format into text, tables, metadata and chunks 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d05386f42156` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5fd60148eddd` · [字段定义](../../DATASET.md)*

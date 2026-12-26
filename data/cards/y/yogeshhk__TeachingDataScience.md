@@ -2,9 +2,9 @@
 
 ⭐ 308 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yogeshhk/TeachingDataScience) · 个人维护
 
-**面向教师与学习者的 AI/数据科学开源 LaTeX 课程讲义**
+**面向教与学的 AI/数据科学 LaTeX 课程讲义与代码合集**
 
-以 LaTeX Beamer 编写的开放课程材料库，覆盖机器学习、深度学习、NLP、生成式 AI、机器学习数学与 Python，按课程（约 40 小时）、工作坊（8-16 小时）、研讨（1-2 小时）三层组织；同一 .tex 源可同时编译为幻灯片与双栏速查表。另附 Code/ 目录下的可运行 Python/notebook 项目（RAG、微调、经典 ML、GNN 等），每个项目带 environment.yml 与 pytest 测试。MIT 许可，内容注明引用来源。
+以 LaTeX Beamer 幻灯片与配套代码形式开源的课程资料库，覆盖机器学习、深度学习、NLP、生成式 AI、ML 数学与 Python，按课程（约40小时）、工作坊（4-16小时）、研讨（1小时）三个层级组织；每份讲义从同一 .tex 源同时编译为幻灯片和两栏速查表；Code/ 目录含 RAG、LangChain、微调等可运行 Python/notebook 项目，各带 conda 环境文件与 pytest 测试。
 
 ## 筛选速览
 
@@ -20,15 +20,16 @@
 
 ## 能力要点
 
-- 三层内容组织：课程/工作坊/研讨，可独立取用
-- 同一 .tex 源同时编译为 Beamer 幻灯片与双栏速查表
-- Code/ 含可运行项目，各带 conda 环境文件与 pytest 测试套件
+- 三级内容结构：完整课程/工作坊/研讨会，按需选择深度
+- 同一 .tex 源编译为 Beamer 幻灯片与两栏速查表两种产出
+- Code/ 目录含 RAG、LangChain、LangGraph、微调等可运行项目，各带 environment.yml 与 pytest 测试
+- CATALOG.md 可由 python LaTeX/make_catalog.py 自动再生成
 
 ## 适用场景
 
-- 我需要完整的数据科学课程讲义来授课
-- 我想要某个主题的短时研讨会幻灯片与速查表
-- 我需要可运行的 RAG/微调示例代码来动手学习
+- 我要备课，直接取用 ML/DL/NLP 主题的讲义幻灯片
+- 我想自学 Python 或机器学习入门
+- 我想跑 RAG、微调等示例项目练手
 
 ## 场景标签
 
@@ -37,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3:  Free, open-source Beamer slide decks and code for Machine Learning, Deep Learning, NLP, Generative AI, Maths for ML
-> L24: - **Courses** (full curriculum, ~1-2 weeks / ~40 hrs): Machine Learning, Deep Learning, Generative AI, Maths for ML
-> L28: Workshops and seminars span far more ground than the courses above: classical ML, linear algebra, LLMs, RAG, LangGr
+> L35: - **Courses** (full curriculum, ~1-2 weeks / ~40 hrs): Machine Learning, Deep Learning, Generative AI, Maths for ML
+> L41: Every seminar/workshop compiles to **both** Beamer slides and two-column printable "cheat sheet" notes from the sam
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `db6ecaf02600` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b3fcb27b5765` · [字段定义](../../DATASET.md)*

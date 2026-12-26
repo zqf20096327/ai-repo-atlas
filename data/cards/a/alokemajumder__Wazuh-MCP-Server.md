@@ -2,9 +2,9 @@
 
 ⭐ 310 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alokemajumder/Wazuh-MCP-Server) · [官网](https://wazuhmcp.alokemajumder.com) · 个人维护
 
-**把 Wazuh SIEM 接入 MCP 客户端的服务器：61 个安全运营工具**
+**让 AI Agent 查询 Wazuh SIEM 并执行安全响应的 MCP 服务器**
 
-面向 Wazuh SIEM 的 MCP 服务器，通过 Streamable HTTP 端点向 Claude、Open WebUI 等 MCP 客户端提供 61 个工具（8 个工具集），覆盖告警检索、漏洞查询与优先级排序、实体时间线、ATT&CK 攻击链分析、合规检查（PCI-DSS/HIPAA/SOX/GDPR/NIST/ISO 27001）及带验证与回滚的主动响应。默认只读，写操作需显式授予 wazuh:write 作用域；支持 OAuth 2.0/PKCE、API key、多集群路由；README 说明本地模型经 vLLM + Open WebUI 组合使用，服务器自身不调用模型。支持 Wazuh 4.8.0–4.14.11 与 5.0.0。
+面向 Wazuh SIEM 的 Model Context Protocol 服务器：通过 Streamable HTTP 端点向 Claude、Open WebUI 等 MCP 客户端提供 61 个工具（含威胁情报共 62 个），覆盖告警查询、漏洞优先级（CISA KEV/EPSS）、合规检查（PCI-DSS、HIPAA、GDPR 等）、实体时间线、MITRE ATT&CK 攻击链排序，以及 14 个带写权限的主动响应工具（隔离/回滚/验证）。默认只读，基于 scope 的访问控制，支持 API key、OAuth 2.0 + PKCE 与 OpenID Connect 登录。要求 Docker Compose v2、Wazuh 4.8.0–4.14.12 或 5.0.0；服务器本身不调用模型，需搭配客户端使用，本地模型可选用 vLLM + Open WebUI 栈。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 61 个工具分 8 个工具集，含告警、漏洞、合规、主动响应
-- 默认只读，14 个写操作需 wazuh:write 作用域
-- 本地模型部署栈（vLLM + Open WebUI），数据不出内网
-- OAuth 2.0 (PKCE) + API key 鉴权与多集群路由
+- 61 个工具分 8 个工具集，另含 10 个引导式 SOC 工作流提示
+- 默认只读；14 个写工具需显式 wazuh:write scope
+- OAuth 2.0 + PKCE / API key / OpenID Connect（Entra ID、Okta、Keycloak 等）认证
+- 提供 vLLM + Open WebUI 本地模型栈，数据不出内网
 
 ## 适用场景
 
-- 让 Claude 或本地 LLM 查询 Wazuh 告警与漏洞数据
-- 通过对话执行主机隔离等主动响应并回滚验证
-- 对 Wazuh 数据做 PCI-DSS/HIPAA/GDPR 等合规检查
-- 气隙环境下用本地模型完成 SOC 告警分诊
+- 让 Claude 或本地模型查询和分诊 Wazuh 告警
+- 对话式执行主机隔离、IP 封禁等主动响应与回滚
+- 生成 PCI-DSS/HIPAA/GDPR 等合规检查与差距分析
+- 离线气隙环境下用本地模型做威胁狩猎
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3: **A Model Context Protocol (MCP) server for the Wazuh SIEM.**
-> L125: The server does not call a model; it only executes tools. To keep SIEM data on-premises, pair it with a local mode
 > L5: Let your Agents or an MCP client — Claude, Open WebUI backed by a local model, or any client that speaks Streamable 
+> L125: The server does not call a model; it only executes tools. To keep SIEM data on-premises, pair it with a local mode
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `60cdb2308986` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `bc067f55a87b` · [字段定义](../../DATASET.md)*

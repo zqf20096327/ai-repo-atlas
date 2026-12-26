@@ -2,9 +2,9 @@
 
 ⭐ 770 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/hanlulong/awesome-ai-for-economists) · [官网](https://openecon.ai) · 组织维护
 
-**面向经济学家的 AI 工具与技能策展清单**
+**面向经济学研究者的 AI 工具与技能策展清单**
 
-由 OpenEcon 团队维护的 awesome 型清单，收录服务于经济学研究、教学与政策分析的 AI 工具、agent 技能、库与资源。按经济数据 MCP 服务器、经济学家 agent 技能（SKILL.md 格式）、Stata/R/MATLAB/Python 编码工具、agent 框架、自主研究 agent、因果推断与计量经济学等章节组织；团队自有条目以粗体标出。附录收录通用 AI 助手与编码 agent，未含安装与运行说明，仅提供条目链接与一句话描述。
+由 OpenEcon 团队维护的清单，收录面向经济学研究、教学与政策分析的 AI 工具、agent 技能、库与资源。内容按 MCP 经济数据服务器、agent 技能、Stata/R/Python 编码工具、因果推断、学术写作、预测、AI 经济学研究等类别组织，并给出按用户身份的入门路径。团队自有项目以粗体标注；清单范围限定对经济学家有特定价值的工具，通用助手与框架放于附录。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 18 个经济数据 MCP 服务器条目（FRED/World Bank/IMF/Eurostat 等）
-- 11 个经济学家 agent 技能，含论文评审、Beamer 幻灯、Stata 参考
-- 覆盖 11 个 LLM agent 框架与自主研究 agent 条目
-- 团队自有项目以粗体标注区分
+- 按研究场景分类收录 MCP 服务器、agent 技能与编码工具
+- 提供按用户身份（新手/Stata-R 用户/政策研究者）的入门导航
+- 标注团队自有项目与第三方技能安装前的安全提示
 
 ## 适用场景
 
-- 为经济学研究寻找可接入 FRED、World Bank 等数据源的 MCP 服务器
-- 给 AI agent 添加论文写作、审稿、幻灯生成等经济学技能
-- 为 Stata/R/MATLAB 配置 AI 编码助手的接入工具
-- 调研因果推断与计量经济学相关 AI 资源
+- 为经济学研究挑选 MCP 数据服务器和 agent 技能
+- 为 Stata/R 工作流接入 AI 编码工具
+- 查找经济学 of AI 的跟踪器与论文
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L6: A curated list of AI tools, agent skills, libraries, and resources for economics research, teaching, and policy anal
-> L30: ## Contents
+> L8: > **Scope:** AI tools and resources with specific value for economists, plus research on the economics of AI. Genera
+> L53: ## MCP Servers for Economic Data
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `d2e93f52534b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `639f48c3c613` · [字段定义](../../DATASET.md)*

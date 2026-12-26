@@ -2,9 +2,9 @@
 
 ⭐ 831 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
-**给网站接入访客自有 AI 账号的 SDK，站点免 API key**
+**让网站 AI 聊天跑在访客自己 AI 账号上的 SDK**
 
-TensorPass 开源的 SDK，让网站的 AI 聊天、可回答的搜索栏或 AI 模式运行在每位访客自己的 ChatGPT、Claude、Gemini、Grok 或 OpenRouter 账户上；站点不承担推理费用、不持有 provider key。机制：浏览器扩展或移动端 App（AI Wallet）在页面注入 window.aiwallet，SDK 经 connect() 获批后把对话流式转发到访客凭据所在 provider，工具调用经站点自己的 MCP 服务器完成。提供 React 组件、Web Components、WordPress 插件与 Claude Code 插件。使用前需在 TensorPass 登录生成站点 key。
+TensorPass 的开源 SDK：站点接入后，AI 聊天/搜索/回答的推理请求由访客自己的 ChatGPT、Claude、Gemini、Grok 或 OpenRouter 账号承担，站点无需持有 provider 密钥、不支付每次回答的费用。请求路径为页面 SDK → AI Wallet（浏览器扩展或 iOS/Android 应用）→ provider，凭据保存在访客钱包内；站点数据与工具以 MCP server 形式暴露，模型经 SDK 调用。提供 React 组件、Web Components、WordPress 插件与 Claude Code 插件，npm 分发，React 19+ 为 React 包的运行要求。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@ TensorPass 开源的 SDK，让网站的 AI 聊天、可回答的搜索栏或 AI 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 访客 BYOK 模式：推理计入访客自己的账户额度，站点无需 provider key
-- 站点数据与工具经 MCP 服务器暴露，由访客的模型调用
-- 四包组成：核心 SDK、React 组件、Web Components 与设计令牌
-- 含 WordPress 插件与 Claude Code 插件
+- 访客账号承担推理成本，站点无需 provider 密钥
+- 凭据保存在 AI Wallet 扩展/应用内，页面经 window.aiwallet 连接
+- 站点数据与工具以 MCP server 暴露，模型经 SDK 回环调用
+- 提供 React、Vue、Next.js、WordPress、Shopify 等栈的接入方式
 
 ## 适用场景
 
-- 给文档站或商店加一个由访客自己账户付费的聊天
-- 做搜索栏或页面级 AI 模式但不想自担 token 成本
-- 把站点内容作为 MCP 工具供访客的模型查询
+- 给文档站或电商站加一个由访客账号付费的 AI 聊天
+- 把站内目录查询、预订查询以 MCP 工具形式交给访客的模型调用
+- 避免自己维护 API key 的速率限制与滥用成本
 
 ## 场景标签
 
- · 领域:LLM 基础设施/前端 SDK
+`聊天机器人` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L79: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
-> L87: AI Connect is for sites that want a chat, a search bar that answers, or an AI mode, without paying for every answer
-> L107: 4. The SDK reads your tool definitions from your MCP server and sends the conversation to the wallet through `chat
+> L87: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
+> L123: The SDK is four packages under the `@tensorpass` scope, plus a demo, three examples, a WordPress plugin and a Clau
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `17df98e16042` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `41bf129cf88e` · [字段定义](../../DATASET.md)*

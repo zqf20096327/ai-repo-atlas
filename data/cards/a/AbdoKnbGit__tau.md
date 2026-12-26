@@ -2,9 +2,9 @@
 
 ⭐ 437 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/AbdoKnbGit/tau) · 个人维护
 
-**面向开发者的自适应编码 Agent CLI，内置 30 家模型适配**
+**终端编码 agent 工具：内置 30 家模型接入与完整 agent 循环**
 
-Tau 是终端中运行的编码 Agent harness：内置完整的 agent 循环（工具、技能、子代理、MCP、LSP、hooks），通过 30 个原生适配器直连各家 provider API，无代理层。提供多会话编排、终端内渲染（Mermaid/LaTeX/图表/图片）、快照与 /rewind 回溯、对话导航器、内置免费 web 搜索、持久 Python kernel 批处理数据，以及手机远程控制与共享会话。通过 npm 安装，需 Node.js 24 LTS（兼容 20.19+/22.12+）、Git、Bash 与 gh。
+以 npm 安装的终端编码 harness：为 30 家模型服务商提供原生 API 适配器（非路由代理），内置工具、技能、子 agent、MCP、LSP 与 hooks 构成的完整 agent 循环，支持多会话编排、快照回滚、会话内回退、终端渲染（Mermaid/LaTeX/图表）、免配置网页搜索与手机远程协作。要求 Node.js 24 LTS（或 20.19+/22.12+）、Git、Bash；可选 Go 编译原生辅助组件。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ Tau 是终端中运行的编码 Agent harness：内置完整的 agent 循环（�
 
 ## 能力要点
 
-- 30 个 provider 原生适配器，直连各家 API 非路由代理
-- --orchestrate 多会话编排，各 worker 独立目录/provider/模型
-- 影子 git 快照与 /rewind 会话内回溯（代码/对话可分别还原）
-- 持久 Python kernel 将批量数据处理压缩为单轮执行
+- 30 家 provider 原生适配器，直连各 provider API
+- --orchestrate 多会话编排，各 worker 可用不同 provider/模型
+- shadow git 快照与 /rewind 会话内回退
+- 持久 Python 内核，将多文件工作流压缩为单轮执行
 
 ## 适用场景
 
-- 在终端中用多个 provider 驱动编码 agent 完成开发任务
-- 用一个编排会话把任务分派给多个并行 worker 会话
-- 通过手机扫码远程查看并批准机器上的 agent 会话
-- 对多文件/CSV 数据做单轮 Python 批处理以减少上下文消耗
+- 在终端用统一 CLI 接入多家模型服务商做编码任务
+- 让多个 agent 会话并行分工并集中监控
+- agent 改坏代码后通过快照或回退恢复状态
+- 通过手机远程查看和推进本机 agent 会话
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `021b28409f13` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5e300df2ef78` · [字段定义](../../DATASET.md)*

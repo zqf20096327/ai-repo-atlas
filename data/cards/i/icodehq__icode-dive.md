@@ -2,44 +2,44 @@
 
 ⭐ 609 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
-**给桌面操作与编码 Agent 的语音优先控制台：说话即执行**
+**语音优先的桌面 computer-use 编排器，向编码代理递交确认后的提示**
 
-开源的语音优先 computer-use harness（Electron 外壳 + Go sidecar）：按住快捷键说话后经 STT 转写，由回合制规划模型驱动观察活动窗口、调用工具、按策略检查每个动作的循环，结果经 TTS 播报，并以本地 JSONL 日志与仅渲染器回放记录全过程。默认接入 MiniMax M4 规划器与 MiniMax STT/TTS，可选 Qwen-Omni-Realtime 或 Gemini Live 实时路径；还可把语音确认后的提示词连同截屏交给 12 种编码 Agent 的无头会话。面向需要在桌面与终端 Agent 间加入语音、审批与审计流程的开发者。
+Electron 外壳加 Go sidecar 的桌面工具：按住快捷键说话，STT 转写语音，回合制规划模型观察活动窗口并驱动工具循环，每个动作按本地策略校验（dry-run/review/auto），TTS 播报结果，全程写入本地 JSONL 审计日志并可回放；也可将语音内容连同截取的活动窗口画面整理为提示，经语音确认后以结构化无头会话递交给 12 个编码代理。安装方式为下载 Windows/macOS/Linux 安装包或源码构建，无遥测、无监听端口。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 回合制 agent loop：STT → 规划器 → 策略门控工具调用 → TTS
-- 目标锚定的 Confirm Pill 审批、dry-run/review/auto 策略与循环防护
-- 本地 JSONL 审计日志与仅渲染器回放，无遥测、无监听端口
-- Orb 把口头指令落地为带截图的提示词并移交 12 种编码 Agent
+- 语音输入→回合制规划→动作校验→TTS 播报的完整 computer-use 循环
+- 活动窗口截图与目标锚定 Confirm Pill 的动作审批机制
+- 本地 JSONL 审计日志与仅渲染层的回放
+- 单一语音入口向 12 个编码代理递交提示与画面
 
 ## 适用场景
 
-- 用语音直接操作桌面并逐条审批副作用动作
-- 对着报错窗口说 fix this error，确认后交给 Claude Code 处理
-- 需要可审计回放的桌面自动化操作记录
+- 用语音指挥桌面操作并逐动作审批
+- 对屏幕上的报错说 fix this 并递交给编码代理修复
+- 需要本地审计记录的桌面自动化
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` `编码 Agent` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8:  iCode Dive is an open-source alternative to OpenAI Skydive: a voice-first computer-use harness that transcribes you
-> L71: - **One voice for coding agents.** The same policy, approvals, journal and replay cover desktop actions and handoff
-> L84: **Status: v0.5.13.** Settings → Model → Voice mode selects between the default **Agent** path — push-to-talk STT (M
+> L99: **Say it. Dive does it.** iCode Dive is an open-source, voice-first computer-use harness: a floating Orb, a transie
+> L42: 2. **Connect a provider.** On first launch, Onboarding asks you to choose a voice mode and connect its model. **Age
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `7e3c0f328f7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1fbdb2401196` · [字段定义](../../DATASET.md)*

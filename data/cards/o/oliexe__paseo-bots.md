@@ -2,9 +2,9 @@
 
 ⭐ 109 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oliexe/paseo-bots) · [官网](https://www.npmjs.com/package/@oliexe/paseo-bots) · 个人维护
 
-**Paseo 的个人 AI bot 插件：配置记忆、例程与团队协作**
+**给 Paseo 加个人 AI 机器人团队：指令、记忆、定时任务与协作**
 
-为 Paseo 宿主应用提供 Bots 功能的插件：每个 bot 可配置指令、模型、权限、`MEMORY.md` 记忆与每日聊天日志，支持 cron/间隔/一次性/webhook 例程、多 bot 团队（Chief of Staff 分派任务）、从 GitHub 导入技能与从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器、通过 Composio 连接 Gmail/Slack/Notion 等应用。安装需 Paseo 0.18.0+ 且已配置 agent provider；例程运行需 `paseo` CLI 在 PATH 上。UI 含简体中文、韩语、西班牙语。
+Paseo 编辑器的一个插件，在其内部提供五个可定制的 bot：为每个 bot 配置指令、模型提供商、审批模式与头像；bot 维护 MEMORY.md 记忆与每日聊天日志，支持 cron/间隔/一次性/webhook 的定时例程，可组队由 Chief of Staff 分派请求。技能库支持从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器；通过 Composio 接入 Gmail、Slack 等 2,000+ 应用。需 Paseo 0.18.0+ 主机并已配置 agent 提供商，例程运行需主机 PATH 中有 paseo CLI。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每个 bot 具备记忆文件、每日日志与 /learn 把任务写成技能
-- cron/间隔/一次性/webhook 例程调度与运行历史管理
-- 多 bot 团队协作，Chief of Staff 接收请求并分派
-- 从 GitHub 导入技能、从 Claude Code/Claude Desktop/Cursor 导入 MCP 服务器
+- 每个 bot 独立的 MEMORY.md 记忆与每日聊天日志
+- Cron/间隔/一次性/本地 webhook 四种例程调度与运行历史管理
+- 团队模式：Chief of Staff 接收请求并分派给其他 bot
+- /learn 将任务做法固化为可复用技能
 
 ## 适用场景
 
-- 在 Paseo 里配置个人助理 bot 处理邮件分诊或研究任务
-- 用定时例程生成每日简报或提醒
-- 把多个 bot 组成团队分派复杂任务
+- 让 bot 定时执行简报、提醒或研究任务
+- 给邮件分类、调研等角色创建专属 bot
+- 把团队请求交给 Chief of Staff 统一分派
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L5: Personal bots for Paseo. Give each bot instructions, a model, memory, skills and tools, then chat with it in Bots or
+> L11: |**Bots**|Instructions, provider and model, host, approval mode and an avatar. Start blank or from a role such as E
 > L40: Requires Paseo **0.18.0 or later** on the host and connected clients, with plugins enabled and an agent provider co
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `05352f1791fb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a6a6d56809bf` · [字段定义](../../DATASET.md)*

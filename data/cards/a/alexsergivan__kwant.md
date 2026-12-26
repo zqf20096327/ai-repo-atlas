@@ -2,15 +2,15 @@
 
 ⭐ 745 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI bot 团队应用：多 bot 协作完成任务**
+**自托管的 AI 机器人团队服务：多 bot 分工协作与审批**
 
-以单个 Rust 二进制（内嵌 React 应用）形式分发的自托管 AI bot 团队工具：多个 bot 通过 @mention 交接工作，Mission board 用卡片追踪任务，任务仅在 kwant 自身运行检查通过后标记 Verified；支持 spaces 隔离、定时 routines、审批卡（git push/付款等风险步骤需确认）与多账号故障切换。运行依赖用户已有的 Claude/Codex/Grok CLI 登录或 Anthropic/OpenAI/xAI API key。提供 Mac/Linux/Windows 桌面应用、服务器二进制与 Docker，AGPL-3.0 开源。
+以单个 Rust 二进制形式自托管的多 bot 协作平台：bot 之间通过 @mention 移交工作，Mission board 以卡片跟踪任务，仅在校验通过后标记 Verified；按空间隔离 bots、账号与例行任务；支持 Claude/Codex/Grok CLI 登录、Anthropic/OpenAI/xAI API key 及自定义兼容服务器多账号回退。风险步骤（git push、支付等）默认弹出审批卡。以 Rust + React 实现，二进制内置 Web 应用，提供 macOS/Linux/Windows(beta) 桌面应用与服务器二进制，无遥测，AGPL-3.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 单 ~50 MB Rust 二进制，内嵌 web 应用，无遥测、无注册
-- 任务仅在 kwant 自行运行检查（如测试/文件检查）后标记 Verified，并保留凭证
-- 每引擎多账号配置与用量耗尽后的优先级切换
-- 风险步骤审批卡机制：付款命令在所有模式下强制确认
+- 多 bot 团队协作：@mention 移交、路由到匹配 bot、团队 lead 汇总
+- 任务 Verified 须通过 kwant 检查、队友复核或用户确认，附证据回执
+- 多引擎多账号管理与用量耗尽自动回退，支持自定义兼容服务器
+- 风险步骤审批机制：支付类操作在所有模式下必须确认
 
 ## 适用场景
 
-- 在本地或服务器自托管一组分工协作的 AI bot
-- 给危险步骤设置审批闸门后让 bot 自主跑定时任务
-- 为工作/个人/家庭项目分设独立 spaces 与账号
+- 个人或小团队在自有服务器上运行多个分工 bot
+- 让 bot 自动化例行任务并保留人工审批控制
+- 按工作/个人项目分空间管理 bot 与 AI 账号
 
 ## 场景标签
 
-`多智能体` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  A team of AI bots on your laptop or server. The lead bot hands work to the others, risky steps wait for your OK, an
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
+> L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `170386311102` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `7e43771710ce` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 290 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/smartcomputer-ai/lightspeed) · [官网](https://ls.bot/) · 组织维护
 
-**在 Temporal 上运行大规模持久化 agent 舰队的基础设施**
+**在自有基础设施上持久运行数千个 AI agent 的 Rust 运行时**
 
-用 Rust 编写的开源 agent 运行基础设施：将 agent 循环、上下文与会话状态作为 Temporal 上的持久化工作流运行，数据存于 Postgres（可选 S3），前端为 TypeScript/React。agent 按需借用附加的 VM/沙箱执行 shell 与文件操作，一个 worker 可管理数百个 agent，会话可跨周月存活并在重启后恢复。支持 OpenAI/Anthropic 及 OpenAI 兼容端点、MCP、子 agent、常驻 Bot 与定时/webhook 触发，核心采用事件溯源的确定性设计。从源码运行需 Rust 工具链、Node.js 24+、Docker Compose 与 protoc。
+面向运行/编排 AI agent 的开源运行时：agent 循环、上下文与历史以 Temporal 持久工作流形式执行，agent 在需要 shell 时才获得真实机器，单个 worker 可承载数百个 agent，崩溃或重启后继续运行。通过终端、HTTP 或 TypeScript/Python SDK 使用，支持文件工具、Web 搜索、MCP 服务器、定时与事件触发的 bot、子 agent 委派与凭据加密。快速启动需要 Docker、Node.js 24、Rust、protoc 与 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- harness 作为轻量持久化工作流运行，agent 重启后存活、空闲时低成本
-- OpenAI/Anthropic 及 OpenAI 兼容 provider（OpenRouter、DeepSeek、vLLM、Ollama）接入
-- MCP 远程/stdio 服务器、子 agent 委派、Bot 联邦与调度触发
-- 事件溯源确定性核心：重放会话日志并发出 effect intents，核心不做 I/O
+- agent 会话以 Temporal 持久工作流运行，崩溃与部署后可恢复
+- 支持 OpenAI/Anthropic 及 OpenRouter、DeepSeek、vLLM、Ollama 等兼容服务
+- 按需连接机器或经 Incus 供给 VM，空闲机器暂停
+- 提供 bot、子 agent、MCP 服务器与多租户隔离（Universes）
 
 ## 适用场景
 
-- 为数千用户运行个人助理而无需每人一台闲置 VM
-- 协调 agent 组成自主软件工厂，连续数周构建、测试与评审功能
-- 值守运维 agent：调查告警、提出修复并通过聊天回报
-- 长时间运行的科研实验 agent，按需调度计算资源并监督进展
+- 在自有基础设施上批量运行长时间运行的 AI agent
+- 让 agent 任务在崩溃或部署后不中断地继续
+- 将 Codex 或 Claude Code 作为普通会话在受管机器上运行
+- 用 bot 响应定时任务、webhook 与事件
 
 ## 场景标签
 
-`Agent 框架` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Lightspeed is open-source infrastructure for running managed agent fleets as durable workflows.
-> L23: Lightspeed's Rust core runs on Temporal today and stores
-> L36: So, in Lightspeed, the harness (the agent loop, context, and session state) runs as a lightweight
+> L11: Lightspeed is an open source runtime for AI agents that work for minutes or for
+> L17: run as a durable workflow on Temporal. An agent gets a
+> L78: |`harness/`|The agent loop, model clients, tools, and files|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `16063b96818c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d5ea3ca0f321` · [字段定义](../../DATASET.md)*

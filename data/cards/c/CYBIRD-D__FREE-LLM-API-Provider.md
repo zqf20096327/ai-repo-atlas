@@ -2,9 +2,9 @@
 
 ⭐ 136 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/CYBIRD-D/FREE-LLM-API-Provider) · 个人维护 · 中文 README
 
-**开发者找免费 LLM API 的平台目录：含额度与限速信息**
+**免费 LLM API 平台汇总清单，含中国大陆平台**
 
-以目录形式汇总可通过 API 免费使用的 LLM 推理平台，区分免费推理、一次性试用额度和按量付费（免月费）三类，逐平台记录端点地址、账户要求、速率限制、免费额度与模型价格表，覆盖全球与中国大陆平台（如 AMD Radeon Cloud、Index-Translate）。条目标注最后核查日期，并说明额度可能变动、限制非官方保证等注意事项。维护者另提供 LLM 价格追踪与本地模型清单等相关文档。
+以目录形式追踪可通过 API 免费访问的 LLM 推理平台，逐平台记录官方链接、OpenAI 兼容端点、免费额度规则、速率限制与模型目录，并区分免费调用、一次性试用额度与按量付费三种模式。覆盖 AMD Radeon Cloud Token Factory、Google Gemini、NVIDIA、Index-Translate 等平台，包括中国大陆可用的服务。多语言（英/中/日/葡）README，标注各条目最后核查日期，声明免费额度与模型目录可能变动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 区分免费推理/一次性试用额度/按量付费三类并分别判定
-- 逐平台记录 OpenAI 兼容端点、RPM/TPM/RPD 限制与每日额度
-- 条目含最后核查日期，标注非官方保证的额度与限速
-- 覆盖含中国大陆平台在内的免费 LLM API 资源
+- 逐平台记录端点、免费额度与速率限制（RPM/TPM/RPD）
+- 包含中国大陆平台（AMD 中国站、ModelScope、火山引擎等）
+- 区分免费调用、一次性试用额度与 $0/月按量付费三种模式
+- 每条目标注最后核查日期并附 OpenAI 兼容 base URL
 
 ## 适用场景
 
-- 为零成本接入 LLM 推理 API 挑选平台
-- 比较各免费额度的速率限制与模型目录
-- 为中国大陆网络环境寻找可用的免费 API 入口
+- 找免费额度的 LLM API 做开发测试
+- 了解各平台免费层速率限制与配额规则
+- 寻找中国大陆可直接访问的免费模型 API
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L8: This directory tracks **free LLM inference APIs**, their account requirements and rate limits (including CN provider
-> L41: ## Content/目录
-> L91: ### Google Gemini / Gemma 4
+> L13: 免费 LLM API 平台汇总（包括中国大陆平台）。**免费调用、一次性试用额度和按量付费（免月费）应分别判断**。
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `856c96848611` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `12b896bb0359` · [字段定义](../../DATASET.md)*

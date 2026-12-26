@@ -1,16 +1,16 @@
 # getan/golder
 
-⭐ 168 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 组织维护 · 中文 README
+⭐ 168 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/getan/golder) · [官网](https://golder-cli.pages.dev) · 个人维护 · 中文 README
 
-**Go 编写的开源 AI 编码 agent，桌面 GUI + 终端工作区 + Android 应用**
+**Go 语言开源 AI 编码 agent：桌面 GUI、终端工作区与 Android 应用**
 
-用 Go 实现的 AI 编码 agent，提供三种形态：原生桌面 GUI（项目/会话导航、流式对话、diff 卡片、审批）、终端工作区（agent、shell、浏览器三面板并列，支持分离守护进程与命名会话）和通过 JNI 运行同一 Go agent 的 Kotlin/Compose 原生 Android 应用。内置文件编辑、shell、会话、审批、OS 沙箱与凭证脱敏；/swarm 支持会话内多 worker 协作，协调者自动评审结果。通过 OpenCode Go 网关或 DashScope 等配置模型 key 使用。
+Golder 是用 Go 编写的开源 AI 编码 agent，内置文件编辑、shell、会话、provider 管理、审批与操作系统级沙箱等标准能力。提供三类形态：原生桌面 GUI（项目/会话导航、流式对话、diff 卡片、浏览器面板与桌面计算机操作）、终端工作区（agent、shell 与浏览器并排，支持 /swarm 多 agent 协作）以及基于 Kotlin/Compose + JNI 的原生 Android 应用。支持多 provider 配置、扩展与插件生态，macOS/Linux 可脚本或 Homebrew 安装，Windows 提供安装包，也可用 Go 1.27+ 从源码构建。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 终端工作区中 agent、shell、浏览器三面板并列，会话可分离后台运行
-- /swarm 会话内多 worker 委派协作，协调者自动评审并记录结论
-- 原生 Android 应用经 JNI 在进程内运行同一 Go agent，含 Keystore 凭证与 Install APK 操作
-- /extensions 统一管理 CLI 工具、MCP 服务、RPC 插件与 Skills，走同一审批门
+- 终端工作区内 agent、shell、浏览器并排，支持 /swarm 会话级多 worker 协作与结果评审
+- 原生桌面 GUI 含 diff 卡片、审批流与 Desktop Computer Use；另有 JNI 内嵌 Go Agent 的 Android 应用
+- /extensions 统一管理 CLI 工具、MCP 服务、RPC 插件与 Skills，附 Feishu/Word 等官方插件与 golder-extras 第三方应用
+- 支持审批、路径授权与沙箱（Linux 用 bubblewrap，macOS 用 sandbox-exec）及凭证脱敏
 
 ## 适用场景
 
-- 在终端里以多面板方式同时跑 agent、后端 shell 和浏览器调试
-- 把任务拆分给多个 worker 并行处理并集中审批结果
-- 在 Android 手机上运行编码 agent 并构建/安装 APK
+- 在终端或桌面中让 agent 代理完成编码、调试与代码评审任务
+- 在手机上通过 Android 应用运行 agent 并构建/安装 APK
+- 通过 Swarm 将独立子任务委派给多个 worker 并审查其变更
 
 ## 场景标签
 
-`编码 Agent` `多智能体` · 领域:Agent 开发
+`编码 Agent` `多智能体` `GUI 自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L13: Golder is an open-source AI coding agent in Go. This page focuses on what other coding agents do not ship together:
 > L96: - **Native desktop workspace, not a terminal wrapper.** Golder GUI brings projects, sessions, streamed conversation
-> L176: - `/provider` switches gateway, `/provider default <name>` sets it for new sessions, `/model` picks model and reas
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e53f146e925a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f0708693cc0b` · [字段定义](../../DATASET.md)*

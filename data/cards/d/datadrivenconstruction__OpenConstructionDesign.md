@@ -1,10 +1,10 @@
 # datadrivenconstruction/OpenConstructionDesign
 
-⭐ 305 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 组织维护
+⭐ 305 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 个人维护
 
-**人机共用同一套工具的开源 CAD-BIM 编辑器，AI 修改需人工 Apply**
+**人机共用同一套工具的开源 CAD-BIM 编辑器，桌面/浏览器/CLI/MCP**
 
-开源 CAD-BIM 编辑器，用户与 AI 通过同一份 144 工具目录操作同一 .ddc 项目文件；AI 生成的修改以预览草稿形式呈现，按下 Apply 前模型不变，且每次 Apply 后做完整性、碰撞与规则检查。支持 Windows/macOS/Linux 桌面安装包、浏览器（WebAssembly）版本与 ddc 命令行、Lua/Python 脚本与 MCP 服务（含无窗口 headless 模式）。格式上支持 IFC2X3/IFC4/IFC4.3 进出及 DWG/DXF/STEP/XLSX/BCF/IDS 等，并双向链接 OpenConstructionERP。提供 AGPL-3.0 许可；未经 AI 也可用 Lua 脚本或内置生成器建模。
+免费开源的 CAD-BIM 编辑器，用户与 AI 代理使用同一套工具目录操作同一模型（版本 2.1.1 为 221 个工具）。提供三种 AI 工作方式：编辑器内置助手（Ctrl+J 生成可 Apply/Reject 的草稿）、任意 MCP over HTTP 客户端接入（含无窗口的 ddc tool serve）、以及纯文件+命令行的 Lua 脚本路径（ddc run/ddc check）。支持 IFC/xlsx 导出、ERP 连接，提供 Windows/macOS/Linux 安装包与浏览器版，AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 用户与 AI/Agent 共用同一 144 工具目录，AI 修改以草稿预览、Apply 后生效
-- IFC2X3/IFC4/IFC4.3 双向读写，另支持 DWG、DXF、STEP、XLSX、BCF、IDS 等格式
-- 桌面安装包、浏览器 WebAssembly 版、ddc CLI、Lua/JSON/Python 脚本与 MCP server（含 headless）
-- 每次 Apply 后自动完整性、碰撞与规则检查，支持版本分支与 3D 对比
+- 内置 AI 助手以模型草稿形式回应请求，支持 Apply/Reject 与单步撤销
+- MCP over HTTP 服务器模式，任意 MCP 客户端可接入同一工具目录
+- 无 MCP 的纯命令行路径：AI 写 Lua 脚本，ddc run 构建并 ddc check 校验
+- IFC4 与 xlsx 导出，README 展示多个 AI 代理生成的建筑/机械模型
 
 ## 适用场景
 
-- 建筑师从一份模型出平面、剖面、图纸与 3D 视图
-- 用自然语言描述需求生成墙体等构件草稿再人工确认
-- 通过 MCP 让 agent 无头批量建模并导出 IFC/XLSX
-- 施工估价方导出工程量与 XLSX 估算表并链接 ERP 定价
+- 在编辑器里用自然语言布置房间家具并手动微调
+- 让外部 MCP 代理批量编号房间、标记门窗并生成门窗表图纸
+- 用 Lua 脚本参数化生成钢构件与节点并跑碰撞检查
+- 从 IFC 导入导出并与 ERP 系统对接
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L44: The examples folder has Lua scripts for `ddc`, the command-line tool in every download.
-> L133: **Developers and agent authors.** A command line, Lua, Python and MCP on the same tools.
-> L166: ### For AI agents (MCP)
+> L5:  A free, open-source CAD-BIM editor that you and your AI use with the same tools.
+> L45: Bring your own AI provider or a local model: AI assistant.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `842bf59da91b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8830f6a673ef` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 165 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/notoriouslab/vault-curate) · [官网](https://community.obsidian.md/plugins/vault-curate) · 个人维护 · 中文 README
 
-**Obsidian 本地优先语义搜索插件：找笔记、连笔记、找回遗忘笔记**
+**给 Obsidian 用户的本地语义检索与笔记关联发现插件**
 
-面向 Obsidian 用户的知识管理插件，三大功能开箱即用：混合语义搜索（关键词+语义+模糊标题三路合并排序，展示命中段落）、Canvas 关系图与语义路径（呈现未手动链接的笔记关联，紫色边）、Hot/Cold 分层与 Discover 主动浮现长期未读笔记。内置约 110 MB 中文模型，桌面端建索引、移动端直接搜索，默认数据不出本机、无需 API key。AI curation（生成描述与标签、主题 MOC）默认关闭、手动触发；每条关联建议均需用户确认。
+面向 Obsidian 的本地优先插件：语义搜索（关键词+语义+模糊标题三路合并排序）、在 Canvas 上生成语义关系图与两笔记间的语义路径、按链接与新鲜度做 Hot/Cold 分层来重新呈现久未触碰的笔记。内置约 110 MB 嵌入模型，默认全部本地运行、无需 API key；可切到 Ollama 或 OpenAI 兼容服务处理其他语言；AI 整理功能默认关闭、手动触发。桌面端建索引，移动端经 iCloud/Obsidian Sync/Syncthing 同步后直接搜索，支持繁体转简体的内部匹配。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 关键词+语义+模糊标题三路搜索合并排序，支持 60,000 字符长笔记全文索引
-- Canvas 关系图标注紫色边（语义近但未链接）与语义路径（最弱跳判定）
-- Hot/Cold 分层与 Discover 按最近焦点主动浮现冷笔记
-- 内置中文模型，繁体库自动繁转简匹配，存储保持繁体
+- 关键词+语义+模糊标题三路搜索合并排序，结果定位到匹配段落
+- Canvas 关系图区分'语义相近但未链接'（紫边）与已链接（灰边），一键转为 wikilink
+- Hot/Cold 分层与 Discover 主动发掘久未使用的相关笔记
+- 内置中文模型针对人名、专有名词与口语表达，繁体库内部转简体匹配
 
 ## 适用场景
 
-- 想不起当时用词也能按含义搜回自己的笔记
-- 让插件找出从未手动链接但语义相关的笔记并一键转 wikilink
-- 在手机上直接搜索桌面端建好的索引
-- 为长期遗忘的冷笔记生成主题 MOC
+- 想不起当年用词时按意思找回笔记
+- 让插件建议没手动链接过的相关笔记并一键成链
+- 定期发掘长期未打开的旧笔记
+- 手机/平板直接搜索桌面端建好的索引
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L14: Semantic search and connection-finding for your Obsidian notes, strong on Chinese/CJK · semantic search · relation 
+> L33: - **Nothing leaves your machine by default.** Everything runs on your own computer: the model is about 110 MB and d
 > L42: 1. **Find**: semantic search that finds notes even when you phrase it differently, and shows the passage that match
-> L53: Search by meaning, not just literal characters. Three searches run at once and merge into one ranking:
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4cb182f96d36` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7d473f3adb49` · [字段定义](../../DATASET.md)*

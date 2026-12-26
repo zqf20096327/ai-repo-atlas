@@ -2,9 +2,9 @@
 
 ⭐ 126 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gary23w/agent-garrett) · [官网](https://agent.garrettstimpson.ca) · 个人维护
 
-**可本地执行工具的桌面 AI agent 应用，配套托管账户**
+**在本地电脑执行工具的桌面 AI Agent 客户端**
 
-以单一程序 `garrett` 形式提供的桌面应用：启动本地服务器并打开桌面窗口，聊天中可执行 shell 命令与 Python、读写工作目录文件、抓取网页。托管推理需登录账户并消耗额度；也提供本地推理服务器接入模式与一次性临时提问模式。支持定时任务、多 agent 协同（需 Max 计划）、网页聊天导入、可选浏览器扩展驱动后台标签页。跨 Windows/macOS/Linux/移动 Web 分发，MIT 许可，源码用 Zig 0.16 构建。
+Agent Garrett 是一个桌面应用程序，单一程序 `garrett` 同时启动本地服务器与桌面窗口。聊天功能可执行 shell 命令与 Python、读写工作目录文件、抓取网页；桌面聊天使用托管推理，需要账户计划与额度。支持定时任务、多 agent 协作 swarm（需 Max 计划）、蓝队防御提示词、浏览器扩展驱动后台标签页。提供 `garrett private` 本地推理模式，可接入用户自建推理服务器，跳过托管登录与工具。提供 Windows/macOS/Linux/移动 Web 应用多渠道安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 聊天内本地运行 shell/Python、文件读写与网页抓取
-- 支持 `garrett private` 接入自建本地推理服务器并跳过登录
-- 定时任务与多 agent swarm 协同（swarm 需 Max 计划）
-- 提供 winget/brew/APT/Flatpak 等多种安装渠道与签名脚本
+- 本地执行工具的聊天：运行 shell/Python、读写文件、抓取网页
+- `garrett private` 命令接入用户已有的本地推理服务器
+- 定时任务与多 agent swarm 协作（swarm 需 Max 计划）
+- 支持 winget/brew/APT/Flatpak/安装脚本/源码构建等多种安装方式
 
 ## 适用场景
 
-- 让聊天 agent 在本机代为执行命令与文件操作
+- 让 AI 在本地电脑上代为执行命令与文件操作
 - 按计划定时运行提示词任务
-- 在隐私模式下把对话发给自托管模型服务器
-- 多 agent 围绕一个目标协同工作
+- 多个 agent 协作完成同一目标
+- 通过本地模型服务器进行隐私优先的对话
 
 ## 场景标签
 
-`AI 助手` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`AI 助手` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: The Agent Garrett desktop app runs tools on your computer. Regular chats, scheduled tasks and
 > L21: - **Chat.** A chat that can act: it runs shell commands and Python, reads and writes files in its
-> L43: - **Desktop chat uses hosted inference.** Requests count against your allowance and credits.
+> L49: Models: `cyber-general-1` is the default. In **Settings > Models** you can choose the model for coding,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `28e314fd83fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `25f0c03012ff` · [字段定义](../../DATASET.md)*

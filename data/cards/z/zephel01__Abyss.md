@@ -2,9 +2,9 @@
 
 ⭐ 97 · Cuda · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zephel01/Abyss) · [官网](https://huggingface.co/zephel01) · 个人维护
 
-**单张消费级 GPU 运行 50-280 GB MoE 大模型的本地推理引擎**
+**单消费级 GPU 运行 50-280 GB MoE 大模型的本地推理引擎**
 
-Abyss 是面向单机的 MoE 大模型推理引擎，采用专家分层驻留策略：常用专家放 VRAM、次常用放钉住的 RAM、其余放 NVMe SSD，随对话动态搬运，使超过显存容量的模型以可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持思考与工具调用。以 setup 脚本一键完成环境检查、编译、模型下载与校验，MIT 许可，是 Project Maya 的分叉。
+面向单机场景的 MoE 模型推理引擎：将高频 expert 常驻 VRAM、次高频放入 pinned RAM、其余留在 NVMe SSD，按对话需求迁移，使超过显存容量的模型以可用速度运行。提供浏览器聊天界面与 OpenAI/Anthropic 兼容 API，支持 thinking 与工具调用。通过 setup 脚本一键选型下载 GGUF 并编译引擎，支持 Windows 与 Linux，AMD 经 HIP/ROCm 运行为实验性。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ Abyss 是面向单机的 MoE 大模型推理引擎，采用专家分层驻留策
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 专家按 VRAM/RAM/NVMe SSD 三级分层驻留并动态调度
-- 提供 OpenAI/Anthropic 兼容 API 与浏览器聊天
-- setup 脚本按 GPU+RAM 规模自动匹配量化文件并校验 SHA-256
-- 支持 CUDA、ROCm/HIP 与 DGX Spark（ARM64）
+- expert 分层放置于 VRAM/RAM/NVMe 并按需迁移
+- 提供 OpenAI 与 Anthropic 兼容 API 及浏览器聊天
+- 按 GPU+RAM 尺寸提供预量化 GGUF，一条命令完成安装
+- 支持 DGX Spark，AMD GPU 经 HIP 实验性运行
 
 ## 适用场景
 
-- 在没有大显存的家用 PC 上本地运行超大 MoE 模型
-- 本地起 OpenAI 兼容 API 供自己的应用调用
-- 按自己的 GPU/内存规格选择预量化 GGUF 一键部署
+- 在单张消费级 GPU 上本地运行超大 MoE 模型
+- 本地起 OpenAI/Anthropic 兼容 API 供应用接入
+- 按自身显卡与内存容量选择匹配的量化模型文件
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Abyss 是面向单机的 MoE 大模型推理引擎，采用专家分层驻留策
 
 > L23: Abyss is an inference engine for large mixture-of-experts (MoE) models on one PC. It keeps the most-used experts in
 > L25: model larger than your GPU runs at usable speed. You get a browser chat and OpenAI- / Anthropic-compatible APIs, wi
-> L103: ../Abyss-tools/abyss.sh start                         # → http://127.0.0.1:8082/
+> L146: |Toolchain|CUDA 13.x (`nvcc`; 12.9 for a V100), g++, Python 3.10+; ROCm 10 on Linux, AMD's ROCm SDK 7.14 on Window
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8967bfb9203e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a95d22fb0b7f` · [字段定义](../../DATASET.md)*

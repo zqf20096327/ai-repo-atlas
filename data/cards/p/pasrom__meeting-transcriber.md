@@ -2,9 +2,9 @@
 
 ⭐ 299 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
-**macOS 本地会议转录工具：自动录制并离线转写 Teams/Zoom/Webex**
+**macOS 本地会议转写器：自动录制会议并在设备上转写分讲者**
 
-运行于 Apple Silicon Mac 菜单栏的应用：检测到 Teams、Zoom 或 Webex 会议后自动录制应用音频与麦克风双轨，在设备本地用 WhisperKit 或 Parakeet 转写，并用 FluidAudio 做说话人分离，生成 Markdown 会议纪要。纪要摘要可选 Claude Code CLI、OpenAI 兼容端点（Ollama/LM Studio）或关闭。音频不上传、无账号；安装需 macOS 14.2+，通过 Homebrew Cask、DMG 或源码运行，ffmpeg 为可选格式扩展。
+面向 macOS 的菜单栏应用：自动检测 Teams/Zoom/Webex 会议并录制应用音频与麦克风双轨，设备端转写（WhisperKit / Parakeet TDT v3 / Cohere Transcribe，可选）、讲话人分离（FluidAudio/CoreML/ANE）与跨会议讲话人识别，生成 Markdown 会议纪要；摘要可接 Claude Code CLI、OpenAI 兼容 API（Ollama/LM Studio 等）或关闭。音频不上传，无需账号。要求 Apple Silicon 与 macOS 14.2+，通过 Homebrew Cask 或源码运行，MKV/WebM 需 ffmpeg。
 
 ## 筛选速览
 
@@ -21,16 +21,15 @@
 ## 能力要点
 
 - 自动检测 Teams/Zoom/Webex 会议并双轨录制（应用音频+麦克风）
-- 本地转写引擎可选 WhisperKit（99+ 语言）或 Parakeet TDT v3（25 种欧盟语言）
-- 设备端说话人分离（FluidAudio/CoreML/ANE，支持最多 8 说话人模式）
-- 纪要生成支持 Claude CLI、Ollama/LM Studio 等 OpenAI 兼容端点或仅存转录
+- 设备端转写两引擎可选：WhisperKit（99+ 语言）与 Parakeet TDT v3（25 种欧洲语言）
+- 基于 FluidAudio/CoreML/ANE 的设备端讲话人分离与声纹识别
+- 纪要摘要支持 Claude CLI、OpenAI 兼容 API 或仅存转写
 
 ## 适用场景
 
-- 法务、医疗、签署 NDA 的团队需要会议内容不出本机的录制与转写
-- 离线环境下为会议生成带说话人区分的 Markdown 纪要
-- 用本地 LLM 或自己的 Claude CLI 按自定义模板生成会议总结
-- 将已有转录文件批量重新生成会议纪要
+- 在法务/医疗/NDA 场景下本地转写会议，音频不出本机
+- 为已保存的转写文本批量生成 Markdown 会议纪要
+- 离线环境下完成录制、转写与本地模型摘要
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L3: > **The local-first meeting transcriber for macOS.** Records Teams, Zoom, and Webex calls, transcribes them on-devic
 > L64: - **On-device transcription** — Two engines, selectable in Settings:
-> L74: - **AI meeting notes generation** — Structured Markdown via Claude Code CLI, OpenAI-compatible APIs (Ollama, LM Stu
+> L69: - **On-device speaker diarization** — FluidAudio via CoreML/ANE — no HuggingFace token needed; three modes: standar
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `960b30abf42d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d5c614ea6ccb` · [字段定义](../../DATASET.md)*

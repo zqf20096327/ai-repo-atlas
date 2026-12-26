@@ -2,9 +2,9 @@
 
 ⭐ 153 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Saivineeth147/lora-speedrun) · 个人维护
 
-**LoRA 微调竞速基准：固定任务与硬件的公开 wall-clock 排行榜**
+**LoRA 微调速度竞技场：固定任务与硬件的公开计时排行榜**
 
-面向小模型微调研究者的竞赛式基准（自述为“微调版 modded-nanogpt”）：设定两条固定赛道（GSM8K/Qwen2.5-1.5B、SQuAD/SmolLM2-1.7B），在 1× L40S 上比拼达到目标精度的训练 wall-clock。每个纪录需在 Modal 沙箱中换种子重跑 3 次验证，附带防篡改审计与 Claude 安全筛查。官方计时运行在 Modal L40S 上（Modal 免费额度可覆盖），本地 24GB 显卡可迭代但不计成绩。
+以 modded-nanogpt 形式组织的 LoRA 微调竞速项目：设置两条冻结赛道（GSM8K/Qwen2.5-1.5B、SQuAD/SmolLM2-1.7B），统一在单张 L40S 上以 wall-clock 排名，目标分数与可训练参数上限（≤30M adapter 参数）均固定。每条纪录须在断网的 Modal 沙箱中用新种子独立重跑 3 次通过才算数，提交经 CI 校验与自动化安全审查后由维护者触发验证。官方计时在 Modal 沙箱进行，其免费额度覆盖完整运行；本地 24GB+ GPU 可选用于非正式迭代。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 两条冻结赛道：固定模型、数据、目标精度与硬件，以训练 wall-clock 计名次
-- 纪录需 3× 换种子在断网 Modal 沙箱重跑验证，附 adapter 参数量与哈希审计
-- 提供 submissions/TEMPLATE 与 CI 验证流程，PR + /verify 即可挑战
-- 官方计时在 Modal L40S 免费沙箱进行，任何人可一条命令复验
+- 两条冻结赛道：不同模型家族与任务类型，检验技术迁移性
+- 纪录须 3× 新种子重跑验证，含 adapter 审计与模型/数据哈希校验
+- 提交经 CI 静态校验与自动化安全审查，结果公开公示
+- 机器可读赛道规格 spec.yaml/spec-t2.yaml 与完整规则 TASK.md
 
 ## 适用场景
 
-- 验证某个 LoRA/QLoRA 训练技巧在受控条件下是否真的更快
-- 以竞赛形式寻找并公开可复现的微调加速技术
-- 查阅各纪录的机制说明与被否定变体作为实验参考
+- 验证某个 LoRA 微调提速技巧在统一基准下是否真实有效
+- 在 Modal 免费额度内参与微调竞速并提交纪录
+- 查阅纪录报告中的机制说明与被否决变体作实验参考
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: This is modded-nanogpt for fine-tuning: a
 > L10: frozen task, frozen hardware, and a public leaderboard of wall-clock records. Every record is
-> L21: ### Track 1 — GSM8K · Qwen2.5-1.5B · target ≥ 57.0% · 1× L40S
+> L56: |**Metric**|**Training wall-clock. Lower wins.**|same|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-23 · 置信度 high · 依据 README sha `e3da2bfa7a81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `94d1f7f47017` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
 
-**自托管 RAG 文档搜索引擎：本地索引+混合检索+多 LLM 回答**
+**自托管文档 RAG 搜索引擎：本地索引+混合检索+多后端生成**
 
-对本地文档进行索引与解析，检索产物存放在用户自控的基础设施上，通过 Python SDK 或 FastAPI API 提供搜索服务。支持 BM25、语义与混合检索，内置无模型依赖的哈希向量器，可配置 Gemini、OpenAI、Anthropic、Ollama 或 OpenAI 兼容端点生成答案；未配置 LLM 时返回最优段落。提供 Docker 与 pip 两种部署路径，附带 API 密钥权限、配额、OAuth2/OIDC 及针对文档注入的防护机制。README 声明检索质量依赖解析覆盖与语料质量，本地索引本身不保证部署安全。
+自托管文档搜索引擎：本地解析 34 种文件格式建立索引，检索层支持 BM25、向量与混合排序，并输出 search_confidence、low_confidence 与 missing_words 等可信度字段；答案生成可选 Gemini/Ollama/OpenAI/Anthropic/OpenAI 兼容端点，未配置时返回最佳段落。部署走 Docker 或 pip 安装，提供 Python SDK、FastAPI REST API 与浏览器 Dashboard，带 API key 权限/配额与四层文档安全门（防隐藏文本、防注入、防数据外带）。所有文档与向量驻留内存，大库需分片。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- BM25、语义与混合检索，附带 search_confidence 置信标注
-- 34 种文件格式本地解析（PDF、DOCX、XLSX、LaTeX 等）
-- 四类 LLM 后端通过单一环境变量切换，Ollama 可全程本地生成
-- 内置 28 项攻击基准可复现，文档防护四道门
+- 34 种文件格式本地解析与 BM25/语义/混合检索
+- 四类 LLM 后端经单一环境变量切换，未配置时返回最佳段落
+- 四层文档安全门与 28 项攻击基准测试（可重复）
+- LangChain/LlamaIndex/Haystack/CrewAI 适配器与 Obsidian vault 支持
 
 ## 适用场景
 
-- 私有文档库的本地化全文与语义检索
-- 个人知识库/笔记库的问答与段落定位
-- 需要 API 密钥与权限控制的团队文档搜索服务
+- 在自有服务器上索引团队文档并提供搜索 API
+- 基于 Obsidian 笔记库做本地知识检索
+- 需要带权限与配额控制的文档问答服务
+- 不想依赖云端 LLM 时用 Ollama 本地生成答案
 
 ## 场景标签
 
-`RAG` `文档解析` `文档问答` · 领域:知识与检索
+`RAG` `文档问答` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `228dd23a6f40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf69e339c0c3` · [字段定义](../../DATASET.md)*

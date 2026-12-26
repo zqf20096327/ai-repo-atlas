@@ -2,9 +2,9 @@
 
 ⭐ 750 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/qf-studio/pilot) · [官网](https://docs.pilotcloud.dev) · 个人维护
 
-**自主认领工单并开 PR 的 AI 开发机器人**
+**为开发团队自动领取工单并产出 PR 的 AI 编码代理**
 
-Pilot 是一个命令行守护进程：从 GitHub、Linear、Jira 或 Asana 拉取带标签的工单，规划实现、编写代码、运行测试并提交 PR，交由人工审查合并。执行底层依赖 Claude Code CLI（可切换 OpenCode 后端），按任务复杂度在 Haiku/Opus 间路由模型，支持 autopilot 自动合并、质量门禁、预算限额、跨项目记忆，以及 Telegram 机器人、Slack/邮件日报和 TUI 仪表盘。要求 Go 1.22+（仅构建）与 Claude Code CLI 2.1.17+，采用 BSL 1.1 许可。
+基于 Go 的命令行守护进程：从 GitHub/Linear/Jira/Asana 拉取带标签的工单，规划实现、编写代码、运行测试与质量门禁、自动审查后开 PR，支持 CI 监控与自动合并的 dev/stage/prod 三档 Autopilot 模式。执行引擎依赖 Claude Code CLI（可切换 OpenCode 后端），自带 TUI 仪表盘、SQLite 持久化指标、预算限额、Telegram Bot 交互与 Slack/邮件日报。适合处理 bug 修复、小功能、重构等任务，声明不适合大型架构改动。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Pilot 是一个命令行守护进程：从 GitHub、Linear、Jira 或 Asana 拉�
 
 ## 能力要点
 
-- 从 GitHub/Linear/Jira/Asana 拉取工单并自动提交 PR
-- 模型按任务复杂度路由（Haiku→Opus），支持 Bedrock/Vertex 端点
-- Telegram 机器人支持聊天、研究、规划、任务四种交互模式
-- 预算硬限额、质量门禁与执行回放（HTML/JSON/MD 导出）
+- 工单到 PR 全流程：拉取、规划、编码、测试、自审、开 PR
+- 模型路由：Haiku 处理琐碎任务，Opus 处理标准/复杂任务
+- 支持 BYOK：Anthropic key、AWS Bedrock 或 Google Vertex
+- Telegram Bot 支持聊天、研究、规划、任务与语音/图片输入
 
 ## 适用场景
 
-- 让机器人夜里消化 backlog 里的 bug 修复与小功能工单
-- 依赖更新、测试补齐、文档维护等批量任务自动化
-- 通过 Telegram 随时下任务并接收研究/规划结果
-- 多仓库团队配置成本阈值与失败告警后托管执行
+- 让 backlog 里的 bug 修复和小功能自动生成 PR
+- 通过 Telegram 用自然语言下达和跟踪开发任务
+- 用预算限额与成本阈值控制 AI 编码开销
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `4e9e67634b88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7c416501e8a1` · [字段定义](../../DATASET.md)*

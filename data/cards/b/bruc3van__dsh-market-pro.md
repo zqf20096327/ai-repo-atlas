@@ -2,9 +2,9 @@
 
 ⭐ 137 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bruc3van/dsh-market-pro) · [官网](https://dsh-market-pro.com) · 个人维护 · 中文 README
 
-**面向 DeepSeek Harness 的插件/技能/MCP 市场与 AI 选型工具**
+**面向 DSH Agent 的插件/技能/MCP 市场与 AI 选型插件**
 
-以 DSH（DeepSeek Harness）插件形式提供的插件、技能与 MCP 市场：收录每日核验的社区插件目录、500 个精选 Agent 技能与 500 个精选 MCP，配套图形界面完成浏览、安装、更新、降级、批量卸载与连接诊断。内置 /market-pro 选型助手，在对话中注册检索、环境盘点、兼容性校验与经原生审批的写入工具；检索与探测只读，写入需用户确认，MCP 拒绝明文密钥并绑定凭据模板。选型助手可在设置中一键关闭，匿名统计默认开启、可关闭。
+以 DSH 插件形态运行的市场工具：聚合每日核实的 30,000+ 插件目录、500 个精选技能与 500 个精选 MCP，提供浏览、筛选、安装、更新、降级、批量卸载与分享卡片等管理界面；并在对话内注册 /market-pro 技能与三个工具，实现环境盘点、兼容性诊断、原生审批安装与只读 AI 安全审查。写入操作需用户确认并走 DSH 原生审批，可在设置中一键关闭 AI 选型功能。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 30,000+ 已核实插件目录与 500 精选技能、500 精选 MCP 收录
-- 对话内 /market-pro 选型：环境盘点、双向 DSH 版本兼容校验与兼容回退
-- 写入操作走 DSH 原生审批，防注入处理与 ${credential:REF} 凭据模板
-- AI 选型助手可随时关闭，撤回全部技能与工具
+- 内置 /market-pro 技能与 dsh_market_pro / dsh_skills_pro / dsh_mcp_pro 三个工具
+- 30,000+ 已核实插件目录与双向 DSH 版本兼容校验
+- 500 精选技能与 500 精选 MCP，含免密钥条目与凭据模板绑定
+- 纵深防注入处理与原生审批写入机制
 
 ## 适用场景
 
-- 在 DSH 中用自然语言找并安装合适的插件、技能或 MCP
-- 批量检查并更新已安装的 DSH 插件
-- 集中管理托管 MCP 的启停、凭据与连接诊断
-- 需要国内镜像源的插件与技能安装路径
+- 在 DSH 对话中让 Agent 帮我挑选并安装插件和 MCP
+- 批量检查和更新已安装的 DSH 插件
+- 把精选 Agent 技能直装到全局或项目技能目录
 
 ## 场景标签
 
-`精选清单` `AI 助手` · 领域:对话与助手
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: **面向 Agent 的 DSH 插件、技能与 MCP 市场：30,000+ 已核实插件、500 个精选技能与 500 个精选 MCP 目录，内置 `/market-pro` AI 选型助手、一键批量更新与安装后安全审查。**
-> L14: > **DSH Market Pro** is an agent-native **DSH plugin market** for **DeepSeek Harness (DSH)** — featuring 30,000+ ve
 > L41: - **统一内置技能与三大底层工具**：安装启用 `dsh-market-pro` 后，自动向当前 DSH 会话注册统一内置技能 **`market-pro`** 以及 **`dsh_market_pro`**（插件选型、兼容性检
+> L87: |对比维度|DSH Market Pro（本插件）|DSH 官方发现页 (`dsh-plugin-market`)|常见纯 UI / 泛收录社区市场|独立发现型 Skill / MCP 服务|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `dab210db3e33` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b1d6e468cfe` · [字段定义](../../DATASET.md)*

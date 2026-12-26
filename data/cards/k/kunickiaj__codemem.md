@@ -2,9 +2,9 @@
 
 ⭐ 87 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kunickiaj/codemem) · [官网](https://codemem.sh) · 个人维护
 
-**为 AI 编码代理提供跨会话持久化记忆的插件工具**
+**为 OpenCode/Claude Code 等编码 Agent 提供跨会话持久记忆**
 
-codemem 为 OpenCode、Claude Code、Codex、Pi 等编码代理提供跨会话、跨机器的持久化记忆：自动捕获决策、死路与仓库相关陷阱，并在后续提示中自动注入相关上下文。存储本地 SQLite，检索采用 FTS5 BM25 词法与 sqlite-vec 语义混合重排；支持 P2P 同步共享、本地 Web 查看器、MCP 远程访问与自动纠错。需要 Node.js 24.15+；观察者处理走用户配置的模型，可能产生费用。
+codemem 是面向 OpenCode、Claude Code、Codex 与 Pi 编码 Agent 的持久化记忆工具：捕获会话中的决策、失败尝试与仓库专属陷阱，存入本机 SQLite，并在后续 prompt 中自动注入相关上下文。检索采用 FTS5 BM25 词法搜索与 sqlite-vec 语义搜索合并重排；支持 P2P 同步在多机与队友间共享项目记忆。以 npm 包分发，经 npx setup 配置为 OpenCode 插件，observer 处理使用用户配置的模型并可能产生 API 费用。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@ codemem 为 OpenCode、Claude Code、Codex、Pi 等编码代理提供跨会话�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 自动上下文注入，无需手动搜索即可让代理获得相关记忆
-- FTS5 BM25 + sqlite-vec 语义的混合检索与重排
-- 本地 SQLite 存储，支持 P2P 同步与团队成员共享
-- OpenCode/Claude Code/Codex/Pi 多代理共享同一项目级存储
+- 自动上下文注入：相关记忆无需手动检索即进入 prompt
+- FTS5 BM25 + sqlite-vec 混合检索并重排
+- 本地 SQLite 存储，可选 P2P 同步与队友共享
+- OpenCode 1/2、Claude Code、Codex、Pi 共享同一项目级记忆库
 
 ## 适用场景
 
-- 让编码代理在新会话中记住此前的架构决策与踩坑记录
-- 在多台机器或团队成员之间同步项目记忆
-- 通过本地 Web UI 浏览会话、记忆与观察者输出
+- 让编码 Agent 记住跨会话的架构决策与踩坑记录
+- 多台机器间同步某项目的 AI 编码记忆
+- 团队内共享仓库专属知识
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: codemem is persistent coding memory across sessions, machines, and teammates for OpenCode, Claude Code, Codex, and t
-> L10: - **Automatic context injection** — relevant memories reach the agent without asking it to search; unchanged memori
-> L14: - **Automatic injection for OpenCode 1 and 2** — the plugin injects context into every prompt, no manual steps; the
+> L13: - **Hybrid retrieval** — FTS5 BM25 lexical search + sqlite-vec semantic search, merged and re-ranked
+> L15: - **Claude Code plugin support** — install from the codemem marketplace source
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `50b0c708088f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `03dab73856a2` · [字段定义](../../DATASET.md)*

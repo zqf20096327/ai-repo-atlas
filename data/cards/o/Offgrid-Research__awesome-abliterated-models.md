@@ -2,9 +2,9 @@
 
 ⭐ 343 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Offgrid-Research/awesome-abliterated-models) · [官网](https://offgrid-research.github.io/awesome-abliterated-models/) · 组织维护
 
-**Abliterated 与无审查模型索引：查权重下载与基准排名**
+**去审查模型（abliterated/uncensored）的社区索引与下载导航**
 
-由 Offgrid Research 维护的社区索引页，收录 abliterated 与无审查模型的 Hugging Face 权重、GGUF/MLX/FP8 等格式构建与来源基准排名。覆盖 Kimi、DeepSeek、GLM、Gemma、Qwen 等模型家族，提供下载体积对照（14 GB 到 1.56 TB）、按任务选型表、模型间基准对比与 FAQ（区分 abliterated/uncensored/jailbreak 概念）。另含由 RouterHub 提供的托管 API 接入说明。本身不提供模型或运行时，仅聚合链接与数据。
+由 Offgrid Research 维护的社区索引页，收录 DeepSeek、GLM、Kimi、Gemma、Qwen 等家族的去审查/权重编辑模型条目，按家族组织并提供 Hugging Face checkpoint、GGUF、MLX、FP8 等格式的下载链接，附带 Artificial Analysis 基准分数与来源排名、下载体积对照（14 GB 至 1.56 TB）以及本地运行硬件适配建议。FAQ 区分 jailbreak、uncensored 与 abliterated 概念。项目本身不含代码，以索引与指南形式交付。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按模型家族组织 Hugging Face checkpoint 与 GGUF/MLX/FP8 下载链接
-- 收录 Artificial Analysis 等基准排名并标注来源
-- 下载体积对照表（Gemma Q4 约 14-17 GB 至 Kimi MXFP4 1.56 TB）
-- FAQ 释义 abliterated、uncensored 与 jailbreak 的区别
+- 按模型家族组织的 checkpoint 索引（GGUF/MLX/FP8/MXFP4 等格式）
+- Artificial Analysis 分数快照与发布基准对比表
+- 按任务类型与下载体积/VRAM 的选型建议
+- FAQ 解释 abliterated 与 uncensored 概念区别
 
 ## 适用场景
 
-- 按显存和下载体积挑选可本地运行的 abliterated 模型构建
-- 查找特定模型家族的无审查权重下载链接
-- 对比各模型公开基准分数后再决定选型
+- 查找某个去审查模型的 Hugging Face 权重与本地格式下载
+- 按 VRAM 和下载体积挑选合适的本地构建
+- 对比不同模型家族的公开基准分数
 
 ## 场景标签
 
@@ -38,7 +38,7 @@
 ## 证据(README 行号)
 
 > L3:  The community index for abliterated and uncensored AI models. Hugging Face checkpoints, GGUF and MLX builds, and so
-> L114:  Maintained by Offgrid Research .
+> L120:  Maintained by Offgrid Research .
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `b7c564cacd29` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bd51ed742901` · [字段定义](../../DATASET.md)*

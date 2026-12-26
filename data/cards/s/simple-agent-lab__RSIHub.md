@@ -2,9 +2,9 @@
 
 ⭐ 423 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/simple-agent-lab/RSIHub) · 组织维护 · 中文 README
 
-**面向 agent 研究者的自改进进化框架：冻结评测器、可验证谱系**
+**面向研究者的 agent 自进化实验框架，冻结评测器并记录可验证谱系**
 
-以文件为载体的 agent 进化框架：候选 agent 在冻结评测器下运行，记录每次代际的变更原因与父提交、评测记录、工件等谱系，经 guardrail 校验可变边界后吸收改进。核心机制为七阶段进化循环（select→rollout→analyze→mutate→guardrail→evaluate→absorb），stage/operator/recipe 组合模型，内置 hill_climb、aevolve、ahe、gepa、hyperagents 五种配方，试验通过 Harbor 提供容器执行与轨迹捕获。提供 evolve view 只读查看器与 evolve agent 外部 agent 控制。要求 Python 3.12+，Apache-2.0 许可。
+基于文件的 agent 自我改进框架：按 select→rollout→analyze→mutate→guardrail→evaluate→absorb 的七阶段循环运行候选 agent，评测器保持冻结且不可被候选改动，每个 recipe 声明可变更路径（mutable surface），所有生成过程写入带 Git 谱系与 archive.jsonl 记录的存档以便复现与审计。试验通过 Harbor 执行器在容器中运行并捕获轨迹；提供 hill_climb、aevolve、ahe、gepa、hyperagents 五种 recipe。面向 agent 构建者与研究者，需要 Python 3.12+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 冻结评测器与可变边界声明，评测不可被候选 agent 修改
-- 七阶段进化循环与 stage/operator/recipe 组合模型
-- archive.jsonl 与 Git 代际标签记录可复算的进化谱系
-- 内置五种进化配方并附 Terminal-Bench 2 / Tau³ Banking 基准结果
+- 评测器冻结 + 声明式变异边界（guardrail 框架强制）
+- 每次进化写入 archive.jsonl 与 Git tag，结果可重算审计
+- 9 个命名 stage 的 operator 插件体系，recipe 无代码组合
+- evolve view 本地只读查看实验健康度、进度与完整轨迹
 
 ## 适用场景
 
-- 研究者在固定评测下比较不同 agent 进化策略
-- 改进 agent 的提示词、技能包与 harness 实现
-- 审查 agent 自改进实验的谱系与可复现性
+- 在固定评测基准下对比不同 agent 进化策略
+- 迭代改进系统提示词、任务技能或 agent harness 代码
+- 需要留档每代变更原因与谱系的可复现实验
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `模型评测` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L66: RSIHub gives an agent a controlled way to improve itself. It runs candidate
-> L71: - **For agent builders:** Improve prompts, skills, harnesses, and agent code in
-> L73: - **For researchers:** Compare evolution strategies under fixed evaluation and
+> L67: RSIHub gives an agent a controlled way to improve itself. It runs candidate
+> L90: may be edited, and which evaluations admit a new generation. The framework owns
+> L119: Evaluation is never a selectable operator — it stays framework-owned. See
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-05 · 置信度 high · 依据 README sha `9200f3cf58e0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bb3649b9ab16` · [字段定义](../../DATASET.md)*

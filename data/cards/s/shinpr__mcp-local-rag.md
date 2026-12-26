@@ -1,10 +1,10 @@
 # shinpr/mcp-local-rag
 
-⭐ 450 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/mcp-local-rag) · 个人维护 · 中文 README
+⭐ 450 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/mcp-local-rag) · 个人维护
 
-**给开发者的本地优先 RAG 服务器：MCP/CLI 检索私有文档**
+**开发者本地私有文档 RAG 搜索服务器，经 MCP 或 CLI 使用**
 
-面向开发者的本地 RAG 服务器，索引本机 PDF、DOCX、Markdown、TXT 文件，检索结合语义相似度与关键词匹配，命中 API 名、类名、错误码等精确术语，结果附来源片段及标题/行号/页码供核对。通过 MCP 客户端或 npx CLI 使用，提供 9 个 MCP 工具与 sync/ingest/query/read-neighbors 等命令，支持自定义嵌入模型、混合权重、外部重排。需 Node.js 22.20+；首次联网下载约 90MB 模型后可离线运行，文档不发送到嵌入 API。不支持 Excel/PPT/图片/源码文件扩展名。
+面向开发者的本地优先 RAG 服务器：索引本机 PDF、DOCX、Markdown 与文本文件，检索时将语义相似度与关键词匹配结合，以命中 API 名、类名、错误码等技术词。结果附带来源片段及标题、行号、页码供核对引用。通过 MCP 集成到 Claude Code、Codex、OpenCode、Cursor 等客户端，也提供独立 CLI；查询输出 JSON 可管道到其他工具。需 Node.js 22.20+，无 API key、Docker 或外部数据库，首次下载约 90MB 嵌入模型后可离线运行；不支持 Excel、PowerPoint、图片与源码扩展名的文件摄取。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 本地嵌入模型索引，文档不发送到嵌入 API，下载模型后可离线运行
-- 语义相似度+关键词加权混合检索，支持 --scope 路径前缀过滤
-- 9 个 MCP 工具与 CLI 双入口，query 输出 JSON 可管道给其他工具
-- 支持自定义 Hugging Face 嵌入模型、外部重排命令与 Agent Skills 安装
+- 语义+关键词混合检索，可调 RAG_HYBRID_WEIGHT 权重
+- 9 个 MCP 工具与 CLI 双入口，查询输出 JSON 可管道
+- 支持外部重排序命令 RAG_RERANK_CMD 与可替换 HF 嵌入模型
+- 文件操作限定在配置的文档根目录内作为安全边界
 
 ## 适用场景
 
-- 让 Claude Code/Cursor 等 MCP 客户端检索本地技术文档并引用原文
-- 在终端用 CLI 索引和查询项目文档，输出接入其他工具
-- 离线或隐私敏感环境下对 PDF/Markdown 做语义搜索
+- 不把私有文档发到外部嵌入 API 的前提下做本地检索
+- 在 IDE 的 AI 客户端中直接查询本地代码与技术文档
+- 为本地文档语料建索引并按路径前缀缩小搜索范围
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L21: Search private documents from an MCP client or the terminal without sending them to an
 > L24: mcp-local-rag indexes PDF, DOCX, Markdown, and text files on your machine. Search combines
-> L160: |`query_documents`|Search with semantic matching and keyword boost|
+> L44: Use one of the examples below, or register `npx -y mcp-local-rag` and set `BASE_DIR` using your
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e60e5b7298c7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8f63a39be728` · [字段定义](../../DATASET.md)*

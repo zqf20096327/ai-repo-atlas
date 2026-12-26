@@ -1,16 +1,16 @@
 # wochenlong/lora-scripts-next
 
-⭐ 303 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 个人维护 · 中文 README
+⭐ 303 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
 
-**Windows 本地 LoRA 训练桌面应用：一站式数据集与训练管理**
+**Windows 中文 LoRA 训练 GUI：本地显卡训练角色/画风 LoRA**
 
-面向 Windows 用户的本地 LoRA 训练器，用自有图片训练角色与画风 LoRA。以桌面应用形式整合多训练引擎（Kohya sd-scripts、Musubi、AI Toolkit、DiffSynth-Studio、KohakuMossTrainer 等），覆盖 WD14 自动打标、自然语言字幕生成、样图采样预览与训练监控。提供安装包、便携包与源码（含 Linux 脚本）三种运行方式；模型权重需单独获取，各模型的硬件要求与可用引擎随版本而异。
+面向 Windows 的开源 LoRA 训练图形界面，提供中英文文档。用户用本地 NVIDIA GPU 训练二次元角色、人像或插画画风 LoRA，工作流覆盖数据集整理、WD14 自动打标与标签编辑、训练监控与样图对比。以桌面安装包、便携包和源码三种形式分发，Kohya 等训练引擎从设置页按需安装；模型与引擎有兼容矩阵，部分组合无集成入口。打标与字幕功能支持远程视觉 API 与本地 Qwen 模型。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一套界面管理多个训练引擎，含模型/引擎兼容表
-- WD14 自动打标与自然语言字幕生成（支持远程视觉 API 与本地 Qwen3.5-2B）
-- 训练样图采样、日志与 loss 监控
-- 提供便携包更新器与 Kohya 独立环境的修复/迁移流程
+- 一个界面集成多个训练引擎（Kohya/Anima Fast/Musubi/AI Toolkit/DiffSynth-Studio/KohakuMossTrainer）
+- WD14 自动打标与标签编辑，附中文标签词典
+- 训练监控与固定 prompt/seed 的样图对比
+- 支持 MOSS-Image、Qwen-Image-2.1、SDXL、Flux 等多模型的兼容矩阵
 
 ## 适用场景
 
-- 用自己的图片在本地训练角色 LoRA
-- 训练画风 LoRA 并在新场景上测试效果
-- 在 Windows 上为 MOSS-Image 等新模型跑 LoRA 训练
-- 批量准备图片数据集并自动生成标注
+- 用自己显卡训练二次元角色 LoRA
+- 训练插画风格的 LoRA 并在不同场景验证
+- 整理图片数据集并自动生成标签
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Train character and art style LoRAs from your own images. Prepare datasets, auto-tag images with WD14, and monitor t
-> L64: ## Supported training engines
-> L68: **Kohya · Anima Fast · Musubi · AI Toolkit · DiffSynth-Studio · KohakuMossTrainer**
+> L5: Next Trainer is an open-source LoRA training GUI for Windows with Chinese and English documentation. Use a local NVI
+> L83: **Kohya · Anima Fast · Musubi · AI Toolkit · DiffSynth-Studio · KohakuMossTrainer**
+> L103: |Model|Kohya|Anima Fast|Musubi|AI Toolkit|DiffSynth-Studio|KohakuMossTrainer|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b7bec53daee0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `586bdc1de816` · [字段定义](../../DATASET.md)*

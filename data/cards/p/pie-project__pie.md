@@ -2,9 +2,9 @@
 
 ⭐ 252 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/pie-project/pie) · [官网](https://pie-project.org) · 组织维护
 
-**可编程高性能模型推理服务引擎，应用级定制解码与推理**
+**可编程高性能模型推理服务引擎，WebAssembly inferlet 随模型运行**
 
-Pie 以单个二进制提供模型服务，核心机制是把 WebAssembly 程序（inferlet）运行在模型旁边：inferlet 驱动前向传播并持有状态，解码、采样、缓存与 agent 循环按应用以 Python/JavaScript/Rust 编写；模型以 Poem 程序描述。支持从 Hugging Face 导入 checkpoint 后通过 pie-server 提供服务，并对外暴露 OpenAI、Anthropic、Gemini API。需从源码以 Rust 编译构建，支持 Linux/macOS/WSL/Windows 的安装脚本。
+通用推理运行时：模型旁运行 WebAssembly 程序（inferlet），由应用以 Python、JavaScript 或 Rust 编写解码、采样、缓存与 agent 循环，并持有自身状态；模型以 Poem 程序描述，单一二进制覆盖多 GPU/图形后端。安装走源码编译或官方脚本，检查点经 ztensor 导入后由 pie-server 提供服务，同时兼容 OpenAI、Anthropic 与 Gemini API；支持 4-bit 权重导入与客户端状态保持/分叉。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Pie 以单个二进制提供模型服务，核心机制是把 WebAssembly 程序
 
 ## 能力要点
 
-- inferlet 以 WebAssembly 运行在模型旁，应用级定制解码/采样/缓存/agent 循环
-- 单二进制支持 CUDA、ROCm、Metal、Vulkan、XLA、WebGPU
-- pie-server 提供 OpenAI、Anthropic、Gemini 兼容 API
-- 客户端可在多次运行间持有并 fork inferlet 状态（working set）
+- inferlet 以 Python/JavaScript/Rust 编写解码、采样、缓存与 agent 循环
+- 单一二进制支持 CUDA、ROCm、Metal、Vulkan、XLA、WebGPU
+- pie-server 兼容提供 OpenAI、Anthropic、Gemini API
+- 支持 4-bit 权重导入与 inferlet 状态跨请求保持及分叉
 
 ## 适用场景
 
-- 为自部署的开源权重模型提供 API 服务
-- 编写自定义解码/采样逻辑的推理应用
-- 构建需要跨请求持有与分叉模型状态的 agent 应用
+- 为 LLM/多模态模型自建推理服务并兼容 OpenAI API 调用
+- 以应用定制解码、采样与 agent 循环逻辑的推理部署
+- 在多种 GPU 后端上运行同一推理服务二进制
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Pie 以单个二进制提供模型服务，核心机制是把 WebAssembly 程序
 
 > L7: Pie runs WebAssembly programs (*inferlets*) next to the model.
 > L10: Rust. Models are Poem programs; Pie ships as one binary for CUDA,
-> L77: `pie-server` also serves the OpenAI, Anthropic and Gemini APIs through the
+> L80: `pie-server` also serves the OpenAI, Anthropic and Gemini APIs through the
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `639737148340` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `26665dd15bd9` · [字段定义](../../DATASET.md)*

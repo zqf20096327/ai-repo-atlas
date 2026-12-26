@@ -2,9 +2,9 @@
 
 ⭐ 849 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/myccarl/ai-shortVideo-pipeline) · [官网](https://myccarl.github.io/ai-shortVideo-pipeline/) · 个人维护 · 中文 README
 
-**从主题到成片的开源 AI 短视频自动化生产流水线**
+**自托管 AI 短视频生成流水线：一个选题产出成片**
 
-以 FastAPI 编排、Spring Boot 网关构成的端到端短视频生产系统：输入一个主题，经创意、视觉、音频、后期、分发、优化七层流水线生成可发布视频，支持角色一致性、逐镜头审阅与重生成、电商带货视频与多租户工作区。机制上提供多模型故障转移与熔断（Resilience4j）、CLIP 图文一致性门控、音画同步自动修复、按租户计量计费与全链路追踪（Langfuse）。默认调用 Kling 等商业 API，产生真实 API 费用；可配置本地假流水线零成本运行。
+自托管的短视频生产系统：输入选题或产品照片，经七层流水线（选题→创意→视觉→音频→后期→分发→优化）生成含旁白、字幕、音乐的成片。画布统一管理主角、场景、道具并与镜头关联，支持逐镜头重拍、480p 草稿转 1080p 成片。生成前给出成本估算，按片段计费，支持每视频预算与月度限额、多客户工作区隔离。技术栈为 FastAPI + Spring Boot 网关 + Vue 3 前端，依赖 Kling、DeepSeek 等外部模型 API，MIT 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 七层解耦流水线：主题→创意→视觉→音频→后期→分发→优化
-- 多模型 failover + 熔断，视觉后端按配置切换并按序回退
-- CLIP 图文一致性门控与音画同步四级自动修复
-- 逐镜头审阅/单段重生成，每条模型调用费用可计量
+- 画布式资产管理：主角/场景/道具复用，改一处仅标记相关镜头重拍
+- 多模型故障转移与熔断：Java 网关按序回退视频后端
+- CLIP 文图一致性门控与音画同步四级自动补救
+- 逐片段计费追踪、预算与月度限额
 
 ## 适用场景
 
-- 批量生成带货短视频并做合规话术检查
-- 为自媒体批量产出带配音、字幕、BGM 的解说视频
-- 多客户工作室按租户隔离素材与预算额度
+- 从选题自动产出带旁白字幕的短视频
+- 把产品照片做成 9:16 带价格卡的带货视频
+- 多客户环境下隔离数据并分别限额地批量生产视频
 
 ## 场景标签
 
-`视频生成` `工作流自动化` · 领域:效率与自动化
+`视频生成` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3:  An open-source AI short-video factory: one topic in, a publish-ready video out
-> L119: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
-> L127: - **Pluggable visual backends**: choose the image and video model by config (`VISUAL_IMAGE_PROVIDER` / `VISUAL_VID
+> L133: - **Seven-layer pipeline architecture**: Topic (L1) → Creative (L2) → Visual (L3) → Audio (L4) → Post-production (
+> L20:  Click to play. Made end to end by the pipeline: Kling Image 4.0 keyframes, Kling 4.0 Flash video, AI voiceover, mu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `4282d4fbd949` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `39fb794d7257` · [字段定义](../../DATASET.md)*

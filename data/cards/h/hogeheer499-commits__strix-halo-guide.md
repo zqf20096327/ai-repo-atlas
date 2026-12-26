@@ -2,9 +2,9 @@
 
 ⭐ 390 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
-**AMD Strix Halo 机型本地跑 LLM 的实测教程与脚本集**
+**AMD Strix Halo 本地 LLM 实测指南与配置脚本**
 
-面向 AMD Ryzen AI MAX+ 395（Strix Halo）单机的本地 LLM 部署指南：提供 setup.sh 与 Python 向导脚本，完成内核启动参数、Mesa/RADV 升级与 Ollama Vulkan 配置，并附 GPU 与 NPU 两条运行路径、MTP 投机解码设置、llama-bench 基准表、13 台社区设备数据与原始日志。仅限 128GB 级 Ubuntu 24.04，脚本无自动回滚，需先阅读再执行。代码 MIT、文本数据 CC BY 4.0。
+面向 Ryzen AI MAX+ 395（Strix Halo）设备的本地大模型运行指南：提供 6 步 Quick Start、自动配置脚本（设置 GRUB 启动参数、Mesa/RADV、Ollama Vulkan 环境变量）、GPU 与 NPU 两条运行路径、MTP 投机解码调优参数，以及 128GB Beelink GTR9 Pro 上的 llama-bench 实测数据与 13 个社区系统的结果汇总。代码 MIT、文本数据 CC BY 4.0 双许可发布。脚本仅支持 Ubuntu 24.04 且限 120–136GiB 内存，无自动回滚。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一条 setup.sh 完成 GRUB、Mesa RADV 与 Ollama Vulkan 配置
-- Qwen4 在 Radeon GPU 与 NPU 两条运行路径的实测数据
-- Ollama 与 llama.cpp 的调优配方及 llama-bench 原始日志
-- 13 台 Strix Halo 系统的社区实测结果汇总
+- 含自动配置脚本与启动/答案自检脚本（PASS 校验）
+- GPU (Vulkan/RADV) 与 NPU 双路径实测数据，附原始日志
+- Ollama 3 行调优配方（MTP 2）：92.2 tok/s 代码测试
+- 汇总 13 个 Strix Halo 系统的社区实测结果
 
 ## 适用场景
 
-- 在 Strix Halo 迷你主机上从零搭好本地 LLM 并验证 GPU 占用
-- 为 128GB 统一内存机型挑选合适的 GGUF 量化模型
-- 购买前对比不同 OEM 的 Strix Halo 实测成绩
+- 在 128GB Strix Halo 机器上跑通本地 Qwen 模型
+- 为不同内存容量选择模型与运行参数
+- 购前对比各 OEM Strix Halo 主机的实测表现
 
 ## 场景标签
 
-`教程课程` · 领域:学习与行业
+`模型评测` `教程课程` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L1: # Strix Halo Guide: AMD Ryzen AI MAX+ 395 Local LLM Setup & Benchmarks
-> L71: Run a local LLM on the GPU of a 128GB AMD Strix Halo / Ryzen AI MAX+ 395 (Radeon 8060S) with Ubuntu 24.04, Ollama a
-> L157: ## Community-Tested Rules Of Thumb
+> L33: **All tested settings and charts:** Qwen4 on Strix Halo · technical guide
+> L60: This guide gives you one setup script and measurements from one 128GB Beelink GTR9 Pro. Community results are kept 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `63b8c4fce0b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `090aaec5e5e4` · [字段定义](../../DATASET.md)*

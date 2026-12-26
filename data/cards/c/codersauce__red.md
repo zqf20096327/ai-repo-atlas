@@ -1,10 +1,10 @@
 # codersauce/red
 
-⭐ 325 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 组织维护
+⭐ 325 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/codersauce/red) · [官网](https://rededitor.app) · 个人维护
 
-**Rust 编写的 Vim 风格终端编辑器，内置编辑器上下文的 AI agent 集成**
+**给编码 agent 使用的 Vim 风格模态终端编辑器**
 
-以 Rust 编写的 Vim 风格终端编辑器，开箱即用无需配置，提供多种模式、tree-sitter 语法高亮、内置 LSP 默认配置、原生 Git 工作区与 Lua 插件运行时（13 个内置插件）。编辑模型可在 Vim 与 Helix 之间切换（默认关闭 Helix）。AI 集成部分：通过 Codex 或 Claude Code CLI 提供 agent 工作区、内联辅助与 Codex 生成的 commit message，支持 Alt-f 观看编辑、AgentHistory 回看或回滚修改，内联功能与 commit message 仅支持 Codex。提供 Homebrew/Nix/Scoop、安装脚本、DEB/RPM、PowerShell 安装包及 Revide 桌面预览版。
+Rust 编写的模态终端编辑器，无配置即可打开文件编辑，同时支持 Vim 键位与 Helix 键位、多光标、会话脱离重连与崩溃恢复、tree-sitter 高亮与语言服务器默认配置、Lua 插件系统，以及内置的 Git 工作区（暂存、提交、rebase、分支管理）和基于本地索引的代码 explore。agent 集成方面：Codex 与 Claude Code 可通过 Red 自身 buffer 编辑文件，改动可撤销、可经 :AgentHistory 审查回退，支持行内辅助（需 Codex）与提交信息生成；agent 通过 codex login 或 Claude Code 设置。macOS/Windows/Linux 提供安装包，另有 Revide 桌面预览版。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 与 Codex/Claude Code CLI 集成，提供持久 Agent 工作区与内联辅助
-- tree-sitter 高亮 16+ 语言并内置多语言 LSP 默认配置
-- 原生 Git 操作工作区与 Codex 生成的 commit message
-- 嵌入式 Lua 5.5 运行时与 13 个内置插件
+- Codex/Claude Code 经 Red 自身 buffer 编辑，改动可撤销与 :AgentHistory 回退
+- Vim 键位与 Helix 键位双编辑模型，含多光标
+- 内置 Git 工作区与基于本地索引、无需语言服务器的代码 explore
+- Lua 插件系统与语言包扩展机制
 
 ## 适用场景
 
-- 在终端中无需配置即可使用 Vim 按键编辑文件
-- 让 agent 基于编辑器上下文修改代码并逐行回看回滚
-- 在编辑器内完成 Git 暂存、提交、rebase 等操作
-- 为编辑器编写 Lua 插件并本地测试
+- 在终端里用 Vim 键位写代码并让 agent 在编辑器内直接改文件
+- 不离开编辑器完成分支审查、暂存与提交
+- 阅读 Markdown 文档时获得表格对齐与图片渲染
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L10: Red is a Vim-style terminal editor. Open a file and start editing without
-> L146: |`Space A`|Ask the agent with editor context|
-> L168: **Set up the Agent** with `codex login` or Claude Code.
+> L3:  A Vim-style terminal editor that your coding agent works inside.
+> L36: Codex and Claude Code can edit through Red's own buffers. The change appears in the
+> L82: - **Vim keys**, with multiple cursors on `Ctrl-n`. The
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `956204c06d67` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f31a57d69de0` · [字段定义](../../DATASET.md)*

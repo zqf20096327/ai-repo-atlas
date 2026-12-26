@@ -2,9 +2,9 @@
 
 ⭐ 992 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/anthropics/buffa) · 组织维护
 
-**纯 Rust 的 Protocol Buffers 实现，支持 editions 与零拷贝视图**
+**Rust 的 protobuf 实现：支持 editions、JSON 序列化与零拷贝视图**
 
-以 protobuf editions 为核心抽象的纯 Rust 序列化库，proto2/proto3 作为 editions 的特性预设处理。支持 binary、JSON、text 三种编码，通过完整 protobuf 一致性测试套件。每类消息同时生成拥有型与零拷贝借用视图两类类型，核心运行时支持 no_std + alloc，提供运行时反射（DescriptorPool/DynamicMessage）与 gRPC 服务器反射符号查找。提供 buf 远程插件、protoc 插件与 build.rs 工作流；明确不支持 proto2 optional 自定义默认值 getter，pre-1.0 版本按 0.x 惯例小版本含破坏性变更。
+纯 Rust 编写的 Protocol Buffers 库，以 editions 为核心抽象，proto2/proto3 作为其中的特性预设；支持二进制、JSON、textproto 三种线格式，生成 owned 与 zero-copy view 两层类型，保留未知字段，提供 no_std + alloc 支持。代码生成可经 buf 远程插件或 buffa-build（build.rs，需 PATH 上有 protoc）完成。README 声明为 pre-1.0，破坏性变更体现在 minor 版本号；proto2 optional 字段的默认值 getter 与 no_std 下的作用域 JSON 解析选项属明确不支持范围。
 
 ## 筛选速览
 
@@ -16,29 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每消息生成 owned 与 zero-copy View 两层类型
-- 通过 binary/JSON/text 完整 protobuf 一致性套件
-- no_std + alloc 核心，含 serde JSON 序列化
-- 运行时反射支持免生成代码的编解码与 gRPC 服务器反射
+- editions-first 设计，proto2/proto3 作为特性预设统一处理
+- owned/borrowed 双层类型：MyMessageView<'a> 从字节零拷贝读取
+- 支持 binary/JSON/textproto 三种编码，JSON 经 serde 集成
+- 核心运行时支持 no_std + alloc
 
 ## 适用场景
 
-- 在 Rust 项目中做 protobuf 编解码替代现有 prost/protobuf 方案
-- 嵌入或网络中间件场景需要零拷贝解析与未知字段保留
-- 构建 gRPC 服务反射或 CEL 求值器/转码网关
+- 在 Rust 项目中生成并使用 protobuf 消息类型
+- 以零拷贝 view 方式解码二进制 protobuf 数据
+- 在无 std 环境（嵌入式等）使用 protobuf 序列化
+- 通过 protoc 插件或 buf 远程插件批量生成代码
 
 ## 场景标签
 
- · 领域:序列化/网络协议库
+ · 领域:开发工具/序列化库
 
 ## 证据(README 行号)
 
 > L11: A pure-Rust Protocol Buffers implementation with first-class protobuf editions support. Written by Claude and frien
-> L15: The Rust ecosystem lacks an actively maintained, pure-Rust library that supports protobuf editions. Buffa fills tha
+> L134: |`buffa`|Core runtime: `Message` trait, wire format codec, `no_std` support|
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 low · 依据 README sha `c6b145d11d31` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `69606a8897e7` · [字段定义](../../DATASET.md)*

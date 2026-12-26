@@ -2,9 +2,9 @@
 
 ⭐ 677 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/nubenetes/awesome-kubernetes) · [官网](https://nubenetes.com) · 个人维护
 
-**面向工程师的 Kubernetes 与云原生/AI 生态资源策展档案**
+**面向工程师的 Kubernetes/云原生/Agentic AI 资源策展档案**
 
-自 2018 年起维护的云原生技术参考档案，收录 21,800+ 链接，覆盖 Kubernetes、Hyperscaler、GitOps、IaC、DevSecOps、FinOps 等领域，组织为 193 个分类页面。采用双版本结构：V1 详尽档案与 V2 AI 精选门户（AI 评分、去重、成熟度徽章）。策展流程由 Python 编写的 agentic 引擎自动化执行，使用 Google Gemini 与 MCP 做链接健康检查、许可监控与资源发现，并配套 64 个架构视频播放列表。
+自 2018 年持续维护的云原生参考资源清单，收录 21,900+ 链接，按 195 个专题页组织，覆盖 Kubernetes、超大规模云、CI/CD、SRE、IaC、AI Agents/MCP 等支柱。采用双版本结构：V1 全量档案与 V2 精选门户（AI 评分≥3.5、去重、成熟度徽章）。策展流程由 Python 3.11+ 的 agentic 引擎驱动，使用 Google Gemini 与 MCP 做链接健康检查、许可监控与自动发现，并配套 64 个 YouTube 学习播放列表。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 21,800+ 链接、193 个分类页面的云原生资源档案
-- V2 门户提供 AI 评分、去重与成熟度徽章
-- 基于 Python 3.11+、Google Gemini 与 MCP 的自动策展引擎
-- 76 幅 SVG 架构蓝图与 64 个策展视频播放列表
+- 21,915+ 链接、195 个专题 Markdown 页的分类档案
+- V2 门户提供 AI 评分、去重与成熟度徽章的精选路径
+- Python agentic 引擎基于 Google Gemini 与 MCP 自动化策展
+- 76 张 SVG 架构蓝图与 64 个视频播放列表
 
 ## 适用场景
 
-- 按主题查找 Kubernetes 与云原生领域的参考资料
-- 查阅工具与项目的成熟度评估和架构蓝图
-- 为云原生学习路径查找策展的视频内容
+- 查找 Kubernetes 及云原生各领域的参考资料入口
+- 做生产技术选型时按 AI 评分快速筛选高影响资源
+- 了解 AI Agents、MCP、MLOps 等方向的生态资源分布
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L11: **Nubenetes** is a high-density, curated archive of the Kubernetes, Cloud Native, and Agentic AI ecosystem. Since i
-> L36: |**Automated Knowledge Pipeline**|**Agentic Source Code**|`src/`|Python 3.11+ agentic engine leveraging Google Gemi
-> L187: |**AI, Agents, MCP and MLOps**|1,289|5.8%|11|AI Agents and MCP, AI Engineering 2026 Roadmap, RAG and OKF, Enterpri
+> L32: |**Comprehensive Research & Deep Dives**|**V1: Exhaustive Archive**|`docs/`|21,800+ links across 193 specialized ca
+> L83: ### 1.4. 2026 Agentic High-Fidelity Standards
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `cbb361bba667` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c46eae604c5a` · [字段定义](../../DATASET.md)*

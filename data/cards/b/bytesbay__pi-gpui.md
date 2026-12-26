@@ -2,9 +2,9 @@
 
 ⭐ 306 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bytesbay/pi-gpui) · [官网](https://pi-gpui.dev) · 组织维护 · 中文 README
 
-**pi 编码代理的原生 GUI 客户端，Rust+GPUI 构建**
+**为 pi 编码 agent 提供原生桌面 GUI 的 Rust 客户端**
 
-为 pi coding agent 提供的原生桌面图形界面，用 Rust 和 Zed 背后的 GPUI 框架编写，无 Electron、无 webview。应用通过 RPC 运行用户已安装的 pi，复用其模型、扩展、技能与会话；支持多项目多会话并行、会话树/分支/回退、文件标签与 git 变更面板、跨会话搜索、SSH 远程 pi、任意语言插件（可在工具调用中绘制实时视图）。要求 pi 1.4+，macOS 13+、Linux（glibc 2.35+、Vulkan）与 Windows（beta）。提供应用内更新与 11 种界面语言。
+用 Rust 与 GPUI（Zed 的 UI 框架）编写的 pi 编码 agent 图形界面，无 Electron、无 webview，通过 RPC 运行用户已安装的 pi，复用其模型、扩展、技能与会话。功能涵盖多项目多会话侧栏、斜杠命令与技能调用、会话树与分支、跨会话搜索、文件标签与 git 变更标记、插件系统、SSH 远程 pi 接入、模型登录与上下文用量显示。要求 pi 1.4+，支持 macOS/Linux/Windows（后两者 beta）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 通过 RPC 驱动已有 pi，复用相同模型、扩展、技能与会话
-- 会话树、分支回退与跨项目全量会话搜索
-- 任意语言插件系统，可在工具调用中嵌入实时视图
-- SSH 连接远程 pi 作为普通项目使用（beta）
+- GPUI 原生界面，占用约 25 MB 磁盘、空闲约 75 MB 内存
+- 通过 RPC 复用已有 pi 的模型、扩展、技能与会话
+- 支持 SSH 连接远程 pi 作为普通项目使用（beta）
+- 任意语言编写的插件可在工具调用内渲染实时视图
 
 ## 适用场景
 
-- 在图形界面中管理多个项目的 pi 编码会话
-- 从终端把已开始的会话迁移到 GUI 继续
-- 通过 SSH 操作远程机器上的 pi 代理
+- 在图形界面管理多个项目的 pi 编码会话
+- 把终端里开始的 pi 会话迁移到桌面继续
+- 为不同项目配置独立的 pi 账户与设置
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: A native GUI for the pi coding agent, written in Rust with GPUI, the UI framework behind Zed. No Electron, no webvie
 > L44: Needs pi 1.4 or newer within pi 1.x. The app finds pi in `PI_EXECUTABLE`, `PATH` or your login shell (so nvm instal
+> L62: - Projects and their pi sessions in a sidebar. Every open session runs its own pi, so switching never stops work.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a4e7300f20be` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `07a821301bca` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Morrowmake/fitq
 
-⭐ 187 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Morrowmake/fitq) · 组织维护
+⭐ 187 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Morrowmake/fitq) · 个人维护
 
-**开源权重压缩格式与量化转换工具，面向 LLM 推理部署者**
+**面向开发者的开放权重压缩格式与 GPU 量化工具**
 
-FITQ 定义了一个开放、引擎无关的模型权重压缩格式（.fitq），配套格式规范（CC BY 4.0）、C99 参考解码器、Python 读取器、一致性测试向量，以及 Apache-2.0 的 fitq Python 包，提供多架构 CUDA/Metal/ROCm trellis 编码器，将 HuggingFace 稠密与 MoE 模型量化为 .fitq 文件。包含量化规划、自校准、KL 评测与验证子命令。当前多数推理后端尚未实现或未经硬件调优，推理内核首发于 TensorFold。
+包含两个部分：FITQ 2.0 开放权重格式规范（CC BY 4.0），采用分片 safetensors 存储、0.50–6.00 bpw 混合精度阶梯加 8-bit、直接 INT8 输出解码，并附 C99 参考解码器与一致性测试套件，供任意推理引擎独立读写；以及 Apache-2.0 的 fitq 参考量化器，从 Hugging Face 稠密与 MoE 模型生成 FITQ 2.0 检查点，提供基于敏感度的位宽分配、个性化校准、+0 B 修复、字节级校验与评测。需 Python 3.10+ 与 CUDA/ROCm/Metal 之一的 GPU。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ FITQ 定义了一个开放、引擎无关的模型权重压缩格式（.fitq）�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 开放的 .fitq 权重格式规范 v1（CC BY 4.0）与 C99 参考解码器、19/19 测试向量通过
-- fitq Python 包提供 plan/quantize/self-calib/eval/verify 等子命令，支持 HuggingFace 稠密与 MoE 模型
-- CUDA（sm_80+）、Apple Metal、AMD ROCm Wave32 三种转换器后端
-- 2.0–6.0 bpw 七种 trellis 码型混合精度，逐层与逐专家位宽分配
+- 开放格式规范附 C99 参考解码器与 19 向量一致性套件，CPU-only 可验证
+- 编码器覆盖 NVIDIA CUDA（sm_80–sm_121）、AMD ROCm/HIP（RDNA3/4）与 Apple Silicon Metal
+- 敏感度感知混合位宽分配、个性化量化与 +0 B FP32 行缩放 KL 修复
+- 支持 30 个内置模型档案及标准 Hugging Face 稠密/MoE 架构
 
 ## 适用场景
 
-- 把 HuggingFace 稠密或 MoE 模型量化为低比特权重以减小体积
-- 对量化后的模型做 KL 散度评测与基线对比
-- 为自己的推理引擎实现 .fitq 解码器并验证一致性
+- 把 Hugging Face 稠密或 MoE 模型压到 0.5–8 bpw 以适配本地显存
+- 为自研推理引擎接入 FITQ 2.0 检查点格式
+- 按个人代码工作流定制专家位宽分配
+- 量化后做字节级校验与离线评测对比
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L12: **FITQ** is an open, engine-agnostic, hardware-portable weight format for large dense and Mixture-of-Experts (MoE) 
-> L14: This repository contains the complete **FITQ** format specification, normative C99 reference decoder and test-vecto
-> L68: |**FITQ Converter (`fitq plan \|quantize \|self-calib \|eval \|eval-compare \|drafter \|verify`)**|**Released & tes
+> L14: 1. **The FITQ 2.0 Weight Format (`FORMAT.md`, `check_spec_20.py`, `reader2/`, `vectors_v2/`):** An open, engine-agn
+> L15: 2. **The `fitq` Quantizer (`fitq/`, `SKILL.md`, `docs/CONVERTING.md`):** Our open-source (`Apache-2.0`) reference c
+> L67: - **Python 3.10+** plus one of:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `a544c9e090d1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6081692c6903` · [字段定义](../../DATASET.md)*

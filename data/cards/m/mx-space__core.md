@@ -1,17 +1,17 @@
 # mx-space/core
 
-⭐ 572 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mx-space/core) · 个人维护
+⭐ 572 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mx-space/core) · 个人维护 · 中文 README
 
-**面向个人博客与创作者网站的 AI 增强 headless CMS 服务端**
+**个人博客与创作者网站的 AI 无头 CMS 服务器**
 
-Mix Space 是个人 CMS 全栈的 monorepo，包含 NestJS + Fastify + PostgreSQL + Redis 的 headless CMS 服务端、React 管理后台、原生 iOS 管理客户端、Rust 编写的 APNs 推送中继与遥测采集器，并提供 TypeScript SDK、CLI、编辑器契约与 webhook 包。AI 相关能力包括文章摘要、翻译、审核与写作工作流，AI 事件契约通过共享包统一给服务端与客户端使用。快速启动使用 corepack + pnpm 从源码安装，各应用另有独立部署文档；历史 MongoDB → PostgreSQL 迁移以独立 npm 包发布。
+Mix Space 是面向个人博客、创作者主页与内容网站的无头 CMS 的 monorepo，包含核心服务器（NestJS + Fastify + PostgreSQL + Redis）、React 管理后台、原生 iOS 客户端、Rust 推送中继与共享 SDK。AI 部分提供 AI 摘要、翻译、内容审核及写作工作流，并有共享 AI 契约包（SSE 事件类型）。提供 corepack + pnpm 的源码安装路径，运维细节在各应用子 README 中。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | MIT |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@ Mix Space 是个人 CMS 全栈的 monorepo，包含 NestJS + Fastify + PostgreSQ
 
 ## 能力要点
 
-- 服务端为 NestJS + Fastify + PostgreSQL + Redis 的 headless CMS
-- AI 摘要、翻译、审核与写作工作流，AI 事件契约共享包
-- 单仓库交付服务端、管理后台、iOS 客户端与推送中继
-- 提供类型化 api-client SDK 与带 OIDC 设备认证的所有者 CLI
+- 核心服务器为 AI 无头 CMS（NestJS + Fastify + PostgreSQL + Redis）
+- AI 摘要、翻译、审核与写作工作流，@mx-space/ai 共享 SSE 契约
+- monorepo 同时交付管理后台、iOS 客户端与 Rust 推送中继
+- 提供类型化前端 SDK @mx-space/api-client 与内容管理 CLI（mxs）
 
 ## 适用场景
 
-- 搭建个人博客与创作者主页的内容管理后台
-- 为内容站接入 AI 摘要与翻译工作流
-- 多端（Web/iOS）共享同一 CMS 后端与推送通道
+- 搭建个人博客或创作者主页的内容管理后台
+- 为博客文章生成 AI 摘要与翻译
+- 配合前端（Yohaku/Shiro）与推送中继组成完整站点
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Mix Space 是个人 CMS 全栈的 monorepo，包含 NestJS + Fastify + PostgreSQ
 
 > L18: Mix Space is an AI-powered, headless CMS for personal blogs, creator homepages, and
 > L35: |`apps/core`|`@mx-space/core`|The heart of the stack — AI-powered headless CMS server (NestJS + Fastify + PostgreSQ
-> L105: AGPLv3 + MIT — see `ADDITIONAL_TERMS.md`.
+> L49: |`packages/ai`|`@mx-space/ai`|Shared AI contracts (SSE event unions) for server and clients.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `9e69405c750d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `14966bc198da` · [字段定义](../../DATASET.md)*

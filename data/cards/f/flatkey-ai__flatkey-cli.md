@@ -2,9 +2,9 @@
 
 ⭐ 783 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
 
-**媒体团队的终端媒体生成 CLI：统一密钥与额度生成图/视频/音频/文本**
+**面向媒体团队与 AI Agent 的多模态生成 CLI，统一信用额度**
 
-通过 npm 分发的命令行工具，用户以一个 FLATKEY_API_KEY 与统一积分余额调用图像、视频、TTS、音效、音乐和文本生成命令。图像与视频生成按账号模型目录自动路由或用 --model 指定；支持本地/远程参考图、首尾帧、异步任务查询与下载、--json 机器可读输出、--dry-run 离线预览，并提供面向 Codex/Claude Code/Cursor 等 agent 的接入协议。生成通过 Flatkey 云端路由完成，video copy 功能依赖 CLI 下载的平台深度处理运行时。
+通过 npm 分发的终端工具，用单一 FLATKEY_API_KEY 和统一信用余额调用 Flatkey 路由，执行图像、视频、音频（TTS/音效/音乐）与文本生成，并提供额度查询、状态检查与模型目录发现。面向媒体团队的可重复生成流水线与脚本化测试场景，内置 Agent 协议：JSON 输出、--dry-run 离线预览、本地输出路径控制、异步任务续传（taskId 查询/下载）。生成需联网调用 Flatkey 云端路由，非本地运行模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 图像/视频/音频/文本生成统一在一个 CLI 与一个积分余额下
-- Agent 协议：--json 干净 stdout、--output、--dry-run、模型发现命令
-- 视频支持首尾帧、最多 30 张参考图与异步任务恢复
-- 模型注册表与 PLG 公开单价查询（models --pricing）
+- 单 CLI 覆盖图像、视频、TTS、音效、音乐、文本生成与模型发现
+- Agent 协议：--json 机器可读输出、--dry-run 离线预览、clean stdout
+- 异步视频任务：--no-wait 返回 taskId，可查询并下载结果
+- 视频 copy 功能基于 Depth Anything V2 深度参考重建 5-15 秒视频
 
 ## 适用场景
 
-- 媒体团队用脚本批量生成图片和视频素材
-- 把媒体生成接入 AI agent 工作流做重复测试
-- 用 TTS/音效/音乐命令生成短视频音频
+- 媒体团队为 Agent 工作流批量生成图像和视频素材
+- 脚本中按需调用 TTS、音效与背景音乐生成
+- 成本敏感的多模型生成测试，按用量付费无订阅
 
 ## 场景标签
 
-`图像生成` `视频生成` `语音合成` · 领域:内容生成
+`图像生成` `视频生成` `语音合成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L8: Creative generation from the terminal for media teams and AI agents. Generate images, videos, audio, and text throug
-> L299: `models` reads from the Flatkey console model registry. Generation calls use the Flatkey router.
-> L303: Use this when wiring Flatkey into Codex, Claude Code, Cursor, or other agents:
+> L301: `models`, `credits`, `status` and generation calls all use the Flatkey router. Login, temporary uploads and the pu
+> L305: Use this when wiring Flatkey into Codex, Claude Code, Cursor, or other agents:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `6af8f5ef2394` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `df67b814cb1e` · [字段定义](../../DATASET.md)*

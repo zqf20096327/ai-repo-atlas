@@ -2,9 +2,9 @@
 
 ⭐ 151 · C · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BrightRaider/universal-gpu-unlock) · [官网](https://www.igorslab.de/community/threads/community-projekt-universal-1-klick-uefi-booter-ada-4090-rate-limiter-unlock-40-tensor-compute-212-tflops-%E2%80%93-ram-only-kein-vbios-flash.15158/) · 个人维护 · 中文 README
 
-**RTX 20/30/40 显卡的 UEFI 开机前 Tensor 速率解锁工具**
+**RTX 20/30/40 GPU 的 UEFI 预启动 Tensor Core 解锁工具**
 
-在操作系统启动前通过 UEFI 层解锁 NVIDIA GeForce 卡被限制的 FP16/BF16→FP32 混合精度张量运算速率，仅写入内存、不刷写 VBIOS、关机即恢复原厂状态。通过 Setup.bat 制作 USB 启动盘执行，支持单次解锁、S3 睡眠后保持解锁（RTX 30/40）及安装开机驱动实现免 USB 自动解锁；附 Python Dashboard 做速度测试与功耗/频率调节，Rust CLI 提供只读状态检查。面向在本机跑本地 AI（图像生成、LLM）的游戏玩家。需 CSM 禁用、调整 Secure Boot 设置。
+在操作系统启动前于 UEFI 阶段解锁 NVIDIA GeForce RTX 40/30/20 系列卡上被限制的 FP16/BF16 张量计算速率。以 Windows 程序设置、UEFI 引导执行、RAM-only 方式运行，不写入 VBIOS，关机后恢复出厂状态。支持 ACPI S3 睡眠后保持解锁（RTX 30/40）、免 U 盘的 ESP 自动引导、Secure Boot 密钥添加、多 GPU，并提供 Rust CLI 与速度测试、Dashboard。面向在同一台 PC 上玩游戏并运行本地 AI 的用户。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 开机前 UEFI 层解锁，RAM-only 不写 VBIOS，关机恢复原厂
-- ACPI S3 睡眠后保持解锁（Ada/Ampere），免 USB 的 ESP 自动开机解锁
-- 支持 Secure Boot（可追加签名密钥）、多 GPU、Intel/AMD 平台与笔记本
-- 提供 Python Dashboard 速度测试与 Rust CLI 只读状态检查
+- RAM-only 解锁，不刷写 VBIOS，关机恢复出厂状态
+- 支持 Windows 睡眠（S3）后保持解锁（RTX 30/40）
+- 免 U 盘 ESP 自动引导，Secure Boot 可通过添加密钥保留
+- 多 GPU、Intel/AMD 平台、笔记本支持，附速度测试与 Dashboard
 
 ## 适用场景
 
-- 同一台 PC 上玩游戏兼跑本地 AI 图像/视频生成时恢复完整 FP16/BF16 速率
-- RTX 30/40 卡上做 LLM/扩散模型推理提速
-- 多卡或无头（核显输出）工作站的 GPU 解锁部署
+- 在同一台 Windows PC 上玩游戏并运行本地 AI（ComfyUI/LLM）
+- 多卡环境同时解锁多块 RTX GPU
+- 不希望对显卡做永久修改的场景
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+ · 领域:硬件/系统工具
 
 ## 证据(README 行号)
 
-> L5: Pre-boot UEFI Tensor Core unlocker for NVIDIA RTX 40 (Ada), RTX 30 (Ampere) & RTX 20 (Turing) GPUs.
 > L17: I built Universal GPU Unlock as a PC gamer who runs local AI on the same machine. NVIDIA slows down AI matrix math 
-> L126: - **Good to know:** This is my private project. You use it at your own risk.
+> L48: ## Supported Hardware
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `887ca332da37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d9267c74daa9` · [字段定义](../../DATASET.md)*

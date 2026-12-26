@@ -2,9 +2,9 @@
 
 ⭐ 176 · Cuda · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Megla123/Scream-P100) · 个人维护
 
-**在两块退役 Tesla P100 上运行大型 MoE/稠密模型的自研推理引擎集**
+**在两块旧 Tesla P100 上运行九个大模型的自研推理引擎合集**
 
-针对两块 Tesla P100 16 GB（Maxwell/Pascal, sm_60）编写的一组 LLM 推理引擎，七个引擎中六个从零实现（q4e、ink2、mg、m5n、ds4、engine-hy4），分别服务于 Qwen4-35B-A3B、Inkling 2 Mini、Muse Glimmer 1.5、Mistral 5 Nano、DeepSeek V4 Flash 等模型；提供 OpenAI 兼容 API（含图片与工具调用）、最多四路并发、最长 1M 上下文，以及 tune/bench 调优与基准脚本。运行需 CUDA 12、双 P100 及 64–128 GB 系统内存，通过 build.sh/setup.sh/run.sh 构建运行。
+为退役 Tesla P100 16 GB（及其他老卡）编写的七个 LLM 推理引擎，其中六个从零实现，分别运行 Qwen4-35B-A3B、DeepSeek V4/V4.1 Flash、Mistral 5 Nano、Muse Glimmer 1.5、Inkling 2 Mini、Hy4.1 flash、Flash-Next/Edge0 等模型，提供 OpenAI 兼容 API、工具调用与图片输入，带 MTP/草稿令牌加速、可选功率开关与 KL 数值校验说明，附 build/setup/run 脚本与调优、基准测试工具。MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 六个自研引擎分别针对特定模型与 P100 硬件实现
-- OpenAI 兼容 API，支持图片、工具调用与最多四路并发
-- 精确性开关：默认路径与构建前版本 KL 0 校验
-- tune/check.py、tune/tune.py、bench/bench.py 等调优与基准工具
+- 六个从零编写的模型专用引擎（q4e/ds4/m5n/mg/ink2/hy41）
+- OpenAI 兼容 API，支持工具调用与图片输入
+- 草稿令牌（MTP 层、DFlash 2、prompt lookup）加速与多路并发（q4e 四路）
+- 附 tune/check.py、tune/tune.py、bench/bench.py 调优与测速工具
 
 ## 适用场景
 
-- 在老旧 Tesla 数据中心卡上本地运行百亿至千亿参数 MoE 模型
-- 本地搭建 OpenAI 兼容 API 同时服务多个会话
-- 针对自己的 GPU/RAM 配置测量并调优推理开关
+- 在二手 Tesla P100/P40/M40 等老卡上本地运行大模型
+- 自建 OpenAI 兼容的本地推理 API 服务
+- 复现或调优老 GPU 上的推理性能参数
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **Big MoE and dense models on two retired Tesla P100s. Loud fans, fast tokens.**
-> L12: API: OpenAI-compatible
-> L44:  - an OpenAI-compatible API, pictures and tool calls;
+> L14: API: OpenAI-compatible
+> L24:  - Six of the engines are written from scratch:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4f20d4f1ea7f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c8d688e777fc` · [字段定义](../../DATASET.md)*

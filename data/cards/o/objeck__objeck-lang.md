@@ -1,10 +1,10 @@
 # objeck/objeck-lang
 
-⭐ 168 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 个人维护
+⭐ 168 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/objeck/objeck-lang) · [官网](https://objeck.org) · 组织维护
 
-**内置 Agent/MCP/本地模型支持与 JIT 编译 VM 的编程语言**
+**带内置 AI/MCP 能力的通用编程语言与 JIT 运行时**
 
-Objeck 是面向对象与函数式编程语言，带针对 AMD64/ARM64 的 JIT 编译运行时。语言层面将 Agent、工具、MCP 服务器与本地模型接入作为内置能力：函数经 `@tool` 文档注释声明为 MCP 工具，`obr --mcp` 启动服务器，`AgentScope` 提供步数/令牌预算与取消审批机制。标准库覆盖 HTTP/1.1-3/QUIC、JSON、正则、SQL 查询、机器学习（逻辑回归、CNN）、计算机视觉与 LLM 库（OpenAI/Gemini/Ollama/Anthropic）。提供 .deb/.pkg/.tgz 安装包与在线 Playground（42 个示例）。Alpine/musl 发行版不受支持。
+Objeck 是一门通用编程语言，使用 .obs 源文件经 obc 编译、obr 运行，VM 对 AMD64/ARM64 做 JIT 编译。语言本体之外，运行时内置面向 agent 的能力：@tool/@resource/@prompt 声明将函数暴露为工具、程序作为 MCP 服务器运行、支持预算/取消/审批的 agent 循环；标准库提供 OpenAI、Gemini、Anthropic、Ollama、ONNX Runtime、OpenCV、NLP、机器学习等库。安装方式为 Windows .msi、macOS .pkg、Linux .deb/.tgz，另提供浏览器 Playground。部分绑定（SDL2、GTK 3 等）依赖系统库。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ Objeck 是面向对象与函数式编程语言，带针对 AMD64/ARM64 的 JIT �
 
 ## 能力要点
 
-- 函数经 @tool 文档注释声明即成 MCP 工具，含类型化客户端与 stub 生成
-- provider 无关的 Agent 工具循环 API.Agent，支持取消、预算与审批
-- 内置机器学习库（CSR 稀疏矩阵、CNN、TF-IDF）与计算机视觉库
-- REPL、LSP（VSCode/Sublime/Kate）与 DAP 调试器
+- @tool 声明即可将函数作为 MCP 工具暴露，obr --mcp 运行 MCP 服务器
+- 标准库内置 Ollama（无需 key）、OpenAI、Gemini、Anthropic、ONNX 模型运行
+- JIT 编译 VM，覆盖 Linux/macOS/Windows 的 x64 与 ARM64（含树莓派）
+- REPL、LSP 插件（VSCode/Sublime/Kate）与 DAP 调试器
 
 ## 适用场景
 
-- 把现有函数快速暴露为 MCP 工具供 Claude Code/Claude Desktop 调用
-- 无需 API key 通过 Ollama 调用本地模型构建 Agent
-- AI/ML 原型验证与计算机视觉实验
-- 开发 Web 服务与实时应用
+- 让 AI 助手通过 MCP 调用自己写的 Objeck 函数
+- 在本地用 Ollama 或 ONNX 运行聊天/视觉模型做原型
+- 编写 HTTP 服务、游戏 AI（Minimax/MCTS）等常规程序
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Objeck 是面向对象与函数式编程语言，带针对 AMD64/ARM64 的 JIT �
 
 ## 证据(README 行号)
 
-> L43: - 🤖 **Agents built in**: `@tool`/`@resource`/`@prompt` declarations, `obr --mcp` servers, typed MCP clients, budget
-> L44: - 🏠 **Local or hosted models**: Ollama (no key), Anthropic, OpenAI, Gemini, ONNX, OpenCV — no third-party packages
-> L257:  * **A toolkit for AI agents** &mdash; `API.Agent` is a provider-neutral tool-use loop for Claude, OpenAI, Gemini 
+> L20: Objeck is a general-purpose programming language with its own compiler and runtime. You write a program in a `.obs`
+> L44: Serve it to Claude Code, Claude Desktop or any MCP client with `obr --mcp tool.obe`. Then call servers through type
+> L49: - 🤖 **Agents built in** (programs where an AI model calls your code): `@tool`/`@resource`/`@prompt` declarations, `
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c2c98eb3972f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d5cb55d09ef3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 94 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CloudLLM-ai/mentisdb) · [官网](https://mentisdb.com) · 组织维护
 
-**给 AI agent 提供持久记忆与版本化技能注册表**
+**给 AI agent 提供持久记忆与版本化技能注册的守护进程**
 
-为 AI agent 提供持久语义记忆与版本化技能注册表的守护进程：以追加式哈希链日志存储带类型的思想记录，技能按类 git 方式版本化（不可变版本、Ed25519 签名上传、可撤销/弃用）。支持多 agent 共享同一记忆链、上下文压缩后写入/重载检查点、跨 Claude Code/Codex/Copilot CLI 等多个编码工具共用同一后台。安装方式含 cargo 源码编译、GitHub 预编译二进制与 Docker 镜像；提供 MCP/REST 接口、TUI 与仪表盘，容器化部署需配置 bearer token/PIN 才可暴露到主机之外。
+MentisDB 是面向 AI agent 的语义记忆引擎和版本化技能注册表，以本地守护进程形式运行，提供 MCP、REST 与仪表盘三种接口。记忆以追加式哈希链存储思想条目，支持按 agent、类型、标签、时间窗口过滤查询；技能注册表以类 git 方式保存不可变版本（unified diff），上传需 Ed25519 密钥签名，历史可重建，技能可按链私有。支持多 agent 写入同一链、上下文重载检查点、会话恢复与 fleets 协调。提供 cargo、预编译二进制与 Docker 三种安装方式，二进制分标准版与 -compat 版以适配不同 glibc。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 追加式哈希链记忆日志，跨上下文重置、模型更换持久保留
-- 类 git 的技能注册表：不可变版本、diff 存储、Ed25519 签名与审计历史
-- 通过 mentisdb wizard/setup 对接多个 AI 编码工具共享同一记忆
-- 多 agent 舰队共享同一链并回写经验，支持按身份/类型/时间过滤查询
+- 追加式哈希链记忆存储，可跨上下文重置、模型更换持久保留
+- 类 git 的技能注册表：版本化 diff、Ed25519 签名、可审计撤销
+- 通过 MCP 接入 Claude Code、Codex、Copilot CLI、Cursor 等多种客户端共享同一记忆
+- 本地 ONNX 嵌入（FastEmbed）支持语义向量检索
 
 ## 适用场景
 
-- 让多个编码 agent（Claude Code/Codex/Cursor 等）共享项目记忆
-- 上下文窗口填满后通过 Summary 检查点无缝续接工作
-- 把团队踩坑经验写成技能并版本化，新成员或新 agent 直接继承
-- 编排多 agent 并行舰队并汇总各 agent 的经验教训
+- 让多个 AI 编码工具共享同一个项目记忆
+- 多 agent 编排时共享上下文并沉淀经验教训
+- 团队项目中断后恢复工作状态而无需重新解释背景
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: MentisDB is a **durable semantic memory engine and versioned skill registry** for AI agents — a persistent, hash-cha
 > L11: **Harness Swapping** — the same durable memory works across every AI coding environment. Connect Claude Code, OpenA
-> L184: Connect your local AI tools the fast way:
+> L148: |Ports|`9471` MCP (HTTP), `9472` REST (HTTP), `9475` dashboard (HTTPS). HTTPS MCP/REST (`9473`/`9474`) are off in 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `86d604880d49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fa735dba58c4` · [字段定义](../../DATASET.md)*

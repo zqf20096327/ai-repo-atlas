@@ -2,9 +2,9 @@
 
 ⭐ 115 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/drpwchen/textbook-to-note) · [官网](https://drpwchen.com/posts/textbook-to-note/) · 个人维护 · 中文 README
 
-**把个人 PDF 教材转为可检索知识库并生成全引用结构化笔记**
+**把个人 PDF 教材转为 AI 可检索知识库并生成带引注的结构化笔记**
 
-本地优先的 PDF/EPUB 处理管线，分三档渐进配置：仅转换（生成带页码标记、表格与图引用标记的 markdown，用 grep 检索）、加 AI 笔记工作流（由 Claude Code 技能撰写逐条引用的笔记，插图经规则化 QC 门）、再加通过配套仓库 ask-your-library 与本地嵌入模型实现跨书语义检索。核心策略是零 token 完成机械转换（PyMuPDF 提取、乱码检测、双栏阅读顺序重建、跨页表格合并），前沿模型只用于最终综合。繁体中文说明另有提供。
+本地优先的流水线工具：将 PDF 教材转换为文本并抽查校对（对比页面图像与文本，自动重做坏页），存入 corpus 知识库后由 Claude Code 依工作流生成带书名/章节/印刷页码引注、含插图提取的 Markdown 与 HTML 笔记。转换环节不经 LLM，仅校对与综合环节消耗 Claude 配额；另有免安装的 NotebookLM 提示词路线与不依赖 Claude 的纯命令转换回退。面向不想写程序的读者（Windows/Mac），需付费 Claude 计划；密码保护 PDF 不支持，扫描版处理成本更高。
 
 ## 筛选速览
 
@@ -12,34 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | locked-api |  |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 零 token 的本地 PDF/EPUB 转换，含静默失败检测与双栏阅读顺序重建
-- 图表提取与 OCR 页面须经规则化 QC 门后才交给 AI 判断
-- 每条笔记声明溯源到书籍与章节，AI 推断内容被标记
-- 按 Profile A/B/C 渐进堆叠，A 档无需 RAG、索引或嵌入模型
+- PDF→文本转换 + 图像抽查校对，坏页自动重做并标记
+- 笔记含书名/章节/印刷页码引注与插图提取，附 HTML 版
+- 本地优先：转换零 LLM token，仅校对与综合消耗 Claude 配额
+- 提供免安装 NotebookLM 提示词路线与纯命令回退
 
 ## 适用场景
 
-- 把数百本专业参考书转成可 grep、可检索的 markdown 库
-- 让 Claude 基于自己的教材写逐条引用、含插图的学习笔记
-- 多本教材间按语义跨书检索某个概念的位置
+- 把医学生教材转成可提问的知识库并生成复习笔记
+- 为旧扫描版 PDF 教材重建可选择的文本层
+- 零编程经验按步骤在约 30 分钟内完成第一份笔记
 
 ## 场景标签
 
-`知识库管理` `RAG` `语义搜索` `OCR` · 领域:知识与检索
+`知识库管理` `RAG` `OCR` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: Turn your own PDF textbooks into an AI-searchable knowledge base and structured, fully-cited notes — figures include
-> L30: |**B · A + the note workflow**|An AI writes structured, per-claim-cited notes from that corpus, with figures extrac
-> L59: - **Local-first, token-frugal** — the expensive AI is reserved for synthesis, never mechanical page-by-page reading
+> L44: |**Cost**|The tool is free. Checking a book and writing notes use Claude Code, which needs a paid Claude plan (Pro 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2f7815f4fecd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bb0bda7e90e3` · [字段定义](../../DATASET.md)*

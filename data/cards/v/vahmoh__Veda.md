@@ -2,44 +2,45 @@
 
 ⭐ 224 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/vahmoh/Veda) · [官网](https://www.vedaos.org) · 个人维护
 
-**内置 AI agent 的 Rust 桌面操作系统，可对话操作整机**
+**内置 AI 代理的 Rust 桌面操作系统：可用作桌面或交给代理操作**
 
-用 Rust 编写的操作系统，从 UEFI 引导、微内核到窗口系统和应用均为 Rust；agent 作为系统服务自启动，通过与应用相同的类型化动作代码（内置 100 余个动作）操作桌面，敏感与不可逆操作需用户确认。提供 Desktop Mode 与 Agentic Mode 两种模式，Super+A 切换。语言模型默认在本机运行，也可配置 Anthropic/OpenAI 的服务模型。支持 QEMU 运行、x86-64 物理机 USB live 启动与磁盘安装，ARM64 支持 QEMU。
+以 Rust 从零编写的操作系统，代理作为系统服务随启动常驻，通过与应用键盘鼠标同一套类型化动作（内置逾 100 个）操作所有应用，不可跳过的确认机制拦截敏感与破坏性操作。提供 Desktop 与 Agentic 两种模式，Super+A 切换且保留窗口状态。运行语言模型在本机执行，亦可配 Anthropic/OpenAI 的服务模型。支持在 QEMU 与 x86-64 实机（UEFI 启动、可装盘）及 ARM64 QEMU 上运行，附带完整桌面组件与包管理器。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 微内核 Rust 操作系统，agent 作为用户态服务随系统启动
-- 应用声明类型化动作供 agent 调用，内置动作超过 100 个
-- 不可逆操作需桌面 shell 确认的同意机制
-- 本地语言模型推理，或改用自带密钥的 Anthropic/OpenAI 服务模型
+- 代理以类型化动作操作应用，与键盘鼠标运行同一代码
+- 确认机制由系统持有敏感与破坏性操作，仅桌面 shell 可应答
+- 语言模型、语音与代理名称均为本机设置项，模型在本机运行
+- Linux 驱动运行于自身 hypervisor 的 VM 中，由 IOMMU 隔离并可自动重启
 
 ## 适用场景
 
-- 在 QEMU 或物理机上体验带对话式 agent 的桌面系统
-- 用语音或文字让 agent 代为操作桌面应用（换壁纸、播放音乐、删除照片等）
-- 开发 agentic 应用：通过 ui toolkit 声明动作接入系统 agent
+- 在 QEMU 或实体机上体验内置代理的操作系统
+- 通过语音或文字让代理代为操作桌面应用
+- 为本机运行的本地语言模型提供桌面与执行环境
+- 为应用声明代理可调用的类型化动作接口
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
+> L3: **The Agentic-Native Operating System**
 > L5: An operating system written in Rust, with an agent built into the system: use it as a desktop, or hand it the screen
 > L23:  An agent in the system A service from boot that wakes when you say its name. Its model, its voice and even its nam
-> L24:  Actions, not screen scraping Applications declare typed actions that run the same code as the keyboard and mouse. 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5a34534708b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `41ca42aa37bb` · [字段定义](../../DATASET.md)*

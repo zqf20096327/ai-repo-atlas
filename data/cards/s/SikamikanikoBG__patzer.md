@@ -2,9 +2,9 @@
 
 ⭐ 120 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SikamikanikoBG/patzer) · [官网](https://sikamikanikobg.github.io/patzer/) · 个人维护
 
-**自托管国际象棋平台：复盘、对弈、教学，AI 教练接入本地 LLM**
+**自托管国际象棋平台：复盘、对弈、教学与本地 LLM 教练**
 
-单 Docker 容器的自托管国际象棋应用，复刻 Chess.com/Lichess 工作流：拉取 Chess.com/Lichess 对局或粘贴 PGN，用内置 Stockfish 做逐步分类（Brilliant→Blunder）、准确率、估算 Elo 与评估曲线；支持对 Stockfish 七档对弈、同服务器 WebSocket 实时 PvP、69 课互动教学与开局训练器。AI 教练为可选功能：服务器端先用 chess.js 与 Stockfish 算出事实，再交给用户自备的 Ollama/LM Studio/vLLM 主机转述，且每个回答先对照引擎结论校验。多用户、多语言、无遥测。
+单 Docker 容器的自托管国际象棋应用，提供对 Chess.com/Lichess 公开棋局的引擎复盘（基于内置 Stockfish 的着法分类、准确率、Elo 估计、评估曲线）、15 个风格化 bot 对弈、同服务器 WebSocket PvP、4000 道 Lichess 谜题、71 课教学与开局训练器。AI 教练需用户自备 Ollama/LM Studio/vLLM 主机（或 DeepSeek/Gemini/OpenRouter 密钥），仅解释着法而事实判定由服务端引擎完成，答案与引擎矛盾会被拦截。多用户、儿童模式、9 种语言。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 内置 Stockfish 的对局复盘：逐步分类、准确率、估算 Elo、引擎推荐线
-- AI 教练由服务器先算事实再交 LLM 转述，答案须过引擎校验以防幻觉
-- 对 Bot 七档对弈、同服实时 PvP、69 课教学与开局复习队列
-- 单容器部署于 Pi/NAS/旧笔记本，无云端依赖与遥测
+- 内置 Stockfish 复盘：9 级着法分类、准确率、Elo 估计与评估曲线
+- AI 教练接入自备 Ollama/LM Studio/vLLM 主机，仅本地/内网地址，教练不得与引擎结论矛盾
+- 15 个带等级与风格的 bot、4000 道 Lichess 谜题、71 课互动教学与开局训练
+- 多用户管理台、儿童模式与 OpenID Connect 单点登录
 
 ## 适用场景
 
-- 在家里服务器上复盘我在 Chess.com/Lichess 的公开对局
-- 不用账号也能给孩子一个带 kid-mode 的家庭对弈平台
-- 接入我自己的 Ollama 让本地小模型解释每步棋的成败原因
+- 在家用 NAS 或旧笔记本自建家庭国际象棋平台
+- 导入 Chess.com/Lichess 棋局做引擎复盘
+- 用本地 LLM 给孩子当象棋教练并启用儿童模式
+- 在开局训练器和谜题中复习自己的错着
 
 ## 场景标签
 
- · 领域:游戏/自托管平台
+ · 领域:游戏/自托管服务
 
 ## 证据(README 行号)
 
 > L5:  Your private Chess.com. Self-hosted, AI-coached, family-friendly.
-> L37: - **AI Coach (your LLM)** — point at any Ollama, LM Studio or vLLM host (or, if you have no GPU to spare, the hoste
+> L39: - **AI Coach (your LLM)** — point at any Ollama, LM Studio or vLLM host (or, if you have no GPU to spare, the hoste
+> L173:  Architecture: your browser talks HTTPS/WebSocket to one Docker container running a Hono server, native Stockfish 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d67d24e4ed5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cba7af20278c` · [字段定义](../../DATASET.md)*

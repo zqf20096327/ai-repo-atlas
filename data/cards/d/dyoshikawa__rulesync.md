@@ -2,9 +2,9 @@
 
 ⭐ 1,770 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
-**为多款 AI 编码工具统一生成/导入配置文件的 CLI**
+**为多种 AI 编码工具统一生成配置文件的 Node.js CLI**
 
-Node.js CLI 工具，从统一的 .rulesync 规则文件自动生成各类 AI 开发工具的配置文件，覆盖 rules、MCP、commands、subagents、skills、hooks、permissions 等特性。支持从既有配置（CLAUDE.md、.cursorrules 等）导入，提供 convert 命令在工具间直接转换配置。通过 npm、Homebrew tap 或独立二进制分发，支持项目级与全局级两种模式，并维护被弃用工具的冻结兼容目标。
+从统一的 .rulesync/ 规则文件出发，为 60 余种 AI 编码工具（Claude Code、Cursor、Copilot、Codex CLI 等）自动生成各自的配置文件，覆盖 rules、commands、MCP、subagents、skills、hooks、permissions 等特性，并支持从既有配置导入、工具间直接转换（convert）。提供 npm、Homebrew、单二进制三种安装方式，npm 包需 Node.js 22.22.2+。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Node.js CLI 工具，从统一的 .rulesync 规则文件自动生成各类 AI �
 
 ## 能力要点
 
-- 统一规则文件生成 70+ AI 编码工具的配置
-- import 命令从 CLAUDE.md/.cursorrules 等既有配置导入
-- convert 命令无需 .rulesync/ 中间文件直接跨工具转换
-- npm、Homebrew tap 与独立二进制三种安装方式
+- 统一 .rulesync/ 作为单一事实来源，自动生成各工具配置
+- 支持 rules/mcp/commands/subagents/skills/hooks/permissions 等特性矩阵
+- import 导入既有配置，convert 一键跨工具转换
+- 提供 npm / Homebrew / 单二进制安装
 
 ## 适用场景
 
-- 团队同时使用多款 AI 编码工具时统一维护一份规则源
-- 把现有 Cursor 规则迁移到 Copilot 和 Claude Code
-- 在 CI 中自动同步各工具的 MCP 与 skills 配置
+- 团队同时使用多个 AI 编码工具时统一维护一套规则
+- 把 Cursor 规则迁移到 Copilot 和 Claude Code
+- 从既有配置文件导入并纳入统一管理
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码工具配置管理
+ · 领域:开发者工具/AI 编码生态
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `44db615322d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cf2090f11d3b` · [字段定义](../../DATASET.md)*

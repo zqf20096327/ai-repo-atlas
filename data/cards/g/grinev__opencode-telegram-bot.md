@@ -2,9 +2,9 @@
 
 ⭐ 1,410 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/grinev/opencode-telegram-bot) · 个人维护
 
-**OpenCode 的 Telegram 移动客户端：手机上运行并监控本地 AI 编码任务**
+**通过 Telegram 手机远程运行和监控本地 OpenCode 编码任务**
 
-运行在本地机器上的 Telegram Bot，作为 OpenCode CLI 的远程客户端：用户从手机发送提示词、查看实时状态、切换模型、管理会话与 git worktree、审批权限交互、转录语音消息并通过 Whisper 兼容 API 提交。支持 OpenCode V1/V2，提供用户 ID 白名单、定时任务、消息队列与文件收发。安装方式为 npx 直接运行或 npm 全局安装，亦提供 Docker 容器部署（OpenCode 留在宿主机）。不开放端口，仅连接本地 OpenCode 服务与 Telegram Bot API。
+运行在本机的 Telegram 机器人，作为 OpenCode CLI 的远程客户端：从手机发送编码任务、跟踪实时进度、切换模型、管理会话与 git worktree。支持 OpenCode V1/V2，提供消息队列与 Steer、定时任务、语音消息经 Whisper 兼容 API 转写、文件收发、交互式问答审批、上下文与费用查看等功能。通过 Node.js 运行，仅连接本地 OpenCode 服务与 Telegram Bot API，不开放端口；提供用户 ID 白名单。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 远程发送编码任务并以文件形式接收完整结果
-- 实时状态：项目/worktree、模型、上下文用量与变更文件列表
-- 语音消息转录（Whisper 兼容 API）与交互式权限审批按钮
-- 定时任务、消息队列与多语言界面（含简体中文）
+- 支持 OpenCode V1/V2，本地运行、无开放端口
+- 会话/项目/worktree 管理与实时状态、子代理进度展示
+- 语音消息转写与文件（图片/PDF/文本）收发
+- Docker 部署与 systemd/pm2 进程管理支持
 
 ## 适用场景
 
-- 离开电脑时用手机监控和推进 AI 编码任务
-- 远程回答 agent 提问并批准权限请求
-- 管理多个 OpenCode 项目、会话与 worktree 的切换
+- 在手机上远程给本地编码代理发任务并监控进度
+- 通勤或外出时继续推进本地代码会话
+- 通过定时任务让编码任务按计划自动运行
 
 ## 场景标签
 
-`编码 Agent` `语音识别` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L11: OpenCode Telegram Bot is a secure Telegram client for OpenCode CLI that runs on your local machine.
 > L13: Run AI coding tasks, monitor progress, switch models, and manage sessions from your phone.
-> L36: - **Model switching** — pick models from OpenCode favorites and recent history directly in the chat (favorites are 
+> L30: - **OpenCode V2 support** — works with the new OpenCode V2 as well as the classic V1; for setup details, see Old an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `bd070ab5c26c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3f440bd96439` · [字段定义](../../DATASET.md)*

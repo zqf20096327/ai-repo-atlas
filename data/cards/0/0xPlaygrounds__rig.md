@@ -2,9 +2,9 @@
 
 ⭐ 9,545 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
-**Rust 库与终端编码 agent，用于构建模块化 LLM 应用**
+**Rust 的 LLM 应用库与可拆装终端编码 agent**
 
-包含两部分：一个 Rust 库（rig-core），支持直接提问、对话、工具调用、嵌入与向量检索、结构化抽取、流式输出、语音会话等；以及基于该库的终端编码 agent，其工具、命令、会话与终端视图均实现为 Bevy 插件，可拆卸替换，支持 /reload 热重建、JSON 行协议供脚本驱动、可选子 agent，并可通过 rig-bridge 插件接入其他编码 agent 作为模型提供方。库与 agent 均通过 cargo 分发，支持 WASM 构建。
+提供两部分：一个 Rust 库（rig-core），支持多 provider 的补全、嵌入、转录与图像生成调用，可用 Rust 函数注册为工具，内置内存索引、十几种向量存储接口、流式输出、外部工具调用与 OpenTelemetry GenAI 支持，rig-core/rig-agent 可编译为浏览器 WASM；以及建立在该库上的终端编码 agent，其工具、命令、会话、登录与终端视图均为 Bevy 插件，可单独关闭或替换，/reload 热重建。通过 rig-bridge 插件可复用其他编码 agent 的登录作为模型来源。Linux/macOS 运行，需 Rust 1.97.1+。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- Rust 库形式提供 LLM 应用构建：chat、工具调用、嵌入索引、类型化抽取
-- 终端编码 agent 以 Bevy 插件架构组织，组件可开关/替换/热重载
-- JSON 行 stdin/stdout 协议可供脚本或其他 agent 驱动
-- 支持 completion、embedding、transcription、audio、image 多类模型接口
+- Rust 库支持补全、嵌入、转录、音频与图像生成多类模型调用
+- 向量存储统一接口，十余种后端以 Cargo feature 启用
+- 编码 agent 的组件均为 Bevy 插件，可拆卸替换并热重载
+- rig-bridge 可将其他编码 agent 的登录作为模型 provider
 
 ## 适用场景
 
-- 在 Rust 项目中接入多家模型提供商构建 agent 应用
-- 在终端里运行可定制插件化编码 agent
-- 通过脚本或另一个 agent 以 JSON 协议驱动编码任务
+- 用 Rust 编写带工具调用与流式输出的 LLM agent
+- 本地/内存向量检索与文档嵌入索引
+- 在终端使用可插件化定制的编码 agent
+- 为脚本或外部 agent 提供 JSON 行协议驱动接口
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  Rig is a harness: a Rust library for writing AI agents, and a coding agent built on top of it.
-> L61: Switch providers by changing the model line.
+> L60: ## The library
+> L64: Switch providers by changing the model line.
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `bbfe9d500e49` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f73f89119085` · [字段定义](../../DATASET.md)*

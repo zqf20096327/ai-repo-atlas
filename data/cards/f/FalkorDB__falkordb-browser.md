@@ -2,9 +2,9 @@
 
 ⭐ 139 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FalkorDB/falkordb-browser) · [官网](https://www.falkordb.com/) · 组织维护
 
-**FalkorDB 图数据库的浏览器端可视化管理界面**
+**FalkorDB 图数据库的浏览器端可视化与管理界面**
 
-面向 FalkorDB 图数据库的 Web 管理界面：连接数据库后可编写 Cypher 查询、以 2D/3D 交互图或表格查看结果、在画布上直接增删改节点与关系、管理图与用户角色、通过 LOAD CSV 导入数据、查看 EXPLAIN/PROFILE 查询计划。AI 功能为可选项（自然语言转 Cypher、修复与优化查询），需自行配置 OpenAI、Groq、xAI、Ollama 或 LM Studio 模型。部署形态包括 Docker、Kubernetes/Helm、桌面应用与移动壳，源码运行需 Node.js 24+ 和一个 FalkorDB 实例。
+FalkorDB 的 Web 界面：连接数据库后可编写 Cypher 查询，结果以交互式 2D/3D 图或表格呈现，支持在画布上直接增删改节点与关系，并提供图管理（创建/复制/导出/导入 CSV）、用户与角色管理、查询计划树读取等功能。可选启用 AI 辅助：自然语言转 Cypher 聊天、Fix with AI 与 Optimize，可接入 OpenAI、Groq、xAI、Ollama 或 LM Studio 模型。部署方式包括 Docker、Kubernetes Helm、桌面应用、移动端壳与源码构建（需 Node.js ≥ 24）。
 
 ## 筛选速览
 
@@ -21,25 +21,25 @@
 ## 能力要点
 
 - Cypher 编辑器：语法高亮、自动补全、内联诊断与查询历史
-- 2D/3D 交互图画布，支持按标签筛选与样式设置，可就地编辑数据
-- 可选 AI 辅助：English to Cypher、Fix with AI 与 Optimize，支持多家模型后端
-- 支持 FalkorDB 4.x（C 引擎）与 6.x（Rust 引擎），兼容 Redis/Valkey 后端
+- 交互式 2D/3D 图画布，可在画布上直接编辑节点与关系
+- 可选 AI 辅助（英文转 Cypher、Fix with AI、Optimize），支持 OpenAI/Groq/xAI/Ollama/LM Studio
+- 支持 FalkorDB 4.x 与 6.x，兼容 Redis 或 Valkey 后端
 
 ## 适用场景
 
-- 连接 FalkorDB 数据库，编写并可视化 Cypher 查询结果
-- 在画布上直接创建、编辑、删除节点与关系
-- 用自然语言生成 Cypher 查询并对查询做 AI 修复与优化
-- 通过 Helm 在 Kubernetes 集群中部署图管理界面
+- 在浏览器中查询和可视化 FalkorDB 图数据
+- 通过界面管理图数据库的用户、配置与数据导入
+- 用自然语言生成 Cypher 查询图数据
 
 ## 场景标签
 
-`知识图谱` · 领域:知识与检索
+`知识图谱` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L20: FalkorDB Browser is the web interface for FalkorDB. Connect to a database, write Cypher,
 > L37: - **AI assistance (optional).** Chat (English to Cypher), **Fix with AI** and **Optimize**, with
+> L38:  OpenAI, Groq, xAI, Ollama or LM Studio models.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `5d470df1e228` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6d706e310d7c` · [字段定义](../../DATASET.md)*

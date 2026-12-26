@@ -2,9 +2,9 @@
 
 ⭐ 365 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fishaudio/fish-audio-hermes) · [官网](https://fish.audio) · 组织维护
 
-**让 Hermes agent 接入 Fish Audio 语音合成与转写的官方插件**
+**让 Hermes agent 说话与听写的 Fish Audio 官方插件**
 
-由 Fish Audio 维护的 Hermes Agent 官方插件，为 Hermes CLI、消息应用与桌面端提供语音能力：基于 Fish Audio S3/S2/Drama 3 模型的情感化语音合成（80+ 语言）、短样本声音克隆与文字描述的声音设计、实时听写与带说话人/时间戳/SRT 字幕的转写。通过 /fish 命令与 fish_audio 工具集调用，支持语音库搜索、声音别名、发音词典与定时语音播报；合成、转写、克隆按 Fish Audio 计费，需 API key，要求 Hermes >= 0.21.5。
+Fish Audio 官方维护的 Hermes Agent 插件，为 agent 接入 Fish Audio 语音服务：覆盖 80+ 语言的表情化语音合成、文字描述或短样本的声音设计与克隆、实时听写与带说话人/时间戳/SRT 字幕的转录。通过 /fish 系列聊天命令与 fish_audio 工具集操作，含语音库搜索、别名、发音词典、余额查询等功能；语音克隆与删除经 Hermes 审批门。合成与转录为计费调用，需 Fish Audio API key，STT 不支持自定义词表。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 提供语音合成、克隆、设计、实时听写与转写（含说话人与 SRT 字幕）
-- /fish 命令族与 fish_audio 工具集（fish_speak/fish_transcribe 等）
-- 可复用发音词典（多版本管理，删除需 Hermes 审批）
-- 脚本化 CLI（--json 输出、不交互）与定时语音播报
+- 表情化语音合成：支持 [excited]、[whispering] 等情绪标记与多说话人对话
+- 声音克隆与文字描述式声音设计，克隆/删除经 Hermes 审批门
+- 实时听写（transcribe-stream-2）与带说话人、时间戳、SRT 字幕的转录
+- 发音词典：版本化规则列表，支持别名与可复用发音配置
 
 ## 适用场景
 
-- 让 Hermes agent 用自然语音回复消息或朗读内容
-- 把会议录音转成带说话人与字幕的文本
-- 克隆或设计专属声音并保存为别名在对话中使用
+- 让 Hermes agent 用语音回复消息或朗读内容
+- 给聊天中的语音笔记生成带字幕的转录
+- 为客服 agent 设计专属声音并克隆自定义音色
+- 定时生成语音晨报简报
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L7: The official Fish Audio plugin for Hermes Agent,
-> L16: hermes plugins install fishaudio/fish-audio-hermes --enable --yes-deps
+> L63: |**Expressive speech**|Fish Audio S3 and S2 models follow emotion and delivery cues such as `[excited]`, `[whisperi
+> L68: |**Speech-to-text**|Voice notes use `transcribe-2-pro`. Live dictation uses native realtime (`transcribe-stream-2`)
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `d1519c55f6b6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9c45360fa3d1` · [字段定义](../../DATASET.md)*

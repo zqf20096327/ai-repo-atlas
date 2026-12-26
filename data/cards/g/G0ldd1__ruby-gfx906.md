@@ -2,9 +2,9 @@
 
 ⭐ 85 · C++ · MIT · 推送 2026-12-24 · [GitHub](https://github.com/G0ldd1/ruby-gfx906) · 个人维护
 
-**面向 AMD MI50/MI60 等 gfx906 GPU 的本地 LLM 推理引擎**
+**在 AMD MI50/MI60 等gfx906显卡上运行 LLM 推理的引擎**
 
-Ruby 是一个针对 AMD Instinct MI50/MI60、Radeon VII 与 Radeon Pro VII（gfx906）的推理引擎，使用自研 GPU kernel 运行 Qwen、Muse Glimmer、Inkling 等 GGUF 模型文件，以单个 Docker 镜像分发，暴露 OpenAI、Ollama 与 Anthropic 兼容 API。支持图像与视频输入、单卡最多 8 路并发会话、最长 262K（Qwen4 可达 1M）上下文、tool call 与结构化输出、嵌入与重排序，并提供双卡 row/tensor/layer split。面向持有 gfx906 显卡的用户在本地运行模型；CPU 侧代码来自内嵌的 llama.cpp。
+Ruby 是面向 AMD Instinct MI50、MI60、Radeon VII 与 Radeon Pro VII（gfx906）的推理引擎，使用自有 GPU 内核运行 Qwen、Muse Glimmer、Inkling 等 GGUF 文件，以单个 Docker 镜像分发。提供 OpenAI、Ollama 与 Anthropic 兼容 API，支持图像与视频输入、单卡最多 8 路并发会话、最长 262K（Qwen4-35B-A3B 可至 1M）上下文、tool calls 与结构化输出，并提供双卡拆分（row/tensor/layer）与 MTP 头加速。MIT 许可，单人维护项目。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Ruby 是一个针对 AMD Instinct MI50/MI60、Radeon VII 与 Radeon Pro VII（gf
 
 ## 能力要点
 
-- 自研 GPU kernel 运行 GGUF 文件，以单个 Docker 镜像分发
-- 提供 OpenAI、Ollama 与 Anthropic 兼容 API，Open WebUI/SillyTavern/Claude Code 可直接连接
-- 支持图像与视频输入、单卡最多 8 路并发会话与长上下文（至 1M）
-- 双卡 row split、tensor split、layer split 三种拆分模式
+- 自有 gfx906 GPU 内核，运行 Qwen/Muse Glimmer/Inkling GGUF 文件
+- 单 Docker 镜像，兼容 OpenAI、Ollama、Anthropic 三种 API
+- 单卡最多 8 路并发会话，双卡 row/tensor/layer 拆分
+- MTP 头加速与 `ruby pull` 自动选文件并预检显存
 
 ## 适用场景
 
-- 在 MI50/MI60 等 gfx906 显卡上本地运行大语言模型
-- 用现有 OpenAI 兼容客户端接入本地推理服务
+- 手头有 MI50/Radeon VII 显卡想在本地跑 LLM
+- 给 Open WebUI、SillyTavern、Claude Code 等接入本地推理后端
 - 单卡同时服务多个聊天会话
-- 两张 16GB 卡通过 layer split 运行较大模型
+- 在两张卡上拆分运行超出单卡显存的模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Ruby 是一个针对 AMD Instinct MI50/MI60、Radeon VII 与 Radeon Pro VII（gf
 
 > L18: **Ruby** is an inference engine for the AMD Instinct MI50 and MI60, Radeon VII and Radeon Pro VII (gfx906). It runs
 > L19: Inkling GGUF files with its own GPU kernels, and ships as a Docker image that speaks the OpenAI, Ollama and Anthrop
-> L153: - **Your apps:** OpenAI, Ollama and Anthropic APIs, so Open WebUI, SillyTavern and Claude Code just connect
+> L149: - **Your apps:** OpenAI, Ollama and Anthropic APIs, so Open WebUI, SillyTavern and Claude Code just connect
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ae44c1291a39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3fb0b0a371cf` · [字段定义](../../DATASET.md)*

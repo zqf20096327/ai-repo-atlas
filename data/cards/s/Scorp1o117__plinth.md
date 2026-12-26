@@ -2,9 +2,9 @@
 
 ⭐ 228 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Scorp1o117/plinth) · [官网](https://plinth.sc117.org/) · 个人维护 · 中文 README
 
-**Windows/Linux 桌面工具：一键在本地运行 Hugging Face 模型并提供 OpenAI 兼容 API**
+**Windows/Linux 本地 LLM 运行器：选模型自动配引擎并提供 OpenAI/Anthropic 兼容 API**
 
-Plinth 提供桌面应用与命令行两种形态，用于在本地运行语言模型：读取 GGUF/safetensors 头部判断硬件兼容性与显存需求，下载模型文件并校验 SHA-256，启动推理引擎，并在固定地址 http://127.0.0.1:17870/v1 提供 OpenAI 兼容 API 与 Anthropic Messages 格式。内置监控面板展示速度、显存与 GPU 利用率，支持一键更新/回滚引擎、多实例网关与嵌入实例。限制：同一时间只运行一个模型（切换/实例模式除外），Linux 对 Strata 与 Basalt 引擎为尽力支持。
+在本地 PC 运行大语言模型的桌面应用：读取模型文件头部元数据，与显存、内存和磁盘对比，在下载前给出能否运行的判定与版本建议；模型经 Hugging Face（默认 hf-mirror.com，ModelScope 可选）下载并做 SHA-256 校验。在 llama.cpp、Strata、PolyStrata、Basalt 四个引擎中按显卡建议其一，统一对外提供 OpenAI 与 Anthropic 兼容 API，客户端换模型无需改地址。仅支持 Windows 10/11 x64 与 Linux x86_64（glibc≥2.39），无 macOS 版。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@ Plinth 提供桌面应用与命令行两种形态，用于在本地运行语言�
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 下载前读取模型头部判断本机可否运行及所需显存/量化档位
-- 固定本地端口的 OpenAI 兼容 API，另支持 Anthropic Messages 格式
-- SHA-256 下载校验、内容寻址硬链接导入与可回滚的引擎更新
-- 多实例网关模式支持多模型并行与 /v1/embeddings
+- 下载前读取 GGUF 等文件头，比对显存/内存/磁盘给出可运行判定
+- 四个引擎（llama.cpp/Strata/PolyStrata/Basalt）按显卡建议并可切换
+- 统一本地端点提供 OpenAI 与 Anthropic 兼容 API，换模型地址不变
+- SHA-256 校验、断点续传、每模型多命名配置文件
 
 ## 适用场景
 
-- 在 Windows/Linux 上不经命令行配置直接运行本地 GGUF 模型
-- 为 Cherry Studio、Chatbox、VS Code、Open WebUI 等客户端提供统一本地 API 地址
-- 用内置基准测试在本机比较不同推理引擎的表现
-- 通过局域网共享让同一网络内的设备访问本地模型
+- 在自家 PC 上跑本地模型并接入 Cherry Studio、Open WebUI、Cline 等客户端
+- 下载大模型前先确认显存和磁盘够不够
+- 在多个引擎间切换对比同一模型的性能
 
 ## 场景标签
 
@@ -38,9 +37,9 @@ Plinth 提供桌面应用与命令行两种形态，用于在本地运行语言�
 
 ## 证据(README 行号)
 
-> L19: Plinth is a desktop app and command line for Windows 10/11 x64 and Linux x86_64 (Ubuntu 24.04+, Debian 13+) that ru
-> L27:  Check the fit before the download Plinth reads GGUF and safetensors headers straight from Hugging Face and says wh
-> L76: **OpenAI-compatible** (Cherry Studio, Chatbox, VS Code, Open WebUI, the OpenAI SDKs):
+> L5: **Plinth runs large language models on your own PC, and keeps them steady.** Pick one and it tells you whether it wi
+> L27: Your apps connect to plinth, not to a model. Load a different model and the address stays the same, so there is not
+> L87: |llama.cpp|GGUF as it is|Any, or none: CUDA, Vulkan or processor|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8052a1ee7b10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a8889aa77275` · [字段定义](../../DATASET.md)*

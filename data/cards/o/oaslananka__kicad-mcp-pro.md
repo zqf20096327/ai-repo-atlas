@@ -2,9 +2,9 @@
 
 ⭐ 329 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/oaslananka/kicad-mcp-pro) · [官网](https://oaslananka.github.io/kicad-mcp-pro/) · 个人维护
 
-**把 AI agent 连接到 KiCad 原理图/PCB 工作流的 MCP 服务器**
+**连接 KiCad EDA 与 AI agent 的 MCP server：原理图/PCB 工作流**
 
-面向 KiCad EDA 工作流的 Model Context Protocol 服务器，暴露工具、资源与提示，覆盖原理图、PCB、ERC/DRC 校验、DFM 检查、BOM 分析与制造导出。默认以 bounded profile 启动（25 个只读工具），提供 build 写入模式与 release 人工把关模式；ERC/DRC 与导出调用 KiCad 自身引擎，信号完整性等工具为一阶闭式估算。支持 stdio 与 Streamable HTTP 传输，可经 uv 安装 CLI 或 npm 包装运行，遥测默认关闭。
+面向 KiCad EDA 工作流的 Model Context Protocol server，通过工具、资源与提示暴露原理图、PCB、ERC/DRC 验证、DFM 检查、BOM 分析与制造导出自动化，采用受控编辑与人工把关的发布流程。服务器默认以只读的 `default` profile 启动（25 个评审工具），可用 `build`（受控写入）、`release`（制造交接）、`expert`/`full` profile 扩展。支持 stdio 与 Streamable HTTP 传输，提供浏览器 dashboard、CLI 安装与可选的 Cloud 远程连接；遥测默认关闭。信号完整性/热等工具为一阶估算，非场求解器替代。
 
 ## 筛选速览
 
@@ -20,20 +20,21 @@
 
 ## 能力要点
 
-- MCP 服务器暴露 KiCad 原理图/PCB/校验/DFM/制造导出工具
-- 分级 profile：默认 25 个只读工具，build/release/expert 分级开放
-- 每次编辑前自动备份项目文件，支持 cloud undo 回退
-- 支持 stdio 与 Streamable HTTP 传输及浏览器 dashboard
+- 默认只读 profile 启动，含受控编辑与人工把关的发布工作流
+- 支持 stdio 与 Streamable HTTP 两种传输方式，提供浏览器 dashboard
+- ERC/DRC 与导出管线调用 KiCad 自身引擎，Capability parity 矩阵公开覆盖度（当前 76.6%）
+- BOM 与 Gerber 导出、元件来源默认使用 JLCPCB 公共目录
 
 ## 适用场景
 
-- 让 AI agent 读取并校验 KiCad 项目的 ERC/DRC
-- 在 AI 协助下生成 BOM 与 Gerber 制造文件
-- 本地浏览器 dashboard 查看 PCB 项目状态
+- 用 MCP-capable AI agent 驱动 KiCad 的原理图与 PCB 工作流
+- 在提交制造前进行 ERC/DRC 验证与 DFM 检查
+- 通过受控编辑与 undo 备份机制进行带审计的项目修改
+- 本地或远程（Cloud 连接器）访问 KiCad 项目
 
 ## 场景标签
 
- · 领域:电子设计自动化/开发工具
+ · 领域:EDA/硬件设计自动化
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b253033faafc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f36329c1b08d` · [字段定义](../../DATASET.md)*

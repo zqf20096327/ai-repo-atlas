@@ -1,10 +1,10 @@
 # kLOsk/adloop
 
-⭐ 320 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 组织维护
+⭐ 320 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kLOsk/adloop) · [官网](https://getadloop.com) · 个人维护
 
-**让 Claude/ChatGPT/Cursor 通过 MCP 管理广告账户的工具服务器**
+**Google Ads 的 MCP 服务器：让 AI 管理/查询广告，改动需人工批准**
 
-开源的 Google Ads MCP 服务器，同时支持 Microsoft Advertising、Reddit Ads，并可读取 LinkedIn Ads、GA4、Search Console、Tag Manager。提供诊断、只读报表（广告系列、关键词、搜索词、受众、PMax、Shopping 等）与变更工具（广告、关键词、预算），所有变更默认先预览、测试运行并经用户批准，新广告默认暂停，预算有上限且操作留日志。提供托管云版（免费计划）与自托管两种形态，自托管需自有 Google Cloud 项目，Python 3.11+，MIT 许可。
+开源的 Google Ads MCP 服务器，可从 Claude、ChatGPT、Cursor 等 AI 客户端操作 Google Ads、Microsoft Advertising、Reddit Ads 并报告 LinkedIn Ads 数据，另接入 GA4、Search Console、Tag Manager。提供诊断、读取类工具（账户、广告/关键词/搜索词、PMax、受众、品牌列表等）。安全机制：每项改动先以预览呈现、默认试运行，需用户点击批准卡才生效，新广告与系列默认暂停创建。支持云托管版（免费档）与自托管（pip 安装，需自建 Google Cloud 项目），MIT 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每次变更先预览并默认测试运行，仅在用户点击批准卡后生效
-- 跨平台数据关联诊断：Ads 点击 × GA4 会话 × 代码库跟踪事件
-- 感知 GDPR 同意拒绝，避免将正常同意缺口误判为跟踪故障
-- 云版与自托管版提供同一套工具与安全模型
+- 每个改动先预览、默认试运行，需用户点击批准卡才应用到账户
+- 将广告点击、GA4 会话与代码库中的转化事件交叉关联，区分 GDPR 同意缺口与追踪故障
+- 覆盖诊断、GA4、Ads 读取等数十个 MCP 工具，含 PMax、受众、品牌列表
+- 提供 AdLoop Cloud 托管版与自托管两种运行方式，MIT 许可
 
 ## 适用场景
 
-- 在 IDE 对话中查找并排除浪费预算的无效搜索词
-- 排查转化率下降是 GDPR 同意、跟踪故障还是落地页问题
-- 用自然语言起草响应式搜索广告并创建默认暂停的系列
-- 三方审计 GTM 容器、代码库事件与 GA4 事件的一致性
+- 在 IDE 对话中读取搜索词报告并添加否定关键词以减少无效花费
+- 诊断转化率下降的原因（GDPR 同意、追踪损坏或落地页问题）
+- 通过自然语言起草响应式搜索广告、创建系列与关键词
+- 交叉审计代码库事件、GTM 容器与 GA4 实际收到的事件是否一致
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 ## 证据(README 行号)
 
 > L3: **The free, open-source Google Ads MCP server. Let your AI run your ads; you approve every change.**
+> L14: kLOsk/adloop MCP server
 > L43: |**Works with**|claude.ai, ChatGPT, Claude Code, Cursor, Gemini|Claude Code, Cursor, Claude Desktop, any local MCP 
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9100f90f0db8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0c30386b281e` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 223 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-research-report) · [官网](https://www.npmjs.com/package/dsh-research-report) · 个人维护 · 中文 README
 
-**给 DeepSeek Harness 提供可离线复核研究报告的插件**
+**给 DeepSeek Harness 插件提供可离线复核的封存研究报告与证据账本**
 
-面向 DeepSeek Harness 的社区插件：为研究报告构建内容寻址证据账本，每条 claim 绑定 SHA-256 证据快照，逐字节定位数字与引文并输出五态判定（verified/unverified/insufficient/disproven/contradicted），封存为含 manifest.json、审计日志与证据原文的版本化目录。接收方可用独立 CLI dsh-research-verify 离线重算复核。核查为纯本地确定性计算，默认零模型调用；提供 4 个工具、1 个服务契约与独立 CLI。声明 Node ^24.22.3 || >=26.13.1，适配 DSH >=0.2.2-0 <0.4.0-0。
+面向 DeepSeek Harness 的社区插件：把模型产出的研究报告改为可核查交付物。每条 claim 绑定内容寻址的不可变证据快照（SHA-256），对数字与引文做字节级五态判定（verified/unverified/insufficient/disproven/contradicted），封存为含 manifest.json、审计日志与证据原文的版本化目录，封印为 manifest 的 SHA-256。附独立 CLI dsh-research-verify 供拿到报告的任何人在本机离线重算复核；核查为纯本地确定性计算，默认零模型调用。限制：仅做字面定位不做语义等价判断，转述结论判 unverified。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内容寻址证据账本：每次读取重算 SHA-256，篡改即判 contradicted
-- 逐 claim 字节级五态核查，转述无字面量如实判 unverified
-- 封存为自包含版本化报告目录，封印为 manifest.json 的 SHA-256
-- 独立 CLI dsh-research-verify 支持离线复核与 JSON/SARIF 输出
+- claim 与证据快照的内容寻址绑定，读取时重算哈希、篡改即判 contradicted
+- 字节级五态逐条核查，正文显式标注未核实/证据不足/矛盾/证伪
+- 封存为自包含版本化报告目录，封印即 manifest.json 的 SHA-256，附 Ed25519 可选签名
+- 独立 CLI dsh-research-verify 支持离线逐 claim 复核，核查零网络零模型调用
 
 ## 适用场景
 
 - 让 agent 产出的研究报告每条结论可被第三方离线复核
-- 对报告中数字与引文做防篡改的审计归档
-- 需要合规留痕的自动化调研流程中作为证据账本
+- 需要防篡改证据留痕的行业调研与引文核对
+- 对模型输出做封存前重审计，拦截无证据或被证伪的 claim
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L11: 面向 DeepSeek Harness 的可核查研究报告引擎：每条 claim 绑定内容寻址的不可变证据快照，数字与引文按字节核对，最终封存为自包含的版本化报告目录，封印即 `manifest.json` 的 SHA-256。
 > L74: |挂载组件|4 个工具（`evidence_add`、`research_report`、`ledger_query`、`research_trail`）、`ctx.researchReport` 服务、`dsh-research
-> L203: |Harness|DeepSeek Harness `>=0.2.2-0 <0.4.0-0`（最近核验 `dsh-v0.3.0-rc.4`，2026-12-18）|
+> L203: |Harness|DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0`（最近核验 `dsh-v0.4.0-alpha.1`，2026-12-24）|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `99f339d8bc6d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f9f59001c9b0` · [字段定义](../../DATASET.md)*

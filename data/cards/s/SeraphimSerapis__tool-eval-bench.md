@@ -2,9 +2,9 @@
 
 ⭐ 458 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
 
-**面向 LLM 服务栈的工具调用与量化保真度基准 CLI**
+**LLM 服务栈工具调用与量化保真的确定性评测 CLI**
 
-通过 OpenAI 兼容 /v1/chat/completions 端点及 Gemini、Anthropic 原生 API 运行 109 个确定性场景（16 类，含 40 个 Hard Mode 对抗场景），评测工具调用质量、参数精度、多步链路与错误恢复；提供 doctor 服务栈体检、KV 前缀缓存探测、SSE 缓冲检测、token 分布 KL 漂移、吞吐与投机解码测量、长上下文检索等命令。结果写入 SQLite 并生成 Markdown 报告、排行榜与 A/B 对比卡片，支持 Docker、pip 与开发检出三种运行方式。
+面向 LLM 服务栈的确定性评测工具：通过 111 个场景（16 类）测试 OpenAI 兼容端点及 Gemini/Anthropic 原生 API 的工具调用质量，附 doctor 健康检查、KV 前缀缓存探测、SSE 缓冲检测、token 分布 KL 漂移、吞吐与投机解码基准、长上下文检索等。场景使用带噪声的确定性 mock 工具而非真实环境。结果写入 SQLite 与 Markdown 报告，提供排行榜、A/B 对比卡片与本地 web UI，支持 Python API 调用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 109 个确定性场景 + 40 个 Hard Mode 对抗场景，评分含安全违规封顶机制
-- doctor 命令一次完成 wire 解析、chat 模板回放、KV 缓存与 12 场景 canary 检查
-- drift 命令输出 top-K forward KL/JSD 下界与可离线 diff 的 .kl.json.gz 包
-- 支持 16 种服务引擎自动检测与 .env 多后端 A/B 配置
+- 111 个确定性场景评测工具调用，含 42 个 Hard Mode 对抗场景
+- doctor 命令检查 wire 解析、chat 模板、KV 缓存并跑 12 场景 canary
+- top-K forward KL/JSD 量化漂移测量与 .kl.json.gz 离线 diff
+- 支持 16 个引擎自动检测，参数矩阵 sweep 与安全封顶评分
 
 ## 适用场景
 
-- 部署 vLLM/SGLang/llama.cpp 后验证工具调用链路是否可用
-- 对比不同量化版本在工具调用上的 KL 漂移
-- 对推理服务做吞吐、缓存命中与长上下文回归测试
+- 部署 vLLM/SGLang 服务后验证工具调用是否被正确解析
+- 量化前后对比 token 分布漂移与吞吐变化
+- 多模型 A/B 跑分并生成对比卡片与排行榜
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L9: throughput from the same CLI. `tool-eval-bench` runs 109 scenarios in total across 16 categories:
-> L122: Supported serving stacks (16 engines):
+> L9: throughput from the same CLI. `tool-eval-bench` runs 111 scenarios in total across 16 categories:
+> L53: |**Serving probes and `doctor`**|Endpoint reachability, tool-call wire parsing (`--check-tools`), chat-template rep
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `5434fb261fd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7fc26a29ea6` · [字段定义](../../DATASET.md)*

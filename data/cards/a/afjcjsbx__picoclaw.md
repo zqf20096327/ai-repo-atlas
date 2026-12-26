@@ -2,9 +2,9 @@
 
 ⭐ 83 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 组织维护 · 中文 README
 
-**Go 编写的自托管超轻量个人 AI 助手，面向 RISC-V/SBC/嵌入式设备**
+**面向嵌入式/单板机的轻量自托管个人 AI 助手**
 
-以单个 Go 静态二进制运行的个人 AI 助手（fork 自 sipeed/picoclaw 并活跃维护），宣称占用 10–20 MB 内存、秒级启动，可在 10 美元级硬件上运行。通过 model_list 配置接入 30+ LLM 提供商（含本地模型），支持 19+ 聊天渠道（Telegram/Discord/Slack/微信等）、MCP 服务器接入、插件系统、A2A 代理互通、视觉多模态管线、基于规则的模型路由和内置 Seahorse SQLite 记忆系统，并提供 Web UI 启动器与 Docker 部署方式。
+用 Go 编写的个人 AI 助手运行时，主打低资源：10–20 MB 内存、单二进制、亚秒启动，支持 RISC-V、ARM、MIPS、x86-64、LoongArch。通过 model_list 配置接入 30+ LLM 提供商（含 Ollama/vLLM 本地模型），内建 19+ 聊天通道（Telegram/Discord/微信等）、MCP 服务接入、Agent 插件、A2A 协议、基于 SQLite FTS5 的 Seahorse 记忆系统、规则化模型路由与多模态视觉管道。提供脚本安装、预编译二进制、源码构建与 Docker 部署。README 自述非 OpenClaw/NanoBot 的 fork，为 sipeed/picoclaw 的社区延续版本。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 单静态二进制（48.1 MiB），支持 RISC-V/ARM/MIPS/x86-64/LoongArch
-- 接入 30+ LLM 提供商与 19+ 聊天渠道
-- MCP 原生与 Agent Plugins 插件打包机制
-- 可裁剪构建：no_seahorse/no_mcp 等编译标签减小体积
+- 单静态二进制 48.1 MiB，空闲 RSS 37.9 MiB，<1 秒就绪
+- 通过 MCP 协议接入外部工具服务器，插件可打包技能与 MCP 服务
+- 19+ 聊天通道与 A2A 1.0 agent 间互调
+- Seahorse 本地记忆（SQLite FTS5），可用 no_seahorse/no_mcp 构建标签裁剪
 
 ## 适用场景
 
-- 在树莓派或 RISC-V 开发板上自托管聊天助手
-- 通过 Telegram/Discord/微信等渠道接入统一的 LLM 机器人
-- 用 MCP 服务器和插件扩展 agent 的工具能力
-- 以规则路由把简单请求分流到更便宜的模型
+- 在 RISC-V 或旧单板机上跑一个本地个人 AI 助手
+- 把 Telegram/微信等聊天渠道接入自选 LLM 提供商
+- 用 MCP 服务器（如 Playwright 浏览器自动化）扩展 agent 能力
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `49be3b790f3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5ef71d28390d` · [字段定义](../../DATASET.md)*

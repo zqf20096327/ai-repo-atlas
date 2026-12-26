@@ -2,9 +2,9 @@
 
 ⭐ 243 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/martinopiaggi/summarize) · [官网](https://summarize.martino.im) · 个人维护
 
-**将多平台视频转为 markdown 摘要的命令行与自托管工具**
+**面向个人用户：把多来源视频转成结构化 markdown 摘要**
 
-读取 YouTube、Instagram、TikTok、X、Reddit、Facebook、Drive、Dropbox 及本地文件中的视频，生成含问答、事实核查、教程、Mermaid 图、文章等形式的 markdown 摘要。提供 CLI、Streamlit 网页、HTTP API、Telegram bot、Raycast 插件与 Agent skill 多种入口，支持转录缓存、yt-dlp 回退与视觉模式等可选组件。运行需 Python 3.10+、ffmpeg 及 OpenAI 兼容 API key，可通过 pipx 安装或 Docker 部署。
+读取 YouTube、X、Instagram、TikTok、Reddit、Facebook、Drive、Dropbox 与本地文件等来源的视频，生成含问答、事实核查、教程、Mermaid 图、文章等形态的 markdown 摘要。通过 yt-dlp 转录并支持字幕缓存；无对白视频可用 openai-vision 预设将视频上传至 OpenAI。支持 CLI、Streamlit、HTTP API、Telegram bot、Raycast、Agent skill 多种界面，可打印为带时间戳的 PDF。需 Python 3.10+、ffmpeg 及 OpenAI 兼容 API key。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持 11+ 种视频来源的本地化摘要处理
-- 兼容任意 OpenAI-compatible LLM、Perplexity 与 LiteLLM
-- CLI、Streamlit、HTTP API、Telegram bot、Docker、Raycast、Agent skill 多种接口
-- 输出可打印 PDF 的排版文档，含可点击时间戳
+- 支持 11+ 种视频来源的本地转录与摘要
+- 兼容任意 OpenAI-compatible LLM，含 Groq/LiteLLM 通道
+- CLI/Streamlit/HTTP API/Telegram bot/Docker/Raycast 多界面
+- 可从各界面打印带可点击时间戳的 A4 PDF
 
 ## 适用场景
 
-- 把讲座或长视频整理成带时间戳的 markdown 笔记
-- 通过 Telegram 发送链接直接获取摘要
-- 为视频内容生成事实核查或教程式摘要
+- 把课程讲座视频转成 markdown 笔记与问答
+- 批量摘要 TikTok/Instagram 等短视频内容
+- 为无对白视频启用视觉模式生成摘要
 
 ## 场景标签
 
-`知识库管理` · 领域:知识与检索
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L5: > Turn any video — a lecture, TikTok, or Drive recording — into distilled markdown: Q&A, fact-checks, tutorials, Mer
-> L7: - **11+ sources**: Local-first summarization for YouTube, Instagram, TikTok, X, Reddit, Facebook, Drive, Dropbox, lo
 > L8: - **Bring your own API keys**: Works with any OpenAI-compatible LLM, Perplexity models, LiteLLM
+> L26: Requires Python 3.10+, **ffmpeg** on `PATH`, and an OpenAI-compatible API key in `.env`.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `523f475cddd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5ccd7daa744f` · [字段定义](../../DATASET.md)*

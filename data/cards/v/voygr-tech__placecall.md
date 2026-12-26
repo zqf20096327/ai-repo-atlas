@@ -2,9 +2,9 @@
 
 ⭐ 126 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/voygr-tech/placecall) · [官网](https://voygr.tech/placecall/) · 组织维护
 
-**让 AI agent 拨打美国商家电话完成预订、咨询、报价的服务**
+**给 AI agent 提供拨打美国商家电话的服务：预约、询价、转录**
 
-PlaceCall 提供电话呼叫 API 与技能插件：给定美国号码（或地点描述）与英文任务简报，机器人拨打、穿越 IVR 与等待，向商家完成预订、改期、核验信息或询价，返回带标签的通话结果、完整转录与录音。接入方式覆盖 Claude Code 插件、claude.ai 连接器、ChatGPT 插件目录、Codex、通用 MCP 客户端及原始 REST API。注册即送免费额度；安装旧版本（<6.6.0）会因 API 字段变更而无法报告结果，需升级。
+PlaceCall 通过 API、MCP 服务器与 agent 技能/插件，让 Claude Code、Codex、ChatGPT 等 agent 拨打美国商家电话，处理预约、取消、改期、核实信息、询价与批量联系；无号码时按描述查找候选商家并生成通话 brief。每次通话返回带标签的结果、完整转录与录音，失败通话返回原因（挂断、占线、语音信箱、错号）。支持通话中转接给用户（按 1 接管），前几次通话免费，账户通过浏览器登录创建。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ PlaceCall 提供电话呼叫 API 与技能插件：给定美国号码（或地�
 
 ## 能力要点
 
-- 拨打美国商家电话，返回结果标签、完整转录与录音
-- 无号码时按地点描述查找候选商家并生成通话简报
-- 支持 Claude Code/Codex/Cursor 插件、MCP 服务器与 REST API 多种接入
-- 通话中可转接给用户接管（按 1 直接通话）
+- 提供 REST API、MCP 服务器与多种 agent 插件/技能接入方式
+- 通话返回带标签结果、完整转录与录音
+- 支持无号码时按自然语言描述查找商家并生成 brief
+- 通话中可将电话转接给用户接管
 
 ## 适用场景
 
-- 让 agent 帮我打电话订餐厅或牙医预约
-- 批量联系多家商家询价并汇总逐项答复
-- 没电话号码时让 agent 找到商家并代为致电
+- 让 agent 代打餐厅预约或牙医问诊电话
+- 批量向多个商家询价并逐条回收答复
+- 没有电话号码时让服务查找商家并发起联系
 
 ## 场景标签
 
-`语音 Agent` · 领域:对话与助手
+`语音 Agent` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: PlaceCall makes AI phone calls for your agent: it calls US businesses to handle
 > L60: The Claude Code, Codex and Cursor plugins carry the skill and the PlaceCall
+> L194: Point the client at `https://api.voygr.tech/mcp` (streamable HTTP transport).
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d30aef601204` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e351c5654b01` · [字段定义](../../DATASET.md)*
