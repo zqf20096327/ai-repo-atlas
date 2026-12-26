@@ -1,6 +1,6 @@
 # lucca3447/OpenAmadeus
 
-⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
+⭐ 21 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lucca3447/OpenAmadeus) · [官网](https://www.openamadeus.tech/) · 个人维护
 
 **本地优先的桌面 AI 伴生应用，复刻牧濑红莉栖多模态语音/视觉助手**
 

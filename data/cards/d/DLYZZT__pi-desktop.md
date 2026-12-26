@@ -1,10 +1,10 @@
 # DLYZZT/pi-desktop
 
-⭐ 386 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/DLYZZT/pi-desktop) · [官网](https://pi-desktop.app) · 个人维护 · 中文 README
+⭐ 387 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DLYZZT/pi-desktop) · [官网](https://pi-desktop.app) · 个人维护 · 中文 README
 
-**为 Pi Coding Agent 提供跨平台桌面工作台**
+**给 Pi Coding Agent 用户的跨平台桌面工作台**
 
-本地优先的 Electron 桌面应用，为 Pi Coding Agent 提供图形化工作台：会话管理与流式回复、工具调用执行历史、用户与 Agent 共享的内置浏览器、MCP 服务配置、Git worktree 项目文件管理、Skills/Plugins 安装、Auto 虚拟模型自动路由，以及微信/Telegram/飞书消息渠道接入。内嵌 Pi Coding Agent 1.10.0 与 Herdr 0.9.5，普通用户无需单独安装 Pi CLI 或 Node.js；v0.9.0 提供 macOS/Windows/Linux 安装包，Apache-2.0 许可。
+基于 Electron 43 + React 19 的本地优先桌面应用，将 Pi Coding Agent 封装为桌面工作台：提供会话管理、项目文件浏览、Git worktree、受管后台进程、内置 Chromium 浏览器（用户与 Agent 共享页面）、MCP 服务配置、Skills/Plugins 管理与 Auto 自动路由。支持微信、Telegram、飞书/Lark 消息渠道接入。安装包内置 Pi 1.11.0 与 Herdr 0.9.5，普通用户无需单独安装 CLI 或 Node.js；会话与配置读取 ~/.pi/agent/，可与 Pi CLI 共存配合。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 会话管理、工具执行树、MCP 服务与 Skills/Plugins 一站式管理
-- 用户与 Agent 共享同一 Chromium 页面的内置浏览器与逐次授权机制
-- Auto 虚拟模型按思考级别与决策模型自动路由
-- 微信、Telegram、飞书/Lark 消息渠道接入与图片/语音多模态输入
+- 用户与 Agent 共享同一页面的内置 Chromium 浏览器，带分级授权
+- Auto 虚拟模型按思考级别/决策模型自动路由快强模型
+- MCP 服务管理：stdio/HTTP、OAuth 登录、工具浏览
+- 微信/Telegram/飞书/Lark 消息渠道与独立 Pi Session
 
 ## 适用场景
 
-- 在图形界面中管理 Pi Coding Agent 的多会话与项目工作区
-- 让 Agent 通过内置浏览器执行导航、截图与页面交互
-- 通过微信/Telegram/飞书远程与 Agent 会话
-- 配置多模型自动路由与凭据管理
+- 在图形界面中管理 Pi Coding Agent 的会话、模型与工具权限
+- 让 Agent 在受管浏览器中执行页面操作并与用户共享登录态
+- 通过微信或飞书远程与桌面 Agent 对话
 
 ## 场景标签
 
-`编码 Agent` `浏览器自动化` · 领域:效率与自动化
+`浏览器自动化` `编码 Agent` `AI 助手` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: **把 Pi Coding Agent 变成真正的桌面工作台。**
-> L305: Pi Agent Desktop 是 Pi Coding Agent 的桌面工作台，继续使用 `~/.pi/agent/` 中的会话和配置，因此可以与 CLI 配合使用。
+> L198: v1.0.0 内置 Pi Coding Agent 1.11.0 和 Herdr 0.9.5。右侧“终端”面板可以同时管理本地 Shell 与 Herdr Agent，支持按项目恢复标签、从当前目录启动本机 Agent、只读观察
+> L247: - **Agent Host**：在独立 `utilityProcess` 中运行 Pi Coding Agent，处理会话、文件、配置与扩展
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `a9662376bbaf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6e3c0299efe7` · [字段定义](../../DATASET.md)*

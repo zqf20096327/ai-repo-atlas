@@ -1,10 +1,10 @@
 # symgraph/GhidrAssistMCP
 
-⭐ 831 · Java · MIT · 推送 2026-11-23 · [GitHub](https://github.com/symgraph/GhidrAssistMCP) · 个人维护
+⭐ 831 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/symgraph/GhidrAssistMCP) · 个人维护
 
-**让 AI 助手通过 MCP 协议操作 Ghidra 逆向工程能力的扩展**
+**为 Ghidra 提供 MCP 服务器的扩展，供 AI 助手调用逆向工程能力**
 
-以 Ghidra 扩展形式实现的 MCP 服务器，通过官方 SDK 暴露 103 个显式工具（默认启用 96 个），覆盖项目生命周期、函数/伪代码/反汇编读取、交叉引用、注释、类型与结构体修改、分析任务管理等操作；支持 SSE 与 Streamable HTTP 两种传输、6 个资源模板与 7 个预置分析提示词，提供结果缓存、异步任务与多程序/多窗口支持。安装需 Ghidra 12.0-12.2 与 Java 25+，可下载 ZIP 或从源码 Gradle 构建，亦可在 analyzeHeadless 无头模式启动。
+以 Ghidra 扩展形式实现的 MCP 服务器，通过 Model Context Protocol 向外部 AI 助手、自动化分析工具与自定义脚本暴露 Ghidra 的逆向工程功能。提供 109 个显式工具（默认启用 102 个）、6 个资源模板与 7 个预置分析 prompt，支持现代无状态 HTTP、经典 HTTP 与 SSE 三种协议，可多程序、多窗口共享服务器，带结果缓存、异步任务与实时请求日志，工具可逐项启停并持久化。需 Ghidra 12.0–12.2 与 Java 25+，提供二进制 ZIP 安装与 Gradle 源码构建，另支持 analyzeHeadless 无头模式启动。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 103 个显式 MCP 工具（默认启用 96 个），含读写注解与输入契约
-- 支持 SSE 与 Streamable HTTP 两种传输方式
-- 6 个 MCP 资源模板与 7 个预置逆向分析提示词
-- 支持 GUI 多窗口共享服务器与 analyzeHeadless 无头模式启动
+- 109 个显式工具覆盖函数、反汇编、引用、注释、类型、结构等 Ghidra 操作
+- MCP 三种协议端点：无状态 HTTP、经典 HTTP、遗留 SSE
+- 无头模式通过 analyzeHeadless 预/后脚本启动 MCP 服务器
+- 工具逐项启停、持久化配置与实时请求日志
 
 ## 适用场景
 
-- 让 AI 助手读取反汇编/伪代码并辅助逆向分析
-- 自动化脚本通过标准化 API 批量操作 Ghidra 项目与程序
-- 在无头 Ghidra 环境中为 agent 提供二进制分析接口
+- 让 AI 助手读取反编译伪代码并重命名变量、函数与类型
+- 自动化脚本批量查询二进制导入导出、字符串与交叉引用
+- 无头 CI 流程中通过 MCP 访问已导入的二进制
 
 ## 场景标签
 
@@ -38,7 +38,6 @@
 ## 证据(README 行号)
 
 > L3: A powerful Ghidra extension that provides an MCP (Model Context Protocol) server, enabling AI assistants and other t
-> L9: GhidrAssistMCP bridges the gap between AI-powered analysis tools and Ghidra's comprehensive reverse engineering plat
 > L13: - **MCP Server Integration**: Full Model Context Protocol server implementation using official SDK
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `c9e95b1e0b0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `711d5bf47a0d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CambrianTech/continuum
 
-⭐ 41 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
+⭐ 41 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/CambrianTech/continuum) · 组织维护
 
 **在本地硬件上运行、从实际工作中学习进权重并共享技能的持久 AI agent 平台**
 

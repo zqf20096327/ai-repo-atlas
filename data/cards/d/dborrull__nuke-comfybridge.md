@@ -1,6 +1,6 @@
 # dborrull/nuke-comfybridge
 
-⭐ 11 · Python · MIT · 推送 2026-11-12 · [GitHub](https://github.com/dborrull/nuke-comfybridge) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dborrull/nuke-comfybridge) · 个人维护
 
 **在 Nuke 内运行 ComfyUI 工作流并回传 EXR 的合成插件**
 

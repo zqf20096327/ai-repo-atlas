@@ -1,6 +1,6 @@
 # can1357/oh-my-pi
 
-⭐ 41,984 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
+⭐ 42,032 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/can1357/oh-my-pi) · [官网](https://omp.sh) · 组织维护
 
 **面向开发者的编码 agent CLI：IDE 能力内置于终端**
 

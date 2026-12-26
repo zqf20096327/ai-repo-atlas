@@ -1,6 +1,6 @@
 # CursorTouch/Windows-MCP
 
-⭐ 13,224 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护 · 中文 README
+⭐ 13,250 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CursorTouch/Windows-MCP) · 组织维护 · 中文 README
 
 **让 AI agent 操作 Windows 的 MCP 服务器：文件、应用、UI 自动化**
 

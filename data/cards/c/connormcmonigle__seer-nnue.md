@@ -1,6 +1,6 @@
 # connormcmonigle/seer-nnue
 
-⭐ 147 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/connormcmonigle/seer-nnue) · 个人维护
+⭐ 148 · C++ · GPL-3.0 · 推送 2026-12-06 · [GitHub](https://github.com/connormcmonigle/seer-nnue) · 个人维护
 
 **用神经网络做局面评估的国际象棋 UCI 引擎**
 

@@ -1,6 +1,6 @@
 # av8d-levelup/local-av-to-text
 
-⭐ 11 · Python · MIT · 推送 2026-07-26 · [GitHub](https://github.com/av8d-levelup/local-av-to-text) · [官网](https://seo.av8d-levelup.com) · 个人维护 · 中文 README
+⭐ 11 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/av8d-levelup/local-av-to-text) · [官网](https://seo.av8d-levelup.com) · 个人维护 · 中文 README
 
 **本地影音/语音转文字并生成摘要的一键工具**
 

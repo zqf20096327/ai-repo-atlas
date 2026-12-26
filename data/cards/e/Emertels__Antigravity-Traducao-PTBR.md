@@ -1,6 +1,6 @@
 # Emertels/Antigravity-Traducao-PTBR
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Emertels/Antigravity-Traducao-PTBR) · [官网](https://www.youtube.com/watch?v=jZhrmjrK5p4) · 个人维护
+⭐ 25 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Emertels/Antigravity-Traducao-PTBR) · [官网](https://www.youtube.com/watch?v=jZhrmjrK5p4) · 个人维护
 
 **Google Antigravity Desktop 的巴西葡萄牙语完整本地化包**
 

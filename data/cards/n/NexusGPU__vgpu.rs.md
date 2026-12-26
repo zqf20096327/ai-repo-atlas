@@ -1,6 +1,6 @@
 # NexusGPU/vgpu.rs
 
-⭐ 42 · Rust · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/NexusGPU/vgpu.rs) · [官网](https://tensor-fusion.ai) · 组织维护
+⭐ 43 · Rust · Apache-2.0 · 推送 2026-10-15 · [GitHub](https://github.com/NexusGPU/vgpu.rs) · [官网](https://tensor-fusion.ai) · 组织维护
 
 **Rust 编写的 GPU 分片与 vGPU 虚拟化管理组件**
 

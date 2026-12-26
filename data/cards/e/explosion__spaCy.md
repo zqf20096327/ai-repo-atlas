@@ -1,6 +1,6 @@
 # explosion/spaCy
 
-⭐ 34,166 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/explosion/spaCy) · [官网](https://spacy.io) · 组织维护
+⭐ 34,168 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/explosion/spaCy) · [官网](https://spacy.io) · 组织维护
 
 **Python 开发者的工业级 NLP 处理库**
 

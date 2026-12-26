@@ -1,6 +1,6 @@
 # YumchaLabs/siumai
 
-⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/YumchaLabs/siumai) · [官网](https://docs.rs/siumai) · 组织维护
+⭐ 29 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/YumchaLabs/siumai) · [官网](https://docs.rs/siumai) · 组织维护
 
 **Rust 多 LLM 提供商统一 SDK 与 agent 运行时**
 

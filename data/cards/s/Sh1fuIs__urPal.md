@@ -1,6 +1,6 @@
 # Sh1fuIs/urPal
 
-⭐ 20 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
+⭐ 23 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
 **Windows 桌面 AI 代理：语音指挥两个代理并行操作应用与浏览器**
 

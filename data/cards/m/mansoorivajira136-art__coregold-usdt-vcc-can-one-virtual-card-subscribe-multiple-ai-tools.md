@@ -1,6 +1,6 @@
 # mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools
 
-⭐ 25 · 推送 2026-12-21 · [GitHub](https://github.com/mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 26 · 推送 2026-12-21 · [GitHub](https://github.com/mansoorivajira136-art/coregold-usdt-vcc-can-one-virtual-card-subscribe-multiple-ai-tools) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用虚拟卡分开订阅多个 AI 服务的开卡方案文章**
 

@@ -1,6 +1,6 @@
 # tballochi/daily-briefing
 
-⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tballochi/daily-briefing) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tballochi/daily-briefing) · 个人维护
 
 **每天早晨用邮件发送 AI 撰写的个性化新闻简报的 agent**
 

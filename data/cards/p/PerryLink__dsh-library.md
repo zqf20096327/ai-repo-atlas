@@ -1,6 +1,6 @@
 # PerryLink/dsh-library
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-library) · [官网](https://www.npmjs.com/package/dsh-library) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的本地文档知识库插件：带引用编号检索与核验**
 

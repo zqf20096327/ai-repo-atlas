@@ -1,6 +1,6 @@
 # rizalkr/agy-setup
 
-⭐ 41 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
+⭐ 42 · TypeScript · 推送 2026-12-10 · [GitHub](https://github.com/rizalkr/agy-setup) · 个人维护
 
 **为 Google Antigravity CLI/IDE 提供分档 Token 优化配置**
 

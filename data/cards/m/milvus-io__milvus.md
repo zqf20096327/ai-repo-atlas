@@ -1,6 +1,6 @@
 # milvus-io/milvus
 
-⭐ 46,955 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护 · 中文 README
+⭐ 46,957 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/milvus-io/milvus) · [官网](https://milvus.io) · 组织维护 · 中文 README
 
 **面向开发者的分布式向量数据库：存储与检索大规模向量**
 

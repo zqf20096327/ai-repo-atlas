@@ -1,10 +1,10 @@
 # viveknaskar/everything-ai-ml
 
-⭐ 530 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
+⭐ 530 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/viveknaskar/everything-ai-ml) · [官网](everythingaiml.thedeveloperstory.com) · 个人维护
 
-**面向 AI/ML 学习者的策展资源清单（336 条，33 个主题）**
+**AI/ML 学习资源策展清单（33 类、337 条）**
 
-生成式 AI、机器学习、Agentic AI、RAG、微调与 MLOps 等领域的学习资源聚合清单，共收录 336 条资源，按 33 个章节、26 个子章节组织，包含课程、认证、书籍、研究论文、博客、YouTube 频道、练习题与面试准备等类别；104 条标记为 NEW，收录 71 个 GitHub 仓库。资源主体托管在配套网站上，README 由 resources.ts 生成并经 Next.js 静态构建，通过 GitHub Actions 部署到 GitHub Pages 与 Cloudflare Workers，附带访问计数与每日流量任务。MIT 许可，声明仅用于教育目的。
+以 GitHub 仓库加网站形式提供的 AI/ML 学习资源聚合清单，覆盖生成式 AI、机器学习、Agentic AI、RAG、微调、MLOps 等 33 个章节、26 个子章节，共收录 337 条资源（含 72 个 GitHub 仓库、105 条标注 NEW 的条目）。资源正文托管在配套网站上，仓库通过 resources.ts 自动生成 README 并以 Next.js 静态构建部署到 GitHub Pages 与 Cloudflare Workers，附带访问计数。面向希望按主题查找 AI/ML 学习材料与论文、课程、书籍的读者。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 336 条资源按 33 个章节组织，含 104 条标记 NEW
-- 覆盖 Agentic AI（56 条）、Prompt Engineering、MLOps 等主题
-- resources.ts 自动生成 README，Next.js 构建部署至 GitHub Pages 与 Cloudflare Workers
-- 提供交互式 cheatsheet 网站
+- 33 个章节、337 条去重资源（含 72 个 GitHub 仓库）
+- 覆盖 Agentic AI、RAG、微调、MLOps、安全、面试准备等主题
+- resources.ts 自动生成 README，Next.js 静态构建部署到 GitHub Pages 与 Cloudflare Workers
+- 提供网站交互式浏览与 12 篇必读论文、课程、书籍清单
 
 ## 适用场景
 
-- 按主题查找 GenAI/RAG/微调方向的学习资料
-- 准备 AI/ML 面试与认证考试
-- 发现值得关注的 AI 领域博客、频道与开源仓库
+- 按主题查找 AI/ML 学习资料、论文与课程
+- 为团队整理生成式 AI 与 MLOps 的入门路径
+- 跟踪带 NEW 标记的新增资源
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`教程课程` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: Everything AI/ML: curated resources for Generative AI, ML, Agentic AI, RAG, Fine-tuning and MLOps
-> L30: |Resources|336|
+> L30: |Resources|337|
 > L76: Architecture diagram: resources.ts generates the README and feeds a Next.js static build that GitHub Actions deploy
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `299aec9a3a2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bd124dcff90b` · [字段定义](../../DATASET.md)*

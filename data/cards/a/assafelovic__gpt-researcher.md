@@ -1,10 +1,10 @@
 # assafelovic/gpt-researcher
 
-⭐ 31,332 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
+⭐ 31,351 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/assafelovic/gpt-researcher) · [官网](https://gptr.dev) · 个人维护
 
-**自主深度研究 Agent：对任意数据生成带引用的研究报告**
+**自主深度研究代理：任意任务生成带引用的研究报告**
 
-自主运行的深度研究 Agent：规划与执行两类 agent 将任务拆解为研究问题，抓取网页与本地文档并逐源摘要溯源，聚合为带引用的详细报告，支持 PDF/Word/Markdown 导出。默认路径不强制需要嵌入或 API key（Jev 过滤器可选、BM25 本地回退）。以 PyPI 包、Python 服务（uvicorn）与 Docker 方式运行，附 HTML/JS 与 NextJS 两种前端，并可通过 MCP Server 供 Claude Desktop 等应用接入。每次运行的成本有估算与追踪。
+开源深度研究代理，由规划与执行两类 agent 协作：规划器生成研究问题，执行 agent 抓取并汇总信息，发布器聚合为带引用的研究报告。支持网络与本地文档（PDF/CSV/Excel/Word 等）检索，提供 MCP 客户端接入 GitHub、数据库等数据源，MCP 服务器移至独立仓库 gptr-mcp 供 Claude 等应用调用。通过 pip 包、源码或 Docker 运行，需配置 OpenAI 与 Tavily API key；上下文过滤默认用 Jev，无 key 时回退到本地 BM25 关键词排序。
 
 ## 筛选速览
 
@@ -27,17 +27,16 @@
 
 ## 能力要点
 
-- planner/execution/publisher 多 agent 流水线生成带引用研究报告
-- 支持网页与本地文档（PDF/CSV/Excel/Word/PPT/Markdown）两类研究源
-- MCP Client 混合检索（web+MCP）与独立 MCP Server 供 Claude 集成
-- 递归 Deep Research 树状探索，可配置深度与广度，成本约 $1.30/次
+- planner/execution/publisher 多 agent 协作生成超 2000 词报告并聚合 20+ 来源
+- MCP 客户端混合检索 + 独立 MCP 服务器供 Claude Desktop 集成
+- 上下文过滤默认 Jev 模型，无 key 时回退本地 BM25，embeddings 可选
+- 支持 Gemini 内联插图生成、本地文档研究与 LangSmith 追踪
 
 ## 适用场景
 
-- 对某个研究问题自动产出带引用的长篇研究报告
-- 基于本地文档库（PDF/Excel 等）开展资料调研
-- 把深度研究能力接入 Claude Desktop 等 AI 应用
-- 面向特定领域定制专属研究 agent（任务专属 agent）
+- 把一个研究问题变成带引用的深度调研报告
+- 基于本地文档库做研究并导出 PDF/Word/Markdown
+- 给 Claude 等 AI 助手接入深度研究能力
 
 ## 场景标签
 
@@ -46,7 +45,6 @@
 ## 证据(README 行号)
 
 > L20: **GPT Researcher is the first open deep research agent designed for both web and local research on any given task.*
-> L22: The agent produces detailed, factual, and unbiased research reports with citations. GPT Researcher provides a full 
 > L53: The core idea is to utilize 'planner' and 'execution' agents. The planner generates research questions, while the e
 
 ## 星数曲线
@@ -63,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `60560f068f94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d927a2b15b4c` · [字段定义](../../DATASET.md)*

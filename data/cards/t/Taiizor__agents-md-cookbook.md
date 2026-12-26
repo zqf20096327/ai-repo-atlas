@@ -1,6 +1,6 @@
 # Taiizor/agents-md-cookbook
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Taiizor/agents-md-cookbook) · [官网](https://agents.md) · 个人维护
+⭐ 34 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Taiizor/agents-md-cookbook) · [官网](https://agents.md) · 个人维护
 
 **给开发者的 AGENTS.md 模板套件与 CI 校验工具**
 

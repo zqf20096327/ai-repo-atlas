@@ -1,6 +1,6 @@
 # dongioia/rk3588-npu
 
-⭐ 9 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dongioia/rk3588-npu) · 个人维护
+⭐ 10 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dongioia/rk3588-npu) · 个人维护
 
 **RK3588 NPU 主线 Linux 本地 LLM 推理方案与实验记录**
 

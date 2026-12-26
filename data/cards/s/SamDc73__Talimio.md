@@ -1,6 +1,6 @@
 # SamDc73/Talimio
 
-⭐ 17 · Python · AGPL-3.0 · 推送 2026-09-13 · [GitHub](https://github.com/SamDc73/Talimio) · [官网](https://talimio.com) · 个人维护
+⭐ 17 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/SamDc73/Talimio) · [官网](https://talimio.com) · 个人维护
 
 **自适应 AI 学习平台：把任意主题生成交互课程**
 

@@ -1,6 +1,6 @@
 # lxh999/-qwen4-35ba3b-Skydive-
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lxh999/-qwen4-35ba3b-Skydive-) · 个人维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/lxh999/-qwen4-35ba3b-Skydive-) · 个人维护 · 中文 README
 
 **基于 Qwen4-35B 的全本地桌面助手：看屏、对话、操作电脑**
 

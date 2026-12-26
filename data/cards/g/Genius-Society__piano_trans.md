@@ -1,6 +1,6 @@
 # Genius-Society/piano_trans
 
-⭐ 26 · Python · LGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Genius-Society/piano_trans) · [官网](https://genius-society-piano-trans.ms.show) · 个人维护 · 中文 README
+⭐ 26 · Python · LGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Genius-Society/piano_trans) · [官网](https://genius-society-piano-trans.ms.show) · 个人维护 · 中文 README
 
 **在线钢琴音频转乐谱工具，上传音频即可获得转谱结果**
 

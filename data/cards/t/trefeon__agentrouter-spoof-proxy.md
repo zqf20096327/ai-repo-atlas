@@ -1,6 +1,6 @@
 # trefeon/agentrouter-spoof-proxy
 
-⭐ 72 · Go · MIT · 推送 2026-09-17 · [GitHub](https://github.com/trefeon/agentrouter-spoof-proxy) · 个人维护
+⭐ 73 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/trefeon/agentrouter-spoof-proxy) · 个人维护
 
 **把 AgentRouter 的 Claude/OpenAI 模型暴露为本地 OpenAI 兼容 API 的反代**
 

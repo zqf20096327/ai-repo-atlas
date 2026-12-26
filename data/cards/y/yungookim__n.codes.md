@@ -1,6 +1,6 @@
 # yungookim/n.codes
 
-⭐ 11 · JavaScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/yungookim/n.codes) · [官网](https://n.codes) · 个人维护
+⭐ 10 · JavaScript · MIT · 推送 2026-07-28 · [GitHub](https://github.com/yungookim/n.codes) · [官网](https://n.codes) · 个人维护
 
 **让终端用户在应用内用 prompt 生成自定义 UI 组件的开源工具**
 

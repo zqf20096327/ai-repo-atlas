@@ -1,6 +1,6 @@
 # unclecode/crawl4ai
 
-⭐ 89,420 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/unclecode/crawl4ai) · [官网](https://crawl4ai.com/signin/?ref=github-about) · 个人维护
+⭐ 89,456 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/unclecode/crawl4ai) · [官网](https://crawl4ai.com/signin/?ref=github-about) · 个人维护
 
 **为 AI 应用与 agent 生成 LLM 友好网页数据的开源爬虫库**
 

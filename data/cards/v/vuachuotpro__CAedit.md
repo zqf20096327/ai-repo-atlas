@@ -1,6 +1,6 @@
 # vuachuotpro/CAedit
 
-⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vuachuotpro/CAedit) · [官网](https://caedit.freedev.app/) · 个人维护 · 中文 README
+⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vuachuotpro/CAedit) · [官网](https://caedit.freedev.app/) · 个人维护 · 中文 README
 
 **本地 AI 自动剪辑工具：分析素材并导出 CapCut 桌面版工程**
 

@@ -1,6 +1,6 @@
 # zjunlp/Prompt4ReasoningPapers
 
-⭐ 1,008 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zjunlp/Prompt4ReasoningPapers) · 组织维护 · 中文 README
+⭐ 1,007 · MIT · 推送 2026-12-01 · [GitHub](https://github.com/zjunlp/Prompt4ReasoningPapers) · 组织维护 · 中文 README
 
 **面向研究者的语言模型提示推理论文清单（ACL 2023 综述配套）**
 

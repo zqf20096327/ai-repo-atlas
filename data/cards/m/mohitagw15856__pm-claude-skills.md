@@ -1,10 +1,10 @@
 # mohitagw15856/pm-claude-skills
 
-⭐ 1,732 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
+⭐ 1,734 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mohitagw15856/pm-claude-skills) · [官网](https://mohitagw15856.github.io/pm-claude-skills/) · 个人维护 · 中文 README
 
-**面向 AI 助手的 1,876 个职业技能 markdown 清单**
+**面向 Claude/ChatGPT 等 AI 助手的专业技能 markdown 清单库**
 
-以 SKILL.md 格式提供 1,876 个技能文件，每个文件用框架、输出模板、质量检查与反模式教 AI 助手完成一项专业任务（写 PRD、解读租约、复盘等）。面向产品经理、工程师、求职者、创业者及中小商家。通过 npm CLI、Claude Code 插件目录、MCP 服务器、粘贴卡等多种途径装入 17 个 agent 应用；为常驻 agent 设计 21 个含审批门与引用规则的 Duet-ready 技能。MIT 许可，提供离线 bundle 与中国大陆 npm 镜像。维护者自述尚未在 Duet/Muse 等常驻 agent 上实测。
+开源（MIT）的 1,876 个 Agent Skills 库，每条技能是一个 SKILL.md 纯文本文件，教 AI 助手按资深标准完成一项职业任务（写 PRD、解读租约、事后复盘等），含框架、输出模板、质量检查与反模式。面向产品经理、律师、工程师、求职者、学生、创业者及中文用户。通过 npx、Claude Code 插件目录、MCP 服务器、离线包与粘贴卡等多种途径分发，并为常驻型 agent（如 Claude Duet）提供 21 条专用技能。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 1,876 个单文件 markdown 技能，含框架、模板、质量检查与反模式
-- 三种装入路径：粘贴卡、技能文件夹、只读托管 MCP 服务器
-- 面向常驻 agent 的安全规则：收费前须确认、行动后给回执、禁止自行发送/支付/删除
-- 提供 15 条植入指令的注入演练与假应用沙箱用于安全测试
+- 1,876 个单文件 markdown 技能，MIT 许可
+- npm/Claude Code 插件目录/MCP 托管服务器/离线包多种安装与更新途径
+- 为 Claude Duet 等常驻 agent 构建 21 条技能，含审批门与引用简报机制
+- 提供中文技能卡（豆包小豆、元宝小元、千问、Kimi）与大陆 npm 镜像
 
 ## 适用场景
 
-- 把客服访谈笔记一键转成 PRD、风险登记册和干系人通报
-- 为 Claude Duet / Meta Muse 等常驻 agent 配置带审批门的职业技能
-- 涉外法律团队在本地模型上使用中英双语技能处理客户材料
-- 小商家用 watcher 技能监控 Stripe、QuickBooks 等账户并生成晨报
+- 给 AI 助手装技能让其直接产出 PRD、风险登记册等交付物
+- 双语合同/租约签署前的风险检查
+- 为法律团队配置可本地运行、不出客户端材料的工作技能
+- 为无人值守 agent 设置审批与停止开关策略
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L31: **PM Skills is a free, open-source library of 1876 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
-> L109:  Three routes for a skill into an AI agent: a paste card for any agent with a chat box such as Meta Muse, ChatGPT 
-> L147: **Honest status:** every one of these skills is *designed for Duet*. None has been tested on Duet yet, because it'
+> L52: **PM Skills is a free, open-source library of 1876 Agent Skills.** Each skill is one plain-markdown `SKILL.md` file
+> L43:  Simo says: A skill is one page of notes. Your AI reads it, then works like someone who has done the job before.
+> L3: # 🧠 PM Skills: 1876 Agent Skills for Claude, ChatGPT, Gemini, Cursor, Codex and AI agents
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `7b4664c4bef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `bd44f340e3e6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # spaceman2408/CharacterVault
 
-⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
+⭐ 31 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/spaceman2408/CharacterVault) · [官网](https://charactervault.app/) · 个人维护
 
 **浏览器端角色卡与Lorebook编辑器，可选AI辅助写作**
 

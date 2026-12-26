@@ -1,6 +1,6 @@
 # moely-ai/claude-fable-5-prompt
 
-⭐ 63 · 推送 2026-06-15 · [GitHub](https://github.com/moely-ai/claude-fable-5-prompt) · [官网](https://moely.ai) · 组织维护 · 中文 README
+⭐ 64 · 推送 2026-06-15 · [GitHub](https://github.com/moely-ai/claude-fable-5-prompt) · [官网](https://moely.ai) · 组织维护 · 中文 README
 
 **Claude Fable 5 系统提示词参考集与通用化改写**
 

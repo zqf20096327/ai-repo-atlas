@@ -1,10 +1,10 @@
 # openai/openai-live-esp32
 
-⭐ 128 · C · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
+⭐ 801 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-live-esp32) · 组织维护
 
-**给 ESP32-S3 开发者的 OpenAI Live API 语音助手 SDK 与设备示例**
+**为 ESP32-S3 开发者提供的 OpenAI Live API 语音助手 SDK**
 
-面向嵌入式开发者的实验性 SDK，分两部分：可移植的 C 协议库（会话创建、JSON offer/answer、事件、静音、优雅关闭）与 ESP-IDF WebRTC/Opus 适配器，通过 HTTPS 信令连接 OpenAI Live API 的 WebRTC 端点。提供 Waveshare、M5Stack CoreS3、StackChan、ESP-Mosaico、Sonatino 等多款设备的示例语音应用，支持语音唤醒、待机超时、摄像头输入、函数工具调用与 Responses 后端委派。项目为概念验证，无稳定性保证，未经 OpenAI 官方支持。
+由两个部分组成：核心 SDK 提供 C 协议库与 ESP-IDF WebRTC/Opus 适配层，处理 Live 会话、SRTP/Opus 音频传输、可选摄像头输入、转写缓冲与用量统计；另一部分是针对 Waveshare、M5Stack CoreS3、StackChan、ESP-Mosaico、Sonatino 等开发板的示例应用。通过 `live_esp32_config_t` 配置系统提示词、问候语、语音唤醒、待机超时、模型名与函数工具回调。README 标明为实验性概念验证项目，OpenAI 不提供官方支持承诺，仓库内不含预构建固件与凭据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 核心 SDK 处理 Live 会话、WebRTC 传输、音频流与可选摄像头输入
-- 支持语音唤醒、Instant Connect 预连接与 5–60 秒待机超时配置
-- 可通过 tools_json 声明函数工具并结合托管 web search
-- 提供多款 ESP32-S3 设备的工作示例应用
+- 核心 SDK 为便携 C 库 + ESP-IDF WebRTC/Opus 适配器，支持 QEMU/esp-emu 无硬件协议测试
+- 示例支持语音唤醒、待机超时、Instant Connect 预连接与 H.264 摄像头输入
+- 支持函数工具回调与托管 web search，板端调用结果回传 Responses
+- Waveshare/CoreS3/StackChan/Mosaico 默认启用中日文字幕
 
 ## 适用场景
 
-- 在 ESP32-S3 开发板上构建语音助手
-- 为自有硬件适配 Live API 的 WebRTC 传输与 Opus 音频
-- 制作带摄像头与舵机交互的桌面机器人语音应用
+- 在支持的 ESP32-S3 开发板上搭建连接 OpenAI Live API 的语音助手
+- 参考板级示例为自己的硬件适配网络与音频驱动
+- 通过函数工具让语音助手调用板上摄像头、舵机与传感器
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L9: 1. **Core SDK:** a portable C protocol library and an ESP-IDF WebRTC/Opus adapter.
-> L46: The SDK uses the public Live WebRTC JSON offer/answer protocol at
-> L158: The ESP-IDF adapter targets dual-core **ESP32-S3 boards with PSRAM** and
+> L34: |`components/live_esp32`|ESP-IDF adapter: HTTPS signaling, portable peer connection, Opus audio, transcript buffers
+> L164: The ESP-IDF adapter targets dual-core **ESP32-S3 boards with PSRAM** and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `8e05a57d747a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1b0f2761463` · [字段定义](../../DATASET.md)*

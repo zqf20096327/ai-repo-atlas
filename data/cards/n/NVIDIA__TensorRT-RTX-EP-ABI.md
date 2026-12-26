@@ -1,6 +1,6 @@
 # NVIDIA/TensorRT-RTX-EP-ABI
 
-⭐ 34 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX-EP-ABI) · [官网](https://nvidia.github.io/TensorRT-RTX-EP-ABI/) · 组织维护
+⭐ 35 · C++ · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/NVIDIA/TensorRT-RTX-EP-ABI) · [官网](https://nvidia.github.io/TensorRT-RTX-EP-ABI/) · 组织维护
 
 **面向 NVIDIA RTX GPU 的 ONNX Runtime 推理执行提供器插件**
 

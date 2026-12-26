@@ -1,17 +1,17 @@
 # omnichar/OmniChar
 
-⭐ 634 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 组织维护
+⭐ 637 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/omnichar/OmniChar) · [官网](https://www.omnichar.org) · 个人维护
 
-**为创作者提供角色 LoRA 训练与跨模型生成的本地训练工作室**
+**给图像/视频创作者的角色一致性 LoRA 训练与生成工作台**
 
-将角色一致性封装为一个可移植的 .char 文件（含面部、身体、服装与语音指纹），支持在内置训练器中对 8 个图像与视频模型训练 LoRA，部分模型支持全量微调；每次生成返回 0-100 的连续性评分以量化角色漂移。可在本地 GPU 运行 Web UI，也可用 ComfyUI/SwarmUI 节点读取同一 .char 文件，或使用云端训练与托管模型（API Nodes）。支持 NVIDIA CUDA、AMD ROCm 与 Apple Silicon 路径，无 GPU 时可走 CPU 模式（速度慢）或使用 Omnichar Cloud。
+以 Python 包与源码方式提供的本地 Web UI：内置 LoRA 训练器，支持对 9 个图像与视频扩散模型做角色训练与生成，将角色（脸、身体、服装、声音）打包为可携带的 .char 文件，并在 ComfyUI/SwarmUI 中读取同一文件；自动打标用 Florence-2 或 BLIP，快照对比与连续性打分用于挑选训练步数。支持无 GPU 时使用 Omnichar Cloud 云训练，并提供 MCP server 让 Claude 调用角色。安装需 Python 3.11+，NVIDIA/AMD/Apple Silicon/CPU 各有支持状态差异。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `dual` | GPL-3.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置 LoRA 训练器，支持 8 个图像/视频模型，Ideogram 4.6 可在 6GB 显卡训练
-- .char 单文件封装角色参考与身份指纹，ComfyUI/SwarmUI 可读取同一文件
-- 自动打标（Florence-2/BLIP）、checkpoint 并排评分与连续性评分机制
-- MCP server 允许 Claude 调用角色；提供 Omnichar Cloud 免 GPU 训练
+- 内置 LoRA 训练器，覆盖 9 个图像与视频模型及部分全量微调
+- .char 单文件保存角色参考与身份指纹，ComfyUI/SwarmUI 共用
+- 自动打标（Florence-2/BLIP）、快照并排评分与连续性分数
+- 提供云端训练入口与 MCP server 接入 Claude
 
 ## 适用场景
 
-- 从一两张照片构建角色，在多个模型间保持同一人物形象
-- 在本地 GPU 上为自己的图片或短视频片段训练角色 LoRA
-- 在 ComfyUI 工作流中复用已在别处构建的角色文件
-- 无 GPU 时通过云端完成 LoRA 训练
+- 在自己的 GPU 上为 FLUX/Qwen-Image 等模型训练角色 LoRA
+- 在 ComfyUI 工作流中复用同一角色做多镜头生成
+- 训练带声音的视频角色并追踪连续性漂移
+- 无本地 GPU 时改用云端训练角色
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L28: - **LoRA training** on 8 models, image & video. Ideogram 4.6 trains on a 6GB card.
-> L35: - **Omnichar Cloud** trains without a GPU, & an MCP server lets Claude drive your characters.
+> L28: - **LoRA training** on 9 models, image & video. Ideogram 4.6 trains on a 6GB card.
+> L30: - **Characters:** one `.char` file holds the face, body, clothes & voice, & every take gets a continuity score.
+> L34: - **ComfyUI & SwarmUI** read the same `.char`.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `71706b5474b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `59d7b4313e77` · [字段定义](../../DATASET.md)*

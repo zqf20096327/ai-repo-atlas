@@ -1,6 +1,6 @@
 # yzfly/awesome-jev-zh
 
-⭐ 100 · HTML · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/yzfly/awesome-jev-zh) · [官网](https://code.jiangshu.ai/awesome-jev-zh/) · 个人维护 · 中文 README
+⭐ 100 · HTML · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/yzfly/awesome-jev-zh) · [官网](https://code.jiangshu.ai/awesome-jev-zh/) · 个人维护 · 中文 README
 
 **Jev/System One 模型中文精选列表：资料、SDK、复现与评测导航**
 

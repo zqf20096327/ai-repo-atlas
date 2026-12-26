@@ -1,6 +1,6 @@
 # ExaDev/agent-comms
 
-⭐ 44 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 组织维护
+⭐ 44 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ExaDev/agent-comms) · [官网](https://www.npmjs.com/package/agent-comms) · 组织维护
 
 **为多 harness 的 LLM agent 提供跨工具通信网格**
 

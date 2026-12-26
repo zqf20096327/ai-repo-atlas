@@ -1,6 +1,6 @@
 # matteobertoli194/pmclone
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/matteobertoli194/pmclone) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/matteobertoli194/pmclone) · 个人维护
 
 **从链上数据复原并回测 Polymarket BTC 5 分钟市场交易者策略**
 

@@ -1,10 +1,10 @@
 # yvgude/lean-ctx
 
-⭐ 4,067 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 个人维护
+⭐ 4,092 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yvgude/lean-ctx) · [官网](https://leanctx.com) · 个人维护
 
-**面向 AI 编码工具的本地上下文网关：筛选、控制并记录交付给 agent 的上下文**
+**给 AI 编码工具的本地上下文网关：选择、管控并记录交付给模型的上下文**
 
-用 Rust 编写的开源引擎，位于 AI 编码工具与其读取内容之间：当 Claude Code、Cursor 等工具读文件、跑命令或搜索代码时，它按任务交付所需片段（轮廓、行区间、混合搜索），应用访问规则（写限定活动项目、默认拒绝 .env/~/.ssh、shell 白名单），并记录交付凭证供本地仪表盘检查。通过 CLI、MCP 服务器、shell hooks 与本地请求代理接入，支持 30+ 工具。本地处理、无需账号。限制：控制仅覆盖经过它的调用，文件边界非操作系统沙箱；SDK 为单独许可。
+用 Rust 编写的开源引擎，运行在本机、无需账号，位于 AI 编码工具与其读取的文件、命令输出、搜索结果之间：按任务交付所需部分（大纲、行区间、混合搜索）、应用访问规则（写入项目限制、.env 等敏感文件默认拒绝、shell 白名单），并记录每次交付以便回查。通过 shell hooks、MCP server 与本地请求代理三种方式接入 Claude Code、Cursor 等 30 余种工具。限制：控制只覆盖经 LeanCTX 的调用，不构成操作系统级沙箱；遥测默认开启但可关闭。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 文件轮廓/行区间读取与 250+ passthrough 规则的输出压缩
-- 访问控制：默认拒绝 .env、~/.ssh 等敏感路径，shell 白名单与内容预算
-- 会话记忆与项目知识跨聊天保留（不训练模型）
-- lean-ctx inspect 输出交付凭证，本地 Cockpit 显示用量与成本
+- 本地运行的上下文网关，交付大纲/行区间/混合搜索结果并记录凭证
+- 访问控制：写入限活动项目、敏感文件默认拒绝、shell 白名单、250+ 透传规则
+- 支持 30+ 工具接入：shell hooks、MCP server、本地请求代理三种路径
+- lean-ctx inspect/cockpit 提供交付凭证、用量与成本查看
 
 ## 适用场景
 
-- 避免 agent 在大仓库中反复完整读取同一批文件
-- 限定 agent 可读写范围并保留审计凭证
-- 新会话延续此前任务结论，无需重新解释背景
-- 为 PR 审查打包相关上下文
+- 避免 agent 重复读取同一文件、降低上下文消耗
+- 在新的会话中延续此前任务发现与项目知识
+- 约束 agent 可读取和写入的范围，留存交付记录以便审计
+- 查看 token 用量与估算成本
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码基础设施
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
+> L9: **Less context. More intelligence.** The Context Gateway for AI Systems.
 > L23: **LeanCTX sits between your AI tools and everything they read.** When Claude Code,
-> L28: It is an open-source engine written in Rust. It runs on your machine and needs no
-> L181: - **MCP server:** gives your agent the `ctx_*` tools for reading, searching,
+> L126: **Claude Code, Cursor and Codex** are the first-class setups. LeanCTX also ships
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `9dba712e5e37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b1138fc27114` · [字段定义](../../DATASET.md)*

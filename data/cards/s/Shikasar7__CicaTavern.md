@@ -1,6 +1,6 @@
 # Shikasar7/CicaTavern
 
-⭐ 166 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护 · 中文 README
+⭐ 168 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Shikasar7/CicaTavern) · [官网](https://github.com/Shikasar7/CicaTavern/releases/latest) · 个人维护 · 中文 README
 
 **面向角色扮演玩家的 Agent 式酒馆客户端，兼容 SillyTavern 角色卡**
 

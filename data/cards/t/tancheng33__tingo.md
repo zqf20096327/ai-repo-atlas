@@ -1,6 +1,6 @@
 # tancheng33/tingo
 
-⭐ 65 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
+⭐ 65 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tancheng33/tingo) · [官网](https://tancheng33.github.io/tingo/en.html) · 个人维护 · 中文 README
 
 **本地优先的会议录音转写与 AI 纪要应用（Win/Mac）**
 

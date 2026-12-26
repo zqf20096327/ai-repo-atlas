@@ -1,6 +1,6 @@
 # MIT-RLX/rlx
 
-⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MIT-RLX/rlx) · [官网](https://mit-rlx.github.io/rlx/) · 组织维护
+⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/MIT-RLX/rlx) · [官网](https://mit-rlx.github.io/rlx/) · 组织维护
 
 **Rust 编写的 ML 编译器与运行时：一套 IR 多后端推理与训练**
 

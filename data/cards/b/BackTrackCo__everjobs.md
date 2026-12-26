@@ -1,6 +1,6 @@
 # BackTrackCo/everjobs
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BackTrackCo/everjobs) · 组织维护
 
 **在 Claude Code 内运行的求职 agent：找职位、写申请、经你确认投递**
 

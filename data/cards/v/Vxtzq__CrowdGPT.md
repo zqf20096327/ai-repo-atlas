@@ -1,6 +1,6 @@
 # Vxtzq/CrowdGPT
 
-⭐ 692 · HTML · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
+⭐ 697 · HTML · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Vxtzq/CrowdGPT) · [官网](https://www.crowdgpt.net/) · 个人维护
 
 **志愿者出借电脑联合训练语言模型的客户端**
 

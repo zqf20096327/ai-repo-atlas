@@ -1,6 +1,6 @@
 # cpuguy96/StepCOVNet
 
-⭐ 22 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · [官网](stepcov.net) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cpuguy96/StepCOVNet) · [官网](https://stepcov.net) · 个人维护
 
 **从任意音频生成 StepMania/ITGmania 多难度舞谱**
 

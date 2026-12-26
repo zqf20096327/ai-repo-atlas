@@ -1,6 +1,6 @@
 # krokozyab/ofrag
 
-⭐ 19 · 推送 2026-12-25 · [GitHub](https://github.com/krokozyab/ofrag) · [官网](https://oraclefusionsql.com) · 个人维护
+⭐ 19 · 推送 2026-12-26 · [GitHub](https://github.com/krokozyab/ofrag) · [官网](https://oraclefusionsql.com) · 个人维护
 
 **面向 Oracle Fusion ERP 的 MCP 服务器，让 AI agent 自然语言查数据**
 

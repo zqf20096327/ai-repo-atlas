@@ -1,6 +1,6 @@
 # lijunzh/koda
 
-⭐ 17 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lijunzh/koda) · [官网](https://lijunzh.github.io/koda/) · 个人维护
 
 **Rust 编写的终端 AI 编码代理：读写项目并沙箱执行命令**
 

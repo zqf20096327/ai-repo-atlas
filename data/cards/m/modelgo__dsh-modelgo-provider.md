@@ -1,10 +1,10 @@
 # modelgo/dsh-modelgo-provider
 
-⭐ 1,077 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
+⭐ 1,212 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelgo/dsh-modelgo-provider) · [官网](https://modelgo.ai/?utm_source=dsh-market&utm_medium=sponsorship&utm_content=market_first_plugin&campaign_id=dsh-market&ad_group_id=market_first_plugin) · 组织维护 · 中文 README
 
-**DSH 插件：填一个 ModelGo Key 即用其 100+ 对话模型**
+**给 DSH 用户一个 Key 接入 ModelGo 多模型的插件**
 
-DeepSeek Harness（DSH）的模型插件，作用是把 ModelGo 聚合网关接入 DSH 的模型选择器：用户填入 mgk_ 开头的 API 密钥并验证后，可在选择器的 ModelGo 分组里选用该 Key 可用的对话模型，无需重启。功能覆盖连接状态显示、余额与额度查询、本机用量统计与费用估算、场景化模型推荐（每场景至多三个）、模型显隐管理、图像生成（默认关闭）、连接自检与插件更新提示。密钥只存于 DSH 凭据库，用量记录仅存本机；费用按官网价估算而非实际账单。通过 npm 安装，要求 DSH 0.2.1–0.4.x。
+DeepSeek Harness（DSH）的模型插件：填入一个 ModelGo API Key 后，DSH 模型选择器中出现 ModelGo 分组，列出 Key 可用的对话模型。功能包括 Key 连接状态显示、余额与额度查询、按服务商/模型/项目的本机会话用量统计与费用估算、模型管理与场景推荐、高峰时段提示、图像生成页签、连接自检与插件更新提示。界面提供中文与英文，用量数据仅存本机；费用为按官网价格的估算而非实际账单。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@ DeepSeek Harness（DSH）的模型插件，作用是把 ModelGo 聚合网关接�
 
 ## 能力要点
 
-- 在 DSH 模型选择器中新增 ModelGo 模型分组
-- 洞察页统计本机所有 DSH 会话并估算换成 ModelGo 的差价
-- 余额、预算明细、按天/模型/项目的用量汇总
-- 高峰时段提示并列出更便宜的模型
+- 填一个 Key 在 DSH 模型选择器中接入 ModelGo 的对话模型
+- 会话洞察按服务商、模型、项目展示本机用量、耗时与费用差额
+- 模型管理页签可开关、搜索、改名，场景推荐最多三个模型
+- 连接自检逐项检查网络、Key 和模型并提示下一步
 
 ## 适用场景
 
-- 用一个 Key 在 DSH 里调用多家上游的对话模型
-- 查看本机各会话的 Token 用量与费用估算
-- 按编程、问答、长文档等场景筛选推荐模型
-- 无界面脚本环境通过环境变量注入密钥
+- 用一个 Key 在 DSH 中使用 ModelGo 聚合的多个模型
+- 查看 DSH 会话的 Token 用量与估算费用
+- 在对话中生成图片
+- 排查模型连不上或 Key 无效的问题
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+`模型网关` `图像生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9dc91ad76373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6b52406380d1` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # dshworks/awesome-dsh-plugins
 
-⭐ 39 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
+⭐ 39 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
 
 **经人工过滤的 DeepSeek Harness 插件/技能开源数据登记库**
 

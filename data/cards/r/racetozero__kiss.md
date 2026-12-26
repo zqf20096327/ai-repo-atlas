@@ -1,6 +1,6 @@
 # racetozero/kiss
 
-⭐ 25 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
+⭐ 25 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/racetozero/kiss) · 个人维护
 
 **Rust 编写的终端编码 Agent：接多模型、管会话与自动化**
 

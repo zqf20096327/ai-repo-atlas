@@ -1,6 +1,6 @@
 # hogeheer499-commits/strix-halo-guide
 
-⭐ 390 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
+⭐ 390 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hogeheer499-commits/strix-halo-guide) · [官网](https://strixhaloguide.com/) · 个人维护
 
 **AMD Strix Halo 本地 LLM 实测指南与配置脚本**
 

@@ -1,6 +1,6 @@
 # NetX-lab/NetOpsBench
 
-⭐ 38 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
+⭐ 38 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NetX-lab/NetOpsBench) · [官网](https://netx-lab.github.io/NetOpsBench/) · 组织维护 · 中文 README
 
 **网络故障排查 agent 的可复现基准测试场**
 

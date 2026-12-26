@@ -1,6 +1,6 @@
 # anthropics/crypto-notes
 
-⭐ 2,641 · Lean · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/crypto-notes) · 组织维护
+⭐ 2,670 · Lean · CC0-1.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/crypto-notes) · 组织维护
 
 **Anthropic 发布的密码学研究笔记与工作想法仓库**
 

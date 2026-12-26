@@ -1,6 +1,6 @@
 # RealDealCPA-VR/Iron-Jarvis
 
-⭐ 72 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/RealDealCPA-VR/Iron-Jarvis) · [官网](https://www.realdealcpa.ai) · 组织维护
+⭐ 72 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/RealDealCPA-VR/Iron-Jarvis) · [官网](https://www.realdealcpa.ai) · 组织维护
 
 **本地优先的桌面 AI 控制平面：统一编排代理、模型、工具与多机**
 

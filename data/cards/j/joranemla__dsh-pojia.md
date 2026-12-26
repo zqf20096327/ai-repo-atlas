@@ -1,6 +1,6 @@
 # joranemla/dsh-pojia
 
-⭐ 161 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
+⭐ 161 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
 **面向 DeepSeek Harness 的提示词管理 CLI 插件**
 

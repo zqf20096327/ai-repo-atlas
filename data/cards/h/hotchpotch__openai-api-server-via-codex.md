@@ -1,6 +1,6 @@
 # hotchpotch/openai-api-server-via-codex
 
-⭐ 106 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hotchpotch/openai-api-server-via-codex) · [官网]( ) · 个人维护
+⭐ 107 · Go · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/hotchpotch/openai-api-server-via-codex) · [官网]( ) · 个人维护
 
 **把 ChatGPT 订阅的 Codex 暴露为 OpenAI 兼容 API 的 Go 代理服务器**
 

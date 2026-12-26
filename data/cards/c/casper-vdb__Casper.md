@@ -1,6 +1,6 @@
 # casper-vdb/Casper
 
-⭐ 19 · 推送 2026-11-16 · [GitHub](https://github.com/casper-vdb/Casper) · [官网](https://casper-frontend.pages.dev/) · 组织维护
+⭐ 19 · 推送 2026-12-26 · [GitHub](https://github.com/casper-vdb/Casper) · [官网](https://casper-frontend.pages.dev/) · 组织维护
 
 **面向 AI/RAG 应用的高性能向量搜索数据库**
 

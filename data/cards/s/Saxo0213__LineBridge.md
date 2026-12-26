@@ -1,6 +1,6 @@
 # Saxo0213/LineBridge
 
-⭐ 65 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Saxo0213/LineBridge) · 个人维护 · 中文 README
+⭐ 66 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Saxo0213/LineBridge) · 个人维护 · 中文 README
 
 **让 AI agent 经本机 MCP 读写官方 Windows LINE 的服务**
 

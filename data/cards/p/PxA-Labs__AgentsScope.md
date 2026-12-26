@@ -1,6 +1,6 @@
 # PxA-Labs/AgentsScope
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PxA-Labs/AgentsScope) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PxA-Labs/AgentsScope) · 组织维护
 
 **自托管的多智能体流水线可观测性仪表盘**
 

@@ -1,6 +1,6 @@
 # ShunL12324/comfy-portal
 
-⭐ 95 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ShunL12324/comfy-portal) · [官网](https://comfyportal.com) · 个人维护 · 中文 README
+⭐ 95 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ShunL12324/comfy-portal) · [官网](https://comfyportal.com) · 个人维护 · 中文 README
 
 **在 iPhone/iPad/Android 上连接自有 ComfyUI 服务器运行工作流**
 

@@ -1,10 +1,10 @@
 # ownpilot/OwnPilot
 
-⭐ 444 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ownpilot/OwnPilot) · [官网](http://ownpilot.dev/) · 个人维护
+⭐ 443 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ownpilot/OwnPilot) · [官网](http://ownpilot.dev/) · 个人维护 · 中文 README
 
-**自托管的隐私优先个人 AI 助理平台，带自主 Agent 与工具编排**
+**自托管隐私优先个人 AI 助手平台，带自主 agent 与工具编排**
 
-以 Node.js/TypeScript 实现的自托管个人 AI 助理平台：内置 250+ 工具（33 类）、soul/claw 两类自主 Agent（心跳周期、crew 多 Agent 协作、子 Agent 编排、审批与预算限制）、MCP 客户端/服务端、语音管线（Whisper 转写与 TTS）、Playwright 浏览器自动化、MQTT IoT 设备控制，以及 Telegram/WhatsApp 接入。数据由用户自行托管。个人数据模块（笔记/任务/日历/记忆等）与扩展、技能体系共同构成助理的知识与自动化底座。
+自托管的个人 AI 助手平台：数据本地保存，通过 4 个原生 provider 与 8 个聚合 provider 及任意 OpenAI 兼容端点接入模型，内置 250+ 工具（33 类）与 MCP 客户端/服务端。提供多类 agent 机制——Soul Agent（身份/心跳/crew 多智能体）、Claw 自主运行时（4 种执行模式、子 agent 编排、审计日志）与编码 agent 编排；另有语音管道、Playwright 浏览器自动化、IoT 边缘设备控制及 Telegram/WhatsApp 通道。MIT 许可，基于 Node.js/TypeScript，提供 Docker 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 4 个原生 + 8 个聚合 provider 及任意 OpenAI 兼容端点，多策略路由
-- 250+ 内置工具通过 4 个元工具动态发现，含 MCP 双向集成
-- Claw 自主 Agent：4 种执行模式、工作区隔离、人工审批升级流
-- 5 级自主度控制与风险评分、审批工作流
+- 多 provider 接入：4 个原生 + 8 个聚合 + 任意 OpenAI 兼容端点，支持成本/速度/回退路由策略
+- 250+ 内置工具经 4 个元工具动态发现，MCP 客户端与服务端双向支持
+- Claw 自主 agent：4 种执行模式、子 agent 编排、隔离工作区、逐工具调用审计
+- 语音管道（Whisper 转写 + OpenAI TTS）与 Playwright 无头浏览器自动化
 
 ## 适用场景
 
-- 自托管一个连接 Telegram/WhatsApp 的个人助理
-- 运行定时心跳的自主 Agent 处理监控与简报任务
-- 通过 Web UI 编排 Claude Code/Codex/Gemini CLI 编码会话
-- 用自然语言创建和管理多 Agent crew
+- 自托管一个数据不出本地的个人助理，管理笔记/任务/日历/记忆
+- 配置定时或事件驱动的自主 agent 执行监控、简报、代码审查等周期任务
+- 通过 Telegram/WhatsApp 与助手对话并转写语音消息
+- 用统一界面编排 Claude Code、Codex、Gemini CLI 等编码工具
 
 ## 场景标签
 
-`AI 助手` `多智能体` `浏览器自动化` `工作流自动化` · 领域:Agent 开发
+`AI 助手` `编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: > Privacy-first personal AI assistant platform with Claw autonomous agents, soul agents, crews, AI agent creator, to
 > L23: - **Multi-Provider Support** — 4 native providers (OpenAI, Anthropic, Google, Zhipu) + 8 aggregator providers (Toge
-> L85: - **Unified Autonomous Runtime** — Each Claw agent combines LLM reasoning, isolated workspace, 250+ tools, CLI acce
+> L24: - **Local AI Support** — Ollama, LM Studio, LocalAI, and vLLM auto-discovery on the local network
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1323d7c0661d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `79183aedfd2e` · [字段定义](../../DATASET.md)*

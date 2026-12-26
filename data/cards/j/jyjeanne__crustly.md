@@ -1,6 +1,6 @@
 # jyjeanne/crustly
 
-⭐ 30 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
+⭐ 30 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/jyjeanne/crustly) · [官网](https://crates.io/crates/crustly) · 个人维护
 
 **Rust 编写的终端 AI 编码助手，支持本地 LLM 保隐私**
 

@@ -1,6 +1,6 @@
 # Limbo0x01/osm
 
-⭐ 117 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
+⭐ 138 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Limbo0x01/osm) · 个人维护
 
 **给授权安全测试者用的终端 AI bug bounty agent**
 

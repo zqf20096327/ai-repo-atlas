@@ -1,6 +1,6 @@
 # bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide
 
-⭐ 37 · 推送 2026-12-18 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 38 · 推送 2026-12-18 · [GitHub](https://github.com/bazongotalato-cyber/coregold-usdt-vcc-stripe-ai-agent-bin-avs-card-declined-fix-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手讲解用 CoreGold 虚拟卡解决 AI 服务 Stripe 支付被拒的教程**
 

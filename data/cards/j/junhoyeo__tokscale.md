@@ -1,6 +1,6 @@
 # junhoyeo/tokscale
 
-⭐ 6,093 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
+⭐ 6,098 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/junhoyeo/tokscale) · [官网](https://tokscale.ai) · 个人维护
 
 **在终端追踪多种 AI 编码 agent 的 token 用量与成本**
 

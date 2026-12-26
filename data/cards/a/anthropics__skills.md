@@ -1,6 +1,6 @@
 # anthropics/skills
 
-⭐ 212,208 · Python · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/skills) · 组织维护
+⭐ 212,491 · Python · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/skills) · 组织维护
 
 **Anthropic 官方 Agent Skills 示例、规范与模板集合**
 

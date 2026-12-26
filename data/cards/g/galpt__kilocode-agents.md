@@ -1,6 +1,6 @@
 # galpt/kilocode-agents
 
-⭐ 16 · Shell · CC-BY-4.0 · 推送 2026-05-27 · [GitHub](https://github.com/galpt/kilocode-agents) · 个人维护
+⭐ 17 · Shell · CC-BY-4.0 · 推送 2026-05-27 · [GitHub](https://github.com/galpt/kilocode-agents) · 个人维护
 
 **Kilo Code 的 16 个专职子代理预设与多代理流水线配置集**
 

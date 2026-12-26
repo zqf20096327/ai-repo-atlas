@@ -1,6 +1,6 @@
 # Elmarath/ExtendedAffiliationSystem
 
-⭐ 3 · C++ · MIT · 推送 2026-11-27 · [GitHub](https://github.com/Elmarath/ExtendedAffiliationSystem) · [官网](https://elmarath.com/docs/extended-affiliation-system) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **UE5 开发者的可配置阵营/敌我判定插件**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # testomatio/explorbot
 
-⭐ 125 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
+⭐ 126 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/testomatio/explorbot) · [官网](https://testomat.ai/explorbot/) · 组织维护
 
 **面向 QA 的探索式浏览器测试 AI Agent**
 

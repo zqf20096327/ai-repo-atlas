@@ -1,6 +1,6 @@
 # Seokwoooo/lucian-ai-chat-exporter
 
-⭐ 12 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Seokwoooo/lucian-ai-chat-exporter) · [官网](https://lucianlabs.dev/ai-chat-exporter/) · 个人维护
+⭐ 13 · TypeScript · MIT · 推送 2026-10-24 · [GitHub](https://github.com/Seokwoooo/lucian-ai-chat-exporter) · [官网](https://lucianlabs.dev/ai-chat-exporter/) · 个人维护
 
 **给 ChatGPT/Claude/Gemini/Grok 用户做一键对话交接与多格式导出的 Chrome 扩展**
 

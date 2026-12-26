@@ -1,6 +1,6 @@
 # NVIDIA/Model-Optimizer
 
-⭐ 5,868 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/NVIDIA/Model-Optimizer) · [官网](https://nvidia.github.io/Model-Optimizer/) · 组织维护
+⭐ 5,874 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NVIDIA/Model-Optimizer) · [官网](https://nvidia.github.io/Model-Optimizer/) · 组织维护
 
 **模型压缩与量化库：为部署框架导出优化后的模型**
 

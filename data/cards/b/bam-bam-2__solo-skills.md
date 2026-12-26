@@ -1,10 +1,10 @@
 # bam-bam-2/solo-skills
 
-⭐ 449 · Python · MIT · 推送 2026-10-22 · [GitHub](https://github.com/bam-bam-2/solo-skills) · [官网](https://get100.co.kr) · 个人维护
+⭐ 449 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bam-bam-2/solo-skills) · [官网](https://get100.co.kr) · 个人维护
 
-**面向一人创业者的 38 个 AI agent 技能集（韩文）**
+**为单人工作者准备的 32 个 AI agent 技能集（韩文）**
 
-由 GET100 社区运营者整理的一人创业者自动化技能库：作者自述将约 70 项单人业务流程自动化，公开其中可在他人环境复用的 38 个 SKILL.md 格式技能与 19 个执行脚本，覆盖内容制作（演示视频、电子书 PDF、字幕视频）、博客与 SNS 发布、会议纪要、邮件与消息收发、Discord 机器人运营、agent 编排等。技能按'陷阱与失败记录+步骤'结构编写，22 个含系统权限声明；兼容读取 SKILL.md 规格的 agent（Claude Code、Codex、OpenCode）。
+面向独自工作者的 SKILL.md 格式 agent 技能合集，共 32 个，覆盖写作校对、书籍 PDF/EPUB 制作、视频字幕、会议记录、消息邮件、社群运营与 Discord 自动化等任务。适配韩国本地工具链（Naver 博客/邮件、KakaoTalk、Threads、Discord、Notion）。供 Claude Code、Codex 等读取 SKILL.md 的 agent 使用，可通过 npx skills、Claude Code 插件市场安装或手动复制到技能目录。对外发送类操作默认需预览并以 --go 确认，每个技能附权限说明。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 38 个 SKILL.md 技能，其中 10 个附带 19 个执行脚本
-- 按失败记录与陷阱整理步骤，22 个技能含权限与发布行为声明
-- 脚本默认 dry-run（threads-reply、kakaotalk-cli）或需确认（notion-delete）
-- 面向韩国工具生态：Naver 博客、KakaoTalk、Threads、당근마켓
+- 32 个互不依赖的 SKILL.md 技能，覆盖写作/出版/视频/会议/消息/社群/自动化
+- 面向韩国本地工具：Naver 博客与邮件、KakaoTalk、Threads、Discord、Notion
+- 外发操作默认预览，需附加 --go 才发送；每个技能附"安装前须知"权限说明
+- 支持 npx skills add、Claude Code 插件市场安装及手动复制三种方式
 
 ## 适用场景
 
-- 一人运营社区时自动化内容生产与发布流程
-- 让 agent 读取转录稿生成会议纪要并写入 Notion/Discord
-- 在 macOS 上通过 agent 收发 KakaoTalk/SMS/邮件
-- 用已验证的技能组织 agent 分工与编排
+- 让 agent 按固定流程代写博客、Threads 长文与回复
+- 把 Markdown 稿件排版成带封面目录的 PDF/EPUB 电子书
+- 整理会议录音为纪要并提取已决定事项与待办
+- 每天早晨把关注的博客与新闻摘要推送到 Discord
 
 ## 场景标签
 
-`工作流自动化` `AI 写作` `多智能体` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L29: 각 스킬은 **에이전트가 읽고 수행하는 작업 절차서**이고, 그중 일부에는 제가 실제로 쓰는 **실행 스크립트**가 같이 들어 있습니다. (10개 스킬 · 파일 19개)
-> L28: Claude Code, Codex, OpenCode 등 SKILL.md 규격을 읽는 에이전트에서 그대로 씁니다.
+> L3: 혼자 일하는 사람이 AI 에이전트에게 맡길 수 있는 일 32가지입니다.
+> L10: "이 원고 책으로 만들어 줘", "밀린 댓글 정리하자"처럼 평소 말로 부르면 에이전트가 여기 적힌 순서대로 일합니다. 네이버 블로그, 카카오톡, 스레드, 디스코드, 노션처럼 한국에서 혼자 일할 때 쓰는 도구
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `ecd89f101264` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f37ceb550ab5` · [字段定义](../../DATASET.md)*

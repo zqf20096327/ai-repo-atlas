@@ -1,6 +1,6 @@
 # linqiuyan22/cyber-handheld
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linqiuyan22/cyber-handheld) · 个人维护 · 中文 README
+⭐ 8 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/linqiuyan22/cyber-handheld) · 个人维护 · 中文 README
 
 **给家机 Agent 在电脑里操控安卓模拟器的本地控制底座**
 

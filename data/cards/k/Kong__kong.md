@@ -1,6 +1,6 @@
 # Kong/kong
 
-⭐ 44,548 · Lua · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Kong/kong) · [官网](https://konghq.com/install/) · 组织维护
+⭐ 44,553 · Lua · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Kong/kong) · [官网](https://konghq.com/install/) · 组织维护
 
 **面向企业的 API 与 LLM/MCP 流量网关**
 

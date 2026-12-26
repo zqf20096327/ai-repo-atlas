@@ -1,6 +1,6 @@
 # Tom-Notch/USF
 
-⭐ 15 · Python · BSD-3-Clause · 推送 2026-11-09 · [GitHub](https://github.com/Tom-Notch/USF) · [官网](https://tomnotch.com/USF/) · 组织维护
+⭐ 15 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/Tom-Notch/USF) · [官网](https://tomnotch.com/USF/) · 组织维护
 
 **CVPR 2026 球面图像旋转等变视觉前端框架（USF）**
 

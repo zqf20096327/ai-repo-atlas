@@ -1,6 +1,6 @@
 # scupro/edgemind
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/scupro/edgemind) · 个人维护 · 中文 README
 
 **自托管单用户 serverless AI agent 工作台：聊天/RAG/记忆/技能一体化**
 

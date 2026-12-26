@@ -1,6 +1,6 @@
 # memory-overflow/flowagent
 
-⭐ 22 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/memory-overflow/flowagent) · 组织维护 · 中文 README
+⭐ 20 · Go · MIT · 推送 2026-11-11 · [GitHub](https://github.com/memory-overflow/flowagent) · 组织维护 · 中文 README
 
 **对话驱动的 Agent 工作流编排框架：聊天转并行 DAG 任务图**
 

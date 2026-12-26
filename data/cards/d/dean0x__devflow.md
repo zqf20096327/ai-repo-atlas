@@ -1,6 +1,6 @@
 # dean0x/devflow
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dean0x/devflow) · [官网](https://dean0x.github.io/x/devflow/) · 个人维护
 
 **为 Claude Code 提供多 agent 工程组织的元编排框架**
 

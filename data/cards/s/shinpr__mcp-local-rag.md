@@ -1,6 +1,6 @@
 # shinpr/mcp-local-rag
 
-⭐ 450 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/mcp-local-rag) · 个人维护
+⭐ 451 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/mcp-local-rag) · 个人维护
 
 **开发者本地私有文档 RAG 搜索服务器，经 MCP 或 CLI 使用**
 

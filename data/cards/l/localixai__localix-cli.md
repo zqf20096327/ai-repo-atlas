@@ -1,16 +1,16 @@
 # localixai/localix-cli
 
-⭐ 455 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://localix.ai/cli) · 组织维护 · 中文 README
+⭐ 459 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/localixai/localix-cli) · [官网](https://localix.ai/cli) · 组织维护 · 中文 README
 
-**给开发者的终端/编辑器/CI 编码 agent，单 Rust 二进制**
+**终端/编辑器/CI 通用的 Rust 编码 agent CLI**
 
-Localix CLI（llx）是一个运行在终端、编辑器和 CI 中的编码 agent：一个 5-6 MB 的 Rust 二进制，无常驻后台进程。核心是模型加六个工具（bash、apply_patch、ask、agents、jobs、mcp），可将独立任务拆给多个线程并行执行，命令默认在 OS 沙箱无网络运行。支持通过 ACP 接入 Zed/VS Code/Neovim/Emacs，提供 GitHub Action 与容器镜像用于 PR/MR 审查、issue 分类和 JSON Schema 输出，密钥在命令环境中剥离。macOS/Linux 支持，Windows 为 beta 且无沙箱。
+基于 Rust 的编码 agent 命令行工具，单一二进制（5-7 MB），无后台守护进程。通过模型循环调用 bash、apply_patch、agents 等工具读写代码与运行检查；可在终端交互、经 ACP 协议接入 Zed/VS Code/Neovim 等编辑器、在 GitHub Actions/GitLab CI 中做 PR 审查与 issue 分诊。支持 ChatGPT 登录、OpenRouter、models.dev 目录中的 provider 及本地服务器（Ollama/LM Studio/llama-server）。默认沙箱运行命令且无网络；Windows 无沙箱改为逐条确认。MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,27 @@ Localix CLI（llx）是一个运行在终端、编辑器和 CI 中的编码 agen
 
 ## 能力要点
 
-- 单 Rust 二进制约 5-6 MB，启动 8.2 ms，无常驻守护进程
-- 独立任务拆分给同一进程的多个线程并行执行（可关闭）
-- 通过 ACP v1/v2 接入 Zed、VS Code、Neovim、Emacs 等编辑器
-- GitHub Action 与 ghcr 镜像用于 PR/MR 审查与 @llx 回复
+- 多 agent 并行：每个 agent 为同一进程线程，各增约 1 MB 内存
+- 支持 ACP v1/v2 协议接入 Zed、VS Code、Neovim、Emacs
+- 内置 GitHub Action 与容器镜像用于 PR/MR 审查，密钥与命令环境隔离
+- 默认 OS 沙箱且无网络，Windows 下逐条确认命令
 
 ## 适用场景
 
-- 在终端对本地项目发起修复测试、写模块等编码任务
-- 在 CI 中自动审查 PR/MR 并输出内联评论
-- 在 Zed/VS Code 等编辑器中通过 ACP 使用 agent
-- 接 Ollama/LM Studio 等本地服务器离线使用
+- 在终端用自然语言让 agent 修复失败的测试
+- 在 CI 中自动审查 PR/MR 并回复 @llx
+- 把编辑器（Zed/VS Code/Neovim）接入本地 agent
+- 用本地模型服务器（Ollama 等）离线跑编码任务
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  A lightweight, high-performance coding agent for your terminal, editor and CI
 > L8:  It runs any model you pick, in your terminal, in Zed or VS Code over ACP, or in CI to review pull and merge request
-> L93: - **Made for CI.** The same binary reviews pull and merge requests, answers `@llx` in a thread, returns JSON Schema
+> L86: llx is a model in a loop over five tools: `bash`, `apply_patch`, `ask`, `agents` and `jobs`, and a sixth, `mcp`, wh
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a422acfd95e3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf6c343e4b06` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # vitali87/code-graph-rag
 
-⭐ 5,492 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
+⭐ 5,491 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vitali87/code-graph-rag) · [官网](https://code-graph-rag.com) · 个人维护
 
-**给开发者用知识图谱+RAG 索引和查询多语言代码库**
+**为多语言代码库构建知识图谱，供 AI 助手查询与安全重构**
 
-解析多语言代码库并用 Tree-sitter 及编译器级前端构建知识图谱，默认存于嵌入式 SQLite（无需数据库服务器），Memgraph/Neo4j 为可选后端。通过 cgr CLI、Python SDK 与 MCP server 提供确定性图查询、语义检索与图校验重构（rename/move/extract 等），支持死代码检测与运行时 trace 合并。需 Python 3.12+ 与 ripgrep，原生扩展仅支持特定平台。
+Code-Graph-RAG 用 Tree-sitter 解析多语言代码库（可选编译器级前端与运行时 trace），将函数、类、模块及其关系存入嵌入式 SQLite 图数据库，无需数据库服务器。通过 cgr CLI、Python SDK 与 MCP 服务器提供确定性图查询、语义搜索和图验证的 AST 重构（rename、change-signature 等），支持死代码检测与结构重复检测。可作为 MCP 服务器接入 Claude Code 等外部 AI 助手直接查询和编辑代码库。需 Python 3.12+ 与 ripgrep，仅支持特定平台的预编译原生扩展。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- Tree-sitter 解析 15 种语言并统一建图，编译器前端补充精确事实
-- 图校验的安全重构：rename、change-signature、move、extract、AST 补丁
-- 以 MCP server 形式供 Claude Code 等 AI 助手查询和编辑代码库
-- cgr trace 将测试运行或 eBPF 采样的实际调用合并进图
+- Tree-sitter 解析 + 嵌入式 SQLite 图数据库，无需服务器或 Docker
+- 提供 cgr CLI、Python SDK 与 MCP 服务器三种访问方式
+- 图验证的 AST 安全重构：rename、change-signature、move、extract 等
+- 支持运行时 trace（测试运行或 eBPF profile）合并动态调用边
 
 ## 适用场景
 
-- 在 monorepo 中确定性查询任意符号的调用者/实现/测试
-- 让 Claude Code 通过 MCP 直接查询和修改代码库
-- 从入口点遍历调用边定位死代码与结构重复
-- 重命名/移动函数时基于图验证避免破坏引用
+- 让 Claude Code 等 AI 助手通过 MCP 直接查询和编辑代码库
+- 在 monorepo 中按符号查询调用者、被调用者、实现与测试
+- 查找死代码与结构重复
+- 对多语言代码库做图验证的安全重构
 
 ## 场景标签
 
-`知识图谱` `RAG` `代码生成` · 领域:编码与开发
+`知识图谱` `RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L32: Code-Graph-RAG parses a multi-language codebase with Tree-sitter, sharpened by compiler-grade frontends and runtime
-> L63: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
-> L150: Code-Graph-RAG runs as an MCP server so Claude Code and other MCP clients can query and edit your codebase directl
+> L60: 2. **Query, refactoring, and MCP layer** (`codebase_rag/`). Serves deterministic Cypher and graph queries, semantic
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6b62aa7f4e61` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ca8ff88e8b82` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # pmprompt/claude-plugin-product-management
 
-⭐ 61 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pmprompt/claude-plugin-product-management) · [官网](https://pmprompt.com/claude-product-management-plugin) · 组织维护
+⭐ 61 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pmprompt/claude-plugin-product-management) · [官网](https://pmprompt.com/claude-product-management-plugin) · 组织维护
 
 **为产品经理提供 PRD、优先级、发布等 PM 技能的 Claude 插件**
 

@@ -1,6 +1,6 @@
 # StarryKira/copilot2api-go
 
-⭐ 143 · Go · 推送 2026-07-05 · [GitHub](https://github.com/StarryKira/copilot2api-go) · 个人维护 · 中文 README
+⭐ 142 · Go · 推送 2026-07-05 · [GitHub](https://github.com/StarryKira/copilot2api-go) · 个人维护 · 中文 README
 
 **将 GitHub Copilot 转为 OpenAI/Anthropic 兼容 API 的 Go 代理**
 

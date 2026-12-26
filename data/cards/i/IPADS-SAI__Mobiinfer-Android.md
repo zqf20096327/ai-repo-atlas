@@ -1,6 +1,6 @@
 # IPADS-SAI/Mobiinfer-Android
 
-⭐ 1,148 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/IPADS-SAI/Mobiinfer-Android) · 组织维护 · 中文 README
+⭐ 1,197 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/IPADS-SAI/Mobiinfer-Android) · 组织维护 · 中文 README
 
 **在骁龙手机 Hexagon NPU 上本地运行 35B 级 MoE 模型的 Android 推理引擎**
 

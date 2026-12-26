@@ -1,6 +1,6 @@
 # enudler/nudlers
 
-⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com/money/) · 个人维护
+⭐ 32 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/enudler/nudlers) · [官网](https://nudlers.com/money/) · 个人维护
 
 **面向以色列银行和信用卡的自托管个人理财追踪仪表盘**
 

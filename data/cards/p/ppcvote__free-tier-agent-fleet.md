@@ -1,6 +1,6 @@
 # ppcvote/free-tier-agent-fleet
 
-⭐ 21 · Shell · MIT · 推送 2026-03-20 · [GitHub](https://github.com/ppcvote/free-tier-agent-fleet) · 个人维护 · 中文 README
+⭐ 21 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ppcvote/free-tier-agent-fleet) · 个人维护 · 中文 README
 
 **在 Gemini 免费额度上运行 4 个自主 agent 的脚本与方法手册**
 

@@ -1,6 +1,6 @@
 # MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker
 
-⭐ 12 · 推送 2026-12-23 · [GitHub](https://github.com/MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-23 · [GitHub](https://github.com/MarceloBear8052/coregold-ai-agent-runaway-spend-prepaid-card-circuit-breaker) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 预付虚拟卡限制 AI 智能体消费上限的教程**
 

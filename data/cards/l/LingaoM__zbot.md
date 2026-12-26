@@ -1,6 +1,6 @@
 # LingaoM/zbot
 
-⭐ 36 · C · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LingaoM/zbot) · 个人维护
+⭐ 37 · C · Apache-2.0 · 推送 2026-04-17 · [GitHub](https://github.com/LingaoM/zbot) · 个人维护
 
 **运行在 Zephyr RTOS 上的嵌入式 AI agent，用 LLM 控制硬件**
 

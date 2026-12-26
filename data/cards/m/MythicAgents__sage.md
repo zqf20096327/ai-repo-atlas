@@ -1,6 +1,6 @@
 # MythicAgents/sage
 
-⭐ 70 · Python · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/MythicAgents/sage) · 组织维护
+⭐ 70 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/MythicAgents/sage) · 组织维护
 
 **Mythic C2 内的 AI 操作员代理：读写操作数据并按批准执行任务**
 

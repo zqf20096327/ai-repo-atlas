@@ -1,6 +1,6 @@
 # delltrak/wamcp
 
-⭐ 33 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
+⭐ 33 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/delltrak/wamcp) · 个人维护
 
 **将 WhatsApp 以 MCP 工具/资源/事件形式暴露给 AI agent 的自托管服务器**
 

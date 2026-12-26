@@ -1,6 +1,6 @@
 # bcefghj/JobOS
 
-⭐ 37 · Python · 推送 2026-04-05 · [GitHub](https://github.com/bcefghj/JobOS) · 个人维护 · 中文 README
+⭐ 38 · Python · 推送 2026-04-05 · [GitHub](https://github.com/bcefghj/JobOS) · 个人维护 · 中文 README
 
 **面向求职者的 AI 求职操作系统：采集岗位、评分、生成简历与面试资料**
 

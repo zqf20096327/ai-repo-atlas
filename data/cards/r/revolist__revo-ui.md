@@ -1,6 +1,6 @@
 # revolist/revo-ui
 
-⭐ 130 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/revolist/revo-ui) · [官网](https://ui.rv-grid.com) · 组织维护
+⭐ 128 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/revolist/revo-ui) · [官网](https://ui.rv-grid.com) · 组织维护
 
 **面向数据分析面板与业务应用的跨框架 UI 组件库**
 

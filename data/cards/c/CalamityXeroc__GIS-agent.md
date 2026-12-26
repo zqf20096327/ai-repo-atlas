@@ -1,6 +1,6 @@
 # CalamityXeroc/GIS-agent
 
-⭐ 47 · Python · 推送 2026-12-24 · [GitHub](https://github.com/CalamityXeroc/GIS-agent) · [官网](https://www.bst-note.top/gis-agent) · 个人维护 · 中文 README
+⭐ 47 · Python · 推送 2026-12-26 · [GitHub](https://github.com/CalamityXeroc/GIS-agent) · [官网](https://www.bst-note.top/gis-agent) · 个人维护 · 中文 README
 
 **给 GIS 用户的自然语言地理空间任务智能体框架**
 

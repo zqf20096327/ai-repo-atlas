@@ -1,6 +1,6 @@
 # Pbatch/ChessCam
 
-⭐ 279 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
+⭐ 280 · TypeScript · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/Pbatch/ChessCam) · [官网](https://www.chesscam.net) · 组织维护
 
 **用手机摄像头实时记录对局并上传 PGN 到 Lichess**
 

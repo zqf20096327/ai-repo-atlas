@@ -1,6 +1,6 @@
 # thevpc/naru
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/thevpc/naru) · 个人维护
+⭐ 19 · Java · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thevpc/naru) · 个人维护
 
 **JVM 上的持久化 actor 模型 AI agent 运行时**
 

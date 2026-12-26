@@ -1,6 +1,6 @@
 # Zefan-Cai/Awesome-LLM-KV-Cache
 
-⭐ 478 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache) · 个人维护
+⭐ 479 · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zefan-Cai/Awesome-LLM-KV-Cache) · 个人维护
 
 **LLM KV Cache 相关论文的分类汇编清单**
 

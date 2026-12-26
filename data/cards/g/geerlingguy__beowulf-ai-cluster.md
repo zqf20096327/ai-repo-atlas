@@ -1,6 +1,6 @@
 # geerlingguy/beowulf-ai-cluster
 
-⭐ 385 · Jinja · GPL-3.0 · 推送 2026-08-04 · [GitHub](https://github.com/geerlingguy/beowulf-ai-cluster) · 个人维护
+⭐ 385 · Jinja · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/geerlingguy/beowulf-ai-cluster) · 个人维护
 
 **用 Ansible 在异构机器上部署并基准测试分布式 AI 集群**
 

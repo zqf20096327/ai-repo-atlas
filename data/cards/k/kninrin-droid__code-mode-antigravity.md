@@ -1,6 +1,6 @@
 # kninrin-droid/code-mode-antigravity
 
-⭐ 9 · Python · MIT · 推送 2026-11-25 · [GitHub](https://github.com/kninrin-droid/code-mode-antigravity) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kninrin-droid/code-mode-antigravity) · 个人维护
 
 **给 AI agent 提供持久 Python REPL 以合并工具调用省 token**
 

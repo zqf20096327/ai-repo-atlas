@@ -1,6 +1,6 @@
 # Moissanite-Labs/quant
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Moissanite-Labs/quant) · [官网](https://moissanite-labs.github.io/quant/) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Moissanite-Labs/quant) · [官网](https://moissanite-labs.github.io/quant/) · 个人维护
 
 **低比特权重量化研究仓库：给 LLM 本地部署者压缩权重**
 

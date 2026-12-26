@@ -1,6 +1,6 @@
 # jacklandrin/OnlySwitch
 
-⭐ 6,126 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
+⭐ 6,131 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jacklandrin/OnlySwitch) · [官网](https://onlyswitch.click/) · 个人维护 · 中文 README
 
 **macOS 菜单栏一体化工具：开关控制、监控、Shortcuts 与 AI 助手**
 

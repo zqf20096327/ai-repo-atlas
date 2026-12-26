@@ -1,6 +1,6 @@
 # mojomast/open-higgsfield-skills
 
-⭐ 223 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mojomast/open-higgsfield-skills) · 个人维护
+⭐ 229 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mojomast/open-higgsfield-skills) · 个人维护
 
 **让编码 Agent 把一句话变成短片的 38 个 ComfyUI 技能包**
 
@@ -11,7 +11,7 @@ Agent 无关的技能包（SKILL.md + 纯标准库 Python 脚本 + ComfyUI API �
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

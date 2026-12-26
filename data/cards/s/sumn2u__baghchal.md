@@ -1,6 +1,6 @@
 # sumn2u/baghchal
 
-⭐ 96 · JavaScript · BSD-3-Clause · 推送 2025-12-30 · [GitHub](https://github.com/sumn2u/baghchal) · [官网](https://sumn2u.github.io/baghchal/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **尼泊尔传统棋类 Bagh-Chal 的开源网页版：虎猎羊非对称对战**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | BSD-3-Clause |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

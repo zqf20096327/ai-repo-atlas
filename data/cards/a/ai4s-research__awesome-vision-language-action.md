@@ -1,6 +1,6 @@
 # ai4s-research/awesome-vision-language-action
 
-⭐ 31 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
+⭐ 31 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai4s-research/awesome-vision-language-action) · 组织维护
 
 **面向机器人/具身 AI 研究者的 VLA 模型论文与数据集清单**
 
@@ -32,7 +32,7 @@
 
 ## 场景标签
 
- · 领域:机器人/具身智能 知识聚合
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 

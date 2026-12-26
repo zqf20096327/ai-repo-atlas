@@ -1,6 +1,6 @@
 # malav2110/explain-diff-html
 
-⭐ 25 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
+⭐ 26 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/malav2110/explain-diff-html) · [官网](https://malav2110.github.io/explain-diff-html/) · 个人维护
 
 **给开发者把 PR/diff 变成可交互 HTML 讲解页的 agent 技能**
 

@@ -1,6 +1,6 @@
 # openclaw/openclaw
 
-⭐ 396,799 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
+⭐ 396,859 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openclaw/openclaw) · [官网](https://openclaw.ai) · 组织维护
 
 **运行在自有设备、接入聊天渠道的开源个人 AI 助手**
 

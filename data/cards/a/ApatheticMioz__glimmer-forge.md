@@ -1,6 +1,6 @@
 # ApatheticMioz/glimmer-forge
 
-⭐ 11 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
+⭐ 17 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ApatheticMioz/glimmer-forge) · 个人维护
 
 **在 RTX 3090 上本地运行 Muse Glimmer 1.5 30B 的 Rust+CUDA 推理引擎**
 

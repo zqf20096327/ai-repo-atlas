@@ -1,6 +1,6 @@
 # prompt2app/100mail
 
-⭐ 28 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
+⭐ 27 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/prompt2app/100mail) · [官网](https://prompt2app.dev) · 组织维护 · 中文 README
 
 **给 Mac/Windows 用户的本地优先开源邮件客户端，带 AI 命令行**
 

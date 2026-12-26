@@ -1,6 +1,6 @@
 # rossbuckley/tookliberties
 
-⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rossbuckley/tookliberties) · [官网](https://tookliberties.com) · 个人维护
 
 **审查 AI agent 提交的代码改动，捕捉未经请求的测试改写与 CI 关闭**
 

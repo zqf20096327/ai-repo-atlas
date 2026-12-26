@@ -1,6 +1,6 @@
 # simonzhang-film/minimax-h3-comfyui-workflows
 
-⭐ 4 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/simonzhang-film/minimax-h3-comfyui-workflows) · 个人维护 · 中文 README
 
 **面向 ComfyUI 用户的 MiniMax H3 参考图生视频+音频工作流集**
 

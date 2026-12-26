@@ -1,6 +1,6 @@
 # RMANOV/sqlite-memory-mcp
 
-⭐ 19 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/RMANOV/sqlite-memory-mcp) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RMANOV/sqlite-memory-mcp) · 个人维护
 
 **给 Claude Code 等编码代理的本地 SQLite 知识图谱记忆服务器**
 

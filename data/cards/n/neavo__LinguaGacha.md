@@ -1,6 +1,6 @@
 # neavo/LinguaGacha
 
-⭐ 3,421 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
+⭐ 3,446 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/neavo/LinguaGacha) · [官网](https://github.com/neavo/LinguaGacha/wiki) · 个人维护 · 中文 README
 
 **面向生肉内容的多格式全自动 AI 翻译桌面工具**
 

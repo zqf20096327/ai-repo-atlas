@@ -1,6 +1,6 @@
 # AnelMusic/harness-engineering-0-1
 
-⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/AnelMusic/harness-engineering-0-1) · 个人维护
 
 **从单次 LLM 调用到编码 agent 的渐进式教程脚本集**
 

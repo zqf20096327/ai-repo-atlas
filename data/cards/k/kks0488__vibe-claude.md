@@ -1,6 +1,6 @@
 # kks0488/vibe-claude
 
-⭐ 29 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kks0488/vibe-claude) · [官网](http://aionda.blog) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kks0488/vibe-claude) · [官网](http://aionda.blog) · 个人维护
 
 **为不读代码的 AI 使用者核验 Claude Code 工作结果的插件**
 

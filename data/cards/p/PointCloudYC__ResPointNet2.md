@@ -1,6 +1,6 @@
 # PointCloudYC/ResPointNet2
 
-⭐ 51 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/PointCloudYC/ResPointNet2) · 组织维护 · 中文 README
+⭐ 51 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/PointCloudYC/ResPointNet2) · 组织维护 · 中文 README
 
 **工业点云语义分割模型 ResPointNet++ 及配套数据集**
 

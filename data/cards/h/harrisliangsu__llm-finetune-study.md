@@ -1,6 +1,6 @@
 # harrisliangsu/llm-finetune-study
 
-⭐ 13 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/harrisliangsu/llm-finetune-study) · [官网](https://harrisliangsu.github.io/llm-finetune-study/) · 个人维护 · 中文 README
+⭐ 14 · HTML · MIT · 推送 2026-10-23 · [GitHub](https://github.com/harrisliangsu/llm-finetune-study) · [官网](https://harrisliangsu.github.io/llm-finetune-study/) · 个人维护 · 中文 README
 
 **本地 LLM 微调实战课程，附浏览器训练工作室**
 

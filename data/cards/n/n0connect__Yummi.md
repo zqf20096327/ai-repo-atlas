@@ -1,6 +1,6 @@
 # n0connect/Yummi
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/n0connect/Yummi) · 个人维护
 
 **AI 渗透测试指挥平台：自然语言驱动 Kali 沙箱红队作业**
 

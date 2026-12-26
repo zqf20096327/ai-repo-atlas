@@ -1,6 +1,6 @@
 # Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison
 
-⭐ 16 · Python · 推送 2026-12-24 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison) · [官网](https://arxiv.org/html/2612.33169v1) · 个人维护
+⭐ 16 · Python · 推送 2026-12-26 · [GitHub](https://github.com/Arvin-Mohammadi/Delta-Robot-Motion-Planning-Method-Comparison) · [官网](https://arxiv.org/html/2612.33169v1) · 个人维护
 
 **Delta 并联机器人轨迹规划方法的实验对比研究**
 

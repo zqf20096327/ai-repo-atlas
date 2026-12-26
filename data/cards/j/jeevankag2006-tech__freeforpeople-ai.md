@@ -1,6 +1,6 @@
 # jeevankag2006-tech/freeforpeople-ai
 
-⭐ 3 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jeevankag2006-tech/freeforpeople-ai) · 个人维护
+⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/jeevankag2006-tech/freeforpeople-ai) · 个人维护
 
 **macOS 语音与屏幕桌面 AI agent：说话即操控电脑**
 

@@ -1,6 +1,6 @@
 # saccofrancesco/deepshot
 
-⭐ 179 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/saccofrancesco/deepshot) · 个人维护
+⭐ 179 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/saccofrancesco/deepshot) · 个人维护
 
 **面向 NBA 爱好者的机器学习比赛胜负预测工具**
 

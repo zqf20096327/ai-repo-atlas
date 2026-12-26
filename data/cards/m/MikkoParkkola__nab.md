@@ -1,6 +1,6 @@
 # MikkoParkkola/nab
 
-⭐ 20 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
 **给 LLM agent 用的省 token 网页抓取与本地音视频转写工具**
 

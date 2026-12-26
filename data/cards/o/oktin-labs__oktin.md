@@ -1,6 +1,6 @@
 # oktin-labs/oktin
 
-⭐ 18 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
+⭐ 63 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/oktin-labs/oktin) · [官网](https://oktin-labs.github.io/) · 组织维护
 
 **Rust 编写的本地 LLM 推理运行时，直接加载 SafeTensors 并量化**
 

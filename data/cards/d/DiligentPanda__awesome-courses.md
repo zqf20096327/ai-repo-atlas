@@ -1,6 +1,6 @@
 # DiligentPanda/awesome-courses
 
-⭐ 13 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/DiligentPanda/awesome-courses) · 个人维护
+⭐ 14 · MIT · 推送 2026-08-06 · [GitHub](https://github.com/DiligentPanda/awesome-courses) · 个人维护
 
 **AI、计算机与数学公开课程清单，收录大学开放课程链接**
 

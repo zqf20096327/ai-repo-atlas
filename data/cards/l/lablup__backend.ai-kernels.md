@@ -1,6 +1,6 @@
 # lablup/backend.ai-kernels
 
-⭐ 34 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/lablup/backend.ai-kernels) · [官网](https://www.backend.ai) · 组织维护
+⭐ 34 · Jupyter Notebook · LGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lablup/backend.ai-kernels) · [官网](https://www.backend.ai) · 组织维护
 
 **Backend.AI 容器内核配方仓库：多语言与深度学习镜像清单**
 

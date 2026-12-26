@@ -1,6 +1,6 @@
 # jeffreycayao/Dev-Labs
 
-⭐ 94 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jeffreycayao/Dev-Labs) · [官网](http://devlabs.atmt.dev/) · 个人维护
+⭐ 95 · TypeScript · MIT · 推送 2026-11-27 · [GitHub](https://github.com/jeffreycayao/Dev-Labs) · [官网](http://devlabs.atmt.dev/) · 个人维护
 
 **把终端编码 CLI 编排成多 agent 团队的本地桌面应用**
 

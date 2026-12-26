@@ -1,6 +1,6 @@
 # BBDXF/mico-agent
 
-⭐ 4 · C++ · 推送 2026-11-11 · [GitHub](https://github.com/BBDXF/mico-agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **运行在小爱音箱里的轻量 AI Agent：语音点歌与工具调用**
 

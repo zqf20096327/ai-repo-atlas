@@ -1,6 +1,6 @@
 # VeraTools/vera
 
-⭐ 167 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/VeraTools/vera) · 组织维护
+⭐ 168 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/VeraTools/vera) · 组织维护
 
 **给 AI 编码代理与开发者的本地代码检索 CLI：省上下文定位代码**
 

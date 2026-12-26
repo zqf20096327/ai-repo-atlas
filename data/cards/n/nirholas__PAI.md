@@ -1,6 +1,6 @@
 # nirholas/PAI
 
-⭐ 128 · Shell · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
+⭐ 128 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nirholas/PAI) · [官网](https://pai.direct) · 个人维护
 
 **可启动 Debian 12 live USB：本地离线运行 Ollama + Open WebUI 的隐私 AI 桌面**
 

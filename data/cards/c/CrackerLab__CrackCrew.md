@@ -1,6 +1,6 @@
 # CrackerLab/CrackCrew
 
-⭐ 6 · Swift · MIT · 推送 2026-12-11 · [GitHub](https://github.com/CrackerLab/CrackCrew) · 组织维护 · 中文 README
+⭐ 6 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CrackerLab/CrackCrew) · 组织维护 · 中文 README
 
 **多模型 AI 群聊与本地多 Agent 协作原生 macOS 桌面应用**
 

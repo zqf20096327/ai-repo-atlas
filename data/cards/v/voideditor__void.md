@@ -1,6 +1,6 @@
 # voideditor/void
 
-⭐ 28,676 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
+⭐ 28,674 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/voideditor/void) · [官网](https://voideditor.com) · 组织维护
 
 **面向开发者的开源 AI IDE，支持接入任意模型或本地托管**
 

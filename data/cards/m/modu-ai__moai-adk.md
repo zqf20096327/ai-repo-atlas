@@ -1,10 +1,10 @@
 # modu-ai/moai-adk
 
-⭐ 1,282 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/modu-ai/moai-adk) · [官网](https://adk.mo.ai.kr) · 组织维护 · 中文 README
+⭐ 1,283 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/modu-ai/moai-adk) · [官网](https://adk.mo.ai.kr) · 组织维护 · 中文 README
 
-**在 Claude Code 内运行计划→实现→验证→独立审查工作流的开发工具包**
+**Claude Code 内运行的计划→实现→验证→独立评审开发工作流工具包**
 
-以单个 Rust 二进制与一个共享 `moai` skill 在 Claude Code 内运行 read→plan→run→verify→audit→sync 工作流：每项变更领取本地卡片（moai card）并在独立 git worktree 中实现，写入前检查写作用域；高风险变更须由未写该代码的另一会话通过后才落地。提供密钥管理（key-set/key-use/key-list）接入 Claude 或 z.ai GLM，处理 429 限流。支持 macOS arm64、Linux x86_64、Windows x86_64，从安装脚本或源码获取。
+Rust 编写的单一二进制工具，在 Claude Code 中通过一个共享 moai skill 运行读取→计划→执行→验证→审计→同步的固定工作流。每个变更以本地卡片（moai card）为账本，在独立 git worktree 中实现，写入前检查写入范围；高风险变更须由未编写它的另一会话通过相同 head 提交后才落地。提供密钥保险库与轮换管理，可经同一启动器接入 z.ai GLM。宿主 Claude Code 需用户自行安装并登录；支持 macOS arm64、Linux x86_64、Windows x86_64。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单 `moai` skill 覆盖 read/plan/run/verify/audit/sync 六阶段工作流
-- NeXT-Flow 卡片账本：并行会话各自隔离 worktree，仅落地一次
-- 独立审查机制：作者会话不能审查自己写的变更
-- GLM 密钥轮换与 429 限流处理（[1302]/[1308]）
+- 单一 moai skill 覆盖完整工作流，卡片作为工作账本
+- 高风险变更强制由未参与编写的会话独立评审
+- git worktree 并行会话隔离与写入范围检查
+- GLM 密钥管理：多密钥轮换、429 错误码处理
 
 ## 适用场景
 
-- 让多个 agent 会话并行开发且互不冲突地合并变更
-- 为高风险变更引入非作者会话的独立审查
-- 通过 z.ai GLM 密钥轮换运行 Claude Code 会话
+- 让多个 agent 会话并行开发且合并互不冲突
+- 为高风险变更引入作者之外的自动化独立评审
+- 本地优先地跟踪每张变更卡片的检查命令与退出码
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L5: MoAI ADK is an open-source development kit that runs one workflow (read → plan → run → verify → audit → sync) inside
-> L99: - **One skill, one workflow.** A single `moai` skill covers read, plan, run, verify, audit and sync inside Claude C
-> L132: - Host: Claude Code, and z.ai GLM through the same launcher
+> L45: MoAI ADK runs Claude Code, which you install yourself and connect to your Claude account or to another provider suc
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b297234adb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b98a3f8715c1` · [字段定义](../../DATASET.md)*

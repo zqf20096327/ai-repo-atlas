@@ -1,10 +1,10 @@
 # songshikang0111/awesome-REA-cases
 
-⭐ 546 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
+⭐ 548 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/songshikang0111/awesome-REA-cases) · 个人维护 · 中文 README
 
-**AI 辅助逆向工程案例与项目策展清单（4175 条）**
+**AI 辅助逆向工程案例与项目的策展清单（4260 条）**
 
-收录 AI 辅助逆向工程（REA）相关的案例、实验与想法，覆盖设备互操作、行为保持的应用重建与游戏保存，共 4175 条，包含失败尝试与作者更正。每六小时搜索更新一次，按游戏保存、硬件互操作、应用客户端、算法特征恢复四类组织；每条记录来源日期与证据状态，并声明未独立复现作者报告。原始策展与代码采用 MIT 许可，链接内容保留原权利。
+聚合 REA 与 AI 辅助逆向工程相关的案例、项目与想法的清单类仓库，覆盖设备互操作、行为保持的应用重建与游戏保存等方向，收录失败尝试与作者勘误。REA 通过 CLI 与 MCP 将编码 agent 连接到本地逆向工程工具。条目按游戏保存、硬件互操作、应用客户端、算法特征恢复四类组织，每日自动搜索更新 6 次，每条记录证据状态；仓库声明内容基于作者与项目报告，未独立复现。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 4175 条案例按 4 个类别组织，含失败尝试与作者更正
-- 每 4 小时（每日 6 次）自动搜索更新
-- 每条记录证据状态标签（如 Unverified here / In progress）
-- 提供英文与简体中文版本
+- 收录 4260 个案例与项目，按 4 个类别组织
+- 每日 6 次自动搜索更新，并标注证据截止时间
+- 收录失败尝试与作者勘误，条目附证据与项目状态
+- 提供英文/简体中文双语界面
 
 ## 适用场景
 
-- 查找用 AI 辅助逆向分析老软件/老硬件的参考案例
-- 调研游戏保存与设备互操作项目的真实进展与局限
-- 了解 REA 工作流中 coding agent 与本地工具的连接方式
+- 查找 AI 辅助逆向工程的已完成案例与踩坑记录
+- 调研设备互操作或游戏保存方向的可行性参考
+- 了解 REA/CLI/MCP 工作流在逆向场景的用法
 
 ## 场景标签
 
-`精选清单` `网络安全` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: # Awesome REA Cases
 > L9: A curated collection of **AI-assisted reverse-engineering projects, experiments, and ideas** for device interoperabi
-> L11: # 4175 cases & projects
+> L11: # 4260 cases & projects
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d96389c1426` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1899ccdd4167` · [字段定义](../../DATASET.md)*

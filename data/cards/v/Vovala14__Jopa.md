@@ -1,6 +1,6 @@
 # Vovala14/Jopa
 
-⭐ 7 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vovala14/Jopa) · [官网](https://vovala14.github.io/Jopa/) · 个人维护
+⭐ 8 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Vovala14/Jopa) · [官网](https://vovala14.github.io/Jopa/) · 个人维护
 
 **纯前端图像视频工作室模板，可接本地 ComfyUI**
 

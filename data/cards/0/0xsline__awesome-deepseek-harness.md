@@ -1,6 +1,6 @@
 # 0xsline/awesome-deepseek-harness
 
-⭐ 1,456 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/0xsline/awesome-deepseek-harness) · [官网](https://deepseekdocs.com/) · 个人维护
+⭐ 1,457 · Python · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/0xsline/awesome-deepseek-harness) · [官网](https://deepseekdocs.com/) · 个人维护
 
 **DeepSeek Harness 生态的插件与工具策展清单**
 

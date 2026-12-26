@@ -1,6 +1,6 @@
 # geovanneb/get-things-done
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/geovanneb/get-things-done) · [官网](https://www.npmjs.com/package/@bertonha/getthingsdone) · 个人维护
 
 **为 Claude Code/Codex/Copilot 提供本地化工作记忆的 Markdown 工作区**
 

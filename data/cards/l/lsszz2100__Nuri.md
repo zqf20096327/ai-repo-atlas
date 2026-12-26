@@ -1,6 +1,6 @@
 # lsszz2100/Nuri
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护
+⭐ 18 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsszz2100/Nuri) · 个人维护
 
 **Windows 桌面 AI 浏览器：代你操作网页与应用完成任务**
 

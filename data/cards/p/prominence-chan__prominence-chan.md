@@ -1,6 +1,6 @@
 # prominence-chan/prominence-chan
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/prominence-chan/prominence-chan) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/prominence-chan/prominence-chan) · 个人维护
 
 **运行在 Claude Code 上的被动响应型 Discord 机器人**
 

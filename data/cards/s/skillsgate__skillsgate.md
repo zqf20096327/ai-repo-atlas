@@ -1,10 +1,10 @@
 # skillsgate/skillsgate
 
-⭐ 1,474 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/skillsgate/skillsgate) · [官网](https://skillsgate.ai/) · 组织维护
+⭐ 1,477 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/skillsgate/skillsgate) · [官网](https://skillsgate.ai/) · 组织维护
 
-**AI agent 技能的可视化管理桌面应用**
+**AI agent 技能的可视化管理桌面应用：浏览、安装、管理**
 
-跨平台桌面应用，用于浏览、安装和管理 AI agent 的技能文件：集成 skills.sh 公共技能目录供搜索与发现，可按 agent 单独或批量安装/卸载技能，内置 CodeMirror 编辑器查看与修改技能源文件，支持经 SSH 连接远程机器同步技能，数据存于本地 SQLite，无需账号。支持 20+ 个 agent（Claude Code、Cursor、Windsurf、GitHub Copilot 等），提供 macOS/Windows/Linux 安装包；早期 npm 终端 UI 版本已弃用。
+SkillsGate 是一个可视化技能管理器，用于在单一界面中浏览、安装和管理 AI agent 的技能，支持 20+ 种 agent，集成 skills.sh 作为公开技能目录的发现入口。功能包括按 agent 单独或批量安装/移除技能、内置 CodeMirror 编辑器查看和编辑技能源文件、通过 SSH 连接远程机器同步技能、本地私享或团队共享技能、收藏夹，以及基于本地 SQLite 的无账号本地优先存储。提供 macOS（DMG）、Windows（NSIS）、Linux（AppImage/Deb）安装包；原 npm 终端 UI 已弃用。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 集成 skills.sh 公共技能目录，应用内浏览与搜索
-- 对 20+ 个 agent 按目标单独或批量安装/移除技能
-- 内置 CodeMirror 编辑器，修改即时写盘
-- SSH 连接远程机器浏览与同步技能
+- 集成 skills.sh 公开技能目录，应用内浏览与搜索
+- 按 agent 组合一键安装/移除技能（支持 26 种 agent）
+- 通过 SSH 连接远程机器浏览与同步技能
+- 本地 SQLite 存储，无需账号
 
 ## 适用场景
 
-- 在多个 agent 之间统一安装和管理技能，替代手动复制 markdown 文件
-- 为团队维护共享的私有技能库
-- 通过 SSH 管理多台机器上的 agent 技能
+- 为多个 AI agent 统一安装和管理技能，避免手动复制 markdown 文件
+- 团队内共享私有技能并同步到多台机器
+- 在应用内编辑技能源码并即时保存
 
 ## 场景标签
 
- · 领域:AI 工具/开发效率
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  Visual skill manager for AI agents.
 > L20: SkillsGate lets you browse, install, and manage AI agent skills from a single interface. It works with 20+ agents a
+> L34: ## Supported Agents
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `cb23f1fa2265` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cf5634af5f93` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # eshanized/M31A
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eshanized/M31A) · [官网](https://m31a.tonmoyinfrastructure.org/) · 组织维护
 
 **终端里的开源 AI 编码代理：读代码、改代码并复核结果**
 

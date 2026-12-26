@@ -1,6 +1,6 @@
 # addsumtech/slides_maker
 
-⭐ 768 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/addsumtech/slides_maker) · [官网](https://slides.addsumtech.com/) · 组织维护 · 中文 README
+⭐ 771 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/addsumtech/slides_maker) · [官网](https://slides.addsumtech.com/) · 组织维护 · 中文 README
 
 **在 Claude Code/Codex 中生成可编辑 PPTX 的技能**
 

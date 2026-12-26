@@ -1,6 +1,6 @@
 # midagedev/bloomery
 
-⭐ 88 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
+⭐ 89 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/midagedev/bloomery) · 个人维护
 
 **工作站/Mac 上运行超大 MoE 模型的推理服务器，兼容 llama-server API**
 

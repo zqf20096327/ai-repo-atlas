@@ -1,6 +1,6 @@
 # earheart-hq/earheart
 
-⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 个人维护
+⭐ 35 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/earheart-hq/earheart) · [官网](https://github.com/earheart-hq/earheart/releases/latest) · 个人维护
 
 **按热键语音输入编码 agent 提示词的本地听写工具**
 

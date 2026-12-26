@@ -1,10 +1,10 @@
 # HKUDS/TokenWise
 
-⭐ 2,309 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
+⭐ 2,310 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HKUDS/TokenWise) · 组织维护 · 中文 README
 
-**为 AI 编程代理压缩工具输出与上下文的本地插件**
+**为 AI agent 上下文瘦身以节省 token 的插件**
 
-TokenWise 以插件/hook 形式接入九种编程代理（Claude Code、Codex、OpenCode、pi 等），在工具输出与文件内容进入模型前修剪冗余、去重重复读取，并提供可召回的压缩上下文与从真实工作流学习的过滤规则；每次回答末尾显示节省的 token 数与百分比。需 Node.js 22 与 pnpm，源码克隆构建安装，仅支持 macOS 与 Linux；学习轮次产生的记录会发送到用户所用代理的模型提供方，其余数据保留本地并在 14 天后删除。
+以插件形式接入九种编码 agent（Claude Code、Codex、OpenCode、pi 等）及任意 shell：在工具输出进入模型前修剪冗余内容，支持压缩后的原文召回（recall）、按工作流自学习的过滤规则（learn/teach）、代码地图复用查找（lean），并在每次回答末尾展示节省的 token 数，提供 saved/dashboard/report 等统计命令。数据全部留在本机，原始输出 14 天后删除。支持 macOS 与 Linux，需 Node.js 22 与 pnpm 手动构建；不同 agent 的集成深度不同（in-process/hooks/MCP recall）。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TokenWise 以插件/hook 形式接入九种编程代理（Claude Code、Codex、
 
 ## 能力要点
 
-- 以 hook/in-process 插件方式接入九种编程代理及任意 shell
-- 修剪工具输出并对重复文件读取去重，压缩内容可召回
-- 从真实工作流学习过滤规则，可跨代理共享优化策略
-- 按会话/代理统计节省的 token 数并生成报告与仪表盘
+- 九个 agent 与任意 shell 的 drop-in 接入，含各 agent 适配器与 skill 命令
+- 修剪后的输出可凭 id 召回原文，支持按查询定位最后匹配
+- 从真实工作流学习过滤规则，规则可列出/开关/回滚
+- 每次响应实时展示节省量，提供 terminal 像素罐与浏览器 dashboard
 
 ## 适用场景
 
-- 长时程软件工程中降低代理读取大代码库的 token 开销
-- 多轮算法调试时减少重复日志与重复文件读取费用
-- 对长文档问答场景压缩上下文并保留关键信息
+- 长周期软件工程中降低多模块代码库的上下文成本
+- 长文档与历史对话的深度问答场景压缩上下文
+- 统计并排查各 agent/会话的 token 花费与节省情况
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ TokenWise 以插件/hook 形式接入九种编程代理（Claude Code、Codex、
 
 ## 证据(README 行号)
 
-> L63: ## 🤖 Drop-In Plugin for the Agents You Already Use
-> L111: Requirements: **Node.js 22** and **pnpm**.
-> L161: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
+> L64: ## 🤖 Drop-In Plugin for the Agents You Already Use
+> L52: - ✂️ **Read less. Keep what matters.**
+> L162: |Any agent or shell|`tokenwise run`, recall over MCP|`tokenwise learn`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e74cd3f489d9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3cde680a4326` · [字段定义](../../DATASET.md)*

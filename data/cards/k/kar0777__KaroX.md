@@ -1,6 +1,6 @@
 # kar0777/KaroX
 
-⭐ 11 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/kar0777/KaroX) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kar0777/KaroX) · 个人维护
 
 **轻量编码 agent CLI：无头运行、聊天与 MCP 接任意模型**
 

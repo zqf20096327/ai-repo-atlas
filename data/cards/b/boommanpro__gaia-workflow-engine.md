@@ -1,6 +1,6 @@
 # boommanpro/gaia-workflow-engine
 
-⭐ 223 · Java · MIT · 推送 2026-12-12 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 组织维护 · 中文 README
+⭐ 223 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/boommanpro/gaia-workflow-engine) · [官网](https://boommanpro.github.io/gaia-workflow-engine/) · 组织维护 · 中文 README
 
 **可视化 AI 工作流引擎：画布编排/对话生成/部署流程**
 

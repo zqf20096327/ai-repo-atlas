@@ -1,6 +1,6 @@
 # NoblerWorks-HQ/WarGames
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
+⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NoblerWorks-HQ/WarGames) · [官网](https://wargames.noblerworks.com/) · 组织维护
 
 **三大国由 LLM 指挥的地缘战略对战模拟游戏**
 

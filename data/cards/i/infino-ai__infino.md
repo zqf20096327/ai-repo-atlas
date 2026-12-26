@@ -1,6 +1,6 @@
 # infino-ai/infino
 
-⭐ 243 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/infino-ai/infino) · [官网](http://infino.ai) · 组织维护
+⭐ 244 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/infino-ai/infino) · [官网](http://infino.ai) · 组织维护
 
 **基于 Parquet 的全文/向量/混合/SQL 搜索库，面向 RAG 与 agent**
 

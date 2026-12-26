@@ -1,6 +1,6 @@
 # harveyxiacn/blender-mcp-ai
 
-⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/harveyxiacn/blender-mcp-ai) · 个人维护 · 中文 README
+⭐ 23 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/harveyxiacn/blender-mcp-ai) · 个人维护 · 中文 README
 
 **让 AI 助手通过 MCP 协议控制 Blender 的服务器**
 

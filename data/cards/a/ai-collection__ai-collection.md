@@ -1,6 +1,6 @@
 # ai-collection/ai-collection
 
-⭐ 9,327 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ai-collection/ai-collection) · [官网](https://www.thataicollection.com/) · 个人维护
+⭐ 9,330 · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ai-collection/ai-collection) · [官网](https://www.thataicollection.com/) · 个人维护
 
 **生成式 AI 应用目录：按 80+ 类别收录各领域工具清单**
 

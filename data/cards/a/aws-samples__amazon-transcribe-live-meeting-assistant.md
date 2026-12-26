@@ -1,6 +1,6 @@
 # aws-samples/amazon-transcribe-live-meeting-assistant
 
-⭐ 179 · Python · MIT-0 · 推送 2026-12-25 · [GitHub](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant) · [官网](https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/) · 组织维护
+⭐ 179 · Python · MIT-0 · 推送 2026-12-26 · [GitHub](https://github.com/aws-samples/amazon-transcribe-live-meeting-assistant) · [官网](https://aws-samples.github.io/amazon-transcribe-live-meeting-assistant/) · 组织维护
 
 **加入线上会议的 AI 助手：实时转录、翻译、问答与纪要**
 

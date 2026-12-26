@@ -1,6 +1,6 @@
 # cubert-hyperspectral/cuvis-ai
 
-⭐ 20 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cubert-hyperspectral/cuvis-ai) · [官网](https://docs.cuvis.ai/) · 组织维护
+⭐ 21 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cubert-hyperspectral/cuvis-ai) · [官网](https://docs.cuvis.ai/) · 组织维护
 
 **给开发者构建高光谱视频实时 AI 处理管线的模块化框架**
 

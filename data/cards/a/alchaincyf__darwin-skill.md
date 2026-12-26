@@ -1,6 +1,6 @@
 # alchaincyf/darwin-skill
 
-⭐ 7,449 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alchaincyf/darwin-skill) · [官网](https://www.huasheng.ai/skills/darwin-skill/) · 个人维护 · 中文 README
+⭐ 7,459 · HTML · MIT · 推送 2026-12-24 · [GitHub](https://github.com/alchaincyf/darwin-skill) · [官网](https://www.huasheng.ai/skills/darwin-skill/) · 个人维护 · 中文 README
 
 **为 Claude Code 等 Agent 工具自动优化进化 Skill 的系统**
 

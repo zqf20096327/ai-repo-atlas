@@ -1,6 +1,6 @@
 # huchukato/ForgeHub
 
-⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/huchukato/ForgeHub) · 个人维护
+⭐ 11 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/huchukato/ForgeHub) · 个人维护
 
 **桌面端编排 ComfyUI 工作流跑 Runpod Serverless 的应用**
 

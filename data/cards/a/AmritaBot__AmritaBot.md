@@ -1,6 +1,6 @@
 # AmritaBot/AmritaBot
 
-⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/AmritaBot/AmritaBot) · [官网](https://bot.amritabot.com/) · 组织维护 · 中文 README
+⭐ 24 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/AmritaBot/AmritaBot) · [官网](https://bot.amritabot.com/) · 组织维护 · 中文 README
 
 **基于 NoneBot2 的 LLM Agent 聊天机器人框架**
 

@@ -1,6 +1,6 @@
 # kirinonakar/Novelgen
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kirinonakar/Novelgen) · 个人维护
+⭐ 41 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/kirinonakar/Novelgen) · 个人维护
 
 **面向读者的桌面 AI 小说生成器：从种子想法产出完整章节小说**
 

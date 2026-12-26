@@ -1,6 +1,6 @@
 # chengzeyi/stable-fast
 
-⭐ 1,305 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chengzeyi/stable-fast) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=stable-fast) · 个人维护
+⭐ 1,306 · Python · MIT · 推送 2026-11-22 · [GitHub](https://github.com/chengzeyi/stable-fast) · [官网](https://wavespeed.ai/?utm_source=github&utm_medium=about&utm_campaign=stable-fast) · 个人维护
 
 **NVIDIA GPU 上 HuggingFace Diffusers 的推理优化框架**
 

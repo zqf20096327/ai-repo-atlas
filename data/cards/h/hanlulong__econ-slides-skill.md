@@ -1,6 +1,6 @@
 # hanlulong/econ-slides-skill
 
-⭐ 41 · Python · MIT · 推送 2026-11-07 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
 
 **为经济学者将论文转为带计时讲稿的 Beamer 演示文稿**
 

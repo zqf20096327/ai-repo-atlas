@@ -1,10 +1,10 @@
 # deusyu/translate-book
 
-⭐ 2,629 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
+⭐ 2,633 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/deusyu/translate-book) · [官网](https://translate.dyu.sh/en/) · 个人维护 · 中文 README
 
-**用 AI agent 整本翻译书籍并生成双语对照的技能与 CLI 工具包**
+**用 AI agent 整本翻译书籍的技能与 CLI 工具集**
 
-以 Agent Skill 与 CLI 两种形式提供整本书翻译流程：导入 EPUB、MOBI、AZW3、PDF、DOCX、TXT、Markdown 等格式，由 agent 分块翻译，逐段生成双语 HTML 对照页，或导出为 EPUB、Word、PDF。按 chunk 保存进度可断点续翻，维护共享术语表以统一人名术语，可选择保留部分章节原文。要求宿主 agent 支持并行子代理，并安装 Python 3.9+、Pandoc 与 Calibre；翻译费用由所用的模型提供方收取。
+translate-book 以 Agent Skill 和 CLI 两种形式提供整本书的 AI 翻译流程：导入 EPUB、MOBI、AZW3、PDF、DOCX、TXT、Markdown 等格式，用 convert.py 切分文本块，agent 逐块翻译并保存元数据与术语表，最后用 merge_and_build.py 校验并导出为 EPUB、Word 或 PDF。支持逐段对照的双语 HTML 输出、按块保存进度以便断点续译、共享术语表跨章节统一人名术语，并可指定版权页等章节保留原文。要求 agent 支持并行子代理，需自装 Python 3.9+、Pandoc 与 Calibre；翻译费用由所用模型提供商收取。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 EPUB/MOBI/AZW3/PDF/DOCX/TXT/Markdown 导入，导出双语 HTML、EPUB、Word、PDF
-- 按 chunk 保存进度，新运行可复用仍有效的翻译
-- 共享术语表统一人名与术语，改动前可查看受影响分块
-- convert.py/run_state.py/merge_and_build.py 组成可搭配任意 agent 的 CLI 流程
+- 导入 EPUB/MOBI/AZW3/PDF/DOCX/TXT/Markdown 等格式
+- 逐段对照的双语 HTML 与 EPUB/Word/PDF 导出
+- 按块保存进度，可复用有效翻译断点续译
+- 共享术语表统一人名术语并定位受影响文本块
 
 ## 适用场景
 
-- 把整本英文书翻译成中文并逐段对照阅读
-- 翻译过程中统一多章节的人名与术语
-- 只翻译正文、保留版权页与索引为原文
-- 用自建 agent 配合 CLI 脚本完成分块翻译与 EPUB 重建
+- 把英文原版书整本翻译成中文并生成双语对照页面
+- 长书翻译中断后从上次进度继续
+- 统一多章节中的人名与术语翻译
+- 翻译时保留版权页和索引为原文
 
 ## 场景标签
 
- · 领域:翻译/内容处理工具
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L14: `translate-book` is an open-source Agent Skill and CLI toolkit for translating entire books with AI.
-> L15: Import EPUB, MOBI, AZW3, PDF, DOCX, TXT, Markdown or another supported format. Compare the original and translation
-> L50: Use the CLI tools to split the book with `convert.py` and identify chunks to translate with `run_state.py plan`. Yo
+> L27: Install the skill in Claude Code, Codex, Cursor, OpenClaw or another compatible agent. You can also use the CLI wit
+> L44: Your agent must be able to run subagents in parallel. Install Python 3.9 or later, Pandoc and Calibre on macOS, Lin
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `593bb1029ad6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `274229bcd6dc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Javis603/token-monitor
 
-⭐ 4,963 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
+⭐ 4,996 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Javis603/token-monitor) · [官网](http://javis-ai.com/token-monitor/) · 个人维护 · 中文 README
 
 **跨设备同步的 AI 编码工具 token 用量与额度监控桌面应用**
 

@@ -1,10 +1,10 @@
 # overmind-core/overmind
 
-⭐ 827 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
+⭐ 828 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/overmind-core/overmind) · [官网](https://overmindlab.ai) · 组织维护
 
-**为 AI Agent 团队持续用生产数据微调与评测模型**
+**用生产 traces 持续微调与评估 AI agent 的训练平台**
 
-面向构建 AI Agent 的开发者/团队的 LLMOps 平台：扫描 agent 代码库生成能力图谱，将生产 trace 或上传数据集转化为版本化评测与训练数据，按自定义指标微调模型并经统一 OpenAI 兼容 API 提供推理，权重可下载/回滚。含 OpenTelemetry 可观测采集与打分、Eval 模块、供 Cursor/Claude Code 等编码代理接入的 MCP server。SDK/CLI 走 pip，平台可托管或 Docker 自托管（需 Postgres、Redis、Modal、AWS、HF 凭据）。
+Overmind 由 SDK/CLI（MIT）与平台（AGPL-3.0，可自托管）组成：扫描 agent 代码库生成能力图谱，将生产 traces 或数据集转为版本化评估与训练数据，按自定义评估指标微调模型，并通过统一的 OpenAI 兼容 API 提供推理，权重可下载或回滚。面向运行 AI agent 并希望持续改进其表现的开发团队，无需自建 ML 基础设施。提供 OpenTelemetry 观测、MCP server 接入 Cursor/Claude Code 等编码 agent，以及 REST API 与 Console。自托管需配置 OpenRouter、Modal、AWS、Hugging Face 等密钥并部署 Modal worker。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 从生产 trace 生成版本化数据集并持续微调自有模型
-- OpenTelemetry trace 采集并按能力打分
-- MCP server 提供数据集/评测/训练/部署工具链
-- 训练模型与前沿模型统一于 OpenAI 兼容 API
+- 从生产 traces 构建版本化数据集并按能力进行微调训练
+- 统一 OpenAI 兼容 API 服务微调与前沿模型，权重可下载
+- MCP server 提供覆盖观测、数据集、评估、训练的工具链
+- 支持 OpenTelemetry 接入及 Langfuse/LangSmith/Braintrust/Galileo trace 同步
 
 ## 适用场景
 
-- 用生产 trace 持续改进自己 Agent 的模型
-- 按能力定义评测指标并做在线与批量评估
-- 在自有网络内自托管训练平台与数据
+- 用生产流量持续微调自己的 agent 并对照评估指标验证
+- 将 agent traces 变成可版本管理的评估与训练数据集
+- 在自托管环境内保留 traces 与训练数据
 
 ## 场景标签
 
-`LLM 可观测性` `模型评测` `微调` `MLOps` · 领域:评测与运维
+`微调` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
+> L14: **Overmind continuously trains & improves your agents, with data from your production traces**
 > L18: Point it at your agent's codebase and it turns production traces (or any dataset) into a fine-tuned model, benchmar
-> L25:  Observability OpenTelemetry traces, scored as they arrive and matched to the capability that produced them.
 > L110: Overmind ships an MCP server at `/api/mcp/` with tools, resources and prompts for the platform's agent workflows. 
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `43d6839b3c3c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9a8a34cbb4e5` · [字段定义](../../DATASET.md)*

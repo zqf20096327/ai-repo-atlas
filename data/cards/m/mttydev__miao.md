@@ -1,10 +1,10 @@
 # mttydev/miao
 
-⭐ 540 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
+⭐ 543 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mttydev/miao) · [官网](https://mtty.dev/miao) · 个人维护 · 中文 README
 
-**终端里的开源 AI 编码代理：自带模型选择与成本可见**
+**面向开发者的多模型 Rust 终端编码 Agent 及桌面/移动生态**
 
-用 Rust 重写引擎、TUI 与 CLI 的终端 AI 代理（衍生自 opencode），支持在会话内切换多个模型提供商、配置专属子代理（各自的模型与权限）、持久化会话（列表/重开/分叉/导出）、任务中途插入输入与排队提示。提供每轮用量与估算成本、prompt-cache 遥测、Context Epochs 缓存前缀保留、opt-in 自主循环与预算上限（成本/轮数/时长）。支持 MCP 服务器、LSP 诊断、HTTP 服务器与浏览器 UI；可与 mtty 终端组成集成工作区。
+由四个组件构成的开源生态：Rust 编写的 CLI/TUI 编码 Agent（无 Node/Bun 运行时）、GPU 渲染的 AI 原生终端 mtty（多 Agent 面板与 SSH）、Tauri 三栏桌面工作室 MiaoDesktop，以及 iOS/Android 远程控制与移动 AI 工具箱 Miao Remote。核心机制包括会话内切换模型与推理档位、任务中途插话与排队、子代理协作、持久会话历史（恢复/分叉/导出）、每轮 token/成本/缓存遥测、MCP/LSP 接入与可选 bash 沙箱。项目派生自 opencode，已用 Rust 重写引擎与 UI。
 
 ## 筛选速览
 
@@ -12,25 +12,25 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单界面接入多模型提供商，会话内切换模型与子代理专属模型
-- 持久化会话：列表、重开、分叉、导出，事件化历史
-- 每轮用量、估算成本、TTFT 与 prompt-cache 遥测
-- 本地/远程 MCP 服务器、LSP、skills 与插件接入
+- 单文件原生二进制，运行无需 Node.js 或 Bun
+- 多提供商接入：OpenAI、Anthropic、DeepSeek 及自定义 OpenAI 兼容/Anthropic 端点，会话内切换模型
+- V2 持久提示准入：任务运行中插入需求或排队后续输入
+- 每轮 token、TTFT、缓存与成本遥测，Context Epochs 保持缓存前缀可复用
 
 ## 适用场景
 
-- 在终端里让 AI 代理定位并修复失败测试并解释 diff
-- 长任务执行中随时补充约束而不中断当前工作
-- 对比不同模型在同类任务上的表现
-- 跨设备远程控制正在运行的代理会话
+- 在终端里让 AI 阅读陌生仓库、修改代码并运行检查
+- 在同一界面里对比多个模型而不更换工具链
+- 通过手机远程接管电脑上的终端与 AI 会话
+- 长任务运行中追加约束而不打断当前执行
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: **miao is an open-source AI agent that works with you in the terminal.** Use the models you choose to write code, r
-> L39: Use multiple providers in one interface, switch models within a session, and configure specialist agents with their
-> L69: |Connect your own tools|Local and remote MCP servers, custom commands, skills, and plugins|
+> L11: **miao is an open-source Rust AI agent and full-stack workspace ecosystem** spanning the terminal (**miao**), an AI
+> L23: |**miao**|Open-source AI agent (CLI & TUI)|Rust (macOS, Linux, Windows) — zero Node/Bun runtime|Fast terminal codin
+> L31: - **Model freedom without vendor lock-in**: Connect OpenAI, Anthropic, DeepSeek, Command Code, or custom OpenAI-com
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `5c501e51214c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `635ef37e5072` · [字段定义](../../DATASET.md)*

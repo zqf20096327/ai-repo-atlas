@@ -1,6 +1,6 @@
 # fnnx-ai/scikit-llm
 
-⭐ 3,542 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fnnx-ai/scikit-llm) · [官网](https://fnnx.ai/) · 组织维护
+⭐ 3,541 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/fnnx-ai/scikit-llm) · [官网](https://fnnx.ai/) · 组织维护
 
 **将 LLM 封装为 scikit-learn 估计器的文本处理库**
 

@@ -1,6 +1,6 @@
 # govard108/awesome-gpt-ada
 
-⭐ 4 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
+⭐ 5 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/govard108/awesome-gpt-ada) · [官网](https://github.com/govard108/awesome-gpt-ada) · 个人维护
 
 **GPT-Ada 相关公告、访问渠道、基准与讨论的清单**
 

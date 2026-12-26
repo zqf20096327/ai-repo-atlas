@@ -1,6 +1,6 @@
 # actionazero/glm-desktop
 
-⭐ 4 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/actionazero/glm-desktop) · [官网](https://actionazero.github.io/glm-desktop/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Linux 本地优先的私有 AI 助手桌面应用（Tauri/Rust）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

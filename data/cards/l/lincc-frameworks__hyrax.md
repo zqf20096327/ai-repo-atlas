@@ -1,6 +1,6 @@
 # lincc-frameworks/hyrax
 
-⭐ 45 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lincc-frameworks/hyrax) · [官网](https://hyrax.readthedocs.io/) · 组织维护
+⭐ 45 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lincc-frameworks/hyrax) · [官网](https://hyrax.readthedocs.io/) · 组织维护
 
 **面向天文学的低代码 ML 实验框架，减少样板代码**
 

@@ -1,6 +1,6 @@
 # HA2345567/awesome-autonomus-ai-agents
 
-⭐ 19 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
+⭐ 19 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
 
 **自主 AI Agent 生态的架构化目录：面向工程师收录 1,200+ 条目**
 

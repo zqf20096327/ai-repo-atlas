@@ -1,6 +1,6 @@
 # sweetheart-dev/secondphone
 
-⭐ 22 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 个人维护
+⭐ 23 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sweetheart-dev/secondphone) · [官网](https://sweetheart-dev.github.io/secondphone/) · 个人维护
 
 **让 AI agent 通过 MCP 查看并控制真实 Android 手机**
 

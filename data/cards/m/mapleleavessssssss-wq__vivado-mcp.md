@@ -1,6 +1,6 @@
 # mapleleavessssssss-wq/vivado-mcp
 
-⭐ 188 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mapleleavessssssss-wq/vivado-mcp) · [官网](https://pypi.org/project/vivado-mcp/) · 个人维护 · 中文 README
+⭐ 188 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mapleleavessssssss-wq/vivado-mcp) · [官网](https://pypi.org/project/vivado-mcp/) · 个人维护 · 中文 README
 
 **让 Claude Code/Codex 等 AI 助手操作本地 Vivado 的 MCP server**
 

@@ -1,6 +1,6 @@
 # OnlyTerp/kvtc
 
-⭐ 28 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OnlyTerp/kvtc) · 个人维护
+⭐ 29 · Python · MIT · 推送 2026-04-17 · [GitHub](https://github.com/OnlyTerp/kvtc) · 个人维护
 
 **NVIDIA KVTC 首个开源实现：PCA+自适应量化+熵编码压缩 LLM KV 缓存**
 

@@ -1,6 +1,6 @@
 # SlassGear/rift-frame
 
-⭐ 115 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
+⭐ 117 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SlassGear/rift-frame) · [官网](https://slassgear.com) · 个人维护 · 中文 README
 
 **给独立游戏开发者的离线像素角色动画工坊，生成八方向精灵图**
 

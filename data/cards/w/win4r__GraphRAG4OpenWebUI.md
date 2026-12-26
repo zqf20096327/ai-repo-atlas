@@ -1,6 +1,6 @@
 # win4r/GraphRAG4OpenWebUI
 
-⭐ 606 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/win4r/GraphRAG4OpenWebUI) · [官网](https://www.bilibili.com/video/BV1gPkCYEENe/) · 个人维护 · 中文 README
+⭐ 605 · Python · Apache-2.0 · 推送 2026-12-01 · [GitHub](https://github.com/win4r/GraphRAG4OpenWebUI) · [官网](https://www.bilibili.com/video/BV1gPkCYEENe/) · 个人维护 · 中文 README
 
 **为 Open WebUI 接入 GraphRAG 检索能力的 API 服务**
 

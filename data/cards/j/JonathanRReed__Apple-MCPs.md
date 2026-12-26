@@ -1,6 +1,6 @@
 # JonathanRReed/Apple-MCPs
 
-⭐ 44 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护 · 中文 README
+⭐ 45 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JonathanRReed/Apple-MCPs) · [官网](https://jonathanrreed.com/projects/apple-mcps/) · 个人维护 · 中文 README
 
 **让 AI 应用读写 macOS 十个原生应用的 MCP 服务器**
 

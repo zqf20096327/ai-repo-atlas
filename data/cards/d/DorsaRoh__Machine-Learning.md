@@ -1,6 +1,6 @@
 # DorsaRoh/Machine-Learning
 
-⭐ 2,447 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/DorsaRoh/Machine-Learning) · 个人维护
+⭐ 2,445 · Jupyter Notebook · MIT · 推送 2026-11-10 · [GitHub](https://github.com/DorsaRoh/Machine-Learning) · 个人维护
 
 **仅用 numpy 从零实现神经网络与 Transformer 的教学仓库**
 

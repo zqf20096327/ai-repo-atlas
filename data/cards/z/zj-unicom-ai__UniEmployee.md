@@ -1,46 +1,44 @@
 # zj-unicom-ai/UniEmployee
 
-⭐ 1,035 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
+⭐ 1,036 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zj-unicom-ai/UniEmployee) · 组织维护 · 中文 README
 
-**企业数字员工构建与运行平台：把岗位经验固化为可审批的 AI 员工**
+**面向企业的数字员工构建与运行平台，固化岗位经验为可审批的 AI 员工**
 
-面向企业的数字员工构建与运行平台，通过 Employee→Workflow/SOP→Skill→Connector→Tool 五层能力模型装配可运行的 agent，内置 8 个岗位示例（售前客服、数据分析、HR、经营分析等）。技能以 SKILL.md 规程沉淀，关键流程用 StateGraph 状态机固化并支持人工审批节点（HITL）；提供知识本体与 RAGFlow 检索、长期记忆、全链路 Trace、SQL 只读校验与工具白名单等护栏。后端 FastAPI + PostgreSQL，前端 Vue，另有桌面工作区与飞书/钉钉等 10 类 IM 通道。企业落地提供商业技术支撑服务，代码本身 MIT 许可。
+以 Employee→Workflow/SOP→Skill→Connector→Tool 五层能力模型编排大模型，将企业流程固化为可配置、可审批、可观测的数字员工，内置客服、数据分析、HR、经营分析等 8 个示例员工。运行时基于 deepagents/LangGraph 编译生成 agent，支持 SKILL.md 技能规程、MCP 连接器、跨会话长期记忆、超长对话压缩与 HITL 审批护栏。数据存 PostgreSQL，模型经 OpenAI 兼容协议调用，本地无 GPU 要求；维护方提供企业落地咨询渠道。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 五层能力模型：Employee→Workflow/SOP→Skill→Connector→Tool，页面化配置后编译为可运行 agent
-- HITL 审批 + 敏感词/工具白名单/SQL AST 只读校验等多层安全护栏
-- 全链路可观测：每次对话记录 LLM 与工具调用输入输出、耗时与 token 消耗，可回放
-- 原生接入飞书、钉钉、企业微信、Telegram、Discord 等 10 类 IM 平台
+- 五层能力模型（Employee/Workflow/SOP/Skill/Connector/Tool）与页面化配置
+- HITL 审批节点、SQL AST 只读校验与工具白名单等多层护栏
+- MCP 连接器生态与 /mcp/agent 第三方客户端入站网关
+- 飞书/钉钉/企业微信/QQ/Telegram 等 10 种 IM 原生接入
 
 ## 适用场景
 
-- 为企业搭建客服、销售、HR 等岗位的数字员工并配置审批护栏
-- 通过企业知识本体与 RAGFlow 知识库支撑业务问答与溯源审计
-- 在聊天工作台完成数据分析并生成可下载的 HTML 报告看板
-- 通过 IM 平台把数字员工接入现有企业沟通渠道
+- 把售前客服、客户经理等岗位流程固化为数字员工运行
+- 企业经营与保险数据分析，输出 HTML 报告看板
+- 企业内部多平台 IM 机器人统一接入并绑定员工
+- 把数字员工开放给 Claude Code、Cursor 等第三方 MCP 客户端调用
 
 ## 场景标签
 
-`Agent 框架` `RAG` `数据分析` `LLM 可观测性` · 领域:Agent 开发
+`工作流自动化` `数据分析` `Agent 记忆` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L12: UniEmployee 是一套面向企业的**数字员工构建与运行平台**：把专业员工的工作经验、业务流程和判断标准，固化为可随时上岗、可配置、可审批、可观测的 AI 数字员工。通过 **Employee → Workflow/SOP
-> L160: 编译期 `compiler.compile_agent()` 读取 catalog 中的员工配置，按需装配工具与连接器、拼接 system_prompt，最终经 `create_deep_agent()` 生成可运行 agent
-> L17: - 🧩 **流程型技能与 SOP**：技能以 `SKILL.md` 规程沉淀（含触发条件与执行步骤），播种进 Store 供模型按需查阅，不凭记忆跳过；关键业务流程可用 StateGraph 状态机固化（含人工审批节点），保证多步
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5c6547940279` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ce150ea43cda` · [字段定义](../../DATASET.md)*

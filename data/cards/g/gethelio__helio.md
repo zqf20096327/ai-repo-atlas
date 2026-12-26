@@ -1,6 +1,6 @@
 # gethelio/helio
 
-⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/gethelio/helio) · [官网](https://helio.so) · 组织维护
+⭐ 18 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gethelio/helio) · [官网](https://helio.so) · 组织维护
 
 **MCP 代理治理层：拦截审批 AI 工具调用并管控预算与审计**
 

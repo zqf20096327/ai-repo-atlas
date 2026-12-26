@@ -1,10 +1,10 @@
 # Oathbreaker-AI/oathburn
 
-⭐ 563 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
+⭐ 568 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Oathbreaker-AI/oathburn) · [官网](https://oathbreaker.ai) · 组织维护
 
-**无需训练即可移除开源 LLM 拒答行为的命令行工具**
+**免训练去除 LLM 拒绝行为的自动消融工具**
 
-Python 命令行工具，通过 ARA 与方向消融（abliteration）两种修改器，配合基于 Optuna 的 TPE 优化器搜索参数，在不训练的前提下抑制模型拒答与审查行为，也可调整其他行为（减少冗词、谄媚、缩短回答等），默认按拒答率与 KL 散度打分。支持稠密、多模态、MoE 与混合架构模型，可量化以降低内存需求。是已归档项目 Heretic 的维护分支，兼容其配置文件、插件与可复现模型；维护方另通过 OpenAI 兼容 API 提供托管消融模型。
+Oathburn 是 Heretic 的维护分支，自动对开放权重 LLM 做消融（abliteration）以移除拒绝与审查行为，无需重新训练；还支持通过配置或自写 scorer 插件调整其他行为（减少冗词、谄媚、缩短回答等）。工作流程为 ARA 或 directional ablation 修改器加 Optuna TPE 优化器，默认 100 次试验搜索最小化修改。支持多数稠密、多模态、MoE 与混合架构，提供可复现模型清单与模型卡生成。安装需 Python 3.10+ 与 PyTorch 2.6+，本地运行需要 GPU，无 GPU 可用维护方的托管 API。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Python 命令行工具，通过 ARA 与方向消融（abliteration）两种修�
 
 ## 能力要点
 
-- 无需训练即可修改模型权重，移除拒答/审查行为
-- 内置 ARA 与 abliteration 两种修改器，可自写 scorer 插件定制优化目标
-- 支持可复现模型：9 KB manifest 可按需重建逐字节一致的结果
-- Heretic 的即插即用替代（配置、插件、复现清单兼容）
+- 免训练自动去除模型拒绝行为，默认 100 次试验的优化搜索
+- scorer 插件机制可自定义优化目标（拒绝率、KL 散度等）
+- 支持可复现模型：9 KB 清单可在匹配环境中字节级重建
+- 兼容 Heretic 2.x 的配置文件、环境变量与插件
 
 ## 适用场景
 
-- 在本地硬件上对开源模型做消融处理后再上传 Hugging Face
-- 通过配置文件调整模型的回答风格（去冗词、缩短回答等）
-- 从托管 API 调用现成的消融模型，无需自备 GPU
+- 在自己硬件上对开源模型做消融处理生成 abliterated 版本
+- 将 Heretic 的既有配置与可复现模型迁移到维护分支
+- 通过 scorer 插件定制模型的冗词、谄媚、回答长度等行为
+- 无本地 GPU 时通过托管 API 调用已消融模型
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+ · 领域:LLM 基础设施/模型后处理
 
 ## 证据(README 行号)
 
 > L12: ### Automatic abliteration and refusal removal for language models
-> L18: Oathburn is a maintained fork of Heretic,
-> L223: Oathburn combines a pluggable modifier (interface in
+> L219: ## How Oathburn works
+> L224: `modifier.py`) with a TPE-based optimizer powered
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e331186597a4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a6cfefa688bc` · [字段定义](../../DATASET.md)*

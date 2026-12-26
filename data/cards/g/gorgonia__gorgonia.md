@@ -1,6 +1,6 @@
 # gorgonia/gorgonia
 
-⭐ 5,926 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/gorgonia/gorgonia) · [官网](https://gorgonia.org/) · 组织维护
+⭐ 5,926 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gorgonia/gorgonia) · [官网](https://gorgonia.org/) · 组织维护
 
 **Go 语言的机器学习库：计算图+自动微分**
 

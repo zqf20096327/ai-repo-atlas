@@ -1,6 +1,6 @@
 # monteslu/romdev
 
-⭐ 58 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/monteslu/romdev) · [官网](https://romdev.org) · 个人维护
+⭐ 61 · JavaScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/monteslu/romdev) · [官网](https://romdev.org) · 个人维护
 
 **给编码 Agent 提供复古游戏构建、运行、调试工具的 MCP 服务器**
 

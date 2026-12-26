@@ -1,6 +1,6 @@
 # docling-project/docling.rs
 
-⭐ 199 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
+⭐ 201 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/docling-project/docling.rs) · 组织维护
 
 **为 LLM/RAG 管线把 PDF 等文档转成 Markdown 的 Rust 引擎**
 

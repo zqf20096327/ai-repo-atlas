@@ -1,6 +1,6 @@
 # zachisit/july-backtester
 
-⭐ 49 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zachisit/july-backtester) · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zachisit/july-backtester) · 个人维护
 
 **美股量化策略回测引擎：Monte Carlo 与 Walk-Forward 检验策略有效性**
 

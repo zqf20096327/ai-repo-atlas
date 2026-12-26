@@ -1,6 +1,6 @@
 # xiaohuihuiGit/115-yingshiku
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xiaohuihuiGit/115-yingshiku) · [官网](https://xiaohuihuigit.github.io/115-yingshiku/) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaohuihuiGit/115-yingshiku) · [官网](https://xiaohuihuigit.github.io/115-yingshiku/) · 个人维护 · 中文 README
 
 **用 115 网盘当存储的 Windows 影音库工具，带 AI 找片**
 

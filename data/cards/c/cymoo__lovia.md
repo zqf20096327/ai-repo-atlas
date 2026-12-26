@@ -1,6 +1,6 @@
 # cymoo/lovia
 
-⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cymoo/lovia) · [官网](https://cymoo.github.io/lovia) · 个人维护 · 中文 README
 
 **轻量 Python agent 框架：库+内置本地助手+自建应用基座**
 

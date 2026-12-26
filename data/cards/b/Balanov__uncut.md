@@ -1,6 +1,6 @@
 # Balanov/uncut
 
-⭐ 105 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Balanov/uncut) · [官网](https://balanov.pro/uncut/) · 个人维护
+⭐ 105 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/uncut) · [官网](https://balanov.pro/uncut/) · 个人维护
 
 **面向 shell/CI 的无头编码 agent 运行壳：不截断上下文**
 

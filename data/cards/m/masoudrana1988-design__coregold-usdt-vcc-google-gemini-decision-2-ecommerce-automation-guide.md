@@ -1,6 +1,6 @@
 # masoudrana1988-design/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-automation-guide
 
-⭐ 36 · 推送 2026-12-18 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-automation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 37 · 推送 2026-12-18 · [GitHub](https://github.com/masoudrana1988-design/coregold-usdt-vcc-google-gemini-decision-2-ecommerce-automation-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向跨境电商卖家的虚拟信用卡开户充值操作指南**
 

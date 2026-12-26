@@ -1,6 +1,6 @@
 # 1433223qqq-wbz/zhudong-workbuddy
 
-⭐ 37 · PowerShell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/1433223qqq-wbz/zhudong-workbuddy) · 个人维护 · 中文 README
+⭐ 38 · PowerShell · MIT · 推送 2026-12-05 · [GitHub](https://github.com/1433223qqq-wbz/zhudong-workbuddy) · 个人维护 · 中文 README
 
 **为 WorkBuddy 安装「诛冬」人格与 hook 配置的脚本安装包**
 

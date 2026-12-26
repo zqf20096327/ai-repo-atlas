@@ -1,6 +1,6 @@
 # Stability-AI/ReLi3D
 
-⭐ 78 · Python · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/Stability-AI/ReLi3D) · 组织维护
+⭐ 79 · Python · NOASSERTION · 推送 2026-07-02 · [GitHub](https://github.com/Stability-AI/ReLi3D) · 组织维护
 
 **从多视角图像重建可重光照 3D 资产的推理库**
 

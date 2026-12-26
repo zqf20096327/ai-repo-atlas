@@ -1,6 +1,6 @@
 # jjang-ai/jangq
 
-⭐ 233 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
+⭐ 233 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/jjang-ai/jangq) · [官网](https://jangq.ai/) · 个人维护
 
 **Apple Silicon 与 CUDA GPU 上的 LLM 混合精度量化工具包**
 

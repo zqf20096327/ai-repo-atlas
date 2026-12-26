@@ -1,6 +1,6 @@
 # tphakala/birda
 
-⭐ 46 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tphakala/birda) · 个人维护
+⭐ 47 · Rust · MIT · 推送 2026-12-10 · [GitHub](https://github.com/tphakala/birda) · 个人维护
 
 **面向生物声学研究的 CLI 鸟类声音检测工具**
 

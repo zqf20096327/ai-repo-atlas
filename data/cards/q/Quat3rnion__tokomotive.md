@@ -1,6 +1,6 @@
 # Quat3rnion/tokomotive
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Quat3rnion/tokomotive) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Quat3rnion/tokomotive) · 个人维护
 
 **LLM 路由代理：多部署转发、故障回退与按用户成本记账**
 

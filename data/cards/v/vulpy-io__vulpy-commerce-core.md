@@ -1,6 +1,6 @@
 # vulpy-io/vulpy-commerce-core
 
-⭐ 126 · JavaScript · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/vulpy-io/vulpy-commerce-core) · [官网](https://vulpy.io/commerce) · 组织维护
+⭐ 127 · JavaScript · Apache-2.0 · 推送 2026-09-16 · [GitHub](https://github.com/vulpy-io/vulpy-commerce-core) · [官网](https://vulpy.io/commerce) · 组织维护
 
 **AI 助手 Fox 运营的开源电商全栈（Medusa v2 + Next.js + Payload CMS）**
 

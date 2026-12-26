@@ -1,6 +1,6 @@
 # ylzz1997/crabcode
 
-⭐ 17 · Python · 推送 2026-12-04 · [GitHub](https://github.com/ylzz1997/crabcode) · 个人维护 · 中文 README
+⭐ 17 · Python · 推送 2026-12-26 · [GitHub](https://github.com/ylzz1997/crabcode) · 个人维护 · 中文 README
 
 **终端 AI 编程助手：兼容 Claude Code Agent/Skills 的 Python 实现**
 

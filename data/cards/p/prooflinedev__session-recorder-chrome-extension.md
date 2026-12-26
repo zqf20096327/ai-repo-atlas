@@ -1,6 +1,6 @@
 # prooflinedev/session-recorder-chrome-extension
 
-⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/prooflinedev/session-recorder-chrome-extension) · [官网](https://proofline.sh/session-recorder-chrome-extension/) · 组织维护
+⭐ 25 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/prooflinedev/session-recorder-chrome-extension) · [官网](https://proofline.sh/session-recorder-chrome-extension/) · 组织维护
 
 **面向 QA/产品团队的浏览器 bug 录制 Chrome 扩展**
 

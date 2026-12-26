@@ -1,6 +1,6 @@
 # youpele52/bigbud
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/youpele52/bigbud) · [官网](https://bigbud.app) · 个人维护
+⭐ 52 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/youpele52/bigbud) · [官网](https://bigbud.app) · 个人维护
 
 **知识工作者的开源 AI 工作台：统一管理多个 AI agent**
 

@@ -1,10 +1,10 @@
 # HKUDS/Game-Anything
 
-⭐ 9,414 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
+⭐ 9,544 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HKUDS/Game-Anything) · [官网](https://agx.cool) · 组织维护 · 中文 README
 
-**把想学的内容用 AI 生成为可玩的浏览器游戏**
+**把想学的知识变成可玩的浏览器小游戏**
 
-Game-Anything 提供 npx 一键初始化的脚手架，用户用自然语言描述想学的知识，由编码 agent 借助 38 个专项 Skills、原生 MCP 工具与 GameHub 资产库生成可玩的浏览器游戏，支持 Native 与 Guided 两种构建模式。配套本地试玩链接、bug 复现回放、平衡性调参等测试工具，并内置 22 个覆盖数学、物理、法律等学科的教育游戏，附 PettingZoo/VecEnv 强化学习环境接口。要求 Node.js 20.10+ 与 Python 3.10+。
+一个 agent 驱动的游戏化学习工具：用一句话描述想学的知识，由编码代理调用内置 Skills 与 MCP 工具生成可在浏览器中运行的互动游戏，知识嵌入游戏规则而非被动测验。提供 Native/Guided 两种构建模式、GameHub 资产库（22 个学科分类浏览器游戏与可复用组件）、`ga` CLI 用于开发/测试/在线联机/打包 RL 环境任务。安装需 Node.js 20.10+ 与 Python 3.10+，初始化器会配置 Chromium、隔离 Python 环境与 FFmpeg。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Game-Anything 提供 npx 一键初始化的脚手架，用户用自然语言描�
 
 ## 能力要点
 
-- 一句描述生成为可玩游戏，支持 Native/Guided 双模式
-- 38 个专项 Skills 统一技能库与原生 MCP 工具
-- GameHub 提供 22 个教育游戏与 20 个可改 Canvas 场景资产
-- PettingZoo 并行游戏与 VecEnv 强化学习环境支持
+- 一句话生成可玩的浏览器游戏（Native/Guided 双模式）
+- GameHub 提供 22 个覆盖 10 大学科的现成游戏与可复用组件
+- ga CLI 支持游戏测试、bug 复现、在线联机与 RL 环境打包
+- 统一 38 个专业 Skills 库与原生 MCP 工具供代理调用
 
 ## 适用场景
 
-- 把算法、乐理等知识点变成互动游戏来学习
-- 让编码 agent 帮我搭建并试玩一个教育小游戏
-- 在 GameHub 上浏览和改编社区游戏素材
-- 给 agent 搭建带评分的强化学习游戏环境
+- 把算法、乐理、法证等概念变成互动小游戏来学习
+- 让编码代理生成并试玩自己设计的游戏
+- 把游戏打包成 PettingZoo/VecEnv 任务用于强化学习实验
 
 ## 场景标签
 
-`代码生成` `强化学习` · 领域:编码与开发
+`强化学习` `代码生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9:  Turn anything you want to learn into an interactive game—with AI.
-> L84: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creation
-> L116: - **2026-12-14** 🎮 **[Five new games on GameHub][gamehub]** bring the collection to **21**. Fly through twelve pai
+> L88: - **2026-12-21** 🚀 **Game-Anything v0.1.4 — From one sentence to a playable game.** We've rebuilt the game creation
+> L122:  **v0.1.3 is on npm — One command, two ways to build a game.** Run `npx --yes game-anything@latest init` in a new 
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `d2c2690a7119` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `908337d95ea4` · [字段定义](../../DATASET.md)*

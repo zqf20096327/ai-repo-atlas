@@ -1,6 +1,6 @@
 # felipebossolani/roadmap-engenharia-ia
 
-⭐ 151 · Astro · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
+⭐ 153 · Astro · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/felipebossolani/roadmap-engenharia-ia) · 个人维护
 
 **面向工程师的葡语 AI 工程学习路线图，含各阶段学习资源**
 

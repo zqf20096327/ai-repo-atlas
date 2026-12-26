@@ -1,10 +1,10 @@
 # shanliuling/dsh-image-gen
 
-⭐ 2,225 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 组织维护 · 中文 README
+⭐ 2,234 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/shanliuling/dsh-image-gen) · [官网](https://github.com/shanliuling/dsh-image-gen#readme) · 个人维护 · 中文 README
 
-**DeepSeek Harness 的对话生图插件：一句话批量出图、改图**
+**DeepSeek Harness 对话内生图插件：批量生成、草图编辑、多模型对比**
 
-面向 DeepSeek Harness 用户的图像生成插件：在对话中让 Agent 规划并逐张生成最多 10 张图，支持文生图、图生图、按画布圈选做局部编辑、角色一致性、GIF 动图与 SVG 输出。接入 Gemini、OpenAI、Seedream、DashScope、Grok、GLM-Image 等云端渠道及本地 ComfyUI，订阅账号可免 API Key 登录使用；另提供 Studio 工作台、多模型对比与图库管理。依赖 Node.js 22.19+，经 pnpm 安装到 DSH 项目。
+dsh-image-gen 是 DeepSeek Harness 的图像生成插件，让对话中的 Agent 具备文生图、图生图、局部编辑与批量出图能力。核心机制包括：Agent 自动规划并逐张执行批量生成（单次最多 10 张，失败自动重跑）、读取画布选区实现圈选改图与草图转成图、从内置 500+ Prompt 灵感库检索并套用风格模板、并发调用多个 Provider 做横向对比。支持 Gemini、OpenAI、Seedream、DashScope、Grok Imagine、GLM-Image 及本地 ComfyUI，订阅账号登录可免 API Key。无限画布基于 tldraw，HTTPS 域名部署需配置 License Key；运行需 DeepSeek Harness 与 Node.js 指定版本。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 对话批量生图：单次最多 10 张，逐张生成、失败不中断
-- AI 画布读取草图与圈选，支持局部重绘（圈外像素逐字节一致）
-- 内置 500+ Prompt 灵感库，Agent 自动检索套用风格模板
-- 本地 ComfyUI 多工作流，占位符注入 prompt/seed/尺寸
+- 对话批量生图：Agent 规划一组 Prompt，单次最多 10 张，失败单张自动重跑
+- AI 画布：读取草图与圈选区域做局部重绘，擦除区外像素与原图逐字节一致
+- 内置 500+ Prompt 灵感库与角色制作面板，Agent 自动检索套用
+- 支持 10 类 Provider 与本地 ComfyUI 多工作流，订阅账号免 Key 生图
 
 ## 适用场景
 
-- 给文章或小红书笔记一次性配一组风格统一的插图
-- 在画布上圈出图片局部让 AI 替换指定元素
-- 同一 Prompt 并发调多个模型对比出图效果
-- 用本地 ComfyUI 工作流在对话里出私有化绘图
+- 给文章或笔记一次性配一整套统一风格的插图
+- 在画布上圈出图片局部，用对话完成修改与迭代
+- 用本地 ComfyUI 工作流在对话里跑私有化绘图
+- 同一 Prompt 并发调用多个模型对比出图效果
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L36: `dsh-image-gen` 是 DeepSeek Harness 的原生图像创作插件。它不是在对话框里塞一个生图按钮，而是让 **Agent 本身学会画图**：它能一次规划并生成一整组图，能看懂你在画布上的涂鸦和圈选，能自己去
-> L168: - 用一句话描述数量和统一要求，Agent 会自己规划出一组 Prompt，**单次最多 10 张**，图片按顺序附在同一条回复里。
-> L297: |Provider|对话生图|对话批量|对话编辑|Studio|多模型对比|GIF|
+> L40: 支持：Gemini · OpenAI / Compatible · Seedream · DashScope · Grok Imagine · GLM-Image · 本地 ComfyUI
+> L96: 环境要求：DeepSeek Harness 稳定版本，Node.js `^22.19.0` 或 `>= 24.0.0`。
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0eccb3b8cdea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0285f391981d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # PeterGreenAppliedAI/Invarail
 
-⭐ 33 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/PeterGreenAppliedAI/Invarail) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-10-29 · [GitHub](https://github.com/PeterGreenAppliedAI/Invarail) · 个人维护
 
 **自托管本地 AI agent 框架：7-30B 模型驱动、权限治理层**
 

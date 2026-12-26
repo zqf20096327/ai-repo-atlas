@@ -1,6 +1,6 @@
 # Banan1cee/whale_girl
 
-⭐ 1,169 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Banan1cee/whale_girl) · [官网](https://wgirl.zyyc.cc/) · 个人维护 · 中文 README
+⭐ 1,188 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Banan1cee/whale_girl) · [官网](https://wgirl.zyyc.cc/) · 个人维护 · 中文 README
 
 **让 DeepSeek 等模型通过你的微信账号陪聊的 Windows 桌面应用**
 

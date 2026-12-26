@@ -1,6 +1,6 @@
 # vikonix/Mimora
 
-⭐ 48 · Python · MIT · 推送 2026-11-26 · [GitHub](https://github.com/vikonix/Mimora) · [官网](https://github.com/vikonix/Mimora/releases/latest) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vikonix/Mimora) · [官网](https://github.com/vikonix/Mimora/releases/latest) · 个人维护
 
 **本地离线的英语/西语发音训练器，录音即评分**
 

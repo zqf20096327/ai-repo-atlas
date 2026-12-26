@@ -1,6 +1,6 @@
 # Palm1r/llmqore
 
-⭐ 62 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护 · 中文 README
+⭐ 62 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Palm1r/llmqore) · 个人维护 · 中文 README
 
 **给 Qt C++ 开发者的 LLM 接入与 MCP 客户端/服务器库**
 

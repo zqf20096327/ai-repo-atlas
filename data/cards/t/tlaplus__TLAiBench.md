@@ -1,6 +1,6 @@
 # tlaplus/TLAiBench
 
-⭐ 38 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/tlaplus/TLAiBench) · 组织维护
+⭐ 39 · Python · MIT · 推送 2026-02-06 · [GitHub](https://github.com/tlaplus/TLAiBench) · 组织维护
 
 **评估 LLM 在 TLA+ 形式规约任务上的数据集与基准套件**
 

@@ -1,6 +1,6 @@
 # rin-yato/opencode-simulator
 
-⭐ 44 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rin-yato/opencode-simulator) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-11-11 · [GitHub](https://github.com/rin-yato/opencode-simulator) · 个人维护
 
 **在 OpenCode Desktop 内嵌入 iOS 模拟器并供 agent 驱动的插件**
 

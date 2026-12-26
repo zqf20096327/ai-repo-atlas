@@ -1,6 +1,6 @@
 # yuuki-net/FreeToken-Kai
 
-⭐ 14 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/yuuki-net/FreeToken-Kai) · 个人维护 · 中文 README
+⭐ 14 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yuuki-net/FreeToken-Kai) · 个人维护 · 中文 README
 
 **FreeToken 非官方分支：消费级 GPU 本地跑大模型并自动调参**
 

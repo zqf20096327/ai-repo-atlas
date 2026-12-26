@@ -1,6 +1,6 @@
 # regolo-ai/awesome-regolo-ai
 
-⭐ 25 · 推送 2026-10-28 · [GitHub](https://github.com/regolo-ai/awesome-regolo-ai) · [官网](https://regolo.ai) · 组织维护
+⭐ 26 · 推送 2026-10-28 · [GitHub](https://github.com/regolo-ai/awesome-regolo-ai) · [官网](https://regolo.ai) · 组织维护
 
 **Regolo.ai 平台周边工具与项目的集成清单**
 

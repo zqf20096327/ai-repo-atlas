@@ -1,6 +1,6 @@
 # hajdu-patrik/trirouter
 
-⭐ 130 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hajdu-patrik/trirouter) · [官网](https://trirouter.vercel.app) · 个人维护
+⭐ 131 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hajdu-patrik/trirouter) · [官网](https://trirouter.vercel.app) · 个人维护
 
 **为 Claude Code/Codex/Antigravity 做每条提示的路由决策**
 

@@ -1,6 +1,6 @@
 # picteus/picteus
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/picteus/picteus) · [官网](https://www.picteus.com) · 组织维护
+⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/picteus/picteus) · [官网](https://www.picteus.com) · 组织维护
 
 **面向创作者的本地优先 AI 图像资产编目与编排框架**
 

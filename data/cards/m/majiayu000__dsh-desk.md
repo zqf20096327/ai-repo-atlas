@@ -1,6 +1,6 @@
 # majiayu000/dsh-desk
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/majiayu000/dsh-desk) · [官网](https://www.dshdesk.com) · 个人维护 · 中文 README
+⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/majiayu000/dsh-desk) · [官网](https://www.dshdesk.com) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的可安装桌面发行版：免 Node.js 即装即用**
 

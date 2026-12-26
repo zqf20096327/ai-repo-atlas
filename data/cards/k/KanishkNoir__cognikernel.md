@@ -1,6 +1,6 @@
 # KanishkNoir/cognikernel
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-05 · [GitHub](https://github.com/KanishkNoir/cognikernel) · [官网](https://github.com/KanishkNoir/cognikernel/releases) · 个人维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/KanishkNoir/cognikernel) · [官网](https://github.com/KanishkNoir/cognikernel/releases) · 个人维护
 
 **为 Claude Code/Codex 提供跨会话持久项目记忆的开发工具**
 

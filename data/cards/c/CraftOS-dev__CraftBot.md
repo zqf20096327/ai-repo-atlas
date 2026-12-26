@@ -1,6 +1,6 @@
 # CraftOS-dev/CraftBot
 
-⭐ 441 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/CraftOS-dev/CraftBot) · [官网](https://craftbot.live/) · 组织维护
+⭐ 441 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CraftOS-dev/CraftBot) · [官网](https://craftbot.live/) · 组织维护
 
 **个人用户的通用 AI agent：构建并运营自有工具层来自动化日常工作**
 

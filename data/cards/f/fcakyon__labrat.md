@@ -1,6 +1,6 @@
 # fcakyon/labrat
 
-⭐ 512 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fcakyon/labrat) · 个人维护
+⭐ 512 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fcakyon/labrat) · 个人维护
 
 **给 AI 编码 agent 装 11 项科研技能的插件：复现论文、设计实验等**
 

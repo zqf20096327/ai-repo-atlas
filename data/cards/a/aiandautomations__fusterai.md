@@ -1,6 +1,6 @@
 # aiandautomations/fusterai
 
-⭐ 24 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
+⭐ 26 · PHP · MIT · 推送 2026-12-05 · [GitHub](https://github.com/aiandautomations/fusterai) · [官网](https://fusterai.com/) · 组织维护
 
 **自托管 AI 客服工单系统：共享收件箱+AI 回复草稿**
 

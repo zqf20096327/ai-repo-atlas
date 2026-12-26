@@ -1,6 +1,6 @@
 # AlexeyPerov/Unity-Open-MCP
 
-⭐ 22 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AlexeyPerov/Unity-Open-MCP) · 个人维护
+⭐ 23 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/AlexeyPerov/Unity-Open-MCP) · 个人维护
 
 **为 Unity 用户提供连接 AI agent 的 MCP 工具集，控制游戏对象与场景**
 

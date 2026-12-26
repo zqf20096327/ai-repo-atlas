@@ -1,10 +1,10 @@
 # yreidev/workbuddy2api-panel
 
-⭐ 386 · Go · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
+⭐ 392 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yreidev/workbuddy2api-panel) · 个人维护 · 中文 README
 
-**给个人用户：把腾讯 WorkBuddy 账号池变成 OpenAI 兼容 API 的网关**
+**自托管网关：把 WorkBuddy 账号变成 OpenAI/Anthropic 兼容 API**
 
-Go 编写的自托管网关，将多个腾讯 WorkBuddy 账号（国内版/国际版）接入同一账号池，对外提供 OpenAI 兼容接口（/v1/chat/completions）、Anthropic Messages（/v1/messages）与 Responses（/v1/responses）端点，供现有 SDK、聊天应用与编程工具接入。自动选号、限流换号、按号代理分散出口 IP，并自动执行签到与成长任务。出站请求按官方桌面端 5.13.1 逐项对齐请求头与 TLS。带 React 管理面板，支持客户端密钥限额与一键更新。声明仅供管理个人账号，禁止商用转售；上游接口为非公开接口，存在被官方拦截的风险。
+个人自托管的 WorkBuddy / CodeBuddy 协议适配网关与 Web 管理面板，提供 OpenAI、Anthropic Messages 与 Responses 兼容入口，供现有 SDK、聊天应用与编程工具接入。机制上按官方桌面端协议头对齐出站请求，支持账号池加权选号、限流熔断与主备入口切换，提供国内/国际双域调度、按号代理绑定、客户端密钥配额管理、定时签到保活任务，以及 React 面板的在线配置与一键更新。限个人自用，明令禁止批量注册与转售；v1.4.0 起 AGPL-3.0 附署名条款。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@ Go 编写的自托管网关，将多个腾讯 WorkBuddy 账号（国内版/国�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- OpenAI / Anthropic Messages / Responses 三套端点，配模型路由改写客户端默认模型名
-- 多账号池：加权选号、限流熔断换号、按号绑定代理分散出口 IP
-- 国内/国际双域可合池负载均衡或国内优先，企业号按目录派发 Claude 等模型
-- 每日自动签到与成长任务，面板一键更新与版本回退
+- 提供 /v1/chat/completions、/v1/messages、/v1/responses 三种兼容入口，支持流式、工具调用与图片输入
+- 账号池按成本、剩余积分、闲置时长加权选号，出错自动换号重试
+- 主入口出错自动切备用入口，DNS 失败或网关错误换多候选 IP 并按入口熔断
+- 面板可建客户端密钥，限到期时间、用量上限、模型白名单与账号分组
 
 ## 适用场景
 
-- 给自己本地用的编程工具或聊天应用提供一个 OpenAI 兼容入口
-- 管理多个 WorkBuddy 账号的签到、保活与积分任务
-- 给团队成员分发带用量与模型限制的客户端密钥
+- 让 Cherry Studio、Chatbox、Open WebUI 等客户端通过 OpenAI 兼容接口使用自己的 WorkBuddy 账号
+- 把 Claude Code / Codex 的默认模型路由到网关的上游模型
+- 管理多个国内/国际版账号的签到、保活与用量统计
+- 给团队成员分发带配额与模型白名单的客户端密钥
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ Go 编写的自托管网关，将多个腾讯 WorkBuddy 账号（国内版/国�
 
 ## 证据(README 行号)
 
-> L25: WorkBuddy2API 是一个自托管网关：把你的多个 WorkBuddy 账号接成一个 OpenAI 兼容的 API，自动挑选可用账号、处理限流与换号，并每天替你完成签到和成长任务。现有的 SDK、聊天应用、编程工具填上地址和
-> L54: - 🔌 **OpenAI、Claude Code、Codex 都能直接接**
-> L57:  - 联网搜索走官方的搜索接口：Claude Code 自带的 WebSearch 不用配就能用，Codex 把网关的 `/mcp` 加成 MCP 服务器。
+> L25: WorkBuddy2API 是一个个人自托管网关：把你自己的 WorkBuddy 账号统一适配为 OpenAI / Anthropic Messages / Responses 兼容接口，支持账号池调度、限流容错与日常状态管理。现
+> L5: **个人自托管的 WorkBuddy / CodeBuddy 协议适配网关与 Web 管理面板，提供 OpenAI、Anthropic Messages 与 Responses 兼容入口**
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `22f0853cba18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `b3301377d90f` · [字段定义](../../DATASET.md)*

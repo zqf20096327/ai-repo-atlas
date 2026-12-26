@@ -1,6 +1,6 @@
 # apache/wayang
 
-⭐ 291 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
+⭐ 292 · Java · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/apache/wayang) · [官网](https://wayang.apache.org/) · 组织维护
 
 **为数据工程师提供一次编写、跨多引擎运行的数据管道系统**
 

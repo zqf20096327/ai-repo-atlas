@@ -1,6 +1,6 @@
 # krishbuilds01/skyglide
 
-⭐ 27 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
+⭐ 35 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/krishbuilds01/skyglide) · 个人维护
 
 **面向 Mac 用户的语音电脑控制助手，替代付费方案**
 

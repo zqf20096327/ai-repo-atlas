@@ -1,6 +1,6 @@
 # cruisediary/apple-app-review-skills
 
-⭐ 21 · Swift · MIT · 推送 2026-05-02 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护 · 中文 README
 
 **面向 Claude Code 的 App Store 审核风险检查技能与 agent 集合**
 

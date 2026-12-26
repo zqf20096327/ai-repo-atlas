@@ -1,6 +1,6 @@
 # siinghd/brookmd
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/siinghd/brookmd) · [官网](https://md.hsingh.app) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/siinghd/brookmd) · [官网](https://md.hsingh.app) · 个人维护
 
 **浏览器端流式 Markdown 渲染库，面向 LLM 流式输出场景**
 

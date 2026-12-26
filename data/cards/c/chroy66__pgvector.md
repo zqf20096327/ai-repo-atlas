@@ -1,6 +1,6 @@
 # chroy66/pgvector
 
-⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chroy66/pgvector) · [官网](https://chroy66.github.io/pgvector/) · 个人维护
+⭐ 370 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/chroy66/pgvector) · [官网](https://chroy66.github.io/pgvector/) · 个人维护
 
 **面向 Windows 用户的 pgvector 向量检索参考文档页**
 

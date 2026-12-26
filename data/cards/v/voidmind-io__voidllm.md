@@ -1,6 +1,6 @@
 # voidmind-io/voidllm
 
-⭐ 153 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
+⭐ 153 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/voidmind-io/voidllm) · [官网](https://voidllm.ai) · 组织维护
 
 **给自托管 LLM 团队的隐私优先代理网关**
 

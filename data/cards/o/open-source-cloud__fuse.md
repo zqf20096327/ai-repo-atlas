@@ -1,6 +1,6 @@
 # open-source-cloud/fuse
 
-⭐ 10 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/open-source-cloud/fuse) · [官网](https://docs.uranus.com.br/fuse/) · 组织维护
+⭐ 10 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/open-source-cloud/fuse) · [官网](https://docs.uranus.com.br/fuse/) · 组织维护
 
 **开源 Go 工作流引擎：步骤编排、重试、人工审批与 AI 代理**
 

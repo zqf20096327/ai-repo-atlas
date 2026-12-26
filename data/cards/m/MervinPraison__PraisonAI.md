@@ -1,6 +1,6 @@
 # MervinPraison/PraisonAI
 
-⭐ 10,625 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MervinPraison/PraisonAI) · [官网](https://praison.ai) · 个人维护
+⭐ 10,625 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MervinPraison/PraisonAI) · [官网](https://praison.ai) · 个人维护
 
 **构建与运行多智能体团队的 Python 框架，支持本地离线与聊天渠道部署**
 

@@ -1,6 +1,6 @@
 # TheLynxHub/LynxHub
 
-⭐ 429 · TypeScript · AGPL-3.0 · 推送 2026-12-15 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 组织维护
+⭐ 429 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/TheLynxHub/LynxHub) · [官网](https://LynxHub.app) · 组织维护
 
 **本地 AI 工具统一管理桌面工作台：终端+浏览器+插件**
 

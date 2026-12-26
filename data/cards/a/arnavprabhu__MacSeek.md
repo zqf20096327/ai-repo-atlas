@@ -1,6 +1,6 @@
 # arnavprabhu/MacSeek
 
-⭐ 16 · Objective-C++ · MIT · 推送 2026-12-23 · [GitHub](https://github.com/arnavprabhu/MacSeek) · [官网](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF) · 个人维护
+⭐ 16 · Objective-C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/arnavprabhu/MacSeek) · [官网](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF) · 个人维护
 
 **面向 64GB Mac 从零编写的 DeepSeek Metal 推理引擎**
 

@@ -1,6 +1,6 @@
 # The-AI-Disclosures-Project/Open-Memory-Protocol
 
-⭐ 78 · CSS · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
+⭐ 78 · CSS · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/The-AI-Disclosures-Project/Open-Memory-Protocol) · [官网](https://openmemoryprotocol.org) · 组织维护
 
 **AI-agent 记忆的开放互操作协议规范（预 1.0）**
 

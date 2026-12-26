@@ -1,6 +1,6 @@
 # yashschandra/upscayl-cli
 
-⭐ 29 · Go · MIT · 推送 2026-05-23 · [GitHub](https://github.com/yashschandra/upscayl-cli) · 个人维护
+⭐ 29 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yashschandra/upscayl-cli) · 个人维护
 
 **在终端或服务器上无 GUI 运行 Upscayl 图像放大的 CLI 工具**
 

@@ -1,6 +1,6 @@
 # miloquinn/origo-reader
 
-⭐ 307 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
+⭐ 308 · Dart · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/miloquinn/origo-reader) · [官网](https://xorigox.com) · 组织维护 · 中文 README
 
 **给多平台读者用的开源电子书阅读器，含 TTS 与 AI 辅助**
 

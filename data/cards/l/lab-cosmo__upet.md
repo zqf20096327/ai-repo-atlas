@@ -1,6 +1,6 @@
 # lab-cosmo/upet
 
-⭐ 256 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/lab-cosmo/upet) · [官网](https://lab-cosmo.github.io/upet/latest) · 组织维护
+⭐ 257 · Python · BSD-3-Clause · 推送 2026-12-23 · [GitHub](https://github.com/lab-cosmo/upet) · [官网](https://lab-cosmo.github.io/upet/latest) · 组织维护
 
 **面向科研的通用机器学习原子间势，预测材料能量与力**
 

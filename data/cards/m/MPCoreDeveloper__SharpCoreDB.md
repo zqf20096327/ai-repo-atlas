@@ -1,6 +1,6 @@
 # MPCoreDeveloper/SharpCoreDB
 
-⭐ 47 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
+⭐ 47 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
 **面向 .NET 开发者的单文件 AES-256-GCM 加密嵌入式数据库**
 

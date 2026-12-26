@@ -1,6 +1,6 @@
 # CreativeMindstorms/AI-LEGO-HEAD
 
-⭐ 23 · Python · GPL-3.0 · 推送 2026-02-11 · [GitHub](https://github.com/CreativeMindstorms/AI-LEGO-HEAD) · [官网](https://www.youtube.com/playlist?list=PLe3o60ftnUstYUnu4vxVhjR4WHe4jSx-d) · 个人维护
+⭐ 24 · Python · GPL-3.0 · 推送 2026-02-11 · [GitHub](https://github.com/CreativeMindstorms/AI-LEGO-HEAD) · [官网](https://www.youtube.com/playlist?list=PLe3o60ftnUstYUnu4vxVhjR4WHe4jSx-d) · 个人维护
 
 **驱动 LEGO 机器人头的 Python AI 语音聊天助手（含视觉）**
 

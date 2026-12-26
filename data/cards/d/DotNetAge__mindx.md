@@ -1,6 +1,6 @@
 # DotNetAge/mindx
 
-⭐ 36 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/DotNetAge/mindx) · [官网](https://mindx.chat) · 组织维护 · 中文 README
+⭐ 36 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DotNetAge/mindx) · [官网](https://mindx.chat) · 组织维护 · 中文 README
 
 **纯 Go 单二进制的多智能体团队编排框架，长时任务自动组队执行**
 

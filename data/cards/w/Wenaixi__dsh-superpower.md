@@ -1,6 +1,6 @@
 # Wenaixi/dsh-superpower
 
-⭐ 37 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
+⭐ 37 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wenaixi/dsh-superpower) · [官网](https://www.npmjs.com/package/@wenaixi/dsh-superpower) · 个人维护 · 中文 README
 
 **DSH 插件：移植 15 个工程纪律技能，双语描述与逐技能开关**
 

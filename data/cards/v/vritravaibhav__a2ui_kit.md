@@ -1,6 +1,6 @@
 # vritravaibhav/a2ui_kit
 
-⭐ 4 · Dart · MIT · 推送 2026-12-10 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
+⭐ 4 · Dart · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vritravaibhav/a2ui_kit) · [官网](https://pub.dev/packages/a2ui_kit) · 个人维护
 
 **把 AI Agent 的 A2UI JSON 渲染为 Flutter 原生组件的 UI 库**
 

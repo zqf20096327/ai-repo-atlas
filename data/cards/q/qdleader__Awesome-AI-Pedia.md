@@ -1,6 +1,6 @@
 # qdleader/Awesome-AI-Pedia
 
-⭐ 573 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/qdleader/Awesome-AI-Pedia) · 个人维护 · 中文 README
+⭐ 574 · TypeScript · MIT · 推送 2026-07-03 · [GitHub](https://github.com/qdleader/Awesome-AI-Pedia) · 个人维护 · 中文 README
 
 **面向开发者的 AI 知识库与博客平台，11 类 AI 工具指南**
 

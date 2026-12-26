@@ -1,6 +1,6 @@
 # edamame-labs/hold-to-talk
 
-⭐ 10 · Swift · Apache-2.0 · 推送 2026-08-21 · [GitHub](https://github.com/edamame-labs/hold-to-talk) · [官网](https://holdtotalk.ai/) · 组织维护
+⭐ 10 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/edamame-labs/hold-to-talk) · [官网](https://holdtotalk.ai/) · 组织维护
 
 **macOS 本地语音听写工具：按键说话松开即输入文字**
 

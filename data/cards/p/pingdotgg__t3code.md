@@ -1,6 +1,6 @@
 # pingdotgg/t3code
 
-⭐ 112,016 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
+⭐ 113,111 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pingdotgg/t3code) · [官网](https://t3.codes) · 组织维护
 
 **开发者用统一界面远程控制多个编码 agent 的控制台**
 

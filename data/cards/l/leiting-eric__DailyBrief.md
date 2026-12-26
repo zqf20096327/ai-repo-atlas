@@ -1,6 +1,6 @@
 # leiting-eric/DailyBrief
 
-⭐ 399 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/leiting-eric/DailyBrief) · [官网](https://leiting-eric.github.io/DailyBrief/) · 个人维护 · 中文 README
+⭐ 399 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/leiting-eric/DailyBrief) · [官网](https://leiting-eric.github.io/DailyBrief/) · 个人维护 · 中文 README
 
 **自托管 AI 每日新闻简报生成器：多源聚合 + LLM 中文摘要 + 行情分析**
 

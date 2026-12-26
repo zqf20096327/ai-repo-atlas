@@ -1,6 +1,6 @@
 # harshyad24/dot-ui-linux
 
-⭐ 12 · CSS · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/harshyad24/dot-ui-linux) · 个人维护
+⭐ 12 · CSS · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/harshyad24/dot-ui-linux) · 个人维护
 
 **Nothing OS 风格的 GNOME 桌面定制套件，含可选本地 AI 助手**
 

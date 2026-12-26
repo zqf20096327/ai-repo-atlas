@@ -1,6 +1,6 @@
 # vuki656/review.nvim
 
-⭐ 61 · Lua · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vuki656/review.nvim) · 个人维护
+⭐ 60 · Lua · MIT · 推送 2026-11-29 · [GitHub](https://github.com/vuki656/review.nvim) · 个人维护
 
 **Neovim 插件：浏览 git diff、逐行批注并导出给 AI agent**
 

@@ -1,6 +1,6 @@
 # huangciallo67-dotcom/freefall-windows
 
-⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
+⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/huangciallo67-dotcom/freefall-windows) · [官网](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2) · 个人维护 · 中文 README
 
 **给 Windows 用户的离线语音控屏 agent：说话即可操控桌面与启动应用**
 

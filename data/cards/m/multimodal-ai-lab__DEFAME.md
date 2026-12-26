@@ -1,6 +1,6 @@
 # multimodal-ai-lab/DEFAME
 
-⭐ 64 · Python · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/multimodal-ai-lab/DEFAME) · 组织维护
+⭐ 65 · Python · Apache-2.0 · 推送 2026-05-21 · [GitHub](https://github.com/multimodal-ai-lab/DEFAME) · 组织维护
 
 **多模态事实核查系统：验证图文声明的真实性**
 

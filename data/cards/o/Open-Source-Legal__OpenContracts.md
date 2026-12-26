@@ -1,6 +1,6 @@
 # Open-Source-Legal/OpenContracts
 
-⭐ 1,593 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Open-Source-Legal/OpenContracts) · [官网](https://open-source-legal.github.io/OpenContracts/) · 组织维护
+⭐ 1,593 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Open-Source-Legal/OpenContracts) · [官网](https://open-source-legal.github.io/OpenContracts/) · 组织维护
 
 **法律 AI 的开源文档后端：语料入库、标注、引用图谱与 Agent**
 

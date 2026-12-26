@@ -1,6 +1,6 @@
 # Fzkuji/OpenProgram
 
-⭐ 634 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
+⭐ 652 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Fzkuji/OpenProgram) · [官网](https://openprogram.io/) · 个人维护 · 中文 README
 
 **开源 Agent Harness：让 Agent 以 Python 程序形式运行与自编程**
 

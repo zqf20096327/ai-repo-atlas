@@ -1,6 +1,6 @@
 # miragecoa/AI-Cubby
 
-⭐ 392 · Vue · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/miragecoa/AI-Cubby) · 个人维护 · 中文 README
+⭐ 393 · Vue · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/miragecoa/AI-Cubby) · 个人维护 · 中文 README
 
 **本地优先桌面工具：自动记录打开过的文件并用 AI 打标签**
 

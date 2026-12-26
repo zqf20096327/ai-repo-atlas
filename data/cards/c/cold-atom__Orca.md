@@ -1,6 +1,6 @@
 # cold-atom/Orca
 
-⭐ 92 · GDScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 组织维护
+⭐ 95 · GDScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cold-atom/Orca) · [官网](https://aiorca.dev) · 组织维护
 
 **Godot 编辑器内置 AI 开发 agent：审查式代码变更**
 

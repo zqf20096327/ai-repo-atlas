@@ -1,6 +1,6 @@
 # salmanzafar949/claude-code-handoff
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-01 · [GitHub](https://github.com/salmanzafar949/claude-code-handoff) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/salmanzafar949/claude-code-handoff) · 个人维护
 
 **Claude Code 上下文压缩前的 handoff 接续插件**
 

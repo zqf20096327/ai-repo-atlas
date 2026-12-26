@@ -1,6 +1,6 @@
 # woojubb/robota
 
-⭐ 22 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/woojubb/robota) · [官网](https://robota.io) · 个人维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/woojubb/robota) · [官网](https://robota.io) · 个人维护
 
 **构建 AI Agent 的 TypeScript SDK 及终端编程助手**
 

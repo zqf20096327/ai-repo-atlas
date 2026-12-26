@@ -1,10 +1,10 @@
 # juyterman1000/entroly
 
-⭐ 497 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护 · 中文 README
+⭐ 498 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/juyterman1000/entroly) · [官网](https://juyterman1000.github.io/entroly/docs/index.html) · 个人维护
 
-**给编码 Agent 与 LLM 应用做上下文压缩与证据恢复的本地工具层**
+**面向编码 agent 与 LLM 应用的本地上下文压缩与核验层**
 
-Entroly 为 AI 编码 Agent 和 LLM 应用提供本地运行的上下文效率工具：在 token 预算内选择证据，Context Receipts 记录保留与省略的内容及原因，并可从内容寻址的本地存储恢复被省略的原始字节；WITNESS 检查回答中的无出处声明，entroly-work resume 可从仓库证据重建未完成工作以在不同 Agent 间接力。通过代理、MCP、编辑器插件或 Python SDK 接入，无需更改现有模型与 Agent 配置。本地校验无需 API key；恢复依赖本地存储与源字节仍可用。
+Entroly 为 AI 编码 agent 和 LLM 应用提供 token 效率工具：Context Assurance 层在 token 预算内选取证据，Context Receipts 记录保留/省略内容及原因，并可从内容寻址的本地存储恢复被省略的原始字节；WITNESS 用于核对回答是否被源码支持；entroly-work resume 可在切换 agent 时重建未完成工作。通过本地代理、MCP 服务器或编辑器 prompt hook 接入，无需改代码，本地运行无需 API key。注意：答案质量评估、代理账单节省等不在此工具证明范围内，原生引擎缺失时查询条件选择不可用。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Entroly 为 AI 编码 Agent 和 LLM 应用提供本地运行的上下文效率�
 
 ## 能力要点
 
-- token 预算内的上下文选择与 Context Receipts 记录保留/省略原因
-- 从内容寻址本地存储按字节精确恢复被省略的源代码片段
-- WITNESS 对回答与源码比对，标记无出处的声明
-- entroly-work resume 在多个编码 Agent 之间重建未完成任务
+- token 预算内证据选择 + receipt 记录省略原因并可精确恢复原文
+- WITNESS 核对回答与源码，输出 fail-closed 验证可接入 GitHub Actions
+- entroly-work resume 从仓库证据重建跨 agent 的未完成工作
+- 多途径接入：代理、MCP、VS Code/Claude Code/Cursor/Kiro 插件
 
 ## 适用场景
 
-- 长会话逼近上下文上限时压缩工具输出并保留可恢复证据
-- 检查 Agent 回答是否缺少对应源码支撑
-- 在不同编码 Agent 之间接续未完成的工作
-- 通过本地代理观察并管理模型输入 token 成本
+- 压缩发给模型的上下文并保留可恢复证据
+- 检查 agent 回答是否被源码支持
+- 任务中途切换编码 agent 时接续未完成工作
+- 通过代理检查并优化 API 输入 token 成本
 
 ## 场景标签
 
-`Agent 记忆` `LLM 可观测性` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L44:  Open source. Works through VS Code, Claude Code, Cursor, Codex, OpenClaw, GitHub Copilot, Aider, and OpenAI/Anthro
 > L65: Entroly provides token-efficiency tooling for AI coding agents and LLM apps.
-> L125: |🐍 **Python** (pip) — *recommended*|`pip install -U entroly`|Everything: the command-line tool, the server your AI
+> L66: Its Context Assurance layer selects evidence within a token budget. Context Receipts
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `69c4b5c4878c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a0001e967a39` · [字段定义](../../DATASET.md)*

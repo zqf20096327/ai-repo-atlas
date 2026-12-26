@@ -1,6 +1,6 @@
 # Limatura/tessera
 
-⭐ 96 · Rust · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
+⭐ 96 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Limatura/tessera) · [官网](https://tessera-docs-three.vercel.app) · 个人维护 · 中文 README
 
 **自托管文件与笔记分享服务，到期自动删除**
 

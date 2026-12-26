@@ -1,6 +1,6 @@
 # NiceEval/NiceEval
 
-⭐ 166 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 组织维护 · 中文 README
+⭐ 166 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NiceEval/NiceEval) · [官网](https://www.niceeval.com/) · 组织维护 · 中文 README
 
 **给 AI agent 写评测的 TypeScript 框架：像单元测试一样定义正确标准**
 

@@ -1,6 +1,6 @@
 # georgeguimaraes/arcana-adept
 
-⭐ 20 · Elixir · Apache-2.0 · 推送 2026-11-24 · [GitHub](https://github.com/georgeguimaraes/arcana-adept) · 个人维护
+⭐ 20 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/georgeguimaraes/arcana-adept) · 个人维护
 
 **演示 Arcana RAG 工具包的 Phoenix 示例应用**
 

@@ -1,6 +1,6 @@
 # JoeSangAI/Tako
 
-⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JoeSangAI/Tako) · 组织维护 · 中文 README
+⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JoeSangAI/Tako) · 组织维护 · 中文 README
 
 **Mac 桌面黏附智能体：帮你在当前窗口起草与操作，发送键留给你**
 

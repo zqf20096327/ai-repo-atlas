@@ -1,6 +1,6 @@
 # charlesjones-dev/ai-agent-plugins
 
-⭐ 37 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
 
 **面向 Claude Code 等 AI 编码代理的插件集：审计、git 与发布检查**
 

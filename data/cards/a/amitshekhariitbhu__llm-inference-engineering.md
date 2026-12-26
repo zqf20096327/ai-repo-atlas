@@ -1,10 +1,10 @@
 # amitshekhariitbhu/llm-inference-engineering
 
-⭐ 581 · Markdown · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 582 · Markdown · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/amitshekhariitbhu/llm-inference-engineering) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
-**LLM 推理工程系列教程：讲解 KV cache、PagedAttention 等优化技术**
+**分步学习 LLM 推理工程的博客/视频系列清单**
 
-由 Outcome School 创始人 Amit Shekhar 维护的 LLM 推理工程学习系列，以博客和视频形式按主题逐步讲解推理优化：自回归生成循环、Prefill 与 Decode 两阶段、Prefill-Decode 分离部署、KV Cache 及其压缩、GPU 显存占用计算（含 70B 模型显存估算与 Python 计算器）、Paged Attention、Flash Attention、GQA/MLA 注意力变体、Continuous Batching、Speculative Decoding 及 Medusa/EAGLE/N-gram 等推测解码方法。系列声明将持续扩充新主题。
+由 Outcome School 创始人 Amit Shekhar 维护的学习资源仓库，按主题组织系列博客与视频：Part 1 讲推理基础（自回归生成、Prefill 与 Decode 两阶段、Prefill-Decode 分离部署），Part 2 讲内存与注意力优化（KV Cache 及其压缩、GPU 显存计算、Paged Attention、Flash Attention、GQA/MLA），Part 3 讲吞吐与延迟（Continuous Batching、Speculative Decoding、Medusa、EAGLE、N-gram 投机）。README 声明系列会持续更新，条目以博客链接形式提供，无代码或安装内容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 Part 1-3 组织：基础、显存与注意力优化、吞吐与延迟
-- 覆盖 KV Cache 压缩四种方法与显存计算公式 VRAM = weights + KV cache + overhead
-- 讲解 Paged Attention、Flash Attention、GQA/MQA/MLA 注意力机制
-- 推测解码专题含 Medusa、EAGLE、N-gram Speculation
+- 按基础/内存与注意力/吞吐与延迟三部分组织的学习路径
+- 覆盖 KV Cache、PagedAttention、Flash Attention、GQA/MLA 等注意力机制主题
+- 覆盖 Continuous Batching、Speculative Decoding、Medusa、EAGLE 等吞吐优化主题
+- 以博客加视频形式提供，声明持续扩充
 
 ## 适用场景
 
 - 系统学习 LLM 推理优化的核心概念与技术
-- 估算大模型部署所需的 GPU 显存
-- 理解推理服务框架背后的调度与注意力机制原理
+- 在部署推理服务前了解显存占用与量化、投机解码等手段
+- 查找 Flash Attention、MLA 等机制原理的讲解资料
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 
 ## 证据(README 行号)
 
-> L3: # LLM Inference Engineering
+> L5: **Learn LLM Inference Engineering step by step - from KV cache, PagedAttention, and continuous batching to vLLM, SGL
 > L13: **Note: This series will continue to grow as I write more blogs and create more videos on new topics. Keep learning
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `14b13a2e127a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `53198b5685aa` · [字段定义](../../DATASET.md)*

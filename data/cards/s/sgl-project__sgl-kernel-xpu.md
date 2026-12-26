@@ -1,6 +1,6 @@
 # sgl-project/sgl-kernel-xpu
 
-⭐ 41 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
+⭐ 41 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sgl-project/sgl-kernel-xpu) · 组织维护
 
 **SGLang 框架在 Intel XPU 上的官方算子内核库**
 

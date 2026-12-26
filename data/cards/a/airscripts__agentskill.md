@@ -1,6 +1,6 @@
 # airscripts/agentskill
 
-⭐ 42 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/airscripts/agentskill) · [官网](https://github.com/airscripts/agentskill/releases) · 个人维护
+⭐ 42 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/airscripts/agentskill) · [官网](https://github.com/airscripts/agentskill/releases) · 个人维护
 
 **把代码库提取为结构化证据，供 AI agent 生成 AGENTS.md**
 

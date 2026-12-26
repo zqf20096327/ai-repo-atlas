@@ -1,6 +1,6 @@
 # Idem-AI/idem
 
-⭐ 73 · TypeScript · NOASSERTION · 推送 2026-12-02 · [GitHub](https://github.com/Idem-AI/idem) · [官网](https://idem.africa) · 组织维护
+⭐ 73 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Idem-AI/idem) · [官网](https://idem.africa) · 组织维护
 
 **泛非 AI 平台：从创意描述生成品牌、商业计划与应用并部署**
 

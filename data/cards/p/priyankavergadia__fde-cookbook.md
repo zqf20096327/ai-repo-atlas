@@ -1,10 +1,10 @@
 # priyankavergadia/fde-cookbook
 
-⭐ 376 · Python · 推送 2026-12-24 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
+⭐ 379 · Python · 推送 2026-12-25 · [GitHub](https://github.com/priyankavergadia/fde-cookbook) · [官网](https://priyankavergadia.substack.com) · 个人维护
 
-**面向 FDE 的 30 天 AI 系统设计食谱集，含可运行应用**
+**面向 FDE 的 30 天 AI 系统设计教程集，每篇配可运行应用**
 
-由前 GitHub Copilot/Google/Microsoft 从业者维护的 30 天系列：每天发布一篇 AI 系统设计食谱，以面试题为形式、七步作答，并附带对应步骤的可运行 Python 应用；应用无需 API key、无需安装依赖。内容按知识系统、Agent、服务与成本、评测与安全、实地场景五个部分组织，另含软技能（CRAZY Method）、面试五轮准备与 90 天路线图。截至 README 记载已发布 24/30 篇。
+由曾在 GitHub Copilot、Google、Microsoft 从事面向客户工程工作的作者编写的 Forward Deployed Engineer（FDE）学习手册：30 个 AI 系统设计题（面试题形式），每题以七步作答并附一个可运行的应用示例；内容分知识系统、Agent、服务与成本、评测与安全、现场实践五个部分，另含五项软技能、面试准备与 90 天路线图。应用以 Python 3.9+ 运行，无需 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 30 个食谱各配一个可运行应用，运行只需 Python 3.9+，无需 API key
-- 覆盖知识系统、Agent、服务/延迟/成本、评测/安全/治理、实地场景五部分
-- 含软技能模板、五轮面试准备与 90 天路线图
-- 每个食谱提供完整书面解析
+- 30 个 AI 系统设计题，每题配七步解答与可运行应用
+- 应用无需 API key，仅需 Python 3.9+
+- 涵盖知识系统、Agent、服务/延迟/成本、评测/安全/治理等主题
+- 含五项软技能（CRAZY Method）、面试五轮准备与 90 天路线图
 
 ## 适用场景
 
-- 准备 Forward Deployed Engineer 岗位面试
-- 学习 AI 系统设计题的作答框架
-- 在本地运行示例应用复现设计步骤
+- 准备 Forward Deployed Engineer 类岗位的面试
+- 按天跟着 30 天系列练习 AI 系统设计
+- 了解面向客户工程师需要的软技能与现场方法
 
 ## 场景标签
 
-`教程课程` `RAG` `模型评测` · 领域:评测与运维
+`教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L3: **How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes, each with an app you can run, plus 
 > L47: Each recipe is an interview question, answered in seven steps, with an app that codes those same steps. Every recip
+> L49: ### Part 1: Knowledge systems
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `dfa56771c7a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `20fdef05d72d` · [字段定义](../../DATASET.md)*

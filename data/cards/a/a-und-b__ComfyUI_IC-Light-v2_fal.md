@@ -1,6 +1,6 @@
 # a-und-b/ComfyUI_IC-Light-v2_fal
 
-⭐ 44 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/a-und-b/ComfyUI_IC-Light-v2_fal) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/a-und-b/ComfyUI_IC-Light-v2_fal) · 个人维护
 
 **ComfyUI 节点：通过 fal.ai API 调用 IC-Light V2 重打光**
 

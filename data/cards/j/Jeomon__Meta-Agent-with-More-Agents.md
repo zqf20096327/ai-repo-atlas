@@ -1,6 +1,6 @@
 # Jeomon/Meta-Agent-with-More-Agents
 
-⭐ 50 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/Jeomon/Meta-Agent-with-More-Agents) · 个人维护
+⭐ 49 · Jupyter Notebook · 推送 2026-12-04 · [GitHub](https://github.com/Jeomon/Meta-Agent-with-More-Agents) · 个人维护
 
 **多智能体任务编排框架：拆解复杂查询并分派给专职 agent**
 

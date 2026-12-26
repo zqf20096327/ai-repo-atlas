@@ -1,10 +1,10 @@
 # rcourtman/Pulse
 
-⭐ 7,407 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rcourtman/Pulse) · [官网](https://pulserelay.pro) · 个人维护
+⭐ 7,412 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rcourtman/Pulse) · [官网](https://pulserelay.pro) · 个人维护
 
-**自托管的 Proxmox/Docker/K8s 等基础设施监控告警面板**
+**自托管监控仪表盘：为 homelab/MSP 监控 Proxmox 等基础设施并告警**
 
-Go 编写的单体自托管监控与告警服务器：接入 Proxmox VE/PBS/PMG、Docker/Podman、Kubernetes、TrueNAS 与 Linux/Windows/macOS 主机，内置 SQLite 记录指标历史（CPU/内存/磁盘/网络），无需外部数据库；提供备份覆盖检查、Ping/TCP/HTTP/TLS 可用性探测，并经邮件、Discord、Slack、Telegram、webhook 等通道告警。可选启用 Pulse Patrol：用用户自备的 AI 提供商或本地模型定期巡检，pulse-mcp 供 Claude Code 等查询变更。开源 Community 版为 MIT，另有商业 Pro 与 MSP 版。
+用 Go + SolidJS 编写的自托管监控与告警仪表盘，通过只读 API token 或可选统一 agent 采集 Proxmox VE/PBS/PMG、Docker/Podman、Kubernetes、TrueNAS 及 Linux/Windows/macOS 主机的健康、备份、可用性与指标历史，内置 SQLite 无需外部数据库。告警经邮件、Discord、Slack、Telegram 等通道推送。可选 AI 功能（Pulse Patrol 与 pulse-mcp）使用用户自备的 AI provider 或本地模型。MIT 许可；Pro/MSP 为单独商业产品。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ Go 编写的单体自托管监控与告警服务器：接入 Proxmox VE/PBS/PMG�
 
 ## 能力要点
 
-- 单容器/单服务运行，内置 SQLite，无外部数据库，典型占用 200-250 MiB RAM
-- 监控 Proxmox VE/PBS/PMG、Docker/Podman、Kubernetes、TrueNAS 及三大桌面主机
-- 通过只读 API token 连接 Proxmox，多数场景无需安装主机 agent
-- 可选 Pulse Patrol AI 巡检与 pulse-mcp 服务器
+- 单容器/单服务运行，内置 SQLite，无外部数据库依赖
+- 备份覆盖检查：未保护虚拟机、过期备份、失败同步任务
+- 阈值与 Ping/TCP/UDP/HTTP(S)/TLS 到期检查，多种告警通道
+- 可选 Pulse Patrol 定时巡检与 pulse-mcp 供 Claude Code 等查询
 
 ## 适用场景
 
-- 集中监控家用实验室的多台 Proxmox 节点与容器
-- 检查虚拟机备份覆盖情况并在备份失败时收到告警
-- 为 MSP 场景按客户端隔离监控工作区
+- 集中监控家里 Proxmox 集群和虚拟机的资源与备份状态
+- 监控 Docker/Kubernetes 容器健康并在异常时收到通知
+- 托管服务商按客户端隔离监控多套基础设施
 
 ## 场景标签
 
- · 领域:运维/基础设施监控
+ · 领域:IT 基础设施监控
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d20d781df80a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `592ece4673a6` · [字段定义](../../DATASET.md)*

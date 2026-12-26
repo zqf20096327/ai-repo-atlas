@@ -1,6 +1,6 @@
 # saravananbass12-tech/AstraMind_AI_Full_Project
 
-⭐ 3 · Python · 推送 2026-12-24 · [GitHub](https://github.com/saravananbass12-tech/AstraMind_AI_Full_Project) · [官网](https://astramindaifullproject-4yxzs2ofddwsw4hgzqlape.streamlit.app/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **给研究人员用的 Gemini 驱动文档问答与论文探索助手**
 

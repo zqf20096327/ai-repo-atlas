@@ -1,10 +1,10 @@
 # Tencent-Hunyuan/UniRL
 
-⭐ 1,077 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护 · 中文 README
+⭐ 1,078 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Tencent-Hunyuan/UniRL) · [官网](https://unirl-project.github.io/unirl/) · 组织维护 · 中文 README
 
-**多模态模型统一强化学习后训练框架：生成-打分-更新-同步权重**
+**对多模态生成模型做 RL 后训练的统一框架**
 
-面向开发者与研究人员的多模态模型 RL 后训练框架，覆盖扩散模型、AR 模型、统一模型与世界模型。核心机制为单一 RL 循环（生成样本、打分、计算优势、更新策略、同步权重回 rollout worker），基于 Ray DevicePool、FSDP、Transfer Queue 与 LoRA/全量权重同步的分布式运行时；训练入口由 Hydra 配置驱动，模型与算法两个维度独立组合，支持 SFT、异步、agentic 训练模式。安装依赖需参照 INSTALL.md，README 未给出完整依赖清单。
+UniRL 提供一套 RL 后训练循环——生成样本、打分、计算优势、更新策略并回同步权重到 rollout worker——覆盖扩散、自回归与统一多模态模型家族。系统分层组合：训练入口加载 Hydra 配置并创建对应 trainer，协调可插拔的 rollout 引擎、算法、模型包与奖励服务，底层依赖 Ray DevicePool、FSDP、Transfer Queue 及 LoRA/全量权重同步。提供 SFT、agentic、异步训练等 8 条训练路径与逐步教程配方。依赖安装见 INSTALL.md。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 模型与算法两维独立组合，覆盖扩散/AR/统一/世界模型多类模型
-- 自研算法 Flow-DPPO、DRPO、CPPO 附教程与可运行 recipe
-- 8 种训练路径：Diffusion RL、AR RL、SFT、Agentic RL、异步等
-- 分布式运行时：Ray DevicePool、FSDP、Transfer Queue、LoRA/全量同步
+- 统一 RL 后训练循环覆盖扩散/AR/统一多模态模型
+- 团队提出 Flow-DPPO、DRPO、CPPO 三种算法并附教程
+- 8 条训练路径：Diffusion RL、AR RL、SFT、agentic、异步等
+- 多轮工具调用 agentic 工作流，奖励服务打分
 
 ## 适用场景
 
 - 对图像/视频扩散模型做 RL 后训练
-- 对 Qwen 等 LLM/VLM 运行 GRPO 类 token 级 RL
-- 训练多轮工具调用的 agentic RL 策略
-- 复现论文算法（Flow-DPPO/DRPO/CPPO）实验
+- 对 LLM/VLM 做 GRPO 类 token 级强化学习
+- 训练多轮工具调用的 agentic 模型
+- 异步重叠 rollout 与训练的多节点训练
 
 ## 场景标签
 
-`强化学习` `微调` `多模态` `图像生成` · 领域:内容生成
+ · 领域:AI 基础设施/模型训练
 
 ## 证据(README 行号)
 
 > L1: UniRL — A Reinforcement Learning Framework for Unified Multimodal Models
-> L25: UniRL applies one RL post-training loop — generate samples, score them, compute
-> L31: UniRL is a layered, composable system. Each **training entrypoint** loads a
+> L27: UniRL applies one RL post-training loop — generate samples, score them, compute
+> L33: UniRL is a layered, composable system. Each **training entrypoint** loads a
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `438222209475` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9426a31edb89` · [字段定义](../../DATASET.md)*

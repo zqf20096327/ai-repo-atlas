@@ -1,6 +1,6 @@
 # w-partners/Wbrowser
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-06 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
 
 **让 AI 助手驱动你已登录的 Chrome，跨平台 MCP 就绪**
 

@@ -1,6 +1,6 @@
 # icodehq/icode-dive
 
-⭐ 609 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
+⭐ 611 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/icodehq/icode-dive) · [官网](https://icodehq.github.io/icode-dive/) · 组织维护 · 中文 README
 
 **语音优先的桌面 computer-use 编排器，向编码代理递交确认后的提示**
 

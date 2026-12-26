@@ -1,6 +1,6 @@
 # fruggr/zendesk-mcp-server
 
-⭐ 17 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/fruggr/zendesk-mcp-server) · [官网](https://www.fruggr.io) · 组织维护
+⭐ 17 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fruggr/zendesk-mcp-server) · [官网](https://www.fruggr.io) · 组织维护
 
 **把 Zendesk 接入 AI 助手的 MCP 服务器：工单与帮助中心全流程**
 

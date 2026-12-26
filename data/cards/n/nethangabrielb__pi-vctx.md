@@ -1,6 +1,6 @@
 # nethangabrielb/pi-vctx
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nethangabrielb/pi-vctx) · [官网](https://www.npmjs.com/package/pi-vctx) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为 Pi/OMP 编码 agent 会话提供缓存安全的上下文折叠扩展**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

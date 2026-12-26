@@ -1,10 +1,10 @@
 # codelibs/fess
 
-⭐ 1,167 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护
+⭐ 1,167 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/codelibs/fess) · [官网](https://fess.codelibs.org) · 组织维护
 
-**自托管企业搜索服务器：抓取多源内容并提供 RAG 语义搜索**
+**自托管企业搜索服务器：爬取多源数据，提供全文/语义搜索与 RAG 问答**
 
-基于 OpenSearch 的自托管搜索服务器，内置爬虫收集网站、文件系统（SMB/FTP）、数据库与 SaaS 数据源，通过浏览器管理 UI 与 REST API 提供全文搜索，支持 20+ 语言分析。AI 功能（默认关闭、实验性）：基于搜索结果的 RAG 对话式回答与分块向量语义搜索；另提供面向 AI agent 的 MCP 服务器插件。部署提供 Docker Compose 脚本与 ZIP/DEB/RPM 包，ZIP 包需 Java 21；评估用 setup 脚本会关闭 OpenSearch 安全功能。
+基于 OpenSearch 构建的开源自托管搜索服务器，通过内置爬虫采集网站、文件系统（本地/SMB/FTP）、数据库与 SaaS 数据源，支持 Office/PDF 等多格式解析与 20+ 语言。检索通过 Web UI 与 REST API 交付，含分面、排序、建议与基于角色/权限的结果过滤。AI 功能（基于检索结果的 RAG 聊天回答、语义向量搜索）为实验性且默认关闭，需另行配置 LLM 提供商。提供 Docker、ZIP/RPM/DEB 包安装，需 Java 21 与独立部署的 OpenSearch。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 内置爬虫覆盖 web、文件系统、数据库及 19+ 数据源插件（S3/GCS、M365、Salesforce 等）
-- AI 搜索模式（RAG 聊天回答）与语义向量搜索，支持 Ollama/OpenAI/Gemini/Bedrock
-- 提供 MCP 服务器插件供 AI agent 调用
-- 基于角色的结果过滤、LDAP/SSO 认证、REST API
+- 内置爬虫覆盖网站、文件系统、数据库、云存储与 18+ 种数据源插件
+- REST API 与浏览器管理 UI，配置无需 OpenSearch 基础知识
+- AI 搜索模式：基于搜索结果的 RAG 聊天回答（实验性，默认关闭）
+- MCP server 插件供 AI agent 调用，支持 20+ 语言
 
 ## 适用场景
 
-- 为企业内网网站、文件服务器与数据库搭建统一搜索入口
-- 在自己的站点嵌入站内搜索
-- 对爬取的企业内容做 RAG 问答与语义搜索
-- 通过 MCP 让 AI agent 检索企业数据
+- 为企业内网网站、文件服务器和数据库搭建统一搜索入口
+- 在自有网站中嵌入站内搜索
+- 给搜索结果接上 LLM 生成聊天式回答
+- 通过 MCP 让 AI agent 查询企业内容
 
 ## 场景标签
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d9bc03e758aa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9b18e534287e` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # edi-cu/LeCat
 
-⭐ 8 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/edi-cu/LeCat) · [官网](https://edi-core.cv) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/edi-cu/LeCat) · [官网](https://edi-core.cv) · 个人维护
 
 **波斯语学习者的本地桌面 AI 学习助手：教材转对话/卡片/测验**
 

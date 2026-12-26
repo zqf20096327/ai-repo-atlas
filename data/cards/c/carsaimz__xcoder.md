@@ -1,6 +1,6 @@
 # carsaimz/xcoder
 
-⭐ 11 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/carsaimz/xcoder) · [官网](https://xcoderapp.vercel.app) · 个人维护
+⭐ 12 · JavaScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/carsaimz/xcoder) · [官网](https://xcoderapp.vercel.app) · 个人维护
 
 **面向 Android 的离线优先移动代码编辑器，内置 AI agent 与终端**
 

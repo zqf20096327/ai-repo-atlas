@@ -1,6 +1,6 @@
 # LingyunStudio/AgnesStudio
 
-⭐ 57 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/LingyunStudio/AgnesStudio) · 组织维护 · 中文 README
+⭐ 58 · Rust · MIT · 推送 2026-10-16 · [GitHub](https://github.com/LingyunStudio/AgnesStudio) · 组织维护 · 中文 README
 
 **Agnes 图像/视频生成模型的 Windows 桌面客户端**
 

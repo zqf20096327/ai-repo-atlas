@@ -1,6 +1,6 @@
 # pydantic/pydantic-ai
 
-⭐ 21,942 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
+⭐ 21,952 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pydantic/pydantic-ai) · [官网](https://pydantic.dev/pydantic-ai) · 组织维护
 
 **Python 类型安全 AI Agent SDK：构建与运行多模型 Agent**
 

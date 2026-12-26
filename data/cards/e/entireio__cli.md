@@ -1,6 +1,6 @@
 # entireio/cli
 
-⭐ 5,435 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/entireio/cli) · [官网](https://entire.io) · 组织维护
+⭐ 5,436 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/entireio/cli) · [官网](https://entire.io) · 组织维护
 
 **把 AI agent 会话随 Git 提交留存为可搜索记录的 CLI**
 

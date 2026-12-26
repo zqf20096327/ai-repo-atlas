@@ -1,6 +1,6 @@
 # littlejoely/omeety-terminal
 
-⭐ 21 · JavaScript · MIT · 推送 2026-08-22 · [GitHub](https://github.com/littlejoely/omeety-terminal) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/littlejoely/omeety-terminal) · 个人维护 · 中文 README
 
 **浏览器侧栏本地终端扩展：为 MCP CLI Agent 提供 41 个浏览器工具**
 

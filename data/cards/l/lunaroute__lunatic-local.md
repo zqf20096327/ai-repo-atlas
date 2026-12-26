@@ -1,6 +1,6 @@
 # lunaroute/lunatic-local
 
-⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
+⭐ 20 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/lunaroute/lunatic-local) · 组织维护
 
 **在本地硬件运行 agent 背后模型的推理服务器**
 

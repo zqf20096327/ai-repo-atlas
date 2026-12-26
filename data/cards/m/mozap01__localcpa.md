@@ -1,6 +1,6 @@
 # mozap01/localcpa
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mozap01/localcpa) · [官网](https://localcpa.app) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/mozap01/localcpa) · [官网](https://localcpa.app) · 个人维护
 
 **面向 CPA 的本地记账/工作底稿应用，可接 Claude 等 agent**
 

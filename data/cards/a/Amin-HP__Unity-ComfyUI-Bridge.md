@@ -1,6 +1,6 @@
 # Amin-HP/Unity-ComfyUI-Bridge
 
-⭐ 13 · C# · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Amin-HP/Unity-ComfyUI-Bridge) · 个人维护
+⭐ 14 · C# · MIT · 推送 2026-08-01 · [GitHub](https://github.com/Amin-HP/Unity-ComfyUI-Bridge) · 个人维护
 
 **Unity 与 ComfyUI 的运行时桥接插件：在游戏内生成图像/音频/3D 模型**
 

@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-xr
 
-⭐ 12 · HTML · NOASSERTION · 推送 2026-11-28 · [GitHub](https://github.com/wonseokjung/connect-ai-xr) · [官网](https://www.aicitybuilders.com/yahak/xr/) · 个人维护
+⭐ 12 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-xr) · [官网](https://www.aicitybuilders.com/yahak/xr/) · 个人维护
 
 **给编码 agent 安装技能，一句话生成可跑在 Meta Quest 上的 WebXR 应用**
 

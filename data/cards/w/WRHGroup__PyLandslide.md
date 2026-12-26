@@ -1,6 +1,6 @@
 # WRHGroup/PyLandslide
 
-⭐ 35 · Python · GPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/WRHGroup/PyLandslide) · [官网](https://WRHGroup.github.io/PyLandslide/) · 组织维护
+⭐ 36 · Python · GPL-3.0 · 推送 2026-10-02 · [GitHub](https://github.com/WRHGroup/PyLandslide) · [官网](https://WRHGroup.github.io/PyLandslide/) · 组织维护
 
 **滑坡易发性制图与不确定性分析的机器学习 Python 工具**
 

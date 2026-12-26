@@ -1,6 +1,6 @@
 # FlameskyDexive/XEngine
 
-⭐ 37 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FlameskyDexive/XEngine) · 个人维护 · 中文 README
+⭐ 37 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FlameskyDexive/XEngine) · 个人维护 · 中文 README
 
 **面向开发者与 AI Agent 的纯 C# 开源 2D/3D 游戏引擎**
 

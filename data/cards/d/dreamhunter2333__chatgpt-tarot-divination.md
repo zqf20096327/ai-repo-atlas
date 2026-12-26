@@ -1,10 +1,10 @@
 # dreamhunter2333/chatgpt-tarot-divination
 
-⭐ 1,060 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dreamhunter2333/chatgpt-tarot-divination) · [官网](https://divination.awsl.uk) · 个人维护 · 中文 README
+⭐ 1,061 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dreamhunter2333/chatgpt-tarot-divination) · [官网](https://divination.awsl.uk) · 个人维护 · 中文 README
 
-**面向个人用户的 AI 多术式占卜排盘平台**
+**面向占卜爱好者：调用大模型对 26 门占卜术排盘结果做 AI 解读**
 
-Web 与桌面客户端形态的 AI 占卜与排盘平台，覆盖塔罗牌、紫微斗数、生辰八字、奇门遁甲、邵子神数、梅花易数等 26 门占卜术。排盘在前端实时完成（如基于 iztro 排紫微命盘、78 张伟特塔罗真随机抽牌），解读交由上游 LLM 流式生成，支持多轮追问对话、三种解盘风格与签文长图分享，占卜记录本地典录并支持 JSON 导入导出。提供 Vercel 一键部署、Docker、桌面客户端与本地源码四种部署方式，需自配 OpenAI 兼容 API Key。
+基于 React 前端 + FastAPI 后端的 AI 占卜排盘平台，覆盖紫微斗数、西方星盘、生辰八字、奇门遁甲、塔罗、六爻、人类图等 26 门占卜术：排盘在前端实时计算（如 iztro、lunar-javascript），解盘交由大模型流式输出，支持多轮追问、简繁英三语切换、四套主题与签文长图/海报分享。上游 API 原生兼容 OpenAI chat/responses 与 Anthropic messages 三种接口。提供 Vercel 部署、桌面客户端、Docker 与本地源码四种部署方式。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Web 与桌面客户端形态的 AI 占卜与排盘平台，覆盖塔罗牌、紫
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 26 门占卜术排盘，含紫微斗数十二宫星盘、四柱八字、奇门遁甲九宫等
-- 三种上游接口协议兼容：OpenAI chat/responses 与 Anthropic messages
-- 多轮追问 Chat 模式、流式 Markdown 渲染与前端 Canvas 签文长图分享
-- Vercel 一键部署、Docker、桌面客户端、本地源码四种部署方式
+- 26 门占卜术的前端实时排盘与 AI 流式解盘
+- 兼容 OpenAI /chat/completions、/responses 与 Anthropic /messages 三种接口协议
+- 简/繁/英三语与四套主题，解盘风格三种可选
+- 纯前端生成签文长图与 3:4 社交海报分享图
 
 ## 适用场景
 
-- 抽塔罗牌或求签后与 AI 多轮追问解读
-- 排紫微斗数、八字命盘并获得 AI 流式解盘
-- 给宝宝起名或对姓名做评分分析
-- 生成签文长图分享到微信
+- 排一个紫微斗数或八字命盘并让 AI 流式解读
+- 抽塔罗牌后通过多轮追问深入解牌
+- 部署到 Vercel 自建一个多术数占卜站点
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3: **融汇东西方 26 门传统与现代占卜术的 AI 占卜与精准排盘平台**
-> L58: |**紫微斗数**|基于 `iztro` 实时排布传统 4×4 十二宫星盘（主辅星、庙旺平陷、禄权科忌四化），点击宫位高亮三方四正，并将精准命盘交由 AI 流式解盘|
-> L83: - **多协议上游 API 支持**：原生兼容三种接口风格，支持服务端 `.env` 默认配置与前端「API 设置」自定义覆盖：
+> L82:  - `chat`：OpenAI `/v1/chat/completions`
+> L84:  - `messages`：Anthropic / Claude 兼容 `/v1/messages`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2dd6be043194` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `feb7659f892f` · [字段定义](../../DATASET.md)*

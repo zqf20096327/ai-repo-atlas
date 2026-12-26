@@ -1,6 +1,6 @@
 # app-vitals/shipwright
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/app-vitals/shipwright) · [官网](https://shipwrightharness.com) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/app-vitals/shipwright) · [官网](https://shipwrightharness.com) · 组织维护
 
 **为 Claude Code 提供自主编码流水线的开源插件与云端 agent**
 

@@ -1,6 +1,6 @@
 # Vinist123/zhuling
 
-⭐ 55 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
+⭐ 75 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Vinist123/zhuling) · [官网](https://blog.csdn.net/vinist/article/details/163280950) · 个人维护 · 中文 README
 
 **Java 开发者的零配置 AI Agent 开发框架：一份 YAML 启动 Agent**
 

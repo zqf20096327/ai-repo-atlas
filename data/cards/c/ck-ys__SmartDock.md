@@ -1,6 +1,6 @@
 # ck-ys/SmartDock
 
-⭐ 341 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ck-ys/SmartDock) · 组织维护 · 中文 README
+⭐ 341 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ck-ys/SmartDock) · 组织维护 · 中文 README
 
 **开源智能体工作台：对话中查数据、走业务流程、跑技能**
 

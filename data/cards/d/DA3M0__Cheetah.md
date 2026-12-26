@@ -1,6 +1,6 @@
 # DA3M0/Cheetah
 
-⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
+⭐ 66 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DA3M0/Cheetah) · 个人维护
 
 **本地 LLM 推理引擎与 OpenAI 兼容 API 网关，面向 agent 与边缘场景**
 

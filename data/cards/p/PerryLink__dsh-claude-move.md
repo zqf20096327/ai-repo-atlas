@@ -1,6 +1,6 @@
 # PerryLink/dsh-claude-move
 
-⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
+⭐ 37 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-claude-move) · [官网](https://www.npmjs.com/package/dsh-claude-move) · 组织维护 · 中文 README
 
 **将四个 AI 代理的历史会话批量迁移进 DeepSeek Harness 的插件**
 

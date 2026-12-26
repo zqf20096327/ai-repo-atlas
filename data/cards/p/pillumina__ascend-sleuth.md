@@ -1,6 +1,6 @@
 # pillumina/ascend-sleuth
 
-⭐ 60 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/pillumina/ascend-sleuth) · [官网](https://pillumina.github.io/ascend-sleuth/) · 组织维护 · 中文 README
+⭐ 71 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pillumina/ascend-sleuth) · [官网](https://pillumina.github.io/ascend-sleuth/) · 组织维护 · 中文 README
 
 **昇腾 NPU 训练/推理故障诊断知识库，供 agent 按症状检索定位根因**
 

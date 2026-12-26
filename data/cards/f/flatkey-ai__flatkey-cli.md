@@ -1,6 +1,6 @@
 # flatkey-ai/flatkey-cli
 
-⭐ 783 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
+⭐ 783 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/flatkey-ai/flatkey-cli) · [官网](https://flatkey.ai/?utm_source=github&utm_medium=repo_homepage&utm_campaign=flatkey_cli) · 组织维护 · 中文 README
 
 **面向媒体团队与 AI Agent 的多模态生成 CLI，统一信用额度**
 

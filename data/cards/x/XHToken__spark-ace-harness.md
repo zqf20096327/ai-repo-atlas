@@ -1,6 +1,6 @@
 # XHToken/spark-ace-harness
 
-⭐ 177 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
+⭐ 191 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/XHToken/spark-ace-harness) · 个人维护 · 中文 README
 
 **面向 1.7B 本地模型的边缘端 agent 运行时与办公基准**
 

@@ -1,6 +1,6 @@
 # ai-guard-dev/eslint-plugin-ai-guard
 
-⭐ 21 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 个人维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai-guard-dev/eslint-plugin-ai-guard) · [官网](https://getaiguard.dev) · 个人维护
 
 **面向 AI 辅助 JS/TS 代码的确定性 ESLint 守护插件与 CI 门禁**
 

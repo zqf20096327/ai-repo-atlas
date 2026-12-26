@@ -1,10 +1,10 @@
 # modelscope/FunASR
 
-⭐ 21,413 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/modelscope/FunASR) · [官网](https://www.funasr.com/) · 组织维护 · 中文 README
+⭐ 21,471 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/modelscope/FunASR) · [官网](https://www.funasr.com/) · 组织维护 · 中文 README
 
-**面向开发者的开源语音识别工具包：训练、推理与流式部署**
+**面向开发者的开源语音识别工具包，覆盖训练、推理与流式部署**
 
-FunASR 是一个语音识别工具包，覆盖离线与流式 ASR、VAD、标点、说话人分离、情感与音频事件识别等任务，通过 AutoModel 接口组合 checkpoint 与运行时。提供 PyPI 安装、CLI、OpenAI 兼容 HTTP 服务、MCP Server、vLLM 批量推理，以及 llama.cpp/GGUF 的 CPU/边缘单二进制运行方式。模型许可与工具包的 MIT 许可分离；语言覆盖因 checkpoint 而异。
+FunASR 是一个语音识别工具包，支持离线、流式与边缘部署，任务覆盖 ASR、VAD、标点、说话人分离、情感与音频事件识别。采用「任务/检查点/运行时分离」的架构：通过 AutoModel 加载 Model Zoo 中的检查点（如 SenseVoiceSmall、Paraformer、Fun-ASR-Nano），并可经 vLLM 批量加速、GGUF 单二进制运行、Docker 流式服务或 OpenAI 兼容 API/MCP Server 对外提供。工具包为 MIT 许可，模型检查点许可各自独立。
 
 ## 筛选速览
 
@@ -27,26 +27,27 @@ FunASR 是一个语音识别工具包，覆盖离线与流式 ASR、VAD、标点
 
 ## 能力要点
 
-- AutoModel 组合任务、checkpoint 与运行时（ASR/VAD/标点/说话人/情感）
-- OpenAI 兼容 API 服务与 MCP Server（Claude/Cursor、LangChain/Dify/AutoGen）
-- vLLM 批量推理与 GPU serving 路径
-- llama.cpp/GGUF 单二进制 CPU/边缘运行，内置 FSMN-VAD
+- Python AutoModel 一条管线组合 VAD+ASR+标点+说话人聚类
+- vLLM 批量加速与 llama.cpp/GGUF 无 Python 边缘运行时
+- OpenAI 兼容 API、MCP Server 及 Docker 流式服务多种部署形态
+- Model Zoo 覆盖中/英/日等及 31 语种检查点与情感/事件模型
 
 ## 适用场景
 
-- 批量转录中文或多语言音频文件
-- 部署流式实时转写服务
-- 在无 GPU 的边缘设备上离线运行语音识别
-- 为语音 Agent 提供转录后端接口
+- 把中文/多语种录音批量转写成带时间戳的文本
+- 部署流式实时转写服务供业务调用
+- 在 CPU/边缘设备上以单二进制离线跑语音识别
+- 为 Claude/Cursor 等 agent 提供 MCP 语音识别工具
 
 ## 场景标签
 
-`语音识别` · 领域:感知与多模态
+`语音识别` `推理引擎` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5:  Open-source speech recognition toolkit for offline, streaming and edge deployment.
-> L64: result = model.generate(input="https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/asr_example_zh
+> L118: FunASR is a toolkit: choose the task, checkpoint, and runtime separately.
+> L124: |File transcription with emotion/event tags|SenseVoiceSmall|Python `AutoModel`, CPU or GPU|Five-language checkpoin
 
 ## 星数曲线
 
@@ -62,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `983de2e37f83` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `77c7a17b1c4d` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mugar123/papertok
 
-⭐ 148 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
+⭐ 148 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mugar123/papertok) · [官网](https://papertok.app) · 个人维护
 
 **面向科研人员的个性化论文推荐与阅读流应用**
 

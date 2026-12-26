@@ -1,6 +1,6 @@
 # aetox-skills/senior-architect-agent
 
-⭐ 26 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/aetox-skills/senior-architect-agent) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-07-20 · [GitHub](https://github.com/aetox-skills/senior-architect-agent) · 个人维护
 
 **让 AI agent 执行既有系统架构勘察的技能（skill）**
 

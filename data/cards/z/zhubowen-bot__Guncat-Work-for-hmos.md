@@ -1,6 +1,6 @@
 # zhubowen-bot/Guncat-Work-for-hmos
 
-⭐ 25 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zhubowen-bot/Guncat-Work-for-hmos) · [官网](https://appgallery.huawei.com/apptest/955nTWBlvx0) · 个人维护 · 中文 README
+⭐ 25 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zhubowen-bot/Guncat-Work-for-hmos) · [官网](https://appgallery.huawei.com/apptest/955nTWBlvx0) · 个人维护 · 中文 README
 
 **鸿蒙手机上的端侧 AI 工作台：Agent Loop 加 shell/Python 沙箱**
 

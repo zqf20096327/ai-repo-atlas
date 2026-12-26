@@ -1,6 +1,6 @@
 # Luisliuu/DeepSnooker
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Luisliuu/DeepSnooker) · [官网](https://direct.deepsnookerstudio.com/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向斯诺克爱好者的 3D 模拟器：人机对战、训练与复盘**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

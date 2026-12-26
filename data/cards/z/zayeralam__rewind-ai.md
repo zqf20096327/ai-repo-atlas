@@ -1,6 +1,6 @@
 # zayeralam/rewind-ai
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zayeralam/rewind-ai) · [官网](https://zayeralam.github.io/rewind-ai/) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zayeralam/rewind-ai) · [官网](https://zayeralam.github.io/rewind-ai/) · 个人维护
 
 **给 Python AI agent 提供确定性回放调试与低延迟护栏**
 

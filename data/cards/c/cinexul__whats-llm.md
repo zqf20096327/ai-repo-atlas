@@ -1,6 +1,6 @@
 # cinexul/whats-llm
 
-⭐ 18 · Svelte · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cinexul/whats-llm) · 个人维护 · 中文 README
+⭐ 19 · Svelte · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cinexul/whats-llm) · 个人维护 · 中文 README
 
 **面向零基础读者的 LLM 三语入门书，附离线阅读应用**
 

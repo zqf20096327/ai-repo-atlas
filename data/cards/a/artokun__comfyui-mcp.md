@@ -1,10 +1,10 @@
 # artokun/comfyui-mcp
 
-⭐ 1,041 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 个人维护
+⭐ 1,042 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/artokun/comfyui-mcp) · [官网](https://comfyui-mcp.artokun.io/docs) · 组织维护 · 中文 README
 
-**用任意 LLM 驱动 ComfyUI 生成图像/视频/音频的 MCP 服务器与侧边栏 Agent**
+**为 ComfyUI 接入任意 LLM 的 MCP 服务器与侧边栏 Agent**
 
-为 ComfyUI 提供的 MCP 服务器加侧边栏 Agent 面板：通过 38 个 MCP 工具与 42 个 AI 技能，让 LLM 读取本地已装节点、编写并运行工作流、按自然语言编辑实时图、管理模型与自定义节点，覆盖图像/视频/音频生成。可接入 Claude、ChatGPT、Gemini、Ollama 本地模型或 OpenAI 兼容端点，支持本地、LAN、VPS、Comfy Cloud 四种部署，内置 LLM Arena 对模型在 ComfyUI 任务上打分，VRAM watchdog 在执行前检查显存。
+为 ComfyUI 提供 MCP 服务器与侧边栏 Agent 面板：读取本地已装模型与节点，在画布上逐节点生成/编辑工作流，执行图像、视频、音频生成，并管理模型与自定义节点。可用 Claude/ChatGPT/Gemini 订阅、Ollama 本地模型或任一 OpenAI 兼容 API key 驱动；内置 38 个 MCP 工具、42 个 AI skills、56 个安装包、12 条 slash 命令、4 个自治 agent，并提供 LLM Arena 对各模型在 ComfyUI 任务上打分。以桌面应用或 npx 运行，需 ComfyUI 先行启动。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 38 个 MCP 工具、42 个 AI 技能、56 个安装包、12 个斜杠命令
-- 支持 Claude/ChatGPT/Gemini/Ollama 本地模型及 OpenAI 兼容端点
-- 内置 4 个自治 Agent（探索/调试/优化/研究节点包）
-- --tunnel 一键生成带认证的远程 HTTP 端点
+- 38 个 MCP 工具与 42 个模型族 skill（Flux/WAN/LTX/Qwen/ERNIE 等）
+- 自然语言实时编辑已打开的 ComfyUI 工作流，变更可保留/回滚
+- 支持订阅计划免 API key，或 Ollama/任一 OpenAI 兼容端点
+- --tunnel 一键起认证 HTTP 服务器供 Claude Desktop 等远程客户端连接
 
 ## 适用场景
 
-- 用自然语言让 Agent 帮我搭 ComfyUI 工作流并出图
-- 在订阅账号上跑 Claude/ChatGPT，不用单独买 API key
-- 完全离线用本地模型驱动 ComfyUI 生成
-- 自动诊断工作流失败原因并给出修复建议
+- 在 ComfyUI 侧边栏用对话生成图像/视频并自动搭建工作流
+- 在 Claude Code 等客户端里通过 MCP 工具批量调参出图
+- 用安装包一键部署 WAN/Qwen/Z-Image 等模型+节点+工作流组合
 
 ## 场景标签
 
-`图像生成` `视频生成` `AI 助手` · 领域:对话与助手
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L12: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
-> L33: > An autonomous AI agent in your ComfyUI sidebar, running **on Claude, ChatGPT, Gemini, or ANY local/hosted LLM** (
-> L67: **More than a bridge.** Most ComfyUI MCP servers are thin connectors. They forward a prompt and hand back an image.
+> L16: **The local-first, agent-native control plane for ComfyUI.** An MCP server plus a live sidebar agent that generates
+> L96: **What it does.** `comfyui-mcp` authors and edits the graph node by node, runs and iterates on workflows, manages m
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `efcd4fef925e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc9911c0e9df` · [字段定义](../../DATASET.md)*

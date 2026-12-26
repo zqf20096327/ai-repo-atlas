@@ -1,6 +1,6 @@
 # node-llm/node-llm
 
-⭐ 42 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
+⭐ 42 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/node-llm/node-llm) · [官网](https://nodellm.dev) · 组织维护
 
 **面向 Node.js 后端开发者的多供应商 LLM 统一接入运行时**
 

@@ -1,6 +1,6 @@
 # crit-labs/crit
 
-⭐ 60 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
+⭐ 60 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/crit-labs/crit) · [官网](https://crit-hub.dev) · 组织维护
 
 **给开发者的 agentic 工具包：配合编码代理构建与优化定制 LLM 推理引擎**
 

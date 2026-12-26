@@ -1,10 +1,10 @@
 # RustingStudio/RustingStrata
 
-⭐ 1,273 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
+⭐ 1,292 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/RustingStudio/RustingStrata) · 组织维护
 
-**为本地跑超 VRAM 容量 GGUF MoE 模型的纯 Rust 推理引擎**
+**面向本地用户的纯 Rust GGUF 推理引擎，MoE 超显存也可跑**
 
-纯 Rust 编写的 GGUF 推理引擎，面向放不进显存的 MoE 模型：放不下的专家在 CPU 上与 GPU 计算并行执行。支持 CUDA/Vulkan/HIP 后端，无 C++ 构建步骤、不依赖 ggml。内置聊天页面、OpenAI 兼容服务器与 Anthropic API，支持批量并行解码、MTP draft、LoRA、图像输入、提示缓存与模型校准。提供 Windows/Linux 安装脚本、发布二进制与 AUR 包，模型可从 Hugging Face 下载。
+纯 Rust 编写的 GGUF 推理引擎，针对放不进显存的 MoE 模型：装不下的专家在 CPU 上与 GPU 计算并行执行。支持 CUDA、Vulkan 与实验性 HIP 后端，无 C++ 构建步骤、不依赖 ggml；内置聊天页面、OpenAI 兼容服务器与多请求批量解码（serve --parallel）。Windows/Linux 提供一键安装脚本与发布版二进制，另有 AUR 包与 rustingstrata update 自更新机制。BENCHMARKS 文档给出与 llama.cpp 的对比数据。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- MoE 专家跨 GPU/CPU 分层执行，运行超出 VRAM 的模型
+- MoE 专家超显存部分在 CPU 与 GPU 并行执行
 - CUDA/Vulkan/HIP 三后端，无 C++ 构建步骤、无 ggml
-- OpenAI 兼容服务器与内置聊天页面，支持 --parallel 批量解码
-- 提供 MTP draft、LoRA、图像输入与 calibrate 校准流程
+- OpenAI 兼容服务器与内置聊天页面，可从 Hugging Face 下载模型
+- serve --parallel 单批合并多请求解码
 
 ## 适用场景
 
-- 在 12 GB 显卡上本地运行 25 GB 以上的 Qwen/DeepSeek MoE 模型
-- 给 Open WebUI、Jan、SillyTavern 等应用提供本地 OpenAI 兼容接口
-- 多人同时使用时批量解码提升总吞吐
-- 在 AMD ROCm 或 Intel Arc 显卡上运行 GGUF 模型
+- 在 12 GB 显卡上运行超出显存容量的 MoE 模型
+- 为 Open WebUI、Jan、SillyTavern 等应用提供本地推理端点
+- 单人开发机上同时服务多路流式聊天请求
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L5: RustingStrata is a pure-Rust inference engine for GGUF models, built for MoE models that do not fit in VRAM. Experts
 > L7: step and no ggml, and it has a chat page and an OpenAI-compatible server.
-> L125: Any app that takes an OpenAI-compatible address can use `http://127.0.0.1:8080/v1` (Open WebUI, Jan, SillyTavern,
+> L121: Run `rustingstrata` with no arguments, or double-click `rustingstrata.exe` on Windows. It starts a server on
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `12c7b221de85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8a2d073463ed` · [字段定义](../../DATASET.md)*

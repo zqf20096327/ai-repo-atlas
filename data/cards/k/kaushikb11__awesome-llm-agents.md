@@ -1,6 +1,6 @@
 # kaushikb11/awesome-llm-agents
 
-⭐ 1,641 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
+⭐ 1,642 · Python · CC0-1.0 · 推送 2026-12-20 · [GitHub](https://github.com/kaushikb11/awesome-llm-agents) · 个人维护
 
 **为构建 LLM agents 的开发者整理的开源框架清单**
 

@@ -1,6 +1,6 @@
 # vixhal-baraiya/microgpt-blood
 
-⭐ 97 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
+⭐ 116 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vixhal-baraiya/microgpt-blood) · 个人维护
 
 **纯 Blood 语言零依赖实现的字符级 GPT 训练与生成**
 

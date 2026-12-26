@@ -1,6 +1,6 @@
 # ryph-hq/ryph
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ryph-hq/ryph) · [官网](https://ryph.ai) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ryph-hq/ryph) · [官网](https://ryph.ai) · 组织维护
 
 **团队自托管的编码 agent 编排平台：告警响应、聊天协作、PR 交付**
 

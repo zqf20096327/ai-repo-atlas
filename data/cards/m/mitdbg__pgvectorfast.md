@@ -1,6 +1,6 @@
 # mitdbg/pgvectorfast
 
-⭐ 30 · C · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mitdbg/pgvectorfast) · 组织维护
+⭐ 30 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mitdbg/pgvectorfast) · [官网](https://mitdbg.github.io/pgvectorfast/) · 组织维护
 
 **为 Postgres 向量搜索提速的 pgvector 增强扩展**
 

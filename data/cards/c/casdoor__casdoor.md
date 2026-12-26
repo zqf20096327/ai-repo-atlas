@@ -1,6 +1,6 @@
 # casdoor/casdoor
 
-⭐ 15,169 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/casdoor/casdoor) · [官网](https://casdoor.ai) · 组织维护
+⭐ 15,172 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/casdoor/casdoor) · [官网](https://casdoor.ai) · 组织维护
 
 **自托管 IAM 认证服务器，含 MCP 网关与 Web UI**
 

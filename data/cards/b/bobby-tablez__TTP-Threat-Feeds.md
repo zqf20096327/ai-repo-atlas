@@ -1,6 +1,6 @@
 # bobby-tablez/TTP-Threat-Feeds
 
-⭐ 77 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/bobby-tablez/TTP-Threat-Feeds) · 个人维护
+⭐ 78 · Python · MIT · 推送 2026-06-17 · [GitHub](https://github.com/bobby-tablez/TTP-Threat-Feeds) · 个人维护
 
 **AI 驱动的威胁情报源生成器：从安全研究文章提取 TTP 与 IOC**
 

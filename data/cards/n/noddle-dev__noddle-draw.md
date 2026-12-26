@@ -1,6 +1,6 @@
 # noddle-dev/noddle-draw
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noddle-dev/noddle-draw) · [官网](https://draw.noddle.dev) · 组织维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/noddle-dev/noddle-draw) · [官网](https://draw.noddle.dev) · 组织维护
 
 **免登录在线协作图表白板，AI 协同编辑（自带 API key）**
 

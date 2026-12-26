@@ -1,6 +1,6 @@
 # Ludo-AI/ludo-cli
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ludo-AI/ludo-cli) · [官网](https://ludo.ai/developers/cli) · 组织维护
+⭐ 21 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Ludo-AI/ludo-cli) · [官网](https://ludo.ai/developers/cli) · 组织维护
 
 **给游戏开发者与编程代理的 AI 游戏资产生成 CLI**
 

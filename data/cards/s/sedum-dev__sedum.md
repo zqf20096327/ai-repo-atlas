@@ -1,6 +1,6 @@
 # sedum-dev/sedum
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sedum-dev/sedum) · [官网](https://sedum.dev) · 组织维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/sedum-dev/sedum) · [官网](https://sedum.dev) · 组织维护
 
 **面向开发者的英文自然语言浏览器 e2e 测试 CLI**
 

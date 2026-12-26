@@ -1,6 +1,6 @@
 # BBAIGC/BBTV-AI-Canvas
 
-⭐ 37 · 推送 2026-12-25 · [GitHub](https://github.com/BBAIGC/BBTV-AI-Canvas) · [官网](https://bbtv.ainivox.cn/) · 组织维护 · 中文 README
+⭐ 40 · 推送 2026-12-26 · [GitHub](https://github.com/BBAIGC/BBTV-AI-Canvas) · [官网](https://bbtv.ainivox.cn/) · 组织维护 · 中文 README
 
 **给 Windows 创作者的本地 AI 无限画布：图片视频生成与智能体控制**
 

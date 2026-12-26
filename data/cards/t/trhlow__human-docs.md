@@ -1,6 +1,6 @@
 # trhlow/human-docs
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/trhlow/human-docs) · 个人维护
 
 **让 AI agent 写出人味越南语文本并按规范排 Word 文档的技能包**
 

@@ -1,6 +1,6 @@
 # domrockt/dsv41-sm80-hostkv
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/domrockt/dsv41-sm80-hostkv) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/domrockt/dsv41-sm80-hostkv) · 个人维护
 
 **在 4×80GB SM80 GPU 上以主机内存 KV 池运行 DeepSeek-V4.1-Flash 的 vLLM 补丁集**
 

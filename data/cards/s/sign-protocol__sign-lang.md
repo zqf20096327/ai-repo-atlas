@@ -1,6 +1,6 @@
 # sign-protocol/sign-lang
 
-⭐ 23 · JavaScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/sign-protocol/sign-lang) · [官网](https://sign-protocol.github.io/sign-lang/) · 组织维护
+⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-11-20 · [GitHub](https://github.com/sign-protocol/sign-lang) · [官网](https://sign-protocol.github.io/sign-lang/) · 组织维护
 
 **面向 agent 的知识交付规范：编制索引与按需取用的知识文件**
 

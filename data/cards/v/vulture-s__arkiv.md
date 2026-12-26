@@ -1,6 +1,6 @@
 # vulture-s/arkiv
 
-⭐ 87 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
+⭐ 87 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/vulture-s/arkiv) · [官网](https://vulture-s.github.io/arkiv/) · 个人维护 · 中文 README
 
 **本地优先的媒体素材管理器，供 DIT 用 AI 语义搜索素材**
 

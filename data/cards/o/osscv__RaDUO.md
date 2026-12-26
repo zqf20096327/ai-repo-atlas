@@ -1,6 +1,6 @@
 # osscv/RaDUO
 
-⭐ 10 · Python · 推送 2026-12-25 · [GitHub](https://github.com/osscv/RaDUO) · [官网](https://www.dkly.net/projects/9) · 个人维护
+⭐ 10 · Python · 推送 2026-12-26 · [GitHub](https://github.com/osscv/RaDUO) · [官网](https://www.dkly.net/projects/9) · 个人维护
 
 **把电台直播转成多语言 STT 数据集的工具，供 ASR 研究用**
 

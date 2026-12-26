@@ -1,6 +1,6 @@
 # gusnion/WaifuStudio
 
-⭐ 153 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
+⭐ 154 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/gusnion/WaifuStudio) · [官网](https://www.patreon.com/gusnon) · 个人维护
 
 **动漫创作工作室：本地/私有云 GPU 生成图像、角色、音视频**
 

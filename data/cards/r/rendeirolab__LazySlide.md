@@ -1,6 +1,6 @@
 # rendeirolab/LazySlide
 
-⭐ 343 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rendeirolab/LazySlide) · [官网](https://lazyslide.rtfd.io/) · 组织维护
+⭐ 344 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rendeirolab/LazySlide) · [官网](https://lazyslide.rtfd.io/) · 组织维护
 
 **数字病理 WSI 分析 Python 框架：从切片到特征与预测**
 

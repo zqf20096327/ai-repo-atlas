@@ -1,6 +1,6 @@
 # molbal/ComfyUI-PixelGridHelpers
 
-⭐ 11 · Python · 推送 2026-12-24 · [GitHub](https://github.com/molbal/ComfyUI-PixelGridHelpers) · [官网](https://registry.comfy.org/publishers/molbal/nodes/comfyui-pixelgrid-helpers) · 个人维护
+⭐ 11 · Python · 推送 2026-12-26 · [GitHub](https://github.com/molbal/ComfyUI-PixelGridHelpers) · [官网](https://registry.comfy.org/publishers/molbal/nodes/comfyui-pixelgrid-helpers) · 个人维护
 
 **ComfyUI 像素画生成与处理的自定义节点套件**
 

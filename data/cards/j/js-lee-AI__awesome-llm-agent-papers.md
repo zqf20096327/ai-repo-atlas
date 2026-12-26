@@ -1,6 +1,6 @@
 # js-lee-AI/awesome-llm-agent-papers
 
-⭐ 126 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
+⭐ 126 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/js-lee-AI/awesome-llm-agent-papers) · 个人维护 · 中文 README
 
 **LLM 智能体论文策展清单：规划、记忆、工具、多智能体**
 

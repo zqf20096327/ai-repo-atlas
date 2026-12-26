@@ -1,10 +1,10 @@
 # gmidave/ai-motion-studio
 
-⭐ 590 · Shell · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
+⭐ 627 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/gmidave/ai-motion-studio) · [官网](https://x.com/GMIDave) · 个人维护
 
-**为编程 Agent 提供 38 个开源动效/3D/音频工具的统一控制面**
+**为编码代理装配 38 个动效/3D/视频/音频开源工具的控制面板**
 
-该仓库本身不内置引擎，而是为 Codex、Claude Code、Cursor 等编程 Agent 提供一套管理 38 个开源工具的配置层：包含 AGENTS.md/CLAUDE.md 路由规则、6 个技能包、模块化安装器（8 个 profile，可从 3 个核心工具起步）、入门模板与后期流水线脚本。上游工具均从官方源安装而非打包进仓库。仓库自身 MIT 许可，但多个上游工具带非商业或地区限制条款，README 单列商业使用警告。
+以配置与脚本形态存在的工具集：通过 AGENTS.md/CLAUDE.md 路由规则、6 个 skills、模块化安装脚本（8 个 profile，从 3 个核心工具到全量 38 个）、启动模板与流水线脚本，把动效、3D/CAD、AI 视频、Gaussian Splatting、剪辑、字幕、语音等开源工具接入 Codex/Claude Code/Cursor 等编码代理。本仓库脚本为 MIT 许可，上游 38 个工具从官方来源安装、不打包进仓库，README 提示其中多项含非商业或地区限制许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- AGENTS.md/CLAUDE.md Agent 路由规则，按镜头选择引擎
-- 模块化安装器提供 8 个 profile，核心 3 件起步
-- 覆盖动效、3D/CAD、AI 视频、高斯泼溅、剪辑与语音音频 38 个工具
-- Blender MCP 配置支持提示词驱动的建模与渲染
+- AGENTS.md/CLAUDE.md 代理路由规则按镜头选择引擎
+- 模块化安装脚本含 8 个 profile（core/motion/3d/ai-3d/ai-video/editing/audio/all）
+- 38 个上游工具从官方源安装，仓库不打包（never vendored）
+- 含 Blender MCP 配置支持提示词驱动的 3D 建模与渲染
 
 ## 适用场景
 
-- 让编程 Agent 按项目需求自动挑选合适的视频/3D/音频引擎
-- 从少量核心工具起步逐步搭建动效制作流水线
-- 集中查看 38 个工具的许可证与商业使用限制
+- 让编码代理生成动效视频（Remotion/Manim/HyperFrames）
+- 为代理接入本地 AI 视频与图像转 3D 生成工具链
+- 搭建自动字幕、抠图、母带等视频后期流水线
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: Instead of vendoring 38 conflicting, multi-gigabyte repositories (Node, Python, C/C++, Rust, Electron, CUDA, and mix
 > L11: - **Agent routing rules** (`AGENTS.md` + `CLAUDE.md`) so your agent picks the right engine for every shot.
-> L12: - **6 standalone skills** (`skills/`) covering motion graphics, 3D/CAD, AI video & Gaussian splatting, editing/expo
+> L53: All 38 unique open-source repositories across motion graphics, 3D/CAD, AI video, splatting, editing, and audio. Ful
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `026dd67a4bb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `246cdcb38046` · [字段定义](../../DATASET.md)*

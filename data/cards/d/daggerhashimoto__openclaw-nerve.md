@@ -1,10 +1,10 @@
 # daggerhashimoto/openclaw-nerve
 
-⭐ 876 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
+⭐ 876 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/daggerhashimoto/openclaw-nerve) · [官网](https://nerve.zone) · 个人维护
 
-**OpenClaw 的浏览器控制台：语音、看板、会话与用量统一管理**
+**OpenClaw 的自托管 Web 控制台：语音、看板与运行监控**
 
-面向 OpenClaw 用户的实时 Web 控制台，位于 OpenClaw Gateway 之前，提供多 agent 车队管理、会话树、看板任务委派、工作区文件浏览与编辑、cron 调度、语音输入（本地 Whisper 转写）与多 TTS、图表/地图/数学等富媒体渲染，以及 token 用量与成本观测。前端 React 19 + Vite，后端 Hono on Node.js。需要 Node.js 22+、git 与 openclaw CLI 及一个 OpenClaw 网关，支持本地/混合/云/Tailscale 部署，默认绑定 127.0.0.1 并提供密码认证。
+以 Web 界面形式运行在 OpenClaw 网关前端的控制面板，本地或云端自托管部署。功能覆盖多 Agent 的统一控制面：会话树与子 Agent 检查、看板任务委派与审批流、cron 调度、工作区文件浏览与在线编辑、推到说话/唤醒词/本地 Whisper 转写与多 TTS 的语音交互，以及 token 用量、成本与上下文压力的可视化。前端 React 19，后端 Hono on Node.js，默认绑定 127.0.0.1，可启用密码认证后对外暴露。依赖 Node.js 22+、git 与 openclaw CLI 及一个 OpenClaw 网关。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 多 agent 控制平面：每 agent 独立工作区、记忆、身份与技能
-- 语音：push-to-talk、唤醒词、本地 Whisper 转写、多 TTS 提供商
-- 看板任务流与提案审批、cron 运行以独立会话呈现
-- token 用量、成本与上下文压力观测，含 Claude Code 与 Codex 计划限额
+- 多 Agent 单一控制面：工作区、子 Agent、记忆与技能按 Agent 隔离
+- 语音输入：本地 Whisper 转写、唤醒词、多语言停止短语、四种 TTS 提供方
+- 看板工作流：任务委派、提案收件箱、审批/退回评审循环
+- 可观测性：token 用量、成本、上下文压力与 Claude Code/Codex 计划限额
 
 ## 适用场景
 
-- 在一处查看、审批和分发多个 agent 的任务
-- 通过语音与 agent 对话并实时查看其工作区文件
-- 追踪长任务运行中的 token 消耗与成本
+- 在浏览器里统一管理多个 OpenClaw Agent 的会话与任务
+- 用看板给 Agent 派活并审批产出结果
+- 通过语音与 Agent 对话并实时查看富输出（图表/地图/公式）
+- 跟踪长任务运行中的 token 消耗与成本
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`工作流自动化` `LLM 可观测性` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L173: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
-> L183: OpenClaw remains the engine. Nerve gives it a cockpit.
-> L176: Browser ─── Nerve (:3080) ─── OpenClaw Gateway (:18789)
+> L58: Run multiple agents from one place. Each agent can have its own workspace, subagents, memory, identity, soul, and s
+> L182: Nerve sits in front of the gateway and gives you a richer operating surface in the browser.
+> L192: OpenClaw remains the engine. Nerve gives it a cockpit.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `804d3aa46416` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `06a6fd980db1` · [字段定义](../../DATASET.md)*

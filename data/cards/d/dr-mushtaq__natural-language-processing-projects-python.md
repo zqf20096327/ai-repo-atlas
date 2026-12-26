@@ -1,6 +1,6 @@
 # dr-mushtaq/natural-language-processing-projects-python
 
-⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dr-mushtaq/natural-language-processing-projects-python) · [官网](https://coursesteach.com) · 个人维护
+⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dr-mushtaq/natural-language-processing-projects-python) · [官网](https://coursesteach.com) · 个人维护
 
 **面向学生与研究者的 Python NLP 学习教程与项目集**
 

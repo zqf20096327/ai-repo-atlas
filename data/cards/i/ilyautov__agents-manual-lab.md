@@ -1,6 +1,6 @@
 # ilyautov/agents-manual-lab
 
-⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ilyautov/agents-manual-lab) · 个人维护
+⭐ 10 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ilyautov/agents-manual-lab) · 个人维护
 
 **俄语 LLM Agent 工程书籍，附 TypeScript 实验**
 

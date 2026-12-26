@@ -1,6 +1,6 @@
 # hoolulu/deep-research
 
-⭐ 630 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hoolulu/deep-research) · [官网](https://www.h33.top) · 个人维护 · 中文 README
+⭐ 631 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/hoolulu/deep-research) · [官网](https://www.h33.top) · 个人维护 · 中文 README
 
 **AI 编码工具技能：一条命令十分钟生成深度调研报告**
 

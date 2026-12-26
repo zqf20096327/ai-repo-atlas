@@ -1,6 +1,6 @@
 # h9-tec/arabic-ai-atlas
 
-⭐ 57 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
+⭐ 57 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/h9-tec/arabic-ai-atlas) · 组织维护
 
 **阿拉伯语 AI 生态目录：地图+清单+可安装的 agent 技能**
 

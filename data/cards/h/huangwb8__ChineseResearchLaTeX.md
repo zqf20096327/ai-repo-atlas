@@ -1,16 +1,16 @@
 # huangwb8/ChineseResearchLaTeX
 
-⭐ 3,177 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
+⭐ 3,179 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huangwb8/ChineseResearchLaTeX) · 个人维护 · 中文 README
 
-**中国科研场景 LaTeX 模板集，配 AI Skills 辅助写作**
+**面向中国科研者的 LaTeX 模板集与 AI 技能体系**
 
-面向中国研究者的 LaTeX 模板集合，覆盖国自然（NSFC）青年/面上/地区标书、广东省与广西省自然科学基金、SCI 论文（PDF/DOCX 双输出）、多所高校学位论文与博士后模板及中英文简历，提供标准 zip 包与 Overleaf 包两种分发形式。项目基于 Vibe Coding 理念构建可扩展的 Agent Skills 体系，内置 20 余个技能覆盖文献调研、标书写作、模板开发，兼容 Claude Code、OpenAI Codex CLI 等工具。编译必须使用 XeLaTeX，需自行配置 TeX Live 环境与 Python 3；部分 skills 标记为开发中状态。
+提供国自然（NSFC 青年/面上/地区）、省区自然科学基金、SCI 论文、多所高校学位论文/博士后及学术简历等 LaTeX 模板，以 zip 下载包和 Overleaf 包形式分发。项目基于 Vibe Coding 理念构建 Agent Skills 体系，内置约 30 个技能覆盖文献调研、标书写作、模板开发，兼容 Claude Code、OpenAI Codex CLI、Cursor 等工具，通过 Prompt 驱动 AI 自动安装 LaTeX 包、编译 PDF/DOCX。编译需 XeLaTeX，依赖 Python 3 环境，提供 Gitee 镜像与视频教程。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖国自然、省级基金、SCI 论文、十余所高校学位论文与简历的模板矩阵
-- 内置 20 余个 Agent Skills（文献调研、NSFC 标书写作、模板迁移等）
-- 支持 PDF/DOCX 双输出、字数统计与像素级验收脚本
-- 提供 Gitee 镜像与 Overleaf 专用打包
+- 覆盖 NSFC、省区基金、SCI 论文、十余所高校学位论文与学术简历的 LaTeX 模板
+- 约 30 个 Agent Skills，覆盖文献调研、标书写作、SCI 论文与模板开发
+- 支持 PDF/DOCX 双输出、像素级验收与字数统计构建脚本
+- 提供标准包与 Overleaf 包双分发渠道，Gitee 镜像便于中国大陆访问
 
 ## 适用场景
 
-- 撰写国自然或省级自然科学基金申请书
-- 按学校规范排版硕士/博士/博士后学位论文
-- 用 AI 技能做文献检索、综述与引用一致性检查
+- 撰写国自然标书并做篇幅、引用、文风一致性检查
+- 按高校规范排版硕士/博士学位论文或博士后报告
+- 撰写与修订 SCI 论文并筛选投稿期刊
 - 制作中英文学术简历
 
 ## 场景标签
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L46: - 🧩 **模块化技能**：可扩展的 AI 技能体系，支持灵活组合与升级
-> L219: 项目内置多个符合 我预定义规范 的强大 Skills，辅助 LaTeX 写作和模板优化。**兼容 Claude Code、OpenAI Codex、Cursor、GitHub Actions、VS Code！** 通过灵活运用 
+> L3: # 中国科研常用 LaTeX 模板集
+> L41: AI 负责格式对齐、参考文献管理、章节重构、中英双语内容同步等机械性工作，人类则专注研究设计、学术观点、创新提炼等创造性思维。为适应这一变革，本项目基于 Vibe Coding 理念重构：AI 智能分析模板结构并自动识别需要优化的
+> L48: - 🔬 **科研导向**：专为国自然标书、SCI 论文、毕业论文、学术简历等科研文档场景深度优化
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `e4aa551da4f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1b6cd20930d4` · [字段定义](../../DATASET.md)*

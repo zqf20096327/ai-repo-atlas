@@ -1,6 +1,6 @@
 # bluepe4u/Molt
 
-⭐ 3 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/bluepe4u/Molt) · [官网](https://moltharness.dev) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bluepe4u/Molt) · [官网](https://moltharness.dev) · 个人维护
 
 **为前沿模型提供的极简 Rust AI harness：模型自管上下文**
 

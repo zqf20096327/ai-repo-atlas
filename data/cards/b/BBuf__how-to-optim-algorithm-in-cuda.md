@@ -1,10 +1,10 @@
 # BBuf/how-to-optim-algorithm-in-cuda
 
-⭐ 3,386 · Cuda · 推送 2026-12-12 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护
+⭐ 3,387 · Cuda · 推送 2026-12-26 · [GitHub](https://github.com/BBuf/how-to-optim-algorithm-in-cuda) · 个人维护 · 中文 README
 
-**CUDA kernel 与 LLM 推理优化学习笔记库**
+**面向 GPU 开发者的 CUDA kernel 实验与推理优化学习笔记**
 
-以教程与实验笔记形式组织的 CUDA 优化学习资料：提供 reduction kernel 从 v0 到 v8 的九个版本实验与 A100 计时数据、RMSNorm 精度问题追踪、H200 BF16 投影 kernel 计时研究，以及覆盖 CuTe、Triton、PTX、PyTorch、分布式训练与推理的带注释阅读清单。三条阅读路线配练习将内存剖析、CuTe layout 与推理调度连接到可运行示例。需要 CUDA 机器编译运行实验代码。
+作者个人维护的 CUDA 与 LLM 推理系统学习仓库：存放自己的 CUDA 实验代码与配套时延解释笔记（以中文为主），涵盖 reduce/softmax/GEMV 等手写 kernel、CUTLASS/CuTe DSL、Triton、CUDA-MODE 讲座、PTX ISA、PyTorch 内部机制与 ML 系统论文笔记，并附阅读清单与关联仓库。提供两个无需 GPU 的 Python 标准库审计/汇总脚本，nvcc 编译示例则需 CUDA 机器。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- reduction kernel v0–v8 九版本实验与 A100 计时分析
-- 覆盖 CuTe、Triton、PTX ISA、PyTorch、ML 系统的注释阅读清单
-- 三条带练习的阅读路线连接到可运行示例
-- H200 skinny BF16 投影研究含 per-shape kernel 名与 SGLang 计时
+- reduce v0 到 v8 共九个版本在 A100 上的实测时延数据与源码
+- 两个仅依赖 Python 标准库、无需 GPU 即可运行的审计脚本
+- 覆盖 CuTe DSL、Triton、PTX ISA 等多层次的笔记与代码目录
+- 包含 GB300/H200 上 SGLang kernel 的实测分析
 
 ## 适用场景
 
-- 系统学习 CUDA kernel 优化并动手跑 reduction 实验
-- 查阅 CuTe、Triton、GEMM、TMA 等主题的学习笔记
-- 排查 LLM 推理中的数值精度问题
+- 系统学习 CUDA kernel 优化（reduce 各版本演进）
+- 查 CuTe、Triton、PTX ISA 的学习笔记与参考资料
+- 参考 LLM serving 推理性能的实测分析方法
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: - **Find a paper or engineering blog.** Browse the annotated reading list on CuTe, Triton, PTX, PyTorch, distributed
-> L7: Three reading routes with exercises connect memory profiling, CuTe layouts and inference dispatch to runnable exampl
-> L46: Actively curated around CUDA kernels, LLM inference optimization, and AI infrastructure. Older Chinese-language not
+> L3: I keep the code for my CUDA experiments here, along with the notes I wrote while trying to explain the timings. Most
+> L37: - `cuda-kernels/` — handwritten CUDA kernels for reduce, softmax, elementwise, GEMV, indexing, atomic add, upsampli
+> L41: - `large-language-model/` — LLM serving, training, and systems optimization notes.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `2cf3ecd36cbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1d31d12799ab` · [字段定义](../../DATASET.md)*

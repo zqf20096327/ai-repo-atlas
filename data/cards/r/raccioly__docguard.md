@@ -1,6 +1,6 @@
 # raccioly/docguard
 
-⭐ 36 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
+⭐ 36 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/raccioly/docguard) · [官网](https://www.npmjs.com/package/docguard-cli) · 个人维护
 
 **AI 辅助开发的文档漂移检测与规范校验 CLI**
 

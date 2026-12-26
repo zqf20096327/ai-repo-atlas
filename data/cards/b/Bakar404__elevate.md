@@ -1,6 +1,6 @@
 # Bakar404/elevate
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Bakar404/elevate) · [官网](https://bakar404.github.io/elevate/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为开发者的仓库监控新技术并自动开草稿 PR 的 agent 工具**
 
@@ -11,7 +11,7 @@ elevate 监听用户选择的来源（新闻、arXiv、AI 实验室博客、任�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

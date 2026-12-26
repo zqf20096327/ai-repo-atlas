@@ -1,6 +1,6 @@
 # Alessandro114/sara
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Alessandro114/sara) · [官网](https://get-scala.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Alessandro114/sara) · [官网](https://get-scala.com) · 个人维护
 
 **面向企业的自托管 WhatsApp AI 客服 agent，含 20 行业垂直配置**
 

@@ -1,6 +1,6 @@
 # Epistates/turbovault
 
-⭐ 164 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
+⭐ 164 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Epistates/turbovault) · 个人维护
 
 **让 AI agent 安全读写 Obsidian 笔记库的 MCP 服务器**
 

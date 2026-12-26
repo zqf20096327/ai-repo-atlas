@@ -1,6 +1,6 @@
 # ferdousmikdad/Mikuda
 
-⭐ 67 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
+⭐ 69 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/ferdousmikdad/Mikuda) · [官网](https://mikuda.ferdousmikdad.com/) · 个人维护
 
 **开源 Windows 语音桌面助手：替你点击和输入的计算机操作 agent**
 

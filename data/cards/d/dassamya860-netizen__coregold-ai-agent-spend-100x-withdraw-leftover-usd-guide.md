@@ -1,6 +1,6 @@
 # dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide
 
-⭐ 5 · 推送 2026-12-23 · [GitHub](https://github.com/dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 8 · 推送 2026-12-23 · [GitHub](https://github.com/dassamya860-netizen/coregold-ai-agent-spend-100x-withdraw-leftover-usd-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **AI agent 支出封顶后余额提回 CoreGold 钱包的操作教程**
 

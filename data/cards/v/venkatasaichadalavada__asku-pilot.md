@@ -1,6 +1,6 @@
 # venkatasaichadalavada/asku-pilot
 
-⭐ 23 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/venkatasaichadalavada/asku-pilot) · [官网](https://www.rentuku.com/asku-pilot) · 个人维护
 
 **macOS/Windows 桌面电脑使用助手：说话或打字，AI 代你操作电脑**
 

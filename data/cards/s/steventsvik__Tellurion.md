@@ -1,6 +1,6 @@
 # steventsvik/Tellurion
 
-⭐ 152 · Zig · MIT · 推送 2026-12-25 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
+⭐ 153 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/steventsvik/Tellurion) · [官网](https://steventsvik.github.io/Tellurion/) · 个人维护
 
 **为开发者集中监视和管控多个 AI 编码代理的 macOS 终端**
 

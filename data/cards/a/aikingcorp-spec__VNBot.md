@@ -1,6 +1,6 @@
 # aikingcorp-spec/VNBot
 
-⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/aikingcorp-spec/VNBot) · [官网](https://vnbot.run) · 组织维护
+⭐ 23 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/aikingcorp-spec/VNBot) · [官网](https://vnbot.run) · 组织维护
 
 **越南语优先的自托管 AI 助手：代答客户、读邮件、按计划执行任务**
 

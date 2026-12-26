@@ -1,6 +1,6 @@
 # nnstreamer/nnstreamer
 
-⭐ 799 · C++ · LGPL-2.1 · 推送 2026-12-21 · [GitHub](https://github.com/nnstreamer/nnstreamer) · [官网](https://nnstreamer.ai) · 组织维护
+⭐ 799 · C++ · LGPL-2.1 · 推送 2026-12-26 · [GitHub](https://github.com/nnstreamer/nnstreamer) · [官网](https://nnstreamer.ai) · 组织维护
 
 **为 GStreamer 开发者与神经网络开发者提供的神经网络流处理插件集**
 

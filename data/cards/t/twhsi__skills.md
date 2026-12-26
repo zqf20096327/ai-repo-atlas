@@ -1,6 +1,6 @@
 # twhsi/skills
 
-⭐ 259 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/twhsi/skills) · [官网](https://www.twhsi.com/) · 个人维护 · 中文 README
+⭐ 259 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/twhsi/skills) · [官网](https://www.twhsi.com/) · 个人维护 · 中文 README
 
 **面向中文知识工作者的 AI Agent 技能注册表：写作/规划/出版工作流**
 

@@ -1,16 +1,16 @@
 # spider-rs/spider
 
-⭐ 2,905 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
+⭐ 2,907 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/spider-rs/spider) · [官网](https://spider.cloud/github) · 组织维护
 
-**Rust 并发网页爬虫与抓取库，为 AI 输出 markdown 页面**
+**面向开发者的 Rust 网页爬取与抓取库，输出 markdown**
 
-以 Rust crate 为核心的网页爬取与抓取工具：默认走 HTTP 并发抓取，需要 JS 渲染时通过 chrome feature 调用 headless Chrome；支持流式订阅每页落地、页数/深度/预算/robots.txt/正则黑白名单等限制、cron 定时与磁盘/内存缓存、sitemap 发现与 WARC 1.1 输出。可通过 decentralized feature 拆到 spider_worker 多机抓取；Spider Cloud 提供代理与托管浏览器（付费）。提供 CLI、Node.js/Python 绑定与 MCP server。
+以 Rust crate 为核心的网页爬取与抓取工具：给出 URL 即抓取整站页面并流式返回，输出 markdown 可直接供模型或向量库使用。支持纯 HTTP 抓取，带 chrome feature 时用无头 Chrome 渲染需要 JavaScript 的页面；提供页数/深度/延迟/并发/robots.txt/正则黑白名单等限制项、cron 定时与缓存、WARC 1.1 输出、spider_worker 分布式抓取、代理与截图等 Chrome 控制。本地模式免费、MIT 许可、无需 API key；另提供 Spider Cloud 托管服务与 CLI、Node.js、Python、MCP server 多端安装形式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- HTTP 优先、smart feature 按需启用 Chrome 渲染
-- subscribe() 流式交付每个页面
-- 多机抓取：decentralized feature 与 spider_worker 进程
-- 四种安装形态：crate、CLI、npm、pip，另有 spider_mcp
+- HTTP 优先抓取，smart feature 下仅对需要 JS 的页面调用无头 Chrome
+- 流式返回：subscribe() 每页落地即交付，输出 markdown
+- 页数/深度/预算/并发/robots.txt/正则黑白名单等可配置限制
+- 多机抓取：decentralized feature 将抓取移至 spider_worker 进程
 
 ## 适用场景
 
-- 整站抓取并把页面转成 markdown 喂给模型或向量库
-- 定时爬取站点并缓存到本地
-- 需要 JS 渲染的页面用 headless Chrome 抓取
-- 给 coding agent 提供 MCP 抓取工具
+- 为 LLM 或向量库抓取整站内容并转为 markdown
+- 批量抓取需要 JavaScript 渲染的站点页面
+- 定时执行带缓存的站点爬取任务
+- 通过 MCP server 让编码类 AI agent 调用爬取能力
 
 ## 场景标签
 
-`网页抓取` `文档解析` · 领域:效率与自动化
+`网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L5:  A web crawler and scraper for Rust.
-> L52: `Smart` mode sends each request through Spider's proxies. When that fetch fails, it hands the page to the scrape AP
-> L99: Spider Cloud hosts an MCP server at `https://mcp.spider.cloud/mcp`. It signs in with OAuth on the first tool call. 
+> L5:  Crawl and scrape the web from Rust, on Spider Cloud or your own machine.
+> L36: `Smart` mode sends each request through Spider's proxies. When that fetch fails, it hands the page to the scrape AP
+> L79: - **HTTP first, Chrome when a page needs it.** With the `smart` feature, `crawl_smart()` fetches over plain HTTP an
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `780b309fc18f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f57cf0003d83` · [字段定义](../../DATASET.md)*

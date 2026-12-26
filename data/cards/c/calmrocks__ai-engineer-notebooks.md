@@ -1,10 +1,10 @@
 # calmrocks/ai-engineer-notebooks
 
-⭐ 801 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护
+⭐ 801 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/calmrocks/ai-engineer-notebooks) · [官网](https://www.calm.rocks/resources/career-development/transition-fde-ai-engineer/) · 个人维护 · 中文 README
 
-**面向转型 AI 工程师的免框架 Colab 实战笔记本集**
+**免费 AI 工程实战课程笔记本：从零构建 RAG、Agent 与评测**
 
-为希望转入 AI Engineer/FDE 岗位的后端或全栈工程师准备的可运行 Colab 笔记本合集，用原始模型 API（不用框架）覆盖模型 API、结构化输出、工具调用、RAG、评估、Agent 循环、微调、安全、LLMOps、推理服务与系统设计等主题。全部章节运行在免费 Groq API 上；LoRA 微调与自托管推理两个主题以概念讲解为主，附带在 Colab T4 上验证过的可选 GPU 附录。每个笔记本自包含，自行安装依赖并从 Colab secrets 读取 API key。
+以 Python 笔记本形式提供的 AI 工程课程，用原始 LLM API 从零实现 RAG、Agent 循环与评测，不依赖 LangChain 等 agent 框架。内容覆盖工具调用、混合检索与重排序、golden set 与 LLM 评审、提示注入防御、追踪与降级、GPU 服务部署与容量估算，并含案例研究与部署毕业项目。每个笔记本可在 Google Colab 打开，核心课程用 Groq 免费 API key 即可运行，面向转向 AI 工程的软件/后端工程师及面试备考者。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 12 个章节按学习顺序组织，每节附练习，覆盖从提示词到推理服务的完整技能栈
-- 全部示例用原始 API 调用实现 Agent 循环、RAG 与评估，无框架依赖
-- 端到端运行在免费 Groq API 上，兼容 OpenAI 接口格式
-- 5 个端到端案例研究（客服助手、红队基准、深度伪造检测、退款 Agent 等）
+- 用 NumPy 与原始 API 从零实现 RAG、Agent 循环与评测
+- 评测贯穿全程：golden set、LLM as judge、回归评测
+- 覆盖提示注入防御、追踪降级、GPU 容量估算与 vLLM 监控
+- 全部笔记本可在 Google Colab 运行，核心课程免费 API key 即可
 
 ## 适用场景
 
-- 准备 AI Engineer/FDE 岗位面试的动手练习
-- 不借助框架从零实现 Agent 循环、RAG 与评估体系
-- 在免费 API 上学习 LLM 应用全栈流程
-- 补充 LoRA 微调与推理性能的概念与 GPU 容量估算知识
+- 后端工程师转向 AI 工程时系统学习 RAG/Agent/评测
+- 不用框架直接理解工具调用与 Agent 循环的底层机制
+- 准备 AI Engineer/FDE/Applied AI 岗位面试
+- 学习 GPU 推理服务部署与容量估算
 
 ## 场景标签
 
@@ -38,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: Runnable Colab notebooks for the **AI Engineer / Forward Deployed Engineer (FDE)**
-> L17: - **Framework-free, on purpose.** You write the agent loop, RAG, and evals from
+> L9: **A free, hands-on AI Engineering course in Python notebooks. Build RAG, AI agents,
+> L12: Every notebook opens in Google Colab, and the core course runs on a free API key with
+> L37: - **Software and backend engineers** moving into AI engineering.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e9a9c31b6f0f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `59648b4ec50e` · [字段定义](../../DATASET.md)*

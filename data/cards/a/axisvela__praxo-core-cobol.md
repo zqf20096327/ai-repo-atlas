@@ -1,6 +1,6 @@
 # axisvela/praxo-core-cobol
 
-⭐ 3 · COBOL · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-cobol) · [官网](https://axisvela.github.io/praxo-core/languages/cobol/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给需要在 COBOL 进程内跑 agent 循环的开发者提供嵌入式 agent 框架**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 GnuCOBOL 原生实现，以 COBOL 语言实现进程内 agent 循
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

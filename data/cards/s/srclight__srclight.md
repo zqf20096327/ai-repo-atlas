@@ -1,6 +1,6 @@
 # srclight/srclight
 
-⭐ 61 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/srclight/srclight) · [官网](https://srclight.dev) · 个人维护
 
 **为 AI 编码代理提供本地代码库索引与查询的 MCP 服务器**
 

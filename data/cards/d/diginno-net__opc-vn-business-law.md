@@ -1,6 +1,6 @@
 # diginno-net/opc-vn-business-law
 
-⭐ 120 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/diginno-net/opc-vn-business-law) · [官网](https://diginno.net) · 个人维护
+⭐ 121 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/diginno-net/opc-vn-business-law) · [官网](https://diginno.net) · 个人维护
 
 **越南一人公司法律-税务-会计参考技能包，供 AI agent 检索引用**
 

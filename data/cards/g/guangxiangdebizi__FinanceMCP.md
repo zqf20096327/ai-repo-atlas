@@ -1,10 +1,10 @@
 # guangxiangdebizi/FinanceMCP
 
-⭐ 886 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
+⭐ 886 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guangxiangdebizi/FinanceMCP) · 个人维护 · 中文 README
 
 **为 AI Agent 提供多市场金融数据的 MCP 服务器**
 
-基于 Node.js、Express 与 MCP SDK 构建的金融数据 MCP Server，提供 19 个稳定工具，覆盖 A 股、港股、美股、指数、基金、债券、期货、外汇、宏观经济、财经新闻与加密资产。数据源路由层支持 Tushare、Qveris、Twingly、恒生聚源、Binance 及多个免 Key 公开数据源，可按优先级自动降级并在返回中标注实际来源。支持 stdio 与 Streamable HTTP 两种接入方式，凭证均可选，公网托管 Endpoint 当前暂停，可本地 stdio 使用或自建远程实例。
+基于 Node.js、Express 与 MCP SDK 构建的金融数据 MCP Server，提供 19 个稳定工具，覆盖 A 股、港股、美股、指数、基金、债券、期货、外汇、宏观经济与加密资产。通过数据源路由机制在 Tushare、Qveris、Twingly、恒生聚源、Binance 及免 Key 公开数据源间选择与降级，返回时标注实际来源；支持 stdio 与 Streamable HTTP 两种接入方式，可接入 Claude Desktop、Cursor 等客户端，也可作为上层 AI 应用的数据基础设施。多数数据源凭证可选，公网托管端点当前暂停，需本地运行或自行部署。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 19 个稳定 MCP 工具覆盖股票、基金、债券、宏观、新闻与加密资产
-- 多数据源路由与自动降级，返回标注实际数据来源
-- 9 个免 Key 公开数据源开箱即用，可用 FINANCE_DISABLED 按源/按工具关闭
-- stdio 与 Streamable HTTP 双传输模式，按凭证动态裁剪 tools/list
+- 19 个稳定 MCP 工具覆盖股票、基金、债券、宏观与加密资产
+- 多数据源智能路由、自动降级与来源透明标注
+- 10 个免 Key 公开数据源（SEC EDGAR、美国财政部、Binance 公开行情等）开箱即用
+- stdio 与 Streamable HTTP 双传输模式，可经 Dockerfile 自部署
 
 ## 适用场景
 
-- 让 Claude、Cursor 等 MCP 客户端查询 A 股/港股/美股行情与财报
-- 在 AI 投研工作流中调用宏观经济指标与 7×24 财经新闻
-- 用免 Key 公开数据源查询加密行情、美债利率与 SEC 公告
-- 自建远程 /mcp 端点供团队共享金融数据工具
+- 在 Claude Desktop、Cursor 等 MCP 客户端中查询多市场行情与财务数据
+- 接入财经新闻与宏观数据辅助投研分析
+- 自建远程金融数据 MCP 端点供 AI Agent 调用
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7:  为 AI Agent 提供统一、可路由、可追溯的多市场金融数据
-> L45: 在 FinNote 的整体架构中，FinanceMCP 作为核心的 **金融数据与 MCP 工具服务层**，基于 Node.js、Express 与 Model Context Protocol（MCP）SDK 构建。目前通过 1
-> L53: 因此，FinanceMCP 不仅可以作为独立的金融数据 MCP Server 接入 Claude、Cursor、Codex 等 MCP Client 或 AI Agent，也可以作为 FinNote 等上层 AI 应用的金融数据基
+> L47: 在 FinNote 的整体架构中，FinanceMCP 作为核心的 **金融数据与 MCP 工具服务层**，基于 Node.js、Express 与 Model Context Protocol（MCP）SDK 构建。目前通过 1
+> L55: 因此，FinanceMCP 不仅可以作为独立的金融数据 MCP Server 接入 Claude、Cursor、Codex 等 MCP Client 或 AI Agent，也可以作为 FinNote 等上层 AI 应用的金融数据基
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `964aa0e8102e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `eca12c279dc0` · [字段定义](../../DATASET.md)*

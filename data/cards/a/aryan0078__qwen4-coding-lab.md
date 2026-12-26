@@ -1,6 +1,6 @@
 # aryan0078/qwen4-coding-lab
 
-⭐ 6 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
+⭐ 7 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aryan0078/qwen4-coding-lab) · [官网](https://aryan0078.github.io/qwen4-coding-lab/) · 个人维护
 
 **Qwen4 编码能力实验框架：在消费级硬件上做验证式修复与评测**
 

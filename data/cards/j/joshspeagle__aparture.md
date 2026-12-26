@@ -1,6 +1,6 @@
 # joshspeagle/aparture
 
-⭐ 20 · JavaScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
+⭐ 20 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
 
 **为科研人员生成每日 arXiv 论文简报的 LLM 工具**
 

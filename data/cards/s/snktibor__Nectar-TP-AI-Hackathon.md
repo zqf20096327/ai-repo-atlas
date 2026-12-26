@@ -1,6 +1,6 @@
 # snktibor/Nectar-TP-AI-Hackathon
 
-⭐ 13 · Python · NOASSERTION · 推送 2026-09-25 · [GitHub](https://github.com/snktibor/Nectar-TP-AI-Hackathon) · 组织维护
+⭐ 13 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/snktibor/Nectar-TP-AI-Hackathon) · 组织维护
 
 **RAG 多智能体转移定价文档预审计系统（黑客松作品）**
 

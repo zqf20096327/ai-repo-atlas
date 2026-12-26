@@ -1,6 +1,6 @@
 # tanishqbhattad/rhino-mcp
 
-⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
+⭐ 44 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/tanishqbhattad/rhino-mcp) · 个人维护
 
 **让 Claude/ChatGPT/Ollama 控制 Rhino 8 做建筑建模的 MCP server**
 

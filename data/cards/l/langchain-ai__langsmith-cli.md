@@ -1,6 +1,6 @@
 # langchain-ai/langsmith-cli
 
-⭐ 82 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/langchain-ai/langsmith-cli) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/langchain-ai/langsmith-cli) · 组织维护
 
 **面向编码 agent 的 LangSmith 资源查询与管理 CLI**
 

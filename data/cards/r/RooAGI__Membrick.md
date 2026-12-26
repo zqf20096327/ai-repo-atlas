@@ -1,6 +1,6 @@
 # RooAGI/Membrick
 
-⭐ 599 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
+⭐ 599 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/RooAGI/Membrick) · [官网](https://rooagi.github.io/Membrick/) · 组织维护
 
 **AI 编码 agent 的本地持久记忆层：跨会话保留当前有效结论**
 

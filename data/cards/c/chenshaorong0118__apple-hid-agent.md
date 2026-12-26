@@ -1,6 +1,6 @@
 # chenshaorong0118/apple-hid-agent
 
-⭐ 84 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
+⭐ 85 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chenshaorong0118/apple-hid-agent) · [官网](https://chenshaorong0118.github.io/apple-hid-agent/) · 个人维护 · 中文 README
 
 **让 AI 通过 BLE HID 与 AirPlay 操控真实 iPhone/iPad**
 

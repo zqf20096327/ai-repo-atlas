@@ -1,6 +1,6 @@
 # ZOORO-NEW/qianjin-content-repurposer
 
-⭐ 20 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ZOORO-NEW/qianjin-content-repurposer) · 个人维护 · 中文 README
+⭐ 21 · MIT · 推送 2026-10-06 · [GitHub](https://github.com/ZOORO-NEW/qianjin-content-repurposer) · 个人维护 · 中文 README
 
 **AI 写作技能包：把一篇长文改写为 6 个平台的内容版本**
 

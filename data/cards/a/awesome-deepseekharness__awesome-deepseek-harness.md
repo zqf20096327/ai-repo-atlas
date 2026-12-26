@@ -1,6 +1,6 @@
 # awesome-deepseekharness/awesome-deepseek-harness
 
-⭐ 60 · JavaScript · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
+⭐ 60 · JavaScript · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/awesome-deepseekharness/awesome-deepseek-harness) · [官网](https://awesome-deepseekharness.github.io/awesome-deepseek-harness/) · 个人维护 · 中文 README
 
 **面向 dsh 用户社区的 DeepSeek Harness 插件与资源双语目录**
 

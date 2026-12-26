@@ -1,6 +1,6 @@
 # vunokfertoas/medusa
 
-⭐ 163 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/vunokfertoas/medusa) · [官网](https://vunokfertoas.github.io/medusa/) · 个人维护
+⭐ 163 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/vunokfertoas/medusa) · [官网](https://vunokfertoas.github.io/medusa/) · 个人维护
 
 **面向开发者的无头电商平台：商品、订单与支付 API**
 

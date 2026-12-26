@@ -1,6 +1,6 @@
 # LittleChenLiya/teamlead
 
-⭐ 73 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
+⭐ 72 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/LittleChenLiya/teamlead) · [官网](https://www.npmjs.com/package/@xiangyixie/teamlead) · 个人维护 · 中文 README
 
 **为 Claude Code/Codex 等编程 agent 提供并行任务编排与可恢复运行记录**
 

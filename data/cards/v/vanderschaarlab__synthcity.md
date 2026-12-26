@@ -1,6 +1,6 @@
 # vanderschaarlab/synthcity
 
-⭐ 704 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/vanderschaarlab/synthcity) · [官网](https://www.vanderschaar-lab.com/) · 组织维护
+⭐ 703 · Python · Apache-2.0 · 推送 2026-04-21 · [GitHub](https://github.com/vanderschaarlab/synthcity) · [官网](https://www.vanderschaar-lab.com/) · 组织维护
 
 **面向隐私与公平的合成表格数据生成与评估库**
 

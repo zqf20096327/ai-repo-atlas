@@ -1,10 +1,10 @@
 # riba2534/happyclaw
 
-⭐ 854 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/riba2534/happyclaw) · [官网](https://happyclaw.cc/) · 个人维护 · 中文 README
+⭐ 853 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/riba2534/happyclaw) · [官网](https://happyclaw.cc/) · 个人维护
 
-**让 Claude Code 通过 Web 与 8 种消息渠道长期在线的自托管多用户工作台**
+**自托管多用户的 Claude Code 智能体工作台**
 
-基于 Claude Agent SDK for TypeScript 的自托管 AI 智能体系统，把 Claude Code 运行时封装为可持续运行的多用户服务。智能体运行在真实 Claude Code 环境中，可读写文件、执行终端命令、调用 MCP、加载 Skills，支持飞书/Telegram/QQ/钉钉/微信/Discord 等 8 种 IM 渠道与 Web 统一接入。采用智能体→工作区→会话层级隔离权限与上下文，支持宿主机与 Docker 沙箱双执行模式、自动化计划任务、Workspace Memory、用量统计与备份。通过 git clone 与 make start 部署，需 Node.js 22+。
+基于 Claude Agent SDK for TypeScript 的自托管服务，把 Claude Code 运行时封装为多用户长期在线服务：智能体可在宿主机或 Docker 沙箱读写文件、执行命令、调用 MCP 与 Skills，并通过 Web/PWA 及飞书、Telegram、QQ、钉钉、微信、企业微信、Discord、WhatsApp 八种消息渠道接入。提供智能体/工作区/会话三层模型、计划自动化、工作区记忆、用量统计与 RBAC 等治理能力。要求 Node.js 22+ 与 GNU Make，多人部署需 Docker。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 封装版本锁定的 Claude Agent SDK 与 Claude Code CLI，不重新实现运行循环
-- 8 种 IM 渠道与 Web/PWA 统一接入，渠道会话显式绑定工作区/会话
-- 宿主机与 Docker 沙箱双执行模式，多用户权限与工作区隔离
-- 自动化按计划在真实会话运行，支持停止条件、安静模式与失败去重通知
+- 8 种 IM 渠道与 Web 统一接入，任务结果可主动送回消息渠道
+- 宿主机与 Docker 容器双执行模式，多用户权限与上下文隔离
+- 支持 Anthropic 官方、ChatGPT 订阅及 20 余家厂商预设与自定义兼容端点
+- Cron/间隔计划自动化，带停止条件、安静模式与撞额度自动继续
 
 ## 适用场景
 
-- 在飞书、Telegram 等聊天工具里长期使用同一套 Claude Code 智能体
-- 团队自托管多用户 Agent 服务，普通成员在容器沙箱中隔离执行
-- 定时让 Agent 自动执行检查任务并把结果推回消息渠道
+- 在飞书/Telegram 等聊天工具中长期使用同一套 Claude Code 智能体
+- 团队自托管多用户 Agent 平台，普通成员在沙箱中隔离运行
+- 定时自动化任务：检查新剧集、巡检、报告等周期性工作
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L34: HappyClaw 是一个基于 Claude Agent SDK for TypeScript 的自托管 AI 智能体系统。它把完整的 Claude Code 运行时封装成一个可持续运行的多用户服务，让你可以从浏览器、飞书、Tel
-> L40: - **Claude Code 原生运行时** — 直接使用版本锁定的 Claude Agent SDK 与 Claude Code CLI，不重新实现工具调用和运行循环。
 > L41: - **智能体优先工作台** — 智能体管身份和能力，工作区管文件与执行环境，会话管对话上下文，产品层级清晰。
+> L55: |**模型提供商**|Anthropic 官方、ChatGPT 订阅、20 余家厂商预设与自定义兼容端点，一个连接多个模型，轮询/加权/故障转移|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 high · 依据 README sha `b0e22150246f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `61b5f549f056` · [字段定义](../../DATASET.md)*

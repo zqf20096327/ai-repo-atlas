@@ -1,6 +1,6 @@
 # g0GobliN/sutra
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/g0GobliN/sutra) · [官网](https://sutra-alive.vercel.app/docs) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/g0GobliN/sutra) · [官网](https://sutra-alive.vercel.app/docs) · 个人维护
 
 **编码 Agent 的 token 成本压缩层：缩减发送内容并可精确还原**
 

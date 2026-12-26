@@ -1,6 +1,6 @@
 # ferdinandobons/lowen
 
-⭐ 24 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ferdinandobons/lowen) · [官网](https://ferdinandobons.github.io/lowen/) · 个人维护
+⭐ 25 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ferdinandobons/lowen) · [官网](https://ferdinandobons.github.io/lowen/) · 个人维护
 
 **在 8 GB 内存的 Apple Silicon Mac 上本地运行大模型**
 

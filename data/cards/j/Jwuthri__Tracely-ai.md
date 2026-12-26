@@ -1,10 +1,10 @@
 # Jwuthri/Tracely-ai
 
-⭐ 1,116 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/Jwuthri/Tracely-ai) · [官网](https://tracely-ai.com) · 个人维护
+⭐ 1,116 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Jwuthri/Tracely-ai) · [官网](https://tracely-ai.com) · 个人维护
 
-**给 AI agent 团队把生产故障固化为 CI 回归门禁的追踪平台**
+**为 AI agent 提供 trace 采集、评测与 CI 回归门禁的平台**
 
-Tracely 提供 agent 追踪的观测、评估与 CI 门禁链路：追踪经 OTLP/HTTP 接入，在线评估器（LLM-as-judge 与无模型结构检查）对每次运行打分，失败按结构签名与语义嵌入聚类成 issue；失败 trace 可一键固化为带 fail-to-pass 契约的密封用例，CI 中以录制的工具/LLM fixtures 离线回放，无需 API key 与模型花费。提供 Docker 一键自托管、Railway/Coolify/Floo/EKS 部署路径、告警流画布、judge 校准界面与 MCP 端点。定位为 agent 可观测性与评估工具，面向开发 agent 产品的工程团队。
+自托管的开源平台，提供 agent 追踪、评测与 CI 集成：通过 Python SDK 或 OTLP/HTTP 接入 agent，采集对话 trace；将失败聚类并固化为回归测试用例，在 CI 中以录制回放或在线模拟方式重放，非零退出阻断 PR 合并。内置缺失工具与执行错误检查（无需模型 key），judge/对抗场景/审计需配置 OpenRouter。技术栈含 FastAPI、Redis、Celery、Postgres、ClickHouse、S3/MinIO，支持 Docker Compose、Railway、Kubernetes 等部署方式，提供 MCP server 与 Slack 告警。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Tracely 提供 agent 追踪的观测、评估与 CI 门禁链路：追踪经 OTL
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 生产失败 trace 一键固化为 fail-to-pass 回归用例
-- CI 用录制 fixtures 离线回放，无 API key 与模型花费
-- 失败按结构签名+语义嵌入聚类，附建议评估器
-- 可视化告警流（Slack/邮件/webhook/LLM 步骤）与 judge 校准
+- 失败 trace 聚类并提升为回归测试用例，CI 中阻断 PR
+- 录制回放（hermetic replay）与在线 replay 两种门禁方式
+- Python SDK 自动 instrumentation，其他语言走 OTLP/HTTP
+- 本地 MCP server 供编码 agent 查询 trace 并建议回归测试
 
 ## 适用场景
 
-- agent 上线后把真实生产故障转为回归测试挡住 PR
-- 按对话/运行/span 级别对 agent trace 做 LLM 评估
-- 多 agent 系统的对话回放与可视化排查
-- 在合并前用 CI 门禁拦截 agent 质量回退
+- 在 CI 中为 agent 行为加回归门禁，防止生产故障复发
+- 调查客户反馈：按对话筛选、查看重试与失败步骤时间线
+- 用 judge 与对抗场景在发布前检验 agent 回答质量
+- 跟踪失败率、延迟、token 成本的趋势变化
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Tracely 提供 agent 追踪的观测、评估与 CI 门禁链路：追踪经 OTL
 
 ## 证据(README 行号)
 
-> L7: **Trace-native CI/CD for AI agents.** Tracely grades every agent trace as it lands, clusters the
-> L131: |**CI gates**|`tracely simulate` / `replay` / `gate` + a GitHub Action: commit status, PR comment, non-zero exit|D
+> L5: Open-source tracing, evaluation and CI for AI agents. Self-host with Docker Compose.
+> L130: Choose the check that matches how you run your agent. The CLI reads
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `79c1ad7bd5f1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d324da000d11` · [字段定义](../../DATASET.md)*

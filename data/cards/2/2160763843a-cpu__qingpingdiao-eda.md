@@ -1,6 +1,6 @@
 # 2160763843a-cpu/qingpingdiao-eda
 
-⭐ 3 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/2160763843a-cpu/qingpingdiao-eda) · [官网](https://jlc-ext.com/item/mxhyc/jlceda-qingpingdiao) · 个人维护 · 中文 README
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/2160763843a-cpu/qingpingdiao-eda) · [官网](https://jlc-ext.com/item/mxhyc/jlceda-qingpingdiao) · 个人维护 · 中文 README
 
 **面向嘉立创EDA用户的AI电路仿真与参数调优Agent**
 

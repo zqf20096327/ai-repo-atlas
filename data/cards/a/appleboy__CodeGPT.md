@@ -1,10 +1,10 @@
 # appleboy/CodeGPT
 
-⭐ 1,503 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/appleboy/CodeGPT) · 个人维护 · 中文 README
+⭐ 1,503 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/appleboy/CodeGPT) · 个人维护 · 中文 README
 
-**为开发者用 AI 生成 git 提交信息与代码审查摘要的 CLI**
+**用 LLM 生成 git commit 信息与代码评审摘要的 Go CLI**
 
-用 Go 编写的命令行工具：读取 git diff，调用 LLM 生成符合 conventional commits 规范的提交信息，或生成代码审查摘要，并可自动安装 git prepare-commit-msg 钩子。支持 OpenAI、Azure OpenAI、Gemini（含 VertexAI）、Anthropic、Ollama、Groq、OpenRouter 与 LiteLLM proxy 等后端，可通过 api_key_helper 从密码管理器动态取钥，API key 存于系统 keyring 并有文件回退。提供 brew、Chocolatey、安装脚本、预编译二进制与 go install 等安装途径。
+以 Go 编写的命令行工具：读取 git diff，调用 LLM 生成符合 conventional commits 规范的提交信息，或生成简要代码评审；安装时自动配置 git prepare-commit-msg hook。支持自定义 diff 上下文行数、文件排除模式、提交信息翻译（en/zh-tw/zh-cn/ja）、SOCKS/HTTP 代理、流式输出与自定义 prompt 模板。凭据可存入 OS keyring，或通过 shell 命令从密码管理器/密钥服务动态获取并按间隔刷新。提供 brew、choco、安装脚本、二进制、go install 及 devcontainer 多种安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 生成符合 conventional commits 规范的提交信息
-- 自动安装 git prepare-commit-msg 钩子
-- 支持 OpenAI/Azure/Gemini/Anthropic/Ollama/Groq/OpenRouter/LiteLLM 等后端
-- api_key_helper 动态取钥（密码管理器/云密钥服务）+ OS keyring 凭据存储
-- 可自定义 prompt 模板、diff 上下文行数与文件排除模式
+- 自动安装 git prepare-commit-msg hook，生成符合 conventional commits 的提交信息
+- 多提供商接入：Azure OpenAI、OpenAI、Gemini/VertexAI、Anthropic、Ollama、Groq、OpenRouter、LiteLLM、OpenLLM
+- API key helper：从 1Password/AWS Secrets Manager 等动态取密并缓存刷新
+- prompt 模板可自定义，支持流式输出与多语言提交信息
 
 ## 适用场景
 
-- 提交代码时自动生成规范化 commit message
-- 让 AI 基于改动产出简短的代码审查摘要
-- 通过 prepare-commit-msg 钩子在工作流中无感生成提交信息
+- 提交代码时自动生成规范化的 commit message
+- 在命令行快速获取一次 diff 的代码评审摘要
+- 通过 LiteLLM/Ollama 等接入自有或本地模型后端
+- 团队统一提交信息语言（如 zh-cn）与 prompt 模板
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`代码审查` `AI 写作` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: A CLI tool written in Go that generates git commit messages or provides code review summaries using ChatGPT AI (gpt-
 > L20: - Supports Azure OpenAI Service, OpenAI API, [Gemini][60], [Anthropic][100], [Ollama][41], [Groq][30], [OpenRouter]
+> L27: - Generates brief code reviews.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `5ead7e3203ae` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41781bc14160` · [字段定义](../../DATASET.md)*

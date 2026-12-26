@@ -1,6 +1,6 @@
 # amidrent/pi-persistent
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/amidrent/pi-persistent) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amidrent/pi-persistent) · 个人维护
 
 **Pi 编码代理扩展：跨回合持续推理与会话级目标循环**
 

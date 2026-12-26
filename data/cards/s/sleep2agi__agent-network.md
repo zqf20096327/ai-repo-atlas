@@ -1,6 +1,6 @@
 # sleep2agi/agent-network
 
-⭐ 136 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
+⭐ 137 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sleep2agi/agent-network) · [官网](https://anet.sh) · 组织维护 · 中文 README
 
 **多机协作的多智能体编排：Hub 统一调度 Claude Code/Codex 等编码代理**
 

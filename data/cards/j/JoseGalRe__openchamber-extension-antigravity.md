@@ -1,6 +1,6 @@
 # JoseGalRe/openchamber-extension-antigravity
 
-⭐ 7 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/JoseGalRe/openchamber-extension-antigravity) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JoseGalRe/openchamber-extension-antigravity) · 个人维护
 
 **在 OpenChamber 中运行 Google Antigravity 并展示 Gemini 用量配额的扩展**
 

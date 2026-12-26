@@ -1,6 +1,6 @@
 # mattyspangler/AgentFlipper
 
-⭐ 58 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
+⭐ 59 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mattyspangler/AgentFlipper) · 个人维护
 
 **让 AI agent 通过 MCP 控制与了解 Flipper Zero 的服务器**
 

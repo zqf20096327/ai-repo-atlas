@@ -1,6 +1,6 @@
 # avilabss/bitty.cool
 
-⭐ 42 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
+⭐ 43 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/avilabss/bitty.cool) · [官网](https://bitty.cool) · 个人维护
 
 **戴在手腕上的自托管语音助手：LED 表盘 + 代理审批**
 

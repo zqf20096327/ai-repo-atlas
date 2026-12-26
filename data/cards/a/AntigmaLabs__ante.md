@@ -1,10 +1,10 @@
 # AntigmaLabs/ante
 
-⭐ 2,539 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
+⭐ 2,563 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AntigmaLabs/ante) · [官网](https://ante.run) · 组织维护
 
-**本地优先的终端编程 agent 运行时：单二进制接任意模型**
+**零依赖 Rust 编码 agent 运行时：云端或离线驱动多种模型**
 
-Antigma Labs 发布的 Rust 编写的 agent harness，约 15 MB 单二进制、无运行时依赖。以 CLI 形式在终端、CI、IDE（ACP）、Slack/Discord（Gateway）中运行编码 agent；支持接入 Anthropic/OpenAI/Gemini/DeepSeek 等云 API 或内置本地推理引擎加载 GGUF 模型离线运行。机制上通过 settings profile 定义系统提示词、工具集与权限，提供 JSONL 无头模式、会话恢复、工具作用域限制，并可用 /term 编排 Claude Code、Codex 等其他 agent 会话。macOS/Linux 经安装脚本部署，Windows 需 WSL。
+单文件约 15 MB Rust 二进制的 agent harness，无运行时依赖。支持自带 API key（Anthropic、OpenAI、Gemini、DeepSeek、Grok、OpenRouter、自定义端点）或内置本地推理引擎加载 GGUF 模型，上下文最小 32K。提供交互 TUI、headless JSONL、stdio 服务器、Zed/JetBrains ACP、Slack/Discord Gateway 等运行模式；通过 profile/settings 文件替换系统提示词、工具集与权限；支持 /term 编排其他 agent CLI 会话。macOS/Linux 经脚本安装，Windows 走 WSL。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@ Antigma Labs 发布的 Rust 编写的 agent harness，约 15 MB 单二进制、�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单 Rust 二进制（~15 MB），内置 grep/git 等原语，零运行时依赖
-- 内置本地推理引擎，加载 GGUF 模型可在无 API key、无网络下运行
-- settings profile 可替换系统提示词、工具集、权限与记忆
-- JSONL 无头/守护进程模式、ACP、SDK 与 llms.txt 供程序化调用
+- 单二进制零运行时依赖，内置本地 GGUF 推理引擎与自适应上下文
+- profile 机制可整体替换系统提示词、工具集、权限规则
+- /term 终端编排其他 agent 会话，可作为持久子代理
+- JSONL headless/daemon、ACP、Gateway、SDK 与 llms.txt 供程序化调用
 
 ## 适用场景
 
-- 离线或本地模型环境下运行终端编码 agent
-- 在 CI 或脚本中以 JSONL 方式程序化调用 agent
-- 让多个 agent（Claude Code、Codex 等）在共享终端中协作对比
-- 处理敏感文件时将任务委派给本地模型不上传远程 API
+- 无外网或不想暴露 API key 的本地编码任务
+- CI 脚本中调用结构化 JSONL 输出的 agent 任务
+- 把敏感文件脱敏工作留在本地模型处理
+- 同时协调 Claude Code/Codex 等多个 agent 会话
 
 ## 场景标签
 
@@ -38,9 +38,9 @@ Antigma Labs 发布的 Rust 编写的 agent harness，约 15 MB 单二进制、�
 
 ## 证据(README 行号)
 
-> L5: **A ghost in your shell.** One ~15 MB Rust binary from Antigma Labs with zero runtime dependencies, built to get the
-> L21: > **Build on any layer:** profiles & skills to shape the whole agent · `ante-sdk` to drive the runtime from your ow
-> L68: Ante is hand-written Rust (~15 MB compressed download, 34.1 MiB unpacked) with heavy primitives like customized `Gr
+> L7: Bring your own API keys (Anthropic, OpenAI, Gemini, DeepSeek, Grok, OpenRouter, or custom endpoints) or run locally 
+> L48: - **Self-contained.** Ante installs and runs a hardware-matched inference engine itself, finds models on disk, esti
+> L172: For project-specific workflows, Ante loads `.ante/settings.json` from the nearest ancestor directory, layering too
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `5f5acf08c373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f15e3e0c4a6d` · [字段定义](../../DATASET.md)*

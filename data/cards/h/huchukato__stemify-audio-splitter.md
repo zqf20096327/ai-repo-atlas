@@ -1,6 +1,6 @@
 # huchukato/stemify-audio-splitter
 
-⭐ 26 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · 个人维护
+⭐ 26 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huchukato/stemify-audio-splitter) · [官网](https://huchukato.dev/) · 个人维护
 
 **音乐人/开发者用 AI 将歌曲分离成人声鼓贝斯等音轨**
 

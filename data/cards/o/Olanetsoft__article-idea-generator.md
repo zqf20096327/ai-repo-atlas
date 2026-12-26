@@ -1,6 +1,6 @@
 # Olanetsoft/article-idea-generator
 
-⭐ 236 · TypeScript · 推送 2026-12-23 · [GitHub](https://github.com/Olanetsoft/article-idea-generator) · [官网](https://www.articleideagenerator.com/) · 个人维护
+⭐ 236 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/Olanetsoft/article-idea-generator) · [官网](https://www.articleideagenerator.com/) · 个人维护
 
 **为创作者免费生成文章标题、摘要与封面图的 AI 工具集**
 

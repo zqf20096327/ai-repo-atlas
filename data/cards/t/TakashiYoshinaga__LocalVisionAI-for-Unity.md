@@ -1,6 +1,6 @@
 # TakashiYoshinaga/LocalVisionAI-for-Unity
 
-⭐ 14 · C# · MIT · 推送 2026-09-21 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护 · 中文 README
+⭐ 15 · C# · MIT · 推送 2026-09-21 · [GitHub](https://github.com/TakashiYoshinaga/LocalVisionAI-for-Unity) · [官网](https://takashiyoshinaga.github.io/portfolio/) · 个人维护 · 中文 README
 
 **Unity 离线视觉 AI 示例：安卓端用 Gemma 描述照片并问答**
 

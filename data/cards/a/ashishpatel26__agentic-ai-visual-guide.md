@@ -1,6 +1,6 @@
 # ashishpatel26/agentic-ai-visual-guide
 
-⭐ 8 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashishpatel26/agentic-ai-visual-guide) · [官网](https://ashishpatel26.github.io/agentic-ai-visual-guide/) · 个人维护
+⭐ 9 · Python · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/ashishpatel26/agentic-ai-visual-guide) · [官网](https://ashishpatel26.github.io/agentic-ai-visual-guide/) · 个人维护
 
 **AI 学习者的 128 主题一页图解视觉指南**
 

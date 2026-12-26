@@ -1,6 +1,6 @@
 # michielhdoteth/awesome-ai-agent-tools
 
-⭐ 103 · JavaScript · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
+⭐ 104 · JavaScript · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/michielhdoteth/awesome-ai-agent-tools) · [官网](https://awesome-ai-agent-tools.vercel.app) · 个人维护
 
 **AI 编程助手的工具目录：922 条 skills/MCP/插件**
 

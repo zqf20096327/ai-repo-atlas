@@ -1,6 +1,6 @@
 # rookedsysc/kanvibe
 
-⭐ 159 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/rookedsysc/kanvibe) · [官网](https://kanvibe.rookedsysc.com) · 个人维护 · 中文 README
+⭐ 159 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/rookedsysc/kanvibe) · [官网](https://kanvibe.rookedsysc.com) · 个人维护 · 中文 README
 
 **面向 AI 编程 agent 的键盘优先桌面看板工作区**
 

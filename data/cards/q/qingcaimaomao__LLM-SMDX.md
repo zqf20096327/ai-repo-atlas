@@ -1,6 +1,6 @@
 # qingcaimaomao/LLM-SMDX
 
-⭐ 5 · C · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/qingcaimaomao/LLM-SMDX) · 个人维护 · 中文 README
+⭐ 5 · C · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/qingcaimaomao/LLM-SMDX) · 个人维护 · 中文 README
 
 **仅几 MB 的 C 语言本地 LLM 推理运行时**
 

@@ -1,10 +1,10 @@
 # Misakago/langcore-live2d-studio
 
-⭐ 4,063 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 个人维护 · 中文 README
+⭐ 4,112 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Misakago/langcore-live2d-studio) · [官网](https://langcore-live2d-studio.togetherconsider.workers.dev) · 组织维护 · 中文 README
 
-**面向 VTuber/创作者的 WebGL2 Live2D 动画与本地面捕工作台**
+**开源 WebGL2 Live2D 动画与摄像头本地面捕工作台**
 
-一个零 SDK 的 WebGL2 2.5D Live2D 工作台：用 Nano Banana 3 从单张设定图拆出最多 47 层部件，自研引擎实现贝塞尔曲面变形、前向运动学与 Physics3 多段摆锤物理；MediaPipe Face Landmarker（ARKit 52）在浏览器本地完成面部追踪与音频口型，含隐私点云模式、桌宠透明浮窗、快照与造型导出。支持 GitHub 仓库即扩展包（?pkg=）与沙箱插件体系。AGPL-3.0 源码、素材 CC BY-NC-ND 4.0；桌面浮窗需本地开发模式运行。
+基于自研 WebGL2 引擎的 Live2D 工作台：渲染分层角色，通过 MediaPipe 在浏览器本地追踪 52 项 ARKit 面部信号驱动口型与表情，支持角色胶囊切换、桌宠透明浮窗、快照与造型导出、SAR 闪卡，以及通过 ?pkg= 链接加载 GitHub 上的第三方角色与插件包。内置 Agent Skill 供 AI Coding Agent 按设定图复现角色拆件流程。pnpm 本地运行，可部署至 Cloudflare Workers。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 零 Cubism SDK 的自研 WebGL2 引擎（FFD 变形、Body→Neck→Head 前向运动学）
-- 纯本地 MediaPipe ARKit 52 面捕 + 音频口型，隐私模式默认开启
-- Nano Banana 3 四轮拆件流程，单图拆出最多 47 层部件
-- GitHub 仓库作为去中心化扩展源：角色/配饰/主题包/沙箱插件
+- MediaPipe ARKit 52 纯本地面捕，含隐私点云模式
+- 零 SDK 自研 WebGL2 2.5D 引擎与 Physics3 物理系统
+- GitHub 仓库即扩展源的角色/配饰/插件包体系
+- 内置可复用 Agent Skill（nb3-live2d-studio）
 
 ## 适用场景
 
-- 打开摄像头做本地面部捕捉，驱动 Live2D 角色口型与动作
-- 从一张角色设定图复现可交互的 Web Live2D 模型
-- 桌面端把角色抠出为无边框透明桌宠浮窗
-- 通过 GitHub 仓库分享自制角色包与互动插件
+- 在浏览器中给 Live2D 角色做摄像头面捕演示
+- 托管透明桌宠浮窗与虚拟形象展示
+- 用 AI Agent 从一张设定图复现分层 Live2D 角色
+- 通过链接分享社区创作的角色与插件包
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:动画/虚拟形象工具
 
 ## 证据(README 行号)
 
-> L135: 语核酱的 47 个图层由 Nano Banana 3 从一张设定图拆出。WebGL2 负责网格变形，MediaPipe 在本地追踪 52 项面部信号。
-> L152: - **纯本地隐私面捕**（`faceTracker.ts`）：离线打包 MediaPipe Face Landmarker（ARKit 52）+ 逐通道 One-Euro 自适应滤波 + 麦克风音频口型 + **隐私模式**（
+> L150: - **零 SDK 自研 WebGL2 2.5D 引擎**（`banana-live2d-player`）：不依赖闭源 Cubism SDK；实现 4×4 三次贝塞尔曲面变形（FFD）、1D 贝塞尔路径变形、`Body → Ne
 > L159: 本仓库内置了一套完整封装、经过实战验证的 **Agent Skill**：`.agents/skills/nb3-live2d-studio/SKILL.md`。任何支持 Skill 的 AI Coding Agent（如 An
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `be53746c1f1a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `f3f0bf84efd2` · [字段定义](../../DATASET.md)*

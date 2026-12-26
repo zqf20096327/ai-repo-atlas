@@ -1,6 +1,6 @@
 # mischasigtermans/laravel-toon
 
-⭐ 149 · PHP · MIT · 推送 2026-12-03 · [GitHub](https://github.com/mischasigtermans/laravel-toon) · [官网](https://mischa.sigtermans.me/project/laravel-toon) · 个人维护
+⭐ 149 · PHP · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mischasigtermans/laravel-toon) · [官网](https://mischa.sigtermans.me/project/laravel-toon) · 个人维护
 
 **给 Laravel 开发者把数据编码为省 token 的 TOON 格式发给 LLM**
 

@@ -1,6 +1,6 @@
 # ftooling/freverse
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ftooling/freverse) · [官网](https://ftooling.dev/) · 组织维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/freverse) · [官网](https://ftooling.dev/) · 组织维护
 
 **fcode 的二进制分析垂直插件包：只读沙箱 MCP 工具**
 

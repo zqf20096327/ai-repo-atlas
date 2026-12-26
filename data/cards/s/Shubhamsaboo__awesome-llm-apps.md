@@ -1,10 +1,10 @@
 # Shubhamsaboo/awesome-llm-apps
 
-⭐ 149,359 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
+⭐ 149,494 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Shubhamsaboo/awesome-llm-apps) · [官网](https://x.com/Saboo_Shubham_) · 个人维护
 
-**开发者的 AI Agent 与 RAG 应用模板开源集合**
+**AI Agent 与 RAG 应用模板合集，供开发者克隆运行**
 
-收录 100+ 个 AI Agent、Agent Skills 与 RAG 应用模板，按 Agent Skills、编码代理插件、独立应用、入门 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent、RAG 等类别组织。每个模板为独立项目目录，给出 git clone、pip 安装与 streamlit 运行步骤；部分模板需填入 OpenAI、SerpAPI 等 API key，调用可能产生费用。Agent Skills 通过 npx skills add 命令安装，声明兼容 Claude Code、Codex、Cursor 等编码代理。
+收录 100+ 个 AI agent、agent 技能与 RAG 应用模板，按 Agent Skills、编码 Agent 插件、独立应用、入门 Agent、常驻 Agent、多 Agent 团队、语音 Agent、生成式 UI、游戏 Agent、MCP Agent 与 RAG 等类别组织。每个项目为独立目录，通过 git clone 后 pip 安装依赖并用 streamlit 运行；技能类支持 npx skills 命令安装到编码 Agent。使用 OpenAI/SerpAPI 等云服务可能产生 API 费用，部分模板支持本地模型运行。
 
 ## 筛选速览
 
@@ -27,26 +27,26 @@
 
 ## 能力要点
 
-- 按 11 个类别组织的 100+ AI Agent/RAG 应用模板
-- Agent Skills 支持 npx skills add 一条命令安装，声明通过安全与评测 CI 检查
-- 覆盖多 Agent 团队、语音 Agent、MCP Agent、RAG 管线等形态
-- 模板每周更新，附教程与快速上手示例
+- 100+ 个开源 AI agent/RAG 应用模板，分 10+ 类别组织
+- agent skills 可通过 npx skills 命令一键安装到编码 Agent
+- 部分 RAG 模板支持 Ollama 本地运行嵌入与生成
+- 每个独立项目给出 git clone + pip install + streamlit 运行步骤
 
 ## 适用场景
 
-- 克隆一个旅行规划或数据分析 Agent 模板快速起步
-- 为编码代理安装技能扩展其能力
-- 参考 RAG 模板搭建带引用校验的检索问答管线
-- 搭建定时运行的常驻监控 Agent
+- 克隆一个旅行规划或数据分析 agent 模板直接跑起来
+- 给 Claude Code/Cursor 等编码 Agent 安装新技能
+- 学习 RAG、MCP、多 Agent 协作的入门示例
 
 ## 场景标签
 
-`多智能体` `RAG` `数据分析` `编码 Agent` · 领域:Agent 开发
+`精选清单` `RAG` `多智能体` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L1: Awesome LLM Apps. AI Agents, Skills &amp; RAG Apps. 150K GitHub Stars.
-> L52: ### 🧩 Agent Skills
+> L54: *Give your coding agent new abilities. One command to install, plain English to use. Every skill ships real code an
+> L84: *Start with a CSV or a blog post, then explore advanced AI agents that analyze earnings calls or investigate public
+> L178: *Build RAG pipelines with agentic retrieval, hybrid search, knowledge graphs, multimodal embeddings, and verifiabl
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `21717b97e308` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d905fff70a5f` · [字段定义](../../DATASET.md)*

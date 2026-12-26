@@ -1,10 +1,10 @@
 # HKUDS/Vibe-Trading
 
-⭐ 43,709 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
+⭐ 43,899 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HKUDS/Vibe-Trading) · [官网](https://vibetrading.wiki/) · 组织维护 · 中文 README
 
-**个人量化交易 Agent：研究、回测与模拟交易**
+**面向个人投资者的 LLM 量化交易研究与模拟交易 Agent**
 
-由 HKUDS 维护的交易 Agent 项目，通过 pip 安装后提供 Web/桌面界面与 CLI：对话式完成市场研究、策略回测、因子分析（Alpha Zoo）、模拟盘（Paper/Shadow 账户）与组合管理；支持多 Agent 协作研究（Desk）、事件规则触发的定时研究、Telegram/Discord/邮件通知，以及 API/MCP 接入。回测报告区分输入区间与净值曲线日期，日志含来源与版本 ID 以供核验。技术报告见 arXiv 2611.24845。
+基于 Python/FastAPI/React 的个人交易 Agent：通过对话完成公司研究、量化回测（Alpha Zoo/Alpha Bench）、模拟盘（Paper/Shadow Account）与组合管理，支持多 Agent 研究团队（Desk）、定时研究任务、Telegram/Discord/邮件通知与 CSV/PDF 报告导出，并提供 Web UI、CLI 与 API/MCP 接入方式。含引擎内置检查（前视偏差、缺失价格、成交核对）。模型调用可能产生费用；自动下单不直接发送券商订单。安装通过 pip。
 
 ## 筛选速览
 
@@ -27,27 +27,26 @@
 
 ## 能力要点
 
-- 对话式研究与回测：回测各阶段在聊天中可视化跟踪
-- Paper/Shadow 账户模拟盘，每日自动结算，不上真实订单
-- Alpha Zoo 因子排名与含费用/滑点的回测 V2
-- Desk 多 Agent 研究团队与共享 token 预算
+- 对话式回测与研究：因子排名、滑点/费用敏感性、样本外检验
+- Paper 与 Shadow 模拟账户对比自有交易日志，自动结算
+- 多 Agent 研究团队 Desk，可自定义角色与工作流
+- API/MCP 接口与 Web UI、CLI 多种使用形态，支持 11 种语言
 
 ## 适用场景
 
-- 在聊天里让 Agent 跑策略回测并解读净值与回撤
-- 用模拟盘验证交易日志式策略的后续表现
-- 按回撤或外部事件自动触发研究任务
-- 搭建多角色研究团队分析多空论据
+- 把交易日志转成策略并回测、模拟验证
+- 用对话发起公司研究与估值假设对比
+- 定时跟踪持仓、业绩回撤并推送研究结论
 
 ## 场景标签
 
-`金融量化` `多智能体` · 领域:Agent 开发
+`金融量化` `多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L7:  One Command to Empower Your Agent with Comprehensive Trading Capabilities
-> L103: - **2026-12-13** 📊 **Paper trading and shadow accounts** — Ask the agent to turn your trade journal into a strateg
-> L105: - **2026-12-12** 🔬 **Desk preview for multi-agent research** — Start a study with `/desk run` and keep chatting wh
+> L5:  Vibe-Trading: Your Personal Trading Agent
+> L9:  📄 Read the Technical Report &nbsp; arXiv: 2611.24845
+> L50:  pip install vibe-trading-ai
 
 ## 星数曲线
 
@@ -63,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `3d91548e5f58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `47471514f677` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # openhackai/OpenHack
 
-⭐ 5,951 · TypeScript · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
+⭐ 6,009 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/openhackai/OpenHack) · [官网](https://openhack.com) · 组织维护
 
-**本地 AI 安全扫描工具：审源码并测授权的 Web 应用**
+**本地运行的 AI 安全扫描器：源码审计与授权 Web 渗透测试**
 
-OpenHack 是一个本地运行的 AI 安全扫描器，功能分两块：源码扫描（映射代码库、分配审查任务、对候选发现做证据核验并给出可运行的 PoC）与渗透测试（在 Docker 沙箱内从外部测试运行中的 Web 应用，每个发现由独立 agent 复现）。扫描历史、发现与配置保存在本地工作区，无需账号。扫描须连接 AI 提供商，支持 API key、Codex/Claude Code 订阅登录及任意 OpenAI 兼容端点；结果在浏览器仪表盘或终端查看。渗透测试需本机运行 Docker。
+以 CLI 与浏览器仪表盘形式提供的本地 AI 安全扫描器。源码扫描模式将代码库分片、多轮审查、对候选发现进行反驳与证据判定，确认项附带可自行运行的 proof of concept；渗透测试模式在 Docker 沙箱内对授权的运行中 Web 应用做外部测试，由独立 agent 复现发现。数据保留在本地，扫描内容摘录发送给用户自选的 AI provider；支持花费上限、断点续扫、按严重度过滤与导出给编码 agent。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ OpenHack 是一个本地运行的 AI 安全扫描器，功能分两块：源码�
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,26 +20,27 @@ OpenHack 是一个本地运行的 AI 安全扫描器，功能分两块：源码�
 
 ## 能力要点
 
-- 源码扫描：候选发现经独立挑战与证据核验，确认项附可运行的 PoC
-- 渗透测试在 Docker 沙箱内进行，每个发现由单独 agent 复现
-- 支持 OpenAI/Anthropic API key、Codex/Claude Code 订阅登录、OpenAI 兼容自定义端点（含 vLLM/Ollama/LM Studio 等本地模型服务）
-- 所有请求带 X-OpenHack-Engagement 头，便于目标方识别测试流量
+- 源码扫描：多轮审查+发现反驳+证据判定，附 proof of concept
+- 渗透测试在 Docker 沙箱运行，每项发现由独立 agent 复现
+- 接入 OpenAI/Anthropic/OpenRouter 等 20+ provider 及自定义 OpenAI 兼容端点
+- 支持花费上限、扫描暂停/恢复、--json 输出与退出码集成 CI
 
 ## 适用场景
 
-- 对自有代码库做 AI 辅助安全审查并在仪表盘分级处置
-- 在授权范围内对运行中的 Web 应用做沙箱化渗透测试
-- 用本地模型服务（Ollama/vLLM）驱动扫描以保持数据不出本机
+- 对自己项目的代码库做 AI 辅助源码安全审查
+- 对获得授权的运行中 Web 应用执行渗透测试并复现发现
+- 将已验证发现交给编码 agent 修复
+- 本地化使用自有 API key 控制扫描成本与数据流向
 
 ## 场景标签
 
-`网络安全` `编码 Agent` · 领域:编码与开发
+`网络安全` `代码审查` `浏览器自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L7: OpenHack is a local AI security scanner. It reviews source code, and it pentests running web apps you are authorized
-> L13: - **Source scans** map your codebase, assign focused source reviews, challenge each candidate finding, and judge th
-> L95: A custom endpoint is set up in **Settings · Provider**: its name, base URL (usually ending in `/v1`), API (Chat Com
+> L7: OpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings i
+> L11: - **Source scans** map your codebase, review it in focused passes, challenge each candidate finding, and judge the 
+> L12: - **Pentests** test a running web app you are authorized to test from a Docker sandbox, reproduce each finding with
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `99e07884bd4a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f74d55663907` · [字段定义](../../DATASET.md)*

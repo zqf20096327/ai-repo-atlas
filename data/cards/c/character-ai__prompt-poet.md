@@ -1,6 +1,6 @@
 # character-ai/prompt-poet
 
-⭐ 1,162 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/character-ai/prompt-poet) · [官网](https://pypi.org/project/prompt-poet/) · 组织维护
+⭐ 1,161 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/character-ai/prompt-poet) · [官网](https://pypi.org/project/prompt-poet/) · 组织维护
 
 **低代码 prompt 模板库：用 YAML+Jinja2 动态构建 LLM 提示词**
 

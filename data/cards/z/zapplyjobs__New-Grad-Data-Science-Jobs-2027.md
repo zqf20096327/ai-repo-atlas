@@ -1,6 +1,6 @@
 # zapplyjobs/New-Grad-Data-Science-Jobs-2027
 
-⭐ 95 · HTML · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
+⭐ 95 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zapplyjobs/New-Grad-Data-Science-Jobs-2027) · [官网](https://zapplyjobs.github.io/New-Grad-Data-Science-Jobs-2027/) · 组织维护
 
 **面向应届生的数据科学/AI/量化岗位聚合看板，每10分钟更新**
 

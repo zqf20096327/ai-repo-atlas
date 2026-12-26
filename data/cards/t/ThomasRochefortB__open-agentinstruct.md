@@ -1,6 +1,6 @@
 # ThomasRochefortB/open-agentinstruct
 
-⭐ 30 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ThomasRochefortB/open-agentinstruct) · 个人维护
+⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ThomasRochefortB/open-agentinstruct) · 个人维护
 
 **为微调生成合成数据的 AgentInstruct 工作流复刻**
 

@@ -1,6 +1,6 @@
 # vdaubry/bottega
 
-⭐ 91 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/vdaubry/bottega) · 个人维护
+⭐ 92 · TypeScript · MIT · 推送 2026-10-05 · [GitHub](https://github.com/vdaubry/bottega) · 个人维护
 
 **面向工程团队的多 agent 编排工具：规格+参考实现**
 

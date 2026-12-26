@@ -1,6 +1,6 @@
 # vllm-project/vllm-torchtpu
 
-⭐ 164 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
+⭐ 164 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vllm-project/vllm-torchtpu) · [官网](https://vllm-torchtpu.readthedocs.io/) · 组织维护
 
 **vLLM 的 PyTorch 原生 TPU 后端插件，不改模型代码在 Google TPU 上运行推理**
 

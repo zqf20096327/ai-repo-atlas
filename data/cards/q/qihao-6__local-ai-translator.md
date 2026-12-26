@@ -1,6 +1,6 @@
 # qihao-6/local-ai-translator
 
-⭐ 3 · 推送 2026-12-20 · [GitHub](https://github.com/qihao-6/local-ai-translator) · [官网](https://chromewebstore.google.com/detail/pbekhadgdleijipeodikedbnkkinionb?utm_source=github&utm_medium=about&utm_campaign=reader_191_about_a) · 个人维护 · 中文 README
+⭐ 4 · 推送 2026-12-20 · [GitHub](https://github.com/qihao-6/local-ai-translator) · [官网](https://chromewebstore.google.com/detail/pbekhadgdleijipeodikedbnkkinionb?utm_source=github&utm_medium=about&utm_campaign=reader_191_about_a) · 个人维护 · 中文 README
 
 **面向消费者的 Chrome 离线双语翻译扩展，WebGPU 本地运行**
 

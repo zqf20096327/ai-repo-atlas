@@ -1,6 +1,6 @@
 # sagents-ai/sagents_live_debugger
 
-⭐ 30 · Elixir · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/sagents-ai/sagents_live_debugger) · [官网](https://hexdocs.pm/sagents_live_debugger/) · 组织维护
+⭐ 31 · Elixir · NOASSERTION · 推送 2026-11-19 · [GitHub](https://github.com/sagents-ai/sagents_live_debugger) · [官网](https://hexdocs.pm/sagents_live_debugger/) · 组织维护
 
 **给 Elixir Sagents 开发者的实时 agent 调试监控面板**
 

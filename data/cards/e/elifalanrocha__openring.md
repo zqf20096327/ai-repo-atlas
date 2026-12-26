@@ -1,6 +1,6 @@
 # elifalanrocha/openring
 
-⭐ 35 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 组织维护
+⭐ 36 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/elifalanrocha/openring) · [官网](https://realvalorai.com.br/openring) · 组织维护
 
 **自托管语音 AI 代理平台，兼容 Vapi API，可 100% 本地免费运行**
 

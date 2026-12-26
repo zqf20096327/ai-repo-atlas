@@ -1,6 +1,6 @@
 # cyanheads/clinicaltrialsgov-mcp-server
 
-⭐ 104 · TypeScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
+⭐ 104 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cyanheads/clinicaltrialsgov-mcp-server) · [官网](https://www.npmjs.com/package/clinicaltrialsgov-mcp-server) · 个人维护
 
 **面向 MCP 客户端的 ClinicalTrials.gov 试验检索与患者匹配服务器**
 

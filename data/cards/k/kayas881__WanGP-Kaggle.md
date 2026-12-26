@@ -1,6 +1,6 @@
 # kayas881/WanGP-Kaggle
 
-⭐ 22 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/WanGP-Kaggle) · 个人维护
+⭐ 23 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/WanGP-Kaggle) · 个人维护
 
 **在 Kaggle 免费 T4 上运行 WanGP 生成视频/图片/语音/音乐的笔记本**
 

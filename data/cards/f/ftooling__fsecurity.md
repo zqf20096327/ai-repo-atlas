@@ -1,6 +1,6 @@
 # ftooling/fsecurity
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ftooling/fsecurity) · [官网](https://ftooling.dev/) · 个人维护
+⭐ 9 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/fsecurity) · [官网](https://ftooling.dev/) · 个人维护
 
 **为 fcode 提供授权安全审计与渗透测试的垂直包**
 

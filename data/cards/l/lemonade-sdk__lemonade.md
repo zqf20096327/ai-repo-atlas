@@ -1,6 +1,6 @@
 # lemonade-sdk/lemonade
 
-⭐ 6,524 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
+⭐ 6,528 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/lemonade-sdk/lemonade) · [官网](https://lemonade-server.ai/) · 组织维护
 
 **本地 AI 服务器：在用户 GPU/NPU 上运行 LLM 与多模态模型**
 

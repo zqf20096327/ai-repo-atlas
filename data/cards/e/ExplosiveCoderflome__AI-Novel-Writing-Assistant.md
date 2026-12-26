@@ -1,6 +1,6 @@
 # ExplosiveCoderflome/AI-Novel-Writing-Assistant
 
-⭐ 3,878 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) · [官网](https://biznovelstudio.com) · 个人维护 · 中文 README
+⭐ 3,894 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) · [官网](https://biznovelstudio.com) · 个人维护 · 中文 README
 
 **面向新手作者的长篇小说 AI 创作工作台**
 

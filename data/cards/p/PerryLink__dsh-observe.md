@@ -1,6 +1,6 @@
 # PerryLink/dsh-observe
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 组织维护 · 中文 README
+⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-observe) · [官网](https://www.npmjs.com/package/dsh-observe) · 组织维护 · 中文 README
 
 **给 DeepSeek Harness 加可观测性：导出 OTLP/Langfuse 遥测**
 

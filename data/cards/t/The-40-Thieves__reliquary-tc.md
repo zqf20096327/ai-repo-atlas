@@ -1,6 +1,6 @@
 # The-40-Thieves/reliquary-tc
 
-⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/The-40-Thieves/reliquary-tc) · [官网](https://docs.the40thieves.dev/reliquary-tc) · 组织维护
+⭐ 20 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/The-40-Thieves/reliquary-tc) · [官网](https://docs.the40thieves.dev/reliquary-tc) · 组织维护
 
 **面向 Obsidian 笔记库的受治理 MCP 服务器**
 

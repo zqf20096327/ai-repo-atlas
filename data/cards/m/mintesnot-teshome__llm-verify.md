@@ -1,6 +1,6 @@
 # mintesnot-teshome/llm-verify
 
-⭐ 56 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mintesnot-teshome/llm-verify) · 个人维护
+⭐ 55 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/mintesnot-teshome/llm-verify) · 个人维护
 
 **检测 LLM API 是否真实提供所声称模型的取证工具**
 

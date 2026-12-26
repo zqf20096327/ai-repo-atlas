@@ -1,6 +1,6 @@
 # zeeekh35k/moli
 
-⭐ 381 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeeekh35k/moli) · [官网](https://zeeekh35k.github.io/moli/) · 个人维护
+⭐ 379 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/zeeekh35k/moli) · [官网](https://zeeekh35k.github.io/moli/) · 个人维护
 
 **面向 AI agent 的轻量无头浏览器，输出 Markdown 与语义树**
 

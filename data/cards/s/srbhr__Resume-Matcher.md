@@ -1,6 +1,6 @@
 # srbhr/Resume-Matcher
 
-⭐ 29,723 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/srbhr/Resume-Matcher) · [官网](https://resumematcher.fyi/) · 个人维护
+⭐ 29,730 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/srbhr/Resume-Matcher) · [官网](https://resumematcher.fyi/) · 个人维护
 
 **自托管简历定制工具：针对职位描述生成简历与求职信**
 

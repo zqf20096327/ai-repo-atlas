@@ -1,10 +1,10 @@
 # microsoft/apm
 
-⭐ 4,665 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
+⭐ 4,665 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/microsoft/apm) · [官网](https://microsoft.github.io/apm/) · 组织维护
 
-**为 coding agent 依赖（skills/插件/MCP）提供清单与锁file 的包管理器**
+**面向 agent 供应链的依赖管理器：一个清单锁定技能/插件/MCP**
 
-面向团队的 agent 供应链依赖管理 CLI：用 apm.yml 声明 skills、prompts、agents、hooks、插件与 MCP 服务器，apm install 将其写入各 harness（Claude Code、GitHub Copilot、Cursor、Codex 等）各自的配置格式，并记录 commit 与 SHA-256 哈希到 apm.lock.yaml。提供传递依赖解析、漂移检测、隐藏 Unicode 内容扫描、hooks/MCP 审批机制，以及 org 级 apm-policy.yml 策略（warn/block 模式）与 CycloneDX/SPDX 清单导出。包来源为 git 仓库，无需注册中心。
+APM 将 coding agent 加载的技能、指令、提示、hooks、插件与 MCP 服务器作为依赖管理：apm.yml 声明一次，apm install 按 Claude Code、GitHub Copilot、Cursor 等 harness 各自格式写入文件，并在 apm.lock.yaml 记录 commit 与 SHA-256 哈希。支持传递依赖解析、漂移检测、隐藏 Unicode 内容扫描、hooks/MCP 审批与组织级策略文件，提供 GitHub Action 在 CI 中按 lockfile 复现安装。面向在多仓库、多机器规模化运行 coding agent 的团队。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一份清单写入多种 harness 各自格式，lockfile 固定 commit 与 SHA-256
-- 传递依赖解析与发布版本化包（#v1.2.0 锁定）
-- apm audit 提供漂移检测与 CI 拉取请求检查
-- org 级策略文件控制允许的来源、MCP 服务器与可执行文件
+- apm.yml/apm.lock.yaml 清单与锁文件机制，含 SHA-256 完整性校验与 --frozen 复现安装
+- 一次声明写入多种 harness 格式（.mcp.json、.cursor/mcp.json、.codex/config.toml 等）
+- apm audit 漂移检测与 CI 拉取请求检查，apm approve 审批可执行部署
+- apm-policy.yml 组织策略：来源/MCP/可执行文件允许清单，warn 到 block 分阶段推行
 
 ## 适用场景
 
-- 团队统一管理各仓库的 agent skills 与 MCP 配置
-- 在 CI 中校验 agent 依赖未被篡改
-- 企业集中发布经过审批的 skills 与插件市场
+- 团队统一管理多个仓库中 agent 加载的技能、插件与 MCP 服务器
+- 在 CI 中校验 agent 依赖与 lockfile 一致，防止漂移
+- 企业通过内部 marketplace 与策略文件管控 agent 能力来源
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`编码 Agent` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **An open-source dependency manager for the agent supply chain.**
 > L18: **APM treats them as dependencies.** Declare them once in `apm.yml`. `apm install` writes each one in every harness
-> L64: - **One manifest, every harness you target** -- declared once, written for Copilot, Claude Code, Grok Build, Cursor
+> L87: Teams that run coding agents at scale end up building the same thing: a central team publishes approved skills, plu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `624086ecf044` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cd3f0abe3a76` · [字段定义](../../DATASET.md)*

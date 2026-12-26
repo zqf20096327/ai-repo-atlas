@@ -1,6 +1,6 @@
 # inclusionAI/Uni-merge
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护
+⭐ 38 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/inclusionAI/Uni-merge) · [官网](https://www.inclusion-ai.org/Uni-merge/) · 组织维护
 
 **免训练模型合并工具包：将多个 LLM/MLLM 专家融合为单模型**
 

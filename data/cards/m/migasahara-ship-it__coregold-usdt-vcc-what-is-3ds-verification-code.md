@@ -1,6 +1,6 @@
 # migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code
 
-⭐ 31 · 推送 2026-12-21 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 32 · 推送 2026-12-21 · [GitHub](https://github.com/migasahara-ship-it/coregold-usdt-vcc-what-is-3ds-verification-code) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **讲解 3DS 验证码机制及 CoreGold 虚拟卡获取验证码的教程**
 

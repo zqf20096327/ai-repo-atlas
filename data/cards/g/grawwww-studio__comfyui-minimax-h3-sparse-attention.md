@@ -1,6 +1,6 @@
 # grawwww-studio/comfyui-minimax-h3-sparse-attention
 
-⭐ 5 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grawwww-studio/comfyui-minimax-h3-sparse-attention) · 组织维护
+⭐ 6 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/grawwww-studio/comfyui-minimax-h3-sparse-attention) · 组织维护
 
 **ComfyUI 上 MiniMax H3 图生视频的提速工作流与实测数据集**
 

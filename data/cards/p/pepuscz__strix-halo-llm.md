@@ -1,6 +1,6 @@
 # pepuscz/strix-halo-llm
 
-⭐ 42 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
+⭐ 42 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pepuscz/strix-halo-llm) · 个人维护
 
 **在 Strix Halo 迷你主机上部署本地大模型的可复现 Ansible 配方与实测数据**
 

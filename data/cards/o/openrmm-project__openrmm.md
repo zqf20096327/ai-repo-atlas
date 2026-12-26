@@ -1,6 +1,6 @@
 # openrmm-project/openrmm
 
-⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/openrmm-project/openrmm) · [官网](https://openrmm.io) · 组织维护
+⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/openrmm-project/openrmm) · [官网](https://openrmm.io) · 组织维护
 
 **给 MSP/IT 管理员的开源自托管 RMM，内置 AI 助手**
 

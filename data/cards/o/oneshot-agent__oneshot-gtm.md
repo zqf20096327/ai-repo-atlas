@@ -1,6 +1,6 @@
 # oneshot-agent/oneshot-gtm
 
-⭐ 543 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oneshot-agent/oneshot-gtm) · [官网](https://oneshot-gtm.com) · 组织维护
+⭐ 542 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/oneshot-agent/oneshot-gtm) · [官网](https://oneshot-gtm.com) · 组织维护
 
 **给技术创始人的 GTM 外联 agent，含 CLI 与本地仪表盘**
 

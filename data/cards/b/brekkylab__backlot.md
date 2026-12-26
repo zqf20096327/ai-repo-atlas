@@ -1,6 +1,6 @@
 # brekkylab/backlot
 
-⭐ 236 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/brekkylab/backlot) · [官网](https://pypi.org/project/backlot) · 个人维护
+⭐ 235 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/brekkylab/backlot) · [官网](https://pypi.org/project/backlot) · 个人维护
 
 **本地模拟 Slack/Gmail 等 SaaS API，供集成开发与 agent 测试**
 

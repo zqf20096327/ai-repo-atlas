@@ -1,6 +1,6 @@
 # badhope/badseed
 
-⭐ 37 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
+⭐ 37 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/badhope/badseed) · [官网](https://bs.badhope.top) · 个人维护 · 中文 README
 
 **自托管的个人 AI 工作台：对话、智能体、自动化一站集成**
 

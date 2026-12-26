@@ -1,6 +1,6 @@
 # darshi1337/apogee
 
-⭐ 150 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
+⭐ 153 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/darshi1337/apogee) · [官网](https://darshi1337.github.io/apogee/) · 个人维护
 
 **本地优先浏览器扩展：隐私保护地总结文章、视频、PDF**
 

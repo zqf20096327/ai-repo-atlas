@@ -1,6 +1,6 @@
 # awangwang123/jianhao-travel-planner
 
-⭐ 466 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/awangwang123/jianhao-travel-planner) · 个人维护 · 中文 README
+⭐ 467 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/awangwang123/jianhao-travel-planner) · 个人维护 · 中文 README
 
 **给 AI 助手用的开源旅行规划技能：生成可离线查看的 HTML 路书**
 

@@ -1,6 +1,6 @@
 # aminoy77/HelloChusquis
 
-⭐ 11 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aminoy77/HelloChusquis) · [官网](https://aminoy77.github.io/HelloChusquis/) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aminoy77/HelloChusquis) · [官网](https://aminoy77.github.io/HelloChusquis/) · 个人维护
 
 **本地优先的终端 AI agent：对话、工具执行与记忆一体的工作台**
 

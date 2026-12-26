@@ -1,6 +1,6 @@
 # datagallery-ai/dataagent
 
-⭐ 666 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
+⭐ 666 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/datagallery-ai/dataagent) · [官网](https://datagallery-ai.github.io/dataagent/) · 组织维护 · 中文 README
 
 **企业数据分析 AI agent 工作台：自然语言提问并保留执行痕迹**
 

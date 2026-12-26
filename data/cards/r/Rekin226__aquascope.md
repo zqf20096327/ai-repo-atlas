@@ -1,6 +1,6 @@
 # Rekin226/aquascope
 
-⭐ 31 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护
+⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Rekin226/aquascope) · [官网](https://rekin226-aquascope-explorer.static.hf.space/) · 个人维护
 
 **给水文学研究者的一站式河流数据分析与开放数据平台**
 

@@ -1,6 +1,6 @@
 # maps-as-data/MapReader
 
-⭐ 156 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/maps-as-data/MapReader) · [官网](https://mapreader.readthedocs.io/en/latest/) · 组织维护
+⭐ 156 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/maps-as-data/MapReader) · [官网](https://mapreader.readthedocs.io/en/latest/) · 组织维护
 
 **面向研究者的地图图像批量分析与文本识别 CV 流水线库**
 

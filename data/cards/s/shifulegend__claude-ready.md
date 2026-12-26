@@ -1,6 +1,6 @@
 # shifulegend/claude-ready
 
-⭐ 273 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shifulegend/claude-ready) · 个人维护
+⭐ 301 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shifulegend/claude-ready) · 个人维护
 
 **给 Claude Code 用户一键审计仓库并生成 CLAUDE.md、规则与权限配置的技能**
 

@@ -1,6 +1,6 @@
 # daydreaming72/xiaoman-studio
 
-⭐ 4 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/daydreaming72/xiaoman-studio) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/daydreaming72/xiaoman-studio) · 个人维护 · 中文 README
 
 **给 ComfyUI 的中文创作界面，本地模型整理提示词出图**
 

@@ -1,6 +1,6 @@
 # computesdk/computesdk
 
-⭐ 323 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/computesdk/computesdk) · [官网](https://www.computesdk.com) · 组织维护
+⭐ 324 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/computesdk/computesdk) · [官网](https://www.computesdk.com) · 组织维护
 
 **为 agent 代码执行与 CI 任务路由沙箱计算的开发者 SDK**
 

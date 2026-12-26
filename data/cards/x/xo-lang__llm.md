@@ -1,6 +1,6 @@
 # xo-lang/llm
 
-⭐ 3 · Metal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xo-lang/llm) · [官网](https://xolang.dev/docs/llm/) · 组织维护
+⭐ 3 · Metal · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xo-lang/llm) · [官网](https://xolang.dev/docs/llm/) · 组织维护
 
 **纯 Xo 语言的端到端 LLM 推理与训练栈，零 Python 依赖**
 

@@ -1,6 +1,6 @@
 # isakskogstad/Riksdag-Regering-MCP
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/isakskogstad/Riksdag-Regering-MCP) · [官网](https://github.com/KSAklfszf921/Riksdag-Regering-MCP) · 个人维护
+⭐ 31 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/isakskogstad/Riksdag-Regering-MCP) · [官网](https://github.com/KSAklfszf921/Riksdag-Regering-MCP) · 个人维护
 
 **让 AI 助手查询瑞典议会与政府公开数据的 MCP 服务器**
 

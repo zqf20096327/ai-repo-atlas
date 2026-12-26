@@ -1,6 +1,6 @@
 # Samsung/tizen-agent-skills
 
-⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Samsung/tizen-agent-skills) · [官网](https://github.com/Samsung/tizen-agent-skills#readme) · 组织维护
+⭐ 30 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Samsung/tizen-agent-skills) · [官网](https://github.com/Samsung/tizen-agent-skills#readme) · 组织维护
 
 **给 AI 编码代理用的 Tizen 开发技能与插件集**
 

@@ -1,6 +1,6 @@
 # notY0rick/matplotlib_ai
 
-⭐ 30 · Jupyter Notebook · MIT · 推送 2026-04-10 · [GitHub](https://github.com/notY0rick/matplotlib_ai) · [官网](https://pypi.org/project/matplotlib-ai/) · 个人维护
+⭐ 31 · Jupyter Notebook · MIT · 推送 2026-04-10 · [GitHub](https://github.com/notY0rick/matplotlib_ai) · [官网](https://pypi.org/project/matplotlib-ai/) · 个人维护
 
 **调用 GPT 用自然语言生成 matplotlib 图表代码的 Python 库**
 

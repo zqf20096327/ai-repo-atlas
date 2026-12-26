@@ -1,6 +1,6 @@
 # windreach/ergatai
 
-⭐ 103 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/windreach/ergatai) · 个人维护 · 中文 README
+⭐ 104 · TypeScript · Apache-2.0 · 推送 2026-11-30 · [GitHub](https://github.com/windreach/ergatai) · 个人维护 · 中文 README
 
 **把多个 AI 编码 agent 组成协作团队的桌面工作区**
 

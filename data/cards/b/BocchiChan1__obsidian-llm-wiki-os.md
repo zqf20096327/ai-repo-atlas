@@ -1,6 +1,6 @@
 # BocchiChan1/obsidian-llm-wiki-os
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BocchiChan1/obsidian-llm-wiki-os) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/BocchiChan1/obsidian-llm-wiki-os) · 个人维护
 
 **把 Obsidian 知识库改造成带本地 AI 检索与安全护栏的知识管理架构包**
 

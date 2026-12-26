@@ -1,6 +1,6 @@
 # Saganaki22/ComfyUI-AudioSR
 
-⭐ 106 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-AudioSR) · [官网](https://huggingface.co/drbaph/AudioSR) · 个人维护
+⭐ 107 · Python · MIT · 推送 2026-02-12 · [GitHub](https://github.com/Saganaki22/ComfyUI-AudioSR) · [官网](https://huggingface.co/drbaph/AudioSR) · 个人维护
 
 **ComfyUI 音频超分节点：用潜扩散将音频升至 48kHz**
 

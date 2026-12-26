@@ -1,6 +1,6 @@
 # jrvrc/open-neural-bus
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jrvrc/open-neural-bus) · [官网](https://jrvrc.github.io/open-neural-bus/) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jrvrc/open-neural-bus) · [官网](https://jrvrc.github.io/open-neural-bus/) · 个人维护
 
 **冻结 Transformer 骨干上热插拔神经专家卡匣的开放 ABI**
 

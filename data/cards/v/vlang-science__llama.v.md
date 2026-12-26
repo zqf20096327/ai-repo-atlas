@@ -1,6 +1,6 @@
 # vlang-science/llama.v
 
-⭐ 24 · V · MIT · 推送 2026-12-23 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
+⭐ 24 · V · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vlang-science/llama.v) · [官网](https://vlang-science.github.io/llama.v/) · 组织维护
 
 **V 语言编写的 GGUF 本地推理工具：文本/图像/音频/嵌入**
 

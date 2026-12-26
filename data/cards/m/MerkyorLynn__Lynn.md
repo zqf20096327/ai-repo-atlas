@@ -1,6 +1,6 @@
 # MerkyorLynn/Lynn
 
-⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
+⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MerkyorLynn/Lynn) · [官网](https://download.merkyorlynn.com/download.html) · 个人维护 · 中文 README
 
 **开源桌面 AI Agent 与 CLI：对话完成任务并留长期记忆**
 

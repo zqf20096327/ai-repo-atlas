@@ -1,6 +1,6 @@
 # ninedter/llm-usage-tracker
 
-⭐ 22 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/ninedter/llm-usage-tracker) · 个人维护
+⭐ 23 · TypeScript · 推送 2026-12-12 · [GitHub](https://github.com/ninedter/llm-usage-tracker) · 个人维护
 
 **自托管的 Claude/Grok/Codex 等用量追踪仪表盘**
 

@@ -1,6 +1,6 @@
 # andrew-serrao/bloomgauge
 
-⭐ 27 · Python · NOASSERTION · 推送 2026-12-07 · [GitHub](https://github.com/andrew-serrao/bloomgauge) · [官网](https://bloomgauge.io) · 个人维护
+⭐ 27 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/andrew-serrao/bloomgauge) · [官网](https://bloomgauge.io) · 个人维护
 
 **Apple Silicon Mac 上的 Darkbloom 收益仪表盘与模型管理工具**
 

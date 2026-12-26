@@ -1,6 +1,6 @@
 # pixgt-ai/awesome-ecommerce-ai-tools
 
-⭐ 30 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/pixgt-ai/awesome-ecommerce-ai-tools) · 个人维护 · 中文 README
+⭐ 30 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/pixgt-ai/awesome-ecommerce-ai-tools) · 个人维护 · 中文 README
 
 **给电商/跨境卖家按场景定位 AI 视觉工具的清单**
 

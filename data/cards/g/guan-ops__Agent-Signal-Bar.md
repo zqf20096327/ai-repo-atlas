@@ -1,6 +1,6 @@
 # guan-ops/Agent-Signal-Bar
 
-⭐ 74 · Swift · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护 · 中文 README
+⭐ 74 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/guan-ops/Agent-Signal-Bar) · [官网](https://agentsignalbar.app) · 个人维护 · 中文 README
 
 **给 AI Agent 用户的状态信号灯：菜单栏查看运行状态**
 

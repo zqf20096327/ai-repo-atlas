@@ -1,6 +1,6 @@
 # townsendmerino/goinfer
 
-⭐ 32 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/townsendmerino/goinfer) · [官网](https://goinfer.dev) · 个人维护
+⭐ 35 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/townsendmerino/goinfer) · [官网](https://goinfer.dev) · 个人维护
 
 **纯 Go 的本地 LLM 推理库：无 cgo、单静态二进制、结构化输出**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

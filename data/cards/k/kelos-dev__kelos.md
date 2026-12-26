@@ -1,6 +1,6 @@
 # kelos-dev/kelos
 
-⭐ 376 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kelos-dev/kelos) · 组织维护
+⭐ 376 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kelos-dev/kelos) · 组织维护
 
 **为开发者在 Kubernetes 上编排自主 AI 编码 agent 的工作流框架**
 

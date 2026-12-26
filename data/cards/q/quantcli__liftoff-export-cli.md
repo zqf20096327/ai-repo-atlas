@@ -1,6 +1,6 @@
 # quantcli/liftoff-export-cli
 
-⭐ 15 · Go · MIT · 推送 2026-12-08 · [GitHub](https://github.com/quantcli/liftoff-export-cli) · 组织维护
+⭐ 15 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/quantcli/liftoff-export-cli) · 组织维护
 
 **从 Liftoff 健身应用导出并分析训练数据的命令行工具**
 

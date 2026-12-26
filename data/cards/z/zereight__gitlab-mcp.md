@@ -1,10 +1,10 @@
 # zereight/gitlab-mcp
 
-⭐ 2,169 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护
+⭐ 2,168 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zereight/gitlab-mcp) · [官网](https://zereight.github.io/gitlab-mcp/) · 个人维护 · 中文 README
 
-**面向 MCP 客户端的 GitLab MCP 服务器，提供 294 个工具管理 GitLab 资源**
+**面向 AI 客户端的 GitLab MCP 服务器，覆盖 294 个工具**
 
-通过 GitLab REST/GraphQL API 暴露 294 个工具（默认仅加载 40 个以控制 token 预算，其余经 discover_tools 按会话激活）的项目、MR、issue、pipeline、wiki 管理服务器，供 Claude Code、Cursor 等支持 MCP 的客户端调用。支持 PAT、本地 OAuth、MCP OAuth 代理与远程授权四种认证，stdio/SSE/Streamable HTTP 三种传输；另有不依赖 MCP 的 CLI 路径。需要 Node.js >=20。内置 GitLab 官方 MCP 服务器的对比说明。
+通过 GitLab REST/GraphQL API 暴露项目、合并请求、issue、流水线、wiki、发布、里程碑等操作的 MCP 服务器。默认仅加载约 40 个核心工具以控制 token 预算，可按会话调用 discover_tools 激活类别，总计 294 个工具。支持 PAT、本地 OAuth2、MCP OAuth 代理与远程授权四种认证方式，传输层覆盖 stdio、SSE 与 Streamable HTTP；另提供 Skill + CLI 等价路径，不注册 MCP 也可在终端执行相同工作流。MIT 许可，需 Node.js 20 以上。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 294 个工具，默认 core 工具集 40 个，discover_tools 按需激活
-- PAT、本地 OAuth2、MCP OAuth、远程授权四种认证方式
-- stdio、SSE、Streamable HTTP 三种传输，支持自托管 GitLab
-- jmespath 结果过滤与 compact 输出以缩减 MCP 回复体积
+- 默认 40 工具、按需 discover_tools 激活，总计 294 个工具
+- PAT / 本地 OAuth2 / MCP OAuth / 远程授权四种认证方式
+- stdio、SSE、Streamable HTTP 三种传输方式
+- Skill + CLI 等价路径，可脱离 MCP 在终端使用
 
 ## 适用场景
 
-- 让 Claude Code / Cursor 等 MCP 客户端直接查看与操作 GitLab MR、issue、pipeline
-- 读取失败的 pipeline job 日志而无需在 GitLab UI 中翻找
-- 多用户部署中每个调用者用各自 token 访问共享 MCP 服务
+- 让 Claude Code、Cursor 等 MCP 客户端直接读取 MR diff 与流水线日志
+- 团队通过自托管 HTTP 端点共享 GitLab 操作能力
+- 用 jmespath 过滤与紧凑结果控制上下文 token 消耗
 
 ## 场景标签
 
- · 领域:开发者工具/LLM 工具集成
+ · 领域:开发者工具/LLM 工具接入
 
 ## 证据(README 行号)
 
-> L3: # GitLab MCP Server
 > L21: **Default: 40 tools** (38 `core` + `discover_tools` + `help`). 294 tools exist in total (291 in toolsets + `execute
 > L142: **Agent-workflow-optimized GitLab MCP** — manage projects, merge requests, issues, pipelines, wiki, releases, tags
+> L153: - **Client-friendly setup** — examples for Claude Code, Codex, Antigravity, OpenCode, Copilot, Cline, Roo Code, Cu
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `14df3ca68ddf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `410448cdecd8` · [字段定义](../../DATASET.md)*

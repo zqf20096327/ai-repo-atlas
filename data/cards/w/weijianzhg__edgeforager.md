@@ -1,6 +1,6 @@
 # weijianzhg/edgeforager
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/weijianzhg/edgeforager) · [官网](https://tunedtensor.com/edgeforager) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/weijianzhg/edgeforager) · [官网](https://tunedtensor.com/edgeforager) · 个人维护
 
 **自托管 AI 市场研究分析工具：监控预测市场与金融资产**
 

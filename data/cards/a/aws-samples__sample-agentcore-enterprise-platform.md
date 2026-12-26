@@ -1,6 +1,6 @@
 # aws-samples/sample-agentcore-enterprise-platform
 
-⭐ 28 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/sample-agentcore-enterprise-platform) · 组织维护
+⭐ 29 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/aws-samples/sample-agentcore-enterprise-platform) · 组织维护
 
 **在 AWS Bedrock AgentCore 上部署生产级 AI agent 平台基线**
 

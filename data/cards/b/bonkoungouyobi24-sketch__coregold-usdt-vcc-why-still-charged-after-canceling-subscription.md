@@ -1,6 +1,6 @@
 # bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription
 
-⭐ 29 · 推送 2026-12-21 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 31 · 推送 2026-12-21 · [GitHub](https://github.com/bonkoungouyobi24-sketch/coregold-usdt-vcc-why-still-charged-after-canceling-subscription) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向海外服务订阅用户的取消扣款原因盘点与虚拟卡防扣费教程**
 

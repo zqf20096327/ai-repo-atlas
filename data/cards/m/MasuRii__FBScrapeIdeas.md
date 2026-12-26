@@ -1,6 +1,6 @@
 # MasuRii/FBScrapeIdeas
 
-⭐ 75 · Python · MIT · 推送 2025-12-30 · [GitHub](https://github.com/MasuRii/FBScrapeIdeas) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **登录抓取 Facebook 群组帖子并做 AI 分类分析的 CLI 工具**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

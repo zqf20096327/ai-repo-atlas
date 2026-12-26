@@ -1,6 +1,6 @@
 # FairyFali/SLMs-Survey
 
-⭐ 263 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FairyFali/SLMs-Survey) · 组织维护
+⭐ 265 · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FairyFali/SLMs-Survey) · 组织维护
 
 **宾州州立团队的小语言模型综述论文配套文献清单**
 

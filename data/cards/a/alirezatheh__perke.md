@@ -1,6 +1,6 @@
 # alirezatheh/perke
 
-⭐ 76 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
+⭐ 77 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/alirezatheh/perke) · [官网](https://perke-demo.streamlit.app) · 个人维护
 
 **给波斯语文本做无监督关键词抽取并生成 RTL 可视化的 Python 工具包**
 

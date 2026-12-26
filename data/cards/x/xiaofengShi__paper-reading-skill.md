@@ -1,6 +1,6 @@
 # xiaofengShi/paper-reading-skill
 
-⭐ 35 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
+⭐ 35 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiaofengShi/paper-reading-skill) · [官网](https://xiaofengshi.github.io/paper-reading-skill/) · 个人维护 · 中文 README
 
 **让 Agent 生成可视化、可溯源论文精读 HTML 的技能**
 

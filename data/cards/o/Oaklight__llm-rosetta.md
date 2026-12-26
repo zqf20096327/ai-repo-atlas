@@ -1,6 +1,6 @@
 # Oaklight/llm-rosetta
 
-⭐ 107 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护
+⭐ 107 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Oaklight/llm-rosetta) · [官网](https://llm-rosetta.readthedocs.io) · 个人维护
 
 **面向开发者的 LLM API 格式互转库与自托管网关**
 

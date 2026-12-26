@@ -1,16 +1,16 @@
 # ArvinLovegood/go-stock
 
-⭐ 8,480 · Go · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.sparkmemory.top) · 个人维护 · 中文 README
+⭐ 8,480 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ArvinLovegood/go-stock) · [官网](https://go-stock.vip) · 个人维护 · 中文 README
 
-**面向个人投资者的 LLM 桌面股票分析工作台**
+**面向个人投资研究者的桌面 AI 股票分析工作台**
 
-基于 Wails、Vue 3 与大语言模型的桌面应用，覆盖 A股/港股/美股/ETF/基金/合约行情、K 线技术分析与资讯聚合。AI 部分包括三种 Agent 模式（React、PlanExecute、DeepAgents）、150+ 数据工具、知识库与长期记忆、每日复盘与盘前策略生成、15 路买卖点信号监控预警、提示词回测。启动后在本机提供 REST 与 MCP 接口，170+ 工具可被外部 MCP 客户端调用，带回环访问、Token 鉴权与三级授权。提供 Windows/Linux/macOS 多架构发布产物，数据保留在本地。
+基于 Wails + Vue 3 + Go + 大语言模型的桌面应用，覆盖 A股/港股/美股/ETF/基金/合约行情与 K 线技术分析，内置 React/PlanExecute/DeepAgents 三种模式的 AI 智能体（150+ 数据工具、MCP、知识库、多轮记忆）、每日复盘、盘前策略、15 路买卖点信号监控与飞书/钉钉/桌面推送、提示词回测。本地 REST 与 MCP 接口监听 127.0.0.1:32168，带 Token 鉴权与三级权限控制。提供 Windows/Linux/macOS 发布产物，数据保留在本地。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- AI 智能体三种模式，150+ 数据工具、MCP 与多轮记忆
-- 本地 REST + MCP Streamable HTTP 接入，170+ 工具暴露给 MCP 客户端
-- 15 路买卖点信号监控与飞书/钉钉/桌面通知推送
-- 提示词模板回测与推荐收益回测统计
+- AI 智能体支持 React、PlanExecute、DeepAgents 三种模式与 150+ 数据工具
+- 本地 REST + MCP Streamable HTTP 接入，暴露 170+ 工具并按域订阅
+- 15 路买卖点信号后台监控与飞书/钉钉/桌面通知
+- 提示词回测：历史行情重放，输出胜率/回撤/夏普等指标对比
 
 ## 适用场景
 
-- 个人投资者用 AI 生成每日复盘与盘前策略
-- 后台监控自选股买卖点信号并推送预警
-- 把行情与分析工具接入自己的 MCP 客户端
-- 对多个提示词模板做历史行情回测对比
+- 用 AI 智能体对自选股做深度研究和对话提问
+- 每天自动生成复盘报告与盘前策略并推送到飞书/钉钉
+- 后台常驻监控买卖点信号并接收预警
+- 通过 MCP 把行情与选股工具接入其他 AI 客户端
 
 ## 场景标签
 
@@ -40,8 +40,7 @@
 
 > L3: ### 面向个人投资研究的桌面智能分析工作台
 > L5: 基于 Wails、Vue 3 和大语言模型，覆盖股票、基金、行情、K 线、资讯、AI 智能体、知识库与本地工具集成能力。
-> L117: 启动后在本机 `127.0.0.1:32168` 提供接口，同时支持 REST 与 MCP Streamable HTTP，可把 go-stock 作为连接器接入 WorkBuddy 等 MCP 客户端。
-> L130: |OpenAI|✅|可接入任何 OpenAI 接口格式模型|
+> L21: |AI 智能体|React、PlanExecute、DeepAgents 三种模式；150+ 数据工具、技能、MCP、视觉理解与多轮记忆|
 
 ## 星数曲线
 
@@ -57,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f8b209807302` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `042a86af7092` · [字段定义](../../DATASET.md)*

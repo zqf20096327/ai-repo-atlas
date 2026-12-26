@@ -1,6 +1,6 @@
 # waw666waw666/RegisterHub
 
-⭐ 943 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
+⭐ 979 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/waw666waw666/RegisterHub) · [官网](https://waw666waw666.github.io/registerhub-demo/) · 个人维护 · 中文 README
 
 **账号自动化注册工作台：可视化面板+AI Agent 写适配器**
 

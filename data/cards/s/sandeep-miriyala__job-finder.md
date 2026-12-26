@@ -1,6 +1,6 @@
 # sandeep-miriyala/job-finder
 
-⭐ 20 · Rust · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/sandeep-miriyala/job-finder) · [官网](https://sandeep-miriyala.github.io/job-finder/) · 个人维护
+⭐ 20 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/sandeep-miriyala/job-finder) · [官网](https://sandeep-miriyala.github.io/job-finder/) · 个人维护
 
 **给求职者的 AI 职位搜索代理：评分、求职信与追踪面板**
 

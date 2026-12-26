@@ -1,6 +1,6 @@
 # lipengtao1985-tech/ASC
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/lipengtao1985-tech/ASC) · 个人维护 · 中文 README
+⭐ 3 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lipengtao1985-tech/ASC) · 个人维护 · 中文 README
 
 **材料科研人员用本地 LLM 自然语言构建原子结构模型**
 

@@ -1,6 +1,6 @@
 # axisvela/praxo-core-r
 
-⭐ 4 · R · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-r) · [官网](https://axisvela.github.io/praxo-core/languages/r/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **R 语言的嵌入式 AI agent 框架，含工具与策略**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 R 实现：以进程内 agent loop 形式嵌入应用，提供工
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

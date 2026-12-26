@@ -1,6 +1,6 @@
 # StevenLiu-95/MayaAgent
 
-⭐ 26 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/StevenLiu-95/MayaAgent) · 个人维护 · 中文 README
+⭐ 27 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/StevenLiu-95/MayaAgent) · 个人维护 · 中文 README
 
 **面向 Maya 游戏开发管线的 AI Agent，用自然语言驱动建模到导出全流程**
 

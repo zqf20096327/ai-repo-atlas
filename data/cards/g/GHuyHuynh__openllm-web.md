@@ -1,6 +1,6 @@
 # GHuyHuynh/openllm-web
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/GHuyHuynh/openllm-web) · [官网](https://openllm-web.vercel.app/) · 个人维护
+⭐ 10 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GHuyHuynh/openllm-web) · [官网](https://openllm-web.vercel.app/) · 个人维护
 
 **自托管浏览器内 LLM 聊天应用：模型在用户 GPU 上推理**
 

@@ -1,10 +1,10 @@
 # jgravelle/jcodemunch-mcp
 
-⭐ 2,925 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
+⭐ 2,928 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/jgravelle/jcodemunch-mcp) · [官网](https://jcodemunch.com/) · 个人维护
 
-**供 AI 编码代理按符号检索代码的本地 MCP 服务器**
+**面向 AI 编码代理的符号级代码检索 MCP 服务器**
 
-基于 tree-sitter AST 解析的 MCP 服务器，对代码库一次性建立索引，存储符号元数据（签名、类型、限定名、字节偏移），代理通过 search_symbols、get_symbol_source、get_blast_radius 等工具按函数/类粒度取回代码而非整文件读取，以降低上下文窗口消耗。本地运行，无需 API key。README 给出 15 次检索的 token 对比基准与 A/B 测试报告。个人使用免费，商业使用需购买许可。通过 uv/uvx/pipx/pip 安装，支持 Claude Desktop bundle。
+以 tree-sitter AST 解析代码库，一次性建立本地符号索引（签名、类型、限定名、摘要、字节偏移），供 MCP 客户端按符号而非整文件取回源码。提供 search_symbols、get_symbol_source、get_call_hierarchy、get_blast_radius、assemble_task_context 等工具，README 附带 token 消耗基准与复现方法。本地运行，无需 API key；通过 uv tool 安装，init 为各客户端写入配置；个人使用免费，商业使用需购买许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- tree-sitter AST 解析，按符号而非文件检索代码
-- get_blast_radius/find_importers 等结构化查询
-- 本地索引与本地运行，无需 API key 和账户
-- 提供 15 次检索基准的可复现方法与数据
+- tree-sitter 解析的符号级索引，按字节精度取回单个函数/类
+- get_blast_radius 与 find_importers 等结构性查询
+- 默认六工具前门，jcodemunch-mcp surface 查看对外工具集
+- starter packs 提供未克隆框架的符号索引（免费包无需许可）
 
 ## 适用场景
 
-- 让编码代理只取需要的函数源码而不读整个文件
-- 修改前查看改动会影响哪些文件与符号
-- 查询未克隆的框架符号（starter packs）
+- 让编码代理只取需要的函数源码以节省上下文窗口
+- 改动前查询某符号的受影响文件与符号范围
+- 查看未克隆框架的签名与导入关系
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: **An MCP server that retrieves source code by symbol, not by file, using tree-sitter AST parsing.** It uses 96.3% fe
 > L30: **jCodeMunch indexes a codebase once and lets agents retrieve only the exact code they need**: functions, classes, 
-> L9: Works with **Claude Code**, **Cursor**, **VS Code**, **Codex CLI**, **Windsurf**, **Continue**, and any MCP-compatib
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4e7261cd2839` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `86a3d6d0b647` · [字段定义](../../DATASET.md)*

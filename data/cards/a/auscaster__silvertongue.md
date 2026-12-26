@@ -1,6 +1,6 @@
 # auscaster/silvertongue
 
-⭐ 111 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/auscaster/silvertongue) · [官网](https://silvertongue.dev) · 个人维护
+⭐ 110 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/auscaster/silvertongue) · [官网](https://silvertongue.dev) · 个人维护
 
 **为 agent 与 PR 提供 65+ 名人文风的改写目录与代码评审 Action**
 

@@ -1,6 +1,6 @@
 # c2dc/AB-TRAP
 
-⭐ 60 · Jupyter Notebook · 推送 2025-12-30 · [GitHub](https://github.com/c2dc/AB-TRAP) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **五步流程的网络入侵检测系统 ML 开发框架**
 

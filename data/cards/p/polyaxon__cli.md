@@ -1,6 +1,6 @@
 # polyaxon/cli
 
-⭐ 20 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/polyaxon/cli) · [官网](https://docs.polyaxon.com/) · 组织维护
+⭐ 20 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/polyaxon/cli) · [官网](https://docs.polyaxon.com/) · 组织维护
 
 **面向数据科学团队的 MLOps 平台客户端与 CLI**
 

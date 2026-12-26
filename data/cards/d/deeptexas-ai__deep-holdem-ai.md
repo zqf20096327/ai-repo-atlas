@@ -1,6 +1,6 @@
 # deeptexas-ai/deep-holdem-ai
 
-⭐ 34 · C++ · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/deeptexas-ai/deep-holdem-ai) · [官网](https://deeptexas-ai.github.io/deep-holdem-ai/) · 组织维护 · 中文 README
+⭐ 35 · C++ · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/deeptexas-ai/deep-holdem-ai) · [官网](https://deeptexas-ai.github.io/deep-holdem-ai/) · 组织维护 · 中文 README
 
 **HUNL 德州扑克 AI 研究源码：CFR/ReBeL/自博弈训练**
 

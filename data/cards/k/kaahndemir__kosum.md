@@ -1,6 +1,6 @@
 # kaahndemir/kosum
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kaahndemir/kosum) · 组织维护
+⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kaahndemir/kosum) · 组织维护
 
 **让 42 学生在本机用 Bilge 模型执行文件与编译任务的桌面端**
 

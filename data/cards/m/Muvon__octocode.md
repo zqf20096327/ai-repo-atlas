@@ -1,6 +1,6 @@
 # Muvon/octocode
 
-⭐ 534 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Muvon/octocode) · [官网](https://octomind.run/product/octocode) · 组织维护
+⭐ 535 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Muvon/octocode) · [官网](https://octomind.run/product/octocode) · 组织维护
 
 **面向 AI 助手的代码库语义搜索与依赖图 MCP 服务器**
 

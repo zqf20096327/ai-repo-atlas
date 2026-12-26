@@ -1,6 +1,6 @@
 # iamthinbaker/curso_ia_nlp
 
-⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iamthinbaker/curso_ia_nlp) · [官网](http://thinbaker.com/curso_ia_nlp/) · 个人维护
+⭐ 12 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iamthinbaker/curso_ia_nlp) · [官网](http://thinbaker.com/curso_ia_nlp/) · 个人维护
 
 **面向非技术背景的 AI 与 NLP 实践教程（西语）**
 

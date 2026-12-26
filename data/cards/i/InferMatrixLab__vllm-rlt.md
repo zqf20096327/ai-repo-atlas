@@ -1,6 +1,6 @@
 # InferMatrixLab/vllm-rlt
 
-⭐ 246 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/InferMatrixLab/vllm-rlt) · 组织维护 · 中文 README
+⭐ 247 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/InferMatrixLab/vllm-rlt) · 组织维护 · 中文 README
 
 **基于 vLLM 的循环 Transformer 推理服务插件**
 

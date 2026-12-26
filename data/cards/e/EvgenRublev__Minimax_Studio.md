@@ -1,6 +1,6 @@
 # EvgenRublev/Minimax_Studio
 
-⭐ 92 · TypeScript · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/EvgenRublev/Minimax_Studio) · [官网](https://t.me/Evgeny_Rublev) · 个人维护
+⭐ 93 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/EvgenRublev/Minimax_Studio) · [官网](https://t.me/Evgeny_Rublev) · 个人维护
 
 **Windows 本地视频生成工作室：MiniMax H3 带声视频离线生成**
 

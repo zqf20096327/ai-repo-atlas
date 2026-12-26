@@ -1,10 +1,10 @@
 # BitterSecurity/Decepticon
 
-⭐ 23,903 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
+⭐ 24,298 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/BitterSecurity/Decepticon) · [官网](https://decepticon.red) · 组织维护
 
-**自主红队渗透 Agent：执行侦察到 C2 的攻击链**
+**给红队/安全团队的自主渗透测试 AI Agent**
 
-以终端 CLI 与 Docker Compose 栈发布的开源自主红队 Agent：按杀伤链阶段组织 16 个专项 Agent，执行侦察、利用、提权、横向移动与 C2 等攻击链；所有命令在 Kali Linux 沙箱的持久 tmux 会话中运行，管理面与沙箱面分离为两个 Docker 网络。启动流程包含 onboarding 向导配置 Provider 与 API key，支持 Plan 模式、会话保存与 MCP 服务器注册（供 Claude Code/Codex 调用），并提供 pip 安装的客户端 SDK。桌面应用尚未发布，仅开放等候名单。
+Decepticon 是一个自主红队 Agent：读取经操作员批准的目标与 RoE（交战规则），按杀伤链阶段组织 16 个专业 agent 执行侦察、利用、提权、横向移动、C2 等攻击链。所有命令在专用 Kali Linux 沙箱（sandbox-net）内持久 tmux 会话中运行，与管理平面隔离；默认启动栈包含 LiteLLM、PostgreSQL、Neo4j、LangGraph 等服务，BloodHound CE、Sliver C2 等按需启动。以 CLI+Docker Compose 形式分发，另提供 pip SDK 与 MCP server 接入 Claude Code/Codex；桌面与移动端未发布，Rust 运行时为源码预览。README 报告 XBOW 基准 102/104 通过。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 16 个按杀伤链阶段组织的专项 Agent，每个目标使用独立上下文窗口
-- Kali 沙箱 + sandbox-net/decepticon-net 双网络隔离，LangGraph 经 Docker socket 驱动
-- 基于凭据的分层 Provider 回退链，支持 eco/max/test 模型档位
-- 可注册为 MCP 服务器供 Claude Code 与 Codex 使用，另提供 PyPI SDK
+- 16 个按杀伤链阶段组织的专业 agent，每个目标使用独立上下文窗口
+- 所有命令在 Kali Linux 沙箱的持久 tmux 会话中运行，支持交互式工具
+- 两层网络隔离架构（管理平面 decepticon-net / 作战平面 sandbox-net）
+- 分层模型回退链，支持订阅 OAuth 与本地 Ollama
 
 ## 适用场景
 
-- 在获得授权与 RoE 后让 Agent 自主执行红队演练攻击链
-- 通过 pip SDK 在自研产品或研究编排器中复用其 Agent 工厂与工具
-- 在 Claude Code/Codex 中以 MCP 方式调用渗透能力
-- 用 XBOW 基准评测结果对比其他 AI 渗透 Agent
+- 在授权范围内让 agent 执行红队交战与攻击链
+- 把 Decepticon 作为 MCP 工具接入 Claude Code 或 Codex
+- 用 SDK 构建自己的编排器或安全产品
+- 在 CI/开发环境用 test 档低配模型做渗透流程验证
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L250: **Decepticon is a professional autonomous Red Team agent.** It executes realistic attack chains — reconnaissance, 
 > L276: 16 specialist agents organized by kill chain phase, with a fresh context window per objective — no accumulated noi
+> L292: **Tier-mapped providers**: Anthropic, OpenAI, Google Gemini, MiniMax, DeepSeek, xAI, Mistral, OpenRouter, Nvidia N
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cecc4972197a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cd6653ea3a8e` · [字段定义](../../DATASET.md)*

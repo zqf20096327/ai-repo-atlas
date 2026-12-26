@@ -1,6 +1,6 @@
 # kayas881/comfyui-kaggle
 
-⭐ 16 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
+⭐ 17 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kayas881/comfyui-kaggle) · 个人维护
 
 **在 Kaggle 免费 GPU 上运行 ComfyUI 工作流的 notebook 模板**
 

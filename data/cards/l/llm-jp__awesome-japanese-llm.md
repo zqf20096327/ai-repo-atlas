@@ -1,10 +1,10 @@
 # llm-jp/awesome-japanese-llm
 
-⭐ 1,456 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/llm-jp/awesome-japanese-llm) · [官网](https://llm-jp.github.io/awesome-japanese-llm) · 组织维护
+⭐ 1,456 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/llm-jp/awesome-japanese-llm) · [官网](https://llm-jp.github.io/awesome-japanese-llm) · 组织维护
 
-**日语 LLM 及评测基准信息汇总清单**
+**日语 LLM 与评测基准的信息汇总清单**
 
-由有志者收集维护的日语 LLM（以日语为中心训练的模型）及日语 LLM 评测基准信息汇总，以表格形式记录模型的公开年份、架构、参数量、训练数据、开发方与许可证。内容通过 GitHub Issues 接受纠错与新增提案，模型列表同时提供 JSON/CSV 机器可读格式，站点构建时自动生成；另有 Web 版供阅读。README 声明内容不保证完整性与准确性，且部分模型许可证并非开源。
+汇总公开可用的日语 LLM（以日语为中心训练的模型）及日语 LLM 评测基准信息的清单，由志愿者收集，部分内容引自论文与公开资源。正文以表格形式记录模型的公开年份、架构、参数量、训练语料、开发方与许可条款；模型清单同时以 JSON/CSV 机器可读格式在站点构建时自动生成。维护通过 GitHub Issues 接收纠错与新增建议，并提供 llm-jp.github.io 网页版。README 声明不保证内容完整性与准确性，并提醒部分收录模型采用非商业许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 汇总公开的日语 LLM 与日语评测基准信息
-- 模型列表提供 JSON / CSV 机器可读格式
-- 表格记录年份、架构、参数量、训练数据、许可证等条目
-- 通过 GitHub Issues 收集纠错与模型新增提案
+- 按架构（Llama/MoE/GPT/Gemma 等）与训练方式（从零训练等）组织模型表
+- 每条记录含参数量、训练语料规模、开发方、许可/利用条款
+- 模型清单提供 JSON/CSV 机器可读格式，构建时自动生成
+- 同时收录日语 LLM 评测基准信息
 
 ## 适用场景
 
-- 查找以日语为中心训练的公开 LLM 及其许可证信息
-- 批量获取日语模型元数据用于分析或编目
-- 了解日语 LLM 评测基准的收录情况
+- 查找以日语为中心训练的模型及其许可条款
+- 按参数量与架构比较日语 LLM 的公开信息
+- 以 JSON/CSV 批量获取模型元数据用于研究或筛选
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `a3c424c7a1d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `908a331aae05` · [字段定义](../../DATASET.md)*

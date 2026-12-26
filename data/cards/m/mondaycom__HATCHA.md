@@ -1,6 +1,6 @@
 # mondaycom/HATCHA
 
-⭐ 107 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/mondaycom/HATCHA) · [官网](https://usehatcha.dev) · 组织维护
+⭐ 109 · TypeScript · MIT · 推送 2026-03-11 · [GitHub](https://github.com/mondaycom/HATCHA) · [官网](https://usehatcha.dev) · 组织维护
 
 **反向验证码组件：只放行 AI agent，拦截人类访问**
 

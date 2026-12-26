@@ -1,16 +1,16 @@
 # razzant/ouroboros
 
-⭐ 1,844 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/razzant/ouroboros) · [官网](https://ouroboros-agent.ai/) · 组织维护 · 中文 README
+⭐ 1,849 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/razzant/ouroboros) · [官网](https://ouroboros-agent.ai/) · 个人维护 · 中文 README
 
-**跨任务持续记忆的开源通用 AI 桌面智能体**
+**通用自主 AI agent 桌面应用：跨任务持久记忆与自我改写**
 
-Ouroboros 是开源通用 AI agent，其身份、持久记忆与历史跨任务和重启延续。可处理外部项目、协调专业 agent 集群，并可重写自身运行所依赖的代码、架构、提示词、工具与依赖（经 CONTRIBUTING.md 定义的审查流程）。以原生桌面应用或无头 CLI 运行，仓库、记忆与界面保留在本机，推理可用配置的远程 API 或本地 GGUF 模型。默认不发送遥测；内置 $200/$50/$15 分层的支出限额。桌面安装包捆绑 CPython 与 SQLite，覆盖 macOS/Windows/Linux 多种格式。
+开源通用 AI agent，身份、持久记忆与历史跨任务和重启延续；可在外部项目上工作，协调多个专家 agent，并能改写自身运行的代码、架构、提示、工具与依赖。以原生桌面应用或无头 CLI 运行，仓库、记忆与历史保存在本机，模型推理使用用户配置的远程 API 或本地 GGUF 模型。默认不发送遥测，新付费任务有 $200/$50 的内置支出限额。提供 macOS/Windows/Linux 安装包与 Homebrew cask。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,25 @@ Ouroboros 是开源通用 AI agent，其身份、持久记忆与历史跨任务�
 
 ## 能力要点
 
-- 身份与持久记忆跨任务和重启延续，可经审查流程重写自身代码与工具
-- 桌面应用与无头 CLI 两种形态，支持远程 API 或本地 GGUF 推理
-- 默认无遥测，数据与历史保留本机
-- macOS/Windows/Linux 安装包与 Homebrew cask，内置 CLI 安装器
+- 持久记忆与身份跨任务、跨重启延续
+- 可改写自身代码、提示、工具与依赖（带评审流程）
+- 支持远程 API 或本地 GGUF 模型推理
+- 默认零遥测，本地历史不出机器
 
 ## 适用场景
 
-- 让 agent 长期承接外部项目的编码与审查任务
-- 在本机运行具备持久记忆的多 agent 协作
-- 需要本地 GGUF 推理、数据不出本机的 agent 部署
+- 让一个具备持久记忆的 agent 持续处理外部项目
+- 协调多个专家 agent 分工完成编码与评审任务
+- 本地/离线环境下用 GGUF 模型运行 agent
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `多智能体` · 领域:Agent 开发
+`多智能体` `GUI 自动化` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18: Ouroboros is an open-source, general-purpose AI agent whose identity, durable memory, and history continue across t
 > L20: It runs as a native desktop app or through a headless CLI. The runtime keeps its repository, durable memory, histor
-> L87: To run tasks, choose a connected Codex account as the Main model source, configure a supported remote provider API 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `ee32d73ab179` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `131b264a30bc` · [字段定义](../../DATASET.md)*

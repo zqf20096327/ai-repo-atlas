@@ -1,6 +1,6 @@
 # firekern/zusia
 
-⭐ 53 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/firekern/zusia) · 个人维护
+⭐ 54 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/firekern/zusia) · 个人维护
 
 **Zotero 内的论文研读助手面板，接入已有 CLI agent 或本地模型**
 

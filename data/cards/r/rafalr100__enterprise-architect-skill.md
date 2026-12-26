@@ -1,6 +1,6 @@
 # rafalr100/enterprise-architect-skill
 
-⭐ 13 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
+⭐ 14 · MIT · 推送 2026-06-28 · [GitHub](https://github.com/rafalr100/enterprise-architect-skill) · 个人维护
 
 **让 Claude 以企业架构师身份产出架构文档的 Claude Skill**
 

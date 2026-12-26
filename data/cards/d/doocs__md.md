@@ -1,6 +1,6 @@
 # doocs/md
 
-⭐ 13,673 · TypeScript · WTFPL · 推送 2026-12-25 · [GitHub](https://github.com/doocs/md) · [官网](https://md.doocs.org) · 组织维护 · 中文 README
+⭐ 13,675 · TypeScript · WTFPL · 推送 2026-12-26 · [GitHub](https://github.com/doocs/md) · [官网](https://md.doocs.org) · 组织维护 · 中文 README
 
 **面向公众号创作者的 Markdown 转微信图文编辑器**
 

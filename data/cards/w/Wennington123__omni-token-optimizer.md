@@ -1,6 +1,6 @@
 # Wennington123/omni-token-optimizer
 
-⭐ 21 · Python · MIT · 推送 2026-12-10 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wennington123/omni-token-optimizer) · 个人维护
 
 **为编码 agent 提供 9 层实测排序的 token 优化规则套件**
 

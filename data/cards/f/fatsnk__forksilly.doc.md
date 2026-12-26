@@ -1,6 +1,6 @@
 # fatsnk/forksilly.doc
 
-⭐ 179 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/fatsnk/forksilly.doc) · [官网](https://forksilly.qzz.io) · 个人维护 · 中文 README
+⭐ 180 · Kotlin · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/fatsnk/forksilly.doc) · [官网](https://forksilly.qzz.io) · 个人维护 · 中文 README
 
 **面向酒馆用户的安卓端 LLM 聊天与文生图客户端**
 

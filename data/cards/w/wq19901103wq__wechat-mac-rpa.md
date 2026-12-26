@@ -1,6 +1,6 @@
 # wq19901103wq/wechat-mac-rpa
 
-⭐ 174 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wq19901103wq/wechat-mac-rpa) · [官网](https://wq19901103wq.github.io/wechat-mac-rpa/) · 个人维护 · 中文 README
+⭐ 173 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wq19901103wq/wechat-mac-rpa) · [官网](https://wq19901103wq.github.io/wechat-mac-rpa/) · 个人维护 · 中文 README
 
 **macOS 上读取微信消息并自动起草回复的 RPA 框架**
 

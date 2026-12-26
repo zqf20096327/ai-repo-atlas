@@ -1,6 +1,6 @@
 # kenz1117/dsh-engram
 
-⭐ 89 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
+⭐ 89 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kenz1117/dsh-engram) · [官网](https://kenz1117.github.io/dsh-engram/) · 个人维护 · 中文 README
 
 **给 DeepSeek Harness 编码 agent 的本地跨会话长期记忆插件**
 

@@ -1,6 +1,6 @@
 # RectangleStory/Superpowers_Multi_AI
 
-⭐ 77 · BSD-3-Clause · 推送 2026-09-14 · [GitHub](https://github.com/RectangleStory/Superpowers_Multi_AI) · 个人维护
+⭐ 78 · BSD-3-Clause · 推送 2026-09-14 · [GitHub](https://github.com/RectangleStory/Superpowers_Multi_AI) · 个人维护
 
 **给 AI 编程助手的模块化提示词纪律框架，含 Windows 启动器**
 

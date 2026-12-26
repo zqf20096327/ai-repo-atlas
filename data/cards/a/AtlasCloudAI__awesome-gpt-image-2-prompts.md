@@ -1,6 +1,6 @@
 # AtlasCloudAI/awesome-gpt-image-2-prompts
 
-⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护
+⭐ 56 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AtlasCloudAI/awesome-gpt-image-2-prompts) · [官网](https://www.atlascloud.ai/prompts-hub/gpt-image-2-prompt?locale=en-US) · 组织维护
 
 **GPT Image 2 提示词合集：1,145 条社区提示词与预览**
 

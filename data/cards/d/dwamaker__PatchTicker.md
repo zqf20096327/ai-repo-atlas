@@ -1,6 +1,6 @@
 # dwamaker/PatchTicker
 
-⭐ 7 · Python · MIT · 推送 2026-11-27 · [GitHub](https://github.com/dwamaker/PatchTicker) · [官网](https://patchticker.com) · 个人维护
+⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dwamaker/PatchTicker) · [官网](https://patchticker.com) · 个人维护
 
 **面向运维者的免登录安全漏洞与补丁实时追踪器（韩文为主）**
 

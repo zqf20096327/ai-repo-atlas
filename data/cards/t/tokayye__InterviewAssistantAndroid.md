@@ -1,6 +1,6 @@
 # tokayye/InterviewAssistantAndroid
 
-⭐ 106 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
+⭐ 111 · Kotlin · MIT · 推送 2026-12-24 · [GitHub](https://github.com/tokayye/InterviewAssistantAndroid) · 个人维护 · 中文 README
 
 **Android 面试辅助工具：手机采集会议音频并实时生成建议回答**
 

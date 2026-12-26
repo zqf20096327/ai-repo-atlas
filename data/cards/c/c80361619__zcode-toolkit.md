@@ -1,6 +1,6 @@
 # c80361619/zcode-toolkit
 
-⭐ 25 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/c80361619/zcode-toolkit) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/c80361619/zcode-toolkit) · 个人维护 · 中文 README
 
 **为 ZCode 桌面客户端补齐 TPS 状态栏、用量图表等原生功能的插件**
 

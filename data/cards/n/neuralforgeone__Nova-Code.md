@@ -1,6 +1,6 @@
 # neuralforgeone/Nova-Code
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/neuralforgeone/Nova-Code) · 个人维护
+⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/neuralforgeone/Nova-Code) · 个人维护
 
 **给开发者的桌面应用：并行运行多个 AI 编码代理并管理其产出**
 

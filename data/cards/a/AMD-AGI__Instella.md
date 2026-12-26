@@ -1,6 +1,6 @@
 # AMD-AGI/Instella
 
-⭐ 341 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AMD-AGI/Instella) · 组织维护
+⭐ 340 · Python · NOASSERTION · 推送 2026-05-13 · [GitHub](https://github.com/AMD-AGI/Instella) · 组织维护
 
 **AMD 开源 3B 语言模型及完整训练代码与数据**
 

@@ -1,6 +1,6 @@
 # damiansire/cognitive-substrate
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/damiansire/cognitive-substrate) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/damiansire/cognitive-substrate) · 个人维护
 
 **文件系统优先的本地 agentic 任务运行器，由 Gemini 驱动**
 

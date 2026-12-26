@@ -1,6 +1,6 @@
 # Rastrian/DiscordMCP
 
-⭐ 10 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/Rastrian/DiscordMCP) · [官网](https://blog.rastrian.dev/post/discordmcp-controlling-servers-through-mcp) · 个人维护
+⭐ 10 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Rastrian/DiscordMCP) · [官网](https://blog.rastrian.dev/post/discordmcp-controlling-servers-through-mcp) · 个人维护
 
 **把 Discord 操作暴露为 MCP 工具的多服务器控制平面**
 

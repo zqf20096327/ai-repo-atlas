@@ -1,6 +1,6 @@
 # ybak/ai-tutorial
 
-⭐ 42 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ybak/ai-tutorial) · [官网](https://ybak.github.io/ai-tutorial/) · 个人维护 · 中文 README
+⭐ 43 · JavaScript · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/ybak/ai-tutorial) · [官网](https://ybak.github.io/ai-tutorial/) · 个人维护 · 中文 README
 
 **中文开发者的 AI 应用实战教程书架（在线阅读+源码）**
 

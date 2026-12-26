@@ -1,6 +1,6 @@
 # analyticalrohit/llms-from-scratch
 
-⭐ 388 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/analyticalrohit/llms-from-scratch) · [官网](https://awesomeneuron.substack.com) · 个人维护
+⭐ 387 · Jupyter Notebook · MIT · 推送 2026-06-08 · [GitHub](https://github.com/analyticalrohit/llms-from-scratch) · [官网](https://awesomeneuron.substack.com) · 个人维护
 
 **用 PyTorch 从零分步构建类 ChatGPT LLM 的教学仓库**
 

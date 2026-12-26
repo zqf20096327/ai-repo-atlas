@@ -1,6 +1,6 @@
 # gluztm/dsh-chief
 
-⭐ 221 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
+⭐ 227 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/gluztm/dsh-chief) · [官网](https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/) · 个人维护 · 中文 README
 
 **DSH 桌面版插件：说需求，后台多角色协作交付成品**
 

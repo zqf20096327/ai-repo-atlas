@@ -1,6 +1,6 @@
 # Luis247911/remote-ki-jobs-deutschland
 
-⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-20 · [GitHub](https://github.com/Luis247911/remote-ki-jobs-deutschland) · 个人维护
+⭐ 3 · Python · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/Luis247911/remote-ki-jobs-deutschland) · 个人维护
 
 **德国远程 AI/软件职位清单：87 个职位、57 家公司评分对比**
 

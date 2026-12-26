@@ -1,6 +1,6 @@
 # dynalm-project/dynalm
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
+⭐ 23 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dynalm-project/dynalm) · [官网](https://dynalm.in) · 组织维护
 
 **在 Mac/Linux/Windows 本地运行 LLM 的引擎，内置 OpenAI 兼容服务器**
 

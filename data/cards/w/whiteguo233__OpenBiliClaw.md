@@ -1,10 +1,10 @@
 # whiteguo233/OpenBiliClaw
 
-⭐ 3,962 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
+⭐ 3,966 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/whiteguo233/OpenBiliClaw) · [官网](https://whiteguo233.github.io/OpenBiliClaw/) · 个人维护 · 中文 README
 
-**个人内容推荐 Agent：本地运行，跨 14 个平台找内容**
+**本地运行的个人 Agent：跨 14 个平台为你找内容并解释推荐理由**
 
-本地优先的个性化推荐 Agent：浏览器插件采集浏览/反馈信号，后端在用户电脑上生成五层画像（含 MBTI 推断），再从 B站、小红书、抖音、YouTube、X、知乎等 14 个内置平台及自定义网站/RSS 检索内容，每条推荐附理由，支持兴趣探针破茧与反馈闭环学习。画像与历史存本地 SQLite。提供桌面安装包、Docker、Shell 脚本及 AI 助手部署路径；内置硅基流动免费模型，可换自有 API Key 或本地 Ollama。
+开源的跨平台内容推荐 Personal Agent，后端跑在用户本机，从浏览器插件采集的行为、反馈与对话中生成五层画像（事件→偏好→觉察→洞察→灵魂），再主动到 B 站、小红书、抖音、YouTube、X、知乎、Reddit 等 14 个平台及自定义网站/RSS 抓取内容并给出推荐理由。画像、历史与候选池默认存于本机 SQLite，无自有服务器。入口包括浏览器插件、桌面/移动 Web、Flutter 原生 App 与 DSH 插件；通过内置免费模型即可运行，也可切换自有 API Key 或本地 Ollama。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 14 个内置平台 + 聊天一句话订阅任意网站/RSS
-- 五层灵魂画像与自然语言推荐理由
-- Agent Bridge（22 个工具）支持 OpenClaw/Hermes/DeepSeek Harness 联动
-- 插件、桌面/移动 Web、Flutter App、DSH 插件五个入口
+- 14 个内置平台 + 聊天一句话订阅任意网站/RSS，跨平台混排推荐
+- 行为数据、画像与候选池默认留在本机 SQLite，本地优先
+- 预置硅基流动免费模型与向量服务，无需先配 API Key 即可运行
+- 内置 Agent Bridge（22 个工具），可与 OpenClaw/DeepSeek Harness 中的 Agent 联动
 
 ## 适用场景
 
-- 替代各平台自带推荐，跨平台混排找内容
-- 通过对话和反馈持续调教个人兴趣画像
-- 主动探索没接触过的新领域内容
+- 让一个 Agent 替我跨多个内容平台找值得看的东西并解释理由
+- 画像和浏览数据留在我本机、不上传云端的个性化推荐
+- 通过对话和反馈持续校准 AI 对我兴趣的理解
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L28: 平台的推荐替平台工作，OpenBiliClaw 替你工作。它是一个开源、专做全网内容推荐的 **Personal Agent**，跑在你自己的电脑上，只为你一个人工作：从你的浏览、反馈和对话里持续理解你，把这份理解写成你看得懂、也
+> L181: 行为记录、画像、候选池和对话历史都存在你本机的 SQLite，项目没有自己的服务器。去各平台找内容时会访问这些平台，调用模型时请求发给你选择的模型服务。
 > L214: - 🆓 **预置免费模型 & 本地向量** — 开箱内置硅基流动免费 LLM（Qwen3-8B / Qwen3.5-4B）与云端 BGE-M3，也支持 Ollama 本地 `bge-m3` 或任意 OpenAI / Anthro
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4e0ce84b4f88` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e4c88a09ffdc` · [字段定义](../../DATASET.md)*

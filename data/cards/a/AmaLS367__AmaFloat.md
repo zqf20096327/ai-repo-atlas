@@ -1,6 +1,6 @@
 # AmaLS367/AmaFloat
 
-⭐ 72 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
+⭐ 73 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/AmaLS367/AmaFloat) · 个人维护
 
 **BF16 LLM 无损权重压缩与多后端推理运行时**
 

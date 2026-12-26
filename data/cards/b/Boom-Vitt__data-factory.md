@@ -1,6 +1,6 @@
 # Boom-Vitt/data-factory
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Boom-Vitt/data-factory) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Boom-Vitt/data-factory) · 个人维护
 
 **把多个 AI Agent 对话汇总为本地 JSONL 库，供搜索与微调**
 

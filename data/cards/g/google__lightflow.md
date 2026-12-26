@@ -1,6 +1,6 @@
 # google/lightflow
 
-⭐ 41 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
+⭐ 41 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/lightflow) · [官网](https://google.github.io/lightflow/) · 组织维护
 
 **给 AI Agent 用的本地 DAG 工作流编译与执行引擎**
 

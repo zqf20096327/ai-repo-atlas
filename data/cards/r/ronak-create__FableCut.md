@@ -1,10 +1,10 @@
 # ronak-create/FableCut
 
-⭐ 870 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
+⭐ 872 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ronak-create/FableCut) · [官网](fablecut.space) · 个人维护
 
-**可被 AI agent 驱动的浏览器非线性视频编辑器**
+**浏览器内视频编辑器：时间线暴露为 JSON，可由 AI agent 驱动**
 
-在浏览器中运行的 Premiere 风格非线性视频编辑器，将整个时间线暴露为一个 JSON 文档（project.json），人可编辑、agent 可通过 MCP/REST 工具写入，UI 经服务器推送约 150 ms 热重载，人与 agent 可同时编辑同一时间线并按属性合并变更；agent 的改动是独立的一步撤销，编辑关键节点自动保存版本。零 npm 依赖，node server.js 即可运行；语音转录由浏览器内 Whisper 完成，音频不出本机。
+在浏览器中运行的 Premiere 风格非线性视频编辑器，整个时间线暴露为一个 project.json 文档，可手动编辑、经 UI 编辑或由 MCP/REST 驱动的 AI agent 编辑，UI 通过 server-sent events 热重载并支持人机同时编辑与属性级合并、独立撤销与版本快照。编辑功能覆盖多轨剪切、音频混音/降噪/自动闪避、转写与文字剪辑、字幕、静音移除、节拍对齐与 9:16 重构图等。零 npm 依赖，`node server.js` 即可启动。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 时间线即接口：project.json 描述媒体、片段、轨道、特效、关键帧与转场
-- MCP + REST 工具集（patch_project/auto_duck/denoise/clips 等），agent 与人并行编辑并按属性合并
-- 浏览器内 Whisper 转录与文本化剪辑、逐词字幕、SRT/WebVTT 导入导出
-- 多轨剪辑、混音台、LUFS 归一化、降噪、静音切除、节拍对齐、Reframe 与 Highlights
+- 时间线整体暴露为 JSON 文档，AI agent 经 MCP/REST 直接剪辑
+- 人机并发编辑：属性级合并、agent 变更独立 Ctrl+Z 撤销、版本快照
+- 浏览器内 Whisper 转写与文字级剪辑，音频不出本机
+- 零 npm 依赖，单条 node server.js 启动
 
 ## 适用场景
 
-- 让 Claude Code / Claude Desktop 通过 MCP 帮我剪视频，同时在浏览器里看时间线实时更新
-- 把长播客/访谈一键切成竖屏短视频并加逐词字幕
-- 在浏览器里做混音、降噪、静音切除和节拍对齐
-- 手机/平板上触摸操作编辑并导出多画幅序列
+- 让 Claude 等 agent 帮我剪视频，同时在 UI 里实时观看和微调
+- 把长播客/访谈一键切成 9:16 短视频并生成字幕
+- 基于转写文本按台词删除片段
+- 为素材自动消除静音、按音乐节拍对齐剪辑点
 
 ## 场景标签
 
- · 领域:视频编辑/创作工具
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L20: FableCut is a Premiere-style non-linear video editor that runs entirely in your
-> L22: from the UI, or let an AI agent (Claude Code, Claude Desktop, or anything that
-> L33: **project file is the interface**. `project.json` describes media, clips,
+> L3: **A browser video editor that AI agents can drive.**
+> L22: FableCut is a Premiere-style non-linear video editor that runs entirely in your
+> L24: from the UI, or let an AI agent (Claude Code, Claude Desktop, or anything that
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `ede621a67a51` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `281d417462c2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # newrelic-experimental/preflight
 
-⭐ 72 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
+⭐ 73 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/newrelic-experimental/preflight) · [官网](https://newrelic-experimental.github.io/preflight/) · 组织维护
 
 **AI 编码助手的可观测工具：成本追踪、效率评分与反模式检测**
 

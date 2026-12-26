@@ -1,6 +1,6 @@
 # collabs-inc/collab-public
 
-⭐ 3,090 · TypeScript · NOASSERTION · 推送 2026-12-12 · [GitHub](https://github.com/collabs-inc/collab-public) · [官网](https://collaborator.bot/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **在无限画布上与 AI agent 并行开发的桌面环境**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

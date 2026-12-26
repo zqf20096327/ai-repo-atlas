@@ -1,6 +1,6 @@
 # oakreader/oakreader
 
-⭐ 46 · Swift · MIT · 推送 2026-10-16 · [GitHub](https://github.com/oakreader/oakreader) · [官网](https://oakreader.com) · 个人维护 · 中文 README
+⭐ 46 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/oakreader/oakreader) · [官网](https://oakreader.com) · 个人维护 · 中文 README
 
 **macOS 原生 AI 阅读器：PDF/网页阅读、问答与个人知识库**
 

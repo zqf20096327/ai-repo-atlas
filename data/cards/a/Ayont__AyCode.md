@@ -1,6 +1,6 @@
 # Ayont/AyCode
 
-⭐ 10 · 推送 2026-12-01 · [GitHub](https://github.com/Ayont/AyCode) · [官网](https://aycode.app) · 组织维护
+⭐ 10 · 推送 2026-12-26 · [GitHub](https://github.com/Ayont/AyCode) · [官网](https://aycode.app) · 组织维护
 
 **多 AI 编码 agent 的统一桌面客户端，Obsidian 笔记作长期记忆**
 

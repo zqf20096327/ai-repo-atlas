@@ -1,6 +1,6 @@
 # abdallah-swe/layerpool
 
-⭐ 25 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abdallah-swe/layerpool) · [官网](https://pypi.org/project/layerpool/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-11-28 · [GitHub](https://github.com/abdallah-swe/layerpool) · [官网](https://pypi.org/project/layerpool/) · 个人维护
 
 **把多台设备的内存池化，按层切分来训练大模型**
 

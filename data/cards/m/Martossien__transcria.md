@@ -1,6 +1,6 @@
 # Martossien/transcria
 
-⭐ 51 · Python · Apache-2.0 · 推送 2026-12-11 · [GitHub](https://github.com/Martossien/transcria) · 个人维护
+⭐ 51 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Martossien/transcria) · 个人维护
 
 **自托管会议转录门户：私有 GPU 上出带发言人归属的纪要**
 

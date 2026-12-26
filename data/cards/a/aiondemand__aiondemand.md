@@ -1,6 +1,6 @@
 # aiondemand/aiondemand
 
-⭐ 38 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/aiondemand/aiondemand) · [官网](https://aiondemand.github.io/aiondemand/) · 组织维护
+⭐ 38 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/aiondemand/aiondemand) · [官网](https://aiondemand.github.io/aiondemand/) · 组织维护
 
 **AIoD 平台 Python SDK：从字符串 ID 实例化模型并检索 AI 资源**
 

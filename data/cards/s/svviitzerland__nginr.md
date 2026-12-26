@@ -1,6 +1,6 @@
 # svviitzerland/nginr
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 个人维护
+⭐ 52 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/svviitzerland/nginr) · [官网](https://svviitzerland.github.io/nginr/) · 个人维护
 
 **给开发者的 Rust Web 服务器与 AI 网关：反代、负载均衡和 LLM 统一接入**
 

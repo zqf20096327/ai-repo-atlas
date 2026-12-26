@@ -1,6 +1,6 @@
 # BurdenOff/fluidAct
 
-⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/BurdenOff/fluidAct) · [官网](https://burdenoff.github.io/fluidAct/) · 组织维护
+⭐ 3 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/BurdenOff/fluidAct) · [官网](https://burdenoff.github.io/fluidAct/) · 组织维护
 
 **macOS 开源语音助手，用应用/日历/终端并转交编码任务**
 

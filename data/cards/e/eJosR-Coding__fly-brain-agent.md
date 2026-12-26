@@ -1,6 +1,6 @@
 # eJosR-Coding/fly-brain-agent
 
-⭐ 3 · Python · GPL-3.0 · 推送 2026-11-22 · [GitHub](https://github.com/eJosR-Coding/fly-brain-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让科研人员用自然语言查询果蝇全脑连接组与实时仿真的 LLM agent**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # Ade-Adeleke/judge-checker
 
-⭐ 72 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
+⭐ 91 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Ade-Adeleke/judge-checker) · [官网](https://judge-checker.dev/) · 个人维护
 
 **校验 LLM judge 是否可信并修正其评分的评测工具**
 

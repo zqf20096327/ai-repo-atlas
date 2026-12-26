@@ -1,6 +1,6 @@
 # maruel/genai
 
-⭐ 35 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/maruel/genai) · 个人维护
+⭐ 36 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/maruel/genai) · 个人维护
 
 **给 Go 开发者的多提供商统一 LLM 接入库**
 

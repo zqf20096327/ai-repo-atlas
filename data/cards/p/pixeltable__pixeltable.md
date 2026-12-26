@@ -1,6 +1,6 @@
 # pixeltable/pixeltable
 
-⭐ 1,677 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/pixeltable/pixeltable) · [官网](https://www.pixeltable.com) · 组织维护
+⭐ 1,678 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/pixeltable/pixeltable) · [官网](https://www.pixeltable.com) · 组织维护
 
 **AI 应用的数据库与编排系统：模型调用即数据列**
 

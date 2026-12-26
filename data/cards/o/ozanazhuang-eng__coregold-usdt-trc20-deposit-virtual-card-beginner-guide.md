@@ -1,6 +1,6 @@
 # ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide
 
-⭐ 23 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 25 · 推送 2026-12-21 · [GitHub](https://github.com/ozanazhuang-eng/coregold-usdt-trc20-deposit-virtual-card-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教新手用 USDT(TRC20) 给 CoreGold 虚拟卡充值的教程**
 

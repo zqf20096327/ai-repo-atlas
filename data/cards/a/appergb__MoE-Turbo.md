@@ -1,6 +1,6 @@
 # appergb/MoE-Turbo
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://drive.google.com/drive/folders/1bb7ycUwhioXovh3XWQbGbYdIGDiNJ3cL) · 个人维护 · 中文 README
+⭐ 105 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/appergb/MoE-Turbo) · [官网](https://github.com/appergb/MoE-Turbo) · 个人维护 · 中文 README
 
 **8GB 显存笔记本上本地运行 35B 模型的推理引擎**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |

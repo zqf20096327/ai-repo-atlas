@@ -1,6 +1,6 @@
 # wilsonrljr/sysidentpy
 
-⭐ 527 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/wilsonrljr/sysidentpy) · [官网](https://sysidentpy.org) · 个人维护
+⭐ 526 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/wilsonrljr/sysidentpy) · [官网](https://sysidentpy.org) · 个人维护
 
 **用 NARMAX 模型做系统辨识与时间序列预测的 Python 库**
 

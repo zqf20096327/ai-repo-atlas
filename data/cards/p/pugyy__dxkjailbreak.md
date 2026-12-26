@@ -1,6 +1,6 @@
 # pugyy/dxkjailbreak
 
-⭐ 138 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
+⭐ 141 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pugyy/dxkjailbreak) · [官网](https://github.com/pugyy/dxkjailbreak/releases) · 个人维护 · 中文 README
 
 **DSH 宿主的安全研究工作流预设插件，含 27 页签控制台**
 

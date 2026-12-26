@@ -1,6 +1,6 @@
 # topmindspace/dsh-super-kanban
 
-⭐ 194 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 组织维护 · 中文 README
+⭐ 195 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/topmindspace/dsh-super-kanban) · [官网](https://topmindspace.github.io/dsh-super-kanban/) · 组织维护 · 中文 README
 
 **把 DeepSeek Harness 会话整理成任务看板的 DSH 插件**
 

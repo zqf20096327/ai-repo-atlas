@@ -1,6 +1,6 @@
 # PersonaliAI/chatty
 
-⭐ 28 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/PersonaliAI/chatty) · [官网](https://chatty.personaliai.com) · 组织维护 · 中文 README
+⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PersonaliAI/chatty) · [官网](https://chatty.personaliai.com) · 组织维护 · 中文 README
 
 **自托管的 AI 客服系统：Zendesk/Intercom 开源替代**
 

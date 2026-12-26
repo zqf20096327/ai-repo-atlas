@@ -1,6 +1,6 @@
 # GrandpaEJ/Agent-EJ
 
-⭐ 11 · C · GPL-3.0 · 推送 2026-11-29 · [GitHub](https://github.com/GrandpaEJ/Agent-EJ) · 个人维护
+⭐ 12 · C · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/GrandpaEJ/Agent-EJ) · 个人维护
 
 **纯 C11 的 AI agent 与免 Java Android 逆向工具套件**
 

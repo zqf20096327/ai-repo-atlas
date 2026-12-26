@@ -1,6 +1,6 @@
 # mage0535/hermes-memory-installer
 
-⭐ 211 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
+⭐ 211 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mage0535/hermes-memory-installer) · [官网](https://github.com/mage0535/Knowledge-and-Memory-Management) · 个人维护 · 中文 README
 
 **为 AI Agent 提供可安装的外挂长期记忆系统**
 

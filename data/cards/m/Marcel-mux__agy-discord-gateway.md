@@ -1,6 +1,6 @@
 # Marcel-mux/agy-discord-gateway
 
-⭐ 3 · Python · 推送 2026-12-22 · [GitHub](https://github.com/Marcel-mux/agy-discord-gateway) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **从 Discord 远程控制 Antigravity CLI 的 Python 网关**
 

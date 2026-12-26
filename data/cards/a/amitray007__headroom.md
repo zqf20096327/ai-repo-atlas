@@ -1,6 +1,6 @@
 # amitray007/headroom
 
-⭐ 91 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/amitray007/headroom) · [官网](https://headroom.theblank.club) · 个人维护
+⭐ 91 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/amitray007/headroom) · [官网](https://headroom.theblank.club) · 个人维护
 
 **自托管仪表盘：汇总你付费的各 AI 订阅额度与花费**
 

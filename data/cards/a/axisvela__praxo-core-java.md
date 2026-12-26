@@ -1,6 +1,6 @@
 # axisvela/praxo-core-java
 
-⭐ 9 · Java · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-java) · [官网](https://axisvela.github.io/praxo-core/languages/java/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **可嵌入 Java 应用的 AI Agent 框架实现**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 契约的 Java 实现，以 Maven 包（com.axisvela:praxo-core）发
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

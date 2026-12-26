@@ -1,6 +1,6 @@
 # Elfsong/Mercury
 
-⭐ 87 · Jupyter Notebook · 推送 2026-03-06 · [GitHub](https://github.com/Elfsong/Mercury) · 组织维护
+⭐ 87 · Jupyter Notebook · 推送 2026-12-26 · [GitHub](https://github.com/Elfsong/Mercury) · 组织维护
 
 **LLM 代码效率基准：1,889 任务评估生成代码的时间效率**
 

@@ -1,6 +1,6 @@
 # ViTAE-Transformer/RSP
 
-⭐ 159 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ViTAE-Transformer/RSP) · 组织维护 · 中文 README
+⭐ 160 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/ViTAE-Transformer/RSP) · 组织维护 · 中文 README
 
 **遥感预训练论文官方库：提供代码、预训练权重与测试结果**
 

@@ -1,10 +1,10 @@
 # lintsinghua/DeepAudit
 
-⭐ 7,490 · Python · AGPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
+⭐ 7,492 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/lintsinghua/DeepAudit) · 组织维护 · 中文 README
 
-**多智能体代码安全审计平台：自主协作挖洞并沙箱验证**
+**多 Agent 代码安全审计工具：自动化漏洞发现与沙箱验证**
 
-基于 FastAPI + React 的安全审计平台：导入 Git 仓库或 ZIP 后，用 Tree-sitter AST、SQLite FTS5、调用图与 LSP 建立确定性代码索引，按风险调度审计切片，经 6 阶段对抗式多智能体流程（Baseline→Architect→Parallel Hunt→Critic→Verifier→Report）生成带证据链的发现，Verifier 在 Docker 沙箱中做回归测试或静态证据链验证，支持 Markdown/JSON/HTML/PDF 导出。面向开发与安全人员，浏览器内可配置 20+ LLM 提供商、自定义中转与本地 Ollama。
+DeepAudit 是一个基于 LLM 多 Agent 的代码安全审计系统，由 FastAPI 后端与 React 前端组成。用户导入 Git 仓库或 ZIP 后，系统用 Tree-sitter AST、SQLite FTS5、调用图构建确定性代码索引，运行 6 阶段对抗式多 Agent 流程（Baseline→Architect→Parallel Hunt→Critic→Verifier→Report），通过 HardGate 校验引用、沙箱运行 PoC 回归测试，导出 Markdown/JSON/HTML/PDF 报告。支持 GitHub/GitLab/Gitea 导入、可配置 20+ LLM 提供商与本地 Ollama，覆盖 10+ 编程语言。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 6 阶段对抗式多智能体引擎，Critic 与 Verifier 独立复核证据
-- Docker 沙箱离线 SAST（Semgrep/Bandit/Gitleaks 等）加可选 Joern/CodeQL
-- HardGate 校验每条引用与实际源码一致，支持切片检查点续跑
-- 浏览器内配置 20+ LLM 提供商与本地 Ollama，中英双语界面
+- 6 阶段对抗式多 Agent 审计引擎，Critic 与 Verifier 独立评审
+- 确定性代码索引（Tree-sitter AST、SQLite FTS5、调用图、按需 LSP）
+- Docker 沙箱运行离线 SAST 工具（Semgrep、Bandit、Gitleaks 等）
+- 支持 20+ LLM 提供商、本地 Ollama 与自定义 OpenAI 兼容中转
 
 ## 适用场景
 
-- 对 Git 仓库做全库安全审计并输出漏洞报告
-- 粘贴代码片段做秒级即时安全检查
-- 对小型代码库做逐文件定向扫描
-- 用本地 Ollama 在私有环境运行审计流程
+- 对项目代码做全仓库安全审计并生成报告
+- 对静态扫描器信号做误报甄别与验证
+- 团队多项目管理与增量断点续审
+- 检测 SQL 注入、XSS、命令注入等 12 类漏洞
 
 ## 场景标签
 
-`多智能体` `代码审查` · 领域:Agent 开发
+`代码审查` `网络安全` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L32: - **Ground-Up Architecture Rebuild (Replacing RAG with Deterministic Code Intelligence):** Fully retires the legacy
 > L167: **DeepAudit v4.0.0** connects static scanner signals to the exact files, symbols, and cross-file call paths that p
 > L172: |**6-Phase Adversarial Multi-Agent Engine**|HardGate validates every citation against actual source; Critic and Ve
+> L179: |**Runtime Configuration & Bilingual UI**|Configure 20+ LLM providers, custom relays, and local Ollama in the brow
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `cef65489041f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `41b3e43d6ea0` · [字段定义](../../DATASET.md)*

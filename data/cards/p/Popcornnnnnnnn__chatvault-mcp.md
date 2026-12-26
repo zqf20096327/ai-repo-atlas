@@ -1,6 +1,6 @@
 # Popcornnnnnnnn/chatvault-mcp
 
-⭐ 88 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
+⭐ 102 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Popcornnnnnnnn/chatvault-mcp) · 个人维护 · 中文 README
 
 **桌面聊天记录本机解密归档与检索的 MCP 服务器**
 

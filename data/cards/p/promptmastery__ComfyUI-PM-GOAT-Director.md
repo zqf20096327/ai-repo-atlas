@@ -1,6 +1,6 @@
 # promptmastery/ComfyUI-PM-GOAT-Director
 
-⭐ 41 · JavaScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
+⭐ 50 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
 
 **ComfyUI 分镜面板：逐段生成无限长 MiniMax H3 一镜到底视频**
 

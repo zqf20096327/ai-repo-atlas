@@ -1,6 +1,6 @@
 # Shabich/Streamlet
 
-⭐ 4 · Python · 推送 2026-12-14 · [GitHub](https://github.com/Shabich/Streamlet) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检测网页选择题并让本地/在线 AI 实时给出提示与答案的浏览器扩展**
 

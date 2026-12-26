@@ -1,6 +1,6 @@
 # actual-computer/actual-cpp
 
-⭐ 78 · C++ · MIT · 推送 2026-12-21 · [GitHub](https://github.com/actual-computer/actual-cpp) · [官网](https://actual.inc) · 组织维护
+⭐ 78 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/actual-computer/actual-cpp) · [官网](https://actual.inc) · 组织维护
 
 **为 Actual 客户端提供推理引擎的 llama.cpp 分支**
 

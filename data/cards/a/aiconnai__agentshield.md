@@ -1,6 +1,6 @@
 # aiconnai/agentshield
 
-⭐ 25 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
+⭐ 25 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/aiconnai/agentshield) · [官网](https://aiconnai.github.io/agentshield/) · 组织维护
 
 **离线扫描 AI agent 工具与 MCP 服务器的 Rust 安全扫描器**
 

@@ -1,6 +1,6 @@
 # fdhhhdjd/MCP-STARTER-KIT
 
-⭐ 20 · TypeScript · 推送 2026-12-07 · [GitHub](https://github.com/fdhhhdjd/MCP-STARTER-KIT) · [官网](https://codewebkhongkho.com) · 个人维护
+⭐ 20 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/fdhhhdjd/MCP-STARTER-KIT) · [官网](https://codewebkhongkho.com) · 个人维护
 
 **为任意项目搭建安全 MCP 服务器的 TypeScript 脚手架**
 

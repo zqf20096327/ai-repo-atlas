@@ -1,6 +1,6 @@
 # joranemla/duckdb
 
-⭐ 158 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/joranemla/duckdb) · [官网](https://joranemla.github.io/duckdb/) · 个人维护
+⭐ 158 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/joranemla/duckdb) · [官网](https://joranemla.github.io/duckdb/) · 个人维护
 
 **面向数据分析者的进程内列式分析型数据库**
 

@@ -1,6 +1,6 @@
 # hoophq/hoop
 
-⭐ 895 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
+⭐ 896 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hoophq/hoop) · [官网](https://hoop.dev) · 组织维护
 
 **给 AI agent 加 sidecar 代理：运行时脱敏并拦截危险命令**
 

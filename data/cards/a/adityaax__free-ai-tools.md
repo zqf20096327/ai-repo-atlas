@@ -1,6 +1,6 @@
 # adityaax/free-ai-tools
 
-⭐ 12 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/adityaax/free-ai-tools) · 个人维护
+⭐ 12 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/adityaax/free-ai-tools) · 个人维护
 
 **免费 AI 工具策展清单：汇总 ChatGPT 之外的免费工具**
 

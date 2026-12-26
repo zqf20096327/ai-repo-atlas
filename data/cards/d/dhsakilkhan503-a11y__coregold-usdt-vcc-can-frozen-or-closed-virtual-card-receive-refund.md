@@ -1,6 +1,6 @@
 # dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund
 
-⭐ 28 · 推送 2026-12-21 · [GitHub](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund) · 个人维护 · 中文 README
+⭐ 29 · 推送 2026-12-21 · [GitHub](https://github.com/dhsakilkhan503-a11y/coregold-usdt-vcc-can-frozen-or-closed-virtual-card-receive-refund) · 个人维护 · 中文 README
 
 **讲解虚拟卡冻结/注销后退款能否到账的 CoreGold 开卡教程文**
 

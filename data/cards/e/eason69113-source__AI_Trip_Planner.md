@@ -1,6 +1,6 @@
 # eason69113-source/AI_Trip_Planner
 
-⭐ 24 · Python · MIT · 推送 2025-12-30 · [GitHub](https://github.com/eason69113-source/AI_Trip_Planner) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **多智能体旅行规划助手：输入目的地生成行程计划**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

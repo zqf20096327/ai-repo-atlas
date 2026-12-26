@@ -1,6 +1,6 @@
 # baidu-baige/LoongForge
 
-⭐ 1,157 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
+⭐ 1,158 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/baidu-baige/LoongForge) · [官网](https://baidu-baige.github.io/LoongForge/) · 组织维护 · 中文 README
 
 **在 NVIDIA GPU 与昆仑 XPU 上训练 LLM/VLM/扩散/具身模型的框架**
 

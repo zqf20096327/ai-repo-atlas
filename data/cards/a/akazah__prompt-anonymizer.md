@@ -1,6 +1,6 @@
 # akazah/prompt-anonymizer
 
-⭐ 34 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/akazah/prompt-anonymizer) · [官网](https://akazah.github.io/prompt-anonymizer/) · 个人维护 · 中文 README
+⭐ 34 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/akazah/prompt-anonymizer) · [官网](https://akazah.github.io/prompt-anonymizer/) · 个人维护 · 中文 README
 
 **提示词发往 LLM 前的本机可逆 PII 匿名化工具**
 

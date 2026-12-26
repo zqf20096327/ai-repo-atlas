@@ -1,6 +1,6 @@
 # AnubhavChaturvedi-GitHub/github-agent
 
-⭐ 13 · JavaScript · NOASSERTION · 推送 2026-08-12 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/github-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **本地浏览器端 AI 助手：用自然语言对话浏览与查询 GitHub 仓库**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # TsinHzl/kiro2cc-proxy
 
-⭐ 372 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TsinHzl/kiro2cc-proxy) · 个人维护 · 中文 README
+⭐ 373 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TsinHzl/kiro2cc-proxy) · 个人维护 · 中文 README
 
 **将 Anthropic API 请求转换为 Kiro API 的 Rust 代理服务**
 

@@ -1,6 +1,6 @@
 # k8adev/aiwkf
 
-⭐ 42 · Shell · 推送 2026-12-11 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
+⭐ 43 · Shell · 推送 2026-12-25 · [GitHub](https://github.com/k8adev/aiwkf) · 个人维护
 
 **作者日常 AI 编程使用的 agents/skills/插件合集仓库**
 

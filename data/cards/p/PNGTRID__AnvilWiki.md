@@ -1,6 +1,6 @@
 # PNGTRID/AnvilWiki
 
-⭐ 246 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PNGTRID/AnvilWiki) · [官网](http://anvil.wiki/zh/landing/) · 个人维护 · 中文 README
+⭐ 246 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PNGTRID/AnvilWiki) · [官网](http://anvil.wiki/zh/landing/) · 个人维护 · 中文 README
 
 **给非程序员的游戏 wiki 模板：AI 对话产页、SEO 变现**
 

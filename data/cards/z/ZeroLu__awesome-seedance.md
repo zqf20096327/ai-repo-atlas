@@ -1,10 +1,10 @@
 # ZeroLu/awesome-seedance
 
-⭐ 2,949 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
+⭐ 2,949 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ZeroLu/awesome-seedance) · [官网](https://cyberbara.com/seedance2.0?utm_source=awesome-seedance) · 个人维护 · 中文 README
 
-**为 Seedance 2.0 视频生成用户提供的提示词与资源合集**
+**Seedance 2.0 视频生成提示词与资源合集**
 
-策展式清单：收录来自 X (Twitter)、微信公众号与提示词工程师的 Seedance 2.0 视频生成提示词，按电影风格、广告品牌、社交媒体梗图、UGC、动漫、短剧、视觉特效等类别组织，每条附提示词原文、时长说明与示例视频链接；另含 Replicate 博客来源的分镜时间轴序列与 API/使用教程资源章节，提供英中德法西日多语言版本，MIT 许可。
+以 awesome 清单形式整理 Seedance 2.0 的视频生成提示词，按电影风格、广告品牌、社交媒体梗图、UGC、动漫、短剧、视效实验等类别组织；每条提示词附代码块原文与示例视频链接，并标注来源（X 用户、Replicate 博客等）。含时间分段式 15 秒镜头编排示例与 API/使用指南章节入口。提供英文/中文等多语言页面，MIT 许可。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 7+1 个场景类别组织的 Seedance 2.0 提示词合集
-- 提示词附 GitHub 附件示例视频与来源作者标注
-- 含时间轴分镜（timestamped）式 15 秒序列提示词范例
-- 多语言 README（英/简中/德/法/西/日）
+- 按 7 个内容场景类别组织 Seedance 2.0 提示词
+- 每条提示词附完整原文与示例视频链接
+- 包含时间分段（0-15s）镜头编排示例
+- 提供 API 与使用指南资源章节
 
 ## 适用场景
 
-- 为 Seedance 2.0 生成电影感视频查找风格化提示词
-- 参考时间轴分镜写法控制 15 秒视频的多镜头节奏
-- 为广告、社媒梗图、UGC 内容寻找视频生成提示模板
+- 为 Seedance 2.0 视频生成查找特定风格的提示词模板
+- 学习时间分段式镜头编排的提示词写法
+- 查找 Seedance API 相关指南资源
 
 ## 场景标签
 
-`视频生成` `精选清单` · 领域:内容生成
+`精选清单` `视频生成` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: > A curated collection of the **best Seedance 2.0 prompts**, video generation techniques, and resources for advanced
-> L11: This repository focuses on **high-fidelity Seedance 2.0 prompts** sourced from X (Twitter), WeChat, and top prompt 
+> L21: 1. Cinematic Film Styles
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f1b9f6c142f8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c66fe73f5991` · [字段定义](../../DATASET.md)*

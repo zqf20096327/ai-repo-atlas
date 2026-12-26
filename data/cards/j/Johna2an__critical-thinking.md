@@ -1,6 +1,6 @@
 # Johna2an/critical-thinking
 
-⭐ 10 · HTML · MIT · 推送 2026-06-13 · [GitHub](https://github.com/Johna2an/critical-thinking) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-06-13 · [GitHub](https://github.com/Johna2an/critical-thinking) · 个人维护
 
 **让 Claude 以显式概率与可证伪论证进行推理的 Agent Skill**
 

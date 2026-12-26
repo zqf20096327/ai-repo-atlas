@@ -1,6 +1,6 @@
 # Behdad-kanaani/korai-player
 
-⭐ 16 · JavaScript · NOASSERTION · 推送 2026-11-16 · [GitHub](https://github.com/Behdad-kanaani/korai-player) · [官网](https://behdad-kanaani.github.io/kmp) · 个人维护
+⭐ 16 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Behdad-kanaani/korai-player) · [官网](https://behdad-kanaani.github.io/kmp) · 个人维护
 
 **本地优先的桌面音乐播放器，含 DSP、BPM 检测与离线推荐**
 

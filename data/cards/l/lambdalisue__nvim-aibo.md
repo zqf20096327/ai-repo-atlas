@@ -1,6 +1,6 @@
 # lambdalisue/nvim-aibo
 
-⭐ 86 · Lua · MIT · 推送 2026-12-05 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
+⭐ 86 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lambdalisue/nvim-aibo) · 个人维护
 
 **Neovim 插件：在编辑器内集成并编排 AI CLI 助手**
 

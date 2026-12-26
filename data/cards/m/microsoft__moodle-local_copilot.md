@@ -1,6 +1,6 @@
 # microsoft/moodle-local_copilot
 
-⭐ 13 · PHP · GPL-3.0 · 推送 2026-11-18 · [GitHub](https://github.com/microsoft/moodle-local_copilot) · 组织维护
+⭐ 13 · PHP · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/moodle-local_copilot) · 组织维护
 
 **将 Moodle 接入 Microsoft 365 Copilot 的插件与声明式 Agent 样例**
 

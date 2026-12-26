@@ -1,6 +1,6 @@
 # StablEdge/StablEdge
 
-⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/StablEdge/StablEdge) · 组织维护 · 中文 README
+⭐ 38 · TypeScript · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/StablEdge/StablEdge) · 组织维护 · 中文 README
 
 **本地运行的桌面 AI Agent：直连模型 API 完成编码与办公任务**
 

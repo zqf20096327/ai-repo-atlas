@@ -1,6 +1,6 @@
 # LGDiMaggio/predictive-maintenance-mcp
 
-⭐ 135 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LGDiMaggio/predictive-maintenance-mcp) · [官网](https://lgdimaggio.github.io/predictive-maintenance-mcp/) · 个人维护
+⭐ 135 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LGDiMaggio/predictive-maintenance-mcp) · [官网](https://lgdimaggio.github.io/predictive-maintenance-mcp/) · 个人维护
 
 **让 LLM 成为振动诊断助手的预测性维护 MCP 服务器**
 

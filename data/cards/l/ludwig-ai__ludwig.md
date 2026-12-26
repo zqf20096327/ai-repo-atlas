@@ -1,10 +1,10 @@
 # ludwig-ai/ludwig
 
-⭐ 11,795 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
+⭐ 11,797 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ludwig-ai/ludwig) · [官网](http://ludwig.ai) · 组织维护
 
-**低代码深度学习框架：用 YAML 配置训练微调 LLM 与多模态模型**
+**低代码深度学习框架：YAML 配置训练与微调 LLM 及多模态模型**
 
-Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI 命令完成模型训练、微调、预测与服务部署，无需编写样板代码。覆盖 LLM 微调（SFT、DPO/KTO/ORPO/GRPO 对齐、LoRA 系列适配器、4-bit QLoRA）、多模态与表格模型（文本/图像/音频/时序编码器）、分布式训练（Ray、DeepSpeed、FSDP）、超参优化（Ray Tune、Optuna）及部署（FastAPI REST 服务、vLLM、KServe）。需要 Python 3.12+，以 PyPI 包与 Docker 镜像分发，由 Linux Foundation AI & Data 托管。
+声明式深度学习框架，通过 YAML 配置文件完成模型训练、微调与部署，无需样板 Python 代码。覆盖 LLM 微调全谱系（SFT、DPO/KTO/ORPO/GRPO 对齐、LoRA 系 PEFT 适配器、QLoRA 量化）、多模态与表格模型（文本/图像/音频/时序等 12 类输入）、分布式训练（Ray、DeepSpeed、FSDP）、超参优化（Ray Tune、Optuna）与生产部署（REST API、vLLM、KServe）。由 Linux Foundation AI & Data 托管，通过 pip 安装，要求 Python 3.12+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI �
 
 ## 能力要点
 
-- YAML 声明式配置训练/微调/部署，CLI 一条命令完成训练与预测
-- LLM 对齐训练支持 DPO、KTO、ORPO、GRPO 与多种 PEFT 适配器
-- 多模态输入：文本、图像、音频、时序等 12 类特征
-- REST API 服务、vLLM/OpenAI 兼容服务、KServe/Kubernetes 部署
+- LLM 微调全谱系：SFT、DPO/KTO/ORPO/GRPO 对齐、多种 PEFT 适配器与 4-bit QLoRA 量化
+- 支持文本/图像/音频/时序等 12 类输入模态的多模态与表格模型训练
+- 分布式训练（Ray、DDP、FSDP、DeepSpeed）与超参优化（Ray Tune、Optuna）
+- 生产部署：FastAPI REST 服务、vLLM、Ray Serve、KServe，模型导出 SafeTensors/ONNX
 
 ## 适用场景
 
-- 用自有数据对 Llama 等基座模型做 LoRA/QLoRA 指令微调
-- 训练表格分类、时序预测或多模态模型而少写代码
-- 训练后将模型以 REST API 部署到生产环境
-- 用 Ray 集群做分布式训练与超参搜索
+- 用 YAML 配置微调 Llama 等开源大模型并做 DPO/GRPO 对齐训练
+- 对表格数据做分类、回归或时序预测的 AutoML 式建模
+- 多模态数据（文本+图像+音频）联合训练分类或分割模型
+- 将训练好的模型以 REST API 或 Kubernetes 方式部署服务
 
 ## 场景标签
 
@@ -40,7 +40,6 @@ Ludwig 是声明式深度学习框架，用户通过 YAML 配置文件和 CLI �
 
 > L18: Ludwig is a **declarative deep learning framework** that lets you train, fine-tune, and deploy AI models — from LLM
 > L31: **Tech stack:** Python 3.12 · PyTorch 2.11+ · Pydantic 2 · Transformers 5 · Ray 2.10+
-> L33: Ludwig is hosted by the Linux Foundation AI & Data.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `261e012fe904` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `077601b8b93f` · [字段定义](../../DATASET.md)*

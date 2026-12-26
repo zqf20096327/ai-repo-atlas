@@ -1,6 +1,6 @@
 # Herdeny/awesome-dsh-plugins-2027
 
-⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2027) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Herdeny/awesome-dsh-plugins-2027) · 个人维护 · 中文 README
 
 **面向中文开发者的 DeepSeek Harness 插件与生态项目目录**
 

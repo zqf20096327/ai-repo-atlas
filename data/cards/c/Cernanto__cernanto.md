@@ -1,6 +1,6 @@
 # Cernanto/cernanto
 
-⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Cernanto/cernanto) · [官网](https://cernanto.com) · 个人维护
+⭐ 48 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Cernanto/cernanto) · [官网](https://cernanto.com) · 个人维护
 
 **用英文编写 AI agent 程序、编译为 TypeScript 并持久运行的语言**
 

@@ -1,6 +1,6 @@
 # tanaymetry/leanpass
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tanaymetry/leanpass) · [官网](https://leanpass.vercel.app) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tanaymetry/leanpass) · [官网](https://leanpass.vercel.app) · 个人维护
 
 **轻量 NumPy 自动微分库，用于小规模神经网络实验与教学**
 

@@ -1,6 +1,6 @@
 # zhitongblog/solomd
 
-⭐ 2,029 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
+⭐ 2,031 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zhitongblog/solomd) · [官网](https://solomd.app) · 个人维护 · 中文 README
 
 **本地优先 Markdown 笔记编辑器，带 E2EE 同步与本地 AI/MCP**
 

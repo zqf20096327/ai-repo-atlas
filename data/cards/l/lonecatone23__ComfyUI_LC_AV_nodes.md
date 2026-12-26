@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC_AV_nodes
 
-⭐ 23 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC_AV_nodes) · 个人维护
 
 **为 ComfyUI 提供音频/视频节点的套件，含 MiniMax H3 工作流支持**
 

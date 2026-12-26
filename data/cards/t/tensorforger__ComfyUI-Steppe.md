@@ -1,6 +1,6 @@
 # tensorforger/ComfyUI-Steppe
 
-⭐ 256 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护 · 中文 README
+⭐ 257 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tensorforger/ComfyUI-Steppe) · 组织维护 · 中文 README
 
 **ComfyUI 潜空间生成式放大节点：2×/4× 图像视频与帧率提升**
 

@@ -1,6 +1,6 @@
 # the-book-of-ai/source
 
-⭐ 12 · Markdown · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/the-book-of-ai/source) · [官网](https://the-book-of-ai.github.io/source/) · 个人维护
+⭐ 13 · Markdown · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/the-book-of-ai/source) · [官网](https://the-book-of-ai.github.io/source/) · 个人维护
 
 **面向 agentic engineering 的 AI 知识书籍与资源聚合（Quarto 构建）**
 

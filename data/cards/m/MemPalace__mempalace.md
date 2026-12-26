@@ -1,6 +1,6 @@
 # MemPalace/mempalace
 
-⭐ 61,145 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
+⭐ 61,151 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MemPalace/mempalace) · [官网](http://mempalaceofficial.com/) · 组织维护
 
 **本地优先的 AI 记忆库：为 agent 存取对话历史**
 

@@ -1,43 +1,44 @@
 # haris-musa/excel-mcp-server
 
-⭐ 4,440 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
+⭐ 4,443 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/haris-musa/excel-mcp-server) · [官网](https://excelmcpserver.com) · 个人维护
 
-**MCP 服务器：让 Claude/Cursor 等 AI 客户端创建和编辑 Excel 文件**
+**MCP 服务器：让 Claude/Cursor 等 AI 客户端创建与编辑 Excel 文件**
 
-基于 openpyxl 的 Model Context Protocol 服务器，为 Claude、Cursor、VS Code Copilot、Codex 等 AI 客户端提供操作 Excel 文件的工具集：创建图表（含 Excel 2016 新图表类型）、真实 PivotTable、切片器、公式计算（内置 479 函数引擎）、条件格式、CSV 导入导出与 VBA 宏读写（默认关闭写入）。不依赖 Microsoft Excel，支持 Windows/macOS/Linux；提供文件夹 confinement、只读模式、localhost-only HTTP、原子保存等安全机制，并支持大文件流式读取。通过 uvx 运行，支持 stdio 与 Streamable HTTP 两种模式。
+基于 openpyxl 的 Model Context Protocol 服务器，向 Claude、Cursor、VS Code Copilot、Codex 等 AI 客户端暴露约 50 个 Excel 工具：读写单元格、创建图表与数据透视表、切片器、公式计算（内置 479 函数引擎，无需 Microsoft Excel）、条件格式、CSV 导入导出、VBA 读取等。大文件采用流式读取与按行解析以控制内存；支持文件夹 confinement、只读模式、本地 HTTP 与 Bearer token 认证；需 uv 运行，支持 stdio 与 Streamable HTTP 两种接入方式，跨 Windows/macOS/Linux。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置公式引擎（479 函数）无需 Excel 即可计算公式并回读值
-- 提供约 70 个工具覆盖图表、PivotTable、切片器、格式、CSV 与 VBA 读写
-- 大文件流式读取与按行解析编辑，内存占用有界
-- 安全机制：文件夹 confinement、只读模式、Bearer token、原子保存
+- 内置公式计算引擎（479 函数），无需安装 Microsoft Excel
+- 创建数据透视表、切片器、Sparklines 与多种图表类型
+- 大文件流式读取与按行解析，内存占用有界
+- 支持文件夹 confinement、只读模式与 HTTP Bearer token 认证
 
 ## 适用场景
 
-- 用自然语言让 AI 生成带图表和 PivotTable 的报表
-- 在无 Microsoft Excel 的服务器环境读写 .xlsx 文件
-- 让 AI 助手批量整理、格式化和校验表格数据
+- 让 Claude/Cursor 直接生成带图表和公式的 Excel 报表
+- AI 客户端批量读取、分析现有工作簿数据
+- 通过远程 HTTP 部署给团队 AI 客户端共享使用
 
 ## 场景标签
 
- · 领域:AI 客户端工具/办公自动化
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L13: An open-source Model Context Protocol (MCP) server that lets
+> L14: Claude, Cursor, VS Code Copilot, Codex and other AI clients create, read and edit Excel files:
 > L15: charts, PivotTables, formulas, tables and more. It is built on `openpyxl`, needs **no Microsoft
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e83b0bc033e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6f38e0563aa2` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # atharva557/Prompt-Chaining
 
-⭐ 33 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/atharva557/Prompt-Chaining) · [官网](https://pypi.org/project/promptchain/) · 个人维护
+⭐ 34 · Python · MIT · 推送 2026-07-18 · [GitHub](https://github.com/atharva557/Prompt-Chaining) · [官网](https://pypi.org/project/promptchain/) · 个人维护
 
 **本地模型生命周期管理库+MCP 服务器，及双模型提示链编码应用**
 

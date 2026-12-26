@@ -1,6 +1,6 @@
 # tribgames/mixdog
 
-⭐ 412 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tribgames/mixdog) · [官网](https://mixdog.ai/) · 组织维护
+⭐ 417 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/tribgames/mixdog) · [官网](https://mixdog.ai/) · 组织维护
 
 **多模型编码 agent 编排桌面应用：主力模型规划、廉价模型执行**
 

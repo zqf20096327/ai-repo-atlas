@@ -1,6 +1,6 @@
 # BANTAM-ADMIN/bantam-factory
 
-⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/BANTAM-ADMIN/bantam-factory) · [官网](https://bantam-admin.github.io/bantam-factory/) · 个人维护
+⭐ 27 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/BANTAM-ADMIN/bantam-factory) · [官网](https://bantam-admin.github.io/bantam-factory/) · 个人维护
 
 **用本地模型或 Codex 跑编码任务与 Blender 场景制作的多 agent 工厂**
 

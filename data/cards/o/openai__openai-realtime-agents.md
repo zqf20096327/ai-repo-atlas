@@ -1,35 +1,35 @@
 # openai/openai-realtime-agents
 
-⭐ 7,058 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
+⭐ 7,059 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-realtime-agents) · 组织维护
 
-**基于 Realtime API 的语音 Agent 模式演示，供开发者参考**
+**基于 Realtime API 的语音 Agent 模式演示**
 
-基于 OpenAI Realtime API 与 Agents SDK 的语音 agent 演示项目，展示两种多 agent 模式：Chat-Supervisor（语音 agent 委托文本 supervisor 调用工具与回答复杂问题）与 Sequential Handoff（专业 agent 间按意图顺序转接用户）。运行需 Node.js 22.x+ 与 OPENAI_API_KEY，通过 npm 启动后在浏览器中经 WebRTC 建立 speech-to-speech 会话，支持可选 Web 搜索与转录，相关模型调用均产生计费。
+基于 OpenAI Realtime API 与 OpenAI Agents SDK 构建的语音 Agent 演示工程，展示两种模式：Chat-Supervisor（语音 Agent 交由文本监督者调用工具）与 Sequential Handoff（多个专职 Agent 间按意图移交）。提供 Web 界面运行客户服务与零售退货示例场景，支持模型在 .env 中切换、push-to-talk、仅在呼叫时回应、本地录音与可选托管 web search。需 Node.js 22.x+ 与 OPENAI_API_KEY，转录与 Responses 调用产生计费；API 路由默认仅限 localhost 同源访问，部署前需自行加认证与限流。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Chat-Supervisor 模式：语音 agent 转交文本 supervisor 调用工具（每请求限五轮工具调用）
-- Sequential Handoff 模式：按 agent 图在专业 agent 间转接用户
-- 可选 hosted web search 场景，要求返回 URL 引用
-- 实时转录、本地录音、push-to-talk 与唤醒词控制
+- 演示 Chat-Supervisor 与 Sequential Handoff 两种多 Agent 语音模式
+- 支持 push-to-talk 与仅呼叫时回应的说话时机控制
+- 通过 .env 切换 realtime/转录/监督/守卫/退货五类模型
+- 可选启用托管 web search 并要求 URL 引用
 
 ## 适用场景
 
-- 为客服场景原型化多 agent 实时语音应用
-- 把已有文本 agent 改造成语音 agent 并逐步迁移到 realtime
-- 演示和学习 WebRTC 会话、supervisor 工具调用模式
+- 为语音客服应用原型化多 Agent 实时交互流程
+- 在既有文本 Agent 基础上逐步迁移到 realtime 语音 Agent
+- 体验零售退货资格判定与转接等示例场景
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L3: This is a demonstration of more advanced patterns for voice agents, using the OpenAI Realtime API and the OpenAI Age
-> L9: This project uses the OpenAI Agents SDK, a toolkit for building, managing, and deploying advanced AI agents. The SDK
+> L20: There are two main patterns demonstrated:
+> L27: 1. Install Node.js 22.x (at least 22.13) or Node.js 24 or later and run `npm ci`. Run `npm test` for offline checks
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `6f2e617a799e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70c7facaf25d` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # bigfish1913/pi-rust
 
-⭐ 454 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
+⭐ 456 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bigfish1913/pi-rust) · [官网](https://rpi.bigfisharc.cn/) · 个人维护 · 中文 README
 
-**给开发者的 Rust 编码 agent 运行时与终端 CLI**
+**面向开发者的 Rust 编码 Agent 运行时与终端 CLI**
 
-以库为先的 Rust 编码 agent 运行时，附带终端 agent 与 TUI/Web/桌面界面；由 11 个可组合 crate 组成，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可复用运行时与稳定插件 ABI，同一实现可作嵌入式 SDK 或独立 rpi 命令使用。项目始于对 Mario Zechner 的 Pi TypeScript SDK 的 Rust 重写，后加入自有插件 ABI。会话以 JSONL 持久化并支持崩溃后从最后提交帧恢复。安装提供预编译脚本、npm、crates.io、brew/scoop 等途径，要求 Rust 1.88+ 或 Node.js 20+ 视安装方式而定。
+由 11 个可组合 crate 构成的库优先编码 Agent 运行时，覆盖 provider 适配器、可崩溃恢复的 agent 循环、可复用运行时、终端 UI 与稳定插件 ABI；同一实现可作为嵌入式 SDK 或独立 CLI 使用。会话以 JSONL 持久化并在崩溃后从最近提交帧恢复。项目起始于 Pi TypeScript SDK 的 Rust 重实现，后加入自有插件 ABI。提供预编译二进制、npm、crates.io、brew/scoop 及源码安装方式，支持自定义 OpenAI/Anthropic 兼容网关。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 11 个 crate 组成的库优先架构，可作 SDK 嵌入或 CLI 运行
-- 会话持久化为 JSONL，崩溃后从最后提交帧恢复
-- 支持 OpenAI 兼容网关与 Anthropic 兼容网关的 models.json 配置
-- 宿主模式下可在一个本地进程运行多个独立会话
+- 库优先架构：同一实现可作为嵌入式 SDK（rpi-agent）或 CLI（rpi-cli）运行
+- 可崩溃恢复的持久 agent 会话（JSONL，从最近提交帧恢复）
+- 稳定插件 ABI 与插件 SDK（cdylib 插件可被全局 rpi 加载）
+- 支持 OpenAI/Anthropic 兼容网关与 models.json 模型配置
 
 ## 适用场景
 
-- 在终端里以编码 agent 读取、修改项目代码并运行工具
-- 在自己的 Rust 进程内嵌入一个可定制 agent
-- 开发插件或自定义 provider 扩展所有会话
+- 在终端里运行编码 agent 处理项目任务
+- 在自己的进程内嵌入一个 agent 运行时
+- 开发可扩展到所有会话的工具或 provider 插件
+- 通过自定义网关接入自有模型服务
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L17: `rpi` is a library-first coding-agent runtime written in Rust, plus a terminal
-> L20: stable plugin ABI — so the same code works as an embedded SDK or as a ready-to-run
-> L66: |A tool/provider that extends every session|`rpi-plugin-sdk`|`examples/plugin-stub`|
+> L18: agent built on top of it. Eleven composable crates span provider adapters, a
+> L299: Eleven workspace crates, one shared version. Dependency direction is one-way
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e163a0702039` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6c0515d207c6` · [字段定义](../../DATASET.md)*

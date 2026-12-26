@@ -1,6 +1,6 @@
 # tokensafe-dev/tokensafe
 
-⭐ 49 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
+⭐ 49 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tokensafe-dev/tokensafe) · [官网](https://tokensafe.dev) · 组织维护
 
 **面向 AI 编码 agent 的本地基础设施：裁剪上下文、运行时验证、风险分级评审**
 

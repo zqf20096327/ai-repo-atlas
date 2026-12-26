@@ -1,6 +1,6 @@
 # nrdxp/grounding-necessity
 
-⭐ 51 · Lean · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
+⭐ 70 · Lean · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nrdxp/grounding-necessity) · 个人维护
 
 **用 Lean 4 机器检验的闭式计算信息界与可废弃对齐条件定理集**
 

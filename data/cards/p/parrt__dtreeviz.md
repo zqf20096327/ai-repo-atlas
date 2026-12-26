@@ -1,6 +1,6 @@
 # parrt/dtreeviz
 
-⭐ 3,164 · Jupyter Notebook · MIT · 推送 2026-01-02 · [GitHub](https://github.com/parrt/dtreeviz) · 个人维护
+⭐ 3,165 · Jupyter Notebook · MIT · 推送 2026-01-02 · [GitHub](https://github.com/parrt/dtreeviz) · 个人维护
 
 **决策树可视化与模型解释的 Python 库**
 

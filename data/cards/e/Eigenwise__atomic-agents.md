@@ -1,6 +1,6 @@
 # Eigenwise/atomic-agents
 
-⭐ 6,375 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
+⭐ 6,378 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Eigenwise/atomic-agents) · [官网](https://eigenwise.github.io/atomic-agents/) · 个人维护
 
 **模块化 Python 框架：开发者以原子组件构建 Agentic AI 应用**
 

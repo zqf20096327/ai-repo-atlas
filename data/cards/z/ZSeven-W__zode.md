@@ -1,6 +1,6 @@
 # ZSeven-W/zode
 
-⭐ 28 · Rust · MIT · 推送 2026-11-30 · [GitHub](https://github.com/ZSeven-W/zode) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ZSeven-W/zode) · 个人维护 · 中文 README
 
 **终端 AI 编程助手 CLI：多模型接入、插件与沙箱执行**
 

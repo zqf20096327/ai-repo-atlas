@@ -1,10 +1,10 @@
 # martian56/redcell
 
-⭐ 538 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/martian56/redcell) · 个人维护
+⭐ 540 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/martian56/redcell) · 个人维护
 
-**授权渗透测试的自主 LLM agent 平台：跑完测试并出报告**
+**给授权安全测试者：LLM agent 团队在 Kali 容器中端到端执行渗透测试并出报告**
 
-REDCELL 由一组 LLM agent 执行渗透测试：orchestrator 通过 LangGraph plan/act 循环规划任务，executor agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具并记录 findings。用户通过 operator console 以聊天驱动和干预运行过程，可实时观看 agent 浏览器与 reverse shell 终端，最后导出 PDF/JSON/SARIF 报告。模型经 LiteLLM 可插拔，支持本地或远程执行服务器、代码审计会话、技术 playbook 编辑与 findings 分诊。仅供授权测试使用。
+REDCELL 由编排器（orchestrator）规划任务并分派给执行 agent，agent 在 Kali 容器内运行 nmap、nuclei、Metasploit 等真实工具，将结果记录为 findings、loot 与攻击面。运行通过 LangGraph plan/act 循环驱动，每步有 checkpoint 可断点续跑；操作者经聊天控制台监视并干预运行，包括实时浏览器视图与反向 shell 终端。支持按会话配置执行服务器、模型与出口代理/VPN，报告可导出 PDF/JSON/SARIF。README 明确仅限教育、研究与授权测试使用，运行需 Docker 与 provider API key。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ REDCELL 由一组 LLM agent 执行渗透测试：orchestrator 通过 LangGraph p
 
 ## 能力要点
 
-- LangGraph plan/act 多 agent 引擎，orchestrator 委派 executor 执行 shell 工具
-- 模型经 LiteLLM 可插拔，支持本地 Ollama 或多家云服务
-- 结构化工具将扫描输出直接解析进攻击面与 findings
-- 报告导出 PDF + JSON + SARIF，含执行摘要与修复优先级
+- LangGraph 编排器+执行 agent 的多 agent 渗透测试引擎，带 checkpoint 断点恢复
+- 模型经 LiteLLM 可插拔，支持 OpenAI/Anthropic/Google/GLM/DeepSeek/Kimi/本地 Ollama 等
+- 专用结构化工具解析 nmap/nuclei/Metasploit 输出为攻击面与 findings
+- 工具门（tool gate）强制执行 read-only / no exploitation 等规则，被阻动作留日志
 
 ## 适用场景
 
-- 对自己拥有或获书面授权的系统做自动化渗透测试
-- 对公开 git 仓库或本地代码做安全审计并定位到行
-- 用内置 DVWA/Juice Shop/WebGoat 练习靶场做研究学习
+- 对自己拥有或有书面授权的目标系统执行自动化渗透测试
+- 对公开 git 仓库或本地目录做源代码安全审查并映射到文件行号
+- 用 DVWA/Juice Shop/WebGoat 等本地靶场练习红队流程
+- 在操作台实时监视 agent 行为并对结果做人工分拣后导出报告
 
 ## 场景标签
 
-`网络安全` `多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `网络安全` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L32: REDCELL runs a team of LLM agents through a pentest. An orchestrator plans the engagement and hands objectives to e
-> L38: - **Multi-agent engine.** A LangGraph plan/act loop. The orchestrator delegates objectives to executor agents that 
 > L34: Models are pluggable through LiteLLM, so you can point it at OpenAI, Anthropic, Google, GLM, DeepSeek, Kimi, a loca
+> L38: - **Multi-agent engine.** A LangGraph plan/act loop. The orchestrator delegates objectives to executor agents that 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1bd7aa67082e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c69aab0d8bbe` · [字段定义](../../DATASET.md)*

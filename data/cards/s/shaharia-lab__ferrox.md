@@ -1,6 +1,6 @@
 # shaharia-lab/ferrox
 
-⭐ 10 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shaharia-lab/ferrox) · 组织维护
+⭐ 10 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/shaharia-lab/ferrox) · 组织维护
 
 **Rust 编写的无状态 LLM API 网关，统一接入多家模型服务商**
 

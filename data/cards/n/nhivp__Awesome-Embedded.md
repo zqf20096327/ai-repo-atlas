@@ -1,6 +1,6 @@
 # nhivp/Awesome-Embedded
 
-⭐ 9,462 · Unlicense · 推送 2026-12-19 · [GitHub](https://github.com/nhivp/Awesome-Embedded) · [官网](https://nhivp.github.io/Awesome-Embedded/) · 个人维护
+⭐ 9,463 · Unlicense · 推送 2026-12-19 · [GitHub](https://github.com/nhivp/Awesome-Embedded) · [官网](https://nhivp.github.io/Awesome-Embedded/) · 个人维护
 
 **嵌入式开发资源策展清单：覆盖 MCU、RTOS、Linux 驱动等**
 

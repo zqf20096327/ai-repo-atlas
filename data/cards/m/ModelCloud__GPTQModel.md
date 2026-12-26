@@ -1,10 +1,10 @@
 # ModelCloud/GPTQModel
 
-⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
+⭐ 1,323 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ModelCloud/GPTQModel) · [官网](https://x.com/Qubitium) · 组织维护
 
-**LLM 量化压缩工具包，支持多硬件加速与推理框架**
+**面向开发者的 LLM 量化压缩工具包，覆盖多硬件加速**
 
-GPTQModel 是一个 LLM 量化平台，提供多种量化方法（GPTQ、AWQ、EXL3、NVFP4 等）、校准配置与检查点保存/恢复能力，可将量化模型打包为 GGUF 等格式。支持 NVIDIA CUDA、AMD ROCm/HIP、Apple Metal/MLX、Intel XPU 等硬件后端，并配套 Marlin、Humming 等推理内核。提供 gptqmodel 命令行工具、package() 打包 API 与 per-layer 断点续跑。Transformers 为测试依赖而非运行时依赖；部分新格式（如 per-layer 保存）尚不能被 SGLang 加载。
+GPTQModel 是一个可扩展的 LLM 量化（压缩）平台，提供压缩、评估与运行模型的能力。支持 GPTQ、AWQ 等多种量化方法及 SINQ、NVFP4、LLVQ 等新增量化器，硬件覆盖 Nvidia CUDA、AMD ROCm、Intel XPU、Tenstorrent、华为昇腾 NPU 及 Intel/AMD/Apple CPU。通过 PyPI 分发，可与 Transformers/HF、vLLM、SGLang 配合使用；7.15 起支持不安装 Transformers 的独立 PyTorch 运行路径。README 以版本更新日志为主，安装细节在可见窗口之外。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ GPTQModel 是一个 LLM 量化平台，提供多种量化方法（GPTQ、AWQ、E
 
 ## 能力要点
 
-- 多种量化器与格式：GPTQ、AWQ、EXL3、NVFP4、SINQ、TWLA 等
-- package() API 可将量化检查点打包为单文件 GGUF 运行时容器
-- 支持 CUDA、ROCm、Metal/MLX、XPU、CPU 等多硬件后端
-- 提供 gptqmodel 命令行与 doctor 环境检查工具
+- 多种量化器：GPTQ、AWQ、QQQ、SINQ、NVFP4、LLVQ、FTQ 等
+- 硬件加速覆盖 CUDA、ROCm、XPU、Tenstorrent、昇腾 NPU、Metal
+- package() API 可将量化检查点打包为单文件运行时容器（如 llama.cpp GGUF）
+- 提供 gptqmodel doctor 环境检查等命令行工具
 
 ## 适用场景
 
-- 将 LLM 压缩到低位宽以降低显存占用并加速推理
-- 将量化模型导出打包为 GGUF 供 llama.cpp 等运行时使用
-- 在 NVIDIA/AMD/Apple 等不同硬件上执行量化与推理
+- 把开源 LLM 压缩到 2-8 bit 以降低显存占用
+- 在非 Nvidia 硬件（ROCm/昇腾/Apple silicon）上运行量化推理
+- 为本地运行时打包生成 GGUF 检查点
 
 ## 场景标签
 
-`模型量化` · 领域:训练与推理
+`模型量化` `推理引擎` · 领域:训练与推理
 
 ## 证据(README 行号)
 
-> L1: GPT-QModel — LLM quantization
 > L4:  An extensible platform for LLM quantization. Compress, evaluate, and run models across supported GPUs, accelerators
-> L26: - **Standalone PyTorch** supports checkpoint conversion, packed inference, calibrated GPTQ, and continuous decoding
+> L26: - **Standalone PyTorch** now owns generation, continuous batching, paged KV caches, tokenizer and processor loading
+> L33: - **Inference kernels** add a large-prefill cuBLAS path for eligible grouped AllSpark weights, extend fused GPTQ on
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b0cae63db410` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0bbfd4c6abee` · [字段定义](../../DATASET.md)*

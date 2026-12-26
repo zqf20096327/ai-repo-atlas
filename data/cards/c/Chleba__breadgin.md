@@ -1,6 +1,6 @@
 # Chleba/breadgin
 
-⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
+⭐ 8 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Chleba/breadgin) · 个人维护
 
 **Rust+CUDA 推理引擎，在 Ampere/Blackwell GPU 上服务三个模型家族**
 

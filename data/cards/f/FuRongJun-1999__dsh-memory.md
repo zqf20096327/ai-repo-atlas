@@ -1,10 +1,10 @@
 # FuRongJun-1999/dsh-memory
 
-⭐ 814 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
+⭐ 815 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FuRongJun-1999/dsh-memory) · [官网](https://github.com/FuRongJun-1999/dsh-memory/blob/portal/INSTALL.md) · 个人维护 · 中文 README
 
-**给 AI Agent 提供本地长期记忆的 MCP 插件与工作台**
+**给 AI Agent 提供本地可追溯长期记忆的 MCP 记忆库**
 
-以 Markdown 保存每条记忆原件并用 SQLite 管理索引与版本，支持分层写入（候选箱确认后入库）与带原件编号的召回，可用记事本直接查看。1.0.8 可独立作为本机工作台使用，也可通过 MCP stdio 向 Claude Desktop、VS Code、Codex 等宿主提供只读接入；接入 DSH 需经 npm 安装插件并做账户授权。资料明文保存、未签名，为单人本机版。
+灵枢 LINGSHU 是一个本地长期记忆工具：以独立 Markdown 文件保存每条原文与订正，SQLite 管理索引、版本与回执，支持分层写入复核（候选箱先看差异再保存）与带证据的召回，可打开文件直接查看。通过 MCP stdio 以只读方式接入 Claude Desktop、VS Code、Codex 等宿主，另提供 Windows 便携版与 Python 3.11+ 工作台独立使用；面向 DSH（DeepSeek Harness）提供 npm 插件。README 注明 1.0.9 为未签名单人本机版，资料明文保存。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每条记忆为独立 Markdown 文件，SQLite 管理索引、版本与回执
-- MCP stdio 只读接入，候选箱机制需本机确认后才写入
-- 附 Ornn8 中文（714 题）与 LongMemEval 英文（500 题）公开题库自测记录
-- Windows x64 便携包与 Python 3.11+ 安装包两种分发方式
+- 每条记忆为独立 Markdown 文件，SQLite 管索引与版本，直接改原件触发完整性检查
+- MCP stdio 只读接入，候选箱需本机确认差异后才写入
+- 支持跨会话整理情景日记，保留重复内容出现位置
+- 附 Ornn8 中文与 LongMemEval 英文公开题库的本地测试记录
 
 ## 适用场景
 
-- 换聊天窗口后让 AI 找回之前的原话与约定
-- 让多个 MCP 宿主（Claude Desktop/VS Code/Codex）读同一份个人资料库
-- 本机保管日记、联系人与约定并按事项关联检索
+- 换聊天窗口后让 AI 找回之前对话中的原话和约定
+- 让助手提议记住或修订经验，本机确认后入库
+- 在本机管理个人日记、联系人、方法等长期资料并交叉检索
 
 ## 场景标签
 
-`Agent 记忆` `知识图谱` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L52: 灵枢 1.0.8 可以独立当工作台用，也能由支持本机 **MCP 标准输入输出（stdio）** 的助手启动只读服务。想让助手整理经验时，可单独打开候选箱。先看原话和修改前后的差异，确认后再保存。Claude Desktop、VS
-> L126: |让其他助手查个人日记|通用 MCP 接入和自检 · 宿主需支持启动本机 stdio 进程|
-> L132: **记忆放在哪里？** 每份原文和订正各有一份独立的 Markdown 文件，可以用记事本查看。SQLite 管理索引、版本和回执，个人库另有 `journal.json` 清单。通过工作台修订，直接改原件会触发完整性检查。停写
+> L54: 灵枢 1.0.9 可以独立当工作台用，也能由支持本机 **MCP 标准输入输出（stdio）** 的助手启动只读服务。想让助手整理经验时，可单独打开候选箱。先看原话和修改前后的差异，确认后再保存。Claude Desktop、VS
+> L128: |让其他助手查个人日记|通用 MCP 接入和自检 · 宿主需支持启动本机 stdio 进程|
+> L131: |给 DSH 接入记忆|已隔离验证 0.2.2-rc.5、0.3.0-rc.5 · 独立环境试装 npm 插件 · 指定 `@furongjun1999/dsh-memory@1.0.9`，仍需 Python 环境、本机授权和宿
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2a5c9b7299d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6462784677cc` · [字段定义](../../DATASET.md)*

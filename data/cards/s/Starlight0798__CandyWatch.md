@@ -1,6 +1,6 @@
 # Starlight0798/CandyWatch
 
-⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
+⭐ 4 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Starlight0798/CandyWatch) · [官网](https://starlight0798.github.io/CandyWatch/) · 个人维护 · 中文 README
 
 **自托管 LLM 降智监控：定时同题对比各中转线路质量**
 

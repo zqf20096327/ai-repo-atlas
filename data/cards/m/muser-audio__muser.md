@@ -1,6 +1,6 @@
 # muser-audio/muser
 
-⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/muser-audio/muser) · 个人维护 · 中文 README
+⭐ 44 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/muser-audio/muser) · 个人维护 · 中文 README
 
 **面向 AI agent 的无界面编曲引擎：写 JSON 即出音频**
 

@@ -1,6 +1,6 @@
 # DotWang/DCN-T
 
-⭐ 47 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DotWang/DCN-T) · 组织维护
+⭐ 48 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/DotWang/DCN-T) · 组织维护
 
 **高光谱图像分类论文 DCN-T 的官方 PyTorch 实现**
 

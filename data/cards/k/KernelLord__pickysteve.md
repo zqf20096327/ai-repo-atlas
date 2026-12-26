@@ -1,6 +1,6 @@
 # KernelLord/pickysteve
 
-⭐ 10 · Python · MIT · 推送 2026-07-16 · [GitHub](https://github.com/KernelLord/pickysteve) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KernelLord/pickysteve) · 个人维护
 
 **为 Claude Code/Cursor/Aider 等编码 agent 自动选配技能并过滤注入的中间层**
 

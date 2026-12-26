@@ -1,6 +1,6 @@
 # universal-everything/saypill
 
-⭐ 19 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/universal-everything/saypill) · [官网](https://saypill.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Mac 本地听写工具：按键说话，语音在设备上转文字**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

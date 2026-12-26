@@ -1,6 +1,6 @@
 # akadeepesh/contextzip
 
-⭐ 39 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护 · 中文 README
+⭐ 40 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/akadeepesh/contextzip) · [官网](https://www.contextzipcli.com) · 个人维护 · 中文 README
 
 **打包代码库供免费网页版 AI 聊天使用并回写改动的 CLI**
 

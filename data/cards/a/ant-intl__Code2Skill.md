@@ -1,6 +1,6 @@
 # ant-intl/Code2Skill
 
-⭐ 429 · Python · 推送 2026-12-25 · [GitHub](https://github.com/ant-intl/Code2Skill) · [官网](https://ant-intl.github.io/Code2Skill/) · 组织维护
+⭐ 431 · Python · 推送 2026-12-25 · [GitHub](https://github.com/ant-intl/Code2Skill) · [官网](https://ant-intl.github.io/Code2Skill/) · 组织维护
 
 **从源码合成可验证 agent 过程性技能的流水线与技能库**
 

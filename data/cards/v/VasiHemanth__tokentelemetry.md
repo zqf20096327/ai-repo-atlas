@@ -1,6 +1,6 @@
 # VasiHemanth/tokentelemetry
 
-⭐ 399 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/VasiHemanth/tokentelemetry) · [官网](https://tokentelemetry.com/docs/) · 个人维护
+⭐ 401 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/VasiHemanth/tokentelemetry) · [官网](https://tokentelemetry.com/docs/) · 个人维护
 
 **本地 AI 编码/自主 Agent 的 token 用量与成本遥测面板**
 

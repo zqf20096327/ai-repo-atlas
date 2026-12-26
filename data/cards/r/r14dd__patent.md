@@ -1,10 +1,10 @@
 # r14dd/patent
 
-⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
+⭐ 572 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/r14dd/patent) · [官网](https://crates.io/crates/patent) · 个人维护
 
-**开发者查新工具：检索包注册表判断你的工具想法是否已被实现**
+**开发者查重工具：检索代码点子是否已有现成实现**
 
-面向准备动手开发新工具的开发者：输入一段自然语言描述，工具并发查询 crates.io、npm、PyPI、Homebrew、GitHub、Hacker News 等 19 个来源，本地用 fastembed 生成嵌入并按余弦相似度排序，再由 LLM（默认本地 Ollama 的 qwen3.5）给出 Open/Crowded/Saturated 三档结论，结论下限受相似度数据约束。支持 --fast 跳过 LLM、--json/--markdown 输出、TUI 交互与退出码供 CI 判定，也可作为 Rust 库复用。README 明确结论只覆盖已检索来源。
+输入一段英文描述的开发工具点子，命令行同时检索 19 个来源（crates.io、npm、PyPI、Homebrew、Packagist、Hex 等包注册表，加 GitHub 与 Hacker News），用 fastembed 本地生成嵌入并按余弦相似度排序，再由 LLM 将结果归纳为 Open/Crowded/Saturated 三级结论，结论以相似度数据为下限。支持 TUI 交互、JSON/Markdown 输出、退出码供 CI 门禁，并提供可复用的 library crate。结论仅覆盖已检索来源，不能证明点子不存在先例。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 一次查询并发检索 19 个来源（包注册表 + GitHub + Hacker News）
-- 本地 fastembed 嵌入 + 余弦相似度排序，非关键词匹配
-- LLM 归纳三档结论（Open/Crowded/Saturated），可 --fast 跳过 LLM
-- 退出码 0/1/2 映射结论，可接入脚本与 CI
+- 一次查询扇出到 19 个来源（包注册表+GitHub+Hacker News）
+- fastembed 本地嵌入 + 余弦相似度语义排序
+- LLM 三级结论 floored 于相似度数据；--fast 可跳过 LLM 纯本地运行
+- 退出码映射结论（0/1/2）可直接接入脚本与 CI
 
 ## 适用场景
 
-- 动手写新 CLI 工具前查证是否已有同类实现
-- 把查新作为 CI 门禁，脚本化判定空间拥挤程度
-- 查看同类项目最后更新时间与维护状态
+- 动手开发新 CLI 工具前检查是否已有同类实现
+- 让 coding agent 在生成代码前先搜索最接近的现成工具
+- 在 CI 脚本里用退出码自动判断查重结果
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-29 · 置信度 mid · 依据 README sha `78d246a4f930` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fe5953091cbb` · [字段定义](../../DATASET.md)*

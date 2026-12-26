@@ -1,6 +1,6 @@
 # tejasprasad2008-afk/TraceTree
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/tejasprasad2008-afk/TraceTree) · [官网](https://tracetree-sigma.vercel.app/) · 个人维护
 
 **在 Docker 沙箱中审计不可信包/MCP 服务器的运行时行为检测工具**
 

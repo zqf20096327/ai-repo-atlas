@@ -1,6 +1,6 @@
 # itzam-ai/itzam
 
-⭐ 60 · TypeScript · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/itzam-ai/itzam) · [官网](https://itz.am) · 组织维护
+⭐ 61 · TypeScript · NOASSERTION · 推送 2026-07-27 · [GitHub](https://github.com/itzam-ai/itzam) · [官网](https://itz.am) · 组织维护
 
 **开源 AI 集成平台：Dashboard 配置 Workflow，SDK 两行代码接入**
 

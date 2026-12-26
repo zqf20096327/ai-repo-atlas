@@ -1,6 +1,6 @@
 # QWED-AI/qwed-verification
 
-⭐ 83 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://qwedai.tech) · 组织维护
+⭐ 83 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/QWED-AI/qwed-verification) · [官网](https://qwedai.tech) · 组织维护
 
 **给 LLM 与 AI Agent 输出做确定性验证的校验层**
 

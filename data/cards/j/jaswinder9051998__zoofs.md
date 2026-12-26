@@ -1,6 +1,6 @@
 # jaswinder9051998/zoofs
 
-⭐ 255 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/jaswinder9051998/zoofs) · [官网](https://jaswinder9051998.github.io/zoofs/) · 个人维护
+⭐ 254 · Python · Apache-2.0 · 推送 2026-01-09 · [GitHub](https://github.com/jaswinder9051998/zoofs) · [官网](https://jaswinder9051998.github.io/zoofs/) · 个人维护
 
 **面向 ML 从业者的自然启发式特征选择 Python 库**
 

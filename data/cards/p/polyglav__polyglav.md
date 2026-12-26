@@ -1,6 +1,6 @@
 # polyglav/polyglav
 
-⭐ 26 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.com/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.com/) · 个人维护
 
 **终端里的多专家协作 AI agent 运行框架**
 

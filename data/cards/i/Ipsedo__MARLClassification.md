@@ -1,6 +1,6 @@
 # Ipsedo/MARLClassification
 
-⭐ 49 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Ipsedo/MARLClassification) · 个人维护
+⭐ 49 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Ipsedo/MARLClassification) · 个人维护
 
 **用多智能体强化学习做图像分类的 PyTorch 研究实现**
 

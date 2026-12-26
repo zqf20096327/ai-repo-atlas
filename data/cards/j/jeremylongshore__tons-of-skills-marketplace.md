@@ -1,10 +1,10 @@
 # jeremylongshore/tons-of-skills-marketplace
 
-⭐ 3,010 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
+⭐ 3,011 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jeremylongshore/tons-of-skills-marketplace) · [官网](https://tonsofskills.com) · 组织维护
 
-**面向 agent 开发者的模型无关技能市场（ccpi 包管理器）**
+**面向 agent 用户的跨模型技能市场：433 插件、2645 技能**
 
-模型无关的 agent 技能市场，包含 433 个目录插件、2,671 个去重技能、19 个类别；通过 Claude Code 插件市场一条命令安装，或用 pnpm 安装 ccpi CLI 后按包安装技能。仓库区分四类工件（canonical skill、generated adapter、first-party package、upstream mirror），外部插件默认镜像托管并记录上游来源；认证体系尚未上线，商业主体为 intentsolutions.io LLC。
+一个模型无关的 agent-skills 平台，核心是无 harness 的规范技能层（canonical layer），由机器生成的适配器投影到具体 harness，Claude Code 为当前已验证的原生路径。规模以带复现命令的口径标注：433 个目录插件、2,645 个市场可见技能、19 个类别、378 个已发布 npm 包。附带 ccpi CLI 作包管理器，外部插件默认以镜像方式托管并在内容锁文件中固定上游来源、许可与提交。仓库脚手架为 MIT，各插件保留自身许可。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- ccpi CLI 支持按包安装技能（如 devops-automation-pack）
-- 433 个目录插件、2,671 个技能、19 个类别，计数附复现命令
-- canonical 层不绑定 harness，Claude Code 为已验证原生 harness
-- 外部插件 mirror-by-default 托管，来源与许可记录在镜像中
+- harness-free 规范技能层 + 生成式适配器，四类工件明确区分来源
+- 每个计数标注口径与可复现命令
+- ccpi CLI 安装技能包（pnpm/npm 分发）
+- 镜像托管记录上游作者、许可与固定提交
 
 ## 适用场景
 
-- 为 Claude Code 批量安装技能与插件包
-- 按类别浏览和检索 agent 技能市场目录
-- 发布或贡献自己的技能插件到公开市场
+- 在 Claude Code 中一键添加并浏览整个技能市场
+- 按类别或任务场景查找并安装现成 agent 技能包
+- 为外部插件做来源与许可溯源核查
 
 ## 场景标签
 
-`编码 Agent` `提示工程` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: **A model-agnostic agent-skills platform.** The canonical layer is harness-free by construction; Claude Code is curr
-> L27: /plugin marketplace add jeremylongshore/claude-code-plugins
-> L33: pnpm add -g @intentsolutionsio/ccpi
+> L54: |433|catalog plugins (catalog-entry cohort)|`node scripts/generate-readme-toc.mjs` over `marketplace.extended.json`
+> L130: |**Canonical skill**|First-party, harness-free, the source of truth|No `.source.json` in its plugin directory|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d68cffb510f9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `841beae35e3e` · [字段定义](../../DATASET.md)*

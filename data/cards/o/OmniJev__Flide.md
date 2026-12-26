@@ -1,6 +1,6 @@
 # OmniJev/Flide
 
-⭐ 635 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
+⭐ 636 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OmniJev/Flide) · [官网](https://flide.org) · 个人维护
 
 **Jev 决策模型的快速推理引擎，服务 /v1/systemone API**
 

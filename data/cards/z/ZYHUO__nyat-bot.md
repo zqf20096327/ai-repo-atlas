@@ -1,6 +1,6 @@
 # ZYHUO/nyat-bot
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/ZYHUO/nyat-bot) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ZYHUO/nyat-bot) · 个人维护 · 中文 README
 
 **Telegram 群聊自主参与型 agent 机器人（TypeScript）**
 

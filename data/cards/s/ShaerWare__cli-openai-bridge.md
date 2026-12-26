@@ -1,6 +1,6 @@
 # ShaerWare/cli-openai-bridge
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ShaerWare/cli-openai-bridge) · [官网](https://ai-sekretar24.ru/) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ShaerWare/cli-openai-bridge) · [官网](https://ai-sekretar24.ru/) · 个人维护
 
 **把 Claude Code/Gemini CLI 等封装为 OpenAI 兼容 API 的桥接服务**
 

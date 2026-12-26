@@ -1,6 +1,6 @@
 # awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit
 
-⭐ 11 · 推送 2026-12-23 · [GitHub](https://github.com/awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-23 · [GitHub](https://github.com/awilakeface294-maker/coregold-ai-agent-runaway-spend-prepaid-card-circuit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教开发者用 CoreGold 预付虚拟卡为 AI Agent API 支出设余额上限**
 

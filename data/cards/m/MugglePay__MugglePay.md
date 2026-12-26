@@ -1,6 +1,6 @@
 # MugglePay/MugglePay
 
-⭐ 242 · JavaScript · BSD-2-Clause · 推送 2026-11-16 · [GitHub](https://github.com/MugglePay/MugglePay) · [官网](https://blog.mugglepay.com/) · 组织维护 · 中文 README
+⭐ 243 · JavaScript · BSD-2-Clause · 推送 2026-11-16 · [GitHub](https://github.com/MugglePay/MugglePay) · [官网](https://blog.mugglepay.com/) · 组织维护 · 中文 README
 
 **面向商户与 AI Agent 的加密货币支付网关**
 

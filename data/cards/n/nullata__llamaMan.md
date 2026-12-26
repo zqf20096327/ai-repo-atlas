@@ -1,6 +1,6 @@
 # nullata/llamaMan
 
-⭐ 22 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nullata/llamaMan) · [官网](https://nickscripts.com) · 个人维护
 
 **本地 llama.cpp 实例的编排管理器：统一端点启动/监控/集群**
 

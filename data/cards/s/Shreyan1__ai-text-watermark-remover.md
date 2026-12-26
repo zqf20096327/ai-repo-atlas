@@ -1,6 +1,6 @@
 # Shreyan1/ai-text-watermark-remover
 
-⭐ 31 · Python · 推送 2026-08-16 · [GitHub](https://github.com/Shreyan1/ai-text-watermark-remover) · 个人维护
+⭐ 32 · Python · 推送 2026-08-16 · [GitHub](https://github.com/Shreyan1/ai-text-watermark-remover) · 个人维护
 
 **本地去除 AI 文本水印（SynthID-Text/KGW/Unigram）的命令行工具**
 

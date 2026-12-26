@@ -1,6 +1,6 @@
 # seuros/skipper
 
-⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-24 · [GitHub](https://github.com/seuros/skipper) · 个人维护
+⭐ 26 · Rust · BSD-2-Clause · 推送 2026-12-26 · [GitHub](https://github.com/seuros/skipper) · 个人维护
 
 **给 AI agent 用的 git/代码托管 MCP server，统一 20 个工具**
 

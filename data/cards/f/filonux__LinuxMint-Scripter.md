@@ -1,6 +1,6 @@
 # filonux/LinuxMint-Scripter
 
-⭐ 40 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
+⭐ 41 · HTML · GPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/filonux/LinuxMint-Scripter) · [官网](https://filonux.github.io/LinuxMint-Scripter/) · 个人维护
 
 **面向 Linux/Mint 用户的单文件 AI 脚本生成与审计工作台**
 

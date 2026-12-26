@@ -1,6 +1,6 @@
 # helgurt574-cpu/abliteration-lab
 
-⭐ 3 · Python · 推送 2026-12-03 · [GitHub](https://github.com/helgurt574-cpu/abliteration-lab) · 个人维护
+⭐ 4 · Python · 推送 2026-12-03 · [GitHub](https://github.com/helgurt574-cpu/abliteration-lab) · 个人维护
 
 **对本地语言模型做 abliteration 并转 GGUF、量化前后效果的桌面工具**
 

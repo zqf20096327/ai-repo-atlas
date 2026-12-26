@@ -1,10 +1,10 @@
 # zhayujie/CowAgent
 
-⭐ 48,509 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
+⭐ 48,522 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zhayujie/CowAgent) · [官网](https://cowagent.ai) · 个人维护 · 中文 README
 
-**开源个人 AI 助手与 Agent Harness：任务规划、工具执行、记忆自进化**
+**开源个人 AI 助手与 Agent 运行框架：规划任务、调用工具并自我演化**
 
-本地部署的个人 AI 代理框架：通过消息渠道接入后由 Agent Core 规划任务并循环调用工具，支持三层长期记忆（含夜间 Deep Dream 蒸馏）、自动整理的本地知识库与知识图谱、Self-Evolution 机制从对话中改进技能。可组建多 Agent 团队并接入 Claude Code、Codex 等外部 Agent；内置 10+ 工具并原生集成 MCP。提供源码一键安装、桌面客户端、移动端与云托管四种使用方式，Web 控制台统一管理模型与渠道。
+运行于本地电脑、手机与服务器的开源个人 AI 助手：Agent Core 基于记忆、知识与工具规划任务并循环调用直至完成，支持后台与定时任务及关键步骤审批。三层记忆架构（上下文/每日/核心）配合夜间 Deep Dream 蒸馏，自动将对话整理为 Markdown 知识库与知识图谱；Self-Evolution 机制复盘对话以改进技能。通过 Web 控制台配置模型与渠道，支持 MCP 集成、多 Agent 协作及 macOS/Windows/Android 应用自动化。提供源码一键安装、桌面客户端、移动应用与云版本；数据本地存储并跨设备同步。
 
 ## 筛选速览
 
@@ -13,7 +13,7 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -26,27 +26,27 @@
 
 ## 能力要点
 
-- 任务分解与工具循环执行，支持后台运行、定时任务与关键步骤审批
-- 三层记忆架构 + Deep Dream 蒸馏 + 关键词/向量混合检索
-- 原生 MCP 集成，Skill Hub/GitHub 一键装技能，对话中创建技能
-- 多渠道并行：Web、微信、飞书、钉钉、Telegram、Slack 等 12+ 渠道
+- 任务分解与工具循环执行，支持后台/定时任务与审批点
+- 三层记忆架构 + Deep Dream 夜间蒸馏 + 关键词/向量混合检索
+- 原生 MCP 集成，Skill Hub/GitHub/对话式创建技能
+- 多模型路由（聊天/视觉/图像/ASR/TTS/嵌入可分属不同厂商）与 11+ 消息渠道
 
 ## 适用场景
 
-- 在我自己的电脑/服务器上 24/7 跑一个私人 AI 助手
-- 让多个 Agent 各司其职协作完成复杂任务
-- 把 AI 助手接入微信或飞书随时对话
-- 自动整理对话沉淀为知识库和知识图谱
+- 在微信/Telegram/飞书等 IM 上接入一个 24/7 在线的个人助理
+- 让 Agent 自动执行文件、终端、网页抓取、浏览器操作等日常任务
+- 把日常对话沉淀为个人知识库与长期记忆
+- 搭建多个各具角色与知识的 Agent 协作处理复杂任务
 
 ## 场景标签
 
-`AI 助手` `Agent 记忆` `知识图谱` `多智能体` · 领域:Agent 开发
+`AI 助手` `Agent 记忆` `多智能体` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: **CowAgent** is your own open-source AI agent. It runs on your computer, phone and server, plans and completes task
+> L36: |Tasks|Decomposes complex tasks and loops over tools until the goal is reached; runs tasks in the background and on
 > L53: CowAgent is a complete **Agent Harness**: messages flow in through **Channels**; the **Agent Core** plans and reaso
-> L123: CowAgent supports all mainstream LLM providers. **Chat, vision, image generation, ASR/TTS, and embeddings** can ea
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `4414256f985f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1aa7c7cd7209` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # hemanth/piragi
 
-⭐ 132 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hemanth/piragi) · [官网](https://hemanth.github.io/piragi/) · 个人维护
+⭐ 131 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/hemanth/piragi) · [官网](https://hemanth.github.io/piragi/) · 个人维护
 
 **本地优先的 Python RAG 接口库：读取多源文档并生成带引用的回答**
 

@@ -1,10 +1,10 @@
 # knowsuchagency/mcp2cli
 
-⭐ 2,471 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
+⭐ 2,471 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/knowsuchagency/mcp2cli) · [官网](https://pypi.org/project/mcp2cli/) · 个人维护
 
-**把 MCP/OpenAPI/GraphQL 服务在运行时转成 CLI 的工具**
+**面向开发者的工具：运行时把 MCP/OpenAPI/GraphQL 服务变为 CLI，无需代码生成**
 
-用 Go 编写的命令行工具：在运行时将 MCP 服务器（HTTP/SSE/stdio）、OpenAPI 规范或 GraphQL 端点转换为可直接调用的 CLI 子命令，无需代码生成。提供工具列表与原始 schema 查看、OAuth 认证（含 PKCE、无头回调、客户端凭据流）、会话守护进程复用连接、bake 模式保存连接配置并按 glob/HTTP 方法过滤工具。通过 Go 安装、pip/uv 分发预编译二进制，并附带可安装的 AI agent 技能供 Claude Code、Cursor、Codex 使用。
+用 Go 编写的命令行工具，在运行时将 MCP 服务器、OpenAPI 规范或 GraphQL 端点转换为可直接调用的 CLI 命令，无需代码生成。支持 HTTP/SSE 与 stdio 两种 MCP 传输模式，内置 OAuth 认证的令牌获取、缓存与刷新，支持从环境变量或文件读取密钥。提供命名会话守护进程以复用 MCP 连接、工具原始 schema 查看、文件系统 roots、参数补全，以及 bake 模式将连接配置固化为命名工具。附赠可安装到 AI 编码代理（Claude Code、Cursor、Codex）的技能包。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 运行时将 MCP/OpenAPI/GraphQL 端点转为 CLI 子命令，零代码生成
-- OAuth 开箱即用：令牌获取/缓存/刷新、无头环境手动回调
-- 会话守护进程复用单一 MCP 连接（Unix socket / loopback TCP）
-- 附带可安装技能，供 AI 编码 agent 发现并调用 MCP/OpenAPI 端点
+- 运行时将 MCP、OpenAPI、GraphQL 服务转换为 CLI，零代码生成
+- OAuth 认证开箱即用：令牌获取、缓存、自动刷新，支持无浏览器的主机（manual callback）
+- 命名会话守护进程复用 MCP 连接，跨平台 socket/TCP 传输
+- 附带可安装的 AI Agent Skill，让 Claude Code/Cursor/Codex 代理学会使用该工具
 
 ## 适用场景
 
-- 为 MCP 服务器的工具生成可直接在终端和 CI 中调用的命令
-- 让 AI 编码 agent 学会并调用任意 MCP 或 OpenAPI 端点
-- 在脚本和 CI 中以非交互方式完成 OAuth 登录并调用 API
-- 把常用 API 连接配置 bake 成命名工具供团队复用
+- 在终端或 CI 脚本中直接调用 MCP 服务器的工具
+- 快速探索与调用 OpenAPI 或 GraphQL API 而无需生成客户端代码
+- 让 AI 编码代理通过技能包发现并调用任意 MCP 服务器或 API 端点
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `278c381f8c18` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5df7413f4686` · [字段定义](../../DATASET.md)*

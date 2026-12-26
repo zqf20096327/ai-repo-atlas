@@ -1,6 +1,6 @@
 # honestTai/hsocial
 
-⭐ 3 · JavaScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/honestTai/hsocial) · [官网](https://hsocial.app) · 个人维护 · 中文 README
 
 **开源 AI Agent 工作台：多设备加密协同运行多个编码 Agent**
 

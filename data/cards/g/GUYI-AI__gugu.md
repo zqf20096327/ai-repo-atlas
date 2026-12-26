@@ -1,10 +1,10 @@
 # GUYI-AI/gugu
 
-⭐ 528 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
+⭐ 530 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/GUYI-AI/gugu) · [官网](https://gugu.nextmind.space) · 组织维护 · 中文 README
 
-**企业数字员工平台：在自有电脑上运行 agent 与团队协作**
+**开源企业数字员工平台：在自有设备上运行 agent 与团队协作**
 
-开源的企业级数字员工平台，提供 macOS/Windows/Linux/Android 及 iOS TestFlight 客户端。每个数字员工背后是实际运行的 agent（Claude Code、Codex 等 14 种），在用户自己的电脑或服务器上执行任务：读写文件、操作浏览器与桌面应用，并在群聊中通过 @mention 相互交接工作，支持定时任务、子 agent 树、App 市场、MCP/Skills 扩展与远程设备接入。自托管需从源码构建，后端使用自有 Supabase 项目或 Linux 服务器，采用修改版 Apache 2.0 许可，多客户运营需商业授权。
+为个人、团队与企业提供数字员工平台：每个数字员工由 Claude Code、Codex 等 agent 驱动，运行在用户自己的电脑或服务器上，可读写文件、操作浏览器与桌面应用，并在群聊中与团队共享聊天、文件与应用。支持定时任务、子 agent 协作（agent 树）、MCP 服务器接入、应用市场与远程设备管理。提供 macOS/Windows/Linux/Android 客户端及 iOS TestFlight 测试版，可自托管于 Supabase 或 Linux 服务器；社区后端采用 AGPL-3.0，主程序为修改版 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 支持 14 种 agent：Claude Code、Codex、OpenCode、Qwen Code 等
-- 数字员工在用户自有设备上运行，读写文件并操作浏览器与桌面应用
-- 群聊中通过 @mention 分派任务，agent 之间相互交接并启动子 agent
-- App 市场、MCP 服务器库与 Skills 扩展机制
+- 数字员工由 Claude Code、Codex 等 14 种 agent 驱动，运行于用户自有设备
+- 群聊内分配任务，支持子 agent 协作与 agent 树追踪分工
+- 支持 MCP 服务器、Skills 与开源应用市场
+- 可自托管于 Supabase 或 Linux 服务器，无需公网 IP
 
 ## 适用场景
 
-- 让 Claude Code 等 agent 承担办公室事务、调研与日常网络任务
-- 团队与数字员工在同一群聊中协作交付工作
-- 企业要求数据与账号留在自有环境并自托管
-- 在手机上查看进度、回复与审批 agent 的请求
+- 让 Claude Code 等 agent 承担办公、调研、开发等日常任务
+- 团队成员与数字员工在同一群聊中协作交付成果
+- 企业要求数据和账号保留在自有环境并自托管部署
+- 通过手机查看进度、回复并批准 agent 的工作
 
 ## 场景标签
 
-`多智能体` `AI 助手` `浏览器自动化` · 领域:Agent 开发
+`多智能体` `编码 Agent` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Gugu is an open-source enterprise platform for AI digital employees. Each one is powered by an agent such as Claud
-> L29: Gugu is a digital employee platform for individuals and teams, with apps for macOS, Windows, Linux and Android, and
-> L46: Claude Code, Codex, OpenCode, Qwen Code, GitHub Copilot, Antigravity, Hermes Agent, Kilo, Kiro, Pi, MiMo Code, ZCod
+> L44: Claude Code, Codex, OpenCode, Qwen Code, GitHub Copilot, Antigravity, Hermes Agent, Kilo, Kiro, Pi, MiMo Code, ZCod
+> L91: |GUYI-AI/gugu|Desktop clients, Android, headless server and shared agent runtime|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e003bf28dbb6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `333d9c1e69df` · [字段定义](../../DATASET.md)*

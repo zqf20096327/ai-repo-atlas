@@ -1,6 +1,6 @@
 # coder3101/nanorp
 
-⭐ 11 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/coder3101/nanorp) · 个人维护
+⭐ 12 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/coder3101/nanorp) · 个人维护
 
 **自托管 AI 角色扮演聊天系统：本地数据、接入自有模型**
 

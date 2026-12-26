@@ -1,6 +1,6 @@
 # memrohq/memro
 
-⭐ 35 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
+⭐ 36 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
 **给多个编码 agent 提供跨会话记忆与文件协调**
 

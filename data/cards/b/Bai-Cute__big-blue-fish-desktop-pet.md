@@ -1,6 +1,6 @@
 # Bai-Cute/big-blue-fish-desktop-pet
 
-⭐ 445 · C# · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Bai-Cute/big-blue-fish-desktop-pet) · 个人维护 · 中文 README
+⭐ 448 · C# · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Bai-Cute/big-blue-fish-desktop-pet) · 个人维护 · 中文 README
 
 **内置 4B 本地模型的 Windows/Linux/macOS 鲸鱼娘 AI 桌宠**
 

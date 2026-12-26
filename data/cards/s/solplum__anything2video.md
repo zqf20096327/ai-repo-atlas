@@ -1,6 +1,6 @@
 # solplum/anything2video
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/solplum/anything2video) · 个人维护 · 中文 README
+⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/solplum/anything2video) · 个人维护 · 中文 README
 
 **用 AI Agent 与 Remotion 把故事、网页、PDF、代码仓库做成动画视频**
 

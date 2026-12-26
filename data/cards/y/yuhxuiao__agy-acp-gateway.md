@@ -1,6 +1,6 @@
 # yuhxuiao/agy-acp-gateway
 
-⭐ 40 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
+⭐ 41 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
 **把 Google AI Pro/Ultra 订阅转为 Anthropic/OpenAI/Gemini 标准 API 的 Go 网关**
 

@@ -1,6 +1,6 @@
 # youssefHosni/Awesome-AI-Data-Guided-Projects
 
-⭐ 719 · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Awesome-AI-Data-Guided-Projects) · 个人维护
+⭐ 719 · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/youssefHosni/Awesome-AI-Data-Guided-Projects) · [官网](https://todatabeyond.com) · 个人维护
 
 **数据科学与 AI 引导式项目清单，助构建作品集**
 

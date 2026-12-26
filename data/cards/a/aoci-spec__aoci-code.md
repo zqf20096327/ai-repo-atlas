@@ -1,6 +1,6 @@
 # aoci-spec/aoci-code
 
-⭐ 3,418 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
+⭐ 3,422 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/aoci-spec/aoci-code) · [官网](www.aoci.ai) · 组织维护 · 中文 README
 
 **给编码 Agent 提供持久化、Git 版本管理的代码库与数据库索引**
 

@@ -1,6 +1,6 @@
 # mistralai/client-python
 
-⭐ 785 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mistralai/client-python) · 组织维护
+⭐ 786 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/mistralai/client-python) · 组织维护
 
 **Mistral AI 平台的官方 Python SDK**
 

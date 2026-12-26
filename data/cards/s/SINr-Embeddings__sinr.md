@@ -1,6 +1,6 @@
 # SINr-Embeddings/sinr
 
-⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/SINr-Embeddings/sinr) · 组织维护
+⭐ 22 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SINr-Embeddings/sinr) · 组织维护
 
 **为科研者提供可解释的词与图嵌入训练 Python 库**
 

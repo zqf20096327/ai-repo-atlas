@@ -1,6 +1,6 @@
 # unforgound/Ethical-Uncensored-AI
 
-⭐ 7 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/unforgound/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
+⭐ 8 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/unforgound/Ethical-Uncensored-AI) · [官网](https://github.com/ethical-tool/Ethical-Unsensord-Ai.git) · 个人维护
 
 **面向研究/开发/教育者的无过滤 AI 平台与模型资源目录**
 

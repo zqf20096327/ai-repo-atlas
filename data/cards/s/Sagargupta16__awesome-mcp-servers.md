@@ -1,10 +1,10 @@
 # Sagargupta16/awesome-mcp-servers
 
-⭐ 909 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
+⭐ 940 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sagargupta16/awesome-mcp-servers) · [官网](http://sagargupta.online/awesome-mcp-servers/) · 个人维护
 
-**给 AI 应用开发者的 MCP 服务器策展清单与检索工具**
+**MCP 服务器策展清单：为 AI 应用查找经过核验的工具服务器**
 
-一份对 MCP（Model Context Protocol）服务器、工具与资源进行人工核验后收录的策展清单：每个条目须真实实现 MCP、声明开源许可、近 180 天有提交且未归档、含安装文档，由 CI 强制校验并每月复审剔除失效仓库。提供 npx 安装的 finder skill 供 agent 检索列表，另每小时由 README 重建出带搜索、分类与语言过滤的网页版。收录不限最低星数，接受自荐提交。
+一份按类别组织的 Model Context Protocol 服务器、工具与资源策展清单，每条入选条目经 CI 自动核验：须真实实现 MCP、声明开源许可、180 天内有提交且未归档、文档化安装配置方式，并在单一分类中仅出现一次；无公开源的托管服务器以 Remote 标记例外收录。清单每月复审并剔除失效条目，同时提供每小时从 README 重建的网页版（带搜索与过滤）和可被 agent 加载的 finder skill 用于检索。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 每条收录均经人工核验：真实实现 MCP、有开源许可、近 180 天有提交
-- CI 强制校验格式与死链，每月复审清理失效仓库
-- npx skills add 安装的 finder skill 供 agent 检索列表
-- 网页版每小时重建，带搜索、分类与语言过滤
+- 每条收录均由 CI 强制核验格式、链接与许可
+- 月度复审机制检查并列出已失效的仓库
+- 提供 npx skills add 安装的 finder skill，供 agent 检索清单
+- 网页版每小时从 README 重建，含分类与语言过滤
 
 ## 适用场景
 
-- 想为 Claude Code、Cursor 等 agent 找某个数据源或工具的 MCP 服务器
-- 为自己的 MCP server 提交收录以获得曝光
-- 查阅官方 MCP 规范、参考实现与配套工具
+- 为 Claude、Cursor 等 AI 客户端查找某个数据源或工具的 MCP 服务器
+- 将自己开发的 MCP 服务器提交收录
+- 通过 agent 对话式检索是否有某类 MCP server
 
 ## 场景标签
 
@@ -37,7 +37,6 @@
 
 ## 证据(README 行号)
 
-> L1: # Awesome MCP Servers Awesome
 > L5: Awesome MCP Servers: every server checked before it is listed
 > L22: **This list is curated, not exhaustive, and open to anyone.** Bigger MCP lists exist. The point of this one is that
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4d120e1e3fdc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c76b9ebaff82` · [字段定义](../../DATASET.md)*

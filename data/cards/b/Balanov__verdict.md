@@ -1,6 +1,6 @@
 # Balanov/verdict
 
-⭐ 40 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Balanov/verdict) · 个人维护
+⭐ 40 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Balanov/verdict) · 个人维护
 
 **为 AI agent 的 CLI 工具调用提供本地语义结果分类，补充退出码判断**
 

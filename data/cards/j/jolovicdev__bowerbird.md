@@ -1,6 +1,6 @@
 # jolovicdev/bowerbird
 
-⭐ 23 · Rust · MIT · 推送 2026-12-19 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
+⭐ 23 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jolovicdev/bowerbird) · 个人维护
 
 **本地优先的开源 NotebookLM 替代品：引用逐条核验的研究笔记**
 

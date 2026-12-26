@@ -1,6 +1,6 @@
 # gqy20/TrumanWorld
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gqy20/TrumanWorld) · [官网](https://home.gqy20.top/projects/trumanworld/) · 个人维护 · 中文 README
+⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gqy20/TrumanWorld) · [官网](https://home.gqy20.top/projects/trumanworld/) · 个人维护 · 中文 README
 
 **AI 小镇社会模拟系统：观察不知自己是 AI 的居民**
 

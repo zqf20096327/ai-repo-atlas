@@ -1,6 +1,6 @@
 # DaizeDong/shopping-aggregator
 
-⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DaizeDong/shopping-aggregator) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
+⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DaizeDong/shopping-aggregator) · [官网](https://daizedong.github.io/projects/) · 个人维护 · 中文 README
 
 **面向购物者的 Claude Code 比价技能：跨店比出含税费折后到手价**
 

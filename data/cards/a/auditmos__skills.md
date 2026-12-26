@@ -1,6 +1,6 @@
 # auditmos/skills
 
-⭐ 18 · MIT · 推送 2025-12-30 · [GitHub](https://github.com/auditmos/skills) · [官网](https://auditmos.com) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Claude 的 14 个智能合约安全审计技能集合**
 
@@ -11,7 +11,7 @@ Auditmos 维护的开源（MIT）技能仓库，为 Claude 提供 14 个智能�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

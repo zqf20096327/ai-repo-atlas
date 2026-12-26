@@ -1,6 +1,6 @@
 # wang-bool/travel-story-dsh
 
-⭐ 8 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/wang-bool/travel-story-dsh) · 个人维护 · 中文 README
+⭐ 9 · JavaScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/wang-bool/travel-story-dsh) · 个人维护 · 中文 README
 
 **DSH 插件：AI 规划行程、查天气并驱动地图**
 

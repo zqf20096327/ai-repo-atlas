@@ -1,16 +1,16 @@
 # danielmiessler/Fabric
 
-⭐ 45,025 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
+⭐ 45,027 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/danielmiessler/Fabric) · [官网](https://danielmiessler.com/p/fabric-origin-story) · 个人维护
 
-**面向命令行用户的 AI 提示词（Patterns）组织与调用框架**
+**组织众包 AI 提示词的命令行框架，让用户随处应用 AI**
 
-Fabric 将 AI 提示词按真实任务组织为可复用的 Patterns（如提取视频要点、总结论文、生成社媒帖子等），用户可通过 CLI、REST API 或在自有工具中调用，并支持为单个 Pattern 映射指定模型（FABRIC_MODEL_PATTERN_NAME）。原生接入多家主流服务商，另支持大量 OpenAI 兼容后端；提供一键安装脚本、Homebrew/Winget/Scoop/AUR 包管理器、二进制下载、Go 源码安装与 Docker 镜像，配置经 fabric --setup 完成，界面文案含中文等多语言。
+开源的 AI 增强框架，将提示词（Patterns）按真实任务组织为可复用单元，提供 CLI、REST API、Web App 等多种接口。内置覆盖摘要 YouTube/播客、写作、论文总结、代码解释等生活与工作场景的模式集合，支持顺序模式组合的 Workflow、多语言界面与 12 种独立网页搜索标志。通过多种 AI 提供商后端调用模型，安装途径含一键脚本、二进制包、Homebrew/Winget/Scoop/AUR、Go 源码与 Docker 镜像。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -27,27 +27,27 @@ Fabric 将 AI 提示词按真实任务组织为可复用的 Patterns（如提取
 
 ## 能力要点
 
-- 按任务组织的众包 Patterns 提示词库，可自定义 Pattern
-- 原生接入 OpenAI/Anthropic/Gemini/Ollama/Bedrock 等多家服务商，另支持百余个 OpenAI 兼容后端
-- 提供 CLI 与 REST API（Swagger 文档）两种使用方式
-- 多渠道安装：脚本、包管理器、二进制、Go 源码、Docker
+- 按真实任务组织的众包提示词集合（Patterns），可在 CLI/API/Web App 中使用
+- 支持大量 AI 提供商后端，含 Claude Code、llama.cpp、Apple Foundation Models 等本地通道
+- --workflow 支持多模式顺序组合，前一步输出作为下一步输入
+- 提供 Swagger/OpenAPI 的 REST API 与 Docker 镜像（Docker Hub/GHCR）
 
 ## 适用场景
 
-- 在命令行中对 YouTube 视频/播客提取要点与摘要
-- 总结学术论文或生成长文档的内容摘要
-- 把提示词 Patterns 集成到自己的工作流和工具中
-- 在多个 AI 服务商之间切换并按 Pattern 指定模型
+- 在命令行中对 YouTube 视频或长文做摘要提取
+- 按自己的文风生成文章或社交媒体帖子
+- 用流水线方式串联多个提示词模式处理内容
+- 通过 REST API 把提示词模式集成到自己的工具链
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L50: **Fabric was created to address this by creating and organizing the fundamental units of AI—the prompts themselves!
-> L253: Fabric supports a wide range of AI providers:
-> L354: Run `fabric --setup` to configure your preferred provider(s), or use `fabric --listvendors` to see all available v
+> L22:  <code>fabric</code> is an open-source framework for augmenting humans using AI.
+> L52: Fabric organizes prompts by real-world task, allowing people to create, collect, and organize their most important 
+> L69: - v1.4.668 (Dec 26, 2026) — **Many More AI Providers**: Since April, the README's provider list has grown by 71 pro
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `5b3ff7c7f17f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70ac0b01e515` · [字段定义](../../DATASET.md)*

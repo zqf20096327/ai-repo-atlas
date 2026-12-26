@@ -1,6 +1,6 @@
 # AranNomante/is-bul
 
-⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/AranNomante/is-bul) · 个人维护
+⭐ 4 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/AranNomante/is-bul) · 个人维护
 
 **为土耳其求职者匹配 CV 岗位并准备申请材料的 CLI/Agent 工具**
 

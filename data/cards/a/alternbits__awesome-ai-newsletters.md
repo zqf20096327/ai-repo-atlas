@@ -1,6 +1,6 @@
 # alternbits/awesome-ai-newsletters
 
-⭐ 414 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/alternbits/awesome-ai-newsletters) · 个人维护
+⭐ 413 · CC0-1.0 · 推送 2026-12-21 · [GitHub](https://github.com/alternbits/awesome-ai-newsletters) · 个人维护
 
 **面向 AI 关注者的 AI 资讯 Newsletter 目录清单**
 

@@ -1,6 +1,6 @@
 # LJMStark/Colab-Tools
 
-⭐ 63 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
+⭐ 63 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LJMStark/Colab-Tools) · [官网](https://colab.tools/en/) · 个人维护 · 中文 README
 
 **免费桌面端 Google Colab 管理：GPU 排队、自动关机、ComfyUI 部署**
 

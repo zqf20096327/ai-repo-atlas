@@ -1,6 +1,6 @@
 # MartinsMessias/rasgapdf
 
-⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-10 · [GitHub](https://github.com/MartinsMessias/rasgapdf) · [官网](https://martinsmessias.github.io/rasgapdf/) · 个人维护
+⭐ 21 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/MartinsMessias/rasgapdf) · [官网](https://martinsmessias.github.io/rasgapdf/) · 个人维护
 
 **纯 Rust 实现的 2D 空间 PDF 解析库，输出精确坐标与结构化文档**
 

@@ -1,6 +1,6 @@
 # aileron-tech/dwg2png
 
-⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/aileron-tech/dwg2png) · 组织维护
+⭐ 17 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/aileron-tech/dwg2png) · [官网](https://aileron-tech.com) · 组织维护
 
 **把 DWG/DXF/SVG 图纸转成供 RAG 与视觉模型使用的可检索文件**
 

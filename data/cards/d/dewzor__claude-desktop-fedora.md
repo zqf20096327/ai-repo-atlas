@@ -1,6 +1,6 @@
 # dewzor/claude-desktop-fedora
 
-⭐ 271 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dewzor/claude-desktop-fedora) · [官网](https://copr.fedorainfracloud.org/coprs/dewzor/claude-desktop/) · 个人维护
+⭐ 272 · Shell · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/dewzor/claude-desktop-fedora) · [官网](https://copr.fedorainfracloud.org/coprs/dewzor/claude-desktop/) · 个人维护
 
 **把 Anthropic 官方 Linux 版 Claude Desktop 打包为 Fedora 原生 RPM**
 

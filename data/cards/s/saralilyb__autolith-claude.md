@@ -1,6 +1,6 @@
 # saralilyb/autolith-claude
 
-⭐ 5 · Common Lisp · ISC · 推送 2026-11-30 · [GitHub](https://github.com/saralilyb/autolith-claude) · 个人维护
+⭐ 5 · Common Lisp · ISC · 推送 2026-12-26 · [GitHub](https://github.com/saralilyb/autolith-claude) · 个人维护
 
 **为 Autolith 接入 Claude 订阅的 provider 包**
 

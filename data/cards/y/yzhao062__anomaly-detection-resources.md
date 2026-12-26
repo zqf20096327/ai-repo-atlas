@@ -1,10 +1,10 @@
 # yzhao062/anomaly-detection-resources
 
-⭐ 9,475 · Python · AGPL-3.0 · 推送 2026-03-02 · [GitHub](https://github.com/yzhao062/anomaly-detection-resources) · 个人维护
+⭐ 9,475 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/yzhao062/anomaly-detection-resources) · 个人维护
 
-**异常检测领域学习资源清单：书籍、论文、教程与工具箱聚合**
+**面向研究者的异常检测资源清单：论文、书课、数据集与工具箱**
 
-由 yzhao062（USC FORTIS Lab 相关）维护的异常检测/离群点检测学习资源聚合清单，收录书籍与学术论文、在线课程与视频、离群点数据集、开源与商业库/工具箱、关键会议与期刊五类条目。内容按多变量数据、时间序列、图离群检测等类别组织，论文部分含 22 个主题分类，其中包括 LLM 与 LLM Agent 用于异常检测的专题。条目通过 issue、PR 或邮件补充，不提供可安装的软件，仅作为阅读与查阅目录。
+异常检测领域的学习资源聚合清单，收录 LLM 与 Agent 相关工作、书籍与论文、在线课程与视频、离群数据集、开源及商业工具库、会议与期刊六大类。按主题组织大量条目：多变量、时间序列、图、图像、流式检测，以及神经网络、弱监督、集成、可解释性等 22 个论文子方向，并单设 LLM/基础模型用于异常检测与 LLM Agent 异常监测章节。以 awesome 清单形式持续更新，接受 issue/PR 补充条目，不提供安装与运行流程。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 收录书籍、论文、课程、数据集、库与会议五类资源
-- 论文部分含 22 个主题分类，含 LLM/LLM Agent 异常检测专题
-- 提供 NLP-ADBench 与 AD-LLM 等 LLM 异常检测基准工作索引
-- 维护者关联 PyOD 库与 ADBench 基准
+- 覆盖 22 个论文子主题与 6 大资源类别
+- 单设 LLM/Agent 用于异常检测章节（含零样本、多模态、时间序列等）
+- 收录多变量/时间序列/图/图像/流式五类工具箱与数据集入口
+- 通过 issue/PR 持续更新，附带基准与教程资源
 
 ## 适用场景
 
-- 系统学习异常检测领域的教材、教程与课程
-- 查找特定方向（时间序列、图、弱监督等）的论文与基准
-- 寻找可用的开源检测工具箱与数据集
+- 入门异常检测时查找综述、课程与教材
+- 研究时按主题检索相关论文与基准
+- 为项目选型开源异常检测工具箱或数据集
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L29: **This repository collects**:
-> L65:  * `4.1. LLM and LLM Agents for Anomaly Detection <#41-llm-and-llm-agents-for-anomaly-detection>`_
+> L31: #. LLM and Agent Work on Anomaly Detection
+> L73: * `4. Papers by Topic <#4-papers-by-topic>`_
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-20 · 置信度 high · 依据 README sha `8f42606dc85c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc9c41ff53ac` · [字段定义](../../DATASET.md)*

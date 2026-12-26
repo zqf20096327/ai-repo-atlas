@@ -1,6 +1,6 @@
 # nanojudge/nanojudge
 
-⭐ 30 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护 · 中文 README
+⭐ 30 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nanojudge/nanojudge) · [官网](https://nanojudge.ai/) · 个人维护 · 中文 README
 
 **用 LLM 作评委按自定义标准对任意列表进行量化排序的 CLI 工具**
 

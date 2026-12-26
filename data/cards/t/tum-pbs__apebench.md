@@ -1,6 +1,6 @@
 # tum-pbs/apebench
 
-⭐ 111 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/apebench) · [官网](https://tum-pbs.github.io/apebench/) · 组织维护
+⭐ 112 · Python · MIT · 推送 2026-06-01 · [GitHub](https://github.com/tum-pbs/apebench) · [官网](https://tum-pbs.github.io/apebench/) · 组织维护
 
 **JAX 基础的 PDE 自回归神经模拟器评测基准套件**
 

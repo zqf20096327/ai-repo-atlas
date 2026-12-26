@@ -1,6 +1,6 @@
 # taazkareem/clickup-mcp-server
 
-⭐ 58 · Dockerfile · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
+⭐ 58 · Dockerfile · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/taazkareem/clickup-mcp-server) · 个人维护
 
 **将 ClickUp 项目管理接入 AI 代理的 MCP 服务器**
 

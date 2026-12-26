@@ -1,6 +1,6 @@
 # extrasmall0/dear-hiring-manager
 
-⭐ 113 · MIT · 推送 2026-07-15 · [GitHub](https://github.com/extrasmall0/dear-hiring-manager) · 个人维护
+⭐ 114 · MIT · 推送 2026-07-15 · [GitHub](https://github.com/extrasmall0/dear-hiring-manager) · 个人维护
 
 **本地运行的任务申请自动填写插件：按简历填表并起草求职信**
 

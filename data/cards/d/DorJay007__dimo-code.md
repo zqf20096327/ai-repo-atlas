@@ -1,6 +1,6 @@
 # DorJay007/dimo-code
 
-⭐ 3 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DorJay007/dimo-code) · 个人维护 · 中文 README
+⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DorJay007/dimo-code) · 个人维护 · 中文 README
 
 **纯 Rust 单二进制 AI 编码 Agent CLI，BYOK 接入多种协议**
 

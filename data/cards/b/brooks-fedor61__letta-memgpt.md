@@ -1,6 +1,6 @@
 # brooks-fedor61/letta-memgpt
 
-⭐ 255 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/brooks-fedor61/letta-memgpt) · [官网](https://brooks-fedor61.github.io/letta-memgpt/) · 个人维护
+⭐ 380 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/brooks-fedor61/letta-memgpt) · [官网](https://brooks-fedor61.github.io/letta-memgpt/) · 个人维护
 
 **面向 Windows 用户的 Letta MemGPT 有状态 Agent 框架参考页**
 

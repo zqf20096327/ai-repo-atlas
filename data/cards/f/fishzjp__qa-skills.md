@@ -1,6 +1,6 @@
 # fishzjp/qa-skills
 
-⭐ 75 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fishzjp/qa-skills) · [官网](https://fishzjp.github.io/qa-skills/) · 个人维护 · 中文 README
+⭐ 76 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/fishzjp/qa-skills) · [官网](https://fishzjp.github.io/qa-skills/) · 个人维护 · 中文 README
 
 **给 AI 编程 Agent 装载测试工程技能的框架**
 

@@ -1,6 +1,6 @@
 # mavizao/napkin
 
-⭐ 16 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mavizao/napkin) · [官网](https://huggingface.co/maviga/napkin) · 个人维护
+⭐ 18 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mavizao/napkin) · [官网](https://huggingface.co/maviga/napkin) · 个人维护
 
 **在 AMD Ryzen AI Max+ 395 上本地运行大模型的推理引擎**
 

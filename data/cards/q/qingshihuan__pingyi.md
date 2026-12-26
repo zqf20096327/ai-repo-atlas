@@ -1,6 +1,6 @@
 # qingshihuan/pingyi
 
-⭐ 18 · C# · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
+⭐ 18 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/qingshihuan/pingyi) · 个人维护 · 中文 README
 
 **隐私优先的离线截图 OCR 与翻译桌面工具（Windows/Ubuntu）**
 

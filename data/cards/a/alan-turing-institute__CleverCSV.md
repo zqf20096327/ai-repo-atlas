@@ -1,6 +1,6 @@
 # alan-turing-institute/CleverCSV
 
-⭐ 1,347 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
+⭐ 1,348 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alan-turing-institute/CleverCSV) · [官网](https://clevercsv.readthedocs.io) · 组织维护
 
 **为开发者处理混乱 CSV 文件的 Python 库：自动检测文件方言**
 

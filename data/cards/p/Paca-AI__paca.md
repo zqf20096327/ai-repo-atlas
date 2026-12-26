@@ -1,10 +1,10 @@
 # Paca-AI/paca
 
-⭐ 2,232 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org) · 组织维护
+⭐ 2,236 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Paca-AI/paca) · [官网](https://paca-ai.org)
 
-**自托管项目管理平台：人类与 AI agent 同板协作的 Scrum 工具**
+**自托管项目管理平台：AI 代理与人类同板协作的 Scrum 工具**
 
-自托管的项目管理平台，核心是让 AI agent 以团队成员身份加入 Scrum 流程：agent 被分配进 sprint、在 Scrumban 板上领取任务并实时更新状态、与产品负责人协作编写 BDD/Gherkin 场景、在 Git 上响应 PR 评论并推送提交。工作流、数据模型与 UI 均可通过配置文件和 WASM 插件定制，插件运行在沙箱中并按能力声明权限；内置插件市场、IAM 式角色授权、SSO/MFA、文档协作编辑，支持经 MCP 以文件方式读写项目文档。
+以 Go 编写的自托管项目管理平台，提供看板/Scrum 流程、文档协作、甘特图、IAM 式角色权限、MFA 与 SSO 等功能。核心机制是让 AI 代理作为一等团队成员：被分配进冲刺、从看板领取任务、协作撰写 BDD（Gherkin）规格、在拉取请求上提交代码。工作流与数据模型通过配置文件定义，后端插件编译为 WASM 运行在沙箱中，带能力权限模型和内置插件市场。宣称永久免费、无付费版本，采用 Apache 2.0 许可。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- AI agent 作为一等 Scrum 成员：领任务、写 BDD 规格、参与回顾
-- 插件系统编译为 WASM，沙箱运行并按能力声明权限
-- IAM 式角色授权，策略可细化到单个任务或文件夹
-- MCP 服务器支持将项目文档作为本地 Markdown 文件编辑
+- AI 代理作为 Scrum 团队成员：分配冲刺、领取任务、实时更新状态
+- 插件系统：后端 WASM 模块（Go/Rust/AssemblyScript），沙箱化能力权限模型，内置插件市场
+- IAM 式角色授权：JSON 策略按资源精确授权，支持条件约束
+- Git 集成：代理在拉取请求上回复、提交、评审、修复 CI
 
 ## 适用场景
 
-- 让 AI agent 参与冲刺规划并直接在任务板上干活
-- 在 PR/issue 中 @ agent 完成代码提交、评审和修 CI
-- 通过配置与插件定制团队的专属工作流与看板
-- 自托管替代托管型项目管理工具、数据留在自己服务器
+- 团队想让 AI 代理直接参与冲刺规划与任务执行
+- 需要可自托管、可插件扩展的 Jira/看板类工具
+- 让 AI 代理直接处理仓库中的 PR 与 issue
 
 ## 场景标签
 
- · 领域:项目管理/协作工具
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L45: Paca is a **non-profit, community-driven** project: a **self-hosted project management platform** where AI agents a
-> L49: Everything about Paca — its workflow, its data model, its UI — is **configurable and extendable via plugins**.
 > L96: **Plugin system:** extend or replace any part of Paca via plugins. Plugins are compiled to **WebAssembly (WASM)** f
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `3ea7dece6c4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `9ea688e29749` · [字段定义](../../DATASET.md)*

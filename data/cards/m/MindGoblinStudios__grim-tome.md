@@ -1,6 +1,6 @@
 # MindGoblinStudios/grim-tome
 
-⭐ 55 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
+⭐ 56 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/MindGoblinStudios/grim-tome) · 组织维护
 
 **面向 AI agent 用户的提示词与 /skills 魔法书合集**
 

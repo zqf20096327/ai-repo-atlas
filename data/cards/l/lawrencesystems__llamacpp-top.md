@@ -1,6 +1,6 @@
 # lawrencesystems/llamacpp-top
 
-⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lawrencesystems/llamacpp-top) · 个人维护
 
 **llama.cpp 服务器的终端 top 式监控仪表盘**
 

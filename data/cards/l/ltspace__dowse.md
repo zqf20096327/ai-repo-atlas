@@ -1,6 +1,6 @@
 # ltspace/dowse
 
-⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
+⭐ 54 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ltspace/dowse) · [官网](https://lter.space/dowse/) · 个人维护 · 中文 README
 
 **Windows 本地文件内容秒搜工具，为用户与 AI agent 提供离线检索**
 

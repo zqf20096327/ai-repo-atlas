@@ -1,6 +1,6 @@
 # ClarkQAQ/clara
 
-⭐ 3 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
+⭐ 3 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ClarkQAQ/clara) · 个人维护 · 中文 README
 
 **终端编码助手与可复用 Go Agent 工具包**
 

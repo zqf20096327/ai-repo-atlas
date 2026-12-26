@@ -1,6 +1,6 @@
 # PIsberg/vibetags
 
-⭐ 26 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PIsberg/vibetags) · 组织维护
+⭐ 26 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PIsberg/vibetags) · 组织维护
 
 **Java 注解处理器：为 AI 代码工具生成护栏配置文件**
 

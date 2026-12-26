@@ -1,6 +1,6 @@
 # rergards/mempalace-code
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rergards/mempalace-code) · [官网](https://pypi.org/project/mempalace-code/) · 个人维护
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rergards/mempalace-code) · [官网](https://pypi.org/project/mempalace-code/) · 个人维护
 
 **给编码 AI 加本地长期记忆：索引代码库供 MCP agent 跨会话检索**
 

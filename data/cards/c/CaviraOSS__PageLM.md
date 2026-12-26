@@ -1,10 +1,10 @@
 # CaviraOSS/PageLM
 
-⭐ 2,092 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
+⭐ 2,092 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/CaviraOSS/PageLM) · 组织维护
 
-**学生/教育者用 AI 把学习资料转成测验、闪卡、笔记与播客**
+**面向学生/教育者，把学习资料转化为测验、卡片、笔记和播客**
 
-开源 AI 教育平台，将上传的学习材料（PDF、DOCX、Markdown、TXT）转换为测验、闪卡、Cornell 笔记与播客等交互资源，另提供语音转录、作业规划、考试模拟、AI 辩论与个性化学习伴侣功能。后端 Node.js + LangChain/Langraph，前端 React；支持多家 LLM 提供商（含本地 Ollama）与多种 TTS 引擎，嵌入检索可用 JSON 或向量数据库，WebSocket 流式输出，支持 Docker 或源码部署。许可为 Community License，商用需事先书面许可。
+开源教育平台，将上传的学习材料（PDF、DOCX、Markdown、TXT）转换为测验、间隔重复卡片、Cornell 笔记和播客等学习资源；另提供文档对话、语音转写、作业规划、考试模拟、AI 辩论与学习伴侣功能。技术栈为 Node.js/TypeScript + LangChain 后端与 React 前端，通过环境变量配置 LLM 与 TTS 引擎，支持多提供商接入和本地模型。许可为自定义 Community License，个人与教育用途免费，商用需书面许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 学习资料一键生成测验、闪卡、Cornell 笔记与 AI 播客
-- 支持多 LLM 提供商与本地 Ollama，TTS 引擎可配置
-- WebSocket 流式生成，嵌入支持 JSON 或向量数据库
-- 语音转录可将课堂录音转为结构化学习材料
+- 学习资料一键生成测验、卡片、笔记与播客
+- 多 LLM 提供商可配置，含 Ollama 本地模型
+- WebSocket 流式实时生成聊天、笔记与播客
+- 语音转写讲座录音并整理为可检索材料
 
 ## 适用场景
 
-- 把课件 PDF 转成复习测验和间隔重复闪卡
-- 将笔记或主题生成学习播客在通勤时收听
-- 用考试模拟和 AI 辩论备考或练习表达能力
-- 自托管为学生/研究者搭建学习工具站
+- 把课件 PDF 转成带解析的练习测验和复习卡片
+- 将课程笔记生成双人播客音频随身听
+- 转写课堂录音并整理成结构化复习资料
+- 考试前用模拟考试功能做自测并获取反馈
 
 ## 场景标签
 
-`知识库管理` `AI 写作` · 领域:内容生成
+`RAG` `文档问答` `语音合成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L52: PageLM converts study material into **interactive resources** including quizzes, flashcards, structured notes, and 
 > L53: The platform provides a modern interface for students, educators, and researchers to **enhance learning efficiency*
-> L61: - **AI Podcast** – Convert notes and topics into engaging audio content for learning on the go
+> L70: - Google Gemini • OpenAI GPT • Anthropic Claude • xAI Grok • MiniMax • API Route • Ollama (local) • OpenRouter • Re
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5c786a16f400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `fa9b9684e27b` · [字段定义](../../DATASET.md)*

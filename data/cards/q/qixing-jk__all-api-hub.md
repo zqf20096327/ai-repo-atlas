@@ -1,10 +1,10 @@
 # qixing-jk/all-api-hub
 
-⭐ 5,512 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
+⭐ 5,537 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/qixing-jk/all-api-hub) · [官网](https://all-api-hub.qixing1217.top/) · 个人维护 · 中文 README
 
-**面向 AI 中转站用户的一站式账号与密钥管理浏览器扩展**
+**AI 中转站多账号一站式管理浏览器扩展**
 
-以浏览器扩展形式管理多个 New API 兼容中转站账号：汇总各站余额、用量与账户状态，提供跨站模型价格对比、定时自动签到、API 密钥的搜索/创建/编辑与一键导出到客户端工具、API 可用性与模型能力测试，并可对 OmniRoute、CLIProxyAPI、New API 等自托管网关做渠道与模型同步管理。数据默认本地存储，支持 WebDAV/Gist 加密云同步。提供 Chrome/Edge/Firefox 商店版本及手动安装包。
+面向使用 New API 兼容中转站的用户，以浏览器扩展（Chrome/Edge/Firefox 商店）形式提供账号资产管理：统一查看各站余额、用量与状态，跨站模型价格对比，定时自动签到，API 密钥集中创建/编辑并一键导出到 CC Switch、Cherry Studio、Claude Code Router 等客户端；支持可用性检测、工具调用/结构化输出等模型能力测试，以及对 OmniRoute、CLIProxyAPI、New API 等自托管网关的渠道管理与模型同步/重定向。数据默认本地存储，可通过 WebDAV 或 GitHub Secret Gist 加密同步。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 统一看板汇总多站余额、用量与账户状态
-- 跨站模型价格对比与多站自动签到
-- API 密钥库与一键导出到 CC Switch、Cherry Studio 等工具
-- 自托管 AI 网关的渠道迁移与模型同步/重定向
+- 多站点余额/用量统一看板与成本、token 用量分解分析
+- 多站自动签到与跨站模型价格对比
+- 密钥一键导出到 CC Switch、Cherry Studio、Claude Code Router 等工具
+- 自托管 AI 网关的渠道创建、迁移与模型同步/重定向
 
 ## 适用场景
 
-- 同时使用多个中转站时统一查看余额与用量
+- 同时持有多个中转站账号时统一查看余额与用量
 - 自动完成各站每日签到领取奖励
-- 比价后快速把密钥配置到客户端工具
-- 管理自建网关的渠道与上游模型映射
+- 对比同一模型在不同站点的人民币价格以选择费率
+- 把密钥快速配置到本地 AI 客户端而无需手动复制
 
 ## 场景标签
 
- · 领域:AI 基础设施/账号与密钥管理
+`模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **One-stop management for New API-compatible relay accounts: balances, usage, model prices, check-ins, API credentia
+> L69: - **One-Click Client Export**: Export API settings to CC Switch, Cherry Studio, Claude Code Router, and other suppo
 > L84: - **Manage Popular AI Gateways in One Place**: Manage channels and providers for gateways such as OmniRoute, CLIPro
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `3a730b2defb1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `31890e643a5b` · [字段定义](../../DATASET.md)*

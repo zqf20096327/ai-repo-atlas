@@ -1,6 +1,6 @@
 # mengyangnb/Research-Figure-Studio
 
-⭐ 26 · Python · 推送 2026-12-19 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
+⭐ 27 · Python · 推送 2026-12-26 · [GitHub](https://github.com/mengyangnb/Research-Figure-Studio) · 个人维护 · 中文 README
 
 **把论文转成可逐格修改的科研框架图的编辑器与 Codex 技能**
 

@@ -1,6 +1,6 @@
 # lizhaoliu/modelmap
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lizhaoliu/modelmap) · [官网](https://modelmap.cc) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lizhaoliu/modelmap) · [官网](https://modelmap.cc) · 个人维护
 
 **Hugging Face 模型架构可视化地图：免下载权重即看结构与显存规划**
 

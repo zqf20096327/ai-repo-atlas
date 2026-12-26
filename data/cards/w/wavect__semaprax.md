@@ -1,6 +1,6 @@
 # wavect/semaprax
 
-⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
+⭐ 26 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wavect/semaprax) · [官网](https://wavect.io/semaprax/) · 组织维护
 
 **AI 原生系统编程语言：编译器为编码 agent 提供语义图**
 

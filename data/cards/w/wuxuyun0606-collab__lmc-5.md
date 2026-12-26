@@ -1,6 +1,6 @@
 # wuxuyun0606-collab/lmc-5
 
-⭐ 200 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/wuxuyun0606-collab/lmc-5) · [官网](https://wuxuyun0606-collab.github.io/lmc-5/) · 个人维护 · 中文 README
+⭐ 199 · Python · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/wuxuyun0606-collab/lmc-5) · [官网](https://wuxuyun0606-collab.github.io/lmc-5/) · 个人维护 · 中文 README
 
 **为长期运行的 LLM agent 提供五轴长期记忆架构与实现**
 

@@ -1,6 +1,6 @@
 # atomicarchitects/nequix
 
-⭐ 81 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/atomicarchitects/nequix) · [官网](https://arxiv.org/abs/2601.07742) · 组织维护
+⭐ 82 · Python · MIT · 推送 2026-11-19 · [GitHub](https://github.com/atomicarchitects/nequix) · [官网](https://arxiv.org/abs/2601.07742) · 组织维护
 
 **面向材料科研的低成本训练原子间势基础模型**
 

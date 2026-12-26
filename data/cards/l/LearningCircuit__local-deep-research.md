@@ -1,10 +1,10 @@
 # LearningCircuit/local-deep-research
 
-⭐ 9,892 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
+⭐ 9,895 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LearningCircuit/local-deep-research) · 组织维护
 
-**本地运行的 AI 深度研究助手，带引文生成研究报告**
+**本地运行的 AI 深度研究助手，生成带引用的研究报告**
 
-面向想要掌控数据的用户的 AI 研究助手：接收复杂问题后自动检索网页、学术论文（arXiv、PubMed 等）与本地文档，综合生成带引文的研究报告。支持 LangGraph Agent 研究策略，由 LLM 决定搜索对象与时机；可将检索到的来源下载到加密知识库并建立索引。数据按用户隔离，使用 SQLCipher AES-256 加密，并支持出口范围控制。本地模型推理需配合 Ollama 等运行时。
+本地优先的研究助手：接收复杂问题后自动多轮检索网络、学术论文（arXiv、PubMed 等 10+ 引擎）与用户私有文档，综合生成带引用的报告，并可把检索到的来源下载进加密知识库做索引与再次检索。支持任意本地或云端 LLM（llama.cpp、Ollama 及 OpenAI 兼容端点）。安全机制包括 SQLCipher AES-256 每用户加密数据库、Docker 加固配置与 egress scope 出口控制。提供 Docker、Docker Compose 与 pip 三种安装方式；README 自报 SimpleQA 约 95%（RTX 3090 + Qwen3.6-27B）。
 
 ## 筛选速览
 
@@ -14,22 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多搜索引擎检索（10+ 引擎含 arXiv、PubMed）并生成带引文报告
-- LangGraph Agent 策略自主决定搜索与综合时机
-- SQLCipher AES-256 按用户加密知识库，密码不存储
-- egress 范围控制（Adaptive/Public/Private/Strict 模式）
+- 多 LLM 多搜索引擎的 agentic 研究流程，报告带引用
+- 检索来源可下载进 SQLCipher 加密知识库并建立索引
+- egress scope 出口控制：Adaptive/Public/Private/Strict/Unprotected 五档
+- 每用户独立 AES-256 加密数据库，密码不存储
 
 ## 适用场景
 
-- 在本地硬件上做深度研究并保留全部数据
-- 把检索到的论文和网页积累成可检索的个人知识库
-- 学术场景下引用来源的快速事实核查
+- 隐私优先地在本地跑深度研究并生成带引用报告
+- 把 arXiv/PubMed 论文积累成个人可检索知识库
+- 在私有文档与公开网络上联合提问研究
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `5a46c7f2f95b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `076ea6975521` · [字段定义](../../DATASET.md)*

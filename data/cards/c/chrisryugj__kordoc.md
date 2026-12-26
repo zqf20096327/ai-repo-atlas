@@ -1,10 +1,10 @@
 # chrisryugj/kordoc
 
-⭐ 3,408 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
+⭐ 3,413 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chrisryugj/kordoc) · [官网](https://pubax.org/kordoc/) · 个人维护
 
-**让 AI 读写韩国公文：HWP/HWPX/PDF 等转 Markdown**
+**让 AI 读写韩国公文：HWP/HWPX/PDF/扫描件与 Markdown 互转**
 
-面向韩国公文场景的文档转换工具，提供库、CLI、HTTP API 与 MCP 服务器四种形态。读取 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 各格式及扫描图片，输出 Markdown、结构化数据与 RAG 分块；并从 Markdown 生成保留格式的 HWPX/HWP 公文，支持模板填充、新旧对照、格式保留编辑、个人信息掩码与公文校对。本地 OCR 免 API key，支持离线封闭网（KORDOC_OFFLINE=1）与 gVisor 沙箱运行。作者为有 7 年公文处理经验的地方公务员。
+面向韩国公文场景的文档解析与生成工具，提供库、CLI、HTTP API 与 MCP 服务器四种形态。读取端支持 HWP 3.x/5.x、HWPX、HWPML、PDF、Office 系列（XLS/DOCX/PPT/ODT）及多种图片格式，输出 Markdown、IR、分页正文与 RAG chunk，扫描件自动启用本地 OCR（含手写识别）；写入端从 Markdown 生成 HWPX/HWP，并提供模板填充、新旧文对照、格式保留补丁、机构样式包、AI 文风校对与个人信息遮蔽。要求 Node.js 20+，支持离线封闭网（KORDOC_OFFLINE=1）。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- HWP/HWPX/PDF/Office/扫描件转 Markdown、IR 与 RAG 分块
-- Markdown 生成格式保留的 HWPX/HWP 公文，支持模板填充与新旧对照
-- 本地 OCR（含手写识别），封闭网离线运行无需 API key
-- 以 npm 包、CLI、HTTP API、MCP 服务器及 ChatGPT/Claude 插件形态分发
+- HWP/HWPX/PDF/Office/扫描图片转 Markdown，支持输出 RAG 结构化 chunk（--format chunks）
+- Markdown 生成 HWPX/HWP 公文，含模板填充、印章、格式保留补丁与新旧文对照
+- 提供 MCP 服务器（23 个工具）与 ChatGPT/Claude 插件、Agent skills 多种 AI 接入方式
+- 本地 OCR 离线运行，支持行级坐标、字符置信度与手写识别模型选择
 
 ## 适用场景
 
-- 把韩文 HWP 公文批量转成 Markdown 供 AI 读取
-- 为 RAG 系统生成带标题路径的文档分块索引
-- 按既有公文格式自动填写申请表、生成报告模板
-- 封闭网环境下离线解析公文并做个人信息掩码
+- 把韩国公文批量转成 Markdown 供 LLM/RAG 使用
+- 让 ChatGPT 或 Claude 直接读取和填写 HWP 申请表
+- 公文格式保留编辑与修订（lint-blocks 校验、新旧文对照）
+- 封闭网环境下无 API key 的本地文档 OCR 解析
 
 ## 场景标签
 
-`RAG` `OCR` `文档解析` · 领域:知识与检索
+`文档解析` `OCR` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L13: 한국 공문서를 AI가 읽고 쓸 수 있게 합니다. HWP 3.x·5.x, HWPX, HWPML, PDF, XLS·XLSX, DOCX, PPT·PPTX, ODT, 이미지(PNG·JPG·WebP·TIFF·GIF·
 > L41: ### AI 에이전트에 연결
-> L45: |별도 MCP 설치|클라이언트별 설정 안내|
+> L54: 클라이언트를 다시 시작하면 파싱·비교·생성·검수·렌더 등 **23개 도구**를 씁니다. 등록이 안 되면 수동 MCP 등록과 설치 문제 해결을 보세요.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7ea9cd6ce4bd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `27622f556790` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # CHENZHIJIE255/wanxiang-engine
 
-⭐ 3 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/CHENZHIJIE255/wanxiang-engine) · 个人维护 · 中文 README
+⭐ 3 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/CHENZHIJIE255/wanxiang-engine) · 个人维护 · 中文 README
 
 **本地运行的 AI 文字跑团引擎：规则管状态，LLM 管叙事**
 

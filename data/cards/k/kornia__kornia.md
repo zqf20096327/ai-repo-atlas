@@ -1,10 +1,10 @@
 # kornia/kornia
 
-⭐ 12,574 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护 · 中文 README
+⭐ 12,578 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kornia/kornia) · [官网](https://kornia.readthedocs.io) · 组织维护 · 中文 README
 
-**基于 PyTorch 的可微分几何计算机视觉库**
+**基于 PyTorch 的可微几何计算机视觉库**
 
-Kornia 提供可微分图像处理与几何视觉算法，构建于 PyTorch 之上，可批量运行、自动微分并利用 GPU 加速。包含 1,200+ 公开算子：相机模型、对极几何、RANSAC 鲁棒估计、特征检测/描述/匹配（SIFT、DISK、LoFTR、LightGlue 等）、形态学操作与图像度量；AugmentationSequential 支持对图像、掩码、框和关键点施加同一变换并可逆。另提供预训练模型（人脸检测 YuNet、分割 SAM、分类 MobileViT 等），超过 1,000 个算子可导出 ONNX。
+构建于 PyTorch 之上的可微计算机视觉库，提供 1,200+ 公开算子：图像处理与滤波、几何变换、批式数据增强、特征检测/描述/匹配（SIFT、DISK、LoFTR、LightGlue 等）、相机模型与对极几何、RANSAC 与最小解算器、位姿估计与深度到 3D 的可微映射。支持 CPU/CUDA/MPS 张量、逐样本批式参数、float16/bfloat16，多数算子可 torch.compile 并导出 ONNX。面向需要将几何视觉与深度学习流程集成的研究者与开发者。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@ Kornia 提供可微分图像处理与几何视觉算法，构建于 PyTorch 之�
 
 ## 能力要点
 
-- 1,200+ 可微分视觉算子，覆盖几何、特征、形态学与增强
-- 批量最小求解器（7/8 点法、PnP、RANSAC）在设备上采样与评分
+- 1,200+ 可微算子覆盖滤波、增强、特征匹配、几何求解
+- 批式最小解算器与 RANSAC，在设备上采样与评分
 - AugmentationSequential 对图像/掩码/框/关键点同步变换并可逆
-- 多数算子支持 torch.compile，1,000+ 算子可导出 ONNX
+- 1000+ 算子可导出 ONNX，支持 torch.compile
 
 ## 适用场景
 
-- 训练管线中做可微分数据增强与图像变换
-- 相机标定、位姿估计与立体视觉等几何视觉任务
-- GPU 上批量特征检测与图像匹配
-- 将视觉算子导出 ONNX 部署
+- 训练视觉模型时做带标注的批式数据增强
+- SLAM/三维重建中做特征匹配与位姿估计
+- 深度学习流程中做可微的图像几何变换与损失计算
 
 ## 场景标签
 
-`图像视频处理` `人脸识别` `目标检测` · 领域:感知与多模态
+`图像视频处理` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L21: **Kornia** is a differentiable computer vision library that provides a rich set of differentiable image processing 
-> L83: Leverage pre-trained AI models optimized for a variety of vision tasks, all within the Kornia ecosystem.
-> L96: |**Feature Detection**|- Detector (Harris, GFTT, Hessian, DoG, KeyNet, DISK and DeDoDe) - Descriptor (SIFT, HardNet
+> L82: 3. **AI Models**
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `07fb4aae6ef8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ba7caf9ee66f` · [字段定义](../../DATASET.md)*

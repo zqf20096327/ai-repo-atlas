@@ -1,6 +1,6 @@
 # DemonDamon/AgenticX
 
-⭐ 1,495 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护 · 中文 README
+⭐ 1,521 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DemonDamon/AgenticX) · [官网](https://www.agxbuilder.com/) · 组织维护 · 中文 README
 
 **面向开发者的统一多 Agent 平台：SDK、CLI、桌面工作区与企业网关**
 

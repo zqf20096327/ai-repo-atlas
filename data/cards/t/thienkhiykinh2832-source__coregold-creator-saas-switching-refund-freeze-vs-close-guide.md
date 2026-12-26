@@ -1,6 +1,6 @@
 # thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide
 
-⭐ 6 · 推送 2026-12-23 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 10 · 推送 2026-12-23 · [GitHub](https://github.com/thienkhiykinh2832-source/coregold-creator-saas-switching-refund-freeze-vs-close-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡冻结与注销对退款到账影响的操作教程**
 

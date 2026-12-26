@@ -1,10 +1,10 @@
 # bilibili/Index-Translate
 
-⭐ 2,349 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
+⭐ 2,356 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bilibili/Index-Translate) · [官网](https://index-translate.bilibili.com) · 组织维护 · 中文 README
 
-**bilibili 开源的多语言多模态翻译模型家族，覆盖文本/图像/语音翻译**
+**bilibili 的多语言多模态翻译模型家族，覆盖文本/图像/语音翻译**
 
-基于 Qwen3.5 构建的翻译模型家族，含 2B/9B/35B-A3B 三个规模与 Omni 多模态版本。文本模型覆盖 150 种语言并遵循术语、格式、内容保留等翻译指令；Omni 版本增加图像翻译、中英语音识别与双向语音翻译。配套 Index-Echo 语音转字幕/克隆配音、Index-Homura 音节控制配音、Index-NativeLong 长文档翻译。权重发布于 Hugging Face 与 ModelScope，提供 GGUF/FP8/FP4 量化版本，并开放免费 OpenAI 兼容 API 与在线 Demo。
+由 bilibili 发布的翻译模型家族，基于 Qwen3.5 构建，提供 2B / 9B / 35B-A3B 多种规模。文本模型覆盖 150 种语言并支持术语、格式、内容保留等翻译指令；家族还包括图像翻译（内置视觉编码器）、中英文语音识别与语音到文本翻译（Omni）、音节受控配音（Homura）和长文档翻译（NativeLong）。权重发布于 Hugging Face 与 ModelScope，提供 GGUF、FP8、NVFP4 量化版本，另提供免费在线 API（OpenAI 兼容）与在线 Demo。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 文本翻译覆盖 150 种语言并支持翻译指令跟随
-- Omni 版本支持图像翻译、中英 ASR 与双向语音翻译（内置视觉编码器，无外部 OCR 依赖）
-- 提供 GGUF、FP8（W8A8）、NVFP4（W4A4）官方量化权重
-- 免费公共 API，OpenAI 兼容格式，无需本地 GPU
+- 文本翻译覆盖 150 种语言，支持术语/格式等指令跟随
+- Omni 系列集成图像翻译、中英文 ASR 与双向中英语音翻译
+- 提供 GGUF（llama.cpp）、FP8/NVFP4（vLLM）量化权重
+- 提供 OpenAI 兼容的免费在线 API 与在线 Demo
 
 ## 适用场景
 
-- 对长文档做术语一致的多语言翻译
-- 语音转字幕或保留说话人音色的跨语言配音
-- 按目标音节数控制译文以适配配音时间轴
-- 通过免费 API 直接调用翻译服务而无需自建 GPU
+- 将文本、图片或文档翻译成多语言
+- 为中文/英文语音生成字幕或跨语言配音
+- 本地部署量化模型做翻译推理
 
 ## 场景标签
 
-`语音识别` `多模态` `OCR` `模型量化` · 领域:感知与多模态
+`语音识别` `多模态` `模型量化` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L4:  A Multilingual, Multimodal Translation Model Family Multimodal Translation (Vision & Audio), Controlled Dubbing, an
-> L81: Index-Translate is a family of multilingual, multimodal translation models built on Qwen3.5. The text models cover 
-> L15: > **New: Index-Translate-Omni 2B / 9B / 35BA3B** brings together text translation, image translation, Chinese/Engli
+> L84: Index-Translate is a family of multilingual, multimodal translation models built on Qwen3.5. The text models cover 
+> L104: - **2026-10-03:** released official quantized builds across the family on Hugging Face and ModelScope — **GGUF** f
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a49ca66021f7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `b6d80948c6af` · [字段定义](../../DATASET.md)*

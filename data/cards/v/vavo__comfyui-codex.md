@@ -1,6 +1,6 @@
 # vavo/comfyui-codex
 
-⭐ 17 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vavo/comfyui-codex) · [官网](https://vavak.xyz) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/vavo/comfyui-codex) · [官网](https://vavak.xyz) · 个人维护
 
 **教 Codex 操作 ComfyUI 的技能插件：安装、修复、建工作流**
 

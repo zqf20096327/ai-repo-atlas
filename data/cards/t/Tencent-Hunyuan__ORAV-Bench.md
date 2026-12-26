@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/ORAV-Bench
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/ORAV-Bench) · [官网](https://orav-bench.github.io) · 组织维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/Tencent-Hunyuan/ORAV-Bench) · [官网](https://orav-bench.github.io) · 组织维护 · 中文 README
 
 **音频-视频生成模型的基准评测流水线工具**
 

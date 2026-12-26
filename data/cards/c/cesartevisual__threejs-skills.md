@@ -1,6 +1,6 @@
 # cesartevisual/threejs-skills
 
-⭐ 35 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cesartevisual/threejs-skills) · 个人维护
+⭐ 36 · MIT · 推送 2026-12-23 · [GitHub](https://github.com/cesartevisual/threejs-skills) · 个人维护
 
 **面向编程 agent 的 26 个 Three.js 技能合集**
 

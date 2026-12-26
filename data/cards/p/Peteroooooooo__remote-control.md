@@ -1,6 +1,6 @@
 # Peteroooooooo/remote-control
 
-⭐ 855 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
+⭐ 893 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Peteroooooooo/remote-control) · 个人维护 · 中文 README
 
 **免账号跨平台远控工具：桌面互控、终端与 AI Agent 操控**
 

@@ -1,6 +1,6 @@
 # RibomX/GD-AI-bridge
 
-⭐ 12 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/RibomX/GD-AI-bridge) · 个人维护
+⭐ 13 · C++ · MIT · 推送 2026-12-03 · [GitHub](https://github.com/RibomX/GD-AI-bridge) · 个人维护
 
 **让 AI 经 MCP/HTTP 在 Geometry Dash 编辑器中读写关卡的桥接 mod**
 

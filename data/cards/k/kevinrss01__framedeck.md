@@ -1,6 +1,6 @@
 # kevinrss01/framedeck
 
-⭐ 64 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/kevinrss01/framedeck) · [官网](https://framedeck.ai) · 个人维护
+⭐ 63 · TypeScript · 推送 2026-05-25 · [GitHub](https://github.com/kevinrss01/framedeck) · [官网](https://framedeck.ai) · 个人维护
 
 **自然语言驱动的 AI 视频编辑器：对话生成时间线编辑与字幕**
 

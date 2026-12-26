@@ -1,6 +1,6 @@
 # peloyl/SENTINEL-X
 
-⭐ 5 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/peloyl/SENTINEL-X) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/peloyl/SENTINEL-X) · 个人维护
 
 **金融欺诈检测与可解释风控平台：供分析师判别风险**
 

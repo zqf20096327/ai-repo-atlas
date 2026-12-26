@@ -1,10 +1,10 @@
 # HELPMEEADICE/BANDORI-PET-REV
 
-⭐ 557 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
+⭐ 559 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/HELPMEEADICE/BANDORI-PET-REV) · 个人维护 · 中文 README
 
-**BanG Dream! 角色桌宠：Live2D 陪伴 + LLM 角色扮演聊天**
+**BanG Dream! 角色的 Live2D 桌面宠物，带 LLM 角色扮演对话**
 
-基于 Live2D Cubism SDK 与 PySide6 的开源桌面宠物，支持 51+ 位 BanG Dream! 角色与 305+ 套服装，另有 VRM 3D 与像素形态。AI 部分包括：LLM 角色扮演聊天（每角色专属 System Prompt）、好感度与记忆系统、屏幕感知主动搭话、MCP + Computer Use 工具调用、TTS 语音合成（Qwen3TTS）与 ASR 语音输入（faster-whisper 或 OpenAI 兼容服务）。安装需 Python 3.10+ 与 Rust 1.92+ 源码编译，模型包（约 900MB/4GB）需另行下载，提供 Windows/Linux/macOS 多平台安装包。
+基于 PySide6 与 Rust/wgpu 原生渲染的开源桌面宠物项目，收录 51+ 位 BanG Dream! 角色与 305+ 套服装，支持 Live2D 模型动作、表情、物理与口型，也可切换为像素小人或 VRM 3D 形态。AI 部分作为可选功能接入：LLM 角色扮演对话与好感度记忆系统、屏幕感知主动搭话、Qwen3TTS 语音合成、faster-whisper 或 OpenAI-compatible 语音识别、MCP 工具调用。模型包需另行下载（zstd 约 900MB），提供 Windows/macOS/Linux 多格式安装包与源码构建路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 51+ 角色、305+ 服装，LLM 角色扮演 + 好感度记忆系统
-- MCP + Computer Use：角色可操作文件系统、鼠标键盘、截屏
-- TTS（Qwen3TTS）口型同步 + ASR（faster-whisper 本地安装）
-- 屏幕感知主动搭话，支持多 LLM 后端与搜索引擎增强
+- 51+ 位角色、305+ 套服装，支持 Live2D、VRM 与像素三种形态
+- LLM 角色扮演 + 好感度/记忆系统，每角色独立 System Prompt
+- TTS 口型同步与 ASR 语音输入（本地 Qwen3TTS / faster-whisper 或 OpenAI-compatible 服务）
+- MCP + Computer Use：文件系统操作、浏览器与键鼠控制扩展
 
 ## 适用场景
 
-- 在桌面放置 BanG Dream! 角色并与她 LLM 对话
-- 通过聊天命令管理好感度与角色记忆
-- 让角色通过 MCP 工具操控本地文件和浏览器
+- 把 BanG Dream! 角色摆在桌面上陪伴并日常对话
+- 让角色根据屏幕内容主动搭话聊天
+- 通过语音与桌宠角色进行输入和播报互动
 
 ## 场景标签
 
-`聊天机器人` · 领域:对话与助手
+ · 领域:桌面应用/虚拟角色
 
 ## 证据(README 行号)
 
-> L21: BandoriPet 是一个基于 Live2D Cubism SDK 和 PySide6 的开源桌面宠物项目，支持 **51+ 位** BanG Dream! 角色、**305+ 套**服装，让你的桌面一秒变成 CiRCLE 排练
-> L31: - 💬 **LLM 角色扮演 + 好感度记忆系统** — 接入大语言模型，每个角色都有专属 System Prompt，支持中日英多语言 + 动作标签。交互越多角色越了解你，好感度影响情绪和回复风格，支持人设方案保存/切换。
+> L22: BandoriPet 是一个使用 Neocari、wgpu、PySide6 和 Slint 的开源桌面宠物项目，支持 **51+ 位** BanG Dream! 角色、**305+ 套**服装，让你的桌面一秒变成 CiRCLE 排
+> L32: - 💬 **LLM 角色扮演 + 好感度记忆系统** — 接入大语言模型，每个角色都有专属 System Prompt，支持中日英多语言 + 动作标签。交互越多角色越了解你，好感度影响情绪和回复风格，支持人设方案保存/切换。
+> L44: - 🤖 **MCP + Computer Use 支持** — 通过 MCP 协议集成文件系统操作、浏览器控制等 AI Agent 扩展能力，让角色拥有"手"和"眼睛"。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a4e5d4c2443f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d01ed921ea6` · [字段定义](../../DATASET.md)*

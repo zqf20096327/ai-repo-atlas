@@ -1,6 +1,6 @@
 # run-llama/ParseBench
 
-⭐ 672 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
+⭐ 672 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/run-llama/ParseBench) · [官网](https://arxiv.org/abs/2604.08538) · 组织维护
 
 **评测文档解析工具能否产出 AI agent 可用结构化输出的基准**
 

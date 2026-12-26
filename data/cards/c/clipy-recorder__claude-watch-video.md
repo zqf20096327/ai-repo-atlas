@@ -1,6 +1,6 @@
 # clipy-recorder/claude-watch-video
 
-⭐ 928 · PowerShell · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
+⭐ 983 · PowerShell · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/clipy-recorder/claude-watch-video) · [官网](https://clipy.online/ai-watch-videos) · 组织维护
 
 **让 Claude Code 等 AI 编码代理观看并回答 YouTube/Loom/本地视频问题的插件**
 

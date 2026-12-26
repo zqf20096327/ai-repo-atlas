@@ -1,6 +1,6 @@
 # Fazmin/cellgemma-workbench
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Fazmin/cellgemma-workbench) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/Fazmin/cellgemma-workbench) · 个人维护
 
 **本地 GPU 桌面应用：预测人体细胞对药物与基因扰动的响应**
 

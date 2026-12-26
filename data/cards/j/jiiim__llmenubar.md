@@ -1,6 +1,6 @@
 # jiiim/llmenubar
 
-⭐ 33 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
+⭐ 32 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jiiim/llmenubar) · [官网](https://llmenubar.app/) · 个人维护
 
 **macOS 菜单栏应用：启动、停止、配置本地推理引擎 Splash**
 

@@ -1,6 +1,6 @@
 # RizRiyz/luvus
 
-⭐ 1,039 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护 · 中文 README
+⭐ 1,039 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/RizRiyz/luvus) · [官网](https://luvus.dev) · 个人维护 · 中文 README
 
 **AI 编码 agent 的终端任务控制台：统一运行与监控**
 

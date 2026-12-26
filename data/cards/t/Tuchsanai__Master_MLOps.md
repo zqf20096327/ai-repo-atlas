@@ -1,6 +1,6 @@
 # Tuchsanai/Master_MLOps
 
-⭐ 3 · HTML · 推送 2026-12-18 · [GitHub](https://github.com/Tuchsanai/Master_MLOps) · [官网](https://www.it.kmitl.ac.th/th/subjects/06048208-69) · 组织维护
+⭐ 3 · HTML · 推送 2026-12-26 · [GitHub](https://github.com/Tuchsanai/Master_MLOps) · [官网](https://www.it.kmitl.ac.th/th/subjects/06048208-69) · 组织维护
 
 **IT KMITL 研究生 MLOps 课程的教学资料仓库**
 

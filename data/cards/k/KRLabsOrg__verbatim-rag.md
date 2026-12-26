@@ -1,6 +1,6 @@
 # KRLabsOrg/verbatim-rag
 
-⭐ 210 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KRLabsOrg/verbatim-rag) · [官网](https://krlabsorg.github.io/verbatim-rag/) · 组织维护
+⭐ 211 · Python · MIT · 推送 2026-12-03 · [GitHub](https://github.com/KRLabsOrg/verbatim-rag) · [官网](https://krlabsorg.github.io/verbatim-rag/) · 组织维护
 
 **溯源优先的抽取式 RAG 库：返回带引文的原文片段**
 

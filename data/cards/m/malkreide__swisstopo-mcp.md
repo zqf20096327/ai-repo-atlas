@@ -1,6 +1,6 @@
 # malkreide/swisstopo-mcp
 
-⭐ 12 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/malkreide/swisstopo-mcp) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/malkreide/swisstopo-mcp) · 个人维护
 
 **瑞士联邦地理数据的 MCP 服务器：让 AI 助手查询官方地理信息**
 

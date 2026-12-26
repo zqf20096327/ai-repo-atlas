@@ -1,6 +1,6 @@
 # codenotary/claude-code-decisions
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/codenotary/claude-code-decisions) · 组织维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/codenotary/claude-code-decisions) · 组织维护
 
 **Claude Code 插件：展示代理自行做出的决策与等待用户的事项**
 

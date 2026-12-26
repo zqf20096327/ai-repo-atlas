@@ -1,6 +1,6 @@
 # eole-nlp/eole
 
-⭐ 201 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/eole-nlp/eole) · [官网](https://eole-nlp.github.io/eole) · 组织维护
+⭐ 201 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/eole-nlp/eole) · [官网](https://eole-nlp.github.io/eole) · 组织维护
 
 **给 NLP 研究与开发者提供模型训练/微调/评测/推理服务的一体化工具包**
 

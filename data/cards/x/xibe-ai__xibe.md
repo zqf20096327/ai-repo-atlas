@@ -1,6 +1,6 @@
 # xibe-ai/xibe
 
-⭐ 583 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
+⭐ 584 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xibe-ai/xibe) · [官网](https://xibe.ai) · 组织维护
 
 **终端里的 AI 结对编程代理：单静态二进制接入任意模型**
 

@@ -1,10 +1,10 @@
 # jxzhangjhu/Awesome-LLM-RAG
 
-⭐ 1,378 · 推送 2026-12-16 · [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-RAG) · 个人维护
+⭐ 1,378 · 推送 2026-12-26 · [GitHub](https://github.com/jxzhangjhu/Awesome-LLM-RAG) · 个人维护
 
-**面向研究者的 LLM RAG 论文与资源清单**
+**面向研究者的 LLM RAG 前沿论文策展清单**
 
-以 MIT 许可发布的 awesome 类清单，记录大语言模型检索增强生成（RAG）方向的论文与学习资源。内容按资源、工作坊/教程、书籍、论文（综述与基准、检索增强 LLM 等分类）组织，收录 arXiv/会议论文、Manning 等出版物书籍与免费电子书，并附带大量第三方 RAG 工具条目。仓库鼓励研究者通过 pull request 更新自己的论文信息。不含可运行代码，也无安装与运行说明。
+该仓库用于记录大语言模型检索增强生成（RAG）方向的论文，欢迎研究者通过 pull request 提交并更新其论文信息。内容以清单形式组织，包含 Resources 区块的 RAG 相关工具与项目条目（如索引框架、文档压缩、检索评测、MCP 服务等），以及 Workshops and Tutorials 区块的可运行教程。许可证为 MIT。仓库本身不提供软件安装或运行流程，定位为资料聚合与索引。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 按 Survey/Benchmark、Retrieval-enhanced LLMs 等分类组织的 RAG 论文集
-- 收录工作坊、教程、书籍与免费电子书资源
-- 支持研究者通过 pull request 提交论文信息
+- 记录 LLM RAG 方向的前沿论文
+- 接受研究者通过 pull request 提交论文信息
+- Resources 区块收录 RAG 相关开源工具与项目条目
+- Workshops 区块提供可运行的 RAG 技术教程
 
 ## 适用场景
 
-- 调研 RAG 领域的最新论文与基准
-- 查找 RAG 入门教程和系统学习书籍
-- 跟踪检索增强生成方向的研究进展
+- 查找检索增强生成方向的论文线索
+- 跟踪 RAG 领域社区提交的新工具与项目
+- 按教程动手实现 RAG 技术
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L8: This repo aims to record advanced papers on Retrieval Augmented Generation (RAG) in LLMs.
-> L12: ## Contents
-> L123: # Papers
+> L10: We strongly encourage the researchers that want to promote their fantastic work to the LLM RAG to make pull request
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `58187afdc877` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `67d2939ebbcb` · [字段定义](../../DATASET.md)*

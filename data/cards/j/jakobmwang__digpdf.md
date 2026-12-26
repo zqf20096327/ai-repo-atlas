@@ -1,6 +1,6 @@
 # jakobmwang/digpdf
 
-⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/jakobmwang/digpdf) · [官网](https://digpdf.com) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jakobmwang/digpdf) · [官网](https://digpdf.com) · 个人维护
 
 **面向 AI agent 与数据管道的 PDF 转 HTML 解析器**
 

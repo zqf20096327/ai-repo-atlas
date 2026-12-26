@@ -1,6 +1,6 @@
 # ZHFred/code-composer-studio
 
-⭐ 6 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ZHFred/code-composer-studio) · 个人维护 · 中文 README
+⭐ 9 · Python · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/ZHFred/code-composer-studio) · 个人维护 · 中文 README
 
 **面向 LLM 的作曲 Skill：代码作曲生成 MIDI 与音频工程**
 

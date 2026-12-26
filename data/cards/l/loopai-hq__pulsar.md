@@ -1,6 +1,6 @@
 # loopai-hq/pulsar
 
-⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
+⭐ 22 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/loopai-hq/pulsar) · 组织维护
 
 **Apple Silicon 本地运行 Qwen/Muse Glimmer 的推理引擎**
 

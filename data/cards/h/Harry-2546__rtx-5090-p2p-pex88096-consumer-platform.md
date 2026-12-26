@@ -1,6 +1,6 @@
 # Harry-2546/rtx-5090-p2p-pex88096-consumer-platform
 
-⭐ 10 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/rtx-5090-p2p-pex88096-consumer-platform) · 个人维护
+⭐ 16 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/rtx-5090-p2p-pex88096-consumer-platform) · 个人维护
 
 **消费级主板上 4×RTX 5090 P2P 推理机的完整工程记录**
 

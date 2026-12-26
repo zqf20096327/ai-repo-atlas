@@ -1,6 +1,6 @@
 # jdermody/brightwire
 
-⭐ 129 · C# · MIT · 推送 2026-12-23 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
+⭐ 129 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/jdermody/brightwire) · [官网](https://github.com/jdermody/brightwire/wiki) · 个人维护
 
 **面向 .NET 开发者的机器学习库，支持 MKL 与 CUDA GPU 加速**
 

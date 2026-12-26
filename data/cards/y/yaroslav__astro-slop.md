@@ -1,6 +1,6 @@
 # yaroslav/astro-slop
 
-⭐ 16 · TypeScript · MIT · 推送 2026-05-11 · [GitHub](https://github.com/yaroslav/astro-slop) · [官网](https://yaroslav.io/opensource/astro-slop) · 个人维护
+⭐ 16 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yaroslav/astro-slop) · [官网](https://yaroslav.io/opensource/astro-slop) · 个人维护
 
 **Astro 站点的 LLM 友好内容导出集成：生成 .md 页面与 llms.txt**
 

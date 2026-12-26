@@ -1,6 +1,6 @@
 # z7b2h5/muse-wechat-fast-reply
 
-⭐ 12 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/z7b2h5/muse-wechat-fast-reply) · 个人维护 · 中文 README
+⭐ 15 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/z7b2h5/muse-wechat-fast-reply) · 个人维护 · 中文 README
 
 **给 Muse Agent 接入微信私聊的低延迟桥接层**
 

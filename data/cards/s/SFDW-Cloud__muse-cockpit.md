@@ -1,6 +1,6 @@
 # SFDW-Cloud/muse-cockpit
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SFDW-Cloud/muse-cockpit) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SFDW-Cloud/muse-cockpit) · 个人维护 · 中文 README
 
 **Muse 桌面端多账号沙箱与 AI MCP 批量调度控制台**
 

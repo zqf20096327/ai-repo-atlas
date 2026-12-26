@@ -1,6 +1,6 @@
 # AirtestProject/AirAgent
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AirtestProject/AirAgent) · 组织维护 · 中文 README
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/AirtestProject/AirAgent) · 组织维护 · 中文 README
 
 **多智能体协作平台：编排数字员工完成多步骤任务**
 

@@ -1,35 +1,36 @@
 # PaddlePaddle/PaddleScience
 
-⭐ 455 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/PaddlePaddle/PaddleScience) · [官网](http://paddlescience-docs.rtfd.io/) · 组织维护 · 中文 README
+⭐ 455 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PaddlePaddle/PaddleScience) · [官网](https://paddlepaddle.github.io/PaddleScience/) · 组织维护 · 中文 README
 
-**基于 PaddlePaddle 的 AI 科学计算套件，求解物理/化学/气象问题**
+**科研人员用物理与数据驱动的深度学习方法求解科学计算问题**
 
-面向科研与工程用户的科学计算 SDK 与库，基于深度学习框架 PaddlePaddle 构建，利用深度神经网络与自动(高阶)微分机制，支持物理机理驱动、数据驱动、数理融合三种求解方式。提供几何采样与布尔运算、Dirichlet/Neumann/Robin 及自定义边界条件、基于 sympy 的符号方程表示、多任务学习模块，覆盖流体、结构、气象、材料、化学等领域 20+ 案例。需先安装 PaddlePaddle 3.0 以上版本，可选 pip、conda、git 源码等方式安装，遵循 Apache 2.0 协议。
+基于 PaddlePaddle 的科学计算深度学习套件，结合神经网络与高阶自动微分，统一支持物理机理驱动、数据驱动与数理融合三种范式。内置几何与 STL 网格采样、SymPy 符号方程建模、实验跟踪与可视化等科研工作流工具，覆盖数学、技术科学、材料科学、地球科学与化学科学五大领域 90+ 案例。要求 Python 3.11+，依赖 PaddlePaddle 3.0+，以 Git 源码或 PyPI 方式安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持机理驱动、数据驱动、数理融合三种求解方式
-- 覆盖数学、技术、材料、地球、化学科学等领域的 20+ 案例
-- 支持简单几何与复杂 STL 几何的采样与布尔运算
-- 基于 sympy 的方程表示与联立方程组计算
+- 统一支持物理机理驱动、数据驱动与数理融合多范式求解
+- 90+ 科学计算案例覆盖五大领域，含 PINN、DeepONet、神经算子等模型
+- 一行配置开启编译加速、jet 前向微分或 CUDA Graph（实验性）
+- 提供 SymPy 符号方程定义、STL 网格几何采样与布尔运算
 
 ## 适用场景
 
-- 用 PINN 等方法求解偏微分方程（流体、结构、热仿真等）
-- 复现天气预报、气象降尺度等 AI for Science 案例
-- 做分子生成、材料属性预测等数据驱动科研任务
+- 求解偏微分方程（亥姆霍兹、伯格斯、拉普拉斯等）
+- 做气象预报、流场预测等 AI for Science 建模
+- 材料性能预测与分子生成研究
+- 科研实验的并行启动、日志跟踪与结果可视化
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L24: PaddleScience 是一个基于深度学习框架 PaddlePaddle 开发的科学计算套件，利用深度神经网络的学习能力和 PaddlePaddle 框架的自动(高阶)微分机制，解决物理、化学、气象等领域的问题。支持物理机理驱
-> L33: - 支持物理机理驱动、数据驱动、数理融合三种问题求解方式。涵盖流体、结构、气象等领域 20+ 案例。
+> L23: PaddleScience 是基于 PaddlePaddle 的科学计算深度学习套件。PaddleScience 结合神经网络与高阶自动微分，面向数学、技术科学、材料科学、地球科学与化学科学。PaddleScience 统一支持物
+> L27: - **多范式求解**：统一支持物理机理驱动、数据驱动与数理融合，覆盖五大领域 90+ 案例。
+> L120: |亥姆霍兹方程|SPINN(Helmholtz3D)|机理驱动|SPINN|无监督学习|-|Paper|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `9018901329f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c2b89b93535b` · [字段定义](../../DATASET.md)*

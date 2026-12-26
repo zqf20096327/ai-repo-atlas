@@ -1,6 +1,6 @@
 # diasgarcia/thoth
 
-⭐ 3 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/diasgarcia/thoth) · [官网](https://diasgarcia.github.io/thoth/) · 个人维护
+⭐ 3 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/diasgarcia/thoth) · [官网](https://thoth.diasgarcia.com) · 个人维护
 
 **Windows 本地会议录音转写工具，生成 Obsidian 笔记**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

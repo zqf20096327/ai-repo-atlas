@@ -1,6 +1,6 @@
 # ZeroDot1/LLMWikiNG
 
-⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-14 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · 个人维护
+⭐ 44 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ZeroDot1/LLMWikiNG) · [官网](https://zerodot1.github.io/LLMWikiNG/) · 个人维护
 
 **自托管 AI 维护的本地 Markdown 知识库平台**
 

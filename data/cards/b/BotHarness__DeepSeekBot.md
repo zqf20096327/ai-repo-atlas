@@ -1,6 +1,6 @@
 # BotHarness/DeepSeekBot
 
-⭐ 1,134 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BotHarness/DeepSeekBot) · [官网](https://tobs.app) · 组织维护 · 中文 README
+⭐ 1,137 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BotHarness/DeepSeekBot) · [官网](https://tobs.app) · 组织维护 · 中文 README
 
 **有记忆与身份的多 Bot 团队平台，接入常用聊天软件**
 

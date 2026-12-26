@@ -1,6 +1,6 @@
 # shd101wyy/Yo
 
-⭐ 46 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
+⭐ 46 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/shd101wyy/Yo) · [官网](https://shd101wyy.github.io/Yo/) · 个人维护 · 中文 README
 
 **为 LLM 编写、人类可读设计的编译型系统编程语言**
 

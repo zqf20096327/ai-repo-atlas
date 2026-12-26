@@ -1,6 +1,6 @@
 # Notcokeaddictedanymore/aiexplorers
 
-⭐ 11 · HTML · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Notcokeaddictedanymore/aiexplorers) · [官网](https://aiexplorers.cn) · 个人维护 · 中文 README
+⭐ 12 · HTML · MIT · 推送 2026-06-01 · [GitHub](https://github.com/Notcokeaddictedanymore/aiexplorers) · [官网](https://aiexplorers.cn) · 个人维护 · 中文 README
 
 **中国 K-9 学生的中英双语零代码 AI 素养课程（28 个任务）**
 

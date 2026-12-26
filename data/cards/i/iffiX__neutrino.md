@@ -1,16 +1,16 @@
 # iffiX/neutrino
 
-⭐ 452 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
+⭐ 466 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iffiX/neutrino) · [官网](https://neutrinohub.net/) · 个人维护 · 中文 README
 
-**个人电脑上的一键部署面板：在手机/笔记本远程使用 AI 工具**
+**给程序员和学生的自托管远程访问中枢，一键部署 AI 工具**
 
-部署在用户已有的 Windows、macOS 或 Linux 电脑上的应用面板，加一套外部访问路由。功能包括：一键安装 AI coding agent、harness、聊天机器人、本地模型（Ollama）、ComfyUI、code-server 等应用；AI 网关统一配置 API 密钥与模型供各工具使用；手机扫码后经 11 种加密连接方式远程访问应用、桌面、终端、文件与 SSH；支持应用链接分享（到期失效可收回）、远程唤醒、多机管理与凭据保管。面向程序员和学生，不需要域名或额外服务器，MIT/AGPL-3.0 许可，提供国内版下载源。
+装在用户自己的 Windows/macOS/Linux 电脑上的面板软件，包含三部分：11 种连接方式的组网路由（含 NetBird/EasyTier/Tailscale）、统一访问应用/SSH/终端/文件/远程桌面的客户端、以及一键部署面板。面板可安装 Claude Code、Ollama、ComfyUI、code-server 等应用，AI 网关集中管理各提供方的密钥供多台设备使用。不需域名和额外服务器，提供安装脚本与国内版下载源，MIT/AGPL-3.0 许可（移动端 AGPL-3.0）。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 一键安装 Claude Code、Codex、OpenCode、DeepSeek Harness 等 AI 工具到自己的电脑
-- AI 网关在中枢配一次密钥/模型，各台电脑上的工具共用，可接 Ollama 本地模型
-- 11 种加密连接方式与智能路由，客户端覆盖 Windows/macOS/Linux/Android/iOS
-- 任意网页应用可生成分享链接，到期失效、随时收回
+- 11 种连接方式自动选路，支持手机/桌面/无桌面设备客户端
+- 一键部署面板覆盖 AI agent、本地模型、生图、笔记、Git 等应用
+- AI 网关在中枢配置一次密钥，多台电脑的 AI 工具共用
+- 网页链接分享应用，访客浏览器直连用户中枢
 
 ## 适用场景
 
-- 在手机上继续跑宿舍或实验室电脑上的 Claude Code
-- 远程打开家里的 VS Code 改代码、改论文
-- 把 AI 助手或聊天机器人一键装到自己电脑并管理密钥
-- 和同学分享某个应用链接，浏览器直接打开
+- 在外面用手机连回家里电脑接着跑 Claude Code
+- 在宿舍打开实验室电脑上的 VS Code 和文件
+- 一键给同学部署 AI 编程工具并用链接分享
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L35: 微子·中枢是一个跨主流操作系统部署 AI 时代应用的面板，加一套安全的外部访问路由，给程序员和学生用。
-> L48: AI 工具更新快、配置多，有些默认源安装还慢。微子中枢点一下就帮你装好，模型和密钥统一从 AI 网关来；大家需要的新工具，微子中枢很快就跟上。Windows、macOS、Linux 同样的办法部署，多个下载源自动选最快的。
-> L89: - **AI 网关**：AI 提供方在中枢上配一次，每台电脑上的 Claude Code、Codex 都能用。
+> L38: - **一体化路由**：网络再严苛也能连回家里的电脑，11 种连接方式，全球组网。
+> L68: AI 工具更新快、配置多，有些默认源安装还慢。微子中枢点一下就帮你装好，从多家 AI 提供方、本地模型、聊天机器人，到生图视频、笔记、论文和容器，模型和密钥统一从 AI 网关来；大家需要的新工具，微子中枢很快就跟上。Windows
+> L91: - **AI 网关**：AI 提供方在中枢上配一次，每台电脑上的 Claude Code、Codex 都能用。
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `59bf7f2f23c6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `71c5060cddc5` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # leifengrui/SystemLearningML
 
-⭐ 33 · 推送 2026-11-23 · [GitHub](https://github.com/leifengrui/SystemLearningML) · 个人维护 · 中文 README
+⭐ 34 · 推送 2026-12-26 · [GitHub](https://github.com/leifengrui/SystemLearningML) · 个人维护 · 中文 README
 
 **机器学习与 LLM infra 的 Obsidian 笔记知识库（20 章）**
 

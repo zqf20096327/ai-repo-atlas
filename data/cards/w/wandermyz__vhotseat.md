@@ -1,6 +1,6 @@
 # wandermyz/vhotseat
 
-⭐ 18 · Python · MIT · 推送 2026-11-16 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
 
 **单张 GPU 上让本地 LLM 与 ComfyUI 等负载轮流占卡的工具**
 

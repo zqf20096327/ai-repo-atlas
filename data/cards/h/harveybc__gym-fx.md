@@ -1,6 +1,6 @@
 # harveybc/gym-fx
 
-⭐ 214 · Python · 推送 2026-10-28 · [GitHub](https://github.com/harveybc/gym-fx) · 个人维护
+⭐ 213 · Python · 推送 2026-10-28 · [GitHub](https://github.com/harveybc/gym-fx) · 个人维护
 
 **给强化学习智能体提供外汇与加密货币回测交易环境的 Gymnasium 库**
 

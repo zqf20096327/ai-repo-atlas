@@ -1,6 +1,6 @@
 # Irsyadmr354/Lyceum
 
-⭐ 129 · 推送 2026-12-24 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
+⭐ 129 · 推送 2026-12-26 · [GitHub](https://github.com/Irsyadmr354/Lyceum) · [官网](https://irsyadmr354.github.io/Lyceum/) · 个人维护
 
 **面向开发者的通用模型自定义指令文件（47 行越狱提示词）**
 

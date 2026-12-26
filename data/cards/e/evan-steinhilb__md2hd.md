@@ -1,6 +1,6 @@
 # evan-steinhilb/md2hd
 
-⭐ 143 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/evan-steinhilb/md2hd) · [官网](https://md2hd.com) · 个人维护
+⭐ 142 · JavaScript · MIT · 推送 2026-08-26 · [GitHub](https://github.com/evan-steinhilb/md2hd) · [官网](https://md2hd.com) · 个人维护
 
 **把 Markdown 笔记渲染为可交互关系图的本地 CLI 工具**
 

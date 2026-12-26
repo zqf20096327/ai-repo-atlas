@@ -1,6 +1,6 @@
 # ncoevoet/facet
 
-⭐ 470 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 中文 README
+⭐ 471 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ncoevoet/facet) · [官网](https://ncoevoet.github.io/facet/) · 中文 README
 
 **本地照片评分与选片引擎：评分、整理并浏览照片库**
 

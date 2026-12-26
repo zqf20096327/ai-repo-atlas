@@ -1,6 +1,6 @@
 # useagenthq/useagent
 
-⭐ 1,051 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/useagenthq/useagent) · [官网](https://useagent.org) · 组织维护
+⭐ 1,058 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/useagenthq/useagent) · [官网](https://useagent.org) · 组织维护
 
 **自托管的编码 agent 云工作区：给 Claude Code 等隔离沙箱**
 

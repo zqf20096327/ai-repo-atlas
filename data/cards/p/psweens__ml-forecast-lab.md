@@ -1,6 +1,6 @@
 # psweens/ml-forecast-lab
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/psweens/ml-forecast-lab) · [官网](https://www.buymeacoffee.com/psweens) · 个人维护
+⭐ 16 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/psweens/ml-forecast-lab) · [官网](https://www.buymeacoffee.com/psweens) · 个人维护
 
 **Home Assistant 多模型时序预测应用：训练、评测并发布校准预测**
 

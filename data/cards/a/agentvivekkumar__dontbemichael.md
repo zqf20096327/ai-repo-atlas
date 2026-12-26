@@ -1,45 +1,45 @@
 # agentvivekkumar/dontbemichael
 
-⭐ 1,588 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
+⭐ 1,589 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/agentvivekkumar/dontbemichael) · [官网](https://dontbemichael.com) · 个人维护
 
-**为小微企业运行多个 Claude Code AI 员工的桌面应用**
+**面向小企业的本地多 Agent 桌面应用，复用 Claude Code 订阅**
 
-Don't Be Michael 是一款桌面应用，在本地运行一组 AI 团队成员，每个成员是一个有特定角色（财务、客服、销售、市场等）的 Claude Code agent，由办公经理 Michael 分派工作并向用户汇报需决策事项。每个成员有独立文件夹与记忆，支持按行业类型生成起始团队、为每个角色分配独立邮箱（Gmail/IMAP）、设置发信审批与定时任务，并提供办公可视化界面。安装时自动装好 Claude Code 或接受 Anthropic API key；Outlook/Microsoft 365 暂不支持，状态为早期发布。
+Don't Be Michael 是一款 Electron 桌面应用，在本机运行一支由 Claude Code agent 组成的虚拟办公室：每个角色（财务、客服、销售、市场等）有独立文件夹与记忆，主管 Michael 负责路由任务、每小时内站会并只上抛需用户决策的事项。邮箱按岗位分配（Gmail/IMAP 等），支持审批发送、草稿模式与定时查收；提供招聘向导、持久记忆整理、办公可视化界面。依赖已有的 Claude 订阅或 Anthropic API key，暂不支持 Outlook/Microsoft 365。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 每个团队成员是带独立角色、文件夹与记忆的 Claude Code agent
-- 多邮箱接入（Gmail/Google Workspace/IMAP），支持审批发送、仅草稿等权限分级
-- 按行业类型推荐起始团队，雇佣向导检测岗位重叠
-- 办公可视化：工位亮灯、任务流转动画、Work 页实时查看
+- 每个岗位一个 Claude Code agent，带独立文件夹与可整理的持久记忆
+- 按岗位绑定多个邮箱，支持审批后发送/草稿/免审批三类发送策略
+- Michael 主管机制：任务路由、每小时 standup、Needs you 决策看板
+- 本地运行，邮箱密码加密保存在本机，附件拒绝可执行文件
 
 ## 适用场景
 
-- 让 AI 团队成员分岗位接管客服、销售、财务邮箱的日常收发
-- 通过 Michael 对话统一分派工作，只在需要决策时被打扰
-- 为同类邮件设置一次性审批后自动发送
+- 让 AI 团队按岗位分工处理小企业的客服与销售邮箱
+- 财务、行政等职能由定时任务自动查收处理邮件
+- 只审批关键决策，把日常事务交给办公室里的 agent
 
 ## 场景标签
 
-`多智能体` `AI 助手` `工作流自动化` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L37: Don't Be Michael is a desktop app that runs a small office of AI team members for your business.
 > L39: Each team member is a Claude Code agent with a specific role
-> L44: Everything runs on your computer, on the Claude plan you already have. Each team member has a
+> L179: suggests a starter team: you pick who joins and where each one works. The last step, Get Michael ready, installs C
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `4ae904c66210` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c46456f22808` · [字段定义](../../DATASET.md)*

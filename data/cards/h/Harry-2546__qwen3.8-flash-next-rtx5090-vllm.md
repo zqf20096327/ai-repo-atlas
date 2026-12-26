@@ -1,6 +1,6 @@
 # Harry-2546/qwen3.8-flash-next-rtx5090-vllm
 
-⭐ 8 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/qwen3.8-flash-next-rtx5090-vllm) · 个人维护
+⭐ 12 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/qwen3.8-flash-next-rtx5090-vllm) · 个人维护
 
 **在 4×RTX 5090 上用 vLLM 服务 Qwen3.8-Flash-Next 的逐参数配方与基准**
 

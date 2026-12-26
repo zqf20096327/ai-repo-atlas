@@ -1,6 +1,6 @@
 # AIAnytime/ablate
 
-⭐ 21 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 个人维护
+⭐ 22 · HTML · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/AIAnytime/ablate) · [官网](https://aianytime.github.io/ablate/) · 个人维护
 
 **对开源 LLM 做拒绝方向消融的本地工具包与聊天应用**
 

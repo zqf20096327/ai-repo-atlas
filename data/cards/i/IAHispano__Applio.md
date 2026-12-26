@@ -1,6 +1,6 @@
 # IAHispano/Applio
 
-⭐ 4,238 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/IAHispano/Applio) · [官网](https://applio.org) · 组织维护
+⭐ 4,244 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/IAHispano/Applio) · [官网](https://applio.org) · 组织维护
 
 **面向创作者与开发者的语音转换工具，易用且高质量**
 

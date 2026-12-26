@@ -1,6 +1,6 @@
 # Abilityai/trinity
 
-⭐ 900 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Abilityai/trinity) · [官网](https://www.ability.ai/trinity) · 组织维护
+⭐ 903 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Abilityai/trinity) · [官网](https://www.ability.ai/trinity) · 组织维护
 
 **给 AI 原生公司自托管的多智能体运行与治理平台**
 

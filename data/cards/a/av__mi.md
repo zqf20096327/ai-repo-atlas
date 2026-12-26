@@ -1,6 +1,6 @@
 # av/mi
 
-⭐ 110 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/av/mi) · 个人维护
+⭐ 111 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/av/mi) · 个人维护
 
 **给开发者的极简沙箱化 agentic coding 工具：循环+两工具+LLM**
 

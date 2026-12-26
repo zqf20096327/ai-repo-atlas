@@ -1,6 +1,6 @@
 # Sterll/claude-terminal
 
-⭐ 87 · JavaScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Sterll/claude-terminal) · [官网](https://claudeterminal.dev) · 个人维护
+⭐ 87 · JavaScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sterll/claude-terminal) · [官网](https://claudeterminal.dev) · 个人维护
 
 **给 Claude Code 开发者的跨平台桌面客户端：集成终端与会话管理**
 

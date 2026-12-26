@@ -1,6 +1,6 @@
 # ronnikc/agent-os-protocol
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
+⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ronnikc/agent-os-protocol) · [官网](https://agent-os-protocol.com) · 个人维护
 
 **AI 编码 agent 编队的本地编排控制层**
 

@@ -1,10 +1,10 @@
 # MakazhanAlpamys/Soup
 
-⭐ 11,366 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护 · 中文 README
+⭐ 11,389 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MakazhanAlpamys/Soup) · [官网](https://trysoup.dev) · 个人维护
 
-**一个 YAML 命令微调 LLM 的 CLI，低显存 GPU 可训 8B**
+**一条命令微调 LLM 的 CLI：4 GB GPU 上训练 8B 模型**
 
-Soup 是命令行 LLM 微调工具：从 YAML 配置一键执行 SFT/DPO/GRPO 等训练任务，自动处理批大小、GPU 检测与量化。Layer streaming（stream_layers: true，BETA）将冻结基座逐层送入 GPU，使 4 GB 笔记本 GPU 可微调 8B 模型；README 附 RTX 3050 Laptop 4 GB 与 H100 的实测数据。提供 Web UI 面板、18 种配置模板、GGUF/ONNX 导出、OpenAI 兼容服务器，支持 HuggingFace Hub 上任意 AutoModelForCausalLM 文本生成模型。训练需 [train] extra；Python 3.11-3.13。
+以 YAML 配置驱动的 LLM 微调与后训练命令行工具，覆盖 SFT/DPO/KTO/ORPO 等任务、LoRA/QLoRA 量化、数据格式自动检测、评测与 GGUF/ONNX 导出，并附本地 Web UI。核心机制 layer streaming 将冻结基座留在内存、逐层送入 GPU，使 8B 模型可在 4 GB 笔记本显卡上训练（官方标注 BETA）。支持 HuggingFace Hub 任意因果语言模型，提供 PyPI/pipx/Docker 安装与 Colab 验证示例；训练需 [train] extra，CPU 训练仅用于测试且被标注为实验性。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Soup 是命令行 LLM 微调工具：从 YAML 配置一键执行 SFT/DPO/GRPO �
 
 ## 能力要点
 
-- 单 YAML 配置一条命令完成训练，无需 SSH
-- Layer streaming 使 4 GB GPU 可微调 8B 模型（opt-in，BETA）
-- 支持 SFT/DPO/GRPO/PPO/KTO 等 10+ 训练任务与多源数据格式自动识别
-- 导出 GGUF/ONNX/TensorRT 并提供 OpenAI 兼容服务器
+- 单 YAML 配置完成 init/train/chat/push/merge/export 工作流
+- layer streaming（stream_layers: true，BETA）使 4 GB GPU 可训练 8B 模型
+- 导出 GGUF/ONNX/TensorRT，兼容 Ollama、llama.cpp 等部署目标
+- 支持 SFT/DPO/GRPO/PPO/KTO/ORPO 等多任务与 Alpaca/ShareGPT/ChatML 等数据格式自动检测
 
 ## 适用场景
 
-- 在笔记本 GPU 上对 7B/8B 模型做 QLoRA 微调
-- 统一 YAML 工作流管理团队的多组训练实验
-- 训练后将 LoRA 合并并导出 GGUF 供本地推理
-- 带 HIPAA/SOC2 模板与审计日志的合规微调流程
+- 在低显存笔记本 GPU 上对开源模型做 LoRA/QLoRA 微调
+- 从配置模板起步完成训练到导出的完整流程并推送到 Hub
+- 训练本地私有数据的领域模型后导出为 GGUF 部署
 
 ## 场景标签
 
-`微调` `模型量化` `强化学习` · 领域:训练与推理
+`微调` `模型量化` `强化学习` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L7:  Fine-tune and post-train LLMs in one command. No SSH, no config hell.
 > L40: Soup turns the pain of LLM fine-tuning into a simple workflow. One config, one command, done.
+> L48: **Fine-tune an 8B model on a 4 GB laptop GPU.** Layer streaming keeps the frozen base out of
 > L224: Soup works with **any** text-generation model on the
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-22 · 置信度 high · 依据 README sha `14e4400c3c4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `de8b41b898ee` · [字段定义](../../DATASET.md)*

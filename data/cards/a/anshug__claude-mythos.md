@@ -1,6 +1,6 @@
 # anshug/claude-mythos
 
-⭐ 62 · CC-BY-4.0 · 推送 2026-12-24 · [GitHub](https://github.com/anshug/claude-mythos) · [官网](https://www.tejascybernetwork.com/) · 个人维护
+⭐ 62 · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/anshug/claude-mythos) · [官网](https://www.tejascybernetwork.com/) · 个人维护
 
 **把 LLM 变成协调红队的安全提示词框架**
 

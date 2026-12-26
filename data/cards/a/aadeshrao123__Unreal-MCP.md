@@ -1,6 +1,6 @@
 # aadeshrao123/Unreal-MCP
 
-⭐ 41 · C++ · MPL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/aadeshrao123/Unreal-MCP) · [官网](https://codefizz.dev) · 个人维护
+⭐ 42 · C++ · MPL-2.0 · 推送 2026-11-03 · [GitHub](https://github.com/aadeshrao123/Unreal-MCP) · [官网](https://codefizz.dev) · 个人维护
 
 **让 MCP 客户端直接控制 Unreal Engine 5 编辑器的桥接工具**
 

@@ -1,6 +1,6 @@
 # hasanimer/karar-derlemeleri
 
-⭐ 24 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
+⭐ 24 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hasanimer/karar-derlemeleri) · 个人维护
 
 **面向 AI/RAG 的土耳其判例汇编数据集（35 册，约13.4万条判决）**
 

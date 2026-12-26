@@ -1,6 +1,6 @@
 # kofingo6701/trulens
 
-⭐ 261 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kofingo6701/trulens) · [官网](https://kofingo6701.github.io/trulens/) · 组织维护
+⭐ 371 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/kofingo6701/trulens) · [官网](https://kofingo6701.github.io/trulens/) · 组织维护
 
 **Python LLM 应用的可观测与评估库：追踪调用并用反馈函数评分**
 

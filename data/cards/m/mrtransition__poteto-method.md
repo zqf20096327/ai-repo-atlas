@@ -1,6 +1,6 @@
 # mrtransition/poteto-method
 
-⭐ 4 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mrtransition/poteto-method) · 个人维护 · 中文 README
+⭐ 5 · MIT · 推送 2026-12-09 · [GitHub](https://github.com/mrtransition/poteto-method) · 个人维护 · 中文 README
 
 **给 AI 协作开发者的提示词与验收纪律方法包（DSH Skill）**
 

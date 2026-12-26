@@ -1,10 +1,10 @@
 # zhikunqingtao/zhikuncode
 
-⭐ 557 · Java · MIT · 推送 2026-12-14 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
+⭐ 557 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/zhikunqingtao/zhikuncode) · [官网](https://zhikunqingtao.github.io/zhikuncode/) · 个人维护 · 中文 README
 
-**自托管浏览器 AI 编程工作台：团队多设备协作执行长程任务**
+**自托管的浏览器 AI 编程工作台，支持手机接续与多 Agent 协作**
 
-以 Java 后端 + React 浏览器界面 + Python 能力服务构成的自托管 AI 编程工作台：模型读取项目、修改文件、执行命令，结果进入下一轮判断；支持五种子 Agent 并行分工、上下文裁剪与摘要压缩、Tool Gateway 统一授权与 8 层安全检查、运行时验证框架与证据留存。CLI 与 Web UI 双入口，手机可通过临时 HTTPS 入口接续同一会话。MIT 许可，Docker 一键部署或本地三服务运行；语音交互与 OSS 发布需另行配置。
+ZhikunCode 是一个自托管的 AI 编程工作台，将多 Agent 分工、上下文管理、工具执行与运行验证接入同一个浏览器界面。Java 后端加 React 前端，模型读取项目、修改文件、执行命令，结果进入下一轮判断；用户可跟进子任务、审批操作。任务覆盖代码开发、审查、网页与数据分析及 Word/Excel/PPT 制作。支持手机通过远程入口接续同一会话。Docker 一键部署或本地三服务运行；Docker 基础部署镜像在本机构建，语音交互与 OSS 发布等能力需额外配置 API Key。
 
 ## 筛选速览
 
@@ -13,27 +13,27 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 浏览器全流程操控，手机可通过带密码的临时 HTTPS 入口接续同一会话
-- 五种子 Agent 角色、独立上下文与并行执行
-- Tool Gateway 统一授权：风险分析、Grant 匹配、执行前复检与结果审计
-- 运行时验证框架（browser/http_api 验证器、JSONPath 断言、SQLite 证据链）
+- 浏览器全流程操控，电脑运行任务、手机接续同一会话
+- 五种子 Agent 角色独立上下文并行执行，统一 Tool Gateway 授权架构
+- 原生直连千问/DeepSeek/Moonshot/智谱GLM/MiniMax 等模型渠道
+- 运行时验证框架（browser/http_api 验证器）与证据包留存
 
 ## 适用场景
 
-- 团队在自己的服务器上部署，用浏览器协作完成代码开发与审查
-- 手机远程跟进电脑上运行中的 AI 编程任务并处理审批
-- 用一句话生成网页游戏、数据可视化或 Word/Excel/PPT 材料
+- 在自己服务器上部署团队共享的 AI 编程工作台
+- 手机远程跟进电脑上运行的开发任务与审批
+- 用多 Agent 协作完成从需求到游戏/应用的完整开发链路
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `代码审查` · 领域:Agent 开发
+`多智能体` `编码 Agent` `数据分析` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `a284995319f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `75d0f2df6d56` · [字段定义](../../DATASET.md)*

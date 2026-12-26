@@ -1,6 +1,6 @@
 # T8mars/Comfyui-Strata-T8
 
-⭐ 29 · Python · MIT · 推送 2026-12-05 · [GitHub](https://github.com/T8mars/Comfyui-Strata-T8) · 个人维护 · 中文 README
+⭐ 29 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/T8mars/Comfyui-Strata-T8) · 个人维护 · 中文 README
 
 **将 Strata 本地语言/视觉推理接入 ComfyUI 工作流的节点包**
 

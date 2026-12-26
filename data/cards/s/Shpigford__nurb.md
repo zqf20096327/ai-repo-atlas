@@ -1,6 +1,6 @@
 # Shpigford/nurb
 
-⭐ 741 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
+⭐ 742 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Shpigford/nurb) · [官网](https://nurb.app) · 组织维护
 
 **用自然语言生成可制造设计并适配自有工具的桌面 CAD 应用**
 

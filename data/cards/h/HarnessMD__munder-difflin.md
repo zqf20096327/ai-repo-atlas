@@ -1,6 +1,6 @@
 # HarnessMD/munder-difflin
 
-⭐ 10,750 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/HarnessMD/munder-difflin) · [官网](https://munderdiffl.in) · 组织维护
+⭐ 10,755 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/HarnessMD/munder-difflin) · [官网](https://munderdiffl.in) · 组织维护
 
 **在本地桌面编排一支可观看的 AI agent 办公室**
 

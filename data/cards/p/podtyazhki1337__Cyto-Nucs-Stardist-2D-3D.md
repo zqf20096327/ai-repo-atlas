@@ -1,6 +1,6 @@
 # podtyazhki1337/Cyto-Nucs-Stardist-2D-3D
 
-⭐ 13 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/podtyazhki1337/Cyto-Nucs-Stardist-2D-3D) · [官网](https://doi.org/10.64898/2026.12.11.771006) · 个人维护
+⭐ 14 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/podtyazhki1337/Cyto-Nucs-Stardist-2D-3D) · [官网](https://doi.org/10.64898/2026.12.11.771006) · 个人维护
 
 **2D/3D 嵌套实例分割模型库：细胞核-细胞等父子对象联动分割**
 

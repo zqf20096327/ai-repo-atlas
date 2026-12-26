@@ -1,6 +1,6 @@
 # markster/markster-os
 
-⭐ 55 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/markster/markster-os) · [官网](https://markster.ai/) · 组织维护
+⭐ 56 · Python · NOASSERTION · 推送 2026-05-15 · [GitHub](https://github.com/markster/markster-os) · [官网](https://markster.ai/) · 组织维护
 
 **在 AI agent 内运行的 B2B 销售/GTM 方法论与技能体系**
 

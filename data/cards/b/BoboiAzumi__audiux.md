@@ -1,6 +1,6 @@
 # BoboiAzumi/audiux
 
-⭐ 13 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/BoboiAzumi/audiux) · [官网](https://audiux.azumi.ai.id) · 个人维护
+⭐ 24 · TypeScript · 推送 2026-12-21 · [GitHub](https://github.com/BoboiAzumi/audiux) · [官网](https://audiux.azumi.ai.id) · 个人维护
 
 **在浏览器本地分离人声与伴奏的 Web 应用**
 

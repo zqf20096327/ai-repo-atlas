@@ -1,6 +1,6 @@
 # ashp15205/guardian-runtime
 
-⭐ 21 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/ashp15205/guardian-runtime) · [官网](https://ashp15205.github.io/guardian-runtime/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ashp15205/guardian-runtime) · [官网](https://ashp15205.github.io/guardian-runtime/) · 个人维护
 
 **本地优先的 AI 安全运行时与 LLM 网关：脱敏、预算与工具管控**
 

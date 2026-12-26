@@ -1,6 +1,6 @@
 # AEON-7/AEON4-35B-A3B-LIBERATED
 
-⭐ 4 · Shell · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AEON-7/AEON4-35B-A3B-LIBERATED) · [官网](https://huggingface.co/collections/AEON-7/qwen4) · 个人维护
+⭐ 6 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AEON-7/AEON4-35B-A3B-LIBERATED) · [官网](https://huggingface.co/collections/AEON-7/qwen4) · 个人维护
 
 **去除拒答的 Qwen4-35B-A3B 微调模型权重及 DGX Spark 部署配方**
 

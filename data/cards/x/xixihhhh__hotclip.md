@@ -1,10 +1,10 @@
 # xixihhhh/hotclip
 
-⭐ 620 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
+⭐ 625 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/xixihhhh/hotclip) · [官网](https://xixihhhh.github.io/hotclip/) · 个人维护 · 中文 README
 
-**面向创作者的本地 AI 长视频/直播切片工具，一键产出竖屏短视频**
+**本地运行的 AI 视频切片工具：长视频一键切成竖屏短视频**
 
-本地运行的 Electron 桌面应用，将长视频、直播回放、播客切为 9:16 竖屏短视频。流程为导入本地文件或平台 URL、本地词级转写加 10 信号多模态证据（ASR、直播聊天、B站/抖音弹幕、YouTube 热度图）选出高光片段、一键导出竖屏剪辑、12 种动态字幕模板、封面、发布文案，并可导出剪映草稿/FCPXML/EDL。全流程本地处理不上传，AGPL-3.0 开源，另提供 12 工具 MCP server 供 agent 调用。桌面用户无需 Python、Docker 或命令行。
+面向创作者的桌面端开源切片工具，将长视频、直播回放、播客导入后由 AI 提名高光片段：本地词级转写（SenseVoice/Paraformer/FireRedASR2 等三档 CPU 友好引擎，可选 Qwen3-ASR 或 BYOK 云端）叠加 10 信号多模态证据（弹幕、直播聊天、YouTube 热度等），输出带传播分、开头钩子与理由的候选剪辑。支持横转竖重构、12 种动态字幕模板、剪映草稿/FCPXML/EDL 导出、草稿优先发布桥。全部处理在本地完成，不上传素材，AGPL-3.0。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 10 信号 AI 高光检测（ASR + 直播聊天 + B站/抖音弹幕导入 + YouTube 热度图）与非连续片段拼接
-- 词级本地转写与本地 VAD 校验时间线，每条剪辑附 virality 分数与推理依据
-- 导出剪映草稿、FCPXML v1.10、CMX3600 EDL、离线 review.html 与平台发布包
-- 12 工具 MCP server 支持 Claude Code/Claude Desktop/Cursor 等 agent 本地调用
+- 10 信号高光检测：ASR + 弹幕导入 + 直播聊天 + YouTube 热度
+- 本地词级转写三档 CPU 引擎，支持导入已有 SRT/WebVTT
+- 导出 9:16 竖屏、12 种动态字幕模板及剪映/FCPXML/EDL 草稿
+- 12 工具本地 MCP 服务器，可从 Claude Code/Cursor 等 agent 调用
 
 ## 适用场景
 
-- 把直播回放和播客批量切成可发布的竖屏短视频
-- 素材不出本机的前提下自动加字幕并转竖屏
-- 通过 MCP 让 coding agent 自动完成切片流水线
-- 导入平台数据回流指导下一轮高光筛选
+- 把直播回放和播客批量切成短视频发布
+- 本地处理未发布的素材，不希望上传云端
+- 把切片交给剪映/FCP 做进一步精剪
+- 让 AI agent 通过 MCP 自动化切片流水线
 
 ## 场景标签
 
-`语音识别` `多模态` · 领域:感知与多模态
+`语音识别` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L9: # HotClip — Free Open-Source AI Video Clipper: Long Videos → Viral Vertical Shorts
-> L79: - **Your footage never leaves your machine**: Transcription, multimodal analysis, reframing, captions, compliance l
 > L90: 2. **Pick highlights**: Local word-level transcription (or import existing SRT/WebVTT) + 10-signal multimodal evide
+> L100:  Pick a transcription engine ② Pick an ASR engine — three local CPU-friendly tiers (SenseVoice / Paraformer / Fire
+> L134: Use HotClip's **12-tool local MCP server** directly from Claude Code, Claude Desktop, Cursor, or any MCP-compatibl
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2d5f9af60b39` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4e1b93e98175` · [字段定义](../../DATASET.md)*

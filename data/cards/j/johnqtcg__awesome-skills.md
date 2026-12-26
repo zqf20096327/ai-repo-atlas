@@ -1,6 +1,6 @@
 # johnqtcg/awesome-skills
 
-⭐ 32 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/johnqtcg/awesome-skills) · [官网](https://johnqtcg.github.io/awesome-skills/) · 个人维护 · 中文 README
+⭐ 32 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/johnqtcg/awesome-skills) · [官网](https://johnqtcg.github.io/awesome-skills/) · 个人维护 · 中文 README
 
 **面向 AI 编码助手的 53 个 Claude Code 技能清单与评估体系**
 

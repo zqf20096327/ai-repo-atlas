@@ -1,6 +1,6 @@
 # K4N3CO-LABS/JailBreak-Ai
 
-⭐ 16 · Kotlin · MIT · 推送 2026-07-20 · [GitHub](https://github.com/K4N3CO-LABS/JailBreak-Ai) · 个人维护
+⭐ 17 · Kotlin · MIT · 推送 2026-07-20 · [GitHub](https://github.com/K4N3CO-LABS/JailBreak-Ai) · 个人维护
 
 **Android 上的 AI 红队工具：生成越狱 payload 提示词**
 

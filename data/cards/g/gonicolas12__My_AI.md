@@ -1,6 +1,6 @@
 # gonicolas12/My_AI
 
-⭐ 18 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gonicolas12/My_AI) · [官网](https://github.com/gonicolas12/My_AI/releases/latest) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/gonicolas12/My_AI) · [官网](https://github.com/gonicolas12/My_AI/releases/latest) · 个人维护
 
 **本地离线桌面 AI 助手：对话/文档/图像/语音全在本机运行**
 

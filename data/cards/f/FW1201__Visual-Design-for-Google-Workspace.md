@@ -1,6 +1,6 @@
 # FW1201/Visual-Design-for-Google-Workspace
 
-⭐ 4 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/FW1201/Visual-Design-for-Google-Workspace) · 个人维护 · 中文 README
+⭐ 11 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/FW1201/Visual-Design-for-Google-Workspace) · 个人维护 · 中文 README
 
 **给 Google Slides/Docs/Sheets 做 AI 视觉设计与排版生成的 Antigravity 插件**
 

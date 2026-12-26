@@ -1,6 +1,6 @@
 # beskvladimir-create/pii-roundtrip
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/beskvladimir-create/pii-roundtrip) · [官网](https://pii-roundtrip.besk.tech) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-17 · [GitHub](https://github.com/beskvladimir-create/pii-roundtrip) · [官网](https://pii-roundtrip.besk.tech) · 个人维护
 
 **本地方案：发送文档给外部 LLM 前匿名化 PII，答后还原真实值**
 

@@ -1,6 +1,6 @@
 # NVIDIA/auto-ontology
 
-⭐ 20,972 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
+⭐ 21,009 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NVIDIA/auto-ontology) · 组织维护
 
 **从已有数据自动起草本体，供 agent 通过 MCP/API 查询**
 

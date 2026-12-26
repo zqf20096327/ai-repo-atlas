@@ -1,6 +1,6 @@
 # bgreenwell/statlingo
 
-⭐ 12 · R · 推送 2026-07-10 · [GitHub](https://github.com/bgreenwell/statlingo) · [官网](https://bgreenwell.github.io/statlingo/) · 个人维护
+⭐ 11 · R · 推送 2026-07-10 · [GitHub](https://github.com/bgreenwell/statlingo) · [官网](https://bgreenwell.github.io/statlingo/) · 个人维护
 
 **R/Python 库：用 LLM 解释统计模型输出**
 

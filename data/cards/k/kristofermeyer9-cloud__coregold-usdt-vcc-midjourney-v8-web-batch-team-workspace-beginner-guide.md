@@ -1,6 +1,6 @@
 # kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide
 
-⭐ 37 · 推送 2026-12-18 · [GitHub](https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 38 · 推送 2026-12-18 · [GitHub](https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-midjourney-v8-web-batch-team-workspace-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 CoreGold 虚拟卡订阅 Midjourney 的分步教程**
 

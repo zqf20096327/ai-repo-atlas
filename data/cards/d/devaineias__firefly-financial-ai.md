@@ -1,6 +1,6 @@
 # devaineias/firefly-financial-ai
 
-⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/devaineias/firefly-financial-ai) · 个人维护
+⭐ 3 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/devaineias/firefly-financial-ai) · 个人维护
 
 **为 Firefly III 提供本地 AI 财务分析与收据处理的 Docker 套件**
 

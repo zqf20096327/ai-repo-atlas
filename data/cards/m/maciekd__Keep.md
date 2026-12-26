@@ -1,6 +1,6 @@
 # maciekd/Keep
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/maciekd/Keep) · [官网](https://keep-ai.dev) · 个人维护
+⭐ 22 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/maciekd/Keep) · [官网](https://keep-ai.dev) · 个人维护
 
 **自托管的个人/家庭数字助理：长期记忆、语音与聊天**
 

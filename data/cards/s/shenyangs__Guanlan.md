@@ -1,6 +1,6 @@
 # shenyangs/Guanlan
 
-⭐ 53 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shenyangs/Guanlan) · [官网](https://Guanlan.xin) · 个人维护 · 中文 README
+⭐ 54 · Python · MIT · 推送 2026-12-16 · [GitHub](https://github.com/shenyangs/Guanlan) · [官网](https://Guanlan.xin) · 个人维护 · 中文 README
 
 **给 AI Agent 用的中文互联网信源路由与网页研究 CLI**
 

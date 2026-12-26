@@ -1,6 +1,6 @@
 # buffer121328/vibe-coding-and-agents
 
-⭐ 26 · Python · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/buffer121328/vibe-coding-and-agents) · 个人维护 · 中文 README
+⭐ 26 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/buffer121328/vibe-coding-and-agents) · 个人维护 · 中文 README
 
 **面向零基础到进阶开发者的 Vibe Coding 与 Agent 中文教程知识库**
 

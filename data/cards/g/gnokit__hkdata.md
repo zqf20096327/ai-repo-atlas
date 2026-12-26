@@ -1,6 +1,6 @@
 # gnokit/hkdata
 
-⭐ 11 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/gnokit/hkdata) · 组织维护 · 中文 README
+⭐ 10 · Python · MIT · 推送 2026-10-20 · [GitHub](https://github.com/gnokit/hkdata) · 组织维护 · 中文 README
 
 **香港开放数据查询技能：让 AI Agent 带来源地查询 data.gov.hk**
 

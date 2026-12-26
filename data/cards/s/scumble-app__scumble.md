@@ -1,6 +1,6 @@
 # scumble-app/scumble
 
-⭐ 200 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
+⭐ 201 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/scumble-app/scumble) · [官网](https://scumble-app.github.io/scumble/) · 个人维护
 
 **AI 修补桌面图像编辑器：框选加提示词生成色彩匹配图层**
 

@@ -1,6 +1,6 @@
 # haabe/mycelium
 
-⭐ 57 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/haabe/mycelium) · [官网](https://github.com/haabe/mycelium/blob/main/docs/get-started.md) · 个人维护
+⭐ 57 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/haabe/mycelium) · [官网](https://github.com/haabe/mycelium/blob/main/docs/get-started.md) · 个人维护
 
 **给 AI 编码代理加发现流程门禁的 Claude Code 插件**
 

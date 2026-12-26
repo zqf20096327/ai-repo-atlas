@@ -1,6 +1,6 @@
 # arshia-pourfar/corporate-template
 
-⭐ 17 · TypeScript · 推送 2026-02-01 · [GitHub](https://github.com/arshia-pourfar/corporate-template) · [官网](https://corporate-template-arshia-pourfar.vercel.app) · 个人维护
+⭐ 18 · TypeScript · 推送 2026-02-01 · [GitHub](https://github.com/arshia-pourfar/corporate-template) · [官网](https://corporate-template-arshia-pourfar.vercel.app) · 个人维护
 
 **面向企业的 Next.js 企业官网/落地页模板**
 

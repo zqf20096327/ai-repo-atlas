@@ -1,6 +1,6 @@
 # dtrail/Neon-Ash
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
+⭐ 5 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/dtrail/Neon-Ash) · 个人维护
 
 **浏览器中的免费 AI 文字 RPG，手机优先，可自生成世界**
 

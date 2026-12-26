@@ -1,6 +1,6 @@
 # fish2lab/lightbox
 
-⭐ 4 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fish2lab/lightbox) · 个人维护 · 中文 README
+⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fish2lab/lightbox) · 个人维护 · 中文 README
 
 **把照片文件夹渲染成灯箱胶片风格 4K 视频的 CLI 工具**
 

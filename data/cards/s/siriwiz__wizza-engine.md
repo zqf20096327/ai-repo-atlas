@@ -1,6 +1,6 @@
 # siriwiz/wizza-engine
 
-⭐ 22 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/siriwiz/wizza-engine) · [官网](https://wizzaengine.netlify.app/) · 个人维护
+⭐ 86 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/siriwiz/wizza-engine) · [官网](https://wizzaengine.netlify.app/) · 个人维护
 
 **本地 LLM 推理引擎：给本地用户运行 GGUF 模型并提供 OpenAI/Anthropic 兼容 API**
 

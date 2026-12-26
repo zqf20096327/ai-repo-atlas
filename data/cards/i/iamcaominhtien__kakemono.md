@@ -1,6 +1,6 @@
 # iamcaominhtien/kakemono
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/iamcaominhtien/kakemono) · [官网](https://iamcaominhtien.github.io/kakemono/) · 个人维护
+⭐ 3 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iamcaominhtien/kakemono) · [官网](https://iamcaominhtien.github.io/kakemono/) · 个人维护
 
 **Rust 文档转换库：PDF/Word/EPUB 转 HTML/Markdown 等格式**
 

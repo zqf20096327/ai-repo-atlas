@@ -1,6 +1,6 @@
 # FFatTiger/hob
 
-⭐ 174 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FFatTiger/hob) · [官网](https://hob-bot.com) · 个人维护 · 中文 README
+⭐ 178 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/FFatTiger/hob) · [官网](https://hob-bot.com) · 个人维护 · 中文 README
 
 **自托管的个人 AI 助手：后台任务、多助手协作、先问后做**
 

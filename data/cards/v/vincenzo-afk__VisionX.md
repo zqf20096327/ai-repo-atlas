@@ -1,6 +1,6 @@
 # vincenzo-afk/VisionX
 
-⭐ 35 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/vincenzo-afk/VisionX) · 个人维护
+⭐ 36 · Python · MIT · 推送 2026-08-21 · [GitHub](https://github.com/vincenzo-afk/VisionX) · 个人维护
 
 **实时目标检测、跟踪与视频分析平台（YOLOv8+FastAPI）**
 

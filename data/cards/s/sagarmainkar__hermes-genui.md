@@ -1,6 +1,6 @@
 # sagarmainkar/hermes-genui
 
-⭐ 235 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sagarmainkar/hermes-genui) · 个人维护
+⭐ 235 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sagarmainkar/hermes-genui) · 个人维护
 
 **为 Hermes Agent 聊天回复绘制图表/表格/计算器等交互 UI 的插件**
 

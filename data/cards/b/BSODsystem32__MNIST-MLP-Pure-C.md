@@ -1,6 +1,6 @@
 # BSODsystem32/MNIST-MLP-Pure-C
 
-⭐ 17 · C · MIT · 推送 2026-07-30 · [GitHub](https://github.com/BSODsystem32/MNIST-MLP-Pure-C) · 个人维护 · 中文 README
+⭐ 21 · C · MIT · 推送 2026-07-30 · [GitHub](https://github.com/BSODsystem32/MNIST-MLP-Pure-C) · 个人维护 · 中文 README
 
 **纯 C99 手写 MLP：MNIST 训练与裸机边缘推理**
 

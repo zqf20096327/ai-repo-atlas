@@ -1,6 +1,6 @@
 # kele-tao/AI_Novel
 
-⭐ 262 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kele-tao/AI_Novel) · 个人维护 · 中文 README
+⭐ 261 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/kele-tao/AI_Novel) · 个人维护 · 中文 README
 
 **给创作者的长篇小说生成工作台：规划、写作、审校、回滚一体化**
 

@@ -1,6 +1,6 @@
 # adsorgcn/chanlun-engine-skill
 
-⭐ 25 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adsorgcn/chanlun-engine-skill) · [官网](https://ilang.app) · 个人维护 · 中文 README
+⭐ 71 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/adsorgcn/chanlun-engine-skill) · [官网](https://ilang.app) · 个人维护 · 中文 README
 
 **让 AI 助手对 A 股做缠论结构分析与买卖点判定的技能包**
 

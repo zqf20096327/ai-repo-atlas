@@ -1,6 +1,6 @@
 # tuff-app/TUFF
 
-⭐ 89 · Swift · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
+⭐ 89 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tuff-app/TUFF) · [官网](https://tuff-app.github.io/) · 个人维护
 
 **在 Apple Silicon Mac 上本地运行大模型的桌面应用**
 

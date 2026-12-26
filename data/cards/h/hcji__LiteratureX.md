@@ -1,6 +1,6 @@
 # hcji/LiteratureX
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/hcji/LiteratureX) · [官网](https://hcji.github.io/LiteratureX/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **面向科研人员的本地优先 AI 文献工作台：RSS 发现+文献库+PDF 阅读+LLM 分类**
 
@@ -11,7 +11,7 @@ Electron 桌面应用，将期刊 RSS 订阅发现、文献库管理（BibTeX/RI
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

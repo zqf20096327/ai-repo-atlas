@@ -1,6 +1,6 @@
 # nocobase/NocoCRM
 
-⭐ 39 · TypeScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/nocobase/NocoCRM) · [官网](https://www.nocobase.com/solution-crm) · 组织维护 · 中文 README
+⭐ 40 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nocobase/NocoCRM) · [官网](https://www.nocobase.com/solution-crm) · 组织维护 · 中文 README
 
 **基于 NocoBase 的开源 B2B 销售 CRM，带 7 个销售 Agent**
 

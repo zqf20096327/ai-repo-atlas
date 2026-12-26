@@ -1,10 +1,10 @@
 # yagobski/agentleak
 
-⭐ 412 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
+⭐ 412 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yagobski/agentleak) · [官网](https://www.agentleak.org) · 个人维护
 
-**面向 LLM agent 开发者的隐私泄露审计工具：扫描八类通道并给出可复现风险评分**
+**面向 LLM agent 的本地隐私泄漏测试 SDK/CLI/MCP 工具**
 
-以 Python SDK、CLI、GitHub Action 和 MCP 工具形式提供的 agent 隐私测试库：将 agent 执行轨迹归一化为八类通道（工具调用、共享内存、agent 间消息、日志、生成文件等），检测 PII、密钥、医疗、财务等九类敏感数据，输出掩码报告、泄露路径与基于 GDPR Art. 9 和 Québec Law 25 的 AgentRisk 风险指数。核心在本地运行、无需 LLM 与网络调用，支持 pytest 标记、SARIF 与 PR 评论的 CI 门禁。
+AgentLeak 对 agent 执行轨迹做逐通道审计：检查工具调用、共享内存、agent 间消息、日志、生成文件、用户输入与最终回答共 8 个通道，识别其中泄漏的个人信息与密钥，输出确定性 AgentRisk 风险指数、脱敏发现、泄漏路径与合规控制映射。核心在本地运行、不调用 LLM、无遥测。提供 Python SDK、pytest 插件、GitHub Action/SARIF CI 门禁、运行时代理网关与本地 Web 平台，另可通过 MCP 工具供编码 agent 自检。要求 Python 3.10+。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 八类执行通道逐一审计，识别答案干净但内部通道泄露的情况
-- AgentRisk 风险指数闭式计算、确定性可复现
-- 491 个内置场景与 6 个场景包，62 个红队插件 ID
-- agentleak.proxy 运行时网关可在工具调用发出前允许/脱敏/阻断
+- 8 个执行通道的泄漏检测与确定性 AgentRisk 评分（0-1，可复现）
+- 491 个内置场景与 6 个场景包，62 个红队插件覆盖 46 类攻击
+- 支持 Base64/hex/ROT13 等编码及跨消息拆分泄漏的测量
+- pytest 标记、GitHub Action、SARIF、PR 评论的 CI 门禁与 `agentleak proxy` 运行时网关
 
 ## 适用场景
 
-- 在 CI 中为 agent 项目设置隐私泄露门禁
-- 审计自研 agent 工具调用与共享内存中的数据外泄
+- 在 CI 中设置隐私阈值门禁，拦截泄漏 agent 的发布
+- 审计多 agent 系统中内部通道的数据外泄路径
 - 让编码 agent 通过 MCP 工具自测并修复隐私问题
-- 用静态扫描排查代码中的泄露路径
+- 对接 LangChain/CrewAI/OpenTelemetry 等已有 agent 或追踪栈做本地分析
 
 ## 场景标签
 
-`模型评测` `网络安全` `代码审查` · 领域:编码与开发
+`模型评测` `网络安全` `LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c0416d343ceb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `34078f3ecde6` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # gyunggyung/AGI-Papers
 
-⭐ 426 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/gyunggyung/AGI-Papers) · [官网](https://www.linkedin.com/in/kiwoong-yeom/) · 个人维护
+⭐ 427 · MIT · 推送 2026-11-06 · [GitHub](https://github.com/gyunggyung/AGI-Papers) · [官网](https://www.linkedin.com/in/kiwoong-yeom/) · 个人维护
 
 **面向 AI 研究者与学习者的 AGI 方向论文/评论归档清单**
 

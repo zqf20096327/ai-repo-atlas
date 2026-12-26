@@ -1,10 +1,10 @@
 # cporter202/agentic-ai-apis
 
-⭐ 872 · JavaScript · 推送 2026-12-24 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
+⭐ 872 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/cporter202/agentic-ai-apis) · 个人维护
 
-**构建自主 AI Agent 的 API 目录清单（Agents/AI 模型/MCP 三类）**
+**自主 AI Agent 构建 API 目录：Agent/AI模型/MCP三类**
 
-一个按类目组织的 API 目录仓库，面向构建自主系统、copilot、工具型助手与 MCP 工作流的开发者，分三类收录条目：Agents（执行/编排/自主任务）、AI Models（推理/生成/抽取）、MCP Servers（连接工具与数据）。条目以名称与描述呈现，点击进入 provider 页查看实现、定价与文档；由 GitHub Actions 每日从 Apify 上游目录同步生成，链接保留上游的联盟跟踪参数。注意：README 中条目计数显示为 0，与描述声称的 2,036 不符，可能为同步或生成异常。
+围绕自主 AI 系统构建的 API 目录仓库，按 Agents、AI Models、MCP Servers 三个类别组织条目，各类别有独立子目录 README，收录 API 名称、描述与供应商页面链接（含定价与文档）。提供选型流程：选层级、浏览分类、跳转供应商页。通过 GitHub Actions 工作流每日同步上游 Apify 目录，仅在上游数据变化时提交；API 链接保留上游数据的联盟推广追踪参数。README 当前各分类计数显示为 0。
 
 ## 筛选速览
 
@@ -20,16 +20,15 @@
 
 ## 能力要点
 
-- 按 Agents / AI Models / MCP Servers 三类组织 API 条目
-- GitHub Actions 每日同步 Apify 目录，仅在上游变化时提交
-- 使用流程为选类目、浏览条目、进入 provider 页查看实现与定价
-- 范围限定三类，仓库结构中已移除其他类目
+- 按 Agents/AI Models/MCP Servers 三类组织的 API 目录
+- GitHub Actions 每日自动同步上游 Apify 目录
+- API 链接保留联盟推广追踪参数
 
 ## 适用场景
 
-- 为自主 Agent 项目挑选执行/编排类 API
-- 查找可接入助手的 MCP Server 工具集成
-- 快速筛选 AI 模型类服务构建 shortlist
+- 为自主 Agent 项目查找可接入的 API
+- 为助手应用寻找 MCP 服务器集成
+- 快速建立 Agent 基础设施候选清单
 
 ## 场景标签
 
@@ -38,7 +37,7 @@
 ## 证据(README 行号)
 
 > L20: > The ultimate collection of APIs for building autonomous AI agents - **0 production-ready APIs** across **Agents**
-> L111: - **Agents** for execution, orchestration, planning, and autonomous workflows
+> L27: |Categories|3|
 > L121: - A GitHub Actions workflow now syncs the Apify catalog daily and commits only when upstream data actually changes
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `beff5103f26d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f5313cdd98b3` · [字段定义](../../DATASET.md)*

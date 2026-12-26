@@ -1,10 +1,10 @@
 # Thysrael/Horizon
 
-⭐ 17,840 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
+⭐ 19,318 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Thysrael/Horizon) · [官网](https://www.horizon1123.top) · 个人维护 · 中文 README
 
-**AI 新闻雷达：聚合多源信息生成每日中英文简报**
+**个人 AI 新闻雷达：聚合多源信息生成中英每日简报**
 
-个人资讯聚合流水线：从 Hacker News、RSS、Reddit、Telegram、X、GitHub、OpenBB、GDELT、Google News 等来源抓取内容，经 AI 评分（0–10 规则打分）、阈值过滤、话题去重与配额平衡后，按 Processing Profiles 定义的编辑规则富化为本地化简报，可发布到 GitHub Pages 或推送至邮件、飞书、钉钉、Slack、Discord、微信等渠道。支持 MCP 供 AI 助手调用各阶段，也可通过 Node.js 安装的 Agent Skill 交由助手配置运行。
+Python 编写的新闻聚合与简报生成流水线：从 RSS、Hacker News、Reddit、Telegram、X、GitHub、Google News 等 10 类来源抓取内容，经 0-10 评分、阈值过滤、话题去重与配额平衡，再按可自定义的 Processing Profiles（Markdown 提示词）生成本地化简报。支持通过 CLI 运行、AI 助手经 MCP 调用各阶段，或安装为 Claude Code/Codex/OpenCode/OpenClaw 的 Agent Skill。输出推送至 Markdown 归档、GitHub Pages、邮件、微信及飞书/钉钉等 webhook。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 9 类来源聚合 + profile 驱动的评分/去重/配额流水线
-- 内置 tech-news、tech-blog、finance-news 等 5 种编辑 profile，复制 Markdown 文件即可自定义
-- 多渠道投递：GitHub Pages、SMTP/IMAP 邮件订阅、飞书/Lark、钉钉、Slack、Discord、微信 iLink Bot
-- 支持 CLI 全流程运行，或经 MCP 在 AI 助手中调用单阶段
+- 10 类信息源聚合，含 RSS/Atom 全文提取
+- Profile 机制：每类内容独立评分细则与输出结构
+- 多渠道投递：GitHub Pages、邮件订阅、微信、飞书/钉钉/Slack webhook
+- MCP 工具与 Agent Skill 两种 AI 助手接入方式
 
 ## 适用场景
 
-- 每天自动收到按自己兴趣筛选的中英文新闻简报
-- 把技术资讯推送到飞书/微信群供订阅阅读
-- 用 AI 助手帮自己配置订阅源和自定义 profile
-- 通过 GitHub Actions 定时生成并发布简报站点
+- 把分散的 RSS、Hacker News、Reddit 关注聚合为每日简报
+- 为技术资讯、工程博客、财经新闻分别定制阅读口径
+- 通过微信或邮件定时收到中英文个性化摘要
 
 ## 场景标签
 
-`网页抓取` · 领域:效率与自动化
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L56: Good reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, fil
-> L85: **Profiles define editorial treatment; `config.json` holds your personal preferences.** Each collected item routes 
-> L141: The interactive wizard asks about your interests (e.g. `"LLM inference"`, `"嵌入式"`, `"web security"`) and generates
+> L30: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达
+> L91: **Profiles define editorial treatment; `config.json` holds your personal preferences.** Each collected item routes 
+> L66: - **📡 Bring Your Sources Together** — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and mor
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `217bea7c3ce4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `146531b260e8` · [字段定义](../../DATASET.md)*

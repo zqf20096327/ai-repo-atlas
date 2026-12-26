@@ -1,10 +1,10 @@
 # apoorvdarshan/fud-ai
 
-⭐ 617 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 组织维护
+⭐ 621 · Kotlin · MIT · 推送 2026-12-26 · [GitHub](https://github.com/apoorvdarshan/fud-ai) · [官网](https://fud-ai.app) · 个人维护
 
-**iOS/Android 开源卡路里追踪 App：拍照/语音记录饮食与运动**
+**本地优先的开源 AI 卡路里与健身记录应用，多平台**
 
-面向 iPhone、iPad 与 Android 用户的开源卡路里与营养追踪应用，支持语音、拍照、条码扫描、文本或手动录入饮食，保存前可人工核对 AI 估算值，并追踪宏量营养素、水分、体重与训练。AI 访问采用 Bring Your Own Key 模式：在设备上配置 18 家服务商的密钥或本机模型，可设备用模型，也可订阅可选的 Hosted Plus/Pro。核心追踪无需账号、无云同步、无广告；饮食质量评分与健康年龄在手机本地计算。
+一个免费开源的卡路里与锻炼追踪应用，覆盖 iPhone/iPad、Android、Mac、Windows、浏览器与终端。用户通过语音、拍照、扫码或文字记录饮食，AI 估算克数与营养值，用户核对后写入日记；内置教练问答、体重趋势预测、877 个动作的锻炼日记。隐私本地优先，无账号无广告，支持自带 18 家模型密钥或本地模型，MIT 许可，支持 19 种语言。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 语音/拍照/条码/文本多方式记录饮食，保存前人工核对
-- BYOK 接入 18 家服务商或本机模型，支持多个备用模型自动切换
-- AI Coach 多轮对话查询个人饮食、体重、训练与饮水数据
-- 与 Apple Health / Health Connect 同步，支持 Siri 快捷指令
+- 语音/照片/条码/文字四种方式记录饮食，AI 估算后由用户核对确认
+- 自带密钥：18 家服务商可选，支持手机端本地模型与备份模型链
+- 覆盖手机、桌面、Watch、浏览器与终端的同一日记
+- 提供 19 种语言、HealthKit/Health Connect 集成与可选 USDA 数据
 
 ## 适用场景
 
-- 拍照或说话记录每餐并核对卡路里后写入日记
-- 用自己的 API 密钥让 AI 估算营养而非手动查表
-- 追踪体重趋势、宏量营养素与 877 个动作库的训练记录
+- 拍照或语音记录三餐并跟踪卡路里与宏量营养
+- 自带 API 密钥让 AI 教练基于日记回答饮食与训练问题
+- 在终端或桌面端同步管理手机上的饮食日记
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L22: Open-source calorie and nutrition tracker for iPhone, iPad, and Android. Log food by voice, photo, barcode, text, o
-> L44:  Talk to log meals, scan food and ask about your day, with an Undo for every change. Runs on Plus or Pro, or your o
-> L98:  Use any of 18 providers with your own key, or a model on your phone. Add backups, and see the free options.
+> L5:  A free, open-source calorie tracker for iPhone, Android, Mac and Windows.
+> L136:  Use any of 18 providers with your own key, or a model on your phone. Add backups, and see the free options.
+> L234: - **AI Access** — free Bring Your Own Key: pick provider, model, custom instructions, and speech language directly
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17679f2c9d2c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4459c685f724` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # li4nee/Ailoom
 
-⭐ 6 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/li4nee/Ailoom) · [官网](https://li4nee.github.io/Ailoom/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **自托管 AI 客服系统：知识库问答、人工接管与共享收件箱**
 
@@ -11,7 +11,7 @@ AiLoom 是一个自托管的 AI 客户支持平台，将知识索引检索（Pos
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

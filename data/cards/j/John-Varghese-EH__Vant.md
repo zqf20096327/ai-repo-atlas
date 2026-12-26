@@ -1,6 +1,6 @@
 # John-Varghese-EH/Vant
 
-⭐ 105 · Rust · GPL-3.0 · 推送 2026-12-04 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
+⭐ 112 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/John-Varghese-EH/Vant) · 个人维护
 
 **把家用 GPU 电脑变成笔记本可远程接入的私有推理服务器**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | GPL-3.0 |
+| 许可风险 | `viral` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

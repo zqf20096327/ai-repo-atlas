@@ -1,6 +1,6 @@
 # nathan237/TrustOS
 
-⭐ 49 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/nathan237/TrustOS) · 个人维护
+⭐ 50 · Rust · Apache-2.0 · 推送 2026-08-01 · [GitHub](https://github.com/nathan237/TrustOS) · 个人维护
 
 **单人开发的纯 Rust 裸机操作系统，带硬件诊断与内核音频**
 

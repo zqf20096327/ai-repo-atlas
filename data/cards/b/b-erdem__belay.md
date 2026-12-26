@@ -1,6 +1,6 @@
 # b-erdem/belay
 
-⭐ 17 · Elixir · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/b-erdem/belay) · 个人维护
+⭐ 18 · Elixir · Apache-2.0 · 推送 2026-08-18 · [GitHub](https://github.com/b-erdem/belay) · 个人维护
 
 **基于 Postgres 的 Elixir 持久化任务引擎：步骤级重试续跑**
 

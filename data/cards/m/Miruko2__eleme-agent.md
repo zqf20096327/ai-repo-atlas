@@ -1,6 +1,6 @@
 # Miruko2/eleme-agent
 
-⭐ 11 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Miruko2/eleme-agent) · [官网](https://miruko2.github.io/eleme-agent/) · 个人维护 · 中文 README
+⭐ 11 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Miruko2/eleme-agent) · [官网](https://miruko2.github.io/eleme-agent/) · 个人维护 · 中文 README
 
 **本地 MCP Agent 点外卖助手与桌面实时送餐看板**
 

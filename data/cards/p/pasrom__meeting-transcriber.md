@@ -1,6 +1,6 @@
 # pasrom/meeting-transcriber
 
-⭐ 299 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
+⭐ 299 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pasrom/meeting-transcriber) · [官网](https://meetingtranscriber.app) · 个人维护
 
 **macOS 本地会议转写器：自动录制会议并在设备上转写分讲者**
 

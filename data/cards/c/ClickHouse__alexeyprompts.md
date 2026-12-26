@@ -1,6 +1,6 @@
 # ClickHouse/alexeyprompts
 
-⭐ 30 · HTML · NOASSERTION · 推送 2026-10-01 · [GitHub](https://github.com/ClickHouse/alexeyprompts) · [官网](https://clickhouse.com/blog/agentic-coding) · 组织维护
+⭐ 30 · HTML · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ClickHouse/alexeyprompts) · [官网](https://clickhouse.com/blog/agentic-coding) · 组织维护
 
 **用 ClickHouse 后端查看 Claude Code 会话历史的查看器**
 

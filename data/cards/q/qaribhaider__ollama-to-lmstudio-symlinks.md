@@ -1,6 +1,6 @@
 # qaribhaider/ollama-to-lmstudio-symlinks
 
-⭐ 201 · Go · MIT · 推送 2026-12-19 · [GitHub](https://github.com/qaribhaider/ollama-to-lmstudio-symlinks) · 个人维护
+⭐ 202 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/qaribhaider/ollama-to-lmstudio-symlinks) · 个人维护
 
 **让 Ollama 与 LM Studio 通过符号链接共享模型、省磁盘的工具**
 

@@ -1,6 +1,6 @@
 # google/cameratrapai
 
-⭐ 602 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
+⭐ 602 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/google/cameratrapai) · 组织维护
 
 **为保护区研究者分类红外相机图像中的野生动物物种**
 

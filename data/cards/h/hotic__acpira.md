@@ -1,6 +1,6 @@
 # hotic/acpira
 
-⭐ 31 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
 
 **编程 agent 的原生工作台：统一运行多种 coding agent 与内置 agent**
 

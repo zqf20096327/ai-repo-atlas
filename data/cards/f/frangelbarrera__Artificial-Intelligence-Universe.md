@@ -1,6 +1,6 @@
 # frangelbarrera/Artificial-Intelligence-Universe
 
-⭐ 44 · MIT · 推送 2026-12-05 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
+⭐ 44 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
 
 **面向开发者的 AI 工具/模型/MCP 资源策展目录**
 

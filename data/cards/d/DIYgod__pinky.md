@@ -1,6 +1,6 @@
 # DIYgod/pinky
 
-⭐ 3,651 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
+⭐ 3,660 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DIYgod/pinky) · 个人维护 · 中文 README
 
 **让 AI 代理在人工审批下操作 iPhone/Android 手机**
 

@@ -1,6 +1,6 @@
 # kornkutan/groq4j
 
-⭐ 13 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kornkutan/groq4j) · [官网](https://github.com/kornkutan/groq4j/releases) · 个人维护
+⭐ 14 · Java · MIT · 推送 2026-11-26 · [GitHub](https://github.com/kornkutan/groq4j) · [官网](https://github.com/kornkutan/groq4j/releases) · 个人维护
 
 **Java 开发者接入 GroqCloud API 的零依赖客户端库**
 

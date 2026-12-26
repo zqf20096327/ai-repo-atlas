@@ -1,6 +1,6 @@
 # dingguoliang8-eng/TalkAlive
 
-⭐ 12 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · [官网](https://dingguoliang8-eng.github.io/TalkAlive/) · 个人维护 · 中文 README
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dingguoliang8-eng/TalkAlive) · [官网](https://dingguoliang8-eng.github.io/TalkAlive/) · 个人维护 · 中文 README
 
 **面向开发者的实时 WebRTC 数字人运行时，实现口型同步与情绪编排**
 
@@ -11,7 +11,7 @@ Apache-2.0 许可的模块化实时交互数字人引擎，解耦低延迟 WebRT
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

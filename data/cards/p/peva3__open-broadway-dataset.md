@@ -1,6 +1,6 @@
 # peva3/open-broadway-dataset
 
-⭐ 3 · Python · MIT · 推送 2026-12-07 · [GitHub](https://github.com/peva3/open-broadway-dataset) · [官网](https://peva3.github.io/open-broadway-dataset/) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/peva3/open-broadway-dataset) · [官网](https://peva3.github.io/open-broadway-dataset/) · 个人维护
 
 **1927年以来百老汇全部剧目的开源结构化历史数据集**
 

@@ -1,6 +1,6 @@
 # kotobarsik/openchamber-ru-installer
 
-⭐ 20 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/kotobarsik/openchamber-ru-installer) · 个人维护
+⭐ 21 · TypeScript · 推送 2026-12-05 · [GitHub](https://github.com/kotobarsik/openchamber-ru-installer) · 个人维护
 
 **为 OpenChamber 桌面版安装俄语界面翻译的 Windows 安装器**
 

@@ -1,6 +1,6 @@
 # borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines
 
-⭐ 23 · 推送 2026-12-22 · [GitHub](https://github.com/borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 24 · 推送 2026-12-22 · [GitHub](https://github.com/borchertnad-creator/coregold-usdt-vcc-deep-dive-card-bin-rules-avoid-declines) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教用户按 BIN 卡段在 CoreGold 选美区虚拟卡开卡教程**
 

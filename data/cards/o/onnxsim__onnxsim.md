@@ -1,6 +1,6 @@
 # onnxsim/onnxsim
 
-⭐ 4,423 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/onnxsim/onnxsim) · [官网](https://onnxsim.github.io/onnxsim/) · 个人维护
+⭐ 4,423 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/onnxsim/onnxsim) · [官网](https://onnxsim.github.io/onnxsim/) · 个人维护
 
 **面向部署者的 ONNX 模型简化工具：常量折叠与图优化**
 

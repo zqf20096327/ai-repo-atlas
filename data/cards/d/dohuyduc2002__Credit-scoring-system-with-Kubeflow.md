@@ -1,6 +1,6 @@
 # dohuyduc2002/Credit-scoring-system-with-Kubeflow
 
-⭐ 28 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/dohuyduc2002/Credit-scoring-system-with-Kubeflow) · 个人维护
+⭐ 28 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/dohuyduc2002/Credit-scoring-system-with-Kubeflow) · 个人维护
 
 **基于 Kubeflow 的信贷评分端到端 MLOps 平台（GCP/Azure）**
 

@@ -1,6 +1,6 @@
 # edgehero/pi-dispatch
 
-⭐ 206 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
+⭐ 206 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/edgehero/pi-dispatch) · 组织维护
 
 **自托管控制面：在自有基础设施上批量运行编码代理**
 

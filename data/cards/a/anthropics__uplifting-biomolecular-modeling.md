@@ -1,6 +1,6 @@
 # anthropics/uplifting-biomolecular-modeling
 
-⭐ 430 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/uplifting-biomolecular-modeling) · 组织维护
+⭐ 431 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/anthropics/uplifting-biomolecular-modeling) · 组织维护
 
 **为科研人员提供 30+ 加速版生物分子开源模型的优化实现库**
 

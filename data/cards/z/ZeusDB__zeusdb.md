@@ -1,6 +1,6 @@
 # ZeusDB/zeusdb
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ZeusDB/zeusdb) · [官网](https://docs.zeusdb.com) · 组织维护
+⭐ 10 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ZeusDB/zeusdb) · [官网](https://docs.zeusdb.com) · 组织维护
 
 **面向 RAG 与相似度检索的高性能向量数据库**
 

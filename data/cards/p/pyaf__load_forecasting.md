@@ -1,6 +1,6 @@
 # pyaf/load_forecasting
 
-⭐ 652 · Jupyter Notebook · MIT · 推送 2026-03-25 · [GitHub](https://github.com/pyaf/load_forecasting) · 组织维护
+⭐ 651 · Jupyter Notebook · MIT · 推送 2026-03-25 · [GitHub](https://github.com/pyaf/load_forecasting) · 组织维护
 
 **德里短期电力负荷预测本科项目：ARIMA/RNN/LSTM 等多模型对比**
 

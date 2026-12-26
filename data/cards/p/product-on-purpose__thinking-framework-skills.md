@@ -1,6 +1,6 @@
 # product-on-purpose/thinking-framework-skills
 
-⭐ 34 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 个人维护
+⭐ 34 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 个人维护
 
 **面向 AI agent 的证据分级思维方法技能库**
 

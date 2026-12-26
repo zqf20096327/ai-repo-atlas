@@ -1,6 +1,6 @@
 # MaliosDark/Sablina-Tamagotchi-ESP32
 
-⭐ 30 · C · GPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
+⭐ 30 · C · GPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/MaliosDark/Sablina-Tamagotchi-ESP32) · [官网](https://sablina.opensable.com) · 个人维护
 
 **ESP32-S3 电子宠物兼 WiFi 安全审计工具，含浏览器模拟器**
 

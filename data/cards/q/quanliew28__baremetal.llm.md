@@ -1,6 +1,6 @@
 # quanliew28/baremetal.llm
 
-⭐ 246 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
+⭐ 253 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/quanliew28/baremetal.llm) · 个人维护
 
 **在无操作系统的手机上直接运行 LLM 推理的 Rust 内核**
 

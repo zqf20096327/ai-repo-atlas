@@ -1,6 +1,6 @@
 # Lelu-ai/lelu
 
-⭐ 113 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
+⭐ 115 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Lelu-ai/lelu) · [官网](https://lelu-ai.com/) · 组织维护
 
 **为 AI agent 的 MCP 工具调用提供策略拦截、人工审批与审计**
 

@@ -1,6 +1,6 @@
 # 0p9b/TLDR
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
+⭐ 23 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/0p9b/TLDR) · [官网](https://0p9b.github.io/TLDR/) · 个人维护
 
 **给 43 种 AI 编码代理注入简洁回复规则的提示词工具**
 

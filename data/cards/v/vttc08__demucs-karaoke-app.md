@@ -1,6 +1,6 @@
 # vttc08/demucs-karaoke-app
 
-⭐ 36 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vttc08/demucs-karaoke-app) · [官网](https://vttc08.github.io/demucs-karaoke-app) · 个人维护 · 中文 README
+⭐ 37 · Python · 推送 2026-12-18 · [GitHub](https://github.com/vttc08/demucs-karaoke-app) · [官网](https://vttc08.github.io/demucs-karaoke-app) · 个人维护 · 中文 README
 
 **自托管家庭卡拉OK应用：本地分离人声并生成逐字对齐歌词**
 

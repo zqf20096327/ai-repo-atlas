@@ -1,6 +1,6 @@
 # ethanplusai/tempu
 
-⭐ 190 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
+⭐ 196 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ethanplusai/tempu) · [官网](https://www.tempu.app) · 个人维护
 
 **macOS 开源 DAW：用编程 Agent 编曲的多轨编辑器**
 

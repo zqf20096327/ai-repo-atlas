@@ -1,6 +1,6 @@
 # future-agi/traceAI
 
-⭐ 277 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
+⭐ 279 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/future-agi/traceAI) · [官网](https://app.futureagi.com) · 组织维护
 
 **面向 AI 应用的 OpenTelemetry 链路追踪框架**
 

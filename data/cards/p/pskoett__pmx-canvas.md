@@ -1,6 +1,6 @@
 # pskoett/pmx-canvas
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pskoett/pmx-canvas) · [官网](https://www.npmjs.com/package/pmx-canvas) · 个人维护
 
 **人机共用画布：与 AI 代理共同收集证据、策展上下文**
 

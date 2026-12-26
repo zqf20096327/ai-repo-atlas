@@ -1,6 +1,6 @@
 # zamansheikh/smolflock
 
-⭐ 21 · Dart · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
+⭐ 20 · Dart · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/zamansheikh/smolflock) · [官网](https://smolflock.zamansheikh.com) · 个人维护
 
 **把手机与电脑组成 P2P 集群，本地私有运行小模型**
 

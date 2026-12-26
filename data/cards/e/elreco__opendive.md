@@ -1,6 +1,6 @@
 # elreco/opendive
 
-⭐ 157 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
+⭐ 167 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/elreco/opendive) · [官网](https://elreco.github.io/opendive/) · 个人维护
 
 **开源桌面 agent：语音/文本控制 Windows/macOS/Linux 应用**
 

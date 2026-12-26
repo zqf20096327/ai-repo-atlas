@@ -1,6 +1,6 @@
 # agent-sh/agent-knowledge
 
-⭐ 12 · Shell · 推送 2026-10-31 · [GitHub](https://github.com/agent-sh/agent-knowledge) · 组织维护
+⭐ 13 · Shell · 推送 2026-10-31 · [GitHub](https://github.com/agent-sh/agent-knowledge) · 组织维护
 
 **面向 AI Agent 开发的研究指南与 RAG 索引合集**
 

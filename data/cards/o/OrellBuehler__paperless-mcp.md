@@ -1,6 +1,6 @@
 # OrellBuehler/paperless-mcp
 
-⭐ 40 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
+⭐ 41 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OrellBuehler/paperless-mcp) · [官网](https://www.npmjs.com/package/@orellbuehler/paperless-mcp) · 个人维护
 
 **把 Paperless-ngx 文档管理接入 AI agent 的 MCP 服务器**
 

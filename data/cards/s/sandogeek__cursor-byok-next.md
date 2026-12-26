@@ -1,6 +1,6 @@
 # sandogeek/cursor-byok-next
 
-⭐ 30 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sandogeek/cursor-byok-next) · 个人维护 · 中文 README
+⭐ 31 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/sandogeek/cursor-byok-next) · 个人维护 · 中文 README
 
 **在 Grok Build（原 Cursor）编辑器中接入自有模型 API 的本地代理**
 

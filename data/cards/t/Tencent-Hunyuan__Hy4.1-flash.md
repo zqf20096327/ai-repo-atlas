@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy4.1-flash
 
-⭐ 63 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash) · 组织维护 · 中文 README
+⭐ 110 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Tencent-Hunyuan/Hy4.1-flash) · 组织维护 · 中文 README
 
 **腾讯开源多模态大模型：文本/图像输入、文本生成的本地与 API 推理**
 

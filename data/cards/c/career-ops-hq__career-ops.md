@@ -1,10 +1,10 @@
 # career-ops-hq/career-ops
 
-⭐ 90,619 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
+⭐ 90,809 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/career-ops-hq/career-ops) · [官网](https://career-ops.org) · 个人维护
 
-**求职者用的 AI 求职 agent：评分岗位、定制简历、备面试**
+**求职者的 AI 求职 agent：评分岗位、定制简历并草拟申请材料**
 
-面向求职者的命令行 AI 求职助手：粘贴职位后本地检查岗位是否仍在招、按用户真实 CV 打 1-5 分匹配度、生成 ATS 可读的定制简历与求职信 PDF、准备 STAR+R 面试故事并跟踪申请漏斗。系统只起草、从不自动提交申请或发邮件，用户按 Submit。首次运行时在对话中收集 CV 与偏好，无需手动配置；另提供可共享的公司招聘信息注册表（Map），搜索时只发送筛选条件不发送 CV。
+运行在用户已有 AI CLI 中的开源求职 agent：粘贴职位后检查岗位是否仍开放、按用户真实 CV 打 1-5 匹配分并建议弱匹配跳过（可覆盖），生成 ATS 友好 PDF 简历、求职信、申请邮件草稿与 STAR+R 面试准备材料，并跟踪申请漏斗与拒信模式。共享的 Map 汇聚数千公司数百万岗位，仅发送搜索过滤词，CV 不上传。代码不含自动提交与邮件发送功能，提交由用户手动完成。首次扫描需同意接入 Map；CV 会发送给用户所选的 AI 提供商。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 按 JD 与 CV 打 1-5 匹配分，低于 4.0 会提示不投
-- 生成 ATS 可读定制简历与求职信 PDF（HTML + Playwright 流水线）
-- human-in-the-loop：只起草，从不自动提交或发邮件
-- 拒绝模式与各 ATS 渠道通过率的模式分析脚本
+- 按 JD 逐条要求加权评分 CV 匹配度（1-5），低于 4.0/5 建议不投
+- 生成 ATS 可读的定制 PDF 简历与关键词对齐的求职信（HTML+Playwright 管线）
+- 共享 Map 提供数百万岗位，仅发送搜索过滤词，CV 不离开本机
+- 代码层面阻止自动提交与发信，PDF 数字须来自用户 CV 或文章摘要
 
 ## 适用场景
 
-- 投递前评估一个岗位是否值得花时间
-- 为每个 JD 定制 ATS 友好的简历和求职信
-- 复盘被拒记录并定位技能缺口
-- 准备行为面试的 STAR 故事库
+- 投递前验证岗位是否真实开放、是否值得投
+- 针对每个 JD 定制 ATS 友好简历和求职信
+- 准备行为面试问题并积累 STAR 故事库
+- 跟踪申请漏斗与拒信模式、识别重发岗位
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3:  The open-source AI job search agent.
-> L119: - **Not you?** It scores the role against your real CV and tells you to skip a weak fit. You can override it.
-> L131: - **Auto-submit an application.** It drafts the answer to every field; you review and click Submit. The script nev
+> L116: Paste a job. It tells you whether that night is worth it.
+> L164: |**A-H Evaluation**|Role summary, CV match (with how much each requirement matters for this posting, and whether t
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `8cb6a524aa8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db8f5649ccc7` · [字段定义](../../DATASET.md)*

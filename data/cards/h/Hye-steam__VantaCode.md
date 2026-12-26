@@ -1,6 +1,6 @@
 # Hye-steam/VantaCode
 
-⭐ 23 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Hye-steam/VantaCode) · [官网](https://hye-steam.github.io/VantaCode/) · 个人维护 · 中文 README
+⭐ 37 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Hye-steam/VantaCode) · [官网](https://hye-steam.github.io/VantaCode/) · 个人维护 · 中文 README
 
 **Android 上的 AI 编程 Agent：手机内完成写码、调试与构建**
 

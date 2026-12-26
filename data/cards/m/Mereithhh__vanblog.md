@@ -1,10 +1,10 @@
 # Mereithhh/vanblog
 
-⭐ 3,582 · TypeScript · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
+⭐ 3,583 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Mereithhh/vanblog) · [官网](https://vanblog.mereith.com) · 个人维护 · 中文 README
 
-**自托管的 AI 辅助博客与无头 CMS，支持对话管理博客**
+**自托管 AI-native 博客与 headless CMS，供个人建站写作**
 
-开源自托管博客平台与无头 CMS：提供 Markdown/富文本编辑、实时预览、修订历史、评论管理、图片处理（本地或 S3 兼容存储）、15 套主题与 12 个内置插件。AI 部分：编辑器内选中段落做缩短/翻译等改写并逐行对比、内置 VanBlog Agent 可查找文章、整理标签、管理评论（默认编辑前询问）、通过 MCP 接入外部客户端，公开文章提供 Markdown 版本与 /llms.txt 供 AI 工具读取。支持 DeepSeek、OpenAI、Anthropic 或本地 Ollama 模型，也可完全不用模型写作。Docker 单容器运行，支持 SQLite 或沿用 MongoDB。
+自托管博客与无头 CMS 系统：支持 Markdown/富文本编辑、实时预览、版本历史、评论管理、15 个主题与 12 个内置插件，可切换纯 headless 模式通过 API 对外提供文章。AI 相关机制包括编辑器内选中段落生成/翻译改写并逐行对比草稿、内置 VanBlog Agent（默认修改前询问）、通过 MCP 接入外部客户端（提供 50 个工具）、公开文章输出 Markdown 版本与 /llms.txt。新站点可用单 Docker 容器加 SQLite 运行，已有 MongoDB 站点可保留原数据库。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 编辑器内 AI 改写：逐行对比、接受或撤销
-- VanBlog Agent 对话式管理文章标签与评论，默认操作前询问
-- 内置 MCP 服务器提供 50 个工具，可接入 Claude Code/Cursor/Codex
-- 公开文章提供 Markdown 版本与 /llms.txt，兼容 WebMCP 检索
+- 编辑器内 AI 改写并逐行对比，支持接受与撤销
+- 内置 VanBlog Agent 管理文章标签与评论，修改前默认询问
+- 提供 MCP 服务端（50 个工具），可接入 Claude Code/Cursor/Codex
+- 公开文章提供 Markdown 版本、/llms.txt 与 WebMCP 搜索
 
 ## 适用场景
 
-- 搭建个人博客并用对话方式整理标签、管理评论
-- 把已有前端接成无头 CMS，通过 API 导出文章
-- 在写作时用 AI 对段落做改写并逐行审阅
-- 让外部 MCP 客户端把一组 commit 转成草稿
+- 自托管搭建个人博客并管理评论、主题与插件
+- 把已有前端接入为 headless CMS 内容源
+- 通过 AI 助手整理旧文章标签、审阅评论
+- 让兼容 AI 工具按 Markdown 与 llms.txt 读取站点文章
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L7:  An open-source, self-hosted AI-native blog and headless CMS.
-> L30: - **Edit in place.** Select a paragraph, shorten or translate it, then compare the changes line by line. Save your 
+> L31: - **Manage the blog in conversation.** Ask “Which posts still need tags?” Have the agent suggest tags for each one.
 > L35: Use DeepSeek, OpenAI, Anthropic or a local Ollama model. You can also write in Markdown or rich text without a mode
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `943f4ace1b46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `15fe74ae9eb7` · [字段定义](../../DATASET.md)*

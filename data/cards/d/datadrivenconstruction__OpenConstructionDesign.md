@@ -1,6 +1,6 @@
 # datadrivenconstruction/OpenConstructionDesign
 
-⭐ 305 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 个人维护
+⭐ 310 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/datadrivenconstruction/OpenConstructionDesign) · [官网](https://openconstructiondesign.com) · 个人维护
 
 **人机共用同一套工具的开源 CAD-BIM 编辑器，桌面/浏览器/CLI/MCP**
 

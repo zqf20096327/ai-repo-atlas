@@ -1,6 +1,6 @@
 # algorithmicsuperintelligence/optillm
 
-⭐ 4,374 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/algorithmicsuperintelligence/optillm) · [官网](https://huggingface.co/spaces/algorithmicsuperintelligence/OptiLLM) · 组织维护
+⭐ 4,376 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/algorithmicsuperintelligence/optillm) · [官网](https://huggingface.co/spaces/algorithmicsuperintelligence/OptiLLM) · 组织维护
 
 **LLM 推理优化代理：免训练提升推理准确率**
 

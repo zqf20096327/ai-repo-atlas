@@ -1,6 +1,6 @@
 # agent360dev/browser-mcp
 
-⭐ 73 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 个人维护
+⭐ 73 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/agent360dev/browser-mcp) · [官网](https://browsermcp.dev) · 个人维护
 
 **让 AI agent 操作你已登录的 Chrome 并可中途向你请求 2FA 的 MCP 服务器**
 

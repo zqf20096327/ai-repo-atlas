@@ -1,10 +1,10 @@
 # KKKKhazix/khazix-skills
 
-⭐ 24,671 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/KKKKhazix/khazix-skills) · 个人维护 · 中文 README
+⭐ 24,706 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KKKKhazix/khazix-skills) · 个人维护 · 中文 README
 
-**七个可直接装进 Claude Code 等 Agent 的开源 AI Skill 合集**
+**个人开源的七个 Agent Skills 合集，装进 Claude Code 等 Agent 使用**
 
-数字生命卡兹克开源的七个 Agent Skill（结构化指令集，遵循 Agent Skills 开放标准），覆盖多模型协作（agent-cast 可调用本机 15 个 CLI 工具）、长程目标拆解、跨平台磁盘清理（三色分级）、AI 资讯查询（免 API Key）、文档/记忆对齐审计、竞品研究报告生成与个人风格写作。支持 Claude Code 插件市场或 Codex 插件方式一键安装，也可手动放入 skills 目录；被 40+ 支持该标准的 Agent 加载。限制：纯网页聊天不可用，需文件读写与上网权限。
+数字生命卡兹克开源的 AI Skill 合集，包含七个遵循 Agent Skills 开放标准的结构化指令集：agent-cast（调用本机其他模型协作）、leader（目标定义）、storage-analyzer（磁盘清理报告）、aihot（AI 资讯查询）、neat-freak（项目文档/记忆对齐）、hv-analysis（研究报告生成）、khazix-writer（公众号风格写作）。可手动复制到 skills 目录，或通过 Claude Code / Codex 的 plugin 机制安装。多数 Skill 需要 Agent 具备读写文件与联网权限，其中 agent-cast 另需 Python 3.9+。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@
 
 ## 能力要点
 
-- 遵循 Agent Skills 开放标准，兼容 Claude Code、Codex、Cursor 等 40+ Agent
-- agent-cast 内置 15 个本机 CLI 工具自动识别，含 ACP 协议接入
-- storage-analyzer 三色分级清理，全程只读扫描，网页服务闲置自动退出
-- 七个 Skill 可打包为单个插件，经三端（Ubuntu/macOS/Windows）自动化测试
+- 七个遵循 Agent Skills 开放标准的 Skill，兼容 40+ 支持该标准的 Agent
+- agent-cast 内置 15 个命令行工具自动识别，支持 ACP 协议接入
+- storage-analyzer 三色分级只读扫描，网页端二次确认删除
+- Claude Code 与 Codex 均提供插件市场安装与更新命令
 
 ## 适用场景
 
-- 让编程助手调用本机其他模型协作出方案、审代码
-- 一句指令扫描并清理 Mac/Windows/Linux 磁盘垃圾
-- 生成带编号出处的产品/公司深度研究报告
-- 任务收尾时自动对齐项目文档、CLAUDE.md 与 Agent 记忆
+- 让主 Agent 调用本机其他 AI 工具交叉出方案、审改动
+- 一句话扫描整机磁盘并按三色分级清理
+- 自动对齐项目文档、CLAUDE.md 与 Agent 记忆
+- 用指定口吻生成公众号长文或调研报告
 
 ## 场景标签
 
-`编码 Agent` `AI 写作` `科研工具` · 领域:编码与开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L17: 这里的每个 Skill 都是 Agent 能直接加载的结构化指令集，遵循 Agent Skills 开放标准。Claude Code、Codex、Qoder、Kimi Code、iFlow、CodeBuddy、Cursor 等 4
 > L41: 装的时候把整个 Skill 文件夹一起放进去，别只复制单个 `SKILL.md`——里面还带着配套脚本和参考资料，光看文字干不了活。另外，扫硬盘、联网调研、生成文件这些能力都需要 Agent 有读写文件和上网权限，纯网页聊天框用不
+> L23: |🎭 **agent-cast（多模型协作）**|让你正在用的 AI 助手，随时叫电脑上装的其他 AI 过来一起出方案、看方案、干活、审改动|详细说明|
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `bd4af0a636c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `415025944786` · [字段定义](../../DATASET.md)*

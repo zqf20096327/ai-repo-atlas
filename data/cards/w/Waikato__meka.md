@@ -1,6 +1,6 @@
 # Waikato/meka
 
-⭐ 208 · Java · GPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/Waikato/meka) · [官网](http://waikato.github.io/meka/) · 组织维护
+⭐ 207 · Java · GPL-3.0 · 推送 2026-07-17 · [GitHub](https://github.com/Waikato/meka) · [官网](http://waikato.github.io/meka/) · 组织维护
 
 **基于 Weka 的多标签学习与评测开源实现**
 

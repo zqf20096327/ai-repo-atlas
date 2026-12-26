@@ -1,6 +1,6 @@
 # runzhliu/deepseek-harness-docker
 
-⭐ 227 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
+⭐ 226 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runzhliu/deepseek-harness-docker) · 个人维护 · 中文 README
 
 **将 DeepSeek Harness (DSH) 封装为 Docker/K8s 可部署运行环境**
 

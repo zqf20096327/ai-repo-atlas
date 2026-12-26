@@ -1,6 +1,6 @@
 # ultralytics/yolov8
 
-⭐ 89 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov8) · [官网](https://platform.ultralytics.com/ultralytics/yolov8) · 组织维护
+⭐ 90 · AGPL-3.0 · 推送 2026-12-17 · [GitHub](https://github.com/ultralytics/yolov8) · [官网](https://platform.ultralytics.com/ultralytics/yolov8) · 组织维护
 
 **面向计算机视觉开发者的目标检测等六任务模型入口页**
 

@@ -1,6 +1,6 @@
 # zai-org/GLM-5
 
-⭐ 7,557 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zai-org/GLM-5) · [官网](https://z.ai/blog/glm-5.4) · 组织维护 · 中文 README
+⭐ 7,559 · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/zai-org/GLM-5) · [官网](https://z.ai/blog/glm-5.4) · 组织维护 · 中文 README
 
 **GLM-5 系列开源模型家族：面向代码与长程 agentic 任务**
 

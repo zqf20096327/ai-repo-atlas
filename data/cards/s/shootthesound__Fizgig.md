@@ -1,6 +1,6 @@
 # shootthesound/Fizgig
 
-⭐ 917 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
+⭐ 916 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/shootthesound/Fizgig) · 个人维护
 
 **消费级 GPU 上的 LoRA 训练与微调工作室，支持图像/视频/音乐模型**
 

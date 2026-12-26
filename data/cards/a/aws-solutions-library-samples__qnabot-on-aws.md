@@ -1,6 +1,6 @@
 # aws-solutions-library-samples/qnabot-on-aws
 
-⭐ 450 · JavaScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/aws-solutions-library-samples/qnabot-on-aws) · [官网](https://aws.amazon.com/solutions/implementations/aws-qnabot) · 组织维护
+⭐ 449 · JavaScript · Apache-2.0 · 推送 2026-11-13 · [GitHub](https://github.com/aws-solutions-library-samples/qnabot-on-aws) · [官网](https://aws.amazon.com/solutions/implementations/aws-qnabot) · 组织维护
 
 **AWS 上的多渠道多语言问答聊天机器人部署方案**
 

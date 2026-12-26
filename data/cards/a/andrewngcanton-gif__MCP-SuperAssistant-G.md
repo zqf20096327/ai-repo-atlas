@@ -1,6 +1,6 @@
 # andrewngcanton-gif/MCP-SuperAssistant-G
 
-⭐ 1,075 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
+⭐ 1,084 · TypeScript · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G) · 个人维护 · 中文 README
 
 **Chrome 扩展：把 Gemini Web/AI Studio 订阅接入本地 MCP 编码代理**
 

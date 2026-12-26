@@ -1,6 +1,6 @@
 # Teriks/dgenerate
 
-⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-25 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
+⭐ 47 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/Teriks/dgenerate) · [官网](https://dgenerate.readthedocs.io) · 个人维护
 
 **给创作者/开发者的 Stable Diffusion 图像视频生成与编辑 CLI 工具**
 

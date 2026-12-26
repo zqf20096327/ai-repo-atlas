@@ -1,6 +1,6 @@
 # SandeshYaar/town-story-engine
 
-⭐ 8 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/town-story-engine) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
+⭐ 9 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/SandeshYaar/town-story-engine) · [官网](https://www.sandeshagrawal.tech/links) · 个人维护
 
 **给无编码用户生成 Roblox 风格故事短视频的自动化引擎**
 

@@ -1,6 +1,6 @@
 # Abrechen2/sublarr
 
-⭐ 55 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
+⭐ 57 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Abrechen2/sublarr) · [官网](https://sublarr.de) · 个人维护
 
 **给 Sonarr/Radarr 与媒体库做字幕搜索、修复与本地 AI 翻译**
 

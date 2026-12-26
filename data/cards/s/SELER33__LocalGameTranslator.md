@@ -1,6 +1,6 @@
 # SELER33/LocalGameTranslator
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SELER33/LocalGameTranslator) · 个人维护 · 中文 README
+⭐ 3 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SELER33/LocalGameTranslator) · 个人维护 · 中文 README
 
 **单文件本地离线游戏翻译工具，双击即展开整套装机**
 

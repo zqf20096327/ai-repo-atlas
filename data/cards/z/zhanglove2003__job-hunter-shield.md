@@ -1,6 +1,6 @@
 # zhanglove2003/job-hunter-shield
 
-⭐ 3 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhanglove2003/job-hunter-shield) · 个人维护 · 中文 README
+⭐ 4 · MIT · 推送 2026-12-25 · [GitHub](https://github.com/zhanglove2003/job-hunter-shield) · 个人维护 · 中文 README
 
 **给求职者的 Agent Skill：改简历、翻译 JD、避雷筛岗**
 

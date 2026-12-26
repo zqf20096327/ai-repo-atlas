@@ -1,6 +1,6 @@
 # doeixd/discern
 
-⭐ 18 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/doeixd/discern) · [官网](https://github.com/doeixd/discern#readme) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-09-25 · [GitHub](https://github.com/doeixd/discern) · [官网](https://github.com/doeixd/discern#readme) · 个人维护
 
 **Effect 之上的不确定性感知语义模式匹配与策略库**
 

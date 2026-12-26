@@ -1,6 +1,6 @@
 # tjamescouch/bigbabytalk
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tjamescouch/bigbabytalk) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tjamescouch/bigbabytalk) · 个人维护
 
 **用纯 Selection Calculus 编写的放大版 transformer 语言模型实验项目**
 

@@ -1,6 +1,6 @@
 # statefulai/doc-to-sketch
 
-⭐ 12 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/statefulai/doc-to-sketch) · 组织维护 · 中文 README
+⭐ 13 · Python · MIT · 推送 2026-10-10 · [GitHub](https://github.com/statefulai/doc-to-sketch) · 组织维护 · 中文 README
 
 **把文档转为中文手绘技术解释图的 AI Skill**
 

@@ -1,6 +1,6 @@
 # yizhixiaoheigou/kindle-anki
 
-⭐ 10 · Lua · NOASSERTION · 推送 2026-10-21 · [GitHub](https://github.com/yizhixiaoheigou/kindle-anki) · 个人维护 · 中文 README
+⭐ 10 · Lua · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/yizhixiaoheigou/kindle-anki) · [官网](https://kindle-anki.craftworklab.com) · 个人维护 · 中文 README
 
 **在越狱 Kindle 上用 KOReader 复习 Anki 卡组的插件**
 

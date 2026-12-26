@@ -1,6 +1,6 @@
 # taksyon/criticality-shell
 
-⭐ 3 · QML · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/taksyon/criticality-shell) · 个人维护
+⭐ 3 · QML · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/taksyon/criticality-shell) · 个人维护
 
 **以核电站控制室为造型的 Hyprland 桌面 Shell，内置 Claude 助手**
 

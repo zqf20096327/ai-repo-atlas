@@ -1,10 +1,10 @@
 # lidge-ai/ima2-gen
 
-⭐ 956 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lidge-ai/ima2-gen) · [官网](https://lidge-ai.github.io/ima2-gen/) · 个人维护
+⭐ 957 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lidge-ai/ima2-gen) · [官网](https://lidge-ai.github.io/ima2-gen/) · 组织维护 · 中文 README
 
-**本地运行的图像视频生成工作室，人和编码代理都能用**
+**本地优先的图像视频生成工作室，供人和编码代理使用**
 
-在本地机器上运行一个小型服务器，保存所有生成结果到 ~/.ima2/generated，通过浏览器、Mac 应用、CLI 或编码代理使用。生成时每个结果保留提示词、耗时与设置；节点图支持从一个图像分支出多个方向且记录父子关系；Canvas Mode 提供标注、擦除、抠背景与带 alpha 导出。视频生成需 Grok OAuth 登录；CLI 在未配置默认模型时以 NO_DEFAULT_MODEL 报错，升级不会静默切换计费通道。
+在本地运行一个小型服务器的视觉生成运行时与工作室：生成、分支（节点图）与清理（Canvas 模式抠图、SVG 矢量化）图像和视频，所有结果连同提示词、耗时与参数保存在 ~/.ima2/generated。通过浏览器、Mac 应用、CLI 或编码代理技能（3 个 Markdown skill）使用；视频生成需 Grok OAuth，CLI 未设默认模型时以 NO_DEFAULT_MODEL 失败以防止静默切换计费通道。支持 npm、安装包与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多通道接入 OpenAI OAuth/API、Grok、Gemini、NovelAI、ComfyUI 等 11 条 lane
-- 节点图分支保留父子关系，结果按请求 ID 回配恢复
-- Canvas Mode 支持导出真 alpha、SVG 嵌入栅格与矢量描摹
-- 自带三个 Markdown agent skill，供编码代理加载结构化图像/视频工作流
+- 节点图分支：每个分支记录父节点，结果按请求 ID 回填
+- Canvas 模式：标注、擦除、抠图导出真实 alpha，支持栅格转 SVG 矢量
+- Grok OAuth 与 Storyboard 模式的文生视频/图生视频及角色场景一致性
+- 面向编码代理的三个 Markdown 技能（Core/Frontend/UI/UX）
 
 ## 适用场景
 
-- 在本地生成和整理图像/视频并保留完整参数历史
-- 让编码代理通过 CLI 或 skill 文件调用生成流程
-- 用节点图把一张好图分支成多个风格变体
-- 通过 Grok 视频模型做文生视频与故事板连续帧
+- 在本地机器上用多个服务商生成和编辑图像与视频
+- 用节点图把一张好图分支成多个方向变体
+- 让编码代理通过 skill 文件调用图像与视频工作流
+- 从扁平栅格图描摹生成 SVG 矢量资产
 
 ## 场景标签
 
-`图像生成` `视频生成` `图像视频处理` · 领域:内容生成
+`图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L47: `ima2-gen` is a local-first visual generation runtime and studio for people and coding agents, with reproducible im
-> L5: Use it from the browser, the Mac app, the CLI, or hand it to your coding agent.
 > L164: ima2-gen ships three Markdown skills that coding agents load for structured image, video, frontend-asset and desig
+> L181: |Lane|Auth|Images|Video|Notes|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-28 · 置信度 high · 依据 README sha `a70eb01edeb3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `edc848959cdd` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # flamehaven01/Flamehaven-Filesearch
 
-⭐ 109 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
+⭐ 109 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/flamehaven01/Flamehaven-Filesearch) · [官网](https://flamehaven.space/work/flamehaven-filesearch/) · 个人维护
 
 **自托管文档 RAG 搜索引擎：本地索引+混合检索+多后端生成**
 

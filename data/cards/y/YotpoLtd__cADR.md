@@ -1,6 +1,6 @@
 # YotpoLtd/cADR
 
-⭐ 17 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/YotpoLtd/cADR) · [官网](https://www.npmjs.com/package/cadr-cli) · 组织维护
+⭐ 18 · TypeScript · MIT · 推送 2026-04-16 · [GitHub](https://github.com/YotpoLtd/cADR) · [官网](https://www.npmjs.com/package/cadr-cli) · 组织维护
 
 **随编码自动生成架构决策记录（ADR）的 CLI 工具**
 

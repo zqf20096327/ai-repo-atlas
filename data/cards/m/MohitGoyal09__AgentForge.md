@@ -1,6 +1,6 @@
 # MohitGoyal09/AgentForge
 
-⭐ 69 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MohitGoyal09/AgentForge) · [官网](https://pypi.org/project/agentforge-harness/) · 个人维护
+⭐ 68 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/MohitGoyal09/AgentForge) · [官网](https://pypi.org/project/agentforge-harness/) · 个人维护
 
 **给 AI harness 工程学习者的终端编码 agent 教学框架**
 

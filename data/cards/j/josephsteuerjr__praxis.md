@@ -1,6 +1,6 @@
 # josephsteuerjr/praxis
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护 · 中文 README
 
 **面向个人用户的本地桌面 AI 智能体宿主，带语音、记忆与桌面工具**
 

@@ -1,6 +1,6 @@
 # manavgup/wikimind
 
-⭐ 36 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/manavgup/wikimind) · [官网](https://manavgup.github.io/wikimind/) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/manavgup/wikimind) · [官网](https://manavgup.github.io/wikimind/) · 个人维护
 
 **个人 LLM 知识系统：把多来源资料编译为带引用的结构化 wiki**
 

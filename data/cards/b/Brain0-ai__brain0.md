@@ -1,6 +1,6 @@
 # Brain0-ai/brain0
 
-⭐ 277 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/Brain0-ai/brain0) · 组织维护
+⭐ 277 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Brain0-ai/brain0) · 组织维护
 
 **为 AI 编码代理的提交建立决策图谱与审计的开发者工具**
 

@@ -1,6 +1,6 @@
 # Haidra-Org/hordelib
 
-⭐ 74 · Python · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Haidra-Org/hordelib) · [官网](https://hordelib.org) · 组织维护
+⭐ 74 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Haidra-Org/hordelib) · [官网](https://hordelib.org) · 组织维护
 
 **供 AI Horde 以编程方式运行 ComfyUI 推理管线的封装库**
 

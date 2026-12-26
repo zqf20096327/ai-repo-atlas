@@ -1,6 +1,6 @@
 # wangzibiao/manju-aigc
 
-⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/wangzibiao/manju-aigc) · 个人维护 · 中文 README
+⭐ 3 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wangzibiao/manju-aigc) · [官网](https://manju.shenge777.com/) · 个人维护 · 中文 README
 
 **面向短剧/漫剧带货与电商内容生产的 AI 创作平台**
 

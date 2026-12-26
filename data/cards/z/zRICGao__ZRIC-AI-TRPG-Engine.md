@@ -1,6 +1,6 @@
 # zRICGao/ZRIC-AI-TRPG-Engine
 
-⭐ 27 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zRICGao/ZRIC-AI-TRPG-Engine) · [官网](https://github.com/zRICGao/ZRIC-AI-TRPG-Engine) · 个人维护 · 中文 README
+⭐ 28 · HTML · NOASSERTION · 推送 2026-12-06 · [GitHub](https://github.com/zRICGao/ZRIC-AI-TRPG-Engine) · [官网](https://github.com/zRICGao/ZRIC-AI-TRPG-Engine) · 个人维护 · 中文 README
 
 **大模型驱动的 AI 跑团/文字冒险推演引擎，供 GM 与玩家**
 

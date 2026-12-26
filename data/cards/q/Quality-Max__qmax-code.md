@@ -1,6 +1,6 @@
 # Quality-Max/qmax-code
 
-⭐ 14 · Go · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/Quality-Max/qmax-code) · [官网](https://qualitymax.io/qmax-code) · 组织维护
+⭐ 14 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Quality-Max/qmax-code) · [官网](https://qualitymax.io/qmax-code) · 组织维护
 
 **面向 QA 的终端 agent，编排多后端驱动测试/爬取/审查流程**
 

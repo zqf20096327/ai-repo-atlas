@@ -1,6 +1,6 @@
 # sota-yang/noeta
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sota-yang/noeta) · [官网](https://sota-yang.github.io/noeta/) · 个人维护 · 中文 README
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sota-yang/noeta) · [官网](https://sota-yang.github.io/noeta/) · 个人维护 · 中文 README
 
 **自托管的 Claude Code 兼容编码 agent 运行时**
 

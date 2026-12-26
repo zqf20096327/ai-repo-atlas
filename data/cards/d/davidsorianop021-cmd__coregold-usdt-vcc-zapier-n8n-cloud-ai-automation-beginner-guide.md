@@ -1,6 +1,6 @@
 # davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide
 
-⭐ 37 · 推送 2026-12-18 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 38 · 推送 2026-12-18 · [GitHub](https://github.com/davidsorianop021-cmd/coregold-usdt-vcc-zapier-n8n-cloud-ai-automation-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **面向新手：用 CoreGold 虚拟卡管控 Zapier/n8n AI 自动化订阅支出**
 

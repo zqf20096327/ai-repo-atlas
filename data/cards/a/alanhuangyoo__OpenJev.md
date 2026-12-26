@@ -1,6 +1,6 @@
 # alanhuangyoo/OpenJev
 
-⭐ 77 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/alanhuangyoo/OpenJev) · 组织维护 · 中文 README
+⭐ 78 · Python · Apache-2.0 · 推送 2026-10-09 · [GitHub](https://github.com/alanhuangyoo/OpenJev) · 组织维护 · 中文 README
 
 **开源本地决策模型：为浏览器 agent 输出校准概率**
 

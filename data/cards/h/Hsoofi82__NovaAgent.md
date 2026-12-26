@@ -1,6 +1,6 @@
 # Hsoofi82/NovaAgent
 
-⭐ 30 · TypeScript · AGPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/Hsoofi82/NovaAgent) · 个人维护 · 中文 README
+⭐ 31 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Hsoofi82/NovaAgent) · 个人维护 · 中文 README
 
 **自托管的 Telegram AI Agent 平台，运行于 Cloudflare Workers**
 

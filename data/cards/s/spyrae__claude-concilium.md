@@ -1,6 +1,6 @@
 # spyrae/claude-concilium
 
-⭐ 14 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spyrae/claude-concilium) · [官网](https://futurecraft.pro/blog/claude-concilium-multi-agent-code-review/) · 个人维护
+⭐ 15 · JavaScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/spyrae/claude-concilium) · [官网](https://futurecraft.pro/blog/claude-concilium-multi-agent-code-review/) · 个人维护
 
 **让 Claude Code 通过 MCP 咨询多家 LLM 获取多方意见**
 

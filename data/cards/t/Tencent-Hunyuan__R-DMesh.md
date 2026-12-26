@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/R-DMesh
 
-⭐ 66 · Python · 推送 2026-08-11 · [GitHub](https://github.com/Tencent-Hunyuan/R-DMesh) · [官网](https://r-dmesh.github.io/) · 组织维护 · 中文 README
+⭐ 67 · Python · 推送 2026-08-11 · [GitHub](https://github.com/Tencent-Hunyuan/R-DMesh) · [官网](https://r-dmesh.github.io/) · 组织维护 · 中文 README
 
 **视频驱动的 4D 网格动画生成框架（SIGGRAPH 2026 论文官方代码）**
 

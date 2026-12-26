@@ -1,6 +1,6 @@
 # daturkel/learning-papers
 
-⭐ 725 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/daturkel/learning-papers) · 个人维护
+⭐ 724 · MIT · 推送 2026-07-08 · [GitHub](https://github.com/daturkel/learning-papers) · 个人维护
 
 **机器学习里程碑论文策展清单，按技术分类整理**
 

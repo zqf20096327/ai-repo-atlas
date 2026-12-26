@@ -1,6 +1,6 @@
 # ishandutta2007/Awesome-Agent-Orchestration-Platforms
 
-⭐ 13 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ishandutta2007/Awesome-Agent-Orchestration-Platforms) · 个人维护
+⭐ 14 · MIT · 推送 2026-11-07 · [GitHub](https://github.com/ishandutta2007/Awesome-Agent-Orchestration-Platforms) · 个人维护
 
 **多智能体编排框架与平台的策展清单**
 

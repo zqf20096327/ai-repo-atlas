@@ -1,6 +1,6 @@
 # bung87/tract
 
-⭐ 3 · Nim · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bung87/tract) · 个人维护
+⭐ 3 · Nim · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/bung87/tract) · 个人维护
 
 **Nim 开发者的纯 Nim ONNX CPU 推理引擎**
 

@@ -1,10 +1,10 @@
 # BaaRai/ARTEX
 
-⭐ 52,604 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
+⭐ 53,589 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/BaaRai/ARTEX) · 个人维护
 
-**自托管多 Agent LLM 渗透测试平台，为安全团队提供带证据的自主测试**
+**自托管的 LLM 多 Agent 渗透测试平台，结论附带证据**
 
-ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标拆解为 intents，worker 调用真实工具执行并写回资产图与探索图两张关联图，每条发现绑定捕获的请求/响应作为证据。自主行为经 scope 规则、审批门、token/turn 预算与噪声治理约束。以单个 Go 二进制内嵌 Next.js UI 提供，依赖 PostgreSQL，LLM 端点可用 Anthropic/OpenAI 兼容接口或本地 Ollama，支持多 provider worker 轮换与故障转移，面向渗透测试与漏洞赏金场景。
+ARTEX 是一个自托管、模型无关的 LLM 驱动渗透测试平台：规划者将目标分解为意图，Worker 用真实工具执行并写回两张关联图（资产图记录目标认知、探索图记录测试进度），锚点将两者关联。每个发现可绑定捕获的 HTTP 请求/响应作为证据，所有自主动作经过范围规则、审批门与预算控制。以 Go 单二进制加内嵌 Next.js UI 提供，需 PostgreSQL，通过 Docker Compose 三命令部署。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@ ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标拆解为 
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,16 +20,17 @@ ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标拆解为 
 
 ## 能力要点
 
-- 双图架构：资产图与按任务的探索图经 anchors 关联，形成审计轨迹
-- 发现绑定证据：MITM 记录代理与浏览器扩展捕获真实流量并关联到具体请求/响应
-- 自主性控制：人工审批、argv-prefix 规则、scope/deny 门、token 与 turn 预算
-- 多 provider worker 轮换与故障转移，支持本地 Ollama 端点
+- 双图架构：共享资产图 + 每任务探索图，锚点关联形成审计链
+- 录流 MITM 代理与浏览器扩展将请求/响应证据绑定到发现
+- 人机协同审批、argv 前缀规则、范围/拒绝门与 token/轮次预算
+- 多 Provider Worker 轮换与故障切换（llm_rotate）
 
 ## 适用场景
 
-- 对授权目标运行自主渗透测试并保留可审计证据
-- 漏洞赏金项目中管理资产覆盖与测试进度
-- 在自托管环境中通过本地或自选 LLM 端点执行多步攻击链
+- 对授权目标自动化执行渗透测试并保留证据链
+-  bounty 项目中跟踪资产覆盖与测试进度
+- 需要在本地托管并自定义 LLM 端点的安全团队
+- 多模型环境下按顺序轮换/切换 Worker 的 LLM 配置
 
 ## 场景标签
 
@@ -37,9 +38,9 @@ ARTEX 是自托管的 LLM 驱动渗透测试平台：planner 将目标拆解为 
 
 ## 证据(README 行号)
 
-> L21: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
-> L27: - **It explores, it doesn't chat.** Goal decomposition, intent dispatch, worker execution and
-> L35: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
+> L7: Self-hosted multi-agent offensive security. A planner explores, workers run real tools,
+> L22: ARTEX is a self-hosted, LLM-driven penetration testing platform. It is not a chat wrapper around
+> L36: - **Self-hosted and model-agnostic.** One Go binary with the Next.js UI embedded, PostgreSQL,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eeb68cab7b59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `55cf976f94b1` · [字段定义](../../DATASET.md)*

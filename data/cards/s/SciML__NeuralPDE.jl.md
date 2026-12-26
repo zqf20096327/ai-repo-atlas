@@ -1,6 +1,6 @@
 # SciML/NeuralPDE.jl
 
-⭐ 1,244 · Julia · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/SciML/NeuralPDE.jl) · [官网](https://docs.sciml.ai/NeuralPDE/stable/) · 组织维护
+⭐ 1,244 · Julia · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SciML/NeuralPDE.jl) · [官网](https://docs.sciml.ai/NeuralPDE/stable/) · 组织维护
 
 **科研计算开发者用 PINN 神经网络求解微分方程的 Julia 库**
 

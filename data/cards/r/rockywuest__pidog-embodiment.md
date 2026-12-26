@@ -1,6 +1,6 @@
 # rockywuest/pidog-embodiment
 
-⭐ 26 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rockywuest/pidog-embodiment) · 个人维护
 
 **给机器人身体接上 AI 大脑的框架：语音理解并驱动硬件行动**
 

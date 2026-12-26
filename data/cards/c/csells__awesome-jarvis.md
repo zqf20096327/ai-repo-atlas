@@ -1,6 +1,6 @@
 # csells/awesome-jarvis
 
-⭐ 14 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/csells/awesome-jarvis) · [官网](https://awesome-jarvis.com) · 个人维护
+⭐ 14 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/csells/awesome-jarvis) · [官网](https://awesome-jarvis.com) · 个人维护
 
 **构建语音优先个人 AI 助理（J.A.R.V.I.S.）的开源项目策展清单**
 

@@ -1,6 +1,6 @@
 # joeynyc/spark-doctor
 
-⭐ 166 · Python · MIT · 推送 2026-11-18 · [GitHub](https://github.com/joeynyc/spark-doctor) · 个人维护
+⭐ 166 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joeynyc/spark-doctor) · 个人维护
 
 **NVIDIA DGX Spark 本地诊断 CLI：定位推理环境故障原因**
 

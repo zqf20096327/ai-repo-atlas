@@ -1,6 +1,6 @@
 # claroshq/claros
 
-⭐ 51 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/claroshq/claros) · [官网](https://claros.org) · 组织维护
 
 **自托管的 SaaS 生命周期邮件引擎，AI 起草人工审批**
 

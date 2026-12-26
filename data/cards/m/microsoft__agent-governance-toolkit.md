@@ -1,6 +1,6 @@
 # microsoft/agent-governance-toolkit
 
-⭐ 6,863 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/agent-governance-toolkit) · 组织维护 · 中文 README
+⭐ 6,862 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/microsoft/agent-governance-toolkit) · 组织维护 · 中文 README
 
 **给 AI Agent 加策略管控、身份与审计的治理工具包**
 

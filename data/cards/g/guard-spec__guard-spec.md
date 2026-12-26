@@ -1,6 +1,6 @@
 # guard-spec/guard-spec
 
-⭐ 22 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
+⭐ 22 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/guard-spec/guard-spec) · [官网](https://guardspec.io) · 组织维护
 
 **给 LLM 应用部署的自托管提示注入防火墙网关**
 

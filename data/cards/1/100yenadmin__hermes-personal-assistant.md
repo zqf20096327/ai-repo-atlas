@@ -1,16 +1,16 @@
 # 100yenadmin/hermes-personal-assistant
 
-⭐ 403 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
+⭐ 403 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/100yenadmin/hermes-personal-assistant) · 个人维护
 
-**为 Hermes agent 提供待办代办执行与审批门控的插件**
+**Hermes agent 的个人事务插件：真实网站代办到最终确认前停下**
 
-Personal Assistant 是 Hermes agent 的持久化个人事务插件：在真实网站上代为检索并填写表单，停在最终提交按钮前，输出包含地点、时间、价格、取消条款与证据的审批包，等待用户明确确认。提供持久上下文恢复、跨重启的动作状态、可重放安全动作、精确动作授权钩子与可选的 Daily Ops、电话（模拟）、会话证据投递等功能。以 hermes plugins 命令安装，数据存于 profile 内 SQLite 账本。
+面向 Hermes agent 的持久化个人事务插件，覆盖日历、会议、收件箱、家庭事务、购物与旅行等领域工作流。核心机制包括跨会话的持久上下文与账本（SQLite）、可回放安全动作、精确动作授权（绑定单个工具调用与完整参数）、审批门（填完所有字段后停在最后按钮，等待用户确认）与可选证据交付。当前已知限制：尚未在真实账户上完成过一次实盘预订，电话为模拟回环。以 hermes plugins install 方式安装，Apache-2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@ Personal Assistant 是 Hermes agent 的持久化个人事务插件：在真实�
 
 ## 能力要点
 
-- 真实站点填表并在最终按钮前停止，输出审批包等待用户确认
-- pre_tool_call / pre_llm_call 钩子实现精确动作授权与上下文注入
-- SQLite 账本持久化行程、凭证回执与对账状态，跨重启可恢复
-- 电话功能为 loopback 模拟器，不拨打真实号码
+- 审批门机制：填完所有字段后停在最后按钮，展示含价格与取消条款的审批包
+- 精确动作授权：将一次工具调用绑定到完整参数与可信运行时身份
+- SQLite 持久账本记录行程、回执、对账状态，跨重启保留
+- pa_call 基于回环模拟器准备通话卡片，不拨打真实号码
 
 ## 适用场景
 
-- 让 agent 代为预订餐厅/行程并在提交前人工确认
-- 日历、收件箱、家庭事务与购物的持久化代办工作流
-- 跨会话保存偏好、人员与 SOP 供 agent 读取
+- 让 agent 在真实网站上完成餐厅或行程的预订准备，人工最后确认
+- 跨会话跟进承诺与待办的日常事务管理
+- 用只读日报视图汇总已接受来源的优先级与账户动态
 
 ## 场景标签
 
-`AI 助手` `浏览器自动化` · 领域:效率与自动化
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: Personal Assistant for Hermes
+> L27: 3. **See the prepared result.** PA searches the real site, fills every field, and stops at the final button. It sho
 > L31: Personal Assistant is a persistent personal-operations layer for Hermes. It helps
-> L36: The plugin combines durable context, replay-safe actions, workflow
+> L56: - **Exact-action authorization:** an explicitly scoped PA workflow can bind one
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `40db7088518d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e06a0256ea67` · [字段定义](../../DATASET.md)*

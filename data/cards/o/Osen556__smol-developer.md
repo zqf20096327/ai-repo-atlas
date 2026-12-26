@@ -1,6 +1,6 @@
 # Osen556/smol-developer
 
-⭐ 257 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Osen556/smol-developer) · [官网](https://osen556.github.io/smol-developer/) · 个人维护
+⭐ 368 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/Osen556/smol-developer) · [官网](https://osen556.github.io/smol-developer/) · 个人维护
 
 **面向 Windows 开发者的本地项目脚手架生成 agent**
 

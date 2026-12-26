@@ -1,6 +1,6 @@
 # Billy1900/Awesome-AI-for-cybersecurity
 
-⭐ 283 · 推送 2026-12-24 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
+⭐ 284 · 推送 2026-12-25 · [GitHub](https://github.com/Billy1900/Awesome-AI-for-cybersecurity) · 个人维护
 
 **网络安全领域 AI/ML 论文与资源策展清单**
 

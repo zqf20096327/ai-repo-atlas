@@ -1,6 +1,6 @@
 # NoobBandi/Prism
 
-⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/NoobBandi/Prism) · 个人维护 · 中文 README
+⭐ 3 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/NoobBandi/Prism) · 个人维护 · 中文 README
 
 **桌面 AI 编程 agent：Rust 引擎+Tauri 2，接入自选模型读写运行代码**
 

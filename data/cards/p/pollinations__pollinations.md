@@ -1,10 +1,10 @@
 # pollinations/pollinations
 
-⭐ 5,406 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
+⭐ 5,412 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pollinations/pollinations) · [官网](https://pollinations.ai) · 组织维护
 
-**开源生成式 AI 平台：一个 API 覆盖图像/文本/视频/音频生成**
+**开源生成式 AI 平台：一个 API 接入图像/文本/视频等多模态模型**
 
-提供 OpenAI 兼容的统一 API，接入图像、文本、视频、音频、3D、实时与嵌入模型，并附带 playground、SDK、CLI 与 MCP server；按用量计费。开发者可发布自己的模型或托管 agent 到目录并自定价格，平台负责发现、认证与计费；提供沙箱、静态站点托管、安全检查与 Pollen 支付机制。仓库同时包含网站、API 路由、密钥/余额系统与 GPU 运维等子项目代码。
+Pollinations.ai 是一个开源生成式 AI 平台，提供 OpenAI 兼容的单一 API，接入图像、文本、视频、音频、3D、实时与嵌入模型，并附 playground、SDK、CLI 与 MCP server，按用量计费。平台支持发布社区模型（发布者获得生成收费的 75%）、托管社区 agent 与 MCP 工具、Linux 沙箱、静态站点与媒体托管、Pollinations Pay 让用户以自有余额消费，以及可配置的安全检查。仓库包含网站、API 路由、认证计费、CLI、SDK 等子项目代码。
 
 ## 筛选速览
 
@@ -15,22 +15,22 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
 - OpenAI 兼容单一 API 覆盖图像/文本/视频/音频/3D/实时/嵌入模型
-- 社区可发布自托管模型与 agent，平台负责发现、认证与计费
-- 提供 SDK、CLI、React hooks 与托管 MCP server
-- 模型发布者获生成费用 75% 的分成，应用开发者可开启收益
+- 社区模型发布机制：发布者自定价并获得 75% 生成收费分成
+- 提供 SDK（含 React hooks）、CLI 与托管 MCP server
+- 支持沙箱、静态站点托管（*.pollinations.app）与媒体存储
 
 ## 适用场景
 
-- 用一套 API key 在应用中调用多种生成模型
-- 发布自己托管的模型到目录并设定价格获得分成
-- 通过 MCP server 给 agent 提供生成工具能力
-- 在 Blender 等工具中接入图像生成能力
+- 用一套 API 密钥在应用中调用文本与图像生成模型
+- 将自己托管的模型接入平台目录并设置价格
+- 通过 MCP server 给 agent 提供工具访问
+- 在终端用 CLI 或编辑器内调用同一批模型
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 ## 证据(README 行号)
 
 > L4:  Pollinations.ai is an open-source AI platform: one OpenAI-compatible API for image, text, video, audio, 3D, realtim
-> L54: |Community agents and MCP tools|Give an agent instructions and tools, then call it from your app by name.|
+> L48: Try a model in the playground, build it into an app, or publish your own model or agent. This repository holds the 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `977d76f6de0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `feaa76248e3a` · [字段定义](../../DATASET.md)*

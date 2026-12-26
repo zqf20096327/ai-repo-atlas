@@ -1,6 +1,6 @@
 # velteyn/OpenJyotish
 
-⭐ 12 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/velteyn/OpenJyotish) · 个人维护
+⭐ 13 · Python · GPL-3.0 · 推送 2026-12-21 · [GitHub](https://github.com/velteyn/OpenJyotish) · 个人维护
 
 **开源吠陀占星工具包，含本地 LLM 图表解读**
 

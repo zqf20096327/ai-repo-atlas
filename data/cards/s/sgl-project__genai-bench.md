@@ -1,6 +1,6 @@
 # sgl-project/genai-bench
 
-⭐ 338 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/genai-bench) · [官网](http://docs.sglang.ai/genai-bench/) · 组织维护
+⭐ 339 · Python · MIT · 推送 2026-10-14 · [GitHub](https://github.com/sgl-project/genai-bench) · [官网](http://docs.sglang.ai/genai-bench/) · 组织维护
 
 **面向 LLM 服务系统的 token 级性能基准测试工具**
 

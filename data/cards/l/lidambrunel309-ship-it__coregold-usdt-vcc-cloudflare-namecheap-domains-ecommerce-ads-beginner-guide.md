@@ -1,6 +1,6 @@
 # lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide
 
-⭐ 32 · 推送 2026-12-18 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 33 · 推送 2026-12-18 · [GitHub](https://github.com/lidambrunel309-ship-it/coregold-usdt-vcc-cloudflare-namecheap-domains-ecommerce-ads-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 CoreGold 虚拟卡分卡支付域名、AI 订阅与广告账单的新手教程**
 

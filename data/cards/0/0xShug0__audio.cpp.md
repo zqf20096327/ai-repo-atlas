@@ -1,19 +1,19 @@
 # 0xShug0/audio.cpp
 
-⭐ 5,147 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
+⭐ 5,160 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/0xShug0/audio.cpp) · 个人维护
 
-**纯 C++ 本地音频模型推理引擎：TTS/ASR/音乐生成等无需 Python**
+**面向开发者的纯 C++ 本地音频模型推理引擎**
 
-基于 ggml 构建的音频推理框架，通过统一的 CLI 与 server API 本地运行 185 个音频模型家族、268+ 变体，覆盖 TTS、语音识别、声音克隆、语音转换、声源分离、音乐生成、VAD、对齐等任务。支持 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 与 CPU 后端，运行于 Windows/Linux/macOS；内置 WebUI（Studio、Arena、字幕导出）、GGUF 打包、LoRA 适配器、流式推理与 C ABI 库。定位为替代多套 Python/Conda 环境的共享原生运行时。
+基于 ggml 构建的 C++ 音频推理框架，通过共享的 CLI 与 server API 在本地运行 185 个模型家族、268+ 变体，覆盖 TTS、ASR、语音克隆/转换、源分离、音乐生成、VAD、对齐等任务。支持 CUDA、HIP/ROCm、Vulkan、Metal、WebGPU、SYCL 与 CPU 后端，无 Python 依赖；内置 WebUI（Studio、Arena、字幕导出等应用），提供 GGUF 打包、LoRA 适配器加载与流式推理。模型权重许可独立于本引擎许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
@@ -21,20 +21,20 @@
 ## 能力要点
 
 - 185 个音频模型家族、268+ 变体，统一 CLI 与 server API
-- 7 种后端：CPU/CUDA/HIP/ROCm/Vulkan/Metal/WebGPU/SYCL
-- 内置 WebUI：语音工作室、模型竞技场、SRT/VTT 字幕导出
-- GGUF 打包与 LoRA 适配器，含 C ABI 可下载库
+- CUDA/HIP/Vulkan/Metal/WebGPU/SYCL/CPU 多后端，无 Python 依赖
+- 内置 WebUI：语音生成/克隆、模型对比 Arena、字幕导出等
+- GGUF 打包与 LoRA 适配器加载，支持流式会话
 
 ## 适用场景
 
-- 本地运行 TTS 与声音克隆，免去 Python 依赖环境
-- 批量转录音频并导出 SRT/VTT 字幕
-- 在 Apple Silicon、AMD GPU 等多平台部署音频推理
-- 歌曲分轨分离与人声/伴奏/音效提取
+- 本地运行 TTS/ASR 等音频模型而无需配置 Python 环境
+- 在 NVIDIA/AMD/Apple Silicon/CPU 机器上部署音频推理服务
+- 转录、编辑并导出 SRT/VTT 字幕
+- 本地进行歌曲分离、音乐生成与语音克隆实验
 
 ## 场景标签
 
-`推理引擎` `语音合成` `语音识别` · 领域:内容生成
+`语音合成` `语音识别` `推理引擎` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d2043d6597ed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2e111fb909c1` · [字段定义](../../DATASET.md)*

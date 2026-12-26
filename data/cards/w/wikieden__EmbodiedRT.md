@@ -1,6 +1,6 @@
 # wikieden/EmbodiedRT
 
-⭐ 198 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
+⭐ 198 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wikieden/EmbodiedRT) · 个人维护 · 中文 README
 
 **面向具身智能的 Rust 推理框架与确定性运行时**
 

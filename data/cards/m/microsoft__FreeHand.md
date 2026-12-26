@@ -1,10 +1,10 @@
 # microsoft/FreeHand
 
-⭐ 14,637 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护
+⭐ 14,791 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/microsoft/FreeHand) · [官网](https://microsoft.github.io/FreeHand/) · 组织维护 · 中文 README
 
-**面向 frontier 模型的极简 agent harness：一个 bash 工具加自管上下文**
+**极简 agent harness CLI：把决策交给前沿模型本身**
 
-Microsoft 出品的编码 agent 运行框架（AgentOpt 系列之一）：只给模型约 200 词的描述性提示、一个 bash 工具、模型自管理的上下文，以及显示上下文/成本/耗时的仪表，其余决策交给模型。提供终端 CLI、浏览器界面（freehand web）、桌面应用（beta）与 ACP v1 接口，支持流式 Markdown、会话恢复、逐回合撤销和模型切换。README 明确其面向 frontier 模型，较弱模型下传统 harness 表现更好；无沙箱，命令以用户权限直接运行。
+Freehand 是微软出品的编码 agent 运行壳：只给模型约 200 词的描述性提示、一个 bash 工具、自管上下文与一个显示上下文/成本/耗时的仪表，不做预设工作流与固定压缩。提供终端、浏览器（freehand web）与桌面应用三种界面，支持 ACP v1 供编辑器接入，可切换多家模型服务商。官方注明适合前沿模型，弱模型场景传统 harness 表现更好；无沙箱与审批提示，建议在容器/VM 中运行不可信代码。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Microsoft 出品的编码 agent 运行框架（AgentOpt 系列之一）：只给
 
 ## 能力要点
 
-- 单 bash 工具 + 约 200 词描述性提示，模型自定命令超时并自管上下文
-- 终端/浏览器/桌面三端界面，会话共享与恢复，支持 HTML 导出
-- 内置仪表显示上下文大小、token（含缓存占比）、成本与耗时
-- 支持 OpenAI/Anthropic/Bedrock/Azure/Vertex 及任意 OpenAI 兼容 API 与 LiteLLM 网关
+- 仅一个 bash 工具加约 200 词提示，上下文由模型自管
+- 模型每轮可见自己的仪表：上下文、tokens、成本与耗时
+- 终端、浏览器与桌面应用共享会话与设置，支持 ACP v1
+- 支持 OpenAI/Anthropic/Bedrock/Azure/Vertex 等多服务商登录
 
 ## 适用场景
 
-- 在终端或桌面里用 frontier 模型执行修复测试、改代码等编码任务
-- 用 freehand -p 做非交互式自动化任务
-- 在五个基准上以 headless 运行时做 agent 评测
-- 通过 LiteLLM 等网关用一个 key 接入多家模型
+- 在终端里让前沿模型自主完成修复失败测试等编码任务
+- 用 freehand -p 无头模式做基准评测与自动化
+- 在浏览器或桌面应用中继续终端里开始的会话
+- 通过 LiteLLM 等网关用一个 key 使用多家模型
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Microsoft 出品的编码 agent 运行框架（AgentOpt 系列之一）：只给
 
 > L18: **An agent harness that leaves the decisions to the model.**
 > L20: Freehand gives a frontier model a runtime description of about 200 words, one `bash` tool, and control over its own
-> L223: |Any OpenAI-compatible Chat Completions API|`freehand --provider openai-chat --api-base <url> --model <id> --api-k
+> L144: |What tools to use (execution)|dozens of pre-designed tools|one `bash` tool, from which the model builds what the 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `d3e2f9bb2a0a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0794d062551b` · [字段定义](../../DATASET.md)*

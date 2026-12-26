@@ -1,6 +1,6 @@
 # shashankpandya/claude-code-freellmapi
 
-⭐ 46 · PowerShell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · [官网](https://shashankpandya.github.io/claude-code-freellmapi/) · 个人维护
+⭐ 47 · PowerShell · MIT · 推送 2026-12-22 · [GitHub](https://github.com/shashankpandya/claude-code-freellmapi) · [官网](https://shashankpandya.github.io/claude-code-freellmapi/) · 个人维护
 
 **用免费 LLM 提供商运行 Claude Code 的安装配置指南**
 

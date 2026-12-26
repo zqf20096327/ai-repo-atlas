@@ -1,6 +1,6 @@
 # taleblou/momijo
 
-⭐ 10 · Mojo · MIT · 推送 2026-12-01 · [GitHub](https://github.com/taleblou/momijo) · 个人维护
+⭐ 10 · Mojo · MIT · 推送 2026-12-26 · [GitHub](https://github.com/taleblou/momijo) · 个人维护
 
 **Mojo 编写的机器学习/张量计算库，面向 AI 与数据科学**
 

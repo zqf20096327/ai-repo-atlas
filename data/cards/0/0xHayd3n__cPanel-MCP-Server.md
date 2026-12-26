@@ -1,6 +1,6 @@
 # 0xHayd3n/cPanel-MCP-Server
 
-⭐ 31 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0xHayd3n/cPanel-MCP-Server) · 个人维护
+⭐ 32 · TypeScript · MIT · 推送 2026-12-12 · [GitHub](https://github.com/0xHayd3n/cPanel-MCP-Server) · 个人维护
 
 **让 AI 助手通过自然语言管理 cPanel 主机的 MCP 服务器**
 

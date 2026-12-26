@@ -1,10 +1,10 @@
 # WSL043/dsh-codex-subscription
 
-⭐ 658 · JavaScript · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
+⭐ 661 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/WSL043/dsh-codex-subscription) · [官网](https://www.npmjs.com/package/dsh-codex-subscription) · 个人维护 · 中文 README
 
-**让 DSH 通过 ChatGPT 订阅使用 Codex 模型的插件**
+**DSH 插件：用 ChatGPT 订阅接入 Codex 模型与出图**
 
-DeepSeek Harness（DSH）的插件：用户用 ChatGPT Plus / Pro 订阅浏览器登录后，可在 DSH 会话中选择账号目录开放的 Codex 模型与推理档位，无需 OpenAI API Key。提供订阅联网搜索、图片生成与草图画板、额度查看与提醒、多账号切换、ChatGPT 连接器、ChatGPT 手机 App 远程控制（Beta）等功能。以 npm 包形式通过 DSH 插件页或 dsh CLI 安装，要求拥有 Codex 访问权限的 ChatGPT 账户；作者声明近期降低维护频率。
+DeepSeek Harness（DSH）的插件，通过 ChatGPT Plus/Pro 订阅登录，在 DSH 中使用 Codex 模型聊天、联网搜索、生成与编辑图片、查看订阅额度，无需 OpenAI API Key。核心机制：浏览器登录订阅账号、读取账号模型目录、管理多账号与额度提醒。支持 ChatGPT 手机 App 配对远程控制（Beta，默认关闭）、草图画板、语音对话、Skydive 桌面操作等扩展功能。通过 DSH 插件页面或 dsh 命令安装，需持有 Codex 访问权限的 ChatGPT 账户。作者声明近期降低维护频率。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ DeepSeek Harness（DSH）的插件：用户用 ChatGPT Plus / Pro 订阅浏览�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 订阅登录即可在 DSH 中使用 Codex 模型，无需 API Key
-- 模型目录随账号同步，支持推理档位、速度档位与多账号管理
-- 订阅出图、区域编辑与 Agent 绘图草图画板（Beta）
-- ChatGPT 手机 App 配对远程控制电脑上的 DSH（Beta）
+- 订阅登录后在 DSH 中使用 Codex 模型与联网搜索，无需 API Key
+- 多账号管理与额度详情、用量统计、续航预测与阈值提醒
+- 订阅生图、参考图编辑与草图画板（支持 Agent 绘图）
+- ChatGPT 手机 App 配对远程控制 DSH（Beta）
 
 ## 适用场景
 
-- 在 DSH 中直接使用 ChatGPT 订阅额度跑 Codex 模型
-- 查看和管理多个 ChatGPT 账号的订阅额度与用量
-- 在手机上通过 ChatGPT App 继续操作电脑上的 DSH 会话
+- 已有 ChatGPT Plus/Pro 订阅，想在 DSH 中使用 GPT-6 等 Codex 模型
+- 需要查看和管理多个 ChatGPT 账号的订阅额度与用量
+- 通过手机 App 远程操作电脑上运行的 DSH 会话
 
 ## 场景标签
 
-`图像生成` `编码 Agent` · 领域:编码与开发
+`图像生成` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L7: **把 ChatGPT / Codex 订阅直接接入 DeepSeek Harness**
 > L9: 用 ChatGPT Plus / Pro 订阅登录，即可在 DSH 中使用 GPT-6 等 Codex 模型、查额度、联网搜索和生图。无需 OpenAI API Key，也不依赖 Codex CLI。
-> L45: 请使用官方 DSH 的兼容版本。插件发布前会验证 DSH 在 npm 上的 `latest` 和 `next` 渠道。可安装的 DSH 版本范围见插件清单中的 `engines.dsh`。
-> L267: 会话、工具审批和工作区权限由 DSH 管理。订阅插件提供 Codex 请求路径，以及上面介绍的设置和工具。排查功能为什么不可用时，先核对 DSH 版本、账号能力、当前模型和设置，再追踪相关工具或请求。
+> L61: 1. 打开 DSH 的 **插件 → 添加插件**。
+> L78: dsh plugin --profile web add dsh-codex-subscription@3.6.5
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ccefe44e62cb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `32e6ad311fbf` · [字段定义](../../DATASET.md)*

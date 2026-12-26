@@ -1,6 +1,6 @@
 # xiaowu-iot/vehicle-hub
 
-⭐ 20 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
+⭐ 21 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/xiaowu-iot/vehicle-hub) · [官网](https://vehicle.xiaowuiot.com) · 个人维护 · 中文 README
 
 **给车队运营方的一站式车辆设备接入与监控平台**
 

@@ -1,10 +1,10 @@
 # nano-muse/nanoMuse
 
-⭐ 4,968 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 个人维护 · 中文 README
+⭐ 5,010 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/nano-muse/nanoMuse) · [官网](https://nanomuse.cn/) · 个人维护 · 中文 README
 
-**开源个人 agent：在手机/桌面/浏览器上代你执行任务**
+**覆盖手机/桌面/浏览器的开源自托管个人 agent**
 
-开源个人 agent，覆盖 Android、iOS、Windows/macOS/Linux 与浏览器，围绕一个账号在多设备间共享会话。各设备运行本地 agent（Linux shell、浏览器、MCP 服务器与技能；开启 Hands 后通过屏幕操作手机应用与桌面窗口），删除/发送/支付等不可撤销操作前须用户确认。记忆为可读可编辑的 Markdown 文件，定时任务与例程在应用关闭后继续运行。模型通过社区 relay 免费额度、31 个 provider 的自有 key 或自建 relay 提供；代码 GPL-3.0-or-later，iOS 无屏幕操作能力。
+一个可部署在用户自己设备上的个人 AI agent：手机 APK、桌面应用、Web 控制台与自托管 relay 均在同一仓库，GPL-3.0-or-later。它以 Linux shell、浏览器、MCP 服务器和屏幕操作（Hands）执行任务，支持关闭应用后按计划运行例程、跨设备派发任务（@Mac 前缀）、可编辑的 Markdown 记忆文件，并在删除/发送/支付等不可撤销操作前请求确认。模型来源为社区 relay 免费额度或用户自备的 32 家 provider 密钥；登录与验证码交还给用户完成。iOS 不支持屏幕操作。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 多设备一套账号：手机/桌面/网页共享会话，任务可跨设备指派（@Mac）
-- 屏幕即操作手段：无 API 的手机应用与桌面窗口可被操作，登录/验证码交还用户
-- 不可撤销操作前置确认，记忆与唤醒规则为可编辑 Markdown
-- 可自建 relay 与自托管（Docker/self-host 脚本）
+- 手机/桌面/浏览器多端共享同一账号与对话，relay 可自托管
+- 通过 shell、浏览器、MCP 与屏幕截图操作无 API 的应用
+- 关闭应用后仍按计划运行例程与定时目标
+- 记忆、人格与唤醒时机为可读可编辑的 Markdown 文件
 
 ## 适用场景
 
-- 在手机上吩咐 agent，让它在电脑上代为执行任务
-- 让 agent 定时检查目标、关闭应用后继续跑例程
-- 自托管 relay，保持数据不出本机
+- 在手机上说一句话让 PC 上的 agent 代为执行
+- 让 agent 每天早晨生成定制信息流
+- 通过飞书/钉钉/企业微信/Telegram 与 agent 对话
+- 用自备密钥把 agent 完全留在自己家中运行
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L34: **nanoMuse is an open-source personal agent for every device you own.** One agent with a name and a look of its own
-> L77:  Does things. A Linux shell, a browser, MCP servers and skills, and, with Hands on, the apps on your phone and the 
-> L87:  Any model. The relay's allowance, your own key at one of thirty-one providers (Bailian, OpenRouter, OpenAI, Gemini
+> L79:  Does things. A Linux shell, a browser, MCP servers and skills, and, with Hands on, the apps on your phone and the 
+> L89:  Any model. The relay's allowance, your own key at one of thirty-two providers (Bailian, OpenRouter, OpenAI, Gemini
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `689f9e527478` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d8f63ab70a06` · [字段定义](../../DATASET.md)*

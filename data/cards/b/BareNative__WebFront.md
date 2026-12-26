@@ -1,6 +1,6 @@
 # BareNative/WebFront
 
-⭐ 56 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
+⭐ 56 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/BareNative/WebFront) · [官网](www.webfront.fr) · 组织维护 · 中文 README
 
 **给 C++ 开发者的 header-only 响应式 UI 框架，可由 LLM agent 构建**
 

@@ -1,10 +1,10 @@
 # Snailclimb/JavaGuide
 
-⭐ 159,992 · JavaScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Snailclimb/JavaGuide) · [官网](https://javaguide.cn) · 个人维护 · 中文 README
+⭐ 159,997 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Snailclimb/JavaGuide) · [官网](https://javaguide.cn) · 个人维护 · 中文 README
 
-**面向 Java/后端求职者的面试知识指南仓库**
+**Java 后端面试知识库：覆盖 Java、数据库、分布式与 AI 应用开发**
 
-以文章目录形式组织的后端面试知识指南，覆盖 Java 基础/集合/并发/JVM、Go、Python、计算机基础、数据库（MySQL/Redis/MongoDB）、分布式、高并发与系统设计等主题，每篇为知识点与面试题总结。README 提供在线阅读站点与面试突击版 PDF 入口，并推荐作者另开的大模型实战项目与 AIGuide（AI 应用开发面试指南）姊妹项目。内容为知识整理而非可运行软件，README 未提供安装或运行说明。
+一份 Java 及后端开发面试准备知识清单：按 Java 基础/集合/并发/JVM、Go、Python、计算机基础、数据库、分布式、系统设计等主题组织面试题与知识点总结文章，并新增 AI 应用开发面试指南，涵盖 LLM、Agent、RAG、MCP 等内容。提供在线阅读站点、面试突击版 PDF 与配套实战项目专栏；部分内容（搜索专栏、知识星球完整版）以预览或会员形式提供。内容为教程/文章集合，无可运行的软件本体。
 
 ## 筛选速览
 
@@ -26,16 +26,16 @@
 
 ## 能力要点
 
-- 按 Java/计算机基础/数据库/分布式/系统设计等主题组织的面试题总结目录
-- 提供在线阅读站（javaguide.cn）与面试突击版 PDF 下载入口
-- 含 AI 应用开发面试指南姊妹项目（LLM、Agent、RAG、MCP 等主题）
-- 支持 GitHub 与 Gitee 双仓库访问
+- Java 基础到 JVM/并发/集合的面试题与知识点总结
+- 覆盖数据库、分布式、高并发、系统设计等后端主题
+- AI 应用开发面试指南：LLM、Agent、RAG、MCP、Claude Code 等
+- 提供在线阅读站与面试突击版 PDF
 
 ## 适用场景
 
 - 系统准备 Java 后端面试
-- 按知识点查漏补缺学习 JVM、并发、MySQL、Redis 等主题
-- 准备中大厂系统设计与场景题面试
+- 按面试重点复习数据库、分布式与系统设计知识
+- 了解后端视角的 AI 应用开发面试内容
 
 ## 场景标签
 
@@ -43,8 +43,9 @@
 
 ## 证据(README 行号)
 
-> L1: **English** | **日本語** | **简体中文**
-> L12: > - **大模型实战项目**： ⭐AI 智能面试辅助平台 + RAG 知识库（基于 Spring Boot 4.0 + Java 21 + Spring AI 2.0，非常适合作为学习和简历项目，学习门槛低）。
+> L20: ## AI 应用开发面试指南
+> L22: 面向后端开发者的 AI 应用开发、AI 编程实战与面试指南已开源，涵盖 LLM、Agent、RAG、MCP、Claude Code、Codex 等核心技术与工程实践。对标 JavaGuide！有帮助的话，欢迎 Star！
+> L29: - ⭐Java 后端面试通关计划（涵盖后端通用体系） (一定要看 :+1:)
 
 ## 星数曲线
 
@@ -60,4 +61,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b7d16df0e8fc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0b4c2591dd01` · [字段定义](../../DATASET.md)*

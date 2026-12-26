@@ -1,6 +1,6 @@
 # nMaroulis/protolink
 
-⭐ 85 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
+⭐ 84 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/nMaroulis/protolink) · [官网](https://nmaroulis.github.io/protolink/) · 个人维护
 
 **A2A 优先的 Python agent 框架：构建可插拔多智能体系统**
 

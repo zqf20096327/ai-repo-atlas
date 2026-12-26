@@ -1,6 +1,6 @@
 # ManiraM-1/spacejump
 
-⭐ 36 · Kotlin · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
+⭐ 37 · Kotlin · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ManiraM-1/spacejump) · [官网](https://github.com/ManiraM-1/spacejump/releases/latest) · 个人维护
 
 **语音操控 Android 手机的开源 GUI 代理应用**
 

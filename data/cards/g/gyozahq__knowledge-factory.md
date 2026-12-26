@@ -1,6 +1,6 @@
 # gyozahq/knowledge-factory
 
-⭐ 6 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/gyozahq/knowledge-factory) · 组织维护
+⭐ 6 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gyozahq/knowledge-factory) · 组织维护
 
 **让企业 agent 从纠错中沉淀知识与记忆的学习工厂**
 

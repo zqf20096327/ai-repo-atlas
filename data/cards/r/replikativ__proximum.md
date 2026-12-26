@@ -1,6 +1,6 @@
 # replikativ/proximum
 
-⭐ 34 · Clojure · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/replikativ/proximum) · [官网](https://datahike.io/proximum) · 组织维护
+⭐ 34 · Clojure · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/replikativ/proximum) · [官网](https://datahike.io/proximum) · 组织维护
 
 **面向 Clojure/Java 开发者的可版本化向量数据库库**
 

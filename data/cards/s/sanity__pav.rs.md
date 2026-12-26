@@ -1,6 +1,6 @@
 # sanity/pav.rs
 
-⭐ 13 · Rust · 推送 2026-03-25 · [GitHub](https://github.com/sanity/pav.rs) · [官网](https://crates.io/crates/pav_regression) · 个人维护
+⭐ 14 · Rust · 推送 2026-03-25 · [GitHub](https://github.com/sanity/pav.rs) · [官网](https://crates.io/crates/pav_regression) · 个人维护
 
 **Rust 实现的保序回归（PAV 算法）库**
 

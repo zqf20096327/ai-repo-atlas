@@ -1,6 +1,6 @@
 # renezander030/capcut-cli
 
-⭐ 1,428 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
+⭐ 1,432 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/renezander030/capcut-cli) · [官网](https://renezander.com/projects/capcut-cli) · 个人维护
 
 **供编辑与 LLM agent 驱动的剪映/CapCut 草稿命令行工具**
 

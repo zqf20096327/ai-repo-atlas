@@ -1,6 +1,6 @@
 # slb350/open-agent-sdk-rust
 
-⭐ 26 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/slb350/open-agent-sdk-rust) · 个人维护
+⭐ 26 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/slb350/open-agent-sdk-rust) · 个人维护
 
 **Rust 开发者构建 AI Agent 的 SDK，接入本地 OpenAI 兼容服务器**
 

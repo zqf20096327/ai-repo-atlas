@@ -1,6 +1,6 @@
 # Neywa-Labs/mlx-vlm
 
-⭐ 6,042 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
+⭐ 6,045 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/Neywa-Labs/mlx-vlm) · [官网](https://neywa-labs.github.io/mlx-vlm/) · 组织维护
 
 **在 Mac 上运行与微调多模态大模型的推理库**
 

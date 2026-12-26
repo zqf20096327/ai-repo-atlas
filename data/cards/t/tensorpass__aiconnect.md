@@ -1,10 +1,10 @@
 # tensorpass/aiconnect
 
-⭐ 831 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
+⭐ 966 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/tensorpass/aiconnect) · [官网](https://tensorpass.app/docs) · 组织维护
 
-**让网站 AI 聊天跑在访客自己 AI 账号上的 SDK**
+**网站 AI 功能 SDK：让访客用自己的 AI 账户回答**
 
-TensorPass 的开源 SDK：站点接入后，AI 聊天/搜索/回答的推理请求由访客自己的 ChatGPT、Claude、Gemini、Grok 或 OpenRouter 账号承担，站点无需持有 provider 密钥、不支付每次回答的费用。请求路径为页面 SDK → AI Wallet（浏览器扩展或 iOS/Android 应用）→ provider，凭据保存在访客钱包内；站点数据与工具以 MCP server 形式暴露，模型经 SDK 调用。提供 React 组件、Web Components、WordPress 插件与 Claude Code 插件，npm 分发，React 19+ 为 React 包的运行要求。
+TensorPass 的开源 SDK，供网站添加 AI 聊天、可回答的搜索栏或 AI 模式，推理跑在访客自己的 ChatGPT/Claude/Gemini/OpenRouter 等账户上，网站不付费、不持提供商密钥。访客通过 AI Wallet 浏览器扩展或 TensorPass iOS/Android 应用连接账户；网站以 MCP server 暴露自有数据与工具，SDK 在页面与钱包间转发请求与流式回答。含 React、Web Components 包、WordPress/Claude Code 插件及多个示例工程。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ TensorPass 的开源 SDK：站点接入后，AI 聊天/搜索/回答的推理请
 
 ## 能力要点
 
-- 访客账号承担推理成本，站点无需 provider 密钥
-- 凭据保存在 AI Wallet 扩展/应用内，页面经 window.aiwallet 连接
-- 站点数据与工具以 MCP server 暴露，模型经 SDK 回环调用
-- 提供 React、Vue、Next.js、WordPress、Shopify 等栈的接入方式
+- 推理费用计入访客自身订阅计划，网站不需提供商密钥
+- 网站以 MCP server 暴露数据/工具，模型经页面调用
+- 提供 React hooks、Web Components（<aiconnect-chat>/<aiconnect-search>）与 WordPress 插件
+- site key 机制启用免费额度、登录、Explore 列举与 connector
 
 ## 适用场景
 
-- 给文档站或电商站加一个由访客账号付费的 AI 聊天
-- 把站内目录查询、预订查询以 MCP 工具形式交给访客的模型调用
-- 避免自己维护 API key 的速率限制与滥用成本
+- 给文档站添加基于站点内容的 AI 问答
+- 电商目录搜索与预订查询接入访客自有模型
+- 为 WordPress/Shopify 站点嵌入 AI 聊天
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L87: AI Connect is the open source SDK of TensorPass that lets the AI features of a website run on the AI account each v
+> L95: AI Connect is for sites that want a chat, a search bar that answers, or an AI mode, without paying for every answer
 > L123: The SDK is four packages under the `@tensorpass` scope, plus a demo, three examples, a WordPress plugin and a Clau
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `41bf129cf88e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `96390004759a` · [字段定义](../../DATASET.md)*

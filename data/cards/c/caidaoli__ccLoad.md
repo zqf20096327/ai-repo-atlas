@@ -1,10 +1,10 @@
 # caidaoli/ccLoad
 
-⭐ 454 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/caidaoli/ccLoad) · [官网](https://ccload.xyz) · 个人维护 · 中文 README
+⭐ 452 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/caidaoli/ccLoad) · [官网](https://ccload.xyz) · 个人维护 · 中文 README
 
-**自托管 AI API 网关：聚合密钥与订阅账号，故障转移与成本追踪**
+**自托管 AI API 网关：聚合多上游密钥与订阅账号供 Claude Code 等客户端**
 
-ccLoad 是一个自托管的 AI API 网关，用 Go 编写并内置 SQLite 与管理控制台。它将官方 API 密钥、第三方中转服务和 ChatGPT/Claude 等订阅账号统一为通道，客户端只需配置 ccLoad 地址与 ccLoad token 即可访问；支持按模型名路由、上游失败时的透明故障转移与指数退避冷却、协议转换（Anthropic Messages/OpenAI Chat/Codex Responses/Gemini），以及按通道和 token 的花费上限与成本统计。安装需设置管理员密码 CCLOAD_PASS，默认监听 8080 端口。
+运行在自己电脑或服务器上的网关程序，用 Go 编写，内置 SQLite 与管理控制台。将官方 API key、中转服务、ChatGPT/Claude 订阅账号等上游配置为 Channel，客户端只需 ccLoad 地址与 token 即可访问，客户端不接触真实上游密钥。按模型名选择通道，支持优先级加权轮询、按作用域分级冷却的故障转移、四种客户端协议间的相互转换、请求前敏感信息占位替换，以及按通道与 token 的费用统计与限额。提供 Docker、Docker Compose、Homebrew、二进制及 Hugging Face Spaces 部署方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ccLoad 是一个自托管的 AI API 网关，用 Go 编写并内置 SQLite 与�
 
 ## 能力要点
 
-- 支持订阅账号与 API 密钥混合作为通道（Codex/ChatGPT、Claude、Vertex AI 等）
-- 客户端无感知的故障转移与通道级冷却（指数退避、尊重上游重置时间）
-- 跨协议转换：Anthropic/OpenAI/Codex/Gemini 客户端可访问任何服务的通道
-- 按通道与 token 的花费上限、成本统计（含缓存读写与长上下文计费）
+- 订阅账号接入：Codex/ChatGPT、Claude、Cursor 等账号可登录为通道
+- 协议转换：Anthropic Messages、OpenAI Chat、Codex Responses、Gemini 客户端互通
+- 分级故障转移与指数退避冷却，SSE 流内限流与伪 200 错误计入失败
+- 费用统计覆盖缓存读写、长上下文分档与图像生成，支持按日/月限额
 
 ## 适用场景
 
-- 多个 AI 订阅与 API 密钥统一管理，配额耗尽时 Claude Code/Codex 会话不中断
-- 团队共享模型访问，为成员分配带预算与并发限制的 token
-- 运维多条上游通道，按优先级与健康状态调度
+- 多个 AI 订阅与备用 API key 合并使用，配额耗尽自动切换
+- 团队共享模型访问，给成员分配带预算与并发限制的 token
+- 管理多上游通道的优先级、健康检查与请求日志
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ ccLoad 是一个自托管的 AI API 网关，用 Go 编写并内置 SQLite 与�
 ## 证据(README 行号)
 
 > L3: **Self-hosted AI API gateway for Claude Code, Codex, Gemini, and OpenAI-compatible clients.**
-> L20: ccLoad is a gateway you run on your own computer or server. It manages all of those sources, and every client only 
-> L201: - **Any client on any upstream**: Anthropic Messages, OpenAI Chat, Codex Responses and Gemini clients can all use 
+> L18: You may have several AI sources: official API keys, third-party relay services, and ChatGPT or Claude subscriptions
+> L191: - **Any client on any upstream**: Anthropic Messages, OpenAI Chat, Codex Responses and Gemini clients can all use 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-17 · 置信度 high · 依据 README sha `13202b860b73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b343c383af22` · [字段定义](../../DATASET.md)*

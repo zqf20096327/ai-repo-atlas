@@ -1,10 +1,10 @@
 # saya-ch/dsh-mobile
 
-⭐ 1,164 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/saya-ch/dsh-mobile) · 个人维护 · 中文 README
+⭐ 1,168 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/saya-ch/dsh-mobile) · [官网](https://dsh-mobile.saya.work/) · 个人维护 · 中文 README
 
-**在手机上安全访问电脑端 DeepSeek Harness 的插件与 Android App**
+**手机远程使用电脑 DeepSeek Harness 的插件与 App**
 
-DeepSeek Harness 的社区插件与配套客户端：手机浏览器或 Android App 通过局域网连接电脑，或经 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理、iroh 等远程通道接入，继续使用电脑上的会话、工作区、消息和工具。提供移动端触屏布局、扫码/链接/密钥配对与多设备管理、独立 HTTPS 与设备令牌的安全机制、iOS 主屏幕 PWA 与网页推送，以及通过 `/mobile <需求>` 在对话中定制手机界面。插件不修改 DeepSeek Harness 源码。
+DSH Mobile 是 DeepSeek Harness 的社区插件，配套 Android App 与 Windows 客户端（alpha 预览），让手机浏览器或 App 通过局域网或远程通道连接电脑，继续使用电脑端的会话、工作区、消息和工具。支持 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理与 iroh 六种远程通道，以及 iPhone/iPad 主屏幕 Web App 与网页推送。安全上采用独立 HTTPS 与设备配对、私有 CA、凭据存 Keystore；插件不修改 DeepSeek Harness 源码。Windows 客户端以预发布形式单独发布。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ DeepSeek Harness 的社区插件与配套客户端：手机浏览器或 Android 
 
 ## 能力要点
 
-- 六种远程通道加局域网连接，通道选择指南与一键诊断
-- 扫码/链接/密钥配对与设备管理，独立 HTTPS 与私有 CA 机制
-- iPhone/iPad 主屏幕 PWA 与六类网页推送
-- 在 DSH 对话中用 `/mobile <需求>` 定制手机端界面
+- 局域网与 6 种远程通道：Tailscale、cpolar、cloudflared、FRP、反向代理、iroh 加密直连
+- iPhone/iPad 主屏幕 Web App（PWA）网页推送，页面关闭或锁屏后可接收
+- 扫码/链接/密钥一次配对，多设备管理、一键诊断与脱敏报告
+- 在 DSH 对话中用 /mobile <需求> 定制手机端
 
 ## 适用场景
 
-- 在手机上继续操作电脑端 DeepSeek Harness 的会话与工具
-- 离开电脑所在网络时通过远程通道保持访问
-- iPhone 上以免安装的 Web App 方式使用并接收推送
+- 离开电脑时用手机继续 DSH 上的会话与任务
+- 多台电脑统一在 App 设备列表中管理配对
+- iPhone 无原生 App 时用 PWA 接收任务提醒
+- 排查远程连接不通时生成诊断报告
 
 ## 场景标签
 
@@ -37,8 +38,8 @@ DeepSeek Harness 的社区插件与配套客户端：手机浏览器或 Android 
 
 ## 证据(README 行号)
 
-> L49: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
-> L79: - **在手机上继续电脑端的工作**：同一份会话、工作区、消息和工具，实时同步。
+> L47: DSH Mobile 是一个 DeepSeek Harness 插件，让手机浏览器或 Android App 通过局域网，或可选的 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反向代理
+> L84: - **移动访问 skill**：可选文档组件向 agent 提供六种远程通道与局域网各自的配置字段、状态位置、错误码含义和管理接口，使配置和排障可在对话中完成。说明。
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `808a5a42c374` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3a75d0011f07` · [字段定义](../../DATASET.md)*

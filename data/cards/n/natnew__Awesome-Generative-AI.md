@@ -1,6 +1,6 @@
 # natnew/Awesome-Generative-AI
 
-⭐ 34 · MIT · 推送 2026-11-21 · [GitHub](https://github.com/natnew/Awesome-Generative-AI) · [官网](https://generative-ai-hub.gitbook.io/awesomegenerativeai/) · 个人维护
+⭐ 34 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/natnew/Awesome-Generative-AI) · [官网](https://generative-ai-hub.gitbook.io/awesomegenerativeai/) · 个人维护
 
 **生成式 AI 资源清单：为学习者聚合工具、项目与教程**
 

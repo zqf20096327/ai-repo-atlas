@@ -1,6 +1,6 @@
 # alexrichi/screener-v2
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexrichi/screener-v2) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/alexrichi/screener-v2) · 个人维护
 
 **多交易所加密行情筛选桌面应用，带 AI 助手侧栏**
 

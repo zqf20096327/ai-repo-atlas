@@ -1,6 +1,6 @@
 # qmmughal/dotnet-agent-framework
 
-⭐ 12 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/qmmughal/dotnet-agent-framework) · 个人维护
+⭐ 13 · C# · MIT · 推送 2026-11-24 · [GitHub](https://github.com/qmmughal/dotnet-agent-framework) · 个人维护
 
 **.NET 8 多智能体编排框架：C# 构建自主 Agent 与 RAG 工作流**
 

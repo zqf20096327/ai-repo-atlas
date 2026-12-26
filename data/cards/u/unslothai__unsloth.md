@@ -1,10 +1,10 @@
 # unslothai/unsloth
 
-⭐ 85,205 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
+⭐ 85,317 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/unslothai/unsloth) · [官网](https://unsloth.ai) · 组织维护
 
-**本地运行并微调 LLM/扩散模型的桌面应用与训练框架**
+**本地运行与微调 LLM 及扩散模型的桌面应用**
 
-提供三种使用形态：桌面应用（Desktop）、Web UI（Studio）与代码库（Core）。功能覆盖本地运行与训练 LLM、MLX、GGUF 及图像/视频扩散、TTS、嵌入模型；支持 LoRA、QLoRA、GRPO、DPO、强化学习等训练方式；以 OpenAI 兼容 API 提供模型服务；通过 unsloth start 命令将本地模型接入 Claude Code、Codex 等编码 agent；含 RAG、网页搜索、数据集构建（PDF/CSV/DOCX）与 GGUF/NVFP4/FP8 导出部署。安装方式含安装包、Homebrew、Winget、Docker 与 pip。
+提供桌面应用、Web UI（Studio）与代码库（Core）三种形态，支持本地运行与训练 LLM、扩散、TTS、嵌入等模型，导出 GGUF、NVFP4、FP8 等格式；训练路径涵盖 LoRA、QLoRA、GRPO、DPO 与强化学习，并从 PDF/CSV/DOCX 构建数据集。以 OpenAI 兼容 API 提供服务，可接入 Claude Code、Codex 等 agent。支持 Windows、Linux、WSL 与 macOS，支持 NVIDIA、AMD、Intel GPU、CPU 与 Vulkan 后端。
 
 ## 筛选速览
 
@@ -27,27 +27,27 @@
 
 ## 能力要点
 
-- 本地运行与训练 LLM、扩散、TTS、嵌入等多类模型
-- OpenAI 兼容 API 服务与 LAN/远程 HTTPS 访问
-- unsloth start 一条命令接入 Claude Code/Codex/VS Code 等 agent
-- GGUF、NVFP4、FP8 等格式导出部署
+- 本地运行与微调 LLM、扩散、决策、TTS、嵌入模型，支持 LoRA/QLoRA/GRPO/DPO
+- 通过 unsloth start 一条命令将 Claude Code、Codex 等 agent 接入本地模型
+- OpenAI 兼容 API 服务，支持 LAN 与 Cloudflare HTTPS 远程访问
+- 提供 Kaggle/Colab 免费训练 notebook
 
 ## 适用场景
 
-- 在本机微调并导出 GGUF 格式模型
-- 将本地模型接入 Claude Code 等编码 agent 使用
-- 通过 Web UI 在局域网或远程访问本地模型
-- 从 PDF/CSV/DOCX 构建训练数据集
+- 在没有云端服务的情况下本地运行和微调开源模型
+- 把本地模型作为 Claude Code、Codex 等 agent 的后端
+- 将微调后的模型导出为 GGUF 等格式部署
+- 通过 Web UI 在局域网或远程设备上使用本地模型
 
 ## 场景标签
 
-`图像生成` `语音合成` `RAG` `微调` · 领域:内容生成
+`微调` `强化学习` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
 > L4: Unsloth is the first desktop app to run and train models.
-> L85: * **Fine-tuning:** Train LLMs, diffusion, decision, TTS, and embedding models 2× faster with 70% less VRAM with no 
-> L92: Unsloth Start connects Claude Code, Codex and other agents to local models with one command.
+> L74: * Run and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSee
+> L115: Unsloth can be used in three ways: **Unsloth Desktop**, the desktop app; **Unsloth Studio**, the web UI; or **Unsl
 
 ## 星数曲线
 
@@ -63,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `acfac46ec0a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4b809b5663e9` · [字段定义](../../DATASET.md)*

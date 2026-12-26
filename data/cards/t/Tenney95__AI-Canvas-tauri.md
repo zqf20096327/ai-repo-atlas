@@ -1,10 +1,10 @@
 # Tenney95/AI-Canvas-tauri
 
-⭐ 511 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
+⭐ 515 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Tenney95/AI-Canvas-tauri) · [官网](https://tenney95.github.io/AI-Canvas-tauri/) · 个人维护 · 中文 README
 
-**短剧创作者的本地优先 AI 无限画布，覆盖剧本到成片**
+**面向短剧创作者的本地优先 AI 画布与分镜视频生成桌面应用**
 
-基于 Tauri 2 + React 19 + React Flow 12 的桌面多模态画布应用，将文本、图像、视频、音频、动画、分镜与 3D 导演台组织为可连接节点。集成 ComfyUI 多服务器、RunningHub、云端模型 API 与本地 ONNX 模型，提供剧本/分镜写作、角色库与资产管理、逐帧动画编辑、内置多轨视频剪辑，以及可对话查询/修改画布的 Agent 与 MCP 外部控制。项目为本地优先存储，采用 Source-Available 许可，声明 Stars 达 1 万后转 MIT。
+基于 Tauri 2 + React 19 + React Flow 12 的桌面应用，将文本、图像、视频、音频、分镜、3D 等组织为可连接的画布节点，覆盖剧本写作、角色/场景/道具资产管理、分镜生成、图像与视频生成及内置多轨视频剪辑。生成能力通过连接 ComfyUI（本地/多服务器）、RunningHub、多家云模型 API 与本地 ONNX 模型实现；对话 Agent 可查询修改画布、调度 Skill 与子智能体；支持 MCP 外部控制（默认关闭）。提供桌面安装包下载，在线版仅支持部分画布功能。
 
 ## 筛选速览
 
@@ -16,31 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 多模态节点画布：文本/图像/视频/音频/动画/分镜/全景/3D 可连接组织
-- 集成 ComfyUI、RunningHub、云端模型 API 与本地 ONNX 模型执行生成工作流
-- 对话 Agent 可查询/修改画布、派出只读子智能体，MCP 供外部工具控制画布与剪辑
-- 角色库与资产管理、剧集分集结构、内置视频剪辑器与多语言界面
+- 无限画布组织文本/图像/视频/分镜/3D 节点，短剧按剧集分画布并共享角色库
+- 连接 ComfyUI 多服务器、RunningHub、多家云端模型 API 与本地 ONNX 模型
+- 对话 Agent 支持多模型团队、Skill 调度、只读子智能体与项目记忆
+- 内置多轨视频剪辑器，支持 MCP 控制
 
 ## 适用场景
 
-- 从剧本、分镜到图像/视频生成完成 AI 短剧创作
-- 统一管理角色、场景、道具与素材库并跨项目复用
-- 用 ComfyUI 工作流与云端模型 API 编排生成链路
-- 在画布内完成多轨剪辑与成片导出
+- 从剧本到分镜到成片制作 AI 短剧
+- 统一管理角色、场景、道具与提示词素材库
+- 在画布上编排 ComfyUI 工作流批量生成图像与视频
+- 用对话助手修改画布、生成媒体或剪辑视频
 
 ## 场景标签
 
-`图像生成` `视频生成` `多模态` · 领域:内容生成
+`图像生成` `视频生成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L15: > 面向 **AI短剧创作、AI资产管理、图像/视频生成与分镜制作** 的本地优先 AI 多模态画布与可视化工作流桌面应用，集成 **ComfyUI、对话 AI Agent 与 MCP**，基于 **Tauri 2 + React
-> L103: |AI 与工作流|连接云端与自定义模型、ImagineArt、CCC、LibAPI 的文本/图片/视频/音频模型、ComfyUI 多服务器、RunningHub、通用工作流 API、Dreamina 和本地 ONNX 模型。|
-> L116: |对话 Agent 与创作协作|助手与剧本工作台可按需求调度已授权智能体和 Skill，支持多模型团队、候选成果审阅和应用。工作台顶部「Agent协作」统一配置执行方式、成员、模型与任务权限，沿用 Plan/B/C 模式、项目记
+> L108: |AI 与工作流|连接云端与自定义模型、ImagineArt、CCC、LibAPI 的文本/图片/视频/音频模型、ComfyUI 多服务器、RunningHub、通用工作流 API、Dreamina 和本地 ONNX 模型。|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `4b9425a991b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `211626ab7180` · [字段定义](../../DATASET.md)*

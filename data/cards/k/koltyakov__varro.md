@@ -1,6 +1,6 @@
 # koltyakov/varro
 
-⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://varro.one) · 个人维护
+⭐ 36 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/koltyakov/varro) · [官网](https://varro.one) · 个人维护
 
 **在 VS Code 内运行 OpenCode 的工作台扩展，管理 AI 编码会话**
 

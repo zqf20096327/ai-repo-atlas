@@ -1,6 +1,6 @@
 # kornia/kornia-rs
 
-⭐ 784 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
+⭐ 784 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kornia/kornia-rs) · [官网](https://docs.rs/kornia) · 组织维护
 
 **给 Rust/Python 开发者的低层 Rust 计算机视觉与图像 I/O 库**
 

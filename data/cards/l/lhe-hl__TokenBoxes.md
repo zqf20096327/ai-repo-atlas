@@ -1,6 +1,6 @@
 # lhe-hl/TokenBoxes
 
-⭐ 11 · JavaScript · 推送 2026-12-25 · [GitHub](https://github.com/lhe-hl/TokenBoxes) · [官网](https://tokenboxes.netlify.app/) · 个人维护 · 中文 README
+⭐ 50 · JavaScript · 推送 2026-12-26 · [GitHub](https://github.com/lhe-hl/TokenBoxes) · [官网](https://tokenboxes.netlify.app/) · 个人维护 · 中文 README
 
 **Windows 桌面小组件：汇总本机 AI 编程工具的 token 用量**
 

@@ -1,10 +1,10 @@
 # StarTrail-org/PixelRAG
 
-⭐ 11,481 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
+⭐ 11,482 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/StarTrail-org/PixelRAG) · [官网](https://arxiv.org/pdf/2606.28344) · 组织维护
 
-**把网页/PDF渲染成截图做视觉检索的 RAG 工具库**
+**像素级视觉 RAG：用截图而非文本解析检索网页与文档**
 
-将网页、PDF、图像渲染为截图分片，用经 LoRA 微调的 Qwen3-VL-Embedding 模型对图像直接嵌入与检索，保留 HTML 解析会丢失的表格、图表与版面结构。提供 pixelshot 渲染 CLI 与 pixelrag 分阶段流水线（chunk/embed/build-index/serve），默认 FAISS 索引并可选 Qdrant 后端，FastAPI 提供 CPU/GPU 搜索 API，另托管 828 万维基百科页面的预建索引。亦可作为 Claude Code 插件让 agent 截图读页面。
+研究项目（Berkeley SkyLab/BAIR/NLP 合作）的开源实现：将网页、PDF、图片渲染为截图分块，用 LoRA 微调的 Qwen3-VL-Embedding 模型嵌入图像并建立 FAISS 索引，直接在图像上做检索，保留表格、图表与版式信息。提供 pixelshot 渲染 CLI、分阶段 pipeline（chunk/embed/index/serve）、8.28M Wikipedia 预建索引的托管 API、Docker 部署与 Claude Code/opencode 插件。PDF 渲染依赖 poppler；训练为独立 uv 项目。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 截图分片直接做视觉检索，保留表格/图表/版面
-- 分阶段流水线可按 extra 拆分安装（pixelrag[embed]/[index]/[serve]）
-- 提供 8.28M 维基百科页面的托管索引与预建 FAISS 索引下载
-- Claude Code 插件 pixelbrowse 与 opencode 插件形式发布
+- 文档渲染为截图分块后直接图像检索，保留表格/图表/版式
+- LoRA 微调的 Qwen3-VL-Embedding-2B 适配器与训练集公开发布
+- 托管 API 提供预建的 8.28M Wikipedia 页面索引，支持以图搜图
+- 提供 Claude Code 插件（pixelbrowse）与 opencode npm 包
 
 ## 适用场景
 
-- 让 agent 截图并读取网页中的图表与表格
-- 对自己文档（PDF/网页）建立视觉索引并本地检索
-- 直接调用托管 API 对维基百科做含图像查询的搜索
+- 对含表格图表的网页/PDF 做视觉检索问答
+- 让 Claude 等编码 agent 截图读取网页而非解析 HTML
+- 本地自建文档的视觉搜索索引并提供 FastAPI 服务
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L53: PixelRAG renders documents — web pages, PDFs, images — as screenshots and retrieves over the
+> L104: Two pieces make this work: (1) rendering documents to images instead of parsing them to text, and
 > L105: (2) a `Qwen3-VL-Embedding` model, LoRA-fine-tuned on screenshot data, that embeds page images into
-> L116: |`pixelrag chunk` · `embed` · `build-index`|Tiles → vectors → FAISS index|`pip install 'pixelrag[embed]'`|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `dbedacf97e5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `cbf28a2e275d` · [字段定义](../../DATASET.md)*

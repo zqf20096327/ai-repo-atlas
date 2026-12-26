@@ -1,6 +1,6 @@
 # shanraisshan/agentic-engineering
 
-⭐ 27 · Python · 推送 2026-05-08 · [GitHub](https://github.com/shanraisshan/agentic-engineering) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
+⭐ 26 · Python · 推送 2026-05-08 · [GitHub](https://github.com/shanraisshan/agentic-engineering) · [官网](https://linkedin.com/in/shanraisshan) · 个人维护
 
 **AI 编码时代“代码是否重要”的辩论视频策展清单**
 

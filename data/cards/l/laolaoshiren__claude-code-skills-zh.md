@@ -1,10 +1,10 @@
 # laolaoshiren/claude-code-skills-zh
 
-⭐ 949 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
+⭐ 950 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/laolaoshiren/claude-code-skills-zh) · [官网](https://claude-skills.bt199.com/) · 个人维护 · 中文 README
 
-**面向中文开发者的 Claude Code 等 Agent Skills 精选清单与原创中文技能集**
+**面向中文开发者的 Claude Code Skills 精选清单与原创中文技能库**
 
-该仓库聚合面向 AI 编程 Agent 的 Skills 资源：收录 452+ 经人工核验的第三方技能条目，按热门/中文专属/自媒体/开发效率/内容创作/学术/Agent/金融等 8 类组织，并附 21 个高关注项目的中文深度指南；同时提供 24 个本仓原创中文技能（代码审查、防过度工程、SKILL.md 汉化体检、省 Token 模式等），支持 Claude Code 插件市场一键安装、npx skills 单装或手动拷贝到 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的技能目录。
+一个 awesome 型技能策展仓库：收录并人工核验 492+ 个 Claude Code / Codex / Cursor / Gemini CLI 可用的 SKILL.md 技能资源，按热门、中文专属、自媒体运营、开发效率、内容创作、学术科研、AI Agent、金融商业等 8 类组织，附官网交互筛选与 21 个项目的中文深度指南。同时自带 24 个 MIT 许可的原创中文技能（代码审查、省 Token 模式、SKILL.md 汉化体检、README 生成等），通过 Claude Code 插件市场、npx skills CLI、git clone 或 ZIP 镜像安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 24 个原创中文技能，含汉化体检、只读代码审查与省 Token 模式
-- 452+ 人工核验条目按 8 大分类组织，提供官网跨分类搜索
-- 兼容 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的 SKILL.md 目录规范
-- 提供插件市场、npx 单装、git clone 与国内镜像 ZIP 多种安装途径
+- 492+ 经人工核验真实资产与许可的第三方技能条目
+- 24 个仓库独有的原创中文技能（MIT 许可，附中文详解页）
+- 提供 Claude Code / Codex / Cursor / Gemini CLI / OpenClaw 的跨工具安装路径表
+- skill-translator 可将英文 SKILL.md 无损转中文触发版并做安全预检
 
 ## 适用场景
 
-- 为 Claude Code 快速装配中文代码审查与省 Token 技能
-- 把英文高星 SKILL.md 汉化为中文触发版并做安全预检
-- 按公众号/小红书/飞书等场景查找中文办公自动化技能
-- 接手陌生仓库前用目录树与架构图技能摸清结构
+- 为 Claude Code / Cursor 等 CLI Agent 快速挑选并安装技能
+- 把高星英文技能汉化为中文触发版本
+- 找公众号 / 小红书 / 飞书办公自动化相关技能
+- 接手陌生代码库时用目录树与架构图类技能先摸清结构
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L7: # 🛠️ Claude Code Skills 中文精选集
-> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 487+ | 按场景分类 | 复制即装 | 持续更新
+> L20: > 🚀 最实用的 Claude Code Skills / Agents / Plugins 合集 | 精选 492+ | 按场景分类 | 复制即装 | 持续更新
 > L122: ## 🎁 原创中文技能（24 个 · 本仓库独有）
+> L288: > **怎么读这份列表**：每条均经人工核验真实可复用资产与开源许可后收录，优先写清「对中文用户有什么用」及前置风险边界。带 **🇨🇳** 标记的项目提供中文文档或中文官网；下方已将「🌏 中文专属」默认展开，其余 7 类一键展开
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8ea4b0b3aaa3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e1fafba08c0f` · [字段定义](../../DATASET.md)*

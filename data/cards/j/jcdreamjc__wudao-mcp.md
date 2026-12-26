@@ -1,6 +1,6 @@
 # jcdreamjc/wudao-mcp
 
-⭐ 11 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/jcdreamjc/wudao-mcp) · [官网](https://data.quicktiny.cn/) · 组织维护 · 中文 README
+⭐ 11 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jcdreamjc/wudao-mcp) · [官网](https://data.quicktiny.cn/) · 组织维护 · 中文 README
 
 **面向 AI agent 的 A 股行情数据远程 MCP 服务器**
 

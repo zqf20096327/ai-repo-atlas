@@ -1,6 +1,6 @@
 # saltysalrua/Novelai-harness
 
-⭐ 25 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/saltysalrua/Novelai-harness) · 个人维护 · 中文 README
+⭐ 25 · Dart · MIT · 推送 2026-12-26 · [GitHub](https://github.com/saltysalrua/Novelai-harness) · 个人维护 · 中文 README
 
 **给 NovelAI 用户的第三方跨平台客户端与 AI 对话工作台**
 

@@ -1,6 +1,6 @@
 # selimsengil/ssdamn
 
-⭐ 21 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/selimsengil/ssdamn) · 个人维护
+⭐ 23 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/selimsengil/ssdamn) · 个人维护
 
 **在单张 16GB 显卡+少量内存的 PC 上本地运行超大 MoE 模型**
 

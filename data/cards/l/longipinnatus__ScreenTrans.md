@@ -1,6 +1,6 @@
 # longipinnatus/ScreenTrans
 
-⭐ 25 · Kotlin · GPL-3.0 · 推送 2026-06-01 · [GitHub](https://github.com/longipinnatus/ScreenTrans) · 个人维护 · 中文 README
+⭐ 25 · Kotlin · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/longipinnatus/ScreenTrans) · 个人维护 · 中文 README
 
 **Android 屏幕实时 OCR 翻译工具，可接入自定义 LLM API**
 

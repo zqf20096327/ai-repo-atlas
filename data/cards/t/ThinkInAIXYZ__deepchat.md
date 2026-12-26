@@ -1,16 +1,16 @@
 # ThinkInAIXYZ/deepchat
 
-⭐ 6,466 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
+⭐ 6,466 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/ThinkInAIXYZ/deepchat) · [官网](https://deepchat.thinkinai.xyz/) · 组织维护 · 中文 README
 
-**面向个人用户的本地优先 AI Agent 桌面客户端，集成多模型与 MCP**
+**本地优先的 AI Agent 桌面客户端，聚合多模型与工具**
 
-基于 Electron 的开源桌面客户端，将云端 LLM API 与本地 Ollama 模型、MCP 服务、ACP agent、Skills 及长时会话聚合在单一应用中。会话遵循 Tape.systems 理念，保留可恢复、可追溯的结构化工作历史并展示 token 预算。提供 Windows exe、macOS dmg、Linux AppImage/deb 安装包及 Homebrew 安装方式；Apache 2.0 许可，本地数据存储并支持网络代理。
+基于 Electron 的跨平台桌面应用，将云 API 与本地模型接入统一界面，围绕 Tape.systems 理念保存可恢复、可检查的会话过程。支持 MCP（多传输方式）、可安装的 Skills、ACP agent 集成，以及通过 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话。提供 Windows/macOS/Linux 安装包，Apache 2.0 许可，本地数据存储并支持网络代理。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 统一接入数十家云端模型供应商与本地 Ollama 管理
-- 完整 MCP 支持：Resources/Prompts/Tools、多种传输方式、一键安装
-- 兼容 Agent Skills 规范，可与 Claude Code、Cursor 等工具互导入 Skill
-- 支持从 Telegram、飞书、QQBot、Discord、微信 iLink 远程控制会话
+- Tape 会话记录：结构化保存请求序列与 token 预算，支持恢复与续跑
+- MCP 全量支持：Resources/Prompts/Tools、多传输、inMemory 服务与一键安装
+- ACP 集成使外部 agent 以模型选择器一级条目运行
+- Skills 可与 Claude Code、Codex、Cursor 等工具互相导入导出
 
 ## 适用场景
 
-- 在一个桌面应用中管理多个云端与本地模型的对话
-- 为对话安装领域 Skills 处理文档、代码审查等任务
-- 外出时通过消息应用远程操控桌面上的 agent 会话
-- 以 MCP 服务扩展工具能力如代码执行与文件操作
+- 在单一桌面应用中切换使用多家云模型与本地 Ollama
+- 通过聊天软件远程控制桌面上的长时 agent 会话
+- 为代码评审、文档、Office/PDF 任务安装可复用 Skills
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L3:  DeepChat - Open-Source Local-First AI Agent Desktop Client
-> L5:  DeepChat is an open-source, local-first AI agent desktop client with rich agent capabilities, designed around the T
-> L42: - **Unified Multi-Model Management**: One application supports mainstream cloud LLMs and local Ollama models, elimi
+> L24: DeepChat is a powerful open-source, local-first AI agent desktop client that brings together models, tools, Skills,
+> L105: - 🌐 **Multiple Cloud LLM Provider Support**: DeepSeek, OpenAI, Moonshot/Kimi, Grok, Gemini, Anthropic, and more
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `7c83d9ab14b4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d8092433d25a` · [字段定义](../../DATASET.md)*

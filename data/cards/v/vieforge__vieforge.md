@@ -1,6 +1,6 @@
 # vieforge/vieforge
 
-⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieforge/vieforge) · [官网](https://vieforge.dev) · 个人维护
 
 **给 AI 编程 Agent 降低云端 token 消耗的三层混合编排工具**
 

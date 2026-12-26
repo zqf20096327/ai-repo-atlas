@@ -1,10 +1,10 @@
 # Beliavsky/Fortran-code-on-GitHub
 
-⭐ 392 · Unlicense · 推送 2026-12-25 · [GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) · [官网](https://beliavsky.github.io/Fortran-code-on-GitHub/) · 个人维护
+⭐ 392 · Python · Unlicense · 推送 2026-12-26 · [GitHub](https://github.com/Beliavsky/Fortran-code-on-GitHub) · [官网](https://beliavsky.github.io/Fortran-code-on-GitHub/) · 个人维护
 
 **按主题分类的 GitHub Fortran 代码目录清单**
 
-以目录形式罗列 GitHub 上的 Fortran 代码，按艺术与音乐、天文学与天体物理、计算流体力学、地球科学、电子结构、有限元、线性代数、数值方法与优化等主题组织，每条附简短说明与作者信息，部分条目附带关联论文出处，另收录少量 GitLab 代码。目录开头指引读者参阅 fortran-lang 包索引，并邀请提交修改建议。条目本身为指向各仓库的链接列表，不含安装或运行本目录的说明。
+一个按主题组织的外部 Fortran 代码链接目录，覆盖艺术与音乐、天文天体物理等类别（可见部分），每个条目给出项目名、作者与功能说明，部分条目附关联论文信息；目录开头提示另见 fortran-lang 包索引，并收录少量 GitLab 代码。该仓库本身不提供可安装的软件，仅作为清单供用户检索相关领域的 Fortran 代码。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 按主题组织的 Fortran 代码仓库目录，附条目说明与作者
-- 部分条目附关联论文的期刊/年份出处
-- 开头指引 fortran-lang 包索引并接受提交修改建议
+- 按主题分类组织的 GitHub Fortran 代码目录
+- 条目附作者与功能描述，部分含关联论文引用
+- 收录少量 GitLab 来源代码
 
 ## 适用场景
 
-- 按主题查找特定领域的 Fortran 开源代码
-- 了解 Fortran 生态中数值方法、天体物理等方向的仓库分布
+- 查找某科学计算领域的现成 Fortran 代码
+- 了解天文/数值领域的 Fortran 项目分布
 
 ## 场景标签
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c09816101353` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `11983c8a2760` · [字段定义](../../DATASET.md)*

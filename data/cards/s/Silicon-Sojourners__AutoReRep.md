@@ -1,6 +1,6 @@
 # Silicon-Sojourners/AutoReRep
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Silicon-Sojourners/AutoReRep) · 组织维护 · 中文 README
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Silicon-Sojourners/AutoReRep) · 组织维护 · 中文 README
 
 **面向科研者的神经表示诊断多智能体框架**
 

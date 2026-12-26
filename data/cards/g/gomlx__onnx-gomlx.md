@@ -1,6 +1,6 @@
 # gomlx/onnx-gomlx
 
-⭐ 76 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/gomlx/onnx-gomlx) · 个人维护
+⭐ 76 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gomlx/onnx-gomlx) · 个人维护
 
 **Go 开发者的 ONNX 模型转换与推理库**
 

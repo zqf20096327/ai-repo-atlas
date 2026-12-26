@@ -1,10 +1,10 @@
 # alesha-pro/llm.asm
 
-⭐ 9,531 · Assembly · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
+⭐ 9,613 · Assembly · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/alesha-pro/llm.asm) · 个人维护
 
-**绕过 Linux/CUDA 的裸金属 UEFI Ring-0 AI 操作系统与 GPU 推理引擎**
+**绕过 Linux/CUDA 的裸机 UEFI Ring-0 AI 操作系统，直接运行 MoE 大模型**
 
-以纯 x86-64 NASM 与手写 Ampere SM86 SASS 实现的 UEFI Ring-0 可执行系统：从冷启动直接初始化 RTX 3090 GPU，本地运行 Qwen4-35B-A3B（64K 上下文占 22 GB VRAM），同时提供内置 Tiny C 编译器与 RAM-FS，模型可编写、编译并热重载 Ring-0 应用；附带纯 NASM TCP 栈提供 OpenAI 兼容 HTTP/SSE API 与 Web UI。硬件限制明确：需单张 RTX 3090（24 GB）与约 30–48 GB 系统内存；另支持 RDNA4 与 Linux 静态 ELF 模式。
+用纯 x86-64 NASM 与手写 Ampere SASS 实现的 UEFI Ring-0 可执行系统：从 UEFI 直接引导并自行初始化 RTX 3090 GPU（PCIe BAR0、GSP-RM 固件、GMMU），在无 Linux、无 CUDA、无 NVIDIA 驱动、无 libc 的环境下本地运行 Qwen4-35B-A3B，提供分屏聊天 UI、内置 Tiny C 编译器与 RAM-FS 供模型热更新应用，并通过自研 TCP/IP 栈在 :8080 暴露 OpenAI 兼容 API。限制：需 RTX 30xx/Ampere GPU 与 30+ GB 系统内存（加载器需将 GGUF 整块读入 RAM），主要面向 RTX 3090 验证；另提供 Linux 静态 ELF 与 RDNA4 引擎路径。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- UEFI 裸金属启动，零 Linux/CUDA/NVIDIA 驱动/libc 运行 35B MoE 模型
-- 内置 Tiny C 编译器与 RAM-FS，模型生成代码可原子热重载运行
+- UEFI Ring-0 直接引导，无 Linux/CUDA/NVIDIA 驱动/libc 依赖
 - 26,641 条手写 SM86 SASS 指令槽实现 GEMV/Tensor Core/MoE 内核
-- 纯 NASM TCP/IPv4 栈提供 ：8080 OpenAI HTTP/SSE API 与 Web UI
+- 内置 Tiny C 编译器与 RAM-FS，模型可编译并原子热更新 Ring-0 应用
+- 纯 NASM TCP/IPv4 栈提供 OpenAI 兼容 HTTP/SSE API 与 Web UI
 
 ## 适用场景
 
-- 在单张 RTX 3090 上脱离操作系统栈本地运行 35B 模型
-- 让模型在 Ring-0 中实时编写和热重载小型 C/HTML 应用
-- 研究 GPU 从 UEFI 冷启动到推理的底层初始化流程
+- 在没有操作系统的裸机上直接运行本地大模型推理
+- 研究 GPU 冷启动初始化与裸机 SASS 内核实现
+- 让模型在运行时自我修改并热加载原生应用
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L5: **A self-evolving Ring-0 AI operating system and GPU inference engine written in pure x86-64 NASM and hand-assembled
-> L26: Modern AI stacks pull in gigabytes of Linux, Python, PyTorch, CUDA runtime, and kernel drivers before generating a 
-> L31: - **`64K` Context in `22 GB` VRAM:** Streams **`Qwen4-35B-A3B`** (`UD-IQ4_XS` + `11 GiB` PLE N-gram table via `EFI_
+> L6: Boots straight onto an RTX 3090 from UEFI with **zero Linux, zero CUDA, zero NVIDIA driver, and zero `libc`** — runn
+> L56: Modern AI stacks pull in gigabytes of Linux, Python, PyTorch, CUDA runtime, and kernel drivers before generating a 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `7393a154e718` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3b8869d25ccd` · [字段定义](../../DATASET.md)*

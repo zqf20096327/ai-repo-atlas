@@ -1,6 +1,6 @@
 # gologinapp/gologin-mcp
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gologinapp/gologin-mcp) · [官网](gologin.com) · 组织维护
+⭐ 25 · TypeScript · MIT · 推送 2026-12-08 · [GitHub](https://github.com/gologinapp/gologin-mcp) · [官网](gologin.com) · 组织维护
 
 **让 AI 客户端通过对话管理 GoLogin 浏览器指纹与云会话的 MCP 服务器**
 

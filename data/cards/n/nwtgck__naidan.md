@@ -1,6 +1,6 @@
 # nwtgck/naidan
 
-⭐ 50 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
+⭐ 51 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nwtgck/naidan) · [官网](https://naidan.pages.dev/) · 个人维护
 
 **浏览器内运行的隐私优先本地 AI 聊天应用**
 

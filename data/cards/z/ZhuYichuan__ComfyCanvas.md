@@ -1,6 +1,6 @@
 # ZhuYichuan/ComfyCanvas
 
-⭐ 79 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZhuYichuan/ComfyCanvas) · [官网](https://zhuyichuan.github.io/ComfyCanvas/) · 个人维护 · 中文 README
+⭐ 80 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ZhuYichuan/ComfyCanvas) · [官网](https://zhuyichuan.github.io/ComfyCanvas/) · 个人维护 · 中文 README
 
 **ComfyUI 的纯前端无限画布 AI 创作工作台**
 

@@ -1,6 +1,6 @@
 # SenjuWoo/Ultimate-AI-Starter-Bundle
 
-⭐ 12 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle) · [官网](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle/releases) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle) · [官网](https://github.com/SenjuWoo/Ultimate-AI-Starter-Bundle/releases) · 个人维护
 
 **一个 Windows 安装器，让六个 AI 编码应用共享同一套技能与工具**
 

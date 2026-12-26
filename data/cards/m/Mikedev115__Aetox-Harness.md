@@ -1,6 +1,6 @@
 # Mikedev115/Aetox-Harness
 
-⭐ 155 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护
+⭐ 155 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Mikedev115/Aetox-Harness) · [官网](https://mikedev115.github.io/Aetox-landing/) · 个人维护
 
 **让 AI 代理在本地真实终端与浏览器中执行任务的桌面环境**
 

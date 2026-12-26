@@ -1,6 +1,6 @@
 # manurueda/dardo
 
-⭐ 172 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
+⭐ 187 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/manurueda/dardo) · [官网](https://heydardo.com) · 个人维护
 
 **语音操控 Mac 的开源桌面 agent，可复用已有 Claude/ChatGPT 订阅**
 

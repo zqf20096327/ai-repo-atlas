@@ -1,6 +1,6 @@
 # mahimairaja/voiceai
 
-⭐ 351 · Astro · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
+⭐ 355 · Astro · MIT · 推送 2026-12-25 · [GitHub](https://github.com/mahimairaja/voiceai) · [官网](https://voiceai.mahimai.ca) · 个人维护 · 中文 README
 
 **实时语音 Agent 开发的学习资源策展清单**
 

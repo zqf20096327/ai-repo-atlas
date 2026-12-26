@@ -1,6 +1,6 @@
 # vladfi1/phillip
 
-⭐ 599 · Python · GPL-3.0 · 推送 2026-07-06 · [GitHub](https://github.com/vladfi1/phillip) · 个人维护
+⭐ 601 · Python · GPL-3.0 · 推送 2026-07-06 · [GitHub](https://github.com/vladfi1/phillip) · 个人维护
 
 **基于深度强化学习的 SSBM（任天堂明星大乱斗DX）游戏 AI 玩家**
 

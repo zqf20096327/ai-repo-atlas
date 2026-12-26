@@ -1,10 +1,10 @@
 # 100yenadmin/hermes-plan-mode
 
-⭐ 1,278 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
+⭐ 1,379 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/100yenadmin/hermes-plan-mode) · 个人维护
 
-**为 Hermes Agent 提供计划模式的插件：只读探索，批准后才能改文件**
+**为 Hermes Agent 提供计划模式插件：只读探索、审批后才解锁编辑**
 
-Hermes Agent 的插件，将 /plan 提示升级为工具级锁：规划阶段只放行一组只读工具，在 pre_tool_call 钩子处拦截文件写入、终端、代码执行、子代理与 MCP 工具，直到用户通过批准卡放行。流程包括用 clarify 卡片提问、Markdown 计划文件、单次批准整份计划、同回合执行并用 todo 列表跟踪进度。适用于 CLI、TUI、Desktop 及 Telegram/Slack/Discord 等消息平台，无需 API key 或额外依赖，要求 Hermes ≥0.21.3。Codex app-server 运行时与 /background、btw 侧代理不受该锁约束。
+一个 Hermes Agent 插件：输入 /plan 后，代理仅能使用只读工具探索代码，将计划写为 Markdown 文件并通过审批卡片提交；在用户批准前，文件写入、终端、代码执行、子代理与 MCP 工具均在 pre_tool_call 钩子处被拦截。批准后代理在同一回合实施计划并用 todo 列表跟踪进度。提供 /planmode status/list/resume/off 等命令，支持 CLI、TUI、Desktop 及 Telegram、Slack、Discord 等消息平台，无 API key 与额外依赖。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hermes Agent 的插件，将 /plan 提示升级为工具级锁：规划阶段只
 
 ## 能力要点
 
-- 在 pre_tool_call 钩子处只放行只读工具，文件写入与终端默认被拦截
-- 整份计划一次批准；计划变更后需重新批准
-- 同回合执行计划并在 todo 列表与进度卡中跟踪各步骤状态
-- 覆盖 CLI/TUI/Desktop 及 Telegram、Slack、Discord 等消息平台的批准 UI
+- 通过 pre_tool_call 钩子拦截写入类工具，计划批准前保持只读
+- 审批卡片支持自动接受编辑、逐文件审查或继续规划三种选择
+- 计划文件写入 <cwd>/.hermes/plans，变更后需重新审批
+- 同一张审批/进度卡片覆盖 CLI、TUI、Desktop 与多个消息平台
 
 ## 适用场景
 
-- 让 agent 先给出只读探索出的计划，批准后再动代码
-- 在 Telegram/Slack 等聊天平台远程审批 agent 的修改方案
-- 限制 agent 在规划阶段误写文件或执行命令
+- 让代理先出计划、经我批准后再动手改代码
+- 在 Telegram/Slack 上审批代理的编码计划
+- 逐文件审查代理的每一次写入与补丁
 
 ## 场景标签
 
-`编码 Agent` `Agent 框架` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you appro
-> L40: `/plan` in core Hermes is a prompt, which the model can ignore. Plan Mode turns it into a lock. The lock covers the
-> L43: It works on every interactive Hermes surface (CLI, TUI, Desktop and the messaging platforms) with no core changes.
+> L21: No API keys and no extra dependencies. It needs Hermes 0.21.3 or newer on the classic CLI, and 0.21.5 (v2026.9.24) 
+> L46:  at Hermes' `pre_tool_call` hook, including file writes and patches, the terminal, code execution, sub-agents and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `f7eca0e40f4f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c244f943c4d2` · [字段定义](../../DATASET.md)*

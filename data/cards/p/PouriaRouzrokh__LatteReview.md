@@ -1,6 +1,6 @@
 # PouriaRouzrokh/LatteReview
 
-⭐ 128 · Jupyter Notebook · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/PouriaRouzrokh/LatteReview) · [官网](https://pouriarouzrokh.github.io/LatteReview) · 个人维护
+⭐ 129 · Jupyter Notebook · NOASSERTION · 推送 2026-11-17 · [GitHub](https://github.com/PouriaRouzrokh/LatteReview) · [官网](https://pouriarouzrokh.github.io/LatteReview) · 个人维护
 
 **用多 AI agent 自动化系统综述筛选的 Python 低代码包**
 

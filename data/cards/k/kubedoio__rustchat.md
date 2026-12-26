@@ -1,6 +1,6 @@
 # kubedoio/rustchat
 
-⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kubedoio/rustchat) · [官网](https://rustchat.io) · 组织维护
+⭐ 53 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kubedoio/rustchat) · [官网](https://rustchat.io) · 组织维护
 
 **为技术团队提供自托管的实时沟通基础设施（含 AI Agent）**
 

@@ -1,6 +1,6 @@
 # sameer-manek/neutrino2-pascal-cuda
 
-⭐ 3 · Cuda · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sameer-manek/neutrino2-pascal-cuda) · 个人维护
+⭐ 6 · Cuda · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sameer-manek/neutrino2-pascal-cuda) · 个人维护
 
 **在 Pascal 老卡（GTX 1080 Ti）上用 CUDA 内核运行 Neutrino-2 的本地推理服务**
 

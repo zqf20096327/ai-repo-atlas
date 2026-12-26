@@ -1,6 +1,6 @@
 # monetjoe/pianos
 
-⭐ 35 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/monetjoe/pianos) · [官网](https://www.modelscope.cn/models/ccmusic-database/pianos/resolve/master/mat.jpg) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **钢琴录音 mel 频谱图分类研究项目（镜像页）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

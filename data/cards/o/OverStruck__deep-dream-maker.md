@@ -1,6 +1,6 @@
 # OverStruck/deep-dream-maker
 
-⭐ 55 · JavaScript · GPL-3.0 · 推送 2026-02-16 · [GitHub](https://github.com/OverStruck/deep-dream-maker) · 个人维护
+⭐ 54 · JavaScript · GPL-3.0 · 推送 2026-02-16 · [GitHub](https://github.com/OverStruck/deep-dream-maker) · 个人维护
 
 **Google Deep Dream 的 Web 图形界面，免终端生成迷幻图像**
 

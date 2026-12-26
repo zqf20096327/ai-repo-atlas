@@ -1,10 +1,10 @@
 # AbrahamPaulJ/nightmare-mobile
 
-⭐ 528 · Kotlin · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · 个人维护
+⭐ 537 · Kotlin · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AbrahamPaulJ/nightmare-mobile) · [官网](https://abrahampaulj.github.io/nightmare-mobile/) · 个人维护
 
-**在安卓手机 NPU 上本地生成图像/视频/音乐的节点图应用**
+**在手机端离线生成 AI 图像、视频和音乐的 Android 应用**
 
-面向安卓用户的 ComfyUI 式节点图应用，在骁龙 Hexagon NPU 上本地运行文生图、视频与音乐生成模型（FLUX.2、Z-Image、Qwen Image、SDXL、Wan 2.2、ACE-Step 等 50+ 模型），无需服务器或云服务。关键机制：对 stable-diffusion.cpp/ggml Hexagon 后端的 180+ 补丁、INT8 NPU 内核、Wan 2.2 14B 从存储流式加载、CivitAI/Hugging Face 模型站内下载且免转换导入、本地 API 兼容 A1111。限制：需 Android 12+ 与骁龙 Hexagon NPU，非骁龙芯片仅支持导入的 SDXL MNN 模型；许可为 CC BY-NC 4.0。
+面向 Android 用户的应用：模型下载一次后即可离线运行，无服务器、无账号、无云端上传。以 ComfyUI 风格的触控节点图组织生成流程，基于高通骁龙 Hexagon NPU 运行文本生图、图生图、局部重绘、视频与音乐生成模型，含 50 多个模型（FLUX.2 Klein、SDXL、Wan 2.2、ACE-Step 等）。支持导入 CivitAI/Hugging Face 的 safetensors 与 GGUF 微调权重，提供本地 AUTOMATIC1111 兼容 API。要求 Android 12+ 且需骁龙 NPU 芯片；无骁龙芯片时仅支持部分 SDXL 功能。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- ComfyUI 式节点图，触摸设计，含一步 Default 视图
-- 骁龙 Hexagon NPU 上运行 50+ 图像/视频模型及 INT8 模式
-- 音乐生成：ACE-Step 1.5、YuE2、ACE-Music V1 Flash
-- 离线运行，无上传；本地 API 兼容 A1111 /sdapi/v1/txt2img
+- ComfyUI 风格触控节点图，模型下载一次后完全离线运行
+- 在骁龙 Hexagon NPU 上运行 50 多个图像/视频/音乐模型
+- 支持 CivitAI 与 Hugging Face 的 safetensors/GGUF 微调直接导入
+- 本地 API 兼容 AUTOMATIC1111 /sdapi/v1/txt2img 接口
 
 ## 适用场景
 
-- 手机上离线本地生成图像、视频和歌曲
-- 在触屏上用节点图编排多模型生成流程
-- 把手机作为其他应用的本地图像生成后端
-- 直接在手机上运行 CivitAI 微调模型与 LoRA
+- 在没有网络的手机上离线生成 AI 图像和视频
+- 用节点图自由组合模型搭建个人生成流程
+- 在手机上直接下载和运行 CivitAI 社区微调模型
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: **ComfyUI-style image and video generation on an Android phone, running on the Snapdragon NPU.**
-> L4: FLUX.2, Z-Image, Qwen Image, SDXL, Ideogram 4, Wan 2.2 video and over 50 more models, as a node graph made for
+> L3: **A free Android app that makes AI pictures, video and music on the phone itself.** Download a model once, then it
+> L4: works offline: no server, no account, no cloud. ComfyUI-style nodes made for touch, running on the Snapdragon NPU, w
 > L27: - **A real node graph, made for fingers**: ComfyUI's nodes and wires, with a one-step Default view when you just
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9923d24564e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `deb19dacf3b9` · [字段定义](../../DATASET.md)*

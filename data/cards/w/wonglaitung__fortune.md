@@ -1,6 +1,6 @@
 # wonglaitung/fortune
 
-⭐ 93 · Python · 推送 2026-12-25 · [GitHub](https://github.com/wonglaitung/fortune) · [官网](https://youtu.be/HYgRkucZPcw?si=fc1y8OnoLWW4edOF) · 个人维护 · 中文 README
+⭐ 93 · Python · 推送 2026-12-26 · [GitHub](https://github.com/wonglaitung/fortune) · [官网](https://youtu.be/HYgRkucZPcw?si=fc1y8OnoLWW4edOF) · 个人维护 · 中文 README
 
 **面向港股/A股量化研究者的大模型+机器学习分析框架**
 

@@ -1,6 +1,6 @@
 # ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide
 
-⭐ 16 · 推送 2026-12-22 · [GitHub](https://github.com/ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 17 · 推送 2026-12-22 · [GitHub](https://github.com/ArmaniGustafsson016225/coregold-usdt-vcc-frontier-model-forum-nvidia-spacexsi-usdt-trc20-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **用 USDT(TRC20) 给 CoreGold 虚拟卡充值的新手步骤指南**
 

@@ -1,6 +1,6 @@
 # pbellato2-lgtm/local-agent
 
-⭐ 8 · JavaScript · 推送 2026-11-11 · [GitHub](https://github.com/pbellato2-lgtm/local-agent) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **Windows 本地 AI Agent 桌面客户端，直连所选 AI 提供商**
 

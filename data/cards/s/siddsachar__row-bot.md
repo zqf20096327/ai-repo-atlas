@@ -1,6 +1,6 @@
 # siddsachar/row-bot
 
-⭐ 1,702 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/siddsachar/row-bot) · [官网](https://row-bot.ai) · 个人维护
+⭐ 1,703 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/siddsachar/row-bot) · [官网](https://row-bot.ai) · 个人维护
 
 **本地优先的桌面 AI 助手：记忆、代理与工具执行**
 

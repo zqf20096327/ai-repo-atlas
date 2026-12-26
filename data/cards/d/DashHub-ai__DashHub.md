@@ -1,6 +1,6 @@
 # DashHub-ai/DashHub
 
-⭐ 46 · TypeScript · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/DashHub-ai/DashHub) · [官网](https://dashhub.ai) · 组织维护
+⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-05-06 · [GitHub](https://github.com/DashHub-ai/DashHub) · [官网](https://dashhub.ai) · 组织维护
 
 **团队自托管的 AI 工作台：统一接入多模型共享协作**
 

@@ -1,6 +1,6 @@
 # SilvioBaratto/optimizer
 
-⭐ 177 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/SilvioBaratto/optimizer) · 个人维护
+⭐ 177 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/SilvioBaratto/optimizer) · 个人维护
 
 **基于 skfolio 的投资组合优化工具集与 LLM 桥接的纸面交易工作台**
 

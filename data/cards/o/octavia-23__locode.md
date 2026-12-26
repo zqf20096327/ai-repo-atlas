@@ -1,6 +1,6 @@
 # octavia-23/locode
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
+⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
 
 **面向 <16GB 显存的本地 AI 编码代理，Windows 桌面与 CLI**
 

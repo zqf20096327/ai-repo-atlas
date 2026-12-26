@@ -1,6 +1,6 @@
 # TheAlexPG/ArchFlow
 
-⭐ 22 · Python · AGPL-3.0 · 推送 2026-05-18 · [GitHub](https://github.com/TheAlexPG/ArchFlow) · [官网](https://archflow.tools) · 个人维护
+⭐ 23 · Python · AGPL-3.0 · 推送 2026-05-18 · [GitHub](https://github.com/TheAlexPG/ArchFlow) · [官网](https://archflow.tools) · 个人维护
 
 **自托管的 C4 架构图协作平台，架构模型像代码一样分支评审**
 

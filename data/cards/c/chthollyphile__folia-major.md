@@ -1,10 +1,10 @@
 # chthollyphile/folia-major
 
-⭐ 14,941 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
+⭐ 14,979 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/chthollyphile/folia-major) · [官网](https://folia-site.cielaniska.top/) · 个人维护 · 中文 README
 
-**本地/在线多平台音乐播放器，核心为全屏歌词动画**
+**以全屏歌词动画为核心的本地/Navidrome/在线多平台音乐播放器**
 
-以全屏沉浸式歌词播放为核心的在线音乐播放器，支持酷狗、QQ 音乐、Navidrome、本地音乐库，桌面端另支持波点音乐、YouTube Music 与 Spotify，并可经音源模组接入更多平台。提供 Electron 桌面端（Windows/macOS/Linux）与可部署到 Vercel/Cloudflare/Docker 的 Web 版；本地歌曲可自动匹配在线歌词与封面，支持 .lrc/.vtt/.ttml/.qrc/.yrc/.krc 等歌词文件；桌面版含 Folium 模组系统与模组市场，另有可选的 sync-server 跨设备同步设置与主题库。基于 AGPL-3.0 开源。
+Folia 是一个以全屏沉浸式歌词播放为核心的在线音乐播放器，支持酷狗、QQ 音乐、Navidrome、本地音乐库，桌面端另支持波点音乐、YouTube Music 与 Spotify，并可通过 Folium 音源模组接入更多平台。功能覆盖在线搜索播放、本地歌曲自动匹配在线歌词与封面、多种歌词文件格式识别（lrc/vtt/ttml/qrc 等）、AI 生成配色主题，以及桌面版模组市场。提供 Electron 桌面安装包（Windows/macOS/Linux）、Vercel/Cloudflare/Docker Web 部署、PWA 移动端使用，另附可选的自托管 sync-server 跨设备同步设置。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多种全屏歌词动画主题，参数可调并自适应窗口尺寸
-- 本地歌曲智能匹配在线歌词与封面，支持多种逐字歌词格式
-- Folium 模组系统：歌词动画、背景、音源等可在应用内安装管理
-- 提供 Vercel/Cloudflare/Docker 部署与可选 sync-server 跨设备同步
+- 多种全屏歌词动画，具备可调参数与响应式布局
+- AI 基于歌曲情绪与歌词内容生成沉浸式背景主题
+- Folium 模组系统：歌词动画、背景、音源等可扩展，含模组市场
+- 多形态分发：Electron 桌面安装包、Vercel/Cloudflare/Docker Web 部署、PWA
 
 ## 适用场景
 
-- 在桌面或浏览器上以全屏歌词动画听本地与在线音乐
-- 自托管 Navidrome 或接入第三方音源搭建私人听歌服务
-- 部署 PWA 在移动端使用，并跨设备同步外观设置
-- 为播放器开发歌词动画或音源模组
+- 在桌面端体验全屏歌词动画听歌
+- 用 Navidrome 或本地音乐库播放并自动匹配歌词
+- 自托管 Web 版并作为 PWA 在手机上使用
+- 跨设备同步外观设置与 AI 主题库
 
 ## 场景标签
 
- · 领域:音乐/媒体播放
+ · 领域:多媒体/音乐播放
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `ff2bf7965fb9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `eb533efc4a23` · [字段定义](../../DATASET.md)*

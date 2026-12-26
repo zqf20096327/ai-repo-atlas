@@ -1,6 +1,6 @@
 # Notchly/Notchly
 
-⭐ 63 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
+⭐ 64 · Swift · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Notchly/Notchly) · [官网](https://notchly.xyz) · 组织维护
 
 **把 MacBook 刘海变成控制面板的 macOS 应用，带 Codex AI 通知**
 

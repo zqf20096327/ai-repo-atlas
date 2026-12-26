@@ -1,6 +1,6 @@
 # kaushikharsh99/skemora
 
-⭐ 27 · TypeScript · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
+⭐ 28 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kaushikharsh99/skemora) · [官网](https://skemora.vercel.app) · 个人维护
 
 **在浏览器中交互式查看 AI 模型架构与逐层前向传播的工具**
 

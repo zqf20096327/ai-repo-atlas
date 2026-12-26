@@ -1,6 +1,6 @@
 # cobanov/PS5LM
 
-⭐ 948 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
+⭐ 950 · C++ · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/cobanov/PS5LM) · [官网](https://ps5lm.cobanov.dev) · 个人维护
 
 **让越狱 PS5 在主机 GPU 上原生运行 GGUF 模型的本地服务器**
 

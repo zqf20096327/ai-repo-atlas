@@ -1,6 +1,6 @@
 # YanXue54/Kept-R3
 
-⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-08 · [GitHub](https://github.com/YanXue54/Kept-R3) · 个人维护 · 中文 README
+⭐ 3 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/YanXue54/Kept-R3) · 个人维护 · 中文 README
 
 **零依赖 Node.js 本地对话记忆与检索引擎，面向单机应用**
 

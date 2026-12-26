@@ -1,6 +1,6 @@
 # sandipan/Book-BPB-11-Image-Processing-Masterclass-with-Python
 
-⭐ 29 · Jupyter Notebook · MIT · 推送 2026-07-05 · [GitHub](https://github.com/sandipan/Book-BPB-11-Image-Processing-Masterclass-with-Python) · [官网](https://www.amazon.com/Image-Processing-Masterclass-Python-Techniques/dp/9389898641/) · 个人维护
+⭐ 28 · Jupyter Notebook · MIT · 推送 2026-07-05 · [GitHub](https://github.com/sandipan/Book-BPB-11-Image-Processing-Masterclass-with-Python) · [官网](https://www.amazon.com/Image-Processing-Masterclass-Python-Techniques/dp/9389898641/) · 个人维护
 
 **图像处理图书配套代码库：60+问题的Python解法**
 

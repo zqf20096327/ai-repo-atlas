@@ -1,6 +1,6 @@
 # Markgatcha/universal-mcp-toolkit
 
-⭐ 16 · TypeScript · MIT · 推送 2026-12-03 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护 · 中文 README
+⭐ 16 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Markgatcha/universal-mcp-toolkit) · [官网](https://context-core.dev/umt/) · 个人维护 · 中文 README
 
 **为 AI agent 提供 31 个生产级 MCP 服务器的 monorepo 与统一 CLI**
 

@@ -1,6 +1,6 @@
 # SoMax1soft/mls-network-plugin
 
-⭐ 19 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 组织维护
+⭐ 20 · Java · NOASSERTION · 推送 2026-12-19 · [GitHub](https://github.com/SoMax1soft/mls-network-plugin) · [官网](https://mlsac.net) · 组织维护
 
 **给 Minecraft 服务器提供基于神经网络的作弊行为检测插件**
 

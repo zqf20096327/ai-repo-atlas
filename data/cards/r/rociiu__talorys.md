@@ -1,6 +1,6 @@
 # rociiu/talorys
 
-⭐ 1,509 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
+⭐ 1,510 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rociiu/talorys) · [官网](https://rociiu.github.io/talorys/) · 个人维护 · 中文 README
 
 **部署在你自己 Cloudflare 账户里的单用户个人 AI 助手**
 

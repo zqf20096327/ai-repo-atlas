@@ -1,6 +1,6 @@
 # DocRoms/Kronn
 
-⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
+⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/DocRoms/Kronn) · 个人维护 · 中文 README
 
 **自托管控制平面：统一编排 AI 编码代理与确定性工作流**
 

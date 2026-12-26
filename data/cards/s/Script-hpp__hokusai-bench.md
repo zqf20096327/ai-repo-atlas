@@ -1,6 +1,6 @@
 # Script-hpp/hokusai-bench
 
-⭐ 5 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Script-hpp/hokusai-bench) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Script-hpp/hokusai-bench) · 个人维护
 
 **面向个人用户的本地 LLM 基准测试与使用桌面应用**
 

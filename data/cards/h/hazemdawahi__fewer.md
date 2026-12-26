@@ -1,6 +1,6 @@
 # hazemdawahi/fewer
 
-⭐ 76 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
+⭐ 77 · Rust · Apache-2.0 · 推送 2026-12-16 · [GitHub](https://github.com/hazemdawahi/fewer) · 个人维护
 
 **Claude Code 的本地 token 节省工具：长输出只读摘要**
 

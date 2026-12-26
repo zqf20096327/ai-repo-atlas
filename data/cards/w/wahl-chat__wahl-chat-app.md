@@ -1,6 +1,6 @@
 # wahl-chat/wahl-chat-app
 
-⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/wahl-chat/wahl-chat-app) · [官网](https://wahl.chat) · 组织维护
+⭐ 12 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wahl-chat/wahl-chat-app) · [官网](https://wahl.chat) · 组织维护
 
 **德国选举政治问答聊天机器人平台（RAG，带来源佐证）**
 

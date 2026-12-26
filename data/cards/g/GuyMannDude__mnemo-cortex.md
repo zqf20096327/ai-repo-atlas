@@ -1,6 +1,6 @@
 # GuyMannDude/mnemo-cortex
 
-⭐ 162 · Python · MIT · 推送 2026-12-19 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
+⭐ 162 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GuyMannDude/mnemo-cortex) · [官网](https://projectsparks.ai) · 个人维护
 
 **给 AI agent 提供持久本地记忆的 MCP 服务器**
 

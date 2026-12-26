@@ -1,6 +1,6 @@
 # priyanshu-73/kairo
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/priyanshu-73/kairo) · [官网](https://kairo.grindos.in/) · 个人维护
+⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/priyanshu-73/kairo) · [官网](https://kairo.grindos.in/) · 个人维护
 
 **桌面 AI agent：看屏幕并代操作鼠标键盘，Linux+Windows**
 

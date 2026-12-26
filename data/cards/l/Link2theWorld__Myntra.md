@@ -1,6 +1,6 @@
 # Link2theWorld/Myntra
 
-⭐ 319 · Dart · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
+⭐ 329 · Dart · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
 
 **给 AI 编码代理防 IP 泄露的 Windows/macOS 桌面应用**
 

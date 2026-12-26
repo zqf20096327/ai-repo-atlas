@@ -1,6 +1,6 @@
 # josephgoksu/TaskWing
 
-⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
+⭐ 90 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/josephgoksu/TaskWing) · [官网](https://taskwing.app) · 个人维护
 
 **给编码 agent 的任务编排 CLI：并行沙箱构建并产出草稿 PR**
 

@@ -1,6 +1,6 @@
 # weighthouse/weighthouse
 
-⭐ 27 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/weighthouse/weighthouse) · [官网](https://weighthouse.ai/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/weighthouse/weighthouse) · [官网](https://weighthouse.ai/) · 个人维护
 
 **自托管 Hugging Face/ModelScope 模型库与下载管理器**
 

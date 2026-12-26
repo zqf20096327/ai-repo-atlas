@@ -1,10 +1,10 @@
 # GuqierMcl/MailX
 
-⭐ 889 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 个人维护 · 中文 README
+⭐ 906 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/GuqierMcl/MailX) · [官网](https://mailxapp.com) · 组织维护 · 中文 README
 
-**本地优先、带 AI 助手与 MCP 的多账户邮件客户端**
+**本地优先的 AI 原生桌面邮件客户端，统一管理多邮箱**
 
-基于 Rust 内核与系统 WebView（Tauri + React）的桌面邮件客户端，支持多账户统一收件箱、IMAP/SMTP/POP3 收发、本地全文搜索、队列发送与撤回重试、沙箱渲染与远程图片拦截。AI 部分：内置助手跨账户找出待回复邮件、起草回复并整理收件箱，可解释动作、引用来源邮件并在改动前询问；提供本地 MCP 服务器供外部工具接入；翻译支持自带 DeepL/Microsoft/Google 密钥。数据本地存储，无强制账户、云中继或遥测。提供 Windows/macOS/Linux 安装包、Homebrew、源码构建与自托管 Server。
+基于 Rust 核心 + 系统WebView（Tauri）构建的跨平台邮件客户端，支持添加多个 IMAP/SMTP/POP3 邮箱并统一收件箱，内置本地全文搜索、隔离沙箱渲染、发送队列与撤销重试。AI 部分：内置助手跨账户找出待回复邮件、起草回复并整理收件箱，可引用来源邮件并在改动前确认；支持接入自配模型提供商或本地 Ollama；内置本地 MCP 服务器供本地客户端连接。另可自托管 Server 版（预发布）在浏览器使用。提供 macOS/Windows/Linux 安装包。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 内置 AI 助手：识别待回复邮件、起草回复、整理收件箱，引用来源邮件并在改动前询问
-- 本地 MCP 服务器：外部客户端可读写账户、草稿、附件并直接发送（默认关闭，权限可分项控制）
-- 本地优先：邮件/草稿/附件存本地，本地全文搜索，零账户、零遥测，端到端加密配置同步（WebDAV/S3/Gist 等）
-- 预配置 19 家邮箱服务（含 Outlook OAuth、Gmail、QQ、163、Feishu 等），任意 IMAP/SMTP 可手动添加
+- 多邮箱统一收件箱：Gmail/iCloud/Outlook/QQ/163 等 19 个服务一键配置，其余 IMAP/SMTP 手动添加
+- 内置 AI 助手起草回复并整理收件箱，可接自配提供商或本地 Ollama
+- 本地 MCP 服务器（默认关闭），供本地客户端安全操作邮件与草稿
+- 本地优先：邮件/草稿/附件存本机，零账户、零遥测，沙箱渲染与远程图片默认拦截
 
 ## 适用场景
 
-- 把 Gmail、Outlook、QQ、163 等多个邮箱合并到一个收件箱统一阅读
-- 让 AI 助手找出需要回复的邮件并代拟草稿
-- 通过本地 MCP 客户端让外部工具安全地管理邮件
-- 在无云端依赖的本地环境下检索与阅读邮件
+- 把 Gmail、QQ 邮箱、企业 Exchange 等多个账户收进同一个收件箱
+- 让 AI 助手找出待回复邮件并起草回复，人工确认后发送
+- 在离线状态下阅读本地缓存的邮件并全文搜索
+- 自托管 Web 版在浏览器管理个人邮件工作区
 
 ## 场景标签
 
- · 领域:桌面应用/邮件客户端
+ · 领域:桌面工具/邮件客户端
 
 ## 证据(README 行号)
 
-> L5: The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.
 > L36: - **AI native** — The built-in assistant finds what needs a reply across all accounts, drafts responses, and helps 
 > L41: - **Local first** — Mail, drafts, and attachments live on your computer, with local full-text search and zero MailX
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1a80b13cb8f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `68eff95b45b5` · [字段定义](../../DATASET.md)*

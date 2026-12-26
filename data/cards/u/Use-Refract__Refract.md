@@ -1,6 +1,6 @@
 # Use-Refract/Refract
 
-⭐ 13 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Use-Refract/Refract) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Use-Refract/Refract) · 组织维护
 
 **自托管 LaTeX 工作区：AI 以 diff 提案方式协助写作**
 

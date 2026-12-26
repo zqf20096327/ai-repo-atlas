@@ -1,6 +1,6 @@
 # JKHeadley/instar
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JKHeadley/instar) · [官网](https://instar.sh) · 个人维护
 
 **个人持久 AI agent 运行时：调度、记忆与 Telegram 通道**
 

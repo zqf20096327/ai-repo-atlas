@@ -1,6 +1,6 @@
 # Joel-Todd-Swarm-Mechanics/RustMesh
 
-⭐ 5 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
+⭐ 6 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh) · [官网](https://github.com/Joel-Todd-Swarm-Mechanics/RustMesh/blob/main/docs/QUICKSTART.md) · 个人维护
 
 **把多台 Windows/Linux/macOS 机器 GPU 汇聚为加密本地 LLM 集群**
 

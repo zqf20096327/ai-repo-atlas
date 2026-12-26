@@ -1,6 +1,6 @@
 # fchavelli/tsseg
 
-⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
+⭐ 25 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/fchavelli/tsseg) · [官网](https://fchavelli.github.io/tsseg) · 组织维护
 
 **给数据科学家的时间序列分段工具库：变点/状态/在线检测**
 

@@ -1,6 +1,6 @@
 # deviationlab/deviantly-mcp
 
-⭐ 3 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/deviationlab/deviantly-mcp) · [官网](https://deviantly.ai) · 组织维护
+⭐ 4 · MIT · 推送 2026-12-16 · [GitHub](https://github.com/deviationlab/deviantly-mcp) · [官网](https://deviantly.ai) · 组织维护
 
 **Deviantly 官方 MCP 服务器：让 AI 助手接入 TikTok Shop 电商调研数据**
 

@@ -1,6 +1,6 @@
 # aditeyabaral/MechInterpLens
 
-⭐ 11 · Python · MIT · 推送 2026-12-11 · [GitHub](https://github.com/aditeyabaral/MechInterpLens) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aditeyabaral/MechInterpLens) · 个人维护
 
 **小模型机制可解释性研究的起步模板：训练玩具模型并定位关键神经元**
 

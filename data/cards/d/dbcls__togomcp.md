@@ -1,6 +1,6 @@
 # dbcls/togomcp
 
-⭐ 24 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
+⭐ 24 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dbcls/togomcp) · [官网](http://togomcp.rdfportal.org/) · 组织维护
 
 **让 AI 助手经 SPARQL 查询生命科学 RDF 数据库的 MCP server**
 

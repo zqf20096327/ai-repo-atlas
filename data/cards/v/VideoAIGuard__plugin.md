@@ -1,6 +1,6 @@
 # VideoAIGuard/plugin
 
-⭐ 857 · TypeScript · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/VideoAIGuard/plugin) · [官网](https://vag.xiaobaozi.cn/) · 组织维护 · 中文 README
+⭐ 856 · TypeScript · GPL-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/VideoAIGuard/plugin) · [官网](https://vag.xiaobaozi.cn/) · 组织维护 · 中文 README
 
 **B站/抖音/小红书的AI内容标注与评论区治理浏览器扩展**
 

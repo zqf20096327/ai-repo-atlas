@@ -1,16 +1,16 @@
 # dragonked2/alphacode
 
-⭐ 800 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
+⭐ 802 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dragonked2/alphacode) · [官网](https://alphacli.github.io/) · 个人维护
 
-**终端里的开源 AI 编码 agent：读写代码、跑测试并自行验证**
+**终端 AI 编程 agent：读代码、改文件、跑测试并自验证**
 
-用 Rust 编写的终端 AI 编码 agent：读取代码库、编辑文件、运行命令与测试、驱动 Firefox 浏览器会话、控制桌面应用，并复验自身改动，以循环方式执行“理解-规划-执行-观察-验证”。内置 AlphaCloud 免费模型层，无需 API key 即可启动；也可切换到 54+ 提供商（含本地模型），支持 Swarm 多 agent 并行、40+ 工具、技能/MCP/hook 扩展、会话断点恢复，提供桌面/Web GUI。MIT 许可，提供 Windows/macOS/Linux 一键安装脚本。
+Rust 编写的终端 AI 编程 agent，内置免费 AlphaCloud 模型层，无需 API key 即可启动。它读取代码库、规划任务、编辑文件、运行命令与测试、驱动 Firefox 会话与桌面应用，并以测试和 diff 复核自身产出；支持 Swarm 多 agent 并行、会话断点恢复、Skills/MCP/hooks 扩展。默认走 AlphaCloud，可通过 /model 切换到 54+ 提供商或本地模型。提供 macOS/Linux/Windows 一行式安装脚本，GUI 需浏览器或原生窗口，README 提示 AlphaCloud 免费层的可用性与用量限制可能变化。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 40+ 内置 agent 工具：文件、shell、web、浏览器、桌面 UI
-- AlphaCloud 免费内置模型层，无 API key/注册即可运行
-- Swarm 模式将大目标拆分到并行 agent；会话可跨重启/SSH 断连恢复
-- 驱动真实 Firefox 会话与原生桌面应用自动化
+- 40+ 内置 agent 工具（文件、shell、web、浏览器、桌面自动化）
+- 54+ 模型提供商，含 Ollama/LM Studio 本地模型与 OpenAI 兼容端点
+- Swarm 模式将大目标拆分给并行 agent
+- 会话持久化，可在重启、崩溃、SSH 断连后恢复
 
 ## 适用场景
 
-- 在终端里让 agent 修复 bug 并运行测试验证
-- 不注册 API key 免费试用 AI 编码助手
-- 用 Firefox 自动化完成网页操作任务
-- 多个 agent 并行拆解大型重构目标
+- 免费试用终端 AI 编程助手，无需注册与 API key
+- 让 agent 定位并修复 bug、运行测试并复核 diff
+- 自动化 Firefox 网页操作或桌面应用控制
+- CI/脚本中以 JSON 输出模式批量运行任务
 
 ## 场景标签
 
-`编码 Agent` `多智能体` `浏览器自动化` · 领域:Agent 开发
+`编码 Agent` `多智能体` `GUI 自动化` `浏览器自动化` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L9: **A free Claude Code alternative built in Rust.** AlphaCode reads your codebase, edits files, runs commands and test
 > L144: **AlphaCode is a free, open-source AI coding agent written in Rust that runs in your terminal.** Instead of only s
+> L148: It is an open-source alternative to terminal coding agents such as **Claude Code, Codex CLI, Aider, OpenCode, Gemi
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `268a482e704c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a33f09636ec5` · [字段定义](../../DATASET.md)*

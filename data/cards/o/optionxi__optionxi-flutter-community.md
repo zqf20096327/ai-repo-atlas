@@ -1,6 +1,6 @@
 # optionxi/optionxi-flutter-community
 
-⭐ 10 · Dart · MIT · 推送 2026-12-25 · [GitHub](https://github.com/optionxi/optionxi-flutter-community) · [官网](https://play.google.com/store/apps/details?id=com.optionxi.app) · 个人维护
+⭐ 10 · Dart · MIT · 推送 2026-12-26 · [GitHub](https://github.com/optionxi/optionxi-flutter-community) · [官网](https://play.google.com/store/apps/details?id=com.optionxi.app) · 个人维护
 
 **面向学习者的印度股市虚拟交易模拟 App（Flutter 开源前端）**
 

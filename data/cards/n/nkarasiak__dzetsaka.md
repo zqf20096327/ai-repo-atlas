@@ -1,6 +1,6 @@
 # nkarasiak/dzetsaka
 
-⭐ 99 · Python · GPL-3.0 · 推送 2026-10-01 · [GitHub](https://github.com/nkarasiak/dzetsaka) · 个人维护
+⭐ 99 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/nkarasiak/dzetsaka) · 个人维护
 
 **QGIS 遥感影像分类插件：11 种机器学习算法**
 

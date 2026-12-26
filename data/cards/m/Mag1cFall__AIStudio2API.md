@@ -1,10 +1,10 @@
 # Mag1cFall/AIStudio2API
 
-⭐ 1,587 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
+⭐ 1,593 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mag1cFall/AIStudio2API) · 个人维护 · 中文 README
 
-**把 Google AI Studio 网页转成 OpenAI/Anthropic/Gemini 兼容 API 的反代服务**
+**把 Google AI Studio 网页协议反代成多协议兼容 API 的代理服务**
 
-基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build 通道）的网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容 API，供 Claude Code、Codex 等 Agent 客户端和各类客户端接入。通过多账户轮询实现高并发，支持函数调用、流式响应、TTS、图片与视频生成、Deep Research 等；WAA proof 由进程内 SpiderMonkey 或 Camoufox 生成，运行时无需下载浏览器（默认后端）。提供网页管理界面、桌面版、Docker 镜像与在线更新。Build 通道存在上游停用与账户风控风险提示。
+基于 Go 的代理服务，将 Google AI Studio（Playground 与 Build）网页协议转换为 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 与 Gemini GenerateContent 四套兼容 API。提供网页管理端与桌面版，支持多账户轮询、实时模型目录发现、函数调用、TTS、图片与视频生成、Deep Research 等能力。通过 SpiderMonkey 或 Camoufox 生成官方 WAA proof，账户经浏览器登录或 Cookie 导入；README 提示 -build 模型存在系统提示词注入与账户风控风险。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 四套协议兼容：OpenAI Chat/Responses、Anthropic Messages、Gemini GenerateContent
-- 多账户轮询高并发，识别 Free/Pro/Ultra/Plus 权益
-- 支持函数调用、Google 搜索工具、TTS、Nano Banana 图片与 Gemini Omni 视频生成
-- 网页管理界面与 Windows/macOS/Linux 桌面版，支持一键在线更新
+- 四套 API 协议兼容：OpenAI Chat Completions/Responses、Anthropic Messages、Gemini GenerateContent
+- 多账户高并发，按权益与实时模型目录轮询调度
+- 双 WAA 后端：进程内 SpiderMonkey 或 Camoufox，无需启动常规浏览器
+- 网页管理端支持账户、用量、日志、模型目录与多语言界面
 
 ## 适用场景
 
-- 把 AI Studio 账户作为 Base URL 接入 Claude Code、Codex 等 Agent 客户端
-- 在 Cherry Studio 等客户端里用 OpenAI 兼容接口调用 Gemini 模型
-- 管理多个 Google 账户的请求额度与用量统计
-- 调用 TTS、图片生成与 Deep Research 等生成接口
+- 把 AI Studio 账户的模型接入 Claude Code、Codex 等 Agent 客户端
+- 为 SillyTavern 等前端提供 OpenAI 兼容接口
+- 在本地或 Termux 安卓环境自托管 API 网关
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `3223b75ee66d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17c57207568a` · [字段定义](../../DATASET.md)*

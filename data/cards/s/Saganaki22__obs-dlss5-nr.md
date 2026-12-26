@@ -1,6 +1,6 @@
 # Saganaki22/obs-dlss5-nr
 
-⭐ 24 · C++ · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Saganaki22/obs-dlss5-nr) · 个人维护
+⭐ 25 · C++ · GPL-2.0 · 推送 2026-11-21 · [GitHub](https://github.com/Saganaki22/obs-dlss5-nr) · 个人维护
 
 **OBS Studio 视频源的 DLSS 5 神经渲染滤镜插件**
 

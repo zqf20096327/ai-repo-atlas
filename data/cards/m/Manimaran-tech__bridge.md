@@ -1,6 +1,6 @@
 # Manimaran-tech/bridge
 
-⭐ 137 · JavaScript · MIT · 推送 2026-12-07 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
+⭐ 138 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Manimaran-tech/bridge) · [官网](https://www.npmjs.com/package/@markmayandi/bridge) · 个人维护 · 中文 README
 
 **把本地代码工作区安全接入 Claude/ChatGPT/Gemini/DeepSeek 的 MCP 桥**
 

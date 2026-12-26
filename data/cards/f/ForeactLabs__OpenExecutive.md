@@ -1,6 +1,6 @@
 # ForeactLabs/OpenExecutive
 
-⭐ 5,922 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
+⭐ 5,923 · Python · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/ForeactLabs/OpenExecutive) · [官网](https://openexecutive.ai) · 组织维护
 
 **给管理者提供可授权审批的 AI 虚拟高管团队**
 

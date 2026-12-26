@@ -1,6 +1,6 @@
 # KyoMio/dsh-zen-remote
 
-⭐ 45 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
+⭐ 45 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/KyoMio/dsh-zen-remote) · [官网](https://zen-remote.com) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的手机 PWA 远程操控与多机加密互联插件**
 

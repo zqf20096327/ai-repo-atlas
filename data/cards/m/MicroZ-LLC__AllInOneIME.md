@@ -1,6 +1,6 @@
 # MicroZ-LLC/AllInOneIME
 
-⭐ 91 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
+⭐ 91 · Swift · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/MicroZ-LLC/AllInOneIME) · [官网](https://allinoneime.com) · 组织维护 · 中文 README
 
 **给 macOS 用户的输入法：任意输入框 @ 调 AI 与拼音输入**
 

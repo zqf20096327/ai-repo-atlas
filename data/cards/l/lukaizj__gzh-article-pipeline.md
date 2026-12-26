@@ -1,6 +1,6 @@
 # lukaizj/gzh-article-pipeline
 
-⭐ 117 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
+⭐ 138 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lukaizj/gzh-article-pipeline) · 个人维护 · 中文 README
 
 **公众号创作闭环 Skill：让 Claude Code 等自动选题写稿推送草稿箱**
 

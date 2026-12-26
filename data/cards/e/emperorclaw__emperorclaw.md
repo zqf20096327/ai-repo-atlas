@@ -1,10 +1,10 @@
 # emperorclaw/emperorclaw
 
-⭐ 476 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
+⭐ 474 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/emperorclaw/emperorclaw) · [官网](https://emperorclaw.com) · 组织维护 · 中文 README
 
-**自托管 AI agent 团队控制台：任务、审批、预算与 MCP 服务**
+**给 AI agent 团队的自托管管控平面：任务/审批/预算**
 
-自托管于 PostgreSQL 的 agent 编排控制平面：为多 agent 团队提供组织架构、任务看板、人工审批、按 agent 的月度预算与成本追踪、作用域化的公司知识库（Company Brain），并内置 MCP 服务器供外部 AI 客户端按权限读写。配合 Hermes、OpenClaw 运行时使用，每个 agent 运行在独立容器中。提供 Web 仪表盘、iPhone 与 Apple Watch 原生应用（无 Android），支持多公司隔离租户、团队/角色/公司模板。许可证为 FSL-1.1-Apache-2.0，两年后转为 Apache 2.0。
+自托管于 PostgreSQL 的多 agent 控制平面，为运行 Hermes、OpenClaw 等运行时的 agent 团队提供组织架构、任务看板、人工审批、按 agent 的月度预算与成本追踪、范围化知识库（Company Brain）及内置 MCP 服务器，外部 AI 客户端可通过 OAuth 2.1 或令牌读写范围内的公司数据。提供 Web 面板与 iPhone/Apple Watch 原生应用，支持多公司隔离租户，内置团队/角色/公司模板。许可为 FSL-1.1-Apache-2.0，两年后转 Apache 2.0。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 按 agent/客户/项目作用域的知识注入与服务器端访问隔离
-- 内置 MCP 服务器（OAuth 2.1 + PKCE），外部客户端可查询公司数据
-- 按 agent 的月度预算、成本追踪（CSV 导出）与人工审批门
-- 五套团队模板与九个角色模板一键创建 agent 与知识
+- 内置符合规范的 MCP 服务器（/mcp），支持 OAuth 2.1 + PKCE 或作用域令牌接入
+- 按公司/客户/项目/agent 四级作用域的知识注入与读取过滤
+- 按 agent 月度预算（80% 预警、到限暂停）与多维度成本追踪及 CSV 导出
+- 团队/角色/公司模板一键创建 agent、群聊与 starter knowledge
 
 ## 适用场景
 
-- 在自有服务器上集中管理多 agent 团队的任务与审批
-- 为不同客户隔离 agent 的工作内容与知识范围
-- 按 agent 设定预算上限并追踪 token 成本
-- 让 Claude Desktop 等外部 AI 客户端按权限查询公司信息
+- 在一台服务器上统一管理多个 AI agent 的任务、审批与预算
+- 给客户或外包人员仅开放其所属 agent 与客户数据的访问范围
+- 让 Claude Code 等 MCP 客户端查询公司范围内的知识与任务
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L27: One agent is a tool. Five agents doing sales, support, research and content are a team, and a team needs an org cha
 > L56: EmperorClaw runs a spec-compliant **MCP server at `/mcp`**. Claude Code, Codex, Claude Desktop and any other MCP cl
+> L91: |**Agent budgets**|Monthly budget per agent: warning at 80%, paused at the limit, plus an automatic cost brake.|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cf097197bae6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `217384a04f73` · [字段定义](../../DATASET.md)*

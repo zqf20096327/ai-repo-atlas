@@ -1,6 +1,6 @@
 # nikolas-sapa/tokens-to-dollars
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-14 · [GitHub](https://github.com/nikolas-sapa/tokens-to-dollars) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nikolas-sapa/tokens-to-dollars) · 个人维护
 
 **面向赏金猎人的 agentic 技能包：把 LLM token 花销转化为可提交的漏洞报告**
 

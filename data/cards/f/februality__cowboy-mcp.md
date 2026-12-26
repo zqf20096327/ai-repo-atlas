@@ -1,6 +1,6 @@
 # februality/cowboy-mcp
 
-⭐ 25 · PHP · GPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/februality/cowboy-mcp) · [官网](https://cowboymcp.com) · 个人维护
+⭐ 26 · PHP · GPL-2.0 · 推送 2026-12-15 · [GitHub](https://github.com/februality/cowboy-mcp) · [官网](https://cowboymcp.com) · 个人维护
 
 **把 WordPress 站点变成 MCP 服务器的免费插件，供 AI 客户端管理站点**
 

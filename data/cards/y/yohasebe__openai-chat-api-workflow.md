@@ -1,6 +1,6 @@
 # yohasebe/openai-chat-api-workflow
 
-⭐ 320 · Ruby · MIT · 推送 2026-11-28 · [GitHub](https://github.com/yohasebe/openai-chat-api-workflow) · [官网](https://github.com/yohasebe/openai-text-completion-workflow) · 个人维护
+⭐ 319 · Ruby · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yohasebe/openai-chat-api-workflow) · [官网](https://github.com/yohasebe/openai-text-completion-workflow) · 个人维护
 
 **Alfred 5 工作流：在 Mac 上调用 OpenAI 模型对话、生图与语音**
 

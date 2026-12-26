@@ -1,6 +1,6 @@
 # FrankEmiro/rebel-company-open
 
-⭐ 4 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
+⭐ 4 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/FrankEmiro/rebel-company-open) · [官网](https://cyberrebellion.site/en/rebel-company/) · 组织维护
 
 **本地运行 AI 员工公司的编排桌面应用**
 

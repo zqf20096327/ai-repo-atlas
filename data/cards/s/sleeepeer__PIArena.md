@@ -1,6 +1,6 @@
 # sleeepeer/PIArena
 
-⭐ 59 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/sleeepeer/PIArena) · [官网](https://piarena.vercel.app) · 组织维护
+⭐ 60 · Python · MIT · 推送 2026-08-31 · [GitHub](https://github.com/sleeepeer/PIArena) · [官网](https://piarena.vercel.app) · 组织维护
 
 **提示注入攻击与防御的评测平台与基准（ACL 2026）**
 

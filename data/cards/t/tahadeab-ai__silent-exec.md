@@ -1,6 +1,6 @@
 # tahadeab-ai/silent-exec
 
-⭐ 3 · Kotlin · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tahadeab-ai/silent-exec) · 个人维护
+⭐ 3 · Kotlin · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tahadeab-ai/silent-exec) · 个人维护
 
 **离线优先的 Android 端侧 AI 助手，支持聊天与设备任务自动化**
 

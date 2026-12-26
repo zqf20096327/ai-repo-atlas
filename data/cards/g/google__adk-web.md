@@ -1,6 +1,6 @@
 # google/adk-web
 
-⭐ 1,092 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/adk-web) · [官网](https://adk.dev) · 组织维护
+⭐ 1,093 · TypeScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/google/adk-web) · [官网](https://adk.dev) · 组织维护
 
 **为 ADK agent 开发者提供的内置调试与开发 Web UI**
 

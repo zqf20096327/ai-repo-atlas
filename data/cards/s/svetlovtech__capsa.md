@@ -1,6 +1,6 @@
 # svetlovtech/capsa
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
 
 **自托管 AI agent 记忆与知识库：PostgreSQL 存储，经 MCP 提供语义与词检索**
 

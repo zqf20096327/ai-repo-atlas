@@ -1,6 +1,6 @@
 # EdAn-EdAn/llm-council-orchestrator
 
-⭐ 11 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EdAn-EdAn/llm-council-orchestrator) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/EdAn-EdAn/llm-council-orchestrator) · 个人维护
 
 **多模型 LLM 三阶段评议编排库：并行分发、盲评排名、主席合成**
 

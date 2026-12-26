@@ -1,16 +1,16 @@
 # alexsergivan/kwant
 
-⭐ 745 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
+⭐ 746 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/alexsergivan/kwant) · [官网](https://kwant.si) · 个人维护
 
-**自托管的 AI 机器人团队服务：多 bot 分工协作与审批**
+**自托管的 AI 机器人团队：分工协作、审批与定时任务**
 
-以单个 Rust 二进制形式自托管的多 bot 协作平台：bot 之间通过 @mention 移交工作，Mission board 以卡片跟踪任务，仅在校验通过后标记 Verified；按空间隔离 bots、账号与例行任务；支持 Claude/Codex/Grok CLI 登录、Anthropic/OpenAI/xAI API key 及自定义兼容服务器多账号回退。风险步骤（git push、支付等）默认弹出审批卡。以 Rust + React 实现，二进制内置 Web 应用，提供 macOS/Linux/Windows(beta) 桌面应用与服务器二进制，无遥测，AGPL-3.0。
+以单个 Rust 二进制（内嵌 React 网页）交付的自托管应用：多个 AI 机器人组成团队，共享聊天、@mention 交接任务、按日程运行 routine；Mission board 把工作变成卡片，只有 kwant 检查、队友评审或用户确认后才标记 Verified；风险步骤弹审批卡，支付类命令始终要求确认；按空间隔离 bots、账号与规则。支持 macOS/Linux/Windows 桌面应用、服务器二进制或 Docker、手机主屏访问。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 多 bot 团队协作：@mention 移交、路由到匹配 bot、团队 lead 汇总
-- 任务 Verified 须通过 kwant 检查、队友复核或用户确认，附证据回执
-- 多引擎多账号管理与用量耗尽自动回退，支持自定义兼容服务器
-- 风险步骤审批机制：支付类操作在所有模式下必须确认
+- 机器人 @mention 交接与按消息自动选 bot 的路由机制
+- 任务仅经检查/评审/人工确认后标记 Verified 并保留证据收据
+- 多引擎多账号配默认与优先级，额度用尽自动切换
+- 风险步骤审批卡，支付命令在所有模式下必确认
 
 ## 适用场景
 
-- 个人或小团队在自有服务器上运行多个分工 bot
-- 让 bot 自动化例行任务并保留人工审批控制
-- 按工作/个人项目分空间管理 bot 与 AI 账号
+- 在个人服务器上运行自己的多机器人协作团队
+- 让机器人定时执行巡检/汇总类例行任务
+- 让机器人写代码但 push/deploy 等操作先经人工审批
+- 按工作/个人项目划分独立空间隔离机器人与账号
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L38: kwant gives you a team of bots that share chats, hand work to each other with an @mention and get it done on their 
+> L44: - **A team, not a chat tab.** Each bot has its own role, voice ("soul") and model. Bots @mention each other to hand
 > L49: - **Every account you have.** Several accounts per engine: Claude, Codex or Grok CLI logins, Anthropic, OpenAI or x
 
 ## 星数曲线
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `7e43771710ce` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `abe5403ac320` · [字段定义](../../DATASET.md)*

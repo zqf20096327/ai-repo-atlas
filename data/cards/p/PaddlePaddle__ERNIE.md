@@ -1,6 +1,6 @@
 # PaddlePaddle/ERNIE
 
-⭐ 7,746 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/PaddlePaddle/ERNIE) · [官网](https://ernie.baidu.com) · 组织维护
+⭐ 7,745 · Python · Apache-2.0 · 推送 2026-11-26 · [GitHub](https://github.com/PaddlePaddle/ERNIE) · [官网](https://ernie.baidu.com) · 组织维护
 
 **面向开发者的 ERNIE 4.5 模型族及其训练/推理工具包**
 

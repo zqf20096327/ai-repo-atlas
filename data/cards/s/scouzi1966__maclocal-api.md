@@ -1,6 +1,6 @@
 # scouzi1966/maclocal-api
 
-⭐ 357 · Swift · MIT · 推送 2026-12-22 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
+⭐ 357 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/scouzi1966/maclocal-api) · 个人维护
 
 **让 Apple Silicon Mac 变成 OpenAI 兼容本地 AI 服务器的 CLI**
 

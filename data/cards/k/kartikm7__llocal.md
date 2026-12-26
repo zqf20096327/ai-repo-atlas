@@ -1,6 +1,6 @@
 # kartikm7/llocal
 
-⭐ 172 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kartikm7/llocal) · [官网](https://www.llocal.in) · 个人维护
+⭐ 172 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kartikm7/llocal) · [官网](https://www.llocal.in) · 个人维护
 
 **基于 Ollama 的本地隐私聊天桌面客户端（Windows/Mac/Linux）**
 

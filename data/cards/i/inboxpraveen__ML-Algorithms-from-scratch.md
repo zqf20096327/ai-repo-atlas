@@ -1,6 +1,6 @@
 # inboxpraveen/ML-Algorithms-from-scratch
 
-⭐ 29 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
+⭐ 30 · Python · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/inboxpraveen/ML-Algorithms-from-scratch) · [官网](https://inboxpraveen.github.io/projects/project-5.html) · 个人维护
 
 **为学习者用纯 NumPy 从零实现 28 种机器学习算法**
 

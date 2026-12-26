@@ -1,6 +1,6 @@
 # bumorales/text-generation-webui
 
-⭐ 265 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bumorales/text-generation-webui) · [官网](https://bumorales.github.io/text-generation-webui/) · 个人维护
+⭐ 373 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bumorales/text-generation-webui) · [官网](https://bumorales.github.io/text-generation-webui/) · 个人维护
 
 **Windows 本地 LLM 聊天界面：加载 GGUF 等模型并提供 OpenAI 兼容 API**
 

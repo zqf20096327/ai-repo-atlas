@@ -1,6 +1,6 @@
 # GreenCoreFast/gpt-researcher
 
-⭐ 267 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GreenCoreFast/gpt-researcher) · [官网](https://greencorefast.github.io/gpt-researcher/) · 组织维护
+⭐ 379 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/GreenCoreFast/gpt-researcher) · [官网](https://greencorefast.github.io/gpt-researcher/) · 组织维护
 
 **面向分析人员的 Windows 桌面工具：多步网页检索并生成带引证报告**
 

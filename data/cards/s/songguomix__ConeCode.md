@@ -1,6 +1,6 @@
 # songguomix/ConeCode
 
-⭐ 41 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/songguomix/ConeCode) · [官网](https://github.com/songguomix/ConeCode/releases/latest) · 个人维护 · 中文 README
+⭐ 42 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/songguomix/ConeCode) · [官网](https://github.com/songguomix/ConeCode/releases/latest) · 个人维护 · 中文 README
 
 **AI 编程智能体的桌面工作台：集成聊天、编辑器与受限 RSI**
 

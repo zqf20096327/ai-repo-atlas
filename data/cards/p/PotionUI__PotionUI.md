@@ -1,6 +1,6 @@
 # PotionUI/PotionUI
 
-⭐ 77 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PotionUI/PotionUI) · [官网](https://potionui.com) · 个人维护
+⭐ 78 · Python · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/PotionUI/PotionUI) · [官网](https://potionui.com) · 个人维护
 
 **自托管 GPU 图像/视频/音乐生成工作室，多用户共享**
 

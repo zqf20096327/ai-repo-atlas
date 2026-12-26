@@ -1,6 +1,6 @@
 # isLinXu/paper-list
 
-⭐ 175 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
+⭐ 176 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/isLinXu/paper-list) · [官网](https://islinxu.github.io/paper-list/) · 个人维护 · 中文 README
 
 **面向研究者的每日自动更新的 arXiv 论文分类清单**
 

@@ -1,6 +1,6 @@
 # Boussenme/deciplain
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Boussenme/deciplain) · [官网](https://deciplain.boussen.me) · 个人维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Boussenme/deciplain) · [官网](https://deciplain.boussen.me) · 个人维护
 
 **桌面应用：Guide 与 Architect 两个角色协作处理你的软件项目**
 

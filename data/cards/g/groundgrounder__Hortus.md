@@ -1,6 +1,6 @@
 # groundgrounder/Hortus
 
-⭐ 23 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护
+⭐ 26 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/groundgrounder/Hortus) · [官网](https://groundgrounder.github.io/Hortus/) · 个人维护
 
 **跨平台离线原生 Markdown 笔记应用，内置 API Agent**
 

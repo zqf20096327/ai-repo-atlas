@@ -1,6 +1,6 @@
 # huggingface/oppi
 
-⭐ 330 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
+⭐ 342 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/huggingface/oppi) · 组织维护
 
 **基于 Pi 的 agent harness 变体，按排行榜轨迹调整工具与提示词**
 

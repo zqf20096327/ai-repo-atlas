@@ -1,6 +1,6 @@
 # SanggonBoy/PyreCrawl
 
-⭐ 27 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/SanggonBoy/PyreCrawl) · [官网](https://pypi.org/project/pyrecrawl/) · 个人维护
+⭐ 28 · Python · MIT · 推送 2026-09-21 · [GitHub](https://github.com/SanggonBoy/PyreCrawl) · [官网](https://pypi.org/project/pyrecrawl/) · 个人维护
 
 **自托管的 MCP 服务器，让 AI agent 具备网页抓取/爬取/搜索/监控能力**
 

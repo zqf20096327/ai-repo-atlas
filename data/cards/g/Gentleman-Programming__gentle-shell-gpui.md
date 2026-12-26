@@ -1,6 +1,6 @@
 # Gentleman-Programming/gentle-shell-gpui
 
-⭐ 825 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护 · 中文 README
+⭐ 834 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell-gpui) · [官网](https://gentlemanprogramming.com/gentle-shell-desktop/) · 个人维护 · 中文 README
 
 **面向 AI 编程 agent 的原生桌面工作区：终端/Git/预览一体**
 

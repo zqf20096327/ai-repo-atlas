@@ -1,6 +1,6 @@
 # vieval-dev/vieval
 
-⭐ 73 · TypeScript · MIT · 推送 2026-11-14 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 个人维护 · 中文 README
+⭐ 73 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vieval-dev/vieval) · [官网](https://vieval.dev/en/) · 个人维护 · 中文 README
 
 **面向 agent 与模型的 Vitest 风格评测框架**
 

@@ -1,6 +1,6 @@
 # iw4p/partialjson
 
-⭐ 105 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iw4p/partialjson) · 个人维护
+⭐ 106 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/iw4p/partialjson) · 个人维护
 
 **LLM 流式输出不完整 JSON 的 Python 解析修复库**
 

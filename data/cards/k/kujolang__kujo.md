@@ -1,6 +1,6 @@
 # kujolang/kujo
 
-⭐ 35 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/kujolang/kujo) · [官网](https://kujolang.ai) · 组织维护
+⭐ 38 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kujolang/kujo) · [官网](https://kujolang.ai) · 组织维护
 
 **面向本地优先自动化与 AI 原生软件的编程语言及运行时**
 

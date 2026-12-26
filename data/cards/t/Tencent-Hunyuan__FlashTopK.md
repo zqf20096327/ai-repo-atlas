@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/FlashTopK
 
-⭐ 73 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/FlashTopK) · [官网](https://arxiv.org/abs/2610.32057) · 组织维护 · 中文 README
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/Tencent-Hunyuan/FlashTopK) · [官网](https://arxiv.org/abs/2610.32057) · 组织维护 · 中文 README
 
 **面向学习型稀疏注意力的快速精确融合 top-k 选择 CUDA 内核库**
 

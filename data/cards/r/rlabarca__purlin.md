@@ -1,6 +1,6 @@
 # rlabarca/purlin
 
-⭐ 10 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rlabarca/purlin) · 个人维护
+⭐ 11 · HTML · MIT · 推送 2026-12-09 · [GitHub](https://github.com/rlabarca/purlin) · 个人维护
 
 **Claude Code 插件：逐条规则核验 AI 代码是否满足需求**
 

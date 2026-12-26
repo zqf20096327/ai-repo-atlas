@@ -1,10 +1,10 @@
 # Farama-Foundation/ViZDoom
 
-⭐ 2,117 · C++ · 推送 2026-12-24 · [GitHub](https://github.com/Farama-Foundation/ViZDoom) · [官网](https://vizdoom.farama.org/) · 组织维护
+⭐ 2,118 · C++ · 推送 2026-12-26 · [GitHub](https://github.com/Farama-Foundation/ViZDoom) · [官网](https://vizdoom.farama.org/) · 组织维护
 
-**基于 Doom 的视觉强化学习研究环境，面向 RL 研究者**
+**基于 Doom 的视觉强化学习环境，供研究者训练评估智能体**
 
-ViZDoom 基于 ZDoom 引擎构建强化学习环境，AI bot 仅通过屏幕缓冲等视觉信息游玩 Doom，主要面向机器视觉学习与深度强化学习研究。提供 Python（含 Gymnasium/Gym 封装）与 C++ 双 API，支持单人/多人、同步/异步模式，可访问深度缓冲、音频缓冲、游戏对象自动标注与回合录制。自定义场景可通过可视化编辑器与 ACS 脚本创建；原始 Doom 素材不可分发，需用户自备 WAD 文件或使用 Freedoom。
+ViZDoom 是基于 ZDoom 引擎构建的强化学习环境，智能体通过视觉观测玩 Doom。提供 Python（含 Gymnasium/Gym 包装器）与 C++ 双 API，支持单人/多人、同步/异步模式，可访问深度缓冲、音频缓冲、物体自动标注等观测，并支持自定义场景、回合录制与游戏内时间缩放。Farama 基金会维护；音频功能需系统安装 OpenAL；无兼容 wheel 时需从源码构建（C++11、CMake、Boost、SDL2）。原始 Doom 图形资源不可分发，需用户自备 WAD 文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ViZDoom 基于 ZDoom 引擎构建强化学习环境，AI bot 仅通过屏幕缓�
 
 ## 能力要点
 
-- Python（含 Gymnasium/Gym 封装）与 C++ API
-- 同步模式单线程最高 7000 帧/秒，安装包仅数 MB
-- 提供深度缓冲、音频缓冲、对象自动标注与回合录制
-- 支持自定义场景（可视化编辑器、ACS 脚本）与多人模式
+- 提供 Python（含 Gymnasium 包装器）与 C++ 双 API
+- 支持 Linux/macOS/Windows，覆盖 x86-64 与 AArch64
+- 同步模式单线程最高每秒 7000 帧，体积数 MB
+- 自动标注画面中可见游戏物体，可访问深度/音频缓冲
 
 ## 适用场景
 
-- 深度强化学习算法在视觉输入下的训练与基准测试
-- 从像素学习的消融与对比实验环境搭建
-- 基于 Doom 的 RL 竞赛与研究平台复现
+- 训练基于像素输入的强化学习智能体
+- 构建自定义 Doom 场景做 RL 实验或基准
+- 开展多智能体或从示范学习研究
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ ViZDoom 基于 ZDoom 引擎构建强化学习环境，AI bot 仅通过屏幕缓�
 
 ## 证据(README 行号)
 
-> L6: ViZDoom allows developing AI **bots that play Doom using only visual information** (the screen buffer). It is primar
-> L13: - API for Python (including Gymnasium/Gym wrappers) and C++,
-> L29: ViZDoom API is **reinforcement learning** friendly (suitable also for learning from demonstration, apprenticeship l
+> L13: ViZDoom lets you train and evaluate agents that play Doom using visual observations. It provides Python and C++ API
+> L22: - API for Python (including Gymnasium/Gym wrappers) and C++,
+> L38: ViZDoom API is **reinforcement learning** friendly (suitable also for learning from demonstration, apprenticeship l
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `bec7f0d8c31f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `022f1ff6297c` · [字段定义](../../DATASET.md)*

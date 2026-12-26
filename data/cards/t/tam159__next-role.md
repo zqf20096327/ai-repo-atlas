@@ -1,6 +1,6 @@
 # tam159/next-role
 
-⭐ 71 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
+⭐ 71 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tam159/next-role) · [官网](https://next-role.dev) · 个人维护
 
 **多 Agent 求职助手：按 JD 定制简历并生成面试准备材料**
 

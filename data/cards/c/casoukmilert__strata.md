@@ -1,10 +1,10 @@
 # casoukmilert/strata
 
-⭐ 373 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
+⭐ 373 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/strata) · [官网](https://casoukmilert.github.io/strata/) · 个人维护
 
-**在消费级硬件上运行大模型的一键安装推理运行时**
+**在消费级硬件上一键运行大模型推理的本地运行时**
 
-Strata 提供在消费级硬件上运行大型 AI 模型的本地推理方案，覆盖 Windows/Linux/Mac 三平台，以一键安装方式交付，内置自动调优的推理运行时，数据本地处理。README 给出 git clone 源码运行方式（python -m strata），并附自测的 VRAM 适配检查表（6/6 模型类别通过），注明结果取决于用户的 GPU/RAM。另有 Telegram 群组的 beta 渠道。
+Strata 面向 Windows/Linux/Mac 消费级硬件用户提供本地大模型推理：一键安装、自动调优的推理运行时，运行过程本地且私有。安装通过 git clone 源码并以 python -m strata 运行；README 附带 --help 快速自检命令与自测的 VRAM 适配测试表（6/6 模型类拟合），并注明结果依赖用户的 GPU/RAM。许可为 MIT，另有 Telegram 群的免费 beta 渠道。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Strata 提供在消费级硬件上运行大型 AI 模型的本地推理方案，
 
 ## 能力要点
 
-- 支持 Windows/Linux/Mac 一键安装
+- 一键安装支持 Windows / Linux / Mac
 - 自动调优的推理运行时
-- 本地推理、本地私有运行
-- 提供 6/6 VRAM 适配自测检查表
+- 本地运行、私有
+- 6/6 VRAM 适配自测结果表
 
 ## 适用场景
 
-- 在没有高端 GPU 的个人电脑上本地运行大模型
-- 希望在本地私有环境运行推理
-- 多平台桌面环境部署本地推理运行时
+- 在没有高端 GPU 的消费级电脑上本地运行大模型
+- 需要本地私有推理、不上传数据
+- 希望安装后自动匹配硬件配置
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `8f361a160e32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0ff0b0d116b6` · [字段定义](../../DATASET.md)*

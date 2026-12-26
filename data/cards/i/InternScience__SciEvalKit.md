@@ -1,6 +1,6 @@
 # InternScience/SciEvalKit
 
-⭐ 88 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/InternScience/SciEvalKit) · 组织维护 · 中文 README
+⭐ 89 · Python · Apache-2.0 · 推送 2026-08-30 · [GitHub](https://github.com/InternScience/SciEvalKit) · 组织维护 · 中文 README
 
 **评测大模型科学智能的统一工具包与排行榜**
 

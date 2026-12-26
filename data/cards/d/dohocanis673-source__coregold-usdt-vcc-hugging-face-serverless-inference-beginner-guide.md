@@ -1,6 +1,6 @@
 # dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide
 
-⭐ 40 · 推送 2026-12-17 · [GitHub](https://github.com/dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
+⭐ 41 · 推送 2026-12-17 · [GitHub](https://github.com/dohocanis673-source/coregold-usdt-vcc-hugging-face-serverless-inference-beginner-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护
 
 **新手教程：用 USDT 虚拟卡开通 Hugging Face 按量推理**
 

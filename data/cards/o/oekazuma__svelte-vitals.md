@@ -1,6 +1,6 @@
 # oekazuma/svelte-vitals
 
-⭐ 25 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oekazuma/svelte-vitals) · [官网](https://oekazuma.github.io/svelte-vitals/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/oekazuma/svelte-vitals) · [官网](https://oekazuma.github.io/svelte-vitals/) · 个人维护
 
 **SvelteKit 应用的静态代码体检 CLI：上线前查六类问题**
 

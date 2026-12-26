@@ -1,6 +1,6 @@
 # ai-job-search-dev/ai-job-search
 
-⭐ 77,096 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
+⭐ 77,160 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-job-search-dev/ai-job-search) · 个人维护
 
 **求职者的本地 AI 投递工作流：评估职位、定制 CV 与求职信、模拟面试**
 

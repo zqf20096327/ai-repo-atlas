@@ -1,6 +1,6 @@
 # mlpack/mlpack
 
-⭐ 5,748 · C++ · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/mlpack/mlpack) · [官网](https://www.mlpack.org/) · 组织维护
+⭐ 5,749 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mlpack/mlpack) · [官网](https://www.mlpack.org/) · 组织维护
 
 **给 C++ 机器学习开发者的 header-only 多语言绑定 ML 库**
 

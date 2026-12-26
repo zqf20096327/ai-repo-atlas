@@ -1,10 +1,10 @@
 # Barca0412/Introduction-to-Quantitative-Finance
 
-⭐ 1,942 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
+⭐ 1,943 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Barca0412/Introduction-to-Quantitative-Finance) · [官网](https://quant.hfthnu.com/) · 组织维护 · 中文 README
 
-**量化学习资源站：讲义、研报资料库与每日 AI×金融论文雷达**
+**AI×金融论文、研报与量化教程的开放资料平台**
 
-由湖南大学金融科技协会 Quant Group 维护的开源量化学习站，内容分四块：基于湖南大学《量化投资》课程整理的三讲实战讲义（CAPM Beta、价值/规模效应、盈利溢价，数据依赖 CSMAR 高校账号）、多因子概念知识库、国内券商金工研报与学术论文资料库，以及 FinPaperRadar——GitHub Actions 每日抓取 arXiv 15 个分类，用大模型打标签、生成中文摘要与语义检索，数据以 Parquet 发布在 Hugging Face 与 GitHub Release，站点为静态内容而非可运行软件。
+由湖南大学金融科技协会维护的 AI+金融开放平台：每日经 GitHub Actions 抓取 arXiv 15 个分类的论文，由大模型打标签、写中文摘要并发布到网站与 Hugging Face 数据集（Parquet 格式）；仓库收录卖方金工研报、学术论文、复现代码，以及基于湖南大学《量化投资》课程整理的三讲实战讲义（使用 CSMAR 数据库）。支持通过 MCP 接口供 Claude、ChatGPT 等 Agent 查询论文、研报与资讯，自身不提供本地安装方式。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- FinPaperRadar 每日抓取 arXiv 15 个分类并生成中文摘要、标签、评分与向量
-- 三讲完整实战讲义附代码、样例数据与 AI 编程辅助提示词
-- 收录华泰、海通等系列国内券商金工研报可按系列/券商/时间筛选
-- 雷达数据以 Parquet 格式公开在 Hugging Face 数据集与 GitHub Release 镜像
+- 每日自动抓取 arXiv 论文并由大模型生成中文摘要与标签
+- 完整历史数据以 Parquet 格式发布在 Hugging Face 数据集
+- 提供 Agent 接入方式，Claude、ChatGPT 可直接查询内容
+- 基于高校课程的三讲量化实战讲义，附代码与练习
 
 ## 适用场景
 
-- 系统学习从取数据到因子、回测、组合的量化研究流程
-- 每天追踪 AI×金融方向的新论文并读中文摘要
-- 查找国内券商金工研报与海外量化研究资料
-- 把公开数据目录接入 Codex/Claude Code 等 Agent 查论文、核对来源
+- 每天了解 AI × 金融领域的新论文与要闻
+- 查找卖方研报及对应的复现代码
+- 让 AI Agent 直接检索论文、研报和资讯
+- 下载论文数据集自行开展分析
 
 ## 场景标签
 
-`金融量化` `教程课程` `科研工具` · 领域:学习与行业
+`金融量化` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L3:  AI+金融与量化研究资源站 · Introduction to Quantitative Finance：量化课程讲义、资料库，和每天更新的 AI × 金融论文雷达
-> L26: |论文雷达|每天抓取 arXiv 新论文，打标签、写中文摘要，支持语义检索|
+> L3:  AI+金融开放平台：Agent 时代的金融数据基础设施，让你和你的 Agent 都更懂金融
+> L48: 每天从 arXiv 的 15 个分类抓取新论文（cs.LG、stat.ML 只收金融相关的），用大模型打研究标签、提取关键词、写中文摘要，并提供趋势图、机构筛选和语义检索。入口：quant.hfthnu.com/arxiv。
+> L56:  论文雷达每天怎么更新：arXiv 15 个分类的新论文，经 GitHub Actions 每日抓取，由大模型打研究标签、写中文摘要、评相关度，再发布到网站 quant.hfthnu.com、Hugging Face 数据集和这份
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a71eefeaf3b7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7ce37197a745` · [字段定义](../../DATASET.md)*

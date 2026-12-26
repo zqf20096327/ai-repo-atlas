@@ -1,6 +1,6 @@
 # capybala18/capybala-bpy-skill
 
-⭐ 13 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/capybala18/capybala-bpy-skill) · 个人维护 · 中文 README
+⭐ 14 · Python · MIT · 推送 2026-09-16 · [GitHub](https://github.com/capybala18/capybala-bpy-skill) · 个人维护 · 中文 README
 
 **驱动 AI agent 无头操作 Blender 建模渲染的技能文件**
 

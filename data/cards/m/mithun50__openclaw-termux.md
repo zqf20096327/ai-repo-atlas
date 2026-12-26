@@ -1,6 +1,6 @@
 # mithun50/openclaw-termux
 
-⭐ 1,772 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mithun50/openclaw-termux) · [官网](https://github.com/mithun50/openclawd-termux#readme) · 个人维护
+⭐ 1,774 · Dart · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mithun50/openclaw-termux) · [官网](https://github.com/mithun50/openclawd-termux#readme) · 个人维护
 
 **在 Android 上一键运行 OpenClaw AI 网关的 Flutter 应用**
 

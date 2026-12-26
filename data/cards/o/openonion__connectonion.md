@@ -1,10 +1,10 @@
 # openonion/connectonion
 
-⭐ 1,576 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护 · 中文 README
+⭐ 1,576 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openonion/connectonion) · [官网](https://docs.connectonion.com) · 组织维护 · 中文 README
 
-**给 AI agent 提供统一 `co` 命令行的工具接入门户**
+**给 AI agent 的 CLI 工具集：一条命令接入邮件、浏览器与聊天工具**
 
-ConnectOnion 通过单一命令行工具 `co` 让 AI agent 访问 Gmail/Outlook、登录态浏览器、本地文件、聊天应用、工单/业务系统等众多服务；agent 通过 `--help` 按需发现命令，凭据保存在本机，写操作需 `--yes` 预览确认。`co rem` 将邮件与编码会话沉淀为本机链接式 Markdown 上下文页。支持 Claude Code、Codex、Cursor 等 agent 直接调用，亦提供 Python 框架构建自有 agent。安装提供 install.sh 脚本与 pip 两种方式。
+ConnectOnion 提供命令行工具 `co`，把 Gmail/Outlook、Chrome 浏览器、聊天应用、文件、问题跟踪等工具以子命令形式暴露给 agent；agent 通过 `--help` 按需发现命令，凭据保存在本机，写入类命令需预览确认。附带 co rem 子系统，把邮件与编码会话整理成本地链接 Markdown 页面供 agent 复用，并提供 Python 框架用于构建自有 agent。日调度目前要求 macOS。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@ ConnectOnion 通过单一命令行工具 `co` 让 AI agent 访问 Gmail/Outlook�
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单一 `co` 命令行统一接入邮件、日历、聊天、浏览器、工单、业务等多类工具
-- agent 通过 `--help` 按需发现命令，工具 schema 不占用上下文
-- co rem 在本地以链接式 Markdown 管理跨任务上下文，支持每日调度（目前要求 macOS）
-- co audit 对 CLI 帮助页做 agent 适配性评分，接入 CI
+- 单条命令行 `co` 覆盖邮件、日历、聊天、社交、浏览器、文件等工具组
+- agent 通过 `--help` 按需发现命令，help 页含读写影响标注与示例
+- co rem 将邮件与编码会话整理为本地 Markdown 上下文页
+- 支持 Claude Code、Codex、Cursor 等编码 agent 直接调用，并提供 skills 链接
 
 ## 适用场景
 
-- 让 Claude Code/Codex 等 coding agent 直接收发邮件、查日历、操作工单
-- 在本地沉淀邮件与编码会话的上下文供后续任务复用
-- 把多个 MCP 服务器统一包装成命令行供 agent 调用
-- 为自建 agent 搭建同一套工具接入框架
+- 让编码 agent 读取并回复 Outlook/Gmail 邮件
+- 用自然语言驱动的 agent 检索 Slack 消息、创建 Linear issue
+- 把多个来源的工作上下文整理为本地笔记供后续任务复用
 
 ## 场景标签
 
@@ -39,9 +38,8 @@ ConnectOnion 通过单一命令行工具 `co` 让 AI agent 访问 Gmail/Outlook�
 ## 证据(README 行号)
 
 > L5: **The agent CLI harness. CLI is all you need.**
+> L385: ConnectOnion is also a Python framework for building your own agents on the
 > L7: One command line, `co`, gives your AI agent the accounts and tools it works with:
-> L20: For enterprise internal development and FDE deployments, ConnectOnion is a new architecture that replaces both MCP 
-> L376: ConnectOnion is also a Python framework for building your own agents on the
 
 ## 星数曲线
 
@@ -57,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `714eab08aad4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `02101820ba07` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # palewire/storysniffer
 
-⭐ 41 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/palewire/storysniffer) · [官网](https://palewi.re/docs/storysniffer/) · 个人维护
+⭐ 41 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/palewire/storysniffer) · [官网](https://palewi.re/docs/storysniffer/) · 个人维护
 
 **检测 URL 并估计其是否包含新闻文章的 Python 工具**
 

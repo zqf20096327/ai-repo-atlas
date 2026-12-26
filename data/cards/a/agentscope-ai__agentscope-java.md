@@ -1,6 +1,6 @@
 # agentscope-ai/agentscope-java
 
-⭐ 6,737 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agentscope-ai/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
+⭐ 6,740 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agentscope-ai/agentscope-java) · [官网](https://java.agentscope.io/) · 组织维护 · 中文 README
 
 **Java 版 Agent 开发框架：构建分布式、可长时运行的生产级智能体**
 

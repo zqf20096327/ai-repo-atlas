@@ -1,6 +1,6 @@
 # AprileNunzio/Nuxiva
 
-⭐ 43 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AprileNunzio/Nuxiva) · [官网](https://nunziotech.com/) · 个人维护
+⭐ 42 · Python · NOASSERTION · 推送 2026-12-17 · [GitHub](https://github.com/AprileNunzio/Nuxiva) · [官网](https://nunziotech.com/) · 个人维护
 
 **面向家庭与工作场景的 Linux 本地优先 AI 助手**
 

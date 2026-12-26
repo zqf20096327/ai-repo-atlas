@@ -1,6 +1,6 @@
 # ekstasisSH/wenshu
 
-⭐ 23 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/ekstasisSH/wenshu) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-08-23 · [GitHub](https://github.com/ekstasisSH/wenshu) · 个人维护 · 中文 README
 
 **面向人文社科研究的本地知识库/RAG/引文/理论谱系 AI 工作流**
 

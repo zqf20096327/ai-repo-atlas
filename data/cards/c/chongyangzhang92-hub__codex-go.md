@@ -1,6 +1,6 @@
 # chongyangzhang92-hub/codex-go
 
-⭐ 157 · Kotlin · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
+⭐ 161 · Kotlin · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chongyangzhang92-hub/codex-go) · [官网](https://solnext.app/) · 个人维护 · 中文 README
 
 **Android 语音驱动 Codex CLI 与虚拟屏自动化的移动客户端**
 

@@ -1,6 +1,6 @@
 # wonseokjung/connect-ai-blender
 
-⭐ 3 · Python · MIT · 推送 2026-12-01 · [GitHub](https://github.com/wonseokjung/connect-ai-blender) · [官网](https://wonseokjung.github.io/connect-ai-blender/) · 组织维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-blender) · [官网](https://wonseokjung.github.io/connect-ai-blender/) · 组织维护
 
 **AI agent 从一句话生成 Blender 渲染视频的工具包**
 

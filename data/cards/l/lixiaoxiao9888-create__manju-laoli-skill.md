@@ -1,10 +1,10 @@
 # lixiaoxiao9888-create/manju-laoli-skill
 
-⭐ 4,186 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 组织维护 · 中文 README
+⭐ 4,209 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) · 个人维护 · 中文 README
 
-**给 AI 助手执行的 AIGC 短剧全流程技能包：从创意到可投喂提示词**
+**给 AI 助手用的 AIGC 短剧全流程创作技能包**
 
-以 OpenClaw Skill / Agent 技能包形式分发的规则库：1 个总控加 10 个子技能、55 份规则库，流程覆盖开场锁、剧本、资产锁定、分镜、七段式投喂稿、机检 C1~C41 与迷你工作台。核心机制包括动态指令编译（≤6,000 字零分支）、9 条代码级 P0 红线（exit 1 打回）、Asset-First 资产锁、LLM Wiki 检索。本包不持有图片，交付提示词与接线说明；视频模型仅支持 Seedance 2.6/2.5/2.0 三选一。通过 Python 脚本运行自检、编译、门禁与工作台。
+面向 AIGC 短剧创作者的 OpenClaw Skill/Agent 技能包：由 1 个总控（short-drama-director）加 10 个子技能组成，覆盖开场锁、剧本、资产锁定、分镜、投喂稿生成、机检 C1~C41 与迷你工作台出片。包含 55 份规则库、9 条 P0 硬红线代码级检查、Seedance 2.6/2.5/2.0 三档模型语法契约分流、动态指令编译（≤6000 字）与 board_studio.py 工作台（HTTP Range 播放、剪映草稿导出）。不持有图片，交付提示词与接线说明书。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 1 总控 + 10 子技能、55 份规则库，含机检 C1~C41 与 11 项总检
-- 动态精简指令编译：开场锁后生成 ≤6,000 字零分支执行指令
-- 9 条烧钱 P0 红线为代码级 FAIL，出稿前拦截
+- 1 总控 + 10 子技能 + 55 份规则库的四层纵深架构
+- 机检 C1~C41 与 9 条 P0 硬红线代码级 FAIL 门禁
+- 支持 Seedance 2.6/2.5/2.0 三档视频模型语法契约
 - board_studio.py 迷你工作台：Range 点播、一键高光、剪映字幕轨草稿
 
 ## 适用场景
 
-- 用 Seedance 系列模型从想法跑到可投喂的分镜提示词
-- 多段短剧的资产锁定与跨集一致性管理
-- 出稿前用机检脚本拦截烧钱错误
-- 本地工作台预览成片并导出剪映草稿
+- 用 AI 助手把短剧想法跑成可投喂的分镜提示词
+- 管理角色/场景/道具资产避免跨镜漂移
+- 出稿前用机检拦截不合规的投喂稿
+- 在迷你工作台预览成片并导出剪映草稿
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`提示工程` `视频生成` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L78: 一套**给 AI 助手执行的 AIGC 全流程创作规则库**（OpenClaw Skill / Agent 技能包）：**1 个总控**（`short-drama-director`）+ **10 个子技能**（`sd-*-eng
-> L171: > **What it is**: an executable rulebase for AI agents (OpenClaw Skill / Agent Skill package) that turns a short-d
+> L79: 一套**给 AI 助手执行的 AIGC 全流程创作规则库**（OpenClaw Skill / Agent 技能包）：**1 个总控**（`short-drama-director`）+ **10 个子技能**（`sd-*-eng
+> L172: > **What it is**: an executable rulebase for AI agents (OpenClaw Skill / Agent Skill package) that turns a short-d
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 mid · 依据 README sha `e72d4802b400` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b014b70446c0` · [字段定义](../../DATASET.md)*

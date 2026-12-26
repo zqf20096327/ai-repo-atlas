@@ -1,6 +1,6 @@
 # OvertliDS/overtli-studio-suite
 
-⭐ 19 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/OvertliDS/overtli-studio-suite) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-10-01 · [GitHub](https://github.com/OvertliDS/overtli-studio-suite) · 个人维护
 
 **ComfyUI 多引擎 AI 生成节点套件：统一路由本地/云端提示词与媒体生成**
 

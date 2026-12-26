@@ -1,6 +1,6 @@
 # VioletJane/Qgenie
 
-⭐ 4 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VioletJane/Qgenie) · 组织维护 · 中文 README
+⭐ 5 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/VioletJane/Qgenie) · 组织维护 · 中文 README
 
 **用键鼠+AI Agent 操控和管理 Android 设备的工作台**
 

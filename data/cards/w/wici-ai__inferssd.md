@@ -1,10 +1,10 @@
 # wici-ai/inferssd
 
-⭐ 1,080 · C++ · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护 · 中文 README
+⭐ 1,084 · C++ · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/wici-ai/inferssd) · [官网](https://wici.ai/wici-infer) · 组织维护
 
-**从 SSD 流式加载 MoE 专家，本地运行超出内存/显存的大模型**
+**从 SSD 流式加载 MoE 大模型、突破内存限制的本地推理运行时**
 
-基于 llama.cpp 的推理引擎，通过从 SSD 流式读取 MoE 专家权重，运行总参数量超出本机 RAM/VRAM 的模型；读取标准 GGUF 文件，提供浏览器聊天界面与 OpenAI 兼容 API。提供 macOS/Windows 桌面应用（WiCi Infer）与命令行安装脚本；Linux 从源码构建需 Git、Python 3.9+、C/C++ 编译器、systemd cgroup v2 及 CUDA/ROCm 工具包；NVIDIA GPU 的 Linux 环境可直接使用发布版 Docker 镜像。
+基于 llama.cpp 构建的推理引擎，通过从 SSD 流式读取 MoE 专家参数，运行超出 RAM/VRAM 容量的模型，使用标准 GGUF 文件。提供终端聊天、浏览器 Web UI 和 OpenAI 兼容 API（默认 127.0.0.1:8080，无鉴权）。macOS/Windows 提供预编译包，Linux 安装器从源码构建，另有无构建的 Docker 镜像；配套 WiCi Infer 桌面应用。首次运行会测量机器并自动管理内存，无内存配置项。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 基于 llama.cpp 从 SSD 流式加载 MoE 专家权重
-- 使用标准 GGUF 文件，提供浏览器聊天与 OpenAI 兼容 API
-- 提供免终端的 macOS/Windows 桌面应用 WiCi Infer
-- Linux 提供 Docker 镜像，免构建运行
+- 从 SSD 流式加载 MoE 专家，可运行超过 RAM/VRAM 容量的模型（README 列出至 1.1T 参数）
+- 提供浏览器聊天界面与 OpenAI 兼容 API，可对接任何兼容客户端
+- -hf 参数直接从 Hugging Face 下载并运行 GGUF 模型
+- 支持 macOS Metal、Windows CUDA/Vulkan、Linux CUDA/ROCm/Vulkan
 
 ## 适用场景
 
-- 在内存不足的机器上本地运行大型 MoE 模型
-- 搭建本地 OpenAI 兼容 API 供其他客户端调用
-- 通过浏览器界面进行本地模型聊天
+- 在没有大内存的机器上本地运行大参数量 MoE 模型
+- 在本地起一个 OpenAI 兼容接口给其他客户端调用
+- 不想用终端时通过桌面应用下载模型并聊天
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L17: **Run models larger than your RAM or VRAM.** InferSSD builds on llama.cpp to run large mixture-of-experts (MoE) mod
-> L69: # Or start the web UI and an OpenAI-compatible API at http://127.0.0.1:8080
-> L61: On macOS 15 or later on Apple silicon and on Windows 10 or 11 x64, the installer downloads the release's prebuilt m
+> L72: # Or start the web UI and an OpenAI-compatible API at http://127.0.0.1:8080
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `97dced365523` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `190e8968f7c0` · [字段定义](../../DATASET.md)*

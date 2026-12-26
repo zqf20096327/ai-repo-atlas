@@ -1,6 +1,6 @@
 # IxMxAMAR/SageAttention-RDNA4
 
-⭐ 21 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
+⭐ 22 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/IxMxAMAR/SageAttention-RDNA4) · 个人维护
 
 **AMD RX 9070/9070 XT 专用量化 attention 内核，加速 ComfyUI 出图**
 

@@ -1,6 +1,6 @@
 # zoicware/RemoveWindowsAI
 
-⭐ 13,671 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
+⭐ 13,675 · PowerShell · MIT · 推送 2026-12-24 · [GitHub](https://github.com/zoicware/RemoveWindowsAI) · 个人维护
 
 **给 Windows 11 用户移除 Copilot/Recall 等系统 AI 功能的 PowerShell 脚本**
 

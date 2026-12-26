@@ -1,6 +1,6 @@
 # casoukmilert/erpnext
 
-⭐ 152 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/casoukmilert/erpnext) · [官网](https://casoukmilert.github.io/erpnext/) · 个人维护
+⭐ 152 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/casoukmilert/erpnext) · [官网](https://casoukmilert.github.io/erpnext/) · 个人维护
 
 **给企业提供免费开源的全栈 ERP 系统**
 

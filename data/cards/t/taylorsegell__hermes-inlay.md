@@ -1,6 +1,6 @@
 # taylorsegell/hermes-inlay
 
-⭐ 57 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
+⭐ 61 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/taylorsegell/hermes-inlay) · 个人维护
 
 **Hermes Desktop 插件：在聊天回复内绘制图表、表格与表单**
 

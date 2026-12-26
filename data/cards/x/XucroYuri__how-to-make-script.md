@@ -1,6 +1,6 @@
 # XucroYuri/how-to-make-script
 
-⭐ 23 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/XucroYuri/how-to-make-script) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-08-24 · [GitHub](https://github.com/XucroYuri/how-to-make-script) · 个人维护 · 中文 README
 
 **面向写作者与 AI agent 的剧本创作知识基础设施**
 

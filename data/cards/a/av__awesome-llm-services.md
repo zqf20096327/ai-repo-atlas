@@ -1,6 +1,6 @@
 # av/awesome-llm-services
 
-⭐ 299 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/av/awesome-llm-services) · 个人维护
+⭐ 300 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/av/awesome-llm-services) · 个人维护
 
 **158+ 个可自托管 LLM 服务与工具的策展清单**
 

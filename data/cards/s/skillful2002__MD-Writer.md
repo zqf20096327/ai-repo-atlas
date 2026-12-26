@@ -1,6 +1,6 @@
 # skillful2002/MD-Writer
 
-⭐ 24 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/skillful2002/MD-Writer) · 个人维护 · 中文 README
+⭐ 25 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/skillful2002/MD-Writer) · 个人维护 · 中文 README
 
 **本地优先的 Markdown 所见即所得编辑器，内置 AI 写作助手**
 

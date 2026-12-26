@@ -1,6 +1,6 @@
 # ls-open/md-to-word
 
-⭐ 25 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ls-open/md-to-word) · [官网](https://ls-open.github.io/md-to-word/) · 个人维护 · 中文 README
+⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ls-open/md-to-word) · [官网](https://ls-open.github.io/md-to-word/) · 个人维护 · 中文 README
 
 **把 Markdown 确定性编译为规范 Word 的工具与 MCP 服务**
 

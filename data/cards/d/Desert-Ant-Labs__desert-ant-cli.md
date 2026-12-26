@@ -1,6 +1,6 @@
 # Desert-Ant-Labs/desert-ant-cli
 
-⭐ 86 · Swift · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-cli) · [官网](https://desertant.com) · 组织维护
+⭐ 87 · Swift · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Desert-Ant-Labs/desert-ant-cli) · [官网](https://desertant.com) · 组织维护
 
 **本地运行 LLM 与音/视/文本模型的终端 CLI，含离线聊天与 API 服务**
 

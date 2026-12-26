@@ -1,6 +1,6 @@
 # modelscope/DiffSynth-Studio
 
-⭐ 13,541 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
+⭐ 13,546 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/modelscope/DiffSynth-Studio) · 组织维护 · 中文 README
 
 **面向开发者/研究者的开源 Diffusion 模型推理与训练引擎**
 

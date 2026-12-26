@@ -1,6 +1,6 @@
 # nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide
 
-⭐ 11 · 推送 2026-12-23 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 15 · 推送 2026-12-23 · [GitHub](https://github.com/nintendoitsaso-wq/coregold-agentic-shopping-amazon-instinct-3ds-fx-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **面向海淘新手讲解 3DS 验证与多币种折算的 CoreGold 使用教程文章**
 

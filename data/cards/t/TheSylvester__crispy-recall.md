@@ -1,6 +1,6 @@
 # TheSylvester/crispy-recall
 
-⭐ 15 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/TheSylvester/crispy-recall) · [官网](https://recall.thesylvester.ca) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/TheSylvester/crispy-recall) · [官网](https://recall.thesylvester.ca) · 个人维护
 
 **为 Claude Code/Codex 提供本地会话记录检索记忆**
 

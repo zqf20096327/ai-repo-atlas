@@ -1,10 +1,10 @@
 # Audrey-cn/agent-dispatch
 
-⭐ 393 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
+⭐ 393 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Audrey-cn/agent-dispatch) · 个人维护 · 中文 README
 
-**面向编码 Agent 的本地 AI 模型网关与协议兼容层**
+**给编码 Agent 的本地模型网关：统一路由四协议并修复断流**
 
-运行于本机回环地址（127.0.0.1）的 AI 模型网关与协议兼容层，为编码 Agent 提供统一入口：支持 OpenAI Chat/Responses、Anthropic Messages、Google Gemini 四种协议，在请求转发中本地修复损坏的工具调用 schema 与 SSE 流，文本模型经 Vision Relay 处理图像轮次，客户端接管可字节级回滚。提供 Electron 桌面工作台与 CLI 两种形态，含请求检查器、故障转移追踪与每日预算上限；macOS 构建未经 Apple 公证。
+运行在 127.0.0.1 的本地 AI 模型网关与协议兼容层，面向使用编码 Agent 的开发者。统一入口支持 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议，在本地修复损坏的 tool call 与 SSE 流（剥离不兼容字段、放宽首字节/分块超时）、为纯文本模型经 Vision Reader 中转图片轮次，并在 429/503 时经授权切换备用，408/5xx 中断显示工具回执且拒绝盲重放。桌面端 + CLI 分发，请求逐跳记录延迟与 token。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单一本地入口路由 OpenAI/Responses/Anthropic/Gemini 四种协议
-- 本地修复工具调用 schema 与畸形 SSE 流，输出后拒绝盲重放
-- Vision Relay 使纯文本模型处理图像轮次，默认关闭需显式开启
-- 一键接管 Claude Code/Codex 客户端配置并支持快照回滚
+- 本地网关统一 OpenAI Chat/Responses、Anthropic Messages、Gemini 四协议入口
+- 在途修复 tool call schema 与 SSE 流，408/5xx 中断展示工具回执、禁止盲重放
+- 文本模型经 opt-in Vision Relay 中转图片轮次
+- Claude Code / Codex 一键接管绑定，字节级快照回滚
 
 ## 适用场景
 
-- 为多个编码 Agent 统一管理本地模型路由与 API key
-- 排查并修复 Provider 拒绝的工具调用与流式中断
-- 追踪每次请求的跳数、修复记录与 token 消耗
+- 让 Claude Code、Codex 等 CLI 走本地统一入口访问多个模型协议
+- 上游拒绝工具 schema 或 SSE 卡顿时在本地修复而非中断会话
+- 追踪每次请求的转发链路、修复动作、延迟与每日预算上限
+- 需要在纯文本模型上处理图片轮次的 Agent 工作流
 
 ## 场景标签
 
@@ -38,7 +39,7 @@
 ## 证据(README 行号)
 
 > L5: **Local-first AI model gateway &amp; protocol compatibility layer for coding agents. Route OpenAI, Anthropic &amp; G
-> L18: protocols:  OpenAI Chat · OpenAI Responses · Anthropic Messages · Google Gemini
+> L17: gateway:    127.0.0.1:18765 (Desktop Workbench + CLI · 100% local loopback)
 > L53:     C["Coding Agents & Clients\nClaude Code · Codex · Cursor · Antigravity"] --> G["Dispatch Gateway · 127.0.0.1"]
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7fce59dba3a8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8d6c1168fc43` · [字段定义](../../DATASET.md)*

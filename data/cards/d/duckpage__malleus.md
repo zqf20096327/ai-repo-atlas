@@ -1,6 +1,6 @@
 # duckpage/malleus
 
-⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
+⭐ 7 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/duckpage/malleus) · 组织维护
 
 **面向 AMD Strix APU 的本地 LLM 推理引擎，针对长 prompt**
 

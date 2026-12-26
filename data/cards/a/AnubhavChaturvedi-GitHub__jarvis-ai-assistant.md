@@ -1,10 +1,10 @@
 # AnubhavChaturvedi-GitHub/jarvis-ai-assistant
 
-⭐ 415 · Python · GPL-3.0 · 推送 2026-08-12 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant) · [官网](https://www.youtube.com/@NetHyTech) · 个人维护
+⭐ 415 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/AnubhavChaturvedi-GitHub/jarvis-ai-assistant) · [官网](https://www.youtube.com/@NetHyTech) · 个人维护
 
-**语音控制的 Python 桌面 AI 助手：听说、联网、控电脑**
+**Windows 语音助手：语音开应用、按键、设闹钟并朗读回答**
 
-用 Python 编写的语音激活桌面助手，灵感来自钢铁侠的 J.A.R.V.I.S。项目按可替换子系统组织：自研语音识别引擎（NetHyTechSTT，无需付费 API）、文本转语音、语言模型推理与对话记忆（co_brain）、实时联网搜索、文生图、摄像头视觉理解、桌面/应用自动化、WhatsApp 自动发消息、天气查询与闹钟提醒。通过唤醒词加自然语言指令交互，可终端运行或使用 Tkinter 窗口界面。需 Python 3.10+、麦克风扬声器与 Chrome 浏览器。
+面向 Windows 用户的 Python 语音助手，含两条路径：一个无需安装的单文件 HTML 版（借助 Chrome 语音识别与 JavaScript 规则），以及 2024 年的完整 Python 项目——语音转文字后按英文单词规则匹配命令，可打开应用与 175 个网站、模拟按键、保存闹钟提醒，并以在线语音朗读回复。README 附 2026 年 12 月的逐项检查清单，标注哪些功能可用、哪些因外部服务关闭或需要密钥而待修复，并邀请提交 PR 修复五个失效模块。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
-| 部署形态 | `library` | 以包/库形式分发 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自研 STT 引擎 NetHyTechSTT，无需付费 API
-- 语音到图像生成与摄像头视觉理解
-- 桌面控制、应用启动与 WhatsApp 自动发消息
-- 模块化子系统结构，可只用所需部分
+- 语音命令打开应用与 175 个网站，模拟按键操作
+- 两种形态：两分钟可用的单文件 HTML 版与完整 Python 项目
+- 逐模块检查清单标注当前可用/待修复状态
+- brain.py 接口可接任意聊天模型，包括本地模型
 
 ## 适用场景
 
-- 用语音指令操作电脑、打开应用和执行系统任务
-- 免手操作发送 WhatsApp 消息与设置提醒
-- 语音提问并获取联网实时信息（天气、新闻、搜索）
+- 在 Windows 上用语音打开应用、网站并控制按键
+- 语音设置闹钟和提醒
+- 作为 Python 语音助手项目参与修复贡献
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` `GUI 自动化` · 领域:效率与自动化
+`AI 助手` `语音 Agent` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L14: J.A.R.V.I.S (Just A Rather Very Intelligent System) is a Python voice assistant inspired by Iron Man. You speak, it
-> L22: |`Brain` / `co_brain.py`|Language model reasoning and conversation memory|
+> L1: Jarvis: Talk to your PC. A voice assistant in Python for Windows. You speak, it presses the keys and answers out lou
+> L55:  How it works: 1. You speak: A hidden Chrome window turns your voice into text. 2. It reads: The text goes to input
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 mid · 依据 README sha `30aab08a1e3a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `461174dc66fd` · [字段定义](../../DATASET.md)*

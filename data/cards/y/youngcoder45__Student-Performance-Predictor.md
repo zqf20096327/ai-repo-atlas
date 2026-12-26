@@ -1,6 +1,6 @@
 # youngcoder45/Student-Performance-Predictor
 
-⭐ 17 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/youngcoder45/Student-Performance-Predictor) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-06-25 · [GitHub](https://github.com/youngcoder45/Student-Performance-Predictor) · 个人维护
 
 **用机器学习预测学生期末成绩与及格结果的端到端项目**
 

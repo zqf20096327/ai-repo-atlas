@@ -1,6 +1,6 @@
 # filliptm/ComfyUI-FL-MiniMaxH3
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/filliptm/ComfyUI-FL-MiniMaxH3) · 个人维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-09-14 · [GitHub](https://github.com/filliptm/ComfyUI-FL-MiniMaxH3) · 个人维护
 
 **ComfyUI 的 MiniMax H3 视频生成工作流节点包**
 

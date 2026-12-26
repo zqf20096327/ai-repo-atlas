@@ -1,6 +1,6 @@
 # nirholas/extract-llms-docs
 
-⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/nirholas/extract-llms-docs) · [官网](https://llm.energy) · 个人维护
+⭐ 36 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nirholas/extract-llms-docs) · [官网](https://llm.energy) · 个人维护
 
 **为 AI agent 抓取转换 llms.txt/install.md 文档的 Web 应用与 MCP 服务**
 

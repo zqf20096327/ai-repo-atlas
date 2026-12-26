@@ -1,6 +1,6 @@
 # xuyungit/VoiceX
 
-⭐ 28 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/xuyungit/VoiceX) · 个人维护 · 中文 README
+⭐ 28 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xuyungit/VoiceX) · 个人维护 · 中文 README
 
 **macOS/Windows 全局热键听写与朗读工具，支持离线与云端识别**
 

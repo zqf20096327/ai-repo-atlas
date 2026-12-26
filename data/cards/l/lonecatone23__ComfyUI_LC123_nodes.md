@@ -1,6 +1,6 @@
 # lonecatone23/ComfyUI_LC123_nodes
 
-⭐ 85 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC123_nodes) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lonecatone23/ComfyUI_LC123_nodes) · 个人维护
 
 **ComfyUI 工作流的实用节点包：优化、采样、提示词与调色**
 

@@ -1,6 +1,6 @@
 # zeekk0/OpenAmika
 
-⭐ 926 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeekk0/OpenAmika) · [官网](https://www.mekahime.com/openamika) · 个人维护
+⭐ 929 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/zeekk0/OpenAmika) · [官网](https://www.mekahime.com/openamika) · 个人维护
 
 **开源 AI 伴侣 Amika：Live2D 形象+实时语音+长期记忆，供个人本地运行**
 

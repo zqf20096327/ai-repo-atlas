@@ -1,6 +1,6 @@
 # jmmana/sqlguardllm
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
+⭐ 31 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jmmana/sqlguardllm) · [官网](https://jmmana.github.io/sqlguardllm/) · 个人维护
 
 **给 LLM 应用与 Text-to-SQL 用的策略型 SQL 防火墙**
 

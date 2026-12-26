@@ -1,10 +1,10 @@
 # OnlyTerp/TerpPilot
 
-⭐ 370 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · 个人维护
+⭐ 545 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/OnlyTerp/TerpPilot) · 个人维护
 
-**Windows 开源语音助手：语音控制本机应用与其他 agent**
+**面向 Windows 用户的开源语音助手，用语音操控本机应用**
 
-面向 Windows 用户的语音助手：用户说出需求，它在后台读取窗口控件并点击真实按钮，可画图标注屏幕、执行例程与提醒、照看系统，并能把任务转交给 Claude Code、Codex 等编码 agent。短命令无需 AI 模型即可生效；危险操作（发送/删除/安装等）由代码判定并要求用户确认。运行后端可选 Anthropic/ChatGPT 订阅、API key，或本地显卡模型（约 24 GB 显存），本地路径数据不出机。含 Mac 原生 app，功能较少。作者自述项目处于早期阶段。
+TerpPilot 是面向 Windows 的开源语音助手：用户说出指令，它在后台操作已打开的应用与标签页、在屏幕上绘制图示、执行例程与提醒，并把任务转交给 Claude Code/Codex 等 agent。可接入 Claude/ChatGPT 订阅、API key 或本机模型服务器（Ollama/LM Studio/llama.cpp/vLLM）；本地语音加本机模型时输入不离开本机。高风险操作（发送/删除/购买）需用户确认。自称处于早期阶段，测试基于单台 PC。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 读取窗口控件名而非截图，可在后台窗口操作，本地模型即可驱动
-- 发送/删除/安装等操作由代码强制要求用户确认
-- 支持 Ollama、LM Studio、llama.cpp、vLLM 等本地模型后端，setup.toml 中各部件可替换
-- 通过 MCP 或命令行让其他 agent 操控窗口
+- 语音指令驱动后台操控真实应用按钮，不打断鼠标使用
+- 可配置云端（Claude/ChatGPT）或本地模型（Ollama/LM Studio/llama.cpp/vLLM）
+- 短指令无需 AI 模型即可即时执行
+- 通过 MCP 或命令行供自己的编码 agent 调用窗口操作
 
 ## 适用场景
 
-- 语音指令直接在我的 Windows 应用里下单、填表、改设置
-- 全本地运行，让语音与屏幕内容不出本机
-- 让编码 agent 通过 MCP 帮我配置和操控 PC
-- 用例程语音触发打开 OBS、Discord 等组合操作
+- 语音操控 Windows 应用完成录入、表单填写等操作
+- 全本地配置下保持语音与窗口输入不出本机
+- 让编码 agent（Claude Code/Codex）代为设置并调用它
 
 ## 场景标签
 
-`语音 Agent` `GUI 自动化` `编码 Agent` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` `编码 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L10: TerpPilot is an open source voice assistant for Windows that uses your PC with you. Say what you want: it answers, 
-> L125:  Ears and voice hear you, a brain plans, code acts and then reads the window again, and risky steps wait for your 
-> L130: - **Every part swaps.** One small file, `data/setup.toml`, says which brain, voice, ears and add-ons it uses. setu
+> L12: TerpPilot is an open source voice assistant for Windows that uses your PC with you. Say what you want: it answers, 
+> L57: |**A model server**|**Your own model** in Ollama, LM Studio, llama.cpp or vLLM, and a voice on your PC. Which model
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b49032360399` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c2fef01db6f2` · [字段定义](../../DATASET.md)*

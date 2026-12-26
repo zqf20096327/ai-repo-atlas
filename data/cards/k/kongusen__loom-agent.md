@@ -1,6 +1,6 @@
 # kongusen/loom-agent
 
-⭐ 26 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/kongusen/loom-agent) · 个人维护 · 中文 README
+⭐ 25 · Python · Apache-2.0 · 推送 2026-04-30 · [GitHub](https://github.com/kongusen/loom-agent) · 个人维护 · 中文 README
 
 **可嵌入的 Python Agent SDK：构建有状态 agent 运行时内核**
 

@@ -1,6 +1,6 @@
 # khang99kl/infisical
 
-⭐ 156 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/khang99kl/infisical) · [官网](https://khang99kl.github.io/infisical/) · 个人维护
+⭐ 157 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/khang99kl/infisical) · [官网](https://khang99kl.github.io/infisical/) · 个人维护
 
 **开源机密管理平台：加密存储密钥与证书并运行时注入**
 

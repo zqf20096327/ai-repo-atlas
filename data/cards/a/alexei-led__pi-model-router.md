@@ -1,6 +1,6 @@
 # alexei-led/pi-model-router
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/alexei-led/pi-model-router) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/alexei-led/pi-model-router) · 个人维护
 
 **Pi 编码 agent 的四档模型路由扩展**
 

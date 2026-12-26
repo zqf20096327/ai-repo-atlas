@@ -1,6 +1,6 @@
 # krotname/dsh-opencode-go-usage
 
-⭐ 3 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/krotname/dsh-opencode-go-usage) · 个人维护
+⭐ 3 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/krotname/dsh-opencode-go-usage) · 个人维护
 
 **DSH 插件：一栏集中显示各家 LLM 用量配额与本地 GPU 状态**
 

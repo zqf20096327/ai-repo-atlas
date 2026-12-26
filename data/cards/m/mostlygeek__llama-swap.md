@@ -1,6 +1,6 @@
 # mostlygeek/llama-swap
 
-⭐ 6,607 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
+⭐ 6,615 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mostlygeek/llama-swap) · [官网](https://llama-swap.ai) · 个人维护
 
 **本地 AI 服务器的模型热切换代理：按需加载与卸载多个模型**
 

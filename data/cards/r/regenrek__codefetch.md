@@ -1,6 +1,6 @@
 # regenrek/codefetch
 
-⭐ 451 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/regenrek/codefetch) · 个人维护
+⭐ 451 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/regenrek/codefetch) · 个人维护
 
 **把代码仓库转成 LLM 友好 Markdown 的 CLI 工具**
 

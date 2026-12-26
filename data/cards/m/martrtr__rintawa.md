@@ -1,6 +1,6 @@
 # martrtr/rintawa
 
-⭐ 32 · Rust · GPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
+⭐ 35 · Rust · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/martrtr/rintawa) · 个人维护
 
 **给叙事世界构建者的本地优先持久世界运行时引擎**
 

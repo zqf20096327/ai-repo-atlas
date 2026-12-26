@@ -1,6 +1,6 @@
 # OpenDocBot/OpenDocBot
 
-⭐ 17 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OpenDocBot/OpenDocBot) · [官网](https://opendocbot.com/) · 组织维护 · 中文 README
+⭐ 18 · TypeScript · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/OpenDocBot/OpenDocBot) · [官网](https://opendocbot.com/) · 组织维护 · 中文 README
 
 **面向 M365 用户的客户端 AI Office 加载项，BYOK 可自托管**
 

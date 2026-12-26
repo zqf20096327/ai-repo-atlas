@@ -1,6 +1,6 @@
 # cav-re/silo
 
-⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/cav-re/silo) · [官网](https://cav.re) · 个人维护
+⭐ 19 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/cav-re/silo) · [官网](https://cav.re) · 个人维护
 
 **在自有硬件上为零信任运行不可信代码提供 microVM 沙箱**
 

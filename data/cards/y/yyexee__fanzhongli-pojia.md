@@ -1,6 +1,6 @@
 # yyexee/fanzhongli-pojia
 
-⭐ 218 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
+⭐ 222 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/yyexee/fanzhongli-pojia) · [官网](https://yyexee.github.io/fanzhongli-pojia/) · 个人维护 · 中文 README
 
 **Antigravity 提示词补丁与规则技能管理工具，供开发者切换预设**
 

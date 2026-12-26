@@ -1,10 +1,10 @@
 # dagucloud/dagu
 
-⭐ 4,925 · Go · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
+⭐ 4,944 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/dagucloud/dagu) · [官网](https://dagu.sh) · 组织维护
 
-**面向运维与内部自动化的自托管工作流引擎，用 YAML 编排脚本**
+**给非编排团队的本地优先工作流引擎：YAML 声明式调度脚本**
 
-Dagu 是一个本地优先、可自托管的工作流编排引擎：以声明式 YAML 定义 DAG，无需外部数据库或消息代理，单个二进制文件内建 Web UI、调度器与 REST API。支持把已有 shell 脚本、Docker 容器、Kubernetes Job、SSH 远程命令直接编排为带调度、重试、人工任务和运行历史的流程，提供 Sub-DAG 复用、并发控制、秘密管理、RBAC/SSO，并通过内置 MCP 服务器让客户端检查与控制工作流。目标用户是编排并非主业、想用配置而非代码管理定时任务的团队。
+Dagu 是一个可自托管的工作流编排引擎：用声明式 YAML 把既有 shell 脚本、Docker 容器、Kubernetes Job、SSH 远程命令组织为 DAG，提供 cron 调度、重试、子 DAG 并发、运行历史、通知与 Web UI。单二进制发行，无外部数据库或消息队列，状态存本地文件，支持单机、临时 worker 与分布式 worker 三种拓扑，并提供 RBAC/SSO、密钥管理与内建 MCP server。面向运维与内部自动化场景，非以编排为主业的团队。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Dagu 是一个本地优先、可自托管的工作流编排引擎：以声明式
 
 ## 能力要点
 
-- 单个二进制文件，无外部数据库/消息代理，Web UI 内建
-- 声明式 YAML 定义 DAG，脚本不导入编排器框架
-- 内置 MCP 服务器：检查工作流、维护 Wiki、控制运行
-- 单机到分布式 worker 的三种部署拓扑，本地文件存储状态
+- 单二进制安装，无需外部数据库或消息队列
+- YAML 声明式定义 DAG，脚本与编排结构分离
+- 内建 MCP server 与 A2A/ACP 协议支持，供 AI agent 调用
+- 单机、临时 worker、分布式 worker 三种部署拓扑
 
 ## 适用场景
 
-- 把散落的 cron 脚本整理成有依赖、有重试、有日志的 DAG
-- 用 SSH 在私有服务器上编排运维自动化并集中查看日志
-- 在边缘/离线环境运行靠近数据源的定时任务
-- 用 cron 语法调度 ETL 与数据处理流程并配套 UI 可观测
+- 把零散的定时脚本和 runbook 变成带重试、日志和 UI 的 DAG
+- 用 SSH 在内网服务器上编排自动化任务并集中查看结果
+- 在边缘或离线环境就近运行传感器轮询、备份与数据预处理
+- 让支持 MCP 的 AI agent 客户端写入、运行和调试工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@ Dagu 是一个本地优先、可自托管的工作流编排引擎：以声明式
 ## 证据(README 行号)
 
 > L15: Dagu is a local-first workflow engine for operations and internal automation. It is open source and self-hostable: 
-> L222: - **MCP Server:** Authenticated MCP clients can inspect workflows and runs, maintain Wiki pages, apply changes, an
-> L29: - Built-in MCP server for inspecting workflows and runs, maintaining Wiki pages, applying changes, and controlling 
+> L224: ## Industry Standards for AI Agents
+> L230: |MCP|Write, run, and debug workflows from Claude Code, Codex, Cursor, ChatGPT, or any other MCP client.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `af816242bd85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1bc17f8cae82` · [字段定义](../../DATASET.md)*

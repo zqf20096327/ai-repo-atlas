@@ -1,6 +1,6 @@
 # huseyinatasoy/limitdrasil
 
-⭐ 8 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/huseyinatasoy/limitdrasil) · 个人维护
+⭐ 8 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/huseyinatasoy/limitdrasil) · 个人维护
 
 **桌面小部件：显示各 AI 编程工具的用量限额与重置时间**
 

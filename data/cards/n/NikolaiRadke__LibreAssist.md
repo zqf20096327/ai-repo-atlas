@@ -1,6 +1,6 @@
 # NikolaiRadke/LibreAssist
 
-⭐ 13 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/NikolaiRadke/LibreAssist) · 个人维护
+⭐ 14 · Python · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/NikolaiRadke/LibreAssist) · 个人维护
 
 **LibreOffice 写作助手扩展：AI 通过 CLI 直接编辑文档**
 

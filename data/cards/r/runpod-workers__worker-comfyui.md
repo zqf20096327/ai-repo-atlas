@@ -1,10 +1,10 @@
 # runpod-workers/worker-comfyui
 
-⭐ 753 · Python · AGPL-3.0 · 推送 2026-09-21 · [GitHub](https://github.com/runpod-workers/worker-comfyui) · 组织维护
+⭐ 753 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/runpod-workers/worker-comfyui) · 组织维护
 
-**把 ComfyUI 工作流封装为 RunPod Serverless API 的 worker**
+**为开发者把 ComfyUI 工作流部署为 Runpod 无服务器 API 的 Docker worker**
 
-面向 RunPod 平台的 serverless worker 项目：将 ComfyUI 部署为 API 端点，用户通过 /run、/runsync 提交 ComfyUI 导出的 workflow JSON，可附带输入图片，收到 base64 或 S3 URL 形式的生成图片。提供 base/FLUX.1 schnell/FLUX.1 dev/SDXL/SD3 多种预置 Docker 镜像，支持 S3 上传、webhook 通知、SSH 访问等配置。给需要在生产环境以 API 形式运行 ComfyUI 工作流的开发者使用。注意 5.0.0 起输出格式有不兼容变更。
+该项目提供一组 Docker 镜像，将 ComfyUI 以 Runpod serverless worker 形式运行：用户通过 /run、/runsync、/health 端点提交 ComfyUI 导出的工作流 JSON，返回 base64 图片或 S3 URL。镜像分为无模型的基础版与预置 FLUX.1、SDXL、SD3 模型的版本；支持环境变量配置 S3 上传、SSH 访问、按请求传入 Comfy.org API key。部署依赖 Runpod 平台账号与 endpoint，请求体有 10MB/20MB 尺寸限制。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 提交 ComfyUI workflow JSON 经 /runsync 或 /run 端点生成图片
-- 多种预置 Docker 镜像（base/FLUX.1 schnell/dev/SDXL/SD3）
-- 输出支持 base64 字符串或 S3 URL 两种模式
-- 支持输入图片上传、webhook 通知与 SSH 访问配置
+- 提供预置 FLUX.1/SDXL/SD3 模型与无模型基础版的多档 Docker 镜像
+- 暴露 /run（异步轮询）与 /runsync（同步等待）两种端点，支持 webhook 回调
+- 支持将生成图片上传至 S3 并返回 URL，未配置时默认返回 base64
+- 支持通过 PUBLIC_KEY 环境变量开启 SSH 访问 worker
 
 ## 适用场景
 
-- 把已有的 ComfyUI 工作流部署为 serverless 图片生成 API
-- 在 RunPod 上按需扩缩地运行 SD/FLUX 出图服务
-- 将生成结果直接上传 S3 供下游系统消费
+- 把 ComfyUI 工作流作为 API 接入自己的应用后端
+- 在 Runpod 上按需弹性生成图片而无需常驻 GPU 实例
+- 向团队提供统一的图像生成 endpoint
 
 ## 场景标签
 
-`图像生成` `推理引擎` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L7: This project allows you to run ComfyUI workflows as a serverless API endpoint on the RunPod platform. Submit workflo
-> L33: The worker exposes standard RunPod serverless endpoints (`/run`, `/runsync`, `/health`). By default, images are ret
+> L7: This project allows you to run ComfyUI workflows as a serverless API endpoint on the Runpod platform. Submit workflo
+> L13: 1. 🐳 Choose one of the available Docker images for your serverless endpoint (e.g., `runpod/worker-comfyui:<version>
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-21 · 置信度 high · 依据 README sha `26646a87057a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4521f6a8742f` · [字段定义](../../DATASET.md)*

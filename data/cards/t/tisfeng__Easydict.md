@@ -1,16 +1,16 @@
 # tisfeng/Easydict
 
-⭐ 15,750 · Swift · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
+⭐ 15,755 · Swift · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/tisfeng/Easydict) · [官网](https://easydict.app) · 个人维护 · 中文 README
 
-**给 macOS 用户的免费词典翻译应用，集成 20+ 查询翻译服务**
+**给 macOS 用户的划词词典与翻译应用，支持 OCR 与 20+ 服务**
 
-Easydict 是一款面向 macOS 的免费开源词典与翻译应用。用户可通过输入、划词、快捷键或屏幕截图 OCR 方式取词，在一个窗口中对比词典释义、翻译结果与 AI 解释。支持自动检测语言和 52 种翻译语言，可在 20+ 服务间选择，包括 Apple 系统词典、MDict、有道、DeepL、Google、Bing、OpenAI、Gemini、DeepSeek 等，也可通过 Ollama 运行本地模型或连接 Codex、Claude Code 等命令行工具。需要 macOS 13 及以上版本，通过 Homebrew 或手动下载安装包安装。外部 PR 目前仅限受邀者提交。
+Easydict 是 macOS 平台的免费开源词典与翻译应用，开箱即用并自动检测语言。用户可通过输入、划词（悬停图标或快捷键）、截图 OCR 三种方式取词，在同一窗口对比释义、翻译与 AI 解释。支持 20 余种服务，包括系统词典（Apple Dictionary）、MDict 本地词典、Youdao、DeepL、Google、Bing、OpenAI、Gemini、Claude、DeepSeek，以及通过 Ollama 运行本地模型或连接 Codex、Claude Code 等命令行工具。要求 macOS 13+（旧系统可下载 2.7.2 版本）。GPL-3.0 许可，外部 PR 目前仅限受邀提交。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,17 +20,16 @@ Easydict 是一款面向 macOS 的免费开源词典与翻译应用。用户可�
 
 ## 能力要点
 
-- 划词、输入与截图 OCR 三种取词方式，一个窗口对比多服务结果
-- 接入 20+ 查询/翻译服务，含系统词典、在线翻译与本地 AI 模型
-- 支持 Ollama 本地模型与 Codex、Claude Code 命令行工具接入
-- 自动语言检测，支持 52 种翻译语言
+- 划词/输入/截图 OCR 三种取词方式，自动检测语言
+- 支持 52 种翻译语言与 20+ 服务，含 MDict 本地词典
+- 通过 Ollama 运行本地模型，可连接 Codex、Claude Code 命令行工具
+- 提供 CLI 工具：终端翻译、润色、OCR、TTS、收藏与 Anki
 
 ## 适用场景
 
-- 阅读外文资料时划词快速查词和翻译
-- 截图识别屏幕上无法选中的文字并翻译
-- 通过 Ollama 在本地离线获得 AI 翻译与解释
-- 对比多个词典与翻译服务的结果
+- 阅读外文资料时划词查词与翻译
+- 截取屏幕上无法复制的文字进行识别翻译
+- 通过 Ollama 在本地运行模型做翻译而不依赖云服务
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `1d309fc12fd7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f54a446b4df0` · [字段定义](../../DATASET.md)*

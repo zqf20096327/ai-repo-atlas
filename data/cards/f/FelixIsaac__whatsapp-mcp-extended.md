@@ -1,6 +1,6 @@
 # FelixIsaac/whatsapp-mcp-extended
 
-⭐ 54 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
+⭐ 55 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FelixIsaac/whatsapp-mcp-extended) · 个人维护
 
 **给 AI 客户端提供 WhatsApp 收发与管理能力的 MCP 服务器**
 

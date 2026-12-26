@@ -1,10 +1,10 @@
 # fengshao1227/ccg-workflow
 
-⭐ 6,008 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
+⭐ 6,008 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fengshao1227/ccg-workflow) · [官网](https://ccg.fengshao1227.com) · 个人维护 · 中文 README
 
-**面向 Claude Code 用户的多模型协作工作流引擎**
+**Claude Code 多模型编排工作流引擎，按任务自动调度外部模型协作**
 
-CCG 是构建在 Claude Code 之上的工作流引擎：Claude 作为主编排器分析意图、按任务类型从 10 个内置策略中自动选择执行路径，并通过 Go 编写的 codeagent-wrapper 桥接 Codex、Grok、Kimi Code 等外部模型做并行分析与交叉评审。Hook 机制在每轮注入任务状态以在上下文压缩后保持不丢失；中高复杂度任务生成持久任务目录，内置质量门（安全/质量/文档同步检查）与 10 个领域、51 个知识文件按关键词自动注入。安装方式为 npx 一条命令，需 Node 环境。
+以 Claude Code 为主编排器的多模型工作流引擎：分析任务意图后从 10 个内置策略中自动选择执行路径，通过 Go 二进制桥（codeagent-wrapper）把代码实现、审查、调试等工作分派给 Codex、Grok、Kimi Code 等外部模型并行处理。Hook Engine 每轮注入状态使上下文在压缩后仍保留；中等以上复杂度任务生成持久化任务目录；内置安全/质量检查门与 10 个领域、51 个知识文件的自动注入。以 npm 包分发，支持独立技能安装与 DeepSeek Harness 内置运行模式。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ CCG 是构建在 Claude Code 之上的工作流引擎：Claude 作为主编排�
 
 ## 能力要点
 
-- 10 个内置策略按任务复杂度自动选择，复杂任务启用外部模型双并行/交叉评审
-- 4 个 Hook 脚本每轮注入任务状态，上下文压缩后不丢失
-- 质量门命令：安全检查、>30 行变更质量检查、文档同步与模块结构检查
-- 可独立安装技能目录（npx ccg-workflow skills …），并提供 dsh-ccg 在 DeepSeek Harness 内原生运行
+- 一条 /ccg:go 命令自动分析意图并从 10 个策略中选择执行路径
+- Hook Engine（4 个 JS 脚本）每轮注入状态，上下文在压缩后保留
+- 质量门覆盖安全审查、30 行以上变更质量检查与文档自动生成
+- dsh-ccg 以插件形式内置于本包，可在 DeepSeek Harness 中原生运行同一角色矩阵
 
 ## 适用场景
 
-- 在 Claude Code 里一句话发起多模型协作的复杂功能开发
-- 代码重构与安全审查时让多个模型交叉评审
-- 长任务跨会话保持任务状态与项目上下文
-- 按领域关键词自动注入架构/DevOps/前端等知识文件
+- 复杂多功能模块开发任务需要多模型并行协作与交叉审查
+- 长会话开发中防止任务上下文在压缩后丢失
+- 按变更规模自动触发安全与质量检查门
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L110: **CCG is a workflow engine for Claude Code.** It turns Claude into a multi-model orchestrator — Claude stays in co
 > L122: **Claude Code** is the lead orchestrator. It analyzes your intent, selects a strategy, and manages the entire work
-> L156: 4 JavaScript hooks inject state into every Claude Code session:
+> L133: ## 10 Built-in Strategies
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `da99875f8a04` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7a065f5e8f96` · [字段定义](../../DATASET.md)*

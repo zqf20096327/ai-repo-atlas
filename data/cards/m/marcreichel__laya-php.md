@@ -1,6 +1,6 @@
 # marcreichel/laya-php
 
-⭐ 117 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/marcreichel/laya-php) · [官网](https://packagist.org/packages/marcreichel/laya-php) · 个人维护
+⭐ 118 · PHP · Apache-2.0 · 推送 2026-11-23 · [GitHub](https://github.com/marcreichel/laya-php) · [官网](https://packagist.org/packages/marcreichel/laya-php) · 个人维护
 
 **PHP/Laravel SDK：接入 Laya 决策引擎，本地分类文本**
 

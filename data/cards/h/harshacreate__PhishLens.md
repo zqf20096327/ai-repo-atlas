@@ -1,6 +1,6 @@
 # harshacreate/PhishLens
 
-⭐ 3 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/harshacreate/PhishLens) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **检查链接与邮件文本钓鱼迹象并解释原因的 Flask 应用**
 
@@ -11,7 +11,7 @@ PhishLens 检查链接和邮件文本中的钓鱼迹象，对每个评分给出�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

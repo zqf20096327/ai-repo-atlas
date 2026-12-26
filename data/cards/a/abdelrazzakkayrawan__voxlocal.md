@@ -1,6 +1,6 @@
 # abdelrazzakkayrawan/voxlocal
 
-⭐ 7 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/abdelrazzakkayrawan/voxlocal) · 个人维护 · 中文 README
+⭐ 8 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/abdelrazzakkayrawan/voxlocal) · 个人维护 · 中文 README
 
 **面向本地 LLM 的全双工本地语音引擎，解决外放回声与打断延迟**
 

@@ -1,6 +1,6 @@
 # ariaramin/flutter-skills
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ariaramin/flutter-skills) · [官网](https://ariaramin.github.io/flutter-skills/) · 个人维护
+⭐ 13 · JavaScript · MIT · 推送 2026-11-06 · [GitHub](https://github.com/ariaramin/flutter-skills) · [官网](https://ariaramin.github.io/flutter-skills/) · 个人维护
 
 **面向 Flutter/Dart 开发的 AI 编程助手技能合集（72 个）**
 

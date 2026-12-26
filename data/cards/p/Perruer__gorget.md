@@ -1,6 +1,6 @@
 # Perruer/gorget
 
-⭐ 11 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Perruer/gorget) · [官网](https://perruer.github.io/gorget/) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-09-25 · [GitHub](https://github.com/Perruer/gorget) · [官网](https://perruer.github.io/gorget/) · 个人维护
 
 **面向 LLM 应用的提示与响应安全扫描库**
 

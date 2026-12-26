@@ -1,6 +1,6 @@
 # NeuroBrix/neurobrix
 
-⭐ 70 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 个人维护
+⭐ 70 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/NeuroBrix/neurobrix) · [官网](https://neurobrix.org) · 个人维护
 
 **让用户在自有 GPU 上运行语言、语音、图像、视频模型的推理引擎**
 

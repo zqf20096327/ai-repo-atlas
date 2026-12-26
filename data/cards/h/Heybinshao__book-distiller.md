@@ -1,6 +1,6 @@
 # Heybinshao/book-distiller
 
-⭐ 38 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Heybinshao/book-distiller) · 个人维护 · 中文 README
+⭐ 39 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/Heybinshao/book-distiller) · 个人维护 · 中文 README
 
 **AI 拆书 Skill：通读 epub/pdf/md 输出概念与金句拆解**
 

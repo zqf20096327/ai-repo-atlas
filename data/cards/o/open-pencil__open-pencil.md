@@ -1,6 +1,6 @@
 # open-pencil/open-pencil
 
-⭐ 11,090 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护
+⭐ 11,109 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/open-pencil/open-pencil) · [官网](https://openpencil.dev) · 组织维护
 
 **开源设计编辑器：读写 Figma 文件、内置 AI 与无头 SDK**
 

@@ -1,6 +1,6 @@
 # mrpulor-gh/nuphus-mcp
 
-⭐ 338 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/mrpulor-gh/nuphus-mcp) · [官网](https://github.com/mrpulor-gh/nuphus-mcp) · 个人维护 · 中文 README
+⭐ 339 · Rust · MIT · 推送 2026-11-12 · [GitHub](https://github.com/mrpulor-gh/nuphus-mcp) · [官网](https://github.com/mrpulor-gh/nuphus-mcp) · 个人维护 · 中文 README
 
 **给 AI agent 提供桌面/浏览器自动化能力的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # FURUYAN1234/nano-banana-pro
 
-⭐ 26 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护
+⭐ 26 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护
 
 **调用 Gemini/OpenAI API 的自律式 AI 四格漫画制作系统**
 

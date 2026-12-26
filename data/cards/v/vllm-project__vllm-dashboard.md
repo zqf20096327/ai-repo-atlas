@@ -1,6 +1,6 @@
 # vllm-project/vllm-dashboard
 
-⭐ 22 · Python · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
+⭐ 22 · Python · 推送 2026-12-26 · [GitHub](https://github.com/vllm-project/vllm-dashboard) · [官网](https://vllm-ci-dashboard.vercel.app) · 组织维护
 
 **面向 AI Agent 与维护者的 vLLM CI 观测仪表盘**
 

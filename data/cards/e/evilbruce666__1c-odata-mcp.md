@@ -1,6 +1,6 @@
 # evilbruce666/1c-odata-mcp
 
-⭐ 77 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
+⭐ 77 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/evilbruce666/1c-odata-mcp) · [官网](https://1c.homeio.ru/) · 个人维护
 
 **通过 OData 将 1C:Enterprise 数据库连接到 MCP 客户端的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # Kermeth/ipg
 
-⭐ 4 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Kermeth/ipg) · 个人维护
+⭐ 6 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kermeth/ipg) · 个人维护
 
 **本地优先的长篇角色扮演桌面应用：带见证人范围记忆**
 

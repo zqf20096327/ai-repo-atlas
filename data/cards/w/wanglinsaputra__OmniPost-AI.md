@@ -1,6 +1,6 @@
 # wanglinsaputra/OmniPost-AI
 
-⭐ 52 · TypeScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/wanglinsaputra/OmniPost-AI) · [官网](https://s.id/x1w4R) · 个人维护
+⭐ 53 · TypeScript · MIT · 推送 2026-08-25 · [GitHub](https://github.com/wanglinsaputra/OmniPost-AI) · [官网](https://s.id/x1w4R) · 个人维护
 
 **AI 生成内容并一键发布到多个社交平台的 Chrome 扩展**
 

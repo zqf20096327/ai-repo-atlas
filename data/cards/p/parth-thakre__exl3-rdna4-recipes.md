@@ -1,6 +1,6 @@
 # parth-thakre/exl3-rdna4-recipes
 
-⭐ 33 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
+⭐ 34 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/parth-thakre/exl3-rdna4-recipes) · 个人维护
 
 **在 AMD RDNA4 GPU 上本地运行多个 LLM 的配方集**
 

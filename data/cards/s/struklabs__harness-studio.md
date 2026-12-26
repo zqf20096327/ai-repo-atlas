@@ -1,6 +1,6 @@
 # struklabs/harness-studio
 
-⭐ 14 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/struklabs/harness-studio) · 组织维护
+⭐ 15 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/struklabs/harness-studio) · 组织维护
 
 **本机运行开源 AI 模型的桌面应用与本地网关**
 

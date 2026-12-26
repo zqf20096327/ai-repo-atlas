@@ -1,6 +1,6 @@
 # devinwang/google-play-developer-mcp
 
-⭐ 14 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/devinwang/google-play-developer-mcp) · 个人维护
+⭐ 15 · TypeScript · MIT · 推送 2026-10-21 · [GitHub](https://github.com/devinwang/google-play-developer-mcp) · 个人维护
 
 **面向 Google Play 开发者 API 的 MCP 服务器（157 个工具）**
 

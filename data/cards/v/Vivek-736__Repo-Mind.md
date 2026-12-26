@@ -1,6 +1,6 @@
 # Vivek-736/Repo-Mind
 
-⭐ 90 · TypeScript · MIT · 推送 2026-06-17 · [GitHub](https://github.com/Vivek-736/Repo-Mind) · [官网](https://repo-mind-sigma.vercel.app) · 个人维护
+⭐ 89 · TypeScript · MIT · 推送 2026-06-17 · [GitHub](https://github.com/Vivek-736/Repo-Mind) · [官网](https://repo-mind-sigma.vercel.app) · 个人维护
 
 **面向开发者的 GitHub 仓库 AI 文档生成与代码问答平台**
 

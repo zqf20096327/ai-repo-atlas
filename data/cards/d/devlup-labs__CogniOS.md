@@ -1,6 +1,6 @@
 # devlup-labs/CogniOS
 
-⭐ 16 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devlup-labs/CogniOS) · 组织维护
+⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devlup-labs/CogniOS) · 组织维护
 
 **面向 Linux 用户的 AI 辅助系统可观测与自适应调度守护程序**
 

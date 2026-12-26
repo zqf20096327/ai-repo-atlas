@@ -1,10 +1,10 @@
 # 51bodila/all-uncensored-ai
 
-⭐ 8,667 · Python · MIT · 推送 2026-12-21 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
+⭐ 8,777 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/51bodila/all-uncensored-ai) · [官网](https://0xcodila.com/uncensored-ai/) · 个人维护
 
-**一条命令为本机选型、安装并调优 Ollama 本地模型**
+**一条命令检测硬件并装好本地无审查模型的 CLI 安装调优工具**
 
-一个 Python CLI 工具（uai），读取 GPU、RAM、磁盘与 VRAM，从数百个带排名的模型（含去审查版本与原版）中挑选适配本机的模型，自动安装 Ollama 与模型、按可用内存设置 8K–64K 上下文并测速。提供 uai test（20 个常被拒答的问题）、uai compare、uai code（通过 ollama launch 接入 Claude Code/Codex/OpenCode）、手机端 PocketPal AI 指引与 GrokBot 桥接。MIT 许可，设置完成后离线运行；Mac、Linux 与手机端速度尚未实测。
+uai 是一个命令行工具：读取 GPU、RAM、磁盘空间后，从上百个排名模型（含去审查版与原版）中挑选适配本机的模型，安装 Ollama 并按可用内存调整上下文（8K–64K），生成 my-ai 供终端或 Ollama 应用对话。附带 uai test（20 个易拒答问题）、compare、fit、pick 等子命令，并支持通过 ollama launch 在 15 个编码 agent 中调用本地模型。依赖 Python 3.9+，设置完成后离线运行；另为手机提供 PHONE.md 文件指引与 PocketPal AI 步骤。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 按硬件预算自动选型并给出 uncensored 与原版模型对比及 UGI/NatInt 评分
-- 安装 Ollama 与模型，按可用内存构建 8K–64K 上下文的 my-ai
-- uai test 用 20 个问题检验模型拒答情况，uai compare 并排对比两个模型
-- 支持 --json/--profile 等机器可读与硬件模拟参数，手机端提供 PocketPal AI 步骤
+- 读取 GPU/RAM/磁盘后自动挑选并安装适配模型，按内存调整 8K–64K 上下文
+- uai test 用 20 个常见拒答问题测评，uai compare 对比两模型回答
+- 一条命令在 15 个编码 agent 中接入本地模型（ollama launch）
+- 支持 PocketPal AI 手机方案与 GrokBot 桥接
 
 ## 适用场景
 
-- 在自己的电脑或手机上搭建离线、私有的本地 LLM
-- 根据显存和内存找到能跑得动的模型与量化版本
-- 把本地模型接入 Claude Code、Codex 等编码代理使用
+- 在本机离线运行一个无内容审查的本地模型
+- 不想手动比较上百个模型与量化版本，让工具按硬件自动选择
+- 让已有的编码 agent 使用自己的本地模型回答
+- 为 iPhone/Android 找到适配内存的模型文件并按步骤运行
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`推理引擎` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L11: Cloud AIs refuse or hedge on plenty of harmless questions, and every chat goes to their servers. Choosing a local u
-> L68: 3. It installs Ollama and the model, tunes it, tests the speed, and you chat in the terminal (`ollama run my-ai`) o
-> L94: |`uai code [claude\|codex\|opencode]`|Runs Claude Code, Codex or OpenCode on your local model through `ollama launc
+> L14: - It installs Ollama and the model, then builds `my-ai` with a context sized to your free memory (8K to 64K).
+> L96: 3. It installs Ollama and the model, tunes it, tests the speed, and you chat in the terminal (`ollama run my-ai`) o
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `40e3ce2996a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d44b44ee54cc` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # Twigpine/zero
 
-⭐ 1,796 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护 · 中文 README
+⭐ 1,797 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Twigpine/zero) · [官网](https://zero.twigpine.com) · 组织维护 · 中文 README
 
 **本地终端 AI 编码 agent：自选模型、权限与沙箱可控**
 

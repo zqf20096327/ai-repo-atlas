@@ -1,6 +1,6 @@
 # BrightSec/shainet
 
-⭐ 198 · Crystal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
+⭐ 198 · Crystal · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BrightSec/shainet) · 组织维护
 
 **纯 Crystal 编写的神经网络训练与 LLM 推理库**
 

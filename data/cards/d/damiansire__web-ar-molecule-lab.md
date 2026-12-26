@@ -1,6 +1,6 @@
 # damiansire/web-ar-molecule-lab
 
-⭐ 28 · TypeScript · MIT · 推送 2026-10-06 · [GitHub](https://github.com/damiansire/web-ar-molecule-lab) · [官网](https://damiansire.github.io/web-ar-molecule-lab/) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/damiansire/web-ar-molecule-lab) · [官网](https://damiansire.github.io/web-ar-molecule-lab/) · 个人维护
 
 **浏览器化学实验游戏：语音与手部追踪拼合原子发现分子**
 

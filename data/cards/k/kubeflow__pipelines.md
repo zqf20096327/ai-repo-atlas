@@ -1,6 +1,6 @@
 # kubeflow/pipelines
 
-⭐ 4,299 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kubeflow/pipelines) · [官网](https://www.kubeflow.org/docs/components/pipelines/) · 组织维护
+⭐ 4,302 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kubeflow/pipelines) · [官网](https://www.kubeflow.org/docs/components/pipelines/) · 组织维护
 
 **在 Kubernetes 上编排端到端机器学习工作流的管道服务**
 

@@ -1,6 +1,6 @@
 # mahirgul/AiPBX
 
-⭐ 187 · PHP · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
+⭐ 188 · PHP · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mahirgul/AiPBX) · [官网](https://aipbx.bid) · 个人维护
 
 **自托管企业 IP 电话系统：含 AI 语音坐席与呼叫中心**
 

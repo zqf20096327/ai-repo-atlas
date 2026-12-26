@@ -1,6 +1,6 @@
 # ramitsurana/awesome-kubernetes
 
-⭐ 16,155 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ramitsurana/awesome-kubernetes) · [官网](https://ramitsurana.github.io/awesome-kubernetes) · 个人维护
+⭐ 16,156 · Shell · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/ramitsurana/awesome-kubernetes) · [官网](https://ramitsurana.github.io/awesome-kubernetes) · 个人维护
 
 **Kubernetes 学习资源与工具的精选链接清单**
 

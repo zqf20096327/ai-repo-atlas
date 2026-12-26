@@ -1,6 +1,6 @@
 # n2ns/n2n-nexus
 
-⭐ 18 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/n2ns/n2n-nexus) · [官网](https://n2ns.com/projects/n2n-nexus) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **为多 AI 编码助手提供本地 MCP 协调中枢的开发者工具**
 
@@ -11,7 +11,7 @@ n2n-nexus 是一个本地优先的 MCP 协调服务器：由常驻的 host 进�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

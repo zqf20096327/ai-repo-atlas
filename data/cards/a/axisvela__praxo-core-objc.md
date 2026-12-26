@@ -1,6 +1,6 @@
 # axisvela/praxo-core-objc
 
-⭐ 4 · Objective-C · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-objc) · [官网](https://axisvela.github.io/praxo-core/languages/objc/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Objective-C 可嵌入 AI agent 框架，提供策略/工具/事件/检查点**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 Objective-C 实现源码镜像仓库（源标签 objc/v0.7.0）�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

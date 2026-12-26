@@ -1,6 +1,6 @@
 # datawhalechina/agentic-robotics
 
-⭐ 52 · Jupyter Notebook · 推送 2026-12-24 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
+⭐ 53 · Jupyter Notebook · 推送 2026-12-26 · [GitHub](https://github.com/datawhalechina/agentic-robotics) · [官网](https://datawhalechina.github.io/agentic-robotics/) · 组织维护 · 中文 README
 
 **面向工程师与学生的机器人智能体中文教程（理论+仿真+真机）**
 

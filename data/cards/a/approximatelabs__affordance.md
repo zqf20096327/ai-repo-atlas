@@ -1,6 +1,6 @@
 # approximatelabs/affordance
 
-⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/approximatelabs/affordance) · [官网](https://affordance.rs) · 组织维护
+⭐ 30 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/approximatelabs/affordance) · [官网](https://affordance.rs) · 组织维护
 
 **用 TSX 编写 agent 应用的模型渲染引擎**
 

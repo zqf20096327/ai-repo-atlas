@@ -1,6 +1,6 @@
 # sqwishai/ippon
 
-⭐ 162 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
+⭐ 163 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/sqwishai/ippon) · [官网](https://sqwish.ai/blog/ippon) · 组织维护
 
 **Mac 上本地运行决策模型的推理运行时，供 agent 调用**
 

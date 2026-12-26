@@ -1,6 +1,6 @@
 # givsk983/MinHarness
 
-⭐ 6 · Rust · 推送 2026-12-14 · [GitHub](https://github.com/givsk983/MinHarness) · 个人维护 · 中文 README
+⭐ 6 · Rust · 推送 2026-12-26 · [GitHub](https://github.com/givsk983/MinHarness) · 个人维护 · 中文 README
 
 **Rooted Android 上的 Rust AI GUI 自动化与 Root/KernelSU 自动化 Harness**
 

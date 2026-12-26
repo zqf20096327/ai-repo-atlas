@@ -1,6 +1,6 @@
 # PassByYou888/zAI
 
-⭐ 70 · Pascal · MIT · 推送 2026-12-24 · [GitHub](https://github.com/PassByYou888/zAI) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
+⭐ 70 · Pascal · MIT · 推送 2026-12-25 · [GitHub](https://github.com/PassByYou888/zAI) · [官网](https://zpascal.net/) · 个人维护 · 中文 README
 
 **Pascal/Delphi 机器视觉 AI 方向源码项目**
 

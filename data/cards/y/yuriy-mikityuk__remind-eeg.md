@@ -1,6 +1,6 @@
 # yuriy-mikityuk/remind-eeg
 
-⭐ 10 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/yuriy-mikityuk/remind-eeg) · 个人维护
+⭐ 10 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yuriy-mikityuk/remind-eeg) · 个人维护
 
 **面向 Muse S Athena 的 REM 门槛式睡眠记忆再激活研究引擎**
 

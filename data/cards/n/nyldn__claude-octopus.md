@@ -1,10 +1,10 @@
 # nyldn/claude-octopus
 
-⭐ 4,616 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
+⭐ 4,617 · Shell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nyldn/claude-octopus) · [官网](https://reddit.com/r/ClaudeOctopus/) · 个人维护
 
-**给 Claude Code 用户做多模型共识审查的插件**
+**多模型共识审查插件：让多个 AI 交叉校验同一任务再交付**
 
-以 Claude Code 插件与独立 CLI（npm 包 @nyldn/octopus）形式发布的多模型协作工具：并行调度多个模型家族执行同一任务，收集带归因的判定并施加 75% 共识门控，在合并或交付前标出分歧。提供 PR 共识门控（GitHub Actions）、多人格小组审议、双钻四阶段工作流等 49 个命令，并附 Cost/预算上限、失败归因与免 hook 清单。需 Node 20+ 与 Claude Code v2.1.346+，亦适配 Codex CLI、Cursor、OpenCode 等宿主。
+Claude Code 插件及跨宿主 CLI 工具，将同一研究、设计或编码任务分发给多个独立模型家族（Claude、Codex、Antigravity 等），收集带归因的结论并施加 75% 共识门控，在合并/交付前暴露模型间分歧。提供 49 条命令、64 项技能、31 种角色，覆盖多模型代码评审、PR 门控（GitHub Actions）、多模型议事面板与四阶段工作流。要求 Claude Code v2.1.346+ 或 Node 20+ 环境，支持 Linux/macOS/原生 Windows，也可作为独立 MCP Server 运行。
 
 ## 筛选速览
 
@@ -21,24 +21,26 @@
 ## 能力要点
 
 - 12 个外部 provider 集成 + 内置 Claude Code 宿主，3+ 模型家族共识门控
-- GitHub PR 共识门控可直接以 GitHub Action 形式接入
-- 31 人格、49 命令、64 技能，含 council/debate/research 等工作流
-- 成本预算上限（OCTOPUS_MAX_COST_USD）与贡献/降级归因记录
+- GitHub Actions PR 共识门控，合并前要求多家族模型一致
+- /octo:council 多模型角色议事面板（法定人数、否决门、预算上限）
+- 四阶段 Double Diamond 生命周期工作流与成本/升级控制
 
 ## 适用场景
 
-- 合并 PR 前要求多模型一致通过审查
-- 用多个模型家族对同一技术决策做对抗式审议
-- 以共识门控跑完整的 Discover→Define→Develop→Deliver 流程
+- 在代码合并前用多个模型交叉审查 PR，暴露单模型遗漏的问题
+- 组织 3/5/7 席位的多模型面板对架构决策进行对抗式论证
+- 对 OWASP 漏洞做多模型安全审计
+- 本地接入 Ollama 免费运行多模型工作流
 
 ## 场景标签
 
-`工作流自动化` `多智能体` · 领域:Agent 开发
+`代码审查` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L11: Every AI model has blind spots. Claude Octopus supports twelve external provider integrations — Codex, Antigravity 
 > L13: **Claude-native first, Octopus for escalation.** Use Claude-native `/init`, `/review`, and `/security-review` for o
+> L121: Single-model reviews share correlated blind spots. Octopus dispatches independent model families in parallel (for 
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `badb7c59bc40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `8dc1faad34dd` · [字段定义](../../DATASET.md)*

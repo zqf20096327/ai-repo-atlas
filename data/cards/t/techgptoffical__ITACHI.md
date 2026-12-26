@@ -1,6 +1,6 @@
 # techgptoffical/ITACHI
 
-⭐ 93 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/techgptoffical/ITACHI) · 个人维护
+⭐ 97 · C# · MIT · 推送 2026-12-21 · [GitHub](https://github.com/techgptoffical/ITACHI) · 个人维护
 
 **Windows 10/11 个人的语音/文字 AI 助手，自带密钥或离线模型**
 

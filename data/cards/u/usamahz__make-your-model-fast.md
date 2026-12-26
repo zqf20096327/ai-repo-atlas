@@ -1,6 +1,6 @@
 # usamahz/make-your-model-fast
 
-⭐ 30 · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/usamahz/make-your-model-fast) · [官网](https://ai.usamah.me) · 个人维护
+⭐ 31 · NOASSERTION · 推送 2026-09-24 · [GitHub](https://github.com/usamahz/make-your-model-fast) · [官网](https://ai.usamah.me) · 个人维护
 
 **免费在线书籍：从硬件到 Agent 的高效机器学习系统视角**
 

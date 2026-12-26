@@ -1,10 +1,10 @@
 # verygoodplugins/automem
 
-⭐ 838 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
+⭐ 838 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/verygoodplugins/automem) · [官网](https://automem.ai/) · 组织维护
 
-**给 AI 助手提供跨会话长期记忆的图+向量存储服务**
+**为 AI 助手提供跨会话长期记忆的图+向量存储服务**
 
-AutoMem 以 Flask 服务形式为 AI 助手提供跨会话记忆：FalkorDB 图数据库保存记忆节点与 11 种类型化关系作为权威记录，Qdrant 存储嵌入，召回用十种信号加权混合排序，并提供每日衰减、每周创造性连接、每月聚类的巩固周期。通过 MCP 桥接或 REST API 接入 Claude Desktop、Cursor、ChatGPT 等客户端，可本地 Docker 部署、自有基础设施或 Railway 服务组部署。README 声明其处于 pre-1.0，召回标签过滤、时序更新等尚有限制。
+AutoMem 是面向 AI 助手的长期记忆服务：以 FalkorDB 图数据库存储记忆节点及 11 种类型化关系，以 Qdrant 存储嵌入向量，召回时混合语义、关键词、元数据、图关系、时间与重要性等十个信号加权排序，检索过程不调用生成式 LLM。通过本地/远程 MCP 服务器与 REST API 接入 Claude Desktop、Cursor、ChatGPT 等客户端，可用 Docker Compose 本地运行或部署到 Railway。README 标注其处于 pre-1.0 阶段并列出标签过滤与时间更新等已知召回限制。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ AutoMem 以 Flask 服务形式为 AI 助手提供跨会话记忆：FalkorDB 图�
 
 ## 能力要点
 
-- 图（FalkorDB，11 种关系类型）+ 向量（Qdrant）双层存储与混合召回
-- 召回路径不经生成式 LLM 调用，直接查图与向量索引
-- 受神经科学启发的记忆巩固周期（衰减/创造性/聚类/遗忘）
-- 本地 MCP 桥与 Remote MCP 同时覆盖桌面与云端助手
+- FalkorDB 图 + Qdrant 向量双存储层，11 种可授权关系类型与 3 种自动边
+- 召回不经生成式 LLM 调用，混合十信号加权排序
+- 支持多跳桥接发现（bridge discovery）与受神经科学启发的记忆固化周期
+- 同时暴露 MCP（本地/远程）与 REST API，支持本地 Docker 或 Railway 部署
 
 ## 适用场景
 
-- 让 Claude/Cursor/ChatGPT 记住跨会话的决策与偏好
-- 通过多跳桥接发现找回决策背后的理由
-- 在自有基础设施或 Railway 上自托管记忆服务
+- 让编码/聊天助手跨会话记住决策、偏好与上下文
+- 在多个 AI 工具间共享同一份记忆数据
+- 自托管部署以掌控记忆数据与配置
 
 ## 场景标签
 
@@ -37,9 +37,9 @@ AutoMem 以 Flask 服务形式为 AI 助手提供跨会话记忆：FalkorDB 图�
 
 ## 证据(README 行号)
 
-> L26: **One memory across your tools.** Use the local MCP bridge with Claude Desktop, Cursor, Claude Code, Codex, Copilot
-> L28: **Own the data and the setup.** Run AutoMem locally with Docker, on your own infrastructure, or as a small Railway 
-> L141: |AutoMem API|`http://localhost:8001`|Memory REST API|
+> L10:  Long-term memory for AI assistants — fast, private, and yours.
+> L26: **One memory across your tools.** Use the local MCP server with Claude Desktop, Cursor, Claude Code, Codex, Copilot
+> L53: AutoMem combines two storage layers behind a single API:
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-24 · 置信度 mid · 依据 README sha `1e2050af7ad5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `49fa5ce20de7` · [字段定义](../../DATASET.md)*

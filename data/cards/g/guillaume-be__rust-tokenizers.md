@@ -1,6 +1,6 @@
 # guillaume-be/rust-tokenizers
 
-⭐ 344 · Rust · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/guillaume-be/rust-tokenizers) · 个人维护
+⭐ 345 · Rust · Apache-2.0 · 推送 2026-01-22 · [GitHub](https://github.com/guillaume-be/rust-tokenizers) · 个人维护
 
 **Rust 实现的 Transformer 分词器库，供 rust-bert 使用**
 

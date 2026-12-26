@@ -1,6 +1,6 @@
 # astronomer/agents
 
-⭐ 472 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/astronomer/agents) · [官网](https://astronomer.io) · 组织维护
+⭐ 473 · Python · Apache-2.0 · 推送 2026-12-18 · [GitHub](https://github.com/astronomer/agents) · [官网](https://astronomer.io) · 组织维护
 
 **面向数据工程师的 Airflow AI agent 工具集**
 

@@ -1,6 +1,6 @@
 # triwifarma-commits/sitaka-academic-research-suite
 
-⭐ 136 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
+⭐ 139 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/triwifarma-commits/sitaka-academic-research-suite) · 组织维护
 
 **面向学者与 AI agent 的学术检索与引用验证套件**
 

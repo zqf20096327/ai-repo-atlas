@@ -1,6 +1,6 @@
 # vizier-lab/vizier
 
-⭐ 29 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
+⭐ 29 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vizier-lab/vizier) · [官网](https://www.vizier.rs/) · 组织维护
 
 **自托管的多 agent 运行时：多模型接入、记忆与多渠道触达**
 

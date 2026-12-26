@@ -1,6 +1,6 @@
 # monolexai/ox-runtime
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/monolexai/ox-runtime) · [官网](https://docs.monolex.ai/guides/ox-machines) · 组织维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/monolexai/ox-runtime) · [官网](https://docs.monolex.ai/guides/ox-machines) · 组织维护
 
 **跨机器运行 AI agent 并持久保存对话的 Rust 引擎服务**
 

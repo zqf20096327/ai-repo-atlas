@@ -1,6 +1,6 @@
 # PerryLink/dsh-plugin-guide
 
-⭐ 77 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 组织维护 · 中文 README
+⭐ 77 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-plugin-guide) · [官网](https://www.npmjs.com/package/dsh-plugin-guide) · 组织维护 · 中文 README
 
 **DSH 插件质量的社区指南与 Agent 技能：ENTRY/FLOW/BOOST 三层问题地图**
 

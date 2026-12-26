@@ -1,6 +1,6 @@
 # zhixiangli/gomoku-battle
 
-⭐ 22 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护 · 中文 README
+⭐ 22 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/zhixiangli/gomoku-battle) · 个人维护 · 中文 README
 
 **跨语言五子棋 AI 对战平台：接入自定义 agent 比赛并算 Elo**
 

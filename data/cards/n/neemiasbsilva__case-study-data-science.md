@@ -1,6 +1,6 @@
 # neemiasbsilva/case-study-data-science
 
-⭐ 25 · Jupyter Notebook · 推送 2025-12-30 · [GitHub](https://github.com/neemiasbsilva/case-study-data-science) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **个人数据科学案例集：流失预测、房价预测、医疗分类等**
 

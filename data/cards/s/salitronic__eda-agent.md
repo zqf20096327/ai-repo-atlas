@@ -1,10 +1,10 @@
 # salitronic/eda-agent
 
-⭐ 536 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
+⭐ 539 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/salitronic/eda-agent) · [官网](https://salitronic.com/eda-agent) · 个人维护
 
-**让 AI 实时操控 Altium Designer 等电路设计软件的 MCP 服务器**
+**让 AI 驱动 Altium Designer 实时会话的 MCP 服务器**
 
-一个 MCP 服务器，让 AI（或任何 MCP 兼容客户端）与正在运行的 Altium Designer 会话交互，KiCad 与 EasyEDA Pro 为可选后端。通过 Altium 脚本引擎内的 DelphiScript 轮询循环与 Python 端的文件 IPC 保持持久连接，直接读取并就地修改当前打开的设计。约 650 个工具覆盖原理图、PCB、封装库、项目管理、设计审查、lint 审计、SPICE 仿真等；项目标注为实验性，部分工具可能使 Altium 脚本引擎崩溃。
+MCP 服务器，使 AI 或任意 MCP 兼容客户端与打开的 Altium Designer 会话交互，KiCad 与 EasyEDA Pro 可作附加后端。通过持久 DelphiScript 桥暴露约 650 个工具，覆盖原理图、PCB、封装库、项目操作及设计审查、审计、自动布局、拼板、SPICE 仿真等；AI 实时读取并就地修改当前打开的设计。Python 实现，基于文件 IPC 与 Altium 内轮询脚本通信。README 标注为实验性，部分工具可能使 DelphiScript 引擎崩溃，建议先备份设计。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 约 650 个工具，覆盖原理图、PCB、库、项目与设计 agent 操作
-- DelphiScript 轮询循环 + 文件 IPC 的持久实时连接
-- design_lint_report 单次 IPC 执行 31 项审计检查
-- 内置仪表盘：Altium 内状态窗口与本地网页审查面板
+- Altium 后端约 650 个工具，覆盖原理图/PCB/库/项目/设计代理
+- 实时连接就地编辑设计，另含浏览器审查仪表盘与 31 项设计审计
+- 批量调用与 compile 缓存降低多对象编辑耗时
+- 数据手册优先纪律：禁止 LLM 编造数据手册数值
 
 ## 适用场景
 
-- 从文字规格生成原理图与 PCB 并导出制造文件
-- 对话式设计审查与引导式重构当前打开的工程
-- 批量放置/修改图元并查询网络连接关系
+- 用 Claude Code 从规格书写原理图并出制造文件
+- 对打开的设计做对话式设计审查与批量编辑
+- 运行设计审计（Lint/DRC/网表交叉核对）
 
 ## 场景标签
 
- · 领域:电子设计自动化（EDA）工具集成
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: MCP server that lets an AI (or any MCP-compatible client) **interact with a live Altium Designer session**, with KiC
 > L39: - `eda-agent` (Python, launched by your MCP client) sends commands via file-based IPC
+> L47: - **~650 tools on the default Altium backend** (650+ with both registered) across application, project, library, sc
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `c923f28bb151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c3ca8ef85e5` · [字段定义](../../DATASET.md)*

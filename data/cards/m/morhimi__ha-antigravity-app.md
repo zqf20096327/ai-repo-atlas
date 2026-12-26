@@ -1,6 +1,6 @@
 # morhimi/ha-antigravity-app
 
-⭐ 10 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/morhimi/ha-antigravity-app) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/morhimi/ha-antigravity-app) · 个人维护
 
 **在 Home Assistant 内 24/7 运行 Antigravity CLI 与 Gemini 的插件**
 

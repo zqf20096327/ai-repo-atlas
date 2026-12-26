@@ -1,6 +1,6 @@
 # dzkchen/oh-my-diff
 
-⭐ 20 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dzkchen/oh-my-diff) · [官网](https://www.ohmydiff.me) · 个人维护
+⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dzkchen/oh-my-diff) · [官网](https://www.ohmydiff.me) · 个人维护
 
 **给 Codex CLI 加 mod 宿主的运行时，用 TypeScript 扩展功能**
 

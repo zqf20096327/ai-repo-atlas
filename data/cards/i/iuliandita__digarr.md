@@ -1,6 +1,6 @@
 # iuliandita/digarr
 
-⭐ 352 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://github.com/iuliandita/digarr#readme) · 个人维护
+⭐ 352 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/iuliandita/digarr) · [官网](https://digarr.app) · 个人维护
 
 **自托管音乐发现工具：按听歌历史/心情推荐歌手与专辑**
 

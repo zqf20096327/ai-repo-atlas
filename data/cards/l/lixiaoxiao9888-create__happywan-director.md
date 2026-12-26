@@ -1,6 +1,6 @@
 # lixiaoxiao9888-create/happywan-director
 
-⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lixiaoxiao9888-create/happywan-director) · 个人维护 · 中文 README
+⭐ 9 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lixiaoxiao9888-create/happywan-director) · 个人维护 · 中文 README
 
 **面向阿里 HappyWan 的纯分镜与视频提示词导演 Agent Skill**
 

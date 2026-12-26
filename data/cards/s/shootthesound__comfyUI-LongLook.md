@@ -1,6 +1,6 @@
 # shootthesound/comfyUI-LongLook
 
-⭐ 167 · Python · 推送 2025-12-30 · [GitHub](https://github.com/shootthesound/comfyUI-LongLook) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **ComfyUI 节点包：为 Wan 2.2 视频生成提供 FreeLong 谱混合与分块续生**
 

@@ -1,6 +1,6 @@
 # Farkoal2128/AutoClip-MVP
 
-⭐ 10 · PowerShell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Farkoal2128/AutoClip-MVP) · [官网](https://github.com/Farkoal2128/AutoClip-MVP/releases/latest) · 个人维护
+⭐ 11 · PowerShell · MIT · 推送 2026-10-31 · [GitHub](https://github.com/Farkoal2128/AutoClip-MVP) · [官网](https://github.com/Farkoal2128/AutoClip-MVP/releases/latest) · 个人维护
 
 **给主播/创作者用本地 AI 把长视频剪成带字幕的短视频**
 

@@ -1,10 +1,10 @@
 # cardmagic/classifier
 
-⭐ 749 · Ruby · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 组织维护
+⭐ 749 · Ruby · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/cardmagic/classifier) · [官网](https://rubyclassifier.com) · 组织维护
 
-**Ruby 文本分类库：贝叶斯/LSI/KNN/逻辑回归/TF-IDF 及 CLI**
+**Ruby 文本分类库：五种算法、CLI 与预训练模型**
 
-以 Ruby gem 形式提供文本分类能力，包含 Naive Bayes、LSI、k-NN、Logistic Regression 四种分类器与 TF-IDF 向量化，附带 `classifier` 与 `keywords` 两个命令行工具和预训练模型注册表。LSI 用内置 C 扩展加速并支持增量添加文档（Brand 算法），训练支持流式读取多 GB 数据，模型可持久化到文件、内存或自定义后端（Redis/S3/SQL），另提供 Rails 集成生成器与 Claude Code 插件。需 Ruby 3.3+ 才能使用 Ractor 并行批分类。
+Ruby 生态的文本分类库，提供 Naive Bayes、LSI、kNN、Logistic Regression 四种分类器与 TF-IDF 向量化，附带 classifier 和 keywords 两个命令行工具及预训练模型注册表（如短信垃圾过滤）。LSI 使用自带 C 扩展加速并支持增量训练；训练支持流式处理多 GB 语料；模型可持久化到文件、内存或通过 Rails generator 存入数据库（生成器仅在 SQLite 上测试）。可通过 Homebrew 安装 CLI，无需 Ruby 项目。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 四种分类器加 TF-IDF 向量化，含 `classifier`/`keywords` CLI 与预训练模型
-- LSI 增量添加文档无需全量重建，C 扩展加速
-- 流式训练支持多 GB 数据集，可插拔存储后端
-- 支持中日文等分词器与 Ractor 并行批分类
+- 四种分类器加 TF-IDF 向量化，含 classifier 与 keywords 两个 CLI
+- LSI 增量训练（Brand 算法，无需全量重建）与自带 C 扩展加速
+- 流式训练支持多 GB 数据集，持久化后端可插拔（文件/内存/Rails/自定义）
+- 提供 Claude Code 插件（skill 自动调用与斜杠命令）
 
 ## 适用场景
 
-- 训练垃圾短信/评论情感分类模型并即时判别文本类别
-- 用 keywords 命令从语料中提取 TF-IDF 关键词
-- 在 Rails 应用中把训练好的分类模型存入数据库共享
-- 无需 Ruby 项目，直接用 brew 安装 CLI 分类文本
+- 用预训练模型直接检测短信垃圾信息
+- 训练自定义正负样本模型给评论/文本分类
+- 用 keywords 命令对语料做 TF-IDF 关键词打分
+- 在 Rails 应用中把训练好的模型存数据库共享使用
 
 ## 场景标签
 
- · 领域:自然语言处理/机器学习库
+ · 领域:自然语言处理/文本分类
 
 ## 证据(README 行号)
 
 > L7: Text classification in Ruby. Five algorithms, native performance, streaming support.
-> L141: classifier = Classifier::Bayes.new(:spam, :ham)
-> L163: lsi.classify("My puppy barks")  # => "dog"
+> L168: lsi.classify("My puppy barks")  # => "dog"
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 high · 依据 README sha `b2955b0d65db` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `69b7a68c4256` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # JiangNanGenius/floe-agent
 
-⭐ 595 · Swift · MPL-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/JiangNanGenius/floe-agent) · [官网](https://www.floe-agent.com/) · 个人维护 · 中文 README
+⭐ 605 · Swift · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/JiangNanGenius/floe-agent) · [官网](https://www.floe-agent.com/) · 个人维护 · 中文 README
 
 **以 iPad 为核心的开源设备端 AI 工作台，用户自带模型生成并编辑文件**
 

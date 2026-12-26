@@ -1,6 +1,6 @@
 # runmyai/run-my-ai
 
-⭐ 92 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/runmyai/run-my-ai) · [官网](https://runmyai.org) · 组织维护
+⭐ 93 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/runmyai/run-my-ai) · [官网](https://runmyai.org) · 组织维护
 
 **本地桌面 AI 应用：下载模型即可离线聊天与托管**
 

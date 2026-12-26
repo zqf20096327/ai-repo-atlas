@@ -1,10 +1,10 @@
 # StaysUp/agentbus
 
-⭐ 794 · Go · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
+⭐ 795 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/StaysUp/agentbus) · [官网](https://agentbus.art) · 组织维护
 
-**给编码 agent 的跨厂商网关：记录每次模型调用与成本**
+**跨厂商编码代理中间件：一个网关记录所有模型调用与成本**
 
-AgentBus 是一个本地运行的中间件/网关，位于用户已有的编码 agent（Claude Code、Codex、Antigravity、OpenCode 或任意 OpenRouter 模型）与模型厂商之间，记录每一步模型调用的完整请求、回复与成本。支持 agent 之间互发消息与委派任务（如 Claude 调 Codex 检查工作），提供 Direct/Copy/Sandbox 三种信任模式控制 agent 对文件夹的写入权限，改动经 Review 后 Apply。数据与密钥保存在本机。提供 cockpit 界面、OpenAPI 合约与 systemd 多机 runner。限制：不支持 Windows；Ubuntu 24.04 需额外 AppArmor profile。
+以 Go 编写的本地网关，运行用户已有的编码代理（Claude Code、Codex、Antigravity、OpenCode 或任何 OpenRouter 模型），位于代理与模型厂商之间，记录每一步及每次模型调用的输入输出与成本。支持跨厂商代理互相提问、协作与校验；每个代理有 Direct/Copy 两种模式，Copy 模式下代码改动需经 Review/Apply 确认。需 macOS 或 Linux，Windows 暂不支持，依赖用户已安装的 claude/codex/agy/opencode 工具及其各自登录。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ AgentBus 是一个本地运行的中间件/网关，位于用户已有的编码 
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 记录每次模型调用的完整请求、回复与成本
-- 跨厂商 agent 协作：同一会话内 agent 可互相提问、委派任务与检查工作
-- Direct/Copy/Sandbox 三模式控制 agent 写入权限，代码改动经 Review/Apply
-- cockpit 与 API 随安装附带，多机 runner 可用 systemd 常驻
+- 跨厂商代理互相提问、协作与检查工作，回答回到同一会话
+- 记录每次模型调用的完整内容与成本，带实时调用关系图
+- Copy 模式在独立副本中运行代理，代码经 Review/Apply 才落地
+- API 以 OpenAPI 3.1 自描述，代理可将全部功能作为工具调用
 
 ## 适用场景
 
-- 集中查看多个编码 agent 的模型调用与开销
-- 让不同厂商的 agent 在同一会话中协作与互检
-- 用 Copy/Sandbox 模式让 agent 改动不直接落盘、可控回滚
+- 集中查看多个编码代理的每次模型调用与花费
+- 让 Claude 与 Codex 等不同厂商代理协作完成同一任务
+- 在代理改动落地前审查并应用或丢弃变更
 
 ## 场景标签
 
@@ -39,7 +39,6 @@ AgentBus 是一个本地运行的中间件/网关，位于用户已有的编码 
 
 > L17: AgentBus runs the coding agents you already have: Claude Code, Codex, Antigravity, OpenCode or any
 > L18: OpenRouter model. It sits between them and the model vendors, and it records every step.
-> L113: Everything the cockpit does goes through one API, and every agent gets it as a tool. An agent can
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `892187a24072` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `10411c418661` · [字段定义](../../DATASET.md)*

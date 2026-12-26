@@ -1,6 +1,6 @@
 # hookprobe/hookprobe
 
-⭐ 55 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
+⭐ 55 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hookprobe/hookprobe) · [官网](https://hookprobe.com) · 组织维护
 
 **面向家庭/小型网络的本地安全操作系统，提供检测与防护**
 

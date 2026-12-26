@@ -1,6 +1,6 @@
 # huoji120/llm_security_suite
 
-⭐ 122 · Go · 推送 2026-12-22 · [GitHub](https://github.com/huoji120/llm_security_suite) · 个人维护 · 中文 README
+⭐ 121 · Go · 推送 2026-12-22 · [GitHub](https://github.com/huoji120/llm_security_suite) · 个人维护 · 中文 README
 
 **给安全团队的 LLM 辅助代码审计与内网评估套件**
 

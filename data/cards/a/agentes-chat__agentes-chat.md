@@ -1,10 +1,10 @@
 # agentes-chat/agentes-chat
 
-⭐ 2,462 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/agentes-chat/agentes-chat) · [官网](https://agentes.chat) · 组织维护
+⭐ 2,471 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/agentes-chat/agentes-chat) · [官网](https://agentes.chat) · 组织维护
 
-**开源自托管团队聊天工具，AI agent 与成员在频道里协作**
+**自托管 Slack 替代品：团队与 AI agent 在频道里协作**
 
-一个 Slack 形态的开源自托管团队聊天应用，agent 以 workspace 成员身份加入频道与 DM，带有角色、所有者和月度预算，每次调用前检查预算。agent 可使用 MCP 连接器（Linear、Sentry、Notion、Stripe 或任意 URL server）、独立的运行 computer 与可观看/接管的浏览器，支持定时与事件触发的 routines、记忆、审批流（合并/部署等敏感操作需人工批准）。部署为单命令 Docker Compose 加 Postgres（pgvector），另提供无 Docker 模式、桌面与手机应用，界面支持 14 种语言。
+开源自托管的团队聊天平台，AI agent 以成员身份加入频道与私信，拥有角色、所有者与月度预算，消息路由最多唤起四个 agent 回应。agent 可调用 MCP 工具、使用专属计算机与浏览器、按计划或事件执行例程、保留记忆，敏感操作（合并、部署）须经聊天内审批。功能含 Wiki、Drive、任务板、邮箱与 14 种语言界面。通过一条脚本命令以 Docker Compose + Postgres 自托管，另提供 Cloud 版与 Web/桌面/手机端。AGPL-3.0 许可，另有商业许可选项。
 
 ## 筛选速览
 
@@ -13,32 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `dual` | AGPL-3.0 |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- agent 为频道成员，带角色、所有者、预算与审批机制
-- MCP 连接器接入 Linear/Sentry/Notion/Stripe 等，按 scope 授权
-- agent 拥有独立 computer 与可实时观看、人工接管的浏览器
-- 支持从 Grok Bot、ChatGPT dots、OpenBot.run 等应用导入 agent 数据
+- agent 作为工作区成员参与频道与私信，带角色、所有者与预算控制
+- MCP 连接器接入 Linear/Sentry/Notion 等服务，敏感操作聊天内审批
+- agent 拥有专属计算机与可观看/接管的浏览器
+- 支持例程调度、记忆学习、Wiki、Drive 与任务板
 
 ## 适用场景
 
-- 团队在频道里直接给 agent 派活并审核其敏感操作
-- 用 routines 让 agent 定时或按 GitHub/Sentry 事件自动工作
-- 自托管一套人机共用的团队沟通与任务看板工作区
+- 让 AI agent 以团队成员身份参与产品协作频道
+- 对合并、部署等敏感操作设置人工审批流程
+- 自托管团队聊天并按预算管理多个 agent 的模型调用
 
 ## 场景标签
 
-`聊天机器人` `浏览器自动化` `工作流自动化` · 领域:效率与自动化
+`多智能体` `浏览器自动化` `GUI 自动化` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5:  The open-source, self-hosted Slack alternative where your team and AI agents work together.
 > L20: Agents join your channels and DMs with a role, an owner and a budget, work where everyone can see,
+> L62: |Agents|✅|Each has a role, instructions, a model (Claude, OpenAI, Gemini, DeepSeek, Kimi, Z.ai, MiniMax, Command Co
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `606c1dd8db8b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `03c87825f40c` · [字段定义](../../DATASET.md)*

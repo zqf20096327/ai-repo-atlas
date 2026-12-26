@@ -1,6 +1,6 @@
 # nicklaunches/awesome-ai-image-video-prompts
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-11-22 · [GitHub](https://github.com/nicklaunches/awesome-ai-image-video-prompts) · [官网](https://trypromptgenerator.com/prompts) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向 AI 图像/视频用户：571 条实测提示词及效果预览**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
-| 许可风险 | `none` | NOASSERTION |
+| 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

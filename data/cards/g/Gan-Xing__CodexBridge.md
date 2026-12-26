@@ -1,10 +1,10 @@
 # Gan-Xing/CodexBridge
 
-⭐ 479 · TypeScript · 推送 2026-12-25 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
+⭐ 479 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/Gan-Xing/CodexBridge) · [官网](https://github.com/Gan-Xing/CodexBridge#readme) · 个人维护 · 中文 README
 
-**把 Codex 引擎桥接到微信聊天的网关**
+**把微信接入共享 Codex 引擎的桥接网关**
 
-CodexBridge 以 Codex app-server 为执行引擎、聊天平台为适配器的桥接网关，首个交付目标是微信 + Codex。用户在微信私聊中通过斜杠命令管理线程切换、模型选择、Codex Cloud 登录、代码评审、计划模式与定时任务，并可用自然语言维护日志/待办/提醒/笔记等助手记录，状态以文件 JSON 持久化。内置 OpenAI 兼容 Responses 适配器，使 DeepSeek、MiniMax、Qwen、Kimi 等非 OpenAI 提供商可作为后端；依赖已安装的 Codex CLI，Cloud 功能需账号具备 Codex Cloud 权限。
+CodexBridge 将多个聊天平台连接到一个共享的 Codex 引擎，当前交付目标为微信 + Codex。平台作为适配器，Codex 作为执行引擎，线程状态为唯一事实来源。实现包括 40 余个微信斜杠命令（steer/answer/threads/automation 等）、审批流程、Codex Cloud 会话管理、语音转录、定时任务、日志/待办/提醒/笔记等助手记录，以及面向非 OpenAI 提供商的 OpenAI 兼容 Responses 适配器。核心部分为 TypeScript 项目，使用 npm 运行检查命令；codex-gateway 与 mission-control 两个包已暂停开发。
 
 ## 筛选速览
 
@@ -16,30 +16,31 @@ CodexBridge 以 Codex app-server 为执行引擎、聊天平台为适配器的�
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 40+ 个微信斜杠命令：线程切换、模型选择、评审、审批、自动化等
-- OpenAI 兼容 Responses 适配器，支持 DeepSeek/MiniMax/Qwen/Kimi/Gemini 等提供商
-- 自然语言助手记录：日志/待办/提醒/笔记的创建与管理
-- Codex Cloud 线程可在微信中列出、打开并继续对话
+- 40 余个微信斜杠命令控制本地 Codex 回合，支持 /allow /deny 审批
+- Codex Cloud 会话：列出/打开/新建云线程，截图提交（最多 4 张 PNG/JPEG）
+- /automation 定时后台任务，结果回传微信；/as 自然语言管理日志/待办/提醒/笔记
+- OpenAI 兼容 Responses 适配器接入非 OpenAI Chat Completions 提供商，含 SSE 流翻译与工具调用修复
 
 ## 适用场景
 
-- 在微信里远程驱动 Codex 执行编码任务与代码评审
-- 定时自动执行后台任务并把结果推回微信
-- 把待办、提醒、日志交给聊天中的 AI 助手记录管理
+- 在微信中远程驱动本地 Codex 执行开发任务并中途补充指令
+- 通过微信管理 Codex Cloud 线程与截图任务
+- 定时自动化任务结果推送到微信
+- 用自然语言在微信中记录日志、待办与提醒
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` `代码审查` · 领域:编码与开发
+`聊天机器人` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: CodexBridge is a Codex-centered gateway for connecting multiple chat platforms to one shared Codex engine, while swi
 > L12: - Core rule: platforms are adapters, Codex stays the execution engine, and Codex thread state stays the source of t
-> L51: - OpenAI-compatible Responses adapter for non-OpenAI Chat Completions providers, including compact fallback, SSE st
+> L49: - Codex profile loader and initial Codex app-server client/plugin path for shared thread execution
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `87787a1cf2a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `4588e4bb0c0f` · [字段定义](../../DATASET.md)*

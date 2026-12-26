@@ -1,6 +1,6 @@
 # gaopengbin/geod-agent
 
-⭐ 12 · JavaScript · MIT · 推送 2026-11-18 · [GitHub](https://github.com/gaopengbin/geod-agent) · [官网](https://geod.laogao.xyz/agent) · 个人维护 · 中文 README
+⭐ 12 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gaopengbin/geod-agent) · [官网](https://geod.laogao.xyz/agent) · 个人维护 · 中文 README
 
 **给 GIS 用户：用 AI 对话下载与处理地理数据的 Windows 桌面应用**
 

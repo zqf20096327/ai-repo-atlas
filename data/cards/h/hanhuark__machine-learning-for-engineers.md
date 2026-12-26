@@ -1,6 +1,6 @@
 # hanhuark/machine-learning-for-engineers
 
-⭐ 57 · Jupyter Notebook · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/hanhuark/machine-learning-for-engineers) · [官网](https://hanhuark.github.io/machine-learning-for-engineers/) · 组织维护
+⭐ 58 · Jupyter Notebook · BSD-3-Clause · 推送 2026-10-18 · [GitHub](https://github.com/hanhuark/machine-learning-for-engineers) · [官网](https://hanhuark.github.io/machine-learning-for-engineers/) · 组织维护
 
 **面向工程师的开源 AI/ML 与 AI 素养课程体系**
 

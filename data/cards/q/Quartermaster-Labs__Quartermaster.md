@@ -1,6 +1,6 @@
 # Quartermaster-Labs/Quartermaster
 
-⭐ 44 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 个人维护
+⭐ 60 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Quartermaster-Labs/Quartermaster) · [官网](https://quartermaster-labs.github.io/Quartermaster/) · 个人维护
 
 **家庭本地 AI 推理编排平台：自动配置模型并统一 API**
 

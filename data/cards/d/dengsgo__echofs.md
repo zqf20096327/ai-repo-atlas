@@ -1,6 +1,6 @@
 # dengsgo/echofs
 
-⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
+⭐ 38 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dengsgo/echofs) · 个人维护 · 中文 README
 
 **Rust 单二进制 HTTP 文件服务器，提供 Web UI 与 WebDAV**
 

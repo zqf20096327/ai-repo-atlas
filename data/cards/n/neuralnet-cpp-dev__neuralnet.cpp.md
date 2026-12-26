@@ -1,6 +1,6 @@
 # neuralnet-cpp-dev/neuralnet.cpp
 
-⭐ 18 · C++ · MIT · 推送 2026-11-28 · [GitHub](https://github.com/neuralnet-cpp-dev/neuralnet.cpp) · 个人维护 · 中文 README
+⭐ 18 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/neuralnet-cpp-dev/neuralnet.cpp) · 个人维护 · 中文 README
 
 **从零实现的 C++ 神经网络库，覆盖训练推理全流程**
 

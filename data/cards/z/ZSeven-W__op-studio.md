@@ -1,6 +1,6 @@
 # ZSeven-W/op-studio
 
-⭐ 8,052 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
+⭐ 8,078 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ZSeven-W/op-studio) · [官网](https://op.zseven.tech) · 个人维护 · 中文 README
 
 **给设计师与开发者的开源 AI 编辑器：界面设计、原型与可编辑 3D**
 

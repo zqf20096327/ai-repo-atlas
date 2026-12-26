@@ -1,6 +1,6 @@
 # Lotfollahi-lab/mintflow
 
-⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-21 · [GitHub](https://github.com/Lotfollahi-lab/mintflow) · [官网](https://mintflow.readthedocs.io) · 组织维护
+⭐ 30 · Python · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/Lotfollahi-lab/mintflow) · [官网](https://mintflow.readthedocs.io) · 组织维护
 
 **从空间转录组数据生成微环境诱导与内源基因表达向量**
 

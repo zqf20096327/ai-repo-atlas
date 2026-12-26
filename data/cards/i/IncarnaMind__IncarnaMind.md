@@ -1,6 +1,6 @@
 # IncarnaMind/IncarnaMind
 
-⭐ 863 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
+⭐ 863 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/IncarnaMind/IncarnaMind) · 个人维护 · 中文 README
 
 **面向 agent 的桌面文档层：核验 AI 写作与文件出处**
 

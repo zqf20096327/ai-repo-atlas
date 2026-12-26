@@ -1,10 +1,10 @@
 # lupantech/MathVista
 
-⭐ 368 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/lupantech/MathVista) · [官网](https://mathvista.github.io/) · 组织维护
+⭐ 368 · Jupyter Notebook · CC-BY-SA-4.0 · 推送 2026-12-25 · [GitHub](https://github.com/lupantech/MathVista) · [官网](https://mathvista.github.io/) · 组织维护
 
-**评测视觉语境数学推理的基准数据集与评测代码（6,141 例）**
+**面向研究者评测模型视觉数学推理能力的基准数据集**
 
-ICLR 2024 论文的配套仓库：MathVista 基准由 28 个既有 多模态数据集与 3 个新构建数据集（IQTest、FunctionQA、PaperQA）共 6,141 个样本组成，考察模型对数学与视觉交叉任务的理解与推理。仓库提供数据集下载（Huggingface）、可视化工具、评测流水线与脚本，并维护公开排行榜（testmini 1,000 例/test 全集），支持通过邮件提交结果。2023 年 10 月对 12 个基础模型的评测显示 GPT-4V 以 49.9% 居首。
+MathVista 是论文 MathVista 的配套数据、代码与评测资源，用于评估基础模型在视觉语境下的数学推理。基准含 6,141 个样例，来自 28 个现有多模态数学数据集及 3 个新建数据集（IQTest、FunctionQA、PaperQA）。提供 HuggingFace 数据集下载、数据可视化工具、排行榜提交流程与多模态/思维链/程序思维等评测脚本。2023 年 10 月对 12 个基础模型做了定量评测， leaderboard 持续更新。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ICLR 2024 论文的配套仓库：MathVista 基准由 28 个既有 多模态数�
 
 ## 能力要点
 
-- 6,141 个样本，源自 28 个既有数据集与 3 个新构建数据集
-- testmini（1,000 例）与 test 子集的公开排行榜及提交模板
-- 提供评测流水线、评测脚本与数据可视化工具
-- 数据集发布于 Huggingface Datasets 与 Paper With Code
+- 6,141 个样例来自 28 个多模态数据集与 3 个新建数据集
+- 提供 HuggingFace 数据集下载与数据可视化工具
+- 支持思维链、程序思维等多种评测管线与模型评测脚本
+- 排行榜支持 testmini 与 test 子集结果提交
 
 ## 适用场景
 
-- 评测大模型在图表/图形等视觉语境下的数学推理能力
-- 向排行榜提交自研模型的 testmini/test 成绩
-- 研究细粒度视觉理解与组合推理的失败案例
+- 评测多模态模型在视觉数学推理任务上的准确率
+- 将模型结果提交至 MathVista 排行榜对比
+- 可视化探索基准数据集的样例分布
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ ICLR 2024 论文的配套仓库：MathVista 基准由 28 个既有 多模态数�
 
 ## 证据(README 行号)
 
-> L85: **Large Language Models (LLMs)** and **Large Multimodal Models (LMMs)** exhibit impressive problem-solving skills i
 > L13: Code for the Paper "MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts".
+> L85: **Large Language Models (LLMs)** and **Large Multimodal Models (LMMs)** exhibit impressive problem-solving skills i
+> L39: - 🔮 Evaluations on MathVista
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-22 · 置信度 high · 依据 README sha `d001b0092719` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a43e6b1173a0` · [字段定义](../../DATASET.md)*

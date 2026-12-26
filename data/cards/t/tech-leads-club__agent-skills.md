@@ -1,6 +1,6 @@
 # tech-leads-club/agent-skills
 
-⭐ 7,315 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tech-leads-club/agent-skills) · [官网](https://agent-skills.techleads.club) · 组织维护
+⭐ 7,316 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/tech-leads-club/agent-skills) · [官网](https://agent-skills.techleads.club) · 组织维护
 
 **面向专业 AI 编码 agent 的安全校验技能注册表**
 

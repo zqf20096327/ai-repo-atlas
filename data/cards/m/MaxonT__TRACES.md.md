@@ -1,6 +1,6 @@
 # MaxonT/TRACES.md
 
-⭐ 37 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MaxonT/TRACES.md) · [官网](https://maxont.github.io/TRACES.md/) · 个人维护
+⭐ 38 · Python · MIT · 推送 2026-11-24 · [GitHub](https://github.com/MaxonT/TRACES.md) · [官网](https://maxont.github.io/TRACES.md/) · 个人维护
 
 **记录 AI agent 执行轨迹的开放格式与 CLI，用于错误分析**
 

@@ -1,6 +1,6 @@
 # costajohnt/oss-autopilot
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
+⭐ 35 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/costajohnt/oss-autopilot) · [官网](https://github.com/costajohnt/oss-autopilot#readme) · 个人维护
 
 **给开源贡献者的 AI 自动驾驶：跟踪 PR、回复维护者、发现 issue**
 

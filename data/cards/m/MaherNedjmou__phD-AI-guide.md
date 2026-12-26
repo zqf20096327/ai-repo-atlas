@@ -1,6 +1,6 @@
 # MaherNedjmou/phD-AI-guide
 
-⭐ 5 · 推送 2026-12-22 · [GitHub](https://github.com/MaherNedjmou/phD-AI-guide) · 个人维护
+⭐ 7 · 推送 2026-12-22 · [GitHub](https://github.com/MaherNedjmou/phD-AI-guide) · 个人维护
 
 **阿尔及利亚人工智能博士入学考试的复习指南：算法 + 机器学习 + 深度学习**
 

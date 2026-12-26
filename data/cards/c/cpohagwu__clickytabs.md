@@ -1,6 +1,6 @@
 # cpohagwu/clickytabs
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/cpohagwu/clickytabs) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **驻留 Chrome 标签页的语音助手：开口问答、指点、记笔记并代办操作**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

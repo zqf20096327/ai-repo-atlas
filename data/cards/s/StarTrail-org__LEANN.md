@@ -1,45 +1,45 @@
 # StarTrail-org/LEANN
 
-⭐ 13,881 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护
+⭐ 13,878 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/StarTrail-org/LEANN) · [官网](https://arxiv.org/abs/2506.08276) · 组织维护
 
-**个人设备上的省存储向量索引库，为本地 RAG 提供检索与问答**
+**在个人笔记本上以极小存储运行私有 RAG 的向量数据库**
 
-LEANN 是一个面向个人设备的向量数据库，通过图结构选择性重计算与高保持度剪枝，按需计算嵌入而非全量存储，宣称在传统方案基础上节省 97% 存储空间。提供 LeannBuilder/LeannSearcher/LeannChat 的 Python API 与 CLI，支持对文件系统、邮件、浏览器历史、聊天记录等数据源建索引，可作为 MCP 语义搜索服务接入 Claude Code。文本生成与嵌入支持 HuggingFace、Ollama、Anthropic 及任意 OpenAI 兼容 API。预编译 wheel 限定 macOS 15+，其他平台需源码构建（依赖 libomp、boost、protobuf、MKL 等）。
+LEANN 是一个向量数据库与 RAG 工具集，基于图选择性重计算与度保持剪枝，按需计算嵌入而非全部存储，README 称在 6000 万文本块上以 6GB 索引替代 201GB 存储。提供 LeannBuilder/LeannSearcher/LeannChat 的 Python API 与 CLI，可索引文件系统、邮件、浏览器历史、微信/iMessage 聊天记录、代码库等数据源，并通过 MCP 服务器接入 Slack、Twitter 等实时数据；可作为语义搜索 MCP 服务接入 Claude Code。文本生成与嵌入支持多种 LLM 后端，数据可全部留在本地。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 图结构选择性重计算：按需计算嵌入以减少存储占用
-- 提供声明式 Python API 与 LeannChat 问答入口
-- MCP 语义搜索服务，兼容 Claude Code
-- 支持 Ollama、vLLM、llama.cpp 等本地推理引擎作为 OpenAI 兼容后端
+- 图选择性重计算机制，按需计算嵌入以缩减存储
+- 支持 MCP，可作为 Claude Code 的语义搜索服务
+- 索引 PDF/TXT/MD、邮件、聊天记录、代码库等多类数据源
+- 生成与嵌入后端覆盖本地推理引擎及 OpenAI 兼容 API
 
 ## 适用场景
 
-- 在笔记本上对邮件、聊天记录、浏览器历史建本地可搜索索引
-- 为编码 agent 接入语义搜索 MCP 服务
-- 零云端成本的本地私有 RAG 问答
+- 在笔记本上对个人文件、邮件、聊天记录做语义搜索
+- 为编码 agent 提供代码库语义检索以替代关键词 grep
+- 在无云成本前提下搭建全本地化的个人 RAG 问答
 
 ## 场景标签
 
-`向量数据库` `语义搜索` `RAG` · 领域:知识与检索
+`RAG` `向量数据库` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L32: LEANN is an innovative vector database that democratizes personal AI. Transform your laptop into a powerful RAG sys
-> L171: from leann import LeannBuilder, LeannSearcher, LeannChat
-> L185: LEANN supports many LLM providers for text generation (HuggingFace, Ollama, Anthropic, and Any OpenAI compatible A
+> L36: **Ready to RAG Everything?** Transform your laptop into a personal AI assistant that can semantic search your **fil
+> L179: LEANN supports RAG on various data sources including documents (`.pdf`, `.txt`, `.md`), Apple Mail, Google Search 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `ad6b2d1dc42d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `1bf1b23be494` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # denolfe/hacker-news-highlights
 
-⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/denolfe/hacker-news-highlights) · [官网](https://hacker-news-highlights.transistor.fm/) · 个人维护
+⭐ 20 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/denolfe/hacker-news-highlights) · [官网](https://hacker-news-highlights.transistor.fm/) · 个人维护
 
 **每日将 Hacker News 前 10 帖生成 AI 摘要播客**
 

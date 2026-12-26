@@ -1,6 +1,6 @@
 # openai/openai-java
 
-⭐ 1,589 · Kotlin · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/openai/openai-java) · 组织维护
+⭐ 1,589 · Kotlin · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-java) · 组织维护
 
 **OpenAI API 的官方 Java SDK，供 Java 应用接入调用**
 

@@ -1,6 +1,6 @@
 # rajveer43/VeloxQuant-MLX
 
-⭐ 40 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
+⭐ 40 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rajveer43/VeloxQuant-MLX) · [官网](https://veloxquant.dev/) · 个人维护
 
 **给 Apple Silicon 用户提供 KV-cache 量化压缩，降低长上下文内存占用**
 

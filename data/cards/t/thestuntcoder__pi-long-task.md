@@ -1,6 +1,6 @@
 # thestuntcoder/pi-long-task
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thestuntcoder/pi-long-task) · [官网](https://www.npmjs.com/package/pi-long-task) · 个人维护
+⭐ 12 · TypeScript · MIT · 推送 2026-12-09 · [GitHub](https://github.com/thestuntcoder/pi-long-task) · [官网](https://www.npmjs.com/package/pi-long-task) · 个人维护
 
 **Pi 编码 agent 的长任务编排扩展：拆分 TODO 并分派子会话执行**
 

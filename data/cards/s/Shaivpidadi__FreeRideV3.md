@@ -1,6 +1,6 @@
 # Shaivpidadi/FreeRideV3
 
-⭐ 62 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Shaivpidadi/FreeRideV3) · [官网](https://free-ride.xyz) · 个人维护
+⭐ 61 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/Shaivpidadi/FreeRideV3) · [官网](https://free-ride.xyz) · 个人维护
 
 **聚合多家免费额度的本地 OpenAI 兼容网关，带自动故障转移**
 

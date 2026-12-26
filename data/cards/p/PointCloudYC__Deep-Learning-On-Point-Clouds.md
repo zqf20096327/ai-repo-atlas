@@ -1,6 +1,6 @@
 # PointCloudYC/Deep-Learning-On-Point-Clouds
 
-⭐ 63 · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/PointCloudYC/Deep-Learning-On-Point-Clouds) · 个人维护
+⭐ 63 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/PointCloudYC/Deep-Learning-On-Point-Clouds) · 个人维护
 
 **点云深度学习一手文献策展清单（含笔记）**
 

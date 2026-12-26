@@ -1,6 +1,6 @@
 # vorojar/VibeVoice
 
-⭐ 29 · JavaScript · 推送 2026-02-20 · [GitHub](https://github.com/vorojar/VibeVoice) · 个人维护 · 中文 README
+⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vorojar/VibeVoice) · 个人维护 · 中文 README
 
 **本地运行的 AI 有声书工作室：文本转多角色语音（TTS）**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | — |
+| 许可风险 | `none` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

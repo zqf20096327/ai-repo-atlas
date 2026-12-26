@@ -1,6 +1,6 @@
 # littleshell112/MemDock
 
-⭐ 7 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
+⭐ 22 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
 **给 Claude Code/Cursor/Codex 提供本地 Markdown 记忆的 MCP 服务器**
 

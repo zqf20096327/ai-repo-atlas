@@ -1,6 +1,6 @@
 # metaspartan/cybara
 
-⭐ 45 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 个人维护
+⭐ 45 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/metaspartan/cybara) · [官网](https://cybara.ai) · 个人维护
 
 **自托管的 agent 运行时与工作台：统一管理编码/研究/自动化智能体**
 

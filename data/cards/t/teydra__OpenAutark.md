@@ -1,6 +1,6 @@
 # teydra/OpenAutark
 
-⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 个人维护
+⭐ 64 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/teydra/OpenAutark) · [官网](https://openautark.com) · 个人维护
 
 **本地运行的开源 AI 团队应用：管理者将目标分派给并行专家 agent**
 

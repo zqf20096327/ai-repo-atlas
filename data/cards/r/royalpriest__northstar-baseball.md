@@ -1,6 +1,6 @@
 # royalpriest/northstar-baseball
 
-⭐ 55 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/royalpriest/northstar-baseball) · [官网](https://northstar-baseball.vercel.app) · 个人维护
+⭐ 56 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/royalpriest/northstar-baseball) · [官网](https://northstar-baseball.vercel.app) · 个人维护
 
 **将 MLB Statcast 数据转化为击球手诊断的棒球分析项目**
 

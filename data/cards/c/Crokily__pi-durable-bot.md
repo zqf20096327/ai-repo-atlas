@@ -1,10 +1,10 @@
 # Crokily/pi-durable-bot
 
-⭐ 490 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
+⭐ 490 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Crokily/pi-durable-bot) · [官网](https://pots.sh) · 个人维护 · 中文 README
 
-**跑在聊天软件里的开源个人 agent，用你已有的 AI 订阅**
+**在聊天软件里运行个人 AI agent 的开源运行时**
 
-Pots 是构建在 pi-durable 之上的个人 agent：接入 Slack、Discord、Telegram、飞书/Lark、微信等聊天渠道，使用用户已有的订阅登录（ChatGPT/Claude 等）、API key 或本地模型驱动。以 code mode 运行：自写脚本操作 shell、文件、浏览器与屏幕；具备跨崩溃恢复、后台子任务、SQLite 消息日志、judge 分类器节制唤醒等机制。经 npm 安装，需 Node 24+，支持 macOS/Linux/Windows。
+Pots 构建在 pi-durable 之上，是一个部署在用户自己机器上的个人 agent：接入 Slack、Discord、Telegram、飞书/Lark、微信、邮件等渠道，可订阅登录、40+ 供应商 API key 或本地模型三种方式接入模型。机制上采用 code mode——agent 获得 read/write/bash 等通用工具并自行编写脚本完成任务；用 judge 分类器决定是否响应群消息；支持后台子 agent、崩溃后恢复、跨渠道统一记忆（本地 SQLite 日志）。需要 Node 24+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Pots 是构建在 pi-durable 之上的个人 agent：接入 Slack、Discord、Te
 
 ## 能力要点
 
-- 接入 Slack/Discord/Telegram/飞书/微信等多渠道，一处记忆全渠道共享
-- code mode：agent 自写并运行 JavaScript 脚本，调用 shell/文件/MCP 工具
-- judge 分类器+被动旁听+定时例行任务三种唤醒机制
-- 崩溃恢复、后台子任务、消息不重复发送等持久化机制
+- code mode：agent 自写 JavaScript 脚本调用工具与 MCP 工具，在沙箱执行
+- judge 分类器先行判断群消息是否与 bot 职责相关，降低用量消耗
+- 本地 SQLite 消息日志 + 跨渠道单一记忆，崩溃后从断点继续
+- 订阅登录（ChatGPT/Claude/Grok/Kimi 等）或 Ollama/llama.cpp 本地模型
 
 ## 适用场景
 
-- 在群聊里放一个只在该说话时说话的机器人同事
-- 手机发消息布置任务，让它自主完成并只在必要时通知我
-- 用已有 ChatGPT/Claude 订阅或本地模型驱动自己的私人 agent
-- 让它定时盯价格、跟进事项、监控网页或填表单
+- 在 Telegram/Slack 里给 bot 派活，它只在需要我时发链接找我
+- 让 bot 监控商品库存并自行完成安装配置类任务
+- 群聊中多个 bot 分工（开发/市场），judge 控制谁被唤醒
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `浏览器自动化` `Agent 框架` · 领域:Agent 开发
+`聊天机器人` `AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L7: **The open-source Grok Bot, without the app.**
-> L89: **Any model.** Log in once with a subscription you already pay for, use an API key from any of the 40+ providers pi
-> L128: It has a real machine with a shell, files, the internet, and a screen it uses like a person: the browser and the a
+> L9: The full personal agent, right inside the chat apps you already use,
+> L45:  Already pay for ChatGPT or Claude? It runs on that. Your subscription: ChatGPT, Claude, Google AI Pro, GitHub Copi
+> L130: This is **code mode**: the agent gets a few general tools (`read`, `write`, `edit`, `bash`, `grep`, `find`, `scree
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0848a5a3258b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e43724b40c20` · [字段定义](../../DATASET.md)*

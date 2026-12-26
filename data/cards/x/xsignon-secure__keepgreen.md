@@ -1,6 +1,6 @@
 # xsignon-secure/keepgreen
 
-⭐ 4 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/xsignon-secure/keepgreen) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **自托管 GaaS：AI 代理在你的 CI 中生成并修复 Playwright E2E 测试**
 
@@ -11,7 +11,7 @@ KeepGreen 是一个 MIT 许可的 npm CLI 与 GitHub Action，定位为'GaaS'—
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

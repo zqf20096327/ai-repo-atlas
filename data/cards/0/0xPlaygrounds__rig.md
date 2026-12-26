@@ -1,10 +1,10 @@
 # 0xPlaygrounds/rig
 
-⭐ 9,545 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
+⭐ 9,555 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/0xPlaygrounds/rig) · [官网](https://rig.rs) · 组织维护
 
-**Rust 的 LLM 应用库与可拆装终端编码 agent**
+**Rust 库：构建模块化可扩展的 LLM 应用与编码 agent**
 
-提供两部分：一个 Rust 库（rig-core），支持多 provider 的补全、嵌入、转录与图像生成调用，可用 Rust 函数注册为工具，内置内存索引、十几种向量存储接口、流式输出、外部工具调用与 OpenTelemetry GenAI 支持，rig-core/rig-agent 可编译为浏览器 WASM；以及建立在该库上的终端编码 agent，其工具、命令、会话、登录与终端视图均为 Bevy 插件，可单独关闭或替换，/reload 热重建。通过 rig-bridge 插件可复用其他编码 agent 的登录作为模型来源。Linux/macOS 运行，需 Rust 1.97.1+。
+Rig 包含两部分：一是 Rust 库 rig-core，提供模型调用、工具注册、agent 构建、嵌入索引、向量检索、流式输出等接口，可通过修改模型一行切换 provider，集成（向量库、本地模型、会话存储）以 Cargo features 形式按需启用，rig-core 与 rig-agent 可编译为浏览器 WASM；二是基于 Bevy 插件架构的终端编码 agent，工具、会话、登录、终端视图均为可拆换的插件，支持 /reload 热重建、子代理协作，并提供 rig-bridge 插件复用其他编码代理的登录作为模型通道。
 
 ## 筛选速览
 
@@ -13,34 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rust 库支持补全、嵌入、转录、音频与图像生成多类模型调用
-- 向量存储统一接口，十余种后端以 Cargo feature 启用
-- 编码 agent 的组件均为 Bevy 插件，可拆卸替换并热重载
-- rig-bridge 可将其他编码 agent 的登录作为模型 provider
+- Rust 库支持 completion、embedding、transcription、音频与图像模型调用
+- 以 Bevy 插件组织的终端编码 agent，各组件可独立开关或替换
+- rig-bridge 插件可借用 Claude Code 等工具的登录作为模型通道
+- 十几个向量存储共用一套接口，rig-core/rig-agent 可构建 WASM
 
 ## 适用场景
 
-- 用 Rust 编写带工具调用与流式输出的 LLM agent
-- 本地/内存向量检索与文档嵌入索引
-- 在终端使用可插件化定制的编码 agent
-- 为脚本或外部 agent 提供 JSON 行协议驱动接口
+- 用 Rust 编写带工具调用与流式输出的 LLM 应用
+- 在终端运行可拆装插件的编码 agent
+- 为文档构建内存向量索引并检索
 
 ## 场景标签
 
-`Agent 框架` `编码 Agent` · 领域:Agent 开发
+`编码 Agent` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Rig is a harness: a Rust library for writing AI agents, and a coding agent built on top of it.
 > L60: ## The library
-> L64: Switch providers by changing the model line.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f73f89119085` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `331868833211` · [字段定义](../../DATASET.md)*

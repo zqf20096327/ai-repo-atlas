@@ -1,6 +1,6 @@
 # ertugrulakben/cashclaw
 
-⭐ 310 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/ertugrulakben/cashclaw) · [官网](https://cashclawai.com) · 个人维护
+⭐ 310 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ertugrulakben/cashclaw) · [官网](https://cashclawai.com) · 个人维护
 
 **给 AI agent 加赚钱/花钱/防护能力的 OpenClaw 技能包**
 

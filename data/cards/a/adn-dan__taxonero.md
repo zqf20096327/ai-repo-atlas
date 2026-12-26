@@ -1,6 +1,6 @@
 # adn-dan/taxonero
 
-⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-02 · [GitHub](https://github.com/adn-dan/taxonero) · 个人维护
+⭐ 31 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/adn-dan/taxonero) · 个人维护
 
 **自托管照片物种识别工具：接入 Immich 等相册并写回标签**
 

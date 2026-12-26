@@ -1,10 +1,10 @@
 # goodroot/hyprwhspr
 
-⭐ 1,314 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
+⭐ 1,314 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/goodroot/hyprwhspr) · [官网](https://hyprwhspr.com) · 个人维护
 
-**Linux 系统级语音转文字听写工具，本地离线优先**
+**Linux 全系统语音转文字听写工具，支持本地与云端模型**
 
-面向 Linux 用户的系统级听写工具：按热键录音，松开后将语音转录为文本并粘贴到当前焦点应用，支持 Wayland 与 X11、GNOME/KDE/Hyprland 等桌面。默认使用本地模型（离线运行、数据不出本机），可选云端 API 或自建服务器。提供五种录音模式、逐应用粘贴规则、词替换与提示词、文件转录 CLI、状态栏可视化组件等。安装依赖 Python 3.11-3.15 与剪贴板/窗口工具，提供 AUR、install.sh 脚本、git 源码与 Nix flake 四种安装途径。
+面向 Linux 桌面的系统级听写工具：按热键录音后将语音转写为文本并自动粘贴到当前聚焦应用，支持 Wayland 与 X11（Hyprland、GNOME、KDE 等）。默认使用本地模型实现离线转写，模型常驻内存以缩短响应，可按需卸载释放显存；也支持通过 REST/WebSocket 调用云端或自建服务。提供五种录音模式、逐应用粘贴规则、词表覆盖、文件转写及 Nix/AUR/安装脚本等多种安装方式。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地模型转录离线运行，云端 API 可选
-- 支持 Cohere Transcribe 2、Parakeet、Whisper、Qwen3-ASR 等多个本地模型
-- CPU 或 GPU（CUDA/Vulkan）运行，可按需卸载模型释放显存
-- 五种录音模式与逐应用自动粘贴规则
+- 本地离线转写，数据不出本机；云服务为可选项
+- 支持 Cohere Transcribe 2、Parakeet TDT V3、Whisper、Qwen3-ASR 等多个模型后端
+- CPU 或 GPU（CUDA/Vulkan）运行，可在空闲时卸载模型释放显存
+- Qwen3-ASR 支持中日韩等多语言，兼容 Whisper 模型可将语音翻译为英文
 
 ## 适用场景
 
-- 在任意 Linux 应用中按热键语音输入文字
-- 离线环境下私密地做语音转写
-- 转录 WAV/MP3 音频文件到文本
+- 在任意 Linux 应用中按热键口述输入文字
+- 离线环境下进行隐私优先的语音转写
+- 批量转写 WAV/MP3 音频文件或接入自有转写脚本
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3:  Native speech-to-text for Linux - System-wide dictation on Wayland and X11
 > L16: - **Offline and private** — Local transcription stays on your machine. Cloud is optional.
+> L17: - **Best Local models 💎** — Cohere Transcribe 2, Parakeet TDT V3, Orukeet, Whisper and Qwen3-ASR.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `e351eb8220cc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `23bb01f0e38e` · [字段定义](../../DATASET.md)*

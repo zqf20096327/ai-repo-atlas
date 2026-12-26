@@ -1,6 +1,6 @@
 # intel/auto-round
 
-⭐ 1,730 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/intel/auto-round) · 组织维护
+⭐ 1,732 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/intel/auto-round) · 组织维护
 
 **面向 LLM/VLM 的训练后量化工具包，产出低比特量化模型**
 

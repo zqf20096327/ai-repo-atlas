@@ -1,6 +1,6 @@
 # CodeandoGuadalajara/dof-rag
 
-⭐ 27 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/CodeandoGuadalajara/dof-rag) · [官网](https://codeandoguadalajara.github.io/dof-rag-website/) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CodeandoGuadalajara/dof-rag) · [官网](https://codeandoguadalajara.github.io/dof-rag-website/) · 组织维护
 
 **检索增强问答系统：探索墨西哥联邦官方公报 DOF 各期内容**
 

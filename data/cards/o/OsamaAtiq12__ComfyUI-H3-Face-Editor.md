@@ -1,6 +1,6 @@
 # OsamaAtiq12/ComfyUI-H3-Face-Editor
 
-⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/OsamaAtiq12/ComfyUI-H3-Face-Editor) · 组织维护
+⭐ 4 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/OsamaAtiq12/ComfyUI-H3-Face-Editor) · 组织维护
 
 **为 ComfyUI 用户提供 3D 面部编辑与 MiniMax H3 说话人视频生成节点**
 

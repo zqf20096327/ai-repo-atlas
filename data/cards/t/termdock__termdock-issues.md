@@ -1,6 +1,6 @@
 # termdock/termdock-issues
 
-⭐ 161 · Shell · 推送 2026-12-25 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
+⭐ 162 · Shell · 推送 2026-12-25 · [GitHub](https://github.com/termdock/termdock-issues) · [官网](https://termdock.com) · 组织维护 · 中文 README
 
 **macOS/Windows 上的 AI 终端桌面应用：并排运行多个 AI CLI 代理**
 

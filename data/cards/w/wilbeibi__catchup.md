@@ -1,6 +1,6 @@
 # wilbeibi/catchup
 
-⭐ 92 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
+⭐ 93 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wilbeibi/catchup) · [官网](https://catchup.pages.dev/) · 个人维护
 
 **本地 CLI：在多个 coding agent 间移交并恢复会话**
 

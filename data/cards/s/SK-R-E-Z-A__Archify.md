@@ -1,6 +1,6 @@
 # SK-R-E-Z-A/Archify
 
-⭐ 3 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/SK-R-E-Z-A/Archify) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/SK-R-E-Z-A/Archify) · 个人维护
 
 **Windows 桌面 AI 编码助手：先规划、审批后执行并验证**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # amitshekhariitbhu/ai-system-design
 
-⭐ 1,250 · Markdown · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
+⭐ 1,254 · Markdown · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/amitshekhariitbhu/ai-system-design) · [官网](https://outcomeschool.com/program/ai-and-machine-learning) · 个人维护
 
 **面向工程师的 AI 系统设计分步学习指南**
 
-由 Outcome School 创始人 Amit Shekhar 编写维护的教程型仓库，系统讲解围绕 LLM 构建生产系统的设计方法，内容覆盖 GPU 硬件、推理服务器、KV Cache、缓存与路由、RAG、向量数据库、AI Agent、MCP、多智能体、语音 AI、护栏、评测、可观测性与成本优化，并给出解题框架用于 AI 系统设计面试。每个小节面向初学者书写并链接到更深入的博客文章，内容持续更新增长。
+由 Outcome School 创始人 Amit Shekhar 撰写并维护的 AI 系统设计教程，覆盖 LLM 推理（prefill/decode、KV Cache）、GPU 硬件、扩展与并行、缓存、路由、RAG、向量数据库、AI Agent、MCP、多智能体、语音 AI、护栏、评估、可观测性与成本优化等主题，并附带面试解题框架。每节配深度博客链接，声明随新主题持续增长。以图文与 Mermaid 学习路径形式提供，无可运行代码与安装步骤。
 
 ## 筛选速览
 
@@ -15,22 +15,21 @@
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 覆盖从 LLM 推理、GPU/TPU 硬件到 Agent、评测、可观测性的完整主题清单
-- 每个小节链接到深入讲解的单篇博客
-- 提供 AI 系统设计面试的分步解题框架与案例
-- 以 Mermaid 流程图给出学习路径
+- 覆盖从 LLM 推理基础到多智能体、护栏、评估的系统设计全链路主题清单
+- 提供 AI System Design 面试的逐步解题框架
+- 每个主题链接到详细讲解博客
+- 以 Mermaid 流程图呈现学习路径
 
 ## 适用场景
 
-- 准备 AI/GenAI 工程师的系统设计面试
-- 后端开发者转型构建 AI 产品时补齐系统设计知识
-- 机器学习工程师了解模型上生产的架构要素
-- 技术负责人理解现代 AI 系统的整体构成
+- 准备 AI System Design / AI Engineer 面试
+- 后端工程师转型构建 AI 产品时学习生产级架构
+- 了解 LLM 推理、缓存、路由与 RAG 的生产化设计要点
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L48: In this guide, we will learn about AI System Design, the discipline of putting GPUs, inference servers, caches, vec
-> L87: In this AI System Design guide, we will learn:
-> L105: - **Interviews:** a step-by-step framework to solve any AI System Design problem, real-world case studies, and com
+> L5: **AI System Design - A complete guide to learn AI System Design step by step - from LLM inference, GPUs, KV Cache, a
+> L44: ## Table of Contents
+> L85: ## What Will We Learn in This AI System Design Guide?
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a90ea6126e65` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `bf0b8eebb81f` · [字段定义](../../DATASET.md)*

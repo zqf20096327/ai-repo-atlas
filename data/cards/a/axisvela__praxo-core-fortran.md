@@ -1,6 +1,6 @@
 # axisvela/praxo-core-fortran
 
-⭐ 3 · Fortran · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-fortran) · [官网](https://axisvela.github.io/praxo-core/languages/fortran/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 Fortran 开发者的可嵌入 AI agent 框架核心库**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 Fortran 2008 原生实现，提供进程内 agent 循环，包含
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

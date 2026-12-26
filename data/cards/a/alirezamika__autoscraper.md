@@ -1,6 +1,6 @@
 # alirezamika/autoscraper
 
-⭐ 8,177 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/alirezamika/autoscraper) · 个人维护
+⭐ 8,176 · Python · MIT · 推送 2026-07-29 · [GitHub](https://github.com/alirezamika/autoscraper) · 个人维护
 
 **给开发者的智能网页爬虫：从样例数据自动学习抓取规则**
 

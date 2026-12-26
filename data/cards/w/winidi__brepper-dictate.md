@@ -1,6 +1,6 @@
 # winidi/brepper-dictate
 
-⭐ 62 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护 · 中文 README
+⭐ 61 · Python · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/winidi/brepper-dictate) · [官网](https://brepper.com) · 个人维护 · 中文 README
 
 **按住按键说话的离线语音输入工具，可选将话语转成打字/邮件/翻译或发给自有 AI agent**
 

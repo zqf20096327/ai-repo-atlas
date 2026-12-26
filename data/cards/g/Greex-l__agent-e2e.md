@@ -1,6 +1,6 @@
 # Greex-l/agent-e2e
 
-⭐ 7 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Greex-l/agent-e2e) · [官网](https://github.com/Greex-l/agent-e2e) · 个人维护 · 中文 README
+⭐ 7 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Greex-l/agent-e2e) · [官网](https://github.com/Greex-l/agent-e2e) · 个人维护 · 中文 README
 
 **给测试团队用 agent 生成、修复并维护 Playwright E2E 用例的框架**
 

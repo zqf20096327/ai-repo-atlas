@@ -1,6 +1,6 @@
 # BobRandomNumber/ComfyUI-Crystools-MonitorOnly
 
-⭐ 28 · TypeScript · MIT · 推送 2026-05-04 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-Crystools-MonitorOnly) · 个人维护
+⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/BobRandomNumber/ComfyUI-Crystools-MonitorOnly) · 个人维护
 
 **ComfyUI 内 Nvidia 资源监控扩展：实时显示 CPU/GPU/显存等**
 

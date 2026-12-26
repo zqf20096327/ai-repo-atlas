@@ -1,6 +1,6 @@
 # bzdvdn/reactifact
 
-⭐ 82 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
+⭐ 82 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bzdvdn/reactifact) · [官网](https://bzdvdn.github.io/reactifact/) · 个人维护
 
 **面向开发者的类型化 Flow 图 Python agent 运行时，内置可审计与确定性重放**
 

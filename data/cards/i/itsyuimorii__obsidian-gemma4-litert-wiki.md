@@ -1,6 +1,6 @@
 # itsyuimorii/obsidian-gemma4-litert-wiki
 
-⭐ 26 · TypeScript · GPL-3.0 · 推送 2026-12-16 · [GitHub](https://github.com/itsyuimorii/obsidian-gemma4-litert-wiki) · [官网](https://gemma-wiki-demo.vercel.app/tour.html) · 个人维护
+⭐ 26 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/itsyuimorii/obsidian-gemma4-litert-wiki) · [官网](https://gemma-wiki-demo.vercel.app/tour.html) · 个人维护
 
 **Obsidian 插件：本地运行 Gemma 4 E4B 把笔记变成可对话的 LLM wiki**
 

@@ -1,10 +1,10 @@
 # Gentleman-Programming/gentle-shell
 
-⭐ 3,554 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
+⭐ 3,560 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Gentleman-Programming/gentle-shell) · [官网](https://gentlemanprogramming.com/gentle-shell/) · 组织维护
 
-**给开发者的终端 AI 编码代理工作台：编排、审查与记忆一体**
+**面向 Pi 的编码 agent 终端工作区：并行子代理、审查与内存一体化**
 
-面向 Pi 环境的终端工作台，将编码代理编排、实时任务、Git diff 查看、持久记忆（Engram）与权限控制整合在一个界面。核心机制包括：六步 el Gentleman 工作流、七步 Organic Driven Development（ODD，默认开启且可关闭）、按理解程度与风险路由任务的聚焦子代理（只读探索者、并行写入者、独立验证者）、风险分级的原生审查路径，以及仅监听 127.0.0.1 的本地 Web 视图 Gentle Tower。以 npm 包分发，MIT 许可，由用户赞助资助。
+gentle-shell 是构建在 Pi 之上的编码 agent 工作区，以终端界面（npm 包形式分发）提供：父会话按比例路由将任务分派给只读探索者、并行写入者与独立验证者，并通过 Native review 提供风险定界的证据与 bounded correction path。配套组件包括 Gentle Changes（跨 worktree 的未提交变更视图）、Gentle Tower（127.0.0.1 本地 web 面板）与 Engram 持久内存。ODD 工作流可配置开关，宣称无投资者、无付费墙，靠 GitHub Sponsors 资助。
 
 ## 筛选速览
 
@@ -20,26 +20,24 @@
 
 ## 能力要点
 
-- 子代理编排：只读探索者、并行写入者、独立验证者按规则路由
-- ODD 特性文档镜像到 Engram，进度可跨会话恢复
-- Gentle Changes 汇总主仓库与各 worktree 的未提交变更
-- Gentle Tower 本地 Web 视图（仅 127.0.0.1，每次启动新 token）
+- 父会话+只读探索者/并行写入者/独立验证者的分派结构
+- Gentle Changes 聚合当前仓库与子代理 worktree 的未提交变更
+- Gentle Tower 本地 web 视图：按会话展示任务、消息与用量，仅监听 127.0.0.1 并带 per-launch token
+- README 给出与 Codex CLI 的内部基准对比数据（自述 n=1 本地基准）
 
 ## 适用场景
 
-- 在终端同时管理多个并行编码代理会话
-- 审查代理留下的未提交变更与逐文件 diff
-- 长任务中断后依据特性文档恢复进度
-- 在浏览器里查看各代理会话状态并下发消息
+- 在同一终端里同时运行多个编码子代理并查看各自状态与 diff
+- 对高风险变更引入独立验证者并留存证据供人工审查
+- 中断后依赖 feature 文档与持久内存恢复跨会话工作
 
 ## 场景标签
 
-`编码 Agent` `代码审查` `多智能体` · 领域:Agent 开发
+`编码 Agent` `代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L21:  Your terminal can run an agent. Your workspace should help you lead it. gentle-shell is your coding agent, bringin
-> L68: **Organic Driven Development (ODD)** is the everyday path: questions, reviews and proposals stay read-only until yo
 > L121: A bare terminal answers "what is the agent doing?" only with scrollback. gentle-shell turns your Pi session into a
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `ed624e78b147` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc7d0cbb6fbe` · [字段定义](../../DATASET.md)*

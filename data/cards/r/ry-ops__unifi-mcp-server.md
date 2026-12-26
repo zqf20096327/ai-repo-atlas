@@ -1,6 +1,6 @@
 # ry-ops/unifi-mcp-server
 
-⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.github.io/unifi-mcp-server/) · 个人维护
+⭐ 19 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ry-ops/unifi-mcp-server) · [官网](https://ry-ops.github.io/unifi-mcp-server/) · 个人维护
 
 **把 UniFi 网络全量 API 暴露给 AI 客户端的 MCP 服务器**
 

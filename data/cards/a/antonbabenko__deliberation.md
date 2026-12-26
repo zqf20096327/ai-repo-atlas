@@ -1,6 +1,6 @@
 # antonbabenko/deliberation
 
-⭐ 197 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antonbabenko/deliberation) · [官网](https://usedeliberation.com/) · 个人维护
+⭐ 198 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/antonbabenko/deliberation) · [官网](https://usedeliberation.com/) · 个人维护
 
 **MCP 服务器：让多个模型对编码方案给出第二意见与共识裁决**
 

@@ -1,6 +1,6 @@
 # Anbeeld/PUI
 
-⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
 
 **给 Pi 编码 agent harness 加装桌面/浏览器 UI 的一键组装层**
 

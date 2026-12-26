@@ -1,6 +1,6 @@
 # metantonio/free-lossless
 
-⭐ 11 · Python · 推送 2025-12-30 · [GitHub](https://github.com/metantonio/free-lossless) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **为老游戏生成 AI 补帧的 Windows 桌面工具**
 

@@ -1,6 +1,6 @@
 # kingabzpro/Writing-Portfolio
 
-⭐ 15 · Astro · MIT · 推送 2026-12-22 · [GitHub](https://github.com/kingabzpro/Writing-Portfolio) · [官网](https://abid.work/) · 个人维护
+⭐ 15 · Astro · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kingabzpro/Writing-Portfolio) · [官网](https://abid.work/) · 个人维护
 
 **个人技术写作作品集网站（Astro 静态站）的源码仓库**
 

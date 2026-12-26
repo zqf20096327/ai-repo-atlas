@@ -1,6 +1,6 @@
 # willturner-maker/resolve-ai-workflow
 
-⭐ 48 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/willturner-maker/resolve-ai-workflow) · 个人维护
 
 **把本地 LLM 接入 DaVinci Resolve 的脚本化后期工作站安装方案**
 

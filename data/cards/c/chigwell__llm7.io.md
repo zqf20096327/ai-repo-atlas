@@ -1,6 +1,6 @@
 # chigwell/llm7.io
 
-⭐ 276 · TypeScript · AGPL-3.0 · 推送 2026-12-18 · [GitHub](https://github.com/chigwell/llm7.io) · [官网](https://llm7.io/) · 组织维护
+⭐ 276 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/chigwell/llm7.io) · [官网](https://llm7.io/) · 组织维护
 
 **统一 API 网关：接入多家 AI 模型的文本/图像/视频生成**
 

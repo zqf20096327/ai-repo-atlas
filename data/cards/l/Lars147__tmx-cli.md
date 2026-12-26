@@ -1,6 +1,6 @@
 # Lars147/tmx-cli
 
-⭐ 17 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Lars147/tmx-cli) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-10-29 · [GitHub](https://github.com/Lars147/tmx-cli) · 个人维护
 
 **终端操作 Cookidoo/Thermomix 的纯 Python CLI：食谱搜索与周餐计划**
 

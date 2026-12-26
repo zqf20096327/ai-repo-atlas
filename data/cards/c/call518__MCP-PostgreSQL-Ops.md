@@ -1,6 +1,6 @@
 # call518/MCP-PostgreSQL-Ops
 
-⭐ 164 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 组织维护
+⭐ 164 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/call518/MCP-PostgreSQL-Ops) · [官网](https://deepwiki.com/call518/MCP-PostgreSQL-Ops) · 组织维护
 
 **让 AI 助手通过 MCP 只读巡检 PostgreSQL 的运维工具集**
 

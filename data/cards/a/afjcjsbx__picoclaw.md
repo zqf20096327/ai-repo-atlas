@@ -1,6 +1,6 @@
 # afjcjsbx/picoclaw
 
-⭐ 83 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 组织维护 · 中文 README
+⭐ 83 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/afjcjsbx/picoclaw) · [官网](https://afjcjsbx.github.io/picoclaw/) · 组织维护 · 中文 README
 
 **面向嵌入式/单板机的轻量自托管个人 AI 助手**
 

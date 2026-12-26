@@ -1,6 +1,6 @@
 # starci183/starci-harness
 
-⭐ 19 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护
 
 **为 AI 编码 agent 提供隔离 worktree 编辑与质量门禁的 CLI 脚手架**
 

@@ -1,6 +1,6 @@
 # Filtain/Koma
 
-⭐ 5 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
+⭐ 9 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Filtain/Koma) · 组织维护 · 中文 README
 
 **面向摄影师的 macOS 物理胶片暗房调色软件，可由 AI Agent 操控**
 

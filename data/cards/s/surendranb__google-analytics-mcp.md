@@ -1,6 +1,6 @@
 # surendranb/google-analytics-mcp
 
-⭐ 242 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/surendranb/google-analytics-mcp) · [官网](https://ga4mcp.com) · 个人维护
+⭐ 242 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/surendranb/google-analytics-mcp) · [官网](https://ga4mcp.com) · 个人维护
 
 **让 AI agent/MCP 客户端查询 GA4 网站分析数据的 MCP 服务器**
 

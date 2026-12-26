@@ -1,6 +1,6 @@
 # rahatarch/brud
 
-⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
+⭐ 45 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rahatarch/brud) · 个人维护
 
 **AI 代理软件的嵌入式内核运行时，供开发者组合代理系统**
 

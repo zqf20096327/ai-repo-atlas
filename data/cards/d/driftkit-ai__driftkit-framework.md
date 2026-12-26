@@ -1,6 +1,6 @@
 # driftkit-ai/driftkit-framework
 
-⭐ 50 · Java · Apache-2.0 · 推送 2026-11-29 · [GitHub](https://github.com/driftkit-ai/driftkit-framework) · 个人维护
+⭐ 50 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/driftkit-ai/driftkit-framework) · 个人维护
 
 **Java LLM 智能体框架：内置提示词版本管理与测试追踪**
 

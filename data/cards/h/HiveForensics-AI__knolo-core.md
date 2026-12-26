@@ -1,6 +1,6 @@
 # HiveForensics-AI/knolo-core
 
-⭐ 1,414 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/HiveForensics-AI/knolo-core) · [官网](https://knolo.org) · 组织维护
+⭐ 1,419 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/HiveForensics-AI/knolo-core) · [官网](https://knolo.org) · 组织维护
 
 **AI agent 间知识共享框架：打包可验证 Knowledge Image 并溯源**
 

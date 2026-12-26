@@ -1,6 +1,6 @@
 # vericontext/vibeframe
 
-⭐ 186 · TypeScript · MIT · 推送 2026-12-17 · [GitHub](https://github.com/vericontext/vibeframe) · [官网](https://vibeframe.ai) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **供人与编码 agent 调用的视频生成执行层，自带成本上限**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

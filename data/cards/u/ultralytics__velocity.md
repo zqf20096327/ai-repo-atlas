@@ -1,6 +1,6 @@
 # ultralytics/velocity
 
-⭐ 154 · Python · AGPL-3.0 · 推送 2026-12-13 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
+⭐ 154 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ultralytics/velocity) · [官网](https://www.ultralytics.com) · 组织维护
 
 **用机器学习与SFM从图像估算车辆速度的研究工具集**
 

@@ -1,6 +1,6 @@
 # directed-games/comfy-ui-ai-video-3d-workflows
 
-⭐ 3 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/directed-games/comfy-ui-ai-video-3d-workflows) · [官网](https://directedgames.com/build/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向游戏开发的本地 ComfyUI 工作流合集：图像、视频与 3D 资产生成**
 
@@ -11,7 +11,7 @@ Directed Games 发布的一组 ComfyUI 工作流，覆盖三类任务：Ideogram
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-24g` | |

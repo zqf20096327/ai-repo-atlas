@@ -1,6 +1,6 @@
 # Origin-AI-IDE/origin
 
-⭐ 21 · TypeScript · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Origin-AI-IDE/origin) · [官网](https://origin.synapseresearch.org) · 组织维护
+⭐ 22 · TypeScript · Apache-2.0 · 推送 2026-07-04 · [GitHub](https://github.com/Origin-AI-IDE/origin) · [官网](https://origin.synapseresearch.org) · 组织维护
 
 **轻量本地化 AI 代码编辑器，自带 API Key 跑 17 家模型**
 

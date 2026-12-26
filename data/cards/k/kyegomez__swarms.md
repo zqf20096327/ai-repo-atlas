@@ -1,6 +1,6 @@
 # kyegomez/swarms
 
-⭐ 7,486 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护
+⭐ 7,487 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/kyegomez/swarms) · [官网](https://docs.swarms.world) · 个人维护
 
 **企业级多 Agent 编排 Python 框架，用于构建部署多智能体系统**
 

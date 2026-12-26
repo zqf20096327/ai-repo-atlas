@@ -1,6 +1,6 @@
 # garv-seth/tachyhand
 
-⭐ 5 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/garv-seth/tachyhand) · [官网](https://garv-seth.github.io/tachyhand/) · 个人维护
+⭐ 6 · Python · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/garv-seth/tachyhand) · [官网](https://garv-seth.github.io/tachyhand/) · 个人维护
 
 **macOS 全本地语音操控电脑的开源代理（OpenAI Skydive 替代）**
 

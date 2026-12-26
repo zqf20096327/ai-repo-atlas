@@ -1,6 +1,6 @@
 # fekikarim/AnOps
 
-⭐ 6 · TypeScript · 推送 2026-11-10 · [GitHub](https://github.com/fekikarim/AnOps) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向中小企业的多租户 AI 业务管理平台**
 

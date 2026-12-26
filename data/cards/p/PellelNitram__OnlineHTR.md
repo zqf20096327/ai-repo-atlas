@@ -1,6 +1,6 @@
 # PellelNitram/OnlineHTR
 
-⭐ 32 · Jupyter Notebook · MIT · 推送 2026-06-11 · [GitHub](https://github.com/PellelNitram/OnlineHTR) · [官网](http://lellep.xyz/blog/online-htr.html?utm_campaign=github) · 个人维护
+⭐ 33 · Jupyter Notebook · MIT · 推送 2026-06-11 · [GitHub](https://github.com/PellelNitram/OnlineHTR) · [官网](http://lellep.xyz/blog/online-htr.html?utm_campaign=github) · 个人维护
 
 **PyTorch 实现的在线手写文本识别模型，预测手写内容**
 

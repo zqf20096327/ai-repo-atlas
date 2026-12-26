@@ -1,6 +1,6 @@
 # stanGSA/ZhiMing
 
-⭐ 239 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
+⭐ 242 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/stanGSA/ZhiMing) · [官网](https://zhiming.mom) · 个人维护 · 中文 README
 
 **事实可核验的命理多 Agent 运行时与 MCP Server**
 

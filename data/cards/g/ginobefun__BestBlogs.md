@@ -1,10 +1,10 @@
 # ginobefun/BestBlogs
 
-⭐ 4,121 · TypeScript · 推送 2026-12-22 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 组织维护 · 中文 README
+⭐ 4,130 · TypeScript · 推送 2026-12-26 · [GitHub](https://github.com/ginobefun/BestBlogs) · [官网](https://bestblogs.dev) · 个人维护 · 中文 README
 
-**AI 驱动的私人阅读助手：为读者初筛、评分并摘要中英文内容**
+**AI 驱动的中英文内容阅读助手：摘要评分辅助筛选**
 
-面向订阅了多内容源的读者的内容策展与阅读服务：采集 RSS、Newsletter、Twitter、YouTube、播客等多源内容，由 AI 生成六维评分、摘要、关键观点与中英翻译，经编辑精审形成公共质量池；提供免费公共策展层与登录后「我的空间」（Pro 解锁完整工作流）。对开发者开放 RSS 订阅、OpenAPI v2、npm 安装的 CLI 与 8 个 Agent Skills，可被 Claude Code / Codex / Cursor 等 Agent 调用。姊妹产品读见提供专栏式兴趣阅读。
+BestBlogs.dev 从 RSS、Newsletter、X、YouTube、播客等来源采集中英文内容，经初筛过滤与大模型深度分析（六维评分、摘要、关键观点、金句、多语言翻译）后供用户阅读。产品分公共策展层（早报、周刊、主题解读）与登录后的个人空间（个性化早报、AI 伴读、阅读沉淀）。提供 OpenAPI v2、npm CLI 与 8 个 Agent Skills 供开发者与 Agent 接入；1.0 时代的 Dify 工作流 DSL 留存在仓库中供参考。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 六维评分（选题/内容/深度/实用/创新/表达）+ 摘要 + 关键观点的 AI 内容分析
-- 中英双向沉浸式翻译与 AI 伴读（摘要/翻译/提问/章节跳转）
-- 面向开发者的 RSS / OpenAPI v2 / CLI / 8 个 SKILL.md Agent Skills
-- 五种源（RSS/Newsletter/Twitter/YouTube/Podcast）统一管理的三列工作台
+- 大模型生成六维评分（选题/内容/深度/实用/创新/表达）与摘要、金句
+- 中英双向沉浸式翻译，覆盖文章/推文/播客/视频
+- OpenAPI v2 + CLI + 8 个 SKILL.md（38 个原语）供 Agent 触发
+- 分享 25 份 OPML 订阅包，覆盖 3,257 个来源
 
 ## 适用场景
 
-- 每天从大量 RSS 订阅中只读高分精选内容
-- 通过 CLI 或 Agent Skills 让 AI Agent 帮我发现和精读文章
-- 跨语言阅读英文一手内容而不等中文转述
-- 订阅或定制兴趣专栏持续跟踪关注话题
+- 每天从大量 RSS/Newsletter 中筛出值得深读的文章
+- 通过 Claude Code 等 Agent 用自然语言获取今日推荐内容
+- 订阅 RSS 输出把精选内容接入自己的阅读器
+- 定制个人早报并做阅读回顾
 
 ## 场景标签
 
-`AI 助手` · 领域:对话与助手
+`AI 助手` `知识库管理` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L36: BestBlogs.dev 是 **AI 驱动的私人阅读助手**。产品结构上分两端：
-> L307: 多源采集 → 初筛过滤 → AI 深度分析（六维评分/摘要/标签） → 多语言翻译 → 入库 → 个人早报 / 读见专栏选编
+> L4: > 发现真正适合你的高质量内容 —— BestBlogs 是 AI 驱动的私人阅读助手。
+> L340: 多源采集 → 初筛过滤 → AI 深度分析（六维评分/摘要/标签） → 多语言翻译 → 入库 → 个人早报 / 读见专栏选编
+> L347: **3. AI 深度分析**：大模型生成六维评分（选题 / 内容 / 深度 / 实用 / 创新 / 表达）、摘要、关键观点、金句与兴趣标签
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `b7c46ddacc38` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `03de5a057b38` · [字段定义](../../DATASET.md)*

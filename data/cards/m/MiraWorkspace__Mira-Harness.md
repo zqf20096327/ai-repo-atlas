@@ -1,6 +1,6 @@
 # MiraWorkspace/Mira-Harness
 
-⭐ 10 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
+⭐ 11 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MiraWorkspace/Mira-Harness) · [官网](https://miraworkspace.github.io) · 组织维护 · 中文 README
 
 **本地优先的 AI 桌面工作台：智能体操作文件/终端/浏览器完成任务**
 

@@ -1,10 +1,10 @@
 # cameraui/camera.ui
 
-⭐ 1,187 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/cameraui/camera.ui) · [官网](https://cameraui.com) · 个人维护
+⭐ 1,188 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cameraui/camera.ui) · [官网](https://cameraui.com) · 个人维护
 
-**自托管 IP 摄像头与 NVR 平台：统一管理摄像头、录像与检测**
+**本地优先的摄像头与 NVR 平台，整合多品牌 IP 摄像头**
 
-本地优先的摄像头与 NVR 平台，将已有 IP 摄像头整合为一套自托管系统：通过 RTSP/ONVIF/HTTP 接入，提供实时查看、物体/人脸/声音检测、事件与全天候录像、时间轴回放与 MP4 导出。部分功能（AI 事件描述、自然语言搜索、推送通知等）需 Pro 版本。服务器运行于 macOS/Windows/Linux，支持 Docker、Proxmox 与 Home Assistant 应用；客户端覆盖桌面应用、浏览器、手机与 Apple TV。
+camera.ui 将用户已有的 IP 摄像头整合为一套运行在自有硬件上的系统，提供实时画面、物体/人脸/声音检测、全天候或事件触发录制、MP4 导出、推送通知与远程访问。服务器支持 macOS、Windows、Linux，可通过 Docker、Proxmox 或 Home Assistant 应用运行；客户端覆盖桌面应用、浏览器、手机与 Apple TV。部分功能（如 Episodes 的 AI 描述、视频片段推送通知）标注需 camera.ui Pro。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 接入 RTSP、ONVIF、HTTP 协议摄像头，支持 Reolink/Eufy/Ring 插件与网络自动发现
-- 本地硬件上的物体、人脸与声音检测，支持区域、隐私遮罩与越线判定
-- HomeKit、Home Assistant、MQTT 智能家居集成与图形化自动化编排
-- Apple Silicon/Intel/NVIDIA/AMD/Coral/Hailo 硬件加速自动选择
+- 支持 RTSP、ONVIF、HTTP 协议接入，含 Reolink/Eufy/Ring 插件与自动发现
+- 在本地硬件上检测物体、人脸和声音，支持区域、隐私遮罩与越线检测
+- 硬件加速覆盖 Apple Silicon、Intel、NVIDIA、AMD、Coral、Hailo，自动选择
+- 通过 HomeKit、Home Assistant 和 MQTT 接入智能家居
 
 ## 适用场景
 
-- 把自己已有的多品牌 IP 摄像头统一接入一个自托管系统
-- 在本地硬件上做物体与人脸检测并按事件录像
-- 通过 HomeKit 或 Home Assistant 把摄像头纳入智能家居自动化
-- 在手机、桌面和 Apple TV 上远程查看家里摄像头
+- 把家里多品牌 IP 摄像头统一到一个本地 NVR 系统
+- 在本地硬件上做物体/人脸检测并按事件录制
+- 接入 HomeKit 或 Home Assistant 做家庭自动化联动
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L19: camera.ui is the local-first camera and NVR platform. It turns your IP cameras into one system on your own hardware
 > L25: - **Detection on your own hardware** for objects, faces and sounds, with zones, privacy masks and line crossing.
-> L35:  \* Requires camera.ui Pro.
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `21175df84958` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b60f2caa1656` · [字段定义](../../DATASET.md)*

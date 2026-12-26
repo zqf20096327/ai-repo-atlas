@@ -1,6 +1,6 @@
 # kumeS/chatAI4R
 
-⭐ 23 · HTML · Artistic-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/kumeS/chatAI4R) · [官网](https://kumes.github.io/chatAI4R/) · 个人维护
+⭐ 22 · HTML · Artistic-2.0 · 推送 2026-01-31 · [GitHub](https://github.com/kumeS/chatAI4R) · [官网](https://kumes.github.io/chatAI4R/) · 个人维护
 
 **R 语言的 LLM 接口与工作流包：聊天、统计分析解读与包开发辅助**
 

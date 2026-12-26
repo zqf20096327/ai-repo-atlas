@@ -1,6 +1,6 @@
 # nasserDev/OwlBrain
 
-⭐ 14 · TypeScript · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/nasserDev/OwlBrain) · [官网](http://owlbrain.ai) · 个人维护
+⭐ 15 · TypeScript · NOASSERTION · 推送 2026-03-18 · [GitHub](https://github.com/nasserDev/OwlBrain) · [官网](http://owlbrain.ai) · 个人维护
 
 **多 LLM 结构化辩论平台：五个 AI 代理互相辩论并产出裁决**
 

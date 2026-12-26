@@ -1,6 +1,6 @@
 # zhulaoqi/agent
 
-⭐ 12 · Java · 推送 2025-12-30 · [GitHub](https://github.com/zhulaoqi/agent) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **基于 Spring AI Alibaba 的企业级智能体系统，含编排/审计/RAG**
 

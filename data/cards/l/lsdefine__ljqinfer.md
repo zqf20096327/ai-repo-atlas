@@ -1,6 +1,6 @@
 # lsdefine/ljqinfer
 
-⭐ 11 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lsdefine/ljqinfer) · 个人维护 · 中文 README
+⭐ 11 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsdefine/ljqinfer) · 个人维护 · 中文 README
 
 **在昇腾910B/A100等硬件上部署DeepSeek等模型的推理引擎**
 

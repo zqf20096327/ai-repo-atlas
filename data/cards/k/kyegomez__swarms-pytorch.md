@@ -1,6 +1,6 @@
 # kyegomez/swarms-pytorch
 
-⭐ 155 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/kyegomez/swarms-pytorch) · [官网](https://swarmstorch.readthedocs.io/en/latest/) · 组织维护
+⭐ 155 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kyegomez/swarms-pytorch) · [官网](https://swarmstorch.readthedocs.io/en/latest/) · 组织维护
 
 **PyTorch 群体智能算法与模型架构库，供开发者与研究使用**
 

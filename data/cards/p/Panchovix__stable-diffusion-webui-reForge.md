@@ -1,10 +1,10 @@
 # Panchovix/stable-diffusion-webui-reForge
 
-⭐ 1,050 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
+⭐ 1,051 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Panchovix/stable-diffusion-webui-reForge) · 个人维护
 
-**基于 ComfyUI 后端的 Stable Diffusion 多模态生成 WebUI**
+**基于 ComfyUI 后端与 Gradio 的扩散模型多模态生成 WebUI**
 
-在 Stable Diffusion WebUI 基础上构建的平台，后端为 ComfyUI 代码副本，前端用 Gradio，从图像生成扩展到视频、音频、3D 模型等多个生成标签页。原生支持 SD1/SD2/SDXL 之外的十余个模型家族（MOSS-Image、Anima、MiniMax H3、Wan 2.2、Flux2、ACE-Step 等），采样走 ComfyUI 的 sampler/scheduler，部分场景输出与 ComfyUI 逐位一致。资源管理重写后无参数即可用 4GB 显存跑 SDXL、2GB 跑 SD1.5。通过 git clone 后运行启动脚本使用，需 Python 3.11–3.14 与 Git。
+在 Stable Diffusion WebUI（Gradio）之上的平台，为开发与推理提速、优化资源管理；后端采用 ComfyUI（comfy/ 目录按 upstream 提交同步并以补丁序列跟踪本地修改）。除 SD1/SD2/SDXL 外原生支持多组模型家族，UI 提供 txt2media、Video、Audio、3D、Extras/ControlNet 等标签页。无命令行参数时可运行 SDXL（4GB 显存）与 SD1.5（2GB 显存）；安装需 Python 3.12（支持 3.11–3.15）与 Git，通过脚本启动，可选 uv 加速。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `viral` | AGPL-3.0 |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- ComfyUI 后端 + Gradio 6 前端，覆盖图像、视频、音频、3D 四类生成
-- 原生支持十余个模型家族，含文生视频、文生音乐、Hunyuan3D/TRELLIS.2 3D 生成
-- 重写资源管理：无 cmd flag 时 SDXL 4GB 显存、SD1.5 2GB 显存可运行
-- 多 GPU 控制、CPU offload 与动态 VRAM 分页等显存管理选项
+- 基于 ComfyUI 后端，comfy/ 目录按 upstream 提交同步并用可复现补丁序列跟踪修改
+- 原生支持 SD1/SD2/SDXL 之外的多个模型家族，含文生视频、文生音频、文生 3D 标签页
+- 无 cmd 参数可运行 SDXL 4GB 显存、SD1.5 2GB 显存
+- 多 GPU/卸载控制（CPU offloading、2+ GPU 的 CFG split）
 
 ## 适用场景
 
-- 在一个 WebUI 里用不同模型家族生成图像、视频、音乐和 3D 模型
-- 低显存显卡上运行 SDXL/SD1.5 生成
-- 使用兼容 A1111 hook 的第三方扩展并迁移到 Gradio 6 环境
+- 在浏览器界面中用 SDXL/Flux2 等模型生成与编辑图像
+- 通过 Video/Audio 标签页用 Wan、MiniMax 等家族做文生视频、文生音乐
+- 以 Hunyuan3D/TRELLIS.2 生成 3D 模型并交互预览
+- 在低显存设备上运行扩散模型推理
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` `视频生成` `多模态` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: Stable Diffusion WebUI Forge/reForge is a platform on top of Stable Diffusion WebUI (based on Gradio) to make develo
-> L69: reForge runs on the ComfyUI backend. `comfy/` and `node_helpers.py` are a verbatim copy of ComfyUI at the commit na
-> L79: Besides SD1, SD2 and SDXL checkpoints, reForge generates natively with the model families below. They sample with C
+> L73: reForge runs on the ComfyUI backend. `comfy/` and `node_helpers.py` are synced from ComfyUI at the commit named in 
+> L83: Besides SD1, SD2 and SDXL checkpoints, reForge generates natively with the model families below. They sample with C
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6f7b544fffb2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `3bed05bfd64c` · [字段定义](../../DATASET.md)*

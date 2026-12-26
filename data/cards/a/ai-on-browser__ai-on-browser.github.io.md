@@ -1,6 +1,6 @@
 # ai-on-browser/ai-on-browser.github.io
 
-⭐ 19 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ai-on-browser/ai-on-browser.github.io) · [官网](https://ai-on-browser.github.io/) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ai-on-browser/ai-on-browser.github.io) · [官网](https://ai-on-browser.github.io/) · 个人维护
 
 **面向开发者与学生的纯 JavaScript 机器学习算法教学库**
 

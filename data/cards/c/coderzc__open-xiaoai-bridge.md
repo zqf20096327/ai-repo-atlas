@@ -1,10 +1,10 @@
 # coderzc/open-xiaoai-bridge
 
-⭐ 523 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/coderzc/open-xiaoai-bridge) · 个人维护 · 中文 README
+⭐ 523 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/coderzc/open-xiaoai-bridge) · 个人维护 · 中文 README
 
-**小爱音箱接入多种外部 AI 服务的桥接器**
+**给小爱音箱接入多种外部 AI 服务的桥接器**
 
-Python/Rust 编写的服务端桥接器，将小爱音箱的语音输入转发给可配置的 AI 后端：OpenClaw、小智 AI（xiaozhi-esp32-server）、OpenAI 兼容服务（Hermes、OpenAI、Ollama、LM Studio）、QwenPaw、T3 Code，并将回复经 TTS 播报。支持自定义唤醒词路由到不同后端或 Agent、多轮连续对话、VAD+KWS 前置检测、本地 SherpaASR 或接管小爱原生 ASR 两种输入模式，并提供 HTTP API 远程播放文字/音频与控制音箱。使用前需给音箱刷机并安装 Rust Client 端。
+本项目仅提供服务端，需先在小爱音箱上刷机并安装 Rust Client。桥接器将音箱语音路由到 OpenClaw、小智 AI、OpenAI 兼容服务、QwenPaw、T3 Code 等后端，支持自定义唤醒词路由到不同 Agent、多轮连续对话、本地 VAD+SherpaASR 或接管小爱原生 ASR 两种输入模式，TTS 可选小爱原生、豆包、OpenAI 兼容服务或 MLX-Audio。另提供 HTTP API 远程播放与控制。部署方式为 Docker Compose 或本地编译运行。
 
 ## 筛选速览
 
@@ -16,24 +16,25 @@ Python/Rust 编写的服务端桥接器，将小爱音箱的语音输入转发�
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多后端集成：OpenClaw、小智 AI、OpenAI 兼容服务、QwenPaw、T3 Code，独立开关按需启用
-- 自定义唤醒词路由：不同唤醒词可对应不同 AI 服务或不同 Agent Session
-- 两种 ASR 输入模式：本地 VAD + SherpaASR 离线识别，或接管小爱原生 ASR
+- 自定义唤醒词路由到不同 AI 服务或不同 OpenClaw Agent Session
+- 连续对话支持 local_asr（VAD+SherpaASR）与 xiaoai_asr 两种输入模式
+- TTS provider 可选小爱原生、豆包、OpenAI 兼容服务、MLX-Audio
 - HTTP API 支持远程播放文字/音频、唤醒、打断与状态查询
 
 ## 适用场景
 
-- 让家里的旧小爱音箱接入自建 Agent 或本地模型服务
-- 通过不同唤醒词在一台音箱上切换多个 AI 助手
-- 用 HTTP API 从外部程序远程控制音箱播报文字或音频
+- 让小爱音箱通过语音与 OpenClaw Agent 多轮对话
+- 接入本地 Ollama/LM Studio 等 OpenAI 兼容服务作为音箱后端
+- 通过 HTTP API 远程控制音箱播放文字或音频
+- 用不同唤醒词在一台音箱上切换多个 AI 助手
 
 ## 场景标签
 
-`语音 Agent` `AI 助手` · 领域:对话与助手
+`AI 助手` `语音合成` `语音识别` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a6dcbee838da` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `84c036480aef` · [字段定义](../../DATASET.md)*

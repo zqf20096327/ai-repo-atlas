@@ -1,6 +1,6 @@
 # getcmdr/cmdr
 
-⭐ 305 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/getcmdr/cmdr) · [官网](https://getcmdr.com) · 个人维护
+⭐ 306 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/getcmdr/cmdr) · [官网](https://getcmdr.com) · 个人维护
 
 **macOS 双栏键盘文件管理器，AI 功能完全可选**
 

@@ -1,6 +1,6 @@
 # appleweiping/MOIRAI
 
-⭐ 132 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/appleweiping/MOIRAI) · 个人维护 · 中文 README
+⭐ 132 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/appleweiping/MOIRAI) · 个人维护 · 中文 README
 
 **长篇小说多智能体生成引擎：维护世界状态与视角一致性**
 

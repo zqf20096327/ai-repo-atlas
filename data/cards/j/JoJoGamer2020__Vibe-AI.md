@@ -1,6 +1,6 @@
 # JoJoGamer2020/Vibe-AI
 
-⭐ 12 · HTML · MIT · 推送 2026-07-23 · [GitHub](https://github.com/JoJoGamer2020/Vibe-AI) · [官网](https://jojogamer2020.github.io/Vibe-AI/) · 个人维护
+⭐ 13 · HTML · MIT · 推送 2026-07-23 · [GitHub](https://github.com/JoJoGamer2020/Vibe-AI) · [官网](https://jojogamer2020.github.io/Vibe-AI/) · 个人维护
 
 **单文件网页聊天客户端，连接任意 OpenAI 兼容 API**
 

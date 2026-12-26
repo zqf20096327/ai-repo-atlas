@@ -1,6 +1,6 @@
 # Harry-2546/llm-inference-bench
 
-⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/llm-inference-bench) · 个人维护
+⭐ 13 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Harry-2546/llm-inference-bench) · 个人维护
 
 **多 GPU LLM 推理服务基准测试工具集与方法论**
 

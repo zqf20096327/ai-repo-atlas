@@ -1,6 +1,6 @@
 # openclaw/clawsweeper
 
-⭐ 2,019 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
+⭐ 2,021 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openclaw/clawsweeper) · [官网](https://clawsweeper.bot) · 组织维护
 
 **为 OpenClaw 仓库审查 issue/PR 并给出关闭建议的机器人**
 

@@ -1,6 +1,6 @@
 # makecindy/cindy
 
-⭐ 11,571 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/makecindy/cindy) · [官网](https://cindy.app) · 组织维护 · 中文 README
+⭐ 11,620 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/makecindy/cindy) · [官网](https://cindy.app) · 组织维护 · 中文 README
 
 **开源开箱即用的 AI Agent：电脑与手机协同完成实际任务**
 

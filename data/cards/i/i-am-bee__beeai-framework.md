@@ -1,6 +1,6 @@
 # i-am-bee/beeai-framework
 
-⭐ 3,471 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/i-am-bee/beeai-framework) · [官网](http://framework.beeai.dev) · 组织维护
+⭐ 3,471 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/i-am-bee/beeai-framework) · [官网](http://framework.beeai.dev) · 组织维护
 
 **给开发者用 Python/TypeScript 构建多智能体系统的框架**
 

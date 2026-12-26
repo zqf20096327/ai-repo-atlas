@@ -1,6 +1,6 @@
 # vayungodara/cliproxy-rs
 
-⭐ 104 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
+⭐ 105 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vayungodara/cliproxy-rs) · 个人维护
 
 **为 Codex CLI 与 Claude Code 提供统一本地端点的 API 翻译与密钥故障转移代理**
 

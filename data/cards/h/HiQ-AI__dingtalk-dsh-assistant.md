@@ -1,6 +1,6 @@
 # HiQ-AI/dingtalk-dsh-assistant
 
-⭐ 12 · JavaScript · 推送 2026-11-09 · [GitHub](https://github.com/HiQ-AI/dingtalk-dsh-assistant) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **把钉钉群聊接入 DeepSeek Harness 的数字员工插件**
 

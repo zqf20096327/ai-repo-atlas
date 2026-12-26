@@ -1,6 +1,6 @@
 # openai/procgen
 
-⭐ 1,204 · C++ · MIT · 推送 2026-03-27 · [GitHub](https://github.com/openai/procgen) · [官网](https://openai.com/blog/procgen-benchmark/) · 组织维护
+⭐ 1,203 · C++ · MIT · 推送 2026-03-27 · [GitHub](https://github.com/openai/procgen) · [官网](https://openai.com/blog/procgen-benchmark/) · 组织维护
 
 **16 个程序化生成的强化学习评测环境，衡量 RL 智能体泛化能力**
 

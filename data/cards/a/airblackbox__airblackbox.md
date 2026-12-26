@@ -1,6 +1,6 @@
 # airblackbox/airblackbox
 
-⭐ 25 · Python · Apache-2.0 · 推送 2026-12-12 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 组织维护
+⭐ 25 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/airblackbox/airblackbox) · [官网](https://airblackbox.ai) · 组织维护
 
 **AI Agent 行为审计基础设施：记录、扫描合规、策略执行**
 

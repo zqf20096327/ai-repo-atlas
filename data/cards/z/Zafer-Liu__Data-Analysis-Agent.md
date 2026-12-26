@@ -1,10 +1,10 @@
 # Zafer-Liu/Data-Analysis-Agent
 
-⭐ 2,688 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](https://sage-agent.online/) · 个人维护 · 中文 README
+⭐ 2,691 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Zafer-Liu/Data-Analysis-Agent) · [官网](https://sage-agent.online/) · 个人维护 · 中文 README
 
-**自托管对话式数据分析工作台：自然语言生成可核验 SQL、图表与报告**
+**自托管 AI 数据分析工作台：自然语言生成可验证 SQL、图表与报告**
 
-以 Flask/Web 界面提供的自托管数据分析 Agent（亦名 Sage Agent/智析 Agent）：用户上传 Excel/CSV 或连接 SQLite/MySQL/PostgreSQL/SQL Server 数据库后，用自然语言提问，系统自动生成 SQL、执行查询、从 41 种图表类型中推荐可视化并输出 Excel/Word/PPT 报告；分析过程经 SSE 流式展示。支持离群值处理、K-Means、决策树等统计分析与 MCP 工具扩展、知识库输入、子 Agent 委派（A2A 1.0）。提供 Windows 安装包、ZIP、一键安装脚本与源码克隆四种安装方式，需 Python 3.10+，使用自配的 OpenAI 兼容模型 API。
+自托管的对话式数据分析工作台（Sage Agent），面向不写 SQL 的业务用户：上传 Excel/CSV 或连接 SQLite/MySQL/PostgreSQL/SQL Server 数据库，以自然语言提问后自动生成 SQL、执行查询、推荐图表并总结分析；支持 41 种图表、统计与聚类建模、时间序列预测，可导出 Excel/Word/PPT 报告。模型经 OpenAI 兼容 API 接入（DeepSeek/OpenAI/AtlasCloud 等），支持本地 MCP 服务器扩展、知识库输入与子代理（A2A）调度。README 自报 BIRD Mini-Dev 79.0% 执行准确率，并注明为自报结果而非官方排名。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 自然语言转 SQL，自动推荐 41 种图表类型并生成分析总结
-- 导出 Excel/Word/PPT 报告，支持 13 个斜杠命令控制分析流程
-- 多数据源：Excel/CSV 文件与四种 SQL 数据库，MCP 服务器扩展
-- 自报 BIRD Mini-Dev 79.0% 执行准确率（self-reported，非官方排名）
+- 自然语言到可验证 SQL 的完整分析链路，过程经 SSE 实时流式展示
+- 41 种图表类型（6 大类）自动推荐，支持 Excel/Word/PPT 导出
+- 支持 OpenAI 兼容 API 与本地兼容服务，自定义 base_url/model/api_key
+- MCP 工具扩展、业务知识库输入与 A2A 1.0 子代理调用
 
 ## 适用场景
 
-- 上传业务 Excel/CSV 用自然语言做销售趋势与区域分析
-- 连接公司 SQL 数据库生成图表和 Word/PPT 分析报告
-- 对数据做 K-Means、决策树等统计建模并可视化结果
-- 接入 MCP 工具和业务知识库扩展分析能力
+- 用日常语言查询公司销售数据并生成趋势图表
+- 连接 MySQL/PostgreSQL 数据库做区域利润等业务分析
+- 把分析结果一键导出成 Word/PPT 汇报材料
+- 通过 slash 命令做缺失值填补、异常值处理等统计操作
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7:  Sage Agent (智析 Agent, also published as Data Analysis Agent ) is a self-hosted conversational workspace for busines
-> L114: No SQL required — just type in plain language:
-> L134: - **Databases**: SQLite, MySQL, PostgreSQL, SQL Server
+> L49: |**Ask in plain language**|Turn a business question into SQL, a chart, and an explanation.|
+> L53: |**Choose your model**|Connect OpenAI-compatible APIs or discover compatible local services.|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6efc1f729c5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `48d2cbb8cd13` · [字段定义](../../DATASET.md)*

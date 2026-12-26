@@ -1,6 +1,6 @@
 # Xenolphthalein/toolbox-for-firefly-iii
 
-⭐ 28 · TypeScript · Unlicense · 推送 2026-04-04 · [GitHub](https://github.com/Xenolphthalein/toolbox-for-firefly-iii) · 个人维护
+⭐ 29 · TypeScript · Unlicense · 推送 2026-04-04 · [GitHub](https://github.com/Xenolphthalein/toolbox-for-firefly-iii) · 个人维护
 
 **Firefly III 交易管理工具箱：去重、订阅分析、AI 分类与银行导入**
 

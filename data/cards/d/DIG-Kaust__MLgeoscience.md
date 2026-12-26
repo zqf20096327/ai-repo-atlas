@@ -1,6 +1,6 @@
 # DIG-Kaust/MLgeoscience
 
-⭐ 100 · Jupyter Notebook · 推送 2025-12-30 · [GitHub](https://github.com/DIG-Kaust/MLgeoscience) · [官网](https://dig-kaust.github.io/MLgeoscience/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **KAUST 地球科学机器学习课程的教案与实验材料**
 

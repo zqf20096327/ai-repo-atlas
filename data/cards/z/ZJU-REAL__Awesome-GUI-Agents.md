@@ -1,10 +1,10 @@
 # ZJU-REAL/Awesome-GUI-Agents
 
-⭐ 475 · 推送 2026-12-24 · [GitHub](https://github.com/ZJU-REAL/Awesome-GUI-Agents) · [官网](https://arxiv.org/abs/2504.13865) · 组织维护 · 中文 README
+⭐ 475 · 推送 2026-12-26 · [GitHub](https://github.com/ZJU-REAL/Awesome-GUI-Agents) · [官网](https://arxiv.org/abs/2504.13865) · 组织维护 · 中文 README
 
-**面向 GUI Agents 研究者的论文与资源策展清单**
+**GUI Agent 研究资源的策展清单：论文、基准与模型汇总**
 
-由浙江大学 REAL 团队维护的 GUI Agents 资源策展清单，按感知、探索、规划、交互四模块组织领域知识。内容涵盖技术报告、计算机使用 Agent、在线强化学习、记忆机制、GUI Grounding 基准、世界模型等主题的论文列表，并提供每周论文汇总，同时跟踪 AAAI/ICLR 等会议收录的 GUI Agent 论文分析。仓库还开源了 ClawGUI 训练评估框架与 GUI-G2 等模型，附投稿征集与 PR 更新渠道。
+浙江大学团队维护的 GUI Agents 领域资源列表：按技术报告、Computer-use Agents、奖励模型、世界模型、在线 RL、记忆、导航/Grounding 基准、数据自动采集等主题分类收录论文条目，并维护每周论文更新栏目与 AAAI/ICLR 2026 收录论文摘要。配套提出感知-探索-规划-交互四模块分类框架，同时发布团队自研的 ClawGUI 训练评测框架与 GUI-G2、UI-S1 等论文及模型权重。仓库本身为文献与基准索引，不含可运行的安装流程。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 按四模块框架与多主题组织的 GUI Agents 论文列表
-- 每周更新的论文汇总与顶会（AAAI/ICLR）收录分析
-- 收录数据集与基准专章，按时间顺序排列
-- 开源 ClawGUI 框架与 GUI-G2 模型权重
+- 按世界模型、记忆、在线 RL、Grounding 基准等主题分类的论文清单
+- 每周更新的 GUI Agent 论文栏目与会议收录摘要
+- GUI Agents 四模块分类框架（感知/探索/规划/交互）
+- 附团队开源模型（GUI-G2-3B/7B）与 ClawGUI 框架链接
 
 ## 适用场景
 
-- 调研 GUI Agent 领域的研究进展与论文
-- 为 GUI Agent 研究寻找基准与数据集
-- 跟踪顶会新收录的 GUI 相关论文
+- 跟踪 GUI Agent 方向的最新论文与基准进展
+- 为 GUI 自动化研究查找数据集与评测基准
+- 调研 computer-use/mobile agent 的技术路线
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`科研工具` `精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a7949d411861` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2bd2306e38f5` · [字段定义](../../DATASET.md)*

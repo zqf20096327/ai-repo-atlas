@@ -1,6 +1,6 @@
 # darfaz/clawmoat
 
-⭐ 46 · JavaScript · MIT · 推送 2026-08-17 · [GitHub](https://github.com/darfaz/clawmoat) · [官网](https://clawmoat.com) · 个人维护
+⭐ 46 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/darfaz/clawmoat) · [官网](https://clawmoat.com) · 个人维护
 
 **开源 agent 防火墙：拦截桌面 AI agent 的注入、泄密与危险工具调用**
 

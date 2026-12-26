@@ -1,10 +1,10 @@
 # irsdl/webhacklist
 
-⭐ 933 · Python · MIT · 推送 2026-12-13 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
+⭐ 933 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/irsdl/webhacklist) · [官网](https://webhacklist.com/) · 个人维护
 
-**为安全研究者保存 2006 年以来 web hacking Top 10 研究的存档**
+**为安全研究者保存 2006 年以来 Web 黑客十大技术研究档案**
 
-独立维护的 web hacking 研究存档库：收录 2006 年以来 PortSwigger 官方 Top 10 Web Hacking Techniques 的全部提名与获奖条目，外加官方轮次之外补充发现的研究，共 1,783 条记录覆盖 19 个年份集合。以每年一个 Markdown 文件组织，保留 PDF 快照、原文链接、作者署名、英文翻译，并通过 Wayback Machine 恢复失效页面；AI 辅助搜集的条目单独存放、明确标注且不参与排名。可克隆仓库离线检索，另有在线站点。
+独立维护的 Web 黑客研究存档：完整收录 2006 年以来官方 Top 10 Web Hacking Techniques 的全部提名与获奖条目（1,136 条原始记录），并补充 647 条官方轮次之外的研究，共 19 个年度合集、1,783 条记录。每年一个 Markdown 文件按获奖排序组织，另以可复现工具生成 PDF 快照、保留原文链接与英文翻译，通过 Wayback Machine 恢复失效页面。AI 辅助收集的临时条目单独存放、不参与排名；网站 webhacklist.com 在线提供按年浏览与检索。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 1,783 条记录覆盖 19 个年份集合，含官方提名、获奖与利益冲突排除条目
-- 每年一个 Markdown 文件，含排名标注的 Top 10 区块与未排名其他提名
-- PDF 快照由 tools/capture_pdf.py 生成并记录来源元数据
-- AI 辅助搜集的初步条目独立存放于 <year>-ai.md，不与官方名单混合
+- 19 个年度合集共 1,783 条记录，覆盖 2006–2025 全部官方提名与获奖
+- PDF 快照由 headless Chrome 工具生成并记录来源、HTTP 状态等出处信息
+- AI 辅助收集的条目单独标注、不排名、不混入官方名单
+- git clone 后可离线检索全部 Markdown 与 PDF 存档
 
 ## 适用场景
 
-- 按年份浏览或检索历年 web hacking 技术研究与获奖条目
-- 克隆仓库后在本地离线查阅保存的研究文章与 PDF
-- 为失效的研究文章与公告页找回存档副本与原始链接
+- 按年份浏览历年 Top 10 Web 黑客技术的获奖与提名研究
+- 查阅已下线或失效的研究文章的存档副本与英文翻译
+- 检索某项技术（如 SSRF、请求走私）的历史研究脉络
+- 在本地离线检索安全研究资料
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`网络安全` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L10: **WebHackList — Web hacking research lists and archive. An independent archive of web hacking research — all offici
-> L40: WebHackList's role is **preservation, accessibility and discovery**, alongside
 > L55: - **One Markdown file per annual collection**, including the combined **2016/17**
+> L172: A further **477** AI-collected leads for 2026 sit in `2026-ai.md`, unranked,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `37c978569381` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ad6b68c00aab` · [字段定义](../../DATASET.md)*

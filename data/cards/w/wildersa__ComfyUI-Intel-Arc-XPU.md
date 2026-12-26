@@ -1,6 +1,6 @@
 # wildersa/ComfyUI-Intel-Arc-XPU
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wildersa/ComfyUI-Intel-Arc-XPU) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/wildersa/ComfyUI-Intel-Arc-XPU) · 个人维护
 
 **给 ComfyUI 用户提供 Intel Arc GPU 加速与显存管理的扩展**
 

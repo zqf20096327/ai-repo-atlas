@@ -1,6 +1,6 @@
 # gvbytes/BlueSki
 
-⭐ 42 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
+⭐ 44 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gvbytes/BlueSki) · [官网](https://blueski.gvbytes.com) · 个人维护
 
 **macOS/Windows 原生语音桌面助手，经 LLM 驱动电脑操作**
 

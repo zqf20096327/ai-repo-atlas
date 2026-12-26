@@ -1,6 +1,6 @@
 # PavelDemyanenko/nexile-interior-ai
 
-⭐ 16 · Java · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/PavelDemyanenko/nexile-interior-ai) · 个人维护
+⭐ 17 · Java · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/PavelDemyanenko/nexile-interior-ai) · 个人维护
 
 **自托管 AI 室内设计应用：重绘房间照片并返回可购买商品**
 

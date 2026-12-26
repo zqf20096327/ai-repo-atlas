@@ -1,6 +1,6 @@
 # tonghaoch/copilot-proxy-go
 
-⭐ 22 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tonghaoch/copilot-proxy-go) · 个人维护
+⭐ 23 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tonghaoch/copilot-proxy-go) · 个人维护
 
 **把 GitHub Copilot 订阅转成本地 OpenAI/Anthropic 兼容 API 的代理**
 

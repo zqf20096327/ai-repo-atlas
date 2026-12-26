@@ -1,6 +1,6 @@
 # callstackincubator/ai
 
-⭐ 1,460 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/callstackincubator/ai) · [官网](https://react-native-ai.dev) · 组织维护
+⭐ 1,461 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/callstackincubator/ai) · [官网](https://react-native-ai.dev) · 组织维护
 
 **React Native 端侧 LLM 运行库，兼容 Vercel AI SDK**
 

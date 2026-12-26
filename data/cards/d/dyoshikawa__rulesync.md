@@ -1,6 +1,6 @@
 # dyoshikawa/rulesync
 
-⭐ 1,770 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
+⭐ 1,775 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dyoshikawa/rulesync) · [官网](http://rulesync.dyoshikawa.com/) · 个人维护
 
 **为多种 AI 编码工具统一生成配置文件的 Node.js CLI**
 

@@ -1,6 +1,6 @@
 # nagisanzenin/nagi-quant
 
-⭐ 5 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 个人维护
+⭐ 7 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/nagisanzenin/nagi-quant) · [官网](https://huggingface.co/nagisanzeninz/Muse-Glimmer-1.5-30B-Nagi-GGUF) · 个人维护
 
 **面向 llama.cpp 的 2-bit GGUF 量化编译器，附 Lean 4 形式化证明**
 

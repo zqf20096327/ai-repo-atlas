@@ -1,6 +1,6 @@
 # LocalMaxxer/LocalMaxxer
 
-⭐ 216 · Rust · MIT · 推送 2026-12-22 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
+⭐ 279 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LocalMaxxer/LocalMaxxer) · [官网](https://LocalMaxxer.org) · 个人维护
 
 **在 8 GB GPU 上本地离线运行 Qwen 4 的聊天与生成桌面应用**
 

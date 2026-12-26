@@ -1,6 +1,6 @@
 # JuneYaooo/open-medical
 
-⭐ 23 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JuneYaooo/open-medical) · 个人维护 · 中文 README
+⭐ 22 · JavaScript · MIT · 推送 2026-12-16 · [GitHub](https://github.com/JuneYaooo/open-medical) · 个人维护 · 中文 README
 
 **面向医生的本地优先开源桌面 Agent：患者、知识与文书一体化**
 

@@ -1,6 +1,6 @@
 # paiml/practical-mlops-book
 
-⭐ 992 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
+⭐ 991 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/paiml/practical-mlops-book) · [官网](https://www.coursera.org/learn/machine-learning-with-databricks-and-mlflow?utm_source=github&utm_medium=repo_website&utm_campaign=funnel_2026q4&utm_content=practical-mlops-book) · 组织维护
 
 **O'Reilly《Practical MLOps》图书配套代码示例集**
 

@@ -1,6 +1,6 @@
 # RustXNG/RustXNG
 
-⭐ 1,710 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
+⭐ 1,734 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/RustXNG/RustXNG) · [官网](https://xng.sahen.site/) · 个人维护
 
 **面向 AI agent 的自托管元搜索与网页抽取服务器**
 

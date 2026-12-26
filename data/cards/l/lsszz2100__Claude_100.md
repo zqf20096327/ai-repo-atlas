@@ -1,6 +1,6 @@
 # lsszz2100/Claude_100
 
-⭐ 68 · PowerShell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lsszz2100/Claude_100) · 个人维护
+⭐ 68 · PowerShell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsszz2100/Claude_100) · 个人维护
 
 **面向韩语学习者的 Claude 与 Claude Code 从入门到进阶教程书稿**
 

@@ -1,6 +1,6 @@
 # mgoltzsche/ai-assistant-vui
 
-⭐ 12 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/mgoltzsche/ai-assistant-vui) · 个人维护
+⭐ 12 · Go · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/mgoltzsche/ai-assistant-vui) · 个人维护
 
 **本地化语音 AI 助手界面：通过对话与可调用工具的 agent 交互**
 

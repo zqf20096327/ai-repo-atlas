@@ -1,6 +1,6 @@
 # infomity/jscipy
 
-⭐ 26 · Java · MIT · 推送 2026-11-06 · [GitHub](https://github.com/infomity/jscipy) · [官网](https://infomity.github.io/jscipy/) · 个人维护
+⭐ 27 · Java · MIT · 推送 2026-11-06 · [GitHub](https://github.com/infomity/jscipy) · [官网](https://infomity.github.io/jscipy/) · 个人维护
 
 **面向 JVM 与 Android 的 Java 科学计算/信号处理库**
 

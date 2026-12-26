@@ -1,6 +1,6 @@
 # phil-haderer/pxc
 
-⭐ 327 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
+⭐ 330 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/phil-haderer/pxc) · 个人维护
 
 **为 PhotoCraft 提供本地 ComfyUI 生成式 AI 图像功能的伴随应用**
 

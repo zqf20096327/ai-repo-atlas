@@ -1,6 +1,6 @@
 # exYze/rift
 
-⭐ 14 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/exYze/rift) · 个人维护
+⭐ 14 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/exYze/rift) · 个人维护
 
 **为本地模型打造的 Rust 终端编码 agent，单二进制无 Node/Python**
 

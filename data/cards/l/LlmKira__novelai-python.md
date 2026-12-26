@@ -1,6 +1,6 @@
 # LlmKira/novelai-python
 
-⭐ 54 · Python · Apache-2.0 · 推送 2026-12-20 · [GitHub](https://github.com/LlmKira/novelai-python) · [官网](https://novelai.net) · 个人维护
+⭐ 54 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/LlmKira/novelai-python) · [官网](https://novelai.net) · 个人维护
 
 **访问 NovelAI API 的 Python SDK：生成图片/文本**
 

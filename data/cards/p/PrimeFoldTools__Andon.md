@@ -1,6 +1,6 @@
 # PrimeFoldTools/Andon
 
-⭐ 173 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
+⭐ 173 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PrimeFoldTools/Andon) · [官网](https://primefold.tools) · 个人维护
 
 **给 AI 编码代理加装防伪'done'钩子的精益质量工具包**
 

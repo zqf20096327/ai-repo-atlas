@@ -1,10 +1,10 @@
 # PenglongHuang/chinese-novelist-skill
 
-⭐ 6,730 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
+⭐ 6,755 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/PenglongHuang/chinese-novelist-skill) · 个人维护 · 中文 README
 
-**为 Agent 提供从零生成完整中文小说的技能包**
+**AI 写长篇中文小说的 agent 技能：三层问答+续写+校验**
 
-以 Claude Code Skill 形式分发的中文长篇小说创作技能：通过三层递进式问答收集题材与文风偏好，生成大纲后逐章创作 10-50 章并自动校验字数与修复。内置偏好记忆实现跨项目复用、中断续写、串行/子Agent并行/Agent Teams 三种写作模式，并附带本地只读书房查看进度与审读报告。README 附流程文档与章节、悬念钩子、人物塑造等写作指南参考资料。适配 Claude Code、Codex CLI、Cursor 等主流 Agent Harness。
+一个面向各类 Agent Harness 的 Skill 包：安装后以自然语言触发，通过三层递进式问答收集题材、视角与文风偏好，生成大纲并逐章写作 10-50 章中文小说，含偏好记忆（user-preferences.json 跨项目共享）、中断续写检测、串行/子 Agent 并行/Agent Teams 三种写作模式，以及逐章连贯性审读与字数校验修复脚本。附带本地'小说书房'界面浏览书架、进度与正文，随文件变动刷新。README 给出 npx 安装命令，列出十余个可直接安装的 agent 客户端。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 三层递进式问答与偏好记忆系统，支持中断续写
-- 三种写作模式：串行 / 子Agent并行 / Agent Teams
-- 逐章审读连贯性，脚本检查字数并自动修复
-- 本地只读书房实时展示书架、进度与审读报告
+- 三层递进式问答收集题材/视角/文风偏好，支持快速跳过与随机生成
+- 偏好记忆跨项目保存，中断后自动检测断点续写
+- 串行 / 子Agent并行 / Agent Teams 三种写作模式
+- 脚本校验字数与全书机械比对（节奏突变、人物断档、口头禅）
 
 ## 适用场景
 
-- 让 AI 从零写一部 10-50 章的完整中文小说
-- 长篇网文连载时保持章节衔接与悬念钩子
-- 复用个人题材与文风偏好减少重复问答
-- 在本地书房浏览创作进度与正文
+- 从零生成 10-50 章的完整中文小说或长篇网文连载
+- 让 agent 记住我的写作偏好，减少重复问答
+- 用本地书房界面审读章节进度与全书体检报告
 
 ## 场景标签
 
@@ -38,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L16: 脑子里有个故事，却总卡在“然后呢”？先定人物和大纲，再逐章写到完稿。面向 Coding Agent、Personal Agent 等各类 Agent：
-> L28: 安装 Skill：`npx skills add PenglongHuang/chinese-novelist-skill`
+> L3: ### 让 AI 为你写一部完整的中文小说
 > L32: > **支持当下主流 Agent Harness**：Claude Code、Codex CLI、Gemini CLI、Cursor、Windsurf、Trae、CodeBuddy、Qwen Code、iFlow CLI、Aide
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `f78df306ec57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1cc21cffb0b5` · [字段定义](../../DATASET.md)*

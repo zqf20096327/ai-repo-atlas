@@ -1,6 +1,6 @@
 # hongfaqiu/rokbot
 
-⭐ 357 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
+⭐ 368 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/hongfaqiu/rokbot) · [官网](https://rokbot.cosfoc.com) · 组织维护 · 中文 README
 
 **自托管多 Bot AI 工作空间，六端客户端接入多模型**
 

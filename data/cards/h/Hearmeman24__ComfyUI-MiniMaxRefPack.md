@@ -1,6 +1,6 @@
 # Hearmeman24/ComfyUI-MiniMaxRefPack
 
-⭐ 49 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) · [官网](https://hearmemanai.com/runpod-templates/minimax-h3/) · 个人维护
 
 **ComfyUI 节点包：管理 MiniMax H3 参考素材并自动写提示词**
 

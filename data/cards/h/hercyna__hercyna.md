@@ -1,6 +1,6 @@
 # hercyna/hercyna
 
-⭐ 50 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
+⭐ 55 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/hercyna/hercyna) · [官网](https://hercyna.org) · 个人维护
 
 **以代理行动结果为依据的 agent 记忆产品评测基准**
 

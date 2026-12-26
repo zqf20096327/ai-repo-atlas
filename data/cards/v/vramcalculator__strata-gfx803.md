@@ -1,6 +1,6 @@
 # vramcalculator/strata-gfx803
 
-⭐ 26 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
+⭐ 29 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vramcalculator/strata-gfx803) · [官网](https://vramcalculator.com/qwen-4-35b-rx-580-8gb/) · 个人维护
 
 **在 AMD RX 580 等 Polaris 显卡上运行 Strata MoE 推理引擎的补丁与脚本集**
 

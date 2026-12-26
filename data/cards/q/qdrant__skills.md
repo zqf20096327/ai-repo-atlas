@@ -1,6 +1,6 @@
 # qdrant/skills
 
-⭐ 276 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/qdrant/skills) · [官网](https://skills.qdrant.tech) · 组织维护
+⭐ 277 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/qdrant/skills) · [官网](https://skills.qdrant.tech) · 组织维护
 
 **为编码 agent 提供 Qdrant 向量检索工程知识的技能集**
 

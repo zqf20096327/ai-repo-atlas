@@ -1,6 +1,6 @@
 # b-editor/beutl
 
-⭐ 1,265 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护
+⭐ 1,265 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/b-editor/beutl) · [官网](https://beutl.beditor.net) · 个人维护
 
 **人类与 AI agent 共同编辑同一时间线的视频合成软件**
 

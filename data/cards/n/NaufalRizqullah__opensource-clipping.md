@@ -1,10 +1,10 @@
 # NaufalRizqullah/opensource-clipping
 
-⭐ 675 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
+⭐ 677 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/NaufalRizqullah/opensource-clipping) · [官网](https://naufalrizqullah.github.io/opensource-clipping/) · 个人维护
 
-**给创作者和播客主：把长视频自动剪成带字幕的短视频**
+**把长视频/播客自动切成带字幕特效的短视频片段的工具**
 
-基于 Python 的自动化视频剪辑流水线：读取 YouTube 等来源的长视频，用 Faster-Whisper 做词级转录，由 LLM 后端（默认 Gemini，可切换本地 llama.cpp Qwen3、自托管 vLLM、NVIDIA NIM 或 LiteLLM）挑选高光片段并生成元数据，配合 MediaPipe 人脸追踪自动取景、卡拉OK式 .ASS 字幕、Pexels B-roll、BGM 与自动缩略图，并通过 Pyannote 做说话人分离以支持播客分屏/镜头切换。支持自动上传 YouTube 与 Facebook Reels。可通过 Google Colab/Kaggle notebook、GitHub Pages 网页 Studio、托管 HTTP API 或 Python wheel 使用。
+端到端视频自动剪辑流水线：下载 YouTube 源视频后，用 Faster-Whisper 做词级转录，Gemini/NVIDIA NIM/vLLM/LiteLLM 分析转录文本挑选高光片段并生成元数据，MediaPipe 做人脸跟踪构图，Pyannote 做说话人分离支持播客分屏/切镜头，经 FFmpeg 渲染卡拉OK字幕、B-Roll、BGM 与缩略图，并可选自动上传 YouTube/Facebook。提供 Colab/Kaggle 笔记本、浏览器端 Web Studio 与 Python API 三种使用方式；Kaggle vLLM 预设标注为实验性且验证未完成。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Faster-Whisper 词级转录 + LLM 选择最多 30 个不重叠高光片段
-- MediaPipe BlazeFace 人脸追踪自动取景与卡拉OK逐词字幕
-- Pyannote 说话人分离支持播客分屏与镜头自动切换
-- 浏览器 Studio（GitHub Pages）连接 Kaggle/Colab GPU 后端，无需本地环境
+- Faster-Whisper 词级转录 + LLM 高光挑选与元数据生成
+- Pyannote 说话人分离驱动的播客分屏与镜头切换
+- MediaPipe BlazeFace 人脸跟踪自动构图
+- Web Studio 浏览器界面连接 Kaggle/Colab 后端
 
 ## 适用场景
 
-- 把播客长视频自动切成竖屏短视频并定时发布到 YouTube/Facebook
-- 无本地 GPU 时通过 Colab/Kaggle 运行剪辑流水线
-- 为播客生成说话人分屏或自动跟拍镜头的画面
-- 在自己的应用中通过 Python API 调用剪辑引擎
+- 把长视频自动切成适合短视频平台的竖屏片段
+- 给播客生成自动分屏与说话人切换的剪辑
+- 批量生成带高亮字幕和缩略图的宣传片头
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
+> L43: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (multilingual medium)|
+> L44: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
 > L6:  Turn long-form videos into cinematic short clips with AI-powered highlights, karaoke subtitles, and auto-thumbnails
-> L47: |**AI Transcriber**|Word-level transcription using **Faster-Whisper** (multilingual medium)|
-> L48: |**AI Content Curator**|Analyzes video transcripts, selects highlights, and generates metadata using Google Gemini,
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `48d3d119caa9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ba7158daff51` · [字段定义](../../DATASET.md)*

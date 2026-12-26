@@ -1,6 +1,6 @@
 # studie-tech/GameAsset-Tex-4B
 
-⭐ 18 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/studie-tech/GameAsset-Tex-4B) · [官网](https://www.gameasset.dev) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/studie-tech/GameAsset-Tex-4B) · [官网](https://www.gameasset.dev) · 组织维护
 
 **给游戏开发者用的 2K 3D 网格贴图模型权重与 ComfyUI 节点包**
 

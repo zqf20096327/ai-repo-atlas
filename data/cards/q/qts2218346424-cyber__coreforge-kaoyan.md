@@ -1,6 +1,6 @@
 # qts2218346424-cyber/coreforge-kaoyan
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-kaoyan) · [官网](https://claudexxb.online) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/qts2218346424-cyber/coreforge-kaoyan) · [官网](https://claudexxb.online) · 个人维护 · 中文 README
 
 **开源免费考研 408/高数/英语/政治错题本与本地 AI 伴学工作台**
 

@@ -1,6 +1,6 @@
 # agent-sh/agnix
 
-⭐ 531 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
+⭐ 532 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agent-sh/agnix) · 组织维护
 
 **为 AI 编码助手配置文件提供 lint 校验与自动修复的工具**
 

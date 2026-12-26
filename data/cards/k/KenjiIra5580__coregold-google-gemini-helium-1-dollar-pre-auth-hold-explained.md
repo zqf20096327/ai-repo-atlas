@@ -1,6 +1,6 @@
 # KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained
 
-⭐ 13 · 推送 2026-12-23 · [GitHub](https://github.com/KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 14 · 推送 2026-12-23 · [GitHub](https://github.com/KenjiIra5580/coregold-google-gemini-helium-1-dollar-pre-auth-hold-explained) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **讲解 Google 绑卡 $1 预授权冻结原理的教程**
 

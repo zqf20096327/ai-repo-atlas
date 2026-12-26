@@ -1,6 +1,6 @@
 # RayXBuilds/Deep-Learning-Papers-Reading-Roadmap
 
-⭐ 347 · Python · 推送 2026-12-24 · [GitHub](https://github.com/RayXBuilds/Deep-Learning-Papers-Reading-Roadmap) · 组织维护 · 中文 README
+⭐ 346 · Python · 推送 2026-12-24 · [GitHub](https://github.com/RayXBuilds/Deep-Learning-Papers-Reading-Roadmap) · 组织维护 · 中文 README
 
 **深度学习经典论文中文精读与阅读路线图，含 CPU 可跑实验**
 

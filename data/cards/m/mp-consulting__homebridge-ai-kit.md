@@ -1,6 +1,6 @@
 # mp-consulting/homebridge-ai-kit
 
-⭐ 14 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/mp-consulting/homebridge-ai-kit) · 组织维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mp-consulting/homebridge-ai-kit) · 组织维护
 
 **让 AI 助手通过 MCP 控制与管理 Homebridge 智能家居的工具包**
 

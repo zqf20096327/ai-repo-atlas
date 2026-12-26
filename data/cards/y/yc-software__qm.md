@@ -1,10 +1,10 @@
 # yc-software/qm
 
-⭐ 16,714 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
+⭐ 16,717 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yc-software/qm) · [官网](https://labs.ycombinator.com/qm) · 组织维护
 
-**团队在 Slack/Web 中运行自托管多用户 agent 的 harness**
+**团队在 Slack/Web 中自托管常驻 agent 的运行框架**
 
-QM 是面向团队的多用户 agent harness：成员在 Slack 或 Web 应用中向 agent 发消息执行代码、查询连接工具、发布内部 Web 应用、运行定时与 webhook 触发任务。核心机制为每个个人/频道/共享会话/bot 拥有隔离 scope（记忆、文件、权限、cron、按需沙箱），Postgres 保存会话与状态，模型调用走用户自有 API key，可部署在自有云（Docker/AWS/Render/Fly）。提供三级安全姿态（Strict/Auto/Dangerous）、命令审批与内容筛查。README 声明其为早期实验软件，隔离与审批属于纵深防御而非硬性多租户边界。
+QM 是面向团队的多用户 agent harness：成员在 Slack 或 Web 应用中给 agent 发消息，让其执行沙箱内命令、调用连接工具、发布内部 Web 应用及运行定时/webhook 任务。每个人员、频道与 bot 拥有隔离作用域（记忆、文件、权限、crons、按需沙箱），Postgres 保存会话与状态，核心以 TypeScript 运行在 Node/Fastify 上，经 Pi 多 provider 循环调用模型。支持 Docker 本地部署及 AWS/Render/Fly.io 目标，提供 strict/auto/dangerous 三级安全姿态与命令审批、内容筛查。README 声明其为早期实验性软件。
 
 ## 筛选速览
 
@@ -26,26 +26,27 @@ QM 是面向团队的多用户 agent harness：成员在 Slack 或 Web 应用中
 
 ## 能力要点
 
-- 每个 scope 独立的记忆、文件、权限、cron 与按需沙箱
-- 通过 Pi multi-provider agent loop 接入多种模型提供商
-- 三级安全姿态：工具调用人工审批、命令策略与内容筛查
-- 支持 Slack 与 Web 双入口，身份与记录跨端同步
+- Slack 与 Web 双入口，身份/记录/设置跨端同步
+- 每作用域隔离的内存、文件、权限与按需 Docker 沙箱
+- 通过 MCP 或可选 Composio 接入外部服务，技能按 grant 共享
+- 三级安全姿态、命令审批与内容筛查（off/observe/enforce）
 
 ## 适用场景
 
-- 团队在 Slack 中让 agent 代跑代码、测试与 PR 操作
-- 自托管、用自有模型 key 运行常驻团队 agent
-- 定时任务与 webhook 触发的后台自动化（收件箱分诊等）
-- 让 agent 构建并发布限定访问范围的内部 Web 应用
+- 团队在 Slack 里让 agent 跑仓库测试、处理 PR 与频道更新
+- 自托管常驻 agent，使用自己的模型 key 与基础设施
+- 为内部人员构建并发布定制 Web 小工具
+- 用 crons/webhook 让 agent 在无人值守时做收件箱分诊
 
 ## 场景标签
 
-`AI 助手` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **A multiplayer agent harness for teams in Slack and on the web.**
-> L4: Self-host always-on agents in your own cloud, with your own model keys.
+> L13: Teammates message QM in Slack or the web app to run code, query connected tools, publish internal web apps, and aut
+> L80: Every turn runs through a headless core backed by Postgres (sessions, memory, run queue, and durable state). Core r
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `11fe5a4646ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e0e9c022eef7` · [字段定义](../../DATASET.md)*

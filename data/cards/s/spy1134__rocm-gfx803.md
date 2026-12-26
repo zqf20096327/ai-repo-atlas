@@ -1,6 +1,6 @@
 # spy1134/rocm-gfx803
 
-⭐ 11 · LLVM · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/spy1134/rocm-gfx803) · 个人维护
+⭐ 12 · LLVM · NOASSERTION · 推送 2026-12-22 · [GitHub](https://github.com/spy1134/rocm-gfx803) · 个人维护
 
 **让 AMD Polaris (gfx803) 老卡运行 ROCm 10.2 与 LLM 的修复镜像栈**
 

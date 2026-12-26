@@ -1,6 +1,6 @@
 # ihsan-ramadhan/freepi-bridge
 
-⭐ 45 · Rust · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ihsan-ramadhan/freepi-bridge) · 个人维护
+⭐ 45 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/ihsan-ramadhan/freepi-bridge) · 个人维护
 
 **把 FreePi 账户封装为 OpenAI 兼容 HTTP API 的本地代理**
 

@@ -1,6 +1,6 @@
 # k1ln/VibePlugin
 
-⭐ 12 · HTML · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
+⭐ 12 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/k1ln/VibePlugin) · [官网](https://k1ln.github.io/VibePlugin/) · 个人维护
 
 **让音乐人用一句话提示词生成可用 VST3 插件的工具**
 
@@ -11,7 +11,7 @@ VibePlugin 提供两个 VST3 插件（效果器 FX 与合成器 Synth），本�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

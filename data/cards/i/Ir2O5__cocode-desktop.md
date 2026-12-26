@@ -1,6 +1,6 @@
 # Ir2O5/cocode-desktop
 
-⭐ 5 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Ir2O5/cocode-desktop) · [官网](https://cocode.one) · 组织维护 · 中文 README
+⭐ 6 · JavaScript · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/Ir2O5/cocode-desktop) · [官网](https://cocode.one) · 组织维护 · 中文 README
 
 **多引擎桌面 AI Agent 客户端，统一管理 Codex/Claude/Gemini 会话**
 

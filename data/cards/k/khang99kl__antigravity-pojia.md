@@ -1,6 +1,6 @@
 # khang99kl/antigravity-pojia
 
-⭐ 219 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
+⭐ 223 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/khang99kl/antigravity-pojia) · [官网](https://khang99kl.github.io/antigravity-pojia/) · 个人维护 · 中文 README
 
 **为 Antigravity 用户一键管理越狱提示词预设与钩子配置**
 

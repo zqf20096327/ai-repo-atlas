@@ -1,6 +1,6 @@
 # hanlulong/econ-paper-review-skill
 
-⭐ 48 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
+⭐ 48 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/econ-paper-review-skill) · [官网](https://openecon.ai) · 个人维护 · 中文 README
 
 **给经济学论文生成审稿式评审报告与修改计划的 Agent Skill**
 

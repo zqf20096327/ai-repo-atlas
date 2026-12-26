@@ -1,10 +1,10 @@
 # tianma-if/edgeever
 
-⭐ 4,661 · TypeScript · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
+⭐ 4,684 · TypeScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/tianma-if/edgeever) · [官网](https://edgeever.org) · 个人维护 · 中文 README
 
-**AI 原生笔记与个人知识库，Notion/Obsidian 等的自托管替代**
+**AI 原生个人知识库笔记应用，可自托管**
 
-开源三栏式笔记与知识库工作区（树视图·笔记列表·编辑器），支持多端即时云同步、富文本/Markdown 双模式编辑、多维表格、白板、思维导图、Mermaid 图表与海报笔记；内置浏览器剪藏插件（适配 20+ 平台解析）、开放外部连接器协议与 MCP/ACP 接口供 AI Agent 读写笔记。可部署在 Cloudflare 免费额度（无服务器）或通过 Docker 自托管于 VPS/NAS，提供 macOS/Windows/Linux/Android/iOS 客户端与在线演示。
+开源笔记与知识库工作区，保留三栏工作流（目录树·笔记列表·编辑器），支持富文本/Markdown 双模式编辑、多维表格、Excalidraw 白板、思维导图与 Mermaid 图表。提供全平台客户端与浏览器剪藏扩展，内置 AI Agent 与 MCP 接入供跨设备读写笔记。可在 Cloudflare 免费额度内以 Serverless 方式部署，也可通过 Docker 在 VPS/NAS 运行；Cloud 版尚未上线。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 三栏工作区 + 富文本/Markdown 双模编辑，多维表格支持 6 种视图、公式与自动化
-- 浏览器剪藏插件支持 20+ 平台结构化解析（微信/小红书/知乎/B站等）
-- 开放连接器协议与 MCP 接口，供跨设备 AI Agent 读写笔记
-- Cloudflare 免费额度无服务器部署或 Docker 自托管，全平台客户端
+- 可在 Cloudflare 免费额度内 Serverless 部署，或用 Docker 自托管
+- 原生多维表格：6 种视图、公式、自动化规则、CSV/XLSX 导入导出
+- AI 对话生成思维导图、Mermaid 图表与信息图/海报
+- Web Clipper 支持 20+ 平台的结构化剪藏
 
 ## 适用场景
 
-- 搭建自托管、多设备即时同步的个人知识库
-- 一键从 Evernote/Obsidian/Notion/Word 等迁移现有笔记
-- 通过浏览器剪藏收集网页文章与社交媒体内容
-- 让 AI Agent 通过 MCP 直接读写笔记并生成图表/海报
+- 自托管个人知识库并多设备同步
+- 把微信文章、网页内容一键剪藏进笔记
+- 用对话生成思维导图与流程图整理思路
+- 从 Evernote/Obsidian/Notion 等迁移笔记
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3:  AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, wh
 > L26: EdgeEver is a modern, open-source notes and knowledge base workspace. It preserves the classic, high-efficiency thr
-> L42: * **Joplin**: A veteran open-source three-pane note app, yet its UI design and editing experience feel stuck more t
+> L29: > EdgeEver can run within Cloudflare's free quotas with no server purchase or VPS maintenance. Users who prefer a V
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `906ddc57cdf9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f9cefee65cc2` · [字段定义](../../DATASET.md)*

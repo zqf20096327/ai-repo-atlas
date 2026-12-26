@@ -1,6 +1,6 @@
 # wellmade-play/deepseek-jailbreak-proxy
 
-⭐ 47 · Python · 推送 2026-12-25 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
+⭐ 139 · Python · 推送 2026-12-26 · [GitHub](https://github.com/wellmade-play/deepseek-jailbreak-proxy) · 个人维护
 
 **面向 DeepSeek 的 OpenAI 兼容本地代理，带拒答检测与重试管线**
 

@@ -1,6 +1,6 @@
 # praetorian-inc/julius
 
-⭐ 259 · Go · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/praetorian-inc/julius) · [官网](https://www.praetorian.com/blog/introducing-julius-open-source-llm-service-fingerprinting/) · 组织维护
+⭐ 259 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/praetorian-inc/julius) · [官网](https://www.praetorian.com/blog/introducing-julius-open-source-llm-service-fingerprinting/) · 组织维护
 
 **给安全人员识别网络端点上运行的是哪种 LLM 服务的指纹工具**
 

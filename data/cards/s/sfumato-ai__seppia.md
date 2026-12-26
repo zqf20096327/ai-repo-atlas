@@ -1,6 +1,6 @@
 # sfumato-ai/seppia
 
-⭐ 1,167 · C++ · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
+⭐ 1,205 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/sfumato-ai/seppia) · [官网](https://sfumato-ai.com) · 组织维护
 
 **单二进制 C++20/CUDA LLM 推理引擎，单卡 24GB 本地运行**
 

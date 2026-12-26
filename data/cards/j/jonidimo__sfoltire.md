@@ -1,6 +1,6 @@
 # jonidimo/sfoltire
 
-⭐ 41 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护 · 中文 README
+⭐ 44 · Rust · AGPL-3.0 · 推送 2026-12-24 · [GitHub](https://github.com/jonidimo/sfoltire) · [官网](https://jonidimo.github.io/sfoltire/) · 个人维护 · 中文 README
 
 **本地运行的上下文网关：为编码 Agent 提供离线记忆**
 

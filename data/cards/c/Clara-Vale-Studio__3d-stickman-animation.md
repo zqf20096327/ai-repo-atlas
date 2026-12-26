@@ -1,6 +1,6 @@
 # Clara-Vale-Studio/3d-stickman-animation
 
-⭐ 10 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
+⭐ 12 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Clara-Vale-Studio/3d-stickman-animation) · [官网](https://claravale.studio/skills/3d-stickman-animation) · 组织维护
 
 **供 Agent 使用的 3D 火柴人短片生成技能包**
 

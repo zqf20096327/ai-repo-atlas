@@ -1,6 +1,6 @@
 # Boulea7/agy-mcp
 
-⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
+⭐ 28 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
 
 **让 MCP 客户端调用 Google Antigravity CLI 的 MCP 服务器**
 

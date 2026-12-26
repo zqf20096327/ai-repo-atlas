@@ -1,10 +1,10 @@
 # Dpro-at/Girru
 
-⭐ 3,073 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
+⭐ 3,077 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Dpro-at/Girru) · [官网](https://girru.dev) · 组织维护
 
-**本地优先的开源多 Agent 工作区，整合团队与 AI 代理协作**
+**本地优先的开源 AI Agent 工作区：多智能体协作与记忆**
 
-面向终端用户的桌面工作区，将 AI 代理、项目、工具与连接的计算机集中管理：每个代理有独立角色、人格与记忆，预置诊所、营销、客服三种 Setup 团队；接入现有订阅（Claude Code、Codex、Google Antigravity）或本地模型（Ollama、LM Studio），通过 MCP 和 Store 应用扩展工具；内置检索式记忆系统，代理请求需权限检查与人工批准。提供 macOS/Windows/Linux 安装包及 iPhone 伴侣应用，Android 与部分功能仍在路线图上。
+Girru 是一个开源、本地优先的桌面 Agent 工作区，把多个 AI 智能体、任务板、工具、记忆和联网计算机集中在一处；每个智能体可配置角色、性格、模型与技能，支持定时任务、审批流与 MCP 扩展。模型接入方式包括订阅登录（Claude Code/Codex/Google Antigravity）、本地模型（Ollama/LM Studio）与自带 API key。提供 macOS/Windows/Linux 桌面版，iPhone 伴侣应用已上架 App Store，Android 尚未发布。诊所、营销、客服三套预置团队（Setup）可从内置 Store 安装。
 
 ## 筛选速览
 
@@ -16,25 +16,24 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 多代理团队工作区，每个代理有独立角色、人格与记忆
-- 支持订阅登录、Provider API 与本地模型（Ollama/LM Studio）三种接入方式
-- MCP 与 Store 应用/Setup 生态扩展代理能力
-- 本地记忆检索：百万级记忆搜索 36-90ms（项目自测数据）
+- 多智能体团队协作：每个智能体有独立角色、性格、模型与记忆
+- 三级模型接入：订阅登录、本地模型（Ollama/LM Studio）、Provider API
+- 智能记忆系统：本地基准显示百万级记忆检索 36ms，5 条内正确率 94%
+- MCP 协议扩展与内置 Store（应用/技能/Setups）
 
 ## 适用场景
 
-- 为诊所、营销团队或客服台一键安装预设代理团队
-- 让多个 AI 代理分工协作处理内容规划、回复草稿等日常任务
-- 在本地硬件上运行代理以保持数据与记忆不外流
-- 代理集成服务商帮客户搭建与维护代理工作区
+- 给诊所搭一个前台智能体团队做预约整理与提醒
+- 连接客服渠道让智能体起草回复并每周汇总
+- 在自有硬件上用本地模型组建私密的多智能体工作区
 
 ## 场景标签
 
-`多智能体` `AI 助手` · 领域:Agent 开发
+`多智能体` `Agent 记忆` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d27e5440ba57` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `70f318d2508b` · [字段定义](../../DATASET.md)*

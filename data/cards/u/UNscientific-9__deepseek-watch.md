@@ -1,6 +1,6 @@
 # UNscientific-9/deepseek-watch
 
-⭐ 3 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UNscientific-9/deepseek-watch) · [官网](https://deepseek-watch.pages.dev) · 个人维护 · 中文 README
+⭐ 4 · Python · MIT · 推送 2026-12-02 · [GitHub](https://github.com/UNscientific-9/deepseek-watch) · [官网](https://deepseek-watch.pages.dev) · 个人维护 · 中文 README
 
 **面向 DeepSeek 用户的官方页面变化观测站，输出网页与 RSS**
 

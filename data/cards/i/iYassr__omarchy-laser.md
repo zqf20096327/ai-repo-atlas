@@ -1,6 +1,6 @@
 # iYassr/omarchy-laser
 
-⭐ 11 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/iYassr/omarchy-laser) · [官网](https://github.com/iYassr/omarchy-laser#readme) · 个人维护
+⭐ 12 · Python · MIT · 推送 2026-10-08 · [GitHub](https://github.com/iYassr/omarchy-laser) · [官网](https://github.com/iYassr/omarchy-laser#readme) · 个人维护
 
 **Omarchy/Hyprland 上的 AI 专注模式与防分心插件**
 

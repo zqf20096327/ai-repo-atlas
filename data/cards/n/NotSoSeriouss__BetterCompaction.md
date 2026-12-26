@@ -1,6 +1,6 @@
 # NotSoSeriouss/BetterCompaction
 
-⭐ 10 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/NotSoSeriouss/BetterCompaction) · 个人维护
+⭐ 11 · TypeScript · MIT · 推送 2026-11-12 · [GitHub](https://github.com/NotSoSeriouss/BetterCompaction) · 个人维护
 
 **为 pi Agent 提供复用 prompt cache 的上下文压缩扩展**
 

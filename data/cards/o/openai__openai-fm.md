@@ -1,10 +1,10 @@
 # openai/openai-fm
 
-⭐ 2,945 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/openai/openai-fm) · [官网](https://openai.fm) · 组织维护
+⭐ 2,945 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/openai/openai-fm) · [官网](https://openai.fm) · 组织维护
 
-**OpenAI 语音 API 的官方演示站点：试音色与语气并导出代码**
+**开发者体验 OpenAI 语音 API 的演示应用**
 
-openai.fm 的源码，一个 Next.js Web 演示应用：用户提交脚本、选择音色并附加语气指令，经官方 OpenAI Node SDK 的 Realtime WebSocket 客户端调用 `gpt-realtime-2.1-mini` 模型，返回单声道 24 kHz WAV 供播放与下载。内置代码视图可生成 Python/TypeScript/C#/Java/Go/Ruby/cURL 六种官方 SDK 调用示例。生成音频需服务端 API key 并产生费用；分享短链需可选配置 Neon Postgres；单次生成有 60 秒/4 MB 限制。
+openai.fm 的源码实现：基于 Next.js 的语音演示站点，浏览器提交脚本、音色与可选指令，经官方 Node SDK 的 Realtime WebSocket 客户端调用 gpt-realtime-2.1-mini，返回 24 kHz 单声道 WAV，支持试听、下载与导出六种官方 SDK 语言加 cURL 的代码示例。单文本上限 1,000 UTF-16 码元，录音上限 4 MB、60 秒超时。生成需服务端 API key 且产生 API 费用；可选 Neon 数据库启用短分享链接。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ openai.fm 的源码，一个 Next.js Web 演示应用：用户提交脚本、选
 
 ## 能力要点
 
-- 通过 Realtime API 调用 gpt-realtime-2.1-mini 生成 24 kHz WAV 语音
-- 代码视图导出六种语言官方 SDK 的可运行调用示例
-- 可选 Neon Postgres 存储生成短分享链接
-- 生成上限 60 秒或 4 MB PCM 音频
+- 通过官方 Node SDK 的 OpenAIRealtimeWS 客户端调用 Realtime 语音模型
+- 导出 Python/TypeScript/C#/Java/Go/Ruby/cURL 可运行示例
+- 可选 Neon Postgres 启用短分享链接，脚本与音色编码在 URL 中
+- 内置 lint、typecheck、单测与 Playwright 端到端检查
 
 ## 适用场景
 
-- 试听不同音色与语气下的语音合成效果
-- 复制可运行的 OpenAI 语音 API 集成代码
-- 本地部署一个语音生成演示页
+- 试用不同音色与说话风格并下载生成的音频
+- 复制某一语言的官方 SDK 调用示例代码
+- 本地部署一个语音生成演示服务
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ openai.fm 的源码，一个 Next.js Web 演示应用：用户提交脚本、选
 
 > L7: OpenAI.fm is a Next.js demo for trying voices and speaking styles, downloading audio, and exporting code examples.
 > L13: - The browser posts a script, voice and optional direction to the local Next.js server. Both text fields accept up 
+> L14: - The server sets the session voice and waits for Realtime to confirm it before requesting one reading with the sam
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `abd6aa3c4e4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2336bc7f9b54` · [字段定义](../../DATASET.md)*

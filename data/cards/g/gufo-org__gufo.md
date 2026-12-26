@@ -1,10 +1,10 @@
 # gufo-org/gufo
 
-⭐ 1,774 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
+⭐ 1,788 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gufo-org/gufo) · [官网](https://gufo.blog) · 组织维护
 
-**面向 AMD Ryzen AI 主机的本地多模态模型推理引擎**
+**面向 AMD Ryzen AI 统一内存设备的开源推理引擎**
 
-针对带统一内存的 AMD Ryzen AI 机器（Strix Halo、Gorgon Halo、Strix Point、Gorgon Point，32–192 GiB）的开源推理引擎，单一二进制内提供文本、嵌入、重排序、语音识别/合成、图像、视频与音乐模型的推理服务，通过 OpenAI 兼容 API 暴露。模型按类别与槽位管理（每槽最多两个模型），内核针对 RDNA 3.5 与统一内存调优；缓存为编码 agent 的长对话重发场景设计，支持模型扩展与双机 USB4 协同运行。自身代码 MIT，模型权重遵循各自发布方许可。
+为带统一内存的 AMD Ryzen AI 机器（Strix Halo/Gorgon Halo/Strix Point/Gorgon Point，32–192 GiB）提供的单二进制推理引擎，以 OpenAI 兼容 API 提供文本、嵌入、重排序、语音识别与合成、图像、视频与音乐模型服务。按模型类别与槽位管理（每槽至多两个模型），内核针对 RDNA 3.5 调优，缓存面向 coding agents 的长对话重发场景，支持扩展安装第三方模型，两台机器可经 USB4 联合运行大模型。运行于 Linux 与 Windows。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单一二进制提供文本、嵌入、语音、图像、视频、音乐模型的 OpenAI 兼容 API
-- 内核针对 AMD 统一内存 APU（RDNA 3.5）调优，支持 32–192 GiB 统一内存机型
-- 类别/槽位模型管理机制，每个模型带独立质量报告
-- 面向编码 agent 的缓存设计与模型扩展（extension registry）
+- 单二进制提供文本/嵌入/语音/图像/视频/音乐模型的 OpenAI 兼容 API
+- 内核针对 RDNA 3.5 统一内存 APU 编写与调优
+- 面向 coding agents 长对话的缓存机制，支持扩展注册表安装模型
+- 支持两台机器经 USB4 联合运行单一大模型
 
 ## 适用场景
 
-- 在 Strix Halo 等本地主机上离线运行多模态模型服务
-- 为编码 agent 提供带长对话缓存的本地 LLM 后端
-- 本地部署语音识别、语音合成与图像生成等伴随模型
+- 在 Strix Halo 等本地设备上托管多种模态的模型服务
+- 为 coding agents 提供本地 OpenAI 兼容推理后端
+- 按机器内存选择可容纳的模型类别并组合 companion 模型
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L14: Gufo is an open-source inference engine for AMD Ryzen AI machines with
 > L18: OpenAI-compatible APIs, from a single binary with kernels tuned
+> L115: Any OpenAI client works with the base URL `http://localhost:8080/v1`: Open
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `30cbe6a9da14` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3938dd697013` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # jmbarrancoml/awesome-european-ai
 
-⭐ 53 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/jmbarrancoml/awesome-european-ai) · 个人维护
+⭐ 53 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/jmbarrancoml/awesome-european-ai) · 个人维护
 
 **欧洲 AI 公司、实验室、开源项目与资源策展清单**
 

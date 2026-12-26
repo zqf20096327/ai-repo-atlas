@@ -1,6 +1,6 @@
 # t8y2/PolarisDesk
 
-⭐ 73 · TypeScript · MIT · 推送 2026-01-02 · [GitHub](https://github.com/t8y2/PolarisDesk) · [官网](https://t8y2.github.io/PolarisDesk/) · 个人维护 · 中文 README
+⭐ 74 · TypeScript · MIT · 推送 2026-01-02 · [GitHub](https://github.com/t8y2/PolarisDesk) · [官网](https://t8y2.github.io/PolarisDesk/) · 个人维护 · 中文 README
 
 **AI 桌面助手：多模型对话、文档处理与 AI 命令行**
 

@@ -1,6 +1,6 @@
 # Goldziher/basemind
 
-⭐ 127 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Goldziher/basemind) · [官网](https://basemind.ai) · 个人维护
+⭐ 127 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Goldziher/basemind) · [官网](https://basemind.ai) · 个人维护
 
 **为编码 agent 提供代码/文档/记忆上下文的 MCP 服务器与 CLI**
 

@@ -1,6 +1,6 @@
 # goodspb/piji
 
-⭐ 37 · Java · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/goodspb/piji) · 个人维护
+⭐ 42 · Java · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/goodspb/piji) · 个人维护
 
 **Java 21 编写的终端编程 Agent，提供可复用的 Agent 库**
 

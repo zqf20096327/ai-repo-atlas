@@ -1,10 +1,10 @@
 # EgoAlpha/prompt-in-context-learning
 
-⭐ 2,259 · Jupyter Notebook · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
+⭐ 2,259 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/EgoAlpha/prompt-in-context-learning) · [官网](https://egoalpha.com) · 组织维护
 
-**面向 LLM 学习者与研究者的大模型提示工程与上下文学习资源清单**
+**面向 LLM 学习者的提示工程与上下文学习论文/资源清单**
 
-EgoAlpha Lab 维护的 awesome 型资源聚合仓库，收录 In-Context Learning、Prompt Engineering、Agent、基础模型相关的论文，按综述、提示设计、思维链、上下文学习、RAG、评测、多模态提示、应用等类别组织并按日期更新。同时提供提示工程技巧、ChatGPT 提示示例、LLM 使用指南及基于 LangChain 的入门方法，以及可供提示实验的 Playground 入口。仓库本体为链接与文档合集，不含可安装运行的软件。
+EgoAlpha Lab 维护的 Awesome 类资源集合，内容按五类组织：上下文学习与提示工程最新论文（含 Survey、Prompt Design、Chain of Thought、In-context Learning、RAG、Evaluation、Agent、多模态提示等子类，附 arXiv/PDF 链接）、可做提示实验的 LLM Playground、提示工程技巧、可用于工作与生活的 ChatGPT 提示示例，以及基于 LangChain 的大模型快速上手指南。README 声明每日更新，并设有 AI Spotlight 版块列出近期趋势论文。仓库本身不提供可安装的软件，为阅读与检索型资源。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ EgoAlpha Lab 维护的 awesome 型资源聚合仓库，收录 In-Context Learnin
 
 ## 能力要点
 
-- 论文按 Survey/Prompt Design/Chain of Thought/In-context Learning/RAG/Evaluation/Agent/Multimodal Prompt 等类别组织
-- 提供 Playground 用于 LLM 提示实验
-- 包含可在工作与日常中应用的 ChatGPT 提示示例
-- 提供基于 LangChain 的 LLM 快速上手指南
+- 按 Survey/CoT/ICL/RAG/Agent/多模态等子类组织的论文清单
+- ChatGPT 提示示例与提示工程技巧汇总
+- 基于 LangChain 的 LLM 快速上手使用指南
+- AI Spotlight 版块列出近期趋势论文，声明每日更新
 
 ## 适用场景
 
-- 查找上下文学习与提示工程方向的最新论文
-- 按类别系统学习思维链、RAG、多模态提示等技术
-- 为日常工作获取可直接复用的 ChatGPT 提示示例
-- 通过 LangChain 指南入门大模型应用开发
+- 查找上下文学习与提示工程方向的入门与前沿论文
+- 寻找可直接套用的 ChatGPT 提示示例
+- 按 LangChain 指南快速上手大模型调用
 
 ## 场景标签
 
-`提示工程` `精选清单` · 领域:Agent 开发
+`提示工程` `精选清单` `教程课程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3: **An Open-Source Engineering Guide for Prompt-in-context-learning from EgoAlpha Lab.**
+> L16: The resources include:
 > L18: *🎉Papers🎉*: The latest papers about *In-Context Learning*, *Prompt Engineering*, *Agent*, and *Foundation Models*.
-> L76: # 📜 Papers
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f56aab31edb5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `16aafbe4a643` · [字段定义](../../DATASET.md)*

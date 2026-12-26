@@ -1,6 +1,6 @@
 # abcwyc/pi-agent-desktop
 
-⭐ 1,021 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/abcwyc/pi-agent-desktop) · [官网](https://pi.348580.xyz) · 个人维护 · 中文 README
+⭐ 1,022 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/abcwyc/pi-agent-desktop) · [官网](https://pi.348580.xyz) · 个人维护 · 中文 README
 
 **跨平台桌面应用：把 pi 编码 agent 装进 GUI**
 

@@ -1,6 +1,6 @@
 # noumena-labs/PromptCastGameExample
 
-⭐ 10 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/noumena-labs/PromptCastGameExample) · [官网](https://promptcast.dev) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-06-29 · [GitHub](https://github.com/noumena-labs/PromptCastGameExample) · [官网](https://promptcast.dev) · 组织维护
 
 **浏览器内本地 LLM 驱动的 P2P 自然语言 3D 咏唱对战游戏示例**
 

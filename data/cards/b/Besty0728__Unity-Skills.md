@@ -1,10 +1,10 @@
 # Besty0728/Unity-Skills
 
-⭐ 2,013 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Besty0728/Unity-Skills) · [官网](https://www.micostar.cc) · 个人维护 · 中文 README
+⭐ 2,013 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Besty0728/Unity-Skills) · [官网](https://www.micostar.cc) · 个人维护 · 中文 README
 
-**让 AI 编码助手通过 REST Skills 直接操作 Unity 编辑器的自动化引擎**
+**让 AI 编码工具通过 REST 技能直接控制 Unity 编辑器的自动化引擎**
 
-基于 REST API 的 Unity 编辑器自动化引擎，通过 Unity 插件内嵌服务器向 AI 终端暴露 71 个 Skills（58 类别、62 源文件）与 39 个顾问设计模块。治理层提供四段防护：执行前 dryRun/plan 预演、基于风险元数据的高危操作门控、JSONL 审计日志、五类持久快照与按任务回滚。权限分 Approval/Auto/Bypass 三档，支持批量事务操作。安装路径为 Unity Package Manager Git URL，面向使用 AI 编码工具的 Unity 开发者。
+基于 REST API 的 Unity 编辑器 AI 自动化引擎，提供 71 个 REST Skills 工具集与 39 个设计咨询模块，供 Claude Code、Cursor、Codex 等 AI 编码工具调用以操作场景、预制体与资源。核心机制包括三级权限模式（Approval/Auto/Bypass）、每技能风险元数据门控、JSONL 审计日志、五类持久快照与按任务回滚、dryRun/plan 预演及批量事务。官方维护基线为 Unity 2022.3+。安装提供 npx 一行命令与 Unity Package Manager Git URL 两条路径。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 71 个 REST Skills 覆盖编辑器自动化，附 39 个顾问设计模块
-- 三档权限模式（Approval/Auto/Bypass）与每技能风险门控及 Allowlist
-- dryRun/plan 预执行预演、JSONL 审计日志与按任务回滚
-- 支持 Claude Code/Antigravity/Codex/Cursor/Kimi Code/OpenCode 一键安装
+- 71 个 REST Skills 工具集，覆盖 58 个类别，支持批量事务操作
+- 三级权限模式（Approval/Auto/Bypass）与按技能风险门控
+- JSONL 结构化审计日志与五类跨 Domain Reload 持久快照
+- 六种 AI 编码工具（Claude Code/Codex/Cursor 等）一键安装支持
 
 ## 适用场景
 
-- 让 Claude Code 等 AI 助手批量操作 Unity 场景与预制体
-- 高危操作前预演影响并保留审计与回滚记录
-- 同时控制多个 Unity 项目实例
+- 用 AI 编码工具批量搭建与修改 Unity 场景和预制体
+- 团队在权限审批与审计约束下让 AI 安全操作真实工程
+- 用 PlayMode 回归套件与失败截图做视觉验证
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L10:  REST API-based AI-driven Unity Editor Automation Engine
-> L60: - 🤖 **6 Major IDEs Native Support**: Claude Code / Antigravity / Codex / Cursor / OpenCode / Kimi Code — one-click 
+> L58: - 🛠️ **71 REST Skills Toolkit**: 62 source files across 58 categories, plus 39 advisory design modules, with Batch 
+> L61: - 🤖 **6 Major IDEs Native Support**: Claude Code / Antigravity / Codex / Cursor / OpenCode / Kimi Code — one-click 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `83c784ea91d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `7274ff9eaec9` · [字段定义](../../DATASET.md)*

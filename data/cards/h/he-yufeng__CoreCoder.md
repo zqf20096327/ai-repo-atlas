@@ -1,16 +1,16 @@
 # he-yufeng/CoreCoder
 
-⭐ 2,010 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
+⭐ 2,013 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/he-yufeng/CoreCoder) · [官网](https://pypi.org/project/corecoder/) · 个人维护 · 中文 README
 
-**给开发者的极简可读 AI 编码代理引擎，用于学习和 fork**
+**供开发者阅读与 fork 的极简 AI 编程 agent（约千行 Python）**
 
-以 Claude Code 为参照的极简编码代理 Python 实现：主循环约二十行，含 8 个工具（bash、文件读写编辑、glob、grep、todo、子代理），支持流式输出、三级上下文压缩、plan mode、hooks、checkpoints、模型回退链与本地花费上限。默认走 OpenAI 兼容 API，可用 LiteLLM 后端接入更多提供商。定位为可整篇读完、可断点改写的活参考实现，README 配 8 篇双语解读文章；明确说明目的不是成为日常工具。
+以极简可读为目标的 AI 编程 agent：引擎约 2,655 行（整个包 31 个文件、7,235 行），用 while 循环加 8 个工具（bash、read_file、write_file、edit_file、glob、grep、todo_write、子 agent）实现完整 agent 回路，支持文件读写、shell 执行、三级上下文压缩、token 成本报告与本地花费上限，变更盘操作前需用户确认。默认说 OpenAI 兼容 API，两个环境变量切换提供商，可选 LiteLLM 后端路由上百个端点。定位是理解与 fork 的参考实现，非日常生产工具；附 8 篇双语解读文章。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 8 个工具构成的完整 agent 主循环，引擎 2,569 行、全包 6,966 行
-- OpenAI 兼容 API 默认接入，两个环境变量即可切换 DeepSeek/Ollama 等提供商
-- 可选 LiteLLM 后端路由上百个提供商，支持思维链流式展示
-- 提供 plan mode、hooks、checkpoints 与本地花费上限（CORECODER_MAX_COST_USD）
+- 完整可运行的 agent 回路：8 个工具、并行工具执行、三级上下文压缩
+- 通过环境变量切换 OpenAI 兼容提供商，可选 LiteLLM 后端
+- 计划模式（plan mode）、hooks、检查点与模型回退链
+- 本地花费上限（CORECODER_MAX_COST_USD）与每次运行的 token/费用报告
 
 ## 适用场景
 
-- 想读懂一个编码代理如何工作再 fork 自己的版本
-- 在本地用自己的 API key 跑一个可审查的极简编码代理
-- 教学场景中作为 agent 主循环与工具调用的可运行参考
+- 读懂 coding agent 的核心实现原理
+- fork 出自己的定制编程 agent
+- 以一次性 JSON 输出方式在脚本中运行 agent 任务
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **The nanoGPT of coding agents. A 2.6k-line engine inside 6,966 readable lines of pure Python: understand how a codi
-> L33: I've always felt coding agents get talked about as if they were arcane. Strip a tool like Claude Code or Cursor all
+> L27: |What it's for|understand one, then fork your own|production coding assistant|terminal pair-programming|minimal GPT
 > L37: And it really runs: reads and writes files, executes shell, spawns sub-agents, compacts context in three tiers, and
+> L60: Give it a model and a key and it goes. It speaks the OpenAI-compatible API by default, and switching providers is u
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a0a51e2acb19` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `edf5d7f6074a` · [字段定义](../../DATASET.md)*

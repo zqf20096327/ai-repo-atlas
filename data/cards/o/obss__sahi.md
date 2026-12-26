@@ -1,6 +1,6 @@
 # obss/sahi
 
-⭐ 5,661 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/obss/sahi) · [官网](https://obss.github.io/sahi/) · 组织维护 · 中文 README
+⭐ 5,663 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/obss/sahi) · [官网](https://obss.github.io/sahi/) · 组织维护 · 中文 README
 
 **面向 CV 开发者的大图小目标切片推理库**
 

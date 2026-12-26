@@ -1,6 +1,6 @@
 # lidge-jun/opencodex
 
-⭐ 19,214 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护 · 中文 README
+⭐ 19,219 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lidge-jun/opencodex) · [官网](https://opencodex.me/) · 个人维护 · 中文 README
 
 **本地网关代理：让编码工具使用任意 LLM 提供商**
 

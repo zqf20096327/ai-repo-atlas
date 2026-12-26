@@ -1,6 +1,6 @@
 # TomasArancibia1/planb-ia
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TomasArancibia1/planb-ia) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/TomasArancibia1/planb-ia) · 个人维护
 
 **本地优先的编程助手：免费模型间自动故障切换**
 

@@ -1,6 +1,6 @@
 # Saluana/streamdown-vue
 
-⭐ 53 · TypeScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
+⭐ 54 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Saluana/streamdown-vue) · 个人维护
 
 **Vue 3/Nuxt 3 的流式 Markdown 渲染组件，适配 LLM 逐 token 输出**
 

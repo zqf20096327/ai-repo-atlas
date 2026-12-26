@@ -1,6 +1,6 @@
 # Dobiasd/frugally-deep
 
-⭐ 1,132 · C++ · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Dobiasd/frugally-deep) · 个人维护
+⭐ 1,132 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Dobiasd/frugally-deep) · 个人维护
 
 **C++ 头文件库：在 C++ 中运行 Keras 模型推理**
 

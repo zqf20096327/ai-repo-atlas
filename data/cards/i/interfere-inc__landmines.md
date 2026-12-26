@@ -1,6 +1,6 @@
 # interfere-inc/landmines
 
-⭐ 899 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/interfere-inc/landmines) · [官网](https://www.npmjs.com/package/@interfere/landmines) · 组织维护
+⭐ 900 · TypeScript · MIT · 推送 2026-12-21 · [GitHub](https://github.com/interfere-inc/landmines) · [官网](https://www.npmjs.com/package/@interfere/landmines) · 组织维护
 
 **约束 AI 生成代码的 Oxlint 规则集：阻止 mock 掩盖与 flake 掩饰**
 

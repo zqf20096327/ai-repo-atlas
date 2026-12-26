@@ -1,6 +1,6 @@
 # xgpxg/aiway
 
-⭐ 58 · Rust · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xgpxg/aiway) · [官网](https://xgpxg.github.io/aiway/) · 个人维护 · 中文 README
+⭐ 59 · Rust · Apache-2.0 · 推送 2026-11-04 · [GitHub](https://github.com/xgpxg/aiway) · [官网](https://xgpxg.github.io/aiway/) · 个人维护 · 中文 README
 
 **Rust 编写的 API + AI 融合网关，供开发/运维转发管理请求**
 

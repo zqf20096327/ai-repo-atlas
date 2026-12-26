@@ -1,6 +1,6 @@
 # strelov1/freehire
 
-⭐ 4,175 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/strelov1/freehire) · [官网](https://freehire.me) · 个人维护
+⭐ 4,193 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/strelov1/freehire) · [官网](https://freehire.me) · 个人维护
 
 **开源技术职位搜索引擎：直接爬取公司 ATS 原始职位数据**
 

@@ -1,6 +1,6 @@
 # devcxl/mattpocock-skills-zh
 
-⭐ 609 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devcxl/mattpocock-skills-zh) · 个人维护 · 中文 README
+⭐ 610 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devcxl/mattpocock-skills-zh) · 个人维护 · 中文 README
 
 **为中文开发者汉化的 Matt Pocock 编码智能体技能集**
 

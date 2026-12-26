@@ -1,6 +1,6 @@
 # saman-mb/cuttle
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/saman-mb/cuttle) · [官网](https://github.com/saman-mb/cuttle/blob/main/docs/install.md) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/saman-mb/cuttle) · [官网](https://github.com/saman-mb/cuttle/blob/main/docs/install.md) · 个人维护
 
 **家庭局域网本地 LLM 编排守护进程：多机多引擎统一路由**
 

@@ -1,10 +1,10 @@
 # SeraphimSerapis/tool-eval-bench
 
-⭐ 458 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
+⭐ 458 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SeraphimSerapis/tool-eval-bench) · [官网](https://pypi.org/project/tool-eval-bench/) · 个人维护
 
-**LLM 服务栈工具调用与量化保真的确定性评测 CLI**
+**给 LLM 服务栈做工具调用与量化保真确定性评测的 CLI**
 
-面向 LLM 服务栈的确定性评测工具：通过 111 个场景（16 类）测试 OpenAI 兼容端点及 Gemini/Anthropic 原生 API 的工具调用质量，附 doctor 健康检查、KV 前缀缓存探测、SSE 缓冲检测、token 分布 KL 漂移、吞吐与投机解码基准、长上下文检索等。场景使用带噪声的确定性 mock 工具而非真实环境。结果写入 SQLite 与 Markdown 报告，提供排行榜、A/B 对比卡片与本地 web UI，支持 Python API 调用。
+面向自托管推理服务与托管 API 的基准测试 CLI，运行 112 个场景（16 类，含 43 个 Hard Mode 对抗场景），针对 OpenAI 兼容 /v1/chat/completions 端点及原生 Gemini、Anthropic Messages API。用确定性 mock 工具观测多步工具调用，另提供 doctor 栈健康检查、KV 前缀缓存与 SSE 缓冲探测、token 分布 KL 漂移测量、吞吐基准、长上下文检索、工具集规模等探针，结果写入 SQLite 并生成 Markdown 报告与 A/B 对比卡片，支持 Python API 与本地 Web UI。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 111 个确定性场景评测工具调用，含 42 个 Hard Mode 对抗场景
-- doctor 命令检查 wire 解析、chat 模板、KV 缓存并跑 12 场景 canary
-- top-K forward KL/JSD 量化漂移测量与 .kl.json.gz 离线 diff
-- 支持 16 个引擎自动检测，参数矩阵 sweep 与安全封顶评分
+- 112 个确定性场景（16 类）+ 43 个 Hard Mode 对抗场景
+- doctor 一站式栈检查：wire 解析、chat template、KV 缓存、12 场景 canary
+- 量化保真：top-K forward KL/JSD 下界与 .kl.json.gz 离线 diff
+- 16 个引擎支持与 --backend/--format 协议选择，compare 提供配对置信区间与显著性检验
 
 ## 适用场景
 
-- 部署 vLLM/SGLang 服务后验证工具调用是否被正确解析
-- 量化前后对比 token 分布漂移与吞吐变化
-- 多模型 A/B 跑分并生成对比卡片与排行榜
+- 部署 vLLM/SGLang/llama.cpp 后验证工具调用链路是否正确解析
+- 量化前后用 KL drift 对比模型 token 分布漂移
+- 多引擎 A/B 跑分并生成对比报告卡片
+- 对服务栈做长上下文有效窗口与吞吐压测
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L9: throughput from the same CLI. `tool-eval-bench` runs 111 scenarios in total across 16 categories:
+> L9: throughput from the same CLI. `tool-eval-bench` runs 112 scenarios in total across 16 categories:
 > L53: |**Serving probes and `doctor`**|Endpoint reachability, tool-call wire parsing (`--check-tools`), chat-template rep
+> L124: - **Self-hosted OpenAI-compatible (13).** vLLM, SGLang, llama.cpp, LiteLLM, Strata, TabbyAPI,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7fc26a29ea6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3a45b99fe59f` · [字段定义](../../DATASET.md)*

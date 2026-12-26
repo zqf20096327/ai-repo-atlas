@@ -1,6 +1,6 @@
 # VoxDroid/Galamay
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/VoxDroid/Galamay) · [官网](https://voxdroid.github.io/Galamay/) · 个人维护
+⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/VoxDroid/Galamay) · [官网](https://voxdroid.github.io/Galamay/) · 个人维护
 
 **把浏览器中的 ChatGPT/Gemini 等网页聊天接入本地文件、命令与工具的桌面代理**
 

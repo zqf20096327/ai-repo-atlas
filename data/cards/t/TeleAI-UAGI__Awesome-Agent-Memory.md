@@ -1,6 +1,6 @@
 # TeleAI-UAGI/Awesome-Agent-Memory
 
-⭐ 764 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
+⭐ 766 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/TeleAI-UAGI/Awesome-Agent-Memory) · 组织维护
 
 **面向开发者的 LLM/多模态 agent 记忆系统与论文策展清单**
 

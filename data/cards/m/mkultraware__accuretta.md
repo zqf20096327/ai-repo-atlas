@@ -1,6 +1,6 @@
 # mkultraware/accuretta
 
-⭐ 99 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
+⭐ 100 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/mkultraware/accuretta) · [官网](https://www.sekura.se/accuretta) · 个人维护
 
 **在自有 GPU 上运行的零信任本地 AI agent 工作台与微型 IDE**
 

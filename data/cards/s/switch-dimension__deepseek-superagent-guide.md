@@ -1,6 +1,6 @@
 # switch-dimension/deepseek-superagent-guide
 
-⭐ 35 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/switch-dimension/deepseek-superagent-guide) · 个人维护
+⭐ 36 · MIT · 推送 2026-11-03 · [GitHub](https://github.com/switch-dimension/deepseek-superagent-guide) · 个人维护
 
 **教 AI 编程助手搭建 DeepSeek 超级代理模式的指南**
 

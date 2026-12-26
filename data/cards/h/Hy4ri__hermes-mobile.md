@@ -1,6 +1,6 @@
 # Hy4ri/hermes-mobile
 
-⭐ 610 · Kotlin · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
+⭐ 613 · Kotlin · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Hy4ri/hermes-mobile) · [官网](https://hy4ri.github.io/hermes-mobile/) · 个人维护
 
 **管理 Hermes Agent 的原生 Android 客户端：聊天与远程运维**
 

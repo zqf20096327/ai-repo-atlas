@@ -1,6 +1,6 @@
 # santoshshinde2012/ai-ml-ground-truth
 
-⭐ 42 · JavaScript · CC-BY-4.0 · 推送 2026-12-06 · [GitHub](https://github.com/santoshshinde2012/ai-ml-ground-truth) · [官网](https://santoshshinde2012.github.io/ai-ml-ground-truth/) · 个人维护
+⭐ 42 · JavaScript · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/santoshshinde2012/ai-ml-ground-truth) · [官网](https://santoshshinde2012.github.io/ai-ml-ground-truth/) · 个人维护
 
 **面向开发者的 AI/ML 学习指南书与可复现实验**
 

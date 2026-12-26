@@ -2,9 +2,9 @@
 
 ⭐ 570 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/traccia-ai/traccia-py) · [官网](https://traccia.ai/) · 组织维护
 
-**AI agent 控制面 SDK：追踪、评测与调用前策略拦截**
+**给 AI Agent 提供 OpenTelemetry 追踪、评估与运行时治理的 Python SDK**
 
-基于 OpenTelemetry 的 Python SDK，为 LLM agent 提供四类能力：观察（自动为 OpenAI/Anthropic/Gemini/Groq 调用打 span，记录 token 与成本）、评测（evaluate() 在数据集上打分，CI 中按质量/成本/延迟阈值阻断）、提示词版本管理（registry + production 标签）、治理（@govern 在 LLM/工具调用执行前检查策略，支持 Spend Cap、Loop Cap、退款护栏、高危工具拦截等，策略存于服务端可热更）。无账户可本地追踪与评测；运行时策略、持久化实验需注册账户，部分功能限付费计划。
+基于 OpenTelemetry 的开源 Python SDK，定位为 AI Agent 的控制平面。通过 init()/observe() 自动 patch OpenAI、Anthropic、Gemini、Groq 模型 SDK，记录每次调用的 token 与成本到 span；本地或云端运行 evaluate() 数据集评分，可在 CI 中按质量/成本/延迟阈值失败构建；提供 prompt 注册表做版本管理；@govern 装饰器在调用前执行策略检查（消费上限、循环上限、工具封锁、退款守卫等），需 Traccia 账号。不可改动代码的 agent 可改用 Gateway 方式。Apache 2.0 许可，pip 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- @govern 在调用执行前做策略检查，支持 Observe/Warn/Block 三种模式
 - 自动 patch OpenAI/Anthropic/Gemini/Groq SDK，span 记录 token 与成本
-- 不可改代码的 agent 可指向 Traccia Gateway（改 base URL）按模型调用拦截
-- CI 中 traccia eval 按质量、成本、延迟阈值使任务失败
+- @govern 在调用前执行 Spend Cap、Loop Cap、High-Risk Tool 等策略并支持 Block/Warn/Observe 模式
+- evaluate() 本地评分，CI 中按质量/成本/延迟门槛失败任务
+- 支持导出追踪到任意 OTLP 后端（Jaeger、Grafana Tempo、Zipkin、SigNoz）
 
 ## 适用场景
 
-- 给 agent 设消费上限与循环上限，超限自动阻断调用
-- 在 CI 中对 agent 输出做回归评测，质量下滑时阻断合并
-- 保留 EU AI Act / HIPAA 合规证据
-- 为不可改代码的 agent（如 n8n 工作流）加模型调用管控
+- 为多 Agent 系统追踪每次 LLM 与工具调用的成本和耗时
+- 在 CI 中当 Agent 回答质量或成本超阈值时阻断合并
+- 限制 Agent 的消费预算、循环次数并拦截高风险工具调用
+- 为 EU AI Act / HIPAA 合规留存运行证据
 
 ## 场景标签
 
-`提示工程` `LLM 可观测性` `模型评测` · 领域:Agent 开发
+`LLM 可观测性` `模型评测` · 领域:评测与运维
 
 ## 证据(README 行号)
 
-> L3: **The AI agent control plane. Observe, evaluate, govern and prove what your agents do.**
 > L5: An open-source Python SDK for tracing, evaluations, prompt management, and runtime governance, built on OpenTelemetr
 > L17: - **Govern.** Check each LLM and tool call before it runs: stop an agent that overspends, loops or calls the wrong 
+> L143: ## Works with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `fc175b2a483f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `db9c1918389f` · [字段定义](../../DATASET.md)*

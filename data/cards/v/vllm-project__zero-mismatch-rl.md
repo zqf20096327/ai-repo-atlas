@@ -1,6 +1,6 @@
 # vllm-project/zero-mismatch-rl
 
-⭐ 76 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
+⭐ 76 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vllm-project/zero-mismatch-rl) · 组织维护
 
 **让 RL 训练与 vLLM rollout 逐位一致 token 概率的配方与代码库**
 

@@ -1,6 +1,6 @@
 # fastai/fastkaggle
 
-⭐ 57 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/fastai/fastkaggle) · [官网](https://fastai.github.io/fastkaggle/) · 个人维护
+⭐ 57 · Jupyter Notebook · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/fastai/fastkaggle) · [官网](https://fastai.github.io/fastkaggle/) · 个人维护
 
 **简化 Kaggle 竞赛与数据集操作的 Python 工具库**
 

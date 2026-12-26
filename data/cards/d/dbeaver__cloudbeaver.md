@@ -1,6 +1,6 @@
 # dbeaver/cloudbeaver
 
-⭐ 5,281 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
+⭐ 5,281 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dbeaver/cloudbeaver) · [官网](https://dbeaver.com/) · 组织维护
 
 **Web 端云数据库管理器：浏览器内管理多类数据库，含 AI 助手**
 

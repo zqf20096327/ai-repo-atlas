@@ -1,6 +1,6 @@
 # benmaster82/Kwipu
 
-⭐ 618 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护 · 中文 README
+⭐ 617 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/benmaster82/Kwipu) · [官网](https://benmaster82.github.io/Kwipu/) · 个人维护 · 中文 README
 
 **本地 Graph RAG 引擎：让 Markdown 笔记可被自然语言提问**
 

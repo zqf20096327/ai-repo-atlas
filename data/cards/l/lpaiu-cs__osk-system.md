@@ -1,6 +1,6 @@
 # lpaiu-cs/osk-system
 
-⭐ 165 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
+⭐ 165 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
 **为 AI 代理提供本地 Markdown 记忆库，笔记带来源、兼容 Obsidian**
 

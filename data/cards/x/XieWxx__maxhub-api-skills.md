@@ -1,6 +1,6 @@
 # XieWxx/maxhub-api-skills
 
-⭐ 76 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
+⭐ 76 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/XieWxx/maxhub-api-skills) · [官网](https://www.aconfig.cn) · 个人维护 · 中文 README
 
 **让 AI Agent 查询 47 个平台数据的 Skill 与 MCP 接入集**
 

@@ -1,6 +1,6 @@
 # tykimos/agent-native-agent
 
-⭐ 159 · HTML · AGPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/tykimos/agent-native-agent) · [官网](https://github.com/tykimos/ana-starter) · 个人维护
+⭐ 159 · HTML · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/tykimos/agent-native-agent) · [官网](https://github.com/tykimos/ana-starter) · 个人维护
 
 **以编码 Agent 为运行时的自托管应用：边看面板边对话驱动应用演进**
 

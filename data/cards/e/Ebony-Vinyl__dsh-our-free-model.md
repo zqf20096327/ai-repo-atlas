@@ -1,10 +1,10 @@
 # Ebony-Vinyl/dsh-our-free-model
 
-⭐ 101,821 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
+⭐ 102,126 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Ebony-Vinyl/dsh-our-free-model) · 个人维护 · 中文 README
 
-**本地 AI 路由网关：复用账号额度为多个工具统一接入模型**
+**本地 AI 路由网关：接入免费/已有账号模型供多工具共用**
 
-以 DSH 插件或独立本地服务形式运行的模型路由网关：复用各家客户端登录态与自有 API Key，通过本地网关暴露 OpenAI Chat Completions、Responses 与 Anthropic Messages 接口，供多个工具共用一套配置。提供多账号合并去重、签到、用量/首字延迟看板、自动降级等管理功能，并支持接入本地端点。桌面版提供 Windows x64 安装包与 macOS 社区构建；README 明确声明免费上游可能限流、收费或记录提示词，客户端不托管、不过滤上游输出。
+OFM 是一个本地网关与 DSH 插件：复用已有账号登录态、免费车道或自有 API Key 接入多家模型，对外统一提供 OpenAI Chat Completions、Responses 与 Anthropic Messages 接口，支持自动降级、省 Token、用量/速度/首字延迟看板、多账号路由、签到与余额管理。提供 Windows x64 安装包（自带运行时）、macOS Apple Silicon 社区构建、DSH 插件包与 npm 独立本地服务（默认端口 18900）。README 说明其定位为客户端，不托管或修改上游输出；免费车道可能被限流或记录提示词。
 
 ## 筛选速览
 
@@ -27,16 +27,16 @@
 
 ## 能力要点
 
-- 本地网关统一 OpenAI 与 Anthropic 多种接口格式
-- 复用客户端登录态接入多账号额度，支持签到与用量看板
-- 提供 Windows 安装包、macOS 构建与 DSH 插件三种分发形态
-- 声明隐私边界：凭据只存本机，免费车道不应用于敏感信息
+- 本地网关统一 OpenAI / Anthropic / Responses 三种接口
+- 免费车道与 Kilo 免费池无需账号或 Key
+- 多账号合并去重、签到、限流与余额报表管理
+- 桌面安装包、DSH 插件包与 npm 独立服务三种分发形态
 
 ## 适用场景
 
-- 让多个开发工具共用一套免费或自有额度的模型配置
-- 统一管理多账号的签到、限流与用量报表
-- 接入本地端点或自有 API Key 搭建私有路由
+- 让多个开发工具共用一套本地网关配置接入各家模型
+- 管理多账号的签到、余额与用量报表
+- 在本地设备上为一键接入的 agent 提供统一 API 端点
 
 ## 场景标签
 
@@ -45,8 +45,8 @@
 ## 证据(README 行号)
 
 > L5: 用一个本地网关接入免费模型、已有账号或自己的 API Key，让多个工具共用一套配置。
-> L85:  **共用接口**　本地网关支持 OpenAI Chat Completions、Responses 和 Anthropic Messages。可以配置自动降级、省 Token，在看板查看用量、速度和首字延迟。
-> L95: OFM 是客户端，不托管、不修改、不过滤上游模型的输出。回答可能有误，请遵守所用服务的条款。并行对话请传会话 ID，缺失 ID 的请求会共用全局会话。详见已知边界。
+> L87:  **共用接口**　本地网关支持 OpenAI Chat Completions、Responses 和 Anthropic Messages。可以配置自动降级、省 Token，在看板查看用量、速度和首字延迟。
+> L97: OFM 是客户端，不托管、不修改、不过滤上游模型的输出。回答可能有误，请遵守所用服务的条款。并行对话请传会话 ID，缺失 ID 的请求会共用全局会话。详见已知边界。
 
 ## 星数曲线
 
@@ -62,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f3dfa1640d85` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `657cc77a0d64` · [字段定义](../../DATASET.md)*

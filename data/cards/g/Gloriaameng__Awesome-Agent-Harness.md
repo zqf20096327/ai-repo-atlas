@@ -1,10 +1,10 @@
 # Gloriaameng/Awesome-Agent-Harness
 
-⭐ 471 · Python · CC-BY-4.0 · 推送 2026-12-22 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 个人维护 · 中文 README
+⭐ 472 · Python · CC-BY-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/Gloriaameng/Awesome-Agent-Harness) · 组织维护 · 中文 README
 
-**面向 agent 研究者的 LLM agent harness 专题综述与证据索引**
+**面向研究者的 LLM Agent Harness 综述：168 篇文献与 34 系统对比**
 
-首个专注于 LLM agent harness 的综述官方仓库：论文提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估六项治理功能），以 model–harness–environment 为联合分析单位，重构从测试 harness、RL 环境到 agent runtime 的历史脉络，并用统一证据编码矩阵比较 34 个系统、梳理 30 条 harness 评估条目。README 按论文章节组织资源索引（168 篇文献），在论文版本间持续更新证据库。提供 Preprints.org v4 预印本与 BibTeX 引用条目。
+这是论文《Agent Harness for Large Language Model Agents: A Survey》的官方仓库，以论文为核心：定义 harness 研究对象，提出 ETCSLV 分析框架（执行、工具、上下文、状态、生命周期、评估六函数），梳理测试 harness、RL 环境到持久 agent 运行时的历史脉络，提供 Claude Code、Codex、DeepSeek Harness、OpenClaw 四个锚例的等深度分析、34 个系统的证据编码对比矩阵、30 条评估条目与 168 篇文献的研究库。仓库另维护资源索引以在论文版本间保持证据更新。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- ETCSLV 六组件分析框架：执行循环、工具注册、上下文管理、状态存储、生命周期钩子、评估接口
-- 34 个系统的证据编码比较矩阵，含 Claude Code、Codex、DeepSeek Harness、OpenClaw 四个锚例
-- 168 篇文献按工程问题组织的研究库与 30 条 harness 评估条目
-- 提供 Preprints.org v4 预印本记录与 DOI 引用
+- 提出 ETCSLV 六组件分析框架（H = (E,T,C,S,L,V)）
+- 34 个系统的证据编码组件对比矩阵，覆盖持续更新
+- Claude Code、Codex、DeepSeek Harness、OpenClaw 四锚例深度分析
+- 168 篇文献按工程问题组织的研究库
 
 ## 适用场景
 
-- 为 agent harness 研究查找系统对比与文献证据
-- 按统一框架评估自己的 agent runtime 架构覆盖
-- 了解 harness 层从测试框架到持久 agent 运行时的演化脉络
+- 研究 agent 运行时架构时查找对比系统与文献
+- 为 harness 评测选择基准与任务环境
+- 了解 agent harness 从测试框架到持久运行时的演进脉络
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`精选清单` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L22: This is the official repository for **_Agent Harness for Large Language Model Agents: A Survey_**. The paper is the
-> L47: 2. **A shared architectural lens.** **ETCSLV** organizes recurring harness functions into execution, tools, context
-> L49: 4. **A comparable system landscape.** Thirty-four systems are assessed with the same evidence-coded component matri
+> L46: 1. **A joint unit of analysis.** Agent behavior is studied at the **model–harness–environment** level, so results c
+> L70: |What evidence supports each engineering problem?|5. Research Library|168 papers, specifications, architecture note
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `3296f77a5c66` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `08cf55333bd9` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # ToledoEM/emeansR
 
-⭐ 5 · R · NOASSERTION · 推送 2026-12-14 · [GitHub](https://github.com/ToledoEM/emeansR) · [官网](https://toledoem.github.io/emeansR/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **R 包：为大数据集提供 e-means 聚类实现**
 
@@ -11,7 +11,7 @@ R 实现的 e-means 算法（Bessa et al., 2026, arXiv:2611.09501），作为 Ll
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

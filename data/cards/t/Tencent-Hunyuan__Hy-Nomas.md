@@ -1,6 +1,6 @@
 # Tencent-Hunyuan/Hy-Nomas
 
-⭐ 660 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Nomas) · 组织维护 · 中文 README
+⭐ 661 · Python · NOASSERTION · 推送 2026-11-12 · [GitHub](https://github.com/Tencent-Hunyuan/Hy-Nomas) · 组织维护 · 中文 README
 
 **多轮文本与相机控制的可交互世界生成模型**
 

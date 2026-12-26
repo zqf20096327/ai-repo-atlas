@@ -1,6 +1,6 @@
 # zhongguagua/ai-code-decompile
 
-⭐ 134 · TypeScript · 推送 2026-01-07 · [GitHub](https://github.com/zhongguagua/ai-code-decompile) · [官网](https://www.jsunpack.tech/) · 组织维护 · 中文 README
+⭐ 133 · TypeScript · 推送 2026-01-07 · [GitHub](https://github.com/zhongguagua/ai-code-decompile) · [官网](https://www.jsunpack.tech/) · 组织维护 · 中文 README
 
 **AI 驱动的 JS 反编译分析工具 JSUnpack 的前端界面**
 

@@ -1,6 +1,6 @@
 # matinaghaei/awesome-latent-refinement
 
-⭐ 49 · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
+⭐ 49 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/matinaghaei/awesome-latent-refinement) · 个人维护
 
 **潜空间迭代推理与规划研究论文策展清单**
 

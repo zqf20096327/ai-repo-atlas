@@ -1,6 +1,6 @@
 # jianghoucheng/AnyEdit
 
-⭐ — · [GitHub]() · 个人维护
+⭐ 50 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jianghoucheng/AnyEdit) · 个人维护
 
 **面向研究者：编辑 LLM 中任意长度/格式知识的即插即用框架**
 
@@ -11,7 +11,7 @@ AnyEdit 是 ICML 2025 论文的官方代码库，提出自回归知识编辑范�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | — |
+| 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # AgenticFlowX/agenticflowx
 
-⭐ 19 · TypeScript · NOASSERTION · 推送 2026-11-30 · [GitHub](https://github.com/AgenticFlowX/agenticflowx) · [官网](https://agenticflowx.github.io) · 组织维护
+⭐ 19 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/AgenticFlowX/agenticflowx) · [官网](https://agenticflowx.github.io) · 组织维护
 
 **VS Code 内的 AI 编码扩展：聊天优先，需要时可加规格化流程**
 

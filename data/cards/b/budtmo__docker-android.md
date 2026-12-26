@@ -1,10 +1,10 @@
 # budtmo/docker-android
 
-⭐ 16,346 · Python · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
+⭐ 16,349 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/budtmo/docker-android) · 个人维护
 
-**让开发者在 Docker 中运行 Android 模拟器并测试应用**
+**容器化 Android 模拟器镜像，供开发测试与 AI-Agent 控制模拟器**
 
-Docker-Android 是一个面向 Android 应用开发与测试的 Docker 镜像，提供多种设备型号与皮肤的模拟器、noVNC 网页查看容器内部、日志共享 Web-UI、adb connect 外部控制、项目构建与 Appium/Espresso 等测试框架集成。支持 Jenkins 集成与部署到 AWS/Azure/GCP 云。beta 版的 MCP-Server 与 AI-Agent 功能可通过本地 LLM（Ollama/vLLM）以自然语言控制模拟器；AI-Agent 仅在基于赞助的 Pro 版提供，且镜像仅在 Ubuntu 宿主下运行、需宿主支持虚拟化。
+Docker-Android 是一个用于 Android 相关工作的 Docker 镜像，可用于应用开发与测试（native/web/hybrid），提供多机型模拟器、VNC 查看容器内部、Web-UI 日志共享、adb connect 外部控制、构建 Android 项目及运行 Appium/Espresso 等测试框架。beta 版提供 docker-android MCP-Server 与 Appium MCP，并以本地 LLM（Ollama/vLLM）驱动 AI-Agent 用自然语言控制模拟器。仅可在 Ubuntu 宿主下运行，需要宿主机支持虚拟化；另有赞助者专属的 pro 版本提供更多功能。
 
 ## 筛选速览
 
@@ -27,28 +27,27 @@ Docker-Android 是一个面向 Android 应用开发与测试的 Docker 镜像，
 
 ## 能力要点
 
-- 多设备型号/Android 版本的模拟器镜像，含 Production-like（Play Store）版本
-- noVNC 网页查看容器内画面、日志共享 Web-UI、adb connect 外部控制
-- MCP-Server 与 AI-Agent（beta），支持 Ollama/vLLM 本地 LLM 控制模拟器
-- 支持 NVIDIA/AMD/Intel GPU 加速与 WSL2 硬件加速
+- 多设备型号模拟器与 noVNC/adb 远程控制
+- 可构建 Android 项目并运行 Appium/Espresso 等测试
+- 提供 docker-android MCP-Server 与 Appium MCP（beta）
+- AI-Agent（beta）支持 Ollama/VLLM 本地 LLM 控制模拟器
 
 ## 适用场景
 
-- 在容器里跑 Appium/Espresso 做安卓 UI 测试
-- 用自然语言让 AI Agent 操作 Android 模拟器
-- 在 Jenkins CI 中构建 Android 项目并执行测试
-- 把模拟器部署到 AWS/Azure/GCP 云环境
+- 在容器里跑 Android 应用的开发与 UI 自动化测试
+- 通过 Jenkins/云平台（AWS/Azure/GCP）部署模拟器
+- 用自然语言对话控制 Android 模拟器操作
 
 ## 场景标签
 
- · 领域:移动开发/测试基础设施
+`GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: Docker-Android is a docker image built to be used for everything related to Android. It can be used for Application 
-> L27: 8. It support (http) docker-android MCP-Server (beta-version)
-> L29: 10. It support AI-Agent (beta-version) - supported local-LLM server: Ollama, VLLM
-> L205: |AI-Agent|No|Yes|Currently supported local-LLM server: Ollama, VLLM, It can also control emulator via REST-API|
+> L21: 8. It support (http) docker-android MCP-Server (beta-version)
+> L22: 9. It support Appium MCP
+> L23: 10. It support AI-Agent (beta-version) - supported local-LLM server: Ollama, VLLM
 
 ## 星数曲线
 
@@ -64,4 +63,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `034ccf2a593d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `741464898b05` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # velocitybolt/open-extract
 
-⭐ 191 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/velocitybolt/open-extract) · 组织维护
+⭐ 190 · Python · MIT · 推送 2026-07-14 · [GitHub](https://github.com/velocitybolt/open-extract) · 组织维护
 
 **给 AI Agent 的结构化数据提取工具：从文档/网页提取为 JSON/Markdown**
 

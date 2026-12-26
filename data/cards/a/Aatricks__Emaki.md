@@ -1,6 +1,6 @@
 # Aatricks/Emaki
 
-⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-22 · [GitHub](https://github.com/Aatricks/Emaki) · 个人维护
+⭐ 27 · Kotlin · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Aatricks/Emaki) · 个人维护
 
 **Android 多格式阅读器，支持本地 LLM 离线章节摘要**
 

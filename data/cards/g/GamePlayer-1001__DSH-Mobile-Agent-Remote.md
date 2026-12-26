@@ -1,6 +1,6 @@
 # GamePlayer-1001/DSH-Mobile-Agent-Remote
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-18 · [GitHub](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) · [官网](https://dsh.claud.ing) · 个人维护 · 中文 README
+⭐ 5 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) · [官网](https://dsh.claud.ing) · 个人维护 · 中文 README
 
 **为 DeepSeek Harness 提供手机端控制台的独立插件**
 

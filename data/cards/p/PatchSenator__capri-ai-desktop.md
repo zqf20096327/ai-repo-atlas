@@ -1,6 +1,6 @@
 # PatchSenator/capri-ai-desktop
 
-⭐ 313 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
+⭐ 315 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/PatchSenator/capri-ai-desktop) · 个人维护
 
 **给 Windows 用户的桌面 AI 宠物：语音+桌面自动化+游戏伴侣**
 

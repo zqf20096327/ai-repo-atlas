@@ -1,6 +1,6 @@
 # whtsky/copilot2api
 
-⭐ 41 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whtsky/copilot2api) · 个人维护
+⭐ 40 · Go · MIT · 推送 2026-12-02 · [GitHub](https://github.com/whtsky/copilot2api) · 个人维护
 
 **把 GitHub Copilot 转成 OpenAI/Anthropic 等兼容 API 的本地代理**
 

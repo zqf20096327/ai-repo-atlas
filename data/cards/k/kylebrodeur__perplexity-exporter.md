@@ -1,6 +1,6 @@
 # kylebrodeur/perplexity-exporter
 
-⭐ 13 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/kylebrodeur/perplexity-exporter) · [官网](https://www.npmjs.com/package/perplexity-exporter) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-10-23 · [GitHub](https://github.com/kylebrodeur/perplexity-exporter) · [官网](https://www.npmjs.com/package/perplexity-exporter) · 个人维护
 
 **将 Perplexity.ai 全部对话线程导出为 JSON 的 CLI 工具**
 

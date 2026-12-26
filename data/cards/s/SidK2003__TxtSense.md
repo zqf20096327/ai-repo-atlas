@@ -1,6 +1,6 @@
 # SidK2003/TxtSense
 
-⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/SidK2003/TxtSense) · [官网](https://sidk2003.github.io/TxtSense/) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/SidK2003/TxtSense) · [官网](https://sidk2003.github.io/TxtSense/) · 个人维护
 
 **Windows 划词即得解释的桌面工具，支持本地 AI 与离线词典**
 

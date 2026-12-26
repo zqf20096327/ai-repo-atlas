@@ -1,6 +1,6 @@
 # nika-open/nika
 
-⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-22 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
+⭐ 104 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/nika-open/nika) · [官网](https://nika.sh) · 组织维护
 
 **把重复的 AI 工作保存为可检查、可运行、可验证的 .nika 文件**
 

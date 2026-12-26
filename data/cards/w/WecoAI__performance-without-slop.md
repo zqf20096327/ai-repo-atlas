@@ -1,6 +1,6 @@
 # WecoAI/performance-without-slop
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-10 · [GitHub](https://github.com/WecoAI/performance-without-slop) · [官网](https://lab.weco.ai/published/performance-without-slop-how-good-are-agents-at-sh-eb9e877b26c6af91) · 组织维护
+⭐ 4 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/WecoAI/performance-without-slop) · [官网](https://www.weco.ai/blog/performance-without-slop) · 组织维护
 
 **衡量编码 agent 能产出可合并性能优化的基准**
 

@@ -1,6 +1,6 @@
 # EvilFreelancer/docker-whisper-server
 
-⭐ 31 · Python · MIT · 推送 2026-10-19 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护 · 中文 README
 
 **whisper.cpp 语音转录服务的 Docker 化 OpenAI 兼容 API 网关**
 

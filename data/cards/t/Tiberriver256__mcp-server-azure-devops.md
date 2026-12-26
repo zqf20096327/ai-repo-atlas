@@ -1,10 +1,10 @@
 # Tiberriver256/mcp-server-azure-devops
 
-⭐ 409 · TypeScript · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
+⭐ 409 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Tiberriver256/mcp-server-azure-devops) · 组织维护
 
-**连接 AI 助手与 Azure DevOps 的 MCP 服务器**
+**把 AI 助手接入 Azure DevOps 的 MCP 服务器**
 
-通过 stdio 或 Streamable HTTP 将 AI 助手接入 Azure DevOps Server（本地部署）与 Azure DevOps Services，提供 105 个工具、13 个工具集、workflow prompts、`ado://` 资源与 MCP 事件。支持 2019/2020/2022 版本、四种认证方式（pat/azure-identity/azure-cli/entra-obo）、`--toolsets` 范围限定与 `--read-only` 作用域。经 npm 分发，附带交互式配置向导、doctor 验证命令与 Docker 部署文档。
+通过 stdio 或 Streamable HTTP 将 Claude Desktop、Cursor、VS Code 等 AI 客户端连接到 Azure DevOps Server（本地部署版）与 Azure DevOps Services，暴露 105 个工具、13 个工具集、workflow prompts、参数补全、`ado://` 资源与 MCP 事件。支持 Server 2019/2020/2022，提供 pat、azure-identity、azure-cli、entra-obo 四种认证方式，带交互式初始化向导、doctor 配置校验、`--toolsets`/`--read-only` 工具范围控制。要求 Node.js >=24.0.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 105 个工具、13 个工具集，支持 `--toolsets` 与 `--read-only` 限定
-- 四种认证方式，含 entra-obo 无状态多用户 HTTP
-- 交互式向导自动检测 Git remote 并写入 ado-mcp.env
-- 支持本地部署的 Azure DevOps Server 2019/2020/2022
+- 105 个工具分属 13 个工具集，工具声明 object-rooted outputSchema 与 structuredContent
+- 支持本地部署 Azure DevOps Server 2019/2020/2022 及 /tfs 与非 /tfs 集合 URL
+- 四种认证方式：pat、azure-identity、azure-cli、entra-obo
+- 交互式 init 向导生成 ado-mcp.env，并提供 doctor 校验命令
 
 ## 适用场景
 
-- 让 Claude Desktop、Cursor、VS Code 等客户端操作 Azure DevOps 工作项与 PR
-- 本地部署的 Azure DevOps Server 需要 MCP 接入
-- 以只读模式向 AI 助手开放 DevOps 数据
+- 让 Claude Desktop/Cursor 等客户端直接操作 Azure DevOps 的 PR、Boards、CI
+- 本地部署 Azure DevOps Server 的团队接入 AI 助手
+- 通过 --read-only 限定 AI 工具权限进行只读操作
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L9: Connect AI assistants to Azure DevOps Server (on-premises) and Azure DevOps Services over stdio or Streamable HTTP. 
+> L11: > **Official server versus community server:** Microsoft maintains the official cloud-focused server at microsoft/a
 > L21: The wizard detects your Git remote, checks your Server or Cloud connection live, and writes a self-documenting `ado
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-14 · 置信度 mid · 依据 README sha `5d8309a09067` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `fcb2d6506668` · [字段定义](../../DATASET.md)*

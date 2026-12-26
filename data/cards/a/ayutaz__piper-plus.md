@@ -1,6 +1,6 @@
 # ayutaz/piper-plus
 
-⭐ 255 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ayutaz/piper-plus) · [官网](https://ayutaz.github.io/piper-plus/) · 个人维护 · 中文 README
+⭐ 255 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ayutaz/piper-plus) · [官网](https://ayutaz.github.io/piper-plus/) · 个人维护 · 中文 README
 
 **面向开发者的多语言神经网络 TTS，生成文本转语音**
 

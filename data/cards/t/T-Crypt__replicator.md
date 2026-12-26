@@ -1,6 +1,6 @@
 # T-Crypt/replicator
 
-⭐ 28 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/T-Crypt/replicator) · [官网](https://t-crypt.github.io/replicator/) · 个人维护
+⭐ 27 · Python · MIT · 推送 2026-12-08 · [GitHub](https://github.com/T-Crypt/replicator) · [官网](https://t-crypt.github.io/replicator/) · 个人维护
 
 **工程师用一句话生成可验证实体模型并导出 CAD/3D 打印**
 

@@ -1,6 +1,6 @@
 # lufox-digital/german-technical-writing-skill
 
-⭐ 11 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/lufox-digital/german-technical-writing-skill) · 组织维护
+⭐ 11 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/lufox-digital/german-technical-writing-skill) · 组织维护
 
 **面向德语技术写作者的 Agent Skill：规范德语技术语域**
 

@@ -1,10 +1,10 @@
 # arxhr007/lxask
 
-⭐ 399 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
+⭐ 403 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/arxhr007/lxask) · [官网](https://arxhr007.github.io/lxask/) · 个人维护
 
-**给 Linux 用户的离线命令行助手：本地 1.5B 模型生成并核验 shell 命令**
+**离线 Linux 命令助手：本地 1.5B 模型生成并核对命令**
 
-在本地 CPU 上运行的 Linux 命令助手：基于 Qwen2.5-Coder-1.5B 经 LoRA 微调与强化学习，输入自然语言生成 shell 命令；每条命令对照 man pages 与 tldr 解析检查，无法确认的部分予以标注，且不代为执行。占用约 1.1 GB 磁盘、峰值约 1.3 GB 内存，安装后无需网络。通过 install.sh 脚本安装，支持 x86_64/arm64、Nix 运行与手动放置文件；另有可选的 177 个安全工具文档包 lxask sec。Ctrl+G 可在提示符内直接转换。
+在本地 CPU 上运行的 Linux 命令助手，基于 Qwen2.5-Coder-1.5B（LoRA 与强化学习微调），Rust 与 llama.cpp 实现，安装后约 1.1 GB 磁盘、峰值 1.3 GB 内存，无需网络、API key 或 root。生成的每条命令对照 man pages 与 tldr 文档核对并解析 shell 语法，标注无法确认的部分；支持 Ctrl+G 直接将请求行替换为命令、--explain 解释已有命令、--refine 修订上一次请求。可选 lxask sec 版本附带 177 个 Kali/Parrot 时代安全工具的离线文档，检测本机已有工具但从不运行任何工具。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 生成命令后对照 man pages 与 tldr 检查并标注无法确认处
-- 纯本地 CPU 运行，无网络、无 API key、无账户，不代为执行命令
-- 可选 lxask sec 离线安全工具目录（177 个 Kali/Parrot 工具文档）
-- Ctrl+G 在 shell 提示符内将自然语言转为命令；支持 --refine 修订与 --explain 解释
+- 纯离线运行：CPU 推理，无需 GPU、网络、API key 或 root
+- 生成命令对照 man pages 与 tldr 核对，标注无法确认之处
+- 可选 lxask sec：177 个安全工具的离线文档与 PATH 检测
+- 支持 Ctrl+G 集成 shell、--explain、--refine、局域网 serve 模式
 
 ## 适用场景
 
-- 忘记 Linux 命令时用自然语言直接提问获取命令
-- 离线/受限网络环境下生成 shell 命令
-- 渗透测试场景下查询安全工具的用法与可用性
-- 解释与核验已有命令的含义
+- 忘记命令时用自然语言问一句拿到可用命令
+- 无网络环境（air-gapped）下的 Linux 命令查询
+- 渗透测试场景查询安全工具用法与依赖包安装命令
+- 写脚本时用 --command-only 只取命令文本
 
 ## 场景标签
 
-`网络安全` `代码生成` · 领域:编码与开发
+`AI 助手` `网络安全` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L28: $ lxask "show disk usage of each folder here, biggest first"
+> L6:  A Linux command assistant that runs on your own machine:
+> L19:  Qwen2.5-Coder-1.5B
 > L34: - ✅ **Checks its own work.** Commands are checked against the man pages and tldr and parsed for shell syntax, then 
-> L170: Qwen2.5-Coder-1.5B fine-tuned on tldr-pages, NL2Bash and questions and answers written by
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9ad48f04efeb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aefa4dd7ddfd` · [字段定义](../../DATASET.md)*

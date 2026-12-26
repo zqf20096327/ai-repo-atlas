@@ -1,10 +1,10 @@
 # WNLUO/dsh-mobile-plugin
 
-⭐ 1,116 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
+⭐ 1,129 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/WNLUO/dsh-mobile-plugin) · [官网](https://ai-hub.wnluo.com) · 个人维护 · 中文 README
 
-**手机远程操控 DeepSeek Harness 的插件：看会话、发消息、点审批、管文件**
+**手机远程操控 DeepSeek Harness 的移动端插件**
 
-DeepSeek Harness 的移动端插件，由手机 App 与电脑侧插件组成，通过中转隧道或局域网直连把 Harness 会话带到手机：会话分支续聊、流式输出、权限审批卡、排队插话、Git 操作、文件回传、插件市场与模型渠道配置。连接不要求公网 IP，从内网主动外出；移动 API 只开放手机所需端点，不暴露 shell 与任意文件写入；配对按完整档授权，v2 协议逐请求加密。安装方式为在 Harness 设置内搜索插件，App 另经应用商店分发，支持无头服务器部署。
+DeepSeek Harness 的配套插件与手机 App：手机经中继隧道或局域网直连电脑上的 DSH 实例，查看会话与工作区、流式读取回复、在手机上完成审批卡与排队插话，并支持 Git 操作、文件上传下载、插件市场管理、模型渠道切换与子代理控制。连接不需公网 IP，移动 API 仅开放有限端点，配对按完整档授权。提供安卓、iOS、鸿蒙内测客户端与无头服务器部署文档。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ DeepSeek Harness 的移动端插件，由手机 App 与电脑侧插件组成，�
 
 ## 能力要点
 
-- 公网经 relay v2 隧道回连、局域网直连等多线路自动选路，无需公网 IP
-- 手机端可处理权限审批、选择题、多选与排队插话
-- 移动 API 仅开放 /api/mobile/v1/*，不暴露 shell 与任意文件写入
-- 会话密钥逐请求加密，中转只转发密文
+- 手机端查看会话、流式回复与实时工具调用
+- 手机上处理权限审批、选择题等交互卡与排队插话
+- 经 relay v2 隧道或局域网直连，不需公网 IP 与路由器端口
+- 移动端协议 v2 逐请求加密，中继只转发密文
 
 ## 适用场景
 
-- 离开电脑后查看 AI 任务进度并远程点掉审批卡
-- 出门时继续在手机上和电脑上的 Harness 会话
-- 在无屏幕服务器上跑 Harness 并远程管理
+- 出门在外时查看电脑上 AI 任务进度并点审批
+- 躺在床上用手机接着聊电脑上的会话
+- 在内网环境远程管理自托管的 DeepSeek Harness
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ DeepSeek Harness 的移动端插件，由手机 App 与电脑侧插件组成，�
 ## 证据(README 行号)
 
 > L17: **这是DeepSeek Harness 的插件。** 装上之后，可以通过网络链接你的 DeepSeek Harness —— 看会话、接着聊、管理文件和工作区，进度实时同步。提高你的生产力，让你摆脱生产环境的束缚。
-> L56: 移动 API 只开手机需要的口子（`/api/mobile/v1/*`）—— 不暴露 shell、系统设置与任意文件写入。
+> L84: 在 DeepSeek Harness 的 **设置 → 插件** 里搜索并安装 `dsh-mobile-plugin` 进行安装，然后打开 **设置 → 移动端 → 打开配置页面** 做配对。配对二维码、当前监听地址和中转状态都在
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `55466bcb6e2a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `62de4e362f72` · [字段定义](../../DATASET.md)*

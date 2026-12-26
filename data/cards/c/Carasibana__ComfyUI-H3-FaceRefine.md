@@ -1,6 +1,6 @@
 # Carasibana/ComfyUI-H3-FaceRefine
 
-⭐ 705 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) · 个人维护
+⭐ 707 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) · 个人维护
 
 **修复 MiniMax H3 视频中远距小脸画质的 ComfyUI 节点包**
 

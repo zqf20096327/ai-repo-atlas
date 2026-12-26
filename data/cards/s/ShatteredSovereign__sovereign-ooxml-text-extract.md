@@ -1,6 +1,6 @@
 # ShatteredSovereign/sovereign-ooxml-text-extract
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) · [官网](https://www.npmjs.com/package/sovereign-ooxml-text-extract) · 个人维护
+⭐ 3 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ShatteredSovereign/sovereign-ooxml-text-extract) · [官网](https://www.npmjs.com/package/sovereign-ooxml-text-extract) · 个人维护
 
 **给 RAG/检索管线的 Node.js OOXML 文本抽取库**
 

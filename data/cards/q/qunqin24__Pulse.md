@@ -1,10 +1,10 @@
 # qunqin24/Pulse
 
-⭐ 713 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://qunqin24.github.io/Pulse/) · 个人维护 · 中文 README
+⭐ 712 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/qunqin24/Pulse) · [官网](https://qunqin24.github.io/Pulse/) · 个人维护 · 中文 README
 
-**屏幕边缘监控 86 个 AI 编码工具用量的 macOS 应用**
+**macOS 屏幕边缘监控 80+ AI 编码工具用量的开源工具**
 
-开源的 macOS 菜单栏/屏幕边缘悬浮条，读取用户已登录的各 AI 编码服务（Claude Code、Codex、Grok Build、GitHub Copilot 等 86 个）的官方用量接口，以环形图展示额度与重置时间，全部显示服务自身报告的数字，估算项会标注。额外提供按公开 API 价率折算的本地 54 个客户端 token 消费统计、用量回顾卡片、44 个服务商状态页监测与额度告警通知。无自建账号与服务器，密钥加密存本机。安装需 macOS 14+，无 Apple 开发者证书首次启动需手动放行。
+原生 Swift/SwiftUI 的 macOS 菜单栏/屏幕边缘应用，为 Claude Code、Codex、Grok Build 等 86 个 AI 编码服务显示用量环形图。通过服务自身的用量端点、编辑器登录凭据或本地语言服务器读取数据，仅展示服务上报的真实数字，估算会标注。提供用量卡片、燃尽预测、菜单栏仪表、按 API 价格折算的 token 花费统计与用量年度回顾。无自有账号与服务器，密钥本地加密保存；支持 6 种语言，通过 DMG 安装包或源码构建分发。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 86 个服务的用量环，逐个读取各服务自己的用量端点或登录凭据
-- 燃尽率预测：按当前消耗速度提示额度何时用尽
-- 54 个本地客户端的 token 消费统计与多币种折算
-- 支持左/右/顶/底停靠、菜单栏模式、折叠与全局快捷键
+- 86 个 AI 编码服务的用量环形图，读数来自服务自身上报
+- 无自有账号/服务器，密钥本地加密，用量记录不外传
+- 燃尽预测与用量重置通知、44 个服务状态页监控
+- 54 个本地客户端的 token 花费统计，可按公开 API 价格折算
 
 ## 适用场景
 
-- 同时使用多个 AI 编码订阅时统一查看剩余额度
-- 在用量临近限额或重置时收到通知
-- 统计本地各 AI 编码客户端的 token 花费与趋势
+- 同时使用多个 AI 编码工具时一眼查看剩余额度
+- 在达到限流前收到用量预警通知
+- 按天/模型统计本地 AI 客户端的 token 花费
 
 ## 场景标签
 
- · 领域:开发者工具/AI 工具用量监控
+ · 领域:开发者工具/AI 工具监控
 
 ## 证据(README 行号)
 
 > L6:  A free, open-source macOS monitor that sits on the edge of your screen and shows every AI coding limit at a glance.
-> L23: - **Eighty-six services at a glance** — Claude Code, Codex, Grok Build (formerly Cursor), GitHub Copilot, Antigravi
-> L96: 86 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local langu
+> L97: 86 services, each read the way the product itself works — its own usage endpoint, the editor's login, a local langu
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `273e14171881` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e23817cf8e58` · [字段定义](../../DATASET.md)*

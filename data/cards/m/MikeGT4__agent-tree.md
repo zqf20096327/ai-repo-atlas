@@ -1,6 +1,6 @@
 # MikeGT4/agent-tree
 
-⭐ 36 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MikeGT4/agent-tree) · [官网](https://www.digitalroots.de/en/leistungen/software/agent-tree/) · 个人维护
 
 **给 Claude Code 用的终端侧栏：跨终端树状管理 agent**
 

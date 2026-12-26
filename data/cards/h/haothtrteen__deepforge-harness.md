@@ -1,6 +1,6 @@
 # haothtrteen/deepforge-harness
 
-⭐ 3 · Dart · MIT · 推送 2026-12-06 · [GitHub](https://github.com/haothtrteen/deepforge-harness) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **手机上的 AI Agent 宿主：沙箱里读写文件、跑 shell、调工具干活**
 
@@ -11,7 +11,7 @@ Android 平台的 AI Agent 宿主应用（Flutter 构建，仅 arm64，APK 分�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

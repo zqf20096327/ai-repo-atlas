@@ -1,6 +1,6 @@
 # joeseesun/qiaomu-agent
 
-⭐ 11 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/joeseesun/qiaomu-agent) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · MIT · 推送 2026-11-09 · [GitHub](https://github.com/joeseesun/qiaomu-agent) · 个人维护 · 中文 README
 
 **Obsidian 插件：用本机 Agent 或模型 API 问答、改写笔记并审阅改动**
 

@@ -1,6 +1,6 @@
 # Someblueman/hydra
 
-⭐ 30 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Someblueman/hydra) · 个人维护
+⭐ 30 · C · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Someblueman/hydra) · 个人维护
 
 **为开发者在本地与远程主机并行编排 AI 编码代理会话**
 

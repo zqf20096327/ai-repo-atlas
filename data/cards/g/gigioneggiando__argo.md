@@ -1,6 +1,6 @@
 # gigioneggiando/argo
 
-⭐ 74 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/gigioneggiando/argo) · [官网](https://gigioneggiando.com/argo/) · 个人维护
+⭐ 74 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gigioneggiando/argo) · [官网](https://gigioneggiando.com/argo/) · 个人维护
 
 **面向安全审计者的 LLM 驱动静态漏洞检测 CLI，指向仓库即出报告**
 

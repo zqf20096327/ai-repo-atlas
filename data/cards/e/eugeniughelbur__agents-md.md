@@ -1,6 +1,6 @@
 # eugeniughelbur/agents-md
 
-⭐ 15 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eugeniughelbur/agents-md) · [官网](https://eugeniughelbur.github.io/agents-md/) · 个人维护
+⭐ 16 · JavaScript · MIT · 推送 2026-11-29 · [GitHub](https://github.com/eugeniughelbur/agents-md) · [官网](https://eugeniughelbur.github.io/agents-md/) · 个人维护
 
 **为仓库生成并安全维护跨工具 AGENTS.md 的 CLI 工具**
 

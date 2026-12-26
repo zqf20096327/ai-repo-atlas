@@ -1,6 +1,6 @@
 # corveil/crow
 
-⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/corveil/crow) · 个人维护
+⭐ 22 · Swift · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/corveil/crow) · 个人维护
 
 **自托管守护进程+Web UI：并行运行多个 AI 编码代理并管理工单流转**
 

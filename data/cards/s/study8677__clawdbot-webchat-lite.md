@@ -1,6 +1,6 @@
 # study8677/clawdbot-webchat-lite
 
-⭐ 11 · TypeScript · 推送 2026-01-26 · [GitHub](https://github.com/study8677/clawdbot-webchat-lite) · 个人维护 · 中文 README
+⭐ 12 · TypeScript · 推送 2026-01-26 · [GitHub](https://github.com/study8677/clawdbot-webchat-lite) · 个人维护 · 中文 README
 
 **轻量自部署的 Clawdbot 网页聊天客户端，直连 Gateway WebSocket**
 

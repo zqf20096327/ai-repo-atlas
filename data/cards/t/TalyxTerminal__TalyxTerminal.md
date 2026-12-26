@@ -1,6 +1,6 @@
 # TalyxTerminal/TalyxTerminal
 
-⭐ 421 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
+⭐ 426 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/TalyxTerminal/TalyxTerminal) · 个人维护 · 中文 README
 
 **本地运行的模块化开源金融终端：图表、量化研究与 AI Agent**
 

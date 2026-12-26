@@ -1,6 +1,6 @@
 # gacherubini/revy-agents
 
-⭐ 4 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/gacherubini/revy-agents) · [官网](https://revyapp.com.br) · 个人维护 · 中文 README
+⭐ 6 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/gacherubini/revy-agents) · [官网](https://revyapp.com.br/en) · 个人维护 · 中文 README
 
 **自托管公司 AI agent 团队：个人助理加从需求到 PR 的软件工厂**
 

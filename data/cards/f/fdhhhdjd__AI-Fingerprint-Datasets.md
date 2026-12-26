@@ -1,6 +1,6 @@
 # fdhhhdjd/AI-Fingerprint-Datasets
 
-⭐ 11 · CC0-1.0 · 推送 2026-01-09 · [GitHub](https://github.com/fdhhhdjd/AI-Fingerprint-Datasets) · [官网](https://www.tiktok.com/@code.web.khng.kh) · 个人维护
+⭐ 11 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/fdhhhdjd/AI-Fingerprint-Datasets) · [官网](https://www.tiktok.com/@code.web.khng.kh) · 个人维护
 
 **指纹数据集策展清单：供识别算法研究与评测选数据**
 

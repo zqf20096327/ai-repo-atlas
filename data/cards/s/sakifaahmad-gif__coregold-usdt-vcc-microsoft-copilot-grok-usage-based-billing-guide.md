@@ -1,6 +1,6 @@
 # sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide
 
-⭐ 32 · 推送 2026-12-18 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 33 · 推送 2026-12-18 · [GitHub](https://github.com/sakifaahmad-gif/coregold-usdt-vcc-microsoft-copilot-grok-usage-based-billing-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教企业用 CoreGold 虚拟卡管理 Copilot 按量计费的指南**
 

@@ -1,6 +1,6 @@
 # ahwanulm/AMRouter
 
-⭐ 15 · JavaScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/ahwanulm/AMRouter) · 个人维护
+⭐ 14 · JavaScript · MIT · 推送 2026-08-12 · [GitHub](https://github.com/ahwanulm/AMRouter) · 个人维护
 
 **自托管 AI 网关：单一端点代理多家 AI 提供商并自动故障转移**
 

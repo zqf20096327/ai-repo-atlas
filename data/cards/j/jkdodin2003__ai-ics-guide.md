@@ -1,6 +1,6 @@
 # jkdodin2003/ai-ics-guide
 
-⭐ 12 · TypeScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
+⭐ 13 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jkdodin2003/ai-ics-guide) · [官网](https://github.com/jkdodin2003) · 个人维护 · 中文 README
 
 **给 PLC/HMI/EPLAN 工程师的 AI 工具选型与部署提示词引导工具**
 

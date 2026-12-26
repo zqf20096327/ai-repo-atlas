@@ -1,6 +1,6 @@
 # 3304711297/workbuddy2api
 
-⭐ 48 · Rust · MIT · 推送 2026-12-23 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
+⭐ 48 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/3304711297/workbuddy2api) · 个人维护 · 中文 README
 
 **将腾讯 WorkBuddy 订阅转成本地三协议 API 网关的桌面工具**
 

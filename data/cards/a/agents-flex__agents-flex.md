@@ -1,10 +1,10 @@
 # agents-flex/agents-flex
 
-⭐ 1,070 · Java · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护 · 中文 README
+⭐ 1,070 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agents-flex/agents-flex) · [官网](https://agentsflex.com) · 组织维护 · 中文 README
 
-**Java 生态的轻量 AI 应用开发框架，整合 LLM/RAG/Agent 模块**
+**为 Java 开发者提供构建 LLM 应用与 Agent 的框架**
 
-面向 Java 开发者的 AI 应用开发框架，将 LLM 调用、Tool Calling、Agent 运行时、RAG、向量存储、Embedding、图像/音频、MCP、Skills、Text2SQL 等组织为可独立引入的 Maven 模块。提供统一的模型抽象接口与同步/流式 API，Agent 运行时含快照恢复、工具审批与持久化，生产侧含模型路由、重试、熔断与 OpenTelemetry 可观测。多数模块兼容 Java 8+，MCP 模块需 JDK 17+，通过 Maven 依赖引入。
+面向 Java 生态的 AI 应用开发框架，将 LLM 调用、Tool Calling、Agent、RAG、向量存储、Embedding、图像/音视频生成、MCP、Skills、Text2SQL 等组织为可独立组合的模块。提供统一模型抽象接口、同步/流式一致 API、持久化 Agent 运行时（快照恢复、工具审批）、拦截器链、OpenTelemetry 可观测性。多数模块要求 JDK 8+，MCP 模块需 JDK 17+，通过 Maven 依赖引入，可作为依赖接入 Spring Boot 或纯 Java 工程。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一 ChatModel/EmbeddingModel/ImageModel/RerankModel 抽象与同步/流式 API
-- 持久化 Agent 运行时：快照恢复、工具审批、中间件与事件流
-- RAG 全套构件：解析、分割、Embedding、向量存储、Rerank
-- MCP 客户端与文件系统 Skills 加载、沙箱执行
+- 模块化组织 LLM 调用、RAG、Agent、MCP、Text2SQL 等能力
+- 统一 ChatModel/EmbeddingModel/ImageModel/RerankModel 抽象接口
+- 持久化 Agent 运行时：快照恢复、工具审批、中间件、事件流
+- 生产化设计：模型路由、重试、负载均衡、熔断、OpenTelemetry
 
 ## 适用场景
 
-- 构建智能客服与企业知识库
-- 用自然语言做数据分析（Text2SQL）
-- Java 服务同时接入多家模型服务商
-- 搭建插件化的 Agent 工具系统
+- 在 Java/Spring Boot 服务中接入多家模型提供方
+- 构建企业知识库与 RAG 问答系统
+- 开发智能客服与自然语言数据分析应用
+- 编排带工具审批与子 Agent 的工作流
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L7: Agents-Flex is a lightweight AI application development framework for the Java ecosystem. It organizes LLM calls, To
-> L14: - **Unified model abstractions**: `ChatModel`, `EmbeddingModel`, `ImageModel`, `RerankModel`, and other interfaces 
-> L17: - **Durable Agent runtime**: Provides snapshot recovery, tool approval, version-safe persistence, middleware, and e
+> L9: It is suitable for building intelligent customer service, enterprise knowledge bases, natural-language data analysis
+> L16: - **Complete Tool Calling flow**: Supports annotation-based scanning, programmatic tool building, tool execution, t
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `78c32692f17e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6c2e0bbd4d78` · [字段定义](../../DATASET.md)*

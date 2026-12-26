@@ -1,6 +1,6 @@
 # DataPupOrg/DataPup
 
-⭐ 310 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DataPupOrg/DataPup) · 组织维护
+⭐ 310 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DataPupOrg/DataPup) · [官网](datapuporg.github.io) · 组织维护
 
 **免费开源跨平台数据库客户端，内置自然语言写 SQL 的助手**
 

@@ -1,6 +1,6 @@
 # gumieri/nenya
 
-⭐ 38 · Go · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/gumieri/nenya) · 个人维护
+⭐ 38 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/gumieri/nenya) · 个人维护
 
 **给本地 AI 编码客户端做密钥脱敏与多供应商路由的 API 网关**
 

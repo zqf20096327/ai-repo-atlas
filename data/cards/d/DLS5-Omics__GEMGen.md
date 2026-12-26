@@ -1,6 +1,6 @@
 # DLS5-Omics/GEMGen
 
-⭐ 11 · Python · Apache-2.0 · 推送 2026-09-01 · [GitHub](https://github.com/DLS5-Omics/GEMGen) · 组织维护
+⭐ 11 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/DLS5-Omics/GEMGen) · 组织维护
 
 **基于LLM的化学扰动逆向设计框架：生成目标细胞态转换的候选分子**
 

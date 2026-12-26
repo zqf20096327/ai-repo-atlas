@@ -1,10 +1,10 @@
 # MinghuiChen43/awesome-trustworthy-deep-learning
 
-⭐ 397 · JavaScript · MIT · 推送 2026-12-20 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
+⭐ 397 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MinghuiChen43/awesome-trustworthy-deep-learning) · 个人维护
 
-**可信深度学习论文策展清单，按主题分类持续更新**
+**面向研究者的可信深度学习论文清单（持续更新）**
 
-一份围绕可信深度学习的论文聚合清单，覆盖分布外泛化、对抗攻防、后门攻击、模型反演、机器遗忘等研究方向。条目按 Survey、Evasion Attacks and Defenses、Poisoning Attacks and Defenses、Privacy 等章节组织，每条含论文链接、作者、关键词与摘要式 Digest。README 每日从 ArXiv 更新，预览版仅收录近一年论文，完整清单另存；同时提供网站按年份、主题、会议和关键词检索全部论文。维护者接受 PR 投稿。
+按主题组织的可信深度学习论文聚合清单，覆盖分布外泛化、对抗样本、后门攻击、模型反演、机器遗忘等研究方向；条目收录论文标题、作者、关键词与摘要式 Digest，附 arXiv 或期刊链接及部分代码仓库链接。每日从 ArXiv 更新，预览 README 仅含近一年提交的论文，其余归入 Full List；另提供网站按年份、主题、发表venue与关键词浏览、搜索和过滤。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 按 OOD 泛化、对抗攻防、投毒攻防、隐私等主题分类的论文清单
-- 每日从 ArXiv 更新，预览版收录近一年论文并提供完整清单链接
-- 提供网站按年份、主题、会议、关键词浏览与筛选
-- 每条论文附关键词与内容 Digest
+- 每日从 ArXiv 更新论文条目
+- 条目含论文标题、作者、关键词与 Digest 摘要，部分附代码仓库链接
+- 配套网站按年份、主题、venue、关键词浏览与搜索论文
+- 预览 README 限于近一年论文，完整清单单独维护
 
 ## 适用场景
 
-- 调研可信深度学习各子方向的代表性论文
-- 跟踪 ArXiv 上对抗攻击与防御的最新进展
-- 按主题检索机器遗忘、后门攻击等方向文献
+- 调研可信机器学习某个方向（如后门攻击、机器遗忘）的文献
+- 跟踪对抗攻击与防御方向最新 ArXiv 论文
+- 为论文写作查找相关工作的原始出处与代码
 
 ## 场景标签
 
-`科研工具` `精选清单` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L9: # Awesome Trustworthy Deep Learning Awesome
 > L11: The deployment of deep learning in real-world systems calls for a set of complementary technologies that will ensur
-> L19: # Paper List
+> L13: Daily updating from ArXiv. The preview README only includes papers submitted to ArXiv within the **last one year**.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `afe113e0255a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `286700fa0309` · [字段定义](../../DATASET.md)*

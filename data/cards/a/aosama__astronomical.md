@@ -1,6 +1,6 @@
 # aosama/astronomical
 
-⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 组织维护
+⭐ 34 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/aosama/astronomical) · [官网](https://getastronomical.com) · 组织维护
 
 **Apple Silicon Mac 本地模型工作室：设内存上限即可运行超内存的稀疏模型**
 

@@ -1,6 +1,6 @@
 # sqs404/dsh-portable
 
-⭐ 31 · PowerShell · MIT · 推送 2026-10-03 · [GitHub](https://github.com/sqs404/dsh-portable) · 个人维护 · 中文 README
+⭐ 31 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sqs404/dsh-portable) · 个人维护 · 中文 README
 
 **DeepSeek Harness 的 Windows 免安装便携版构建工程**
 

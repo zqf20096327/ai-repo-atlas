@@ -1,6 +1,6 @@
 # mkarimdev/ThreadToLLM
 
-⭐ 3 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mkarimdev/ThreadToLLM) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-02 · [GitHub](https://github.com/mkarimdev/ThreadToLLM) · 个人维护
 
 **面向 LLM 用户的 Reddit 帖子转 Markdown 浏览器扩展**
 

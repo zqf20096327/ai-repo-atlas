@@ -1,6 +1,6 @@
 # microsoft/Generative-AI-for-beginners-dotnet
 
-⭐ 3,341 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) · [官网](https://aka.ms/genainet) · 组织维护 · 中文 README
+⭐ 3,344 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/microsoft/Generative-AI-for-beginners-dotnet) · [官网](https://aka.ms/genainet) · 组织维护 · 中文 README
 
 **面向 .NET 开发者的 5 课时生成式 AI 实践课程**
 

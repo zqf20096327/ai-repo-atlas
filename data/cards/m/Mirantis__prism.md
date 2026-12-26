@@ -1,6 +1,6 @@
 # Mirantis/prism
 
-⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://mirantis.github.io/prism) · 组织维护
+⭐ 41 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Mirantis/prism) · [官网](https://mirantis.github.io/prism) · 组织维护
 
 **自托管企业 AI agent：记忆、定时任务与命令执行，多端触达**
 

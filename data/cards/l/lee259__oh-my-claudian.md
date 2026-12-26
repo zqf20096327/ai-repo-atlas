@@ -1,6 +1,6 @@
 # lee259/oh-my-claudian
 
-⭐ 22 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
+⭐ 22 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lee259/oh-my-claudian) · [官网](https://community.obsidian.md/plugins/oh-my-claudian) · 个人维护 · 中文 README
 
 **在 Obsidian 中统一运行 10 个本地 CLI 编码代理的插件**
 

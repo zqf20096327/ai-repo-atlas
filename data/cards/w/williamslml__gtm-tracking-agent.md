@@ -1,6 +1,6 @@
 # williamslml/gtm-tracking-agent
 
-⭐ 4 · TypeScript · MIT · 推送 2026-12-10 · [GitHub](https://github.com/williamslml/gtm-tracking-agent) · 个人维护
+⭐ 4 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/williamslml/gtm-tracking-agent) · 个人维护
 
 **聊天即建 GTM/GA4 埋点的 Windows 桌面应用，人工审批发布**
 

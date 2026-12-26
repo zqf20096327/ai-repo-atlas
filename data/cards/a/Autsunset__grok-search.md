@@ -1,6 +1,6 @@
 # Autsunset/grok-search
 
-⭐ 18 · JavaScript · MIT · 推送 2026-07-13 · [GitHub](https://github.com/Autsunset/grok-search) · 个人维护 · 中文 README
+⭐ 18 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Autsunset/grok-search) · 个人维护 · 中文 README
 
 **给 AI agent 用的网络访问技能包：搜索/抓取/站点地图**
 

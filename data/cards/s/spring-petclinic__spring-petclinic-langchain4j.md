@@ -1,6 +1,6 @@
 # spring-petclinic/spring-petclinic-langchain4j
 
-⭐ 27 · Java · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
+⭐ 27 · Java · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/spring-petclinic/spring-petclinic-langchain4j) · 组织维护
 
 **Java 开发者的 LLM 集成示例：为 Petclinic 诊所加聊天机器人**
 

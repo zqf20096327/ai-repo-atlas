@@ -1,6 +1,6 @@
 # akustikrausch/amigent
 
-⭐ 23 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/akustikrausch/amigent) · 个人维护
+⭐ 23 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/akustikrausch/amigent) · 个人维护
 
 **MCP 服务器+远程桌面：让 AI 代理或人工远程操控真实 Amiga**
 

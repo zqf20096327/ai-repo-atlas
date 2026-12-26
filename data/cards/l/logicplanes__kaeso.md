@@ -1,6 +1,6 @@
 # logicplanes/kaeso
 
-⭐ 107 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
+⭐ 107 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/logicplanes/kaeso) · [官网](https://kaeso.app) · 个人维护 · 中文 README
 
 **自托管 AI 网关：统一 API 接入多家模型并控制预算路由**
 

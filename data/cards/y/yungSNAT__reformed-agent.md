@@ -1,10 +1,10 @@
 # yungSNAT/reformed-agent
 
-⭐ 1,151 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yungSNAT/reformed-agent) · [官网](https://duguid.com.au/reformed-agent) · 个人维护
+⭐ 1,152 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yungSNAT/reformed-agent) · [官网](https://duguid.com.au/reformed-agent) · 个人维护 · 中文 README
 
-**Rust 版自主 Agent 运行时：CLI 与聊天平台运行 Hermes Agent**
+**无需 Python/Node 的 Rust 自主 agent 运行时，CLI 与聊天平台运行**
 
-基于 Hermes Agent 的 Rust 实现的自主 agent 运行时，可从命令行或聊天平台运行，安装为 Rust 二进制，无需 Python 或 Node.js 运行时。目标是与 NousResearch/hermes-agent 功能对等，并加入可靠性、安全性与运维监督控制。提供预编译二进制、deb/rpm 包、Homebrew、容器镜像、桌面应用（MSI/DMG/AppImage）与源码编译多种安装方式，附带签名校验与构建溯源验证机制。
+基于 Hermes Agent 的 Rust 移植版自主 agent 运行时，以命令行或聊天平台网关方式运行，安装为 Rust 原生二进制，不依赖 Python 或 Node.js，目标是与 NousResearch/hermes-agent 功能对等。提供可靠性、安全与运维监督控制，发布物带 SHA256 校验、cosign 签名与构建来源证明。分发形式覆盖预编译二进制、Homebrew、deb/rpm、容器镜像、cargo 源码安装，v0.23.0 起提供桌面应用（MSI/DMG/AppImage）。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Rust 单二进制运行，无需 Python/Node.js 运行时
-- 安装资产带 SHA256 校验、cosign 签名验证与构建溯源证明
-- 支持桌面应用（MSI/DMG/AppImage）与共享网关后台运行
-- 覆盖 Linux/macOS/Windows 及 armv7、riscv64 等多架构
+- 安装为 Rust 二进制，运行无需 Python 或 Node.js 运行时
+- 发布物带 SHA256SUMS 校验、cosign 签名与构建来源证明
+- 支持 CLI、共享网关与桌面应用（含窗口关闭后继续运行回合）
+- 提供 reformed update 原地更新与签名验证机制
 
 ## 适用场景
 
-- 在无 Python/Node.js 环境的服务器或单板计算机上运行 agent
-- 通过容器镜像部署无人值守的 agent 网关
-- 用桌面应用在本地管理 agent 会话与网关
+- 在无 Python/Node 环境的机器或单板计算机上运行 agent
+- 通过聊天平台网关接入消息渠道的本地优先 agent
+- 需要可验证供应链的自主 agent 部署
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a7e9e8d126f4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8c448dc0e9c3` · [字段定义](../../DATASET.md)*

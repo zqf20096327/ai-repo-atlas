@@ -1,6 +1,6 @@
 # neoneo-ai/neo-studio
 
-⭐ 10 · JavaScript · Apache-2.0 · 推送 2026-12-19 · [GitHub](https://github.com/neoneo-ai/neo-studio) · [官网](https://registry.comfy.org/nodes/comfyui-neo-studio) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **ComfyUI 插件+桌面应用：一句话生成提示词、图像与多段视频**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

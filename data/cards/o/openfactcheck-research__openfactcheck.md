@@ -1,6 +1,6 @@
 # openfactcheck-research/openfactcheck
 
-⭐ 32 · Python · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/openfactcheck-research/openfactcheck) · [官网](https://openfactcheck.com) · 组织维护
+⭐ 33 · Python · AGPL-3.0 · 推送 2026-08-15 · [GitHub](https://github.com/openfactcheck-research/openfactcheck) · [官网](https://openfactcheck.com) · 组织维护
 
 **LLM 事实性评估的开源演示工具**
 

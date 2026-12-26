@@ -1,6 +1,6 @@
 # JINO-ROHIT/tachyon
 
-⭐ 50 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/JINO-ROHIT/tachyon) · 个人维护
+⭐ 51 · Python · MIT · 推送 2026-04-15 · [GitHub](https://github.com/JINO-ROHIT/tachyon) · 个人维护
 
 **面向消费级硬件的 LLM 推理引擎**
 

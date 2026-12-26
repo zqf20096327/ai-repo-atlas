@@ -1,10 +1,10 @@
 # Kohaku-Lab/KohakuTerrarium
 
-⭐ 572 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
+⭐ 572 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Kohaku-Lab/KohakuTerrarium) · [官网](https://terrarium.kohaku-lab.org/) · 组织维护 · 中文 README
 
-**构建、运行与组合 AI agent 的 Python 框架及应用**
+**构建与组合多智能体的 Python agent 框架，自带运行时与界面**
 
-定位为 agent 框架而非单一 agent 产品：将控制循环、工具分发、触发器、子代理、会话持久化等通用底座集中实现，用户通过配置与少量自定义模块生成新形态 agent。核心抽象为 creature（自带控制器/工具/触发器/子代理的独立 agent），由 Terrarium 图引擎托管多 agent 组合，Studio 层提供目录、身份与 web/桌面/API 管理面。提供 CLI/TUI/Web/桌面四种运行面、MCP 接入、包系统与市场、Python 库式嵌入。局限：README 明示不适合已被现有 agent 产品满足的稳定需求及亚 50ms 延迟场景。
+定位为构建 agent 的框架而非单个 agent 产品：将控制循环、工具分发、触发器、子 agent、会话持久化、多 agent 连线等共性底座集中实现。核心抽象是 creature（独立 agent），由 Terrarium 图引擎托管，上层 Studio 管理目录、会话与 Web/桌面/API 界面。提供 Python 库 API（Agent.build、类型化 TurnResult、组合运算符）、CLI/TUI/Web/桌面多种运行面、包系统与市场（kt install），以及 MCP 接入。要求 Python 3.12+；提供一键安装脚本与 pip 安装。
 
 ## 筛选速览
 
@@ -13,24 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 六模块 creature 模型：新 agent 形态只需配置文件与少量自定义模块
-- 内置会话持久化与恢复（kt resume）、可检索的历史记录（kt search）
-- MCP 支持（stdio/streamable-HTTP），按 agent 或全局接入
-- 多运行面：CLI、TUI、web 仪表盘、原生桌面应用
+- 六模块 creature 模型（controller/tools/triggers/sub-agents 等）作为一等抽象
+- 会话持久化、恢复与可搜索历史（kt resume / kt search）
+- MCP 支持：stdio / streamable-HTTP 服务器按 agent 或全局接入
+- CLI、TUI、Web dashboard 与原生桌面应用多种运行面
 
 ## 适用场景
 
-- 快速定制一个带工具与子代理的专用 agent
-- 在 Python 中以库形式嵌入 agent 做批处理或流水线
-- 组装多 agent 团队并通过 web 仪表盘管理会话
-- 用 Docker 或多节点 Lab 模式部署 agent 服务
+- 需要自定义 agent 形态而不想重写运行时底座
+- 用 Python 把 agent 嵌入批处理任务、机器人或流水线
+- 组合多个 agent 成团队并跨机器部署
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L51: KohakuTerrarium is a framework for building agents, not another agent.
+> L55: KohakuTerrarium puts that substrate in one place, so the next agent shape costs a config file and a few custom modu
 > L57: The core abstraction is the **creature**: a standalone agent with its own controller, tools, sub-agents, triggers, 
-> L159: Supports Codex OAuth, OpenRouter/OpenAI, native Anthropic, Google Gemini, Kimi Code, GLM Coding Plan, and any Open
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d83dab686369` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e5677c64f66f` · [字段定义](../../DATASET.md)*

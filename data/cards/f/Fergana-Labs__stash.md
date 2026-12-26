@@ -1,6 +1,6 @@
 # Fergana-Labs/stash
 
-⭐ 348 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Fergana-Labs/stash) · [官网](https://www.joinstash.ai) · 组织维护
+⭐ 348 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Fergana-Labs/stash) · [官网](https://www.joinstash.ai) · 组织维护
 
 **为 agent 捕捉经验轨迹并沉淀为可复用知识与技能的基础设施**
 

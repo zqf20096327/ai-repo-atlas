@@ -1,6 +1,6 @@
 # ntthanh2603/gemini-web-to-api
 
-⭐ 751 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
+⭐ 752 · Go · MIT · 推送 2026-12-24 · [GitHub](https://github.com/ntthanh2603/gemini-web-to-api) · 个人维护
 
 **将 Gemini 网页版转为 OpenAI/Claude/Gemini 兼容 API 的本地服务器**
 

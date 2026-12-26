@@ -1,6 +1,6 @@
 # gregordinary/rocket-userspace
 
-⭐ 26 · C · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rocket-userspace) · 个人维护
+⭐ 27 · C · MIT · 推送 2026-12-01 · [GitHub](https://github.com/gregordinary/rocket-userspace) · 个人维护
 
 **Rockchip NPU 用户态驱动与片上算子库（RK3588/RK3576）**
 

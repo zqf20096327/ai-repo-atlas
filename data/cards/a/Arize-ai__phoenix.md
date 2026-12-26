@@ -1,6 +1,6 @@
 # Arize-ai/phoenix
 
-⭐ 12,807 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
+⭐ 12,817 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Arize-ai/phoenix) · [官网](https://arize.com/docs/phoenix) · 组织维护 · 中文 README
 
 **给 AI agent 开发者做追踪、评估与改进的开源平台**
 

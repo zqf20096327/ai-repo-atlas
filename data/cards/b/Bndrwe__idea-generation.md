@@ -1,6 +1,6 @@
 # Bndrwe/idea-generation
 
-⭐ 10 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Bndrwe/idea-generation) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-11-21 · [GitHub](https://github.com/Bndrwe/idea-generation) · 个人维护
 
 **给 Claude/Codex 用户的反套路创意生成技能**
 

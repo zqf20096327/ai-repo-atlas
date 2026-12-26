@@ -1,6 +1,6 @@
 # suwonleee/llmwiki
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-10-31 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
 
 **为编程 agent 维护本地项目 wiki 并生成遗忘曲线测验的工具**
 

@@ -1,6 +1,6 @@
 # oteomamo/SALT
 
-⭐ 18 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/oteomamo/SALT) · 个人维护
+⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/oteomamo/SALT) · 个人维护
 
 **给开发者提供长上下文压缩的显著性感知词汇树库**
 

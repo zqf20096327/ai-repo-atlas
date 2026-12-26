@@ -1,6 +1,6 @@
 # coddy-project/coddy-agent
 
-⭐ 230 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护
+⭐ 231 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/coddy-project/coddy-agent) · [官网](https://coddy.dev) · 组织维护
 
 **单静态 Go 二进制的通用 agent：多端接入同一会话**
 

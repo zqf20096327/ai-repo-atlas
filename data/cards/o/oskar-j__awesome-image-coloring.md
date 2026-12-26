@@ -1,6 +1,6 @@
 # oskar-j/awesome-image-coloring
 
-⭐ 63 · CC0-1.0 · 推送 2026-10-29 · [GitHub](https://github.com/oskar-j/awesome-image-coloring) · 个人维护
+⭐ 63 · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/oskar-j/awesome-image-coloring) · 个人维护
 
 **AI 图像上色开源软件策展清单，面向实践者**
 

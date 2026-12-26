@@ -1,6 +1,6 @@
 # jing-ying-dev/whale-ying-memory
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-09 · [GitHub](https://github.com/jing-ying-dev/whale-ying-memory) · 个人维护
+⭐ 3 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/jing-ying-dev/whale-ying-memory) · 个人维护
 
 **给 AI agent 提供结构化长期记忆的 Python 工具库**
 

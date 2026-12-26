@@ -1,6 +1,6 @@
 # jakcmencz/sentinel-ir-mcp
 
-⭐ 25 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
+⭐ 26 · JavaScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/jakcmencz/sentinel-ir-mcp) · [官网](https://www.npmjs.com/package/sentinel-ir-mcp) · 个人维护
 
 **给 AI 编码代理提供 JS/TS/Python/Rust 文件结构化 IR 的 MCP 服务器**
 

@@ -1,6 +1,6 @@
 # bigduu/Bodhi-AI
 
-⭐ 21 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
+⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
 **面向项目开发者的开源桌面 AI agent，读取文件并执行修改**
 

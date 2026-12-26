@@ -1,6 +1,6 @@
 # momoshub/J.A.R.V.I.S.
 
-⭐ 5 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/momoshub/J.A.R.V.I.S.) · [官网](https://thediligentengineer.com/J.A.R.V.I.S./) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **围绕 Claude Code 的会话与运维 harness，经 Slack 对话**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |

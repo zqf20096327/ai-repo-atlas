@@ -1,6 +1,6 @@
 # austral-electronics/Xplorer
 
-⭐ 13 · 推送 2026-12-01 · [GitHub](https://github.com/austral-electronics/Xplorer) · [官网](https://austral-eng.com/en/xplorer-cm5/) · 组织维护
+⭐ 14 · 推送 2026-12-01 · [GitHub](https://github.com/austral-electronics/Xplorer) · [官网](https://austral-eng.com/en/xplorer-cm5/) · 组织维护
 
 **坚固型工业/船用边缘 AIoT 控制器的软件配置指南**
 

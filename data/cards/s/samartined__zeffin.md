@@ -1,6 +1,6 @@
 # samartined/zeffin
 
-⭐ 6 · Python · AGPL-3.0 · 推送 2026-11-11 · [GitHub](https://github.com/samartined/zeffin) · [官网](https://github.com/samartined/zeffin/blob/main/docs/guide/README.md) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **让 AI agent 通过安卓手机远程操控 Flipper Zero**
 
@@ -11,7 +11,7 @@ Zeffin 在自托管 Linux 服务器上运行 agent，并把 Flipper Zero 作为�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `viral` | AGPL-3.0 |
+| 许可风险 | `viral` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,6 +1,6 @@
 # ChaoLinAViy/OMGM
 
-⭐ 14 · Python · 推送 2025-12-30 · [GitHub](https://github.com/ChaoLinAViy/OMGM) · [官网](https://arxiv.org/abs/2505.07879) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **ACL 2025 论文 OMGM 官方实现：多粒度多模态知识检索问答系统**
 

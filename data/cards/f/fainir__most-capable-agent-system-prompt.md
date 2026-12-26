@@ -2,9 +2,9 @@
 
 ⭐ 902 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fainir/most-capable-agent-system-prompt) · [官网](https://dashob.com/agent-wall?utm_source=github&utm_medium=about&utm_campaign=system-prompt) · 个人维护
 
-**一份让编码 agent 自建规划/验证/记忆系统的系统提示词**
+**一段系统提示词：让 Claude Code/Codex/Cursor 式 agent 自主规划并持续工作**
 
-单一可复制的系统提示词（约 2,950 行、23,000 tokens），粘贴为编码 agent（如 Claude Code、Codex、Cursor）的首条消息或系统提示词后，指示其检查工作区、生成能力矩阵与实现契约，并按 BUILD ORDER 逐步搭建任务图、文件记忆（AGENTS.md/plan.md/tasks.md 等）、eval harness 与自我改进循环。支持 harness-wrapper 与 native runtime 两种模式，可裁剪，可指向已有代码库。MIT 许可，无代码安装，仅为纯文本提示词。
+以纯文本提示词形式分发的开源资源（MIT 许可），粘贴到 Claude Code、Codex、Cursor 等可读写文件并运行命令的 agent 中，指示其建立任务计划、自检验证、基于文件的记忆（AGENTS.md、plan.md、tasks.md 等）与自我改进循环。提供约 2,950 行完整版与 74 行短版（适配 CLAUDE.md/AGENTS.md 行数与字节限制），支持 harness-wrapper 与 native runtime 两种构建路径，通过 curl 复制或作为首条消息/系统提示词使用。README 提示应在 git 管理的专用文件夹中运行，保留审批设置。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 一段提示词引导 agent 自建任务规划、验证与文件式记忆系统
-- 支持 harness-wrapper 与 native runtime 两种实现模式
-- 兼容任何可读写文件并运行 shell 命令的 agent，无工具专用语法
-- 提供核心章节清单，支持裁剪与用户自定义约束块
+- 完整版约 2,950 行/约 23,000 tokens，另有 74 行短版适配 AGENTS.md 与 CLAUDE.md
+- 指示 agent 构建文件化项目操作系统，兼容 agent 可仅凭文件夹接续工作
+- 无工具专属语法，声明适用于任何能读写文件并运行 shell 命令的 agent
+- 支持 harness-wrapper 与 native runtime（基于 Agent SDK）两种模式
 
 ## 适用场景
 
-- 为长时运行任务搭建带计划与自检的 agent 工作系统
-- 让 agent 会话之间通过项目文件延续记忆
-- 在已有代码库上以可审查的分支方式扩展 agent 系统
+- 让 agent 在长任务中保持记忆并持续工作到验证完成
+- 为现有仓库搭建任务规划与自检验证的工作流
+- 在多个兼容 agent 间用统一的文件协议接续项目
 
 ## 场景标签
 
-`提示工程` `编码 Agent` · 领域:Agent 开发
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **One prompt that turns Claude Code, Codex or Cursor into an agent that plans, checks its own work, remembers and ke
 > L18: 2. Start your agent in an empty folder (or in the repo you want it to extend) and paste the prompt as your first me
-> L53: - **Harness-wrapper mode** keeps your current agent (Claude Code, Codex, and so on) as the execution engine and bui
+> L38: - Set up a file-based project operating system (`AGENTS.md`, `plan.md`, `tasks.md`, `knowledge.md`, `FAILURE.md`, a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f8450bf2711a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cb5295ac9989` · [字段定义](../../DATASET.md)*

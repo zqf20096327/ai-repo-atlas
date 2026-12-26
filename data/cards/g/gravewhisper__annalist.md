@@ -1,6 +1,6 @@
 # gravewhisper/annalist
 
-⭐ 4 · Python · MIT · 推送 2026-12-06 · [GitHub](https://github.com/gravewhisper/annalist) · [官网](https://gravewhisper.github.io/annalist/) · 个人维护 · 中文 README
+⭐ — · [GitHub]() · 个人维护 · 中文 README
 
 **把 epub 小说读成防剧透 wiki，逐章解锁内容**
 
@@ -11,7 +11,7 @@
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

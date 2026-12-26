@@ -1,6 +1,6 @@
 # egehankilic/deepscholar
 
-⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/egehankilic/deepscholar) · [官网](https://www.egehankilic.com/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/egehankilic/deepscholar) · [官网](https://www.egehankilic.com/) · 个人维护
 
 **面向研究者的本地 RAG 问答工具：答案逐句附引文并删去无出处句子**
 

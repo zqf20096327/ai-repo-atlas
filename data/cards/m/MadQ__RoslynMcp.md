@@ -1,6 +1,6 @@
 # MadQ/RoslynMcp
 
-⭐ 30 · C# · MIT · 推送 2026-12-25 · [GitHub](https://github.com/MadQ/RoslynMcp) · 个人维护
+⭐ 30 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MadQ/RoslynMcp) · 个人维护
 
 **给 AI 编码代理提供 C# 编译器级语义理解的 MCP 服务器**
 

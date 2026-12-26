@@ -1,6 +1,6 @@
 # axisvela/praxo-core-perl
 
-⭐ 4 · Perl · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-perl) · [官网](https://axisvela.github.io/praxo-core/languages/perl/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **Perl 嵌入式 AI agent 框架：agent 循环、工具分发与策略控制**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 的 Perl 实现，一个可嵌入的 MIT 许可 agent 框架：提供
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

@@ -1,10 +1,10 @@
 # datawhalechina/happy-llm
 
-⭐ 35,469 · Jupyter Notebook · NOASSERTION · 推送 2026-12-15 · [GitHub](https://github.com/datawhalechina/happy-llm) · [官网](https://datawhalechina.github.io/happy-llm/) · 组织维护 · 中文 README
+⭐ 35,483 · Jupyter Notebook · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/datawhalechina/happy-llm) · [官网](https://datawhalechina.github.io/happy-llm/) · 组织维护 · 中文 README
 
-**面向初学者的系统性 LLM 原理学习教程：从零构建大模型**
+**LLM 初学者的系统性教程：从原理到亲手搭建训练大模型**
 
-Datawhale 出品的系统性 LLM 学习教程，共八章：前四章讲解 NLP 基础、Transformer 架构、预训练语言模型与 LLM 训练原理，后四章引导基于 PyTorch 亲手实现 LLaMA2、用 Transformers 框架完成预训练/微调（含 LoRA/QLoRA），并涵盖模型评测、RAG、Agent 与 Agentic-RL（GRPO、Search-R1、ReTool）。提供在线阅读、PDF（带开源水印）与配套 PPT，附章节级依赖的环境准备说明，适合有 Python 与深度学习基础的读者。
+Datawhale 出品的开源 LLM 学习教程，共 8 章：第 1-4 章讲解 NLP 基础、Transformer 架构、预训练语言模型与 LLM 原理；第 5-8 章为实践部分，基于 PyTorch 亲手实现 LLaMA2、训练 Tokenizer、执行预训练/SFT/LoRA-QLoRA 微调，并涵盖评测、RAG、Agent 与 Agentic-RL（GRPO、Search-R1、ReTool）。提供在线阅读、PDF 与 PPT 资源，附两个 215M 教学模型可在 ModelScope 下载与创空间体验。适合具备 Python 与深度学习基础的大学生、研究人员及爱好者。
 
 ## 筛选速览
 
@@ -26,16 +26,17 @@ Datawhale 出品的系统性 LLM 学习教程，共八章：前四章讲解 NLP 
 
 ## 能力要点
 
-- 动手实现完整 LLaMA2 模型并完成预训练到微调全流程
-- 覆盖 RAG、Agent、Agentic-RL（GRPO/Search-R1/ReTool）等应用章节
-- 提供免费 PDF 教程、配套 PPT 与 215M 教学模型下载
-- Extra Chapter 收录社区学习笔记与 Blog 并接受 PR
+- 8 章体系覆盖 NLP 基础到 Agentic-RL 的完整学习路径
+- 第 5 章基于 PyTorch 亲手搭建 LLaMA2 并完成预训练与微调全流程
+- 提供 Happy-LLM-Chapter5 两个 215M 教学模型下载与 ModelScope 创空间体验
+- PDF/PPT 教学资源开源免费，支持社区 PR 补充 Blog 章节
 
 ## 适用场景
 
 - 系统学习 Transformer 与 LLM 的原理和训练过程
-- 按章节复现代码，亲手搭建并训练一个小型 LLM
-- 了解 LoRA/QLoRA 高效微调与 Agentic RL 实践
+- 动手复现一个 215M 小型 LLM 的预训练与微调
+- 了解 RAG、Agent 与 Agentic-RL 等应用与前沿方法
+- 教学场景获取配套 PPT 课件资源
 
 ## 场景标签
 
@@ -44,8 +45,8 @@ Datawhale 出品的系统性 LLM 学习教程，共八章：前四章讲解 NLP 
 ## 证据(README 行号)
 
 > L22: &emsp;&emsp;本项目是一个**系统性的 LLM 学习教程**，将从 NLP 的基本研究方法出发，根据 LLM 的思路及原理逐层深入，依次为读者剖析 LLM 的架构基础和训练过程。同时，我们会结合目前 LLM 领域最主流的
-> L38: |学习与环境准备|分章依赖、硬件建议与实践入口|✅|
-> L46: |第七章 大模型应用|模型评测、RAG 检索增强、Agent 智能体|✅|
+> L44: |第五章 动手搭建大模型|实现 LLaMA2、训练 Tokenizer、预训练小型 LLM|✅|
+> L47: |第八章 Agentic-RL|GRPO、OPD、Search-R1、ReTool（Coding Agent-RL）|✅|
 
 ## 星数曲线
 
@@ -61,4 +62,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `1a15e20adffe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e7ca3330f99b` · [字段定义](../../DATASET.md)*

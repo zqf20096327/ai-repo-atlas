@@ -1,6 +1,6 @@
 # Ly-Systems-Lab/bit-agent
 
-⭐ 3 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Ly-Systems-Lab/bit-agent) · 组织维护 · 中文 README
+⭐ — · [GitHub]() · 组织维护 · 中文 README
 
 **本地优先的个人 AI 伙伴：聊天、记忆、控制端侧设备**
 
@@ -11,7 +11,7 @@ bit-agent 是一个本地优先的聊天与工具调用 Agent，核心在 app/co
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `permissive` | Apache-2.0 |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | `gpu-8g` | |

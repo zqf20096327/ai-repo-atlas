@@ -1,10 +1,10 @@
 # nejib1/Free-LLM
 
-⭐ 1,456 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
+⭐ 1,462 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nejib1/Free-LLM) · [官网](https://free-llm.com) · 个人维护
 
-**免费 LLM API 供应商清单与本地路由：找免费模型和 key**
+**为开发者聚合每日验证的免费 LLM API 与路由工具**
 
-追踪 85 家提供免费 LLM API 的供应商与 490+ 免费模型的数据仓库，表格每晚从 free-llm.com 数据库重建，逐家核对定价页与文档，每日测试可用性并记录免费额度变更。收录注册门槛（是否要卡/手机/邮箱）、速率限制、按模型归类；附带 Free-LLM Router，在本地聚合多把免费 key 暴露为单个 OpenAI/Anthropic 兼容端点并做故障切换，提供 JSON 数据源与 Agent Skill。面向寻找免费模型接入途径的开发者。
+追踪 88 个提供免费额度的 LLM API 服务商与 500+ 免费模型，每晚从数据库重建表格，逐条标注是否需要信用卡/手机号/邮箱及速率限制，并每日测试各服务商可用性。附带 Free-LLM Router：在本地把多个免费 key 叠加到一个 OpenAI/Anthropic 兼容地址，配额耗尽自动切换；提供 15 个框架的接入示例、Agent Skill 与 JSON 数据源。支持 npm、PowerShell、shell 脚本安装，密钥本地加密存储。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 85 家供应商、490+ 免费模型，标注注册门槛与速率限制
-- 每晚从数据库重建表格并每日实测供应商可用性
-- Free-LLM Router 聚合免费 key，暴露 OpenAI/Anthropic 兼容端点并故障切换
-- 提供 JSON 数据集、15 个框架接入示例与 Agent Skill
+- 88 个免费 API 服务商、500+ 模型，每晚重建并每日可用性检测
+- Free-LLM Router 将多个免费 key 叠加为单一 OpenAI/Anthropic 兼容端点并自动故障转移
+- 标注各服务商的注册门槛（无卡/邮箱/手机号）与速率限制
+- 提供 JSON feed、Agent Skill 与 15 个框架的接入示例
 
 ## 适用场景
 
-- 给个人项目找无需信用卡的免费 LLM API 和配额
-- 把多家的免费额度聚合到一个端点给编码代理用
-- 跟踪免费额度变动，及时更换失效的供应商
+- 为零成本接入免费 LLM API 挑选服务商
+- 把 Claude Code、Codex、Cursor 等编码代理接到免费模型上
+- 用路由器合并多个免费额度避免触发限流
 
 ## 场景标签
 
-`模型网关` `编码 Agent` `精选清单` · 领域:Agent 开发
+`模型网关` `精选清单` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17f3c7f5accf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `a067c4666f85` · [字段定义](../../DATASET.md)*

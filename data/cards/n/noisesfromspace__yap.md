@@ -1,6 +1,6 @@
 # noisesfromspace/yap
 
-⭐ 34 · Lua · MIT · 推送 2026-12-25 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
+⭐ 34 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/noisesfromspace/yap) · [官网](https://git.boers.email/martijn/yap) · 个人维护
 
 **让 LLM agent 对话成为可编辑 Neovim 缓冲区的编码代理插件**
 

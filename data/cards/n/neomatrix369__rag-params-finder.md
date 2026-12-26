@@ -1,6 +1,6 @@
 # neomatrix369/rag-params-finder
 
-⭐ 22 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/neomatrix369/rag-params-finder) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/neomatrix369/rag-params-finder) · 个人维护
 
 **RAG 参数扫描评测工具：用数据选最优配置**
 

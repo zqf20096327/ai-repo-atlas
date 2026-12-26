@@ -1,6 +1,6 @@
 # V1ki/dsh-plugin-subscriptions
 
-⭐ 686 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
+⭐ 686 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/V1ki/dsh-plugin-subscriptions) · 个人维护 · 中文 README
 
 **把多种订阅账号转成 DSH LLM 提供方的插件**
 

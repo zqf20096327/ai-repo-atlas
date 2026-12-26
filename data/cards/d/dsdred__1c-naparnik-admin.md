@@ -1,6 +1,6 @@
 # dsdred/1c-naparnik-admin
 
-⭐ 21 · Go · MIT · 推送 2026-12-17 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
+⭐ 21 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
 **为 1С:Напарник API 提供多协议网关与团队管理面板**
 

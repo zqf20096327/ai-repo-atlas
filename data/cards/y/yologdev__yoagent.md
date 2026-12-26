@@ -1,6 +1,6 @@
 # yologdev/yoagent
 
-⭐ 389 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
+⭐ 391 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yologdev/yoagent) · [官网](https://yologdev.github.io/yoagent/) · 组织维护 · 中文 README
 
 **Rust 的 agent 循环库：流式调用 7 种 LLM 协议并循环执行工具**
 

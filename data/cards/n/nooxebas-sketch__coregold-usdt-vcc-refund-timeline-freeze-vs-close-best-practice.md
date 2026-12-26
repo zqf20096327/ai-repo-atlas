@@ -1,6 +1,6 @@
 # nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice
 
-⭐ 26 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 27 · 推送 2026-12-22 · [GitHub](https://github.com/nooxebas-sketch/coregold-usdt-vcc-refund-timeline-freeze-vs-close-best-practice) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **虚拟卡用户的海淘退款到账时间线与冻结/注销操作指南**
 

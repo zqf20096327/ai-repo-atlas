@@ -1,6 +1,6 @@
 # Big-Dao/dsh-plugin-wsl-env
 
-⭐ 27 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 组织维护 · 中文 README
+⭐ 27 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Big-Dao/dsh-plugin-wsl-env) · [官网](https://github.com/Big-Dao/dsh-plugin-wsl-env#readme) · 组织维护 · 中文 README
 
 **让 Windows 端 DeepSeek Harness 桌面应用在 WSL 发行版内执行命令与文件操作**
 

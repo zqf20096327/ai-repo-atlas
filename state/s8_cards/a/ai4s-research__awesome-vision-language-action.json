@@ -1,1 +1,76 @@
-{"fn": "ai4s-research/awesome-vision-language-action", "sha": "c5e38d0bb668", "source": "readme", "identity": {"one_liner": "面向机器人/具身 AI 研究者的 VLA 模型论文与数据集清单", "review": "一份按主题组织的 Vision-Language-Action（VLA）精选清单，收录机器人与具身 AI 方向的基础模型、架构、基准与数据集，聚焦 2025–2026 年并标注开放发布情况。内容分为综述、通用/基础 VLA 模型等章节（目录 10 行略），每条条目附一句摘要说明其模型结构、训练数据与发布形式（代码/权重/数据），并接受社区贡献补充。MIT 许可。", "highlights": ["收录 VLA 综述、基础模型、基准与数据集，聚焦 2025–2026", "每条附结构/训练数据/开放发布情况的摘要", "MIT 许可，接受社区贡献"], "use_cases": ["查找机器人操作方向的 VLA 模型论文与开源权重", "为具身智能研究调研基准与数据集", "了解 VLA 领域的动作表示与架构分类方式"]}, "filters": {"ai_role": "ai-knowledge", "license_risk": "permissive", "deploy": null, "model_dep": null, "hardware": null, "install_friction": "low", "maturity": null}, "eval": {"target_user": "科研", "paper_url": null, "demo_url": null, "self_declared_early": {"flag": false, "lines": []}}, "links": {"scenario_tags": ["awesome清单", "机器人", "具身智能", "VLA", "论文集"], "domain": "机器人/具身智能 知识聚合", "alternative_to": [], "competitors_mentioned": [], "ecosystem_compat": []}, "intel": {"maintainer_type": "team", "zh_origin": false, "zh_origin_signals": []}, "trust": {"confidence": "high", "evidence": ["L3:  A curated list of Vision-Language-Action (VLA) models for robotics and embodied AI: foundation models, architectures, b", "L11: **Vision-Language-Action (VLA) models** map pixels and language instructions directly to robot actions, bringing interne"], "ver": 1, "prompt_ver": "1.4", "generated_at": "2026-12-26", "softened": null, "model_harness": {"model": "glm-5.3-flash", "thinking": "off", "max_tokens": 24000, "seed": null}}}
+{
+ "fn": "ai4s-research/awesome-vision-language-action",
+ "sha": "c5e38d0bb668",
+ "source": "readme",
+ "identity": {
+  "one_liner": "面向机器人/具身 AI 研究者的 VLA 模型论文与数据集清单",
+  "review": "一份按主题组织的 Vision-Language-Action（VLA）精选清单，收录机器人与具身 AI 方向的基础模型、架构、基准与数据集，聚焦 2025–2026 年并标注开放发布情况。内容分为综述、通用/基础 VLA 模型等章节（目录 10 行略），每条条目附一句摘要说明其模型结构、训练数据与发布形式（代码/权重/数据），并接受社区贡献补充。MIT 许可。",
+  "highlights": [
+   "收录 VLA 综述、基础模型、基准与数据集，聚焦 2025–2026",
+   "每条附结构/训练数据/开放发布情况的摘要",
+   "MIT 许可，接受社区贡献"
+  ],
+  "use_cases": [
+   "查找机器人操作方向的 VLA 模型论文与开源权重",
+   "为具身智能研究调研基准与数据集",
+   "了解 VLA 领域的动作表示与架构分类方式"
+  ]
+ },
+ "filters": {
+  "ai_role": "ai-knowledge",
+  "license_risk": "permissive",
+  "deploy": null,
+  "model_dep": null,
+  "hardware": null,
+  "install_friction": "low",
+  "maturity": null
+ },
+ "eval": {
+  "target_user": "科研",
+  "paper_url": null,
+  "demo_url": null,
+  "self_declared_early": {
+   "flag": false,
+   "lines": []
+  }
+ },
+ "links": {
+  "scenario_tags": [
+   "awesome清单",
+   "机器人",
+   "具身智能",
+   "VLA",
+   "论文集"
+  ],
+  "domain": "学习与行业",
+  "alternative_to": [],
+  "competitors_mentioned": [],
+  "ecosystem_compat": [],
+  "scenario_tags_v2": [
+   "curated-list"
+  ]
+ },
+ "intel": {
+  "maintainer_type": "team",
+  "zh_origin": false,
+  "zh_origin_signals": []
+ },
+ "trust": {
+  "confidence": "high",
+  "evidence": [
+   "L3:  A curated list of Vision-Language-Action (VLA) models for robotics and embodied AI: foundation models, architectures, b",
+   "L11: **Vision-Language-Action (VLA) models** map pixels and language instructions directly to robot actions, bringing interne"
+  ],
+  "ver": 1,
+  "prompt_ver": "1.4",
+  "generated_at": "2026-12-26",
+  "softened": null,
+  "model_harness": {
+   "model": "glm-5.3-flash",
+   "thinking": "off",
+   "max_tokens": 24000,
+   "seed": null
+  },
+  "vocab_ver": "1.0"
+ }
+}

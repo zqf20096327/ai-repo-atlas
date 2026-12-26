@@ -1,6 +1,6 @@
 # office233/MoneyPrinterPro
 
-⭐ 18 · JavaScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/office233/MoneyPrinterPro) · [官网](https://github.com/office233/MoneyPrinterPro) · 个人维护
+⭐ 19 · JavaScript · MIT · 推送 2026-05-28 · [GitHub](https://github.com/office233/MoneyPrinterPro) · [官网](https://github.com/office233/MoneyPrinterPro) · 个人维护
 
 **本地优先的虚拟人像图文生成管线：身份保持与质量把关**
 

@@ -1,6 +1,6 @@
 # G-man3207/oh-my-blood
 
-⭐ 3 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
+⭐ 6 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/G-man3207/oh-my-blood) · [官网](https://ohmyblood.com) · 个人维护
 
 **终端里的极简 AI 编码 agent，用 Blood 语言写的单二进制 omb**
 

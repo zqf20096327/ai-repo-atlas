@@ -1,6 +1,6 @@
 # GGUFloader/jynuu
 
-⭐ 4 · Rust · MIT · 推送 2026-12-21 · [GitHub](https://github.com/GGUFloader/jynuu) · [官网](https://jynuu.github.io/) · 组织维护
+⭐ 4 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GGUFloader/jynuu) · [官网](https://jynuu.github.io/) · 组织维护
 
 **本地优先的桌面 AI agent：运行 Qwen 模型编写代码并生成 Office 文档**
 

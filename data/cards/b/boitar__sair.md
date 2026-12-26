@@ -1,6 +1,6 @@
 # boitar/sair
 
-⭐ 57 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
+⭐ 58 · JavaScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/boitar/sair) · 个人维护 · 中文 README
 
 **为国行 Apple 智能替换底层大模型的代理重写插件**
 

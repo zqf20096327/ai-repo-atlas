@@ -1,6 +1,6 @@
 # axisvela/praxo-core-zig
 
-⭐ 3 · Zig · MIT · 推送 2026-12-24 · [GitHub](https://github.com/axisvela/praxo-core-zig) · [官网](https://axisvela.github.io/praxo-core/languages/zig/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **给开发者的可嵌入 Zig agent 框架：策略、工具、事件与检查点**
 
@@ -11,7 +11,7 @@ PRAXO-CORE AI agent 框架契约的 Zig 0.17 实现，MIT 许可，规范契约�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

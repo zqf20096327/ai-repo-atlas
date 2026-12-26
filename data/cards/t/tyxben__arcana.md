@@ -1,6 +1,6 @@
 # tyxben/arcana
 
-⭐ 232 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护
+⭐ 233 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/tyxben/arcana) · [官网](https://tyxben.github.io/arcana/) · 个人维护
 
 **LLM agent 的生产级 Python 运行时：预算控制与检查点恢复**
 

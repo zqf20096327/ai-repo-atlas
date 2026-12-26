@@ -1,6 +1,6 @@
 # ftooling/vertical-template
 
-⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ftooling/vertical-template) · [官网](https://ftooling.dev/) · 组织维护
+⭐ 11 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/vertical-template) · [官网](https://ftooling.dev/) · 组织维护
 
 **为 fcode 生成声明式 v2 vertical pack 与 MCP 服务的模板**
 

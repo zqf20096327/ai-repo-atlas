@@ -1,6 +1,6 @@
 # Wilson1030/riglock
 
-⭐ 79 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
+⭐ 109 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Wilson1030/riglock) · [官网](https://wilson1030.github.io/riglock/) · 个人维护 · 中文 README
 
 **为 coding agent 提供冷启动防自审与 0-token Git 守护的编排 CLI**
 

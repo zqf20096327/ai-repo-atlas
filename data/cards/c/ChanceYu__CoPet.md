@@ -1,6 +1,6 @@
 # ChanceYu/CoPet
 
-⭐ 47 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ChanceYu/CoPet) · 个人维护 · 中文 README
+⭐ 47 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChanceYu/CoPet) · 个人维护 · 中文 README
 
 **桌面宠物应用：实时呈现 AI Agent 的工作状态**
 

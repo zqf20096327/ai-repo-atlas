@@ -1,6 +1,6 @@
 # r0f1/datascience
 
-⭐ 4,705 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/r0f1/datascience) · 个人维护
+⭐ 4,706 · CC0-1.0 · 推送 2026-12-24 · [GitHub](https://github.com/r0f1/datascience) · 个人维护
 
 **面向 Python 数据科学实践者的资源策展清单**
 

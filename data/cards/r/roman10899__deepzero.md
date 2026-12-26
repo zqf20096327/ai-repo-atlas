@@ -1,6 +1,6 @@
 # roman10899/deepzero
 
-⭐ 4 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/roman10899/deepzero) · 个人维护
+⭐ 5 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/roman10899/deepzero) · 个人维护
 
 **AI agent 零 token 深网搜索 MCP/CLI，本地检索与引用核验**
 

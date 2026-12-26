@@ -1,6 +1,6 @@
 # sljeff/anycast
 
-⭐ 64 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sljeff/anycast) · [官网](https://anycast.website) · 个人维护
+⭐ 64 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/sljeff/anycast) · [官网](https://anycast.website) · 个人维护
 
 **iPhone/iPad 播客应用：双语实时字幕与单集 AI 问答**
 

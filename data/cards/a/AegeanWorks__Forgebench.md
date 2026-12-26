@@ -1,6 +1,6 @@
 # AegeanWorks/Forgebench
 
-⭐ 3 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
+⭐ 4 · Python · NOASSERTION · 推送 2026-12-20 · [GitHub](https://github.com/AegeanWorks/Forgebench) · 个人维护
 
 **面向模型修改的快速推理与编码基准工具**
 

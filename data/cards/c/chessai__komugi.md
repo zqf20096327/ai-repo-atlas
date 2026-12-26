@@ -1,6 +1,6 @@
 # chessai/komugi
 
-⭐ 3 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/chessai/komugi) · 个人维护
+⭐ 3 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chessai/komugi) · 个人维护
 
 **《猎人》军棋 Gungi 的 AlphaZero 式开源引擎**
 

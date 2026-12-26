@@ -1,6 +1,6 @@
 # timokoethe/Localight
 
-⭐ 19 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/timokoethe/Localight) · [官网](https://itstimo.me/projects/localight) · 个人维护
+⭐ 20 · Swift · MIT · 推送 2026-11-30 · [GitHub](https://github.com/timokoethe/Localight) · [官网](https://itstimo.me/projects/localight) · 个人维护
 
 **基于 Apple 设备端 Foundation Models 的 SwiftUI 聊天演示应用**
 

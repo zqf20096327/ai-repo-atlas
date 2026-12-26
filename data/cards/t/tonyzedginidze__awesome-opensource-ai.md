@@ -1,10 +1,10 @@
 # tonyzedginidze/awesome-opensource-ai
 
-⭐ 5,152 · Python · CC0-1.0 · 推送 2026-12-25 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
+⭐ 5,159 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/tonyzedginidze/awesome-opensource-ai) · [官网](https://awesomeosai.com) · 组织维护
 
-**面向 AI 构建者的开源项目精选清单，每日更新**
+**开源 AI 项目精选清单：帮 AI 开发者找模型/库/工具/基建**
 
-一个以 awesome-list 形式维护的开源 AI 项目目录，收录模型、库、基础设施、开发者工具、数据集与学习资源，并设定收录门槛（许可、公开可得性、采用度、可用性）。条目按核心框架、高性能计算库、Rust/Julia ML 框架、NLP 与 Transformers、数据处理等类别组织，每条附一句话说明与 GitHub stars 链接，目标是帮助读者不经翻目录堆即可找到可用资源。README 本身不含安装步骤，属纯清单型项目。
+面向用 AI 做开发的读者策划的开源项目清单，覆盖模型、库、基础设施、开发者工具、数据集与学习资源，每日更新。收录需满足许可、公开可得性、采用度与可用性等准入要求，并按深度学习框架、高性能计算库、Rust/Julia 框架、NLP 与 Transformers、数据处理等类别组织，每条附一句功能描述与 GitHub stars 链接。仓库本身不含可安装软件，仅提供清单与贡献指引。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按框架/计算库/语言生态/NLP/数据处理等类别组织的条目结构
-- 条目附带收录资格要求（许可、公开性、采用度、可用性）
-- 覆盖 PyTorch/JAX/Rust/Julia 多语言生态及 GPU 数据处理工具
-- 提供网站与 X 账号，每日更新并接受贡献
+- 按深度学习框架、计算库、NLP、数据处理等类别组织的开源 AI 项目清单
+- 收录需满足许可、公开性、采用度、可用性等准入要求
+- 覆盖 PyTorch/JAX/Rust/Julia 多生态及中文框架 PaddlePaddle
+- 附网站与 X 账号，持续每日更新
 
 ## 适用场景
 
-- 构建 AI 应用时查找开源模型、库与基础设施
-- 按类别浏览了解开源 AI 生态的工具分布
-- 为技术选型收集候选项目清单
+- 为 AI 项目选型时查找对应类别的开源框架和工具
+- 寻找数据处理、标注、版本管理等 ML 配套开源库
+- 发现各语言生态（Rust/Julia/JAX）中的机器学习框架
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: Curated open-source artificial intelligence models, libraries, infrastructure, and developer tools.
 > L22: Awesome Open Source AI is a curated list of open-source projects for people building with AI.
-> L24: The goal is to help readers find useful models, libraries, tools, infrastructure, datasets, and learning resources 
+> L30: ## 1. Core Frameworks & Libraries
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9c7794f5b719` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `22bd81f9c36d` · [字段定义](../../DATASET.md)*

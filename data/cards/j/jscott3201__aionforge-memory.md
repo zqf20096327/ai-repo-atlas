@@ -1,6 +1,6 @@
 # jscott3201/aionforge-memory
 
-⭐ 12 · Rust · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/jscott3201/aionforge-memory) · 个人维护
+⭐ 13 · Rust · Apache-2.0 · 推送 2026-07-11 · [GitHub](https://github.com/jscott3201/aionforge-memory) · 个人维护
 
 **Rust 编写的 AI agent 长期记忆基座，含 MCP 服务器**
 

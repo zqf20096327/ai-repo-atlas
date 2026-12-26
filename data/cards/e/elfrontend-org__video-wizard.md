@@ -1,6 +1,6 @@
 # elfrontend-org/video-wizard
 
-⭐ 18 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elfrontend-org/video-wizard) · 组织维护
+⭐ 19 · TypeScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/elfrontend-org/video-wizard) · 组织维护
 
 **自托管短视频 AI 工具集：选片、字幕、竖版渲染**
 

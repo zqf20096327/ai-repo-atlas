@@ -1,6 +1,6 @@
 # visserle/AnkiOps
 
-⭐ 26 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
+⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/visserle/AnkiOps) · 个人维护
 
 **将 Anki 卡组镜像为 Markdown 文件并双向同步的工具**
 

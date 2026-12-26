@@ -1,6 +1,6 @@
 # Comfy-Org/comfy-cli
 
-⭐ 1,092 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/Comfy-Org/comfy-cli) · [官网](https://docs.comfy.org/comfy-cli/getting-started) · 组织维护
+⭐ 1,093 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Comfy-Org/comfy-cli) · [官网](https://docs.comfy.org/comfy-cli/getting-started) · 组织维护
 
 **安装、运行和扩展 ComfyUI 的命令行工具**
 

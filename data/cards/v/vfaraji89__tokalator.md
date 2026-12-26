@@ -1,6 +1,6 @@
 # vfaraji89/tokalator
 
-⭐ 19 · TypeScript · AGPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
+⭐ 19 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/vfaraji89/tokalator) · [官网](https://tokalator.ai) · 个人维护
 
 **面向 AI 编码的上下文工程工具：token 预算与用量可视化**
 

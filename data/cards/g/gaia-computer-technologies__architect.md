@@ -1,6 +1,6 @@
 # gaia-computer-technologies/architect
 
-⭐ 12 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/gaia-computer-technologies/architect) · [官网](https://skills.sh/gaia-computer-technologies/architect) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-11-23 · [GitHub](https://github.com/gaia-computer-technologies/architect) · [官网](https://skills.sh/gaia-computer-technologies/architect) · 组织维护
 
 **为建筑师提供 45 个 Agent Skills 覆盖设计到施工全流程**
 

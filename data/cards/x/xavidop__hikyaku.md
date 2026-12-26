@@ -1,6 +1,6 @@
 # xavidop/hikyaku
 
-⭐ 3 · Go · MIT · 推送 2026-12-22 · [GitHub](https://github.com/xavidop/hikyaku) · [官网](https://xavidop.github.io/hikyaku/) · 个人维护
+⭐ — · [GitHub]() · 个人维护
 
 **面向消息中继场景的 CLI：多端点读写、AI 路由、消息不丢失**
 
@@ -11,7 +11,7 @@ Go 编写的消息中继工具：从 webhook、WebSocket、Kafka、SQS 等端点
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

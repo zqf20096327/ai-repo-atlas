@@ -1,6 +1,6 @@
 # a-tokyo/quantvec
 
-⭐ 11 · TypeScript · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/a-tokyo/quantvec) · [官网](https://quantvec.ahmedtokyo.com) · 个人维护
+⭐ 12 · TypeScript · Apache-2.0 · 推送 2026-09-17 · [GitHub](https://github.com/a-tokyo/quantvec) · [官网](https://quantvec.ahmedtokyo.com) · 个人维护
 
 **给 JS/TS 开发者的零训练向量量化与最近邻检索库**
 

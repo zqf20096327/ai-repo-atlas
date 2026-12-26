@@ -1,6 +1,6 @@
 # leverage-computer/zector
 
-⭐ 22 · Zig · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/leverage-computer/zector) · 组织维护
+⭐ 25 · Zig · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/leverage-computer/zector) · 组织维护
 
 **零第三方依赖的 Zig 嵌入式向量检索库**
 

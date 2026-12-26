@@ -1,6 +1,6 @@
 # Biki-hacker/seadive
 
-⭐ 3 · Rust · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/Biki-hacker/seadive) · [官网](https://biki-hacker.github.io/seadive/) · 个人维护
+⭐ 4 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Biki-hacker/seadive) · [官网](https://biki-hacker.github.io/seadive/) · 个人维护
 
 **Windows 原生 computer-use agent：观察桌面、AI 规划、本地执行**
 

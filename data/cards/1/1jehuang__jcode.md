@@ -1,6 +1,6 @@
 # 1jehuang/jcode
 
-⭐ 24,083 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
+⭐ 24,135 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/1jehuang/jcode) · [官网](https://jcode.sh) · 个人维护
 
 **Rust 编写的编码 agent 运行框架：并行多 agent 开发工作流**
 

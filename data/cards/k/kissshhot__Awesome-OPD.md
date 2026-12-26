@@ -1,6 +1,6 @@
 # kissshhot/Awesome-OPD
 
-⭐ 27 · Python · 推送 2026-10-10 · [GitHub](https://github.com/kissshhot/Awesome-OPD) · 个人维护 · 中文 README
+⭐ 27 · Python · 推送 2026-12-26 · [GitHub](https://github.com/kissshhot/Awesome-OPD) · 个人维护 · 中文 README
 
 **LLM 在策略蒸馏（OPD）论文策展清单：114 篇、双语摘要**
 

@@ -1,6 +1,6 @@
 # bharinosha/vibe-trading
 
-⭐ 157 · Python · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/bharinosha/vibe-trading) · [官网](https://bharinosha.github.io/vibe-trading/) · 个人维护
+⭐ 157 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/bharinosha/vibe-trading) · [官网](https://bharinosha.github.io/vibe-trading/) · 个人维护
 
 **面向交易者的多角色 AI 研究助手 CLI**
 

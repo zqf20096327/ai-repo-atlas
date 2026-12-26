@@ -1,6 +1,6 @@
 # LOGIN-TB/claude-skills
 
-⭐ 96 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LOGIN-TB/claude-skills) · 个人维护
+⭐ 95 · Python · MIT · 推送 2026-12-18 · [GitHub](https://github.com/LOGIN-TB/claude-skills) · 个人维护
 
 **面向 Claude 用户的德语 SKILL.md 技能集合仓库**
 

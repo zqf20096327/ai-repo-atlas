@@ -1,6 +1,6 @@
 # browseros-ai/BrowserOS
 
-⭐ 14,814 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/browseros-ai/BrowserOS) · [官网](https://BrowserOS.com) · 组织维护
+⭐ 14,823 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/browseros-ai/BrowserOS) · [官网](https://BrowserOS.com) · 组织维护
 
 **为 AI agent 打造的 Chromium 浏览器：让代理用你的登录会话干活**
 

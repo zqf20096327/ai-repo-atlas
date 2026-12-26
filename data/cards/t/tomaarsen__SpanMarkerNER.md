@@ -1,6 +1,6 @@
 # tomaarsen/SpanMarkerNER
 
-⭐ 478 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/tomaarsen/SpanMarkerNER) · [官网](https://tomaarsen.github.io/SpanMarkerNER/) · 个人维护
+⭐ 479 · Jupyter Notebook · Apache-2.0 · 推送 2026-04-10 · [GitHub](https://github.com/tomaarsen/SpanMarkerNER) · [官网](https://tomaarsen.github.io/SpanMarkerNER/) · 个人维护
 
 **基于 Transformers 的命名实体识别模型训练框架**
 

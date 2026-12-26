@@ -1,10 +1,10 @@
 # timmyy123/LLM-Hub
 
-⭐ 728 · Swift · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
+⭐ 729 · Swift · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/timmyy123/LLM-Hub) · [官网](https://llm-hub.app) · 个人维护
 
-**给移动与桌面用户的本地多模态 AI 应用套件**
+**手机与桌面上本地运行 LLM 与图像/视频/音乐生成的开源应用**
 
-开源的端侧 AI 应用，覆盖 Android、iOS、Windows、macOS 与 Linux（Desktop 版）。功能包括多轮聊天（RAG 记忆、联网搜索、多模态输入）、自主设备 Agent（函数调用、MCP 工具、Termux 命令生成）、Stable Diffusion 文生图、LTX-Video/SANA-Video 文生视频、本地音乐生成、离线转录（Whisper/Parakeet 等）、TTS 与语音克隆、图像放大与物体擦除、离线翻译等。针对手机 CPU/GPU/NPU 加速优化，宣称可在 8GB 手机运行 26b MoE 模型；Desktop 版可向其他应用提供 OpenAI/Anthropic 兼容 API，无需账号与云端。
+LLM Hub 是覆盖 Android、iOS 与 Windows/macOS/Linux 桌面端的开源应用，在设备本地运行 LLM 聊天、图像生成、视频生成与音乐生成，无需账号与云端。提供聊天（RAG 记忆、网页搜索、TTS）、自主 Agent（function calling、MCP 工具、Termux 命令执行）、Vibe Coder、离线转写（Whisper/Parakeet 等）、语音克隆、图片放大、视频生成等工具集，并支持对外提供 OpenAI 与 Anthropic 兼容 API。模型按 CPU/GPU/NPU 加速适配移动芯片。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地运行聊天、文生图、文生视频与音乐生成，无需账号与云端
-- AI Agent 支持设备函数调用、MCP 外部工具与 Termux shell 命令生成
-- Desktop 版可对外提供 OpenAI 与 Anthropic 兼容 API，并可在 Termux 中运行 Codex/Claude Code
-- 离线转录支持 Whisper、Moonshine、Parakeet、Granite Speech、ML Kit 等多种 ASR 模型
+- 本地多模态生成：图像、视频（LTX-Video/SANA-Video）、音乐（Stable Audio 3/Magenta Realtime 2）
+- AI Agent 支持 function calling、MCP 外部工具与 Termux 终端命令生成与执行
+- 支持在本地模型上运行 Codex 与 Claude Code 模式，无需 OpenAI/Anthropic 账号
+- 桌面端可对外提供 OpenAI 与 Anthropic 兼容 API
 
 ## 适用场景
 
-- 在没有网络的手机上离线聊天、转录和翻译
-- 在本地生成图片、视频和音乐素材
-- 让设备端 Agent 自动执行日历、短信、终端命令等操作
-- 把本地模型通过兼容 API 供给其他桌面应用使用
+- 在没有云端依赖的手机上本地聊天与生成图像/视频/音乐
+- 在 Android 上让 Agent 执行设备操作与 Termux 命令
+- 用桌面端为其他应用提供本地 OpenAI 兼容 API
+- 离线转写语音、翻译文本与图片 OCR
 
 ## 场景标签
 
-`图像生成` `语音合成` `视频生成` `RAG` · 领域:内容生成
+`聊天机器人` `编码 Agent` `图像生成` `视频生成` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7: **LLM Hub** is an open-source app for on-device LLM chat, image generation, video generation, and music generation, 
-> L63: |**Chat**|Multi-turn conversations with RAG memory, web search, TTS auto-readout, and multimodal input|
+> L64: |**AI Agent**|Autonomous device agent with function calling, interactive maps, device tools, MCP tools, and Termux 
 > L69: |**Music Generator**|Generate music and sound effects locally with Stable Audio 3 (Small Music, Small SFX, Medium) 
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `918441561ca8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d3fcc344ad64` · [字段定义](../../DATASET.md)*

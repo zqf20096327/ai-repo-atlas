@@ -1,6 +1,6 @@
 # galfrevn/airflow
 
-⭐ 30 · Python · Apache-2.0 · 推送 2026-12-23 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
+⭐ 30 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/galfrevn/airflow) · [官网](airflow.computer) · 个人维护
 
 **语音驱动的 macOS 操控代理：边说边执行电脑操作**
 

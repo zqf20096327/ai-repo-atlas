@@ -1,6 +1,6 @@
 # earthai-tech/pycsamt
 
-⭐ 48 · Python · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 个人维护
+⭐ 49 · Python · LGPL-3.0 · 推送 2026-12-20 · [GitHub](https://github.com/earthai-tech/pycsamt) · [官网](https://pycsamt.org) · 个人维护
 
 **电磁地球物理科研工具库：处理、反演、AI 辅助解释一体化**
 

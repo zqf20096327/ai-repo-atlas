@@ -1,6 +1,6 @@
 # chelinho139/wow-ai
 
-⭐ 205 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
+⭐ 206 · JavaScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/chelinho139/wow-ai) · 个人维护
 
 **让玩家在魔兽世界内与本地编码 Agent 对话的插件+桥接器**
 

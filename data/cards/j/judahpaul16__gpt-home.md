@@ -1,6 +1,6 @@
 # judahpaul16/gpt-home
 
-⭐ 655 · Python · GPL-3.0 · 推送 2026-12-23 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
+⭐ 655 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/judahpaul16/gpt-home) · [官网](https://hub.docker.com/r/judahpaul/gpt-home) · 个人维护
 
 **树莓派上的自托管语音家居助手，替代商业智能音箱**
 

@@ -1,6 +1,6 @@
 # MSWEIMZ/autodl-sniper
 
-⭐ 4 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/MSWEIMZ/autodl-sniper) · 个人维护 · 中文 README
+⭐ 5 · HTML · MIT · 推送 2026-11-15 · [GitHub](https://github.com/MSWEIMZ/autodl-sniper) · 个人维护 · 中文 README
 
 **面向 AutoDL 用户的 GPU 空闲监控与自动抢卡工具**
 

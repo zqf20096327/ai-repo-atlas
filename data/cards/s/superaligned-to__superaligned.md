@@ -1,6 +1,6 @@
 # superaligned-to/superaligned
 
-⭐ 10 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/superaligned-to/superaligned) · [官网](https://superaligned.to) · 组织维护
+⭐ 13 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/superaligned-to/superaligned) · [官网](https://superaligned.to) · 组织维护
 
 **为人类与 AI agent 提供确定性记忆的 Rust 知识图谱引擎**
 

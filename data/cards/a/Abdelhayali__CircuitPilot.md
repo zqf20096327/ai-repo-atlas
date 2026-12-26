@@ -1,6 +1,6 @@
 # Abdelhayali/CircuitPilot
 
-⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
+⭐ 20 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Abdelhayali/CircuitPilot) · [官网](https://pcbgo.site/) · 个人维护
 
 **AI 辅助的原理图/PCB/芯片设计工具，面向电子工程师**
 

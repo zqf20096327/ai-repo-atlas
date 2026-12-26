@@ -1,6 +1,6 @@
 # jinleiphys/FUSION
 
-⭐ 29 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 个人维护 · 中文 README
+⭐ 30 · Shell · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/jinleiphys/FUSION) · [官网](https://vibeinscience.com/) · 个人维护 · 中文 README
 
 **核物理科研 AI agent 技能集：装跑验证开源代码+离线文献库**
 

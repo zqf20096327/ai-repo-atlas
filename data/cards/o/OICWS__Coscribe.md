@@ -1,6 +1,6 @@
 # OICWS/Coscribe
 
-⭐ 115 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
+⭐ 114 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/OICWS/Coscribe) · [官网](https://oicws.github.io/Coscribe/) · 个人维护 · 中文 README
 
 **面向非技术用户的本地 Office 文档代理助手**
 

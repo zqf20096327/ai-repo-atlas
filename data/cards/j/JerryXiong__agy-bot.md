@@ -1,6 +1,6 @@
 # JerryXiong/agy-bot
 
-⭐ 76 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
+⭐ 77 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JerryXiong/agy-bot) · 个人维护 · 中文 README
 
 **面向 Google AI 订阅者的 macOS/iPhone/Web 多 Agent 消息客户端**
 

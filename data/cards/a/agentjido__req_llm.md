@@ -1,10 +1,10 @@
 # agentjido/req_llm
 
-⭐ 617 · Elixir · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
+⭐ 617 · Elixir · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/agentjido/req_llm) · [官网](https://jido.run/ecosystem/req_llm) · 组织维护
 
-**面向 Elixir 开发者的多提供商 LLM 调用统一接口库**
+**Elixir 开发者的统一 LLM 调用库：标准化多提供商请求与响应**
 
-构建在 Req 与 Finch 之上的 Elixir 库，用于调用各家 LLM API，将不同提供商的请求与响应标准化。提供 Vercel AI SDK 风格的高层函数（generate_text、stream_text、generate_object 等），支持文本、嵌入、图像、语音、转录、rerank、OCR 等操作元数据。集成路径分两类：注册的专属 provider 模块，以及经 LLMDB 执行契约的共享目录网关；本地运行时（Ollama、LM Studio、vLLM）有专属模块。模型元数据来自 LLMDB 依赖，含成本、上下文长度、弃用信息。通过 mix/Hex 安装。
+基于 Req 与 Finch 的 Elixir 包，用于调用 LLM API，在多家提供商之间统一请求与响应格式。提供受 Vercel AI SDK 启发的高层函数（generate_text/stream_text/generate_object 等），支持文本、嵌入、图像生成、语音、转录、rerank、OCR 与视频等操作。集成路径分两类：带专用模块的提供商，以及经共享目录网关走 OpenAI 兼容协议的提供商；模型元数据来自 LLMDB。通过 mix.exs 依赖或 Igniter 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 统一接口跨提供商调用 LLM API，基于 Req（请求/响应）与 Finch（流式）
-- 两类集成路径：专属 provider 模块与 OpenAI 兼容共享目录网关
-- 支持文本、嵌入、图像生成、语音、转录、rerank、OCR 操作
-- 提供应用自定义模型路由 behaviour（ReqLLM.Router）
+- 统一高层 API：generate_text/3、stream_text/3、generate_object/4 等
+- 支持 40+ 托管提供商及 Ollama/LM Studio/vLLM 本地运行时
+- 覆盖文本、嵌入、图像、语音、转录、rerank、OCR、视频操作
+- 模型元数据（成本、上下文长度、模态、弃用信息）由 LLMDB 提供
 
 ## 适用场景
 
-- 在 Elixir 应用中以同一 API 调用多家 LLM 提供商
-- 接入本地 Ollama/LM Studio/vLLM 运行时
-- 生成结构化 JSON 输出与嵌入
-- 在应用中实现自定义模型路由策略
+- 在 Elixir 应用中以同一接口接入多家 LLM 提供商
+- 对接本地 Ollama/vLLM 服务进行文本生成
+- 生成结构化 JSON 输出与多模态内容
+- 按应用自定义规则实现模型路由
 
 ## 场景标签
 
@@ -40,6 +40,7 @@
 
 > L13: A Req- and Finch-backed package to call LLM APIs that standardizes requests and responses across providers.
 > L17: LLM APIs are inconsistent. ReqLLM provides a unified, idiomatic Elixir interface with standardized requests and res
+> L21: - **High-level API** – Vercel AI SDK-inspired functions (`generate_text/3`, `stream_text/3`, `generate_object/4` an
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `b7d0e161f78b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2c8c772cbbfe` · [字段定义](../../DATASET.md)*

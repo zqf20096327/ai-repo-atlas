@@ -1,6 +1,6 @@
 # chatcomputer/chatcomputer
 
-⭐ 11 · Swift · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/chatcomputer/chatcomputer) · [官网](https://chatcomputer.github.io/) · 个人维护
+⭐ 12 · Swift · Apache-2.0 · 推送 2026-11-15 · [GitHub](https://github.com/chatcomputer/chatcomputer) · [官网](https://chatcomputer.github.io/) · 个人维护
 
 **AI 代理操作的 macOS 虚拟机：你对话，它点击打字交付成果**
 

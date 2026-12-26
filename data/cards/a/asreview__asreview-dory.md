@@ -1,6 +1,6 @@
 # asreview/asreview-dory
 
-⭐ 14 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/asreview/asreview-dory) · [官网](https://asreview.ai) · 组织维护
+⭐ 13 · Python · MIT · 推送 2026-11-30 · [GitHub](https://github.com/asreview/asreview-dory) · [官网](https://asreview.ai) · 组织维护
 
 **给系统综述研究者的 ASReview 扩展：提供深度学习分类与特征提取模型**
 

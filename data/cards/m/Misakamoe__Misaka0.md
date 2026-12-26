@@ -1,6 +1,6 @@
 # Misakamoe/Misaka0
 
-⭐ 24 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Misakamoe/Misaka0) · [官网](https://t.me/Misaka0_bot) · 组织维护 · 中文 README
+⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Misakamoe/Misaka0) · [官网](https://t.me/Misaka0_bot) · 组织维护 · 中文 README
 
 **自带 AI Agent 与 WebUI 管理后台的轻量 Telegram 机器人**
 

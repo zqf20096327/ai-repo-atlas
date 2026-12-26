@@ -1,6 +1,6 @@
 # mayank953/document-intelligence-system
 
-⭐ 31 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mayank953/document-intelligence-system) · 个人维护
+⭐ 32 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/mayank953/document-intelligence-system) · 个人维护
 
 **文档问答系统设计教学仓库：五个分支从 naive RAG 构建到 AWS 部署**
 

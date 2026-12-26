@@ -1,6 +1,6 @@
 # guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide
 
-⭐ 9 · 推送 2026-12-23 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
+⭐ 12 · 推送 2026-12-23 · [GitHub](https://github.com/guadalupemary48528-gif/coregold-gpt-live-1-2-web-vs-app-store-apple-pay-guide) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 个人维护 · 中文 README
 
 **教程：对比 ChatGPT 网页/应用订阅渠道并教绑卡付款**
 

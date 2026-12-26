@@ -1,6 +1,6 @@
 # v0lka/skills
 
-⭐ 40 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/v0lka/skills) · 个人维护
+⭐ 41 · Python · MIT · 推送 2026-12-09 · [GitHub](https://github.com/v0lka/skills) · 个人维护
 
 **面向研发任务的 AI agent 技能合集（研究/安全/开发）**
 

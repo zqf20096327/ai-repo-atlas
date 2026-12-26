@@ -1,6 +1,6 @@
 # KrintCoding/Translato
 
-⭐ 24 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/KrintCoding/Translato) · [官网](https://github.com/KrintCoding/Translato/releases/latest) · 个人维护
+⭐ 25 · C# · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/KrintCoding/Translato) · [官网](https://github.com/KrintCoding/Translato/releases/latest) · 个人维护
 
 **Windows 屏幕文本翻译覆盖工具：识别并原地覆盖显示译文**
 

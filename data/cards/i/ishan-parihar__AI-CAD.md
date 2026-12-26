@@ -1,6 +1,6 @@
 # ishan-parihar/AI-CAD
 
-⭐ 11 · Python · MIT · 推送 2026-11-02 · [GitHub](https://github.com/ishan-parihar/AI-CAD) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ishan-parihar/AI-CAD) · 个人维护
 
 **将自然语言描述生成 CAD 户型图并导出 DXF 的平台**
 

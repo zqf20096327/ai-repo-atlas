@@ -1,6 +1,6 @@
 # thehydra1/Ultimate-refiner
 
-⭐ 10 · Python · MIT · 推送 2026-12-17 · [GitHub](https://github.com/thehydra1/Ultimate-refiner) · 个人维护
+⭐ 11 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/thehydra1/Ultimate-refiner) · 个人维护
 
 **为 ComfyUI 提供 17 个 SDXL/DiT 精修节点的扩展套件**
 

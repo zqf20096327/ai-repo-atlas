@@ -1,6 +1,6 @@
 # xiaohui5206/let-ai-read-video
 
-⭐ 76 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
+⭐ 78 · Python · MIT · 推送 2026-12-20 · [GitHub](https://github.com/xiaohui5206/let-ai-read-video) · 个人维护 · 中文 README
 
 **本地视频转文字稿+关键帧的 Web UI 工具，供 AI 与人阅读视频**
 

@@ -1,6 +1,6 @@
 # parksben/opensider
 
-⭐ 20 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/parksben/opensider) · 个人维护 · 中文 README
+⭐ 21 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/parksben/opensider) · 个人维护 · 中文 README
 
 **浏览器侧栏客户端：驱动本地 ACP Agent 操作当前网页**
 

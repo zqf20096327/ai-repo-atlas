@@ -1,6 +1,6 @@
 # ZiChuanLan/meta-gateway
 
-⭐ 58 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ZiChuanLan/meta-gateway) · [官网](https://mg.015201314.xyz) · 个人维护 · 中文 README
+⭐ 59 · Go · MIT · 推送 2026-12-21 · [GitHub](https://github.com/ZiChuanLan/meta-gateway) · [官网](https://mg.015201314.xyz) · 个人维护 · 中文 README
 
 **自托管多通道 LLM 中继网关：统一上游、单令牌透传**
 

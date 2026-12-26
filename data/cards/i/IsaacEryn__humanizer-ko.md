@@ -1,6 +1,6 @@
 # IsaacEryn/humanizer-ko
 
-⭐ 83 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/IsaacEryn/humanizer-ko) · 个人维护
+⭐ 85 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/IsaacEryn/humanizer-ko) · 个人维护
 
 **去除韩语文本中 AI 写作痕迹的 agent 技能**
 

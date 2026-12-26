@@ -1,6 +1,6 @@
 # M-Colley/pedsumo
 
-⭐ 47 · HTML · MIT · 推送 2026-12-02 · [GitHub](https://github.com/M-Colley/pedsumo) · 组织维护
+⭐ 47 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/M-Colley/pedsumo) · 组织维护
 
 **科研用交通仿真库：模拟自动驾驶车与行人过街交互**
 

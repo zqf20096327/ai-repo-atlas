@@ -1,6 +1,6 @@
 # abhimanyu-jain/PRML_Solutions
 
-⭐ 13 · 推送 2026-12-03 · [GitHub](https://github.com/abhimanyu-jain/PRML_Solutions) · 个人维护
+⭐ 14 · 推送 2026-12-03 · [GitHub](https://github.com/abhimanyu-jain/PRML_Solutions) · 个人维护
 
 **PRML 教材全部习题的个人解答仓库**
 

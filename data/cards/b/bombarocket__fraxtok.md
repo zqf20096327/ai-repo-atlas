@@ -1,6 +1,6 @@
 # bombarocket/fraxtok
 
-⭐ 3 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/bombarocket/fraxtok) · [官网](https://www.tiktok.com/@fraspix1) · 个人维护
+⭐ 3 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bombarocket/fraxtok) · [官网](https://www.tiktok.com/@fraspix1) · 个人维护
 
 **跳过 TikTok 视频内嵌广告的修改版 APK**
 

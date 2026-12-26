@@ -1,6 +1,6 @@
 # StanfordVL/GibsonEnv
 
-⭐ 949 · C · MIT · 推送 2026-10-20 · [GitHub](https://github.com/StanfordVL/GibsonEnv) · [官网](http://gibsonenv.stanford.edu/) · 组织维护
+⭐ 948 · C · MIT · 推送 2026-10-20 · [GitHub](https://github.com/StanfordVL/GibsonEnv) · [官网](http://gibsonenv.stanford.edu/) · 组织维护
 
 **供具身智能体在真实感场景中训练感知的仿真环境**
 

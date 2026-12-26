@@ -1,10 +1,10 @@
 # legeling/awesome-codex-pet
 
-⭐ 1,376 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
+⭐ 1,377 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/legeling/awesome-codex-pet) · [官网](https://codexpet.top) · 个人维护 · 中文 README
 
-**为 Codex 桌宠用户提供社区宠物图鉴与一键安装目录**
+**为 Codex 用户提供社区像素桌宠画廊与一键安装**
 
-本仓库是 codexpet.top 网站的源目录，收录 409 个社区制作的 Codex 桌宠包，按游戏角色、动漫角色、原创角色等 11 个类别组织，含创作者署名与合集元数据。用户通过 npx 一条命令即可安装宠物，无需克隆仓库；安装器校验清单与 SHA-256 哈希、暂存文件后再激活。代码 MIT、宠物素材 CC BY-NC 4.0；素材许可证含非商业条款。需 Node.js 20+，支持 macOS/Linux/Windows，另提供角色点播（无交付保证）。
+一个社区制作的 Codex 宠物策展画廊，收录 411 个宠物、11 个分类，配套网站 codexpet.top 提供动画预览、创作者署名、周排行与收藏统计。仓库保存可安装的宠物包（submission.json、pet.json、spritesheet.webp）、集合元数据、校验工具与贡献历史。通过 npx 一条命令安装，无需克隆仓库，支持 macOS/Linux/Windows；安装器校验 manifest 与 SHA-256 哈希。代码 MIT，素材 CC BY-NC 4.0；v1/v2 两种精灵图规格均可安装。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 409 个宠物包、11 个类别，含完整动画预览与创作者署名
-- npx 一条命令安装，无需克隆仓库，跨三平台
-- 安装器校验清单与 SHA-256，支持固定版本与不可变 commit 的可复现安装
-- v2 精灵图支持 16 方向朝向，保留 v1 兼容安装
+- 411 个宠物包、11 个分类，含游戏/动漫/原创角色
+- npx 一条命令安装，无需克隆仓库，三平台通用
+- 安装器校验 manifest 与 SHA-256，替换需 --force
+- 贡献者可用 Codex 创建、修复并提交宠物
 
 ## 适用场景
 
-- 给 Codex CLI 换一个喜欢的角色桌宠
-- 浏览社区宠物合集并一键安装
-- 提交角色需求让社区贡献者制作像素宠物
+- 为 Codex 安装喜欢的像素桌宠
+- 浏览社区宠物的完整动画预览
+- 提交角色请求由社区贡献者制作
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:桌面工具/内容目录
 
 ## 证据(README 行号)
 
 > L7:  Awesome Codex Pet is a free community pet gallery. Browse complete animations like a pet store, install a favorite 
-> L13: pets: 409 categories: 11 languages: en | zh--CN | ko | ja | es code: MIT assets: CC BY--NC 4.0 install: one command
+> L15: This repository is the source catalog behind codexpet.top: it keeps installable pet packages, creator attribution, 
 > L55: npx --yes @legeling/codex-pet install firefly--lingxiaotian
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `def79f410acf` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `f34bbb8be47f` · [字段定义](../../DATASET.md)*

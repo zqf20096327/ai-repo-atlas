@@ -1,6 +1,6 @@
 # nalamap/nalamap
 
-⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 个人维护
+⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nalamap/nalamap) · [官网](http://www.nalamap.org/) · 个人维护
 
 **用自然语言创建 Web 地图并分析地理空间数据的开源平台**
 

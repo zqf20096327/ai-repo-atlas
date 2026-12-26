@@ -1,6 +1,6 @@
 # lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit
 
-⭐ 11 · 推送 2026-12-23 · [GitHub](https://github.com/lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
+⭐ 15 · 推送 2026-12-23 · [GitHub](https://github.com/lashbrookauda-design/coregold-copilot-price-hike-ai-finops-team-budget-audit) · [官网](https://app.coregold.io/signup?invite_code=ADvlj9b) · 组织维护 · 中文 README
 
 **面向个人与团队的 AI 订阅虚拟卡管理教程（CoreGold）**
 

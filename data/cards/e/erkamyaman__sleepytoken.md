@@ -1,10 +1,10 @@
 # erkamyaman/sleepytoken
 
-⭐ 2,743 · Rust · MIT · 推送 2026-12-24 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
+⭐ 2,799 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/erkamyaman/sleepytoken) · 个人维护
 
-**夜间调度已装编码代理消耗剩余额度，把笔记想法做成项目**
+**夜间调度已有编码 agent 消耗剩余额度的 CLI**
 
-一个 CLI 编排器：读取用户与各编码代理的会话记录、Markdown/Org 笔记、TODO 注释、GitHub issues 等来源，对反复出现的想法排序并挑选当晚任务；逐项生成 SPEC.md 后，让用户已安装的代理（Claude Code、Codex、Gemini CLI、Grok CLI 等）并行执行，额度耗尽则等待窗口重置并由下一代理接手，晨间输出报告。各任务文件夹为独立 git 仓库，逐次 checkpoint，修复停留在本地分支不推送。提供 brew/npm/cargo 安装与预编译二进制。
+Rust 编写的 CLI 工具，在用户睡眠时段运行其已安装的编码 agent（Claude Code、Codex、Gemini CLI 等），把订阅窗口内未用完的额度转为实际工作：读取 agent 会话、Markdown/Org 笔记、TODO 注释与 GitHub issues 等想法来源，排序后由 agent 生成 SPEC 并并行构建，额度耗尽的任务在窗口重置后继续。每个任务为独立 git 仓库并逐次 checkpoint，清晨生成 REPORT.md。默认不发送任何内容，敏感信息在交给 picking agent 前替换为占位符。
 
 ## 筛选速览
 
@@ -13,33 +13,32 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 读取 21 天内代理会话与多种笔记源，按频次/新近度对想法排序
-- 按各代理可读的额度与重置时间规划调度，额度耗尽后窗口重置再续
-- 任务文件夹独立 git 仓库，每次运行一个 checkpoint commit
-- 本地 Web 页面（仅 127.0.0.1）实时查看当晚运行
+- 读取 7 类想法来源（agent 会话、笔记、issues 等）并按重复度与时间排序
+- 并行调度多个 agent，额度用尽自动挂起、窗口重置后接续
+- 任务落盘为独立 git 仓库，每次运行一个 checkpoint commit
+- 敏感信息（密钥/密码/邮箱）在发送前替换为 [redacted]
 
 ## 适用场景
 
-- 睡前把订阅套餐里将过期的额度变成实际产出的任务
-- 让代理通宵处理笔记里搁置已久的想法与仓库修复
-- 早上查看报告决定保留、继续或丢弃夜间成果
+- 睡觉前启动，把订阅剩余额度用来完成笔记里搁置的想法
+- 给 agent 指定具体任务（研究、发布素材、仓库修复）跑一整夜
+- 清晨查看报告并决定保留、续做或丢弃每个产出分支
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L6: Your AI usage resets at 3am with 40% still unused. sleepytoken spends it. It reads your notes and agent sessions, pi
-> L33:  Every agent works in parallel. When one hits its limit, the next takes the task over from <code>NOTES.md</code>. W
 > L100: Every agent installed on your `PATH` takes part. Each one runs headless, in the task's folder:
+> L111: |OpenCode, Qwen Code, Droid, Amp, Goose, Crush, Aider|their headless modes (Qwen `--yolo`, Droid `--auto medium`, 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `90156d81212b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a4eafa43e465` · [字段定义](../../DATASET.md)*

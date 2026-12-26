@@ -1,10 +1,10 @@
 # itayinbarr/little-coder
 
-⭐ 2,782 · TypeScript · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
+⭐ 2,783 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/itayinbarr/little-coder) · [官网](https://itayinbarr.github.io/little-coder/) · 个人维护
 
-**面向小参数本地模型的终端编码 agent（基于 pi）**
+**为本地小模型调优的终端编码 Agent**
 
-基于 pi 构建的终端编码 agent，针对小型本地模型调优：pi 提供 agent 循环、多 provider API、TUI 与会话树，little-coder 在其上叠加约 30 个扩展、30 个技能文件与 Python 基准 harness，冷启动上下文约 7k token。提供 Plan Mode（sub-coder 调研+澄清提问+计划落盘）、Deep Research、子会话派发、后台任务、分阶段模型切换与缓存命中率状态栏。默认对接本地 llama.cpp 上的 Qwen4-35B-A3B，也支持 Ollama、LM Studio 与 Anthropic/OpenAI 云模型。需 Node.js 22.19+。
+little-coder 是面向小型本地模型的终端编码 Agent，在 pi 之上叠加约 30 个扩展、30 个技能 markdown 文件与 Python 基准测试 harness。提供 Plan Mode（子 Agent 研究并生成计划）、Deep Research、dispatch 子 Agent、后台任务、分阶段模型选择、缓存命中状态行等功能。默认模型为本地 llama.cpp 服务上的 Qwen 模型，也支持 Anthropic/OpenAI/Ollama/LM Studio。通过 npm 或安装脚本分发，需 Node.js 22.19+。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 默认模型为本地 llama.cpp 上的 Qwen4-35B-A3B，启动时自动探测服务端上下文窗口
-- Plan Mode 与 /implement 分离调研与执行，计划以独立会话实施
-- 子会话 sub-coder 默认只读派发，支持后台任务与按阶段切换模型
-- 状态栏显示缓存命中率、上下文用量与自动压缩状态
+- 针对小本地模型调优的 Agent 扩展集与约 7k token 冷启动上下文
+- Plan Mode 与 /implement 分离规划与执行，支持分阶段选模型
+- dispatch 只读子 Agent 可并行研究并汇报，不污染主会话
+- 状态行显示缓存命中率、上下文用量与自动压缩状态
 
 ## 适用场景
 
-- 在笔记本上用本地小模型对项目代码进行读写编辑
-- 让 agent 先生成计划再切模型实施，节省上下文
-- 用后台任务跑训练/构建并在事件触发时唤醒模型
-- 对比不同 provider（本地/云端）模型的编码表现
+- 在没有 GPU 集群的笔记本上运行本地模型写代码
+- 让小模型按计划模式先研究再实施改动
+- 对小型编码模型在 Aider Polyglot 等基准上跑测试
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L5: **A coding agent tuned for small local models, built on top of pi.**
 > L13: little-coder is **pi + 30-odd extensions + 30 skill markdown files + a Python benchmark harness**. It doesn't fork 
-> L53: This is the canonical setup little-coder is tuned for: a local llama.cpp server hosting Qwen4-35B-A3B (Qwen3.6-35B-
+> L50: little-coder --model llamacpp/qwen4-35b-a3b     # or name one explicitly
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `e67f7a0547b9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `731d63308a36` · [字段定义](../../DATASET.md)*

@@ -1,6 +1,6 @@
 # mirichard/pm-tools-templates
 
-⭐ 29 · JavaScript · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/mirichard/pm-tools-templates) · [官网](https://mirichard.github.io/pm-tools-templates) · 个人维护
+⭐ 29 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mirichard/pm-tools-templates) · [官网](https://mirichard.github.io/pm-tools-templates) · 个人维护
 
 **项目经理的开源模板库：150 个规划与管理模板**
 

@@ -1,6 +1,6 @@
 # hawerjamon/gpt-pojia
 
-⭐ 283 · Python · NOASSERTION · 推送 2026-12-23 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
+⭐ 288 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/hawerjamon/gpt-pojia) · [官网](https://hawerjamon.github.io/gpt-pojia/) · 个人维护 · 中文 README
 
 **GPT/Codex CLI 破甲提示词包与回归测试工具**
 

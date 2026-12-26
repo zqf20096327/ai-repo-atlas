@@ -1,6 +1,6 @@
 # firish/webfetch
 
-⭐ 63 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/firish/webfetch) · 个人维护
+⭐ 62 · Python · MIT · 推送 2026-07-23 · [GitHub](https://github.com/firish/webfetch) · 个人维护
 
 **本地运行的 LLM 联网搜索工具：搜索→抓取→压缩流水线**
 

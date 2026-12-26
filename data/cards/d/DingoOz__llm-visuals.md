@@ -1,6 +1,6 @@
 # DingoOz/llm-visuals
 
-⭐ 252 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DingoOz/llm-visuals) · 个人维护
+⭐ 254 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/DingoOz/llm-visuals) · 个人维护
 
 **本地 LLM 终端实时仪表盘：展示 tok/s、TTFT、GPU 与 MoE 路由**
 

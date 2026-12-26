@@ -1,6 +1,6 @@
 # guy915/open-coscientist
 
-⭐ 19 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/guy915/open-coscientist) · [官网](https://open-coscientist.com) · 个人维护
+⭐ 19 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/guy915/open-coscientist) · [官网](https://open-coscientist.com) · 个人维护
 
 **把研究目标转化为带文献依据排序假设的多智能体科研工具**
 

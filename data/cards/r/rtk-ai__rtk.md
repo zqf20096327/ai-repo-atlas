@@ -1,6 +1,6 @@
 # rtk-ai/rtk
 
-⭐ 91,153 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/rtk-ai/rtk) · [官网](https://www.rtk-ai.app) · 组织维护
+⭐ 91,245 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rtk-ai/rtk) · [官网](https://www.rtk-ai.app) · 组织维护
 
 **为 AI 编码代理压缩命令输出以降低 token 消耗的 CLI 代理**
 

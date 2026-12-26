@@ -1,6 +1,6 @@
 # SdSarthak/AegisAI
 
-⭐ 103 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/SdSarthak/AegisAI) · [官网](https://github.com/SdSarthak/AegisAI) · 组织维护
+⭐ 104 · Python · NOASSERTION · 推送 2026-12-10 · [GitHub](https://github.com/SdSarthak/AegisAI) · [官网](https://github.com/SdSarthak/AegisAI) · 组织维护
 
 **给 AI 系统团队提供开源 EU AI Act 合规、LLM 防护与法规问答平台**
 

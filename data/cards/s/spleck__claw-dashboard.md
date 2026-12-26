@@ -1,6 +1,6 @@
 # spleck/claw-dashboard
 
-⭐ 120 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/spleck/claw-dashboard) · [官网](https://www.npmjs.com/package/claw-dashboard) · 个人维护
+⭐ 119 · JavaScript · MIT · 推送 2026-12-11 · [GitHub](https://github.com/spleck/claw-dashboard) · [官网](https://www.npmjs.com/package/claw-dashboard) · 个人维护
 
 **为 OpenClaw 网关运维者提供终端实时监控面板**
 

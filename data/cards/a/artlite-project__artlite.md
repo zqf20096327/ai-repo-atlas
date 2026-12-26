@@ -1,6 +1,6 @@
 # artlite-project/artlite
 
-⭐ 40 · Python · LGPL-2.1 · 推送 2026-12-25 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 个人维护
+⭐ 41 · Python · LGPL-2.1 · 推送 2026-12-26 · [GitHub](https://github.com/artlite-project/artlite) · [官网](https://artlite-project.github.io) · 个人维护
 
 **面向 AMD Ryzen AI XDNA 2 NPU 的本地推理引擎与 API 服务器**
 

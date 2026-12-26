@@ -1,10 +1,10 @@
 # ChrisChen667788/wind-comic
 
-⭐ 779 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
+⭐ 781 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ChrisChen667788/wind-comic) · [官网](https://github.com/ChrisChen667788/wind-comic) · 个人维护 · 中文 README
 
-**多 Agent AI 流水线：一句话文本生成完整短剧成片**
+**多 Agent AI 工作室：一句话生成完整短剧**
 
-面向个人创作者与团队的短剧生成工作室：输入一句话，经 8 角色多 Agent 流水线（编剧、导演、制片、角色设计、分镜、口型、剪辑等）产出剧本、角色设定、分镜、配音、时间线与 mp4。采用 LLM 网关与 12+ 媒体引擎路由（多引擎竞速，先产出合格片段者胜），包含 Vision-Audit 重试循环、3D 模型库与导演控片台、实时多人协作时间线。数据库双驱动 SQLite/PostgreSQL，需 Node 20+，MIT 许可。
+以多 Agent 流水线组织创作：写手、导演、制片、角色设计、分镜、配音、剪辑等 8 个角色按一致性契约交接，从一句话生成剧本、角色设定、多镜头分镜、配音、时间线与最终 mp4。提供导演控片台（3D 布景、镜头调度、布局草图）、可复用角色与 3D 模型库、实时多人协作时间线、Vision-Audit 重试与多引擎竞速。LLM 网关可切换/回退多个模型供应商，媒体引擎经统一路由接入 12+ 个；数据库双驱动（SQLite/PostgreSQL）。Node 20+ 运行，MIT 许可，提供 npm/docker/源码安装途径。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 8 角色多 Agent 流水线：文本→剧本→分镜→配音→mp4
-- LLM 网关带回退（DeepSeek→MiniMax），12+ 媒体引擎经统一路由接入
-- Vision-Audit 重试循环（低于 70 分镜头自动重生成）与多引擎竞速
-- 3D 模型库复用（GLB 上传，24 个内置白模，Blender 脚本生成）
+- 8 角色 Agent 流水线，各环节产物独立持久化且可单独重跑
+- LLM 网关零代码改动回退 DeepSeek → MiniMax，12+ 媒体引擎统一路由
+- 导演控片台：3D 布景、几何推导景别/机位、生成前确定性构图审计
+- 多引擎竞速（Seedance/Kling/Veo/Vidu 先出合格片段者胜）与 Vision-Audit 自动重生成
 
 ## 适用场景
 
-- 把一句创意或长篇小说快速拆分为可成片的短剧集
-- 团队协作编辑时间线并逐镜头导演式重拍
-- 用统一角色设定保证多镜头角色一致性
+- 从一句话或长篇小说自动生成带分镜与配音的短剧成片
+- 团队在多人时间线上协作剪辑与改写镜头
+- 利用 3D 模型库与布局草图控制镜头构图后再生成
 
 ## 场景标签
 
-`多智能体` `视频生成` · 领域:Agent 开发
+`多智能体` `视频生成` `AI 写作` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5:  One sentence in. A finished short-form drama out — script, cast, storyboards, voiceover, timeline, mp4.
-> L59:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
 > L44: It works because it doesn't try to be one giant model. It's an **honest multi-agent pipeline** where each role (Wri
+> L59:  **System architecture** — five layers, top to bottom. The **Director** threads control across the seven pipeline a
+> L6:  Multi-agent AI studio · reusable characters · novel→season splitting · director's control room · real-time collab ·
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `a2c6e1913d5a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `25f23c7aae66` · [字段定义](../../DATASET.md)*

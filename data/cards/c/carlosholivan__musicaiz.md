@@ -1,6 +1,6 @@
 # carlosholivan/musicaiz
 
-⭐ 194 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/carlosholivan/musicaiz) · [官网](https://carlosholivan.github.io/musicaiz) · 个人维护
+⭐ 194 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/carlosholivan/musicaiz) · [官网](https://carlosholivan.github.io/musicaiz) · 个人维护
 
 **为音乐研究者提供符号音乐生成、评估与分析的 Python 库**
 

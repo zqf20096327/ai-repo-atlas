@@ -1,6 +1,6 @@
 # ftooling/fmath
 
-⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/ftooling/fmath) · [官网](https://ftooling.dev/) · 个人维护
+⭐ 10 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/ftooling/fmath) · [官网](https://ftooling.dev/) · 个人维护
 
 **为 fcode 提供精确计算与形式化验证的垂直工具包**
 

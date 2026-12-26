@@ -1,6 +1,6 @@
 # EvoScientist/EvoScientist
 
-⭐ 5,075 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/EvoScientist/EvoScientist) · [官网](https://EvoScientist.ai/) · 组织维护 · 中文 README
+⭐ 5,077 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/EvoScientist/EvoScientist) · [官网](https://EvoScientist.ai/) · 组织维护 · 中文 README
 
 **自我进化的 AI 科研代理：规划实验、查文献、写代码、出报告**
 

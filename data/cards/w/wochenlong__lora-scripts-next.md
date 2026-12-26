@@ -1,6 +1,6 @@
 # wochenlong/lora-scripts-next
 
-⭐ 303 · Python · AGPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
+⭐ 304 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/wochenlong/lora-scripts-next) · [官网](https://wochenlong.github.io/lora-scripts-next/) · 组织维护 · 中文 README
 
 **Windows 中文 LoRA 训练 GUI：本地显卡训练角色/画风 LoRA**
 

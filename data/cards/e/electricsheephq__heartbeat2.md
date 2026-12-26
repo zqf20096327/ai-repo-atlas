@@ -1,10 +1,10 @@
 # electricsheephq/heartbeat2
 
-⭐ 427 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
+⭐ 428 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/electricsheephq/heartbeat2) · 个人维护
 
-**让 Hermes agent 在消息间隙自主工作的唤醒与监视插件**
+**给 Hermes agent 增加定时唤醒、观察者与角色的插件**
 
-Hermes 的插件，为 agent 提供消息间隙的自主运行机制：定时唤醒、确定性 watcher（文件、进程、URL、只读命令、Hermes 事件）与可长期持有的角色（含笔记本与自设节奏）。调度持久化在 SQLite，按墙钟时间运行，支持每日回合数、消息数与花费上限、免打扰时段与未应答静音。watcher 在条件满足前不产生模型调用。通过 hermes 插件命令安装，需 Hermes ≥0.21.6 与消息网关或 0.23+ 桌面/TUI 会话。
+Hermes 插件，让 agent 在消息之间持续工作：支持角色（带章程、笔记本与自设节奏）、自主时间、定时跟进与确定性观察者（文件/进程/URL/命令/Hermes 事件，条件满足前不消耗模型调用）。所有唤醒在同一聊天、同一模型内进行。通过 SQLite 持久化调度，提供每日回合数、消息数与花费上限、静默时段、无应答静音等预算护栏，并给出 /pulse 系列命令查看状态。需 Hermes ≥ 0.21.6 与消息网关或 0.23+ 桌面/TUI，Python ≥ 3.11。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Hermes 的插件，为 agent 提供消息间隙的自主运行机制：定时唤
 
 ## 能力要点
 
-- 确定性 watcher 在条件满足前不消耗模型调用
-- SQLite 持久化调度，重启/休眠后错过的触发合并为一次
-- 每日回合/消息/花费预算与静音时段护栏
-- 角色（charter+笔记本+节奏）与自主时间机制
+- 确定性观察者在条件满足前不消耗模型调用
+- SQLite 墙钟持久调度，重启/睡眠后错过的触发合并为一次
+- 每日回合、消息与花费上限、静默时段与静音等预算护栏
+- 角色（role）机制：长期职责、笔记本与 agent 自设节奏
 
 ## 适用场景
 
-- 让 agent 盯着测试日志，失败时主动来汇报
-- 给 agent 分派发布说明、社交草稿等长期职责
-- 设定定时提醒与沉默后回访，由 agent 主动发起消息
+- 让 agent 盯夜间构建，失败时主动发消息
+- 把发布说明、社媒草稿等长期职责交给 agent 定期处理
+- 设置提醒，agent 到点主动发起对话
+- 限制 agent 每日回合与花费，防止消息刷屏
 
 ## 场景标签
 
-`工作流自动化` · 领域:效率与自动化
+`工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L1: HeartBeat 2.0: wakes and watchers for Hermes agents
-> L43: - **Follow-ups and watchers.** A follow-up at a set time, a recurring check, a check-in after a long silence, or a 
-> L127: ## How it works
+> L19: It needs Hermes ≥ 0.21.6 with a messaging gateway (Telegram, Discord, Slack, WhatsApp and the other gateway platfor
+> L44: - **Same conversation, same model.** Every wake is a turn in the chat it belongs to, on that chat's own model. Ther
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `91815d8d9fda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ccdd99b28672` · [字段定义](../../DATASET.md)*

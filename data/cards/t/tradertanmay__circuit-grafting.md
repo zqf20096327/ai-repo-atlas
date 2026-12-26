@@ -1,6 +1,6 @@
 # tradertanmay/circuit-grafting
 
-⭐ 4 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tradertanmay/circuit-grafting) · [官网](https://tradertanmay.github.io/circuit-grafting/) · 个人维护
+⭐ 5 · Python · Apache-2.0 · 推送 2026-12-02 · [GitHub](https://github.com/tradertanmay/circuit-grafting) · [官网](https://tradertanmay.github.io/circuit-grafting/) · 个人维护
 
 **将精确算术电路零梯度编译进预训练 LLM 权重的研究复现套件**
 

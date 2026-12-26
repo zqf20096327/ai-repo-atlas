@@ -1,6 +1,6 @@
 # alamops/agetor
 
-⭐ 149 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/alamops/agetor) · [官网](https://agetor.dev) · 个人维护
+⭐ 150 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/alamops/agetor) · [官网](https://agetor.dev) · 个人维护
 
 **本地优先看板，并行运行多个 CLI 编码 agent，每个任务独立 git worktree**
 

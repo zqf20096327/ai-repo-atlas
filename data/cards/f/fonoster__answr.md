@@ -1,6 +1,6 @@
 # fonoster/answr
 
-⭐ 12 · Go · MIT · 推送 2026-12-25 · [GitHub](https://github.com/fonoster/answr) · [官网](https://fonoster.com) · 组织维护
+⭐ 14 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/fonoster/answr) · [官网](https://fonoster.com) · 组织维护
 
 **语音 AI agent 的预编译器与运行时，通话前完成 LLM 工作**
 

@@ -1,6 +1,6 @@
 # axisvela/praxo-core-c
 
-⭐ 5 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/axisvela/praxo-core-c) · [官网](https://axisvela.github.io/praxo-core/languages/c/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向 C 开发者的可嵌入 AI Agent 框架实现**
 
@@ -11,7 +11,7 @@ PRAXO-CORE 契约的 C11 实现，提供策略、工具调用、事件与检查�
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | MIT |
+| 许可风险 | `permissive` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |

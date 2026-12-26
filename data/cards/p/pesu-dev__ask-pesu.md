@@ -1,6 +1,6 @@
 # pesu-dev/ask-pesu
 
-⭐ 11 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/pesu-dev/ask-pesu) · [官网](https://huggingface.co/spaces/pesu-dev/askpesu) · 组织维护
+⭐ 11 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pesu-dev/ask-pesu) · [官网](https://huggingface.co/spaces/pesu-dev/askpesu) · 组织维护
 
 **面向 PES University 的 RAG 问答系统，基于 r/PESU 讨论数据**
 

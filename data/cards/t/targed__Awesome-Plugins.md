@@ -1,6 +1,6 @@
 # targed/Awesome-Plugins
 
-⭐ 154 · JSON · MIT · 推送 2026-12-25 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
+⭐ 154 · JSON · MIT · 推送 2026-12-26 · [GitHub](https://github.com/targed/Awesome-Plugins) · 个人维护
 
 **收录 ChatGPT 等兼容 GPT 插件的清单，并附各插件站点监控**
 

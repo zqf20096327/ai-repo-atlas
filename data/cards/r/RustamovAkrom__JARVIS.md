@@ -1,6 +1,6 @@
 # RustamovAkrom/JARVIS
 
-⭐ 195 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/RustamovAkrom/JARVIS) · 个人维护
+⭐ 196 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RustamovAkrom/JARVIS) · [官网](https://rustamovakrom.github.io/JARVIS/) · 个人维护
 
 **面向桌面用户的模块化 AI 助手：语音对话+电脑操作+记忆**
 

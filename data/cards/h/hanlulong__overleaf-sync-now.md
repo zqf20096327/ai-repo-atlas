@@ -1,6 +1,6 @@
 # hanlulong/overleaf-sync-now
 
-⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/hanlulong/overleaf-sync-now) · [官网](https://openecon.ai/) · 个人维护
+⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/overleaf-sync-now) · [官网](https://openecon.ai/) · 个人维护
 
 **防止 Claude Code/Codex CLI 用过期本地副本覆盖 Overleaf 网页编辑**
 

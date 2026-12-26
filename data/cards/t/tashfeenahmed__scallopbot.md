@@ -1,6 +1,6 @@
 # tashfeenahmed/scallopbot
 
-⭐ 63 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tashfeenahmed/scallopbot) · [官网](https://scallopbot.com) · 个人维护
+⭐ 64 · TypeScript · MIT · 推送 2026-11-17 · [GitHub](https://github.com/tashfeenahmed/scallopbot) · [官网](https://scallopbot.com) · 个人维护
 
 **自托管个人 AI 助手，提供睡眠式记忆整合与 MCP 双向记忆**
 

@@ -1,6 +1,6 @@
 # truthofmatthew/persian-license-plate-recognition
 
-⭐ 453 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/truthofmatthew/persian-license-plate-recognition) · 个人维护
+⭐ 454 · Python · GPL-3.0 · 推送 2026-10-28 · [GitHub](https://github.com/truthofmatthew/persian-license-plate-recognition) · 个人维护
 
 **从摄像头/视频/照片读取伊朗车牌并判断车辆准入**
 

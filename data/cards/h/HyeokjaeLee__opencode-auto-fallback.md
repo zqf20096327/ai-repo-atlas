@@ -1,6 +1,6 @@
 # HyeokjaeLee/opencode-auto-fallback
 
-⭐ 13 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HyeokjaeLee/opencode-auto-fallback) · 个人维护
+⭐ 14 · TypeScript · MIT · 推送 2026-12-15 · [GitHub](https://github.com/HyeokjaeLee/opencode-auto-fallback) · 个人维护
 
 **OpenCode 插件：模型出错时自动切换备用链与重试**
 

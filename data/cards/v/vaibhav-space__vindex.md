@@ -1,6 +1,6 @@
 # vaibhav-space/vindex
 
-⭐ 21 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/vaibhav-space/vindex) · [官网](https://vaibhav-space.github.io/vindex/) · 个人维护
+⭐ 22 · Python · MIT · 推送 2026-11-08 · [GitHub](https://github.com/vaibhav-space/vindex) · [官网](https://vaibhav-space.github.io/vindex/) · 个人维护
 
 **把视频编译成结构化知识工件供 AI Agent 复用的本地 SDK/CLI**
 

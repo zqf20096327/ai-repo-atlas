@@ -1,6 +1,6 @@
 # maxgfr/csv-ai-analyzer
 
-⭐ 87 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/maxgfr/csv-ai-analyzer) · [官网](https://csv-ai-analyzer.maxgfr.fr/) · 个人维护
+⭐ 87 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/maxgfr/csv-ai-analyzer) · [官网](https://csv-ai-analyzer.maxgfr.fr/) · 个人维护
 
 **浏览器内 CSV/Excel 分析工具，可选接入本地或托管 AI 模型问答**
 

@@ -1,6 +1,6 @@
 # Heek1/magna-hackathon-2026
 
-⭐ 5 · Python · 推送 2026-11-11 · [GitHub](https://github.com/Heek1/magna-hackathon-2026) · [官网](https://oee-engine.onrender.com/) · 组织维护
+⭐ — · [GitHub]() · 组织维护
 
 **面向电驱产线的手机端 OEE 损失发现与预测应用**
 

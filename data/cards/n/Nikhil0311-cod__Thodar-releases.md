@@ -1,6 +1,6 @@
 # Nikhil0311-cod/Thodar-releases
 
-⭐ 3 · 推送 2026-12-25 · [GitHub](https://github.com/Nikhil0311-cod/Thodar-releases) · 个人维护
+⭐ 3 · 推送 2026-12-26 · [GitHub](https://github.com/Nikhil0311-cod/Thodar-releases) · 个人维护
 
 **Android 端 Liquid Glass 风格 RSS 阅读器，带本地摘要与朗读**
 
