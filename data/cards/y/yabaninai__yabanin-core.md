@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/yabaninai/yabanin-core) · [官网](https://yabanin.ai) · 组织维护
 
-**自托管 AI 网关与控制平面：路由请求、管控访问与预算**
+**自托管 AI 网关与控制面：统一接入、路由与治理模型请求**
 
-用 Go 编写的自托管 AI 网关，应用经 OpenAI/Anthropic 兼容 API 接入，请求路由到模型提供商。提供自动模型路由（easy/medium/hard 分类器）、重试与熔断、精确与语义缓存、影子模式、按组织的密钥与预算控制。策略管道含 20 个内置检测器/改写器（PII、密钥、提示注入）与脚本化条件引擎；支持 agent/MCP 治理、OIDC SSO、Ed25519 签名请求记录、成本与 CO₂e 估算报表。当前为 Developer Preview，生产就绪性未声明。
+以 Go 编写、Apache-2.0 许可的自托管 AI 网关：应用通过 OpenAI/Anthropic 兼容 API 接入，请求路由到多个模型 provider，支持 BYOK、自动模型分级路由、重试与回退、精确/语义缓存、组织级访问与预算控制。治理层提供 YAML 策略管道（PII/密钥/注入检测、脚本条件）、agent 身份与预算、MCP/A2A 工具治理、OIDC 管理员 SSO、签名请求记录与离线审计。附带 React 仪表盘、admin API 与 `yb` CLI。定位为 Developer Preview，官方声明不可视为生产就绪。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- OpenAI/Anthropic 兼容 API 与 Codex 风格 /v1/responses 路由
-- 确定性任务分类器路由、重试/回退/熔断、KV-cache 会话亲和
-- YAML 策略管道：20 个内置检测器与 expr/lua/starlark 条件引擎
-- 成本、credits、token 与 CO₂e 分开的用量报表及离线支出审计
+- OpenAI/Anthropic 兼容路由与 BYOK 密钥管理
+- 确定性强中弱分类的自动模型路由与回退/熔断
+- 20 个内置检测器的 YAML 策略管道（expr/lua/starlark）
+- 成本、token、CO₂e 估算的组织级用量报告
 
 ## 适用场景
 
-- 为团队统一管理多个模型提供商的 API 访问与预算
-- 为编码 agent 分配独立身份、每日预算与令牌上限
-- 在请求链路上实施 PII 脱敏与提示注入防护策略
-- 离线导出支出审计报告核对成本
+- 为团队统一管理多个模型 provider 的访问与预算
+- 给编码 agent 配独立身份、每日预算与工具白名单
+- 用请求日志和离线审计核查模型与 agent 的实际开销
+- 策略即代码方式管理 PII/注入防护
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L6: Yabanin Core is a self-hosted AI gateway. Connect applications through
-> L7: OpenAI-compatible or Anthropic-compatible APIs, route requests to model
-> L8: providers, manage access and budgets, and inspect request logs and usage.
+> L7: Yabanin Core is a self-hosted AI gateway. Connect applications through
+> L8: OpenAI-compatible or Anthropic-compatible APIs, route requests to model
+> L93: - **Agent governance.** Give agents separate identities (`yag_*` keys),
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `4a66d1fe417e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fe3f5abcbb1d` · [字段定义](../../DATASET.md)*

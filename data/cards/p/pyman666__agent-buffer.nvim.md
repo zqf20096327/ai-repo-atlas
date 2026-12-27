@@ -2,9 +2,9 @@
 
 ⭐ 94 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pyman666/agent-buffer.nvim) · 个人维护 · 中文 README
 
-**把任意 CLI Agent 作为 Neovim 原生终端 buffer 运行的插件**
+**Neovim 插件：把任意 CLI agent 作为原生终端 buffer 运行**
 
-一个轻量 Neovim 插件，将 CLI Agent 视为运行在 Neovim buffer 内的终端进程：不绑定特定 Agent、无聊天 UI，buffer/窗口/tab 管理完全交给 Neovim 原生机制。内置 6 个 Agent profile（pi、claude、opencode、codex、copilot、agy），按操作系统解析命令；支持编辑器向 Agent 发送行/选区、Agent 生命周期管理（启动/重启/终止）、Agent 间通过 Neovim RPC 中枢互发消息/广播/spawn，以及基于 Neovim 0.13 filewatcher 的文件自动刷新。要求 Neovim 0.13+，零外部依赖，MIT 许可。
+一个零依赖的 Neovim 插件，将任意 CLI agent 作为普通终端进程运行在 Neovim buffer 中，buffer/窗口/tab 管理全部交由 Neovim 原生机制，无聊天 UI、无 agent 管理器、无 MCP、无额外进程。内置 6 个 profile（pi/claude/opencode/codex/copilot/agy），支持按 OS 解析命令、自定义 profile、会话续接、编辑器向 agent 发送行/选区/文件路径，以及 agent 之间通过 Neovim 互发消息、广播、读取输出、发送按键与互相 spawn。要求 Neovim 0.13+（旧系列分支维护 0.11/0.12）。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 任意 CLI Agent 作为纯终端 buffer，buffer/窗口/tab 由 Neovim 原生管理
-- 内置 6 个 Agent profile，按 OS 解析命令，支持自定义 profile 与会话恢复
-- Agent 间消息传递：tell/read/key/wait/broadcast/spawn，无额外进程、无 MCP
-- 零外部依赖，提供 <Plug> 映射与 :checkhealth 检查
+- 任意 CLI agent 作为终端 buffer，支持 :ls/:split/:tab 等 Neovim 原生操作
+- 内置 6 个 profile，按 OS（Windows .cmd/.exe）解析命令，可自定义并会话续接
+- agent 间通信：tell/read/key/wait/broadcast/spawn，经 Neovim 中转、无 MCP
+- 基于 Neovim 0.13 filewatcher autoread 的文件变更自动刷新
 
 ## 适用场景
 
-- 在 Neovim 中直接以终端方式运行和切换多个 CLI 编码 Agent
-- 把编辑器中的行/选区/文件路径发送给 Agent 处理
-- 让多个 Agent 通过消息机制协作并互相 spawn
+- 在 Neovim 里直接以终端方式运行和切换多个 CLI coding agent
+- 让多个 agent 通过消息机制协作完成一项编码任务
+- 以最小侵入方式向 agent 发送当前行、选区或文件路径
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: A lightweight Neovim plugin: **an Agent is just a terminal process running inside a Neovim buffer.**
-> L33: - **Agents that talk to each other** — every Agent ships with a tiny client: `tell` a sibling, `read` its
+> L17: Not tied to any specific Agent, no chat UI, no Agent manager. Buffers, windows, and tabs are left to
+> L37: - **Agents that talk to each other** — every Agent ships with a tiny client: `tell` a sibling, `read` its
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `52919b170587` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `70d3cdd3aa22` · [字段定义](../../DATASET.md)*

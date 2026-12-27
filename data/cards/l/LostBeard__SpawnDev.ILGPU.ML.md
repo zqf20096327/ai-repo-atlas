@@ -2,9 +2,9 @@
 
 ⭐ 28 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/LostBeard/SpawnDev.ILGPU.ML) · [官网](https://lostbeard.github.io/SpawnDev.ILGPU.ML/) · 个人维护
 
-**面向 .NET 开发者的多后端神经网络推理与训练引擎**
+**面向 .NET 开发者的跨 GPU/浏览器神经网络推理与训练引擎**
 
-以 C# 内核通过 SpawnDev.ILGPU 编译到 WebGPU、WebGL、Wasm、CUDA、OpenCL 与 SIMD CPU 六种后端的 .NET 推理与训练引擎。支持 ONNX、TFLite、GGUF、SafeTensors 等 7 种模型格式的自动检测与统一图 IR；提供图像生成、视频生成、文本转 3D、LLM 对话、语音识别/合成、视觉管线与 GGUF 模型 LoRA 微调等能力，并附带 Blazor WebAssembly 在线演示。明确声明不依赖 ONNX Runtime 与原生推理二进制；部分演示页面状态为 partial 或 work in progress。
+纯 C# 实现的 .NET 推理与训练库，内核经 SpawnDev.ILGPU 编译到 WebGPU、WebGL、WebAssembly、CUDA、OpenCL 与 SIMD CPU 六种后端，无需 ONNX Runtime 或原生推理二进制。自动识别 ONNX、TFLite、GGUF、SafeTensors、TensorFlow、PyTorch、Core ML 七种模型格式并统一为同一图 IR，含 200+ ONNX 算子与图优化器。支持文生图、视频生成、3D 生成、LLM 推理、语音识别/合成及 GGUF 模型的端上 LoRA 微调。要求 .NET 10。
 
 ## 筛选速览
 
@@ -13,24 +13,24 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 一套 C# 内核编译到六种后端（WebGPU/WebGL/Wasm/CUDA/OpenCL/CPU）
-- 自动检测 7 种模型格式并统一为同一图 IR，支持 200+ ONNX 算子
-- 设备端 LoRA 微调 GGUF 语言模型，输出 PEFT 格式适配器
-- 在浏览器内完成文本到 3D、图像/视频生成的全流程推理
+- 同一代码库编译到六种后端（WebGPU/WebGL/Wasm/CUDA/OpenCL/CPU）
+- 自动识别七种模型格式，统一为同一 ModelGraph IR
+- GGUF LLM 推理与 LoRA 微调（PEFT 适配器格式）
+- Blazor WebAssembly 浏览器内运行，模型权重流式加载入 GPU
 
 ## 适用场景
 
-- 在 Blazor WebAssembly 应用中直接运行模型推理，无需服务器
-- 在桌面端以 CUDA/OpenCL/CPU 后端运行 ONNX 或 GGUF 模型
-- 在 GPU 上对 GGUF 语言模型做 LoRA 微调
-- 文本生成图像、视频或带绑定骨骼动画的 3D 模型
+- 在 Blazor WebAssembly 应用中做端上推理，数据不出用户设备
+- 在 Windows/Linux/macOS 桌面上用同一套 C# 代码跑 CUDA 或 OpenCL
+- 读取 ONNX/TFLite/GGUF 等多来源模型文件做推理或检查算子兼容性
+- 在设备上对 GGUF 语言模型做 LoRA 微调
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L23: SpawnDev.ILGPU.ML is an inference and training engine for .NET whose every layer, from matrix multiply to a 5.6B-pa
-> L33: - **Seven model formats, auto-detected.** ONNX, TFLite, GGUF, SafeTensors, TensorFlow GraphDef, PyTorch checkpoints
-> L63: dotnet add package SpawnDev.ILGPU.ML
+> L32: - **One codebase, six backends.** WebGPU, WebGL, WebAssembly, CUDA, OpenCL and CPU (the Velocity SIMD backend by de
+> L136: |**Tooling**|Model inspector (header-only streaming), op-compatibility reports, per-node timing, an Ollama-compati
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `389201250321` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de4ca386f682` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 42 · HTML · CC-BY-SA-4.0 · 推送 2026-12-26 · [GitHub](https://github.com/haggair/agentic-ai-course) · [官网](https://haggair.github.io/agentic-ai-course/) · 个人维护
 
-**35 讲的 Agentic AI 课程幻灯片，从 transformer 到生产部署**
+**面向学习者的 35 讲 Agentic AI 课程讲义（PDF 幻灯片）**
 
-Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同作者 arXiv 书籍章节逐章对应。内容按依赖顺序组织为六部分：LLM 基础、面向 LLM 的 RL 方法（PPO/DPO/GRPO 等）、推理、评测、Agentic AI（RAG/记忆/MCP/A2A/多智能体/框架/AgentOps）与总结。贯穿全程的运行示例为糖尿病患者的多智能体监护系统 GAS。讲义为 16:9 PDF，配套可运行 notebook 无需 GPU 与 API key（默认后端为 Ollama）。以 CC BY-SA 4.0 发布，另有课程网站与 138 题自测题库。
+Haggai Roitman 制作的完整课程讲义仓库，从 transformer 基础讲到生产级多 Agent 部署，逐章对应其 arXiv 书籍《The Hitchhiker's Guide to Agentic AI》。六部分按依赖顺序组织：LLM 基础、RLHF/PPO/DPO/GRPO 等对齐训练方法、推理、评测、Agentic AI（RAG、记忆、MCP、A2A、多智能体、AgentOps）。以贯穿案例 Guardian Angel System（糖尿病病人多智能体监护）串联各讲。每讲为 16:9 PDF，配套可运行 notebook（无需 GPU 与 API key，默认后端为 Ollama 开源模型），另附 138 题测验库。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同�
 
 ## 能力要点
 
-- 35 讲 PDF 幻灯片，逐章对应 arXiv 书籍 The Hitchhiker's Guide to Agentic AI
-- 配套 notebook 无需 GPU 与 API key，默认后端 Ollama 开源权重模型
-- GAS 多智能体糖尿病监护系统作为贯穿运行示例
-- 含 138 题带答案的 quiz bank 与数学附录
+- 35 讲 PDF 幻灯片，逐章对应 arXiv 书籍全文
+- 贯穿案例 Guardian Angel System 多智能体监护系统
+- 配套 notebook 无需 GPU 与 API key，默认 Ollama 开源模型后端
+- 138 题测验库与数学附录（线性代数/概率/信息论）
 
 ## 适用场景
 
-- 系统学习从 LLM 训练到多智能体生产部署的完整知识链
-- 自学时配合书籍章节与 quiz bank 自测
-- 教学者获取成体系的 Agentic AI 课程讲义
+- 系统自学从 LLM 训练到多智能体部署的完整知识链
+- 作为教师组织 Agentic AI 课程的教学材料
+- 查找 RLHF/PPO/DPO/GRPO 等对齐方法的推导与参考
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Haggai Roitman 的全套课程讲义，共 35 讲（含数学附录），按同�
 
 ## 证据(README 行号)
 
-> L11: Lecture slides by Haggai Roitman for a full course on building agentic AI systems, from the transformer up to produ
-> L20: - **Click the notebook link** to open the matching runnable notebook in the companion code repository. The notebook
+> L12: Lecture slides by Haggai Roitman for a full course on building agentic AI systems, from the transformer up to produ
+> L21: - **Click the notebook link** to open the matching runnable notebook in the companion code repository. The notebook
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `a622523529f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f2debae731e0` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 41 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vok-sh/vok) · [官网](https://vok.sh) · 组织维护
 
-**面向开发者的零 Python 本地 LLM/多模态推理引擎与 LLVM 编译语言**
+**给开发者的零 Python 本地 LLM/多模态推理引擎与自托管编译器**
 
-用自研 LLVM 语言（TypeScript 语法）编写的本地推理引擎：单个原生二进制提供 OpenAI/Anthropic/MCP 兼容的 LLM 服务、图像/视频/音频/3D 多模态推理（25+ 模型族）、VokDB 数据库与活动网页应用运行时。安装为约 984 KiB 静态二进制，无需 Python 与云账号；CUDA/ROCm/Metal/CPU 均可运行。处于 Developer Preview 0.y.z，语法与 ABI 在 1.0 前仍会变化。
+以自研 LLVM 语言（TypeScript 语法）构建的平台：Track 1 用单个原生二进制在本地提供 OpenAI/Anthropic/MCP 风格的 LLM 服务并带 /monitor 仪表盘；Track 2 在进程内运行 25+ 多模态模型家族（图像/视频/3D/语音/OCR），零 Python、零 PyTorch；Track 3 提供编译到静态原生二进制的编译器、.vhtml 实时 Web 应用与 VokDB 数据库。处于 Developer Preview 0.y.z，语法与 ABI 在 1.0 前仍会变动。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 单二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 面板
-- 25+ 原生多模态模型族：图像生成、视频、3D、TTS/ASR、OCR
-- 984 KiB 静态 ELF，零 glibc、零 Python、零 PyTorch
-- VokDB 兼容 PostgreSQL 16 wire protocol
+- 单二进制提供 OpenAI/Anthropic/MCP API 与 /monitor 仪表盘
+- 25+ 多模态模型家族进程内 GPU 推理，零 Python/PyTorch/ComfyUI
+- 编译器经 LLVM 产出约 984 KiB 静态原生二进制
+- VokDB 兼容 PostgreSQL 16 wire protocol，含 SIMD 列式 SQL
 
 ## 适用场景
 
-- 在本地 GPU/CPU 上运行 LLM 与图像/视频/语音推理
-- 用 TypeScript 语法语言编译生成原生二进制程序
-- 自托管数据库与活动网页应用
+- 在本地 GPU/CPU 上运行并服务 LLM，无需云账号
+- 命令行生成图像、视频、转写语音、输出 3D GLB 模型
+- 用 TypeScript 语法编写编译为原生二进制的程序与 Web 应用
 
 ## 场景标签
 
-`推理引擎` `图像生成` `视频生成` `语音合成` · 领域:内容生成
+`推理引擎` `多模态` `图像生成` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L3: **Zero-Python local LLM & multimodal (image, video, audio, 3D) inference engine — built in a self-hosted LLVM langua
-> L24: ### Track 1 — Local LLM Serving (CUDA / ROCm / Metal / CPU)
-> L136: |AI inference|`ai`|Local LLM serving (`vok serve`, OpenAI/Anthropic/MCP APIs), diffusion image/video/audio/3D infe
+> L29: vok serve qwen3.5-0.8b          # starter model (CPU or GPU) over OpenAI / Anthropic / MCP API + /monitor
+> L94: ## Maturity (Developer Preview `0.y.z`)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `90b4f0a7e5ca` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d0ce558bd523` · [字段定义](../../DATASET.md)*

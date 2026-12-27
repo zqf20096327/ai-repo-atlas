@@ -2,9 +2,9 @@
 
 ⭐ 39 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dshworks/awesome-dsh-plugins) · [官网](https://dsh.works/awesome-dsh-plugins/) · 组织维护 · 中文 README
 
-**经人工过滤的 DeepSeek Harness 插件/技能开源数据登记库**
+**dsh 插件/技能的开源数据化注册表（49,776 条）**
 
-以数据而非散文形式组织的 dsh 插件、bundle 与技能登记库：data/plugins.json 为唯一数据源，README 由其渲染，收录 49,776 条来自 29,853 位作者的条目并按 17 个功能领域分类。每条记录附带证据路径（path#key）、验证版本与日期，npm 名称须与包的 repository.url 双向核对，被拒绝的仓库连同原因发布在 rejected.json。可通过 dsh 0.2.1+ 的 Discover 标签页添加 JSON 索引直接浏览安装。
+面向 DeepSeek Harness（dsh）插件生态的开放数据注册表：从 29,853 位作者的仓库中收录 49,776 个插件、bundle 与技能，按 17 个功能领域分类。与散文式 awesome 清单不同，以 data/plugins.json 为唯一事实来源，每条记录携带证明安装路径的文件位置（evidence）、校验过的 dsh 版本（verifiedAgainst）与日期；被拒绝的 7,559 个仓库连同理由发布在 rejected.json。提供 curl 直接读取 JSON、可过滤排序的在线画廊，以及接入 dsh 0.2.1+ Discover 标签页的实验性插件市场索引。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 49,776 条条目，98% 的候选仓库经人工打开核查，拒绝记录连同理由公开
-- 每条记录带 evidence 路径、verifiedAgainst 版本与 lastVerified 日期
-- npm 名称与包的 repository.url 双向核对，失败名称停牌至 unpublished.json
-- 提供 plugins.json / stats.json 开放数据接口与 dsh Discover 索引
+- 49,776 条去重条目，每条携带 evidence 路径与 verifiedAgainst 版本号
+- 以 plugins.json 为事实来源，README 由数据渲染生成
+- 拒绝理由与复检日期公开发布于 rejected.json
+- 提供 dsh Discover 标签页可订阅的实验性市场索引
 
 ## 适用场景
 
-- 为 dsh 按功能领域查找插件、bundle 与技能
-- 在 dsh Discover 标签页添加索引源浏览插件市场
-- 基于 plugins.json 构建自己的检索或统计工具
+- 在 dsh 内通过自定义插件市场浏览与安装已校验插件
+- 程序化读取 JSON 构建插件检索或统计工具
+- 了解 dsh 插件生态的规模与功能分布
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e864d97e2a23` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `23eeaa1f6fe6` · [字段定义](../../DATASET.md)*

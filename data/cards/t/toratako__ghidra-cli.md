@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/toratako/ghidra-cli) · 个人维护
 
-**面向 AI agent 的 Ghidra 无头逆向 CLI，输出结构化 JSON**
+**为 AI agent 自动化 Ghidra 逆向工程的 Rust CLI**
 
-用 Rust 编写的命令行工具，供 AI agent 自动化原生二进制逆向工程：反编译、查询、类型、脚本与补丁，每项目维持一个持久 Java 桥接，在 Ghidra 的 JVM 中保留分析状态。需另行安装 Ghidra 与 JDK 21，通过 cargo 从源码构建或下载预编译二进制（Windows/Linux/macOS）。附带可安装到 Claude Code、Codex、Cursor 等 agent 的技能包，并给出在 ChatGPT Web Chat Linux 沙箱中运行的流程。项目声明处于活跃开发期，不保证向后兼容。
+Rust 编写的命令行工具，让 AI agent 调用 Ghidra 完成原生二进制逆向：支持反编译、查询、类型操作、脚本执行与补丁。每项目维持一个持久 Java 桥接，使分析状态在多条命令间保留于 Ghidra 的 JVM 中。需安装 Ghidra 12.1+ 与完整 JDK，可通过 cargo 从源码安装或下载 Windows/Linux/macOS 预编译二进制，附带供 Claude Code 等编程型 agent 安装的技能包（仅含命令用法示例）。项目声明处于活跃开发期，不考虑任何向后兼容。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 反编译、查询、类型、脚本与补丁命令，输出结构化 JSON
-- 每项目持久 Java 桥接，跨命令保留 Ghidra JVM 分析状态
-- 提供适配 Claude Code/Codex/Cursor/Gemini CLI/OpenCode 的技能包
-- 提供 ghidra-cli doctor 运行环境诊断命令
+- headless 反编译、查询、类型、脚本与补丁操作，输出结构化 JSON
+- 每项目一个持久 Java 桥接，跨命令保留 Ghidra JVM 分析状态
+- 提供供 agent 安装的技能 ZIP，可用 GitHub Artifact Attestations 校验
+- 预编译二进制覆盖 Windows/Linux/macOS
 
 ## 适用场景
 
-- 让 AI agent 无头执行 Ghidra 二进制分析与反编译
-- 在 CTF 或逆向工作流中以 CLI 形式驱动 Ghidra
-- 把 Ghidra 能力以技能包形式接入编码 agent
+- 让 AI agent 自动执行二进制反编译与分析
+- CTF 逆向场景中由 agent 批量查询与补丁
+- 在 ChatGPT Web 沙箱中上传工具与技能进行无头分析
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L7: A Rust CLI for AI agents automating native-binary reverse engineering with
-> L8: Ghidra: decompilation, queries, types, scripts, and patches. One persistent Java
+> L41: There is already an optimized ghidra-cli skill for strong agents.
+> L46: Install ghidra-cli skill (If you download from releases, use `ghidra-cli-<version>-skill.zip`) to your agents:
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `19b8671e07d2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `78784738304e` · [字段定义](../../DATASET.md)*

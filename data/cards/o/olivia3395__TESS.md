@@ -1,10 +1,10 @@
 # olivia3395/TESS
 
-⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/olivia3395/TESS) · 组织维护
+⭐ 25 · Python · 推送 2026-12-24 · [GitHub](https://github.com/olivia3395/TESS) · 个人维护
 
-**面向研究者的文本辅助时间序列预测模型（ICML 2026 论文代码）**
+**面向时序预测研究者的文本增强预测模型（ICML 2026 Oral）**
 
-TESS 是论文《From Text to Forecasts》的配套实现：用冻结 LLM 通过结构化提示从新闻等文本中抽取 4 类时间语义基元（分布偏移、波动、形态、滞后衰减），经置信度感知门控网络过滤后作为前缀 token 注入 PatchTST Transformer 预测器，端到端训练并提供教师-学生蒸馏流程。附四个数据集的基元推理缓存与训练脚本，模型使用 Qwen3-8B 的 OpenAI 兼容 API。面向复现论文结果的时间序列预测研究者。
+TESS 是一篇 ICML 2026 论文的开源实现，针对文本与数值时序融合的模态鸿沟问题：用冻结的 LLM（Qwen3-8B，经 OpenAI 兼容 API 调用）从新闻等文本中抽取 4 类时间语义基元，经置信度感知门控网络过滤后，作为前缀 token 注入 PatchTST 预测器，端到端训练。支持教师-学生蒸馏（硬/软两种变体），四个数据集的基元推理结果已随仓库提供，训练脚本按数据集组织。面向时序预测与多模态建模研究者，供复现论文结果与扩展实验。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ TESS 是论文《From Text to Forecasts》的配套实现：用冻结 LLM 通过
 
 ## 能力要点
 
-- LLM 将文本抽取为 4 类可数值验证的时间语义基元（TSP）
-- 置信度感知门控网络基于 LLM 概率边缘抑制不可靠抽取
-- 基元嵌入作为语义前缀 token 参与预测器各注意力层
-- 提供 teacher-student 蒸馏（硬/软两种变体）训练流程
+- LLM 从文本抽取 4 类时间语义基元（分布/波动/形态/滞后衰减）
+- 置信度感知门控网络抑制不可靠抽取
+- 基元作为前缀 token 条件化 PatchTST 预测器
+- 提供教师-学生蒸馏训练流程与四个数据集的预生成推理结果
 
 ## 适用场景
 
-- 结合新闻/事件文本改进金融数据集的时间序列预测
-- 复现 ICML 2026 论文的实验结果
-- 在多模态时间序列基准上评估文本-数值融合方法
+- 复现论文中金融等事件驱动数据集的预测实验
+- 在自己的事件文本+时序数据上做预测研究
+- 研究文本信号到数值预测的蒸馏机制
 
 ## 场景标签
 
-`金融量化` `多模态` `科研工具` · 领域:学习与行业
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L36: An LLM distills text into 4 temporal primitives.
+> L44:  An LLM extracts temporal primitives via structured prompting · Confidence-aware gating filters unreliable signals 
 > L59: **③ Primitives → Forecast** &nbsp;—&nbsp; Gated primitive embeddings are prepended as **semantic prefix tokens** al
-> L150:  ICML 2026 Oral
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d983c3abca9e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cf79da25470c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/robertlmann02/nextcloud-talk-hermes-bridge) · 个人维护
 
-**把 Hermes Agent 助手接入 Nextcloud Talk 的自托管桥接器**
+**为 Nextcloud Talk 接入 Hermes Agent 助手的桥接服务**
 
-独立集成项目，通过 Talk bot webhook 将 Hermes Agent 接入 Nextcloud Talk，使个人、团队与自托管用户在聊天中向 AI 助手提问并获得回复。机制包括：按房间排序的后台任务队列与进度通知、用户/房间/配置/工具四级权限与受保护操作交互审批、可选 SQLite 本地记忆实现跨会话上下文、ffmpeg+whisper.cpp 语音转录、Poppler 处理 PDF、定时通知与可选 cron 插件。默认路径为 CLI 桥接，原生 Gateway 集成为实验性且仅支持文本。需单独配置的 Hermes 安装与 HTTPS 路由。
+把 Hermes Agent 接入 Nextcloud Talk 的自托管集成：用户在 Talk 会话中发起自然语言请求，桥接调用管理员配置的 Hermes 模型与工具并回传回答。支持逐房间上下文与可选 SQLite 持久记忆、后台任务队列与进度通知、受保护操作的用户授权审批、语音转录（ffmpeg+whisper.cpp）、图像与 PDF 处理、定时投递，以及实验性的原生 Gateway 直连模式。需自备 Hermes 安装与模型配置，Docker 打包桥接本身而非模型运行时。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Talk bot webhook 接入，带队列任务、进度通知与 /jobs 检查命令
-- 用户/房间/配置/工具权限体系与受保护操作的认证审批流程
-- 可选本地 SQLite 记忆与最近会话上下文组合实现跨会话连续性
-- 语音消息经 ffmpeg 与 whisper.cpp 转录，PDF 经 Poppler 提取文本
+- Talk 内对话续写，支持最近上下文与可选持久记忆
+- 受保护操作的认证式审批工作流（/approve、/deny）
+- 语音消息转录（ffmpeg + whisper.cpp）、图像、PDF 处理
+- 后台任务队列、房间级排序与 /jobs /cancel 任务检视
 
 ## 适用场景
 
-- 在自己托管的 Nextcloud Talk 房间里与 AI 助手对话并追问
-- 在聊天中提交文档总结、报告撰写等长任务并跟踪进度
-- 对受保护工具操作要求逐条审批的自托管团队环境
-- 用语音消息向助手下达请求
+- 在团队 Talk 房间里直接向 AI 提问并处理文档
+- 把日常任务通过定时投递自动发到指定房间
+- 在自托管基础设施上为家庭或小团队提供助手入口
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L11: **Intelligent AI assistance within Nextcloud Talk.**
-> L46: The standard CLI-backed bridge is the default. Optional features require the dependencies and permissions in Config
+> L68: - **Voice messages and audio files:** accessible recordings can be transcribed with configured ffmpeg and whisper.c
 > L89: - A separately configured Hermes installation with the selected model/provider and supported transport. The default
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `b8512e7dc50c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6380588db630` · [字段定义](../../DATASET.md)*

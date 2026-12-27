@@ -2,9 +2,9 @@
 
 ⭐ 21 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dsdred/1c-naparnik-admin) · 个人维护
 
-**为 1С:Напарник API 提供多协议网关与团队管理面板**
+**1С:Напарник API 的多协议网关与团队管理后台**
 
-面向「1С:Напарник разработчика」公共 API 的独立网关与 Web 管理台：接收来自 IDE 与编码代理的请求，转发至 Напарника，并以 OpenAI/Responses/Anthropic/Gemini 兼容格式返回。单端口同时提供四种入站协议，支持 SSE 流、tools 双向透传、usage 与自动上下文压缩。管理台覆盖 IDE 令牌签发（AES-GCM 加密、哈希校验）、多用户角色与密钥归属、请求日志（含阶段计时与 CSV 导出）、配额监控与阈值告警（Telegram/Mattermost/Яндекс/webhook）。Go 编译为单一二进制，SQLite 内置，管理界面经 go:embed 打包。
+面向 «1С:Напарник разработчика» 公共 API 的独立网关与管理面板：接收 IDE 与 agent 客户端请求，转换为 Напарник API 调用并按所选客户端格式返回。支持多用户多密钥、IDE 专用令牌（AES-GCM 加密）、请求日志、配额监控与阈值告警（Telegram/Mattermost/webhook）。Go 单二进制，SQLite 内置，管理界面经 go:embed 打包，提供 Docker Compose 镜像。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 单端口提供 OpenAI Chat/Responses、Anthropic Messages、Gemini 四种协议
-- IDE 专用令牌签发与多用户角色管理，密钥 AES-GCM 加密
-- 请求日志含阶段计时、上下文填充度与 CSV 导出，支持自动清理
-- 配额监控与阈值告警（Telegram/Mattermost/Яндекс Мессенджер/webhook）
+- 单端口同时暴露 OpenAI Chat/Responses、Anthropic Messages、Gemini 四类协议端点
+- IDE 令牌签发与密钥归属管理，多用户按角色分权
+- 请求日志含阶段计时、token 统计与 CSV 导出，配额用量图表与剩余请求估算
+- 自动压缩（авто-компактизация）、会话分支查看与 1С 侧上下文压缩触发
 
 ## 适用场景
 
-- 组织内多开发者共享 Напарник API，按密钥分配与追踪用量
-- 把 Cline、Codex CLI、Claude Code 等工具接入 1С 的 AI 服务
-- 监控各密钥剩余配额并在接近阈值时收到告警
+- 团队多人共用 Напарник API 并分别管理密钥与用量
+- 在 Cline、Claude Code、Codex CLI、Gemini CLI 等客户端中接入 Напарник
+- 监控各密钥配额消耗并设置阈值告警
+- 审计 IDE 请求日志与服务器工具调用记录
 
 ## 场景标签
 
@@ -38,7 +39,8 @@
 ## 证据(README 行号)
 
 > L5: Независимый шлюз и админка для публичного API **«1С:Напарник разработчика»**. Приложение принимает запросы от IDE и 
-> L41: |OpenAI Chat Completions|`POST /v1/chat/completions`, `GET /v1/models`|Cline, Kilo Code, Continue, Zed, JetBrains A
+> L7: Один бинарник на Go, без Node.js и внешних зависимостей: SQLite встроена, интерфейс админки вшит через `go:embed`.
+> L21: Проект рассчитан на разработку с нескольких машин и работу внутри организации. Один экземпляр шлюза может обслужива
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `7b2e78880623` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de2f61715bf4` · [字段定义](../../DATASET.md)*

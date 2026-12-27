@@ -2,15 +2,15 @@
 
 ⭐ 28 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/damiansire/web-ar-molecule-lab) · [官网](https://damiansire.github.io/web-ar-molecule-lab/) · 个人维护
 
-**浏览器化学实验游戏：语音与手部追踪拼合原子发现分子**
+**浏览器里的语音+手势化学实验游戏：混合原子合成真实分子**
 
-在浏览器中运行的化学教育游戏：用户说出原子名或从面板选取原子，用手部追踪将元素投入炼金坩埚，按配方生成真实分子（9 种元素、16 种一级分子、4 种炼金树化合物），产物存入可持久化库存并可作为新原料组合出更复杂化合物。手部追踪基于 MediaPipe Tasks Vision 在 Web Worker 中本地运行，语音用 Web Speech API，支持西/英/意/葡四种语言；无摄像头时可全程用键盘鼠标游玩。视频不离开设备，首次调用摄像头前有知情提示。
+一个完全在浏览器中运行的化学互动实验：用户说出原子名称（Web Speech API）或用 MediaPipe 手势从调色板抓取原子，放入'炼金坩埚'合成分子；合成结果存入可复用的库存，分子之间可继续组合形成'炼金树'化合物。支持西班牙语、英语、意大利语和葡萄牙语界面与语音识别；无摄像头时可用键盘鼠标完整游玩。所有推理在本机浏览器内执行，视频流不上传。库存进度持久化到页面重载后仍保留。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MediaPipe 手部追踪在 Web Worker 中本地推理，不阻塞渲染循环
-- 9 种元素、16 种一级分子与 4 种可层层组合的炼金树化合物
-- 界面与语音识别支持西/英/意/葡四语
-- 无摄像头模式下可全程键盘/鼠标游玩，库存跨刷新持久化
+- MediaPipe 手部追踪运行在 Web Worker，推理不阻塞渲染循环
+- Web Speech API 语音输入命名原子/分子，随界面语言切换识别区域
+- 合成引擎为纯函数域模块（chemistry.ts）并有单元测试覆盖
+- 全部在本机运行，摄像头流不离开设备，首次使用前有隐私同意提示
 
 ## 适用场景
 
-- 在浏览器里用手势和语音拼合原子学习化学反应
-- 逐步组合中间产物探索更复杂的化合物树
-- 无需安装任何软件的课堂化学演示
+- 学生通过动手合成的方式学习元素与分子组成
+- 没有摄像头也能用键盘鼠标体验完整玩法
+- 多语言课堂中用母语语音进行化学演示
 
 ## 场景标签
 
- · 领域:教育/化学游戏
+ · 领域:教育/化学互动应用
 
 ## 证据(README 行号)
 
+> L85: - **Hand tracking** via MediaPipe Tasks Vision,
+> L95: - **Voice** via the Web Speech API (optional; the game works fully with gestures alone). The
 > L7: **Combine atoms with your hands and your voice.** A chemistry lab in your browser:
-> L84: - **Hand tracking** via MediaPipe Tasks Vision,
-> L35: Click **“No camera? Play with keyboard/mouse”** on the start screen to skip the camera
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `653f1a980641` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6202be639ae1` · [字段定义](../../DATASET.md)*

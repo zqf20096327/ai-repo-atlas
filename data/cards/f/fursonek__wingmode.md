@@ -4,7 +4,7 @@
 
 **Windows 桌面语音/视觉 computer-use agent，本地优先**
 
-用 Rust 编写的 Windows 桌面 agent：读取屏幕、控制鼠标键盘，执行用户语音或文字指令（如发邮件、重命名文件、开深色模式），永久性操作前必须经用户真实按键确认。模型可自选（Claude/OpenAI/Gemini/OpenRouter 或本地 Ollama/LM Studio），密钥存于 Windows Credential Manager；语音识别在本地运行（Parakeet TDT 0.6B v3，466 MB 可选下载），无账号、无遥测。提供安装包、zip 版、CLI（wingmode fly/doctor/log）与 MCP 双向集成。
+用 Rust 编写的开源 Windows 桌面 agent：用户说一句话，它读取屏幕、操作鼠标键盘完成任务，永久性操作（发送、支付、删除、命令）需用户物理按键确认，且确认规则为代码实现而非模型约束。语音识别与合成在本机运行（可选下载 466 MB Parakeet 模型）。模型可自选：Claude、OpenAI、Gemini、OpenRouter 或本地服务器（Ollama/LM Studio 等），密钥存于 Windows Credential Manager，无账号无遥测。安装包免管理员权限，也支持源码构建（需 Visual Studio Build Tools）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 语音与视觉驱动的桌面操作，永久操作前强制本地确认
-- 支持云端与本地模型（Ollama/LM Studio），可设花费上限
-- MCP server+client，可被 Claude Code/Cursor 等调用
-- 本地语音识别与语音合成，无遥测无账号
+- 危险操作需真实设备物理确认，规则以代码实现
+- 支持 Claude/OpenAI/Gemini/OpenRouter 及本地 OpenAI 兼容服务器
+- 语音识别与合成在本机运行，无遥测
+- MCP 服务器与客户端双向支持，可接入 claude-code/cursor 等其他 agent
 
 ## 适用场景
 
-- 用语音指挥电脑完成文件整理、邮件撰写等日常操作
-- 在本地模型下让 agent 离线操作桌面
-- 把屏幕与鼠标能力通过 MCP 提供给已有 agent 使用
+- 用语音指挥 PC 完成重命名截图、起草邮件等桌面任务
+- 本地模型环境下无外流的桌面自动化
+- 把屏幕视觉与操作能力借给已有的 coding agent
 
 ## 场景标签
 
-`GUI 自动化` `语音 Agent` `语音识别` `语音合成` · 领域:效率与自动化
+`GUI 自动化` `语音 Agent` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3:  Say what to do, and Wingmode does it on your PC.
 > L14: Wingmode is a free, open-source agent for the Windows desktop, and an open alternative to OpenAI
-> L144: Wingmode can lend its eyes and hands to an agent you already use, behind the same rules. You let
+> L18: You say "Send Ana the March report". Wingmode's cursor drags the file into a new email and fills it in, then stops 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `04d728b665a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `2492e7d41ae5` · [字段定义](../../DATASET.md)*

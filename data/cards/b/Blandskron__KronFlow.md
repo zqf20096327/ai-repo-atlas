@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Blandskron/KronFlow) · [官网](https://blandskron.github.io/KronFlow/) · 组织维护
 
-**面向企业的开源 WhatsApp 智能 CRM 平台**
+**开源多租户 WhatsApp CRM 平台，含 RAG 与人工监督**
 
-BLANDSKRON 生态下的模块化多租户 CRM 平台，用于集中管理 WhatsApp 会话、联系人、商机管线与销售跟进。核心机制：每租户独立 PostgreSQL 模式隔离并附带哈希链审计；RAG 提供可追溯来源的企业上下文，AI 动作经 Human-in-the-Loop 审批（at-most-once）；支持 Baileys WhatsApp 连接器扫码配对、Docker Compose 一键启动、Google Sign-In 与 RBAC/JWT 认证。AI 供应商需自配 API key，本地模式无外部凭据即可运行。
+Blandskron 开发的开源多租户 CRM 平台（前称 Flowkron），集中管理 WhatsApp 对话、联系人与商机管线，提供带企业上下文（RAG）的 AI 提案与 Human-in-the-Loop 治理。架构为 FastAPI 后端多服务（operational、agent、bff、mail、baileys）加 Angular 21 前端，每租户使用独立 PostgreSQL schema，含哈希链审计、保留策略与 GDPR 类操作流程。本地用 Docker Compose 启动，本地 agent 响应与 WhatsApp 连接无需外部凭证；接入 Groq 需配置 API key。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ BLANDSKRON 生态下的模块化多租户 CRM 平台，用于集中管理 WhatsA
 
 ## 能力要点
 
-- schema-per-tenant 多租户隔离，哈希链审计与自动保留策略
-- RAG 上下文带来源轨迹（trazas de fuentes）的模拟器
-- Human-in-the-Loop 审批队列与同意台账（ACEPTO/BAJA）
-- 声明式 DAG 工作流与多智能体平台、Tool Hub、MCP
+- 多租户 schema-per-tenant PostgreSQL 18 隔离与哈希链审计
+- RAG + HITL：来源追踪、操作审批（at-most-once）、人工接管会话
+- WhatsApp 通过 Baileys 扫码配对，记录同意/退订
+- Docker Compose 一键启动标准与演示部署，本地模式免外部凭证
 
 ## 适用场景
 
-- 集中管理企业的 WhatsApp 客户会话与商机管线
-- 为 AI 代理接入可验证的企业知识上下文
-- 需要租户数据隔离与 GDPR 类合规流程的团队
-- 搭建带人工审批环节的 AI 自动化工作流
+- 集中管理企业的 WhatsApp 客户对话与商机跟进
+- 在 RAG 引用企业资料生成提案时保留人工审批环节
+- 为多公司/多团队提供数据隔离的 CRM 部署
+- 本地部署并通过 MCP/Webchat 暴露 agent 能力
 
 ## 场景标签
 
-`多智能体` `工作流自动化` `RAG` · 领域:Agent 开发
+`RAG` `聊天机器人` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L8: **KronFlow** (anteriormente *Flowkron*) es una plataforma CRM inteligente, modular y multi-tenant open source del ec
-> L110: - **WhatsApp:** empareja una cuenta por empresa escaneando el QR desde el CRM. El conector Baileys registra consen
-> L111: - **IA / RAG:** configura `GROQ_API_KEY` en tu `.env` privado y recrea `agent` para usar Groq con `CHAT_PROVIDER=a
+> L8: **KronFlow** (anteriormente *Flowkron*) es una plataforma CRM inteligente, modular y multi-tenant open source de **B
+> L115: - **IA / RAG:** configura `GROQ_API_KEY` en tu `.env` privado y recrea `agent` para usar Groq con `CHAT_PROVIDER=a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `a11e598602ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bffe2385d5c1` · [字段定义](../../DATASET.md)*

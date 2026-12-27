@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Flood-Lab/HydroTuring) · [官网](https://flood-lab.github.io/HydroTuring/) · 组织维护 · 中文 README
 
-**检验 AI 水文模型是否守恒质量、能量与动量的基准**
+**面向水文 AI 模型的物理守恒基准测试套件**
 
-面向 AI 水文模型的物理守恒基准套件：模型经由 /io 契约接入，被 41 个探针（28 个质量、7 个能量、6 个动量）检验水量、能量收支是否闭合、汇流是否守恒动量，全部探针通过才判定 PASS。仓库内置多个故意不守恒的 broken 模型，探针须通过精确守恒参考模型并捕获对应的 broken 模型才能合并。社区可通过 Discord 提交探针或模型，合并的探针与获采纳的模型提案可获得论文署名。
+HydroTuring 是一个对 AI 水文模型进行物理一致性评测的基准：通过 /io 契约接入任意模型，用 42 个探针（29 个质量、7 个能量、6 个动量）检验水量平衡闭合、能量平衡与汇流守恒，全部探针通过才判定 PASS。仓库内置一组刻意违反守恒的参考模型用于验证探针的区分能力，探针合并需通过接受门槛。社区可提交探针或模型提案，合并的探针与被接受的模型提案可获得论文署名。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 41 个探针覆盖质量、能量、动量三类守恒检验
-- 内置 reference_cheater 等故意破缺模型用于反作弊验证
-- 模型经由 /io 契约接入，要求报告绝对存储状态而非趋势
-- 提供 ht run / ht list 命令行工具
+- 42 个探针覆盖质量、能量、动量三类守恒检验
+- 通过 /io 契约接入任意 AI 水文模型并输出带理由的判定
+- 内置刻意破坏守恒的参考模型（如 reference_cheater）用于探针校验
+- 社区提案探针/模型可获论文共同署名
 
 ## 适用场景
 
-- 评估我的水文 AI 模型水量与能量收支是否闭合
-- 为新提出的物理守恒探针贡献并署名论文
-- 检验模型在极端降雨、干旱等反事实情景下的物理一致性
+- 检验我的水文模型的水量与能量收支是否闭合
+- 为基准贡献新的物理守恒探针
+- 评估模型在极端降雨、干旱等反事实场景下的响应是否符合物理约束
 
 ## 场景标签
 
-`模型评测` · 领域:评测与运维
+`模型评测` `科研工具` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L12: A benchmark that asks one question of any AI hydrologic model: **does it
-> L41:  Any AI hydrologic model enters through the /io contract, HydroTuring probes it against mass, energy and momentum, 
-> L59: Forty-one: twenty-eight under mass, seven under energy and six under momentum.
+> L59: Forty-two: twenty-nine under mass, seven under energy and six under momentum.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `e533de88dbda` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7e22fc7e6a2f` · [字段定义](../../DATASET.md)*

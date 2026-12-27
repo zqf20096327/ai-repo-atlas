@@ -2,9 +2,9 @@
 
 ⭐ 20 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joshspeagle/aparture) · [官网](https://joshspeagle.com/aparture/) · 个人维护
 
-**为科研人员生成每日 arXiv 论文简报的 LLM 工具**
+**面向研究者的 arXiv 每日论文筛选与简报生成工具**
 
-用户用自然语言描述自己的研究方向，每次运行筛选当日 arXiv 论文列表，全文读取匹配度最高的论文并生成一份汇总简报；简报中的每条引用都对照输入论文核验以防编造，并支持用户反馈触发研究档案的修订建议。提供两种运行方式：本地 Web 应用（自备 provider API key），或作为 Agent Skill 在 Claude Code/Antigravity/OpenAI Codex 内以无头模式运行，输出自包含的 briefing.html，还可生成 Gemini Notebook 播客。原始用途为 cs/stat/astro-ph 分类个人论文监控。
+以自然语言描述研究方向为输入，每次运行对当日 arXiv 论文进行过滤，全文阅读最匹配的论文并生成一份包含执行摘要、主题综合与论文卡片的简报；引用在渲染前与输入论文核验以防编造参考文献。用户可对误判记录反馈，工具据此提议修改研究画像。支持作为本地 Web 应用（Node.js，需自带 API key）或 Claude Code 中的 agent skill（仅需 Python 3.10+，用现有订阅）运行，原为作者个人管理 cs/stat/astro-ph 每日论文监控而建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按用户研究描述筛选每日 arXiv 论文并全文精读
-- 简报引用逐条对照输入论文核验，防止编造参考文献
-- 支持反馈机制：记录误判后自动提出研究档案修订建议
-- 可作 Agent Skill 在 Claude Code、Antigravity、OpenAI Codex 内无头运行
+- 按自然语言研究画像每日筛选 arXiv 论文并生成简报
+- 引用在渲染前与输入论文核验，防编造参考文献
+- 反馈闭环：记录误判后提议修改研究画像
+- 两种运行方式：本地 Web 应用或 Claude Code agent skill
 
 ## 适用场景
 
-- 每日自动生成贴合自己研究方向的 arXiv 简报
-- 在 Claude Code 等代理环境中定时运行论文监控管线
-- 个人研究者替代手工刷 arXiv 列表的流程
+- 每天自动跟踪本领域新论文而不漏掉相关工作
+- 在 Claude Code 中用一句指令生成 arXiv 简报
+- 为个人研究工作流定制论文监控画像
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L5: Aparture exists so a researcher can stop skimming the arXiv without worrying about missing relevant papers. You desc
-> L7: Aparture renders a daily briefing with an executive summary, thematic synthesis, and claim-checked paper cards.
+> L3: Aparture exists so a researcher can stop skimming the arXiv without worrying about missing relevant papers. You desc
+> L5: Aparture renders a daily briefing with an executive summary, thematic synthesis, and claim-checked paper cards.
+> L25: The skill in `.claude/skills/aparture/` needs Python 3.10 or later, access to `arxiv.org` and `oaipmh.arxiv.org`, a
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5ac331177d73` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c8b662f8ea7a` · [字段定义](../../DATASET.md)*

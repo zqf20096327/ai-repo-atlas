@@ -2,9 +2,9 @@
 
 ⭐ 50 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/promptmastery/ComfyUI-PM-GOAT-Director) · 组织维护
 
-**ComfyUI 分镜面板：逐段生成无限长 MiniMax H3 一镜到底视频**
+**ComfyUI 分镜台：逐段生成无限长 MiniMax H3 一镜到底视频**
 
-面向 ComfyUI 用户的自定义节点与面板，将视频拍摄写成段落清单，每段各有提示词、时长与种子；逐段生成、预览、重掷并批准后接续下一段，单段不合格只需重掷该段。提供口型同步（音频切片写入 latent）、图像与声线参考、时间线状态标记、take 管理与接缝检查，最后拼接成片。依赖 ComfyUI 及 H3 Motion Context 等节点包，模型文件需自行下载。
+面向 ComfyUI 的自定义节点扩展，用于把长视频写成片段列表并逐段生成：每段独立设置提示词、时长（1-15 秒）与 seed，上一段通过 H3 Motion Context 的上下文帧延续到下一段，可只重掷单段而不影响已批准片段。面板提供时间线、音频轨波形、片段内口型同步、每段最多 3 个音色参考、多 take 保存与对比、拼接成片与导出。依赖 NikoDemon80 的 H3 Motion Context（≥1.0.0）及另外两个 ComfyUI 节点包和一组需手动下载的 MiniMax H3 模型文件。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐段生成/批准的工作流，坏段只重掷单段
-- 按音频轨自动切分为最长 15 秒的段落并做口型同步
-- take 保留与换入、并排比较、接缝逐帧检查
-- storyboard.json 可导入导出，工程文件集中管理
+- 片段级分镜：每段独立 prompt、时长与 seed，单段重掷不影响其余部分
+- 逐段口型同步：音频切片写入 latent，最多 3 个音色参考
+- take 管理：保留每次生成，可对比、替换、拼接成片
+- 提供示例工作流与 7 个模型文件的下载清单
 
 ## 适用场景
 
-- 在 ComfyUI 里做一镜到底长视频
-- 配音驱动口型的角色短片制作
-- 逐段迭代分镜直到每段满意再拼片
+- 在 ComfyUI 中制作 30 秒以上的连续长镜头视频
+- 为对白视频做逐段口型同步
+- 逐段打磨镜头、只重生成不满意的片段
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L3: A storyboard desk for endless one-take MiniMax H3 videos (30 s, 60 s and longer), built on
-> L54: - **▶ Make** makes the selected segment and waits for you. **🎲 Re-roll** remakes it with a new seed (the old
-> L66: **🐐 PM GOAT Director** builds the current segment's Reference to Video conditioning and AV latent itself (so the
+> L112: - ComfyUI with MiniMax H3 support
+> L121: `example_workflows/PM_GOAT_Director.json`: the desk wired to H3 Motion Context, Audio Lock and H3 Chain Upscale,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `94592392ea6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bbfc42734d9b` · [字段定义](../../DATASET.md)*

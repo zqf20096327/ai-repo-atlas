@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/rhgo1749/hermes-antigravity-acp) · 个人维护
 
-**让 Hermes Agent 通过官方 ACP 接入 Antigravity 模型的插件**
+**让 Hermes Agent 通过官方 Antigravity ACP 服务器接入模型的插件**
 
-一个 Hermes Agent 模型提供者插件，通过标准 ACP v1 JSON-RPC over stdio 连接 Google 官方 Antigravity ACP 服务器，无需补丁 Hermes Core 或重写私有传输。默认 Parked-MCP 引擎将工具执行保留在 Hermes 侧，Replay 引擎可显式选择；提供会话延续、服务端播报的实时模型发现、跨平台安装器与 SHA-256 校验下载。要求 Hermes >=0.21.6、Python 3 与 Git；README 明确本项目与 Google 无隶属关系，且本版本无已发布的端到端认证/推理验证结果。
+为 Hermes Agent 提供模型 provider 的插件：通过 ACP v1 JSON-RPC over stdio 连接 Google 官方 Antigravity ACP 服务器，无需修改 Hermes Core 或私有传输实现。默认 Parked-MCP 引擎将工具执行保留在 Hermes 侧，可选 Replay 引擎；模型列表来自服务器实时通告，会话按对话范围保持连续；跨平台安装器管理官方服务器下载（发布者 SHA-256 校验）。要求 Hermes >=0.21.6、Python 3 与 Git，认证与首次模型调用不在快速开始范围内。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 通过标准 ACP v1 JSON-RPC over stdio 接入官方 Antigravity ACP 服务器
-- 双引擎设计：Parked-MCP 默认，Replay 显式选择，支持别名解析
-- 服务端播报的实时模型发现与按会话的作用域延续
-- 插件设置含 20+ 可配置项及环境变量覆盖，含 effort 模型折叠
+- 默认 Parked-MCP 引擎在 Hermes 侧执行工具调用，可选 Replay 引擎
+- 模型发现为实时获取服务器通告 ID，不内置猜测清单
+- 跨平台安装器支持 --status/--verify/--uninstall 生命周期管理
+- 插件设置支持配置文件、环境变量与代码默认值的严格解析优先级
 
 ## 适用场景
 
-- 在 Hermes Agent 的提供者选择器中切换使用 Antigravity 模型
-- 在会话与委托子会话中保持 ACP 会话连续性
-- 对插件行为做超时、重试、预热等运维参数调优
+- 在 Hermes Agent 中将 Antigravity 作为模型 provider 使用
+- 按会话隔离管理 ACP 连接与工具执行
+- 在 Linux/macOS/Windows 上安装并管理官方 ACP 服务器
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/Agent 接入
 
 ## 证据(README 行号)
 
 > L7: Use Google's **official Antigravity ACP server** as a model provider for
-> L8: Hermes Agent, through standard
+> L12: The default **Parked-MCP** engine keeps tool execution in Hermes while
 > L42: Requires Hermes `>=0.21.6`, Python 3, Git and a supported target.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `f7423fbaddf7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c9553de3dae2` · [字段定义](../../DATASET.md)*

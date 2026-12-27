@@ -1,10 +1,10 @@
 # apilots/talos
 
-⭐ 29 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 组织维护 · 中文 README
+⭐ 29 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/apilots/talos) · [官网](https://talos.love) · 个人维护 · 中文 README
 
-**面向开发者的 Rust AI agent 运行时，支持持久会话与多入口**
+**Rust 开源 AI agent 运行时：持久化可回放会话，TUI/Web/桌面多入口**
 
-以 Rust 编写的开源 AI agent 运行时，提供持久可回放的会话/turn/timeline 生命周期管理、多 LLM 接入、记忆与 Skills、MCP 插件、策略与沙箱执行，以及父子子代理协作。产品入口包括 TUI 命令行、HTTP API 与 Web UI 的 talos-server、Electron 桌面端和 SDK；客户端通过共享 SDK 契约回放持久 Timeline。安装脚本支持 Linux AMD64/ARM64 与 Apple silicon Mac，源码开发需 Rust/Cargo、Python 3.11+、Node.js 24 与 pnpm。
+以 Rust 编写的 AI agent 运行时，提供会话/回合生命周期管理、可回放的持久化事件时间线、持久记忆、Skills、MCP 服务器插件、策略与沙箱执行，支持父子子代理协作。产品入口包括终端 TUI、HTTP API/SSE 流式服务器与托管 Web UI、Electron 桌面端以及 Rust/TypeScript SDK。安装脚本支持 Linux AMD64/ARM64 与 Apple silicon Mac；开发环境需 Rust、Cargo、Python 3.11+、Node.js 24 与 pnpm。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 持久、可回放的会话与 timeline 事件历史
-- 模型中立的 agent 执行，支持多个 LLM 提供商
+- 持久化、可回放的事件时间线与结构化错误
 - 内置工具、Skills、MCP 插件与沙箱执行
-- 同一运行时提供 TUI、Web、桌面与 SDK 多入口
+- SDK 契约在 TUI、Web、Desktop 间保持能力对等
+- 父子子代理经同一运行时分发路径协作
 
 ## 适用场景
 
-- 在终端用 TUI 运行 agent 会话并可回放历史
-- 通过 talos-server 的 HTTP API 和 SSE 流托管 Web UI
-- 为多 LLM 提供商构建带记忆与 Skills 的 agent 应用
+- 在终端用 TUI 运行具备记忆与沙箱的 agent
+- 自托管 HTTP API 服务器并托管 Web UI
+- 基于 SDK 将 agent 能力接入自有应用
 
 ## 场景标签
 
-`Agent 框架` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **Open-source AI agent runtime in Rust.** Durable, replayable sessions, multiple LLM providers, memory, Skills, MCP,
-> L25: - Model-neutral agent execution with multiple LLM providers
 > L29: - Built-in tools, Skills, MCP server plugins, policy, and sandbox execution
+> L31: - SDK-first access and shared domain semantics across Web, Desktop, TUI, and gateways
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0c0ad111f799` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b1dedff922a` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · Apache-2.0 · 推送 2026-12-24 · [GitHub](https://github.com/shanjeevrajendran/cloakroom) · [官网](https://cloakroom.sh/) · 个人维护
 
-**在 AI 编码代理读取前掩蔽本机密钥与个人数据的钩子工具**
+**在 AI 编码 agent 读取前掩蔽本机密钥与 PII 的本地工具**
 
-以钩子形式嵌入 Claude Code、Codex、Gemini CLI、Cursor 等编码代理的工具调用前后：进入方向用模式规则加本地检测模型识别密钥与个人数据并替换为会话内一致的占位符，真实值存于本机加密保险库（密钥在 OS keystore）；写出方向在执行前还原真实值。除一次性模型下载外数据不出本机；无法检查的内容会被暂扣而非放行。1.4 起支持扫描旧会话泄露、macOS 免钥匙串提示；作者自述非沙箱，不覆盖 Cursor Tab 补全与服务端 web 搜索。
+以 hook 形式挂在 Claude Code、Codex、Gemini CLI、Cursor 等 agent 的工具调用前后：进入方向用规则加本地检测模型找出密钥与个人信息，替换为会话内一致的占位符；写出与命令执行前再把真实值还原。映射对存储在本机加密 vault，密钥放 OS keystore。除一次性模型下载外数据不出本机；无法校验的内容会被扣留而非放行。提供 doctor、exposure、give、proxy 等命令，Apache-2.0。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 入向掩蔽 + 出向还原的双向钩子机制，占位符会话内一致
-- 加密保险库存于本机，密钥在 OS keystore（Keychain/Credential Manager/Secret Service）
-- 自述测试集上 1,005 条个人数据与 77 个密钥零放行，代价是更多误报
-- 提供 dashboard、exposure、give、proxy 等命令与 CLOAKROOM_MODE=rules 纯规则模式
+- hook 双向掩蔽：读入时替换占位符、写出前还原真实值
+- 加密 vault 存映射，密钥放 OS keystore，agent 无法读取
+- 本地检测模型（PII-Tracer）+ 规则双通道，可切 CLOAKROOM_MODE=rules 纯规则模式
+- exposure 命令列出 agent 见过的密钥以便轮换
 
 ## 适用场景
 
-- 让编码代理处理含密钥的 .env 与日志而不泄露真实值
-- 通过 exposure 命令盘点代理曾见过的密钥并轮换
-- 防止代理在 git 提交或提示注入中把密钥发出
+- 使用 AI 编码 agent 时防止 .env 里的密钥进入模型上下文
+- 发现并轮换曾被 agent 读到过的泄露密钥
+- 通过本地掩蔽代理保护不支持 hook 的工具
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L19: **Cloakroom masks API keys, passwords and personal data on your machine before your AI coding agent sees them, and
 > L61: Cloakroom runs as hooks: checks the agent calls before and after each tool call. On the way in, pattern rules plus 
-> L74: Nothing leaves the machine except the one-time model download. If Cloakroom can't check something, it holds it
+> L87: ||Claude Code|Codex (CLI, app)|Gemini CLI|Cursor (editor, agent)|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a046d3830ae9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0370b73013b3` · [字段定义](../../DATASET.md)*

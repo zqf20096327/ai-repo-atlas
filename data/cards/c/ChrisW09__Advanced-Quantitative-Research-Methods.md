@@ -1,10 +1,10 @@
 # ChrisW09/Advanced-Quantitative-Research-Methods
 
-⭐ 19 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 组织维护
+⭐ 19 · Jupyter Notebook · 推送 2026-12-25 · [GitHub](https://github.com/ChrisW09/Advanced-Quantitative-Research-Methods) · [官网](https://chrisw09.github.io/Advanced-Quantitative-Research-Methods/) · 个人维护
 
-**面向大学教学的统计学习完整课程材料（基于 ISLP 教材）**
+**基于 ISLP 教材的大学统计学习课程全套教学材料**
 
-基于 ISLP（Springer 2023）教材构建的一学期大学课程材料包，含 10 套讲义幻灯（901+199 页）、10 个配套 Jupyter lab、109 道带完整解答的练习、8 份模拟考试与 23 个数据集，覆盖回归、分类、重采样、正则化、树方法等章节及 SVM、深度学习、生存分析等自学进阶模块。阅读用编译 PDF 无需工具链；实验可在 Google Colab 一键运行或本地 venv 环境运行，数据经 ISLP 包自动解析或回退到内置 CSV 以支持离线使用。
+一门完整的大学统计学习课程材料包：10 套 LaTeX Beamer 讲义幻灯片（901+199 页）、10 个配套 Jupyter 实验笔记本、74+35 道带完整解答的练习、3+5 份模拟试卷、23 个数据集与教学指南，课程结构、记号与实验均遵循 ISLP 教材（Springer 2023）。幻灯片提供编译后的 PDF，笔记本可一键在 Colab 打开并自动装包取数，也可本地 venv + pip 安装运行（依赖约 150 个包，因 ISLP 硬性依赖 torch 体量较大）。面向学习、授课与改编三类用途。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 10 套 LaTeX Beamer 讲义（901 页正文 + 199 页附录）与 10 个配套 Jupyter lab
-- 109 道练习与 8 份模拟考试均附完整解答
-- 所有 notebook 支持 Colab 一键打开并自动解析数据
-- 附教师教学包：11 次课学期计划、课时流程表、幻灯索引
+- 10 套讲义 + 10 个实验笔记本 + 109 道带解答练习 + 8 份模拟试卷
+- 笔记本一键在 Colab 打开，首单元格自动安装缺失包并解析数据
+- 提供 11 次课的学期教学计划、每课时间表与幻灯片索引
+- LaTeX 源码、图表生成脚本与固定版本 Python 环境可复现改编
 
 ## 适用场景
 
-- 作为统计学习/机器学习入门课程的教材与实验材料
-- 自学 ISLP 教材时运行配套 Python 实验
-- 教师复用整套讲义、练习与考试组织一学期课程
+- 按 11 次课的学期计划讲授统计学习课程
+- 在 Colab 或本地运行各章实验笔记本完成练习
+- 基于 LaTeX 源码改编出自己的课程材料
+- 用模拟试卷与解答备考统计学习课程考试
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  A complete, ready-to-teach university course in statistical learning —
-> L4:  ten slide decks, ten Jupyter notebooks, nine advanced modules, eight mock exams, and the course datasets.
 > L20: > **These materials are based on the textbook** *An Introduction to Statistical
+> L58: installs the few missing packages (`ISLP`, plus `pygam`/`xgboost`/`lifelines`
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `926cddaa4236` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0d28b2943168` · [字段定义](../../DATASET.md)*

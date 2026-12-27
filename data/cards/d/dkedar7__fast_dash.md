@@ -4,7 +4,7 @@
 
 **把 Python 函数一键变成交互式 Web 应用的框架**
 
-Fast Dash 是一个 Python 库：通过 @fastdash 装饰器检查函数签名，按类型提示与默认值自动选择 UI 组件（文本框、滑块、CSV 上传、Plotly 图表等），将函数体作为回调部署为 Plotly Dash 应用。另支持 chat=True 构建流式聊天界面（不内置 LLM 提供商，由用户自选），传入 chat 模型可自动构建基于 LangChain 的应用内助手；mcp_server=True 使同一端口同时提供 MCP 服务器，供 Claude Code、Cursor 等代理读取和驱动应用。MIT 许可，pip 安装。
+Fast Dash 通过装饰器读取 Python 函数签名，按类型提示与默认值自动选择 UI 组件，生成并运行 Plotly Dash 应用，无需编写前端与回调。支持 chat=True 构建流式聊天应用（不带内置 LLM 提供商）、多函数标签页、多步骤向导、级联输入与 ASCII 布局。可开启 MCP 服务器让 Claude Code、Cursor 等 agent 检查并驱动应用界面。默认后端为 Flask，可选切换 FastAPI ASGI 后端以获得 WebSocket 推送。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Fast Dash 是一个 Python 库：通过 @fastdash 装饰器检查函数签名，
 
 ## 能力要点
 
-- 按函数类型提示自动生成 UI 组件并部署为 Dash 应用
-- chat=True 生成流式聊天界面，不绑定 LLM 提供商
-- mcp_server=True 在同一端口暴露 MCP 服务器，供代理检查与驱动应用
-- 支持多函数标签页、steps 多步向导与 mosaic 布局
+- @fastdash 装饰器从函数签名与类型提示自动生成 UI 组件并启动 Dash 服务
+- chat=True 支持流式聊天应用，可接受 LangGraph 图或聊天模型实例
+- mcp_server=True 使应用同时提供 web UI 与 MCP 服务器（同端口）
+- 提供类型提示→组件映射表与 Text/Upload/Graph 等内置组件
 
 ## 适用场景
 
-- 把数据处理或 ML 函数快速发布为可分享的网页应用
-- 为自己的函数应用接入一个可操作界面的聊天助手
-- 让 Claude Code / Cursor 等代理通过 MCP 检查和操控已部署的应用
-- 构建带多步向导的数据分析流水线界面
+- 把已有的 Python 函数快速部署为可分享的 Web 应用
+- 为自己的应用挂接一个可读取并操作界面的 AI agent
+- 构建带多步骤流程的数据分析或演示工具
 
 ## 场景标签
 
- · 领域:开发框架/Web 应用构建
+ · 领域:开发者工具/应用框架
 
 ## 证据(README 行号)
 
 > L31: Fast Dash inspects your Python function's signature, picks UI components from the type hints and default values, an
 > L265: ## Drive your app from an AI agent (MCP)
-> L267: Pass `mcp_server=True` and your app serves a web UI **and** an MCP server — built on Dash's native MCP (Dash ≥ 4.3
+> L57: Pass `chat=True` and your callback becomes a streaming chat app — a composer, a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c73788b3f4f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e1231370391b` · [字段定义](../../DATASET.md)*

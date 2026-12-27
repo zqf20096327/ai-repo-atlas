@@ -2,9 +2,9 @@
 
 ⭐ 44 · TeX · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yogeshhk/MidcurveNN) · 个人维护
 
-**用神经网络求 2D 闭合多边形中曲线的科研项目**
+**研究者项目：用神经网络求 2D 闭合多边形的中线**
 
-MidcurveNN 是一个研究项目，用三条并行技术路线（图像编码-解码、图/几何深度学习、文本/LLM）求解 2D 闭合多边形的中曲线变换。README 详述各 track 状态与已知限制：旧版结果存在训练/测试泄漏，已发表损失表被声明无效；各 track 独立 run.py，数据与结果记录在共享数据目录和 RESULTS 文件。面向几何/深度学习研究者与 MS/PhD 学生，安装走 git clone 加 conda 环境创建。
+研究型仓库，探索用神经网络计算二维闭合多边形 midcurve 的问题，含三条独立并行路线：几何方法（Set Transformer、EquiCollapse）、图像编码-解码方法（UNet、pix2pix 等）、文本/LLM 方法。以 Claude Code 作为共同研究者的工作方式记录了思路提议与评估流程。README 明确列出各路线的局限（仅少量测试形状、单种子、历史数据存在 train/test 泄漏），并勘误了已发表论文中的损失表数值。运行需 conda 环境与 Python 3.10，MIT 许可，目前处于搁置状态。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ MidcurveNN 是一个研究项目，用三条并行技术路线（图像编码-�
 
 ## 能力要点
 
-- 三条并行技术路线：图像（7 种方法）、几何图（含 EquiCollapse）、文本/LLM
-- README 明示旧版精度数字存在训练/测试泄漏并更正已发表损失表
-- 各 track 独立 run.py 与结果文件，共享 .dat/.mid 数据集
-- 作为 MS/PhD 研究课题提供提案，欢迎学生与合作者
+- 三条并行方法路线：图像/GAN、图网络、文本/LLM
+- 几何深度学习模型 EquiCollapse 从轮廓图预测中线图
+- 公开勘误：历史精度数据存在 train/test 泄漏，损失表数值无效
+- 提供 viXra、CAD 会议/期刊、IEEE Xplore 等论文与报告链接
 
 ## 适用场景
 
-- 研究 2D 闭合形状的中曲线/中轴线学习化提取
-- 复现或扩展图像、图、LLM 三类中曲线方法
-- 以此为基础开展几何深度学习方向的学位课题
+- 研究 2D 多边形中线/中轴的神经计算方法
+- 查找编码-解码与图网络在几何问题上实验失败的记录
+- 作为 MS/PhD 研究选题的起点材料
 
 ## 场景标签
 
- · 领域:计算几何/深度学习科研
+ · 领域:计算几何/科研
 
 ## 证据(README 行号)
 
-> L12: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using
-> L26: > **Status (December 2026): three independent tracks, each with its own `run.py`; geometry comes first.**
-> L30: > | Geometry | `src/geometry_based/` | Set transformer: one criterion narrowly missed. EquiCollapse: first results,
+> L14: MidcurveNN is a project aimed at solving the challenging problem of finding the midcurve of a 2D closed shape using
+> L28: > **Status (December 2026): three independent tracks, each with its own `run.py`; geometry comes first.**
+> L42: > **EquiCollapse** (`src/geometry_based/methods/equi_collapse/`) is a geometric deep learning model that predicts t
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `32253452948d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1d0d7bfab189` · [字段定义](../../DATASET.md)*

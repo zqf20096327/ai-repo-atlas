@@ -2,34 +2,35 @@
 
 ⭐ 43 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/hulibuld/dsh-get-it-for-free) · [官网](https://www.npmjs.com/package/dsh-get-it-for-free) · 个人维护 · 中文 README
 
-**把免费/签到型大模型账号渠道接入 DeepSeek Harness 的插件**
+**把各厂商免费/签到型账号渠道接入 DSH 的插件**
 
-DeepSeek Harness（DSH）插件，将华为云 CodeArts、腾讯 WorkBuddy/CodeBuddy、Qoder、TRAE、Raccoon、LobsterAI、MiniMax、ZCode、讯飞 Loomy 等约 18 个账号渠道接入宿主，模型以普通 provider 出现在模型选择器。提供账号看板（登录/签到/启停）、按渠道的模型池探测与每日目录同步、可从桌面端只读导入登录态，并内置 OpenAI 兼容的本机 API 网关与转发端口。纯本地运行、无遥测，凭据只存本机；需 Node 22.19+/24+ 与 DSH 0.3.0-rc.1 以上。
+DeepSeek Harness（DSH）的插件：将华为云 CodeArts、腾讯 WorkBuddy、Qoder、TRAE、Raccoon、豆包、千问办公、DevEco Code、DeepSeek 网页版等约 18 条渠道的账号登录后模型接入 DSH 的模型选择器，以普通 provider 形式出现。支持浏览器授权/设备码/cookie 等多种登录方式、每日签到（手动或自动）、模型池定时探测与目录同步、账号看板；另提供本机 OpenAI 兼容网关、免费搜索渠道与可选 CodeBuddy/Antigravity CLI 通道。纯本地运行，凭据存本机文件，无遥测。需 Node 22.19+/24+ 与 DSH 0.3.0-rc.1 以上。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
-| 许可风险 | `permissive` | NOASSERTION |
+| 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 支持约 18 个免费/签到型账号渠道，含每日自动签到与补跑
-- 模型池定时探测可用模型并每日与上游目录比对增删
-- 内置 OpenAI 兼容本机网关（127.0.0.1:8326/v1）与 OpenAI/Anthropic 兼容转发端口
-- 可选调用本机已登录的 codebuddy / agy CLI 作为第二条通道
+- 约 18 条免费/签到渠道接入，模型以普通 provider 出现在选择器
+- 每日自动签到（10:05 补跑）与账号看板统一管理
+- 模型池定时探测、远端目录同步与新增/下线快照对比
+- 内置 OpenAI 兼容本机网关（127.0.0.1:8326/v1）与免费搜索渠道
 
 ## 适用场景
 
-- 用自己的免费账号给 DSH 接入多家模型渠道并每日签到领额度
-- 在模型选择器里统一管理多渠道可用模型与开关
-- 通过本机网关把渠道模型暴露给本机或局域网其他客户端
+- 在 DSH 中聚合多个厂商的免费账号模型额度
+- 自动完成各渠道每日签到与积分领取
+- 通过本机 OpenAI 兼容网关把账号模型暴露给其他客户端
+- 跟踪上游渠道模型目录的新增与下线
 
 ## 场景标签
 
@@ -38,7 +39,8 @@ DeepSeek Harness（DSH）插件，将华为云 CodeArts、腾讯 WorkBuddy/CodeB
 ## 证据(README 行号)
 
 > L3: 把免费、签到型的大模型账号渠道接进 DeepSeek。设置里登录账号、每日签到、同步可用模型池，模型以普通 provider 出现在模型选择器里。
-> L14: 然后在 profile 的 `dsh.profile.bundles` 里加上名字，重启 DSH，界面部分刷新页面。`cordis.patch.yml` 由 bundle 层自动合并，不用手改。
+> L5: 纯本地运行，没有遥测，不发任何回连请求。账号凭据只写在本机 `~/.dsh/get-it-for-free/`。
+> L16: 要 Node `^22.19.0 || >=24.0.0`，DSH `0.3.0-rc.1` 及以上。
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `fb9cb4e41aff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e7bc49fcb7de` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # unswitch-agent/unswitch
 
-⭐ 27 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 个人维护
+⭐ 27 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/unswitch-agent/unswitch) · [官网](https://www.unswitch.com) · 组织维护
 
-**本地优先的个人 AI 助手，带沙箱安全与人工审批**
+**本地优先的个人 AI 助手，读写你的邮件日历并需人工审批**
 
-运行在用户自己电脑上的开源个人助手：可接入本地离线模型或多家云端 AI 服务，连接 Gmail、Slack、Notion 等日常应用与自定义 MCP 服务器，跨会话记住上下文，支持本地离线语音（Whisper 转写与 Kokoro TTS）。安全机制包括操作系统级沙箱进程、Gondolin Linux VM 内执行代码、AES-256-GCM 加密密钥库，以及对外发或破坏性操作默认先询问的审批卡片。提供 macOS/Linux/Windows 预编译安装器，也可从源码运行。
+运行在本机上的开源个人助手，用户自选离线模型或云端供应商，将自选的笔记、邮件与日历事件整理成会议简报。界面以 Start 页与可自定义 tiles 组织，含 Today、Calendar、Tasks、Projects、Inbox 标签页。支持 Gmail/Outlook/Notion/Slack 等连接与自定义 MCP 服务器、个人记忆、插件与 Markdown 技能、离线语音转录。敏感动作默认 Ask first，提供 AES-256-GCM 密钥库与 OS 级沙箱（Linux VM、Seatbelt/Bubblewrap）。提供 macOS/Linux/Windows 预构建安装。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 60 个零代码 Markdown Skills 与代码级 Plugins
-- 本地离线语音：Whisper 转写 + Kokoro-82M 语音合成
-- OS 级沙箱执行与人工审批（human-in-the-loop）工作流
-- 支持 Tailscale 配对实现手机等设备远程访问
+- 人审机制：发邮件/删文件等动作默认需检查卡审批
+- 本地离线栈：Whisper 转录、Kokoro-82M 语音、multilingual-e5-small 检索、可选 llama-server 本地模型，校验 SHA-256 并在网络禁用沙箱运行
+- 连接 Gmail、Outlook、Drive、Slack、Notion、iCloud、Proton Mail 及自定义 MCP 服务器
+- Gondolin Linux VM 与 Seatbelt/Bubblewrap 沙箱隔离代码执行
 
 ## 适用场景
 
-- 在本地私密管理邮件、日程、笔记与待办事项
-- 通过演示屏幕操作让助手完成电脑上的任务
-- 在离线或网络受限环境中使用语音助手
-- 接入自己的 MCP 服务器扩展助手能力
+- 开会有前用自己选的材料生成简报与今日决策清单
+- 邮件和消息发出前逐条审批
+- 在本地离线处理笔记与待办，不连云端模型
 
 ## 场景标签
 
-`AI 助手` `语音 Agent` · 领域:对话与助手
+`AI 助手` · 领域:对话与助手
 
 ## 证据(README 行号)
 
-> L3: An open-source, minimalistic, local-first experimental personal assistant designed to run on your own computer, be e
-> L5: Unswitch connects to your choice of local offline models or cloud AI providers, integrates with everyday apps (Gmail
+> L3: Unswitch is an experimental, open-source, local-first personal assistant. It runs on your computer with your choice 
+> L39: - **Human-in-the-loop approvals:** Sending emails or messages, sharing files, deleting items, modifying host folder
+> L124: |**AI Models**|Connect **OpenRouter** (Zero Data Retention routing by default), **ChatGPT**, **Claude** (API key o
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `c3edc359dfd6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `58c8712800f8` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · NOASSERTION · 推送 2026-12-24 · [GitHub](https://github.com/ryuhemingway/Ghost-App) · [官网](https://integratedagentics.com/ghost) · 个人维护
 
-**macOS 刘海区 AI 工作台：整合本地/云端模型与编码 agent**
+**macOS 刘海常驻 AI 工作台：聊天、文件、代理会话合一**
 
-以菜单栏/摄像头刘海形态呼出（⌥Space）的 macOS 桌面应用，将问答、文件创建、本地文档检索、记忆、定时器、日历/提醒、屏幕 OCR 与编码 agent 会话集中在一个界面。内置意图分类器将输入路由到八个 provider（LM Studio、Ollama 本地模型，及 Claude、Gemini、DeepSeek 等）或用户自己的 Claude Code/Codex 订阅。80 个工具按四级风险分类，所有动作默认关闭、逐项授权，附操作日志与撤销。macOS 14+，免费试用一天后一次性买断。
+以菜单栏/摄像头刘海弹出的 macOS 原生工作面，⌥Space 唤起，将聊天、文件生成、本地文档检索、记忆库、定时器、日历提醒与编码代理会话合并到单一入口。内置意图分类器将请求路由到 8 个 provider（LM Studio/Ollama 本地，Claude/Gemini/DeepSeek 等云端），本地模型经工具调用能力探测后获得工具执行框架；文档索引用 SQLite+FTS5 全文检索，支持 30+ 格式；80 个工具按四级风险分级，配撤销日志。免费试用一天后需一次性买断，需 macOS 14+。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 八个 provider 路由：LM Studio/Ollama 全本地，云端可选 Claude/Gemini/DeepSeek/OpenAI 兼容服务器
-- 本地 SQLite+FTS5 文档索引，30+ 格式，无云端嵌入 API
-- 80 个工具、四级风险分级、操作日志与一键撤销
-- Agents 标签页汇总本机 Claude Code、Codex、opencode、DeepSeek Harness 会话
+- 8 个 provider 路由：LM Studio/Ollama 全本地 + Claude/Gemini/DeepSeek/OpenAI 兼容服务
+- SQLite+FTS5 本地文档索引，30+ 格式，无云端嵌入 API
+- Agents 标签集中管理 Claude Code/Codex/opencode 会话与子代理，含授权确认卡片
+- 本地生成 DOCX/PDF/PPTX/XLSX 等真实文件并验证写入
 
 ## 适用场景
 
-- 用一个呼出界面替代多个 AI 标签页和本地模型 UI
-- 在本地模型上跑带工具调用的完整 agent 流程
-- 对本机文档做本地全文检索问答
-- 在刘海处监控并批准编码 agent 的 shell/文件操作
+- 在不切换窗口的情况下向本地或云端模型提问并附文件
+- 集中查看和批准本机各编码代理的会话与权限请求
+- 对本地文件夹做全文检索并按出处打开文件
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` · 领域:编码与开发
+`AI 助手` `编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L17: So you type a question, attach a file, dictate a note, or start a focus timer — and Ghost routes it to the right mo
-> L47: Ghost routes every prompt through an intent classifier that detects what you're actually trying to do — Answer, Res
+> L15: Every AI tool today has the same problem: you're the one doing all the context switching. ChatGPT tab, local model 
+> L51: Ghost routes every prompt through an intent classifier that detects what you're actually trying to do — Answer, Res
+> L85: Ghost indexes folders you approve into a local SQLite database with FTS5 full-text search — 3,500-character chunks 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `dd85080cbffd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `92f515d51e63` · [字段定义](../../DATASET.md)*

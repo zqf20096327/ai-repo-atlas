@@ -4,7 +4,7 @@
 
 **面向 MaaFramework 自动化开发的 AI skills 与 MCP 工具集**
 
-Everything Maa 为 MaaFramework 项目提供 13 个规范化 AI skills、MCP 配置与 Node.js 安装器，覆盖工作流编排、项目创建与发现、Project Interface 维护、Pipeline 编写/生成/测试、节点图谱、历史审计与官方知识路由。支持四种固定 profile（skills-only/core/authoring/full），可安装到 Claude Code 或 Codex，也可通过自托管 marketplace 安装原生插件；卸载时按哈希记录保留用户修改。运行需 Python 3.10+ 与 Node.js 18+，MCP 与部分 CLI 依赖 uvx/npx。
+Everything Maa 提供面向 MaaFramework 项目的 AI skills 集合，覆盖意图到工作流编排、项目创建与发现、Project Interface 维护、Pipeline 编写与生成、选项接线、节点图谱、测试、历史审计、受控 CLI 操作与官方知识路由。通过 npm 安装器分发到 Claude Code 或 Codex，提供四个固定版本化 profile（skills-only/core/authoring/full），并支持自托管 marketplace 的原生插件安装；安装器只管理自身写入的内容，卸载时保留用户修改。
 
 ## 筛选速览
 
@@ -13,34 +13,33 @@ Everything Maa 为 MaaFramework 项目提供 13 个规范化 AI skills、MCP 配
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 13 个 Maa skills：工作流编译、Pipeline 生成/审查/测试/诊断、历史审计
-- npm 安装器支持 4 种版本化 profile 与项目级/用户级安装
-- 可安装为 Claude Code / Codex 原生插件，并配置 MaaMCP 等 MCP 服务器
-- 卸载按哈希记录仅删除自身写入内容，保留用户修改
+- 13 个核心 skills 覆盖 Pipeline 编写、生成、测试、诊断与 Git 历史审计
+- 四个固定版本化 profile，支持项目级与用户级安装范围
+- Claude Code 原生插件与自托管 marketplace 分发
+- 安装器管理边界明确：仅删除哈希一致的受管内容
 
 ## 适用场景
 
-- 为 MaaFramework 游戏自动化项目编写和验证 Pipeline
-- 将模糊自动化需求编译为端到端 Maa 工作流
-- 对失败任务做只读诊断并定位失败责任方
-- 从 Git 历史学习项目 Pipeline 与 Custom 约定
+- 为 MaaFramework 自动化项目搭建 AI 辅助开发环境
+- 让 AI 将模糊自动化需求编译为可验证的 Maa 工作流
+- 诊断 Maa 项目失败并定位失败责任方
+- 审查和修改已有的 Project Interface V2 与 Pipeline JSON
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `GUI 自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: Everything Maa 是一个严格面向 MaaFramework 项目的 AI skills 工具集。核心范围包括从意图到工作流的编排、项目创建与发现、Project Interface 维护、Pipeline 编写与生成、选
-> L54: |`maa-workflow-build`|将模糊自动化需求编译为可验证的端到端 Maa 工作流。|
-> L58: |`maa-wiki`|将 MaaFramework 知识问题和其它 Maa skills 路由到权威官方文档、schema、API、binding、release 与语义变化。|
+> L56: |`maa-workflow-build`|将模糊自动化需求编译为可验证的端到端 Maa 工作流。|
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5a1056f4d8c8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c72f03ba98b9` · [字段定义](../../DATASET.md)*

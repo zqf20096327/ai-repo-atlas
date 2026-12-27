@@ -2,9 +2,9 @@
 
 ⭐ 30 · C · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/mitdbg/pgvectorfast) · [官网](https://mitdbg.github.io/pgvectorfast/) · 组织维护
 
-**为 Postgres 向量搜索提速的 pgvector 增强扩展**
+**为 pgvector 提供缓冲池加速的 Postgres 向量搜索扩展**
 
-基于 pgvector 的 PostgreSQL 扩展，用 Calico 共享缓冲池替换默认缓冲管理器，加速向量相似度搜索与分析查询。兼容未修改的 PostgreSQL 18/19，保留 pgvector 全部数据类型、距离算符与索引类型，可在标准 SQL 下运行 HNSW/IVFFlat 查询。核心机制包括数组式页转换与路径缓存、无锁乐观读、按工作负载的邻居页预取（CPU 预取 + io_uring 异步读）。基准部分给出与 pgvector、Chroma、Qdrant 的吞吐对比，并附论文引用条目。
+基于 pgvector 的 PostgreSQL 扩展，通过替换共享缓冲管理器为 Calico 缓冲池加速向量相似度搜索与分析查询；保持与 pgvector 全部数据类型、距离算子和索引类型的 SQL 及磁盘兼容。针对高维（dim≥256）HNSW 搜索引入 MorphCache 自适应量化缓存，无需重建索引或改表。支持 PostgreSQL 18/19，提供 Docker、APT、PGXN 与源码四种安装方式，经 shared_preload_libraries 预加载并在重启后需 CALL calico.activate() 激活。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 与 pgvector 完全兼容：vector/halfvec/bit/sparsevec 类型与 hnsw/ivfflat 索引
-- Calico 缓冲池：数组式页转换、无锁乐观读、邻居页组预取
-- 提供 Docker 镜像、Debian APT 包、PGXN 与源码四种安装方式
-- README 附详细基准结果与 BibTeX 引用条目
+- 与 pgvector 数据类型/距离算子/索引类型完全兼容，直接替换安装
+- Calico 缓冲池：数组式页翻译、无锁乐观读、负载感知组预取
+- MorphCache 自适应精度量化缓存与内存压力自适应（dim≥256）
+- 提供 calico.optimistic_reads、hnsw.enable_prefetch 等会话级配置参数
 
 ## 适用场景
 
-- 在 PostgreSQL 中为 RAG 应用提供更快的向量相似度检索
-- 对超内存规模的向量索引执行过滤搜索
-- 在保留 pgvector SQL 的前提下提升分析扫描与连接性能
+- 在现有 PostgreSQL 18/19 上加速 pgvector 向量相似度搜索
+- 低内存（2 GiB）环境下的高维向量检索
+- 为 RAG 与 agent 应用提供 PostgreSQL 内的向量检索后端
+- 对混合过滤查询（如 ArXiv filtered search）做吞吐优化
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L2:  pgvectorfast is a high-performance drop-in enhancement for pgvector that accelerates vector similarity search and a
-> L4: Based on pgvector, pgvectorfast is a standard PostgreSQL extension on unmodified PostgreSQL 18 and 19 servers for fa
-> L26: pgvectorfast replaces PostgreSQL's shared buffer manager with the **Calico** buffer pool (*Making Array-Based Trans
+> L4:  pgvectorfast is a high-performance drop-in enhancement for pgvector that accelerates vector similarity search and a
+> L7: Based on pgvector, pgvectorfast is a standard PostgreSQL extension on unmodified PostgreSQL 18 and 19 servers for fa
+> L29: pgvectorfast replaces PostgreSQL's shared buffer manager with the **Calico** buffer pool (*Making Array-Based Trans
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `994743d3b872` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `91aefca18864` · [字段定义](../../DATASET.md)*

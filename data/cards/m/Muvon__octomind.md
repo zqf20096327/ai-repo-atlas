@@ -2,9 +2,9 @@
 
 ⭐ 681 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Muvon/octomind) · [官网](https://octomind.run) · 个人维护
 
-**终端/CI 用的开源编码 agent 运行时，任意模型、MCP 原生**
+**开源终端 AI 编码代理运行时：单二进制、任意模型、MCP 原生**
 
-Octomind 是一个开源编码 agent 与 agent 运行时：读取并编辑代码、运行命令、搜索仓库，支持终端交互、CI 与守护进程运行。其机制包括基于 .agents/guardrails.toml 的规则式守卫（guards/hooks/validators，无需逐次人工批准）、AGENTS.md 与 SKILL.md 技能装配上下文、长会话压缩（可 recall 还原原文块）、通过 tap 分发打包 agent（如 developer）。默认随安装附带闭源免费插件 Besydr，负责规划、检查与经验学习，可一行配置关闭。安装覆盖 macOS/Linux/Windows，经安装脚本、Homebrew 或 Crates.io 获取。
+以单个二进制发布的编码代理：读取与编辑代码、执行命令、搜索仓库，可在终端、CI 或守护进程方式运行。核心机制包括基于 TOML 文件的 guardrails 规则替代逐次工具调用审批、会话压缩与 recall 工具回取原文、SKILL.md 技能按需启动 MCP 服务器、从 tap 拉取打包 agent。模型来源支持 Octomind hub 或自备 API key，可按角色选模型并设置每请求/每会话花费上限。默认安装附带闭源免费插件 Besydr，可通过配置关闭。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Octomind 是一个开源编码 agent 与 agent 运行时：读取并编辑代码
 
 ## 能力要点
 
-- TOML 规则文件替代人工批准（guards/hooks/validators），适配无人值守 CI/守护进程运行
-- 支持 OpenAI、Anthropic、OpenRouter、DeepSeek、Ollama 等模型来源，可按角色分配模型并设花费上限
-- 长会话压缩与 recall 工具保持 prompt cache 有效，可逐字还原被压缩内容
-- 以 tap 分发打包 agent（单个 TOML 文件定义），技能匹配加载并按需启动 MCP 服务器
+- TOML guardrails 规则替代审批提示，支持无人值守的 CI/守护进程运行
+- MCP 原生工具体系，技能目录按需启动自己的 MCP 服务器
+- 会话压缩保留档案原文，recall 工具可逐字回取任意片段
+- 支持 Octomind hub、云厂商与本地模型服务器三种模型来源
 
 ## 适用场景
 
-- 在终端里让 agent 直接修复 bug 并重跑测试
-- 在 CI 或定时任务中无人值守运行编码 agent
-- 用自有 API key 或本地模型服务器驱动编码流程并控制预算
+- 在 CI 流水线中无人值守运行自动化修复任务
+- 在终端用自选模型（含本地 Ollama 服务器）进行代码修改
+- 通过 tap 发布团队私有 agent 变体（如 acme:reviewer）
 
 ## 场景标签
 
@@ -38,8 +38,8 @@ Octomind 是一个开源编码 agent 与 agent 运行时：读取并编辑代码
 ## 证据(README 行号)
 
 > L2:  Octomind — open-source coding agent harness
+> L5:  An open-source coding agent for your terminal. Use it with the model you choose.
 > L26: Octomind reads and edits your code, runs commands and searches your repository. It works with OpenAI, Anthropic, Op
-> L67: Besydr plans the work, checks it and learns from it. It is a separate, closed-source program, and so far it is free
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d5cc3de718c3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `df8474fbcf6b` · [字段定义](../../DATASET.md)*

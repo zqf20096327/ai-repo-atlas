@@ -2,9 +2,9 @@
 
 ⭐ 19 · Go · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/3xDevOps/cloudfield) · [官网](https://cloudfield.ai) · 组织维护
 
-**给团队的自托管云端编码 agent 运行时与协作控制台**
+**自托管云端运行时：团队共享运行与管理编码 agent**
 
-用 Go 编写的自托管系统，分两部分安装：服务端运行在 Linux（含 WSL2）主机上，以容器承载长期运行的编码 agent 会话；桌面客户端与 CLI 覆盖 macOS/Windows/Linux，另有 Android APK 用于访问服务端仪表盘。每个会话对应独立容器与 git 分支，团队成员可实时观察、发消息并接管彼此的 agent，操作归属到人。用户自带 agent CLI 与登录（Claude Code、Codex、OpenCode 等），会话共享按仓库记忆的团队笔记。当前为 beta 状态，许可证为 GPL-3.0。
+Cloudfield 是一个可自托管的开发环境与控制器，用于在自有 Linux 服务器上以容器化/虚拟机方式运行长期运行的 AI 编码 agent。每个会话在独立虚拟机与 git 分支中运行，团队成员可在同一会话中观察与操控 agent，会话在合上笔记本后继续运行。用户自带 agent CLI 与各家服务商登录（Claude Code、Codex、OpenCode 等）。要求 x64 机器、嵌套虚拟化、Linux 6.8+、XFS 磁盘与 Docker Engine。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- agent 会话在服务器容器中运行，合盖后继续工作，每会话独立容器与 git 分支
-- 多人实时观察与接管彼此的 agent，操作归属到人
-- 自带 agent CLI 与登录：Claude Code、Codex、OpenCode 等
-- 提供桌面客户端、CLI 与 Android APK；支持通过 MCP 连接器从手机 AI 应用启动 agent
+- 每个会话运行在独立虚拟机与 git 分支中，可拉取分支审查或让 agent 开 PR
+- 多人共享一台服务器，按工作区与权限控制会话观察与操控
+- 提供桌面客户端与 CLI（macOS/Windows/Linux）及 Android APK 仪表盘
+- agent 在服务器上持续运行，合上笔记本不中断
 
 ## 适用场景
 
-- 团队共享一台服务器运行各自的编码 agent 并互相观察接管
-- 让 agent 在合盖笔记本之外的主机上长期运行
-- 从手机上通过 Claude/ChatGPT 应用查看并启动服务器上的 agent
-- agent 产出的分支直接拉取审查或推送开 PR
+- 团队共享一台服务器集中运行各成员的编码 agent
+- 合上笔记本后让长时任务在自有硬件上继续执行
+- 远程从手机或桌面端查看和操控 agent 会话
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L12: Cloudfield is a **self-hostable** development environment and control surface for long-running AI coding agents in 
-> L84: - You bring your own agent CLIs and logins: Claude Code, Codex, OpenCode and
+> L3: **A self-hostable development environment and controller for AI coding agents running in the cloud, for teams of eng
+> L12: Cloudfield is a self-hostable development environment for long-running AI coding agents. Your team can work togethe
+> L80: - You bring your own agent CLIs and logins: Claude Code, Codex, OpenCode and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-19 · 置信度 high · 依据 README sha `89b5c754cc5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cda8ed55d69c` · [字段定义](../../DATASET.md)*

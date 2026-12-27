@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/tinycomputers/tiny-tpu) · [官网](https://tiny-tpu.vercel.app) · 个人维护
 
-**在浏览器中实时可视化运行的 4×4 TPU 脉动阵列教学工具**
+**在浏览器中实时运行并可视化 4×4 TPU 脉动阵列的教学工具**
 
-TinyTPU 将一个可综合的 SystemVerilog 4×4 权重固定脉动阵列经 Verilator 与 Emscripten 编译为 WebAssembly，在浏览器中逐周期执行并动画展示每个 PE 的权重、激活与部分和，信号直接来自编译后的硬件二进制而非 JavaScript 重实现；cocotb 测试套件将 RTL 输出与 numpy 参考模型做位精确校验。面向学习 TPU 工作原理的人，支持单 MAC、完整阵列与大于 4×4 矩阵分块三级视图，构建 RTL 部分依赖 WSL2 Ubuntu 工具链。
+TinyTPU 是一个可综合的 4×4 权重驻留式脉动阵列，用 SystemVerilog 编写，经 Verilator 与 Emscripten 编译为 WebAssembly 在浏览器中逐周期执行。前端（Astro + React）只读取编译后硬件二进制的调试信号总线，不做 JS 数学重实现；cocotb 测试套件对 numpy 参考模型做位精确校验。面向学习 TPU/RTL 数据流的开发者与学生，支持输入 int8 矩阵并观察每个 PE 的权重、激活与部分和，大于 4×4 的矩阵按 tile 分多趟执行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ TinyTPU 将一个可综合的 SystemVerilog 4×4 权重固定脉动阵列经 Ver
 
 ## 能力要点
 
-- 可综合 SystemVerilog RTL 编译为 WASM 在浏览器逐周期运行
-- cocotb + numpy 位精确验证（20+ 随机矩阵对）
-- L1/L2/L3 渐进展示：单 MAC、4×4 阵列、矩阵分块
-- int8 输入、int32 累加，15 周期完成 4×4 矩阵乘
+- 可综合 SystemVerilog 4×4 脉动阵列，15 周期完成 int8 矩阵乘（int32 累加）
+- RTL→Verilator→WASM 管线，浏览器运行真实编译硬件而非 JS 重实现
+- cocotb + numpy 位精确金标验证（20+ 随机矩阵对）
+- L1/L2/L3 渐进展示：单 MAC、完整网格、tiling
 
 ## 适用场景
 
-- 学习脉动阵列与权重固定数据流的逐周期行为
-- 查看真实 RTL 硬件信号驱动的可视化而非动画演示
-- 作为 RTL→Verilator→WASM→浏览器流水线的参考实现
+- 学习脉动阵列与权重驻留数据流的工作方式
+- 逐步/逐周期观察矩阵乘法在 TPU 硬件中的执行
+- 将 RTL 源码直接用于 FPGA 综合工具做实验
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ TinyTPU 将一个可综合的 SystemVerilog 4×4 权重固定脉动阵列经 Ver
 
 > L7:  A real, synthesizable 4×4 systolic array in SystemVerilog,
 > L61: Enter two int8 matrices. The browser executes the actual Verilog RTL (compiled to WebAssembly) cycle-by-cycle and a
-> L67: The core insight: Verilator and Emscripten, chained together, turn synthesizable SystemVerilog into a WebAssembly m
+> L178: |How it works|The full RTL to Verilator to WASM to browser pipeline. Why the browser runs real compiled hardware, 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `d3c0d17272a3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8bd25defc5d6` · [字段定义](../../DATASET.md)*

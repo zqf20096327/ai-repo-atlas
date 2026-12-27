@@ -1,10 +1,10 @@
 # serhatandic/kuvo
 
-⭐ 77 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 个人维护
+⭐ 77 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/serhatandic/kuvo) · [官网](https://www.kuvo.run) · 组织维护
 
-**给开发者的多模型编码代理桌面 harness，管理 bot 与多机运行**
+**把多台电脑上的编码 agent 和 bot 汇总到一个桌面应用**
 
-Kuvo Code 是一个原生桌面应用（GPUI/Rust 构建），作为编码代理的 harness：opencode 未修改地作为其中一个编码代理，Claude Code、Codex、Grok Build、Antigravity 也可并行运行。按项目组织会话，提供 Git 变更检查、文件/终端/浏览器侧栏，代理可操作页面。接入方式包括已有订阅登录、API key 或免费模型。后台 box 在桌面关闭时继续运行会话、定时唤醒与群聊；多台计算机通过配对中继互联。不接受外部 PR，许可为 PolyForm Noncommercial。
+Kuvo 是一个跨 Mac/Windows/Linux 的桌面应用：在用户自己的电脑或服务器上运行 Claude Code、Codex、Grok Build、Antigravity、OpenCode 等编码 agent，并以单一界面统一管理。机制包括：每台机器后台各跑一个 Kuvo 进程、通过端到端加密中继互联、以专职 bot（定时唤醒、记忆）分发任务、群聊协作、统一工作队列、凭据 Vault 与技能/机器人市场。当前 0.8 处于 beta；许可为 PolyForm 非商用 1.0.0，商用需另行书面授权，且不接受外部 PR。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@ Kuvo Code 是一个原生桌面应用（GPUI/Rust 构建），作为编码代理
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 兼容多个编码代理：opencode 内置，Claude Code/Codex/Grok Build/Antigravity 并行运行
-- 任意模型接入：订阅登录、API key 或免费模型
-- bot 支持定时自唤醒、群聊与记忆，可部署在自有服务器
-- 代理可使用浏览器页面交互，每步可见
+- 跨多台机器统一管理编码 agent 与 bot，通过端到端加密中继互联
+- 群聊中多个 bot/会话协作，Bot 具备定时唤醒与记忆
+- Vault 凭据管理：bot 可使用密码/SSH 密钥而不可见其内容
+- 以 Rust 编写，提供 skills、kuvo-import.json、kuvo-wake 等扩展接口
 
 ## 适用场景
 
-- 在自己的 Mac 或服务器上运行常驻编码 bot
-- 按项目管理多个代理会话并检查 Git 变更
-- 在多台计算机间切换代理会话
+- 在多台个人电脑和服务器上统一调度编码 agent
+- 让专职 bot 轮值守护构建或处理支持邮件
+- 与团队共享一组技能和现成 bot
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ Kuvo Code 是一个原生桌面应用（GPUI/Rust 构建），作为编码代理
 
 ## 证据(README 行号)
 
-> L10: Kuvo Code is a native harness for coding agents that works with any
-> L27: - **Bots.** AI teammates with a name, a look and one job each, like keeping
-> L74: - **opencode is one coding agent**, unmodified: the computer's own install,
+> L5:  Kuvo runs coding agents and bots on every computer you own, and brings them together in one desktop app.
+> L22: - **The agents you already use.** Claude Code, Codex, Grok Build, Antigravity and OpenCode, as their makers built t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c40ec4a43d22` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e0d3b377eb8f` · [字段定义](../../DATASET.md)*

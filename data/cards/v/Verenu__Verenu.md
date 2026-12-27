@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Verenu/Verenu) · [官网](https://verenu.com) · 个人维护
 
-**开源 AI 听写应用：按住快捷键说话，整理文本输入任意应用**
+**开源桌面 AI 听写应用：按住快捷键说话，清洗后文本贴入任意应用**
 
-基于 Tauri/Svelte/Rust/SQLite 的桌面听写应用，支持 Windows/macOS/Linux。按住全局快捷键录音，松开后本地转写或发送至所选云端转写服务，再经清理模型去除填充词、加标点、套用语气与格式规则，最后粘贴回焦点应用。数据本地优先：API 密钥存系统密钥管理器，历史存本地 SQLite；音频与文本只发往用户自选的提供商，不经作者服务器。支持 Contexts 按应用分组配置规则、自动学习手动纠正、双模型转写校对。安装需 Node.js、Rust 等从源码运行。
+基于 Tauri/Svelte/Rust/SQLite 的跨平台（Windows/macOS/Linux）听写工具，本机录音后可选择本地转写或云端转写供应商，再经清理模型去除填充词、调整标点、语气与格式，最后粘贴回焦点应用。数据本地优先：API 密钥存于系统凭据管理器，历史记录存本地 SQLite，录音与文本只发送给用户选择的供应商。通过 Contexts 按应用/网站分组配置语气、词汇与片段；自称是闭源听写产品 Wispr Flow 的开源替代，MIT 许可，无订阅。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 按住快捷键的听写流：录音→转写→清理→粘贴回焦点应用
-- 本地 Parakeet V3 转写与本地 LLM 清理，可全程离线
-- 多提供商可选：Groq、OpenAI、Google、AssemblyAI、OpenRouter、xAI 或本地模型
-- Contexts 按应用/网站分组配置语气、词汇、清理规则与片段
+- 按住热键录音，转写+清理后自动粘贴到焦点应用
+- 支持本地转写与清理（默认 parakeet-v3 / qwen2.5-3b-instruct）及多云供应商自定义端点
+- Contexts 按应用/网站分组配置语气、清理规则、词汇与片段
+- 本地优先：密钥入系统凭据库，历史存本地 SQLite，支持局域网/Tailscale 设备同步
 
 ## 适用场景
 
-- 在任何应用中用语音代替打字输入整理好的文本
-- 完全离线环境下的本地语音转文字
-- 按不同应用定制语音输入的术语与语气
+- 在任意应用中用语音快速输入并自动整理成格式化文本
+- 按不同应用/网站配置不同的语气与词汇表
+- 希望语音数据不出本地的离线听写
 
 ## 场景标签
 
@@ -38,8 +38,8 @@
 ## 证据(README 行号)
 
 > L13: Verenu is a free, open source desktop AI dictation app for Windows, macOS, and Linux, built with Tauri, Svelte, Rus
-> L19: - Hold-to-record dictation with global hotkeys, plus a handsfree toggle mode
-> L21: - Provider choice for transcription and cleanup, including fully local Parakeet V3 transcription and local LLM clea
+> L74: 2. When you release, it either transcribes locally or sends the audio to your chosen cloud transcription provider.
+> L75: 3. If cleanup is enabled, it sends the resulting raw text to your chosen cleanup model so filler words, punctuation
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fe8f3ea6d69e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e9d52742066c` · [字段定义](../../DATASET.md)*

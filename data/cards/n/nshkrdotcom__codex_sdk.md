@@ -2,9 +2,9 @@
 
 ⭐ 28 · Elixir · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nshkrdotcom/codex_sdk) · 个人维护
 
-**在 Elixir 应用中嵌入 OpenAI Codex agent 的 SDK**
+**Elixir 开发者嵌入 OpenAI Codex agent 的 SDK**
 
-Elixir 编写的 SDK，通过包装本机安装的 Codex CLI，将 Codex agent 嵌入 Elixir 应用与工作流。支持流式回合、会话恢复、app-server JSON-RPC 传输、原生 OAuth 登录、审批钩子与沙箱策略、MCP 工具集成、Realtime API 双向语音及 STT→Workflow→TTS 语音管线。依赖系统已安装的 codex CLI 与 ChatGPT 账号或 API key 认证；构建需要 Make 与 C++17 编译器。
+面向 Elixir/BEAM 应用开发者的 SDK，通过封装本机安装的 Codex CLI，将 Codex agent 嵌入应用与工作流。提供线程的生命周期管理（启动/恢复/管理）、exec JSONL 与 app-server JSON-RPC 双传输、流式事件与结构化输出、OAuth 登录、审批钩子与沙箱策略、MCP 集成、实时语音与 STT→工作流→TTS 语音管线，以及遥测与用量统计。要求 Elixir 1.19 且必须预先安装 codex CLI，构建时需 Make 与 C++17 编译器。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Elixir 编写的 SDK，通过包装本机安装的 Codex CLI，将 Codex agent �
 
 ## 能力要点
 
-- 包装 Codex CLI，支持流式回合与会话恢复
-- 提供 exec JSONL 与 app-server JSON-RPC 双传输通道
-- 原生 OAuth 登录（浏览器/设备码，适配 WSL/SSH/CI 环境）
-- 支持 Realtime API 双向语音与非实时 STT→TTS 语音管线
+- 封装本机 codex CLI，支持流式回合、会话恢复与 app-server 请求
+- exec JSONL 与 app-server JSON-RPC 双传输，含本地 stdio 与远程 websocket
+- SDK 管理的 OAuth 浏览器/设备码登录与 auth.json 持久化
+- 通过共享核心注册表路由本地 Ollama OSS 后端
 
 ## 适用场景
 
-- 在 Elixir/BEAM 应用中嵌入 Codex agent 执行代码生成任务
-- 通过 app-server 传输维护有状态的多回合会话
-- 用本地 Ollama 模型运行示例与 OSS 路由
-- 接入 Realtime API 构建语音交互应用
+- 在 Elixir 应用中嵌入 Codex agent 完成代码生成任务
+- 为 Codex 会话构建审批流、沙箱策略与遥测观测
+- 通过本地 Ollama 运行 OSS 模型配合 SDK 示例
 
 ## 场景标签
 
-`编码 Agent` `语音 Agent` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L8: An Elixir SDK for embedding OpenAI's Codex agent in applications and workflows.
 > L9: The SDK wraps the installed Codex CLI and supports streaming turns, session
-> L72: You must have the `codex` CLI installed. Install it via npm or Homebrew:
+> L73: You must have the `codex` CLI installed. Install it via npm or Homebrew:
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `bf53b1869fbe` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c6793e04ecbc` · [字段定义](../../DATASET.md)*

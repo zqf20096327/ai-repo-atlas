@@ -2,9 +2,9 @@
 
 ⭐ 32 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Mr-DooSun/fastapi-agent-blueprint) · 个人维护
 
-**供团队用 AI 编码工具开发的 FastAPI 后端蓝图与协作规范**
+**给 AI coding agent 团队用的 FastAPI 后端蓝图与协作规范**
 
-一个 FastAPI 后端项目模板，采用 DDD 四层结构，内置 JWT/RBAC 认证、Taskiq 后台任务、NiceGUI 管理界面、SQLAlchemy/Alembic 数据层，以及可复用的文档问答 RAG 流水线（默认使用关键词嵌入与模板回答的 stub，真实模型调用需安装 pydantic-ai extra 并配置 LLM_PROVIDER 等凭据）。配套 AI 协作 harness：AGENTS.md 共享规则、任务技能、/plan-feature 与 /execute-plan 工作流，规范 Claude Code、Codex、Antigravity 等编码工具对本仓库的修改。通过 git clone 加 make quickstart 本地运行，无需 Docker 或数据库。
+一个 FastAPI 后端项目模板（template），采用 DDD 四层架构，内置 Router→Service→Repository 结构、自动领域注册、CRUD 基类、Taskiq 后台任务、NiceGUI 管理 UI、JWT/RBAC 与 OpenTelemetry 等运维能力，可选 SQL/DynamoDB/对象存储/向量存储适配器，默认 SQLite+InMemory 本地起步。配套一套 AI 协作 harness：AGENTS.md 规则、任务技能、Claude Code/Codex/Antigravity 的计划-执行-审查工作流与 CI 检查。附文档上传-检索-引用回答的 RAG 示例流水线，默认使用 stub 嵌入与模板回答，不调用外部模型。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- DDD 四层域结构，Router→Service→Repository 与自动域注册、CRUD 基类
-- 可复用 RAG 流水线：上传、分块、嵌入、检索、带引用回答
-- AI 协作 harness：AGENTS.md 规则、任务技能与计划/执行分离工作流
-- SQLite+InMemory 起步，基础设施经适配器按需接入
+- DDD 四层后端模板：Router→Service→Repository、自动领域注册、可复用 CRUD 基类
+- AI 协作 harness：AGENTS.md 规则、任务技能、/plan-feature 与 /execute-plan 工作流
+- 共享 RAG 流水线（文档上传、分块、嵌入、检索、带引用回答），默认 stub 不调外部模型
+- 可选 MCP server 让 AI 客户端读取文档并分类文本（默认关闭）
 
 ## 适用场景
 
-- 为多业务域的后端项目选取带 API+worker+admin 的起点模板
-- 让团队成员用 Claude Code/Codex 在同一套仓库约定下协作开发
-- 本地演示 JWT 认证与带引用的文档问答流程
+- 用 Claude Code/Codex 等编码工具协作开发 FastAPI 多领域后端
+- 从本地 SQLite 起步、按需接入数据库/向量存储等基础设施的后端项目
+- 需要 API + 后台 worker + 管理 UI 的团队后端骨架
+- 为文档问答搭建带引用的 RAG 流水线示例
 
 ## 场景标签
 
- · 领域:软件开发/后端蓝图
+`RAG` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L12:  A FastAPI backend blueprint for teams building with AI coding agents.
 > L26: |Domain logic shared by HTTP APIs, background tasks, and an admin UI. Optional AI and infrastructure adapters let y
-> L111: ## AI collaboration harness
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-09 · 置信度 high · 依据 README sha `27018b807e99` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fdc9f748f3af` · [字段定义](../../DATASET.md)*

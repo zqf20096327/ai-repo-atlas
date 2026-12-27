@@ -2,9 +2,9 @@
 
 ⭐ 18 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/traceroost/core) · [官网](https://marketplace.visualstudio.com/items?itemName=agentlens.agentlens-dashboard) · 组织维护
 
-**本地监控 AI 编码 agent 的 trace、成本与效率仪表盘**
+**AI 编程 agent 的本地监控看板：聚合 OTel 追踪与日志**
 
-TraceRoost 是面向 agentic AI 编码工具的本地监控与可观测性应用：通过内置 OpenTelemetry 接收器实时采集 Claude Code、Codex、Copilot 等 agent 的 trace，并以读取本地日志文件/SQLite 数据库作为零配置回填来源。提供 span 计时、token 用量与成本估算、16 种低效信号检测、指令文件改进建议（Advisor）、可配置告警与 MCP 服务器。数据保留在本机，仅在链接 TraceRoost Cloud 时上传计数类信息。提供 VS Code 扩展、桌面应用、npx/brew/Docker 等多种运行方式。
+面向 agentic AI 编码工具的本地监控与可观测性面板：实时接收 Claude Code、Codex、GitHub Copilot 的 OpenTelemetry 追踪（span 时序、首 token 时延、逐工具延迟、文件 diff），并读取各 agent 本地写入的日志文件/SQLite 数据库作为零配置回填来源。提供 13 项异常信号检测（卡住的 agent、缓存浪费等）与 Advisor 指令文件修改建议，输出 token 用量、成本估算与 agent 间效率对比。提供桌面应用、VS Code 扩展、npx 终端与 Docker 四种运行方式；TraceRoost Cloud 支持团队汇总（2 人内免费）。数据默认留在本机。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ TraceRoost 是面向 agentic AI 编码工具的本地监控与可观测性应用
 
 ## 能力要点
 
-- 内置 OTel 接收器实时采集 agent trace，本地日志文件作零配置回填
-- 16 种卡滞/低效信号检测，附可直接粘贴的纠正提示词
-- 成本估算与效率分析（按 agent/模型/语言/仓库），热文件与一次性成功率统计
-- MCP 服务器暴露 trace 历史供 agent 查询自身过往工作
+- 实时接收 OTel 追踪 + 本地日志/SQLite 零配置回填，双源合并展示
+- 13 项命名信号检测卡住的 agent，附可直接粘贴的纠正提示词
+- Advisor 读取跨 trace 生成 CLAUDE.md/AGENTS.md 修改建议
+- 内置 MCP server，允许 Claude Code 查询自身 trace 历史
 
 ## 适用场景
 
-- 监控团队使用 AI 编码 agent 的成本与效率
-- 发现并纠正卡住或低效的 agent 运行
-- 依据 Advisor 建议优化 CLAUDE.md 等指令文件
+- 监控本地 AI 编程 agent 的每次运行，发现卡住或空转的会话
+- 按开发者、agent、模型统计 token 成本与效率
+- 根据 Advisor 建议优化 agent 的指令文件
+- 团队通过 Cloud 汇总各成员的 agent 用量与成本
 
 ## 场景标签
 
@@ -38,7 +39,7 @@ TraceRoost 是面向 agentic AI 编码工具的本地监控与可观测性应用
 ## 证据(README 行号)
 
 > L11: **Are you flying blind with your AI coding agents?** If you aren't collecting telemetry from them, you are. TraceRo
-> L46: - **OpenTelemetry collection:** Built-in OTel receiver captures real-time traces and logs from Copilot, Claude Code
+> L13: TraceRoost supports **Claude Code, Codex, GitHub Copilot, OpenCode, Cursor CLI**, and, as best effort, **Antigravit
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bd8f2300c32a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4d88d96b551d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 38 · JavaScript · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) · [官网](https://anotifier.io) · 组织维护
 
-**为 AI 编码 agent 提供桌面与手机完成/待输入通知的工具**
+**为 AI 编码代理提供桌面与手机通知的工具**
 
-一个面向 AI 编码工具的通知程序：通过各工具的 hook 机制，在 Claude Code、Codex CLI、Cursor、Gemini CLI、Antigravity CLI 任务完成或需要输入时发送桌面 toast、ntfy 手机推送、Slack/Discord/Telegram webhook 及终端响铃。npx 一条命令的 setup 向导自动检测平台与已装工具并写入 hook 配置，共享一份 ~/.anotifier/config.json，支持免打扰时段、按项目覆盖、重复通知去重。仅依赖 Node.js 内置模块，无 npm 生产依赖，License 为 AGPL-3.0。
+面向 AI 编码代理的通知工具：当 Claude Code、Codex CLI、Gemini CLI、Cursor、Antigravity CLI 等完成任务或需要输入时，发送桌面 toast、ntfy 手机推送、webhook（Slack/Discord/Telegram）与终端铃声。安装向导自动检测平台与已装工具并接入其原生 hook 系统，支持免打扰时段、按项目覆盖、去重防双发、专注时抑制提醒。零生产依赖，仅用 Node.js 内建模块，支持 Windows/macOS/Linux/WSL。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- npx setup 向导自动检测平台与已装 AI 工具并写入 hook
-- 桌面 toast + ntfy 手机推送 + webhook + 终端响铃多通道
-- 纯 Node.js 内置模块，零依赖
-- 免打扰时段、snooze、按项目覆盖与原子去重
+- 一个统一配置接入五类 AI 编码工具的 hook，向导自动接线
+- ntfy 手机推送无需账号，支持备用服务器 fallback
+- 丰富通知内容：显示代理实际输出、任务时长、Codex 权限请求即时提醒
+- 零依赖，纯 Node.js 内建模块实现
 
 ## 适用场景
 
-- AI 编码 agent 后台跑长任务时，完成或等待输入及时收到提醒
-- 离开电脑时通过 ntfy 在手机上接收 agent 通知
-- 多个 AI 工具共用一份统一的通知配置
+- 让 Claude Code 跑长任务时离开电脑，手机收到完成推送
+- Codex 请求运行权限时第一时间收到提醒
+- 多项目并行开发时按文件夹设置不同通知渠道与免打扰时段
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码辅助
+ · 领域:开发者工具/通知
 
 ## 证据(README 行号)
 
 > L3:  Desktop & phone notifications for AI coding agents
-> L107: All five tools are wired automatically by the setup wizard. No manual config editing needed. For Claude Code, Code
-> L117: ## Installation
+> L35:  Desktop toasts on the laptop and ntfy push notifications on the phone — Claude Code task complete, Codex needs inp
+> L116: Claude Code, Codex, and Cursor all run inside VS Code. **anotifier** hooks directly into each tool's native hook s
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 high · 依据 README sha `8a694e322200` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1143332251d9` · [字段定义](../../DATASET.md)*

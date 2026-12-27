@@ -2,9 +2,9 @@
 
 ⭐ 114 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yaoleifly/ai-stock-pool) · [官网](https://monk.party/invest/pool/) · 个人维护 · 中文 README
 
-**面向投资研究者的 AI 产业链股票池工作台（美股/A股映射）**
+**面向投研者的美股/A股 AI 产业链股票池研究工作台**
 
-面向投资研究的美股与 A 股产业链工作台，整合关系图谱、特征矩阵、主动发现、政策压力与机构拥挤度等模块。数据来自 stock-pool.csv、官方信号、新闻与 arXiv 论文，经 Python 发现引擎生成候选评分与日报，候选须人工核实后才入池。前端无 React/数据库依赖，读取静态 CSV/JSON 与同域 API；支持 Vercel 与 Cloudflare Workers 两条部署路径，行情来自 Yahoo Finance 或腾讯财经。README 明确其非自动交易系统、不构成投资建议。
+把股票池数据、关系图谱、主动发现、arXiv 论文信号、行情位置与政策压力指数整合到同一套可审计的页面与 CSV/JSON 数据结构中。前端不依赖 React/Vue/数据库，直接读静态文件加同域 API。部署支持 Vercel（Python Functions）与 Cloudflare Workers 两条路径，无需 API Key；主动发现只产出研究候选，不自动入池，移动端分析功能需另行配置 DeepSeek 密钥。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 关系图谱覆盖上游/中游/下游布局与美股/A股映射
+- 美股/A股供应链映射与上游/中游/下游关系图谱
 - 主动发现联合官方信号、新闻、arXiv 论文与行情位置评分
-- 政策压力指数由六项宏观指标加权计算
-- 支持 Vercel 与 Cloudflare Workers 一键部署，无需 API Key
+- 六项指标政策压力指数与机构拥挤度两套独立信号
+- 支持 Vercel 与 Cloudflare Workers 一键部署，部署全程无需密钥
 
 ## 适用场景
 
-- 整理和审计 AI 产业链的美股与 A 股标的映射
-- 追踪 arXiv 论文与新闻对研究优先级的推动
-- 评估政策压力与机构拥挤度对持仓标的的影响
+- 把美股 AI 主线映射到 A 股供应链标的做研究
+- 跟踪 arXiv 论文与新闻发现新的研究优先方向
+- 监测政策压力与机构拥挤度辅助判断风险
+- 自托管一套可审计的股票池研究页面
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L3: 面向投资研究的美股 / A 股产业链工作台：关系图谱、主动发现、arXiv 信号、行情位置与政策压力。
 > L15: > 这是研究与信息组织工具，不是自动交易系统。股票池映射、候选评分和政策压力均不构成投资建议。
-> L105: - `/api/mobile/analyze` 需要通过 `npx wrangler secret put DEEPSEEK_API_KEY` 配置密钥；未配置时返回明确的 503 状态。可选 `DEEPSEEK_MODEL`，
+> L66: 前端不依赖 React、Vue 或数据库，直接读取静态 CSV / JSON 和同域 API。部署产物透明，用户可以检查每一条候选的来源、评分与处理状态。
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 mid · 依据 README sha `cc76b91924dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c2b0d686a36f` · [字段定义](../../DATASET.md)*

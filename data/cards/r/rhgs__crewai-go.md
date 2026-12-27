@@ -2,9 +2,9 @@
 
 ⭐ 18 · Go · MIT · 推送 2026-12-23 · [GitHub](https://github.com/rhgs/crewai-go) · [官网](https://pkg.go.dev/github.com/rhgs/crewai-go) · 个人维护
 
-**Go 语言多智能体编排框架，CrewAI 的惯用移植**
+**Go 版多智能体编排框架：组装协作 agent 完成复杂任务**
 
-用 Go 标准库实现的多智能体协作编排框架，是 Python CrewAI 框架的移植。开发者以 Agent/Task/Crew/Tool/Flow 等类型组装智能体团队，支持 Sequential/Hierarchical/Staged 三种执行策略、异步任务波、可插拔 MemoryStore 记忆、带 JSON Schema 校验的结构化输出、Guardrails 输出拦截与带溯源的 Fact 类型。LLM 接入通过实现 LLM 接口完成，内置 OpenAI、Anthropic、Ollama、xAI 等提供方，工具调用支持 ReAct 与原生 function calling 两种模式。零外部依赖，需 Go 1.24+，通过 go get 安装。
+CrewAI 框架的 Go 语言移植版，仅依赖标准库。核心概念为 Agent/Task/Crew/Tool/LLM，支持 Sequential（DAG）、Hierarchical、Staged 三种编排流程及异步并行。工具调用默认走文本 ReAct 协议，可切换为 OpenAI/Anthropic/Ollama/xAI 的原生 function calling；任务输出可要求 JSON Schema 校验并带守卫拦截；提供任务间 Memory（FileStore/embeddings 召回）、类型化 Flow 事件驱动运行器、流式输出、token 用量统计与可注入的结构化日志。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 零外部依赖，仅用 Go 标准库实现
-- Sequential/Hierarchical/Staged 三种编排策略与类型化 Flow[S] 事件驱动运行器
-- 内置 OpenAI/Anthropic/Ollama/xAI 等提供方，支持 ReAct 与原生 function calling 双模式
-- Fact 类型带完整溯源元数据，仅由确定性连接器工具填充
-- Web 搜索结果经 SSRF 防护过滤（本地/私有 IP、DNS rebinding 防护）
+- 仅依赖 Go 标准库，零外部依赖
+- 三种编排流程：Sequential/DAG、Hierarchical、Staged
+- ReAct 文本协议与提供商原生 function calling 双模式
+- JSON Schema 校验、Guardrail 拦截、Fact 溯源与 SSRF 防护
 
 ## 适用场景
 
-- 在 Go 项目中编排多智能体协作完成复杂任务
-- 需要带结构化输出与业务规则校验的 LLM 工作流
-- 接入 MCP 服务器将其工具暴露给智能体调用
+- 用 Go 编排多个分工 agent 协作完成研究/生成任务
+- 接入 OpenAI 兼容接口或本地 Ollama 运行 agent 团队
+- 需要结构化输出与工具调用可观测性的 agent 工程
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L17: **Orchestration of autonomous, collaborative AI agents in Go.**
 > L19: `crewai-go` is an idiomatic Go port of the CrewAI framework. It lets you assemble teams (_crews_) of agents with di
+> L133: |Provider|Package|Authentication|
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 mid · 依据 README sha `50d66cf84cea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `66cf1727ec5b` · [字段定义](../../DATASET.md)*

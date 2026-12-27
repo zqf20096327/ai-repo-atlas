@@ -1,10 +1,10 @@
 # nshkrdotcom/claude_agent_sdk
 
-⭐ 38 · Elixir · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 个人维护
+⭐ 38 · Elixir · MIT · 推送 2026-12-26 · [GitHub](https://github.com/nshkrdotcom/claude_agent_sdk) · 组织维护
 
-**Elixir 开发者接入 Claude Code CLI 的 SDK，提供流式消息处理**
+**Elixir 版 Claude Agent SDK：让 BEAM 开发者以编程方式驱动 Claude Code**
 
-面向 Elixir/Erlang VM 的 Claude Agent SDK，以 Claude Code CLI 为权威运行时契约，追求与官方 Python SDK 的高对等。支持流式响应、生命周期 hooks、权限控制、SDK 内 MCP 工具执行，以及 AWS Bedrock/Google Vertex/Ollama 后端。自身不捆绑 CLI，需单独安装 Node.js 版 Claude Code CLI（最低 2.1.0）；要求 Elixir 1.19+，依赖 cli_subprocess_core 共享核心处理查询/流式通道与模型注册。MIT 许可。
+面向 Elixir 开发者的 SDK，通过子进程方式访问 Claude Code CLI，与其官方 Python SDK 对齐，并以 CLI 协议为权威契约。提供流式消息处理、query/Streaming/Client 三层 API、12 个生命周期钩子、权限回调与经 MCP 的进程内工具执行。支持 Ollama 后端、AWS Bedrock 与 Google Vertex AI 认证通道，含受管启动模式与任务监督。不自带 CLI，需单独安装 Node.js 版 Claude Code，要求 Elixir 1.19+。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 流式消息处理与子代理事件溯源（parent_tool_use_id）
-- hooks、权限回调、SDK MCP 路由等 Claude 原生控制能力
-- 支持 AWS Bedrock、Google Vertex AI、Ollama 后端切换
-- 三种认证路径：OAuth Token、API Key、CLI 登录
+- query/Streaming/Client 三层 API，覆盖批处理、打字机式流式与多轮 Agent 场景
+- 支持全部 12 个 Python SDK 钩子事件与权限回调、SDK MCP 路由
+- 三种认证方式（OAuth Token / API Key / CLI 登录）及 AWS Bedrock、Google Vertex AI 通道
+- 以 Claude CLI 线协议为权威契约，兼容最低 CLI 2.1.0
 
 ## 适用场景
 
-- 用 Elixir 构建带实时流式输出的 AI 编码助手
-- 搭建带自定义权限策略的自动化代码审查流水线
-- 构建基于 MCP 的工具增强应用
-- 构建逐字输出的交互式聊天界面
+- 在 Elixir/Erlang 技术栈中构建流式输出的 AI 编程助手
+- 为自动化代码评审流水线接入 Claude 并自定义权限策略
+- 用 MCP 构建带工具调用能力的多 Agent 工作流
+- 在 BEAM 生产环境中以监督进程方式运行 Agent 回调
 
 ## 场景标签
 
@@ -38,9 +38,8 @@
 
 ## 证据(README 行号)
 
-> L3: # Claude Agent SDK for Elixir
-> L10: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI a
-> L178: ```elixir
+> L14: An Elixir SDK aiming for high parity with the official claude-agent-sdk-python while treating the Claude Code CLI a
+> L16: > **Note:** This SDK does not bundle the Claude Code CLI. You must install it separately (see Prerequisites).
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `efe7b91a88b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6b5ba45ff739` · [字段定义](../../DATASET.md)*

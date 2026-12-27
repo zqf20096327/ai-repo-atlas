@@ -1,10 +1,10 @@
 # josephsteuerjr/praxis
 
-⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护 · 中文 README
+⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/josephsteuerjr/praxis) · [官网](https://t.me/praxisintelligence) · 个人维护
 
-**面向个人用户的本地桌面 AI 智能体宿主，带语音、记忆与桌面工具**
+**本地自主 AI 桌面代理：语音、持久记忆与桌面工具**
 
-Hélène 是一个桌面智能体宿主应用（底层为 Praxis 引擎），每个智能体拥有独立角色、持久记忆、设置与工作文件。用户可在桌面窗口对话，或通过 Telegram、配对手机与 Web 界面接入。支持后台任务断线续跑、多 profile 并存、服务器部署迁移、SSH 代理桥接与 Web 搜索/页面读取。内置本地语音组件（Whisper 语音识别、XTTS/Fish 语音合成）。解压即可运行，Python 运行时随包捆绑，无需安装依赖或编译。
+Hélène 是基于 Praxis 引擎的桌面代理宿主，为代理提供角色设定、持久记忆、个人工作文件与多配置文件管理。用户可在桌面窗口对话、接入 Telegram、配对手机与 Web 界面，支持 Forge 多代理协调、断线后任务恢复、SSH/tinyproxy 桥接与代理路由。本地语音（Whisper/XTTS/Fish）可选；提供 Windows、macOS（Apple silicon 与 Intel）、Debian/Ubuntu、Fedora 及 ARM64 服务器的免安装包，内置 Python 运行时，无需 Git 或编译器。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Hélène 是一个桌面智能体宿主应用（底层为 Praxis 引擎），每
 
 ## 能力要点
 
-- 解压即用：捆绑 Python 运行时，无需 Git、编译器或独立 Python
-- 本地语音：Whisper 语音识别与 XTTS/Fish 语音合成（Intel Mac 包除外）
-- 桌面/Telegram/手机/网页多界面接入，支持多 profile 与服务器部署
-- 断线续跑、更新后台下载验证与代理/SSH 桥接配置
+- 桌面代理带角色、持久记忆与个人工作文件，支持多配置文件切换
+- Telegram MiniApp/PWA 与配对手机远程接入，服务器全量转移
+- Forge 多代理协调，断线恢复后台任务与迟到结果
+- 可选本地语音：Whisper 转录、XTTS/Fish 语音合成
 
 ## 适用场景
 
-- 在本地桌面运行带持久记忆的个人 AI 智能体
-- 通过 Telegram 随时与家中智能体对话
-- 将智能体迁移到服务器远程托管
+- 在桌面本地运行有持续记忆的个人 AI 代理
+- 通过 Telegram 或手机远程与家中代理对话
+- 多代理分工协作完成后台任务
 
 ## 场景标签
 
-`AI 助手` `GUI 自动化` · 领域:效率与自动化
+`多智能体` `GUI 自动化` `AI 助手` `语音 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L24: Hélène is a desktop home for agents with their own character, lasting memory,
-> L20: Choose a permanent program folder, then configure your model provider. Local voice is
 > L25: settings and working files. Talk in the desktop window, connect Telegram, or use
+> L20: Choose a permanent program folder, then configure your model provider. Local voice is
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `47574829e040` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3f9447a41f6f` · [字段定义](../../DATASET.md)*

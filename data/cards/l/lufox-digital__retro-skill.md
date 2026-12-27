@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/lufox-digital/retro-skill) · [官网](https://github.com/netresearch/retro-skill) · 组织维护
 
-**给 AI 编码 agent 做会话复盘并沉淀规则的 Claude Code 技能**
+**Claude Code 会话复盘技能：分析摩擦点并固化经验到合适位置**
 
-以 Claude Code 插件/技能形式分发的会话复盘工具：读取当前 agent 会话转录，先做确定性机械预扫描（22 种信号），再由 LLM 分类摩擦点、未达成目标与可复用经验，将每条发现路由到七个目的地（全局规则、项目 AGENTS.md、技能 PR、checkpoint、harness 工件等）。要求宿主为 Claude Code 或 Codex，依赖 uv、jq、git，可选 gh/glab 创建 PR。支持 Sweep/Spotlight/Outcome/Audit/Promote/Done 六种模式。
+以 Claude Code 插件形式分发的 /retro 技能，读取会话 transcript，对指令、知识、工具、环境与协作五类摩擦做一次全量复盘，为每个候选给出提案或处置结论。六种模式覆盖会话扫描、问题聚焦、事后结果回放、跨会话架构审计、记忆上移与完成度门禁。学习成果路由到七个目的地（全局/项目规则、技能 PR、checkpoint、harness 产物等），由人审批后落地，无微调。需要 Claude Code、uv（Python≥3.11）、jq、git 等依赖。
 
 ## 筛选速览
 
@@ -20,21 +20,20 @@
 
 ## 能力要点
 
-- 机械预扫描 + LLM 分类的分层管线，先确定性切成本
-- 七目的地权威优先路由，检查既有授权后执行或请求人工决策
-- 六种模式覆盖单会话复盘、跨会话审计与记忆归位
-- 通过 Claude Code 插件市场、skills 目录或 Composer 三种方式安装
+- 六种模式：Sweep/Spotlight/Outcome/Audit/Promote/Done
+- 确定性预扫描 22 类信号 + LLM 分类两层流水线
+- 七目的地路由：规则、技能 PR、checkpoint、harness 产物
+- 授权校验：已有 mandate 覆盖的变更直接执行，其余交由人决策
 
 ## 适用场景
 
-- agent 编码会话结束后复盘摩擦点并沉淀为持久规则
-- 按月回顾历史会话的真实产出结果（revert/CI 失败）
-- 整理堆积的本地记忆并归位到规范所有者文件
-- 会话收尾时执行完成定义门禁检查
+- 编码 agent 会话结束后复盘摩擦并沉淀为持久规则
+- 把散落本地的记忆条目上移到规范的所有者文件
+- 按月回放历史会话的实际产出结果（revert/PR 拒绝/CI 失败）
 
 ## 场景标签
 
-`编码 Agent` `Agent 记忆` · 领域:Agent 开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 low · 依据 README sha `73cb58345ca0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `7fa813007aea` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # w-partners/Wbrowser
 
-⭐ 31 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护 · 中文 README
+⭐ 31 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/w-partners/Wbrowser) · 组织维护
 
-**让 AI 助手驱动你已登录的 Chrome，跨平台 MCP 就绪**
+**让 AI 助手驱动你已登录的本机 Chrome 的 CLI/MCP 工具**
 
-一个终端 CLI/MCP 服务器：用户手动在专用 Chrome 配置中登录一次，之后 AI 助手或终端可在该已登录的真实 Chrome 窗口中打开标签页、读取屏幕、点击元素，实现登录态下的浏览自动化。支持 Windows/macOS/Linux/WSL；通过 MCP stdio 注册到助手，提供加密 vault 存凭据（引擎读取，模型不接触密码）；不复制用户数据，仅持有会话 cookie。限制：Chrome 调试端口无认证，同用户任意进程可接入；Chrome 136+ 需专用配置手动登录。
+一个通过 Chrome 调试端口驱动真实 Chrome 窗口的工具：用户手动登录一次，终端或 AI 助手即可在独立标签页中操作已登录会话，支持打开页面、读取内容、点击元素、移交标签页（wb take）。凭据不经模型——手动登录或存入本地加密保险库（AES-256-GCM）。通过 setup.sh 注册为本地 stdio MCP 服务器，也可在其他 agent 运行时手动注册。跨 Windows/macOS/Linux/WSL，MIT 许可，约 2,600 行 JS/Python/shell。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 驱动用户已手动登录的真实 Chrome 窗口，会话持久化
-- MCP stdio 本地注册，支持 Claude CLI 等助手运行时
-- 本地加密 vault（AES-256-GCM）存凭据，模型不接触密码
-- 支持 Windows/macOS/Linux/WSL 与无头服务器模式
+- 驱动用户手动登录的真实 Chrome，会话持久且不复制数据
+- MCP 服务器注册（本地 stdio）+ agent skill 安装
+- 本地加密凭据保险库（AES-256-GCM），密码不经模型
+- 跨 Windows/macOS/Linux/WSL 运行，支持 headless 模式
 
 ## 适用场景
 
-- 让 AI 助手操作我已登录的邮箱、后台或内部系统
-- 把手工做到一半的标签页交给 AI 接着完成
-- 在无头服务器上自动化带登录态的浏览任务
+- 让 AI 助手操作登录后的邮箱、仪表盘或内部系统
+-  tedious 任务做一半时把标签页移交给 agent 继续
+- 在 headless 服务器上以导入会话方式驱动浏览器
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L8: Wbrowser gives it a seat at **a real Chrome that you sign into once, by hand.**
 > L196: skill **and registers wbrowser as an MCP server** so your assistant both knows the tool
-> L201: 🔵 The MCP registration is **local stdio** — no port, no token, no network exposure; only
+> L204: use Claude CLI it is registered for you; on any other agent runtime, setup prints the one
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `fe30c73cc1a5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `83fe8ebf8c36` · [字段定义](../../DATASET.md)*

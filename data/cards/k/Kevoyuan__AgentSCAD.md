@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Kevoyuan/AgentSCAD) · [官网](https://agentscad.vercel.app) · 个人维护 · 中文 README
 
-**CAD agent：把自然语言与图纸转为经验证的 OpenSCAD/STEP 工件**
+**将自然语言描述转为经过几何校验的 OpenSCAD 模型的 CAD agent**
 
-开源 CAD agent，从自然语言描述或本地导入的尺寸图纸生成可编辑的 OpenSCAD 代码、STL 网格与 PNG 预览，并支持本地编辑已有 STEP 实体。核心机制：每次变更后本地重建几何并运行检查，通过 HLR 投影比对（drawing.diff）与双向 Boolean 求差证明验证结果，自动修复默认一次。提供浏览器工作区、CLI、SDK 与 MCP server（modeling/verification/cad-import 等profile），可从 coding agents 通过 skills 调用。运行依赖本地安装 OpenSCAD 与 Bun；托管 demo 不接受图纸/STEP 导入。
+开源 CAD agent：从文本描述或本地导入的尺寸图纸生成可编辑的 OpenSCAD 源码、STL 网格与 PNG 预览，也可对已有 STEP 实体做英文编辑。每次更改后在本地执行生成的 OpenSCAD 代码、测量网格并运行校验（HLR 投影对比、布尔材料证明），支持自动修复尝试。提供浏览器工作台、独立 CLI、完整 CLI（含任务管理数据库）与 SDK/MCP 接入，可通过 skills 供 codex/claude 等编码 agent 调用。运行需 Node.js 22.22+、OpenSCAD 及所选模型 provider，完整 CLI 另需 Python 3、uv 与 Bun。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 自然语言/图纸→OpenSCAD→STL+PNG，参数化重编译无需再次调用模型
-- HLR 图纸 diff 与 Boolean 截面证明的几何验证机制
-- CLI、SDK、MCP server 与 coding-agent skills 多种接入方式
-- 离线 STEP 检查与英文编辑（默认关闭视觉回退）
+- 文本/图纸→OpenSCAD/STL/PNG 生成，支持 STEP 实体英文编辑
+- 本地几何校验：HLR 投影 diff 与双向布尔材料证明（IoU/EdgeF1/Chamfer 指标）
+- 浏览器工作台、独立 CLI、完整 CLI、SDK 与 MCP 多种接入方式
+- 参数化 skill 复用与版本化测量报告
 
 ## 适用场景
 
-- 从带尺寸的工程图纸重建可编辑的 STEP 实体
-- 用自然语言修改 STEP 实体的孔径、孔距等特征
-- 让 coding agent 通过 skills/MCP 调用 CAD 工具
-- 3D 打印前对网格做尺寸校验与装配检查
+- 用自然语言生成带孔安装板等参数化零件并导出 STL 打印
+- 导入工程图纸重建为 STEP 并与原图做投影比对校验
+- 让编码 agent 通过 skills/MCP 调用 CAD 工具自动执行重建与校验
+- 离线测量与校验 STL 网格尺寸
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`代码生成` `编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L7:  An open-source CAD agent that designs, verifies, and iterates.
 > L14: Describe a part or import a dimensioned drawing locally to generate editable OpenSCAD, an STL mesh and a PNG previe
-> L110: - **PNG, JPEG or WebP** — Choose a vision model, add a hint about units or views and select **Build from drawing**
+> L24: |Generate a part from text|Browser workspace|Node.js 22.22+, OpenSCAD and a model provider|
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `af6aa417aa75` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `2127cf27c763` · [字段定义](../../DATASET.md)*

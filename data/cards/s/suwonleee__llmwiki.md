@@ -1,10 +1,10 @@
 # suwonleee/llmwiki
 
-⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护
+⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/suwonleee/llmwiki) · 个人维护 · 中文 README
 
-**为编程 agent 维护本地项目 wiki 并生成遗忘曲线测验的工具**
+**为编码 agent 会话生成本地项目 wiki 并按遗忘曲线提问复习**
 
-llmwiki 将 coding agent 的会话内容沉淀为 docs/wiki/ 下的 Markdown wiki，供 Claude Code、Codex、OpenCode 在后续会话中检索上下文。提供 /wiki-save、/wiki-deep、/wiki-ask、/wiki-quiz 等命令，其中 wiki-quiz 按遗忘曲线对用户已做的决策生成每日测验。存储与检索在本地用 Bun 和 SQLite 运行，wiki 采用 Open Knowledge Format v0.2，写入仅在用户显式请求时发生；需 Git、Bun 1.2.21+ 与至少一个 coding agent，更新为手动操作。
+在用户自己的 git 仓库内维护 docs/wiki/ 目录，Claude Code、Codex、OpenCode 在提交时向其写入不超过 10 行的决策备忘，后续会话按主题检索页面并读取，遇到与既往决策冲突的请求会先提示用户。存储与检索在本机用 Bun 和 SQLite 完成，页面为 OKF v0.2 格式的 Markdown。提供 /wiki-quiz 遗忘曲线测验帮助开发者记住自己的决策。三种安装方式：完整安装（Git + Bun 1.2.21+）、插件方式、或仅向 AGENTS.md 粘贴片段的无安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ llmwiki 将 coding agent 的会话内容沉淀为 docs/wiki/ 下的 Markdown wik
 
 ## 能力要点
 
-- agent 会话自动沉淀为 Markdown wiki（OKF v0.2，git 管理可移植）
-- /wiki-quiz 按遗忘曲线生成每日决策测验
-- 自动 hooks 检索上下文并注入规则，失效/过期/争议规则不注入
-- 本地存储与检索（Bun + SQLite），每项目需 llmwiki init 显式启用
+- 提交时自动附加不超过 10 行的决策备忘，可在 diff 中审阅
+- 按页面标题主题检索，会话起始上下文开销 3–7 KB
+- /wiki-quiz 按遗忘曲线对用户自己的决策提问
+- Markdown + OKF v0.2 格式，数据保留在用户自己的 git 仓库
 
 ## 适用场景
 
-- 让 coding agent 在后续会话中自动携带项目决策上下文
-- 用每日测验巩固自己对项目技术决策的记忆
-- 以 Markdown 形式在团队内共享项目知识
+- 让新会话的编码 agent 知晓项目既往决策及原因
+- 记录并避免重复已发生过的失败方案
+- 通过每日测验巩固对自己项目决策的记忆
 
 ## 场景标签
 
@@ -37,9 +37,8 @@ llmwiki 将 coding agent 的会话内容沉淀为 docs/wiki/ 下的 Markdown wik
 
 ## 证据(README 行号)
 
-> L9: llmwiki turns coding sessions into a wiki in `docs/wiki/`. Claude Code, Codex and OpenCode can share it, retrieve re
-> L14: - **Stay in control:** each project is off until `llmwiki init`; storage and search run locally with Bun and SQLite
-> L18: You need Git, Bun **1.2.21 or newer**, and one coding agent. No build or runtime dependency install.
+> L9: llmwiki keeps your project's decisions in `docs/wiki/`, a folder inside your own git repository. Claude Code, Codex 
+> L16: - **Yours:** Markdown in git, in the Open Knowledge Format (OKF v0.2). Storage and search run on your machine with 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `8c13d3adb632` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c73c23ee96b8` · [字段定义](../../DATASET.md)*

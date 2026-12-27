@@ -2,9 +2,9 @@
 
 ⭐ 45 · Python · GPL-3.0 · 推送 2026-12-25 · [GitHub](https://github.com/GianlucaBave/murmury) · [官网](https://murmury.pages.dev) · 个人维护
 
-**会议通话中隐藏于屏幕共享、基于自有文档实时生成答案的桌面助手**
+**通话实时问答的本地 AI 助手：读会议音频，用你的文档作答且不被屏幕共享捕捉**
 
-面向 Mac 与 Windows 的开源通话音频工具：通过 ScreenCaptureKit 在本地捕获通话音频，用 Whisper 在本机转录，仅将问题文本连同用户文档送至所选模型，答案窗口不被屏幕共享捕获（NSWindowSharingNone）。支持 PDF/Excel/Word/字幕等多种文档，每条答案标注出处，文档未覆盖时明示而非猜测。答案仅在本端可见，无机器人入会，退出后不保存记录；模型可用云端 API、本地 Ollama/LM Studio 或企业自建 OpenAI 兼容服务器。
+面向 Mac 与 Windows 的开源通话辅助工具：通过 ScreenCaptureKit 在本机捕获 Zoom/Meet/Teams 通话音频，用 Whisper 本地转写，仅将问题文本与用户文档发送给所选模型，生成带出处（页码/单元格/时间点）的回答并显示在一个屏幕共享无法捕捉的窗口中。支持 Anthropic/OpenAI/Gemini/Grok/Groq/Mistral/OpenRouter 的 API key，也可经 Ollama 或 LM Studio 使用本地模型或公司 OpenAI 兼容服务器。限制：文档之外的问题会明确拒答；macOS 仅支持 Apple Silicon。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 答案窗口经测量 0 像素出现在 ScreenCaptureKit/screencapture/CGWindowListCreateImage 捕获中
-- Whisper 本地转录，音频不出本机；Ollama/LM Studio 本地模型时数据完全离线
-- 支持 Claude/OpenAI/Gemini/Grok/Groq/Mistral/OpenRouter 与本地或企业自建模型
-- 答案逐条标注文档出处（页/表/单元格/时间戳），可点击打开到引用位置
+- 窗口经 macOS 共享排除（NSWindowSharingNone），0 像素出现在三种屏幕捕获 API 中
+- 回答的每条内容标注文档出处，PDF 可跳转至引用页
+- Whisper 本地转写，音频不出本机；支持 Ollama/LM Studio 实现完全离线
+- 支持公司 OpenAI 兼容服务器与 MDM 托管配置
 
 ## 适用场景
 
-- 投资人通话或客户演示前，把商业计划书/产品规格放入工具以便时回答
-- 谈判通话中实时检索合同条款
-- 本地模型场景下完全离线的会议问答
+- 投资人会议前把商业计划书作为文档，实时获得带出处回答
+- 客户演示时依据产品规格文档即时应答
+- 合同谈判中让助手对照条款文档给出提示
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`AI 助手` `文档问答` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L38: **A harness, not another AI.** Murmury is an audio harness for calls: it takes the call's audio, transcribes
 > L42: **Your AI, your choice.** Use your own key for Claude, OpenAI, Gemini, Grok (xAI), Groq, Mistral or
+> L84: - **Audio never leaves the Mac.** Transcription runs locally; only the text of a question goes to
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `bdbaa96b16e4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `16b79b125efe` · [字段定义](../../DATASET.md)*

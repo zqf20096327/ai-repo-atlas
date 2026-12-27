@@ -1,10 +1,10 @@
 # aigengame/BYOMocap
 
-⭐ 24 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 个人维护 · 中文 README
+⭐ 24 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aigengame/BYOMocap) · [官网](https://aigengame.xyz/byomocap/) · 组织维护 · 中文 README
 
-**游戏开发者的本地 AI 视频转 3D 动捕管线：8 GB GPU 可跑**
+**游戏开发者的本地 AI 视频转 3D 动作捕捉管线**
 
-开源动作捕捉管线：从生成式视频（虚拟演员 Jet 的关键帧 I2V/FLF2V，或真人视频运动迁移 Ref2VA）经 3D HMR 提取（GEM-SOMA 或 FlowHMR+WiLoR）到 Blender glTF 2.0 游戏动画导出，含 FBX/Mixamo 重定向与动作质量门校验。双模式编排：ComfyUI 节点图或声明式 CLI。MIT 许可，README 称可在 8 GB 消费级 CUDA GPU 上分钟级端到端运行，另支持 Colab。
+从生成视频到游戏可用 3D 动作的端到端管线：用虚拟动捕演员 Jet 生成关键帧锚定的慢动作视频（MiniMax-H3/tela、Wan 等），经 SPAN 超分后由可插拔 3D HMR 后端（GEM-SOMA 或 FlowHMR+WiLoR）提取动作，再经 Two-Bone IK / Foot IK / Weapon IK 重定向为 glTF 2.0 动画；另支持 Mixamo/Optical FBX 源。提供 ComfyUI 节点图与声明式 CLI 双模式，MIT 许可，Python 3.10–3.12，README 附 8 GB RTX 4060 实测数据与 docs/CLI_PIPELINE.md 说明文档。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 虚拟演员 Jet（35° 固定机位、关节色带、刚体道具）用于工程化生成可提取的视频
-- 双模式编排：ComfyUI 可视化节点图与声明式 CLI 共享同一套契约
-- 可插拔后端：视频引擎（tela/ComfyUI）与 3D HMR 提取器（GEM-SOMA / FlowHMR+WiLoR）可热替换
-- 双源运动输入：AI 视频（Source A）与 Mixamo/光学动捕 FBX（Source B），统一重定向到同一 rig
+- 三种视频生成模式：单帧 I2V、三关键帧 FLF2V 分段拼接、真人视频 Ref2VA 迁移
+- 可插拔后端：tela/ComfyUI 视频引擎，GEM-SOMA（商业友好）或 FlowHMR+WiLoR（研究默认）
+- 双动作源统一管线：AI 视频 + Mixamo/Optical FBX 重定向，含 Motion Quality Gate 校验
+- README 附 8 GB RTX 4060 Laptop 分阶段实测时长与峰值 VRAM 数据
 
 ## 适用场景
 
-- 不用动捕服与摄影棚，为游戏角色生成本地 3D 动作动画
-- 把真人参考视频的动作迁移到自己的游戏角色上
-- 将 Mixamo FBX 素材批量重定向到自定义 rig 并通过质量校验
+- 没有动捕服装和棚拍条件时为游戏角色生成自定义动作动画
+- 把真人参考视频的动作迁移到自有游戏角色的 glTF 2.0 骨架
+- 在 8 GB 消费级 GPU 或 Colab 上本地完成动作捕捉管线
+- 为标准移动与常规动作用 Mixamo FBX 批量重定向到统一角色骨架
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L3:  Open-Source AI Mocap Pipeline: From Generative Video to Game-Ready 3D Motion — Runs End-to-End on 8 GB Consumer GPU
 > L35: - **Tier 1 · Dual-Mode Orchestration**: Run **Mode A (ComfyUI visual node graph)** or **Mode B (declarative modular
+> L83: - **Source A — AI Video via `Jet` (Signature Custom Skills)**: Because **Jet** and keyframe-anchored `0.5×` slow-mo
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c5d8bc1339d3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `de198ff51ee4` · [字段定义](../../DATASET.md)*

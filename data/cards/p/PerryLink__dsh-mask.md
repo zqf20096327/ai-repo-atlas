@@ -1,10 +1,10 @@
 # PerryLink/dsh-mask
 
-⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 组织维护 · 中文 README
+⭐ 22 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-mask) · [官网](https://www.npmjs.com/package/dsh-mask) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness 提供模型调用前的 PII 脱敏中间件**
+**面向 DeepSeek Harness 的 PII 脱敏插件：进模型前遮蔽、显示层还原**
 
-作为 DeepSeek Harness 的社区插件，在用户消息进入模型前（agent/pre-step）及可选工具结果回喂前，用正则将电话、邮箱、身份证、银行卡、密钥与可选 IP 替换为可逆占位符；恢复表仅驻留本机内存与受控存储域，会话日志不含明文，还原需用户显式执行 /mask restore 并写入 0600 权限文件。纯正则实现、零外部依赖、零网络请求，并提供离线涉敏自检、OOXML 旁路扫描与可复现基准。当前不识别自由文本中的人名与地址。
+dsh-mask 是运行在 DeepSeek Harness 上的主机端中间件插件：在用户消息进入模型前（agent/pre-step）及可选工具结果回喂前（tools/post-execute），用正则将手机号、邮箱、身份证、银行卡、密钥与可选 IP 替换为编号占位符；占位符→原文映射仅驻留本机内存与受控存储域，还原需用户显式执行 /mask restore 并写入 0600 权限文件。纯正则实现、零网络请求，覆盖中国大陆格式 PII；姓名、诊断、地址等自由文本未脱敏，且在无持久化存储的 profile 下恢复表会退化为仅内存。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 模型边界自动脱敏：占位符替换后原文不进入模型请求与会话日志
-- 主机侧受控恢复表，支持仅内存模式与有界淘汰
-- 本地离线涉敏自检，含身份证/银行卡校验位验真与国家秘密标识硬阻断
-- 零外联离线证明脚本与可复现正则基准（108 个合成样本）
+- 模型边界自动脱敏：正则将结构化 PII 重写为带编号占位符
+- 恢复表仅存本机内存与受控存储域，会话日志与审计事件不含明文
+- 本地离线涉敏自检与 OOXML（docx/xlsx/pptx）旁路扫描
+- 提供可复现正则基准（108 个合成样本）与零外联离线验证脚本
 
 ## 适用场景
 
-- 在与模型对话时避免手机号、身份证号、银行卡号等明文外泄
-- 对本地文档做离线涉敏内容审计
-- 工具返回结果回喂模型前同步脱敏
-- 高敏感会话启用仅内存模式，退出即销毁恢复表
+- 让对话消息里的手机号、身份证、银行卡等在进入模型前被替换为占位符
+- 读取本地日志或数据库查询结果回喂模型前同步脱敏
+- 本地自检文本/文件中的涉敏标识并获取处置提示
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L10: *PII masking middleware for DeepSeek Harness: regex-masks Mainland-China phones and IDs, emails, bank cards, keys, 
-> L24: `dsh-mask` 是面向 DeepSeek Harness 的纯主机端 PII 遮罩中间件。在用户消息进入模型之前（`agent/pre-step`）以及可选的工具结果回喂之前（`tools/post-execute`），它将
-> L58: - **模型边界自动脱敏**：拦截 `agent/pre-step`（及可选 `tools/post-execute`），将敏感实体重写为带编号占位符后再落盘和送给模型。
+> L27: `dsh-mask` 是面向 DeepSeek Harness 的纯主机端 PII 遮罩中间件。在用户消息进入模型之前（`agent/pre-step`）以及可选的工具结果回喂之前（`tools/post-execute`），它将
+> L112: - **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`。
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `56f52187f4e7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `22480bc2685b` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 18 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/rfdiosuao/AgentSkill) · [官网](https://clawhub.ai/rfdiosuao) · 个人维护 · 中文 README
 
-**面向 OpenClaw/Codex 的中文 Agent Skill 仓库与分发目录**
+**给 OpenClaw/Codex 用户提供可复用的 AI Agent Skill 仓库**
 
-一个面向 OpenClaw、Codex 和通用 AI Agent 工作流的中文 Skill 仓库：收录来自真实任务的技能模块（README 审计、飞书多 Agent 配置、网络诊断、SVG 技术图解等），每个 Skill 以 SKILL.md 与源码/脚本/测试形式提供，并说明权限、风险与停止条件。支持从源码目录安装（openclaw skills install 或复制到 Codex Skills 目录）、从 ClawHub 按发布者前缀安装，另提供历史发布包 tar.gz 归档供离线审查。采用 MIT 许可证。
+面向 OpenClaw、Codex 和通用 AI Agent 工作流的中文 Skill 仓库，把跑通过的真实任务固化为 SKILL.md 能力模块，附源码、脚本、测试与边界说明。提供三种获取途径：git clone 源码后用 openclaw skills install 本地安装、复制目录到 Codex skills 目录、以及经 ClawHub 安装带发布者前缀的已核验条目；另提供 tar.gz 历史归档用于离线审查。README 强调通过验证、PR 与安全扫描协作迭代。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,24 +20,26 @@
 
 ## 能力要点
 
-- 技能来自真实任务，带边界说明、参考资料、脚本或测试
-- 支持源码安装、ClawHub 带前缀安装与 tar.gz 离线归档三种分发途径
-- craft-repository-readme 提供 audit/build/publish 三种工作模式与校验脚本
+- 11 个仓库源码 Skill 与 3 个已核验 ClawHub 发布项
+- openclaw skills verify/install 与 ClawHub 分发流程
+- 安装前可查看 Skill Card 与安全扫描
+- README 校验、自媒体归档等 Skill 附可运行脚本
 
 ## 适用场景
 
-- 为 OpenClaw 或 Codex agent 安装可复用技能模块
-- 审计并重建 GitHub 仓库 README
-- 回溯下载历史发布包做离线审查
+- 为 OpenClaw 或 Codex 安装现成的任务 Skill
+- 把自己的工作流程沉淀为可复用、可审查的 SKILL.md
+- 用 craft-repository-readme 审计并重建仓库 README
+- 归档自己的 X 与抖音内容为本地检索档案
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+`工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L26: AgentSkill 是一个面向 OpenClaw、Codex 和通用 AI Agent 工作流的中文 Skill 仓库。这里不收集空泛提示词，每个 Skill 都应来自真实任务，并尽量带上边界说明、参考资料、脚本或测试。
-> L28: > 仓库的增长路径：解决真实问题，跑通一次，把过程固化为 Skill，再通过验证、PR 和 ClawHub 继续分发。
+> L50: openclaw skills install ./craft-repository-readme --as craft-repository-readme
 
 ## 星数曲线
 
@@ -53,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `a7a13b500079` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0545f280c9bc` · [字段定义](../../DATASET.md)*

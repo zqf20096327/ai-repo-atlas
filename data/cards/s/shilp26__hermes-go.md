@@ -4,13 +4,13 @@
 
 **自托管 Hermes Agent 的原生 Android 移动客户端**
 
-为 Hermes Agent（自托管或 Hermes Cloud）提供的原生 Android 客户端，通过 Google Play 分发，闭源、声明零遥测。提供实时流式输出、语音对话、内联 artifacts 预览、审批与密钥管理、队列与运行控制、健康/日志/运维面板等功能，共 9 个界面 396 项功能。自托管场景走局域网或 Tailscale 直连服务器（端口 9119，basic auth），Hermes Cloud 场景经门户登录。支持 Bots Mode 多智能体协作、定时例程与 11 种界面语言。
+面向自托管或 Hermes Cloud 用户提供的 Android 客户端，将 Hermes Agent 完整功能放到手机上：流式输出、推理行、工具时间线、语音对话、内联 artifact 预览，以及审批/sudo/秘钥/队列/会话控制。自托管场景提供一条提示词完成 basic auth 配置、端口绑定、Tailscale 检测与连接信息生成。应用本体闭源、经 Google Play 分发、声明零遥测；依赖服务端的 hermes-agent 安装。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 连接自托管 Hermes Agent：局域网、Tailscale 或域名 TLS 反代（端口 9119）
-- 实时流式输出：推理行、工具时间线、内联图像/音频/HTML 预览
-- Bots Mode：@ 移交、多智能体讨论室、共识提炼、定时例程
-- 语音输入输出与 Hermes Live 后台保持运行（无推送服务器，本地通知）
+- 9 个界面、55 个分区、402 项功能的客户端功能面
+- Bots Mode：命名 AI 队友、@ 交接、群组讨论室与例行任务调度
+- Hermes Live 后台保活，屏幕关闭时持续流式执行并本地通知
+- 11 种界面语言，连接可走 LAN/Tailscale 或 Hermes Cloud
 
 ## 适用场景
 
-- 在手机上远程操控自托管的 Hermes Agent 会话
-- 通过 Tailscale 在外网安全直连家里的 agent 服务器
-- 用多个命名 AI 队友分工协作并导出交付物
-- 用语音免提方式与 agent 对话
+- 在手机上随时查看和操控自托管 Hermes Agent 的会话
+- 通过语音免手操作与 agent 对话
+- 用 Bots Mode 组建多 agent 团队协作处理任务
+- 经 Tailscale 在外网安全连回家中服务器上的 agent
 
 ## 场景标签
 
-`AI 助手` `多智能体` · 领域:Agent 开发
+`多智能体` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-18 · 置信度 high · 依据 README sha `9dd8b1de7a90` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `99475acd46d9` · [字段定义](../../DATASET.md)*

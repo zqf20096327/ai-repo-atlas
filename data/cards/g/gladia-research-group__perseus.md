@@ -2,15 +2,15 @@
 
 ⭐ 44 · Rust · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/gladia-research-group/perseus) · [官网](https://arxiv.org/pdf/2611.04488) · 组织维护
 
-**在 GPU 上运行全同态加密 Transformer 推理的全栈框架**
+**面向隐私场景的全同态加密模型推理框架，支持单/多 GPU**
 
-Perseus 在单个或多个 GPU 上以全同态加密（FHE）运行 transformer 推理，服务器对数据全程不可见明文。模型、打包方式、非线性近似与 bootstrap 位置以 Python 编写，编译为由 Rust + CUDA CKKS 运行时执行的程序。支持的模型包括 GPT-2、Llama-3-8B、Gemma-2-2B、BERT、ViT、ResNet、Whisper base.en 编码器及 SANA-Sprint 文生图（flow matching）。机制包括复杂槽位利用（Cachemir 打包）、感知打包的 bootstrap 放置、核内密钥再生、CKKS→TFHE→CKKS 查找表，以及基于格攻击估计的 128-bit 安全性核验。
+Perseus 是一个在完全同态加密（FHE）下运行 transformer 推理的全栈系统：服务器在看不到明文数据的条件下完成计算。Python 定义模型、打包方式、非线性近似与 bootstrap 放置，各模块编译为程序后由 Rust + CUDA 的 CKKS 运行时重放执行。支持 GPT-2、Llama-3、Gemma-2、BERT、ViT、ResNet、Whisper 编码器及 SANA-Sprint 文生图，支持单 GPU 与双 GPU（PCIe）拆分推理，密钥按 128 位安全等级估算。面向需要在加密数据上做推理的研究与工程场景。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@ Perseus 在单个或多个 GPU 上以全同态加密（FHE）运行 transformer 
 
 ## 能力要点
 
-- 单/双 GPU 全同态加密端到端推理（Llama-3-8B 128-token prefill 双 GPU 29.0s）
-- 复杂槽 Cachemir 打包与 packing/magnitude 感知 bootstrap 放置（GPT-2 每 token 416 次 bootstrap）
-- CKKS→TFHE→CKKS 可编程 bootstrap 查找表（ReLU sign、argmax、阈值）
-- 支持文本生成、图像/句子分类、语音识别与文生图等多类模型
+- Python 建模 + Rust/CUDA CKKS 运行时编译重放，关键路径无 Python
+- 支持多 GPU：双 RTX PRO 6000 PCIe 拆分前向，Llama-3-8B 128-token prefill 加速 1.69×
+- CKKS→TFHE→CKKS 查找表实现 ReLU/argmax 等精确非线性
+- 密钥切换密钥一半由 GPU 端 ChaCha12 种子再生，减少存储
 
 ## 适用场景
 
-- 云端加密推理：服务器不可见用户数据的语言模型推理
-- 加密图像分类与句子分类（BERT/ViT/ResNet）
-- 加密语音转文本（Whisper base.en）
-- 加密文本生成图像（SANA-Sprint flow matching）
+- 医疗/金融等敏感数据上运行加密的语言模型推理
+- 加密状态下做文本、图像分类与语音转录
+- 在密文上从文本提示生成图像
+- FHE 机器学习推理的性能与安全性研究复现
 
 ## 场景标签
 
-`图像生成` `语音识别` `推理引擎` · 领域:内容生成
+`图像生成` `语音识别` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L33: Perseus runs transformers under fully homomorphic encryption on a single GPU, so the server computes
-> L44: - **Python models, compiled.** GPT-2, Llama-3, BERT, ViT, ResNet-18 on ImageNet, ResNet-20 on CIFAR-10 and
-> L65: One NVIDIA RTX PRO 6000, 128-bit security. Prior results on their own hardware, or replicated on
+> L35: placement are plain Python; each block is compiled into a program that a Rust + CUDA CKKS runtime
+> L18:  A full-stack system for homomorphic model inference
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `242821ea7625` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fd67bb02d7af` · [字段定义](../../DATASET.md)*

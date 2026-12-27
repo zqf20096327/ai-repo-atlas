@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/token03/bobert) · [官网](https://bobert.hiyu.dev/) · 个人维护
 
-**将 osu! 谱面编码为向量的 Transformer 模型，用于相似检索与推荐**
+**为 osu! 玩家生成谱面嵌入向量的模型，用于相似搜索与推荐**
 
-基于 ModernBERT 的双向 Transformer 编码器 BoBERT，读取 osu! 谱面的 hit objects（每个对象一个 token），输出 384 维谱面向量，覆盖 standard/taiko/catch/mania 四种规则集（各自独立编码器与权重）。预训练采用掩码重建与难度回归，再用收藏数据对比训练线性 adapter 做推荐与相似搜索。仓库含数据管线、训练代码、评估工具与 Web 应用（FastAPI + React），提供 Docker CPU 推理与本地训练流程。限制：不读取 AR/CS/OD/HP，仅读前 4,096 个对象，跨规则集不可比。
+BoBERT 将 osu! 四个模式（std/taiko/catch/mania）的谱面 hit object 编码为固定长度嵌入，预训练采用掩码片段重建、对比学习与难度预测，并在 osu!collector/osu!stats 共同出现数据上做线性适配，v18-mini 蒸馏至 4.7M 参数以在 CPU 上运行。模型权重发布于 Hugging Face，仓库提供 Python 编码接口、FastAPI 检索服务与 React 前端。已知限制：不含 AR/CS/OD/HP 输入，超过 4096 个物件会被截断。
 
 ## 筛选速览
 
@@ -12,33 +12,33 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `self-host` | docker 或自建部署 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
-| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
+| 硬件要求 | — | 无带数字的原话,不猜 |
+| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四种规则集各一个 16.1M 参数编码器，输出 384 维谱面向量
-- 掩码重建 + strain 回归预训练，收藏对对比训练 adapter
-- API 可在 CPU 上以 Docker 运行，附 Web 搜索前端
-- 提供 uv 管理的完整训练/嵌入/评估命令链
+- 四个模式谱面统一编码为固定尺寸嵌入（索引谱面合计约 118 万张）
+- v18-mini 蒸馏至 4.7M 参数，可在 CPU 上快速运行
+- 提供预训练、适配、蒸馏、评估的完整训练 CLI
+- 仓库含 FastAPI 检索服务与 React web UI
 
 ## 适用场景
 
-- 按相似度搜索与推荐 osu! 谱面
-- 基于收藏数据做谱面推荐
-- 对谱面嵌入做检索分析与评测
+- 为 osu! 谱面做相似谱面搜索
+- 基于嵌入的谱面推荐
+- 谱面分类、聚类与打标等下游任务
 
 ## 场景标签
 
-`语义搜索` `推荐系统` · 领域:知识与检索
+`模型训练` `语义搜索` `推荐系统` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L4: BoBERT encodes osu! beatmaps as fixed-size vectors. It supports osu!standard, taiko, catch and mania, with one encod
-> L12: BoBERT is a bidirectional Transformer encoder based on ModernBERT. Each hit object is one token. A tokenizer in the
+> L7: BoBERT turns osu! beatmap hit objects into fixed-size embeddings across all four rulesets (`std`, `taiko`, `catch`, 
+> L24: - **Distillation**: `v18-mini` (the served model) is pruned and distilled from `v18` down to 4.7M parameters (6 lay
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `25274412b854` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1d2a57f8dc2d` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · CSS · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lsszz2100/gyeol) · 个人维护
 
-**面向韩英演示文稿的 AI 生成与编辑工作室**
+**面向韩英用户的 AI 演示文稿工作室：调研生成幻灯片与讲稿**
 
-输入主题或上传文件（PDF、Word、PPT、HWPX、Excel、图片），经联网检索后生成带来源页与演讲稿的幻灯片；内置 216 个主题、22 种风格，支持点击即编辑、版式建议与溢出检查。导出 PPTX/PDF/HTML/PNG/MP4 等格式，全部本地运行，需自行配置 Gemini/OpenAI API key 或官方 CLI 订阅登录。
+输入主题或文件后自动完成网络调研、撰写幻灯片、排版设计并生成演讲者讲稿的应用。支持从 PDF、Word、PPT、HWPX、Excel 等文件构建幻灯片，可粘贴 RFP 或作业要求按章节要点写作并给出核对清单。提供 216 套主题、点击即编辑的编辑器、AI 修改与版面检查，导出可编辑/精确 PPTX、PDF、HTML、PNG、MP4。需在设置中连接 Gemini 或 OpenAI API key 方可使用 AI 功能，MIT 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 联网检索生成带来源页的演示文稿与逐页演讲稿
-- 216 主题/22 风格，韩文字体嵌入导出
-- 从文件建 deck：扫描页 AI 识读、照片自动配页
-- 导出可编辑 PPTX、PDF、单文件 HTML、1080p MP4
+- 网络调研生成幻灯片并自动附来源页
+- 216 套主题（22 种风格）与韩英双语界面
+- 点击即编辑、属性面板调整字体颜色位置
+- 导出 PPTX/PDF/HTML/PNG/MP4 及讲稿文件
 
 ## 适用场景
 
-- 快速生成韩文或英文汇报幻灯片
-- 按 RFP/作业要求生成匹配章节的 deck
-- 离线演示并导出多格式分享
+- 为韩语或英语汇报快速生成带讲稿的演示文稿
+- 按 RFP 或作业指南逐项生成对应章节内容
+- 将现有文档与扫描件转为可编辑幻灯片并导出 PPTX/PDF/MP4
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L5: **An AI presentation studio for Korean and English decks.**
 > L6: Type a topic or drop in your files, and get a researched, designed deck with a speaker script.
-> L115: - **Gemini API key.** Recommended. Enables Google Search research, scan reading and photo descriptions.
+> L116: - **Gemini API key.** Recommended. Enables Google Search research, scan reading and photo descriptions.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d5367ab94248` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8a287e57d1aa` · [字段定义](../../DATASET.md)*

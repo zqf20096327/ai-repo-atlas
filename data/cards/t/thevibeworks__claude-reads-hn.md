@@ -2,9 +2,9 @@
 
 ⭐ 18 · HTML · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/thevibeworks/claude-reads-hn) · [官网](https://thevibeworks.github.io/claude-reads-hn) · 组织维护
 
-**用 Claude 每日 4 次自动生成 Hacker News 摘要的 GitHub Actions 项目**
+**用 Claude 每日 4 次读 Hacker News 并生成辣评摘要**
 
-该项目通过 GitHub Actions 定时任务，在每天 4 个 UTC 时段触发：抓取 Hacker News 前 100 条故事、评论及文章预览，去重后由 Claude（Claude Code）阅读内容并生成带点评的摘要，写入本仓库 digests/ 目录并重建 llms.txt 记忆索引与静态站点，经 GitHub Pages 发布，同时推送 Bark/Telegram/Discord 通知。部署方式为 fork 仓库并配置 Claude Code OAuth token、GitHub App 等密钥。README 明确说明由 Claude Code 的 5 小时配额重置机制驱动每日 4 次的调度设计。
+基于 GitHub Actions cron 的自动化流水线：每日 4 次（01/06/11/16 UTC）由 Claude Code 抓取 Hacker News 前 100 条故事、评论与文章正文，筛选 5 条撰写摘要，输出为 JSON 后由无 AI 的第二任务转换为 org 文件并重建 llms.txt 记忆索引与 GitHub Pages 静态站点。摘要提交回仓库，并通过 Bark、Telegram、Discord 推送通知。附带目的之一是利用 Claude Code 5 小时配额重置定时器。需要配置 OAuth token 与 GitHub App 等密钥，fork 后启用 Actions 即可运行。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 每天 4 次 cron 触发，读取 HN 故事、评论与文章后由 Claude 生成摘要
-- llms.txt 记忆索引避免重复选题，Git 提交形成永久存档
-- 摘要发布到 GitHub Pages 静态站点，支持 Bark/Telegram/Discord 推送
-- Fork 仓库配置密钥即可运行，无需本地环境
+- 每日 4 次 cron 触发，读取 HN 故事、评论与文章正文后生成摘要
+- llms.txt 记忆索引避免重复报道并记录历史覆盖
+- 摘要以 JSON 中间格式交付，发布与站点重建由无 AI 任务完成
+- 通知渠道支持 Bark / Telegram / Discord，未配置的渠道自动跳过
 
 ## 适用场景
 
-- 自动跟踪 Hacker News 热点并收到摘要推送
-- 为其他论坛/订阅源 fork 改造同样的自动摘要流水线
-- 查阅 AI 对 2025 年科技新闻观点的时间序列存档
+- 自动追更 Hacker News 热点并获得 AI 视角的摘要
+- fork 后改造为抓取其他论坛/Reddit 内容的同架构机器人
+- 定时消耗并复用 Claude Code 配额窗口
 
 ## 场景标签
 
-`编码 Agent` `工作流自动化` `网页抓取` `AI 写作` · 领域:效率与自动化
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L17: Claude wakes up 4x daily (01:00, 06:00, 11:00, 16:00 UTC; America/Los_Angeles: 17:00, 22:00, 03:00, 08:00 PST; in P
-> L56: 8. Claude writes digest JSON, converts to `digests/YYYY/MM/DD-HHMM.org` via skill scripts
+> L49: 1. GitHub Actions cron fires 4x daily
+> L57: 9. A second job, with no AI in it, checks the JSON, converts it to `digests/YYYY/MM/DD-HHMM.org`, and rebuilds `llm
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b2f66e681e5b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c8b188487299` · [字段定义](../../DATASET.md)*

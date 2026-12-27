@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/devlup-labs/CogniOS) · 组织维护
 
-**面向 Linux 用户的 AI 辅助系统可观测与自适应调度守护程序**
+**Linux 用户的系统观测守护进程：诊断卡顿、保护前台体验并记录崩溃**
 
-运行于用户空间的 Linux 系统可观测与优化平台：每秒采集 /proc 与 PSI 遥测数据，通过 Isolation Forest 按工作负载检测异常，用 XGBoost 加规则引擎分类活跃工作负载并动态调整进程 nice 优先级（带回滚机制），维护 30 分钟循环 SQLite 缓冲作为崩溃取证记录器，可通过 Groq/ Gemini/本地 Ollama 生成自然语言根因分析（无 LLM 时提供确定性回退）。提供桌面与浏览器双形态仪表盘，一键安装脚本部署 systemd 守护服务。
+运行于用户空间的 Linux 系统观测与自适应优化平台，无需内核补丁：每秒采集 /proc 与 PSI 遥测写入 SQLite；用 Isolation Forest 按工作负载检测异常；用 XGBoost + 确定性规则分类工作负载并动态调整进程 nice 值，退出时自动回滚；维护 30 分钟滚动 BlackBox 记录用于崩溃取证。自然语言根因分析走 Groq API（Gemini/Ollama 为后备），无 API key 时以确定性规则降级。需 Python 3.11+，仅支持 Linux。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 每秒采集 /proc + PSI 双层遥测并存入 SQLite WAL 数据库
-- 按工作负载切换的 Isolation Forest 异常检测与 XGBoost 分类
-- 安全门控的 nice 优先级调整与崩溃时自动回滚
-- 30 分钟 BlackBox 飞行记录器与崩溃取证链
+- 1 秒级 /proc + PSI 双层遥测采集与 SQLite WAL 存储
+- 按工作负载切换的 Isolation Forest 异常检测基线
+- 安全门控的 nice 优先级调整与自动状态回滚
+- 30 分钟 BlackBox 滚动记录与 Z-score 因果链取证
 
 ## 适用场景
 
-- 诊断笔记本电脑卡顿的原因
-- 崩溃或死机后回溯 30 分钟内的系统事件
-- 编译或游戏时自动提升前台进程优先级
-- 用自然语言查询系统异常根因
+- 笔记本变卡时找出占用资源的进程和原因
+- 编译/游戏时自动提升前台进程优先级
+- 系统崩溃后回放崩溃前 30 分钟的事件链
 
 ## 场景标签
 
- · 领域:系统运维/可观测性
+ · 领域:操作系统/可观测性
 
 ## 证据(README 行号)
 
 > L24: > **CogniOS** is an AI-assisted Linux system observability and adaptive workload optimization platform that operate
-> L111: |**AI Explainability & Synthesis**|Groq Cloud API (model set by `GROQ_MODEL`) with Gemini / Ollama fallback and a 
+> L44: - **Responsive Unified Dashboard (Browser & Native Desktop Shell)**: Cyberpunk dark UI built with **Streamlit** + *
+> L121: ```bash
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `e0ee20c1cc9f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `560ecc3ac3c2` · [字段定义](../../DATASET.md)*

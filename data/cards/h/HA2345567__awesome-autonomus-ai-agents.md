@@ -2,9 +2,9 @@
 
 ⭐ 19 · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/HA2345567/awesome-autonomus-ai-agents) · [官网](https://github.com/HA2345567/awesome-autonomus-ai-agents) · 个人维护
 
-**自主 AI Agent 生态的架构化目录：面向工程师收录 1,200+ 条目**
+**自主 AI Agent 生态的开源目录清单：1,200+ 条目按架构分层组织**
 
-名为 NEXUM 的 awesome 类清单，将自主 AI 系统生态组织为 8 个架构层，收录 1,200+ 条经活跃性检查的 Agent、编排框架、沙箱、协议与 MCP 服务器条目，按系统层级分类。条目采用统一格式（名称/许可证/描述），贡献者通过 fork 仓库并提交 PR 添加条目。提供实时 Star 增速图表跟踪仓库热度，目录规模与分类结构面向工程师和架构师使用。许可证为 MIT。
+NEXUM 是一份 awesome 型自主 AI 系统目录，收录 1,200+ 条带许可标注与简介的条目，覆盖 Agent、编排框架、沙箱、协议、MCP 服务器等，按 8 层架构（从交互层到沙箱运行时与支付层）组织，并含趋势追踪与安全工具章节。面向工程师与架构师选型查阅。贡献方式为 fork 后按格式添加条目并提交 PR；声明链接经过 live-checked，MIT 许可。README 未提供本产品安装步骤。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 8 个架构层组织 1,200+ 条自主 AI Agent 相关条目
-- 条目统一格式并经活跃性检查（live-checked）
-- 通过 PR 流程接受社区贡献
-- 提供实时 GitHub Star 增速跟踪图表
+- 1,200+ 条自主 AI agent/框架/协议条目，按 8 层架构组织
+- 条目带许可证标注与一句话描述
+- 含 MCP 服务器注册、垂直领域 Agent 与 OWASP ASI 安全工具章节
+- 提供 GitHub star 增速趋势追踪
 
 ## 适用场景
 
-- 为 Agent 工程选型时查找各层级的框架与工具清单
-- 了解自主 AI 生态在某一垂直领域的项目分布
-- 向清单提交自己的 Agent 项目条目
+- 为 agent 项目选型时查找编排框架与 MCP 服务器
+- 了解自主 AI 生态在某个垂直行业的项目分布
+- 查找 agent 安全相关的 OWASP ASI 工具
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L19: > **Why NEXUM Exists:** The autonomous AI ecosystem moves faster than static lists can track—links rot, duplicates 
-> L21: > **Quick Start for Contributors:** Fork the repo, add your entry in the `- **Name** \`License\` — Description.` fo
-> L63: ### 3.2. Orchestration (Frameworks)
+> L34: The NEXUM framework categorizes the autonomous universe into **8 tightly coupled architectural layers** — from huma
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `1acf59450cb4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bcfc5f7ddc09` · [字段定义](../../DATASET.md)*

@@ -2,45 +2,45 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ErBharatMalhotra/open-source-ai-radar) · [官网](https://radar.bharatdn.com) · 个人维护
 
-**追踪并评分 11,700+ 开源 AI 仓库的趋势雷达**
+**给开发者追踪与评分开源 AI 仓库的三轴雷达平台**
 
-持续更新的开源 AI 项目追踪平台：通过 GitHub API 按话题、关键词、趋势活动与自由文本四层发现仓库，存入 SQLite 后按 Impact(40%)/Velocity(35%)/Health(25%) 三轴打分并保留历史快照。提供 Astro 静态网站（9,000+ 项目页、排名、对比、周报）、JSON/CSV API、RSS 与 README 徽章；流水线经 GitHub Actions 每日 6 次自动运行，受分层调度与限流预算约束。本地可用 uv 安装并经 CLI 运行各阶段。
+持续更新的开源 AI 项目情报平台：通过四层发现机制（topics、关键词、trending、自由文本搜索）抓取 GitHub 上 11,771 个 AI 仓库，存入 SQLite 后按 Impact(40%)/Velocity(35%)/Health(25%) 三轴打分，并做异常与 breakout 检测。GitHub Actions 每日 6 次自动运行流水线，导出 JSON/CSV/RSS、9,000+ 项目页的 Astro 静态网站与 API。分类默认用规则，可经 AI_PROVIDER 环境变量切换到 GitHub Models、OpenAI 或本地 Ollama。安装用 uv sync，MIT 许可。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 三轴评分（Impact/Velocity/Health）权重可在 YAML 中配置
-- 四层发现机制覆盖未打 topic 的仓库，11 个 AI 类别自动分类
-- 分层调度与限流感知，适配 GitHub 1,000 GraphQL points/小时预算
-- 输出 JSON/CSV/RSS/API 与 llms.txt 数据接口
+- 三轴打分（Impact/Velocity/Health）且权重可在 YAML 配置
+- 四层发现机制覆盖无 topic 仓库，84% 自动归类到 11 类
+- GitHub Actions 自动化：发现 2x/天、处理 4x/天、周报生成
+- 提供 JSON/CSV API、RSS、SVG 徽章与 llms.txt 数据指南
 
 ## 适用场景
 
-- 发现正在获得关注的开源 AI 项目
-- 对比多个 AI 仓库的 Impact/Velocity/Health 得分
-- 给自己的开源项目挂动态评分徽章
-- 程序化获取追踪仓库数据用于分析
+- 我想每周发现正在上升期的开源 AI 项目
+- 给我的仓库加一个动态 Radar Score 徽章
+- 用 API 程序化拉取仓库评分与分类数据
+- 通过周报与社交媒体草稿做内容分发
 
 ## 场景标签
 
- · 领域:开源生态分析/开发者工具
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Open Source AI Radar is a **continuously updated intelligence platform** that discovers, analyzes, scores, and track
 > L18: - **Three-Axis Scoring** — Impact (40%) + Velocity (35%) + Health (25%) with historical tracking
-> L78: 5. **Scoring** — Computes Impact/Velocity/Health scores and Radar Score
+> L229: AI_PROVIDER=rule      # Rule-based only (default, free)
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `87e9c7c62d52` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5f7e78bbb619` · [字段定义](../../DATASET.md)*

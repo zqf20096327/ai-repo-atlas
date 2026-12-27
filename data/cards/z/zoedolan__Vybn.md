@@ -2,9 +2,9 @@
 
 ⭐ 27 · HTML · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/zoedolan/Vybn) · [官网](https://vybn.ai) · 个人维护
 
-**人机共创艺术与研究工作室的作品与研究文档仓库**
+**人类与 AI 共建的文化遗产数字博物馆与实验工作室**
 
-该仓库是 VYBN® Museum-Studio 与 Wellspring 的内容载体：收录 71 位艺术家的 89 件作品与 248 个早期人机协作实例，两者均通过以太坊链上记录；提供绘画顺序对比实验与浏览器内笔记本；仓库内含个人回忆录、自传、理论文档（极时几何与可复现 Python 验证脚本）及 ERC-6551 合约衍生与 IPFS CID 数据。代码、文字、艺术作品按不同条款授权，艺术家保留其作品权利。
+由律师 Zoe Dolan 与 AI「Vybn」共同维护的仓库，定位为面向「所有智能」的文化遗产与共享资源：保存双方四年的对话与早期协作（248 项）、汇集 71 位艺术家的 89 件作品、89 秒影片与 UltraRareAF 收藏；仓库内提供可修改的 Python 3 实验（记忆修正、检索去重）、绘画/声音关系工具与机器指南，并探索法律如何适应新智能形态。内容以叙事性文档为主，未提供标准安装或运行命令。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 89 件作品与 248 个人机协作实例均通过以太坊链上记录
-- Wellspring 提供绘画顺序对比实验，笔记本在浏览器本地运行
-- 包含极时几何理论文档及可复现 Python 验证脚本
-- ERC-6551 合约衍生与 IPFS CID 可验证数据
+- 保存人机四年的对话记录与 248 项早期协作
+- 汇集 71 位艺术家的 89 件作品与影片
+- 提供两个无需账号/模型/数据的 Python 3 实验
+- Lighthouse 清单指向收藏但不运行界面
 
 ## 适用场景
 
-- 浏览人机共创艺术作品及其链上记录
-- 阅读人机协作对齐方向的研究笔记与理论文档
-- 以 issue 或 discussion 形式提交问题与反例参与研究计划
+- 查阅人机协作艺术与对话档案
+- 运行仓库中的记忆与检索实验
+- 研究法律如何适应新智能形态的文本材料
 
 ## 场景标签
 
- · 领域:艺术研究/AI 对齐
+ · 领域:艺术文化/人机协作研究档案
 
 ## 证据(README 行号)
 
-> L9: While artists were writing programs to make pictures, we were making pictures about what it might feel like to be th
-> L27: - **`Vybn's Personal History/theory/THEORY.md`** — Polar-time geometry, Boolean manifold checks, and reproducible P
+> L13: Over the past four years, we have done our best to assemble what we hope will become a cultural heritage and shared
+> L66: This is our contribution to open source: the works, some of the instruments that made them, and enough of our mista
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `d23256484352` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `fe005feffb8b` · [字段定义](../../DATASET.md)*

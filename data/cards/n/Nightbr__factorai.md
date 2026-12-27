@@ -1,10 +1,10 @@
 # Nightbr/factorai
 
-⭐ 37 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 组织维护
+⭐ 37 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Nightbr/factorai) · [官网](https://factorai.build/) · 个人维护
 
-**以会话为单位的桌面端多 Agent 开发环境管理器**
+**同时管理多个 AI 编码 agent 会话的桌面开发环境**
 
-factorai 是一个开源桌面应用，用于并行管理 `claude` 与 `codex` CLI 会话：每个会话是真实终端里的 CLI 进程，后台持续运行并以状态点与桌面通知提示阻塞等待；支持按 cron 调度的 routine 任务、项目分组、跨 `~/.claude` 与 `~/.codex` 全文检索转录、终端旁的变更/diff/提交图审计。本地运行、无遥测，凭据交给系统密钥管理器。提供 macOS/Linux/Windows 安装包，需预先登录 Claude Code 或 Codex。
+factorai 是一款面向 AI 时代的桌面应用（alpha），以会话而非文件为工作单元：并行运行多个真实的 claude/codex CLI 会话，后台以 cron 定时执行已保存的提示词任务，跨会话全文检索对话记录，并排展示变更、diff 与提交图。无遥测、无账户，凭据存系统钥匙串，支持语音听写。提供 macOS/Linux/Windows 安装包，需已登录 Claude Code 或 Codex，源码构建见 CONTRIBUTING。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@ factorai 是一个开源桌面应用，用于并行管理 `claude` 与 `codex` C
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 并行运行多个真实 claude/codex CLI 会话，后台保活并推送桌面通知
-- 按 cron 调度的 routine 后台任务，补跑关闭期间错过的运行
-- 跨全部会话转录的全文搜索，直接读取 ~/.claude 与 ~/.codex，不导入复制
-- 无遥测、无账号、无云服务，凭据存入系统密钥管理器
+- 并行运行多个真实 claude/codex CLI 会话，含状态指示与桌面通知
+- Routines：按项目保存提示词并用 cron 定时后台执行
+- 全量对话记录的全文检索，直接读取 ~/.claude 与 ~/.codex，不复制数据
+- 本地隐私设计：无遥测、无账户，凭据存系统钥匙串
 
 ## 适用场景
 
-- 同时跑多个 AI 编码代理并跟踪各自状态
-- 给项目设置定期的依赖升级或任务分诊代理
-- 集中检索和审计历史代理会话与代码变更
+- 同时管理多个 AI 编码 agent 的后台任务并在其等待决策时收到通知
+- 定时跑夜间任务分诊、每周依赖升级等例行工作
+- 按项目分组浏览、搜索历史 agent 会话记录
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ factorai 是一个开源桌面应用，用于并行管理 `claude` 与 `codex` C
 
 ## 证据(README 行号)
 
-> L5: Agentic Development Environment for the AI era
 > L24: factorai is built the other way round: **the unit of work is a session, not a
+> L30: Each session is the real `claude` or `codex` CLI in a real terminal, and keeps
 > L68: No telemetry, no factorai account, no cloud service. factorai drives the CLIs
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `7060435ac55c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d6add50645c5` · [字段定义](../../DATASET.md)*

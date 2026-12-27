@@ -2,9 +2,9 @@
 
 ⭐ 26 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anurmatov/phleet) · [官网](https://phleet.org) · 个人维护
 
-**自托管多智能体平台：用 Docker 运行各司其职的 AI agent 团队**
+**让个人用户用 Docker 在本地运行自己的多智能体 AI 团队**
 
-以 Docker 容器运行多个 AI agent 的自托管平台：每个 agent 可配置角色、个性、工具、记忆与日程，通过 Web Chat、Telegram 群组或 iOS 应用交互，多个 agent 可协作完成任务并支持人工审批或自主执行。架构上每个 agent 独立容器运行，RabbitMQ 分发任务，Temporal 维护跨重启的工作流状态，提供仪表盘、工作流可视化编辑器、按 agent 的 token 用量与成本统计。Claude/Codex/Gemini 通过订阅 OAuth 登录（容器内完成，每 30 分钟刷新），订阅套餐限额照常生效；也可接入本地模型服务器。
+Phleet 以 Docker 容器运行多个 AI agent，每个 agent 有独立角色、工具授权与持久会话，用户通过 Web Chat、Telegram 群组或 iOS 应用与之交互，并可让多个 agent 协作完成工作流。任务经 RabbitMQ 分发，Temporal 持久化工作流状态（含等待人工审批的决策），支持跨会话的可检索共享记忆、定时任务与可视化工作流编辑器。安装依赖 Docker/Compose，配置、历史与记忆默认存储在本地 ~/.phleet/。
 
 ## 筛选速览
 
@@ -20,27 +20,25 @@
 
 ## 能力要点
 
-- 每个 agent 独立容器运行，角色/工具/记忆可自定
-- Temporal 保存工作流状态，含等待人工审批的决策
-- 容器内 OAuth 登录 Claude/Codex/Gemini，每 30 分钟自动刷新
-- iOS 应用经 Tailscale/Cloudflare Tunnel 直连自有服务器，不经第三方云
+- 每个 agent 独立容器运行，工具与内存按角色授权
+- Temporal 工作流支持重启后恢复状态与人工审批
+- 支持 Claude/Codex/Gemini 订阅登录或本地 Ollama/LM Studio
+- Telegram、Web Chat、iOS 三种交互入口
 
 ## 适用场景
 
-- 给自己配一个预算分析、学习测验或行程规划的专属 agent
-- 在 Telegram 群里邀请 agent 参与家庭问答或协作
-- 让一个 agent 写代码、另一个 agent 审查并在合并前等人批准
-- 在本地机器上混合使用订阅模型与本地模型驱动多个 agent
+- 让多个 agent 分工协作完成开发任务并人工审批合并
+- 在 Telegram 群里部署一个承担特定角色的机器人
+- 定时运行 recurring 任务与多步骤工作流
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `工作流自动化` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L5: **Run your own team of AI agents.** Give each agent a role, a personality and the tools it needs. Talk to them direc
 > L56: Each agent runs in its own container with a persistent provider session and tools you grant. RabbitMQ delivers task
-> L69: |Local models|Ollama with Claude or Codex, or LM Studio with Codex|
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `18d355e03251` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7c64f1387ff8` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # olano-ai/olano
 
-⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护
+⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/olano-ai/olano) · [官网](https://docs.olano.ai/) · 组织维护 · 中文 README
 
-**自托管 AI agent 团队运行时：内存、工具、调度与仪表盘**
+**自托管 AI agent 团队运行时：记忆、工具、调度与仪表盘**
 
-MIT 许可的开源平台，用于在自己的机器或服务器上运行一组 AI agent：每个 agent 通过 agent.json5 配置模型、提示词、工具、子代理、技能、频道与调度，具备文件工作区、记忆（MEMORY.md、RAG、记忆图谱）、定时任务与自治级别。推荐以 Docker Compose 一键安装（runtime、dashboard、Postgres 三个容器），也可从源码运行（Python 3.11+ 与 uv）。模型采用自带 API key 方式接入多家供应商，另提供可选的 Olano Cloud 托管服务。
+开源的 AI agent 运行时平台，在用户自己的机器或服务器上运行多个 agent：每个 agent 有独立的文件、记忆、指令与技能，支持任务委派、agent 间交接（hand-off）、定时任务和审批门控。仪表盘（React 单页应用）展示聊天、文件、记忆、调度器、连接与工具目录；提供 Telegram/Slack/Discord 等渠道适配器和 Android/iOS 手机应用。核心运行时 MIT 许可，Docker Compose 一键安装，另提供可选的 Olano Cloud 托管与模型额度服务。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ MIT 许可的开源平台，用于在自己的机器或服务器上运行一组 
 
 ## 能力要点
 
-- 每 agent 一个 agent.json5 定义模型、工具、技能、调度与安全设置
-- MCP 客户端/服务端、A2A 与 ACP 互操作（基于 a2a-sdk）
-- 多平台频道适配（Telegram/Slack/Discord/飞书/钉钉/企业微信等）及 OpenAI 兼容 HTTP API
-- per-agent Docker 沙箱、审批门控、PII 扫描与提示注入检测
+- 每 agent 独立记忆文件、笔记 wiki 与工作区文档 RAG
+- MCP 客户端/服务器与 A2A 客户端/服务器（官方 a2a-sdk）
+- 按 agent 的 Docker 沙箱执行、审批门控与 PII/提示注入扫描
+- Telegram、Slack、Discord、飞书、钉钉等多渠道适配
 
 ## 适用场景
 
-- 在自有服务器上运行可定时执行任务的 AI agent 团队
-- 通过 Telegram/Slack 等聊天渠道与 agent 交互并审批其操作
-- 让 agent 研究主题、对比供应商并保存 Markdown 报告
-- 用 Agent Father 助手创建可互相委派工作的专业化 agent
+- 在自己的服务器上托管一组可分工协作的 AI agent
+- 让 agent 定时跑报表并通过聊天渠道交互与审批
+- 给 agent 接入 Google/Slack/GitHub 等工具做研究、写稿与文件处理
 
 ## 场景标签
 
-`Agent 框架` `RAG` `多智能体` · 领域:Agent 开发
+`Agent 框架` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L13: Olano is a free, open-source platform for running AI agents on your own machine
-> L96: |**olano**|The app and runtime: dashboard, tools, memory, scheduling and agent execution. Start here.|
-> L116: |**Interoperability**|MCP client (stdio and HTTP, OAuth, connection health loop); MCP server that exposes agents a
+> L29: Olano is a free, open-source platform for running AI agents on your own machine
+> L194: |**Agents and tools**|One `agent.json5` per agent: model, prompt, tools, subagents, skills, channels, schedule, me
+> L200: |**Interoperability**|MCP client (stdio and HTTP, OAuth, connection health loop); MCP server that exposes agents a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `304790a34aa6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `52d18e33d2bf` · [字段定义](../../DATASET.md)*

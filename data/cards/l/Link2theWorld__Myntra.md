@@ -1,16 +1,16 @@
 # Link2theWorld/Myntra
 
-⭐ 329 · Dart · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 个人维护 · 中文 README
+⭐ 329 · Dart · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Link2theWorld/Myntra) · [官网](https://link2theworld.github.io/Myntra/) · 组织维护 · 中文 README
 
-**给 AI 编码代理防 IP 泄露的 Windows/macOS 桌面应用**
+**防止 AI 编码代理泄露真实 IP 的桌面防护应用**
 
-免费开源的 Windows/macOS 应用，让 AI 编码代理的流量经用户自有服务器中转，并借助操作系统防火墙（WPF/pf/nftables）阻断一切不经隧道的连接，以防真实 IP 泄露。提供 TUN 常开、IPv6 封锁、服务端 DNS 解析、UDP 经 Hysteria2 等节点转发、局域网默认封锁等机制；另有指纹管理、Claude Code/Codex 在服务器端安装运行、服务器桌面化管理等功能。需自行租用 VPS 并部署 Mintyx 服务端。
+面向 Windows 与 macOS 的免费开源应用，用于防止 AI 编码代理在运行命令时绕过代理设置而暴露真实 IP。连接后默认流量走自建服务器，其余流量由系统防火墙拦截（Windows WFP、macOS pf、Linux nftables），阻断 IPv6 与隧道外 DNS，UDP 经同服务器上的 Hysteria2/TUIC 节点承载。提供一键部署（Mintyx 面板）、指纹设置、流量统计、请求审计，并可在服务器上安装 Claude Code/Codex 等工具。限制：需自备 VPS；保护范围是运行 Myntra 的机器而非服务器本身。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `viral` | GPL-3.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 防火墙层 kill switch（WPF/pf/nftables），开机即生效
-- IPv6 封锁 + DNS 服务端解析 + UDP 经 Hysteria2 转发
-- 支持 NaiveProxy/VLESS+REALITY 协议与 China direct 路由
-- 可在服务器 App Center 安装并管理 Claude Code、Codex
+- 防火墙级 kill switch，从开机到接管期间保持拦截
+- IPv6 阻断与服务器端 DNS 解析，UDP 经 Hysteria2/TUIC 承载
+- 一键部署自建服务器并像桌面一样管理（终端/Docker/文件窗口）
+- My Fingerprint：时区/语言/区域一键对齐出口
 
 ## 适用场景
 
-- 运行 AI 编码代理时防止真实 IP 通过 DNS/UDP 绕过代理泄露
-- 用自有 VPS 统一管理家庭多设备的代理线路
-- 在服务器上以图形界面管理 Claude Code/Codex 会话与环境
+- 使用 Claude Code/Codex 等代理时防止真实 IP 泄露
+- 管理自建代理服务器并查看流量与请求来源
+- 将系统指纹调整为出口国家配置
 
 ## 场景标签
 
- · 领域:网络安全/隐私工具
+ · 领域:隐私/网络安全工具
 
 ## 证据(README 行号)
 
+> L1: Myntra icon: IP leak protection for AI coding agents
 > L7: Myntra is a free, open-source app for Windows and macOS that helps keep AI coding agents from leaking your real IP a
-> L123: - **Kill switch at the firewall.** Windows Filtering Platform on Windows, pf on macOS, and nftables on Linux
-> L172: - **Claude Code, Codex and Hermes Agent on your server.** Install them from the server's App Center. Claude Code a
+> L24: You let an AI agent write code and run commands on your computer, and you don't read every line it runs. It may ign
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `e91731498c46` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `90626c677667` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # Mahiron-hq/ai-dns
 
-⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 组织维护
+⭐ 31 · Rust · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/Mahiron-hq/ai-dns) · 个人维护
 
-**为 Windows/Linux 用户自动挑选并切换可用 smart DNS 以访问 ChatGPT/Claude/Gemini**
+**为 ChatGPT/Claude/Gemini 等自动挑选可用 smart DNS 的工具**
 
-用 Rust 编写的桌面与命令行工具，扫描已知 smart DNS 服务器列表，逐个通过服务器代理实际打开目标服务并检查区域、API 响应、证书、TLS 重置等，选出能打开全部必选服务的最佳服务器并应用，备用服务器单独路由。默认只路由 AI 服务域名，其余流量走原 DNS。所有更改先记录，关闭时精确回滚。支持定时自动检查、DNS-over-HTTPS 抗拦截、系统托盘、GUI 与 CLI（enable/check/status 等），检测到 zapret/GoodbyeDPI/VPN 时进入兼容模式并警告冲突。
+面向 Windows 和 Linux 的 smart DNS 选择与切换工具，服务对象是受地区限制的 AI 服务（ChatGPT、Claude、Gemini、Grok、Copilot 等）用户。程序并行检查已知服务器清单，逐个服务验证代理实际行为（区域、API 响应、证书、TLS 中断），将所有必要服务均通过的服务器设为主服务器并记录每一项更改，关闭时精确回滚。支持 GUI 与 CLI、定时自动检查、DNS-over-HTTPS 回退，且与 zapret、GoodbyeDPI、VPN 等共存时进入保守模式。README 声明不适用于法律封锁的资源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 并行检查所有已知服务器，逐服务实测区域、API、证书与断流
-- 记录每次更改，关闭时精确回滚，不动用户或其他程序的设置
-- 仅路由目标服务域名，其余流量走用户原 DNS
-- 检测 zapret/GoodbyeDPI/WARP 等并自动进入兼容模式，端口 53 被劫持时用 DoH
+- 并行测试所有已知服务器，并为每个服务验证代理行为（区域、API、证书、TLS 中断）
+- 记录每一项更改，并在退出时恢复 AI-DNS 所做更改
+- 在使用 zapret、GoodbyeDPI 或 VPN 时采用保守模式并警告冲突
+- GUI 和 CLI（ai-dns enable/check/disable），支持俄语和英语界面
 
 ## 适用场景
 
-- 所在区域无法直接访问 ChatGPT/Claude/Gemini 时自动挑选可用 DNS
-- 希望一键开启、关闭后系统 DNS 设置原样还原
-- 同时使用 VPN 或 zapret 等工具，需要避免 DNS 配置冲突
+- 我想使用 ChatGPT/Claude，但直接连接受地区限制
+- 切换到 smart DNS 服务器后需要安全地恢复所有系统 DNS 设置
+- 已在运行 zapret/VPN，且仅希望将服务域通过 smart DNS 路由
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L19: Smart DNS отвечает на запросы к сервисам с региональными ограничениями адресом своего прокси, и
-> L38: - Одна кнопка «Включить»: поиск, проверка и включение лучшего сервера с запасным.
-> L50: - Окно и командная строка, русский и английский язык.
+> L3:  Подбор рабочего smart DNS для ChatGPT, Claude, Gemini и других AI-сервисов с точным откатом
+> L22: который сервер действительно выдаёт, и включает лучший. Всё, что программа меняет, она записывает и
+> L41: - По умолчанию через smart DNS идут только домены проверяемых сервисов, остальной интернет
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `601347346e07` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b25d18cd92a` · [字段定义](../../DATASET.md)*

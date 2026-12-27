@@ -1,10 +1,10 @@
 # OxWearables/Sensori
 
-⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OxWearables/Sensori) · [官网](https://oxwearables.github.io/Sensori/) · 组织维护
+⭐ 19 · Jupyter Notebook · NOASSERTION · 推送 2026-12-21 · [GitHub](https://github.com/OxWearables/Sensori) · [官网](https://oxwearables.github.io/Sensori/) · 组织维护 · 中文 README
 
-**从24小时腕部加速度数据学习健康表征的自监督基础模型**
+**面向科研人员的腕部运动健康基础模型工具库**
 
-Sensori 是一个自监督基础模型，直接从连续 24 小时三轴腕部加速度原始数据学习健康与疾病的通用表征。仓库提供三类工具：在未标注加速度数据上预训练、用预训练权重提取日级健康表征、在下游健康与活动任务上评测冻结表征。预处理管线支持 CWA、GT3X、BIN 与带时间戳的 CSV 格式，读取原始设备文件需 Java 8 及以上；模型输入要求 10 Hz、单位为 g 的 float32 数据，并通过重力校准、低通滤波、非佩戴检测等质量控制。附带 NHANES 与 HAR 的可运行教程笔记本。
+自监督基础模型，从 24 小时原始三轴腕部加速度数据中学习健康与疾病表征。仓库提供预训练（新无标注数据集）、用预训练权重提取按天健康嵌入、以及在下游健康与活动任务上评估冻结表征三类工具。预处理管线支持 CWA、GT3X、BIN、CSV 格式；嵌入为 768 维，需每日佩戴至少 22 小时。需 Python 3.13，权重托管于 Hugging Face，并附多个 NHANES/HAR 教程 notebook。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@ Sensori 是一个自监督基础模型，直接从连续 24 小时三轴腕部�
 
 ## 能力要点
 
-- 从 24 小时原始三轴腕部加速度自监督学习通用健康表征
-- 支持 CWA/GT3X/BIN/CSV 常见腕部加速度计格式的预处理管线
-- 预训练权重托管于 Hugging Face，一条命令提取日级嵌入
-- 提供 NHANES 预处理与 HAR/健康下游评测三个教程笔记本
+- 在新的无标注加速度计数据集上自行预训练
+- 提取 768 维日级嵌入及分钟级 CNN 特征、Transformer token 等多种输出
+- 支持 CWA/GT3X/BIN/CSV 腕部加速度计格式
+- 发布 13,438 名 NHANES 参与者的预计算嵌入（Zenodo）
 
 ## 适用场景
 
-- 用腕部加速度计数据提取日级健康表征用于下游研究
-- 在自己的未标注加速度数据集上预训练 Sensori
-- 在 NHANES 等公共数据上评测冻结表征的健康预测能力
+- 从大规模队列的腕部加速度数据中提取健康嵌入用于流行病学研究
+- 在公开 NHANES 数据上评估健康与身体功能结局关联
+- 在公开 HAR 数据集上评估活动识别表征
 
 ## 场景标签
 
-`模型训练` `模型评测` `教程课程` · 领域:评测与运维
+`科研工具` `模型训练` `教程课程` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L7: Sensori is a self-supervised foundation model that learns general-purpose
+> L13: - Pretrain Sensori on new, unlabelled accelerometer datasets.
 > L14: - Extract day-level health representations using pretrained Sensori weights.
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `349420adc9d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5ce54d10557f` · [字段定义](../../DATASET.md)*

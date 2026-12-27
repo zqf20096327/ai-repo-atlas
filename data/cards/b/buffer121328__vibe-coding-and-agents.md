@@ -4,7 +4,7 @@
 
 **面向零基础到进阶开发者的 Vibe Coding 与 Agent 中文教程知识库**
 
-以在线文档站形式发布的开源中文知识库，共 17 章、190+ 篇教程，覆盖概念扫盲、Dify/OpenCode/Trae/Codex 等 AI 编程工具使用、从原生 Python 手写 mini agent 拆解内核机制、LangChain 与 LangGraph 框架入门、RAG 完整生命周期与生产化落地，以及 FastMCP 服务开发、Pi Agent 实践和 Agent 开发面试题。按三条学习路径（快速上手/系统学习/内功修炼）组织内容，面向求职者与传统开发者转型。项目自述为初版仍在迭代，模型微调实战部分尚缺。
+以中文撰写的开源教程知识库，在线文档站含 17 章、190+ 篇内容：概念扫盲、Dify/OpenCode/Trae/Codex 等 AI 编程工具使用指南、从原生 Python 拆解 Agent 内核、LangChain/LangGraph 框架入门、RAG 完整生命周期与 FastMCP 服务开发，并附 Agent 开发面试题。面向零基础入门者与向 AI 辅助开发转型的传统开发者，提供按时间与目标划分的三条学习路径。项目自述为初版仍在完善，模型微调实战部分欠缺；采用自定义许可，禁止商业化使用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 17 章 190+ 篇中文教程，提供在线文档站阅读
-- 从原生 Python 拆解 Agent 内核到手写 mini agent
-- 覆盖 LangChain、LangGraph、RAG 生命周期与 FastMCP 开发
-- 按快速上手/系统学习/内功修炼三条学习路径组织
+- 17 章、190+ 篇在线文档，覆盖概念、工具实战到 Agent 工程与 RAG
+- 从原生 Python 手写 mini Agent 拆解底层原理
+- 三条按时间与目标划分的学习路径（速成/半年/一年以上）
+- 第 17 章覆盖 Python 基础到系统设计的 Agent 面试题
 
 ## 适用场景
 
-- 零基础入门 Vibe Coding 与 Agent 开发概念
-- 求职者按路径学习并准备 Agent 开发面试题
-- 传统开发者转型学习 AI 编程工具与 Agent 框架
-- 系统学习 RAG 知识库工程与生产化落地
+- 我想从零开始学习 Vibe Coding 和 AI Agent 的概念与工具
+- 我想系统学习 LangChain、LangGraph 和 RAG 工程实践
+- 我在准备 Agent 开发岗位的面试，需要刷题和项目选型参考
 
 ## 场景标签
 
@@ -38,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L11:  📖 在线文档站（全书 17 章 · 190+ 篇）： https://buffer121328.github.io/vibe-coding-and-agents
 > L24: 本项目是一个**完全开源、面向零基础到进阶开发者的现代 AI 辅助编程与 Agent 智能体全景指南**。
+> L62: - **08-11｜主流 Agent 框架与知识库工程**：第八章从原生 Python 拆解 Agent 内核，第九章进入 LangChain，第十章进入 LangGraph，第十一章完成 RAG 的完整生命周期、检索增强和生产化
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7e16cb764d4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `150a714917fd` · [字段定义](../../DATASET.md)*

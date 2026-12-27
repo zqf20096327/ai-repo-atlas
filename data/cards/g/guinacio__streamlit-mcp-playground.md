@@ -2,9 +2,9 @@
 
 ⭐ 50 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/guinacio/streamlit-mcp-playground) · 个人维护
 
-**本地运行的 MCP 服务器试验场：调用工具并逐步查看模型行为**
+**本地试运行 MCP 服务器的桌面应用：跑工具、看模型调用全程**
 
-用 Streamlit、FastMCP 和 LangChain 构建的桌面应用，用于试用 MCP 服务器：可手动运行工具、读取资源与填写提示，或让模型调用工具并展示每一步的调用参数、耗时与返回结果。支持 stdio 命令与 Streamable HTTP 两种连接方式、OAuth/令牌等多种认证，工具调用默认逐次请求确认。通过 uv 或 Docker 运行，内置无需密钥的示例服务器与脚本模型；服务器命令以用户权限运行、无沙箱，README 用整节列出提示注入等安全注意事项。
+以 Streamlit + FastMCP + LangChain 编写的本地 Web 应用，用于试用 MCP 服务器：手动执行工具、读取资源与提示词，或让模型调用工具并逐步展示调用参数、耗时与返回结果。默认在每次非只读工具调用前向用户请求确认，支持 stdio 与 Streamable HTTP 两种连接方式、服务器列表的 JSON 导入导出，以及带 SHA-256 校验的 Skills 扩展（SEP-2640）。不带历史记录，不使用数据库。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 连接 MCP 服务器（stdio/Streamable HTTP），手动运行工具、读取资源与提示
-- 模型调用工具的逐步追踪：参数、耗时与返回值可见
-- 默认在非只读工具调用前请求用户确认
-- 支持 Anthropic、OpenAI、Google、Ollama 四种模型来源
+- 逐步展示模型的工具调用：参数、耗时与返回内容
+- 非只读工具调用默认先请求用户确认
+- 支持 stdio 与 Streamable HTTP 连接及 bearer/OAuth 等认证
+- Skills 支持：SHA-256 校验、按会话授权、skill 内不执行脚本
 
 ## 适用场景
 
-- 开发和调试自己的 MCP 服务器时观察工具调用全过程
-- 在本地试验模型与 MCP 工具的组合行为
-- 配置工具调用确认策略以降低误调用风险
+- 开发 MCP 服务器时逐步调试工具调用与返回结果
+- 试用一个新 MCP 服务器提供的资源、提示词与技能
+- 在本地沙盒外安全地观察模型如何使用工具
 
 ## 场景标签
 
- · 领域:开发工具/LLM 基础设施
+`LLM 可观测性` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L3: An app to try out servers that use the Model Context Protocol (MCP). It runs on your computer and is written in Pyth
+> L5: - Connect to a server: a command on your computer (stdio) or an address (Streamable HTTP).
 > L7: - Let a model use the tools, and see each step: what was called, with which arguments, how long it took and what cam
-> L36: Choose a model at the bottom left.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2e0c422395ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a80447e1f01b` · [字段定义](../../DATASET.md)*

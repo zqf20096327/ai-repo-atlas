@@ -2,9 +2,9 @@
 
 ⭐ 20 · Jupyter Notebook · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dr-mushtaq/natural-language-processing-projects-python) · [官网](https://coursesteach.com) · 个人维护
 
-**面向学生与研究者的 Python NLP 学习教程与项目集**
+**面向学生与研究者的 Python NLP 学习课程与项目合集**
 
-开源 NLP 课程型仓库：按基础→概率模型→序列模型的路径组织教程，覆盖分词、词性标注、情感分析、朴素贝叶斯、向量空间模型、N-gram 语言模型、词嵌入与 CBOW、RNN/GRU/LSTM 与 Transformer 等主题。每节配视频链接与 Colab 实现，含作业与迷你项目（如推文情感分类、Gradio 电影评论分类器）。面向学生、研究者与数据科学爱好者，以 Jupyter/Colab 笔记本形式提供代码，README 同时引导 Fork/Star 与赞助。
+开源 NLP 教程仓库，以结构化课程形式组织：从文本预处理、逻辑回归与朴素贝叶斯情感分析、向量空间模型、隐马尔可夫模型与维特比算法、N-gram 语言模型、词嵌入与 CBOW，到 RNN/LSTM/Transformer 等序列建模。每个教程条目配套视频与 Colab notebook 实现，并包含情感分类器、机器翻译、文档检索、命名实体识别等实战项目。面向学生、研究人员与数据科学爱好者学习使用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按周组织的结构化 NLP 课程路线（基础→概率→序列模型）
-- 每节教程配套 Colab 笔记本实现与视频链接
-- 含情感分析、POS 标注、机器翻译与文档搜索等实际项目
-- 覆盖从逻辑回归、朴素贝叶斯到 CBOW 与 Transformer 的内容
+- 基础→进阶→专家的分级 NLP 学习路径（多门课程）
+- 每个教程配套 Colab notebook 与视频
+- 涵盖情感分析、N-gram、CBOW 词嵌入、RNN/LSTM/Transformer 等主题
+- 包含 Gradio 电影评论分类器等实战小项目
 
 ## 适用场景
 
-- 系统学习 NLP 从文本预处理到深度学习的完整路线
-- 在 Colab 中运行情感分析与词嵌入的代码实验
-- 查找 n-gram、HMM、CBOW 等主题的练习与作业
+- 系统学习 Python NLP 从基础到深度学习
+- 在 Colab 中动手完成教程、作业与迷你项目
+- 查找情感分析、词嵌入等主题的示例实现
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `9c8df7871f10` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `30e62a46d6b1` · [字段定义](../../DATASET.md)*

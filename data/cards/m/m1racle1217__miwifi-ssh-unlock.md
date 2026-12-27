@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/m1racle1217/miwifi-ssh-unlock) · 个人维护 · 中文 README
 
-**把仓库链接交给 AI Agent 即可解锁小米路由器 SSH 的工具集**
+**给小米路由器用户：官方固件解锁 SSH 并支持 Agent 自动执行**
 
-针对小米路由器官方固件（MiWiFi）的 SSH 解锁脚本集合：通过固件 LuCI 接口的两条注入链（链 A/B）以 root 执行脚本开启 dropbear、设置 root 密码，并用 fw3 include 实现重启后固化；提供探测（--check）、验证、关闭固件自动升级等步骤，全程非交互，结果以输出与退出码表达。工作流面向 CLI Agent 设计，也可手动执行；提供还原官方状态的卸载命令与 FAQ。实测覆盖 BE6500 Pro 等机型，固件被修补的版本不适用。
+面向小米官方固件（MiWiFi）路由器的 SSH 解锁脚本集：通过两条固件接口注入链（链 A/链 B）以 root 执行脚本开启 dropbear、设置 root 密码，并用 fw3 include 实现重启固化，无需降级或拆机。全流程非交互、以输出与退出码表达结果，README 提供 Agent 提示词模板与 AGENTS.md 手册，同时支持手动 git clone 后用 Python 运行。可选步骤包括关闭固件自动升级与安装 ShellCrash（mihomo）透明代理。仅适用于官方固件未被修补的版本，有设备损坏风险提示。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- unlock.py 一键解锁并设置 root 密码，--check 先探测可用注入链
-- 重启固化（fw3 include）与可选关闭固件自动升级
-- 可选一键安装 Clash 透明代理（ShellCrash + mihomo）
-- 全流程非交互，每步以输出与退出码表达结果
+- 两条固件注入链（链 A/链 B）以 root 解锁 dropbear SSH
+- fw3 include 固化补丁，重启后 SSH 保留
+- 非交互设计与退出码表达，适配 CLI Agent 自动执行
+- 可选一键安装 ShellCrash+mihomo 透明代理与订阅自愈
 
 ## 适用场景
 
-- 为自己的小米路由器在官方固件上开启 SSH
-- 把仓库链接发给 CLI Agent 自动完成解锁与固化
-- 解锁后安装 Clash 透明代理供局域网设备使用
+- 把仓库链接发给 AI Agent，让它自动解锁我的小米路由器 SSH
+- 解锁后关闭固件自动升级以保住 SSH
+- 在路由器上一键部署 Clash 透明代理并自动恢复失效订阅
+- 手动按步骤解锁并还原官方状态
 
 ## 场景标签
 
-`网络安全` · 领域:学习与行业
+ · 领域:网络设备/安全研究工具
 
 ## 证据(README 行号)
 
 > L1: # miwifi-ssh-unlock — 小米路由器 SSH 解锁（Agent 友好，非交互）
 > L4: **不用降级、不用拆机、不用网线、全流程非交互**，专为"把仓库链接丢给 AI Agent 让它自己干完"而整理。
-> L10: ## 怎么用（给 AI Agent 一句话）
+> L24: ## 手动使用
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 mid · 依据 README sha `f983df41ad7a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fc79e257da0f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/pochenai/llm-inference-calculator) · [官网](https://llm-inference-calculator-delta.vercel.app) · 个人维护
 
-**LLM 推理性能估算工具：输入模型与 GPU 即算显存与延迟**
+**浏览器端 LLM 推理性能估算器：查 VRAM、延迟与吞吐**
 
-基于静态性能模型的 LLM 推理计算器：给定模型、GPU、互联拓扑与负载，输出 VRAM 可行性、TTFT/TPOT/ITL 延迟与吞吐。内置 414 个模型库（Dense/MoE）与 110+ NVIDIA GPU 规格，采用两阶段 Roofline 建模，支持 TP/PP/EP/DP/PD 并行策略并自动枚举布局。纯浏览器端运行，无后端；输出默认为理论峰值，可用效率常数校准。README 明确列出简化假设（不建模 continuous batching、流水线气泡等）。
+一个基于静态性能模型的 LLM 推理计算器：输入模型、GPU、互连与负载，输出 VRAM 可行性、TTFT/TPOT/ITL 延迟与吞吐。内置 436 个模型（Dense/MoE，6 个参数量级）、110+ NVIDIA GPU、5 种 KV cache 变体与 NVLink/PCIe/InfiniBand 互连预设；采用两阶段 Roofline 建模，支持 TP/PP/EP/DP/PD 并行与自动布局求解。全部计算在浏览器端完成，TypeScript 纯函数核心，可引用校准常数修正理想值。限制：单批次、均匀量化、不建模 pipeline bubble。
 
 ## 筛选速览
 
@@ -20,25 +20,24 @@
 
 ## 能力要点
 
-- 内置 414 个模型与 110+ NVIDIA GPU 规格库
-- 5 种 KV cache 变体（MHA/GQA、MLA、Linear Attention、SSM/Mamba、Sliding Window）
-- TP/PP/EP/DP/PD 分离式并行建模与自动布局求解
-- 纯客户端运行，支持批量扫描图表与 URL 分享
+- 436 个模型与 110+ NVIDIA GPU 的内置库，5 种 KV cache 变体
+- 两阶段 Roofline 模型统一 VRAM/带宽/算力/通信四轴
+- TP/PP/EP/DP/PD 并行建模与自动布局求解器
+- 纯浏览器端运行，无后端，结果可生成分享 URL
 
 ## 适用场景
 
-- 部署前估算某模型在指定 GPU 数量下的显存可行性
-- 比较不同并行策略与量化方案的延迟吞吐
-- 为论文或方案设计引用推理性能估算结果
+- 部署前估算某模型在指定 GPU 数量下的显存是否可行
+- 对比不同并行策略下的推理延迟与吞吐
+- 科研写作中引用静态性能模型做容量规划
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+ · 领域:LLM 基础设施/性能估算工具
 
 ## 证据(README 行号)
 
 > L3: **A static performance model for LLM inference: given (model, GPU, interconnect, workload), instantly answer VRAM fe
-> L31: **Full parallelism support + automatic solver:**
 > L39: - All computation runs client-side, TypeScript pure-function core decoupled from UI
 
 ## 星数曲线
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `578b8949ce1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0fcfd0189c76` · [字段定义](../../DATASET.md)*

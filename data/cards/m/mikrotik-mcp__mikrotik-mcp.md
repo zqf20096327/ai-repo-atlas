@@ -2,9 +2,9 @@
 
 ⭐ 50 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/mikrotik-mcp/mikrotik-mcp) · [官网](https://mikrotik-mcp.usestrict.dev) · 个人维护
 
-**MCP 服务器：让 Claude/Codex 等 AI 客户端通过对话管理 MikroTik 路由器**
+**把 Claude/Codex 等 MCP 客户端接入 MikroTik 路由器的管理服务器**
 
-将 Claude、Codex 等 MCP 客户端接入一台或多台 MikroTik 路由器的 MCP 服务器：检查网络状态、排查连接问题、预览变更并验证结果，默认通过 SSH 连接路由器，路由器侧无需安装 agent。运行在 Bun 运行时上，提供本地 dashboard（默认 127.0.0.1:9090）用于设备管理、诊断、Safe Mode 变更与回滚、带宽测试等；企业功能包括 OAuth 2.1/OIDC JWT 认证、RBAC 角色与限流，Docker 为可选部署方式。MIT 许可。
+一个 MCP 服务器，将 Claude、Codex 等 MCP 客户端连接到一台或多台 MikroTik 路由器，支持查看网络状态、排查连接问题、预览变更并验证结果。基于 Bun 运行，默认通过 SSH 连接路由器，路由器上无需安装 agent。提供本地仪表盘（默认 127.0.0.1:9090），涵盖网络操作、故障调查、受控变更（Safe Mode、快照、回滚）、MCP 工作区与企业级可观测性（OAuth 2.1/JWT 认证、RBAC 角色、速率限制、OpenTelemetry 追踪），并支持 Docker 可选部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 默认 SSH 连接路由器，无需在路由器上装 agent
-- 为 Claude Code、Codex、Gemini CLI、Antigravity、Cursor 提供插件安装方式
-- 本地 dashboard 集成诊断、Safe Mode 变更、快照与回滚工作流
-- 支持 OAuth 2.1/OIDC JWT 认证与 RBAC 角色（viewer 到 admin）
+- 通过 MCP 协议向 Claude/Codex 等客户端暴露 MikroTik 路由器管理工具
+- 本地仪表盘覆盖网络操作、事故调查与带快照/回滚的受控变更
+- 企业特性：OAuth 2.1/JWT 认证、RBAC 角色与速率限制
+- 默认 SSH 连接，路由器端无需 agent；Docker 可选
 
 ## 适用场景
 
-- 用对话式 AI 客户端检查和管理 MikroTik 路由器
-- 排查网络连接问题并回看 NetFlow 等流量证据
-- 对多台路由器做有回滚保障的配置变更
-- 自托管 dashboard 集中管理多路由器与带宽测试
+- 让 AI 助手检查和排查 MikroTik 网络连接问题
+- 通过对话预览配置变更并验证执行结果
+- 多路由器环境下的集中诊断与变更管理
 
 ## 场景标签
 
- · 领域:网络管理/LLM 基础设施
+ · 领域:网络管理/AI 基础设施
 
 ## 证据(README 行号)
 
-> L10: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
-> L87: Import the matching **public** key into the intended RouterOS user, then verify connectivity with `auth-check` befo
+> L11: **MikroTik MCP** connects Claude, Codex and other MCP clients to one or more MikroTik routers. Inspect the network,
+> L3:  RouterOS management, diagnostics and evidence for your AI assistant.
+> L107: - **Enterprise MCP & observability:** live `notifications/progress` updates, interactive MCP Elicitation approvals
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2d9bbfdae7e6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7bb55a591077` · [字段定义](../../DATASET.md)*

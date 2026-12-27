@@ -2,9 +2,9 @@
 
 ⭐ 24 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/rergards/mempalace-code) · [官网](https://pypi.org/project/mempalace-code/) · 个人维护
 
-**给编码 AI 加本地长期记忆：索引代码库供 MCP agent 跨会话检索**
+**给编程 AI agent 提供本地长期记忆：索引代码库跨会话检索**
 
-本地优先的编码 AI 记忆工具：一次性索引代码库后，通过 29 个 MCP 工具让任意 MCP 客户端跨会话检索架构决策、调试记录与 API 模式。机制包括语言感知挖掘（AST/正则/自适应分块）、带有效期窗口的时序知识图谱（SQLite 存储）、LanceDB 本地向量检索，以及读取 Claude Code、Codex CLI、ChatGPT 等对话导出。无 API key、无云端、一次性下载嵌入模型后完全离线运行；README 建议与已有手工记忆文件互补使用。
+面向编码场景的本地优先 AI 记忆工具：将代码结构分块、架构事实、对话/日志导出、手动存储的笔记一次性索引进本地向量库与 SQLite 时序知识图谱，通过 MCP 服务器向支持 MCP 的 agent 暴露 29 个检索/存储/遍历工具，并提供 --profile 参数裁剪工具面以降低 token 开销。一次下载嵌入模型后索引与搜索完全离线，无需 API key 或云服务；支持 Claude Code、Codex CLI、Cursor 等客户端接入及 Agent Plugins 1.0 插件包分发。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 29 个 MCP 工具，支持 minimal/kg/code/notes/full 等配置档案
-- 时序知识图谱：带有效期窗口记录随时间变化的事实
-- 语言感知挖掘：AST 与自适应分块覆盖多种语言与配置文件
-- 导入 Claude Code/Codex/Gemini CLI/ChatGPT/Slack 等对话与日志导出
+- 29 个 MCP 工具，支持 --profile=minimal/kg/code/notes/full 裁剪工具面
+- 带有效期窗口的时序知识图谱与本地向量检索
+- 解析 Claude Code/Codex CLI/Gemini CLI JSONL、ChatGPT 导出、Slack JSON 等对话格式
+- 跨项目检索（Cross-Project Tunnels）与项目作用域搜索
 
 ## 适用场景
 
-- 让 AI 编码助手在多轮会话间记住项目的架构决策与调试上下文
-- 减少 agent 反复读取仓库消耗的 token
-- 把对话导出中的经验沉淀为可检索的知识库
-- 多个代码库间跨项目检索相关模式
+- 让编码 agent 跨会话记住架构决策与调试过程
+- 降低 agent 反复读仓库的 token 开销
+- 把散落的对话日志变成可语义检索的知识库
+- 在无网/无云环境下本地管理 AI 会话记忆
 
 ## 场景标签
 
-`Agent 记忆` `RAG` · 领域:Agent 开发
+`Agent 记忆` `知识图谱` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L18:  29 MCP Tools Any MCP-capable agent search, store, traverse · static profiles
+> L149: - **Claude Code** — `claude mcp add --scope user mempalace-code -- "$MEMPALACE_MCP"`
 > L185: mempalace-code **indexes it once** into a local vector store, then an MCP-capable AI can retrieve it in millisecon
 
 ## 星数曲线
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `cfcec429e909` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `657ec7be32e6` · [字段定义](../../DATASET.md)*

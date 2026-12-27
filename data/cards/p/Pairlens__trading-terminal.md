@@ -2,9 +2,9 @@
 
 ⭐ 31 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Pairlens/trading-terminal) · [官网](https://pairlens.finance) · 组织维护
 
-**本地优先的多市场 AI 交易终端，密钥留在本机**
+**可对话的交易终端：一个窗口看多市场并让 AI 代为操作**
 
-基于 Tauri/React 19 的桌面与网页交易终端：聚合 14 家加密现货交易所、永续合约、美股（Alpaca）、预测市场（Kalshi/Polymarket）、NFT 与链上 DEX 交易于同一界面。AI 助手运行在客户端，提供 113 个工具（读取行情、控制图表、Python 指标与回测、部署机器人、工作流与告警），交易提案需用户显式确认，风控在 AI 之下强制执行。自带 MIT 许可的 WebGL2 图表引擎（90 个指标、42 种画图工具），API 密钥存于系统钥匙串或本地加密库，无中间服务器。
+基于 Tauri 2 与 React 19 的桌面/网页交易终端，聚合加密现货与永续、美股（Alpaca）、预测市场、NFT 与链上代币行情，内置 WebGL2 图表引擎（91 指标、42 画图工具）与 Python 自定义指标。AI 助手提供 117 个工具，可读行情、控图、写策略、回测、部署机器人并在用户确认后下单；推理走用户自有的 OpenRouter/API key/本地模型，请求从设备直达 provider。密钥存于系统钥匙串或浏览器加密库，不经 Pairlens 服务器；支持 PAIRLENS_STANDALONE 完全离线。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- AI 助手带 113 个工具，跨页面持续会话，交易需显式确认
-- API 密钥与钱包私钥存于 OS 钥匙串/本地加密库，直连交易所
-- 自研 MIT 许可 WebGL2 图表引擎，支持本地 Python 指标与回测
-- 连接器、AI 供应商、主题均为插件，带公开 SDK 与自托管注册表
+- AI 助手 117 个工具：读行情、控图、Python 指标、回测、机器人、告警
+- 交易提议需用户确认，风控护栏在 AI 之下强制执行
+- 支持 OpenRouter/ChatGPT 计划/API key/Ollama 等自有 AI 通道
+- 19 个交易所连接器与插件 SDK/Plugin Store/私有 registry
 
 ## 适用场景
 
-- 在单一界面管理加密、美股、预测市场等多类资产交易
-- 通过 AI 助手研究行情、编写指标并回测后部署交易机器人
-- 本地优先部署，密钥不出本机的私人交易工作台
+- 在一个窗口同时盯 BTC、美股与预测市场行情
+- 让 AI 助手标注图表指标并起草交易后人工确认
+- 用 Python 写自定义指标并在本机实时回测
+- 通过插件 SDK 接入自有交易所或数据源
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L25: - **One AI assistant for the whole terminal.** It sits in a dock in the corner, follows you from the chart to the w
-> L5: The kind of trading desk that usually costs thousands of dollars a year: free, private, and entirely yours. 14 crypt
+> L31: - **One assistant for the whole terminal.** It opens from one button on every page, sees what you are looking at, a
+> L34: - **It runs on the AI you already have.** Sign in with OpenRouter, use your ChatGPT plan in the desktop app, paste 
+> L44: - **In your browser, right now.** terminal.pairlens.finance runs the full terminal with nothing to install. On a ph
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `39dcb2c612f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `daae571c497a` · [字段定义](../../DATASET.md)*

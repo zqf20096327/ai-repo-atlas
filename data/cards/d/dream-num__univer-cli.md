@@ -1,10 +1,10 @@
 # dream-num/univer-cli
 
-⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护 · 中文 README
+⭐ 23 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/dream-num/univer-cli) · [官网](https://univer.ai) · 组织维护
 
-**给 AI agent 的本地 Office 命令行工具：创建编辑电子表格/文档/幻灯片**
+**为 AI agent 提供本地 Office 命令行工具：创建编辑表格/文档/幻灯片等**
 
-基于 Univer Office SDK 组装的本地优先 CLI，供支持 Agent Skills 的 agent 安装官方 Skill 后使用，用于创建、编辑、检查与交付 Sheet、Doc、Slide、Base、Board 五类内容，并可导入导出 Excel/Word/PowerPoint/CSV 等格式。所有写入保存在隔离的 Worktree 草稿中，agent 通过 Univer Facade 编辑、读回存储模型、截图与布局 lint 验证，最后返回本地 Viewer URL，由用户决定合并、修改或丢弃。要求 Node.js 24+ 与 npm/npx；截图、PDF 打印与布局 lint 需 Chrome/Chromium/Edge；execute 运行受信 JavaScript，非不可信代码沙箱；Board 暂不支持文件导入导出。
+基于 Univer SDK 构建的本地优先 Office CLI，供支持 Agent Skills 的 agent 安装调用，创建、编辑、检查表格（Sheet）、文档（Doc）、幻灯片（Slide）、多维表（Base）与画布（Board），并可导入导出 Excel/Word/PowerPoint/CSV 等格式。所有修改保存在隔离的 Worktree 草稿中，通过截图、layout lint、结构化读取验证后返回本地 Viewer URL，由用户显式决定合并、修改或丢弃。需要 Node.js 24+；截图、PDF 打印与布局检查需要 Chrome/Chromium/Edge。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 五类内容统一存于 .univer 文件，跨 Unit 引用
-- 隔离 Worktree 草稿 + Viewer/Compare 审阅与合并流程
-- 截图、PDF 打印、布局 lint 等视觉验证能力
-- 基于 SQLite 的文件格式，含备份与原子升级机制
+- 通过 npx skills add 安装官方 Agent Skill，agent 自动选择子 Skill 调用 CLI
+- 隔离 Worktree 草稿 + Viewer 只读 View/Compare 模式，用户显式合并或丢弃变更
+- 支持五种内容类型共存的 .univer 文件及跨 Unit 引用
+- 提供 lint、screenshot、print-pdf、export 等命令做验证与交付
 
 ## 适用场景
 
-- 让 agent 从大纲或数据生成带公式与图表的电子表格
-- 批量导入并编辑现有 Excel/Word/PowerPoint 文件后导出
-- 通过 Viewer URL 人工审阅并合并 agent 的文档修改
-- 对幻灯片与画布做布局 lint 与溢出/重叠检测
+- 让 agent 从大纲生成演示文稿并做版式检查
+- 用自然语言描述生成带公式和图表的电子表格
+- 导入已有 Excel/Word/PPT 文件由 agent 修改后导出
+- 在本地环境审查并合并 agent 的文档修改
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`文档解析` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: > Give agents a local command-line workspace for creating, editing, inspecting, and delivering spreadsheets, documen
+> L7: Agent Skill
 > L12: Univer CLI is a local-first Office CLI for agents. Install the official `univer-cli` Skill, describe the result you
-> L136: - An agent that supports Agent Skills, plus Node.js 24.0 or later and npm/npx.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `8c4f56b2aa0d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aca354970ef2` · [字段定义](../../DATASET.md)*

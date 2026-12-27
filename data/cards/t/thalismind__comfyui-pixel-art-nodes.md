@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · Apache-2.0 · 推送 2026-12-25 · [GitHub](https://github.com/thalismind/comfyui-pixel-art-nodes) · [官网](https://huggingface.co/ThalisAI/solstice-80m-pixel-art) · 个人维护
 
-**为游戏开发者生成 32px 像素画精灵的 ComfyUI 节点包**
+**为 ComfyUI 生成 32px 像素画精灵的节点包**
 
-ComfyUI 自定义节点包，配套 Solstice 62M（及 Nyx Image 36M）模型，直接输出原生 32×32 透明像素精灵，无需 VAE 或 KSampler。节点覆盖 tileset 采样（16 块 Wang tiles）、区域网格分块提示、外扩、提示词插值、调色板（PICO-8/Game Boy/参考图）、局部重绘与装备替换、4-8 帧待机与行走循环、多视角与表情表、敌人配色分级。模型占用 1-2 GB 显存；ONNX 路径需另装 onnxruntime。
+ComfyUI 自定义节点包，接入 Solstice 62M 或 Nyx Image 36M 模型，生成原生 32×32 透明像素精灵，无需 VAE 或 KSampler。节点覆盖 tileset 采样、区域网格、outpaint、提示词混合、调色板、局部重绘、装备换装、待机/行走动画、表情表、敌人配色分层等；包含精灵清理节点。包装会自动下载模型并可加载 LoRA。ONNX 推理需另装 onnxruntime 或 onnxruntime-gpu（≥1.18）。安装支持 ComfyUI Manager、comfy-cli 或手动 git clone。
 
 ## 筛选速览
 
@@ -14,23 +14,23 @@ ComfyUI 自定义节点包，配套 Solstice 62M（及 Nyx Image 36M）模型，
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 原生 32×32 透明像素精灵生成，无需 VAE/KSampler
-- tileset（sheet/compose）、region grid、outpaint、prompt blend 等游戏资产节点
-- 装备替换、待机/行走循环动画、多视角与八表情表情表
-- 模型占用 1-2 GB 显存，LoRA 可在 4 GB 卡上训练
+- 生成原生 32×32 透明像素精灵，无需 VAE 或 KSampler
+- 节点覆盖 tileset、区域网格、outpaint、动画、表情表、敌人配色分层
+- Solstice 以 1-2 GB GPU 显存运行，LoRA 可在 4 GB 显卡上训练
+- 模板浏览器提供带内嵌工作流的示例 PNG
 
 ## 适用场景
 
-- 为游戏项目批量生成角色精灵与地形 tileset
-- 为已有精灵生成待机与行走动画 GIF
-- 为怪物生成普通/精英/Boss 配色分级变体
-- game jam 快速产出整套素材包
+- 为游戏生成像素风格的角色与怪物精灵
+- 为游戏地图绘制 16 块无缝地形 tileset
+- 把涂鸦草图转成干净的像素精灵
+- 给一个精灵生成待机与行走动画帧并导出 GIF
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ ComfyUI 自定义节点包，配套 Solstice 62M（及 Nyx Image 36M）模型，
 ## 证据(README 行号)
 
 > L12: Generate native 32×32 transparent pixel-art sprites in ComfyUI with Solstice 62M or Nyx Image 36M. No VAE or KSampl
-> L14: Solstice runs in 1 to 2 GB of GPU memory with a Solstice Prism text encoder, and its LoRAs can be trained on a 4 GB
+> L47: - **Tileset:** the **Pixel Art Tileset Sampler** draws 16 terrain tiles from two material names, with the Solstice 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `c9212f9562d0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fe100eca90d2` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hecatehq/hecate) · [官网](https://hecate.sh) · 组织维护
 
-**面向操作者的本地 AI 工作区与运行时：统一管理模型、代理与审批**
+**个人 agent 工作的本地控制台：网关路由、审批与监督**
 
-用 Go 编写的开源 AI 工作区与运行时，可在桌面应用、源码或 Docker 中运行，作为个人代理工作的控制平面。核心子系统包括：模型网关（OpenAI 兼容 Chat Completions 与 Anthropic 形态 Messages、故障转移、限速、用量可见性）、React 操作台 UI、原生任务运行时（agent_loop、审批、沙箱策略、工件）、外部代理 CLI 的 ACP 会话监督（含 Git diff 审查），以及 OpenTelemetry 可观测性。状态默认本地存储、网关绑定 loopback。README 声明为 pre-1.0，尚非生产级稳定基础设施。
+面向需要统一管理 agent 工作的开发者/运维者，提供模型网关（OpenAI 兼容 Chat Completions 与 Anthropic 形状 Messages）、React 操作台、原生 agent_loop 任务运行时、外部编码 agent CLI 的 ACP 会话监督、审批与 Git diff 检查，以及 OpenTelemetry 观测。状态为 pre-1.0，自带 report-only QA 工作流，沙箱非容器级隔离；桌面端 macOS Apple Silicon 经启动测试，Linux/Windows 仍为实验性。MIT 许可，可桌面应用、源码或 Docker 运行。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 模型网关：OpenAI 兼容与 Anthropic 形态接口、failover、限速、provider 健康检查
-- 外部代理监督：通过 ACP 会话管理 Codex/Claude Code/Cursor Agent/Grok Build 等本地 CLI，含审批与 Git diff 审查
-- 原生任务运行时：agent_loop、Work 策略、阻断式审批、重试/恢复、MCP 工具集成
-- OpenTelemetry 轨迹/指标/日志与路由报告
+- 本地模型网关：OpenAI 兼容与 Anthropic 形状 Messages、failover、用量可见
+- 外部 agent 监督：Codex、Claude Code、Grok Build、Cursor Agent 的 ACP 会话与审批
+- ACP stdio 端点让兼容编辑器使用原生任务运行时
+- OpenTelemetry 追踪/指标/日志与本地 trace 视图
 
 ## 适用场景
 
-- 在本机集中管理多个模型 provider 与 API 路由
-- 监督外部编码代理 CLI 的运行并审批高风险操作
-- 为项目建立代理任务队列、策略与证据追踪
+- 在本机统一管理多个模型 provider 与聊天路由
+- 监督外部编码 agent CLI 的审批与 diff 回看
+- 为个人与项目级 agent 工作保留证据与用量记录
 
 ## 场景标签
 
-`模型网关` `LLM 可观测性` `Agent 框架` · 领域:Agent 开发
+`模型网关` `编码 Agent` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L22:  AI workspace and runtime for projects, chats, providers, and supervised agents.
 > L58: - **Gateway:** one local API for OpenAI-compatible Chat Completions,
-> L65: - **External Agent supervision:** long-lived local ACP sessions for coding-agent
+> L63: - **Native runtime:** queued task runs, tool-calling `agent_loop`, approvals,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `1f958fdfa13a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `36772d6ca073` · [字段定义](../../DATASET.md)*

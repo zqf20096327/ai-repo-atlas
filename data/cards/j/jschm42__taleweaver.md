@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jschm42/taleweaver) · 个人维护
 
-**面向玩家的本地优先 AI 互动小说引擎，结合确定性规则与 LLM 叙事**
+**本地优先的 AI 文字冒险游戏引擎，玩家直接游玩 AI 生成的互动故事**
 
-本地自托管的互动小说引擎：以两遍架构把游戏机制与叙事分离——Pass 1 由本地 RPG 引擎校验移动、门锁、骰子与 Python 事件脚本，Pass 2 由 LLM 把校验后的状态变化转为叙述、NPC 对话与漫画式面板。功能含卡牌战术战斗、自主移动与记忆的 NPC、拓扑地图、内置卡牌骰子决斗 TaleClash（200 张卡、5 套起始牌组）、可视化创作工坊、沙盒 AST Python 脚本、双层校验（图可达性审计 + LLM 情节漏洞检测）。提供 agent skills（npx taleweaver-skills）与内置 MCP 端点供编程 agent 创作/编辑冒险。README 声明 MIT 许可，通过 git clone 脚本或 Docker 运行。
+本地自托管的互动小说引擎，将确定性 Python 游戏机制与 LLM 叙事分离为两阶段架构：本地 RPG 引擎先校验移动、库存、骰子与脚本，LLM 再将状态转换转为叙事与对话。功能含卡牌战术战斗、漫画式叙事面板、AI 世界生成器、Python 事件脚本沙箱、双层级验证（图审计+LLM 情节漏洞检测）、TTS/STT 语音与场景插画生成。通过 LiteLLM 接入云端 API 或本地 Ollama 等端点，数据存于本地 SQLite。提供 setup 脚本与 Docker 部署。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 确定性 2-Pass 循环：规则与状态先行校验，LLM 叙事随后生成
-- Agent Skills 与内置 MCP 端点，支持 Claude Code/Cursor/Antigravity 创作冒险
-- TaleClash 卡牌骰子决斗：200 张核心卡、.cardz/.deckz 分享格式
-- 沙盒 AST Python 事件脚本（on_enter_scene / on_interact）
+- 确定性两阶段循环：本地引擎先校验规则与状态，LLM 再生成叙事
+- Agent 创作工具：npx taleweaver-skills 技能包与内置 MCP 服务器端点
+- 语音与视觉：多 TTS 供应商、faster-whisper 本地 STT、场景插画生成
+- TaleClash 内置 200 张插画卡牌的三路卡牌骰子对决
 
 ## 适用场景
 
-- 在家自托管跑 AI 文字冒险游戏
-- 用编程 agent 从提示词生成并导入完整冒险模组
-- 给社区创作并分享卡牌牌组与冒险模块
+- 在自己机器上玩由 LLM 主持、规则确定可信的文字冒险
+- 用 Claude Code 等 agent 从提示词生成并导入完整冒险模组
+- 自托管运行并按需配置云端或本地 LLM 供应商
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:游戏/互动小说
 
 ## 证据(README 行号)
 
 > L7: An open-source, local-first interactive fiction engine combining adaptive AI storytelling with deterministic Python 
-> L46: **TaleWeaver separates mechanics from prose via a strict 2-pass architecture:**
-> L94: TaleWeaver ships two ways for coding agents to design, modify, and package complete adventures from the terminal or
+> L27: Bring your own model: a cloud API key, a local **Ollama**, or any OpenAI-compatible endpoint through LiteLLM. Confi
+> L59: 2. **Pass 2 (Atmospheric Narration):** The LLM translates the validated state transition into evocative prose, dyna
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `36be9dd82e55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `11646b694c25` · [字段定义](../../DATASET.md)*

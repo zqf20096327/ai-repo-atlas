@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/GustavoBaranda/chatflow-agent) · [官网](https://chatflowagent.org/) · 个人维护
 
-**Python 异步多 Agent 编排框架：接入 WhatsApp/Telegram 等消息渠道**
+**Python 异步多智能体框架，接入 WhatsApp/Telegram/Webhook/CLI**
 
-async-first 的 Python 多 Agent 会话编排框架，提供 Agent/Runner 抽象、基于意图的 Agent 间 handoff、每会话 asyncio.Lock 串行化、事务性回合回滚与 SQLite 会话持久化。内置 WhatsApp（Meta Cloud API）、Telegram、CLI 渠道适配器与 webhook 示例（HMAC 安全、wamid 去重、fallback 消息）。核心仅依赖 pydantic 与 httpx，LLM 引擎经 httpx REST 直连，渠道依赖以 extras 按需安装。当前为 Beta（0.5.1），不支持 token 流式与语音转写。
+async-first 的 Python 多智能体会话编排框架：Agent/Runner 两层抽象，支持基于用户意图的自主 peer handoff，内置 per-session asyncio.Lock 串行化、回合失败/超时的历史回滚、SQLite 持久化与消息去重。渠道适配覆盖 WhatsApp（Meta Cloud API，含 HMAC webhook 安全与防 500）、Telegram、CLI 及 Starlette webhook 示例。核心仅依赖 pydantic 与 httpx，各 LLM 引擎经原生 REST 调用。无 token 流式输出，无语音转写能力；0.5.x 为 Beta，从 0.4.x 升级需迁移指南。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ async-first 的 Python 多 Agent 会话编排框架，提供 Agent/Runner 抽象
 
 ## 能力要点
 
-- 多 Provider 引擎：Gemini、OpenAI、Claude、Grok、DeepSeek、Groq、Ollama、vLLM 经 httpx 直连
-- Autonomous peer handoffs：按用户意图在 Agent 间动态委托并跨重启持久化
-- 内置容错机制：asyncio.Lock 串行化、回合失败回滚、Meta 反 500 webhook shield
-- SQLite 会话持久化与消息去重（wamid at-most-once 投递）
+- 内置 WhatsApp（Meta Cloud API）、Telegram、CLI 渠道适配器及 webhook 示例
+- 8 个 LLM 引擎经 httpx REST 开箱即用，可在同一 swarm 内混用不同 provider
+- 回合级事务回滚、消息去重与 HMAC webhook 安全机制
+- SQLite 持久化会话历史、活跃专家 agent 与元数据
 
 ## 适用场景
 
-- 在 WhatsApp/Telegram 上部署多 Agent 客服或助手机器人
-- 用 webhook + HMAC 构建自定义消息接入口
-- 在同一 Agent 集群中混合使用云端与本地（Ollama/vLLM）模型
-- CLI 脚本或 cron 任务中同步运行 Agent 回合
+- 在 WhatsApp/Telegram 上部署多智能体客服或助手
+- 按用户意图动态分流到不同专家 agent 的会话系统
+- 用本地模型（Ollama/vLLM）搭建对话机器人
+- 构建需要持久化与失败回滚的 webhook 对话应用
 
 ## 场景标签
 
-`多智能体` `Agent 框架` · 领域:Agent 开发
+`多智能体` `聊天机器人` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L21: `chatflow-agent` is an async-first Python framework for orchestrating multi-agent conversational workflows across r
 > L32: * **Ultra-Lightweight Core:** Only 2 core runtime dependencies (`pydantic>=2.6.0`, `httpx>=0.27.0,<1.0`). All LLM e
-> L34: * **Multi-Provider Freedom:** Run agents on **Google Gemini**, **OpenAI**, **Anthropic Claude**, **xAI Grok**, **De
+> L35: * **Autonomous Peer Handoffs:** Agents delegate conversations to specialist peers dynamically based on user intent,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `efdaa3456fd5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d2369f1d84ce` · [字段定义](../../DATASET.md)*

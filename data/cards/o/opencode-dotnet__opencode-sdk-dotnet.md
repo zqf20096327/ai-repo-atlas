@@ -2,9 +2,9 @@
 
 ⭐ 48 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/opencode-dotnet/opencode-sdk-dotnet) · [官网](https://www.nuget.org/packages/OpenCodeDotNet.Sdk/) · 个人维护
 
-**面向 .NET 开发者的 OpenCode HTTP API 非官方类型化 SDK**
+**面向 .NET 开发者的 opencode HTTP API 非官方类型化 SDK**
 
-为 OpenCode 编码代理服务器 v2.x HTTP API 提供类型化 .NET 客户端：可启动本地服务器或连接已有服务器，发送 prompt、流式读取模型回答、响应权限请求、查看变更文件。覆盖除一个弃用操作外的全部 API，支持 5 个 WebSocket 连接中的 4 个，全链路类型化并支持 Native AOT/trimming。非官方项目，与 OpenCode 团队无关。支持 .NET 10/11 与 .NET Framework 4.7.2+，补丁版本可能破坏生成类型。
+针对 OpenCode 服务器 2.x HTTP API 的非官方 .NET 类型化客户端，与 OpenCode 官方终端/桌面/Web 程序使用同一 API。支持启动私有服务器或连接已有服务器、发送提示、流式读取模型回答、应答权限请求、查看变更文件；提供 WebSocket 连接、类型化异常、分页枚举与 Native AOT 支持，自带依赖注入扩展包。要求 .NET 10/11 或 .NET Framework 4.7.2+，.NET 8/9 不受支持。明确声明独立于 OpenCode 团队，未被其维护或认可。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 覆盖 OpenCode v2.x HTTP API 的类型化客户端，支持流式回答与权限请求交互
-- 4 个 WebSocket 连接：终端、持久终端、客户端 MCP、浏览器隧道
-- .NET 10/11 上支持 Native AOT 与 trimming，JSON 源生成无反射
-- 提供 DI 扩展包 OpenCodeDotNet.Sdk.Extensions
+- 覆盖 OpenCode HTTP API 全部接口，含无判别符联合类型的类型化表示
+- 支持私有服务器、已有服务器、CLI 共享后台服务等多种连接模式
+- WebSocket：终端、持久终端与客户端托管 MCP 连接
+- 依赖注入扩展包与 Native AOT/trimming 支持
 
 ## 适用场景
 
-- 在 .NET 应用中集成 OpenCode 编码代理并流式读取回答
-- 用 Worker 服务跟随代理事件并在服务结束时退出以便重启
-- 在 CI 步骤中以退出码适配 OpenCode 调用
+- 在 .NET 应用中集成 opencode 编码代理会话
+- 用 Blazor/Worker 等托管应用监控代理会话与权限请求
+- 以 CI 步骤脚本化运行 opencode 会话
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: model writes it, answer permission requests and see which files changed. The SDK is a typed client for
-> L9: the HTTP API of the OpenCode server, version 2.x.
 > L5: Build .NET applications that use OpenCode to read, write and review code.
+> L9: the HTTP API of the OpenCode server, version 2.x: the same API
+> L12: > **Unofficial.** This project is independent of the OpenCode team, which neither
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `2baad9141795` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `15d7711eb388` · [字段定义](../../DATASET.md)*

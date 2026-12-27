@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jiuyuan233/wool-gathering) · 个人维护 · 中文 README
 
-**自动收集全网 AI/游戏免费福利活动，日历展示**
+**AI/游戏免费福利活动自动聚合站，GitHub Actions 每日更新**
 
-通过 GitHub Actions 定时抓取并经 AI 处理，收集 AI 与游戏领域的免费福利活动（免费额度、代金券、限免游戏等），以活动时间轴日历和分类表格展示，过期活动按月归档到 docs/archive/。用户在 PENDING_URLS.md 提交 URL 后由 AI 自动完成抓取与规范化；日历以 SVG 形式嵌入 README，不依赖 Pages。README 另附社区同类项目、羊毛脚本与 AI Agent 工具的推荐列表，并声明不保证活动真实性与可用性。
+自动收集全网 AI 与游戏类免费福利活动的信息聚合项目：由 GitHub Actions 定时抓取并经 AI 抽取规范化，生成活动时间轴日历（SVG）与分类活动表格，过期活动自动归档到 docs/archive/。用户可在 PENDING_URLS.md 提交 URL，由 AI 完成加源到进日历的全流程。README 内还整理了社区免费资源清单（免费 LLM API、token 池化工具、云免费层、游戏限免领取脚本等）与 AI 编程 Agent 工具推荐。项目以 fork 即用的方式使用，不依赖 Pages，README 附快速开始、Fork 指南、工作原理等文档链接。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- GitHub Actions 每日自动更新，fork 即可使用
-- PENDING_URLS.md 提交 URL 后 AI 自动抓取与规范化
-- SVG 日历时间轴展示活动起止与进行状态，过期自动归档
-- 提供 OpenAI 兼容中转站信息，不依赖 Pages
+- GitHub Actions 每日自动抓取更新，fork 即可使用
+- SVG 活动日历嵌入 README，过期活动自动归档
+- PENDING_URLS.md 提交 URL 后 AI 全自动完成抓取与规范化
+- 附社区免费资源清单与 AI Agent 工具推荐
 
 ## 适用场景
 
-- 查找大模型免费试用额度与 GPU 免费算力活动
-- 跟踪 Epic/Steam 限免游戏信息
-- 日常浏览 AI/游戏羊毛活动日历
+- 查找大模型/GPU 算力/云服务的免费试用额度
+- 跟踪 Epic/Steam 等平台限免游戏活动
+- fork 后自建一份每日更新的薅羊毛信息站
 
 ## 场景标签
 
-`网页抓取` `工作流自动化` · 领域:效率与自动化
+`精选清单` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: > 全网 **AI / 游戏** 免费福利活动自动收集 · 每日由 GitHub Actions + AI 更新
-> L119: - 更新时间：**2026-12-26 01:25** 北京时间
 > L126: > **PENDING_URLS.md 自动抓取**：在 `PENDING_URLS.md` 写 URL，AI 全自动完成添加源 → 抓取内容 → 规范化 → 进日历。用户只需提交 URL，不用做任何规范化。
+> L161: - 本项目仅**收集公开活动信息**，不参与任何活动分发
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `0bcfccb9a738` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1d75ef7cc1b5` · [字段定义](../../DATASET.md)*

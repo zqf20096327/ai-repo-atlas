@@ -2,9 +2,9 @@
 
 ⭐ 47 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/aduverger/lumiere) · [官网](https://lumiere.computer) · 个人维护
 
-**终端内并排 diff 查看器：在 diff 中与编码 agent 双向评论**
+**面向 coding agent 用户的终端 diff 审查工具，支持双向评论线程**
 
-Rust 编写的终端 TUI diff 查看器，支持工作区变更、分支、提交区间、GitHub PR（--pr）与多仓库工作区，默认仅展示 hunk 并可展开全文件。核心机制是在 diff 内对任意行发起评论线程，将文件、行号与上下文发送给正在运行的编码 agent（pi、Claude Code、Codex 等），agent 回复以 Markdown 实时显示在同一线程中；评论可排队批量发送、resolve/reopen 并按分支/PR 持久化。原生支持 Git 与 Jujutsu，可经安装脚本、Homebrew、Cargo 等安装（Rust 1.97.1+），macOS 与 Linux 可用。
+Lumiere 是一个 Rust 编写的终端 diff 查看器，用于在 diff 中直接与编码 agent 协作审查代码：可在任意行选中并发表评论，agent 通过 lumiere thread reply 命令回复后内容实时显示在同一线程内。支持工作区改动、提交区间、GitHub PR（--pr）与多仓库工作区，原生支持 Git 与 Jujutsu VCS。可自动检测运行的终端/多路复用器（tmux、Zellij、Kitty、iTerm2 等）并附着到 Claude Code、Codex、Pi、Antigravity 等 agent；无 agent 时评论队列输出到 stdout。提供安装脚本、Homebrew、Cargo、Herdr 插件等多种安装方式。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的终端 TUI diff 查看器，支持工作区变更、分支、提�
 
 ## 能力要点
 
-- diff 内嵌双向 agent 评论线程，评论随代码移动或标记 outdated
-- 自动检测终端/多路复用器（tmux、Zellij、Kitty 等）并附着运行中的编码 agent
-- 多仓库工作区：跨仓库切换并可一条消息发送全部排队评论
-- GitHub PR 审查（--pr/--detect-pr）与 --stacked 逐提交审阅
+- diff 内双向审查线程：评论、agent 实时回复、resolve/reopen 跟踪
+- 多仓库工作区审查，跨仓库批量发送队列评论
+- 原生 Git 与 Jujutsu 支持，自动检测终端/多路复用器并附着运行中的 coding agent
+- GitHub PR 审查（--pr/--detect-pr）与堆叠提交逐步审查（--stacked）
 
 ## 适用场景
 
-- 在终端里像 GitHub PR 那样逐 hunk 审查本地改动
-- 针对 diff 中的代码行直接与编码 agent 迭代讨论
-- 一次审查包含 api/、web/ 等多个仓库的工作区变更
+- 在终端里让 Claude Code/Codex 等 coding agent 根据我的行级评论修改代码
+- 审查 GitHub PR 或特性分支的提交区间
+- 在包含多个仓库的工作区里统一发送审查意见
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ Rust 编写的终端 TUI diff 查看器，支持工作区变更、分支、提�
 
 ## 证据(README 行号)
 
-> L17: Lumiere is a fast, side-by-side terminal diff viewer for reviewing code with your coding agent. Comment on any line
+> L17: Lumiere is a fast, terminal diff viewer for reviewing code with your coding agent. Comment on any line and read the
 > L172: - **Agent discovery:** Lumiere detects your terminal or multiplexer (Rex, Herdr Core (`hc`), Herdr TUI, tmux, Zell
+> L186: Run `lumiere skill setup` to install the built-in `lumiere` agent skill into detected coding agents (Claude Code, 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `880acd05bab5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1ff2f410217` · [字段定义](../../DATASET.md)*

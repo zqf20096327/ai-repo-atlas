@@ -2,9 +2,9 @@
 
 ⭐ 43 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/dreamference/ragon) · 组织维护
 
-**在自有硬件上全离线运行的本地 AI 编码代理引擎**
+**在自有硬件上完全本地运行的编码 Agent（Codex 分支）**
 
-Ragon 是开源的 Codex 分支，作为本地推理节点加编码代理运行：模型在用户的 DGX Spark、Apple silicon Mac 或 AMD Ryzen AI Max 机器上执行，不依赖云账号。代理可读代码、运行命令与测试、生成仓库内修改并在风险操作前请求确认，提供终端、Web UI、桌面应用、手机消息与局域网客户端五种使用方式，带出站流量审计与 air-gapped 模式。限制：节点硬件要求 64 GB 起步，AMD/Apple 节点仅支持文本与代码输入，AGPL v3+ 许可。
+开源的 Codex 分支，将模型推理与编码 Agent 会话完全运行在本地硬件上：支持 NVIDIA DGX Spark、AMD Ryzen AI Max（Windows/Linux）与 Apple silicon Mac 四类节点平台，64 GB 统一内存跑入门节点、128 GB 跑完整节点。提供终端 Agent、Web UI、桌面应用、手机消息与局域网内其他机器作为客户端五种使用方式，配合 VS Code/JetBrains 扩展。内置 egress 审计、air-gapped 模式、Night Shift 任务队列、代码索引与 JSON-schema 结构化输出；不依赖云账号，按 AGPL-3.0+ 授权。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ Ragon 是开源的 Codex 分支，作为本地推理节点加编码代理运行�
 
 ## 能力要点
 
-- 模型完全在本地运行，无云账号，审计显示 0 条出站连接
-- 支持 4 个并发代理会话，paged KV 最多 10 个会话，带 JSON-schema 结构化输出
-- Night Shift 定时任务队列与分支级任务审阅
-- 提供 VS Code / JetBrains 扩展与桌面应用，diff 审阅与撤销
+- 支持 DGX Spark、AMD Ryzen AI Max、Apple silicon M5 四类本地节点平台
+- egress 审计报告 0 出站连接，air-gapped 模式屏蔽联网工具
+- 终端/Web/桌面/手机消息/局域网客户端五种使用入口
+- 4 并发流与 paged KV 多会话，Night Shift 定时任务在独立分支运行
 
 ## 适用场景
 
-- 让代理在本地仓库里追踪 bug、跑测试并生成修改
-- 在无法连接外网（air-gapped）环境中使用编码代理
-- 在局域网内多台电脑共用一台本地节点上的模型
+- 在无法连接云端的隔离环境中运行编码 Agent
+- 让 AI 在本地仓库中修测试、改代码并逐条审查 diff
+- 在局域网内让多台电脑共用一台本地推理节点
 
 ## 场景标签
 
-`编码 Agent` `推理引擎` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L1: An open-source Codex fork that runs entirely on your DGX Spark, Apple silicon Mac or AMD Ryzen AI Max PC.
-> L71: Ask Ragon to trace a bug, run the tests and show the diff. The model and your checkout stay on your machine.
-> L133: ragon reads your code, runs commands and tests, and makes changes in your repository, asking before anything risky
+> L131: ## 5 ways to use Ragon
+> L198: 64 GB unified memory runs an entry node; 128 GB runs a full node. Physical 32 GB machines are refused at start wit
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4ab31abae655` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `5509ec617ad4` · [字段定义](../../DATASET.md)*

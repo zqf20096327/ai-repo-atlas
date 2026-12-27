@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/metiutek/editorimage-ai) · 个人维护
 
-**开源 AI 图像编辑器：用自然语言驱动图层/生成式填充，MCP 供 agent 操作**
+**用自然语言驱动的开源分层图像编辑器，AI 代理可代为操作**
 
-名为 pedit 的分层图像编辑器，含图层、蒙版、混合模式、滤镜等常规编辑功能，并提供生成式填充/扩展、图生图、文生图、背景移除与放大等 AI 能力。编辑器本身作为 MCP 服务器运行于本地 8770 端口，提供 82 个 MCP 工具，与界面按钮执行相同操作，可被 Claude Code、Cursor、Codex 等客户端调用。AI 部分可本地运行（rembg/ONNX、OpenCV）或使用用户自备的 OpenAI、Gemini、Stability、Replicate、OpenRouter API key，通过 uv 安装，MIT 许可。
+pedit 是一个本地运行的分层图像编辑器（MCP 服务器形式），提供图层、蒙版、27 种混合模式、调整图层、仿制图章等常规编辑功能，并支持生成式填充、扩图、图生图、文生图、背景去除与放大。编辑器本身即 MCP 服务器，83 个工具与界面按钮对应同一套操作，可被 Claude Code、Cursor、Codex 等 MCP 客户端驱动；AI 功能可用本地模型（rembg/ONNX、ComfyUI）或用户自备的 OpenAI/Gemini/Stability/Replicate API key。通过 uv 安装，浏览器界面运行在 127.0.0.1:8770。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 82 个 MCP 工具与界面按钮执行相同编辑操作
-- 非破坏性编辑：AI 抠图为蒙版、对象移除为新图层补丁
-- 本地 AI（rembg/ONNX、OpenCV）或自备 API key 的在线服务
-- analyze_image/review_image 让 agent 度量并自查编辑结果
+- 83 个 MCP 工具与界面按钮调用同一套编辑操作
+- 非破坏性编辑：滤镜为图层效果、AI 抠图为蒙版，可逐步撤销
+- AI 能力本地（rembg/ONNX、OpenCV、ComfyUI）或在线 API key 双路径
+- agent 自检机制：preview 返回渲染图、analyze_image 量化测量、review_image 标记问题
 
 ## 适用场景
 
-- 用自然语言完成抠图、扩图、修图等批量编辑
-- 让 Claude Code 等 agent 通过 MCP 自动操作图像文档
-- 不破坏原图的分层修图与像素画绘制
+- 用自然语言让 AI 代理完成抠图、扩图、调色等修图任务
+- 手工修图与 AI 修图混合进行，随时用鼠标修正
+- 通过 Claude Code/Cursor 等 MCP 客户端批量或原子化执行编辑序列
+- 本地像素画（pixel art）创作与校验
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L3:  pedit — open-source AI image editor you can drive with words (MCP)
 > L5:  A free, layered photo editor — a Photoshop / GIMP alternative — that an AI agent can use for you.
-> L76: |**AI locally, or online with your key**|Background removal (rembg/ONNX), object removal and spot healing (OpenCV, 
+> L55: The difference is that **everything you can do with the mouse, an AI can also do on command** —
+> L84: The running editor **is** an MCP server at `http://127.0.0.1:8770/mcp/`. An agent connected
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `94abff1006fa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8476ecc21fcd` · [字段定义](../../DATASET.md)*

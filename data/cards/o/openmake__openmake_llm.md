@@ -2,9 +2,9 @@
 
 ⭐ 47 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/openmake/openmake_llm) · [官网](https://openmake.cc/en/) · 组织维护
 
-**自托管 AI 工作区：编排本地模型、Agent 与工具协作**
+**自托管 AI 工作区：编排本地模型、Agent 与 MCP 工具**
 
-OpenMake 是一个自托管的 AI 工作区与 Agent 运行时，通过 LiteLLM 网关接入本地 vLLM、Ollama 或任意 OpenAI 兼容端点。Planner 将请求拆分为多任务，按模型角色与能力分配路由，Agent 在 Docker 沙箱中执行代码、浏览网页，支持审批流程、子 Agent 并行与 MCP 工具目录。输出含引用报告、artifacts、HTML/PDF/DOCX 导出。单主机架构基于 Node.js、PostgreSQL、Redis 与 PM2，提供一键安装脚本。
+OpenMake 是一个自托管的 AI 工作区与 Agent 运行时，面向使用本地、开放权重或 OpenAI 兼容模型的用户。核心机制是 Planner 将单个请求拆分为搜索、推理、图像生成等任务，按角色（agent/judge/research/planner 等）与能力（视觉、语音、代码）路由到不同模型，经 LiteLLM 网关统一调度。Agent 在 Docker 沙箱中执行代码、浏览网页，支持审批策略、检查点恢复与并行子 Agent。部署通过一条安装脚本完成，运行于 Linux/macOS/WSL2，依赖 Node.js、Docker、PostgreSQL 与 Redis。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ OpenMake 是一个自托管的 AI 工作区与 Agent 运行时，通过 LiteLLM 
 
 ## 能力要点
 
-- 按角色（agent/research/planner 等）与能力（视觉/语音/图像）分配不同模型
-- Agent 在隔离 Docker 沙箱执行代码，带审批策略与持久化任务恢复
-- Deep Research 并行检索生成带引用报告，可导出 PDF/DOCX
-- MCP 服务器目录安装，每个 stdio 服务器可运行于独立降权容器
+- Planner 将请求拆分为多任务并按角色/能力路由到不同模型
+- Agent 运行时支持审批策略、任务持久化、并行子 Agent 与 Docker 沙箱执行
+- 支持 MCP 目录、Claude Code 风格插件与技能适配
+- BYOK：API key 以 AES-256-GCM 加密存储，带 token 预算与 OpenAI 兼容 API 集成
 
 ## 适用场景
 
-- 在自己的服务器上用本地模型搭建多模型协作的 AI 工作区
-- 给 Agent 下达多步任务，在沙箱中安全执行代码与文件操作
-- 跨多个搜索源做深度研究并导出带引用的报告
+- 在自有服务器上用本地模型做带引用的深度研究报告
+- 给 Agent 下达目标，让其在沙箱中规划并执行多步任务
+- 按能力（视觉/语音/图像）分别接入不同模型并对比输出
 
 ## 场景标签
 
-`模型网关` `多智能体` `AI 助手` · 领域:Agent 开发
+`模型网关` `多智能体` `AI 助手` `科研工具` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3:  Open-source AI workspace and agent runtime for local, open-weight, and OpenAI-compatible models.
 > L5:  OpenMake orchestrates specialized models, agents, MCP tools, research, and sandboxed execution
-> L50: |**OpenMake**|**Orchestrate models, agents, and tools for general AI work**|
+> L42: Most self-hosted AI interfaces help you **talk to a model**. OpenMake is designed to **coordinate models, tools, an
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c4c05650f373` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `959872c2d3ce` · [字段定义](../../DATASET.md)*

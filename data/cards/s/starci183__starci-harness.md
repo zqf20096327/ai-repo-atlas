@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/starci183/starci-harness) · 个人维护
 
-**为 AI 编码 agent 提供隔离 worktree 编辑与质量门禁的 CLI 脚手架**
+**为 AI 编码代理提供隔离工作树、质量门与发布流程的 CLI 脚手架**
 
-StarCi harness 是一个 npm 分发的 TypeScript CLI，用于在隔离的 Git worktree 中编辑和检查应用、操作主机并发布版本。任务被切分为阶段（stages），阶段由 flows 定义步骤与命令，hooks 在改动文件时开启/关闭独立 worktree 并做双重检查，contexts 存放编码与 UI 约定而不含命令。命令默认 dry-run，需 --execute 才生效；仓库本身不跟踪密钥，CI 从 GitHub secrets 读取令牌。需要 Node 24 与 Git，CI 查询需 gh，浏览器测试需 Docker。
+StarCi harness 是一个 npm 分发的 CLI（starci-harness），用于在隔离的 Git worktree 中编辑与检查应用、管理主机并发布发布件。任务被切成阶段，阶段由 flows/ 描述步骤与命令，hooks/ 在改动文件时为变更开出独立 worktree 并在合入 dev 前做检查；contexts/ 存放编码与 UI 约定并指明每类任务应读什么。每个命令默认 dry，需 --execute 才生效；支持 npx 单次运行或全局安装，也可从源码构建。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ StarCi harness 是一个 npm 分发的 TypeScript CLI，用于在隔离的 Git w
 
 ## 能力要点
 
-- 每个改动文件的任务在独立 Git worktree 中打开并检查
-- flows/hooks/contexts/cli 四层结构：步骤、开关、规则、命令分离
-- 命令默认 dry，显式 --execute 才产生实际效果
-- 内置编码与 UI 约定，contexts/index/main.md 指明每类任务读什么
+- 每个文件变更在独立 Git worktree 中打开并在合入前被检查
+- flows/hooks/contexts/skills 目录化的任务流程与约定组织
+- 所有命令默认 dry-run，--execute 才实际生效
+- explain 命令列出命令及 flags、效果与 JSON schema（--json 供机器读取）
 
 ## 适用场景
 
-- 让 AI 编码 agent 在隔离 worktree 中执行有质量门禁的改动
-- 为 agent 任务建立阶段化的流程与约定上下文
-- 管理主机部署与服务镜像发布流程
+- 让 AI 编码代理在隔离 worktree 中完成改动并通过检查合入
+- 为代理任务组织阶段化的流程、命令与阅读上下文
+- 管理主机环境并走统一流程发布 release
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ StarCi harness 是一个 npm 分发的 TypeScript CLI，用于在隔离的 Git w
 
 > L12: StarCi provides a CLI for editing and checking apps in isolated Git worktrees, operating hosts and publishing relea
 > L41: An agent starts at AGENTS.md. A task is cut into stages; a stage has its flows, and a hook round them when it chang
-> L52: |cli/|the `starci` command (npm `starci-harness`), one TypeScript source: core verbs, the harness verbs and the app
+> L44: - hooks/ say how a stage that changes files is opened and closed: a change gets a worktree of its own, a small one 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 low · 依据 README sha `7e02890d5dd2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `cb064d95cc1b` · [字段定义](../../DATASET.md)*

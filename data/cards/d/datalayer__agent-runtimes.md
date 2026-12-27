@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/datalayer/agent-runtimes) · [官网](https://agent-runtimes.datalayer.tech) · 组织维护
 
-**托管运行 AI Agent 的 Python 服务器与配套前端组件**
+**托管 AI Agent 的 Python 服务器：运行 Agent 并以多种协议对外服务**
 
-一个 Python 服务器，读取 agentspecs（默认基于 Pydantic AI）构建的 agent 并通过多种协议对外提供服务，附带 MCP 工具、skills、代码沙箱与 guardrails；同时提供 React 聊天/悬浮助手组件与终端 CLI `agent`。可将 Claude Code 等编码 agent 作为 harness 驱动。支持本地用自己的模型 key 运行，或在 Datalayer 托管运行时上运行。安装方式为 pip/npm，许可为 BSD 3-Clause。
+一个 Python 服务器，托管由 agentspec 构建的 Agent（默认 Pydantic AI），附带 MCP 工具、技能、代码沙箱与护栏；同时提供 React 组件（聊天、悬浮助手、Agent 工作区）与终端 CLI `agent`。可通过 ACP 等协议驱动 Claude Code 等编码 Agent 作为 harness。支持本地用自有模型密钥运行，或部署在 Datalayer 运行时上。会话支持恢复、分叉、导入导出，含工具审批、预算与 OpenTelemetry 监控。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- Python 服务器托管 agentspecs 构建的 agent，带 MCP 工具、skills、代码沙箱与 guardrails
-- 支持 AG-UI、ACP、A2A、MCP 等多种 agent 协议对外服务
-- 提供 React 聊天组件与终端 CLI `agent`，支持多会话管理（恢复/分叉/导入导出）
-- 可将 Claude Code、Codex、OpenCode 等作为 harness 驱动，带审计与追踪
+- 支持 AG-UI、ACP、A2A、MCP 等多种 Agent 协议
+- 本地自有模型密钥运行或 Datalayer 托管运行时两种部署方式
+- 提供 React 聊天组件与终端 CLI 两种交互形态
+- 内置护栏、工具审批、预算与 OpenTelemetry 监控
 
 ## 适用场景
 
-- 把 Pydantic AI 构建的 agent 通过标准协议部署为服务
-- 在本地用自己的模型 key 运行带 guardrails 的 agent 会话
-- 在网页中嵌入 React 聊天组件与 agent 工作区
-- 统一管理多个 agent 会话并导出导入
+- 把构建好的 Agent 以标准协议部署为服务供前端接入
+- 在同一服务器上管理多 Agent 多会话并审计调用
+- 通过 Shield 边界内驱动 Claude Code 等编码 Agent
 
 ## 场景标签
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `7ebe4d5def55` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e4ed48811a59` · [字段定义](../../DATASET.md)*

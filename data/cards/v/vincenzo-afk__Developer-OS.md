@@ -2,9 +2,9 @@
 
 ⭐ 26 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/vincenzo-afk/Developer-OS) · [官网](https://developer-os-sage.vercel.app) · 个人维护
 
-**Windows 11 风格的交互式开发者作品集网站**
+**浏览器内 Kali 风格 Linux 桌面的个人开发者作品集网站**
 
-为开发者 Bharani Kumar S 构建的网页作品集，以 Windows 桌面交互形态呈现：解锁屏、任务栏、开始菜单、可拖拽窗口、Explorer、终端别名与 Edge 风格浏览器工作区，内容锚定于本地验证数据与公开 GitHub 检索，外部源不可达时显示诚实的加载/不可用状态。内含基于本地证据与公开检索、带引用的回答的 Portfolio Assistant，生成回复依赖可用的 provider，未配置时回退到验证的本地答案。技术栈为 React 19 + TypeScript + Vite 前端与 Express 4 + tRPC 11 后端，需 Node.js 22+ 与 pnpm 10+，支持 Vercel 部署。
+将开发者个人作品集呈现为网页端模拟桌面：终端（89 条命令、管道与重定向、补全）、文件管理、任务管理器、GitHub Monitor 实时数据、带引用来源的 Assistant 问答等应用窗口。内容通过 pnpm sync:profile 从 GitHub 公共仓库与 profile JSON 同步生成快照，客户端错误链接的 demo 被剔除。运行需 Node.js 22+ 与 pnpm 10，从源码克隆安装；可选功能需额外环境变量。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 桌面外壳：可拖拽/最小化/最大化的窗口、任务栏、开始菜单、Ctrl/Cmd+K 搜索
-- Portfolio Assistant 基于本地证据与公开 GitHub 检索，回答带引用并在 provider 不可用时回退
-- 安全终端别名仅路由到验证项目，不执行访客提供的 shell 命令
-- Resend 驱动的联系人投递，含验证与速率限制
+- 89 条命令的模拟终端，支持管道、重定向、脚本、补全与历史
+- GitHub Monitor 实时数据，受限时使用带日期的快照
+- Assistant 以引用来源回答问题
+- 43 项浏览器内设置、9 主题与一键预设，可导出/导入 JSON 配置
 
 ## 适用场景
 
-- 以桌面系统交互方式浏览开发者的项目、技能与成就
-- 通过内置助手以对话方式查询作品集相关信息
-- 作为可自托管的桌面风格作品集模板进行部署
+- 以可交互桌面形式浏览该开发者的项目与研究经历
+- 在终端模拟环境中体验命令与文件操作
+- 通过带引用的 Assistant 询问作品集相关信息
 
 ## 场景标签
 
- · 领域:Web 应用/开发者作品集
+ · 领域:开发者工具/个人作品集
 
 ## 证据(README 行号)
 
-> L16: Developer OS is a public portfolio application for **Bharani Kumar S** (`vincenzo-afk`). It replaces a conventional
-> L30: - Fact-grounded Portfolio Assistant with local evidence, public GitHub retrieval, cited responses, and resilient fa
-> L178: The repository does not claim a permanent production URL until a deployment is completed and verified. External de
+> L3: The portfolio of Bharani Kumar S (`vincenzo-afk`), built as a Kali-style Linux desktop that runs in the browser. Eve
+> L20: - **Assistant and Contact**: ask questions with cited sources, or send a message.
+> L99: Built with React 19, TypeScript, Vite, Express, tRPC and Vitest.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 mid · 依据 README sha `aa9923e2e603` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `183739223572` · [字段定义](../../DATASET.md)*

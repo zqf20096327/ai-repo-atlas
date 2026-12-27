@@ -2,9 +2,9 @@
 
 ⭐ 51 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/galfrevn/typ0) · [官网](https://typ0.sh) · 个人维护
 
-**面向终端开发者的单文件轻量 CLI 编码 agent**
+**面向开发者的 300 KB 级终端编码 agent**
 
-typ0 是一个运行于终端的编码 agent，单文件体积 299 KB，读取项目、编辑文件、执行命令并检查自身工作，用 Blood 语言与少量 C 编写。首启列出可用模型来源并经 /connect 或 login 命令接入，支持 ChatGPT 订阅免 key 登录。提供 /undo 撤销、macOS/Linux 6.2+ 上的命令写限制沙箱、auto/ask/full 三种确认模式，兼容 AGENTS.md、skills、MCP 服务器与 Agent Client Protocol 编辑器。README 声明项目尚处早期，建议在版本控制下使用。安装提供 curl 脚本（macOS 15+/Linux x86_64、arm64）与源码构建路径（需 Blood 0.0.20 与 LLVM 23）。
+typ0 是以单一小体积可执行文件分发的终端编码 agent，支持并行运行多个 agent 修复同一失败测试并取首个通过补丁（race --prove 用退出码验证）、子代理委派、/diff //undo 暂存区回滚、分级审批模式与 macOS/Linux 沙箱写路径限制。通过 /connect 接入多家云端与本地模型，支持 ACP 编辑器集成与 MCP 外部工具。标注为 experimental，要求在版本控制下使用；Linux 需 glibc 与 libcurl，v0.2.1 尚不含 --prove/--replay。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@ typ0 是一个运行于终端的编码 agent，单文件体积 299 KB，读取�
 
 ## 能力要点
 
-- 单文件 299 KB，内存占用 2.0 MB 起，首帧 4.8 ms
-- 支持沙箱限制命令写入范围，/undo 撤销一轮改动
-- 接入多家云模型与本地运行时，含 ChatGPT 订阅免 key 登录
-- 兼容 AGENTS.md、skills、MCP 与 Agent Client Protocol
+- race 并行修复：多个 agent 各自项目副本中产出补丁，以测试退出码验证
+- 沙箱模式限制写入项目、临时目录与构建缓存，并保护 ~/.ssh 等敏感路径
+- 脚本/CI 可用 ask --json 与 --max-cost/--max-steps/--max-time 控制运行
+- 自带与 Codex、Claude Code、OpenCode 等的启动时间与内存基准数据
 
 ## 适用场景
 
-- 在终端里让 agent 读代码、改文件、跑命令完成开发任务
-- 为 staged diff 生成提交信息或 pull request 描述
-- 用管道把 git diff 等输出交给 agent 分析风险
+- 在终端里对失败测试并行尝试多种修复并审阅补丁
+- 把修复流程接入 CI 脚本并限制成本与步数
+- 通过 MCP/ACP 把 agent 接入编辑器与外部工具链
 
 ## 场景标签
 
-`编码 Agent` `AI 写作` · 领域:编码与开发
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L3: typ0 is a coding agent for your terminal. It reads your project, edits files, runs commands and checks its work, in 
-> L21: The first start shows whose models you can use: the Vercel AI Gateway, OpenAI, Anthropic, Google, xAI, DeepSeek, Mi
+> L3:  An open-source terminal coding agent under 300 KB.
+> L4:  Try several fixes in parallel and review the first patch that passes your tests.
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `0e26a342d416` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `79d1446ddc6c` · [字段定义](../../DATASET.md)*

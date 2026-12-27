@@ -2,9 +2,9 @@
 
 ⭐ 34 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/townsendmerino/ken) · [官网](https://goinfer.dev) · 个人维护
 
-**为编码 agent 提供本地混合代码检索的单二进制 MCP 服务器**
+**为编码 agent 提供本地混合代码搜索的 MCP 服务器**
 
-用纯 Go 实现的本地代码搜索引擎：BM25 词法检索与进程内 16M 参数 Model2Vec 语义嵌入经 RRF 融合，附代码感知重排与类型检查的 Go 引用解析，以单个静态二进制分发，兼容 semble 的 MCP 工具协议（search / find_related）。模型约 60 MB，首次运行自动下载，未装模型时回退 BM25-only 模式。检索在 CPU 本地运行，无需 API key、GPU、Python 或向量数据库，另支持索引 SQL schema 与 Postgres/SQLite/MySQL/MariaDB 内省。
+ken 是一个用纯 Go 实现的本地代码搜索引擎，以单个静态二进制发布，内嵌 16M 参数的 Model2Vec 模型，结合 BM25 词法检索与语义嵌入并做 RRF 融合与代码感知重排。它以 MCP 服务器（ken-mcp）形式接入 Claude Code、Cursor、VS Code、Codex、OpenCode 等客户端，提供 search、find_related 及多个 Go 类型查询工具；支持索引 SQL 文件与 Postgres/SQLite/MySQL/MariaDB 的库表结构。检索在本地 CPU 运行，无需 API key、GPU 或向量数据库；无模型时回退 BM25-only 模式。支持 Homebrew、Scoop、go install 与预编译二进制安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- BM25 + Model2Vec 语义嵌入 + RRF 融合的混合检索，默认模式召回率约 97%
-- 单静态二进制、纯 Go、无 cgo，本地 CPU 运行且支持离线
-- 通过 MCP（stdio 或 Streamable HTTP）向 agent 提供 9+ 工具，含 5 个类型检查的 Go 工具
-- 支持 .gitignore/.kenignore 过滤、watch 模式增量索引及数据库 schema 联合索引
+- 混合 BM25 + Model2Vec 嵌入 + RRF 融合 + 代码感知重排，本地 CPU 运行
+- 以 MCP 服务器（stdio/Streamable HTTP）接入多种编码 agent 客户端
+- 提供 9 个结构化/git 感知工具与 5 个类型检查的 Go 查询工具
+- 支持索引数据库 schema（.sql 文件与 Postgres/SQLite/MySQL/MariaDB 实体内省）
 
 ## 适用场景
 
-- 给 Claude Code / Cursor 等编码 agent 接入本地代码检索工具
-- 在无外网环境中为代码库提供语义+词法搜索
-- 让 agent 一次检索同时命中代码、SQL 与表结构
-- 替代 grep+Read 的 token 消耗方式定位相关代码块
+- 让编码 agent 在本地仓库中做自然语言与符号代码搜索
+- agent 回答代码问题时同时命中函数、SQL 与表结构定义
+- 作为 semble 的替换接入已有 MCP agent 配置
+- 团队共享的集中式远程代码检索服务（HTTP 模式 + 令牌鉴权）
 
 ## 场景标签
 
-`语义搜索` · 领域:知识与检索
+`RAG` `语义搜索` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L3: ken is code search built for coding agents: a pure-Go, single-binary engine that runs a 16M-parameter Model2Vec mode
 > L72: `ken-mcp` speaks JSON-RPC over stdio and serves the same two core tools (`search`, `find_related`) semble does, wit
-> L125: ## Tools
+> L16: ken is a Go port of semble: BM25 lexical + Model2Vec semantic embeddings + RRF fusion + a code-aware reranker, with
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `de2a13feb0f5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `529305224f28` · [字段定义](../../DATASET.md)*

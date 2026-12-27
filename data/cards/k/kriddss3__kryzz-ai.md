@@ -2,9 +2,9 @@
 
 ⭐ 20 · Kotlin · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kriddss3/kryzz-ai) · [官网](https://github.com/kriddss3/kryzz-ai/releases/latest) · 个人维护
 
-**自带 API key 的本地优先 Android AI 工作区应用**
+**自带 API key 的 Android 本地优先 AI 工作台应用**
 
-面向 Android 用户的私有 AI 工作区应用（APK 发行，Android 9+），提供聊天、多步工具执行的 Agent 运行、语音对话、图像/视频生成、可复用图片搜索与定时运行的个性化 bot 八个功能模块。用户自备 API key（OpenRouter 必需，MiniMax/Parallel/Fish Audio 可选），key 经 Android Keystore 加密存储于设备；会话、记忆、文件存于本地 Room/DataStore，无遥测与账号。模型在云端运行，手机不跑模型。
+面向 Android 用户的 AI 客户端应用：对话、语音、多步 agent 运行（Run）、图像/视频生成（Make）、可复用图搜索（Find）、定时机器人（Crew）等八个模块。不内置任何模型，模型在用户选择的托管 API 处运行；对话、记忆、文件与 API key 全部存于本机（Room/DataStore），key 经 Android Keystore 加密且不可导出，无遥测与分析。MIT 协议，以 GitHub Release APK 分发（Android 9+），需自备 OpenRouter key。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 八个模块：Talk 对话、Run 多步工具工作流、Voice 语音、Make 图像生成、Find 图片搜索、Crew 定时 bot 等
-- BYOK：自备 API key，AES-GCM 加密存于 Android Keystore，不外发遥测
-- 生成 DOCX/XLSX/PDF/SQLite/PPTX 等文件输出
-- MIT 开源，780 个单元测试，APK 经 GitHub Release 分发
+- 八个模块：Talk/Run/Voice/Make/Find/Crew/Inkwell/Tune
+- 生成 DOCX/XLSX/PDF/SQLite/代码 ZIP 等真实文件
+- agent 模式带每次运行费用上限（默认 $0.25）
+- key 加密存储、无遥测，数据留存本机
 
 ## 适用场景
 
-- 在手机上用自己的 API key 与多个模型对话
-- 让 Agent 完成搜索、取网页、生成文档的多步任务并控制单次成本
-- 不希望对话数据上传到第三方服务器的移动端 AI 使用
+- 用自己的 API key 在手机上进行多模态对话与语音交互
+- 让 agent 自动完成搜索、研究与文档/表格生成
+- 在无遥测的本地环境中管理定时任务机器人
 
 ## 场景标签
 
-`AI 助手` `聊天机器人` `语音 Agent` `图像生成` · 领域:对话与助手
+`AI 助手` `聊天机器人` `语音 Agent` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L5: **A private AI workspace for Android: chat, autonomous runs, voice, images, free-to-reuse image search and personal 
-> L124: **Does it run models on my phone?** No. Kryzz is a client for hosted model APIs. "Local-first" means your conversa
-> L35: - **Your keys, your data.** You bring the API keys. They are stored encrypted under a non-exportable Android Keysto
+> L130: **Does it run models on my phone?** No. Kryzz is a client for hosted model APIs. "Local-first" means your conversa
+> L65: - **Run.** Bounded tool workflows, deep research, wide web search, content creation, reusable local skills, and gen
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `3734e205d4cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0b0c71958a78` · [字段定义](../../DATASET.md)*

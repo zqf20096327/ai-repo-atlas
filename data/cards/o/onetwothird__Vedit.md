@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/onetwothird/Vedit) · [官网](https://vedit-website-nu.vercel.app/) · 个人维护
 
-**面向内容创作者的开源 AI 视频剪辑工具**
+**开源 AI 视频剪辑工具：原始素材进，带字幕成片出**
 
-将口播原始素材自动处理为成片：删除静音、口头语与废条（词级精确切割）、添加逐词动画字幕、人脸感知的多比例导出、响度归一化、生成缩略图与 YouTube 章节。提供三种运行形态：桌面应用 Vedit Studio、命令行工具、Claude Code 技能。所有剪辑以 JSON 格式的 edit decision list 存储，可版本控制。支持照片+脚本生成配音短剧的故事模式，配音可选 edge-tts 免费语音或 OpenAI/ElevenLabs 付费语音。
+面向内容创作者的自动化视频剪辑工具，以三种形态运行：Windows 桌面应用 Vedit Studio、命令行工具、Claude Code skill。核心机制：转录语音后自动剪除停顿与填充词、从长视频中挑选 20-90 秒高光片段、生成逐词动画字幕，支持约 100 种语言与多平台导出预设。每次剪辑存储为 JSON 格式的编辑决策列表（edl.json），可审查、可版本控制。语音高光需转录功能，游戏高光可离线运行无需 AI key。依赖 Python 3.10+ 与 FFmpeg，NVIDIA GPU 为可选加速。
 
 ## 筛选速览
 
@@ -13,34 +13,34 @@
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
-| 模型依赖 | locked-api |  |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 词级精确的智能切割：去除静音、填充词与废条
-- 剪辑以 JSON 格式 EDL 存储，可复查、重复与版本控制
-- Claude Code 读取逐词转录与视频帧做编辑决策并渲染成片
-- 故事模式：照片加脚本生成多角色配音字幕视频
+- 自动剪除停顿、填充词与废条，并给出挑选理由的高光检测
+- 逐词动画字幕与 .srt 导出，覆盖 RTL、CJK、泰文等约 100 种语言
+- 编辑以 JSON 编辑决策列表存储，人和 AI 均可修改
+- 多格式同源导出（16:9/9:16/1:1/4:5）与人脸感知裁剪
 
 ## 适用场景
 
-- 把长口播录像一键剪成 YouTube/Shorts/TikTok 各平台成片
-- 批量处理整个文件夹的原始录像并导出多比例版本
-- 用照片和脚本生成带配音与字幕的知识类短 Reels
-- 通过对话描述剪辑意图，让 Claude 完成剪辑与渲染
+- 把播客、演讲、直播录像自动剪成 Shorts/TikTok/Reels 短视频
+- 为长视频批量生成字幕并修正错词
+- 从游戏录像中离线提取精彩瞬间集锦
+- 用照片加脚本生成带多角色配音的故事视频
 
 ## 场景标签
 
-`语音合成` · 领域:内容生成
+`图像视频处理` `视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **An open-source AI video editor for content creators. Raw footage in, finished video out.**
-> L30: - **A Claude Code skill.** Claude reads the word-level transcript, looks at frames from the video, and makes editor
-> L41: - **Smart cuts.** Removes dead air, filler words (*um*, *uh*) and flubbed takes, keeping the final take. Cuts are w
+> L30: - **A desktop app, Vedit Studio.** Choose what you are making (nine ways to start), import a long video, pick the b
+> L32: - **A Claude Code skill.** Claude reads the word-level transcript, looks at frames from the video, and makes editor
+> L43: - **Speech highlights.** Finds the 20 to 90 second moments worth posting in a talk, podcast, webinar or sermon, wit
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 high · 依据 README sha `17482afa6801` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3813849454c9` · [字段定义](../../DATASET.md)*

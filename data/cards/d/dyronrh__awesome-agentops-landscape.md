@@ -2,9 +2,9 @@
 
 ⭐ 25 · Python · 推送 2026-12-26 · [GitHub](https://github.com/dyronrh/awesome-agentops-landscape) · [官网](https://github.com/dyronrh/awesome-agentops-landscape) · 个人维护
 
-**AgentOps 工具策展清单：观测/评估/护栏/成本监控选型**
+**LLM Agent 运维工具策展清单：可观测、评估、成本监控选型**
 
-以清单形式收录 2026 年 AgentOps（LLM agent 运维）相关工具，覆盖开源工具约 54 项与付费/SaaS 工具约 32 项，附各工具的 star 数、每日更新的 star 历史、定价信息与 8 项核心能力（追踪、监控、评估、提示词管理、成本跟踪、护栏、反馈、多 agent）的特征基准表。内容包含 AgentOps 概念界定、与 LLMOps 的对比框架及 OpenTelemetry 技术基础说明，由 GitHub Actions 自动化更新，另提供每周工具与架构动态栏目。
+以 awesome-list 形式维护的 AgentOps 工具目录，覆盖 AI agent 的可观测性、追踪、评估、成本监控与护栏。内容分开源工具与付费 SaaS 两张表，附 star 数（每日经 GitHub Actions 更新）、定价与 8 项核心能力（追踪/监控/评估/提示词管理/成本追踪/护栏/反馈/多智能体）的功能基准矩阵，并给出基于 OpenTelemetry 的概念阐释与架构参考。每周更新新增工具与生产经验，由 GitHub Actions 自动化生成。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 开源与 SaaS 工具双清单，含 star 数与定价
-- 8 项核心能力的逐工具特征基准矩阵
-- 基于 OpenTelemetry gen_ai.* 语义约定的概念框架
-- GitHub Actions + GitHub API 每日自动更新 star 数据
+- 收录 50+ 开源 AgentOps 工具及 star 数，每日更新
+- 30+ 付费/SaaS 工具及定价信息
+- 8 项核心能力逐工具打勾的功能基准矩阵
+- 含 OpenTelemetry trace/span 架构与 AgentOps 概念阐释
 
 ## 适用场景
 
-- 为 LLM agent 生产环境选型观测与评估工具
-- 按能力矩阵比较各 AgentOps 平台的功能覆盖
-- 跟踪 AgentOps 领域新增工具与架构实践
+- 为 agent 项目选型可观测性或评估平台
+- 对比开源与 SaaS AgentOps 工具的功能覆盖
+- 了解 AgentOps 领域的工具版图与趋势
 
 ## 场景标签
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `9d698a80d1dd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9f0eb49f0ace` · [字段定义](../../DATASET.md)*

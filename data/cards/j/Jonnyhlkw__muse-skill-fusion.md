@@ -2,15 +2,15 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-12 · [GitHub](https://github.com/Jonnyhlkw/muse-skill-fusion) · 个人维护 · 中文 README
 
-**把多个开源工具合并升级为一个更强 Agent 技能的方法论**
+**为 agent 技能升级设卡的方法论：严格更好才替换，否则回滚**
 
-面向 AI Agent 的技能工程方法：按挖、审、装、测、合、升、记账七步，把多个开源工具合并为一个技能。关键机制包括包装不替换（旧工具本体不动）、隔离运行、接口契约、合并前后的能力/回归/对比三测验收，以及用满 5 次、改进 2 次才升级为独立技能的记账门槛。仓库提供 SKILL.md、合并记录/证据/记账模板与三个真实案例，MIT 许可，以方法与案例形式分发，不含可执行安装程序。
+以 SKILL.md 形式交付的技能/工具合并升级方法论与配套脚本：八步流水线（盘点、找现有方案、双门审计、隔离安装测试、包裹合并、三段验收、棘轮 keep/rollback、台账观察）加 15 个机器门（symbols/contract/diff-test/fuzz/sprt 等），每步决策带可复现证据；脚本为纯 Python 标准库实现。README 附合成实验与真实合并回放数据，并明确列出局限（差分测试不能证明旧版正确、风险评分为规则式等）。面向维护 agent 技能库的开发者。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 七步流水线：挖→审→装→测→合→升→记账
-- 三测验收：能力测、回归测、合并前后对比测
-- 包装不替换+隔离运行+接口契约的防覆盖机制
-- 附 SKILL.md、模板与三个真实合并案例
+- 15 个机器门 + 回滚演练 + 合并后观察窗口
+- merge_gate.py 纯标准库、零依赖、静态门 1 秒内完成
+- 预注册验收标准模板，先固定判据再测试
+- 17 条失败模式库与真实合并案例
 
 ## 适用场景
 
-- Agent 技能越装越多、入口分散时做合并整理
-- 合并多个工具前做安全审计与隔离实测
-- 为技能合并留下可回滚的证据与记账记录
+- agent 技能库升级时防止能力回退
+- 多人协作合并技能补丁时的机器验收
+- 需要可复现证据的 keep/rollback 决策
 
 ## 场景标签
 
-`提示工程` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L11: `muse-skill-fusion` 是一套面向 AI Agent 的技能工程方法。它处理一个常见问题：工具装得越来越多，但能力彼此重叠、入口分散、短板没人补；单个工具看起来很强，真到长任务里就掉链子。
-> L16: 挖 → 审 → 装 → 测 → 合 → 升 → 记账
+> L5: A merge-upgrade gate for AI agent skills and tools: a new tool first faces the old version head-to-head in isolation
+> L19: Bailian's answer: an eight-step pipeline (inventory → find existing solutions → dual-gate audit → isolated install 
+> L59: 1. Put `SKILL.md` in your agent's skill directory, or have your agent follow the pipeline in it.
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 high · 依据 README sha `116c67678316` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ecb6a2bd3dae` · [字段定义](../../DATASET.md)*

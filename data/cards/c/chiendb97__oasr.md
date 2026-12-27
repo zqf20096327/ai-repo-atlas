@@ -2,15 +2,15 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/chiendb97/oasr) · [官网](https://chiendb97.github.io/oasr/) · 个人维护
 
-**自托管 ASR 推理服务引擎：一个服务跑多种语音识别模型**
+**自托管 ASR 推理服务引擎：在 NVIDIA GPU 上运行多架构语音识别模型**
 
-面向 NVIDIA GPU 的开源语音识别推理与服务引擎，支持加载 Whisper、WeNet Conformer、icefall Zipformer/RNN-T、NVIDIA Nemotron、FunASR Paraformer、Qwen2-Audio 七种架构的已发布 checkpoint，无需导出转换；提供 OpenAI 兼容 HTTP API、WebSocket 与 gRPC 流式接口，内置 CUDA/CUTLASS 自定义内核（首次使用 JIT 编译）、动态 batching、W8A8 int8/fp8 量化。要求 Linux x86_64、SM75+ GPU、CUDA 13 工具链。面向需要自部署语音转写 API 的开发者。
+面向 NVIDIA GPU 的开源语音识别推理与服务引擎，支持以单一引擎加载 Whisper、WeNet Conformer、icefall Zipformer/RNN-T、NVIDIA Nemotron、FunASR Paraformer 与 Qwen2-Audio 检查点，覆盖 CTC、RNN-T、AED、CIF、speech-LLM 五类解码，支持离线与流式两种模式。通过 OpenAI 兼容 HTTP API、WebSocket 与 gRPC 对外服务，内置自定义 CUDA/CUTLASS 内核、动态批处理与 int8/fp8 量化。首次使用时 JIT 编译内核，要求 Linux x86_64、SM75+ GPU 与 CUDA 13 工具链。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `self-host` | docker 或自建部署 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 七种架构、五类解码家族（CTC/RNN-T/AED/NAR/speech-LLM）单引擎运行
-- OpenAI 兼容 /v1/audio/transcriptions，官方 openai SDK 改 base-URL 即用
-- WebSocket/SSE/gRPC 双向流式识别，动态 batching 与 paged KV cache
-- W8A8 int8/fp8 量化与 SmoothQuant 校准（oasr quantize）
+- 单一引擎运行七种架构的 ASR 模型检查点，无需 ONNX/TensorRT 转换
+- OpenAI 兼容 API（/v1/audio/transcriptions）兼容官方 openai SDK 与 curl
+- WebSocket/SSE/gRPC 实时流式识别，支持词级时间戳与置信度
+- 自定义 CUDA/CUTLASS 内核、CUDA-graph、paged KV cache 与 W8A8 int8/fp8 量化
 
 ## 适用场景
 
-- 自托管一套 OpenAI 兼容的语音转写 API
-- 实时流式字幕或会议转写
-- 在本地 GPU 上跑 FunASR/icefall/WeNet 的 checkpoint 而不改造导出
+- 自托管语音转文字服务，替换现有 OpenAI 转录 API 的调用方
+- 长音频离线批量转写并输出 SRT/VTT 字幕与词级时间戳
+- 实时流式字幕或语音交互场景的并发流识别
+- 在单机或多 GPU 上部署量化后的 ASR 服务以降低单位音频小时成本
 
 ## 场景标签
 
@@ -39,7 +40,7 @@
 
 > L17: **OASR** (Open Automatic Speech Recognition) is an open-source inference and serving engine for
 > L20: streaming, from one engine built on custom CUDA/CUTLASS kernels, and serves them through an
-> L25: - **A self-hosted, OpenAI-compatible speech-to-text API.** Clients of `/v1/audio/transcriptions`,
+> L21: **OpenAI-compatible** HTTP API, a realtime WebSocket and gRPC.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `5fc7c0622e81` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `60df839eee2e` · [字段定义](../../DATASET.md)*

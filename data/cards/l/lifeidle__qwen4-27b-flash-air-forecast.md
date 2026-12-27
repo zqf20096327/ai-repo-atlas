@@ -1,10 +1,10 @@
 # lifeidle/qwen4-27b-flash-air-forecast
 
-⭐ 50 · Python · 推送 2026-12-26 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护
+⭐ 50 · Python · 推送 2026-12-26 · [GitHub](https://github.com/lifeidle/qwen4-27b-flash-air-forecast) · [官网](https://lifeidle.github.io/qwen4-27b-flash-air-forecast/) · 个人维护 · 中文 README
 
-**未发布 Qwen4 27B/Flash/Air 档位的发布线索与本地部署追踪账本**
+**追踪未发布 Qwen4-27B/Flash/Air 线索与本地部署数据的双语档案**
 
-面向关注 Qwen4 未发布档位的本地部署用户的追踪页：按证据分级（🟢 一方/🟡 线索/🔴 传言/⚫ 空白）汇总公开线索、新闻时间线、家族站位与规格预期，不做数值外推；维护本地部署账本（显存/量化/吞吐实测）与基准交接，并给出 HF/ModelScope/百炼等官方渠道的观察清单，权重落地后切换为实测结果。以 GitHub Pages 站点与仓库形式提供，含 AI 交接指南与证据日志。
+以站点/仓库形式追踪未发布的 Qwen4-27B、Flash、Air 三个层级的公开线索：按时间线汇总新闻、按证据分级（一手/线索/传闻/空白）标注每条信息，记录预期规格、家族定位、开源同档替代模型与本地部署账本（VRAM/量化/速度实测存档），并给出权重发布后的监控源清单。声明不对未发布层级做数字外推，权重落地后切换为实测结果。面向关注本地部署与量化运行的开发者。
 
 ## 筛选速览
 
@@ -14,32 +14,32 @@
 | 许可风险 | `none` | — |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `gpu-8g` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 按 🟢🟡🔴⚫ 四级证据分级整理发布线索，未发布档位不做数值外推
-- 本地部署账本：RTX 5090 Laptop 24GB+63.4GB RAM 上的量化实测记录
-- 开放模型对标页：Muse Glimmer 1.5-30B / Mistral 5 Nano 95B 等替跑模型
-- 官方渠道观察清单（HF/ModelScope/百炼/Qwen Code/博客）与误报警示
+- 按 🟢/🟡/🔴/⚫ 四级标注每条信息的证据来源
+- 汇总新闻时间线、预期规格、家族定位与部署账本
+- 追踪开源同档替代模型（Muse Glimmer 1.5-30B / Mistral 5 Nano 95B 等）
+- 列出权重发布的监控源（HF/ModelScope/官方博客等）
 
 ## 适用场景
 
-- 等 Qwen4 Flash/27B 权重发布时第一时间获取官方渠道动态
-- 规划 24GB 显存下运行大 MoE 模型的量化与部署方案
-- 在权重未落地前用开放模型做同档位本地替跑对比
+- 等 Qwen4 Flash 权重发布时第一时间获知模型 ID 与许可
+- 在模型落地前了解 24GB VRAM 下的量化部署参考数据
+- 跟踪 Qwen4 生态开源衍生模型与同档替代选择
 
 ## 场景标签
 
- · 领域:LLM 生态/信息追踪
+ · 领域:LLM 生态/信息聚合
 
 ## 证据(README 行号)
 
 > L3: > Tracking the latest public leads on the unreleased **Qwen4-27B / Flash / Air** tiers · switches to measured result
 > L14: > Both repos' `archive/` trees are preserved: Flash / Air at the repo root, 27B under `qwen4-27b/archive/`. Evidenc
-> L107: ## 🎯 Watch sources (real IDs and weights only appear here)
+> L106: ## 🎯 Watch sources (real IDs and weights only appear here)
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `3077cc931d20` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `46088a4e49a7` · [字段定义](../../DATASET.md)*

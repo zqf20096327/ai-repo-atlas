@@ -2,9 +2,9 @@
 
 ⭐ 41 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/yuhxuiao/agy-acp-gateway) · 个人维护 · 中文 README
 
-**把 Google AI Pro/Ultra 订阅转为 Anthropic/OpenAI/Gemini 标准 API 的 Go 网关**
+**把 Google AI 订阅转成 Anthropic/OpenAI/Gemini API 的 Go 网关**
 
-单二进制 Go 网关，监听 :18890（AI API）与 :18891（Web 控制台），将未修改的官方 agy ACP 与 Google AI Ultra 第三方 OAuth 两条隔离通道转换成标准 Anthropic、OpenAI、Gemini API，供 Claude Code、Codex CLI、Cursor、Cline、Pi、OpenCode 等客户端按原工作流使用订阅额度。提供多账号池与配额调度（quota-balanced/round-robin 等）、代理与出口 IP 去重、工具调用经临时 MCP 桥驻留续接、三级管家请求治理与本地快速路径。控制台 UI 标签目前为中文。
+单二进制 Go 网关，监听 :18890 提供 Anthropic、OpenAI、Gemini 三种标准 API，后端为官方 agy ACP 与 pi-ultra OAuth 两条隔离通道，让 Claude Code、Codex、Cursor 等编码客户端使用 Google AI Pro/Ultra 订阅额度。带 :18891 多账号 Web 控制台，支持账号池调度、代理区域校验、配额遥测、短请求三级治理与空闲 worker 休眠。提供 Docker Compose 与主机直跑两种部署方式，控制台界面标签为中文。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单二进制 Go 实现，内嵌管理 UI，静态编译支持 amd64/arm64 的 Linux 与 macOS
-- 双隔离上游通道：官方未修改 agy ACP 与 pi-ultra OAuth，凭据/代理/工作池分离
-- 多账号池配额调度与按账号代理绑定，429/503 流前恢复
-- Anthropic/OpenAI/Gemini 三种标准 API 端点兼容主流编码客户端
+- 单二进制暴露 Anthropic/OpenAI/Gemini 三种标准 API（:18890）
+- 多账号池与 quota-balanced/round-robin 等调度策略，含出口 IP 校验
+- 默认运行未修改的官方 agy 二进制（AGY_UNPATCHED_OFFICIAL=true）
+- 三级短请求治理：本地快路径/外部上游卸载/热会话串行
 
 ## 适用场景
 
-- 让 Claude Code/Codex/Cursor 等客户端走自己的 Google AI 订阅额度
-- 在同一台服务器上管理多个 Google 账号并按配额调度
-- 本地或 Linux 服务器自托管统一 API 网关
+- 让 Claude Code/Codex 等 CLI 走 Google AI 订阅额度而非按 API 计费
+- 在 Web 控制台管理多个 Google AI Ultra 账号与配额
+- 在 Linux 服务器上自托管统一 API 网关给多个编码客户端使用
 
 ## 场景标签
 
@@ -37,6 +37,7 @@
 
 ## 证据(README 行号)
 
+> L1: agy-acp-gateway: Single-binary Go gateway for Google Antigravity CLI (agy) ACP and Google AI Ultra third-party OAuth
 > L4:  One single-binary Go gateway exposing standard Anthropic , OpenAI , and Google Gemini APIs backed by two isolated o
 > L28: Most coding agents lock you into either a single IDE or raw API billing. `agy-acp-gateway` runs on your laptop or L
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `b10fc881081e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `a830753a41fe` · [字段定义](../../DATASET.md)*

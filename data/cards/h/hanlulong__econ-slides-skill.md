@@ -2,9 +2,9 @@
 
 ⭐ 41 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/econ-slides-skill) · [官网](https://openecon.ai) · 个人维护
 
-**为经济学者将论文转为带计时讲稿的 Beamer 演示文稿**
+**把经济学论文转成 Beamer 演讲幻灯与计时讲稿的 Agent Skill**
 
-面向 Claude Code 与 Codex 的 Agent Skill：读取经济学论文（PDF/LaTeX 源），按 15–90 分钟总时长生成会议、求职报告与评议人（discussant）三类 Beamer 幻灯及逐帧计时讲稿。机制包括：大纲前对论断与数字做出处核对（supported/conflicted 等分类）、compile_deck.py 编译并运行 BibTeX/Biber、check_deck.py 与 check_script.py 检查溢出、引用缺失与计时，输出前对每页 PDF 做视觉检查。需 Python 3.10+、PyMuPDF 及含 XeLaTeX 的 TeX 发行版。
+econ-slides 是面向 Claude Code 与 Codex 的 Agent Skill 插件：输入经济学论文 PDF 与演讲时长，生成 Beamer 幻灯（.tex/.pdf）、可打印的计时讲稿与讨论人（discussant）幻灯；也可编辑已有 deck、调整时长与场合。机制上通过 round.py 编译、check_deck.py 检查编译后 PDF（缺字、溢出、坏引用等 9 类阻断项），并让 agent 按页面图像逐页复核。依赖 Python 3.10+、XeLaTeX 发行版，可选 PyMuPDF。不生成 PowerPoint/Keynote 格式，PDF 无无障碍标签。
 
 ## 筛选速览
 
@@ -12,7 +12,7 @@
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 论文→幻灯+逐帧计时讲稿，按 15–90 分钟场合重排论证单元
-- 论断与数字出处台账：每条标题映射到表格与页码
-- 编译+几何测量+逐页视觉检查的验证闭环
-- 支持修改既有 deck 与切换 3 个内置主题或任意 stock Beamer 主题
+- 论文到演讲：几分钟到 90 分钟时长，先给标题与幻灯清单再起草
+- 检查编译后 PDF：9 类阻断项（compile-error、edge-overflow 等）与多轮自查
+- 计时讲稿按幻灯点击推进，附常见问题应答
+- 保留被删幻灯与旧版本目录，改动以提案形式暂存
 
 ## 适用场景
 
-- 把实证论文做成 30 分钟会议报告并预留 Q&A 时间
-- 为研讨会或求职报告准备 20 分钟讲稿
-- 作为评议人快速准备带具体建议的评论 slides
-- 在现有机构模板风格上追加附录与讨论页
+- 为学术会议准备 20-30 分钟的论文报告幻灯
+- 求职市场演讲（job-market talk）的初稿生成与压缩改版
+- 做讨论人时快速生成对他人论文的评论幻灯
+- 在 Overleaf 上继续编辑生成的 deck
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+`科研工具` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L17: `econ-slides` is an Agent Skill for Claude Code and Codex. AI-generated slides
-> L55: 2. **Claim and number provenance.** Before outlining, the skill checks prose
-> L68: 5. **A real verification loop.** `compile_deck.py` compiles, runs BibTeX or
+> L17: `econ-slides` is an Agent Skill for Claude Code and Codex. It turns a paper into
+> L26: - **Paper to talk.** Give it the paper and the length, from a few minutes to a
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-08 · 置信度 mid · 依据 README sha `d31f6577a3ea` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ba424ddaec6b` · [字段定义](../../DATASET.md)*

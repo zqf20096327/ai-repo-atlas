@@ -2,9 +2,9 @@
 
 ⭐ 19 · Swift · MIT · 推送 2026-12-25 · [GitHub](https://github.com/ailenshen/apple-notes-mcp) · 个人维护 · 中文 README
 
-**让 Claude 直接读写 Apple Notes 的 MCP 服务器**
+**让 Claude 读取和编辑 Apple Notes 的 MCP 服务器**
 
-在 macOS 上运行的 MCP 服务器，通过 Notes 自身的数据框架与编辑对象，让 Claude 等 MCP 客户端以 Apple Notes 原生格式读写笔记：支持标题、清单、表格、高亮等样式，附件可读，写回时只改动差异部分并请求 iCloud 同步；写入前有冲突检测与备份。需 macOS 26+、Node.js 24+，通过 npx 安装并授予磁盘访问与自动化权限。附件不可增删、文件夹不可移动等为已知限制。
+一个运行在 macOS 上的 MCP 服务器，通过 stdio 与 Claude Code、Claude Desktop 或 claude.ai 等客户端连接，使 AI 能够读取、搜索、创建和编辑 Apple Notes。提供 10 个工具，覆盖文件夹概览、全文检索、Markdown 读写、附件查看（图片/扫描/PDF/视频）、笔记移动、文件夹管理与导出为 zip。写入时只改动差异部分以保留原生格式（标题、清单、表格、高亮等），写入前检测冲突并拒绝覆盖、每次修改前自动备份。需要 macOS 26+ 与 Node.js 24+，需授予完全磁盘访问与 Notes 自动化权限。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 保留 Apple Notes 原生格式的差异式编辑
-- 10 个工具覆盖搜索、读写、移动、文件夹管理与导出
-- 写入前冲突检测与每次变更前备份
-- 附件（图片/扫描/PDF/视频）读取
+- 10 个 MCP 工具覆盖笔记的搜索、读取、创建、编辑、移动、导出
+- 写入仅改动差异部分，保留 Apple Notes 原生格式与 Markdown 无法表达的样式
+- 编辑冲突检测：笔记被改动后拒绝写入，修改前自动备份
+- 通过 stdio 通信，可经 HTTP 桥接供 claude.ai 远程使用
 
 ## 适用场景
 
-- 用对话整理、勾选和补充我的购物清单与会议笔记
-- 把 Apple Notes 里的内容变成 AI 可用的数据源
-- 批量导出文件夹归档或为笔记生成一行描述
+- 用自然语言让 AI 查询、整理和归档我的 Apple Notes
+- 让 AI 在会议笔记里追加内容或勾选购物清单
+- 把整个文件夹的笔记连同附件导出备份到磁盘
+- 让 AI 描述笔记里的图片和收据扫描件
 
 ## 场景标签
 
@@ -39,6 +40,7 @@
 
 > L7: apple-notes-mcp MCP server
 > L13: **Requires:** macOS 26 (Tahoe) or later, Node.js 24+, and Claude Code, Claude Desktop (including Cowork and Code se
+> L93: The server talks over stdio. To use it from claude.ai, put it behind a bridge that forwards HTTP requests to stdio,
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-31 · 置信度 high · 依据 README sha `1367f8b63823` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1a28ebda49f` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/itsthecsguy/makase) · [官网](https://huggingface.co/thecsguy/makase-GGUF) · 个人维护
 
-**为 Omarchy 桌面提供本地模型驱动的自然语言配置修改**
+**给 Omarchy 用户：输入自然语言即可安全更改桌面设置**
 
-Rust 编写的 Omarchy 插件：按下快捷键输入自然语言请求，内置 64 MB GGUF 模型在 CPU 上本地运行，将其映射到 62 条 omarchy 命令、214 个菜单项与 61 项设置的白名单动作，应用前先展示计划并需 Enter 确认，支持 undo。模型解码受白名单语法约束，二进制无网络代码。要求 Omarchy 4.5+、x86-64 AVX2 或 64 位 ARM。版本 0.5.0，作者自述处于早期阶段。
+面向 Omarchy 桌面（4.5+）的自然语言配置工具：按快捷键输入请求，本地内嵌的 64 MB 模型将其映射为 62 条 omarchy 命令、214 个菜单项与 61 项设置的动作，模型解码受允许清单语法约束、不生成 shell 命令，应用前展示计划并需确认，支持 undo 与 /themes 等无需模型的斜杠命令。以 omarchy 插件安装，模型从 Hugging Face 下载并校验 SHA-256；要求 x86-64 AVX2 或 64 位 ARM 的 CPU。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@ Rust 编写的 Omarchy 插件：按下快捷键输入自然语言请求，内置
 
 ## 能力要点
 
-- 64 MB 本地模型嵌入二进制，请求不出机器
-- 62 命令/214 菜单项/61 设置的白名单加语法约束解码
-- 计划确认制、undo 回滚与二次 Enter 保护敏感操作
-- 斜杠命令（/themes、/undo 等）无需模型即可列出与切换
+- 64 MB 本地模型内嵌于 Rust 二进制，请求不离开本机
+- 模型解码受允许清单语法约束，二进制二次校验并以参数列表执行命令
+- 计划需 Enter 确认，风险操作二次确认，支持 undo
+- 斜杠命令（/themes、/undo 等）无需模型即可使用
 
 ## 适用场景
 
-- 用自然语言调整 Omarchy 主题、栏位、间隙等桌面设置
-- 不记快捷键时快速改键绑定或开关蓝牙/夜间模式
-- 在终端中以 makase ask/apply/undo 脚本化修改配置
+- 用一句话切换主题、字体、调整栏位置等桌面设置
+- 修改键绑定、蓝牙、音量等设置时先看计划再确认
+- 通过 undo 撤销上一次桌面更改
 
 ## 场景标签
 
- · 领域:Linux 桌面工具/本地 LLM 应用
+ · 领域:Linux 桌面工具
 
 ## 证据(README 行号)
 
 > L3:  Press a key, type what you want changed on your Omarchy desktop, press Enter.
 > L21: A 64 MB model runs on your CPU, inside the `makase` binary. Your requests never leave the machine. The model can on
+> L84: - The model never writes a shell command. It decodes under a grammar built from the allowlist, so a reply outside t
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `26f5caf84965` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e0f27aacfeb7` · [字段定义](../../DATASET.md)*

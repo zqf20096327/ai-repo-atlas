@@ -2,9 +2,9 @@
 
 ⭐ 20 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MikkoParkkola/nab) · [官网](https://crates.io/crates/nab) · 个人维护
 
-**给 LLM agent 用的省 token 网页抓取与本地音视频转写工具**
+**给 LLM/Agent 用的本地 URL 抓取与音视频转写工具**
 
-单一 Rust 二进制，三条主线：将任意 URL 抓取为干净 markdown（带真实浏览器 cookie、1Password 自动登录、passkey、指纹伪装、HTTP/3），本地运行多语言 ASR/说话人分离与 OCR（Parakeet TDT v3、可选 Qwen3-ASR、Apple Vision），并监视 URL 变更推送通知。默认开启提示注入防御（Secure Ingestion 与 YARA-X 签名守卫）。通过 CLI、MCP server（12 工具）与 Claude Code 插件交付，一切本地运行、默认无 API key；两个防御守卫为 Enterprise Edition 模块，商业使用需商业许可。
+单一 Rust 二进制，提供三类能力：将任意 URL 抓取为精简 markdown（含浏览器 cookie 注入、1Password 自动登录、指纹伪装）、本地多语言 ASR 转写与说话人分离（Parakeet TDT v3/Qwen3-ASR/whisper 等可选后端）、URL 变更监视推送。默认无云端、无 API key，输出按 LLM 上下文窗口裁剪，默认开启提示注入检测与 YARA-X 签名脱敏。以 CLI、MCP 服务器（12 工具）与 Claude Code 插件三种形态提供。安全防护模块为 Enterprise Edition，商业使用需商业许可。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- URL → 干净 markdown 抓取，含浏览器 cookie 注入、passkey 与指纹伪装
-- 本地 ASR/说话人分离与 OCR，无云端、默认无 API key，输出按 token 预算塑形
-- 默认开启提示注入检测与 YARA-X 签名脱敏
-- MCP server 与 Claude Code 插件，多客户端自动安装
+- 任意 URL 转为 token 精简的 markdown，支持查询聚焦抽取与 token 预算
+- 设备端多语言 ASR + 说话人分离（25 种欧洲语言，可选 Qwen3-ASR 处理 zh/ja/ko/vi）
+- 默认开启的提示注入防护（Secure Ingestion + YARA-X 签名）
+- URL 变更监视：条件 GET、变更检测、自适应退避，经 MCP resources 订阅
 
 ## 适用场景
 
-- 让 AI agent 以更少 token 抓取并研究网页内容
-- 本地转写音视频并区分说话人
-- 监视网页或类 RSS 更新并接收通知
-- 访问需登录的内部面板或付费研究页面
+- 让 Agent/Claude Code 读取网页、文档、RSS 而不塞满上下文窗口
+- 本地转写带多人对话的音视频并标注说话人
+- 订阅页面变化并在内容更新时收到推送
+- 带登录态抓取内部看板或需付费墙的资料
 
 ## 场景标签
 
-`网页抓取` `语音识别` `OCR` · 领域:效率与自动化
+`语音识别` `网页抓取` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L14: Token-optimized web fetcher + multilingual ASR + URL watcher. MCP 2025-11-25 and 2026-07-28 (partial: a call that d
-> L18: nab is a single Rust binary that does three things very well: it **fetches** any URL as clean markdown (with your r
-> L58: |`nab-mcp`|MCP 2025-11-25 and 2026-07-28 server. stdio + Streamable HTTP. 12 tools, 4 prompts, 2+N resources, struc
+> L14: Give nab a URL and it gives back the content as structured text that an LLM can easily read: web pages, documents, 
+> L20: nab is a single Rust binary that does three things very well: it **fetches** any URL as clean markdown (with your r
+> L60: |`nab-mcp`|MCP 2025-11-25 and 2026-07-28 server. stdio + Streamable HTTP. 12 tools, 4 prompts, 2+N resources, struc
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `2dc1252f799e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `06e075b8d346` · [字段定义](../../DATASET.md)*

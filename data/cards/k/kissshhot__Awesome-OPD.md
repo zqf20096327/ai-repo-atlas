@@ -2,9 +2,9 @@
 
 ⭐ 27 · Python · 推送 2026-12-26 · [GitHub](https://github.com/kissshhot/Awesome-OPD) · 个人维护 · 中文 README
 
-**LLM 在策略蒸馏（OPD）论文策展清单：114 篇、双语摘要**
+**LLM 在策略蒸馏（OPD/OPSD）论文策展清单（148 篇，双语摘要）**
 
-面向 LLM 后训练研究的策展论文清单，聚焦在策略蒸馏与自蒸馏：学生策略生成轨迹、教师在其上提供学习信号，以缓解离线模仿的训练–推理分布失配。收录 114 篇论文，按白盒/黑盒、PI 自蒸馏、OPD×RL 混合、CoT、多模态、智能体、工业多教师等方向组织；每条含 arXiv 来源、首次提交日期、经核验版本及中英双语机制摘要，并附来源审计标注（A/M）。清单声明不比较互不兼容评测的分数，核验不等于复现实验。
+围绕 on-policy distillation 与 on-policy self-distillation 的阅读清单：学生轨迹+教师反馈机制为收录主线，按白盒/黑盒、PI 自蒸馏、OPD×RL 混合、CoT、多模态、Agent/具身、工业多教师等方向组织，共收录 148 篇论文与 46 个方法条目。每条附 arXiv 提交日期、源链接与核验版本记录（A/M 状态），提供英中双语摘要，并保留原目录的章节结构与排序；附术语范围说明与来源审计记录。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 114 篇 OPD/OPSD 论文，8 个方向分类组织
-- 每条含 arXiv 来源、首次提交日期与中英双语机制摘要
-- A/M 来源审计标注记录核验到摘要或方法章节的程度
-- 明确严格 OPD 判定标准（学生采样 + 教师反馈）并在摘要中说明边界
+- 148 篇论文按 10 个方向索引组织，含 OPD-RL 混合与工业多教师类别
+- 每条目记录 arXiv 首次提交日期、核验版本与 A/M 审计状态
+- 英中双语摘要传递相同机制与范围说明
+- 保留原目录章节、层级与条目顺序，并标注不满足严格 OPD 判据的条目
 
 ## 适用场景
 
-- 调研 LLM 在策略蒸馏方法与方向的科研人员按方向检索论文
-- 通过双语摘要快速了解各方法机制与适用边界
-- 跟踪 OPD 与 RL、智能体、多模态结合的最新工作
+- 查找 on-policy distillation 方向的论文与分类脉络
+- 了解 OPD×RL 混合与工业多教师蒸馏的研究进展
+- 检索多模态与 Agent 场景下的蒸馏方法
 
 ## 场景标签
 
-`精选清单` `科研工具` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
+> L1: # Awesome On-Policy Distillation (OPD)
 > L3: A curated reading list on **on-policy distillation**, **on-policy self-distillation**, and related post-training res
-> L5: **114 papers** · **Source review: 2026-10-10** · **English and Chinese paper summaries**
+> L148: |**PID** PI-based OPSD · Agent OPD|2026-02-04|Transfers training-only privileged information to an unprivileged po
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `fc71d9a9673d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4689d207133c` · [字段定义](../../DATASET.md)*

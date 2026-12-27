@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Anbeeld/PUI) · [官网](https://anbeeld.com/projects/pui) · 个人维护
 
-**给 Pi 编码 agent harness 加装桌面/浏览器 UI 的一键组装层**
+**给 Pi 编码 agent 装上桌面/Web 工作区界面的一键组装层**
 
-PUI 是一个安装与组装脚本层，将 Pi coding agent harness 与其生态中的开源组件组合为 Windows、macOS 桌面应用或浏览器/PWA 形态的 AI 工作区。功能包括子代理并行任务、/goal 目标模式、免 API key 的网页搜索、Playwright 浏览器自动化、后台命令任务、多订阅账号切换与用量查看等。PUI 自身不含常驻服务，不维护 Pi 分支，通过 stack.json 固定组件版本并做补丁校验与回滚。需自备 Node.js、Git、Chrome 等前置依赖。
+PUI 是围绕 Pi coding agent 的安装与组装层：一条命令在 Windows/macOS/Linux 上安装并固定版本组合 Pi 运行时、本地 Web 服务器与桌面应用（或浏览器/PWA 形态），额外提供子代理并行、/goal 目标模式、免 API key 的网页搜索、Playwright 浏览器自动化、后台任务、多 OAuth 账号切换与用量查看。自身不驻留服务、不维护 Pi 分支，通过版本锚定的补丁与哈希校验管理配置，更新失败可回滚。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ PUI 是一个安装与组装脚本层，将 Pi coding agent harness 与其生态
 
 ## 能力要点
 
-- 一键脚本安装，本地构建桌面应用或以浏览器/PWA 运行
-- 子代理并行（Explore/Research/Worker）与 /goal 会话目标模式
-- 免 API key 的匿名网页搜索与 Playwright 无头 Chrome 自动化
-- 固定版本组合，更新失败自动回滚到上一认证版本
+- 一键安装并固定版本组合 10 个上游开源组件，支持 Desktop/Web/PWA 三种形态
+- Explorer/Worker 子代理并行执行读写分离的后台任务
+- 免 API key 的匿名 Exa/DuckDuckGo 搜索与 Playwright 无头 Chrome 自动化
+- 更新前等待会话空闲、失败自动回滚，卸载保留用户数据
 
 ## 适用场景
 
-- 为 Pi coding agent 提供桌面或浏览器界面
-- 在编码会话中并行委派代码探查与资料检索任务
-- 为会话设定目标并让模型自查证据后判定完成
-- 在多个订阅账号间切换并查看各提供商用量与限额
+- 为 Pi 编码 agent 配置桌面应用或浏览器界面
+- 在本地并行派发只读探查与文件编辑等后台子任务
+- 为编码会话设定目标并由模型自动核验完成状态
 
 ## 场景标签
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `19a50a99ce01` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9b6d3c86ee3b` · [字段定义](../../DATASET.md)*

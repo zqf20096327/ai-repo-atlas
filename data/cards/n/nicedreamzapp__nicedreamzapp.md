@@ -2,9 +2,9 @@
 
 ⭐ 32 · Swift · 推送 2026-12-26 · [GitHub](https://github.com/nicedreamzapp/nicedreamzapp) · [官网](https://github.com/nicedreamzapp) · 个人维护
 
-**个人本地 AI 项目集：Apple Silicon 上离线运行 AI 的开源工具与应用**
+**个人开发者主页：面向本地/端侧 AI 的开源工具与应用集合**
 
-开发者 Matt Macosko 的个人主页 README，汇集其开源项目：本地运行 AI 编码工具（Claude Code Local、claude-failover、Moonstone 等）、Apple Silicon 模型运行时（nemotron-omni-mlx、lfm-tool-calls）、iPhone/Android 离线视觉应用 RealTime AI Cam（识别 601 类物体、OCR、LiDAR 测距、场景描述），以及游戏与教育类 App。附自动更新的下载统计，作者声明开放工作机会。
+这是开发者 Matt Macosko 的个人主页 README，汇总其开源仓库与发布应用：包括在 Mac/Linux/Windows 本地运行模型的 Claude Code 相关工具（本地回退、故障切换、会话管理、本地 agent 排行榜）、Apple Silicon 上的 MLX 模型运行时、浏览器 agent，以及 RealTime AI Cam 等 5 款离线运行的 iOS/Android 应用（物体识别 601 类、文字读取、LiDAR 测距、场景描述）。附自动更新的下载与评分统计表，并声明正在寻找端侧/本地 AI 方向的工作。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Claude Code Local：达到云端限额后切换到本地模型继续编码，3,700+ stars
-- nemotron-omni-mlx：为 NVIDIA Nemotron Omni 编写的 Mac 运行时，23/23 parity 测试
-- RealTime AI Cam 离线识别 601 类物体并读文本、测深度
-- 5 款 App 上架 App Store 与 Google Play，累计 3,629 次下载
+- Claude Code Local 等工具支持在本地模型上继续编码会话
+- RealTime AI Cam 离线识别 601 类物体、读取文字并用 LiDAR 测距
+- 为 NVIDIA Nemotron Omni 编写了 Mac (MLX) 运行时并通过 23/23 对齐测试
+- 应用下载与评分数据表随销售报告自动更新
 
 ## 适用场景
 
-- 在本地 Mac 上运行 AI 编码助手而不依赖云端
-- iPhone 上离线使用摄像头实时识别与翻译
-- 在无网络环境下让机器人或 App 运行本地模型
+- 在达到 Claude 用量上限后切换到本地模型继续工作
+- 在 iPhone/Android 上离线运行实时视觉识别与场景描述
+- 在无网络环境下使用离线相机辅助与儿童学习应用
 
 ## 场景标签
 
@@ -38,6 +38,7 @@
 ## 证据(README 行号)
 
 > L21: **Run AI on your own machine**
+> L23: 🧠 **Claude Code Local** · ⭐ ** 3,700+ stars, 661 forks **. Hit your Claude limit? Type exit and keep coding on a mo
 > L36: **Models on Apple Silicon**
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `6210c4514940` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `6b5aaa11b952` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 37 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/charlesjones-dev/ai-agent-plugins) · [官网](https://charlesjones.dev) · 个人维护
 
-**面向 Claude Code 等 AI 编码代理的插件集：审计、git 与发布检查**
+**面向 Claude Code 等编程 agent 的插件集：git 工作流与代码审计**
 
-一组运行在 Claude Code 内的插件（README 内文称 18 个，描述称 13 个），通过斜杠命令为开发流程补充能力：代码安全/性能/可访问性/合规审计、git 工作流（初始化、预检、提交推送 PR）、提示词改写、技术债检查、SEO/AEO/GEO 检索审计等。其中 12 个插件同时兼容 Codex 与 Cursor，遵循 Agent Plugins 1.0 格式。插件仅读取代码并输出报告，不直接修改源码；部分插件依赖 Claude Code 专属机制（子代理、CLAUDE.md、状态栏）。安装通过各宿主的插件市场命令或 skills CLI 完成。
+一套 18 个 Claude Code 插件，覆盖提示词改写、git 工作流（.gitignore 生成、preflight 检查、commit/PR）、代码审计（可访问性、安全、性能、合规、技术债）、发布检查与团队知识库等；其中 12 个同时运行在 Codex 和 Cursor。每个插件以斜杠命令形式提供，可按需单独安装；Claude Code 专属插件依赖 subagents、CLAUDE.md、状态栏等平台特性，部分还依赖对应的 MCP 服务器（如 Azure DevOps、Playwright）。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 安全审计支持三档深度、多次独立检查、SARIF/JSON/Markdown 报告与跨运行追踪
-- git 工作流命令覆盖 .gitignore 生成、typecheck/lint/测试预检与 commit-push-PR
-- 审计类命令接受参数以支持无人值守定时运行
-- 12 个插件同时兼容 Codex 与 Cursor，遵循 Agent Plugins 1.0 标准
+- 18 个插件以斜杠命令提供，按需安装；12 个兼容 Codex 与 Cursor
+- 安全审计提供三级深度、多独立遍历与 Markdown/JSON/SARIF 报告
+- 审计技能接受参数化设置，支持定时或无人值守运行
+- 遵循 Agent Plugins 1.0 格式，其他支持该标准的 agent 可加载
 
 ## 适用场景
 
-- 在提交前用一条命令跑安全与类型预检
-- 定期无人值守执行代码审计并生成报告
-- 把团队知识库以 Claude Code 规则形式放进 git
-- 审计开源依赖许可并生成 NOTICE/ATTRIBUTION 文件
+- 在 Claude Code 里一键完成 commit、push 与 PR 创建前检查
+- 对代码库做安全/性能/可访问性/合规审计并生成报告
+- 把团队规范沉淀为按文件自动加载的知识库规则
+- 用 skills.sh CLI 把技能复制进支持 Agent Skills 格式的 agent
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7: Plugins for prompt writing, git and project workflows, code audits and release checks. All 18 run in Claude Code, an
-> L92: The plugins that run in Codex and Cursor follow the Agent Plugins 1.0 format, with a `plugin.json` at the root of e
+> L36: The Claude Code-only plugins depend on Claude Code subagents, settings files, rules, the status line, CLAUDE.md or 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a19c00746a1b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d332a5a3b6be` · [字段定义](../../DATASET.md)*

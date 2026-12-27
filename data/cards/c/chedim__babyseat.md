@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/chedim/babyseat) · 个人维护
 
-**模型可编程的图结构记忆聊天系统，提供浏览器对话界面**
+**图结构记忆驱动的本地 AI 聊天座席，可接入 Home Assistant**
 
-以 Rust 程序 cliffvm 为核心的本地聊天应用：模型通过四个实体工具读写图结构记忆，记忆存于单个 SQLite 文件，用 c1f 语言编写的包构成界面与数据。默认后端为本地 Ollama，也支持任意 OpenAI 兼容端点；仅监听 127.0.0.1，路由需签名 token。提供 pip、安装脚本、Docker、二进制与源码五种安装方式。不支持 Windows；0.7 Python 版本已退役。
+babyseat 是一个以图数据库为记忆层的本地聊天程序：对话知识以实体形式存于一个图字段中，模型通过 entity_query/read/write/create/update/delete 与 run_cliff 四类工具读写该字段，并用自维护的 banner 在轮次间延续上下文而无需重放历史。核心为 Rust 编写的 cliffvm 程序加单个 SQLite 文件，默认后端是本地 Ollama，也支持任意 OpenAI 兼容端点与 claude CLI 开发者模式；提供 HACS 集成使其成为 Home Assistant 的 Assist 对话代理。当前无 Windows 构建，0.7 Python 版已退役。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型通过 entity_query/write/create 等工具读写图记忆
-- 默认本地 Ollama 后端，兼容任意 OpenAI 端点
-- 单个 SQLite 文件存储全部记忆，监听 127.0.0.1 且需签名 token
-- pip/installer/Docker/二进制/源码五种安装途径
+- 记忆以实体图组织，模型用四类字段工具读写并可加载/替换自身 pack
+- 默认本地 Ollama 后端，亦支持 OpenAI 兼容端点与 claude CLI 开发者模式
+- HACS 集成使其成为 Home Assistant Assist 对话代理
+- 本地严格鉴权：仅监听 127.0.0.1，每条路由需签名 token
 
 ## 适用场景
 
-- 本地运行一个带持久图记忆的聊天助手
-- 让模型通过工具管理文件、HTTP、SQL 等实体
-- 多座位/多程序通过共享图或 graphlink-bridge 互联
+- 在浏览器里与一个长期记住我的文件与工作上下文的聊天助手对话
+- 让 Home Assistant 的语音助手由这个座席来回答
+- 将本地模型接入聊天并让模型自主管理记忆结构
 
 ## 场景标签
 
@@ -38,7 +38,8 @@
 ## 证据(README 行号)
 
 > L6: babyseat is an AI seat whose memory is a graph the model itself programs. You talk to one chat; the model answers th
-> L29: - **Your choice of model.** (Released 0.7.63; on `main` — not yet in a release — the reactor, not the seat, runs th
+> L26: - **The model works on the field, not on a prompt.** Field tools only: `entity_query`, `entity_read`, `entity_write
+> L29: - **Home Assistant.** A HACS integration runs the seat inside Home Assistant (or connects to one you run), makes it
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `81037076be89` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `7a4559c059d0` · [字段定义](../../DATASET.md)*

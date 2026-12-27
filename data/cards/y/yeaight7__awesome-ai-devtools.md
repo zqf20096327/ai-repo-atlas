@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-22 · [GitHub](https://github.com/yeaight7/awesome-ai-devtools) · 个人维护
 
-**AI 开发工具生态地图：收录 412 个工具的结构化目录**
+**AI 开发者工具生态的开源目录地图**
 
-以结构化元数据维护的 AI 开发工具目录，收录 412 个工具（323 个已审阅、89 个草稿），按 19 个类别组织，覆盖编码 agent、IDE 助手、MCP 工具、评测、可观测性、安全与自托管 AI 开发栈。提供对比矩阵（含 OSS/本地/自托管/CLI/IDE/MCP 维度标注）与按意图浏览的入口。目录声明不做排名、不做发布炒作，数据可排序、可复核。
+收录 418 个 AI 开发工具的结构化目录，分 19 个活跃类目，其中 328 个已过审、90 个草稿。条目以结构化元数据组织，覆盖编码 agent、IDE 助手、MCP 工具、评测与可观测性、安全及自托管 AI 开发栈；提供按意图浏览的分组、前 50 工具的对比矩阵（OSS/本地/自托管/CLI/IDE/MCP 维度）及完整矩阵文档，声明不做排名与推广。
 
 ## 筛选速览
 
@@ -20,17 +20,15 @@
 
 ## 能力要点
 
-- 收录 412 个 AI 开发工具，323 个已完成审阅，分 19 个活跃类别
-- 对比矩阵标注每个工具的 OSS/本地/自托管/CLI/IDE/MCP 支持情况
-- 按用户意图分类浏览：构建、扩展、运维 agent、本地运行、仓库自动化
-- 结构化元数据驱动，支持排序与验证
+- 收录 418 个工具，328 个已过审，19 个活跃类目
+- 前 50 工具对比矩阵含 OSS/Local/Self-hosted/CLI/IDE/MCP 维度
+- 按意图分组：构建/扩展/运维 agent、本地与自托管、仓库自动化
 
 ## 适用场景
 
-- 查找适合自己工作流的编码 agent 或 IDE 助手
-- 对比自托管 AI 开发栈的部署与功能形态
-- 了解 MCP 服务器与 agent 技能包生态的覆盖范围
-- 为团队选型 agent 可观测性与评测工具
+- 为团队选型编码 agent 或 IDE 助手时浏览对比
+- 查找可自托管的 AI 开发栈与本地 LLM 工具
+- 了解 MCP 服务器、技能包等 agent 生态的覆盖范围
 
 ## 场景标签
 
@@ -39,7 +37,7 @@
 ## 证据(README 行号)
 
 > L5:  The open-source map of the AI developer tooling ecosystem.
-> L9:  <code>412 tools</code> <code>323 reviewed</code> <code>89 draft</code> <code>19 active reviewed shelves</code>
+> L7:  Window-shop coding agents, IDE assistants, MCP tooling, evals, observability, security, and self-hosted AI dev stac
 > L13: AI developer tooling changes quickly. This directory keeps entries in structured metadata so the public view can st
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `67d4fd0c0da1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `932372709b03` · [字段定义](../../DATASET.md)*

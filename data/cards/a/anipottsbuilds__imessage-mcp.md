@@ -2,9 +2,9 @@
 
 ⭐ 37 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/anipottsbuilds/imessage-mcp) · [官网](https://npmjs.com/package/imessage-mcp) · 个人维护
 
-**让 Claude/Cursor 等 MCP 客户端搜索和读取 iMessage 历史的本地服务器**
+**让 MCP 客户端搜索读取 Mac iMessage 历史的只读服务器**
 
-一个运行在 macOS 本地的只读 MCP 服务器，通过 chat.db 提供 iMessage/SMS/MMS/RCS 消息的搜索、会话读取、附件查看、变更同步与统计分析（消息量、回复时长）等 8 个工具。支持三级隐私模式（full/redacted/aggregate），需授予宿主应用完全磁盘访问权限；无账号、无云服务、无需编译，唯一网络请求为可选的 npm 版本检查。通过 npx 安装，或以 .mcpb 包装入 Claude Desktop。
+一个运行在本机 macOS 上的 MCP 服务器，通过只读方式打开 Messages 数据库，向 Claude、Codex、Cursor、VS Code 等 MCP 客户端暴露消息搜索、会话读取、附件查看、变更同步、通讯统计等 8 个工具。支持 iMessage/SMS/MMS/RCS，保留编辑、撤回、回应与已读回执；提供三级隐私模式、加密搜索缓存与 HTTP 传输选项。安装要求 macOS 14+ 与 Node.js 24，需为目标客户端授予完全磁盘访问权限。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 8 个只读 MCP 工具：搜索、会话读取、附件查看、增量同步、通讯分析、联系人解析等
-- 三级隐私模式（full/redacted/aggregate），附件去除位置与相机元数据
-- 搜索索引在本机构建，SQLite checkpoint 可用时加密缓存
-- 提供 catch_up/draft_reply/recall 等三个 prompt 与两个 Skills 工作流
+- 8 个只读 MCP 工具：搜索、会话读取、附件、同步、通讯分析、联系人解析等
+- 支持 iMessage/SMS/MMS/RCS 及编辑、撤回、回应、已读回执
+- 三级隐私模式（full/redacted/aggregate）与本地加密搜索缓存
+- 提供 catch_up/draft_reply/recall 三个预设 prompt 与两个 Skills 工作流
 
 ## 适用场景
 
-- 让 Claude Code 帮我回顾和总结最近的短信往来
-- 在 Cursor/VS Code 中用自然语言查找某条消息
-- 统计与某人的消息量和回复速度
+- 让 AI 客户端帮我回顾和检索 iMessage 聊天记录
+- 统计某人的回复速度和聊天活跃度
+- 以脱敏模式把消息内容交给客户端，限制可见范围
 
 ## 场景标签
 
- · 领域:AI 生态/本地数据接入
+ · 领域:消息数据接入/MCP 工具
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `af39a6fbc9ac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `49cbf92d02b8` · [字段定义](../../DATASET.md)*

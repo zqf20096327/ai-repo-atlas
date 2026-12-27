@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ayeshamumtaz1057/AI-Business-analytics-studio) · [官网](https://ai-business-analytics-studio-nevsltyu5qtzhgcrzhxzak.streamlit.app/) · 个人维护
 
-**给业务用户上传数据即得 AI 洞察仪表盘与报告的分析平台**
+**上传业务数据即得仪表盘、AI 洞察、预测与报告的分析平台**
 
-基于 Streamlit 构建的业务数据分析应用：上传 CSV/Excel/JSON/ZIP/SQLite/SQL 数据后，提供数据画像、清洗、转换、KPI 仪表盘、14 种图表、预测（四模型）、异常检测、RFM 客户分群与产品分析，并生成 PDF/Excel/CSV/PowerPoint 报告。AI 部分通过 Gemini 生成洞察摘要与自然语言问答（生成 pandas 表达式经沙箱执行）；无 API key 时回退到内置离线规则引擎，全部模块仍可运行。
+基于 Streamlit 的业务数据分析平台：上传 CSV/Excel/JSON/SQL 数据后自动完成剖析、清洗、转换，生成九项 KPI 仪表盘、14 类图表、7–365 期预测（含回测精度与置信带）、多方法异常检测、RFM 客户分层，并可导出 PDF/Excel/PowerPoint 报告。AI 部分调用 Gemini 生成洞察摘要与自然语言问答（生成单个经安全筛选的 pandas 表达式），无 API key 时切换到本地规则引擎的离线分析师模式，仅聚合摘要而非原始行发送外部。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 列名零硬编码：正则+dtype 评分自动识别列语义角色
-- Gemini 驱动洞察报告与自然语言问答，沙箱限制表达式执行范围
-- 无 API key 时确定性离线分析引擎接管全部 AI 功能
-- 面向高管报告的 PDF/Excel/PPT 多格式生成
+- 语义角色自动映射列名，适配任意表头命名的业务数据
+- 四种预测模型带回测 MAE/MAPE 与 95% 置信带
+- 无 Gemini key 时以本地规则引擎提供全部功能的离线分析师模式
+- 自然语言问答经禁止模式正则与沙箱化执行
 
 ## 适用场景
 
-- 上传销售数据快速生成 KPI 仪表盘与增长趋势
-- 用自然语言提问并获得基于实际数据的回答
-- 对客户做 RFM 分群、CLV 估算与流失风险识别
-- 一键产出可直接呈报的 PDF/PPT 分析报告
+- 把电商/财务表格数据一键变成 KPI 仪表盘和可汇报的 PDF 报告
+- 用自然语言问销售数据中的具体问题
+- 对收入时间序列做预测和异常监测
+- 对客户做 RFM 分层与流失风险评估
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L128: |**AI**|Google Gemini|`gemini-2.0-flash` by default, with a deterministic offline fallback|
-> L219: Question ──► Gemini writes ONE pandas expression
-> L230: Without an API key, a deterministic rule engine takes over. It writes the same eight report sections
+> L3: ### Upload your business data. Get a dashboard, AI insights, forecasts and board-ready reports in minutes.
+> L75:  ✨ AI Insights Executive summary, key trends, best and worst products, sales opportunities, business risks, custome
+> L208: The app builds a compact **data brief** — KPIs, monthly revenue, top categories, regions, products,
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d5e8e130d774` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `558ba2d728df` · [字段定义](../../DATASET.md)*

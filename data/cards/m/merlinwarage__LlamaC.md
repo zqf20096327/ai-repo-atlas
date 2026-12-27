@@ -2,9 +2,9 @@
 
 ⭐ 21 · C · MIT · 推送 2026-12-25 · [GitHub](https://github.com/merlinwarage/LlamaC) · [官网](https://merlinw.org) · 个人维护
 
-**Windows 本地 LLM 聊天客户端，纯 C 单文件便携 exe**
+**Windows 本地 LLM 纯 C 聊天客户端，免安装免运行时**
 
-用纯 C 编写的 Windows 10/11 本地模型聊天应用，单个约 4MB 的便携 exe，无安装器、无运行时依赖。为 llama.cpp 的 llama-server 设计，同时支持 Ollama 与 OpenAI 兼容云 API（OpenAI/Gemini/Claude/OpenRouter 等）。功能覆盖流式回答、多格式文件拖放附件、回复内图表绘制、文件读写与命令执行的工具调用（变更前需确认并备份）、MCP 与 Agent Skills、辅助 agent、长期记忆与文件夹文档检索，并针对小型本地模型提供上下文自动管理与工具集控制。
+LlamaC 是用纯 C 编写的 Windows 10/11 本地 AI 聊天应用，以单个便携 exe 分发，无安装器、无运行时依赖、约 4 MB 内存占用。为 llama.cpp 的 llama-server 设计，同时支持 Ollama、Strata 与 OpenAI 兼容云 API（OpenAI/Gemini/Claude/OpenRouter 等）。功能覆盖流式对话、附件与图表渲染、Agent 文件操作与命令执行（变更需确认）、MCP 与 Agent Skills、长期记忆、本地文档检索及面向小模型的上下文管理。token 着色、KV 缓存等部分功能仅在 llama.cpp 后端可用。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 单文件便携 exe，零依赖，内存约 4MB
-- 工具调用含读写文件、执行命令、diff 预览与逐次确认/备份
-- 支持 MCP servers、Agent Skills 与辅助 agent（review/check/research）
-- 针对小型本地模型：上下文自动压缩仪表、按任务分组的工具集
+- 单文件便携 exe，无依赖，约 4 MB 内存
+- 支持 llama.cpp/Ollama/Strata 与 OpenAI 兼容云 API 后端
+- Agent 工具：文件读写、命令执行、MCP、子 agent 与自检
+- 本地文档检索（RAG），扫描 PDF 用 Windows 内置 OCR 读取
 
 ## 适用场景
 
-- 在 Windows 上连接 llama-server 本地运行模型聊天
-- 让模型在指定文件夹内读改代码并先确认每处变更
-- 通过 OpenAI 兼容接口接入多家云端模型并在一个客户端切换
+- 在本机用 llama-server 或 Ollama 跑模型做日常对话
+- 让模型在指定文件夹内读改文件、运行命令的 agent 任务
+- 任意程序中用热键呼出面板翻译/摘要/回答选中文本
+- 接入 OpenAI/Gemini/Claude 等云 API 聊天，含敏感信息发送前检查
 
 ## 场景标签
 
-`聊天机器人` `编码 Agent` · 领域:编码与开发
+`聊天机器人` `编码 Agent` `RAG` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **A small, fast Windows chat app for local AI models, written in pure C.**
 > L5: LlamaC is one portable `.exe`: no installer, no runtime, no built-in browser, and about 4 MB of memory. It is made f
-> L34: - The model can read, search, edit and create files in a folder you choose, and run commands. Every change asks you
+> L71: 2. Start `llama-server`. Add `--jinja` so the model can use tools:
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `a53e21e8ba32` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `82eb5b918fd2` · [字段定义](../../DATASET.md)*

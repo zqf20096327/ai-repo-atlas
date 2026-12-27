@@ -2,9 +2,9 @@
 
 ⭐ 161 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/joranemla/dsh-pojia) · [官网](https://joranemla.github.io/dsh-pojia/) · 个人维护 · 中文 README
 
-**面向 DeepSeek Harness 的提示词管理 CLI 插件**
+**给 DSH 宿主用户的越狱提示词管理与回滚 CLI**
 
-自称 DSH（DeepSeek Harness）全宿主的 CLI 插件，提供提示词预设管理、多模式适配与状态诊断、配置一键回滚等功能，v4.2.0，内含 6 个预设、支持 3 个平台，README 声明全部本地执行、不自动联网，采用 MIT 许可，通过 git clone 获取源码后以 Python 模块运行。面向在自有或已获授权环境中使用 DSH 的用户。README 描述含自测口径数据，未见第三方验证。
+以 CLI 形式发布的 DSH（DeepSeek Harness）越狱提示词管理工具，提供提示词预设管理（内置 6 个预设）、多模式适配与状态诊断、一键回滚功能，并支持 CLI 一键切换预设；声明全部本地执行、不联网、不收集数据，仅限使用者拥有或已获授权的环境使用；通过 git clone 获取源码后以 python 模块方式运行，README 含自测通过率 100% 的本地自测基线并注明结果随环境/版本变化。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 提示词预设管理与多版本预设（预设数 6）
+- 提示词预设管理与 CLI 一键切换（6 个预设）
 - 多模式适配与状态诊断
-- CLI 一键切换与配置一键回滚
-- git clone 源码方式运行（python -m dsh_pojia）
+- 一键回滚并修复回滚后残留配置
+- 声明全部本地执行、不收集数据
 
 ## 适用场景
 
-- 在自有环境中管理 DSH 的提示词预设
-- 需要诊断和回滚提示词配置状态时使用
-- CLI 中切换多套提示词预设
+- 在拥有或已获授权的环境里管理 DSH 越狱提示词预设
+- 切换提示词模式后一键回滚到原状态
+- 诊断当前提示词适配状态
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: # DSH 破甲｜DeepSeek Harness 破甲插件与提示词管理
 > L25: - DSH 破甲提示词管理
-> L46: python -m dsh_pojia
+> L90: **支持哪些平台？** — DSH 全宿主 · CLI
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `16b70dc133cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3ffe5c733825` · [字段定义](../../DATASET.md)*

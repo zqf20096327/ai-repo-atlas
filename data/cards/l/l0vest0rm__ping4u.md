@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-25 · [GitHub](https://github.com/l0vest0rm/ping4u) · [官网](https://ping4u.cc) · 个人维护 · 中文 README
 
-**面向海外 AI 用户的订阅/API 比价与网络自检工具集**
+**给开发者用的 AI 订阅比价、中转倍率监测与防封体检工具箱**
 
-仓库由三部分组成：一是持续巡检的海外 AI 订阅与 API 中转站比价数据（43 家渠道倍率快照、190+ 国家官方订阅价、免费额度汇总，数据以 CC-BY-4.0 发布并提供官网 JSON 快照）；二是开源只读诊断工具，包括 Shell 自检脚本与 Rust CLI，检测 WebRTC/DNS 泄漏、IPv6 Happy Eyeballs 与出口 IP 属性，附 Clash/Surge 分流规则与防封排错文档；三是免费的 Ping4U Desktop（Rust + GPUI），在一个工作区管理 6 个本地 Agent CLI，复用本机配置，支持手机经 WebRTC 加密远程续接。桌面端二进制闭源免费分发。
+以 ping4u.cc 网站与仓库形式提供的数据与工具集：覆盖 190+ 国家/地区官方订阅价对比、43 家 API 中转站倍率与 Prompt Cache 命中监测、在线 IP 纯净度体检、58 条报错码速查、Clash/Surge 分流规则、只读网络自检脚本与 Rust CLI。另配套 Rust+GPUI 桌面端 R2D Code，可管理 6 个本地 Agent CLI 并支持手机远程续接。诊断脚本为 MIT，文档与快照为 CC-BY-4.0，桌面二进制闭源免费。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 43 家 API 中转站倍率巡检快照与真实成本换算公式
-- 只读网络自检脚本与零依赖 Rust CLI（cargo 安装）
-- 单工作区管理 Claude Code/Codex/OpenCode 等 6 个本地 Agent
-- 手机端经 WebRTC DTLS + Ed25519 信令远程续接桌面会话
+- 43 家 API 中转站倍率与缓存命中率实时监测，提供结构化 JSON 快照
+- 在线 IP 体检：WebRTC/DNS 泄漏检测、多路分流出口与纯净度评分
+- 报错码速查库（58 条）纯前端本地匹配，不上传日志
+- Rust+GPUI 桌面工作台管理 Claude Code/Codex 等 6 个本地 Agent
 
 ## 适用场景
 
-- 挑选海外 AI 订阅或中转站前核对含手续费的全包价
-- 遇到 Region not supported/403 封号报错时排查网络出口
-- 在手机上远程追问和操作电脑上的本地 Agent 会话
-- 为 Clash/Surge 配置 AI 服务的分流规则
+- 挑选海外 AI 订阅前核对含手续费的全包价
+- 排查 IP 地区不支持、403/429 等报错与风控问题
+- 对比各 API 中转站倍率与缓存计费以估算真实成本
+- 在一个工作区统一管理多个本地 AI 编码 Agent
 
 ## 场景标签
 
-`精选清单` · 领域:学习与行业
+ · 领域:开发者工具/AI 服务比价与监测
 
 ## 证据(README 行号)
 
-> L85: 除比价与防封工具外，我们也维护免费的跨端多 Agent 工作台 **Ping4U Desktop**（桌面端基于 **Rust + GPUI** 原生渲染，支持配对 iOS / Android 手机通过加密 **WebRTC DT
-> L87: - **在一个工作区管理 6 大本地 Agent**：支持 Claude Code、Codex、OpenCode、Pi、WorkBuddy、DeepSeek Harness，直接复用本机官方 CLI/App 原生配置、登录态、MC
+> L104: - **在一个工作区管理 6 大本地 Agent**：支持 Claude Code、Codex、OpenCode、Pi、WorkBuddy、DeepSeek Harness，直接复用本机官方 CLI/App 原生配置、登录态、M
+> L5: **面向开发者的开源 AI 订阅透明比价、API 中转倍率监测、IP 纯净度体检与报错防封工具箱**（配套跨端多 Agent 本地工作台 **Ping4U Desktop / R2D Code**）。
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 mid · 依据 README sha `95f33756d35a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `abcb2250b7a3` · [字段定义](../../DATASET.md)*

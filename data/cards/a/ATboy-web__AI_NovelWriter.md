@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ATboy-web/AI_NovelWriter) · [官网](https://github.com/ATboy-web/AI_NovelWriter/releases/latest) · 个人维护 · 中文 README
 
-**AI 长篇小说创作工坊：5 Agent 协作自动生成与管理小说**
+**面向网文作者的 AI 长篇小说生成与创作工作台**
 
-面向小说作者的桌面创作应用：Windows 单文件 EXE（另有 Android 应用、FastAPI 后端集群与 React Web 前端），通过 PlotDesigner→WorldBuilder→Writer→Reviewer→Editor 五个 Agent 协作，自动生成大纲、角色与章节，并以 18 个面板工作台精修设定、时间线、角色传记与世代传承。内置 135 类题材、世界线分支、插件与 MCP 接入。多 AI 服务适配（Ollama 本地/OpenAI 兼容/Anthropic/DeepSeek/智谱 GLM/Qwen/Kimi），带 token 归因与成本估算。限制：桌面端仅支持 Windows 10/11，需自配 AI 服务（本地 Ollama 或云端 API Key）。
+基于 AI 的长篇小说创作桌面应用：一键按「大纲→角色→章节」流程自动生成，5 个 Agent（PlotDesigner/WorldBuilder/Writer/Reviewer/Editor）协作并按需调用内置工具与 MCP 工具。提供 135 类内置题材（可自定义）、21 个面板工作台、世界线分支与世代传承、插件中心与 SKILL.md 技能库。Windows 提供单文件 EXE 免安装运行，Android 提供 APK，另有 FastAPI 后端与 React Web 前端，支持 docker-compose 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 5 Agent 协作：大纲→角色→章节全自动生成与多轮迭代修订
-- 18 面板工作台：创作素材、结构分析、世界线与世代传承等 5 分组
-- 多 AI 服务 Provider 注册表与适配器，token 归因与成本统计
-- 插件中心（AST 静态体检安全默认）与 MCP 客户端/服务端接入
+- 5 Agent 协作流水线，Writer 可调用大纲/角色/场景检测/MCP 工具
+- 135 类内置题材与 204 条创作标签，可自定义增删
+- 世界线分支与世代传承：分支为可打开的独立作品
+- 插件中心带 AST 静态体检与 Zip Slip 防护，MCP 可作客户端与服务端
 
 ## 适用场景
 
-- 让 AI 自动生成长篇小说的大纲、角色与章节并续写
-- 在面板工作台中管理世界观、角色传记与世代传承设定
-- 用本地 Ollama 离线创作并统计各服务商用量成本
+- 输入标题与核心概念自动生成整本长篇小说
+- 用面板精修设定、时间线、角色传记与世代传承
+- 导入旧书让 AI 抽取角色/世界观/时间线并逐条审阅入库
+- 接入本地 Ollama 或多家云端 API 进行创作并统计 token 成本
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L9: 基于 AI 的长篇小说创作工坊 —— **135 类内置题材（可自定义）**、**5 Agent 协作**、
-> L31: 4. 点击 **自动创作**：大纲 → 角色 → 章节全自动生成
-> L117: - **Provider 注册表 + 适配器**：Ollama（本地）/ OpenAI 兼容接口 / Anthropic / DeepSeek /
+> L38: - **5 Agent 协作**：PlotDesigner → WorldBuilder → Writer → Reviewer → Editor
+> L137: - **Provider 注册表 + 适配器**：Ollama（本地）/ OpenAI 兼容接口 / Anthropic / DeepSeek /
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-01 · 置信度 high · 依据 README sha `6f8b60ad5395` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fb4e50b908a2` · [字段定义](../../DATASET.md)*

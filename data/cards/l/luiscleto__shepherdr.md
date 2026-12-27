@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/luiscleto/shepherdr) · 个人维护
 
-**手机端网页界面：远程监控与操控本地 Herdr 中的编码 agent**
+**手机端监控与控制 Herdr 工作区和 AI agent 的 Web 界面**
 
-以 Go 编写的自托管 Web 服务，与本机 Herdr TUI 或 Herdr app 并行运行，通过私有 HTTPS 地址（如 Tailscale Serve）从手机查看 agent 状态（working/blocked/done/error）、读取并操控终端、向运行中的 agent 发送文件与快捷键。提供双向工单（agent 提问、用户答复或派任务）、文件共享（agent 调 shepherdr share）、浏览器推送通知。鉴权用 passkey，无需账号；要求本机 Herdr 0.9.0+ 且同一 OS 账户运行。
+Shepherdr 是 Herdr 的配套 Web 界面，在本地机器上运行并通过私有 HTTPS 地址供手机访问。功能包括查看 agent 状态（working/blocked/idle/done 等）、读取终端输出并发送文本或快捷键、向运行中的 agent 发送文件（shepherdr share）、双向工单（agent 请求决策或分配任务）、浏览器通知，以及基于 passkey 的免账号登录。依赖本机 Herdr 0.9.0+ 或 Herdr app，提供 Linux/macOS 预编译包、go install 与源码构建三种安装方式。
 
 ## 筛选速览
 
@@ -20,24 +20,25 @@
 
 ## 能力要点
 
-- 手机端查看 agent 状态并直接读写终端、发送按键与快捷键
-- 双向工单：agent 用 shepherdr ticket 请求决策，用户答复或派任务
-- agent 通过 shepherdr share 共享文件，支持预览与下载
-- passkey 登录与设备信任管理，默认仅监听 loopback
+- 手机端直接查看 agent 状态并读取/操控终端输出
+- Agent 可通过 shepherdr share/ticket 命令发送文件与发起工单
+- Passkey 登录、默认仅监听 loopback，支持 Tailscale Serve 私网访问
+- 为 Claude Code、Codex、Gemini 等多个 coding agent 提供快捷键与斜杠命令
 
 ## 适用场景
 
-- 离开电脑时用手机查看和推进编码 agent 的工作
-- agent 被阻塞时收到推送通知并远程答复其提问
-- 让 agent 把生成的截图或文件分享到手机上预览
+- 在手机上查看和回复家中机器上运行中的 coding agent
+- agent 遇到阻塞时通过通知打开其终端进行干预
+- 让 agent 把生成的文件（如截图）分享到手机预览下载
 
 ## 场景标签
 
- · 领域:开发者工具/agent 编排
+`编码 Agent` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L19: Shepherdr lets you check and control your local Herdr workspaces, terminals, and agents from your phone. It runs on
+> L22: - **Direct terminal control** — Read output, send text or shortcuts, and give a running agent files as local paths.
 > L23: - **Agent shortcuts** — Keys and slash commands for Claude Code, Codex, Gemini, Antigravity, Grok, oh-my-pi, and op
 
 ## 星数曲线
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `17cb98b834a7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2c8a316da902` · [字段定义](../../DATASET.md)*

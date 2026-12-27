@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · UPL-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/oracle/locus) · [官网](https://locusagents.ai/) · 组织维护
 
-**多智能体编排 SDK：每个关键动作前置准入门**
+**多智能体编排 SDK：为每个关键动作提供准入门控**
 
-Oracle 出品的 Python SDK（Python 3.11–3.14），围绕单一 Agent 类提供八种多智能体组合形态（管道、编排器、群集、交接、状态图、辩论、A2A、DeepAgent），并配套 agentic harness：工具、记忆、RAG、OpenTelemetry 可观测性、守护栏与 admit() 准入门及哈希链审计日志。一等支持 OCI Generative AI 与 Oracle Database 26ai（向量、线程、记忆、沙箱），其他模型通过 openai:/anthropic:/ollama: 等前缀切换。附带终端编码代理 Locus Code，用脚本安装。
+Oracle 开源的 Python SDK（UPL-1.0），围绕单一 `Agent` 类组织多智能体工作流：提供八种组合形态（流水线、编排者、swarm、handoff、图、辩论、A2A 等）、工具与 MCP 接入、RAG、检查点持久化、OpenTelemetry 可观测性，并在每个有副作用的动作前设置 `admit()` 准入门控与哈希链审计日志。对 OCI Generative AI 与 Oracle Database 26ai 提供内置后端，其他模型前缀可切换。另含终端编码代理 Locus Code 与本地无 key 的演示模式。要求 Python 3.11–3.14。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Oracle 出品的 Python SDK（Python 3.11–3.14），围绕单一 Agent 类提�
 
 ## 能力要点
 
-- admit() 准入门：允许/人工审批/拒绝，配哈希链审计
-- 同一 Agent 类支持八种多智能体形态
-- OCI GenAI 沙箱运行编码 harness，命令与文件编辑不落宿主机
-- 12 个向量库与 Oracle Database 26ai 原生向量/记忆集成
+- 八种多智能体形态运行同一 `Agent` 类并共享检查点后端
+- `admit()` 准入门控：允许/人工审批/拒绝，附哈希链审计日志
+- OCI Generative AI 与 Oracle Database 26ai（向量、状态、沙箱、对象存储）原生集成
+- 支持 MCP 客户端与服务端、OpenTelemetry、SSE 流式与 HTTP 部署
 
 ## 适用场景
 
-- 退款、部署等关键操作需人工审批后再执行
-- 在本地模型（Ollama/vLLM/llama.cpp）上跑无 API key 的多智能体工作流
-- 基于自有文档在 Oracle Database 26ai 上构建 RAG 代理
-- 为代理的每次模型与工具调用接入 OpenTelemetry 追踪
+- 构建需要人工审批退款、部署或权限授予的 agent 流程
+- 在 OCI 上组合多智能体：流水线、协调者、群集与 A2A 协作
+- 在 Oracle Database 26ai 上做基于自有文档的 RAG 与持久化记忆
+- 为编码 agent 提供沙箱 shell 并拦截危险命令
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Oracle 出品的 Python SDK（Python 3.11–3.14），围绕单一 Agent 类提�
 ## 证据(README 行号)
 
 > L56: - **The agentic harness.** Tools, memory, RAG,
-> L62:  orchestrator, swarm, handoff, graphs, debate, A2A, each running the same `Agent`.
+> L61: - **Eight multi-agent shapes.** Pipelines, fan-out,
 > L230: - **Model providers.** `oci:`, `openai:` and
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `a2e494a1f2b8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `548349619c99` · [字段定义](../../DATASET.md)*

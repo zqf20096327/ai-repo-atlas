@@ -2,15 +2,15 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ketle-man/comfyui-vrm-pose-editor) · 个人维护
 
-**ComfyUI 3D 姿态编辑节点：VRM/GLB/GLTF 摆姿并输出到工作流**
+**ComfyUI 的浏览器端 3D 姿势编辑节点，支持 VRM/GLB/GLTF**
 
-ComfyUI 自定义节点，基于 three.js 与 three-vrm 在浏览器中加载 VRM/GLB/GLTF 模型，通过拖拽骨骼摆姿，在关键帧时间轴上为姿态、相机、灯光制作动画，并将结果（PNG/WebM/MP4/GIF）输出到 ComfyUI 工作流。支持从图像提取人物姿态复制到 VRM（ComfyUI 原生 SAM 3D Body 节点）、自动眨眼、Spring Bone 物理、风力效果、口型同步（可接 Lemonade/VOICEVOX 语音引擎）与 LookAt 目标控制。面向使用 ComfyUI 进行 3D 角色创作的用户。
+基于 Three.js 与 three-vrm 的 ComfyUI 自定义节点：在浏览器中加载 VRM/GLB/GLTF 模型，通过拖拽骨骼摆姿势，支持关键帧时间轴编排姿势、相机与灯光动画，并将结果以 PNG 输出到工作流。提供灯光编辑器、姿势库、弹簧骨骼物理、风效、LookAt、Shape Keys 滑杆；可经 ComfyUI 原生 SAM 3D Body 节点将图像人物姿势复刻到 VRM，内置 Lip Sync（日/英文本驱动口型）并支持 VOICEVOX 或 Lemonade 生成配音音频。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,20 +20,20 @@ ComfyUI 自定义节点，基于 three.js 与 three-vrm 在浏览器中加载 VR
 
 ## 能力要点
 
-- VRM/GLB/GLTF 浏览器内骨骼拖拽编辑与关键帧时间轴（姿态/相机/灯光）
-- 图像→姿态复制（SAM 3D Body）与自动眨眼
-- Spring Bone 物理、正弦波风力效果与风向标记
-- 口型同步与 Lemonade/VOICEVOX 音频生成，输出 PNG/WebM/MP4/GIF
+- 浏览器内拖拽骨骼摆姿势，关键帧时间轴编排姿势/相机/灯光动画
+- 加载 VRM/GLB/GLTF，支持 .vrma 动画播放或采样为姿势关键帧
+- 弹簧骨骼物理与风效模拟，LookAt 视线追踪
+- 文本驱动 Lip Sync，支持 VOICEVOX/Lemonade 语音引擎
 
 ## 适用场景
 
-- 在 ComfyUI 中为 VRM 角色摆姿并输出渲染图像或动画
-- 从参考图把人物姿态复制到 3D 模型
-- 制作带灯光、相机与风力效果的 VRM 动画（WebM/MP4/GIF）
+- 为图像生成工作流摆出精确的 3D 人物姿势并输出参考图
+- 制作 VRM 角色的姿势与相机动画并导出 WebM/MP4/GIF
+- 给 VRM 模型添加口型同步与自动眨眼
 
 ## 场景标签
 
-`图像生成` `视频生成` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `26e943cbe920` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9bf5476117af` · [字段定义](../../DATASET.md)*

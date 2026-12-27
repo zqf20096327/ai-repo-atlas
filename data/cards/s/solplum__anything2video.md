@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/solplum/anything2video) · 个人维护 · 中文 README
 
-**用 AI Agent 与 Remotion 把故事、网页、PDF、代码仓库做成动画视频**
+**把故事、网页、PDF、代码仓库做成动画视频的 AI Agent 技能**
 
-命令行工具与 Agent 技能组合：将 SKILL.md 加载到支持技能的 AI Agent 后，输入一句话或附上网页、PDF、Markdown、代码仓库，由 Agent 编写脚本与 Film.tsx，用 Remotion 逐镜头编排画面与声音，导出 30 fps 横屏（1920×1080）或竖屏（1080×1920）MP4。提供 8 个视觉世界 25 种风格、旁白配音（Edge TTS/MiniMax/OpenAI/ElevenLabs）、配乐拟音、分镜审查、9 项成片检查与分段增量渲染。示范片本地试看无需 API Key；依赖 Node.js、uv、FFmpeg。
+以 Agent 技能（SKILL.md）形式交付的视频生成工具：将网页、PDF、Markdown、GitHub 仓库或本地代码目录交给 AI Agent 后，Agent 编写脚本并按风格组件用 Remotion 逐镜头编排画面与声音，经分镜审核、9 项验收检查后导出 16:9 1080p MP4 及字幕、海报、报告。提供 8 个视觉世界共 25 种风格、23 部免 API Key 的本地示范片，支持 Edge TTS/MiniMax 等配音、按情绪选曲配乐、分镜审核与改动段落增量重渲。制作新片需 Node.js、FFmpeg/ffprobe 与 uv 环境。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 23 部示范片本地试看，无需 API Key
-- 8 个视觉世界、25 种风格（含水墨国风、粒子显影、棱镜展映等）
-- 分镜审查（storyboard 审片 --approve）与 9 项成片验收检查
-- 只重渲改动段落的增量渲染
+- AI Agent 编排镜头，Remotion 导出 1920×1080 30fps MP4
+- 8 个视觉世界 25 种风格，23 部示范片免 API Key 本地试看
+- 分镜审核（storyboard + --approve）与 9 项成片验收检查
+- 支持按段落增量重渲与跨版本 SHA-256 复验
 
 ## 适用场景
 
-- 把一个故事或文档做成横屏/竖屏动画短片
-- 指定黑板等风格做科普原理讲解视频
-- 给产品演示配 AI 旁白与配乐并导出 MP4
+- 把一篇技术文档或 GitHub 仓库做成讲解动画
+- 给故事或怪谈配水墨、皮影等特定画风生成短片
+- 批量产出带配音字幕的产品演示视频
 
 ## 场景标签
 
-`视频生成` `语音合成` · 领域:内容生成
+`视频生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L3: **用代码把一个故事、一篇文档或一段产品演示做成动画。** AI Agent 写脚本，用 Remotion 逐镜头编排画面和声音，导出 30 fps 的横屏或竖屏 MP4。
-> L47: 将 SKILL.md 加载到支持技能的 AI Agent 后，可以给它一句话，也可以附上网页、PDF、Markdown、GitHub 仓库或本地代码目录。例如，指定黑板风格解释一个原理，或让 Agent 为怪谈挑选画风。
+> L3: **用代码把一个故事、一篇文档或一段产品演示做成动画。** AI Agent 写脚本，用 Remotion 逐镜头编排画面和声音，导出 16:9（1920 × 1080）30 fps 的高清 MP4。
+> L46: 将 SKILL.md 加载到支持技能的 AI Agent 后，可以给它一句话，也可以附上网页、PDF、Markdown、GitHub 仓库或本地代码目录。例如，指定黑板风格解释一个原理，或让 Agent 为怪谈挑选画风。
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `71a40dd83951` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2a9eef39e1c0` · [字段定义](../../DATASET.md)*

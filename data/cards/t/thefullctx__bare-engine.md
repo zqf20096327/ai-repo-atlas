@@ -2,9 +2,9 @@
 
 ⭐ 21 · Rust · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/thefullctx/bare-engine) · [官网](https://bareengine.dev) · 组织维护
 
-**面向 NVIDIA DGX Spark/GB10 的本地 LLM 推理引擎**
+**面向 NVIDIA DGX Spark (GB10) 的单二进制 LLM 推理引擎**
 
-BARE 是一个仅针对 NVIDIA DGX Spark（GB10 Blackwell sm_121a）的 LLM 推理引擎，提供单个 Rust 二进制（约 25 MB），不依赖 Python/PyTorch/Docker。原生 NVFP4/MXFP8 Tensor Core kernel，支持无损投机解码（DFlash2/DSpark）、多 LoRA 热切换、262K 上下文与 NVMe 前缀缓存，内置 OpenAI 与 Anthropic 兼容 API 的 HTTP/SSE 服务器，可让 Claude Code 以本地模型为后端运行。权重从 Hugging Face safetensors 直接流式加载。注意：v0.10.1 起改为非商业用途 source-available 许可。
+以单个 Rust 二进制发布的 LLM 推理引擎，专门针对 NVIDIA DGX Spark 的 GB10 芯片（Blackwell sm_121a）编写 CUDA 内核，不含 Python/PyTorch/Docker。提供 OpenAI 与 Anthropic 兼容的 HTTP API（含 tool_calls 与 vision），支持从 Hugging Face 流式加载 safetensors 权重、NVFP4/MXFP8/FP8/BF16 精度、热插拔 LoRA 适配器、无损投机解码与 262K 上下文分页 KV。仅支持清单内列出的模型架构，拒绝 llama、gemma3 等未注册架构；v0.10.1 起改为非商业用途 source-available 许可。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ BARE 是一个仅针对 NVIDIA DGX Spark（GB10 Blackwell sm_121a）的 LLM 推�
 
 ## 能力要点
 
-- 单二进制安装（约 25 MB），无 Python/PyTorch/Docker 依赖
-- OpenAI 与 Anthropic Messages API 兼容服务器，可作 Claude Code 本地后端
-- 无损投机解码（DFlash2/DSpark）与多 LoRA 热切换
-- 支持 NVFP4/MXFP8/FP8/BF16 权重格式与 262K 上下文
+- 单个约 25 MB 的 Rust 二进制，无 Python/PyTorch/Docker 依赖
+- 原生 sm_121a CUDA 内核：NVFP4/MXFP8 Tensor-Core 计算，无 cuBLAS 与通用回退
+- OpenAI 与 Anthropic Messages API 服务端，Claude Code 可作为其后端本地运行
+- 热插拔多 LoRA、无损投机解码（DFlash2/DSpark）与 NVMe prefix cache
 
 ## 适用场景
 
-- 在 DGX Spark 上本地跑推理服务，通过 OpenAI/Anthropic API 调用
-- 让 Claude Code 接本地模型后端，工具调用全离线运行
-- 在冻结 4-bit 检查点上热切换 LoRA 适配器
-- 需要长上下文（262K）本地推理的场景
+- 在 DGX Spark 上本地托管模型并通过 OpenAI/Anthropic API 调用
+- 让 Claude Code 以本地模型为后端进行编码工作
+- 在 4-bit 冻结检查点上热切换多个 LoRA 适配器做实验
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ BARE 是一个仅针对 NVIDIA DGX Spark（GB10 Blackwell sm_121a）的 LLM 推�
 ## 证据(README 行号)
 
 > L5:  Fast, lightweight LLM inference built only for NVIDIA DGX Spark (GB10).
-> L116: - **Agentic HTTP/SSE Server:** OpenAI (`/v1/chat/completions`, `/v1/completions`, `n = 1..=8`, `response_format` J
+> L116: - **Agentic HTTP/SSE Server:** OpenAI (`/v1/chat/completions`, stateless `/v1/responses`, `/v1/completions`, `n = 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1b57df2cef5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `79c06571ad0f` · [字段定义](../../DATASET.md)*

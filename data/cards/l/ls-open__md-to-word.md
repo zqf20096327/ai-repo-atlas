@@ -2,15 +2,15 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ls-open/md-to-word) · [官网](https://ls-open.github.io/md-to-word/) · 个人维护 · 中文 README
 
-**把 Markdown 确定性编译为规范 Word 的工具与 MCP 服务**
+**面向长文档写作的 Markdown 转规范 Word 编译器与 MCP 服务**
 
-以 Markdown 为源、纯文本 format.txt 为格式规则的确定性 docx 编译器，覆盖学位论文、学术论文、技术报告与公文场景。核心机制：输出 Word 原生 OMML 公式与动态目录域、三线表跨页重复表头、独立分节页码、29 套 CSL 参考文献、同平台逐字节一致产物；带精确行号的导入/导出门禁，便于 AI Agent 定位并自我修正。提供 CLI、Agent Skill（npx 安装）与 MCP 三种接入方式，不依赖 Pandoc 或 Office。
+将 Markdown 确定性编译为规范 .docx 的工具，面向学位论文、期刊投稿、技术报告、公文等需反复改稿的长文档，也可作为 AI Agent 的排版引擎。机制上以纯文本 format.txt 分离内容与排版规则，输出 Word 原生对象（OMML 公式、跨页重复表头三线表、分节页码、动态目录域），内置 30 套 CSL 引文样式，编译前语法预检、编译后防丢核对，同平台重复编译逐字节一致。限制：不支持合并单元格、多栏混排、脚注类 CSL 样式。提供 npm 技能安装、pip 命令行与 MCP 三种接入方式。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 输出 Word 原生 OMML 矢量公式与动态目录域，支持二次编辑
-- 29 套 CSL 参考文献样式，由 .bib 或 CSL-JSON 自动生成引文
-- 同平台逐字节一致的确定性编译，便于 Git 差异比对
-- 带精确行号的双向门禁，支持 Agent 按报错自我修正
+- 内容与格式分离：正文 Markdown + 纯文本排版规则文件
+- 输出 Word 原生对象：OMML 可编辑公式、三线表、分节页码、目录域
+- 内置 30 套 CSL 引文样式，支持 GB/T 7714 与 APA 7
+- 确定性编译：导前预检、导后核对、同平台逐字节一致
 
 ## 适用场景
 
-- 按学校规范把学位论文 Markdown 导出为规范 Word
-- 期刊投稿时生成 APA/IEEE/Nature 等样式的参考文献
-- 让 AI Agent 自动完成论文终稿的排版交付
-- 技术报告需要目录、页眉页码独立分节时
+- 学位论文反复改稿后随时重新导出规范 Word
+- 期刊投稿按刊物格式模板编译 .docx
+- 让 AI Agent 在写作流程末尾自动生成规范 Word 终稿
 
 ## 场景标签
 
- · 领域:文档工具/学术写作
+`科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
-> L13: 把 Markdown 确定性编译为规范 Word（`.docx`）。适用于学位论文、学术论文、技术报告、公文等多种场景，也是面向 AI Agent 设计的确定性排版引擎。
-> L42: #### 2. AI 智能体（Claude Code / 终端 Agent）
-> L53: #### 3. 桌面端 MCP（Claude Desktop / Cursor）
+> L15: 面向学位论文、期刊投稿、技术报告、正式公文等**需要反复改稿的长文档**，也可作为 AI Agent 的确定性排版引擎。
+> L45: #### 2. 终端命令行（生成 `.docx` 不依赖 Pandoc / Quarto / Office）
+> L55: #### 3. 桌面端 MCP（Claude Desktop / Cursor）
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `d558878f2a82` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1079e9b37ea` · [字段定义](../../DATASET.md)*

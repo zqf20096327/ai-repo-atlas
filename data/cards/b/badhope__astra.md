@@ -2,9 +2,9 @@
 
 ⭐ 51 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/badhope/astra) · [官网](https://astra.badhope.top) · 个人维护 · 中文 README
 
-**给运营者提供模型网关与 Agent 工作区一体的自托管平台**
+**自托管 AI 网关+Agent 工作台：一账号管模型接入与多步任务**
 
-Astra 将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作区合并在同一代码库：网关侧提供模型路由、渠道适配、配额计费、缓存核算与渠道健康检查；Agent 侧支持规划、步骤限制、沙箱文件与 shell 工具、网页抓取、浏览器自动化、MCP、子代理与定时任务。用户可自带上游 URL 与 API key。基于 New API 二次开发，AGPL-3.0 许可，Go 构建，支持 Docker Compose 部署。
+以单一代码库提供 OpenAI 兼容模型网关与 Codex 风格 Agent 工作台：网关侧含路由、渠道适配、配额计费、缓存统计与渠道健康检查；Agent 侧支持规划、步数限制、沙箱文件/Shell 工具、网页抓取、浏览器自动化、MCP、子代理与团队、工作区与检查点。运营侧提供请求日志、财务视图、工单与告警。模型市场展示价格、缓存命中与实测吞吐（在线实例覆盖 70 模型/317 路由）。基于 New API 二次开发，AGPL-3.0，Go+Bun 从源码构建，提供 Docker Compose 部署。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@ Astra 将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作区合并在同�
 
 ## 能力要点
 
-- OpenAI 兼容 /v1 端点与引导式密钥创建-测试流程
-- 实测流量支撑的模型市场：价格、缓存命中率与吞吐榜
-- Agent 引擎含沙箱网络出口（域名白名单 egress proxy）
-- 支持独立 Agent worker 横向扩容与复用数据库队列
+- OpenAI 兼容 /v1 端点与从建钥到实测请求的引导流程
+- Agent 引擎：规划、沙箱工具、MCP、子代理、检查点、定时任务
+- 模型市场按价格、缓存命中与实测速度比较模型
+- 网关与 Agent 解耦，可关闭中转仅订阅制运营
 
 ## 适用场景
 
-- 自托管一个带计费与配额的模型 API 中转网关
-- 给团队提供可执行多步任务的 Agent 工作区
-- 按实测吞吐与价格对比选择模型路由
+- 自托管统一的模型网关，管理多渠道 API key 与计费
+- 把多步骤代码/文件任务交给 Agent 工作台执行
+- 按实测吞吐与价格比较和选择模型路由
+- 搭建订阅制 Agent 服务而不重建基础设施
 
 ## 场景标签
 
@@ -37,9 +38,8 @@ Astra 将 OpenAI 兼容模型网关与 Codex 风格 Agent 工作区合并在同�
 
 ## 证据(README 行号)
 
-> L11: Astra puts two pieces of infrastructure that usually live apart into one codebase: an OpenAI-compatible model gatew
-> L51: |Gateway|Model routing, channel adapters, protocol conversion, quotas, billing, request logging|`relay/`, `relaykit
-> L52: |Agent|Planning, tool loop, sandbox, MCP, skills, subagents, workspaces, checkpoints, schedules, GitHub/CI|`control
+> L13: Astra puts two pieces of infrastructure that usually live apart into one codebase: an OpenAI-compatible model gatew
+> L21: - **An Agent that can carry a task through.** The engine supports planning, configurable step limits, loop detectio
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `1c08a7335a5e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `58e4596dfb1b` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 35 · PowerShell · MIT · 推送 2026-12-26 · [GitHub](https://github.com/microsoft/hve-squad) · [官网](https://microsoft.github.io/hve-squad/) · 组织维护
 
-**基于 HVE 方法论协调 GitHub Copilot 多 Agent 工作的插件框架**
+**基于 HVE 方法协调 GitHub Copilot 多智能体工作的插件框架**
 
-hve-squad 是基于 HVE 方法论的独立框架，以 GitHub Copilot 插件形式分发，用权威来源的官方元数据与工件协调角色、工作流、门控与项目状态。提供 Squad Coach 咨询型 Agent（读取已安装代码生成带出处的操作指引）、Squad Studio 可视化面板、APM 仓库本地方案、成本上限控制与按角色模型路由（routing=）。要求 PowerShell 7+；相关 MCP 服务器与 MAF 宿主在独立仓库。
+hve-squad 是一个独立框架插件，按 HVE 方法论协调角色、工作流、门控与项目状态，分发为 GitHub Copilot 插件（含钉版的 HVE Core 组件），支持 VS Code Copilot Chat、Copilot CLI 与 Copilot App 三个宿主。提供 Squad Coach 咨询型 agent 给出带出处的操作手册、面向非技术用户的 HVE Squad Studio 画布界面、团队经验沉淀、成本上限与远程审批机制；另以 APM 包作为仓库本地回退安装方式，并有独立的 MCP server 与 MAF host 仓库。安装前置条件为 PowerShell 7+。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ hve-squad 是基于 HVE 方法论的独立框架，以 GitHub Copilot 插件形�
 
 ## 能力要点
 
-- 以 Copilot 插件形式安装，含 Squad Coach / Squad Coordinator 等 Agent
-- Squad Coach 读取已装代码与文档，生成带出处的 runbook，仅咨询不改动状态
-- 支持成本上限（cost-ceiling）与按角色的模型路由（routing=）
-- Squad Studio 提供卡片式可视化流程，面向非技术用户
+- 以 Copilot 插件形式分发，覆盖 VS Code、Copilot CLI、Copilot App 三个宿主
+- Squad Coach 咨询型 agent 读取已安装代码与文档，生成带出处引用的 runbook
+- HVE Squad Studio 画布界面，面向非技术用户以卡片/按钮替代聊天语法
+- 成本上限（cost-ceiling）、远程审批与团队经验（Team learnings）沉淀机制
 
 ## 适用场景
 
-- 在 VS Code / Copilot CLI / Copilot 应用中用多个 Agent 协作完成开发任务
-- 让 Coach Agent 根据项目现状推荐最简配置并给出操作步骤
-- 为多团队应用现代化项目设置联合（federation）拓扑
+- 用 GitHub Copilot 协调多角色 squad 完成应用现代化等工程任务
+- 非技术或初次使用 AI 的用户通过画布界面引导完成项目搭建
+- 为 squad 运行设置精确的成本消耗上限与审批流程
+- 在团队间沉淀并复用运行经验（私有/项目/SharePoint/Teams 存储）
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8:  HVE Squad is an independent framework based on the HVE methodology. It coordinates roles,
 > L10:  sources. The self-contained GitHub Copilot plugin includes the HVE Squad framework and the
-> L143: Use the plugin for VS Code, Copilot CLI, and the Copilot app. Use APM only when the customization
+> L147: Use the plugin for VS Code, Copilot CLI, and the Copilot app. Use APM only when the customization
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `68db9abf125a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `cce7981c090a` · [字段定义](../../DATASET.md)*

@@ -1,10 +1,10 @@
 # product-on-purpose/thinking-framework-skills
 
-⭐ 34 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 个人维护
+⭐ 34 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/product-on-purpose/thinking-framework-skills) · [官网](https://product-on-purpose.github.io/thinking-framework-skills/) · 组织维护
 
-**面向 AI agent 的证据分级思维方法技能库**
+**面向 AI agent 的思维方法技能库：66 个分级框架**
 
-将结构化思考传统（决策科学、创造力研究、系统思维、前瞻、批判性思维）打包为 66 个可由 agent 调用的技能，每个技能给出编号化的操作步骤、工作示例与证据分级（S/M/P/V/A/C/X 七档），并产出风险登记册、选项矩阵、论证地图等具体工件。通过 Claude Code 插件市场或开放 skills CLI 安装，也可克隆仓库手动按模板执行；附带 4 个工具与 9 条组合流程，Framework Advisor 根据描述场景推荐技能顺序。
+将决策科学、创造力研究、系统思考等结构化思维传统打包为可组合的 agent 技能：66 个框架（含 7 个争议镜头）、4 个工具和 9 个配方，每个技能输出风险登记册、选项矩阵等具体产物而非散文。每个技能带 S/M/P/V/A/C/X 七级证据分级，标注适用与不适用场景，可经由 Framework Advisor 按情境生成 Thinking Plan。支持 Claude Code 插件安装或经 skills CLI 用于 Cursor、Copilot 等其他 agent，也可克隆后手动按模板执行。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 66 个框架按 12 个认知操作族组织，附 4 工具与 9 条组合流程
-- 每个技能带七档证据分级，包括标为 X 的争议方法（如 Five Whys）
-- 技能产出具体工件（风险登记册、声明核验台账等），也可无需 agent 手动执行
-- Framework Advisor 以自然语言描述返回优先排序的 Thinking Plan
+- 66 个框架按 12 个认知操作族组织，含 7 个 caveat-first 的争议镜头
+- 每个技能带七级证据分级，并显式标注证据是否来自人类被试研究而非 AI agent 测试
+- 技能产出具体产物（风险登记册、验证台账等），且可不经 agent 手动按模板执行
+- Framework Advisor 按自然语言情境返回优先排序的 Thinking Plan
 
 ## 适用场景
 
-- 在 Claude Code 或 Cursor 等 agent 中按需调用结构化思考流程
-- 决策前做 premortem 式风险清单与多角度压力测试
-- 为团队建立带证据分级的思维方法参考目录
+- 在做出重大决策前用 premortem 类技能生成风险登记册
+- 为 AI agent 配备结构化思维技能集
+- 按证据强度筛选可信的思维方法而非流行说法
 
 ## 场景标签
 
-`Agent 框架` `提示工程` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: **An evidence-graded library of agent-executable thinking-method skills.**
 > L31: `thinking-framework-skills` packages the durable core of the structured-thinking tradition (decision science, creat
-> L31: `thinking-framework-skills` packages the durable core of the structured-thinking tradition (decision science, creat
-> L108: 66 frameworks across 12 cognitive-operation families (59 core plus 7 contested lenses), arranged as a thinking lif
+> L43: **Self-contained:** this library needs no other plugin or skill library, and no skill sends you to one.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3d5a4a031723` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `4d6bc9314f70` · [字段定义](../../DATASET.md)*

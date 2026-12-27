@@ -1,10 +1,10 @@
 # vntrevx/Cataly
 
-⭐ 45 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护
+⭐ 45 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vntrevx/Cataly) · [官网](https://cataly.dev) · 个人维护 · 中文 README
 
-**把你的 OMP 编码代理接入 Discord/Telegram/Slach 的桥接程序**
+**把你的 OMP 编码代理接入 Discord/Telegram/Slack 的桥接程序**
 
-一个本地运行的桥接程序（Rust 编写，经 npm/Bun/安装脚本分发单二进制）：在 Discord、Telegram、Slack 中收消息并驱动用户自己的 OMP 会话执行。提供审批按钮卡片、#cataly-ops 实时状态面板、Discord 语音通话、经 SSH 在其他机器执行任务，以及 GitHub 仓库/PR、配额、备份、健康检查等定时任务通知。危险操作默认等待用户确认；电话功能需自备 Twilio/한국AI통신 账号，默认关闭。要求 OMP 19.1.1 以上。
+Cataly 是一个运行在用户本机的单一程序（hub），把用户自己的 OMP 会话接入 Discord、Telegram 或 Slack：在聊天中发消息即驱动本机上的 OMP 工作，权限请求以按钮卡片形式出现，等待用户批准。提供 #cataly-ops 实时面板（主机负载、会话与用量状态）、语音通话、跨机器 SSH 执行、定时任务通知等。运行官方未修改的 OMP，要求 OMP 19.1.1 以上；语音与电话功能需用户自己的 Twilio/OpenAI 等账号，且默认关闭。0.2.0 起为新产品，旧版不迁移设置。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 在 Discord/Telegram/Slack 中以审批卡片方式确认代理的危险操作
-- #cataly-ops 面板实时显示主机负载、会话与 provider 用量
-- 支持 Discord 语音通话与电话提醒（自备 Twilio 账号，默认关闭）
-- 经 SSH 在用户自己的其他机器上执行任务，离线时挂起
+- 权限批准卡片：OMP 请求以按钮卡片出现在 Discord，由用户点击或回复放行
+- #cataly-ops 实时面板汇总主机负载、会话与 provider 用量
+- 支持 Discord 语音通话与 unanswered 问题的电话外呼（默认关闭，走用户自有 Twilio/通话账号）
+- 单一签名二进制，自更新并在新版本无响应时回滚；core 精简版可省略语音与面板
 
 ## 适用场景
 
-- 在聊天软件里远程指挥自己机器上的编码代理干活
-- 代理执行合并、发布等风险动作前需要人工点按钮批准
-- 通过电话接收阻塞性提问并口头回复以继续任务
+- 在 Discord 聊天里远程指挥本机的 OMP 编码代理干活
+- 跨多台自己的电脑（SSH）分发代理任务
+- 代理被问题卡住时通过电话收到提醒并远程答复
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `54b1a56a8de0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a7ecce3f9836` · [字段定义](../../DATASET.md)*

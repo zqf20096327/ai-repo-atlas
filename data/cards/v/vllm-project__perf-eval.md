@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · 推送 2026-12-24 · [GitHub](https://github.com/vllm-project/perf-eval) · 组织维护
 
-**为 vLLM 生成性能基准与精度评测的 YAML 配方仓库**
+**面向 vLLM 的性能与精度评测编排仓库**
 
-面向 vLLM 的评测工作负载集合：每个 YAML 配方定义一个（模型、硬件、任务集）组合，通过 Buildkite 流水线自动发现并执行。配方支持五种评测块——vllm 服务定义、lm_eval 精度任务、vllm_bench 性能基准、aiperf 客户端压测、BFCL 函数调用评测与 Kimi 供应商验证；结果落盘到 results/ 目录并汇入评测面板。仓库内置 lm-eval 未提供的任务配置（aime26、gpqa_diamond、ruler_chat），由 vLLM 项目维护。
+vLLM 项目的评测仓库：通过 workloads/ 下的小型 YAML recipe 定义 (模型, 硬件, 任务集) 组合，由 Buildkite 流水线自动发现并触发运行。recipe 可包含五种可选评测块——lm_eval（精度，如 gsm8k/aime25）、vllm_bench（吞吐/并发压测）、aiperf（前缀缓存等场景压测）、bfcl（函数调用评测）与 kvv，结果落盘并接入性能看板。新增评测只需复制现有 YAML、修改字段并提交 PR。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- YAML 配方驱动，PR 提交即被 Buildkite 流水线自动发现执行
-- 五种评测块：vllm/lm_eval/vllm_bench/aiperf/bfcl（另有 kvv）
-- 内置自定义 lm-eval 任务：aime26、gpqa_diamond、ruler_chat（32K–256K）
-- 并发扫描与重复运行中位数聚合、Buildkite 工件上传
+- YAML recipe 定义 (model, hardware, tasks) 组合，Buildkite 流水线自动发现
+- 五种可选评测块：lm_eval / vllm_bench / aiperf / bfcl / kvv
+- 支持并发扫描、重复运行取中位数聚合
+- 内置自定义 lm-eval 任务：aime26、gpqa_diamond、ruler_chat（32K/128K/256K）
 
 ## 适用场景
 
-- 为新模型在指定 GPU 上提交一组精度与性能评测
-- 按 vLLM commit 跟踪 nightly 版本的性能变化
-- 对模型跑函数调用（BFCL）与长上下文大海捞针测试
+- 针对特定模型与 GPU 组合运行 vLLM 精度评测
+- 跟踪 nightly 版本的性能回归
+- 对函数调用能力按 BFCL 类别做抽样评测
 
 ## 场景标签
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 mid · 依据 README sha `9725ca2939b3` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `062af78a27fd` · [字段定义](../../DATASET.md)*

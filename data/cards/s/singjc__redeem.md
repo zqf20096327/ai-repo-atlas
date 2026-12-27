@@ -2,9 +2,9 @@
 
 ⭐ 18 · Rust · BSD-3-Clause · 推送 2026-12-26 · [GitHub](https://github.com/singjc/redeem) · 个人维护
 
-**质谱蛋白质组学的深度学习预测库（Rust）**
+**质谱蛋白质组学的深度学习预测与重打分 Rust 工作区**
 
-ReDeeM 是一个面向质谱蛋白质组学的 Rust workspace，提供肽段性质预测（RT、CCS、MS2）与 PSM 重打分的半监督机器学习分类器。包含 CLI、Rust crate 与通过 PyO3 提供的 Python 绑定多个 crate：RT/CCS/MS2 模型兼容 AlphaPeptDeep（CNN-LSTM、CNN-Transformer、BERT）、多任务 Foundation 肽段模型支持 ONNX 导出，以及去 novo 肽段扩散模型与 Percolator 风格重打分。Python 侧通过 pip 安装，默认加载预训练模型，输出 DataFrame。部分 crate 仍在开发中未发布。
+ReDeeM 是面向质谱蛋白质组学的 Rust workspace，包含多个 crate：肽段性质预测（RT、CCS、MS2）支持 CNN-LSTM、CNN-Transformer、BERT 等架构，并兼容 AlphaPeptDeep 模型；Foundation 基础肽段模型支持多任务预测与 ONNX 导出；另有半监督 PSM 重打分（内置 Percolator 及可扩展的 Learner 路径）、条件扩散 de novo 肽段生成模型等。通过 crates.io 提供 Rust crate，通过 PyPI 提供 Python 绑定（PyO3），CLI 二进制与 Docker 构建随 release 发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ ReDeeM 是一个面向质谱蛋白质组学的 Rust workspace，提供肽段性�
 
 ## 能力要点
 
-- 肽段 RT/CCS/MS2 性质预测，提供 CNN-LSTM、CNN-Transformer、BERT 等模型结构
-- Python 绑定（PyO3）与 CLI 两种使用方式，默认加载预训练模型
+- 肽段 RT/CCS/MS2 性质预测，含 CNN-LSTM、CNN-Transformer、BERT 架构
+- 半监督 PSM 重打分，内置 Percolator 与通用 Learner 路径（LDA 等）
 - Foundation 模型支持多任务预测与 ONNX 导出
-- 半监督 PSM 重打分（线性 SVM，Percolator 风格）
+- Python 绑定通过 PyPI 分发，默认加载预训练模型
 
 ## 适用场景
 
 - 预测肽段的保留时间、CCS 与 MS2 谱图
-- 对搜索引擎产生的 PSM 做半监督重打分
-- 在 Rust 项目中集成肽段性质预测能力
+- 对搜库得到的 PSM 做半监督重打分
+- 将训练好的模型导出为 ONNX 复用
 
 ## 场景标签
 
@@ -39,6 +39,7 @@ ReDeeM 是一个面向质谱蛋白质组学的 Rust workspace，提供肽段性�
 
 > L10: ReDeeM is a Rust workspace for mass spectrometry proteomics, providing deep learning models for peptide property pr
 > L17: |`redeem-properties`|Peptide property prediction (RT, CCS, MS2); re-exports `redeem-peptdeep` and `redeem-foundatio
+> L20: |`redeem-foundation`|Foundation peptide model: multi-task prediction, identification, ONNX export|Crates.io|README 
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `08dd2ea37e6a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `98097a65bb33` · [字段定义](../../DATASET.md)*

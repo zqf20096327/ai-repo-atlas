@@ -1,10 +1,10 @@
 # ellivien/ellivien-three-tier-context
 
-⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellivien/ellivien-three-tier-context) · 组织维护
+⭐ 20 · JavaScript · Apache-2.0 · 推送 2026-12-21 · [GitHub](https://github.com/ellivien/ellivien-three-tier-context) · 个人维护
 
-**伴侣应用的 Provider 无关三级对话上下文召回与滚动摘要库**
+**AI 伴侣应用的 provider 中立三级上下文窗口参考实现**
 
-JavaScript 参考实现：将伴侣对话线程组织为三层——近 8 条消息直发主模型、回看时由低成本 helper 从近 30 条抽取相关事实、显式全线程请求时检索截断转录，并每 30 条更新一份随窗口携带的滚动摘要。提供纯上下文选择与提示构建函数及服务端 OpenAI 示例；不含存储、向量记忆或托管服务，需接入方自行适配线程存储与认证边界。所有窗口、上限、触发条件与模型均可配置。
+为 companion portal 提供的上下文管理模式参考实现：将对话分为三级——近 8 条直发主模型、按需触发低成本辅助模型抽取近 30 条事实、显式请求后检索全线程封顶转录，并每 30 条生成滚动摘要随窗口发送。仓库只提供纯上下文选择与 prompt 构建函数和一个服务端 OpenAI 示例，不含存储、鉴权、向量记忆或托管服务；窗口、上限、触发条件与模型均可配置。无运行时依赖，npm 测试无网络调用。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ JavaScript 参考实现：将伴侣对话线程组织为三层——近 8 条消
 
 ## 能力要点
 
-- 三级上下文：近期直发、helper 抽取召回、显式触发全线程检索
-- 每 30 条消息生成滚动摘要并随近期窗口携带
-- 默认窗口、上限、触发与 helper 模型均可配置
-- 无运行时依赖，复制 src/index.cjs 即可使用
+- 三级结构：近 8 条直发/低成本辅助抽取/显式全线程检索
+- 每 30 条消息由辅助模型更新滚动摘要
+- provider 中立：辅助模型可换用其他 provider
+- 无运行时依赖，复制 src/index.cjs 即可集成
 
 ## 适用场景
 
-- 为 AI 伴侣应用控制每轮发送给主模型的上下文量
-- 在长对话线程中按用户意图触发分级回看
-- 用低成本 helper 模型做抽取与摘要以降低调用成本
+- 为 AI 伴侣类应用控制长对话的 token 成本
+- 在不重发全量历史的情况下实现回看功能
+- 按参考模式自行集成上下文管理边界
 
 ## 场景标签
 
@@ -37,8 +37,9 @@ JavaScript 参考实现：将伴侣对话线程组织为三层——近 8 条消
 
 ## 证据(README 行号)
 
-> L23: This repository is a self-supported reference implementation. It supplies pure
 > L24: context-selection and prompt-building functions plus a server-side OpenAI
+> L39: high-volume work. The helper model is configurable; adopters may use another
+> L44: No runtime dependency is required. Copy `src/index.cjs` into a server-side or
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-10 · 置信度 high · 依据 README sha `125f895684a6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a634a0659911` · [字段定义](../../DATASET.md)*

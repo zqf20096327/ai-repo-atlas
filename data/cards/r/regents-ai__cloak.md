@@ -2,9 +2,9 @@
 
 ⭐ 19 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/regents-ai/cloak) · [官网](https://regents.sh/cloak) · 组织维护
 
-**隐私优先的本地 AI 桌面应用：本地聊天、匿名云推理与加密钱包**
+**隐私优先的本地 AI 桌面应用，文件问答与匿名云端推理**
 
-Cloak 是一款开源桌面应用（macOS/Windows/Linux），用于在本机使用 AI：通过 MLX、llama.cpp 等本地运行时进行离线文档问答，也提供经 Tor 路由的匿名云推理（NEAR AI TEE、Venice AI、zkAPI 等）路线。核心机制包括三档连接安全配置（Local only/Anon only/All modes）、沙箱化 Linux microVM、提示词改写、Private Data Mask 与以太坊隐私钱包（RAILGUN、Privacy Pools、Zcash）。本地聊天免费无账号，未完成独立安全审计。
+开源桌面应用（macOS/Windows/Linux），在本地运行 MLX、nanoattention 与 llama.cpp 后端做离线文档问答，文件不出机器。提供三种云端路线：NEAR AI TEE 加密推理、Venice/Boundless/Surplus 私有云、经 Tor 的 zkAPI 匿名推理；启动时运行捆绑 Tor、本地提示词改写器与无网卡 Linux microVM，出站流量仅经 Tor。内置隐私资金钱包（RAILGUN、Privacy Pools、Zcash）并声明尚未完成独立安全审计。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@ Cloak 是一款开源桌面应用（macOS/Windows/Linux），用于在本机使�
 
 ## 能力要点
 
-- 本地推理支持 MLX（vmlx-swift）、nanoattention（Zig+Metal）与 CUDA/Vulkan llama.cpp
-- 三档连接安全配置与 Tor 路由的匿名云推理路线
-- SHA-256 校验的按需运行时包与临时无网卡 Linux microVM
-- 内置以太坊/Zcash 隐私钱包与 x402/USDC 支付路线
+- 本地推理：MLX（vmlx-swift）、nanoattention（Zig+Metal）、CUDA/Vulkan/Metal llama.cpp
+- 三级连接安全档位（Local only / Anon only / All modes）即时生效
+- 无网卡 Linux microVM + 捆绑 Tor，出站仅经 vsock 转 Tor
+- SHA-256 固定校验的按需运行时包与 Apple 公证签名验证
 
 ## 适用场景
 
-- 离线对本地文档提问且数据不出本机
-- 向云模型发送片段前做提示词改写与 Tor 匿名化
-- 为 agent 操作管理隐私支付钱包
-- 按隐私档位切换本地/匿名/全连接聊天模式
+- 离线对合同等本地文档提问且不留云端痕迹
+- 需要匿名、经 Tor 的云端推理通道
+- 为 agent 配置隐私钱包与链上支付
 
 ## 场景标签
 
-`文档问答` `AI 助手` · 领域:对话与助手
+`文档问答` `模型网关` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L8: Cloak is an open-source desktop app for working with AI on your own computer. Ask about a document offline, send a s
-> L28: |Local AI|Work with your own files. Select a project and check which sources the model used.|
+> L98: |**Local only**|**Local** chat (`vmlx-swift` / `nanoattention` / `llama.cpp` + `libmtmd` vision / loopback `127.0.0
 > L119: |**1. Local** (`⌘1`)|On-device (`vmlx-swift` MLX, `nanoattention` Zig+Metal, Metal/Vulkan/CUDA `llama.cpp` + `libm
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `f3af011a0426` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f51d9ca38d41` · [字段定义](../../DATASET.md)*

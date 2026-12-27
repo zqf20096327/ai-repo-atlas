@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/cameleonnbss/Portable-USB-AI-Studio) · 个人维护
 
-**从 U 盘运行的完全离线本地 AI 工作室（文生图/聊天/语音）**
+**USB 便携式离线本地 AI 工作室：文生图、聊天、语音转写与合成一体**
 
-面向 Windows/Linux/macOS 的零配置便携桌面 AI 工作室，整合四类本地能力：Stable Diffusion 图像生成（支持 safetensors/gguf/ckpt 权重）、llama.cpp 后端的 GGUF 文本聊天、whisper.cpp 语音转写、Kokoro-82M ONNX 语音合成。运行时含 Node.js 与 GPU 后端全部自带，无需全局环境改动；自动检测硬件加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 后端。文本与图像引擎默认互斥以避免耗尽内存。另含内置编码代理、视频生成（本地模型经 diffusers，或 MiniMax H3 等托管端点）、插件系统与 30 个插件。
+一个自包含、零配置的桌面 AI 工作室，运行于 Windows/Linux/macOS，可从 USB 盘整体携带（运行时含 Node.js 与模型）。统一四类本地能力：Stable Diffusion 图像生成（safetensors/gguf/ckpt 权重）、基于 llama.cpp 后端的 GGUF 大模型聊天（支持 PDF/Markdown 导入）、whisper.cpp 实时语音转文字、Kokoro-82M ONNX 离线文本转语音。自动检测硬件加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 后端，内置模型管理器支持 Hugging Face 链接导入与断点续传。默认仅监听 127.0.0.1，远程访问需 6 位码保护。
 
 ## 筛选速览
 
@@ -14,33 +14,33 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `high` | 编译与系统依赖俱全 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 四合一本地引擎：Stable Diffusion、llama.cpp、whisper.cpp、Kokoro TTS
-- 自动检测硬件加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 后端
-- Hugging Face 链接导入模型，批量并行下载（最多 3 个同时）
-- 内置编码代理与 CLI 代理安装（Qwen Code、Aider、Claude Code、Codex 等）
+- 100% 离线运行：无网络、遥测或 API key 要求
+- 自动检测硬件并加载 CUDA/ROCm/Vulkan/Metal/OpenVINO 加速后端
+- 内置模型管理器：Hugging Face 链接导入、并行下载、断点续传与 SHA-256 校验
+- 默认仅监听 127.0.0.1，远程设备访问受 6 位码保护
 
 ## 适用场景
 
-- 在无网络的离线环境或隐私敏感场景下运行文生图、聊天与语音功能
-- 把整套 AI 工具随身携带，在 USB 上跨机器使用
-- 用本地模型离线运行编码代理进行代码编辑与测试
-- 用本地或托管模型从提示生成 MP4 视频
+- 在无网络环境下离线生成图像、进行大模型对话
+- 在不可信或受限设备上从 USB 盘携带使用本地 AI，不改动系统环境
+- 离线转写录音并用多种语音朗读文本
 
 ## 场景标签
 
-`编码 Agent` `图像生成` `语音合成` `视频生成` · 领域:编码与开发
+`图像生成` `聊天机器人` `语音识别` `语音合成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L18: **Uncensored AI Studio** is a completely offline, zero-setup, self-contained AI studio for Windows, Linux, and macO
 > L21: 1. **🎨 Image Generation (Stable Diffusion):** Generate and edit high-quality images offline using `.safetensors`, `
-> L29: * **Zero-Install Portability:** Entire runtime (Node.js, models, GPU backends) is self-contained. Zero global syste
+> L28: * **100% Offline & Private:** Run inferences locally. No internet, telemetry, cloud logging, or API keys required. 
+> L33: * **Auto-Configured Acceleration:** Auto-detects hardware specs to load CUDA (Nvidia), ROCm (AMD), Vulkan (Intel/AM
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-11 · 置信度 mid · 依据 README sha `e3dd5b9bc492` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `79aa18c161f7` · [字段定义](../../DATASET.md)*

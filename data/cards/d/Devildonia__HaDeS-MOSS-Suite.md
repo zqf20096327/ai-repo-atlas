@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-23 · [GitHub](https://github.com/Devildonia/HaDeS-MOSS-Suite) · 个人维护
 
-**ComfyUI 的 MOSS-Image 模型节点套件：加载、合并与 LoRA 管理**
+**面向 MOSS-Image 模型的 ComfyUI 节点套件**
 
-面向 ComfyUI 的 MOSS-Image 模型族自定义节点集，以 HaDeS Anima Suite 风格提供。节点覆盖：单节点加载模型/文本编码器/VAE 的 MOSS Loader、按层组合并两个或 2–4 个模型的 Block/Multi-Model Merger（支持 TIES/DARE/SLERP 等方法）、LoRA 提取（截断 SVD）、按层组分权重加载与堆叠 LoRA、布局编辑器、Prompt Enhancer、图像对比与审计工具等。声称各层组作用的结论由 tools/moss_eval.py 实测而非假定。通过 git clone 到 custom_nodes 安装，无额外依赖。
+为 ComfyUI 提供针对 MOSS-Image 模型族的节点集合，覆盖从首次出图到自行合并模型：布局编辑、面部细节修复、提示词库与保存、LoRA 提取/合并/缩放、多模型合并（TIES/DARE/Model Stock/SLERP）、量化保存（int8 ConvRot/HMS）与对比采样等约 20 余个节点，附带可从 ComfyUI 模板浏览器打开的示例工作流与 YouTube 教程。安装走 ComfyUI-Manager 或 git clone，无额外依赖，需支持 MOSS-Image 的 ComfyUI 与官方权重文件。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- MOSS Loader 单节点加载模型、Qwen3.5-9B 文本编码器与 FLUX.2 VAE
-- 模型合并支持 TIES/DARE/Task Arithmetic/Model Stock/SLERP，逐层组设置比例
-- LoRA 提取器用截断 SVD 将模型差值存为 LoRA，输出能量保留率
-- 自带实测评估工具 tools/moss_eval.py 与结果文档
+- 六个节点即可出图，常用设置折叠收起
+- Face Detailer 用 MOSS-Image 自带文本编码器定位并重绘，不依赖 YOLO/SAM
+- LoRA 与模型合并工具：LoRA Extractor、TIES/DARE/SLERP 多模型合并
+- 对比与校验节点：四模型对比采样、盲测对比表、文本核对与遥测
 
 ## 适用场景
 
-- 在 ComfyUI 中一站式加载 MOSS-Image 权重并采样生成
-- 对社区 MOSS 微调模型做逐层组合并或提取 LoRA
-- 用少步 Turbo LoRA 按 CFG 1 设置出图
-- 对比多个模型/LoRA 在同一节点内采样并生成对比图
+- 在 ComfyUI 中用 MOSS-Image 生成海报、漫画页、游戏素材等工作流
+- 合并、量化并发布自己的 MOSS-Image 派生模型
+- 用 Turbo LoRA 在 8 步内采样出图
+- 管理、搜索和复用提示词及出图配方
 
 ## 场景标签
 
-`图像生成` `微调` · 领域:内容生成
+`图像生成` `模型量化` `提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L3: ComfyUI nodes for the **MOSS-Image** model family (OpenMOSS / Comfy Org: 42-layer single-stream DiT, `Qwen3.5-9B` te
-> L11: **By version** (details in `CHANGELOG.md`): **0.2.0 / 0.3.0:** the turbo LoRAs and the KSampler's `turbo` input. **
+> L5: **ComfyUI nodes for the MOSS-Image model family: from your first image to your own merged model.**
+> L15: - **Everything in one pack:** prompts, layouts, faces, inpainting, LoRAs, merging, comparing and saving, with no ex
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 mid · 依据 README sha `05e2296cfacb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `11f9adccaf40` · [字段定义](../../DATASET.md)*

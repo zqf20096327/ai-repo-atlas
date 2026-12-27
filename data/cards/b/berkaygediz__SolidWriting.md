@@ -2,9 +2,9 @@
 
 ⭐ 47 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/berkaygediz/SolidWriting) · 个人维护
 
-**支持 DOCX/ODT 等多格式的桌面与移动端文字处理器**
+**跨平台 DOCX/ODT/RTF/Markdown 文字处理器，支持 PDF 导出**
 
-基于 Python 3.14 与 PySide6 构建的跨平台文字处理器，支持 DOCX/DOC/DOCM、ODT/OTT/FODT、RTF、Markdown、HTML 的导入导出及 PDF 导出，采用无实际页数上限的文档模型。功能包括 30 个内置模板、7 种工作区主题、13 种界面语言、命令面板、可恢复自动保存、打印预览、MCP 工具集成，桌面与 Android 通过原生打包共享同一编辑模型。从源码以 uv 安装运行，依赖单独的 unified-libs 仓库。
+基于 Python 与 PySide6 的桌面与移动端文字处理器，覆盖 DOCX/DOCM、ODT/OTT/FODT、RTF、Markdown 与 HTML 的导入导出及 PDF 输出，采用自称实际上不限页数的文档模型以控制内存占用。功能包含 30 个内置模板、7 种主题、13 种界面语言、命令面板、可恢复自动保存、打印预览，以及 MCP 工具集成；桌面与 Android 通过原生打包共用同一编辑模型。从源码安装，依赖 uv 管理环境。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- DOCX 原生导入导出，支持样式、表格、图片、公式与修订
-- 30 个内置模板与命令面板、自动保存等编辑功能
+- DOCX 原生导入导出，支持样式、表格、图片、公式与修订内容
+- ODT/RTF/HTML/Markdown/PDF 多格式导入导出
 - MCP 工具集成
-- 桌面与 Android 共享同一编辑模型
+- 30 个内置模板与 13 种界面语言、命令面板
 
 ## 适用场景
 
-- 在桌面端编辑 DOCX/ODT/RTF 等格式的文档
-- 将文档导出为 PDF
-- 在 Android 设备上继续编辑桌面端的文档
+- 跨桌面与 Android 编辑 DOCX/ODT 等办公文档
+- 处理 Markdown 与 HTML 并导出为 PDF
+- 以只读模式或暗色主题打开文档查阅
 
 ## 场景标签
 
- · 领域:办公/文档编辑
+ · 领域:办公/文档工具
 
 ## 证据(README 行号)
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4a0b90692d54` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0ee64ff59880` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 44 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/frangelbarrera/Artificial-Intelligence-Universe) · 个人维护
 
-**面向开发者的 AI 工具/模型/MCP 资源策展目录**
+**面向开发者与研究者的 AI 工具、模型与学习资源目录**
 
-一个策展式 AI 资源目录（awesome-list）：收录 700+ AI 工具、agent、模型与学习资源，分为 12 个核心章节、70+ 子类，覆盖开发工具、文本写作、图像音视频、行业工具、模型与 agent、前沿领域等；另含按日期标注来源的前沿模型快照表（注明非排行榜）。以 Markdown 清单形式提供，MIT 许可，社区贡献按既定策展标准审核。无安装与运行环节，属知识聚合型仓库。
+策展型 AI 资源目录（awesome list 类）：收录 700+ 工具、agent、模型与学习资源，分为 12 个核心章节、70+ 子节，覆盖开发编码、文本写作、图像设计、音视频、行业应用、模型与 agent、前沿领域。包含注明日期的模型快照（自称非排行榜），区分托管服务/受限预览/可下载权重，声明社区贡献按文档化策展标准审核。MIT 许可，无可执行安装内容。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 收录 700+ AI 工具、agent、模型与学习资源
-- 120+ AI 目录与发现资源
-- 12 个核心章节、70+ 子类组织条目
-- 带来源标注的前沿模型快照表（2026-12-05）
+- 700+ 策展条目与 120+ AI 目录资源
+- 12 个核心章节、70+ 子节的分类导航
+- 注明日期的前沿模型快照，区分托管/预览/开放权重
+- 社区贡献按文档化策展标准审核
 
 ## 适用场景
 
-- 按类别查找适合自己需求的 AI 工具
-- 为 agent 开发寻找框架与评测资源
-- 查找 AI 学习课程与教育资源
-- 提交自己的 AI 工具到目录
+- 按类别查找特定用途的 AI 工具
+- 了解 open-weight 模型与 agent 框架生态
+- 寻找学习 AI 的课程与资源
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L10: A curated directory of AI tools, agents, large language models, MCP servers, and learning resources for developers,
 > L13: - **700+** curated AI tools, agents, models, and learning resources
-> L14: - **120+** AI directories and discovery resources
+> L15: - **12** core sections and **70+** focused subsections
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-06 · 置信度 high · 依据 README sha `fd7402f6ab4c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `70a136b5b603` · [字段定义](../../DATASET.md)*

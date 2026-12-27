@@ -2,9 +2,9 @@
 
 ⭐ 44 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/RazinAleksandr/real-app) · [官网](https://real-agents.dev/) · 个人维护
 
-**为多会话运行 Claude Code/Codex 代理的跨设备桌面协调端**
+**多编码 Agent 会话管理应用：一张 Map 看清谁在工作**
 
-Real 是面向 Mac 与 Windows 的开源应用，供同时运行多个 Claude Code 与 Codex 会话的开发者使用。它将所有会话集中在一个窗口：Map 视图按 Space/项目/会话展示谁在工作、谁等待回复；聊天保持原生会话，终端与 VS Code 可打开同一会话；iPhone 端经端到端加密访问同一会话。Space 支持独立账号（含 Anthropic 兼容 API 接入 DeepSeek、Kimi、GLM、Qwen 等）；AJournal 提供代理可读的按项目笔记，Proactive 层默认关闭、经用户确认后才发送。限制：Claude Code 与 Codex 为已验证代理，Mac 源码构建需未开源的 ctx。
+面向同时运行多个编码 Agent 会话的桌面/移动应用：把 Claude Code、Codex、Qwen Code 等会话集中到一个窗口，用 Map 显示各会话状态（工作中/待回复/空闲），Spaces 按项目隔离账号与工作目录，AJournal 记录可被 Agent 读取的项目笔记，Proactive 层在获得用户确认后提示被搁置的工作。手机端通过端到端加密中继访问同一会话。支持 brew/dmg/exe 安装，也可在 Linux 服务器上自托管。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@ Real 是面向 Mac 与 Windows 的开源应用，供同时运行多个 Claude Co
 
 ## 能力要点
 
-- Map/Wall 视图集中管理多个代理会话，最多 12 个聊天并排
-- 同一会话跨 Mac 终端、VS Code、iPhone 浏览器访问，端到端加密中继
-- Space 支持独立账号与 Anthropic 兼容 API（DeepSeek/Kimi/GLM/Qwen）
-- AJournal 项目笔记与语音转写；Proactive 默认关闭需用户确认
+- Map 视图按 Space/项目/会话三级展示各 Agent 工作状态
+- 会话保持原生形态，终端与 VS Code 可同时打开同一 Claude Code 会话
+- Spaces 支持每个空间独立账号，兼容 Anthropic 兼容 API 接入其他提供商
+- 手机端经端到端加密中继访问，中继只见密文
 
 ## 适用场景
 
-- 同时运行多个 Claude Code/Codex 会话并跟踪各自状态
-- 在手机上回复代理提出的问题
-- 为不同客户/项目隔离独立的代理账号与工作目录
+- 同时管理多个编码 Agent 会话，一眼看清哪些在等回复
+- 在手机上回答 Agent 提出的问题
+- 按客户或项目隔离不同的 Claude/Codex 账号
+- 用语音记录想法并拆分为项目笔记供 Agent 使用
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `知识库管理` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L5: **Real** is a free, open-source app for Mac and Windows, for people who run many Claude Code and Codex sessions at
-> L59: also run on another provider with an Anthropic-compatible API, such as DeepSeek, Kimi, GLM or Qwen: add it with its
+> L5: **Real** is a free, open-source app for Mac and Windows, for people who run many coding-agent sessions at once:
+> L35: You need at least one agent installed: Claude Code,
+> L104: Real is a Node server (four dependencies, no framework), a React UI and a Swift shell. CONTRIBUTING.md
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `e5e0eae5e49d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f6d9e94b16f8` · [字段定义](../../DATASET.md)*

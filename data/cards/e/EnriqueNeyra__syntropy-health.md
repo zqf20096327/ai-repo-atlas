@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/EnriqueNeyra/syntropy-health) · [官网](https://health.syntropylabs.io/) · 个人维护
 
-**自托管个人健康记录库，聚合医疗与穿戴数据并可用自选 AI 提问**
+**自托管个人健康记录：聚合各来源医疗与健康数据于本机**
 
-免费开源、自托管的个人健康记录服务：通过 SMART on FHIR 连接 Epic/MyChart、Oracle Health、athenahealth 等患者门户，并接入 Apple Health、Oura、WHOOP、Fitbit 数据，去重合并后存储在本机加密 SQLite 数据库（SQLCipher）中。提供趋势图、睡眠/训练统计与一页就诊摘要打印、FHIR/CSV 导出。Ask 功能以只读查询方式用自选模型回答关于记录的问题，可选本地 Ollama/LM Studio/vLLM、自有 API key 或 MCP 应用，每次查询均记录日志。支持 Mac/Windows 安装包、Linux 脚本、Docker 与源码运行，含 iPhone 配套应用（闭源）。处于 beta，不提供诊断或医疗建议。
+自托管的个人健康记录应用，将美国患者门户（MyChart/Epic、Oracle Health、athenahealth、eClinicalWorks 约 2,700 家机构）、Apple Health、Oura、WHOOP、Garmin 数据汇聚到自己的电脑上；支持 FHIR/C-CDA 文件、PDF/照片化验单与 DICOM 影像导入，提供多年化验指标图表、家庭成员记录、FHIR/CSV 导出与 CT/MRI/X 光查看。AI 为可选功能：通过 Ollama、LM Studio、自有 API key 或 MCP 接入，只能查询不能修改记录。提供 Mac/Windows 安装包、iPhone 应用、Linux/Docker 部署，许可 AGPL-3.0，处于 beta。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 聚合患者门户（SMART on FHIR）、Apple Health、Oura、WHOOP、Fitbit 数据并去重合并
-- Ask 功能可选本地模型（Ollama/LM Studio/vLLM）、API key 或 MCP 应用，AI 只读且查询有日志
-- 数据存储于本机 SQLCipher 加密 SQLite，无 Syntropy 云与账户
-- 内置 PDF/照片化验报告的本地 OCR 读取与 FHIR R4/CSV 导出
+- 连接约 2,700 家 Epic/Oracle Health 机构及 athenahealth、eClinicalWorks 门户
+- 支持 FHIR/C-CDA 文件、PDF/照片化验单与 DICOM 影像
+- 通过 Ollama、LM Studio、API key 或 MCP 接入 AI 问答，可只读查询记录
+- 数据库加密、密码保护，数据不经第三方
 
 ## 适用场景
 
-- 把分散在各医院患者门户的化验与就诊记录集中到自己的电脑上管理
-- 在本地网络内用自选模型向自己的健康记录提问
-- 为家庭成员分别保存记录并在家庭内共享访问
-- 把可穿戴设备的睡眠与训练数据同医疗记录放在一处查看
+- 把各医院患者门户和穿戴设备数据集中到自己的电脑管理
+- 多年化验指标可视化并打印就诊摘要
+- 在本机用本地模型询问自己的健康记录
+- 为家庭成员分别维护记录并控制可见性
 
 ## 场景标签
 
-`文档问答` · 领域:知识与检索
+`文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L33: - **Ask with the AI you choose, or none.** Run a model on your own computer so nothing leaves your network, use you
-> L145: AI reads their records. Everything else works with no AI at all.
+> L29: - **AI:** models on your computer with Ollama or LM Studio, your own API key, or apps like Claude and Cursor throug
+> L37:  can't change anything. Everything else works without AI.
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-15 · 置信度 high · 依据 README sha `8466e4ec4e69` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d5bb2a6acaca` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 51 · TypeScript · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Alex-2t/home-twin) · [官网](https://twin.sync.md) · 个人维护
 
-**Home Assistant 的实时 3D 户型平面插件，可照片描摹或 AI 读图建户**
+**为 Home Assistant 生成可交互的实时 3D 户型图，设备状态映射其中**
 
-面向 Home Assistant 用户的 3D 户型图集成：在平面照片上描摹房间、门、窗，或上传照片由其 AI 服务读图自动生成（每账号免费一次，视频走查可付费布置家具），灯光、门帘、温控与传感器按实际位置呈现在 3D 场景中并可点击控制。通过 HACS 或 Marketplace 安装，计划数据存于 Home Assistant 的 .storage 并随备份保留；AI 构建时照片会上传到开发者服务器处理，仪表盘与卡片不与服务器通信。README 标注项目处于 Beta。
+面向 Home Assistant 用户的 3D 户型图集成：在户型照片上描摹房间，或上传照片由其服务器端 AI 识别生成墙体、门窗与家具，灯光、门、窗帘、温控和传感器按实际位置呈现在 3D 场景中并可点选控制。图纸存于 Home Assistant 的 .storage 并随备份保留，仪表盘与卡片不与开发者服务器通信，仅编辑器面板和 AI 构建时上传数据。提供 HACS 与手动两种安装方式，目前为 Beta。
 
 ## 筛选速览
 
@@ -16,30 +16,30 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 描摹照片或 AI 读图生成 3D 户型，每账号免费一次
-- 灯光、门窗、门帘、温控与传感器实时联动 3D 并可点击控制
-- 多楼层、楼梯、屋顶、太阳能板、庭院与泳池等场景元素
-- 支持 11 种语言，3D 画质按设备性能自动降档
+- 支持拍照描摹或 AI 识别户型照片自动生成 3D 图纸（每账户免费一次）
+- 带传感器的灯、门、窗帘在 3D 中随实际设备状态开合变化
+- 点选房间进入并控制其灯光、窗帘与温控，支持多层、楼梯、庭院与屋顶
+- 运行要求仅 Home Assistant 2024.7+ 和支持 WebGL 的浏览器，无需 Blender 或 YAML
 
 ## 适用场景
 
-- 给 Home Assistant 仪表盘加一个可交互的家庭 3D 视图
-- 不想建模或写 YAML，从户型照片快速生成 3D 平面
-- 在墙挂平板上查看并控制各房间的灯与温控
+- 把家里的灯光、门窗、温控状态在 3D 户型图中可视化查看
+- 在 3D 场景里直接点选灯具和房间进行控制
+- 在墙挂平板上展示家庭数字孪生面板
 
 ## 场景标签
 
-`图像视频处理` · 领域:感知与多模态
+ · 领域:智能家居/家庭自动化可视化
 
 ## 证据(README 行号)
 
 > L3:  A live 3D floor plan of your home, right inside Home Assistant.
-> L45: - Trace rooms, walls, doors and windows over a photo of your floor plan, or let AI read the photo for free.
-> L76: Upload a photo of your floor plan, and the walls, rooms, doors and windows are drawn for you, **free** once per acc
+> L46: - Trace rooms, walls, doors and windows over a photo of your floor plan, or let AI read the photo for free.
+> L77: Upload a photo of your floor plan, and the walls, rooms, doors and windows are drawn for you, **free** once per acc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `061b86f389b2` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0d0a23d56634` · [字段定义](../../DATASET.md)*

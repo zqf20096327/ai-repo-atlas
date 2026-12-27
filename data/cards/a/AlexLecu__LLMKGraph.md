@@ -1,10 +1,10 @@
 # AlexLecu/LLMKGraph
 
-⭐ 37 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AlexLecu/LLMKGraph) · [官网](https://llmkgraph.utcluj.ro) · 个人维护
+⭐ 37 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/AlexLecu/LLMKGraph) · [官网](https://llmkgraph.utcluj.ro) · 组织维护
 
-**AMD 医学文献知识图谱构建与 Graph-RAG 问答系统（论文官方代码）**
+**AMD 医学文献的知识图谱构建与 Graph-RAG 问答系统**
 
-IEEE Access 2025 论文的官方实现：用 LLM（GPT-3.5/GPT-4o-mini/Mistral/DeepSeek）从 5,000 篇 AMD 摘要与 100 项临床试验中抽取 12 类实体、8 类关系，存入 GraphDB（RDF，CausalAMD 本体，HermiT 推理），再经 Weaviate BM25 检索子图供 LLM 生成带出处的回答。含 Vue 3 前端（图谱浏览、聊天、LLM 对比）、Flask API 与 3,000 题评测（RAGAS/Giskard）。Docker Compose 部署，聊天默认本地 Ollama 或任意 OpenAI 兼容 API。限制：完整 5,000 篇语料不再分发，仅含 100 篇样例。
+论文《Reducing Hallucinations in Medical AI…》（IEEE Access 2025）的官方代码：用 LLM 从 5,000 篇 AMD 文献摘要与 100 项临床试验中抽取 12 类实体、8 类因果关系三元组，经 OWL 本体与 HermiT 推理写入 GraphDB；基于 Weaviate 的 Graph-RAG 聊天助手在问答时检索相关子图作为上下文，并附 3,000 题基准与 RAGAS/Giskard 评估套件。Docker Compose 一键启动 Vue 前端、Flask API、GraphDB 与 Weaviate，也提供无 Docker 的手动安装路径；关系抽取需 OpenAI API key，聊天默认走本地 Ollama。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@ IEEE Access 2025 论文的官方实现：用 LLM（GPT-3.5/GPT-4o-mini/Mistral/D
 
 ## 能力要点
 
-- LLM 抽取 12 实体类型/8 关系类型，每条关系经 prov:wasDerivedFrom 链接来源文献
-- Graph-RAG 聊天：spaCy 分析问题 + Weaviate BM25 实体检索子图作为生成上下文
-- 3,000 题评测基准（含/无图谱上下文对照），RAGAS 忠实度 0.85–0.97
-- 不同 LLM 构建的图谱可做结构对比（规模、度分布、三元组一致性）
+- LLM 从 5,000 篇摘要与 100 项临床试验抽取因果三元组，每条关系经 prov:wasDerivedFrom 链接来源
+- Graph-RAG 聊天助手：spaCy 查询分析、Weaviate BM25 实体检索、流式输出，支持 Ollama 或任意 OpenAI 兼容 API
+- 3,000 题基准（1-hop/2-hop，含 MCQ/判断/开放式），带 RAGAS 与 Giskard 扫描结果
+- 网页版图谱浏览器：可视化、检索、关系编辑、本体推理与 LLM 抽取 Playground
 
 ## 适用场景
 
-- 眼科/AMD 研究者查询有文献出处的医学知识问答
-- 复现论文中知识图谱增强降低幻觉的评测结果
-- 作为生物医学 Graph-RAG 系统的实现参考进行二次开发
+- 把医学文献摘要抽取成带出处的因果知识图谱
+- 部署一个答案可溯源到文献的医学问答助手
+- 对比不同 LLM 构建的知识图谱与问答准确率
 
 ## 场景标签
 
-`知识图谱` `RAG` `科研工具` · 领域:知识与检索
+`知识图谱` `RAG` `科研工具` `文档问答` · 领域:知识与检索
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 mid · 依据 README sha `abdea0f0357b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `9803b603dacb` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/polyglav/polyglav) · [官网](https://polyglav.com/) · 个人维护
 
-**终端里的多专家协作 AI agent 运行框架**
+**终端里的多智能体任务运行时：描述目标即拆步执行**
 
-运行于终端的 AI agent 工具：用户描述目标后，它拆解为步骤、编排多个专家 agent 按顺序执行并传递结果。支持 REPL、CLI、HTTP API 与 MCP 驱动，可读写文件、搜索网页、运行命令、编辑代码并提交，权限按工具与类别控制。纯 Python 标准库实现、零依赖，密钥与会话以本地文本存储，可选择完全本地运行。通过 curl 安装脚本或 pipx 安装，首次运行提供逐项引导配置。
+运行在终端的 AI agent 工具：用户描述一个目标后，它拆分为步骤并为每步引入专门的 agent 顺序执行，结果在 agent 之间传递。可用 REPL、CLI、HTTP API 或 MCP 驱动，支持无头定时运行与多 agent fleet 监管；能自建角色、团队、技能，也可由其他 agent 经 API/MCP 定义。零依赖纯 Python 标准库实现，密钥与会话以文本存于本地磁盘，工具调用受允许/询问/拒绝权限控制。MIT 许可，经安装脚本或 pipx 安装。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 一个任务拆分为多个专家 agent 顺序执行并传递结果
-- 支持 REPL、CLI、HTTP API、MCP 多种驱动方式，可 headless 运行
-- 零依赖：纯 Python 标准库实现
-- 多 provider 支持：Ollama、OpenAI、Groq、Anthropic 或任意 OpenAI 兼容端点
+- 一个目标拆解为多个专家 agent 顺序执行并传递结果
+- REPL/CLI/HTTP API/MCP 四种驱动方式，UI 可选
+- Ollama、OpenAI、Groq、Anthropic 或任意 OpenAI 兼容端点自动匹配
+- 零依赖：纯 Python 标准库，无第三方包
 
 ## 适用场景
 
-- 端到端完成代码变更：规划、实现、评审分工协作
-- 定时任务自动化：刷新文档、更新 changelog、汇总日志
-- 作为工具被其他 agent 通过 HTTP 或 MCP 调用
-- 基于本地笔记或论文文件夹生成带来源的摘要
+- 让规划器、程序员、审查者接力完成一个代码改动
+- 用 cron 定时任务自动刷新文档或汇总日志
+- 经 API 从脚本或 CI 驱动同一 agent 循环
+- 多个目录各配一个 agent，用 fleet supervisor 统一监管
 
 ## 场景标签
 
-`AI 助手` `编码 Agent` `工作流自动化` · 领域:效率与自动化
+`多智能体` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L14: Polyglav is an AI agent that lives in your terminal. You describe an outcome once, it breaks the job into steps, br
-> L26: - **Zero dependencies** - pure Python standard library. No dependency supply chain to audit, no lockfile churn, and
-> L28: - **Many providers, any model** - Ollama, OpenAI, Groq, Anthropic, OpenCode, or any OpenAI-compatible endpoint, pic
+> L20: - **The UI is optional** - drive it from the REPL, CLI, HTTP API, or MCP. A web UI, an IDE, or another agent can be
+> L22: - **Grows with you** - reusable roles, skills, and plugins, durable plans and todos, bounded memory, scheduled jobs
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `34d18f12f60e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `b7b0b79023a0` · [字段定义](../../DATASET.md)*

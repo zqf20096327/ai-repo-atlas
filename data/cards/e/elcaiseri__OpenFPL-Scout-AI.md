@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/elcaiseri/OpenFPL-Scout-AI) · [官网](https://openfpl.kassem.dev) · 个人维护
 
-**用 ML 模型预测 FPL 球员得分并自动选出 15 人阵容**
+**为 FPL 玩家预测球员得分并自动选出 15 人阵容**
 
-面向 Fantasy Premier League 玩家的预测与选队服务：以官方 FPL 数据为数据源，用 Ridge、XGBoost、CatBoost 和 MLP 四模型集成生成球员得分预测，再按官方位置配额与每队最多三人约束选出完整 15 人阵容并指定正副队长。结果通过响应式 Web 仪表盘与 FastAPI 服务呈现，支持 Docker 部署与 Google Cloud Run，预测在截止时间后被冻结存档不再变更。选队刻意不考虑价格预算，模型工件不入库需自行生成。
+读取 Fantasy Premier League 官方实时数据，用 Ridge、XGBoost、CatBoost 与 MLP 四模型集成产出球员得分预测，并按官方位置配额与每队最多三人规则选出阵容、指派正副队长。以 FastAPI 服务与 Web 面板形式提供，支持阵容冻结归档、团队评分（0–100）、转会建议与 URL 分享。模型产物不入库，需本地自备；使用 uv 管理 Python 3.12 环境。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- Ridge/XGBoost/CatBoost/MLP 四模型集成预测，支持多种加权方法
-- 选队强制执行官方位置配额、每俱乐部最多三人及队长指派
-- 截止时间后预测冻结存档，历史查询返回冻结预测
-- 公开 FPL 队伍 ID 可按 0–100 评分并推荐最多三个转会
+- 四模型集成（Ridge/XGBoost/CatBoost/MLP），可配置权重与聚合方法
+- 自动执行官方位置配额、俱乐部人数上限与队长指派
+- 截止时间前预测冻结归档，历史轮次结果不可变
+- 公开 FPL 队伍 ID 可得 0–100 评分与最多三个转会建议
 
 ## 适用场景
 
-- 每个比赛周获取完整的 15 人自动选队方案
-- 给自己的 FPL 队伍 ID 打分并寻找可提升的转会
-- 查询球员、赛程、联赛排名等 FPL 数据
+- 每个比赛周获取球员得分预测与完整阵容推荐
+- 把自己的 FPL 队伍 ID 与 AI 基准对比评分
+- 截止前优化首发、队长与替补顺序
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5: OpenFPL predicts Fantasy Premier League player points and selects a complete
 > L7: Ridge, XGBoost, CatBoost, and MLP ensemble, then presents the result through a
-> L8: responsive web dashboard and FastAPI service.
+> L21: - A four-model ensemble produces player projections from leakage-safe recent
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `f0da3031013c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bf5aa996e7e5` · [字段定义](../../DATASET.md)*

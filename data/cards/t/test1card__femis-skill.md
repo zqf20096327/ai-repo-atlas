@@ -2,15 +2,15 @@
 
 ⭐ 37 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/test1card/femis-skill) · [官网](https://github.com/test1card/femis-skill) · 个人维护
 
-**面向工程师与 AI agent 的 CAE/FEM 治理技能包**
+**面向工程师与 AI agent 的 FEM/CAE 治理 playbook 技能包**
 
-以 SKILL.md 为路由的 Agent Skill，将 FEM/CAE 工作流知识（材料与边界条件核对、冒烟测试、五项结果检查、GCI 网格无关性、DIAGNOSTIC/QUALIFIED 两态声明规范）注入编码 agent。配套 7 个零依赖 Python stdlib 计算器、30 个领域参考文件、95 个测试函数与 40 个冻结离线评测用例。本身不运行求解器，需配合 Ansys、Abaqus、OpenFOAM 等求解器的 CLI/API/MCP；已测试的宿主仅为其子集，未测试宿主标注为原则上兼容。
+以 Agent Skill 形式分发的 CAE 工作手册：SKILL.md 按三种情境（新装配体/改模型/审结果）路由 agent，执行五步流程——材料与边界条件核对表、冒烟测试与可视化检查点、依赖结果前的五项校验（单位/力平衡/QoI/GCI 网格无关性/物理合理性）、独立复核线程、DIAGNOSTIC/QUALIFIED 两态结论标注。附带 8 个零依赖 stdlib Python 计算器（120 个测试函数）、30 篇按需加载的领域笔记、40 个冻结评测用例。本包不运行求解器，需配合 Ansys/Abaqus/OpenFOAM 等 CLI、API 或 MCP server。Apache-2.0。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-knowledge` | 知识聚合/清单类 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 7 个 stdlib-only Python 计算器（GCI、y+、单位/力平衡、雨流、MAC 等），95 个测试函数
-- 30 个按需加载的求解器与领域 field-note 参考文件
-- 五项结果检查与 DIAGNOSTIC/QUALIFIED 两态声明规范
-- 40 个冻结离线路由/决策评测用例与 JSON 评分器
+- GCI 网格无关性计算器，PASS/INCONCLUSIVE/REJECT/WARN 四级退出码
+- 30 篇领域/solver 参考笔记按需加载，配 references_index.json 索引
+- 40 个冻结离线评测用例（含 8 对 accept/withhold 对照）
+- 支持 Claude Code、OpenAI Codex 等多 agent 宿主，纯 Markdown+stdlib 脚本
 
 ## 适用场景
 
-- 让 Claude Code 或 Codex 按验证与确认（V&V）规范执行 FEM 仿真任务
-- 对网格无关性做 GCI 计算并决定结论能否标记为 QUALIFIED
-- 在 Ansys/Abaqus/CalculiX 等求解器工作流中固化前处理与结果核查流程
-- 用只读审阅线程独立复核关键仿真声明
+- 让编码 agent 按规程完成有限元仿真前处理与核验
+- 对仿真结果做网格无关性与 V&V 校验后再采信
+- 在 Claude Code/Codex 中约束 CAE 结论的报告口径（DIAGNOSTIC vs QUALIFIED）
 
 ## 场景标签
 
-`编码 Agent` `模型评测` · 领域:编码与开发
+ · 领域:工程仿真/CAE 治理
 
 ## 证据(README 行号)
 
 > L1: # FEMis — A practical CAE playbook for engineers and AI coding agents
+> L20: `SKILL.md` routes the agent by situation (*new assembly*, *modifying an existing model*, or
 > L65: Install into your agent's skill directory via the `skills` CLI (keeps `SKILL.md`, `references/`, `scripts/`,
-> L92: `femis` does not run solvers itself. Pair it with whichever CLI, API, or MCP server matches your stack
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `87b26273c46f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `db822f7cd19e` · [字段定义](../../DATASET.md)*

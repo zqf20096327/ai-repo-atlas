@@ -2,9 +2,9 @@
 
 ⭐ 31 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/joshuaswarren/omarchy-cluster) · 个人维护
 
-**把一个本地模型拆到多台 Mac/Linux 机器上，合成一个 OpenAI 兼容端点**
+**把一个本地模型分片跑在多台 Mac/Linux 上，聚合为一个 OpenAI 兼容端点**
 
-omarchy-cluster 在局域网内多台机器（macOS Mac、Omarchy Linux Mac、iPhone）上运行同一个本地模型：通过 mDNS 发现节点、测量节点间链路速度、按各机内存容量分配模型层与 KV cache，以流水线方式并行推理，并在网关机的 :8020 提供一个 OpenAI 兼容端点。支持 MLX、llama.cpp RPC、Sushi 等引擎。安装为每节点一条 Python/pip 命令；文档说明均分节点可显著降低解码速度，且网关与引擎走未加密 HTTP，定位为可信局域网（homelab）场景。
+omarchy-cluster 在局域网内多台机器（macOS、Omarchy Linux 乃至 iPhone）上协同运行同一个本地模型：discover 经 mDNS 发现节点，probe 测量节点间链路并固定最快线路，place 检查模型能否放下，serve 为每个节点启动一个 pipeline rank 并在网关 :8020 提供 OpenAI 兼容端点。内存按节点各自持有层与 KV cache，不跨机池化。支持 mlx/llamacpp/sushi/joint 四种引擎，guard 监控内存阈值自动停机。README 提示拆分增加容量但降低速度，单机可容纳时应先单机运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ omarchy-cluster 在局域网内多台机器（macOS Mac、Omarchy Linux Mac、iP
 
 ## 能力要点
 
-- 跨机器流水线并行：各节点只持有自己的层和 KV cache，不汇聚内存
-- mDNS 发现 + 链路测量 + 自动层分配（place/serve/probe 命令）
-- 四种引擎：MLX（默认）、llama.cpp RPC、Sushi EXL3、双 llama-server joint
-- 节点 agent 走 TLS + 令牌认证，附实测吞吐数据与 receipts
+- 跨机 pipeline 并行：各节点持有自己的层与 KV cache，内存不池化
+- mDNS 发现、逐对链路测量与自动层分配
+- 四种引擎：MLX（Metal/Vulkan）、llama.cpp RPC、Sushi、joint
+- OpenAI 兼容端点、token 认证 agent、浏览器节点拓扑页
 
 ## 适用场景
 
-- 本地大模型超出单机内存时拆分到多台 Mac 运行
-- 在家庭局域网把闲置 Mac 组成推理集群
-- 给局域网内应用提供一个 OpenAI 兼容的本地推理端点
+- 模型放不进任何一台机器时，把层拆到多台 Mac/Linux 上运行
+- 把家中多台 Apple Silicon 设备聚合成一个本地推理端点
+- 跨 macOS 与 Linux 节点统一管理本地模型的启停与监控
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ omarchy-cluster 在局域网内多台机器（macOS Mac、Omarchy Linux Mac、iP
 
 > L20: omarchy-cluster runs one local model across the machines on your network: Macs on
 > L22: decide which node runs which layers, and serve the cluster as one
-> L91: - Sampling: The gateway accepts `temperature` (0-2), `top_p` (0-1] and an integer `seed`; 0 is greedy; absent is gr
+> L35: |`--engine mlx` (default)|mlx-lm pipeline families: `deepseek_v2`/`v3`, `glm4_moe`, `glm4_moe_lite`, `ministral3`; 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `38f82d3618f0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `84807e827e3e` · [字段定义](../../DATASET.md)*

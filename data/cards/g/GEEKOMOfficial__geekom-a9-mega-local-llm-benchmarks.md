@@ -4,7 +4,7 @@
 
 **GEEKOM A9 Mega 迷你主机的本地 LLM 实测基准数据集**
 
-面向 GEEKOM A9 Mega（AMD Ryzen AI Max+ 395/388）两款迷你主机终端用户，收录 100 条可复现的本地大模型推理实测记录，覆盖 llama.cpp 历史存档与 Strata 测量，含单机、双机级联与三机配置。内容按量化等级内存需求、保真度指标（Top-1/KLD）、逐设备实测性能（token/s、prefill、TTFT）组织，并公布设备配置、模型文件名、运行时设置及部分启动命令，未测项明确标注。
+由 GEEKOM 发布的本地 LLM 推理基准记录库，针对 A9 Mega 395（128 GB）与 388（64 GB）两款迷你主机，收录 100 条可复现的 llama.cpp 与 Strata 测试记录，覆盖单机、双机与三机部署。内容回答三个问题：选什么量化级别、各机型实测性能、每台设备选什么模型。数据含生成速度、prompt 处理速度与 TTFT，并附设备配置、模型文件名、运行时设置与部分启动命令，未测试项明确标注。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 100 条实测记录：llama.cpp 存档 + 56 条 Strata 测量
-- 量化等级→内存需求与保真度（Top-1/KLD）数据表
-- 单机与 SSD 权重卸载下 128–128K 输入的长上下文实测数据
-- 发布设备配置、模型文件名、运行时参数与部分启动命令
+- 100 条单节点/双节点/三节点的实测记录，附配置与部分启动命令
+- 量化级别与内存需求、保真度（Top-1/KLD）对照表
+- Strata 在 64 GB 388 上经 SSD 权重卸载运行 111.4 GB 4-bit 模型
+- 395 与 388 各自的推荐模型清单（第 5 节）
 
 ## 适用场景
 
-- 选购 A9 Mega 395/388 前查实际推理性能数据
-- 决定本地运行模型时选择哪档量化级别
-- 按设备内存对照推荐模型清单选型
+- 购买前查询 A9 Mega 395/388 跑指定量化模型的速度与 TTFT
+- 参考官方推荐配置在本机复现测试
+- 对比不同量化级别在内存与保真度之间的取舍
 
 ## 场景标签
 
@@ -39,7 +39,6 @@
 
 > L3: This repository answers three questions for end customers, using data measured on physical GEEKOM hardware:
 > L13: All performance data was measured on physical GEEKOM units. **Device configurations, model filenames, and runtime s
-> L15: Full records for each device, including test commands, VRAM usage, and notes:
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-03 · 置信度 high · 依据 README sha `ba93c6c072f6` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `955a5d4a6dfc` · [字段定义](../../DATASET.md)*

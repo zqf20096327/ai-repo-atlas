@@ -2,9 +2,9 @@
 
 ⭐ 44 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/maheshvaikri-code/snapllm) · 个人维护
 
-**本地多模型 LLM 推理引擎，常驻模型免重载切换**
+**本地多模型 LLM 推理服务：常驻多模型免重载切换**
 
-基于 llama.cpp 与 stable-diffusion.cpp 构建的本地推理引擎，可同时加载多个模型并在已驻留模型间选择而无需重载权重。提供 OpenAI 兼容 API（端口 6930）、React Web UI/桌面应用（端口 9780）、CLI，支持文本 LLM、视觉模型与 Stable Diffusion 图像生成，含 KV cache 持久化的 vPID Context API。从源码构建，也提供 Docker 镜像与 macOS Releases 下载；非回环绑定需设置 API key，README 明确不做延迟保证。
+基于 llama.cpp 与 stable-diffusion.cpp 构建的本地推理引擎，支持同时加载多个 GGUF 模型并在已驻留模型间切换而免重载权重。提供 OpenAI 兼容 API（默认端口 6930）、React Web UI/桌面应用（9780 端口）、Docker 部署与 API Key/CORS/Host 校验等访问控制，支持 Routes 故障转移与连接 vLLM、Ollama 等外部服务。MIT 许可，作者附预印本论文（DOI），提供 Windows/Linux 构建脚本与 macOS 安装包。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 多模型常驻与切换选择，无需重载权重
-- OpenAI 兼容 API 与 React Web UI/桌面应用
-- 支持 LLM、视觉（VLM）与 Stable Diffusion 多模态
-- vPID Context API 持久化 KV cache 到磁盘
+- 多模型常驻与免重载切换（/api/v1/models/switch）
+- OpenAI 兼容 API 与 Web UI/桌面应用
+- 支持文本 LLM、视觉模型与 Stable Diffusion 图像生成
+- Routes 路由故障转移及连接 vLLM/SGLang/Ollama 等外部服务
 
 ## 适用场景
 
-- 在一台机器上同时服务多个 GGUF 模型并快速切换
-- 本地替代 OpenAI API 端点供应用调用
-- 本地方析图像与生成图像（VLM/SD）
-- 文档预计算 KV cache 后离线问答
+- 在本地机器上同时服务多个 LLM 并按需切换
+- 为应用提供 OpenAI 兼容的本地推理端点
+- 在无 GPU 的 CPU 环境运行 GGUF 模型
+- 通过桌面/Web UI 管理模型加载与 API Key
 
 ## 场景标签
 
-`推理引擎` `图像生成` `多模态` · 领域:内容生成
+`推理引擎` `图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
 > L35: SnapLLM is a local inference engine built on llama.cpp and
-> L66: |**Resident Model Selection**|Select between loaded models without reloading their weights|
 > L70: |**OpenAI-Compatible API**|Drop-in replacement for OpenAI API|
+> L339: Connect vLLM, SGLang, Ollama or another SnapLLM on the **Servers** page. Their models
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `cc4ace798f8c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d037af2eb286` · [字段定义](../../DATASET.md)*

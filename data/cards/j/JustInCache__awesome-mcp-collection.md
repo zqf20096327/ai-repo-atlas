@@ -1,10 +1,10 @@
 # JustInCache/awesome-mcp-collection
 
-⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 组织维护
+⭐ 27 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JustInCache/awesome-mcp-collection) · [官网](https://github.com/JustInCache/awesome-mcp-collection) · 个人维护
 
-**面向 AI 工具用户的 MCP 服务器精选清单与配置集合**
+**按分类整理的 MCP 服务器清单，附可用配置**
 
-按 Model Context Protocol 标准组织的 MCP 服务器清单：收录 Anthropic 官方参考实现及按开发、云与基础设施、数据库、网页搜索、生产力、金融、安全、AI/ML 等类别整理的第三方服务器，每条附仓库、语言、星数与功能描述。提供客户端选择指南（Claude Desktop、Cursor 等）、npx/uvx 启动命令、JSON 配置示例以及按场景分类的现成配置目录，MIT 许可，接受 PR 贡献。
+一份 Model Context Protocol (MCP) 服务器的策展清单，按官方服务器、开发/云/数据库/搜索/协作/金融/安全/AI 等类别组织，每条收录仓库、语言、star 数与功能描述，并提供按用例划分的配置文件目录。面向将 AI 客户端（Claude Desktop、Cursor 等）连接到外部工具与数据源的开发者，Quick Start 部分给出 npx/uvx 启动 MCP 服务器与客户端配置的示例。MIT 许可，欢迎社区 PR 贡献。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 按 8 个类别组织 MCP 服务器条目，附仓库与传输方式
-- 收录 Anthropic 官方参考实现（Filesystem、Fetch、Git 等 13 个）
-- 提供 npx/uvx 一行启动命令与 JSON 配置示例
-- configs/ 目录提供按用例分类的现成配置
+- 按 8 个类别组织的 MCP 服务器分类目录
+- 收录 Anthropic 官方参考实现服务器表格
+- 提供按用例划分的 ready-to-use 配置目录
+- Quick Start 覆盖客户端选择、服务器启动与配置文件
 
 ## 适用场景
 
-- 为 Claude Desktop 或 Cursor 查找并接入 MCP 服务器
-- 按开发、数据库、搜索等场景挑选合适的 MCP 服务器
-- 复制现成配置快速完成客户端设置
+- 为 Claude Desktop 或 Cursor 查找可接入的 MCP 服务器
+- 按数据库/云/搜索等类别寻找现成的 MCP 集成
+- 复制现成配置快速接入开发环境或数据源
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L3: # 🔌 Awesome MCP Servers
 > L10: > **The most comprehensive, curated collection of Model Context Protocol (MCP) servers.**
-> L21: ## 📖 What is MCP?
+> L66: 📁 **Ready-to-use configs:** Check our configs/ directory for complete setups by use case.
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `3163656c933a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `1a305061c4f6` · [字段定义](../../DATASET.md)*

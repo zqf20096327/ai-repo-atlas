@@ -1,10 +1,10 @@
 # bug-ops/mcp-execution
 
-⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bug-ops/mcp-execution) · 个人维护
+⭐ 48 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/bug-ops/mcp-execution) · 组织维护
 
-**把 MCP 服务器生成为 TypeScript SDK 的 CLI，降低模型上下文占用**
+**给 AI agent 用的 MCP 服务器到 TypeScript SDK 生成器**
 
-Rust 编写的 CLI 与库：内省 MCP 服务器并生成每个工具的 TypeScript 文件、类型签名目录 catalog.ts 与运行时桥接，模型读取签名后编写脚本调用工具，仅脚本输出进入上下文。提供 generate/skill/call/run/stats 等子命令，支持 dry-run、policy 文件、输出预算与类型检查；脚本以当前用户权限运行，明确声明非沙箱。分发形式包括 crates.io 安装、GitHub 预编译二进制与源码构建，并以多个 crate 作为库供集成。
+Rust 编写的 CLI：内省 MCP 服务器后生成每个工具一份的 TypeScript 文件、仅含签名的 catalog.ts 和运行时桥接，模型读签名后写脚本调用工具，只将脚本输出带回上下文，以减少中间结果占用的 token。支持逐工具直接调用、脚本批量执行（带超时、输出上限、退出码、dry-run 与 restrict 限制），可生成 SKILL.md。生成文件需 Node.js 24.7+、Bun 或 Deno 运行；从源码构建需 Rust 1.100+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Rust 编写的 CLI 与库：内省 MCP 服务器并生成每个工具的 TypeScr
 
 ## 能力要点
 
-- generate 内省 MCP 服务器并生成带类型的 TypeScript 工具文件与 catalog.ts
-- run 支持脚本执行，含 --dry-run、--policy、--restrict 与输出/超时预算
-- skill 子命令生成 SKILL.md，可静态嵌入或在加载时动态获取 catalog
-- stats 与场景 harness 输出各级文本的字节量与 token 估计
+- 内省 MCP 服务器生成带类型的 TypeScript SDK 与类型签名 catalog
+- 脚本模式让循环、join 与大结果留在代码中，仅输出进入模型上下文
+- 提供 stats 命令估算各级别上下文字节与 token 占用
+- 脚本执行带超时、输出截断、dry-run 策略与 restrict 文件/网络限制
 
 ## 适用场景
 
-- 为 MCP 工具生成类型化 SDK 供 AI agent 编写脚本调用
-- 多次工具调用、跨工具 join 或大结果过滤场景下减少上下文占用
-- 为 Claude 类 host 生成工具技能目录
+- 为 Claude 等宿主生成 MCP 工具的 TypeScript SDK
+- 一次脚本完成列表遍历、分页或多工具 join，减少模型往返
+- dry-run 与策略文件控制脚本对写操作的执行
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ Rust 编写的 CLI 与库：内省 MCP 服务器并生成每个工具的 TypeScr
 
 > L10: Turn any MCP server into a typed TypeScript SDK that a model programs against. Loops, joins and large results stay 
 > L22: `mcp-execution-cli generate` introspects a server and writes one TypeScript file per tool, a type-only `catalog.ts`
-> L171: > Generated files are TypeScript that Node.js runs directly. This needs Node.js 24.7.0 or newer (the end-of-life 2
+> L37: Some hosts offer their own code execution mode for MCP tools. This project does not replace it: it produces the typ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `8950fb69f161` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c6f5b5b97adc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jstradej/strideterm) · 个人维护
 
-**把终端、AI 编码代理、Git/Docker 组织进可远程访问的工作区**
+**把终端、AI 编码代理、PR 审查、Docker、Git 组织进工作区的终端管理器**
 
-一款工作区式终端/开发环境管理器：按项目组织终端标签页、工作目录与配置，内置 Shell、多种 AI 编码代理、文件管理器、浏览器等预设标签模板。围绕代理提供任务运行器（Worker/Judge）、计划任务自动化、权限提示通知与可选自动审批（含 SQLite 审计）、沙箱隔离运行。集成 GitHub/GitLab/Gitea/Azure DevOps 的 PR 审查与 Jira 工单流。通过 LAN 或 Cloudflare 隧道从手机等设备远程访问；本地功能免费，托管移动端服务需订阅。
+桌面终端工作区管理器，将 shell 标签页、AI 编码代理、代码审查、Docker 管理与 Git 操作按工作区/配置档案组织，支持最多四窗格的 workspace grid、标签分屏与多窗口。代理相关机制包括：Worker/Judge 任务监督、沙箱隔离运行、计划终端 MCP 任务代理、定时自动化，以及区分权限提问与空闲等待的通知系统（可配 auto-approve 并记录审计）。提供文件管理器、内嵌浏览器、SSH/tmux 会话接入，并支持经 LAN 或 Cloudflare 隧道从手机等设备远程访问工作区。托管移动服务需订阅。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@
 
 ## 能力要点
 
-- 工作区+标签模板组织 Shell、Claude Code/Codex/Gemini CLI 等代理标签
-- Agent Task Runner、定时自动化与代理权限提示通知/审计（SQLite 记录）
-- GitHub/GitLab/Gitea/Azure DevOps PR 审查与 Jira 集成
-- LAN/Cloudflare 隧道远程访问，移动端自适应 UI 与触控选文本
+- 预设标签模板：Shell、Claude Code、Codex、Gemini CLI、GitHub Copilot、OpenCode 等
+- Worker/Judge 代理任务监督与沙箱隔离（限制网络与主目录访问）
+- GitHub/GitLab/Gitea/Azure DevOps PR 浏览与 AI 代理辅助审查
+- LAN/Cloudflare 隧道远程访问，移动端自适应 UI 与触屏文本选择
 
 ## 适用场景
 
-- 在手机上通过远程访问查看和操作开发工作区
-- 用一个界面同时管理微服务多仓库的 Git 操作
-- 让多个 AI 编码代理在沙箱中跑任务并集中处理审批请求
+- 在多个工作区中并行管理微服务多仓库项目
+- 从手机通过远程访问继续桌面上的开发会话
+- 用代理定时自动化跑任务并接收通知提醒
+- 一站式查看 PR、容器、Git 状态与代理运行结果
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`编码 Agent` `代码审查` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L3: **strIDEterm** organizes your shells, AI coding agents, code reviews, Docker, and Git into workspaces you can access
-> L10: - **Tab Templates** - quickly add Shell, Claude Code, Codex, Gemini CLI, GitHub Copilot, OpenCode, Dev Server, File
-> L24: - **Working in isolation** - run a workspace's AI agents in a sandbox that cannot read your home folder or reach th
+> L9: - **Workspaces** - organize projects into separate workspaces, each with its own terminal tabs, working directory, a
+> L28: - **Agent Task Runner** - supervise coding tasks with Worker and Judge agents from supported AI coding tools — see 
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `886bfe66fea5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b6ba223e97ee` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/Tech-Side-Quest/phantom) · 个人维护
 
-**本地音视频目标说话人提取系统：按人脸分离重叠语音**
+**本地音视频系统：从多人重叠对话中分离所选说话人的声音**
 
-PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：输入多人同时说话的视频，检测每张人脸、读取唇动，用 Falcon 音视频模型把对应人的语音从混合音频中分离出来，每人一条音轨，提供推子、静音、独奏等混音操作，可导出 WAV/MP4。离线模式整段处理（8 秒分块），Live Studio 用摄像头和麦克风实时提取，延迟约 1.1–1.3 秒。全部本地运行，仅绑定 127.0.0.1。当前为实验性 v0.1.0，仅在 Apple Silicon Mac 上实测过。
+PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：输入多人同时说话的视频，检测每个人脸、追踪唇部动作，用唇动特征驱动 Falcon 模型把对应人声从混音中分离，每人一个独立通道，可在仪表盘中调节音量、静音、独奏并导出 WAV/MP4。提供离线处理（Video Lab）与实时模式（Live Studio，约 1.1–1.3 秒缓冲延迟），全部在本地运行、监听 127.0.0.1。EP.006 增加手势选择与 ECHO 桌面代理联动（仅限 Apple Silicon Mac）。项目自述为实验状态，Windows/Linux 上 NVIDIA GPU 路径未经验证。
 
 ## 筛选速览
 
@@ -14,31 +14,31 @@ PHANTOM 是一个实验性的本地音频-视觉目标说话人提取系统：�
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | `cpu-ok` | |
+| 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 点击视频中人脸即可独听该说话人的声音
-- 模型栈含 Falcon（11.7M 参数）+ YuNet 人脸检测 + MediaPipe 唇部关键点，核心权重共 51.1 MB
-- 离线混音为纯 DSP，浏览器内推子即时响应；每轨可导出 WAV
-- Benchmark Arena 提供 15 个合成场景的 SI-SDR 泄漏评测
+- 点击人脸即可提取该说话人声音，每脸一个独立音频通道
+- 模型栈含 Falcon（提取）、YuNet（人脸检测）、MediaPipe（唇部关键点）、WeSpeaker（声纹校验）
+- 支持实时与离线两种模式，及 SI-SDR 基准评测与频谱可视化
+- 全部本地运行，无云端、无账号、无遥测
 
 ## 适用场景
 
-- 从多人重叠对话的视频中分离并单独收听某个说话人
-- 为视频制作各说话人的独立音轨用于后期混音
-- 在本地跑基准测试比较语音分离质量（SI-SDR、泄漏）
+- 从多人同时说话的录像中单独听清某一个人的声音
+- 为每个说话人生成独立音轨用于后期剪辑或分析
+- 在本地以手势或点击控制提取目标说话人
 
 ## 场景标签
 
-`人脸识别` `多模态` · 领域:感知与多模态
+`多模态` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L7: PROJECT PHANTOM is an experimental, local **audio-visual target-speaker extraction** system. Give it a
-> L12: It combines computer vision (face detection, landmarks and tracking), visual speech features (mouth crops
+> L13: fed to the Falcon audio-visual model) and audio processing (chunked extraction, voiceprints, mixing).
 > L14: Everything runs on your own machine: no cloud, no accounts, no telemetry.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `ffc32040d9ef` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e1c29d61b2a0` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 28 · Rust · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/atliliw/langchainrust) · [官网](https://atliliw.github.io/langchainrust/) · 个人维护 · 中文 README
 
-**纯 Rust 实现的 agent 框架：为开发者提供崩溃安全的工具执行**
+**Rust agent 框架：提供崩溃安全工具执行与持久化运行**
 
-由 25 个 crate 组成的纯 Rust workspace，通过单一 facade 提供 agent（函数调用、ReAct、Plan-Execute、多 agent 编排）、RAG/BM25/混合检索、LangGraph checkpoint、MCP 与 A2A 协议、guardrails 与评测。核心机制是崩溃安全的工具执行：操作 id 由 run_id/tool 名/tool-call id 派生，副作用前后持久化状态机，未知结果不自动重试，由操作者用 resolve_operation 处理。0.35 起整个 run 成为可回放、分支、diff 的 durable 对象；0.36 增加评测、反馈与经验管理。多主机后端不内置，需自行实现 trait。
+由 25 个 crate 组成的纯 Rust 工作区，对外提供统一 facade：agent、工具调用、RAG/BM25/混合检索、LangGraph 风格图编排、MCP、A2A、guardrails 与评测。核心机制是崩溃安全的工具执行：副作用操作记录以 Prepared→InFlight→Succeeded/Failed/Unknown 状态机持久化，未确认结果不自动重试；0.35 起整个 run 成为可重放、分叉、对比的持久对象。默认构建不捆绑数据库依赖，多主机后端需自行实现接口。
 
 ## 筛选速览
 
@@ -13,33 +13,34 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | local-ok | 支持本地模型 |
+| 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 崩溃安全工具执行：状态持久化为 Prepared→InFlight→Succeeded/Failed/Unknown，未知结果不自动重试
-- Durable runs：run 可回放（replay）、分支（fork）、对比（diff），无需再调用模型
-- 检索模块含 BM25 中英分词、RRF/加权混合检索、15+ 向量库后端、GraphRAG/RAPTOR
-- 协议支持 MCP（stdio/HTTP/OAuth 2.1）与 A2A v1.0.1
+- 崩溃安全工具执行：操作状态机持久化，write-before-side-effect 顺序
+- 持久化 run：journal 支持重放、分叉、diff，无需再次调用模型
+- Run→评测、反馈、经验库、回归冻结用例等 opt-in 模块
+- lc-runtime 提供 /v1/runs HTTP 接口与只读 UI
 
 ## 适用场景
 
-- 为带外部副作用的工具调用（如支付）实现崩溃后可恢复的执行路径
-- 构建多 agent 编排并记录完整运行日志以便审计
-- 在 Rust 技术栈中搭建 RAG 检索与 agent 应用
-- 对 agent 轨迹（工具调用与参数）做回归评测
+- 构建涉及外部副作用（支付等）且需崩溃恢复的 agent
+- 长时间运行任务的暂停/续跑/交接与人工审批
+- 对 agent 运行做回归冻结用例与失败变体对比
+- 多 agent 编排（Supervisor/FanOut/Swarm/PlanExecute 等）
 
 ## 场景标签
 
-`Agent 框架` `多智能体` `RAG` `模型评测` · 领域:Agent 开发
+`Agent 框架` `多智能体` `RAG` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L9: **Production-grade Rust agents with crash-safe tool execution.**
 > L11: A 25-crate pure-Rust workspace with one public facade: agents, tools, RAG / BM25 / hybrid
-> L242: |**Agents**|Function calling, ReAct, Plan-Execute, DeepResearch, Supervisor, GroupChat, subagents, handoffs, refle
+> L40: framework's normal retry/timeout behavior. No proc macro is required for this
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `731ac2a1d78b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `a2bacb7f75bc` · [字段定义](../../DATASET.md)*

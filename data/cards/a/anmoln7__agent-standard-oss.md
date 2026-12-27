@@ -2,9 +2,9 @@
 
 ⭐ 19 · Shell · MIT · 推送 2026-12-25 · [GitHub](https://github.com/anmoln7/agent-standard-oss) · [官网](https://anmoln7.github.io/agent-standard-oss/) · 个人维护
 
-**让 AI 编码 agent 指令文件保持单一来源与准确的规范和工具**
+**给 AI 编码 agent 的指令文件维护规范与配套脚本**
 
-agent-standard 是一套约束 AI 编码 agent 指令文件（AGENTS.md/CLAUDE.md）的小型规范，配若干无依赖 bash 脚本：AGENTS.md 作为唯一权威源、CLAUDE.md 用一行 include 指向它，辅以子目录作用域规则、修复日志（docs/solutions/）、Keep in sync 同步块和会话启动自愈钩子。另含提交身份规范、pre-commit 密钥扫描、模型路由策略与多 agent 并行规则。提供 curl 一键安装、adopt 引导向导、只读检查与 GitHub Action CI 强制。
+一套约定加无依赖 bash 工具，用于保持 AGENTS.md/CLAUDE.md 等指令文件单一来源且不漂移：AGENTS.md 作为唯一真源、CLAUDE.md 以一行 include 指向，配合路径级作用域规则、docs/solutions/ 修复日志、Keep in sync 同步块与 SessionStart 自愈钩子。工具层含 adopt 向导、只读检查（--check 输出 L0–L3 成熟度与 STD 检查 ID）、密钥扫描/审计、提交身份与多账号部署规范，并提供 GitHub Action 在 CI 中执行检查。面向使用 AI 编码 agent 的开发者。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ agent-standard 是一套约束 AI 编码 agent 指令文件（AGENTS.md/CLAUDE.m
 
 ## 能力要点
 
-- AGENTS.md 单一权威源 + CLAUDE.md 一行 include，跨 harness 无锁定
-- adopt --check 输出 L0–L3 成熟度评分与机器可读 JSON（STD-01…STD-06）
-- 分层自动化边界表：从纯文档到可写自动化逐级选择
-- 可作 GitHub Action 在 CI 中检测指令漂移
+- AGENTS.md 单一真源 + CLAUDE.md 一行 include，跨 Claude Code/Codex/Cursor/Gemini 通用
+- adopt --check 输出 L0–L3 成熟度评分与 STD-01…STD-06 检查 ID，可接入 CI
+- pre-commit 密钥扫描与全历史密钥审计（bin/secrets-audit）
+- 模型路由策略（§8）：按配额与质量在多模型间分配任务
 
 ## 适用场景
 
-- 仓库里 AGENTS.md 与 CLAUDE.md 内容重复失步时统一管理
-- 在 CI 中强制检查 AI agent 指令文件是否漂移
-- 团队采用统一的多模型路由与 agent 提交规范
+- 仓库里 AGENTS.md 与 README 内容不同步导致 agent 执行过时规则
+- 团队想在 CI 中强制检查指令文件是否符合规范
+- 多账号/多模型环境下约束提交身份与部署目标
 
 ## 场景标签
 
@@ -39,7 +39,7 @@ agent-standard 是一套约束 AI 编码 agent 指令文件（AGENTS.md/CLAUDE.m
 
 > L25: agent-standard is a small, opinionated convention for structuring the instruction
 > L68: agent-standard is **cross-harness** — a *harness* is whichever tool runs your agent
-> L83: |**Read-only checks**|`adopt --check`, `repo-audit`, the `standard-compliance` CI action|Read-only — scans and repo
+> L82: |**Instruction drift control**|`AGENTS.md` + `CLAUDE.md` include, `docs/solutions/` fix log, `## Keep in sync` bloc
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `0d3721329dac` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `17227ae5b01f` · [字段定义](../../DATASET.md)*

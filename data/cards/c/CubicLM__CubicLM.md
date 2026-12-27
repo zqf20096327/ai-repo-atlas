@@ -2,9 +2,9 @@
 
 ⭐ 23 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/CubicLM/CubicLM) · [官网](https://cubiclm.vercel.app) · 个人维护
 
-**安卓/Windows 端本地+云多模型 AI 聊天客户端，含 OpenAI 兼容服务器**
+**跨平台 AI 聊天应用：手机本地跑 LLM 并接入 25 家云端**
 
-单一 Flutter 代码库打包为 Android 原生应用与 Windows 桌面应用的 AI 聊天客户端：本地侧通过 llama.cpp（GGUF，Vulkan/OpenCL GPU 加速）与 Google LiteRT-LM 在设备上运行 18+ 个模型，支持 Stable Diffusion 1.5 端侧生图与 Qwen2-VL 等视觉模型；云侧内置 25 个 OpenAI 兼容提供商，并内嵌 8080 端口的 OpenAI 兼容 API 服务器。功能含 Skills/MCP 扩展、聊天上下文记忆、多模型互评投票（Best Artificial Output）、15 种语言界面。离线使用无需 API key；默认无遥测。
+基于单一 Flutter 代码库的跨平台 AI 聊天应用，当前提供 Android APK 与 Windows x64 安装包。通过 GPU 加速的 llama.cpp 与 Google LiteRT-LM 在设备上运行 GGUF/.litertlm 模型，支持 Vulkan/OpenCL/NPU 后端；可连接 25 个内置云端 provider 或任意 OpenAI 兼容端点；内置本地内存、Skills/MCP 扩展，以及可把设备变为 OpenAI 兼容端点的本地 API 服务器（端口 8080）。离线可用、默认无遥测；Web 版因 dart:ffi 限制尚未发布，iOS 未随附。
 
 ## 筛选速览
 
@@ -15,32 +15,32 @@
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `high` | 编译与系统依赖俱全 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 本地推理引擎 llama.cpp（GPU 加速）与 LiteRT-LM，支持 GPU 失败自动回退 CPU
-- 内置 25 个云端提供商接入与 OpenAI 兼容 API 服务器（端口 8080）
-- 端侧 Stable Diffusion 1.5 图像生成与 Qwen2-VL 视觉模型
-- 按检测到的 RAM/SoC 自动配置上下文大小与量化建议（RAM Guard）
+- llama.cpp（Vulkan/OpenCL GPU 加速）与 LiteRT-LM（NPU 优化）双本地推理引擎
+- 25 个内置云端 provider，支持任意 OpenAI 兼容端点
+- 设备端 Stable Diffusion 1.5 图像生成与 Qwen2-VL 等视觉模型
+- 内置 OpenAI 兼容 API 服务器与 Skills/MCP 扩展机制
 
 ## 适用场景
 
-- 在 Android 手机上离线运行本地 LLM 聊天
-- 统一界面切换多家云端模型 API
-- 把手机变成局域网内的 OpenAI 兼容端点供 homelab 调用
-- 在设备上直接生成图像与理解图片
+- 在 Android 手机上离线运行本地大模型聊天
+- 在同一个客户端里切换使用多家云端模型 API
+- 把手机/电脑作为 OpenAI 兼容端点接入家庭实验室其他应用
+- 低网络环境下进行设备端图像生成
 
 ## 场景标签
 
-`聊天机器人` `图像生成` · 领域:对话与助手
+`聊天机器人` `AI 助手` `图像生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
 > L49: > 📱⚡ A cross-platform AI chat application with local on-device inference and multi-provider cloud AI support. Runs 
-> L65: - ☁️ **25 built-in cloud providers** — swap between OpenAI, Anthropic, Gemini, Groq, or any OpenAI-compatible endpo
-> L242: - **LLM inference** via llama.cpp with **GGUF** models
+> L63: - 🔒 **Full offline capability** — download a model once, chat forever without internet
+> L244: - **LLM inference** via llama.cpp with **GGUF** models
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `36c7ff021d02` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3edad1b02014` · [字段定义](../../DATASET.md)*

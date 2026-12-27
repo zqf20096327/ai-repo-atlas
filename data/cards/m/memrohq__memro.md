@@ -2,9 +2,9 @@
 
 ⭐ 36 · Go · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/memrohq/memro) · [官网](https://memro.co) · 组织维护
 
-**给多个编码 agent 提供跨会话记忆与文件协调**
+**多编码 agent 的共享长期记忆与协调层：跨工具跨机器**
 
-面向使用多个 AI 编码工具的开发者的长期记忆与协调层：一个工具中保存的决策、修复或偏好会在后续会话及其他工具中回取；规则写入 .memro/rules.md 并在每次提示时展示给所有 agent；跨 worktree 时基于 Git 合并预测与变更行范围做冲突提示，支持 agent 列表查看与消息传递。架构为 Go HTTP API + PostgreSQL/pgvector，混合向量与全文检索（RRF），提供 MCP server、CLI 与 Python/JS/Go SDK，可用 Memro Cloud 或 Docker 自托管。许可证为 PolyForm Noncommercial，商业使用需订阅或商业许可。
+为多个编码 agent（Claude Code、Codex、Cursor、Gemini CLI 等）提供统一长期记忆与协调基础设施：通过 MCP server 提供 remember/recall 两条指令沉淀和检索带日期、可标记被替代的决策记忆；通过每条 prompt 和编辑前触发的 hook 做文件声明，防止两个 agent 同时改同一文件；另有规则注入、跨 agent 消息、实时看板与 memro land 合并保护。部署方式为 Memro Cloud、Docker 自托管或 --offline 纯本地，提供 Python/npm/Go SDK。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 跨会话、跨工具记忆：LongMemEval 496 题中 90% 将所需历史对话置于 top-10 检索结果
-- 规则文件 .memro/rules.md 在每次提示时展示给所有接入的 agent
-- 跨 worktree 冲突协调：memro plan 声明模块、memro land 排队分支、活动 worktree 保护
-- MCP server（stdio 与 SSE HTTP）、CLI 与 Python/JavaScript/Go 官方 SDK
+- MCP server 提供 remember/recall，记忆按日期、标签与替代链组织
+- 编辑前 hook 声明文件，阻止跨 folder/worktree/机器/队友的编辑冲突
+- 规则一次声明后在每条 prompt 注入所有工具（150/150 vs 58/150 基准）
+- npx memro-cli board 实时看板，桌面与移动端同步
 
 ## 适用场景
 
-- 让 Claude Code 与 Cursor 之间共享项目决策与规则记忆
-- 多个 agent 同时开发时避免相互覆盖文件
-- 接入 Slack/GitHub/Linear 等团队上下文作为记忆来源
+- 同时运行多个编码 agent 时防止互相覆盖编辑
+- 让一个工具里做的决策在其他工具和下次会话中被召回
+- 团队多人各自跑 agent 时共享项目记忆并保持私有记忆隔离
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 记忆` `多智能体` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L5: **Your coding agents remember what earlier sessions learned, follow the rules you set in every tool, and stop overwr
-> L118: Memro runs a Go HTTP API backed by PostgreSQL and pgvector. Search queries combine vector cosine similarity and fu
-> L46: `github.com/memrohq/memro` is the single public repository for Memro: the Go server, official SDKs (Python, JavaScr
+> L1: Memro: say it once, every agent remembers. No agent steps on another. One shared memory and one live board for Claud
+> L13: **Memro is long-term memory and coordination for coding agents.** Run more than one coding agent and they work blin
+> L28: `npx memro-cli connect` adds two things to each tool: an MCP server with `remember` and `recall`, and hooks that ru
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `84026dfdfead` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `09b67f422ea5` · [字段定义](../../DATASET.md)*

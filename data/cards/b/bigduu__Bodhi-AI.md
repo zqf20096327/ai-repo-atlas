@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/bigduu/Bodhi-AI) · [官网](https://bigduu.github.io/Pavilion/) · 个人维护 · 中文 README
 
-**面向项目开发者的开源桌面 AI agent，读取文件并执行修改**
+**与本地 AI agent 协作的桌面应用：读改文件、审查命令**
 
-基于 Tauri 的桌面端 Bodhi agent 外壳：用户选定项目文件夹与模型后，可让 agent 读取文件、运行命令或修改代码，并在聊天界面审查其工具调用与审批请求；负责 Bamboo 运行时的启动/复用与健康检查，打包版可打开 Bamboo 托管的 Lotus Next UI。提供 macOS（Apple Silicon, macOS 13.5+）、Windows（x64/ARM64）、Linux（x64/ARM64）安装包，也支持终端脚本与 Homebrew tap 安装；会话保存在本地计算机上。
+基于 Tauri 的开源桌面应用，用于在项目文件夹中与 AI agent 协作：用户选择模型，让 agent 读取或修改文件，并在对话中审查其执行的命令与审批请求。首次启动会下载并启动 Bamboo 引擎，加载 Bamboo 托管的 Lotus Next 界面，二者可在应用内管理与更新。支持从 README 中解析测试命令。会话存储在本机；配置的模型提供方与远程工具可能收到文件内容与命令输出。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 选文件夹和模型即可让 agent 读文件、跑命令、改代码
-- 聊天界面审查工具调用与审批
-- 会话本地保存，local-first 设计
-- 支持 Homebrew tap 安装与下载源/代理切换
+- 选择模型后让 agent 读取/修改项目文件，并审查其运行的命令
+- 从项目 README 中解析出测试命令（无需实际运行）
+- 管理 Bamboo 引擎的启动/复用与健康状态，以及 Lotus Next 界面的更新
+- 安装包覆盖 macOS（Apple Silicon）、Windows（x64/ARM64）与 Linux（x64/ARM64）
 
 ## 适用场景
 
-- 让 agent 读取项目 README 并找出测试命令
-- 在桌面端审查 agent 的每一步工具调用
-- 用本地模型在个人项目上运行自动化任务
+- 让 AI agent 在指定项目文件夹中读取或修改文件
+- 在对话中审查并批准 agent 执行的命令
+- 在桌面端管理本地 agent 引擎与其 UI 组件的版本与更新
 
 ## 场景标签
 
@@ -37,8 +37,8 @@
 
 ## 证据(README 行号)
 
-> L7: Bodhi is an open-source desktop agent for your projects. Pick a folder and a model, then ask it to read files, run c
-> L15: The release has installers for Apple Silicon Macs (macOS 13.5+), Windows x64 and ARM64, and Linux x64 and ARM64.
+> L5: Bodhi is an open-source desktop app for working with an AI agent in a project folder. Choose your model, ask the age
+> L15: On first launch, Bodhi downloads and starts the Bamboo engine and loads the Lotus Next interface. You can manage bo
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `fc5fb544b8b0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3e2583b9929c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/DrinkTea905/zotero-paper-outline) · 个人维护 · 中文 README
 
-**Zotero 插件：自动生成论文整篇总结与可跳转层级目录**
+**Zotero 论文阅读插件：生成整篇总结与可跳转层级目录**
 
-面向 Zotero 7-10 的论文阅读插件：新文献入库后自动或手动生成结构化中文整篇总结（存为子笔记）与带页码跳转的层级目录（显示在阅读器大纲栏，翻页自动高亮）。优先读取 PDF 自带书签，无书签才调用模型生成目录；扫描版 PDF 经 MinerU 识别并本地持久化缓存。模型栏可留空自动追新，支持一键拉取模型与连接测试。以 .xpi 安装包分发，MIT 许可。
+面向 Zotero 7–11 的开源插件（MIT），入库 PDF 后自动生成结构化中文整篇总结（存为子笔记）与带页码的层级目录及逐节摘要（显示在阅读器大纲栏），点击章节跳转正文并高亮当前章节。优先读取 PDF 自带书签，缺失时才调用 LLM 生成。扫描 PDF 经 MinerU OCR 识别并本地持久化缓存。支持多学科总结模板、连接测试、模型自动追新；不提供聊天窗口。以 .xpi 安装包分发，配置自动更新。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 入库自动处理与右键手动生成，批量导入自动排队
-- 可跳转层级目录+逐节摘要，支持 Markdown 一键导出
-- 多学科总结模板与自定义提示词
-- 扫描 PDF 经 MinerU 识别，结果本地缓存复用
+- 自动与手动两种处理方式，入库后排队生成总结与目录
+- 可跳转层级目录、当前章节高亮、一键导出 Markdown
+- MinerU OCR 识别扫描 PDF 并本地持久化缓存
+- 接入 DeepSeek、Kimi、智谱、通义、硅基流动与本地 Ollama 等多种后端
 
 ## 适用场景
 
-- 文献入库后自动得到整篇总结，快速判断是否精读
-- 阅读时点击大纲目录直接跳到对应正文页
-- 把扫描版论文识别成文字后再做总结和目录
-- 把目录和摘要复制为 Markdown 整理进笔记
+- 新论文入库后自动生成中文总结供回顾引用
+- 阅读扫描版论文前先做 OCR 再生成目录
+- 按学科模板梳理法学、理工等不同类型论文
 
 ## 场景标签
 
@@ -38,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L27: > **Paper Outline** is an open-source Zotero plugin (Zotero 7 / 8 / 9 / 10, MIT license) that turns imported PDFs i
-> L36: Paper Outline 是一个专注、轻量的 Zotero 论文阅读插件。它不提供聊天窗口，而是直接完成阅读前最耗时间的几件事：
-> L137: |服务商|说明|
+> L27: > **Paper Outline** is an open-source Zotero plugin (Zotero 7 / 8 / 9 / 10 / 11, MIT license) that turns imported P
+> L38: - 通读论文并生成结构化的中文整篇总结，支持按学科切换总结模板；
+> L127: ### 7. 支持国内主力与本地 AI 服务
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `93deb2c53ce1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6df9a7f15bbc` · [字段定义](../../DATASET.md)*

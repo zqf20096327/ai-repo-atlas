@@ -2,9 +2,9 @@
 
 ⭐ 34 · Zig · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/CerebralCoding/refract) · 个人维护
 
-**Apple Silicon 上的纯 Zig+Metal LLM 推理引擎**
+**Apple Silicon 上的 Zig+Metal 纯本机 LLM 推理引擎**
 
-面向 macOS 26.0+ arm64 的实验性推理引擎，以纯 Zig 与 Metal 4 实现，无需 Python/PyTorch/MLX/llama.cpp 依赖。支持多款架构（自研 Muse-Glimmer、Qwen MoE 与混合架构、PHOTON 层级架构），提供纯 8-bit HINT8-PC 权重、投机解码（DFlash-2 + MTP 级联）、内置视觉塔、OpenAI 兼容 HTTP/SSE 服务与聊天 CLI。README 明确标注为预发布实验软件，接口与检查点格式在 1.0 前可能变更。
+以 Zig 编写、直接调用 Apple Metal 4 框架的 LLM 推理引擎，面向 macOS 26.0+ arm64 的 Apple Silicon 设备。支持多种架构的 HINT8-PC 8-bit 量化模型、推测解码（DFlash-2/MTP/Suffix 级联）、连续批处理、视觉塔与 1M 上下文，内置 `refract serve` HTTP/SSE 服务与 `refract chat`，兼容 OpenAI 风格接口与 Jinja2 聊天模板。模型权重不随仓库分发，预转换 checkpoint 发布在 Hugging Face。README 声明为实验性预发布软件，CLI/API/格式可能变更，官方验证平台为 M5 Max/128 GiB。
 
 ## 筛选速览
 
@@ -20,20 +20,20 @@
 
 ## 能力要点
 
-- 纯 Zig + Metal 4 实现，零 Python/JS/MLX/PyTorch/llama.cpp 运行时依赖
-- HINT8-PC 纯 8-bit 量化权重利用 Apple M5 NAX W8A8 硬件执行
-- 内置 DFlash-2 + SuffixDecoding/MTP 投机解码与连续批处理解码
-- refract serve 提供 OpenAI 兼容 HTTP/SSE 服务、工具调用解析与 Prometheus 指标
+- 纯 Zig + Metal 4 实现，无 Python/MLX/PyTorch/llama.cpp 依赖
+- 纯 8-bit HINT8-PC 量化与 M5 NAX W8A8 神经加速器内核
+- 推测解码：嵌入式 DFlash-2 + SuffixDecoding/MTP 级联可切换
+- `refract serve` 提供 HTTP/SSE OpenAI 风格服务与 Prometheus /metrics
 
 ## 适用场景
 
-- 在 Apple Silicon Mac 本地运行 8-bit 量化大模型推理
-- 为支持的工具调用与多模态输入搭建本地 OpenAI 兼容服务
-- 研究层级 PHOTON 架构与投机解码级联
+- 在 Apple Silicon Mac 上本地运行 Qwen/Muse 系列量化模型
+- 以 OpenAI 兼容 HTTP 接口在本机对外提供推理服务
+- 研究 8-bit 量化与推测解码在统一内存 GPU 上的实现
 
 ## 场景标签
 
-`推理引擎` · 领域:训练与推理
+`推理引擎` `模型量化` · 领域:训练与推理
 
 ## 证据(README 行号)
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `121986bba483` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `537deed22158` · [字段定义](../../DATASET.md)*

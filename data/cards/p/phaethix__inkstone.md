@@ -1,10 +1,10 @@
 # phaethix/inkstone
 
-⭐ 19 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护 · 中文 README
+⭐ 19 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/phaethix/inkstone) · [官网](https://phaethix.github.io/inkstone/) · 个人维护
 
-**面向创作者的 小说转漫画 生产 Agent，无需 GPU**
+**小说转漫画的垂直 Agent：模型主导、预算受限、可断点续跑的生产流水线**
 
-Inkstone 接收本地 txt 小说与免费 Agnes API key，以模型驱动的 Agent 循环调度固定漫画流水线工具（分章、抽取、视觉设定、分页、绘制、评审、排版、导出 PDF/CBZ/PNG）。循环而非模型控制预算、人工门、断点恢复与审计追踪；可选编剧/画师/排版/评审四角色 --team 模式。角色一致性经 L1 提示描述与 L2 img2img 冻结肖像实现，L3 PIL/OpenCV 叠加默认关闭。提供一次性批量命令与本地 Web UI。
+本地优先的垂直漫画生产 Agent：输入 txt 小说与 Agnes API key，模型每回合选择一个生产步骤（规划→角色/视觉圣经→绘制→VLM 审稿重绘→排版→导出），循环层负责预算硬停、人工门禁与 checkpoint 恢复。跨章节合并 visual_bible.json 以保持角色一致性，提供 19 项指标的离线评估（inkstone eval --strict）与可选的编剧/画师/排版/审稿四角色 --team 模式。默认免 GPU，导出 PDF/CBZ/PNG。
 
 ## 筛选速览
 
@@ -14,33 +14,32 @@ Inkstone 接收本地 txt 小说与免费 Agnes API key，以模型驱动的 Age
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `cpu-ok` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Agent 每回合选择一个生产工具，预算/门/断点由循环强制执行
-- image/chat/turn/时长四类独立预算，超支即停或暂停
-- agent_state.json + agent_trace.jsonl 支持从中断处恢复
-- inkstone eval --strict 输出漫画原生指标，缺失证据记为 absent
+- Director loop：模型逐步决策，循环层管理预算、门禁与 checkpoint
+- 跨章节 Visual Bible 合并角色特征以维持一致性
+- --image-budget 硬停 + 人工门禁拒绝导出 + 同 --out 断点续跑
+- 19-metric 离线评估，缺失证据记为 absent
 
 ## 适用场景
 
-- 把长篇小说批量转成分格漫画并导出 CBZ
-- 需要人工审核环节控制漫画导出的生产流程
-- 无 GPU 环境下用免费模型生成漫画分格
-- 对运行轨迹做审计与断点续跑的 Agent 实验
+- 把长篇小说批量转成角色一致的漫画 PDF/CBZ
+- 长篇制作中途失败后从 checkpoint 恢复继续
+- CI 中用离线 eval 对提交的运行结果做回归打分
 
 ## 场景标签
 
-`图像生成` `多模态` · 领域:内容生成
+`图像生成` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L11: **Inkstone is a comic-production Agent.** Give it a local `txt` novel and a free
-> L33: - **Agent-directed production** — `inkstone agent` runs a model that chooses one
-> L81: **This is a vertical Agent, not a framework.** The tool set is the comic
+> L17: **Inkstone is a local-first vertical comic-production Agent.** Give it a raw
+> L22: default. This is a vertical Agent, not a framework — the pipeline is the
+> L35: - **Director loop.** `inkstone agent` lets the model choose one production
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `871ed26ef5cd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `841ae24c7533` · [字段定义](../../DATASET.md)*

@@ -2,15 +2,15 @@
 
 ⭐ 48 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/takeshy/obsidian-llm-hub) · 个人维护
 
-**Obsidian 笔记 AI 插件：对话笔记、RAG 语义搜索与可视化工作流**
+**Obsidian 插件：笔记对话、语义检索与工作流自动化**
 
-免费开源的 Obsidian AI 助手插件，功能覆盖三类：与笔记对话的聊天界面、基于本地向量检索的语义搜索（RAG）与 PDF 预览、由 25 种节点组成的可视化工作流编辑器。通过 function calling 让 AI 读取、写入、搜索和编辑笔记，带 diff 视图的编辑历史与密码加密。支持同时配置多个提供方并在聊天中切换模型；桌面端可接入 Ollama、LM Studio、vLLM 等本地模型及 Claude Code、Codex CLI 等命令行工具（用账号免 API key），iOS 与 Android 为实验性支持。
+面向 Obsidian 用户的 AI 助手插件，提供三类功能：与所选 LLM 供应商的聊天界面、基于本地向量索引的库内语义搜索（RAG），以及带 27 种节点类型的可视化工作流构建器。通过函数调用让模型读取、写入和检索笔记，支持多供应商同时配置与聊天中切换模型，可配合 Ollama、LM Studio、vLLM 等本地运行时或 Antigravity/Claude Code/Codex 等 CLI 后端（账号认证、无需 API key）。提供编辑历史 diff 追踪、聊天历史加密、Gemini/OpenAI 实时语音对话；iOS 与 Android 为实验性支持。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
+| AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- 多提供方聊天：Gemini/OpenAI/Anthropic/OpenRouter/Grok + 本地模型与 CLI 后端
-- 本地向量 RAG 语义搜索，含专用搜索标签页与结果转聊天
-- 25 种节点的可视化工作流编辑器自动化多步任务
-- Live 语音对话（Gemini/OpenAI），Tavily/Brave 网络搜索与图像生成
+- 多供应商聊天：Gemini/OpenAI/Anthropic/OpenRouter/Grok/本地 LLM/CLI 后端
+- 本地向量语义搜索（RAG），含专用搜索标签页与结果转聊天流程
+- 可视化节点编辑器的工作流自动化（27 种节点类型）
+- AI 笔记编辑历史 diff 追踪与聊天历史密码加密
 
 ## 适用场景
 
-- 在 Obsidian 中用自然语言与笔记对话、按语义检索库内内容
-- 用可视化工作流自动化多步笔记处理任务
-- 通过 Ollama/vLLM 本地模型离线使用 AI 功能
-- 用账号型 CLI（Claude Code/Codex）免 API key 使用旗舰模型
+- 在 Obsidian 中用自然语言提问并让 AI 读取、编辑我的笔记
+- 对整个 vault 做语义搜索找到相关笔记和 PDF
+- 把多步骤的笔记处理任务做成可视化工作流自动执行
+- 离线环境下用 Ollama 等本地模型聊天和检索
 
 ## 场景标签
 
-`知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
+`AI 助手` `知识库管理` `RAG` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `c60c73f6ecaa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `3398c91fe149` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · GPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/Sh1fuIs/urPal) · [官网](https://github.com/Sh1fuIs/urPal/releases/latest) · 个人维护
 
-**Windows 桌面 AI 代理：语音指挥两个代理并行操作应用与浏览器**
+**Windows 桌面 AI 代理：双代理并排比较网站、语音改道**
 
-开源（GPL-3.0）的 Windows 桌面代理工具，用户用自己的 Gemini API key 驱动：可同时运行两个代理，各自在浏览器窗口中执行网页任务（如跨电商比价），语音可中途重定向其中一个而不打断另一个。通过向 Windows 读取控件名称、类型与位置来定位按钮，按控件类型选择按压方式；发送/发布/购买/删除前弹出卡片等待用户确认；任务结束后由第二个 Gemini 会话自查结果。提供 Windows 安装包，无需管理员权限，尚未代码签名。
+开源（GPL-3.0）的 Windows 桌面自动化代理应用，定位为 OpenAI Skydive 的开源替代。用户用语音或文字下达任务，代理在真实 Windows 应用与浏览器中代为操作；支持两个代理各占一个浏览器窗口并排比较同一商品，语音中改指令时一个继续、另一个切换目标。机制上通过 Windows 无障碍接口按名称定位按钮而非截图猜测，只共享工作窗口，发送/购买/删除前弹出卡片等待用户确认。使用用户自备的 Gemini Live API key。
 
 ## 筛选速览
 
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- 双代理并行的浏览器任务，语音可中途重定向其一
-- 读取 Windows 控件名称与位置定位按钮，多数操作不占用鼠标
-- 发送/购买/删除类操作弹出卡片等待用户确认
-- 长任务后由第二个 Gemini 会话核对执行结果
+- 双代理并排工作，语音中途改道时互不中断
+- 通过 Windows 无障碍信息按名称定位控件，多数点击不动用鼠标
+- 发送、发布、购买、删除等操作前弹卡确认
+- 任务后自查：第二个 Gemini 会话核对每项要求
 
 ## 适用场景
 
-- 在 Amazon 与 Flipkart 等站点间并排比价
-- 语音下达任务并中途改道，如换一家商店继续查
-- 让代理在记事本、计算器、画图等 Windows 应用中代为操作
+- 在两个电商站点间并排比较同一商品价格
+- 语音口述任务让代理在 Windows 应用中代为完成
+- 无需管理员权限的桌面自动化（安装器免 admin）
 
 ## 场景标签
 
-`多智能体` `GUI 自动化` `AI 助手` `浏览器自动化` · 领域:Agent 开发
+`多智能体` `GUI 自动化` `AI 助手` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
+> L3:  Best alternative to OpenAI Skydive
 > L5:  Tell Fast urPal what you need. Watch it work across your Windows apps.
-> L27: Ask Fast urPal to compare the same headphones on Amazon India and Flipkart. Each agent gets a browser window and a 
 > L101: You talk, and one model does everything: **Gemini 3.8 Live** hears you, sees the window and decides what to press.
 
 ## 星数曲线
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d0386498c4ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bcc7024763ad` · [字段定义](../../DATASET.md)*

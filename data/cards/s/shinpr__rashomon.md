@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/shinpr/rashomon) · 个人维护 · 中文 README
 
-**对 skill 与 prompt 做盲评 A/B 对比的 Claude Code 插件**
+**为 Claude Code 用户提供 skill/prompt 盲评 A/B 对比的评测插件**
 
-以 Claude Code 插件形式提供的评测工具：将同一任务在基线版本与修改版本下分别运行，评估者在不知晓版本来源的情况下对比结果，输出 ship/revise/reject 等Recommendation。机制包括 Git worktree 隔离执行、多轮配对试验、四类变更分类（结构/上下文/表达/方差）。支持评测新 skill、skill 修订与 prompt 优化，Codex 插件仅含 prompt-optimization。需 Python 3 与 Git 2.5+。
+以 Claude Code 插件形式安装的评测工具：对同一任务在基线版本与修改版本下运行配对试验，评估者在不知晓版本归属的情况下盲评输出，报告 skill 的 ship/revise/reject 建议、prompt 的优化决策与 A-E 分级。机制包括 Git worktree 隔离执行、重复配对试验、四类变更分类（结构/上下文/表达/方差）。评测工作流仅限 Claude Code；Codex 与 Antigravity CLI 仅提供独立的 prompt-optimization 插件。依赖 Git 2.5+ 与 Python 3。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 盲评 A/B 对比：评估者先判质量再看版本归属
-- Git worktree 隔离执行与重复配对试验
-- 输出 ship/revise/reject 与四级评级报告
-- 变更四分类区分真实改进与模型方差
+- 基线与修改版本的盲评配对对比，输出 ship/revise/reject 建议
+- Git worktree 隔离执行与多次配对试验降低偶然结果影响
+- 四类变更分类区分真实改进与正常模型方差
+- 同时覆盖新建 skill、更新 skill 与 prompt 优化三种评测
 
 ## 适用场景
 
-- 发布 skill 前验证其是否改善 agent 行为
-- 对比优化后的 prompt 与原版执行质量
-- 评估 skill 修订是否构成实质改进
+- 发布前验证新 skill 是否真的改善 agent 行为
+- 判断 skill 修订版本是否优于旧版本
+- 评估 prompt 优化是否改变执行质量
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L8: **Find out whether a skill improves agent behavior before you ship it.**
 > L14: Rashomon tests that possibility. It runs the same task under a baseline and a changed version, then compares the re
 > L18: Rashomon is a Claude Code plugin. Skill evaluation requires Python 3 and Git 2.5 or later.
+> L66: The comparison focuses on observable results: correctness, completeness, constraint handling, and behavioral differ
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b22ed46b0b0b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `5d1be4f7036a` · [字段定义](../../DATASET.md)*

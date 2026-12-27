@@ -2,9 +2,9 @@
 
 ⭐ 22 · Rust · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/TheApathy/flux-engine) · [官网](https://theapathy.github.io/flux-engine/) · 个人维护
 
-**面向 Blackwell GPU 的 Rust+PTX 本地 LLM 推理引擎与推理服务器**
+**面向 Blackwell GPU 的 Rust 原生 LLM 推理引擎与服务端**
 
-用 Rust 与定制 Blackwell CUDA/PTX 内核实现的 LLM 推理服务器 flux-server，推理二进制不含 Python。面向 GB10/DGX Spark（sm_121a）、RTX PRO 5000/6000 等 SM120 硬件，也编译 SM103、Apple Silicon Metal 4 与 Slang（Vulkan/WebGPU）后端。提供 OpenAI 与 Anthropic 兼容 API、Ollama 模型发现端点、SSE 流式、连续批处理、MTP/DFlash2 投机解码、NVFP4/FP8/QTIP 量化、radix 前缀缓存、xgrammar 结构化输出、Prometheus 指标与 TUI/Web UI，并以 Z3/TLA+ 模型检查与 CI PTX/SASS 零溢出门禁做不变式检查。许可证为 AGPL-3.0-only。
+以 Rust 编写、附带自研 Blackwell CUDA/PTX 内核的 LLM 推理服务器，推理二进制不依赖 Python 运行时。提供 OpenAI 与 Anthropic 兼容 API、Ollama 模型发现端点、SSE 流式与连续批处理，支持 DFlash2/MTP 投机解码、NVFP4/FP8/QTIP 量化、radix 前缀缓存、结构化输出、Prometheus 指标及 TUI/Web UI。针对 GB10（DGX Spark）与 SM120（RTX PRO 6000 等）编译专用内核，亦列出 SM103、Apple Metal、Vulkan/WebGPU 后端；README 以基准数据表为主，未含面向普通用户的安装说明。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 原生 Rust 单二进制推理服务器，推理路径零 Python 依赖
-- OpenAI/Anthropic 兼容 API 加 Ollama 模型发现端点
-- NVFP4/FP8/BF16 多精度与 MTP/DFlash2 投机解码，支持最长 1M 上下文
-- 19 项 Z3 SMT 证明与 CI PTX/SASS 零溢出门禁等形式化检查机制
+- OpenAI / Anthropic 兼容 API 加 Ollama 模型发现端点
+- NVFP4、FP8、QTIP 量化与 DFlash2/MTP 投机解码
+- 针对 GB10 与 SM120 编译的专用 CUDA/PTX 内核
+- Z3/TLA+ 形式化校验与 SLSA L3 供应链证明
 
 ## 适用场景
 
-- 在 DGX Spark/GB10 或 RTX PRO 6000 上本地运行 Qwen 等开源模型
-- 为已有 OpenAI/Anthropic 客户端提供本地推理 API 接入
-- 需要 128K-1M 长上下文与批量推理服务的部署
-- 在 Apple Silicon 上通过 Metal 后端运行推理
+- 在 DGX Spark 或 RTX PRO 6000 上本地部署大模型推理服务
+- 为已有应用提供 OpenAI/Anthropic 兼容的本地推理端点
+- 需要长上下文（1M 级）推理的场景
 
 ## 场景标签
 
@@ -38,8 +37,7 @@
 
 ## 证据(README 行号)
 
-> L19: **Flux Engine** (`v1.3.4`, `AGPL-3.0-only`) is an independently maintained Rust + CUDA/PTX LLM inference engine bui
-> L21: - **Native Rust + Blackwell CUDA/PTX + Typed Multi-Backend Kernels:** Single native inference binary (`flux-server`
+> L5:  Self-contained Rust + custom Blackwell CUDA/PTX LLM inference server.
 > L22: - **Drop-In Serving, Zero-Decode Decisions & Operations:** OpenAI (`/v1/chat/completions`, `/v1/responses`), Anthro
 
 ## 星数曲线
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `4ffff742502d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f9d0f635be2a` · [字段定义](../../DATASET.md)*

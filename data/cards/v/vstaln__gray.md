@@ -2,9 +2,9 @@
 
 ⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/vstaln/gray) · [官网](https://gray.alignment.id) · 个人维护
 
-**终端编码 AI agent：单 Rust 二进制，自带会话与工具**
+**终端编码 Agent：单 Rust 二进制，自选模型**
 
-Gray 是一个以单个静态 Rust 二进制分发的终端编码 agent。工具集为纯 Bash 执行，会话以 JSONL 格式保存并可恢复，上下文窗口可自动压缩；通过 skills 与 plugins 机制扩展能力，含 memory 与定时任务（cron）。通过 /models 命令选择 provider 与模型，支持 Claude、OpenAI 兼容端点及通过 Ollama 接入本地模型，使用用户自己的 API key。README 提示其以用户权限运行模型生成的 shell 命令且无内置沙箱，不受信任务建议用容器或 VM。
+以单个静态 Rust 二进制分发的终端编码 Agent：工具仅限 Bash，会话以 JSONL 保存并可恢复，带自动压缩的上下文窗口、技能、插件与定时任务机制。通过 /models 选择供应商与模型，支持 Claude、OpenAI 兼容端点及经 Ollama 的本地模型，使用用户自己的 API key。提供 Linux/macOS/Windows 安装脚本、Linux 与 macOS 桌面应用，需从源码构建时用 cargo。README 提示其以用户权限运行模型生成的 shell 命令且无内置沙箱，不信任任务建议用容器或 VM。
 
 ## 筛选速览
 
@@ -16,21 +16,20 @@ Gray 是一个以单个静态 Rust 二进制分发的终端编码 agent。工具
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 单静态 Rust 二进制分发，curl 脚本安装
-- JSONL 会话保存/恢复与自压缩上下文窗口
-- skills、plugins、memory 与 cron 定时任务扩展
-- 接入 Claude、OpenAI 兼容端点或 Ollama 本地模型
+- 单个静态 Rust 二进制，终端编码 Agent
+- JSONL 会话保存与恢复，自动压缩上下文窗口
+- 支持 Claude、OpenAI 兼容端点与 Ollama 本地模型
+- 插件系统覆盖技能、记忆与定时任务
 
 ## 适用场景
 
-- 在终端里让 agent 编码、修改仓库代码
-- 恢复此前的编码会话继续工作
-- 用本地模型通过 Ollama 驱动编码 agent
-- 通过插件配置定时任务与记忆能力
+- 在终端里让 AI 代理完成编码任务
+- 用自有 API key 接入多家模型供应商
+- 在无沙箱需求下以用户权限运行模型生成的命令
 
 ## 场景标签
 
@@ -39,7 +38,7 @@ Gray 是一个以单个静态 Rust 二进制分发的终端编码 agent。工具
 ## 证据(README 行号)
 
 > L3:  A terminal coding agent. One Rust binary, your choice of model.
-> L26: In Gray, type `/models` to pick a provider and model. Use Claude, an OpenAI-compatible endpoint, or a local model t
+> L38: In Gray, type `/models` to pick a provider and model. Use Claude, an OpenAI-compatible endpoint, or a local model t
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `b0911c5cf2dc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `029854169b78` · [字段定义](../../DATASET.md)*

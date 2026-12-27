@@ -2,9 +2,9 @@
 
 ⭐ 95 · Python · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/2033672081-glitch/NoteLens) · 个人维护 · 中文 README
 
-**将乐谱 PDF/图片转成可编辑 MusicXML 与 MIDI 的桌面 OMR 工作台**
+**把乐谱 PDF/图片转成可编辑 MusicXML 与 MIDI 的桌面 OMR 工作台**
 
-NoteLens 是开源桌面光学乐谱识别工作台，将最多 64 页管弦乐总谱的 PDF/图片转出 MusicXML 4.0 与 MIDI，保留连奏线、力度、歌词等语义，并把意/德/法/英/俄语表情术语规范化为记谱软件通用术语。架构为本地确定性几何引擎（谱表追踪、3×小节切片、拍数守恒校验、DTD 验证）配合用户自备的多模态视觉模型 API 或桌面 AI Agent，支持多 Agent 跨页并行。Windows 提供免安装便携包（内嵌 Python 与本地权重），macOS/Linux 从源码运行，仅 CPU 即可运行。
+桌面光学乐谱识别工作台，将最长 64 页的管弦乐总谱 PDF 与图片转为可编辑的 MusicXML 4.0 与 MIDI。本地确定性几何引擎负责谱线追踪、小节切分与节拍守恒校验，多模态识别通过用户自备的 VLM API 或桌面 AI Agent 完成，另提供五语言表情术语归一化、并排校对、光擦除覆盖与离线播放导出。Windows 提供免安装便携包，macOS/Linux 需从源码运行；仅 CPU 即可运行，弱模型适配仍在进行中。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ NoteLens 是开源桌面光学乐谱识别工作台，将最多 64 页管弦乐�
 
 ## 能力要点
 
-- 本地几何引擎 + 外接 VLM 的两段式识别流程
-- MusicXML 4.0/MIDI/分谱 ZIP/.wav 多格式一键导出
-- 5 语种表情术语自动规范化
-- 多 Agent 跨页并行处理长篇总谱
+- 本地几何引擎与用户自配 VLM API 协作完成转谱，支持 64 页 21 声部总谱
+- 输出 MusicXML 4.0（含 DTD 校验）、MIDI、分谱 ZIP 与离线 .wav 音频
+- 五语言（意/德/法/英/俄）表情术语自动归一化
+- 多 Agent 跨页并行处理多页乐谱
 
 ## 适用场景
 
-- 把扫描旧乐谱转成可在 MuseScore/Sibelius 编辑的文件
-- 处理多声部独奏或管弦乐总谱的数字化转录
-- 为 DAW 制作提供 MIDI/.wav 音频导出
+- 把管弦乐总谱或钢琴谱扫描件转成可在 MuseScore/Sibelius 中编辑的乐谱
+- 整理摇滚乐队 TAB 教材并保留吉他/贝斯 TAB 轨道
+- 对倾斜老旧扫描件去歪斜后转谱并校对连奏与力度记号
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:音乐/乐谱数字化工具
 
 ## 证据(README 行号)
 
 > L5: **Open-source desktop OMR workbench that turns sheet music PDFs & images — up to 64-page 21-staff orchestral full sc
-> L20: NoteLens combines a **local deterministic geometry engine** with **strong multimodal vision models** (via your own 
-> L74: 3. **Flexible Model Connection (VLM API & Parallel Agents)** — Connect any OpenAI-compatible, Gemini, Claude, or se
+> L24: NoteLens combines a **local deterministic geometry engine** with **strong multimodal vision models** (via your own 
+> L78: 3. **Flexible Model Connection (VLM API & Parallel Agents)** — Connect any OpenAI-compatible, Gemini, Claude, or se
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `66df01f745e1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b2ca32a91704` · [字段定义](../../DATASET.md)*

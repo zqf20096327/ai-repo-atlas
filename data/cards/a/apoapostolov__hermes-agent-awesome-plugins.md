@@ -2,9 +2,9 @@
 
 ⭐ 73 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/apoapostolov/hermes-agent-awesome-plugins) · 个人维护
 
-**为 Hermes Agent 提供的 27 个插件包，覆盖配额、会话与记忆管理**
+**为 Hermes Agent 桌面与 CLI 用户提供 28 个插件的插件包**
 
-面向 Hermes Desktop 与 CLI 工作流的 Python/JavaScript 插件集合，共 27 个插件、其中 25 个有公开版。功能包括统一查看各模型服务商的配额余量与轮换、停滞工具中断控制、推理与迭代预算计量、会话外观/置顶/滚动、记忆写入审批队列、RSS 阅读器等。仓库分 personal 与 public 两棵树：personal 版可触及 Desktop 内部，Desktop 更新可能失效；public 版遵循插件 SDK 合约。MIT 许可，通过 hermes plugins install 命令安装。
+面向 Hermes Desktop/CLI 的可安装插件集：覆盖 provider 配额查看与密钥轮换、卡死工具中断、推理与迭代预算、会话外观/置顶/滚动、内存写入审批、RSS 阅读器、无线电播放等。分 personal/（深度依赖桌面内部接口，桌面更新可能失效）与 public/（遵守插件 SDK 契约）两棵树，21 个插件由 hermes-pack.yaml 以 SHA 钉住，可按 URL 单独安装。MIT 许可，Python 与 JavaScript 编写。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Provider Status 支持 17 家服务商的配额展示、多账号与低配额轮换
-- 记忆写入需经 Approve/Reject 审批队列确认
-- personal/public 双版本：SDK 合约版与触及 Desktop 内部版分离
-- Twenty-one plugins 由 hermes-pack.yaml 按 SHA 固定，可复现安装
+- 28 个插件、26 个有 public 版，21 个经 hermes-pack.yaml 钉版安装
+- Provider Status：多账号配额显示、低配额轮换、Grok/Codex OAuth
+- personal/public 双树：public 限定在 Hermes 插件 SDK 契约内
+- 从同一规范源生成两个版本并带一致性检查（Voice Gate）
 
 ## 适用场景
 
-- 统一监控多家 LLM 服务商的配额使用与重置窗口
-- 审批 agent 的记忆写入，避免自动落盘
-- 长会话中控制迭代与推理预算
-- 在 Hermes 里搭建自有的电台与 RSS 阅读界面
+- 在状态栏监控各 LLM provider 的配额并自动轮换密钥
+- 长会话中审批 agent 对记忆的写入
+- 给 Hermes 会话加自定义外观、置顶与自动滚动
 
 ## 场景标签
 
-`Agent 记忆` · 领域:Agent 开发
+`Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L7:  Plugins for Hermes Desktop: provider limits, long sessions, feeds, memory, the Windows desktop itself, and the agen
-> L72: |Provider Status · public|Status-bar quota used/remaining. DeepSeek and GLM peak/off-peak gauges with countdowns. M
+> L9:  Type: Plugin pack
+> L51: **public/** is the catalog edition. These builds stay inside the Hermes plugin SDK (`ctx.register*`, `host.state` /
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `8e4059e72f95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6d00041f5918` · [字段定义](../../DATASET.md)*

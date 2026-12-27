@@ -2,9 +2,9 @@
 
 ⭐ 25 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Emertels/Antigravity-Traducao-PTBR) · [官网](https://www.youtube.com/watch?v=jZhrmjrK5p4) · 个人维护
 
-**Google Antigravity Desktop 的巴西葡萄牙语完整本地化包**
+**Google Antigravity Desktop 的巴西葡萄牙语本地化补丁包**
 
-由 Emerson Teles 开发的 Antigravity（Electron 桌面 AI 编程应用）便携式翻译包，覆盖 app.asar 核心层、web-bundle 界面、命令面板、权限对话框、Windows 原生菜单、系统托盘及 Swarm Board/Android Device Hub 等侧边面板。内置便携版 Node.js 运行时，无需联网和安装依赖；采用动态 Patcher 检测已安装版本并保留官方构建号，修改前按版本备份 app.asar，提供一键还原原始英文状态。官方已原生支持 30 种语言（含 pt-BR），该包现仅作为历史存档保留。
+针对 Google Antigravity Desktop（Electron 应用）的巴西葡萄牙语便携本地化包：修改 app.asar 与 web-bundle，覆盖主界面、命令面板、权限对话框、Windows 原生菜单、系统托盘及 Swarm Board 等侧边面板。内置 Node.js 便携运行时，双击 BAT 脚本安装，按版本备份原文件并支持一键还原出厂英文；通过检测已装版本并保留官方构建号、保护 language_server 进程来保证安全。README 顶部公告称官方已原生支持 30 种语言，本包不再需要维护，仅作历史存档。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 覆盖 Electron 核心、Web 界面、原生菜单、托盘与多个侧边面板的完整本地化
-- 修改前按版本自动备份 app.asar，提供一键恢复出厂英文状态
-- 内置便携 Node.js 运行时，可从任意文件夹离线运行
-- 保护 language_server.exe 后台进程，不中断进行中的 agent
+- 便携包内置 Node.js 运行时，可离线从任意目录运行
+- 双击 BAT 两步应用翻译，一键还原英文原版
+- 按版本备份 app.asar，支持幂等重装与回退
+- 翻译覆盖核心界面、命令面板、MCP/技能设置页及各侧边面板
 
 ## 适用场景
 
-- 让旧版本 Antigravity 界面显示为巴西葡萄牙语
-- 官方更新覆盖后重新应用翻译补丁
-- 需要时一键还原为原厂英文界面
+- 在旧版 Antigravity 上获得全葡语界面
+- 安装官方更新后重新应用本地化
+- 需要随时恢复英文原版时使用还原脚本
 
 ## 场景标签
 
- · 领域:软件本地化/桌面工具
+ · 领域:软件本地化
 
 ## 证据(README 行号)
 
 > L16: Pacote portátil de tradução e localização completa do **Antigravity** para **Português do Brasil (`pt-BR`)**, desen
-> L52: - **🔧 Patcher Dinâmico Sem Downgrade:** Detecta automaticamente a versão instalada do Antigravity, preserva integra
+> L51: - **📦 Portátil e Autônomo:** Inclui runtime portátil do Node.js e pode ser executado diretamente de qualquer pasta 
+> L54: - **🤖 Proteção do Motor dos Agentes:** Preserva os processos em segundo plano do `language_server.exe` para não int
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `df227d8c4e45` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6d440c0186c5` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 19 · Java · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/opentron-it-com/OpenTron) · [官网](https://opentron.it.com/) · 个人维护
 
-**面向企业的 Java 多智能体编排引擎与机密计算运行时**
+**Java 21 多 Agent 编排器：单 JVM 高并发运行自主工作流**
 
-基于 Java 21 虚拟线程、Spring Boot 与 PostgreSQL 构建的有状态多智能体编排器，声称支持单 JVM 内万级并发任务，并提供机密 AI 引擎（CJAE）规范：可在 Google Cloud Confidential Space 与 AWS Nitro Enclaves 等 TEE 环境中运行，使用 Project Panama FFM API 做堆外内存清零，通过 @ConfidentialAI 注解声明式保护方法与工作流。仓库为 source-available，仅可查看评估，未授予使用、修改或商用权利，且 README 未提供安装运行步骤。
+基于 Java 21 虚拟线程、Spring Boot 与 PostgreSQL 的有状态多 Agent AI 编排器与安全运行时，宣称在单个 JVM 进程内支撑 10,000+ 并发任务，无需外置 Redis/Celery 等消息基础设施。附带 CJAE 机密计算规范：支持在 AWS Nitro Enclaves 与 Google Cloud Confidential Space 等 TEE 中运行，通过 Project Panama FFM 实现堆外内存清零、@ConfidentialAI 声明式防护与 OIDC/JWT 多租户校验。README 未提供安装步骤，仓库声明为 source-available，仅可查看评估，使用/修改/分发需书面许可。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- Java 21 虚拟线程实现单 JVM 内智能体编排与任务队列
-- CJAE 规范：TEE 隔离（AWS Nitro Enclaves / GCP Confidential Space）
-- Panama FFM 堆外 MemorySegment 与任务完成后内存清零
-- @ConfidentialAI 注解加 OIDC/JWT 多租户上下文校验
+- Java 21 虚拟线程实现单进程内多 Agent 工作流编排与内置任务队列
+- 支持 AWS Nitro Enclaves / GCP Confidential Space 的 TEE 隔离运行
+- @ConfidentialAI 注解式防护与堆外 MemorySegment 内存清零
+- 声称单 JVM 内 ~2,750 tasks/sec 吞吐与 100% 任务完成率基准
 
 ## 适用场景
 
-- 在 JVM 技术栈中构建多智能体自主工作流
-- 企业敏感数据场景下在 TEE 中运行 AI 工作负载
-- 以注解方式为 Spring Boot 方法添加机密计算保护
+- 在单 JVM 中高并发运行多 Agent 自主工作流
+- 企业敏感数据场景下在 TEE 中隔离运行 AI 推理与 RAG
+- 以强类型 Java 契约替代 Python 动态栈构建 Agent 系统
 
 ## 场景标签
 
-`多智能体` · 领域:Agent 开发
+`多智能体` `RAG` `Agent 框架` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
-> L25: **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**,
-> L42: For enterprise workloads demanding zero-trust security, JVMAI integrates the **Confidential Java AI Engine (CJAE)**
+> L29: **JVMAI** is a high-density, stateful multi-agent AI orchestrator and secure runtime built natively on **Java 21**,
+> L31: While mainstream AI frameworks rely on heavy, resource-leaking Python runtimes (LangChain, CrewAI, AutoGen) that qu
+> L111: This repository is source-available. The code is publicly visible for evaluation and review purposes only. No righ
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `b1d7fb828bfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `c6358b05043c` · [字段定义](../../DATASET.md)*

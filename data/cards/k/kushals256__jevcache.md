@@ -2,9 +2,9 @@
 
 ⭐ 25 · TypeScript · MIT · 推送 2026-12-24 · [GitHub](https://github.com/kushals256/jevcache) · [官网](https://morrowcache.vercel.app) · 个人维护
 
-**本地语义缓存代理：为 LLM 应用复用改写问题的答案**
+**给 OpenAI 兼容 API 的本地语义缓存代理：改写问题直接复用答案**
 
-面向 OpenAI 兼容 chat API 的本地代理，客户端只需改 baseURL 即可接入。命中路径分两种：精确匹配，或由 judge 模型判定存储答案是否完整回答新问题；未命中或 judge 不可达时请求原样转发上游。仅存储最终文本，tool_calls 一律返回不存储，保证 agent 动作真实执行；请求按 namespace 隔离，支持流式命中与 agent 轮次缓存。要求 Node 22.5+ 与上游 API key；judge 超时则失败放行。
+运行在本地的 OpenAI 兼容聊天 API 代理，客户端只需改 baseURL 接入。命中路径有三种：完全相同的请求直接复用；改写过的请求由裁判模型判定意图相同后返回存储答案；agent 重试同一轮次时复用最终文本。命中失败、裁判不确定或不可用时请求照常转发到上游 provider。只缓存最终文本，tool_calls 永不存储或重放，按命名空间隔离，失败时放行到上游。提供 CLI、统计面板、Docker 镜像与 Claude Code 插件。
 
 ## 筛选速览
 
@@ -13,27 +13,28 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `self-host` | docker 或自建部署 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- shortlist + judge 机制：相似度仅筛选候选，由 judge 模型确认意图一致后才返回缓存答案
-- tool_calls 永不存储或重放，agent 重试仅复用最终文本
-- 多种 judge 后端：云 Jev（OpenRouter）与本地 Kev/Laya/Laya MLX/System One，均无需修改客户端
-- 响应头披露 HIT/MISS 判定原因，附带统计面板与官方 Claude Code 插件
+- 改写问题的语义命中：shortlist 提候选、裁判模型裁定意图是否相同
+- Agent 轮次缓存：相同前文 + 改写末句可复用最终答案，tool_calls 永不重放
+- 裁判后端可选：云端 Jev（需 OpenRouter key）或本地 Kev/Laya/Laya MLX/System One
+- 响应头输出 HIT/MISS/BYPASS 判定与原因，带 /stats 统计面板
 
 ## 适用场景
 
-- 为频繁重复提问的 LLM 应用降低上游调用次数
-- agent 框架重试同一步骤时复用最终答案
-- 本地运行 judge、不依赖云端 key 的缓存方案
+- 为接入多个客户端的 OpenAI 兼容 API 减少重复调用
+- agent 重试同一步骤时避免重复付费调用模型
+- 无云端 key 环境下用本地裁判做改写命中
+- 用统计面板观察缓存命中率与 token 节省
 
 ## 场景标签
 
-`模型网关` · 领域:Agent 开发
+ · 领域:LLM 基础设施/缓存代理
 
 ## 证据(README 行号)
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `7cb5d8655264` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `928cac925717` · [字段定义](../../DATASET.md)*

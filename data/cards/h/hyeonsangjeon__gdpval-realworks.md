@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hyeonsangjeon/gdpval-realworks) · [官网](https://hyeonsangjeon.github.io/gdpval-realworks/) · 个人维护
 
-**在220个真实职业任务上评测LLM的可复现基准流水线**
+**评测 LLM 完成真实职业任务的基准流水线与证据面板**
 
-围绕 GDPVal Gold Subset（220 个任务、9 个行业、44 个职业）构建的可复现评测项目：YAML 定义实验，GitHub Actions 执行批处理，产出文件型工件（表格、报告、演示文稿等），经确定性校验、Self-QA 与独立评分流水线打分，结果汇总到 React 静态仪表盘。执行模式含 code_interpreter、subprocess、Docker 沙箱与 json_renderer 四种。云端批处理需要 Azure OIDC、Hugging Face 写令牌与 API 预算；本地仪表盘仅需 Git 与 Node.js 20+。
+面向 GDPVal Gold Subset 的可复现评测工程：220 个来自 9 个行业、44 种职业的真实专业任务（电子表格、报告、演示文稿等文件交付物），以 YAML 定义实验、GitHub Actions 执行、Docker 沙箱隔离生成代码、Parquet 保存结果，并用 React 静态面板展示排行榜、行业热力图、外部评分与成本记录。区分执行完成、工件完整性、Self-QA 与外部评分四种信号；本地面板路径无需云凭据与模型调用，云批量运行需 Azure OIDC 与 Hugging Face 写 token。
 
 ## 筛选速览
 
@@ -13,23 +13,23 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 220 个真实职业任务、9 行业、44 职业的 Gold Subset 评测
-- 执行完成、工件完整性、Self-QA、外部评分四类信号分离记录
-- Docker 沙箱执行（断网与资源限制）及不可变镜像摘要解析
-- 逐任务成本记录：推理成本与评分成本分开报告
+- 220 任务 / 9 行业 / 44 职业的 GDPVal Gold Subset 评测
+- configure→execute→preserve evidence→grade→compare 的可复现流水线
+- Docker 沙箱执行（禁网、资源限制）与四种执行模式
+- 静态 React 证据面板：排行榜、热力图、任务明细与评分分析
 
 ## 适用场景
 
-- 评测 LLM 在真实职业任务上产出文件的能力
-- 搭建可复现的 LLM 评测流水线并留存运行证据
-- 通过仪表盘对比各行业任务的完成率与外部评分
+- 我想在真实职业任务上批量评测 LLM 并留存可审计证据
+- 团队需要按行业对比模型的完成率、延迟与外部评分
+- 复现他人的评测实验并检查工件与成本记录
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L6:  A reproducible experiment pipeline and evidence dashboard for the GDPVal Gold Subset: 220 tasks across 9 sectors an
 > L91: **configure -> execute -> preserve evidence -> grade -> compare**. A YAML file
-> L92: defines the intervention; GitHub Actions records the run; the dashboard keeps
+> L125: Steps 0-7 own experiment execution and publication. External grading is a
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 mid · 依据 README sha `56f2c96428e9` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `e19b7753b6a6` · [字段定义](../../DATASET.md)*

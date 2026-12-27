@@ -2,15 +2,15 @@
 
 ⭐ 30 · HTML · NOASSERTION · 推送 2026-12-25 · [GitHub](https://github.com/ClickHouse/alexeyprompts) · [官网](https://clickhouse.com/blog/agentic-coding) · 组织维护
 
-**用 ClickHouse 后端查看 Claude Code 会话历史的查看器**
+**用 ClickHouse 查看与检索 Claude Code 会话历史的工具**
 
-由 ClickHouse 维护的 Claude Code 会话查看器：用 schema.sql 建库表，clickhouse-local 将 ~/.claude/projects 下的 .jsonl 会话上传至 ClickHouse（ReplacingMergeTree 去重），index.html 内嵌凭据直接在浏览器打开查询。支持 upload_incremental.sh 增量上传（适合 cron 定时与多机收集），可将 Codex 会话转换为 Claude Code 形状入库并在查看器中展示。README 提示会话含工具调用与文件片段等敏感信息，不建议公开分享。
+以 ClickHouse 为后端的会话查看器：从 ~/.claude/projects 读取 Claude Code 的 JSONL 会话并导入 ClickHouse，raw 表使用 JSON 类型提示、物化列与文本索引以加速 UI 查询；提供 upload_incremental.sh 做增量上传（按 path 与 ORDER BY 键去重、幂等、适合 cron），并支持通过 upload_codex.py 将 Codex 会话转换为 Claude Code 形状的行。用户编辑 index.html 填入数据库凭据后打开即可浏览。README 提醒会话导出可能含敏感信息，勿公开分享。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
+| AI 角色 | `ai-enhanced` | 去掉 AI 部分产品仍成立 |
 | 许可风险 | `none` | NOASSERTION |
 | 部署形态 | `None` |  |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,25 +20,25 @@
 
 ## 能力要点
 
-- clickhouse-local 上传本地 .jsonl 会话到 ClickHouse（ReplacingMergeTree 去重，幂等）
-- upload_incremental.sh 增量上传，支持多机收集与 cron 定时
-- Codex 会话转换入库并折叠子代理线程为 sidechain
-- 浏览器打开 index.html 即可用，可选用 Claude 运行分类脚本填充分类表
+- 读取 Claude Code JSONL 会话导入 ClickHouse，raw 表含物化列与文本索引
+- 增量上传脚本支持多机器收集、幂等去重、适合 cron 定时
+- upload_codex.py 将 Codex 会话转换为 Claude Code 形状的行（含工具调用、token 用量等）
+- index.html 查看器直接查询数据库
 
 ## 适用场景
 
-- 在浏览器中查询和浏览自己的 Claude Code 会话历史
-- 从多台机器收集会话并增量同步到 ClickHouse
-- 同时归档查看 Codex 会话记录
+- 汇总多台机器上的 Claude Code 会话并集中检索
+- 定时增量上传新会话到 ClickHouse
+- 将 Codex 会话导入同一查看器统一浏览
 
 ## 场景标签
 
- · 领域:AI 开发工具/数据分析
+ · 领域:开发者工具/数据查看
 
 ## 证据(README 行号)
 
-> L5: A viewer of Claude Code sessions with ClickHouse backend.
-> L22: Upload your sessions:
+> L5: A viewer of Claude Code and Codex sessions with a ClickHouse backend.
+> L11: Create the database and tables. The `raw` table uses JSON type hints plus a few
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `9cd0919ef09a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c399ce427936` · [字段定义](../../DATASET.md)*

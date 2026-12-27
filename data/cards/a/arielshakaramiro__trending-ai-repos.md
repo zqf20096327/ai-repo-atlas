@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/arielshakaramiro/trending-ai-repos) · 个人维护
 
-**每日追踪 GitHub 热门 AI 仓库并生成周度分析报告**
+**AI 开发者追踪 GitHub 每日趋势 AI 仓库的自动化数据集**
 
-通过 GitHub Actions 定时抓取 GitHub trending 页面，获取各仓库 topics 并用关键词与 AI topic 规则分类是否属于 AI，逐日追加到 CSV；每周一汇总生成本周语言分布、上升话题、持续性最高仓库的报告与图表，解析失败时回退到 Search API 并标记来源。数据可直接以 CSV URL 用 pandas 读取。运行方式为 fork 后触发 Actions 或本地 pip 安装依赖后执行 tracker.py，无需配置 secrets。
+由 GitHub Actions 每日自动运行的追踪项目：抓取 GitHub trending 页面，读取各仓库 topics 并按 AI 关键词与 AI 主题标签分类，逐日追加到 CSV；每周一生成含语言占比、上升话题、最持久仓库的图表报告，通过 auto-commit 更新 README 实时视图。抓取失败时回退到官方 Search API。数据自 2026-10 起累计，可用 pandas 直接读取；分类口径经 config.json 可自定义。
 
 ## 筛选速览
 
@@ -15,21 +15,21 @@
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 每日抓取 GitHub trending 并按 AI topics/关键词分类，写入 CSV
-- 每周自动生成语言分布、话题 movers 与持续性仓库报告
-- 页面解析失败时回退官方 Search API 并标记 search-fallback
-- 提供 config.json 自定义 AI 判定规则、话题过滤与抓取粒度
+- GitHub Actions 每日采集 trending 页并追加 CSV，无需配置 secrets
+- 每周报告含语言分布、话题 movers、最持久仓库统计
+- 提供 raw CSV 下载并用 pandas 分析的示例代码
+- AI 分类规则与抓取范围可通过 config.json 自定义
 
 ## 适用场景
 
-- 我想每天了解哪些 AI 仓库正在 GitHub 上热门
-- 用 pandas 直接分析这个仓库提供的每日趋势 CSV 数据
-- 关注本周 AI 生态里哪些话题（如 agents、mcp）在上升
+- 跟踪 GitHub 上 AI 相关仓库的每日趋势与热门话题变化
+- 分析 AI 项目的主要开发语言与生态走向
+- 把趋势 CSV 接入自己的分析流程做二次研究
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: A daily record of which AI repositories are trending on GitHub, with a weekly analysis of **which topics are rising*
-> L107: 3. **Classify.** A repo counts as AI if it carries an AI topic (`llm`, `ai-agents`, `rag`, `mcp`, `computer-vision
-> L108: 4. **Analyze weekly.** For each finished ISO week (Monday–Sunday):
+> L103: 3. **Classify.** A repo counts as AI if it carries an AI topic (`llm`, `ai-agents`, `rag`, `mcp`, `computer-vision
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `510bdd5ff23a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `38d726a4b4fb` · [字段定义](../../DATASET.md)*

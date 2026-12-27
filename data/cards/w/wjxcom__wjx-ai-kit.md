@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wjxcom/wjx-ai-kit) · [官网](https://www.npmjs.com/package/wjx-mcp-server) · 组织维护 · 中文 README
 
-**给 AI Agent 和开发者的问卷星 OpenAPI 工具包（SDK/CLI/MCP）**
+**问卷星 OpenAPI 的开发者工具包：SDK+CLI+MCP**
 
-问卷星官方开源的 OpenAPI 全栈工具包，由三层组成：TypeScript SDK 提供共享业务基础层，CLI 为默认主入口（不要求客户端支持 MCP，覆盖初始化、诊断、问卷创建、响应查询等完整能力），MCP Server 处于 secondary/maintenance-mode 定位，仅提供核心业务子集，部分功能保持 CLI-only。支持 AgentToken 与 ApiKey 两种凭据配置方式，提供问卷模板生成、--dry-run 预检、离线命令参考等机制。安装依赖 Node.js/npm 环境。
+问卷星官方开源的全栈工具包，包含三部分：TypeScript SDK 提供共享业务基础层，CLI 为默认主入口（不要求客户端支持 MCP，面向 AI Agent、自动化脚本与终端操作），MCP Server 为 MCP 客户端提供核心业务子集。功能覆盖问卷创建、回答查询与报告输出，凭据通过 AgentToken 或 ApiKey 配置，区分企业版、专业版与免费版权限。安装后命令名为 wjx，当前源码版本 0.4.9，npm 源尚未提供该版本时需从源码构建。
 
 ## 筛选速览
 
@@ -16,20 +16,20 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 三层结构：SDK 共享基础层 + CLI 完整主入口 + MCP Server 核心子集
-- CLI 为默认入口，不要求客户端支持 MCP
-- 支持 AgentToken/ApiKey 双凭据配置与环境变量 WJX_TOKEN
-- 提供 --dry-run 预检、离线命令参考与 JSONL 问卷模板生成
+- 三组件结构：SDK 共享基础层 + CLI 主入口 + MCP Server 核心子集
+- CLI 不依赖 MCP 客户端支持，可直接在终端、脚本与 CI 中运行
+- 提供一段可直接发给 AI 助手的自动安装配置提示词
+- 支持 AgentToken 与 ApiKey 双凭据，含同企业校验与 WJX_TOKEN 环境变量
 
 ## 适用场景
 
-- 在终端或 CI 脚本中自动创建问卷和拉取答卷数据
-- 让 AI Agent 通过 AgentToken 直接操作问卷星
-- 在 Claude Desktop/Cursor 等 MCP 客户端中调用问卷星核心功能
+- 在终端或 CI 脚本中批量创建问卷和拉取回答数据
+- 在 Claude Desktop、Cursor 等 MCP 客户端中接入问卷星
+- 让 AI Agent 通过 CLI 自动完成问卷创建与分析流程
 - 在 Node.js/TypeScript 程序中集成问卷星 OpenAPI
 
 ## 场景标签
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `bf4b2185dbfc` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3e955f91e180` · [字段定义](../../DATASET.md)*

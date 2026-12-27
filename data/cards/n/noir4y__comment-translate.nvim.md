@@ -2,9 +2,9 @@
 
 ⭐ 20 · Lua · MIT · 推送 2026-12-26 · [GitHub](https://github.com/noir4y/comment-translate.nvim) · 个人维护
 
-**Neovim 插件：用在线或本地 LLM 翻译代码注释与字符串**
+**Neovim 插件：用在线/本地 LLM 翻译代码注释与字符串**
 
-运行在 Neovim（0.10+）中的翻译插件，通过 Tree-sitter 识别光标处注释与字符串，支持悬浮弹窗翻译、整缓冲区行内注释翻译（沉浸模式）以及用译文替换 Visual 选区。翻译服务可配置为 Google、OpenAI、Anthropic、Gemini 或本地 Ollama（默认端点 localhost:11434，无需 API key），通过 curl 经标准输入传文本与密钥，缓存仅存内存。依赖 plenary.nvim 与 curl，默认 setup 开启自动悬浮并使用 Google，安装示例默认关闭自动悬浮。
+一个 Neovim 插件，用 Tree-sitter 识别注释与字符串，将其翻译后在浮动窗口显示、内联展示或替换 Visual 选区。翻译后端支持 Google、OpenAI、Anthropic、Gemini 等远程服务，也支持本地 Ollama 离线运行；请求通过 curl 标准输入传递，缓存仅存内存。要求 Neovim 0.10+、plenary.nvim 与 curl；默认 setup 启用 Google 与自动 hover，README 提示隐私影响并建议从关闭自动 hover 开始。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 悬浮弹窗、行内沉浸模式、Visual 选区替换三种翻译方式
-- 支持本地 Ollama 离线翻译与 OpenAI/Anthropic/Gemini 托管服务
-- Tree-sitter 精确识别翻译目标，正则回退并说明局限
-- 翻译文本与 API key 经 stdin 传给 curl，缓存仅存内存
+- hover 弹窗、内联切换、Visual 选区替换三种翻译方式
+- 支持本地 Ollama 离线翻译（默认端点 localhost:11434）
+- Tree-sitter 精确定位注释/字符串，正则作回退
+- curl 经标准输入传文本与 API key，翻译缓存仅内存保存
 
 ## 适用场景
 
-- 阅读代码时在弹窗中查看外文注释的翻译
-- 开启沉浸模式让整个缓冲区的注释显示译文
-- 选中一段字符串后用译文直接替换
-- 离线环境下用本地 Ollama 翻译代码注释
+- 阅读带外文注释的代码时悬浮查看中文翻译
+- 在隐私敏感场景用本地 Ollama 离线翻译注释
+- 将选中的外文字符串直接替换为目标语言
 
 ## 场景标签
 
@@ -39,8 +38,8 @@
 ## 证据(README 行号)
 
 > L6: Translate a comment or string in a Neovim popup, read comments alongside your
-> L17: - Google, OpenAI, Anthropic, and Gemini receive text remotely.
-> L94: Tree-sitter identifies translation targets. Where the plugin falls back to
+> L18: - For local translation, use Ollama with its default endpoint.
+> L36: - Neovim 0.10 or later, plenary.nvim, and `curl`
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a57d778f039b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bce930f54c0a` · [字段定义](../../DATASET.md)*

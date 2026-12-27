@@ -1,10 +1,10 @@
 # LunaRime/novelforge
 
-⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 组织维护 · 中文 README
+⭐ 19 · TypeScript · GPL-3.0 · 推送 2026-12-19 · [GitHub](https://github.com/LunaRime/novelforge) · [官网](https://lunarime.github.io/novelforge/) · 个人维护 · 中文 README
 
-**为网文作者打造的 AI 小说写作桌面 IDE**
+**面向长篇小说作者的开源本地 AI 写作工作台**
 
-基于 Electron + React 的开源 AI 小说创作 IDE，覆盖大纲生成、流式章节正文、段落级改写、5 角色评审、伏笔管理与后期管线等全流程；内置百万字级本地知识库（LanceDB 向量检索 + jieba 中文全文索引）、作品三级记忆、分层模型路由与 Prompt 缓存等成本优化，以及带 23 个内置工具和 MCP 扩展的 Agent 助手。章节、设定、向量索引全部留在本机。支持 OpenAI/DeepSeek/Gemini/Claude/Ollama/智谱 GLM 等，三语界面；Windows 提供安装包与便携版，macOS/Linux 需源码构建。
+Electron 桌面应用，覆盖从世界观、人物与章节蓝图到正文写作、修订、定稿与投稿的完整工作流。AI 部分提供流式写稿、选段润色、多角色审稿、本地知识库全文与语义检索（LanceDB 向量索引）以及跨章三级作品记忆。通过 OpenAI 兼容服务、Gemini、Anthropic 或本机 Ollama 调用模型，可配置每日费用上限。数据存储在本地 SQLite，界面支持中英俄三语。Windows 提供安装包与便携版，源码需 Node.js 22.19+ 与 pnpm。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 大纲→细纲→正文→评审→定稿的全流程 AI 工作流（含 5 角色并行评审与加权评分）
-- 本地 RAG 知识库：LanceDB 向量检索 + jieba 中文全文索引 + 四级降级链，断网可用
-- elite/standard/budget 三层模型路由 + Prompt 缓存的成本优化引擎
-- 23 个内置工具 + SKILL.md 技能包 + MCP 扩展的 Agent 助手
+- 大纲→章节蓝图→写稿→修订→定稿的全流程一体化
+- 本地知识库全文+语义检索，配合 Ollama 嵌入可离线使用
+- 章节/分卷/全书三级作品记忆追踪情节与角色状态
+- 模型多路由：按创作、分析、轻量任务选用不同模型并统计费用
 
 ## 适用场景
 
-- 网文作者在本机完成从大纲到定稿的 AI 辅助长篇创作
-- 管理世界观、角色档案与伏笔并保持跨章一致性
-- 通过供应商配置接入多模型并控制创作费用
+- 在本地桌面环境写作和管理长篇小说项目
+- 用 AI 润色选段并让多角色审稿、比较不同写法
+- 为作品设定建立可检索的本地知识库
+- 从番茄小说/阅文/WordPress 等渠道导出稿包投稿
 
 ## 场景标签
 
-`AI 写作` `RAG` · 领域:内容生成
+`AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L14: > **NovelForge** 是一款开源、隐私优先的 AI 写作 IDE。将大语言模型驱动的全流程工作流与本地 RAG 知识库深度融合，为作者提供 IDE 级别的沉浸式创作体验。支持 **zh-CN / en-US / ru-
-> L46: |流式章节正文生成|单章流式打字机生成，精准响应前文上下文|
+> L7: **为长篇小说作者打造的开源 AI 写作工作台。**
+> L49: |写作与修订|在 Markdown 稿纸上写作和专注阅读。使用流式 AI 写稿、选段润色和多角色审稿，并用快照与实验分支比较同章的不同写法。|
+> L52: |管理模型与用量|使用 OpenAI 兼容服务（如 OpenAI、DeepSeek）、Gemini、Anthropic 或本机 Ollama。为创作、分析和轻量任务选用不同模型，并查看字数、调用、Token 和费用统计。|
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 high · 依据 README sha `c313793aec95` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8ce0e6509bf3` · [字段定义](../../DATASET.md)*

@@ -2,16 +2,16 @@
 
 ⭐ 29 · JavaScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/vorojar/VibeVoice) · 个人维护 · 中文 README
 
-**本地运行的 AI 有声书工作室：文本转多角色语音（TTS）**
+**本地运行的 AI 有声书工作室：多角色 TTS 与逐句情感控制**
 
-基于 Qwen3-TTS 模型的开源有声书制作工具，提供三种语音创建模式（9 个预置音色、3 秒参考音频克隆、自然语言描述设计音色）。核心为逐句编辑器：每句可独立设置音色与情绪指令，支持多角色混音生成；内置 Qwen3-4B 自动识别文本中的角色与情绪并一键分配音色。附带 Demucs 人声提取、Silero VAD 静音裁剪、wetext 中文文本规范化、-16 LUFS 响度归一化等音频预处理（均为可选依赖）。以 FastAPI 服务器加 Web UI 形式运行，100% 本地 GPU 推理，支持 10 种语言与 REST API。
+基于 Qwen3-TTS 模型的开源有声书生成工具：提供预设音色、3 秒参考音频克隆、自然语言描述设计音色三种发声模式；逐句设置语音与情感指令；集成 Qwen3-4B 自动识别文本中的角色与情绪并一键分配音色。音频侧含 Demucs 人声提取、Silero VAD 静音裁剪、wetext 文本规范化、-16 LUFS 响度归一化等可选依赖管线。FastAPI 服务加浏览器 Web UI，支持 REST API、SRT 字幕与 MP3 导出。需 CUDA GPU（8GB+ VRAM）或 Apple Silicon，完全本地运行。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
-| 许可风险 | `none` | Apache-2.0 |
+| 许可风险 | `permissive` | Apache-2.0 |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 逐句音色与情绪独立控制的句子编辑器
-- 三种语音模式：预置音色/参考音频克隆/自然语言描述设计
-- Qwen3-4B 自动识别角色与情绪并分配音色
-- 参考音频三级自动预处理（人声提取/静音裁剪/文本规范化）与 -16 LUFS 响度归一化
+- 三种发声模式：9 个预设音色、3 秒音频克隆、自然语言音色设计
+- 逐句独立设置音色与情感指令，支持多角色混声生成
+- Qwen3-4B 自动角色/情绪分析并一键分配音色
+- REST API 与 Web UI，支持 10 种语言
 
 ## 适用场景
 
-- 把小说或多角色文本制作成有声书，对话与旁白用不同音色
-- 克隆特定人声用于配音或朗读生成
-- 通过 REST API 将本地 TTS 能力集成到其他流程
+- 把小说转成多角色有声书，旁白与对话用不同音色
+- 克隆特定声音来朗读自制文本
+- 本地离线批量生成字幕与语音用于视频制作
 
 ## 场景标签
 
@@ -37,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L7: Powered by Qwen3-TTS models. Three voice creation modes, per-sentence granular control, LLM-powered smart character 
 > L5: **Open-source AI audiobook studio** — a free, local alternative to ElevenLabs.
+> L52: Powered by Qwen3-4B, automatically identifies characters and emotions in text. Character panel with one-click voice
+> L117: - CUDA-compatible GPU (recommended 8GB+ VRAM), or macOS Apple Silicon (M1/M2/M3)
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `aa3d688a0725` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `fa9a7bcd51ed` · [字段定义](../../DATASET.md)*

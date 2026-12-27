@@ -2,9 +2,9 @@
 
 ⭐ 18 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/wandermyz/vhotseat) · 个人维护
 
-**单张 GPU 上让本地 LLM 与 ComfyUI 等负载轮流占卡的工具**
+**让本地 LLM 与 ComfyUI 在同一 GPU 上轮流使用的调度器**
 
-vhotseat 是一个 GPU 仲裁器：多个客户端（agent、脚本、Web UI、curl）在加载前通过 gate 申请 GPU，工具卸载其他负载腾出显存与内存，且不中断正在写入的回答或进行中的渲染。内置 Strata（LLM）与 ComfyUI 两类示例驱动，任何 GPU 负载可经配置项或小型 driver 接入。通过 uv/pipx 安装为 CLI，附带状态检查、GPU 占用查询与仪表盘命令。当前状态为 Linux + NVIDIA，Windows 计划中，MIT 许可。
+vhotseat 通过门控机制协调多个 GPU 工作负载共享一块显卡：LLM 服务器在加载前调用 pre-load hook，ComfyUI 通过自定义节点在任务前等待并卸载对方，准入检查确保加载前有足够 VRAM 与 RAM，且不打断正在运行的推理或渲染。除内置 Strata 与 ComfyUI 示例外，任何 GPU 工作负载可通过配置、hook、插件或代理接入。通过 uv/pipx 安装，提供 doctor/status/web 等 CLI 与仪表盘，支持 Linux 与实验性 Windows。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@ vhotseat 是一个 GPU 仲裁器：多个客户端（agent、脚本、Web UI、c
 
 ## 能力要点
 
-- gate 机制协调任意多种 GPU 负载轮流使用，运行中的任务不被中断
-- admission 在加载前检查空闲 VRAM 与 RAM，并可重启闲置 ComfyUI 释放内存
-- comfy-render 让 agent 一次调用批量运行工作流
-- 提供 doctor/status/web 三类诊断与仪表盘命令
+- GPU 门控调度：工作负载轮流使用 VRAM 与 RAM，不打断运行中的任务
+- 覆盖任意客户端（agent、脚本、web UI、curl），无需修改服务器
+- 除 LLM 外可接入任意 GPU 工作负载（TTS、训练等），通过配置或驱动扩展
+- 提供 doctor/status/web 仪表盘，展示 RAM/VRAM 时间线与交接事件
 
 ## 适用场景
 
-- 在同一张消费级显卡上让本地 LLM agent 驱动 ComfyUI 渲染而不 OOM
-- 夜间无人值守运行多轮渲染-审查工作流
-- 把 TTS 服务器、训练任务等其他 GPU 负载纳入同一调度
+- 在一块消费级显卡上让本地 LLM agent 驱动 ComfyUI 渲染而不 OOM
+- 多轮渲染→审查→渲染的无人值守长时工作流
+- 协调多个 GPU 服务器（LLM、TTS、训练任务）按序使用显存
 
 ## 场景标签
 
-`图像生成` `语音合成` · 领域:内容生成
+ · 领域:AI 基础设施/资源调度
 
 ## 证据(README 行号)
 
-> L49: scripts, a web UI, curl. Nobody calls vhotseat; each workload asks for the GPU
-> L50: through a **gate** right before it loads, and vhotseat makes room by releasing
-> L62: Strata and ComfyUI are just the built-in examples: anything that uses the GPU
+> L51: through a **gate** right before it loads, and vhotseat makes room by releasing
+> L63: Strata and ComfyUI are just the built-in examples: anything that uses the GPU
+> L76: uv tool install vhotseat      # or: pipx install vhotseat
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 high · 依据 README sha `3bb411eb8c60` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `25105ca33640` · [字段定义](../../DATASET.md)*

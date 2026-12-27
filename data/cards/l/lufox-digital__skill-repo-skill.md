@@ -2,15 +2,15 @@
 
 ⭐ 25 · Shell · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/lufox-digital/skill-repo-skill) · [官网](https://netresearch.github.io/skill-repo-skill/) · 组织维护
 
-**规范 agent skill 仓库结构的多渠道分发指南技能**
+**指导 Lufox 风格技能仓库结构化与分发规范的 Agent Skill**
 
-一个遵循 Agent Skills 开放标准的 Claude Code 技能，用于将 Lufox 风格的技能仓库结构标准化：定义统一目录布局、plugin.json/composer.json 清单约定、拆分许可（MIT + CC-BY-SA-4.0）、可复用 CI 工作流与 validate-skill.sh 校验脚本，支持经 marketplace、npm、Composer、skills 目录等多渠道分发。它扩展而非替代 Anthropic 的 skill-creator（后者聚焦单文件 SKILL.md）。运行校验脚本需 bash 4.3+ 与 python3 3.11+；npx 安装方式会丢弃 hooks/agents/commands 等内容。
+一个 Claude Code 兼容的 Agent Skill，用于统一技能仓库的目录布局、打包、分发渠道（marketplace/Composer/npm/releases）、拆分许可与校验。以 Anthropic 风格单文件 skill 为基础扩展出仓库级约定，提供 validate-skill.sh 结构校验脚本、可复用 CI 工作流（validate.yml/release.yml）与 eval 用例。面向需要创建或迁移 Lufox 风格技能仓库的团队；运行校验脚本需 Bash 4.3+ 与 Python 3.11+。
 
 ## 筛选速览
 
 | 维度 | 判定 | 备注 |
 |---|---|---|
-| AI 角色 | `ai-native` | 本体是模型或模型工具 |
+| AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | NOASSERTION |
 | 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | — | README 未给出锁定关系 |
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 标准仓库布局模板与 SKILL.md/许可/清单结构校验脚本
-- 六种安装/分发途径：marketplace、skills 目录、npx、release 下载、Composer、npm
-- 可复用 CI 工作流（validate.yml、release.yml）供其他技能仓库调用
-- 测试套件不调用模型，使用 stub claude 运行
+- 定义标准技能仓库布局并提供 validate-skill.sh 结构校验
+- 提供可复用 CI 工作流（validate.yml、release.yml）供其他仓库调用
+- 支持 marketplace、skills 目录、npx、release、Composer、npm 六种安装途径
+- LICENSE-MIT + LICENSE-CC-BY-SA-4.0 拆分许可迁移支持
 
 ## 适用场景
 
-- 从模板搭建一个新的 Lufox 风格技能仓库
-- 排查 validate-skill.sh 对 SKILL.md frontmatter 的报错
-- 将仓库从单一 LICENSE 迁移到 MIT+CC-BY-SA-4.0 拆分许可
-- 为技能仓库接入可复用的校验与发布 CI
+- 为新技能仓库生成标准目录与 manifest 模板
+- 排查 validate-skill.sh 或打包校验失败的原因
+- 将单 LICENSE 仓库迁移为 MIT/CC-BY-SA 拆分许可
+- 在 PR 中接入可复用校验与发布工作流
 
 ## 场景标签
 
- · 领域:AI 开发工具/工程规范
+`提示工程` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L3: A Claude Code skill for standardizing Lufox skill repository layout, distribution channels, packaging, and validatio
 > L19: This is an **Agent Skill** following the open standard originally developed by Anthropic and released for cross-pla
-> L32: - Creating or bootstrapping a **Lufox-style skill repository**
+> L28: > Skills are portable packages of procedural knowledge that work across any AI agent supporting the Agent Skills sp
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `df2d1ddd0128` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b2b30d283e20` · [字段定义](../../DATASET.md)*

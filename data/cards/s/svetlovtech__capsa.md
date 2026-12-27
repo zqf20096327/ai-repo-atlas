@@ -1,10 +1,10 @@
 # svetlovtech/capsa
 
-⭐ 49 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 个人维护
+⭐ 49 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/svetlovtech/capsa) · [官网](https://svetlovtech.github.io/capsa/) · 组织维护
 
-**自托管 AI agent 记忆与知识库：PostgreSQL 存储，经 MCP 提供语义与词检索**
+**自托管的 AI agent 个人记忆与知识库，经 MCP 供 agent 检索读写**
 
-面向个人或小团队的自托管知识存储，以 OKF Markdown 概念形式存于单一 PostgreSQL 实例（含 pgvector），通过 MCP（Streamable HTTP 或 stdio）供 agent 检索与写入。检索仅含一次 embeddings 调用与 BM25 词检索，无模型参与读写；文件按原样存储，读取文本由指定 reader 完成，OCR 交给操作者。提供 63 规则 linter、写审计 feed、结果字节预算、skills 目录（setup/resume/checkpoint/curate）及导入导出（Obsidian vault 作为目录导入，byte-for-byte 导出）。
+面向单人或小团队及其 agent 的记忆/知识库服务：知识以 OKF Markdown（带 YAML frontmatter 的类型化 concept）存于用户自运行的单个 PostgreSQL 实例，通过 MCP（Streamable HTTP 或 stdio）暴露检索、读取与版本化写入。检索支持词法与 embeddings 语义两种方式且无模型参与；写入由 agent 自行完成并记录审计。提供 Obsidian 目录导入、63 条规则 linter、审计 feed 与结果字节预算，配套 setup/resume/checkpoint/curate 技能；文件读取不内置 OCR，扫描件仅存储不读文本。以单一 Go 二进制、Docker 镜像与 Linux 包分发。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- 语义检索（embeddings）与 BM25 词检索，检索环节无模型参与
-- OKF Markdown bundle 导入导出，文件 byte-for-byte 还原，Obsidian vault 可导入
-- 经 MCP 服务的 agent 记忆：概念读取、版本检查写入、审计 feed（memory_changes）
-- 单二进制 + Docker Compose 部署，支持本地 embeddings profile（BAAI/bge-m3，数据不出本机）
+- OKF Markdown 包与数据库字节级可逆互转（import/export）
+- 词法 + embeddings 双通道检索，检索路径无模型调用
+- 经 MCP（HTTP `/mcp` 或 stdio）提供带版本检查的读写工具
+- 配套 agent 技能：setup、resume、checkpoint、curate
 
 ## 适用场景
 
-- 跨会话保存项目决策，换一个 agent 也能找回并追溯到原文笔记
-- 把 Obsidian vault 作为知识库导入，供 coding agent 按语义检索
-- 小团队自托管共享项目记忆，数据留在自己的 PostgreSQL 里
+- 让 coding assistant 跨会话记住项目决策并可追溯出处
+- 把 Obsidian vault 一次性导入作为 agent 知识库
+- 小团队自托管共享的项目记忆库
 
 ## 场景标签
 
-`Agent 记忆` `知识库管理` `编码 Agent` · 领域:Agent 开发
+`Agent 记忆` · 领域:Agent 开发
 
 ## 证据(README 行号)
 
 > L15: **capsa** is a personal memory and knowledge base for AI agents, over one PostgreSQL instance you run yourself: not
-> L28: - **No model in retrieval.** A search costs one embeddings call and a sort. A raw note becomes a concept by the age
-> L40: capsa beside mem0, Zep and Basic Memory — each as its own documents state it, every fact with its link and the day 
+> L29: - **One binary, one instance.** OKF Markdown bundles live in one PostgreSQL instance — the concepts, the vectors an
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `c8ce5f57f4a1` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `da0677dce0e3` · [字段定义](../../DATASET.md)*

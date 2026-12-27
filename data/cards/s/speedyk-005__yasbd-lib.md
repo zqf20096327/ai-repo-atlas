@@ -2,9 +2,9 @@
 
 ⭐ 40 · Python · MPL-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/speedyk-005/yasbd-lib) · [官网](https://deepwiki.com/speedyk-005/yasbd-lib) · 个人维护
 
-**面向 NLP/RAG 管线的多语言规则式句子边界检测库**
+**为 NLP/RAG 管线提供多语言规则式句子切分的 Python 库**
 
-从零实现的指针式、规则驱动句子边界检测器，提供 detect()（输出边界偏移）与 segment()（输出句子字符串）两套 API，支持流式惰性处理大文档与运行时切换语言。核心为两遍流水线：先宽召回候选边界，再用 9+ 类句中模式过滤误切。内置 39 种语言配置，v1.x 冻结内置语言集、新语言走外部语言包；附 StreamCleaner 文本清洗组件、CLI 与 pysbd 直替适配器。源自 chunklet-py 项目。
+从零实现的规则式句子边界检测库（SBD），采用两遍流水线：第一遍过采所有可能边界，第二遍交叉核对 9 类以上句中模式剔除误报。支持 39 种语言、外部语言包扩展、流式处理大文档，提供 detect()（偏移量）与 segment()（句子串）两类 API 及 CLI 批量切分；附带 StreamCleaner 清洗 OCR/HTML 噪声，并提供 pysbd 直接替换适配器。v1.x 冻结内置语言集，新语言需以语言包形式分发。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@
 
 ## 能力要点
 
-- 两遍流水线：候选边界宽召回 + 9+ 类句中模式过滤误切
-- 内置 39 种语言配置，支持外部语言包扩展
-- 流式惰性处理，detect() 输出偏移、segment() 输出句子
-- pysbd 直替适配器与 StreamCleaner 清洗组件
+- 两遍规则流水线：候选边界过采 + 9 类以上句中模式过滤
+- 支持 39 种语言，内置语言集 v1.x 冻结，新语言走外部语言包
+- 流式惰性处理：detect() 输出偏移、segment() 输出句子，可接文件流
+- pysbd 直接替换适配器，另附 StreamCleaner 文本清洗与 CLI
 
 ## 适用场景
 
 - RAG 入库前把文档切成干净的句子边界
-- 新闻文章处理时避免把 Dr.、小数点误切为句子边界
-- OCR/爬取的脏文本先清洗再分句
-- 命令行一次性批量分句文本文件
+- 新闻文章处理时保护 Dr.、小数、引文不被切碎
+- tokenize/NER/情感分析等 NLP 管线的预处理
+- OCR 或网页抓取噪声文本的清洗与切分
 
 ## 场景标签
 
-`文档解析` · 领域:知识与检索
+ · 领域:NLP/文本处理
 
 ## 证据(README 行号)
 
-> L27: **Y**et **A**nother **S**entence **B**oundary **D**etector is a pair of smart scissors for text. Pointer-based, fro
-> L69: - **🤖 NLP Pipelines & Text Analytics**: A fast preprocessor for tokenizers, NER, and sentiment analysis across 39 l
-> L70: - **📚 Document Chunking & RAG**: Clean sentence boundaries for vector database ingestion and retrieval-augmented ge
+> L27: **Y**et **A**nother **S**entence **B**oundary **D**etector is a pair of smart scissors for text. Pointer/offset eng
+> L48: Nope!! It is a two-pass pipeline:
+> L80: 39 languages supported.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `f0d2574d890a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `538a8bfebb83` · [字段定义](../../DATASET.md)*

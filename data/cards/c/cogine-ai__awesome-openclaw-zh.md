@@ -2,9 +2,9 @@
 
 ⭐ 239 · HTML · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cogine-ai/awesome-openclaw-zh) · [官网](https://opcboost.com) · 组织维护 · 中文 README
 
-**OpenClaw 中文实战案例与部署接入的策展手册**
+**OpenClaw 中文实战案例库：部署、渠道接入与可复现用例**
 
-由 Cogine 团队维护的 OpenClaw 中文案例库，收录 222 个来源可追溯的用例、工作流与原创实验，按社交媒体、生产力、数据分析等 13 类组织。内容覆盖三类：部署与配置（Mac/Windows/WSL2/Linux VPS/多 Agent）、渠道接入（飞书、钉钉、企业微信、QQ）、使用场景教程。每个案例尽量附输入、配置与复现步骤，并提供贡献指南与 Issue 投稿通道。
+由 Cogine 团队整理的 OpenClaw 中文实践聚合仓库，覆盖三类内容：部署与配置（macOS、Windows/WSL2、Linux VPS、多 Agent）、渠道接入（飞书、钉钉、企业微信、QQ）、使用场景（223 个来源可追溯的案例、工作流与原创实验）。每个用例附输入、复现脚本或 ZIP 材料包，并提供分类导航、10 个入门案例与贡献投稿通道。内容聚合自 openclaw 官方仓库及多个第三方 awesome 仓库。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 222 个来源可追溯的案例，按 13 类分类导航
-- 覆盖 Mac、Windows/WSL2、Linux VPS 部署路径与多 Agent 配置
-- 飞书、企业微信、钉钉、QQ 渠道接入教程
-- 案例附输入、运行步骤与 ZIP 材料包，可复刻
+- 223 个来源可追溯的案例，按社交媒体、生产力、DevOps 等 14 类组织
+- 部署文档覆盖 macOS、Windows/WSL2、Linux VPS 与多 Agent 配置
+- 渠道接入教程含飞书、企业微信、钉钉 AI 助手、QQ
+- 每个用例附输入、运行步骤与 ZIP 材料包
 
 ## 适用场景
 
-- 查找 OpenClaw 在周报、简报等中文工作场景的现成提示词与配置
-- 按操作系统选择 OpenClaw 部署与排错路径
-- 参考案例把 OpenClaw 接入飞书/企业微信机器人对话
+- 我想在 Mac 或 Windows 上部署 OpenClaw 并快速体验
+- 把 OpenClaw 接入飞书/企微机器人，自动整理周报和简报
+- 找可复制的 AI 客服、内容流水线等用例配置
 
 ## 场景标签
 
-`精选清单` `教程课程` · 领域:学习与行业
+`精选清单` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L1: # OpenClaw 中文最佳实践库（awesome-openclaw-zh）
-> L21: - 使用场景：222 个来源可追溯的案例、工作流与原创实验
+> L21: - 使用场景：223 个来源可追溯的案例、工作流与原创实验
+> L117: 本仓库最初是我们团队自己内部分享使用 OpenClaw 的经验，其中许多出自于以下仓库或官方资料：
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `b821453c655e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `2b5dfc809877` · [字段定义](../../DATASET.md)*

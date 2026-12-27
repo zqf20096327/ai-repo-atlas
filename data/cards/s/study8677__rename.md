@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/study8677/rename) · [官网](https://github.com/study8677/rename) · 个人维护 · 中文 README
 
-**自动改写 AI 编程会话标题并跨 8 个工具搜索会话**
+**自动改写 AI 编码会话标题并跨 8 工具搜索历史**
 
-一个后台守护进程，监控 Claude Code、Codex、Cursor 等 8 个 AI 编码工具的本地会话存储，把停留在第一条消息的会话标题用 LLM 重新生成为最新内容摘要，并支持跨工具按标题或正文搜索历史会话。标题生成默认复用已登录的 claude/codex CLI，无需 API key，也可改为直连 Anthropic/OpenAI API 或离线启发式。带基线时间戳、内容哈希幂等判断、人工标题保护机制，附 macOS 原生菜单栏应用与 Python/PySide6 跨平台 GUI。
+一个后台守护进程式 CLI：监控 Claude Code、Codex、Cursor、Antigravity、Continue、Zed、Windsurf、Aider 八种 AI 编码工具的本地会话存储，在会话空闲后用 LLM 或离线启发式重新生成标题，并写入各工具对应的存储格式。提供 `rename search` 跨工具按标题或正文检索历史会话，另带 macOS 原生菜单栏应用与 PySide6 图形界面（均为 CLI 的 viewer 层）。默认命名复用已登录的 claude/codex CLI，无需 API key；首次运行设基线时间戳，不触碰历史会话。
 
 ## 筛选速览
 
@@ -13,33 +13,33 @@
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 后台每 60s 扫描，只改空闲 ≥5 分钟且有新内容的会话，幂等无副作用
-- 默认复用已登录 claude/codex CLI 生成标题，无需 API key；支持 anthropic/openai 直连与离线启发式
-- 跨 8 个工具按标题或消息正文搜索会话
-- macOS 原生菜单栏 app（SwiftUI）与 Windows/跨平台 GUI（PySide6），功能对等
+- 支持 8 个 AI 编码工具的会话读取与标题写入（4 个稳定、4 个实验性）
+- 默认 auto 命名后端复用已登录 claude/codex CLI，无需 API key，无 CLI 时退回离线启发式
+- 跨工具搜索标题与消息正文，支持 --json 脚本集成
+- 幂等设计：内容哈希判断、不覆盖人工标题、基线后才会改名
 
 ## 适用场景
 
-- 长期使用多个 AI 编码工具后，找回被第一条消息命名盖住的历史会话
-- 批量重命名积压的旧 AI 对话记录
-- 在菜单栏/仪表盘里统一查看多个工具的会话状态
+- 找回被首条消息误导命名的 AI 编码历史会话
+- 为多个 AI 编码工具建立统一的会话检索入口
+- 长期后台运行自动维护会话标题且不影响旧记录
 
 ## 场景标签
 
- · 领域:开发者工具/AI 编码会话管理
+ · 领域:开发者工具/AI 编码辅助
 
 ## 证据(README 行号)
 
-> L7:  rename 把停在第一句话的 Claude Code / Codex / Cursor 会话标题改成最新内容
-> L18: 然后用 `rename search` 跨工具找回任何历史会话。
-> L113: |工具|读取|写入|状态|
+> L17: `rename` 在后台运行。会话一空闲下来,它就把标题改成这次工作真正变成的样子;
+> L93: **标题是怎么来的。** 默认 rename 会调用你已经登录的 `claude`（或 `codex`）命令行
+> L114: |工具|读取|写入|状态|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `2b30f84fed5f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3bb98fb38c4d` · [字段定义](../../DATASET.md)*

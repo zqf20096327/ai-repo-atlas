@@ -2,9 +2,9 @@
 
 ⭐ 38 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/kujolang/kujo) · [官网](https://kujolang.ai) · 组织维护
 
-**面向本地优先自动化与 AI 原生软件的编程语言及运行时**
+**面向 AI 原生软件与本地自动化脚本的编程语言**
 
-Kujo 是一门由 Rust 实现运行时的编程语言，面向本地优先自动化、AI 原生软件与应用脚本。默认以字节码 VM 执行 `kujo run`，保留解释器用于兼容与调试，开发构建含实验性 JIT 与 AOT。内置 AI 运行时机制：请求哈希、离线 record/replay cassette、流式回调、多模态消息、token 估算、密钥遮蔽、JSON Schema 校验与向量数学；provider 路由、RAG、agent 框架留给包生态。提供 Kennel 包管理器、格式化/lint/测试/LSP 等工具链，支持 Linux/macOS/Windows 预编译二进制，MIT 许可。
+Kujo 是一门以 Rust 实现运行时的编程语言，定位为本地优先自动化、AI 原生软件与应用脚本。默认通过字节码 VM 执行，保留树遍历解释器用于兼容与调试；附带包管理器 Kennel 与官方包仓库。语言内置 AI 原生运行时机制：确定性请求哈希、离线 record/replay cassette、JSON Schema 校验、token 估算、密钥遮蔽、AI 专属出口能力控制、流式回调与多模态消息构建，而把 provider 路由、RAG 策略、agent 框架留给包生态。提供 macOS/Linux 安装脚本、六平台预编译二进制与 npm 包，源码构建需 Rust 1.89+。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Kujo 是一门由 Rust 实现运行时的编程语言，面向本地优先自动
 
 ## 能力要点
 
-- 内置 ai_chat/ai_stream_chat/ai_embedding/ai_tool_loop 等共享契约的 AI 接口
-- 无需凭证的请求哈希与离线 replay cassette（KUJO_AI_REPLAY）
-- Kennel 包管理器与官方包注册表，公共包读取无需账号
-- 能力控制安全模型：--untrusted 配合 --allow-ai/--allow-fs-read 最小授权
+- 内置 ai_chat/ai_embedding/ai_tool_loop 等 AI 原语，共享 replay 与错误契约
+- 无凭据的 ai_request_hash 与离线 cassette 回放，可在无 provider 凭据时运行示例
+- --untrusted --allow-ai 最小权限能力控制与 AI 允许端点配置
+- Kennel 包管理器、LSP、格式化器、测试运行器等完整工具链
 
 ## 适用场景
 
-- 用脚本接入 AI 请求并可离线回放测试
-- 在共享机器上以最小权限运行不信任的 AI 脚本
-- 构建需要本地优先的自动化与应用程序
+- 编写调用 AI 接口的本地自动化脚本并需要确定性回放测试
+- 在不信任的脚本上通过能力控制运行最小权限 AI 调用
+- 用带锁文件的工作流管理可复现的语言项目依赖
 
 ## 场景标签
 
@@ -38,7 +38,7 @@ Kujo 是一门由 Rust 实现运行时的编程语言，面向本地优先自动
 ## 证据(README 行号)
 
 > L7: Kujo is a programming language for local-first automation, AI-native software,
-> L128: Core AI-native runtime mechanisms are implemented for deterministic request hashing, offline record/replay cassett
+> L117: Core AI-native runtime mechanisms are implemented for deterministic request hashing, offline record/replay cassett
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `b60b09402a6b` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0906bc880adf` · [字段定义](../../DATASET.md)*

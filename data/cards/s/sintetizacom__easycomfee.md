@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/sintetizacom/easycomfee) · 组织维护
 
-**面向创作者的 ComfyUI 一键式图像/视频/音频生成工作室**
+**面向创作者的 ComfyUI 一站式生成工作室：图/视频/音乐/配音**
 
-在 ComfyUI 之上提供单提示词界面的开源创作应用：用户选择模式、输入文字或拖入文件即可生成，无需操作节点图（Advanced 标签保留完整节点编辑器）。功能覆盖文生图、照片编辑 12 项工具、文/图生视频、LTX 工作流、对口型、音乐与语音，核心基于 Lightricks 开源 LTX 模型。内置安装器按功能自动下载所需模型与自定义节点，可运行在本地 NVIDIA GPU，也可切换 Comfy Cloud；小显存显卡可选轻量模型包。Windows 提供一键安装。
+在 ComfyUI 之上提供单提示词界面，用户选择模式、输入文本或拖入文件即可生成，节点图保留在 Advanced 标签。功能覆盖文生图、图片编辑（12 个工具）、文/图生视频、LTX 工作流、口型同步、音乐生成、语音合成与视频角色替换，核心依赖 Lightricks 的开放 LTX 模型及 Qwen Image Edit、TRELLIS 2、SAM 3 等开源权重模型；内置安装器按功能下载所需模型与自定义节点。可在本地 GPU（含 8 GB 显存）或 Comfy Cloud 运行，提供 Windows 一键安装。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 单提示词界面封装 ComfyUI，Advanced 模式保留节点图
-- 内置模型安装器按功能下载所需模型与自定义节点
-- 本地 GPU 免费/私密与 Comfy Cloud 付费双路径，生成前显示价格
-- 3D 块模型（Blender/Unreal blockout）经 layout-to-render IC-LoRA 转为成片
+- 单提示词界面封装 ComfyUI，内置安装器按需下载模型与自定义节点
+- 覆盖图像、视频、VFX、口型同步、音乐、语音、视频换角色等生成功能
+- 本地 GPU 或 Comfy Cloud 双路径，生成前显示价格（Free/云端估算）
+- 提供 Blender 桥接流程：灰色块渲染经 layout-to-render IC-LoRA 转为视频镜头
 
 ## 适用场景
 
-- 在本地显卡上生成图生视频与特效镜头
-- 照片编辑：重打光、换角度、3D 旋转、抠背景
-- 给静默视频加音效或做人物对口型视频
-- 用 AI 音乐与配音生成完整短片素材
+- 在本地显卡上做文生图、图生视频与照片编辑
+- 把 Blender/Unreal 灰盒渲染转成带风格的视频镜头
+- 给静帧加口型同步、配乐与音效
+- 小显存显卡上跑轻量模型包，超出部分走 Comfy Cloud
 
 ## 场景标签
 
@@ -40,7 +40,7 @@
 
 > L3: **An open-source, Higgsfield-style creative studio that runs on ComfyUI, on your own GPU or on Comfy Cloud.**
 > L5: EasyComfee puts a clean, one-prompt interface in front of ComfyUI. You pick a mode, type a line or drop a file, and 
-> L7: LTX is the core of the app: video, keyframes, VFX, camera moves, lip sync and the open Genjutsu (Recast) all run on 
+> L103: ## What it does
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-18 · 置信度 mid · 依据 README sha `6b1ab442b151` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `79d1c384e3b9` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 34 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/sanyam47/unleash-agent) · 个人维护
 
-**本地优先的语音控制 AI 工作室与自主编码代理平台**
+**离线优先的本地语音 PC 操控与自主编码代理（Windows）**
 
-Windows 桌面端运行的应用：通过 Ollama 运行 1.5B–14B+ 本地模型，提供 Silero VAD + faster-whisper 离线语音输入、悬浮 3D HUD、Vector-KV 本地文档/照片记忆（WinOCR）、基于 Windows UIA 的桌面操作循环、CDP 浏览器自动化，以及 Builder→Verifier→Auditor 多代理 swarm 与 6 层 DoD 代码验证门。Model Forge 支持从 Hugging Face/Kaggle 采集数据并经云端 QLoRA 微调后回写 GGUF 到本地 Ollama。需本地 GPU（如 RTX 3050 6GB），Windows 环境依赖较深。
+面向 Windows PC 的离线优先 AI 助手：通过本地 Ollama 模型（1.5B–14B+）驱动语音交互（Silero VAD + faster-whisper、Piper TTS）、悬浮 3D HUD、Android 手机全双工通话与远程摄像头/麦克风控制。Agent Studio 提供 Vector-KV 神经记忆、仓库索引与工具执行；Model Forge 支持 Kaggle T4 QLoRA/DoRA 微调并产出 GGUF 导入 Ollama。自动生成代码经 6 层 DoD 门（AST、Docker 隔离测试、安全扫描）验证，硬件自适应 harness 按内存/显存分 5 档调节。非商业许可，商用需企业授权。
 
 ## 筛选速览
 
@@ -12,34 +12,35 @@ Windows 桌面端运行的应用：通过 Ollama 运行 1.5B–14B+ 本地模型
 |---|---|---|
 | AI 角色 | `ai-native` | 本体是模型或模型工具 |
 | 许可风险 | `none` | NOASSERTION |
-| 部署形态 | `None` |  |
+| 部署形态 | `library` | 以包/库形式分发 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | `gpu-24g` | |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 离线语音链路：Silero VAD + faster-whisper + Piper ONNX TTS，支持自定义唤醒词
-- Vector-KV 本地记忆 + WinOCR 离线文档/照片扫描，无需外部向量库或云端 embedding
-- 6 层 DoD 验证门（AST 语法/安全扫描/Docker 隔离/浏览器门等）约束代码完成判定
-- 参数自适应架构按模型规模（≤4B/5B–15B/≥16B）调整上下文压缩与回退策略
+- 本地 Ollama 模型 + Silero VAD/faster-whisper 语音管线，全离线运行
+- Android 全双工语音通话、远程摄像头/麦克风与 Tailscale 私有组网
+- Vector-KV 记忆、Mount Repo 索引与 See→Act→Verify OS 控制环（UIA/CDP）
+- 6 层 DoD 门与 Kaggle QLoRA 微调→GGUF→Ollama 的本地训练桥
 
 ## 适用场景
 
-- 在没有网络的机器上通过语音驱动本地模型完成编码任务
-- 让代理自动执行 Windows 桌面与浏览器中的多步操作流程
-- 用 Kaggle 免费 GPU 微调后把人格烘焙进本地 Ollama 模型
+- 在断网或不愿付云费的笔记本上跑本地语音助手与编码代理
+- 出门在外通过手机通话/遥控家里或工位的 Windows 电脑
+- 用 Kaggle 免费 T4 微调本地模型并烘焙成 GGUF 导回 Ollama
+- 自动生成的工作区需离线沙箱测试与安全扫描把关
 
 ## 场景标签
 
-`多智能体` `浏览器自动化` `语音识别` `语音合成` · 领域:Agent 开发
+`AI 助手` `语音 Agent` `编码 Agent` `微调` · 领域:编码与开发
 
 ## 证据(README 行号)
 
-> L47: * **Agent Studio:** Run local Ollama models (`1.5B`–`14B+`) or cloud bridges with **Vector-KV: ON/OFF** neural docu
-> L54: **Unleash-Agent Studio** is a **local-first Autonomous AI Operating System and Training Platform**. It gives lightw
-> L80: * **Offline Silero VAD + `faster-whisper` (`base`, INT8 CPU):** Pairs quick ambient noise calibration (`adjust_for_
+> L7: **An offline-first AI OS pilot & Android companion (`v3.0.0`) with full-duplex voice calling, remote webcam/mic, Vec
+> L52: * **Agent Studio:** Run local Ollama models with **Vector-KV: ON/OFF** neural PDF/photo memory, **Agentic: ON** too
+> L91: * **6-Layer DoD Gate, Sim Lab & Self-Patcher:** Every generated workspace passes AST syntax, semantic layout parity
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 mid · 依据 README sha `c2d8b0779f2e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `226cf3b03c02` · [字段定义](../../DATASET.md)*

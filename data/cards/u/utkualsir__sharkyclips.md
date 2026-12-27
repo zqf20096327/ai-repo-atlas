@@ -1,10 +1,10 @@
 # utkualsir/sharkyclips
 
-⭐ 48 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 个人维护
+⭐ 48 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/utkualsir/sharkyclips) · [官网](https://utkualsir.github.io/sharkyclips-site/) · 组织维护
 
-**给主播的本地视频自动剪辑工具：一段录像生成可发布的短视频**
+**给主播本地自动剪辑直播片段成 Shorts 的桌面应用**
 
-SharkyClips 是一款本地运行的桌面应用：拖入视频文件或粘贴 Kick/Twitch/YouTube 链接后，自动找精彩时刻、切 9:16 加字幕、屏蔽脏话、生成标题，并可一键上传 YouTube、填好 TikTok/Instagram 发布内容。语音识别、标题生成与视频剪辑均在本地 PC 运行。支持 12 种语言、英雄联盟等游戏的比赛事件读取、10-14 分钟长视频自动浓缩、应用内更新。不接受代码贡献；Windows 有安装包，macOS 走脚本安装，Linux 需从源码运行。
+SharkyClips 是面向 Kick/Twitch/YouTube 主播的本地视频剪辑桌面应用：粘贴直播回放链接或拖入视频文件后，自动识别精彩时刻、切为 9:16 竖屏、生成字幕与标题、屏蔽脏话，并可一键分享到 YouTube、TikTok、Instagram。语音识别、标题生成与剪辑均在本地运行，无账号、无订阅、无水印与片段数量限制。Windows 提供安装包，macOS 通过安装脚本，Linux 需从源码运行；不接受代码贡献（PR）。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ SharkyClips 是一款本地运行的桌面应用：拖入视频文件或粘贴 K
 
 ## 能力要点
 
-- 本地完成语音识别、标题生成与视频剪辑，视频不离开 PC
-- 粘贴直播回放链接自动下载并基于聊天热度找精彩时刻
-- 12 种语言的脏话屏蔽与逐语言/平台定制标题
-- 英雄联盟/三角洲行动读取游戏画面事件，13 款游戏 beta
+- 自动找精彩时刻并切 9:16 竖屏、加字幕、写标题
+- 12 语言的语音识别与脏话屏蔽，全程本地运行
+- League of Legends 等游戏的比赛数据对齐剪辑起点
+- 长视频自动剪成 10-14 分钟精华并生成章节与封面
 
 ## 适用场景
 
-- 把 Twitch/Kick/YouTube 直播录像切成短视频发布
-- 英雄联盟对局录像按击杀/大龙等事件自动出剪辑
-- 游戏时喊一声 'clip it' 标记精彩时刻
-- 把整场录像自动浓缩成带章节的 10-14 分钟视频
+- 把 Twitch/Kick/YouTube 直播回放自动剪成 Shorts
+- 打完游戏后自动按击杀等事件生成集锦片段
+- 一键把剪辑分发到 YouTube、TikTok 和 Instagram
 
 ## 场景标签
 
@@ -38,8 +37,9 @@ SharkyClips 是一款本地运行的桌面应用：拖入视频文件或粘贴 K
 
 ## 证据(README 行号)
 
+> L33: 1. **Drop** a video file, or paste a Kick, Twitch or YouTube link.
 > L42: No account, no subscription, no watermark and no clip limits. Speech recognition, the AI that writes
-> L162: |Graphics card|Not needed: it also runs on the processor, more slowly|NVIDIA GeForce RTX with 6 GB or more|
+> L130: 1. Download **SharkyClips-Setup-1.2.134.exe** with the button above (about 390 MB).
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `4d01cb0f1f40` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c39b86230fb3` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 21 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/JulianCodespoti/omp-pulse) · [官网](https://juliancodespoti.github.io/omp-pulse/) · 个人维护
 
-**omp AI 编程 agent 的手机端与 PWA 远程伴侣应用**
+**在手机上远程查看与操控 omp 编码 agent 的移动应用**
 
-面向 omp（Oh My Pi）编程 agent 的移动伴侣应用，提供 Android 原生应用与 PWA 两种形态：桌面模式下，与本机 omp 共存的小程序通过 Tailscale 提供私有 HTTPS 地址，手机可实时查看 agent 的文件读写与测试运行、单点回答其提问、在终端中执行命令并审查变更；手机模式在 Android（64 位、7.0+、约 600 MB 空间）上直接运行 omp，无需电脑。无中间账号与服务器，凭据留在本地设备；手机模式基于 proot 且非安全沙箱；无 iOS 原生应用。MIT 许可，独立于 omp 官方。
+OMP Pulse 是 Oh My Pi (omp) AI 编码 agent 的移动客户端与 PWA，支持从 Android/iPhone 查看桌面会话的实时文件改动、测试运行，并以一键选择回答 agent 的提问、接收就绪通知；也可在 Android 手机上原生运行 omp 实现无电脑编码。通过捆绑扩展自动链接终端中的活动会话，按项目分组会话并支持全文搜索。无中心账号与服务器，代码留在本地，agent 直连用户已有的模型提供方。桌面端提供 curl/brew/PowerShell 安装脚本，手机配对依赖 Tailscale。
 
 ## 筛选速览
 
@@ -12,24 +12,24 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `library` | 以包/库形式分发 |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
-| 安装摩擦 | `medium` | 含编译或系统依赖之一 |
+| 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 实时展示 agent 的文件读取、代码修改与测试运行，可中途介入或停止
-- 通过捆绑扩展链接任意终端中的活动 omp 会话，会话写入权仲裁防止双写
-- 本地语音转文字（在用户自己的电脑上处理），可中途切换模型
-- 支持插件扩展界面元素，需用户批准后运行
+- 实时查看 agent 读取的文件、改动与测试，可中途介入或停止
+- agent 提问时一键点选答复，无需打字，支持离线通知
+- 语音听写在本机转写，不经过云端
+- 可配对仅观看的第二设备，插件机制需用户批准才运行
 
 ## 适用场景
 
-- 离开工位时跟进长时间运行的编程任务并回答 agent 提问
-- 在无电脑条件下用 Android 手机直接运行 omp 完成编码
-- 在手机上审查 agent 即将落盘的代码改动
+- 离开电脑时跟进长任务的进展并审阅改动
+- 在外出途中回答编码 agent 的决策提问
+- 仅在 Android 手机上克隆、测试和修复代码
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L5:  Your AI coding agent, in your pocket. Follow, answer and steer omp (Oh My Pi) from Android or iPhone, or run it nat
 > L46: The same app either way. There is no Pulse account and no Pulse server in the middle: your code stays on your hardw
-> L102: Pulse is one small program that runs next to omp on your computer, plus the app on your phone. The program keeps y
+> L58: Pulse uses omp on your computer. You'll need a model you can use through a provider account, API key or local serve
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `9532a789ddfa` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `61b49a8813f3` · [字段定义](../../DATASET.md)*

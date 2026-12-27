@@ -2,9 +2,9 @@
 
 ⭐ 19 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/xiweicheng/ai-helper) · [官网](https://xiweicheng.github.io/ai-helper/) · 个人维护 · 中文 README
 
-**让大模型直接操作网页的开源浏览器插件**
+**让大模型亲手操作网页的开源浏览器插件**
 
-Chrome/Edge 浏览器扩展，通过 ReAct 推理循环调用 46 个内置工具，使 LLM 能点击、填表、拖拽、上传文件并执行终端命令，支持 MCP 协议扩展与多智能体协作。面向需要网页自动化的用户，功能含定时任务、目标模式（独立完成度校验）、本地 RAG 知识库、本地 ONNX 语音输入、内置 Git 面板与会话管理。数据与索引保留在本地；本地文件与终端访问需可选 Agent 服务并带三级命令安全机制。
+以浏览器扩展形式提供的 AI 助手：通过 ReAct 推理循环驱动 48 个内置工具，可点击、填表、拖拽、上传文件并执行终端命令，支持 MCP 协议扩展与多智能体协作。附带本地知识库（RAG）、本地 ONNX 语音识别、定时任务、目标模式（独立完成度校验）、工具预选与 token 预算管理等机制；本地文件与终端操作需安装可选的本地 Agent 服务，带三级命令安全策略与回收站。上架 Chrome Web Store 与 Microsoft Edge，采用 MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@ Chrome/Edge 浏览器扩展，通过 ReAct 推理循环调用 46 个内置工具
 
 ## 能力要点
 
-- ReAct 循环 + 46 个内置工具直接操作网页（含 Shadow DOM / React 受控组件）
-- MCP 协议扩展与多智能体子任务分派
-- 本地 RAG 知识库与本地语音转写（无云 ASR）
-- 目标模式：temperature-0 独立校验完成度，未达标自动修正
+- ReAct 循环 + 48 个内置工具，实际操作网页元素（含 Shadow DOM）
+- MCP 协议扩展与多智能体/子任务分发
+- 本地知识库（RAG）与本地语音识别，数据不出本机
+- 目标模式：temperature-0 独立 JSON 校验完成度
 
 ## 适用场景
 
-- 一句话自动填复杂表单并上传附件
-- 定时监控网页并回填结果到会话
-- 导入自己的文档建立本地知识库问答
-- 语音输入并逐句润色替代打字
+- 一句话自动填写复杂表单并批量上传附件
+- 总结 Bilibili/YouTube/PDF 页面并导出 Word
+- 让 AI 读取本地文档、执行命令并管理 Git
+- 定时巡检页面并把结果写入会话
 
 ## 场景标签
 
-`浏览器自动化` `多智能体` `RAG` `文档问答` · 领域:Agent 开发
+`浏览器自动化` `AI 助手` `RAG` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L5: ### The open-source browser extension that lets LLMs actually operate web pages
-> L21: **AI Helper product introduction** (~4 min · narrated): complete walkthrough of the ReAct reasoning loop, 46 built-
-> L42: - **Bring any provider, switch in two clicks** — save multiple OpenAI-compatible provider profiles (endpoint / key 
+> L21: **AI Helper product introduction** (~4 min · narrated): complete walkthrough of the ReAct reasoning loop, 48 built-
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `02a7fece6b2f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b3ed1f2d7d95` · [字段定义](../../DATASET.md)*

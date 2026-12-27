@@ -1,10 +1,10 @@
 # EvilFreelancer/docker-whisper-server
 
-⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护 · 中文 README
+⭐ 31 · Python · MIT · 推送 2026-12-25 · [GitHub](https://github.com/EvilFreelancer/docker-whisper-server) · 个人维护
 
-**whisper.cpp 语音转录服务的 Docker 化 OpenAI 兼容 API 网关**
+**用 Docker 部署 whisper.cpp 语音转录服务，提供 OpenAI 兼容 API**
 
-将 whisper.cpp HTTP server 封装为 Docker 镜像，并提供一个独立的路由服务器：通过 config.yml 声明多个模型与多个后端端点，请求时随机或按 GPU 负载选择服务器转发，对外暴露 OpenAI 兼容的 /audio/transcriptions、/audio/translations、/models 等端点，可直接被 OpenAI 客户端调用。支持模型量化参数（q2_k 至 q8_0）与多语言指定，另有 Intel Arc 镜像与 Swagger 文档服务。要求 Nvidia GPU（GTX 10xx 以上）、CUDA 12.5+、Docker 与 Nvidia Docker Runtime。
+将 whisper.cpp server 封装为多阶段构建的 Docker 镜像，提供兼容 OpenAI 客户端的 HTTP 转录/翻译 API，并附带一个路由服务器，可在多个 whisper.cpp 容器间分发音频请求、按 GPU 负载做负载均衡。模型与量化等级通过环境变量配置，Swagger UI 展示端点文档。要求 NVIDIA GPU（>=GTX 10xx）与 CUDA >=12.5、Docker、Docker Compose 及 Nvidia Docker Runtime；另提供 Intel Arc（SYCL）镜像的 compose 示例。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- OpenAI 兼容的转写/翻译/模型列表 API 端点
-- config.yml 配置多模型多端点，按随机或 GPU 负载路由请求
-- 两阶段 CUDA Docker 构建（devel 编译 + runtime 运行），支持模型量化选项
-- 提供 Intel Arc 镜像与 Swagger UI 文档服务
+- 提供兼容 OpenAI 客户端的 /audio/transcriptions、/audio/translations、/models 端点
+- 路由服务器在多个 whisper.cpp 容器间按 GPU 负载均衡请求
+- 两阶段 Docker 构建：NVIDIA CUDA 镜像内编译 server 与 quantize 二进制
+- 提供 Intel Arc（ggml-sycl）镜像示例与量化等级（q2_k–q8_0）配置
 
 ## 适用场景
 
-- 用 Docker 自建兼容 OpenAI 客户端的语音转录 API 服务
-- 多容器、多 GPU 环境下分发转录请求
-- 在本地网络为应用提供 ASR 接口并查阅 API 文档
+- 自托管语音转录 API，替代调用外部转录服务
+- 让现有 OpenAI SDK 客户端直接接入本地 whisper.cpp 服务
+- 多 GPU 机器上部署多个 whisper 实例做请求分发
 
 ## 场景标签
 
-`语音识别` `推理引擎` · 领域:感知与多模态
+`语音识别` · 领域:感知与多模态
 
 ## 证据(README 行号)
 
 > L5: Whisper.cpp HTTP-сервер для автоматического распознавания речи (ASR), предоставляющий API, совместимое с
-> L208: В конфигурации можно указать несколько моделей и серверов для каждой модели, в случае если модель доступна на неск
-> L241: curl http://localhost:5000/audio/transcriptions \
+> L7: эффективного развертывания и маршрутизации запросов между несколькими Docker-контейнерами, основанными
+> L16: Docker-контейнер для Whisper.cpp собирается в две стадии, сначала берётся базовый
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-26 · 置信度 high · 依据 README sha `8125cb85d00f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `f9a3af6b3ad8` · [字段定义](../../DATASET.md)*

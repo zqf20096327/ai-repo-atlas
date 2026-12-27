@@ -2,9 +2,9 @@
 
 ⭐ 22 · C++ · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Nevern1y/Basalt-Ampere-Next) · 个人维护
 
-**RTX 30 系显卡本地运行超显存 MoE 模型的推理引擎**
+**在消费级 GPU 上本地运行大模型的 Basalt 独立分支**
 
-Basalt 的独立分支，面向 Windows/Linux 的本地推理引擎，支持 .basalt/GGUF/Safetensors 三种模型格式，目标是让权重超出显存的大模型在消费级 PC 上运行。核心机制：按 token 使用频率将 MoE 专家在显存与系统内存之间分配、针对量化权重的 CUDA kernel、DFlash2 多 token 提议验证、提示前缀与模型状态复用以加速 coding agent 分支回溯。提供 OpenAI 兼容 API（端口 19940），发布 ZIP 包需 Python 3.12。
+Basalt 的独立分叉，面向 Windows/Linux x64 提供 ZIP 下载包，通过 python launch.py 启动模型库并在本地暴露 OpenAI 兼容 API。核心工作在推理引擎内部：10 个原生 CUDA 适配器、MoE 专家的 CPU/GPU 分层放置、统一显存预算与 WDDM/DXGI 感知的 RAM 预留、前缀与会话状态复用。权重超过 VRAM 时将低频专家移至系统内存。本地实测限于单卡 RTX 3080 10GB，多数适配器仅通过编译与单元检查，尚待全权重端到端验证，并公开征集社区测试报告。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ Basalt 的独立分支，面向 Windows/Linux 的本地推理引擎，支持 .ba
 
 ## 能力要点
 
-- MoE 专家显存/内存混合卸载，RTX 3080 10GB 可运行 Qwen4-35B-A3B NVFP4 等模型
-- OpenAI 兼容 API（http://127.0.0.1:19940/v1）供 coding agent 接入
-- 对话前缀复用与已保存模型状态，支持 agent 分支回溯
-- 单一界面统一管理 .basalt/GGUF/Safetensors 三种格式与对应运行时
+- 10 个原生 CUDA 适配器，另有 GGUF/Safetensors 经共享启动器运行
+- MoE 专家 CPU/GPU 分层放置与统一显存/RAM 预算管理
+- 会话前缀与模型状态复用，长上下文 4K→256K 已验证
+- OpenAI 兼容 API（127.0.0.1:19940/v1）
 
 ## 适用场景
 
-- 在 10GB 级显存的 RTX 30 系显卡上本地运行 MoE 大模型
-- 为本地 coding agent 提供 OpenAI 兼容推理后端
-- 加载已有的 GGUF 或 Safetensors 模型进行本地推理
+- 在 10GB 级消费显卡上运行超过显存容量的 MoE 模型
+- 为本地聊天与 coding agent 提供本地推理后端
+- 在 Windows 上进行长上下文推理并控制内存占用
 
 ## 场景标签
 
@@ -37,8 +37,8 @@ Basalt 的独立分支，面向 Windows/Linux 的本地推理引擎，支持 .ba
 
 ## 证据(README 行号)
 
-> L14: Basalt Ampere Next is an independent fork of Basalt. We work inside the inference engine, from the CUDA kernels tha
-> L49: Point your OpenAI-compatible client at `http://127.0.0.1:19940/v1` and select `local`. The first request loads the 
+> L26: Basalt Ampere Next is an independent fork of Basalt. We work inside the inference engine, from the CUDA kernels tha
+> L108: Point your OpenAI-compatible client at `http://127.0.0.1:19940/v1` and select `local`. The first request loads the
 
 ## 星数曲线
 
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `fef00b49682a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c1f0e7f511f3` · [字段定义](../../DATASET.md)*

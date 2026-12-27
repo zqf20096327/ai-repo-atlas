@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/akademikecerdasanbuatan/ARTEX-INDONESIA) · [官网](http://artex-indonesia.id/) · 组织维护
 
-**面向印尼金融业的 AI 代理渗透测试编排控制面**
+**印尼金融业 AI 代理辅助渗透测试的编排控制台**
 
-面向印尼受 OJK/BI/BSSN 监管的金融服务业的授权渗透测试平台，定位为控制面（control plane）：负责范围强制（default-deny）、策略门控、人工审批、审计链与编排，本身不含利用代码。结构含 planner、并行 worker、流量捕获、人工审批与可审查控制台；能力通过 ToolAdapter 包装已授权的标准评估工具（如 nmap/nuclei）。默认无第三方依赖（stdlib），可选 pyyaml/cryptography 支持 YAML 配置与审计签名，Fase 3 起可接入 LLM planner 并带反注入 guardrail。许可证为专有，仅限授权测试使用。
+面向印尼金融服务业（银行、保险、资本市场、支付、fintech）的 AI 代理渗透测试编排平台。定位为 control plane：负责范围管控（默认拒绝）、策略门控、人工审批队列、审计链（hash-chain 签名的 audit.jsonl）与编排，本身不含 exploit 代码，能力通过包装 nmap/nuclei 等已授权标准工具的 ToolAdapter 接入。纯 Python 标准库实现（零依赖，可选 pyyaml/cryptography），提供 dry-run 示例、Web 控制台与监管者只读门户；LLM Planner 为可选项，受反注入 guardrail 约束，输出必须经 PolicyEngine 与人工审批。许可为专有，需 AKBI 书面授权。
 
 ## 筛选速览
 
@@ -16,20 +16,21 @@
 | 模型依赖 | — | README 未给出锁定关系 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- orchestration not autonomy：ACTIVE_HIGH 动作须人工批准，含 kill switch
-- 审计链 hash-chain 与签名，监管方可在线验证 audit.jsonl
-- GuardedLLMPlanner 反提示注入：越界提议丢弃、非 JSON 输出 fail-closed
-- 高风险动作强制转向隔离数字孪生环境执行
+- control plane 不含 exploit 代码，人工审批 + 签名 RoE 才可 arm
+- GuardedLLMPlanner 反提示注入：非 JSON 输出 fail-closed，越界目标丢弃
+- 数字孪生沙箱：高风险动作重写目标至隔离副本并记入审计
+- 监管者只读门户可验证 LJK 提交的 audit.jsonl 哈希链与签名
 
 ## 适用场景
 
-- 银行/支付机构在授权范围内开展可审计的渗透测试
-- SOC 通过 purple-team feed 与 SIEM/SOAR 关联模拟事件
-- 监管机构（OJK/BI/BSSN）只读验证被监管机构提交的审计证据
+- 对银行/支付系统做经书面授权的渗透测试编排
+- SOC 通过 purple_feed.jsonl/CEF 将模拟动作与告警关联
+- 向 OJK/BI/BSSN 提交可验证的审计证据链
+- 按子行业配置文件（scope/拒止清单/限速/孪生）快速生成演练
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L11: > Ini adalah **control plane** — penegakan scope, gate kebijakan, persetujuan
-> L124: **Planner model nyata, tunduk gate.** `artex_id.llm.GuardedLLMPlanner`
+> L12: yang tegas: **orchestration, not autonomy.**
+> L127: **Planner model nyata, tunduk gate.** `artex_id.llm.GuardedLLMPlanner`
+> L14: > Ini adalah **control plane** — penegakan scope, gate kebijakan, persetujuan
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 low · 依据 README sha `2f213cd8cfe8` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 low · 依据 README sha `299697fb9c01` · [字段定义](../../DATASET.md)*

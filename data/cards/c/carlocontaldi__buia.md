@@ -2,9 +2,9 @@
 
 ⭐ 30 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/carlocontaldi/buia) · [官网](https://carlocontaldi.github.io/buia/) · 个人维护
 
-**本地个人 AI 助手：llama.cpp+FastAPI 生成文本图像视频并读写笔记**
+**本地单人 AI 工坊：llama.cpp+FastAPI 的个人助理，生成文本/图像/视频**
 
-以 Docker Compose 编排的本地独立个人助理：llama.cpp server 以 router 模式常驻（一次一个模型在 VRAM），FastAPI agent 与 Web UI 提供聊天、文件工具读写笔记（BUIA.md 与 memory/）、经 SearXNG 的网页搜索与页面读取、JSON 聊天历史与流式回复，可通过 Tailscale 从手机访问。可选启用 stable-diffusion.cpp 的图像/视频生成与 CogVideoX 的 I2V 视频生成。仅支持 NVIDIA GPU（Windows 11+Docker Desktop 或 Linux+Docker Engine），作者注明仅在两台机器上测试过。
+以 Docker Compose 编排的本地个人助理：llama.cpp 服务器（router 模式、CUDA，同一时间一个聊天模型驻留 VRAM）负责文本，FastAPI agent 与 Web UI 暴露在 127.0.0.1:8000（唯一发布端口），SearXNG 做网页搜索后端；可选启动 stable-diffusion.cpp（图像与 Wan 视频）和 CogVideoX 2B/5B（I2V）。Agent 通过文件工具读写笔记，记忆存于 BUIA.md 与 memory/，聊天记录为 JSON 文件，支持流式回复、多模态输入，可经 Tailscale 从手机访问。在 RTX 5050（8GB VRAM）/GTX 1650 两台机器上测试过。
 
 ## 筛选速览
 
@@ -20,21 +20,21 @@
 
 ## 能力要点
 
-- llama.cpp router 模式承载聊天模型，经 Web UI 下载 Hugging Face 量化模型并标记 fits
-- stable-diffusion.cpp 图像/视频（Wan）与 CogVideoX 2B/5B I2V 可选生成服务
-- 文件工具读写本地笔记，BUIA.md 作为记忆，SearXNG 提供网页搜索
-- 单一 setup 脚本同时负责安装与更新，检查 Docker 与 GPU 访问
+- llama.cpp router 模式管理多个 GGUF 聊天模型，一次一个驻留 VRAM
+- 文本、图像（stable-diffusion.cpp）、视频（Wan / CogVideoX）三类生成
+- 文件工具读写笔记，BUIA.md 与 memory/ 作持久记忆，Web UI 可下载 Hugging Face 量化模型
+- 唯一发布端口为 Web UI，可经 Tailscale 从手机访问
 
 ## 适用场景
 
-- 在本地 GPU 上运行不依赖云服务的个人聊天助手
-- 用文本生成图像和视频并保存到图库
-- 让助手读取、写入和整理本地笔记文件
-- 通过 Tailscale 在手机上访问家中运行的助手
+- 在本地 GPU 机器上自建文本/图像/视频生成的个人助理
+- 通过 Web UI 管理与切换本地 Hugging Face 量化模型
+- 让助手读写本地笔记文件夹并联网搜索资料
+- 在手机上通过 Tailscale 访问家庭服务器上的助手
 
 ## 场景标签
 
-`AI 助手` `图像生成` `视频生成` `知识库管理` · 领域:对话与助手
+`AI 助手` `图像生成` `视频生成` · 领域:对话与助手
 
 ## 证据(README 行号)
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `311539062fe0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3f1096840c91` · [字段定义](../../DATASET.md)*

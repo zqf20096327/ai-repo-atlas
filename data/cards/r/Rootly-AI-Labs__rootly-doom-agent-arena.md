@@ -2,9 +2,9 @@
 
 ⭐ 19 · C · 推送 2026-12-21 · [GitHub](https://github.com/Rootly-AI-Labs/rootly-doom-agent-arena) · 组织维护
 
-**在 Doom 游戏中对模型进行实时 1v1 对战的评测竞技场**
+**MCP 驱动的 Doom 模型对战评测场：实时对比 LLM 表现**
 
-由 Rootly AI Labs 维护的 MCP 原生评测平台：两个模型各自作为 MCP agent 接入 Doom 对战，每回合提交高层路线计划（目标、推理、路线单元格），由游戏引擎实时执行，记录胜负、决策速度、命中率、伤害差与每美元胜率等指标。README 展示了 GPT-6 三个变体共 60 场对局的排行榜与方法论，并附对战产出物（events.jsonl、stats.json 等）供复算。安装运行依赖 Quick Start 与 Docker Runtime 等外部文档链接，README 内未给出具体命令。
+Rootly AI Labs 维护的模型对战基准：两个 MCP 代理各控一名玩家在 Doom 中实时对决，模型不直接驱动帧级输入，而是通过 MCP 提交高层路线计划（目标、推理、有序地图单元格），Doom 执行底层移动、瞄准与射击。每轮记录 prompts、events.jsonl、stats.json 等工件，输出胜率、决策速度、命中率、伤害差与成本效率等指标。附带 Jev 基线模式与历史榜单数据。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 模型通过 MCP 提交高层路线计划（objective/reasoning/route），非帧级操控
-- 记录决策速度、命中率、伤害差与每美元胜率等指标
-- 每轮输出可复算的 artifacts（prompts、events.jsonl、stats.json、summary.json）
-- 提供 Docker Runtime、MCP Duel Runbook 等配套文档
+- MCP 控制分割设计：模型提交高层路线计划，引擎执行底层操作
+- 记录 MCP 延迟、意图生命周期等遥测的统计层
+- 榜单含胜率、决策速度、命中率、伤害差与单位成本胜率指标
+- 提供 Jev-only 基线与可复检的每轮工件输出
 
 ## 适用场景
 
-- 对模型做实时对抗环境下的时空规划与自适应能力评测
-- 比较不同模型的成本效率（胜率/每美元）
-- 研究 agent 决策延迟与胜率的关系
+- 对比不同 LLM 在实时决策任务中的表现
+- 研究模型决策延迟与胜负的关系
+- 复现或扩展模型对战评测方法学
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Benchmark model duels in Doom.
-> L5: An MCP-native arena for real-time model-vs-model evaluations.
-> L81: Each duel runs with two separate MCP agents, one for `player_1` and one for `player_2`. The browser starts a round,
+> L84: Each duel runs with two separate MCP agents, one for `player_1` and one for `player_2`. The browser starts a round,
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-29 · 置信度 mid · 依据 README sha `72f30dcafa94` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `329589c2f936` · [字段定义](../../DATASET.md)*

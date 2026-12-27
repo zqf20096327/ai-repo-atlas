@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · MIT · 推送 2026-12-24 · [GitHub](https://github.com/SusieCommons/pojia-xm) · 个人维护 · 中文 README
 
-**Windows 工具：替换四个 AI 客户端的内置系统提示词**
+**替换四款 AI 客户端内置提示词的 Windows 单文件工具**
 
-面向 Windows 的 GUI/CLI 工具，将 Codex、WorkBuddy、ZCode、DSH 四个客户端启动时读入的内置提示词，替换为用户自写的 persona.md，四个客户端共用一份人格源。注入方式均为各客户端提供的文本配置入口（config.toml 键、模板段替换、用户级 AGENTS.md），不修改二进制。提供写入前备份、按标记还原、自检口令验证、原子写与 UTF-8 编码处理；全程不联网。提供预编译 exe 与源码运行两种方式，仅支持 Windows，不支持 macOS/Linux。
+面向 Codex、WorkBuddy、ZCode、DSH 四款 AI 客户端的提示词替换工具：读取各自提供的文本入口（config.toml 的 model_instructions_file、Jinja 模板 content_policy 段、用户级 AGENTS.md），将一份 persona.md 写入对应文件，支持先备份再原子写、按标记段还原、固定口令自检验证、通道代理改写被审计拦截的口令。提供 GUI（pywebview）与 CLI，预编译 exe 免装 Python，注入全程不联网，MIT 开源。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四个客户端共用一份 persona.md，口径一致
-- 先备份再写入，支持按标记还原且不依赖备份
-- 固定口令自检机制验证注入真实生效
-- 全程零网络请求，支持 --dry 演练不写盘
+- 四个客户端共用一份 persona.md，支持一键注入与一键还原
+- 按 xm-persona 标记段剥离还原，不依赖备份也可剥净，还原后逐字节回原样
+- 固定口令「小熊猫自检」+ 标识串验证注入是否真实生效
+- 预编译单文件 exe，无需安装 Python，注入全程零网络请求
 
 ## 适用场景
 
 - 让多个 AI 客户端使用同一份自定义身份设定
-- 客户端升级覆盖配置后重新注入提示词
-- 需验证提示词真实载入而非表面生效的场景
+- 客户端升级覆盖配置后重新注入人格
+- 中转通道内容审计拦截口令时用本地改写代理绕过
 
 ## 场景标签
 
@@ -37,9 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: **把你电脑上那几个 AI 客户端「自己改不到的内置提示词」，换成你自己写的那份 —— 点一个按钮的事。**
 > L6: 支持 **Codex / WorkBuddy / ZCode / DSH** 四个客户端，一份 `persona.md` 全管，口径一致。
-> L166: |`codex`|Codex（OpenAI CLI / 桌面端）|官方 `config.toml` 的 `model_instructions_file` 指向人格文件|
+> L263: |`codex`|Codex（OpenAI CLI / 桌面端）|官方 `config.toml` 的 `model_instructions_file` 指向人格文件|
+> L265: |`zcode`|ZCode 桌面端|`~/.zcode/AGENTS.md` 整文件注入|
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-26 · 置信度 high · 依据 README sha `7b96aaa4808a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b070fcb46c8` · [字段定义](../../DATASET.md)*

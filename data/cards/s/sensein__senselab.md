@@ -2,9 +2,9 @@
 
 ⭐ 44 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/sensein/senselab) · [官网](http://sensein.group/senselab/) · 组织维护
 
-**语音/视频等行为数据生物特征分析流水线 Python 库**
+**语音/行为数据分析的 Python 流水线库**
 
-面向科研场景的 Python 包，为语音、音频、文本、视频等行为数据处理提供模块化变换、预构建流水线与可复现（固定种子、版本控制）的分析工具。核心能力包括不确定性驱动的自适应音频分析（说话人分离、多模型 ASR、强制对齐、说话人嵌入，按预算循环重处理不确定区域并输出共识转写）、背景声源刻画（底噪扣除与检出裕量报告），以及按数据生成并运行代码的 AI 对话代理。要求 Python 3.11–3.14、系统 FFmpeg 共享库，视频模型部分功能需 Docker，部分模型需 HuggingFace token；macOS 仅支持 ARM64。
+senselab 是一个 Python 包，为语音、音频、文本与视频等行为数据的处理与分析提供可复现的流水线和工具：包括重采样、特征提取、说话人分离、多模型 ASR 与强制对齐、说话人嵌入等任务，并带有不确定性驱动的自适应分析流程（只对不确定区域重处理并输出共识转写与决策日志）和背景声源表征功能。面向科研与开发用户，通过 PyPI 安装，要求 Python 3.11–3.14、macOS 需 ARM64，部分功能依赖 FFmpeg、CUDA、Docker 与 HuggingFace token。
 
 ## 筛选速览
 
@@ -20,25 +20,27 @@
 
 ## 能力要点
 
-- 不确定性驱动的自适应音频分析：多模型 ASR、说话人分离与嵌入，按预算只重处理不确定区域
-- 背景声源检测采用底噪扣除并报告每项发现高于噪底的裕量
-- 运行确定性：相同输入与配置产生字节级一致的决策日志
-- senselab AI：对话代理生成并运行 senselab 代码，返回结果与代码
+- 语音/视频/文本行为数据的模块化流水线与预构建管线
+- 不确定性驱动的自适应分析：多 ASR 共识转写、说话人归属、决策日志可复现
+- 背景声源检测并报告相对噪声底的距离（3/6/10 dB 阶梯）
+- senselab AI：通过对话生成并运行 senselab 代码
 
 ## 适用场景
 
-- 构建可复现的语音/音频科研分析流水线
-- 对录音做多模型 ASR 与说话人分离并量化各时间轴的不确定性
-- 检测近讲语音下的背景声源并评估检出可信度
+- 对录音做说话人分离、转写与特征提取
+- 对多模型结果不一致的录音区域做自适应复核
+- 检测近讲语音下的背景声源并量化置信余量
+- 用 Colab 教程无需本地安装即可试用
 
 ## 场景标签
 
-`科研工具` `语音识别` · 领域:学习与行业
+`语音识别` `科研工具` · 领域:学习与行业
 
 ## 证据(README 行号)
 
 > L13: This Python package **streamlines**, **optimizes**, and **enforces best open-science practices** for processing and
 > L40: senselab can analyze a recording with its full task suite (diarization, scene/event tagging, quality
+> L202: pip install 'senselab[all]'
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-25 · 置信度 high · 依据 README sha `8b65961b495f` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `96e345c3f865` · [字段定义](../../DATASET.md)*

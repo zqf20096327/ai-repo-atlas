@@ -2,9 +2,9 @@
 
 ⭐ 20 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/egehankilic/deepscholar) · [官网](https://www.egehankilic.com/) · 个人维护
 
-**面向研究者的本地 RAG 问答工具：答案逐句附引文并删去无出处句子**
+**面向研究者的本地 RAG 论文问答，答案带可核验引用**
 
-基于 FastAPI、Next.js 与 pgvector 的自托管研究论文问答系统。上传 PDF 后自动抽取标题、作者、方法、数据集等元数据，采用向量+关键词混合检索（RRF 融合）加 BM25 重排序生成带 [N] 标记的答案，后处理删除无引文的事实句并重建引文列表。内置检索精度、引文正确性、答案忠实度三项启发式评分与知识图谱、论文对比页面。默认配合 Ollama 完全本地运行（无需 API key），也可切换 OpenAI 或任意兼容服务。限制包括不支持扫描版 PDF、无鉴权、7B 以下模型引文遵循度低。
+FastAPI + Next.js + pgvector 构建的单机研究论文问答系统：上传 PDF 后经 PyMuPDF 抽取文本、分块、嵌入入库，并抽取标题、方法、数据集、指标等结构化元数据。检索采用向量+关键词混合召回、RRF 融合、BM25 重排序；生成阶段强制每条事实句携带 [N] 引用标记，后处理剥离未引用句子并重建引用列表。默认经 Ollama 全本地运行无需 API key，也可切换 OpenAI 或其他 OpenAI 兼容后端；仅支持单用户、无鉴权。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 答案逐句附 [N] 引文，后处理剥离无出处事实句并从标记重建引文列表
-- 混合检索：向量+关键词 RRF 融合 + Okapi BM25 重排序（0.6/0.4 加权）
-- 元数据抽取、知识图谱与论文并排对比
-- 检索精度/引文正确性/答案忠实度三项自评指标与日志
+- 答案强制带 [N] 引用标记，未引用句子在后处理中被剥离
+- 混合检索：向量+关键词 RRF 融合后做 Okapi BM25 重排序
+- 知识图谱节点含 papers/methods/datasets/tasks 及类型化边
+- 每问记录检索精度并输出分析页
 
 ## 适用场景
 
-- 对自己上传的一批研究论文进行可核验的问答
-- 对比多篇论文的方法、数据集与指标
-- 本地运行避免 PDF 上传到外部服务
-- 通过分析面板观察检索质量随时间的变化
+- 对一批论文提问并获得可逐句核验来源的回答
+- 多篇论文的方法/数据集/指标横向对比
+- 浏览论文间 uses/evaluates_on 等知识图谱关系
 
 ## 场景标签
 
-`RAG` `文档问答` `知识图谱` · 领域:知识与检索
+`RAG` `文档问答` `知识图谱` `科研工具` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L11: Ask questions about a pile of research papers and get answers you can actually check. Answers are built from number
-> L93: 1. **Hybrid search.** Vector search misses exact names (a dataset, a metric); keyword search misses paraphrases. Bo
 > L13: Runs fully local with Ollama (no API key, your PDFs never leave your machine), or with OpenAI if you prefer.
+> L85: 1. **Hybrid search.** Vector search misses exact names (a dataset, a metric); keyword search misses paraphrases. Bo
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 mid · 依据 README sha `38f4af6f2e86` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `3a9217e68b1b` · [字段定义](../../DATASET.md)*

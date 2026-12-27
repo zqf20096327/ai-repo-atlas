@@ -2,9 +2,9 @@
 
 ⭐ 24 · Pascal · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Alexl-git/Delphi-RAG-Lint) · [官网](https://www.delphi-rag-lint.com) · 个人维护
 
-**Delphi 代码索引与 lint 工具，供 IDE 与 AI 助手查询**
+**给 Delphi 开发者与 AI 助手提供代码索引、检查与重构**
 
-面向 Delphi/Object Pascal 项目的代码索引、lint 与重构工具：维护包含 757 条规则（546 条默认启用、166 条可自动修复）的代码索引，供 AI 助手和 IDE 查询而非逐文件搜索。提供 CLI、LSP 服务器（Zed/VS Code）、MCP 服务器（Claude/Cursor）与 RAD Studio 13 插件四种使用形态。纯 Object Pascal 运行时，无 Python/Node/Rust 依赖，无云端 AI，全部在本机运行。文档与下载以官方网站为准，README 可能滞后。
+面向 Delphi/RAD Studio 的代码智能工具：维护项目代码索引（766 条 lint 规则，515 条默认启用，166 条可自动修复），支持符号问答、调用图与变更影响分析、45 种图表查询、文档注释生成、重命名与组件转换等重构，以及双向字段仓库。以 CLI、LSP（Zed/VS Code）、MCP 服务器（供 Claude/Cursor 等 AI 助手调用）和 RAD Studio 13 插件四种形态提供。运行时为纯 Object Pascal，本机运行，无云端 AI；图表输出依赖 Graphviz 的 dot.exe。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 757 条 lint 规则（546 条默认启用，166 条可自动修复），含数据流 taint 分析
-- 45 种形式化图表查询（who-calls、change-impact、sequence 等），每行结果带 file:line 出处
-- 四种接入形态：CLI、LSP 服务器、MCP 服务器、RAD Studio 13 插件
-- 双向字段仓库：Firebird 数据库/DDL 与表单字段属性互转
+- 766 条 lint 规则（含污点分析），166 条可自动修复
+- 45 种图表/问答查询（调用图、变更影响、架构图等），每行结论可回溯到 file:line
+- MCP 服务器与 CLI 供 AI 助手直接查询索引
+- 进程外编译诊断，IDE 不冻结
 
 ## 适用场景
 
-- 让 AI 助手通过 MCP 查询调用关系与变更影响，替代全局搜索
-- 在 VS Code 或 RAD Studio 中对 Delphi 代码做 lint 与实时诊断
-- 重构 Delphi 项目：重命名、提取方法/接口、清理 uses 子句
-- 维护表单字段与数据库 schema 的一致性仓库
+- 在 RAD Studio 或 VS Code 中获得 Delphi 代码诊断与调用图
+- 让 Claude/Cursor 通过 MCP 查询项目符号与调用关系而非 grep
+- 批量检查 Pascal/SQL/DFM 代码并应用自动修复
+- 将 Firebird 数据库字段信息与 Delphi 窗体/单元双向同步
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L18: **Code intelligence for Delphi: explains, checks, documents and refactors your projects.**
-> L20: Pure Object Pascal at runtime -- no Python, Node, or Rust. No cloud AI.
 > L22: **Use it as:** CLI tool &middot; LSP server (Zed / VS Code) &middot; MCP server (Claude / Cursor) &middot; RAD Stud
+> L20: Pure Object Pascal at runtime -- no Python, Node, or Rust. No cloud AI.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `d0625c38b583` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3b8a4fad8c98` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 165 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lpaiu-cs/osk-system) · 个人维护 · 中文 README
 
-**为 AI 代理提供本地 Markdown 记忆库，笔记带来源、兼容 Obsidian**
+**为 AI agent 提供本地 Markdown 文件形式的溯源记忆系统**
 
-osk-system 是一个面向 AI 代理的本地记忆系统：代理完成对话后，按『宪法/细则』等治理文档中的规则将对话提炼为带来源链接的 Markdown 笔记，存入本地 vault，兼容 Obsidian 与 Git 同步。工作流分为捕获、审阅提炼、关联组织、回忆、重审五步，支持三种知识空间（Scope/Domain/Person）与文件夹保护回滚。通过 hooks 自动捕获对话，依赖 Claude Code、Codex CLI 等宿主应用的支持程度不同（A/B/C 分级）。要求 Python 3.11+ 与 Git，搜索默认用本地 BM25，可选 Ollama + bge-m3 做语义搜索。
+以 MCP 工具形式为 AI agent 提供基于本地 Markdown 文件的记忆系统：通过 hooks 捕获对话，由后台会话（每九条回答触发一次）提炼为带来源链接的笔记，组织为 Scope/Domain/Person 三个知识空间，并用 derived-from 链接在源内容变化时标记待复核的决策。笔记兼容 Obsidian 与 Git。运行要求 Python 3.11+ 与 Git，检索默认使用本地 BM25 索引。提供 v7.2.1 安装 ZIP，并附宪法/细则/引擎规范等治理文档。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@ osk-system 是一个面向 AI 代理的本地记忆系统：代理完成对话�
 
 ## 能力要点
 
-- 对话自动提炼为带来源与 derived-from 链接的 Markdown 笔记，兼容 Obsidian 图谱
-- 宪法/细则/引擎规格等治理文档约束笔记的写入、拆分与重审规则
-- 后台 fork 会话审阅（Claude Code/Codex CLI A 级）与按应用分级的能力矩阵
-- 文件夹保护：保留最后批准版本，可整体审核或回滚更改
+- 对话经捕获—提炼—连接—召回—复核流程转为带来源的 Markdown 笔记
+- 每九条回答触发后台 fork 会话评审，部分环境支持父级 KV-cache 继承
+- 兼容 Obsidian 图谱与 Git，支持文件夹保护与变更审批/回滚
+- 默认 BM25 本地检索，可选 Ollama + bge-m3 语义检索
 
 ## 适用场景
 
-- 让多个代理（Claude Code/Codex 等）共享同一份本地项目知识库
-- 把运维经验（如故障原因与恢复步骤）沉淀为可检索的带源笔记
-- 源笔记变更时自动标记受影响的旧决策以供复查
-- 跨设备通过私有 Git 远程同步代理记忆
+- 让 Claude Code/Codex CLI 等 agent 跨会话保留项目决策及其依据
+- 用 Obsidian 查看 agent 积累的知识图谱
+- 多设备间通过私有 Git 远程同步 agent 记忆
 
 ## 场景标签
 
@@ -39,8 +38,8 @@ osk-system 是一个面向 AI 代理的本地记忆系统：代理完成对话�
 ## 证据(README 行号)
 
 > L6:  A local Markdown memory for your agents. Conversations become linked notes with sources, ready for the next time yo
-> L48: So I started `osk-system` with a constitution. It sets out **what to keep and what to discard, when to split topics
 > L156: OSK requires Python 3.11 or later and Git. Search uses a local BM25 index by default. You can add semantic search 
+> L143: OSK counts each conversation separately. Short chats do not add up to nine answers. A review may find nothing wort
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `d092e641eaa4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `92b82d5ec9fa` · [字段定义](../../DATASET.md)*

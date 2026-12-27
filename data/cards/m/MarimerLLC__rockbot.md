@@ -2,9 +2,9 @@
 
 ⭐ 40 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MarimerLLC/rockbot) · 组织维护
 
-**个人云原生自主 agent：让模型干活但接触不到凭证**
+**云端个人 AI agent：替你收发邮件/日历/文件，重要操作先征求批准**
 
-面向个人的自主 AI agent，通过 MCP 服务器读写邮件、日历、文件等服务，通过 A2A 与其他 agent 协作，支持定时任务、变更监听和操作前审批。架构上由小内核、持有全部凭证的 bridge 和隔离沙箱容器组成：模型不持有任何密钥，模型写的代码只在无外网沙箱中运行，审批门与预算以代码实现。以三个容器经 Docker Compose 或 Kubernetes 运行，通过 CLI 或 Blazor Web UI 交互，支持模型别名、重试、降级链与用量记录。
+云原生个人 AI agent，通过 MCP 服务器读写邮件、日历、文件等服务，通过 A2A 与其他 agent 协作，支持定时任务、变更监听与审批门。架构上由小型 kernel、持有全部凭证的 bridge 和无外网的 sandbox 三容器组成，模型本身不持有任何密钥，模型写的代码只在沙箱运行。提供 CLI（dotnet 运行）与 Blazor Web UI 两个客户端，沙箱内置 pandoc/LibreOffice/Python 办公库。v1 事件驱动框架保留在 rockbot-v1 分支，以 NuGet 包发布。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- bridge 集中持有全部密钥，agent 与沙箱均不接触凭证
-- 模型写的代码只在无网络沙箱容器内执行，审批门与预算为代码边界
-- 模型别名机制带重试、限流暂停、冷却与有序降级链
-- MCP 与 A2A 双向集成，支持资源监听、长任务与向用户提问
+- 凭证桥接设计：模型永不持有密钥，bridge 是唯一对外通道
+- 模型生成代码仅在无外网的沙箱容器中运行
+- MCP 与 A2A 双向集成，支持回调、资源监听与长任务
+- 模型别名与重试/限流/冷却/fallback 链，用量按实际应答模型记账
 
 ## 适用场景
 
-- 让 agent 24 小时处理我的邮件、日历和文件
-- 定时运行自动化任务并在关键操作前人工审批
-- 自托管 OpenAI 兼容模型配合 agent 使用
+- 让 agent 全天候处理邮件、日历与文件事务，重要动作前人工审批
+- 在本地或 Kubernetes 上部署一个不接触明文密钥的个人助理
+- 通过定时任务和 spawn 后台运行执行周期性工作
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L9: RockBot is a personal AI agent that works for you around the clock: it chats with you, reads
 > L16: - **The model never holds a credential.** A bridge holds every key (model providers, MCP
-> L22: - **Safety boundaries are code, not prompts:** the approval gate, budgets and the sandbox.
+> L26: reads and writes. It runs as a handful of containers with Docker Compose or on Kubernetes, and
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `6858282a04d5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ed72f7ae927b` · [字段定义](../../DATASET.md)*

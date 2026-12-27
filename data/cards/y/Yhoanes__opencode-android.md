@@ -2,9 +2,9 @@
 
 ⭐ 43 · Java · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/Yhoanes/opencode-android) · [官网](https://yhoanes.github.io/opencode-android/) · 个人维护
 
-**在 Android 手机上原生运行的 OpenCode 自主编码 IDE**
+**在 Android 手机上本地运行 OpenCode 自主编程代理的 IDE 应用**
 
-将 OpenCode v2.6.4 自主软件工程引擎以原生 ARM64 APK 形式部署到 Android 设备：通过 Rust PTY 守护进程与本地服务进程对接引擎，前端为 SolidJS HTML/DOM 工作台界面。采用纯 Android Bionic 链接方式运行，不依赖 PRoot、glibc 兼容层或 Termux；提供插件中心安装 18 个 ARM64 Rust MCP 插件、75+ AI 提供商接入、多会话工作区、文件 diff 与 LSP 诊断。要求 Android 9.0+、arm64-v8a、4GB 内存；许可为非商业 + 强制署名。
+将 OpenCode v2.6.7 自主编程引擎以原生 ARM64 APK 形式移植到 Android：通过 Pure Bionic 链接器直接运行，不依赖 PRoot、Glibc 兼容层或 Termux；配套 SolidJS HTML/DOM 界面、原生 Rust PTY 守护进程与插件中心，可安装 18 个 ARM64 插件（MCP 服务器，含 Ghidra、GitHub 工具、视频生成等）。面向需要在移动设备上运行编程代理的开发者。限制：仅支持 arm64-v8a 设备，许可证为非商业使用。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 纯 Bionic ARM64 原生运行，零 PRoot / glibc / Termux 依赖
-- 内置 18 个原生 ARM64 Rust MCP 插件（GitHub 工具、Ghidra 反编译、Chromium 自动化等）
-- 支持 75+ AI 提供商，含本地 Ollama 端点
-- 支持从 GitHub Releases OTA 更新及 Gradle-free 源码构建
+- 原生 Bionic ARM64 运行 OpenCode v2.6.7 编程引擎，无 PRoot/Termux 依赖
+- 插件中心提供 18 个原生 ARM64 MCP 插件（Ghidra 逆向、GitHub、视频生成等）
+- 接入 75+ AI 提供商，含本地 Ollama 端点
+- 提供预构建 APK 与无 Gradle 的源码构建管线
 
 ## 适用场景
 
-- 在手机或平板上运行 OpenCode 编码代理进行软件开发
-- 在移动设备上本地反编译分析 ELF/APK 二进制
-- 通过 ADB 桥与 Shizuku 在无 root 设备上执行 shell 级操作
-- 离线生成 AI 视频/管理 Godot、Unity 项目文件
+- 在手机或平板上运行自主编程代理修改代码
+- 在移动设备上使用 Ghidra 做 ELF/APK 逆向分析
+- 本地 Ollama 端点离线驱动编程代理
 
 ## 场景标签
 
@@ -38,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L24: **OpenCode for Android (`v2.6.4-r1`)** pairs the latest **OpenCode v2.6.4** autonomous software engineering engine 
-> L42: |**Pure Bionic `v2.6.4` Engine + Native HTML/DOM UI**|Native ARM64 single-binary server (`opencode serve --service`
-> L69: Connect **OpenAI**, **OpenCode Console / Go**, **Anthropic (Claude)**, **GitHub Copilot**, **Google Gemini**, **Ope
+> L24: **OpenCode for Android (`v2.6.7-r1`)** pairs the latest **OpenCode v2.6.7** autonomous software engineering engine 
+> L42: |**Pure Bionic `v2.6.7` Engine + Native HTML/DOM UI**|Native ARM64 single-binary server (`opencode serve --service`
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-19 · 置信度 high · 依据 README sha `ddd529137b58` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f98f3a30b3f2` · [字段定义](../../DATASET.md)*

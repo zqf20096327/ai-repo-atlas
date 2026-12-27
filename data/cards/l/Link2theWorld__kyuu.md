@@ -2,9 +2,9 @@
 
 ⭐ 28 · Go · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Link2theWorld/kyuu) · [官网](https://link2theworld.github.io/kyuu/) · 个人维护 · 中文 README
 
-**自托管 CTEM 安全审计工具：为小团队发现可达暴露面**
+**面向个人与小团队的自托管 CTEM 安全审计单二进制工具**
 
-单 Go 二进制的持续威胁暴露管理（CTEM）工具，面向无专职安全工程师的个人开发者与小型团队。通过只读 SSH 与 API 审计 Linux/Windows 主机、Docker、K8s、云账户及自托管 AI 服务（Ollama、Open WebUI、LiteLLM 等），按可达性排序 N-day 漏洞（OSV/KEV/EPSS），布置双层蜜罐诱饵与 AI tarpit，支持经独立写身份直接封锁暴露端口与外联，输出 Ed25519 签名的 DFIR 证据包。嵌入 SQLite，无需 Elasticsearch/Kafka 等外部组件。
+单 Go 二进制的自托管持续威胁暴露管理（CTEM）工具：通过只读 SSH 与只读 API 检查 Linux/Windows 服务器、VPS、Docker、Kubernetes、云账号与自托管 AI 服务（Ollama、Open WebUI、LiteLLM 等），按可达性排序 N-day 漏洞、审计孤儿 SSH 密钥、评分 6 条零信任法则、布置两层金丝雀诱饵、用隔离 AI tarpit 消耗自动扫描器，并封存 Ed25519 签名的 DFIR 证据包；写操作经独立身份执行且可回滚。面向无专职安全工程师的独立开发者、站长、homelab 与小团队。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 无 Agent 只读 SSH/API 审计，覆盖主机、容器、K8s、云账户与自托管 AI 栈
-- 基于 OSV + CISA KEV + EPSS 的可达性漏洞排序
-- 双层蜜罐陷阱、隔离 DMZ 的 AI tarpit（含 LLM token 日上限）
-- kyuu-enforce 独立写身份实现可回滚的直接封锁与 Ed25519 签名取证证据包
+- 只读 SSH/API 无代理审计 Linux、Windows、Docker、K8s 与自托管 AI 栈
+- 可达性排序的 N-day 漏洞（OSV + CISA KEV + EPSS）
+- 金丝雀诱饵、AI tarpit 与经批准的默认可回滚阻断
+- Ed25519 + Merkle + STIX 2.1 证据封存与多 agent DFIR
 
 ## 适用场景
 
-- 个人服务器与 homelab 定期排查可达漏洞与遗留 SSH 密钥
-- 自托管 Ollama/Open WebUI/LiteLLM 服务暴露面与鉴权配置审计
-- 针对自动化扫描器与 agentic 攻击框架布置蜜罐与 tarpit 防御
-- 事件发生后封存可验证的 DFIR 证据包
+- 没有专职安全工程师的小团队定期审计服务器暴露面
+- 自托管 Ollama/Open WebUI 服务检查端口暴露与认证配置
+- 用蜜罐与 tarpit 记录并消耗自动化扫描行为
+- 入侵后封存可验证的主机与容器取证证据
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L1: KYUU — Self-hosted continuous threat exposure management (CTEM)
-> L5: **Find, rank, and close the exposures attackers can actually reach on Linux and Windows servers, VPS, Docker, Kubern
-> L18: **Low-cost defense that forces attackers to pay far more.** Built for solo developers, site owners, homelab operato
+> L18: **Read-only checks that put the problems attackers can reach first, with the commands that fix them.** Built for so
+> L20: KYUU inspects Linux and Windows servers, VPS instances, Docker hosts, Coolify/Dokploy/Portainer stacks, 1Panel and 
+> L115: |**Machine-speed recon & AI stack probing**|Ranks genuinely internet-reachable N-days (OSV + CISA KEV + EPSS) and 
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 mid · 依据 README sha `85fb589cb3ee` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `71dde90ae2e0` · [字段定义](../../DATASET.md)*

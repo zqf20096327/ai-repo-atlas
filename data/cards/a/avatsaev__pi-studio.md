@@ -2,9 +2,9 @@
 
 ⭐ 21 · TypeScript · MIT · 推送 2026-12-25 · [GitHub](https://github.com/avatsaev/pi-studio) · [官网](molagent.ai) · 个人维护
 
-**在任意机器后台运行 Pi 编码 agent 并随处接入的客户端**
+**后台运行 Pi 编码 agent 的桌面/CLI 客户端，可随处附加会话**
 
-Pi Studio 是 Pi 终端编码 agent 的客户端/管理工具，采用 tmux 式架构：无头 daemon 承载 agent、会话、终端与 git worktree，桌面应用、浏览器客户端与 CLI 作为可分离的客户端随时 attach/detach，退出应用后 agent 继续运行。支持通过 SSH 或端到端加密 relay 连接远程机器上的 daemon；可配置 llama.cpp、LM Studio、vLLM 等 OpenAI 兼容本地模型以保留代码与提示词在本机。提供 npm 包、单二进制与 macOS/Windows/Linux 安装包，Scientist 模式附带计算化学技能包 MolAgent。
+以 tmux 类似架构运行 Pi 终端编码 agent：无头守护进程承载 agent、会话、终端与 git worktree，桌面应用（macOS/Windows/Linux）与 CLI 作为客户端可随时附加或分离，退出应用后 agent 继续运行，重连恢复完整历史。守护进程可经 SSH 安装到远程工作站或集群，Scientist 模式提供 MolAgent 计算化学技能包（32 个技能、LAMMPS/Gaussian、SLURM 提交、3D 结构查看、Matplotlib 绘图）。支持本地 OpenAI 兼容模型以保持代码与提示不出本机。安装包未经真实身份签名，首次打开会有系统警告。
 
 ## 筛选速览
 
@@ -20,26 +20,27 @@ Pi Studio 是 Pi 终端编码 agent 的客户端/管理工具，采用 tmux 式�
 
 ## 能力要点
 
-- tmux 式 daemon/client 分离架构，退出应用后 agent 持续运行
-- 通过 SSH 或 E2EE relay 从任意机器 attach 同一 daemon
-- 支持 llama.cpp、LM Studio、vLLM 等 OpenAI 兼容本地模型
-- Scientist 模式内置 MolAgent：32 个计算化学/材料技能与 3D 结构查看器
+- 守护进程与客户端分离：退出应用后 agent 持续运行，重连取回全部历史
+- 桌面应用与 CLI 共享同一守护进程，可经 SSH 附加远程主机
+- 自定义 OpenAI 兼容 provider 支持本地模型（llama.cpp/LM Studio/vLLM）
+- Scientist 模式（MolAgent）：32 个计算化学技能、SLURM 集群作业与 3D 结构查看
 
 ## 适用场景
 
-- 在常开的工作站或服务器上跑编码 agent，笔记本合盖后任务继续
-- 通过 SSH 管理远程/集群上的 agent 并随处查看进度
-- 用本地模型保证代码与提示词不出本机
-- 在 SLURM 集群上让 agent 提交并跟踪分子动力学/量子化学作业
+- 在远程服务器/GPU 主机上后台运行编码 agent，随时从本机附加查看
+- 用本地模型运行编码 agent，代码与提示不出本机
+- 在 HPC 集群上通过 SSH 让 agent 提交并跟进 SLURM 计算化学作业
+- 多窗口同时跟踪同一 agent 会话
 
 ## 场景标签
 
-`编码 Agent` · 领域:编码与开发
+`编码 Agent` `科研工具` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L10: Pi Studio drives **Pi** — the terminal coding agent by Earendil — **locally or
 > L11: remotely**. It works like tmux: a headless daemon runs the agents, and the apps are clients that attach
+> L26: - **Attach from anywhere.** Pi Studio Desktop and the CLI attach to the same daemon, directly or over SSH.
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-16 · 置信度 high · 依据 README sha `32d586ba4c34` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3baf52d3c6ee` · [字段定义](../../DATASET.md)*

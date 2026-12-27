@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/littleshell112/MemDock) · [官网](https://pypi.org/project/memdock/) · 个人维护 · 中文 README
 
-**给 Claude Code/Cursor/Codex 提供本地 Markdown 记忆的 MCP 服务器**
+**为 AI 编码代理提供本地 Markdown 记忆的 MCP 服务器**
 
-以 MCP 服务器形式为 AI 编码客户端提供本地优先的记忆层：记忆卡片为纯 UTF-8 Markdown（L0/L1/L2 三层），用内存 mtime 缓存索引，无需 Docker、向量数据库或独立 LLM API key。提供 mem_index/mem_read/mem_write 三个 MCP 工具，写入前经 11 条 fail-closed 凭据扫描规则、乐观锁与快照备份，支持 external/in_repo 两种存储模式、Obsidian 导入与四种空间预设。唯一运行时依赖为 mcp 包，经 PyPI 用 uv 安装，Apache-2.0 许可。
+MemDock 是一个 MCP 服务器与 CLI 工具，为 Claude Code、Cursor、Codex、Antigravity 等客户端提供本地优先的 Markdown 记忆存储：3 个 MCP 工具（mem_index/mem_read/mem_write），L0-L2 卡片结构，内存 mtime 索引，无需 Docker/向量库/LLM API key。内置 11 条写入前密钥扫描规则（fail-closed）、乐观锁、快照备份与软删除回收站。支持 external/in_repo 两种存储模式，可从 Notion、Obsidian 等多源导入，含个人 Hub 模式与人脉存储。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 3 个 MCP 工具（mem_index/mem_read/mem_write）提供 Markdown 记忆读写
-- 写入前 11 条 fail-closed 凭据扫描规则，零密钥回显
-- external/in_repo 两种存储模式，通过 .git/info/exclude 隔离避免 Git 污染
-- memdock init 自动配置 Claude Code、Cursor、Codex、Antigravity 等客户端
+- 3 个 MCP 工具暴露 Markdown 记忆卡片（L0/L1/L2 分层）
+- 写入前 11 条 fail-closed 密钥扫描规则，零回显
+- 零基础设施：纯 Python 标准库 + 单一 mcp 依赖，无 Docker/向量库/LLM key
+- 多源导入（Notion/Obsidian/markdown/json/CSV）与增量同步
 
 ## 适用场景
 
-- 为多个 AI 编码客户端配置共享的项目知识记忆
-- 团队仓库中存放项目事实且不污染 Git 历史
-- 把现有 Obsidian/Markdown 笔记导入为 agent 记忆卡片
+- 让 Claude Code / Cursor 在项目间保留持久化记忆
+- 团队 Git 仓库中无污染地管理 AI 代理记忆
+- 从 Obsidian / Notion 导入既有笔记作为代理记忆
 
 ## 场景标签
 
@@ -37,9 +37,8 @@
 
 ## 证据(README 行号)
 
-> L50: - **Exactly 3 MCP tools** (`mem_index`, `mem_read`, `mem_write`) with standard MCP `ToolAnnotations` and handshake 
-> L51: - **Single runtime dependency**: `mcp>=2.4.0,<3` (everything else is pure Python standard library).
-> L90: ### Claude Code & Cursor
+> L5:  Local-first Markdown memory for Claude Code, Cursor &amp; Codex — zero Docker, zero vector DB, zero Git pollution.
+> L52: - **Exactly 3 MCP tools** (`mem_index`, `mem_read`, `mem_write`) with standard MCP `ToolAnnotations` and handshake 
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `2b002ddf1b47` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `1127bf3f4edf` · [字段定义](../../DATASET.md)*

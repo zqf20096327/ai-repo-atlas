@@ -4,7 +4,7 @@
 
 **FreeCAD 的 AI 助手工作台：自然语言生成 3D 模型**
 
-以 FreeCAD Workbench 形式安装的 AI 助手插件，把自然语言描述转成 Python 代码并在 FreeCAD 中执行以生成 3D 模型。提供聊天界面、Plan/Act 两级执行模式、50 个结构化 FreeCAD 工具调用、技能系统与技能优化器、错误自动重试（最多 3 次）、上下文压缩与会话恢复。无外部 Python 依赖，仅用标准库；接入 28 个 LLM 提供商及任意 OpenAI 兼容端点，支持本地 Ollama。声明为 Alpha 阶段软件，LLM 生成的代码可能导致 FreeCAD 崩溃。
+以 FreeCAD 工作台（Workbench）形式安装的插件，将自然语言描述转换为可执行的 FreeCAD Python 代码以生成 3D 模型。提供聊天 dock 面板、Plan/Act 两种执行模式（先审阅代码或自动执行）、50 个结构化 FreeCAD 工具调用、MCP 服务器接入、技能（Skills）系统与错误自动重试。支持 29 个 LLM 提供商及任意 OpenAI 兼容端点，本地 Ollama 无需 API key。README 声明项目处于 Alpha 阶段，LLM 生成的代码可能导致 FreeCAD 崩溃；主要在 Linux 上开发测试。
 
 ## 筛选速览
 
@@ -24,16 +24,16 @@
 
 ## 能力要点
 
-- 50 个结构化 FreeCAD 工具调用与 Plan/Act 执行模式
-- 28 个 LLM 提供商接入，支持本地 Ollama 与 OpenAI 兼容端点
-- 技能系统与 /optimize-skill 迭代优化器
-- 错误自纠正：失败代码回传 LLM 自动重试
+- 自然语言生成并执行 FreeCAD Python 代码建模
+- 50 个结构化工具调用与 Plan/Act 执行模式
+- 29 个 LLM 提供商支持，含本地 Ollama
+- 零外部 Python 依赖，仅用 stdlib
 
 ## 适用场景
 
-- 用自然语言在 FreeCAD 中生成 3D 模型
-- 本地离线环境下通过 Ollama 驱动 CAD 建模助手
-- 为常用建模流程编写可复用的技能指令集
+- 在 FreeCAD 中用对话方式生成 3D 零件模型
+- 本地 Ollama 环境下离线驱动 CAD 建模助手
+- 通过自定义 Python 工具和技能扩展建模流程
 
 ## 场景标签
 
@@ -42,7 +42,8 @@
 ## 证据(README 行号)
 
 > L5: An AI-powered assistant workbench for FreeCAD that generates and executes Python code to create 3D models from natur
-> L24: - **28 LLM providers** — Anthropic, OpenAI, Ollama, Gemini, OpenRouter, Requesty, Opper, Cloudflare Workers AI, Moo
+> L24: - **29 LLM providers** — Anthropic, OpenAI, Ollama, Gemini, OpenRouter, Requesty, Opper, Cloudflare Workers AI, Moo
+> L34: - FreeCAD 1.0+ (integration tests pass on 1.0.1, 1.0.2, 1.1.1, 1.1.4 and the 26.3 release candidate; day-to-day GUI
 
 ## 星数曲线
 
@@ -58,4 +59,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-23 · 置信度 high · 依据 README sha `0d761968fa62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `d304ec559867` · [字段定义](../../DATASET.md)*

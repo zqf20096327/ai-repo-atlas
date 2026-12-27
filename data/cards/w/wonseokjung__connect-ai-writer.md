@@ -2,9 +2,9 @@
 
 ⭐ 18 · JavaScript · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/wonseokjung/connect-ai-writer) · [官网](https://wonseokjung.github.io/connect-ai-writer/) · 个人维护
 
-**给个人创作者与YouTuber的AI写作代理：一键产出多平台帖与配图**
+**为个人创作者从视频生成多平台图文帖的 AI 写作代理**
 
-以技能形式安装到编码代理（Claude Code、Codex、Cursor 等）的写作工具：输入一段视频，生成 Naver 博客、Threads、X、LinkedIn、Instagram 帖子与配图，附趋势查询（Google Trends、搜索建议、Wikipedia 浏览量）与带来源标注的研究。通过 voice sheet 从用户字幕提取用词习惯以贴合个人语气；发布前检查关键词位置、平台字数规则、数字/引语与来源一致性及翻译腔/AI 痕迹。输出保存在 out/ 目录，默认存草稿，--publish 才发布。需自行安装 Node.js 20.19+，无需付费 API key。
+面向 solo 创业者与 YouTuber 的 AI 写作自动化代理：输入一段视频或一个话题，输出带来源的趋势调研、Naver 博客/Threads/X/LinkedIn/Instagram 帖文、配图与可选绘本 PDF。通过编码代理（Claude Code、Codex、Cursor 等）安装为技能，无需付费 API key。关键机制包括抽取用户用词的 voice sheet、写作前编辑简报、发布前检查平台字数规则与数字/引文一致性，并标注它只查数字与方向词、不查全部语义。发布停在草稿，需用户手动确认。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 趋势、研究、博客、配图、绘本由一句话触发生成
-- voice sheet 从字幕提取个人用词与句式，帖子据此生成
-- 发布前校验平台字数规则、数字与引语一致性、AI 痕迹
-- 图片来自视频截帧、引语卡与代码绘制图形，不生成虚构人物
+- 从视频生成 Naver/Threads/X/LinkedIn/Instagram 多平台帖文与配图
+- 带来源的趋势与调研，逐数字标注出处句子
+- voice sheet 从用户字幕提取用词习惯，帖文按其生成
+- 发布前检查平台字数规则与数字/引文匹配，仅停草稿或经 --publish 发布
 
 ## 适用场景
 
-- 把课程视频转写成 Naver 博客与社交媒体帖子
-- 查找当前趋势并做带来源的研究
-- 生成可打印的插图绘本 PDF
-- 一键分发同一条内容到五个平台
+- 把自己的教学视频一键转成多平台图文帖
+- 一句话查趋势并写带来源的博客文章
+- 给 7 岁孩子生成可打印的绘本 PDF
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+`AI 写作` `工作流自动化` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
-> L8: **An AI writing employee for solo founders and YouTubers. Give it one of your videos, and it writes your Naver blog,
-> L13: npx github:wonseokjung/connect-ai-writer install-skill
+> L8: **An AI writing automation agent for solo founders and YouTubers. Give it one of your videos, and it writes your Nav
 > L16: To install, paste that line into your agent's chat (Claude Code, Codex, Antigravity, Cursor) and ask it to install.
+> L18: All you install yourself is Node.js 20.19 or newer, Git and a coding agent. You do not need to know the terminal; y
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-27 · 置信度 high · 依据 README sha `790ae2bca659` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `c67960e183bc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/m-zenker/ha-energy-forecast) · 个人维护
 
-**Home Assistant 电耗预测应用：基于自家用电数据预测 48 小时用电**
+**为 Home Assistant 用户预测未来 48 小时家庭用电量**
 
-运行于 AppDaemon 的 Home Assistant 应用，用 LightGBM（无编译环境自动回退 scikit-learn GBR）在用户自有的电网购入电量历史与本地天气上训练，输出逐小时 48 小时预测及 80% 预测区间。机制包括两阶段模型（日模式聚类基线+小时级微调）、热泵/热水物理特征、SHAP 特征解释、异常用电检测、EV 充电剔除与 What-If 场景 API。要求智能电表 total_increasing kWh 传感器、HA 2023.x+ 与 AppDaemon 4.x；历史不足 48 小时需回填，2–4 周后精度提升。
+以 AppDaemon 应用形式部署的 Home Assistant 用电预测系统：用两阶段机器学习模型（LightGBM，可回退 scikit-learn GBR）训练用户自有的电表历史数据与本地天气，每小时更新 48 小时逐时预测并给出校准预测区间。机制包括日用电模式聚类、SHAP 特征重要性解释、异常用电检测、EV 充电剥离、热泵/热水物理特征，以及不改实时基线的 What-If 场景 API。限制：需要总增量型 kWh 传感器、Home Assistant 2023.x+ 与 AppDaemon 4.x，首次训练需至少 48 小时历史数据。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 两阶段模型：日模式聚类基线+基于实时天气与滞后特征的小时级微调
-- LightGBM 主模型，armv7 树莓派自动回退 scikit-learn
-- SHAP 特征重要性叙事与滚动 MAE 精度传感器
-- What-If 场景 API：模拟在指定时段运行电器的电量增量
+- 基于自有历史数据的两阶段 48 小时逐时预测，每小时更新并带校准预测区间
+- LightGBM 训练并自动回退 scikit-learn GBR，支持 armv7 Raspberry Pi
+- SHAP 特征重要性、滚动 MAE 与异常用电二元传感器
+- What-If 场景 API 与日用电模式聚类（可选 MQTT Discovery 注册实体）
 
 ## 适用场景
 
-- 提前规划电动车充电时段
-- 预测每日电费、避免账单意外
-- 检测家中异常用电（偏离预测超 σ）
-- 评估晚上 22 点洗碗机的用电影响
+- 规划电动车充电时段，避免电费超支
+- 在开始一天前掌握家庭整体用电量
+- 排查异常高耗电时段并解释预测驱动因素
+- 评估某时段启动洗碗机等电器对用电预测的影响
 
 ## 场景标签
 
- · 领域:智能家居/能源管理
+`数据分析` · 领域:效率与自动化
 
 ## 证据(README 行号)
 
 > L8: Plan EV charging, avoid bill surprises, and know your daily energy use before the day starts — using a two-stage mac
-> L13: - Trains entirely on *your* historical grid-import data — no generic model, no cloud dependency
+> L10: > **Note:** Designed for Home Assistant power users with a smart meter (`total_increasing` kWh sensor). Requires Ho
 > L78: - **48-hour hourly forecast** — trained on your own consumption history, not generic averages
 
 ## 星数曲线
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `c4b359e4669d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `afe4324c0f00` · [字段定义](../../DATASET.md)*

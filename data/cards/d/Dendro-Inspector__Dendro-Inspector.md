@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Dendro-Inspector/Dendro-Inspector) · [官网](https://dendroinspector.ai/) · 个人维护
 
-**从照片识别树木/木材的 eval 驱动多模态 agent**
+**基于照片识别树木/木材的多模态 agent，附评测与不确定性机制**
 
-基于可执行状态机图的多模态识别 agent：输入照片后经输入守卫、类型化观察、候选卡验证、对抗性审查与有界决策六个确定性环节产出结论，模型节点只提案产物，代码决定可采信性与最终判定。输出六种状态（identified/probable/insufficient_evidence 等）与分辨率（family 至 species），证据不足时明确弃权并请求补充照片。带 28 张分类群参考卡、评测与 CI 固件回放路径，无需 API key 即可运行示例；处于 research preview，准确率仅在小型开发集上测量，明确不可用于安全/木材真伪/食用性判断。
+面向树木学场景的 eval-driven 多模态 agent：从照片识别树木、树皮、叶片、果实与木材，输出六种判定状态（identified/probable/证据不足等）。核心机制为可执行状态图——模型节点提出有界产物（观察、候选、评审），确定性代码校验证据权限、路由重试与仲裁、撰写最终答案；七个模型节点均不决定结论。默认可用录制的 fixture 离线运行，无需 API key；真实推理需在 .env 配置 provider。作者声明其准确性仅在小开发集上测量，28 张分类卡未经独立树木学家复核。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- 可执行图架构：模型提案、确定性代码验证与决策
-- 六种结构化结果状态，含显式弃权与知识覆盖缺口判定
-- 28 张分类群参考卡驱动候选验证与证据权威投影
-- fixture 回放的 fake 模式：测试与 CI 无需凭据与网络
+- 可执行状态图：模型提议、确定性代码裁决证据与结论
+- 六种输出状态与显式弃权，分辨率不强制到种
+- 识别结果与表达层分离，语气配置无法改动结论（契约测试保证）
+- 支持 --challenge 用户质疑、--attest-part 部件归属声明与 --field-context
 
 ## 适用场景
 
-- 从树木/树皮/叶片/木材照片获取有证据支撑的物种假说
-- 研究多模态 agent 中的证据处理与校准不确定性实现
-- 在无 API key 环境下回放评测场景验证 agent 行为
+- 通过照片获得带证据链与不确定性说明的树种判断
+- 研究多模态 agent 中证据处理、对抗评审与校准不确定性的参考实现
+- 在 CI 中离线复跑识别评测，不产生 API 调用成本
 
 ## 场景标签
 
-`模型评测` `多模态` `目标检测` · 领域:评测与运维
+`模型评测` `多模态` · 领域:评测与运维
 
 ## 证据(README 行号)
 
 > L13: An eval-driven, evidence-based, multimodal agent for identifying trees, logs, bark, leaves,
-> L24: **What it is:** a tree and wood identification system in research preview. It names a taxon,
 > L29: adversarial review, calibrated uncertainty, evaluation and CI in a multimodal agent.
+> L24: **What it is:** a tree and wood identification system in research preview. It names a taxon,
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `26ba55bfdc6c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `aa7701dfd20e` · [字段定义](../../DATASET.md)*

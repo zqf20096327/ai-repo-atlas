@@ -2,9 +2,9 @@
 
 ⭐ 35 · C · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Joakimpalm-Zen/xyntetik-runner) · [官网](https://xyntetik.com) · 个人维护
 
-**单二进制 C 语言本地 GGUF 推理引擎：本地运行、量化与训练 LoRA**
+**单二进制 C 语言本地 GGUF 推理引擎，提供可验证的推理、量化与 LoRA 训练**
 
-Xyntetik Runner 是一个用纯 C 编写的单文件本地推理引擎，加载标准 GGUF 模型文件，在 CPU、NVIDIA GPU 与 Apple Silicon 上运行，支持 Linux/macOS/Windows。除推理外还提供下载前显存适配预测（--info fit）、量化派生（runner derive）、4-bit GGUF 上的 LoRA 训练、视觉多模态、截断工具调用自动补全 JSON，以及可加密签名并重放的运行回执。以 Apache 2.0 发布，无需 Python 运行时、CUDA toolkit 或后台守护进程。
+一个用纯 C 从零实现的自包含单二进制推理引擎：加载标准 GGUF 模型文件，直接提供 OpenAI 与 Anthropic 兼容的 HTTP API，无需 Python 运行时、CUDA toolkit 或后台守护进程。特色机制包括下载前读取 GGUF 头 16 MB 预测 GPU/CPU 放置（--info fit）、截断工具调用自动按 schema 补全 JSON、密码学签名可回放的运行回执，以及通过所部署的量化权重直接做 derive 评分与 4-bit LoRA 训练。通过 GitHub releases 二进制或 Homebrew 安装。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@ Xyntetik Runner 是一个用纯 C 编写的单文件本地推理引擎，加载�
 
 ## 能力要点
 
-- 单二进制纯 C 实现，无 Python 运行时、无 CUDA toolkit、无后台守护进程
-- 下载前读取 GGUF 头部 16 MB 预测 GPU/CPU 层放置与剩余内存
-- 同一可执行文件支持量化派生、4-bit LoRA 训练与视觉多模态
-- 工具调用在 max_tokens 截断后仍可解析为合法 JSON，运行可签名记录并重放
+- 单二进制零 Python 依赖：推理、量化、视觉、LoRA 训练与回执签名同一可执行文件
+- --info fit 下载前读取 GGUF 头 16 MB 预测 GPU/CPU 放置与剩余内存
+- OpenAI 与 Anthropic 兼容 API，截断工具调用自动补全为合法 JSON
+- 运行可密码学记录并按字节回放（signed receipts）
 
 ## 适用场景
 
-- 在自有硬件上以 OpenAI/Anthropic 兼容接口本地运行 GGUF 模型
-- 下载大模型前预测其能否放进本机显存与内存
-- 为编码 agent 提供不被截断破坏的工具调用后端
-- 对自己部署的量化文件做评分与 LoRA 微调
+- 在没有 Python 环境的机器上本地部署 GGUF 模型并提供 API 服务
+- 为编码 agent 接入支持工具调用的本地推理后端
+- 下载大模型前先判断显存/内存是否够放
+- 量化权重并训练 LoRA 适配器
 
 ## 场景标签
 
@@ -40,7 +40,7 @@ Xyntetik Runner 是一个用纯 C 编写的单文件本地推理引擎，加载�
 
 > L25: Runner is one self-contained program, written from scratch in plain C, for
 > L27: standard GGUF model files, speaks the OpenAI and Anthropic HTTP APIs out of
-> L118: **4. Connect your coding agent or app.** The
+> L122: server speaks OpenAI Chat Completions, Responses, Completions, Embeddings and
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `c72beaf0efed` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f0268013d30b` · [字段定义](../../DATASET.md)*

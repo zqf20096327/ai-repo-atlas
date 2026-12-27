@@ -2,9 +2,9 @@
 
 ⭐ 21 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hanlulong/overleaf-sync-now) · [官网](https://openecon.ai/) · 个人维护
 
-**防止 Claude Code/Codex CLI 用过期本地副本覆盖 Overleaf 网页编辑**
+**防止 Claude Code/Codex CLI 用过期本地副本覆盖 Overleaf 网页编辑的同步工具**
 
-面向 Overleaf+Dropbox 双端写作的 LaTeX 用户：Overleaf 网页改动每 10–20 分钟才同步到本地 Dropbox，AI agent 读到过期 .tex 并保存会静默覆盖网页新编辑。本工具以 agent skill、CLI 与 PreToolUse hook 三种形态介入，在 agent 每次读取或写入 Apps/Overleaf/ 下的 .tex/.bib/.cls/.sty/.bst 文件前探测 Overleaf 版本历史并拉取新增内容；提供自动项目映射、版本指纹缓存、冲突隔离备份、写操作 fail-closed 等数据安全机制。需 Overleaf 订阅、Dropbox 桌面端与 uv，支持 Claude Code 与 Codex CLI 的 hook 信任流程。
+面向用 Overleaf 写论文并启用 Dropbox 同步的用户：当网页端编辑尚未同步到本地（延迟常达 10–20 分钟）时，AI agent 对本地 .tex 文件的读取或修改会基于旧副本。本工具以 PreToolUse hook 在每次 Claude Code / Codex CLI 的文件操作前查询 Overleaf 项目更新并先行拉取变更，检查约 1 秒、拉取 5–10 秒；拉取前备份本地文件，在双端均改动、项目归属不明、未登录等情况下阻止编辑并提示 agent。工作原理是读取 Overleaf 的 History API（/project/<id>/updates），仅写入有变化的文件。需要 Overleaf 付费订阅的 Dropbox 同步功能。
 
 ## 筛选速览
 
@@ -12,34 +12,34 @@
 |---|---|---|
 | AI 角色 | `ai-ecosystem` | LLM/agent 周边工具 |
 | 许可风险 | `permissive` | MIT |
-| 部署形态 | `None` |  |
-| 模型依赖 | — | README 未给出锁定关系 |
+| 部署形态 | `desktop` | 安装包/桌面程序 |
+| 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- PreToolUse hook 在每次 AI 读/写 .tex 等文件前探测并同步 Overleaf 最新内容
-- 版本指纹缓存与 Dropbox-origin 回声过滤，未变更时仅 ~0.3–1 s 只读探测
-- 写入 fail-closed：无法确定项目、拉到新内容或检测到冲突时阻断写入并告知 agent
-- 覆盖前自动备份 30 天，冲突版本隔离保存并首次写入时阻断让用户裁决
+- PreToolUse hook 在 agent 读写 .tex/.bib/.cls/.sty/.bst 前自动检查 Overleaf 更新
+- 拉取前自动备份本地文件，双向冲突时保留两版并提示 agent 比较
+- 从 Overleaf History 检测已被覆盖的网页编辑并恢复网页版本
+- 提供 CLI（install/login/status/sync/uninstall）与 agent skill
 
 ## 适用场景
 
-- 在 Overleaf 写论文并开启 Dropbox 同步，同时用 Claude Code 本地改稿
-- 多设备编辑论文（网页+本地），避免 agent 覆盖网页新改动
-- 与协作者共用 Overleaf 项目时保证本地 agent 工作在最新版本上
+- 我和合作者在 Overleaf 网页端改论文，同时让 Claude Code 在本地编辑 .tex
+- 团队通过各自的 Dropbox 保存项目，避免 agent 覆盖他人编辑
+- 需要在本地磁盘保留论文文件（编译、脚本、图表）并用 agent 处理
 
 ## 场景标签
 
-`科研工具` · 领域:学习与行业
+ · 领域:学术写作工具/开发工具链
 
 ## 证据(README 行号)
 
-> L14: `overleaf-sync-now` is an **agent skill** (plus a CLI and PreToolUse hooks for Claude Code and Codex CLI) that clos
-> L96: 1. The **PreToolUse hook** runs before every Claude Code `Read` / `Edit` / `Write` / `Bash` / `PowerShell` call and
-> L105: 7. **Fail closed on writes** (since 0.5.0): the hook blocks a write (exit 2, with the reason shown to the agent) w
+> L12: `overleaf-sync-now` asks Overleaf before the agent reads or edits a LaTeX file in a Dropbox-synced Overleaf folder,
+> L14: - **It runs by itself**, as a hook in Claude Code and Codex CLI, with an agent skill and a small command-line tool.
+> L98: 1. **The hook** runs before every Claude Code `Read` / `Edit` / `Write` / `Grep` / `Bash` / `PowerShell` call and e
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `afb8fc53f758` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3479ac23a385` · [字段定义](../../DATASET.md)*

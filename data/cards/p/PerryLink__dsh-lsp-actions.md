@@ -2,9 +2,9 @@
 
 ⭐ 44 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/PerryLink/dsh-lsp-actions) · [官网](https://www.npmjs.com/package/dsh-lsp-actions) · 个人维护 · 中文 README
 
-**为 DeepSeek Harness agent 提供 LSP 诊断/格式化/补全等 8 个代码动作工具**
+**给 DeepSeek Harness agent 提供 LSP 读写动作的插件**
 
-面向 DeepSeek Harness 的社区 LSP 动作面插件（与 DeepSeek 官方无关），默认注册 5 个只读工具（诊断、符号、签名、内联提示、补全），开启 enableWriteTools 后增加格式化、重命名与代码动作 3 个写入工具。写入操作经由官方 fs/write-intent 沙箱与审批通道，读后变更或越界以 LSP_ACTION_CONFLICT 拒绝。不绑定语言服务器二进制，需在 PATH 预装如 typescript-language-server、rust-analyzer 等。默认 servers 为空表时工具会以 LSP_ACTION_UNAVAILABLE 失败而非静默。
+面向 DeepSeek Harness 的 LSP 动作面插件，补齐官方 ctx.lsp seam 之外的读写闭环：8 个 lsp_* 工具覆盖诊断、符号、签名、内联提示、补全、格式化、重命名与代码动作；默认仅注册 5 个只读工具且零网络请求，写入工具须显式开启并走 fs/write-intent 沙箱与审批通道。支持 monorepo 多工程路由，并提供冻结版 lsp-actions/v1 JSON-RPC 协议供 VS Code 等外部编辑器作为 IDE 后端。依赖宿主机 PATH 中预装的语言服务器，需 DSH 0.4/0.5 版本区间与 Node >=24.9。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- 8 个 lsp_* 工具覆盖诊断、补全、格式化、重命名等 LSP 动作
-- 默认零网络请求（network:none），只读工具开箱注册
-- 写入面工具与官方 write/edit 共用 fs/write-intent 沙箱与审批链
-- 冻结版 lsp-actions/v1 JSON-RPC 协议可作外部编辑器的 IDE 后端
+- 8 个 LSP 动作工具，默认 5 个只读、写入工具须显式开启
+- 写入操作经 fs/write-intent 沙箱与审批链，冲突时以 LSP_ACTION_CONFLICT 拒绝
+- fileGlobs→projectMarkers→extensionToLanguage 三级 monorepo 路由
+- lsp-actions/v1 冻结协议支持 VS Code 扩展作为 IDE 后端
 
 ## 适用场景
 
-- 让 coding agent 在会话中读取 TypeScript/Rust 等项目的类型诊断
-- 让 agent 调用语言服务器做跨文件重命名与快速修复
-- monorepo 中按 projectMarkers 路由不同语言服务器
-- 作为 VS Code 扩展的 headless IDE 后端
+- 让 DSH agent 在写代码前读取类型诊断与签名提示
+- 通过 agent 触发格式化、重命名与快速修复并保留审批
+- 把 VS Code 扩展接到该插件的 headless 后端上
 
 ## 场景标签
 
@@ -40,7 +39,6 @@
 
 > L19: `dsh-lsp-actions` 是面向 DeepSeek Harness 的 LSP 动作面插件。官方 `ctx.lsp` seam 负责跳转与导航，本插件补齐完整的读写动作闭环（8 个 `lsp_*` 工具），并附带冻结版本
 > L50: - **8 个完整 LSP 动作工具**：默认注册 5 个只读工具（`lsp_diagnostics`、`lsp_symbols`、`lsp_signature`、`lsp_inlay_hints`、`lsp_completion
-> L97: - **不绑定语言服务器二进制**：需在宿主机 `PATH` 中预先安装所需语言服务器（如 `typescript-language-server`、`pyright-langserver`、`rust-analyzer`、`de
 
 ## 星数曲线
 
@@ -56,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2f9c5b746ce5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bdb8058483c1` · [字段定义](../../DATASET.md)*

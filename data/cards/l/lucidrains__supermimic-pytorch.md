@@ -2,9 +2,9 @@
 
 ⭐ 22 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/lucidrains/supermimic-pytorch) · 个人维护
 
-**机器人科研者：训练可微世界模型人形全身控制策略**
+**Supermimic 论文的非官方 PyTorch 实现：人形全身控制策略训练库**
 
-lucidrains 维护的 SuperMimic 非官方 PyTorch 实现（Qiayuan Liao 等，Berkeley）。提供可微世界模型（WM-BPTT）用于训练人形/双足/四足/灵巧手的全身控制策略。README 给出 pip 安装与多个 uv 运行的实验脚本：HalfCheetah 专家训练、RUKA-v2 手部动作追踪与视频重定向（WiLoR 提取 3D 关键点）、Unitree Go2 动作捕捉追踪、MicroDuck 步态/崎岖地形/站起/躲避球/技能系列、Asimov-1 步态/深蹲/球平衡、Wonik Allegro 手内转方块。结果以图表与动画展示。
+Qiayuan Liao 等人 Supermimic 论文（Scaling Humanoid Whole-Body Control with One Differentiable World Model）的非官方 PyTorch 实现。核心机制是可微世界模型加 WM-BPTT 训练控制策略，附带 x-ppo 专家训练与姿态跟踪。README 给出多个训练实验脚本：HalfCheetah、RUKA-v2 手部（含从 RGB 视频提取关键点的重定向）、Unitree Go2 四足、MicroDuck 双足（行走、崎岖地形、起身、躲球、技能组合）、Asimov-1 人形步态/深蹲/滚球、Wonik Allegro 手内旋转。以 pip 包安装，训练脚本用 uv 运行。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@ lucidrains 维护的 SuperMimic 非官方 PyTorch 实现（Qiayuan Liao 等，Be
 
 ## 能力要点
 
-- pip 安装的库 + uv 运行的 10+ 个实验训练脚本
-- 视频到 RUKA-v2 手部重定向：WiLoR 从 RGB 视频提取 3D 手部关键点
-- MicroDuck 立体视觉演员（对极代价体 + 高度图重建）与接触预测辅助
-- Asimov-1/Allegro 使用 PPO + PCGrad(WM-BPTT) 联合训练与视觉蒸馏
+- 可微世界模型 + WM-BPTT 的策略训练实现
+- 提供 HalfCheetah、四足、双足、人形、灵巧手等多组训练脚本
+- 支持从原始 RGB 视频经 WiLR 提取 3D 手部关键点做重定向训练
+- pip 安装 + uv 运行的训练脚本入口
 
 ## 适用场景
 
-- 训练人形/双足机器人全身控制策略
-- 从动作捕捉或 RGB 视频追踪并重定向手部运动
-- 在 MuJoCo 中复现四足与人形步态实验
+- 复现 Supermimic 世界模型全身控制训练流程
+- 在 MuJoCo 仿真中训练人形/双足/灵巧手控制策略
+- 从真人手部视频重定向训练机械手策略
 
 ## 场景标签
 
@@ -38,8 +38,7 @@ lucidrains 维护的 SuperMimic 非官方 PyTorch 实现（Qiayuan Liao 等，Be
 ## 证据(README 行号)
 
 > L5: Unofficial implementation of Supermimic, Scaling Humanoid Whole-Body Control with One Differentiable World Model, fr
-> L9: ## Install
-> L29: $ uv run train_cheetah.py
+> L26: Toy `HalfCheetah-v5` experiment - trains an `x-ppo` expert, then tracks an 8-dim pose subset (no velocities or task
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `6b2ad3833e59` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ea628a20bb09` · [字段定义](../../DATASET.md)*

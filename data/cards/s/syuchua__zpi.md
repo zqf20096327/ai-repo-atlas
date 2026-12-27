@@ -2,9 +2,9 @@
 
 ⭐ 36 · Zig · MIT · 推送 2026-12-26 · [GitHub](https://github.com/syuchua/zpi) · [官网](https://zpiagent.com) · 个人维护 · 中文 README
 
-**Zig 原生终端编码 Agent 与 MCP 服务器：轻量二进制、OS 沙箱**
+**给开发者的 Zig 原生终端编码 Agent，附 MCP 服务端**
 
-用 Zig 0.17 编写的实验性终端编码 agent，提供约 5 MB 独立二进制、全屏 TUI、内联 diff、文件系统检查点与回滚、git worktree 并行子 agent，以及 stdio/HTTP/SSE 的 MCP 客户端与内置 MCP 服务器。默认启用 workspace-write OS 沙箱（macOS Seatbelt、Linux Landlock/bwrap），Windows 无沙箱。支持源码构建与预编译安装包安装，纯 Zig 可执行插件系统，另提供可选浏览器 UI 插件与 WASM Playground。
+用 Zig 0.17 编写的实验性终端编码 Agent，提供全屏 TUI、内联 diff、文件系统检查点与回退、后台任务、git worktree 并行子 Agent 等工具能力。内置 OpenAI/Anthropic/Gemini 三类 API 引擎与模型目录，首次运行向导支持选择提供方、API key 或 OAuth 登录。默认启用 OS 级沙箱（macOS Seatbelt、Linux Landlock/bwrap）。以 2.18–3.24 MB 独立二进制分发，支持 shell 安装器、PowerShell 安装与源码构建（需 Zig 0.17.0）；Windows 无沙箱限制且有功能限制。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | locked-api |  |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | `idea` | |
+| 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- Zig 原生实现：约 5 MB 独立二进制、毫秒级启动、低内存占用
-- 默认 OS 级沙箱（Seatbelt/Landlock/bwrap），可 --security secure 加固
-- 内置 MCP 客户端（stdio/HTTP/SSE）与沙箱化 MCP 服务器
-- 纯 Zig 可执行插件系统（LSP、memory、render、browser、web）
+- 单文件 2.18–3.24 MB 独立二进制，支持 macOS/Linux/Windows x64
+- 默认 workspace-write OS 沙箱（Seatbelt/Landlock/bwrap），可 --sandbox off 或 --security secure
+- MCP 客户端（stdio/Streamable HTTP/SSE）与内置 OAuth 2.1 MCP 服务端
+- 纯 Zig 可执行 worker 插件（LSP/memory/render/browser/web），零 Node.js 依赖
 
 ## 适用场景
 
-- 在终端中以 TUI 方式进行 AI 辅助编码与会话管理
-- 为编辑器（如 Zed）或脚本提供 ACP/RPC 接入的编码 agent
-- 以 MCP 服务器形式向外暴露 agent 工具能力
-- 在 macOS/Linux 上以沙箱方式运行具备文件写入权限的 agent
+- 在终端里通过自然语言完成读写代码、运行命令等编码任务
+- 为编辑器（如 Zed）提供 ACP 协议的 Agent 后端
+- 把项目上下文以 MCP 服务端形式暴露给其他工具
+- 复用已有 pi 配置或自定义 API 中转接入模型
 
 ## 场景标签
 
@@ -39,7 +39,8 @@
 ## 证据(README 行号)
 
 > L3:  An experimental terminal coding agent written in Zig 0.17.0.
-> L128: - **Built-in Tools, Context Mode, Code Mode & Default OS Sandboxing**: Concurrent read-only tool batching (`read`,
+> L128: - **Multi-Provider Engine & 3-Layer Model Catalog**: Native OpenAI (Chat Completions & Responses with `prompt_cach
+> L129: - **Built-in Tools, Context Mode, Code Mode & Default OS Sandboxing**: Concurrent read-only tool batching (`read`,
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `228071162e8e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `bb77f093da4a` · [字段定义](../../DATASET.md)*

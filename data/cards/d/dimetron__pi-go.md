@@ -2,9 +2,9 @@
 
 ⭐ 244 · Go · MIT · 推送 2026-12-26 · [GitHub](https://github.com/dimetron/pi-go) · [官网](https://pi-go.sh) · 个人维护
 
-**终端里的 AI 编码代理：接入多模型为开发者执行代码任务**
+**给开发者的终端 AI 编码代理，基于 Google ADK Go 实现**
 
-基于 Google ADK Go 构建的终端编码代理，以 TUI/CLI 形式运行。提供沙箱化工具（读写、编辑、shell、grep、git）、LSP 集成（Go/TS/Python/Rust/Java）、进程级子代理系统、JSONL 会话持久化与分支压缩，以及 LLM 生成的 conventional commit。接入 Anthropic、OpenAI、Gemini、Mistral、xAI、Azure、OpenRouter、Ollama 等提供商，通过模型名前缀路由并经环境变量配置 API key；另提供 JSON 输出模式与 Unix socket JSON-RPC 服务端供 IDE 集成。
+基于 Google ADK Go 的终端编码代理，以 TUI 形式运行：连接多家 LLM 提供商，在 os.Root 限制的项目目录内执行读写、编辑、shell、grep、git 等沙箱工具，集成五种语言的 LSP，并带进程级子代理系统与四层上下文记忆（SQLite 存储、语义嵌入、时序知识图谱）。会话以 JSONL 事件日志持久化，支持分支、压缩与恢复；提供 JSON 模式与 Unix socket RPC 供 IDE 集成。要求 Go 1.27+ 及至少一个提供商 API key 或本地 Ollama 实例。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 多提供商模型接入，模型名前缀自动路由 API key 与 Base URL
-- 沙箱工具经 os.Root 限制在项目目录内运行
-- 进程式子代理系统（explore/plan/reviewer 等类型）与 LSP 集成
-- release 提供 Sigstore 证明与 SBOM，可用 pi verify 校验二进制来源
+- 多提供商接入：Anthropic/OpenAI/Gemini/Mistral/xAI/Azure/OpenRouter/OpenCode/Ollama
+- os.Root 沙箱限制工具作用于项目目录
+- JSONL 追加式会话日志，支持分支、压缩与恢复
+- 进程级子代理系统与 .SKILL.md 技能/MCP 扩展机制
 
 ## 适用场景
 
-- 在终端里让 AI 代理读写代码、跑 shell 命令、生成提交
-- 本地无网络依赖时通过 Ollama 守护进程运行模型
-- 通过 JSON 模式或 RPC 服务端把代理接入编辑器/IDE
-- 用 Plan-Driven Development 会话做规格驱动的开发流程
+- 在终端里让 AI 代理读写代码、跑 shell 命令并生成 conventional commit
+- 通过子代理并行执行探索、规划与代码评审任务
+- 经 JSON-RPC 或 JSON 流模式将代理接入自己的 IDE 或编辑器
+- 本地用 Ollama 运行模型进行离线编码辅助
 
 ## 场景标签
 
@@ -40,7 +40,6 @@
 
 > L12: A terminal-based coding agent built on Google ADK Go. It connects to multiple LLM providers, runs
 > L19: - **Multi-provider LLM** — Claude (Anthropic), GPT/O-series (OpenAI), Gemini (Google), Mistral, Grok (xAI), Azure O
-> L211: - At least one LLM provider API key or a running Ollama instance
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-25 · 置信度 mid · 依据 README sha `389712aec086` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `01eb4d2f1194` · [字段定义](../../DATASET.md)*

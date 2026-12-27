@@ -2,9 +2,9 @@
 
 ⭐ 21 · Java · MIT · 推送 2026-12-25 · [GitHub](https://github.com/AdamBien/zsmith) · [官网](https://bce.design) · 个人维护
 
-**Java 25 零依赖 AI agent 框架：单 jar 实现工具执行与代理循环**
+**零依赖 Java 25 AI Agent 框架：单 jar 提供 agentic loop 与工具执行**
 
-一个仅依赖 JDK 25 的 AI agent harness，整个实现打包为约 296 KB 的单个 jar。提供 agentic loop、工具执行、工具配置档（含沙箱文件工具与权限分级 allow/deny/confirm）、SKILL.md 支持、子代理及可在代理自身上启动的终端式 Web 控制台。默认对接 Anthropic API，也可用 Amazon Bedrock、OpenAI 兼容端点（Ollama、LM Studio、llama.cpp、vLLM）或经 LightMetal 在 Apple Silicon 上本地 GGUF 推理。通过 zsinstall 脚本获取预构建 jar，从源码构建需 zb 而非 Maven/Gradle。
+面向 Java 开发者的 AI agent 框架，整个实现为一个 296 KB jar，仅依赖 JDK 25，无外部库。提供 Agent API、agentic loop、工具执行、SKILL.md 支持、子代理、工具权限（allow/deny/confirm）与分层配置加载。默认接入 Anthropic API，亦可指向 OpenAI 兼容端点或 Amazon Bedrock；Apple Silicon 上可通过可选的 LightMetal jar 做本机 GGUF 推理。`zsinstall` 脚本下载预构建 jar，无需构建；`withConsole(port)` 可将代理以自带浏览器 UI 的 HTTP 服务暴露。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 单 jar（约 296 KB）零外部依赖，仅用 JDK 25
+- 单 296 KB jar，零外部依赖，仅用 JDK 25
 - agentic loop、工具执行、子代理与 SKILL.md 支持
-- 三层工具权限分级与目录沙箱机制
-- withConsole(port) 提供内置于同一 jar 的浏览器控制台
+- 工具权限三级控制与多文件分层属性加载
+- 可选 LightMetal 在 Apple Silicon 上本机 GGUF 推理，无需 API key
 
 ## 适用场景
 
-- 在纯 Java 25 环境中构建带工具调用的 agent
-- 用 LightMetal 在 Apple Silicon 上无 key 无网络做本地 GGUF 推理
-- 为 Java 应用添加需要确认/沙箱控制的文件操作 agent
+- 用纯 Java 编写带工具调用的 agent，不引入其他依赖
+- 将文件/脚本工具沙箱化后交给 agent 操作代码库
+- 在 Apple Silicon 上以本地 GGUF 模型无网络运行 agent
 
 ## 场景标签
 
@@ -39,6 +39,7 @@
 
 > L3: Zero-dependency AI agent harness with tool execution, SKILL.md and agentic loop support. The entire agent implementa
 > L10: - **An LLM**: an **Anthropic API key** (`anthropic.api.key` in `~/.zsmith/app.properties` or as a system property) 
+> L70: var agent = new Agent("calculator", "You are a helpful assistant.")
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `aa6da5b3688c` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9576dab7c074` · [字段定义](../../DATASET.md)*

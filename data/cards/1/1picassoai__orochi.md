@@ -2,9 +2,9 @@
 
 ⭐ 26 · C++ · NOASSERTION · 推送 2026-12-26 · [GitHub](https://github.com/1picassoai/orochi) · [官网](https://orochi.juvina.ai) · 个人维护 · 中文 README
 
-**纯 C++17 + Vulkan 的本地 LLM 推理引擎，面向 8-16 GB 消费级 GPU**
+**消费级 8-16 GB GPU 上运行 30B/35B LLM 的 C++17 Vulkan 推理引擎**
 
-单二进制（约 2.3 MB）的本地大模型推理引擎：读取 .gguf 格式模型，通过 Vulkan 1.2 计算着色器在消费级 GPU 上运行 30B 稠密与 35B MoE 模型，不依赖 CUDA 与 Python。启动后在内置 Web Chat UI 之外提供 OpenAI（/v1/*）与 Ollama（/api/*）兼容 API，可将 Cline、Cursor、Aider、Open WebUI 等客户端指向该端点。提供 Linux/Windows 预编译二进制下载，亦可用 g++ 从源码构建；技术细节记录在 GitHub Wiki。
+以单个约 2.3 MB 纯 C++17 + Vulkan 1.2 二进制发布的本地 LLM 推理引擎，读取 .gguf 模型权重，通过 NVMe 到 VRAM 的直接流式加载避免主机内存镜像，支持张量并行/流水线并行的多 GPU 运行。启动后提供内置 Web Chat UI 及 OpenAI 与 Ollama 兼容 API，可对接编码 Agent 与前端。提供 Linux/Windows 预编译二进制与 Ubuntu 源码构建路径，构建仅依赖系统 Vulkan 开发包。Apache-2.0 许可。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 纯 C++17 + Vulkan 1.2 单二进制，零 CUDA、零 Python
-- 读取 .gguf 模型，在 8 GB GPU 上运行 30B 稠密 / 35B MoE 模型
-- 提供 OpenAI 与 Ollama 兼容 API 及内置 Web Chat UI
-- 支持 /api/switch 无泄露模型热切换
+- 纯 C++17 + Vulkan 1.2 单二进制，声明不依赖 CUDA 与 Python
+- 支持 8-16 GB 消费级 GPU 运行 30B 稠密与 35B MoE 模型，提供实测 tok/s 数据表
+- 多 GPU 张量/流水线并行（--tp/--pp）与 O_DIRECT 主机零镜像权重加载
+- 提供 OpenAI /v1/* 与 Ollama /api/* 兼容 API 及内置 Web Chat UI
 
 ## 适用场景
 
-- 在没有 CUDA 工具链的机器上本地运行大模型推理
-- 为 Cline/Cursor/Aider 等编码客户端提供本地 OpenAI 兼容端点
-- 用 Ollama 兼容 API 接入 Open WebUI 等前端
+- 在 8 GB 显存的消费级显卡上本地运行 30B 级模型
+- 为 Cline/Cursor/Aider 等编码 Agent 提供本地推理后端
+- 在 VRAM 大于主机内存的多 GPU 机器上加载超大模型
+- 用 Open WebUI 等前端接入本地模型对话
 
 ## 场景标签
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `a7b474ff7707` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `530b04678ff0` · [字段定义](../../DATASET.md)*

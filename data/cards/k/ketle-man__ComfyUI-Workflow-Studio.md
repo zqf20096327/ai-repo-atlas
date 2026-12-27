@@ -2,9 +2,9 @@
 
 ⭐ 23 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ketle-man/ComfyUI-Workflow-Studio) · 个人维护
 
-**ComfyUI 工作流与资产管理生成插件**
+**ComfyUI 工作流与资产管理及生成 UI 插件**
 
-面向 ComfyUI 用户的工作流、资产管理与生成界面插件：提供工作流/模型/图像/提示词的统一管理、徽章过滤与全文检索，画布快照嵌入 PNG 元数据并可拖回画布；GenerateUI 标签页支持跨模型/采样器/工作流的批量生成、ControlNet 预设应用与基于文件夹的连续生成；内置 AI 提示词辅助、翻译、标签生成，工作流摘要通过 Ollama 生成，Gallery 支持语义图像搜索。以 ComfyUI 自定义节点插件形式分发。
+面向 ComfyUI 用户的管理与生成界面插件：提供工作流、模型、图片与提示词的集中管理，GenerateUI 生成页支持跨模型/采样器/提示词/工作流的批量生成、图像 feeder 与 I2I Lab；侧边栏库支持拖放资产到画布、Send to Canvas（UI/API 格式）与画布快照。内嵌 AI 工具：基于 Ollama 生成工作流摘要、提示词辅助写作/翻译/标签生成、Gallery 语义图片搜索。含 ControlNet 子页、语义搜索、GenerateUI 兼容性检查（规则式）。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 工作流/模型/图像/提示词统一管理与徽章过滤、全文检索
-- GenerateUI 批量生成与 Image Feeder 文件夹连续生成
-- AI 提示词辅助、翻译、标签生成，工作流摘要经 Ollama 生成
-- Gallery 语义图像搜索与生成元数据查看复用
+- 工作流/模型/图片/提示词集中管理与拖放到画布
+- GenerateUI 批量生成与 Image Feeder、I2I Lab
+- Ollama 驱动的工作流 AI 摘要与提示词辅助/翻译/标签生成
+- Gallery 语义图片搜索与画布快照自动导入
 
 ## 适用场景
 
-- 集中管理大量 ComfyUI 工作流并快速检索复用
-- 跨多个模型和提示词批量出图对比效果
-- 用自然语言描述在图库中查找历史生成图像
+- 集中管理大量 ComfyUI 工作流与模型资产
+- 跨模型和提示词批量出图
+- 用自然语言描述搜索历史生成图片
+- 给工作流自动生成描述与标签
 
 ## 场景标签
 
@@ -39,7 +40,6 @@
 
 > L3: A comprehensive workflow, asset management, and generation UI plugin for ComfyUI.
 > L8: - AI-powered prompt writing assistance, translation, and tag generation
-> L72: - **AI summary** — generate workflow descriptions using Ollama
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `2f22ecef8f62` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `d05b7601c6dc` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 26 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/FURUYAN1234/nano-banana-pro) · [官网](https://furuyan1234.github.io/nano-banana-pro/) · 个人维护
 
-**调用 Gemini/OpenAI API 的自律式 AI 四格漫画制作系统**
+**用 Gemini/OpenAI API 自律生成 4 格漫画的制作系统**
 
-面向漫画作者的制作与演出辅助系统：输入角色参照图或文字设定与题材后，按 STEP1–STEP4 流程生成台本、演技、镜头指示与图像指令，最终产出 4–8 格彩色或黑白漫画页并保存 PNG+JSON。支持全自动连续生成与逐环节人工确认编辑，强制人物参照校验以保持角色一致性。提供公开网页 demo（单页制作）与 Windows 本地应用 ZIP（含本地 MCP 服务器，支持多页制作），API 生成需自备 Gemini/OpenAI 密钥并承担外部费用。
+AI 漫画制作与演出支援系统：从人物设定资料与题材出发，经台本、演技、镜头与图像指令四个 STEP 流程生成 4–8 格彩色或黑白漫画页，人物/道具/背景可跨页延续，输出 PNG+JSON。提供 GitHub Pages 公开单页制作 demo 与 Windows 本地应用（内置 MCP 服务器与制作技能 ZIP，启动器自动获取 Node.js 运行时）；多页制作需本地应用加 MCP 连接。API 生成需联网与 API key，费用另计。
 
 ## 筛选速览
 
@@ -20,26 +20,26 @@
 
 ## 能力要点
 
-- STEP1–4 流程：人物设定→台本→指示构建→图像生成，各步可编辑
-- MCP 兼容：制作 AI 可复用同一引擎跨页继承角色/道具/背景生成多页作品
-- 人物参照校验机制：无注册人物时阻止背景生成并拦截无效输入
-- 可选单体或五应用联动制作技能（含 Story Maker/Character Maker 协作）
+- 从人物参照与题材自动生成台本、演技、镜头与图像指令，各阶段可人工审阅编辑
+- OpenAI 与 Gemini 支持 4–8 格自由排版彩色/黑白页面，含全连续自动模式
+- 本地应用内置 MCP 服务器与制作技能，支持多页作品的人物一致性延续
+- 人物枠越え构图、原稿用纸打印导出与 Muse 用文本转换
 
 ## 适用场景
 
-- 给角色设定图和题材，自动生成完整四格漫画页
-- 逐环节审核并修改台本、镜头与最终提示词后再出图
-- 通过 MCP 让外部制作 AI 批量产出多页漫画作品
+- 从人物设定画自动生成完整 4 格漫画作品
+- 配合 MCP 客户端制作多页连载漫画
+- 为漫画制作准备带镜头与台词的分镜指令
 
 ## 场景标签
 
-`图像生成` · 领域:内容生成
+`图像生成` `AI 写作` · 领域:内容生成
 
 ## 证据(README 行号)
 
-> L13: An AI-assisted manga production and direction system that turns character references and a topic into a scenario, a
-> L15: OpenAI and Gemini support free page composition with four to eight panels in color or monochrome. Full-auto can con
 > L9: MCP-compatible production AI can use this same manga engine to create multipage works in color or monochrome, carry 
+> L13: An AI-assisted manga production and direction system that turns character references and a topic into a scenario, a
+> L31: **Windows setup / Windowsでの導入** Extract the whole ZIP and double-click `start_app.bat` in the extracted app folder 
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 high · 依据 README sha `ddb504062fff` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `15af75ae164e` · [字段定义](../../DATASET.md)*

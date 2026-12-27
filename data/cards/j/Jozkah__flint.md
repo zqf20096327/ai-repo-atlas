@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · Apache-2.0 · 推送 2026-12-26 · [GitHub](https://github.com/Jozkah/flint) · 个人维护
 
-**本地优先的桌面 AI 工作区：本地模型聊天与代理文件协作**
+**本地优先的桌面 AI 工作区：本地模型对话与沙箱 Agent 协作**
 
-开源 Jan 应用的独立分支，基于 Tauri 的桌面端 AI 工作区。提供本地模型聊天、多项目分屏会话，以及 Cowork 代理模式：代理在沙箱或托管项目副本中读写文件、执行命令，写前展示 diff、按块应用、使用 Git worktree 与检查点，每步操作需用户批准。模型来源为 Hugging Face 的 GGUF/MLX 下载、本地导入或自带密钥接入 OpenAI/Anthropic 兼容云端。无遥测，密钥存于系统钥匙串。CLI 以独立二进制发布并上架 brew/scoop/npm。
+基于 Tauri 的桌面应用，Jan 的独立分支，数据可迁移。提供聊天（项目分组、分屏）、Cowork 文件任务（沙箱内读写与命令执行、逐项审批、Git worktree、diff 审查与检查点）、多模型讨论室与并行子 Agent。模型侧支持从 Hugging Face 下载 GGUF（Apple silicon 上 MLX）、导入本地 GGUF、接入 OpenAI/Anthropic 兼容云端 provider，密钥存于系统钥匙串。沙箱依赖各 OS 原生机制（bubblewrap/Seatbelt/AppContainer）。安装包未签名；macOS 本地模型需 Apple silicon。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Cowork 代理：沙箱执行、写前 diff 审核、Git worktree、检查点与回滚
-- 多模型讨论房间（moderator、预算、@mentions、最终综合）
-- 并行子代理与六种内置角色（explorer/planner/implementer/reviewer/tester/security）
-- 支持 GGUF/MLX 本地模型，可选 CUDA 引擎附加包，Vulkan 为回退
+- 沙箱 Cowork Agent：读写与命令需审批，diff 审查、检查点与回滚
+- 多 provider 模型管理：GGUF/MLX 本地模型 + OpenAI/Anthropic 兼容云端
+- 可选 CUDA 引擎附加包，默认 Vulkan 回退，含校验与离线安装
+- CLI 支持无头运行、JSON-lines API 与后台任务
 
 ## 适用场景
 
-- 在自己的电脑上与本地模型聊天并处理文档
-- 让代理修改代码项目并逐块审核变更
-- 接入自己的云模型 API 密钥获得桌面客户端
-- 从 Jan 迁移既有数据继续使用
+- 让 Agent 在受控沙箱内修改本地项目文件并逐项审批
+- 在无遥测的本地环境与模型对话处理文档
+- 多个模型就同一议题进行带主持人的讨论并生成综合结论
 
 ## 场景标签
 
-`编码 Agent` `AI 助手` `聊天机器人` · 领域:编码与开发
+`编码 Agent` `AI 助手` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L3: **A local-first AI workspace for your desktop.** Chat with models on your own computer, let an agent work on your fi
-> L19: - **Cowork** for tasks that touch files. An agent reads, writes and runs commands in a sandbox or a managed copy of
+> L19: - **Cowork** for tasks that touch files. An agent reads, writes and runs commands in a sandbox, in the folder you a
 > L31: - **Your models:** browse and download GGUF models directly from Hugging Face in **Discover**, use MLX repositories
 
 ## 星数曲线
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-11-20 · 置信度 high · 依据 README sha `6b91c23f6296` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `3a5b6f48b678` · [字段定义](../../DATASET.md)*

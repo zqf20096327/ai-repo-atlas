@@ -2,9 +2,9 @@
 
 ⭐ 24 · Go · AGPL-3.0 · 推送 2026-12-26 · [GitHub](https://github.com/openrmm-project/openrmm) · [官网](https://openrmm.io) · 组织维护
 
-**给 MSP/IT 管理员的开源自托管 RMM，内置 AI 助手**
+**给 MSP/IT 管理员的自托管 RMM，内置需人工审批的 AI 助手**
 
-一个开源、可自托管的远程监控与管理（RMM）平台：自带 Go 编写的跨平台 agent（Windows/Linux/macOS，可自更新）、Client→Site→Agent 层级、RBAC、脚本库、补丁管理、监控告警与可插拔远程访问（native/terminal/meshcentral/rustdesk）。AI 部分通过任意 OpenAI 兼容端点（BYO 模型）以 tool-calling 读取设备状态并提议操作，默认需人工批准才执行变更，配干跑预览与只追加审计日志；另提供 MCP 服务器接入外部 AI，令牌/OAuth 2.1/IP 白名单加固。Docker Compose 或源码部署，需 PostgreSQL，控制台支持九种语言。
+自托管的远程监控与管理（RMM）平台：自带 Go 交叉平台 Agent（Windows/Linux/macOS，单二进制自更新）、客户端/站点/设备层级、脚本库、监控告警、补丁管理与审计日志。AI 部分包括：接入任意 OpenAI 兼容端点（含本地模型）的 tool-calling 聊天助手，读取设备状态并提议操作，默认所有变更需人工批准；另提供 MCP 服务器供 Claude/ChatGPT 等外部 AI 以同样权限过滤和审批机制管理设备。远程访问可插拔：内置引擎、终端、MeshCentral、RustDesk。AGPL-3.0 许可。
 
 ## 筛选速览
 
@@ -16,21 +16,21 @@
 | 模型依赖 | local-ok | 支持本地模型 |
 | 硬件要求 | — | 无带数字的原话,不猜 |
 | 安装摩擦 | `low` | 无编译、无系统依赖或容器化 |
-| 成熟度 | — | 结构信号不足 |
+| 成熟度 | `idea` | |
 
 ## 能力要点
 
-- 自带 Go 单二进制跨平台 agent，支持服务端推送自更新
-- AI 助手经 OpenAI 兼容端点（含 Ollama、vLLM 等本地端点）tool-calling 提议操作，默认人工批准
-- MCP 服务器让 Claude/ChatGPT 等外部 AI 在同一权限过滤与审批护栏下管理设备
-- 经典 RMM 能力：补丁管理、监控告警、策略继承、RBAC+TOTP+OIDC SSO、只追加审计链
+- AI 聊天助手读取设备状态并提议操作，变更默认需人工批准，附 dry-run 预览与仅追加审计日志
+- BYO 模型：任意 OpenAI 兼容端点（OpenAI、Ollama、vLLM 等），数据可留在自有基础设施
+- 自有 Go Agent 单二进制跨平台自更新；可插拔远程访问（内置引擎/终端/MeshCentral/RustDesk）
+- MCP 服务器连接外部 AI，工具按调用者权限与范围过滤，支持 OAuth 2.1 与可撤销令牌
 
 ## 适用场景
 
-- 自托管替代闭源 SaaS RMM，让设备数据留在自己基础设施上
-- 用自然语言让 AI 提议批量安装软件、生成离线设备报告，人工批准后执行
-- 为 IT 团队提供远程桌面/终端访问、补丁审批与维护窗口管理
-- 通过 MCP 把企业已有的外部 AI 接入设备管理流程
+- 用自然语言让 AI 助手批量安装软件、生成离线设备报告，人工批准后执行
+- 自托管替代将设备数据送往厂商云的 SaaS RMM
+- 通过补丁管理盘点缺失系统更新并按策略审批与维护窗口执行
+- 让 Claude/ChatGPT 通过 MCP 安全地管理内网设备群
 
 ## 场景标签
 
@@ -39,8 +39,8 @@
 ## 证据(README 行号)
 
 > L15: An **open-source, self-hosted RMM** (Remote Monitoring & Management) with a
-> L41: - **Own Go agent** — single cross-platform binary (Windows/Linux/macOS), no runtime;
-> L58: - **BYO AI model** — any OpenAI-compatible endpoint (OpenAI, Ollama, vLLM, …).
+> L44: - **AI chat with tool-calling** — the model reads fleet state and proposes actions.
+> L59: - **Classic RMM, too** — Client→Site→Agent hierarchy, RBAC users, script library
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `17372ea74d37` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `542c7a99c181` · [字段定义](../../DATASET.md)*

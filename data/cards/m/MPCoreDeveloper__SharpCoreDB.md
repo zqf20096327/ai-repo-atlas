@@ -2,9 +2,9 @@
 
 ⭐ 47 · C# · MIT · 推送 2026-12-26 · [GitHub](https://github.com/MPCoreDeveloper/SharpCoreDB) · [官网](https://github.com/MPCoreDeveloper/SharpCoreDB) · 个人维护
 
-**面向 .NET 开发者的单文件 AES-256-GCM 加密嵌入式数据库**
+**.NET 单文件加密 SQL 数据库，含向量检索与 GraphRAG**
 
-面向 .NET 11/C# 15 的嵌入式 SQL 数据库，以单文件（.scdb）承载 SQLite 风格的使用流程，在托管代码中实现页级 AES-256-GCM 加密，免去 SQLCipher 原生二进制依赖。支持嵌入式与服务器双模式：服务器模式经 gRPC 与 PostgreSQL-wire 端点供多进程访问，带 TLS、RBAC、租户、备份与指标；每个数据库写操作串行化，README 明确其不适用于高并发写场景。核心包聚焦存储与 SQL，数据分析、向量检索、GraphRAG 等以可选 NuGet 包提供。
+面向 .NET 11/C# 15 的嵌入式 SQL 数据库，保持 SQLite 式单文件（.scdb）工作流，以纯托管代码实现页级 AES-256-GCM 加密，无需 SQLCipher 原生二进制。提供 SQLite 兼容 SQL 面（CTE、窗口函数、触发器等）、ACID/WAL，并可在同一引擎上切换嵌入与服务器模式（gRPC、PostgreSQL-wire 端点、TLS、RBAC）。可选扩展包覆盖 ADO.NET/EF Core/Dapper 接入、向量检索（FLAT/HNSW/DiskANN）、BM25 混合检索、GraphRAG 与分析。写事务按数据库串行化，README 明示不适合高并发写场景。MIT 许可。
 
 ## 筛选速览
 
@@ -20,27 +20,26 @@
 
 ## 能力要点
 
-- 单文件 .scdb 存储，页级 AES-256-GCM 加密，ACID 事务与 WAL
-- SQLite 兼容 SQL 表面：CTE、窗口函数、触发器、RETURNING、ON CONFLICT
-- 嵌入式与服务器双模式，提供 ADO.NET/EF Core/Dapper/gRPC/PostgreSQL-wire 端点
-- 可选扩展包覆盖向量检索、混合搜索、图与 GraphRAG、CQRS/事件溯源
+- 单文件 .scdb 加密存储，托管代码实现 AES-256-GCM，无原生 SQLCipher 依赖
+- 同一文件内提供 FLAT/HNSW/DiskANN 向量索引、BM25 秩融合混合检索与 GraphRAG
+- 嵌入与服务器双模式，支持 gRPC 与 PostgreSQL-wire 端点
+- 可调 SQL 方言 profile：Native、SQLite strict、PostgreSQL、T-SQL
 
 ## 适用场景
 
-- 为 .NET 应用提供开箱即用的静态加密数据库
-- 应用跨进程扩展时切换到服务器模式而不改数据模型
-- 基于向量/图扩展包做检索与 GraphRAG 场景
+- 需要单文件加密数据库且不想分发 SQLCipher 原生库的 .NET 应用
+- 从单机嵌入逐步扩展到多服务共享的数据库服务器部署
+- 在同一加密文件内实现向量检索、关键词检索与 GraphRAG
+- 需要 SQLite 兼容 SQL 语法并迁移到 PostgreSQL/T-SQL 方言的项目
 
 ## 场景标签
 
-`向量数据库` `RAG` · 领域:知识与检索
+`向量数据库` · 领域:知识与检索
 
 ## 证据(README 行号)
 
 > L5: SharpCoreDB is an embedded SQL database for .NET 11 / C# 15. It keeps an SQLite-like single-file workflow, protects 
-> L19: - **Both embedded and server modes** on the same engine, with optional ADO.NET, EF Core, linq2db, Dapper, gRPC, and
-> L87: |Analytics and search|`SharpCoreDB.Analytics`, `SharpCoreDB.Search`, `SharpCoreDB.VectorSearch`, `SharpCoreDB.Hybri
-> L88: |Graph and GraphRAG|`SharpCoreDB.Graph`, `SharpCoreDB.Graph.Advanced`|
+> L81: Embeddings, vector search, keyword search and GraphRAG do not have to mean a second database. The same encrypted `.
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `058cf1ecb7d4` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6259dfe36179` · [字段定义](../../DATASET.md)*

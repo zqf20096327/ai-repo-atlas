@@ -2,9 +2,9 @@
 
 ⭐ 28 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Boulea7/agy-mcp) · [官网](https://pypi.org/project/agy-mcp/) · 个人维护 · 中文 README
 
-**让 MCP 客户端调用 Google Antigravity CLI 的 MCP 服务器**
+**把 Google Antigravity CLI 作为后端接入 MCP 客户端的桥接服务器**
 
-以 stdio 方式运行的 MCP 服务器，封装 Google 的 agy CLI，使 Claude Code、Codex、Cursor 等 MCP 客户端能发起代码审查等任务。提供 11 个类型化工具：同步/后台提交、会话续接、job_id 进度查询、事件流读取、取消与本地会话清理；附带能力检测（agy_doctor）与可安装的 Skill 包。长任务先返回 job_id 再轮询结果；execute 模式需显式允许写入并在独立 Git 工作树运行，文档声明其不提供系统级沙箱。依赖 Python 3.11+、uv 及用户另行安装的 agy CLI。
+MCP 服务器，向 Claude Code、Codex、Cursor 等 MCP 客户端转发代码审查请求，经 stdio→bridge 调用 agy 或 Gemini CLI。提供 11 个工具：同步提交、会话续接、后台任务（返回 job_id）、状态查询、事件流读取、结果获取、取消、会话列表、环境检查（agy_doctor）、技能安装与清理；支持 auto 模式在 agy 不可用时切换 Gemini CLI。需自行安装 agy 并交互登录；execute 模式需显式 allow_write=true，在独立 Git 工作树运行，README 明确提示不提供系统级沙箱。MIT 许可，Python 3.11+，uv tool 安装。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 11 个 MCP 工具：同步调用、后台任务、会话管理、状态查询与取消
-- job_id 前缀轮询长任务，支持事件流读取（raw/claude/codex 格式）
-- auto 模式在 agy 不可用时尝试 Gemini CLI
-- execute 模式默认在独立 Git 工作树中运行，需显式 allow_write
+- 11 个类型化 MCP 工具，长任务经 agy_start 返回 job_id 异步跟踪
+- auto 模式在 agy 不可用时尝试 Gemini CLI 的混合后端
+- agy_doctor 环境与登录检查，支持 dry-run 预演且不调用模型
+- execute 默认在独立 Git 工作树中隔离运行
 
 ## 适用场景
 
-- 在 Claude Code / Codex / Cursor 中把审查任务交给 agy 执行
-- 后台启动长任务并用 job_id 查询进度与取回结果
-- 为多个 MCP 客户端安装协作 Skill 包
+- 在 Claude Code/Codex/Cursor 中调用 agy 做代码审查
+- 对长耗时审查任务后台启动并轮询进度
+- 配置本地 MCP 客户端接入 agy 后端环境
 
 ## 场景标签
 
-`编码 Agent` `代码审查` · 领域:编码与开发
+`代码审查` · 领域:编码与开发
 
 ## 证据(README 行号)
 
 > L9: 通过 MCP 把代码审查交给 Google Antigravity CLI（`agy`）。短任务直接取回结果，长任务可以先拿到 `job_id`，再查看进度。
 > L11: `MCP → agymcp (stdio) → bridge → agy / gemini`
+> L65: ## 11 个 MCP 工具
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 high · 依据 README sha `ca678f189633` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ea927320e30a` · [字段定义](../../DATASET.md)*

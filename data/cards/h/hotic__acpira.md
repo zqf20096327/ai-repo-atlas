@@ -1,10 +1,10 @@
 # hotic/acpira
 
-⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护 · 中文 README
+⭐ 32 · Rust · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hotic/acpira) · [官网](acpira.com) · 个人维护
 
-**编程 agent 的原生工作台：统一运行多种 coding agent 与内置 agent**
+**编码 agent 的原生工作台：运行多个 agent CLI 与内置 agent**
 
-以 Rust 核心构建、基于 ACP（Agent Client Protocol）的工作台：可运行 Claude Code、Codex 等官方 agent CLI（保留其各自 harness），并自带一个内置 agent，可接任意 OpenAI 或 Anthropic 兼容端点。同一引擎支撑桌面应用、VS Code/Cursor/IntelliJ IDEA 插件及 iPhone/Android 配对应用；提供跨 agent 委派（@name）、热插拔可自扩展插件、SSH 远程文件夹与设备配对、会话内 diff/审批/排队等执行记录机制。
+以 Rust 编写、基于 ACP 协议的编码 agent 工作台：可运行 Claude Code、Codex 等官方 agent CLI（保留其各自 harness），并提供自带 agent 接任意 OpenAI 或 Anthropic 兼容端点。同一引擎驱动桌面应用、VS Code/Cursor/IntelliJ IDEA 插件及 iPhone/Android 配对手机端。支持跨 agent @ 调用、热插拔插件（agent 可自拟插件并需逐版本确认）、SSH 远程文件夹与扫码配对。桌面应用提供 macOS/Windows/Linux 安装包。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 通过 ACP 接入 Claude Code、Codex、Kimi Code 等多种官方 agent CLI，各自保留其 harness
-- 内置 agent 支持任意 OpenAI 或 Anthropic 兼容端点
-- 热插拔插件系统：agent 可自行起草插件，每个版本需确认、可回滚，带安全模式
-- SSH 远程文件夹与手机扫码配对，无需账号，LAN/Tailscale/中继均端到端加密
+- 通过 ACP 运行 13+ 种编码 agent CLI，保留各家 harness 与上下文管理
+- 内置 agent 可接任意 OpenAI/Anthropic 兼容模型端点
+- 热插拔自扩展插件：agent 起草、用户逐版本确认、可回滚、有安全模式
+- 扫码配对手机驱动桌面会话，无需账号，端到端加密
 
 ## 适用场景
 
-- 在一个界面中集中管理多个编程 agent 的会话与执行记录
-- 为只有 API 没有官方 CLI 的模型使用内置 agent 完成读写代码与运行命令
-- 通过手机远程查看和驱动电脑上的 agent 会话、审批与终端
+- 在统一界面管理多个编码 agent 的会话与审批
+- 用手机远程批准 agent 的计划与命令执行
+- 在 SSH 主机上打开文件夹并调用该主机上安装的 agent
+- 用插件为 agent 添加工具、MCP 服务器或专用 agent
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L2:  A native workbench for coding agents.
-> L11: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or 
-> L89: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
+> L9: Acpira is built on ACP with a Rust core. It runs Claude Code and Codex on your own login and their own harness, or i
+> L87: Acpira connects to agent CLIs through ACP and keeps model calls and execution in the selected agent. Claude Code, C
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-25 · 置信度 mid · 依据 README sha `e6a988098685` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `9e8371b128fa` · [字段定义](../../DATASET.md)*

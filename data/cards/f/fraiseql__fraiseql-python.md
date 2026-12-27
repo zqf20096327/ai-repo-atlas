@@ -2,9 +2,9 @@
 
 ⭐ 23 · Python · MIT · 推送 2026-12-22 · [GitHub](https://github.com/fraiseql/fraiseql-python) · [官网](https://fraiseql.dev) · 个人维护
 
-**面向 Python 开发者的 PostgreSQL 中心 GraphQL 框架**
+**以 PostgreSQL 为中心的 Python GraphQL 框架，面向后端开发者**
 
-以 PostgreSQL 为中心的 Python GraphQL 框架：用装饰器声明类型与操作，指向数据库视图与函数，经 FastAPI 输出带类型的 GraphQL API，无构建步骤与代码生成。内置 Rust 管线（fraiseql_rs）把 JSONB 直接转为 HTTP 响应，避免 N+1 与 Python 热路径序列化；读走 v_* 视图、写走 fn_* 函数（CQRS）。需要 Python 3.13/3.14 与 PostgreSQL 13+，仅支持 PostgreSQL（多数据库需另用其 v2 项目）。
+用装饰器声明类型与操作，指向 PostgreSQL 视图与函数，通过 FastAPI 提供类型化 GraphQL API，无构建步骤、无代码生成。核心机制：PostgreSQL 返回 JSONB，内置 Rust 管线（fraiseql_rs）在热路径上完成字段选择与响应转换；读走 v_* 视图、写走 fn_* 函数（CQRS），视图本身即安全契约。要求 Python 3.13/3.14 与 PostgreSQL 13+，仅支持 PostgreSQL。安全功能（RLS、限流、CSRF 等）中部分配置项未强制执行，README 明示使用前需自行核查。
 
 ## 筛选速览
 
@@ -20,17 +20,16 @@
 
 ## 能力要点
 
-- JSONB 经 Rust 管线直接转 HTTP，无 N+1 与热路径 Python 序列化
-- 视图即契约的安全模型，读 v_* 视图、写 fn_* 函数（CQRS）
-- pgvector 集成支持语义搜索与 RAG，6 种距离算子
-- 50+ 校验标量类型与 CLI 工具链（init/dev/migrate/sbom 等）
+- JSONB + Rust 管线热路径，无 N+1 与 Python 序列化开销
+- 视图即契约的结构化安全模型，读写分离（CQRS）
+- pgvector 集成支持语义搜索与 RAG（6 种距离算子）
+- CLI 覆盖 init/dev/migrate/sbom 等 10 个子命令
 
 ## 适用场景
 
-- 在既有 PostgreSQL 代码库上搭建 database-first 的 GraphQL API
-- 需要多租户隔离与 JSON 吞吐的 API 服务
-- 基于 pgvector 构建语义搜索或 RAG 后端
-- 依赖 LLM 生成 SQL/Python 代码的团队避免专有 DSL
+- 为已有 PostgreSQL 的 Python 代码库提供 database-first GraphQL API
+- 多租户 SaaS 后端（RLS 隔离）
+- 基于 pgvector 的语义搜索/RAG API 服务
 
 ## 场景标签
 
@@ -40,7 +39,7 @@
 
 > L9: **A Python GraphQL framework for PostgreSQL.** Declare types and operations with
 > L115: - **Vector search** — pgvector integration for semantic
-> L75: or lean on LLMs for code generation — SQL and Python are well-trained, and there is
+> L78: **Look elsewhere if you** need a database other than PostgreSQL (that is v2), do not
 
 ## 星数曲线
 
@@ -56,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `cad6899fd40e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `186b1ed7ee21` · [字段定义](../../DATASET.md)*

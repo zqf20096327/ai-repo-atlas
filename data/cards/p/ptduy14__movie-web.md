@@ -2,9 +2,9 @@
 
 ⭐ 24 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/ptduy14/movie-web) · [官网](https://movie-web-seven-beta.vercel.app) · 个人维护
 
-**面向影迷的 Next.js 流媒体站，AI 自动翻译影片简介**
+**面向观众的电影流媒体站，AI 自动补全缺失的影片简介翻译**
 
-基于 Next.js 14 App Router 的电影流媒体 Web 应用：内嵌 hls.js 播放器、Firebase Auth 登录、Firestore 存收藏/评论/通知、跨设备观看进度同步、全文搜索与分类浏览。AI 部分为一条翻译管线：在 Vercel Cron 定时任务中调用 Groq API（Llama 3.3 70B）批量翻译目录中缺少官方译名的影片标题与简介，可用 CRON_SECRET 授权并可选启用。本地运行需自备 Firebase 项目、TMDB token 与影片内容 API。
+基于 Next.js 14 (App Router) 的电影流媒体 Web 应用，提供嵌入式 hls.js 播放（含多服务器回退与 Vidsrc 备用源）、Firebase 邮箱认证、收藏/观看历史、跨设备观看进度同步、多语言界面与评论通知。目录来自一个越南语影片 API，TMDB 提供演员与评分等补充信息；当目录缺少官方翻译时，通过 Vercel Cron 定时任务调用 Groq API（Llama 3.3 70B）批量翻译影片元数据。部署于 Vercel，需自备 Firebase、TMDB 密钥及影片内容 API。
 
 ## 筛选速览
 
@@ -20,26 +20,25 @@
 
 ## 能力要点
 
-- Groq + Llama 3.3 70B 的定时批量翻译管线，填充无官方译名的影片信息
-- hls.js 内嵌播放、多线路回退与跨设备观看进度同步
-- Firebase Auth/Firestore 支撑的收藏、评论、通知与个性化
-- next-intl 实现多语言路由与本地化格式
+- Vercel Cron 定时任务调用 Groq（Llama 3.3 70B）批量翻译影片元数据
+- hls.js 嵌入式播放器，多镜像源切换与 Vidsrc 备用源
+- Firebase 实现认证、Firestore 收藏/评论与跨设备进度同步
+- next-intl 多语言路由与本地化格式
 
 ## 适用场景
 
-- 自建多语言电影/剧集点播站点
-- 为无官方译名的影片目录自动补齐本地化标题与简介
-- 跨设备续看与个人片单管理
+- 搭建带观看进度同步与收藏功能的影视浏览站点
+- 为缺乏官方翻译的影片目录自动补全多语言标题与简介
+- 在多语言环境下提供本地化的影视浏览体验
 
 ## 场景标签
 
-`AI 写作` · 领域:内容生成
+ · 领域:流媒体/影视内容平台
 
 ## 证据(README 行号)
 
-> L30: **MovieX** is a full-featured, production-ready movie streaming web app built with **Next.js 14 (App Router)**. It 
-> L35: - 🤖 **AI-driven internationalization** — uses the **Groq LLM API** (Llama 3.3 70B) inside a Vercel Cron job to batc
-> L70: - **Automated batch translation** of new movie metadata via **Groq + Llama 3.3 70B**
+> L27: **MovieX** is a full-featured, production-ready movie streaming web app built with **Next.js 14 (App Router)**. It 
+> L32: - 🤖 **AI-driven internationalization** — uses the **Groq LLM API** (Llama 3.3 70B) inside a Vercel Cron job to batc
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-20 · 置信度 high · 依据 README sha `765a69b63201` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `ed4249712d21` · [字段定义](../../DATASET.md)*

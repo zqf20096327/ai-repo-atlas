@@ -2,9 +2,9 @@
 
 ⭐ 109 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Claws-ZH/awesome-ai-api) · [官网](https://claws-zh.github.io/awesome-ai-api/) · 个人维护 · 中文 README
 
-**为开发者策展 200+ AI API 网关清单并每日探测真伪**
+**AI API 中转网关策展清单：每日探测并排行 188 个网关**
 
-一份 awesome 类清单与每日自动排行榜：通过每日定时探测各网关的 OpenAI 兼容 /v1/models 端点、引擎指纹、延迟与 30 天存活率，生成可复现的评分榜单，覆盖全球及中国市场约 187 个网关。收录对象包括中转站、自托管方案（One API/NewAPI/LiteLLM）与推理服务商，附分类索引、深度评测计划、黑名单举报机制与基准测试脚本。README 未给出本产品的安装命令，使用方式为访问榜单或克隆仓库查看 data/ 与 scripts/ 数据。评分仅反映可达性与稳定性，不担保商家偿付能力。
+以 awesome list 形式收录 AI API 网关/中转站，核心机制是每日定时对每个条目探测真实的 OpenAI 兼容 /v1/models 端点，结合可达性、延迟、30 天在线率与模型数生成自动排行榜，并标注检测到的引擎（new-api/one-api/dify 等）。提供按市场、专长、支付方式的分类、黑名单与举报流程、基准测试脚本及 JSON 原始数据。面向需要在官方与中转渠道间选择的开发者，README 明确提示网关跑路风险，建议小额充值验证。
 
 ## 筛选速览
 
@@ -20,17 +20,17 @@
 
 ## 能力要点
 
-- 每日自动探测 /v1/models 端点，区分真实 API 与营销页
-- 187 个网关的评分榜单，公式公开于 generate_leaderboard.py
-- 双语文档，覆盖西方与中国市场，含支付宝/微信付款分类
-- 黑名单机制：两次独立举报加 14 天响应期收录
+- 每日自动探测 /v1/models 端点，89/188 个网关经端点确认
+- 排行榜由 scripts/generate_leaderboard.py 公式生成，原始数据经 Git 历史追踪
+- 收录黑名单机制：两次独立举报 + 14 天运营方响应期
+- 按目标市场、专长（Claude Code 兼容/低延迟/低价/隐私）与支付方式分类
 
 ## 适用场景
 
-- 为中国用户筛选支持微信/支付宝付款的 Claude/GPT 中转 API
-- 查找自托管的 One API/NewAPI 网关方案
-- 核验某个 API 网关是否真的提供 /v1/models 端点
-- 提交网关举报或新增收录条目
+- 为需要 Claude/GPT/Gemini API 的项目挑选可用的中转网关
+- 国内开发者找支持支付宝/微信付款的 API 渠道
+- 自查托管网关是否仍在线、是否真的提供真实模型
+- 提交新网关或举报跑路网关参与共建
 
 ## 场景标签
 
@@ -38,9 +38,9 @@
 
 ## 证据(README 行号)
 
+> L1: # awesome-ai-api
 > L18: We don't just list gateways — **we probe every one of them daily** for a real OpenAI-compatible `/v1/models` endpoi
-> L66: **Total: 187 gateways** · 🔌 **89 with confirmed `/v1/models` endpoint** · 🟢 121 Verified · 🟡 4 Probable · 🧰 4 OSS ·
-> L141: We combine: reachability (HTTP 2xx), confirmed `/v1/models` endpoint, real-model count, model-keyword density on t
+> L58: Auto-generated daily at **10:00 SGT (UTC+8)** from live probes. See methodology · history · raw data.
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `ed651406cc4e` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b2341beba63e` · [字段定义](../../DATASET.md)*

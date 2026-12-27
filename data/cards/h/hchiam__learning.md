@@ -2,9 +2,9 @@
 
 ⭐ 19 · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hchiam/learning) · [官网](https://github.com/hchiam/learning#--) · 个人维护
 
-**个人学习清单：作者自学过的项目、模板与教程链接汇总**
+**个人学习索引仓库：汇总作者学习/练习过的技术链接**
 
-个人维护的学习编目仓库，按 Projects（自建或维护的项目）、Templates（起步模板）、Tutorials（按教程学过的技术）、To learn later 四部分组织，链接到作者名下 learning- 前缀的各子仓库。内容覆盖前端框架、Chrome/Firefox 扩展、Node/Flask 后端、测试与 CI 工具、以及机器学习/LLM 相关条目（TensorFlow、Keras、gpt4all、Ollama、LangChain、prompt engineering 等）。本身不含代码，仅提供导航与检索方式（浏览器内 Ctrl+F、书签搜索链接、一段展开折叠的浏览器脚本）。
+作者 hchiam 维护的个人学习与实践索引，按 Projects、Templates、Tutorials、To learn later 四个板块组织，收录前端框架、后端服务、测试工具、机器学习示例、游戏引擎等条目的仓库链接与简要说明，并给出按 learning- 前缀猜测仓库 URL 的浏览方式。无安装或运行说明，仅供检索学习资源使用；内容为持续更新的链接清单。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 四类结构化清单：Projects / Templates / Tutorials / To learn later
-- 子仓库遵循可猜测的 URL 命名规则（learning- 前缀）
-- 提供书签搜索链接与一键展开折叠的浏览器脚本
-- 用 bash 脚本批量生成新的 learning 子仓库
+- 按 Projects/Templates/Tutorials/To learn later 四类组织条目
+- 每条目指向 github.com/hchiam/learning- 前缀的子仓库
+- 含机器学习示例（遗传算法生成人造语言、TensorFlow.js 文本相似度等）
+- 提供浏览器控制台展开全部折叠项的脚本
 
 ## 适用场景
 
-- 浏览某开发者学过哪些技术栈与做过的练手项目
-- 查找前端/后端/测试各类起步模板的链接入口
-- 按主题索引定位对应的学习子仓库
+- 查找某项前端或后端技术的入门练习仓库
+- 浏览作者实践过的机器学习与 LLM 工具示例
+- 用作者模板仓库快速创建自己的学习笔记库
 
 ## 场景标签
 
@@ -38,8 +38,7 @@
 ## 证据(README 行号)
 
 > L3: Links to what I'm learning. Languages. Libraries. Frameworks. Etc.
-> L17: ## Projects: things that I've built or maintain
-> L129: ## Tutorials: things I tried to learn by closely following tutorial instructions
+> L13: ## Click to expand
 
 ## 星数曲线
 
@@ -55,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `022f717f0548` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `0fe2abc2d242` · [字段定义](../../DATASET.md)*

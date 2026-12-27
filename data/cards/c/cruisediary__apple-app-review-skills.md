@@ -1,10 +1,10 @@
 # cruisediary/apple-app-review-skills
 
-⭐ 21 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护 · 中文 README
+⭐ 21 · Swift · MIT · 推送 2026-12-26 · [GitHub](https://github.com/cruisediary/apple-app-review-skills) · 个人维护
 
-**面向 Claude Code 的 App Store 审核风险检查技能与 agent 集合**
+**面向 iOS/macOS 开发者的 Claude Code App Store 审核风险检查技能集**
 
-将 Apple App Store Review Guidelines 全部 5 个章节与 Stack Overflow、Apple Developer Forums、RevenueCat 社区等来源的真实拒审案例，编码为 31 个可复用的 Claude Code skills 和自治 agent：覆盖布局与 UI、权限申请、UGC 安全、隐私（含隐私清单、账号删除、AI 数据披露）、质量（崩溃风险、私有 API）、IAP 与订阅披露、元数据等类别，提交前运行可产出按优先级排序的拒审风险报告。提供 curl 一键安装、git clone 手动安装与项目级安装三种方式，附 Swift 反例代码与 5 个 agent。
+将 Apple App Store 审核指南与开发者社区报告的真实拒审案例编码为 31 个 Claude Code 技能、5 个 agent 与 6 个 slash 命令。提交前在 Claude Code 中运行全量或定向审计（iPad 布局、权限、隐私、UGC、IAP、元数据等），输出按优先级排序的拒审风险报告；技能按 SKILL.md 格式组织，可单独复用到自定义 agent。通过 git clone 后运行 install.sh 安装到 ~/.claude/，支持项目级安装与卸载脚本。
 
 ## 筛选速览
 
@@ -20,16 +20,16 @@
 
 ## 能力要点
 
-- 31 个 skills 覆盖 App Store 审核指南 5 个章节
-- 基于真实开发者拒审案例构建检查项
-- /appstore-full-audit 一键运行全部 skills 并输出优先级风险报告
-- skills 为原子化设计，可在自定义 agent 中组合使用
+- 31 个技能覆盖 App Store 审核指南全部 5 个章节
+- 基于 Stack Overflow、Apple Developer Forums、RevenueCat Community 等来源的真实拒审案例构建
+- 提供 /appstore-full-audit 全量审计与按类别的定向审计命令
+- 技能原子化可组合，支持用户级与项目级安装及 CLAUDE_CONFIG_DIR 自定义路径
 
 ## 适用场景
 
-- iOS/macOS 应用提交 App Store 前做全量拒审风险自查
-- 针对 iPad 布局、隐私合规、订阅披露等专项审计
-- 团队在项目仓库内共享审核检查技能
+- App 提交前在 Claude Code 里跑一遍全量审核风险检查
+- 订阅付费墙/权限请求等具体功能改动后的定向合规审计
+- 把单个技能嵌入自己团队的 CI 前检查 agent
 
 ## 场景标签
 
@@ -39,7 +39,7 @@
 
 > L3: > A curated collection of Claude Code skills and agents to eliminate App Store rejections — built from **real-world 
 > L15: This project encodes Apple's full App Store Review Guidelines — combined with **dozens of real developer rejection 
-> L217: |`appstore-full-audit`|All 31 skills|Final pre-submission check|
+> L75: Skills are grouped by category in this repo but installed flat, because Claude Code
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-28 · 置信度 high · 依据 README sha `eee5cb7c115d` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `f3a21e60e15a` · [字段定义](../../DATASET.md)*

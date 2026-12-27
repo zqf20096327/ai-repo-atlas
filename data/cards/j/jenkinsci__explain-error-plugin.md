@@ -2,9 +2,9 @@
 
 ⭐ 46 · Java · MIT · 推送 2026-12-26 · [GitHub](https://github.com/jenkinsci/explain-error-plugin) · [官网](https://plugins.jenkins.io/explain-error/) · 组织维护
 
-**Jenkins 插件：用 AI 解释构建失败的原因与修复方法**
+**Jenkins 插件：用 AI 解释失败构建的原因与修法**
 
-Jenkins 插件，读取失败构建步骤的日志，发送给用户选定的 AI 提供商，在控制台页、构建页与 Stages 页展示解释（根因、摘要、修复步骤）。支持 explainError() Pipeline 步骤、自动解释失败构建（每小时与并发限额）、发送前掩码密钥、文件夹级配置、请求配额与用量统计，以及实验性的 AI 自动修复 PR。需 Jenkins 2.528.3+ 与可访问的 AI 提供商；"Copy for AI agent" 功能无需任何提供商即可使用。
+面向 Jenkins 用户的构建失败解释插件：读取失败步骤的日志（默认最多 200 行），调用用户配置的 AI 生成根因、修复步骤与预防建议，并显示在构建页。提供解释按钮、面向编码代理的失败上下文复制（无需 AI provider）、explainError() Pipeline 步骤、自动解释（每小时默认最多 30 次）、Folder 级配置、请求配额与密钥脱敏。实验性功能支持向 GitHub/GitLab/Bitbucket 提交 AI 修复 PR。要求 Jenkins 2.528.3+。
 
 ## 筛选速览
 
@@ -20,27 +20,27 @@ Jenkins 插件，读取失败构建步骤的日志，发送给用户选定的 AI
 
 ## 能力要点
 
-- 支持 12 家 AI 提供商，含私有端点与自托管模型
-- 发送前对日志中的密钥做掩码并提供预览
-- explainError() 步骤返回文本或字段映射，可经 REST API 获取
-- AI auto-fix 可在 GitHub/GitLab/Bitbucket 开出修复 PR（实验性）
+- 十二种 AI provider 接入，含自托管与网关（LiteLLM、OpenWebUI 等）
+- Copy for AI agent：无需 provider 即可生成面向编码代理的失败报告，密钥脱敏
+- explainError() Pipeline 步骤与自动解释，支持结构化返回与 REST API
+- AI auto-fix（实验性）：生成修复提交并开 PR，不自动合并
 
 ## 适用场景
 
-- 失败构建后一键获取根因解释，不必翻长日志
-- 自动解释每次失败构建并推送到通知
-- 把格式化后的失败上下文粘贴给 Claude Code/Codex 等编码代理修复
-- 多团队按文件夹使用各自的提供商与语言设置
+- CI 构建失败后快速定位根因，免去翻长日志
+- 把失败上下文粘贴给 Claude Code/Codex 让其自动修复
+- 团队按文件夹配置各自的 provider、语言与提示
+- 自动解释每个失败构建并通过通知/配额管控成本
 
 ## 场景标签
 
-`代码审查` · 领域:编码与开发
+ · 领域:CI/CD 开发运维工具
 
 ## 证据(README 行号)
 
 > L7: Explain Error turns a failed Jenkins build into a short explanation: what broke, why, and how to fix it. It reads th
-> L8: log of the step that failed, asks the AI provider you choose, and shows the answer on the build, so nobody has to di
 > L25: - **Twelve AI providers**: Anthropic (Claude), AWS Bedrock, Azure OpenAI, Custom Okta AI, DeepSeek, Google Gemini,
+> L41: 1. Install **Explain Error** from **Manage Jenkins → Plugins → Available plugins**. Without internet access, downlo
 
 ## 星数曲线
 
@@ -56,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `d873a731eedd` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b625552b94b2` · [字段定义](../../DATASET.md)*

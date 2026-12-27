@@ -2,9 +2,9 @@
 
 ⭐ 20 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/octavia-23/locode) · 个人维护
 
-**面向 <16GB 显存的本地 AI 编码代理，Windows 桌面与 CLI**
+**本地运行的低显存 AI 编码代理：Windows 桌面应用与 CLI**
 
-本地优先的 AI 编码代理：通过 GPU/RAM 分载、KV cache 精度选择、上下文预算和优化预设（performance/balanced/low-memory/battery-saver）在低显存硬件上运行开源权重模型。提供 Windows x64 桌面应用（Tauri，内置 Vulkan llama.cpp 运行时）与 Node.js CLI 两种形态，带文件树、代码编辑、Git 面板、多标签终端的工作区；代理具备多策略文件编辑、编辑前审批门与回滚快照、tsc/pytest/cargo 等自动验证。MIT 许可。
+面向消费级硬件（README 称含 6 GB VRAM 笔记本）的本地优先编码代理，以内置 Vulkan 版 llama.cpp 运行开源权重 GGUF 模型，提供 Windows x64 安装包与终端 CLI 两种形态。机制上包括：8 个模型的目录与多量化选择、GPU/RAM 卸载与 KV 缓存调优、多策略文件编辑、编辑前审批门与快照回滚（/undo）、与 tsc/pytest/cargo check 等的自动验证集成、硬件监控遥测，以及路径限制、密钥脱敏等安全设计。可选接入云端 API。
 
 ## 筛选速览
 
@@ -14,23 +14,22 @@
 | 许可风险 | `permissive` | MIT |
 | 部署形态 | `desktop` | 安装包/桌面程序 |
 | 模型依赖 | local-ok | 支持本地模型 |
-| 硬件要求 | — | 无带数字的原话,不猜 |
+| 硬件要求 | `gpu-8g` | |
 | 安装摩擦 | `medium` | 含编译或系统依赖之一 |
 | 成熟度 | — | 结构信号不足 |
 
 ## 能力要点
 
-- 内置 Vulkan llama.cpp 运行时，零配置桌面安装包（含 8 模型 GGUF 目录与 SHA-256 校验下载）
-- 多策略编辑 + 审批门 + /undo 回滚快照 + 自动验证（tsc/pytest/cargo check）
-- 上下文窗口 4K–256K 可切换，KV cache q8_0/q4_0/f16 可选，逐轮 tok/s 遥测
-- 自定义推理引擎：可换 CUDA 构建或任意 OpenAI 兼容服务器 URL
+- 内置 llama.cpp 运行时（无需 Ollama），支持 CUDA 构建或任意 OpenAI 兼容服务器替换
+- 8 模型 GGUF 目录，带 VRAM 适配标签与分片下载、SHA-256 校验
+- 审批门 + 编辑前快照回滚，集成 tsc/npm test/pytest/cargo check 自动验证
+- mmproj 视觉投影支持与自适应思考等级（读取 llama-server /props）
 
 ## 适用场景
 
-- 在低显存笔记本 GPU 上本地运行小模型做代码检查与修复
-- 本地推理保证代码隐私不外传
-- 通过 CLI 在终端以交互/单次提示模式驱动代理改代码
-- 接入 Groq/Gemini/OpenAI 等云 API 作为本地模型的替代后端
+- 在低显存笔记本上本地运行开源模型写代码、修 bug
+- 不希望代码发送到云端时的本地编码助手
+- 对文件修改需要审批与回滚的代理工作流
 
 ## 场景标签
 
@@ -38,8 +37,9 @@
 
 ## 证据(README 行号)
 
-> L3: Locode is a local-first AI coding agent built to get the **best possible performance and reliability out of any open
-> L70: |**llama.cpp**|Local|Managed `.gguf` (`Spark X2.6 4B`, `LFM3 1.7B`, or any GGUF)|Up to 262k tokens|Bundled Vulkan s
+> L3: Locode is a local-first AI coding agent designed for running open-weight models — from compact 1B models to larger M
+> L68: Locode runs local-first with the bundled **llama.cpp** runtime (`.gguf` models with custom binary/flags, `mmproj` v
+> L35: - **Zero-setup local desktop app (Windows x64):** Download `Locode_0.5.0_x64-setup.exe` — ships with Node and a pin
 
 ## 星数曲线
 
@@ -55,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `cf31aa6b8ae7` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `281149c2b363` · [字段定义](../../DATASET.md)*

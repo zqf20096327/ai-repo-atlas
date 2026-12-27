@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Das-rebel/a3m-router) · [官网](https://das-rebel.github.io/a3m-router/) · 个人维护
 
-**自托管多模型 LLM 路由网关：按请求复杂度路由到低价提供商**
+**自托管 LLM 路由网关：按请求把调用分发到合适提供商**
 
-以 OpenAI 兼容 API（端口 8787）形式运行的本地 LLM 路由服务：分析 prompt 复杂度，将请求路由到 80+ 提供商中最便宜可用的选项（如 Groq/Mistral/DeepSeek），复杂推理保留高端模型。提供两种路由模式：auto 启发式（约 0.4ms）与 jev-auto ML 决策头（约 2ms warm）。含失败回退（pheromone-trail failover）、语义缓存、提供商健康检查，以及并行集成执行与 MC Dropout 不确定性估计。以 npm 包提供，可用 Docker 或 Python 模块自托管。
+OpenAI 兼容代理网关，将 `model="auto"` 的请求经启发式分析路由到已配置的提供商，提供健康感知故障转移、瞬时错误有界重试、请求体大小与 schema 校验、成本核算及 Prometheus 指标。配置 83 个提供商，其中 Anthropic、Google、Ollama 有专属请求路径。非本地部署默认强制 Bearer 认证。通过 npm 安装运行，另提供 Docker 镜像、Python SDK 与 MCP server 入口；README 附带可复现的基准评测产物。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 80+ 提供商分层（Free/Budget/Mid/Premium），运行时检查可用性
-- auto 启发式与 jev-auto ML 决策头两种路由模式
-- OpenAI 兼容 base_url 替换即可接入现有代码
-- 并行集成引擎：置信度加权投票、Shapley 归因、来源响应头
+- OpenAI 兼容代理，现有 OpenAI SDK 代码无需改动即可接入
+- 83 个配置提供商，含故障转移链与有界重试
+- GET /metrics 暴露请求量、延迟与成本计数器
+- 基准数字附提交在仓库内的可复现评测产物
 
 ## 适用场景
 
-- 我在构建 AI 功能时想控制多提供商调用成本
-- 某提供商宕机时自动回退到其他提供商
-- 同一 prompt 对比不同提供商的质量
+- 在多个 LLM 提供商之间按请求自动路由以控制成本
+- 为已有 OpenAI SDK 应用添加故障转移与请求校验
+- 本地或私有环境自托管 LLM 网关
+- 通过 Prometheus 监控网关请求量、延迟与成本
 
 ## 场景标签
 
@@ -37,9 +38,9 @@
 
 ## 证据(README 行号)
 
-> L99: **Drop-in OpenAI replacement:**
-> L102: client = OpenAI(base_url="http://localhost:8787/v1", api_key="not-needed")
-> L113: ## Self-Hosted, No Lock-In
+> L1: # A3M Router — Self-Hosted LLM Routing Gateway
+> L3: > An OpenAI-compatible proxy that routes each request to a configured provider that fits the
+> L31: - **Provider catalogue** — 83 providers are configured in
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-10-30 · 置信度 mid · 依据 README sha `86cda8a799a0` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `45092cbf7622` · [字段定义](../../DATASET.md)*

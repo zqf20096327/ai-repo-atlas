@@ -2,9 +2,9 @@
 
 ⭐ 43 · Python · MIT · 推送 2026-12-26 · [GitHub](https://github.com/Thecimal/quantified-self-mcp) · [官网](https://glama.ai/mcp/servers/Thecimal/quantified-self-mcp) · 个人维护
 
-**个人健康数据的本地 MCP 服务器：带证据分级的 AI 查询**
+**让 AI agent 以证据分级方式读取本地个人健康数据的 MCP 服务器**
 
-面向个人健康数据导出（Apple Health、Fitbit、Garmin、Oura 等）的本地优先 MCP 服务器：数据与分析存于本地 SQLite，提供 20 个工具覆盖原始测量、纵向统计与数据健康检查。每个分析结果附带来源溯源、覆盖/缺口检查与 ClaimEvidence 证据分级，防止 AI 将弱数据表述为强结论；HRV 的 SDNN/RMSSD 不混算，混合即拒绝。支持字段级隐私脱敏、可选 SQLCipher 加密，通过 pip 安装并可接入 LM Studio、Ollama 或云端客户端。
+本地优先的 Model Context Protocol 服务器，导入 Apple Health、Garmin、Fitbit、Oura、WHOOP、Health Connect、Google Fit 等 10 类健康导出数据，存入本地 SQLite，提供 20 个工具覆盖原始测量、纵向统计与数据健康检查。每条分析结果附带来源溯源、覆盖/缺口检查和 ClaimEvidence 证据分级，混合 SDNN/RMSSD 的 HRV 计算会被拒绝；支持字段级隐私脱敏与可选 SQLCipher 加密。数据本地存储，可配 Claude Desktop/Cursor 等云客户端或 LM Studio/Ollama 本地推理。仅 Fitbit JSON 导入器经真实导出验证，其余为合成数据测试。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 每个分析结果附带 ClaimEvidence 证据分级与来源溯源
-- 本地 SQLite 存储，服务器无遥测、默认无网络调用
-- HRV 的 SDNN/RMSSD 统计口径不混合，混合区间拒绝计算
-- 字段级脱敏（HEALTH_PRIVATE_FIELDS）与可选 SQLCipher 加密
+- 每条分析结果携带来源溯源、覆盖检查与 ClaimEvidence 证据分级
+- HRV 的 SDNN/RMSSD 分开记录，混合统计的计算被拒绝并报 incompatible_statistics
+- 本地 SQLite 存储、字段级脱敏（HEALTH_PRIVATE_FIELDS）、可选 SQLCipher 加密
+- 0.12 支持 Oura 拉取与 Apple Health 推送的 launchd/systemd 定时自动同步
 
 ## 适用场景
 
-- 让 Claude Desktop 等客户端用自然语言查询自己的健康数据趋势
-- 结合 Apple Watch/Oura 等可穿戴设备数据做长期量化自我分析
-- 在不把健康数据上传云端的前提下接入本地模型推理
+- 把 Apple Health/Garmin 等可穿戴数据接入 Claude Desktop 做问答分析
+- 全程本地隐私：用 LM Studio/Ollama 本地模型替代云助手
+- 要求 AI 回答区分 statistically supported 与 suggestive 结论
+- 按字段脱敏后才让 AI 客户端读取敏感指标
 
 ## 场景标签
 
@@ -38,8 +39,8 @@
 ## 证据(README 行号)
 
 > L5: A local-first Model Context Protocol (MCP) server for personal health exports (Apple Health, Health Auto Export, Hea
-> L185: Quantified Self MCP ships with 20 specialized tools spanning raw measurements, longitudinal statistics, and data h
-> L190:                               MCP Protocol
+> L148: Your database and MCP server run locally in SQLite with no proprietary health cloud. The MCP server makes no netwo
+> L191: Quantified Self MCP ships with 20 specialized tools spanning raw measurements, longitudinal statistics, and data h
 
 ## 星数曲线
 
@@ -55,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-24 · 置信度 high · 依据 README sha `b6cbc9d0371a` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `b744b7af80b7` · [字段定义](../../DATASET.md)*

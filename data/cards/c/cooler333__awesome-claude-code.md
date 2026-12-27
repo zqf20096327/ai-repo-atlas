@@ -2,9 +2,9 @@
 
 ⭐ 19 · Python · CC0-1.0 · 推送 2026-12-26 · [GitHub](https://github.com/cooler333/awesome-claude-code) · [官网](https://coolerov.com) · 个人维护
 
-**Claude Code 与 AI Agent 工具的策展清单，按类别组织**
+**Claude Code 与 AI agent 工具的星标排行清单**
 
-以 awesome-list 形式维护的 Claude Code 与 Agent 工具聚合仓库：按周更新 Trending 榜单，收录 Top 30 排行并按 Official Anthropic、Claude Code skills、MCP server / tooling 等类别组织条目，每个条目附星数、增长量与描述。覆盖技能包、agent harness、MCP 服务器、提示词集合与学习资源。本身不提供安装或运行功能，仅作目录索引；条目描述含第三方自称数据，未附评测。
+按周更新的 awesome 型策展清单，收录 Claude Code 相关的 agent 工具生态：以 GitHub 星标数与周增量排序，生成 Trending 与 Top 30 榜单，并按 Official Anthropic、Claude Code skills、MCP server / tooling、Agent harness、Learning & guides 等类别二次组织；条目含名称、星标、增速与项目一句话描述，覆盖技能包、提示词、插件市场、编码 agent CLI 等类型。
 
 ## 筛选速览
 
@@ -20,15 +20,15 @@
 
 ## 能力要点
 
-- 按类别组织的 Claude Code / Agent 工具目录
-- 每周 Trending 榜单含星数与增长数据
-- 覆盖 skills、MCP server、agent harness、提示词等类别
+- Trending this week 周榜与 Top 30 星标排行
+- 按 6 个类别（skills/MCP/harness 等）组织条目
+- 标注更新时间戳（Updated 2026-12-26 UTC）
 
 ## 适用场景
 
-- 查找适配 Claude Code 的技能与插件
-- 了解 Agent 工具生态各项目的热度与分类
-- 为构建 agent 工作流寻找 MCP 服务器或提示词资源
+- 查找适配 Claude Code 的技能包与工具
+- 跟踪 agent 工具生态的星标增长趋势
+- 按类别浏览 MCP server 与 agent harness 项目
 
 ## 场景标签
 
@@ -37,7 +37,7 @@
 ## 证据(README 行号)
 
 > L1: # Awesome Claude Code & Agent Tools
-> L5: ## Contents
+> L17: ## Top 30
 > L52: ## By category
 
 ## 星数曲线
@@ -54,4 +54,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-21 · 置信度 mid · 依据 README sha `f188ab18c415` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 mid · 依据 README sha `05f54923d13c` · [字段定义](../../DATASET.md)*

@@ -2,9 +2,9 @@
 
 ⭐ 25 · 推送 2026-12-25 · [GitHub](https://github.com/aitoollist/awesome-ai-tool-list) · [官网](https://www.aitoollist.org) · 组织维护
 
-**AI 工具策展目录：为寻找 AI 工具的人提供分类清单**
+**AI 工具目录清单：为寻找 AI 工具的用户提供分类条目**
 
-维护一个 AI 工具与应用的策展清单，按 Chat & Text、Image & Art 等类别组织条目，每条包含名称、简介、标签（定价模式、用途）、Pricing 与联系方式；该清单同时作为可搜索网站 aitoollist.org 的数据源。README 覆盖聊天、图像生成、照片修复、视频、背景移除等在线工具，以网页服务为主，未提供本仓库的安装或运行说明。收录方式为外部投稿（Contributing 章节），条目多为商业或免费在线产品。
+一个策展型 awesome 清单，收录 AI 工具与应用条目，按 Chat & Text、Image & Art 等类别组织；每条包含名称、一句话描述、标签（价格模式/用途）与联系方式。该清单同时作为可搜索网站 aitoollist.org 的数据源，并接受社区贡献。README 可见部分均为对话、图像、视频类在线工具条目，无安装与运行说明。
 
 ## 筛选速览
 
@@ -20,14 +20,14 @@
 
 ## 能力要点
 
-- 按类别组织的 AI 工具清单，作为 aitoollist.org 的数据源
-- 每条目含标签、定价模式与联系方式的结构化信息
-- 提供 Contributing 途径接受外部收录
+- 按类别组织的 AI 工具条目清单，作为 aitoollist.org 的数据源
+- 每条含描述、定价模式标签与联系渠道
+- 接受社区贡献（Contributing 章节）
 
 ## 适用场景
 
-- 按类别浏览查找特定用途的 AI 工具
-- 在 aitoollist.org 搜索比较工具的定价模式
+- 按类别浏览查找可用的 AI 工具
+- 在 aitoollist.org 上搜索特定用途的 AI 工具
 
 ## 场景标签
 
@@ -35,8 +35,8 @@
 
 ## 证据(README 行号)
 
+> L1: image# Awesome AI Tool List Awesome
 > L3: A curated list of awesome AI tools and applications. Visit https://www.aitoollist.org for a searchable interface.
-> L8: （略）
 
 ## 星数曲线
 
@@ -52,4 +52,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-26 · 置信度 high · 依据 README sha `aabfc02027eb` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `8e7fceefdfdd` · [字段定义](../../DATASET.md)*

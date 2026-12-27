@@ -2,9 +2,9 @@
 
 ⭐ 47 · JavaScript · MIT · 推送 2026-12-26 · [GitHub](https://github.com/hyeonsangjeon/Repolis) · [官网](https://hyeonsangjeon.github.io/Repolis/) · 个人维护
 
-**把公开 GitHub 仓库生成为可步行的 3D 城镇可视化网站**
+**把公开 GitHub 仓库生成为可漫步 3D 城镇的可视化工具**
 
-输入 GitHub 登录名、owner/repo 或仓库 URL，Repolis 将公开仓库元数据与累计流量映射为可步行的 3D 城镇：访客数决定建筑高度、fork 决定地块宽度、star 决定屋顶装饰等。基于 Three.js，每日刷新，零构建，MIT 许可；支持 ?user= 与 ?repo= 参数重建任意公开账户的城镇，fork 模板后启用 GitHub Actions + Pages 即可发布自己的城镇，流量数据可通过可选 GH_PAT secret 获取。含 Gitber 自然语言搜索、城市卡片、成长回放等功能。
+读取公开 GitHub 元数据与累计流量（访客/派生/克隆/浏览/星标），将其映射为可步行浏览的 Three.js 3D 城镇：流量决定建筑形态，仓库按主题分区，居民按日程活动。支持输入任意 GitHub 用户名或 owner/repo 即时生成城镇，提供 GitHub Pages + Actions 模板自托管、每日刷新、城市卡片与分享链接；Gitber 以自然语言搜索并导航到对应仓库。无需注册或登录，公开模式不调用上游 AI 或 realtime Workers。
 
 ## 筛选速览
 
@@ -20,16 +20,17 @@
 
 ## 能力要点
 
-- 将 GitHub 公开元数据与流量信号映射为 3D 建筑参数（高度/宽度/装饰）
-- Gitber 支持自然语言搜索并导航到结果仓库
-- 城市卡片可复制进 profile README，支持 ?user= / ?repo= 深链
-- 模板 + GitHub Actions + Pages 发布自有城镇，无需 PAT
+- 公开 GitHub 元数据与流量信号映射为建筑高度、宽度、装饰等（访客→高度、fork→宽度、星标→屋顶装饰）
+- Gitber 自然语言搜索仓库并由出租车导航到结果
+- ?user=<login> 无需 token 即可从任意公开账号重建城镇
+- 模板支持 GitHub Actions + Pages 自托管，可选 GH_PAT enrich 流量数据
 
 ## 适用场景
 
-- 把我的开源仓库作品集展示为一个可交互的 3D 城镇
-- 生成城市卡片嵌入 GitHub 个人主页 README
-- 通过 Open Source Quests 找到适合上手的贡献 issue
+- 在自己的 GitHub 个人主页展示一个可交互的 3D 作品集城镇
+- 以漫步 3D 城镇的方式发现和分享开源项目
+- 为单个仓库生成可分享的展览页面入口
+- 回放自己的开源历史时间线（按年建设的仓库）
 
 ## 场景标签
 
@@ -37,8 +38,9 @@
 
 ## 证据(README 行号)
 
-> L7: **Public GitHub repos become a walkable 3D town. Traffic shapes the buildings, residents live there, and Gitber driv
-> L101: - **The city points outward to real work.** **Open Source Quests** makes one anonymous public GitHub search only w
+> L54: |Gitber searches in natural language, then drives to the result|repository discovery becomes an interaction rather 
+> L90: Forks automatically infer `<owner>.github.io` as the town owner and do **not** call the upstream AI or realtime Wor
+> L105: Repositories are grouped into topic districts with roads, signs, hubs, and a world map. The owner's town refreshes
 
 ## 星数曲线
 
@@ -54,4 +56,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-22 · 置信度 high · 依据 README sha `c39749c91fe5` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `e39d16e34345` · [字段定义](../../DATASET.md)*

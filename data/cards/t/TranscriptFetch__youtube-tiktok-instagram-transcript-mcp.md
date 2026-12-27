@@ -2,9 +2,9 @@
 
 ⭐ 19 · TypeScript · MIT · 推送 2026-12-19 · [GitHub](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) · [官网](https://transcriptfetch.com/?utm_source=github&utm_medium=mcp&utm_campaign=youtube-tiktok-instagram-transcript-mcp) · 组织维护
 
-**给 MCP 客户端提供 YouTube/TikTok/Instagram 转录与检索的服务器**
+**给 Claude/Cursor 等 MCP 客户端提供视频转录的 MCP 服务器**
 
-一个 Model Context Protocol 服务器，通过 TranscriptFetch API 为 Claude Desktop、Cursor 等 MCP 客户端提供七个工具：获取视频转录（无字幕时自动 AI 语音转写）、搜索视频/频道/播放列表、列出频道视频与播放列表、查询积分余额。本地经 stdio 运行并需 API key，也可改用托管远程端点（OAuth/API key）。计费按成功结果收积分，新账号送 50 积分，失败结果不扣费；需 Node 18+。
+一个 Model Context Protocol 服务器，向 Claude、Cursor 等 MCP 客户端暴露 7 个工具：按 URL 获取 YouTube/TikTok/Instagram 视频字幕或时间戳转录，无字幕时调用 AI 语音转录，另含视频/频道/播放列表搜索与列出、额度查询。本地经 stdio 运行，也可接入官方托管服务器（OAuth 或 API key），按成功结果计费，失败不收费。需 Node 18+ 与 transcriptfetch.com 的 API key。
 
 ## 筛选速览
 
@@ -20,25 +20,26 @@
 
 ## 能力要点
 
-- 七个 MCP 工具：转录、视频/频道/播放列表检索、积分查询
-- 无字幕视频的 AI 语音转写兜底（ai_fallback 可直达音频）
-- 转录支持 markdown、约 500 token 分块、时间戳开关等输出选项
-- 支持本地 stdio、托管远程端点与 Docker 三种运行方式
+- 7 个 MCP 工具：转录、视频/频道/播放列表搜索与列出、额度查询
+- 无字幕视频自动 AI 语音转录，失败结果不扣费
+- 支持本地 stdio 与远程托管端点两种接入方式
+- 转录可输出 markdown、约 500 token 分块（供向量库）等格式
 
 ## 适用场景
 
-- 为 RAG 向量库批量获取带分块的视频转录文本
-- 让 AI 助手搜索并总结 YouTube 播客或教程内容
-- 处理无字幕短视频的语音内容提取
+- 让 AI 助手直接读取并总结 YouTube/TikTok/Instagram 视频内容
+- 为 RAG 流程批量抓取视频转录并按分块入库
+- 在对话中搜索并整理频道或播放列表的视频清单
 
 ## 场景标签
 
-`RAG` `语音识别` · 领域:知识与检索
+`语音识别` `文档解析` · 领域:知识与检索
 
 ## 证据(README 行号)
 
-> L5: A Model Context Protocol server that gives any MCP client (Claude Desktop, Cursor, and others) access to the Transcr
-> L21: |`get_transcript`|Transcript for a video: YouTube, TikTok, Instagram, or a direct media URL. When a video has no ca
+> L5: A Model Context Protocol (MCP) server that gives Claude, Cursor and any other MCP client the transcript of a YouTube
+> L42: TRANSCRIPTFETCH_API_KEY=tf_live_... npx -y transcriptfetch-mcp
+> L131: docker build -t transcriptfetch-mcp .
 
 ## 星数曲线
 
@@ -54,4 +55,4 @@ xychart-beta
 
 
 ---
-*卡片 v1 · prompt 1.4 · 生成 2026-12-12 · 置信度 high · 依据 README sha `7a6355627c05` · [字段定义](../../DATASET.md)*
+*卡片 v1 · prompt 1.4 · 生成 2026-12-27 · 置信度 high · 依据 README sha `6f850d574005` · [字段定义](../../DATASET.md)*
